@@ -21,6 +21,8 @@ in Supabase Vault. It is never printed, logged or written to a file.
     python scripts/setup_github_timer.py                  # preview: what exists, what would change
     python scripts/setup_github_timer.py --apply          # set it up (asks for the token the first time)
     python scripts/setup_github_timer.py --apply --new-token   # replace the token (e.g. it expired)
+    add --from-clipboard to either to read the copied token instead of typing it
+    (a hidden prompt on Windows often ignores Ctrl+V)
     python scripts/setup_github_timer.py --status         # recent timer calls and GitHub's answers
     python scripts/setup_github_timer.py --remove         # undo: delete the timer jobs (GitHub's schedule carries on)
 
@@ -206,13 +208,38 @@ def _status(engine) -> int:
     return 0
 
 
-def _apply(engine, state: dict, plan: list[dict], new_token: bool) -> int:
+def _clipboard_token() -> str:
+    """The token from the Windows clipboard, which is then cleared.
+
+    A hidden prompt (getpass) on Windows often ignores Ctrl+V: the paste never
+    arrives and Enter sends nothing (17 Nov 2026, the first --apply). Reading
+    the clipboard avoids pasting at all, and the token still never appears on
+    screen or in the shell's history."""
+    import subprocess
+    out = subprocess.run(["powershell", "-NoProfile", "-Command", "Get-Clipboard -Raw"],
+                         capture_output=True, text=True, timeout=30)
+    token = (out.stdout or "").strip()
+    subprocess.run(["powershell", "-NoProfile", "-Command", "Set-Clipboard -Value ' '"],
+                   capture_output=True, timeout=30)
+    return token
+
+
+def _apply(engine, state: dict, plan: list[dict], new_token: bool, from_clipboard: bool) -> int:
     import sqlalchemy as sa
     token = None
     if new_token or not state["has_secret"]:
-        token = getpass.getpass("GitHub token (fine-grained, Stock_Project only, Actions: Read and write; hidden): ").strip()
+        if from_clipboard:
+            token = _clipboard_token()
+            print("Read the token from the clipboard (and cleared the clipboard).")
+        else:
+            token = getpass.getpass("GitHub token (fine-grained, Stock_Project only, Actions: Read and write; hidden): ").strip()
         if not token:
-            print("No token entered. Nothing changed.")
+            print("No token received. Nothing changed. If pasting into the hidden prompt didn't work, "
+                  "copy the token and run:  python scripts/setup_github_timer.py --apply --from-clipboard")
+            return 1
+        if not token.startswith("github_pat_") or any(ch.isspace() for ch in token):
+            print("That doesn't look like a fine-grained GitHub token (they start with github_pat_ and have "
+                  "no spaces). Nothing changed. Copy the token again and re-run.")
             return 1
         _check_token(token)
         print("Token checked: GitHub accepts it and it can see every workflow.")
@@ -291,6 +318,8 @@ def main() -> int:
     g.add_argument("--status", action="store_true")
     g.add_argument("--remove", action="store_true")
     ap.add_argument("--new-token", action="store_true")
+    ap.add_argument("--from-clipboard", action="store_true",
+                    help="read the token from the clipboard instead of a hidden prompt")
     args = ap.parse_args()
 
     engine = _engine()
@@ -305,7 +334,7 @@ def main() -> int:
         print("\nPreview only - nothing written. Re-run with --apply to set it up.")
         return 0
     print()
-    return _apply(engine, state, plan, args.new_token)
+    return _apply(engine, state, plan, args.new_token, args.from_clipboard)
 
 
 if __name__ == "__main__":
