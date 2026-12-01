@@ -28,8 +28,8 @@ list of things that didn't work.**
 > trades with real money.
 
 `Python 3.11` · `Streamlit` · `SQLAlchemy 2.1 + Alembic` · `Postgres/Supabase`
-· `Hugging Face Spaces (Docker + Google OIDC)` · 10 pages · ~9,700 LOC of engine
-code · **649 tests** · 4 scheduled GitHub Actions
+· `Hugging Face Spaces (Docker + Google OIDC)` · 11 pages · ~17,100 LOC of engine
+code · **1,674 tests** · 5 scheduled GitHub Actions
 
 ---
 
@@ -261,7 +261,7 @@ investment-platform/
 │       ├── analyst_history.py  # PIT analyst consensus from yfinance rating events
 │       ├── gdelt_client.py     # historical news tone via GDELT on BigQuery
 │       └── rss_client.py       # Google News RSS headlines (Phase 4)
-├── tests/                  # 419 tests, all mocked - no API keys needed to run these
+├── tests/                  # 1,674 tests, all mocked - no API keys needed to run these
 ├── scripts/
 │   ├── setup_app_role.py    # Provision the least-privilege Postgres runtime role
 │   ├── repair_spinoffs.py   # Preview/apply spin-off price adjustments
