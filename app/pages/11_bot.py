@@ -522,14 +522,15 @@ _next_run = _next_scheduled_run(now)
 _due = _due_run(now, last_decided)
 if _due:
     _run_html = (f'the {_due[1]} due {_esc(nz_time(_due[0]))} '
-                 '<span class="dim">· not started yet — GitHub usually starts it 2–5 h late (the '
-                 f'pre-market one up to 10 h) · then the {_next_run[1]}, '
+                 '<span class="dim">· no decisions from it yet — the after-close run waits up to '
+                 "40 min for the nightly price refresh, and if the timer missed it, GitHub's backup "
+                 f'schedule starts it, often hours late · then the {_next_run[1]}, '
                  f'{_esc(nz_time(_next_run[0]))}</span>')
 else:
     _run_html = (f'{_esc(nz_time(_next_run[0]))} '
-                 f'<span class="dim">· the {_next_run[1]} · GitHub usually starts it 2–5 h late '
-                 "(the pre-market one up to 10 h), and the after-close run waits for the nightly "
-                 "price refresh</span>")
+                 f'<span class="dim">· the {_next_run[1]} · a timer starts it on time (GitHub\'s '
+                 "own schedule is the backup, often hours late), and the after-close run waits "
+                 "for the nightly price refresh</span>")
 killed = [r["label"] for r in rows if r["config"].get("killed")]
 disabled = [r["label"] for r in rows if not r["config"].get("enabled")]
 
