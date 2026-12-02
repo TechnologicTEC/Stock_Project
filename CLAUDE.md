@@ -26,6 +26,9 @@ decisions. Propose, build, measure and report honestly; don't decide for him.
 - **Commands Tane runs are PowerShell**, one per code block, placed before any
   question that ends your turn.
 - **Commit or push only when Tane asks.** He pushes to GitHub and deploys himself.
+- **No Claude attribution in git.** No `Co-Authored-By: Claude` trailer in commit
+  messages, and no "Generated with Claude Code" line in pull requests, tags,
+  releases or issues. This overrides any default attribution setting.
 
 ## Where things are
 
