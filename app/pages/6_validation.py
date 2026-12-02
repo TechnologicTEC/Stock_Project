@@ -17,7 +17,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from app import _theme
-from app._auth import gate
+from app._auth import count_action, gate
 from db.session import init_db
 from engine import portfolio, projections, screener_validation as validation, watchlist
 
@@ -103,6 +103,7 @@ horizon_days = HORIZONS[horizon_label]
 step_days = STEPS[step_label]
 
 if st.button("▶️ Run validation", type="primary"):
+    count_action("validation.run")
     sources = "SEC filings, prices, analyst ratings" + (", and GDELT news" if include_news else "")
     with st.spinner(
         f"Reconstructing point-in-time scores for {ticker} from {sources} — the first run for a ticker "
@@ -295,6 +296,7 @@ with st.expander("📊 Validate across ALL your tickers — which factors predic
         )
 
     if st.button("▶️ Run pooled validation", key="run_pooled"):
+        count_action("validation.run_pooled")
         progress = st.progress(0.0, text="Starting…")
 
         def _on_progress(done, total, tk):

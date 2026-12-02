@@ -412,3 +412,28 @@ class BotEquitySnapshot(Base):
     # SPY rebased to this strategy's starting equity, so the dashed benchmark
     # line on the page needs no arithmetic at render time.
     benchmark_equity: Mapped[float | None] = mapped_column(Float, nullable=True)
+
+
+# --------------------------------------------------------------------------
+# Usage counts. GLOBAL/shared like the caches above: no user_id, on purpose.
+# --------------------------------------------------------------------------
+
+class PageView(Base):
+    """How many times a page was opened (or a button pressed) on a day, by role.
+
+    Added after the Phase 0 usage audit found that seven features leave no trace
+    of being used, so nothing could say whether to keep them.
+
+    It is a count and nothing else: no user id, no email, no ticker, no typed
+    text. `role` is owner, friend or guest. `page` is a page key ("health") or
+    an action name ("screener.run"), checked against a strict pattern before it
+    is stored (engine/page_views.py). One row per (day, page, role), so the
+    table cannot grow past pages x roles x days.
+    """
+
+    __tablename__ = "page_views"
+
+    day: Mapped[date_] = mapped_column(primary_key=True)      # UTC date
+    page: Mapped[str] = mapped_column(String(40), primary_key=True)
+    role: Mapped[str] = mapped_column(String(8), primary_key=True)
+    views: Mapped[int] = mapped_column(default=0)

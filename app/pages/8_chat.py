@@ -17,7 +17,7 @@ if str(_PROJECT_ROOT) not in sys.path:
 import streamlit as st
 
 from app import _theme
-from app._auth import gate
+from app._auth import count_action, gate
 from db.session import init_db
 from engine import chat, chat_llm
 
@@ -73,6 +73,7 @@ for message in st.session_state.chat_history:
 
 prompt = st.chat_input("Ask about your portfolio…")
 if prompt:
+    count_action("chat.ask")   # a count only: the question itself is not stored
     with st.chat_message("user"):
         st.markdown(prompt)
 

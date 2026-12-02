@@ -15,7 +15,7 @@ import streamlit as st
 
 from app import _cache
 from app import _theme
-from app._auth import gate
+from app._auth import count_action, gate
 from db.session import init_db
 from engine import earnings, news, portfolio, watchlist
 from engine.time_utils import nz_time
@@ -68,6 +68,7 @@ if st.checkbox(
          "creator mentions — to see where they agree or disagree. Runs the Screener, so it's opt-in. Not a "
          "prediction.",
 ):
+    count_action("news.cross_signal", once=True)
     with st.spinner(f"Gathering signals for {ticker}…"):
         summary = _cache.signal_summary(ticker)
 
@@ -116,6 +117,7 @@ if view == "📰 News":
     force = st.button("🔄 Refresh news", help="Fetch the latest headlines now instead of using the cache.")
     with st.spinner(f"Analyzing news for {ticker}…"):
         if force:
+            count_action("news.refresh")
             _cache.clear()  # drop the memoized copy so the refresh re-reads fresh data
             analysis = news.analyze_ticker(ticker, force=True)
         else:

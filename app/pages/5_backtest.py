@@ -16,7 +16,7 @@ import plotly.express as px
 import streamlit as st
 
 from app import _theme
-from app._auth import gate
+from app._auth import count_action, gate
 from db.session import init_db, is_read_only
 from engine import backtest, portfolio, watchlist
 
@@ -75,6 +75,7 @@ run = st.button("▶️ Run backtest", type="primary")
 # Persist the result in session_state so it survives later interactions (e.g.
 # clicking "Save this run") — a button is True only on the run it's clicked.
 if run:
+    count_action("backtest.run")
     with st.spinner(f"Backtesting {strategy_label} on {ticker}…"):
         st.session_state["backtest_result"] = backtest.run_backtest(
             ticker, strategy_key, start_date, today, starting_capital=starting_capital

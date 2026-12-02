@@ -262,4 +262,46 @@ def gate(page_key: str) -> auth.Identity:
                 "**Backtest** and the **Assistant**, "
                 "with a demo portfolio.")
         st.stop()
+    _count_view(page_key, identity.role)
     return identity
+
+
+# --------------------------------------------------------------------------
+# Usage counts (engine/page_views.py): which pages are opened, by role. A count
+# only; nothing that identifies a person. Counted after the access check, so a
+# guest turned away from a restricted page is not a view of it.
+# --------------------------------------------------------------------------
+
+_ROLE_KEY = "_usage_role"
+
+
+def _count_view(page_key: str, role: str) -> None:
+    """Count one view per browser session per page. Streamlit re-runs the whole
+    script on every click, so without the session flag one visit would count as
+    dozens."""
+    st.session_state[_ROLE_KEY] = role
+    flag = f"_usage_counted_{page_key}"
+    if st.session_state.get(flag):
+        return
+    st.session_state[flag] = True
+    from engine import page_views
+
+    page_views.record(page_key, role)
+
+
+def count_action(name: str, *, once: bool = False) -> None:
+    """Count a button press such as "screener.run", under the viewer's role.
+    Call it where the button is handled, after gate(). `once=True` counts it
+    once per session, for a control that stays switched on across re-runs (a
+    ticked checkbox)."""
+    role = st.session_state.get(_ROLE_KEY)
+    if role is None:
+        return   # gate() has not run: nothing to attribute the action to
+    if once:
+        flag = f"_usage_counted_{name}"
+        if st.session_state.get(flag):
+            return
+        st.session_state[flag] = True
+    from engine import page_views
+
+    page_views.record(name, role)

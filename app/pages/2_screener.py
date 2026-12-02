@@ -15,7 +15,7 @@ import plotly.express as px
 import streamlit as st
 
 from app import _cache, _theme
-from app._auth import gate
+from app._auth import count_action, gate
 from db.session import current_user_id, init_db
 from engine import portfolio, screener, screener_validation, universe, watchlist
 
@@ -396,6 +396,7 @@ if len(candidate_tickers) > 30:
 run_clicked = st.button("▶️ Run screener", type="primary", disabled=not candidate_tickers)
 
 if run_clicked:
+    count_action("screener.run")
     with st.spinner(f"Screening {len(candidate_tickers)} ticker(s)..."):
         st.session_state["screener_results"] = screener.screen_tickers(candidate_tickers)
         st.session_state["screener_tickers"] = candidate_tickers
