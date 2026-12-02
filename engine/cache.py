@@ -236,6 +236,23 @@ def get_price_history(ticker: str, source: str, start: date, end: date) -> list[
         ]
 
 
+def get_stored_closes(ticker: str, source: str, start: date | None = None,
+                      end: date | None = None) -> list[tuple]:
+    """(date, close, fetched_at) for one ticker's cached bars, oldest first.
+    The whole stored history when `start`/`end` are left out. `fetched_at` is
+    what lets a caller tell a bar saved after its session closed from one saved
+    while the day was still trading (engine/price_history._settled)."""
+    ticker = ticker.upper()
+    with get_session() as session:
+        stmt = select(PriceCache.date, PriceCache.close, PriceCache.fetched_at).where(
+            PriceCache.ticker == ticker, PriceCache.source == source)
+        if start is not None:
+            stmt = stmt.where(PriceCache.date >= start)
+        if end is not None:
+            stmt = stmt.where(PriceCache.date <= end)
+        return [tuple(row) for row in session.execute(stmt.order_by(PriceCache.date))]
+
+
 def get_closes_for(tickers, source: str, start: date, end: date) -> dict:
     """Closes for MANY tickers in one query: {TICKER: [(date, close), ...]}.
 
