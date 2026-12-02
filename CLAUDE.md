@@ -1,1 +1,133 @@
-For research work, read research/PROGRAM.md first.
+# Stock_Project: instructions for Claude
+
+**For research work, read `research/PROGRAM.md` first.** It is the plan for the
+research program (Factor Lab, workstreams, evaluation protocol, lockbox) and
+overrides this file where they differ on research.
+
+## The project
+
+A personal, educational investment research platform, live at
+`delta247-investment-project.hf.space`: an explainable stock screener, point-in-time
+validation of that score, five paper-trading bots, and supporting pages. It runs
+entirely on free tiers. Nothing here is financial advice, and nothing trades real
+money: the bots use Alpaca **paper** accounts only.
+
+Tane designs and directs the project; Claude builds it. Tane makes the design
+decisions. Propose, build, measure and report honestly; don't decide for him.
+
+## How to work with Tane
+
+- **Plain English.** Short sentences, no jargon, a concrete example where it helps.
+  Bottom line first.
+- **Times in NZ time.** Tane is in New Zealand. The US market opens 3:30am NZ in the
+  NZ summer. Code stores and decides everything in UTC; only the display converts.
+- **Ground every number in the data.** Measure it from the database, logs or code and
+  show the measurement. Don't assume figures; Tane will ask where they came from.
+- **Commands Tane runs are PowerShell**, one per code block, placed before any
+  question that ends your turn.
+- **Commit or push only when Tane asks.** He pushes to GitHub and deploys himself.
+
+## Where things are
+
+| Path | What |
+|---|---|
+| `app/main.py`, `app/pages/` | Streamlit front end, 11 pages (`11_bot.py` is the Trading Bot page) |
+| `engine/` | All logic: screener, validation, portfolio, news, creator signals, cache |
+| `engine/data_sources/` | API clients (Alpaca, SEC EDGAR, Finnhub, FRED, YouTube, ...) |
+| `engine/bot/`, `engine/bot/strategies/` | Bot executor, risk rules, journal, fill and equity sync; one file per strategy |
+| `engine/data/sp500.txt`, `sp400.txt` | Universe snapshots |
+| `db/models.py`, `alembic/` | Schema and migrations |
+| `scripts/` | Job entry points (`run_bot.py`, `warm_cache.py`, `screen_universe.py`, `validate_universe.py`, `scan_creators.py`) and tools (`check_fills.py`, `setup_github_timer.py`, `timer_guard.py`) |
+| `.github/workflows/` | The five scheduled jobs |
+| `tests/` | 1,674 tests, external calls mocked |
+| `research/` | Research program (see `research/PROGRAM.md`) |
+| `README.md`, `DEPLOY.md`, `multi_user_plan.md`, `docs/` | Long-form docs, deployment, design history |
+
+## Running and testing
+
+```
+streamlit run app/main.py      # local app (SQLite by default)
+python -m pytest -q            # full suite, no API keys needed
+```
+
+- Use test-driven development for every code change, and run the relevant tests
+  before saying anything works.
+- `tests/conftest.py` isolates the database and identity **only for tests inside
+  `tests/`**. A throwaway test anywhere else writes to the real local database
+  (`db/investment.db`). Don't put tests outside `tests/`.
+- A fake must behave like the real neighbour as measured (honour its arguments,
+  return what it really returns). Never stub a neighbour out of a runner test, and
+  never encode what you *believe* another component's contract is.
+
+## Safety rules (don't break these)
+
+1. **Production database (Supabase Postgres, via `ADMIN_DATABASE_URL`).**
+   Read-only queries are fine: use a read-only transaction and close it promptly
+   (an open transaction blocks Tane's migrations). **Never write to production
+   yourself.** For a data fix: diagnose read-only and show the numbers; write a
+   guarded script that asserts the exact rows it expects, backs up what it changes,
+   and has a preview mode (`--apply` to commit); run the preview; hand Tane the one
+   command; after he runs it, verify read-only. Data fixes stay out of git commits.
+2. **Bots.** Don't place, cancel or change orders, and don't change `bot_config`,
+   without Tane's OK. A config change touches one row through a guarded script, and
+   the matching value in `scripts/seed_bot_config.py` changes in the same code
+   commit. Reading accounts and orders from Alpaca is fine.
+3. **The repo is public.** No secrets, keys, passwords, `.env` contents, personal
+   emails or account IDs in code, commits, docs or test fixtures.
+4. **Free-tier limits.** The database is on Supabase's free plan (500 MB, read-only
+   past it), so measure the size before adding data. The Gemini key is free tier:
+   test runs and manual scans can use up the day's quota. Alpha Vantage allows 25
+   calls a day.
+5. **Schedules.** Each `cron:` line in a workflow is mirrored by a Supabase
+   `pg_cron` timer that starts the job on time; GitHub's own schedule is a backup
+   that stands down (`scripts/timer_guard.py`). After any cron change, Tane must
+   re-run `python scripts/setup_github_timer.py --apply`. Use `--status` first if
+   runs look late. The bot page's run times and the workflow crons must agree (a
+   test checks this). The pre-market run is detected from the cron that fired,
+   never from the clock.
+6. **Deploying.** The Hugging Face Space does not follow `main`. It only updates
+   when Tane runs `git push space main`.
+
+## Honesty rules
+
+- **Fail loudly or report coverage.** "No error" is not "worked". Every data pull
+  says how many rows came back and what is missing. Past bugs hid behind silence:
+  a failed lookup blanked a stock's sector and mis-scored 9% of the leaderboard.
+- **Significance uses Student's t at the effective number of independent dates**
+  (bar 2.09 for the current monthly validation), never the large-sample 1.96.
+- **Keep negative results.** Never drop a failed test quietly.
+- **Protect the warnings.** The "not statistically significant" labels, the
+  self-disabling projection and the per-factor explanations are features, not
+  clutter. Don't make a number look more certain than it is.
+- **Don't reweight the score from Tane's own holdings.** Factor signs flip on that
+  small sample; use the neutral universe.
+
+## Gotchas that have bitten before
+
+- **Three different "days".** Run dates are UTC calendar dates; equity snapshots are
+  dated by the New York trading session; order and mention timestamps are naive UTC.
+  Compare like with like.
+- **The executor buys in dollars and sells in shares.** A buy has `notional` set and
+  `qty` empty, so "`qty` is not null" means "this is a sell", not "this is a trade".
+- **A `submitted` journal row is an order, not a holding.** Orders placed after the
+  close fill at the next open.
+- **Alpaca:** history calls need an explicit end date (without one,
+  `get_portfolio_history` returns only one month), and `end` is exclusive. Read
+  positions with `alpaca_client.all_positions`, because alpaca-py can't parse
+  positions on some exchanges (TXSE).
+- **Ticker renames make paper positions vanish** from the journal's view (TCBI
+  became TXCP).
+- **An empty portfolio or validation page usually means a different signed-in
+  identity**, not missing data. The owner's data lives under their Google sign-in.
+
+## Checking that things are running
+
+- Job runs: `gh run list -R TechnologicTEC/Stock_Project` (timer runs are titled
+  `"<name> (timer <cron>)"`; backup runs that stand down are expected).
+- Bot decisions: the `bot_decisions` and `bot_equity_snapshots` tables (read-only).
+- Fill quality: `python scripts/check_fills.py`. It reads whatever `DATABASE_URL`
+  points at, which is local SQLite in `.env`, so point it at production for a real
+  check (it only reads).
+- The site: `curl https://delta247-investment-project.hf.space/_stcore/health`, and
+  compare the Space's running commit with `git log` via
+  `https://huggingface.co/api/spaces/Delta247/Investment-Project` (`sha`).
