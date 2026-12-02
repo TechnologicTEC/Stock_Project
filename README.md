@@ -29,7 +29,7 @@ list of things that didn't work.**
 
 `Python 3.11` · `Streamlit` · `SQLAlchemy 2.1 + Alembic` · `Postgres/Supabase`
 · `Hugging Face Spaces (Docker + Google OIDC)` · 11 pages · ~17,100 LOC of engine
-code · **1,674 tests** · 5 scheduled GitHub Actions
+code · **1,687 tests** · 5 scheduled GitHub Actions
 
 ---
 
@@ -55,10 +55,10 @@ code · **1,674 tests** · 5 scheduled GitHub Actions
 EDGAR XBRL · FRED · ECB · Google News RSS · GDELT via BigQuery · YouTube Data API
 + Supadata. ML: FinBERT (sentiment), Gemini (chat + ticker extraction).
 
-**Multi-user**: owner/friend/guest roles, ORM-level user scoping (what isolates
-users today — the deployed app connects as `postgres`, which bypasses RLS),
-Postgres RLS closing the Supabase auto-API, a least-privilege `NOBYPASSRLS`
-role provisioned but not yet switched on (see *Accounts* below), and a
+**Multi-user**: owner/friend/guest roles, ORM-level user scoping, Postgres RLS
+closing the Supabase auto-API, a least-privilege `NOBYPASSRLS` role
+(`copilot_app`) that the app and the scheduled jobs connect as, so RLS also
+holds the app itself to the signed-in user (see *Accounts* below), and a
 Fernet-encrypted per-user API-key vault.
 
 **Times are shown in NZ time** (the owner is in New Zealand): the top bar, the
@@ -104,7 +104,11 @@ Two findings that changed the roadmap:
   not an independent replication, and reweighting stays rejected.
 - **Two pre-registered scoring changes were tested and both failed**, one
   significantly worse. Absolute, sector-aware curves beat both cross-sectional and
-  sector-relative percentile scoring. The 2016–2021 holdout was never spent.
+  sector-relative percentile scoring. Both failed on the 2021–2026 development
+  years, so neither went on to the planned 2016–2021 holdout test. That period is
+  still not a clean test for the current score: the research plan records it as
+  looked at twice ([`research/PROGRAM.md`](research/PROGRAM.md), Section 4), so
+  for the existing six factors the only clean test left is live forward data.
   Full write-up: [`docs/scoring-experiment-plan.md`](docs/scoring-experiment-plan.md).
 
 ## What's actually hard about it
@@ -261,9 +265,10 @@ investment-platform/
 │       ├── analyst_history.py  # PIT analyst consensus from yfinance rating events
 │       ├── gdelt_client.py     # historical news tone via GDELT on BigQuery
 │       └── rss_client.py       # Google News RSS headlines (Phase 4)
-├── tests/                  # 1,674 tests, all mocked - no API keys needed to run these
+├── tests/                  # 1,687 tests, all mocked - no API keys needed to run these
 ├── scripts/
 │   ├── setup_app_role.py    # Provision the least-privilege Postgres runtime role
+│   ├── check_app_role.py    # Read-only check that the role is ready (--as-app)
 │   ├── repair_spinoffs.py   # Preview/apply spin-off price adjustments
 │   │                        #   (--prod, --apply with backup, --force for a
 │   │                        #   held-back one a person has checked)
@@ -433,11 +438,14 @@ tests.
   session variable set per transaction) on every user-owned table, and revokes
   Supabase's public API roles (`anon`/`authenticated`) so the auto-generated REST
   API can't reach your data. (The watchlist's uniqueness is per-user too, so two
-  users can each track the same ticker.) The app connects as `postgres` by
-  default, which *bypasses* RLS — so out of the box RLS is guarding the Supabase
-  API, and the app's own isolation is the ORM scoping. To make RLS enforce on the
-  app itself too, run `scripts/setup_app_role.py` and point `DATABASE_URL` at the
-  confined `copilot_app` role it creates (see the script + `multi_user_plan.md`).
+  users can each track the same ticker.) The app and the five jobs connect as
+  the confined `copilot_app` role (`scripts/setup_app_role.py` creates it), which
+  does *not* bypass RLS, so the database itself holds them to the current user;
+  only migrations and the role script use the `postgres` owner
+  (`ADMIN_DATABASE_URL`). `scripts/check_app_role.py` checks the role read-only,
+  and each job's log opens with the role it connected as. On a fresh setup that
+  hasn't made the role yet, `DATABASE_URL` can point at `postgres`; RLS then
+  guards only the Supabase API and the ORM scoping isolates users.
 - **Keys are per-user and encrypted.** Each signed-in user enters their own keys
   on the **Settings** page; they're **Fernet-encrypted at rest** with
   `APP_ENCRYPTION_KEY` (keep that in the host secret store, never in the DB or
@@ -1104,10 +1112,13 @@ scoring "improvements" that failed) is summarised at the top and written up in
 
 The replication that this section used to call the next step has been run: on
 the S&P 400 the score showed **no edge** (+0.015, t = 0.72), so the S&P 500
-result (+0.051, t = 2.15) is a large-cap finding, not a general one. What is
-still open is an untouched **period** (the 2016–2021 holdout), and the paper
-trading bots' own results, which are the first out-of-sample test of the
-ranking with real (paper) fills.
+result (+0.051, t = 2.15) is a large-cap finding, not a general one. No
+untouched **period** is left for the current score: the 2016–2021 holdout has
+been looked at twice (see [`research/PROGRAM.md`](research/PROGRAM.md),
+Section 4). What is still open is the paper trading bots' own results, which are
+the first out-of-sample test of the ranking with real (paper) fills, and any
+other live forward data. New features can still get a proper lockbox
+(PROGRAM.md, Section 6.3).
 
 **Deployment note (settled before Phase 4):** FinBERT needs ~0.5–1.5 GB RAM,
 which exceeds Streamlit Community Cloud's 1 GB free tier — so the deploy target

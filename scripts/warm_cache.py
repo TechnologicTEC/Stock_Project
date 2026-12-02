@@ -11,12 +11,13 @@ News warming needs FinBERT (`transformers` + `torch`); without them the
 headlines are still cached but with no sentiment. Set `WARM_NEWS=0` to skip news
 entirely (prices + fundamentals only).
 
-It connects via DATABASE_URL as an **admin / BYPASSRLS** Postgres role, because
-it needs to read *all* users' tickers (RLS would otherwise scope it to one) and
-write the shared caches. It never reads or writes per-user rows. Idempotent.
+It connects via DATABASE_URL, normally as the least-privilege `copilot_app` role
+(Row-Level Security applies). To find every user's tickers it reads each user's
+holdings and watchlist *as that user* (see all_tickers), so it needs no BYPASSRLS
+role. It writes only the shared caches. Idempotent.
 
 Run:
-    DATABASE_URL=<us-east-1 postgres URL> PRICE_HISTORY_SOURCE=alpaca \
+    DATABASE_URL=<copilot_app pooler URL> PRICE_HISTORY_SOURCE=alpaca \
     FINNHUB_API_KEY=... ALPACA_API_KEY=... ALPACA_SECRET_KEY=... \
     python scripts/warm_cache.py
 """
@@ -29,10 +30,11 @@ from datetime import date, timedelta
 
 sys.path.insert(0, ".")  # runnable from repo root
 
-from sqlalchemy import text  # noqa: E402
+from sqlalchemy import select, text  # noqa: E402
 
 from engine import config  # noqa: F401,E402  (loads .env if present)
-from db.session import configure, get_session  # noqa: E402
+from db.models import Holding, User, WatchlistItem  # noqa: E402
+from db.session import configure, describe_connection, get_session, using_user  # noqa: E402
 from engine import cache, news, price_history  # noqa: E402
 from engine.data_sources import finnhub_client  # noqa: E402
 
@@ -47,10 +49,22 @@ NEWS_KEEP_DAYS = news.NEWS_KEEP_DAYS
 
 
 def all_tickers() -> list[str]:
-    """Every ticker held or watched, across ALL users (needs a BYPASSRLS role)."""
+    """Every ticker held or watched, across ALL users.
+
+    Reads each user's rows as that user. Under the least-privilege role, RLS
+    shows a query only the current `app.user_id`'s rows, so one query across
+    the tables (what this used to do) silently returned nobody's tickers.
+    `users` is readable in full by that role; holdings and watchlist are not.
+    """
     with get_session() as s:
-        rows = s.execute(text("SELECT ticker FROM holdings UNION SELECT ticker FROM watchlist")).all()
-    return sorted({(r[0] or "").upper() for r in rows if r[0]})
+        user_ids = [r[0] for r in s.execute(select(User.id).order_by(User.id)).all()]
+    tickers: set[str] = set()
+    for uid in user_ids:
+        with using_user(uid), get_session() as s:
+            rows = s.execute(select(Holding.ticker).union(select(WatchlistItem.ticker))).all()
+        tickers |= {(r[0] or "").upper() for r in rows if r[0]}
+    print(f"read holdings and watchlists of {len(user_ids)} user(s)", flush=True)
+    return sorted(tickers)
 
 
 def bot_tickers(days: int = BOT_LOOKBACK_DAYS) -> list[str]:
@@ -92,7 +106,8 @@ def bot_tickers(days: int = BOT_LOOKBACK_DAYS) -> list[str]:
 
 
 def main() -> None:
-    configure()  # DATABASE_URL from env — the us-east-1 admin/postgres URL
+    configure()  # DATABASE_URL from env (the least-privilege copilot_app URL)
+    print(f"database: {describe_connection()}", flush=True)
     tickers = all_tickers()
     # Names the bot traded get PRICES ONLY. That is all check_fills needs, and
     # the full treatment (fundamentals + a FinBERT pass over the headlines) runs

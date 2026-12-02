@@ -64,7 +64,7 @@ jobs:
       - run: bash scripts/retry.sh pip install -r requirements-signals.txt
       - name: Scan creators + screen mentions
         env:
-          DATABASE_URL: ${{ secrets.WARM_DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.APP_DATABASE_URL }}   # copilot_app, the least-privilege role; creator tables are shared
           PRICE_HISTORY_SOURCE: "alpaca"   # match the app's price provider (see engine/price_history.canonical_source)
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}       # LLM extraction (dictionary fallback without it)
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}

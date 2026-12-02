@@ -182,3 +182,25 @@ def test_main_marks_the_session_done_when_it_finishes():
         warm_cache.main()
     marker = warm_cache.cache.get_value(warm_cache.cache.WARM_DONE_KEY)
     assert marker["session"] == latest_closed_session(datetime.now(timezone.utc)).isoformat()
+
+
+# --------------------------------------------------------------------------
+# all_tickers reads each user's rows as that user, so it works under the
+# least-privilege role, where RLS hides other users' rows from one query.
+# (The Postgres half of this is tests/test_app_role_postgres.py.)
+# --------------------------------------------------------------------------
+
+def test_all_tickers_unions_every_users_holdings_and_watchlist(capsys):
+    from datetime import date
+
+    from db import session as db_session
+    from engine import auth, portfolio, watchlist
+
+    for email, held, watched in (("a@example.com", "aapl", "NVDA"), ("b@example.com", "KO", "AAPL")):
+        with db_session.using_user(auth.ensure_user(email, "friend")):
+            portfolio.add_holding(held, 1, 100.0, date(2024, 1, 2))
+            watchlist.add_to_watchlist(watched)
+
+    assert warm_cache.all_tickers() == ["AAPL", "KO", "NVDA"]
+    # Coverage is printed: the bootstrap owner plus the two users above.
+    assert "read holdings and watchlists of 3 user(s)" in capsys.readouterr().out

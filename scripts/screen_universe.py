@@ -49,7 +49,7 @@ import time
 sys.path.insert(0, ".")  # runnable from repo root
 
 from engine import config  # noqa: F401,E402  (loads .env if present)
-from db.session import configure  # noqa: E402
+from db.session import configure, describe_connection  # noqa: E402
 from engine import screener, universe  # noqa: E402
 
 
@@ -119,6 +119,7 @@ def _repair(tickers: list[str], chunk: int, uni: str) -> None:
 
 def main() -> None:
     configure()  # DATABASE_URL from env
+    print(f"database: {describe_connection()}", flush=True)
     uni = _universe()
     label = universe.LABELS[uni]
 

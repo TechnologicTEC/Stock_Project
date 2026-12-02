@@ -173,6 +173,21 @@ def get_engine() -> Engine:
     return _engine  # type: ignore[return-value]
 
 
+def describe_connection() -> str:
+    """Which database, and which Postgres role, the app is connected as — in one
+    line for a job's log. The secret holding the URL can't be read back, so this
+    is how a run shows whether it used the least-privilege role (RLS applies) or
+    a role that bypasses RLS."""
+    engine = get_engine()
+    if engine.url.get_backend_name() != "postgresql":
+        return "SQLite (no row-level security)"
+    with engine.connect() as conn:
+        who, bypass = conn.execute(text(
+            "select current_user, rolbypassrls or rolsuper from pg_roles where rolname = current_user"
+        )).one()
+    return f"Postgres as {who} ({'BYPASSES row-level security' if bypass else 'row-level security applies'})"
+
+
 def init_db() -> None:
     """Create all tables that don't already exist, apply any pending lightweight
     column migrations, ensure the bootstrap owner user exists, backfill any
