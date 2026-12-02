@@ -7,7 +7,8 @@ paper-trading account), plus a limited **guest** tier. Companion to
 `investment_platform_blueprint.md` — this is the "Section 13 (multiple users)"
 path spelled out.
 
-> Status: **Phases A + B + C done; Phase A hardened on live Postgres (RLS).**
+> Status: **Phases A + B + C done; Phase A hardened on live Postgres (RLS); the
+> app and the jobs run as the least-privilege `copilot_app` role since 2 Dec 2026.**
 > - **Phase A:** `users` + `user_credentials` schema, nullable `user_id` on every
 >   user-owned table, a `current_user_id()` context with a bootstrap-owner
 >   fallback, and **centralized ORM scoping** in `db/session.py`.
@@ -19,10 +20,10 @@ path spelled out.
 >   the `users` table locked down with no policy, and the Supabase API roles
 >   (`anon`/`authenticated`) `REVOKE`d off every table. Verified end-to-end
 >   against the real DB (per-user isolation via a temp non-BYPASSRLS role; API
->   roles denied). **Note:** the app connects as `postgres`, which has
->   `BYPASSRLS`, so today RLS's active value is closing the Supabase auto-API
->   surface; the per-user policy becomes real app-level enforcement once
->   `DATABASE_URL` points at a least-privilege role (see Open questions).
+>   roles denied). **Note:** until 2 Dec 2026 the app connected as `postgres`,
+>   which has `BYPASSRLS`, so RLS only closed the Supabase auto-API surface.
+>   Since then the app and the jobs connect as `copilot_app` (below), so the
+>   per-user policy is real app-level enforcement.
 > - **Alembic (done):** migrations now manage the Postgres schema. `alembic/env.py`
 >   reads `DATABASE_URL` and targets `db.models.Base`; baseline `5d7e93f6a306`
 >   captures the full table set (incl. the composite watchlist unique). The live
@@ -40,7 +41,7 @@ path spelled out.
 >   reversible on SQLite and applied to the live DB (`alembic check` clean, live
 >   ORM insert still stamps + satisfies the constraint). `user_credentials.user_id`
 >   was already NOT NULL.
-> - **Least-privilege runtime role (provisioned + verified; flip is manual):**
+> - **Least-privilege runtime role (live since 2 Dec 2026):**
 >   `scripts/setup_app_role.py` (run as the `postgres` owner) creates a confined
 >   `copilot_app` role — NOLOGIN until `APP_DB_PASSWORD` is set, NOBYPASSRLS,
 >   DML+sequence grants only, no DDL — plus permissive `TO copilot_app` policies
@@ -50,11 +51,12 @@ path spelled out.
 >   (RLS actually bites), `WITH CHECK` blocks cross-user inserts, and auth/caches
 >   still work. `init_db`'s RLS setup is now owner-gated (`_can_manage_rls`) so it
 >   no-ops under the confined role; `alembic/env.py` prefers `ADMIN_DATABASE_URL`
->   so migrations keep DDL rights. **To actually flip the app onto it:** set
->   `APP_DB_PASSWORD` + re-run the script (enables LOGIN), set `ADMIN_DATABASE_URL`
->   to the postgres URL, and point `DATABASE_URL` at `copilot_app` (owner action —
->   needs the pooler `copilot_app.<ref>` username form).
->   **Dec 2026, code ready for the flip:** the five jobs now read
+>   so migrations keep DDL rights. **How the flip is done** (for a new deployment):
+>   set `APP_DB_PASSWORD` + re-run the script (enables LOGIN), set
+>   `ADMIN_DATABASE_URL` to the postgres URL, and point `DATABASE_URL` at
+>   `copilot_app` (owner action — needs the pooler `copilot_app.<ref>` username
+>   form).
+>   **Code for the flip (PR #1, 2 Dec 2026):** the five jobs now read
 >   `APP_DATABASE_URL` (the `copilot_app` URL) instead of `WARM_DATABASE_URL`
 >   (`postgres`). Rehearsed on a local Postgres 16 built by the same migrations
 >   and role script: everything the app and jobs do worked as `copilot_app`
@@ -63,6 +65,15 @@ path spelled out.
 >   `tests/test_app_role_postgres.py` keeps that rehearsal (opt-in,
 >   `TEST_POSTGRES_URL`), and `scripts/check_app_role.py` checks production
 >   read-only. Each job logs the role it connected as.
+>   **Flipped 2 Dec 2026:** the `APP_DATABASE_URL` GitHub secret was added and the
+>   Space's `DATABASE_URL` secret was pointed at `copilot_app`. Checked the same
+>   day: after the change the live database showed the site's session as
+>   `copilot_app` (the only `postgres` session was the read-only check itself),
+>   and every page loaded its data as the signed-in owner (holdings, wallet,
+>   watchlist, stored keys, Alpaca paper account, leaderboard, validation,
+>   creator signals, bot page). The old
+>   `WARM_DATABASE_URL` secret (the `postgres` URL) is no longer used by any job;
+>   delete it once the first jobs have run cleanly as `copilot_app`.
 > - **Phase B:** `engine/auth.py` (roles from `OWNER_EMAILS`/`FRIEND_EMAILS`
 >   allowlists, page-access policy, user upsert, guest → shared seeded demo) and
 >   `app/_auth.py`'s `gate("<page_key>")`, wired into all 9 pages. Restricted
