@@ -317,17 +317,21 @@ def _portfolio_outlook(as_of: date) -> dict:
         return {"score": None, "recommendation": None, "ic": None, "confidence": 0.0, "annual_tilt": 0.0,
                 "detail": "no holdings the Screener could score"}
 
+    from engine import universe
+
+    sp500 = set(universe.tickers("sp500"))
     scored = {r.ticker: r for r in screener.screen_tickers(list(values))}
     weighted_tilt = 0.0
     weighted_conf = 0.0
     weighted_score_num = 0.0
     scored_weight = 0.0
-    n_scored = n_backed = 0
+    n_scored = n_sp500 = n_backed = 0
+    sp500_why = ""          # why the S&P 500 holdings get no lean, when they don't
     ic = None
     for t, value in values.items():
         r = scored.get(t)
         score = r.overall_score if r else None
-        conf, t_ic, _why = outlook_evidence(t)
+        conf, t_ic, why = outlook_evidence(t)
         ic = ic if t_ic is None else t_ic
         w = value / total
         weighted_tilt += outlook_annual_tilt(score, conf) * w
@@ -337,14 +341,32 @@ def _portfolio_outlook(as_of: date) -> dict:
             scored_weight += value
             n_scored += 1
             n_backed += conf > 0
+            if t.upper() in sp500:
+                n_sp500 += 1
+                sp500_why = sp500_why or why
 
     avg_score = (weighted_score_num / scored_weight) if scored_weight else None
     return {
         "score": avg_score, "recommendation": None, "ic": ic,
         "confidence": weighted_conf, "annual_tilt": weighted_tilt,
-        "detail": (f"value-weighted blend of {n_scored} scored holding(s), {n_backed} of them "
-                   "S&P 500 companies the measured edge applies to"),
+        "detail": _portfolio_outlook_detail(n_scored, n_sp500, n_backed, sp500_why),
     }
+
+
+def _portfolio_outlook_detail(n_scored: int, n_sp500: int, n_backed: int, sp500_why: str) -> str:
+    """Why the portfolio leans or doesn't, counting S&P 500 holdings separately
+    from the ones the edge applies to. One number for both read as "you hold no
+    S&P 500 companies" when the real reason was an insignificant validation."""
+    holdings = "holding" if n_scored == 1 else "holdings"
+    if n_backed:
+        return (f"value-weighted blend of {n_scored} scored {holdings}, {n_backed} of them "
+                "S&P 500 companies the measured edge applies to")
+    if not n_sp500:
+        return (f"none of the {n_scored} scored {holdings} is an S&P 500 company, and the score's edge "
+                "was only measured there")
+    verb, noun = ("is an", "company") if n_sp500 == 1 else ("are", "companies")
+    return (f"{n_sp500} of {n_scored} scored {holdings} {verb} S&P 500 {noun}, but "
+            f"{sp500_why or 'the measured edge does not apply to them'}")
 
 
 # --------------------------------------------------------------------------

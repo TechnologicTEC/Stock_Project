@@ -436,3 +436,46 @@ def test_project_portfolio_outlook_is_value_weighted():
     assert result.outlook_applied
     assert result.outlook_score == pytest.approx(90.0)          # 100%-weighted single holding
     assert result.applied_annual_tilt_pct == pytest.approx(11.2)
+
+
+def _project_portfolio_of(values: dict[str, float], scores: dict[str, float]):
+    """project_portfolio over holdings worth `values` (ticker -> USD), with the
+    Screener returning `scores`. Prices are flat; only the outlook is under test."""
+    holdings = [{"id": i, "ticker": t, "shares": 1.0, "cost_basis": 100.0,
+                 "purchase_date": date(2023, 1, 1), "asset_type": None}
+                for i, t in enumerate(values, start=1)]
+
+    def fake_price_series(ticker, start, end, business_days, source="yfinance"):
+        return pd.Series([100.0] * len(business_days), index=business_days)
+
+    with patch("engine.projections.portfolio.list_holdings", return_value=holdings), \
+         patch("engine.projections.portfolio.get_wallet_balance", return_value=0.0), \
+         patch("engine.projections.portfolio.get_allocation_by_ticker",
+               return_value=[{"label": t, "value": v} for t, v in values.items()]), \
+         patch("engine.projections.price_history.price_series", side_effect=fake_price_series), \
+         patch("engine.screener.screen_tickers",
+               return_value=[_screener_result(t, s) for t, s in scores.items()]):
+        return proj.project_portfolio(365, as_of=date(2024, 1, 2), apply_outlook=True)
+
+
+def test_portfolio_with_sp500_names_says_the_validation_is_why_it_stays_flat():
+    """2 Dec 2026: PLTR and VEEV were S&P 500 holdings, the validation was not
+    significant, and the page said "0 of them S&P 500 companies". The count was
+    of holdings the edge applied to, but it read as a count of S&P 500 names."""
+    _store_sp500_validation(significant=False)
+    result = _project_portfolio_of({"AAPL": 1000.0, "ASML": 1000.0}, {"AAPL": 70.0, "ASML": 60.0})
+
+    assert result.applied_annual_tilt_pct == 0.0
+    assert result.outlook_confidence == 0.0
+    assert "1 of 2 scored holdings is an S&P 500 company" in result.outlook_detail
+    assert "not statistically significant" in result.outlook_detail
+    assert "0 of them" not in result.outlook_detail
+
+
+def test_portfolio_with_no_sp500_names_says_that_is_why_it_stays_flat():
+    _store_sp500_validation(significant=True)
+    result = _project_portfolio_of({"ASML": 1000.0}, {"ASML": 80.0})
+
+    assert result.applied_annual_tilt_pct == 0.0
+    assert "none of the 1 scored holding is an S&P 500 company" in result.outlook_detail
+    assert "only measured there" in result.outlook_detail
