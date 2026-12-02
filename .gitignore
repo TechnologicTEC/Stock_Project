@@ -22,3 +22,6 @@ db/*.db-journal
 # Local preview configs can carry database URLs (one leaked the prod password,
 # committed 2 Sep 2026). Never track them.
 .claude/launch.json
+
+# The folder research/data/ is ignored
+research/data/
