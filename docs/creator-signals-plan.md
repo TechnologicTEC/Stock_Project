@@ -221,5 +221,6 @@ permitting) is dramatically better than the deterministic fallback.
 during the Phase 0 spike.)
 
 ## Cron secrets/vars
-`WARM_DATABASE_URL` (reuse — postgres/bypass), `GEMINI_API_KEY`,
+`APP_DATABASE_URL` (the least-privilege `copilot_app` URL; until Dec 2026 this
+was `WARM_DATABASE_URL`, postgres/bypass), `GEMINI_API_KEY`,
 `FINNHUB_API_KEY`, optional `YT_PROXY_URL`.

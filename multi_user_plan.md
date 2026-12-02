@@ -54,6 +54,15 @@ path spelled out.
 >   `APP_DB_PASSWORD` + re-run the script (enables LOGIN), set `ADMIN_DATABASE_URL`
 >   to the postgres URL, and point `DATABASE_URL` at `copilot_app` (owner action —
 >   needs the pooler `copilot_app.<ref>` username form).
+>   **Dec 2026, code ready for the flip:** the five jobs now read
+>   `APP_DATABASE_URL` (the `copilot_app` URL) instead of `WARM_DATABASE_URL`
+>   (`postgres`). Rehearsed on a local Postgres 16 built by the same migrations
+>   and role script: everything the app and jobs do worked as `copilot_app`
+>   except `warm_cache.all_tickers`, whose single cross-user query silently
+>   returned nothing under RLS; it now reads each user's tickers as that user.
+>   `tests/test_app_role_postgres.py` keeps that rehearsal (opt-in,
+>   `TEST_POSTGRES_URL`), and `scripts/check_app_role.py` checks production
+>   read-only. Each job logs the role it connected as.
 > - **Phase B:** `engine/auth.py` (roles from `OWNER_EMAILS`/`FRIEND_EMAILS`
 >   allowlists, page-access policy, user upsert, guest → shared seeded demo) and
 >   `app/_auth.py`'s `gate("<page_key>")`, wired into all 9 pages. Restricted

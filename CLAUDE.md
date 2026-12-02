@@ -39,7 +39,7 @@ decisions. Propose, build, measure and report honestly; don't decide for him.
 | `db/models.py`, `alembic/` | Schema and migrations |
 | `scripts/` | Job entry points (`run_bot.py`, `warm_cache.py`, `screen_universe.py`, `validate_universe.py`, `scan_creators.py`) and tools (`check_fills.py`, `setup_github_timer.py`, `timer_guard.py`) |
 | `.github/workflows/` | The five scheduled jobs |
-| `tests/` | 1,674 tests, external calls mocked |
+| `tests/` | 1,687 tests, external calls mocked (10 Postgres ones opt in via `TEST_POSTGRES_URL`) |
 | `research/` | Research program (see `research/PROGRAM.md`) |
 | `README.md`, `DEPLOY.md`, `multi_user_plan.md`, `docs/` | Long-form docs, deployment, design history |
 

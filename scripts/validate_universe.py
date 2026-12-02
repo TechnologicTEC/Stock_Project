@@ -48,7 +48,7 @@ from datetime import date, timedelta
 sys.path.insert(0, ".")  # runnable from repo root
 
 from engine import config  # noqa: F401,E402  (loads .env if present)
-from db.session import configure  # noqa: E402
+from db.session import configure, describe_connection  # noqa: E402
 from engine import screener_validation as validation, universe  # noqa: E402
 
 
@@ -76,6 +76,7 @@ def _bool_env(name: str, default: bool) -> bool:
 
 def main() -> None:
     configure()  # DATABASE_URL from env
+    print(f"database: {describe_connection()}", flush=True)
 
     name = (os.environ.get("VALIDATION_UNIVERSE") or "").strip().lower() or universe.DEFAULT
     universe.tickers(name)                     # an unknown name stops here, before any work

@@ -31,6 +31,22 @@ def test_every_pip_install_in_every_workflow_is_retried():
     assert not bare, f"install steps without the retry: {bare}"
 
 
+def test_every_job_connects_as_the_least_privilege_role():
+    """The jobs run as `copilot_app` (secret APP_DATABASE_URL), not as `postgres`
+    (WARM_DATABASE_URL), which bypasses row-level security. tests/
+    test_app_role_postgres.py shows each job's database code works as that role."""
+    urls = []
+    for path in WORKFLOWS:
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if re.match(r"\s*DATABASE_URL:", line):
+                urls.append((path.name, line.split("#")[0].strip()))
+
+    assert len(urls) == 5, f"expected one DATABASE_URL per job, found {urls}"
+    wrong = [(name, line) for name, line in urls
+             if line != "DATABASE_URL: ${{ secrets.APP_DATABASE_URL }}"]
+    assert not wrong, f"jobs not on the least-privilege role: {wrong}"
+
+
 # --------------------------------------------------------------------------
 # The script itself. Each attempt appends a line to a file, so the test counts
 # the attempts that actually ran; `fail_first` is how many of them fail.

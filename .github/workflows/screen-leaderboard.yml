@@ -118,7 +118,7 @@ jobs:
       - run: bash scripts/retry.sh pip install -r requirements-screen.txt
       - name: Screen the universe + cache its leaderboard
         env:
-          DATABASE_URL: ${{ secrets.WARM_DATABASE_URL }}   # BYPASSRLS role; leaderboard is a shared blob
+          DATABASE_URL: ${{ secrets.APP_DATABASE_URL }}   # copilot_app, the least-privilege role; leaderboard is a shared blob
           PRICE_HISTORY_SOURCE: "alpaca"   # match the app's provider (engine/price_history.canonical_source)
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
           ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}

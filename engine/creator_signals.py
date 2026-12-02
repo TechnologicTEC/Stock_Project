@@ -5,8 +5,9 @@ Phase 1: for each active creator, poll the channel feed, find videos we haven't
 seen, fetch each transcript, and store a `creator_videos` row. Extraction +
 screening (populating `video_mentions`) arrives in Phase 2.
 
-Runs as a scheduled job (scripts/scan_creators.py) against a BYPASSRLS Postgres
-role — these tables are global/shared, not per-user. Idempotent: a video is
+Runs as a scheduled job (scripts/scan_creators.py) as the least-privilege
+`copilot_app` role — these tables are global/shared, not per-user, and that role
+has an all-rows policy on them. Idempotent: a video is
 stored once (deduped by `video_id`), and transient failures (`blocked`/`error`)
 are deliberately NOT persisted so the next run retries them.
 """

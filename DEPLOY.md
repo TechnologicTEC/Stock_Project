@@ -36,7 +36,7 @@ them **secret** (not public "variable"):
 
 | Secret | Value | Notes |
 | --- | --- | --- |
-| `DATABASE_URL` | the Supabase **session pooler** URL for the `postgres` role (the same value as your local `.env` `ADMIN_DATABASE_URL` and the GitHub secret `WARM_DATABASE_URL`) | **Not** your local `.env` `DATABASE_URL` — locally that is SQLite. The Space connects as `postgres`, which bypasses RLS; per-user isolation is the ORM scoping in `db/session.py`. To enforce RLS on the app too, provision `copilot_app` (`scripts/setup_app_role.py`) and use its pooler URL (`copilot_app.<ref>`) here instead — see README *Accounts*. HF runs no migrations, so it does **not** need `ADMIN_DATABASE_URL`. |
+| `DATABASE_URL` | the Supabase **session pooler** URL for the least-privilege `copilot_app` role (username `copilot_app.<project-ref>`; the same value as the GitHub secret `APP_DATABASE_URL`) | **Not** your local `.env` `DATABASE_URL` — locally that is SQLite. `copilot_app` does not bypass RLS, so the database holds the app to the signed-in user as well as the ORM scoping in `db/session.py`. Check the role first with `python scripts/check_app_role.py --as-app`. HF runs no migrations, so it does **not** need `ADMIN_DATABASE_URL`. To roll back, paste the `postgres` URL here again. |
 | `APP_ENCRYPTION_KEY` | **copy verbatim from your local `.env`** | MUST match everywhere that shares this DB, or stored user keys can't be decrypted. |
 | `FINNHUB_API_KEY` | your Finnhub key | Powers most pages; without it the deployed app shows little data. |
 | `FRED_API_KEY` | your FRED key | Sharpe ratio / risk-free rate. |

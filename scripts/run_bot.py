@@ -30,7 +30,7 @@ _PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(_PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(_PROJECT_ROOT))
 
-from db.session import init_db                                  # noqa: E402
+from db.session import describe_connection, init_db              # noqa: E402
 from engine.bot import accounts, executor, journal, risk        # noqa: E402
 from engine.bot import strategies                               # noqa: E402
 from engine.time_utils import CLOSE_UTC_HOUR, latest_closed_session  # noqa: E402,F401
@@ -361,6 +361,7 @@ def run(strategy: str, *, dry_run: bool = False, pre_market: bool = False,
     provisional after-hours reading with the real 4pm value.
     """
     init_db()
+    print(f"database: {describe_connection()}", flush=True)
     run_id = journal.new_run_id()
     now = now or datetime.now(timezone.utc)
     today = date_.today()

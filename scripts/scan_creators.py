@@ -4,8 +4,9 @@ Actions — see .github/workflows/creator-signals.yml). For each active creator 
 polls the YouTube feed, transcribes new videos, extracts the stocks discussed,
 screens them, and stores the results.
 
-Connects via DATABASE_URL as an admin / BYPASSRLS Postgres role — the creator
-tables are global/shared, not per-user. Idempotent (videos are deduped).
+Connects via DATABASE_URL as the least-privilege `copilot_app` role; the creator
+tables are global/shared, not per-user, and that role has an all-rows policy on
+them. Idempotent (videos are deduped).
 
 Run:
     DATABASE_URL=<postgres URL> PRICE_HISTORY_SOURCE=alpaca GEMINI_API_KEY=... \
@@ -22,7 +23,7 @@ sys.path.insert(0, ".")  # runnable from repo root
 
 from engine import config  # noqa: F401,E402  (loads .env if present)
 from db.models import Base  # noqa: E402
-from db.session import configure, get_engine  # noqa: E402
+from db.session import configure, describe_connection, get_engine  # noqa: E402
 from engine import creator_signals, mailer  # noqa: E402
 from engine.data_sources import supadata_client, youtube_data_api  # noqa: E402
 
@@ -42,6 +43,7 @@ def main() -> None:
     # INFO so engine warnings (e.g. "Supadata … failed — falling back") reach the log.
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
     configure()  # DATABASE_URL from env
+    print(f"database: {describe_connection()}", flush=True)
     Base.metadata.create_all(get_engine())  # ensure the creator tables exist (idempotent)
     print(_providers(), flush=True)
     print("scanning creators for new videos...", flush=True)
