@@ -26,7 +26,10 @@ OWNER, FRIEND, GUEST = "owner", "friend", "guest"
 GUEST_EMAIL = "guest@localhost"
 
 # Pages a guest may open (keys match the gate() call in each page).
-GUEST_PAGES = {"main", "portfolio", "health", "backtest", "chat"}
+# screener, validation and bot were added on 3 Dec 2026 as READ-ONLY views: a
+# guest sees what a scheduled job already stored there and nothing else. Each of
+# those pages hides its run and save controls when db.session.is_read_only().
+GUEST_PAGES = {"main", "portfolio", "health", "backtest", "chat", "screener", "validation", "bot"}
 
 
 @dataclass

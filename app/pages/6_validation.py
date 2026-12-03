@@ -17,14 +17,14 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from app import _theme
-from app._auth import count_action, gate
+from app._auth import count_action, demo_banner, gate
 from db.session import init_db
 from engine import portfolio, projections, screener_validation as validation, watchlist
 
 st.set_page_config(page_title="Screener Validation — Investment Co-Pilot", page_icon="📊", layout="wide")
 _theme.apply()
 init_db()
-gate("validation")  # restricted: guests are stopped here (Phase B)
+gate("validation")  # open to the guest demo since 3 Dec 2026, read-only (see demo_banner)
 
 _theme.page_header("Screener Validation", eyebrow="Research")
 st.caption(
@@ -49,6 +49,161 @@ with st.expander("ℹ️ What this checks (and its limits)", expanded=False):
         "The **information coefficient** below is a rank correlation from **−1 to +1** — above 0 means "
         "higher scores tended to precede higher returns; 0 means no relationship."
     )
+
+# What the research audit found about the stored index result. Shown above it to
+# every viewer until the corrected test replaces it (Tane, 3 Dec 2026).
+AUDIT_NOTE = ("A research audit (Dec 2026) found this result overstated by survivorship bias and a market-cap "
+              "error. On corrected data the edge is smaller and not statistically significant. A corrected test "
+              "is being built.")
+
+
+def _index_validation(expanded: bool) -> None:
+    """The stored S&P 500 run. Reads a stored result only: no outside call."""
+    with st.expander("🌍 Validate across the S&P 500 — does the score rank stocks?", expanded=expanded):
+        uni = validation.load_universe_result()
+        if not uni and read_only:
+            st.info("No index validation is stored yet. The monthly job writes it; nothing can be run from here.")
+        elif not uni:
+            st.info(
+                "No universe run stored yet. Run the **Validate screener across the S&P 500** GitHub Action "
+                "(or `python scripts/validate_universe.py` locally), and the result appears here.\n\n"
+                "Why bother: the run above measures the Screener on the ~10 stocks *you already picked* — a "
+                "biased sample, and with overlapping return windows it yields only ~50 independent observations, "
+                "so every factor's error bar swallows its score. A few hundred names you didn't choose is what "
+                "makes the answer mean something."
+            )
+        else:
+            # Above the stored result, for every viewer (Tane, 3 Dec 2026).
+            st.warning(AUDIT_NOTE, icon="🔎")
+            o = uni["overall"]
+            from engine import universe as _universes
+
+            st.caption(
+                f"**{_universes.LABELS.get(uni.get('universe') or 'sp500', uni.get('universe'))}** · "
+                f"{uni['n_tickers']} tickers · {uni['n_points']} "
+                f"reconstructions · horizon {uni['horizon_days']}d, step {uni['step_days']}d · "
+                f"run {uni.get('generated_at', '—')}"
+            )
+            st.markdown(
+                "Unlike the pooled run below, this ranks names **against each other on each date** — the only "
+                "thing the Screener actually claims (\"this stock is better than that one\"), rather than mixing "
+                "it with \"is now a good time to own stocks\", which it can't know."
+            )
+
+            u1, u2, u3, u4 = st.columns(4)
+            u1.metric("Cross-sectional IC", f"{o['mean_ic']:+.3f}" if o["mean_ic"] is not None else "—",
+                      help="Average per-date rank correlation between score and the following return, across names.")
+            u2.metric("t-stat", f"{o['t_stat']:+.2f}" if o["t_stat"] is not None else "—",
+                      help="Deflated for overlapping return windows. Distinguishable from zero above "
+                           f"|t| = {uni.get('t_single', 1.96)} — Student's t at this many independent "
+                           "dates, stricter than the large-sample 1.96.")
+            u3.metric("Independent dates", f"{o['n_dates_eff']} of {o['n_dates']}",
+                      help="Sampling a return more often than its own horizon re-measures the same move, so "
+                           "the dates sampled are NOT all independent trials.")
+            u4.metric("Hit rate", f"{o['hit_rate']:.0%}" if o["hit_rate"] is not None else "—",
+                      help="Share of dates where the IC was positive. 50% is a coin flip.")
+
+            if not o.get("significant"):
+                st.warning(
+                    "**Not statistically significant.** The binding constraint is *independent time "
+                    f"periods*, not tickers: {o['n_dates']} sampled dates collapse to **{o['n_dates_eff']}** "
+                    "once overlapping windows are removed. More names sharpen each date's estimate, but only a "
+                    "longer look-back (or a shorter horizon) buys more independent periods. Not a reweighting "
+                    "mandate yet.",
+                    icon="📉",
+                )
+            elif not any(f.get("significant") for f in uni["factor_ic"].values()):
+                # The combined score clearing the bar says nothing about which factor
+                # earns it — and that is the question reweighting needs answered.
+                st.info(
+                    "**The combined score clears the bar; no single factor does.** That supports using "
+                    "the score as a whole as a faint tilt. It is not a basis for reweighting the factors: "
+                    "none of them, on its own, beats zero at the multiple-test bar in the table below.",
+                    icon="⚖️",
+                )
+
+            def _verdict_badge(f):
+                """Significance as a pill. A factor that clears the single-test bar but not the
+                multiple-comparison bar is called MARGINAL in the faint amber style —
+                that's precisely what a false positive looks like, so it must not read
+                like a win."""
+                if f.get("mean_ic") is None or not f.get("n_dates"):
+                    # Switched off for this run (analyst, sentiment): never measured,
+                    # which "NO" read as measured and failed.
+                    return _theme.badge_html("NOT TESTED", "h")
+                if f["significant"]:
+                    return _theme.badge_html("YES", "sb")
+                if f.get("significant_uncorrected"):
+                    return _theme.badge_html("MARGINAL", "faint")
+                return _theme.badge_html("NO", "h")
+
+            ordered = sorted(uni["factor_ic"].values(),
+                             key=lambda f: (f["mean_ic"] is None, -(f["mean_ic"] or 0)))
+            body = []
+            for f in ordered:
+                ic = f["mean_ic"]
+                ic_cls = "dim" if ic is None else ("up" if ic >= 0 else "down")
+                fmt = lambda v, spec: (format(v, spec) if v is not None else "—")
+                # Precomputed: Python 3.11 can't nest a same-quoted f-string inside
+                # an f-string expression (that only lands in 3.12).
+                hit = fmt(f["hit_rate"], ".0%")
+                body.append(
+                    f'<tr><td>{f["label"]}</td>'
+                    f'<td class="num {ic_cls}">{fmt(ic, "+.3f")}</td>'
+                    f'<td class="num">{fmt(f["t_stat"], "+.2f")}</td>'
+                    f'<td class="num">{fmt(f["ic_ir"], "+.2f")}</td>'
+                    f'<td class="num">{hit}</td>'
+                    f'<td>{_verdict_badge(f)}</td>'
+                    f'<td class="num dim">{f["n_dates"]}</td></tr>'
+                )
+            _theme.panel(
+                "Per-factor information coefficient",
+                '<div class="cp-scroll"><table class="cp-table"><thead><tr>'
+                '<th>Factor</th><th class="num">Mean IC</th><th class="num">t</th>'
+                '<th class="num">IC-IR</th><th class="num">Hit</th>'
+                '<th>Beats zero?</th><th class="num">Dates</th></tr></thead>'
+                f"<tbody>{''.join(body)}</tbody></table></div>",
+                tag=f"bar |t| > {uni.get('t_threshold', 1.96)}",
+            )
+            thr, n_tests = uni.get("t_threshold"), uni.get("n_tests")
+            single = uni.get("t_single", 1.96)
+            if thr:
+                # Worked out from the stored test count rather than written down: the
+                # bar is set by how many factors this run actually tested (4 when
+                # analyst and sentiment are off), and "6 factors, ~26%" was wrong then.
+                luck = 1 - 0.95 ** (n_tests or 1)
+                st.caption(
+                    f"⚖️ The bar here is **|t| > {thr}**, not the single-test {single}, because we test "
+                    f"**{n_tests} factors against the same data at once**. With {n_tests} factors there's a "
+                    f"~{luck:.0%} chance at least one clears {single} by pure luck — so reporting whichever one "
+                    f"does would be p-hacking by accident. Rows marked **MARGINAL** passed {single} but not this "
+                    "bar: that's exactly what a false positive looks like. Both bars use Student's t at "
+                    f"{o['n_dates_eff']} independent dates rather than the large-sample normal (1.96)."
+                )
+            analyst_note = (
+                "And the **analyst confidence** factor is **not included** in this run — it reconstructs "
+                "from Yahoo, which blocks the GitHub Action's datacenter IP, so it was switched off; run the "
+                "script locally with `VALIDATION_INCLUDE_ANALYST=1` to cover it."
+                if uni.get("include_analyst") is False else
+                "And if the run came from the GitHub Action, **analyst confidence will be thin** — it "
+                "reconstructs from Yahoo, which blocks datacenter IPs; run the script locally for full coverage."
+            )
+            st.caption(
+                "**IC-IR** is consistency (mean ÷ spread): a small IC that shows up every date beats a big one "
+                "that flips sign. **Read against the pooled run below — where a factor's sign flips between the "
+                "two, the personal-holdings number is the one to distrust**, because those are stocks you chose.\n\n"
+                "Caveats, honestly: the universe is **today's** index, so failed companies are missing "
+                "(survivorship bias — it inflates return *levels*, but hits every factor alike, which is why "
+                "comparing factors is still fair). It covers one macro regime. " + analyst_note
+            )
+
+
+# A guest reads the stored index result and nothing else: no ticker to pick, no
+# run button, no pooled run. Nothing below this line runs for a guest.
+read_only = demo_banner()
+if read_only:
+    _index_validation(expanded=True)
+    st.stop()
 
 # --------------------------------------------------------------------------
 # Inputs
@@ -133,139 +288,7 @@ if st.button("▶️ Run validation", type="primary"):
 # page only ever reads the stored result.
 # --------------------------------------------------------------------------
 st.divider()
-with st.expander("🌍 Validate across the S&P 500 — does the score rank stocks?", expanded=False):
-    uni = validation.load_universe_result()
-    if not uni:
-        st.info(
-            "No universe run stored yet. Run the **Validate screener across the S&P 500** GitHub Action "
-            "(or `python scripts/validate_universe.py` locally), and the result appears here.\n\n"
-            "Why bother: the run above measures the Screener on the ~10 stocks *you already picked* — a "
-            "biased sample, and with overlapping return windows it yields only ~50 independent observations, "
-            "so every factor's error bar swallows its score. A few hundred names you didn't choose is what "
-            "makes the answer mean something."
-        )
-    else:
-        o = uni["overall"]
-        from engine import universe as _universes
-
-        st.caption(
-            f"**{_universes.LABELS.get(uni.get('universe') or 'sp500', uni.get('universe'))}** · "
-            f"{uni['n_tickers']} tickers · {uni['n_points']} "
-            f"reconstructions · horizon {uni['horizon_days']}d, step {uni['step_days']}d · "
-            f"run {uni.get('generated_at', '—')}"
-        )
-        st.markdown(
-            "Unlike the pooled run below, this ranks names **against each other on each date** — the only "
-            "thing the Screener actually claims (\"this stock is better than that one\"), rather than mixing "
-            "it with \"is now a good time to own stocks\", which it can't know."
-        )
-
-        u1, u2, u3, u4 = st.columns(4)
-        u1.metric("Cross-sectional IC", f"{o['mean_ic']:+.3f}" if o["mean_ic"] is not None else "—",
-                  help="Average per-date rank correlation between score and the following return, across names.")
-        u2.metric("t-stat", f"{o['t_stat']:+.2f}" if o["t_stat"] is not None else "—",
-                  help="Deflated for overlapping return windows. Distinguishable from zero above "
-                       f"|t| = {uni.get('t_single', 1.96)} — Student's t at this many independent "
-                       "dates, stricter than the large-sample 1.96.")
-        u3.metric("Independent dates", f"{o['n_dates_eff']} of {o['n_dates']}",
-                  help="Sampling a return more often than its own horizon re-measures the same move, so "
-                       "the dates sampled are NOT all independent trials.")
-        u4.metric("Hit rate", f"{o['hit_rate']:.0%}" if o["hit_rate"] is not None else "—",
-                  help="Share of dates where the IC was positive. 50% is a coin flip.")
-
-        if not o.get("significant"):
-            st.warning(
-                "**Not statistically significant.** The binding constraint is *independent time "
-                f"periods*, not tickers: {o['n_dates']} sampled dates collapse to **{o['n_dates_eff']}** "
-                "once overlapping windows are removed. More names sharpen each date's estimate, but only a "
-                "longer look-back (or a shorter horizon) buys more independent periods. Not a reweighting "
-                "mandate yet.",
-                icon="📉",
-            )
-        elif not any(f.get("significant") for f in uni["factor_ic"].values()):
-            # The combined score clearing the bar says nothing about which factor
-            # earns it — and that is the question reweighting needs answered.
-            st.info(
-                "**The combined score clears the bar; no single factor does.** That supports using "
-                "the score as a whole as a faint tilt. It is not a basis for reweighting the factors: "
-                "none of them, on its own, beats zero at the multiple-test bar in the table below.",
-                icon="⚖️",
-            )
-
-        def _verdict_badge(f):
-            """Significance as a pill. A factor that clears the single-test bar but not the
-            multiple-comparison bar is called MARGINAL in the faint amber style —
-            that's precisely what a false positive looks like, so it must not read
-            like a win."""
-            if f.get("mean_ic") is None or not f.get("n_dates"):
-                # Switched off for this run (analyst, sentiment): never measured,
-                # which "NO" read as measured and failed.
-                return _theme.badge_html("NOT TESTED", "h")
-            if f["significant"]:
-                return _theme.badge_html("YES", "sb")
-            if f.get("significant_uncorrected"):
-                return _theme.badge_html("MARGINAL", "faint")
-            return _theme.badge_html("NO", "h")
-
-        ordered = sorted(uni["factor_ic"].values(),
-                         key=lambda f: (f["mean_ic"] is None, -(f["mean_ic"] or 0)))
-        body = []
-        for f in ordered:
-            ic = f["mean_ic"]
-            ic_cls = "dim" if ic is None else ("up" if ic >= 0 else "down")
-            fmt = lambda v, spec: (format(v, spec) if v is not None else "—")
-            # Precomputed: Python 3.11 can't nest a same-quoted f-string inside
-            # an f-string expression (that only lands in 3.12).
-            hit = fmt(f["hit_rate"], ".0%")
-            body.append(
-                f'<tr><td>{f["label"]}</td>'
-                f'<td class="num {ic_cls}">{fmt(ic, "+.3f")}</td>'
-                f'<td class="num">{fmt(f["t_stat"], "+.2f")}</td>'
-                f'<td class="num">{fmt(f["ic_ir"], "+.2f")}</td>'
-                f'<td class="num">{hit}</td>'
-                f'<td>{_verdict_badge(f)}</td>'
-                f'<td class="num dim">{f["n_dates"]}</td></tr>'
-            )
-        _theme.panel(
-            "Per-factor information coefficient",
-            '<div class="cp-scroll"><table class="cp-table"><thead><tr>'
-            '<th>Factor</th><th class="num">Mean IC</th><th class="num">t</th>'
-            '<th class="num">IC-IR</th><th class="num">Hit</th>'
-            '<th>Beats zero?</th><th class="num">Dates</th></tr></thead>'
-            f"<tbody>{''.join(body)}</tbody></table></div>",
-            tag=f"bar |t| > {uni.get('t_threshold', 1.96)}",
-        )
-        thr, n_tests = uni.get("t_threshold"), uni.get("n_tests")
-        single = uni.get("t_single", 1.96)
-        if thr:
-            # Worked out from the stored test count rather than written down: the
-            # bar is set by how many factors this run actually tested (4 when
-            # analyst and sentiment are off), and "6 factors, ~26%" was wrong then.
-            luck = 1 - 0.95 ** (n_tests or 1)
-            st.caption(
-                f"⚖️ The bar here is **|t| > {thr}**, not the single-test {single}, because we test "
-                f"**{n_tests} factors against the same data at once**. With {n_tests} factors there's a "
-                f"~{luck:.0%} chance at least one clears {single} by pure luck — so reporting whichever one "
-                f"does would be p-hacking by accident. Rows marked **MARGINAL** passed {single} but not this "
-                "bar: that's exactly what a false positive looks like. Both bars use Student's t at "
-                f"{o['n_dates_eff']} independent dates rather than the large-sample normal (1.96)."
-            )
-        analyst_note = (
-            "And the **analyst confidence** factor is **not included** in this run — it reconstructs "
-            "from Yahoo, which blocks the GitHub Action's datacenter IP, so it was switched off; run the "
-            "script locally with `VALIDATION_INCLUDE_ANALYST=1` to cover it."
-            if uni.get("include_analyst") is False else
-            "And if the run came from the GitHub Action, **analyst confidence will be thin** — it "
-            "reconstructs from Yahoo, which blocks datacenter IPs; run the script locally for full coverage."
-        )
-        st.caption(
-            "**IC-IR** is consistency (mean ÷ spread): a small IC that shows up every date beats a big one "
-            "that flips sign. **Read against the pooled run below — where a factor's sign flips between the "
-            "two, the personal-holdings number is the one to distrust**, because those are stocks you chose.\n\n"
-            "Caveats, honestly: the universe is **today's** index, so failed companies are missing "
-            "(survivorship bias — it inflates return *levels*, but hits every factor alike, which is why "
-            "comparing factors is still fair). It covers one macro regime. " + analyst_note
-        )
+_index_validation(expanded=False)
 
 # --------------------------------------------------------------------------
 # Pooled, per-factor validation (review #8) — which factors actually predict,
