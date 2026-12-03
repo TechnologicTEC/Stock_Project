@@ -192,6 +192,30 @@ def test_page_renders_the_comparison_and_a_strategy_tab():
             "Days live"} <= set(_strip(at))
 
 
+# --------------------------------------------------------------------------
+# What the SPY line is, said under the chart (Tane, 3 Dec 2026). The research
+# audit found the line starts a day after the money arrived and leaves out
+# dividends. The line itself is fixed in Phase 5; until then the page says so.
+# --------------------------------------------------------------------------
+
+SPY_LINE_NOTE = ("This SPY line is price-only and starts at the 1 Sep close. On a total-return basis from the "
+                 "31 Aug close, SPY returned -3.41% over the same period, against -2.98% shown.")
+
+
+def test_the_chart_says_what_its_spy_line_leaves_out():
+    at = _run()
+    captions = " ".join(c.value for c in at.caption)
+    assert SPY_LINE_NOTE in captions
+    assert "to 1 Dec 2026" in captions                         # the two figures are fixed; say when
+
+
+def test_the_note_is_not_shown_when_no_spy_line_is_drawn():
+    curve = [{**point, "benchmark_equity": None} for point in _curve()]
+    at = _run(curve=curve)
+    assert not at.exception
+    assert SPY_LINE_NOTE not in " ".join(c.value for c in at.caption)
+
+
 def test_the_trade_count_comes_from_the_full_history_not_the_journal_window():
     """The journal read is capped at JOURNAL_LIMIT rows; top_decile_long already
     has more than that. One trade inside the window, seven in the history: the
