@@ -279,3 +279,98 @@ def test_the_tripwire_itself_catches_a_connection(no_outside_calls):
     with pytest.raises(OSError):
         socket.create_connection(("127.0.0.1", 9), timeout=1)
     assert no_outside_calls == [("127.0.0.1", 9)]
+
+
+# --------------------------------------------------------------------------
+# Found by opening the pages on a copy of the real stored results, 3 Dec 2026:
+# the bot page looked up a holding's company name (Finnhub) and its prices
+# (Alpaca) when they were not in the cache. A guest's view must read what is
+# stored and never fetch.
+# --------------------------------------------------------------------------
+
+def _a_bot_holding_a_name_nothing_has_cached() -> None:
+    _a_running_bot()
+    journal.record(run_id="r0", strategy="golden_cross", action=journal.BUY, ticker="ZZZT",
+                   reason="Bought at launch.", status=journal.SUBMITTED, notional=9_999.0,
+                   order_id="golden_cross-2026-12-01-ZZZT-buy")
+
+
+def test_a_guest_on_the_bot_page_never_fetches_a_name_or_a_price_that_is_not_stored(guest, no_outside_calls):
+    _a_bot_holding_a_name_nothing_has_cached()
+    at = _open(BOT)
+    assert not at.exception
+    assert "ZZZT" in _text(at)                                   # the holding is shown, without its extras
+    assert no_outside_calls == []
+
+
+def _report_the_switch(page_key):
+    """A one-line page: pass the gate as the real pages do, then say what the
+    switch reads. It is read inside the page run because that is where it lives."""
+    import streamlit as st
+
+    from app._auth import gate
+    from engine import cache
+
+    gate(page_key)
+    st.text(f"stored_only={cache.is_stored_only()}")
+
+
+def _switch_on(page_key: str) -> str:
+    at = AppTest.from_function(_report_the_switch, args=(page_key,))
+    at.run(timeout=60)
+    assert not at.exception
+    return " ".join(t.value for t in at.text)
+
+
+def test_the_gate_switches_stored_only_on_for_a_guest_on_the_three_pages_and_off_elsewhere(guest):
+    for page in ("screener", "validation", "bot"):
+        assert _switch_on(page) == "stored_only=True"
+    for page in ("backtest", "chat", "health", "portfolio", "main"):     # ordinary guest pages may fetch
+        assert _switch_on(page) == "stored_only=False"
+
+
+def test_the_gate_never_switches_stored_only_on_for_an_owner():
+    for page in ("screener", "validation", "bot", "health"):
+        assert _switch_on(page) == "stored_only=False"
+
+
+def test_stored_only_serves_what_is_stored_whatever_its_age_and_never_fetches():
+    from datetime import timedelta
+
+    from db.models import ApiCache
+    from db.session import get_session
+    from engine import cache
+    from engine.time_utils import utcnow
+
+    def must_not_fetch():
+        raise AssertionError("fetched while stored-only")
+
+    assert cache.get_or_fetch("profile:OLD", 60, lambda: {"name": "Old Co"}) == {"name": "Old Co"}
+    with get_session() as session:
+        session.get(ApiCache, "profile:OLD").fetched_at = utcnow() - timedelta(days=90)
+
+    cache.set_stored_only(True)
+    try:
+        assert cache.get_or_fetch("profile:OLD", 60, must_not_fetch) == {"name": "Old Co"}   # expired, still served
+        assert cache.get_or_fetch("profile:NEVER", 60, must_not_fetch) is None               # nothing stored
+        assert cache.get_or_fetch_fundamentals("NEVER", 60, must_not_fetch) is None
+        assert cache.get_value("profile:NEVER") is None                                      # and nothing written
+    finally:
+        cache.set_stored_only(False)
+    assert cache.get_or_fetch("profile:NEVER", 60, lambda: {"name": "New Co"}) == {"name": "New Co"}
+
+
+def test_stored_only_leaves_the_price_cache_as_it_is_and_marks_no_attempt(monkeypatch):
+    from engine import cache, price_history
+
+    def must_not_fetch(*args, **kwargs):
+        raise AssertionError("fetched prices while stored-only")
+
+    monkeypatch.setattr(price_history, "_fetch_bars", must_not_fetch)
+    cache.set_stored_only(True)
+    try:
+        price_history.ensure_cached("SPY", date(2026, 11, 1), date(2026, 12, 1), "alpaca")
+        assert price_history.refresh("SPY", date(2026, 11, 1), date(2026, 12, 1), "alpaca") == 0
+    finally:
+        cache.set_stored_only(False)
+    assert cache.get_value("pricefetch:SPY:alpaca:2026-12-01") is None

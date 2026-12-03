@@ -254,6 +254,10 @@ def gate(page_key: str) -> auth.Identity:
         _render_login_and_stop()
 
     identity = auth.apply_login(_current_email())
+    # Set both ways on every page run: Streamlit reuses the script thread, so a
+    # guest's stored-only switch would otherwise follow the next viewer around.
+    from engine import cache
+    cache.set_stored_only(identity.role == auth.GUEST and page_key in auth.READ_ONLY_PAGES)
     _render_identity(identity)
 
     if not auth.can_access(identity.role, page_key):

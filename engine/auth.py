@@ -30,6 +30,9 @@ GUEST_EMAIL = "guest@localhost"
 # guest sees what a scheduled job already stored there and nothing else. Each of
 # those pages hides its run and save controls when db.session.is_read_only().
 GUEST_PAGES = {"main", "portfolio", "health", "backtest", "chat", "screener", "validation", "bot"}
+# The three a guest may only read. On these the cache is stored-only for a guest
+# (engine/cache.set_stored_only): what is stored is shown, nothing is fetched.
+READ_ONLY_PAGES = {"screener", "validation", "bot"}
 
 
 @dataclass
