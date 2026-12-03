@@ -152,7 +152,39 @@ def test_screener_page_shows_validation_track_record_when_available():
         at2.run(timeout=30)
         next(b for b in at2.button if "Run screener" in b.label).click()
         at2.run(timeout=30)
-    assert any("Not validated yet" in c.value for c in at2.caption)
+    captions = " ".join(c.value for c in at2.caption)
+    assert "No current track record for this ticker" in captions
+    assert "No single-stock check has been run on it" in captions
+    assert "Not validated yet" not in captions
+
+
+def test_screener_page_says_plainly_when_a_tickers_track_record_has_expired():
+    # 3 Dec 2026: every stored result had passed its 120 days by 22 Nov, and the
+    # page then said "Not validated yet" for tickers that had been validated.
+    from db.models import ApiCache
+    from db.session import get_session
+    from engine import projections
+    watchlist.add_to_watchlist("AAPL")
+    projections.remember_validation_ic("AAPL", 0.20, n=18, as_of=date(2026, 7, 25))
+    with get_session() as session:
+        row = session.get(ApiCache, projections._validation_ic_cache_key("AAPL"))
+        row.fetched_at = row.fetched_at - timedelta(days=131)
+    raw = {"AAPL": _raw("AAPL", pe=15.0)}
+
+    with patch("engine.screener._gather_raw_data", side_effect=lambda t: raw[t]):
+        at = AppTest.from_file(PAGE_PATH)
+        at.run(timeout=30)
+        _pick(at).set_value(["AAPL"])
+        at.run(timeout=30)
+        next(b for b in at.button if "Run screener" in b.label).click()
+        at.run(timeout=30)
+
+    assert not at.exception
+    captions = " ".join(c.value for c in at.caption)
+    assert "No current track record for this ticker" in captions
+    assert "last single-stock check was run on 25 Jul 2026" in captions
+    assert "Not validated yet" not in captions
+    assert "Track record:" not in " ".join(m.value for m in at.markdown)   # the expired number is not shown
 
 
 def test_leaderboard_shows_empty_prompt_when_no_run_stored():
