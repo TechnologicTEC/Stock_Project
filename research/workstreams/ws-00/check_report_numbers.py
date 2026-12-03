@@ -524,6 +524,23 @@ labels7 = Counter(v[0] for v in rows7.values())
 demo7 = Counter(v[1] for v in rows7.values())
 rn = json.loads((R / "raw_numbers_parts.json").read_text(encoding="utf-8"))
 auth_text = Path("engine/auth.py").read_text(encoding="utf-8")
+# The audit read the code as it stood at its base commit. Three more pages were
+# opened to the guest demo that evening, so the audit's "five pages" is checked
+# against the audited code and today's set is checked separately.
+import ast as _ast
+import subprocess as _subprocess
+
+_AUDITED = "c6893a8"
+_FIVE = {"main", "portfolio", "health", "backtest", "chat"}
+_audited_auth = _subprocess.run(["git", "show", f"{_AUDITED}:engine/auth.py"], capture_output=True, text=True,
+                                encoding="utf-8", check=True).stdout
+
+
+def _guest_pages(source: str) -> set:
+    line = next(l for l in source.split(chr(10)) if l.startswith("GUEST_PAGES = "))
+    return set(_ast.literal_eval(line.split("=", 1)[1].strip()))
+
+
 fund = [r for r in fe["table_sizes"]["rows"] if r["table_name"] == "fundamentals_cache"][0]["bytes"]
 vic = [r for r in fe["api_cache_families"]["rows"] if r["family"] == "validation_ic"][0]
 quoted7 = [
@@ -541,7 +558,8 @@ facts7 = {
     "row 38 is MEASURE-FIRST; rows 9, 11 and 20 are CUT": rows7[38][0] == "MEASURE-FIRST" and sorted(k for k, v in rows7.items() if v[0] == "CUT") == [9, 11, 20],
     "demo value: High 7, Medium 7, Low 9, None 15": dict(demo7) == {"High": 7, "Medium": 7, "Low": 9, "None": 15},
     "the seven High rows": sorted(k for k, v in rows7.items() if v[1] == "High") == [1, 3, 4, 12, 23, 27, 28],
-    "the guest demo opens five pages": 'GUEST_PAGES = {"main", "portfolio", "health", "backtest", "chat"}' in auth_text,
+    "the guest demo opened five pages in the code as audited": _guest_pages(_audited_auth) == _FIVE,
+    "today it opens those five and the three opened on 3 Dec": _guest_pages(auth_text) == _FIVE | {"screener", "validation", "bot"},
     "raw numbers: 997 names, 157.3 and 3.4 KB a name": (rn["names"], rn["mean_kb_a_name"]["series"], rn["mean_kb_a_name"]["metric"]) == (997, 157.3, 3.4),
     "the block is 97.9%: 153.1 MB of 156.5 MB; 6 names have none": (rn["history_block_share_pct"], rn["total_mb_by_part"]["series"], rn["total_mb"], rn["names_with_no_history_block"]) == (97.9, 153.1, 156.5, 6),
     "the evidence file counts 997 names too": fe["fundamentals_cache"]["rows"][0]["n_rows"] == 997,

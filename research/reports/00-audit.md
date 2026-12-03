@@ -769,6 +769,10 @@ production by this decision, and the removals are Phase 6 work.
   - The guest demo can open five pages (Dashboard, Holdings, Health,
     Backtest, Assistant). The Screener, Validation and Trading Bot pages,
     all graded High, are closed to it. Reported, not a proposal.
+  - **That was measured on the morning of 3 Dec.** The same evening Tane had
+    those three pages opened to the guest demo, read-only (Section 15), so
+    the guest demo now opens eight pages. The grades and the "closed" notes
+    in the audit table are left as measured.
 
 (`raw_numbers_parts.py` -> `raw_numbers_parts.json`; `GUEST_PAGES` in
 `engine/auth.py`; registry `WS00-A1`, `demo_value_rule` and
