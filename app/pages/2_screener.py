@@ -98,7 +98,8 @@ def _age_days(generated) -> int | None:
 
 
 def _render_leaderboard() -> None:
-    with st.expander("🏆 Leaderboard — highest-scoring names right now", expanded=False):
+    # Open for a guest: the stored leaderboard is the whole page for them.
+    with st.expander("🏆 Leaderboard — highest-scoring names right now", expanded=read_only):
         choice = st.radio("Index", list(_LB_VIEWS), horizontal=True, key="lb_universe",
                           help="The S&P 400 is US mid-sized companies. " + _bots_line(
                               "Only the S&P 500 ranking is used by the bots.",

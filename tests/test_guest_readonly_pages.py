@@ -374,3 +374,17 @@ def test_stored_only_leaves_the_price_cache_as_it_is_and_marks_no_attempt(monkey
     finally:
         cache.set_stored_only(False)
     assert cache.get_value("pricefetch:SPY:alpaca:2026-12-01") is None
+
+
+def test_a_guests_leaderboard_is_open_because_it_is_the_whole_page_for_them(guest, no_outside_calls):
+    _store_leaderboard()
+    at = _open(SCREENER)
+    board = next(e for e in at.expander if "Leaderboard" in e.label)
+    assert board.proto.expanded is True
+
+
+def test_an_owners_leaderboard_stays_folded_as_before():
+    _store_leaderboard()
+    at = _open(SCREENER)
+    board = next(e for e in at.expander if "Leaderboard" in e.label)
+    assert board.proto.expanded is False
