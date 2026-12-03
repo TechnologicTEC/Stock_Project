@@ -1,0 +1,1390 @@
+# WS-00: Baseline autopsy. Pre-registration.
+#
+# Written 2 Dec 2026, BEFORE any Phase 0 result was computed and before any stored
+# production result was copied or read. Nothing below may be edited after its
+# result is known, except the fields under `result:` and `n_variants_tried`.
+# A change of method after the fact goes in research/CHANGELOG.md and the entry's
+# status becomes `exploratory`.
+#
+# Scope: the existing score and its four reconstructable factors only. No new
+# feature is tested here, so the Section 6.3 lockbox (new features) is not touched.
+
+workstream: ws-00
+registered_on: 2026-12-02
+registered_by: lead session (Phase 0)
+
+conventions:
+  window: >
+    The pinned five-year window of the stored S&P 500 validation result
+    (its window_start to window_end). NO score-versus-return number is computed
+    for any as-of date before window_start. 2016-2021 is treated as untouched
+    (Tane, 2 Dec 2026).
+  grids:
+    R: >
+      Reproduction grid. As the monthly job: as-of dates every 30 calendar days
+      from window_start, forward return over 91 calendar days, price-only
+      (split-adjusted close, no dividends), entry at the as-of close.
+    M: >
+      Measurement grid. First trading day of each month inside the window,
+      information as of the prior close, forward return over 21 trading days
+      (non-overlapping). Also reported at 63, 126 and 252 trading days.
+  returns: >
+    Grid R uses price-only returns, because the stored numbers do. Every new
+    measurement reports total return (dividends included) as the main figure and
+    price-only beside it. A name that stops trading inside the horizon gets its
+    return to the last traded price under a delisting rule (WS00-U4); it is never
+    carried at a stale price as 0%.
+  statistic: >
+    Per-date Spearman rank IC across names (minimum 20 names on a date), then the
+    mean over dates. t = mean / (sd / sqrt(eff)), eff = n_dates * min(step/horizon, 1).
+    Bar = two-sided 5% Student's t at eff - 1 degrees of freedom
+    (engine.screener_validation.t_critical). For a family of k factors tested
+    together the bar is bonferroni_t_threshold(k, df). Never 1.96.
+  paired_test: >
+    For any A-versus-B comparison: d(date) = IC_A(date) - IC_B(date) on the same
+    dates and the same names unless the comparison is about the names; then
+    t = mean(d) / (sd(d) / sqrt(eff)) against the same bar.
+  universes: >
+    U1 = S&P 500, U2 = S&P 400. Reported separately, never pooled.
+  counting: >
+    Every variant actually computed is logged in n_variants_tried, including
+    abandoned ones. The Phase 0 total goes to the program-wide test count.
+
+gates:
+  - id: WS00-G1
+    name: Research loop equals the engine's own loop
+    check: >
+      On 20 tickers (every 25th name of today's S&P 500 list) over the window on
+      grid R, research/lab0/rebuild.py and
+      engine.screener_validation.universe_walk_forward return the same set of
+      (ticker, date) points with identical overall score and identical factor
+      scores.
+    pass_if: zero differing points and zero points present in one and not the other
+    on_fail: systematic-debugging; no later step runs
+    status: tested
+    result: >
+      PASSED 2 Dec 2026. 1,220 points in both loops, 0 only in one, 0 differing.
+      Passed again after main's price fix (c6893a8) was merged into this branch.
+    report_path: research/workstreams/ws-00/results/gate1.json
+
+  - id: WS00-G2
+    name: Reproduce the stored validation
+    check: >
+      (a) From the copied wf_points, recompute summarize_universe and compare with
+      the stored universe_validation summary. (b) From a fresh rebuild on grid R
+      with today's list, price-only returns, market cap as the engine computes it.
+    pass_if: >
+      (a) identical mean IC (3 dp) and t (2 dp), since it is the same data and
+      code. (b) mean IC within 0.005 and t within 0.30 of the stored run. The
+      tolerance for (b) is set from the README's own run-to-run movement
+      (+0.051 / t 2.15 in Oct to +0.049 / t 1.99 on 1 Nov: 0.002 and 0.16).
+    on_fail: systematic-debugging; the difference is explained before any new number is reported
+    status: tested
+    result: >
+      PASSED 2 Dec 2026. (a) all 28 stored figures reproduced exactly.
+      (b) S&P 500: stored IC +0.050, t 2.05; fresh +0.0499, t 2.05 (difference
+      -0.0001, +0.00). S&P 400: stored +0.015, t 0.72; fresh +0.0148, t 0.73
+      (-0.0002, +0.01).
+    report_path: research/workstreams/ws-00/results/gate2a.json, gate2b_sp500.json, gate2b_sp400.json
+
+questions:
+  - id: WS00-S1
+    name: Stock-split look-ahead in historical market cap
+    hypothesis: >
+      engine/screener_history.py:146 multiplies a split-adjusted close by shares
+      as originally reported. Before a later split this understates market cap,
+      and so P/E, P/B and P/S, by the split ratio. Stocks that later split had
+      mostly risen, so the error leaks future returns into valuation.
+    correction_fixed_in_advance: >
+      market_cap(ticker, as_of) = raw close on as_of (no split or dividend
+      adjustment) x the share count the engine already uses (latest shares fact
+      filed on or before as_of). If one or more splits took effect after that
+      share count's own date (its period `end`) and on or before as_of, the count
+      is multiplied by those split ratios, because the split was public on as_of.
+      Such rows are flagged and counted. Sensitivity, reported beside it and
+      never chosen between by result: the same using the fact's `filed` date as
+      the share count's date.
+    predicted_sign: >
+      IC(as engine) - IC(corrected) > 0 for valuation and for the composite, in
+      both universes. Size unknown.
+    statistics:
+      - share of ticker-dates where the as-engine and corrected market caps differ, by year and universe
+      - count of flagged rows (split between share-count date and as_of)
+      - paired per-date difference in IC, valuation and composite, grids R and M
+      - valuation IC on unaffected ticker-dates only
+    decision_rule: >
+      The corrected market cap becomes the baseline whatever the test says: it is
+      right on accounting grounds. The test says how much of the published
+      valuation result was the error. Both versions are always shown.
+    status: tested (grids R and M, sets A and D)
+    n_variants_tried: 2
+    variants: >
+      (1) share count dated by its period end (the registered rule). (2) dated by
+      its filing day (the registered sensitivity). Run twice with identical
+      figures; the second run only added counts of how old each input is.
+    result: >
+      2 Dec 2026. Prediction confirmed in all eight cells: engine minus corrected
+      is positive for valuation and for the composite, in both universes and
+      both sets, each beyond the 2.09 bar.
+      89 splits in 77 of 1,154 names (76 forward, 13 reverse), read off the ratio
+      of raw to split-adjusted closes. Against Alpaca's own list for today's 900
+      names: 80 listed, 80 read, 78 in both; the 2 listed only are before the
+      price window, the 2 read only are real splits listed under an old ticker.
+      Name-dates where the two market caps differ by 0.2% or more:
+      S&P 500 A 1,706 of 23,362 (7.3%; 12.1% in 2021 falling to 3.2% in 2026),
+      D 1,449 of 23,656 (6.1%); S&P 400 A 713 of 19,379 (3.7%), D 528 of 19,511
+      (2.7%). Of the S&P 500 A rows: 1,426 have a split after the as-of date,
+      195 a split between the share count's date and the as-of date (flagged;
+      count scaled by the ratio), 127 neither (prices the engine scales for a
+      later spin-off: CTVA, SPGI, APTV).
+      IC, engine then corrected, with the paired difference (t):
+      S&P 500 A composite +0.0499 (2.05), +0.0434 (1.85), +0.0065 (2.22);
+      valuation +0.0772 (3.11), +0.0553 (1.86), +0.0219 (2.38).
+      S&P 500 D composite +0.0478 (1.92), +0.0407 (1.69), +0.0071 (2.72);
+      valuation +0.0552 (2.10), +0.0326 (1.05), +0.0227 (2.78).
+      S&P 400 A composite +0.0148 (0.73), +0.0119 (0.59), +0.0030 (2.55);
+      valuation +0.0551 (2.47), +0.0473 (1.99), +0.0077 (2.38).
+      S&P 400 D composite +0.0468 (2.47), +0.0439 (2.33), +0.0029 (3.16);
+      valuation +0.0490 (2.02), +0.0402 (1.57), +0.0088 (2.81).
+      Filing-day sensitivity: every IC within 0.0003 of the above.
+      Valuation IC on unaffected name-dates only (engine scores): S&P 500 A
+      +0.0593 (2.09), D +0.0389 (1.31); S&P 400 A +0.0501 (2.11), D +0.0419 (1.65).
+      Mechanism, S&P 500 A: on rows where the engine's cap was too low the
+      valuation score averaged 73.7 as the engine computed it and 37.7
+      corrected, and those rows returned +7.1% per 91 days against +2.8% for
+      unaffected rows.
+      Top fifth by score minus the universe, S&P 500: A +1.58 to +1.22, D +1.35
+      to +1.00. S&P 400 D +1.46 to +1.37.
+    report_path: research/workstreams/ws-00/results/s1_split_test.json, s1_splits_crosscheck.json
+    result_grid_M: >
+      2 Dec 2026. Grid M, 21 trading days, total return, set D, engine minus
+      corrected paired (t): S&P 500 composite +0.0036 (2.02), valuation +0.0116
+      (2.12). S&P 400 composite +0.0017 (3.19), valuation +0.0053 (2.49). Sign
+      as predicted in all four. 2,636 name-dates on the 62 month-ends differ.
+      Both corrections together, platform minus baseline: S&P 500 valuation
+      +0.0215 (t 2.75), composite +0.0017 (0.56); S&P 400 composite -0.0168
+      (-3.10), valuation +0.0071 (1.16).
+    report_path_grid_M: research/workstreams/ws-00/results/factor_tables.json
+
+  - id: WS00-S2
+    name: EPS growth measured across a split
+    hypothesis: >
+      EPS growth compares trailing EPS as first filed with trailing EPS a year
+      earlier as first filed. Across a split the earlier figure is on the old
+      share basis, so growth reads far too low for about a year.
+    correction_fixed_in_advance: divide the earlier EPS by the ratio of any split effective between the two periods
+    predicted_sign: none (this is an error, not look-ahead)
+    statistics:
+      - count and share of ticker-dates affected, by year and universe
+      - paired per-date difference in growth-factor IC, as engine minus corrected
+    status: tested (count, and the paired test on the monthly grid)
+    n_variants_tried: 1
+    result_count: >
+      2 Dec 2026 (no return read). Name-dates whose EPS growth uses eight
+      quarters filed on both sides of a split: S&P 500 A 1,139 of 28,667 (4.0%),
+      D 1,074 of 29,596 (3.6%); S&P 400 A 320 of 22,435 (1.4%), D 374 of 23,434
+      (1.6%).
+    report_path: research/workstreams/ws-00/results/s1_split_test.json
+    result_step4: >
+      2 Dec 2026, paired test. Monthly grid, 21 trading days, total return, baseline,
+      60 months. 76 names had a split; the corrected EPS growth changes the score
+      on 916 S&P 500 name-dates and 185 S&P 400 (by 7 points on average). Growth
+      factor IC, corrected minus as engine: S&P 500 +0.0012 (t 0.83), S&P 400
+      +0.0002 (t 0.28). Composite +0.0005 (0.57) and +0.0003 (0.61). The error is
+      real and too rare to move the measurement.
+    report_path_step4: research/workstreams/ws-00/results/step4_rescored.json
+
+  - id: WS00-S3
+    name: Trailing-12-month sums that skip a quarter
+    hypothesis: >
+      _ttm_sum adds the last four visible quarterly facts without checking they
+      are consecutive, and annual facts are dropped when quarterly ones exist, so
+      a filer with no three-month Q4 fact gets a "TTM" spanning more than a year.
+    statistics:
+      - share of ticker-dates whose four summed quarters are not consecutive (first-to-last period end more than 290 days apart), by universe, metric and year
+      - paired per-date difference in valuation, growth and profitability IC with Q4 derived as annual minus the other three quarters
+    predicted_sign: none
+    status: tested (count, and the paired test on the monthly grid)
+    n_variants_tried: 1
+    result_count: >
+      2 Dec 2026 (no return read). The hypothesis holds for most of the
+      universe. Share of trailing-twelve-month sums whose four quarters span more
+      than 290 days, S&P 500 A: revenue 84.0%, net income 86.4%, EPS 86.0%, gross
+      profit 65.3%. S&P 400 A: 83.0%, 83.2%, 82.5%, 71.9%. Set D is within two
+      points of each. Example: Apple's quarterly revenue facts have no
+      September quarter in any year, so its "trailing twelve months" on 1 June
+      2024 adds the March quarter of 2023 and of 2024 and leaves out the
+      September quarter of 2023.
+      Also counted, not registered (found while checking this): how old the
+      newest fact is. Share count older than 400 days on 13.3% of S&P 500 A
+      name-dates (101 names) and 14.7% of S&P 400 A (89 names); revenue older
+      than 400 days on 4.7% and 6.6%. Walmart's share count on 1 June 2024 is
+      from January 2012; JPMorgan's revenue is from September 2014. And 22% of
+      scored S&P 500 name-dates have no market cap at all (no share count
+      found), so no valuation score.
+    report_path: research/workstreams/ws-00/results/s1_split_test.json
+    result_step4: >
+      2 Dec 2026, paired test. Monthly grid, 21 trading days, total return, baseline.
+      Fourth quarters derived for 1,097 of 1,139 names (revenue: 6,811 fiscal years
+      repaired, 7,350 already complete, 1,891 that did not fit the rule). Trailing
+      sums that are not four consecutive quarters fall from 83% to 4% (revenue),
+      85% to 3% (net income), 84% to 4% (EPS), 68% to 4% (gross profit).
+      The repair changes the score on 26,202 S&P 500 name-dates and 19,871 S&P 400
+      name-dates, by 5.2 and 5.6 points on average. The IC does not move beyond
+      noise. Repaired minus as engine: S&P 500 composite -0.0037 (t -0.75),
+      valuation +0.0011 (0.83), growth -0.0064 (-0.95), profitability +0.0030
+      (1.44). S&P 400 composite +0.0014 (0.29), valuation +0.0010 (0.44), growth
+      -0.0007 (-0.11), profitability +0.0029 (1.04). Names the repair does not
+      touch score exactly as before (1,683 rows checked, 0 differing).
+    report_path_step4: research/workstreams/ws-00/results/step4_rescored.json
+
+  - id: WS00-U0
+    name: Membership tolerance (written before membership is rebuilt)
+    rule: >
+      Point-in-time membership is rebuilt per as-of date for each index, keyed on
+      SEC CIK with rename chains. Two checks per date.
+      Count check: rebuilt member count within 5 of 500 companies for the S&P 500
+      (1%), and within 12 of 400 for the S&P 400 (3%).
+      Overlap check, on at least one date per calendar year where a dated,
+      independent holdings list can be had for free: at least 98% of the
+      independent list's names are in the rebuilt list for the S&P 500, and at
+      least 95% for the S&P 400.
+      A date that fails either check is flagged and left out of the headline
+      number. It is listed in the report. If more than 20% of an index's dates in
+      the window fail, that index's survivorship-corrected result is reported as
+      "not reliable", not as a result.
+    note: >
+      Counts alone can hide two errors that cancel (a missed addition and a missed
+      removal), which is why the overlap check exists. S&P 400 data quality is
+      reported in its own section: how complete its change history is, how many
+      dates pass, and how far back it can be trusted.
+    status: tested
+    result: >
+      Count check PASSED on every date: the rebuilt lists hold exactly 500 and
+      exactly 400 companies on all 61 dates of each window (deviation 0), after 13
+      ticker aliases and 1 change the log lacked, each with its evidence
+      (aliases.csv, extra_changes.csv).
+      Overlap check NOT DONE: no dated, independent holdings list was obtained
+      for free (the iShares holdings address returned a web page, not a file, on
+      2 Dec 2026, and was not pursued). In its place, for the S&P 500 only, the
+      page's own "Date added" column was compared with the rebuilt membership:
+      99.7% agreement, and the three disagreements were resolved (one rename,
+      one missing change, one name that left and came back). The S&P 400 has no
+      such column, so its membership rests on the count check alone.
+    report_path: research/workstreams/ws-00/results/membership_stage1.json, membership_date_added_check.json
+
+  - id: WS00-U1
+    name: Survivorship, stage by stage
+    sets: >
+      A = today's list, on every date (what the platform does now).
+      B = names of today's S&P 500 and S&P 400 lists that were members on that
+          date, each placed in the index it was in on that date.
+      C = B plus past members that still trade.
+      D = C plus delisted past members with price history from a free source.
+    predicted_sign: >
+      Level returns: the equal-weight universe's mean forward return falls from A
+      to D, and so does the top-quintile return. IC: no sign predicted; the
+      literature expects levels to be hit harder than rank correlations.
+    statistics:
+      - per date, names in today's list that were not yet members, and members missing from today's list, by reason (acquired, failed, moved index, renamed)
+      - paired per-date difference in IC between consecutive sets (B-A, C-B, D-C), composite and each factor, grids R and M
+      - mean forward return of the equal-weight universe and of the top quintile for each set
+      - mean score and mean forward return of the names removed at each stage
+      - priced coverage of D, names with data over true members, by year
+    cross_with: WS00-S1 as a 2 x 2 (market cap as engine or corrected, set A or the best corrected set)
+    status: tested (grid R, all four sets; grid M and total returns, sets A and D)
+    n_variants_tried: 4
+    variants: >
+      (1) A against B on grid R with the membership as first rebuilt. (2) The same
+      after two membership corrections found by the date-added cross-check, which
+      looks at no return (WLTW/WTW alias; WestRock to Smurfit Westrock). (1)
+      differed from (2) in the third decimal. (3) The same after two more aliases
+      found by the stage 3 identity check, which reads no price (FBHS is today's
+      FBIN, GPS is today's GAP). Reported stage B numbers below are (2); (3)
+      moved the S&P 500 valuation gap A-B from +0.0097 (t 2.00) to +0.0109
+      (t 2.21) and nothing else beyond the third decimal. (4) Sets C and D, run
+      once, on membership (3).
+    result: >
+      Stage B, grid R, 61 dates, paired per date (bar 2.09).
+      S&P 500: composite A +0.0499 (t 2.05), B +0.0446 (t 1.78), A-B +0.0052
+      (t 1.18). Valuation A +0.0772 (t 3.11), B +0.0675 (t 2.60), A-B +0.0097
+      (t 2.00). Momentum A-B +0.0140 (t 1.90). Profitability A-B -0.0152 (t -1.53).
+      S&P 400: composite A +0.0148 (t 0.73), B +0.0144 (t 0.71), A-B +0.0004
+      (t 0.05). Valuation A +0.0551 (t 2.47), B +0.0696 (t 2.85), A-B -0.0146
+      (t -1.35). Momentum A +0.0206, B -0.0054, A-B +0.0261 (t 2.95).
+      Level returns fell as predicted: mean 91-day return of the equal-weight
+      universe, S&P 500 +3.03% to +2.19%, S&P 400 +4.69% to +2.94%. Today's names
+      that were not yet members returned +15.1% (S&P 500) and +13.3% (S&P 400)
+      per 91 days.
+      B is still a survivor set: it holds 91% of true S&P 500 members on average
+      (86% on the first date) and 78% of true S&P 400 members (59% on the first
+      date).
+    report_path: research/workstreams/ws-00/results/survivorship_stage2.json
+    result_stages_c_d: >
+      2 Dec 2026, grid R, 61 dates, price-only 91-day return, bar 2.09 (2.76 for
+      the four factors as a family). 254 of 256 past-member keys identified (the
+      other 2 are second share classes); bars found for all 254; no SEC filings
+      for 3 (FRC, SBNY, CADE, which file with a bank regulator). 150 still trade
+      (C), 104 are gone (D). D holds 99.0% of true S&P 500 members and 98.9% of
+      true S&P 400 members on average (lowest date 98.2% and 98.0%).
+      S&P 500, IC (t): composite A +0.0499 (2.05), B +0.0445 (1.77), C +0.0491
+      (1.95), D +0.0478 (1.92); A-D +0.0021 (t 0.34). Valuation A +0.0772 (3.11),
+      D +0.0552 (2.10); A-D +0.0220 (t 3.48). Momentum C-B +0.0127 (t 3.11).
+      S&P 400: composite A +0.0148 (0.73), B +0.0144 (0.71), C +0.0437 (2.19),
+      D +0.0468 (2.47); C-B +0.0292 (t 5.08); A-D -0.0320 (t -3.11). Valuation
+      A +0.0551 (2.47), D +0.0490 (2.02). Profitability A -0.0328, D +0.0151;
+      A-D -0.0479 (t -4.03). Momentum A +0.0206, D +0.0313.
+      Level returns fell as predicted. Equal-weight universe per 91 days:
+      S&P 500 A +3.03%, D +1.83%; S&P 400 A +4.69%, D +1.83%. Top fifth by
+      score: S&P 500 A +4.61%, D +3.18%; S&P 400 A +3.71%, D +3.28%. Top fifth
+      minus universe: S&P 500 +1.58 (A), +1.35 (D); S&P 400 -0.98 (A), +1.46 (D).
+      Names added by C (past members that still trade) returned -6.1% (S&P 500,
+      21 a date, mean score 49.2) and -6.9% (S&P 400, 53 a date, score 48.9)
+      per 91 days against +2.2% and +2.9% for B (scores 56.8 and 57.7). Names
+      added by D returned +1.4% and +2.2% (scores 53.1 and 55.1).
+      Rows where the name stopped trading inside the horizon: 79 (S&P 500) and
+      149 (S&P 400). Failures at -100% change no IC in the fourth decimal and
+      the universe return by under 0.01 points: only SIVB is scored among the
+      three, on three dates.
+      Check on the S&P 400 jump: with score and return both demeaned within the
+      three groups (B, added by C, added by D), the composite IC is +0.0162, so
+      about two thirds of the rise is between groups: the later-dropped members
+      had lower scores (momentum 40 against 54, profitability 55 against 61) and
+      much lower returns. No look-ahead in that: D is every member on the date,
+      whatever happened later.
+      Not corrected here: the split look-ahead in market cap (WS00-S1), which
+      bears on valuation. These numbers are the as-engine market cap.
+    column_c_corrected_3_dec_2026: >
+      Tane, 3 Dec 2026. Set C is "B plus past members that still trade". Four
+      past members had been counted as still trading because their saved price
+      series ran on, though each had left: HR@2022-07-21 and WRK (the series
+      carries on as the company that absorbed it), INFO and SPWR (a later
+      holder of the ticker). Taken out of C; they stay in D with their saved
+      returns. Still trading 146, gone 108 (were 150 and 104).
+      Column C, IC (t), before -> after:
+      S&P 500 composite +0.0491 (1.95) -> +0.0494 (1.95); valuation +0.0584
+      (2.23) -> +0.0587 (2.26). S&P 400 composite +0.0437 (2.19) -> +0.0427
+      (2.13); valuation +0.0495 (1.99) -> +0.0483 (1.95).
+      Names added by C: S&P 500 -6.1% and score 49.2 -> -6.2% and 49.3 (21 a
+      date both ways); S&P 400 -6.9% and 48.9 -> -6.9% and 49.0 (53 a date both
+      ways). A, B and D are unchanged. The result text above is as first
+      written. File: results/survivorship_column_c.json
+    report_path_stages_c_d: research/workstreams/ws-00/results/survivorship_stage34.json, past_members_identity.json, past_members_pull.json
+    result_grid_M: >
+      2 Dec 2026. Grid M, 21 trading days, total return, 60 months, engine
+      market cap, A minus D paired (t): S&P 500 composite -0.0019 (-0.61),
+      valuation +0.0100 (2.33). S&P 400 composite -0.0186 (-3.42), valuation
+      +0.0018 (0.31). Same direction as grid R for both headline effects.
+      Membership on the 60 month-ends: company count off by at most 1 (S&P 500,
+      one month-end) and 0 (S&P 400); tolerance 5 and 12.
+    report_path_grid_M: research/workstreams/ws-00/results/factor_tables.json, return_panel.json
+    stages_c_d_method: >
+      Written 2 Dec 2026 after stage B's result and BEFORE any price, score or
+      return was pulled for the names added here (the 10-name source test of
+      WS00-U4 looked at bar counts and last closes only).
+      Names: every key that is a member of either index on at least one grid-R
+      date and is in neither of today's lists (261 keys before identity checks).
+      Second share classes (GOOG, FOX, NWS, DISCK, UA) are not added: the company
+      is already in through its other class.
+      Identity: the SEC company number (CIK) the ticker pointed to at the time,
+      read from monthly archived copies of SEC's ticker list dated inside the
+      name's member span (45 days either side). It must be one CIK, and the SEC
+      name or a former name must share a word with the name in the change log.
+      Anything else is settled by hand and listed with its evidence. A key whose
+      CIK belongs to a name in today's lists is a rename, not a departure: it
+      becomes an alias, and stages 1 and 2 are run again (counted as a variant).
+      Prices: Alpaca daily bars asked for "as of" the name's last member date,
+      so a later rename is followed and a reused ticker is not; split-adjusted
+      by the engine's own rule. C or D: a name whose last bar is within 10
+      calendar days of the market's last bar still trades (C); otherwise it is
+      gone (D).
+      Filings: companyfacts by CIK. A name with none stays in the panel as not
+      scored and is counted.
+      Sector: the Finnhub profile where one exists (the platform's own source);
+      otherwise the sector bucket most common among today's names with the same
+      SEC industry code (4 digits, then 3, then 2), flagged. That fallback agrees
+      with the platform's bucket for 80.7% of today's 897 names when each is
+      left out in turn (measured before use).
+      Scores: research/lab0/rebuild.score_dates, the same engine functions.
+      Forward return, grid R: price-only over 91 days. The entry price must be a
+      close within 10 calendar days up to the as-of date, or the row has no
+      return. A name with no bar in the last 5 trading days of the horizon is
+      gone: return to its last traded close (WS00-U4).
+      Failure sensitivity: FRC, SBNY and SIVB, the three removals whose log
+      reason is an FDIC receivership, get -100% on any row where they are gone
+      inside the horizon. Light & Wonder (LNW) moved its listing to Australia
+      and is not a failure. Every gone-inside-the-horizon row is listed.
+      Comparisons, paired per date: C-B, D-C, A-D, composite and four factors;
+      level returns for each set; mean score and return of the names each stage
+      adds; D's scored names over true members, by year. D is the corrected set.
+      Grid M and total returns for all four sets wait for the raw and
+      dividend-adjusted bars (Step 4), and are reported there.
+
+  - id: WS00-U4
+    name: Delisted names and the delisting rule
+    rule_fixed_in_advance: >
+      A name with no traded price for more than 5 trading days before the end of
+      the horizon is treated as gone. Its forward return is the return to its
+      last traded close. Scenarios for delisted names with no free price history
+      are stated by exit type: taken over = return to the last price found or,
+      if none, the universe's return for that horizon; failure = -30% and -100%
+      as two separate scenarios. Scenario results are shown as a range, never as
+      a single figure.
+    sample_fixed_in_advance: >
+      About 12 delisted former members, 6 per index, chosen from the membership
+      rebuild by rule before any price source is tried: the 3 most recent
+      takeovers and the 3 most recent failures or distressed removals in each
+      index inside the window.
+    sources_tested: [Alpaca, yfinance, Alpha Vantage, FMP connector]
+    not_tested: Financial Datasets (account has no plan and a zero balance)
+    status: tested (price sources, 2 Dec 2026); the delisted names entered the ICs in WS00-U1 stages C and D
+    result: >
+      Sample by the rule: 10 names (the S&P 400 log has only one failure in the
+      window, so 4 of its 6 slots could be filled, not 6). Alpaca returned daily
+      history up to the last trading day for all 10. yfinance returned none
+      before removal. Alpha Vantage (3 calls, compact daily): SIVB yes (now
+      $0.006 over the counter), KVUE yes, FRC refused. FMP connector: refused
+      both names tried (plan). Alpha Vantage's delisted list (9,660 symbols)
+      does not contain FRC, SBNY, SIVB or LNW.
+    note_added_after_the_price_test: >
+      For a failure the last traded close overstates what holders got (SIVB last
+      traded at $106.04 before the halt and is $0.006 now). The registered rule
+      (return to the last traded close) is kept as the main figure, and a
+      sensitivity with failures at -100% after their last trade is reported
+      beside it. Added 2 Dec 2026 after seeing prices, before any IC with these
+      names. Logged in CHANGELOG.md.
+    report_path: research/workstreams/ws-00/results/delisted_price_test.json, delisted_sample.json
+
+  - id: WS00-F1
+    name: Each factor on its own
+    hypothesis: The composite's IC comes mostly from valuation.
+    predicted_sign: valuation positive in U1; no sign predicted for growth, profitability, momentum, or for any factor in U2
+    statistics:
+      - mean IC, t, effective dates, hit rate for valuation, growth, profitability, momentum and the composite
+      - each in U1 and U2, on grids R and M, raw and sector-neutral (score ranked and return demeaned within date x sector)
+    bar: bonferroni_t_threshold(4, df) for the four factors; the single-test bar for the composite
+    status: tested
+    n_variants_tried: 1
+    baseline: >
+      Set D (every member on the date) with the corrected market cap, total
+      returns; the platform's version (today's list, engine cap, price-only)
+      beside it. Fixed in CHANGELOG.md before the run.
+    result: >
+      2 Dec 2026. Grid M, 21 trading days, 60 non-overlapping months, bar 2.00
+      (2.58 for the four factors). IC (t), platform then baseline:
+      S&P 500 composite +0.0327 (2.09), +0.0274 (1.80); valuation +0.0407
+      (2.82), +0.0218 (1.17); growth +0.0096 (0.60), +0.0077 (0.48);
+      profitability -0.0089 (-0.88), -0.0023 (-0.20); momentum +0.0288 (1.06),
+      +0.0262 (0.94).
+      S&P 400 composite +0.0075 (0.57), +0.0226 (1.66); valuation +0.0307
+      (2.03), +0.0249 (1.48); growth -0.0084 (-0.54), +0.0016 (0.11);
+      profitability -0.0204 (-1.84), +0.0078 (0.72); momentum +0.0148 (0.66),
+      +0.0141 (0.61).
+      On the baseline nothing clears its bar on grid M. Valuation's predicted
+      positive sign holds in U1 but not beyond the bar.
+      Grid R (91 days, 20.1 effective dates, bar 2.09; 2.76 for four factors),
+      baseline, total return: S&P 500 composite +0.0366 (1.52), valuation
+      +0.0389 (1.25), growth +0.0110 (0.42), profitability -0.0123 (-0.60),
+      momentum +0.0279 (0.74). S&P 400 composite +0.0400 (2.12), valuation
+      +0.0422 (1.65), growth +0.0071 (0.35), profitability +0.0161 (0.87),
+      momentum +0.0261 (0.66).
+      Sector-neutral, baseline, grid M 21 days: S&P 500 composite +0.0176
+      (1.37), valuation +0.0133 (0.60), momentum +0.0264 (1.00). S&P 400
+      composite +0.0159 (1.30), valuation +0.0189 (0.99), momentum +0.0198
+      (0.92). No sector group was too small to rank.
+      Longer horizons (63, 126, 252 trading days): same signs, no cell beyond
+      its bar on the baseline; all in the result file.
+      Top fifth minus the universe, baseline, total return: S&P 500 +0.33 points
+      a month (grid M) and +0.93 per 91 days (grid R); S&P 400 +0.39 and +1.25.
+    report_path: research/workstreams/ws-00/results/factor_tables.json, return_panel.json
+
+  - id: WS00-F2
+    name: What each factor adds beyond the other three
+    method: >
+      Per date, regress the factor's rank on the other three factors' ranks
+      across names; the IC of the residual with the forward return.
+    predicted_sign: valuation's incremental IC positive in U1
+    status: tested
+    n_variants_tried: 1
+    result: >
+      2 Dec 2026, baseline, total return. Valuation's incremental IC is positive
+      as predicted and larger than its standalone IC: S&P 500 +0.0296 (t 2.01)
+      on grid M and +0.0476 (1.71) on grid R; S&P 400 +0.0291 (2.07) and +0.0457
+      (2.20). Against the four-factor bar (2.58 and 2.76) none clears. The other
+      three add little once valuation is in: growth +0.003 and 0.000,
+      profitability +0.004 and +0.013 (t 1.50), momentum +0.026 (1.04) and
+      +0.013 (0.62), S&P 500 then S&P 400, grid M.
+    report_path: research/workstreams/ws-00/results/factor_tables.json
+
+  - id: WS00-F3
+    name: Composite versus valuation alone
+    method: paired per-date difference, IC(composite) - IC(valuation)
+    predicted_sign: none
+    reading: >
+      A negative difference beyond the bar means the other factors dilute
+      valuation. Inside the bar means the data cannot tell them apart.
+    status: tested
+    n_variants_tried: 1
+    result: >
+      2 Dec 2026, baseline, total return. Inside the bar everywhere: the data
+      cannot tell the composite from valuation alone. Composite minus valuation:
+      S&P 500 +0.0056 (t 0.20) on grid M, -0.0023 (-0.05) on grid R; S&P 400
+      -0.0023 (-0.09) and -0.0022 (-0.06).
+    report_path: research/workstreams/ws-00/results/factor_tables.json
+
+  - id: WS00-M1
+    name: Why mid caps did not replicate
+    method: >
+      WS00-F1 for U2 beside U1 on the same dates. Coverage by factor and by
+      sector for each universe. Then both universes restricted to ticker-dates
+      with all four factors present and a real (non-default) sector.
+    reading_fixed_in_advance: >
+      If U2's composite IC on the restricted set rises to within one standard
+      error of U1's, the cause is the data. If the gap stays, the cause is the
+      market or the U1 result is partly luck; Phase 0 cannot separate those two
+      and will say so.
+    predicted_sign: none
+    status: tested
+    n_variants_tried: 1
+    result: >
+      2 Dec 2026. Monthly grid, the 58 months the two indexes share.
+      Platform version (today's lists, engine cap, price-only): S&P 500 composite
+      +0.0298 (t 1.90), S&P 400 +0.0071 (0.54); gap +0.0227 (t 1.90). Restricted
+      to name-dates with all four factors and a real sector (65% and 64% of
+      them): +0.0348 and +0.0080; gap +0.0267 (t 2.04), more than one S&P 500
+      standard error (0.016). By the reading fixed in advance the cause is not the
+      data. Coverage is the same in both: valuation 76% and 80%, growth 98% and
+      97%, profitability 99%, momentum 100%; default sector 13% and 17%.
+      Baseline (every member on the date, corrected cap, total return): S&P 500
+      +0.0244 (1.60), S&P 400 +0.0232 (1.73); gap +0.0012 (t 0.10). Restricted:
+      gap +0.0028 (t 0.22). The gap is gone.
+      So "the market differs, or luck" is superseded by a cause the registration
+      did not list: the universe. The mid caps looked different because today's
+      list leaves out the members that were later dropped (WS00-U1), not because
+      of coverage and not because the market differs.
+    report_path_step4: research/workstreams/ws-00/results/step4_panel_tests.json
+
+  - id: WS00-T1
+    name: Do the sector-adjusted thresholds help
+    method: >
+      Paired per-date difference, IC(sector-aware curves, as now) - IC(the same
+      names scored on the generic curves, every name given the default sector
+      bucket). Composite and valuation, both universes.
+    predicted_sign: sector-aware minus generic >= 0
+    status: tested
+    n_variants_tried: 1
+    result: >
+      2 Dec 2026. Monthly grid, 21 trading days, total return, baseline. The
+      prediction (sector-aware at least as good as generic) is not supported.
+      Sector-aware minus generic: S&P 500 composite -0.0041 (t -0.95), valuation
+      -0.0028 (-0.22); S&P 400 composite -0.0020 (-0.62), valuation -0.0060
+      (-0.67). All inside the bar: the data cannot show the sector thresholds
+      help, and every point estimate is slightly against them. The generic curves
+      change the score on 20,715 S&P 500 and 15,977 S&P 400 name-dates (about 4
+      points on average). Names already on the generic curves score exactly as
+      before (7,667 rows, 0 differing).
+    report_path_step4: research/workstreams/ws-00/results/step4_rescored.json
+
+  - id: WS00-C1
+    name: Calibration of the 0-100 score
+    method: >
+      Mean forward return over the equal-weight universe by label (Strong Buy 75+,
+      Buy 60-75, Hold 40-60, Sell 25-40, Strong Sell under 25) and by score
+      decile, per universe, grids R and M. Monotonic check: the number of
+      adjacent label pairs in the wrong order, and the rank correlation of label
+      order with mean excess return.
+    predicted_sign: increasing with the score in U1; flat in U2
+    status: tested
+    n_variants_tried: 1
+    result: >
+      2 Dec 2026. Mean return over the equal-weight universe, by label.
+      S&P 500, baseline, per 91 days: Strong Buy +0.87 (t 1.06), Buy +0.67 (1.87),
+      Hold -0.25 (-1.13), Sell -0.78 (-1.32), Strong Sell -1.11 (-0.56). In the
+      right order, 0 pairs wrong; deciles rank correlation +0.99; top minus bottom
+      decile +1.99 points. Per month: +0.35, +0.23, -0.11, -0.31, -0.50; 0 pairs
+      wrong. No single label is beyond its bar.
+      S&P 500, platform, per 91 days: Strong Buy +2.54 (t 2.51), Buy +0.66, Hold
+      -0.68, Sell -0.48, Strong Sell -1.50; 1 pair wrong. The corrections cut the
+      Strong Buy excess by about two thirds.
+      S&P 400, baseline, per 91 days: Strong Buy +1.78 (t 1.60), Buy +0.31, Hold
+      -0.58 (-3.06), Sell +0.44, Strong Sell -0.85; 1 pair wrong (Sell above
+      Hold); deciles +0.65. Per month: +0.64 (1.98), +0.07, -0.21, +0.26, -0.35.
+      S&P 400, platform: not readable as it stands; two badly priced names put
+      +12 points into one decile (see the CHANGELOG correction).
+      Share of name-dates by label, baseline S&P 500: Strong Buy 7%, Buy 31%, Hold
+      51%, Sell 10%, Strong Sell 1%.
+      Predicted: increasing in U1 (held), flat in U2 (not held on the baseline:
+      mostly increasing).
+    report_path_step4: research/workstreams/ws-00/results/step4_panel_tests.json
+
+  - id: WS00-B1
+    name: Blank sectors in the historical rebuild
+    method: >
+      Count names whose sector resolves to the default bucket (no profile or no
+      industry) and the ticker-dates that covers. Compare the copied wf_points
+      factor scores with a fresh rebuild that has every sector filled, and count
+      ticker-dates where valuation or profitability scores differ. Paired
+      per-date difference in IC, filled minus as stored.
+    predicted_sign: none
+    limit: whether earlier stored runs had more blank sectors cannot be recovered; those runs were overwritten
+    status: tested
+    n_variants_tried: 1
+    result: >
+      2 Dec 2026. (a) No name is blank. On the default sector because no keyword
+      matches its industry: 64 of 500 S&P 500 names and 67 of 400 S&P 400 names,
+      plus 1 S&P 400 name with no industry. The commonest unmatched industries:
+      Electrical Equipment (19 and 21 names), Professional Services, Building,
+      Road & Rail, Packaging. Including past members, 164 of 1,139 names.
+      (b) Stored S&P 500 points against the fresh rebuild: all 30,027 match one to
+      one. Valuation differs on 82 (MSFT 46, PLTR 27, DD 8, SNDK 1), momentum on
+      187, growth and profitability on none. Those are the names whose production
+      prices were wrong until the 2 Dec fix; no sector difference.
+      (c) Every sector filled from the SEC industry code: 149 of the 164 placed.
+      Filled minus baseline, monthly grid: S&P 500 composite -0.0003 (t -0.37),
+      valuation +0.0005 (0.23); S&P 400 composite +0.0003 (0.42), valuation
+      +0.0002 (0.09). No measurable effect.
+    report_path_step4: research/workstreams/ws-00/results/step4_panel_tests.json, research/workstreams/ws-00/results/step4_rescored.json
+
+  - id: WS00-L1
+    name: Today's sector labels and filing-day timing
+    method: >
+      (a) How many names can be shown to have changed sector inside the window,
+      from whatever free dated source exists; if none exists, say so.
+      (b) From SEC acceptance timestamps: the share of filings accepted after
+      16:00 New York time on their filed date, and the share of ticker-dates
+      whose newest visible filing was filed on the as-of date itself.
+    predicted_sign: none (measurement only)
+    status: tested
+    n_variants_tried: 1
+    result: >
+      2 Dec 2026. (a) No free dated source of sector labels was found; not measured.
+      (b) 23,343 annual and quarterly reports filed Jul 2021 to Nov 2026 by 1,148
+      names, with SEC's acceptance time (UTC, converted to New York). 51.2% were
+      accepted at or after 16:00 on their filing date and another 8.4% the evening
+      before it: 59.6% arrive after the close. 13.7% arrive before 09:30.
+      Name-dates whose newest visible filing is dated the as-of day itself: 662
+      of 62,993 on the 91-day grid (1.1%) and 1,564 of 61,895 on the monthly grid
+      (2.5%; month-ends are busy filing days). On the 91-day grid the engine
+      enters at that day's close, so for roughly 0.6% of name-dates it uses a
+      filing that most likely arrived after the entry. The monthly grid enters a
+      day later and is clear of it.
+    report_path_step4: research/workstreams/ws-00/results/step4_panel_tests.json
+
+  - id: WS00-R1
+    name: Price-only versus total returns
+    method: paired per-date difference, IC(total return) - IC(price-only), composite and each factor
+    predicted_sign: positive for valuation (cheaper stocks pay more dividends); under 0.005
+    status: tested
+    n_variants_tried: 1
+    result: >
+      2 Dec 2026, baseline. Sign as predicted for valuation; size slightly over
+      the predicted 0.005 on grid R. IC(total) minus IC(price-only): valuation
+      S&P 500 +0.0064 (t 5.63) on grid R and +0.0039 (6.88) on grid M; S&P 400
+      +0.0020 (1.75) and +0.0011 (1.72). Not predicted: every other factor and
+      the composite lose from dividends. Composite S&P 500 -0.0041 (-3.97) and
+      -0.0029 (-5.64); S&P 400 -0.0039 (-4.34) and -0.0025 (-3.96).
+      Mean return of the equal-weight true universe per 21 trading days:
+      S&P 500 +0.67% price-only, +0.84% total; S&P 400 +0.68% and +0.83%.
+    report_path: research/workstreams/ws-00/results/factor_tables.json
+
+  - id: WS00-H1
+    name: Why factor signs flipped on Tane's own holdings
+    method: >
+      No reweighting and no new fit on the holdings. Draw 2,000 random sets of N
+      names from the neutral universe (N = the number of holdings in the earlier
+      holdings run) and record how often each factor's IC sign differs from its
+      universe sign; repeat with draws matched to the holdings' sector mix.
+    predicted_sign: at least one of four factor signs flips in most random draws of that size
+    status: tested (random draws; the sector-matched repeat not done)
+    n_variants_tried: 1
+    result: >
+      2 Dec 2026. 2,000 draws of 10 names from today's S&P 500 list, 22 dates,
+      pooled rank correlation, seed 20261202. Share of draws in which the sign
+      differs from the whole list's: valuation 20.5%, growth 38.2%, profitability
+      29.3%, momentum 41.1%, composite 36.0%. At least one of the four flips in
+      81.5% of draws (prediction held); three or more flip in 8.0%. With 12 names:
+      79.8% and 6.6%. So a ten-stock portfolio showing three flipped signs is what
+      random stocks do about one time in twelve. It says nothing about the
+      holdings. The sector-matched repeat needs the holdings, which were not read.
+    report_path_step4: research/workstreams/ws-00/results/step4_panel_tests.json
+
+  - id: WS00-X1
+    name: How far back usable XBRL history goes
+    method: first fiscal period with a usable fact, per name and per metric, both universes; share of names with all four factors computable at each year start
+    predicted_sign: none (measurement only; sets the Phase 1 time splits)
+    status: tested
+    n_variants_tried: 1
+    result: >
+      2 Dec 2026. 1,154 names that were in an index in 2021-26 (not the members of
+      each earlier year). Share for which the engine can compute each factor on
+      1 January: 2012 valuation 48%, growth 58%, profitability 73%, all three
+      37%. 2016: 62%, 81%, 84%, 59%. 2021: 73%, 92%, 93%, 71%. 2026: 80%, 98%,
+      99%, 79%. Valuation is the short one in every year, because the engine's
+      share-count tag is missing for 19% of names (937 of 1,154 have any).
+      First period with a fact, median year: revenue 2010, net income 2009.
+      For the 2016-2021 test: on 1 Jan 2016 only 59% of these names can be given
+      all three fundamental factors, and the missing 41% are not a random sample.
+    report_path_step4: research/workstreams/ws-00/results/step4_panel_tests.json
+
+  - id: WS00-P1
+    name: How close the four-factor score is to the live six-factor score
+    method: >
+      On the saved live leaderboard: rank correlation between the six-factor
+      score and a four-factor composite of the same rows' factor scores; overlap
+      of the top 15 and top 50; names at 75 or more under each.
+    predicted_sign: none (measurement only)
+    status: tested
+    n_variants_tried: 1
+    result: >
+      2 Dec 2026, live leaderboards of 28 and 29 Nov 2026. Rank correlation between
+      the six-factor score and the four-factor composite of the same rows: 0.985
+      (S&P 500, 500 rows), 0.986 (S&P 400, 398 rows). Top 15 overlap 12 and 12.
+      Top 50 overlap 41 and 47. Top decile 41 of 50 and 37 of 39.
+      Scores of 75 or more: 11 names on six factors against 45 on four (S&P 500);
+      16 against 47 (S&P 400). The six-factor score is pulled toward the middle by
+      the sentiment and analyst scores, so a fixed cut-off of 75 picks about four
+      times as many names on four-factor scores. A four-factor backtest of the
+      Strong Buy bot must take that into account.
+    report_path_step4: research/workstreams/ws-00/results/step4_panel_tests.json
+
+  - id: WS00-A1
+    name: Feature usage audit (plan Step 5)
+    registered_on: 2026-12-03 (before any usage figure was read from production)
+    kind: >
+      An audit, not a hypothesis test. No score-versus-return number is computed.
+      It is registered so the labels are decided by rules written before the
+      evidence was seen, not fitted to it afterwards.
+    features_listed_before_measuring: >
+      Pages: Home, Holdings (with wallet, CSV import, value line), Screener
+      (on-demand screen and "save scores"), Leaderboard, Watchlist, Portfolio
+      Health, Projection, News and headline sentiment, Earnings and 8-K figures,
+      Backtesting, Validation (own tickers; pooled own tickers; whole index),
+      Paper Trading (manual orders), Assistant, Settings and key vault, Creator
+      Signals (page, pipeline, email digest), Trading Bot (page, runner, five
+      strategies). Parts of the score: sentiment factor, analyst factor, sector
+      thresholds, insider signal. Platform: sign-in, roles and guest demo; the
+      five scheduled jobs; the Supabase timer and its guard; price cache and
+      spin-off repair; each of the 14 data clients; the one-off tool scripts.
+    evidence_sources: >
+      (1) Production, read-only, counts and dates only, never row contents and
+      never an email or user id in any output: rows, distinct users, first and
+      last date for holdings, transactions, watchlist, wallet, cash_flows,
+      screener_scores, backtest_runs, user_credentials, users (last sign-in);
+      api_cache key families with row count and newest fetched_at; newest row
+      and size of price_cache, news_cache, fundamentals_cache; table sizes.
+      (2) The 2 Dec 2026 production copy for bot and creator tables.
+      (3) Job history: `gh run list` and Supabase `cron.job_run_details`.
+      (4) The code: lines, tests collected by pytest, third-party imports, which
+      other files import the module, commits touching it and how many of those
+      are fixes (subject contains fix, bug, repair, wrong, broke, hotfix or
+      revert; a rough proxy, labelled as one).
+      (5) Phase 0 findings already in the log.
+    limits_known_in_advance: >
+      There is no page-view logging. A table row proves a write, not a view. A
+      page that only reads (Health, News, Validation results, Leaderboard) leaves
+      no trace of being opened. Cache rows are written by the nightly and weekly
+      jobs as well as by people, so a fresh cache row is not proof a person
+      looked. The site has very few users, so "nobody used it" can mean "the
+      owner did not need it this month".
+    definitions: >
+      "Used recently": a row a person's action wrote on or after 3 Nov 2026 (30
+      days). "Dormant": no such row since 4 Sep 2026 (90 days), for a feature
+      that would leave one. "Core purpose" (PROGRAM.md Section 1): an
+      explainable, honest, point-in-time research platform; the explanations,
+      the "not statistically significant" labels and the self-disabling
+      projection are protected.
+    decision_rules: >
+      KEEP: on the core-purpose path, or used recently and not contradicted by a
+      Phase 0 finding.
+      MERGE: two features or modules do the same job; name both and which one
+      survives.
+      SIMPLIFY: worth keeping, but a named part of it is unvalidated, unused or
+      costs more than it returns (Phase 0 findings count here).
+      CUT (a proposal only; nothing is deleted): dormant, off the core-purpose
+      path, AND carries a running cost (a scheduled job, a quota, database
+      space, or tests and code that have needed fixes).
+      MEASURE-FIRST: no evidence either way (the feature leaves no trace), or
+      the verdict depends on research not yet done (Step 6 bot backtests, WS-10
+      for Creator Signals and FinBERT). Each one names what would settle it.
+      Protected items (warnings, per-factor explanations, self-disabling
+      projection) cannot be labelled CUT by this audit whatever the usage.
+      One label per row. Where a rule and my judgement disagree, the rule's
+      label is shown and the disagreement is written beside it.
+    priority_score: >
+      The tech-debt skill's score is reported beside each non-KEEP row:
+      (Impact + Risk) x (6 - Effort), each 1 to 5. These are judgements, shown as
+      such; only the evidence columns are measurements.
+    status: tested (audit run once; labels approved by Tane on 3 Dec 2026 with changes, see decided_3_dec_2026; nothing deleted)
+    n_variants_tried: 1
+    result: >
+      3 Dec 2026. 37 rows: KEEP 16, MEASURE-FIRST 10, SIMPLIFY 5, CUT 3, MERGE 3.
+      4 accounts, 1 active user (per-account figures were taken out before
+      publication on 3 Dec 2026; see local archive). Clear evidence of no use:
+      the manual Paper Trading page (7 orders ever, last 24 Aug 2026), saved
+      scores and saved backtest runs (0 rows each, ever), the historical
+      analyst and news-tone inputs (newest row 25 Jul 2026; news tone never run
+      in production). No trace possible for seven features (Health, News page,
+      cross-signal summary, Backtesting, Assistant, on-demand screens, bot page
+      views): MEASURE-FIRST, with a page-view counter proposed to Tane.
+      Sentiment and analyst factors: 25% of the score's weight, not validated;
+      the headline table is 61.1 MB (17% of the database). Found on the way:
+      the Screener's per-ticker track-record note expired on 22 Nov 2026 (its
+      newest input is from 25 Jul and lasts 120 days). Database 363.0 MB of
+      500 MB, unchanged since 2 Dec.
+      Rule gaps, shown in the audit: Holdings and Watchlist fall between
+      "recent" and "dormant" (labelled KEEP on judgement); the SPY harness is
+      CUT by the rules and labelled MERGE on judgement.
+      Not measured: page views; whether guest visits were real visitors; a
+      paper account other than the one the .env keys open.
+    report_path: research/workstreams/ws-00/results/feature_usage_audit.md
+    demo_value_rule: >
+      Added 3 Dec 2026 on Tane's instruction (decision 7 of the review). Unlike
+      the label rules above, it was written AFTER the usage figures were known,
+      so it is not blind to them. "Demo value" is how much a row helps a person
+      who is shown the site understand what the project is: a visitor on the
+      guest demo, or someone Tane walks through it signed in. It is a
+      judgement, not a measurement, and Tane can change any grade. One fact
+      beside it is measured from the code: whether the guest demo can open the
+      page (GUEST_PAGES in engine/auth.py: main, portfolio, health, backtest,
+      chat).
+      High: it shows one of the things that make the project what it is (the
+      explainable score, the honest validation and its warnings, the live
+      bots), or it is how a visitor gets in, or the first page they land on.
+      Medium: a visitor sees it and it works, but it is not what makes the
+      project different.
+      Low: a visitor could see it, but it adds little to a walk-through, or it
+      is empty, or it has never been used.
+      None: nothing a visitor sees (jobs, plumbing, data clients, code no page
+      reaches).
+      Use: the mid-January 2027 re-read of the page-view rows weighs this grade
+      beside the view counts. With one active user, a low count alone does not
+      show a page has no purpose.
+    decided_3_dec_2026: >
+      Tane approved the labels (decision 7 of the review), with one row added
+      and three changes.
+      (1) Row 38 added, MEASURE-FIRST: the history block inside the raw-numbers
+      table (fundamentals_cache). The table is 51.9 MB on disk, 14% of the
+      database. Sized as content the block is 157.3 KB a name against 3.4 KB of
+      current values, 97.9% of each record (raw_numbers_parts.json). No reader
+      of the block was found in engine/, app/, scripts/, research/ or tests/.
+      Counts now, 38 rows: KEEP 16, MEASURE-FIRST 11, SIMPLIFY 5, CUT 3,
+      MERGE 3.
+      (2) Row 11 (historical analyst and news-tone inputs): CUT stands, but
+      removal waits until WS-05 and WS-10 have reported, in case they reuse
+      the code.
+      (3) Row 10 (the Screener's track-record note): make it say plainly that
+      there is no current result. A separate small production change, now, on
+      its own branch, shown to Tane before merge. Where its result should come
+      from is still decided in Phase 1.
+      (4) A "demo value" column added to the audit table under the rule above:
+      High 7, Medium 7, Low 9, None 15.
+      Approved is not removed: nothing was deleted or changed in production by
+      this decision. The removals are Phase 6 work.
+      A correction made the same day: the audit said the expired note "shows
+      nothing". The track-record line shows nothing; in its place the page
+      prints a caption beginning "Not validated yet", which is wrong for the 6
+      tickers whose result was run and has expired.
+
+  - id: WS00-BT
+    name: Bot audit, simulator check and backtests (plan Step 6)
+    registered_on: >
+      2026-12-03, after reading the bot code and before any live return, fill
+      grade, replay or backtest was computed. What had been seen: the code, the
+      bot_config rows, row counts per strategy and status from the usage audit
+      (fills, blocked, errors), and PROGRAM.md's statement that all five trail
+      SPY after three months.
+    parts:
+      A_live_audit: >
+        Descriptive, no hypothesis. Per strategy, from Alpaca's own records read
+        with each strategy's paper keys (orders with fills, daily equity,
+        positions; read-only) and the 2 Dec copy of the journal:
+        (1) the rules as coded today, and the dates they changed (git log);
+        (2) decisions by status and by rail;
+        (3) return from the first funded session to the last settled one, beside
+        SPY over the SAME sessions: SPY total return (dividends in) as the main
+        figure, price-only beside it; and the bot page's own SPY line beside
+        both, with the difference explained;
+        (4) annualised volatility of daily returns, largest fall from a peak,
+        turnover (dollars traded / average equity), count of fills;
+        (5) cost of fills: for every filled order placed while the market was
+        closed, fill price against that session's official opening price (raw,
+        unadjusted daily bar), in basis points, signed so that positive is worse
+        for the bot. Median, mean, dollar-weighted mean, and the share within 1
+        basis point, per strategy and overall. Orders placed during market hours
+        are counted and reported apart, not graded against the open;
+        (6) look-ahead check per input: was every input a run used dated at or
+        before the run (leaderboard generated date, newest price bar, creator
+        mention processed time). Count of violations per input.
+      B_simulator_check: >
+        The simulator (research/lab0/bot_sim.py) calls the REAL strategies.build,
+        strategies.notes, executor.plan, executor.cushion_for, executor.fund and
+        risk.check_order. Only the broker (orders queue, fill at the next
+        session's open) and the journal (a list in the shape
+        journal.recent_decisions returns) are simulated. The code has changed
+        59 times since 1 Sep 2026 and last on 3 Nov, so today's code is not
+        expected to reproduce runs made under older rules; the check is made
+        where today's rules applied and the inputs can be recovered:
+        DECISION CHECK (one run at a time, given what the live run saw):
+          golden cross: every live run since 1 Sep 2026 (prices only);
+          top 15, Strong Buy, top decile: every live run from Sun 29 Nov
+          21:45 UTC to Wed 2 Dec 12:30 UTC, the runs that read the leaderboards
+          copied on 2 Dec. This includes December's monthly rebalance;
+          creator conviction: every live run from 4 Nov to 2 Dec 2026, with the
+          mention table as it stood at each run (rows processed by then).
+        Positions at each run are rebuilt from Alpaca's fills; equity is the
+        figure the run itself journalled where it did, else positions marked at
+        the last close plus cash.
+        TOLERANCE, decision check: the simulated orders must be the same set of
+        (ticker, side) as the journal's for that run, with each buy within $1.00
+        or 0.1% of its journalled dollars, whichever is larger, and each
+        sell-by-shares exact to 6 decimals. Every refused buy (not enough cash)
+        must match by ticker. Target: 100% of replayed runs. Any run that does
+        not match is listed and explained from the journal, or it is a simulator
+        fault to fix. Runs that cannot be replayed (an input not recoverable)
+        are counted and named, never dropped quietly.
+        PATH CHECK (many days, simulated fills): from each account's real state
+        at the close of 3 Nov 2026, simulate to 1 Dec 2026 with fills at the
+        official open and no cost, and compare each day's simulated equity with
+        Alpaca's official daily equity. TOLERANCE: median absolute daily gap at
+        most 0.10% of equity, largest at most 0.50%, per strategy. For the three
+        score strategies the path between rebalances needs no leaderboard (the
+        book is held), except Strong Buy, whose daily entries and exits depend
+        on weekly leaderboards that were overwritten; its path check is limited
+        to the days from 29 Nov, and that limit is stated.
+        A check that misses its tolerance is debugged before any backtest
+        number is reported. The tolerance is not widened after the fact.
+      C_backtests: >
+        GOLDEN CROSS. SPY, the longest free daily history (yfinance, checked
+        against Alpaca on the years both have). The signal is the bot's own
+        (engine.backtest._signal_sma_cross on split-adjusted closes); a run
+        after each close, the order fills at the next open; 95% of the account
+        invested; value tracked on total return. Cost 10 basis points a side,
+        with 0 and 20 beside it. This is a price rule, not a score result, so
+        it is not limited to the stored window.
+        TOP 15, STRONG BUY, TOP DECILE. Monthly grid M only: one run on the
+        first trading day of each month on information as of the prior close,
+        fills at that day's open. From each index's stored window start
+        (S&P 500 1 Sep 2021, S&P 400 28 Jul 2021); NO date before it. Scores are
+        the rebuilt FOUR-factor scores, so every result is labelled a proxy for
+        the live six-factor bots (WS00-P1). Runs, all counted:
+          3 strategies x 2 score versions (platform: today's list and the
+          engine's score; corrected: members on the date and the corrected
+          score) x 2 universes (S&P 500 alone, as traded Sep-Oct 2026; S&P 500
+          and S&P 400 merged by score, as traded since Nov 2026) = 12;
+          Strong Buy a second way, because 75 on four factors picks about four
+          times as many names as 75 on six (WS00-P1): the entry and exit scores
+          replaced by the four-factor scores at the same rank share that 75 and
+          70 cut on the saved live leaderboard = 4 more. Total 16.
+        A name that stops trading while held is sold at its last traded price
+        under the WS00-U4 delisting rule. Leaderboard rows are built with the
+        engine's own ranking functions. Cost: 10 basis points a side, and the
+        cost measured in part A beside it. Strong Buy can only act monthly here
+        (the live bot checks weekly scores twice a day): stated as a limit.
+        CREATOR CONVICTION. Only the mention history that exists, dated by when
+        each mention was known (processed time), today's rules, from the first
+        scanned video. Reported with its length; not treated as evidence.
+        METRICS, each run: growth per year, annualised volatility, Sharpe ratio
+        with its standard error (the formula in engine/bot/performance.py),
+        largest fall from a peak, turnover per year, cost drag per year, return
+        over SPY total return on the same dates and over the equal-weight
+        universe, and the Deflated Sharpe Ratio (Bailey and Lopez de Prado 2014)
+        with N = every run counted above for that family.
+        LIVE AGAINST BACKTEST: each bot's live return over SPY since its start,
+        placed in the spread of the backtest's returns over SPY on every rolling
+        window of the same number of sessions. "Inside the expected range" means
+        between the 5th and 95th percentile. The merged-universe, platform-score
+        run is the comparison for the score bots (it is what they trade).
+    predictions: >
+      Written before any number. (1) Fill cost: small, a few basis points
+      against the bot on average, larger for the creator bot's small names.
+      (2) Golden cross: lower growth than buying and holding SPY over the full
+      history, with a smaller largest fall; trades rarely. (3) Score bots: the
+      corrected version does no better than the platform version, in line with
+      the IC falling from t 2.05 to about 1.7-1.8 once corrected; none clears a
+      Deflated Sharpe Ratio of 0.95 against SPY. (4) Every bot's three live
+      months sit inside its backtest's 5th-to-95th percentile range, because
+      that range is wide. (5) Creator conviction: too short to say anything.
+    not_done_here: >
+      Full-history score-bot backtests (they wait for the one-time 2016-2021
+      test in Phase 1). No order is placed, cancelled or changed, and no
+      bot_config row is touched: Alpaca is read only.
+    status: tested (parts A, B and C; method details added in CHANGELOG.md before part C ran)
+    n_variants_tried: 16 score-bot runs (each at 2 cost levels), 1 golden cross (3 cost levels), 1 creator
+    result: >
+      3 Dec 2026. Read-only; no order placed or changed.
+      A. Live, 31 Aug to 1 Dec 2026 (65 sessions), SPY total return -3.41%:
+      golden cross -3.00%, Strong Buy -5.98%, top decile -6.52%, top 15 -13.43%,
+      creator -14.46%. Golden cross and the SPY harness are one Alpaca account
+      whose only order is the harness's SPY buy of 1 Sep, so golden cross has
+      never traded. 224 fills queued for the open cost +17.9 basis points on
+      average against the official open (median +2.0, dollar-weighted +16.7);
+      +7.2 when filled in the first minute, +32.0 later. Prediction 1 not held.
+      B. Simulator against the journal: golden cross 130 of 131 runs (the miss
+      is the harness's launch-day order under an older sizing rule); top 15,
+      Strong Buy, top decile 6 of 6 each, 53 orders, largest gap $0.28; creator
+      42 of 42 (no orders in its window). Path check inside tolerance for all
+      four checked (largest gap +0.271%). No run left unreplayed.
+      C. Golden cross 1993-2026 at 10 basis points: 9.21% a year against SPY's
+      10.68%, largest fall -32.3% against -55.2%, 16 round trips. Prediction 2
+      held. Score bots, 58 months to Jul 2026, SPY 13.4% a year: platform scores
+      17.2% to 25.7% a year, corrected 5.9% to 18.9%; corrected lower in all 8
+      pairs, by 8.6 points on average. Highest Deflated Sharpe Ratio 0.88
+      (platform), 0.18 (corrected); bar 0.95. Prediction 3 held. Creator, Jul to
+      Dec 2026: -10.8% against SPY's -1.9%; too short to mean anything.
+      Live against backtest: Strong Buy (34% point), top decile (9%) and golden
+      cross (87%) inside the 5th-to-95th range; top 15 at the 1% point, outside.
+      Prediction 4 not held for top 15.
+      Faults of mine found and fixed before reporting: the first ledger pull
+      missed dividends on busy accounts; the decision check read a run's own
+      order as already waiting and valued holdings at the prior close; the
+      creator backtest's price files started too late and cancelled every
+      earlier order.
+    report_path: research/workstreams/ws-00/results/bot_audit.md
+    decided_3_dec_2026: >
+      Decision 8 of Tane's review. Golden cross and the SPY harness share one
+      Alpaca paper account by design; the harness has been off since 1 Sep
+      2026. Tane: leave the account as it is. No order is placed.
+      (1) Golden cross's live result is not counted for or against its rule
+      until it places its first order of its own.
+      (2) The harness stays off. The SPY benchmark bot planned for WS-15 gets
+      its own new paper account.
+      (3) The bot page should say the position came from the launch-day test.
+      A production wording change: on the Phase 6 list, for separate approval.
+      (4) A guard in code: the harness cannot be switched on while its keys
+      are shared with an active bot. A small production change on its own
+      branch (harness-guard), shown to Tane before merge.
+      (5) Dividends were checked the same day: see dividend_check_3_dec_2026.
+    decided_3_dec_2026_decision_9: >
+      Top 15 is left running. Six possible reasons for its place outside the
+      backtest's range are recorded under phase_5_conventions
+      (top_15_outside_its_range), and the investigation is the first job of
+      Phase 5.
+    dividend_check_3_dec_2026: >
+      Read-only, 3 Dec 2026 (dividend_credit_check.py ->
+      dividend_credit_check.json). Alpaca DOES credit dividends to the paper
+      accounts: 25 payments since the bots were funded, $37.92 in all (top 15:
+      4 payments, $15.48; Strong Buy: 4, $7.48; top decile: 17, $14.96).
+      Creator: none. The account that holds SPY: none, although Alpaca's own
+      list has a SPY dividend with ex-date 18 Sep 2026, payable 30 Oct 2026,
+      $1.888834 a share. On the 13.125418 shares held that is $24.79, or 0.25
+      points on $10,000. It had not been paid 34 days after the payable date.
+      Not checked: why; whether every stock dividend owed was paid; whether
+      the creator bot was owed any.
+
+
+pre_registered_for_phase_1:
+  - id: WS00-H2016
+    name: The one-time 2016-2021 test of the existing score
+    registered_on: >
+      2026-12-03, at the end of Phase 0. NOTHING has been computed for it: no
+      score, no return and no coverage figure for any as-of date before either
+      index's stored window. It is a proposal until Tane approves it. Until the
+      run, any change to it goes in research/CHANGELOG.md with the reason.
+    approved: >
+      2026-12-03, by Tane, with the 90% gate as written and two additions made
+      at approval: the price-source test that comes first (gate 0) and the
+      comparability check with its all-four-factors secondary test. Both were
+      written here before anything was computed. Logged in CHANGELOG.md.
+    runs: >
+      In Phase 1, ONCE, by the lead session, after the Phase 1 harness has
+      reproduced the Phase 0 baseline on 2021-26 (WS00-F1) and Tane has said go.
+    seen_status: >
+      MAY HAVE BEEN SEEN. PROGRAM.md Section 4 says the 2016-2021 holdout "has
+      been looked at twice". The Step 7b search (git history on all branches,
+      the experiment log, every stored result, the scripts) found no trace of
+      any evaluation on those dates, and the only first-hand record
+      (docs/scoring-experiment-plan.md) says the holdout was never touched. The
+      search cannot prove there was none: a run from a notebook, a chat or the
+      Validation page with a custom window leaves nothing behind. Tane's answer
+      on 2 Dec 2026 was "not sure: treat as untouched".
+      Search record: research/workstreams/ws-00/results/holdout_2016_2021_search.md
+    what_a_result_may_be_called: >
+      A pass is SUPPORTING EVIDENCE. It is not a clean holdout and must not be
+      written up as one, in the report, the README or the app. Live forward
+      data (the weekly leaderboard, the bots, and the snapshot store if it is
+      built) stays the decisive test of the existing score.
+    hypothesis: >
+      The existing four-factor composite score ranks forward returns among the
+      true index members in the years before the stored validation window.
+    what_is_tested: >
+      The score exactly as the Phase 0 baseline defines it, so the two periods
+      can be read side by side: the engine's own reconstruction functions at
+      the commit the Phase 1 gate names, scoring every company that was an
+      index member on the date (set D of WS00-U1), with the market cap
+      corrected by the WS00-S1 rule (raw close x share count, count scaled
+      across a split that was already public). Four factors (valuation, growth,
+      profitability, momentum); sentiment and analyst are not reconstructable
+      and are not in it. The other input faults Phase 0 counted (the skipped
+      fourth quarter, EPS across a split, old share counts) are left as the
+      engine has them, because Phase 0's baseline left them too.
+      S&P 500 and S&P 400 are measured separately and never pooled.
+    grid_and_returns: >
+      Grid M as fixed in CHANGELOG.md (2 Dec 2026, Step 4): the score uses
+      everything public up to the last trading day of a month; entry at the
+      close of the first trading day of the next month; held 21 trading days;
+      total return (dividends included); the WS00-U4 delisting rule for a name
+      that stops trading inside the holding period.
+    dates: >
+      First as-of date: 31 Dec 2015, or the first later month-end at which the
+      gates below pass. The start is fixed by the gates, which read no return,
+      BEFORE any IC is computed.
+      Last as-of date: the last month-end whose whole 21-day holding period
+      ends before that index's stored window starts (S&P 500: 1 Sep 2021;
+      S&P 400: 28 Jul 2021). No observation may overlap the years already
+      measured.
+    gates_checked_before_any_return_is_read: >
+      (0) Price source, FIRST, before anything else is computed for this test
+      (added at approval, 3 Dec 2026). The WS00-U4 source test is repeated with
+      Alpaca only, on companies that left either index between 1 Jan 2016 and
+      31 Dec 2020. Sample fixed by the WS00-U4 rule before any price is asked
+      for: from each index's change log, the 3 most recent takeovers and the 3
+      most recent failures or distressed removals inside those five years (12
+      names if every slot can be filled; fewer is stated, as in WS00-U4).
+      A name passes when Alpaca returns daily bars that are that company's own
+      (not a later company on the same ticker) and that run to its last trading
+      day. The first bar date of each name is recorded too. The test passes
+      only if every sampled name passes.
+      If it fails: STOP. Nothing further is computed for this test. The names
+      and what came back are reported to Tane, who decides. The lead does not
+      fall back to a paid source, or to any other source, on its own.
+      RUN on 3 Dec 2026, in Phase 0, on Tane's instruction (CHANGELOG.md):
+      PASSED, 8 of 8. See gate_0_result.
+      EXTENDED the same day (Tane): the 3 earliest removals of 2016-2018 in each
+      index, whatever the reason, same read-only rules. 5 of 6 covered; ACE was
+      not. See gate_0_extension. The test does not run until Tane has ruled.
+      RULED the same day (Tane): 5 of 6 accepted, ACE recorded as a change-log
+      quirk, and that sample replaced by names that were members through 2016
+      and left in 2017-2018. The replacement PASSED, 6 of 6. See
+      gate_0_replacement. Gate 0 stands as passed.
+      (1) Membership. The WS00-U0 count check on every as-of date: rebuilt
+      company count within 5 of 500 (S&P 500) and within 12 of 400 (S&P 400).
+      (2) Coverage. On each as-of date at least 90% of the true members must
+      have a composite score and an entry price. 90% is the platform's own
+      completeness rule (the bots refuse an S&P 500 list under 90% complete).
+      A date that fails either gate is listed and left out. If more than 20% of
+      an index's dates fail, that index's result is reported as "not reliable",
+      not as a result (the WS00-U0 rule).
+      (3) Coverage is reported per factor, per date and per sector whatever the
+      gates say.
+    gate_0_result: >
+      3 Dec 2026. Bar dates only: no price read, no return, score or IC.
+      Sample by the rule, fixed on disk before any price was asked for: 8
+      names, not 12 (each index has one failure in 2016-2020 by the log's
+      wording). S&P 500: NBL, ETFC, AGN (takeovers, 2020), PCG (bankruptcy,
+      2019). S&P 400: TCO, DNKN, DLPH (takeovers, 2020), SCOR (delisted, 2017).
+      All 8 covered: daily bars from before the removal to the last trading
+      day. 24 Alpaca data calls.
+      Found on the way: (a) Alpaca's first bar is 4 Jan 2016 for every sampled
+      name listed before then. (b) Asked as of the day before the removal,
+      which was after the last trade, Alpaca answered for the symbol and not
+      the company for 2 of the 8: DLPH came back joined to the earlier company
+      on that ticker (1,196 bars against its own 711), SCOR with bars running
+      to today (2,745 against 277). The rule written beforehand keeps the
+      longest answer; judged instead on the answers asked 15 and 45 days
+      before the removal, all 8 are still covered. Phase 1 must ask only as of
+      dates when the name still traded.
+      Script and files: research/workstreams/ws-00/delisted_source_test_2016_2020.py;
+      results/delisted_sample_2016_2020.json, results/delisted_price_test_2016_2020.json
+    gate_0_extension: >
+      3 Dec 2026, on Tane's instruction. Sample fixed on disk before any price
+      was asked for: S&P 500 FOSL (5 Jan 2016), ACE (19 Jan 2016), PCP (1 Feb
+      2016); S&P 400 TW (5 Jan 2016), ATW and EXR (19 Jan 2016). Judged by the
+      identity rule below. Covered: FOSL, PCP, TW, ATW, EXR. NOT COVERED: ACE.
+      The log removes ticker ACE under the name "Chubb" ("ACE Ltd acquired
+      Chubb and retained the CB ticker"); Alpaca's bars for ACE run on to
+      today, and the rule expects a takeover's bars to stop. The lead stopped
+      there. No other ticker was asked. All six left within a month of
+      Alpaca's first bar (4 Jan 2016); TW has one bar. 7 Alpaca data calls.
+      Files: results/delisted_sample_2016_2018_earliest.json,
+      results/delisted_price_test_2016_2018_earliest.json
+    gate_0_ruling_on_ace: >
+      Tane, 3 Dec 2026. 5 of 6 accepted. ACE is a change-log quirk: ACE was the
+      buyer. The old Chubb Corp left in mid-January 2016, before this test's
+      first possible date, so it can never enter the test. No call was made
+      for CB: that ticker was reused, and the identity rule cannot verify a
+      series from before 2021.
+    gate_0_replacement: >
+      Tane, 3 Dec 2026: the earliest-leavers sample was a poor choice, because
+      names that left in January 2016 test almost nothing. Replaced by 3 names
+      per index that were members through 2016 and left in 2017-2018, any exit
+      reason, same read-only bar-dates rules.
+      How the lead drew them (fixed on disk before any price was asked for):
+      the 3 earliest removals dated 2017-2018 in each index among names with no
+      row adding them from 1 Jan 2016 to their removal
+      (membership.earliest_exits_of_standing_members). 49 of the S&P 500's 52
+      removals in those two years qualify, and 83 of the S&P 400's 103.
+      Sample: S&P 500 STJ (5 Jan 2017, taken over), SE (28 Feb 2017, taken
+      over), PBI (1 Mar 2017, other). S&P 400 IDXX (4 Jan 2017, other), TGI
+      (2 Feb 2017, other), ISIL (28 Feb 2017, taken over).
+      Result: 6 of 6 covered. For every name the answers asked 15 and 45 days
+      before the removal are one series, and its first bar is 4 Jan 2016. 12
+      Alpaca data calls.
+      Files: results/delisted_sample_2017_2018_members_through_2016.json,
+      results/delisted_price_test_2017_2018_members_through_2016.json
+    identity_rule: >
+      3 Dec 2026 (Tane). "Keep the longest answer" is replaced. A price series
+      is accepted as a company's own only if its traded bars (volume above
+      zero) fall on dates when SEC's dated ticker lists carry that company's
+      number (research/lab0/identity.py: listed_span, series_verdict). Alpaca's
+      asset ID is not used: its records hold no dates and 85 of the 254 past
+      members of 2021-26 have none. Where no dated SEC list exists (before
+      2021), a name is asked only as of days when the change log says it was
+      still a member, and those answers must be one series
+      (past_prices.same_series) whose dates cover the exit.
+      All 254 past members of 2021-26 judged from saved files: 235 own, 11
+      padded, 8 flagged as spliced (results/past_members_series_check.json).
+      No Phase 0 number was recomputed.
+      A company's series ends at its last bar with volume, so padded
+      zero-volume bars never count as trading (past_prices.end_at_last_trade,
+      used by identity.own_bars; tests in tests/research). Added 3 Dec 2026.
+    comparability_check: >
+      Added at approval, 3 Dec 2026 (Tane). The reason: a company counts as
+      scored with a factor missing, so early months can test a different mix of
+      factors from the baseline (thin valuation in 2016; no 12-month momentum
+      until Alpaca holds a year of prices).
+      Measured per index, on the months that pass the gates, over the true
+      members that have a composite score, and before any return is read:
+      (a) Valuation coverage: the share of scored name-dates that have a
+      valuation score, measured the way WS00-M1 measured it. If it is under 60%
+      the check fails. For comparison, 2021-26 (step4_panel_tests.json, M1):
+      S&P 500 76% on the platform's scores and 77% on the baseline; S&P 400 80%
+      and 81%.
+      (b) Momentum: if the momentum score is missing for more than 20% of the
+      scored names in more than 20% of the months, the check fails.
+      If either fails, that index's main result is labelled "not comparable to
+      the baseline" whatever its sign or size. The number is still reported,
+      under that label. It is then neither supporting evidence nor evidence
+      against the score.
+    statistic: >
+      As the conventions at the top of this file. Per-date Spearman rank IC
+      across names (minimum 20 names), mean over dates, t = mean / (sd /
+      sqrt(dates)) on the non-overlapping monthly grid, against the two-sided
+      5% Student's t at dates - 1 degrees of freedom
+      (engine.screener_validation.t_critical). Never 1.96.
+    primary_test: >
+      ONE number per index: the composite's mean IC and its t, on the dates
+      that pass the gates.
+    predicted_sign: >
+      Positive in both indexes. Size: no larger than the 2021-26 baseline
+      (+0.027 in the S&P 500 and +0.023 in the S&P 400, WS00-F1). No prediction
+      that it clears the bar: the baseline did not (t 1.80 and 1.66).
+    reading_fixed_in_advance: >
+      Positive and at or beyond the bar: supporting evidence that the composite
+      has a small real edge in that index. Not a replication.
+      Positive and inside the bar: consistent with the 2021-26 baseline, and
+      still unproven.
+      Negative, or beyond the bar on the negative side: evidence against the
+      score in that index. Reported with the same weight as a pass.
+      All three readings apply only if the comparability check passes. If it
+      fails, the label "not comparable to the baseline" replaces them.
+      The two periods are NOT pooled into one t to claim significance. If a
+      pooled figure is shown it is labelled descriptive and partly seen.
+    secondary_tests: >
+      Each is counted as a test and labelled secondary. None can turn a failed
+      primary test into a pass.
+      (a) Valuation, growth, profitability and momentum alone, against
+      bonferroni_t_threshold(4, df).
+      (b) Valuation alone as the re-test of its t = 3.12 that WS-01 asks for.
+      (c) The composite sector-neutral (the CHANGELOG definition of 2 Dec 2026).
+      (d) The platform version beside the baseline (today's lists on every
+      date, the engine's market cap, price-only returns), to show what the
+      monthly job would have printed.
+      (e) Holding periods of 63, 126 and 252 trading days, each only on dates
+      whose holding period ends before the stored window.
+      (f) The composite on the names that have all four factors present, same
+      dates and returns (added at approval, 3 Dec 2026). It cannot rescue the
+      main test, and it cannot lift a "not comparable" label.
+    n_variants_planned: 1
+    variants_rule: >
+      One run. A re-run forced by a fault is written in CHANGELOG.md before it
+      is made, both results are kept, and the count goes up.
+    limits_known_in_advance: >
+      (1) Filings. On 1 January 2016 the engine can give all three fundamental
+      factors to 59% of the 1,154 names that were in an index in 2021-26, and
+      valuation to 62% (WS00-X1). Those are not the 2016 members, and the
+      missing names are not a random sample.
+      (2) Membership. The S&P 400 change log starts in January 2012. Read back
+      to 2016 without more alias work it leaves 25 unresolved rows (420 names
+      instead of 400). The S&P 400 has no independent check at all (WS00-U0).
+      (3) Prices. Alpaca returned bars for every past member of the 2021-26
+      window. Whether it does for companies that left an index in 2016-2020 is
+      not tested, and its documentation says its history starts in 2016, so a
+      12-month momentum score may not exist for the first year.
+      Updated 3 Dec 2026 after gate 0: 8 of 8 sampled 2016-2020 leavers have
+      bars. The first bar is 4 Jan 2016, so there is no price for 31 Dec 2015
+      and no 12-month momentum before about January 2017. A company that
+      failed in 2016-2018 was not in the sample.
+      (4) Sectors are today's labels applied to the past (WS00-L1: no free
+      dated source).
+      (5) Survivorship is worse the further back the test goes, so the run is
+      only meaningful on true members and the corrected market cap.
+      (6) Identity before 2021 (added 3 Dec 2026, Tane). There are no dated SEC
+      ticker lists before January 2021. For every as-of date of this test, which
+      company a ticker meant rests on the change log alone: a name is asked for
+      only as of days when the log says it was a member, and answers asked on
+      different such days must be one series. A spliced series cannot be ruled
+      out by a company number, as it can from 2021 on. A ticker reused inside
+      2016-2020 by a company the log does not name would not be seen.
+      Any of these can make gate (1) or (2) fail. A test that cannot be run
+      honestly is reported as not run, with the reason.
+    depends_on: >
+      Full-history backtests of the three score bots wait for this test and get
+      their own registration in Phase 1.
+    status: pre-registered and approved by Tane on 3 Dec 2026 (not run)
+    n_variants_tried: 0
+    result: not run
+    report_path: research/reports/00-audit.md (Section 8)
+
+# Added 3 Dec 2026 at Tane's review of the Phase 0 report. Not an edit to
+# anything above: these bind Phase 1 and later.
+phase_1_conventions:
+  calendar: >
+    From Phase 1 on, every new measurement uses ONE shared month-end calendar
+    for both indexes. The two stored windows (S&P 500 from 1 Sep 2021, S&P 400
+    from 28 Jul 2021) are used only to reproduce old results. Phase 0 ran each
+    index on its own stored window, which Tane confirmed was right for Phase 0
+    because reproducing the stored numbers needs it. WS00-H2016 stays as
+    registered. (Tane, 3 Dec 2026.)
+  price_series_identity: >
+    A price series is used only if it passes the identity rule recorded under
+    WS00-H2016 (identity_rule). The length of an answer is never the reason to
+    keep it. (Tane, 3 Dec 2026.)
+
+# Added 3 Dec 2026 at Tane's review (decision 8). These bind Phase 5 (WS-15).
+phase_5_conventions:
+  golden_cross_live_result: >
+    Golden cross's live result is not counted for or against its rule until it
+    places its first order of its own. Until then its account is the launch-day
+    SPY buy. (Tane, 3 Dec 2026.)
+  spy_benchmark_account: >
+    The SPY benchmark bot gets its own new Alpaca paper account. The harness's
+    keys are golden cross's and are not reused. The harness stays off. (Tane,
+    3 Dec 2026.)
+  dividends_in_bot_versus_spy: >
+    ONE RULE (Tane, 3 Dec 2026). Every account is measured on total return.
+    Any dividend an account was owed and not paid is added back in the
+    MEASUREMENT, never in the account. Before Phase 5 starts, the dividends
+    owed to the three stock-holding bots (top 15, Strong Buy, top decile) are
+    checked against the dividends paid.
+    This replaces a two-part rule the lead had proposed the same day (stock
+    bots against SPY with dividends; an account holding SPY against SPY
+    without, or with the missing dividend added back).
+    Measured 3 Dec 2026: Alpaca credited 25 stock dividends ($37.92) to three
+    bots and did not credit SPY's $24.79 to the account that holds SPY.
+  top_15_outside_its_range: >
+    Decision 9 (Tane, 3 Dec 2026). Top 15 is left running: no Stop, no order.
+    Its live result sits at the 1% point of its backtest's range (2% against
+    the corrected-score backtest). The investigation is the FIRST job of
+    Phase 5. Six possible reasons are written down here before any is tested:
+    (1) six factors live against four in the backtest; (2) 15 names is a
+    concentrated book; (3) 6 of the 15 names held on 2 Dec are mid caps,
+    where the score showed less; (4) the backtest is still too kind; (5) the
+    live bot and the backtest may not use the same universe, to be checked
+    first, as soon as Phase 5 starts; (6) a live bug before 29 Nov 2026
+    cannot be ruled out, because the decision check covers 29 Nov to 2 Dec
+    only.
+  what_paused_means: >
+    The tournament rules written in Phase 5 must say what "paused" does with
+    the positions a bot holds. Today's Stop button stops trading and does not
+    sell, so a stopped bot's record is neither its strategy nor cash. (Tane,
+    3 Dec 2026.)

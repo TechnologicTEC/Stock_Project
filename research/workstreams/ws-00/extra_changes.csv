@@ -1,0 +1,2 @@
+index,date,added,added_name,removed,removed_name,reason,evidence
+sp500,2024-07-08,SW,Smurfit Westrock,WRK,WestRock,Smurfit Kappa merged with WestRock to form Smurfit Westrock (merger),"The log has no row for this. The S&P 500 page's own 'Date added' for SW is 2024-07-08, and Alpha Vantage's delisted list has 'WestRock Company' (WRK, NYSE) delisted 2024-07-05. Found by the date-added cross-check: without it SW read as a member on 35 dates before it existed"

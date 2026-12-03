@@ -1,0 +1,86 @@
+{
+ "rule": "per index, the 3 earliest removals dated 2017-01-01 to 2018-12-31, whatever the reason, of names with no row adding them from 2016-01-01 to their removal (members through 2016); a tie keeps the page's order (membership.earliest_exits_of_standing_members)",
+ "change_logs_saved_on": "2026-12-02",
+ "made_at_utc": "2026-12-03T03:11:43+00:00",
+ "prices_asked_before_this_file_was_written": false,
+ "indexes": {
+  "sp500": {
+   "removals_in_the_dates": 52,
+   "of_which_members_through_2016": 49,
+   "sample": [
+    {
+     "removed": "2017-01-05",
+     "ticker": "STJ",
+     "name": "St Jude Medical",
+     "reason": "Abbott Laboratories acquired St. Jude Medical.",
+     "exit": "taken over or merged",
+     "asked_as_of": [
+      "2016-11-21",
+      "2016-12-21"
+     ]
+    },
+    {
+     "removed": "2017-02-28",
+     "ticker": "SE",
+     "name": "Spectra Energy",
+     "reason": "SE was acquired by ENB",
+     "exit": "taken over or merged",
+     "asked_as_of": [
+      "2017-01-14",
+      "2017-02-13"
+     ]
+    },
+    {
+     "removed": "2017-03-01",
+     "ticker": "PBI",
+     "name": "Pitney Bowes",
+     "reason": "CBOE acquired BATS.",
+     "exit": "other reason",
+     "asked_as_of": [
+      "2017-01-15",
+      "2017-02-14"
+     ]
+    }
+   ]
+  },
+  "sp400": {
+   "removals_in_the_dates": 103,
+   "of_which_members_through_2016": 83,
+   "sample": [
+    {
+     "removed": "2017-01-04",
+     "ticker": "IDXX",
+     "name": "IDEXX Laboratories",
+     "reason": "S&P 100 & 500 constituent Abbott Laboratories (NYSE:ABT) acquired St. Jude Medical. S&P MidCap 400 constituent IDEXX Laboratories, Inc. (NASD:IDXX) replaced St. Jude Medical, Inc. (NYSE:STJ) in the S&P 500.",
+     "exit": "other reason",
+     "asked_as_of": [
+      "2016-11-20",
+      "2016-12-20"
+     ]
+    },
+    {
+     "removed": "2017-02-02",
+     "ticker": "TGI",
+     "name": "Triumph Group",
+     "reason": "S&P 500 constituent Citrix Systems (NASD: CTXS) spun-off GetGo Inc., which was immediately acquired by LogMeIn.",
+     "exit": "other reason",
+     "asked_as_of": [
+      "2016-12-19",
+      "2017-01-18"
+     ]
+    },
+    {
+     "removed": "2017-02-28",
+     "ticker": "ISIL",
+     "name": "Intersil",
+     "reason": "Renesas Electronics acquired Intersil.",
+     "exit": "taken over or merged",
+     "asked_as_of": [
+      "2017-01-14",
+      "2017-02-13"
+     ]
+    }
+   ]
+  }
+ }
+}

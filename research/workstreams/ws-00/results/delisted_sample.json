@@ -1,0 +1,74 @@
+{
+  "sp500": {
+    "taken over or merged": [
+      [
+        "2026-10-30",
+        "KVUE",
+        "Kenvue",
+        "S&P 500 constituent Kimberly-Clark acquired Kenvue."
+      ],
+      [
+        "2026-10-06",
+        "WBD",
+        "Warner Bros. Discovery",
+        "Paramount Skydance acquired Warner Bros. Discovery"
+      ],
+      [
+        "2026-08-18",
+        "AVB",
+        "AvalonBay Communities",
+        "Equity Residential (now Vivmark Residential) acquired AvalonBay Communities."
+      ]
+    ],
+    "failed or delisted": [
+      [
+        "2023-05-04",
+        "FRC",
+        "First Republic Bank",
+        "The Federal Deposit Insurance Corporation (FDIC) placed First Republic Bank into receivership."
+      ],
+      [
+        "2023-03-15",
+        "SBNY",
+        "Signature Bank",
+        "The FDIC placed Signature Bank into FDIC Receivership."
+      ],
+      [
+        "2023-03-15",
+        "SIVB",
+        "SVB Financial Group",
+        "The FDIC placed SVB's main subsidiary, Silicon Valley Bank, into receivership."
+      ]
+    ]
+  },
+  "sp400": {
+    "taken over or merged": [
+      [
+        "2026-11-11",
+        "ROKU",
+        "Roku, Inc.",
+        "S&P 500 constituent Fox Corporation acquired Roku."
+      ],
+      [
+        "2026-08-20",
+        "WBS",
+        "Webster Bank",
+        "Banco Santander S.A. acquired Webster Financial."
+      ],
+      [
+        "2026-07-24",
+        "TMHC",
+        "Taylor Morrison",
+        "S&P 500 & 100 constituent Berkshire Hathaway acquired Taylor Morrison Home."
+      ]
+    ],
+    "failed or delisted": [
+      [
+        "2025-11-13",
+        "LNW",
+        "Light & Wonder",
+        "Light & Wonder delisted from the NASDAQ Stock Exchange but kept its primary listing exclusively in Australia."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "source": "SEC EDGAR",
+  "pulled_at": "2026-12-02T06:44:20.137682+00:00",
+  "files": [
+    {
+      "file": "company_tickers.json",
+      "rows": 10358,
+      "query": "https://www.sec.gov/files/company_tickers.json",
+      "bytes": 792983,
+      "sha256": "e7c4b10f0d1e52e297fa568f45895ae795136bc5424d109a7bd2a5ac775dae9b"
+    }
+  ]
+}

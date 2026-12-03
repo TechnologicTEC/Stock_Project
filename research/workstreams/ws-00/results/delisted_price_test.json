@@ -1,0 +1,233 @@
+{
+  "alpaca_and_yfinance": [
+    {
+      "index": "sp500",
+      "exit": "taken over or merged",
+      "removed": "2026-10-30",
+      "ticker": "KVUE",
+      "name": "Kenvue",
+      "alpaca": {
+        "bars": 877,
+        "first": "2023-05-04",
+        "last": "2026-10-30",
+        "last_close": 19.31
+      },
+      "yfinance": {
+        "bars": 0,
+        "first": null,
+        "last": null
+      }
+    },
+    {
+      "index": "sp500",
+      "exit": "taken over or merged",
+      "removed": "2026-10-06",
+      "ticker": "WBD",
+      "name": "Warner Bros. Discovery",
+      "alpaca": {
+        "bars": 1125,
+        "first": "2022-04-11",
+        "last": "2026-10-05",
+        "last_close": 30.95
+      },
+      "yfinance": {
+        "bars": 0,
+        "first": null,
+        "last": null
+      }
+    },
+    {
+      "index": "sp500",
+      "exit": "taken over or merged",
+      "removed": "2026-08-18",
+      "ticker": "AVB",
+      "name": "AvalonBay Communities",
+      "alpaca": {
+        "bars": 1452,
+        "first": "2020-11-02",
+        "last": "2026-08-14",
+        "last_close": 184.06
+      },
+      "yfinance": {
+        "bars": 0,
+        "first": null,
+        "last": null
+      }
+    },
+    {
+      "index": "sp500",
+      "exit": "failed or delisted",
+      "removed": "2023-05-04",
+      "ticker": "FRC",
+      "name": "First Republic Bank",
+      "alpaca": {
+        "bars": 626,
+        "first": "2020-11-02",
+        "last": "2023-04-28",
+        "last_close": 3.51
+      },
+      "yfinance": {
+        "bars": 0,
+        "first": null,
+        "last": null
+      }
+    },
+    {
+      "index": "sp500",
+      "exit": "failed or delisted",
+      "removed": "2023-03-15",
+      "ticker": "SBNY",
+      "name": "Signature Bank",
+      "alpaca": {
+        "bars": 1101,
+        "first": "2020-11-02",
+        "last": "2025-03-21",
+        "last_close": 70.0
+      },
+      "yfinance": {
+        "bars": 575,
+        "first": "2024-08-15",
+        "last": "2026-11-30"
+      }
+    },
+    {
+      "index": "sp500",
+      "exit": "failed or delisted",
+      "removed": "2023-03-15",
+      "ticker": "SIVB",
+      "name": "SVB Financial Group",
+      "alpaca": {
+        "bars": 591,
+        "first": "2020-11-02",
+        "last": "2023-03-09",
+        "last_close": 106.04
+      },
+      "yfinance": {
+        "bars": 0,
+        "first": null,
+        "last": null
+      }
+    },
+    {
+      "index": "sp400",
+      "exit": "taken over or merged",
+      "removed": "2026-11-11",
+      "ticker": "ROKU",
+      "name": "Roku, Inc.",
+      "alpaca": {
+        "bars": 1511,
+        "first": "2020-11-02",
+        "last": "2026-11-06",
+        "last_close": 160.52
+      },
+      "yfinance": {
+        "bars": 2,
+        "first": "2026-11-06",
+        "last": "2026-11-09"
+      }
+    },
+    {
+      "index": "sp400",
+      "exit": "taken over or merged",
+      "removed": "2026-08-20",
+      "ticker": "WBS",
+      "name": "Webster Bank",
+      "alpaca": {
+        "bars": 1455,
+        "first": "2020-11-02",
+        "last": "2026-08-19",
+        "last_close": 77.57
+      },
+      "yfinance": {
+        "bars": 0,
+        "first": null,
+        "last": null
+      }
+    },
+    {
+      "index": "sp400",
+      "exit": "taken over or merged",
+      "removed": "2026-07-24",
+      "ticker": "TMHC",
+      "name": "Taylor Morrison",
+      "alpaca": {
+        "bars": 1436,
+        "first": "2020-11-02",
+        "last": "2026-07-23",
+        "last_close": 72.45
+      },
+      "yfinance": {
+        "bars": 0,
+        "first": null,
+        "last": null
+      }
+    },
+    {
+      "index": "sp400",
+      "exit": "failed or delisted",
+      "removed": "2025-11-13",
+      "ticker": "LNW",
+      "name": "Light & Wonder",
+      "alpaca": {
+        "bars": 1264,
+        "first": "2020-11-02",
+        "last": "2025-11-12",
+        "last_close": 86.22
+      },
+      "yfinance": {
+        "bars": 0,
+        "first": null,
+        "last": null
+      }
+    }
+  ],
+  "alpha_vantage_compact_daily": {
+    "SIVB": {
+      "http": 200,
+      "keys": [
+        "Meta Data",
+        "Time Series (Daily)"
+      ],
+      "bars": 100,
+      "first": "2026-07-13",
+      "last": "2026-12-01",
+      "last_close": "0.0060",
+      "message": null
+    },
+    "FRC": {
+      "http": 200,
+      "keys": [
+        "Error Message"
+      ],
+      "bars": 0,
+      "first": null,
+      "last": null,
+      "last_close": null,
+      "message": "Invalid API call. Please retry or visit the documentation (https://www.alphavantage.co/documentation/) for TIME_SERIES_DAILY."
+    },
+    "KVUE": {
+      "http": 200,
+      "keys": [
+        "Meta Data",
+        "Time Series (Daily)"
+      ],
+      "bars": 100,
+      "first": "2026-06-10",
+      "last": "2026-10-30",
+      "last_close": "19.3100",
+      "message": null
+    }
+  },
+  "fmp_connector": {
+    "FRC 2023-04-20..2023-05-05": "ACCESS DENIED: requires a higher plan",
+    "KVUE 2026-10-20..2026-11-05": "ACCESS DENIED: requires a higher plan",
+    "note": "FMP connector, historical-price-eod-light, tried once each on 2 Dec 2026"
+  },
+  "financial_datasets_connector": "not tested: account has no plan and a $0.00 balance",
+  "summary": {
+    "sample": 10,
+    "alpaca_with_history_to_the_last_trading_day": 10,
+    "yfinance_with_history_before_removal": 0,
+    "alpha_vantage_calls_used_today": 4
+  }
+}

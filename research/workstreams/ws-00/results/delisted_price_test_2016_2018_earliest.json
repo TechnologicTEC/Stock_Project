@@ -1,0 +1,262 @@
+{
+ "asked_at_utc": "2026-12-03T02:57:53+00:00",
+ "source": "Alpaca daily bars, raw, by as-of date",
+ "bars_asked_from": "2015-01-01",
+ "bars_asked_to": "2026-12-03",
+ "alpaca_calls": 7,
+ "what_was_read": "bar dates and counts only; no price, return, score or IC",
+ "pass_rule": "identity rule: the answers asked while it was a member must be one series; first bar before the removal date; last bar no more than 10 calendar days before it; for a takeover, also no more than 10 days after it",
+ "rows": [
+  {
+   "index": "sp500",
+   "removed": "2016-01-05",
+   "ticker": "FOSL",
+   "name": "Fossil Group",
+   "reason": "Willis Holdings merged with Towers Watson and was renamed Willis Towers Watson.",
+   "exit": "other reason",
+   "asked_as_of": [
+    "2016-01-04"
+   ],
+   "every_answer": [
+    {
+     "asof": "2016-01-04",
+     "bars": 2745,
+     "first": "2016-01-04",
+     "last": "2026-12-02",
+     "bars_before_removal": 1
+    }
+   ],
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2016-01-04",
+      "bars": 2745,
+      "first": "2016-01-04",
+      "last": "2026-12-02",
+      "bars_before_removal": 1
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 2745,
+    "first": "2016-01-04",
+    "last": "2026-12-02",
+    "bars_before_removal": 1
+   }
+  },
+  {
+   "index": "sp500",
+   "removed": "2016-01-19",
+   "ticker": "ACE",
+   "name": "Chubb",
+   "reason": "ACE Ltd acquired Chubb and retained the CB ticker.",
+   "exit": "taken over or merged",
+   "asked_as_of": [
+    "2016-01-04"
+   ],
+   "every_answer": [
+    {
+     "asof": "2016-01-04",
+     "bars": 2745,
+     "first": "2016-01-04",
+     "last": "2026-12-02",
+     "bars_before_removal": 10
+    }
+   ],
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2016-01-04",
+      "bars": 2745,
+      "first": "2016-01-04",
+      "last": "2026-12-02",
+      "bars_before_removal": 10
+     }
+    ],
+    "one_series": true,
+    "covered": false,
+    "why_not": "bars run on after the takeover: another company may hold the ticker",
+    "bars": 2745,
+    "first": "2016-01-04",
+    "last": "2026-12-02",
+    "bars_before_removal": 10
+   }
+  },
+  {
+   "index": "sp500",
+   "removed": "2016-02-01",
+   "ticker": "PCP",
+   "name": "Precision Castparts Corporation",
+   "reason": "",
+   "exit": "other reason",
+   "asked_as_of": [
+    "2016-01-04",
+    "2016-01-17"
+   ],
+   "every_answer": [
+    {
+     "asof": "2016-01-04",
+     "bars": 19,
+     "first": "2016-01-04",
+     "last": "2016-01-29",
+     "bars_before_removal": 19
+    },
+    {
+     "asof": "2016-01-17",
+     "bars": 19,
+     "first": "2016-01-04",
+     "last": "2016-01-29",
+     "bars_before_removal": 19
+    }
+   ],
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2016-01-04",
+      "bars": 19,
+      "first": "2016-01-04",
+      "last": "2016-01-29",
+      "bars_before_removal": 19
+     },
+     {
+      "asof": "2016-01-17",
+      "bars": 19,
+      "first": "2016-01-04",
+      "last": "2016-01-29",
+      "bars_before_removal": 19
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 19,
+    "first": "2016-01-04",
+    "last": "2016-01-29",
+    "bars_before_removal": 19
+   }
+  },
+  {
+   "index": "sp400",
+   "removed": "2016-01-05",
+   "ticker": "TW",
+   "name": "Towers Watson",
+   "reason": "Willis Group merged with Towers Watson. The combined company replaces Fossil Group in the S&P 500.",
+   "exit": "taken over or merged",
+   "asked_as_of": [
+    "2016-01-04"
+   ],
+   "every_answer": [
+    {
+     "asof": "2016-01-04",
+     "bars": 1,
+     "first": "2016-01-04",
+     "last": "2016-01-04",
+     "bars_before_removal": 1
+    }
+   ],
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2016-01-04",
+      "bars": 1,
+      "first": "2016-01-04",
+      "last": "2016-01-04",
+      "bars_before_removal": 1
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 1,
+    "first": "2016-01-04",
+    "last": "2016-01-04",
+    "bars_before_removal": 1
+   }
+  },
+  {
+   "index": "sp400",
+   "removed": "2016-01-19",
+   "ticker": "ATW",
+   "name": "Atwood Oceanics",
+   "reason": "Microsemi acquired PMC-Sierra Inc. (NASD: PMCS) and the combined company's market capitalization was more representative of the mid-cap market space. Atwood Oceanics was ranked at the bottom of the S&P MidCap 400 and had a market capitalization more representative of the small-cap market space.",
+   "exit": "other reason",
+   "asked_as_of": [
+    "2016-01-04"
+   ],
+   "every_answer": [
+    {
+     "asof": "2016-01-04",
+     "bars": 444,
+     "first": "2016-01-04",
+     "last": "2017-10-05",
+     "bars_before_removal": 10
+    }
+   ],
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2016-01-04",
+      "bars": 444,
+      "first": "2016-01-04",
+      "last": "2017-10-05",
+      "bars_before_removal": 10
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 444,
+    "first": "2016-01-04",
+    "last": "2017-10-05",
+    "bars_before_removal": 10
+   }
+  },
+  {
+   "index": "sp400",
+   "removed": "2016-01-19",
+   "ticker": "EXR",
+   "name": "Extra Space Storage",
+   "reason": "S&P 500 constituent ACE Ltd. (NYSE:ACE) acquired Chubb. S&P MidCap 400 constituent Extra Space Storage Inc. (NYSE:EXR) replaced The Chubb Corp. (NYSE:CB) in the S&P 500.",
+   "exit": "other reason",
+   "asked_as_of": [
+    "2016-01-04"
+   ],
+   "every_answer": [
+    {
+     "asof": "2016-01-04",
+     "bars": 2745,
+     "first": "2016-01-04",
+     "last": "2026-12-02",
+     "bars_before_removal": 10
+    }
+   ],
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2016-01-04",
+      "bars": 2745,
+      "first": "2016-01-04",
+      "last": "2026-12-02",
+      "bars_before_removal": 10
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 2745,
+    "first": "2016-01-04",
+    "last": "2026-12-02",
+    "bars_before_removal": 10
+   }
+  }
+ ],
+ "summary": {
+  "sample": 6,
+  "covered": 5,
+  "not_covered": [
+   "ACE (sp500, removed 2016-01-19): bars run on after the takeover: another company may hold the ticker"
+  ],
+  "passed": false
+ }
+}

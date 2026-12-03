@@ -1,0 +1,11 @@
+key,cik,sec_title,status,evidence
+CRI,0001060822,CARTERS INC,ok,"Name check only tripped on the apostrophe: log 'Carter's', SEC 'CARTERS INC'; one CIK in 39 of 39 copies"
+KSS,0000885639,KOHLS Corp,ok,"Name check only tripped on the apostrophe: log 'Kohl's', SEC 'KOHLS Corp'; one CIK in 26 of 26 copies"
+HRC,0000047518,"Hill-Rom Holdings, Inc.",ok,"Log 'Hillrom' is the trading name of Hill-Rom Holdings; one CIK in 7 of 7 copies"
+WAFD,0000936528,WASHINGTON FEDERAL INC,ok,"Log 'WaFd, Inc.' is Washington Federal's later name; one CIK in 20 of 20 copies"
+DAY,0001725057,"Dayforce, Inc.",ok,"Ceridian HCM renamed itself Dayforce and changed ticker CDAY to DAY on 1 Feb 2024 (alias already in aliases.csv); the DAY ticker shows this one CIK in all 15 copies from then to its takeover"
+COHR@2022-07-05,0000021510,COHERENT INC,ok,"The Coherent that was a member until II-VI bought it: COHR pointed to CIK 0000021510 in 12 copies to mid 2022; the one later copy (II-VI, after it took the name and ticker) is today's COHR, a different key"
+AZPN,0001897982,"Aspen Technology, Inc.",ok,"Two CIKs under one ticker: Aspen Technology (0000929940, 12 copies) until the May 2022 Emerson deal, then the new Aspen Technology (0001897982, 27 copies). The later one covers more of the member span and is used; dates before its first filing stay unscored and are counted"
+QDEL,0001906324,QuidelOrtho Corp,ok,"Two CIKs under one ticker: Quidel (0000353569, 12 copies) until May 2022, then QuidelOrtho (0001906324, 23 copies). The later one is used; earlier dates stay unscored and are counted"
+RCM,0001910851,R1 RCM Inc. /DE,ok,"Two CIKs under one ticker: R1 RCM (0001472595, 12 copies) until its June 2022 holding-company change, then R1 RCM /DE (0001910851, 26 copies). The later one is used; earlier dates stay unscored and are counted"
+CADE,0001299939,Cadence Bank,ok,"Two companies under one ticker: Cadence Bancorporation (0001614184, 5 copies) until BancorpSouth bought it in Oct 2021 and took the name and ticker (0001299939, 40 copies). The later one is used. It files with its bank regulator, not the SEC, so it may have no usable filings; counted if so"

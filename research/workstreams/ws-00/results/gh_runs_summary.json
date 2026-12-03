@@ -1,0 +1,96 @@
+{
+ "creator-signals": {
+  "runs": 586,
+  "first": "2026-07-09",
+  "last": "2026-12-02T18:00",
+  "by_conclusion": {
+   "success": 583,
+   "failure": 2,
+   "cancelled": 1
+  },
+  "by_event": {
+   "workflow_dispatch": 58,
+   "schedule": 528
+  },
+  "timer_titled": 47,
+  "last30": {
+   "success": 126
+  },
+  "median_min_success": 0.6,
+  "total_min_last30": 88
+ },
+ "screen-leaderboard": {
+  "runs": 33,
+  "first": "2026-07-18",
+  "last": "2026-11-29T21:15",
+  "by_conclusion": {
+   "success": 33
+  },
+  "by_event": {
+   "schedule": 25,
+   "workflow_dispatch": 8
+  },
+  "timer_titled": 4,
+  "last30": {
+   "success": 12
+  },
+  "median_min_success": 58.4,
+  "total_min_last30": 441
+ },
+ "trade-bot": {
+  "runs": 144,
+  "first": "2026-09-01",
+  "last": "2026-12-02T17:01",
+  "by_conclusion": {
+   "success": 144
+  },
+  "by_event": {
+   "schedule": 118,
+   "workflow_dispatch": 26
+  },
+  "timer_titled": 16,
+  "last30": {
+   "success": 59
+  },
+  "median_min_success": 0.8,
+  "total_min_last30": 63
+ },
+ "validate-universe": {
+  "runs": 15,
+  "first": "2026-07-16",
+  "last": "2026-12-02T13:27",
+  "by_conclusion": {
+   "success": 11,
+   "cancelled": 3,
+   "failure": 1
+  },
+  "by_event": {
+   "schedule": 9,
+   "workflow_dispatch": 6
+  },
+  "timer_titled": 2,
+  "last30": {
+   "success": 4
+  },
+  "median_min_success": 3.5,
+  "total_min_last30": 27
+ },
+ "warm-cache": {
+  "runs": 114,
+  "first": "2026-07-07",
+  "last": "2026-12-02T16:57",
+  "by_conclusion": {
+   "success": 114
+  },
+  "by_event": {
+   "schedule": 106,
+   "workflow_dispatch": 8
+  },
+  "timer_titled": 7,
+  "last30": {
+   "success": 29
+  },
+  "median_min_success": 5.0,
+  "total_min_last30": 166
+ }
+}

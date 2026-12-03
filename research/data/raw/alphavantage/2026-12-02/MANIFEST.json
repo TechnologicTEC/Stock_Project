@@ -1,0 +1,13 @@
+{
+  "source": "Alpha Vantage",
+  "pulled_at": "2026-12-02T07:51:13.738617+00:00",
+  "files": [
+    {
+      "file": "listing_status_delisted.csv",
+      "rows": 9660,
+      "query": "https://www.alphavantage.co/query?function=LISTING_STATUS&state=delisted  (key not recorded)",
+      "bytes": 821102,
+      "sha256": "801b1a7d64c8a9f15ca81c537ce7cf92521e5c7d86be7fbe8edfde02e3b0f5d7"
+    }
+  ]
+}

@@ -1,0 +1,1784 @@
+{
+  "source": "Alpaca daily bars, asof = the name's last member date (or 15 or 45 days before; longest kept), split-adjusted (engine rule)",
+  "pulled_at": "2026-12-02T08:57:04.466354+00:00",
+  "files": [
+    {
+      "file": "AAP.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 140440,
+      "sha256": "ab78255a3602dc05b7a078cfc8b239abb81296433eb67ed9a89afd6a050f5e6c"
+    },
+    {
+      "file": "ABMD.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 50072,
+      "sha256": "87e61e6352f629fd9f25dd6e16c6ae87125325a1d59d5698630b927fbb97a748"
+    },
+    {
+      "file": "ACC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 39665,
+      "sha256": "0855147f09c8e739c99af07d6e0160a93b0422f95d1d5edb1cd4157a925347df"
+    },
+    {
+      "file": "ACHC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137542,
+      "sha256": "556c63119d893460af36e4b174b0bbfceea919bc07cb7d9b19b304029553e399"
+    },
+    {
+      "file": "ACIW.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137147,
+      "sha256": "22b868b3fdd47d01b83235264f53525ddd48bec13957bb34083c460d65c03380"
+    },
+    {
+      "file": "ADNT.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137302,
+      "sha256": "323192fa95419976e6f485f259163a633856f4719bba7538a41d60a1261623cb"
+    },
+    {
+      "file": "AEO.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138604,
+      "sha256": "b3c6ed9c6caa4453168d1726480d3e6008fa2fb60d01816d35fc072650dcdec5"
+    },
+    {
+      "file": "AIRC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 80159,
+      "sha256": "20a3854288cfc4a0fcf51b3e00525f5d5d573d03abf21b8928352ae69e2a594e"
+    },
+    {
+      "file": "ALE.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 114961,
+      "sha256": "79a4eb7701288dc69a6dbb5f151979f063c1da4adc0a535bf472bc6e182771be"
+    },
+    {
+      "file": "ALTM.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 65358,
+      "sha256": "f3c07f2f99e614435a85c87af063d823d771c64ddd935e120711a0b44577b830"
+    },
+    {
+      "file": "ALTR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 99171,
+      "sha256": "97cdc77d61b41db1bc148e5e2bd80c67511a0399930326435ea91867a1184064"
+    },
+    {
+      "file": "AMED.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 109341,
+      "sha256": "bf24e79e435f426f88236fda8b26afe904280884b4759df4b44862c393cb1f71"
+    },
+    {
+      "file": "AMTM.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 49503,
+      "sha256": "f0338f9a19f2457e983448608368592df33dca5b0d5a97f1fff20b9355589086"
+    },
+    {
+      "file": "ANSS.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 110432,
+      "sha256": "5f2ca86925f05f75d5852dd963e196d9f82b223aa8d548972c75234c5778eafb"
+    },
+    {
+      "file": "APPS.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 135741,
+      "sha256": "db22688545d9817ce621514cace34ce458290e0514d84e5441cf83d54b26babf"
+    },
+    {
+      "file": "ASGN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138178,
+      "sha256": "5bacd15f68bf89bde1df622f19358a65432e63377fcdeca8f18c37d8d51e45f5"
+    },
+    {
+      "file": "ATVI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 67151,
+      "sha256": "a2454c3cc026c71bbdf1a31f70ec2eb2a10c8a0ef213e7fd9ece02422687f6ba"
+    },
+    {
+      "file": "AVB.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136240,
+      "sha256": "b38ae92d23f95c10a354a870b5f36e037cbe68e67079120de9a299da36be2802"
+    },
+    {
+      "file": "AZPN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 102192,
+      "sha256": "53cd01842e77190c97c7d4268615b92b2be46e3434fd010f766d4c34c3c51815"
+    },
+    {
+      "file": "AZTA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137445,
+      "sha256": "5c13a68ba9a05d07d85d14db3b17aabffc9ecc9f3a8d9ebfd6c86a39a67a48d4"
+    },
+    {
+      "file": "BERY.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 101334,
+      "sha256": "f27b05ea222f0120205296b645f29d53d647b038a045891895eac2acae014611"
+    },
+    {
+      "file": "BFH.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137859,
+      "sha256": "1fc8e7618294128b9bcf8d00ea293abed63acb910645ff056c2385f874534ce7"
+    },
+    {
+      "file": "BLD.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 132879,
+      "sha256": "6e9e71526f708b44a0c38584e33c5a6453132a41085d56e67e8cc2f9cdc66441"
+    },
+    {
+      "file": "BLDR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 141013,
+      "sha256": "80ad61f74e747738c621977409a94566c75b8c3390c17c668642c1f616c50e10"
+    },
+    {
+      "file": "BLKB.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136823,
+      "sha256": "2f9349ec9f9a71860f66c275c1492b15e03a68427e11400bd027bc22dccbc66b"
+    },
+    {
+      "file": "BOH.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136844,
+      "sha256": "4fb78480b22e5d52526be9d40d2d97f38b95d068540a5aff4c857cc2941ab2ea"
+    },
+    {
+      "file": "BRBR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137188,
+      "sha256": "6103743227e89588f215cbdd031c32ea2c9c9c31d6685d0a8b9173cf2cc361d2"
+    },
+    {
+      "file": "CABO.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 142669,
+      "sha256": "c0d0ba2f371041002d155fa05b56e61c02bb9b911538731d816892e3ebf26d20"
+    },
+    {
+      "file": "CADE.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 118721,
+      "sha256": "08a6693a2fa186f09528906262180ca31c35d454be9275693aab95057c9c1ed4"
+    },
+    {
+      "file": "CAG.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138858,
+      "sha256": "cc83a6f323b337cfc18d162832f88adf5d546e1c4fdf4a5b487ebb7b9066e13c"
+    },
+    {
+      "file": "CALX.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137077,
+      "sha256": "f7f3bc8c02b7a499fd10300f390f2489540d0691c693ceab3df93d72793f14bb"
+    },
+    {
+      "file": "CATY.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136859,
+      "sha256": "7ddae37bd8ee7bb00118775f1d18d7febcbd84216e695aeddfff06280443515b"
+    },
+    {
+      "file": "CBRL.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 139389,
+      "sha256": "36b03707a601fe0e482a56ff9db4e914c835280f452c19416a5db072a67ed65e"
+    },
+    {
+      "file": "CC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138064,
+      "sha256": "5084a30956b65ba64f9f29d36f7d9203c0412cd67998a3f5cea5728d3ee95502"
+    },
+    {
+      "file": "CCMP.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 38864,
+      "sha256": "0cccaff0648d5a65bc9594793b5cf7f57f1f3b34769e4ebe208a256fd0b83fc9"
+    },
+    {
+      "file": "CDK.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 37425,
+      "sha256": "03656e1fcc922cd4b40163fb34c4f5ed6186f82eba21870c8ad7c2114756ee1c"
+    },
+    {
+      "file": "CE.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 141538,
+      "sha256": "60cec550b6d0ec99f07d20da12bfb2e125b2434b3712eca2f32a60e32a67908e"
+    },
+    {
+      "file": "CERN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 36044,
+      "sha256": "7ef3f9ec69ce7cb31e6db4380f6cb2cfee2ec04389539dd5df07d90fe86f8bcf"
+    },
+    {
+      "file": "CHX.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 106616,
+      "sha256": "71b537e79f7d12f5a1bc22d804567fb2b7052ee179aed8b515a7e3bbd43e3724"
+    },
+    {
+      "file": "CIT.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 26075,
+      "sha256": "365c41c0901683f6eb99bdadea2082de30d960debcb252b9178a7c2f58d67e4f"
+    },
+    {
+      "file": "CIVI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 118514,
+      "sha256": "d045e7b881e7ea81d554b8c0120326a579324badbfb1ebc189a1fd007c0b037a"
+    },
+    {
+      "file": "CMA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 119097,
+      "sha256": "12a054a82d87958e1fea2c89747e45bcb8660a8a633881ee9cdf73e96192befb"
+    },
+    {
+      "file": "CMP.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136779,
+      "sha256": "b2b6a5c996ea6eca03846b4207ba5e02319e1eda7f076ea0dfdc18592e23b288"
+    },
+    {
+      "file": "CNK.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138310,
+      "sha256": "ff7a59a73feb5a7513f07bd452375cc428513fb599a84380ba0fc0ed44eba5f4"
+    },
+    {
+      "file": "CNXC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138335,
+      "sha256": "69d3046a98bd37ede4c78c26f8ff6e329fc6683970f5ca68f6aeee24975ecb56"
+    },
+    {
+      "file": "COHR@2022-07-05.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 38727,
+      "sha256": "373f91b74b9f4692490ddb2ae4fa2e8074869924b40a39199854145e7d15bee0"
+    },
+    {
+      "file": "CONE.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 31240,
+      "sha256": "f1df65e2a93532adcc71d34702bc23a5a96a9f92db4fbb05c4103c8b9280ae68"
+    },
+    {
+      "file": "COTY.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 134165,
+      "sha256": "c9f924089e62f09f8b3c28c257f14792bf9eee2f2c34fc79678f3d090ac09b46"
+    },
+    {
+      "file": "CPB.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138585,
+      "sha256": "30179762da20334c20878ce72476fba49e6dfc00b2cad4fc8c5e0fc1864d076c"
+    },
+    {
+      "file": "CPRI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138032,
+      "sha256": "b883ee9c65ac6613cf78e72da9f6f956a59eda0a1ee872c740fa7dd709130715"
+    },
+    {
+      "file": "CRI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137775,
+      "sha256": "04ba6e02cc8cda94c9f91d0a78d47b5ed7109a6dbce2a3d69bf59664dcc043b2"
+    },
+    {
+      "file": "CRNC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136267,
+      "sha256": "71f06d5a59bccd9519766f24ca79fa2a7edaae3d58e1705afd128aeb3b053287"
+    },
+    {
+      "file": "CTLT.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 95062,
+      "sha256": "a98935d838da77e714d643dc7b9838107de9dc93eab07368de4113b9d9ca3f2a"
+    },
+    {
+      "file": "CTRA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 125811,
+      "sha256": "e8592fcfe1413d5026016c8b5475c4322300e5089180547f19e5af0bc9669c88"
+    },
+    {
+      "file": "CTXS.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 44535,
+      "sha256": "62d14ab022b6d80e8bd6004a00069ad52285eedc7f0c0d6b96f9f408d1e5f93a"
+    },
+    {
+      "file": "CZR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138854,
+      "sha256": "1378b6d181f2fc6f2545c0c0247900386606011667b1d7f050d6de16f94c6a18"
+    },
+    {
+      "file": "DAN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137829,
+      "sha256": "0829c40db8b3055a5ffd241e9869d6446697c30abff1bdbf7930df66b772a5c3"
+    },
+    {
+      "file": "DAY.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 119377,
+      "sha256": "7ea87067e909fbee3b13e8f6964dd40680f221a4dcc9f8d5f8d644186e9d375b"
+    },
+    {
+      "file": "DEI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137989,
+      "sha256": "05df90c8d958f9088f52f6e6a4be0a7ae036dfe41bf1581132f717069f2fef42"
+    },
+    {
+      "file": "DFS.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 106360,
+      "sha256": "db1ded70d97fb197b1b4c946039af1271d208936d5109c3159398e05454449d0"
+    },
+    {
+      "file": "DISCA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 32638,
+      "sha256": "b526af5de5e148786cb3a145134a1229920a532b834552e6bb5a186ff56fcfdc"
+    },
+    {
+      "file": "DISH.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 71218,
+      "sha256": "b9121c510d6872b25e1a794c28a8615d67516641c2f21f9675dcd8d133ca5c43"
+    },
+    {
+      "file": "DRE.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 43295,
+      "sha256": "f05166dc8fff7c464f156674fc7ed5607c630b5d17e523775ff5b08ff50cca62"
+    },
+    {
+      "file": "DXC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138143,
+      "sha256": "82893569ede834c1cdc24e94492bbc1fb8d617b9c103b83510e69b7ac0e3c54f"
+    },
+    {
+      "file": "EA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136405,
+      "sha256": "0516fbb8d78b8e5087c878698c0875990b7c59be2e8fa21030ae05347aceeb2b"
+    },
+    {
+      "file": "EBS.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 134621,
+      "sha256": "03aa67fda9b2ab81cd339b3f3c50293d4c7d312ac6c66b3ac5012f73ccd04c3f"
+    },
+    {
+      "file": "EMN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 139601,
+      "sha256": "953596e22dedcf49797728990c07bb0adea8f6f0ff7dc100bfe9ce2447a20dbd"
+    },
+    {
+      "file": "ENOV.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138267,
+      "sha256": "0ac712a44e9af6ef54ba45c68816c608678a60904cdd9429fb111fe5df6adfd4"
+    },
+    {
+      "file": "ENPH.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 142462,
+      "sha256": "5f1e8f792113987236eeb1638667a3786fc18eb28d6863f518c1c0a7ebe057c8"
+    },
+    {
+      "file": "ENR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137005,
+      "sha256": "fd9cd403cfa73f9c52acd928554b8a3e9dfbaef0dbe8e435b9bc0203f00ba496"
+    },
+    {
+      "file": "ENV.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 91389,
+      "sha256": "e63b07148bd418978cc69835ee22091d485611072f8fd214d24711ceea52408c"
+    },
+    {
+      "file": "EPAM.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 142859,
+      "sha256": "86650f6b697c6ed9a935bca1ffc0f03f2d35fa4e0454d9bf0fc27aeb8d283ad9"
+    },
+    {
+      "file": "ETRN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 81796,
+      "sha256": "0443f3b04d2013dbe882316ac4087043cb3983200f816c53075a0de4f56aa7fb"
+    },
+    {
+      "file": "ETSY.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 140726,
+      "sha256": "8eb530ad5442de93d878803811cd29c75736b2c537ec6645a9d8ab6d1aa4c7ca"
+    },
+    {
+      "file": "FL.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 110039,
+      "sha256": "82576522ca1139071d793c540860f95d6ac532d8b23d60677c519b623439ecaf"
+    },
+    {
+      "file": "FLO.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137548,
+      "sha256": "d668f6ff33362104b82aba2a713e3beee62ed7e24b56599ba9bcd7e990a2c482"
+    },
+    {
+      "file": "FMC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 140105,
+      "sha256": "c2c3f62e3548bd68f2c1deebd664a68b2fb757e2ecf77bcf92a45cff1cc8cc93"
+    },
+    {
+      "file": "FOXF.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138910,
+      "sha256": "5a29c880698fd99b33240affb60949eab0133ab06202a7baab58cc7c032b6d99"
+    },
+    {
+      "file": "FRC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 58495,
+      "sha256": "a09d032c1f5462bbc1437274ad27951471aa74f8042aa7280d4c37b1e5750ca6"
+    },
+    {
+      "file": "FULT.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138096,
+      "sha256": "030e8ed66ed21255f2b09c23ba2d9ad63b2aa363e9f3b4b4ce21515ad7a4e212"
+    },
+    {
+      "file": "FYBR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 107291,
+      "sha256": "c100a25efbbce38195af3f8e293ca0196e8deb3d0ed442524faed15eef67abf5"
+    },
+    {
+      "file": "GO.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137480,
+      "sha256": "0f147eccbbff84301f333b7298fb9e1ea76755fe5b255c0a6aa0bcafc9e12ffc"
+    },
+    {
+      "file": "GT.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136865,
+      "sha256": "49dd59c5408fb22b48aa9c886975b6321007fc41dba1ae4e1d4935087228838b"
+    },
+    {
+      "file": "GTLS.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 133917,
+      "sha256": "1f50f084b23a14db1b35b1810df41a9bb1aa1115a5ffd7266178e1047f25924c"
+    },
+    {
+      "file": "GTM.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137252,
+      "sha256": "201e9c6d5291036e3eda7a54f289329db965f21338057498dad87d696db301e5"
+    },
+    {
+      "file": "HAIN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136145,
+      "sha256": "4df13a3096f68ff508955e7882b4ce9d3a9e569001f0596121a82fa4db1cd101"
+    },
+    {
+      "file": "HBI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 112528,
+      "sha256": "995b597df71f87cc0196884287009afe45beb808fa8e27a7b03bca5ba4b26fea"
+    },
+    {
+      "file": "HCSG.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136966,
+      "sha256": "e86c78b9e796413049487762b7793153070781f35588b00e024f33ea49d29d97"
+    },
+    {
+      "file": "HE.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137247,
+      "sha256": "4b074450f1a5c6d696539eadd7432df420c19c7666a3e4139b8612c1229a4c2f"
+    },
+    {
+      "file": "HELE.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 139974,
+      "sha256": "45b5d5ec11c80df196ee6710bd8d82c9a0b584364b9ce2c661fea52e2aba8753"
+    },
+    {
+      "file": "HES.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 110064,
+      "sha256": "5948a38ec8ffa6fb1836346cb34eabaef87e33a669bb109dfcdbf50ec232070b"
+    },
+    {
+      "file": "HIW.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137484,
+      "sha256": "1c68c73fd3ab4515e6c759ac34e5c5f727138a077e7ce47c8adf39d5b804bee1"
+    },
+    {
+      "file": "HOLX.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 123224,
+      "sha256": "c5196e4e96f7517c428e0ed00b27d66f35b5d53bc95d061d77653289940b143f"
+    },
+    {
+      "file": "HPP.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137863,
+      "sha256": "f1cde2bf8632954986a4322f3bc6ad19b7928975bb1d594040f79352d1e3f24d"
+    },
+    {
+      "file": "HR@2022-07-21.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138425,
+      "sha256": "97401380dadbfbfb71bb319df758ed0a706aa1d9ea3eba2ee7e4cf8786ec6967"
+    },
+    {
+      "file": "HRC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 25504,
+      "sha256": "3b084283da5de8ca3e5cc61cea99ed5461e079e814321d25f6a88fbb88edcc64"
+    },
+    {
+      "file": "HTZ.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 112935,
+      "sha256": "84c67cd896744ac8c6032494915fcd9e35fb5f0a59525c7af9cf5de8580f8f53"
+    },
+    {
+      "file": "IAA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 53506,
+      "sha256": "26a8435d11d2f0cec10db5ec84f66ea608dc82ee37367f31de4c7446049bb34f"
+    },
+    {
+      "file": "IART.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137116,
+      "sha256": "c81809c954bb2bcfa5d45e7b082884a43e8ca95e354b5b82661b034d4ae2398b"
+    },
+    {
+      "file": "ICUI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 142395,
+      "sha256": "1a41414c6fea8bb926fea67b9ec98492462f7d7f6b22cf86fe6cb1a5c72320af"
+    },
+    {
+      "file": "INFO.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137783,
+      "sha256": "432382afbf7a5e12357e81e2dc388878d76072586c5170d66ba105f39bdb0775"
+    },
+    {
+      "file": "INT.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136963,
+      "sha256": "110220ed55e1576d4f811f6951c260ef4924a2967e779686db2b620b06e71f76"
+    },
+    {
+      "file": "IPG.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 115599,
+      "sha256": "4163a7dddfc14f2ae591f650ff1df7b1400aa24b7eb87120fee142ff54051891"
+    },
+    {
+      "file": "IRDM.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137553,
+      "sha256": "422b02ce60e65060adf4d133278cf7f794152906720dae771bc3ebad358981c0"
+    },
+    {
+      "file": "JACK.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137740,
+      "sha256": "8612d611a041c2280b9e1bdbde3bad855f19f719709b49aed57b278c7e8070fd"
+    },
+    {
+      "file": "JBGS.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137384,
+      "sha256": "1acacc0fc9a63261bd47adcb428413be1bde49b6c16fb42d3d932f622f35c68a"
+    },
+    {
+      "file": "JBLU.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 135219,
+      "sha256": "3c24425f81dd2dbfbf079e1db8001e7f76ec06c4ad2100f8047d5b4989ddbd4b"
+    },
+    {
+      "file": "JHG.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 127932,
+      "sha256": "66a88280b3701d9a3fcc50415706d5a223419da350a256c41ef4ed0e67994ad0"
+    },
+    {
+      "file": "JNPR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 106021,
+      "sha256": "5684eba2b46b051bf1b73212b0c6d50f58b58c976ff4952bcc15d51e3c46cd87"
+    },
+    {
+      "file": "JWN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 103561,
+      "sha256": "5355b5d20e496802c830ea5e40060185d950925af64b98412a17f430f6ea45d9"
+    },
+    {
+      "file": "K.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 116093,
+      "sha256": "f3c90e23c19519695ae2532bf06f9f596a5d8ea63b6e1bcf5054db99ac2e4046"
+    },
+    {
+      "file": "KAR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137464,
+      "sha256": "14d48b2ce9c8325cf7fcca59efa7aa91c266af0ffda6c5bebf1e3b4c3f6f5e9f"
+    },
+    {
+      "file": "KMPR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136983,
+      "sha256": "52d8b5ef3938c7fbd6f95a70539c4cfdd1fbcfd5172e3d3d5204b227b2e7249d"
+    },
+    {
+      "file": "KMT.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137138,
+      "sha256": "7aa2d18f861bf2760781c8c3f9c6dedbc8b9e55f03bbf972f0d39ebc29cffd2a"
+    },
+    {
+      "file": "KMX.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 139385,
+      "sha256": "26f16b64f4af00a70c31cb783b9385dfbc14c72c3942949b5340ae75f216c880"
+    },
+    {
+      "file": "KSS.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138207,
+      "sha256": "8a505257384b57cdd1885e932850b9c25e82fc9a4c3dc7d561516c2482b7e03b"
+    },
+    {
+      "file": "KSU.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 25913,
+      "sha256": "12d347af5fbb273c3830fd9d71ca06331629661c79002f8ca195265a90e6f051"
+    },
+    {
+      "file": "KVUE.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 80758,
+      "sha256": "1c0eb734e91fae30e647c74b2bdef906de2f0c8aa7de119c06ee6f0f1037024e"
+    },
+    {
+      "file": "LEG.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 131163,
+      "sha256": "d6031780a1b46186402bcecc9013b00c9079d12c1f2fb4b9f0507f683561408f"
+    },
+    {
+      "file": "LGND.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 140213,
+      "sha256": "13c64e07036fbea4277b390996a7121d3132bb996d3ce2415ec967e4532a5778"
+    },
+    {
+      "file": "LHCG.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 53807,
+      "sha256": "cc3b32a81628da27809741d76ce93718c309b1038a075c4274366314029a3590"
+    },
+    {
+      "file": "LKQ.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138367,
+      "sha256": "9c23e848553baebbd0ebeb39eab12da6c2e3a531a2b1fddc9c069d1fee76f84a"
+    },
+    {
+      "file": "LNC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138364,
+      "sha256": "a13b4e089d2ec1a76ceb18799600b47555a4842236e87eaafe1a8a885112998e"
+    },
+    {
+      "file": "LNW.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 113913,
+      "sha256": "cc9e2bbd72748c8427039027b9644886b74e8a83f0a4c4ed3929c7e24d25d93f"
+    },
+    {
+      "file": "LSI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 62838,
+      "sha256": "dc760508a35445cec32a7409e44559084231dd1ee264ed8b714c001489bf8ac0"
+    },
+    {
+      "file": "LUMN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 135276,
+      "sha256": "d8526481c20394d842c73544f40ba06db2ead9b31dc011cc882df27371c3e582"
+    },
+    {
+      "file": "LW.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138779,
+      "sha256": "5572115f0305b10f5bb3fac3ded6fbcd5c2f0c623f27c4d529aa7a3e3d573a72"
+    },
+    {
+      "file": "MAC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137974,
+      "sha256": "6ff1cbdb6e64680e4579a9a212119563aff0449d381ac7217eb14148cd49acd0"
+    },
+    {
+      "file": "MAN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137739,
+      "sha256": "49deb2518d33e81e38fc7e73fa1928a182bc80fdbdb83180120e812bb9dd1a88"
+    },
+    {
+      "file": "MASI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 131512,
+      "sha256": "c08b6a635029d29eb4dfae2772395742e7fe412c7a750e203a9bbb50def4feb4"
+    },
+    {
+      "file": "MCY.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137367,
+      "sha256": "c026d40f71b1e3d65b5c05e586fac707c81b26ef899b60f486209d8037f7a365"
+    },
+    {
+      "file": "MDU.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138097,
+      "sha256": "965bf0cda9f588a403a1649d785fe4e7c76c6a506578f2456e1aa464425f5a85"
+    },
+    {
+      "file": "MHK.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 142156,
+      "sha256": "a5e2812cbe11fefb105f97b0dc19389b0e98ce4f4518dd186b280af72763eec4"
+    },
+    {
+      "file": "MIME.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 34603,
+      "sha256": "ff5af93672ad02e72c41e4ab803ab3cdb01b10cb6a94fd740b7805f754ecf9d4"
+    },
+    {
+      "file": "MKTX.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 142887,
+      "sha256": "41e5ffd70fdc6ea3e6e7d9168213fa38796fa6bc4b9dc10a87c8dcaf57e79f57"
+    },
+    {
+      "file": "MLKN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137066,
+      "sha256": "5dcdcb788115cdcbd1ee9f984037969c3ed7acf51b9d5d5eb126a9a0d32c923e"
+    },
+    {
+      "file": "MODG.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137379,
+      "sha256": "30c121e39edc7a03d5d49a7c93733d2591c138b8debc0a0e49ebea301e47220e"
+    },
+    {
+      "file": "MPW.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 135328,
+      "sha256": "04056c5e99bd32f4745132687848f555c0a82f45c943eea816c6fd595e142718"
+    },
+    {
+      "file": "MRCY.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137267,
+      "sha256": "e2c9cd7d4ed04a2d9981d1d3817352e8c1d5937e61f455ced60f3b63f7d38406"
+    },
+    {
+      "file": "MRO.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 93049,
+      "sha256": "cbfdc3469c00fec2bb40f4428b32b09ff27a41a2a67faf44be276ab7c8e307aa"
+    },
+    {
+      "file": "MTCH.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 139949,
+      "sha256": "7f423a67a9bb5b05659f4ec8071c69dff2f45da9f920e7a750bb2aaeb324b8fa"
+    },
+    {
+      "file": "MTX.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136773,
+      "sha256": "fbdc6a015ac5641c78f76f0dda1e66784982c97550512a489469689406d6c6eb"
+    },
+    {
+      "file": "NARI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 96893,
+      "sha256": "f4587b0af4cea47fbcaa4003b5ce3446d46e9302e3ff12f601a7e9a51c620f93"
+    },
+    {
+      "file": "NATI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 66247,
+      "sha256": "61f2705b7d90dc1b39625f844ff32c8b428b49f3712f8adf9e6398cb83812eec"
+    },
+    {
+      "file": "NAVI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137023,
+      "sha256": "a58c6893280d49f17dce68edebecc90aa2dc57a6e9f062dc7c0dd9aafaf5bce1"
+    },
+    {
+      "file": "NEOG.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136813,
+      "sha256": "5c8683fca20f5da61c221e3047594faba93310a4409c5cd6bc33793e81620b0e"
+    },
+    {
+      "file": "NGVT.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136810,
+      "sha256": "6bcc46987ef9a7a951dd4ff0206f23a9c376bcb5f7fa648880188a014011a749"
+    },
+    {
+      "file": "NKTR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 135746,
+      "sha256": "630a33410e1dba53b561af08008f13faf34d9bfe24d173666c2d18367a8a84d8"
+    },
+    {
+      "file": "NLSN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 44011,
+      "sha256": "8fbeec8e3a901895dacc7c6af6aae053e89699877f38264ad251b4b078b3a209"
+    },
+    {
+      "file": "NSA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 128793,
+      "sha256": "8579d193e8646a718dceff4436a9e5543316dfeadb6237764078694e4ca71bf8"
+    },
+    {
+      "file": "NSP.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 139150,
+      "sha256": "8e191012787032d921eadf6400d8bdb2b10e11e9d8f1402ddc145a3d9d1b23cf"
+    },
+    {
+      "file": "NTCT.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136879,
+      "sha256": "9995cca1ff04ec0db25f7b14818bd0f4c9f4daabe133bb619976474682ff4b46"
+    },
+    {
+      "file": "NUS.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 134973,
+      "sha256": "cb7c45da6144b03f6b2b97c711d3ada443308acc0d206e1d574c6676338b9cd7"
+    },
+    {
+      "file": "NUVA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 63693,
+      "sha256": "12cf8ddcc8077eef7057a77df59ad3cdb5e4094f245a5c2a7d336a65eb641f9d"
+    },
+    {
+      "file": "NWL.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 135538,
+      "sha256": "2eb49959be6039de3cadc0fe497daa12edc01615c200b3ae6d4ca81626295706"
+    },
+    {
+      "file": "OGN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 124870,
+      "sha256": "2bf4fd4707718991babab7bc7d376cd284f95a2f1af050c9f7c51d4b9f234955"
+    },
+    {
+      "file": "OLN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138046,
+      "sha256": "799dc5e0c2fb88401083261c2c98405026bc7a5c5dcc6ef66c82a1da84db6c12"
+    },
+    {
+      "file": "OMCL.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138696,
+      "sha256": "e446022789bc8d00537818f8f3c4018d9ffb471ada37c8e20ddc33b82224d406"
+    },
+    {
+      "file": "PACW.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 69131,
+      "sha256": "5f414d11b68ec2de40afa483ef5ab263e1bd1229e9d6e0d5c0bae76e15f34780"
+    },
+    {
+      "file": "PAYC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 143023,
+      "sha256": "7d6795780e60b5ffefd39e169bcfa776181d7f8c2eb2c98dc5c57377e9a2ac30"
+    },
+    {
+      "file": "PBCT.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 32053,
+      "sha256": "a3cad74c1e35193070c15bbc6e8f1a286ea41346b49fc23a1d277852e7d0668c"
+    },
+    {
+      "file": "PCH.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 118030,
+      "sha256": "9bdd9b1243402fef83bc5747c20102cac5f08e3f768587752d75025191ac25db"
+    },
+    {
+      "file": "PDCE.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 62267,
+      "sha256": "40acf1d24620f48c5999e2f084f4c0a08cefa9da0b20df354aabd3ae1696abe4"
+    },
+    {
+      "file": "PDCO.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 100506,
+      "sha256": "3014749f2eafd77c84286c8014a40f71f30537f32137ba677a600f8917aca555"
+    },
+    {
+      "file": "PEB.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138077,
+      "sha256": "61fa461b34b6b6d9a673d7a0badca3345f85b7b58a8a7b1b02a3bbf6817fe875"
+    },
+    {
+      "file": "PENN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 139038,
+      "sha256": "b42e80d813488fa6185c2ebd7f4d49f8b88af83c053cf8b8c5ee83d8ddeb0999"
+    },
+    {
+      "file": "PGNY.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137574,
+      "sha256": "203a5bf5776f5564b57e2ba2d1287027d450fbe82437fd2307ad8e86ba33a63f"
+    },
+    {
+      "file": "POOL.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 143049,
+      "sha256": "36c4d52fdb20524dbbcaea6eaeafecc71f59e6cc4d08d6b528d6826f8c94a97a"
+    },
+    {
+      "file": "POWI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137212,
+      "sha256": "b7a6144d2434a2435a18c17734c465f62252cba82b7c1d0b642f7ababfcf7b5a"
+    },
+    {
+      "file": "PRG.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 135618,
+      "sha256": "cded283f3d5fc505317d17765a60375492c7952c6c24df7ee83e73bedcb7215e"
+    },
+    {
+      "file": "PRGO.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137909,
+      "sha256": "50707e31a569d12687f47d8db12d4eb5d67174fd9920cbaddaa2c43fb28b0713"
+    },
+    {
+      "file": "PSB.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 39657,
+      "sha256": "73721d8a4045660933c816e2c355d9569c11a169535b4d00fcb4bd1d208d40b0"
+    },
+    {
+      "file": "PXD.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 82896,
+      "sha256": "ad0cf919d6d065b6cd35cb235f8783153f5461f5f05b167f29c0c5addd2bcc3f"
+    },
+    {
+      "file": "PZZA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138128,
+      "sha256": "6a39f70b207f80461db643d68a7a28fafd9f7ed8fc53a35c608ca505383edffb"
+    },
+    {
+      "file": "QDEL.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138805,
+      "sha256": "83bf34343b772fafe04bea7a605bf05668bd71cbee1055886e58772b80684b7c"
+    },
+    {
+      "file": "QRVO.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137245,
+      "sha256": "fae76b19c48a014debc7361b93dfe26052492d4497caf7bc6738964f12600c68"
+    },
+    {
+      "file": "RAMP.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 135207,
+      "sha256": "eba9907fe25b8e9d7a8875ac1aa8d013c3135c9c536c441b090e562809708b07"
+    },
+    {
+      "file": "RCM.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 91848,
+      "sha256": "eb54c45280b1246ed26dc0135d0beb3a79de454f4574a00b9cbb975e7d0c3e13"
+    },
+    {
+      "file": "RHI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138344,
+      "sha256": "577ce30d13f091a52fa7b636885e6fe6e4618163f0051e7055da408aac2007c6"
+    },
+    {
+      "file": "ROKU.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 139718,
+      "sha256": "7cff8553b556debe771937014339250bba39ea5b6b3fc8bbf8f7b5b4ae40c33b"
+    },
+    {
+      "file": "RUN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138350,
+      "sha256": "c11ca55c3cfd3e5db6e79621c074a618de51491d9596f016090aefb487950e3c"
+    },
+    {
+      "file": "RXO.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 92631,
+      "sha256": "a40efcb2b4b4b1d35db51ac020eb1e6812d00af44c6c57e38af0d410749893e0"
+    },
+    {
+      "file": "SABR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 133965,
+      "sha256": "497c5334dc773b11a2cdbaf6477275d12b1d5031caeffd59a93037fa677e083a"
+    },
+    {
+      "file": "SAFM.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 39985,
+      "sha256": "fe5e08516d64b94caa855f11fbd5451901be3d757b361c2dfbfe2f11b672fc7e"
+    },
+    {
+      "file": "SAIL.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 40087,
+      "sha256": "a53b5416e0d07a08bd232b1bd41d419fdb25c506c83cc78565497fb5e0b33cf0"
+    },
+    {
+      "file": "SAM.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 142927,
+      "sha256": "ef335af404c99558c9b30a1575986941226e21df0894498131977959214660f2"
+    },
+    {
+      "file": "SBNY.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 96480,
+      "sha256": "eb413f2631277f8ad8531d3bc5a0aea5da5bac0b8bec0adbc550c2cfcc69b5b8"
+    },
+    {
+      "file": "SEDG.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 140853,
+      "sha256": "613b38000dab49840163e5b62c22261cb91a3c614670f4103257d0d70c69a54d"
+    },
+    {
+      "file": "SEE.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 123000,
+      "sha256": "5fc57adea88f1e492bd710a3179ee23be967abba04f28c53552c22684fc3aa23"
+    },
+    {
+      "file": "SIVB.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 55068,
+      "sha256": "e8550c5d5ad0c6686b27a3df60b179d2e00f5001dd4290460bed0a2f764808ce"
+    },
+    {
+      "file": "SIX.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 82934,
+      "sha256": "f9555bbc33e86188a11094a3fb1a96db9f8e1f692d177b7ce1b5f944048eb0c0"
+    },
+    {
+      "file": "SKX.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 110219,
+      "sha256": "fe34c5d77087be9c7f2bf979ba5ec742b17c11dd20527385af766c59546ef86e"
+    },
+    {
+      "file": "SLG.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137598,
+      "sha256": "422f017c51de2fa66eba900ed705ea4ed14f9e175b97621f03a86364e49603af"
+    },
+    {
+      "file": "SNV.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 116903,
+      "sha256": "2d3f8fd651eb8e0c2f3517296115c0edfecf077289c7290d3b5064bb6a3ddead"
+    },
+    {
+      "file": "SPWR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136904,
+      "sha256": "51a503290f2b83b61a42f87f769078f20a198eae74e1c5d4f7e3c387d0b9cdbb"
+    },
+    {
+      "file": "SRC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 72458,
+      "sha256": "3d5b94e38811f579de3f72fd6e729169c0924b2f3ae271835c25550c0781451c"
+    },
+    {
+      "file": "SRCL.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 90158,
+      "sha256": "d14407a57c1947f0ad9c2ead10151505f6f8c0a6b6f9ac10e7d2f8dd00e6cd2c"
+    },
+    {
+      "file": "SRPT.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 140341,
+      "sha256": "05ef1d90b340558e01d66f284e908640799cdb4f5dfc63592ae7a3d99f2686b4"
+    },
+    {
+      "file": "STAA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137879,
+      "sha256": "94d9e61481e0d704257a90584430ecbda262efca625e1e844d6941f614e5d9d0"
+    },
+    {
+      "file": "STL.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 28031,
+      "sha256": "ab0096fbee4f616a28456361dd97fda46c4985fde7f4edcb99ca4971e4038dce"
+    },
+    {
+      "file": "STOR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 51014,
+      "sha256": "378a1ec599cb50911d3c5b80f5d3a52395855c1806a8ac652ca41357b0db177b"
+    },
+    {
+      "file": "STRA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137156,
+      "sha256": "85d962e58465107ca4dcd68e714bec1b8f9e7a8e4f8e3b1f08f283552ac822e4"
+    },
+    {
+      "file": "SWAV.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 83996,
+      "sha256": "59b394021334cd8acd001168ccc4e5e796e5c8d4f356886b2c5c345df682671e"
+    },
+    {
+      "file": "SWN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 85950,
+      "sha256": "6a97d8759abd2d335090f0df98237d8e2e7b775cc74d2967898f89d83c63a3e4"
+    },
+    {
+      "file": "SXT.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137543,
+      "sha256": "e13dc5d4ad99bcb43a79a4a8c39ac6df75cbc81a8d6180a0312c4d7b34a54f5e"
+    },
+    {
+      "file": "SYNH.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 65563,
+      "sha256": "aa58f20c4d8d1d70400074ce472348c28841904c1121bbad4efd217bae34c5ac"
+    },
+    {
+      "file": "TAP.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138268,
+      "sha256": "dde337b0d7e4b7af104510245bf70b186e86427d2a8f7e768226239b31fa3062"
+    },
+    {
+      "file": "TDC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137546,
+      "sha256": "c705412b11f4af69294292063221b6d019449eda4b08f3c86e6038aa9b107dc5"
+    },
+    {
+      "file": "TDS.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137409,
+      "sha256": "b49e339435e6f5c29f960576da3c713ee0d11678e958cbc653bb9b75527bc617"
+    },
+    {
+      "file": "TFX.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 143085,
+      "sha256": "d2d96b7c8536235261f9bdb04745d94361a46a49c68daeda9bcfdd7b553ad133"
+    },
+    {
+      "file": "TGNA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 122293,
+      "sha256": "b01967b00e2f22d10563b997a579c5aada3d9c36896f28232606be43eafc7a0b"
+    },
+    {
+      "file": "THS.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 118621,
+      "sha256": "128a322e2b46b8bd24350657ffb0f867164f4b85f1c7ec010368a831d9183ee7"
+    },
+    {
+      "file": "TMHC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 129375,
+      "sha256": "ba59182e9c9f415faa9deb2d817c6850ac7c638f01efddedbb58e01184b7f1b7"
+    },
+    {
+      "file": "TNDM.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138632,
+      "sha256": "193d6d717e326fd523f9c4ed42c5da0259fb707ed61dfa8147b5f85126f46ef4"
+    },
+    {
+      "file": "TPH.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 125158,
+      "sha256": "2aa355f08171cb3e035b9657aa284dbe62d2636ffd5ef319b9ec621852592eca"
+    },
+    {
+      "file": "TR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136580,
+      "sha256": "f1281b33e94499a329e58c8fe2f249e09e73748ddc417209ae0fcdd8fc79a539"
+    },
+    {
+      "file": "TREE.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138392,
+      "sha256": "33fb1f07b02f40cd16b6eee1f4f1b7aeb9552fc3dbc95d7c41448997e8d69606"
+    },
+    {
+      "file": "TRIP.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138231,
+      "sha256": "cab5e2cde6bd2896d96852d44b2168796e895035bd59791bc2e8bdf20f89384d"
+    },
+    {
+      "file": "TRMK.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136825,
+      "sha256": "56fd5ae0bf7a8a5eb202c7b40fc4ab229279a89ff89bb0fd36343d9ca1c8457c"
+    },
+    {
+      "file": "TRN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137008,
+      "sha256": "03801da3e5bccccb1b3cc10f5d1450ca33b11a745eff095d92761666231dd431"
+    },
+    {
+      "file": "TTD.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 139367,
+      "sha256": "9c8e7bd0e5d7356d2eedc91acbb1c06ab9bce0b9a3c34697e9dd4c55a9618143"
+    },
+    {
+      "file": "TWTR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 45493,
+      "sha256": "a807c9bc7c18dec9f445232178e40cb764492e839116fa43dda77d6252a6a163"
+    },
+    {
+      "file": "UAA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 134749,
+      "sha256": "90cd8f270c86f8c8774c0968bcb9796e27178c5724f0620a89f9ad4fe9d44dcb"
+    },
+    {
+      "file": "UA_UAA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 134752,
+      "sha256": "d0431db80e186b50779a605dcc09c85f4578b4132ae0df16cee2909a00d7fa86"
+    },
+    {
+      "file": "UE.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137374,
+      "sha256": "039ca9429e8894d6fca49bc9188dab8c7118ae3cd0414d838a5b90d2752bad99"
+    },
+    {
+      "file": "UMPQ.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 52622,
+      "sha256": "9e6b96707df02aeffb4e42a905ad93c98f5e76e7428cf1acb0d9e5b91a292782"
+    },
+    {
+      "file": "UNVR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 61828,
+      "sha256": "10c9772412459449d6df15c29cf8d230de9ccd01266230669f464d1664170991"
+    },
+    {
+      "file": "URBN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138203,
+      "sha256": "88b820ba8da06c4e17fb32e1a493c36c71e6c91bb5fd1089111af4bfa8e0572b"
+    },
+    {
+      "file": "VAC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 140117,
+      "sha256": "523e7045160c4782871e1bd1a0811244b01c8369502b3207c4ca0f2916afab03"
+    },
+    {
+      "file": "VSAT.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137222,
+      "sha256": "459bec18cd0547e9790221ee12d0095663905de796acb82db79f8f080e9d0710"
+    },
+    {
+      "file": "VSCO_NOW_VSXY_.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 121661,
+      "sha256": "06cd0d8eac1fddf3838ba4d8a7f500f6468b2f86648eb3c2ca769b66f21cca61"
+    },
+    {
+      "file": "VSH.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137911,
+      "sha256": "3b388fbec4d40230e8c8b9adc377501ed9fc22c8e3c47fc79dea77bdeb8a41cc"
+    },
+    {
+      "file": "VSTS.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 71112,
+      "sha256": "b542c595b4cb01eee8936b4fd568e11b1a8923738d85b040d27091b16785c2ee"
+    },
+    {
+      "file": "VYX.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137236,
+      "sha256": "67f162fd13c0e309fc4769d2c3ac3d6dc1614b38f9bec788e9f3abea46a8d1d4"
+    },
+    {
+      "file": "WAFD.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136774,
+      "sha256": "04327ac63ca691354a8b415cbfba5ed4599267caa243f600bf03486a2c4de985"
+    },
+    {
+      "file": "WBA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 109939,
+      "sha256": "ad24352d01209ac98203bb9b18059efdb5482cb895dbeea9ab47492a6a22e940"
+    },
+    {
+      "file": "WBD.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 103115,
+      "sha256": "75ecdd8d6c66d8cf5956154897f067285e6466d687f723ab3ec96d11938c1a25"
+    },
+    {
+      "file": "WBS.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 131130,
+      "sha256": "38571a36b9ecdaa76359d5d8f9a9994eb693f64297add0dc89f2092f2fca14fb"
+    },
+    {
+      "file": "WEN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137502,
+      "sha256": "813976f36fcbbf1eaa4c9636cef5af9dccfe80a2526024c86eb765168b23cc14"
+    },
+    {
+      "file": "WERN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137078,
+      "sha256": "15250080ed6b0f732d1d22ad7c9720b784f8fc0e84a8ea397e9fcba8bab6b902"
+    },
+    {
+      "file": "WLY.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 105423,
+      "sha256": "8261606d6ee7c966d1b3cd2e16203739584d5fb10289805b99fcaa463ea40686"
+    },
+    {
+      "file": "WOLF.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138407,
+      "sha256": "60737cd914bb026ee0d010285129a218e30b76ed5c9e4da5cef83e7fcd0b1d67"
+    },
+    {
+      "file": "WOR.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136831,
+      "sha256": "a7d39d2b670f2133c9bf145915c98f6f57a9ae2c5ea686ac71925bb33f687fcb"
+    },
+    {
+      "file": "WRI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 16556,
+      "sha256": "dcae9b5231872c391e94449cba73e1a84da9d4de35b8357ec7c8d47f78bcf90c"
+    },
+    {
+      "file": "WRK.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138326,
+      "sha256": "04c33e77eb96da9b13c75b46e19570eb67eea92ba1587f2653a65155cf961ae1"
+    },
+    {
+      "file": "WU.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137140,
+      "sha256": "f50b950d5f88aa3c67578901bdd8622c1fece2ff1233b7d82e227baa3ff97341"
+    },
+    {
+      "file": "WW.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 103848,
+      "sha256": "3850a8493b3bfae3b51cf6e0d7d81630436900f2749ed7b451501031acf4c4bf"
+    },
+    {
+      "file": "X.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 105649,
+      "sha256": "72fbcc6a82f493065f412d43098b628d0d9ce892dbed28cce9260abbdc607544"
+    },
+    {
+      "file": "XEC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 20306,
+      "sha256": "ea1b0902e977f06268286e86a0bf864cb78743355d1c05d8c9c8a4877cfd5347"
+    },
+    {
+      "file": "XLNX.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 30114,
+      "sha256": "3f9491f5b48cd465fc49fc57322aa09e25b8675d1cf6c067349c307f2286d513"
+    },
+    {
+      "file": "XRX.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 136678,
+      "sha256": "265b61dc62201a963bf44c216b3e13ea29fd6fb6af6bd16c485e0cfe4ed20ea4"
+    },
+    {
+      "file": "Y.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 45362,
+      "sha256": "816b0a29673205bea956f6bece1f95ecca55e376149e7e8b7f46306e5fed1252"
+    },
+    {
+      "file": "YELP.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 137131,
+      "sha256": "92c7c2d0c651867cabc6dc16aa12239a0363c3459a37ef9859f13b2be66d50dc"
+    },
+    {
+      "file": "ZD.json",
+      "rows": 1,
+      "query": "StockBarsRequest(asof=last_member, 2020-11-10..2026-11-30)",
+      "bytes": 138077,
+      "sha256": "083cf9dfa3fc51473d8db46dfdc285f44408e8240cda8bcabe2263850ee871ea"
+    }
+  ]
+}

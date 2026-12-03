@@ -1,0 +1,27 @@
+{
+  "source": "production Supabase Postgres, read-only transaction",
+  "pulled_at": "2026-12-02T20:42:43.508892+00:00",
+  "files": [
+    {
+      "file": "table.bot_config.jsonl",
+      "rows": 6,
+      "query": "select * from \"bot_config\" order by 1",
+      "bytes": 1570,
+      "sha256": "ce94f930318a270762c8d1658e54633cf70931056bb86ed92048bb4fc9ae9a9f"
+    },
+    {
+      "file": "table.bot_decisions.jsonl",
+      "rows": 1476,
+      "query": "select * from \"bot_decisions\" order by 1",
+      "bytes": 830765,
+      "sha256": "959e7c76c614e0de51f8502e25212d9a56a4f1bec682c0d57af4e61f34adb5fc"
+    },
+    {
+      "file": "table.bot_equity_snapshots.jsonl",
+      "rows": 321,
+      "query": "select * from \"bot_equity_snapshots\" order by 1",
+      "bytes": 51440,
+      "sha256": "30e8631ade34421716d27dc9e67d1cf07408d005c3435179bfa6f97a4c25ad60"
+    }
+  ]
+}

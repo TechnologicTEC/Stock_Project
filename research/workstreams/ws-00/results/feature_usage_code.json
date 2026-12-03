@@ -1,0 +1,849 @@
+{
+ "total": {
+  "features": 27,
+  "code_lines": 20515,
+  "test_cases_in_table": 1699,
+  "test_cases_collected": 1699,
+  "code_files": 100
+ },
+ "rows": [
+  {
+   "feature": "Home dashboard",
+   "files": 1,
+   "code_lines": 242,
+   "test_files": 1,
+   "test_cases": 9,
+   "third_party": [
+    "streamlit"
+   ],
+   "third_party_only_here": [],
+   "imported_by_other_features": [],
+   "n_outside_importers": 0,
+   "commits": 16,
+   "fixes": 5,
+   "first_commit": "2026-06-28",
+   "last_commit": "2026-11-03",
+   "code_files": [
+    "app/main.py"
+   ]
+  },
+  {
+   "feature": "Holdings, wallet, currency",
+   "files": 4,
+   "code_lines": 1452,
+   "test_files": 3,
+   "test_cases": 106,
+   "third_party": [
+    "pandas",
+    "plotly",
+    "requests",
+    "sqlalchemy",
+    "streamlit"
+   ],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Assistant",
+    "Backtesting page",
+    "Home dashboard",
+    "News and FinBERT sentiment",
+    "Paper Trading page (manual orders)",
+    "Portfolio Health",
+    "Projection",
+    "Screener and score engine",
+    "Shared page plumbing (theme, page cache, time)",
+    "Sign-in, roles, database access",
+    "Validation (page, engine, monthly job)",
+    "Watchlist"
+   ],
+   "n_outside_importers": 14,
+   "commits": 28,
+   "fixes": 8,
+   "first_commit": "2026-06-28",
+   "last_commit": "2026-11-02",
+   "code_files": [
+    "app/pages/1_portfolio.py",
+    "engine/portfolio.py",
+    "engine/currency.py",
+    "engine/data_sources/frankfurter_client.py"
+   ]
+  },
+  {
+   "feature": "Screener and score engine",
+   "files": 3,
+   "code_lines": 1463,
+   "test_files": 2,
+   "test_cases": 118,
+   "third_party": [
+    "pandas",
+    "pandas_ta_classic",
+    "plotly",
+    "streamlit"
+   ],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Assistant",
+    "Bot strategies: top 15, Strong Buy, shared",
+    "Creator Signals (page, pipeline, digest)",
+    "Cross-signal summary",
+    "Home dashboard",
+    "Projection",
+    "Shared page plumbing (theme, page cache, time)",
+    "Validation (page, engine, monthly job)",
+    "Weekly leaderboard"
+   ],
+   "n_outside_importers": 10,
+   "commits": 31,
+   "fixes": 7,
+   "first_commit": "2026-06-29",
+   "last_commit": "2026-11-03",
+   "code_files": [
+    "app/pages/2_screener.py",
+    "engine/screener.py",
+    "scripts/inspect_metrics.py"
+   ]
+  },
+  {
+   "feature": "Weekly leaderboard",
+   "files": 2,
+   "code_lines": 229,
+   "test_files": 2,
+   "test_cases": 22,
+   "third_party": [],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Bot strategies: top 15, Strong Buy, shared",
+    "Projection",
+    "Screener and score engine",
+    "Validation (page, engine, monthly job)"
+   ],
+   "n_outside_importers": 7,
+   "commits": 10,
+   "fixes": 3,
+   "first_commit": "2026-07-16",
+   "last_commit": "2026-12-02",
+   "code_files": [
+    "scripts/screen_universe.py",
+    "engine/universe.py"
+   ]
+  },
+  {
+   "feature": "Watchlist",
+   "files": 1,
+   "code_lines": 71,
+   "test_files": 1,
+   "test_cases": 9,
+   "third_party": [
+    "sqlalchemy"
+   ],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Assistant",
+    "Backtesting page",
+    "Creator Signals (page, pipeline, digest)",
+    "News and FinBERT sentiment",
+    "Paper Trading page (manual orders)",
+    "Screener and score engine",
+    "Shared page plumbing (theme, page cache, time)",
+    "Validation (page, engine, monthly job)"
+   ],
+   "n_outside_importers": 8,
+   "commits": 2,
+   "fixes": 0,
+   "first_commit": "2026-06-29",
+   "last_commit": "2026-08-03",
+   "code_files": [
+    "engine/watchlist.py"
+   ]
+  },
+  {
+   "feature": "Portfolio Health",
+   "files": 2,
+   "code_lines": 549,
+   "test_files": 2,
+   "test_cases": 57,
+   "third_party": [
+    "numpy",
+    "pandas",
+    "plotly",
+    "streamlit"
+   ],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Assistant",
+    "Backtesting page",
+    "Shared page plumbing (theme, page cache, time)"
+   ],
+   "n_outside_importers": 3,
+   "commits": 17,
+   "fixes": 3,
+   "first_commit": "2026-06-30",
+   "last_commit": "2026-11-03",
+   "code_files": [
+    "app/pages/3_health.py",
+    "engine/health.py"
+   ]
+  },
+  {
+   "feature": "Projection",
+   "files": 1,
+   "code_lines": 502,
+   "test_files": 1,
+   "test_cases": 35,
+   "third_party": [
+    "numpy",
+    "pandas"
+   ],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Assistant",
+    "Portfolio Health",
+    "Validation (page, engine, monthly job)"
+   ],
+   "n_outside_importers": 4,
+   "commits": 6,
+   "fixes": 0,
+   "first_commit": "2026-07-03",
+   "last_commit": "2026-12-02",
+   "code_files": [
+    "engine/projections.py"
+   ]
+  },
+  {
+   "feature": "News and FinBERT sentiment",
+   "files": 4,
+   "code_lines": 539,
+   "test_files": 3,
+   "test_cases": 27,
+   "third_party": [
+    "bs4",
+    "pandas",
+    "requests",
+    "streamlit",
+    "transformers"
+   ],
+   "third_party_only_here": [
+    "transformers"
+   ],
+   "imported_by_other_features": [
+    "Assistant",
+    "Cross-signal summary",
+    "Earnings and 8-K figures",
+    "Portfolio Health",
+    "Price and data cache, nightly refresh",
+    "Screener and score engine",
+    "Shared page plumbing (theme, page cache, time)"
+   ],
+   "n_outside_importers": 7,
+   "commits": 14,
+   "fixes": 2,
+   "first_commit": "2026-07-01",
+   "last_commit": "2026-11-02",
+   "code_files": [
+    "app/pages/4_news.py",
+    "engine/news.py",
+    "engine/sentiment.py",
+    "engine/data_sources/rss_client.py"
+   ]
+  },
+  {
+   "feature": "Earnings and 8-K figures",
+   "files": 1,
+   "code_lines": 207,
+   "test_files": 1,
+   "test_cases": 17,
+   "third_party": [],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Assistant",
+    "Cross-signal summary",
+    "News and FinBERT sentiment",
+    "Shared page plumbing (theme, page cache, time)"
+   ],
+   "n_outside_importers": 4,
+   "commits": 5,
+   "fixes": 1,
+   "first_commit": "2026-07-01",
+   "last_commit": "2026-11-02",
+   "code_files": [
+    "engine/earnings.py"
+   ]
+  },
+  {
+   "feature": "Cross-signal summary",
+   "files": 1,
+   "code_lines": 94,
+   "test_files": 1,
+   "test_cases": 9,
+   "third_party": [],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Shared page plumbing (theme, page cache, time)"
+   ],
+   "n_outside_importers": 1,
+   "commits": 4,
+   "fixes": 2,
+   "first_commit": "2026-07-11",
+   "last_commit": "2026-10-27",
+   "code_files": [
+    "engine/signals.py"
+   ]
+  },
+  {
+   "feature": "Backtesting page",
+   "files": 2,
+   "code_lines": 383,
+   "test_files": 2,
+   "test_cases": 12,
+   "third_party": [
+    "numpy",
+    "pandas",
+    "pandas_ta_classic",
+    "plotly",
+    "streamlit"
+   ],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Bot strategy: golden cross"
+   ],
+   "n_outside_importers": 1,
+   "commits": 9,
+   "fixes": 3,
+   "first_commit": "2026-07-01",
+   "last_commit": "2026-11-03",
+   "code_files": [
+    "app/pages/5_backtest.py",
+    "engine/backtest.py"
+   ]
+  },
+  {
+   "feature": "Validation (page, engine, monthly job)",
+   "files": 5,
+   "code_lines": 1614,
+   "test_files": 5,
+   "test_cases": 106,
+   "third_party": [
+    "pandas",
+    "plotly",
+    "sqlalchemy",
+    "streamlit"
+   ],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Home dashboard",
+    "Projection",
+    "Screener and score engine"
+   ],
+   "n_outside_importers": 3,
+   "commits": 34,
+   "fixes": 9,
+   "first_commit": "2026-07-02",
+   "last_commit": "2026-12-02",
+   "code_files": [
+    "app/pages/6_validation.py",
+    "engine/screener_validation.py",
+    "engine/screener_history.py",
+    "engine/data_sources/edgar_fundamentals.py",
+    "scripts/validate_universe.py"
+   ]
+  },
+  {
+   "feature": "Historical analyst and news-tone inputs",
+   "files": 2,
+   "code_lines": 242,
+   "test_files": 2,
+   "test_cases": 22,
+   "third_party": [
+    "google"
+   ],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Validation (page, engine, monthly job)"
+   ],
+   "n_outside_importers": 2,
+   "commits": 5,
+   "fixes": 4,
+   "first_commit": "2026-07-02",
+   "last_commit": "2026-07-15",
+   "code_files": [
+    "engine/data_sources/analyst_history.py",
+    "engine/data_sources/gdelt_client.py"
+   ]
+  },
+  {
+   "feature": "Paper Trading page (manual orders)",
+   "files": 2,
+   "code_lines": 414,
+   "test_files": 2,
+   "test_cases": 25,
+   "third_party": [
+    "pandas",
+    "plotly",
+    "streamlit"
+   ],
+   "third_party_only_here": [],
+   "imported_by_other_features": [],
+   "n_outside_importers": 0,
+   "commits": 10,
+   "fixes": 1,
+   "first_commit": "2026-07-03",
+   "last_commit": "2026-11-02",
+   "code_files": [
+    "app/pages/7_paper_trading.py",
+    "engine/paper_trading.py"
+   ]
+  },
+  {
+   "feature": "Assistant",
+   "files": 4,
+   "code_lines": 764,
+   "test_files": 5,
+   "test_cases": 47,
+   "third_party": [
+    "google",
+    "streamlit"
+   ],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Creator Signals (page, pipeline, digest)"
+   ],
+   "n_outside_importers": 2,
+   "commits": 13,
+   "fixes": 3,
+   "first_commit": "2026-07-03",
+   "last_commit": "2026-11-02",
+   "code_files": [
+    "app/pages/8_chat.py",
+    "engine/chat.py",
+    "engine/chat_tools.py",
+    "engine/chat_llm.py"
+   ]
+  },
+  {
+   "feature": "Settings and key vault",
+   "files": 2,
+   "code_lines": 205,
+   "test_files": 2,
+   "test_cases": 11,
+   "third_party": [
+    "cryptography",
+    "sqlalchemy",
+    "streamlit"
+   ],
+   "third_party_only_here": [
+    "cryptography"
+   ],
+   "imported_by_other_features": [
+    "Assistant",
+    "Creator Signals (page, pipeline, digest)",
+    "Price and data cache, nightly refresh",
+    "Shared page plumbing (theme, page cache, time)",
+    "Sign-in, roles, database access",
+    "Trading bots: runner, rails, journal"
+   ],
+   "n_outside_importers": 11,
+   "commits": 4,
+   "fixes": 1,
+   "first_commit": "2026-07-05",
+   "last_commit": "2026-11-02",
+   "code_files": [
+    "app/pages/9_settings.py",
+    "engine/credentials.py"
+   ]
+  },
+  {
+   "feature": "Creator Signals (page, pipeline, digest)",
+   "files": 11,
+   "code_lines": 1515,
+   "test_files": 11,
+   "test_cases": 156,
+   "third_party": [
+    "bs4",
+    "requests",
+    "sqlalchemy",
+    "streamlit",
+    "youtube_transcript_api"
+   ],
+   "third_party_only_here": [
+    "youtube_transcript_api"
+   ],
+   "imported_by_other_features": [
+    "Bot strategy: creator conviction",
+    "Cross-signal summary",
+    "Home dashboard",
+    "Shared page plumbing (theme, page cache, time)"
+   ],
+   "n_outside_importers": 4,
+   "commits": 28,
+   "fixes": 6,
+   "first_commit": "2026-07-09",
+   "last_commit": "2026-12-02",
+   "code_files": [
+    "app/pages/10_creator_signals.py",
+    "engine/creator_signals.py",
+    "engine/creator_digest.py",
+    "engine/mailer.py",
+    "engine/sponsorship.py",
+    "engine/ticker_extraction.py",
+    "engine/data_sources/youtube_client.py",
+    "engine/data_sources/youtube_data_api.py",
+    "engine/data_sources/supadata_client.py",
+    "engine/data_sources/sec_tickers.py",
+    "scripts/scan_creators.py"
+   ]
+  },
+  {
+   "feature": "Trading bots: page",
+   "files": 6,
+   "code_lines": 1938,
+   "test_files": 5,
+   "test_cases": 174,
+   "third_party": [
+    "alpaca",
+    "plotly",
+    "streamlit"
+   ],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Bot strategy: creator conviction",
+    "Bot strategy: top decile",
+    "Price and data cache, nightly refresh",
+    "Shared page plumbing (theme, page cache, time)",
+    "Trading bots: runner, rails, journal"
+   ],
+   "n_outside_importers": 5,
+   "commits": 35,
+   "fixes": 6,
+   "first_commit": "2026-09-01",
+   "last_commit": "2026-12-02",
+   "code_files": [
+    "app/pages/11_bot.py",
+    "app/_bot_panels.py",
+    "engine/bot/live.py",
+    "engine/bot/positions.py",
+    "engine/bot/performance.py",
+    "engine/bot/decile_spread.py"
+   ]
+  },
+  {
+   "feature": "Trading bots: runner, rails, journal",
+   "files": 14,
+   "code_lines": 2462,
+   "test_files": 7,
+   "test_cases": 262,
+   "third_party": [
+    "alpaca",
+    "requests",
+    "sqlalchemy"
+   ],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Bot strategies: top 15, Strong Buy, shared",
+    "Bot strategy: creator conviction",
+    "Bot strategy: golden cross",
+    "Bot strategy: top decile",
+    "Home dashboard",
+    "Price and data cache, nightly refresh",
+    "Screener and score engine",
+    "Shared page plumbing (theme, page cache, time)",
+    "Trading bots: page"
+   ],
+   "n_outside_importers": 15,
+   "commits": 49,
+   "fixes": 5,
+   "first_commit": "2026-09-01",
+   "last_commit": "2026-12-02",
+   "code_files": [
+    "scripts/run_bot.py",
+    "scripts/seed_bot_config.py",
+    "scripts/check_fills.py",
+    "engine/bot/__init__.py",
+    "engine/bot/accounts.py",
+    "engine/bot/corporate_actions.py",
+    "engine/bot/equity_sync.py",
+    "engine/bot/executor.py",
+    "engine/bot/fill_sync.py",
+    "engine/bot/journal.py",
+    "engine/bot/liquidity.py",
+    "engine/bot/risk.py",
+    "engine/bot/strategies/__init__.py",
+    "engine/bot/strategies/spy_harness.py"
+   ]
+  },
+  {
+   "feature": "Bot strategy: golden cross",
+   "files": 1,
+   "code_lines": 133,
+   "test_files": 1,
+   "test_cases": 21,
+   "third_party": [
+    "pandas_ta_classic"
+   ],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Shared page plumbing (theme, page cache, time)",
+    "Trading bots: page",
+    "Trading bots: runner, rails, journal"
+   ],
+   "n_outside_importers": 3,
+   "commits": 4,
+   "fixes": 0,
+   "first_commit": "2026-09-01",
+   "last_commit": "2026-10-16",
+   "code_files": [
+    "engine/bot/strategies/golden_cross.py"
+   ]
+  },
+  {
+   "feature": "Bot strategies: top 15, Strong Buy, shared",
+   "files": 3,
+   "code_lines": 548,
+   "test_files": 1,
+   "test_cases": 92,
+   "third_party": [],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Bot strategy: creator conviction",
+    "Bot strategy: top decile",
+    "Home dashboard",
+    "Screener and score engine",
+    "Shared page plumbing (theme, page cache, time)",
+    "Trading bots: page",
+    "Trading bots: runner, rails, journal"
+   ],
+   "n_outside_importers": 7,
+   "commits": 17,
+   "fixes": 3,
+   "first_commit": "2026-09-01",
+   "last_commit": "2026-11-03",
+   "code_files": [
+    "engine/bot/strategies/composite_rebalance.py",
+    "engine/bot/strategies/score_threshold.py",
+    "engine/bot/strategies/screener_common.py"
+   ]
+  },
+  {
+   "feature": "Bot strategy: top decile",
+   "files": 1,
+   "code_lines": 200,
+   "test_files": 1,
+   "test_cases": 55,
+   "third_party": [],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Trading bots: runner, rails, journal"
+   ],
+   "n_outside_importers": 1,
+   "commits": 10,
+   "fixes": 2,
+   "first_commit": "2026-09-01",
+   "last_commit": "2026-11-03",
+   "code_files": [
+    "engine/bot/strategies/top_decile_long.py"
+   ]
+  },
+  {
+   "feature": "Bot strategy: creator conviction",
+   "files": 1,
+   "code_lines": 370,
+   "test_files": 1,
+   "test_cases": 73,
+   "third_party": [],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Shared page plumbing (theme, page cache, time)",
+    "Trading bots: page",
+    "Trading bots: runner, rails, journal"
+   ],
+   "n_outside_importers": 3,
+   "commits": 10,
+   "fixes": 0,
+   "first_commit": "2026-09-01",
+   "last_commit": "2026-10-27",
+   "code_files": [
+    "engine/bot/strategies/creator_conviction.py"
+   ]
+  },
+  {
+   "feature": "Sign-in, roles, database access",
+   "files": 7,
+   "code_lines": 1098,
+   "test_files": 6,
+   "test_cases": 47,
+   "third_party": [
+    "alembic",
+    "sqlalchemy",
+    "streamlit"
+   ],
+   "third_party_only_here": [
+    "alembic"
+   ],
+   "imported_by_other_features": [
+    "Assistant",
+    "Backtesting page",
+    "Creator Signals (page, pipeline, digest)",
+    "Holdings, wallet, currency",
+    "Home dashboard",
+    "News and FinBERT sentiment",
+    "Paper Trading page (manual orders)",
+    "Portfolio Health",
+    "Price and data cache, nightly refresh",
+    "Screener and score engine",
+    "Settings and key vault",
+    "Trading bots: page",
+    "Trading bots: runner, rails, journal",
+    "Validation (page, engine, monthly job)",
+    "Watchlist",
+    "Weekly leaderboard"
+   ],
+   "n_outside_importers": 31,
+   "commits": 24,
+   "fixes": 2,
+   "first_commit": "2026-06-28",
+   "last_commit": "2026-12-02",
+   "code_files": [
+    "app/_auth.py",
+    "engine/auth.py",
+    "db/session.py",
+    "db/models.py",
+    "db/__init__.py",
+    "scripts/setup_app_role.py",
+    "scripts/check_app_role.py"
+   ]
+  },
+  {
+   "feature": "Price and data cache, nightly refresh",
+   "files": 12,
+   "code_lines": 1990,
+   "test_files": 8,
+   "test_cases": 121,
+   "third_party": [
+    "alpaca",
+    "bs4",
+    "finnhub",
+    "fredapi",
+    "pandas",
+    "pydantic",
+    "requests",
+    "sqlalchemy",
+    "yfinance"
+   ],
+   "third_party_only_here": [
+    "finnhub",
+    "fredapi",
+    "pydantic",
+    "yfinance"
+   ],
+   "imported_by_other_features": [
+    "Assistant",
+    "Backtesting page",
+    "Bot strategy: golden cross",
+    "Creator Signals (page, pipeline, digest)",
+    "Earnings and 8-K figures",
+    "Historical analyst and news-tone inputs",
+    "Holdings, wallet, currency",
+    "News and FinBERT sentiment",
+    "Paper Trading page (manual orders)",
+    "Portfolio Health",
+    "Projection",
+    "Screener and score engine",
+    "Shared page plumbing (theme, page cache, time)",
+    "Trading bots: page",
+    "Trading bots: runner, rails, journal",
+    "Validation (page, engine, monthly job)",
+    "Watchlist"
+   ],
+   "n_outside_importers": 31,
+   "commits": 41,
+   "fixes": 6,
+   "first_commit": "2026-06-28",
+   "last_commit": "2026-12-02",
+   "code_files": [
+    "engine/cache.py",
+    "engine/price_history.py",
+    "engine/spinoffs.py",
+    "engine/data_sources/alpaca_client.py",
+    "engine/data_sources/finnhub_client.py",
+    "engine/data_sources/yfinance_client.py",
+    "engine/data_sources/edgar_client.py",
+    "engine/data_sources/fred_client.py",
+    "engine/data_sources/__init__.py",
+    "scripts/warm_cache.py",
+    "scripts/repair_spinoffs.py",
+    "scripts/verify_setup.py"
+   ]
+  },
+  {
+   "feature": "Job timer (Supabase pg_cron and guard)",
+   "files": 2,
+   "code_lines": 394,
+   "test_files": 2,
+   "test_cases": 43,
+   "third_party": [
+    "dotenv",
+    "sqlalchemy"
+   ],
+   "third_party_only_here": [],
+   "imported_by_other_features": [],
+   "n_outside_importers": 0,
+   "commits": 2,
+   "fixes": 0,
+   "first_commit": "2026-11-17",
+   "last_commit": "2026-11-21",
+   "code_files": [
+    "scripts/setup_github_timer.py",
+    "scripts/timer_guard.py"
+   ]
+  },
+  {
+   "feature": "Shared page plumbing (theme, page cache, time)",
+   "files": 5,
+   "code_lines": 897,
+   "test_files": 4,
+   "test_cases": 23,
+   "third_party": [
+    "dotenv",
+    "plotly",
+    "streamlit"
+   ],
+   "third_party_only_here": [],
+   "imported_by_other_features": [
+    "Assistant",
+    "Backtesting page",
+    "Bot strategies: top 15, Strong Buy, shared",
+    "Bot strategy: creator conviction",
+    "Bot strategy: golden cross",
+    "Creator Signals (page, pipeline, digest)",
+    "Cross-signal summary",
+    "Earnings and 8-K figures",
+    "Historical analyst and news-tone inputs",
+    "Holdings, wallet, currency",
+    "Home dashboard",
+    "News and FinBERT sentiment",
+    "Paper Trading page (manual orders)",
+    "Portfolio Health",
+    "Price and data cache, nightly refresh",
+    "Projection",
+    "Screener and score engine",
+    "Settings and key vault",
+    "Sign-in, roles, database access",
+    "Trading bots: page",
+    "Trading bots: runner, rails, journal",
+    "Validation (page, engine, monthly job)",
+    "Watchlist",
+    "Weekly leaderboard"
+   ],
+   "n_outside_importers": 69,
+   "commits": 35,
+   "fixes": 5,
+   "first_commit": "2026-06-28",
+   "last_commit": "2026-11-02",
+   "code_files": [
+    "app/_theme.py",
+    "app/_cache.py",
+    "engine/time_utils.py",
+    "engine/config.py",
+    "engine/__init__.py"
+   ]
+  }
+ ]
+}

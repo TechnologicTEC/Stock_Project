@@ -1,0 +1,338 @@
+{
+ "asked_at_utc": "2026-12-03T03:11:56+00:00",
+ "source": "Alpaca daily bars, raw, by as-of date",
+ "bars_asked_from": "2015-01-01",
+ "bars_asked_to": "2026-12-03",
+ "alpaca_calls": 12,
+ "what_was_read": "bar dates and counts only; no price, return, score or IC",
+ "pass_rule": "identity rule: the answers asked 15 and 45 days before the removal must be one series; first bar before the removal date; last bar no more than 10 calendar days before it; for a takeover, also no more than 10 days after it",
+ "rows": [
+  {
+   "index": "sp500",
+   "removed": "2017-01-05",
+   "ticker": "STJ",
+   "name": "St Jude Medical",
+   "reason": "Abbott Laboratories acquired St. Jude Medical.",
+   "exit": "taken over or merged",
+   "asked_as_of": [
+    "2016-11-21",
+    "2016-12-21"
+   ],
+   "every_answer": [
+    {
+     "asof": "2016-11-21",
+     "bars": 254,
+     "first": "2016-01-04",
+     "last": "2017-01-04",
+     "bars_before_removal": 254
+    },
+    {
+     "asof": "2016-12-21",
+     "bars": 254,
+     "first": "2016-01-04",
+     "last": "2017-01-04",
+     "bars_before_removal": 254
+    }
+   ],
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2016-11-21",
+      "bars": 254,
+      "first": "2016-01-04",
+      "last": "2017-01-04",
+      "bars_before_removal": 254
+     },
+     {
+      "asof": "2016-12-21",
+      "bars": 254,
+      "first": "2016-01-04",
+      "last": "2017-01-04",
+      "bars_before_removal": 254
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 254,
+    "first": "2016-01-04",
+    "last": "2017-01-04",
+    "bars_before_removal": 254
+   }
+  },
+  {
+   "index": "sp500",
+   "removed": "2017-02-28",
+   "ticker": "SE",
+   "name": "Spectra Energy",
+   "reason": "SE was acquired by ENB",
+   "exit": "taken over or merged",
+   "asked_as_of": [
+    "2017-01-14",
+    "2017-02-13"
+   ],
+   "every_answer": [
+    {
+     "asof": "2017-01-14",
+     "bars": 289,
+     "first": "2016-01-04",
+     "last": "2017-02-24",
+     "bars_before_removal": 289
+    },
+    {
+     "asof": "2017-02-13",
+     "bars": 289,
+     "first": "2016-01-04",
+     "last": "2017-02-24",
+     "bars_before_removal": 289
+    }
+   ],
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2017-01-14",
+      "bars": 289,
+      "first": "2016-01-04",
+      "last": "2017-02-24",
+      "bars_before_removal": 289
+     },
+     {
+      "asof": "2017-02-13",
+      "bars": 289,
+      "first": "2016-01-04",
+      "last": "2017-02-24",
+      "bars_before_removal": 289
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 289,
+    "first": "2016-01-04",
+    "last": "2017-02-24",
+    "bars_before_removal": 289
+   }
+  },
+  {
+   "index": "sp500",
+   "removed": "2017-03-01",
+   "ticker": "PBI",
+   "name": "Pitney Bowes",
+   "reason": "CBOE acquired BATS.",
+   "exit": "other reason",
+   "asked_as_of": [
+    "2017-01-15",
+    "2017-02-14"
+   ],
+   "every_answer": [
+    {
+     "asof": "2017-01-15",
+     "bars": 2745,
+     "first": "2016-01-04",
+     "last": "2026-12-02",
+     "bars_before_removal": 291
+    },
+    {
+     "asof": "2017-02-14",
+     "bars": 2745,
+     "first": "2016-01-04",
+     "last": "2026-12-02",
+     "bars_before_removal": 291
+    }
+   ],
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2017-01-15",
+      "bars": 2745,
+      "first": "2016-01-04",
+      "last": "2026-12-02",
+      "bars_before_removal": 291
+     },
+     {
+      "asof": "2017-02-14",
+      "bars": 2745,
+      "first": "2016-01-04",
+      "last": "2026-12-02",
+      "bars_before_removal": 291
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 2745,
+    "first": "2016-01-04",
+    "last": "2026-12-02",
+    "bars_before_removal": 291
+   }
+  },
+  {
+   "index": "sp400",
+   "removed": "2017-01-04",
+   "ticker": "IDXX",
+   "name": "IDEXX Laboratories",
+   "reason": "S&P 100 & 500 constituent Abbott Laboratories (NYSE:ABT) acquired St. Jude Medical. S&P MidCap 400 constituent IDEXX Laboratories, Inc. (NASD:IDXX) replaced St. Jude Medical, Inc. (NYSE:STJ) in the S&P 500.",
+   "exit": "other reason",
+   "asked_as_of": [
+    "2016-11-20",
+    "2016-12-20"
+   ],
+   "every_answer": [
+    {
+     "asof": "2016-11-20",
+     "bars": 2745,
+     "first": "2016-01-04",
+     "last": "2026-12-02",
+     "bars_before_removal": 253
+    },
+    {
+     "asof": "2016-12-20",
+     "bars": 2745,
+     "first": "2016-01-04",
+     "last": "2026-12-02",
+     "bars_before_removal": 253
+    }
+   ],
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2016-11-20",
+      "bars": 2745,
+      "first": "2016-01-04",
+      "last": "2026-12-02",
+      "bars_before_removal": 253
+     },
+     {
+      "asof": "2016-12-20",
+      "bars": 2745,
+      "first": "2016-01-04",
+      "last": "2026-12-02",
+      "bars_before_removal": 253
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 2745,
+    "first": "2016-01-04",
+    "last": "2026-12-02",
+    "bars_before_removal": 253
+   }
+  },
+  {
+   "index": "sp400",
+   "removed": "2017-02-02",
+   "ticker": "TGI",
+   "name": "Triumph Group",
+   "reason": "S&P 500 constituent Citrix Systems (NASD: CTXS) spun-off GetGo Inc., which was immediately acquired by LogMeIn.",
+   "exit": "other reason",
+   "asked_as_of": [
+    "2016-12-19",
+    "2017-01-18"
+   ],
+   "every_answer": [
+    {
+     "asof": "2016-12-19",
+     "bars": 2403,
+     "first": "2016-01-04",
+     "last": "2025-07-24",
+     "bars_before_removal": 273
+    },
+    {
+     "asof": "2017-01-18",
+     "bars": 2403,
+     "first": "2016-01-04",
+     "last": "2025-07-24",
+     "bars_before_removal": 273
+    }
+   ],
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2016-12-19",
+      "bars": 2403,
+      "first": "2016-01-04",
+      "last": "2025-07-24",
+      "bars_before_removal": 273
+     },
+     {
+      "asof": "2017-01-18",
+      "bars": 2403,
+      "first": "2016-01-04",
+      "last": "2025-07-24",
+      "bars_before_removal": 273
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 2403,
+    "first": "2016-01-04",
+    "last": "2025-07-24",
+    "bars_before_removal": 273
+   }
+  },
+  {
+   "index": "sp400",
+   "removed": "2017-02-28",
+   "ticker": "ISIL",
+   "name": "Intersil",
+   "reason": "Renesas Electronics acquired Intersil.",
+   "exit": "taken over or merged",
+   "asked_as_of": [
+    "2017-01-14",
+    "2017-02-13"
+   ],
+   "every_answer": [
+    {
+     "asof": "2017-01-14",
+     "bars": 288,
+     "first": "2016-01-04",
+     "last": "2017-02-23",
+     "bars_before_removal": 288
+    },
+    {
+     "asof": "2017-02-13",
+     "bars": 288,
+     "first": "2016-01-04",
+     "last": "2017-02-23",
+     "bars_before_removal": 288
+    }
+   ],
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2017-01-14",
+      "bars": 288,
+      "first": "2016-01-04",
+      "last": "2017-02-23",
+      "bars_before_removal": 288
+     },
+     {
+      "asof": "2017-02-13",
+      "bars": 288,
+      "first": "2016-01-04",
+      "last": "2017-02-23",
+      "bars_before_removal": 288
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 288,
+    "first": "2016-01-04",
+    "last": "2017-02-23",
+    "bars_before_removal": 288
+   }
+  }
+ ],
+ "summary": {
+  "sample": 6,
+  "covered": 6,
+  "not_covered": [],
+  "passed": true,
+  "first_bars": [
+   "2016-01-04"
+  ]
+ }
+}

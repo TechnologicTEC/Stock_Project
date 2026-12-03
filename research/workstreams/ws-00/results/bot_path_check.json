@@ -1,0 +1,448 @@
+{
+ "golden_cross": {
+  "from": "2026-11-04T00:00:00",
+  "sessions": 19,
+  "runs_simulated": 42,
+  "median_abs_gap": 1.9111673399407891e-07,
+  "largest_abs_gap": 5.331868047075972e-07,
+  "largest_gap_session": "2026-11-20",
+  "largest_gap": 5.331868047075972e-07,
+  "last_session_gap": 4.399871134097566e-08,
+  "within_tolerance": true,
+  "sessions_over_max_tolerance": [],
+  "fills_live": 0,
+  "fills_simulated": 0,
+  "fills_only_live": [],
+  "fills_only_simulated": [],
+  "cancelled_for_no_open": [],
+  "problems": [],
+  "daily": [
+   {
+    "session": "2026-11-04",
+    "simulated": 10064.7,
+    "official": 10064.7,
+    "gap": 2.0269453204768695e-07
+   },
+   {
+    "session": "2026-11-05",
+    "simulated": 9620.93,
+    "official": 9620.93,
+    "gap": 1.710661243770062e-07
+   },
+   {
+    "session": "2026-11-06",
+    "simulated": 9650.99,
+    "official": 9650.99,
+    "gap": -1.1876240069152999e-07
+   },
+   {
+    "session": "2026-11-09",
+    "simulated": 9879.37,
+    "official": 9879.37,
+    "gap": 1.1468628646760237e-07
+   },
+   {
+    "session": "2026-11-10",
+    "simulated": 9843.01,
+    "official": 9843.01,
+    "gap": 3.7836115240885704e-07
+   },
+   {
+    "session": "2026-11-11",
+    "simulated": 9972.82,
+    "official": 9972.82,
+    "gap": 4.1228505653911895e-07
+   },
+   {
+    "session": "2026-11-12",
+    "simulated": 9937.52,
+    "official": 9937.52,
+    "gap": -3.2842232178253994e-07
+   },
+   {
+    "session": "2026-11-13",
+    "simulated": 9901.42,
+    "official": 9901.42,
+    "gap": 1.8541258306470354e-07
+   },
+   {
+    "session": "2026-11-16",
+    "simulated": 9712.15,
+    "official": 9712.15,
+    "gap": 3.4012169902730705e-07
+   },
+   {
+    "session": "2026-11-17",
+    "simulated": 9613.58,
+    "official": 9613.58,
+    "gap": 1.468279255956162e-07
+   },
+   {
+    "session": "2026-11-18",
+    "simulated": 9584.18,
+    "official": 9584.18,
+    "gap": 4.950337006981442e-08
+   },
+   {
+    "session": "2026-11-19",
+    "simulated": 9396.09,
+    "official": 9396.09,
+    "gap": 3.4371375301489593e-07
+   },
+   {
+    "session": "2026-11-20",
+    "simulated": 9054.04,
+    "official": 9054.04,
+    "gap": 5.331868047075972e-07
+   },
+   {
+    "session": "2026-11-23",
+    "simulated": 9480.36,
+    "official": 9480.36,
+    "gap": -1.671518530255156e-07
+   },
+   {
+    "session": "2026-11-24",
+    "simulated": 9434.29,
+    "official": 9434.29,
+    "gap": -1.9111673399407891e-07
+   },
+   {
+    "session": "2026-11-25",
+    "simulated": 9406.99,
+    "official": 9406.99,
+    "gap": -2.8417254505086476e-07
+   },
+   {
+    "session": "2026-11-27",
+    "simulated": 9559.5,
+    "official": 9559.5,
+    "gap": 4.90398097019451e-07
+   },
+   {
+    "session": "2026-11-30",
+    "simulated": 9619.88,
+    "official": 9619.88,
+    "gap": 1.6760579235608475e-07
+   },
+   {
+    "session": "2026-12-01",
+    "simulated": 9700.34,
+    "official": 9700.34,
+    "gap": 4.399871134097566e-08
+   }
+  ]
+ },
+ "composite_rebalance": {
+  "from": "2026-11-04T00:00:00",
+  "sessions": 19,
+  "runs_simulated": 42,
+  "median_abs_gap": 1.7643149292645433e-06,
+  "largest_abs_gap": 0.0015999469625471718,
+  "largest_gap_session": "2026-12-01",
+  "largest_gap": 0.0015999469625471718,
+  "last_session_gap": 0.0015999469625471718,
+  "within_tolerance": true,
+  "sessions_over_max_tolerance": [],
+  "fills_live": 11,
+  "fills_simulated": 11,
+  "fills_only_live": [
+   [
+    "2026-12-01",
+    "ARW",
+    "buy"
+   ]
+  ],
+  "fills_only_simulated": [
+   [
+    "2026-12-01",
+    "ADI",
+    "buy"
+   ]
+  ],
+  "cancelled_for_no_open": [],
+  "problems": [],
+  "daily": [
+   {
+    "session": "2026-11-04",
+    "simulated": 9134.73,
+    "official": 9134.72,
+    "gap": 1.6174615329322961e-06
+   },
+   {
+    "session": "2026-11-05",
+    "simulated": 8460.4,
+    "official": 8460.38,
+    "gap": 2.0604330970286355e-06
+   },
+   {
+    "session": "2026-11-06",
+    "simulated": 8502.83,
+    "official": 8502.82,
+    "gap": 1.394196742721121e-06
+   },
+   {
+    "session": "2026-11-09",
+    "simulated": 8837.53,
+    "official": 8837.52,
+    "gap": 1.2769888364516646e-06
+   },
+   {
+    "session": "2026-11-10",
+    "simulated": 8840.83,
+    "official": 8840.81,
+    "gap": 1.9244275892837948e-06
+   },
+   {
+    "session": "2026-11-11",
+    "simulated": 9126.32,
+    "official": 9126.31,
+    "gap": 1.4460654047532273e-06
+   },
+   {
+    "session": "2026-11-12",
+    "simulated": 9085.93,
+    "official": 9085.92,
+    "gap": 1.4293439116741524e-06
+   },
+   {
+    "session": "2026-11-13",
+    "simulated": 8946.52,
+    "official": 8946.5,
+    "gap": 1.7643149292645433e-06
+   },
+   {
+    "session": "2026-11-16",
+    "simulated": 8691.4,
+    "official": 8691.39,
+    "gap": 1.1811075424361661e-06
+   },
+   {
+    "session": "2026-11-17",
+    "simulated": 8641.9,
+    "official": 8641.89,
+    "gap": 1.3880978391167531e-06
+   },
+   {
+    "session": "2026-11-18",
+    "simulated": 8574.38,
+    "official": 8574.36,
+    "gap": 1.8352247190822624e-06
+   },
+   {
+    "session": "2026-11-19",
+    "simulated": 8466.88,
+    "official": 8466.86,
+    "gap": 1.8993302999259498e-06
+   },
+   {
+    "session": "2026-11-20",
+    "simulated": 7768.26,
+    "official": 7768.24,
+    "gap": 2.181973138171145e-06
+   },
+   {
+    "session": "2026-11-23",
+    "simulated": 8193.82,
+    "official": 8193.81,
+    "gap": 1.6055958917959856e-06
+   },
+   {
+    "session": "2026-11-24",
+    "simulated": 7913.62,
+    "official": 7913.6,
+    "gap": 2.248845105023989e-06
+   },
+   {
+    "session": "2026-11-25",
+    "simulated": 7940.26,
+    "official": 7940.24,
+    "gap": 2.270390468739336e-06
+   },
+   {
+    "session": "2026-11-27",
+    "simulated": 8113.23,
+    "official": 8113.21,
+    "gap": 2.0022438571576373e-06
+   },
+   {
+    "session": "2026-11-30",
+    "simulated": 8516.94,
+    "official": 8516.93,
+    "gap": 1.2571349738976778e-06
+   },
+   {
+    "session": "2026-12-01",
+    "simulated": 8670.54,
+    "official": 8656.69,
+    "gap": 0.0015999469625471718
+   }
+  ]
+ },
+ "top_decile_long": {
+  "from": "2026-11-04T00:00:00",
+  "sessions": 19,
+  "runs_simulated": 42,
+  "median_abs_gap": 6.98667956378074e-07,
+  "largest_abs_gap": 0.002714385814953646,
+  "largest_gap_session": "2026-12-01",
+  "largest_gap": 0.002714385814953646,
+  "last_session_gap": 0.002714385814953646,
+  "within_tolerance": true,
+  "sessions_over_max_tolerance": [],
+  "fills_live": 40,
+  "fills_simulated": 40,
+  "fills_only_live": [],
+  "fills_only_simulated": [],
+  "cancelled_for_no_open": [],
+  "problems": [],
+  "daily": [
+   {
+    "session": "2026-11-04",
+    "simulated": 9716.89,
+    "official": 9716.89,
+    "gap": 4.883112112441523e-07
+   },
+   {
+    "session": "2026-11-05",
+    "simulated": 9239.87,
+    "official": 9239.86,
+    "gap": 9.637230582448808e-07
+   },
+   {
+    "session": "2026-11-06",
+    "simulated": 9247.02,
+    "official": 9247.02,
+    "gap": 1.8128894030411402e-07
+   },
+   {
+    "session": "2026-11-09",
+    "simulated": 9543.04,
+    "official": 9543.03,
+    "gap": 7.896587563838153e-07
+   },
+   {
+    "session": "2026-11-10",
+    "simulated": 9565.75,
+    "official": 9565.74,
+    "gap": 9.266076972380688e-07
+   },
+   {
+    "session": "2026-11-11",
+    "simulated": 9723.01,
+    "official": 9723.0,
+    "gap": 8.72456851208625e-07
+   },
+   {
+    "session": "2026-11-12",
+    "simulated": 9649.63,
+    "official": 9649.62,
+    "gap": 5.485300356156131e-07
+   },
+   {
+    "session": "2026-11-13",
+    "simulated": 9607.13,
+    "official": 9607.12,
+    "gap": 6.147592472860453e-07
+   },
+   {
+    "session": "2026-11-16",
+    "simulated": 9431.64,
+    "official": 9431.64,
+    "gap": 4.7448515227976884e-07
+   },
+   {
+    "session": "2026-11-17",
+    "simulated": 9331.21,
+    "official": 9331.2,
+    "gap": 8.663918849016738e-07
+   },
+   {
+    "session": "2026-11-18",
+    "simulated": 9297.77,
+    "official": 9297.76,
+    "gap": 6.143135233838137e-07
+   },
+   {
+    "session": "2026-11-19",
+    "simulated": 9119.91,
+    "official": 9119.9,
+    "gap": 6.801411389645295e-07
+   },
+   {
+    "session": "2026-11-20",
+    "simulated": 8734.7,
+    "official": 8734.69,
+    "gap": 8.557379602702753e-07
+   },
+   {
+    "session": "2026-11-23",
+    "simulated": 9040.24,
+    "official": 9040.23,
+    "gap": 9.926628878886845e-07
+   },
+   {
+    "session": "2026-11-24",
+    "simulated": 8944.11,
+    "official": 8944.1,
+    "gap": 6.98667956378074e-07
+   },
+   {
+    "session": "2026-11-25",
+    "simulated": 8997.06,
+    "official": 8997.05,
+    "gap": 8.128742918778187e-07
+   },
+   {
+    "session": "2026-11-27",
+    "simulated": 9137.96,
+    "official": 9137.96,
+    "gap": 9.564917280435736e-08
+   },
+   {
+    "session": "2026-11-30",
+    "simulated": 9264.05,
+    "official": 9264.04,
+    "gap": 5.803143920957154e-07
+   },
+   {
+    "session": "2026-12-01",
+    "simulated": 9372.9,
+    "official": 9347.53,
+    "gap": 0.002714385814953646
+   }
+  ]
+ },
+ "score_threshold": {
+  "from": "2026-11-29T21:00:00",
+  "sessions": 2,
+  "runs_simulated": 6,
+  "median_abs_gap": 0.00027179634912033457,
+  "largest_abs_gap": 0.00027339046365848496,
+  "largest_gap_session": "2026-11-30",
+  "largest_gap": 0.00027339046365848496,
+  "last_session_gap": 0.0002702022345821842,
+  "within_tolerance": true,
+  "sessions_over_max_tolerance": [],
+  "fills_live": 2,
+  "fills_simulated": 2,
+  "fills_only_live": [],
+  "fills_only_simulated": [],
+  "cancelled_for_no_open": [],
+  "problems": [],
+  "daily": [
+   {
+    "session": "2026-11-30",
+    "simulated": 9265.85,
+    "official": 9263.32,
+    "gap": 0.00027339046365848496
+   },
+   {
+    "session": "2026-12-01",
+    "simulated": 9404.69,
+    "official": 9402.15,
+    "gap": 0.0002702022345821842
+   }
+  ]
+ }
+}

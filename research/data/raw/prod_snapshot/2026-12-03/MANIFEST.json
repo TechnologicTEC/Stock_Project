@@ -1,0 +1,160 @@
+{
+  "source": "production Supabase Postgres, read-only transaction",
+  "pulled_at": "2026-12-03T03:38:36.179400+00:00",
+  "files": [
+    {
+      "file": "api_cache.leaderboard.jsonl",
+      "rows": 2,
+      "query": "select cache_key, value_json, fetched_at from api_cache where cache_key = :exact or cache_key like :pattern order by cache_key  -- {'exact': 'leaderboard', 'pattern': 'leaderboard:%'}",
+      "bytes": 249494,
+      "sha256": "f117a3c0fb616318a9172e65937af33371d9d449cac986ba43f654854445798a"
+    },
+    {
+      "file": "api_cache.leaderboard_partial.jsonl",
+      "rows": 2,
+      "query": "select cache_key, value_json, fetched_at from api_cache where cache_key = :exact or cache_key like :pattern order by cache_key  -- {'exact': 'leaderboard_partial', 'pattern': 'leaderboard_partial:%'}",
+      "bytes": 249510,
+      "sha256": "a6d24003421421f20300c6ca971c886e3b5d283d72efdb39ea50c2e0b989d22d"
+    },
+    {
+      "file": "api_cache.universe_validation.jsonl",
+      "rows": 2,
+      "query": "select cache_key, value_json, fetched_at from api_cache where cache_key = :exact or cache_key like :pattern order by cache_key  -- {'exact': 'universe_validation', 'pattern': 'universe_validation:%'}",
+      "bytes": 3929,
+      "sha256": "3f95f14e86657b6d8cb2bf04e73d7bc3a166a3932cc696646d4800f7ca84859f"
+    },
+    {
+      "file": "api_cache.wf_points.jsonl",
+      "rows": 500,
+      "query": "select cache_key, value_json, fetched_at from api_cache where cache_key = :exact or cache_key like :pattern order by cache_key  -- {'exact': 'wf_points', 'pattern': 'wf_points:%'}",
+      "bytes": 9127531,
+      "sha256": "14c9c27f9c42d788f931f8d7d1d0c114ff259694ce6617daa42b35595a6148b2"
+    },
+    {
+      "file": "api_cache.pooled_validation.jsonl",
+      "rows": 2,
+      "query": "select cache_key, value_json, fetched_at from api_cache where cache_key = :exact or cache_key like :pattern order by cache_key  -- {'exact': 'pooled_validation', 'pattern': 'pooled_validation:%'}",
+      "bytes": 2411,
+      "sha256": "e26e6eed54510cd376b56b1bf93b4a4573a7aa7911b0400f9fd3ca610ec7ecd4"
+    },
+    {
+      "file": "api_cache.validation_ic.jsonl",
+      "rows": 6,
+      "query": "select cache_key, value_json, fetched_at from api_cache where cache_key = :exact or cache_key like :pattern order by cache_key  -- {'exact': 'validation_ic', 'pattern': 'validation_ic:%'}",
+      "bytes": 1265,
+      "sha256": "62c4ea196877b19450b5de5770c1745f4f941eb47a0f6255353bc1845b83fc36"
+    },
+    {
+      "file": "api_cache.reco.jsonl",
+      "rows": 1052,
+      "query": "select cache_key, value_json, fetched_at from api_cache where cache_key = :exact or cache_key like :pattern order by cache_key  -- {'exact': 'reco', 'pattern': 'reco:%'}",
+      "bytes": 615850,
+      "sha256": "19fd14660e8a3d2a4142b910212c25afdeccc5bc3604538de09002b36a23966b"
+    },
+    {
+      "file": "api_cache.insider.jsonl",
+      "rows": 3699,
+      "query": "select cache_key, value_json, fetched_at from api_cache where cache_key = :exact or cache_key like :pattern order by cache_key  -- {'exact': 'insider', 'pattern': 'insider:%'}",
+      "bytes": 3051568,
+      "sha256": "ea0fb7dd5758ebc69b4212a63512b2fbe6d66eafef55eb27157a1d3018e5b28b"
+    },
+    {
+      "file": "api_cache.analyst_ratings.jsonl",
+      "rows": 195,
+      "query": "select cache_key, value_json, fetched_at from api_cache where cache_key = :exact or cache_key like :pattern order by cache_key  -- {'exact': 'analyst_ratings', 'pattern': 'analyst_ratings:%'}",
+      "bytes": 8637543,
+      "sha256": "0ce7fb25d03c051fa9a4ba092b111b4d4ce6e80592f7e7ed89bff0a4121b49e1"
+    },
+    {
+      "file": "api_cache.profile.jsonl",
+      "rows": 1052,
+      "query": "select cache_key, value_json, fetched_at from api_cache where cache_key = :exact or cache_key like :pattern order by cache_key  -- {'exact': 'profile', 'pattern': 'profile:%'}",
+      "bytes": 271340,
+      "sha256": "142353fa5fdf142c8ae8042b41eaebdf9bbaf8ccb8e38dcfaf9af59b10787cbd"
+    },
+    {
+      "file": "api_cache.spinoff_adjustments.jsonl",
+      "rows": 1,
+      "query": "select cache_key, value_json, fetched_at from api_cache where cache_key = :exact or cache_key like :pattern order by cache_key  -- {'exact': 'spinoff_adjustments', 'pattern': 'spinoff_adjustments:%'}",
+      "bytes": 1953,
+      "sha256": "000bb656dacaf5ba7909bfde8d8cfef033e0a614fece67985d13adac1758c24b"
+    },
+    {
+      "file": "api_cache.price_mode.jsonl",
+      "rows": 1,
+      "query": "select cache_key, value_json, fetched_at from api_cache where cache_key = :exact or cache_key like :pattern order by cache_key  -- {'exact': 'price_mode', 'pattern': 'price_mode:%'}",
+      "bytes": 101,
+      "sha256": "e6ddca97031229dadfb7db4f58158708cd9c88095e2b5332cf8b390e790b5101"
+    },
+    {
+      "file": "api_cache.pricefloor.jsonl",
+      "rows": 19,
+      "query": "select cache_key, value_json, fetched_at from api_cache where cache_key = :exact or cache_key like :pattern order by cache_key  -- {'exact': 'pricefloor', 'pattern': 'pricefloor:%'}",
+      "bytes": 2198,
+      "sha256": "ae70d0cc6177bfb1db08fd0c6a89928b89b47a3c4811c1b92eec4245015606ce"
+    },
+    {
+      "file": "api_cache.capability.jsonl",
+      "rows": 1,
+      "query": "select cache_key, value_json, fetched_at from api_cache where cache_key = :exact or cache_key like :pattern order by cache_key  -- {'exact': 'capability', 'pattern': 'capability:%'}",
+      "bytes": 127,
+      "sha256": "d498bc799b78af43ada8e00101ffbd95fdcdcaaf09b08808b0675ef4b25f3791"
+    },
+    {
+      "file": "table.bot_config.jsonl",
+      "rows": 6,
+      "query": "select * from \"bot_config\" order by 1",
+      "bytes": 1570,
+      "sha256": "ce94f930318a270762c8d1658e54633cf70931056bb86ed92048bb4fc9ae9a9f"
+    },
+    {
+      "file": "table.bot_decisions.jsonl",
+      "rows": 1481,
+      "query": "select * from \"bot_decisions\" order by 1",
+      "bytes": 833943,
+      "sha256": "d2222dd9f9cf62ca88797085b9bcc1cdc20e802330a11c09d34a8dce23fe4ab3"
+    },
+    {
+      "file": "table.bot_equity_snapshots.jsonl",
+      "rows": 326,
+      "query": "select * from \"bot_equity_snapshots\" order by 1",
+      "bytes": 52244,
+      "sha256": "e08a317bfe467dbcac230aa392def96eb0da4dfe0ec3d94015a0ac4ca1fafad1"
+    },
+    {
+      "file": "table.creators.jsonl",
+      "rows": 1,
+      "query": "select * from \"creators\" order by 1",
+      "bytes": 163,
+      "sha256": "51f2b18743eb8c2c9b4e3dadcd4982cb027f0c311019e2cb14f93df33d8d47f2"
+    },
+    {
+      "file": "table.creator_videos.jsonl",
+      "rows": 72,
+      "query": "select * from \"creator_videos\" order by 1",
+      "bytes": 1690263,
+      "sha256": "cf3b93f18ca17e9310e5810bdbf6d272dac61dad31a18e18bd59888cb54e788f"
+    },
+    {
+      "file": "table.video_mentions.jsonl",
+      "rows": 595,
+      "query": "select * from \"video_mentions\" order by 1",
+      "bytes": 145147,
+      "sha256": "d8615036e0b0444493e88f48591957da2aa8751e5c53dc4773262508a10d1277"
+    },
+    {
+      "file": "table.news_cache.jsonl",
+      "rows": 49782,
+      "query": "select * from \"news_cache\" order by 1",
+      "bytes": 20938847,
+      "sha256": "42ac7d643c9eb9691b0dc7cd910d0d5ffe5afd796688c805a476f6b500dd758e"
+    },
+    {
+      "file": "table.fundamentals_cache.jsonl",
+      "rows": 997,
+      "query": "select * from \"fundamentals_cache\" order by 1",
+      "bytes": 210037044,
+      "sha256": "218294e47e0f0239bad8b327b2b887e81734ae4d9af729954dee17f0fc1b4296"
+    }
+  ]
+}

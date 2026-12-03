@@ -1,0 +1,326 @@
+{
+ "golden_cross": {
+  "rebuild_check": {
+   "cash_rebuilt": -0.0,
+   "cash_at_alpaca": 0.0,
+   "names_rebuilt": 1,
+   "names_at_alpaca": 1,
+   "names_differing": []
+  },
+  "runs_checked": 131,
+  "runs_matching": 130,
+  "orders_live": 1,
+  "runs_not_matching": [
+   {
+    "orders_live": 1,
+    "orders_simulated": 1,
+    "largest_dollar_gap": 500.0,
+    "problems": [
+     "buy SPY: $9,500.00 simulated, $10,000.00 live"
+    ],
+    "run": "local-20260901T031501",
+    "at": "2026-09-01T03:15:04.790755",
+    "equity_from": "journal",
+    "names_held": 0,
+    "names_marked_after_the_close": 0,
+    "equity_marked": 10000.0,
+    "equity_used": 10000.0
+   }
+  ],
+  "runs": "see runs_not_matching"
+ },
+ "composite_rebalance": {
+  "rebuild_check": {
+   "cash_rebuilt": 411.17,
+   "cash_at_alpaca": 411.16,
+   "names_rebuilt": 15,
+   "names_at_alpaca": 15,
+   "names_differing": []
+  },
+  "runs_checked": 6,
+  "runs_matching": 6,
+  "orders_live": 11,
+  "runs_not_matching": [],
+  "runs": [
+   {
+    "orders_live": 0,
+    "orders_simulated": 0,
+    "largest_dollar_gap": 0.0,
+    "problems": [],
+    "run": "gha-46313872678.1",
+    "at": "2026-11-29T21:45:45.438221",
+    "equity_from": "journal",
+    "names_held": 15,
+    "names_marked_after_the_close": 8,
+    "equity_marked": 8105.87,
+    "equity_used": 8113.21
+   },
+   {
+    "orders_live": 0,
+    "orders_simulated": 0,
+    "largest_dollar_gap": 0.0,
+    "problems": [],
+    "run": "gha-46419225216.1",
+    "at": "2026-11-30T12:30:37.363167",
+    "equity_from": "journal",
+    "names_held": 15,
+    "names_marked_after_the_close": 13,
+    "equity_marked": 8509.74,
+    "equity_used": 8184.31
+   },
+   {
+    "orders_live": 0,
+    "orders_simulated": 0,
+    "largest_dollar_gap": 0.0,
+    "problems": [],
+    "run": "gha-46519976527.1",
+    "at": "2026-11-30T21:45:32.545871",
+    "equity_from": "journal",
+    "names_held": 15,
+    "names_marked_after_the_close": 15,
+    "equity_marked": 8513.31,
+    "equity_used": 8198.05
+   },
+   {
+    "orders_live": 11,
+    "orders_simulated": 11,
+    "largest_dollar_gap": 0.28,
+    "problems": [],
+    "run": "gha-46646728695.1",
+    "at": "2026-12-01T12:30:34.547316",
+    "equity_from": "journal",
+    "names_held": 15,
+    "names_marked_after_the_close": 15,
+    "equity_marked": 8599.8,
+    "equity_used": 8599.52
+   },
+   {
+    "orders_live": 0,
+    "orders_simulated": 0,
+    "largest_dollar_gap": 0.0,
+    "problems": [],
+    "run": "gha-46752298463.1",
+    "at": "2026-12-01T21:45:33.640440",
+    "equity_from": "journal",
+    "names_held": 15,
+    "names_marked_after_the_close": 15,
+    "equity_marked": 8641.38,
+    "equity_used": 8638.95
+   },
+   {
+    "orders_live": 0,
+    "orders_simulated": 0,
+    "largest_dollar_gap": 0.0,
+    "problems": [],
+    "run": "gha-46881696356.1",
+    "at": "2026-12-02T12:30:34.474766",
+    "equity_from": "journal",
+    "names_held": 15,
+    "names_marked_after_the_close": 15,
+    "equity_marked": 8580.71,
+    "equity_used": 8580.57
+   }
+  ]
+ },
+ "score_threshold": {
+  "rebuild_check": {
+   "cash_rebuilt": 666.49,
+   "cash_at_alpaca": 666.49,
+   "names_rebuilt": 30,
+   "names_at_alpaca": 30,
+   "names_differing": []
+  },
+  "runs_checked": 6,
+  "runs_matching": 6,
+  "orders_live": 2,
+  "runs_not_matching": [],
+  "runs": [
+   {
+    "orders_live": 2,
+    "orders_simulated": 2,
+    "largest_dollar_gap": 0.0,
+    "problems": [],
+    "run": "gha-46313872678.1",
+    "at": "2026-11-29T21:45:31.247029",
+    "equity_from": "journal",
+    "names_held": 30,
+    "names_marked_after_the_close": 14,
+    "equity_marked": 9005.6,
+    "equity_used": 9008.59
+   },
+   {
+    "orders_live": 0,
+    "orders_simulated": 0,
+    "largest_dollar_gap": 0.0,
+    "problems": [],
+    "run": "gha-46419225216.1",
+    "at": "2026-11-30T12:30:34.257835",
+    "equity_from": "marks",
+    "names_held": 30,
+    "names_marked_after_the_close": 25,
+    "equity_marked": 9254.58,
+    "equity_used": 9254.58
+   },
+   {
+    "orders_live": 0,
+    "orders_simulated": 0,
+    "largest_dollar_gap": 0.0,
+    "problems": [],
+    "run": "gha-46519976527.1",
+    "at": "2026-11-30T21:45:39.287037",
+    "equity_from": "journal",
+    "names_held": 30,
+    "names_marked_after_the_close": 30,
+    "equity_marked": 9262.61,
+    "equity_used": 9099.51
+   },
+   {
+    "orders_live": 0,
+    "orders_simulated": 0,
+    "largest_dollar_gap": 0.0,
+    "problems": [],
+    "run": "gha-46646728695.1",
+    "at": "2026-12-01T12:30:36.655213",
+    "equity_from": "journal",
+    "names_held": 30,
+    "names_marked_after_the_close": 30,
+    "equity_marked": 9351.56,
+    "equity_used": 9351.06
+   },
+   {
+    "orders_live": 0,
+    "orders_simulated": 0,
+    "largest_dollar_gap": 0.0,
+    "problems": [],
+    "run": "gha-46752298463.1",
+    "at": "2026-12-01T21:45:34.532624",
+    "equity_from": "journal",
+    "names_held": 30,
+    "names_marked_after_the_close": 30,
+    "equity_marked": 9397.07,
+    "equity_used": 9393.49
+   },
+   {
+    "orders_live": 0,
+    "orders_simulated": 0,
+    "largest_dollar_gap": 0.0,
+    "problems": [],
+    "run": "gha-46881696356.1",
+    "at": "2026-12-02T12:30:33.143408",
+    "equity_from": "journal",
+    "names_held": 30,
+    "names_marked_after_the_close": 30,
+    "equity_marked": 9379.62,
+    "equity_used": 9379.99
+   }
+  ]
+ },
+ "top_decile_long": {
+  "rebuild_check": {
+   "cash_rebuilt": 644.27,
+   "cash_at_alpaca": 644.24,
+   "names_rebuilt": 50,
+   "names_at_alpaca": 50,
+   "names_differing": []
+  },
+  "runs_checked": 6,
+  "runs_matching": 6,
+  "orders_live": 40,
+  "runs_not_matching": [],
+  "runs": [
+   {
+    "orders_live": 0,
+    "orders_simulated": 0,
+    "largest_dollar_gap": 0.0,
+    "problems": [],
+    "run": "gha-46313872678.1",
+    "at": "2026-11-29T21:45:41.235114",
+    "equity_from": "journal",
+    "names_held": 50,
+    "names_marked_after_the_close": 21,
+    "equity_marked": 9130.57,
+    "equity_used": 9137.96
+   },
+   {
+    "orders_live": 0,
+    "orders_simulated": 0,
+    "largest_dollar_gap": 0.0,
+    "problems": [],
+    "run": "gha-46419225216.1",
+    "at": "2026-11-30T12:30:32.866416",
+    "equity_from": "journal",
+    "names_held": 50,
+    "names_marked_after_the_close": 39,
+    "equity_marked": 9290.71,
+    "equity_used": 9189.38
+   },
+   {
+    "orders_live": 0,
+    "orders_simulated": 0,
+    "largest_dollar_gap": 0.0,
+    "problems": [],
+    "run": "gha-46519976527.1",
+    "at": "2026-11-30T21:45:30.780196",
+    "equity_from": "journal",
+    "names_held": 50,
+    "names_marked_after_the_close": 50,
+    "equity_marked": 9264.68,
+    "equity_used": 9167.73
+   },
+   {
+    "orders_live": 40,
+    "orders_simulated": 40,
+    "largest_dollar_gap": 0.09,
+    "problems": [],
+    "run": "gha-46646728695.1",
+    "at": "2026-12-01T12:30:38.427327",
+    "equity_from": "journal",
+    "names_held": 50,
+    "names_marked_after_the_close": 50,
+    "equity_marked": 9316.75,
+    "equity_used": 9315.1
+   },
+   {
+    "orders_live": 0,
+    "orders_simulated": 0,
+    "largest_dollar_gap": 0.0,
+    "problems": [],
+    "run": "gha-46752298463.1",
+    "at": "2026-12-01T21:45:45.742551",
+    "equity_from": "journal",
+    "names_held": 50,
+    "names_marked_after_the_close": 50,
+    "equity_marked": 9347.42,
+    "equity_used": 9341.46
+   },
+   {
+    "orders_live": 0,
+    "orders_simulated": 0,
+    "largest_dollar_gap": 0.0,
+    "problems": [],
+    "run": "gha-46881696356.1",
+    "at": "2026-12-02T12:30:38.672624",
+    "equity_from": "journal",
+    "names_held": 50,
+    "names_marked_after_the_close": 50,
+    "equity_marked": 9310.66,
+    "equity_used": 9308.05
+   }
+  ]
+ },
+ "creator_conviction": {
+  "rebuild_check": {
+   "cash_rebuilt": 417.93,
+   "cash_at_alpaca": 417.93,
+   "names_rebuilt": 8,
+   "names_at_alpaca": 8,
+   "names_differing": []
+  },
+  "runs_checked": 42,
+  "runs_matching": 42,
+  "orders_live": 0,
+  "runs_not_matching": [],
+  "runs": "see runs_not_matching"
+ },
+ "not_replayed": []
+}

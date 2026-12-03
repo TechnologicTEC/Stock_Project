@@ -1,0 +1,27 @@
+{
+  "source": "English Wikipedia, raw wikitext",
+  "pulled_at": "2026-12-02T07:40:48.170948+00:00",
+  "files": [
+    {
+      "file": "sp500.wikitext",
+      "rows": 504,
+      "query": "https://en.wikipedia.org/w/index.php?title=List_of_S%26P_500_companies&action=raw  (revision 1384572480, 2026-11-08T23:01:02Z)",
+      "bytes": 86730,
+      "sha256": "c2d80d1e5c354011fd7be4e3ecfddf8551f486270e165de980e053fffcfb56dd"
+    },
+    {
+      "file": "sp400.wikitext",
+      "rows": 1031,
+      "query": "https://en.wikipedia.org/w/index.php?title=List_of_S%26P_400_companies&action=raw  (revision 1386547802, 2026-11-19T03:11:23Z)",
+      "bytes": 330696,
+      "sha256": "fbdd63db76f44c27a9ccf413c2033938f15ac6b079f9c358eb3356b87f5096f8"
+    },
+    {
+      "file": "sp500_changes.wikitext",
+      "rows": 416,
+      "query": "https://en.wikipedia.org/w/index.php?title=Historical_components_of_the_S%26P_500&action=raw  (revision 1387311792, 2026-11-23T10:31:46Z)",
+      "bytes": 142112,
+      "sha256": "1633925f17554e8ae429b256a8cca2557143d2fb63e5f68c2afa94417b0d6373"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "research/data/raw/prod_snapshot/2026-12-03/table.fundamentals_cache.jsonl",
+  "what": "bytes of each top-level part of Finnhub's stored answer, as compact JSON",
+  "names": 997,
+  "parts": [
+    "metric",
+    "metricType",
+    "series",
+    "symbol"
+  ],
+  "total_mb": 156.5,
+  "mean_kb_a_name": {
+    "metric": 3.4,
+    "metricType": 0.0,
+    "series": 157.3,
+    "symbol": 0.0
+  },
+  "total_mb_by_part": {
+    "metric": 3.3,
+    "metricType": 0.0,
+    "series": 153.1,
+    "symbol": 0.0
+  },
+  "history_block_share_pct": 97.9,
+  "metric_keys_a_name_median": 130,
+  "names_with_no_history_block": 6
+}

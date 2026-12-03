@@ -1,0 +1,784 @@
+{
+ "pulled_at_utc": "2026-12-02T19:32:02.714317+00:00",
+ "source": "production Supabase Postgres, read-only transactions, aggregates only",
+ "queries_run": 25,
+ "queries_failed": {},
+ "connections_left_open": 0,
+ "results": {
+  "users_by_role": {
+   "proves": "last_login_at is stamped on every sign-in (engine/auth.ensure_user), including each guest visit to the shared demo account",
+   "sql": "select role, count(*) as users, min(created_at) as first_created, max(last_login_at) as last_sign_in, count(*) filter (where last_login_at >= now() at time zone 'utc' - interval '30 days') as signed_in_30d, count(*) filter (where last_login_at >= now() at time zone 'utc' - interval '90 days') as signed_in_90d from users group by role order by role",
+   "rows": [
+    {
+     "accounts": 4,
+     "active_users": 1
+    }
+   ],
+   "note": "Per-account rows are not published. Aggregate only: see users_by_role. The full figures are in the local archive."
+  },
+  "holdings": {
+   "proves": "purchase_date is the date the person typed, not the day they typed it",
+   "sql": "select u.role, count(*) as n_rows, count(distinct h.user_id) as users, min(h.purchase_date) as first_date, max(h.purchase_date) as last_date from holdings h join users u on u.id = h.user_id group by u.role order by u.role",
+   "rows": [],
+   "note": "Per-account rows are not published. Aggregate only: see users_by_role. The full figures are in the local archive."
+  },
+  "transactions": {
+   "proves": "date is the trade date the person typed; a row is one buy or sell entered by hand or by CSV import",
+   "sql": "select u.role, t.type, count(*) as n_rows, count(distinct t.user_id) as users, min(t.date) as first_date, max(t.date) as last_date from transactions t join users u on u.id = t.user_id group by u.role, t.type order by u.role, t.type",
+   "rows": [],
+   "note": "Per-account rows are not published. Aggregate only: see users_by_role. The full figures are in the local archive."
+  },
+  "cash_flows": {
+   "proves": "wallet deposits and withdrawals; date as typed",
+   "sql": "select u.role, c.type, count(*) as n_rows, count(distinct c.user_id) as users, min(c.date) as first_date, max(c.date) as last_date from cash_flows c join users u on u.id = c.user_id group by u.role, c.type order by u.role, c.type",
+   "rows": [],
+   "note": "Per-account rows are not published. Aggregate only: see users_by_role. The full figures are in the local archive."
+  },
+  "wallet": {
+   "proves": "updated_at is a real write time: the last buy, sell, deposit or withdrawal",
+   "sql": "select u.role, count(*) as n_rows, max(w.updated_at) as last_write from wallet w join users u on u.id = w.user_id group by u.role order by u.role",
+   "rows": [],
+   "note": "Per-account rows are not published. Aggregate only: see users_by_role. The full figures are in the local archive."
+  },
+  "watchlist": {
+   "proves": "added_at is a real write time",
+   "sql": "select u.role, count(*) as n_rows, count(distinct w.user_id) as users, min(w.added_at) as first_write, max(w.added_at) as last_write from watchlist w join users u on u.id = w.user_id group by u.role order by u.role",
+   "rows": [],
+   "note": "Per-account rows are not published. Aggregate only: see users_by_role. The full figures are in the local archive."
+  },
+  "screener_scores": {
+   "proves": "written only by the Screener page's 'Save today's scores' button; date is the save day",
+   "sql": "select u.role, count(*) as n_rows, count(distinct s.user_id) as users, count(distinct s.date) as save_days, min(s.date) as first_date, max(s.date) as last_date from screener_scores s join users u on u.id = s.user_id group by u.role order by u.role",
+   "rows": [],
+   "note": "Per-account rows are not published. Aggregate only: see users_by_role. The full figures are in the local archive."
+  },
+  "backtest_runs": {
+   "proves": "written only by the Backtesting page's 'Save this run' button; an unsaved run leaves no row",
+   "sql": "select u.role, count(*) as n_rows, count(distinct b.user_id) as users, min(b.created_at) as first_write, max(b.created_at) as last_write from backtest_runs b join users u on u.id = b.user_id group by u.role order by u.role",
+   "rows": [],
+   "note": "Per-account rows are not published. Aggregate only: see users_by_role. The full figures are in the local archive."
+  },
+  "user_credentials": {
+   "proves": "which kinds of key people stored on the Settings page (key NAMES only, never values)",
+   "sql": "select u.role, c.key_name, count(*) as n_rows, max(c.updated_at) as last_saved, max(c.last_validated_at) as last_validated from user_credentials c join users u on u.id = c.user_id group by u.role, c.key_name order by u.role, c.key_name",
+   "rows": [],
+   "note": "Per-account rows are not published. Aggregate only: see users_by_role. The full figures are in the local archive."
+  },
+  "api_cache_families": {
+   "proves": "rows are written by scheduled jobs AND by people opening pages, so a fresh row is not proof a person looked; an OLD newest row does show nothing has asked since",
+   "sql": "select split_part(cache_key, ':', 1) as family, count(*) as n_rows, min(fetched_at) as oldest, max(fetched_at) as newest, sum(length(value_json)) as chars from api_cache group by 1 order by 1",
+   "rows": [
+    {
+     "family": "analyst_ratings",
+     "n_rows": 195,
+     "oldest": "2026-07-13T10:43:15.260141",
+     "newest": "2026-07-25T09:42:52.915399",
+     "chars": 7304293
+    },
+    {
+     "family": "capability",
+     "n_rows": 1,
+     "oldest": "2026-11-28T13:11:21.120470",
+     "newest": "2026-11-28T13:11:21.120470",
+     "chars": 4
+    },
+    {
+     "family": "earnings_release",
+     "n_rows": 6,
+     "oldest": "2026-07-11T10:19:02.557517",
+     "newest": "2026-11-01T23:09:27.265537",
+     "chars": 81567
+    },
+    {
+     "family": "earnings_surprises",
+     "n_rows": 6,
+     "oldest": "2026-07-11T10:19:02.099902",
+     "newest": "2026-11-01T23:09:20.141491",
+     "chars": 12
+    },
+    {
+     "family": "earnings_upcoming",
+     "n_rows": 14,
+     "oldest": "2026-12-01T21:00:42.959155",
+     "newest": "2026-12-01T21:30:31.302979",
+     "chars": 822
+    },
+    {
+     "family": "edgar_pit_v2",
+     "n_rows": 517,
+     "oldest": "2026-07-25T09:41:49.884643",
+     "newest": "2026-12-01T04:23:30.265983",
+     "chars": 19017429
+    },
+    {
+     "family": "fred_series",
+     "n_rows": 1,
+     "oldest": "2026-12-02T04:37:17.259502",
+     "newest": "2026-12-02T04:37:17.259502",
+     "chars": 440495
+    },
+    {
+     "family": "fx",
+     "n_rows": 2,
+     "oldest": "2026-07-13T00:29:25.557074",
+     "newest": "2026-12-01T21:00:35.414160",
+     "chars": 565970
+    },
+    {
+     "family": "fx_hist",
+     "n_rows": 21,
+     "oldest": "2026-07-25T09:41:41.001122",
+     "newest": "2026-07-25T09:41:48.854558",
+     "chars": 122
+    },
+    {
+     "family": "insider",
+     "n_rows": 3718,
+     "oldest": "2026-11-01T22:51:16.931295",
+     "newest": "2026-12-02T06:00:56.110608",
+     "chars": 2327051
+    },
+    {
+     "family": "leaderboard",
+     "n_rows": 2,
+     "oldest": "2026-11-28T14:21:33.541127",
+     "newest": "2026-11-29T13:43:34.143629",
+     "chars": 222312
+    },
+    {
+     "family": "leaderboard_partial",
+     "n_rows": 2,
+     "oldest": "2026-11-28T14:21:32.957242",
+     "newest": "2026-11-29T13:43:34.055321",
+     "chars": 222312
+    },
+    {
+     "family": "news_fetch_marker",
+     "n_rows": 1053,
+     "oldest": "2026-07-10T05:42:11.449488",
+     "newest": "2026-12-02T06:01:24.883910",
+     "chars": 4212
+    },
+    {
+     "family": "pooled_validation",
+     "n_rows": 2,
+     "oldest": "2026-07-14T12:21:58.608187",
+     "newest": "2026-07-16T09:03:26.844483",
+     "chars": 1919
+    },
+    {
+     "family": "price_mode",
+     "n_rows": 1,
+     "oldest": "2026-10-17T08:47:27.269048",
+     "newest": "2026-10-17T08:47:27.269048",
+     "chars": 5
+    },
+    {
+     "family": "pricefetch",
+     "n_rows": 3227,
+     "oldest": "2026-11-02T00:02:19.592699",
+     "newest": "2026-12-02T06:00:54.275049",
+     "chars": 12908
+    },
+    {
+     "family": "pricefloor",
+     "n_rows": 19,
+     "oldest": "2026-11-05T03:51:36.644212",
+     "newest": "2026-12-01T04:21:56.343839",
+     "chars": 228
+    },
+    {
+     "family": "profile",
+     "n_rows": 1052,
+     "oldest": "2026-07-10T05:40:37.246502",
+     "newest": "2026-12-02T06:00:52.008326",
+     "chars": 152206
+    },
+    {
+     "family": "quote",
+     "n_rows": 46,
+     "oldest": "2026-09-20T21:20:59.633281",
+     "newest": "2026-12-02T04:47:49.029298",
+     "chars": 9181
+    },
+    {
+     "family": "reco",
+     "n_rows": 1052,
+     "oldest": "2026-07-10T05:40:35.768118",
+     "newest": "2026-12-02T06:00:55.190432",
+     "chars": 448982
+    },
+    {
+     "family": "sec",
+     "n_rows": 1,
+     "oldest": "2026-11-30T18:00:57.568133",
+     "newest": "2026-11-30T18:00:57.568133",
+     "chars": 865488
+    },
+    {
+     "family": "spinoff_adjustments",
+     "n_rows": 1,
+     "oldest": "2026-11-03T03:11:26.887173",
+     "newest": "2026-11-03T03:11:26.887173",
+     "chars": 1630
+    },
+    {
+     "family": "universe_validation",
+     "n_rows": 2,
+     "oldest": "2026-10-27T04:30:29.174468",
+     "newest": "2026-12-01T16:03:00.834262",
+     "chars": 3349
+    },
+    {
+     "family": "validation_ic",
+     "n_rows": 6,
+     "oldest": "2026-07-06T23:10:34.726877",
+     "newest": "2026-07-25T09:42:56.581616",
+     "chars": 611
+    },
+    {
+     "family": "warm_cache",
+     "n_rows": 1,
+     "oldest": "2026-12-01T21:34:56.810425",
+     "newest": "2026-12-01T21:34:56.810425",
+     "chars": 70
+    },
+    {
+     "family": "wf_points",
+     "n_rows": 500,
+     "oldest": "2026-12-01T04:00:43.754051",
+     "newest": "2026-12-01T04:23:31.017951",
+     "chars": 8284229
+    }
+   ]
+  },
+  "price_cache": {
+   "proves": "filled by the nightly job and on demand",
+   "sql": "select count(*) as n_rows, count(distinct ticker) as tickers, max(date) as last_bar, max(fetched_at) as last_fetch from price_cache",
+   "rows": [
+    {
+     "n_rows": 925815,
+     "tickers": 993,
+     "last_bar": "2026-12-01",
+     "last_fetch": "2026-12-02T07:28:49.617607"
+    }
+   ]
+  },
+  "price_cache_sources": {
+   "proves": "which provider each cached bar came from",
+   "sql": "select source, count(*) as n_rows, count(distinct ticker) as tickers, max(fetched_at) as last_fetch from price_cache group by source order by source",
+   "rows": [
+    {
+     "source": "alpaca",
+     "n_rows": 924811,
+     "tickers": 993,
+     "last_fetch": "2026-12-02T07:28:49.617607"
+    },
+    {
+     "source": "yfinance",
+     "n_rows": 1004,
+     "tickers": 4,
+     "last_fetch": "2026-10-27T10:09:28.941905"
+    }
+   ]
+  },
+  "news_cache": {
+   "proves": "headlines; a sentiment_score means FinBERT scored it",
+   "sql": "select count(*) as n_rows, count(distinct ticker) as tickers, count(sentiment_score) as scored, min(published_at) as oldest, max(published_at) as newest from news_cache",
+   "rows": [
+    {
+     "n_rows": 49566,
+     "tickers": 1052,
+     "scored": 43330,
+     "oldest": "2008-10-20T07:00:00",
+     "newest": "2026-12-02T04:50:57"
+    }
+   ]
+  },
+  "news_cache_recent": {
+   "proves": "headlines by month published, to see whether the cache is still filling",
+   "sql": "select to_char(published_at, 'YYYY-MM') as month, count(*) as n_rows, count(distinct ticker) as tickers, count(sentiment_score) as scored from news_cache where published_at >= date '2026-06-01' group by 1 order by 1",
+   "rows": [
+    {
+     "month": "2026-06",
+     "n_rows": 825,
+     "tickers": 79,
+     "scored": 18
+    },
+    {
+     "month": "2026-07",
+     "n_rows": 1283,
+     "tickers": 97,
+     "scored": 86
+    },
+    {
+     "month": "2026-08",
+     "n_rows": 775,
+     "tickers": 62,
+     "scored": 106
+    },
+    {
+     "month": "2026-09",
+     "n_rows": 1038,
+     "tickers": 62,
+     "scored": 274
+    },
+    {
+     "month": "2026-10",
+     "n_rows": 3453,
+     "tickers": 249,
+     "scored": 2844
+    },
+    {
+     "month": "2026-11",
+     "n_rows": 40669,
+     "tickers": 922,
+     "scored": 39327
+    },
+    {
+     "month": "2026-12",
+     "n_rows": 837,
+     "tickers": 46,
+     "scored": 624
+    }
+   ]
+  },
+  "fundamentals_cache": {
+   "proves": "current fundamentals per ticker",
+   "sql": "select count(*) as n_rows, min(fetched_at) as oldest, max(fetched_at) as newest from fundamentals_cache",
+   "rows": [
+    {
+     "n_rows": 997,
+     "oldest": "2026-07-11T02:13:32.020449",
+     "newest": "2026-12-02T06:00:53.792711"
+    }
+   ]
+  },
+  "creators": {
+   "proves": "channels being followed; added through the Creator Signals page (owner only)",
+   "sql": "select count(*) as n_rows, count(*) filter (where active) as active, min(added_at) as first_added, max(added_at) as last_added from creators",
+   "rows": [
+    {
+     "n_rows": 1,
+     "active": 1,
+     "first_added": "2026-07-09T04:47:58.827640",
+     "last_added": "2026-07-09T04:47:58.827640"
+    }
+   ]
+  },
+  "creator_videos": {
+   "proves": "one row per video the 6-hourly scan saw",
+   "sql": "select transcript_status, count(*) as n_rows, min(published_at) as first_published, max(published_at) as last_published, max(processed_at) as last_processed from creator_videos group by transcript_status order by transcript_status",
+   "rows": [
+    {
+     "transcript_status": "no_captions",
+     "n_rows": 1,
+     "first_published": "2026-07-31T01:42:37",
+     "last_published": "2026-07-31T01:42:37",
+     "last_processed": "2026-07-31T01:44:01.938121"
+    },
+    {
+     "transcript_status": "ok",
+     "n_rows": 71,
+     "first_published": "2026-05-27T01:37:53",
+     "last_published": "2026-12-01T16:51:04",
+     "last_processed": "2026-12-01T18:00:41.474838"
+    }
+   ]
+  },
+  "video_mentions": {
+   "proves": "stock mentions extracted from transcripts",
+   "sql": "select sponsored, count(*) as n_rows, count(distinct ticker) as tickers, count(distinct video_id) as videos, max(screened_at) as last_screened from video_mentions group by sponsored order by sponsored",
+   "rows": [
+    {
+     "sponsored": false,
+     "n_rows": 554,
+     "tickers": 203,
+     "videos": 69,
+     "last_screened": "2026-12-02T06:01:25.331687"
+    },
+    {
+     "sponsored": true,
+     "n_rows": 41,
+     "tickers": 31,
+     "videos": 41,
+     "last_screened": "2026-11-17T15:06:19.838332"
+    }
+   ]
+  },
+  "bot_decisions": {
+   "proves": "every decision each strategy logged",
+   "sql": "select strategy, count(*) as n_rows, count(distinct run_id) as runs, min(decided_at) as first_decision, max(decided_at) as last_decision, count(*) filter (where status = 'filled') as filled, count(*) filter (where status = 'blocked') as blocked, count(*) filter (where status = 'error') as errors from bot_decisions group by strategy order by strategy",
+   "rows": [
+    {
+     "strategy": "composite_rebalance",
+     "n_rows": 254,
+     "runs": 130,
+     "first_decision": "2026-09-01T07:34:18.187974",
+     "last_decision": "2026-12-02T12:30:34.474766",
+     "filled": 53,
+     "blocked": 13,
+     "errors": 24
+    },
+    {
+     "strategy": "creator_conviction",
+     "n_rows": 235,
+     "runs": 131,
+     "first_decision": "2026-09-01T08:31:11.059638",
+     "last_decision": "2026-12-02T12:30:35.152571",
+     "filled": 15,
+     "blocked": 143,
+     "errors": 0
+    },
+    {
+     "strategy": "golden_cross",
+     "n_rows": 132,
+     "runs": 132,
+     "first_decision": "2026-09-01T03:15:04.790755",
+     "last_decision": "2026-12-02T12:30:30.377753",
+     "filled": 1,
+     "blocked": 3,
+     "errors": 0
+    },
+    {
+     "strategy": "score_threshold",
+     "n_rows": 233,
+     "runs": 130,
+     "first_decision": "2026-09-01T07:35:32.320406",
+     "last_decision": "2026-12-02T12:30:33.143408",
+     "filled": 50,
+     "blocked": 35,
+     "errors": 14
+    },
+    {
+     "strategy": "spy_harness",
+     "n_rows": 3,
+     "runs": 3,
+     "first_decision": "2026-09-01T02:52:07.532599",
+     "last_decision": "2026-09-01T03:16:21.520228",
+     "filled": 0,
+     "blocked": 1,
+     "errors": 1
+    },
+    {
+     "strategy": "top_decile_long",
+     "n_rows": 619,
+     "runs": 131,
+     "first_decision": "2026-09-01T09:11:24.031976",
+     "last_decision": "2026-12-02T12:30:38.672624",
+     "filled": 179,
+     "blocked": 42,
+     "errors": 84
+    }
+   ]
+  },
+  "bot_config": {
+   "proves": "which strategies are switched on; updated_at is the last change to the row",
+   "sql": "select strategy, enabled, killed, updated_at from bot_config order by strategy",
+   "rows": [
+    {
+     "strategy": "composite_rebalance",
+     "enabled": true,
+     "killed": false,
+     "updated_at": "2026-09-01T10:11:34.974611"
+    },
+    {
+     "strategy": "creator_conviction",
+     "enabled": true,
+     "killed": false,
+     "updated_at": "2026-09-28T10:37:23.630295"
+    },
+    {
+     "strategy": "golden_cross",
+     "enabled": true,
+     "killed": false,
+     "updated_at": "2026-09-01T10:11:33.424442"
+    },
+    {
+     "strategy": "score_threshold",
+     "enabled": true,
+     "killed": false,
+     "updated_at": "2026-10-27T05:10:14.379297"
+    },
+    {
+     "strategy": "spy_harness",
+     "enabled": false,
+     "killed": false,
+     "updated_at": "2026-09-01T10:11:32.096838"
+    },
+    {
+     "strategy": "top_decile_long",
+     "enabled": true,
+     "killed": false,
+     "updated_at": "2026-09-01T10:11:39.525708"
+    }
+   ]
+  },
+  "bot_equity_snapshots": {
+   "proves": "one row per strategy per trading day",
+   "sql": "select strategy, count(*) as n_rows, min(date) as first_day, max(date) as last_day from bot_equity_snapshots group by strategy order by strategy",
+   "rows": [
+    {
+     "strategy": "composite_rebalance",
+     "n_rows": 64,
+     "first_day": "2026-09-01",
+     "last_day": "2026-12-01"
+    },
+    {
+     "strategy": "creator_conviction",
+     "n_rows": 64,
+     "first_day": "2026-09-01",
+     "last_day": "2026-12-01"
+    },
+    {
+     "strategy": "golden_cross",
+     "n_rows": 64,
+     "first_day": "2026-09-01",
+     "last_day": "2026-12-01"
+    },
+    {
+     "strategy": "score_threshold",
+     "n_rows": 64,
+     "first_day": "2026-09-01",
+     "last_day": "2026-12-01"
+    },
+    {
+     "strategy": "spy_harness",
+     "n_rows": 1,
+     "first_day": "2026-09-01",
+     "last_day": "2026-09-01"
+    },
+    {
+     "strategy": "top_decile_long",
+     "n_rows": 64,
+     "first_day": "2026-09-01",
+     "last_day": "2026-12-01"
+    }
+   ]
+  },
+  "table_sizes": {
+   "proves": "database space each table takes (the free plan stops at 500 MB)",
+   "sql": "select c.relname as table_name, pg_total_relation_size(c.oid) as bytes, c.reltuples::bigint as est_rows from pg_class c join pg_namespace n on n.oid = c.relnamespace where n.nspname = 'public' and c.relkind = 'r' order by 2 desc",
+   "rows": [
+    {
+     "table_name": "price_cache",
+     "bytes": 228663296,
+     "est_rows": 914573
+    },
+    {
+     "table_name": "news_cache",
+     "bytes": 64036864,
+     "est_rows": 49182
+    },
+    {
+     "table_name": "fundamentals_cache",
+     "bytes": 54452224,
+     "est_rows": 996
+    },
+    {
+     "table_name": "api_cache",
+     "bytes": 17588224,
+     "est_rows": 11425
+    },
+    {
+     "table_name": "creator_videos",
+     "bytes": 1114112,
+     "est_rows": 52
+    },
+    {
+     "table_name": "bot_decisions",
+     "bytes": 901120,
+     "est_rows": 1466
+    },
+    {
+     "table_name": "video_mentions",
+     "bytes": 180224,
+     "est_rows": 539
+    },
+    {
+     "table_name": "bot_equity_snapshots",
+     "bytes": 155648,
+     "est_rows": 311
+    },
+    {
+     "table_name": "watchlist",
+     "bytes": 73728,
+     "est_rows": -1
+    },
+    {
+     "table_name": "users",
+     "bytes": 73728,
+     "est_rows": 4
+    },
+    {
+     "table_name": "user_credentials",
+     "bytes": 65536,
+     "est_rows": -1
+    },
+    {
+     "table_name": "holdings",
+     "bytes": 57344,
+     "est_rows": 14
+    },
+    {
+     "table_name": "transactions",
+     "bytes": 57344,
+     "est_rows": -1
+    },
+    {
+     "table_name": "cash_flows",
+     "bytes": 40960,
+     "est_rows": -1
+    },
+    {
+     "table_name": "bot_config",
+     "bytes": 40960,
+     "est_rows": -1
+    },
+    {
+     "table_name": "creators",
+     "bytes": 40960,
+     "est_rows": -1
+    },
+    {
+     "table_name": "screener_scores",
+     "bytes": 40960,
+     "est_rows": -1
+    },
+    {
+     "table_name": "wallet",
+     "bytes": 40960,
+     "est_rows": -1
+    },
+    {
+     "table_name": "alembic_version",
+     "bytes": 24576,
+     "est_rows": -1
+    },
+    {
+     "table_name": "backtest_runs",
+     "bytes": 24576,
+     "est_rows": -1
+    }
+   ]
+  },
+  "database_size": {
+   "proves": "whole database",
+   "sql": "select pg_database_size(current_database()) as bytes",
+   "rows": [
+    {
+     "bytes": 380611731
+    }
+   ]
+  },
+  "timer_jobs": {
+   "proves": "the Supabase timers that start each workflow",
+   "sql": "select jobname, schedule, active from cron.job order by jobname",
+   "rows": [
+    {
+     "jobname": "gha:creator-signals.yml:0 */6 * * *",
+     "schedule": "0 */6 * * *",
+     "active": true
+    },
+    {
+     "jobname": "gha:screen-leaderboard.yml:10 13 * * 0",
+     "schedule": "10 13 * * 0",
+     "active": true
+    },
+    {
+     "jobname": "gha:screen-leaderboard.yml:10 13 * * 6",
+     "schedule": "10 13 * * 6",
+     "active": true
+    },
+    {
+     "jobname": "gha:trade-bot.yml:30 12 * * 1-5",
+     "schedule": "30 12 * * 1-5",
+     "active": true
+    },
+    {
+     "jobname": "gha:trade-bot.yml:45 21 * * 0-4",
+     "schedule": "45 21 * * 0-4",
+     "active": true
+    },
+    {
+     "jobname": "gha:validate-universe.yml:0 16 1 * *",
+     "schedule": "0 16 1 * *",
+     "active": true
+    },
+    {
+     "jobname": "gha:validate-universe.yml:0 4 1 * *",
+     "schedule": "0 4 1 * *",
+     "active": true
+    },
+    {
+     "jobname": "gha:warm-cache.yml:30 21 * * 1-5",
+     "schedule": "30 21 * * 1-5",
+     "active": true
+    }
+   ]
+  },
+  "timer_runs": {
+   "proves": "what the Supabase timer recorded for each job (it keeps a limited history)",
+   "sql": "select j.jobname, d.status, count(*) as runs, min(d.start_time) as first_run, max(d.start_time) as last_run from cron.job_run_details d join cron.job j on j.jobid = d.jobid group by j.jobname, d.status order by j.jobname, d.status",
+   "rows": [
+    {
+     "jobname": "gha:creator-signals.yml:0 */6 * * *",
+     "status": "succeeded",
+     "runs": 46,
+     "first_run": "2026-11-21T12:00:00.265043+00:00",
+     "last_run": "2026-12-02T18:00:00.201261+00:00"
+    },
+    {
+     "jobname": "gha:screen-leaderboard.yml:10 13 * * 0",
+     "status": "succeeded",
+     "runs": 2,
+     "first_run": "2026-11-22T13:10:00.256341+00:00",
+     "last_run": "2026-11-29T13:10:00.239750+00:00"
+    },
+    {
+     "jobname": "gha:screen-leaderboard.yml:10 13 * * 6",
+     "status": "succeeded",
+     "runs": 2,
+     "first_run": "2026-11-21T13:10:00.220168+00:00",
+     "last_run": "2026-11-28T13:10:00.206608+00:00"
+    },
+    {
+     "jobname": "gha:trade-bot.yml:30 12 * * 1-5",
+     "status": "succeeded",
+     "runs": 8,
+     "first_run": "2026-11-23T12:30:00.223532+00:00",
+     "last_run": "2026-12-02T12:30:00.204842+00:00"
+    },
+    {
+     "jobname": "gha:trade-bot.yml:45 21 * * 0-4",
+     "status": "succeeded",
+     "runs": 8,
+     "first_run": "2026-11-22T21:45:00.222265+00:00",
+     "last_run": "2026-12-01T21:45:00.208656+00:00"
+    },
+    {
+     "jobname": "gha:validate-universe.yml:0 16 1 * *",
+     "status": "succeeded",
+     "runs": 1,
+     "first_run": "2026-12-01T16:00:00.198104+00:00",
+     "last_run": "2026-12-01T16:00:00.198104+00:00"
+    },
+    {
+     "jobname": "gha:validate-universe.yml:0 4 1 * *",
+     "status": "succeeded",
+     "runs": 1,
+     "first_run": "2026-12-01T04:00:00.225771+00:00",
+     "last_run": "2026-12-01T04:00:00.225771+00:00"
+    },
+    {
+     "jobname": "gha:warm-cache.yml:30 21 * * 1-5",
+     "status": "succeeded",
+     "runs": 7,
+     "first_run": "2026-11-23T21:30:00.206604+00:00",
+     "last_run": "2026-12-01T21:30:00.211959+00:00"
+    }
+   ]
+  }
+ },
+ "published_as": "aggregates only: per-account rows removed on 3 Dec 2026 (research/lab0/publishable.py)"
+}

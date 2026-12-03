@@ -1,0 +1,30 @@
+{
+  "source": "by-hand copy of production's stored results, 3 Dec 2026",
+  "indexes": {
+    "sp500": {
+      "mean_ic": 0.05,
+      "t_stat": 2.05,
+      "n_dates": 61,
+      "n_dates_eff": 20,
+      "significant": false
+    },
+    "sp400": {
+      "mean_ic": 0.015,
+      "t_stat": 0.72,
+      "n_dates": 61,
+      "n_dates_eff": 20,
+      "significant": false
+    }
+  },
+  "sp500_names_checked": 500,
+  "sp500_names_with_a_lean": 0,
+  "reasons_given": [
+    "the S&P 500 validation is not statistically significant"
+  ],
+  "a_name_outside_the_sp500": {
+    "confidence": 0.0,
+    "reason": "not an S&P 500 company, and the score's edge was only measured there"
+  },
+  "depends_on_the_viewer": false,
+  "why_not": "outlook_evidence takes a ticker only; it reads the shared stored result and the index list"
+}

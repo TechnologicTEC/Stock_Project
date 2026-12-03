@@ -1,0 +1,261 @@
+{
+ "data": {
+  "rows": 8519,
+  "first": "1993-01-29",
+  "last": "2026-12-02"
+ },
+ "against_alpaca": {
+  "dates_in_both": 1634,
+  "first": "2020-06-01",
+  "last": "2026-11-30",
+  "largest_close_gap": 0.0018774346100780548,
+  "dates_over_10bp": 3,
+  "total_return_check": "no Alpaca fully adjusted SPY series on disk"
+ },
+ "runs": {
+  "0bp": {
+   "first_session": "1993-11-11",
+   "last_session": "2026-12-02",
+   "sessions": 8320,
+   "growth_per_year": 0.09310665204196833,
+   "spy_growth_per_year": 0.10679811226475922,
+   "annualised_volatility": 0.1309709273595684,
+   "spy_annualised_volatility": 0.18715478499049498,
+   "sharpe": 0.7464140141841731,
+   "sharpe_se": 0.1741424360811298,
+   "spy_sharpe": 0.6366466434354304,
+   "max_drawdown": -0.32300505933162704,
+   "spy_max_drawdown": -0.5518945143295657,
+   "final_value_of_10000": 189696.86843406333,
+   "spy_final_value_of_10000": 286260.2628526995,
+   "chance_true_sharpe_over_spy_is_positive": 0.16759369669866198,
+   "excess_sharpe_annualised": -0.1672711776288605,
+   "cost_bps_per_side": 0.0,
+   "round_trips": 16,
+   "trades": 31,
+   "share_of_sessions_invested": 0.7561298076923076,
+   "turnover_per_year": 0.8148787614602276,
+   "cost_paid": 0.0,
+   "rolling_excess_over_spy": {
+    "window_sessions": 64,
+    "windows": 8256,
+    "p05": -0.08932877476413603,
+    "median": -0.002100135619288457,
+    "p95": 0.07938771481945595,
+    "live_excess": 0.004144958635561746,
+    "live_percentile": 0.8731831395348837
+   }
+  },
+  "10bp": {
+   "first_session": "1993-11-11",
+   "last_session": "2026-12-02",
+   "sessions": 8320,
+   "growth_per_year": 0.09212564857311323,
+   "spy_growth_per_year": 0.10679811226475922,
+   "annualised_volatility": 0.13095971907821888,
+   "spy_annualised_volatility": 0.18715478499049498,
+   "sharpe": 0.7395990267287866,
+   "sharpe_se": 0.17414068843246483,
+   "spy_sharpe": 0.6366466434354304,
+   "max_drawdown": -0.3229914809129182,
+   "spy_max_drawdown": -0.5518945143295657,
+   "final_value_of_10000": 184149.39699316854,
+   "spy_final_value_of_10000": 286260.2628526995,
+   "chance_true_sharpe_over_spy_is_positive": 0.15761807504009245,
+   "excess_sharpe_annualised": -0.1742976462741655,
+   "cost_bps_per_side": 10.0,
+   "round_trips": 16,
+   "trades": 31,
+   "share_of_sessions_invested": 0.7561298076923076,
+   "turnover_per_year": 0.8158865752771638,
+   "cost_paid": 1674.780253009754,
+   "rolling_excess_over_spy": {
+    "window_sessions": 64,
+    "windows": 8256,
+    "p05": -0.08993378872735103,
+    "median": -0.0021064433489725864,
+    "p95": 0.07938771481945595,
+    "live_excess": 0.004144958635561746,
+    "live_percentile": 0.8747577519379846
+   },
+   "trade_dates": [
+    [
+     "1993-11-12",
+     "buy"
+    ],
+    [
+     "1994-04-20",
+     "sell"
+    ],
+    [
+     "1994-09-15",
+     "buy"
+    ],
+    [
+     "1998-09-30",
+     "sell"
+    ],
+    [
+     "1998-12-09",
+     "buy"
+    ],
+    [
+     "1999-11-05",
+     "sell"
+    ],
+    [
+     "1999-11-12",
+     "buy"
+    ],
+    [
+     "2000-10-31",
+     "sell"
+    ],
+    [
+     "2003-05-16",
+     "buy"
+    ],
+    [
+     "2004-08-19",
+     "sell"
+    ],
+    [
+     "2004-11-08",
+     "buy"
+    ],
+    [
+     "2006-07-20",
+     "sell"
+    ],
+    [
+     "2006-09-12",
+     "buy"
+    ],
+    [
+     "2007-12-24",
+     "sell"
+    ],
+    [
+     "2009-06-24",
+     "buy"
+    ],
+    [
+     "2010-07-07",
+     "sell"
+    ],
+    [
+     "2010-10-25",
+     "buy"
+    ],
+    [
+     "2011-08-15",
+     "sell"
+    ],
+    [
+     "2012-02-01",
+     "buy"
+    ],
+    [
+     "2015-08-31",
+     "sell"
+    ],
+    [
+     "2015-12-18",
+     "buy"
+    ],
+    [
+     "2016-01-12",
+     "sell"
+    ],
+    [
+     "2016-04-26",
+     "buy"
+    ],
+    [
+     "2018-12-10",
+     "sell"
+    ],
+    [
+     "2019-04-02",
+     "buy"
+    ],
+    [
+     "2020-03-31",
+     "sell"
+    ],
+    [
+     "2020-07-10",
+     "buy"
+    ],
+    [
+     "2022-03-15",
+     "sell"
+    ],
+    [
+     "2023-02-03",
+     "buy"
+    ],
+    [
+     "2025-04-15",
+     "sell"
+    ],
+    [
+     "2025-07-02",
+     "buy"
+    ]
+   ],
+   "growth_per_year_by_decade": {
+    "1990s": {
+     "strategy": 0.1793354241349452,
+     "spy": 0.229453358526005
+    },
+    "2000s": {
+     "strategy": 0.06135522404104665,
+     "spy": -0.009109960281279084
+    },
+    "2010s": {
+     "strategy": 0.0756639371961727,
+     "spy": 0.13261926919097933
+    },
+    "2020s": {
+     "strategy": 0.0846382367345242,
+     "spy": 0.14199737866058126
+    }
+   }
+  },
+  "20bp": {
+   "first_session": "1993-11-11",
+   "last_session": "2026-12-02",
+   "sessions": 8320,
+   "growth_per_year": 0.09114565104905425,
+   "spy_growth_per_year": 0.10679811226475922,
+   "annualised_volatility": 0.13095503791977467,
+   "spy_annualised_volatility": 0.18715478499049498,
+   "sharpe": 0.7327537737469441,
+   "sharpe_se": 0.17413894914171987,
+   "spy_sharpe": 0.6366466434354304,
+   "max_drawdown": -0.32297792685466553,
+   "spy_max_drawdown": -0.5518945143295657,
+   "final_value_of_10000": 178764.83504863168,
+   "spy_final_value_of_10000": 286260.2628526995,
+   "chance_true_sharpe_over_spy_is_positive": 0.1480639880307234,
+   "excess_sharpe_annualised": -0.1813057023885617,
+   "cost_bps_per_side": 20.0,
+   "round_trips": 16,
+   "trades": 31,
+   "share_of_sessions_invested": 0.7561298076923076,
+   "turnover_per_year": 0.8168939345483919,
+   "cost_paid": 3282.235010466252,
+   "rolling_excess_over_spy": {
+    "window_sessions": 64,
+    "windows": 8256,
+    "p05": -0.09076437980868723,
+    "median": -0.0021133982862326928,
+    "p95": 0.0792370214366317,
+    "live_excess": 0.004144958635561746,
+    "live_percentile": 0.8748788759689923
+   }
+  }
+ },
+ "cost_drag_per_year_at_10bp": 0.0009810034688551017
+}

@@ -1,0 +1,680 @@
+{
+ "pulled": "2026-12-02",
+ "symbols_with_fills": 109,
+ "symbols_without_bars": [],
+ "strategies": {
+  "golden_cross": {
+   "returns": {
+    "first_session": "2026-08-31",
+    "last_session": "2026-12-01",
+    "sessions": 65,
+    "bot_from_funding": -0.029965999999999937,
+    "spy_price_same_sessions": -0.03650348738674136,
+    "spy_total_same_sessions": -0.03411095863556168,
+    "page_bot_return": -0.02966691603291649,
+    "page_spy_return": -0.029838010974296947,
+    "page_first_snapshot": "2026-09-01",
+    "page_last_snapshot": "2026-12-01",
+    "page_first_equity": 9998.68,
+    "bot_minus_spy_total": 0.004144958635561746
+   },
+   "risk": {
+    "annualised_volatility": 0.1979795470069235,
+    "max_drawdown": -0.11459551647388766,
+    "sharpe": -0.5073347920083507,
+    "sharpe_se": 1.984820104787487
+   },
+   "fills": {
+    "filled_orders": 1,
+    "dollars_traded": 9999.990001069791,
+    "turnover_x_equity": 1.0055324295973234,
+    "queued_for_the_open": {
+     "n": 1,
+     "mean_bps": -1.709741341976434,
+     "median_bps": -1.709741341976434,
+     "dollar_weighted_bps": -1.709741341976434,
+     "share_within_1bp": 0.0,
+     "dollars_lost": -1.7097396324179988,
+     "worst_bps": -1.709741341976434,
+     "best_bps": -1.709741341976434
+    },
+    "of_which_filled_within_60s": {
+     "n": 0
+    },
+    "filled_later_than_60s": {
+     "n": 1,
+     "mean_bps": -1.709741341976434,
+     "median_bps": -1.709741341976434,
+     "dollar_weighted_bps": -1.709741341976434,
+     "share_within_1bp": 0.0,
+     "dollars_lost": -1.7097396324179988,
+     "worst_bps": -1.709741341976434,
+     "best_bps": -1.709741341976434
+    },
+    "outside_the_days_range": 0,
+    "placed_while_open_not_graded": 0,
+    "no_bar_not_graded": 0,
+    "median_seconds_after_open": 168.450414,
+    "worst_five": [
+     {
+      "symbol": "SPY",
+      "side": "buy",
+      "session": "2026-09-01",
+      "bps": -1.7,
+      "dollars": 9999.99,
+      "seconds_after_open": 168
+     }
+    ],
+    "cost_as_share_of_start": -0.00017097396324179987
+   },
+   "decisions": {
+    "rows": 131,
+    "runs": 131,
+    "by_status": {
+     "filled": 1,
+     "blocked": 3,
+     "dry_run": 1,
+     "skipped": 126
+    },
+    "blocked_by": {
+     "pending_order": 4
+    },
+    "order_statuses_at_alpaca": {
+     "filled": 1
+    }
+   },
+   "ledger": {
+    "events": {
+     "JNLC": 1,
+     "FEE": 1
+    },
+    "dividends": 0,
+    "fees": -0.01
+   }
+  },
+  "composite_rebalance": {
+   "returns": {
+    "first_session": "2026-08-31",
+    "last_session": "2026-12-01",
+    "sessions": 65,
+    "bot_from_funding": -0.13433099999999998,
+    "spy_price_same_sessions": -0.03650348738674136,
+    "spy_total_same_sessions": -0.03411095863556168,
+    "page_bot_return": -0.13682057574270934,
+    "page_spy_return": -0.029838010974296947,
+    "page_first_snapshot": "2026-09-01",
+    "page_last_snapshot": "2026-12-01",
+    "page_first_equity": 10008.29,
+    "bot_minus_spy_total": -0.1002200413644383
+   },
+   "risk": {
+    "annualised_volatility": 0.33858416274414654,
+    "max_drawdown": -0.24539533437920436,
+    "sharpe": -1.506467058605239,
+    "sharpe_se": 1.9887760113766086
+   },
+   "fills": {
+    "filled_orders": 53,
+    "dollars_traded": 23843.482575500748,
+    "turnover_x_equity": 2.5330340020729216,
+    "queued_for_the_open": {
+     "n": 38,
+     "mean_bps": 6.3490523278605195,
+     "median_bps": 2.131053909373848,
+     "dollar_weighted_bps": 8.188106978819771,
+     "share_within_1bp": 0.18421052631578946,
+     "dollars_lost": 11.330851933505897,
+     "worst_bps": 137.96791443850375,
+     "best_bps": -234.4378147413395
+    },
+    "of_which_filled_within_60s": {
+     "n": 23,
+     "mean_bps": 3.8330643292287014,
+     "median_bps": -0.0,
+     "dollar_weighted_bps": 11.868273891055727,
+     "share_within_1bp": 0.30434782608695654,
+     "dollars_lost": 6.295129612461988,
+     "worst_bps": 64.69500924214388,
+     "best_bps": -92.44271788784508
+    },
+    "filled_later_than_60s": {
+     "n": 15,
+     "mean_bps": 10.206900592429308,
+     "median_bps": 26.366524729772856,
+     "dollar_weighted_bps": 5.900764708792568,
+     "share_within_1bp": 0.0,
+     "dollars_lost": 5.035722321043912,
+     "worst_bps": 137.96791443850375,
+     "best_bps": -234.4378147413395
+    },
+    "outside_the_days_range": 1,
+    "placed_while_open_not_graded": 15,
+    "no_bar_not_graded": 0,
+    "median_seconds_after_open": 51.699073,
+    "worst_five": [
+     {
+      "symbol": "TWLO",
+      "side": "buy",
+      "session": "2026-12-01",
+      "bps": 138.0,
+      "dollars": 544.63,
+      "seconds_after_open": 99
+     },
+     {
+      "symbol": "EXEL",
+      "side": "buy",
+      "session": "2026-11-02",
+      "bps": 132.7,
+      "dollars": 592.93,
+      "seconds_after_open": 175
+     },
+     {
+      "symbol": "VLY",
+      "side": "buy",
+      "session": "2026-11-02",
+      "bps": 112.6,
+      "dollars": 592.93,
+      "seconds_after_open": 213
+     },
+     {
+      "symbol": "AR",
+      "side": "buy",
+      "session": "2026-12-01",
+      "bps": 103.2,
+      "dollars": 544.63,
+      "seconds_after_open": 402
+     },
+     {
+      "symbol": "FSLR",
+      "side": "sell",
+      "session": "2026-10-01",
+      "bps": 73.2,
+      "dollars": 573.49,
+      "seconds_after_open": 197
+     }
+    ],
+    "cost_as_share_of_start": 0.0011330851933505897
+   },
+   "decisions": {
+    "rows": 253,
+    "runs": 129,
+    "by_status": {
+     "dry_run": 30,
+     "cancelled": 15,
+     "blocked": 13,
+     "filled": 53,
+     "error": 24,
+     "skipped": 118
+    },
+    "blocked_by": {
+     "duplicate": 12,
+     "insufficient_cash": 1
+    },
+    "order_statuses_at_alpaca": {
+     "canceled": 15,
+     "filled": 53
+    }
+   },
+   "ledger": {
+    "events": {
+     "JNLC": 1,
+     "FEE": 8,
+     "DIV": 4,
+     "SPLIT": 2
+    },
+    "dividends": 15.479999999999999,
+    "fees": -0.21000000000000005
+   }
+  },
+  "score_threshold": {
+   "returns": {
+    "first_session": "2026-08-31",
+    "last_session": "2026-12-01",
+    "sessions": 65,
+    "bot_from_funding": -0.05978500000000009,
+    "spy_price_same_sessions": -0.03650348738674136,
+    "spy_total_same_sessions": -0.03411095863556168,
+    "page_bot_return": -0.06182184633577292,
+    "page_spy_return": -0.029838010974296947,
+    "page_first_snapshot": "2026-09-01",
+    "page_last_snapshot": "2026-12-01",
+    "page_first_equity": 10012.48,
+    "bot_minus_spy_total": -0.025674041364438405
+   },
+   "risk": {
+    "annualised_volatility": 0.22364424479684736,
+    "max_drawdown": -0.14734705877147525,
+    "sharpe": -0.973947286260899,
+    "sharpe_se": 1.9861799337004922
+   },
+   "fills": {
+    "filled_orders": 50,
+    "dollars_traded": 16464.319762213006,
+    "turnover_x_equity": 1.688668564668032,
+    "queued_for_the_open": {
+     "n": 43,
+     "mean_bps": 29.833289260289966,
+     "median_bps": 4.884704138522489,
+     "dollar_weighted_bps": 30.48970228210498,
+     "share_within_1bp": 0.13953488372093023,
+     "dollars_lost": 39.5280384167548,
+     "worst_bps": 207.83890686803198,
+     "best_bps": -59.48074327831287
+    },
+    "of_which_filled_within_60s": {
+     "n": 24,
+     "mean_bps": 8.711467140498225,
+     "median_bps": -0.0,
+     "dollar_weighted_bps": 12.373005698029921,
+     "share_within_1bp": 0.25,
+     "dollars_lost": 8.321611904045021,
+     "worst_bps": 167.11068055219158,
+     "best_bps": -48.02831142568409
+    },
+    "filled_later_than_60s": {
+     "n": 19,
+     "mean_bps": 56.51348562213217,
+     "median_bps": 65.56698329512001,
+     "dollar_weighted_bps": 50.02015046378113,
+     "share_within_1bp": 0.0,
+     "dollars_lost": 31.206426512709776,
+     "worst_bps": 207.83890686803198,
+     "best_bps": -59.48074327831287
+    },
+    "outside_the_days_range": 1,
+    "placed_while_open_not_graded": 7,
+    "no_bar_not_graded": 0,
+    "median_seconds_after_open": 18.707928,
+    "worst_five": [
+     {
+      "symbol": "EXEL",
+      "side": "buy",
+      "session": "2026-11-02",
+      "bps": 207.8,
+      "dollars": 309.12,
+      "seconds_after_open": 266
+     },
+     {
+      "symbol": "FSLR",
+      "side": "buy",
+      "session": "2026-09-08",
+      "bps": 167.1,
+      "dollars": 506.82,
+      "seconds_after_open": 55
+     },
+     {
+      "symbol": "PBF",
+      "side": "buy",
+      "session": "2026-11-09",
+      "bps": 151.6,
+      "dollars": 292.21,
+      "seconds_after_open": 254
+     },
+     {
+      "symbol": "INCY",
+      "side": "sell",
+      "session": "2026-11-09",
+      "bps": 114.4,
+      "dollars": 307.76,
+      "seconds_after_open": 105
+     },
+     {
+      "symbol": "NBIX",
+      "side": "buy",
+      "session": "2026-11-02",
+      "bps": 111.2,
+      "dollars": 309.12,
+      "seconds_after_open": 259
+     }
+    ],
+    "cost_as_share_of_start": 0.00395280384167548
+   },
+   "decisions": {
+    "rows": 232,
+    "runs": 129,
+    "by_status": {
+     "dry_run": 16,
+     "cancelled": 8,
+     "blocked": 35,
+     "error": 14,
+     "filled": 50,
+     "skipped": 109
+    },
+    "blocked_by": {
+     "duplicate": 7,
+     "pending_order": 28
+    },
+    "order_statuses_at_alpaca": {
+     "canceled": 8,
+     "filled": 50
+    }
+   },
+   "ledger": {
+    "events": {
+     "JNLC": 1,
+     "FEE": 13,
+     "DIV": 4,
+     "SPLIT": 2
+    },
+    "dividends": 7.4799999999999995,
+    "fees": -0.17000000000000004
+   }
+  },
+  "creator_conviction": {
+   "returns": {
+    "first_session": "2026-08-31",
+    "last_session": "2026-12-01",
+    "sessions": 65,
+    "bot_from_funding": -0.14456900000000006,
+    "spy_price_same_sessions": -0.03650348738674136,
+    "spy_total_same_sessions": -0.03411095863556168,
+    "page_bot_return": -0.14540699999999995,
+    "page_spy_return": -0.029838010974296947,
+    "page_first_snapshot": "2026-09-01",
+    "page_last_snapshot": "2026-12-01",
+    "page_first_equity": 10000.0,
+    "bot_minus_spy_total": -0.11045804136443838
+   },
+   "risk": {
+    "annualised_volatility": 0.4463365838812954,
+    "max_drawdown": -0.28566261107543733,
+    "sharpe": -1.1537732287922113,
+    "sharpe_se": 1.9869322944386953
+   },
+   "fills": {
+    "filled_orders": 15,
+    "dollars_traded": 22178.78079071383,
+    "turnover_x_equity": 2.346218734447063,
+    "queued_for_the_open": {
+     "n": 13,
+     "mean_bps": 14.56700384375185,
+     "median_bps": 26.71759543459995,
+     "dollar_weighted_bps": 18.947358859673844,
+     "share_within_1bp": 0.0,
+     "dollars_lost": 37.13081854717974,
+     "worst_bps": 133.2426404995535,
+     "best_bps": -257.03467198802787
+    },
+    "of_which_filled_within_60s": {
+     "n": 3,
+     "mean_bps": 19.551121171648884,
+     "median_bps": 4.583098818042863,
+     "dollar_weighted_bps": 4.85240458309483,
+     "share_within_1bp": 0.0,
+     "dollars_lost": 2.3060810159560745,
+     "worst_bps": 88.64381936204424,
+     "best_bps": -34.57355466514045
+    },
+    "filled_later_than_60s": {
+     "n": 10,
+     "mean_bps": 13.071768645382736,
+     "median_bps": 31.04137613065605,
+     "dollar_weighted_bps": 23.459878876409398,
+     "share_within_1bp": 0.0,
+     "dollars_lost": 34.82473753122366,
+     "worst_bps": 133.2426404995535,
+     "best_bps": -257.03467198802787
+    },
+    "outside_the_days_range": 0,
+    "placed_while_open_not_graded": 2,
+    "no_bar_not_graded": 0,
+    "median_seconds_after_open": 168.380899,
+    "worst_five": [
+     {
+      "symbol": "NVTS",
+      "side": "buy",
+      "session": "2026-09-04",
+      "bps": 133.2,
+      "dollars": 2749.99,
+      "seconds_after_open": 268
+     },
+     {
+      "symbol": "NVTS",
+      "side": "sell",
+      "session": "2026-11-02",
+      "bps": 120.3,
+      "dollars": 1011.09,
+      "seconds_after_open": 375
+     },
+     {
+      "symbol": "NVTS",
+      "side": "sell",
+      "session": "2026-10-28",
+      "bps": 111.3,
+      "dollars": 1140.95,
+      "seconds_after_open": 249
+     },
+     {
+      "symbol": "AMD",
+      "side": "sell",
+      "session": "2026-10-28",
+      "bps": 88.6,
+      "dollars": 1163.14,
+      "seconds_after_open": 39
+     },
+     {
+      "symbol": "AMZN",
+      "side": "buy",
+      "session": "2026-10-28",
+      "bps": 59.2,
+      "dollars": 1124.99,
+      "seconds_after_open": 184
+     }
+    ],
+    "cost_as_share_of_start": 0.0037130818547179744
+   },
+   "decisions": {
+    "rows": 234,
+    "runs": 130,
+    "by_status": {
+     "dry_run": 3,
+     "skipped": 73,
+     "filled": 15,
+     "blocked": 143
+    },
+    "blocked_by": {
+     "insufficient_cash": 139,
+     "pending_order": 4
+    },
+    "order_statuses_at_alpaca": {
+     "filled": 15
+    }
+   },
+   "ledger": {
+    "events": {
+     "JNLC": 1,
+     "FEE": 5
+    },
+    "dividends": 0,
+    "fees": -0.17
+   }
+  },
+  "top_decile_long": {
+   "returns": {
+    "first_session": "2026-08-31",
+    "last_session": "2026-12-01",
+    "sessions": 65,
+    "bot_from_funding": -0.06524699999999994,
+    "spy_price_same_sessions": -0.03650348738674136,
+    "spy_total_same_sessions": -0.03411095863556168,
+    "page_bot_return": -0.06481126455998454,
+    "page_spy_return": -0.029838010974296947,
+    "page_first_snapshot": "2026-09-01",
+    "page_last_snapshot": "2026-12-01",
+    "page_first_equity": 9988.85,
+    "bot_minus_spy_total": -0.03113604136443826
+   },
+   "risk": {
+    "annualised_volatility": 0.20362713308828864,
+    "max_drawdown": -0.137056324015977,
+    "sharpe": -1.2030364837492942,
+    "sharpe_se": 1.9871605385834767
+   },
+   "fills": {
+    "filled_orders": 179,
+    "dollars_traded": 32402.9692379564,
+    "turnover_x_equity": 3.368083945920893,
+    "queued_for_the_open": {
+     "n": 129,
+     "mean_bps": 17.881592882861376,
+     "median_bps": -0.0,
+     "dollar_weighted_bps": 20.29790610100024,
+     "share_within_1bp": 0.2558139534883721,
+     "dollars_lost": 45.4794665787501,
+     "worst_bps": 228.09278350515604,
+     "best_bps": -168.69360533542599
+    },
+    "of_which_filled_within_60s": {
+     "n": 77,
+     "mean_bps": 7.27942912579055,
+     "median_bps": -0.0,
+     "dollar_weighted_bps": 7.676753490209355,
+     "share_within_1bp": 0.4155844155844156,
+     "dollars_lost": 9.971948684146199,
+     "worst_bps": 191.4436845716305,
+     "best_bps": -92.44271788784508
+    },
+    "filled_later_than_60s": {
+     "n": 52,
+     "mean_bps": 33.58095075390857,
+     "median_bps": 16.934985116114355,
+     "dollar_weighted_bps": 37.70900753895847,
+     "share_within_1bp": 0.019230769230769232,
+     "dollars_lost": 35.5075178946039,
+     "worst_bps": 228.09278350515604,
+     "best_bps": -168.69360533542599
+    },
+    "outside_the_days_range": 5,
+    "placed_while_open_not_graded": 50,
+    "no_bar_not_graded": 0,
+    "median_seconds_after_open": 10.85057,
+    "worst_five": [
+     {
+      "symbol": "GMED",
+      "side": "buy",
+      "session": "2026-11-02",
+      "bps": 228.1,
+      "dollars": 182.23,
+      "seconds_after_open": 135
+     },
+     {
+      "symbol": "EXEL",
+      "side": "buy",
+      "session": "2026-11-02",
+      "bps": 207.8,
+      "dollars": 182.23,
+      "seconds_after_open": 262
+     },
+     {
+      "symbol": "PNC",
+      "side": "sell",
+      "session": "2026-12-01",
+      "bps": 191.4,
+      "dollars": 184.01,
+      "seconds_after_open": 1
+     },
+     {
+      "symbol": "NVST",
+      "side": "buy",
+      "session": "2026-12-01",
+      "bps": 172.6,
+      "dollars": 176.98,
+      "seconds_after_open": 321
+     },
+     {
+      "symbol": "APA",
+      "side": "buy",
+      "session": "2026-12-01",
+      "bps": 164.0,
+      "dollars": 176.98,
+      "seconds_after_open": 234
+     }
+    ],
+    "cost_as_share_of_start": 0.00454794665787501
+   },
+   "decisions": {
+    "rows": 618,
+    "runs": 130,
+    "by_status": {
+     "dry_run": 111,
+     "skipped": 152,
+     "cancelled": 50,
+     "blocked": 42,
+     "filled": 179,
+     "error": 84
+    },
+    "blocked_by": {
+     "duplicate": 42,
+     "unapplied_split": 25
+    },
+    "order_statuses_at_alpaca": {
+     "canceled": 50,
+     "filled": 179
+    }
+   },
+   "ledger": {
+    "events": {
+     "JNLC": 1,
+     "FEE": 7,
+     "DIV": 17,
+     "NC": 2,
+     "SPLIT": 2
+    },
+    "dividends": 14.959999999999999,
+    "fees": -0.30000000000000004
+   }
+  }
+ },
+ "all_strategies_fill_cost": {
+  "queued_for_the_open": {
+   "n": 224,
+   "mean_bps": 17.9396527552102,
+   "median_bps": 1.9553233638386347,
+   "dollar_weighted_bps": 16.719598569483786,
+   "share_within_1bp": 0.20535714285714285,
+   "dollars_lost": 131.7594358437725,
+   "worst_bps": 228.09278350515604,
+   "best_bps": -257.03467198802787
+  },
+  "within_60s": {
+   "n": 127,
+   "mean_bps": 7.215788166496354,
+   "median_bps": 0.0,
+   "dollar_weighted_bps": 9.033568587337928,
+   "share_within_1bp": 0.3543307086614173,
+   "dollars_lost": 26.894771216609282,
+   "worst_bps": 191.4436845716305,
+   "best_bps": -92.44271788784508
+  },
+  "later_than_60s": {
+   "n": 97,
+   "mean_bps": 31.98017649507266,
+   "median_bps": 26.45914396887217,
+   "dollar_weighted_bps": 21.386396880408313,
+   "share_within_1bp": 0.010309278350515464,
+   "dollars_lost": 104.86466462716324,
+   "worst_bps": 228.09278350515604,
+   "best_bps": -257.03467198802787
+  },
+  "buys": {
+   "n": 119,
+   "mean_bps": 22.500393459379296,
+   "median_bps": 2.418003765176646,
+   "dollar_weighted_bps": 14.810501279477869,
+   "share_within_1bp": 0.226890756302521,
+   "dollars_lost": 74.51046191070446,
+   "worst_bps": 228.09278350515604,
+   "best_bps": -257.03467198802787
+  },
+  "sells": {
+   "n": 105,
+   "mean_bps": 12.770813290485211,
+   "median_bps": -0.0,
+   "dollar_weighted_bps": 20.09005742333893,
+   "share_within_1bp": 0.18095238095238095,
+   "dollars_lost": 57.24897393306813,
+   "worst_bps": 191.4436845716305,
+   "best_bps": -168.69360533542599
+  }
+ }
+}

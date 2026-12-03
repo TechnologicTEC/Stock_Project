@@ -1,0 +1,1429 @@
+{
+  "M1": {
+    "common_months": 58,
+    "first": "2021-09-30",
+    "last": "2026-06-30",
+    "platform": {
+      "sp500": {
+        "scored_name_dates": 28547,
+        "coverage": {
+          "valuation": 0.7647388517182191,
+          "growth": 0.9787017900304761,
+          "profitability": 0.9895260447682769,
+          "momentum": 0.9999649700493922
+        },
+        "all_four_factors": 0.7572074123375486,
+        "on_default_sector": 0.12607279223736295,
+        "in_restricted_set": 0.654184327600098,
+        "by_sector": {
+          "Banks / Financials": {
+            "name_dates": 4408,
+            "all_four_factors": 0.7189201451905626
+          },
+          "Biotech / Pharma": {
+            "name_dates": 1044,
+            "all_four_factors": 0.6666666666666666
+          },
+          "Energy": {
+            "name_dates": 1218,
+            "all_four_factors": 0.6075533661740559
+          },
+          "General": {
+            "name_dates": 3599,
+            "all_four_factors": 0.8171714365101417
+          },
+          "Healthcare Services": {
+            "name_dates": 1925,
+            "all_four_factors": 0.6945454545454546
+          },
+          "Industrials / Materials": {
+            "name_dates": 3712,
+            "all_four_factors": 0.7933728448275862
+          },
+          "Real Estate / REITs": {
+            "name_dates": 1740,
+            "all_four_factors": 0.9701149425287356
+          },
+          "Retail / Consumer": {
+            "name_dates": 4176,
+            "all_four_factors": 0.623323754789272
+          },
+          "Technology / Software": {
+            "name_dates": 3910,
+            "all_four_factors": 0.871611253196931
+          },
+          "Telecom / Media": {
+            "name_dates": 1023,
+            "all_four_factors": 0.530791788856305
+          },
+          "Utilities": {
+            "name_dates": 1792,
+            "all_four_factors": 0.8627232142857143
+          }
+        },
+        "composite_all": {
+          "n_dates": 58,
+          "n_dates_eff": 58.0,
+          "mean": 0.02982092210077181,
+          "sd": 0.11965825233739319,
+          "t_stat": 1.8979833993125181,
+          "t_bar": 2.002465458054598,
+          "hit_rate": 0.5689655172413793,
+          "significant": false
+        },
+        "composite_restricted": {
+          "n_dates": 58,
+          "n_dates_eff": 58.0,
+          "mean": 0.03475216068477387,
+          "sd": 0.12226421227456608,
+          "t_stat": 2.1646937054598645,
+          "t_bar": 2.002465458054598,
+          "hit_rate": 0.5862068965517241,
+          "significant": true
+        }
+      },
+      "sp400": {
+        "scored_name_dates": 22793,
+        "coverage": {
+          "valuation": 0.8004650550607643,
+          "growth": 0.9660422059404203,
+          "profitability": 0.9881542578861932,
+          "momentum": 0.9977185978151186
+        },
+        "all_four_factors": 0.7768174439520905,
+        "on_default_sector": 0.1682972842539376,
+        "in_restricted_set": 0.6390558504804107,
+        "by_sector": {
+          "Banks / Financials": {
+            "name_dates": 3524,
+            "all_four_factors": 0.7122587968217934
+          },
+          "Biotech / Pharma": {
+            "name_dates": 522,
+            "all_four_factors": 0.867816091954023
+          },
+          "Energy": {
+            "name_dates": 986,
+            "all_four_factors": 0.8073022312373225
+          },
+          "General": {
+            "name_dates": 3836,
+            "all_four_factors": 0.8185610010427529
+          },
+          "Healthcare Services": {
+            "name_dates": 1015,
+            "all_four_factors": 0.7448275862068966
+          },
+          "Industrials / Materials": {
+            "name_dates": 3887,
+            "all_four_factors": 0.7501929508618472
+          },
+          "Real Estate / REITs": {
+            "name_dates": 1856,
+            "all_four_factors": 0.8491379310344828
+          },
+          "Retail / Consumer": {
+            "name_dates": 3689,
+            "all_four_factors": 0.7397668744917322
+          },
+          "Technology / Software": {
+            "name_dates": 2434,
+            "all_four_factors": 0.828266228430567
+          },
+          "Telecom / Media": {
+            "name_dates": 290,
+            "all_four_factors": 0.41724137931034483
+          },
+          "Utilities": {
+            "name_dates": 754,
+            "all_four_factors": 0.9190981432360743
+          }
+        },
+        "composite_all": {
+          "n_dates": 58,
+          "n_dates_eff": 58.0,
+          "mean": 0.007121005519870966,
+          "sd": 0.10090368810911605,
+          "t_stat": 0.5374626373051493,
+          "t_bar": 2.002465458054598,
+          "hit_rate": 0.5689655172413793,
+          "significant": false
+        },
+        "composite_restricted": {
+          "n_dates": 58,
+          "n_dates_eff": 58.0,
+          "mean": 0.008016417288747517,
+          "sd": 0.11321094980134165,
+          "t_stat": 0.5392695256082225,
+          "t_bar": 2.002465458054598,
+          "hit_rate": 0.5,
+          "significant": false
+        }
+      },
+      "sp500_minus_sp400_all": {
+        "n_dates": 58,
+        "n_dates_eff": 58.0,
+        "mean": 0.022699916580900842,
+        "sd": 0.09099673366554596,
+        "t_stat": 1.8998199961504256,
+        "t_bar": 2.002465458054598,
+        "hit_rate": 0.6379310344827587,
+        "significant": false,
+        "mean_a": 0.02982092210077181,
+        "mean_b": 0.007121005519870966,
+        "only_a": 0,
+        "only_b": 0
+      },
+      "sp500_minus_sp400_restricted": {
+        "n_dates": 58,
+        "n_dates_eff": 58.0,
+        "mean": 0.026735743396026343,
+        "sd": 0.09987287639447429,
+        "t_stat": 2.038725256259881,
+        "t_bar": 2.002465458054598,
+        "hit_rate": 0.603448275862069,
+        "significant": true,
+        "mean_a": 0.03475216068477387,
+        "mean_b": 0.008016417288747517,
+        "only_a": 0,
+        "only_b": 0
+      },
+      "reading": {
+        "sp500_standard_error": 0.016054077580177177,
+        "gap_restricted": 0.026735743396026343,
+        "within_one_standard_error": false
+      }
+    },
+    "baseline": {
+      "sp500": {
+        "scored_name_dates": 28914,
+        "coverage": {
+          "valuation": 0.7737774088676765,
+          "growth": 0.9896935740471744,
+          "profitability": 0.993843812685896,
+          "momentum": 0.9999308293560213
+        },
+        "all_four_factors": 0.7676212215535727,
+        "on_default_sector": 0.1204606764888981,
+        "in_restricted_set": 0.6618938922321367,
+        "by_sector": {
+          "Banks / Financials": {
+            "name_dates": 4243,
+            "all_four_factors": 0.733679000707047
+          },
+          "Biotech / Pharma": {
+            "name_dates": 1119,
+            "all_four_factors": 0.6470062555853441
+          },
+          "Energy": {
+            "name_dates": 1284,
+            "all_four_factors": 0.5693146417445483
+          },
+          "General": {
+            "name_dates": 3483,
+            "all_four_factors": 0.8776916451335056
+          },
+          "Healthcare Services": {
+            "name_dates": 2042,
+            "all_four_factors": 0.6777668952007836
+          },
+          "Industrials / Materials": {
+            "name_dates": 3820,
+            "all_four_factors": 0.7994764397905759
+          },
+          "Real Estate / REITs": {
+            "name_dates": 1787,
+            "all_four_factors": 0.9709009513150532
+          },
+          "Retail / Consumer": {
+            "name_dates": 4612,
+            "all_four_factors": 0.6379011274934953
+          },
+          "Technology / Software": {
+            "name_dates": 3634,
+            "all_four_factors": 0.8973582828838745
+          },
+          "Telecom / Media": {
+            "name_dates": 1143,
+            "all_four_factors": 0.6062992125984252
+          },
+          "Utilities": {
+            "name_dates": 1747,
+            "all_four_factors": 0.859187178019462
+          }
+        },
+        "composite_all": {
+          "n_dates": 58,
+          "n_dates_eff": 58.0,
+          "mean": 0.024433480530337903,
+          "sd": 0.11630936726414759,
+          "t_stat": 1.5998697979587067,
+          "t_bar": 2.002465458054598,
+          "hit_rate": 0.5689655172413793,
+          "significant": false
+        },
+        "composite_restricted": {
+          "n_dates": 58,
+          "n_dates_eff": 58.0,
+          "mean": 0.02655681285125732,
+          "sd": 0.11414590868317406,
+          "t_stat": 1.771860800122394,
+          "t_bar": 2.002465458054598,
+          "hit_rate": 0.5517241379310345,
+          "significant": false
+        }
+      },
+      "sp400": {
+        "scored_name_dates": 22969,
+        "coverage": {
+          "valuation": 0.8059993904828247,
+          "growth": 0.9833688885018939,
+          "profitability": 0.9925987200139318,
+          "momentum": 0.9987809656493535
+        },
+        "all_four_factors": 0.795028081327006,
+        "on_default_sector": 0.1676607601549915,
+        "in_restricted_set": 0.6606295441682267,
+        "by_sector": {
+          "Banks / Financials": {
+            "name_dates": 3608,
+            "all_four_factors": 0.727549889135255
+          },
+          "Biotech / Pharma": {
+            "name_dates": 472,
+            "all_four_factors": 0.9491525423728814
+          },
+          "Energy": {
+            "name_dates": 960,
+            "all_four_factors": 0.81875
+          },
+          "General": {
+            "name_dates": 3851,
+            "all_four_factors": 0.8016099714359907
+          },
+          "Healthcare Services": {
+            "name_dates": 1301,
+            "all_four_factors": 0.7855495772482706
+          },
+          "Industrials / Materials": {
+            "name_dates": 3427,
+            "all_four_factors": 0.7598482637875693
+          },
+          "Real Estate / REITs": {
+            "name_dates": 1866,
+            "all_four_factors": 0.9088960342979635
+          },
+          "Retail / Consumer": {
+            "name_dates": 4148,
+            "all_four_factors": 0.766152362584378
+          },
+          "Technology / Software": {
+            "name_dates": 2056,
+            "all_four_factors": 0.8735408560311284
+          },
+          "Telecom / Media": {
+            "name_dates": 472,
+            "all_four_factors": 0.6483050847457628
+          },
+          "Utilities": {
+            "name_dates": 808,
+            "all_four_factors": 0.8824257425742574
+          }
+        },
+        "composite_all": {
+          "n_dates": 58,
+          "n_dates_eff": 58.0,
+          "mean": 0.023229928655904078,
+          "sd": 0.10224255130072024,
+          "t_stat": 1.7303350088401537,
+          "t_bar": 2.002465458054598,
+          "hit_rate": 0.603448275862069,
+          "significant": false
+        },
+        "composite_restricted": {
+          "n_dates": 58,
+          "n_dates_eff": 58.0,
+          "mean": 0.0237473124087877,
+          "sd": 0.1118171337802916,
+          "t_stat": 1.617409935893655,
+          "t_bar": 2.002465458054598,
+          "hit_rate": 0.6206896551724138,
+          "significant": false
+        }
+      },
+      "sp500_minus_sp400_all": {
+        "n_dates": 58,
+        "n_dates_eff": 58.0,
+        "mean": 0.0012035518744338333,
+        "sd": 0.08913272109592785,
+        "t_stat": 0.10283516405788315,
+        "t_bar": 2.002465458054598,
+        "hit_rate": 0.4827586206896552,
+        "significant": false,
+        "mean_a": 0.024433480530337903,
+        "mean_b": 0.023229928655904078,
+        "only_a": 0,
+        "only_b": 0
+      },
+      "sp500_minus_sp400_restricted": {
+        "n_dates": 58,
+        "n_dates_eff": 58.0,
+        "mean": 0.0028095004424696216,
+        "sd": 0.09511833046408537,
+        "t_stat": 0.22494631482994498,
+        "t_bar": 2.002465458054598,
+        "hit_rate": 0.5344827586206896,
+        "significant": false,
+        "mean_a": 0.02655681285125732,
+        "mean_b": 0.0237473124087877,
+        "only_a": 0,
+        "only_b": 0
+      },
+      "reading": {
+        "sp500_standard_error": 0.014988092094719217,
+        "gap_restricted": 0.0028095004424696216,
+        "within_one_standard_error": true
+      }
+    }
+  },
+  "C1": {
+    "sp500": {
+      "R_91d_platform": {
+        "labels": {
+          "Strong Buy": {
+            "name_dates": 2813,
+            "share": 0.09368235254937222,
+            "dates_with_5_or_more": 61,
+            "mean_excess": 2.5401359005419986,
+            "t_stat": 2.511383423709271,
+            "t_bar": 2.0922094358500387
+          },
+          "Buy": {
+            "name_dates": 9689,
+            "share": 0.32267625803443567,
+            "dates_with_5_or_more": 61,
+            "mean_excess": 0.6572050512758519,
+            "t_stat": 1.9593686368535415,
+            "t_bar": 2.0922094358500387
+          },
+          "Hold": {
+            "name_dates": 14305,
+            "share": 0.4764045692210344,
+            "dates_with_5_or_more": 61,
+            "mean_excess": -0.6783686258790397,
+            "t_stat": -2.560710566721594,
+            "t_bar": 2.0922094358500387
+          },
+          "Sell": {
+            "name_dates": 2794,
+            "share": 0.09304958870350018,
+            "dates_with_5_or_more": 61,
+            "mean_excess": -0.48350657906488287,
+            "t_stat": -0.6859213101856902,
+            "t_bar": 2.0922094358500387
+          },
+          "Strong Sell": {
+            "name_dates": 426,
+            "share": 0.014187231491657508,
+            "dates_with_5_or_more": 48,
+            "mean_excess": -1.4994596206069977,
+            "t_stat": -0.7457595033887048,
+            "t_bar": 2.133652419511995
+          }
+        },
+        "deciles": {
+          "1": {
+            "mean_excess": -0.5283019995808618,
+            "t_stat": -0.674018823187452
+          },
+          "2": {
+            "mean_excess": -0.9348569231896499,
+            "t_stat": -1.3286773470094604
+          },
+          "3": {
+            "mean_excess": -0.959859532758067,
+            "t_stat": -1.6594791994260436
+          },
+          "4": {
+            "mean_excess": -0.47874337350748136,
+            "t_stat": -1.000484383719713
+          },
+          "5": {
+            "mean_excess": -0.7811086461739254,
+            "t_stat": -1.7971066260260111
+          },
+          "6": {
+            "mean_excess": 0.043928161007964144,
+            "t_stat": 0.08740653446583428
+          },
+          "7": {
+            "mean_excess": 0.26972407379930996,
+            "t_stat": 0.5591667100656532
+          },
+          "8": {
+            "mean_excess": 0.23570834947679428,
+            "t_stat": 0.41677611307549145
+          },
+          "9": {
+            "mean_excess": 0.6806587676768612,
+            "t_stat": 0.9871555352032597
+          },
+          "10": {
+            "mean_excess": 2.4253663621900765,
+            "t_stat": 2.697885574456818
+          }
+        },
+        "label_pairs_in_wrong_order": 1,
+        "label_order_rank_correlation": 0.8999999999999998,
+        "decile_rank_correlation": 0.8787878787878788,
+        "top_minus_bottom_decile": 2.953668361770938
+      },
+      "R_91d_baseline": {
+        "labels": {
+          "Strong Buy": {
+            "name_dates": 2213,
+            "share": 0.07278168782477143,
+            "dates_with_5_or_more": 61,
+            "mean_excess": 0.8673552737659811,
+            "t_stat": 1.058715802911188,
+            "t_bar": 2.0922094358500387
+          },
+          "Buy": {
+            "name_dates": 9461,
+            "share": 0.31115569295533774,
+            "dates_with_5_or_more": 61,
+            "mean_excess": 0.6735947855509599,
+            "t_stat": 1.865462182333478,
+            "t_bar": 2.0922094358500387
+          },
+          "Hold": {
+            "name_dates": 15340,
+            "share": 0.5045056896665132,
+            "dates_with_5_or_more": 61,
+            "mean_excess": -0.24522852080618932,
+            "t_stat": -1.1302811254502465,
+            "t_bar": 2.0922094358500387
+          },
+          "Sell": {
+            "name_dates": 3010,
+            "share": 0.09899361968032624,
+            "dates_with_5_or_more": 61,
+            "mean_excess": -0.7771424643042607,
+            "t_stat": -1.3248976575870361,
+            "t_bar": 2.0922094358500387
+          },
+          "Strong Sell": {
+            "name_dates": 382,
+            "share": 0.01256330987305137,
+            "dates_with_5_or_more": 45,
+            "mean_excess": -1.1105663357501296,
+            "t_stat": -0.5598436085593818,
+            "t_bar": 2.147184964449154
+          }
+        },
+        "deciles": {
+          "1": {
+            "mean_excess": -0.7877384607106918,
+            "t_stat": -1.244288623297677
+          },
+          "2": {
+            "mean_excess": -0.4888911539191225,
+            "t_stat": -0.7776601208188355
+          },
+          "3": {
+            "mean_excess": -0.6328439809515748,
+            "t_stat": -1.3303139407964124
+          },
+          "4": {
+            "mean_excess": -0.39308218770968795,
+            "t_stat": -1.0154268609658903
+          },
+          "5": {
+            "mean_excess": -0.23959607195190935,
+            "t_stat": -0.5838246331291602
+          },
+          "6": {
+            "mean_excess": -0.05466586117907589,
+            "t_stat": -0.14854764196063736
+          },
+          "7": {
+            "mean_excess": 0.21453942486976998,
+            "t_stat": 0.47216082826362793
+          },
+          "8": {
+            "mean_excess": 0.5367878022535106,
+            "t_stat": 1.0371487888173425
+          },
+          "9": {
+            "mean_excess": 0.6280465509989104,
+            "t_stat": 1.0718928650314858
+          },
+          "10": {
+            "mean_excess": 1.1992924526382547,
+            "t_stat": 1.6293009086214283
+          }
+        },
+        "label_pairs_in_wrong_order": 0,
+        "label_order_rank_correlation": 0.9999999999999999,
+        "decile_rank_correlation": 0.9878787878787878,
+        "top_minus_bottom_decile": 1.9870309133489465
+      },
+      "M_21d_platform": {
+        "labels": {
+          "Strong Buy": {
+            "name_dates": 2733,
+            "share": 0.09250296158402437,
+            "dates_with_5_or_more": 60,
+            "mean_excess": 0.8916281368104788,
+            "t_stat": 2.584540834960608,
+            "t_bar": 2.0009953770482096
+          },
+          "Buy": {
+            "name_dates": 9512,
+            "share": 0.3219495684548993,
+            "dates_with_5_or_more": 60,
+            "mean_excess": 0.18905814907431134,
+            "t_stat": 1.3940514116969085,
+            "t_bar": 2.0009953770482096
+          },
+          "Hold": {
+            "name_dates": 14162,
+            "share": 0.4793366051785412,
+            "dates_with_5_or_more": 60,
+            "mean_excess": -0.24539112591446377,
+            "t_stat": -2.7862735454726475,
+            "t_bar": 2.0009953770482096
+          },
+          "Sell": {
+            "name_dates": 2736,
+            "share": 0.09260450160771704,
+            "dates_with_5_or_more": 60,
+            "mean_excess": -0.2583690134340865,
+            "t_stat": -0.9874835763142458,
+            "t_bar": 2.0009953770482096
+          },
+          "Strong Sell": {
+            "name_dates": 402,
+            "share": 0.013606363174818075,
+            "dates_with_5_or_more": 47,
+            "mean_excess": -0.8127429044724708,
+            "t_stat": -1.0347829260344592,
+            "t_bar": 2.012895595294588
+          }
+        },
+        "deciles": {
+          "1": {
+            "mean_excess": -0.27198058650868184,
+            "t_stat": -0.9726425124325124
+          },
+          "2": {
+            "mean_excess": -0.3208748111888976,
+            "t_stat": -1.7634513978369761
+          },
+          "3": {
+            "mean_excess": -0.32504376389251327,
+            "t_stat": -1.9516062362689754
+          },
+          "4": {
+            "mean_excess": -0.38115163732275487,
+            "t_stat": -2.487744545977121
+          },
+          "5": {
+            "mean_excess": -0.10905834989612326,
+            "t_stat": -0.7121397724214076
+          },
+          "6": {
+            "mean_excess": 0.13794246966275917,
+            "t_stat": 0.9426800287621117
+          },
+          "7": {
+            "mean_excess": 0.011824621178100106,
+            "t_stat": 0.06888702499107205
+          },
+          "8": {
+            "mean_excess": 0.0597858546578009,
+            "t_stat": 0.34307447077925723
+          },
+          "9": {
+            "mean_excess": 0.15971726516365306,
+            "t_stat": 0.8353754954802202
+          },
+          "10": {
+            "mean_excess": 1.0278581372209155,
+            "t_stat": 3.295039408655213
+          }
+        },
+        "label_pairs_in_wrong_order": 0,
+        "label_order_rank_correlation": 0.9999999999999999,
+        "decile_rank_correlation": 0.8424242424242423,
+        "top_minus_bottom_decile": 1.2998387237295974
+      },
+      "M_21d_baseline": {
+        "labels": {
+          "Strong Buy": {
+            "name_dates": 2170,
+            "share": 0.07254128501704887,
+            "dates_with_5_or_more": 60,
+            "mean_excess": 0.3455732918922188,
+            "t_stat": 1.1312424086109543,
+            "t_bar": 2.0009953770482096
+          },
+          "Buy": {
+            "name_dates": 9267,
+            "share": 0.30978805910276125,
+            "dates_with_5_or_more": 60,
+            "mean_excess": 0.22600439991171672,
+            "t_stat": 1.790662306524152,
+            "t_bar": 2.0009953770482096
+          },
+          "Hold": {
+            "name_dates": 15180,
+            "share": 0.5074547034833189,
+            "dates_with_5_or_more": 60,
+            "mean_excess": -0.10728260908616506,
+            "t_stat": -1.399078343615793,
+            "t_bar": 2.0009953770482096
+          },
+          "Sell": {
+            "name_dates": 2939,
+            "share": 0.09824831182723809,
+            "dates_with_5_or_more": 60,
+            "mean_excess": -0.3074493132934982,
+            "t_stat": -1.3385521904771087,
+            "t_bar": 2.0009953770482096
+          },
+          "Strong Sell": {
+            "name_dates": 358,
+            "share": 0.011967640569632948,
+            "dates_with_5_or_more": 47,
+            "mean_excess": -0.5009150780030305,
+            "t_stat": -0.7593105477837959,
+            "t_bar": 2.012895595294588
+          }
+        },
+        "deciles": {
+          "1": {
+            "mean_excess": -0.35096014336123205,
+            "t_stat": -1.3276302602589976
+          },
+          "2": {
+            "mean_excess": -0.18203372283338334,
+            "t_stat": -1.0511077437126204
+          },
+          "3": {
+            "mean_excess": -0.15817297664853855,
+            "t_stat": -0.9731583748149994
+          },
+          "4": {
+            "mean_excess": -0.3221981446179279,
+            "t_stat": -1.9493690391064218
+          },
+          "5": {
+            "mean_excess": -0.05092235279158979,
+            "t_stat": -0.32006795664984905
+          },
+          "6": {
+            "mean_excess": 0.1258043481062436,
+            "t_stat": 0.9208138608046732
+          },
+          "7": {
+            "mean_excess": 0.057817711525262654,
+            "t_stat": 0.3875932090932882
+          },
+          "8": {
+            "mean_excess": 0.2358971216369213,
+            "t_stat": 1.190773054764496
+          },
+          "9": {
+            "mean_excess": 0.093590825346661,
+            "t_stat": 0.48628924127620643
+          },
+          "10": {
+            "mean_excess": 0.54433614950716,
+            "t_stat": 2.1216165158556954
+          }
+        },
+        "label_pairs_in_wrong_order": 0,
+        "label_order_rank_correlation": 0.9999999999999999,
+        "decile_rank_correlation": 0.9030303030303028,
+        "top_minus_bottom_decile": 0.8952962928683921
+      }
+    },
+    "sp400": {
+      "R_91d_platform": {
+        "labels": {
+          "Strong Buy": {
+            "name_dates": 2337,
+            "share": 0.0977906100928948,
+            "dates_with_5_or_more": 61,
+            "mean_excess": -0.6919526860733619,
+            "t_stat": -0.45918444272972614,
+            "t_bar": 2.0922094358500387
+          },
+          "Buy": {
+            "name_dates": 8091,
+            "share": 0.3385638965603816,
+            "dates_with_5_or_more": 61,
+            "mean_excess": -1.5221753055737257,
+            "t_stat": -1.0817898638868644,
+            "t_bar": 2.0922094358500387
+          },
+          "Hold": {
+            "name_dates": 10803,
+            "share": 0.4520461963344213,
+            "dates_with_5_or_more": 61,
+            "mean_excess": 1.8857620753863247,
+            "t_stat": 0.9342910874132838,
+            "t_bar": 2.0922094358500387
+          },
+          "Sell": {
+            "name_dates": 2345,
+            "share": 0.09812536613942589,
+            "dates_with_5_or_more": 61,
+            "mean_excess": -0.19616973964503373,
+            "t_stat": -0.12484162601497795,
+            "t_bar": 2.0922094358500387
+          },
+          "Strong Sell": {
+            "name_dates": 322,
+            "share": 0.013473930872876391,
+            "dates_with_5_or_more": 35,
+            "mean_excess": 1.5471297626928187,
+            "t_stat": 0.465062096898432,
+            "t_bar": 2.2127970077837906
+          }
+        },
+        "deciles": {
+          "1": {
+            "mean_excess": -0.3604143545935611,
+            "t_stat": -0.228305508385137
+          },
+          "2": {
+            "mean_excess": -0.9902883775014496,
+            "t_stat": -0.6317169662251798
+          },
+          "3": {
+            "mean_excess": 12.23536002629493,
+            "t_stat": 1.0153323414645372
+          },
+          "4": {
+            "mean_excess": -1.9797307026832045,
+            "t_stat": -1.2801585616834228
+          },
+          "5": {
+            "mean_excess": -1.836584576700583,
+            "t_stat": -1.292626257628407
+          },
+          "6": {
+            "mean_excess": -1.9886853100914366,
+            "t_stat": -1.3135504316970532
+          },
+          "7": {
+            "mean_excess": -1.9635209747532447,
+            "t_stat": -1.2895732569326033
+          },
+          "8": {
+            "mean_excess": -1.1528072819504653,
+            "t_stat": -0.7557385667174039
+          },
+          "9": {
+            "mean_excess": -1.389672329183934,
+            "t_stat": -0.9221445869047086
+          },
+          "10": {
+            "mean_excess": -0.5264364549776114,
+            "t_stat": -0.38796718665863683
+          }
+        },
+        "label_pairs_in_wrong_order": 2,
+        "label_order_rank_correlation": -0.6,
+        "decile_rank_correlation": -0.2606060606060606,
+        "top_minus_bottom_decile": -0.1660221003840503
+      },
+      "R_91d_baseline": {
+        "labels": {
+          "Strong Buy": {
+            "name_dates": 2083,
+            "share": 0.08635270707238206,
+            "dates_with_5_or_more": 61,
+            "mean_excess": 1.7819491517469999,
+            "t_stat": 1.5965570478076996,
+            "t_bar": 2.0922094358500387
+          },
+          "Buy": {
+            "name_dates": 7817,
+            "share": 0.32406102313241025,
+            "dates_with_5_or_more": 61,
+            "mean_excess": 0.3080501005941681,
+            "t_stat": 1.1633426795588762,
+            "t_bar": 2.0922094358500387
+          },
+          "Hold": {
+            "name_dates": 11386,
+            "share": 0.4720172456678551,
+            "dates_with_5_or_more": 61,
+            "mean_excess": -0.5806365148963055,
+            "t_stat": -3.0627668388522076,
+            "t_bar": 2.0922094358500387
+          },
+          "Sell": {
+            "name_dates": 2484,
+            "share": 0.10297653594229335,
+            "dates_with_5_or_more": 61,
+            "mean_excess": 0.44178872919391476,
+            "t_stat": 0.5996520483268623,
+            "t_bar": 2.0922094358500387
+          },
+          "Strong Sell": {
+            "name_dates": 352,
+            "share": 0.014592488185059283,
+            "dates_with_5_or_more": 45,
+            "mean_excess": -0.8530610397170528,
+            "t_stat": -0.3371697293979904,
+            "t_bar": 2.147184964449154
+          }
+        },
+        "deciles": {
+          "1": {
+            "mean_excess": 0.3281947589474048,
+            "t_stat": 0.39762640602933
+          },
+          "2": {
+            "mean_excess": -0.44824134866083415,
+            "t_stat": -0.8016862751747997
+          },
+          "3": {
+            "mean_excess": -0.4269451107457438,
+            "t_stat": -0.7194731293224159
+          },
+          "4": {
+            "mean_excess": -1.1873019833813048,
+            "t_stat": -2.06810164082762
+          },
+          "5": {
+            "mean_excess": -0.6580071115864331,
+            "t_stat": -1.3665370443915184
+          },
+          "6": {
+            "mean_excess": -0.37116852394456673,
+            "t_stat": -0.7363792607178393
+          },
+          "7": {
+            "mean_excess": -0.2622445012459537,
+            "t_stat": -0.5270230933709695
+          },
+          "8": {
+            "mean_excess": 0.5744479115325244,
+            "t_stat": 1.032364258254963
+          },
+          "9": {
+            "mean_excess": 0.933737949363546,
+            "t_stat": 1.5394451327828638
+          },
+          "10": {
+            "mean_excess": 1.51719244705165,
+            "t_stat": 1.645826063109718
+          }
+        },
+        "label_pairs_in_wrong_order": 1,
+        "label_order_rank_correlation": 0.7,
+        "decile_rank_correlation": 0.6484848484848483,
+        "top_minus_bottom_decile": 1.1889976881042452
+      },
+      "M_21d_platform": {
+        "labels": {
+          "Strong Buy": {
+            "name_dates": 2315,
+            "share": 0.09848549306560027,
+            "dates_with_5_or_more": 60,
+            "mean_excess": -0.31025103038262386,
+            "t_stat": -0.5700688424951443,
+            "t_bar": 2.0009953770482096
+          },
+          "Buy": {
+            "name_dates": 7955,
+            "share": 0.3384242321109504,
+            "dates_with_5_or_more": 60,
+            "mean_excess": -0.5510625744723953,
+            "t_stat": -1.2176577688875596,
+            "t_bar": 2.0009953770482096
+          },
+          "Hold": {
+            "name_dates": 10612,
+            "share": 0.4514592019058964,
+            "dates_with_5_or_more": 60,
+            "mean_excess": 0.5035440960003469,
+            "t_stat": 0.858177977506439,
+            "t_bar": 2.0009953770482096
+          },
+          "Sell": {
+            "name_dates": 2309,
+            "share": 0.09823023908789245,
+            "dates_with_5_or_more": 60,
+            "mean_excess": 0.08093107424355465,
+            "t_stat": 0.16069523442502065,
+            "t_bar": 2.0009953770482096
+          },
+          "Strong Sell": {
+            "name_dates": 315,
+            "share": 0.013400833829660513,
+            "dates_with_5_or_more": 33,
+            "mean_excess": 0.6955050143002904,
+            "t_stat": 0.5371335385013523,
+            "t_bar": 2.0369333210313894
+          }
+        },
+        "deciles": {
+          "1": {
+            "mean_excess": 0.14918623247832363,
+            "t_stat": 0.29679322997250973
+          },
+          "2": {
+            "mean_excess": -0.4711130417728162,
+            "t_stat": -0.9370961179493543
+          },
+          "3": {
+            "mean_excess": 4.086972067890399,
+            "t_stat": 1.0414990261686383
+          },
+          "4": {
+            "mean_excess": -0.7939320610608225,
+            "t_stat": -1.6610899970306021
+          },
+          "5": {
+            "mean_excess": -0.6268841227914097,
+            "t_stat": -1.3210671223983375
+          },
+          "6": {
+            "mean_excess": -0.6142870889087769,
+            "t_stat": -1.304841265888948
+          },
+          "7": {
+            "mean_excess": -0.8070839282919338,
+            "t_stat": -1.8559777371159738
+          },
+          "8": {
+            "mean_excess": -0.18621056887086404,
+            "t_stat": -0.3629812904698873
+          },
+          "9": {
+            "mean_excess": -0.4961465367927055,
+            "t_stat": -0.9897074227853413
+          },
+          "10": {
+            "mean_excess": -0.23711924380178478,
+            "t_stat": -0.46120077808151216
+          }
+        },
+        "label_pairs_in_wrong_order": 2,
+        "label_order_rank_correlation": -0.7999999999999999,
+        "decile_rank_correlation": -0.22424242424242422,
+        "top_minus_bottom_decile": -0.3863054762801084
+      },
+      "M_21d_baseline": {
+        "labels": {
+          "Strong Buy": {
+            "name_dates": 2062,
+            "share": 0.08689422671723557,
+            "dates_with_5_or_more": 60,
+            "mean_excess": 0.6421380171138793,
+            "t_stat": 1.982067614416871,
+            "t_bar": 2.0009953770482096
+          },
+          "Buy": {
+            "name_dates": 7723,
+            "share": 0.32545301306363256,
+            "dates_with_5_or_more": 60,
+            "mean_excess": 0.07490356128041746,
+            "t_stat": 0.7337911808062528,
+            "t_bar": 2.0009953770482096
+          },
+          "Hold": {
+            "name_dates": 11176,
+            "share": 0.47096502317741257,
+            "dates_with_5_or_more": 60,
+            "mean_excess": -0.2134701638909273,
+            "t_stat": -3.1237470278096637,
+            "t_bar": 2.0009953770482096
+          },
+          "Sell": {
+            "name_dates": 2438,
+            "share": 0.10273914875684788,
+            "dates_with_5_or_more": 60,
+            "mean_excess": 0.25868845973586185,
+            "t_stat": 1.017343413819604,
+            "t_bar": 2.0009953770482096
+          },
+          "Strong Sell": {
+            "name_dates": 331,
+            "share": 0.013948588284871472,
+            "dates_with_5_or_more": 39,
+            "mean_excess": -0.352980881986564,
+            "t_stat": -0.385540665713333,
+            "t_bar": 2.024394154453165
+          }
+        },
+        "deciles": {
+          "1": {
+            "mean_excess": 0.16135720513231322,
+            "t_stat": 0.5609789940563108
+          },
+          "2": {
+            "mean_excess": -0.08919925418729764,
+            "t_stat": -0.5064295440016161
+          },
+          "3": {
+            "mean_excess": -0.03606380399004188,
+            "t_stat": -0.17188977992403742
+          },
+          "4": {
+            "mean_excess": -0.5168666921831059,
+            "t_stat": -2.917707643282653
+          },
+          "5": {
+            "mean_excess": -0.21207097303824884,
+            "t_stat": -1.205506039391078
+          },
+          "6": {
+            "mean_excess": -0.23457625248124517,
+            "t_stat": -1.3246426212886049
+          },
+          "7": {
+            "mean_excess": -0.0568507793668839,
+            "t_stat": -0.3631666722786775
+          },
+          "8": {
+            "mean_excess": 0.19256402832061395,
+            "t_stat": 1.06944609633516
+          },
+          "9": {
+            "mean_excess": 0.2817647619656691,
+            "t_stat": 1.382909281120036
+          },
+          "10": {
+            "mean_excess": 0.5026174937972174,
+            "t_stat": 1.9240599601135084
+          }
+        },
+        "label_pairs_in_wrong_order": 1,
+        "label_order_rank_correlation": 0.7,
+        "decile_rank_correlation": 0.5030303030303029,
+        "top_minus_bottom_decile": 0.3412602886649042
+      }
+    }
+  },
+  "B1": {
+    "default_sector": {
+      "sp500": {
+        "names": 500,
+        "no_profile": 0,
+        "no_industry": 0,
+        "industry_no_keyword_matches": 64,
+        "unmatched_industries": {
+          "Electrical Equipment": 19,
+          "Professional Services": 7,
+          "Building": 7,
+          "Road & Rail": 7,
+          "Packaging": 6,
+          "Commercial Services & Supplies": 6,
+          "Communications": 5,
+          "Trading Companies & Distributors": 4,
+          "Tobacco": 2,
+          "Distributors": 1
+        }
+      },
+      "sp400": {
+        "names": 400,
+        "no_profile": 0,
+        "no_industry": 1,
+        "industry_no_keyword_matches": 67,
+        "unmatched_industries": {
+          "Electrical Equipment": 21,
+          "Professional Services": 13,
+          "Building": 9,
+          "Trading Companies & Distributors": 6,
+          "Packaging": 6,
+          "Road & Rail": 6,
+          "Commercial Services & Supplies": 5,
+          "Communications": 1
+        }
+      }
+    },
+    "stored_against_fresh_sp500": {
+      "stored_points": 30027,
+      "fresh_points": 30027,
+      "in_both": 30027,
+      "stored_only": 0,
+      "fresh_only": 0,
+      "differing": {
+        "valuation": 82,
+        "growth": 0,
+        "profitability": 0,
+        "momentum": 187,
+        "score": 197
+      },
+      "names_with_a_differing_valuation": {
+        "MSFT": 46,
+        "PLTR": 27,
+        "DD": 8,
+        "SNDK": 1
+      }
+    }
+  },
+  "P1": {
+    "sp400": {
+      "generated_at": "2026-11-28",
+      "rows": 398,
+      "rank_correlation": 0.9863074388457436,
+      "top_15_overlap": 12,
+      "top_50_overlap": 47,
+      "top_decile_overlap": 37,
+      "top_decile_size": 39,
+      "at_75_or_more_six_factor": 16,
+      "at_75_or_more_four_factor": 47,
+      "at_75_or_more_both": 16,
+      "mean_absolute_score_gap": 3.1876884422110554,
+      "rows_with_sentiment": 398,
+      "rows_with_analyst": 398
+    },
+    "sp500": {
+      "generated_at": "2026-11-29",
+      "rows": 500,
+      "rank_correlation": 0.9849137438220452,
+      "top_15_overlap": 12,
+      "top_50_overlap": 41,
+      "top_decile_overlap": 41,
+      "top_decile_size": 50,
+      "at_75_or_more_six_factor": 11,
+      "at_75_or_more_four_factor": 45,
+      "at_75_or_more_both": 11,
+      "mean_absolute_score_gap": 2.9680000000000004,
+      "rows_with_sentiment": 500,
+      "rows_with_analyst": 500
+    }
+  },
+  "H1": {
+    "n_10": {
+      "names_per_draw": 10,
+      "draws": 2000,
+      "seed": 20261202,
+      "dates": 22,
+      "window": [
+        "2024-07-16",
+        "2026-04-16"
+      ],
+      "universe_names": 497,
+      "universe_pooled_ic": {
+        "composite": 0.05596952942798934,
+        "valuation": 0.06868187819682219,
+        "growth": 0.04647277225010516,
+        "profitability": -0.05506718813236581,
+        "momentum": 0.05102211714477166
+      },
+      "share_of_draws_with_the_sign_flipped": {
+        "composite": 0.36,
+        "valuation": 0.205,
+        "growth": 0.3815,
+        "profitability": 0.293,
+        "momentum": 0.411
+      },
+      "share_with_at_least_one_of_four_flipped": 0.815,
+      "share_with_at_least_three_of_four_flipped": 0.0795,
+      "distribution_of_factors_flipped": {
+        "0": 0.185,
+        "1": 0.424,
+        "2": 0.3115,
+        "3": 0.0745,
+        "4": 0.005
+      }
+    },
+    "n_12": {
+      "names_per_draw": 12,
+      "draws": 2000,
+      "seed": 20261202,
+      "dates": 22,
+      "window": [
+        "2024-07-16",
+        "2026-04-16"
+      ],
+      "universe_names": 497,
+      "universe_pooled_ic": {
+        "composite": 0.05596952942798934,
+        "valuation": 0.06868187819682219,
+        "growth": 0.04647277225010516,
+        "profitability": -0.05506718813236581,
+        "momentum": 0.05102211714477166
+      },
+      "share_of_draws_with_the_sign_flipped": {
+        "composite": 0.3235,
+        "valuation": 0.2105,
+        "growth": 0.3485,
+        "profitability": 0.3115,
+        "momentum": 0.3765
+      },
+      "share_with_at_least_one_of_four_flipped": 0.7985,
+      "share_with_at_least_three_of_four_flipped": 0.066,
+      "distribution_of_factors_flipped": {
+        "0": 0.2015,
+        "1": 0.4185,
+        "2": 0.314,
+        "3": 0.0635,
+        "4": 0.0025
+      }
+    }
+  },
+  "X1": {
+    "names": 1154,
+    "note": "names that were in an index in 2021-26, not the index members of each earlier year",
+    "share_computable_on_1_january": {
+      "2010": {
+        "valuation": 0.10658578856152513,
+        "growth": 0.04679376083188908,
+        "profitability": 0.25476603119584057,
+        "all_three": 0.022530329289428077
+      },
+      "2011": {
+        "valuation": 0.31109185441941073,
+        "growth": 0.28942807625649913,
+        "profitability": 0.5797227036395147,
+        "all_three": 0.14818024263431542
+      },
+      "2012": {
+        "valuation": 0.48180242634315423,
+        "growth": 0.5797227036395147,
+        "profitability": 0.7348353552859619,
+        "all_three": 0.3717504332755633
+      },
+      "2013": {
+        "valuation": 0.5355285961871751,
+        "growth": 0.720103986135182,
+        "profitability": 0.7590987868284229,
+        "all_three": 0.49393414211438474
+      },
+      "2014": {
+        "valuation": 0.5632582322357019,
+        "growth": 0.7582322357019065,
+        "profitability": 0.7824956672443674,
+        "all_three": 0.5329289428076257
+      },
+      "2015": {
+        "valuation": 0.5901213171577123,
+        "growth": 0.7790294627383015,
+        "profitability": 0.8050259965337955,
+        "all_three": 0.561525129982669
+      },
+      "2016": {
+        "valuation": 0.6247833622183708,
+        "growth": 0.8076256499133448,
+        "profitability": 0.8362218370883883,
+        "all_three": 0.5927209705372617
+      },
+      "2017": {
+        "valuation": 0.6490467937608319,
+        "growth": 0.8258232235701907,
+        "profitability": 0.854419410745234,
+        "all_three": 0.6187175043327556
+      },
+      "2018": {
+        "valuation": 0.6655112651646448,
+        "growth": 0.841421143847487,
+        "profitability": 0.8734835355285961,
+        "all_three": 0.6377816291161178
+      },
+      "2019": {
+        "valuation": 0.6854419410745234,
+        "growth": 0.8708838821490468,
+        "profitability": 0.8942807625649913,
+        "all_three": 0.6637781629116117
+      },
+      "2020": {
+        "valuation": 0.707105719237435,
+        "growth": 0.9020797227036396,
+        "profitability": 0.9150779896013865,
+        "all_three": 0.6949740034662045
+      },
+      "2021": {
+        "valuation": 0.7287694974003466,
+        "growth": 0.9176776429809359,
+        "profitability": 0.9306759098786829,
+        "all_three": 0.7140381282495667
+      },
+      "2022": {
+        "valuation": 0.7461005199306759,
+        "growth": 0.9263431542461005,
+        "profitability": 0.9540727902946274,
+        "all_three": 0.7244367417677643
+      },
+      "2023": {
+        "valuation": 0.7590987868284229,
+        "growth": 0.9532062391681109,
+        "profitability": 0.9644714038128249,
+        "all_three": 0.7487001733102253
+      },
+      "2024": {
+        "valuation": 0.7755632582322357,
+        "growth": 0.9601386481802426,
+        "profitability": 0.9722703639514731,
+        "all_three": 0.7616984402079723
+      },
+      "2025": {
+        "valuation": 0.7894280762564991,
+        "growth": 0.9696707105719238,
+        "profitability": 0.9852686308492201,
+        "all_three": 0.7746967071057193
+      },
+      "2026": {
+        "valuation": 0.7963604852686309,
+        "growth": 0.9809358752166378,
+        "profitability": 0.988734835355286,
+        "all_three": 0.7868284228769498
+      }
+    },
+    "first_period_end_year": {
+      "revenue": {
+        "names_with_any": 1115,
+        "median": "2010",
+        "by_2012": 0.6525129982668978,
+        "by_2016": 0.7435008665511266
+      },
+      "net_income": {
+        "names_with_any": 1147,
+        "median": "2009",
+        "by_2012": 0.7894280762564991,
+        "by_2016": 0.8804159445407279
+      },
+      "eps_diluted": {
+        "names_with_any": 1135,
+        "median": "2009",
+        "by_2012": 0.7634315424610052,
+        "by_2016": 0.8518197573656846
+      },
+      "equity": {
+        "names_with_any": 1133,
+        "median": "2009",
+        "by_2012": 0.7833622183708839,
+        "by_2016": 0.8717504332755632
+      },
+      "shares": {
+        "names_with_any": 937,
+        "median": "2010",
+        "by_2012": 0.5649913344887348,
+        "by_2016": 0.6776429809358753
+      }
+    }
+  },
+  "L1": {
+    "names_with_filings_in_the_window": 1148,
+    "filings": 23343,
+    "accepted_on_the_filing_date": 21385,
+    "after_16_00_on_the_filing_date": 11962,
+    "before_09_30_on_the_filing_date": 3198,
+    "accepted_the_evening_before": 1957,
+    "share_after_the_close": 0.5962815405046481,
+    "share_after_16_00_on_the_filing_date": 0.5124448442787988,
+    "name_dates_R": 62993,
+    "newest_filing_dated_the_as_of_day_R": 662,
+    "name_dates_M": 61895,
+    "newest_filing_dated_the_as_of_day_M": 1564
+  }
+}
