@@ -99,7 +99,10 @@ def test_a_raw_choice_is_remembered_and_handed_back():
         seen.append(mode)
         return [], "raw"
 
-    with _patch("engine.data_sources.alpaca_client.is_configured", return_value=True), \
+    # _alpaca_bars asks is_market_data_configured, not is_configured. This test
+    # used to patch only the second and passed because the developer's .env
+    # happened to hold Alpaca keys; with none in the environment it read nothing.
+    with _patch("engine.data_sources.alpaca_client.is_market_data_configured", return_value=True), \
          _patch("engine.data_sources.alpaca_client.get_bars_and_mode", side_effect=fake):
         ph._alpaca_bars("HON", _d(2026, 6, 1), _d(2026, 6, 30))
         ph._alpaca_bars("HON", _d(2025, 8, 1), _d(2025, 8, 20))

@@ -6,6 +6,8 @@ It also gets a neutral *identity*: `engine.config` loads `.env` into os.environ
 at import, so without this a developer's own `.env` decided who the app thought
 was signed in.
 """
+import os
+
 import pytest
 import streamlit as st
 
@@ -36,6 +38,24 @@ def neutral_identity(monkeypatch):
     """
     for key in _IDENTITY_ENV:
         monkeypatch.delenv(key, raising=False)
+
+
+@pytest.fixture(autouse=True)
+def no_real_broker(monkeypatch):
+    """Remove every Alpaca key before each test, so no test can reach a real broker.
+
+    `engine.config` loads `.env` at import, and on the project's own PC that file
+    holds the paper accounts' real keys: one pair per bot (`ALPACA_<BOT>_KEY` /
+    `_SECRET`), plus the manual paper account's and the market-data pair
+    (`ALPACA_API_KEY` / `ALPACA_SECRET_KEY`). Left in place, a bot-runner test
+    that got past the rails would have traded on the real paper account, and a
+    test could pass only because a key happened to be there (one did).
+
+    A test that needs Alpaca "configured" sets a made-up key itself; monkeypatch
+    inside the test wins, since fixtures run first.
+    """
+    for name in [k for k in os.environ if k.upper().startswith("ALPACA_")]:
+        monkeypatch.delenv(name, raising=False)
 
 
 @pytest.fixture(autouse=True)
