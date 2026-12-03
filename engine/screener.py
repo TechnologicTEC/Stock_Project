@@ -64,6 +64,7 @@ from __future__ import annotations
 
 import contextvars
 import json
+import os
 from collections.abc import Iterator
 from contextlib import contextmanager
 from dataclasses import dataclass, field
@@ -1340,7 +1341,16 @@ def _count_without_sector(results: list[ScreenerResult]) -> int:
 
 def save_leaderboard(payload: dict) -> None:
     """Stored under the payload's OWN `universe` label, never a key the caller
-    picks — a mislabelled call can't land an S&P 400 ranking where the bots read."""
+    picks — a mislabelled call can't land an S&P 400 ranking where the bots read.
+
+    A leaderboard saved by a scheduled job also records `code_commit`, the commit
+    of the code that saved it (GitHub sets GITHUB_SHA in every job). The snapshot
+    job copies it, so a score kept for years can still be matched to the model
+    that made it. Saved anywhere else, there is no commit to record and the key
+    is left out."""
+    commit = (os.environ.get("GITHUB_SHA") or "").strip()
+    if commit:
+        payload = {**payload, "code_commit": commit}
     cache.set_value(leaderboard_key(payload.get("universe") or "sp500"), payload)
 
 

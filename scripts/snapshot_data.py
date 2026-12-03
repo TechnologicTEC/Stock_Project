@@ -1,0 +1,87 @@
+"""
+Snapshot job: copy what the platform overwrites or deletes to dated files that
+are never overwritten (GitHub Actions, see .github/workflows/snapshot-data.yml).
+
+Twice a week it saves both leaderboards with each name's six factor scores,
+the index member lists, analyst recommendations, company profiles, the
+headlines added since the last run, the current values the live score read,
+and the stored validation results. What, why and the rules it keeps are in
+engine/snapshot.py.
+
+It only READS the database: it connects as the least-privilege `copilot_app`
+role, in a transaction the database itself has made read-only. It writes only
+to the snapshot store.
+
+Where it writes, from the environment:
+    SNAPSHOT_DATASET + HF_SNAPSHOT_TOKEN   a private Hugging Face dataset, and a
+                                           fine-grained token that can write to
+                                           that one dataset and nothing else
+    SNAPSHOT_FOLDER                        a folder on this machine instead
+                                           (a copy by hand, or a trial run)
+
+Exit code: 0 when every file was written and read back (or the day was already
+done), 1 when the snapshot failed, 2 when it was not told where to write.
+
+Run:
+    DATABASE_URL=<copilot_app pooler URL> SNAPSHOT_FOLDER=./snapshots python scripts/snapshot_data.py
+"""
+from __future__ import annotations
+
+import os
+import sys
+
+sys.path.insert(0, ".")  # runnable from repo root
+
+from engine import config  # noqa: F401,E402  (loads .env if present)
+from db.session import configure, describe_connection, get_engine  # noqa: E402
+from engine import snapshot  # noqa: E402
+from engine.time_utils import utcnow  # noqa: E402
+
+
+def store_from_environment():
+    """The store this run writes to, or None if the environment names none."""
+    folder = (os.environ.get("SNAPSHOT_FOLDER") or "").strip()
+    if folder:
+        return snapshot.FolderStore(folder)
+    dataset = (os.environ.get("SNAPSHOT_DATASET") or "").strip()
+    token = (os.environ.get("HF_SNAPSHOT_TOKEN") or "").strip()
+    if dataset and token:
+        return snapshot.HubStore(dataset, token=token)
+    return None
+
+
+def main() -> int:
+    store = store_from_environment()
+    if store is None:
+        print("Nowhere to write. Set SNAPSHOT_DATASET and HF_SNAPSHOT_TOKEN (the private dataset and its own "
+              "token), or SNAPSHOT_FOLDER for a copy on this machine.", flush=True)
+        return 2
+    configure()  # DATABASE_URL from env
+    print(f"database: {describe_connection()}", flush=True)
+    try:
+        with snapshot.read_only(get_engine()) as conn:
+            manifest = snapshot.take_snapshot(conn, store, now=utcnow(), code_commit=os.environ.get("GITHUB_SHA"))
+    except snapshot.SnapshotError as exc:
+        print(f"SNAPSHOT FAILED: {exc}", flush=True)
+        return 1
+
+    day = manifest["snapshot_date"]
+    if manifest.get("already_done"):
+        print(f"The snapshot for {day} was already taken. Nothing was written.", flush=True)
+    else:
+        print(f"snapshot {day} (UTC), taken {manifest['taken_at_utc']}, previous run {manifest['previous_run']}",
+              flush=True)
+    for path, entry in manifest["files"].items():
+        print(f"  {path:42} {entry['rows']:>7} rows  {entry['bytes'] / 1024:>9.1f} KB", flush=True)
+    for uni, board in manifest["leaderboards"].items():
+        print(f"  {uni} leaderboard: {board['rows']} of {board['index_names']} names, generated "
+              f"{board['generated_at']}, scored by commit {board['code_commit'] or 'not recorded'}", flush=True)
+    news = manifest["headlines"]
+    print(f"  headlines after id {news['after_id']} up to {news['max_id']}", flush=True)
+    if not manifest.get("already_done"):
+        print(f"{len(manifest['files'])} files written, read back and matched. Manifest: runs/{day}.json", flush=True)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

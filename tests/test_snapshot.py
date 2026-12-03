@@ -1,0 +1,490 @@
+"""
+The snapshot job (engine/snapshot.py, scripts/snapshot_data.py).
+
+Every week the platform overwrites its leaderboards and deletes old headlines.
+The job copies them, read-only, to dated files that are never overwritten.
+
+These tests run the real code against the test database and a real folder
+store. Shapes of the stored payloads are the production ones as read on
+3 Dec 2026 (a leaderboard row, a `reco:` list, a `profile:` dict, Finnhub's
+`metric` and `series` blocks).
+"""
+from __future__ import annotations
+
+import hashlib
+import inspect
+import io
+import json
+from datetime import datetime, timedelta
+
+import pyarrow.parquet as pq
+import pytest
+from sqlalchemy import event
+
+from db import session as db_session
+from db.models import ApiCache, FundamentalsCache, NewsCache
+from engine import snapshot, universe
+
+# Everything is dated in UTC. The Monday 4:30am NZ run is Sunday 15:30 UTC.
+NOW = datetime(2026, 12, 6, 15, 30, 5)
+FACTORS = ("valuation", "growth", "profitability", "momentum", "sentiment", "analyst_confidence")
+
+
+# --------------------------------------------------------------------------
+# Seeding the test database with what production holds.
+# --------------------------------------------------------------------------
+
+def _leaderboard(uni: str, *, names=None, generated_at="2026-12-06", code_commit="abc1234") -> dict:
+    names = list(universe.tickers(uni)) if names is None else names
+    rows = [{"ticker": t, "name": f"{t} Inc", "score": 80.0 - i * 0.1, "recommendation": "Buy",
+             "factor_scores": {f: 50.0 + j for j, f in enumerate(FACTORS)}, "rank": i + 1}
+            for i, t in enumerate(names)]
+    payload = {"universe": uni, "generated_at": generated_at, "n_scored": len(rows),
+               "n_requested": len(universe.tickers(uni)), "n_no_sector": 0, "n_withheld": 0,
+               "withheld": [], "stale_price": [], "rows": rows}
+    if code_commit:
+        payload["code_commit"] = code_commit
+    return payload
+
+
+def _seed(*, tickers=("AAPL", "MSFT", "KO"), headlines=6, leaderboards=None, skip=()) -> None:
+    stored = datetime(2026, 12, 6, 13, 44)
+    leaderboards = leaderboards or {u: _leaderboard(u) for u in ("sp500", "sp400")}
+    with db_session.get_session() as s:
+        if "leaderboard" not in skip:
+            for uni, payload in leaderboards.items():
+                s.add(ApiCache(cache_key=f"leaderboard:{uni}", value_json=json.dumps(payload), fetched_at=stored))
+        if "validation" not in skip:
+            s.add(ApiCache(cache_key="universe_validation:sp500", fetched_at=stored,
+                           value_json=json.dumps({"overall": {"mean_ic": 0.05, "t_stat": 2.05}})))
+        for t in tickers:
+            if "recommendations" not in skip:
+                s.add(ApiCache(cache_key=f"reco:{t}", fetched_at=stored, value_json=json.dumps([
+                    {"symbol": t, "period": "2026-11-01", "strongBuy": 8, "buy": 14, "hold": 8, "sell": 0, "strongSell": 0},
+                    {"symbol": t, "period": "2026-10-01", "strongBuy": 8, "buy": 13, "hold": 8, "sell": 0, "strongSell": 0}])))
+            if "profiles" not in skip:
+                s.add(ApiCache(cache_key=f"profile:{t}", fetched_at=stored, value_json=json.dumps(
+                    {"ticker": t, "name": f"{t} Inc", "sector": "Software", "country": "US",
+                     "market_cap": 50746.98, "currency": "USD"})))
+            if "fundamentals" not in skip:
+                s.add(FundamentalsCache(ticker=t, fetched_at=stored, data_json=json.dumps(
+                    {"metric": {"peTTM": 31.2, "52WeekHighDate": "2026-11-24", "roeTTM": None},
+                     "metricType": "all", "symbol": t,
+                     "series": {"annual": {"eps": [{"period": "2025-12-31", "v": 1.0}] * 400}}})))
+    if "headlines" not in skip:
+        _add_headlines(headlines, tickers[0])
+
+
+def _add_headlines(n: int, ticker: str = "AAPL", *, start: int = 0) -> None:
+    with db_session.get_session() as s:
+        for i in range(start, start + n):
+            s.add(NewsCache(ticker=ticker, headline=f"Headline {i}", source="Reuters",
+                            url=f"https://example.test/story/{i}", sentiment_score=0.25,
+                            published_at=datetime(2026, 12, 1) + timedelta(hours=i)))
+
+
+def _take(store, *, now=NOW, commit="def5678"):
+    with db_session.get_engine().connect() as conn:
+        return snapshot.take_snapshot(conn, store, now=now, code_commit=commit)
+
+
+def _table(store, path: str) -> list[dict]:
+    return pq.read_table(io.BytesIO(store.read(path))).to_pylist()
+
+
+# --------------------------------------------------------------------------
+# What a snapshot holds.
+# --------------------------------------------------------------------------
+
+def test_one_dated_file_per_thing_and_a_manifest_that_counts_them(tmp_path):
+    _seed()
+    store = snapshot.FolderStore(tmp_path)
+    manifest = _take(store)
+
+    things = ("leaderboard", "members", "recommendations", "profiles", "headlines", "fundamentals", "validation")
+    assert sorted(store.list_files()) == sorted([f"{t}/2026-12-06.parquet" for t in things] + ["runs/2026-12-06.json"])
+    assert json.loads(store.read("runs/2026-12-06.json")) == manifest
+    for t in things:
+        entry = manifest["files"][f"{t}/2026-12-06.parquet"]
+        data = store.read(f"{t}/2026-12-06.parquet")
+        assert entry == {"rows": len(_table(store, f"{t}/2026-12-06.parquet")), "bytes": len(data),
+                         "sha256": hashlib.sha256(data).hexdigest()}
+    assert manifest["files"]["leaderboard/2026-12-06.parquet"]["rows"] == 900
+    assert manifest["files"]["recommendations/2026-12-06.parquet"]["rows"] == 6      # 3 names x 2 months
+
+
+def test_each_score_keeps_its_six_factor_scores_its_as_of_time_and_the_code_that_made_it(tmp_path):
+    _seed()
+    store = snapshot.FolderStore(tmp_path)
+    manifest = _take(store)
+
+    row = next(r for r in _table(store, "leaderboard/2026-12-06.parquet")
+               if r["universe"] == "sp500" and r["rank"] == 1)
+    assert {f"factor_{f}": row[f"factor_{f}"] for f in FACTORS} == {f"factor_{f}": 50.0 + j for j, f in enumerate(FACTORS)}
+    assert (row["score"], row["recommendation"], row["generated_at"]) == (80.0, "Buy", "2026-12-06")
+    assert (row["stored_at"], row["code_commit"]) == ("2026-12-06T13:44:00", "abc1234")
+    assert manifest["leaderboards"]["sp500"] == {
+        "generated_at": "2026-12-06", "stored_at": "2026-12-06T13:44:00", "code_commit": "abc1234",
+        "rows": 500, "index_names": 500, "n_requested": 500, "n_withheld": 0, "n_no_sector": 0}
+    assert (manifest["snapshot_date"], manifest["taken_at_utc"], manifest["snapshot_code_commit"]) == (
+        "2026-12-06", "2026-12-06T15:30:05", "def5678")
+
+
+def test_a_leaderboard_made_before_scores_were_stamped_says_the_commit_is_unknown(tmp_path):
+    _seed(leaderboards={u: _leaderboard(u, code_commit=None) for u in ("sp500", "sp400")})
+    store = snapshot.FolderStore(tmp_path)
+    manifest = _take(store)
+    assert manifest["leaderboards"]["sp400"]["code_commit"] is None
+    assert _table(store, "leaderboard/2026-12-06.parquet")[0]["code_commit"] is None
+
+
+def test_todays_index_member_lists_are_saved_so_membership_has_a_dated_history(tmp_path):
+    _seed()
+    store = snapshot.FolderStore(tmp_path)
+    manifest = _take(store)
+    rows = _table(store, "members/2026-12-06.parquet")
+    assert [r["ticker"] for r in rows if r["universe"] == "sp400"] == list(universe.tickers("sp400"))
+    assert {r["universe"] for r in rows} == {"sp500", "sp400"} and len(rows) == 900
+    assert manifest["members"] == {"sp500": 500, "sp400": 400}
+
+
+def test_the_raw_numbers_keep_the_current_values_and_leave_the_history_block_out(tmp_path):
+    _seed()
+    store = snapshot.FolderStore(tmp_path)
+    _take(store)
+    rows = _table(store, "fundamentals/2026-12-06.parquet")
+    assert sorted(r["ticker"] for r in rows) == ["AAPL", "KO", "MSFT"]
+    assert json.loads(rows[0]["metric_json"]) == {"peTTM": 31.2, "52WeekHighDate": "2026-11-24", "roeTTM": None}
+    assert "series" not in rows[0]["metric_json"] and set(rows[0]) == {"ticker", "fetched_at", "metric_json"}
+
+
+def test_headlines_keep_their_web_address_and_a_later_run_holds_only_the_new_ones(tmp_path):
+    _seed(headlines=6)
+    store = snapshot.FolderStore(tmp_path)
+    first = _take(store)
+    assert first["headlines"] == {"after_id": None, "max_id": 6, "days_since_last_run": None, "rows_per_day": None}
+    assert _table(store, "headlines/2026-12-06.parquet")[0] == {
+        "id": 1, "ticker": "AAPL", "headline": "Headline 0", "source": "Reuters",
+        "url": "https://example.test/story/0", "published_at": "2026-12-01T00:00:00", "sentiment_score": 0.25}
+
+    _add_headlines(8, start=6)
+    later = _take(store, now=datetime(2026, 12, 9, 15, 30))
+    assert [r["id"] for r in _table(store, "headlines/2026-12-09.parquet")] == list(range(7, 15))
+    assert later["headlines"] == {"after_id": 6, "max_id": 14, "days_since_last_run": 3, "rows_per_day": 8 / 3}
+    assert later["previous_run"] == "2026-12-06"
+
+
+# --------------------------------------------------------------------------
+# It only reads the database, and never overwrites the store.
+# --------------------------------------------------------------------------
+
+def test_the_job_only_reads_the_database(tmp_path):
+    _seed()
+    seen = []
+    engine = db_session.get_engine()
+    listener = lambda conn, cursor, statement, *rest: seen.append(statement.strip().split()[0].lower())  # noqa: E731
+    event.listen(engine, "before_cursor_execute", listener)
+    try:
+        _take(snapshot.FolderStore(tmp_path))
+    finally:
+        event.remove(engine, "before_cursor_execute", listener)
+    assert seen and set(seen) == {"select"}
+
+
+def test_a_second_run_on_the_same_date_changes_nothing(tmp_path):
+    _seed()
+    store = snapshot.FolderStore(tmp_path)
+    first = _take(store)
+    before = {p: store.read(p) for p in store.list_files()}
+    _add_headlines(5, start=6)
+
+    again = _take(store, now=datetime(2026, 12, 6, 21, 0))
+    assert again["already_done"] is True and again["files"] == first["files"]
+    assert {p: store.read(p) for p in store.list_files()} == before
+
+
+def test_a_folder_store_refuses_to_overwrite_a_file(tmp_path):
+    store = snapshot.FolderStore(tmp_path)
+    store.write_new({"runs/2026-12-06.json": b"one"}, "first")
+    with pytest.raises(snapshot.SnapshotError, match="already exists"):
+        store.write_new({"other/x.parquet": b"new", "runs/2026-12-06.json": b"two"}, "second")
+    assert store.read("runs/2026-12-06.json") == b"one" and store.list_files() == ["runs/2026-12-06.json"]
+
+
+# --------------------------------------------------------------------------
+# It fails loudly.
+# --------------------------------------------------------------------------
+
+@pytest.mark.parametrize("missing", ["leaderboard", "recommendations", "profiles", "headlines", "fundamentals", "validation"])
+def test_an_empty_file_fails_the_run_and_writes_nothing(tmp_path, missing):
+    _seed(skip=(missing,))
+    store = snapshot.FolderStore(tmp_path)
+    with pytest.raises(snapshot.SnapshotError, match=f"{missing}: 0 rows"):
+        _take(store)
+    assert store.list_files() == []
+
+
+def test_a_leaderboard_under_ninety_percent_of_its_index_fails_the_run(tmp_path):
+    thin = list(universe.tickers("sp500"))[:449]                 # 449 of 500 is 89.8%
+    _seed(leaderboards={"sp500": _leaderboard("sp500", names=thin), "sp400": _leaderboard("sp400")})
+    store = snapshot.FolderStore(tmp_path)
+    with pytest.raises(snapshot.SnapshotError, match="sp500 leaderboard has 449 of 500"):
+        _take(store)
+    assert store.list_files() == []
+
+
+def test_a_missing_leaderboard_fails_the_run(tmp_path):
+    _seed(leaderboards={"sp500": _leaderboard("sp500")})
+    with pytest.raises(snapshot.SnapshotError, match="no sp400 leaderboard"):
+        _take(snapshot.FolderStore(tmp_path))
+
+
+def test_row_counts_well_below_the_last_runs_fail_the_run(tmp_path):
+    _seed(tickers=("AAPL", "MSFT", "KO", "PEP", "JNJ"))
+    store = snapshot.FolderStore(tmp_path)
+    _take(store)
+    with db_session.get_session() as s:                         # three of five profiles vanish: 40% of last time
+        for t in ("KO", "PEP", "JNJ"):
+            s.delete(s.get(ApiCache, f"profile:{t}"))
+    _add_headlines(8, start=6)
+
+    with pytest.raises(snapshot.SnapshotError, match=r"profiles: 2 rows, under half of the last run's 5"):
+        _take(store, now=datetime(2026, 12, 9, 15, 30))
+    assert not any("2026-12-09" in p for p in store.list_files())
+
+
+def test_headlines_are_compared_per_day_because_the_first_file_holds_the_whole_table(tmp_path):
+    _seed(headlines=600)
+    store = snapshot.FolderStore(tmp_path)
+    _take(store)
+    _add_headlines(90, start=600)                               # 30 a day over 3 days: far under 600, and fine
+    second = _take(store, now=datetime(2026, 12, 9, 15, 30))
+    assert second["headlines"]["rows_per_day"] == 30
+
+    _add_headlines(40, start=690)                               # 10 a day over 4 days: a third of last time's rate
+    with pytest.raises(snapshot.SnapshotError, match="headlines: 10.0 rows a day, under half of the last run's 30.0"):
+        _take(store, now=datetime(2026, 12, 13, 15, 30))
+
+
+class _LossyStore(snapshot.FolderStore):
+    """A store that keeps a damaged copy of one file, as a cut-off upload would."""
+
+    def write_new(self, files, message):
+        files = {p: (d[:-20] if p.startswith("profiles/") else d) for p, d in files.items()}
+        super().write_new(files, message)
+
+
+def test_what_was_written_is_read_back_before_success_is_reported(tmp_path):
+    _seed()
+    store = _LossyStore(tmp_path)
+    with pytest.raises(snapshot.SnapshotError, match="profiles/2026-12-06.parquet: read back differs"):
+        _take(store)
+    assert "runs/2026-12-06.json" not in store.list_files()      # no manifest: the run is not complete
+
+
+def test_a_run_that_stopped_half_way_is_finished_without_overwriting(tmp_path):
+    _seed()
+    store = snapshot.FolderStore(tmp_path)
+    with pytest.raises(snapshot.SnapshotError):
+        _take(_LossyStore(tmp_path))                             # leaves every file, one of them damaged
+    damaged = store.read("profiles/2026-12-06.parquet")
+
+    with pytest.raises(snapshot.SnapshotError, match="profiles/2026-12-06.parquet: already there and cannot be read"):
+        _take(store)
+    assert store.read("profiles/2026-12-06.parquet") == damaged  # still not overwritten: a person must look
+
+
+# --------------------------------------------------------------------------
+# The Hugging Face store. The fake checks every call against the installed
+# library's own signature, so a keyword the real client does not take fails here.
+# Not measured against the real service: that is the first manual run.
+# --------------------------------------------------------------------------
+
+class _FakeHub:
+    def __init__(self, folder):
+        self.folder, self.files, self.commits = folder, {}, []
+
+    def _check(self, name, *args, **kwargs):
+        from huggingface_hub import HfApi
+        inspect.signature(getattr(HfApi, name)).bind(self, *args, **kwargs)
+
+    def list_repo_files(self, repo_id, **kwargs):
+        self._check("list_repo_files", repo_id, **kwargs)
+        assert kwargs["repo_type"] == "dataset"
+        return sorted(self.files)
+
+    def create_commit(self, repo_id, operations, **kwargs):
+        self._check("create_commit", repo_id, operations, **kwargs)
+        assert kwargs["repo_type"] == "dataset"
+        operations = list(operations)
+        self.commits.append((repo_id, kwargs["commit_message"], [op.path_in_repo for op in operations]))
+        for op in operations:
+            self.files[op.path_in_repo] = op.path_or_fileobj
+
+    def hf_hub_download(self, repo_id, filename, **kwargs):
+        self._check("hf_hub_download", repo_id, filename, **kwargs)
+        assert kwargs["repo_type"] == "dataset" and kwargs["force_download"] is True
+        path = self.folder / filename.replace("/", "__")
+        path.write_bytes(self.files[filename])
+        return str(path)
+
+
+def test_the_hub_store_writes_one_commit_to_the_one_dataset_and_reads_it_back_fresh(tmp_path):
+    hub = _FakeHub(tmp_path)
+    store = snapshot.HubStore("someone/snapshots", token="hf_test", api=hub)
+    store.write_new({"profiles/2026-12-06.parquet": b"abc", "members/2026-12-06.parquet": b"def"}, "snapshot 2026-12-06")
+
+    assert hub.commits == [("someone/snapshots", "snapshot 2026-12-06",
+                            ["profiles/2026-12-06.parquet", "members/2026-12-06.parquet"])]
+    assert store.list_files() == ["members/2026-12-06.parquet", "profiles/2026-12-06.parquet"]
+    assert store.read("profiles/2026-12-06.parquet") == b"abc"
+    with pytest.raises(snapshot.SnapshotError, match="already exists"):
+        store.write_new({"profiles/2026-12-06.parquet": b"xyz"}, "again")
+    assert len(hub.commits) == 1
+
+
+def test_a_whole_snapshot_goes_through_the_hub_store(tmp_path):
+    _seed()
+    hub = _FakeHub(tmp_path)
+    manifest = _take(snapshot.HubStore("someone/snapshots", token="hf_test", api=hub))
+    assert [message for _, message, _ in hub.commits] == ["snapshot 2026-12-06: data", "snapshot 2026-12-06: manifest"]
+    assert json.loads(hub.files["runs/2026-12-06.json"]) == manifest
+
+
+# --------------------------------------------------------------------------
+# The read-only connection, and the bar shared with the bots.
+# --------------------------------------------------------------------------
+
+def test_the_read_only_connection_reads_and_is_closed_afterwards():
+    _seed()
+    with snapshot.read_only(db_session.get_engine()) as conn:
+        assert len(snapshot._profiles(conn)) == 3
+    assert conn.closed
+
+
+def test_the_leaderboard_bar_is_the_bots_own():
+    from engine.bot.strategies import screener_common
+    assert snapshot.MIN_LEADERBOARD_COVERAGE == screener_common.MIN_MERGE_COVERAGE
+
+
+# --------------------------------------------------------------------------
+# The job script.
+# --------------------------------------------------------------------------
+
+import importlib.util  # noqa: E402
+import pathlib  # noqa: E402
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+
+
+def _script(name: str):
+    spec = importlib.util.spec_from_file_location(f"{name}_mod", ROOT / "scripts" / f"{name}.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+@pytest.fixture
+def job(monkeypatch):
+    module = _script("snapshot_data")
+    monkeypatch.setattr(module, "configure", lambda: None)      # the test database is already set up
+    monkeypatch.setattr(module, "utcnow", lambda: NOW)
+    for name in ("SNAPSHOT_FOLDER", "SNAPSHOT_DATASET", "HF_SNAPSHOT_TOKEN", "GITHUB_SHA"):
+        monkeypatch.delenv(name, raising=False)
+    return module
+
+
+def test_the_job_prints_what_it_wrote_and_exits_zero(job, tmp_path, monkeypatch, capsys):
+    _seed()
+    monkeypatch.setenv("SNAPSHOT_FOLDER", str(tmp_path))
+    monkeypatch.setenv("GITHUB_SHA", "0123abc")
+    assert job.main() == 0
+    out = capsys.readouterr().out
+    assert "leaderboard/2026-12-06.parquet" in out and "900 rows" in out and "read back and matched" in out
+    assert json.loads((tmp_path / "runs" / "2026-12-06.json").read_text())["snapshot_code_commit"] == "0123abc"
+
+
+def test_the_job_exits_non_zero_and_says_why_when_the_snapshot_fails(job, tmp_path, monkeypatch, capsys):
+    _seed(skip=("profiles",))
+    monkeypatch.setenv("SNAPSHOT_FOLDER", str(tmp_path))
+    assert job.main() == 1
+    assert "SNAPSHOT FAILED: profiles: 0 rows" in capsys.readouterr().out
+    assert list(tmp_path.iterdir()) == []
+
+
+def test_a_second_run_the_same_day_says_so_and_exits_zero(job, tmp_path, monkeypatch, capsys):
+    _seed()
+    monkeypatch.setenv("SNAPSHOT_FOLDER", str(tmp_path))
+    assert job.main() == 0 and job.main() == 0
+    assert "already taken" in capsys.readouterr().out
+
+
+def test_the_job_refuses_to_run_without_somewhere_to_write(job, capsys):
+    assert job.main() == 2
+    assert "SNAPSHOT_DATASET" in capsys.readouterr().out
+
+
+def test_the_job_uses_the_dataset_and_its_own_token_when_given(job, monkeypatch):
+    monkeypatch.setenv("SNAPSHOT_DATASET", "someone/snapshots")
+    monkeypatch.setenv("HF_SNAPSHOT_TOKEN", "hf_only_this_dataset")
+    store = job.store_from_environment()
+    assert isinstance(store, snapshot.HubStore)
+    assert (store.repo_id, store.token) == ("someone/snapshots", "hf_only_this_dataset")
+
+
+# --------------------------------------------------------------------------
+# The monthly second copy (scripts/mirror_snapshots.py).
+# --------------------------------------------------------------------------
+
+def _two_runs(tmp_path) -> snapshot.FolderStore:
+    _seed()
+    source = snapshot.FolderStore(tmp_path / "dataset")
+    _take(source)
+    _add_headlines(8, start=6)
+    _take(source, now=datetime(2026, 12, 9, 15, 30))
+    return source
+
+
+def test_the_second_copy_holds_every_file_and_is_checked_against_the_manifests(tmp_path):
+    mirror = _script("mirror_snapshots")
+    source = _two_runs(tmp_path)
+    copy = snapshot.FolderStore(tmp_path / "copy")
+
+    report = mirror.mirror(source, copy)
+    assert copy.list_files() == source.list_files() and len(copy.list_files()) == 16
+    assert all(copy.read(p) == source.read(p) for p in source.list_files())
+    assert report == {"runs": 2, "files_in_the_manifests": 14, "copied": 16, "already_there": 0}
+
+
+def test_the_second_copy_only_adds_what_is_new_and_never_overwrites(tmp_path):
+    mirror = _script("mirror_snapshots")
+    source = snapshot.FolderStore(tmp_path / "dataset")
+    copy = snapshot.FolderStore(tmp_path / "copy")
+    _seed()
+    _take(source)
+    mirror.mirror(source, copy)
+    _add_headlines(8, start=6)
+    _take(source, now=datetime(2026, 12, 9, 15, 30))
+
+    report = mirror.mirror(source, copy)
+    assert (report["copied"], report["already_there"]) == (8, 8)
+    assert copy.list_files() == source.list_files()
+
+
+def test_the_second_copy_fails_when_a_file_does_not_match_its_manifest(tmp_path):
+    mirror = _script("mirror_snapshots")
+    source = _two_runs(tmp_path)
+    copy = snapshot.FolderStore(tmp_path / "copy")
+    mirror.mirror(source, copy)
+    (tmp_path / "copy" / "profiles" / "2026-12-06.parquet").write_bytes(b"damaged")
+
+    with pytest.raises(snapshot.SnapshotError, match="profiles/2026-12-06.parquet: the copy does not match its manifest"):
+        mirror.mirror(source, copy)
+
+
+def test_the_second_copy_fails_when_the_dataset_has_lost_a_file(tmp_path):
+    mirror = _script("mirror_snapshots")
+    source = _two_runs(tmp_path)
+    (tmp_path / "dataset" / "members" / "2026-12-09.parquet").unlink()
+    with pytest.raises(snapshot.SnapshotError, match="members/2026-12-09.parquet: in a manifest but not in the dataset"):
+        mirror.mirror(source, snapshot.FolderStore(tmp_path / "copy"))

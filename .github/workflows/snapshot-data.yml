@@ -1,0 +1,81 @@
+name: Snapshot (keep what gets overwritten)
+
+# Copies what the platform overwrites or deletes into dated files that are never
+# overwritten: both leaderboards with each name's six factor scores, the index
+# member lists, analyst recommendations, company profiles, new headlines, the
+# current values the live score read, and the stored validation results.
+# See scripts/snapshot_data.py and engine/snapshot.py.
+#
+# It only READS the database (least-privilege role, read-only transaction) and
+# writes to one private Hugging Face dataset. Its token can write to that one
+# dataset and nothing else, so a leaked token cannot touch the Space.
+
+# A run the Supabase timer started is titled "<name> (timer <cron line>)";
+# scripts/timer_guard.py finds it by that title.
+run-name: ${{ inputs.slot && format('{0} (timer {1})', github.workflow, inputs.slot) || github.workflow }}
+
+on:
+  schedule:
+    # Sunday 15:30 UTC (Monday 4:30am in the NZ summer): after the weekend's two
+    # leaderboard screens. The Sunday screen starts at 13:10 UTC and the longest
+    # seen took 102 minutes.
+    - cron: "30 15 * * 0"
+    # Wednesday 15:30 UTC (Thursday 4:30am NZ): the safety net. A leaderboard
+    # lasts a week and a headline about ten days, so one failed run loses nothing.
+    - cron: "30 15 * * 3"
+  workflow_dispatch:      # a manual "Run workflow" button, and the Supabase timer
+    inputs:
+      slot:
+        description: "Set by the Supabase timer: the schedule line this run stands in for. Leave blank."
+        required: false
+        default: ""
+
+concurrency: snapshot-data
+
+jobs:
+  # First job of every run. The Supabase timer starts each run on time
+  # (scripts/setup_github_timer.py); GitHub's own schedule stays on as the
+  # BACKUP. A late scheduled run stands down here when the timer already
+  # started its slot; every other run goes ahead (scripts/timer_guard.py).
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      go: ${{ steps.guard.outputs.go }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: scripts/timer_guard.py
+          sparse-checkout-cone-mode: false
+      - id: guard
+        env:
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+          REPO: ${{ github.repository }}
+          WORKFLOW_REF: ${{ github.workflow_ref }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/timer_guard.py
+
+  snapshot:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: bash scripts/retry.sh pip install -r requirements-snapshot.txt
+      - name: Take the snapshot
+        env:
+          DATABASE_URL: ${{ secrets.APP_DATABASE_URL }}   # copilot_app; the job only reads
+          SNAPSHOT_DATASET: ${{ vars.SNAPSHOT_DATASET }}
+          HF_SNAPSHOT_TOKEN: ${{ secrets.HF_SNAPSHOT_TOKEN }}
+        run: python scripts/snapshot_data.py
