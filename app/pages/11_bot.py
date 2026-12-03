@@ -54,6 +54,11 @@ identity = gate("bot")   # restricted: not in GUEST_PAGES, so guests are stopped
 can_control = identity.role == auth.OWNER
 
 BENCHMARK_LABEL = "SPY buy & hold"
+SPY_LINE_NOTE = (
+    "This SPY line is price-only and starts at the 1 Sep close. On a total-return basis from the "
+    "31 Aug close, SPY returned -3.41% over the same period, against -2.98% shown. "
+    "(Both figures are to 1 Dec 2026.)"
+)
 # Both runs in .github/workflows/trade-bot.yml, as (hour, minute, weekdays) in
 # UTC with Monday = 0. Must match the two cron lines; a test checks they do.
 AFTER_CLOSE_RUN = (21, 45, (6, 0, 1, 2, 3))   # "45 21 * * 0-4": Sun-Thu
@@ -706,6 +711,11 @@ if plottable:
                           legend=dict(orientation="h", y=-0.16))
         fig.update_yaxes(title_text="Rebased (start = 100)")
         st.plotly_chart(fig, width="stretch", key="bot_combined", theme=None)
+        if len(bench_values) >= 2:
+            # Research audit, Dec 2026. The line itself is fixed in Phase 5 (it
+            # means recomputing stored history); until then the page says what it
+            # is. The two figures are fixed measurements, so they carry their date.
+            st.caption(SPY_LINE_NOTE)
 
 
 # --------------------------------------------------------------------------

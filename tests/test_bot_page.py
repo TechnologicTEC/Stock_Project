@@ -1188,3 +1188,27 @@ def test_times_on_the_page_are_in_nz_time():
     # A run whose slot has passed but GitHub hasn't started is named first.
     assert re.search(r"Next scheduled run</td><td class=\"val\">(the [\w-]+ run due )?" + nz, body)
     assert "<th>When (NZ)</th>" in body
+
+
+# --------------------------------------------------------------------------
+# What the SPY line is, said under the chart (Tane, 3 Dec 2026). The research
+# audit found the line starts a day after the money arrived and leaves out
+# dividends. The line itself is fixed in Phase 5; until then the page says so.
+# --------------------------------------------------------------------------
+
+SPY_LINE_NOTE = ("This SPY line is price-only and starts at the 1 Sep close. On a total-return basis from the "
+                 "31 Aug close, SPY returned -3.41% over the same period, against -2.98% shown.")
+
+
+def test_the_chart_says_what_its_spy_line_leaves_out():
+    at = _run()
+    captions = " ".join(c.value for c in at.caption)
+    assert SPY_LINE_NOTE in captions
+    assert "to 1 Dec 2026" in captions                         # the two figures are fixed; say when
+
+
+def test_the_note_is_not_shown_when_no_spy_line_is_drawn():
+    curve = [{**point, "benchmark_equity": None} for point in _curve()]
+    at = _run(curve=curve)
+    assert not at.exception
+    assert SPY_LINE_NOTE not in " ".join(c.value for c in at.caption)
