@@ -1707,3 +1707,46 @@ Nothing is computed, and Phase 1 has not started.
 **Blockers**
 - None.
 
+## 2026-12-03 · Lead · Merges into `main`; Phase 0 closing note
+
+**Done**
+- Merged into `main` in Tane's order, the whole suite after each, nothing
+  pushed: `test-broker-keys` (1,717 passed), `harness-guard` (1,744),
+  `lean-lock` (1,749), `spy-line-note` (1,751), `pre-push-hook` (1,787), then
+  `pre-push-hook` once more for an installer fix (1,789). 10 skipped each
+  time. No merge needed a hand.
+- The pre-push hook is installed from `main` and passes on what `main` would
+  push.
+- The three branches still waiting were tried on a throwaway copy of the new
+  `main`: no conflict.
+
+**Waiting on Tane**
+- The snapshot job's deploy steps 1 to 6, and his local check of
+  `track-record-note`. Then, on his word: merge `snapshot-job`,
+  `track-record-note` and `guest-readonly-pages`, same rules.
+- Every push, to GitHub and to the website. `lean-lock` must be on the
+  website before 1 Jan 2027, 5:00pm NZ.
+- The time splits in `research/PROGRAM.md` Section 6.3, to confirm or change
+  in Phase 1.
+
+**Phase 0 closing note.** Phase 0 set out to find what the platform's
+evidence was really worth before anything new was built on it, and the answer
+is less than the platform said. The score that was validated has four
+factors, not six. Its headline result came from testing today's index
+members and from a market-cap error: on true members with the error fixed,
+the monthly composite is +0.0274 (t 1.80) in the S&P 500 and +0.0226 (t 1.66)
+in the S&P 400, against a bar of 2.00, so neither is significant, and
+valuation's t of 3.12 falls to 1.05. No bot beats SPY, no backtest clears the
+luck bar, and Top 15's live result sits outside its own backtest's range for
+reasons not yet known. What Phase 0 leaves behind is the means to do better:
+a lab that reproduces the engine's numbers exactly, a membership history and
+a price-identity rule, a pre-registered one-time test on 2016-2021 that has
+not been looked at, a snapshot job so that scores and headlines are no longer
+thrown away each week, a registry in which every test and every failure is
+kept, and a list of what is still not known. Tane accepted the report on 3
+Dec 2026 after going through its eleven decisions one at a time. Phase 1
+starts in a fresh session.
+
+**Blockers**
+- None.
+

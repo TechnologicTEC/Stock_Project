@@ -1515,12 +1515,28 @@ guest pages touch the most files and go last.
 **Changed by Tane with the acceptance (3 Dec).** An eighth branch,
 `pre-push-hook`, carries the push check to `main`. The lead merges into
 `main`, running the whole suite after each merge and stopping if anything
-fails, and pushes nothing: first `test-broker-keys`, `harness-guard`,
-`lean-lock`, `spy-line-note` and `pre-push-hook`; then, once Tane has done
-the snapshot job's deploy steps 1 to 6 and checked `track-record-note`
-locally, `snapshot-job`, `track-record-note` and `guest-readonly-pages`.
-Tane does every push to GitHub and to the website. The validation page's
-audit line shows to every viewer, and the remaining usage traces stay.
+fails, and pushes nothing. Tane does every push to GitHub and to the
+website. The validation page's audit line shows to every viewer, and the
+remaining usage traces stay.
+
+**Merged into `main` on 3 Dec, not pushed.** The whole suite passed after
+each merge.
+
+| Merge | Branch | Suite on `main` afterwards |
+|---|---|---|
+| 1 | `test-broker-keys` | 1,717 passed, 10 skipped |
+| 2 | `harness-guard` | 1,744 passed, 10 skipped |
+| 3 | `lean-lock` | 1,749 passed, 10 skipped |
+| 4 | `spy-line-note` | 1,751 passed, 10 skipped |
+| 5 | `pre-push-hook` | 1,787 passed, 10 skipped |
+| 5b | `pre-push-hook` again, for a fix to its installer found once it was on `main` | 1,789 passed, 10 skipped |
+
+**Still to merge, on Tane's word,** once he has done the snapshot job's deploy
+steps 1 to 6 and checked `track-record-note` locally: `snapshot-job`, then
+`track-record-note`, then `guest-readonly-pages`. Tried on a throwaway copy
+of the new `main` on 3 Dec: all three merge without a conflict.
+
+`CLAUDE.md`'s test count is set once those three are in.
 
 **Phase 1 plan items** (set by Tane on 3 Dec, with the acceptance).
 

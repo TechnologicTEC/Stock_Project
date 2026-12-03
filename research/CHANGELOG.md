@@ -602,3 +602,15 @@ what is tested; each is fixed here before a result is seen.
   2026.)". The validation audit line shows to every viewer. The remaining
   usage traces stay.
 
+## 2026-12-03 (five branches merged into `main`; Phase 0 closed)
+
+- **Merged into `main`, in Tane's order, not pushed:** `test-broker-keys`,
+  `harness-guard`, `lean-lock`, `spy-line-note`, `pre-push-hook`. The whole
+  suite ran after each and passed each time; `main` ends at 1,789 passed, 10
+  skipped.
+- **One fix after the fifth merge.** On `main` the installer's status said the
+  hook was out of date when it was not, because git checks files out with
+  Windows line endings there. Fixed on `pre-push-hook` with a test and merged
+  again under the same rules.
+- **Phase 0 is closed.** Closing note in `LOG.md`.
+

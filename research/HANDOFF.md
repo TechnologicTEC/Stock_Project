@@ -23,13 +23,17 @@ Tane's confirmation), and the one-time 2016-2021 test (report, Section 8).
 | Branch | At | What |
 |---|---|---|
 | `research/phase-0` | one cleaned commit | The research work and the report, squashed for pushing on 3 Dec. **The full history is the local tag `research/phase-0-archive`, which is never pushed** |
-| `main` | `8e2ae4a` | Unchanged by any of this. **The main folder is on `main` and stays there** |
+| `main` | five merges past `8e2ae4a`, not pushed | **The main folder is on `main` and stays there** |
 
-Seven production branches wait for Tane, each cut from `main`, none merged or
-pushed. **Their merge order, state and commit are in the report's Section
-15.** In order: `snapshot-job`, `test-broker-keys`, `track-record-note`,
-`harness-guard`, `lean-lock`, `spy-line-note`, `guest-readonly-pages`.
-`lean-lock` must be merged and deployed before 1 Jan 2027, 5:00pm NZ.
+**Merged into `main` on 3 Dec, not pushed:** `test-broker-keys`,
+`harness-guard`, `lean-lock`, `spy-line-note` and `pre-push-hook`. The suite
+passed after each (1,789 passed, 10 skipped at the end). Tane does every
+push. `lean-lock` must be on the website before 1 Jan 2027, 5:00pm NZ.
+
+**Still to merge, on Tane's word,** after he has done the snapshot job's
+deploy steps 1 to 6 and checked `track-record-note` locally: `snapshot-job`,
+then `track-record-note`, then `guest-readonly-pages`. Run the whole suite
+after each and stop if anything fails. Then set `CLAUDE.md`'s test count.
 
 **Working copies.** Tane uses the main folder for his own local runs. Every
 branch but `main` lives in its own working copy under `.claude/worktrees/`
