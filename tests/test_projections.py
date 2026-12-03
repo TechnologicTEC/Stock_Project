@@ -321,6 +321,14 @@ def test_calibration_verdict_reads_the_coverage():
 # Outlook tilt — the Screener score, at the rate measured on the S&P 500
 # --------------------------------------------------------------------------
 
+@pytest.fixture
+def lean_unlocked(monkeypatch):
+    """The lean is locked off as shipped (OUTLOOK_LEAN_LOCKED). The tests of how
+    the lean itself behaves switch the lock off, so that behaviour stays tested
+    for the day the lock is lifted."""
+    monkeypatch.setattr(proj, "OUTLOOK_LEAN_LOCKED", False)
+
+
 def _store_sp500_validation(significant=True, ic=0.051):
     from engine import screener_validation
     screener_validation.save_universe_result({
@@ -338,7 +346,7 @@ def test_the_lean_is_the_measured_rate_per_point():
     assert proj.outlook_annual_tilt(None, 1.0) == 0.0
 
 
-def test_the_edge_applies_only_to_sp500_companies_with_a_significant_validation():
+def test_the_edge_applies_only_to_sp500_companies_with_a_significant_validation(lean_unlocked):
     assert proj.outlook_evidence("AAPL")[0] == 0.0             # nothing stored yet
     _store_sp500_validation(significant=False)
     assert proj.outlook_evidence("AAPL")[0] == 0.0             # measured, but not significant
@@ -353,7 +361,7 @@ def test_the_edge_applies_only_to_sp500_companies_with_a_significant_validation(
     assert proj.outlook_evidence("ASML")[0] == 0.0
 
 
-def test_a_single_tickers_own_ic_no_longer_moves_the_lean():
+def test_a_single_tickers_own_ic_no_longer_moves_the_lean(lean_unlocked):
     """~22 points from one stock is noise. A large remembered IC must not turn
     the lean on, and a negative one must not turn it off."""
     _store_sp500_validation(significant=True)
@@ -374,7 +382,7 @@ def _screener_result(ticker, score, reco="Buy"):
     )
 
 
-def test_project_ticker_outlook_tilts_median_up_for_high_score():
+def test_project_ticker_outlook_tilts_median_up_for_high_score(lean_unlocked):
     _store_sp500_validation()
     df = _rising_close_df(80)
     with patch("engine.projections.price_history.get_history_df", return_value=df), \
@@ -388,7 +396,7 @@ def test_project_ticker_outlook_tilts_median_up_for_high_score():
     assert result.horizon_returns_pct[50] == pytest.approx(11.2, abs=0.6)   # median lifted, not flat
 
 
-def test_project_ticker_outlook_tilts_median_down_for_low_score():
+def test_project_ticker_outlook_tilts_median_down_for_low_score(lean_unlocked):
     _store_sp500_validation()
     df = _rising_close_df(80)
     with patch("engine.projections.price_history.get_history_df", return_value=df), \
@@ -418,7 +426,7 @@ def test_project_ticker_without_outlook_keeps_flat_median():
     assert result.horizon_returns_pct[50] == pytest.approx(0.0, abs=0.01)   # flat but for 4-dp fan rounding
 
 
-def test_project_portfolio_outlook_is_value_weighted():
+def test_project_portfolio_outlook_is_value_weighted(lean_unlocked):
     holding = {"id": 1, "ticker": "AAPL", "shares": 2.0, "cost_basis": 100.0,
                "purchase_date": date(2023, 1, 1), "asset_type": None}
 
@@ -458,7 +466,7 @@ def _project_portfolio_of(values: dict[str, float], scores: dict[str, float]):
         return proj.project_portfolio(365, as_of=date(2024, 1, 2), apply_outlook=True)
 
 
-def test_portfolio_with_sp500_names_says_the_validation_is_why_it_stays_flat():
+def test_portfolio_with_sp500_names_says_the_validation_is_why_it_stays_flat(lean_unlocked):
     """2 Dec 2026: PLTR and VEEV were S&P 500 holdings, the validation was not
     significant, and the page said "0 of them S&P 500 companies". The count was
     of holdings the edge applied to, but it read as a count of S&P 500 names."""
@@ -479,3 +487,49 @@ def test_portfolio_with_no_sp500_names_says_that_is_why_it_stays_flat():
     assert result.applied_annual_tilt_pct == 0.0
     assert "none of the 1 scored holding is an S&P 500 company" in result.outlook_detail
     assert "only measured there" in result.outlook_detail
+
+
+# --------------------------------------------------------------------------
+# The lean is locked off (Tane, 3 Dec 2026). The research audit found the
+# stored S&P 500 validation overstated by survivorship bias and a market-cap
+# error; on corrected data the edge is not significant. The stored result sat
+# at t 2.05 against a bar of 2.09, so one monthly run could have switched the
+# lean on for every viewer. Until the monthly validation uses the corrected
+# method, no stored result may switch it on.
+# --------------------------------------------------------------------------
+
+def test_the_lean_is_locked_off_as_shipped():
+    assert proj.OUTLOOK_LEAN_LOCKED is True
+
+
+def test_a_significant_stored_validation_cannot_switch_the_lean_on_while_it_is_locked():
+    _store_sp500_validation(significant=True, ic=0.09)
+    conf, ic, why = proj.outlook_evidence("AAPL")
+    assert conf == 0.0
+    assert ic == 0.09                                           # the measurement is still reported
+    assert "switched off until the monthly validation uses the corrected method" in why
+
+
+def test_the_lock_gives_its_own_reason_whatever_is_stored():
+    for stored in (None, False, True):
+        if stored is not None:
+            _store_sp500_validation(significant=stored)
+        assert "switched off until the monthly validation uses the corrected method" in proj.outlook_evidence("AAPL")[2]
+    # A name outside the index keeps its own, more basic reason.
+    assert "not an S&P 500 company" in proj.outlook_evidence("ASML")[2]
+
+
+def test_no_score_moves_a_locked_projection():
+    _store_sp500_validation(significant=True)
+    conf, _ic, _why = proj.outlook_evidence("AAPL")
+    assert proj.outlook_annual_tilt(95.0, conf) == 0.0
+    assert proj.outlook_annual_tilt(5.0, conf) == 0.0
+
+
+def test_a_locked_portfolio_projection_stays_flat_and_says_the_lean_is_switched_off():
+    _store_sp500_validation(significant=True)                   # would lean, were it not locked
+    result = _project_portfolio_of({"AAPL": 1000.0, "ASML": 1000.0}, {"AAPL": 90.0, "ASML": 60.0})
+
+    assert result.applied_annual_tilt_pct == 0.0
+    assert result.outlook_confidence == 0.0
+    assert "switched off until the monthly validation uses the corrected method" in result.outlook_detail
