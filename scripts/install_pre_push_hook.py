@@ -29,6 +29,16 @@ exec python "$hooks/pre_push_check.py" "$@"
 """
 
 
+def unix_text(data: bytes) -> bytes:
+    """The same text with Unix line endings. Git may check a file out with
+    Windows ones, and the copy in the hooks folder must not depend on that."""
+    return data.replace(bytes([13, 10]), bytes([10]))
+
+
+def same_text(one: bytes, other: bytes) -> bool:
+    return unix_text(one) == unix_text(other)
+
+
 def hooks_folder() -> Path:
     out = subprocess.run(["git", "rev-parse", "--path-format=absolute", "--git-path", "hooks"],
                          cwd=HERE, capture_output=True, text=True, check=True).stdout.strip()
@@ -44,7 +54,7 @@ def main(argv: list[str] | None = None) -> int:
     hooks = hooks_folder()
     hook, copy = hooks / "pre-push", hooks / "pre_push_check.py"
     ours = hook.exists() and MARK in hook.read_text(encoding="utf-8", errors="replace")
-    current = copy.exists() and copy.read_bytes() == CHECK.read_bytes()
+    current = copy.exists() and same_text(copy.read_bytes(), CHECK.read_bytes())
 
     if args.status:
         print(f"hook folder: {hooks}")
@@ -56,7 +66,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"{hook} exists and was not written by this script. Nothing was changed. Use --force to replace it.")
         return 1
     hooks.mkdir(parents=True, exist_ok=True)
-    copy.write_bytes(CHECK.read_bytes())
+    copy.write_bytes(unix_text(CHECK.read_bytes()))
     hook.write_text(WRAPPER, encoding="utf-8", newline=chr(10))
     hook.chmod(0o755)
     print(f"Installed: {hook}")
