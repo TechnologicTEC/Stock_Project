@@ -48,7 +48,7 @@ list changes the database, the bots, or the site.
       on the real database on 3 Dec: the owner role was refused ("connected as
       postgres, not as copilot_app"), and `copilot_app` passed.
 - [x] **The Hugging Face store has run against the real service** (3 Dec,
-      10:20pm NZ, from Tane's PC). The first run wrote 7 files, read them back
+      10:14pm NZ, from Tane's PC). The first run wrote 7 files, read them back
       and matched. The second said "already taken. Nothing was written." A
       run with the read-only token by mistake was refused by Hugging Face
       (403) and wrote nothing.
