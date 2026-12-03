@@ -184,9 +184,11 @@ def _record(strategy, ticker, *, placed, filled, price, action="buy", qty=1.0):
 
 
 def _configs(*names):
+    """Rows as production holds them: the retired harness is switched off. Two
+    switched-on rows on one account are refused by the settings code."""
     from engine.bot import journal
     for n in names:
-        journal.upsert_config(n, key_env_prefix="ALPACA_GOLDEN_CROSS")
+        journal.upsert_config(n, key_env_prefix="ALPACA_GOLDEN_CROSS", enabled=(n != "spy_harness"))
 
 
 def test_each_fill_is_graded_once_even_with_a_retired_row_on_the_same_account(capsys, monkeypatch):

@@ -35,6 +35,11 @@ from engine.bot import journal          # noqa: E402
 # That is a state change, not just a new row; `--show` first if you want to see
 # what it will replace. Its journal rows and equity snapshots are untouched, so
 # the harness's grade stays readable afterwards.
+#
+# Since 3 Dec 2026 the code enforces it. journal.upsert_config refuses to switch
+# a strategy on while another switched-on one uses the same keys, and the runner
+# refuses to trade if it ever finds two that do (risk.SHARED_ACCOUNT). So the
+# harness row must be seeded before golden_cross, as it is below.
 SEED: list[dict] = [
     {
         "strategy": "spy_harness",

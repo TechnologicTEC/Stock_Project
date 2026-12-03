@@ -447,13 +447,39 @@ def list_configs() -> list[dict]:
         return [_config_dict(r) for r in rows]
 
 
+class SharedAccountError(ValueError):
+    """A change that would leave two switched-on strategies on one Alpaca account."""
+
+
 def upsert_config(strategy: str, **fields) -> dict:
     """Create or update one strategy's control row. Used by the seeding script
-    and by the Stop button on the bot page."""
+    and by the Stop button on the bot page.
+
+    Refuses, saving nothing, a change that would switch a strategy on (or move
+    its keys, or create it switched on) while another switched-on strategy uses
+    the same keys: see risk.shares_account_with. A change that touches neither
+    `enabled` nor the keys is never refused, so the Stop button always works.
+    """
+    from engine.bot import risk
+
     with get_session() as session:
         row = session.execute(
             select(BotConfig).where(BotConfig.strategy == strategy)
         ).scalars().first()
+        if row is None or "enabled" in fields or "key_env_prefix" in fields:
+            after = {
+                "strategy": strategy,
+                "enabled": fields.get("enabled", True if row is None else row.enabled),
+                "key_env_prefix": fields.get("key_env_prefix", "" if row is None else row.key_env_prefix),
+            }
+            if after["enabled"]:
+                others = [_config_dict(r) for r in session.execute(select(BotConfig)).scalars().all()]
+                sharing = risk.shares_account_with(after, others)
+                if sharing:
+                    raise SharedAccountError(
+                        f"'{strategy}' cannot be switched on with the keys {after['key_env_prefix']}: "
+                        f"{', '.join(repr(s) for s in sharing)} is switched on with the same keys, and two "
+                        "strategies must not trade one Alpaca account. Switch that one off first.")
         if row is None:
             row = BotConfig(strategy=strategy, key_env_prefix=fields.pop("key_env_prefix", ""))
             session.add(row)

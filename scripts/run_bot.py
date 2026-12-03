@@ -371,7 +371,8 @@ def run(strategy: str, *, dry_run: bool = False, pre_market: bool = False,
 
     config = journal.get_config(strategy)
 
-    blocked = risk.check_run(config, strategy=strategy, require_global=not dry_run)
+    blocked = risk.check_run(config, strategy=strategy, require_global=not dry_run,
+                             all_configs=journal.list_configs())
     if blocked:
         _log(f"  halted: {blocked.reason}")
         journal.record(
