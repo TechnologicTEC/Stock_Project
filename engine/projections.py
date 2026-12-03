@@ -63,6 +63,23 @@ MIN_RETURN_POINTS = 30                 # below this the drift/vol estimate is to
 TILT_PER_POINT = 0.0028                # annual lean per score point away from 50
 VALIDATION_IC_TTL_SECONDS = 120 * 24 * 60 * 60   # a remembered IC stays usable ~4 months
 
+# THE LEAN IS LOCKED OFF (Tane, 3 Dec 2026). While this is True, outlook_evidence
+# gives every ticker a confidence of 0, whatever validation result is stored, so
+# no projection leans for any viewer.
+#
+# Why: the lean follows the stored S&P 500 validation, and the December 2026
+# research audit found that result overstated by survivorship bias and a
+# market-cap error. On corrected data the edge is smaller and not statistically
+# significant. The stored result stood at t 2.05 against a bar of 2.09, so one
+# monthly run could have switched the lean on for everyone, on a number known to
+# be too kind.
+#
+# Set this to False only when the monthly validation uses the corrected method,
+# in the same change that says so. The self-disabling rule below is unchanged
+# and takes over again from that point.
+OUTLOOK_LEAN_LOCKED = True
+LEAN_LOCKED_REASON = "the lean is switched off until the monthly validation uses the corrected method"
+
 # The percentiles that define the fan, with their standard-normal quantiles
 # (z-values) hard-coded — these are the only ones we ever need, so we avoid a
 # scipy dependency for the inverse-normal. p5..p95 is a 90% band; p25..p75 the
@@ -259,6 +276,8 @@ def outlook_evidence(ticker: str) -> tuple[float, float | None, str]:
         return 0.0, None, "not an S&P 500 company, and the score's edge was only measured there"
     overall = (screener_validation.load_universe_result("sp500") or {}).get("overall") or {}
     ic = overall.get("mean_ic")
+    if OUTLOOK_LEAN_LOCKED:
+        return 0.0, ic, LEAN_LOCKED_REASON      # the measurement is still reported; it moves nothing
     if ic is None:
         return 0.0, None, "no S&P 500 validation is stored yet"
     if not overall.get("significant"):
