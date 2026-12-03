@@ -85,7 +85,9 @@ def _index_validation(expanded: bool) -> None:
                 f"run {uni.get('generated_at', '—')}"
             )
             st.markdown(
-                "Unlike the pooled run below, this ranks names **against each other on each date** — the only "
+                # A guest cannot see the pooled run, so is not pointed at it.
+                ("This" if read_only else "Unlike the pooled run below, this")
+                + " ranks names **against each other on each date** — the only "
                 "thing the Screener actually claims (\"this stock is better than that one\"), rather than mixing "
                 "it with \"is now a good time to own stocks\", which it can't know."
             )
@@ -190,8 +192,10 @@ def _index_validation(expanded: bool) -> None:
             )
             st.caption(
                 "**IC-IR** is consistency (mean ÷ spread): a small IC that shows up every date beats a big one "
-                "that flips sign. **Read against the pooled run below — where a factor's sign flips between the "
-                "two, the personal-holdings number is the one to distrust**, because those are stocks you chose.\n\n"
+                "that flips sign. " + ("" if read_only else
+                                       "**Read against the pooled run below — where a factor's sign flips "
+                                       "between the two, the personal-holdings number is the one to distrust**, "
+                                       "because those are stocks you chose.") + "\n\n"
                 "Caveats, honestly: the universe is **today's** index, so failed companies are missing "
                 "(survivorship bias — it inflates return *levels*, but hits every factor alike, which is why "
                 "comparing factors is still fair). It covers one macro regime. " + analyst_note

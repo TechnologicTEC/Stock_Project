@@ -53,6 +53,21 @@ def live_valuation(user_id: int | None):
 _MARKET_DATA_KEYS = ("FINNHUB_API_KEY", "ALPACA_API_KEY")
 
 
+def _viewer() -> str:
+    """Who is looking, as a cache key: owner, friend or guest, and whether this is
+    a read-only view that may not fetch (engine/cache.is_stored_only).
+
+    The bot page's reads are shared data, but they are not the same for every
+    viewer. A guest on a read-only page computes them without fetching, so a
+    holding can come back without its name or its prices. Cached under one key,
+    that thinner result was handed to the owner for five minutes, and the
+    owner's fetched one to the guest. Every shared read below is keyed by this.
+    """
+    from engine import cache, credentials
+
+    return f"{credentials.fallback_scope()}|{'stored' if cache.is_stored_only() else 'live'}"
+
+
 def _data_access() -> str:
     import hashlib
 
@@ -145,15 +160,20 @@ def _signal_summary(ticker: str, access: str) -> dict:
 # --------------------------------------------------------------------------
 
 @st.cache_data(ttl=_TTL_SECONDS, show_spinner=False)
-def bot_configs() -> list[dict]:
+def _bot_configs(viewer: str) -> list[dict]:
     """Every strategy's control row — the tab list and the slot counts."""
     from engine.bot import journal
 
     return journal.list_configs()
 
 
+def bot_configs() -> list[dict]:
+    """Kept apart by who is looking: see _viewer()."""
+    return _bot_configs(_viewer())
+
+
 @st.cache_data(ttl=_TTL_SECONDS, show_spinner=False)
-def bot_equity_curve(strategy: str) -> list[dict]:
+def _bot_equity_curve(viewer: str, strategy: str) -> list[dict]:
     """One strategy's daily snapshots, oldest first. The bot writes one row a
     day, so a 5-minute TTL is generous."""
     from engine.bot import journal
@@ -161,12 +181,22 @@ def bot_equity_curve(strategy: str) -> list[dict]:
     return journal.equity_curve(strategy)
 
 
+def bot_equity_curve(strategy: str) -> list[dict]:
+    """Kept apart by who is looking: see _viewer()."""
+    return _bot_equity_curve(_viewer(), strategy)
+
+
 @st.cache_data(ttl=_TTL_SECONDS, show_spinner=False)
-def bot_decisions(strategy: str | None, limit: int) -> list[dict]:
+def _bot_decisions(viewer: str, strategy: str | None, limit: int) -> list[dict]:
     """Newest-first journal rows; `strategy=None` spans all of them."""
     from engine.bot import journal
 
     return journal.recent_decisions(strategy, limit)
+
+
+def bot_decisions(strategy: str | None, limit: int) -> list[dict]:
+    """Kept apart by who is looking: see _viewer()."""
+    return _bot_decisions(_viewer(), strategy, limit)
 
 
 def bot_account_view(key_env_prefix: str) -> dict:
@@ -195,7 +225,7 @@ def _bot_account_view(key_env_prefix: str, access: str) -> dict:
 
 
 @st.cache_data(ttl=_TTL_SECONDS, show_spinner=False)
-def bot_leaderboard() -> dict:
+def _bot_leaderboard(viewer: str) -> dict:
     """The ranking the screener strategies trade off (S&P 500, merged with the
     S&P 400 from screener_common.MERGE_FROM).
 
@@ -213,8 +243,13 @@ def bot_leaderboard() -> dict:
         return {"rows": [], "error": str(exc)}
 
 
+def bot_leaderboard() -> dict:
+    """Kept apart by who is looking: see _viewer()."""
+    return _bot_leaderboard(_viewer())
+
+
 @st.cache_data(ttl=_TTL_SECONDS, show_spinner=False)
-def bot_decile_spread() -> dict | None:
+def _bot_decile_spread(viewer: str) -> dict | None:
     """Top-minus-bottom decile return since the last rebalance snapshot."""
     from engine.bot import decile_spread
 
@@ -224,8 +259,13 @@ def bot_decile_spread() -> dict | None:
         return None
 
 
+def bot_decile_spread() -> dict | None:
+    """Kept apart by who is looking: see _viewer()."""
+    return _bot_decile_spread(_viewer())
+
+
 @st.cache_data(ttl=_TTL_SECONDS, show_spinner=False)
-def bot_creator_mentions() -> list[dict]:
+def _bot_creator_mentions(viewer: str) -> list[dict]:
     """The creator mention window the conviction strategy reads, with videos."""
     from engine.bot.strategies import creator_conviction
     from engine import creator_signals
@@ -237,8 +277,13 @@ def bot_creator_mentions() -> list[dict]:
         return []
 
 
+def bot_creator_mentions() -> list[dict]:
+    """Kept apart by who is looking: see _viewer()."""
+    return _bot_creator_mentions(_viewer())
+
+
 @st.cache_data(ttl=_TTL_SECONDS, show_spinner=False)
-def bot_creator_clock_inputs() -> tuple[dict, dict]:
+def _bot_creator_clock_inputs(viewer: str) -> tuple[dict, dict]:
     """(opened, history) for the creator bot's holding clocks — the same inputs
     the strategy reads, so the days left on the page are the days it acts on."""
     from engine.bot.strategies import creator_conviction
@@ -249,8 +294,13 @@ def bot_creator_clock_inputs() -> tuple[dict, dict]:
         return {}, {}
 
 
+def bot_creator_clock_inputs() -> tuple[dict, dict]:
+    """Kept apart by who is looking: see _viewer()."""
+    return _bot_creator_clock_inputs(_viewer())
+
+
 @st.cache_data(ttl=_TTL_SECONDS, show_spinner=False)
-def bot_liquidity_frames(tickers: tuple[str, ...]) -> dict:
+def _bot_liquidity_frames(viewer: str, tickers: tuple[str, ...]) -> dict:
     """Price frames for the creator queue's liquidity check — the same fetch
     the strategy's prepare() makes, so the panel judges what the bot judges.
     Cached, because a name not yet in the price cache is fetched on first read."""
@@ -262,8 +312,13 @@ def bot_liquidity_frames(tickers: tuple[str, ...]) -> dict:
         return {}
 
 
+def bot_liquidity_frames(tickers: tuple[str, ...]) -> dict:
+    """Kept apart by who is looking: see _viewer()."""
+    return _bot_liquidity_frames(_viewer(), tickers)
+
+
 @st.cache_data(ttl=_TTL_SECONDS, show_spinner=False)
-def bot_position_names(tickers: tuple[str, ...]) -> dict[str, str]:
+def _bot_position_names(viewer: str, tickers: tuple[str, ...]) -> dict[str, str]:
     """{TICKER: company name} for a strategy's holdings.
 
     Almost free: the S&P leaderboard and the creator mention table are already
@@ -282,8 +337,13 @@ def bot_position_names(tickers: tuple[str, ...]) -> dict[str, str]:
     )
 
 
+def bot_position_names(tickers: tuple[str, ...]) -> dict[str, str]:
+    """Kept apart by who is looking: see _viewer()."""
+    return _bot_position_names(_viewer(), tickers)
+
+
 @st.cache_data(ttl=_TTL_SECONDS, show_spinner=False)
-def bot_fills(strategy: str) -> list[dict]:
+def _bot_fills(viewer: str, strategy: str) -> list[dict]:
     """Every journalled trade for one strategy, oldest first — the history the
     holding dates and the reconstructed book are both replayed from."""
     from engine.bot import journal
@@ -291,8 +351,13 @@ def bot_fills(strategy: str) -> list[dict]:
     return journal.fills(strategy)
 
 
+def bot_fills(strategy: str) -> list[dict]:
+    """Kept apart by who is looking: see _viewer()."""
+    return _bot_fills(_viewer(), strategy)
+
+
 @st.cache_data(ttl=_TTL_SECONDS, show_spinner=False)
-def bot_reconstructed_book(strategy: str) -> list[dict]:
+def _bot_reconstructed_book(viewer: str, strategy: str) -> list[dict]:
     """The book rebuilt from the journal and priced at the last cached close.
 
     This is what the holdings panel falls back to when the Alpaca keys aren't in
@@ -331,8 +396,13 @@ def bot_reconstructed_book(strategy: str) -> list[dict]:
         return []
 
 
+def bot_reconstructed_book(strategy: str) -> list[dict]:
+    """Kept apart by who is looking: see _viewer()."""
+    return _bot_reconstructed_book(_viewer(), strategy)
+
+
 @st.cache_data(ttl=_TTL_SECONDS, show_spinner=False)
-def bot_sma_frame(ticker: str, lookback_days: int) -> list[dict]:
+def _bot_sma_frame(viewer: str, ticker: str, lookback_days: int) -> list[dict]:
     """Closes plus the two SMAs golden_cross decides on, oldest first.
 
     Computed with the strategy's own `moving_averages`, so the chart cannot
@@ -360,8 +430,13 @@ def bot_sma_frame(ticker: str, lookback_days: int) -> list[dict]:
         return []
 
 
+def bot_sma_frame(ticker: str, lookback_days: int) -> list[dict]:
+    """Kept apart by who is looking: see _viewer()."""
+    return _bot_sma_frame(_viewer(), ticker, lookback_days)
+
+
 @st.cache_data(ttl=_TTL_SECONDS, show_spinner=False)
-def bot_why_held(strategy: str, held: tuple[str, ...], config: dict) -> dict[str, str]:
+def _bot_why_held(viewer: str, strategy: str, held: tuple[str, ...], config: dict) -> dict[str, str]:
     """{TICKER: why the strategy's next run keeps or sells it}, for `held`.
 
     Read through the strategy's own inputs and its own keep/sell rule
@@ -385,6 +460,11 @@ def bot_why_held(strategy: str, held: tuple[str, ...], config: dict) -> dict[str
         extras=extras,
     )
     return strategies.why_held(strategy, ctx)
+
+
+def bot_why_held(strategy: str, held: tuple[str, ...], config: dict) -> dict[str, str]:
+    """Kept apart by who is looking: see _viewer()."""
+    return _bot_why_held(_viewer(), strategy, held, config)
 
 
 def clear() -> None:

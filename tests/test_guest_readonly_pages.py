@@ -388,3 +388,101 @@ def test_an_owners_leaderboard_stays_folded_as_before():
     at = _open(SCREENER)
     board = next(e for e in at.expander if "Leaderboard" in e.label)
     assert board.proto.expanded is False
+
+
+# --------------------------------------------------------------------------
+# The page cache is kept apart by who is looking (Tane, 3 Dec 2026). A guest on
+# a read-only page computes its results without fetching, so they can be
+# thinner than an owner's. Neither may be handed to the other.
+# --------------------------------------------------------------------------
+
+def _become(role: str) -> None:
+    """Set up the engine the way the page gate does for this kind of viewer."""
+    from db import session as db_session
+    from engine import cache
+
+    if role == "guest":
+        auth.apply_login(None)
+        cache.set_stored_only(True)
+    else:
+        email = db_session.BOOTSTRAP_EMAIL if role == "owner" else "friend@example.com"
+        auth.apply_login(email)
+        cache.set_stored_only(False)
+
+
+@pytest.fixture
+def a_friend(monkeypatch):
+    monkeypatch.setenv("FRIEND_EMAILS", "friend@example.com")
+    yield
+    from engine import cache
+
+    cache.set_stored_only(False)
+
+
+def test_every_cached_page_read_is_keyed_by_who_is_looking():
+    import ast
+
+    source = (PAGES.parent / "_cache.py").read_text(encoding="utf-8")
+    unkeyed = []
+    for node in ast.walk(ast.parse(source)):
+        if isinstance(node, ast.FunctionDef) and any("cache_data" in ast.unparse(d) for d in node.decorator_list):
+            if not {a.arg for a in node.args.args} & {"user_id", "access", "viewer"}:
+                unkeyed.append(node.name)
+    assert unkeyed == []
+
+
+def test_a_guest_is_never_handed_the_owners_cached_read_nor_the_owner_a_guests(a_friend, monkeypatch):
+    from app import _cache
+    from engine.bot import journal as bot_journal
+
+    reads = []
+    real = bot_journal.list_configs
+    monkeypatch.setattr(bot_journal, "list_configs", lambda: reads.append(1) or real())
+
+    _become("owner")
+    _cache.bot_configs()
+    assert len(reads) == 1
+    _become("guest")
+    _cache.bot_configs()
+    assert len(reads) == 2                  # read again: the owner's cached answer was not handed over
+    _become("owner")
+    _cache.bot_configs()
+    assert len(reads) == 2                  # the owner still has their own
+    _become("guest")
+    _cache.bot_configs()
+    assert len(reads) == 2                  # and so does the guest
+    _become("friend")
+    _cache.bot_configs()
+    assert len(reads) == 3                  # a friend is a third viewer
+
+
+def test_an_owner_is_not_shown_the_thinner_result_a_guest_computed_without_fetching(monkeypatch):
+    from app import _cache
+    from engine.data_sources import finnhub_client
+
+    fetched = []
+    monkeypatch.setattr(finnhub_client, "get_company_profile",
+                        lambda ticker: fetched.append(ticker) or {"name": "Zed Corp", "ticker": ticker})
+
+    _become("guest")
+    assert _cache.bot_position_names(("ZZZT",)).get("ZZZT") != "Zed Corp"     # nothing stored, nothing fetched
+    assert fetched == []
+    _become("owner")
+    assert _cache.bot_position_names(("ZZZT",)).get("ZZZT") == "Zed Corp"     # the owner's view does fetch
+    assert fetched == ["ZZZT"]
+
+
+def test_a_guest_is_not_pointed_at_a_pooled_run_they_cannot_see(guest, no_outside_calls):
+    _store_validation()
+    text = _text(_open(VALIDATION))
+    assert "pooled run below" not in text
+    assert "ranks names **against each other on each date**" in text
+
+
+def test_an_owner_still_reads_the_index_result_against_the_pooled_run():
+    from engine import portfolio
+
+    portfolio.add_holding("AAPL", 10, 150.0, date(2022, 1, 1))
+    _store_validation()
+    text = _text(_open(VALIDATION))
+    assert "Unlike the pooled run below" in text and "Read against the pooled run below" in text
