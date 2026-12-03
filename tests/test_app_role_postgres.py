@@ -233,3 +233,18 @@ def test_the_snapshot_job_reads_everything_as_the_role_and_cannot_write(as_app, 
     assert manifest["files"]["fundamentals/2026-12-06.parquet"]["rows"] == 3
     assert manifest["files"]["leaderboard/2026-12-06.parquet"]["rows"] == 900
     assert "runs/2026-12-06.json" in store.list_files()
+
+
+def test_the_snapshot_job_stops_when_it_is_not_the_least_privilege_role(pg_db):
+    """Handed the owner's address by mistake, the snapshot job must refuse before
+    it reads anything: the owner bypasses row-level security."""
+    from engine import snapshot
+
+    owner_url, _ = pg_db
+    owner = create_engine(db_session._name_the_postgres_driver(owner_url))
+    try:
+        with pytest.raises(snapshot.SnapshotError, match=f"not as {ROLE}"):
+            with snapshot.read_only(owner):
+                pass
+    finally:
+        owner.dispose()

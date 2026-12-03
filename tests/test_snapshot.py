@@ -111,6 +111,7 @@ def test_one_dated_file_per_thing_and_a_manifest_that_counts_them(tmp_path):
                          "sha256": hashlib.sha256(data).hexdigest()}
     assert manifest["files"]["leaderboard/2026-12-06.parquet"]["rows"] == 900
     assert manifest["files"]["recommendations/2026-12-06.parquet"]["rows"] == 6      # 3 names x 2 months
+    assert manifest["complete"] is True and manifest["skipped"] == []
 
 
 def test_each_score_keeps_its_six_factor_scores_its_as_of_time_and_the_code_that_made_it(tmp_path):
@@ -162,7 +163,8 @@ def test_headlines_keep_their_web_address_and_a_later_run_holds_only_the_new_one
     _seed(headlines=6)
     store = snapshot.FolderStore(tmp_path)
     first = _take(store)
-    assert first["headlines"] == {"after_id": None, "max_id": 6, "days_since_last_run": None, "rows_per_day": None}
+    assert first["headlines"] == {"saved": True, "after_id": None, "max_id": 6, "days_since_last_saved": None,
+                                  "rows_per_day": None}
     assert _table(store, "headlines/2026-12-06.parquet")[0] == {
         "id": 1, "ticker": "AAPL", "headline": "Headline 0", "source": "Reuters",
         "url": "https://example.test/story/0", "published_at": "2026-12-01T00:00:00", "sentiment_score": 0.25}
@@ -170,7 +172,8 @@ def test_headlines_keep_their_web_address_and_a_later_run_holds_only_the_new_one
     _add_headlines(8, start=6)
     later = _take(store, now=datetime(2026, 12, 9, 15, 30))
     assert [r["id"] for r in _table(store, "headlines/2026-12-09.parquet")] == list(range(7, 15))
-    assert later["headlines"] == {"after_id": 6, "max_id": 14, "days_since_last_run": 3, "rows_per_day": 8 / 3}
+    assert later["headlines"] == {"saved": True, "after_id": 6, "max_id": 14, "days_since_last_saved": 3,
+                                  "rows_per_day": 8 / 3}
     assert later["previous_run"] == "2026-12-06"
 
 
@@ -212,45 +215,101 @@ def test_a_folder_store_refuses_to_overwrite_a_file(tmp_path):
 
 
 # --------------------------------------------------------------------------
-# It fails loudly.
+# It fails loudly, and saves what passed. A file that fails a check is not
+# written and the run is not complete, but the files that passed are kept: one
+# empty pull must not cost that week's leaderboards. The manifest says what was
+# skipped and why.
 # --------------------------------------------------------------------------
 
-@pytest.mark.parametrize("missing", ["leaderboard", "recommendations", "profiles", "headlines", "fundamentals", "validation"])
-def test_an_empty_file_fails_the_run_and_writes_nothing(tmp_path, missing):
+def _others(missing: str) -> list[str]:
+    things = ("leaderboard", "members", "recommendations", "profiles", "headlines", "fundamentals", "validation")
+    return sorted(f"{t}/2026-12-06.parquet" for t in things if t != missing)
+
+
+@pytest.mark.parametrize("missing", ["recommendations", "profiles", "headlines", "fundamentals", "validation"])
+def test_an_empty_file_is_skipped_with_its_reason_and_the_rest_is_saved(tmp_path, missing):
     _seed(skip=(missing,))
     store = snapshot.FolderStore(tmp_path)
-    with pytest.raises(snapshot.SnapshotError, match=f"{missing}: 0 rows"):
-        _take(store)
-    assert store.list_files() == []
+    manifest = _take(store)
+
+    assert manifest["complete"] is False
+    assert manifest["skipped"] == [{"file": f"{missing}/2026-12-06.parquet", "reason": "0 rows"}]
+    assert sorted(manifest["files"]) == _others(missing)
+    assert sorted(store.list_files()) == sorted(_others(missing) + ["runs/2026-12-06.json"])
+    assert json.loads(store.read("runs/2026-12-06.json")) == manifest      # the manifest records the skip
 
 
-def test_a_leaderboard_under_ninety_percent_of_its_index_fails_the_run(tmp_path):
+def test_no_leaderboard_at_all_is_skipped_for_each_index_and_the_rest_is_saved(tmp_path):
+    _seed(skip=("leaderboard",))
+    store = snapshot.FolderStore(tmp_path)
+    manifest = _take(store)
+    assert sorted(manifest["skipped"], key=lambda e: e["part"]) == [
+        {"file": "leaderboard/2026-12-06.parquet", "part": "sp400", "reason": "no leaderboard in the database"},
+        {"file": "leaderboard/2026-12-06.parquet", "part": "sp500", "reason": "no leaderboard in the database"}]
+    assert sorted(manifest["files"]) == _others("leaderboard") and manifest["leaderboards"] == {}
+
+
+def test_a_leaderboard_under_ninety_percent_of_its_index_is_left_out_and_the_other_index_is_saved(tmp_path):
     thin = list(universe.tickers("sp500"))[:449]                 # 449 of 500 is 89.8%
     _seed(leaderboards={"sp500": _leaderboard("sp500", names=thin), "sp400": _leaderboard("sp400")})
     store = snapshot.FolderStore(tmp_path)
-    with pytest.raises(snapshot.SnapshotError, match="sp500 leaderboard has 449 of 500"):
-        _take(store)
-    assert store.list_files() == []
+    manifest = _take(store)
+
+    assert manifest["complete"] is False
+    assert manifest["skipped"] == [{"file": "leaderboard/2026-12-06.parquet", "part": "sp500",
+                                    "reason": "449 of 500 names (89.8%), under 90%"}]
+    rows = _table(store, "leaderboard/2026-12-06.parquet")
+    assert {r["universe"] for r in rows} == {"sp400"} and len(rows) == 400
+    assert list(manifest["leaderboards"]) == ["sp400"]
 
 
-def test_a_missing_leaderboard_fails_the_run(tmp_path):
+def test_a_missing_leaderboard_is_reported_and_the_one_that_is_there_is_saved(tmp_path):
     _seed(leaderboards={"sp500": _leaderboard("sp500")})
-    with pytest.raises(snapshot.SnapshotError, match="no sp400 leaderboard"):
-        _take(snapshot.FolderStore(tmp_path))
+    store = snapshot.FolderStore(tmp_path)
+    manifest = _take(store)
+    assert manifest["skipped"] == [{"file": "leaderboard/2026-12-06.parquet", "part": "sp400",
+                                    "reason": "no leaderboard in the database"}]
+    assert manifest["files"]["leaderboard/2026-12-06.parquet"]["rows"] == 500
 
 
-def test_row_counts_well_below_the_last_runs_fail_the_run(tmp_path):
+def _drop_profiles(*tickers):
+    with db_session.get_session() as s:
+        for t in tickers:
+            s.delete(s.get(ApiCache, f"profile:{t}"))
+
+
+def test_a_row_count_under_half_is_compared_with_the_last_saved_file_of_that_kind(tmp_path):
     _seed(tickers=("AAPL", "MSFT", "KO", "PEP", "JNJ"))
     store = snapshot.FolderStore(tmp_path)
     _take(store)
-    with db_session.get_session() as s:                         # three of five profiles vanish: 40% of last time
-        for t in ("KO", "PEP", "JNJ"):
-            s.delete(s.get(ApiCache, f"profile:{t}"))
+    _drop_profiles("KO", "PEP", "JNJ")                           # three of five profiles vanish: 40% of last time
     _add_headlines(8, start=6)
 
-    with pytest.raises(snapshot.SnapshotError, match=r"profiles: 2 rows, under half of the last run's 5"):
-        _take(store, now=datetime(2026, 12, 9, 15, 30))
-    assert not any("2026-12-09" in p for p in store.list_files())
+    second = _take(store, now=datetime(2026, 12, 9, 15, 30))
+    assert second["skipped"] == [{"file": "profiles/2026-12-09.parquet",
+                                  "reason": "2 rows, under half of the last saved file's 5 (2026-12-06)"}]
+    assert "profiles/2026-12-09.parquet" not in store.list_files()
+    assert "recommendations/2026-12-09.parquet" in store.list_files()
+
+    # The next run is still measured against 6 Dec, the last profiles file that was SAVED,
+    # not against the run that was skipped.
+    _add_headlines(8, start=14)
+    third = _take(store, now=datetime(2026, 12, 13, 15, 30))
+    assert third["skipped"] == [{"file": "profiles/2026-12-13.parquet",
+                                 "reason": "2 rows, under half of the last saved file's 5 (2026-12-06)"}]
+
+
+def test_a_real_drop_can_be_accepted_for_one_run_by_naming_the_thing(tmp_path):
+    _seed(tickers=("AAPL", "MSFT", "KO", "PEP", "JNJ"))
+    store = snapshot.FolderStore(tmp_path)
+    _take(store)
+    _drop_profiles("KO", "PEP", "JNJ")
+    _add_headlines(8, start=6)
+    with db_session.get_engine().connect() as conn:
+        manifest = snapshot.take_snapshot(conn, store, now=datetime(2026, 12, 9, 15, 30), code_commit="x",
+                                          allow_smaller={"profiles"})
+    assert manifest["complete"] is True and manifest["files"]["profiles/2026-12-09.parquet"]["rows"] == 2
+    assert manifest["smaller_counts_accepted_for"] == ["profiles"]
 
 
 def test_headlines_are_compared_per_day_because_the_first_file_holds_the_whole_table(tmp_path):
@@ -259,11 +318,51 @@ def test_headlines_are_compared_per_day_because_the_first_file_holds_the_whole_t
     _take(store)
     _add_headlines(90, start=600)                               # 30 a day over 3 days: far under 600, and fine
     second = _take(store, now=datetime(2026, 12, 9, 15, 30))
-    assert second["headlines"]["rows_per_day"] == 30
+    assert second["headlines"]["rows_per_day"] == 30 and second["complete"] is True
 
     _add_headlines(40, start=690)                               # 10 a day over 4 days: a third of last time's rate
-    with pytest.raises(snapshot.SnapshotError, match="headlines: 10.0 rows a day, under half of the last run's 30.0"):
-        _take(store, now=datetime(2026, 12, 13, 15, 30))
+    third = _take(store, now=datetime(2026, 12, 13, 15, 30))
+    assert third["skipped"] == [{"file": "headlines/2026-12-13.parquet",
+                                 "reason": "10.0 rows a day, under half of the last saved file's 30.0 (2026-12-09)"}]
+
+
+def test_the_headlines_watermark_only_moves_when_a_headlines_file_is_saved(tmp_path):
+    _seed(headlines=6)
+    store = snapshot.FolderStore(tmp_path)
+    assert _take(store)["headlines"]["max_id"] == 6
+
+    # 9 Dec: no new headline at all. The headlines file is skipped; everything else is saved.
+    second = _take(store, now=datetime(2026, 12, 9, 15, 30))
+    assert second["skipped"] == [{"file": "headlines/2026-12-09.parquet", "reason": "0 rows"}]
+    assert second["headlines"] == {"saved": False, "after_id": 6, "max_id": None, "days_since_last_saved": 3,
+                                   "rows_per_day": None}
+    assert "headlines/2026-12-09.parquet" not in store.list_files()
+
+    # 13 Dec: eight have arrived. The run starts after id 6, the last id that was SAVED, so none is lost,
+    # and its rate is measured over the 7 days since that file.
+    _add_headlines(8, start=6)
+    third = _take(store, now=datetime(2026, 12, 13, 15, 30))
+    assert [r["id"] for r in _table(store, "headlines/2026-12-13.parquet")] == list(range(7, 15))
+    assert third["headlines"] == {"saved": True, "after_id": 6, "max_id": 14, "days_since_last_saved": 7,
+                                  "rows_per_day": 8 / 7}
+    assert third["complete"] is True and third["previous_run"] == "2026-12-09"
+
+
+def test_headlines_skipped_for_a_low_rate_are_picked_up_by_the_next_run(tmp_path):
+    _seed(headlines=600)
+    store = snapshot.FolderStore(tmp_path)
+    _take(store)
+    _add_headlines(90, start=600)
+    _take(store, now=datetime(2026, 12, 9, 15, 30))             # saved: ids 601-690, 30 a day
+    _add_headlines(40, start=690)
+    skipped = _take(store, now=datetime(2026, 12, 13, 15, 30))  # 10 a day: skipped, ids 691-730 not saved
+    assert skipped["headlines"]["saved"] is False
+
+    _add_headlines(200, start=730)
+    later = _take(store, now=datetime(2026, 12, 16, 15, 30))    # 240 rows over the 7 days since 9 Dec: 34 a day
+    ids = [r["id"] for r in _table(store, "headlines/2026-12-16.parquet")]
+    assert (ids[0], ids[-1], len(ids)) == (691, 930, 240)
+    assert later["headlines"]["after_id"] == 690
 
 
 class _LossyStore(snapshot.FolderStore):
@@ -362,6 +461,24 @@ def test_the_read_only_connection_reads_and_is_closed_afterwards():
     assert conn.closed
 
 
+def test_the_startup_check_passes_only_for_the_least_privilege_role_in_a_read_only_transaction():
+    check = snapshot.require_least_privilege
+    check("copilot_app", bypasses_row_security=False, read_only="on", expected_role="copilot_app")   # no error
+    with pytest.raises(snapshot.SnapshotError, match="connected as postgres, not as copilot_app"):
+        check("postgres", bypasses_row_security=True, read_only="on", expected_role="copilot_app")
+    with pytest.raises(snapshot.SnapshotError, match="copilot_app can bypass row-level security"):
+        check("copilot_app", bypasses_row_security=True, read_only="on", expected_role="copilot_app")
+    with pytest.raises(snapshot.SnapshotError, match="the transaction is not read-only"):
+        check("copilot_app", bypasses_row_security=False, read_only="off", expected_role="copilot_app")
+
+
+def test_the_expected_role_is_the_one_the_setup_script_makes(monkeypatch):
+    monkeypatch.delenv("APP_DB_ROLE", raising=False)
+    assert snapshot.expected_role() == _script("setup_app_role").ROLE == "copilot_app"
+    monkeypatch.setenv("APP_DB_ROLE", "another_role")
+    assert snapshot.expected_role() == "another_role"
+
+
 def test_the_leaderboard_bar_is_the_bots_own():
     from engine.bot.strategies import screener_common
     assert snapshot.MIN_LEADERBOARD_COVERAGE == screener_common.MIN_MERGE_COVERAGE
@@ -389,7 +506,7 @@ def job(monkeypatch):
     module = _script("snapshot_data")
     monkeypatch.setattr(module, "configure", lambda: None)      # the test database is already set up
     monkeypatch.setattr(module, "utcnow", lambda: NOW)
-    for name in ("SNAPSHOT_FOLDER", "SNAPSHOT_DATASET", "HF_SNAPSHOT_TOKEN", "GITHUB_SHA"):
+    for name in ("SNAPSHOT_FOLDER", "SNAPSHOT_DATASET", "HF_SNAPSHOT_TOKEN", "GITHUB_SHA", "SNAPSHOT_ALLOW_SMALLER"):
         monkeypatch.delenv(name, raising=False)
     return module
 
@@ -404,12 +521,36 @@ def test_the_job_prints_what_it_wrote_and_exits_zero(job, tmp_path, monkeypatch,
     assert json.loads((tmp_path / "runs" / "2026-12-06.json").read_text())["snapshot_code_commit"] == "0123abc"
 
 
-def test_the_job_exits_non_zero_and_says_why_when_the_snapshot_fails(job, tmp_path, monkeypatch, capsys):
+def test_the_job_goes_red_and_says_what_was_skipped_but_keeps_what_passed(job, tmp_path, monkeypatch, capsys):
     _seed(skip=("profiles",))
     monkeypatch.setenv("SNAPSHOT_FOLDER", str(tmp_path))
     assert job.main() == 1
-    assert "SNAPSHOT FAILED: profiles: 0 rows" in capsys.readouterr().out
-    assert list(tmp_path.iterdir()) == []
+    out = capsys.readouterr().out
+    assert "SNAPSHOT FAILED: 1 of 7 files was not saved" in out
+    assert "NOT SAVED profiles/2026-12-06.parquet: 0 rows" in out
+    assert (tmp_path / "leaderboard" / "2026-12-06.parquet").is_file()
+    assert json.loads((tmp_path / "runs" / "2026-12-06.json").read_text())["complete"] is False
+
+
+def test_a_second_run_on_a_day_that_was_not_complete_stays_red(job, tmp_path, monkeypatch, capsys):
+    _seed(skip=("profiles",))
+    monkeypatch.setenv("SNAPSHOT_FOLDER", str(tmp_path))
+    assert job.main() == 1 and job.main() == 1
+    out = capsys.readouterr().out
+    assert "already taken" in out and out.count("NOT SAVED profiles/2026-12-06.parquet: 0 rows") == 2
+
+
+def test_the_job_passes_on_the_things_whose_smaller_count_is_accepted(job, tmp_path, monkeypatch):
+    _seed(tickers=("AAPL", "MSFT", "KO", "PEP", "JNJ"))
+    monkeypatch.setenv("SNAPSHOT_FOLDER", str(tmp_path))
+    assert job.main() == 0
+    _drop_profiles("KO", "PEP", "JNJ")
+    _add_headlines(8, start=6)
+    monkeypatch.setattr(job, "utcnow", lambda: datetime(2026, 12, 9, 15, 30))
+    monkeypatch.setenv("SNAPSHOT_ALLOW_SMALLER", "profiles, validation")
+    assert job.main() == 0
+    assert json.loads((tmp_path / "runs" / "2026-12-09.json").read_text())["smaller_counts_accepted_for"] == [
+        "profiles", "validation"]
 
 
 def test_a_second_run_the_same_day_says_so_and_exits_zero(job, tmp_path, monkeypatch, capsys):

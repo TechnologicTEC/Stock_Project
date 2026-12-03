@@ -22,10 +22,17 @@ What one snapshot holds (all dates and times are UTC):
 
 The rules it keeps:
 
-- It only reads the database. Every statement is a SELECT.
+- It only reads the database. Every statement is a SELECT. Before the first
+  read it checks that it is connected as the least-privilege role, in a
+  transaction the database has made read-only, and stops if either is not so.
 - A file is never overwritten. A date that already has a manifest is done.
-- It fails loudly, before writing anything: on an empty file, on a leaderboard
-  under 90% of its index, and on a row count under half of the last run's.
+- It fails loudly and saves what passed. A file fails when it is empty, when a
+  leaderboard is under 90% of its index, or when a row count is under half of
+  the last SAVED file of that kind. A failed file is not written and the run is
+  not complete, but the files that passed are written: one empty pull must not
+  cost that week's leaderboards. The manifest lists every skipped file and why.
+- Headlines are picked up from the last headlines file that was saved, so a
+  skipped run loses none.
 - After writing, it reads every file back from the store and compares it with
   what it wrote. Only then is the manifest written, and read back too. A date
   with files but no manifest is a run that did not finish.
@@ -170,18 +177,46 @@ def _entry(data: bytes, rows: int) -> dict:
 # Reading the database. SELECT only.
 # --------------------------------------------------------------------------
 
+def expected_role() -> str:
+    """The least-privilege role the jobs connect as (scripts/setup_app_role.py
+    makes it, under the same APP_DB_ROLE setting)."""
+    return (os.environ.get("APP_DB_ROLE") or "").strip() or "copilot_app"
+
+
+def require_least_privilege(who: str, *, bypasses_row_security: bool, read_only: str, expected_role: str) -> None:
+    """Stop the run unless it is connected as the least-privilege role, that role
+    cannot bypass row-level security, and the transaction is read-only."""
+    stopped = "The run was stopped before anything was read."
+    if who != expected_role:
+        raise SnapshotError(f"connected as {who}, not as {expected_role}. {stopped}")
+    if bypasses_row_security:
+        raise SnapshotError(f"{who} can bypass row-level security, so it is not the least-privilege role. {stopped}")
+    if read_only != "on":
+        raise SnapshotError(f"the transaction is not read-only. {stopped}")
+
+
 @contextmanager
 def read_only(engine):
-    """A connection that cannot write. On Postgres the transaction is made READ
-    ONLY at the database and that is checked, the same way scripts/
-    check_app_role.py does it; SQLite (tests, a local run) has no such switch.
-    Rolled back and closed on the way out, so nothing is left open."""
+    """A connection that cannot write, checked before it is handed over.
+
+    On Postgres the transaction is made READ ONLY at the database, the same way
+    scripts/check_app_role.py does it, and then three things are asserted
+    (`require_least_privilege`): the role is the least-privilege one, it cannot
+    bypass row-level security, and the transaction really is read-only. If any
+    is not so, the run stops there.
+
+    SQLite (the tests, a trial on a local file) has no roles and no such switch,
+    so nothing can be asserted on it. Rolled back and closed on the way out, so
+    nothing is left open."""
     conn = engine.connect()
     try:
         if engine.dialect.name == "postgresql":
             conn.execute(text("SET TRANSACTION READ ONLY"))
-            if conn.execute(text("show transaction_read_only")).scalar() != "on":
-                raise SnapshotError("the database did not make the transaction read-only")
+            who, bypasses = conn.execute(text(
+                "select current_user, rolbypassrls or rolsuper from pg_roles where rolname = current_user")).one()
+            state = conn.execute(text("show transaction_read_only")).scalar()
+            require_least_privilege(who, bypasses_row_security=bool(bypasses), read_only=state,
+                                    expected_role=expected_role())
         yield conn
     finally:
         conn.rollback()
@@ -298,34 +333,68 @@ def _manifest_path(day: date) -> str:
     return f"runs/{day.isoformat()}.json"
 
 
-def _last_run(files: list[str], before: date, store) -> dict | None:
-    days = []
-    for path in files:
-        if not path.startswith("runs/"):
-            continue
-        try:
-            days.append(date.fromisoformat(path[len("runs/"):-len(".json")] if path.endswith(".json") else ""))
-        except ValueError:
-            raise SnapshotError(f"{path}: not a dated run manifest. Nothing was written: look at it first.") from None
-    earlier = sorted(d for d in days if d < before)
-    return json.loads(store.read(_manifest_path(earlier[-1]))) if earlier else None
+def _file(thing: str, day) -> str:
+    return f"{thing}/{day if isinstance(day, str) else day.isoformat()}.parquet"
 
 
-def take_snapshot(conn, store, *, now: datetime, code_commit: str | None) -> dict:
+class _History:
+    """The manifests of earlier dates, newest first, read from the store only as
+    far back as a question needs."""
+
+    def __init__(self, files: list[str], before: date, store) -> None:
+        days = []
+        for path in files:
+            if not path.startswith("runs/"):
+                continue
+            try:
+                days.append(date.fromisoformat(path[len("runs/"):-len(".json")] if path.endswith(".json") else ""))
+            except ValueError:
+                raise SnapshotError(f"{path}: not a dated run manifest. Nothing was written: look at it first.") from None
+        self._days = sorted((d for d in days if d < before), reverse=True)
+        self._store, self._read = store, []
+
+    def __iter__(self):
+        for i, day in enumerate(self._days):
+            if i == len(self._read):
+                self._read.append(json.loads(self._store.read(_manifest_path(day))))
+            yield self._read[i]
+
+    def newest(self) -> dict | None:
+        return next(iter(self), None)
+
+    def last_saved(self, thing: str, also=lambda manifest: True) -> dict | None:
+        """The newest earlier run that SAVED a file of this kind. A run that
+        skipped it does not count, so a check is never measured against a miss."""
+        return next((m for m in self if _file(thing, m["snapshot_date"]) in m["files"] and also(m)), None)
+
+
+def take_snapshot(conn, store, *, now: datetime, code_commit: str | None,
+                  allow_smaller: frozenset[str] | set[str] = frozenset()) -> dict:
     """Take the snapshot dated `now.date()` (UTC) and return its manifest.
 
-    conn         a database connection; only SELECTs are sent on it
-    store        where the files go (FolderStore or HubStore)
-    code_commit  the commit of the code taking the snapshot
+    conn           a database connection; only SELECTs are sent on it
+    store          where the files go (FolderStore or HubStore)
+    code_commit    the commit of the code taking the snapshot
+    allow_smaller  things whose "under half of the last saved file" check is
+                   waived for this run, for a count that has really fallen
 
-    Raises SnapshotError, having written no manifest, if anything is wrong.
+    A file that fails a check is left out and named in `manifest["skipped"]`
+    with the reason; the rest are written and `manifest["complete"]` is False.
+    Raises SnapshotError, having written no manifest, when the store itself
+    cannot be trusted: a file read back differs, or one already there cannot be
+    read.
     """
+    unknown = sorted(set(allow_smaller) - set(THINGS))
+    if unknown:
+        raise SnapshotError(f"no such thing to accept a smaller count for: {', '.join(unknown)}")
     today = now.date()
     existing = store.list_files()
     if _manifest_path(today) in existing:
         return {**json.loads(store.read(_manifest_path(today))), "already_done": True}
-    previous = _last_run(existing, today, store)
-    after_id = previous["headlines"]["max_id"] if previous else None
+    history = _History(existing, today, store)
+    newest = history.newest()
+    last_headlines = history.last_saved("headlines")
+    after_id = last_headlines["headlines"]["max_id"] if last_headlines else None
 
     leaderboard, boards = _leaderboards(conn)
     recommendations, reco_coverage = _recommendations(conn)
@@ -335,39 +404,65 @@ def take_snapshot(conn, store, *, now: datetime, code_commit: str | None) -> dic
             "profiles": profiles, "headlines": _headlines(conn, after_id),
             "fundamentals": fundamentals, "validation": _validation(conn)}
 
-    # ---- checks, before anything is written
-    for thing in THINGS:
-        if not rows[thing]:
-            raise SnapshotError(f"{thing}: 0 rows. Nothing was written.")
+    # ---- checks. A file that fails is skipped with its reason; the rest go on.
+    skipped: list[dict] = []
+
+    def skip(thing: str, reason: str, part: str | None = None) -> None:
+        skipped.append({"file": _file(thing, today), **({"part": part} if part else {}), "reason": reason})
+
+    def too_small(count, last: dict | None, last_count, thing: str, unit: str = "rows") -> str | None:
+        """The reason, if `count` is under half of the last saved file's."""
+        if last is None or not last_count or thing in allow_smaller or count >= MIN_SHARE_OF_LAST_RUN * last_count:
+            return None
+        shown = (f"{count:.1f}", f"{last_count:.1f}") if isinstance(count, float) else (count, last_count)
+        return f"{shown[0]} {unit}, under half of the last saved file's {shown[1]} ({last['snapshot_date']})"
+
+    # The leaderboard file is judged one index at a time: a thin S&P 400 screen
+    # must not cost the S&P 500's ranking.
+    good_boards = {}
     for uni in universe.UNIVERSES:
         if uni not in boards:
-            raise SnapshotError(f"no {uni} leaderboard in the database. Nothing was written.")
+            skip("leaderboard", "no leaderboard in the database", uni)
+            continue
         have, want = boards[uni]["rows"], boards[uni]["index_names"]
         if have < MIN_LEADERBOARD_COVERAGE * want:
-            raise SnapshotError(f"{uni} leaderboard has {have} of {want} names ({have / want:.1%}), under "
-                                f"{MIN_LEADERBOARD_COVERAGE:.0%}. Nothing was written.")
-    days = (today - date.fromisoformat(previous["snapshot_date"])).days if previous else None
+            skip("leaderboard", f"{have} of {want} names ({have / want:.1%}), under {MIN_LEADERBOARD_COVERAGE:.0%}", uni)
+            continue
+        last = history.last_saved("leaderboard", lambda m, uni=uni: uni in m.get("leaderboards", {}))
+        reason = too_small(have, last, last["leaderboards"][uni]["rows"] if last else None, "leaderboard")
+        if reason:
+            skip("leaderboard", reason, uni)
+            continue
+        good_boards[uni] = boards[uni]
+    rows["leaderboard"] = [r for r in leaderboard if r["universe"] in good_boards]
+
+    days = (today - date.fromisoformat(last_headlines["snapshot_date"])).days if last_headlines else None
     per_day = len(rows["headlines"]) / days if days else None
-    if previous:
-        was = previous["snapshot_date"]
-        for thing in THINGS:
-            if thing == "headlines":
-                continue
-            before = previous["files"].get(f"{thing}/{was}.parquet")
-            if before is None:                     # a thing added since the last run: nothing to compare with
-                continue
-            last = before["rows"]
-            if len(rows[thing]) < MIN_SHARE_OF_LAST_RUN * last:
-                raise SnapshotError(f"{thing}: {len(rows[thing])} rows, under half of the last run's {last}. "
-                                    "Nothing was written.")
-        last_rate = previous["headlines"]["rows_per_day"]
-        if last_rate and per_day is not None and per_day < MIN_SHARE_OF_LAST_RUN * last_rate:
-            raise SnapshotError(f"headlines: {per_day:.1f} rows a day, under half of the last run's {last_rate:.1f}. "
-                                "Nothing was written.")
+    to_write = {}
+    for thing in THINGS:
+        count = len(rows[thing])
+        if thing == "leaderboard":
+            if count:                                # its failures are already listed, index by index
+                to_write[thing] = rows[thing]
+            continue
+        if not count:
+            skip(thing, "0 rows")
+            continue
+        if thing == "headlines":
+            last_rate = last_headlines["headlines"]["rows_per_day"] if last_headlines else None
+            reason = too_small(per_day, last_headlines, last_rate, thing, "rows a day") if per_day is not None else None
+        else:
+            last = history.last_saved(thing)
+            reason = too_small(count, last, last["files"][_file(thing, last["snapshot_date"])]["rows"] if last else None,
+                               thing)
+        if reason:
+            skip(thing, reason)
+            continue
+        to_write[thing] = rows[thing]
 
     # ---- files: anything already there from a run that did not finish is kept, never overwritten
-    data = {f"{thing}/{today.isoformat()}.parquet": to_parquet(rows[thing]) for thing in THINGS}
-    expected = {f"{thing}/{today.isoformat()}.parquet": len(rows[thing]) for thing in THINGS}
+    data = {_file(thing, today): to_parquet(found) for thing, found in to_write.items()}
+    expected = {_file(thing, today): len(found) for thing, found in to_write.items()}
     files, kept = {}, []
     for path in data:
         if path in existing:
@@ -388,25 +483,32 @@ def take_snapshot(conn, store, *, now: datetime, code_commit: str | None) -> dic
             raise SnapshotError(f"{path}: read back differs from what was written. No manifest was written.")
         files[path] = _entry(blob, expected[path])
 
-    # The next run starts after `max_id`. It has to be the last id in the file
-    # that is stored: a kept file from an earlier attempt today holds fewer
-    # headlines than the database has now, and those must not be skipped.
-    headlines_path = f"headlines/{today.isoformat()}.parquet"
-    max_id = max(r["id"] for r in rows["headlines"])
-    if headlines_path in kept:
-        stored = _table(store.read(headlines_path))
-        max_id = max(stored.column("id").to_pylist())
-        per_day = stored.num_rows / days if days else None
+    # The next run starts after `max_id`, so it only moves when a headlines file
+    # is saved, and it is the last id in the file that is STORED: a file kept
+    # from an earlier attempt today holds fewer headlines than the database has
+    # now, and those must not be skipped.
+    headlines_path = _file("headlines", today)
+    headlines = {"saved": headlines_path in files, "after_id": after_id, "max_id": None,
+                 "days_since_last_saved": days, "rows_per_day": None}
+    if headlines["saved"]:
+        headlines["max_id"], headlines["rows_per_day"] = max(r["id"] for r in rows["headlines"]), per_day
+        if headlines_path in kept:
+            stored = _table(store.read(headlines_path))
+            headlines["max_id"] = max(stored.column("id").to_pylist())
+            headlines["rows_per_day"] = stored.num_rows / days if days else None
 
     manifest = {
         "snapshot_date": today.isoformat(), "taken_at_utc": now.isoformat(timespec="seconds"),
-        "snapshot_code_commit": code_commit, "previous_run": previous["snapshot_date"] if previous else None,
-        "leaderboards": boards, "members": {uni: len(universe.tickers(uni)) for uni in universe.UNIVERSES},
-        "headlines": {"after_id": after_id, "max_id": max_id, "days_since_last_run": days, "rows_per_day": per_day},
+        "snapshot_code_commit": code_commit, "previous_run": newest["snapshot_date"] if newest else None,
+        "complete": not skipped, "skipped": skipped,
+        "leaderboards": good_boards, "members": {uni: len(universe.tickers(uni)) for uni in universe.UNIVERSES},
+        "headlines": headlines,
         "coverage": {"fundamentals": fundamentals_coverage, "recommendations": reco_coverage,
                      "profiles": profile_coverage},
         "files": {path: files[path] for path in data},
     }
+    if allow_smaller:
+        manifest["smaller_counts_accepted_for"] = sorted(allow_smaller)
     if kept:
         manifest["kept_from_a_run_that_did_not_finish"] = kept
     encoded = json.dumps(manifest, indent=1, sort_keys=True).encode("utf-8")
