@@ -22,26 +22,32 @@ Tane's confirmation), and the one-time 2016-2021 test (report, Section 8).
 
 | Branch | At | What |
 |---|---|---|
-| `research/phase-0` | one cleaned commit | The research work and the report, squashed for pushing on 3 Dec. **The full history is the local tag `research/phase-0-archive`, which is never pushed** |
-| `main` | five merges past `8e2ae4a`, not pushed | **The main folder is on `main` and stays there** |
+| `research/phase-0` | merged into `main` on 3 Dec | The research work and the report. It was squashed for publication first. **The full history is the local tag `research/phase-0-archive`, which is never pushed** |
+| `main` | holds everything, research included | **The main folder is on `main` and stays there.** Tane does every push |
 
-**All eight production branches are merged into `main` (3 Dec), not pushed:**
-`test-broker-keys`, `harness-guard`, `lean-lock`, `spy-line-note`,
-`pre-push-hook`, `snapshot-job`, `track-record-note`, `guest-readonly-pages`,
-then a small docs branch. The suite passed after each (1,901 passed, 12
-skipped at the end; 1,913 tests in all).
+**Everything is on `main` (3 Dec 2026).** The eight production branches
+(`test-broker-keys`, `harness-guard`, `lean-lock`, `spy-line-note`,
+`pre-push-hook`, `snapshot-job`, `track-record-note`,
+`guest-readonly-pages`) were merged and Tane pushed them to GitHub and to
+the website. `research/phase-0` was merged after that, on his word. The suite
+passed after every merge: 2,176 passed, 15 skipped at the end (2,191 tests).
 
-**Waiting on Tane:** `git push origin main`; the snapshot job's timer entries
-and one manual run; the monthly copy's scheduled task; and `git push space
-main` before 1 Jan 2027, 5:00pm NZ, so the lean lock is on the website
-before the next monthly validation.
+**Live since 3 Dec:** the snapshot job (first real run 10:14pm NZ; timers in
+place; first timed run Monday 7 Dec, 4:30am NZ), the monthly copy to Tane's
+personal OneDrive (a Windows scheduled task), the lean lock, the guest
+pages, the track-record wording, the SPY note and the bot guard.
 
-**Working copies.** Tane uses the main folder for his own local runs. Every
-branch but `main` lives in its own working copy under `.claude/worktrees/`
-(ignored by git): one per branch above, plus `research-phase-0`. Do not
-switch the main folder's branch. The copies have no `.env`. The research raw
-data (`research/data/raw/`) exists only in the main folder; the number check
-needs two small parts of it, copied into the research copy by hand.
+**Still open, small:** the first timed snapshot run on Monday 7 Dec proves
+the GitHub secret holds the write token (a same-day manual run wrote
+nothing); the snapshot job is not yet in the daily log check.
+
+**Working copies.** Tane uses the main folder for his own local runs. Do not
+switch its branch. Do branch work in a working copy under
+`.claude/worktrees/` (ignored by git). A working copy has no `.env`, so
+anything run there falls back to an empty local database: run things that
+need the real settings from the main folder. The research raw data
+(`research/data/raw/`) exists only in the main folder; the number check
+needs it, so run that from the main folder.
 
 ### The 11 decisions
 
@@ -579,15 +585,13 @@ You are the lead session for the research program. Phase 0 is finished and
 accepted. This session starts Phase 1 (build the Factor Lab), as described in
 research/PROGRAM.md.
 
-Where the work is: branch research/phase-0, in the working copy
-.claude/worktrees/research-phase-0. Cut a new branch, research/phase-1, from
-it, in its own working copy under .claude/worktrees. Do not switch the main
-folder's branch: I use that folder for my own runs. The working copies have
-no .env, and the research raw data (research/data/raw/) is only in the main
+Where the work is: on main. Cut a new branch, research/phase-1, from main,
+in its own working copy under .claude/worktrees. Do not switch the main
+folder's branch: I use that folder for my own runs. A working copy has no
+.env, and the research raw data (research/data/raw/) is only in the main
 folder.
 
-Read these first, in this order, from the research branch (main's copy of
-PROGRAM.md is older until the branch is merged):
+Read these first, in this order:
 1. research/PROGRAM.md
 2. research/HANDOFF.md, first section
 3. research/reports/00-audit.md: Sections 1, 14 and 15, then Section 8

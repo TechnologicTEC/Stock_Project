@@ -1551,6 +1551,13 @@ local run. The whole suite passed after each merge.
 - `CLAUDE.md` now gives the suite's size: 1,913 tests on 3 Dec 2026.
 - **Still Tane's:** every push; the two timer entries for the snapshot job;
   one manual run on GitHub; the monthly copy's scheduled task.
+- **Done by Tane the same evening:** `main` pushed to GitHub and to the
+  website (both at `f371230`); all ten timers in place, two of them the
+  snapshot job's; one manual run on GitHub (it said "already taken", so the
+  secret's write permission is first proven by the timed run on Monday 7
+  Dec); the scheduled task created.
+- **`research/phase-0` merged into `main`** on his word, after those pushes:
+  2,176 passed, 15 skipped. Phase 1 is cut from `main`.
 
 **Phase 1 plan items** (set by Tane on 3 Dec, with the acceptance).
 

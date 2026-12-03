@@ -42,8 +42,8 @@ decisions. Propose, build, measure and report honestly; don't decide for him.
 | `db/models.py`, `alembic/` | Schema and migrations |
 | `scripts/` | Job entry points (`run_bot.py`, `warm_cache.py`, `screen_universe.py`, `validate_universe.py`, `scan_creators.py`, `snapshot_data.py`) and tools (`check_fills.py`, `setup_github_timer.py`, `timer_guard.py`, `mirror_snapshots.py`, `setup_snapshot_copy_task.py`, `pre_push_check.py`, `install_pre_push_hook.py`) |
 | `.github/workflows/` | The six scheduled jobs. The sixth, `snapshot-data.yml`, only reads the database and writes dated files to a private Hugging Face dataset (`docs/snapshot-job-deploy.md`) |
-| `tests/` | 1,913 tests on 3 Dec 2026, external calls mocked (12 Postgres ones opt in via `TEST_POSTGRES_URL`). The count moves with every merge: `python -m pytest --collect-only -q` gives today's |
-| `research/` | Research program (see `research/PROGRAM.md`) |
+| `tests/` | 2,191 tests on 3 Dec 2026, external calls mocked (12 Postgres ones opt in via `TEST_POSTGRES_URL`). `tests/research/` holds the research lab's. The count moves with every merge: `python -m pytest --collect-only -q` gives today's |
+| `research/` | Research program (see `research/PROGRAM.md`). `research/HANDOFF.md` is where it stands; `research/reports/00-audit.md` is the Phase 0 report |
 | `README.md`, `DEPLOY.md`, `multi_user_plan.md`, `docs/` | Long-form docs, deployment, design history |
 
 ## Running and testing
