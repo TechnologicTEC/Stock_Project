@@ -186,3 +186,23 @@ def test_a_branch_that_shares_only_the_published_base_with_the_archive_may_be_pu
     _git(repo, "checkout", "-q", "-b", "clean", base)
     clean = _commit(repo, "other.md", "fine to publish" + chr(10))
     assert _push(repo, "refs/heads/clean", clean, old=base) == 0
+
+
+# --------------------------------------------------------------------------
+# The installer. Found on main, 3 Dec 2026: git checks files out with Windows
+# line endings there, so the installed copy and the repo's copy differed byte
+# for byte and --status said the hook was out of date when it was not.
+# --------------------------------------------------------------------------
+
+def test_the_installer_treats_a_copy_that_differs_only_in_line_endings_as_the_same_version():
+    installer = _load("install_pre_push_hook")
+    unix = b"line one" + bytes([10]) + b"line two" + bytes([10])
+    windows = b"line one" + bytes([13, 10]) + b"line two" + bytes([13, 10])
+    assert installer.same_text(unix, windows) is True
+    assert installer.same_text(unix, unix + b"changed") is False
+
+
+def test_the_installed_copy_always_has_unix_line_endings_so_sh_can_run_it():
+    installer = _load("install_pre_push_hook")
+    assert bytes([13]) not in installer.unix_text(b"a" + bytes([13, 10]) + b"b" + bytes([13, 10]))
+    assert bytes([13]) not in installer.WRAPPER.encode("utf-8")
