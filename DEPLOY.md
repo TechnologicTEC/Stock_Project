@@ -143,5 +143,6 @@ as the **owner** (your data); a non-allowlisted email → **guest**.
 The sixth scheduled job keeps what the platform overwrites or deletes: twice a week it
 copies the leaderboards, headlines and a few small things to a private Hugging Face
 dataset. It does not run on the Space and needs no Space deploy. Its setup (the dataset,
-its own token, one GitHub secret, one GitHub variable, two timer entries) and its checks
+its own token, one GitHub secret, one GitHub variable, two timer entries), its monthly second
+copy (a scheduled task on the PC, with its own read-only token) and its checks
 are in [docs/snapshot-job-deploy.md](docs/snapshot-job-deploy.md).

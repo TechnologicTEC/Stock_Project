@@ -5,7 +5,11 @@
 The sixth scheduled job. Twice a week it copies what the platform overwrites or
 deletes into dated files in a private Hugging Face dataset. It only reads the
 database. Code: `engine/snapshot.py`, `scripts/snapshot_data.py`,
-`.github/workflows/snapshot-data.yml`.
+`.github/workflows/snapshot-data.yml`. The monthly second copy:
+`scripts/mirror_snapshots.py` and `scripts/setup_snapshot_copy_task.py`.
+
+**Approved for deploy by Tane on 3 Dec 2026, as built,** including the
+per-index leaderboard checks and `SNAPSHOT_ALLOW_SMALLER`.
 
 Nothing here is live until Tane does the steps marked **Tane**. Nothing in this
 list changes the database, the bots, or the site.
@@ -19,10 +23,12 @@ list changes the database, the bots, or the site.
 | New variable | `SNAPSHOT_DATASET`: the dataset's name, for example `<account>/stock-project-snapshots` |
 | Two new timer entries | One per cron line, added by `setup_github_timer.py --apply` |
 | One change to an existing job | A leaderboard saved by a job now records `code_commit`. Nothing reads it except the snapshot |
+| On the PC only | `HF_SNAPSHOT_READ_TOKEN` in `.env`: a second token that can only read the dataset. It is a different name from the write token on purpose, so the PC never holds the write token under a name the job would use |
+| On the PC only | A Windows scheduled task, "Stock_Project snapshot copy", that makes the monthly second copy and writes a log file |
 
 ## Before deploying
 
-- [x] **Tests.** Whole suite on this branch: 1,772 passed, 12 skipped (the skipped ones need a scratch Postgres).
+- [x] **Tests.** Whole suite on this branch: 1,791 passed, 12 skipped (the skipped ones need a scratch Postgres).
 - [x] **Trial run against production,** read-only, as `copilot_app`, writing to a
       folder on the PC (3 Dec, 4:52pm NZ): 7 files, read back and matched, 32
       seconds. 898 leaderboard rows, 900 member rows, 4,109 recommendation rows,
@@ -44,6 +50,11 @@ list changes the database, the bots, or the site.
 - [ ] **The Hugging Face store has never run against the real service.** The
       tests use a stand-in that checks call names against the installed
       library. Step 4 below is the real test, and it comes before the merge.
+- [ ] **The scheduled-task setup has never created a real task.** Its tests use
+      a stand-in for Windows' `schtasks` that prints a task back the way the
+      real one was seen to. The preview was run for real on this PC (it
+      changes nothing). The setup steps below are the real test: `--apply`
+      reads the task back and fails if Windows did not keep what was asked.
 - [ ] **The Postgres-only tests have not been run** (`TEST_POSTGRES_URL` is not
       set on this PC). The trial runs exercised the same queries and the same
       startup check on production. The untested part is that a write on the
@@ -53,8 +64,11 @@ list changes the database, the bots, or the site.
 
 1. [ ] **Tane: create the private dataset** on Hugging Face (type: Dataset,
        visibility: Private).
-2. [ ] **Tane: create a fine-grained token** on Hugging Face with write access
-       to that one dataset and nothing else. No access to the Space.
+2. [ ] **Tane: create two fine-grained tokens** on Hugging Face, both limited
+       to that one dataset, neither with any access to the Space.
+       - A **write** token. It goes into GitHub only (step 3).
+       - A **read-only** token. It goes into `.env` on the PC only, as
+         `HF_SNAPSHOT_READ_TOKEN` (see "The monthly second copy").
 3. [ ] **Tane: store them in GitHub.** The first command asks for the token and
        hides it as you type.
 
@@ -88,11 +102,15 @@ list changes the database, the bots, or the site.
 5. [ ] **Run it a second time straight away.** Expect: "already taken. Nothing
        was written." This shows a file is not overwritten.
 6. [ ] **Check the second copy works** (it reads everything back and checks
-       each hash):
+       each hash). Do the one-time setup in "The monthly second copy" first,
+       so the read-only token is in `.env`. Then:
 
        ```powershell
-       python scripts/mirror_snapshots.py --to <a folder outside the repo>
+       python scripts/mirror_snapshots.py --to "$env:OneDriveConsumer\Stock_Project_snapshots"
        ```
+
+       Expect one line: "1 runs, 7 data files. Copied 8, already there and
+       checked 0."
 
 7. [ ] **Tane: merge `snapshot-job` into `main` and push to GitHub.** From then
        on GitHub's own schedule can start the job.
@@ -132,38 +150,116 @@ The Space does not need a deploy for this. The job does not run there.
 - [ ] **Thursday 10 Dec:** the second timed run. Its headlines file should hold
       only headlines newer than Monday's.
 - [ ] Add the job to the daily log check, so a failed run is seen.
-- [ ] **Monthly second copy: a folder on Tane's PC, inside OneDrive** (decided
-      3 Dec). See the next section.
+- [ ] **Monthly second copy: a scheduled task on Tane's PC, writing to his
+      personal OneDrive** (decided 3 Dec). See the next section.
+- [ ] **Friday 1 Jan 2027, after 10:00am on the PC's clock** (or the next time
+      the PC is on and signed in): the task's first timed run. The log should
+      have a new line that says OK.
 
 ## The monthly second copy
 
 The same Hugging Face account hosts the site, so once a month the whole dataset
-is copied to a folder inside OneDrive on Tane's PC. OneDrive then keeps a third
-copy in the cloud.
+is copied to a folder on Tane's PC and every file is checked. Decided by Tane
+on 3 Dec:
 
-One-time setup, **Tane**:
+- The folder is in his **personal** OneDrive: `C:\Users\<user>\OneDrive`,
+  which Windows calls `$env:OneDriveConsumer`. This PC also has a university
+  OneDrive, and `$env:OneDrive` points at that one, so the commands below do
+  not use `$env:OneDrive`. OneDrive then keeps a third copy in the cloud.
+- A **Windows scheduled task** runs it, with "run task as soon as possible
+  after a scheduled start is missed", and it writes a **log file**.
+- The PC reads the dataset with its own read-only token, named
+  **`HF_SNAPSHOT_READ_TOKEN`**. The copy script never uses the write token.
 
-1. [ ] Create a second fine-grained Hugging Face token that can only **read**
-       that one dataset. The PC never needs the write token.
-2. [ ] Add two lines to `.env` on the PC (it is not in git):
+### One-time setup (Tane)
+
+1. [ ] Add two lines to `.env` on the PC (it is not in git):
        `SNAPSHOT_DATASET=<account>/<dataset-name>` and
-       `HF_SNAPSHOT_TOKEN=<the read-only token>`.
-3. [ ] In OneDrive, set the folder to "Always keep on this device", so every
-       file is really on the PC and can be checked.
+       `HF_SNAPSHOT_READ_TOKEN=<the read-only token>`.
+       Do not put `HF_SNAPSHOT_TOKEN` (the write token) in `.env`.
+2. [ ] In OneDrive, set the folder to "Always keep on this device" once it
+       exists, so every file is really on the PC and can be checked.
+3. [ ] Run the copy once by hand (deploy step 6). It creates the folder.
+4. [ ] Preview the task. This changes nothing.
 
-Each month:
+       ```powershell
+       python scripts/setup_snapshot_copy_task.py --to "$env:OneDriveConsumer\Stock_Project_snapshots"
+       ```
 
-```powershell
-python scripts/mirror_snapshots.py --to "$env:OneDrive\Stock_Project_snapshots"
-```
+       Expect: "Would create the task", then "catches up after a missed
+       start: yes", the Python it will run, the folder and the log file.
+5. [ ] Create the task. It needs no administrator window.
+
+       ```powershell
+       python scripts/setup_snapshot_copy_task.py --to "$env:OneDriveConsumer\Stock_Project_snapshots" --apply
+       ```
+
+       Expect: "created, read back and matched". A line starting
+       `TASK NOT SET UP AS ASKED:` means Windows refused it or changed it; it
+       says which.
+6. [ ] Start it once now, to prove the task itself works and not only the
+       script.
+
+       ```powershell
+       schtasks /Run /TN "Stock_Project snapshot copy"
+       ```
+
+7. [ ] Read the log. Give it a minute first.
+
+       ```powershell
+       Get-Content "$env:OneDriveConsumer\Stock_Project_snapshot_copy_log.txt" -Tail 5
+       ```
+
+       Expect a new line with the time, `OK`, and "Copied 0, already there and
+       checked 8" (step 3 already copied everything).
+
+### What the task does
+
+- **When:** the first of each month at 10:00am on the PC's clock. If the PC
+  was off or asleep then, it runs the next time the PC is on and Tane is
+  signed in.
+- **As whom:** the signed-in user, with no extra rights. It does not run while
+  nobody is signed in. No password and no token is stored in the task.
+- **What it runs:** `scripts/mirror_snapshots.py` from this repo folder, with
+  the Python that set it up. If the repo folder or that Python moves, run
+  step 5 again.
+- **If a run fails:** Windows tries again an hour later, up to three times.
+  Each try adds its own line to the log.
+- **The log:** `Stock_Project_snapshot_copy_log.txt`, beside the copy folder
+  in the personal OneDrive. One line per run, never overwritten:
+
+  ```
+  2027-01-01 10:00:07 +1300  OK  9 runs, 63 data files. Copied 64, already there and checked 8. Copy: C:\...
+  2027-02-01 10:00:05 +1300  FAILED  SECOND COPY FAILED: profiles/2026-12-06.parquet: the copy does not match its manifest
+  ```
+
+  A month with no line means the task did not run at all.
+
+### What the copy checks
 
 - It adds what the folder does not have and never overwrites a file.
 - It checks every file, in the dataset and in the folder, against the hash in
   its run's manifest.
-- It ends in `SECOND COPY FAILED:` and a red exit if the dataset has lost a
-  run or a file, or if any file does not match.
-- [ ] **Tane decides:** run it by hand on the first of the month, or have it
-      added as a monthly scheduled task on the PC. Nothing is scheduled yet.
+- It ends in `SECOND COPY FAILED:` and a failing exit if the dataset has lost
+  a run or a file, or if any file does not match.
+- `Nowhere to read from` means `.env` lacks `SNAPSHOT_DATASET` or
+  `HF_SNAPSHOT_READ_TOKEN`.
+
+### Checking or removing the task
+
+```powershell
+python scripts/setup_snapshot_copy_task.py --to "$env:OneDriveConsumer\Stock_Project_snapshots" --status
+```
+
+```powershell
+python scripts/setup_snapshot_copy_task.py --to "$env:OneDriveConsumer\Stock_Project_snapshots" --remove
+```
+
+To run the copy by hand at any time:
+
+```powershell
+python scripts/mirror_snapshots.py --to "$env:OneDriveConsumer\Stock_Project_snapshots"
+```
 
 ## What a failed run looks like
 
@@ -207,6 +303,7 @@ with that file.
 ## Rolling back
 
 The job writes nowhere but its own dataset, so stopping it is safe at any time.
+The scheduled task on the PC is separate: remove it with `--remove` (above).
 
 1. Stop it at once: `gh workflow disable snapshot-data.yml -R TechnologicTEC/Stock_Project`
 2. To remove it: revert the merge on `main`, push, then run

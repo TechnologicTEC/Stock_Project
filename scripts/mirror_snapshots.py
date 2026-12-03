@@ -10,13 +10,17 @@ checked against the hash in its run's manifest, in the dataset and in the copy.
 It fails, loudly, if the dataset has lost a file a manifest lists, or if a file
 in either place does not match its manifest.
 
-    SNAPSHOT_DATASET=<owner/name> HF_SNAPSHOT_TOKEN=<token that can read it> \
+    SNAPSHOT_DATASET=<owner/name> HF_SNAPSHOT_READ_TOKEN=<a token that can only read it> \
     python scripts/mirror_snapshots.py --to D:\\snapshot-copy
 
     python scripts/mirror_snapshots.py --from-folder ./snapshots --to D:\\snapshot-copy
 
 Exit code: 0 when the copy is complete and checked, 1 when it is not, 2 when it
 was not told where to read from.
+
+The dataset is read with HF_SNAPSHOT_READ_TOKEN, never with the job's write
+token. With --log <file>, each run adds one dated line to that file: the
+scheduled task on the PC uses it (scripts/setup_snapshot_copy_task.py).
 """
 from __future__ import annotations
 
@@ -25,6 +29,8 @@ import hashlib
 import json
 import os
 import sys
+from datetime import datetime
+from pathlib import Path
 
 sys.path.insert(0, ".")  # runnable from repo root
 
@@ -79,32 +85,68 @@ def mirror(source, copy) -> dict:
     return report
 
 
+def source_from_environment(from_folder: str | None):
+    """Where the copy reads from, or None when it was not told. The dataset is
+    read with HF_SNAPSHOT_READ_TOKEN, a token that can only read it. The job's
+    write token (HF_SNAPSHOT_TOKEN) is never used here, so a PC that runs the
+    copy never needs to hold it."""
+    if from_folder:
+        return snapshot.FolderStore(from_folder)
+    dataset = (os.environ.get("SNAPSHOT_DATASET") or "").strip()
+    token = (os.environ.get("HF_SNAPSHOT_READ_TOKEN") or "").strip()
+    if not (dataset and token):
+        return None
+    return snapshot.HubStore(dataset, token=token)
+
+
+def now_text() -> str:
+    """This machine's local time with its UTC offset, for the log."""
+    return datetime.now().astimezone().strftime("%Y-%m-%d %H:%M:%S %z")
+
+
+def _log(path: str | None, outcome: str, line: str) -> None:
+    """Add one dated line to the log file. Never replaces what is there."""
+    if not path:
+        return
+    target = Path(path)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with target.open("a", encoding="utf-8") as handle:
+        handle.write(f"{now_text()}  {outcome}  {line}" + chr(10))   # text mode turns it into this system's line ending
+
+
+def _copy(args) -> tuple[int, str]:
+    """(exit code, the one line that says what happened)."""
+    source = source_from_environment(args.from_folder)
+    if source is None:
+        return 2, ("Nowhere to read from. Set SNAPSHOT_DATASET and HF_SNAPSHOT_READ_TOKEN (a token that can only "
+                   "read the dataset), or pass --from-folder.")
+    try:
+        report = mirror(source, snapshot.FolderStore(args.to))
+    except snapshot.SnapshotError as exc:
+        return 1, f"SECOND COPY FAILED: {exc}"
+    if not report["runs"]:
+        return 1, "SECOND COPY FAILED: the dataset holds no finished run."
+    return 0, (f"{report['runs']} runs, {report['files_in_the_manifests']} data files. Copied {report['copied']}, "
+               f"already there and checked {report['already_there']}. Copy: {args.to}")
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Copy the snapshot dataset to a second place and check it.")
     parser.add_argument("--to", required=True, help="the folder that holds the second copy")
     parser.add_argument("--from-folder", help="read from a folder instead of the Hugging Face dataset")
+    parser.add_argument("--log", help="a file that gets one dated line per run (for the scheduled task)")
     args = parser.parse_args(argv)
 
-    if args.from_folder:
-        source = snapshot.FolderStore(args.from_folder)
-    else:
-        dataset = (os.environ.get("SNAPSHOT_DATASET") or "").strip()
-        token = (os.environ.get("HF_SNAPSHOT_TOKEN") or "").strip()
-        if not (dataset and token):
-            print("Nowhere to read from. Set SNAPSHOT_DATASET and HF_SNAPSHOT_TOKEN, or pass --from-folder.", flush=True)
-            return 2
-        source = snapshot.HubStore(dataset, token=token)
     try:
-        report = mirror(source, snapshot.FolderStore(args.to))
-    except snapshot.SnapshotError as exc:
-        print(f"SECOND COPY FAILED: {exc}", flush=True)
-        return 1
-    if not report["runs"]:
-        print("SECOND COPY FAILED: the dataset holds no finished run.", flush=True)
-        return 1
-    print(f"{report['runs']} runs, {report['files_in_the_manifests']} data files. Copied {report['copied']}, "
-          f"already there and checked {report['already_there']}. Copy: {args.to}", flush=True)
-    return 0
+        code, line = _copy(args)
+    except Exception as exc:
+        # A dropped connection or a full disk. A scheduled run has no window to
+        # print to, so the log must say it before the run stops.
+        _log(args.log, "FAILED", f"{type(exc).__name__}: {exc}")
+        raise
+    print(line, flush=True)
+    _log(args.log, "OK" if code == 0 else "FAILED", line)
+    return code
 
 
 if __name__ == "__main__":

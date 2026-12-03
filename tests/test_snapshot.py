@@ -746,3 +746,90 @@ def test_the_second_copy_fails_when_the_dataset_has_lost_a_whole_run(tmp_path):
 
     with pytest.raises(snapshot.SnapshotError, match="runs/2026-12-06.json: in the copy but no longer in the dataset"):
         mirror.mirror(source, copy)
+
+
+# --------------------------------------------------------------------------
+# The PC's own read-only token, and the log the scheduled copy writes
+# (Tane, 3 Dec 2026).
+# --------------------------------------------------------------------------
+
+STAMP = "2027-01-01 10:00:07 +1300"
+
+
+@pytest.fixture
+def copy_script(monkeypatch):
+    module = _script("mirror_snapshots")
+    monkeypatch.setattr(module, "now_text", lambda: STAMP)
+    for name in ("SNAPSHOT_DATASET", "HF_SNAPSHOT_TOKEN", "HF_SNAPSHOT_READ_TOKEN"):
+        monkeypatch.delenv(name, raising=False)
+    return module
+
+
+def test_the_second_copy_reads_with_the_read_only_token_not_the_write_token(copy_script, monkeypatch):
+    monkeypatch.setenv("SNAPSHOT_DATASET", "someone/snapshots")
+    monkeypatch.setenv("HF_SNAPSHOT_READ_TOKEN", "hf_can_only_read")
+    monkeypatch.setenv("HF_SNAPSHOT_TOKEN", "hf_can_write")
+    store = copy_script.source_from_environment(None)
+    assert isinstance(store, snapshot.HubStore)
+    assert (store.repo_id, store.token) == ("someone/snapshots", "hf_can_only_read")
+
+
+def test_the_second_copy_will_not_run_on_the_write_token(copy_script, tmp_path, monkeypatch, capsys):
+    monkeypatch.setenv("SNAPSHOT_DATASET", "someone/snapshots")
+    monkeypatch.setenv("HF_SNAPSHOT_TOKEN", "hf_can_write")
+    assert copy_script.main(["--to", str(tmp_path / "copy")]) == 2
+    assert "HF_SNAPSHOT_READ_TOKEN" in capsys.readouterr().out
+    assert not (tmp_path / "copy").exists()
+
+
+def test_the_scheduled_copy_adds_one_dated_line_to_its_log_each_run(copy_script, tmp_path):
+    _two_runs(tmp_path)
+    log = tmp_path / "logs" / "copy-log.txt"
+    args = ["--from-folder", str(tmp_path / "dataset"), "--to", str(tmp_path / "copy"), "--log", str(log)]
+
+    assert copy_script.main(args) == 0
+    assert copy_script.main(args) == 0
+    lines = log.read_text(encoding="utf-8").splitlines()
+    assert len(lines) == 2                      # the second run adds a line; it does not replace the first
+    assert lines[0] == (f"{STAMP}  OK  2 runs, 14 data files. Copied 16, already there and checked 0. "
+                        f"Copy: {tmp_path / 'copy'}")
+    assert lines[1].startswith(f"{STAMP}  OK  ") and "Copied 0, already there and checked 16" in lines[1]
+
+
+def test_a_failed_copy_is_written_to_the_log_and_the_run_still_fails(copy_script, tmp_path):
+    _two_runs(tmp_path)
+    log = tmp_path / "copy-log.txt"
+    args = ["--from-folder", str(tmp_path / "dataset"), "--to", str(tmp_path / "copy"), "--log", str(log)]
+    assert copy_script.main(args) == 0
+    (tmp_path / "copy" / "profiles" / "2026-12-06.parquet").write_bytes(b"damaged")
+
+    assert copy_script.main(args) == 1
+    assert log.read_text(encoding="utf-8").splitlines()[-1] == (
+        f"{STAMP}  FAILED  SECOND COPY FAILED: profiles/2026-12-06.parquet: the copy does not match its manifest")
+
+
+def test_a_copy_with_no_token_is_written_to_the_log_too(copy_script, tmp_path, monkeypatch):
+    monkeypatch.setenv("SNAPSHOT_DATASET", "someone/snapshots")
+    log = tmp_path / "copy-log.txt"
+    assert copy_script.main(["--to", str(tmp_path / "copy"), "--log", str(log)]) == 2
+    line = log.read_text(encoding="utf-8").splitlines()[-1]
+    assert line.startswith(f"{STAMP}  FAILED  Nowhere to read from") and "HF_SNAPSHOT_READ_TOKEN" in line
+
+
+def test_a_fault_nobody_planned_for_is_written_to_the_log_before_it_stops_the_run(copy_script, tmp_path, monkeypatch):
+    _two_runs(tmp_path)
+    log = tmp_path / "copy-log.txt"
+
+    def dropped(source, copy):
+        raise ConnectionError("the connection dropped")
+
+    monkeypatch.setattr(copy_script, "mirror", dropped)
+    with pytest.raises(ConnectionError):
+        copy_script.main(["--from-folder", str(tmp_path / "dataset"), "--to", str(tmp_path / "copy"), "--log", str(log)])
+    assert log.read_text(encoding="utf-8").splitlines() == [f"{STAMP}  FAILED  ConnectionError: the connection dropped"]
+
+
+def test_without_a_log_file_the_copy_writes_none(copy_script, tmp_path):
+    _two_runs(tmp_path)
+    assert copy_script.main(["--from-folder", str(tmp_path / "dataset"), "--to", str(tmp_path / "copy")]) == 0
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["copy", "dataset"]
