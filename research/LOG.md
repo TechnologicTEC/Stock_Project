@@ -1820,3 +1820,19 @@ starts in a fresh session.
 **Blockers**
 - None.
 
+## 2026-12-03 · Lead · A failed check after the merge, and its fix
+
+**What failed**
+- After `research/phase-0` was merged into `main`, the number check failed on
+  "the guest demo opens five pages". The audit's figure was right when
+  measured. The code on `main` now opens eight, because the guest pages
+  change had been merged the same evening. Stopped and brought it to Tane.
+
+**Done, on his word**
+- A dated note in the feature audit and in the report's Section 5.
+- The check reads the code as audited for the five, and today's code for the
+  eight.
+
+**Blockers**
+- None.
+

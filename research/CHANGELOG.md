@@ -634,3 +634,16 @@ what is tested; each is fixed here before a result is seen.
   the hand-over and the Phase 0 report.
 - **The hand-over's starter prompt** now starts Phase 1 from `main`.
 
+## 2026-12-03 (the audit's guest-access facts are dated)
+
+- **A number check failed after the research branch was merged into `main`.**
+  The audit says the guest demo opens five pages. That was the code when it
+  was measured; the guest pages change, merged the same evening, makes it
+  eight. No reported number was wrong.
+- **Fixed on Tane's word.** The feature audit and the report's Section 5 now
+  say the guest-access facts are as measured on the morning of 3 Dec, and that
+  the Screener, Validation and Trading Bot pages were opened to guests that
+  evening. The "closed" notes in the audit table are left as measured.
+- **The check** now compares "five pages" with the code as audited (commit
+  `c6893a8`) and confirms today's eight are those five plus the three.
+

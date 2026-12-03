@@ -76,6 +76,11 @@ Count of demo-value grades (38 rows): High 7, Medium 7, Low 9, None 15.
   known, so it is not blind to them. Tane can change any grade. "Guest demo:
   open" or "closed" beside a grade is measured from the code: the guest demo
   can open five pages (Dashboard, Holdings, Health, Backtest, Assistant).
+  **That was the code on the morning of 3 Dec 2026.** The same evening the
+  Screener, Validation and Trading Bot pages were opened to the guest demo,
+  read-only (decision 7's follow-up). The "closed" notes in the table are as
+  measured before that change; they were left as they were so the grades can
+  be read against what they were based on.
 - "Recent" means a person's action wrote a row on or after 3 Nov 2026.
   "Dormant" means none since 4 Sep 2026.
 - A table row proves a write, not a view. No table records that a page was
@@ -202,6 +207,8 @@ Grades (38 rows): High 7, Medium 7, Low 9, None 15. These are judgements.
   Validation and Trading Bot pages are closed to guests, so rows 1, 3, 27 and
   28 are seen only when Tane shows them signed in. This is reported, not a
   proposal to change it.
+  **Changed the same evening, on Tane's decision:** those three pages are now
+  open to guests, read-only, so rows 1, 3, 27 and 28 can be seen on the demo.
 - **The three CUT rows have little or none:** Paper Trading (20) Low, the
   save buttons (9) Low, the historical inputs (11) None.
 - **The four rows that wait on the page-view counter:** Health (15),
