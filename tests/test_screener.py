@@ -1006,3 +1006,30 @@ def test_a_ticker_in_both_leaderboards_appears_once_from_the_first():
 def test_leaderboard_cache_key_constant_is_gone():
     """Save and load go through leaderboard_key(); a bare constant bypassed its check."""
     assert not hasattr(screener, "LEADERBOARD_CACHE_KEY")
+
+
+# --------------------------------------------------------------------------
+# A saved leaderboard says which code made it, so a snapshot of it can later be
+# matched to the model that scored it (engine/snapshot.py).
+# --------------------------------------------------------------------------
+
+def test_a_leaderboard_saved_by_a_job_records_the_commit_that_made_it(monkeypatch):
+    monkeypatch.setenv("GITHUB_SHA", "0123abc")
+    payload = screener.build_leaderboard([_sr("AAA", 70.0)])
+    screener.save_leaderboard(payload)
+    assert screener.load_leaderboard()["code_commit"] == "0123abc"
+    assert "code_commit" not in payload                    # the caller's own dict is left alone
+
+
+def test_a_repair_restamps_the_leaderboard_with_the_code_that_repaired_it(monkeypatch):
+    monkeypatch.setenv("GITHUB_SHA", "0123abc")
+    screener.save_leaderboard(screener.build_leaderboard([_sr("AAA", 70.0)]))
+    monkeypatch.setenv("GITHUB_SHA", "4567def")
+    screener.save_leaderboard(screener.load_leaderboard())
+    assert screener.load_leaderboard()["code_commit"] == "4567def"
+
+
+def test_a_leaderboard_saved_outside_a_job_records_no_commit(monkeypatch):
+    monkeypatch.delenv("GITHUB_SHA", raising=False)
+    screener.save_leaderboard(screener.build_leaderboard([_sr("AAA", 70.0)]))
+    assert "code_commit" not in screener.load_leaderboard()

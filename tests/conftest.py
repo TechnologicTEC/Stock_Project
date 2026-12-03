@@ -38,6 +38,10 @@ def neutral_identity(monkeypatch):
     """
     for key in _IDENTITY_ENV:
         monkeypatch.delenv(key, raising=False)
+    # GitHub sets GITHUB_SHA in every job, and a leaderboard saved while it is
+    # set records it (screener.save_leaderboard). A test that compares a saved
+    # leaderboard with the one it built must not depend on where the suite runs.
+    monkeypatch.delenv("GITHUB_SHA", raising=False)
 
 
 @pytest.fixture(autouse=True)

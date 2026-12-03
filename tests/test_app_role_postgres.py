@@ -209,3 +209,42 @@ def test_check_as_the_role_matches_the_owners_row_counts(pg_db, owner_conn):
     engine.dispose()
     assert problems == [], problems
     assert lines[0] == f"connected as {ROLE} (bypasses RLS: no)"
+
+
+def test_the_snapshot_job_reads_everything_as_the_role_and_cannot_write(as_app, tmp_path):
+    """The sixth job. It connects as copilot_app like the others, but only reads,
+    in a transaction the database itself has made read-only. Here it takes a
+    whole snapshot that way (the Postgres form of the current-values query runs
+    only on Postgres), and a write on the same connection is refused."""
+    from datetime import datetime
+
+    from sqlalchemy.exc import DBAPIError
+
+    from engine import snapshot
+    from tests import test_snapshot
+
+    test_snapshot._seed()                 # the shared caches, written as the role like the other jobs do
+    store = snapshot.FolderStore(tmp_path)
+    with snapshot.read_only(db_session.get_engine()) as conn:
+        manifest = snapshot.take_snapshot(conn, store, now=datetime(2026, 12, 6, 15, 30), code_commit="abc")
+        with pytest.raises(DBAPIError, match="read-only transaction"):
+            conn.execute(text("delete from news_cache"))
+
+    assert manifest["files"]["fundamentals/2026-12-06.parquet"]["rows"] == 3
+    assert manifest["files"]["leaderboard/2026-12-06.parquet"]["rows"] == 900
+    assert "runs/2026-12-06.json" in store.list_files()
+
+
+def test_the_snapshot_job_stops_when_it_is_not_the_least_privilege_role(pg_db):
+    """Handed the owner's address by mistake, the snapshot job must refuse before
+    it reads anything: the owner bypasses row-level security."""
+    from engine import snapshot
+
+    owner_url, _ = pg_db
+    owner = create_engine(db_session._name_the_postgres_driver(owner_url))
+    try:
+        with pytest.raises(snapshot.SnapshotError, match=f"not as {ROLE}"):
+            with snapshot.read_only(owner):
+                pass
+    finally:
+        owner.dispose()

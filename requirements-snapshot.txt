@@ -1,0 +1,11 @@
+# Deps for the snapshot job (scripts/snapshot_data.py) in CI.
+# Deliberately NOT the full requirements.txt: the job reads a few tables and
+# writes files, so it needs no pandas, no screener and no app UI stack.
+# A test keeps this list equal to what the job imports (tests/test_workflows.py).
+# 2.1 tested 17 Oct 2026; capped at the next minor so that is a test run
+# too, not a surprise (see requirements.txt).
+sqlalchemy>=2.1,<2.2
+psycopg2-binary>=2.9
+python-dotenv>=1.0
+pyarrow>=18.0            # the dated files are Parquet
+huggingface_hub>=0.30    # the private dataset the files go to

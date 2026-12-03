@@ -135,3 +135,14 @@ as the **owner** (your data); a non-allowlisted email → **guest**.
 > Heads-up: the OAuth **redirect URI must match byte-for-byte** between Google and
 > `AUTH_REDIRECT_URI`, and the app must be reached at that same origin — the most
 > common Stage-2 failure is a redirect_uri mismatch.
+
+---
+
+## The snapshot job
+
+The sixth scheduled job keeps what the platform overwrites or deletes: twice a week it
+copies the leaderboards, headlines and a few small things to a private Hugging Face
+dataset. It does not run on the Space and needs no Space deploy. Its setup (the dataset,
+its own token, one GitHub secret, one GitHub variable, two timer entries), its monthly second
+copy (a scheduled task on the PC, with its own read-only token) and its checks
+are in [docs/snapshot-job-deploy.md](docs/snapshot-job-deploy.md).
