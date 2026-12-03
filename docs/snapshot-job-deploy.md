@@ -47,9 +47,11 @@ list changes the database, the bots, or the site.
       security, and the database has made the transaction read-only. Checked
       on the real database on 3 Dec: the owner role was refused ("connected as
       postgres, not as copilot_app"), and `copilot_app` passed.
-- [ ] **The Hugging Face store has never run against the real service.** The
-      tests use a stand-in that checks call names against the installed
-      library. Step 4 below is the real test, and it comes before the merge.
+- [x] **The Hugging Face store has run against the real service** (3 Dec,
+      10:20pm NZ, from Tane's PC). The first run wrote 7 files, read them back
+      and matched. The second said "already taken. Nothing was written." A
+      run with the read-only token by mistake was refused by Hugging Face
+      (403) and wrote nothing.
 - [ ] **The scheduled-task setup has never created a real task.** Its tests use
       a stand-in for Windows' `schtasks` that prints a task back the way the
       real one was seen to. The preview was run for real on this PC (it
@@ -62,14 +64,14 @@ list changes the database, the bots, or the site.
 
 ## Deploy steps, in order
 
-1. [ ] **Tane: create the private dataset** on Hugging Face (type: Dataset,
+1. [x] **Tane: create the private dataset** (done 3 Dec) on Hugging Face (type: Dataset,
        visibility: Private).
-2. [ ] **Tane: create two fine-grained tokens** on Hugging Face, both limited
+2. [x] **Tane: create two fine-grained tokens** (done 3 Dec) on Hugging Face, both limited
        to that one dataset, neither with any access to the Space.
        - A **write** token. It goes into GitHub only (step 3).
        - A **read-only** token. It goes into `.env` on the PC only, as
          `HF_SNAPSHOT_READ_TOKEN` (see "The monthly second copy").
-3. [ ] **Tane: store them in GitHub.** The first command asks for the token and
+3. [x] **Tane: store them in GitHub** (done 3 Dec; step 9 proves the secret holds the write token)**.** The first command asks for the token and
        hides it as you type.
 
        ```powershell
@@ -80,7 +82,7 @@ list changes the database, the bots, or the site.
        gh variable set SNAPSHOT_DATASET -R TechnologicTEC/Stock_Project --body "<account>/<dataset-name>"
        ```
 
-4. [ ] **Tane: first real run, from this branch, on the PC.** This is the first
+4. [x] **Tane: first real run, from this branch, on the PC** (done 3 Dec: 7 files)**.** This is the first
        time the Hugging Face store meets the real service. It reads production
        as `copilot_app`, read-only, and writes the first snapshot. Set the two
        values for this window only, then run it.
@@ -99,9 +101,9 @@ list changes the database, the bots, or the site.
 
        Expect: seven file lines, then "7 files written, read back and matched".
        On Hugging Face the dataset then holds seven folders and `runs/<date>.json`.
-5. [ ] **Run it a second time straight away.** Expect: "already taken. Nothing
+5. [x] **Run it a second time straight away** (done 3 Dec)**.** Expect: "already taken. Nothing
        was written." This shows a file is not overwritten.
-6. [ ] **Check the second copy works** (it reads everything back and checks
+6. [x] **Check the second copy works** (done 3 Dec: 8 files in the personal OneDrive folder) (it reads everything back and checks
        each hash). Do the one-time setup in "The monthly second copy" first,
        so the read-only token is in `.env`. Then:
 
@@ -112,7 +114,7 @@ list changes the database, the bots, or the site.
        Expect one line: "1 runs, 7 data files. Copied 8, already there and
        checked 0."
 
-7. [ ] **Tane: merge `snapshot-job` into `main` and push to GitHub.** From then
+7. [ ] **Merged into `main` on 3 Dec (not pushed). Tane: push to GitHub.** From then
        on GitHub's own schedule can start the job.
 8. [ ] **Tane: add the two timer entries.** Preview first, then apply.
 
@@ -173,13 +175,13 @@ on 3 Dec:
 
 ### One-time setup (Tane)
 
-1. [ ] Add two lines to `.env` on the PC (it is not in git):
+1. [x] Add two lines to `.env` on the PC (it is not in git; done 3 Dec):
        `SNAPSHOT_DATASET=<account>/<dataset-name>` and
        `HF_SNAPSHOT_READ_TOKEN=<the read-only token>`.
        Do not put `HF_SNAPSHOT_TOKEN` (the write token) in `.env`.
 2. [ ] In OneDrive, set the folder to "Always keep on this device" once it
        exists, so every file is really on the PC and can be checked.
-3. [ ] Run the copy once by hand (deploy step 6). It creates the folder.
+3. [x] Run the copy once by hand (deploy step 6; done 3 Dec). It creates the folder.
 4. [ ] Preview the task. This changes nothing.
 
        ```powershell
