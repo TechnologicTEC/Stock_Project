@@ -49,12 +49,17 @@ decisions. Propose, build, measure and report honestly; don't decide for him.
 ## Running and testing
 
 ```
-streamlit run app/main.py      # local app (SQLite by default)
+streamlit run app/main.py      # local app, on whatever DATABASE_URL in .env points at (see below)
 python -m pytest -q            # full suite, no API keys needed
 ```
 
 - Use test-driven development for every code change, and run the relevant tests
   before saying anything works.
+- **`DATABASE_URL` in `.env` decides which database a local run touches.** With
+  none set it is local SQLite (`db/investment.db`). On the project's own PC it is
+  the PRODUCTION database, as the least-privilege role. So a local run of the
+  app or of any script that uses `db.session` reads and writes production
+  unless `DATABASE_URL` is set to something else first.
 - `tests/conftest.py` isolates the database and identity **only for tests inside
   `tests/`**. A throwaway test anywhere else writes to the real local database
   (`db/investment.db`). Don't put tests outside `tests/`.
@@ -76,7 +81,11 @@ python -m pytest -q            # full suite, no API keys needed
    the matching value in `scripts/seed_bot_config.py` changes in the same code
    commit. Reading accounts and orders from Alpaca is fine.
 3. **The repo is public.** No secrets, keys, passwords, `.env` contents, personal
-   emails or account IDs in code, commits, docs or test fixtures.
+   emails or account IDs in code, commits, docs or test fixtures. Nothing about
+   one account either: usage figures are published as aggregates only. A check
+   runs before every push and blocks one that adds any of these
+   (`scripts/pre_push_check.py`). Git hooks are not part of a commit, so install
+   it once per clone: `python scripts/install_pre_push_hook.py`.
 4. **Free-tier limits.** The database is on Supabase's free plan (500 MB, read-only
    past it), so measure the size before adding data. The Gemini key is free tier:
    test runs and manual scans can use up the day's quota. Alpha Vantage allows 25
@@ -129,8 +138,8 @@ python -m pytest -q            # full suite, no API keys needed
   `"<name> (timer <cron>)"`; backup runs that stand down are expected).
 - Bot decisions: the `bot_decisions` and `bot_equity_snapshots` tables (read-only).
 - Fill quality: `python scripts/check_fills.py`. It reads whatever `DATABASE_URL`
-  points at, which is local SQLite in `.env`, so point it at production for a real
-  check (it only reads).
+  points at, so check which database that is first. It reads rows only, but it
+  creates any missing tables on the database it is pointed at.
 - The site: `curl https://delta247-investment-project.hf.space/_stcore/health`, and
   compare the Space's running commit with `git log` via
   `https://huggingface.co/api/spaces/Delta247/Investment-Project` (`sha`).
