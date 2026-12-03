@@ -1,0 +1,257 @@
+key,ticker,cik,sec_title,log_name,indexes,first_member,last_member,n_member_dates,status,evidence
+AAP,AAP,0001158449,ADVANCE AUTO PARTS INC,Advance Auto Parts,sp500,2021-09-01,2023-08-22,25,ok,25 of 25 copies inside its member span
+ABMD,ABMD,0000815094,ABIOMED INC,Abiomed,sp500,2021-09-01,2022-11-25,16,ok,16 of 16 copies inside its member span
+ACC,ACC,0001283630,AMERICAN CAMPUS COMMUNITIES INC,American Campus Communities,sp400,2021-07-28,2022-07-23,13,ok,13 of 13 copies inside its member span
+ACHC,ACHC,0001520697,"Acadia Healthcare Company, Inc.",Acadia Healthcare,sp400,2021-07-28,2025-09-05,51,ok,43 of 43 copies inside its member span
+ACIW,ACIW,0000935036,"ACI WORLDWIDE, INC.",ACI Worldwide,sp400,2021-07-28,2023-10-16,28,ok,27 of 27 copies inside its member span
+ADNT,ADNT,0001670541,Adient plc,Adient,sp400,2021-07-28,2024-09-10,39,ok,36 of 36 copies inside its member span
+AEO,AEO,0000919012,AMERICAN EAGLE OUTFITTERS INC,American Eagle Outfitters,sp400,2021-07-28,2022-08-22,14,ok,14 of 14 copies inside its member span
+AIRC,AIRC,0001820877,Apartment Income REIT Corp.,Apartment Income REIT,sp400,2021-07-28,2024-06-12,36,ok,34 of 34 copies inside its member span
+ALE,ALE,0000066756,ALLETE INC,"Allete, Inc.",sp400,2021-07-28,2025-12-04,54,ok,44 of 45 copies inside its member span
+ALTM,ALTM,0001977303,Arcadium Lithium plc,Arcadium Lithium,sp400,2024-01-14,2025-02-07,14,ok,12 of 13 copies inside its member span
+ALTR,ALTR,0001701732,Altair Engineering Inc.,Altair Engineering,sp400,2024-07-12,2025-03-09,9,ok,7 of 7 copies inside its member span
+AMED,AMED,0000896262,AMEDISYS INC,Amedisys,sp400,2021-07-28,2025-08-06,50,ok,43 of 43 copies inside its member span
+AMTM,AMTM,0002011286,"Amentum Holdings, Inc.",Amentum,sp500,2024-10-15,2024-12-14,3,ok,4 of 4 copies inside its member span
+ANSS,ANSS,0001013462,ANSYS INC,ANSYS Inc,sp500,2021-09-01,2025-07-12,48,ok,41 of 42 copies inside its member span
+APPS,APPS,0000317788,"Digital Turbine, Inc.",Digital Turbine,sp400,2021-09-26,2022-06-23,10,ok,11 of 11 copies inside its member span
+ASGN,ASGN,0000890564,ASGN Inc,ASGN Inc.,sp400,2021-07-28,2026-03-04,57,ok,46 of 46 copies inside its member span
+ATVI,ATVI,0000718877,"Activision Blizzard, Inc.",Activision Blizzard,sp500,2021-09-01,2023-09-21,26,ok,25 of 26 copies inside its member span
+AVB,AVB,0000915912,AVALONBAY COMMUNITIES INC,AvalonBay Communities,sp500,2021-09-01,2026-08-06,61,ok,48 of 49 copies inside its member span
+AZPN,AZPN,0001897982,"Aspen Technology, Inc.",Aspen Technology,sp400,2021-07-28,2025-03-09,45,ok,"Two CIKs under one ticker: Aspen Technology (0000929940, 12 copies) until the May 2022 Emerson deal, then the new Aspen Technology (0001897982, 27 copies). The later one covers more of the member span and is used; dates before its first filing stay unscored and are counted"
+AZTA,AZTA,0000933974,"Azenta, Inc.",Azenta,sp400,2021-07-28,2024-11-09,41,ok,33 of 38 copies inside its member span
+BERY,BERY,0001378992,"BERRY GLOBAL GROUP, INC.",Berry Global,sp400,2023-07-18,2025-04-08,22,ok,18 of 18 copies inside its member span
+BFH,BFH,0001101215,"BREAD FINANCIAL HOLDINGS, INC.",Bread Financial,sp400,2021-07-28,2022-10-21,16,ok,6 of 16 copies inside its member span
+BLD,BLD,0001633931,TopBuild Corp,TopBuild Corp.,sp400,2021-07-28,2026-06-02,60,ok,47 of 48 copies inside its member span
+BLDR,BLDR,0001316835,"Builders FirstSource, Inc.",Builders FirstSource,sp400+sp500,2021-07-28,2026-08-06,63,ok,50 of 50 copies inside its member span
+BLKB,BLKB,0001280058,BLACKBAUD INC,Blackbaud,sp400,2021-07-28,2026-06-02,60,ok,48 of 48 copies inside its member span
+BOH,BOH,0000046195,BANK OF HAWAII CORP,Bank of Hawaii,sp400,2021-07-28,2023-05-19,23,ok,22 of 22 copies inside its member span
+BRBR,BRBR,0001772016,"BELLRING BRANDS, INC.",BellRing Brands,sp400,2022-03-25,2026-06-02,52,ok,40 of 40 copies inside its member span
+CABO,CABO,0001632127,"Cable One, Inc.",Cable One,sp400,2021-07-28,2024-04-13,34,ok,33 of 33 copies inside its member span
+CADE,CADE,0001299939,Cadence Bank,Cadence Bank,sp400,2021-07-28,2026-01-03,55,ok,"Two companies under one ticker: Cadence Bancorporation (0001614184, 5 copies) until BancorpSouth bought it in Oct 2021 and took the name and ticker (0001299939, 40 copies). The later one is used. It files with its bank regulator, not the SEC, so it may have no usable filings; counted if so"
+CAG,CAG,0000023217,CONAGRA BRANDS INC.,Conagra Brands,sp500,2021-09-01,2026-06-07,59,ok,47 of 47 copies inside its member span
+CALX,CALX,0001406666,"CALIX, INC",Calix,sp400,2022-01-24,2024-03-14,27,ok,26 of 26 copies inside its member span
+CATY,CATY,0000861842,CATHAY GENERAL BANCORP,Cathay Bank,sp400,2021-07-28,2023-09-16,27,ok,26 of 26 copies inside its member span
+CBRL,CBRL,0001067294,"CRACKER BARREL OLD COUNTRY STORE, INC",Cracker Barrel,sp400,2021-07-28,2023-02-18,20,ok,20 of 20 copies inside its member span
+CC,CC,0001627223,Chemours Co,Chemours,sp400,2021-07-28,2025-03-09,45,ok,40 of 40 copies inside its member span
+CCMP,CCMP,0001102934,"CMC Materials, Inc.",CMC Materials,sp400,2021-07-28,2022-06-23,12,ok,13 of 13 copies inside its member span
+CDK,CDK,0001609702,"CDK Global, Inc.",CDK Global,sp400,2021-07-28,2022-06-23,12,ok,13 of 13 copies inside its member span
+CE,CE,0001306830,Celanese Corp,Celanese,sp500,2021-09-01,2025-03-14,44,ok,39 of 39 copies inside its member span
+CERN,CERN,0000804753,CERNER Corp,Cerner,sp500,2021-09-01,2022-05-29,10,ok,11 of 11 copies inside its member span
+CHX,CHX,0001723089,ChampionX Corp,ChampionX,sp400,2021-07-28,2025-07-07,49,ok,42 of 43 copies inside its member span
+CIT,CIT,0001171825,CIT GROUP INC,CIT Group,sp400,2021-07-28,2021-12-25,6,ok,7 of 8 copies inside its member span
+CIVI,CIVI,0001509589,"CIVITAS RESOURCES, INC.",Civitas Resources,sp400,2023-10-16,2026-01-03,28,ok,21 of 21 copies inside its member span
+CMA,CMA,0000028412,COMERICA INC,Comerica,sp400+sp500,2021-09-01,2026-01-03,48,ok,44 of 44 copies inside its member span
+CMP,CMP,0001227654,COMPASS MINERALS INTERNATIONAL INC,Compass Minerals,sp400,2021-07-28,2022-01-24,7,ok,9 of 9 copies inside its member span
+CNK,CNK,0001385280,"Cinemark Holdings, Inc.",Cinemark Holdings,sp400,2021-07-28,2021-08-27,2,ok,4 of 4 copies inside its member span
+CNXC,CNXC,0001803599,Concentrix Corp,Concentrix,sp400,2021-07-28,2026-06-02,60,ok,48 of 48 copies inside its member span
+COHR@2022-07-05,COHR,0000021510,COHERENT INC,Coherent,sp400,2021-07-28,2022-06-23,12,ok,"The Coherent that was a member until II-VI bought it: COHR pointed to CIK 0000021510 in 12 copies to mid 2022; the one later copy (II-VI, after it took the name and ticker) is today's COHR, a different key"
+CONE,CONE,0001553023,CyrusOne Inc.,CyrusOne,sp400,2021-07-28,2022-03-25,9,ok,10 of 11 copies inside its member span
+COTY,COTY,0001024305,COTY INC.,Coty,sp400,2021-07-28,2026-06-02,60,ok,48 of 48 copies inside its member span
+CPB,CPB,0000016732,CAMPBELL'S Co,Campbell's,sp500,2021-09-01,2026-06-07,59,ok,47 of 47 copies inside its member span
+CPRI,CPRI,0001530721,Capri Holdings Ltd,Capri Holdings,sp400,2021-07-28,2026-07-02,61,ok,49 of 49 copies inside its member span
+CRI,CRI,0001060822,CARTERS INC,Carter's,sp400,2021-07-28,2024-12-09,42,ok,"Name check only tripped on the apostrophe: log 'Carter's', SEC 'CARTERS INC'; one CIK in 39 of 39 copies"
+CRNC,CRNC,0001768267,Cerence Inc.,Cerence,sp400,2021-07-28,2022-02-23,8,ok,10 of 10 copies inside its member span
+CTLT,CTLT,0001596783,"Catalent, Inc.",Catalent,sp500,2021-09-01,2024-12-14,41,ok,37 of 38 copies inside its member span
+CTRA,CTRA,0000858470,Coterra Energy Inc.,Coterra Energy,sp500,2021-09-01,2026-04-08,57,ok,43 of 46 copies inside its member span
+CTXS,CTXS,0000877890,CITRIX SYSTEMS INC,Citrix Systems,sp500,2021-09-01,2022-09-26,14,ok,13 of 14 copies inside its member span
+CZR,CZR,0001590895,"Caesars Entertainment, Inc.",Caesars Entertainment,sp500,2021-09-01,2025-09-10,50,ok,42 of 42 copies inside its member span
+DAN,DAN,0000026780,DANA INC,Dana Incorporated,sp400,2021-07-28,2023-06-18,24,ok,24 of 24 copies inside its member span
+DAY,DAY,0001725057,"Dayforce, Inc.",Ceridian,sp400+sp500,2021-07-28,2026-02-07,56,ok,Ceridian HCM renamed itself Dayforce and changed ticker CDAY to DAY on 1 Feb 2024 (alias already in aliases.csv); the DAY ticker shows this one CIK in all 15 copies from then to its takeover
+DEI,DEI,0001364250,Douglas Emmett Inc,Douglas Emmett,sp400,2021-07-28,2023-06-18,24,ok,24 of 24 copies inside its member span
+DFS,DFS,0001393612,Discover Financial Services,Discover Financial,sp500,2021-09-01,2025-05-13,46,ok,39 of 40 copies inside its member span
+DISCA,DISCA,0001437107,"Discovery, Inc.","Discovery, Inc.",sp500,2021-09-01,2022-03-30,8,ok,9 of 10 copies inside its member span
+DISCK,DISCK,,,"Discovery, Inc.",sp500,2021-09-01,2022-03-30,8,second_class,second share class of a company already in through its other class
+DISH,DISH,0001001082,DISH Network CORP,Dish Network,sp500,2021-09-01,2023-05-24,22,ok,21 of 21 copies inside its member span
+DRE,DRE,0000783280,DUKE REALTY CORP,Duke Realty,sp500,2021-09-01,2022-09-26,14,ok,14 of 14 copies inside its member span
+DXC,DXC,0001688568,DXC Technology Co,DXC Technology,sp500,2021-09-01,2023-09-21,26,ok,26 of 26 copies inside its member span
+EA,EA,0000712515,ELECTRONIC ARTS INC.,Electronic Arts,sp500,2021-09-01,2026-07-07,60,ok,48 of 48 copies inside its member span
+EBS,EBS,0001367644,Emergent BioSolutions Inc.,Emergent BioSolutions,sp400,2021-07-28,2021-11-25,5,ok,7 of 7 copies inside its member span
+EMN,EMN,0000915389,EASTMAN CHEMICAL CO,Eastman Chemical Co.,sp500,2021-09-01,2025-10-10,51,ok,42 of 42 copies inside its member span
+ENOV,ENOV,0001420800,Enovis CORP,Enovis,sp400,2021-07-28,2025-01-08,43,ok,29 of 39 copies inside its member span
+ENPH,ENPH,0001463101,"Enphase Energy, Inc.",Enphase Energy,sp500,2021-09-01,2025-09-10,50,ok,42 of 42 copies inside its member span
+ENR,ENR,0001632790,"ENERGIZER HOLDINGS, INC.",Energizer,sp400,2021-07-28,2023-09-16,27,ok,26 of 26 copies inside its member span
+ENV,ENV,0001337619,"ENVESTNET, INC.",Envestnet,sp400,2021-07-28,2023-10-16,28,ok,27 of 27 copies inside its member span
+EPAM,EPAM,0001352010,"EPAM Systems, Inc.",EPAM Systems,sp500,2021-12-30,2026-05-08,54,ok,42 of 42 copies inside its member span
+ETRN,ETRN,0001747009,Midstream Co LLC,Equitrans Midstream,sp400,2021-07-28,2024-07-12,37,ok,35 of 35 copies inside its member span
+ETSY,ETSY,0001370637,ETSY INC,Etsy,sp500,2021-09-01,2024-09-15,38,ok,35 of 35 copies inside its member span
+FL,FL,0000850209,"FOOT LOCKER, INC.",Foot Locker,sp400,2021-07-28,2023-09-16,27,ok,26 of 26 copies inside its member span
+FLO,FLO,0001128928,FLOWERS FOODS INC,Flowers Foods,sp400,2021-07-28,2026-05-03,59,ok,47 of 47 copies inside its member span
+FMC,FMC,0000037785,FMC CORP,FMC Corporation,sp500,2021-09-01,2025-03-14,44,ok,39 of 39 copies inside its member span
+FOXF,FOXF,0001424929,FOX FACTORY HOLDING CORP,Fox Factory,sp400,2021-07-28,2024-03-14,33,ok,32 of 32 copies inside its member span
+FRC,FRC,0001132979,FIRST REPUBLIC BANK,First Republic Bank,sp500,2021-09-01,2023-04-24,21,ok,20 of 21 copies inside its member span
+FULT,FULT,0000700564,FULTON FINANCIAL CORP,Fulton Financial Corporation,sp400,2021-07-28,2023-06-18,24,ok,24 of 24 copies inside its member span
+FYBR,FYBR,0000020520,"Frontier Communications Parent, Inc.",Frontier Communications,sp400,2022-10-21,2026-01-03,40,ok,32 of 32 copies inside its member span
+GO,GO,0001771515,Grocery Outlet Holding Corp.,Grocery Outlet,sp400,2021-07-28,2024-06-12,36,ok,34 of 34 copies inside its member span
+GT,GT,0000042582,GOODYEAR TIRE & RUBBER CO /OH/,Goodyear Tire & Rubber,sp400,2021-07-28,2026-07-02,61,ok,49 of 49 copies inside its member span
+GTLS,GTLS,0000892553,CHART INDUSTRIES INC,Chart Industries,sp400,2022-04-24,2026-07-02,52,ok,39 of 40 copies inside its member span
+GTM,GTM,0001794515,ZoomInfo Technologies Inc.,ZoomInfo,sp400,2023-07-18,2026-03-04,33,ok,6 of 24 copies inside its member span
+HAIN,HAIN,0000910406,HAIN CELESTIAL GROUP INC,Hain Celestial Group,sp400,2021-07-28,2022-09-21,15,ok,15 of 15 copies inside its member span
+HBI,HBI,0001359841,Hanesbrands Inc.,Hanesbrands,sp400+sp500,2021-09-01,2023-02-18,19,ok,19 of 19 copies inside its member span
+HCSG,HCSG,0000731012,HEALTHCARE SERVICES GROUP INC,Healthcare Services Group,sp400,2021-07-28,2021-08-27,2,ok,4 of 4 copies inside its member span
+HE,HE,0000354707,HAWAIIAN ELECTRIC INDUSTRIES INC,Hawaiian Electric Industries,sp400,2021-07-28,2023-09-16,27,ok,26 of 26 copies inside its member span
+HELE,HELE,0000916789,HELEN OF TROY LTD,Helen of Troy Limited,sp400,2021-07-28,2024-09-10,39,ok,36 of 36 copies inside its member span
+HES,HES,0000004447,HESS CORP,Hess Corporation,sp500,2021-09-01,2025-07-12,48,ok,41 of 42 copies inside its member span
+HIW,HIW,0000921082,"HIGHWOODS PROPERTIES, INC.",Highwoods Properties,sp400,2021-07-28,2023-09-16,27,ok,26 of 26 copies inside its member span
+HOLX,HOLX,0000859737,HOLOGIC INC,Hologic,sp500,2021-09-01,2026-04-08,57,ok,46 of 46 copies inside its member span
+HPP,HPP,0001482512,"Hudson Pacific Properties, Inc.",Hudson Pacific Properties,sp400,2021-07-28,2022-08-22,14,ok,14 of 14 copies inside its member span
+HR@2022-07-21,HR,0000899749,HEALTHCARE REALTY TRUST INC,Healthcare Realty Trust,sp400,2021-07-28,2022-06-23,12,ok,13 of 13 copies inside its member span
+HRC,HRC,0000047518,"Hill-Rom Holdings, Inc.",Hillrom,sp400,2021-07-28,2021-11-25,5,ok,Log 'Hillrom' is the trading name of Hill-Rom Holdings; one CIK in 7 of 7 copies
+HTZ,HTZ,0001657853,"HERTZ GLOBAL HOLDINGS, INC",Hertz,sp400,2023-03-20,2024-06-12,16,ok,17 of 17 copies inside its member span
+IAA,IAA,0001745041,"IAA, Inc.","IAA, Inc.",sp400,2021-07-28,2023-03-20,21,ok,20 of 21 copies inside its member span
+IART,IART,0000917520,INTEGRA LIFESCIENCES HOLDINGS CORP,Integra LifeSciences,sp400,2021-07-28,2024-06-12,36,ok,34 of 34 copies inside its member span
+ICUI,ICUI,0000883984,ICU MEDICAL INC/DE,ICU Medical,sp400,2021-07-28,2023-11-15,29,ok,28 of 28 copies inside its member span
+INFO,INFO,0001598014,IHS Markit Ltd.,IHS Markit,sp500,2021-09-01,2022-02-28,7,ok,8 of 9 copies inside its member span
+INT,INT,0000789460,WORLD FUEL SERVICES CORP,World Fuel Services,sp400,2021-07-28,2021-07-28,1,ok,3 of 3 copies inside its member span
+IPG,IPG,0000051644,"INTERPUBLIC GROUP OF COMPANIES, INC.",Interpublic Group,sp500,2021-09-01,2025-11-09,52,ok,43 of 43 copies inside its member span
+IRDM,IRDM,0001418819,Iridium Communications Inc.,Iridium Communications,sp400,2021-07-28,2025-12-04,54,ok,45 of 45 copies inside its member span
+JACK,JACK,0000807882,JACK IN THE BOX INC,Jack in the Box,sp400,2021-07-28,2022-01-24,7,ok,9 of 9 copies inside its member span
+JBGS,JBGS,0001689796,JBG SMITH Properties,JBG Smith,sp400,2021-07-28,2023-02-18,20,ok,20 of 20 copies inside its member span
+JBLU,JBLU,0001158463,JETBLUE AIRWAYS CORP,JetBlue,sp400,2021-07-28,2023-09-16,27,ok,26 of 26 copies inside its member span
+JHG,JHG,0001274173,JANUS HENDERSON GROUP PLC,Janus Henderson,sp400,2021-07-28,2026-06-02,60,ok,47 of 48 copies inside its member span
+JNPR,JNPR,0001043604,JUNIPER NETWORKS INC,Juniper Networks,sp500,2021-09-01,2025-06-12,47,ok,41 of 41 copies inside its member span
+JWN,JWN,0000072333,NORDSTROM INC,Nordstrom,sp400,2021-07-28,2025-05-08,47,ok,40 of 41 copies inside its member span
+K,K,0000055067,KELLANOVA,Kellanova,sp500,2021-09-01,2025-12-09,53,ok,43 of 44 copies inside its member span
+KAR,KAR,0001395942,"KAR Auction Services, Inc.",KAR Auction Services,sp400,2021-07-28,2021-11-25,5,ok,7 of 7 copies inside its member span
+KMPR,KMPR,0000860748,KEMPER Corp,Kemper Corporation,sp400,2021-07-28,2026-03-04,57,ok,46 of 46 copies inside its member span
+KMT,KMT,0000055242,KENNAMETAL INC,Kennametal,sp400,2021-07-28,2023-02-18,20,ok,20 of 20 copies inside its member span
+KMX,KMX,0001170010,CARMAX INC,CarMax,sp500,2021-09-01,2025-10-10,51,ok,42 of 42 copies inside its member span
+KSS,KSS,0000885639,KOHLS Corp,Kohl's,sp400,2021-07-28,2023-09-16,27,ok,"Name check only tripped on the apostrophe: log 'Kohl's', SEC 'KOHLS Corp'; one CIK in 26 of 26 copies"
+KSU,KSU,0000054480,KANSAS CITY SOUTHERN,Kansas City Southern,sp500,2021-09-01,2021-11-30,4,ok,6 of 6 copies inside its member span
+KVUE,KVUE,0001944048,Kenvue Inc.,Kenvue,sp500,2023-09-21,2026-08-06,36,ok,26 of 26 copies inside its member span
+LEG,LEG,0000058492,LEGGETT & PLATT INC,Leggett & Platt,sp400+sp500,2021-09-01,2024-06-12,35,ok,33 of 33 copies inside its member span
+LGND,LGND,0000886163,LIGAND PHARMACEUTICALS INC,Ligand Pharmaceuticals,sp400,2021-07-28,2021-08-27,2,ok,4 of 4 copies inside its member span
+LHCG,LHCG,0001303313,"LHC Group, Inc",LHC Group,sp400,2021-07-28,2023-02-18,20,ok,19 of 20 copies inside its member span
+LKQ,LKQ,0001065696,LKQ CORP,LKQ Corp,sp500,2021-09-01,2025-12-09,53,ok,44 of 44 copies inside its member span
+LNC,LNC,0000059558,LINCOLN NATIONAL CORP,Lincoln National Corporation,sp500,2021-09-01,2023-08-22,25,ok,25 of 25 copies inside its member span
+LNW,LNW,0000750004,"Light & Wonder, Inc.",Light & Wonder,sp400,2021-07-28,2025-11-04,53,ok,33 of 44 copies inside its member span
+LSI,LSI,0000944314,"LIFE STORAGE, INC.",Life Storage,sp400,2021-07-28,2023-07-18,25,ok,24 of 24 copies inside its member span
+LUMN,LUMN,0000018926,"Lumen Technologies, Inc.",Lumen Technologies,sp500,2021-09-01,2023-02-23,19,ok,19 of 19 copies inside its member span
+LW,LW,0001679273,"Lamb Weston Holdings, Inc.",Lamb Weston Holdings,sp500,2021-09-01,2026-03-09,56,ok,46 of 46 copies inside its member span
+MAC,MAC,0000912242,MACERICH CO,Macerich,sp400,2021-07-28,2023-06-18,24,ok,24 of 24 copies inside its member span
+MAN,MAN,0000871763,ManpowerGroup Inc.,ManpowerGroup,sp400,2021-07-28,2025-09-05,51,ok,43 of 43 copies inside its member span
+MASI,MASI,0000937556,MASIMO CORP,Masimo,sp400,2021-07-28,2026-06-02,60,ok,47 of 48 copies inside its member span
+MCY,MCY,0000064996,MERCURY GENERAL CORP,Mercury General,sp400,2021-07-28,2022-08-22,14,ok,14 of 14 copies inside its member span
+MDU,MDU,0000067716,MDU RESOURCES GROUP INC,MDU Resources,sp400,2021-07-28,2024-10-10,40,ok,36 of 36 copies inside its member span
+MHK,MHK,0000851968,MOHAWK INDUSTRIES INC,Mohawk Industries,sp500,2021-09-01,2025-12-09,53,ok,44 of 44 copies inside its member span
+MIME,MIME,0001644675,Mimecast Ltd,Mimecast,sp400,2021-09-26,2022-04-24,8,ok,10 of 10 copies inside its member span
+MKTX,MKTX,0001278021,MARKETAXESS HOLDINGS INC,MarketAxess,sp500,2021-09-01,2025-09-10,50,ok,42 of 42 copies inside its member span
+MLKN,MLKN,0000066382,"MILLERKNOLL, INC.",MillerKnoll,sp400,2021-07-28,2022-09-21,15,ok,10 of 15 copies inside its member span
+MODG,MODG,0000837465,Topgolf Callaway Brands Corp.,Topgolf Callaway Brands,sp400,2021-07-28,2023-12-15,30,ok,16 of 29 copies inside its member span
+MPW,MPW,0001287865,MEDICAL PROPERTIES TRUST INC,Medical Properties Trust,sp400,2021-07-28,2024-03-14,33,ok,32 of 32 copies inside its member span
+MRCY,MRCY,0001049521,MERCURY SYSTEMS INC,Mercury Systems,sp400,2021-07-28,2023-08-17,26,ok,25 of 25 copies inside its member span
+MRO,MRO,0000101778,MARATHON OIL CORP,Marathon Oil,sp500,2021-09-01,2024-11-14,40,ok,37 of 37 copies inside its member span
+MTCH,MTCH,0000891103,"Match Group, Inc.",Match Group,sp500,2021-10-01,2026-03-09,55,ok,45 of 45 copies inside its member span
+MTX,MTX,0000891014,MINERALS TECHNOLOGIES INC,Minerals Technologies,sp400,2021-07-28,2022-08-22,14,ok,14 of 14 copies inside its member span
+NARI,NARI,0001531048,"Inari Medical, Inc.",Inari Medical,sp400,2022-05-24,2024-03-14,23,ok,22 of 22 copies inside its member span
+NATI,NATI,0000935494,NATIONAL INSTRUMENTS CORP,National Instruments,sp400,2021-07-28,2023-09-16,27,ok,26 of 26 copies inside its member span
+NAVI,NAVI,0001593538,NAVIENT CORP,Navient,sp400,2021-07-28,2023-06-18,24,ok,24 of 24 copies inside its member span
+NEOG,NEOG,0000711377,NEOGEN CORP,Neogen,sp400,2021-07-28,2025-03-09,45,ok,40 of 40 copies inside its member span
+NGVT,NGVT,0001653477,Ingevity Corp,Ingevity Corp.,sp400,2021-07-28,2023-06-18,24,ok,24 of 24 copies inside its member span
+NKTR,NKTR,0000906709,NEKTAR THERAPEUTICS,Nektar Therapeutics,sp400,2021-07-28,2021-11-25,5,ok,7 of 7 copies inside its member span
+NLSN,NLSN,0001492633,Nielsen Holdings plc,Nielsen Holdings,sp500,2021-09-01,2022-09-26,14,ok,13 of 14 copies inside its member span
+NSA,NSA,0001618563,National Storage Affiliates Trust,National Storage Affiliates Trust,sp400,2021-07-28,2026-07-02,61,ok,49 of 49 copies inside its member span
+NSP,NSP,0001000753,"INSPERITY, INC.",Insperity,sp400,2021-07-28,2025-12-04,54,ok,45 of 45 copies inside its member span
+NTCT,NTCT,0001078075,NETSCOUT SYSTEMS INC,NetScout Systems,sp400,2021-07-28,2021-10-26,4,ok,6 of 6 copies inside its member span
+NUS,NUS,0001021561,"NU SKIN ENTERPRISES, INC.",Nu Skin Enterprises,sp400,2021-07-28,2022-11-20,17,ok,17 of 17 copies inside its member span
+NUVA,NUVA,0001142596,NUVASIVE INC,NuVasive,sp400,2021-07-28,2022-11-20,17,ok,17 of 17 copies inside its member span
+NWL,NWL,0000814453,NEWELL BRANDS INC.,Newell Brands,sp500,2021-09-01,2023-08-22,25,ok,25 of 25 copies inside its member span
+OGN,OGN,0001821825,Organon & Co.,Organon & Co.,sp500,2021-09-01,2023-09-21,26,ok,26 of 26 copies inside its member span
+OLN,OLN,0000074303,OLIN Corp,Olin Corporation,sp400,2021-07-28,2026-07-02,61,ok,49 of 49 copies inside its member span
+OMCL,OMCL,0000926326,"OMNICELL, INC.",Omnicell,sp400,2022-07-23,2023-09-16,15,ok,14 of 14 copies inside its member span
+PACW,PACW,0001102112,PACWEST BANCORP,PacWest Bancorp,sp400,2021-07-28,2023-03-20,21,ok,21 of 21 copies inside its member span
+PAYC,PAYC,0001590955,"Paycom Software, Inc.",Paycom,sp500,2021-09-01,2026-03-09,56,ok,46 of 46 copies inside its member span
+PBCT,PBCT,0001378946,"People's United Financial, Inc.",People's United Financial,sp500,2021-09-01,2022-03-30,8,ok,9 of 10 copies inside its member span
+PCH,PCH,0001338749,POTLATCHDELTIC CORP,PotlatchDeltic,sp400,2021-07-28,2026-01-03,55,ok,45 of 45 copies inside its member span
+PDCE,PDCE,0000077877,"PDC ENERGY, INC.",PDC Energy,sp400,2022-02-23,2023-07-18,18,ok,17 of 17 copies inside its member span
+PDCO,PDCO,0000891024,"PATTERSON COMPANIES, INC.",Patterson Companies,sp400,2021-07-28,2023-12-15,30,ok,29 of 29 copies inside its member span
+PEB,PEB,0001474098,Pebblebrook Hotel Trust,Pebblebrook Hotel Trust,sp400,2021-07-28,2023-02-18,20,ok,20 of 20 copies inside its member span
+PENN,PENN,0000921738,"PENN Entertainment, Inc.",Penn Entertainment,sp400+sp500,2021-09-01,2024-06-12,35,ok,33 of 33 copies inside its member span
+PGNY,PGNY,0001551306,"Progyny, Inc.",Progyny,sp400,2021-07-28,2024-09-10,39,ok,36 of 36 copies inside its member span
+POOL,POOL,0000945841,POOL CORP,Pool Corporation,sp500,2021-09-01,2026-06-07,59,ok,47 of 47 copies inside its member span
+POWI,POWI,0000833640,POWER INTEGRATIONS INC,Power Integrations,sp400,2021-12-25,2025-12-04,49,ok,40 of 40 copies inside its member span
+PRG,PRG,0001808834,"PROG Holdings, Inc.",PROG Holdings,sp400,2021-07-28,2022-03-25,9,ok,11 of 11 copies inside its member span
+PRGO,PRGO,0001585364,PERRIGO Co plc,Perrigo,sp400+sp500,2021-09-01,2025-12-04,53,ok,44 of 44 copies inside its member span
+PSB,PSB,0000866368,"PS BUSINESS PARKS, INC./MD",PS Business Parks,sp400,2021-07-28,2022-06-23,12,ok,13 of 13 copies inside its member span
+PXD,PXD,0001038357,PIONEER NATURAL RESOURCES CO,Pioneer Natural Resources,sp500,2021-09-01,2024-04-18,33,ok,32 of 32 copies inside its member span
+PZZA,PZZA,0000901491,PAPA JOHNS INTERNATIONAL INC,Papa John's,sp400,2021-07-28,2023-09-16,27,ok,26 of 26 copies inside its member span
+QDEL,QDEL,0001906324,QuidelOrtho Corp,QuidelOrtho,sp400,2021-07-28,2024-07-12,37,ok,"Two CIKs under one ticker: Quidel (0000353569, 12 copies) until May 2022, then QuidelOrtho (0001906324, 23 copies). The later one is used; earlier dates stay unscored and are counted"
+QRVO,QRVO,0001604778,"Qorvo, Inc.",Qorvo,sp500,2021-09-01,2024-12-14,41,ok,38 of 38 copies inside its member span
+RAMP,RAMP,0000733269,"LiveRamp Holdings, Inc.",LiveRamp,sp400,2021-07-28,2022-05-24,11,ok,12 of 12 copies inside its member span
+RCM,RCM,0001910851,R1 RCM Inc. /DE,R1 RCM,sp400,2021-07-28,2024-11-09,41,ok,"Two CIKs under one ticker: R1 RCM (0001472595, 12 copies) until its June 2022 holding-company change, then R1 RCM /DE (0001910851, 26 copies). The later one is used; earlier dates stay unscored and are counted"
+RHI,RHI,0000315213,ROBERT HALF INC.,Robert Half,sp500,2021-09-01,2024-06-17,35,ok,33 of 33 copies inside its member span
+ROKU,ROKU,0001428439,"ROKU, INC","Roku, Inc.",sp400,2026-07-02,2026-07-02,1,ok,2 of 2 copies inside its member span
+RUN,RUN,0001469367,Sunrun Inc.,Sunrun,sp400,2021-07-28,2024-03-14,33,ok,32 of 32 copies inside its member span
+RXO,RXO,0001929561,"RXO, Inc.",RXO,sp400,2022-11-20,2022-12-20,2,ok,4 of 4 copies inside its member span
+SABR,SABR,0001597033,Sabre Corp,Sabre,sp400,2021-07-28,2022-11-20,17,ok,17 of 17 copies inside its member span
+SAFM,SAFM,0000812128,SANDERSON FARMS INC,Sanderson Farms,sp400,2021-07-28,2022-07-23,13,ok,13 of 13 copies inside its member span
+SAIL,SAIL,0001627857,"Sailpoint Technologies Holdings, Inc.",SailPoint Technologies,sp400,2021-07-28,2022-07-23,13,ok,13 of 13 copies inside its member span
+SAM,SAM,0000949870,BOSTON BEER CO INC,Boston Beer Company,sp400,2021-07-28,2026-07-02,61,ok,49 of 49 copies inside its member span
+SBNY,SBNY,0001288784,Signature Bank Corp,Signature Bank,sp400+sp500,2021-07-28,2023-02-23,20,ok,19 of 20 copies inside its member span
+SEDG,SEDG,0001419612,"SOLAREDGE TECHNOLOGIES, INC.",SolarEdge,sp400+sp500,2021-07-28,2023-11-20,29,ok,28 of 28 copies inside its member span
+SEE,SEE,0001012100,SEALED AIR CORP/DE,Sealed Air,sp500,2021-09-01,2023-11-20,28,ok,27 of 27 copies inside its member span
+SIVB,SIVB,0000719739,SVB FINANCIAL GROUP,SVB Financial,sp500,2021-09-01,2023-02-23,19,ok,18 of 19 copies inside its member span
+SIX,SIX,0000701374,Six Flags Entertainment Corp,Six Flags,sp400,2021-07-28,2022-07-23,13,ok,13 of 13 copies inside its member span
+SKX,SKX,0001065837,SKECHERS USA INC,Skechers,sp400,2021-07-28,2025-09-05,51,ok,43 of 43 copies inside its member span
+SLG,SLG,0001040971,SL GREEN REALTY CORP,SL Green Realty,sp400,2021-07-28,2023-02-18,20,ok,20 of 20 copies inside its member span
+SNV,SNV,0000018349,SYNOVUS FINANCIAL CORP,Synovus,sp400,2021-07-28,2025-12-04,54,ok,45 of 45 copies inside its member span
+SPWR,SPWR,0000867773,SUNPOWER CORP,SunPower,sp400,2021-10-26,2023-06-18,21,ok,21 of 21 copies inside its member span
+SRC,SRC,0001308606,"SPIRIT REALTY CAPITAL, INC.",Spirit Realty,sp400,2021-07-28,2024-01-14,31,ok,30 of 30 copies inside its member span
+SRCL,SRCL,0000861878,STERICYCLE INC,Stericycle,sp400,2021-07-28,2024-10-10,40,ok,36 of 36 copies inside its member span
+SRPT,SRPT,0000873303,"Sarepta Therapeutics, Inc.",Sarepta Therapeutics,sp400,2024-06-12,2025-08-06,15,ok,11 of 11 copies inside its member span
+STAA,STAA,0000718937,STAAR SURGICAL CO,STAAR Surgical,sp400,2021-07-28,2023-08-17,26,ok,25 of 25 copies inside its member span
+STL,STL,0001070154,STERLING BANCORP,Sterling Bancorp,sp400,2021-07-28,2022-01-24,7,ok,8 of 9 copies inside its member span
+STOR,STOR,0001538990,STORE CAPITAL Corp,Store Capital,sp400,2021-07-28,2023-01-19,19,ok,18 of 19 copies inside its member span
+STRA,STRA,0001013934,"Strategic Education, Inc.","Strategic Education, Inc.",sp400,2021-07-28,2021-07-28,1,ok,3 of 3 copies inside its member span
+SWAV,SWAV,0001642545,"Shockwave Medical, Inc.",Shockwave Medical,sp400,2022-06-23,2024-05-13,24,ok,23 of 23 copies inside its member span
+SWN,SWN,0000007332,SOUTHWESTERN ENERGY CO,Southwestern Energy,sp400,2022-07-23,2024-09-10,27,ok,24 of 24 copies inside its member span
+SXT,SXT,0000310142,SENSIENT TECHNOLOGIES CORP,Sensient Technologies,sp400,2021-07-28,2023-09-16,27,ok,26 of 26 copies inside its member span
+SYNH,SYNH,0001610950,"Syneos Health, Inc.",Syneos Health,sp400,2021-07-28,2023-09-16,27,ok,26 of 26 copies inside its member span
+TAP,TAP,0000024545,MOLSON COORS BEVERAGE CO,Molson Coors,sp500,2021-09-01,2026-08-06,61,ok,49 of 49 copies inside its member span
+TDC,TDC,0000816761,TERADATA CORP /DE/,Teradata,sp400,2021-07-28,2025-03-09,45,ok,40 of 40 copies inside its member span
+TDS,TDS,0001051512,TELEPHONE & DATA SYSTEMS INC /DE/,Telephone and Data Systems,sp400,2021-07-28,2021-11-25,5,ok,7 of 7 copies inside its member span
+TFX,TFX,0000096943,TELEFLEX INC,Teleflex,sp500,2021-09-01,2025-03-14,44,ok,39 of 39 copies inside its member span
+TGNA,TGNA,0000039899,TEGNA INC,Tegna Inc.,sp400,2021-07-28,2024-09-10,39,ok,36 of 36 copies inside its member span
+THS,THS,0001320695,"TreeHouse Foods, Inc.",TreeHouse Foods,sp400,2021-07-28,2021-08-27,2,ok,4 of 4 copies inside its member span
+TMHC,TMHC,0001562476,Taylor Morrison Home Corp,Taylor Morrison,sp400,2021-07-28,2026-07-02,61,ok,49 of 49 copies inside its member span
+TNDM,TNDM,0001438133,TANDEM DIABETES CARE INC,Tandem Diabetes Care,sp400,2021-09-26,2023-02-18,18,ok,18 of 18 copies inside its member span
+TPH,TPH,0001561680,"Tri Pointe Homes, Inc.",Tri Pointe Homes,sp400,2021-07-28,2022-04-24,10,ok,12 of 12 copies inside its member span
+TR,TR,0000098677,TOOTSIE ROLL INDUSTRIES INC,Tootsie Roll,sp400,2021-07-28,2021-11-25,5,ok,7 of 7 copies inside its member span
+TREE,TREE,0001434621,"LendingTree, Inc.",LendingTree,sp400,2021-07-28,2021-09-26,3,ok,5 of 5 copies inside its member span
+TRIP,TRIP,0001526520,"TripAdvisor, Inc.",Tripadvisor,sp400,2021-07-28,2023-09-16,27,ok,26 of 26 copies inside its member span
+TRMK,TRMK,0000036146,TRUSTMARK CORP,Trustmark Corporation,sp400,2021-07-28,2021-08-27,2,ok,4 of 4 copies inside its member span
+TRN,TRN,0000099780,TRINITY INDUSTRIES INC,Trinity Industries,sp400,2021-07-28,2022-05-24,11,ok,12 of 12 copies inside its member span
+TTD,TTD,0001671933,"Trade Desk, Inc.",The Trade Desk,sp500,2025-08-11,2026-08-06,13,ok,9 of 9 copies inside its member span
+TWTR,TWTR,0001418091,"TWITTER, INC.",Twitter,sp500,2021-09-01,2022-10-26,15,ok,14 of 15 copies inside its member span
+UA,UA,,,Under Armour (Class C),sp500,2021-09-01,2022-05-29,10,second_class,second share class of a company already in through its other class
+UA/UAA,UAA,0001336917,"Under Armour, Inc.",Under Armour,sp400,2022-06-23,2025-12-04,43,ok,34 of 34 copies inside its member span
+UAA,UAA,0001336917,"Under Armour, Inc.",Under Armour,sp500,2021-09-01,2022-05-29,10,ok,11 of 11 copies inside its member span
+UE,UE,0001611547,Urban Edge Properties,Urban Edge Properties,sp400,2021-07-28,2022-01-24,7,ok,9 of 9 copies inside its member span
+UMPQ,UMPQ,0001077771,UMPQUA HOLDINGS CORP,Umpqua Bank,sp400,2021-07-28,2023-02-18,20,ok,19 of 20 copies inside its member span
+UNVR,UNVR,0001494319,Univar Solutions Inc.,Univar Solutions,sp400,2021-07-28,2023-07-18,25,ok,24 of 24 copies inside its member span
+URBN,URBN,0000912615,URBAN OUTFITTERS INC,Urban Outfitters,sp400,2021-07-28,2022-05-24,11,ok,12 of 12 copies inside its member span
+VAC,VAC,0001524358,MARRIOTT VACATIONS WORLDWIDE Corp,Marriott Vacations Worldwide,sp400,2021-07-28,2025-12-04,54,ok,45 of 45 copies inside its member span
+VSAT,VSAT,0000797721,VIASAT INC,Viasat,sp400,2021-07-28,2023-02-18,20,ok,20 of 20 copies inside its member span
+VSCO (NOW VSXY),VSCO,0001856437,Victoria's Secret & Co.,Victoria's Secret,sp400,2021-08-27,2023-06-18,23,ok,23 of 23 copies inside its member span
+VSH,VSH,0000103730,VISHAY INTERTECHNOLOGY INC,Vishay Intertechnology,sp400,2021-07-28,2024-12-09,42,ok,39 of 39 copies inside its member span
+VSTS,VSTS,0001967649,Vestis Corp,Vestis,sp400,2023-10-16,2023-12-15,3,ok,4 of 5 copies inside its member span
+VYX,VYX,0000070866,NCR VOYIX Corp,NCR Voyix,sp400,2021-07-28,2023-12-15,30,ok,3 of 29 copies inside its member span
+WAFD,WAFD,0000936528,WASHINGTON FEDERAL INC,"WaFd, Inc.",sp400,2021-07-28,2023-02-18,20,ok,"Log 'WaFd, Inc.' is Washington Federal's later name; one CIK in 20 of 20 copies"
+WBA,WBA,0001618921,"Walgreens Boots Alliance, Inc.",Walgreens Boots Alliance,sp500,2021-09-01,2025-08-11,49,ok,42 of 42 copies inside its member span
+WBD,WBD,0001437107,"Warner Bros. Discovery, Inc.",Warner Bros. Discovery,sp500,2022-04-29,2026-08-06,53,ok,40 of 41 copies inside its member span
+WBS,WBS,0000801337,WEBSTER FINANCIAL CORP,Webster Bank,sp400,2021-07-28,2026-07-02,61,ok,49 of 49 copies inside its member span
+WEN,WEN,0000030697,Wendy's Co,Wendy's,sp400,2021-07-28,2025-09-05,51,ok,43 of 43 copies inside its member span
+WERN,WERN,0000793074,WERNER ENTERPRISES INC,Werner Enterprises,sp400,2021-07-28,2024-06-12,36,ok,34 of 34 copies inside its member span
+WLY,WLY,0000107140,"JOHN WILEY & SONS, INC.",John Wiley & Sons,sp400,2021-07-28,2023-06-18,24,ok,14 of 24 copies inside its member span
+WOLF,WOLF,0000895419,"WOLFSPEED, INC.",Wolfspeed,sp400,2021-07-28,2024-09-10,39,ok,32 of 36 copies inside its member span
+WOR,WOR,0000108516,WORTHINGTON INDUSTRIES INC,Worthington Industries,sp400,2021-07-28,2023-11-15,29,ok,28 of 28 copies inside its member span
+WRI,WRI,0000828916,WEINGARTEN REALTY INVESTORS /TX/,Weingarten Realty,sp400,2021-07-28,2021-07-28,1,ok,3 of 3 copies inside its member span
+WRK,WRK,0001732845,WestRock Co,WestRock,sp500,2021-09-01,2024-06-17,35,ok,33 of 33 copies inside its member span
+WU,WU,0001365135,Western Union CO,Western Union,sp400+sp500,2021-09-01,2025-10-05,51,ok,42 of 42 copies inside its member span
+WW,WW,0000105319,"WW INTERNATIONAL, INC.",WW International,sp400,2021-07-28,2021-08-27,2,ok,4 of 4 copies inside its member span
+X,X,0001163302,UNITED STATES STEEL CORP,U.S. Steel,sp400,2021-07-28,2025-06-07,48,ok,42 of 42 copies inside its member span
+XEC,XEC,0001168054,CIMAREX ENERGY CO,Cimarex Energy,sp400,2021-07-28,2021-09-26,3,ok,4 of 5 copies inside its member span
+XLNX,XLNX,0000743988,XILINX INC,Xilinx,sp500,2021-09-01,2022-01-29,6,ok,7 of 8 copies inside its member span
+XRX,XRX,0001770450,Xerox Holdings Corp,Xerox,sp400,2021-07-28,2023-09-16,27,ok,26 of 26 copies inside its member span
+Y,Y,0000775368,ALLEGHANY CORP /DE,Alleghany,sp400,2021-07-28,2022-09-21,15,ok,15 of 15 copies inside its member span
+YELP,YELP,0001345016,YELP INC,Yelp,sp400,2021-07-28,2022-05-24,11,ok,12 of 12 copies inside its member span
+ZD,ZD,0001084048,"ZIFF DAVIS, INC.",Ziff Davis,sp400,2021-07-28,2024-09-10,39,ok,32 of 36 copies inside its member span

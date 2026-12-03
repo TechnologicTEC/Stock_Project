@@ -1,0 +1,2137 @@
+{
+  "sp500": {
+    "window": [
+      "2021-09-01",
+      "2026-08-31"
+    ],
+    "n_dates": 61,
+    "todays_list": 503,
+    "log": {
+      "rows_read": 415,
+      "rows_unread": 0,
+      "first": "1976-07-01",
+      "last": "2026-10-30",
+      "after_list_date": [],
+      "unused_aliases": []
+    },
+    "tolerance": 5,
+    "dates_outside_tolerance": [],
+    "reliable": true,
+    "deviation_range": [
+      0,
+      0
+    ],
+    "distinct_problems": [],
+    "first_date": {
+      "date": "2021-09-01",
+      "tickers": 505,
+      "companies": 500,
+      "deviation": 0,
+      "within_tolerance": true,
+      "problems": [],
+      "today_not_yet_members": 80,
+      "of_which_in_the_other_index_then": 22,
+      "members_missing_today": 82,
+      "missing_by_reason": {
+        "moved to a smaller index": 51,
+        "taken over or merged": 28,
+        "other or not stated": 1,
+        "failed or delisted": 2
+      }
+    },
+    "last_date": {
+      "date": "2026-08-06",
+      "tickers": 503,
+      "companies": 500,
+      "deviation": 0,
+      "within_tolerance": true,
+      "problems": [],
+      "today_not_yet_members": 7,
+      "of_which_in_the_other_index_then": 4,
+      "members_missing_today": 7,
+      "missing_by_reason": {
+        "moved to a smaller index": 4,
+        "taken over or merged": 3
+      }
+    },
+    "distinct_today_names_ever_not_yet_members": 81,
+    "distinct_members_ever_missing_today": 94,
+    "ever_missing_by_reason": {
+      "moved to a smaller index": 59,
+      "taken over or merged": 31,
+      "other or not stated": 1,
+      "failed or delisted": 3
+    },
+    "per_date": [
+      {
+        "date": "2021-09-01",
+        "tickers": 505,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 80,
+        "of_which_in_the_other_index_then": 22,
+        "members_missing_today": 82,
+        "missing_by_reason": {
+          "moved to a smaller index": 51,
+          "taken over or merged": 28,
+          "other or not stated": 1,
+          "failed or delisted": 2
+        }
+      },
+      {
+        "date": "2021-10-01",
+        "tickers": 505,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 79,
+        "of_which_in_the_other_index_then": 21,
+        "members_missing_today": 81,
+        "missing_by_reason": {
+          "moved to a smaller index": 49,
+          "taken over or merged": 29,
+          "other or not stated": 1,
+          "failed or delisted": 2
+        }
+      },
+      {
+        "date": "2021-10-31",
+        "tickers": 505,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 79,
+        "of_which_in_the_other_index_then": 21,
+        "members_missing_today": 81,
+        "missing_by_reason": {
+          "moved to a smaller index": 49,
+          "taken over or merged": 29,
+          "other or not stated": 1,
+          "failed or delisted": 2
+        }
+      },
+      {
+        "date": "2021-11-30",
+        "tickers": 505,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 79,
+        "of_which_in_the_other_index_then": 21,
+        "members_missing_today": 81,
+        "missing_by_reason": {
+          "moved to a smaller index": 49,
+          "taken over or merged": 29,
+          "other or not stated": 1,
+          "failed or delisted": 2
+        }
+      },
+      {
+        "date": "2021-12-30",
+        "tickers": 505,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 78,
+        "of_which_in_the_other_index_then": 20,
+        "members_missing_today": 80,
+        "missing_by_reason": {
+          "failed or delisted": 3,
+          "moved to a smaller index": 48,
+          "taken over or merged": 28,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2022-01-29",
+        "tickers": 505,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 78,
+        "of_which_in_the_other_index_then": 20,
+        "members_missing_today": 80,
+        "missing_by_reason": {
+          "failed or delisted": 3,
+          "moved to a smaller index": 48,
+          "taken over or merged": 28,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2022-02-28",
+        "tickers": 505,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 76,
+        "of_which_in_the_other_index_then": 19,
+        "members_missing_today": 78,
+        "missing_by_reason": {
+          "failed or delisted": 3,
+          "moved to a smaller index": 47,
+          "taken over or merged": 27,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2022-03-30",
+        "tickers": 505,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 76,
+        "of_which_in_the_other_index_then": 19,
+        "members_missing_today": 78,
+        "missing_by_reason": {
+          "failed or delisted": 3,
+          "moved to a smaller index": 48,
+          "taken over or merged": 26,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2022-04-29",
+        "tickers": 504,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 75,
+        "of_which_in_the_other_index_then": 18,
+        "members_missing_today": 76,
+        "missing_by_reason": {
+          "moved to a smaller index": 48,
+          "taken over or merged": 24,
+          "failed or delisted": 3,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2022-05-29",
+        "tickers": 504,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 75,
+        "of_which_in_the_other_index_then": 18,
+        "members_missing_today": 76,
+        "missing_by_reason": {
+          "moved to a smaller index": 48,
+          "taken over or merged": 24,
+          "failed or delisted": 3,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2022-06-28",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 72,
+        "of_which_in_the_other_index_then": 18,
+        "members_missing_today": 72,
+        "missing_by_reason": {
+          "moved to a smaller index": 45,
+          "taken over or merged": 23,
+          "failed or delisted": 3,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2022-07-28",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 72,
+        "of_which_in_the_other_index_then": 18,
+        "members_missing_today": 72,
+        "missing_by_reason": {
+          "moved to a smaller index": 45,
+          "taken over or merged": 23,
+          "failed or delisted": 3,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2022-08-27",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 72,
+        "of_which_in_the_other_index_then": 18,
+        "members_missing_today": 72,
+        "missing_by_reason": {
+          "moved to a smaller index": 45,
+          "taken over or merged": 23,
+          "failed or delisted": 3,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2022-09-26",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 70,
+        "of_which_in_the_other_index_then": 18,
+        "members_missing_today": 70,
+        "missing_by_reason": {
+          "moved to a smaller index": 43,
+          "taken over or merged": 23,
+          "failed or delisted": 3,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2022-10-26",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 67,
+        "of_which_in_the_other_index_then": 16,
+        "members_missing_today": 67,
+        "missing_by_reason": {
+          "moved to a smaller index": 43,
+          "taken over or merged": 20,
+          "failed or delisted": 3,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2022-11-25",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 66,
+        "of_which_in_the_other_index_then": 16,
+        "members_missing_today": 66,
+        "missing_by_reason": {
+          "moved to a smaller index": 43,
+          "taken over or merged": 19,
+          "failed or delisted": 3,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2022-12-25",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 64,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 64,
+        "missing_by_reason": {
+          "moved to a smaller index": 42,
+          "taken over or merged": 18,
+          "failed or delisted": 3,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2023-01-24",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 63,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 63,
+        "missing_by_reason": {
+          "moved to a smaller index": 41,
+          "taken over or merged": 18,
+          "failed or delisted": 3,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2023-02-23",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 63,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 63,
+        "missing_by_reason": {
+          "moved to a smaller index": 41,
+          "taken over or merged": 18,
+          "failed or delisted": 3,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2023-03-25",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 60,
+        "of_which_in_the_other_index_then": 14,
+        "members_missing_today": 60,
+        "missing_by_reason": {
+          "moved to a smaller index": 40,
+          "taken over or merged": 18,
+          "other or not stated": 1,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2023-04-24",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 60,
+        "of_which_in_the_other_index_then": 14,
+        "members_missing_today": 60,
+        "missing_by_reason": {
+          "moved to a smaller index": 40,
+          "taken over or merged": 18,
+          "other or not stated": 1,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2023-05-24",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 59,
+        "of_which_in_the_other_index_then": 13,
+        "members_missing_today": 59,
+        "missing_by_reason": {
+          "moved to a smaller index": 40,
+          "taken over or merged": 18,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2023-06-23",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 58,
+        "of_which_in_the_other_index_then": 13,
+        "members_missing_today": 58,
+        "missing_by_reason": {
+          "moved to a smaller index": 39,
+          "taken over or merged": 18,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2023-07-23",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 58,
+        "of_which_in_the_other_index_then": 13,
+        "members_missing_today": 58,
+        "missing_by_reason": {
+          "moved to a smaller index": 39,
+          "taken over or merged": 18,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2023-08-22",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 58,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 58,
+        "missing_by_reason": {
+          "moved to a smaller index": 39,
+          "taken over or merged": 18,
+          "other or not stated": 1
+        }
+      },
+      {
+        "date": "2023-09-21",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 56,
+        "of_which_in_the_other_index_then": 17,
+        "members_missing_today": 56,
+        "missing_by_reason": {
+          "moved to a smaller index": 37,
+          "taken over or merged": 19
+        }
+      },
+      {
+        "date": "2023-10-21",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 53,
+        "of_which_in_the_other_index_then": 16,
+        "members_missing_today": 53,
+        "missing_by_reason": {
+          "moved to a smaller index": 35,
+          "taken over or merged": 18
+        }
+      },
+      {
+        "date": "2023-11-20",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 53,
+        "of_which_in_the_other_index_then": 16,
+        "members_missing_today": 53,
+        "missing_by_reason": {
+          "moved to a smaller index": 35,
+          "taken over or merged": 18
+        }
+      },
+      {
+        "date": "2023-12-20",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 51,
+        "of_which_in_the_other_index_then": 16,
+        "members_missing_today": 51,
+        "missing_by_reason": {
+          "moved to a smaller index": 33,
+          "taken over or merged": 18
+        }
+      },
+      {
+        "date": "2024-01-19",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 51,
+        "of_which_in_the_other_index_then": 17,
+        "members_missing_today": 51,
+        "missing_by_reason": {
+          "moved to a smaller index": 33,
+          "taken over or merged": 18
+        }
+      },
+      {
+        "date": "2024-02-18",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 51,
+        "of_which_in_the_other_index_then": 17,
+        "members_missing_today": 51,
+        "missing_by_reason": {
+          "moved to a smaller index": 33,
+          "taken over or merged": 18
+        }
+      },
+      {
+        "date": "2024-03-19",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 49,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 49,
+        "missing_by_reason": {
+          "moved to a smaller index": 31,
+          "taken over or merged": 18
+        }
+      },
+      {
+        "date": "2024-04-18",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 47,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 47,
+        "missing_by_reason": {
+          "moved to a smaller index": 29,
+          "taken over or merged": 18
+        }
+      },
+      {
+        "date": "2024-05-18",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 46,
+        "of_which_in_the_other_index_then": 14,
+        "members_missing_today": 46,
+        "missing_by_reason": {
+          "moved to a smaller index": 29,
+          "taken over or merged": 17
+        }
+      },
+      {
+        "date": "2024-06-17",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 46,
+        "of_which_in_the_other_index_then": 14,
+        "members_missing_today": 46,
+        "missing_by_reason": {
+          "moved to a smaller index": 29,
+          "taken over or merged": 17
+        }
+      },
+      {
+        "date": "2024-07-17",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 43,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 43,
+        "missing_by_reason": {
+          "moved to a smaller index": 27,
+          "taken over or merged": 16
+        }
+      },
+      {
+        "date": "2024-08-16",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 43,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 43,
+        "missing_by_reason": {
+          "moved to a smaller index": 27,
+          "taken over or merged": 16
+        }
+      },
+      {
+        "date": "2024-09-15",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 43,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 43,
+        "missing_by_reason": {
+          "moved to a smaller index": 27,
+          "taken over or merged": 16
+        }
+      },
+      {
+        "date": "2024-10-15",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 40,
+        "of_which_in_the_other_index_then": 14,
+        "members_missing_today": 40,
+        "missing_by_reason": {
+          "taken over or merged": 16,
+          "moved to a smaller index": 24
+        }
+      },
+      {
+        "date": "2024-11-14",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 40,
+        "of_which_in_the_other_index_then": 14,
+        "members_missing_today": 40,
+        "missing_by_reason": {
+          "taken over or merged": 16,
+          "moved to a smaller index": 24
+        }
+      },
+      {
+        "date": "2024-12-14",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 39,
+        "of_which_in_the_other_index_then": 14,
+        "members_missing_today": 39,
+        "missing_by_reason": {
+          "moved to a smaller index": 24,
+          "taken over or merged": 15
+        }
+      },
+      {
+        "date": "2025-01-13",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 36,
+        "of_which_in_the_other_index_then": 13,
+        "members_missing_today": 36,
+        "missing_by_reason": {
+          "moved to a smaller index": 22,
+          "taken over or merged": 14
+        }
+      },
+      {
+        "date": "2025-02-12",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 36,
+        "of_which_in_the_other_index_then": 13,
+        "members_missing_today": 36,
+        "missing_by_reason": {
+          "moved to a smaller index": 22,
+          "taken over or merged": 14
+        }
+      },
+      {
+        "date": "2025-03-14",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 36,
+        "of_which_in_the_other_index_then": 13,
+        "members_missing_today": 36,
+        "missing_by_reason": {
+          "moved to a smaller index": 22,
+          "taken over or merged": 14
+        }
+      },
+      {
+        "date": "2025-04-13",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 32,
+        "of_which_in_the_other_index_then": 11,
+        "members_missing_today": 32,
+        "missing_by_reason": {
+          "moved to a smaller index": 18,
+          "taken over or merged": 14
+        }
+      },
+      {
+        "date": "2025-05-13",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 32,
+        "of_which_in_the_other_index_then": 12,
+        "members_missing_today": 32,
+        "missing_by_reason": {
+          "moved to a smaller index": 18,
+          "taken over or merged": 14
+        }
+      },
+      {
+        "date": "2025-06-12",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 31,
+        "of_which_in_the_other_index_then": 12,
+        "members_missing_today": 31,
+        "missing_by_reason": {
+          "moved to a smaller index": 18,
+          "taken over or merged": 13
+        }
+      },
+      {
+        "date": "2025-07-12",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 30,
+        "of_which_in_the_other_index_then": 12,
+        "members_missing_today": 30,
+        "missing_by_reason": {
+          "moved to a smaller index": 18,
+          "taken over or merged": 12
+        }
+      },
+      {
+        "date": "2025-08-11",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 29,
+        "of_which_in_the_other_index_then": 12,
+        "members_missing_today": 29,
+        "missing_by_reason": {
+          "moved to a smaller index": 19,
+          "taken over or merged": 10
+        }
+      },
+      {
+        "date": "2025-09-10",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 28,
+        "of_which_in_the_other_index_then": 12,
+        "members_missing_today": 28,
+        "missing_by_reason": {
+          "moved to a smaller index": 19,
+          "taken over or merged": 9
+        }
+      },
+      {
+        "date": "2025-10-10",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 25,
+        "of_which_in_the_other_index_then": 11,
+        "members_missing_today": 25,
+        "missing_by_reason": {
+          "moved to a smaller index": 16,
+          "taken over or merged": 9
+        }
+      },
+      {
+        "date": "2025-11-09",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 24,
+        "of_which_in_the_other_index_then": 11,
+        "members_missing_today": 24,
+        "missing_by_reason": {
+          "moved to a smaller index": 15,
+          "taken over or merged": 9
+        }
+      },
+      {
+        "date": "2025-12-09",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 23,
+        "of_which_in_the_other_index_then": 11,
+        "members_missing_today": 23,
+        "missing_by_reason": {
+          "moved to a smaller index": 15,
+          "taken over or merged": 8
+        }
+      },
+      {
+        "date": "2026-01-08",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 19,
+        "of_which_in_the_other_index_then": 10,
+        "members_missing_today": 19,
+        "missing_by_reason": {
+          "moved to a smaller index": 12,
+          "taken over or merged": 7
+        }
+      },
+      {
+        "date": "2026-02-07",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 19,
+        "of_which_in_the_other_index_then": 10,
+        "members_missing_today": 19,
+        "missing_by_reason": {
+          "moved to a smaller index": 12,
+          "taken over or merged": 7
+        }
+      },
+      {
+        "date": "2026-03-09",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 18,
+        "of_which_in_the_other_index_then": 9,
+        "members_missing_today": 18,
+        "missing_by_reason": {
+          "moved to a smaller index": 12,
+          "taken over or merged": 6
+        }
+      },
+      {
+        "date": "2026-04-08",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 14,
+        "of_which_in_the_other_index_then": 6,
+        "members_missing_today": 14,
+        "missing_by_reason": {
+          "moved to a smaller index": 8,
+          "taken over or merged": 6
+        }
+      },
+      {
+        "date": "2026-05-08",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 12,
+        "of_which_in_the_other_index_then": 5,
+        "members_missing_today": 12,
+        "missing_by_reason": {
+          "moved to a smaller index": 8,
+          "taken over or merged": 4
+        }
+      },
+      {
+        "date": "2026-06-07",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 11,
+        "of_which_in_the_other_index_then": 5,
+        "members_missing_today": 11,
+        "missing_by_reason": {
+          "moved to a smaller index": 7,
+          "taken over or merged": 4
+        }
+      },
+      {
+        "date": "2026-07-07",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 8,
+        "of_which_in_the_other_index_then": 4,
+        "members_missing_today": 8,
+        "missing_by_reason": {
+          "moved to a smaller index": 4,
+          "taken over or merged": 4
+        }
+      },
+      {
+        "date": "2026-08-06",
+        "tickers": 503,
+        "companies": 500,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 7,
+        "of_which_in_the_other_index_then": 4,
+        "members_missing_today": 7,
+        "missing_by_reason": {
+          "moved to a smaller index": 4,
+          "taken over or merged": 3
+        }
+      }
+    ]
+  },
+  "sp400": {
+    "window": [
+      "2021-07-28",
+      "2026-07-27"
+    ],
+    "n_dates": 61,
+    "todays_list": 400,
+    "log": {
+      "rows_read": 628,
+      "rows_unread": 0,
+      "first": "2012-01-13",
+      "last": "2026-11-18",
+      "after_list_date": [
+        [
+          "2026-11-18",
+          "CHYM",
+          "NWE"
+        ]
+      ],
+      "unused_aliases": []
+    },
+    "tolerance": 12,
+    "dates_outside_tolerance": [],
+    "reliable": true,
+    "deviation_range": [
+      0,
+      0
+    ],
+    "distinct_problems": [],
+    "first_date": {
+      "date": "2021-07-28",
+      "tickers": 400,
+      "companies": 400,
+      "deviation": 0,
+      "within_tolerance": true,
+      "problems": [],
+      "today_not_yet_members": 184,
+      "of_which_in_the_other_index_then": 17,
+      "members_missing_today": 184,
+      "missing_by_reason": {
+        "moved to a smaller index": 108,
+        "moved up to the S&P 500": 27,
+        "taken over or merged": 46,
+        "other or not stated": 2,
+        "failed or delisted": 1
+      }
+    },
+    "last_date": {
+      "date": "2026-07-02",
+      "tickers": 400,
+      "companies": 400,
+      "deviation": 0,
+      "within_tolerance": true,
+      "problems": [],
+      "today_not_yet_members": 13,
+      "of_which_in_the_other_index_then": 1,
+      "members_missing_today": 13,
+      "missing_by_reason": {
+        "taken over or merged": 5,
+        "moved to a smaller index": 5,
+        "moved up to the S&P 500": 3
+      }
+    },
+    "distinct_today_names_ever_not_yet_members": 188,
+    "distinct_members_ever_missing_today": 229,
+    "ever_missing_by_reason": {
+      "moved to a smaller index": 129,
+      "moved up to the S&P 500": 39,
+      "taken over or merged": 58,
+      "other or not stated": 2,
+      "failed or delisted": 1
+    },
+    "per_date": [
+      {
+        "date": "2021-07-28",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 184,
+        "of_which_in_the_other_index_then": 17,
+        "members_missing_today": 184,
+        "missing_by_reason": {
+          "moved to a smaller index": 108,
+          "moved up to the S&P 500": 27,
+          "taken over or merged": 46,
+          "other or not stated": 2,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2021-08-27",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 182,
+        "of_which_in_the_other_index_then": 17,
+        "members_missing_today": 182,
+        "missing_by_reason": {
+          "moved to a smaller index": 108,
+          "moved up to the S&P 500": 27,
+          "taken over or merged": 45,
+          "other or not stated": 1,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2021-09-26",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 177,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 177,
+        "missing_by_reason": {
+          "moved to a smaller index": 105,
+          "moved up to the S&P 500": 24,
+          "taken over or merged": 46,
+          "other or not stated": 1,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2021-10-26",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 176,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 176,
+        "missing_by_reason": {
+          "moved to a smaller index": 105,
+          "moved up to the S&P 500": 24,
+          "taken over or merged": 45,
+          "other or not stated": 1,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2021-11-25",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 175,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 175,
+        "missing_by_reason": {
+          "moved to a smaller index": 105,
+          "moved up to the S&P 500": 24,
+          "taken over or merged": 45,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2021-12-25",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 170,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 170,
+        "missing_by_reason": {
+          "moved to a smaller index": 104,
+          "moved up to the S&P 500": 21,
+          "taken over or merged": 44,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2022-01-24",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 169,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 169,
+        "missing_by_reason": {
+          "moved to a smaller index": 105,
+          "moved up to the S&P 500": 21,
+          "taken over or merged": 42,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2022-02-23",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 165,
+        "of_which_in_the_other_index_then": 14,
+        "members_missing_today": 165,
+        "missing_by_reason": {
+          "moved to a smaller index": 102,
+          "moved up to the S&P 500": 20,
+          "taken over or merged": 42,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2022-03-25",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 165,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 165,
+        "missing_by_reason": {
+          "moved to a smaller index": 102,
+          "moved up to the S&P 500": 20,
+          "taken over or merged": 42,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2022-04-24",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 163,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 163,
+        "missing_by_reason": {
+          "moved to a smaller index": 101,
+          "moved up to the S&P 500": 19,
+          "taken over or merged": 42,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2022-05-24",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 162,
+        "of_which_in_the_other_index_then": 15,
+        "members_missing_today": 162,
+        "missing_by_reason": {
+          "moved to a smaller index": 101,
+          "moved up to the S&P 500": 19,
+          "taken over or merged": 41,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2022-06-23",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 160,
+        "of_which_in_the_other_index_then": 14,
+        "members_missing_today": 160,
+        "missing_by_reason": {
+          "moved to a smaller index": 98,
+          "moved up to the S&P 500": 19,
+          "taken over or merged": 42,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2022-07-23",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 156,
+        "of_which_in_the_other_index_then": 14,
+        "members_missing_today": 156,
+        "missing_by_reason": {
+          "moved to a smaller index": 98,
+          "moved up to the S&P 500": 19,
+          "taken over or merged": 38,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2022-08-22",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 152,
+        "of_which_in_the_other_index_then": 14,
+        "members_missing_today": 152,
+        "missing_by_reason": {
+          "moved to a smaller index": 97,
+          "moved up to the S&P 500": 19,
+          "taken over or merged": 35,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2022-09-21",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 149,
+        "of_which_in_the_other_index_then": 13,
+        "members_missing_today": 149,
+        "missing_by_reason": {
+          "moved to a smaller index": 94,
+          "moved up to the S&P 500": 19,
+          "taken over or merged": 35,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2022-10-21",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 145,
+        "of_which_in_the_other_index_then": 13,
+        "members_missing_today": 145,
+        "missing_by_reason": {
+          "moved to a smaller index": 92,
+          "moved up to the S&P 500": 17,
+          "taken over or merged": 35,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2022-11-20",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 145,
+        "of_which_in_the_other_index_then": 13,
+        "members_missing_today": 145,
+        "missing_by_reason": {
+          "moved to a smaller index": 92,
+          "moved up to the S&P 500": 17,
+          "taken over or merged": 35,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2022-12-20",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 141,
+        "of_which_in_the_other_index_then": 12,
+        "members_missing_today": 141,
+        "missing_by_reason": {
+          "moved to a smaller index": 89,
+          "moved up to the S&P 500": 16,
+          "taken over or merged": 35,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2023-01-19",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 140,
+        "of_which_in_the_other_index_then": 11,
+        "members_missing_today": 140,
+        "missing_by_reason": {
+          "moved to a smaller index": 88,
+          "moved up to the S&P 500": 16,
+          "taken over or merged": 35,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2023-02-18",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 139,
+        "of_which_in_the_other_index_then": 11,
+        "members_missing_today": 139,
+        "missing_by_reason": {
+          "moved to a smaller index": 88,
+          "moved up to the S&P 500": 16,
+          "taken over or merged": 34,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2023-03-20",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 128,
+        "of_which_in_the_other_index_then": 11,
+        "members_missing_today": 128,
+        "missing_by_reason": {
+          "moved to a smaller index": 80,
+          "moved up to the S&P 500": 15,
+          "taken over or merged": 32,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2023-04-19",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 126,
+        "of_which_in_the_other_index_then": 11,
+        "members_missing_today": 126,
+        "missing_by_reason": {
+          "moved to a smaller index": 79,
+          "moved up to the S&P 500": 15,
+          "taken over or merged": 31,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2023-05-19",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 125,
+        "of_which_in_the_other_index_then": 11,
+        "members_missing_today": 125,
+        "missing_by_reason": {
+          "moved to a smaller index": 79,
+          "moved up to the S&P 500": 14,
+          "taken over or merged": 31,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2023-06-18",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 124,
+        "of_which_in_the_other_index_then": 11,
+        "members_missing_today": 124,
+        "missing_by_reason": {
+          "moved to a smaller index": 78,
+          "moved up to the S&P 500": 14,
+          "taken over or merged": 31,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2023-07-18",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 117,
+        "of_which_in_the_other_index_then": 11,
+        "members_missing_today": 117,
+        "missing_by_reason": {
+          "moved to a smaller index": 70,
+          "moved up to the S&P 500": 14,
+          "taken over or merged": 32,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2023-08-17",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 115,
+        "of_which_in_the_other_index_then": 11,
+        "members_missing_today": 115,
+        "missing_by_reason": {
+          "moved to a smaller index": 70,
+          "moved up to the S&P 500": 15,
+          "taken over or merged": 29,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2023-09-16",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 114,
+        "of_which_in_the_other_index_then": 11,
+        "members_missing_today": 114,
+        "missing_by_reason": {
+          "moved to a smaller index": 68,
+          "moved up to the S&P 500": 16,
+          "taken over or merged": 29,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2023-10-16",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 104,
+        "of_which_in_the_other_index_then": 11,
+        "members_missing_today": 104,
+        "missing_by_reason": {
+          "moved to a smaller index": 57,
+          "moved up to the S&P 500": 18,
+          "taken over or merged": 28,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2023-11-15",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 101,
+        "of_which_in_the_other_index_then": 11,
+        "members_missing_today": 101,
+        "missing_by_reason": {
+          "moved to a smaller index": 55,
+          "moved up to the S&P 500": 17,
+          "taken over or merged": 28,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2023-12-15",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 99,
+        "of_which_in_the_other_index_then": 11,
+        "members_missing_today": 99,
+        "missing_by_reason": {
+          "moved to a smaller index": 53,
+          "moved up to the S&P 500": 17,
+          "taken over or merged": 28,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2024-01-14",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 96,
+        "of_which_in_the_other_index_then": 10,
+        "members_missing_today": 96,
+        "missing_by_reason": {
+          "moved to a smaller index": 49,
+          "moved up to the S&P 500": 17,
+          "taken over or merged": 29,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2024-02-13",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 95,
+        "of_which_in_the_other_index_then": 10,
+        "members_missing_today": 95,
+        "missing_by_reason": {
+          "moved to a smaller index": 49,
+          "moved up to the S&P 500": 17,
+          "taken over or merged": 28,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2024-03-14",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 94,
+        "of_which_in_the_other_index_then": 10,
+        "members_missing_today": 94,
+        "missing_by_reason": {
+          "moved to a smaller index": 49,
+          "moved up to the S&P 500": 17,
+          "taken over or merged": 27,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2024-04-13",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 87,
+        "of_which_in_the_other_index_then": 6,
+        "members_missing_today": 87,
+        "missing_by_reason": {
+          "moved to a smaller index": 44,
+          "moved up to the S&P 500": 15,
+          "taken over or merged": 27,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2024-05-13",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 85,
+        "of_which_in_the_other_index_then": 6,
+        "members_missing_today": 85,
+        "missing_by_reason": {
+          "moved to a smaller index": 43,
+          "moved up to the S&P 500": 14,
+          "taken over or merged": 27,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2024-06-12",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 85,
+        "of_which_in_the_other_index_then": 6,
+        "members_missing_today": 85,
+        "missing_by_reason": {
+          "moved to a smaller index": 44,
+          "moved up to the S&P 500": 14,
+          "taken over or merged": 26,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2024-07-12",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 80,
+        "of_which_in_the_other_index_then": 6,
+        "members_missing_today": 80,
+        "missing_by_reason": {
+          "moved to a smaller index": 39,
+          "moved up to the S&P 500": 14,
+          "taken over or merged": 26,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2024-08-11",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 78,
+        "of_which_in_the_other_index_then": 6,
+        "members_missing_today": 78,
+        "missing_by_reason": {
+          "moved to a smaller index": 38,
+          "moved up to the S&P 500": 14,
+          "taken over or merged": 25,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2024-09-10",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 78,
+        "of_which_in_the_other_index_then": 6,
+        "members_missing_today": 78,
+        "missing_by_reason": {
+          "moved to a smaller index": 38,
+          "moved up to the S&P 500": 14,
+          "taken over or merged": 25,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2024-10-10",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 70,
+        "of_which_in_the_other_index_then": 3,
+        "members_missing_today": 70,
+        "missing_by_reason": {
+          "taken over or merged": 24,
+          "moved to a smaller index": 32,
+          "moved up to the S&P 500": 13,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2024-11-09",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 68,
+        "of_which_in_the_other_index_then": 3,
+        "members_missing_today": 68,
+        "missing_by_reason": {
+          "taken over or merged": 23,
+          "moved to a smaller index": 31,
+          "moved up to the S&P 500": 13,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2024-12-09",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 66,
+        "of_which_in_the_other_index_then": 3,
+        "members_missing_today": 66,
+        "missing_by_reason": {
+          "taken over or merged": 22,
+          "moved to a smaller index": 30,
+          "moved up to the S&P 500": 13,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2025-01-08",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 64,
+        "of_which_in_the_other_index_then": 3,
+        "members_missing_today": 64,
+        "missing_by_reason": {
+          "taken over or merged": 23,
+          "moved to a smaller index": 28,
+          "moved up to the S&P 500": 12,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2025-02-07",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 63,
+        "of_which_in_the_other_index_then": 3,
+        "members_missing_today": 63,
+        "missing_by_reason": {
+          "taken over or merged": 23,
+          "moved to a smaller index": 27,
+          "moved up to the S&P 500": 12,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2025-03-09",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 62,
+        "of_which_in_the_other_index_then": 3,
+        "members_missing_today": 62,
+        "missing_by_reason": {
+          "taken over or merged": 22,
+          "moved to a smaller index": 27,
+          "moved up to the S&P 500": 12,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2025-04-08",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 55,
+        "of_which_in_the_other_index_then": 2,
+        "members_missing_today": 55,
+        "missing_by_reason": {
+          "taken over or merged": 20,
+          "moved to a smaller index": 24,
+          "moved up to the S&P 500": 10,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2025-05-08",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 55,
+        "of_which_in_the_other_index_then": 2,
+        "members_missing_today": 55,
+        "missing_by_reason": {
+          "taken over or merged": 19,
+          "moved to a smaller index": 24,
+          "moved up to the S&P 500": 11,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2025-06-07",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 54,
+        "of_which_in_the_other_index_then": 2,
+        "members_missing_today": 54,
+        "missing_by_reason": {
+          "taken over or merged": 18,
+          "moved to a smaller index": 24,
+          "moved up to the S&P 500": 11,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2025-07-07",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 53,
+        "of_which_in_the_other_index_then": 2,
+        "members_missing_today": 53,
+        "missing_by_reason": {
+          "taken over or merged": 17,
+          "moved to a smaller index": 24,
+          "moved up to the S&P 500": 11,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2025-08-06",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 52,
+        "of_which_in_the_other_index_then": 2,
+        "members_missing_today": 52,
+        "missing_by_reason": {
+          "taken over or merged": 16,
+          "moved to a smaller index": 24,
+          "moved up to the S&P 500": 11,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2025-09-05",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 50,
+        "of_which_in_the_other_index_then": 2,
+        "members_missing_today": 50,
+        "missing_by_reason": {
+          "taken over or merged": 15,
+          "moved to a smaller index": 23,
+          "moved up to the S&P 500": 11,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2025-10-05",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 45,
+        "of_which_in_the_other_index_then": 2,
+        "members_missing_today": 45,
+        "missing_by_reason": {
+          "taken over or merged": 14,
+          "moved to a smaller index": 20,
+          "moved up to the S&P 500": 10,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2025-11-04",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 44,
+        "of_which_in_the_other_index_then": 3,
+        "members_missing_today": 44,
+        "missing_by_reason": {
+          "taken over or merged": 14,
+          "moved to a smaller index": 19,
+          "moved up to the S&P 500": 10,
+          "failed or delisted": 1
+        }
+      },
+      {
+        "date": "2025-12-04",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 43,
+        "of_which_in_the_other_index_then": 3,
+        "members_missing_today": 43,
+        "missing_by_reason": {
+          "taken over or merged": 14,
+          "moved to a smaller index": 19,
+          "moved up to the S&P 500": 10
+        }
+      },
+      {
+        "date": "2026-01-03",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 34,
+        "of_which_in_the_other_index_then": 2,
+        "members_missing_today": 34,
+        "missing_by_reason": {
+          "taken over or merged": 12,
+          "moved to a smaller index": 13,
+          "moved up to the S&P 500": 9
+        }
+      },
+      {
+        "date": "2026-02-02",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 29,
+        "of_which_in_the_other_index_then": 2,
+        "members_missing_today": 29,
+        "missing_by_reason": {
+          "moved to a smaller index": 13,
+          "moved up to the S&P 500": 9,
+          "taken over or merged": 7
+        }
+      },
+      {
+        "date": "2026-03-04",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 28,
+        "of_which_in_the_other_index_then": 2,
+        "members_missing_today": 28,
+        "missing_by_reason": {
+          "moved to a smaller index": 13,
+          "moved up to the S&P 500": 8,
+          "taken over or merged": 7
+        }
+      },
+      {
+        "date": "2026-04-03",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 22,
+        "of_which_in_the_other_index_then": 1,
+        "members_missing_today": 22,
+        "missing_by_reason": {
+          "moved to a smaller index": 10,
+          "moved up to the S&P 500": 5,
+          "taken over or merged": 7
+        }
+      },
+      {
+        "date": "2026-05-03",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 21,
+        "of_which_in_the_other_index_then": 1,
+        "members_missing_today": 21,
+        "missing_by_reason": {
+          "moved to a smaller index": 10,
+          "moved up to the S&P 500": 4,
+          "taken over or merged": 7
+        }
+      },
+      {
+        "date": "2026-06-02",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 20,
+        "of_which_in_the_other_index_then": 1,
+        "members_missing_today": 20,
+        "missing_by_reason": {
+          "moved to a smaller index": 9,
+          "moved up to the S&P 500": 4,
+          "taken over or merged": 7
+        }
+      },
+      {
+        "date": "2026-07-02",
+        "tickers": 400,
+        "companies": 400,
+        "deviation": 0,
+        "within_tolerance": true,
+        "problems": [],
+        "today_not_yet_members": 13,
+        "of_which_in_the_other_index_then": 1,
+        "members_missing_today": 13,
+        "missing_by_reason": {
+          "taken over or merged": 5,
+          "moved to a smaller index": 5,
+          "moved up to the S&P 500": 3
+        }
+      }
+    ]
+  }
+}

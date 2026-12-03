@@ -1,0 +1,251 @@
+{
+ "pull": {
+  "first_profile_written_utc": "2026-12-02T08:36:20+00:00",
+  "last_profile_written_utc": "2026-12-02T08:57:02+00:00",
+  "profiles": 254,
+  "minutes": 20.7,
+  "calls_a_minute": 12.3,
+  "calls_recorded_by_the_pull": 254,
+  "errors_recorded_by_the_pull": 0
+ },
+ "jobs_looked_at": 15,
+ "from_utc": "2026-12-01T19:36:20+00:00",
+ "to_utc": "2026-12-02T21:57:02+00:00",
+ "jobs_running_during_the_pull": [],
+ "last_job_before": {
+  "finished_utc": "2026-12-02T06:01:29Z",
+  "job": "Creator Signals (scan creators)"
+ },
+ "first_job_after": {
+  "began_utc": "2026-12-02T09:38:56Z",
+  "job": "Creator Signals (scan creators)",
+  "event": "schedule",
+  "finished_utc": "2026-12-02T09:39:05Z"
+ },
+ "jobs_with_a_finnhub_rate_limit_line": [],
+ "jobs_with_a_finnhub_error_line": [],
+ "rate_limit_lines_not_about_finnhub": [
+  "warm\tUNKNOWN STEP\tWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads."
+ ],
+ "not_seen": [
+  "the website's own logs (the Hugging Face Space)",
+  "the time of the six test calls made before the pull; the files do not record it",
+  "an error a job swallowed without printing it"
+ ],
+ "rows": [
+  {
+   "run": 46749518758,
+   "job": "Warm caches (after US market close)",
+   "title": "Warm caches (after US market close) (timer 30 21 * * 1-5)",
+   "event": "workflow_dispatch",
+   "began_utc": "2026-12-01T21:30:02Z",
+   "finished_utc": "2026-12-01T21:35:00Z",
+   "conclusion": "success",
+   "overlaps_the_pull": false,
+   "log_lines": 800,
+   "rate_limit_lines": [
+    "warm\tUNKNOWN STEP\tWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads."
+   ],
+   "about_finnhub": [],
+   "finnhub_error_lines": []
+  },
+  {
+   "run": 46752298463,
+   "job": "Trading bot",
+   "title": "Trading bot (timer 45 21 * * 0-4)",
+   "event": "workflow_dispatch",
+   "began_utc": "2026-12-01T21:45:02Z",
+   "finished_utc": "2026-12-01T21:46:04Z",
+   "conclusion": "success",
+   "overlaps_the_pull": false,
+   "log_lines": 1638,
+   "rate_limit_lines": [],
+   "about_finnhub": [],
+   "finnhub_error_lines": []
+  },
+  {
+   "run": 46758791555,
+   "job": "Validate screener across the S&P 500",
+   "title": "Validate screener across the S&P 500",
+   "event": "schedule",
+   "began_utc": "2026-12-01T22:21:10Z",
+   "finished_utc": "2026-12-01T22:21:18Z",
+   "conclusion": "success",
+   "overlaps_the_pull": false,
+   "log_lines": 138,
+   "rate_limit_lines": [],
+   "about_finnhub": [],
+   "finnhub_error_lines": []
+  },
+  {
+   "run": 46774945057,
+   "job": "Creator Signals (scan creators)",
+   "title": "Creator Signals (scan creators) (timer 0 */6 * * *)",
+   "event": "workflow_dispatch",
+   "began_utc": "2026-12-02T00:00:02Z",
+   "finished_utc": "2026-12-02T00:00:48Z",
+   "conclusion": "success",
+   "overlaps_the_pull": false,
+   "log_lines": 484,
+   "rate_limit_lines": [],
+   "about_finnhub": [],
+   "finnhub_error_lines": []
+  },
+  {
+   "run": 46821226991,
+   "job": "Creator Signals (scan creators)",
+   "title": "Creator Signals (scan creators) (timer 0 */6 * * *)",
+   "event": "workflow_dispatch",
+   "began_utc": "2026-12-02T06:00:01Z",
+   "finished_utc": "2026-12-02T06:01:29Z",
+   "conclusion": "success",
+   "overlaps_the_pull": false,
+   "log_lines": 485,
+   "rate_limit_lines": [],
+   "about_finnhub": [],
+   "finnhub_error_lines": []
+  },
+  {
+   "run": 46853106846,
+   "job": "Creator Signals (scan creators)",
+   "title": "Creator Signals (scan creators)",
+   "event": "schedule",
+   "began_utc": "2026-12-02T09:38:56Z",
+   "finished_utc": "2026-12-02T09:39:05Z",
+   "conclusion": "success",
+   "overlaps_the_pull": false,
+   "log_lines": 138,
+   "rate_limit_lines": [],
+   "about_finnhub": [],
+   "finnhub_error_lines": []
+  },
+  {
+   "run": 46867218451,
+   "job": "Trading bot",
+   "title": "Trading bot",
+   "event": "schedule",
+   "began_utc": "2026-12-02T11:02:27Z",
+   "finished_utc": "2026-12-02T11:02:34Z",
+   "conclusion": "success",
+   "overlaps_the_pull": false,
+   "log_lines": 138,
+   "rate_limit_lines": [],
+   "about_finnhub": [],
+   "finnhub_error_lines": []
+  },
+  {
+   "run": 46876700588,
+   "job": "Creator Signals (scan creators)",
+   "title": "Creator Signals (scan creators) (timer 0 */6 * * *)",
+   "event": "workflow_dispatch",
+   "began_utc": "2026-12-02T12:00:02Z",
+   "finished_utc": "2026-12-02T12:00:46Z",
+   "conclusion": "success",
+   "overlaps_the_pull": false,
+   "log_lines": 483,
+   "rate_limit_lines": [],
+   "about_finnhub": [],
+   "finnhub_error_lines": []
+  },
+  {
+   "run": 46881696356,
+   "job": "Trading bot",
+   "title": "Trading bot (timer 30 12 * * 1-5)",
+   "event": "workflow_dispatch",
+   "began_utc": "2026-12-02T12:30:01Z",
+   "finished_utc": "2026-12-02T12:30:44Z",
+   "conclusion": "success",
+   "overlaps_the_pull": false,
+   "log_lines": 1638,
+   "rate_limit_lines": [],
+   "about_finnhub": [],
+   "finnhub_error_lines": []
+  },
+  {
+   "run": 46891698813,
+   "job": "Validate screener across the S&P 500",
+   "title": "Validate screener across the S&P 500",
+   "event": "schedule",
+   "began_utc": "2026-12-02T13:27:39Z",
+   "finished_utc": "2026-12-02T13:27:49Z",
+   "conclusion": "success",
+   "overlaps_the_pull": false,
+   "log_lines": 138,
+   "rate_limit_lines": [],
+   "about_finnhub": [],
+   "finnhub_error_lines": []
+  },
+  {
+   "run": 46930146415,
+   "job": "Warm caches (after US market close)",
+   "title": "Warm caches (after US market close)",
+   "event": "schedule",
+   "began_utc": "2026-12-02T16:57:20Z",
+   "finished_utc": "2026-12-02T16:57:28Z",
+   "conclusion": "success",
+   "overlaps_the_pull": false,
+   "log_lines": 138,
+   "rate_limit_lines": [],
+   "about_finnhub": [],
+   "finnhub_error_lines": []
+  },
+  {
+   "run": 46930817875,
+   "job": "Trading bot",
+   "title": "Trading bot",
+   "event": "schedule",
+   "began_utc": "2026-12-02T17:01:49Z",
+   "finished_utc": "2026-12-02T17:01:57Z",
+   "conclusion": "success",
+   "overlaps_the_pull": false,
+   "log_lines": 138,
+   "rate_limit_lines": [],
+   "about_finnhub": [],
+   "finnhub_error_lines": []
+  },
+  {
+   "run": 46935285609,
+   "job": "Creator Signals (scan creators)",
+   "title": "Creator Signals (scan creators) (timer 0 */6 * * *)",
+   "event": "workflow_dispatch",
+   "began_utc": "2026-12-02T18:00:02Z",
+   "finished_utc": "2026-12-02T18:00:40Z",
+   "conclusion": "success",
+   "overlaps_the_pull": false,
+   "log_lines": 482,
+   "rate_limit_lines": [],
+   "about_finnhub": [],
+   "finnhub_error_lines": []
+  },
+  {
+   "run": 46974975793,
+   "job": "Warm caches (after US market close)",
+   "title": "Warm caches (after US market close) (timer 30 21 * * 1-5)",
+   "event": "workflow_dispatch",
+   "began_utc": "2026-12-02T21:30:01Z",
+   "finished_utc": "2026-12-02T21:41:02Z",
+   "conclusion": "success",
+   "overlaps_the_pull": false,
+   "log_lines": 813,
+   "rate_limit_lines": [
+    "warm\tUNKNOWN STEP\tWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads."
+   ],
+   "about_finnhub": [],
+   "finnhub_error_lines": []
+  },
+  {
+   "run": 46977684525,
+   "job": "Trading bot",
+   "title": "Trading bot (timer 45 21 * * 0-4)",
+   "event": "workflow_dispatch",
+   "began_utc": "2026-12-02T21:45:01Z",
+   "finished_utc": "2026-12-02T21:45:54Z",
+   "conclusion": "success",
+   "overlaps_the_pull": false,
+   "log_lines": 1639,
+   "rate_limit_lines": [],
+   "about_finnhub": [],
+   "finnhub_error_lines": []
+  }
+ ]
+}

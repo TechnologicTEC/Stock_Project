@@ -1,0 +1,633 @@
+{
+ "asked_at_utc": "2026-12-03T02:40:52+00:00",
+ "source": "Alpaca daily bars, raw, by as-of date",
+ "bars_asked_from": "2015-01-01",
+ "bars_asked_to": "2026-12-03",
+ "alpaca_calls": 24,
+ "what_was_read": "bar dates and counts only; no price, return, score or IC",
+ "pass_rule": "first bar before the removal date; last bar no more than 10 calendar days before it; for a takeover, also no more than 10 days after it (past_prices.bars_cover_exit)",
+ "rows": [
+  {
+   "index": "sp500",
+   "exit": "taken over or merged",
+   "removed": "2020-10-12",
+   "ticker": "NBL",
+   "name": "Noble Energy",
+   "reason": "Chevron acquired Noble Energy.",
+   "alpaca": {
+    "asof": "2020-10-11",
+    "bars": 1197,
+    "first": "2016-01-04",
+    "last": "2020-10-02",
+    "bars_before_removal": 1197
+   },
+   "every_answer": [
+    {
+     "asof": "2020-10-11",
+     "bars": 1197,
+     "first": "2016-01-04",
+     "last": "2020-10-02",
+     "bars_before_removal": 1197
+    },
+    {
+     "asof": "2020-09-27",
+     "bars": 1197,
+     "first": "2016-01-04",
+     "last": "2020-10-02",
+     "bars_before_removal": 1197
+    },
+    {
+     "asof": "2020-08-28",
+     "bars": 1197,
+     "first": "2016-01-04",
+     "last": "2020-10-02",
+     "bars_before_removal": 1197
+    }
+   ],
+   "covered": true,
+   "why_not": "",
+   "asked_while_it_still_traded": {
+    "asof": "2020-09-27",
+    "bars": 1197,
+    "first": "2016-01-04",
+    "last": "2020-10-02",
+    "bars_before_removal": 1197,
+    "covered": true,
+    "why_not": "",
+    "same_as_the_longest_answer": true
+   },
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2020-09-27",
+      "bars": 1197,
+      "first": "2016-01-04",
+      "last": "2020-10-02",
+      "bars_before_removal": 1197
+     },
+     {
+      "asof": "2020-08-28",
+      "bars": 1197,
+      "first": "2016-01-04",
+      "last": "2020-10-02",
+      "bars_before_removal": 1197
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 1197,
+    "first": "2016-01-04",
+    "last": "2020-10-02",
+    "bars_before_removal": 1197
+   }
+  },
+  {
+   "index": "sp500",
+   "exit": "taken over or merged",
+   "removed": "2020-10-07",
+   "ticker": "ETFC",
+   "name": "E-Trade",
+   "reason": "Morgan Stanley acquired E*Trade.",
+   "alpaca": {
+    "asof": "2020-10-06",
+    "bars": 1196,
+    "first": "2016-01-04",
+    "last": "2020-10-01",
+    "bars_before_removal": 1196
+   },
+   "every_answer": [
+    {
+     "asof": "2020-10-06",
+     "bars": 1196,
+     "first": "2016-01-04",
+     "last": "2020-10-01",
+     "bars_before_removal": 1196
+    },
+    {
+     "asof": "2020-09-22",
+     "bars": 1196,
+     "first": "2016-01-04",
+     "last": "2020-10-01",
+     "bars_before_removal": 1196
+    },
+    {
+     "asof": "2020-08-23",
+     "bars": 1196,
+     "first": "2016-01-04",
+     "last": "2020-10-01",
+     "bars_before_removal": 1196
+    }
+   ],
+   "covered": true,
+   "why_not": "",
+   "asked_while_it_still_traded": {
+    "asof": "2020-09-22",
+    "bars": 1196,
+    "first": "2016-01-04",
+    "last": "2020-10-01",
+    "bars_before_removal": 1196,
+    "covered": true,
+    "why_not": "",
+    "same_as_the_longest_answer": true
+   },
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2020-09-22",
+      "bars": 1196,
+      "first": "2016-01-04",
+      "last": "2020-10-01",
+      "bars_before_removal": 1196
+     },
+     {
+      "asof": "2020-08-23",
+      "bars": 1196,
+      "first": "2016-01-04",
+      "last": "2020-10-01",
+      "bars_before_removal": 1196
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 1196,
+    "first": "2016-01-04",
+    "last": "2020-10-01",
+    "bars_before_removal": 1196
+   }
+  },
+  {
+   "index": "sp500",
+   "exit": "taken over or merged",
+   "removed": "2020-05-12",
+   "ticker": "AGN",
+   "name": "Allergan",
+   "reason": "Allergan was acquired by AbbVie.",
+   "alpaca": {
+    "asof": "2020-05-11",
+    "bars": 1095,
+    "first": "2016-01-04",
+    "last": "2020-05-08",
+    "bars_before_removal": 1095
+   },
+   "every_answer": [
+    {
+     "asof": "2020-05-11",
+     "bars": 1095,
+     "first": "2016-01-04",
+     "last": "2020-05-08",
+     "bars_before_removal": 1095
+    },
+    {
+     "asof": "2020-04-27",
+     "bars": 1095,
+     "first": "2016-01-04",
+     "last": "2020-05-08",
+     "bars_before_removal": 1095
+    },
+    {
+     "asof": "2020-03-28",
+     "bars": 1095,
+     "first": "2016-01-04",
+     "last": "2020-05-08",
+     "bars_before_removal": 1095
+    }
+   ],
+   "covered": true,
+   "why_not": "",
+   "asked_while_it_still_traded": {
+    "asof": "2020-04-27",
+    "bars": 1095,
+    "first": "2016-01-04",
+    "last": "2020-05-08",
+    "bars_before_removal": 1095,
+    "covered": true,
+    "why_not": "",
+    "same_as_the_longest_answer": true
+   },
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2020-04-27",
+      "bars": 1095,
+      "first": "2016-01-04",
+      "last": "2020-05-08",
+      "bars_before_removal": 1095
+     },
+     {
+      "asof": "2020-03-28",
+      "bars": 1095,
+      "first": "2016-01-04",
+      "last": "2020-05-08",
+      "bars_before_removal": 1095
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 1095,
+    "first": "2016-01-04",
+    "last": "2020-05-08",
+    "bars_before_removal": 1095
+   }
+  },
+  {
+   "index": "sp500",
+   "exit": "failed or delisted",
+   "removed": "2019-01-18",
+   "ticker": "PCG",
+   "name": "Pacific Gas & Electric Company",
+   "reason": "Pacific Gas & Electric Company filed for bankruptcy.",
+   "alpaca": {
+    "asof": "2019-01-17",
+    "bars": 2745,
+    "first": "2016-01-04",
+    "last": "2026-12-02",
+    "bars_before_removal": 766
+   },
+   "every_answer": [
+    {
+     "asof": "2019-01-17",
+     "bars": 2745,
+     "first": "2016-01-04",
+     "last": "2026-12-02",
+     "bars_before_removal": 766
+    },
+    {
+     "asof": "2019-01-03",
+     "bars": 2745,
+     "first": "2016-01-04",
+     "last": "2026-12-02",
+     "bars_before_removal": 766
+    },
+    {
+     "asof": "2018-12-04",
+     "bars": 2745,
+     "first": "2016-01-04",
+     "last": "2026-12-02",
+     "bars_before_removal": 766
+    }
+   ],
+   "covered": true,
+   "why_not": "",
+   "asked_while_it_still_traded": {
+    "asof": "2019-01-03",
+    "bars": 2745,
+    "first": "2016-01-04",
+    "last": "2026-12-02",
+    "bars_before_removal": 766,
+    "covered": true,
+    "why_not": "",
+    "same_as_the_longest_answer": true
+   },
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2019-01-03",
+      "bars": 2745,
+      "first": "2016-01-04",
+      "last": "2026-12-02",
+      "bars_before_removal": 766
+     },
+     {
+      "asof": "2018-12-04",
+      "bars": 2745,
+      "first": "2016-01-04",
+      "last": "2026-12-02",
+      "bars_before_removal": 766
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 2745,
+    "first": "2016-01-04",
+    "last": "2026-12-02",
+    "bars_before_removal": 766
+   }
+  },
+  {
+   "index": "sp400",
+   "exit": "taken over or merged",
+   "removed": "2020-12-29",
+   "ticker": "TCO",
+   "name": "Taubman Centers",
+   "reason": "S&P 500/100 constituent Simon Property Group acquired Taubman Centers.",
+   "alpaca": {
+    "asof": "2020-12-28",
+    "bars": 1256,
+    "first": "2016-01-04",
+    "last": "2020-12-28",
+    "bars_before_removal": 1256
+   },
+   "every_answer": [
+    {
+     "asof": "2020-12-28",
+     "bars": 1256,
+     "first": "2016-01-04",
+     "last": "2020-12-28",
+     "bars_before_removal": 1256
+    },
+    {
+     "asof": "2020-12-14",
+     "bars": 1256,
+     "first": "2016-01-04",
+     "last": "2020-12-28",
+     "bars_before_removal": 1256
+    },
+    {
+     "asof": "2020-11-14",
+     "bars": 1256,
+     "first": "2016-01-04",
+     "last": "2020-12-28",
+     "bars_before_removal": 1256
+    }
+   ],
+   "covered": true,
+   "why_not": "",
+   "asked_while_it_still_traded": {
+    "asof": "2020-12-14",
+    "bars": 1256,
+    "first": "2016-01-04",
+    "last": "2020-12-28",
+    "bars_before_removal": 1256,
+    "covered": true,
+    "why_not": "",
+    "same_as_the_longest_answer": true
+   },
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2020-12-14",
+      "bars": 1256,
+      "first": "2016-01-04",
+      "last": "2020-12-28",
+      "bars_before_removal": 1256
+     },
+     {
+      "asof": "2020-11-14",
+      "bars": 1256,
+      "first": "2016-01-04",
+      "last": "2020-12-28",
+      "bars_before_removal": 1256
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 1256,
+    "first": "2016-01-04",
+    "last": "2020-12-28",
+    "bars_before_removal": 1256
+   }
+  },
+  {
+   "index": "sp400",
+   "exit": "taken over or merged",
+   "removed": "2020-12-21",
+   "ticker": "DNKN",
+   "name": "Dunkin' Brands",
+   "reason": "Inspire Brands acquired Dunkin' Brands Group.",
+   "alpaca": {
+    "asof": "2020-12-20",
+    "bars": 1247,
+    "first": "2016-01-04",
+    "last": "2020-12-14",
+    "bars_before_removal": 1247
+   },
+   "every_answer": [
+    {
+     "asof": "2020-12-20",
+     "bars": 1247,
+     "first": "2016-01-04",
+     "last": "2020-12-14",
+     "bars_before_removal": 1247
+    },
+    {
+     "asof": "2020-12-06",
+     "bars": 1247,
+     "first": "2016-01-04",
+     "last": "2020-12-14",
+     "bars_before_removal": 1247
+    },
+    {
+     "asof": "2020-11-06",
+     "bars": 1247,
+     "first": "2016-01-04",
+     "last": "2020-12-14",
+     "bars_before_removal": 1247
+    }
+   ],
+   "covered": true,
+   "why_not": "",
+   "asked_while_it_still_traded": {
+    "asof": "2020-12-06",
+    "bars": 1247,
+    "first": "2016-01-04",
+    "last": "2020-12-14",
+    "bars_before_removal": 1247,
+    "covered": true,
+    "why_not": "",
+    "same_as_the_longest_answer": true
+   },
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2020-12-06",
+      "bars": 1247,
+      "first": "2016-01-04",
+      "last": "2020-12-14",
+      "bars_before_removal": 1247
+     },
+     {
+      "asof": "2020-11-06",
+      "bars": 1247,
+      "first": "2016-01-04",
+      "last": "2020-12-14",
+      "bars_before_removal": 1247
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 1247,
+    "first": "2016-01-04",
+    "last": "2020-12-14",
+    "bars_before_removal": 1247
+   }
+  },
+  {
+   "index": "sp400",
+   "exit": "taken over or merged",
+   "removed": "2020-10-07",
+   "ticker": "DLPH",
+   "name": "Delphi Technologies",
+   "reason": "S&P 500 constituent BorgWarner acquired Delphi Technologies.",
+   "alpaca": {
+    "asof": "2020-10-06",
+    "bars": 1196,
+    "first": "2016-01-04",
+    "last": "2020-10-01",
+    "bars_before_removal": 1196
+   },
+   "every_answer": [
+    {
+     "asof": "2020-10-06",
+     "bars": 1196,
+     "first": "2016-01-04",
+     "last": "2020-10-01",
+     "bars_before_removal": 1196
+    },
+    {
+     "asof": "2020-09-22",
+     "bars": 711,
+     "first": "2017-12-05",
+     "last": "2020-10-01",
+     "bars_before_removal": 711
+    },
+    {
+     "asof": "2020-08-23",
+     "bars": 711,
+     "first": "2017-12-05",
+     "last": "2020-10-01",
+     "bars_before_removal": 711
+    }
+   ],
+   "covered": true,
+   "why_not": "",
+   "asked_while_it_still_traded": {
+    "asof": "2020-09-22",
+    "bars": 711,
+    "first": "2017-12-05",
+    "last": "2020-10-01",
+    "bars_before_removal": 711,
+    "covered": true,
+    "why_not": "",
+    "same_as_the_longest_answer": false
+   },
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2020-09-22",
+      "bars": 711,
+      "first": "2017-12-05",
+      "last": "2020-10-01",
+      "bars_before_removal": 711
+     },
+     {
+      "asof": "2020-08-23",
+      "bars": 711,
+      "first": "2017-12-05",
+      "last": "2020-10-01",
+      "bars_before_removal": 711
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 711,
+    "first": "2017-12-05",
+    "last": "2020-10-01",
+    "bars_before_removal": 711
+   }
+  },
+  {
+   "index": "sp400",
+   "exit": "failed or delisted",
+   "removed": "2017-02-13",
+   "ticker": "SCOR",
+   "name": "comScore",
+   "reason": "NASDAQ announced that comScore will be delisted from its exchange due to non-compliance.",
+   "alpaca": {
+    "asof": "2017-02-12",
+    "bars": 2745,
+    "first": "2016-01-04",
+    "last": "2026-12-02",
+    "bars_before_removal": 280
+   },
+   "every_answer": [
+    {
+     "asof": "2017-02-12",
+     "bars": 2745,
+     "first": "2016-01-04",
+     "last": "2026-12-02",
+     "bars_before_removal": 280
+    },
+    {
+     "asof": "2017-01-29",
+     "bars": 277,
+     "first": "2016-01-04",
+     "last": "2017-02-07",
+     "bars_before_removal": 277
+    },
+    {
+     "asof": "2016-12-30",
+     "bars": 277,
+     "first": "2016-01-04",
+     "last": "2017-02-07",
+     "bars_before_removal": 277
+    }
+   ],
+   "covered": true,
+   "why_not": "",
+   "asked_while_it_still_traded": {
+    "asof": "2017-01-29",
+    "bars": 277,
+    "first": "2016-01-04",
+    "last": "2017-02-07",
+    "bars_before_removal": 277,
+    "covered": true,
+    "why_not": "",
+    "same_as_the_longest_answer": false
+   },
+   "identity_rule": {
+    "answers_used": [
+     {
+      "asof": "2017-01-29",
+      "bars": 277,
+      "first": "2016-01-04",
+      "last": "2017-02-07",
+      "bars_before_removal": 277
+     },
+     {
+      "asof": "2016-12-30",
+      "bars": 277,
+      "first": "2016-01-04",
+      "last": "2017-02-07",
+      "bars_before_removal": 277
+     }
+    ],
+    "one_series": true,
+    "covered": true,
+    "why_not": "",
+    "bars": 277,
+    "first": "2016-01-04",
+    "last": "2017-02-07",
+    "bars_before_removal": 277
+   }
+  }
+ ],
+ "summary": {
+  "sample": 8,
+  "covered": 8,
+  "not_covered": [],
+  "passed": true,
+  "second_reading_added_after_the_answers": {
+   "what": "judged on the answers asked 15 and 45 days before the removal only",
+   "covered": 8,
+   "not_covered": [],
+   "names_where_the_longest_answer_was_a_different_series": [
+    "DLPH",
+    "SCOR"
+   ],
+   "earliest_first_bar": "2016-01-04"
+  },
+  "identity_rule": {
+   "what": "answers asked 15 and 45 days before the removal must be one series whose dates cover the exit; replaces 'keep the longest answer' (Tane, 3 Dec 2026)",
+   "covered": 8,
+   "not_covered": [],
+   "passed": true
+  }
+ }
+}

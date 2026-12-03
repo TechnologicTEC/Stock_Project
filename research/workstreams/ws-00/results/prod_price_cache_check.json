@@ -1,0 +1,105 @@
+{
+  "production": {
+    "n": 993,
+    "r": 923745
+  },
+  "cliffs_in_production": 124,
+  "cliffs_on_universe_names": 52,
+  "cliffs_real": 45,
+  "cliff_artifacts": [
+    {
+      "ticker": "BIIB",
+      "date": "2020-11-04",
+      "close": "355.63",
+      "prev_close": "246.57",
+      "move": "0.442",
+      "in_fresh_universe": "True",
+      "also_in_fresh": "False"
+    },
+    {
+      "ticker": "CCL",
+      "date": "2020-11-09",
+      "close": "19.25",
+      "prev_close": "13.82",
+      "move": "0.393",
+      "in_fresh_universe": "True",
+      "also_in_fresh": "False"
+    },
+    {
+      "ticker": "DD",
+      "date": "2025-10-27",
+      "close": "33.93521586",
+      "prev_close": "101.34278091",
+      "move": "-0.665",
+      "in_fresh_universe": "True",
+      "also_in_fresh": "False"
+    },
+    {
+      "ticker": "DD",
+      "date": "2026-06-24",
+      "close": "137.82",
+      "prev_close": "46.67",
+      "move": "1.953",
+      "in_fresh_universe": "True",
+      "also_in_fresh": "False"
+    },
+    {
+      "ticker": "KLAC",
+      "date": "2025-10-13",
+      "close": "1025.0",
+      "prev_close": "98.28",
+      "move": "9.429",
+      "in_fresh_universe": "True",
+      "also_in_fresh": "False"
+    },
+    {
+      "ticker": "KLAC",
+      "date": "2025-10-20",
+      "close": "115.29",
+      "prev_close": "1106.66",
+      "move": "-0.896",
+      "in_fresh_universe": "True",
+      "also_in_fresh": "False"
+    },
+    {
+      "ticker": "SNDK",
+      "date": "2025-10-16",
+      "close": "18.03",
+      "prev_close": "144.3",
+      "move": "-0.875",
+      "in_fresh_universe": "True",
+      "also_in_fresh": "False"
+    }
+  ],
+  "gap_tickers_in_universes": [
+    {
+      "ticker": "KO",
+      "n_gaps": "19",
+      "gap_days": "181",
+      "first_gap": "2021-06-25",
+      "last_gap": "2025-03-17"
+    },
+    {
+      "ticker": "MSFT",
+      "n_gaps": "19",
+      "gap_days": "181",
+      "first_gap": "2021-06-25",
+      "last_gap": "2025-03-17"
+    },
+    {
+      "ticker": "PLTR",
+      "n_gaps": "12",
+      "gap_days": "122",
+      "first_gap": "2021-06-25",
+      "last_gap": "2023-10-30"
+    },
+    {
+      "ticker": "VEEV",
+      "n_gaps": "12",
+      "gap_days": "122",
+      "first_gap": "2021-06-25",
+      "last_gap": "2023-10-30"
+    }
+  ],
+  "fresh_gap_tickers": []
+}

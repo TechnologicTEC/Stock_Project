@@ -1,0 +1,41 @@
+{
+  "source": "Alpaca paper accounts, dividend activities, read-only",
+  "pulled_at": "2026-12-03T05:15:16.676416+00:00",
+  "files": [
+    {
+      "file": "composite_rebalance.dividends.jsonl",
+      "rows": 4,
+      "query": "GET /v2/account/activities?activity_types=DIV,DIVCGL,DIVCGS,DIVNRA,DIVROC,DIVTXEX, all pages",
+      "bytes": 766,
+      "sha256": "459fa412fc5e0e891e0a62740bbde9e5178ed6178b1ced36f7f50c110e006966"
+    },
+    {
+      "file": "creator_conviction.dividends.jsonl",
+      "rows": 0,
+      "query": "GET /v2/account/activities?activity_types=DIV,DIVCGL,DIVCGS,DIVNRA,DIVROC,DIVTXEX, all pages",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "golden_cross.dividends.jsonl",
+      "rows": 0,
+      "query": "GET /v2/account/activities?activity_types=DIV,DIVCGL,DIVCGS,DIVNRA,DIVROC,DIVTXEX, all pages",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "score_threshold.dividends.jsonl",
+      "rows": 4,
+      "query": "GET /v2/account/activities?activity_types=DIV,DIVCGL,DIVCGS,DIVNRA,DIVROC,DIVTXEX, all pages",
+      "bytes": 770,
+      "sha256": "e5fdc44db4770fa466d9f8d38d0de457f73743be4c8d2a66e15fdb7edf00ee67"
+    },
+    {
+      "file": "top_decile_long.dividends.jsonl",
+      "rows": 17,
+      "query": "GET /v2/account/activities?activity_types=DIV,DIVCGL,DIVCGS,DIVNRA,DIVROC,DIVTXEX, all pages",
+      "bytes": 3260,
+      "sha256": "5af7c9e686570cfbb2498da2a383886956facc0a80c46b4f7182f76260088748"
+    }
+  ]
+}

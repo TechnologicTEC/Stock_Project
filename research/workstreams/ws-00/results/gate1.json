@@ -1,0 +1,47 @@
+{
+  "gate": "WS00-G1",
+  "passed": true,
+  "tickers": [
+    "A",
+    "AMCR",
+    "BA",
+    "CASY",
+    "CNC",
+    "DAL",
+    "ECHO",
+    "F",
+    "GEN",
+    "HPE",
+    "IT",
+    "LHX",
+    "META",
+    "NEM",
+    "P",
+    "PSX",
+    "SJM",
+    "TDY",
+    "UAL",
+    "VZ"
+  ],
+  "window": [
+    "2021-09-01",
+    "2026-08-31"
+  ],
+  "step_days": 30,
+  "horizon_days": 91,
+  "n_engine_points": 1220,
+  "n_research_points": 1220,
+  "only_engine": [],
+  "only_research": [],
+  "differing": [],
+  "load_report": {
+    "n_requested": 20,
+    "n_loaded": 20,
+    "no_cik": [],
+    "facts_error": {},
+    "no_prices": [],
+    "price_error": {},
+    "no_profile": []
+  },
+  "not_scored": []
+}

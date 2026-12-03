@@ -23,5 +23,12 @@ db/*.db-journal
 # committed 2 Sep 2026). Never track them.
 .claude/launch.json
 
-# The folder research/data/ is ignored
-research/data/
+# Research data is ignored: raw downloads, the scratch database, copies of
+# production rows. Only the limits table and the download manifests are tracked,
+# so a result can be traced to its source without the data being published.
+# (A pattern that ignores the folder itself cannot have exceptions inside it,
+# hence the /** form.)
+research/data/**
+!research/data/**/
+!research/data/LIMITS.md
+!research/data/**/MANIFEST.json

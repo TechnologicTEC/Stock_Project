@@ -1,0 +1,100 @@
+{
+  "pulled_at_utc": "2026-12-03T05:15:39+00:00",
+  "what": "dividend entries in each bot account's cash ledger since the bots were funded; read-only",
+  "since": "2026-08-25",
+  "accounts": {
+    "composite_rebalance": {
+      "dividend_rows": 4,
+      "dividends_usd": 15.48,
+      "symbols_paid": [
+        "CFG",
+        "HST",
+        "MU",
+        "ZION"
+      ],
+      "first_paid": "2026-10-15",
+      "last_paid": "2026-11-19"
+    },
+    "creator_conviction": {
+      "dividend_rows": 0,
+      "dividends_usd": 0,
+      "symbols_paid": [],
+      "first_paid": null,
+      "last_paid": null
+    },
+    "golden_cross": {
+      "dividend_rows": 0,
+      "dividends_usd": 0,
+      "symbols_paid": [],
+      "first_paid": null,
+      "last_paid": null
+    },
+    "score_threshold": {
+      "dividend_rows": 4,
+      "dividends_usd": 7.48,
+      "symbols_paid": [
+        "CFG",
+        "MU",
+        "PBF",
+        "ZION"
+      ],
+      "first_paid": "2026-10-29",
+      "last_paid": "2026-11-24"
+    },
+    "spy_harness": {
+      "same_account_as": "golden_cross"
+    },
+    "top_decile_long": {
+      "dividend_rows": 17,
+      "dividends_usd": 14.96,
+      "symbols_paid": [
+        "APA",
+        "APH",
+        "CFG",
+        "CINF",
+        "GEV",
+        "HST",
+        "MRVL",
+        "MU",
+        "NTAP",
+        "OXY",
+        "PNC",
+        "ROP",
+        "SSB",
+        "STLD",
+        "STT",
+        "USB",
+        "ZION"
+      ],
+      "first_paid": "2026-10-09",
+      "last_paid": "2026-11-24"
+    }
+  },
+  "accounts_paid_a_dividend": [
+    "composite_rebalance",
+    "score_threshold",
+    "top_decile_long"
+  ],
+  "accounts_paid_none": [
+    "creator_conviction",
+    "golden_cross"
+  ],
+  "spy": {
+    "account": "golden_cross",
+    "spy_shares_on_2_dec": 13.125418,
+    "cash_dividends_alpaca_lists": [
+      {
+        "symbol": "SPY",
+        "ex_date": "2026-09-18",
+        "record_date": "2026-09-18",
+        "payable_date": "2026-10-30",
+        "rate": 1.888834,
+        "special": false,
+        "expected_usd_on_the_saved_position": 24.79,
+        "payable_date_has_passed": true
+      }
+    ],
+    "spy_dividend_rows_in_the_account": 0,
+    "spy_dividends_paid_usd": 0
+  }
+}

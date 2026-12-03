@@ -1,0 +1,136 @@
+{
+ "rule": "per index, the 3 most recent takeovers and the 3 most recent failures among removals dated 2016-01-01 to 2020-12-31, by the change log's own reason (membership.exit_kind)",
+ "change_logs_saved_on": "2026-12-02",
+ "made_at_utc": "2026-12-03T02:40:27+00:00",
+ "prices_asked_before_this_file_was_written": false,
+ "indexes": {
+  "sp500": {
+   "removals_in_the_dates": 122,
+   "read_as_takeovers": 55,
+   "read_as_failures": 1,
+   "read_as_neither": 66,
+   "sample": {
+    "taken over or merged": [
+     [
+      "2020-10-12",
+      "NBL",
+      "Noble Energy",
+      "Chevron acquired Noble Energy."
+     ],
+     [
+      "2020-10-07",
+      "ETFC",
+      "E-Trade",
+      "Morgan Stanley acquired E*Trade."
+     ],
+     [
+      "2020-05-12",
+      "AGN",
+      "Allergan",
+      "Allergan was acquired by AbbVie."
+     ]
+    ],
+    "failed or delisted": [
+     [
+      "2019-01-18",
+      "PCG",
+      "Pacific Gas & Electric Company",
+      "Pacific Gas & Electric Company filed for bankruptcy."
+     ]
+    ]
+   },
+   "slots_filled": 4,
+   "slots": 6
+  },
+  "sp400": {
+   "removals_in_the_dates": 252,
+   "read_as_takeovers": 78,
+   "read_as_failures": 1,
+   "read_as_neither": 173,
+   "sample": {
+    "taken over or merged": [
+     [
+      "2020-12-29",
+      "TCO",
+      "Taubman Centers",
+      "S&P 500/100 constituent Simon Property Group acquired Taubman Centers."
+     ],
+     [
+      "2020-12-21",
+      "DNKN",
+      "Dunkin' Brands",
+      "Inspire Brands acquired Dunkin' Brands Group."
+     ],
+     [
+      "2020-10-07",
+      "DLPH",
+      "Delphi Technologies",
+      "S&P 500 constituent BorgWarner acquired Delphi Technologies."
+     ]
+    ],
+    "failed or delisted": [
+     [
+      "2017-02-13",
+      "SCOR",
+      "comScore",
+      "NASDAQ announced that comScore will be delisted from its exchange due to non-compliance."
+     ]
+    ]
+   },
+   "slots_filled": 4,
+   "slots": 6
+  }
+ },
+ "rule_gives_the_first_tests_sample": {
+  "sp500": {
+   "same": true,
+   "rule": {
+    "taken over or merged": [
+     "KVUE",
+     "WBD",
+     "AVB"
+    ],
+    "failed or delisted": [
+     "FRC",
+     "SBNY",
+     "SIVB"
+    ]
+   },
+   "first_test": {
+    "taken over or merged": [
+     "KVUE",
+     "WBD",
+     "AVB"
+    ],
+    "failed or delisted": [
+     "FRC",
+     "SBNY",
+     "SIVB"
+    ]
+   }
+  },
+  "sp400": {
+   "same": true,
+   "rule": {
+    "taken over or merged": [
+     "ROKU",
+     "WBS",
+     "TMHC"
+    ],
+    "failed or delisted": [
+     "LNW"
+    ]
+   },
+   "first_test": {
+    "taken over or merged": [
+     "ROKU",
+     "WBS",
+     "TMHC"
+    ],
+    "failed or delisted": [
+     "LNW"
+    ]
+   }
+  }
+ }
+}

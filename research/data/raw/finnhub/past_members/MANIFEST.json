@@ -1,0 +1,1784 @@
+{
+  "source": "Finnhub company_profile2",
+  "pulled_at": "2026-12-02T08:57:04.466354+00:00",
+  "files": [
+    {
+      "file": "AAP.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 91,
+      "sha256": "90b16ee810de8b9db3ee1a529aeafeb15b1305e74ffd6eb6dec063198490610b"
+    },
+    {
+      "file": "ABMD.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "1f6360a7d2f97c8d90d7f9fb07511899f5d14648dc056534aab78003b0b375c1"
+    },
+    {
+      "file": "ACC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 67,
+      "sha256": "159733a1218531a5e0153e45bdffc6bb77b0bf0978226a6c1785d713a080077e"
+    },
+    {
+      "file": "ACHC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 107,
+      "sha256": "e9ca73ba507b79f2c3b9dfded65d1c234ec86c0dc410c29ecb4a25d0c0861b8e"
+    },
+    {
+      "file": "ACIW.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 94,
+      "sha256": "1fe2e91c32bd3e8f099fc94b85a0aff12593330418cb7c3c782c019a5df63d41"
+    },
+    {
+      "file": "ADNT.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 90,
+      "sha256": "11d661770fa1de97229541fccaa749798175ebac953b2f7522f5bdf0b401ad98"
+    },
+    {
+      "file": "AEO.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 100,
+      "sha256": "c7d997cf33915a783eaa03efae014a46760cb3254ee573feaa93350ad318fd67"
+    },
+    {
+      "file": "AIRC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 102,
+      "sha256": "6724dd44c1a851069f6f39ee1ba38be2d7e9d098e30832644978c67fbbeb2be2"
+    },
+    {
+      "file": "ALE.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 82,
+      "sha256": "44bf6bcf1cf03625cd14c37616e654ea308d6bf986d44feb9dcbb2dfd3f96956"
+    },
+    {
+      "file": "ALTM.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 94,
+      "sha256": "0983eb82a806570caf33e181686ce3f09b99c1af3f82c07237187c1bc9d6f737"
+    },
+    {
+      "file": "ALTR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 97,
+      "sha256": "aad291861d629cdc7c0c79d53286caa92c656fc9c3ce7263b843c66ca8659b2d"
+    },
+    {
+      "file": "AMED.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 88,
+      "sha256": "77b3fdeceaa383ccf56b0da53be2ed20959529115f17ebe514b07ca36a135c17"
+    },
+    {
+      "file": "AMTM.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 108,
+      "sha256": "f99540ac386d440a5b167e33b25a0e2f4c7d4f9ff06c09808c18b6fb1c19e6dc"
+    },
+    {
+      "file": "ANSS.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 84,
+      "sha256": "7ffdec17f8971c5aaefc157e3f1aa6109d9d3ce99afc4d265b420fdd8264bdcd"
+    },
+    {
+      "file": "APPS.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 96,
+      "sha256": "85987f29733f54cd9c15cc5a87e45938bdbadedd0ba87c5b2839cdb0195dd671"
+    },
+    {
+      "file": "ASGN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 90,
+      "sha256": "1f0cc16d5409ea4eb0b03dacdf31ad5d3b2e4168b7601ff5b1b7636cb5cefa7a"
+    },
+    {
+      "file": "ATVI.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "b10077581a3255f3df20f1c33bbf927978d1edfcf9fa71471e921be8604aff1b"
+    },
+    {
+      "file": "AVB.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 101,
+      "sha256": "5919e720643d6aeeaefd61df9b6f7da75cfd7e4495f7a6fb013cb1e8366517bb"
+    },
+    {
+      "file": "AZPN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 95,
+      "sha256": "9579daeb97edca96133b80f15fc2f7a8a391c5759d03a79d1ab2735448ff5067"
+    },
+    {
+      "file": "AZTA.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 107,
+      "sha256": "ee6a4bba05800a5080c77df65bfe04f0ce10c849c6a0bc2ad81bc0547d8db93b"
+    },
+    {
+      "file": "BERY.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 96,
+      "sha256": "4238f10e78e06823936b40707d90aac98e47e7fcd16d101bcb6041454e1ef97f"
+    },
+    {
+      "file": "BFH.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 111,
+      "sha256": "66b70e834df9d90b99f684d2c1af7784eb4e051c70a28dd4b21c0bad7b97423a"
+    },
+    {
+      "file": "BLD.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 93,
+      "sha256": "7dd9c005890bc0fff18584ce0187921d7dcb9f0d1f66558ff62917d3997e1a89"
+    },
+    {
+      "file": "BLDR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 97,
+      "sha256": "fc97dde97bd6ebf00831981059cf4a949c5136a040de0d16c2dd20e4113ff7ee"
+    },
+    {
+      "file": "BLKB.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 90,
+      "sha256": "df0abddee07c94613acddcaf83fa2129378a5a96769961a82033785649e53301"
+    },
+    {
+      "file": "BOH.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 96,
+      "sha256": "6462a46ea63007a615b5bde410f7c28440dcd59aeb1f55a79b6b8b533fb21525"
+    },
+    {
+      "file": "BRBR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 103,
+      "sha256": "0fe7aa9852b16b6c05fe5186d49ea32f06f7c063149bd642b5764402279a1207"
+    },
+    {
+      "file": "CABO.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 83,
+      "sha256": "2c92c27d9dafea97e9c7f51a27cada900fddae34d7f549f8399ebb76b41bdcef"
+    },
+    {
+      "file": "CADE.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 84,
+      "sha256": "30f59dfda8a33cd433c09d15bf38f1507f0b2474f60784f04837c76968744932"
+    },
+    {
+      "file": "CAG.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 96,
+      "sha256": "7a1370d073342934e16e17af63f693a393070b77fa3b0079b9b4a679163c6684"
+    },
+    {
+      "file": "CALX.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 90,
+      "sha256": "fb8f2c1b4c2e0a71452c8f6f5a2b3ce2d9a95817d875ef6d3852c4a1f333071e"
+    },
+    {
+      "file": "CATY.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 94,
+      "sha256": "d0e46643f92ceddb4497a2b69956ebf6c8ccdac380f7ea1b8a0bbfc8dcb38adb"
+    },
+    {
+      "file": "CBRL.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 130,
+      "sha256": "a3b68b65bc451af217373e93e42c2bd3a173b341785acaea32da63464d682ead"
+    },
+    {
+      "file": "CC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 90,
+      "sha256": "66a91e4080b10e8c59360590605c445644de270678e6c0c9826e7477dfa50e8f"
+    },
+    {
+      "file": "CCMP.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "d55850418ca83db3c7011360602ea404f75849d800b0a784d1a71414e28a8ca9"
+    },
+    {
+      "file": "CDK.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 67,
+      "sha256": "c64f006ed12592bca8f5bb39b546e08c06ffed461094d46776ef8eb41d137dfa"
+    },
+    {
+      "file": "CE.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 83,
+      "sha256": "ec11cf7296b0d3516cc33063c8638178a1c0185f34a9044fb3b6625d207eacb2"
+    },
+    {
+      "file": "CERN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "bb8f3d965ebe97aa85c959c7087e8282ba3e672322fb7585ca797e2adc98686b"
+    },
+    {
+      "file": "CHX.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 83,
+      "sha256": "ab25c61067c8b802c28b0ea49a2b82aa5fc43496b5d59bcd8c247f427b75ccf1"
+    },
+    {
+      "file": "CIT.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 67,
+      "sha256": "b07b36f92f876287c715d9b3bd11bb00ac99d618ebb718a803dcb9b26165d857"
+    },
+    {
+      "file": "CIVI.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 92,
+      "sha256": "76929a7c32c1eb704b11495df0953d27fba733adf8ce5a0f47ebd56d849d12ce"
+    },
+    {
+      "file": "CMA.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 82,
+      "sha256": "30539b3a70c57f373cc8cce0d10b1c70fb560ae693cacd1faea3fe48e388c20d"
+    },
+    {
+      "file": "CMP.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 114,
+      "sha256": "d3c6bf80aacea1007aca9d2698047efd8e3b886884cd085c9b33cb4b93d30fcb"
+    },
+    {
+      "file": "CNK.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 89,
+      "sha256": "1b3532c88ddca0a9cd36a8dbe45f857111f8d95b9b4aa07e2c8a75102b9a05a5"
+    },
+    {
+      "file": "CNXC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 108,
+      "sha256": "5f61a7237e2ddf7e00646a6c0b298f95848cc301c48f6a37687669a65cfa93e0"
+    },
+    {
+      "file": "COHR@2022-07-05.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 110,
+      "sha256": "ecb03c69854efb4e516d4ec57183211793decc1ea920637e9715c1fc60e340d5"
+    },
+    {
+      "file": "CONE.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "2185bdc54dbfe183d1c8700e3a963a195e18f276d943134cfd734bc185a9d57a"
+    },
+    {
+      "file": "COTY.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 91,
+      "sha256": "1597122b980589fcbe1d83bf5addbf269332b72c8f3a6043457ba176253d7efe"
+    },
+    {
+      "file": "CPB.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 89,
+      "sha256": "e88e6d9aab1051e3223763a7cf91124f1f6b055be93fac1755eaf7d9c5642474"
+    },
+    {
+      "file": "CPRI.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 115,
+      "sha256": "37138b72f0809ff6f38f974088dd37de654507dd27acdd5b92e66c011fd42b3f"
+    },
+    {
+      "file": "CRI.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 109,
+      "sha256": "86af6a30780592b5f0ffe3421e4e9c701af8f6248fec4af60217d56bd7f0fecf"
+    },
+    {
+      "file": "CRNC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 87,
+      "sha256": "c79928c40711d5392a54f38fd51879417d101445d17ee1d42b67b38554065ef8"
+    },
+    {
+      "file": "CTLT.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 92,
+      "sha256": "e7f3b7af2ff9c99a039344ef5332a1e3cd63e95c9b6a1ee998dc8c48bc614f98"
+    },
+    {
+      "file": "CTRA.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 90,
+      "sha256": "7a0876a32a67a323b24c9fad1ca232ecbfa89307361435bec882ca4ef7a0e33a"
+    },
+    {
+      "file": "CTXS.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "ef5c1efa54b439742b60fd1b3a281022d2a2b798fd702ea13bdfc9af855e47bd"
+    },
+    {
+      "file": "CZR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 117,
+      "sha256": "8e9f7ef916942454fb0081fceb10ba8b991d012ec679b82ca8bd297607834ca5"
+    },
+    {
+      "file": "DAN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 86,
+      "sha256": "c53b81c10505fce6bdbffc3cdd94c9058a40e8c36f5177f294da7e007de66aa1"
+    },
+    {
+      "file": "DAY.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 96,
+      "sha256": "e945758ffff336700df4cc97cb1ce9b9e164e22dfa324ab2973d965a52d71179"
+    },
+    {
+      "file": "DEI.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 94,
+      "sha256": "32ddd9e21d36642e3ff737b9ccb66386a3a2ebf01aecf1aaa4b6977d30558bd1"
+    },
+    {
+      "file": "DFS.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 108,
+      "sha256": "dd035aae5e98bd9edc787fb9ae914ddfa97fd778f64656f5c464aa5b459e1c6b"
+    },
+    {
+      "file": "DISCA.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 71,
+      "sha256": "7c80371e63f3f5384286d0a739dba452532081bb6f079aea93281bf5de089e69"
+    },
+    {
+      "file": "DISH.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "b06496e7d14816b27d0e56c4fb48190b586fa84c75ce809c1eb9eefe5c3d4ebe"
+    },
+    {
+      "file": "DRE.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 67,
+      "sha256": "923f85d23a54236a8a5528d35e9061c33e0903d6bd371248bd7ca8dc57177c59"
+    },
+    {
+      "file": "DXC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 95,
+      "sha256": "0264025ea44d4be8ef932d374911f33a7a624c5fa9321f0bfa79cdee8e1a22b3"
+    },
+    {
+      "file": "EA.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 86,
+      "sha256": "f1f2534f2cd82e3e2bcc8b8880992ff584dd9500393d258186a64ceb3a6dd637"
+    },
+    {
+      "file": "EBS.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 102,
+      "sha256": "4f353bb0ce5144f2c90e51d84084b931b529d95daddf5c2c48c4a27cf24a700b"
+    },
+    {
+      "file": "EMN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 91,
+      "sha256": "c8d48c5596c6347a846bb452a2f29a931b9313b6a165fc61f02246e831af0f22"
+    },
+    {
+      "file": "ENOV.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 94,
+      "sha256": "054d16bb1f2b434a3aa6a03a378e777721178659689ead0e69c569a76008bde9"
+    },
+    {
+      "file": "ENPH.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 99,
+      "sha256": "e4a10b3fffbc7dd14cf4f562775425de7383c46b463f8cab41fc9c91b2a16f8f"
+    },
+    {
+      "file": "ENR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 104,
+      "sha256": "8efb5b058c92bedca5dba65a73b2a25b1ddecd0f69af9310bc87dfba39ff7c68"
+    },
+    {
+      "file": "ENV.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 86,
+      "sha256": "d0d4a2367f9d7dcb79c966b3bd16652ed23068390470c079edfb45f003119506"
+    },
+    {
+      "file": "EPAM.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 93,
+      "sha256": "884d6845b084bbb4739e9ad52c074d78606d428bd760bfe30947cf009338c722"
+    },
+    {
+      "file": "ETRN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 95,
+      "sha256": "83a13afe5491659d925bd6b1b1f2f644803802206fe67cbecb83a69938b60fad"
+    },
+    {
+      "file": "ETSY.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 81,
+      "sha256": "e5dcea69bcf90a9e814bd26b7e45fbf9aa00e729c4377188bd830724c97642c2"
+    },
+    {
+      "file": "FL.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 82,
+      "sha256": "e577a614af8b0ea1508be88b53db1d548225f269a976d1e83496c70237245bf8"
+    },
+    {
+      "file": "FLO.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 93,
+      "sha256": "8179de64bacf6ad17560c596c9bb7af9258f63aeb4e1d26593122e274ec985d8"
+    },
+    {
+      "file": "FMC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 80,
+      "sha256": "4f7383eb3fd6d173c246459211f366c3149c387ae808f9e22eb02ed708076e82"
+    },
+    {
+      "file": "FOXF.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 105,
+      "sha256": "d7b9c22f2e994f907d23a76dec6cead75cb7015ce84dd79f3b87c5f900638617"
+    },
+    {
+      "file": "FRC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 67,
+      "sha256": "971be7c7ca1d95cc3a73ff7da5d46304b6e0b16ac4c8ded7870a7e362d7dadc2"
+    },
+    {
+      "file": "FULT.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 100,
+      "sha256": "0f66a326f4ef6a3d6f21c3d82be940f28fbe61505e4da6db94285c2647822431"
+    },
+    {
+      "file": "FYBR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 116,
+      "sha256": "14d9bbb735c2039a0f9aa54b10f075bfa458a522ff3c6bf7a415bd1c70ef0312"
+    },
+    {
+      "file": "GO.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 95,
+      "sha256": "898f6474c2f0e49ab8e0651356125be51ee7c88f577a2291f6fd696430e6eecf"
+    },
+    {
+      "file": "GT.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 101,
+      "sha256": "67c2119d583665469e0c0eae7bb86fb881f982e5b6680c26ef1053e25c48bd80"
+    },
+    {
+      "file": "GTLS.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 94,
+      "sha256": "db7fac2052f9cc40e93671cabd957e1b45e674f637441182ae990b0a32792acc"
+    },
+    {
+      "file": "GTM.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 94,
+      "sha256": "11b69688bafffde5ebef625e48dcc2ae78ce1464d4f93af3efae93c6b8184481"
+    },
+    {
+      "file": "HAIN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 102,
+      "sha256": "0e672e57a48cafaf9c03b21868dd694de124c7dd8f39f30ebf740d8b7259cb47"
+    },
+    {
+      "file": "HBI.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 110,
+      "sha256": "cc9f072503f2853d1c6a8fea37eeb062fce292880d46f9272bc9981e394cee88"
+    },
+    {
+      "file": "HCSG.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 126,
+      "sha256": "bdf6e88f44c17870c5241ad6082534241f05e5ae00ea4ab1828e6e375f31163b"
+    },
+    {
+      "file": "HE.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 104,
+      "sha256": "66c2173150908cab7b8a53db7390a33ec5e8a9e3cdfe115de6c89004b604a22e"
+    },
+    {
+      "file": "HELE.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 99,
+      "sha256": "7c60407a48ea0ab030b4c73d31b5ad47b9f65e01127fb17b5ac657f19fd790bc"
+    },
+    {
+      "file": "HES.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 78,
+      "sha256": "efccb094e60b66a540390951115a09f387e97f6f85f72fd81a9b5d86c5b0ef48"
+    },
+    {
+      "file": "HIW.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 100,
+      "sha256": "ea52987fa037265931bd505644007aae446f48de101f2de68be94c132ed953bc"
+    },
+    {
+      "file": "HOLX.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 89,
+      "sha256": "fc37934e5f956ccce7f9e9953a4f02cd25778115f5f0d1ec37bf4496377736b5"
+    },
+    {
+      "file": "HPP.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 105,
+      "sha256": "6c7ee75d8bf9d3827c4a738dddf9545e455211d9e6f768a8969814bc2d670eca"
+    },
+    {
+      "file": "HR@2022-07-21.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 110,
+      "sha256": "bc5205a979719fb2cfb4c03eb2fe3da87cba58671447c44b1342f149fa69f97e"
+    },
+    {
+      "file": "HRC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 67,
+      "sha256": "c46d192c63c527b4931871b8f7647e92d18d0648a4c5ff15b80eedf3d55f6304"
+    },
+    {
+      "file": "HTZ.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 99,
+      "sha256": "53814ae4b61d668adf8e76d3ba9911c532f88e75bb5afc0fd609e8a98f2892e7"
+    },
+    {
+      "file": "IAA.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 67,
+      "sha256": "334b23378d6b9ef808a8ef31beee76e8d5ac5a46ccdf165c867ff92b88a53cc7"
+    },
+    {
+      "file": "IART.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 117,
+      "sha256": "6f8cf9772e4128bcca922b3c2937e137a79708ef566ac6cbc71359f82949aad4"
+    },
+    {
+      "file": "ICUI.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 93,
+      "sha256": "33aa7746e4dd83de1ae7cca4ea71907b707bc69ad2ef99193d8c70fb2095dff0"
+    },
+    {
+      "file": "INFO.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "4e1aaa02a8b75ca1725b0bc09f46553be2583f3fa6c65e831fd2d29677a8406a"
+    },
+    {
+      "file": "INT.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 93,
+      "sha256": "2c95553f79e2d94f8b6805e8efa4612b39e6fb48263017c6e889a8c612b76241"
+    },
+    {
+      "file": "IPG.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 102,
+      "sha256": "3c8b8ca989aad815c3c86e704801de9ff9e3cbceff4ed7259c252e7e3579754c"
+    },
+    {
+      "file": "IRDM.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 109,
+      "sha256": "6561fdedd5e5cab9b006407d4175f44ac03880082800d7be0170a3ac28b65d15"
+    },
+    {
+      "file": "JACK.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 113,
+      "sha256": "339dc59eaab128cf6d9fd87bf732d8b67673df905bac0a0fedb0e686ab60a904"
+    },
+    {
+      "file": "JBGS.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 96,
+      "sha256": "910e3523b6133f0474c6b3d7dda2f0ce07debe0d23c07f1ffb21b4933ab0ed48"
+    },
+    {
+      "file": "JBLU.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 100,
+      "sha256": "a8570b15f83d45a90443c616b66c1260c57fc246b5016566a74a79237b4ef4d0"
+    },
+    {
+      "file": "JHG.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 106,
+      "sha256": "867a356a99a9683d49e99c57495d0492263140776a1c62bc547a1a446a4c7507"
+    },
+    {
+      "file": "JNPR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 99,
+      "sha256": "f2b96b34ffc712c13ae680434fb0ad26dcfaa89f1f62947898e6162c7adbc5f3"
+    },
+    {
+      "file": "JWN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 82,
+      "sha256": "1d40437faa9a849d402f3ff78dba24f396bde0eae651cedfaf189c24cb815cb1"
+    },
+    {
+      "file": "K.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 81,
+      "sha256": "1ef2f3472d0a63342e5c1916911b3d96e25c2e13d800e4ba7f82add7a6b52c59"
+    },
+    {
+      "file": "KAR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 108,
+      "sha256": "f5d511f9afec1aaf204440274f1b96057ad89504ef8c7371142e952975f8f7db"
+    },
+    {
+      "file": "KMPR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 92,
+      "sha256": "24415efad0dfe0a6b96917881804494fd73937b14cd3fa34fb12e4c97a60def0"
+    },
+    {
+      "file": "KMT.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 87,
+      "sha256": "be48f0a17aa72f6a7f920373238887004cd7fd5627132b511ca6519ce23dbd65"
+    },
+    {
+      "file": "KMX.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 79,
+      "sha256": "3d789a18e2f8cb2b2273091b13b485856635056b85d8cc0cdbd6c55d66811336"
+    },
+    {
+      "file": "KSS.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 87,
+      "sha256": "e0220870002412c1fd546b478788293c7c6033afb8d8f9da704270bb451e852f"
+    },
+    {
+      "file": "KSU.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 67,
+      "sha256": "d04f6115343dba0cd7f2793d0a20faeadc97610e564299e21dd7ab108ebb3eb4"
+    },
+    {
+      "file": "KVUE.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 93,
+      "sha256": "6b6f47dd5c74a5f04e50bbea36facc7dcbea4cb1f880fb54d0aef85285468596"
+    },
+    {
+      "file": "LEG.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 111,
+      "sha256": "61f2d656857b257bc4aea47aead447cc8a983a7915970b5a559f4a70e693a79e"
+    },
+    {
+      "file": "LGND.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 115,
+      "sha256": "500daac2c9263e8abe9b5848ca37294e1389ec3e8444a83cbe73d88f987b968d"
+    },
+    {
+      "file": "LHCG.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "67786223f77bdc9a5653f517619d92b556ea16fc74816eb7a1ea109fc8e70912"
+    },
+    {
+      "file": "LKQ.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 83,
+      "sha256": "7339ce550029f4462a6d704dcaa66e849446611afdaa728d0e0d36c527e6325f"
+    },
+    {
+      "file": "LNC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 93,
+      "sha256": "eb7e88f0373d92ea3b4332924f975c26945ab77f98487180f99d36f605227b37"
+    },
+    {
+      "file": "LNW.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 68,
+      "sha256": "b47809f776993659da1bb1b44cc0f239ef079e43c2563734430421707f8ec15c"
+    },
+    {
+      "file": "LSI.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 67,
+      "sha256": "193b398a267e4dd2144ca00be8b8a06d53a18bddd248cedd8aecc1fef6f2ab93"
+    },
+    {
+      "file": "LUMN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 106,
+      "sha256": "07fc911c41d8b543cc0163d71c2038f6f8093429e16deef895b2c031fe0c4a06"
+    },
+    {
+      "file": "LW.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 100,
+      "sha256": "8c4ddfc3fe25f0886481e9a0c18c25d4853d50835246b7ef76c223edb2bc5cdf"
+    },
+    {
+      "file": "MAC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 94,
+      "sha256": "834f0a9b68c455ff74a75a2c7c422de8fc05f8396fad2780ec7db9de62388689"
+    },
+    {
+      "file": "MAN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 102,
+      "sha256": "6a4eba97d87bb18ea096f7afbb84b8513ad136970e285ebcde4bb103ad82fe35"
+    },
+    {
+      "file": "MASI.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 94,
+      "sha256": "1b48e2f6d56ad20fe923701ac2e184d28d8fa24f8e67f9bcf2f529f9231b4fd8"
+    },
+    {
+      "file": "MCY.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 99,
+      "sha256": "79cd1d46fb2be268fb03b65037b234b4eaaaac7c7c204411eaac8fb2a42f6994"
+    },
+    {
+      "file": "MDU.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 97,
+      "sha256": "318a162b824dac3efa276f2a6274e93411b2ee9727fab49cd72b789f4e32d73d"
+    },
+    {
+      "file": "MHK.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 103,
+      "sha256": "2d553bba24b20ccafcb199a3c4b37e68c58eda9dd2e5c416835690fec4cfc8ba"
+    },
+    {
+      "file": "MIME.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "1c63b6f1330d9a83500db1850208e15368cd35e53d798f219c44dfaa74c86219"
+    },
+    {
+      "file": "MKTX.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 108,
+      "sha256": "757e5d8fbd949f9e9cd5e733786f827d2d8509828f24469902358a494d5b6e0a"
+    },
+    {
+      "file": "MLKN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 112,
+      "sha256": "1a3568f4d8f089d154f331147e4f7504675e01ad6057b73acc0c3bc3b9124e6e"
+    },
+    {
+      "file": "MODG.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 97,
+      "sha256": "4cd901e05bee44f75e86304138f042ff1f9b4086533ac40e94d3fccaf6e4a6a9"
+    },
+    {
+      "file": "MPW.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 104,
+      "sha256": "71521df250a3ae9d80f158d78c6ab19261fc13d02eb8597e4552e3f92e64e9ca"
+    },
+    {
+      "file": "MRCY.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 103,
+      "sha256": "f5c5624d91e363bcae146a72471a54df8502c9b258ca482000d951dc7ac162e7"
+    },
+    {
+      "file": "MRO.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 86,
+      "sha256": "3da4acd60dad2d4c3e1319891b36ed0f9f3a6578890ecb4e08e50e2bbb88126e"
+    },
+    {
+      "file": "MTCH.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 87,
+      "sha256": "512d7028651929610c51e77c7a8a8055bd8346abf8449262e00823efd1de4a9b"
+    },
+    {
+      "file": "MTX.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 98,
+      "sha256": "62f4cfb77e3cd098071b3d7a1a7e933e856dc2f84104cf531c79f422869caac1"
+    },
+    {
+      "file": "NARI.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 93,
+      "sha256": "0597f145f31a47f0d1626434292d44522d761c8940188638464122997f6fc3f8"
+    },
+    {
+      "file": "NATI.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "f7052a5dee7e1bc45647770ecb5bdce11145b23b351ae640da986ac2c5d79234"
+    },
+    {
+      "file": "NAVI.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 102,
+      "sha256": "2f3e1f9b53ff2fc7d5859877f3ddec4e1e0327975304486963b766ff9d1df0a3"
+    },
+    {
+      "file": "NEOG.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 94,
+      "sha256": "7d11a1cb1120c0413b5f26a7dec761959b7c4352e4ddfa8ffeb0900dd6e02b16"
+    },
+    {
+      "file": "NGVT.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 94,
+      "sha256": "32bc82cbe040c62c8aa975bb7fd4ec8712dd1e20a92a687ab875d78ae4082484"
+    },
+    {
+      "file": "NKTR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 97,
+      "sha256": "69979a2fab949c5f1bb3df7ccf218dfcc7e169f4eadf4ef90e2f4e747a593447"
+    },
+    {
+      "file": "NLSN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "1058abd33220ef6c0fee36b0b70ab07d413242b0f7d9dcdd2d20d1de7ea92da7"
+    },
+    {
+      "file": "NSA.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 107,
+      "sha256": "95c4ddcb2d43ab5c0dbc7f615b00f55a1c56008aa7e731df41de677bc84a8100"
+    },
+    {
+      "file": "NSP.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 99,
+      "sha256": "771c25db13abe4681872e835f96f3e227280affc541fd6a05670996542a32c1a"
+    },
+    {
+      "file": "NTCT.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 101,
+      "sha256": "4c03f7a0b995db60dd1676cfd978c565febd1930f1f0a5db948f80a9fbde9fab"
+    },
+    {
+      "file": "NUS.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 105,
+      "sha256": "844382d00147d1d08bed06e45c2f58c5358d170e01f86a541b4896b3983b3bad"
+    },
+    {
+      "file": "NUVA.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "8d8ce0de39d11b10d0e9970e983417c5d54aeb741d566df1cf124b4c3fb3754b"
+    },
+    {
+      "file": "NWL.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 97,
+      "sha256": "0fc96557844e513088260752f1467525f4bc2562d7558002c2d14368628fe574"
+    },
+    {
+      "file": "OGN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 91,
+      "sha256": "0aa4542e0dcefe7306e7aabb7ccb43efeb6d5e02ae8d87799397aaafe2d42a99"
+    },
+    {
+      "file": "OLN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 81,
+      "sha256": "db44585083203bc2f3c6689235c5cd9b0b208c88d3825355e3f58abe6a5b0dcc"
+    },
+    {
+      "file": "OMCL.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 88,
+      "sha256": "438873cedcc753232616d5946890ed14b9e62ed8866a20c5b8803dcff11c7f39"
+    },
+    {
+      "file": "PACW.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "682f3c820951af65a2f5ebe5b88dfea7885a27c71e914f36e067f753d2aaeb54"
+    },
+    {
+      "file": "PAYC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 107,
+      "sha256": "14db0355df542697e7cbfc02d1d01268d4954e01bd1568e94195f327dc3a3ec6"
+    },
+    {
+      "file": "PBCT.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "116c950871678928aeb11f4e786206ccd0485e61f987278bee277cd42baabd2a"
+    },
+    {
+      "file": "PCH.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 93,
+      "sha256": "a9cfd39caa4e27c7f1fcb6b11481b1dbd1eaf1ad0fc358d8d85908d53c4ae877"
+    },
+    {
+      "file": "PDCE.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "e51ac209f231fe91c79fe547586fa67496d4585d5ad666b33eccecbc9f6d8a8a"
+    },
+    {
+      "file": "PDCO.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 99,
+      "sha256": "8f559ddf527b709b00a3adcc43053ad4279712cd06fb14843f099e5860cd48e4"
+    },
+    {
+      "file": "PEB.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 97,
+      "sha256": "0bf67ebca76a2ffd846aa69d76871cf3b95b3545ab85fd9fd508eb25a7ced394"
+    },
+    {
+      "file": "PENN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 118,
+      "sha256": "cf066ad7329fb608051eac7f2fe9112483d1d080423ea38936e560f7047d4962"
+    },
+    {
+      "file": "PGNY.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 89,
+      "sha256": "6a1c119602c3e4aac3c242d9efb1008bb956e7e4af017f9df09af6157a41169f"
+    },
+    {
+      "file": "POOL.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 93,
+      "sha256": "342b35d256bd2a46eee7f26067c5053ef69216a49629b02eb4f61e634c43d183"
+    },
+    {
+      "file": "POWI.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 103,
+      "sha256": "324c9e65b8e2dda9caadde42d4a27ec98afbec5986dbc02e1fad726ce5f7550e"
+    },
+    {
+      "file": "PRG.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 98,
+      "sha256": "6f1cf9d0aa666fcbfc839f22b25637ea25eab5f195310cbe62645ab1e7d3f595"
+    },
+    {
+      "file": "PRGO.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 99,
+      "sha256": "fb2567719222db14dcd586312823295b05af27266fff9a5b707e759f6401948b"
+    },
+    {
+      "file": "PSB.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 67,
+      "sha256": "c45737274d51ba6cea637098ac477b0e0fe11aa866c80bf8c0a731cad6040a70"
+    },
+    {
+      "file": "PXD.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 67,
+      "sha256": "3addb866a8aa401e796187c604e06316dce601ffb66c7261dab32a88a8ce51f4"
+    },
+    {
+      "file": "PZZA.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 123,
+      "sha256": "afb3ad6e83662089903a2d9996c5545137f1c8c9f368ce5b52a6e304f8e9f006"
+    },
+    {
+      "file": "QDEL.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 92,
+      "sha256": "0d02c874c2c558d082991e0fa2052860bdc8aad4f0e62f6bdc23f6f14fd69ec6"
+    },
+    {
+      "file": "QRVO.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 90,
+      "sha256": "a649dea79b1551284b20d2f0b953dbe68bd5647f5636c8e48355bdfdf979a3ff"
+    },
+    {
+      "file": "RAMP.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 96,
+      "sha256": "9fa717cde6614ad2897d4a71a6eded655fed25e821487af0ee09bd928c8db365"
+    },
+    {
+      "file": "RCM.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 84,
+      "sha256": "3ac59900df03c6a922453bfac378f8f5e9fad1317064c6ee75ad059df95aef76"
+    },
+    {
+      "file": "RHI.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 99,
+      "sha256": "c22a04b258870c6fabd4d9a782457b92c4b6c68abed6f2c502beefbc91eb8bbf"
+    },
+    {
+      "file": "ROKU.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 80,
+      "sha256": "4222e03564eebcfa168dc3c5432465fe0b8d9526fc07f398b0b9a091fb7b0efa"
+    },
+    {
+      "file": "RUN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 93,
+      "sha256": "66d8ba8fab89adfa88d2a5d6172b31eba0716dc90090063e9f06dd9331cf4887"
+    },
+    {
+      "file": "RXO.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 81,
+      "sha256": "8db43c042080bea300cc032119feeb5bae7af13804902026de2655cce4b9c934"
+    },
+    {
+      "file": "SABR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 111,
+      "sha256": "fbcdc483e9ae7f7c7bc1ec37be29f65f33e76e28f4d5f73a1068bc8240b20724"
+    },
+    {
+      "file": "SAFM.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "ed581cadb07d239864ababd242576272089db4e8874c0dfcbd5e603109cbb589"
+    },
+    {
+      "file": "SAIL.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 90,
+      "sha256": "85fa5eb94f8319521cbac708bd25eb1e71ed3f765d61962de839cacbdcdb3b9f"
+    },
+    {
+      "file": "SAM.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 101,
+      "sha256": "f25fa55ce37f908ebcb2956a69859215cfaa7ed00794bdc7a6374b1e697af9df"
+    },
+    {
+      "file": "SBNY.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 86,
+      "sha256": "8aac1fe0e626af79e2c90500fda43ae96aecae8b06b8a4da8cf48d9f952e031f"
+    },
+    {
+      "file": "SEDG.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 107,
+      "sha256": "a8db4d1f62d620c8017f36f36670bbe648c5a584acfe05b090cb15a59d69ee32"
+    },
+    {
+      "file": "SEE.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 94,
+      "sha256": "542b80149622eb48a21c22d4077c4c9a6ca43daf562b26a8339b25b509473719"
+    },
+    {
+      "file": "SIVB.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "74eb7e91e6fc0a7e98994ac3a281278a474303b65afca8880ca49ad08325aa8c"
+    },
+    {
+      "file": "SIX.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 144,
+      "sha256": "568659d4edbe39b753ec3fc7f048c8c31a2cb665ce177533f50bd2981232f926"
+    },
+    {
+      "file": "SKX.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 111,
+      "sha256": "17c8189002e801a38a2f004b6360fe4dab1987c791a1b708d1a86ecc2ffcc105"
+    },
+    {
+      "file": "SLG.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 94,
+      "sha256": "88c61db4ff2999ce17053d32249001fc62ae18526e69b10e8077dfa695518bdd"
+    },
+    {
+      "file": "SNV.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 92,
+      "sha256": "5aed7a0fcbb6d1ad54fa92e4bea9d954ff889f77862167ea663c3a2030b4a5de"
+    },
+    {
+      "file": "SPWR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 97,
+      "sha256": "10099db1faa4a38cfee6e72fc115f031a7aeeb5bb193eac8a51f0afbdae6c267"
+    },
+    {
+      "file": "SRC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 67,
+      "sha256": "d90de9629a07b0eb2f3f036a4d7db3a6da3ca42777c3aa7948845d52f6dcc42d"
+    },
+    {
+      "file": "SRCL.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 109,
+      "sha256": "38564770ec56c999a38d0af96b532a7891df32083af79da8971d09f9539b81d4"
+    },
+    {
+      "file": "SRPT.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 104,
+      "sha256": "0b2d6bc2ed05efd6e45cb05259147b1a4d1bb5469959a9f906c5ddfc48cd7491"
+    },
+    {
+      "file": "STAA.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 98,
+      "sha256": "4d51b16bf7b8d256879cd068439755813c39891c342c935d7f464e758e055b63"
+    },
+    {
+      "file": "STL.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 67,
+      "sha256": "6e53ed059cb32f20a2538a20c0c15289d4c8d084ca1d94e81677bb255cb629ba"
+    },
+    {
+      "file": "STOR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "6a167139cc4bf7de7427b28de7677d3cb5b85d6b315b3849160c48206969b52a"
+    },
+    {
+      "file": "STRA.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 119,
+      "sha256": "375e2072c8ee371d3a5818cf36129bcb17ba793cc680f72127413732833eca4c"
+    },
+    {
+      "file": "SWAV.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "abb1ea66f730a1193f362c399f6797e55117f82d79b56afdcffbea57ade3964c"
+    },
+    {
+      "file": "SWN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 91,
+      "sha256": "7a824bb4d089417e148ca4429977793e01178852c4d9f9cefd3c0a3ecbe02966"
+    },
+    {
+      "file": "SXT.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 105,
+      "sha256": "ea4db04822caeeaa3671475cfa152aba8127cf57cc13ca3dbd1cd3d940b11187"
+    },
+    {
+      "file": "SYNH.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "c17efafa4351031f0cd9d54b20880908ac23dae6701f4b16302f31ca62096391"
+    },
+    {
+      "file": "TAP.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 101,
+      "sha256": "e2bae5ab9f39a9646a539b122c39dd266942f7172d8d9676608a0d84750834c1"
+    },
+    {
+      "file": "TDC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 93,
+      "sha256": "cdb60988903e342964e93f5cf2a2eb078e584d8bab144499261210ef9174a89c"
+    },
+    {
+      "file": "TDS.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 70,
+      "sha256": "14386f544d8eb5bfbb8a0a2d9b3472056ca25199b0227387fcb6775ef0eda60c"
+    },
+    {
+      "file": "TFX.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 95,
+      "sha256": "88848d288b634d9f9976892c56a92a2203030bf62d37c7f56746f2480d9aeb6c"
+    },
+    {
+      "file": "TGNA.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 79,
+      "sha256": "27d087ffc7aae9f99b45bcd5fdfd6cceb89fb79499e06a97d6397914cfa95d13"
+    },
+    {
+      "file": "THS.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 95,
+      "sha256": "446303db18ae84ea8ccdb6e25d33062017d7cf23d1c9323c4b8760b447a9feb0"
+    },
+    {
+      "file": "TMHC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 114,
+      "sha256": "6146c4c47bd4838d15ebe9cecc18c8f1e188206eb506f8c8fde824076982010e"
+    },
+    {
+      "file": "TNDM.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 102,
+      "sha256": "46c852163bec00b8ab3d67f61e81321b8004e31a62b101999df2d3a4acf0e5d4"
+    },
+    {
+      "file": "TPH.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 102,
+      "sha256": "6f7abdb8146dcb4cf05e2f6be30e7c08e808dbcb2f258e108c1f3b5376caa992"
+    },
+    {
+      "file": "TR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 103,
+      "sha256": "e440736a2ce9b59336296d743efc1469e744f6123982a66b60be62e9edbf4f80"
+    },
+    {
+      "file": "TREE.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 100,
+      "sha256": "aa7ec579e2ef62570625503c31151a5fe6af6f057fa1a340dde49510e6d69373"
+    },
+    {
+      "file": "TRIP.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 87,
+      "sha256": "08571cd59e159f218578c31b486e56b6d75268161ed12a4cd70ae3e69258cfb7"
+    },
+    {
+      "file": "TRMK.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 93,
+      "sha256": "19db1b33487eb45b91add59f9dcaa9704b3d262ceacce62f990462132846655a"
+    },
+    {
+      "file": "TRN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 94,
+      "sha256": "e5d43f807965d886e760a062caef74d0042f444010482b112f9912f7311c774e"
+    },
+    {
+      "file": "TTD.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 88,
+      "sha256": "5857e7c69f68fff62ef350a920b63f93f6ab39f3a31e4c64de5f2dcaa436aa76"
+    },
+    {
+      "file": "TWTR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "86e3ba6c5516b71356b398265972fe6d716ef3eef330982ebb9b5dee710b30b8"
+    },
+    {
+      "file": "UAA.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 111,
+      "sha256": "829007bd1391339cfd8eb7afcb68286ff7e76b554c10344843aaaf415ed37273"
+    },
+    {
+      "file": "UA_UAA.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 114,
+      "sha256": "d68b9aea23435b25491e5940bfd4f17f8e0b9bbc228563e4ab94105e941d69a4"
+    },
+    {
+      "file": "UE.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 93,
+      "sha256": "e028853c07ac79d37fc296a0cd5227a54cceb8eb68104206e4e7013036a6d17a"
+    },
+    {
+      "file": "UMPQ.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "acd15d4b03b2dcaddb12ba3cab193f2ef7ed5fb5248c38f6d509e978c583063c"
+    },
+    {
+      "file": "UNVR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "5981c4642c27b36fcfb0534dbf6318b46f147f5ff73b98f3b703fe80a7f730c6"
+    },
+    {
+      "file": "URBN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 93,
+      "sha256": "f77530f70ed7cb81874569ec4953362dabc5b17a47f78587bd624b4092738200"
+    },
+    {
+      "file": "VAC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 132,
+      "sha256": "ae4b1ed4c4e36f0b9853581f460f30a542035251c4fbcc9e9f8ac8e37ff79a57"
+    },
+    {
+      "file": "VSAT.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 89,
+      "sha256": "c738a82b1a390958a8bf99bb7cb7dbf487711d1e09d60b92c59aca437aae530f"
+    },
+    {
+      "file": "VSCO_NOW_VSXY_.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 105,
+      "sha256": "beeebe0cdbc2e2ec3fb62b5d5669d744a36423e3f10d53b9b59efe255961b784"
+    },
+    {
+      "file": "VSH.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 109,
+      "sha256": "3186508a6d927b77e70e6aca3ac2b2aea6683ea24b45574b72755cad23cb049e"
+    },
+    {
+      "file": "VSTS.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 113,
+      "sha256": "b53fd0ef991191754e004c146dc0a34e569b408d239af6a7e70714d73f1ce230"
+    },
+    {
+      "file": "VYX.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 94,
+      "sha256": "bb259f1d203ea0837c4fea6d4d928dd711ebd7030ef61f47af05f77cf18b7968"
+    },
+    {
+      "file": "WAFD.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 80,
+      "sha256": "fb36a01d62469b6a9899ead28c8718e8118252705980114f9376122526fc0caf"
+    },
+    {
+      "file": "WBA.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 89,
+      "sha256": "a9b1f2513360b8c1360c9fe2e320e22f1498eec9fd7666a21e66515059983470"
+    },
+    {
+      "file": "WBD.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 96,
+      "sha256": "f35a73fa7f428c39508cad36494a9a21dcbdee1ecd82fa1454d7e6145936f32a"
+    },
+    {
+      "file": "WBS.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 99,
+      "sha256": "67c44083e77aa3335508b51739cab391d35bc5d24b49bfa22f4c678d5d594ec1"
+    },
+    {
+      "file": "WEN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 102,
+      "sha256": "2a9451fb6a90ee2c0ddba7ff6ede64d085a001d131608470baa4f476270c1897"
+    },
+    {
+      "file": "WERN.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 100,
+      "sha256": "67c226cbe0c94f51d26fedc1e70c8fb0f541920984b7c98abd21232b939287bb"
+    },
+    {
+      "file": "WLY.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 91,
+      "sha256": "9a3cd5d7a9d95379e343b32600c8b7fda968c42e0d2f84ee695707d28747a7bc"
+    },
+    {
+      "file": "WOLF.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 92,
+      "sha256": "3f576eb19625a5967a8e4a34c97e3796292787de306d815fa00015f50c35f427"
+    },
+    {
+      "file": "WOR.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 101,
+      "sha256": "cc06b8339994b9858e571ca722039ecec64ac05e480a59c932a444f4bdd6a05f"
+    },
+    {
+      "file": "WRI.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 67,
+      "sha256": "6b86638da22fa7fbd90e12fa986851a1db9e6e7fe7f3edc97e47629ae1815147"
+    },
+    {
+      "file": "WRK.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 83,
+      "sha256": "5e91fb7207614b0f153d175d597c9b3493db429eceedab41a28ca4905a42931b"
+    },
+    {
+      "file": "WU.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 104,
+      "sha256": "8cdc831d0db768f00e9c438039a5daba4a7dd1b69e081908822b82c99786a9cb"
+    },
+    {
+      "file": "WW.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 110,
+      "sha256": "a99e5222485074266042072806b46019e987dcd1943b43d16cba227cee7e0f30"
+    },
+    {
+      "file": "X.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 98,
+      "sha256": "4aa89a0db31a56998548ce4ff16333366622bcb9700d70c3f2058d3c89f02cc0"
+    },
+    {
+      "file": "XEC.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 67,
+      "sha256": "31bf1181bdf3d4e9c204956652c7e53d9aaf41b64dfef7547cd669e42d973757"
+    },
+    {
+      "file": "XLNX.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 69,
+      "sha256": "cc79bcf5d20a6434525f7e39a8e79096e9542fd4c80c916ebfc543baa311bf0a"
+    },
+    {
+      "file": "XRX.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 92,
+      "sha256": "d00068b8c89dae49496d81cd5baf31ce233343f9af218f92023b4c37aeb70d44"
+    },
+    {
+      "file": "Y.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 63,
+      "sha256": "9f8edc335004e902d75e85c4f486d659e0f531d965e2550f8b0d0242b00f9899"
+    },
+    {
+      "file": "YELP.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 79,
+      "sha256": "44791b6742529243516c56fec5f479ef217eae14ee6328caddb218429bb0edf8"
+    },
+    {
+      "file": "ZD.json",
+      "rows": 1,
+      "query": "company_profile2(symbol=asked_ticker)",
+      "bytes": 80,
+      "sha256": "e6df8f585dba76b5a07571da3cbd9176baf9eb8f1ffd187e4e3b3907b4e6e528"
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "source": "Internet Archive copies of https://www.sec.gov/files/company_tickers.json",
+  "pulled_at": "2026-12-02T08:33:36.058728+00:00",
+  "files": [
+    {
+      "file": "20210103.json",
+      "rows": 11077,
+      "query": "web.archive.org/web/20210103id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 848829,
+      "sha256": "2ffc3c899de74523cd7462d6eeae8d0c2901620f1b5a5b6ce9cefffcf6a5b80e"
+    },
+    {
+      "file": "20210203.json",
+      "rows": 10906,
+      "query": "web.archive.org/web/20210203id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 836638,
+      "sha256": "76ca05fff3459b143fde43d5be5092e707cf100ab405eb3c66f21ec2bcc7e3b2"
+    },
+    {
+      "file": "20210301.json",
+      "rows": 11190,
+      "query": "web.archive.org/web/20210301id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 860030,
+      "sha256": "3203b1907e1d7cce7ce9e74b1230734e31b5eb31d7d1218137dfbed5a934a0a0"
+    },
+    {
+      "file": "20210406.json",
+      "rows": 11757,
+      "query": "web.archive.org/web/20210406id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 907254,
+      "sha256": "15be695d2ff86bcbf83278b5383e1808e97f0d8f858f4adbbff3c87dcc89dc91"
+    },
+    {
+      "file": "20210504.json",
+      "rows": 11926,
+      "query": "web.archive.org/web/20210504id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 921152,
+      "sha256": "9194cb795a30493803ea1f392ea0546e6f97977c8f34257c84f93ce529994829"
+    },
+    {
+      "file": "20210603.json",
+      "rows": 12436,
+      "query": "web.archive.org/web/20210603id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 960375,
+      "sha256": "bb74cfc1a5af80f5958fdd1a6acc7d2a2170d10a61718166467fb9a3727ca642"
+    },
+    {
+      "file": "20210705.json",
+      "rows": 12837,
+      "query": "web.archive.org/web/20210705id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 992344,
+      "sha256": "27e7133279b57f3bb993202f0cea1487f9a3eb05d995e18fa637f069416c6a3f"
+    },
+    {
+      "file": "20210802.json",
+      "rows": 12986,
+      "query": "web.archive.org/web/20210802id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 1003343,
+      "sha256": "51d957c575639ef1684c7937e54651d1cf5713fc98bf714e9671549f8b74899f"
+    },
+    {
+      "file": "20210903.json",
+      "rows": 13068,
+      "query": "web.archive.org/web/20210903id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 1010210,
+      "sha256": "015d76304d3d521c5d71ef18be51ceb9580ba0151e157638ece08609acdefa87"
+    },
+    {
+      "file": "20211001.json",
+      "rows": 12201,
+      "query": "web.archive.org/web/20211001id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 942573,
+      "sha256": "a476433c3dbcb28416bf025de4f76b7cc8a9f667a6fd2cd371c8cdf77b5a8ea8"
+    },
+    {
+      "file": "20211101.json",
+      "rows": 12449,
+      "query": "web.archive.org/web/20211101id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 962467,
+      "sha256": "2b49db309a8a28d82ff73a076c8a509962ca2a5e4666f417a632d2c0fd40071e"
+    },
+    {
+      "file": "20211201.json",
+      "rows": 11033,
+      "query": "web.archive.org/web/20211201id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 849284,
+      "sha256": "e149a03bf8c1d7c81a360dd52e845a6d9c2261095696473d0a350736666ee5ba"
+    },
+    {
+      "file": "20220103.json",
+      "rows": 13178,
+      "query": "web.archive.org/web/20220103id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 1020300,
+      "sha256": "e677b9712adf91b92b8256756afbfc86645d802029595f494a9e75302b09b83b"
+    },
+    {
+      "file": "20220201.json",
+      "rows": 12140,
+      "query": "web.archive.org/web/20220201id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 940563,
+      "sha256": "80177036523e2adecb495df665ade2946f324c66ed58ce6b3d796bae0f89bfe6"
+    },
+    {
+      "file": "20220301.json",
+      "rows": 12001,
+      "query": "web.archive.org/web/20220301id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 929266,
+      "sha256": "0138b2c1aebc27c8ecfe3426b7652876b0e7639b64d0c7052197b848e42f507d"
+    },
+    {
+      "file": "20220401.json",
+      "rows": 12077,
+      "query": "web.archive.org/web/20220401id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 935053,
+      "sha256": "07e0672597878d1967ed622d687ec252a582c7f0868ff6d9d53a4c1eeb9b6e38"
+    },
+    {
+      "file": "20220503.json",
+      "rows": 12175,
+      "query": "web.archive.org/web/20220503id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 943175,
+      "sha256": "bb111ebbb2a44161acc4c94febf2e381de2e27619db929467e0ff25c5f8de597"
+    },
+    {
+      "file": "20220605.json",
+      "rows": 12175,
+      "query": "web.archive.org/web/20220605id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 943175,
+      "sha256": "bb111ebbb2a44161acc4c94febf2e381de2e27619db929467e0ff25c5f8de597"
+    },
+    {
+      "file": "20220801.json",
+      "rows": 12057,
+      "query": "web.archive.org/web/20220801id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 932828,
+      "sha256": "ae34f35c59c32e60b8abc136c49456c809f460b30d798a5a3dabd94cfa8cc5fa"
+    },
+    {
+      "file": "20221003.json",
+      "rows": 12096,
+      "query": "web.archive.org/web/20221003id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 935489,
+      "sha256": "252f8569390aee6badd647d1361e1db9515c8e6e5301bcc30c26aafead209ce9"
+    },
+    {
+      "file": "20221105.json",
+      "rows": 11941,
+      "query": "web.archive.org/web/20221105id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 922730,
+      "sha256": "1e304e478cfcee86255e41c47076abb2454f02ad95a4c876aa452de2a22288f8"
+    },
+    {
+      "file": "20221204.json",
+      "rows": 11663,
+      "query": "web.archive.org/web/20221204id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 900568,
+      "sha256": "b92d52e61494c3b8d03f35743a9eea42ab2e15c3dde32234a54816a09f936814"
+    },
+    {
+      "file": "20230103.json",
+      "rows": 11523,
+      "query": "web.archive.org/web/20230103id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 888364,
+      "sha256": "19182a9e30cae52f411d6a52d5e6489932c53a383312d0e087dcea28a81ed16a"
+    },
+    {
+      "file": "20230203.json",
+      "rows": 11497,
+      "query": "web.archive.org/web/20230203id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 886146,
+      "sha256": "ee316f33df73633d0f36bcc15f22e6d9ed1911e27cf56d956ece0a59cf3277b9"
+    },
+    {
+      "file": "20230301.json",
+      "rows": 11112,
+      "query": "web.archive.org/web/20230301id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 854450,
+      "sha256": "1f2186ee9744723a60fe606ae3d71ffb7dea4a7a12b03eb2fac2a9be13f11627"
+    },
+    {
+      "file": "20230402.json",
+      "rows": 11152,
+      "query": "web.archive.org/web/20230402id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 857159,
+      "sha256": "22b7c9d26ec5f4586ddc138313fc8e0b24343eb561df9056ba9a2c30dfd09ed5"
+    },
+    {
+      "file": "20230502.json",
+      "rows": 9614,
+      "query": "web.archive.org/web/20230502id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 733007,
+      "sha256": "158ab83e32b0cb3368406ea08fd0c412cd19f22d3d6d0a6136235d077b18b530"
+    },
+    {
+      "file": "20230601.json",
+      "rows": 9241,
+      "query": "web.archive.org/web/20230601id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 703173,
+      "sha256": "e27b8a77f1b7f9e12012cfe8c8e2ef55661fbc80aa02a171128d6af7c1776c2f"
+    },
+    {
+      "file": "20230711.json",
+      "rows": 9086,
+      "query": "web.archive.org/web/20230711id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 690830,
+      "sha256": "7828ff54255a9c914d84458d02040256412dd6e8d1cad02afbe7558fea052828"
+    },
+    {
+      "file": "20230802.json",
+      "rows": 9031,
+      "query": "web.archive.org/web/20230802id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 686349,
+      "sha256": "9c34836d4dc9cfe63b240ac84993144c3cceb1c1c48d22634893944f9ff8563d"
+    },
+    {
+      "file": "20230902.json",
+      "rows": 8933,
+      "query": "web.archive.org/web/20230902id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 678378,
+      "sha256": "876c5f6ae52cae56e1a9ff193b2eb39071cf10bfb75b515e0f4aa4a5e317b37f"
+    },
+    {
+      "file": "20231003.json",
+      "rows": 10886,
+      "query": "web.archive.org/web/20231003id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 833375,
+      "sha256": "0b85aa27ecd41f02324649e9dc5d85b9bd43000e9fde570df7f707171e75158a"
+    },
+    {
+      "file": "20231102.json",
+      "rows": 10840,
+      "query": "web.archive.org/web/20231102id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 829318,
+      "sha256": "771b8c0ec6a3f125e4e9755dfa0b5914825c6fa4ddb19147492fa1e1478d352d"
+    },
+    {
+      "file": "20231203.json",
+      "rows": 10726,
+      "query": "web.archive.org/web/20231203id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 820111,
+      "sha256": "24ce17466025c3e753477b20d9d3adf56f83808884a452985e4e0d4b83191494"
+    },
+    {
+      "file": "20240105.json",
+      "rows": 10638,
+      "query": "web.archive.org/web/20240105id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 812340,
+      "sha256": "464a2e1d6a391fcb72bb4eeccb6c7a656139580659a37b204e15cba2348e7c2f"
+    },
+    {
+      "file": "20240201.json",
+      "rows": 10529,
+      "query": "web.archive.org/web/20240201id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 803446,
+      "sha256": "d3a91d97bb868292145b5522b584c8d4fa85e89046ae9128335a4993a741a693"
+    },
+    {
+      "file": "20240301.json",
+      "rows": 10492,
+      "query": "web.archive.org/web/20240301id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 800058,
+      "sha256": "b19adf2b86ba8583e34bd4ecddfecb09e45b4738e9089e3fa4da4f8f1021561e"
+    },
+    {
+      "file": "20240401.json",
+      "rows": 10447,
+      "query": "web.archive.org/web/20240401id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 796172,
+      "sha256": "8d42c7c10785dbbf5498379b3f3c4ec20c6d3cc79ef2457dec142f5c39b0270e"
+    },
+    {
+      "file": "20240502.json",
+      "rows": 10352,
+      "query": "web.archive.org/web/20240502id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 788210,
+      "sha256": "a0cfd3cdc341406d20248468258c763745fb6ad1aab28a4e018698ab7c9fbce4"
+    },
+    {
+      "file": "20240606.json",
+      "rows": 10283,
+      "query": "web.archive.org/web/20240606id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 782634,
+      "sha256": "65ca2476772c23089d9413bd8466cff7fbfdc6637f8e553a6b129282f49dfaf4"
+    },
+    {
+      "file": "20240802.json",
+      "rows": 10230,
+      "query": "web.archive.org/web/20240802id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 778578,
+      "sha256": "7dd7abed683c19f0eb08d03c7c7e3c7338ecb304d712e1f1317befa592957577"
+    },
+    {
+      "file": "20240918.json",
+      "rows": 10165,
+      "query": "web.archive.org/web/20240918id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 773256,
+      "sha256": "b75fca4f3ede283a7bb3b6f50abe0e51d630408f78278f905baeb3b8f1538e4c"
+    },
+    {
+      "file": "20241128.json",
+      "rows": 9998,
+      "query": "web.archive.org/web/20241128id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 760185,
+      "sha256": "e6b08050ad2c279d5d9abdba1580e5f6b919c4868943b9a9f6497a300e9c7d69"
+    },
+    {
+      "file": "20241207.json",
+      "rows": 9998,
+      "query": "web.archive.org/web/20241207id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 760185,
+      "sha256": "e6b08050ad2c279d5d9abdba1580e5f6b919c4868943b9a9f6497a300e9c7d69"
+    },
+    {
+      "file": "20250111.json",
+      "rows": 10015,
+      "query": "web.archive.org/web/20250111id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 761018,
+      "sha256": "dfd2cf9763e9ffd1bf77f26d3565079dbbac238250dd2ffc54fd398a755e507d"
+    },
+    {
+      "file": "20250319.json",
+      "rows": 9720,
+      "query": "web.archive.org/web/20250319id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 738670,
+      "sha256": "70a5c534a553a680948c15117608042b87673ea2e33b63daed46395d16f44a21"
+    },
+    {
+      "file": "20250621.json",
+      "rows": 10033,
+      "query": "web.archive.org/web/20250621id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 763581,
+      "sha256": "8ab0d6450c54f878e17fcde58993891d96c0204937a87f174da3bf96a87bd246"
+    },
+    {
+      "file": "20250704.json",
+      "rows": 10058,
+      "query": "web.archive.org/web/20250704id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 765748,
+      "sha256": "dc09d74502e759f4ebdedba13d0c5a4a9ff69e9ebc2f17edde4aface393c4ce3"
+    },
+    {
+      "file": "20250819.json",
+      "rows": 10079,
+      "query": "web.archive.org/web/20250819id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 767926,
+      "sha256": "da99e2c6dd737545399da40ad778ccf3a6a338b15fb32974be5f0a9788ac1ccf"
+    },
+    {
+      "file": "20251206.json",
+      "rows": 10193,
+      "query": "web.archive.org/web/20251206id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 777449,
+      "sha256": "25bbd1bb74e2f4ea94fe5e5702918108240882426118987fdd14da12e9cfa9ac"
+    },
+    {
+      "file": "20260105.json",
+      "rows": 10316,
+      "query": "web.archive.org/web/20260105id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 787203,
+      "sha256": "5752a36dbb338d8dff91af3287a3ecf20930aa55c5d4697653f469d1a647c5f3"
+    },
+    {
+      "file": "20260329.json",
+      "rows": 10447,
+      "query": "web.archive.org/web/20260329id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 797916,
+      "sha256": "1f4eaf09286352b980b168503016f56f6f36ccda8200b37b60e96a7a8e570563"
+    },
+    {
+      "file": "20260421.json",
+      "rows": 10391,
+      "query": "web.archive.org/web/20260421id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 793840,
+      "sha256": "3deeeb7d9c34de0d61648d29f174e4fb71a374b1656d04642c9d16e39799932b"
+    },
+    {
+      "file": "20260716.json",
+      "rows": 10426,
+      "query": "web.archive.org/web/20260716id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 797593,
+      "sha256": "0ca03630819cec78bcdddd494732fec48a90b11a44305fa031e5353dc91d8775"
+    },
+    {
+      "file": "20260801.json",
+      "rows": 10412,
+      "query": "web.archive.org/web/20260801id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 796564,
+      "sha256": "d9aa7dbb17263cfc2a66963be457e666fc30a2e6222e235bf93e481619b94dcb"
+    },
+    {
+      "file": "20260908.json",
+      "rows": 10415,
+      "query": "web.archive.org/web/20260908id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 797199,
+      "sha256": "367fb917a218886e0070b9c349d741600b03759fb078d9f58aaca24d25b9c4ab"
+    },
+    {
+      "file": "20261008.json",
+      "rows": 10435,
+      "query": "web.archive.org/web/20261008id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 798703,
+      "sha256": "bb1521ff938ce1217343362f335aae521d9978b105229eabef69124ac24bbb1c"
+    },
+    {
+      "file": "20261101.json",
+      "rows": 10423,
+      "query": "web.archive.org/web/20261101id_/https://www.sec.gov/files/company_tickers.json",
+      "bytes": 797604,
+      "sha256": "3087398afcb236e5eef138bc383afe6292bb5bcc31644b8edae5222cd9305ce0"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "ECHO": {
+    "cik": "0001415404",
+    "name": "EchoStar CORP",
+    "tickers": [
+      "ECHO"
+    ],
+    "former_names": [
+      [
+        "EchoStar Holding CORP",
+        "2007-11-06",
+        "2008-01-11"
+      ]
+    ],
+    "sic": "Communications Services, NEC"
+  },
+  "DAY": {
+    "cik": null,
+    "note": "ticker not in SEC's current ticker list"
+  },
+  "P": {
+    "cik": "0001474432",
+    "name": "Everpure, Inc.",
+    "tickers": [
+      "P"
+    ],
+    "former_names": [
+      [
+        "PURE Storage, Inc.",
+        "2015-05-15",
+        "2026-01-09"
+      ],
+      [
+        "Pure Storage, Inc.",
+        "2015-05-15",
+        "2026-01-09"
+      ],
+      [
+        "Os76, Inc.",
+        "2009-11-03",
+        "2009-11-06"
+      ]
+    ],
+    "sic": "Computer Storage Devices"
+  },
+  "EXE": {
+    "cik": "0000895126",
+    "name": "EXPAND ENERGY Corp",
+    "tickers": [
+      "EXE"
+    ],
+    "former_names": [
+      [
+        "CHESAPEAKE ENERGY CORP",
+        "1995-12-11",
+        "2024-09-26"
+      ]
+    ],
+    "sic": "Crude Petroleum & Natural Gas"
+  },
+  "GTM": {
+    "cik": "0001794515",
+    "name": "ZoomInfo Technologies Inc.",
+    "tickers": [
+      "GTM"
+    ],
+    "former_names": [],
+    "sic": "Services-Prepackaged Software"
+  },
+  "GAP": {
+    "cik": "0000039911",
+    "name": "GAP INC",
+    "tickers": [
+      "GAP"
+    ],
+    "former_names": [],
+    "sic": "Retail-Family Clothing Stores"
+  },
+  "HR": {
+    "cik": "0001360604",
+    "name": "Healthcare Realty Trust Inc",
+    "tickers": [
+      "HR"
+    ],
+    "former_names": [
+      [
+        "HEALTHCARE TRUST OF AMERICA, INC.",
+        "2009-08-24",
+        "2022-07-21"
+      ],
+      [
+        "Healthcare Trust of America Holdings, LP",
+        "2016-08-02",
+        "2016-08-02"
+      ],
+      [
+        "Grubb & Ellis Healthcare REIT, Inc.",
+        "2007-12-10",
+        "2009-08-20"
+      ],
+      [
+        "NNN Healthcare/Office REIT, Inc.",
+        "2006-04-28",
+        "2007-12-10"
+      ]
+    ],
+    "sic": "Real Estate Investment Trusts"
+  },
+  "COHR": {
+    "cik": "0000820318",
+    "name": "COHERENT CORP.",
+    "tickers": [
+      "COHR"
+    ],
+    "former_names": [
+      [
+        "II-VI INC",
+        "1995-10-04",
+        "2022-09-01"
+      ]
+    ],
+    "sic": "Optical Instruments & Lenses"
+  }
+}

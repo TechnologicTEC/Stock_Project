@@ -1,0 +1,13 @@
+{
+  "source": "Yahoo Finance via yfinance (unofficial)",
+  "pulled_at": "2026-12-02T20:51:02.798025+00:00",
+  "files": [
+    {
+      "file": "SPY.jsonl",
+      "rows": 8519,
+      "query": "yfinance.download(\"SPY\", start=\"1990-01-01\", auto_adjust=False)",
+      "bytes": 897899,
+      "sha256": "fef5e5721d1b0f56ccfae2d44f7134777ba2ab8850700e7931706ec300e72d29"
+    }
+  ]
+}

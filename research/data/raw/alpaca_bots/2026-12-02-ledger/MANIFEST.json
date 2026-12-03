@@ -1,0 +1,48 @@
+{
+  "source": "Alpaca paper accounts, non-trade activities, read-only",
+  "pulled_at": "2026-12-02T20:39:03.834453+00:00",
+  "files": [
+    {
+      "file": "composite_rebalance.ledger.jsonl",
+      "rows": 15,
+      "query": "GET /v2/account/activities?activity_types=DIV,DIVCGL,DIVCGS,DIVNRA,DIVROC,DIVTXEX,FEE,INT,JNLC,JNLS,MA,NC,REORG,SPIN,SPLIT,CSD,CSW,PTC, all pages",
+      "bytes": 3055,
+      "sha256": "90e8351bbaa059e62c0f4b24c548ea080faf6d0e00e6d50ffbf005fad5ac8905"
+    },
+    {
+      "file": "creator_conviction.ledger.jsonl",
+      "rows": 6,
+      "query": "GET /v2/account/activities?activity_types=DIV,DIVCGL,DIVCGS,DIVNRA,DIVROC,DIVTXEX,FEE,INT,JNLC,JNLS,MA,NC,REORG,SPIN,SPLIT,CSD,CSW,PTC, all pages",
+      "bytes": 1171,
+      "sha256": "9da175857f5db061b6fc60701a32bdceb3ed6a4ed77f10ee5d8aa94f0d7a34cd"
+    },
+    {
+      "file": "golden_cross.ledger.jsonl",
+      "rows": 2,
+      "query": "GET /v2/account/activities?activity_types=DIV,DIVCGL,DIVCGS,DIVNRA,DIVROC,DIVTXEX,FEE,INT,JNLC,JNLS,MA,NC,REORG,SPIN,SPLIT,CSD,CSW,PTC, all pages",
+      "bytes": 350,
+      "sha256": "b89f4dd737c595f146f669b74f1a995306cac0973b5f1b914e71a3c59ebda549"
+    },
+    {
+      "file": "score_threshold.ledger.jsonl",
+      "rows": 20,
+      "query": "GET /v2/account/activities?activity_types=DIV,DIVCGL,DIVCGS,DIVNRA,DIVROC,DIVTXEX,FEE,INT,JNLC,JNLS,MA,NC,REORG,SPIN,SPLIT,CSD,CSW,PTC, all pages",
+      "bytes": 4073,
+      "sha256": "d7b514c72e61a60951b4622fc31e50355d26e65515fab2b1de3c7ee69ff681f4"
+    },
+    {
+      "file": "spy_harness.ledger.jsonl",
+      "rows": 2,
+      "query": "GET /v2/account/activities?activity_types=DIV,DIVCGL,DIVCGS,DIVNRA,DIVROC,DIVTXEX,FEE,INT,JNLC,JNLS,MA,NC,REORG,SPIN,SPLIT,CSD,CSW,PTC, all pages",
+      "bytes": 350,
+      "sha256": "b89f4dd737c595f146f669b74f1a995306cac0973b5f1b914e71a3c59ebda549"
+    },
+    {
+      "file": "top_decile_long.ledger.jsonl",
+      "rows": 29,
+      "query": "GET /v2/account/activities?activity_types=DIV,DIVCGL,DIVCGS,DIVNRA,DIVROC,DIVTXEX,FEE,INT,JNLC,JNLS,MA,NC,REORG,SPIN,SPLIT,CSD,CSW,PTC, all pages",
+      "bytes": 5870,
+      "sha256": "ea65719315002879fd614ed3130d5e5d02a29bbebbb3e32f96a73211b0e48541"
+    }
+  ]
+}

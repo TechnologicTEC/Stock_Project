@@ -1,0 +1,189 @@
+{
+  "gate": "WS00-G2 (a)",
+  "snapshot": "2026-12-02",
+  "passed": true,
+  "stored": {
+    "overall": {
+      "mean_ic": 0.05,
+      "ic_ir": 0.456,
+      "t_stat": 2.05,
+      "n_dates": 61,
+      "n_dates_eff": 20,
+      "hit_rate": 0.7,
+      "significant": false
+    },
+    "factor_ic": {
+      "valuation": {
+        "label": "Valuation",
+        "mean_ic": 0.077,
+        "ic_ir": 0.696,
+        "t_stat": 3.12,
+        "n_dates": 61,
+        "n_dates_eff": 20,
+        "hit_rate": 0.74,
+        "significant": true,
+        "significant_uncorrected": true
+      },
+      "growth": {
+        "label": "Growth",
+        "mean_ic": 0.02,
+        "ic_ir": 0.169,
+        "t_stat": 0.76,
+        "n_dates": 61,
+        "n_dates_eff": 20,
+        "hit_rate": 0.62,
+        "significant": false,
+        "significant_uncorrected": false
+      },
+      "profitability": {
+        "label": "Profitability & Financial Health",
+        "mean_ic": -0.027,
+        "ic_ir": -0.329,
+        "t_stat": -1.48,
+        "n_dates": 61,
+        "n_dates_eff": 20,
+        "hit_rate": 0.39,
+        "significant": false,
+        "significant_uncorrected": false
+      },
+      "momentum": {
+        "label": "Momentum / Technical",
+        "mean_ic": 0.032,
+        "ic_ir": 0.182,
+        "t_stat": 0.82,
+        "n_dates": 61,
+        "n_dates_eff": 20,
+        "hit_rate": 0.66,
+        "significant": false,
+        "significant_uncorrected": false
+      },
+      "sentiment": {
+        "label": "Sentiment",
+        "mean_ic": null,
+        "ic_ir": null,
+        "t_stat": null,
+        "n_dates": 0,
+        "n_dates_eff": 0,
+        "hit_rate": null,
+        "significant": false,
+        "significant_uncorrected": false
+      },
+      "analyst_confidence": {
+        "label": "Analyst & Institutional Confidence",
+        "mean_ic": null,
+        "ic_ir": null,
+        "t_stat": null,
+        "n_dates": 0,
+        "n_dates_eff": 0,
+        "hit_rate": null,
+        "significant": false,
+        "significant_uncorrected": false
+      }
+    },
+    "n_points": 30027,
+    "n_tickers": 499,
+    "t_single": 2.09,
+    "t_threshold": 2.76,
+    "n_tests": 4,
+    "window_start": "2021-09-01",
+    "window_end": "2026-08-31",
+    "generated_at": "2026-12-01"
+  },
+  "recomputed": {
+    "overall": {
+      "mean_ic": 0.05,
+      "ic_ir": 0.456,
+      "t_stat": 2.05,
+      "n_dates": 61,
+      "n_dates_eff": 20,
+      "hit_rate": 0.7,
+      "significant": false
+    },
+    "factor_ic": {
+      "valuation": {
+        "label": "Valuation",
+        "mean_ic": 0.077,
+        "ic_ir": 0.696,
+        "t_stat": 3.12,
+        "n_dates": 61,
+        "n_dates_eff": 20,
+        "hit_rate": 0.74,
+        "significant": true,
+        "significant_uncorrected": true
+      },
+      "growth": {
+        "label": "Growth",
+        "mean_ic": 0.02,
+        "ic_ir": 0.169,
+        "t_stat": 0.76,
+        "n_dates": 61,
+        "n_dates_eff": 20,
+        "hit_rate": 0.62,
+        "significant": false,
+        "significant_uncorrected": false
+      },
+      "profitability": {
+        "label": "Profitability & Financial Health",
+        "mean_ic": -0.027,
+        "ic_ir": -0.329,
+        "t_stat": -1.48,
+        "n_dates": 61,
+        "n_dates_eff": 20,
+        "hit_rate": 0.39,
+        "significant": false,
+        "significant_uncorrected": false
+      },
+      "momentum": {
+        "label": "Momentum / Technical",
+        "mean_ic": 0.032,
+        "ic_ir": 0.182,
+        "t_stat": 0.82,
+        "n_dates": 61,
+        "n_dates_eff": 20,
+        "hit_rate": 0.66,
+        "significant": false,
+        "significant_uncorrected": false
+      },
+      "sentiment": {
+        "label": "Sentiment",
+        "mean_ic": null,
+        "ic_ir": null,
+        "t_stat": null,
+        "n_dates": 0,
+        "n_dates_eff": 0,
+        "hit_rate": null,
+        "significant": false,
+        "significant_uncorrected": false
+      },
+      "analyst_confidence": {
+        "label": "Analyst & Institutional Confidence",
+        "mean_ic": null,
+        "ic_ir": null,
+        "t_stat": null,
+        "n_dates": 0,
+        "n_dates_eff": 0,
+        "hit_rate": null,
+        "significant": false,
+        "significant_uncorrected": false
+      }
+    },
+    "n_points": 30027,
+    "n_tickers": 499,
+    "horizon_days": 91,
+    "step_days": 30,
+    "n_tests": 4,
+    "t_threshold": 2.76,
+    "t_single": 2.09,
+    "generated_at": "2026-12-02"
+  },
+  "copied_points": {
+    "rows": 500,
+    "empty_tickers": [
+      "VYLR"
+    ],
+    "windows": [
+      "2021-09-01:2026-08-31:30:91:0:0"
+    ],
+    "n_points": 30027
+  }
+}

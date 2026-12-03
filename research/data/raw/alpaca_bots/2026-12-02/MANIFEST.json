@@ -1,0 +1,223 @@
+{
+  "source": "Alpaca paper accounts, one per strategy, read-only",
+  "pulled_at": "2026-12-02T20:35:07.888224+00:00",
+  "files": [
+    {
+      "file": "composite_rebalance.orders.jsonl",
+      "rows": 68,
+      "query": "get_orders(status=all, after=2026-08-25, asc), paged by 500",
+      "bytes": 36169,
+      "sha256": "03fe83df103142733b35c6fd732762fde6d10d8c0542ad15c4b602c1fba837bb"
+    },
+    {
+      "file": "composite_rebalance.equity.jsonl",
+      "rows": 66,
+      "query": "get_portfolio_history(1D, start=2026-08-25, end=2026-12-03 exclusive)",
+      "bytes": 2975,
+      "sha256": "062c1ff33e3c2c7ed19d7c19dbd08c1f82dcf9cf75da86521f31bf0daec589e9"
+    },
+    {
+      "file": "composite_rebalance.positions.jsonl",
+      "rows": 15,
+      "query": "all_positions(client)",
+      "bytes": 1743,
+      "sha256": "0680d6294195811f4f67c3c8347e2c90db5720821e0e7c548e6e8723cb832df5"
+    },
+    {
+      "file": "composite_rebalance.account.jsonl",
+      "rows": 1,
+      "query": "get_account() (equity, cash, last_equity, status only)",
+      "bytes": 136,
+      "sha256": "c176912d7e044784b39cbf11e5a0fe8cb92fb776cf81a5fe9900798aa2ae792f"
+    },
+    {
+      "file": "composite_rebalance.activities.jsonl",
+      "rows": 9,
+      "query": "GET /v2/account/activities (non-FILL), first page of 100",
+      "bytes": 3232,
+      "sha256": "5b42ba2f2e95c3f20a7583356a25e2f81dcf0f173cc98edd13d17f88262b6548"
+    },
+    {
+      "file": "calendar.jsonl",
+      "rows": 70,
+      "query": "get_calendar(2026-08-25..2026-12-02)",
+      "bytes": 1820,
+      "sha256": "8fe15dff76da46f73b4c4781b5f72cfdc5b7e45f0f2ec3fe1b8a86c817d0d8b5"
+    },
+    {
+      "file": "creator_conviction.orders.jsonl",
+      "rows": 15,
+      "query": "get_orders(status=all, after=2026-08-25, asc), paged by 500",
+      "bytes": 8029,
+      "sha256": "6f3f45f750e72e6fd54fc1f4f6e2dcb1744ccb539d732aa4559956e054805641"
+    },
+    {
+      "file": "creator_conviction.equity.jsonl",
+      "rows": 66,
+      "query": "get_portfolio_history(1D, start=2026-08-25, end=2026-12-03 exclusive)",
+      "bytes": 2985,
+      "sha256": "e83c07996fe81b0a6cb1f9df8e9071f0573255da82a8d746385d913bdbf99357"
+    },
+    {
+      "file": "creator_conviction.positions.jsonl",
+      "rows": 8,
+      "query": "all_positions(client)",
+      "bytes": 943,
+      "sha256": "8f676f57f68a56664343225c2ff1e8e7e35ad6f0207da88c5bc216b0306e9857"
+    },
+    {
+      "file": "creator_conviction.account.jsonl",
+      "rows": 1,
+      "query": "get_account() (equity, cash, last_equity, status only)",
+      "bytes": 136,
+      "sha256": "3e127c86efb847609b8f107d19e347548c7f1e214acbedb8c8a570dc9565be51"
+    },
+    {
+      "file": "creator_conviction.activities.jsonl",
+      "rows": 6,
+      "query": "GET /v2/account/activities (non-FILL), first page of 100",
+      "bytes": 1886,
+      "sha256": "f044faa7a0e9601229a86d6c50dd8f3df5a8e182927390fca52f0b1bd77e21ef"
+    },
+    {
+      "file": "golden_cross.orders.jsonl",
+      "rows": 1,
+      "query": "get_orders(status=all, after=2026-08-25, asc), paged by 500",
+      "bytes": 528,
+      "sha256": "d7d0dcece6e25047614c6e8c66651e61f1e1d01727b245256c0ab2b943351590"
+    },
+    {
+      "file": "golden_cross.equity.jsonl",
+      "rows": 66,
+      "query": "get_portfolio_history(1D, start=2026-08-25, end=2026-12-03 exclusive)",
+      "bytes": 3001,
+      "sha256": "abad69b758afe0096816b5d2b8f90b5b3d71aecdc6c91e6fa09c5b59e332d182"
+    },
+    {
+      "file": "golden_cross.positions.jsonl",
+      "rows": 1,
+      "query": "all_positions(client)",
+      "bytes": 119,
+      "sha256": "f6eb89efb065df6022602a0b51aff78edd72a63faacbd90fa288b29cea021f67"
+    },
+    {
+      "file": "golden_cross.account.jsonl",
+      "rows": 1,
+      "query": "get_account() (equity, cash, last_equity, status only)",
+      "bytes": 133,
+      "sha256": "edbf3b18749e6bf13ad703ff61e12f2ec543822cd7b9fec8da1bf9f75cf78b1e"
+    },
+    {
+      "file": "golden_cross.activities.jsonl",
+      "rows": 2,
+      "query": "GET /v2/account/activities (non-FILL), first page of 100",
+      "bytes": 570,
+      "sha256": "c2ece0648ca95ef82309d5bf63f61a94a626aabc295c215f5687524d056dcdae"
+    },
+    {
+      "file": "score_threshold.orders.jsonl",
+      "rows": 58,
+      "query": "get_orders(status=all, after=2026-08-25, asc), paged by 500",
+      "bytes": 30583,
+      "sha256": "491885a432fc572eb7c160ae8c5c0d4be3a5540295b94d237b19c3e0a16e939e"
+    },
+    {
+      "file": "score_threshold.equity.jsonl",
+      "rows": 66,
+      "query": "get_portfolio_history(1D, start=2026-08-25, end=2026-12-03 exclusive)",
+      "bytes": 2979,
+      "sha256": "f5032a13c82327650fe6780bb1113c3135bf9ff665d70159f519be6bff3bb978"
+    },
+    {
+      "file": "score_threshold.positions.jsonl",
+      "rows": 30,
+      "query": "all_positions(client)",
+      "bytes": 3430,
+      "sha256": "11b8fab45916489e95025f0b1ed601111e5abc88c4a3d5fc9cbf0ede7d936eb8"
+    },
+    {
+      "file": "score_threshold.account.jsonl",
+      "rows": 1,
+      "query": "get_account() (equity, cash, last_equity, status only)",
+      "bytes": 135,
+      "sha256": "044987cbb6f1a207666cbbd7d7378ea8df60bda08e118d016ff539a53f166e43"
+    },
+    {
+      "file": "score_threshold.activities.jsonl",
+      "rows": 13,
+      "query": "GET /v2/account/activities (non-FILL), first page of 100",
+      "bytes": 4548,
+      "sha256": "d3873fda217a31ed8859fe05e96e47c95ec5f4545727bad17abc48bba4b4b488"
+    },
+    {
+      "file": "spy_harness.orders.jsonl",
+      "rows": 1,
+      "query": "get_orders(status=all, after=2026-08-25, asc), paged by 500",
+      "bytes": 528,
+      "sha256": "d7d0dcece6e25047614c6e8c66651e61f1e1d01727b245256c0ab2b943351590"
+    },
+    {
+      "file": "spy_harness.equity.jsonl",
+      "rows": 66,
+      "query": "get_portfolio_history(1D, start=2026-08-25, end=2026-12-03 exclusive)",
+      "bytes": 3001,
+      "sha256": "abad69b758afe0096816b5d2b8f90b5b3d71aecdc6c91e6fa09c5b59e332d182"
+    },
+    {
+      "file": "spy_harness.positions.jsonl",
+      "rows": 1,
+      "query": "all_positions(client)",
+      "bytes": 119,
+      "sha256": "75c420030f997024776067d712ea6ff8a31515cab171f4c94178c16de6f213cf"
+    },
+    {
+      "file": "spy_harness.account.jsonl",
+      "rows": 1,
+      "query": "get_account() (equity, cash, last_equity, status only)",
+      "bytes": 133,
+      "sha256": "d369d7b903b929b4cb66d3094a075b388326f130541e23023ddd2dfa3014a0b6"
+    },
+    {
+      "file": "spy_harness.activities.jsonl",
+      "rows": 2,
+      "query": "GET /v2/account/activities (non-FILL), first page of 100",
+      "bytes": 570,
+      "sha256": "c2ece0648ca95ef82309d5bf63f61a94a626aabc295c215f5687524d056dcdae"
+    },
+    {
+      "file": "top_decile_long.orders.jsonl",
+      "rows": 229,
+      "query": "get_orders(status=all, after=2026-08-25, asc), paged by 500",
+      "bytes": 120823,
+      "sha256": "76a3b170032b26a7634ab08512db160846c44ba16d17b70a36eeabf646eafa29"
+    },
+    {
+      "file": "top_decile_long.equity.jsonl",
+      "rows": 66,
+      "query": "get_portfolio_history(1D, start=2026-08-25, end=2026-12-03 exclusive)",
+      "bytes": 2966,
+      "sha256": "5fc633ce3a215e48c2ba3259cae45ec8c80e729f34de319300e7c30eb9d726f9"
+    },
+    {
+      "file": "top_decile_long.positions.jsonl",
+      "rows": 50,
+      "query": "all_positions(client)",
+      "bytes": 5737,
+      "sha256": "d7e1a9fc738bc78de4dd2d1ccbf865d9878be7a09fc80492f1f4388610760cb4"
+    },
+    {
+      "file": "top_decile_long.account.jsonl",
+      "rows": 1,
+      "query": "get_account() (equity, cash, last_equity, status only)",
+      "bytes": 136,
+      "sha256": "e92fc665a99e56c3804be06e8f118c653141d5ce96496eb284c35b49ba882887"
+    },
+    {
+      "file": "top_decile_long.activities.jsonl",
+      "rows": 4,
+      "query": "GET /v2/account/activities (non-FILL), first page of 100",
+      "bytes": 1230,
+      "sha256": "ed6accfe9547277eb417ff192634bbe43a39a589d30f0754858898b946dc1002"
+    }
+  ]
+}

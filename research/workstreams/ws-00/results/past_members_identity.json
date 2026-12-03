@@ -1,0 +1,11 @@
+{
+  "copies": 58,
+  "first_copy": "2021-01-03",
+  "last_copy": "2026-11-01",
+  "n_keys": 256,
+  "by_status": {
+    "ok": 254,
+    "second_class": 2
+  },
+  "needing_a_decision": []
+}

@@ -1,0 +1,3693 @@
+{
+  "universe": "sp500",
+  "passed": true,
+  "window": [
+    "2021-09-01",
+    "2026-08-31"
+  ],
+  "n_names": 500,
+  "n_dates": 61,
+  "name_dates_in": 30500,
+  "statuses": {
+    "scored": 30027,
+    "no_score": 473
+  },
+  "scored_without_forward_return": 0,
+  "n_points": 30027,
+  "load_report": {
+    "n_requested": 500,
+    "n_loaded": 500,
+    "no_cik": [],
+    "facts_error": {},
+    "no_prices": [],
+    "price_error": {},
+    "no_profile": []
+  },
+  "fresh": {
+    "mean_ic": 0.0498650920821607,
+    "t_stat": 2.051915368430112,
+    "n_dates": 61,
+    "n_dates_eff": 20.10989010989011
+  },
+  "fresh_summary": {
+    "overall": {
+      "mean_ic": 0.05,
+      "ic_ir": 0.458,
+      "t_stat": 2.05,
+      "n_dates": 61,
+      "n_dates_eff": 20,
+      "hit_rate": 0.7,
+      "significant": false
+    },
+    "factor_ic": {
+      "valuation": {
+        "label": "Valuation",
+        "mean_ic": 0.077,
+        "ic_ir": 0.693,
+        "t_stat": 3.11,
+        "n_dates": 61,
+        "n_dates_eff": 20,
+        "hit_rate": 0.74,
+        "significant": true,
+        "significant_uncorrected": true
+      },
+      "growth": {
+        "label": "Growth",
+        "mean_ic": 0.019,
+        "ic_ir": 0.164,
+        "t_stat": 0.73,
+        "n_dates": 61,
+        "n_dates_eff": 20,
+        "hit_rate": 0.62,
+        "significant": false,
+        "significant_uncorrected": false
+      },
+      "profitability": {
+        "label": "Profitability & Financial Health",
+        "mean_ic": -0.027,
+        "ic_ir": -0.335,
+        "t_stat": -1.5,
+        "n_dates": 61,
+        "n_dates_eff": 20,
+        "hit_rate": 0.41,
+        "significant": false,
+        "significant_uncorrected": false
+      },
+      "momentum": {
+        "label": "Momentum / Technical",
+        "mean_ic": 0.033,
+        "ic_ir": 0.187,
+        "t_stat": 0.84,
+        "n_dates": 61,
+        "n_dates_eff": 20,
+        "hit_rate": 0.66,
+        "significant": false,
+        "significant_uncorrected": false
+      },
+      "sentiment": {
+        "label": "Sentiment",
+        "mean_ic": null,
+        "ic_ir": null,
+        "t_stat": null,
+        "n_dates": 0,
+        "n_dates_eff": 0,
+        "hit_rate": null,
+        "significant": false,
+        "significant_uncorrected": false
+      },
+      "analyst_confidence": {
+        "label": "Analyst & Institutional Confidence",
+        "mean_ic": null,
+        "ic_ir": null,
+        "t_stat": null,
+        "n_dates": 0,
+        "n_dates_eff": 0,
+        "hit_rate": null,
+        "significant": false,
+        "significant_uncorrected": false
+      }
+    },
+    "n_points": 30027,
+    "n_tickers": 499,
+    "horizon_days": 91,
+    "step_days": 30,
+    "n_tests": 4,
+    "t_threshold": 2.76,
+    "t_single": 2.09,
+    "generated_at": "2026-12-02"
+  },
+  "stored": {
+    "overall": {
+      "mean_ic": 0.05,
+      "ic_ir": 0.456,
+      "t_stat": 2.05,
+      "n_dates": 61,
+      "n_dates_eff": 20,
+      "hit_rate": 0.7,
+      "significant": false
+    },
+    "factor_ic": {
+      "valuation": {
+        "label": "Valuation",
+        "mean_ic": 0.077,
+        "ic_ir": 0.696,
+        "t_stat": 3.12,
+        "n_dates": 61,
+        "n_dates_eff": 20,
+        "hit_rate": 0.74,
+        "significant": true,
+        "significant_uncorrected": true
+      },
+      "growth": {
+        "label": "Growth",
+        "mean_ic": 0.02,
+        "ic_ir": 0.169,
+        "t_stat": 0.76,
+        "n_dates": 61,
+        "n_dates_eff": 20,
+        "hit_rate": 0.62,
+        "significant": false,
+        "significant_uncorrected": false
+      },
+      "profitability": {
+        "label": "Profitability & Financial Health",
+        "mean_ic": -0.027,
+        "ic_ir": -0.329,
+        "t_stat": -1.48,
+        "n_dates": 61,
+        "n_dates_eff": 20,
+        "hit_rate": 0.39,
+        "significant": false,
+        "significant_uncorrected": false
+      },
+      "momentum": {
+        "label": "Momentum / Technical",
+        "mean_ic": 0.032,
+        "ic_ir": 0.182,
+        "t_stat": 0.82,
+        "n_dates": 61,
+        "n_dates_eff": 20,
+        "hit_rate": 0.66,
+        "significant": false,
+        "significant_uncorrected": false
+      },
+      "sentiment": {
+        "label": "Sentiment",
+        "mean_ic": null,
+        "ic_ir": null,
+        "t_stat": null,
+        "n_dates": 0,
+        "n_dates_eff": 0,
+        "hit_rate": null,
+        "significant": false,
+        "significant_uncorrected": false
+      },
+      "analyst_confidence": {
+        "label": "Analyst & Institutional Confidence",
+        "mean_ic": null,
+        "ic_ir": null,
+        "t_stat": null,
+        "n_dates": 0,
+        "n_dates_eff": 0,
+        "hit_rate": null,
+        "significant": false,
+        "significant_uncorrected": false
+      }
+    },
+    "n_points": 30027,
+    "n_tickers": 499,
+    "generated_at": "2026-12-01"
+  },
+  "difference": {
+    "mean_ic": -0.00013490791783930117,
+    "t_stat": 0.0019153684301120855
+  },
+  "tolerance": {
+    "mean_ic": 0.005,
+    "t_stat": 0.3
+  },
+  "coverage_by_date": [
+    {
+      "date": "2021-09-01",
+      "n_in": 500,
+      "n_scored": 488,
+      "n_no_fundamentals": 0,
+      "n_no_score": 12,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 30
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2021-10-01",
+      "n_in": 500,
+      "n_scored": 488,
+      "n_no_fundamentals": 0,
+      "n_no_score": 12,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 30
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2021-10-31",
+      "n_in": 500,
+      "n_scored": 488,
+      "n_no_fundamentals": 0,
+      "n_no_score": 12,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 30
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2021-11-30",
+      "n_in": 500,
+      "n_scored": 488,
+      "n_no_fundamentals": 0,
+      "n_no_score": 12,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 30
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2021-12-30",
+      "n_in": 500,
+      "n_scored": 488,
+      "n_no_fundamentals": 0,
+      "n_no_score": 12,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 30
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2022-01-29",
+      "n_in": 500,
+      "n_scored": 488,
+      "n_no_fundamentals": 0,
+      "n_no_score": 12,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 30
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2022-02-28",
+      "n_in": 500,
+      "n_scored": 488,
+      "n_no_fundamentals": 0,
+      "n_no_score": 12,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 30
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2022-03-30",
+      "n_in": 500,
+      "n_scored": 489,
+      "n_no_fundamentals": 0,
+      "n_no_score": 11,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2022-04-29",
+      "n_in": 500,
+      "n_scored": 489,
+      "n_no_fundamentals": 0,
+      "n_no_score": 11,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2022-05-29",
+      "n_in": 500,
+      "n_scored": 489,
+      "n_no_fundamentals": 0,
+      "n_no_score": 11,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2022-06-28",
+      "n_in": 500,
+      "n_scored": 489,
+      "n_no_fundamentals": 0,
+      "n_no_score": 11,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2022-07-28",
+      "n_in": 500,
+      "n_scored": 489,
+      "n_no_fundamentals": 0,
+      "n_no_score": 11,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2022-08-27",
+      "n_in": 500,
+      "n_scored": 489,
+      "n_no_fundamentals": 0,
+      "n_no_score": 11,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2022-09-26",
+      "n_in": 500,
+      "n_scored": 489,
+      "n_no_fundamentals": 0,
+      "n_no_score": 11,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2022-10-26",
+      "n_in": 500,
+      "n_scored": 489,
+      "n_no_fundamentals": 0,
+      "n_no_score": 11,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2022-11-25",
+      "n_in": 500,
+      "n_scored": 489,
+      "n_no_fundamentals": 0,
+      "n_no_score": 11,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2022-12-25",
+      "n_in": 500,
+      "n_scored": 489,
+      "n_no_fundamentals": 0,
+      "n_no_score": 11,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 32
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2023-01-24",
+      "n_in": 500,
+      "n_scored": 490,
+      "n_no_fundamentals": 0,
+      "n_no_score": 10,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 33
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2023-02-23",
+      "n_in": 500,
+      "n_scored": 490,
+      "n_no_fundamentals": 0,
+      "n_no_score": 10,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 33
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2023-03-25",
+      "n_in": 500,
+      "n_scored": 490,
+      "n_no_fundamentals": 0,
+      "n_no_score": 10,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 33
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2023-04-24",
+      "n_in": 500,
+      "n_scored": 490,
+      "n_no_fundamentals": 0,
+      "n_no_score": 10,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 33
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2023-05-24",
+      "n_in": 500,
+      "n_scored": 490,
+      "n_no_fundamentals": 0,
+      "n_no_score": 10,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 33
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2023-06-23",
+      "n_in": 500,
+      "n_scored": 490,
+      "n_no_fundamentals": 0,
+      "n_no_score": 10,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 33
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2023-07-23",
+      "n_in": 500,
+      "n_scored": 490,
+      "n_no_fundamentals": 0,
+      "n_no_score": 10,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 33
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2023-08-22",
+      "n_in": 500,
+      "n_scored": 490,
+      "n_no_fundamentals": 0,
+      "n_no_score": 10,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 33
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2023-09-21",
+      "n_in": 500,
+      "n_scored": 490,
+      "n_no_fundamentals": 0,
+      "n_no_score": 10,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 33
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2023-10-21",
+      "n_in": 500,
+      "n_scored": 490,
+      "n_no_fundamentals": 0,
+      "n_no_score": 10,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 33
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 61
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2023-11-20",
+      "n_in": 500,
+      "n_scored": 491,
+      "n_no_fundamentals": 0,
+      "n_no_score": 9,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 33
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 62
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2023-12-20",
+      "n_in": 500,
+      "n_scored": 491,
+      "n_no_fundamentals": 0,
+      "n_no_score": 9,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 33
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 62
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2024-01-19",
+      "n_in": 500,
+      "n_scored": 491,
+      "n_no_fundamentals": 0,
+      "n_no_score": 9,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 33
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 62
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2024-02-18",
+      "n_in": 500,
+      "n_scored": 491,
+      "n_no_fundamentals": 0,
+      "n_no_score": 9,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 33
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 62
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2024-03-19",
+      "n_in": 500,
+      "n_scored": 491,
+      "n_no_fundamentals": 0,
+      "n_no_score": 9,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 33
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 62
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 17
+        }
+      }
+    },
+    {
+      "date": "2024-04-18",
+      "n_in": 500,
+      "n_scored": 492,
+      "n_no_fundamentals": 0,
+      "n_no_score": 8,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 33
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 62
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2024-05-18",
+      "n_in": 500,
+      "n_scored": 494,
+      "n_no_fundamentals": 0,
+      "n_no_score": 6,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2024-06-17",
+      "n_in": 500,
+      "n_scored": 494,
+      "n_no_fundamentals": 0,
+      "n_no_score": 6,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2024-07-17",
+      "n_in": 500,
+      "n_scored": 494,
+      "n_no_fundamentals": 0,
+      "n_no_score": 6,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2024-08-16",
+      "n_in": 500,
+      "n_scored": 494,
+      "n_no_fundamentals": 0,
+      "n_no_score": 6,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2024-09-15",
+      "n_in": 500,
+      "n_scored": 494,
+      "n_no_fundamentals": 0,
+      "n_no_score": 6,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2024-10-15",
+      "n_in": 500,
+      "n_scored": 494,
+      "n_no_fundamentals": 0,
+      "n_no_score": 6,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2024-11-14",
+      "n_in": 500,
+      "n_scored": 494,
+      "n_no_fundamentals": 0,
+      "n_no_score": 6,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2024-12-14",
+      "n_in": 500,
+      "n_scored": 494,
+      "n_no_fundamentals": 0,
+      "n_no_score": 6,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2025-01-13",
+      "n_in": 500,
+      "n_scored": 494,
+      "n_no_fundamentals": 0,
+      "n_no_score": 6,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2025-02-12",
+      "n_in": 500,
+      "n_scored": 494,
+      "n_no_fundamentals": 0,
+      "n_no_score": 6,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 67
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2025-03-14",
+      "n_in": 500,
+      "n_scored": 495,
+      "n_no_fundamentals": 0,
+      "n_no_score": 5,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 68
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2025-04-13",
+      "n_in": 500,
+      "n_scored": 495,
+      "n_no_fundamentals": 0,
+      "n_no_score": 5,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 68
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2025-05-13",
+      "n_in": 500,
+      "n_scored": 495,
+      "n_no_fundamentals": 0,
+      "n_no_score": 5,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 68
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2025-06-12",
+      "n_in": 500,
+      "n_scored": 495,
+      "n_no_fundamentals": 0,
+      "n_no_score": 5,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 68
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2025-07-12",
+      "n_in": 500,
+      "n_scored": 495,
+      "n_no_fundamentals": 0,
+      "n_no_score": 5,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 68
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2025-08-11",
+      "n_in": 500,
+      "n_scored": 495,
+      "n_no_fundamentals": 0,
+      "n_no_score": 5,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 68
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 18
+        }
+      }
+    },
+    {
+      "date": "2025-09-10",
+      "n_in": 500,
+      "n_scored": 496,
+      "n_no_fundamentals": 0,
+      "n_no_score": 4,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 68
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 19
+        }
+      }
+    },
+    {
+      "date": "2025-10-10",
+      "n_in": 500,
+      "n_scored": 496,
+      "n_no_fundamentals": 0,
+      "n_no_score": 4,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 68
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 19
+        }
+      }
+    },
+    {
+      "date": "2025-11-09",
+      "n_in": 500,
+      "n_scored": 496,
+      "n_no_fundamentals": 0,
+      "n_no_score": 4,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 68
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 19
+        }
+      }
+    },
+    {
+      "date": "2025-12-09",
+      "n_in": 500,
+      "n_scored": 497,
+      "n_no_fundamentals": 0,
+      "n_no_score": 3,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 69
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 19
+        }
+      }
+    },
+    {
+      "date": "2026-01-08",
+      "n_in": 500,
+      "n_scored": 497,
+      "n_no_fundamentals": 0,
+      "n_no_score": 3,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 69
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 19
+        }
+      }
+    },
+    {
+      "date": "2026-02-07",
+      "n_in": 500,
+      "n_scored": 497,
+      "n_no_fundamentals": 0,
+      "n_no_score": 3,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 69
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 19
+        }
+      }
+    },
+    {
+      "date": "2026-03-09",
+      "n_in": 500,
+      "n_scored": 497,
+      "n_no_fundamentals": 0,
+      "n_no_score": 3,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 69
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 19
+        }
+      }
+    },
+    {
+      "date": "2026-04-08",
+      "n_in": 500,
+      "n_scored": 497,
+      "n_no_fundamentals": 0,
+      "n_no_score": 3,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 69
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 19
+        }
+      }
+    },
+    {
+      "date": "2026-05-08",
+      "n_in": 500,
+      "n_scored": 497,
+      "n_no_fundamentals": 0,
+      "n_no_score": 3,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 69
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 19
+        }
+      }
+    },
+    {
+      "date": "2026-06-07",
+      "n_in": 500,
+      "n_scored": 497,
+      "n_no_fundamentals": 0,
+      "n_no_score": 3,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 69
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 63
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 19
+        }
+      }
+    },
+    {
+      "date": "2026-07-07",
+      "n_in": 500,
+      "n_scored": 498,
+      "n_no_fundamentals": 0,
+      "n_no_score": 2,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 69
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 64
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 64
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 19
+        }
+      }
+    },
+    {
+      "date": "2026-08-06",
+      "n_in": 500,
+      "n_scored": 499,
+      "n_no_fundamentals": 0,
+      "n_no_score": 1,
+      "by_sector": {
+        "Biotech / Pharma": {
+          "in": 18,
+          "scored": 18
+        },
+        "Technology / Software": {
+          "in": 69,
+          "scored": 69
+        },
+        "Retail / Consumer": {
+          "in": 73,
+          "scored": 72
+        },
+        "Healthcare Services": {
+          "in": 34,
+          "scored": 34
+        },
+        "Banks / Financials": {
+          "in": 76,
+          "scored": 76
+        },
+        "General": {
+          "in": 64,
+          "scored": 64
+        },
+        "Utilities": {
+          "in": 31,
+          "scored": 31
+        },
+        "Industrials / Materials": {
+          "in": 65,
+          "scored": 65
+        },
+        "Real Estate / REITs": {
+          "in": 30,
+          "scored": 30
+        },
+        "Energy": {
+          "in": 21,
+          "scored": 21
+        },
+        "Telecom / Media": {
+          "in": 19,
+          "scored": 19
+        }
+      }
+    }
+  ],
+  "against_stored_points": {
+    "points_in_both": 30027,
+    "only_stored": 0,
+    "only_fresh": 0,
+    "only_stored_names": [],
+    "only_fresh_names": [],
+    "score_identical": 29830,
+    "score_within_1_point": 29884,
+    "score_max_abs_difference": 27.200000000000003,
+    "return_identical": 29870,
+    "return_within_1_point": 29897,
+    "factor_score_changed": {
+      "valuation": 127,
+      "growth": 0,
+      "profitability": 0,
+      "momentum": 342
+    },
+    "names_with_any_changed_score": 6,
+    "names_with_most_changed_dates": {
+      "KO": 56,
+      "MSFT": 56,
+      "VEEV": 38,
+      "PLTR": 33,
+      "DD": 9,
+      "SNDK": 5
+    },
+    "largest_score_changes": [
+      {
+        "ticker": "SNDK",
+        "date": "2025-12-09",
+        "stored": 47.7,
+        "fresh": 74.9,
+        "stored_factors": {
+          "valuation": 100.0,
+          "growth": null,
+          "profitability": 31.081174714849162,
+          "momentum": 0.0,
+          "analyst_confidence": null,
+          "sentiment": null
+        },
+        "fresh_factors": {
+          "valuation": 100.0,
+          "growth": null,
+          "profitability": 31.081174714849162,
+          "momentum": 100.0,
+          "analyst_confidence": null,
+          "sentiment": null
+        }
+      },
+      {
+        "ticker": "SNDK",
+        "date": "2025-11-09",
+        "stored": 48.7,
+        "fresh": 74.9,
+        "stored_factors": {
+          "valuation": 100.0,
+          "growth": null,
+          "profitability": 31.081174714849162,
+          "momentum": 3.8199660770535537,
+          "analyst_confidence": null,
+          "sentiment": null
+        },
+        "fresh_factors": {
+          "valuation": 100.0,
+          "growth": null,
+          "profitability": 31.081174714849162,
+          "momentum": 100.0,
+          "analyst_confidence": null,
+          "sentiment": null
+        }
+      },
+      {
+        "ticker": "DD",
+        "date": "2026-07-07",
+        "stored": 18.7,
+        "fresh": 37.7,
+        "stored_factors": {
+          "valuation": 7.048908072649571,
+          "growth": 10.909336211548833,
+          "profitability": 52.243724075116425,
+          "momentum": 0.0,
+          "analyst_confidence": null,
+          "sentiment": null
+        },
+        "fresh_factors": {
+          "valuation": 7.048908072649571,
+          "growth": 10.909336211548833,
+          "profitability": 52.243724075116425,
+          "momentum": 95.00154061040006,
+          "analyst_confidence": null,
+          "sentiment": null
+        }
+      },
+      {
+        "ticker": "SNDK",
+        "date": "2026-01-08",
+        "stored": 56.2,
+        "fresh": 74.9,
+        "stored_factors": {
+          "valuation": 100.0,
+          "growth": null,
+          "profitability": 31.081174714849162,
+          "momentum": 31.47103493165544,
+          "analyst_confidence": null,
+          "sentiment": null
+        },
+        "fresh_factors": {
+          "valuation": 100.0,
+          "growth": null,
+          "profitability": 31.081174714849162,
+          "momentum": 100.0,
+          "analyst_confidence": null,
+          "sentiment": null
+        }
+      },
+      {
+        "ticker": "PLTR",
+        "date": "2021-09-01",
+        "stored": 19.0,
+        "fresh": 35.8,
+        "stored_factors": {
+          "valuation": 7.704430973645419,
+          "growth": null,
+          "profitability": 44.484396801274976,
+          "momentum": 0.0,
+          "analyst_confidence": null,
+          "sentiment": null
+        },
+        "fresh_factors": {
+          "valuation": 7.2019739247893035,
+          "growth": null,
+          "profitability": 44.484396801274976,
+          "momentum": 62.526096033402915,
+          "analyst_confidence": null,
+          "sentiment": null
+        }
+      },
+      {
+        "ticker": "VEEV",
+        "date": "2023-06-23",
+        "stored": 70.0,
+        "fresh": 55.5,
+        "stored_factors": {
+          "valuation": null,
+          "growth": 57.41344694970584,
+          "profitability": 73.48222560283203,
+          "momentum": 82.10320659926816,
+          "analyst_confidence": null,
+          "sentiment": null
+        },
+        "fresh_factors": {
+          "valuation": null,
+          "growth": 57.41344694970584,
+          "profitability": 73.48222560283203,
+          "momentum": 28.95241647572869,
+          "analyst_confidence": null,
+          "sentiment": null
+        }
+      },
+      {
+        "ticker": "VEEV",
+        "date": "2023-07-23",
+        "stored": 72.3,
+        "fresh": 59.7,
+        "stored_factors": {
+          "valuation": null,
+          "growth": 57.41344694970584,
+          "profitability": 73.48222560283203,
+          "momentum": 90.52324844799189,
+          "analyst_confidence": null,
+          "sentiment": null
+        },
+        "fresh_factors": {
+          "valuation": null,
+          "growth": 57.41344694970584,
+          "profitability": 73.48222560283203,
+          "momentum": 44.190476190476204,
+          "analyst_confidence": null,
+          "sentiment": null
+        }
+      },
+      {
+        "ticker": "PLTR",
+        "date": "2023-05-24",
+        "stored": 71.7,
+        "fresh": 60.1,
+        "stored_factors": {
+          "valuation": 45.722814435289095,
+          "growth": 100.0,
+          "profitability": 48.03745501143603,
+          "momentum": 100.0,
+          "analyst_confidence": null,
+          "sentiment": null
+        },
+        "fresh_factors": {
+          "valuation": 43.92696086401921,
+          "growth": 100.0,
+          "profitability": 48.03745501143603,
+          "momentum": 44.38202247191012,
+          "analyst_confidence": null,
+          "sentiment": null
+        }
+      },
+      {
+        "ticker": "MSFT",
+        "date": "2026-02-07",
+        "stored": 65.4,
+        "fresh": 76.7,
+        "stored_factors": {
+          "valuation": 65.29542295726039,
+          "growth": 84.07390465884404,
+          "profitability": 88.19896779111913,
+          "momentum": 10.261282660332544,
+          "analyst_confidence": null,
+          "sentiment": null
+        },
+        "fresh_factors": {
+          "valuation": 65.29542295726039,
+          "growth": 84.07390465884404,
+          "profitability": 88.19896779111913,
+          "momentum": 66.98081250453676,
+          "analyst_confidence": null,
+          "sentiment": null
+        }
+      },
+      {
+        "ticker": "PLTR",
+        "date": "2023-02-23",
+        "stored": 67.8,
+        "fresh": 56.6,
+        "stored_factors": {
+          "valuation": 54.199772889370564,
+          "growth": 100.0,
+          "profitability": 47.823333806491924,
+          "momentum": 69.80857261756137,
+          "analyst_confidence": null,
+          "sentiment": null
+        },
+        "fresh_factors": {
+          "valuation": 59.32740701153887,
+          "growth": 100.0,
+          "profitability": 47.823333806491924,
+          "momentum": 6.984732824427475,
+          "analyst_confidence": null,
+          "sentiment": null
+        }
+      }
+    ]
+  }
+}

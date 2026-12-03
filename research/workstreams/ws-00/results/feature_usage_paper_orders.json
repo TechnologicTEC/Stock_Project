@@ -1,0 +1,32 @@
+{
+ "pulled_at_utc": "2026-12-02T19:37:20.631980+00:00",
+ "account": "manual paper account (base ALPACA_API_KEY); not a bot account",
+ "orders": 7,
+ "hit_the_limit": false,
+ "by_status": {
+  "filled": 4,
+  "expired": 1,
+  "canceled": 2
+ },
+ "by_month": {
+  "2026-07": 6,
+  "2026-08": 1
+ },
+ "first_order": "2026-07-03",
+ "last_order": "2026-08-24",
+ "fields_seen": [
+  "extended_hours",
+  "filled_at",
+  "filled_avg_price",
+  "filled_qty",
+  "id",
+  "limit_price",
+  "qty",
+  "side",
+  "status",
+  "submitted_at",
+  "symbol",
+  "time_in_force",
+  "type"
+ ]
+}

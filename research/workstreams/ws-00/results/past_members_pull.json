@@ -1,0 +1,18 @@
+{
+  "pulled_at": "2026-12-02T08:57:04.466354+00:00",
+  "n_names": 254,
+  "bars_span": [
+    "2020-11-10",
+    "2026-11-30"
+  ],
+  "facts_error": {
+    "CADE": "HTTPError: 404 Client Error: Not Found for url: https://data.sec.gov/api/xbrl/companyfacts/CIK0001299939.json",
+    "FRC": "HTTPError: 404 Client Error: Not Found for url: https://data.sec.gov/api/xbrl/companyfacts/CIK0001132979.json",
+    "SBNY": "HTTPError: 404 Client Error: Not Found for url: https://data.sec.gov/api/xbrl/companyfacts/CIK0001288784.json"
+  },
+  "submissions_error": {},
+  "price_error": {},
+  "no_bars": [],
+  "profile_error": {},
+  "finnhub_calls": 254
+}

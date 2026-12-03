@@ -1,0 +1,95 @@
+{
+  "calendar": [
+    "2020-11-10",
+    "2026-11-30"
+  ],
+  "membership": {
+    "sp500": {
+      "months": 60,
+      "deviation_range": [
+        0,
+        1
+      ],
+      "months_outside_tolerance": 0,
+      "members_with_no_data": [
+        "DISCK",
+        "FOX",
+        "GOOG",
+        "NWS",
+        "UA"
+      ]
+    },
+    "sp400": {
+      "months": 60,
+      "deviation_range": [
+        0,
+        0
+      ],
+      "months_outside_tolerance": 0,
+      "members_with_no_data": []
+    }
+  },
+  "names": 1154,
+  "past_names": 254,
+  "name_dates_market_cap_corrected": 2636,
+  "M_sp500": {
+    "months": 60,
+    "first_as_of": "2021-09-30",
+    "last_as_of": "2026-08-31",
+    "rows": 32845,
+    "scored": 32353,
+    "mean_names_A": 492.4166666666667,
+    "mean_names_D": 498.56666666666666,
+    "mean_true_members": 503.28333333333336,
+    "with_21d_price": 32353,
+    "with_63d_price": 31848,
+    "with_126d_price": 30835,
+    "with_252d_price": 27238,
+    "with_21d_total": 32353,
+    "with_63d_total": 31848,
+    "with_126d_total": 30835,
+    "with_252d_total": 27238,
+    "months_with_21d": 60,
+    "months_with_63d": 59,
+    "months_with_126d": 57,
+    "months_with_252d": 50,
+    "price_but_no_total_21d": 0,
+    "gone_inside_21d": 25
+  },
+  "M_sp400": {
+    "months": 60,
+    "first_as_of": "2021-07-30",
+    "last_as_of": "2026-06-30",
+    "rows": 30043,
+    "scored": 29542,
+    "mean_names_A": 392.65,
+    "mean_names_D": 395.98333333333335,
+    "mean_true_members": 400.0,
+    "with_21d_price": 29481,
+    "with_63d_price": 29481,
+    "with_126d_price": 29069,
+    "with_252d_price": 26092,
+    "with_21d_total": 29445,
+    "with_63d_total": 29445,
+    "with_126d_total": 29033,
+    "with_252d_total": 26056,
+    "months_with_21d": 60,
+    "months_with_63d": 60,
+    "months_with_126d": 59,
+    "months_with_252d": 52,
+    "price_but_no_total_21d": 36,
+    "gone_inside_21d": 49
+  },
+  "R_sp500": {
+    "rows": 33458,
+    "scored_with_price_return": 32947,
+    "of_which_with_total_return": 32947,
+    "no_sector": 0
+  },
+  "R_sp400": {
+    "rows": 30557,
+    "scored_with_price_return": 29983,
+    "of_which_with_total_return": 29947,
+    "no_sector": 0
+  }
+}
