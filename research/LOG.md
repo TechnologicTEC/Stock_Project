@@ -1750,3 +1750,43 @@ starts in a fresh session.
 **Blockers**
 - None.
 
+## 2026-12-03 · Lead · The last three merges
+
+**Done**
+- Tane did the snapshot job's deploy steps 1 to 6 and checked
+  `track-record-note` in a local run (the expired case showed "last
+  single-stock check was run on 6 Jul 2026"). On his word, merged into
+  `main`, the whole suite after each, nothing pushed: `snapshot-job` (1,867
+  passed), `track-record-note` (1,872), `guest-readonly-pages` (1,901). 12
+  skipped each time.
+- A small docs branch after them: `CLAUDE.md`'s test count (1,913 collected)
+  and the checklist's done steps.
+- The pre-push check passes on what `main` would push (32 commits).
+
+**Measured**
+- The first real snapshot: 09:14:01 UTC on 3 Dec (10:14pm NZ), complete,
+  nothing skipped, 7 files.
+- The copy in his personal OneDrive: 7 of 7 data files match the run
+  record's hashes.
+
+**Two things that went wrong on the way, neither in the code**
+- Twice a command was run from one of the lead's working copies, which have
+  no `.env`: the snapshot script and then the local app fell back to an
+  empty local database. Both said so on screen. Nothing reached production
+  from those runs.
+- The first real upload was refused by Hugging Face (403) because the
+  read-only token had been pasted. Nothing was written. The write token then
+  worked.
+
+**Waiting on Tane**
+- `git push origin main`; then the timer entries
+  (`setup_github_timer.py --apply`); then one manual run of the snapshot
+  workflow, which proves the GitHub secret holds the write token only if it
+  runs on a new UTC day (after 1:00pm NZ on 4 Dec), because a same-day run
+  says "already taken" and writes nothing.
+- The monthly copy's scheduled task.
+- `git push space main`, before 1 Jan 2027, 5:00pm NZ, for the lean lock.
+
+**Blockers**
+- None.
+

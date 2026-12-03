@@ -25,15 +25,16 @@ Tane's confirmation), and the one-time 2016-2021 test (report, Section 8).
 | `research/phase-0` | one cleaned commit | The research work and the report, squashed for pushing on 3 Dec. **The full history is the local tag `research/phase-0-archive`, which is never pushed** |
 | `main` | five merges past `8e2ae4a`, not pushed | **The main folder is on `main` and stays there** |
 
-**Merged into `main` on 3 Dec, not pushed:** `test-broker-keys`,
-`harness-guard`, `lean-lock`, `spy-line-note` and `pre-push-hook`. The suite
-passed after each (1,789 passed, 10 skipped at the end). Tane does every
-push. `lean-lock` must be on the website before 1 Jan 2027, 5:00pm NZ.
+**All eight production branches are merged into `main` (3 Dec), not pushed:**
+`test-broker-keys`, `harness-guard`, `lean-lock`, `spy-line-note`,
+`pre-push-hook`, `snapshot-job`, `track-record-note`, `guest-readonly-pages`,
+then a small docs branch. The suite passed after each (1,901 passed, 12
+skipped at the end; 1,913 tests in all).
 
-**Still to merge, on Tane's word,** after he has done the snapshot job's
-deploy steps 1 to 6 and checked `track-record-note` locally: `snapshot-job`,
-then `track-record-note`, then `guest-readonly-pages`. Run the whole suite
-after each and stop if anything fails. Then set `CLAUDE.md`'s test count.
+**Waiting on Tane:** `git push origin main`; the snapshot job's timer entries
+and one manual run; the monthly copy's scheduled task; and `git push space
+main` before 1 Jan 2027, 5:00pm NZ, so the lean lock is on the website
+before the next monthly validation.
 
 **Working copies.** Tane uses the main folder for his own local runs. Every
 branch but `main` lives in its own working copy under `.claude/worktrees/`

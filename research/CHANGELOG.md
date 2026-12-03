@@ -614,3 +614,13 @@ what is tested; each is fixed here before a result is seen.
   again under the same rules.
 - **Phase 0 is closed.** Closing note in `LOG.md`.
 
+## 2026-12-03 (the last three branches merged into `main`)
+
+- **Merged, in Tane's order, not pushed:** `snapshot-job`, `track-record-note`,
+  `guest-readonly-pages`, each with the whole suite passing afterwards
+  (1,867, 1,872 and 1,901 passed; 12 skipped). Then a small docs branch that
+  sets `CLAUDE.md`'s test count (1,913 tests) and ticks the snapshot
+  checklist's done steps.
+- **The snapshot job has run for real** (Tane, 10:14pm NZ): 7 files written,
+  read back and matched.
+

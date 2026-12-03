@@ -1531,12 +1531,26 @@ each merge.
 | 5 | `pre-push-hook` | 1,787 passed, 10 skipped |
 | 5b | `pre-push-hook` again, for a fix to its installer found once it was on `main` | 1,789 passed, 10 skipped |
 
-**Still to merge, on Tane's word,** once he has done the snapshot job's deploy
-steps 1 to 6 and checked `track-record-note` locally: `snapshot-job`, then
-`track-record-note`, then `guest-readonly-pages`. Tried on a throwaway copy
-of the new `main` on 3 Dec: all three merge without a conflict.
+**The last three, merged on 3 Dec on Tane's word, not pushed.** He had done
+the snapshot job's deploy steps 1 to 6 and checked `track-record-note` in a
+local run. The whole suite passed after each merge.
 
-`CLAUDE.md`'s test count is set once those three are in.
+| Merge | Branch | Suite on `main` afterwards |
+|---|---|---|
+| 6 | `snapshot-job` | 1,867 passed, 12 skipped |
+| 7 | `track-record-note` | 1,872 passed, 12 skipped |
+| 8 | `guest-readonly-pages` | 1,901 passed, 12 skipped |
+| 9 | `docs-after-merges` (the test count in `CLAUDE.md`; the checklist's done steps) | 1,901 passed, 12 skipped |
+
+- The snapshot job's first real run was Tane's, from his PC, at 10:14pm NZ on
+  3 Dec: 7 files written, read back and matched, and a second run said
+  "already taken". That closes the code review's one open finding (the
+  Hugging Face store had never met the real service).
+- The second copy in his personal OneDrive holds the run: 7 of 7 data files
+  match the hashes in the run's record.
+- `CLAUDE.md` now gives the suite's size: 1,913 tests on 3 Dec 2026.
+- **Still Tane's:** every push; the two timer entries for the snapshot job;
+  one manual run on GitHub; the monthly copy's scheduled task.
 
 **Phase 1 plan items** (set by Tane on 3 Dec, with the acceptance).
 
