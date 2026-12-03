@@ -624,3 +624,13 @@ what is tested; each is fixed here before a result is seen.
 - **The snapshot job has run for real** (Tane, 10:14pm NZ): 7 files written,
   read back and matched.
 
+## 2026-12-03 (the research branch merged into `main`)
+
+- **`research/phase-0` merged into `main` (Tane).** No conflict; the whole
+  suite passed afterwards (2,176 passed, 15 skipped). From here the corrected
+  `research/PROGRAM.md` is the one on `main`, and the lab's tests run with
+  the main suite. The archive tag stays local.
+- **`CLAUDE.md`.** The test count is 2,191, and the research row points at
+  the hand-over and the Phase 0 report.
+- **The hand-over's starter prompt** now starts Phase 1 from `main`.
+

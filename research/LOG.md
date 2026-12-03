@@ -1790,3 +1790,33 @@ starts in a fresh session.
 **Blockers**
 - None.
 
+## 2026-12-03 · Lead · Everything pushed; the research branch merged into `main`
+
+**Done by Tane**
+- Pushed `main` to GitHub and to the website. Added the snapshot job's timer
+  entries, ran the workflow once by hand, and created the monthly copy's
+  scheduled task.
+
+**Checked (read-only)**
+- `main`, GitHub and the website were level at `f371230`; the site answered
+  healthy.
+- All ten planned timers present, two of them the snapshot job's.
+- The manual run connected as `copilot_app` and said "already taken": the
+  same UTC day, so nothing was written. The GitHub secret's write permission
+  is first proven by the timed run on Monday 7 Dec, 4:30am NZ.
+- The scheduled task: first of each month, catches up after a missed start.
+  It had not yet been run once; its log file did not exist.
+- Nothing uncommitted in the main folder or any working copy.
+
+**Done**
+- On Tane's word, merged `research/phase-0` into `main`: no conflict; 2,176
+  passed, 15 skipped. Nothing pushed.
+- The hand-over's starter prompt rewritten for Phase 1, cut from `main`.
+
+**Next**
+- Phase 1, in a fresh session, from the starter prompt at the end of
+  `research/HANDOFF.md`.
+
+**Blockers**
+- None.
+
