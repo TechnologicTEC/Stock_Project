@@ -116,6 +116,19 @@ def shares_account_with(config: dict, all_configs, *, strategy: str | None = Non
                   and _account_keys(other) == keys)
 
 
+def account_clashes(all_configs) -> list[list[str]]:
+    """Each group of switched-on strategies whose key names open one account, for
+    the bot page's warning. Empty when there is no clash. Compares key names, as
+    shares_account_with does; two names holding one key show up in the journal."""
+    groups = set()
+    for config in all_configs:
+        if config.get("enabled"):
+            others = shares_account_with(config, all_configs)
+            if others:
+                groups.add(tuple(sorted([config["strategy"], *others])))
+    return [list(group) for group in sorted(groups)]
+
+
 def check_run(config: dict | None, *, strategy: str, require_global: bool = True,
               all_configs=None) -> Blocked | None:
     """Rails evaluated once per run, before any strategy logic executes.

@@ -1188,3 +1188,34 @@ def test_times_on_the_page_are_in_nz_time():
     # A run whose slot has passed but GitHub hasn't started is named first.
     assert re.search(r"Next scheduled run</td><td class=\"val\">(the [\w-]+ run due )?" + nz, body)
     assert "<th>When (NZ)</th>" in body
+
+
+# --------------------------------------------------------------------------
+# Two switched-on bots on one account (code review of the guard, 3 Dec 2026).
+# The runner refuses both; the page must say so rather than show them as armed.
+# --------------------------------------------------------------------------
+
+def _texts(at) -> str:
+    return " ".join(str(e.value) for kind in ("error", "warning", "info", "markdown") for e in getattr(at, kind))
+
+
+def test_the_page_warns_when_two_switched_on_bots_share_an_account():
+    at = _run(configs=[_config(strategy="golden_cross"), _config(strategy="spy_harness")])
+    assert not at.exception
+    errors = " ".join(str(e.value) for e in at.error)
+    assert "share one Alpaca account" in errors
+    assert "golden_cross" in errors and "spy_harness" in errors
+    assert "Neither is trading" in errors
+
+
+def test_the_page_does_not_warn_when_the_retired_row_is_switched_off():
+    at = _run(configs=[_config(strategy="golden_cross"), _config(strategy="spy_harness", enabled=False)])
+    assert not at.exception
+    assert "share one Alpaca account" not in _texts(at)
+
+
+def test_the_page_does_not_warn_about_bots_on_their_own_accounts():
+    at = _run(configs=[_config(strategy="golden_cross"),
+                       _config(strategy="composite_rebalance", key_env_prefix="ALPACA_COMPOSITE_REBALANCE")])
+    assert not at.exception
+    assert "share one Alpaca account" not in _texts(at)
