@@ -22,6 +22,7 @@ Three caching strategies, matching the three shapes of data in Section 8:
 """
 from __future__ import annotations
 
+import contextvars
 import json
 import logging
 from datetime import date, timedelta
@@ -39,6 +40,30 @@ logger = logging.getLogger(__name__)
 # --------------------------------------------------------------------------
 # 1. Generic TTL cache
 # --------------------------------------------------------------------------
+
+# --------------------------------------------------------------------------
+# Stored-only: read what is cached, never fetch (3 Dec 2026).
+#
+# The guest demo may READ the Screener, Validation and Trading Bot pages. On
+# those pages a visitor must cost no outside call: not a quote, not a company
+# name, not a price bar. app/_auth.gate() switches this on for a guest on one of
+# those pages and off for everything else, every time a page runs.
+#
+# While it is on, the fetching helpers below (and engine/price_history) return
+# what is stored, WHATEVER ITS AGE, and None or nothing when nothing is stored.
+# They never call out and never write.
+# --------------------------------------------------------------------------
+
+_stored_only: contextvars.ContextVar[bool] = contextvars.ContextVar("cache_stored_only", default=False)
+
+
+def set_stored_only(flag: bool) -> None:
+    _stored_only.set(bool(flag))
+
+
+def is_stored_only() -> bool:
+    return _stored_only.get()
+
 
 def get_or_fetch(cache_key: str, ttl_seconds: int, fetch_fn: Callable[[], Any],
                  *, fallback_to_stale: bool = False) -> Any:
@@ -74,6 +99,9 @@ def get_or_fetch(cache_key: str, ttl_seconds: int, fetch_fn: Callable[[], Any],
                 logger.debug("cache hit: %s", cache_key)
                 return stale_value
         logger.debug("cache miss/stale: %s", cache_key)
+
+    if is_stored_only():
+        return stale_value if had_row else None      # an old answer or none; never a fetch
 
     # Deliberately fetch outside the `with` block above — never hold a DB
     # session open across a network call.
@@ -123,6 +151,9 @@ def get_or_fetch_fundamentals(ticker: str, ttl_seconds: int, fetch_fn: Callable[
             stale = json.loads(row.data_json)
             if _utcnow() - row.fetched_at < timedelta(seconds=ttl_seconds):
                 return stale
+
+    if is_stored_only():
+        return stale if had_row else None            # an old answer or none; never a fetch
 
     try:
         fresh = fetch_fn()

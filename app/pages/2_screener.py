@@ -15,20 +15,24 @@ import plotly.express as px
 import streamlit as st
 
 from app import _cache, _theme
-from app._auth import count_action, gate
+from app._auth import count_action, demo_banner, gate
 from db.session import current_user_id, init_db
 from engine import portfolio, screener, screener_validation, universe, watchlist
 
 st.set_page_config(page_title="Screener — Investment Co-Pilot", page_icon="📊", layout="wide")
 _theme.apply()
 init_db()
-gate("screener")  # restricted: guests are stopped here (Phase B)
+gate("screener")  # open to the guest demo since 3 Dec 2026, read-only (see demo_banner)
 
 _theme.page_header("Screener", eyebrow="Research")
 st.caption(
     "Personal, educational tool — not financial advice. Scores are a transparent, "
     "weighted heuristic over free-tier data, not a prediction."
 )
+# A guest reads the stored leaderboards and nothing else: no watchlist control,
+# no on-demand screen, no save. Nothing below this line may call an outside
+# service for a guest.
+read_only = demo_banner()
 
 # --------------------------------------------------------------------------
 # Leaderboards — a live screen of the S&P 500 (and, separately, the S&P 400), ranked. Produced by the
@@ -40,6 +44,8 @@ st.caption(
 def _add_to_watchlist_button(column, ticker: str, watched: set[str], key: str) -> None:
     """One-click add, matching the Creator Signals board. Already-watched names
     show a tick instead of a button so the row still reads as "handled"."""
+    if read_only:
+        return                           # the demo account cannot be changed
     if ticker in watched:
         column.markdown('<span class="cp-watched" title="On your watchlist">✓ watching</span>',
                         unsafe_allow_html=True)
@@ -92,7 +98,8 @@ def _age_days(generated) -> int | None:
 
 
 def _render_leaderboard() -> None:
-    with st.expander("🏆 Leaderboard — highest-scoring names right now", expanded=False):
+    # Open for a guest: the stored leaderboard is the whole page for them.
+    with st.expander("🏆 Leaderboard — highest-scoring names right now", expanded=read_only):
         choice = st.radio("Index", list(_LB_VIEWS), horizontal=True, key="lb_universe",
                           help="The S&P 400 is US mid-sized companies. " + _bots_line(
                               "Only the S&P 500 ranking is used by the bots.",
@@ -286,7 +293,43 @@ def _render_leaderboard() -> None:
                 "historical IC above, which covers the fundamentals-plus-momentum core."
             )
 
+def _how_the_score_is_built(expanded: bool = False) -> None:
+    """The weights, and how the two live-only and the sector-adjusted factors are scored."""
+    with st.expander("ℹ️ How the overall score is built", expanded=expanded):
+        weight_rows = [
+            {"Factor": screener.FACTOR_LABELS[name], "Nominal weight": f"{weight:.0%}"}
+            for name, weight in screener.FACTOR_WEIGHTS.items()
+        ]
+        st.dataframe(pd.DataFrame(weight_rows), width="stretch", hide_index=True)
+        st.caption(
+            "Sentiment (15%) is scored from recent news headlines via the FinBERT pipeline (the same one "
+            "behind the News page) — 50 = neutral, higher = more positive. When a ticker has no recent news "
+            "(or FinBERT isn't installed), that factor is marked unavailable and its weight is spread "
+            "proportionally across the other five, rather than faking a neutral score."
+        )
+        st.caption(
+            "Valuation (P/E, P/B, P/S) and gross margin are scored against thresholds adjusted for the "
+            "ticker's detected industry (e.g. software vs. banking get different 'cheap'/'expensive' "
+            "ranges) — shown per ticker below. This is a hand-picked approximation, not live market "
+            "data; there's no free source for real-time sector medians. Growth, net margin, ROE, and "
+            "debt/equity still use one general threshold set for every industry."
+        )
+
+
 _render_leaderboard()
+
+if read_only:
+    # The stored leaderboard keeps each name's six factor scores (the columns
+    # above) but not the figures and reasons behind them: those exist only for a
+    # screen run on demand, which a guest cannot start.
+    st.caption(
+        "Each row above shows its six factor scores, from 0 to 100: valuation (VAL), growth (GRW), "
+        "profitability (PRF), momentum (MOM), news sentiment (SEN) and analyst view (ANA). "
+        "The figures behind each factor score are not stored with the leaderboard, so the reason-by-reason "
+        "breakdown is shown only for a screen run by a signed-in user."
+    )
+    _how_the_score_is_built(expanded=True)
+    st.stop()
 
 # --------------------------------------------------------------------------
 # Candidate list management
@@ -458,25 +501,7 @@ if errors_present:
 st.divider()
 st.subheader("Why each score? (factor breakdown)")
 
-with st.expander("ℹ️ How the overall score is built", expanded=False):
-    weight_rows = [
-        {"Factor": screener.FACTOR_LABELS[name], "Nominal weight": f"{weight:.0%}"}
-        for name, weight in screener.FACTOR_WEIGHTS.items()
-    ]
-    st.dataframe(pd.DataFrame(weight_rows), width="stretch", hide_index=True)
-    st.caption(
-        "Sentiment (15%) is scored from recent news headlines via the FinBERT pipeline (the same one "
-        "behind the News page) — 50 = neutral, higher = more positive. When a ticker has no recent news "
-        "(or FinBERT isn't installed), that factor is marked unavailable and its weight is spread "
-        "proportionally across the other five, rather than faking a neutral score."
-    )
-    st.caption(
-        "Valuation (P/E, P/B, P/S) and gross margin are scored against thresholds adjusted for the "
-        "ticker's detected industry (e.g. software vs. banking get different 'cheap'/'expensive' "
-        "ranges) — shown per ticker below. This is a hand-picked approximation, not live market "
-        "data; there's no free source for real-time sector medians. Growth, net margin, ROE, and "
-        "debt/equity still use one general threshold set for every industry."
-    )
+_how_the_score_is_built()
 
 _TRACK_ICON = {"positive": "🟢", "weak": "🟡", "none": "⚪", "negative": "🔴"}
 

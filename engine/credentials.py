@@ -88,6 +88,13 @@ def get(name: str) -> str | None:
     return None
 
 
+def fallback_scope() -> str:
+    """This session's fallback scope: FALLBACK_ALL for the owner, FALLBACK_SHARED
+    for the guest demo, FALLBACK_NONE for a friend. It is set with the keys on
+    every page run, so it also says what kind of viewer this is."""
+    return _fallback.get()
+
+
 def set_current_keys(mapping: dict | None, fallback: str = FALLBACK_ALL) -> None:
     """Activate a user's key set with a `.env` fallback scope (FALLBACK_ALL /
     FALLBACK_SHARED / FALLBACK_NONE — see above). Missing keys resolve against

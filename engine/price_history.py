@@ -95,6 +95,8 @@ def canonical_source() -> str:
 
 
 def _fetch_bars(ticker: str, start: date, end: date, source: str) -> list[dict]:
+    if cache.is_stored_only():
+        return []       # belt and braces: every fetch in this module comes through here
     """Daily OHLCV bars from EXACTLY ``source``'s provider. Fetching only the named
     provider (rather than falling back to the other) is deliberate: what we cache
     under a label must actually have come from that provider, or a *shared* cache
@@ -114,6 +116,8 @@ def ensure_cached(ticker: str, start: date, end: date, source: str | None = None
     """Fetches and caches any business days in [start, end] we don't already have.
     A no-op once the range is covered; otherwise throttled (see above) so a
     holiday/today gap doesn't trigger a network call on every render."""
+    if cache.is_stored_only():
+        return          # a read-only viewer gets the bars that are stored and no fetch
     source = source or canonical_source()
     ticker = ticker.upper()
     cached_dates = cache.get_cached_price_dates(ticker, source, start, end)
@@ -350,6 +354,8 @@ def refresh(ticker: str, start: date, end: date, source: str | None = None) -> i
     ensure_cached freshness/holiday guard. For the scheduled warm job (which
     *wants* the day's new bar) and any forced refresh. Returns bars saved: 0
     when the fetch disagreed with the stored rows and was held back (_store)."""
+    if cache.is_stored_only():
+        return 0        # a read-only viewer never fetches
     source = source or canonical_source()
     return _store(ticker.upper(), source, _fetch_bars(ticker.upper(), start, end, source))
 

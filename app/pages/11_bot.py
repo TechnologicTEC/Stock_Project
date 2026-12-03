@@ -37,7 +37,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 from app import _bot_panels, _cache, _theme
-from app._auth import gate
+from app._auth import demo_banner, gate
 from db.session import init_db
 from engine import auth
 from engine.bot import journal, performance, risk
@@ -48,7 +48,7 @@ from engine.time_utils import nz_time
 st.set_page_config(page_title="Trading Bot — Investment Co-Pilot", page_icon="📊", layout="wide")
 _theme.apply()
 init_db()
-identity = gate("bot")   # restricted: not in GUEST_PAGES, so guests are stopped here
+identity = gate("bot")   # open to the guest demo since 3 Dec 2026, read-only (see demo_banner)
 # Friends may watch; only the owner may stop or resume a strategy. They are
 # the owner's paper accounts, and Resume arms an autonomous trader.
 can_control = identity.role == auth.OWNER
@@ -429,6 +429,7 @@ st.caption(
     "owner's per-strategy **Stop**; the bot itself runs on a GitHub Actions schedule, not from this "
     "browser."
 )
+demo_banner()      # for a guest: read-only, and the Stop and Resume controls are the owner's alone
 
 configs = _cache.bot_configs()
 

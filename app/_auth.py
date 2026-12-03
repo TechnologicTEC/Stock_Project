@@ -254,16 +254,40 @@ def gate(page_key: str) -> auth.Identity:
         _render_login_and_stop()
 
     identity = auth.apply_login(_current_email())
+    # Set both ways on every page run: Streamlit reuses the script thread, so a
+    # guest's stored-only switch would otherwise follow the next viewer around.
+    from engine import cache
+    cache.set_stored_only(identity.role == auth.GUEST and page_key in auth.READ_ONLY_PAGES)
     _render_identity(identity)
 
     if not auth.can_access(identity.role, page_key):
         st.error("This page isn't available on your account — it's limited to the owner and invited friends.")
         st.info("As a guest you can use the **Dashboard**, **Holdings**, **Health & Projections**, "
                 "**Backtest** and the **Assistant**, "
-                "with a demo portfolio.")
+                "with a demo portfolio. You can also read the **Screener**, **Validation** and "
+                "**Trading Bot** pages.")
         st.stop()
     _count_view(page_key, identity.role)
     return identity
+
+
+# --------------------------------------------------------------------------
+# The read-only demo view (3 Dec 2026). The Screener, Validation and Trading
+# Bot pages are open to the guest demo to READ: stored results only, no control
+# that runs anything, no outside call. Each of them calls demo_banner() under
+# its header and hides its controls when it returns True.
+# --------------------------------------------------------------------------
+
+DEMO_BANNER = "Demo view: read-only. Running screens and validations is turned off for guests."
+NOT_ADVICE = "Research project, not investment advice."
+
+
+def demo_banner() -> bool:
+    """Say so at the top of a page a guest may only read. True for a guest."""
+    if not db_session.is_read_only():
+        return False
+    st.info(f"**{DEMO_BANNER}** {NOT_ADVICE}")
+    return True
 
 
 # --------------------------------------------------------------------------

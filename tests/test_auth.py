@@ -38,9 +38,11 @@ def test_can_access_policy():
         assert auth.can_access(auth.FRIEND, page)
     assert auth.can_access(auth.GUEST, "portfolio")
     assert auth.can_access(auth.GUEST, "chat")
-    assert not auth.can_access(auth.GUEST, "screener")
+    # Since 3 Dec 2026 a guest may READ the screener, validation and bot pages.
+    assert auth.can_access(auth.GUEST, "screener")
+    assert auth.can_access(auth.GUEST, "validation")
+    assert auth.can_access(auth.GUEST, "bot")
     assert not auth.can_access(auth.GUEST, "news")
-    assert not auth.can_access(auth.GUEST, "validation")
     assert not auth.can_access(auth.GUEST, "paper_trading")
 
 
@@ -135,7 +137,7 @@ def test_an_old_unfunded_demo_is_settled_on_the_next_guest_visit():
 
 def test_gate_blocks_guest_on_restricted_page(monkeypatch):
     monkeypatch.setenv("DEV_LOGIN_EMAIL", "guest-person@x.com")   # not allowlisted → guest
-    at = AppTest.from_file(str(_PAGES / "2_screener.py"))
+    at = AppTest.from_file(str(_PAGES / "4_news.py"))             # still closed to guests
     at.run(timeout=30)
     assert not at.exception
     assert any("isn't available on your account" in str(e.value) for e in at.error)
