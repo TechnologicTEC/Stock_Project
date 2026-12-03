@@ -570,45 +570,54 @@ Written so Phase 1 can absorb it. Pure functions, each with tests.
   not to Phase 0: the warm-cache log after 10:30am NZ on 3 Dec, DD's momentum
   at the 6 Dec screen, the Alpaca unadjusted-bars lead on 6 Dec.
 
-## Starter prompt for the session that continues the review
+## Starter prompt for the Phase 1 session
 
 Paste this to a fresh session:
 
 ```
-You are the lead session for the research program, part-way through Tane's
-review of the Phase 0 report on branch research/phase-0. Do not start Phase 1.
+You are the lead session for the research program. Phase 0 is finished and
+accepted. This session starts Phase 1 (build the Factor Lab), as described in
+research/PROGRAM.md.
 
-Read these first, in this order:
-1. research/HANDOFF.md (its first section is the current state)
-2. research/reports/00-audit.md, Section 11 and the sections it points to
-3. research/LOG.md from "Review of the audit report" to the end,
-   research/CHANGELOG.md from 3 Dec 2026, and research/registry/ws-00.yaml
-   (WS00-H2016 and phase_1_conventions)
+Where the work is: branch research/phase-0, in the working copy
+.claude/worktrees/research-phase-0. Cut a new branch, research/phase-1, from
+it, in its own working copy under .claude/worktrees. Do not switch the main
+folder's branch: I use that folder for my own runs. The working copies have
+no .env, and the research raw data (research/data/raw/) is only in the main
+folder.
 
-Phase 0 is accepted and all 11 decisions are answered. This session starts
-Phase 1. Read the report's Sections 14 and 15 first, then PROGRAM.md Section
-6.3: its time splits wait for my confirmation. I do every push myself.
+Read these first, in this order, from the research branch (main's copy of
+PROGRAM.md is older until the branch is merged):
+1. research/PROGRAM.md
+2. research/HANDOFF.md, first section
+3. research/reports/00-audit.md: Sections 1, 14 and 15, then Section 8
+4. research/registry/ws-00.yaml: phase_1_conventions, phase_1_plan_items,
+   WS00-H2016 and not_a_result
+5. research/data/LIMITS.md
 
-For each decision: plain English, bottom line first, the measured numbers, a
-recommendation, and one question at the end. When I answer, record it in the
-report, the registry where it binds, CHANGELOG.md and LOG.md, run
-research/workstreams/ws-00/check_report_numbers.py, and commit to
-research/phase-0. No Claude attribution. No push, nothing to main.
+Before any code:
+- Ask me to confirm or change the time splits in PROGRAM.md Section 6.3.
+  They are arithmetic from a rule, not yet my decision.
+- Give me a short Phase 1 plan that includes the plan items in the report's
+  Section 15, and wait for my go-ahead.
 
-The snapshot job is built on branch snapshot-job, approved for deploy and
-not live. Its deploy steps are mine. Do not merge or push it. Branches
-track-record-note, harness-guard and guest-readonly-pages each hold a
-production change waiting for me to look at it. Do not merge any of them.
-I use the main folder for my own local runs: work in the separate working
-copies under .claude/worktrees and do not switch the main folder's branch.
-
-The rules in HANDOFF.md hold. In short:
+Rules that hold:
 - Every research script starts with research/lab0/guard.use_scratch().
-- Production is read-only. No production code, schema, bot, schedule or
-  production-data change without asking.
+- Production is read-only, through research/lab0/prod_read.py only. No
+  production code, schema, bot, schedule or production-data change without
+  asking.
 - Alpaca: read only. Do not call Finnhub without asking, and never without a
-  call count, a pace of at most 30 a minute and a time window.
-- No score-versus-return number before each index's stored window.
-- If a check fails, stop and bring me what failed before anything else.
-- Plain English, numbers grounded in data, NZ time.
+  call count, a pace of at most 30 a minute and a time window away from the
+  live jobs. Do not read the fundamentals_cache table whole.
+- No score-versus-return number before each index's stored window until the
+  one-time 2016-2021 test (WS00-H2016) has run as registered.
+- Nothing per account is published: usage evidence is aggregates only. The
+  tag research/phase-0-archive is local and is never pushed. A pre-push
+  check guards every push; I do every push myself.
+- Run research/workstreams/ws-00/check_report_numbers.py after any edit to
+  the Phase 0 report. If a check fails, stop and bring me what failed before
+  anything else.
+- Commit when I ask or after each decision I make. No Claude attribution.
+  No push, nothing to main.
+- Plain English, bottom line first, numbers grounded in data, NZ time.
 ```
