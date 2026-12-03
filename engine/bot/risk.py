@@ -89,11 +89,13 @@ def trading_switch_state() -> str:
 
 
 def _account_keys(config: dict) -> str:
-    """The name of the keys a strategy trades with, written one way."""
-    return (config.get("key_env_prefix") or "").strip().upper()
+    """The name of the keys a strategy trades with, written one way. Tidied the
+    way accounts.keys_for tidies it before reading the secrets (a trailing
+    underscore is dropped), so two spellings of one name are one name here too."""
+    return (config.get("key_env_prefix") or "").strip().rstrip("_").upper()
 
 
-def shares_account_with(config: dict, all_configs) -> list[str]:
+def shares_account_with(config: dict, all_configs, *, strategy: str | None = None) -> list[str]:
     """The OTHER switched-on strategies whose keys open the same Alpaca account.
 
     spy_harness and golden_cross share one account by design: the harness was
@@ -101,12 +103,16 @@ def shares_account_with(config: dict, all_configs) -> list[str]:
     over. That is only safe while one of them is off. A strategy that is
     stopped ("killed") still counts as holding its account: a stop is a pause,
     and the other strategy would be trading its position when it resumed.
+
+    This compares key NAMES. Two different names that hold the same key are
+    caught by the runner, which can read the keys: accounts.strategies_on_the_same_key.
     """
     keys = _account_keys(config)
     if not keys:
         return []
+    me = strategy or config.get("strategy")
     return sorted(other["strategy"] for other in all_configs
-                  if other.get("enabled") and other["strategy"] != config["strategy"]
+                  if other.get("enabled") and other["strategy"] != me
                   and _account_keys(other) == keys)
 
 
@@ -137,7 +143,7 @@ def check_run(config: dict | None, *, strategy: str, require_global: bool = True
         return Blocked(STRATEGY_DISABLED, f"'{strategy}' is disabled in bot_config.")
     if config.get("killed", False):
         return Blocked(STRATEGY_KILLED, f"'{strategy}' is killed in bot_config (Stop button).")
-    sharing = shares_account_with(config, all_configs or ())
+    sharing = shares_account_with(config, all_configs or (), strategy=strategy)
     if sharing:
         return Blocked(
             SHARED_ACCOUNT,

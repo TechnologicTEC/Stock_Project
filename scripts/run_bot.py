@@ -371,15 +371,30 @@ def run(strategy: str, *, dry_run: bool = False, pre_market: bool = False,
 
     config = journal.get_config(strategy)
 
+    all_configs = journal.list_configs()
     blocked = risk.check_run(config, strategy=strategy, require_global=not dry_run,
-                             all_configs=journal.list_configs())
+                             all_configs=all_configs)
+    if not blocked:
+        # Two key NAMES that hold one key are one account too. Only a process
+        # that can read the keys can see that, so it is checked here.
+        same_key = accounts.strategies_on_the_same_key(config, all_configs)
+        if same_key:
+            blocked = risk.Blocked(
+                risk.SHARED_ACCOUNT,
+                f"'{strategy}' and {', '.join(repr(s) for s in same_key)} are both switched on and their keys, "
+                "though named differently, are the same key, so they would trade one Alpaca account. "
+                "Neither runs until one is switched off in bot_config.",
+            )
     if blocked:
         _log(f"  halted: {blocked.reason}")
         journal.record(
             run_id=run_id, strategy=strategy, action=journal.SKIP,
             reason=blocked.reason, status=journal.BLOCKED, blocked_by=blocked.rail,
         )
-        return 0        # a stop working correctly is not a failure
+        # A stop working correctly is not a failure. Two bots on one account is
+        # not a stop: it is a mistake in bot_config that halts both, so the job
+        # goes red until someone fixes it.
+        return 1 if blocked.rail == risk.SHARED_ACCOUNT else 0
 
     if dry_run and not risk.trading_enabled():
         _log(f"  note: {risk.TRADING_ENABLED_VAR} is not 'true'; dry run continues anyway.")

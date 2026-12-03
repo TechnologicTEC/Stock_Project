@@ -19,14 +19,12 @@ from __future__ import annotations
 
 import importlib.util
 from pathlib import Path
-from unittest.mock import patch
 
 import pytest
 
 from db.models import BotConfig
 from db.session import get_session
 from engine.bot import journal, risk
-from engine.bot.executor import Target
 from engine.bot.strategies import screener_common as common
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -190,19 +188,111 @@ def test_the_seed_never_switches_on_two_bots_with_the_same_keys():
 # The runner
 # --------------------------------------------------------------------------
 
-def test_the_runner_places_no_order_and_says_why_when_two_active_bots_share_an_account(monkeypatch):
+def _trip_if_the_broker_is_reached(monkeypatch, run_bot) -> None:
+    """Not a stand-in for the broker: a tripwire. The test set-up does not clear
+    broker keys, so on a PC whose .env holds the paper keys a run that got past
+    the rails would reach the real paper account. This fails the test first."""
+    def reached(_prefix):
+        raise AssertionError("the run got past the rails and reached the broker")
+
+    monkeypatch.setattr(run_bot.accounts, "clients_for", reached)
+
+
+def test_the_runner_places_no_order_goes_red_and_says_why_when_two_active_bots_share_an_account(monkeypatch):
     run_bot = _script("run_bot")
     _both_on_directly()
     monkeypatch.setattr(run_bot, "init_db", lambda: None)
     monkeypatch.setenv(risk.TRADING_ENABLED_VAR, "true")
-    asked_for_keys = []
+    _trip_if_the_broker_is_reached(monkeypatch, run_bot)
 
-    with patch.object(run_bot.accounts, "clients_for", side_effect=lambda prefix: asked_for_keys.append(prefix)), \
-         patch.object(run_bot.strategies, "build", return_value=[Target("SPY", 1.0, "test")]):
-        code = run_bot.run("spy_harness")
+    code = run_bot.run("spy_harness")
 
-    assert code == 0
-    assert asked_for_keys == []                                 # it never reached the broker
+    assert code == 1                                            # a misconfiguration: the job must go red
     rows = journal.recent_decisions("spy_harness")
     assert [(r["status"], r["blocked_by"]) for r in rows] == [(journal.BLOCKED, risk.SHARED_ACCOUNT)]
     assert "golden_cross" in rows[0]["reason"]
+
+
+def test_a_deliberate_stop_still_leaves_the_job_green(monkeypatch):
+    run_bot = _script("run_bot")
+    journal.upsert_config("golden_cross", key_env_prefix=KEYS, enabled=True, killed=True)
+    monkeypatch.setattr(run_bot, "init_db", lambda: None)
+    monkeypatch.setenv(risk.TRADING_ENABLED_VAR, "true")
+    _trip_if_the_broker_is_reached(monkeypatch, run_bot)
+    assert run_bot.run("golden_cross") == 0
+
+
+# --------------------------------------------------------------------------
+# Found in code review, 3 Dec 2026.
+# --------------------------------------------------------------------------
+
+def test_a_trailing_underscore_in_the_key_name_is_still_the_same_account(armed):
+    # accounts.keys_for strips it before reading the secrets, so the guard must too.
+    harness, cross = _config("spy_harness", key_env_prefix="ALPACA_GOLDEN_CROSS_"), _config("golden_cross")
+    assert risk.check_run(cross, strategy="golden_cross", all_configs=[harness, cross]).rail == risk.SHARED_ACCOUNT
+
+
+def test_the_rail_uses_the_strategy_it_was_asked_about_not_a_key_in_the_config(armed):
+    harness, cross = _config("spy_harness"), _config("golden_cross")
+    asked = {k: v for k, v in harness.items() if k != "strategy"}
+    blocked = risk.check_run(asked, strategy="spy_harness", all_configs=[harness, cross])
+    assert blocked is not None and blocked.rail == risk.SHARED_ACCOUNT and "golden_cross" in blocked.reason
+
+
+def _two_names_one_key(monkeypatch, *, same: bool) -> None:
+    """Two switched-on rows with DIFFERENT key names. `same` says whether the
+    two names hold the same Alpaca key, as a copied secret would."""
+    journal.upsert_config("golden_cross", key_env_prefix=KEYS, enabled=True)
+    journal.upsert_config("spy_harness", key_env_prefix="ALPACA_SPY_BENCHMARK", enabled=True)
+    monkeypatch.setenv("ALPACA_GOLDEN_CROSS_KEY", "PKTESTKEYONE")
+    monkeypatch.setenv("ALPACA_GOLDEN_CROSS_SECRET", "secret-one")
+    monkeypatch.setenv("ALPACA_SPY_BENCHMARK_KEY", "PKTESTKEYONE" if same else "PKTESTKEYTWO")
+    monkeypatch.setenv("ALPACA_SPY_BENCHMARK_SECRET", "secret-one" if same else "secret-two")
+
+
+def test_two_key_names_holding_the_same_key_are_the_same_account(monkeypatch):
+    from engine.bot import accounts
+    _two_names_one_key(monkeypatch, same=True)
+    rows = journal.list_configs()
+    harness = journal.get_config("spy_harness")
+    assert accounts.strategies_on_the_same_key(harness, rows) == ["golden_cross"]
+
+
+def test_two_key_names_holding_different_keys_are_different_accounts(monkeypatch):
+    from engine.bot import accounts
+    _two_names_one_key(monkeypatch, same=False)
+    assert accounts.strategies_on_the_same_key(journal.get_config("spy_harness"), journal.list_configs()) == []
+
+
+def test_a_row_whose_keys_are_not_set_here_is_not_called_the_same_account(monkeypatch):
+    from engine.bot import accounts
+    journal.upsert_config("golden_cross", key_env_prefix=KEYS, enabled=True)
+    journal.upsert_config("spy_harness", key_env_prefix="ALPACA_SPY_BENCHMARK", enabled=True)
+    for name in ("ALPACA_GOLDEN_CROSS_KEY", "ALPACA_SPY_BENCHMARK_KEY"):
+        monkeypatch.delenv(name, raising=False)
+    assert accounts.strategies_on_the_same_key(journal.get_config("spy_harness"), journal.list_configs()) == []
+
+
+def test_the_runner_refuses_two_key_names_that_hold_the_same_key_and_never_prints_the_key(monkeypatch):
+    run_bot = _script("run_bot")
+    _two_names_one_key(monkeypatch, same=True)
+    monkeypatch.setattr(run_bot, "init_db", lambda: None)
+    monkeypatch.setenv(risk.TRADING_ENABLED_VAR, "true")
+    _trip_if_the_broker_is_reached(monkeypatch, run_bot)
+
+    assert run_bot.run("spy_harness") == 1
+    rows = journal.recent_decisions("spy_harness")
+    assert [(r["status"], r["blocked_by"]) for r in rows] == [(journal.BLOCKED, risk.SHARED_ACCOUNT)]
+    assert "golden_cross" in rows[0]["reason"] and "PKTESTKEYONE" not in rows[0]["reason"]
+
+
+def test_the_seed_checks_the_whole_list_before_it_writes_any_row(monkeypatch):
+    seed = _script("seed_bot_config")
+    rows = [dict(r) for r in seed.SEED]
+    next(r for r in rows if r["strategy"] == "spy_harness")["enabled"] = True
+    rows.sort(key=lambda r: r["strategy"] in ("spy_harness", "golden_cross"))    # the clash comes last
+    monkeypatch.setattr(seed, "SEED", rows)
+
+    with pytest.raises(journal.SharedAccountError):
+        seed.apply()
+    assert journal.list_configs() == []

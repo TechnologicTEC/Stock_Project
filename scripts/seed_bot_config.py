@@ -127,7 +127,22 @@ SEED: list[dict] = [
 ]
 
 
+def check_seed(rows: list[dict]) -> None:
+    """Refuse the whole list, before any row is written, if it would switch on
+    two strategies with the same keys."""
+    from engine.bot import risk
+
+    for row in rows:
+        if row.get("enabled", True):
+            sharing = risk.shares_account_with(row, rows)
+            if sharing:
+                raise journal.SharedAccountError(
+                    f"The seed list switches on '{row['strategy']}' and {', '.join(repr(s) for s in sharing)} "
+                    f"with the same keys ({row['key_env_prefix']}). Nothing was written.")
+
+
 def apply() -> None:
+    check_seed(SEED)
     for row in SEED:
         saved = journal.upsert_config(**row)
         print(f"  {saved['strategy']:<22} slots={saved['target_slots']:<3} "

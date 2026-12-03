@@ -459,6 +459,11 @@ def upsert_config(strategy: str, **fields) -> dict:
     its keys, or create it switched on) while another switched-on strategy uses
     the same keys: see risk.shares_account_with. A change that touches neither
     `enabled` nor the keys is never refused, so the Stop button always works.
+
+    The check reads the other rows and then writes; nothing in the database
+    stops two changes made in the same instant from both passing. The runner's
+    own rail (risk.SHARED_ACCOUNT) is the backstop for that and for a row
+    changed straight in the database.
     """
     from engine.bot import risk
 
@@ -474,7 +479,7 @@ def upsert_config(strategy: str, **fields) -> dict:
             }
             if after["enabled"]:
                 others = [_config_dict(r) for r in session.execute(select(BotConfig)).scalars().all()]
-                sharing = risk.shares_account_with(after, others)
+                sharing = risk.shares_account_with(after, others, strategy=strategy)
                 if sharing:
                     raise SharedAccountError(
                         f"'{strategy}' cannot be switched on with the keys {after['key_env_prefix']}: "
