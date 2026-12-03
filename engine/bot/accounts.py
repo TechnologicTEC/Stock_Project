@@ -104,6 +104,28 @@ def clients_for(key_env_prefix: str) -> tuple[TradingClient, StockHistoricalData
     return trading, data_client_for(key, secret)
 
 
+def strategies_on_the_same_key(config: dict, all_configs) -> list[str]:
+    """The OTHER switched-on strategies whose keys are the SAME KEY as this
+    one's, whatever the key is called.
+
+    risk.shares_account_with compares key names. That misses two different
+    names that hold one key, as happens when a new strategy's secret is filled
+    by copying another's. Only a process that can read the keys can see that,
+    so the runner asks here. A strategy whose key is not set in this process is
+    not called the same account. The key itself is never returned or logged.
+    """
+    def key_of(cfg: dict) -> str | None:
+        prefix = (cfg.get("key_env_prefix") or "").strip().rstrip("_")
+        return credentials.get(f"{prefix}_KEY") if prefix else None
+
+    mine = key_of(config)
+    if not mine:
+        return []
+    return sorted(other["strategy"] for other in all_configs
+                  if other.get("enabled") and other["strategy"] != config["strategy"]
+                  and key_of(other) == mine)
+
+
 def reset_cache() -> None:
     """Drop cached clients — tests, and any place credentials change mid-process."""
     trading_client_for.cache_clear()

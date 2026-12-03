@@ -437,6 +437,16 @@ if not configs:
     )
     st.stop()
 
+# Two switched-on bots on one account. The runner refuses both (rail
+# shared_account) and the job goes red; without this the page showed them as armed.
+for clash in risk.account_clashes(configs):
+    st.error(
+        "**" + " and ".join(f"`{name}`" for name in clash) + " share one Alpaca account. Neither is trading.** "
+        "Both are switched on in `bot_config` with the same keys, so each run is refused until one of them "
+        "is switched off. Their positions are untouched.",
+        icon="⛔",
+    )
+
 _NO_VIEW = {"available": False, "error": None, "missing_keys": False, "equity": None, "cash": None,
             "status": None, "positions": [], "open_orders": [], "orders_error": None}
 

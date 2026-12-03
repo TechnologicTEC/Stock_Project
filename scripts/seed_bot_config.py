@@ -35,6 +35,11 @@ from engine.bot import journal          # noqa: E402
 # That is a state change, not just a new row; `--show` first if you want to see
 # what it will replace. Its journal rows and equity snapshots are untouched, so
 # the harness's grade stays readable afterwards.
+#
+# Since 3 Dec 2026 the code enforces it. journal.upsert_config refuses to switch
+# a strategy on while another switched-on one uses the same keys, and the runner
+# refuses to trade if it ever finds two that do (risk.SHARED_ACCOUNT). So the
+# harness row must be seeded before golden_cross, as it is below.
 SEED: list[dict] = [
     {
         "strategy": "spy_harness",
@@ -122,7 +127,22 @@ SEED: list[dict] = [
 ]
 
 
+def check_seed(rows: list[dict]) -> None:
+    """Refuse the whole list, before any row is written, if it would switch on
+    two strategies with the same keys."""
+    from engine.bot import risk
+
+    for row in rows:
+        if row.get("enabled", True):
+            sharing = risk.shares_account_with(row, rows)
+            if sharing:
+                raise journal.SharedAccountError(
+                    f"The seed list switches on '{row['strategy']}' and {', '.join(repr(s) for s in sharing)} "
+                    f"with the same keys ({row['key_env_prefix']}). Nothing was written.")
+
+
 def apply() -> None:
+    check_seed(SEED)
     for row in SEED:
         saved = journal.upsert_config(**row)
         print(f"  {saved['strategy']:<22} slots={saved['target_slots']:<3} "

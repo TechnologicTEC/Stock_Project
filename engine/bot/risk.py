@@ -27,6 +27,9 @@ from typing import NamedTuple
 GLOBAL_SWITCH = "global_switch"
 STRATEGY_DISABLED = "strategy_disabled"
 STRATEGY_KILLED = "strategy_killed"
+# Two switched-on strategies whose keys open the same Alpaca account. Neither
+# may trade: they would fight over one book. See shares_account_with().
+SHARED_ACCOUNT = "shared_account"
 POSITION_CAP = "position_cap"
 ORDER_CAP = "order_cap"
 MIN_NOTIONAL = "min_notional"
@@ -85,8 +88,54 @@ def trading_switch_state() -> str:
     return SWITCH_ON if raw.strip().lower() == "true" else SWITCH_OFF
 
 
-def check_run(config: dict | None, *, strategy: str, require_global: bool = True) -> Blocked | None:
+def _account_keys(config: dict) -> str:
+    """The name of the keys a strategy trades with, written one way. Tidied the
+    way accounts.keys_for tidies it before reading the secrets (a trailing
+    underscore is dropped), so two spellings of one name are one name here too."""
+    return (config.get("key_env_prefix") or "").strip().rstrip("_").upper()
+
+
+def shares_account_with(config: dict, all_configs, *, strategy: str | None = None) -> list[str]:
+    """The OTHER switched-on strategies whose keys open the same Alpaca account.
+
+    spy_harness and golden_cross share one account by design: the harness was
+    the plumbing test and was switched off when golden_cross took the account
+    over. That is only safe while one of them is off. A strategy that is
+    stopped ("killed") still counts as holding its account: a stop is a pause,
+    and the other strategy would be trading its position when it resumed.
+
+    This compares key NAMES. Two different names that hold the same key are
+    caught by the runner, which can read the keys: accounts.strategies_on_the_same_key.
+    """
+    keys = _account_keys(config)
+    if not keys:
+        return []
+    me = strategy or config.get("strategy")
+    return sorted(other["strategy"] for other in all_configs
+                  if other.get("enabled") and other["strategy"] != me
+                  and _account_keys(other) == keys)
+
+
+def account_clashes(all_configs) -> list[list[str]]:
+    """Each group of switched-on strategies whose key names open one account, for
+    the bot page's warning. Empty when there is no clash. Compares key names, as
+    shares_account_with does; two names holding one key show up in the journal."""
+    groups = set()
+    for config in all_configs:
+        if config.get("enabled"):
+            others = shares_account_with(config, all_configs)
+            if others:
+                groups.add(tuple(sorted([config["strategy"], *others])))
+    return [list(group) for group in sorted(groups)]
+
+
+def check_run(config: dict | None, *, strategy: str, require_global: bool = True,
+              all_configs=None) -> Blocked | None:
     """Rails evaluated once per run, before any strategy logic executes.
+
+    `all_configs` is every bot_config row. With it, a strategy is refused when
+    another switched-on strategy uses the same account (SHARED_ACCOUNT). Both
+    sides are refused: two bots trading one book is worse than neither trading.
 
     `require_global=False` is for `--dry-run`, which cannot place an order
     whatever the switch says — so demanding the switch be on would only stop you
@@ -107,6 +156,14 @@ def check_run(config: dict | None, *, strategy: str, require_global: bool = True
         return Blocked(STRATEGY_DISABLED, f"'{strategy}' is disabled in bot_config.")
     if config.get("killed", False):
         return Blocked(STRATEGY_KILLED, f"'{strategy}' is killed in bot_config (Stop button).")
+    sharing = shares_account_with(config, all_configs or (), strategy=strategy)
+    if sharing:
+        return Blocked(
+            SHARED_ACCOUNT,
+            f"'{strategy}' and {', '.join(repr(s) for s in sharing)} are both switched on with the same keys "
+            f"({_account_keys(config)}), so they would trade one Alpaca account. Neither runs until one is "
+            "switched off in bot_config.",
+        )
     return None
 
 

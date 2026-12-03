@@ -270,7 +270,8 @@ def _is_non_run(decision: dict) -> bool:
     return (status == journal.BLOCKED
             and decision.get("blocked_by") in (risk.GLOBAL_SWITCH,
                                                risk.STRATEGY_DISABLED,
-                                               risk.STRATEGY_KILLED))
+                                               risk.STRATEGY_KILLED,
+                                               risk.SHARED_ACCOUNT))
 
 
 # A book this far below its intended size is broken rather than resting, and
