@@ -40,9 +40,9 @@ decisions. Propose, build, measure and report honestly; don't decide for him.
 | `engine/bot/`, `engine/bot/strategies/` | Bot executor, risk rules, journal, fill and equity sync; one file per strategy |
 | `engine/data/sp500.txt`, `sp400.txt` | Universe snapshots |
 | `db/models.py`, `alembic/` | Schema and migrations |
-| `scripts/` | Job entry points (`run_bot.py`, `warm_cache.py`, `screen_universe.py`, `validate_universe.py`, `scan_creators.py`) and tools (`check_fills.py`, `setup_github_timer.py`, `timer_guard.py`) |
-| `.github/workflows/` | The five scheduled jobs |
-| `tests/` | 1,687 tests, external calls mocked (10 Postgres ones opt in via `TEST_POSTGRES_URL`) |
+| `scripts/` | Job entry points (`run_bot.py`, `warm_cache.py`, `screen_universe.py`, `validate_universe.py`, `scan_creators.py`, `snapshot_data.py`) and tools (`check_fills.py`, `setup_github_timer.py`, `timer_guard.py`, `mirror_snapshots.py`) |
+| `.github/workflows/` | The six scheduled jobs. The sixth, `snapshot-data.yml`, only reads the database and writes dated files to a private Hugging Face dataset (`docs/snapshot-job-deploy.md`) |
+| `tests/` | 1,776 tests, external calls mocked (11 Postgres ones opt in via `TEST_POSTGRES_URL`) |
 | `research/` | Research program (see `research/PROGRAM.md`) |
 | `README.md`, `DEPLOY.md`, `multi_user_plan.md`, `docs/` | Long-form docs, deployment, design history |
 

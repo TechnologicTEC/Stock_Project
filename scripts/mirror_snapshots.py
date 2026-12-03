@@ -41,6 +41,12 @@ def mirror(source, copy) -> dict:
     Returns counts; raises snapshot.SnapshotError if anything does not match."""
     there, have = set(source.list_files()), set(copy.list_files())
     manifests = sorted(p for p in there if p.startswith("runs/") and p.endswith(".json"))
+    # The copy exists to notice when the dataset loses something. A run the copy
+    # has and the dataset no longer has is exactly that.
+    gone = sorted(p for p in have if p.startswith("runs/") and p.endswith(".json") and p not in there)
+    if gone:
+        raise snapshot.SnapshotError(f"{gone[0]}: in the copy but no longer in the dataset"
+                                     + (f" (and {len(gone) - 1} more runs)" if len(gone) > 1 else ""))
     report = {"runs": len(manifests), "files_in_the_manifests": 0, "copied": 0, "already_there": 0}
 
     def bring(path: str, data: bytes) -> None:

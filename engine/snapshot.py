@@ -133,22 +133,33 @@ class HubStore:
 # --------------------------------------------------------------------------
 
 def to_parquet(rows: list[dict]) -> bytes:
+    """The rows as one Parquet file. Its columns are every key any row has:
+    pyarrow on its own takes them from the first row only and drops the rest
+    without a word, which would lose a factor only one index's rows carry."""
     import pyarrow as pa
     import pyarrow.parquet as pq
 
+    columns = list(dict.fromkeys(key for row in rows for key in row))
     buffer = io.BytesIO()
-    pq.write_table(pa.Table.from_pylist(rows), buffer, compression="zstd")
+    pq.write_table(pa.Table.from_pylist([{c: row.get(c) for c in columns} for row in rows]), buffer,
+                   compression="zstd")
     return buffer.getvalue()
+
+
+def _table(data: bytes):
+    """The file as a table, or None if it cannot be read."""
+    import pyarrow.parquet as pq
+
+    try:
+        return pq.read_table(io.BytesIO(data))
+    except Exception:  # noqa: BLE001 - any failure to parse means "cannot be read"
+        return None
 
 
 def parquet_rows(data: bytes) -> int | None:
     """How many rows the file holds, or None if it cannot be read."""
-    import pyarrow.parquet as pq
-
-    try:
-        return pq.read_table(io.BytesIO(data)).num_rows
-    except Exception:  # noqa: BLE001 - any failure to parse means "cannot be read"
-        return None
+    table = _table(data)
+    return None if table is None else table.num_rows
 
 
 def _entry(data: bytes, rows: int) -> dict:
@@ -219,21 +230,31 @@ def _members() -> list[dict]:
             for uni in universe.UNIVERSES for i, ticker in enumerate(universe.tickers(uni), start=1)]
 
 
-def _recommendations(conn) -> list[dict]:
-    rows = []
+def _coverage(read: list[str], written: set[str]) -> dict:
+    """Names read against names written, with the ones left out by name. A name
+    is left out when its stored record holds nothing usable; that must show."""
+    return {"names_read": len(read), "names_written": len(written),
+            "left_out": sorted(name for name in read if name not in written)}
+
+
+def _recommendations(conn) -> tuple[list[dict], dict]:
+    rows, read = [], []
     for ticker, months, stored in _cache_rows(conn, "reco"):
+        read.append(ticker)
         for m in months if isinstance(months, list) else []:
             rows.append({"ticker": ticker, "stored_at": stored, "period": m.get("period"),
                          "strong_buy": m.get("strongBuy"), "buy": m.get("buy"), "hold": m.get("hold"),
                          "sell": m.get("sell"), "strong_sell": m.get("strongSell")})
-    return rows
+    return rows, _coverage(read, {r["ticker"] for r in rows})
 
 
-def _profiles(conn) -> list[dict]:
-    return [{"ticker": ticker, "stored_at": stored, "name": p.get("name"), "sector": p.get("sector"),
+def _profiles(conn) -> tuple[list[dict], dict]:
+    found = _cache_rows(conn, "profile")
+    rows = [{"ticker": ticker, "stored_at": stored, "name": p.get("name"), "sector": p.get("sector"),
              "country": p.get("country"), "market_cap": p.get("market_cap"), "currency": p.get("currency"),
              "profile_json": json.dumps(p, sort_keys=True)}
-            for ticker, p, stored in _cache_rows(conn, "profile") if isinstance(p, dict)]
+            for ticker, p, stored in found if isinstance(p, dict)]
+    return rows, _coverage([ticker for ticker, _, _ in found], {r["ticker"] for r in rows})
 
 
 def _validation(conn) -> list[dict]:
@@ -259,13 +280,14 @@ _METRIC_ONLY = {
 }
 
 
-def _fundamentals(conn) -> list[dict]:
+def _fundamentals(conn) -> tuple[list[dict], dict]:
     metric = _METRIC_ONLY.get(conn.dialect.name)
     if metric is None:
         raise SnapshotError(f"no way to read the current values on {conn.dialect.name}")
     found = conn.execute(text(
         f"select ticker, fetched_at, {metric} as metric_json from fundamentals_cache order by ticker")).all()
-    return [{"ticker": t, "fetched_at": _iso(fetched), "metric_json": m} for t, fetched, m in found if m is not None]
+    rows = [{"ticker": t, "fetched_at": _iso(fetched), "metric_json": m} for t, fetched, m in found if m is not None]
+    return rows, _coverage([t for t, _, _ in found], {r["ticker"] for r in rows})
 
 
 # --------------------------------------------------------------------------
@@ -277,9 +299,15 @@ def _manifest_path(day: date) -> str:
 
 
 def _last_run(files: list[str], before: date, store) -> dict | None:
-    days = sorted(date.fromisoformat(p[len("runs/"):-len(".json")]) for p in files
-                  if p.startswith("runs/") and p.endswith(".json"))
-    earlier = [d for d in days if d < before]
+    days = []
+    for path in files:
+        if not path.startswith("runs/"):
+            continue
+        try:
+            days.append(date.fromisoformat(path[len("runs/"):-len(".json")] if path.endswith(".json") else ""))
+        except ValueError:
+            raise SnapshotError(f"{path}: not a dated run manifest. Nothing was written: look at it first.") from None
+    earlier = sorted(d for d in days if d < before)
     return json.loads(store.read(_manifest_path(earlier[-1]))) if earlier else None
 
 
@@ -300,9 +328,12 @@ def take_snapshot(conn, store, *, now: datetime, code_commit: str | None) -> dic
     after_id = previous["headlines"]["max_id"] if previous else None
 
     leaderboard, boards = _leaderboards(conn)
-    rows = {"leaderboard": leaderboard, "members": _members(), "recommendations": _recommendations(conn),
-            "profiles": _profiles(conn), "headlines": _headlines(conn, after_id),
-            "fundamentals": _fundamentals(conn), "validation": _validation(conn)}
+    recommendations, reco_coverage = _recommendations(conn)
+    profiles, profile_coverage = _profiles(conn)
+    fundamentals, fundamentals_coverage = _fundamentals(conn)
+    rows = {"leaderboard": leaderboard, "members": _members(), "recommendations": recommendations,
+            "profiles": profiles, "headlines": _headlines(conn, after_id),
+            "fundamentals": fundamentals, "validation": _validation(conn)}
 
     # ---- checks, before anything is written
     for thing in THINGS:
@@ -322,7 +353,10 @@ def take_snapshot(conn, store, *, now: datetime, code_commit: str | None) -> dic
         for thing in THINGS:
             if thing == "headlines":
                 continue
-            last = previous["files"][f"{thing}/{was}.parquet"]["rows"]
+            before = previous["files"].get(f"{thing}/{was}.parquet")
+            if before is None:                     # a thing added since the last run: nothing to compare with
+                continue
+            last = before["rows"]
             if len(rows[thing]) < MIN_SHARE_OF_LAST_RUN * last:
                 raise SnapshotError(f"{thing}: {len(rows[thing])} rows, under half of the last run's {last}. "
                                     "Nothing was written.")
@@ -354,12 +388,23 @@ def take_snapshot(conn, store, *, now: datetime, code_commit: str | None) -> dic
             raise SnapshotError(f"{path}: read back differs from what was written. No manifest was written.")
         files[path] = _entry(blob, expected[path])
 
+    # The next run starts after `max_id`. It has to be the last id in the file
+    # that is stored: a kept file from an earlier attempt today holds fewer
+    # headlines than the database has now, and those must not be skipped.
+    headlines_path = f"headlines/{today.isoformat()}.parquet"
+    max_id = max(r["id"] for r in rows["headlines"])
+    if headlines_path in kept:
+        stored = _table(store.read(headlines_path))
+        max_id = max(stored.column("id").to_pylist())
+        per_day = stored.num_rows / days if days else None
+
     manifest = {
         "snapshot_date": today.isoformat(), "taken_at_utc": now.isoformat(timespec="seconds"),
         "snapshot_code_commit": code_commit, "previous_run": previous["snapshot_date"] if previous else None,
         "leaderboards": boards, "members": {uni: len(universe.tickers(uni)) for uni in universe.UNIVERSES},
-        "headlines": {"after_id": after_id, "max_id": max(r["id"] for r in rows["headlines"]),
-                      "days_since_last_run": days, "rows_per_day": per_day},
+        "headlines": {"after_id": after_id, "max_id": max_id, "days_since_last_run": days, "rows_per_day": per_day},
+        "coverage": {"fundamentals": fundamentals_coverage, "recommendations": reco_coverage,
+                     "profiles": profile_coverage},
         "files": {path: files[path] for path in data},
     }
     if kept:

@@ -29,6 +29,7 @@ from __future__ import annotations
 
 import os
 import sys
+import traceback
 
 sys.path.insert(0, ".")  # runnable from repo root
 
@@ -64,6 +65,10 @@ def main() -> int:
     except snapshot.SnapshotError as exc:
         print(f"SNAPSHOT FAILED: {exc}", flush=True)
         return 1
+    except Exception as exc:  # noqa: BLE001 - a dropped connection or a refused token must end in a plain line too
+        traceback.print_exc()
+        print(f"SNAPSHOT FAILED: {type(exc).__name__}: {exc}", flush=True)
+        return 1
 
     day = manifest["snapshot_date"]
     if manifest.get("already_done"):
@@ -78,6 +83,12 @@ def main() -> int:
               f"{board['generated_at']}, scored by commit {board['code_commit'] or 'not recorded'}", flush=True)
     news = manifest["headlines"]
     print(f"  headlines after id {news['after_id']} up to {news['max_id']}", flush=True)
+    for thing, counts in (manifest.get("coverage") or {}).items():
+        if counts["left_out"]:
+            shown = ", ".join(counts["left_out"][:20])
+            more = len(counts["left_out"]) - 20
+            print(f"  {thing}: {counts['names_written']} of {counts['names_read']} names written; left out: {shown}"
+                  + (f" and {more} more" if more > 0 else ""), flush=True)
     if not manifest.get("already_done"):
         print(f"{len(manifest['files'])} files written, read back and matched. Manifest: runs/{day}.json", flush=True)
     return 0

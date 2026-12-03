@@ -358,7 +358,7 @@ def test_a_whole_snapshot_goes_through_the_hub_store(tmp_path):
 def test_the_read_only_connection_reads_and_is_closed_afterwards():
     _seed()
     with snapshot.read_only(db_session.get_engine()) as conn:
-        assert len(snapshot._profiles(conn)) == 3
+        assert len(snapshot._profiles(conn)[0]) == 3
     assert conn.closed
 
 
@@ -488,3 +488,120 @@ def test_the_second_copy_fails_when_the_dataset_has_lost_a_file(tmp_path):
     (tmp_path / "dataset" / "members" / "2026-12-09.parquet").unlink()
     with pytest.raises(snapshot.SnapshotError, match="members/2026-12-09.parquet: in a manifest but not in the dataset"):
         mirror.mirror(source, snapshot.FolderStore(tmp_path / "copy"))
+
+
+# --------------------------------------------------------------------------
+# Found in code review, 3 Dec 2026.
+# --------------------------------------------------------------------------
+
+class _FailsOneReadBack(snapshot.FolderStore):
+    """A store whose first read of one file fails, as a dropped connection would.
+    The file itself is stored whole."""
+
+    def __init__(self, root, path):
+        super().__init__(root)
+        self.path, self.failed = path, False
+
+    def read(self, path):
+        if path == self.path and not self.failed:
+            self.failed = True
+            return b"not what was written"
+        return super().read(path)
+
+
+def test_a_finished_retry_does_not_skip_headlines_that_arrived_in_between(tmp_path):
+    _seed(headlines=6)
+    with pytest.raises(snapshot.SnapshotError, match="read back differs"):
+        _take(_FailsOneReadBack(tmp_path, "profiles/2026-12-06.parquet"))       # every file is stored; no manifest
+    _add_headlines(4, start=6)                                                   # ids 7 to 10 arrive before the retry
+
+    store = snapshot.FolderStore(tmp_path)
+    retry = _take(store, now=datetime(2026, 12, 6, 17, 0))
+    assert sorted(retry["kept_from_a_run_that_did_not_finish"]) == sorted(retry["files"])    # all seven were kept
+    assert [r["id"] for r in _table(store, "headlines/2026-12-06.parquet")] == [1, 2, 3, 4, 5, 6]
+    assert retry["headlines"]["max_id"] == 6                                     # what the kept file holds, not 10
+
+    _take(store, now=datetime(2026, 12, 9, 15, 30))
+    assert [r["id"] for r in _table(store, "headlines/2026-12-09.parquet")] == [7, 8, 9, 10]
+
+
+def test_a_column_that_only_some_rows_have_is_kept():
+    data = snapshot.to_parquet([{"a": 1}, {"a": 2, "b": 3.5}])
+    assert pq.read_table(io.BytesIO(data)).to_pylist() == [{"a": 1, "b": None}, {"a": 2, "b": 3.5}]
+
+
+def test_a_factor_only_one_index_has_is_not_dropped_from_the_leaderboard_file(tmp_path):
+    newer = _leaderboard("sp500")
+    for row in newer["rows"]:
+        row["factor_scores"]["quality"] = 61.0
+    _seed(leaderboards={"sp400": _leaderboard("sp400"), "sp500": newer})
+    store = snapshot.FolderStore(tmp_path)
+    _take(store)
+    rows = _table(store, "leaderboard/2026-12-06.parquet")
+    assert {r["factor_quality"] for r in rows if r["universe"] == "sp500"} == {61.0}
+    assert {r["factor_quality"] for r in rows if r["universe"] == "sp400"} == {None}
+
+
+def test_the_manifest_counts_names_read_against_names_written(tmp_path):
+    _seed(tickers=("AAPL", "MSFT", "KO", "PEP"))
+    with db_session.get_session() as s:
+        s.get(FundamentalsCache, "KO").data_json = json.dumps({"error": "API limit reached"})   # no current values
+        s.get(ApiCache, "reco:PEP").value_json = "[]"                                            # no months at all
+        s.get(ApiCache, "profile:MSFT").value_json = "null"
+    manifest = _take(snapshot.FolderStore(tmp_path))
+    assert manifest["coverage"] == {
+        "fundamentals": {"names_read": 4, "names_written": 3, "left_out": ["KO"]},
+        "recommendations": {"names_read": 4, "names_written": 3, "left_out": ["PEP"]},
+        "profiles": {"names_read": 4, "names_written": 3, "left_out": ["MSFT"]}}
+
+
+def test_a_thing_the_last_run_did_not_have_is_not_compared(tmp_path):
+    _seed()
+    store = snapshot.FolderStore(tmp_path)
+    first = _take(store)
+    older = {**first, "files": {p: e for p, e in first["files"].items() if not p.startswith("validation/")}}
+    (tmp_path / "runs" / "2026-12-06.json").write_text(json.dumps(older), encoding="utf-8")
+    (tmp_path / "validation" / "2026-12-06.parquet").unlink()
+    _add_headlines(8, start=6)
+    later = _take(store, now=datetime(2026, 12, 9, 15, 30))
+    assert later["files"]["validation/2026-12-09.parquet"]["rows"] == 1
+
+
+def test_a_file_in_runs_that_is_not_a_dated_manifest_fails_with_its_name(tmp_path):
+    _seed()
+    (tmp_path / "runs").mkdir()
+    (tmp_path / "runs" / "notes.json").write_text("{}", encoding="utf-8")
+    with pytest.raises(snapshot.SnapshotError, match="runs/notes.json: not a dated run manifest"):
+        _take(snapshot.FolderStore(tmp_path))
+
+
+def test_any_other_failure_also_gets_one_plain_line_and_a_non_zero_exit(job, tmp_path, monkeypatch, capsys):
+    _seed()
+    monkeypatch.setenv("SNAPSHOT_FOLDER", str(tmp_path))
+
+    def refuse(*args, **kwargs):
+        raise ConnectionError("the store refused the connection")
+    monkeypatch.setattr(snapshot.FolderStore, "list_files", refuse)
+    assert job.main() == 1
+    assert "SNAPSHOT FAILED: ConnectionError: the store refused the connection" in capsys.readouterr().out
+
+
+def test_the_job_says_which_names_were_left_out(job, tmp_path, monkeypatch, capsys):
+    _seed(tickers=("AAPL", "MSFT", "KO", "PEP"))
+    with db_session.get_session() as s:
+        s.get(FundamentalsCache, "KO").data_json = json.dumps({"error": "API limit reached"})
+    monkeypatch.setenv("SNAPSHOT_FOLDER", str(tmp_path))
+    assert job.main() == 0
+    assert "fundamentals: 3 of 4 names written; left out: KO" in capsys.readouterr().out
+
+
+def test_the_second_copy_fails_when_the_dataset_has_lost_a_whole_run(tmp_path):
+    mirror = _script("mirror_snapshots")
+    source = _two_runs(tmp_path)
+    copy = snapshot.FolderStore(tmp_path / "copy")
+    mirror.mirror(source, copy)
+    for path in [p for p in source.list_files() if "2026-12-06" in p]:
+        (tmp_path / "dataset" / path).unlink()
+
+    with pytest.raises(snapshot.SnapshotError, match="runs/2026-12-06.json: in the copy but no longer in the dataset"):
+        mirror.mirror(source, copy)
