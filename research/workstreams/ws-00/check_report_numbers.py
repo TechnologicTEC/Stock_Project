@@ -605,6 +605,25 @@ for name, ok in facts11.items():
         FAILS.append(("decision 11", name))
     print("decision 11 |", name, "|", "ok" if ok else "FAIL")
 
+# ---- Gate item 1 (the job summary rebuilds from the stored run lists)
+import importlib.util as _ilu
+
+_spec = _ilu.spec_from_file_location("gh_runs_for_check", "research/workstreams/ws-00/gh_runs.py")
+_gh = _ilu.module_from_spec(_spec)
+_spec.loader.exec_module(_gh)
+_rebuilt = {name: _gh.summary_of(json.loads((R / f"gh_runs_{name}.json").read_text(encoding="utf-8"))) for name in _gh.JOBS}
+_stored = json.loads((R / "gh_runs_summary.json").read_text(encoding="utf-8"))
+gate = {
+    "the job summary rebuilds exactly from the five stored run lists (45 figures)": _rebuilt == _stored and sum(len(c) for c in _rebuilt.values()) == 45,
+    "the four files without scripts are marked in the report": Path("research/reports/00-audit.md").read_text(encoding="utf-8").count("not reproducible from the repo") >= 7,
+    "892 runs across the five jobs": sum(c["runs"] for c in _rebuilt.values()) == 892,
+}
+for name, ok in gate.items():
+    N += 1
+    if not ok:
+        FAILS.append(("gate", name))
+    print("gate |", name, "|", "ok" if ok else "FAIL")
+
 guard.assert_scratch()
 print(f"\n{N} checks, {len(FAILS)} failed")
 for f in FAILS:

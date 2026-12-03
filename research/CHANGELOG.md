@@ -546,11 +546,59 @@ what is tested; each is fixed here before a result is seen.
   the local tag `research/phase-0-archive`, never pushed. The branch for
   pushing is one cleaned commit. Two citations of earlier research commits
   now read "see local archive".
-- **A pre-push check (Tane).** `research/tools/pre_push_check.py`, installed
-  as this PC's git hook by `install_pre_push_hook.py`. It reads every line
+- **A pre-push check (Tane).** `scripts/pre_push_check.py`, installed
+  as this PC's git hook by `scripts/install_pre_push_hook.py`. It reads every line
   every pushed commit adds and blocks a token, a database address with a
   password, a personal email, a user folder path, an account number, and the
   archive itself.
 - **No reported research number changes.** The label counts and every
   score-versus-return figure are as they were.
+
+## 2026-12-03 (decision 1: Phase 0 accepted; the five gate items)
+
+- **Accepted (Tane),** once five items were done. All five are done.
+- **1. The ten result files without scripts.** Six now rebuild from stored
+  inputs: `gh_runs.py` rebuilds `gh_runs_summary.json` from the five stored
+  run lists (45 figures, none different). Four are marked "not reproducible
+  from the repo" wherever the report quotes them: `delisted_price_test.json`,
+  `delisted_sample.json`, `prod_price_cache_check.json`,
+  `membership_date_added_check.json`.
+- **2. Section 4.3.** The S&P 400 91-day total-return t of 2.12 is stated to
+  be one of about 40 cells on the same five years and not a result. Also in
+  the registry (`not_a_result`).
+- **3. Plan items.** Phase 1: market cap from a share count dated at the
+  as-of date. Phase 4: the trailing-twelve-month fix, regardless of IC.
+  Report Section 15; registry `phase_1_plan_items` and `phase_4_list`.
+- **4. `research/PROGRAM.md`: every Section 10 correction applied.**
+  - The multi-factor bar: the stored run used 2.76; 2.58 is the four-factor
+    bar at 60 monthly dates.
+  - 14 data clients, not 15 (three places).
+  - The 2016-2021 years have not been looked at; "looked at twice" is
+    withdrawn.
+  - Golden cross is level with SPY only because its account is the SPY
+    harness's (two places).
+  - Four bots have their own account, not five.
+  - Bot results carry their date: 1 Dec 2026, SPY -3.41% with dividends,
+    creator -14.46% (three places).
+  - The test count: 1,723 on `main` on 3 Dec 2026 (two places).
+  - Mid caps: the stored figure reproduced; the cause was the universe.
+  - Valuation's t of 3.12: reproduced as stored; 1.05 with both errors fixed.
+  - Filings "from about 2010": replaced by the rewrite of Section 6.3.
+- **4. `research/PROGRAM.md` Section 6.3 rewritten** from the filing-depth
+  findings. Usable history runs from January 2016. By the section's own
+  proportional rule: discovery January 2016 to October 2021, validation
+  November 2021 to May 2024, lockbox from June 2024. These dates are the
+  rule's answer, for Tane to confirm or change in Phase 1.
+- **4. `CLAUDE.md`.** Its two statements that `.env` points at local SQLite
+  are corrected on the branch that carries the push check to `main`
+  (`pre-push-hook`), where `CLAUDE.md` is read from. Its test count is left
+  until the waiting branches are merged, because every merge changes it and
+  another waiting branch already rewrites that line. Not changed on this
+  branch.
+- **5. The push check on `main`.** Branch `pre-push-hook`, cut from `main`.
+  The check and its installer moved from `research/tools/` to `scripts/` on
+  both branches, so there is one copy.
+- **Small calls (Tane).** The SPY note keeps "(Both figures are to 1 Dec
+  2026.)". The validation audit line shows to every viewer. The remaining
+  usage traces stay.
 

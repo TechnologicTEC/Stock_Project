@@ -1350,6 +1350,30 @@ phase_1_conventions:
     WS00-H2016 (identity_rule). The length of an answer is never the reason to
     keep it. (Tane, 3 Dec 2026.)
 
+# Added 3 Dec 2026 with Tane's acceptance of Phase 0 (decision 1).
+phase_1_plan_items:
+  market_cap_share_count: >
+    Market cap is computed from a share count dated at the as-of date. Phase 0
+    corrected the split error but kept the engine's share count however old
+    (over 400 days old on 13.3% and 14.7% of name-dates; none at all for 19% of
+    names). (Tane, 3 Dec 2026.)
+  time_splits: >
+    research/PROGRAM.md Section 6.3 was rewritten from the filing-depth
+    findings: usable history from January 2016; discovery to October 2021,
+    validation November 2021 to May 2024, lockbox from June 2024, by the
+    proportional rule. Tane confirms or changes the dates before the protocol
+    is frozen.
+phase_4_list:
+  trailing_twelve_months: >
+    The trailing-twelve-month fix goes in regardless of what it does to the IC.
+    It is a correctness fix: the engine's "twelve months" skips the fourth
+    quarter on 84.0% of S&P 500 name-dates. (Tane, 3 Dec 2026.)
+not_a_result:
+  sp400_91_day_total_return_t_2_12: >
+    The S&P 400 91-day total-return composite, +0.0400 (t 2.12), is one of
+    about 40 cells measured on the same five years. It does not count as a
+    result and is not to be quoted as evidence. (Tane, 3 Dec 2026.)
+
 # Added 3 Dec 2026 at Tane's review (decision 8). These bind Phase 5 (WS-15).
 phase_5_conventions:
   golden_cross_live_result: >

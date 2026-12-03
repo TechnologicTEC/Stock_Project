@@ -19,7 +19,7 @@ one commit and deleted in the next is still sent, so it is still blocked.
 Git calls it as the pre-push hook (see install_pre_push_hook.py). It can also
 be run by hand, for example to check a branch before its first push:
 
-    echo "refs/heads/<branch> $(git rev-parse <branch>) refs/heads/<branch> 0000000000000000000000000000000000000000" | python research/tools/pre_push_check.py origin url
+    echo "refs/heads/<branch> $(git rev-parse <branch>) refs/heads/<branch> 0000000000000000000000000000000000000000" | python scripts/pre_push_check.py origin url
 
 Exit code 0 lets the push through. Exit code 1 blocks it. A secret is never
 printed: a finding shows its first four characters and its length.
@@ -185,7 +185,7 @@ def main(argv: list[str], stdin, cwd: str | None = None) -> int:
     if len(problems) > 60:
         print(f"  ... and {len(problems) - 60} more", file=sys.stderr)
     print("Nothing was sent. Take them out of the commits (history is pushed too), or, for a false alarm, "
-          "change the lists in research/tools/pre_push_check.py with a test.", file=sys.stderr)
+          "change the lists in scripts/pre_push_check.py with a test.", file=sys.stderr)
     return 1
 
 

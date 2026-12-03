@@ -186,7 +186,8 @@ figures are recorded in `research/CHANGELOG.md` and `research/LOG.md` only.
 rows are read. The count check passes on every date. There is no independent
 check for it: no date-added column and no dated holdings list. The S&P 500's
 membership agrees 99.7% with its page's "Date added" column
-(`membership_date_added_check.json`). The registered overlap check against a
+(`membership_date_added_check.json`; **not reproducible from the repo**: no script was
+kept). The registered overlap check against a
 dated holdings list was **not done** for either index: no free list was found.
 
 ### 3.3 How sectors are assigned
@@ -243,8 +244,9 @@ four sources were tried.
 | FMP connector | Refused both names tried |
 | Financial Datasets | Not tested: no plan, zero balance |
 
-(`delisted_price_test.json`, `delisted_sample.json`. No script for these two
-files is kept in the repo.)
+(`delisted_price_test.json`, `delisted_sample.json`. **Their numbers are
+not reproducible from the repo**: no script was kept, and the test called three
+outside sources on one day.)
 
 Alpaca then returned bars for all 254 past members. So no paid source is
 needed for the years measured. Section 9 prices the options all the same.
@@ -494,7 +496,8 @@ Seven names had wrong or incomplete cached price rows in production.
 The effect on the validation IC was under 0.001. The effect on those names'
 own scores was large (the biggest single change was 27.2 points). The rows
 were corrected and the code fix (`c6893a8`) went live on 2 Dec.
-(`prod_price_cache_check.json`, which has no script kept in the repo;
+(`prod_price_cache_check.json`, whose numbers are **not reproducible from the repo**:
+no script was kept, and the production rows it read have since been corrected;
 `gate2b_fresh_rebuild.py` -> `gate2b_sp500.json`.)
 
 ## 4. Baseline autopsy
@@ -578,6 +581,11 @@ valuation is +0.0219 (t 1.17). The table is as first computed.
 - On the 91-day grid, baseline, total return: S&P 500 composite +0.0366
   (t 1.52); S&P 400 composite +0.0400 (t 2.12, over the single-test bar of
   2.09).
+  **This does not count as a result.** It is one of about 40 cells measured
+  on the same five years (two indexes, two grids, several versions of the
+  score and of the return). Among that many, one cell over a single-test bar
+  is what chance gives. No claim rests on it, and it is not to be quoted as
+  evidence that the score works in mid caps.
 - **What each factor adds beyond the other three:** valuation +0.0296 (t 2.01)
   in the S&P 500 and +0.0291 (t 2.07) in the S&P 400, under the family bar.
   Growth, profitability and momentum add little.
@@ -1196,6 +1204,8 @@ pointed at.
 
 1. **This report and the cleanup list** (the Phase 0 gate). Phase 1 waits.
    **Parked by Tane on 3 Dec** until the other ten are answered.
+   **Accepted by Tane on 3 Dec,** with five items to finish first. All five
+   are done (Section 14).
 2. **The `WS00-H2016` pre-registration** (Section 8). In particular the 90%
    coverage gate and the rule that no observation overlaps the stored windows.
    **Decided 3 Dec:** approved, with the 90% gate as written and two
@@ -1281,7 +1291,7 @@ pointed at.
       commit, it says "see local archive".
     - A pre-push check runs on every branch and blocks a push that adds a
       token, a database address with a password, a personal email, a user
-      folder path, or the archive itself (`research/tools/pre_push_check.py`).
+      folder path, or the archive itself (`scripts/pre_push_check.py`).
     - A scan of what all eight branches add found no token, no account id,
       no personal email, no PC user name and no project database host. The 9
       database addresses on this branch are made-up test addresses.
@@ -1295,12 +1305,12 @@ Scripts are in `research/workstreams/ws-00/`; result files in its `results/`.
 |---|---|---|
 | 3.1 limits | none (pages read, headers measured) | `research/data/LIMITS.md` |
 | 3.2 membership | `membership_stage1.py` | `membership_stage1.json` |
-| 3.2 date-added check | no script kept | `membership_date_added_check.json` |
+| 3.2 date-added check | none: not reproducible from the repo | `membership_date_added_check.json` |
 | 3.2 survivorship | `survivorship_stage2.py`, `survivorship_stage34.py` | `survivorship_stage2.json`, `survivorship_stage34.json` |
 | 3.2 past members | `past_members_identity.py`, `pull_past_members.py` | `past_members_identity.json`, `past_members_pull.json` |
 | 3.3 sectors | `setup_scratch.py`, `step4_rescored_tests.py` | `sector_coverage.json`, `step4_rescored.json` |
 | 3.4, 4.4, 4.7 to 4.10 | `step4_panel_tests.py` | `step4_panel_tests.json` |
-| 3.5 delisted prices | no script kept | `delisted_price_test.json`, `delisted_sample.json` |
+| 3.5 delisted prices (the first, 10-name test) | none: not reproducible from the repo | `delisted_price_test.json`, `delisted_sample.json` |
 | 3.5 the 2016-2020 leavers | `delisted_source_test_2016_2020.py` | `delisted_sample_2016_2020.json`, `delisted_price_test_2016_2020.json` |
 | 3.5 the identity re-check | `past_members_series_check.py` | `past_members_series_check.json` |
 | 3.5 the earliest leavers | `delisted_source_test_2016_2020.py` | `delisted_sample_2016_2018_earliest.json`, `delisted_price_test_2016_2018_earliest.json` |
@@ -1308,12 +1318,12 @@ Scripts are in `research/workstreams/ws-00/`; result files in its `results/`.
 | 3.5 the effect of the two splices | `splice_effect.py` | `splice_effect.json` |
 | 3.2 column C, corrected | `survivorship_column_c.py` | `survivorship_column_c.json` |
 | 11 the Finnhub check | `finnhub_pull_check.py` | `finnhub_pull_check.json` |
-| 3.6 production prices | no script kept; `gate2b_fresh_rebuild.py` | `prod_price_cache_check.json`, `gate2b_sp500.json` |
+| 3.6 production prices | none for the first file: not reproducible from the repo; `gate2b_fresh_rebuild.py` | `prod_price_cache_check.json`, `gate2b_sp500.json` |
 | 4.1 gates | `gate1_loop_equality.py`, `gate2a_stored_points.py`, `gate2b_fresh_rebuild.py` | `gate1.json`, `gate2a.json`, `gate2b_sp500.json`, `gate2b_sp400.json` |
 | 4.2, 4.5 counts | `s1_split_test.py`, `check_splits_against_alpaca.py` | `s1_split_test.json`, `s1_splits_crosscheck.json` |
 | 4.3 | `build_return_panel.py`, `factor_tables.py` | `return_panel.json`, `factor_tables.json` |
 | 4.5 repairs, 4.6 | `step4_rescored_tests.py` | `step4_rescored.json` |
-| 5 | `feature_usage_code.py`, `feature_usage_evidence.py`, `feature_usage_paper_orders.py`, `raw_numbers_parts.py` | the three `feature_usage_*.json` files, `gh_runs_summary.json`, `raw_numbers_parts.json`, `feature_usage_audit.md` |
+| 5 | `feature_usage_code.py`, `feature_usage_evidence.py`, `feature_usage_paper_orders.py`, `raw_numbers_parts.py`, `gh_runs.py` (rebuilds the job summary from the five stored run lists) | the three `feature_usage_*.json` files, `gh_runs_summary.json`, `raw_numbers_parts.json`, `feature_usage_audit.md` |
 | 6 | `pull_bot_accounts.py`, `pull_bot_ledger.py`, `bot_live_audit.py`, `bot_decision_check.py`, `bot_path_check.py`, `bt_golden_cross.py`, `bt_score_bots.py`, `bt_creator.py` | `bot_live_audit.json`, `bot_decision_check.json`, `bot_path_check.json`, `bt_golden_cross.json`, `bt_score_bots.json`, `bt_creator.json`, `bot_audit.md` |
 | 6.1 the dividend check | `dividend_credit_check.py` | `dividend_credit_check.json` |
 | 7 | `snapshot_sizes.py` | `snapshot_sizes.json`, `snapshot_proposal.md` |
@@ -1341,11 +1351,19 @@ Stated here, not fixed quietly.
   load. Tiingo's is not stated on the three pages read.
 - Financial Datasets' pricing page shows two different overage rates for the
   Personal plan ($2 and $10 per 1,000 requests). Not resolved.
-- Ten result files have no script kept in the repo:
-  `delisted_price_test.json`, `delisted_sample.json`,
-  `prod_price_cache_check.json`, `membership_date_added_check.json` and the
-  six `gh_runs_*.json` files. Their numbers cannot be re-run from the repo as it
-  stands.
+- Ten result files had no script in the repo. Settled on 3 Dec (gate item 1):
+  - **Six now have one.** `gh_runs.py` rebuilds `gh_runs_summary.json` from
+    the five stored run lists with no network: 45 figures, none different
+    from the stored summary. The five lists themselves are stored inputs;
+    how they were fetched is written in the script, and fetching them again
+    would return later runs too.
+  - **Four are marked not reproducible from the repo:**
+    `delisted_price_test.json`, `delisted_sample.json`,
+    `prod_price_cache_check.json` and `membership_date_added_check.json`.
+    Every place this report quotes them says so. Nothing later depends on
+    them alone: the 254-name pull and the two later source tests have
+    scripts, and the production price rows were corrected and re-checked by
+    `gate2b_fresh_rebuild.py`.
 - Numbers that exist only in `LOG.md`, `CHANGELOG.md` or `HANDOFF.md`, in no
   result file: the corrected S&P 400 level returns (Section 3.2); the 25
   unresolved S&P 400 rows back to 2016 (Section 8); the test counts on `main`
@@ -1447,7 +1465,27 @@ Stated here, not fixed quietly.
 
 ## 14. What happens next
 
-Nothing, until Tane has reviewed this. Phase 1 does not start.
+**Phase 0 is accepted (Tane, 3 Dec 2026).** The gate had five items. Each is
+done:
+
+1. **The ten result files without scripts:** six now rebuild from stored
+   inputs (`gh_runs.py`); four are marked not reproducible from the repo wherever
+   they are quoted (Sections 3.2, 3.5, 3.6, 12 and 13).
+2. **The S&P 400 91-day t of 2.12** is stated in Section 4.3 to be one of
+   about 40 cells and not a result.
+3. **Phase 1 plan items** are in Section 15: market cap from a share count
+   dated at the as-of date; the trailing-twelve-month fix on the Phase 4 list
+   whatever it does to the IC.
+4. **Section 10's corrections are applied** to `research/PROGRAM.md`, and its
+   Section 6.3 (time splits) is rewritten from the filing-depth findings.
+   `CLAUDE.md`'s two statements about `.env` are corrected on the branch
+   that carries the push check to `main`; its test count is left until the
+   waiting branches are merged, because each merge changes it.
+5. **The pre-push check's installer** is on its own branch for `main`
+   (`pre-push-hook`).
+
+Phase 1 starts in a fresh session. It begins with the plan items in Section
+15 and the one-time 2016-2021 test (Section 8).
 
 ## 15. Lists carried forward from the review
 
@@ -1467,12 +1505,43 @@ skipped).
 | 3 | The Screener says plainly when a ticker has no current track record | Decision 7 | `track-record-note` (`c7d91e6`) | Built. Tane checks it in a local run |
 | 4 | Two switched-on bots can never trade one Alpaca account; the bot page warns when two clash | Decision 8 | `harness-guard` (`4b577fd`) | Built and reviewed: 8 findings, 7 fixed, the race left as it is on Tane's call |
 | 5 | The projection's lean is locked off until the monthly validation uses the corrected method | Decision 7 follow-up | `lean-lock` (`3fd5556`) | Built. **Must be merged and deployed to the website before the next monthly validation: 1 Jan 2027, 5:00pm NZ** |
-| 6 | A note under the bot page's chart saying what the SPY line leaves out | Decision 10 | `spy-line-note` (`2d7a048`) | Built |
+| 6 | A note under the bot page's chart saying what the SPY line leaves out | Decision 10 | `spy-line-note` (`2d7a048`) | Built. Tane: keep "(Both figures are to 1 Dec 2026.)" |
 | 7 | The Screener, Validation and Trading Bot pages open to the guest demo, read-only | Decision 7 | `guest-readonly-pages` (`7147906`) | Built. The page cache is kept apart by viewer. Screenshots shown to Tane |
 
 Why this order: the snapshot job has a date; the test change makes every
 later merge's test run safe; the next four are small and independent; the
 guest pages touch the most files and go last.
+
+**Changed by Tane with the acceptance (3 Dec).** An eighth branch,
+`pre-push-hook`, carries the push check to `main`. The lead merges into
+`main`, running the whole suite after each merge and stopping if anything
+fails, and pushes nothing: first `test-broker-keys`, `harness-guard`,
+`lean-lock`, `spy-line-note` and `pre-push-hook`; then, once Tane has done
+the snapshot job's deploy steps 1 to 6 and checked `track-record-note`
+locally, `snapshot-job`, `track-record-note` and `guest-readonly-pages`.
+Tane does every push to GitHub and to the website. The validation page's
+audit line shows to every viewer, and the remaining usage traces stay.
+
+**Phase 1 plan items** (set by Tane on 3 Dec, with the acceptance).
+
+1. Market cap is computed from a share count dated at the as-of date. Phase 0
+   corrected the split error but still used the engine's share count however
+   old: 13.3% and 14.7% of name-dates use a count over 400 days old, and 19%
+   of names have none (Section 4.5).
+2. One shared month-end calendar for both indexes (decision 4).
+3. A price series is used only if it passes the identity rule (decision 4).
+4. The one-time 2016-2021 test runs as pre-registered (Section 8), before
+   any new feature is explored on those years.
+5. The time splits in `research/PROGRAM.md` Section 6.3 are confirmed or
+   changed before the protocol is frozen.
+
+**Phase 4 list.**
+
+1. The trailing-twelve-month fix goes in **regardless of what it does to the
+   IC** (Tane, 3 Dec). The engine's "twelve months" skips the fourth quarter
+   on 84.0% of S&P 500 name-dates. Repairing it changes most scores by about
+   5 points and does not move the measured IC (Section 4.5). It is a
+   correctness fix, not a candidate to be judged by its IC.
 
 **Before Phase 5 starts.**
 

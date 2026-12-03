@@ -5,8 +5,8 @@ folder on one PC. Installing copies the check there, so it runs before every
 push, from every branch and every working copy, whichever branch is checked
 out. Run it again after the check changes.
 
-    python research/tools/install_pre_push_hook.py            # install or update
-    python research/tools/install_pre_push_hook.py --status   # is it installed, and is it this version?
+    python scripts/install_pre_push_hook.py            # install or update
+    python scripts/install_pre_push_hook.py --status   # is it installed, and is it this version?
 
 It will not replace a pre-push hook it did not write unless told to (--force).
 """
@@ -19,7 +19,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 CHECK = HERE / "pre_push_check.py"
-MARK = "Installed by research/tools/install_pre_push_hook.py"
+MARK = "Installed by scripts/install_pre_push_hook.py"
 WRAPPER = f"""#!/bin/sh
 # {MARK}.
 # Blocks a push that would add a secret or personal data to the public repository.

@@ -20,7 +20,7 @@ The core purpose stays the same: an explainable, honest, point-in-time research 
 
 - The current score has a steady IC of about +0.05 on the S&P 500 but sits just under its own significance bar, and it showed no edge on mid caps. That is the honest starting point: a borderline signal that may be partly luck or partly specific to one universe.
 - In large-cap US stocks, a single factor with a rank IC of +0.02 to +0.05 that holds up out of sample is a good result. A combined model at +0.05 to +0.08 would be excellent. Anything that looks far better is almost certainly a bug, lookahead, or overfitting. Treat it as one until proven otherwise.
-- "The bots make money" is not the bar. The bar is **beating SPY buy-and-hold after costs, on risk-adjusted terms, out of sample**. All five current bots trail SPY after three months, and the platform itself estimates about four years of live data would be needed to tell them apart. So bot decisions must rest mainly on long point-in-time backtests, with live paper results as a check that the backtest is honest.
+- "The bots make money" is not the bar. The bar is **beating SPY buy-and-hold after costs, on risk-adjusted terms, out of sample**. After three months four of the five current bots trail SPY and the fifth, golden cross, is in effect SPY itself (1 Dec 2026), and the platform itself estimates about four years of live data would be needed to tell them apart. So bot decisions must rest mainly on long point-in-time backtests, with live paper results as a check that the backtest is honest.
 - Nothing in this program is personalised investment advice, and nothing goes to real money. Paper trading only, unless Delta decides otherwise outside this program.
 - **The platform runs entirely on free tiers.** That is the default constraint. Paid data is a decision for Delta, presented with prices and the expected research gain, never assumed.
 
@@ -29,18 +29,18 @@ The core purpose stays the same: an explainable, honest, point-in-time research 
 ## 2. What exists today
 
 - Live at `delta247-investment-project.hf.space`, multi-user, deployed on Hugging Face Spaces, entirely on free tiers. Streamlit front end, FastAPI-ready modules, Postgres on Supabase.
-- About 17,100 lines of engine code across 63 modules, 15 data-source clients, and 1,674 tests with external calls mocked.
+- About 17,100 lines of engine code across 63 modules, 14 data-source clients, and 1,723 tests on `main` with external calls mocked (counted 3 Dec 2026; the number moves with every merge).
 - **Screener:** explainable six-factor score (valuation, growth, profitability, momentum, sentiment, analyst) mapped to Strong Buy … Strong Sell, with per-factor reasons and sector-adjusted thresholds.
 - **Weekly live-scored leaderboard of about 900 stocks** (S&P 500 plus S&P 400 mid caps), with its own measured track record. Stocks with stale prices (over 14 days old, e.g. after a merger) are named and held out, not scored on old data.
 - **Point-in-time history:** every historical score is rebuilt from raw SEC XBRL filings by filing date, not later revised figures.
 - **Monthly automatic validation:** 499-name S&P 500 universe, 30,027 point-in-time reconstructions over five years. IC steady at about +0.05, positive on about 70% of dates, but t = 2.05 against a bar of 2.09, so the app labels it "not statistically significant". About two-thirds stock selection, one-third sector tilt.
-- **Mid caps did not replicate:** the same test on the S&P 400 gave IC +0.015 (t = 0.72). Reported as a failure.
-- **Valuation alone** clears its stricter bar (t = 3.12), but over the same years as before, so it is a re-measurement, not a replication. Weights were not changed.
+- **Mid caps did not replicate:** the same test on the S&P 400 gave IC +0.015 (t = 0.72). Reported as a failure. Phase 0 reproduced that figure as stored and found its cause was the universe (today's index list, which leaves out the companies that left), not the market.
+- **Valuation alone** clears its stricter bar (t = 3.12), but over the same years as before, so it is a re-measurement, not a replication. Weights were not changed. Phase 0 reproduced 3.12 as stored; with the survivorship and market-cap errors fixed it is t = 1.05.
 - **Two pre-registered improvements** were tested against a 2016–2021 holdout. Both failed, one significantly. Results kept.
-- **Statistical traps already caught:** overlapping 91-day returns sampled monthly (206 observations, about 56 independent); six factors tested at once means about a 26% false-positive chance, so the multi-factor bar was raised to t = 2.58; a straight IC comparison had no power, so a paired per-date design was used; measuring on Delta's own holdings flipped three of four factor signs versus a neutral universe; five years holds only about 20 independent dates, so significance uses Student's t with 19 degrees of freedom (bar 2.09), which downgraded a previously "significant" run.
+- **Statistical traps already caught:** overlapping 91-day returns sampled monthly (206 observations, about 56 independent); six factors tested at once means about a 26% false-positive chance, so the multi-factor bar was raised (the stored run used t = 2.76; 2.58 is the four-factor bar at 60 monthly dates); a straight IC comparison had no power, so a paired per-date design was used; measuring on Delta's own holdings flipped three of four factor signs versus a neutral universe; five years holds only about 20 independent dates, so significance uses Student's t with 19 degrees of freedom (bar 2.09), which downgraded a previously "significant" run.
 - **Self-warning:** the app warns when evidence doesn't support its recommendation, including when the score has worked against the user for a ticker. The projection's lean switches itself off until a validation run clears the bar.
-- **Five autonomous paper-trading bots**, live since 1 Sep 2026: golden cross, top 15 by score, Strong Buy threshold, creator conviction, top decile. Each trades its own $10k Alpaca paper account, runs twice a day, and logs every decision including refused trades and why. Owner-only stop per strategy and a global off switch. Compared against SPY.
-- **Bot results after three months:** all five trail SPY (−3.8%), from golden cross level with SPY down to creator conviction at −17.1%. Each Sharpe ratio is shown with its error bar (±2.0).
+- **Five autonomous paper-trading bots**, live since 1 Sep 2026: golden cross, top 15 by score, Strong Buy threshold, creator conviction, top decile. Four trade their own $10k Alpaca paper account and golden cross runs on the account the retired SPY harness opened; each runs twice a day, and logs every decision including refused trades and why. Owner-only stop per strategy and a global off switch. Compared against SPY.
+- **Bot results after three months (1 Dec 2026):** SPY stood at -3.41% with dividends. Four bots trail it, down to creator conviction at -14.46%. Golden cross is level with SPY only because its account is the SPY harness's: it has never placed an order of its own. Each Sharpe ratio is shown with its error bar (±2.0). A figure here needs its date; earlier drafts quoted another day's.
 - **Execution checks:** every fill is recorded from the broker and graded against the next day's open. These checks caught the paper simulator filling at a price that never traded.
 - **Scheduling:** jobs are triggered by Supabase `pg_cron` on the minute, with GitHub Actions schedules kept as a backup that stands down (GitHub ran 2–10 hours late). Five scheduled jobs: nightly price refresh, weekly leaderboards, the trading bots, a creator scan every 6 hours, and monthly validation.
 - **Security:** Postgres row-level security, ORM-level user scoping, least-privilege runtime role, encrypted per-user API key vault, owner/friend/guest roles (guests get a read-only demo), Google sign-in.
@@ -75,9 +75,9 @@ These are the first things Phase 0 must confirm or rule out. Several of them cou
 - **The current score is borderline, not proven.** t = 2.05 against a bar of 2.09 with about 20 independent dates. It might be a real small edge or luck. This is the honest reason to rethink the model rather than tune it.
 - **It didn't replicate on mid caps.** +0.015 (t = 0.72) on the S&P 400. Possible explanations, each testable: the S&P 500 result is partly luck; some factors work only in large caps (or only in mid caps) and cancel out in the composite; data quality is worse for mid caps (coverage, sectors, analyst data). WS-00 must diagnose this factor by factor.
 - **Valuation's t = 3.12 is a re-measurement.** It needs a genuinely new test: earlier years not yet used, the mid-cap universe, or live forward data.
-- **No period is untouched for the existing score.** The 2016–2021 holdout has been looked at twice, and the recent five years are re-measured monthly. For the *existing* six factors, the only clean test left is live forward data. For *new* features, all periods are fresh, so a proper lockbox can still be set (Section 6.3).
+- **One period is still untouched for the existing score.** The 2016–2021 years have not been looked at. An earlier draft of this file said they had been looked at twice; nothing in the repo supports that, and the experiment log says the holdout was never touched. They are kept for one pre-registered test of the existing score (WS00-H2016, in the Phase 0 audit). The recent five years are re-measured monthly. So for the *existing* factors the clean tests left are that one test and live forward data. For *new* features, all periods are fresh, so a proper lockbox can still be set (Section 6.3).
 - **Low statistical power everywhere.** About 20 independent dates in five years at the 3-month horizon. Ways to buy power honestly: the 1-month horizon (non-overlapping when sampled monthly), longer history back to the start of usable XBRL data, a second universe (S&P 400) as replication rather than as a pooled boost, and prior published evidence.
-- **Live bot results cannot decide anything soon.** With Sharpe error bars of ±2.0 after three months, a −17.1% bot and a level-with-SPY bot are not yet statistically different. Strategy choices must come from long backtests; live results check the backtest is honest.
+- **Live bot results cannot decide anything soon.** With Sharpe error bars of ±2.0 after three months, a -14.46% bot and a level-with-SPY bot are not yet statistically different. Strategy choices must come from long backtests; live results check the backtest is honest.
 - **Sector tilt is about one-third of the IC.** That may be real sector rotation or a few lucky sector bets. Every factor must be reported raw and sector-neutral.
 - **Published factors decay.** Returns of published anomalies shrink out of sample and further after publication (McLean & Pontiff, 2016). Use post-publication periods where possible.
 
@@ -99,7 +99,7 @@ These are the first things Phase 0 must confirm or rule out. Several of them cou
 
 Deliver `research/reports/00-audit.md` containing:
 
-1. **Data audit.** For each of the 15 clients: what it provides, history depth, point-in-time or not, rate limits, failure modes, and coverage %. Confirm or rule out survivorship in both universes. Confirm how sectors are assigned historically and how many historical scores were affected by blank sectors. Establish exactly how far back usable point-in-time XBRL history goes.
+1. **Data audit.** For each of the 14 clients: what it provides, history depth, point-in-time or not, rate limits, failure modes, and coverage %. Confirm or rule out survivorship in both universes. Confirm how sectors are assigned historically and how many historical scores were affected by blank sectors. Establish exactly how far back usable point-in-time XBRL history goes.
 2. **Baseline autopsy of the six-factor score** (WS-00, Section 7).
 3. **Feature usage audit.** Using database records, logs, job history and code references, produce a table: feature, evidence of use (counts, last used), maintenance cost (lines, tests, external dependencies, failure history), value to the core purpose, and a recommendation: KEEP / MERGE / SIMPLIFY / CUT / MEASURE-FIRST. Do **not** delete anything in Phase 0. Delta decides.
 4. **Bot audit.** For each of the five bots, using its decision log, Alpaca fills and execution grades: strategy logic, every trade and refused trade, realised return vs SPY over the same dates, volatility, max drawdown, turnover, cost drag, and whether any decision used information not available at the time. Then **backtest each strategy as-is over the full point-in-time history** to get the long record three months can't give, and say whether its live results so far sit inside the backtest's expected range.
@@ -148,14 +148,30 @@ Changes to this section after Phase 1 need Delta's written approval and a note i
 
 ### 6.3 Time splits
 
-Phase 0 confirms the actual history available. Default plan, assuming usable point-in-time XBRL from about 2010:
+Rewritten on 3 Dec 2026 from what Phase 0 measured. The first version assumed usable point-in-time filings from about 2010. That was too early.
 
-- **Discovery:** start of history through 2018. Free to explore for new features.
-- **Validation:** 2019 through 2022. Used to confirm discovery results, never to search.
-- **Lockbox (new features only):** 2023-01 to the latest complete month. **No one computes any new feature's result on these dates until Phase 3.** The harness enforces this. The existing monthly validation keeps running on the existing six-factor score as before, but must not be extended to report new candidate features.
-- **Live forward:** the Phase 0 snapshot store, the weekly leaderboard and the bots are the only truly unseen data for the existing score. Use them as they accumulate.
+**What the history really is** (Phase 0 audit, Sections 3.4, 3.5 and 8):
 
-If Phase 0 finds history is shorter, shift the boundaries proportionally and record the change. The lockbox is short, so its power is low. A candidate doesn't need to be significant in the lockbox alone. It must not reverse sign, and its lockbox IC must sit inside a range stated in advance from its validation IC.
+- **Filings.** The share of names for which the engine can compute all three fundamental factors on 1 January: 37% in 2012, 59% in 2016, 71% in 2021, 79% in 2026. Valuation is the short one every year: the share-count tag is missing for 19% of names.
+- **Prices.** The free price history starts on 4 January 2016. Twelve-month momentum therefore starts in January 2017.
+- **Who was in the index.** Membership is rebuilt from the change log. Before 2021 there are no dated company lists to check a price series against, so identity rests on the change log alone.
+- **So usable history runs from January 2016, not 2010,** and its first year has no momentum.
+
+**The splits, by the rule this section always carried** ("if Phase 0 finds history is shorter, shift the boundaries proportionally and record the change"). The first plan gave discovery 108 months of 203 (53%), validation 48 (24%) and the lockbox 47 (23%). Applied to the 131 months from January 2016 to November 2026:
+
+- **Discovery:** January 2016 to October 2021 (70 months). Free to explore for new features.
+- **Validation:** November 2021 to May 2024 (31 months). Used to confirm discovery results, never to search.
+- **Lockbox (new features only):** June 2024 to the latest complete month (30 months on 3 Dec 2026). **No one computes any new feature's result on these dates until Phase 3.** The harness enforces this. The existing monthly validation keeps running on the existing score as before, but must not be extended to report new candidate features.
+- **Live forward:** the snapshot store, the weekly leaderboard and the bots are the only truly unseen data for the existing score. Use them as they accumulate.
+
+**These dates are the proportional rule's answer, not yet a decision.** Delta confirms or changes them in Phase 1, before the protocol is frozen.
+
+**Two things come first on the discovery years:**
+
+- The one-time 2016–2021 test of the *existing* score (WS00-H2016) runs before any new feature is explored on those years. Until it has run, no score-versus-return number is computed before each index's stored window.
+- From Phase 1 on, both indexes use one shared month-end calendar. The two stored windows (S&P 500 from 1 September 2021, S&P 400 from 28 July 2021) are used only to reproduce old results.
+
+The lockbox is short, so its power is low. A candidate doesn't need to be significant in the lockbox alone. It must not reverse sign, and its lockbox IC must sit inside a range stated in advance from its validation IC.
 
 ### 6.4 Promotion thresholds
 
@@ -229,7 +245,7 @@ All workstreams carry equal weight; none is a priority over another. Hypothesis 
 - 52-week-high proximity (George & Hwang, 2004).
 - Low volatility, low beta, betting-against-beta (Frazzini & Pedersen, 2014), idiosyncratic volatility (Ang et al., 2006).
 - Momentum crashes: when does momentum fail, and can that be detected in advance?
-- **Golden cross and other popular technicals tested honestly**: 50/200-day moving-average crosses (the live golden-cross bot is level with SPY, which may just mean it holds the market most of the time), RSI, MACD, Bollinger bands. Pre-register them. Expect weak results; report whatever comes out.
+- **Golden cross and other popular technicals tested honestly**: 50/200-day moving-average crosses (the live golden-cross bot is level with SPY because its account is the launch-day SPY buy: it has not yet traded on its own signal), RSI, MACD, Bollinger bands. Pre-register them. Expect weak results; report whatever comes out.
 
 ### WS-07: Investment, issuance and capital allocation
 - Asset growth (Cooper, Gulen & Schill, 2008) and capex growth.
@@ -254,7 +270,7 @@ All workstreams carry equal weight; none is a priority over another. Hypothesis 
 - Audit FinBERT: does headline sentiment predict returns at any horizon, or only explain same-day moves? Is it worth its compute and maintenance cost?
 - News volume and abnormal attention.
 - Wikipedia page views (free API) and Google search volume as attention measures (Da, Engelberg & Gao, 2011).
-- **Evaluate Creator Signals as a factor.** The creator-conviction bot is −17.1% after three months, but that's too noisy to judge alone. Build the full mention history from the creator's back catalogue, point-in-time by upload time, excluding sponsored segments as the pipeline does, and test whether mentioned tickers outperform, underperform, or do nothing over the next 1–3 months. This decides whether the pipeline, its 6-hourly job and the bot stay, shrink, or go.
+- **Evaluate Creator Signals as a factor.** The creator-conviction bot was -14.46% on 1 Dec 2026, after three months, but that's too noisy to judge alone. Build the full mention history from the creator's back catalogue, point-in-time by upload time, excluding sponsored segments as the pipeline does, and test whether mentioned tickers outperform, underperform, or do nothing over the next 1–3 months. This decides whether the pipeline, its 6-hourly job and the bot stay, shrink, or go.
 - Social media and forum mentions, only if a free point-in-time history source exists.
 
 ### WS-11: Short interest and positioning (new data)
@@ -293,11 +309,11 @@ All workstreams carry equal weight; none is a priority over another. Hypothesis 
 - Act on the Phase 0 usage audit **after Delta approves each item**.
 - Target structure: `data/` (clients), `features/` (the shared factor package), `scoring/`, `portfolio/` (bots), `app/` (UI and assistant), `jobs/` (scheduled tasks), `research/` (lab, separate from deploy).
 - Precompute scores in a scheduled job and serve from a table, instead of computing on page load, if that isn't already the case.
-- Consolidate the 15 data clients behind one retry, rate-limit, caching and coverage-logging layer, with explicit date ranges on every history call (the broker history lesson) and loud failures on partial lookups (the sector lesson). Remove clients that only feed cut features.
+- Consolidate the 14 data clients behind one retry, rate-limit, caching and coverage-logging layer, with explicit date ranges on every history call (the broker history lesson) and loud failures on partial lookups (the sector lesson). Remove clients that only feed cut features.
 - Review the five scheduled jobs and the GitHub backup schedule: anything redundant once features are cut?
 - Profile the slowest pages and jobs; report before/after timings. Stay within free-tier compute.
 - Review the assistant's 17 tools: keep the ones that map to core features, cut the rest.
-- Keep the 1,674 tests (minus tests for removed features) green; follow TDD for every change.
+- Keep the test suite (1,723 tests on `main` on 3 Dec 2026, minus tests for removed features) green; follow TDD for every change.
 
 ### WS-17: Literature map (can run in claude.ai deep research, in parallel)
 - For each workstream, a short literature review: key papers, effect sizes, whether the effect survived out of sample and post-publication, and whether it differs between large and mid caps.

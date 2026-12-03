@@ -11,9 +11,12 @@ The full record is `research/LOG.md`, `research/CHANGELOG.md` and
 
 ## Read this first: Tane's review, in progress
 
-Step 8 is done. The report is `research/reports/00-audit.md`. Tane is going
-through its Section 11, "Decisions waiting on Tane", one decision at a time.
-**Phase 1 has not started and must not start until decision 1 is approved.**
+**Phase 0 is finished and accepted (3 Dec 2026).** The report is
+`research/reports/00-audit.md`. All 11 decisions in its Section 11 are
+answered, and the five gate items in its Section 14 are done. **Phase 1
+starts in a fresh session:** begin with the plan items in the report's
+Section 15, `research/PROGRAM.md` Section 6.3 (the time splits wait for
+Tane's confirmation), and the one-time 2016-2021 test (report, Section 8).
 
 ### Branches (nothing is pushed)
 
@@ -39,7 +42,7 @@ needs two small parts of it, copied into the research copy by hand.
 
 | # | Decision | State |
 |---|---|---|
-| 1 | Accept the report and the cleanup list (the Phase 0 gate) | **Parked by Tane and not yet answered.** Decisions 2 to 11 are done. Phase 1 does not start until he says so |
+| 1 | Accept the report and the cleanup list (the Phase 0 gate) | **Accepted by Tane on 3 Dec.** The five gate items are done (report, Section 14). Phase 1 starts in a fresh session |
 | 2 | The `WS00-H2016` pre-registration | Approved, 90% gate as written, plus a comparability check and an Alpaca source test that comes first |
 | 3 | Paid delisted data | Stay free. The source test ran: 8 of 8 covered |
 | 4 | Each index on its own stored window | Confirmed for Phase 0. From Phase 1 on, one shared month-end calendar. Led to the identity rule, the 254-name re-check, the ACE ruling, a replacement sample (6 of 6), the measured splice effect, the padding rule and a new limit in the pre-registration |
@@ -83,8 +86,8 @@ After 11, go back to decision 1.
 - **The pre-push check is this PC's git hook.** It blocks a push that adds a
   token, a database address with a password, a personal email, a user folder
   path or an account number, and it refuses to push anything named
-  "archive". Source: `research/tools/pre_push_check.py`. After changing it,
-  run `python research/tools/install_pre_push_hook.py` again. Git hooks are
+  "archive". Source: `scripts/pre_push_check.py`. After changing it,
+  run `python scripts/install_pre_push_hook.py` again. Git hooks are
   not part of a commit, so a fresh clone on another PC needs the install
   step.
 - **Nothing per account is published.** Usage evidence keeps aggregates only
@@ -94,7 +97,7 @@ After 11, go back to decision 1.
 ### The number check
 
 `research/workstreams/ws-00/check_report_numbers.py` reads every number the
-report quotes back from its result file. Last run: 525 checks, 0 failed.
+report quotes back from its result file. Last run: 528 checks, 0 failed.
 **Run it after any edit to the report**, and add a check for any new number.
 
 ```
@@ -577,9 +580,9 @@ Read these first, in this order:
    research/CHANGELOG.md from 3 Dec 2026, and research/registry/ws-00.yaml
    (WS00-H2016 and phase_1_conventions)
 
-Decisions 2 to 11 are answered. Decision 1 (accept the report and the cleanup
-list) is the only one left: I parked it and have not answered it. Do not
-start Phase 1 until I do. I am doing the deploy steps and the merges myself.
+Phase 0 is accepted and all 11 decisions are answered. This session starts
+Phase 1. Read the report's Sections 14 and 15 first, then PROGRAM.md Section
+6.3: its time splits wait for my confirmation. I do every push myself.
 
 For each decision: plain English, bottom line first, the measured numbers, a
 recommendation, and one question at the end. When I answer, record it in the

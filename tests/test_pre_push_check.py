@@ -18,7 +18,19 @@ from pathlib import Path
 
 import pytest
 
-from research.tools import pre_push_check as check
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def _load(name: str):
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location(f"{name}_under_test", ROOT / "scripts" / f"{name}.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+check = _load("pre_push_check")
 
 HF = "hf_" + "A1b2C3d4E5" * 3
 ALPACA_KEY = "PK" + "A1B2C3D4E5F6G7H8"

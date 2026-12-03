@@ -1643,7 +1643,7 @@ Nothing is computed, and Phase 1 has not started.
   now applies it before it writes.
 - The audit, the report, the registry, this log and the hand-over say
   "4 accounts, 1 active user" and nothing per account.
-- `research/tools/pre_push_check.py` with 33 tests, and its installer.
+- `scripts/pre_push_check.py` with 33 tests, and its installer.
 - The branch was squashed to one commit on its base.
 
 **Measured**
@@ -1664,6 +1664,45 @@ Nothing is computed, and Phase 1 has not started.
 **Not decided**
 - Decision 1 (accept the report and the cleanup list) was parked and has not
   been answered. Phase 1 has not started.
+
+**Blockers**
+- None.
+
+## 2026-12-03 · Lead · Decision 1: Phase 0 accepted; the gate items
+
+**Decided by Tane**
+- Decision 1: accepted. The gate passes once five items are done (below).
+- Keep "(Both figures are to 1 Dec 2026.)"; the validation audit line shows
+  to everyone; the remaining usage traces stay.
+- Then merge into `main`, running the full suite after each and stopping if
+  anything fails: `test-broker-keys`, `harness-guard`, `lean-lock`,
+  `spy-line-note`, and the hook-installer branch. Push nothing.
+- Later, on his word: `snapshot-job`, `track-record-note`,
+  `guest-readonly-pages`, same rules. Phase 1 starts in a fresh session.
+
+**Done**
+- Item 1: `gh_runs.py`. 45 figures rebuilt from the five stored run lists; 0
+  differ from the stored summary. Four files marked "not reproducible from
+  the repo" at every place the report quotes them.
+- Item 2: Section 4.3 and the registry say the 2.12 is one of about 40 cells
+  and not a result.
+- Item 3: report Section 15 and the registry carry the two plan items.
+- Item 4: `research/PROGRAM.md` corrected line by line from Section 10, and
+  Section 6.3 rewritten. `CLAUDE.md`'s `.env` statements are corrected on
+  `pre-push-hook`.
+- Item 5: branch `pre-push-hook`, cut from `main`.
+
+**Measured**
+- The proportional rule for the time splits: the first plan was 108, 48 and
+  47 months of 203 (53%, 24%, 23%). Applied to the 131 months from January
+  2016 to November 2026: 70, 31 and 30 months.
+
+**Not as asked, and why**
+- `CLAUDE.md`'s test count is not corrected yet. It changes with every
+  merge, and `snapshot-job` already rewrites that line, so a third edit of
+  the same line would only collide. It is set once the merges are done.
+- The split dates in PROGRAM.md are the rule's arithmetic, marked as waiting
+  for Tane's confirmation, because where a lockbox starts is his decision.
 
 **Blockers**
 - None.
