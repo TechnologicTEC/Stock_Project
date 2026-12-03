@@ -260,6 +260,13 @@ def cached_validation_record(ticker: str) -> dict | None:
     return cache.get_value(_validation_ic_cache_key(ticker), ttl_seconds=VALIDATION_IC_TTL_SECONDS) or None
 
 
+def last_validation_record(ticker: str) -> dict | None:
+    """The remembered validation record for `ticker` WHATEVER ITS AGE, or None if
+    none was ever stored. Only for saying when the last check was, once it is
+    too old to show: never use its numbers."""
+    return cache.get_value(_validation_ic_cache_key(ticker)) or None
+
+
 def outlook_evidence(ticker: str) -> tuple[float, float | None, str]:
     """(confidence 0 or 1, the S&P 500 IC, why) — does the measured edge apply here?
 

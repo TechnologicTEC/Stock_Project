@@ -617,6 +617,59 @@ def test_track_record_is_none_when_never_validated():
     assert sv.track_record("NEVERVALIDATED") is None
 
 
+# The note shown when there is no track record to show (3 Dec 2026). Every
+# stored result had expired by 22 Nov 2026, and the page then said "Not
+# validated yet" for tickers that HAD been validated. It now says plainly that
+# there is no current result, and why.
+
+def _age_remembered_ic(ticker: str, *, days: int) -> None:
+    """Backdate a remembered result, as time passing would."""
+    from db.models import ApiCache
+    from db.session import get_session
+    from engine import projections
+    with get_session() as session:
+        row = session.get(ApiCache, projections._validation_ic_cache_key(ticker))
+        row.fetched_at = row.fetched_at - timedelta(days=days)
+
+
+def test_no_track_record_note_says_plainly_that_no_check_was_ever_run():
+    note = sv.no_track_record_note("NEVERVALIDATED")
+    assert "**No current track record for this ticker.**" in note
+    assert "No single-stock check has been run on it" in note
+    assert "has not been tested against this stock's own returns" in note
+    assert "Not validated yet" not in note
+
+
+def test_no_track_record_note_says_when_the_last_check_was_and_that_it_has_expired():
+    from engine import projections
+    projections.remember_validation_ic("NVDA", 0.20, n=18, as_of=date(2026, 7, 25))
+    _age_remembered_ic("NVDA", days=121)
+
+    assert sv.track_record("NVDA") is None                      # an expired result is still not shown
+    note = sv.no_track_record_note("nvda")
+    assert "**No current track record for this ticker.**" in note
+    assert "last single-stock check was run on 25 Jul 2026" in note
+    assert "results older than 120 days are not shown" in note
+    assert "0.20" not in note and "+0.2" not in note            # the expired number itself stays out
+    assert "Not validated yet" not in note and "No single-stock check has been run" not in note
+
+
+def test_a_result_inside_120_days_is_still_shown_as_a_track_record():
+    from engine import projections
+    projections.remember_validation_ic("NVDA", 0.20, n=18, as_of=date(2026, 7, 25))
+    _age_remembered_ic("NVDA", days=119)
+    assert sv.track_record("NVDA")["stance"] == "positive"
+
+
+def test_no_track_record_note_covers_a_check_that_gave_no_number():
+    from engine import projections
+    projections.remember_validation_ic("THIN", None, as_of=date(2026, 12, 1))
+    assert sv.track_record("THIN") is None
+    note = sv.no_track_record_note("THIN")
+    assert "**No current track record for this ticker.**" in note
+    assert "last single-stock check, run on 1 Dec 2026, gave no result" in note
+
+
 def test_negative_ic_track_record_is_reported_with_its_noise():
     # Audit, 3 Nov 2026: "the rating has worked against you here" read as a
     # finding about the stock, from ~4 independent periods. The negative read

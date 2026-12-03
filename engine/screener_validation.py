@@ -195,6 +195,40 @@ def track_record(ticker: str) -> dict | None:
             "stance": stance, "text": text, "covers_news": covers_news, "scope_note": scope_note}
 
 
+def _plain_day(iso_day) -> str:
+    """'2026-07-25' -> '25 Jul 2026'. Anything unreadable comes back as it is."""
+    try:
+        day = date.fromisoformat(str(iso_day))
+    except ValueError:
+        return str(iso_day)
+    return f"{day.day} {day.strftime('%b %Y')}"
+
+
+def no_track_record_note(ticker: str) -> str:
+    """What the Screener says beside a rating when track_record() has nothing to
+    show. It says plainly that there is no current result, and which of three
+    reasons applies: no check was ever run, the last one is too old to show, or
+    the last one gave no number. An expired number is never repeated here.
+    (Until 3 Dec 2026 the page said "Not validated yet" in all three cases,
+    which was wrong for a ticker whose result had expired.)"""
+    from engine import projections
+
+    ticker = ticker.strip().upper()
+    head = "↪️ **No current track record for this ticker.** "
+    last = projections.last_validation_record(ticker)
+    if not last:
+        return (head + "No single-stock check has been run on it, so this rating has not been tested against "
+                "this stock's own returns. You can run one on the **Screener Validation** page.")
+    ran_on = _plain_day(last.get("as_of"))
+    if projections.cached_validation_record(ticker) is None:
+        keep_days = projections.VALIDATION_IC_TTL_SECONDS // (24 * 60 * 60)
+        return (head + f"Its last single-stock check was run on {ran_on}, and results older than {keep_days} days "
+                "are not shown. So this rating has no current test against this stock's own returns. You can run "
+                "a new one on the **Screener Validation** page.")
+    return (head + f"Its last single-stock check, run on {ran_on}, gave no result, so this rating has not been "
+            "tested against this stock's own returns.")
+
+
 def _fit_trend(df: pd.DataFrame) -> dict | None:
     """Least-squares line through (score, forward_return_pct), for the chart.
 

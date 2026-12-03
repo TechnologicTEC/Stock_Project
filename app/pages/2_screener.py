@@ -494,8 +494,7 @@ for r in results:
                 + track.get("scope_note", "")
             )
         else:
-            st.caption("↪️ Not validated yet — run **Screener Validation** on this ticker to see whether the "
-                       "score has actually predicted its returns before trusting the rating.")
+            st.caption(screener_validation.no_track_record_note(r.ticker))
 
         valuation_factor = r.factors.get("valuation")
         if valuation_factor is not None:
