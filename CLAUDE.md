@@ -4,6 +4,17 @@
 research program (Factor Lab, workstreams, evaluation protocol, lockbox) and
 overrides this file where they differ on research.
 
+**Research lock: no return dated before September 2021 (Tane, 4 Dec 2026).**
+Until the one-time 2016-2021 test of the existing score (`WS00-H2016`) has run
+and its result is recorded in `research/registry/ws-00.yaml`, no workstream and
+no other analysis computes or reads a return dated before 1 September 2021.
+That test runs once, by the lead session, after the Phase 1 lab reproduces the
+Phase 0 baseline and Tane says go. Pulling and checking prices and filings for
+those years is allowed; returns are not. The one exception is reproducing the
+stored S&P 400 result on its own window, which starts 28 July 2021. The lab
+refuses such a return in code once it is built; until then the rule holds by
+hand. Don't work around it (`research/PROGRAM.md`, Section 6.3).
+
 ## The project
 
 A personal, educational investment research platform, live at
