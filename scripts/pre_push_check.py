@@ -49,7 +49,7 @@ EXAMPLE_USERS = ("someone", "user", "username", "you", "yourname", "name", "me",
 
 TOKENS = [
     r"hf_[A-Za-z0-9]{20,}",
-    r"sk-[A-Za-z0-9_-]{20,}",
+    r"(?<![A-Za-z0-9])sk-[A-Za-z0-9_-]{20,}",   # not inside a word: "risk-factor" is not a key
     r"gh[pousr]_[A-Za-z0-9]{20,}",
     r"github_pat_[A-Za-z0-9_]{20,}",
     r"AKIA[A-Z0-9]{16}",

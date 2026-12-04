@@ -83,6 +83,31 @@ def test_ordinary_lines_and_made_up_examples_are_let_through(line):
     assert kinds(line) == []
 
 
+OPENAI = "sk-" + "A1b2C3d4E5" * 3
+OPENAI_PROJECT = "sk-" + "proj-" + "A1b2C3d4E5_" * 3
+
+
+@pytest.mark.parametrize("key", [OPENAI, OPENAI_PROJECT])
+@pytest.mark.parametrize("template", [
+    "{key}",                       # at the start of a line
+    "key {key}",                   # after a space
+    "OPENAI_API_KEY={key}",        # after "="
+    'OPENAI_API_KEY="{key}"',      # after a double quote
+    "openai_key = '{key}'",        # after a single quote
+])
+def test_an_sk_key_is_still_blocked_wherever_it_starts(template, key):
+    assert "token" in kinds(template.format(key=key))
+
+
+def test_sk_inside_a_word_is_not_a_key():
+    # Found on 4 Dec 2026: "risk-factor..." in a citation URL in
+    # research/literature/ws-09-text.md contains "sk-" and was blocked.
+    url = ("| Lyle, Riedl & Siano 2023, TAR 98(6): 327–352 | §3 | verified | supported | "
+           "[BU](https://www.bu.edu/questrom/blog/lyle-matt-edward-riedl-federico-siano-2023-"
+           "changes-in-risk-factor-disclosures-and-the-variance-risk-premium) |")
+    assert kinds(url) == []
+
+
 def test_a_finding_never_repeats_the_secret_itself():
     finding = check.scan_line(f'TOKEN = "{HF}"')[0]
     assert HF not in finding.shown and finding.shown.startswith("hf_A")
