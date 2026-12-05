@@ -17,7 +17,7 @@ Measured in production's price_cache on 2 Dec 2026:
 The network is mocked at the yfinance client, like the rest of the suite. The
 fake source answers for exactly the range it is asked for.
 """
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from unittest.mock import patch
 
 from engine import cache, price_history
@@ -136,16 +136,39 @@ def test_a_real_crash_is_stored_as_it_is():
 
 def test_todays_unfinished_bar_may_still_change():
     """A bar saved while its session was open is not final; the close that
-    replaces it that evening is not a disagreement."""
-    today = date.today()
+    replaces it that evening is not a disagreement.
+
+    "Today" is a fixed Wednesday and the clock is held on it. With the real
+    date this test failed every Saturday and Sunday: the made-up source only
+    has weekday bars, so on a weekend it had no bar for today to bring."""
+    today = date(2026, 12, 2)
+    clock = datetime(2026, 12, 2, 20, 0)          # 3pm in New York: the session is open
     start = today - timedelta(days=30)
-    cache.save_price_bars("AAPL", "yfinance", _source(lambda d: 100.0)("AAPL", start, today))
-    cache.save_price_bars("AAPL", "yfinance", [{"date": today, "open": 100.0, "high": 100.0,
-                                                "low": 100.0, "close": 100.0, "volume": 1}])
-    with patch(YF, side_effect=_source(lambda d: 104.0 if d == today else 100.0)):
-        price_history.refresh("AAPL", start, today)
+    with patch("engine.cache._utcnow", return_value=clock):
+        cache.save_price_bars("AAPL", "yfinance", _source(lambda d: 100.0)("AAPL", start, today))
+        cache.save_price_bars("AAPL", "yfinance", [{"date": today, "open": 100.0, "high": 100.0,
+                                                    "low": 100.0, "close": 100.0, "volume": 1}])
+        with patch(YF, side_effect=_source(lambda d: 104.0 if d == today else 100.0)):
+            price_history.refresh("AAPL", start, today)
     assert _stored("AAPL", today, today) == {today: 104.0}
     assert price_history.conflict("AAPL", "yfinance") is None
+
+
+def test_a_bar_saved_two_days_before_is_final_and_a_different_close_is_held_back():
+    """The other side of the same rule, on the same fixed Wednesday: once the
+    clock is two days past the bar, the stored close is evidence, and a fetch
+    that disagrees with it is not written over it."""
+    day = date(2026, 12, 2)
+    start = day - timedelta(days=30)
+    with patch("engine.cache._utcnow", return_value=datetime(2026, 12, 2, 20, 0)):
+        cache.save_price_bars("AAPL", "yfinance", _source(lambda d: 100.0)("AAPL", start, day))
+    with patch("engine.cache._utcnow", return_value=datetime(2026, 12, 4, 20, 0)):
+        cache.save_price_bars("AAPL", "yfinance", [{"date": day, "open": 100.0, "high": 100.0,
+                                                    "low": 100.0, "close": 100.0, "volume": 1}])
+        with patch(YF, side_effect=_source(lambda d: 104.0 if d == day else 100.0)):
+            price_history.refresh("AAPL", start, day)
+    assert _stored("AAPL", day, day) == {day: 100.0}
+    assert price_history.conflict("AAPL", "yfinance") is not None
 
 
 # --------------------------------------------------------------------------
