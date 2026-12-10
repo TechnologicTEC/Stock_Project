@@ -379,12 +379,21 @@ def get_spin_offs(tickers, start: date, end: date) -> list[dict]:
 
 def get_raw_close(ticker: str, day: date) -> float | None:
     """The UNADJUSTED close on `day`, or on the first session after it within a
-    week. None when there is no such bar (a symbol that never traded, say)."""
+    week. None when there is no such bar (a symbol that never traded, say).
+
+    The week ends no later than `RECENT_DATA_LAG_MINUTES` ago. For a day under a
+    week old it would otherwise end in the future, and Alpaca's free plan
+    refuses that window with a 403 (IP and SMDS, ex-date 7 Dec 2026, asked on
+    10 Dec): raised inside spinoffs.plan, it stopped every spin-off adjustment
+    that night. A day not yet old enough gets None without a call."""
     symbol = to_alpaca(ticker)
+    start = datetime.combine(day, datetime.min.time())
+    cutoff = datetime.now(timezone.utc).replace(tzinfo=None) - timedelta(minutes=RECENT_DATA_LAG_MINUTES)
+    end = min(datetime.combine(day + timedelta(days=7), datetime.min.time()), cutoff)
+    if end <= start:
+        return None
     req = StockBarsRequest(symbol_or_symbols=symbol, timeframe=TimeFrame.Day,
-                           start=datetime.combine(day, datetime.min.time()),
-                           end=datetime.combine(day + timedelta(days=7), datetime.min.time()),
-                           adjustment="raw")
+                           start=start, end=end, adjustment="raw")
     try:
         bars = _data_client().get_stock_bars(req)[symbol]
     except KeyError:
