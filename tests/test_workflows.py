@@ -83,6 +83,19 @@ def test_the_snapshot_is_given_only_the_database_role_and_its_own_token():
     assert re.search(r"^concurrency: snapshot-data$", code, re.MULTILINE)
 
 
+def test_a_hand_run_can_accept_a_smaller_count_without_a_token_on_the_pc():
+    """The "Run workflow" button takes `allow_smaller` (Tane, 10 Dec 2026) and the
+    job reads it as SNAPSHOT_ALLOW_SMALLER. Optional and blank by default, so the
+    timer's runs and the schedule's pass nothing."""
+    text = SNAPSHOT.read_text(encoding="utf-8")
+    block = re.search(r"^\s{6}allow_smaller:\n((?:\s{8}.*\n)+)", text, re.MULTILINE)
+    assert block, "workflow_dispatch has no allow_smaller input"
+    assert "required: false" in block.group(1) and 'default: ""' in block.group(1)
+    step = text.split("- name: Take the snapshot")[1]
+    assert "SNAPSHOT_ALLOW_SMALLER: ${{ inputs.allow_smaller }}" in step
+    assert step.index("SNAPSHOT_ALLOW_SMALLER") < step.index("run: python scripts/snapshot_data.py")
+
+
 def test_the_snapshot_installs_only_what_it_imports():
     wanted = {"sqlalchemy", "psycopg2-binary", "python-dotenv", "pyarrow", "huggingface_hub"}
     listed = {re.split(r"[<>=!~ ]", line.strip(), maxsplit=1)[0]
