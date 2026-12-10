@@ -164,7 +164,8 @@ def test_headlines_keep_their_web_address_and_a_later_run_holds_only_the_new_one
     store = snapshot.FolderStore(tmp_path)
     first = _take(store)
     assert first["headlines"] == {"saved": True, "after_id": None, "max_id": 6, "days_since_last_saved": None,
-                                  "rows_per_day": None}
+                                  "rows_per_day": None, "compared_with": None,
+                                  "note": "the first headlines file: nothing to compare with"}
     assert _table(store, "headlines/2026-12-06.parquet")[0] == {
         "id": 1, "ticker": "AAPL", "headline": "Headline 0", "source": "Reuters",
         "url": "https://example.test/story/0", "published_at": "2026-12-01T00:00:00", "sentiment_score": 0.25}
@@ -173,7 +174,8 @@ def test_headlines_keep_their_web_address_and_a_later_run_holds_only_the_new_one
     later = _take(store, now=datetime(2026, 12, 9, 15, 30))
     assert [r["id"] for r in _table(store, "headlines/2026-12-09.parquet")] == list(range(7, 15))
     assert later["headlines"] == {"saved": True, "after_id": 6, "max_id": 14, "days_since_last_saved": 3,
-                                  "rows_per_day": 8 / 3}
+                                  "rows_per_day": 8 / 3, "compared_with": None,
+                                  "note": "no earlier headlines file from a Wednesday run to compare with"}
     assert later["previous_run"] == "2026-12-06"
 
 
@@ -312,18 +314,92 @@ def test_a_real_drop_can_be_accepted_for_one_run_by_naming_the_thing(tmp_path):
     assert manifest["smaller_counts_accepted_for"] == ["profiles"]
 
 
-def test_headlines_are_compared_per_day_because_the_first_file_holds_the_whole_table(tmp_path):
+def test_headlines_are_counted_per_day_because_the_first_file_holds_the_whole_table(tmp_path):
     _seed(headlines=600)
     store = snapshot.FolderStore(tmp_path)
     _take(store)
     _add_headlines(90, start=600)                               # 30 a day over 3 days: far under 600, and fine
     second = _take(store, now=datetime(2026, 12, 9, 15, 30))
-    assert second["headlines"]["rows_per_day"] == 30 and second["complete"] is True
+    assert second["headlines"]["rows_per_day"] == 30 and second["complete"] is True and second["flagged"] == []
 
-    _add_headlines(40, start=690)                               # 10 a day over 4 days: a third of last time's rate
-    third = _take(store, now=datetime(2026, 12, 13, 15, 30))
-    assert third["skipped"] == [{"file": "headlines/2026-12-13.parquet",
-                                 "reason": "10.0 rows a day, under half of the last saved file's 30.0 (2026-12-09)"}]
+
+# Headlines arrive in a weekly burst (measured 10 Dec 2026): the two weekend
+# screens add ~26,000, the nightly warm-up ~1,000 a night. The Sunday run
+# catches the burst and the Wednesday run never does, so each run is compared
+# with the last one on its OWN weekday. A headlines file is always saved: a
+# refused one is lost once the nightly prune deletes its rows.
+SUN6, WED9, SUN13, WED16, SUN20 = (datetime(2026, 12, d, 15, 30) for d in (6, 9, 13, 16, 20))
+
+
+def _week_of_runs(store, *, sunday_20: int) -> dict:
+    """Snapshots on 6, 9, 13, 16 and 20 Dec: 100 headlines a day in a Sunday run's
+    window, 10 a day in a Wednesday's, and `sunday_20` headlines for 20 Dec."""
+    _seed(headlines=600)
+    runs = {"sun6": _take(store, now=SUN6)}
+    start = 600
+    for name, when, n in (("wed9", WED9, 30), ("sun13", SUN13, 400), ("wed16", WED16, 30), ("sun20", SUN20, sunday_20)):
+        _add_headlines(n, start=start)
+        start += n
+        runs[name] = _take(store, now=when)
+    return runs
+
+
+def test_a_normal_wednesday_is_compared_with_the_last_wednesday_and_does_not_go_red(tmp_path):
+    store = snapshot.FolderStore(tmp_path)
+    runs = _week_of_runs(store, sunday_20=400)
+    wed16 = runs["wed16"]
+    # 10 a day: a tenth of the Sunday before it, which the old check refused. Against the last Wednesday it is level.
+    assert wed16["headlines"]["rows_per_day"] == 10
+    assert wed16["headlines"]["compared_with"] == {"snapshot_date": "2026-12-09", "rows_per_day": 10}
+    assert wed16["flagged"] == [] and wed16["skipped"] == [] and wed16["complete"] is True
+    assert "headlines/2026-12-16.parquet" in store.list_files()
+
+
+def test_the_first_run_on_a_weekday_is_saved_and_says_there_was_nothing_to_compare_with(tmp_path):
+    store = snapshot.FolderStore(tmp_path)
+    runs = _week_of_runs(store, sunday_20=400)
+    assert runs["wed9"]["headlines"]["note"] == "no earlier headlines file from a Wednesday run to compare with"
+    # The 6 Dec file was the first: it holds the whole table and has no rate, so 13 Dec has no Sunday to go by.
+    assert runs["sun13"]["headlines"]["note"] == "no earlier headlines file from a Sunday run to compare with"
+    for name in ("wed9", "sun13"):
+        assert runs[name]["headlines"]["saved"] is True and runs[name]["headlines"]["compared_with"] is None
+        assert runs[name]["flagged"] == [] and runs[name]["complete"] is True
+
+
+def test_a_hand_run_on_another_weekday_is_saved_without_going_red(tmp_path):
+    store = snapshot.FolderStore(tmp_path)
+    _week_of_runs(store, sunday_20=400)
+    _add_headlines(5, start=1460)                                # a quiet Friday: 1 a day since 20 Dec
+    friday = _take(store, now=datetime(2026, 12, 25, 13, 0))
+    assert friday["headlines"]["saved"] is True and friday["headlines"]["rows_per_day"] == 1
+    assert friday["headlines"]["note"] == "no earlier headlines file from a Friday run to compare with"
+    assert friday["flagged"] == [] and friday["complete"] is True
+
+
+def test_a_broken_sunday_still_goes_red_but_its_headlines_are_saved(tmp_path):
+    store = snapshot.FolderStore(tmp_path)
+    runs = _week_of_runs(store, sunday_20=40)                    # 10 a day on a Sunday: the screens' news is missing
+    sun20 = runs["sun20"]
+    assert sun20["flagged"] == [{"file": "headlines/2026-12-20.parquet",
+                                 "reason": "10.0 rows a day, under half of the last Sunday file's 100.0 "
+                                           "(2026-12-13). The file was saved."}]
+    assert sun20["headlines"]["compared_with"] == {"snapshot_date": "2026-12-13", "rows_per_day": 100}
+    assert sun20["skipped"] == [] and sun20["complete"] is True
+    ids = [r["id"] for r in _table(store, "headlines/2026-12-20.parquet")]
+    assert (ids[0], ids[-1], len(ids)) == (1061, 1100, 40)
+    assert sun20["headlines"]["max_id"] == 1100                  # the next run starts after what was saved
+
+
+def test_a_low_count_can_be_accepted_for_one_run_and_the_run_is_not_red(tmp_path):
+    store = snapshot.FolderStore(tmp_path)
+    _week_of_runs(store, sunday_20=400)
+    _add_headlines(40, start=1460)
+    with db_session.get_engine().connect() as conn:
+        manifest = snapshot.take_snapshot(conn, store, now=datetime(2026, 12, 27, 15, 30), code_commit="x",
+                                          allow_smaller={"headlines"})
+    assert manifest["flagged"] == [] and manifest["headlines"]["saved"] is True
+    assert manifest["headlines"]["note"] == "a smaller count was accepted for this run"
+    assert manifest["smaller_counts_accepted_for"] == ["headlines"]
 
 
 def test_the_headlines_watermark_only_moves_when_a_headlines_file_is_saved(tmp_path):
@@ -335,7 +411,7 @@ def test_the_headlines_watermark_only_moves_when_a_headlines_file_is_saved(tmp_p
     second = _take(store, now=datetime(2026, 12, 9, 15, 30))
     assert second["skipped"] == [{"file": "headlines/2026-12-09.parquet", "reason": "0 rows"}]
     assert second["headlines"] == {"saved": False, "after_id": 6, "max_id": None, "days_since_last_saved": 3,
-                                   "rows_per_day": None}
+                                   "rows_per_day": None, "compared_with": None, "note": None}
     assert "headlines/2026-12-09.parquet" not in store.list_files()
 
     # 13 Dec: eight have arrived. The run starts after id 6, the last id that was SAVED, so none is lost,
@@ -344,25 +420,9 @@ def test_the_headlines_watermark_only_moves_when_a_headlines_file_is_saved(tmp_p
     third = _take(store, now=datetime(2026, 12, 13, 15, 30))
     assert [r["id"] for r in _table(store, "headlines/2026-12-13.parquet")] == list(range(7, 15))
     assert third["headlines"] == {"saved": True, "after_id": 6, "max_id": 14, "days_since_last_saved": 7,
-                                  "rows_per_day": 8 / 7}
+                                  "rows_per_day": 8 / 7, "compared_with": None,
+                                  "note": "no earlier headlines file from a Sunday run to compare with"}
     assert third["complete"] is True and third["previous_run"] == "2026-12-09"
-
-
-def test_headlines_skipped_for_a_low_rate_are_picked_up_by_the_next_run(tmp_path):
-    _seed(headlines=600)
-    store = snapshot.FolderStore(tmp_path)
-    _take(store)
-    _add_headlines(90, start=600)
-    _take(store, now=datetime(2026, 12, 9, 15, 30))             # saved: ids 601-690, 30 a day
-    _add_headlines(40, start=690)
-    skipped = _take(store, now=datetime(2026, 12, 13, 15, 30))  # 10 a day: skipped, ids 691-730 not saved
-    assert skipped["headlines"]["saved"] is False
-
-    _add_headlines(200, start=730)
-    later = _take(store, now=datetime(2026, 12, 16, 15, 30))    # 240 rows over the 7 days since 9 Dec: 34 a day
-    ids = [r["id"] for r in _table(store, "headlines/2026-12-16.parquet")]
-    assert (ids[0], ids[-1], len(ids)) == (691, 930, 240)
-    assert later["headlines"]["after_id"] == 690
 
 
 class _LossyStore(snapshot.FolderStore):
@@ -538,6 +598,40 @@ def test_a_second_run_on_a_day_that_was_not_complete_stays_red(job, tmp_path, mo
     assert job.main() == 1 and job.main() == 1
     out = capsys.readouterr().out
     assert "already taken" in out and out.count("NOT SAVED profiles/2026-12-06.parquet: 0 rows") == 2
+
+
+def _job_runs(job, monkeypatch, tmp_path, *, sunday_20: int) -> list[int]:
+    """The job run on 6, 9, 13, 16 and 20 Dec, as in _week_of_runs. Returns the exit codes."""
+    _seed(headlines=600)
+    monkeypatch.setenv("SNAPSHOT_FOLDER", str(tmp_path))
+    codes, start = [job.main()], 600
+    for when, n in ((WED9, 30), (SUN13, 400), (WED16, 30), (SUN20, sunday_20)):
+        _add_headlines(n, start=start)
+        start += n
+        monkeypatch.setattr(job, "utcnow", lambda when=when: when)
+        codes.append(job.main())
+    return codes
+
+
+def test_the_job_goes_red_for_a_broken_sunday_and_says_the_headlines_were_saved(job, tmp_path, monkeypatch, capsys):
+    assert _job_runs(job, monkeypatch, tmp_path, sunday_20=40) == [0, 0, 0, 0, 1]
+    out = capsys.readouterr().out.split("snapshot 2026-12-20")[1]
+    assert ("CHECK FAILED headlines/2026-12-20.parquet: 10.0 rows a day, under half of the last Sunday file's "
+            "100.0 (2026-12-13). The file was saved.") in out
+    assert "7 files written, read back and matched" in out
+    assert "SNAPSHOT FAILED: every file was saved, but 1 failed its check" in out
+    assert job.main() == 1                                       # a second run that day stays red
+    assert "CHECK FAILED headlines/2026-12-20.parquet" in capsys.readouterr().out
+
+
+def test_the_job_stays_green_on_a_normal_wednesday_and_prints_what_it_compared(job, tmp_path, monkeypatch, capsys):
+    assert _job_runs(job, monkeypatch, tmp_path, sunday_20=400) == [0, 0, 0, 0, 0]
+    out = capsys.readouterr().out
+    assert "headlines: no earlier headlines file from a Wednesday run to compare with" in out.split(
+        "snapshot 2026-12-09")[1].split("snapshot 2026-12-13")[0]
+    assert "headlines: 10.0 a day, against 10.0 in the last Wednesday file (2026-12-09)" in out.split(
+        "snapshot 2026-12-16")[1].split("snapshot 2026-12-20")[0]
+    assert "SNAPSHOT FAILED" not in out
 
 
 def test_the_job_passes_on_the_things_whose_smaller_count_is_accepted(job, tmp_path, monkeypatch):

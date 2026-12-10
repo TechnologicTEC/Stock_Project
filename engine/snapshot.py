@@ -31,6 +31,15 @@ The rules it keeps:
   the last SAVED file of that kind. A failed file is not written and the run is
   not complete, but the files that passed are written: one empty pull must not
   cost that week's leaderboards. The manifest lists every skipped file and why.
+- Headlines are the exception (10 Dec 2026). A headlines file with any rows is
+  always written, because the nightly prune deletes headlines about ten days
+  old and a file held back is lost for good. Its rate (rows a day since the
+  last saved headlines file) is compared with the last saved file from a run on
+  the SAME weekday, because headlines arrive in a weekly burst from the weekend
+  screens: the Sunday run catches it and the Wednesday run never does. Under
+  half of that rate, the file is still saved but listed in `flagged`, and the
+  job goes red. With no earlier file from that weekday, the manifest says so
+  and nothing is flagged.
 - Headlines are picked up from the last headlines file that was saved, so a
   skipped run loses none.
 - After writing, it reads every file back from the store and compares it with
@@ -368,6 +377,36 @@ class _History:
         return next((m for m in self if _file(thing, m["snapshot_date"]) in m["files"] and also(m)), None)
 
 
+WEEKDAYS = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
+
+
+def _check_headline_rate(rate: float | None, today: date, history: "_History", *,
+                         accepted: bool) -> tuple[dict | None, str | None, str | None]:
+    """Judge a SAVED headlines file's rate against the last saved one from a run
+    on the same weekday. Returns (compared_with, note, reason it failed or None).
+
+    Why the same weekday: headlines arrive in a weekly burst. The two weekend
+    screens add ~26,000; the nightly warm-up ~1,000 a night (measured 10 Dec
+    2026). The Sunday run catches the burst and the Wednesday run never does,
+    so a Wednesday measured against a Sunday always looked broken. Why saved
+    whatever the rate: the nightly prune deletes headlines about ten days old,
+    so a file held back is lost for good. A low rate still makes the run red."""
+    if rate is None:
+        return None, "the first headlines file: nothing to compare with", None
+    if accepted:
+        return None, "a smaller count was accepted for this run", None
+    day = WEEKDAYS[today.weekday()]
+    last = history.last_saved("headlines", lambda m: date.fromisoformat(m["snapshot_date"]).weekday() == today.weekday()
+                              and (m.get("headlines") or {}).get("rows_per_day"))
+    if last is None:
+        return None, f"no earlier headlines file from a {day} run to compare with", None
+    compared = {"snapshot_date": last["snapshot_date"], "rows_per_day": last["headlines"]["rows_per_day"]}
+    if rate >= MIN_SHARE_OF_LAST_RUN * compared["rows_per_day"]:
+        return compared, None, None
+    return compared, None, (f"{rate:.1f} rows a day, under half of the last {day} file's "
+                            f"{compared['rows_per_day']:.1f} ({compared['snapshot_date']}). The file was saved.")
+
+
 def take_snapshot(conn, store, *, now: datetime, code_commit: str | None,
                   allow_smaller: frozenset[str] | set[str] = frozenset()) -> dict:
     """Take the snapshot dated `now.date()` (UTC) and return its manifest.
@@ -380,6 +419,8 @@ def take_snapshot(conn, store, *, now: datetime, code_commit: str | None,
 
     A file that fails a check is left out and named in `manifest["skipped"]`
     with the reason; the rest are written and `manifest["complete"]` is False.
+    A headlines file is written whatever its rate; one under half of the last
+    same-weekday file's is named in `manifest["flagged"]` instead.
     Raises SnapshotError, having written no manifest, when the store itself
     cannot be trusted: a file read back differs, or one already there cannot be
     read.
@@ -448,16 +489,13 @@ def take_snapshot(conn, store, *, now: datetime, code_commit: str | None,
         if not count:
             skip(thing, "0 rows")
             continue
-        if thing == "headlines":
-            last_rate = last_headlines["headlines"]["rows_per_day"] if last_headlines else None
-            reason = too_small(per_day, last_headlines, last_rate, thing, "rows a day") if per_day is not None else None
-        else:
+        if thing != "headlines":                     # headlines are always saved; their check comes after
             last = history.last_saved(thing)
             reason = too_small(count, last, last["files"][_file(thing, last["snapshot_date"])]["rows"] if last else None,
                                thing)
-        if reason:
-            skip(thing, reason)
-            continue
+            if reason:
+                skip(thing, reason)
+                continue
         to_write[thing] = rows[thing]
 
     # ---- files: anything already there from a run that did not finish is kept, never overwritten
@@ -489,18 +527,23 @@ def take_snapshot(conn, store, *, now: datetime, code_commit: str | None,
     # now, and those must not be skipped.
     headlines_path = _file("headlines", today)
     headlines = {"saved": headlines_path in files, "after_id": after_id, "max_id": None,
-                 "days_since_last_saved": days, "rows_per_day": None}
+                 "days_since_last_saved": days, "rows_per_day": None, "compared_with": None, "note": None}
+    flagged: list[dict] = []
     if headlines["saved"]:
         headlines["max_id"], headlines["rows_per_day"] = max(r["id"] for r in rows["headlines"]), per_day
         if headlines_path in kept:
             stored = _table(store.read(headlines_path))
             headlines["max_id"] = max(stored.column("id").to_pylist())
             headlines["rows_per_day"] = stored.num_rows / days if days else None
+        headlines["compared_with"], headlines["note"], reason = _check_headline_rate(
+            headlines["rows_per_day"], today, history, accepted="headlines" in allow_smaller)
+        if reason:
+            flagged.append({"file": headlines_path, "reason": reason})
 
     manifest = {
         "snapshot_date": today.isoformat(), "taken_at_utc": now.isoformat(timespec="seconds"),
         "snapshot_code_commit": code_commit, "previous_run": newest["snapshot_date"] if newest else None,
-        "complete": not skipped, "skipped": skipped,
+        "complete": not skipped, "skipped": skipped, "flagged": flagged,
         "leaderboards": good_boards, "members": {uni: len(universe.tickers(uni)) for uni in universe.UNIVERSES},
         "headlines": headlines,
         "coverage": {"fundamentals": fundamentals_coverage, "recommendations": reco_coverage,

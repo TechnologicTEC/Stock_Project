@@ -42,6 +42,13 @@ list changes the database, the bots, or the site.
       picked up from the last headlines file that was saved, so a skipped run
       loses none. The "under half" check compares with the last saved file of
       that kind.
+- [x] **Decided by Tane (10 Dec): headlines are always saved, and judged
+      against the same weekday.** A refused headlines file was lost once the
+      prune deleted its rows, and a Wednesday run was being measured against a
+      Sunday's weekly burst. A rate under half of the last same-weekday file's
+      still makes the run red (CHECK FAILED); the first run on a weekday says
+      it had nothing to compare with and is not red. A hand run can pass
+      `allow_smaller` from the "Run workflow" button.
 - [x] **The job checks who it is before it reads anything.** It stops unless
       it is connected as `copilot_app`, that role cannot bypass row-level
       security, and the database has made the transaction read-only. Checked
@@ -277,6 +284,8 @@ next run tries the skipped file again.
 | `NOT SAVED leaderboard/... (<index>): N of M names, under 90%` | That index's weekend screen was incomplete. The other index is still saved | Fix the screen; the Wednesday run tries again |
 | `NOT SAVED leaderboard/... (<index>): no leaderboard in the database` | That index has no stored ranking | Run its screen |
 | `NOT SAVED <file>: N rows, under half of the last saved file's M (<date>)` | A read is much smaller than the last one saved | Check whether the data really shrank. If it did, see below |
+| `CHECK FAILED headlines/...: N rows a day, under half of the last <weekday> file's M (<date>). The file was saved.` | Far fewer headlines than the last run on the same weekday. Nothing is lost: the file was saved | Look at the job that adds headlines (the weekend screens for a Sunday run, the nightly warm-up for a Wednesday run). If the level has really fallen, see below |
+| `headlines: no earlier headlines file from a <weekday> run to compare with` | The first saved run on that weekday (a hand run, or a backup run that crossed midnight UTC). Not a failure | Nothing |
 | `connected as <role>, not as copilot_app` | The job was given the wrong database address | Check the `APP_DATABASE_URL` secret. Nothing was read |
 | `the transaction is not read-only` | The database did not make the transaction read-only | Do not work around it. Nothing was read |
 | `read back differs from what was written` | The store did not keep what was sent | Run it again; if it repeats, check Hugging Face |
@@ -286,10 +295,20 @@ next run tries the skipped file again.
 A leaderboard lasts a week and a headline about ten days, so one failed run
 loses nothing. Two in a row can.
 
+**Headlines are judged against the same weekday** (since 10 Dec 2026). The two
+weekend screens add about 26,000 headlines; the nightly warm-up about 1,000 a
+night. The Sunday run catches the screens and the Wednesday run never does, so
+a Wednesday measured against a Sunday always looked broken (9 and 10 Dec 2026:
+752 and 815 a day against 9,439). A headlines file with any rows is now always
+saved, since the nightly prune deletes what is not; a low rate only makes the
+run red.
+
 **If a count has really fallen.** The "under half" check keeps comparing with
 the last file that was saved, so it keeps failing until a person accepts the
-new level. To accept it for one run, name the thing. From the PC, with the
-write token set as in step 4:
+new level. To accept it for one run, name the thing. On GitHub: Actions,
+"Snapshot (keep what gets overwritten)", "Run workflow", and type the name in
+`allow_smaller` (or `gh workflow run snapshot-data.yml -R TechnologicTEC/Stock_Project -f allow_smaller=profiles`).
+Or from the PC, with the write token set as in step 4:
 
 ```powershell
 $env:SNAPSHOT_ALLOW_SMALLER = "profiles"

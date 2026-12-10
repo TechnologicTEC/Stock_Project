@@ -22,13 +22,19 @@ Where it writes, from the environment:
 A file that fails a check (empty, a leaderboard under 90% of its index, a count
 under half of the last saved file's) is not written, but the files that passed
 are. The run is then red: the log names each file that was not saved and why,
-and so does the manifest. If a count has really fallen and should be accepted,
-run once with SNAPSHOT_ALLOW_SMALLER set to the thing's name, for example
-`SNAPSHOT_ALLOW_SMALLER=profiles` (several: comma separated).
+and so does the manifest. Headlines are the exception: a headlines file with
+any rows is always written, because the nightly prune deletes what is not
+saved. Its rate is checked against the last run on the same weekday (Sunday
+with Sunday, Wednesday with Wednesday), and a rate under half of that makes the
+run red with a CHECK FAILED line. If a count has really fallen and should be
+accepted, run once with SNAPSHOT_ALLOW_SMALLER set to the thing's name, for
+example `SNAPSHOT_ALLOW_SMALLER=profiles` (several: comma separated). On GitHub
+the "Run workflow" button takes it as the `allow_smaller` input.
 
-Exit code: 0 when every file was written and read back (or the day was already
-done in full), 1 when any file was not saved or the snapshot could not be taken,
-2 when it was not told where to write.
+Exit code: 0 when every file was written and read back and passed its checks
+(or the day was already done that way), 1 when any file was not saved, a saved
+file failed its check, or the snapshot could not be taken, 2 when it was not
+told where to write.
 
 Run:
     DATABASE_URL=<copilot_app pooler URL> SNAPSHOT_FOLDER=./snapshots python scripts/snapshot_data.py
@@ -38,6 +44,7 @@ from __future__ import annotations
 import os
 import sys
 import traceback
+from datetime import date
 
 sys.path.insert(0, ".")  # runnable from repo root
 
@@ -93,6 +100,13 @@ def main() -> int:
               f"{board['generated_at']}, scored by commit {board['code_commit'] or 'not recorded'}", flush=True)
     news = manifest["headlines"]
     print(f"  headlines after id {news['after_id']} up to {news['max_id']}", flush=True)
+    if news.get("note"):
+        print(f"  headlines: {news['note']}", flush=True)
+    elif news.get("compared_with"):
+        was = news["compared_with"]
+        weekday = snapshot.WEEKDAYS[date.fromisoformat(day).weekday()]
+        print(f"  headlines: {news['rows_per_day']:.1f} a day, against {was['rows_per_day']:.1f} in the last "
+              f"{weekday} file ({was['snapshot_date']})", flush=True)
     for thing, counts in (manifest.get("coverage") or {}).items():
         if counts["left_out"]:
             shown = ", ".join(counts["left_out"][:20])
@@ -103,6 +117,9 @@ def main() -> int:
     for entry in skipped:
         part = f" ({entry['part']})" if entry.get("part") else ""
         print(f"  NOT SAVED {entry['file']}{part}: {entry['reason']}", flush=True)
+    flagged = manifest.get("flagged") or []
+    for entry in flagged:
+        print(f"  CHECK FAILED {entry['file']}: {entry['reason']}", flush=True)
     if not manifest.get("already_done"):
         print(f"{len(manifest['files'])} files written, read back and matched. Manifest: runs/{day}.json", flush=True)
     if skipped:
@@ -110,6 +127,10 @@ def main() -> int:
         print(f"SNAPSHOT FAILED: {short} of {len(snapshot.THINGS)} files {'was' if short == 1 else 'were'} not saved"
               f"{', or not in full' if any(entry.get('part') for entry in skipped) else ''}. "
               "What passed was written. The next run tries the rest again.", flush=True)
+        return 1
+    if flagged:
+        print(f"SNAPSHOT FAILED: every file was saved, but {len(flagged)} failed its check (CHECK FAILED above). "
+              "Look at the job that fills it.", flush=True)
         return 1
     return 0
 
