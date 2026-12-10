@@ -246,6 +246,65 @@ def test_a_window_entirely_inside_the_delay_returns_nothing_rather_than_erroring
 
 
 # --------------------------------------------------------------------------
+# get_raw_close: the parent's and the new company's close on a spin-off's
+# ex-date. It asks for a week from that day so a holiday still finds the next
+# session. For an ex-date under a week old that window ends in the future, and
+# on 10 Dec 2026 Alpaca answered 403 "subscription does not permit querying
+# recent SIP data" for IP and SMDS (ex-date 7 Dec). Raised inside
+# spinoffs.plan, that would stop every spin-off adjustment that night.
+# --------------------------------------------------------------------------
+
+class _SipClient:
+    """Behaves as Alpaca's free plan was measured to: a window reaching into the
+    last 15 minutes is refused, and otherwise only bars inside the window come back."""
+
+    def __init__(self, sessions):
+        self.sessions, self.requests = sessions, []
+
+    def get_stock_bars(self, req):
+        from alpaca.common.exceptions import APIError
+
+        self.requests.append(req)
+        if req.end > datetime.now(timezone.utc).replace(tzinfo=None) - timedelta(minutes=15):
+            raise APIError('{"message":"subscription does not permit querying recent SIP data"}')
+        bars = []
+        for d in self.sessions:
+            if req.start.date() <= d and datetime.combine(d, datetime.min.time()) < req.end:
+                bar = _Bar(d)
+                bar.close = 30.0 + d.day / 100                    # a close that says which day it is
+                bars.append(bar)
+        return {req.symbol_or_symbols: bars} if bars else {}
+
+
+def test_a_close_on_a_recent_ex_date_is_read_without_asking_for_recent_data():
+    today = datetime.now(timezone.utc).date()
+    ex = today - timedelta(days=3)
+    client = _SipClient([ex, ex + timedelta(days=1)])
+    with patch.object(alpaca_client, "_data_client", return_value=client):
+        close = alpaca_client.get_raw_close("IP", ex)
+    assert close == 30.0 + ex.day / 100
+    req = client.requests[0]
+    assert req.end <= datetime.now(timezone.utc).replace(tzinfo=None) - timedelta(
+        minutes=alpaca_client.RECENT_DATA_LAG_MINUTES - 1)
+    assert req.adjustment.value == "raw"
+
+
+def test_a_close_more_than_a_week_old_still_looks_a_week_ahead_for_the_next_session():
+    ex = date(2025, 12, 25)                                       # Christmas Day: the next session is the 26th
+    client = _SipClient([date(2025, 12, 24), date(2025, 12, 26)])
+    with patch.object(alpaca_client, "_data_client", return_value=client):
+        assert alpaca_client.get_raw_close("IP", ex) == 30.26
+    assert client.requests[0].end == datetime(2026, 1, 1)
+
+
+def test_a_close_for_a_day_not_yet_old_enough_is_none_and_alpaca_is_not_asked():
+    tomorrow = datetime.now(timezone.utc).date() + timedelta(days=1)
+    with patch.object(alpaca_client, "_data_client") as client:
+        assert alpaca_client.get_raw_close("IP", tomorrow) is None
+    client.assert_not_called()
+
+
+# --------------------------------------------------------------------------
 # The paper-endpoint rail. paper=True is hardcoded, so this can only pass today
 # — which is the point: it is what stops a future refactor, config change or SDK
 # default from quietly pointing the manual Paper Trading page at real money. The
