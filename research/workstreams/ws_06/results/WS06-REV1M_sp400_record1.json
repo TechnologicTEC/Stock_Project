@@ -1,0 +1,20 @@
+{
+  "what_it_is": "the record of a new feature's run, written by the harness before any figure is computed (Tane, 20 Dec 2026, his ruling 2a on report 01c: \"evaluate records the run before any figure is computed ... A run that stops partway counts as a run.\")",
+  "entry": "WS06-REV1M",
+  "index": "sp400",
+  "run": 1,
+  "commit": "2a5f91ffc104e5482f34f873d79f97e6f38198b9",
+  "registered": {
+    "id": "WS06-REV1M",
+    "file": "ws_06.yaml",
+    "block": "questions",
+    "status": "pre-registered",
+    "tier": "A",
+    "predicted_sign": 1,
+    "noise_seed": 6000101,
+    "harness_check": false,
+    "commit": "2a5f91ffc104e5482f34f873d79f97e6f38198b9"
+  },
+  "report": "research/workstreams/ws_06/results/WS06-REV1M_sp400.json",
+  "started_utc": "2026-12-22T22:44:18+00:00"
+}
