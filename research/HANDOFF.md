@@ -336,4 +336,8 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 - The number check of report 01
   (`research/workstreams/phase-1/check_report_numbers.py`): 239 checks, 0
   failed.
-- No workflow runs the tests on a push. Item 17 of the Phase 4 list.
+- **GitHub runs the whole suite on Linux**, on every pull request and on every
+  push to `main` (`.github/workflows/tests.yml`; item 17 of the Phase 4 list,
+  built early). It installs the newest versions the requirements files allow,
+  so it can fail on a package's new version when nothing here changed. The
+  hook on this PC is still the check at each commit.

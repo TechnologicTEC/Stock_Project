@@ -112,14 +112,28 @@ def test_the_workflow_file_is_read_from_the_ref():
 
 
 # --------------------------------------------------------------------------
-# The workflow files: every one is gated and titles its timer runs.
+# The workflow files: every scheduled one is gated and titles its timer runs.
 # --------------------------------------------------------------------------
 
 def _wf(path):
     return yaml.safe_load(path.read_text(encoding="utf-8"))
 
 
-@pytest.mark.parametrize("path", WORKFLOWS, ids=lambda p: p.name)
+def _on(path):
+    wf = _wf(path)
+    return wf.get(True) or wf.get("on")               # PyYAML reads `on:` as True
+
+
+SCHEDULED = [path for path in WORKFLOWS if "schedule" in _on(path)]
+
+
+def test_every_workflow_is_a_scheduled_job_but_the_test_run():
+    """A new workflow is held to the gate below unless it is named here."""
+    assert [path.name for path in WORKFLOWS if path not in SCHEDULED] == ["tests.yml"]
+    assert len(SCHEDULED) == 6
+
+
+@pytest.mark.parametrize("path", SCHEDULED, ids=lambda p: p.name)
 def test_every_job_waits_for_the_gate(path):
     jobs = _wf(path)["jobs"]
     assert "gate" in jobs
@@ -131,13 +145,11 @@ def test_every_job_waits_for_the_gate(path):
             assert job.get("if") == "needs.gate.outputs.go == 'true'", name
 
 
-@pytest.mark.parametrize("path", WORKFLOWS, ids=lambda p: p.name)
+@pytest.mark.parametrize("path", SCHEDULED, ids=lambda p: p.name)
 def test_every_workflow_takes_a_slot_and_titles_a_timer_run_by_it(path):
     """The guard finds a timer run by its title, "<anything> (timer <cron>)"."""
-    wf = _wf(path)
-    on = wf.get(True) or wf.get("on")                  # PyYAML reads `on:` as True
-    assert "slot" in on["workflow_dispatch"]["inputs"]
-    title = wf["run-name"]
+    assert "slot" in _on(path)["workflow_dispatch"]["inputs"]
+    title = _wf(path)["run-name"]
     assert "(timer {" in title and "inputs.slot" in title
 
 

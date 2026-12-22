@@ -2104,7 +2104,10 @@ phase_4_list:
     tests. At the Phase 1 merge a fresh clone stood in for it. What it would
     need, from that clone: requirements.txt, requirements-dev.txt,
     research/requirements.txt, and youtube_transcript_api, which only the
-    creator job's own requirements hold.
+    creator job's own requirements hold. BUILT 22 DEC 2026, AHEAD OF PHASE 4,
+    ON HIS WORD OF THAT EVENING (branch lead/pull-requests):
+    .github/workflows/tests.yml, on every pull request and on a push to main.
+    Nothing of this item is left for Phase 4.
 not_a_result:
   sp400_91_day_total_return_t_2_12: >
     The S&P 400 91-day total-return composite, +0.0400 (t 2.12), is one of

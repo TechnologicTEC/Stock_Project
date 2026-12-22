@@ -1,0 +1,56 @@
+name: Tests
+
+# The whole suite, on every pull request and on every push to main (Tane, 22 Dec
+# 2026). Until then nothing ran it but the hook on one PC, and that runs the
+# research tests alone.
+#
+# On a pull request GitHub checks out the branch as it would be once merged, so
+# the result is about main after the merge, not about the branch by itself.
+#
+# It runs whatever code the pull request holds, so it is given nothing to lose:
+# no secret, no database address, and a token that can only read this public
+# repository and is not left behind in the checkout. The tests need none: every
+# outside call is mocked and the database is in memory. The 15 Postgres tests
+# want an address (TEST_POSTGRES_URL) and are skipped here.
+#
+# Not a scheduled job: no cron line, so no Supabase timer and no gate
+# (tests/test_github_timer.py names it as the one exception).
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# A newer push to the same pull request replaces a run still going. Every push
+# to main has a group of its own, so each is tested to the end.
+concurrency:
+  group: tests-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  suite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0               # the lab reads its own history: when a registry entry was first added
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"       # the live site's (Dockerfile)
+          cache: pip
+          cache-dependency-path: |
+            requirements*.txt
+            research/requirements.txt
+      # CPU-only torch, before requirements so its torch>=2.0 line is satisfied.
+      - run: bash scripts/retry.sh pip install torch --index-url https://download.pytorch.org/whl/cpu
+      # requirements-signals.txt for youtube-transcript-api, which no other file holds.
+      - run: bash scripts/retry.sh pip install -r requirements.txt -r requirements-dev.txt -r research/requirements.txt -r requirements-signals.txt
+      # A failure on a day nobody changed anything is often a new version of a package: this says which are in.
+      - run: pip list
+      # Four workers: the runner has four processors, and on eight one web page test ran past its own limit.
+      - run: python -m pytest -q -n 4 -rfE
