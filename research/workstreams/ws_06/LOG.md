@@ -27,3 +27,40 @@
 
 **Waiting on Tane**
 - His word on the list, and on WS06-REV1M as the first entry.
+
+## 2026-12-23 · Part 2: WS06-REV1M, one-month reversal, on both indexes: not shown (11:20am to 11:52am NZ, from the clock)
+
+**Decided by Tane**
+- The 13 as `CANDIDATES.md` defines them, all run whatever the first ones show;
+  WS06-REV1M first, tier A. His other rulings are at the top of that file.
+
+**Done**, by the `evaluate-factor` skill, each committed before the next
+- `ba74e11` the entry, before any result. The hook: 2,439 passed, 3 skipped.
+- `be77f46` the feature, its 11 tests (his three cases among them: a split
+  inside the month, a newest close that is too old, a name that joined the
+  index that month) and its run script. The tests failed on an empty stub
+  first. 2,450 passed, 3 skipped.
+- `2a5f91f` the S&P 500's run, from `be77f46`: about 6 and a half minutes.
+- `f551a0c` the S&P 400's run, from `2a5f91f`: about 5 and a half minutes.
+- The commit that holds this line: the result in the entry, the hand-over.
+
+**The result, in the reports' words**
+- S&P 500: "not shown". Mean rank IC +0.0152, t 0.85, 99 months; bars 1.98 and
+  2.26. The predicted sign: discovery yes, validation no. The incremental IC in
+  the predicted direction: yes.
+- S&P 400: "on the predicted side: yes". Mean rank IC +0.0052.
+- Neither is stamped. Both ran on the pinned engine, from a clean copy.
+- It does not meet Section 6.4's rules for promotion.
+
+**Checked before the run, on closes only**: on four S&P 500 months the feature
+gives exactly what the definition the list was committed with gives (500 values
+in March 2016 and in September 2020; none in January and February 2016), and
+Apple's split of 31 August 2020 is not read as a fall.
+
+**Went wrong**
+- One new test first failed on its own made-up data: a ruling with no event in
+  the price file. The lab refused it, rightly. The made-up file was mended.
+
+**Waiting on Tane**
+- His reading of both reports, and the lead's rulings on the 18 places in
+  `HANDOFF.md`.
