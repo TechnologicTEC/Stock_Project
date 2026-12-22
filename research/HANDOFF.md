@@ -107,7 +107,9 @@ follows from its figures). Its entry is in `registry/phase-1.yaml`
 `tests/research/test_known_null_4.py`, and its six files in
 `research/workstreams/phase-1/results/`. Yours go in the `ws_XX` folders. A run
 took under five minutes in each index. **Where the skill's words and the code
-part**, seen while it was run:
+part**, seen while it was run (Tane rules on all eight places of
+`CHANGELOG.md`, 22 Dec, "RUN 2", together, once WS-06's first entry is done:
+his word, 23 Dec):
 
 - The skill does not say to set `RESEARCH_DATA_ROOT`; `RULES.md` does. Without
   it a run in a worktree stops at once with `DataMissingError`.

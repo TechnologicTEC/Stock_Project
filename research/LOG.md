@@ -1727,3 +1727,39 @@ written before it.
 
 **Blockers**
 - None.
+
+## 2026-12-23 · Lead · THE TEST RUN ON MAIN: pull request 2 merged; its own run passed on Linux and main's failed on a script loaded as a test; pytest now looks in `tests/` only (from 10:04am NZ, from the clock)
+
+**Pull request 2 was merged on 23 Dec 2026** (`5eb6cc4`). Its run on Linux:
+4,373 passed, 15 skipped. The run on `main` that followed, of the same code:
+4,373 passed, 15 skipped, 2 errors.
+
+**Decided by Tane**
+- The fix and the line in `RULES.md`, on one branch. The Phase 0 script is a
+  record: not renamed, not edited.
+- The eight places where the skill and the code differ wait until WS-06's
+  first entry is done. He rules on them all together then.
+
+**Done** (branch `lead/pytest-folder`; commit)
+- `3b64a56` `testpaths = tests` in `pytest.ini`, with a test. pytest loads any
+  file named `*_test.py`, so it loaded `workstreams/ws-00/s1_split_test.py`,
+  which makes a database when it is loaded, and two of the four workers made
+  it at once.
+- The commit that holds this line: `RULES.md` no longer says that `CLAUDE.md`
+  carries the lock; the hand-over names his ruling on the eight places.
+
+**Numbers**
+- Files pytest loads: 184 before, 183 after; the script is the one that went,
+  and it holds no test. Tests collected: the same 4,388, and the new one.
+- `python -m pytest -q` in a new clone at `3b64a56`: 4,374 passed, 15 skipped,
+  0 failed. No database before it, none after.
+
+**Went wrong**
+- The lead's checks of the workflow all named `tests/`, and the workflow does
+  not: the command it runs was never tried as written before it was pushed.
+
+**Waiting on Tane**
+- His push, the pull request and its merge. Then WS-06, his to start.
+
+**Blockers**
+- None.

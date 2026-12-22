@@ -52,9 +52,9 @@ and `research/PROGRAM.md` differ, ask. Moved here from the starter prompts on
 
 - **The lock on 2016-2021 lifted on 10 Dec 2026, with `WS00-H2016`'s result
   recorded** (Tane, 10 Dec 2026; registry `ws-00.yaml`). Returns and scores
-  dated before 1 September 2021 may now be computed and read on this branch;
-  the lab's returns function hands them out. `CLAUDE.md` on `main` still
-  carries the lock's words: they change at the merge, not before (his word).
+  dated before 1 September 2021 may now be computed and read;
+  the lab's returns function hands them out. `CLAUDE.md` says the same, since
+  the Phase 1 merge (22 Dec 2026).
 - **The lockbox stays locked until Phase 3**: no new feature gets a return
   entered in a month from June 2024 on. The lab's returns function refuses
   one.

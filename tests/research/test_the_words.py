@@ -152,6 +152,13 @@ def test_the_phase_4_list_and_the_hand_over_count_the_same():
     assert f"so the list holds {len(items)}" in _words("research/reports/01-factor-lab.md")
 
 
+def test_the_rules_and_the_projects_own_file_say_the_same_of_the_lock():
+    """RULES.md said until 23 Dec 2026 that CLAUDE.md on main still carried the lock: untrue since the Phase 1 merge."""
+    text = _words(RULES)
+    assert "still carries the lock's words" not in text and "`CLAUDE.md` says the same" in text
+    assert "the lock on 2016-2021 is lifted; the lockbox is not" in _words("CLAUDE.md")
+
+
 def test_the_limits_file_says_the_rules_set_the_limits():
     """4.14: its own figures are the providers' and Phase 0's."""
     top = _words(LIMITS)[:900]
