@@ -45,7 +45,10 @@ under a local tag that is never pushed: do not look for them.
    lists: `research/lab/features/ws_XX/`, `research/workstreams/ws_XX/`,
    `research/registry/ws_XX.yaml`, `research/findings/ws_XX.md`,
    `tests/research/ws_XX/`, and a request in `research/requests/`. Write
-   nowhere else. Do not push.
+   nowhere else. Do not push: when a piece of work is finished and the lead
+   has checked it, Tane pushes the branch, opens its pull request and merges
+   it with a merge commit. Every commit on your branch becomes public that
+   way (`RULES.md`, "Where the work happens", says what none may hold).
 6. WS-06 runs alone until its first entry has run on both indexes and Tane has
    seen it. After that, at most two workstream sessions run at once.
 
@@ -134,8 +137,8 @@ What stops you, and what to do:
 | A report stamped "suspect" (a mean IC of 0.10 or more) | Treat it as a bug. Commit the files, write "suspect: with the lead", and STOP. The other index is not run until Tane rules |
 
 **How the lead's word reaches you** (a run again, a stamp cleared): the lead
-commits a dated line in `phase-1.yaml` to `phase-4.yaml` on `main`, and you
-merge `main` into your branch. After a stamp is cleared the entry goes back to
+writes a dated line in `phase-1.yaml` to `phase-4.yaml`, it reaches `main` by
+pull request, and you merge `main` into your branch. After a stamp is cleared the entry goes back to
 "pre-registered" with the result "not run in the sp400; the sp500 run, stamped
 and cleared".
 
@@ -262,8 +265,9 @@ trick is a known limit; the red team and the lockbox hold against that")
 ## For the lead
 
 **A run again** (his choice A, 14 Dec) and **a stamp cleared** (22 Dec) are
-blocks in a lead's file. `phase-2.yaml` does not exist yet: make it, committed
-on `main`, with the first of them.
+blocks in a lead's file. `phase-2.yaml` does not exist yet: make it
+with the first of them, on a branch of the lead's own. It reaches `main` by
+pull request, which is Tane's to merge.
 
 ```
 runs_again_20_dec_2026:
@@ -294,9 +298,12 @@ fresh worktree), `gate1_baseline_compare.py`, and `engine_change_reach.py` with
 `engine_change_reach_links.py`, which say whether the lab reaches what changed.
 Each writes a new result file and never over an old one.
 
-**At a workstream's merge**: check that its branch changes nothing outside
-Section 9's list, `research/lab/` and the lead's registry files above all; add
-one line to `LOG.md`; move its literature notes to `research/literature/`.
+**At a workstream's merge**: before Tane pushes its branch, check that it
+changes nothing outside Section 9's list, `research/lab/` and the lead's
+registry files above all, and that none of its commits or commit messages
+holds what `RULES.md` keeps out of them. Then give him the push command and
+the pull request's title and description. Also: one line in `LOG.md`, and its
+literature notes moved to `research/literature/`.
 
 **The lists**: Phase 4 holds 17 items (`registry/ws-00.yaml`, `phase_4_list`),
 Phase 3 holds 4 (`phase_3_list`: the one lockbox run needs a code change

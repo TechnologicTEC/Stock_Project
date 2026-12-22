@@ -101,6 +101,38 @@ def test_a_workstream_is_told_to_request_data_and_never_to_pull_it():
     assert (REPO / SKILL).is_file()
 
 
+LIVE = (RULES, PROGRAM, SKILL, "research/HANDOFF.md", "CLAUDE.md")
+
+
+def test_work_reaches_main_by_pull_request_and_a_merge_commit():
+    """His word of 22 Dec 2026, after the Phase 1 merge: from Phase 2 on, one pull request a finished piece, never squashed."""
+    for document in (RULES, PROGRAM, "CLAUDE.md"):
+        assert "work reaches `main` by pull request, merged with a merge commit, never squashed" in _words(document), document
+    text = _words(RULES)
+    assert "One pull request for each finished piece of work" in text
+    assert "Tane does every push, opens every pull request and merges it" in text
+
+
+def test_no_live_document_still_says_the_old_way():
+    """What the word of 22 Dec replaced: no pull requests, a squash at the merge, the lead merging or committing on main."""
+    for document in LIVE:
+        text = _words(document)
+        for old in ("No pull requests", "no pull requests", "is squashed at merge", "Nothing goes to `main`", "the lead merges",
+                    "and all merges", "lead commits it on", "commits it on main", "committed on main", "committed on `main`",
+                    "commits a dated line in"):
+            assert old not in text, f"{document}: {old}"
+
+
+def test_the_rules_say_every_commit_becomes_public():
+    """His rule of 22 Dec 2026. The rules for research and the project's own file both hold it."""
+    for document in (RULES, "CLAUDE.md"):
+        text = _words(document)
+        assert "very commit on a branch becomes public" in text, document
+        for thing in ("email", "a path on this PC", "usage figures", "a session id", "anything per account"):
+            assert thing in text, f"{document}: {thing}"
+        assert "Removing it in a later commit is not enough: stop and tell Tane before any push" in text, document
+
+
 def test_the_limits_file_says_the_rules_set_the_limits():
     """4.14: its own figures are the providers' and Phase 0's."""
     top = _words(LIMITS)[:900]

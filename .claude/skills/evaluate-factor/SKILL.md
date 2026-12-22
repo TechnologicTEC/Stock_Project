@@ -141,7 +141,7 @@ disagree, stop and ask Tane.
    from its record, so one that stops partway counts: commit its record and
    tell the lead. A run again is made only on the lead's recorded word, a
    runs_again line in one of the lead's files, phase-1.yaml to phase-4.yaml.
-   The lead commits it on main, and you merge main into your branch. First
+   It reaches main by pull request, and you merge main into your branch. First
    rename both files of the earlier report, the .json and the .md (_run1),
    and commit that; after a run that stopped partway there is no report to
    rename, and the line names its record. A result is never written over.
@@ -172,8 +172,8 @@ disagree, stop and ask Tane.
     the run's files. The entry reads "suspect: with the lead", with the
     result in step 13's words and that report's path; the registry check
     names the report under any other status. The lead clears it in a
-    clears_<date> line of phase-1.yaml to phase-4.yaml, committed on main,
-    and you merge main into your branch. Then the entry goes back to
+    clears_<date> line of phase-1.yaml to phase-4.yaml. It reaches main by
+    pull request, and you merge main into your branch. Then the entry goes back to
     "pre-registered" with the result "not run in the sp400; the sp500 run,
     stamped and cleared" (the check asks that a pre-registered entry's
     result start with "not run"), the second index is run, and step 13
