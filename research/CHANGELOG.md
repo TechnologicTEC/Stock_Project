@@ -9996,3 +9996,65 @@ rule.
 `phase-1.yaml`, `gate_1`; Section 6's opening line in `PROGRAM.md` says it is
 frozen; `HANDOFF.md` holds the gate, the rule that WS-06 runs alone, and
 P1-KNOWN-NULL-4 as a worked example.
+
+## 2026-12-22 (PULL REQUESTS, from 8:39pm: his word on how work reaches `main` from Phase 2 on)
+
+Branch `lead/pull-requests`, from GitHub's `main` (`948d1f5`). **His words:**
+
+> From Phase 2 on, work reaches main by pull request, merged with a merge
+> commit, never squashed. One pull request for each finished piece of work.
+> This replaces "no pull requests" in RULES.md and PROGRAM.md Section 9A. I do
+> every push, open every pull request and merge it. Section 6 is not touched.
+
+> Add this rule: every commit on a branch becomes public, so no commit or
+> commit message holds my email, a path on this PC, usage figures, a session
+> id or anything per account. Removing it in a later commit is not enough:
+> stop and tell me before any push.
+
+**Changed**
+- `RULES.md`: "Where the work happens" opens with both rules in place of Phase
+  1's bullet (its archive tags are kept, as history); the workstream's "nothing
+  of it goes to `main`: the lead merges"; how the lead's word reaches a
+  workstream, which was a commit on `main` and is now a pull request too.
+- `PROGRAM.md`: Section 9 (the lead checks every branch, Tane merges) and 9A
+  (the GitHub tools stay off: he opens and merges himself). Section 6 names
+  neither `main` nor a merge, and is not touched.
+- `HANDOFF.md`, `CLAUDE.md`, and two sentences of the `evaluate-factor` skill
+  (steps 7 and 11) with the approved text the skill is held to
+  (`plans/evaluate-factor-skill-draft.md`). He has not seen those two beside
+  the old ones: they are his to strike.
+- Three tests in `tests/research/test_the_words.py`, seen to fail first.
+
+**Not changed.** Records of what was done then: the logs, the reports, the
+plans, the registry's `squash_at_merge` (it is Phase 1's). Prompt 11.2 says
+"Do not push", which still holds.
+
+## 2026-12-23 (PULL REQUESTS, the four failing tests, from 8:46am: his rulings; the guard measured on SQLAlchemy 2.1)
+
+Same branch, before its first push. **His rulings, his words:**
+
+> The skill's words in steps 7 and 11 stand. The lead's additions at a
+> workstream's merge go on its branch as the last commit before its pull
+> request, after the lead has checked that the branch touches only its own
+> paths.
+
+> Do not upgrade this PC's packages. Put on the Phase 4 list: one locked set
+> of package versions for this PC, GitHub and the Space, moved only after the
+> baseline is compared.
+
+The second ruling is in `RULES.md` ("What the lead adds to a workstream's
+work"), `PROGRAM.md` Section 9 and prompt 11.2, and `HANDOFF.md`. Phase 4's
+items 18 (his word: "Removing the workaround goes on the Phase 4 list") and 19
+are in `registry/ws-00.yaml`; report 01 lists both, dated.
+
+**The scratch guard on SQLAlchemy 2.1, measured before its tests were
+touched** (his word: "If it is the guard, stop and bring it to me"). It is not
+the guard. On 2.0.51 and on 2.1.10 it refused all six addresses it must
+refuse: two made-up production ones, a production one named like the scratch
+file, the app's own SQLite file, another scratch file, and memory. It reads
+the database's kind and file. 2.1 changed only how an address is printed.
+- **A known limit, below the line:** on 2.1 a scratch folder with a percent
+  sign and two hex digits in its name ("per%41cent") is refused, since
+  SQLAlchemy reads that as a letter and would open another file. It fails
+  loudly and safely, and no folder of the project is named so.
+  `research/lab0` is not changed.

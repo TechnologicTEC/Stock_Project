@@ -8,12 +8,22 @@ and `research/PROGRAM.md` differ, ask. Moved here from the starter prompts on
 
 ## Where the work happens
 
-- Phase 1 is on branch `research/phase-1`, in the working copy
-  `.claude/worktrees/research-phase-1`. Work there. Do not switch the main
-  folder's branch, do not make a second Phase 1 branch, and do not push.
-  Nothing goes to `main`. The branch is squashed at merge. Before it is
-  squashed, the full branch is tagged locally `research/phase-1-archive`, as
-  Phase 0's was (`research/phase-0-archive`). That tag is never pushed.
+- **From Phase 2 on, work reaches `main` by pull request, merged with a merge
+  commit, never squashed. One pull request for each finished piece of work**
+  (Tane, 22 Dec 2026). Tane does every push, opens every pull request and
+  merges it. A session commits on its own branch, in its own worktree under
+  the main folder's `.claude/worktrees/`, and does not push. The lead hands
+  him the push command and the pull request's title and description. No
+  session commits straight to `main`, the lead included.
+- **Every commit on a branch becomes public** (Tane, 22 Dec 2026), because a
+  merge commit carries the whole branch. So no commit or commit message holds
+  Tane's email, a path on this PC, usage figures, a session id or anything per
+  account. Removing it in a later commit is not enough: stop and tell Tane
+  before any push.
+- Do not switch the main folder's branch.
+- Phases 0 and 1 came before this rule: each was squashed into one commit on
+  `main`. Their full branches are tagged locally, `research/phase-0-archive`
+  and `research/phase-1-archive`. Those tags are never pushed.
 - Every research script starts on the lab's scratch database:
   `guard.use_scratch(paths.scratch_db())` (`research.lab0.guard`,
   `research.lab.paths`), or `pull.start_up()` / `pull.start_up_sec()` for a
@@ -216,23 +226,28 @@ and `research/PROGRAM.md` differ, ask. Moved here from the starter prompts on
 
 Tane approved the refreshed workstream prompt that day (`PROGRAM.md` Section
 11.2) and asked that every standing rule be here and not in the prompt.
-Every rule above holds for a workstream session as written, except the two
-lines this section replaces for it.
+Every rule above holds for a workstream session as written, except the line
+on records, which this section replaces for it.
 
-- **Where a workstream works.** The first bullet of "Where the work
-  happens" is Phase 1's. A workstream session works in its own git worktree,
+- **Where a workstream works.** A workstream session works in its own git worktree,
   on branch `research/ws-XX-<name>`, started from `main` after the Phase 1
   merge, in the main folder's `.claude/worktrees/`. It writes only inside the paths `PROGRAM.md` Section 9 lists, the
   one list of them (Tane, 14 Dec 2026).
-  **It does not push,** and nothing of it goes to `main`: the lead merges.
+  **It does not push.** The lead checks the finished branch; then Tane pushes
+  it, opens its pull request and merges it (his word, 22 Dec 2026).
 - **A workstream's own records.** "How to report" asks for `HANDOFF.md`,
   `LOG.md` and `CHANGELOG.md` to be brought up to date: that is the lead's.
   A workstream keeps `research/workstreams/ws_XX/HANDOFF.md` and
   `research/workstreams/ws_XX/LOG.md` (an underscore since 14 Dec 2026, so
   the folder imports), reads its own HANDOFF after
   `research/HANDOFF.md`, and brings both up to date before it stops. It
-  writes nothing to `research/LOG.md`. The lead adds one line there at the
-  merge.
+  writes nothing to `research/LOG.md`: the lead adds one line there.
+- **What the lead adds to a workstream's work** (Tane, 23 Dec 2026): its line
+  in `research/LOG.md`, and its literature notes moved to
+  `research/literature/`. They go on the workstream's branch as the last
+  commit before its pull request, after the lead has checked that the branch
+  touches only its own paths. So the check comes first and is made on the
+  workstream's own commits, and one pull request holds it all.
 - **The hook is the check, for a workstream too** (Tane, 12 Dec 2026,
   session 3). The pre-commit hook runs the research tests at
   every commit, in the working copy being committed, and refuses the commit
@@ -321,7 +336,8 @@ lead's.
   nothing outside Section 9's list; the lead's registry files and
   `research/lab/` above all** (Tane, 14 Dec 2026, his word on session B1's
   first reading). A change to a lead's registry file is accepted only when
-  it came from `main`.
+  it came from `main`. The lead's own last commit comes after this check
+  ("What the lead adds to a workstream's work", above).
 
 ## Added on 22 Dec 2026: his rulings on the delta check (report 01c)
 
@@ -343,7 +359,8 @@ every session, the workstreams' above all.
   rule."** A stamp is the harness's "suspect". The lead's word that clears it
   is a `clears_<date>` line in `phase-1.yaml` to `phase-4.yaml`.
 - **How the lead's word reaches a workstream** (a run again, a clearance): the
-  lead commits it on `main`, and the workstream merges `main` into its branch.
+  lead writes it on a branch of its own, it reaches `main` by pull request,
+  and the workstream merges `main` into its branch.
 - **At most two workstream sessions run at once.**
 - **No session of the research program uses the Supabase connector or
   plugin**, even where one is offered.

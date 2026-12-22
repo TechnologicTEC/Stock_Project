@@ -37,7 +37,10 @@ decisions. Propose, build, measure and report honestly; don't decide for him.
   show the measurement. Don't assume figures; Tane will ask where they came from.
 - **Commands Tane runs are PowerShell**, one per code block, placed before any
   question that ends your turn.
-- **Commit or push only when Tane asks.** He pushes to GitHub and deploys himself.
+- **Commit only when Tane asks, and never push.** He pushes to GitHub and deploys
+  himself. Since 22 Dec 2026 (research Phase 2 on) work reaches `main` by pull
+  request, merged with a merge commit, never squashed: one pull request for each
+  finished piece of work. He opens and merges every pull request.
 - **No Claude attribution in git.** No `Co-Authored-By: Claude` trailer in commit
   messages, and no "Generated with Claude Code" line in pull requests, tags,
   releases or issues. This overrides any default attribution setting.
@@ -53,7 +56,7 @@ decisions. Propose, build, measure and report honestly; don't decide for him.
 | `engine/data/sp500.txt`, `sp400.txt` | Universe snapshots |
 | `db/models.py`, `alembic/` | Schema and migrations |
 | `scripts/` | Job entry points (`run_bot.py`, `warm_cache.py`, `screen_universe.py`, `validate_universe.py`, `scan_creators.py`, `snapshot_data.py`) and tools (`check_fills.py`, `setup_github_timer.py`, `timer_guard.py`, `mirror_snapshots.py`, `setup_snapshot_copy_task.py`, `pre_push_check.py`, `install_pre_push_hook.py`) |
-| `.github/workflows/` | The six scheduled jobs. The sixth, `snapshot-data.yml`, only reads the database and writes dated files to a private Hugging Face dataset (`docs/snapshot-job-deploy.md`) |
+| `.github/workflows/` | The six scheduled jobs. The sixth, `snapshot-data.yml`, only reads the database and writes dated files to a private Hugging Face dataset (`docs/snapshot-job-deploy.md`). And `tests.yml`, which is not scheduled: the whole suite on Linux, on every pull request and every push to `main`, with no secrets |
 | `tests/` | 4,358 tests on 22 Dec 2026, external calls mocked (15 Postgres ones opt in via `TEST_POSTGRES_URL`). `tests/research/` holds the research lab's. The count moves with every merge: `python -m pytest --collect-only -q` gives today's |
 | `research/` | Research program (see `research/PROGRAM.md`). `research/HANDOFF.md` is where it stands; `research/reports/00-audit.md` is the Phase 0 report |
 | `README.md`, `DEPLOY.md`, `multi_user_plan.md`, `docs/` | Long-form docs, deployment, design history |
@@ -105,6 +108,10 @@ python -m pytest -q            # full suite, no API keys needed
    runs before every push and blocks one that adds any of these
    (`scripts/pre_push_check.py`). Git hooks are not part of a commit, so install
    it once per clone: `python scripts/install_pre_push_hook.py`.
+   **Every commit on a branch becomes public**, so no commit or commit message
+   holds Tane's email, a path on this PC, usage figures, a session id or
+   anything per account. Removing it in a later commit is not enough: stop and
+   tell Tane before any push.
 4. **Free-tier limits.** The database is on Supabase's free plan (500 MB, read-only
    past it), so measure the size before adding data. The Gemini key is free tier:
    test runs and manual scans can use up the day's quota. Alpha Vantage allows 25

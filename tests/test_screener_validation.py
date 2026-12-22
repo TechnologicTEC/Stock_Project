@@ -190,7 +190,10 @@ def _perfect_date(day, n=25, flip=False):
 def test_per_date_ics_rank_names_against_each_other_on_each_date():
     pts = _perfect_date(date(2022, 1, 1)) + _perfect_date(date(2022, 4, 1))
     ics = sv.per_date_ics(pts)
-    assert ics == [1.0, 1.0]        # score ranks names perfectly on both dates
+    # Score ranks names perfectly on both dates. Within 1e-12, one part in a million million: pandas 3.1 gives
+    # 0.9999999999999998 where 3.0 gave 1.0 (2e-16 away, the last digit a float holds), and one pair of
+    # neighbours swapped among these 25 names would already move it by 7.7e-4.
+    assert ics == pytest.approx([1.0, 1.0], rel=0, abs=1e-12)
 
 
 def test_per_date_ics_skip_dates_with_too_few_names_to_rank():

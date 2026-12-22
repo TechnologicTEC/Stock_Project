@@ -7,11 +7,16 @@ only, so with keys present those orders vanished from the page for the whole
 NZ evening (28 Oct 2026: 8 creator orders queued, page showed 4 untouched
 holdings). account_view now returns the open orders too.
 """
+import json
 from datetime import datetime, timezone
+from importlib.metadata import version
 from types import SimpleNamespace
 from unittest.mock import patch
 
+import pytest
 from alpaca.trading.enums import QueryOrderStatus
+from packaging.version import Version
+from pydantic import ValidationError
 
 from engine.bot import live
 
@@ -145,13 +150,84 @@ class _RawClient:
         return []
 
 
-def test_alpaca_py_really_rejects_the_texas_exchange():
-    """Guards the premise: if a release learns TXSE, this fails and the raw
-    fallback can be reviewed rather than kept on faith."""
-    import pytest
-    from pydantic import ValidationError
-    with pytest.raises(ValidationError):
-        _RawClient([_TCBI]).get_all_positions()
+# The alarm went off on 22 Dec 2026: alpaca-py 0.45.0 (5 Nov 2026) has learned
+# TXSE. Every job that installs packages runs 0.45.0 (their logs, 23 Dec); the
+# project's PC still has 0.43.4. The fallback stays until Phase 4, so what is
+# true of each version is held here, and that the fallback does no harm where
+# it is no longer needed.
+LEARNED_TXSE = Version("0.45.0")
+ALPACA_PY = Version(version("alpaca-py"))
+
+
+def _real_client(monkeypatch, rows):
+    """(alpaca-py's own TradingClient, the requests it makes). Only the network is replaced."""
+    import requests
+    from alpaca.trading.client import TradingClient
+
+    asked = []
+
+    def answer(self, method, url, **kwargs):
+        asked.append((method, url.rsplit("/", 1)[-1]))
+        response = requests.Response()
+        response.status_code, response._content = 200, json.dumps(rows).encode("utf-8")
+        return response
+
+    monkeypatch.setattr(requests.Session, "request", answer)
+    return TradingClient("made-up-key", "made-up-secret", paper=True), asked
+
+
+def _everything_we_read(client):
+    """A list of positions through all three places that read one: the bots, the bot page, the Paper Trading page."""
+    from engine.bot import executor
+    from engine.data_sources import alpaca_client
+
+    with patch.object(alpaca_client, "_trading_client", return_value=client):
+        return (executor.current_positions(client), [live._position(p) for p in alpaca_client.all_positions(client)],
+                alpaca_client.get_positions())
+
+
+def test_alpaca_py_refuses_the_texas_exchange_before_0_45_and_reads_it_from_then_on(monkeypatch):
+    client, _ = _real_client(monkeypatch, [_TCBI])
+    if ALPACA_PY < LEARNED_TXSE:
+        with pytest.raises(ValidationError, match="exchange"):
+            client.get_all_positions()
+    else:
+        (position,) = client.get_all_positions()
+        assert position.symbol == "TCBI" and position.exchange.value == "TXSE"
+
+
+def test_alpaca_py_still_refuses_an_exchange_it_does_not_know(monkeypatch):
+    """The alarm, kept. The list of exchanges is still a fixed one, so the next new exchange would break the call as
+    TXSE did. If a release starts to accept any name, this fails and the raw fallback can go for good."""
+    client, _ = _real_client(monkeypatch, [dict(_TCBI, exchange="A NEW ONE")])
+    with pytest.raises(ValidationError, match="exchange"):
+        client.get_all_positions()
+
+
+def test_where_the_library_can_read_a_position_the_fallback_changes_nothing(monkeypatch):
+    """The library's own objects are handed back, from one request, and all three readers give what the library alone gives."""
+    from alpaca.trading.models import Position
+    from engine.data_sources import alpaca_client
+
+    rows = [_SPY, _TCBI] if ALPACA_PY >= LEARNED_TXSE else [_SPY]
+    client, asked = _real_client(monkeypatch, rows)
+    got = alpaca_client.all_positions(client)
+    assert all(isinstance(p, Position) for p in got) and [p.symbol for p in got] == [r["symbol"] for r in rows]
+    assert asked == [("GET", "positions")]
+    ours = _everything_we_read(client)
+    with patch.object(alpaca_client, "all_positions", lambda client: client.get_all_positions()):
+        assert _everything_we_read(client) == ours
+
+
+def test_the_fallback_reads_the_same_figures_as_the_library(monkeypatch):
+    """One position, first on an exchange the library knows and then on one it does not: no reader can tell them apart."""
+    client, asked = _real_client(monkeypatch, [_SPY])
+    by_the_library = _everything_we_read(client)
+    assert len(asked) == 3
+    client, asked = _real_client(monkeypatch, [dict(_SPY, exchange="A NEW ONE")])
+    assert _everything_we_read(client) == by_the_library
+    assert len(asked) == 6                             # each of the three asked once more, raw
+    assert by_the_library[0][0].qty == 13.1254 and by_the_library[2][0]["side"] == "long"
 
 
 def test_positions_listed_on_an_unknown_exchange_are_still_read():

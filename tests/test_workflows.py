@@ -12,6 +12,7 @@ import subprocess
 from pathlib import Path
 
 import pytest
+import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 WORKFLOWS = sorted((ROOT / ".github" / "workflows").glob("*.yml"))
@@ -102,6 +103,62 @@ def test_the_snapshot_installs_only_what_it_imports():
               for line in (ROOT / "requirements-snapshot.txt").read_text(encoding="utf-8").splitlines()
               if line.strip() and not line.lstrip().startswith("#")}
     assert listed == wanted
+
+
+# --------------------------------------------------------------------------
+# The test run (.github/workflows/tests.yml; Tane, 22 Dec 2026): the whole
+# suite on every pull request and on a push to main. It runs whatever code a
+# pull request holds, so it is given nothing: no secret, and a read-only token.
+# --------------------------------------------------------------------------
+
+TESTS = ROOT / ".github" / "workflows" / "tests.yml"
+
+
+def _tests_workflow() -> dict:
+    wf = yaml.safe_load(TESTS.read_text(encoding="utf-8"))
+    return {("on" if key is True else key): value for key, value in wf.items()}     # PyYAML reads `on:` as True
+
+
+def _tests_steps() -> list[dict]:
+    (job,) = _tests_workflow()["jobs"].values()
+    return job["steps"]
+
+
+def test_the_suite_runs_on_every_pull_request_and_on_a_push_to_main_and_on_nothing_else():
+    """No filter on either: a skipped path or branch would be a pull request nobody tested."""
+    assert _tests_workflow()["on"] == {"pull_request": None, "push": {"branches": ["main"]}}
+
+
+def test_the_test_run_can_only_read_and_is_given_no_secret():
+    wf = _tests_workflow()
+    (job,) = wf["jobs"].values()
+    assert wf["permissions"] == {"contents": "read"} and "permissions" not in job and "environment" not in job
+    code = "\n".join(line for line in TESTS.read_text(encoding="utf-8").splitlines() if not line.lstrip().startswith("#"))
+    assert "secrets" not in code and "github.token" not in code and "vars." not in code
+
+
+def test_the_test_run_checks_out_all_of_the_history_and_keeps_no_token():
+    """The lab reads its own git history (when a registry entry was first added), so one commit is not enough."""
+    (checkout,) = [step for step in _tests_steps() if step.get("uses", "").startswith("actions/checkout@")]
+    assert checkout["with"] == {"fetch-depth": 0, "persist-credentials": False}
+
+
+def test_the_test_run_is_the_whole_suite_on_linux_with_the_live_sites_python():
+    (job,) = _tests_workflow()["jobs"].values()
+    assert job["runs-on"] == "ubuntu-latest" and job["timeout-minutes"] <= 60
+    runs = [step["run"] for step in job["steps"] if "pytest" in step.get("run", "")]
+    assert runs == ["python -m pytest -q -n 4 -rfE"]                    # no folder and no -k: every test
+    (python,) = [step["with"]["python-version"] for step in job["steps"] if step.get("uses", "").startswith("actions/setup-python@")]
+    assert f"FROM python:{python}-slim" in (ROOT / "Dockerfile").read_text(encoding="utf-8")
+
+
+def test_the_test_run_installs_what_the_tests_need():
+    """youtube-transcript-api is only in the creator job's own file (found by the check before the Phase 1 merge)."""
+    installs = " ".join(step["run"] for step in _tests_steps() if "pip install" in step.get("run", ""))
+    named = re.findall(r"-r (\S+)", installs)
+    assert named == ["requirements.txt", "requirements-dev.txt", "research/requirements.txt", "requirements-signals.txt"]
+    assert all((ROOT / name).is_file() for name in named)
+    assert "youtube-transcript-api" in (ROOT / "requirements-signals.txt").read_text(encoding="utf-8")
 
 
 # --------------------------------------------------------------------------

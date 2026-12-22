@@ -15,6 +15,13 @@ kept as a local tag that must never leave this PC.
 
 It looks at history, not only at the latest files: a secret that was added in
 one commit and deleted in the next is still sent, so it is still blocked.
+Since 22 Dec 2026, when branches stopped being squashed, it also reads each
+commit's message, the name and email it was made with, and the lines a merge
+commit itself wrote. A commit the remote already holds is not read again.
+
+What it cannot see, and a person must look for: usage figures and session
+ids, which look like any other number or word; and the inside of a file git
+treats as binary.
 
 Git calls it as the pre-push hook (see install_pre_push_hook.py). It can also
 be run by hand, for example to check a branch before its first push:
@@ -115,29 +122,62 @@ def scan_line(line: str) -> list[Finding]:
 
 
 def _git(cwd: str | None, *args: str) -> str:
-    done = subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True, encoding="utf-8",
-                          errors="replace")
+    # Decoded here and not by subprocess, which would turn a lone carriage
+    # return into a line end and so cut a line's second half off from its "+".
+    done = subprocess.run(["git", *args], cwd=cwd, capture_output=True)
     if done.returncode != 0:
-        raise RuntimeError(f"git {' '.join(args[:2])} failed: {done.stderr.strip()[:200]}")
-    return done.stdout
+        error = done.stderr.decode("utf-8", errors="replace").strip()
+        raise RuntimeError(f"git {' '.join(args[:2])} failed: {error[:200]}")
+    return done.stdout.decode("utf-8", errors="replace")
 
 
 def _added_lines(cwd: str | None, revisions: list[str]):
-    """(commit, file, line number, text) for every line the given commits add."""
-    log = _git(cwd, "log", "-p", "--unified=0", "--no-color", "--no-ext-diff", "--format=commit %H", *revisions)
+    """(commit, file, line number, text) for every line the given commits add.
+
+    `-c` shows a merge commit against all its parents at once: a line marked
+    "+" for every parent is one the merge itself wrote. What it took from one
+    side is in that side's own commits, which are read too, or on the remote.
+    The prefixes are named so that a person's own git settings cannot change
+    them.
+    """
+    log = _git(cwd, "log", "-p", "-c", "--unified=0", "--no-color", "--no-ext-diff", "--no-textconv",
+               "--src-prefix=a/", "--dst-prefix=b/", "--format=commit %H", *revisions)
     commit = path = None
-    number = 0
+    number = parents = 0                               # parents is 0 outside a hunk
     for line in log.split(chr(10)):
+        # Inside a hunk every line starts with "+", "-", a space or a backslash,
+        # so these three never match a file's own text.
         if line.startswith("commit ") and len(line) == 47:
-            commit, path = line[7:], None
-        elif line.startswith("+++ "):
-            path = line[6:] if line.startswith("+++ b/") else None
+            commit, path, parents = line[7:], None, 0
+        elif line.startswith("diff --"):
+            path, parents = None, 0
         elif line.startswith("@@"):
+            parents = len(line) - len(line.lstrip("@")) - 1
             added = re.search(r"\+(\d+)", line)
             number = int(added.group(1)) if added else 0
-        elif line.startswith("+") and path is not None:
-            yield commit, path, number, line[1:]
+        elif parents == 0:
+            if line.startswith("+++ "):
+                path = line[4:].strip().strip('"').removeprefix("b/")
+        elif line[:parents] == "+" * parents:
+            yield commit, path, number, line[parents:]
             number += 1
+        elif "-" not in line[:parents] and not line.startswith(BS):
+            number += 1                                # a line the merge took from one side
+
+
+def _messages(cwd: str | None, revisions: list[str]):
+    """(commit, where, text) for who made each commit and every line of its message."""
+    log = _git(cwd, "log", "--no-color", "--format=%H%n%an <%ae>%n%cn <%ce>%n%B%x00", *revisions)
+    for record in log.split(chr(0)):
+        lines = record.lstrip(chr(10)).split(chr(10))
+        if len(lines) < 3:
+            continue                                   # what is left after the last record
+        commit, author, committer, *message = lines
+        yield commit, "author", author
+        if committer != author:
+            yield commit, "committer", committer
+        for number, text in enumerate(message, start=1):
+            yield commit, f"commit message:{number}", text
 
 
 def _archive_commits(cwd: str | None, remote: str) -> set[str]:
@@ -161,10 +201,11 @@ def main(argv: list[str], stdin, cwd: str | None = None) -> int:
             continue
         if local_sha == ZERO:
             continue                                   # deleting a branch on the remote sends nothing
-        if remote_sha == ZERO:
-            revisions = [local_sha, "--not", f"--remotes={remote}"]
-        else:
-            revisions = [f"{remote_sha}..{local_sha}"]
+        # What the remote already holds is public already: the branch's own old
+        # end, and every other branch there (a workstream merges `main` in).
+        revisions = [local_sha, "--not", f"--remotes={remote}"]
+        if remote_sha != ZERO:
+            revisions.append(remote_sha)
         # The archive holds figures that do not look like secrets (per-account
         # usage counts), so its commits are refused whatever the ref is called.
         sending = set(_git(cwd, "rev-list", *revisions).split())
@@ -173,9 +214,10 @@ def main(argv: list[str], stdin, cwd: str | None = None) -> int:
             problems.append(f"{local_ref}: {len(kept_local)} of these commits belong to the local archive, "
                             "which is never pushed")
             continue
-        for commit, path, number, text in _added_lines(cwd, revisions):
+        read = [(commit, f"{path}:{number}", text) for commit, path, number, text in _added_lines(cwd, revisions)]
+        for commit, where, text in [*_messages(cwd, revisions), *read]:
             for finding in scan_line(text):
-                problems.append(f"{local_ref.removeprefix('refs/heads/')}  {commit[:8]}  {path}:{number}  "
+                problems.append(f"{local_ref.removeprefix('refs/heads/')}  {commit[:8]}  {where}  "
                                 f"{finding.kind}: {finding.shown}")
     if not problems:
         return 0

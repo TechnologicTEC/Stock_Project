@@ -414,7 +414,8 @@ Which features to add, drop or change in the screener and bots, with expected ef
 
 ## 9. Orchestration rules for multi-session work
 
-- **Lead session** (use the strongest model available, for example Claude Fable 5.2 for design, synthesis and red-team work) owns `research/PROGRAM.md`, `research/lab/`, the compiled registry, the protocol, the lockbox, and all merges.
+- **Lead session** (use the strongest model available, for example Claude Fable 5.2 for design, synthesis and red-team work) owns `research/PROGRAM.md`, `research/lab/`, the compiled registry, the protocol, the lockbox, and the check of every branch before it is merged.
+- **How work reaches `main`** (Delta, 22 Dec 2026): from Phase 2 on, work reaches `main` by pull request, merged with a merge commit, never squashed. One pull request for each finished piece of work. Delta does every push, opens every pull request and merges it. Every commit on a branch becomes public with it: `research/RULES.md`, "Where the work happens", says what no commit may hold.
 - **Workstream sessions** each get a git worktree and branch (`research/ws-XX-<name>`). **Where a workstream writes: this is the one list** (Delta, 14 Dec 2026, his ruling on report 01a, 6.5; `XX` is the workstream's two digits, and the folders use an underscore so that they import):
   - `research/lab/features/ws_XX/`: its features;
   - `research/workstreams/ws_XX/`: its scripts, tables and results, with its own `HANDOFF.md` and `LOG.md`, and its notes on papers in `literature/` (the lead moves them to `research/literature/` at its merge: Delta, 20 Dec 2026);
@@ -428,7 +429,7 @@ Which features to add, drop or change in the screener and bots, with expected ef
   Nothing else. It may not edit the harness, the protocol, or another workstream's files. `research/RULES.md` and prompt 11.2 point here.
 - **Shared data:** raw downloads are cached once under `research/data/raw/<source>/` with a manifest (source, date pulled, query, row count). Workstreams read from the cache. A workstream does not pull data: it writes a request in `research/requests/` and the lead pulls, so the pull rules hold with several workstreams at once (Delta, 20 Dec 2026).
 - **Use subagents inside a session** for independent sub-tasks (for example one subagent per hypothesis family, or one to verify citations), following the `dispatching-parallel-agents` and `subagent-driven-development` skills.
-- **Progress log:** the lead session appends to `research/LOG.md`: date, what was done, what's next, blockers. Keep entries short. A workstream keeps its own `research/workstreams/ws_XX/HANDOFF.md` and `research/workstreams/ws_XX/LOG.md` and writes nothing to `research/LOG.md`; the lead adds one line there at the merge (Delta, 12 Dec 2026).
+- **Progress log:** the lead session appends to `research/LOG.md`: date, what was done, what's next, blockers. Keep entries short. A workstream keeps its own `research/workstreams/ws_XX/HANDOFF.md` and `research/workstreams/ws_XX/LOG.md` and writes nothing to `research/LOG.md` (Delta, 12 Dec 2026). The lead's line there, and the literature notes it moves, go on the workstream's branch as the last commit before its pull request, after the lead has checked that the branch touches only its own paths (Delta, 23 Dec 2026).
 - **Secrets:** never commit API keys. Use the existing secrets pattern. The `.env` leak lesson applies.
 - **Free tiers first:** respect rate limits; cache everything; never re-download what's cached; spread large SEC pulls over time within EDGAR's fair-access limits. Report paid-data options with prices for Delta rather than signing up for anything.
 - **Don't disturb live systems:** research jobs must not share the production database's free-tier quotas in a way that could slow or break the live app, the bots or the scheduled jobs.
@@ -442,7 +443,7 @@ Which features to add, drop or change in the screener and bots, with expected ef
 
 These are installed on Delta's account. At the start of every session, read the session's own list of tools and skills to confirm what it can actually see (`/mcp` is a command a person types). If a connector is missing in Claude Code, say so and fall back to the platform's own API clients. If a skill is missing from the list, read its file: `evaluate-factor` is `.claude/skills/evaluate-factor/SKILL.md`. Don't guess at tool names.
 
-**Off for now (Delta, 14 Dec 2026, his ruling on report 01a, 6.14): Exa and GitHub.** A session does not use `exa:search`, `exa:exa-agent`, the Exa connector or the GitHub plugin or connector, even where one is still offered. **No pull requests:** a workstream does not push, and the lead merges (`research/RULES.md`). The lines below that name them stand as written and are read with this one. **Supabase too** (Delta, 20 Dec 2026): no session of the research program uses the Supabase connector or plugin, even where one is offered. Production is read only as `research/RULES.md` says.
+**Off for now (Delta, 14 Dec 2026, his ruling on report 01a, 6.14): Exa and GitHub.** A session does not use `exa:search`, `exa:exa-agent`, the Exa connector or the GitHub plugin or connector, even where one is still offered. **Pull requests are Delta's** (22 Dec 2026; until then there were none): work reaches `main` by pull request, and he pushes, opens and merges each one himself, so no session needs the GitHub tools for it (Section 9, `research/RULES.md`). The lines below that name them stand as written and are read with this one. **Supabase too** (Delta, 20 Dec 2026): no session of the research program uses the Supabase connector or plugin, even where one is offered. Production is read only as `research/RULES.md` says.
 
 ### 9A.1 Skills by phase
 
@@ -476,7 +477,7 @@ Not relevant to this program and should not be loaded: career, job-search, desig
 
 ### 9A.2 Plugins
 
-- **GitHub plugin / connector (off for now, with no pull requests: see above):** branches and pull requests for each workstream, PR reviews, and checking scheduled job runs. The YAML registry in the repo stays the source of truth; GitHub issues may mirror it but don't replace it.
+- **GitHub plugin / connector (off for now: see above; Delta opens and merges the pull requests himself):** branches and pull requests for each workstream, PR reviews, and checking scheduled job runs. The YAML registry in the repo stays the source of truth; GitHub issues may mirror it but don't replace it.
 - **Exa (off for now: see above):** finding papers, datasets and data providers. Search results are leads, not evidence. Read the source.
 - **Research Desk:** see the skills table above.
 - **browser-use:** only for public pages with no API that a workstream truly needs (for example historical index-change announcements). Check the site's terms first, never sign in on Delta's behalf, never get around a paywall or a block, and cache what you read with the URL and date.
@@ -639,7 +640,8 @@ the limits are shared by every session.
    it over.
 6. Bring research/workstreams/ws_XX/HANDOFF.md and
    research/workstreams/ws_XX/LOG.md up to date. Write nothing to
-   research/LOG.md: the lead adds one line there at the merge.
+   research/LOG.md: the lead adds one line there, on your branch, as its last
+   commit before the pull request.
 
 If you need data we don't have, check that it is free and point-in-time, and
 write the request. If it costs money, stop and list the options and prices for
