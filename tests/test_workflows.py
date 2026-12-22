@@ -152,6 +152,14 @@ def test_the_test_run_is_the_whole_suite_on_linux_with_the_live_sites_python():
     assert f"FROM python:{python}-slim" in (ROOT / "Dockerfile").read_text(encoding="utf-8")
 
 
+def test_pytest_with_no_folder_named_looks_in_tests_and_nowhere_else(pytestconfig):
+    """pytest loads any file named test_*.py or *_test.py, wherever it is, and research/workstreams/ws-00/s1_split_test.py
+    is a script: loading it makes a database. Two workers made it at once on 23 Dec 2026, and main's first test run
+    failed with every test passed."""
+    assert pytestconfig.rootpath == ROOT
+    assert pytestconfig.getini("testpaths") == ["tests"]
+
+
 def test_the_test_run_installs_what_the_tests_need():
     """youtube-transcript-api is only in the creator job's own file (found by the check before the Phase 1 merge)."""
     installs = " ".join(step["run"] for step in _tests_steps() if "pip install" in step.get("run", ""))
