@@ -139,7 +139,8 @@ def test_the_pulls_own_start_up_takes_nothing_else_from_the_file(tmp_path):
             "from research.lab import pull;"
             "pull.start_up();"
             "from db import session;"
-            "print(json.dumps({'env': dict(os.environ), 'engine': str(session.get_engine().url)}))")
+            "url = session.get_engine().url;"
+            "print(json.dumps({'env': dict(os.environ), 'engine': [url.get_backend_name(), url.database]}))")
     env = {name: value for name, value in os.environ.items()
            if name not in OTHER_NAMES and name not in env_keys.NAMES}
     env.update({"RESEARCH_DATA_ROOT": str(data), env_keys.ENV_FILE_SETTING: str(env_file)})
@@ -152,7 +153,9 @@ def test_the_pulls_own_start_up_takes_nothing_else_from_the_file(tmp_path):
     assert got["env"]["ALPACA_SECRET_KEY"] == "market-data-secret"
     scratch = (data / "scratch" / "lab.db").resolve().as_posix()
     assert got["env"]["DATABASE_URL"] == f"sqlite:///{scratch}"
-    assert got["engine"] == f"sqlite:///{scratch}"
+    # Its kind and its file, which is what the guard reads. Not the address as printed: SQLAlchemy 2.1 writes
+    # a drive's "C:" as "C%3A" there, and 2.0 does not. The file is the same one.
+    assert got["engine"] == ["sqlite", scratch]
     assert "RESEARCH_TEST_SENTINEL" not in got["env"]
     fake_values = ["prod-password", "admin-password", "finnhub-value", "someone@example.com",
                    "must-never-be-set", "bot-account-key", "bot-account-secret", "an-old-key"]
@@ -217,7 +220,8 @@ def test_the_sec_steps_own_start_up_takes_nothing_else_from_the_file(tmp_path):
             "from research.lab import pull;"
             "pull.start_up_sec();"
             "from db import session;"
-            "print(json.dumps({'env': dict(os.environ), 'engine': str(session.get_engine().url)}))")
+            "url = session.get_engine().url;"
+            "print(json.dumps({'env': dict(os.environ), 'engine': [url.get_backend_name(), url.database]}))")
     env = {name: value for name, value in os.environ.items()
            if name not in OTHER_NAMES and name not in env_keys.NAMES}
     env.update({"RESEARCH_DATA_ROOT": str(data), env_keys.ENV_FILE_SETTING: str(env_file)})
@@ -229,7 +233,9 @@ def test_the_sec_steps_own_start_up_takes_nothing_else_from_the_file(tmp_path):
     assert got["env"]["EDGAR_USER_AGENT"] == "Someone someone@example.com"
     scratch = (data / "scratch" / "lab.db").resolve().as_posix()
     assert got["env"]["DATABASE_URL"] == f"sqlite:///{scratch}"
-    assert got["engine"] == f"sqlite:///{scratch}"
+    # Its kind and its file, which is what the guard reads. Not the address as printed: SQLAlchemy 2.1 writes
+    # a drive's "C:" as "C%3A" there, and 2.0 does not. The file is the same one.
+    assert got["engine"] == ["sqlite", scratch]
     for name in list(env_keys.NAMES) + ["RESEARCH_TEST_SENTINEL", "FINNHUB_API_KEY", "ADMIN_DATABASE_URL"]:
         assert name not in got["env"]
     everything = json.dumps(got)
