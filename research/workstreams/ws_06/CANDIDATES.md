@@ -10,6 +10,24 @@ Figures of history, overlap and turnover are from
 (`candidate_shapes.py`; it reads prices and no return). Figures of papers are
 from `literature/ws-06-additions.md` and `research/literature/ws-06-price.md`.
 
+## Tane's rulings on this list (23 Dec 2026)
+
+Added after the list was committed. No definition below was changed.
+
+- "Approved: the 13 as CANDIDATES.md defines them, WS06-REV1M first, tier A."
+- "All 13 are run, whatever the first ones show. If one can't be run, it stays
+  on the list with the reason. A changed definition is a new idea and comes to
+  me first."
+- "Tier A means the idea is a clear or likely predictor in Chen and
+  Zimmermann's Open Source Asset Pricing." Before the next entry is registered,
+  the others called tier A below are checked against their list, with its name
+  for each. "One that is not on it is tier B. Where Hou, Xue and Zhang
+  disagree, say so in the prior evidence."
+- "REVIND's definition stands as committed, whatever REV1M's sector-neutral
+  row reads."
+- Entries 5, 6, 11 and 13 are not built before it is ruled how a feature gets
+  SIC codes and SPY's closes.
+
 ## Rules that hold for every entry
 
 - **A higher value is the one predicted to do better, so every predicted sign
@@ -84,7 +102,10 @@ setting nearest to large caps.
 6. **INDMOM.** Moskowitz and Grinblatt (1999). HXZ 0.68% a month, t 2.86. The
    papers weight an industry's names by size and use 20 to 49 industries.
    *Adds*: it scores the industry, not the stock. **A form of momentum**:
-   +0.35.
+   +0.35. **Its top fifth can be cut by ticker** (Tane, 23 Dec 2026): a whole
+   industry has one value, and the harness orders equal values by name, so an
+   industry that straddles the edge of a fifth is split by the alphabet. Its
+   quintile, top fifth and turnover rows are read with that in mind.
 7. **GOLDEN.** The popular rule, and the live bot's. Avramov, Kaplanski and
    Subrahmanyam (2021) find that a 21/200-day distance predicts across US
    stocks, beyond momentum, in 2001 to 2015 too (t 2.80 in the 2018 draft). It

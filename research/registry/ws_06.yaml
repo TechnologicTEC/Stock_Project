@@ -1,0 +1,55 @@
+# WS-06, price-based signals: its registry entries. The list they come from, with
+# every definition fixed before any result, is
+# research/workstreams/ws_06/CANDIDATES.md (Tane, 23 Dec 2026: "Approved: the 13
+# as CANDIDATES.md defines them, WS06-REV1M first, tier A.").
+workstream: ws-06
+registered_on: 2026-12-23
+registered_by: the WS-06 session of 23 Dec 2026
+questions:
+  - id: WS06-REV1M
+    name: One-month reversal
+    hypothesis: >
+      The stocks of an index that fell the most over the last calendar month do
+      better over the next 21 trading days than those that rose the most. The
+      reason given in the papers is that prices are pushed too far by people who
+      must trade, and that those who take the other side are paid for it.
+    definition: >
+      Less the return of the last calendar month: -(C at this month end / C at
+      the month end before - 1). C is the split-adjusted close. A month end is
+      the name's last close of a calendar month; this month is the one the
+      scoring day is in. The newest close is at most 14 days old. A name
+      without both month ends has no value. A higher value is the one
+      predicted to do better.
+    tier: A
+    reference: >
+      Jegadeesh (1990), Evidence of Predictable Behavior of Security Returns,
+      Journal of Finance 45(3). In Chen and Zimmermann's Open Source Asset
+      Pricing it is the clear predictor STreversal, "Short term reversal".
+    prior_evidence: >
+      For: Jegadeesh (1990), 2.49% a month between the extreme tenths, 1934 to
+      1987, equal-weighted. Against: Hou, Xue and Zhang (2020) find it fails
+      with value weights and NYSE breakpoints, 0.27% a month, t 1.40, and call
+      it mostly driven by microcaps; Novy-Marx and Velikov (2016) find it loses
+      1.28% a month after costs. It is not a form of momentum: 12-1 month
+      momentum skips the month this reads, and the two rank the S&P 500's names
+      with a median correlation of -0.03
+      (research/workstreams/ws_06/results/candidate_shapes_sp500.json).
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run of the harness in the S&P 500, its files committed, then one in
+      the S&P 400, its files committed, on the 101 months of discovery and
+      validation. It has values from the month entered in March 2016: 99 months.
+      What would count against it: the S&P 500's headline does not clear both
+      bars at 5%; the mean IC is on the wrong side in discovery or in
+      validation; the incremental IC is on the wrong side; the S&P 400's
+      headline is on the wrong side. "Not shown" is the likeliest result: on 99
+      months a mean IC of about 0.024 to 0.043 is needed, and 0.01 is expected.
+      About 79% of its top fifth is new each month, so a pass would not by
+      itself make it something to trade.
+    reason_for_one_index: none
+    noise_seed: 6000101
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run

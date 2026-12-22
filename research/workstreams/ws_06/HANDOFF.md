@@ -37,7 +37,10 @@ Fixed nowhere. For Tane, with the eight places already waiting.
 2. **Ties are broken by ticker.** The quintiles order equal values by name
    (`research/lab/stats.py`, `_groups_on`). For a yes-or-no feature, such as a
    golden cross, the top fifth is then the end of the alphabet. The skill does
-   not warn of it. GOLDEN is a distance for this reason.
+   not warn of it. GOLDEN is a distance for this reason. INDMOM has it too: a
+   whole industry has one value, so an industry at the edge of the top fifth is
+   cut by ticker, and its quintile, top fifth and turnover rows are read with
+   that in mind (Tane, 23 Dec 2026).
 3. **The sector-neutral row can show a later entry's answer.** WS06-REV1M's
    will nearly be WS06-REVIND's. Nothing says how an entry close to a row
    already seen is to be registered. Here its definition was committed first.
