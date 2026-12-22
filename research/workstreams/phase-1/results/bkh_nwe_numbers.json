@@ -1,0 +1,313 @@
+{
+  "run": {
+    "repo_commit": "1e15164f2e8913f12bc41c0d865793fc62ba206c",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "the SEC company numbers of BKH and NWE, found by the method of 4 Dec; a proposal, read by nothing in the lab",
+  "sec_calls_this_run": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "annual_reports": 6,
+    "company_facts": 1
+  },
+  "errors": {},
+  "rows": [
+    {
+      "key": "BKH",
+      "by_index": {
+        "sp500": {
+          "member_months": 0,
+          "first": null,
+          "last": null,
+          "entered_before_2021_09": 0
+        },
+        "sp400": {
+          "member_months": 132,
+          "first": "2016-01",
+          "last": "2026-12",
+          "entered_before_2021_09": 68
+        }
+      },
+      "first_day": "2016-01-04",
+      "last_day": "2026-12-01",
+      "from_dated_ticker_lists": {
+        "0001130464": {
+          "title": "BLACK HILLS CORP /SD/",
+          "copies": 58,
+          "first_copy": "2021-01-03",
+          "last_copy": "2026-11-01"
+        }
+      },
+      "candidates": [
+        {
+          "cik": "0001130464",
+          "annual_reports": [
+            {
+              "form": "10-K",
+              "filed": "2015-02-25",
+              "accession": "0001130464-15-000083",
+              "document": "bkh10k122014.htm",
+              "chars_read": 287071,
+              "states_ticker": {
+                "BKH": [
+                  {
+                    "where": "body",
+                    "snippet": "on stock is traded on the New York Stock Exchange under the symbol BKH. As of December 31,"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of each class Name of each exchange on which registered Common stock of $1.00 par value New York Stock Exchange Indicate by check mark if the Registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes x No o Indicate by check mark if the Registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes o No x Indicate by check mark whether the Registrant (1) has filed all re"
+            },
+            {
+              "form": "10-K",
+              "filed": "2026-02-11",
+              "accession": "0001193125-26-046028",
+              "document": "bkh-20251231.htm",
+              "chars_read": 194106,
+              "states_ticker": {
+                "BKH": [
+                  {
+                    "where": "cover",
+                    "snippet": "nt to Section 12(b) of the Act: Title of each class Trading Symbol Name of each exchange on which registered Common stock of $1.00 par value BKH New York Stock Exch"
+                  },
+                  {
+                    "where": "body",
+                    "snippet": "on stock is traded on the New York Stock Exchange under the symbol BKH. As of January 31,"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol Name of each exchange on which registered Common stock of $1.00 par value BKH New York Stock Exchange Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u2612 No \u2610 Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes \u2610 No \u2612 Indicate by check mark whether the registrant ("
+            }
+          ],
+          "sec_name": "Bright Horizon Energy Corp",
+          "tickers_today": [
+            "HZN",
+            "BKH"
+          ],
+          "former_names": [
+            "BLACK HILLS CORP /SD/ (to 2026-11-16)",
+            "BLACK HILLS HOLDING CORP (to 2000-12-26)"
+          ],
+          "periodic_reports": {
+            "count": 104,
+            "first_filed": "2001-03-19",
+            "last_filed": "2026-11-05",
+            "filed_in_the_member_days": 44
+          }
+        }
+      ],
+      "how": "automatic",
+      "settled": [
+        {
+          "cik": "0001130464",
+          "first_day": "2016-01-04",
+          "last_day": "2026-12-01",
+          "evidence": "SEC's dated ticker lists carry BKH as this number on 58 copies, 2021-01-03 to 2026-11-01. The only candidate whose own annual report states BKH: filed 2015-02-25 (0001130464-15-000083, body); filed 2026-02-11 (0001193125-26-046028, cover). Its annual and quarterly reports: 104, filed 2001-03-19 to 2026-11-05.",
+          "filings_saved": true
+        }
+      ],
+      "stating": [
+        {
+          "cik": "0001130464",
+          "reports": [
+            {
+              "filed": "2015-02-25",
+              "accession": "0001130464-15-000083",
+              "where": "body"
+            },
+            {
+              "filed": "2026-02-11",
+              "accession": "0001193125-26-046028",
+              "where": "cover"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "NWE",
+      "by_index": {
+        "sp500": {
+          "member_months": 0,
+          "first": null,
+          "last": null,
+          "entered_before_2021_09": 0
+        },
+        "sp400": {
+          "member_months": 123,
+          "first": "2016-10",
+          "last": "2026-12",
+          "entered_before_2021_09": 59
+        }
+      },
+      "first_day": "2016-10-03",
+      "last_day": "2026-12-01",
+      "from_dated_ticker_lists": {
+        "0000073088": {
+          "title": "NORTHWESTERN CORP",
+          "copies": 32,
+          "first_copy": "2021-01-03",
+          "last_copy": "2023-10-03"
+        },
+        "0001993004": {
+          "title": "NorthWestern Energy Group, Inc.",
+          "copies": 26,
+          "first_copy": "2023-11-02",
+          "last_copy": "2026-11-01"
+        }
+      },
+      "candidates": [
+        {
+          "cik": "0000073088",
+          "annual_reports": [
+            {
+              "form": "10-K",
+              "filed": "2016-02-11",
+              "accession": "0000073088-16-000230",
+              "document": "nwe1231201510k.htm",
+              "chars_read": 297122,
+              "states_ticker": {
+                "NWE": [
+                  {
+                    "where": "body",
+                    "snippet": "CURITIES Our common stock, which is traded under the ticker symbol NWE, is listed on the N"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: (Title of each class) (Name of each exchange on which registered) Common Stock, $0.01 par value New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes x No o Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes o No x"
+            },
+            {
+              "form": "10-K",
+              "filed": "2023-02-17",
+              "accession": "0000073088-23-000028",
+              "document": "nwe-20221231.htm",
+              "chars_read": 308522,
+              "states_ticker": {
+                "NWE": [
+                  {
+                    "where": "cover",
+                    "snippet": "nt to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock NWE Nasdaq Stock Market"
+                  },
+                  {
+                    "where": "body",
+                    "snippet": "CURITIES Our common stock, which is traded under the ticker symbol NWE, is listed on the N"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock NWE Nasdaq Stock Market LLC Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes x No o Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes o No "
+            }
+          ],
+          "sec_name": "NORTHWESTERN CORP",
+          "tickers_today": [],
+          "former_names": [
+            "NORTHWESTERN PUBLIC SERVICE CO (to 1998-04-20)"
+          ],
+          "periodic_reports": {
+            "count": 120,
+            "first_filed": "1994-03-28",
+            "last_filed": "2023-10-27",
+            "filed_in_the_member_days": 29
+          }
+        },
+        {
+          "cik": "0001993004",
+          "annual_reports": [
+            {
+              "form": "10-K",
+              "filed": "2024-02-15",
+              "accession": "0001993004-24-000006",
+              "document": "nweg-20231231.htm",
+              "chars_read": 332914,
+              "states_ticker": {
+                "NWE": [
+                  {
+                    "where": "cover",
+                    "snippet": "nt to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock NWE Nasdaq Stock Market"
+                  },
+                  {
+                    "where": "body",
+                    "snippet": "CURITIES Our common stock, which is traded under the ticker symbol NWE, is listed on the N"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock NWE Nasdaq Stock Market LLC Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes x No o Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes o No "
+            },
+            {
+              "form": "10-K",
+              "filed": "2026-02-12",
+              "accession": "0001993004-26-000006",
+              "document": "nweg-20251231.htm",
+              "chars_read": 387266,
+              "states_ticker": {
+                "NWE": [
+                  {
+                    "where": "cover",
+                    "snippet": "nt to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock NWE Nasdaq Stock Market"
+                  },
+                  {
+                    "where": "body",
+                    "snippet": "CURITIES Our common stock, which is traded under the ticker symbol NWE, is listed on the N"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock NWE Nasdaq Stock Market LLC Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes x No o Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes o No "
+            }
+          ],
+          "sec_name": "NorthWestern Energy Group, Inc.",
+          "tickers_today": [
+            "NWE"
+          ],
+          "former_names": [],
+          "periodic_reports": {
+            "count": 13,
+            "first_filed": "2023-10-27",
+            "last_filed": "2026-11-05",
+            "filed_in_the_member_days": 13
+          }
+        }
+      ],
+      "how": "NOT SETTLED",
+      "settled": [],
+      "why": "2 candidate(s) state NWE in their own annual reports; 2 candidate(s)",
+      "stating": [
+        {
+          "cik": "0000073088",
+          "reports": [
+            {
+              "filed": "2016-02-11",
+              "accession": "0000073088-16-000230",
+              "where": "body"
+            },
+            {
+              "filed": "2023-02-17",
+              "accession": "0000073088-23-000028",
+              "where": "cover"
+            }
+          ]
+        },
+        {
+          "cik": "0001993004",
+          "reports": [
+            {
+              "filed": "2024-02-15",
+              "accession": "0001993004-24-000006",
+              "where": "cover"
+            },
+            {
+              "filed": "2026-02-12",
+              "accession": "0001993004-26-000006",
+              "where": "cover"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

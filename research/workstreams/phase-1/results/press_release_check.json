@@ -1,0 +1,1879 @@
+{
+  "run": {
+    "repo_commit": "49dc25898803e7bf19bf36fa5e909ae40c6a4a54",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "window": [
+    "2016-01-01",
+    "2021-08-31"
+  ],
+  "releases_read": 300,
+  "releases_with_no_summary_table": [
+    "2016-03-01-S-P-Dow-Jones-Indices-Announces-Changes-to-U-S-Indices-Intraday-Calculations.html",
+    "2016-06-07-S-P-Dow-Jones-Indices-Announces-Changes-to-the-Financial-Services-Select-Sector-Real-Estate-Select-Sector-and-Financial-.html",
+    "2017-07-11-MSCI-And-S-P-Dow-Jones-Indices-Announce-Consultation-On-Potential-Changes-To-The-Telecommunication-Services-Sector-In-Th.html",
+    "2017-07-31-S-P-Dow-Jones-Indices-Announces-Changes-to-the-S-P-U-S-Indices-Methodology-and-to-the-Pricing-of-Bankrupt-U-S-Listed-Sec.html",
+    "2018-01-18-S-P-Dow-Jones-Indices-Announces-Changes-to-the-S-P-U-S-Indices-and-S-P-DJIs-Equity-Indices-Policies-Practices-Methodolog.html",
+    "2018-04-26-S-P-Dow-Jones-Indices-Announces-Changes-to-the-S-P-U-S-Indices-and-Equity-Indices-Policies-Practices-Methodologies.html",
+    "2018-12-26-Phoenix-Replaces-Seattle-In-Top-Three-Cities-In-Annual-Gains-According-To-S-P-CoreLogic-Case-Shiller-Index.html",
+    "2019-08-27-Phoenix-Replaces-Las-Vegas-As-Top-City-in-Annual-Gains-According-to-S-P-CoreLogic-Case-Shiller-Index.html",
+    "2020-11-30-S-P-Dow-Jones-Indices-Announces-Implementation-of-Teslas-Addition-to-S-P-500.html"
+  ],
+  "events_in_all": 1625,
+  "events_once_each": 1624,
+  "events_in_window_by_index": {
+    "sp500": 251,
+    "sp400": 574,
+    "sp600": 749,
+    "sp100": 28
+  },
+  "log_rows_in_window": {
+    "sp500": 141,
+    "sp400": 293
+  },
+  "events_checked": 825,
+  "matched": 804,
+  "matched_on_a_different_date": [
+    {
+      "index": "sp500",
+      "company": "Willis Towers Watson",
+      "action": "added",
+      "release_date": "2016-01-04",
+      "log_date": "2016-01-05",
+      "log_ticker": "WLTW"
+    },
+    {
+      "index": "sp500",
+      "company": "Fossil Group",
+      "action": "removed",
+      "release_date": "2016-01-04",
+      "log_date": "2016-01-05",
+      "log_ticker": "FOSL"
+    },
+    {
+      "index": "sp400",
+      "company": "Fossil Group",
+      "action": "added",
+      "release_date": "2016-01-04",
+      "log_date": "2016-01-05",
+      "log_ticker": "FOSL"
+    },
+    {
+      "index": "sp400",
+      "company": "Towers Watson",
+      "action": "removed",
+      "release_date": "2016-01-04",
+      "log_date": "2016-01-05",
+      "log_ticker": "TW"
+    },
+    {
+      "index": "sp400",
+      "company": "Microsemi",
+      "action": "added",
+      "release_date": "2016-01-15",
+      "log_date": "2016-01-19",
+      "log_ticker": "MSCC"
+    },
+    {
+      "index": "sp400",
+      "company": "Atwood Oceanics",
+      "action": "removed",
+      "release_date": "2016-01-15",
+      "log_date": "2016-01-19",
+      "log_ticker": "ATW"
+    },
+    {
+      "index": "sp500",
+      "company": "Extra Space Storage",
+      "action": "added",
+      "release_date": "2016-01-15",
+      "log_date": "2016-01-19",
+      "log_ticker": "EXR"
+    },
+    {
+      "index": "sp500",
+      "company": "Chubb",
+      "action": "removed",
+      "release_date": "2016-01-15",
+      "log_date": "2016-01-19",
+      "log_ticker": "ACE"
+    },
+    {
+      "index": "sp400",
+      "company": "EPR Properties",
+      "action": "added",
+      "release_date": "2016-01-15",
+      "log_date": "2016-01-19",
+      "log_ticker": "EPR"
+    },
+    {
+      "index": "sp400",
+      "company": "Extra Space Storage",
+      "action": "removed",
+      "release_date": "2016-01-15",
+      "log_date": "2016-01-19",
+      "log_ticker": "EXR"
+    },
+    {
+      "index": "sp400",
+      "company": "Pool",
+      "action": "added",
+      "release_date": "2016-01-26",
+      "log_date": "2016-01-27",
+      "log_ticker": "POOL"
+    },
+    {
+      "index": "sp400",
+      "company": "BioMed Realty Trust",
+      "action": "removed",
+      "release_date": "2016-01-26",
+      "log_date": "2016-01-27",
+      "log_ticker": "BMR"
+    },
+    {
+      "index": "sp500",
+      "company": "Federal Realty Trust",
+      "action": "added",
+      "release_date": "2016-01-29",
+      "log_date": "2016-02-01",
+      "log_ticker": "FRT"
+    },
+    {
+      "index": "sp500",
+      "company": "Broadcom",
+      "action": "removed",
+      "release_date": "2016-01-29",
+      "log_date": "2016-02-01",
+      "log_ticker": "BRCM"
+    },
+    {
+      "index": "sp400",
+      "company": "Curtiss-Wright",
+      "action": "added",
+      "release_date": "2016-01-29",
+      "log_date": "2016-02-01",
+      "log_ticker": "CW"
+    },
+    {
+      "index": "sp400",
+      "company": "Federal Realty Trust",
+      "action": "removed",
+      "release_date": "2016-01-29",
+      "log_date": "2016-02-01",
+      "log_ticker": "FRT"
+    },
+    {
+      "index": "sp400",
+      "company": "comScore",
+      "action": "added",
+      "release_date": "2016-01-29",
+      "log_date": "2016-02-01",
+      "log_ticker": "SCOR"
+    },
+    {
+      "index": "sp400",
+      "company": "Chemours",
+      "action": "removed",
+      "release_date": "2016-01-29",
+      "log_date": "2016-02-01",
+      "log_ticker": "CC"
+    },
+    {
+      "index": "sp500",
+      "company": "Citizens Financial Group",
+      "action": "added",
+      "release_date": "2016-01-29",
+      "log_date": "2016-02-01",
+      "log_ticker": "CFG"
+    },
+    {
+      "index": "sp500",
+      "company": "Precision Castparts",
+      "action": "removed",
+      "release_date": "2016-01-29",
+      "log_date": "2016-02-01",
+      "log_ticker": "PCP"
+    },
+    {
+      "index": "sp400",
+      "company": "Sprouts Farmers Market",
+      "action": "added",
+      "release_date": "2016-02-08",
+      "log_date": "2016-02-09",
+      "log_ticker": "SFM"
+    },
+    {
+      "index": "sp400",
+      "company": "SolarWinds",
+      "action": "removed",
+      "release_date": "2016-02-08",
+      "log_date": "2016-02-09",
+      "log_ticker": "SWI"
+    },
+    {
+      "index": "sp400",
+      "company": "F.N.B.",
+      "action": "added",
+      "release_date": "2016-02-12",
+      "log_date": "2016-02-09",
+      "log_ticker": "FNB"
+    },
+    {
+      "index": "sp400",
+      "company": "Rent \u2013A-Center",
+      "action": "removed",
+      "release_date": "2016-02-12",
+      "log_date": "2016-02-09",
+      "log_ticker": "RCII"
+    },
+    {
+      "index": "sp500",
+      "company": "Concho Resources",
+      "action": "added",
+      "release_date": "2016-02-19",
+      "log_date": "2016-02-22",
+      "log_ticker": "CXO"
+    },
+    {
+      "index": "sp500",
+      "company": "Plum Creek Timber",
+      "action": "removed",
+      "release_date": "2016-02-19",
+      "log_date": "2016-02-22",
+      "log_ticker": "PCL"
+    },
+    {
+      "index": "sp400",
+      "company": "Snyder's-Lance",
+      "action": "added",
+      "release_date": "2016-02-24",
+      "log_date": "2016-02-25",
+      "log_ticker": "LNCE"
+    },
+    {
+      "index": "sp400",
+      "company": "California Resources",
+      "action": "removed",
+      "release_date": "2016-02-24",
+      "log_date": "2016-02-25",
+      "log_ticker": "CRC"
+    },
+    {
+      "index": "sp400",
+      "company": "New Jersey Resources",
+      "action": "added",
+      "release_date": "2016-03-07",
+      "log_date": "2016-03-08",
+      "log_ticker": "NJR"
+    },
+    {
+      "index": "sp400",
+      "company": "StanCorp Financial",
+      "action": "removed",
+      "release_date": "2016-03-07",
+      "log_date": "2016-03-08",
+      "log_ticker": "SFG"
+    },
+    {
+      "index": "sp400",
+      "company": "PrivateBancorp",
+      "action": "added",
+      "release_date": "2016-02-29",
+      "log_date": "2016-03-01",
+      "log_ticker": "PVTB"
+    },
+    {
+      "index": "sp400",
+      "company": "Sirona Dental Systems",
+      "action": "removed",
+      "release_date": "2016-02-29",
+      "log_date": "2016-03-01",
+      "log_ticker": "SIRO"
+    },
+    {
+      "index": "sp500",
+      "company": "American Water Works",
+      "action": "added",
+      "release_date": "2016-03-03",
+      "log_date": "2016-03-04",
+      "log_ticker": "AWK"
+    },
+    {
+      "index": "sp500",
+      "company": "CONSOL Energy",
+      "action": "removed",
+      "release_date": "2016-03-03",
+      "log_date": "2016-03-04",
+      "log_ticker": "CNX"
+    },
+    {
+      "index": "sp400",
+      "company": "CONSOL Energy",
+      "action": "added",
+      "release_date": "2016-03-03",
+      "log_date": "2016-03-04",
+      "log_ticker": "CNX"
+    },
+    {
+      "index": "sp400",
+      "company": "Solera",
+      "action": "removed",
+      "release_date": "2016-03-03",
+      "log_date": "2016-03-04",
+      "log_ticker": "SLH"
+    },
+    {
+      "index": "sp500",
+      "company": "UDR",
+      "action": "added",
+      "release_date": "2016-03-04",
+      "log_date": "2016-03-07",
+      "log_ticker": "UDR"
+    },
+    {
+      "index": "sp500",
+      "company": "Keurig Green Mountain",
+      "action": "removed",
+      "release_date": "2016-03-04",
+      "log_date": "2016-03-07",
+      "log_ticker": "GMCR"
+    },
+    {
+      "index": "sp400",
+      "company": "Healthcare Realty Trust",
+      "action": "added",
+      "release_date": "2016-03-04",
+      "log_date": "2016-03-07",
+      "log_ticker": "HR"
+    },
+    {
+      "index": "sp400",
+      "company": "UDR",
+      "action": "removed",
+      "release_date": "2016-03-04",
+      "log_date": "2016-03-07",
+      "log_ticker": "UDR"
+    },
+    {
+      "index": "sp500",
+      "company": "Hologic",
+      "action": "added",
+      "release_date": "2016-03-29",
+      "log_date": "2016-03-30",
+      "log_ticker": "HOLX"
+    },
+    {
+      "index": "sp500",
+      "company": "Centene",
+      "action": "added",
+      "release_date": "2016-03-29",
+      "log_date": "2016-03-30",
+      "log_ticker": "CNC"
+    },
+    {
+      "index": "sp500",
+      "company": "Pepco Holdings",
+      "action": "removed",
+      "release_date": "2016-03-29",
+      "log_date": "2016-03-30",
+      "log_ticker": "POM"
+    },
+    {
+      "index": "sp500",
+      "company": "Ensco",
+      "action": "removed",
+      "release_date": "2016-03-29",
+      "log_date": "2016-03-30",
+      "log_ticker": "ESV"
+    },
+    {
+      "index": "sp400",
+      "company": "Abiomed",
+      "action": "added",
+      "release_date": "2016-03-29",
+      "log_date": "2016-03-30",
+      "log_ticker": "ABMD"
+    },
+    {
+      "index": "sp400",
+      "company": "Ensco",
+      "action": "added",
+      "release_date": "2016-03-29",
+      "log_date": "2016-03-30",
+      "log_ticker": "ESV"
+    },
+    {
+      "index": "sp400",
+      "company": "First Industrial Realty",
+      "action": "added",
+      "release_date": "2016-03-29",
+      "log_date": "2016-03-30",
+      "log_ticker": "FR"
+    },
+    {
+      "index": "sp400",
+      "company": "Hologic",
+      "action": "removed",
+      "release_date": "2016-03-29",
+      "log_date": "2016-03-30",
+      "log_ticker": "HOLX"
+    },
+    {
+      "index": "sp400",
+      "company": "Centene",
+      "action": "removed",
+      "release_date": "2016-03-29",
+      "log_date": "2016-03-30",
+      "log_ticker": "CNC"
+    },
+    {
+      "index": "sp400",
+      "company": "Health Net",
+      "action": "removed",
+      "release_date": "2016-03-29",
+      "log_date": "2016-03-30",
+      "log_ticker": "HNT"
+    },
+    {
+      "index": "sp500",
+      "company": "Foot Locker",
+      "action": "added",
+      "release_date": "2016-04-01",
+      "log_date": "2016-04-04",
+      "log_ticker": "FL"
+    },
+    {
+      "index": "sp500",
+      "company": "Cameron International",
+      "action": "removed",
+      "release_date": "2016-04-01",
+      "log_date": "2016-04-04",
+      "log_ticker": "CAM"
+    },
+    {
+      "index": "sp400",
+      "company": "DCT Industrial Trust",
+      "action": "added",
+      "release_date": "2016-04-01",
+      "log_date": "2016-04-04",
+      "log_ticker": "DCT"
+    },
+    {
+      "index": "sp400",
+      "company": "Foot Locker",
+      "action": "removed",
+      "release_date": "2016-04-01",
+      "log_date": "2016-04-04",
+      "log_ticker": "FL"
+    },
+    {
+      "index": "sp400",
+      "company": "WebMD Health",
+      "action": "added",
+      "release_date": "2016-04-01",
+      "log_date": "2016-04-04",
+      "log_ticker": "WBMD"
+    },
+    {
+      "index": "sp400",
+      "company": "SunEdison",
+      "action": "removed",
+      "release_date": "2016-04-01",
+      "log_date": "2016-04-04",
+      "log_ticker": "SUNE"
+    },
+    {
+      "index": "sp500",
+      "company": "Tenet Healthcare",
+      "action": "removed",
+      "release_date": "2016-04-15",
+      "log_date": "2016-04-18",
+      "log_ticker": "THC"
+    },
+    {
+      "index": "sp400",
+      "company": "Tenet Healthcare",
+      "action": "added",
+      "release_date": "2016-04-15",
+      "log_date": "2016-04-18",
+      "log_ticker": "THC"
+    },
+    {
+      "index": "sp400",
+      "company": "Jarden",
+      "action": "removed",
+      "release_date": "2016-04-15",
+      "log_date": "2016-04-18",
+      "log_ticker": "JAH"
+    },
+    {
+      "index": "sp400",
+      "company": "Prestige Brands Holdings",
+      "action": "added",
+      "release_date": "2016-04-13",
+      "log_date": "2016-04-14",
+      "log_ticker": "PBH"
+    },
+    {
+      "index": "sp400",
+      "company": "Cleco",
+      "action": "removed",
+      "release_date": "2016-04-13",
+      "log_date": "2016-04-14",
+      "log_ticker": "CNL"
+    },
+    {
+      "index": "sp500",
+      "company": "Global Payments",
+      "action": "added",
+      "release_date": "2016-04-22",
+      "log_date": "2016-04-25",
+      "log_ticker": "GPN"
+    },
+    {
+      "index": "sp500",
+      "company": "GameStop",
+      "action": "removed",
+      "release_date": "2016-04-22",
+      "log_date": "2016-04-25",
+      "log_ticker": "GME"
+    },
+    {
+      "index": "sp500",
+      "company": "Acuity Brands",
+      "action": "added",
+      "release_date": "2016-05-02",
+      "log_date": "2016-05-03",
+      "log_ticker": "AYI"
+    },
+    {
+      "index": "sp500",
+      "company": "ADT Corp",
+      "action": "removed",
+      "release_date": "2016-05-02",
+      "log_date": "2016-05-03",
+      "log_ticker": "ADT"
+    },
+    {
+      "index": "sp400",
+      "company": "ViaSat",
+      "action": "added",
+      "release_date": "2016-05-02",
+      "log_date": "2016-05-03",
+      "log_ticker": "VSAT"
+    },
+    {
+      "index": "sp400",
+      "company": "Acuity Brands",
+      "action": "removed",
+      "release_date": "2016-05-02",
+      "log_date": "2016-05-03",
+      "log_ticker": "AYI"
+    },
+    {
+      "index": "sp500",
+      "company": "Alaska Air",
+      "action": "added",
+      "release_date": "2016-05-12",
+      "log_date": "2016-05-13",
+      "log_ticker": "ALK"
+    },
+    {
+      "index": "sp500",
+      "company": "SanDisk",
+      "action": "removed",
+      "release_date": "2016-05-12",
+      "log_date": "2016-05-13",
+      "log_ticker": "SNDK"
+    },
+    {
+      "index": "sp500",
+      "company": "Digital Realty Trust",
+      "action": "added",
+      "release_date": "2016-05-17",
+      "log_date": "2016-05-18",
+      "log_ticker": "DLR"
+    },
+    {
+      "index": "sp500",
+      "company": "Time Warner Cable",
+      "action": "removed",
+      "release_date": "2016-05-17",
+      "log_date": "2016-05-18",
+      "log_ticker": "TWC"
+    },
+    {
+      "index": "sp500",
+      "company": "LKQ",
+      "action": "added",
+      "release_date": "2016-05-20",
+      "log_date": "2016-05-23",
+      "log_ticker": "LKQ"
+    },
+    {
+      "index": "sp500",
+      "company": "Airgas",
+      "action": "removed",
+      "release_date": "2016-05-20",
+      "log_date": "2016-05-23",
+      "log_ticker": "ARG"
+    },
+    {
+      "index": "sp400",
+      "company": "Medical Properties Trust",
+      "action": "added",
+      "release_date": "2016-05-20",
+      "log_date": "2016-05-23",
+      "log_ticker": "MPW"
+    },
+    {
+      "index": "sp400",
+      "company": "LKQ",
+      "action": "removed",
+      "release_date": "2016-05-20",
+      "log_date": "2016-05-23",
+      "log_ticker": "LKQ"
+    },
+    {
+      "index": "sp500",
+      "company": "Arthur J Gallagher & Co.",
+      "action": "added",
+      "release_date": "2016-05-27",
+      "log_date": "2016-05-31",
+      "log_ticker": "AJG"
+    },
+    {
+      "index": "sp500",
+      "company": "Coca-Cola Enterprises",
+      "action": "removed",
+      "release_date": "2016-05-27",
+      "log_date": "2016-05-31",
+      "log_ticker": "CCE"
+    },
+    {
+      "index": "sp500",
+      "company": "TransDigm Group",
+      "action": "added",
+      "release_date": "2016-06-02",
+      "log_date": "2016-06-03",
+      "log_ticker": "TDG"
+    },
+    {
+      "index": "sp500",
+      "company": "Baxalta",
+      "action": "removed",
+      "release_date": "2016-06-02",
+      "log_date": "2016-06-03",
+      "log_ticker": "BXLT"
+    },
+    {
+      "index": "sp500",
+      "company": "Fortune Brands Home & Security",
+      "action": "added",
+      "release_date": "2016-06-23",
+      "log_date": "2016-06-22",
+      "log_ticker": "FBHS"
+    },
+    {
+      "index": "sp500",
+      "company": "Cablevision Systems",
+      "action": "removed",
+      "release_date": "2016-06-23",
+      "log_date": "2016-06-22",
+      "log_ticker": "CVC"
+    },
+    {
+      "index": "sp400",
+      "company": "Churchill Downs",
+      "action": "added",
+      "release_date": "2016-06-23",
+      "log_date": "2016-06-24",
+      "log_ticker": "CHDN"
+    },
+    {
+      "index": "sp400",
+      "company": "Fortune Brands Home & Security",
+      "action": "removed",
+      "release_date": "2016-06-23",
+      "log_date": "2016-06-24",
+      "log_ticker": "FBHS"
+    },
+    {
+      "index": "sp500",
+      "company": "Albemarle",
+      "action": "added",
+      "release_date": "2016-06-30",
+      "log_date": "2016-07-01",
+      "log_ticker": "ALB"
+    },
+    {
+      "index": "sp500",
+      "company": "TECO Energy",
+      "action": "removed",
+      "release_date": "2016-06-30",
+      "log_date": "2016-07-01",
+      "log_ticker": "TE"
+    },
+    {
+      "index": "sp500",
+      "company": "Fortive",
+      "action": "added",
+      "release_date": "2016-07-01",
+      "log_date": "2016-07-05",
+      "log_ticker": "FTV"
+    },
+    {
+      "index": "sp500",
+      "company": "Alliant Energy",
+      "action": "added",
+      "release_date": "2016-06-30",
+      "log_date": "2016-07-01",
+      "log_ticker": "LNT"
+    },
+    {
+      "index": "sp500",
+      "company": "AGL Resources",
+      "action": "removed",
+      "release_date": "2016-06-30",
+      "log_date": "2016-07-01",
+      "log_ticker": "GAS"
+    },
+    {
+      "index": "sp400",
+      "company": "Dycom Industries",
+      "action": "added",
+      "release_date": "2016-08-18",
+      "log_date": "2016-08-19",
+      "log_ticker": "DY"
+    },
+    {
+      "index": "sp400",
+      "company": "FirstMerit",
+      "action": "removed",
+      "release_date": "2016-08-18",
+      "log_date": "2016-08-19",
+      "log_ticker": "FMER"
+    },
+    {
+      "index": "sp400",
+      "company": "Chemical Financial",
+      "action": "added",
+      "release_date": "2016-08-31",
+      "log_date": "2016-09-01",
+      "log_ticker": "CHFC"
+    },
+    {
+      "index": "sp400",
+      "company": "SuperValu",
+      "action": "removed",
+      "release_date": "2016-08-31",
+      "log_date": "2016-09-01",
+      "log_ticker": "SVU"
+    },
+    {
+      "index": "sp400",
+      "company": "EnerSys",
+      "action": "added",
+      "release_date": "2016-08-25",
+      "log_date": "2016-08-26",
+      "log_ticker": "ENS"
+    },
+    {
+      "index": "sp400",
+      "company": "DreamWorks Animation",
+      "action": "removed",
+      "release_date": "2016-08-25",
+      "log_date": "2016-08-26",
+      "log_ticker": "DWA"
+    },
+    {
+      "index": "sp500",
+      "company": "Mettler-Toledo",
+      "action": "added",
+      "release_date": "2016-09-02",
+      "log_date": "2016-09-06",
+      "log_ticker": "MTD"
+    },
+    {
+      "index": "sp500",
+      "company": "Charter",
+      "action": "added",
+      "release_date": "2016-09-07",
+      "log_date": "2016-09-08",
+      "log_ticker": "CHTR"
+    },
+    {
+      "index": "sp500",
+      "company": "EMC",
+      "action": "removed",
+      "release_date": "2016-09-07",
+      "log_date": "2016-09-08",
+      "log_ticker": "EMC"
+    },
+    {
+      "index": "sp500",
+      "company": "Owens-Illinois",
+      "action": "removed",
+      "release_date": "2016-12-01",
+      "log_date": "2016-12-02",
+      "log_ticker": "OI"
+    },
+    {
+      "index": "sp500",
+      "company": "Legg Mason",
+      "action": "removed",
+      "release_date": "2016-12-01",
+      "log_date": "2016-12-02",
+      "log_ticker": "LM"
+    },
+    {
+      "index": "sp500",
+      "company": "IDEXX",
+      "action": "added",
+      "release_date": "2017-01-04",
+      "log_date": "2017-01-05",
+      "log_ticker": "IDXX"
+    },
+    {
+      "index": "sp500",
+      "company": "St. Jude",
+      "action": "removed",
+      "release_date": "2017-01-04",
+      "log_date": "2017-01-05",
+      "log_ticker": "STJ"
+    },
+    {
+      "index": "sp400",
+      "company": "LogMeIn",
+      "action": "added",
+      "release_date": "2017-02-01",
+      "log_date": "2017-02-02",
+      "log_ticker": "LOGM"
+    },
+    {
+      "index": "sp400",
+      "company": "Triumph Group",
+      "action": "removed",
+      "release_date": "2017-02-01",
+      "log_date": "2017-02-02",
+      "log_ticker": "TGI"
+    },
+    {
+      "index": "sp400",
+      "company": "Bioverativ",
+      "action": "added",
+      "release_date": "2017-02-02",
+      "log_date": "2017-02-03",
+      "log_ticker": "BIVV"
+    },
+    {
+      "index": "sp400",
+      "company": "Cooper Tire & Rubber",
+      "action": "added",
+      "release_date": "2017-02-10",
+      "log_date": "2017-02-13",
+      "log_ticker": "CTB"
+    },
+    {
+      "index": "sp400",
+      "company": "comScore",
+      "action": "removed",
+      "release_date": "2017-02-10",
+      "log_date": "2017-02-13",
+      "log_ticker": "SCOR"
+    },
+    {
+      "index": "sp400",
+      "company": "JBG SMITH Properties",
+      "action": "added",
+      "release_date": "2017-07-18",
+      "log_date": "2017-07-19",
+      "log_ticker": "JBGS"
+    },
+    {
+      "index": "sp400",
+      "company": "Chico's FAS",
+      "action": "removed",
+      "release_date": "2017-07-18",
+      "log_date": "2017-07-19",
+      "log_ticker": "CHS"
+    },
+    {
+      "index": "sp500",
+      "company": "Brighthouse Financial",
+      "action": "added",
+      "release_date": "2017-08-07",
+      "log_date": "2017-08-08",
+      "log_ticker": "BHF"
+    },
+    {
+      "index": "sp500",
+      "company": "WellCare Health Plans",
+      "action": "added",
+      "release_date": "2018-09-17",
+      "log_date": "2018-09-14",
+      "log_ticker": "WCG"
+    },
+    {
+      "index": "sp500",
+      "company": "XL Group",
+      "action": "removed",
+      "release_date": "2018-09-17",
+      "log_date": "2018-09-14",
+      "log_ticker": "XL"
+    },
+    {
+      "index": "sp400",
+      "company": "Ligand Pharmaceuticals",
+      "action": "added",
+      "release_date": "2018-11-06",
+      "log_date": "2018-11-13",
+      "log_ticker": "LGND"
+    },
+    {
+      "index": "sp400",
+      "company": "Keysight Technologies",
+      "action": "removed",
+      "release_date": "2018-11-06",
+      "log_date": "2018-11-13",
+      "log_ticker": "KEYS"
+    },
+    {
+      "index": "sp500",
+      "company": "Fluor",
+      "action": "removed",
+      "release_date": "2019-06-04",
+      "log_date": "2019-06-03",
+      "log_ticker": "FLR"
+    },
+    {
+      "index": "sp400",
+      "company": "FTI Consulting",
+      "action": "added",
+      "release_date": "2019-10-30",
+      "log_date": "2019-10-24",
+      "log_ticker": "FCN"
+    },
+    {
+      "index": "sp400",
+      "company": "Medidata Solutions",
+      "action": "removed",
+      "release_date": "2019-10-30",
+      "log_date": "2019-10-24",
+      "log_ticker": "MDSO"
+    },
+    {
+      "index": "sp400",
+      "company": "Ceridian HCM Holding",
+      "action": "added",
+      "release_date": "2019-11-05",
+      "log_date": "2019-10-30",
+      "log_ticker": "CDAY"
+    },
+    {
+      "index": "sp400",
+      "company": "BJ's Wholesale Club Holdings",
+      "action": "added",
+      "release_date": "2019-11-05",
+      "log_date": "2019-10-30",
+      "log_ticker": "BJ"
+    },
+    {
+      "index": "sp400",
+      "company": "Oceaneering International",
+      "action": "removed",
+      "release_date": "2019-11-05",
+      "log_date": "2019-10-30",
+      "log_ticker": "OII"
+    },
+    {
+      "index": "sp400",
+      "company": "Covetrus",
+      "action": "removed",
+      "release_date": "2019-11-05",
+      "log_date": "2019-10-30",
+      "log_ticker": "CVET"
+    },
+    {
+      "index": "sp400",
+      "company": "Cabot Microelectronics",
+      "action": "added",
+      "release_date": "2019-12-09",
+      "log_date": "2019-12-02",
+      "log_ticker": "CCMP"
+    },
+    {
+      "index": "sp400",
+      "company": "Old Dominion Freight Line",
+      "action": "removed",
+      "release_date": "2019-12-09",
+      "log_date": "2019-12-02",
+      "log_ticker": "ODFL"
+    },
+    {
+      "index": "sp400",
+      "company": "Choice Hotels International",
+      "action": "added",
+      "release_date": "2019-12-17",
+      "log_date": "2019-12-10",
+      "log_ticker": "CHH"
+    },
+    {
+      "index": "sp400",
+      "company": "Plantronics",
+      "action": "removed",
+      "release_date": "2019-12-17",
+      "log_date": "2019-12-10",
+      "log_ticker": "PLT"
+    },
+    {
+      "index": "sp400",
+      "company": "Columbia Sportswear",
+      "action": "added",
+      "release_date": "2019-12-23",
+      "log_date": "2019-12-17",
+      "log_ticker": "COLM"
+    },
+    {
+      "index": "sp400",
+      "company": "Uniti Group",
+      "action": "removed",
+      "release_date": "2019-12-23",
+      "log_date": "2019-12-17",
+      "log_ticker": "UNIT"
+    },
+    {
+      "index": "sp400",
+      "company": "RH",
+      "action": "added",
+      "release_date": "2020-01-02",
+      "log_date": "2019-12-26",
+      "log_ticker": "RH"
+    },
+    {
+      "index": "sp400",
+      "company": "Genesee & Wyoming",
+      "action": "removed",
+      "release_date": "2020-01-02",
+      "log_date": "2019-12-26",
+      "log_ticker": "GWR"
+    },
+    {
+      "index": "sp400",
+      "company": "CIT Group",
+      "action": "added",
+      "release_date": "2020-01-27",
+      "log_date": "2020-01-21",
+      "log_ticker": "CIT"
+    },
+    {
+      "index": "sp400",
+      "company": "Tanger Factory Outlet Centers",
+      "action": "removed",
+      "release_date": "2020-01-27",
+      "log_date": "2020-01-21",
+      "log_ticker": "SKT"
+    },
+    {
+      "index": "sp400",
+      "company": "Darling Ingredients",
+      "action": "added",
+      "release_date": "2020-02-04",
+      "log_date": "2020-01-29",
+      "log_ticker": "DAR"
+    },
+    {
+      "index": "sp400",
+      "company": "Liberty Property Trust",
+      "action": "removed",
+      "release_date": "2020-02-04",
+      "log_date": "2020-01-29",
+      "log_ticker": "LPT"
+    },
+    {
+      "index": "sp400",
+      "company": "Taylor Morrison Home",
+      "action": "added",
+      "release_date": "2020-02-06",
+      "log_date": "2020-01-31",
+      "log_ticker": "TMHC"
+    },
+    {
+      "index": "sp400",
+      "company": "Green Dot",
+      "action": "removed",
+      "release_date": "2020-02-06",
+      "log_date": "2020-01-31",
+      "log_ticker": "GDOT"
+    },
+    {
+      "index": "sp400",
+      "company": "Generac Holdings",
+      "action": "added",
+      "release_date": "2020-02-13",
+      "log_date": "2020-02-07",
+      "log_ticker": "GNRC"
+    },
+    {
+      "index": "sp400",
+      "company": "Alexander & Baldwin",
+      "action": "removed",
+      "release_date": "2020-02-13",
+      "log_date": "2020-02-07",
+      "log_ticker": "ALEX"
+    },
+    {
+      "index": "sp400",
+      "company": "Cimarex Energy",
+      "action": "added",
+      "release_date": "2020-03-03",
+      "log_date": "2020-02-27",
+      "log_ticker": "XEC"
+    },
+    {
+      "index": "sp400",
+      "company": "Chesapeake Energy",
+      "action": "removed",
+      "release_date": "2020-03-03",
+      "log_date": "2020-02-27",
+      "log_ticker": "CHK"
+    },
+    {
+      "index": "sp400",
+      "company": "LHC Group",
+      "action": "added",
+      "release_date": "2020-04-17",
+      "log_date": "2020-04-13",
+      "log_ticker": "LHCG"
+    },
+    {
+      "index": "sp400",
+      "company": "Cypress Semiconductor",
+      "action": "removed",
+      "release_date": "2020-04-17",
+      "log_date": "2020-04-13",
+      "log_ticker": "CY"
+    },
+    {
+      "index": "sp400",
+      "company": "Enphase Energy",
+      "action": "added",
+      "release_date": "2020-05-01",
+      "log_date": "2020-04-27",
+      "log_ticker": "ENPH"
+    },
+    {
+      "index": "sp400",
+      "company": "Paylocity",
+      "action": "added",
+      "release_date": "2020-05-01",
+      "log_date": "2020-04-27",
+      "log_ticker": "PCTY"
+    },
+    {
+      "index": "sp400",
+      "company": "Core Laboratories",
+      "action": "removed",
+      "release_date": "2020-05-01",
+      "log_date": "2020-04-27",
+      "log_ticker": "CLB"
+    },
+    {
+      "index": "sp400",
+      "company": "Meredith",
+      "action": "removed",
+      "release_date": "2020-05-01",
+      "log_date": "2020-04-27",
+      "log_ticker": "MDP"
+    },
+    {
+      "index": "sp400",
+      "company": "STORE Capital",
+      "action": "added",
+      "release_date": "2020-05-12",
+      "log_date": "2020-05-06",
+      "log_ticker": "STOR"
+    },
+    {
+      "index": "sp400",
+      "company": "Domino's Pizza",
+      "action": "removed",
+      "release_date": "2020-05-12",
+      "log_date": "2020-05-06",
+      "log_ticker": "DPZ"
+    },
+    {
+      "index": "sp400",
+      "company": "Physicians Realty Trust",
+      "action": "added",
+      "release_date": "2020-05-22",
+      "log_date": "2020-05-18",
+      "log_ticker": "DOC"
+    },
+    {
+      "index": "sp400",
+      "company": "West Pharmaceutical Services",
+      "action": "removed",
+      "release_date": "2020-05-22",
+      "log_date": "2020-05-18",
+      "log_ticker": "WST"
+    },
+    {
+      "index": "sp400",
+      "company": "Essent Group",
+      "action": "added",
+      "release_date": "2020-06-01",
+      "log_date": "2020-05-26",
+      "log_ticker": "ESNT"
+    },
+    {
+      "index": "sp400",
+      "company": "Patterson-UTI Energy",
+      "action": "removed",
+      "release_date": "2020-06-01",
+      "log_date": "2020-05-26",
+      "log_ticker": "PTEN"
+    },
+    {
+      "index": "sp400",
+      "company": "Hudson Pacific Properties",
+      "action": "added",
+      "release_date": "2020-06-01",
+      "log_date": "2020-05-27",
+      "log_ticker": "HPP"
+    },
+    {
+      "index": "sp400",
+      "company": "Diversified Healthcare Trust",
+      "action": "removed",
+      "release_date": "2020-06-01",
+      "log_date": "2020-05-27",
+      "log_ticker": "DHC"
+    }
+  ],
+  "matched_more_than_a_week_apart": [
+    {
+      "index": "sp400",
+      "company": "Insperity",
+      "action": "added",
+      "release_date": "2018-11-19",
+      "log_date": "2018-11-06",
+      "log_ticker": "NSP",
+      "days_apart": 13
+    },
+    {
+      "index": "sp400",
+      "company": "LifePoint Health",
+      "action": "removed",
+      "release_date": "2018-11-19",
+      "log_date": "2018-11-06",
+      "log_ticker": "LPNT",
+      "days_apart": 13
+    },
+    {
+      "index": "sp400",
+      "company": "RLI",
+      "action": "added",
+      "release_date": "2019-12-05",
+      "log_date": "2019-11-27",
+      "log_ticker": "RLI",
+      "days_apart": 8
+    },
+    {
+      "index": "sp400",
+      "company": "W.R. Berkley",
+      "action": "removed",
+      "release_date": "2019-12-05",
+      "log_date": "2019-11-27",
+      "log_ticker": "WRB",
+      "days_apart": 8
+    },
+    {
+      "index": "sp400",
+      "company": "Affiliated Managers Group",
+      "action": "added",
+      "release_date": "2019-12-23",
+      "log_date": "2019-12-13",
+      "log_ticker": "AMG",
+      "days_apart": 10
+    },
+    {
+      "index": "sp400",
+      "company": "TripAdvisor",
+      "action": "added",
+      "release_date": "2019-12-23",
+      "log_date": "2019-12-13",
+      "log_ticker": "TRIP",
+      "days_apart": 10
+    },
+    {
+      "index": "sp400",
+      "company": "Macerich",
+      "action": "added",
+      "release_date": "2019-12-23",
+      "log_date": "2019-12-13",
+      "log_ticker": "MAC",
+      "days_apart": 10
+    },
+    {
+      "index": "sp400",
+      "company": "Grand Canyon Education",
+      "action": "added",
+      "release_date": "2019-12-23",
+      "log_date": "2019-12-13",
+      "log_ticker": "LOPE",
+      "days_apart": 10
+    },
+    {
+      "index": "sp400",
+      "company": "Lear",
+      "action": "added",
+      "release_date": "2019-12-23",
+      "log_date": "2019-12-13",
+      "log_ticker": "LEA",
+      "days_apart": 10
+    },
+    {
+      "index": "sp400",
+      "company": "Arrowhead Pharmaceuticals",
+      "action": "added",
+      "release_date": "2019-12-23",
+      "log_date": "2019-12-13",
+      "log_ticker": "ARWR",
+      "days_apart": 10
+    },
+    {
+      "index": "sp400",
+      "company": "Live Nation Entertainment",
+      "action": "removed",
+      "release_date": "2019-12-23",
+      "log_date": "2019-12-13",
+      "log_ticker": "LYV",
+      "days_apart": 10
+    },
+    {
+      "index": "sp400",
+      "company": "Zebra Technologies",
+      "action": "removed",
+      "release_date": "2019-12-23",
+      "log_date": "2019-12-13",
+      "log_ticker": "ZBRA",
+      "days_apart": 10
+    },
+    {
+      "index": "sp400",
+      "company": "STERIS",
+      "action": "removed",
+      "release_date": "2019-12-23",
+      "log_date": "2019-12-13",
+      "log_ticker": "STE",
+      "days_apart": 10
+    },
+    {
+      "index": "sp400",
+      "company": "Oasis Petroleum",
+      "action": "removed",
+      "release_date": "2019-12-23",
+      "log_date": "2019-12-13",
+      "log_ticker": "OAS",
+      "days_apart": 10
+    },
+    {
+      "index": "sp400",
+      "company": "Southwestern Energy",
+      "action": "removed",
+      "release_date": "2019-12-23",
+      "log_date": "2019-12-13",
+      "log_ticker": "SWN",
+      "days_apart": 10
+    },
+    {
+      "index": "sp400",
+      "company": "Granite Construction",
+      "action": "removed",
+      "release_date": "2019-12-23",
+      "log_date": "2019-12-13",
+      "log_ticker": "GVA",
+      "days_apart": 10
+    }
+  ],
+  "in_a_release_not_in_the_log": [
+    {
+      "index": "sp500",
+      "date": "2016-04-15",
+      "action": "added",
+      "company": "Ulta Salon, Cosmetics & Fragrances",
+      "release": "2016-04-07-Ulta-Salon-Cosmetics-Fragrance-Set-to-Join-the-S-P-500-Tenet-Healthcare-to-Join-S-P-MidCap-400.html",
+      "ticker": null
+    },
+    {
+      "index": "sp400",
+      "date": "2016-07-29",
+      "action": "removed",
+      "company": "First Niagara Financial Group",
+      "release": "2016-07-25-MB-Financial-to-Join-S-P-MidCap-400-BioTelemetry-and-Raven-Industries-to-Join-S-P-SmallCap-600.html",
+      "ticker": null
+    },
+    {
+      "index": "sp500",
+      "date": "2016-09-02",
+      "action": "removed",
+      "company": "Johnson Controls",
+      "release": "2016-08-25-Mettler-Toledo-International-Set-to-Join-the-S-P-500-Monolithic-Power-Systems-to-Join-S-P-MidCap-400-WCI-Communities-and.html",
+      "ticker": null
+    },
+    {
+      "index": "sp500",
+      "date": "2016-12-01",
+      "action": "added",
+      "company": "Mid-America Apartment Communities",
+      "release": "2016-11-29-Mid-America-Apartment-Communities-AmSurg-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600.html",
+      "ticker": null
+    },
+    {
+      "index": "sp500",
+      "date": "2016-12-01",
+      "action": "added",
+      "company": "AmSurg",
+      "release": "2016-11-29-Mid-America-Apartment-Communities-AmSurg-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600.html",
+      "ticker": null
+    },
+    {
+      "index": "sp400",
+      "date": "2016-12-01",
+      "action": "added",
+      "company": "Papa John's International",
+      "release": "2016-11-29-Mid-America-Apartment-Communities-AmSurg-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600.html",
+      "ticker": null
+    },
+    {
+      "index": "sp400",
+      "date": "2016-12-01",
+      "action": "removed",
+      "company": "Mid-America Apartment Communities",
+      "release": "2016-11-29-Mid-America-Apartment-Communities-AmSurg-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600.html",
+      "ticker": null
+    },
+    {
+      "index": "sp400",
+      "date": "2017-02-02",
+      "action": "removed",
+      "company": "RH",
+      "release": "2017-01-24-LogMeIn-and-Bioverativ-Set-to-Join-the-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600.html",
+      "ticker": null
+    },
+    {
+      "index": "sp500",
+      "date": "2017-04-04",
+      "action": "added",
+      "company": "Computer Sciences",
+      "release": "2017-03-28-Computer-Sciences-Set-to-Join-S-P-500-Southwestern-Energy-to-Join-S-P-MidCap-400.html",
+      "ticker": null
+    },
+    {
+      "index": "sp400",
+      "date": "2017-10-02",
+      "action": "removed",
+      "company": "PARAXEL",
+      "release": "2017-09-26-Six-Flags-Entertainment-and-Sterling-Bancorp-Set-to-Join-S-P-MidCap-400-Oil-States-Intl-and-KEMET-to-Join-S-P-SmallCap-6.html",
+      "ticker": null
+    },
+    {
+      "index": "sp400",
+      "date": "2017-10-02",
+      "action": "removed",
+      "company": "Oil States Int'l",
+      "release": "2017-09-26-Six-Flags-Entertainment-and-Sterling-Bancorp-Set-to-Join-S-P-MidCap-400-Oil-States-Intl-and-KEMET-to-Join-S-P-SmallCap-6.html",
+      "ticker": null
+    },
+    {
+      "index": "sp400",
+      "date": "2018-05-31",
+      "action": "added",
+      "company": "Wyndham Worldwide",
+      "release": "2018-05-25-ABIOMED-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600.html",
+      "ticker": null
+    },
+    {
+      "index": "sp400",
+      "date": "2018-08-01",
+      "action": "added",
+      "company": "World Wresting Entertainment",
+      "release": "2018-07-26-World-Wrestling-Entertainment-Set-to-Join-S-P-MidCap-400-Granite-Point-Mortgage-Trust-to-Join-S-P-SmallCap-600.html",
+      "ticker": null
+    },
+    {
+      "index": "sp400",
+      "date": "2018-09-04",
+      "action": "added",
+      "company": "Marriot Vacations Worldwide",
+      "release": "2018-08-28-Marriot-Vacations-Worldwide-Set-to-Join-S-P-MidCap-400-and-Unisys-to-Join-S-P-SmallCap-600.html",
+      "ticker": null
+    },
+    {
+      "index": "sp500",
+      "date": "2019-01-18",
+      "action": "removed",
+      "company": "PG&E",
+      "release": "2019-01-15-Teleflex-Set-to-Join-S-P-500-Green-Dot-to-Join-S-P-MidCap-400-Mercer-International-to-Join-S-P-SmallCap-600.html",
+      "ticker": null
+    },
+    {
+      "index": "sp500",
+      "date": "2019-03-19",
+      "action": "added",
+      "company": "*GICS effective March 20",
+      "release": "2019-03-14-Fox-Set-to-Join-S-P-500-Adobe-to-Join-S-P-100.html",
+      "ticker": null
+    },
+    {
+      "index": "sp500",
+      "date": "2019-03-20",
+      "action": "removed",
+      "company": "Twenty-First Century Fox",
+      "release": "2019-03-14-Fox-Set-to-Join-S-P-500-Adobe-to-Join-S-P-100.html",
+      "ticker": null
+    },
+    {
+      "index": "sp400",
+      "date": "2019-08-01",
+      "action": "removed",
+      "company": "TCF Financial",
+      "release": "2019-07-25-Tetra-Tech-Set-to-Join-S-P-MidCap-400-Vector-Group-to-Join-S-P-SmallCap-600.html",
+      "ticker": null
+    },
+    {
+      "index": "sp500",
+      "date": "2019-09-23",
+      "action": "removed",
+      "company": "Total System Services",
+      "release": "2019-09-17-CDW-Set-to-Join-S-P-500.html",
+      "ticker": null
+    },
+    {
+      "index": "sp500",
+      "date": "2020-03-03",
+      "action": "added",
+      "company": "Gardner Denver",
+      "release": "2020-02-27-Gardner-Denver-Holdings-Set-to-Join-S-P-500-Cimarex-Energy-to-Join-S-P-MidCap-400.html",
+      "ticker": null
+    },
+    {
+      "index": "sp400",
+      "date": "2020-06-22",
+      "action": "removed",
+      "company": "NOW",
+      "release": "2020-06-12-S-P-Dow-Jones-Indices-Announces-Tyler-Technologies-Bio-Rad-Laboratories-and-Teledyne-Technologies-Set-to-Join-S-P-500-Ot.html",
+      "ticker": null
+    }
+  ],
+  "in_the_log_not_in_a_release": [
+    {
+      "index": "sp500",
+      "date": "2016-04-08",
+      "side": "added",
+      "ticker": "UA.C",
+      "name": "Under Armour (Class C)"
+    },
+    {
+      "index": "sp500",
+      "date": "2016-04-18",
+      "side": "added",
+      "ticker": "ULTA",
+      "name": "Ulta Beauty"
+    },
+    {
+      "index": "sp400",
+      "date": "2016-07-29",
+      "side": "removed",
+      "ticker": "FNFG",
+      "name": "First Niagara Bank"
+    },
+    {
+      "index": "sp500",
+      "date": "2016-09-06",
+      "side": "removed",
+      "ticker": "TYC",
+      "name": "Tyco International"
+    },
+    {
+      "index": "sp500",
+      "date": "2016-11-01",
+      "side": "removed",
+      "ticker": "AA",
+      "name": "Alcoa"
+    },
+    {
+      "index": "sp500",
+      "date": "2016-11-01",
+      "side": "added",
+      "ticker": "ARNC",
+      "name": "Arconic"
+    },
+    {
+      "index": "sp400",
+      "date": "2016-11-03",
+      "side": "added",
+      "ticker": "HLS",
+      "name": "HealthSouth"
+    },
+    {
+      "index": "sp400",
+      "date": "2016-11-03",
+      "side": "removed",
+      "ticker": "RAX",
+      "name": "Rackspace"
+    },
+    {
+      "index": "sp400",
+      "date": "2016-12-01",
+      "side": "removed",
+      "ticker": "MAA",
+      "name": "Mid-America Apartments"
+    },
+    {
+      "index": "sp400",
+      "date": "2016-12-01",
+      "side": "added",
+      "ticker": "PZZA",
+      "name": "Papa John's Intl"
+    },
+    {
+      "index": "sp500",
+      "date": "2016-12-02",
+      "side": "added",
+      "ticker": "EVHC",
+      "name": "Envision Healthcare"
+    },
+    {
+      "index": "sp500",
+      "date": "2016-12-02",
+      "side": "added",
+      "ticker": "MAA",
+      "name": "Mid-America Apartments"
+    },
+    {
+      "index": "sp400",
+      "date": "2017-02-03",
+      "side": "removed",
+      "ticker": "RH",
+      "name": "Restoration Hardware"
+    },
+    {
+      "index": "sp500",
+      "date": "2017-04-04",
+      "side": "added",
+      "ticker": "DXC",
+      "name": "DXC Technology"
+    },
+    {
+      "index": "sp500",
+      "date": "2017-07-07",
+      "side": "removed",
+      "ticker": "BHI",
+      "name": "Baker Hughes"
+    },
+    {
+      "index": "sp500",
+      "date": "2017-07-07",
+      "side": "added",
+      "ticker": "BKR",
+      "name": "Baker Hughes"
+    },
+    {
+      "index": "sp500",
+      "date": "2017-09-01",
+      "side": "removed",
+      "ticker": "DOW",
+      "name": "Dow Chemical Company"
+    },
+    {
+      "index": "sp500",
+      "date": "2017-09-01",
+      "side": "added",
+      "ticker": "DWDP",
+      "name": "DuPont"
+    },
+    {
+      "index": "sp400",
+      "date": "2017-10-02",
+      "side": "removed",
+      "ticker": "OIS",
+      "name": "Oil States International"
+    },
+    {
+      "index": "sp400",
+      "date": "2017-10-02",
+      "side": "removed",
+      "ticker": "PRXL",
+      "name": "PAREXEL"
+    },
+    {
+      "index": "sp500",
+      "date": "2017-11-15",
+      "side": "added",
+      "ticker": "IQV",
+      "name": "IQVIA"
+    },
+    {
+      "index": "sp500",
+      "date": "2017-11-15",
+      "side": "removed",
+      "ticker": "Q",
+      "name": "QuintilesIMS"
+    },
+    {
+      "index": "sp400",
+      "date": "2018-01-02",
+      "side": "added",
+      "ticker": "EHC",
+      "name": "Encompass Health Corp."
+    },
+    {
+      "index": "sp400",
+      "date": "2018-01-02",
+      "side": "removed",
+      "ticker": "HLS",
+      "name": "HealthSouth"
+    },
+    {
+      "index": "sp400",
+      "date": "2018-05-31",
+      "side": "added",
+      "ticker": "WYND",
+      "name": "Wyndham Destinations"
+    },
+    {
+      "index": "sp400",
+      "date": "2018-08-01",
+      "side": "added",
+      "ticker": "WWE",
+      "name": "World Wrestling Entertainment"
+    },
+    {
+      "index": "sp400",
+      "date": "2018-09-04",
+      "side": "added",
+      "ticker": "VAC",
+      "name": "Marriott Vacations Worldwide"
+    },
+    {
+      "index": "sp500",
+      "date": "2019-01-18",
+      "side": "removed",
+      "ticker": "PCG",
+      "name": "Pacific Gas & Electric Company"
+    },
+    {
+      "index": "sp500",
+      "date": "2019-03-19",
+      "side": "added",
+      "ticker": "FOX",
+      "name": "Fox Corporation"
+    },
+    {
+      "index": "sp500",
+      "date": "2019-03-20",
+      "side": "removed",
+      "ticker": "TFCF",
+      "name": "21st Century Fox"
+    },
+    {
+      "index": "sp500",
+      "date": "2019-03-20",
+      "side": "removed",
+      "ticker": "TFCFA",
+      "name": "21st Century Fox"
+    },
+    {
+      "index": "sp500",
+      "date": "2019-04-02",
+      "side": "removed",
+      "ticker": "BHF",
+      "name": "Brighthouse Financial"
+    },
+    {
+      "index": "sp500",
+      "date": "2019-04-02",
+      "side": "added",
+      "ticker": "DOW",
+      "name": "Dow"
+    },
+    {
+      "index": "sp500",
+      "date": "2019-06-03",
+      "side": "added",
+      "ticker": "DD",
+      "name": "DuPont"
+    },
+    {
+      "index": "sp500",
+      "date": "2019-06-03",
+      "side": "removed",
+      "ticker": "DWDP",
+      "name": "DuPont"
+    },
+    {
+      "index": "sp500",
+      "date": "2019-06-11",
+      "side": "added",
+      "ticker": "AMCR",
+      "name": "Amcor"
+    },
+    {
+      "index": "sp500",
+      "date": "2019-06-11",
+      "side": "removed",
+      "ticker": "BMS",
+      "name": "Bemis"
+    },
+    {
+      "index": "sp400",
+      "date": "2019-08-01",
+      "side": "removed",
+      "ticker": "CHFC",
+      "name": "Chemical Financial"
+    },
+    {
+      "index": "sp500",
+      "date": "2019-09-23",
+      "side": "removed",
+      "ticker": "TSS",
+      "name": "TSYS"
+    },
+    {
+      "index": "sp500",
+      "date": "2020-03-03",
+      "side": "added",
+      "ticker": "IR",
+      "name": "Ingersoll Rand"
+    },
+    {
+      "index": "sp500",
+      "date": "2020-04-01",
+      "side": "removed",
+      "ticker": "ARNC",
+      "name": "Arconic"
+    },
+    {
+      "index": "sp500",
+      "date": "2020-04-01",
+      "side": "added",
+      "ticker": "HWM",
+      "name": "Howmet Aerospace"
+    },
+    {
+      "index": "sp400",
+      "date": "2020-06-22",
+      "side": "removed",
+      "ticker": "DNOW",
+      "name": "DNOW Inc."
+    }
+  ]
+}

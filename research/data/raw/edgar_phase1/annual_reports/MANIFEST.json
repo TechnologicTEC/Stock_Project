@@ -1,0 +1,1588 @@
+{
+  "source": "SEC EDGAR, annual_reports, for the lab's new names (research/workstreams/phase-1)",
+  "pulled_at": "2026-12-08T01:39:21.758831+00:00",
+  "files": [
+    {
+      "file": "CIK0000004281_0000004281-18-000042.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "0a457c6f705b6870ba7d5c190d04a54d232813d6bc304a6752db1ddd6b1544c6"
+    },
+    {
+      "file": "CIK0000004281_0000004281-19-000031.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "ca4f080ee346d98f6a6fcdb04bfce41fd80582ccdd59494ffed7e7a23dfc6509"
+    },
+    {
+      "file": "CIK0000004281_0000004281-20-000038.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "38287b357ff08b745cd4589c9b34b6de619950a546d3e7e586f239b886b60512"
+    },
+    {
+      "file": "CIK0000004281_0001193125-15-054376.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "a62e0209ef9f6296dcc79119bc73a7140c8f4407e86169542b1a8811c606a9a7"
+    },
+    {
+      "file": "CIK0000004281_0001193125-16-470162.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "8f5a976cc163b9e72f13eaf0fa915f2635f36e3c6c688486a67d8f78fa1e6bdd"
+    },
+    {
+      "file": "CIK0000004281_0001193125-17-062657.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2497388,
+      "sha256": "7d2b29cd9b60c50b510462532e1e5bf6ee3ea94a58bc75c1fa206b95b43e59d1"
+    },
+    {
+      "file": "CIK0000006769_0001193125-15-070388.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "83a3f0b8962e7cf8f2f0dda95ee77c0597847f2a4f5e9c20321d39e478573133"
+    },
+    {
+      "file": "CIK0000006769_0001673379-21-000007.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "df503699f7af8722e33ba0f626ae28ac94f0639179438c45683d85da837f7260"
+    },
+    {
+      "file": "CIK0000009892_0001193125-15-052531.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 1408216,
+      "sha256": "82319e8a66734829b365cc78f881b69b76f51948e799942448329fda4716468e"
+    },
+    {
+      "file": "CIK0000009892_0001193125-17-040742.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 1471640,
+      "sha256": "0aa0de626ead7cf5c2083a37a834a36fd804ad54c90d9f3cc4429608f0a43f6c"
+    },
+    {
+      "file": "CIK0000018672_0001089819-15-000019.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "56f02b3771de6c48ca097c5385ce812cfcbeb5375c8a535a0fd39a55f2c1dbc7"
+    },
+    {
+      "file": "CIK0000018672_0001089819-16-000071.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "b636c5dfc6fe75e7318ff41324a6cc9dc78d1fa7f5acfcc1b5ab2c2d3f3853fd"
+    },
+    {
+      "file": "CIK0000019446_0000019446-17-000035.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2471199,
+      "sha256": "3701c8f80784b989c0902330aca26f7d15059a5d29cc728d373a63444fff23c6"
+    },
+    {
+      "file": "CIK0000019446_0000019446-18-000049.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2477384,
+      "sha256": "36e608ec01fcf991dc64b2869a46b597673cfd9f58803b1a57f46f4e80a7732b"
+    },
+    {
+      "file": "CIK0000019446_0000019446-19-000053.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2437364,
+      "sha256": "19ffce99f6dc0cfa191bb4b77da77a82478140ae81456771983c98fa17291a46"
+    },
+    {
+      "file": "CIK0000019446_0000019446-20-000073.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "f4f2a0e8cc6cb1135de10f9eb5d3a8d8ab388348c27f54a21c3738f414eaf117"
+    },
+    {
+      "file": "CIK0000019446_0001104659-15-068104.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "cd5a635d06dbbcfe81db3ef258d9f89b5c5caf6844d9db76b748dbe7105132d7"
+    },
+    {
+      "file": "CIK0000019446_0001558370-16-008477.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "df0884f1846b40309163ec550f799b7f1f675e4e658a1e56e67f396ab0548239"
+    },
+    {
+      "file": "CIK0000019612_0000019612-15-000021.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "b61394e57e67ed1cf8efb9a968b78209cfbc6df0cf1bf9afefe9fbc0ed164a86"
+    },
+    {
+      "file": "CIK0000019612_0000019612-16-000101.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "18c1445d762342de4ff04cfeb7240b4bd5651c4b50de9b44ba74ae528fa87fe9"
+    },
+    {
+      "file": "CIK0000019612_0000019612-17-000015.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "e450f77adada1df6dd46c842a090b1df7f994aceeaffa515cf7d9dabbe18a462"
+    },
+    {
+      "file": "CIK0000019612_0000019612-18-000037.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "fce955adf1e9c95bda8b186405767956089d158814d58a23cb2c4d34da6e7c06"
+    },
+    {
+      "file": "CIK0000019612_0000019612-19-000053.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "95340cdc26b7d38cac04627cd8172152b20b9ec5cb177a9892f38fbe41d5eeea"
+    },
+    {
+      "file": "CIK0000019612_0000019612-20-000049.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "6f46334f134c830c36eeb29eebb248f03b7be66b3b490435eec5426d27ee0739"
+    },
+    {
+      "file": "CIK0000019612_0000019612-21-000031.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "eb1aed9ca7fa3cbe874823e42e5ff5e5b006f7e9a32c2c2bdb7e17a982337a86"
+    },
+    {
+      "file": "CIK0000020520_0000020520-15-000011.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "325324bb3972f9b2870f58014f17378f809599065bb1ee690909683dbf0e47bf"
+    },
+    {
+      "file": "CIK0000020520_0000020520-18-000007.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "939d06eb1fadf7b8eb5b033d1f5da4c3a5a49c0cb43d87768c1c1719e299be19"
+    },
+    {
+      "file": "CIK0000029915_0000029915-15-000011.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "3124ec6803ec757f8eaf669c0c67973d4b97eb9deb79632e48bba3734912356a"
+    },
+    {
+      "file": "CIK0000029915_0000029915-19-000008.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "9e6fe3d18b356ff57ae61fa8bffb65baddcecb126989c3ff4c8a2bd726388b8f"
+    },
+    {
+      "file": "CIK0000030554_0000030554-15-000004.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "78e9ea3bb638ab0f423a193007918492dff7c9e622a0191f5b5405be13185ed1"
+    },
+    {
+      "file": "CIK0000030554_0000030554-17-000004.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "39e3d4d9b739c4fab156f3da148f3cf117ab272c572a868608252a5e61cf0f78"
+    },
+    {
+      "file": "CIK0000033213_0000033213-15-000004.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "d50a384173f1b6386631185802e9f526e1f846a5952c303b19aa9cd5b2ebfb50"
+    },
+    {
+      "file": "CIK0000033213_0000033213-19-000006.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "05ae686ee3d2d5ec11fab6857bc47ec230eee3486f381e8f7be0747d739112d6"
+    },
+    {
+      "file": "CIK0000034088_0000034088-15-000013.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "f9b054a0b0b1dfc023e727243616c1e54125fd0cb058917e4cc0f3ee11381aa5"
+    },
+    {
+      "file": "CIK0000034088_0000034088-26-000045.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "d9bf84e28a13125daba728fee644cf524618236aa727bd06e4008ae3de2d6bf4"
+    },
+    {
+      "file": "CIK0000036047_0000036047-15-000005.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "3bf564f88dc44b40fec926eaadeb4df269896f556f4962199d224165e9349ccb"
+    },
+    {
+      "file": "CIK0000036047_0000036047-16-000065.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "d3d5466be11f35e91effabdf28b1091462d7b9ee03d9a1de446e471a0f252837"
+    },
+    {
+      "file": "CIK0000036047_0000036047-17-000011.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "fc7eb91fb7d4189834609c0f83ca2ec9d9eedf4d28e276285c53d47114cf8e38"
+    },
+    {
+      "file": "CIK0000036047_0000036047-18-000015.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "c285bd36708dbbcb7b24b28b93e4298e93a16d8ade4916c120ede56534a441c7"
+    },
+    {
+      "file": "CIK0000036047_0000036047-19-000014.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "34eaa861691b71300d943abed90bc9f347dd5fa4bf83a31ffc959c9160763f6a"
+    },
+    {
+      "file": "CIK0000036047_0000036047-20-000015.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "9b7af6b561ebdf6d1aa2dc806116101f76c364c7be915a0f881a3e4403dc360e"
+    },
+    {
+      "file": "CIK0000036047_0000036047-21-000018.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "ca26f86a9804228f6915d232cfeb7f7e2fdc236cccff243634cd62b5cd73a1aa"
+    },
+    {
+      "file": "CIK0000048039_0000048039-15-000014.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "3b93c8ea303a2d4c31faaf45955e28b5d7d97054b0aaa5ad11c9a079771c8790"
+    },
+    {
+      "file": "CIK0000048039_0000048039-22-000014.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "0f832ed0c717a6d6baa6be43978330dcaeabad6f4794bdee8b17b4ae3a420232"
+    },
+    {
+      "file": "CIK0000063276_0001628280-17-001638.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "81e460ac4c052aed0ff6494805611c53f0d980deb1d74b86c48a811d92734320"
+    },
+    {
+      "file": "CIK0000063276_0001628280-19-001744.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "110a8b774bf6fa0fc5fae2a493208b7360dcba87dd96f4d300c4e5137aad0daa"
+    },
+    {
+      "file": "CIK0000069499_0000069499-15-000003.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "d628e9f46c7bba1e4e81af6263748fc2ba3da69e2c78f0196f101c7cd759cfcd"
+    },
+    {
+      "file": "CIK0000073088_0000073088-16-000230.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "e022074ea86fcc263c5efc454fd1ed64b5de352031c8b14e29afad08f84fc642"
+    },
+    {
+      "file": "CIK0000073088_0000073088-23-000028.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "be8a002b6198d905f34d97d6437e565261c24da3b36d49f494ade405acf08bed"
+    },
+    {
+      "file": "CIK0000079958_0000079958-15-000035.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "7f1e04404ebb694d833ff2f1774aa2622b17f142076896fb8e34dc7863bae847"
+    },
+    {
+      "file": "CIK0000079958_0000079958-16-000138.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "7dd4d81856c10a9d3bec56173f604f5a748d39d9b396043268257bc52b29c71b"
+    },
+    {
+      "file": "CIK0000092416_0001193125-16-477109.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 263595,
+      "sha256": "5fe5aa868195bdb93736cc1f4f251b703160d28fbc369368311f170d73c4467f"
+    },
+    {
+      "file": "CIK0000092416_0001193125-17-062419.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 286509,
+      "sha256": "e52fe5c58a37af405effc3f55d390ae3559a6a42f32548d40f22a6cea5a3013e"
+    },
+    {
+      "file": "CIK0000096223_0000096223-15-000006.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "5316aa1358b97dcaf17cd96580562736a5786e8c14c834947c0b15df8448b44b"
+    },
+    {
+      "file": "CIK0000096223_0000096223-19-000009.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "638d55435a2d327432c89e8bdd5a9ee67c745a49c0339a3195d359aca5b4ca20"
+    },
+    {
+      "file": "CIK0000097210_0001193125-15-067671.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2197550,
+      "sha256": "37ca6cae2568e62aea0c946ea201032d3d703e7e32e21a38276fc58c8ae69ee5"
+    },
+    {
+      "file": "CIK0000097210_0001193125-20-058676.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "7e54e1f4de9eb70dbfa60c7090b7e9705e004cfecc8f81e92360a37046f09235"
+    },
+    {
+      "file": "CIK0000108772_0000108772-15-000005.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "b417ed4011f00f6ee494f54d47686595174f75a39ad8daf652b7c8f3b76e195a"
+    },
+    {
+      "file": "CIK0000108772_0001770450-20-000012.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "0ed9d709c1f3a0b03ce301443f6cbf30bbe647cb8b070e6065f85cb0d5f95aba"
+    },
+    {
+      "file": "CIK0000353569_0000353569-20-000018.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2451024,
+      "sha256": "77319152468e631c288f7602f5b14f50613295c75196052dddc7954a1123936f"
+    },
+    {
+      "file": "CIK0000353569_0000353569-22-000026.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2318470,
+      "sha256": "ae5fae3794b0149b183cc462186add670962a494690a8254e534b31212dee2ce"
+    },
+    {
+      "file": "CIK0000356028_0000356028-15-000076.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "6d9e95102a8ed6f421e231260c99bc5ddf1210c785517e246d9872b65b60bb03"
+    },
+    {
+      "file": "CIK0000356028_0000356028-18-000064.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "9fe2c777beaeb980e7b29ee9724fefaff685b11edfa19469758cdecb141774fd"
+    },
+    {
+      "file": "CIK0000701221_0001047469-15-001276.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "16a073f0c3f2240bd383a1109640d28fa33b1d348abeafb4dc66b16befb91195"
+    },
+    {
+      "file": "CIK0000701221_0001047469-18-001158.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "0c8d3c067a834faf3b3245a144b16a7ed4761535899d9c811e5392a0a8cdd9cd"
+    },
+    {
+      "file": "CIK0000706688_0000706688-15-000089.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2345267,
+      "sha256": "dbcce50bd29434d07749c077e1a618744e111c5b5923bef296848ff91faea7a0"
+    },
+    {
+      "file": "CIK0000706688_0000706688-20-000012.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "27352b6559677d09d1fa999cf40f53817274c48ec5e3d46649f0f1227112e724"
+    },
+    {
+      "file": "CIK0000721683_0001193125-15-063177.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 240382,
+      "sha256": "b251e105b0b81bacb338a31fc1bc69e2efb8b9f84e1061ebf3c4800fed18b9a2"
+    },
+    {
+      "file": "CIK0000721683_0001558370-19-000862.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 870769,
+      "sha256": "d84fd509c8f4b7a5fcba508f2f80bc7a645a42d53af7ca4ebd81486a0648665c"
+    },
+    {
+      "file": "CIK0000784681_0001628280-15-001010.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "b208a1e462ae2c1e4b3c921ea0b2033b435b2ccc9cac5e00e66a1049632f45b7"
+    },
+    {
+      "file": "CIK0000784681_0001628280-16-011667.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "dd322dbf939a866af617c2aac3bf8a5e579499e05fc7701829e642bdb8d6c0dd"
+    },
+    {
+      "file": "CIK0000794367_0000794367-16-000221.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "ad3ab093ef299d022e28426cd159bf1cc7094edcf579ce6c92b64a7f976a7755"
+    },
+    {
+      "file": "CIK0000794367_0000794367-17-000041.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "b5d03d3935862a876fce8898c0c3479492f41aaafd7f610e77ecf48ece46f6dd"
+    },
+    {
+      "file": "CIK0000794367_0000794367-18-000036.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "71014fa5b6dd11e4dc669dc32926d6acb7a6a9d6aabbe1c7493ce1d43c43b6ca"
+    },
+    {
+      "file": "CIK0000794367_0000794367-19-000038.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "224f92a3608af4c410ac579edc4412de96233c073cab37bb319879553fdae339"
+    },
+    {
+      "file": "CIK0000794367_0000794367-20-000040.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "f54aa505f2e566a21deb25a5c2da063808f7d6250df339f83f9bfd037846025b"
+    },
+    {
+      "file": "CIK0000813828_0000813828-15-000009.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "39ad5de4a662d85f164391fe294cd9ac0e33e36f64a0b1d9c17c31c93588bac9"
+    },
+    {
+      "file": "CIK0000813828_0000813828-21-000005.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "c144e378c2fbd41b049da7b75e832d3bab997033d6865adb6fe8720fb995cce7"
+    },
+    {
+      "file": "CIK0000813828_0000813828-25-000005.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "8873481e700949499dfa68260873368f7dc91ca4c92a4b24aae082e381b0c6b6"
+    },
+    {
+      "file": "CIK0000814184_0000814184-16-000081.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "4eae528713afa1557f7cf4748580e8045aac191f9610d1a4d39e0a65bf255877"
+    },
+    {
+      "file": "CIK0000814184_0000814184-17-000015.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "a5fa0a8da40ef77628b523fcb71d29995f9c3ea88761867f8c3e08b4196e77e3"
+    },
+    {
+      "file": "CIK0000814184_0000814184-18-000010.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "4450a4b5703588e06ac4982ed64f6afefd9bc806ebb1327b1bc1ede73ced8d17"
+    },
+    {
+      "file": "CIK0000814184_0000814184-19-000021.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "fc5b567c28bf027d452487e7d0e69a0a21ce493d1d5ec6cc76c48a3a4416234f"
+    },
+    {
+      "file": "CIK0000814184_0001047469-15-001055.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "edf2c129dd01d4c1a02a2fb3660fedae3ca34766366259a3aa4cd54384b4932a"
+    },
+    {
+      "file": "CIK0000815065_0000815065-15-000004.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "e12912a558604c4c194067cc4f96e6a96978146baddd08f71fc6508b46a49d86"
+    },
+    {
+      "file": "CIK0000833444_0000833444-15-000091.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "0bb1627391727f5e8e139800020480c516074d26674d659bcc3bd60c98fbf1a1"
+    },
+    {
+      "file": "CIK0000858339_0000858339-18-000052.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "c068b254152954f07f3263a2b6dcb4c581b8acf8789f65f4aad10faa18e49160"
+    },
+    {
+      "file": "CIK0000858339_0000858339-19-000015.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "323148fc70de69c1b04958a2866154136d29c690d1197ec6e5051269916d7947"
+    },
+    {
+      "file": "CIK0000858339_0000858339-20-000023.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "bedaeaff48244bbbf4b7591586429d41a062026b80b399a956f18e5a9defc351"
+    },
+    {
+      "file": "CIK0000875159_0000875159-16-000097.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "d125ba3141392af1c4bf322febf82f9b82e2bafdf7c91801bdca9231a89f2137"
+    },
+    {
+      "file": "CIK0000878560_0000878560-15-000018.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "9c53e7d24106e04c37d842f01522c82d61c0b32b9a0536b3acf676ec9b59df55"
+    },
+    {
+      "file": "CIK0000878560_0000878560-17-000025.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "58d8cccaac32d84ad739ef53e4c30252e26e12f27810b8532cea9a0b436c8ae6"
+    },
+    {
+      "file": "CIK0000884905_0000884905-15-000016.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "c9f0fe0fa5c3425c7aa65de1d8bbf99961255e0ecfa5815faad6e2ef9a53421e"
+    },
+    {
+      "file": "CIK0000884905_0000884905-18-000014.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "c3481a396920275d2227f8185e36b5f2c23bd00d8454dfe1788d846184a283c6"
+    },
+    {
+      "file": "CIK0000891103_0000891103-15-000004.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "fdcffa2e44540264bf7da48a07335fcf8a84a311be13393b42cb9ee2e31b133d"
+    },
+    {
+      "file": "CIK0000891103_0000891103-18-000003.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "eed53bd5700800017d30af1bb2c3ce130934869025b2f84fcf4d4bd1ba12cce3"
+    },
+    {
+      "file": "CIK0000895655_0001193125-15-073365.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 1671712,
+      "sha256": "d3677db54926a6797dd67c1b8078e7340f0979e81d81cb9af30d82e8c30d4bc7"
+    },
+    {
+      "file": "CIK0000895655_0001193125-16-482215.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 1754049,
+      "sha256": "0828453623a869411ecaa0ff0950fbaf4943be2eb7abf36873387b6d1bee9ee0"
+    },
+    {
+      "file": "CIK0000922864_0000922864-15-000011.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "5175cb3bd2cd7b8a60ebce16f430313fcb4106b4d8de5dcd947ea3200d638164"
+    },
+    {
+      "file": "CIK0000922864_0001564590-21-012671.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "58d35786d926499b171d6045a351e300fc92fefee4d4c9188a7e5a862ea5abd8"
+    },
+    {
+      "file": "CIK0000924901_0000924901-15-000006.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "6afdbd00b2f58275c8ecd2c84104f9e95488f469e6e3ddb14bad38427b22af78"
+    },
+    {
+      "file": "CIK0000924901_0001562762-20-000075.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "98f0b9aeaf18bc2c2311481505505c0a2fa723d15f74d7c79b9a0316c61d0a5d"
+    },
+    {
+      "file": "CIK0000929940_0000929940-20-000069.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "cd01b99dae48ad31be48e210346e3712341d2ab77daa85fad25374b2eb5fe496"
+    },
+    {
+      "file": "CIK0000929940_0000929940-21-000060.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "eb595644556544e9a182e579058520d927539b7bbf26379a39690620c19c20fb"
+    },
+    {
+      "file": "CIK0000945394_0000945394-17-000017.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "6088f65b91df530e3e7d774d4573262d3632fc8ecd7f86073ed80d5f379e49c9"
+    },
+    {
+      "file": "CIK0000945394_0000945394-18-000005.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "f4b8c61f451e5651774e35627738a88eff52faa1fbc3579257f0d3742f80e695"
+    },
+    {
+      "file": "CIK0000945394_0000945394-19-000008.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "7223b202e9e8cf8b993a1559c3d80be7f8a8388d906dcc52363eb354cf73b506"
+    },
+    {
+      "file": "CIK0000945394_0000945394-20-000008.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "b3913be0644bef0d40cc628f6a9d9906eca2a412e80b3143bed4c0039cba4435"
+    },
+    {
+      "file": "CIK0000945394_0000945394-21-000011.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "6ee6c27114b68ba3151d4e7278cac49da0ccf94cb94b0e5304524f964baf2b67"
+    },
+    {
+      "file": "CIK0000945394_0001558370-15-000225.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "f07ae51ca9f8b06f4bd6814b1dcad523889bef2e2881ff527e7958f632a0d856"
+    },
+    {
+      "file": "CIK0000945394_0001558370-16-003466.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "1744e69dd4f8c4e5cd22170a28f8869e0fea972456152fa0ff2b413655647a3d"
+    },
+    {
+      "file": "CIK0000945841_0000945841-17-000028.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2490400,
+      "sha256": "affdcd20a49c1fe05a4887de30dcb8be2d205784e5bc42f346daefdb6c991059"
+    },
+    {
+      "file": "CIK0000945841_0000945841-18-000020.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "6e2e96770f3376f024ac41c44c12562f63702fc4e52b067b05074a255a31b98f"
+    },
+    {
+      "file": "CIK0000945841_0000945841-19-000013.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "606587d37020932dcbc5c65db2937333cdbb537d3b0c73e13cc6b4e073a28539"
+    },
+    {
+      "file": "CIK0000945841_0000945841-20-000041.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "28269f1aebe942ef8d2543d91846262dea9cd73be9d32918d96e9aa6178ee3c8"
+    },
+    {
+      "file": "CIK0001000180_0001000180-15-000013.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "cbca01fcb67a9c2d5003fa2755f7b89c257c190877aae447a485078313bc2365"
+    },
+    {
+      "file": "CIK0001000180_0001000180-16-000068.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "3d3c19e5c9c20af628ee976e58e1f59533df426b07663b4fe53a9117ab3ecf73"
+    },
+    {
+      "file": "CIK0001001039_0001001039-15-000255.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "997696a5d1a7745655c74fe3a6b98993d0a960776aff3570f14ba7965241f63f"
+    },
+    {
+      "file": "CIK0001001039_0001001039-18-000187.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "b19c645dc6ae41ae474aec810bd7acee65607ed1eec7539eee276d0e51d69ab3"
+    },
+    {
+      "file": "CIK0001018963_0001018963-15-000005.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "413f4c8d8937aec807ec10b05607c54b167f7fe8885d8772a906f6c950057dc5"
+    },
+    {
+      "file": "CIK0001018963_0001018963-20-000004.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "c69a56cf177778eadabd442bd1844bf689da878417e7b8516dc0950b1055a9aa"
+    },
+    {
+      "file": "CIK0001047122_0001047122-16-000210.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "5e72e7f019271c4543967f18fb7ce80e2fe08d2de9f07ae974ee94edb6ba761b"
+    },
+    {
+      "file": "CIK0001047122_0001047122-17-000018.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "c0d23882f34216a189d3667b3e1cc51f190b22ca7d11407be24004592cca95ef"
+    },
+    {
+      "file": "CIK0001047122_0001047122-18-000022.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "4cc5c77bab0a654cbf897c42bee1f13df80ee8850278132a6b8b5f9b426a91ad"
+    },
+    {
+      "file": "CIK0001047122_0001047122-19-000007.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "98d18ea5613a9a7e01be240332abe7444700cf1183885f961538c714ae86327f"
+    },
+    {
+      "file": "CIK0001047122_0001047122-20-000009.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "a38e77023bc059a26f84a360292353db90931d16cfb55796bc6c2168b5ae4aa9"
+    },
+    {
+      "file": "CIK0001051741_0001051741-15-000035.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "1fb0cf0353c743385121d9861114217c7fa1d098afd3364ec6d3fa27ecda098c"
+    },
+    {
+      "file": "CIK0001051741_0001051741-16-000251.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "3f0fba815d6608cc81cc665c0c98d93b68296fb3a054bf8f976b181a7d432897"
+    },
+    {
+      "file": "CIK0001053112_0001628280-15-001010.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "b208a1e462ae2c1e4b3c921ea0b2033b435b2ccc9cac5e00e66a1049632f45b7"
+    },
+    {
+      "file": "CIK0001053112_0001628280-16-011667.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "dd322dbf939a866af617c2aac3bf8a5e579499e05fc7701829e642bdb8d6c0dd"
+    },
+    {
+      "file": "CIK0001054374_0001054374-15-000012.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "a5b6f4c62ca7f26029c14fbcd651767913740443d1a0e5410ceb641d34cdeebd"
+    },
+    {
+      "file": "CIK0001056239_0001193125-15-064957.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2307505,
+      "sha256": "c416062aa247529291efcc8d07b85c145be019803bc58f8ce99c6c5d1691cbd7"
+    },
+    {
+      "file": "CIK0001056239_0001193125-16-480793.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2418267,
+      "sha256": "c6f6c1a6823ce1659540838bfade752afb3a0978ee43d461fc7cd0a37841970d"
+    },
+    {
+      "file": "CIK0001065865_0001047469-15-001127.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2275237,
+      "sha256": "3171f70173bccdd85b25558d13334699a0ef44b72e191afeea0955caddd09285"
+    },
+    {
+      "file": "CIK0001065865_0001047469-17-000706.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "188ebd36084d489d83a0e9a096c8a0515b57f5548e3003541fe062bb9db3c09c"
+    },
+    {
+      "file": "CIK0001067063_0001067063-15-000004.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "ef75e5921c89dc224f0088faf13dcc8447ce2f9da592bc2b523a4db5fc018971"
+    },
+    {
+      "file": "CIK0001067063_0001562762-20-000075.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "98f0b9aeaf18bc2c2311481505505c0a2fa723d15f74d7c79b9a0316c61d0a5d"
+    },
+    {
+      "file": "CIK0001075415_0001558370-16-003411.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "ede44ae575e6d6f5b7534350c6842c2771b82ca7fb15b3ed611c207b9ea8b859"
+    },
+    {
+      "file": "CIK0001089819_0001089819-15-000019.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "56f02b3771de6c48ca097c5385ce812cfcbeb5375c8a535a0fd39a55f2c1dbc7"
+    },
+    {
+      "file": "CIK0001089819_0001089819-16-000071.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "b636c5dfc6fe75e7318ff41324a6cc9dc78d1fa7f5acfcc1b5ab2c2d3f3853fd"
+    },
+    {
+      "file": "CIK0001091907_0001091907-18-000008.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "2e8fddde7a4f9759895e8584251a6388899249cc516f794b4a17300f8d545bdd"
+    },
+    {
+      "file": "CIK0001091907_0001091907-23-000014.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "27f66c29627d632e1bb08542caccff3ea8c0c729c8c223bc7f78dfcc5523497c"
+    },
+    {
+      "file": "CIK0001115055_0001115055-17-000018.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "f6ea3034b94b207052cb4325dc7227228736d0831803c31d7b96eb2bf74f507d"
+    },
+    {
+      "file": "CIK0001115055_0001115055-25-000042.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "54ce818f9dadc8a2448e1c380f7ea53c0483e1dcac5a7b2dbadd603a0a87ca90"
+    },
+    {
+      "file": "CIK0001124198_0001047469-17-000724.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2106271,
+      "sha256": "41570c0e2b1ae4008a731a9bc7d4769224d319d2ab71789944495398508132be"
+    },
+    {
+      "file": "CIK0001124198_0001628280-19-001658.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "de03fc2abe554bc607cf79125584fd10702a37f54077b480d78c18dd946a6dcd"
+    },
+    {
+      "file": "CIK0001130464_0001130464-15-000083.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "4f8ec484f8c68c48a94fb5fa5acc34c76d7fbbfdc346186093993478c3555d99"
+    },
+    {
+      "file": "CIK0001130464_0001193125-26-046028.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "36ce7535f413ab98c98aa0399767753b28f750e39d8b8cd01772ba48091b8518"
+    },
+    {
+      "file": "CIK0001135152_0001135152-15-000004.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "f4d725d2e2a2d9796335c59b73b12ef6484aa99b495f028f466a82bda927b89b"
+    },
+    {
+      "file": "CIK0001135152_0001135152-16-000039.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "4256040190af88b346fc6ccdbaf2b69733ad6c131659a89803296461dfd89188"
+    },
+    {
+      "file": "CIK0001144519_0001144519-23-000010.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "6bd93d3f0c4154dbf4067dcc9ba01107f2f9f21842f87b320dd872be228b7fc6"
+    },
+    {
+      "file": "CIK0001169055_0001193125-15-068812.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2242206,
+      "sha256": "80704d5835dd43fdefd5e5410092285baca592fd900a9ee78b1aaeffc418b2d9"
+    },
+    {
+      "file": "CIK0001169055_0001628280-17-002546.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "d206ee1830acd423816854004ba8f24d3d67a867fd1cd3022b18398a7c616ed7"
+    },
+    {
+      "file": "CIK0001305014_0001305014-15-000119.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "2b57ff4299e75a2fc6bcaefa54e3c2cdcd68ea2b30b9248f41d65e07a705ab31"
+    },
+    {
+      "file": "CIK0001308161_0001564590-15-007133.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "b632de19760ecb04b7fc850b58235387a2b09d2652a61551c90480ed8ac66ffa"
+    },
+    {
+      "file": "CIK0001308161_0001564590-18-021493.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "2f4f6487c5339d72beb2647d37039debc794b2ed542300b0e0829551cc2f7557"
+    },
+    {
+      "file": "CIK0001336917_0001336917-16-000064.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2162921,
+      "sha256": "8e788f2eeeed4b3049b58e44eeaafb2f0db11d13f39033a5913c29fd2b6871ca"
+    },
+    {
+      "file": "CIK0001364742_0000950170-24-019271.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "430bb2ecbb1d525794ad4026a80a71cafe8184f71d33b35fcf34f25940af4f22"
+    },
+    {
+      "file": "CIK0001364742_0001193125-15-069955.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2410951,
+      "sha256": "9047332afb91ee539ed738e592a0f4adc7dcc39c70c176d5d7aa92e90b2b74cc"
+    },
+    {
+      "file": "CIK0001368458_0001047469-17-007074.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "4767772442fdfc13b1abe9f2da14c3288d3a8a003c180723ca1fd63e789bda9a"
+    },
+    {
+      "file": "CIK0001368458_0001564590-18-029551.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "1f74f8fe808bff6fc49969de8cb677f158d826114570263b1d9b85db8a8b40fd"
+    },
+    {
+      "file": "CIK0001368458_0001564590-19-044262.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "fbda63be39bbf2c2186ff52bb1f1b410ccc85d119f8e1a79ca815300ee0c760d"
+    },
+    {
+      "file": "CIK0001368458_0001564590-20-054910.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "9769bfe9041f9eb2056092c68221f450195c572a129257300d92c55aded483ea"
+    },
+    {
+      "file": "CIK0001370637_0001370637-16-000032.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "4c4877afd6591b6b920e28f0f58163caef62bcc153cdb3fb38688b436c94e1f8"
+    },
+    {
+      "file": "CIK0001370637_0001370637-20-000046.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "2501112cc7c14135b08f1aaa8cb37b0fb7bc561fbbc45aef5e9bfac8c605049a"
+    },
+    {
+      "file": "CIK0001434729_0001434729-15-000003.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2185270,
+      "sha256": "7ad8f28d9db1701da5b0f28eeb9d0aeb7424c22583eeda23e86368bbbc4d86ae"
+    },
+    {
+      "file": "CIK0001434729_0001434729-17-000004.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2229653,
+      "sha256": "07f9aef7822c3d37950088319ec072b8bf8e95750835a96545f196423f373e2a"
+    },
+    {
+      "file": "CIK0001451505_0001451505-15-000029.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "254464d4835b9acc7eb123aa53b4028b07315771733d88029264dec00bbf5074"
+    },
+    {
+      "file": "CIK0001451505_0001451505-20-000020.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "666ac16175f7671034e53dd03b840ceb2e77da3533725bd97fcb9d4d1a4080bd"
+    },
+    {
+      "file": "CIK0001458891_0001193125-15-068812.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2242206,
+      "sha256": "80704d5835dd43fdefd5e5410092285baca592fd900a9ee78b1aaeffc418b2d9"
+    },
+    {
+      "file": "CIK0001458891_0001628280-17-001689.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "0a1074c393f1d1cf0f1aa27a03ca9743b9eca82a1ccc2586e14afd40300a6fa0"
+    },
+    {
+      "file": "CIK0001472595_0001628280-21-002423.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "bf781c56257207e758c35e045ef9b3c6a446a8998b108090037ab5af03075aeb"
+    },
+    {
+      "file": "CIK0001472595_0001628280-22-002948.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "6b4fa9d6b52fd5225a38d39ad51c8804974e41f6706eeeabe4c23ff4b1f87d5b"
+    },
+    {
+      "file": "CIK0001478242_0001193125-17-046709.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2061048,
+      "sha256": "889d10b1c0fe4bc812cc6970cf2f62227a6bd184c2b033ce3f3be2e9b9e8f88b"
+    },
+    {
+      "file": "CIK0001478242_0001564590-18-002340.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "9943bb7051bce1359abcab287242035337d345400d6895c04c14dffcb0af794c"
+    },
+    {
+      "file": "CIK0001501585_0001501585-15-000005.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "6f517448539c7a7a563fe72e8271852e5516b1b779f90198d6d861902e6456f9"
+    },
+    {
+      "file": "CIK0001501585_0001501585-18-000006.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "76c77a18454b1f36be3fcfb5872f5c5a2620583a69b162a028be15b9b6e64bed"
+    },
+    {
+      "file": "CIK0001521332_0001521332-17-000013.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "5795082b41faedb1bd4edafe5e1055dd99103ad251eafc74eb34712079411da8"
+    },
+    {
+      "file": "CIK0001521332_0001521332-18-000013.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "83de2f753bf34109574a995c0d14ef3d734787ed50305575756ce9e8596a3546"
+    },
+    {
+      "file": "CIK0001521332_0001521332-19-000007.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "cdfccb8e6da88cb11ffd188c8f5ac4f00b5b98c4173a8130a9a86768cfc00f37"
+    },
+    {
+      "file": "CIK0001521332_0001521332-20-000012.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "be0c3539b0d047c94633f9f8fb0cb5c093b597066ae9aa2eb5b109080abbc635"
+    },
+    {
+      "file": "CIK0001534504_0001534504-15-000015.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "07e8397d2e6dfffbe9f8419e0737b403e4ca11206ea708da2b1f5c0fc9156318"
+    },
+    {
+      "file": "CIK0001534504_0001534504-20-000030.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "16cdde5f3bb1020c99bd4bea8f325faf69a020e237e27d49fb6a7c34034bbe87"
+    },
+    {
+      "file": "CIK0001546640_0001546640-15-000031.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2224756,
+      "sha256": "41cf1a4be6ca601afdadd3c3edc3fb5acc6a6f7c83950ae19b0055840967efe4"
+    },
+    {
+      "file": "CIK0001587523_0001587523-15-000006.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "bdcd9525f1bfbf23707ec895c219724bd78a7a18ec91c1aa21d8ff674d9f54f9"
+    },
+    {
+      "file": "CIK0001587523_0001587523-18-000006.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "9c51eddf0095718b706c3ee2d735e2a3c10ee9740157dd88ced64bf3926fde5e"
+    },
+    {
+      "file": "CIK0001590895_0001564590-18-003554.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "73a5b9bca9ea2cf1e0220919a7663cccc3501321f78f2e23b666570fc4a37925"
+    },
+    {
+      "file": "CIK0001590895_0001564590-19-005640.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "528a64c9f3082ed65910f5bf81ee301d14863d69c51a798de60884841b87986a"
+    },
+    {
+      "file": "CIK0001590895_0001564590-20-007599.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "50988065e1b3e9fad5be2d76562fbf959c995e0267107f5461a7fb609b9d79af"
+    },
+    {
+      "file": "CIK0001594109_0001564590-15-001303.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "43e5a7432874b514a52335baac0efe7500aedb3f8f876bac6174da076473e7a2"
+    },
+    {
+      "file": "CIK0001594109_0001564590-16-013426.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "14220b13f45028e0dc843de6b207b7eb3581715780896c7848e0fd7bc4b14345"
+    },
+    {
+      "file": "CIK0001594109_0001564590-17-002838.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "9f1d9f0069a2cfab2f26fda0bc2be1a624c850cd71288473a76e1aae82e6e5d7"
+    },
+    {
+      "file": "CIK0001594109_0001564590-18-003852.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "588d3e75b8ccf5803fd400db451a81be307814d69ee2146785df95dc37b58882"
+    },
+    {
+      "file": "CIK0001594109_0001564590-19-005487.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "a79599df80ecc14796391749260413a50206f3cbcf006c5a2a92c64e46c7d165"
+    },
+    {
+      "file": "CIK0001594109_0001564590-20-007801.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "e2e85576dcb19a1b82ef5ed7a4c1c9383cd739dca6c9625a4389ab2ad8a5d641"
+    },
+    {
+      "file": "CIK0001594109_0001564590-21-009522.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "5b54969b65a574e5d89e71d1682fb5a4501f31ea768a6a699620fb79ac5edd0e"
+    },
+    {
+      "file": "CIK0001594686_0001047469-15-001314.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2255043,
+      "sha256": "c1b7e8e8beec70e8fc46c0495bc344e4b787d7c1daccd65b3229a5642f91e996"
+    },
+    {
+      "file": "CIK0001594686_0001594686-18-000009.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "f9f6f8ad69303d12c46ee4f0d108f522e825a50754d3084fc2656590eef7b76c"
+    },
+    {
+      "file": "CIK0001596783_0001596783-15-000026.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "5c1d47418d6cd09115051edfd6da95bb5b525e8007e689f4f88c7abca50f9c2f"
+    },
+    {
+      "file": "CIK0001596783_0001596783-20-000155.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "e1826770ac34b36fe684d91681245c4fdd5b0046d1950b7db3adf4199e34273a"
+    },
+    {
+      "file": "CIK0001602065_0001602065-24-000010.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2127704,
+      "sha256": "89d48cdec89cf68d2e0f45a59a96ddb07e45189521f6464da3f8a6b8f6f4faf1"
+    },
+    {
+      "file": "CIK0001602065_0001602065-25-000010.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2346889,
+      "sha256": "2f7bdce129a10cf038e0c84c8c4f5cb90f48e0f3921f128c9b9321a6911b621a"
+    },
+    {
+      "file": "CIK0001610911_0001594686-16-000041.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "a8103fa14acfb9cc2942c5db84229686ed06e1a64feab0341a27820e318512ff"
+    },
+    {
+      "file": "CIK0001610911_0001594686-18-000009.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "f9f6f8ad69303d12c46ee4f0d108f522e825a50754d3084fc2656590eef7b76c"
+    },
+    {
+      "file": "CIK0001622536_0001622536-16-000111.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "ff972ea107d23085249aba290f9a38f2e94a09a49e31c7e23aa7c0bcd19393ff"
+    },
+    {
+      "file": "CIK0001623613_0001623613-16-000046.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "743787d35f5ad7f89bbfa5b56482b4b42d13ff81d49807cfcb5f1dae782666eb"
+    },
+    {
+      "file": "CIK0001623613_0001623613-20-000011.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "dc075a42f20e54d7b1e986550e9d63d16fa71be8fcdb3fffb336b69ca97e0d5b"
+    },
+    {
+      "file": "CIK0001624899_0001624899-16-000005.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "ae974118f98cbbd4185a2f0d437ee73c870826a6f65c38e4d4ad3a0d014bba45"
+    },
+    {
+      "file": "CIK0001624899_0001624899-18-000003.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "dd199484d9281e34b26088f89b01a0ff60404f51fd931b8d0955200d2d551566"
+    },
+    {
+      "file": "CIK0001636023_0001636023-15-000208.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "e68f690603853f00d1bf6ea6610b9af3145dfb3bc100f4545eca3b9af2270703"
+    },
+    {
+      "file": "CIK0001636023_0001636023-17-000167.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "0ddded5a36029d58b83621a30167f0e0308f486d8bb4dbfddd26578f5beeb8f5"
+    },
+    {
+      "file": "CIK0001645026_0001534504-20-000030.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "16cdde5f3bb1020c99bd4bea8f325faf69a020e237e27d49fb6a7c34034bbe87"
+    },
+    {
+      "file": "CIK0001645026_0001645026-16-000006.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "115b1eee2cdf6edab7741de90a3aa057cffc234557019ace07d3abde60d8493d"
+    },
+    {
+      "file": "CIK0001649338_0001649338-16-000151.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "813ec6f0fd27ae51f09c0dfe4bb20f5f51dea427ab668ecf3503777c52e5ab75"
+    },
+    {
+      "file": "CIK0001649338_0001649338-17-000158.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "364016cf7683cce28d29c6b3dc056ad63be2361e85f812ea6bfa494cc4454930"
+    },
+    {
+      "file": "CIK0001666700_0001666700-18-000009.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "2c2546c10e38710e764e86354c9e3e3b431c13bb58356fded4b423aaf29be73d"
+    },
+    {
+      "file": "CIK0001666700_0001666700-19-000006.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "f64a41d4de5e25e34826a1130dfea214538456f2ceabb88f62ccd47ff86754d9"
+    },
+    {
+      "file": "CIK0001674862_0001674862-16-000008.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "c20c93af75318d706e23ad984b8d56970edb2e4e28abd7ed394cbb1d364fc5c8"
+    },
+    {
+      "file": "CIK0001707092_0001707092-18-000008.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "be89f75b170ac60645932b10eae4a059d8349560f21c486e39d887ee53d39408"
+    },
+    {
+      "file": "CIK0001707092_0001707092-19-000004.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "58df00ef92aac677e30dd3c096553b014efc651d476a077a0b631b0a1db65179"
+    },
+    {
+      "file": "CIK0001707092_0001707092-20-000004.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "51a4d48324869df4bbc4650bc229051447818672c6e62282eea218fb8705df2b"
+    },
+    {
+      "file": "CIK0001790982_0001790982-20-000022.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "9d1f56f25512cf69be95e94fa12be285ebf3af69608fbb27b34e756f06e5f48b"
+    },
+    {
+      "file": "CIK0001820877_0001564590-21-012964.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "31f241e86886b36ccfd22d8e740a1c8a044d015e1657576195d1ac864e932e47"
+    },
+    {
+      "file": "CIK0001821393_0001821393-21-000009.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "c99952bbc41d339ead2ccf2acfbcd617ada5b8b80b744fdc0de76c3b38811287"
+    },
+    {
+      "file": "CIK0001993004_0001993004-24-000006.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "e2725d7c717e9fba5b0d4b375798c34bcd541455a851fbae1137e9adf25ff0d5"
+    },
+    {
+      "file": "CIK0001993004_0001993004-26-000006.head.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2500000,
+      "sha256": "0932cc79c3ebd99ad3892100f617858db85a5d6c92ce1fb6784102011c1a1421"
+    }
+  ]
+}

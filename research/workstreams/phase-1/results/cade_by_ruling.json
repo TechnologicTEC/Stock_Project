@@ -1,0 +1,354 @@
+{
+  "run": {
+    "repo_commit": "a90d98fa843149361825be87e421e5ce5ab017e0",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "what SEC's dated lists carry under one ticker, the days of a committed result, and a count from days; no price read here, no return, score or IC; nothing is fixed here",
+  "key": "CADE",
+  "the_other_company": {
+    "cik": "0001614184",
+    "name": "Cadence Bancorporation"
+  },
+  "the_member": "0001299939",
+  "secs_dated_lists": {
+    "copies_in_all": 58,
+    "first_copy": "2021-01-03",
+    "copies_under_the_other_company": 11,
+    "first": "2021-01-03",
+    "last": "2021-11-01",
+    "the_other_companys_name_on_the_lists": [
+      "Cadence Bancorporation"
+    ],
+    "copies_under_the_member": 40,
+    "first_under_the_member": "2021-12-01",
+    "last_under_the_member": "2026-01-05",
+    "the_members_names_on_the_lists": [
+      "BancorpSouth Bank",
+      "Cadence Bank"
+    ],
+    "any_other_number_under_the_ticker": []
+  },
+  "the_labs_universe_table_carries_the_key_under": [
+    "0001299939"
+  ],
+  "days_under_the_symbol": 33,
+  "days_before_the_ticker_changed_hands": 17,
+  "the_other_companys_by_the_rule_of_11_dec": [
+    "2018-08-31",
+    "2018-11-30",
+    "2019-02-28",
+    "2019-05-30",
+    "2019-08-29",
+    "2019-11-27",
+    "2020-02-14",
+    "2020-05-07",
+    "2020-07-30",
+    "2020-10-30",
+    "2021-02-04",
+    "2021-05-06",
+    "2021-08-05",
+    "2021-10-15",
+    "2021-10-22"
+  ],
+  "the_other_companys_by_his_ruling_only": [
+    "2018-02-28",
+    "2018-05-31"
+  ],
+  "days_inside_the_lists_span": [
+    "2021-02-04",
+    "2021-05-06",
+    "2021-08-05",
+    "2021-10-15",
+    "2021-10-22"
+  ],
+  "days_before_the_first_dated_list": [
+    "2018-02-28",
+    "2018-05-31",
+    "2018-08-31",
+    "2018-11-30",
+    "2019-02-28",
+    "2019-05-30",
+    "2019-08-29",
+    "2019-11-27",
+    "2020-02-14",
+    "2020-05-07",
+    "2020-07-30",
+    "2020-10-30"
+  ],
+  "days_from_the_change_all_the_keys_own": 16,
+  "first": "2018-02-28",
+  "last": "2021-10-22",
+  "smallest_step_pct": 0.4027815169642457,
+  "largest_step_pct": 5.762828739441073,
+  "to_august_2021": 15,
+  "from_september_2021": 2,
+  "the_two_days_by_his_ruling_only": {
+    "2018-02-28": {
+      "rates_under_the_symbol": [
+        0.125
+      ],
+      "close_as_traded_the_day_before": 31.95,
+      "the_series_step": 1.004676185964675,
+      "once_at_the_keys_own_close": 1.0039277297721916,
+      "rounding_allows": 0.0007911992909742965,
+      "reads": "once",
+      "the_price_the_step_implies": 26.856186685961998
+    },
+    "2018-05-31": {
+      "rates_under_the_symbol": [
+        0.125
+      ],
+      "close_as_traded_the_day_before": 34.1,
+      "the_series_step": 1.0040278151696425,
+      "once_at_the_keys_own_close": 1.0036791758646064,
+      "rounding_allows": 0.0007388700655245303,
+      "reads": "once",
+      "the_price_the_step_implies": 31.159194652753975
+    }
+  },
+  "what_a_fix_would_touch": {
+    "sp500": {
+      "member_months_of_the_key": 0,
+      "by_hold": {
+        "21": {
+          "member_months": {
+            "discovery": 0,
+            "validation": 0,
+            "lockbox": 0
+          },
+          "holds": 0,
+          "too_high_by_pct_largest": null,
+          "too_high_by_pct_middle": null,
+          "holds_too_high_by_more_than_1_pct": 0
+        },
+        "63": {
+          "member_months": {
+            "discovery": 0,
+            "validation": 0,
+            "lockbox": 0
+          },
+          "holds": 0,
+          "too_high_by_pct_largest": null,
+          "too_high_by_pct_middle": null,
+          "holds_too_high_by_more_than_1_pct": 0
+        },
+        "126": {
+          "member_months": {
+            "discovery": 0,
+            "validation": 0,
+            "lockbox": 0
+          },
+          "holds": 0,
+          "too_high_by_pct_largest": null,
+          "too_high_by_pct_middle": null,
+          "holds_too_high_by_more_than_1_pct": 0
+        },
+        "252": {
+          "member_months": {
+            "discovery": 0,
+            "validation": 0,
+            "lockbox": 0
+          },
+          "holds": 0,
+          "too_high_by_pct_largest": null,
+          "too_high_by_pct_middle": null,
+          "holds_too_high_by_more_than_1_pct": 0
+        }
+      }
+    },
+    "sp400": {
+      "member_months_of_the_key": 122,
+      "by_hold": {
+        "21": {
+          "member_months": {
+            "discovery": 15,
+            "validation": 0,
+            "lockbox": 0
+          },
+          "holds": 15,
+          "too_high_by_pct_largest": 6.4998806501439965,
+          "too_high_by_pct_middle": 0.8439098251811217,
+          "holds_too_high_by_more_than_1_pct": 4
+        },
+        "63": {
+          "member_months": {
+            "discovery": 45,
+            "validation": 0,
+            "lockbox": 0
+          },
+          "holds": 45,
+          "too_high_by_pct_largest": 7.39864360675675,
+          "too_high_by_pct_middle": 0.8439098251811217,
+          "holds_too_high_by_more_than_1_pct": 13
+        },
+        "126": {
+          "member_months": {
+            "discovery": 50,
+            "validation": 0,
+            "lockbox": 0
+          },
+          "holds": 50,
+          "too_high_by_pct_largest": 8.09881751088155,
+          "too_high_by_pct_middle": 1.523954461652255,
+          "holds_too_high_by_more_than_1_pct": 38
+        },
+        "252": {
+          "member_months": {
+            "discovery": 56,
+            "validation": 0,
+            "lockbox": 0
+          },
+          "holds": 56,
+          "too_high_by_pct_largest": 8.986965700060656,
+          "too_high_by_pct_middle": 3.297995227321038,
+          "holds_too_high_by_more_than_1_pct": 50
+        }
+      }
+    }
+  },
+  "rows_for_a_table": [
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2018-02-28",
+      "rate": 0.125,
+      "the_series_step": 1.004676,
+      "by": "his ruling only"
+    },
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2018-05-31",
+      "rate": 0.125,
+      "the_series_step": 1.004028,
+      "by": "his ruling only"
+    },
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2018-08-31",
+      "rate": 0.15,
+      "the_series_step": 1.005095,
+      "by": "the rule of 11 Dec"
+    },
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2018-11-30",
+      "rate": 0.15,
+      "the_series_step": 1.007365,
+      "by": "the rule of 11 Dec"
+    },
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2019-02-28",
+      "rate": 0.175,
+      "the_series_step": 1.008784,
+      "by": "the rule of 11 Dec"
+    },
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2019-05-30",
+      "rate": 0.175,
+      "the_series_step": 1.008767,
+      "by": "the rule of 11 Dec"
+    },
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2019-08-29",
+      "rate": 0.175,
+      "the_series_step": 1.011496,
+      "by": "the rule of 11 Dec"
+    },
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2019-11-27",
+      "rate": 0.175,
+      "the_series_step": 1.011206,
+      "by": "the rule of 11 Dec"
+    },
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2020-02-14",
+      "rate": 0.175,
+      "the_series_step": 1.010821,
+      "by": "the rule of 11 Dec"
+    },
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2020-05-07",
+      "rate": 0.05,
+      "the_series_step": 1.008699,
+      "by": "the rule of 11 Dec"
+    },
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2020-07-30",
+      "rate": 0.05,
+      "the_series_step": 1.006099,
+      "by": "the rule of 11 Dec"
+    },
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2020-10-30",
+      "rate": 0.075,
+      "the_series_step": 1.006966,
+      "by": "the rule of 11 Dec"
+    },
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2021-02-04",
+      "rate": 0.15,
+      "the_series_step": 1.008216,
+      "by": "the rule of 11 Dec"
+    },
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2021-05-06",
+      "rate": 0.15,
+      "the_series_step": 1.006519,
+      "by": "the rule of 11 Dec"
+    },
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2021-08-05",
+      "rate": 0.15,
+      "the_series_step": 1.008439,
+      "by": "the rule of 11 Dec"
+    },
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2021-10-15",
+      "rate": 0.158,
+      "the_series_step": 1.006969,
+      "by": "the rule of 11 Dec"
+    },
+    {
+      "key": "CADE",
+      "symbol": "CADE",
+      "ex_day": "2021-10-22",
+      "rate": 1.25,
+      "the_series_step": 1.057628,
+      "by": "the rule of 11 Dec"
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "run": {
+    "repo_commit": "8bb0f84a6e0a62fcb6fc0a50c6c297ba598f3cd6",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "the log's text for EXE's removals, and days only for CIVI; no return computed, nothing changed",
+  "part_1_exe_from_the_logs_text": {
+    "rows_of_the_two_logs": [
+      {
+        "key": "EXE",
+        "index": "sp400",
+        "date": "2018-03-19",
+        "side": "added",
+        "logged_ticker": "CHK",
+        "logged_name": "Chesapeake Energy",
+        "reason": "Market capitalization changes",
+        "exit_kind": null,
+        "says_renamed": null
+      },
+      {
+        "key": "CHK",
+        "index": "sp500",
+        "date": "2018-03-19",
+        "side": "removed",
+        "logged_ticker": "CHK",
+        "logged_name": "Chesapeake Energy",
+        "reason": "Market capitalization changes.",
+        "exit_kind": null,
+        "says_renamed": false
+      },
+      {
+        "key": "EXE",
+        "index": "sp400",
+        "date": "2020-02-27",
+        "side": "removed",
+        "logged_ticker": "CHK",
+        "logged_name": "Chesapeake Energy",
+        "reason": "Market capitalization change.",
+        "exit_kind": null,
+        "says_renamed": false
+      },
+      {
+        "key": "EXE",
+        "index": "sp400",
+        "date": "2023-08-21",
+        "side": "added",
+        "logged_ticker": "CHK",
+        "logged_name": "Chesapeake Energy",
+        "reason": "Market capitalization change.",
+        "exit_kind": null,
+        "says_renamed": null
+      },
+      {
+        "key": "EXE",
+        "index": "sp400",
+        "date": "2025-03-24",
+        "side": "removed",
+        "logged_ticker": "EXE",
+        "logged_name": "Expand Energy",
+        "reason": "Market capitalization change.",
+        "exit_kind": null,
+        "says_renamed": false
+      },
+      {
+        "key": "EXE",
+        "index": "sp500",
+        "date": "2025-03-24",
+        "side": "added",
+        "logged_ticker": "EXE",
+        "logged_name": "Expand Energy",
+        "reason": "Market capitalization changes.",
+        "exit_kind": null,
+        "says_renamed": null
+      }
+    ],
+    "removals": 3,
+    "removals_the_registered_exclusion_would_shut_out": [],
+    "the_registered_exclusion_shuts_the_name_out": false
+  },
+  "part_2_no_return_across_from_days": {
+    "CIVI": {
+      "in_the_membership_tables": true,
+      "ruled_in_the_table_of_fixes": [
+        {
+          "day": "2017-05-01",
+          "why": "a reorganisation in bankruptcy; the later bars are a separate stretch"
+        }
+      ],
+      "stretches": [
+        {
+          "first": "2016-01-04",
+          "last": "2017-04-28",
+          "ends": "no return across",
+          "why": "ruled on the split lists, 2017-05-01: a reorganisation in bankruptcy; the later bars are a separate stretch"
+        },
+        {
+          "first": "2017-05-01",
+          "last": "2026-01-29",
+          "ends": "end of the bars",
+          "why": ""
+        }
+      ],
+      "member_months": {
+        "sp500": {
+          "n": 0,
+          "first": null,
+          "last": null
+        },
+        "sp400": {
+          "n": 28,
+          "first": "2023-10",
+          "last": "2026-01"
+        }
+      },
+      "holds_with_no_return_by_horizon": {
+        "21": 1,
+        "63": 3,
+        "126": 6,
+        "252": 12
+      },
+      "member_months_among_them": {},
+      "member_months_among_them_counts": {}
+    },
+    "ARNC": {
+      "in_the_membership_tables": true,
+      "ruled_in_the_table_of_fixes": [
+        {
+          "day": "2020-04-01",
+          "why": "spin-off (Arconic Corporation); the parent trades on as HWM under another key and no filing read states the new company's symbol; the bars under this key from the day are not shown to be the parent's. No member month is touched. FOR TANE"
+        }
+      ],
+      "stretches": [
+        {
+          "first": "2016-11-01",
+          "last": "2020-03-31",
+          "ends": "no return across",
+          "why": "ruled on the split lists, 2020-04-01: spin-off (Arconic Corporation); the parent trades on as HWM under another key and no filing read states the new company's symbol; the bars under this key from the day are not shown to be the parent's. No member month is touched. FOR TANE"
+        },
+        {
+          "first": "2020-04-01",
+          "last": "2023-08-17",
+          "ends": "end of the bars",
+          "why": ""
+        }
+      ],
+      "member_months": {
+        "sp500": {
+          "n": 41,
+          "first": "2016-12",
+          "last": "2020-04"
+        },
+        "sp400": {
+          "n": 0,
+          "first": null,
+          "last": null
+        }
+      },
+      "holds_with_no_return_by_horizon": {
+        "63": 3,
+        "126": 6,
+        "252": 11
+      },
+      "member_months_among_them": {
+        "sp500, 126 trading days": [
+          {
+            "month": "2019-10",
+            "entry": "2019-10-01",
+            "last_day_of_the_hold": "2020-04-01",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2019-11",
+            "entry": "2019-11-01",
+            "last_day_of_the_hold": "2020-05-05",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2019-12",
+            "entry": "2019-12-02",
+            "last_day_of_the_hold": "2020-06-03",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2020-01",
+            "entry": "2020-01-02",
+            "last_day_of_the_hold": "2020-07-02",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2020-02",
+            "entry": "2020-02-03",
+            "last_day_of_the_hold": "2020-08-03",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2020-03",
+            "entry": "2020-03-02",
+            "last_day_of_the_hold": "2020-08-28",
+            "last_bar_before_the_day": "2020-03-31"
+          }
+        ],
+        "sp500, 252 trading days": [
+          {
+            "month": "2019-05",
+            "entry": "2019-05-01",
+            "last_day_of_the_hold": "2020-04-30",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2019-06",
+            "entry": "2019-06-03",
+            "last_day_of_the_hold": "2020-06-02",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2019-07",
+            "entry": "2019-07-01",
+            "last_day_of_the_hold": "2020-06-30",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2019-08",
+            "entry": "2019-08-01",
+            "last_day_of_the_hold": "2020-07-31",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2019-09",
+            "entry": "2019-09-03",
+            "last_day_of_the_hold": "2020-09-01",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2019-10",
+            "entry": "2019-10-01",
+            "last_day_of_the_hold": "2020-09-30",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2019-11",
+            "entry": "2019-11-01",
+            "last_day_of_the_hold": "2020-11-02",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2019-12",
+            "entry": "2019-12-02",
+            "last_day_of_the_hold": "2020-12-01",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2020-01",
+            "entry": "2020-01-02",
+            "last_day_of_the_hold": "2020-12-31",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2020-02",
+            "entry": "2020-02-03",
+            "last_day_of_the_hold": "2021-02-02",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2020-03",
+            "entry": "2020-03-02",
+            "last_day_of_the_hold": "2021-03-02",
+            "last_bar_before_the_day": "2020-03-31"
+          }
+        ],
+        "sp500, 63 trading days": [
+          {
+            "month": "2020-01",
+            "entry": "2020-01-02",
+            "last_day_of_the_hold": "2020-04-02",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2020-02",
+            "entry": "2020-02-03",
+            "last_day_of_the_hold": "2020-05-04",
+            "last_bar_before_the_day": "2020-03-31"
+          },
+          {
+            "month": "2020-03",
+            "entry": "2020-03-02",
+            "last_day_of_the_hold": "2020-06-01",
+            "last_bar_before_the_day": "2020-03-31"
+          }
+        ]
+      },
+      "member_months_among_them_counts": {
+        "sp500, 126 trading days": 6,
+        "sp500, 252 trading days": 11,
+        "sp500, 63 trading days": 3
+      }
+    },
+    "IR": {
+      "in_the_membership_tables": true,
+      "ruled_in_the_table_of_fixes": [
+        {
+          "day": "2020-03-02",
+          "why": "a merger's exchange ratio; not one for one"
+        }
+      ],
+      "stretches": [
+        {
+          "first": "2017-05-12",
+          "last": "2020-02-28",
+          "ends": "no return across",
+          "why": "ruled on the split lists, 2020-03-02: a merger's exchange ratio; not one for one"
+        },
+        {
+          "first": "2020-03-02",
+          "last": "2026-11-30",
+          "ends": "end of the bars",
+          "why": ""
+        }
+      ],
+      "member_months": {
+        "sp500": {
+          "n": 81,
+          "first": "2020-04",
+          "last": "2026-12"
+        },
+        "sp400": {
+          "n": 0,
+          "first": null,
+          "last": null
+        }
+      },
+      "holds_with_no_return_by_horizon": {
+        "21": 1,
+        "63": 3,
+        "126": 6,
+        "252": 12
+      },
+      "member_months_among_them": {},
+      "member_months_among_them_counts": {}
+    },
+    "JCI": {
+      "in_the_membership_tables": true,
+      "ruled_in_the_table_of_fixes": [
+        {
+          "day": "2016-09-06",
+          "why": "a merger; the 0.955 is the other company's consolidation; the member's shares became cash and 0.8357 of a share"
+        }
+      ],
+      "stretches": [
+        {
+          "first": "2016-01-04",
+          "last": "2016-09-02",
+          "ends": "no return across",
+          "why": "ruled on the split lists, 2016-09-06: a merger; the 0.955 is the other company's consolidation; the member's shares became cash and 0.8357 of a share"
+        },
+        {
+          "first": "2016-09-06",
+          "last": "2026-11-30",
+          "ends": "end of the bars",
+          "why": ""
+        }
+      ],
+      "member_months": {
+        "sp500": {
+          "n": 132,
+          "first": "2016-01",
+          "last": "2026-12"
+        },
+        "sp400": {
+          "n": 0,
+          "first": null,
+          "last": null
+        }
+      },
+      "holds_with_no_return_by_horizon": {
+        "21": 1,
+        "63": 3,
+        "126": 6,
+        "252": 9
+      },
+      "member_months_among_them": {
+        "sp500, 126 trading days": [
+          {
+            "month": "2016-04",
+            "entry": "2016-04-01",
+            "last_day_of_the_hold": "2016-09-29",
+            "last_bar_before_the_day": "2016-09-02"
+          },
+          {
+            "month": "2016-05",
+            "entry": "2016-05-02",
+            "last_day_of_the_hold": "2016-10-28",
+            "last_bar_before_the_day": "2016-09-02"
+          },
+          {
+            "month": "2016-06",
+            "entry": "2016-06-01",
+            "last_day_of_the_hold": "2016-11-29",
+            "last_bar_before_the_day": "2016-09-02"
+          },
+          {
+            "month": "2016-07",
+            "entry": "2016-07-01",
+            "last_day_of_the_hold": "2016-12-30",
+            "last_bar_before_the_day": "2016-09-02"
+          },
+          {
+            "month": "2016-08",
+            "entry": "2016-08-01",
+            "last_day_of_the_hold": "2017-01-31",
+            "last_bar_before_the_day": "2016-09-02"
+          },
+          {
+            "month": "2016-09",
+            "entry": "2016-09-01",
+            "last_day_of_the_hold": "2017-03-06",
+            "last_bar_before_the_day": "2016-09-02"
+          }
+        ],
+        "sp500, 21 trading days": [
+          {
+            "month": "2016-09",
+            "entry": "2016-09-01",
+            "last_day_of_the_hold": "2016-10-03",
+            "last_bar_before_the_day": "2016-09-02"
+          }
+        ],
+        "sp500, 252 trading days": [
+          {
+            "month": "2016-01",
+            "entry": "2016-01-04",
+            "last_day_of_the_hold": "2017-01-03",
+            "last_bar_before_the_day": "2016-09-02"
+          },
+          {
+            "month": "2016-02",
+            "entry": "2016-02-01",
+            "last_day_of_the_hold": "2017-01-31",
+            "last_bar_before_the_day": "2016-09-02"
+          },
+          {
+            "month": "2016-03",
+            "entry": "2016-03-01",
+            "last_day_of_the_hold": "2017-03-01",
+            "last_bar_before_the_day": "2016-09-02"
+          },
+          {
+            "month": "2016-04",
+            "entry": "2016-04-01",
+            "last_day_of_the_hold": "2017-03-31",
+            "last_bar_before_the_day": "2016-09-02"
+          },
+          {
+            "month": "2016-05",
+            "entry": "2016-05-02",
+            "last_day_of_the_hold": "2017-05-02",
+            "last_bar_before_the_day": "2016-09-02"
+          },
+          {
+            "month": "2016-06",
+            "entry": "2016-06-01",
+            "last_day_of_the_hold": "2017-06-01",
+            "last_bar_before_the_day": "2016-09-02"
+          },
+          {
+            "month": "2016-07",
+            "entry": "2016-07-01",
+            "last_day_of_the_hold": "2017-07-03",
+            "last_bar_before_the_day": "2016-09-02"
+          },
+          {
+            "month": "2016-08",
+            "entry": "2016-08-01",
+            "last_day_of_the_hold": "2017-08-01",
+            "last_bar_before_the_day": "2016-09-02"
+          },
+          {
+            "month": "2016-09",
+            "entry": "2016-09-01",
+            "last_day_of_the_hold": "2017-09-01",
+            "last_bar_before_the_day": "2016-09-02"
+          }
+        ],
+        "sp500, 63 trading days": [
+          {
+            "month": "2016-07",
+            "entry": "2016-07-01",
+            "last_day_of_the_hold": "2016-09-30",
+            "last_bar_before_the_day": "2016-09-02"
+          },
+          {
+            "month": "2016-08",
+            "entry": "2016-08-01",
+            "last_day_of_the_hold": "2016-10-28",
+            "last_bar_before_the_day": "2016-09-02"
+          },
+          {
+            "month": "2016-09",
+            "entry": "2016-09-01",
+            "last_day_of_the_hold": "2016-12-01",
+            "last_bar_before_the_day": "2016-09-02"
+          }
+        ]
+      },
+      "member_months_among_them_counts": {
+        "sp500, 126 trading days": 6,
+        "sp500, 21 trading days": 1,
+        "sp500, 252 trading days": 9,
+        "sp500, 63 trading days": 3
+      }
+    },
+    "SW": {
+      "in_the_membership_tables": true,
+      "ruled_in_the_table_of_fixes": [
+        {
+          "day": "2016-05-16",
+          "why": "not settled after the next report was read"
+        }
+      ],
+      "stretches": [
+        {
+          "first": "2024-07-08",
+          "last": "2026-11-30",
+          "ends": "end of the bars",
+          "why": ""
+        }
+      ],
+      "member_months": {
+        "sp500": {
+          "n": 29,
+          "first": "2024-08",
+          "last": "2026-12"
+        },
+        "sp400": {
+          "n": 0,
+          "first": null,
+          "last": null
+        }
+      },
+      "holds_with_no_return_by_horizon": {},
+      "member_months_among_them": {},
+      "member_months_among_them_counts": {}
+    }
+  }
+}

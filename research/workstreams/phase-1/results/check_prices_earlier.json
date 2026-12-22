@@ -1,0 +1,1959 @@
+{
+  "run": {
+    "repo_commit": "543e03fe10b3b2a5c682ab341c4cb61ca3903aa2",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "requests": 26,
+  "checked": 26,
+  "problems": [],
+  "member_months_before_2021_09": {
+    "member_months": 1231,
+    "priced": 1231,
+    "priced_by_the_new_piece": 858
+  },
+  "junctions_by_link": {
+    "not one for one": 6,
+    "checked on price": 1,
+    "shown by a filing": 5,
+    "exact": 1,
+    "never": 4,
+    "passed to a company handed out": 1
+  },
+  "junctions_not_ruled": [],
+  "bms": {
+    "raw_piece_bars": 846,
+    "first": "2016-01-04",
+    "last": "2019-05-14",
+    "split": {
+      "bars": 846,
+      "same_days_as_the_raw_piece": true
+    },
+    "all": {
+      "bars": 846,
+      "same_days_as_the_raw_piece": true
+    }
+  },
+  "names": [
+    {
+      "key": "BBWI",
+      "asked": "LB",
+      "answers": [
+        {
+          "asof": "2021-07-19",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        },
+        {
+          "asof": "2021-06-19",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 2013,
+        "first": "2016-01-04",
+        "last": "2026-11-30",
+        "gaps_over_30_days": [
+          {
+            "days": 1061,
+            "last_bar_before": "2021-08-02",
+            "first_bar_after": "2024-06-28"
+          }
+        ]
+      },
+      "first_pull": {
+        "traded_bars": 1338,
+        "first": "2021-08-03",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 608,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 608,
+        "first_differ": "2024-06-28",
+        "last_differ": "2026-11-30"
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "L Brands under LB",
+          "own_traded_bars": 1405,
+          "first": "2016-01-04",
+          "last": "2021-08-02",
+          "meets_next": "ticker change",
+          "link": "not one for one"
+        },
+        {
+          "piece": "first",
+          "bars_are": "Bath & Body Works under BBWI",
+          "own_traded_bars": 1338,
+          "first": "2021-08-03",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "BBWI",
+          "last_bar_before": "2021-08-02",
+          "first_bar_after": "2021-08-03",
+          "calendar_days": 1,
+          "trading_days_with_no_bar_between": 0,
+          "meets_next": "ticker change",
+          "link": "not one for one",
+          "member_months_whose_21_day_hold_contains_it": [
+            {
+              "month": "2021-08",
+              "index": "sp500",
+              "entry": "2021-08-02",
+              "exit": "2021-08-31"
+            }
+          ]
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 68,
+        "with_an_own_bar_at_entry": 68,
+        "of_which_from_the_new_piece": 68,
+        "without": []
+      }
+    },
+    {
+      "key": "SKYD",
+      "asked": "VIAC",
+      "answers": [
+        {
+          "asof": "2021-08-15",
+          "bars": 2412,
+          "first": "2016-01-04",
+          "last": "2025-08-06"
+        },
+        {
+          "asof": "2021-07-16",
+          "bars": 2412,
+          "first": "2016-01-04",
+          "last": "2025-08-06"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 2412,
+        "first": "2016-01-04",
+        "last": "2025-08-06",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 331,
+        "first": "2025-08-07",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 0,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "CBS then ViacomCBS then Paramount Global under CBS/VIAC/PARA",
+          "own_traded_bars": 2412,
+          "first": "2016-01-04",
+          "last": "2025-08-06",
+          "meets_next": "successor company",
+          "link": "not one for one"
+        },
+        {
+          "piece": "first",
+          "bars_are": "Skydance's listed company",
+          "own_traded_bars": 331,
+          "first": "2025-08-07",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "SKYD",
+          "last_bar_before": "2025-08-06",
+          "first_bar_after": "2025-08-07",
+          "calendar_days": 1,
+          "trading_days_with_no_bar_between": 0,
+          "meets_next": "successor company",
+          "link": "not one for one",
+          "member_months_whose_21_day_hold_contains_it": []
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 68,
+        "with_an_own_bar_at_entry": 68,
+        "of_which_from_the_new_piece": 68,
+        "without": []
+      }
+    },
+    {
+      "key": "CXT",
+      "asked": "CR",
+      "answers": [
+        {
+          "asof": "2023-03-19",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        },
+        {
+          "asof": "2023-02-17",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 2743,
+        "first": "2016-01-04",
+        "last": "2026-11-30",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 918,
+        "first": "2023-04-04",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 918,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 918,
+        "first_differ": "2023-04-04",
+        "last_differ": "2026-11-30"
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "Crane under CR",
+          "own_traded_bars": 1825,
+          "first": "2016-01-04",
+          "last": "2023-04-03",
+          "meets_next": "ticker change",
+          "link": "not one for one"
+        },
+        {
+          "piece": "first",
+          "bars_are": "Crane NXT under CXT",
+          "own_traded_bars": 918,
+          "first": "2023-04-04",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "CXT",
+          "last_bar_before": "2023-04-03",
+          "first_bar_after": "2023-04-04",
+          "calendar_days": 1,
+          "trading_days_with_no_bar_between": 0,
+          "meets_next": "ticker change",
+          "link": "not one for one",
+          "member_months_whose_21_day_hold_contains_it": []
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 68,
+        "with_an_own_bar_at_entry": 68,
+        "of_which_from_the_new_piece": 68,
+        "without": []
+      }
+    },
+    {
+      "key": "WLY",
+      "asked": "JW.A",
+      "answers": [
+        {
+          "asof": "2022-03-17",
+          "bars": 1573,
+          "first": "2016-01-04",
+          "last": "2022-03-31"
+        },
+        {
+          "asof": "2022-02-15",
+          "bars": 1573,
+          "first": "2016-01-04",
+          "last": "2022-03-31"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 1573,
+        "first": "2016-01-04",
+        "last": "2022-03-31",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 1170,
+        "first": "2022-04-01",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 0,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "John Wiley & Sons class A under JW.A",
+          "own_traded_bars": 1573,
+          "first": "2016-01-04",
+          "last": "2022-03-31",
+          "meets_next": "ticker change",
+          "link": "checked on price"
+        },
+        {
+          "piece": "first",
+          "bars_are": "John Wiley & Sons class A under WLY",
+          "own_traded_bars": 1170,
+          "first": "2022-04-01",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "WLY",
+          "last_bar_before": "2022-03-31",
+          "first_bar_after": "2022-04-01",
+          "calendar_days": 1,
+          "trading_days_with_no_bar_between": 0,
+          "meets_next": "ticker change",
+          "link": "checked on price",
+          "member_months_whose_21_day_hold_contains_it": []
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 68,
+        "with_an_own_bar_at_entry": 68,
+        "of_which_from_the_new_piece": 68,
+        "without": []
+      }
+    },
+    {
+      "key": "VTRS",
+      "asked": "MYL",
+      "answers": [
+        {
+          "asof": "2020-10-28",
+          "bars": 1228,
+          "first": "2016-01-04",
+          "last": "2020-11-16"
+        },
+        {
+          "asof": "2020-09-28",
+          "bars": 1228,
+          "first": "2016-01-04",
+          "last": "2020-11-16"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 1228,
+        "first": "2016-01-04",
+        "last": "2020-11-16",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 1518,
+        "first": "2020-11-12",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 3,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 3,
+        "first_differ": "2020-11-12",
+        "last_differ": "2020-11-16"
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "Mylan N.V. under MYL",
+          "own_traded_bars": 1228,
+          "first": "2016-01-04",
+          "last": "2020-11-16",
+          "meets_next": "successor company",
+          "link": "shown by a filing"
+        },
+        {
+          "piece": "first",
+          "bars_are": "Viatris under VTRS",
+          "own_traded_bars": 1515,
+          "first": "2020-11-17",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "VTRS",
+          "last_bar_before": "2020-11-16",
+          "first_bar_after": "2020-11-17",
+          "calendar_days": 1,
+          "trading_days_with_no_bar_between": 0,
+          "meets_next": "successor company",
+          "link": "shown by a filing",
+          "member_months_whose_21_day_hold_contains_it": [
+            {
+              "month": "2020-11",
+              "index": "sp500",
+              "entry": "2020-11-02",
+              "exit": "2020-12-02"
+            }
+          ]
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 68,
+        "with_an_own_bar_at_entry": 68,
+        "of_which_from_the_new_piece": 59,
+        "without": []
+      }
+    },
+    {
+      "key": "PRG",
+      "asked": "AAN",
+      "answers": [
+        {
+          "asof": "2020-11-16",
+          "bars": 2203,
+          "first": "2016-01-04",
+          "last": "2024-10-03"
+        },
+        {
+          "asof": "2020-10-17",
+          "bars": 2203,
+          "first": "2016-01-04",
+          "last": "2024-10-03"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 2203,
+        "first": "2016-01-04",
+        "last": "2024-10-03",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 1506,
+        "first": "2020-12-01",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 966,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 966,
+        "first_differ": "2020-12-01",
+        "last_differ": "2024-10-03"
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "Aaron's then Aaron's Holdings under AAN",
+          "own_traded_bars": 1237,
+          "first": "2016-01-04",
+          "last": "2020-11-30",
+          "meets_next": "ticker change",
+          "link": "not one for one"
+        },
+        {
+          "piece": "first",
+          "bars_are": "PROG Holdings under PRG",
+          "own_traded_bars": 1506,
+          "first": "2020-12-01",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "PRG",
+          "last_bar_before": "2020-11-30",
+          "first_bar_after": "2020-12-01",
+          "calendar_days": 1,
+          "trading_days_with_no_bar_between": 0,
+          "meets_next": "ticker change",
+          "link": "not one for one",
+          "member_months_whose_21_day_hold_contains_it": [
+            {
+              "month": "2020-11",
+              "index": "sp400",
+              "entry": "2020-11-02",
+              "exit": "2020-12-02"
+            }
+          ]
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 68,
+        "with_an_own_bar_at_entry": 68,
+        "of_which_from_the_new_piece": 59,
+        "without": []
+      }
+    },
+    {
+      "key": "LIN",
+      "asked": "PX",
+      "answers": [
+        {
+          "asof": "2018-10-16",
+          "bars": 713,
+          "first": "2016-01-04",
+          "last": "2018-10-30"
+        },
+        {
+          "asof": "2018-09-16",
+          "bars": 713,
+          "first": "2016-01-04",
+          "last": "2018-10-30"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 713,
+        "first": "2016-01-04",
+        "last": "2018-10-30",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 2030,
+        "first": "2018-10-31",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 0,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "Praxair under PX",
+          "own_traded_bars": 713,
+          "first": "2016-01-04",
+          "last": "2018-10-30",
+          "meets_next": "successor company",
+          "link": "shown by a filing"
+        },
+        {
+          "piece": "first",
+          "bars_are": "Linde plc under LIN",
+          "own_traded_bars": 2030,
+          "first": "2018-10-31",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "LIN",
+          "last_bar_before": "2018-10-30",
+          "first_bar_after": "2018-10-31",
+          "calendar_days": 1,
+          "trading_days_with_no_bar_between": 0,
+          "meets_next": "successor company",
+          "link": "shown by a filing",
+          "member_months_whose_21_day_hold_contains_it": []
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 68,
+        "with_an_own_bar_at_entry": 68,
+        "of_which_from_the_new_piece": 34,
+        "without": []
+      }
+    },
+    {
+      "key": "APTV",
+      "asked": "DLPH",
+      "answers": [
+        {
+          "asof": "2017-11-02",
+          "bars": 1196,
+          "first": "2016-01-04",
+          "last": "2020-10-01"
+        },
+        {
+          "asof": "2017-10-03",
+          "bars": 1196,
+          "first": "2016-01-04",
+          "last": "2020-10-01"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 1196,
+        "first": "2016-01-04",
+        "last": "2020-10-01",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 2269,
+        "first": "2017-11-17",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 722,
+        "same": 11,
+        "first_same": "2017-11-17",
+        "last_same": "2017-12-04",
+        "differ": 711,
+        "first_differ": "2017-12-05",
+        "last_differ": "2020-10-01"
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "Delphi Automotive under DLPH",
+          "own_traded_bars": 474,
+          "first": "2016-01-04",
+          "last": "2017-11-16",
+          "meets_next": "same bars on shared days",
+          "link": "exact"
+        },
+        {
+          "piece": "first",
+          "bars_are": "Delphi Automotive then Aptiv",
+          "own_traded_bars": 2269,
+          "first": "2017-11-17",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "APTV",
+          "last_bar_before": "2017-11-16",
+          "first_bar_after": "2017-11-17",
+          "calendar_days": 1,
+          "trading_days_with_no_bar_between": 0,
+          "meets_next": "same bars on shared days",
+          "link": "exact",
+          "member_months_whose_21_day_hold_contains_it": [
+            {
+              "month": "2017-11",
+              "index": "sp500",
+              "entry": "2017-11-01",
+              "exit": "2017-12-01"
+            }
+          ]
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 68,
+        "with_an_own_bar_at_entry": 68,
+        "of_which_from_the_new_piece": 23,
+        "without": []
+      }
+    },
+    {
+      "key": "JHG",
+      "asked": "JNS",
+      "answers": [
+        {
+          "asof": "2017-05-15",
+          "bars": 353,
+          "first": "2016-01-04",
+          "last": "2017-05-26"
+        },
+        {
+          "asof": "2017-04-15",
+          "bars": 353,
+          "first": "2016-01-04",
+          "last": "2017-05-26"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 353,
+        "first": "2016-01-04",
+        "last": "2017-05-26",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 2284,
+        "first": "2017-05-30",
+        "last": "2026-06-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 0,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "Janus Capital Group under JNS",
+          "own_traded_bars": 353,
+          "first": "2016-01-04",
+          "last": "2017-05-26",
+          "meets_next": "successor company",
+          "link": "not one for one"
+        },
+        {
+          "piece": "first",
+          "bars_are": "Janus Henderson Group under JHG",
+          "own_traded_bars": 2284,
+          "first": "2017-05-30",
+          "last": "2026-06-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "JHG",
+          "last_bar_before": "2017-05-26",
+          "first_bar_after": "2017-05-30",
+          "calendar_days": 4,
+          "trading_days_with_no_bar_between": 0,
+          "meets_next": "successor company",
+          "link": "not one for one",
+          "member_months_whose_21_day_hold_contains_it": [
+            {
+              "month": "2017-05",
+              "index": "sp400",
+              "entry": "2017-05-01",
+              "exit": "2017-05-31"
+            }
+          ]
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 68,
+        "with_an_own_bar_at_entry": 68,
+        "of_which_from_the_new_piece": 17,
+        "without": []
+      }
+    },
+    {
+      "key": "FTI",
+      "asked": "FTI",
+      "answers": [
+        {
+          "asof": "2017-01-02",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        },
+        {
+          "asof": "2016-12-03",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 2743,
+        "first": "2016-01-04",
+        "last": "2026-11-30",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 2482,
+        "first": "2017-01-17",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 2482,
+        "same": 2482,
+        "first_same": "2017-01-17",
+        "last_same": "2026-11-30",
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "FMC Technologies to January 2017 then TechnipFMC",
+          "own_traded_bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [],
+      "member_months_before_2021_09": {
+        "months": 62,
+        "with_an_own_bar_at_entry": 62,
+        "of_which_from_the_new_piece": 62,
+        "without": []
+      }
+    },
+    {
+      "key": "TLN",
+      "asked": "TLN",
+      "answers": [
+        {
+          "asof": "2016-11-21",
+          "bars": 234,
+          "first": "2016-01-04",
+          "last": "2016-12-05"
+        },
+        {
+          "asof": "2016-10-22",
+          "bars": 234,
+          "first": "2016-01-04",
+          "last": "2016-12-05"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 234,
+        "first": "2016-01-04",
+        "last": "2016-12-05",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 601,
+        "first": "2024-07-10",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 0,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "Talen Energy before it was taken private",
+          "own_traded_bars": 234,
+          "first": "2016-01-04",
+          "last": "2016-12-05",
+          "meets_next": "gap",
+          "link": "never"
+        },
+        {
+          "piece": "first",
+          "bars_are": "Talen Energy after it listed again",
+          "own_traded_bars": 601,
+          "first": "2024-07-10",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "TLN",
+          "last_bar_before": "2016-12-05",
+          "first_bar_after": "2024-07-10",
+          "calendar_days": 2774,
+          "trading_days_with_no_bar_between": 1908,
+          "meets_next": "gap",
+          "link": "never",
+          "member_months_whose_21_day_hold_contains_it": []
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 12,
+        "with_an_own_bar_at_entry": 12,
+        "of_which_from_the_new_piece": 12,
+        "without": []
+      }
+    },
+    {
+      "key": "AA",
+      "asked": "AA",
+      "answers": [
+        {
+          "asof": "2016-09-17",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        },
+        {
+          "asof": "2016-08-18",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 2743,
+        "first": "2016-01-04",
+        "last": "2026-11-30",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 2551,
+        "first": "2016-10-06",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 2551,
+        "same": 2551,
+        "first_same": "2016-10-06",
+        "last_same": "2026-11-30",
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "Alcoa Inc. under AA",
+          "own_traded_bars": 210,
+          "first": "2016-01-04",
+          "last": "2016-10-31",
+          "meets_next": "another company",
+          "link": "passed to a company handed out"
+        },
+        {
+          "piece": "first",
+          "bars_are": "Alcoa Corporation under AA",
+          "own_traded_bars": 2533,
+          "first": "2016-11-01",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "AA",
+          "last_bar_before": "2016-10-31",
+          "first_bar_after": "2016-11-01",
+          "calendar_days": 1,
+          "trading_days_with_no_bar_between": 0,
+          "meets_next": "another company",
+          "link": "passed to a company handed out",
+          "member_months_whose_21_day_hold_contains_it": [
+            {
+              "month": "2016-10",
+              "index": "sp500",
+              "entry": "2016-10-03",
+              "exit": "2016-11-01"
+            }
+          ]
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 11,
+        "with_an_own_bar_at_entry": 11,
+        "of_which_from_the_new_piece": 10,
+        "without": []
+      }
+    },
+    {
+      "key": "ASH",
+      "asked": "ASH",
+      "answers": [
+        {
+          "asof": "2016-09-05",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        },
+        {
+          "asof": "2016-08-06",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 2743,
+        "first": "2016-01-04",
+        "last": "2026-11-30",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 2563,
+        "first": "2016-09-20",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 2563,
+        "same": 2563,
+        "first_same": "2016-09-20",
+        "last_same": "2026-11-30",
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "Ashland Inc. to September 2016 then Ashland Global Holdings",
+          "own_traded_bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [],
+      "member_months_before_2021_09": {
+        "months": 68,
+        "with_an_own_bar_at_entry": 68,
+        "of_which_from_the_new_piece": 68,
+        "without": []
+      }
+    },
+    {
+      "key": "XL",
+      "asked": "XL",
+      "answers": [
+        {
+          "asof": "2016-07-10",
+          "bars": 140,
+          "first": "2016-01-04",
+          "last": "2016-07-22"
+        },
+        {
+          "asof": "2016-06-10",
+          "bars": 140,
+          "first": "2016-01-04",
+          "last": "2016-07-22"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 140,
+        "first": "2016-01-04",
+        "last": "2016-07-22",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 538,
+        "first": "2016-07-25",
+        "last": "2018-09-11"
+      },
+      "against_the_first_pull": {
+        "shared_days": 0,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "XL Group plc under XL",
+          "own_traded_bars": 140,
+          "first": "2016-01-04",
+          "last": "2016-07-22",
+          "meets_next": "ticker change",
+          "link": "shown by a filing"
+        },
+        {
+          "piece": "first",
+          "bars_are": "XL Group Ltd under XL",
+          "own_traded_bars": 538,
+          "first": "2016-07-25",
+          "last": "2018-09-11",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "XL",
+          "last_bar_before": "2016-07-22",
+          "first_bar_after": "2016-07-25",
+          "calendar_days": 3,
+          "trading_days_with_no_bar_between": 0,
+          "meets_next": "ticker change",
+          "link": "shown by a filing",
+          "member_months_whose_21_day_hold_contains_it": [
+            {
+              "month": "2016-07",
+              "index": "sp500",
+              "entry": "2016-07-01",
+              "exit": "2016-08-02"
+            }
+          ]
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 33,
+        "with_an_own_bar_at_entry": 33,
+        "of_which_from_the_new_piece": 7,
+        "without": []
+      }
+    },
+    {
+      "key": "DHC",
+      "asked": "SNH",
+      "answers": [
+        {
+          "asof": "2016-06-16",
+          "bars": 125,
+          "first": "2016-01-04",
+          "last": "2016-06-30"
+        },
+        {
+          "asof": "2016-05-17",
+          "bars": 125,
+          "first": "2016-01-04",
+          "last": "2016-06-30"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 125,
+        "first": "2016-01-04",
+        "last": "2016-06-30",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 2618,
+        "first": "2016-07-01",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 0,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "Senior Housing Properties Trust under SNH",
+          "own_traded_bars": 125,
+          "first": "2016-01-04",
+          "last": "2016-06-30",
+          "meets_next": "ticker change",
+          "link": "shown by a filing"
+        },
+        {
+          "piece": "first",
+          "bars_are": "the same company",
+          "own_traded_bars": 2618,
+          "first": "2016-07-01",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "DHC",
+          "last_bar_before": "2016-06-30",
+          "first_bar_after": "2016-07-01",
+          "calendar_days": 1,
+          "trading_days_with_no_bar_between": 0,
+          "meets_next": "ticker change",
+          "link": "shown by a filing",
+          "member_months_whose_21_day_hold_contains_it": []
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 53,
+        "with_an_own_bar_at_entry": 53,
+        "of_which_from_the_new_piece": 6,
+        "without": []
+      }
+    },
+    {
+      "key": "SVC",
+      "asked": "HPT",
+      "answers": [
+        {
+          "asof": "2016-06-16",
+          "bars": 125,
+          "first": "2016-01-04",
+          "last": "2016-06-30"
+        },
+        {
+          "asof": "2016-05-17",
+          "bars": 125,
+          "first": "2016-01-04",
+          "last": "2016-06-30"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 125,
+        "first": "2016-01-04",
+        "last": "2016-06-30",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 2618,
+        "first": "2016-07-01",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 0,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "Hospitality Properties Trust under HPT",
+          "own_traded_bars": 125,
+          "first": "2016-01-04",
+          "last": "2016-06-30",
+          "meets_next": "ticker change",
+          "link": "shown by a filing"
+        },
+        {
+          "piece": "first",
+          "bars_are": "the same company",
+          "own_traded_bars": 2618,
+          "first": "2016-07-01",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "SVC",
+          "last_bar_before": "2016-06-30",
+          "first_bar_after": "2016-07-01",
+          "calendar_days": 1,
+          "trading_days_with_no_bar_between": 0,
+          "meets_next": "ticker change",
+          "link": "shown by a filing",
+          "member_months_whose_21_day_hold_contains_it": []
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 66,
+        "with_an_own_bar_at_entry": 66,
+        "of_which_from_the_new_piece": 6,
+        "without": []
+      }
+    },
+    {
+      "key": "SNDK",
+      "asked": "SNDK",
+      "answers": [
+        {
+          "asof": "2016-04-28",
+          "bars": 91,
+          "first": "2016-01-04",
+          "last": "2016-05-12"
+        },
+        {
+          "asof": "2016-03-29",
+          "bars": 91,
+          "first": "2016-01-04",
+          "last": "2016-05-12"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 90,
+        "first": "2016-01-04",
+        "last": "2016-05-11",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 451,
+        "first": "2025-02-13",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 0,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "the old SanDisk Corp",
+          "own_traded_bars": 90,
+          "first": "2016-01-04",
+          "last": "2016-05-11",
+          "meets_next": "gap",
+          "link": "never"
+        },
+        {
+          "piece": "first",
+          "bars_are": "today's Sandisk Corp",
+          "own_traded_bars": 451,
+          "first": "2025-02-13",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "SNDK",
+          "last_bar_before": "2016-05-11",
+          "first_bar_after": "2025-02-13",
+          "calendar_days": 3200,
+          "trading_days_with_no_bar_between": 2202,
+          "meets_next": "gap",
+          "link": "never",
+          "member_months_whose_21_day_hold_contains_it": []
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 5,
+        "with_an_own_bar_at_entry": 5,
+        "of_which_from_the_new_piece": 5,
+        "without": []
+      }
+    },
+    {
+      "key": "UAA",
+      "asked": "UA",
+      "answers": [
+        {
+          "asof": "2016-03-24",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        },
+        {
+          "asof": "2016-02-23",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 2743,
+        "first": "2016-01-04",
+        "last": "2026-11-30",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 2677,
+        "first": "2016-04-08",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 2677,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 2677,
+        "first_differ": "2016-04-08",
+        "last_differ": "2026-11-30"
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "Under Armour class A under UA",
+          "own_traded_bars": 66,
+          "first": "2016-01-04",
+          "last": "2016-04-07",
+          "meets_next": "ticker change",
+          "link": "not one for one"
+        },
+        {
+          "piece": "first",
+          "bars_are": "Under Armour class A under UAA",
+          "own_traded_bars": 2677,
+          "first": "2016-04-08",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "UAA",
+          "last_bar_before": "2016-04-07",
+          "first_bar_after": "2016-04-08",
+          "calendar_days": 1,
+          "trading_days_with_no_bar_between": 0,
+          "meets_next": "ticker change",
+          "link": "not one for one",
+          "member_months_whose_21_day_hold_contains_it": [
+            {
+              "month": "2016-04",
+              "index": "sp500",
+              "entry": "2016-04-01",
+              "exit": "2016-05-02"
+            }
+          ]
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 68,
+        "with_an_own_bar_at_entry": 68,
+        "of_which_from_the_new_piece": 4,
+        "without": []
+      }
+    },
+    {
+      "key": "Q",
+      "asked": "Q",
+      "answers": [
+        {
+          "asof": "2017-10-31",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        },
+        {
+          "asof": "2017-10-01",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 2743,
+        "first": "2016-01-04",
+        "last": "2026-11-30",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 270,
+        "first": "2025-11-03",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 270,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 270,
+        "first_differ": "2025-11-03",
+        "last_differ": "2026-11-30"
+      },
+      "first_member_month": "2017-09",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "Quintiles IMS Holdings then IQVIA",
+          "own_traded_bars": 2473,
+          "first": "2016-01-04",
+          "last": "2025-10-31",
+          "meets_next": "another company",
+          "link": "never"
+        },
+        {
+          "piece": "first",
+          "bars_are": "today's Qnity Electronics",
+          "own_traded_bars": 270,
+          "first": "2025-11-03",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "Q",
+          "last_bar_before": "2025-10-31",
+          "first_bar_after": "2025-11-03",
+          "calendar_days": 3,
+          "trading_days_with_no_bar_between": 0,
+          "meets_next": "another company",
+          "link": "never",
+          "member_months_whose_21_day_hold_contains_it": []
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 3,
+        "with_an_own_bar_at_entry": 3,
+        "of_which_from_the_new_piece": 3,
+        "without": []
+      }
+    },
+    {
+      "key": "VAL",
+      "asked": "ESV",
+      "answers": [
+        {
+          "asof": "2019-07-16",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        },
+        {
+          "asof": "2019-06-16",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 2565,
+        "first": "2016-01-04",
+        "last": "2026-11-30",
+        "gaps_over_30_days": [
+          {
+            "days": 262,
+            "last_bar_before": "2020-08-14",
+            "first_bar_after": "2021-05-03"
+          }
+        ]
+      },
+      "first_pull": {
+        "traded_bars": 2021,
+        "first": "2016-01-04",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 2021,
+        "same": 1666,
+        "first_same": "2019-07-31",
+        "last_same": "2026-11-30",
+        "differ": 355,
+        "first_differ": "2016-01-04",
+        "last_differ": "2017-05-31"
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "Ensco then Ensco Rowan then Valaris",
+          "own_traded_bars": 2565,
+          "first": "2016-01-04",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [],
+      "member_months_before_2021_09": {
+        "months": 45,
+        "with_an_own_bar_at_entry": 45,
+        "of_which_from_the_new_piece": 45,
+        "without": []
+      }
+    },
+    {
+      "key": "TFCFA",
+      "asked": "FOXA",
+      "answers": [
+        {
+          "asof": "2019-03-04",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        },
+        {
+          "asof": "2019-02-02",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 2743,
+        "first": "2016-01-04",
+        "last": "2026-11-30",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 1,
+        "first": "2019-03-19",
+        "last": "2019-03-19"
+      },
+      "against_the_first_pull": {
+        "shared_days": 1,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 1,
+        "first_differ": "2019-03-19",
+        "last_differ": "2019-03-19"
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "Twenty-First Century Fox class A under FOXA",
+          "own_traded_bars": 806,
+          "first": "2016-01-04",
+          "last": "2019-03-18",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [],
+      "member_months_before_2021_09": {
+        "months": 39,
+        "with_an_own_bar_at_entry": 39,
+        "of_which_from_the_new_piece": 39,
+        "without": []
+      }
+    },
+    {
+      "key": "TCF",
+      "asked": "TCF",
+      "answers": [
+        {
+          "asof": "2019-07-17",
+          "bars": 900,
+          "first": "2016-01-04",
+          "last": "2019-07-31"
+        },
+        {
+          "asof": "2019-06-17",
+          "bars": 900,
+          "first": "2016-01-04",
+          "last": "2019-07-31"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 900,
+        "first": "2016-01-04",
+        "last": "2019-07-31",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 1367,
+        "first": "2016-01-04",
+        "last": "2021-06-08"
+      },
+      "against_the_first_pull": {
+        "shared_days": 900,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 900,
+        "first_differ": "2016-01-04",
+        "last_differ": "2019-07-31"
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "the old TCF Financial",
+          "own_traded_bars": 900,
+          "first": "2016-01-04",
+          "last": "2019-07-31",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [],
+      "member_months_before_2021_09": {
+        "months": 44,
+        "with_an_own_bar_at_entry": 44,
+        "of_which_from_the_new_piece": 44,
+        "without": []
+      }
+    },
+    {
+      "key": "DD",
+      "asked": "DD",
+      "answers": [
+        {
+          "asof": "2017-08-17",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        },
+        {
+          "asof": "2017-07-18",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 2305,
+        "first": "2016-01-04",
+        "last": "2026-11-30",
+        "gaps_over_30_days": [
+          {
+            "days": 641,
+            "last_bar_before": "2017-08-31",
+            "first_bar_after": "2019-06-03"
+          }
+        ]
+      },
+      "first_pull": {
+        "traded_bars": 2743,
+        "first": "2016-01-04",
+        "last": "2026-11-30"
+      },
+      "against_the_first_pull": {
+        "shared_days": 2305,
+        "same": 1885,
+        "first_same": "2019-06-03",
+        "last_same": "2026-11-30",
+        "differ": 420,
+        "first_differ": "2016-01-04",
+        "last_differ": "2017-08-31"
+      },
+      "first_member_month": "2016-01",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "E. I. du Pont de Nemours",
+          "own_traded_bars": 420,
+          "first": "2016-01-04",
+          "last": "2017-08-31",
+          "meets_next": "another company",
+          "link": "never"
+        },
+        {
+          "piece": "first",
+          "bars_are": "DowDuPont then DuPont de Nemours",
+          "own_traded_bars": 2323,
+          "first": "2017-09-01",
+          "last": "2026-11-30",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [
+        {
+          "key": "DD",
+          "last_bar_before": "2017-08-31",
+          "first_bar_after": "2017-09-01",
+          "calendar_days": 1,
+          "trading_days_with_no_bar_between": 0,
+          "meets_next": "another company",
+          "link": "never",
+          "member_months_whose_21_day_hold_contains_it": []
+        }
+      ],
+      "member_months_before_2021_09": {
+        "months": 47,
+        "with_an_own_bar_at_entry": 47,
+        "of_which_from_the_new_piece": 20,
+        "without": []
+      }
+    },
+    {
+      "key": "COR@2021-12-28",
+      "asked": "COR",
+      "answers": [
+        {
+          "asof": "2021-12-13",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        },
+        {
+          "asof": "2021-11-13",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 2323,
+        "first": "2016-01-04",
+        "last": "2026-11-30",
+        "gaps_over_30_days": [
+          {
+            "days": 611,
+            "last_bar_before": "2021-12-27",
+            "first_bar_after": "2023-08-30"
+          }
+        ]
+      },
+      "first_pull": {
+        "traded_bars": 0,
+        "first": null,
+        "last": null
+      },
+      "against_the_first_pull": {
+        "shared_days": 0,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "first_member_month": "2017-09",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "CoreSite Realty Corp under COR",
+          "own_traded_bars": 1507,
+          "first": "2016-01-04",
+          "last": "2021-12-27",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [],
+      "member_months_before_2021_09": {
+        "months": 48,
+        "with_an_own_bar_at_entry": 48,
+        "of_which_from_the_new_piece": 48,
+        "without": []
+      }
+    },
+    {
+      "key": "DOC@2024-03-01",
+      "asked": "DOC",
+      "answers": [
+        {
+          "asof": "2024-02-15",
+          "bars": 2053,
+          "first": "2016-01-04",
+          "last": "2024-02-29"
+        },
+        {
+          "asof": "2024-01-16",
+          "bars": 2053,
+          "first": "2016-01-04",
+          "last": "2024-02-29"
+        }
+      ],
+      "one_series": true,
+      "new_piece": {
+        "traded_bars": 2053,
+        "first": "2016-01-04",
+        "last": "2024-02-29",
+        "gaps_over_30_days": []
+      },
+      "first_pull": {
+        "traded_bars": 0,
+        "first": null,
+        "last": null
+      },
+      "against_the_first_pull": {
+        "shared_days": 0,
+        "same": 0,
+        "first_same": null,
+        "last_same": null,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "first_member_month": "2020-06",
+      "reaches_the_first_member_month": true,
+      "own_bars": [
+        {
+          "piece": "earlier",
+          "bars_are": "Physicians Realty Trust under DOC",
+          "own_traded_bars": 2053,
+          "first": "2016-01-04",
+          "last": "2024-02-29",
+          "meets_next": "",
+          "link": ""
+        }
+      ],
+      "junctions": [],
+      "member_months_before_2021_09": {
+        "months": 15,
+        "with_an_own_bar_at_entry": 15,
+        "of_which_from_the_new_piece": 15,
+        "without": []
+      }
+    }
+  ]
+}

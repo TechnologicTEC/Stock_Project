@@ -1,0 +1,1310 @@
+{
+  "run": {
+    "repo_commit": "7c292ceb0942f21269758371fb3940e00095e15b",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "a screen by name for a person to read; a flag is not a finding; nothing is ruled, nothing is fixed; no price, no return, no score",
+  "keys": 1422,
+  "log_rows_for_those_keys": 1792,
+  "log_rows_judged": 1789,
+  "keys_flagged": 35,
+  "rows_flagged": 52,
+  "keys_with_no_name_in_the_labs_files": [
+    "ACE",
+    "DISCK"
+  ],
+  "each": [
+    {
+      "key": "ACI",
+      "the_labs_numbers_and_their_names": {
+        "0001646972": [
+          "Albertsons Companies, Inc."
+        ]
+      },
+      "the_labs_names": [
+        "Albertsons Companies, Inc."
+      ],
+      "member_months": {
+        "sp500": null,
+        "sp400": {
+          "count": 21,
+          "min": "2025-04",
+          "max": "2026-12"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2013-12-20",
+          "side": "removed",
+          "logged_ticker": "ACI",
+          "logged_name": "Arch Coal",
+          "reason": "Market capitalization change."
+        }
+      ]
+    },
+    {
+      "key": "AIV",
+      "the_labs_numbers_and_their_names": {
+        "0000922864": [
+          "APARTMENT INVESTMENT & MANAGEMENT CO"
+        ]
+      },
+      "the_labs_names": [
+        "APARTMENT INVESTMENT & MANAGEMENT CO"
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 60,
+          "min": "2016-01",
+          "max": "2020-12"
+        },
+        "sp400": null
+      },
+      "rows": [
+        {
+          "index": "sp500",
+          "date": "2020-12-21",
+          "side": "removed",
+          "logged_ticker": "AIV",
+          "logged_name": "Aimco",
+          "reason": "Aimco completed the corporate spin-off of Apartment Income REIT."
+        }
+      ]
+    },
+    {
+      "key": "ALTR",
+      "the_labs_numbers_and_their_names": {
+        "0001701732": [
+          "Altair Engineering Inc."
+        ]
+      },
+      "the_labs_names": [
+        "Altair Engineering Inc."
+      ],
+      "member_months": {
+        "sp500": null,
+        "sp400": {
+          "count": 9,
+          "min": "2024-07",
+          "max": "2025-03"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp500",
+          "date": "2015-12-29",
+          "side": "removed",
+          "logged_ticker": "ALTR",
+          "logged_name": "Altera",
+          "reason": "Altera was acquired by Intel."
+        }
+      ]
+    },
+    {
+      "key": "AM",
+      "the_labs_numbers_and_their_names": {
+        "0001623925": [
+          "Antero Midstream Corp",
+          "Antero Midstream GP LP",
+          "Antero Resources Midstream Management LLC"
+        ]
+      },
+      "the_labs_names": [
+        "Antero Midstream Corp",
+        "Antero Midstream GP LP",
+        "Antero Resources Midstream Management LLC"
+      ],
+      "member_months": {
+        "sp500": null,
+        "sp400": {
+          "count": 87,
+          "min": "2019-10",
+          "max": "2026-12"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2012-04-30",
+          "side": "removed",
+          "logged_ticker": "AM",
+          "logged_name": "American Greetings",
+          "reason": "Market capitalization change."
+        }
+      ]
+    },
+    {
+      "key": "AN",
+      "the_labs_numbers_and_their_names": {
+        "0000350698": [
+          "AUTONATION, INC.",
+          "AUTONATION INC /FL",
+          "REPUBLIC INDUSTRIES INC",
+          "REPUBLIC WASTE INDUSTRIES INC"
+        ]
+      },
+      "the_labs_names": [
+        "AUTONATION INC /FL",
+        "AUTONATION, INC.",
+        "REPUBLIC INDUSTRIES INC",
+        "REPUBLIC WASTE INDUSTRIES INC"
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 20,
+          "min": "2016-01",
+          "max": "2017-08"
+        },
+        "sp400": {
+          "count": 112,
+          "min": "2017-09",
+          "max": "2026-12"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp500",
+          "date": "1998-12-11",
+          "side": "removed",
+          "logged_ticker": "AN",
+          "logged_name": "Amoco",
+          "reason": "BP purchased Amoco."
+        }
+      ]
+    },
+    {
+      "key": "AVGO",
+      "the_labs_numbers_and_their_names": {
+        "0001730168": [
+          "Broadcom Inc.",
+          "Broadcom Ltd"
+        ],
+        "0001649338": [
+          "Broadcom Pte. Ltd.",
+          "Broadcom Ltd",
+          "Pavonia Ltd"
+        ]
+      },
+      "the_labs_names": [
+        "Broadcom Inc.",
+        "Broadcom Ltd",
+        "Broadcom Pte. Ltd.",
+        "Pavonia Ltd"
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 132,
+          "min": "2016-01",
+          "max": "2026-12"
+        },
+        "sp400": null
+      },
+      "rows": [
+        {
+          "index": "sp500",
+          "date": "2014-05-08",
+          "side": "added",
+          "logged_ticker": "AVGO",
+          "logged_name": "Avago Technologies",
+          "reason": "Avago acquired LSI."
+        }
+      ]
+    },
+    {
+      "key": "BCO",
+      "the_labs_numbers_and_their_names": {
+        "0000078890": [
+          "BRINKS CO",
+          "PITTSTON CO"
+        ]
+      },
+      "the_labs_names": [
+        "BRINKS CO",
+        "PITTSTON CO"
+      ],
+      "member_months": {
+        "sp500": null,
+        "sp400": {
+          "count": 111,
+          "min": "2017-10",
+          "max": "2026-12"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2014-06-20",
+          "side": "removed",
+          "logged_ticker": "BCO",
+          "logged_name": "The Brink's Company",
+          "reason": "Market capitalization change."
+        },
+        {
+          "index": "sp400",
+          "date": "2017-09-18",
+          "side": "added",
+          "logged_ticker": "BCO",
+          "logged_name": "Brink's",
+          "reason": "Mars Inc. acquired VCA."
+        }
+      ]
+    },
+    {
+      "key": "BID",
+      "the_labs_numbers_and_their_names": {
+        "0002094919": [],
+        "0000823094": [
+          "SOTHEBYS",
+          "SOTHEBYS HOLDINGS INC"
+        ]
+      },
+      "the_labs_names": [
+        "SOTHEBYS",
+        "SOTHEBYS HOLDINGS INC"
+      ],
+      "member_months": {
+        "sp500": null,
+        "sp400": {
+          "count": 46,
+          "min": "2016-01",
+          "max": "2019-10"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2019-10-03",
+          "side": "removed",
+          "logged_ticker": "BID",
+          "logged_name": "Sotheby's",
+          "reason": "Market capitalization change."
+        }
+      ]
+    },
+    {
+      "key": "CAB",
+      "the_labs_numbers_and_their_names": {
+        "0001267130": [
+          "CABELAS INC"
+        ]
+      },
+      "the_labs_names": [
+        "CABELAS INC"
+      ],
+      "member_months": {
+        "sp500": null,
+        "sp400": {
+          "count": 21,
+          "min": "2016-01",
+          "max": "2017-09"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2012-10-04",
+          "side": "added",
+          "logged_ticker": "CAB",
+          "logged_name": "Cabela's",
+          "reason": "Market capitalization change."
+        },
+        {
+          "index": "sp400",
+          "date": "2017-09-26",
+          "side": "removed",
+          "logged_ticker": "CAB",
+          "logged_name": "Cabela's",
+          "reason": "Bass Pro Shops acquired Cabela's."
+        }
+      ]
+    },
+    {
+      "key": "CASY",
+      "the_labs_numbers_and_their_names": {
+        "0000726958": [
+          "CASEYS GENERAL STORES INC"
+        ]
+      },
+      "the_labs_names": [
+        "CASEYS GENERAL STORES INC"
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 8,
+          "min": "2026-05",
+          "max": "2026-12"
+        },
+        "sp400": {
+          "count": 124,
+          "min": "2016-01",
+          "max": "2026-04"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2026-04-09",
+          "side": "removed",
+          "logged_ticker": "CASY",
+          "logged_name": "Casey's",
+          "reason": "Market capitalization change."
+        },
+        {
+          "index": "sp500",
+          "date": "2026-04-09",
+          "side": "added",
+          "logged_ticker": "CASY",
+          "logged_name": "Casey's",
+          "reason": "Blackstone Inc. and TPG Inc. acquired Hologic."
+        }
+      ]
+    },
+    {
+      "key": "COR",
+      "the_labs_numbers_and_their_names": {
+        "0001140859": [
+          "Cencora, Inc.",
+          "AMERISOURCEBERGEN CORP",
+          "AMERISOURCE BERGEN CORP"
+        ]
+      },
+      "the_labs_names": [
+        "AMERISOURCE BERGEN CORP",
+        "AMERISOURCEBERGEN CORP",
+        "Cencora, Inc."
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 132,
+          "min": "2016-01",
+          "max": "2026-12"
+        },
+        "sp400": {
+          "count": 52,
+          "min": "2017-09",
+          "max": "2021-12"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2017-08-10",
+          "side": "added",
+          "logged_ticker": "COR",
+          "logged_name": "CoreSite Realty",
+          "reason": "NeuStar was acquired by a private investment group led by Golden Gate Capital."
+        },
+        {
+          "index": "sp400",
+          "date": "2021-12-28",
+          "side": "removed",
+          "logged_ticker": "COR",
+          "logged_name": "CoreSite",
+          "reason": "S&P 500/100 constituent American Tower acquired CoreSite Realty."
+        }
+      ]
+    },
+    {
+      "key": "CW",
+      "the_labs_numbers_and_their_names": {
+        "0000026324": [
+          "CURTISS WRIGHT CORP"
+        ]
+      },
+      "the_labs_names": [
+        "CURTISS WRIGHT CORP"
+      ],
+      "member_months": {
+        "sp500": null,
+        "sp400": {
+          "count": 130,
+          "min": "2016-03",
+          "max": "2026-12"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2016-02-01",
+          "side": "added",
+          "logged_ticker": "CW",
+          "logged_name": "Curtiss-Wright",
+          "reason": "S&P 500 constituent Avago Technologies Ltd. (NASD:AVGO) acquired Broadcom. S&P MidCap 400 constituent Federal Realty Investment Trust (NYSE:FRT) replaced Broadcom Corp. (NASD:BRCM) in the S&P 500."
+        }
+      ]
+    },
+    {
+      "key": "DOC",
+      "the_labs_numbers_and_their_names": {
+        "0000765880": [
+          "HEALTHPEAK PROPERTIES, INC.",
+          "HCP, INC.",
+          "HEALTH CARE PROPERTY INVESTORS INC"
+        ]
+      },
+      "the_labs_names": [
+        "HCP, INC.",
+        "HEALTH CARE PROPERTY INVESTORS INC",
+        "HEALTHPEAK PROPERTIES, INC."
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 132,
+          "min": "2016-01",
+          "max": "2026-12"
+        },
+        "sp400": {
+          "count": 46,
+          "min": "2020-06",
+          "max": "2024-03"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2020-05-18",
+          "side": "added",
+          "logged_ticker": "DOC",
+          "logged_name": "Physicians Realty Trust",
+          "reason": "Physicians Realty Trust replaced West Pharmaceutical Services."
+        },
+        {
+          "index": "sp400",
+          "date": "2024-03-01",
+          "side": "removed",
+          "logged_ticker": "DOC",
+          "logged_name": "Physicians Realty Trust",
+          "reason": "S&P 500 constituent Healthpeak Properties acquired Physicians Realty Trust."
+        }
+      ]
+    },
+    {
+      "key": "ETFC",
+      "the_labs_numbers_and_their_names": {
+        "0001015780": [
+          "E TRADE FINANCIAL CORP",
+          "E TRADE GROUP INC"
+        ]
+      },
+      "the_labs_names": [
+        "E TRADE FINANCIAL CORP",
+        "E TRADE GROUP INC"
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 58,
+          "min": "2016-01",
+          "max": "2020-10"
+        },
+        "sp400": null
+      },
+      "rows": [
+        {
+          "index": "sp500",
+          "date": "2020-10-07",
+          "side": "removed",
+          "logged_ticker": "ETFC",
+          "logged_name": "E-Trade",
+          "reason": "Morgan Stanley acquired E*Trade."
+        }
+      ]
+    },
+    {
+      "key": "EXLS",
+      "the_labs_numbers_and_their_names": {
+        "0001297989": [
+          "ExlService Holdings, Inc."
+        ]
+      },
+      "the_labs_names": [
+        "ExlService Holdings, Inc."
+      ],
+      "member_months": {
+        "sp500": null,
+        "sp400": {
+          "count": 50,
+          "min": "2022-11",
+          "max": "2026-12"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2022-10-03",
+          "side": "added",
+          "logged_ticker": "EXLS",
+          "logged_name": "EXL Service",
+          "reason": "Market capitalization change."
+        }
+      ]
+    },
+    {
+      "key": "FFIN",
+      "the_labs_numbers_and_their_names": {
+        "0000036029": [
+          "FIRST FINANCIAL BANKSHARES INC"
+        ]
+      },
+      "the_labs_names": [
+        "FIRST FINANCIAL BANKSHARES INC"
+      ],
+      "member_months": {
+        "sp500": null,
+        "sp400": {
+          "count": 93,
+          "min": "2019-04",
+          "max": "2026-12"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2019-03-22",
+          "side": "added",
+          "logged_ticker": "FFIN",
+          "logged_name": "First Financial",
+          "reason": "Fifth Third Bancorp (NASD: FITB) is acquiring MB Financial."
+        }
+      ]
+    },
+    {
+      "key": "GOOGL",
+      "the_labs_numbers_and_their_names": {
+        "0001652044": [
+          "Alphabet Inc."
+        ]
+      },
+      "the_labs_names": [
+        "Alphabet Inc."
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 132,
+          "min": "2016-01",
+          "max": "2026-12"
+        },
+        "sp400": null
+      },
+      "rows": [
+        {
+          "index": "sp500",
+          "date": "2014-04-03",
+          "side": "added",
+          "logged_ticker": "GOOGL",
+          "logged_name": "Google",
+          "reason": "Google Class C share distribution."
+        }
+      ]
+    },
+    {
+      "key": "HRC",
+      "the_labs_numbers_and_their_names": {
+        "0000047518": [
+          "Hill-Rom Holdings, Inc.",
+          "HILLENBRAND INDUSTRIES INC"
+        ]
+      },
+      "the_labs_names": [
+        "HILLENBRAND INDUSTRIES INC",
+        "Hill-Rom Holdings, Inc."
+      ],
+      "member_months": {
+        "sp500": null,
+        "sp400": {
+          "count": 72,
+          "min": "2016-01",
+          "max": "2021-12"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2021-12-20",
+          "side": "removed",
+          "logged_ticker": "HRC",
+          "logged_name": "Hillrom",
+          "reason": "S&P 500 constituent Baxter International acquired Hill-Rom."
+        }
+      ]
+    },
+    {
+      "key": "IR",
+      "the_labs_numbers_and_their_names": {
+        "0001699150": [
+          "Ingersoll Rand Inc.",
+          "GARDNER DENVER HOLDINGS, INC."
+        ]
+      },
+      "the_labs_names": [
+        "GARDNER DENVER HOLDINGS, INC.",
+        "Ingersoll Rand Inc."
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 81,
+          "min": "2020-04",
+          "max": "2026-12"
+        },
+        "sp400": null
+      },
+      "rows": [
+        {
+          "index": "sp500",
+          "date": "2010-11-17",
+          "side": "added",
+          "logged_ticker": "IR",
+          "logged_name": "Ingersoll-Rand",
+          "reason": "Reynolds Group Holdings acquired Pactiv."
+        }
+      ]
+    },
+    {
+      "key": "IRT",
+      "the_labs_numbers_and_their_names": {
+        "0001466085": [
+          "INDEPENDENCE REALTY TRUST, INC.",
+          "INDEPENDENCE REALTY TRUST, INC",
+          "EMPIRE AMERICAN REALTY TRUST INC"
+        ]
+      },
+      "the_labs_names": [
+        "EMPIRE AMERICAN REALTY TRUST INC",
+        "INDEPENDENCE REALTY TRUST, INC",
+        "INDEPENDENCE REALTY TRUST, INC."
+      ],
+      "member_months": {
+        "sp500": null,
+        "sp400": {
+          "count": 55,
+          "min": "2022-06",
+          "max": "2026-12"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2022-05-19",
+          "side": "added",
+          "logged_ticker": "IRT",
+          "logged_name": "IRT Living",
+          "reason": "Permira Holdings Ltd. acquired Mimecast."
+        }
+      ]
+    },
+    {
+      "key": "KSS",
+      "the_labs_numbers_and_their_names": {
+        "0000885639": [
+          "KOHLS Corp",
+          "KOHLS CORPORATION"
+        ]
+      },
+      "the_labs_names": [
+        "KOHLS CORPORATION",
+        "KOHLS Corp"
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 57,
+          "min": "2016-01",
+          "max": "2020-09"
+        },
+        "sp400": {
+          "count": 37,
+          "min": "2020-10",
+          "max": "2023-10"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2020-09-21",
+          "side": "added",
+          "logged_ticker": "KSS",
+          "logged_name": "Kohl's",
+          "reason": "Market capitalization change."
+        },
+        {
+          "index": "sp500",
+          "date": "2020-09-21",
+          "side": "removed",
+          "logged_ticker": "KSS",
+          "logged_name": "Kohl's",
+          "reason": "Market capitalization changes."
+        },
+        {
+          "index": "sp400",
+          "date": "2023-10-03",
+          "side": "removed",
+          "logged_ticker": "KSS",
+          "logged_name": "Kohl's",
+          "reason": "Market capitalization change."
+        }
+      ]
+    },
+    {
+      "key": "LSI",
+      "the_labs_numbers_and_their_names": {
+        "0000944314": [
+          "LIFE STORAGE, INC.",
+          "SOVRAN SELF STORAGE INC"
+        ]
+      },
+      "the_labs_names": [
+        "LIFE STORAGE, INC.",
+        "SOVRAN SELF STORAGE INC"
+      ],
+      "member_months": {
+        "sp500": null,
+        "sp400": {
+          "count": 91,
+          "min": "2016-01",
+          "max": "2023-07"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp500",
+          "date": "2014-05-08",
+          "side": "removed",
+          "logged_ticker": "LSI",
+          "logged_name": "LSI Corporation",
+          "reason": "Avago acquired LSI."
+        }
+      ]
+    },
+    {
+      "key": "MAA",
+      "the_labs_numbers_and_their_names": {
+        "0000912595": [
+          "MID AMERICA APARTMENT COMMUNITIES INC.",
+          "MID AMERICA APARTMENT COMMUNITIES INC"
+        ]
+      },
+      "the_labs_names": [
+        "MID AMERICA APARTMENT COMMUNITIES INC",
+        "MID AMERICA APARTMENT COMMUNITIES INC."
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 120,
+          "min": "2017-01",
+          "max": "2026-12"
+        },
+        "sp400": {
+          "count": 12,
+          "min": "2016-01",
+          "max": "2016-12"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2016-12-01",
+          "side": "removed",
+          "logged_ticker": "MAA",
+          "logged_name": "Mid-America Apartments",
+          "reason": "OI replaces MAA. Owens-Illinois is ranked near the bottom of the S&P 500 and has a market capitalization more representative of the mid-cap market space."
+        },
+        {
+          "index": "sp500",
+          "date": "2016-12-02",
+          "side": "added",
+          "logged_ticker": "MAA",
+          "logged_name": "Mid-America Apartments",
+          "reason": "Market capitalization changes."
+        }
+      ]
+    },
+    {
+      "key": "MTD",
+      "the_labs_numbers_and_their_names": {
+        "0001037646": [
+          "METTLER TOLEDO INTERNATIONAL INC/",
+          "MT INVESTORS INC/",
+          "METTLER TOLEDO INTERNATIONAL INC",
+          "MT INVESTORS INC"
+        ]
+      },
+      "the_labs_names": [
+        "METTLER TOLEDO INTERNATIONAL INC",
+        "METTLER TOLEDO INTERNATIONAL INC/",
+        "MT INVESTORS INC",
+        "MT INVESTORS INC/"
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 123,
+          "min": "2016-10",
+          "max": "2026-12"
+        },
+        "sp400": {
+          "count": 9,
+          "min": "2016-01",
+          "max": "2016-09"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2016-09-02",
+          "side": "removed",
+          "logged_ticker": "MTD",
+          "logged_name": "Mettler-Toledo",
+          "reason": "S&P MidCap 400 constituent Mettler-Toledo International Inc. (NYSE: MTD) replaced Johnson Controls Inc. (NYSE: JCI) in the S&P 500. S&P 500 constituent Tyco International plc (NYSE: TYC) acquired Johnson Controls in a merger of equals."
+        }
+      ]
+    },
+    {
+      "key": "NWSA",
+      "the_labs_numbers_and_their_names": {
+        "0001564708": [
+          "NEWS CORP",
+          "New Newscorp Inc",
+          "New Newscorp LLC"
+        ]
+      },
+      "the_labs_names": [
+        "NEWS CORP",
+        "New Newscorp Inc",
+        "New Newscorp LLC"
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 132,
+          "min": "2016-01",
+          "max": "2026-12"
+        },
+        "sp400": null
+      },
+      "rows": [
+        {
+          "index": "sp500",
+          "date": "2013-07-01",
+          "side": "added",
+          "logged_ticker": "NWSA",
+          "logged_name": "21st Century Fox",
+          "reason": "Market capitalization changes."
+        }
+      ]
+    },
+    {
+      "key": "OI",
+      "the_labs_numbers_and_their_names": {
+        "0000812074": [
+          "O-I Glass, Inc. /DE/",
+          "OWENS ILLINOIS INC /DE/"
+        ]
+      },
+      "the_labs_names": [
+        "O-I Glass, Inc. /DE/",
+        "OWENS ILLINOIS INC /DE/"
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 12,
+          "min": "2016-01",
+          "max": "2016-12"
+        },
+        "sp400": {
+          "count": 51,
+          "min": "2017-01",
+          "max": "2021-03"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp500",
+          "date": "2000-12-05",
+          "side": "removed",
+          "logged_ticker": "OI",
+          "logged_name": "Owens-Illinois",
+          "reason": "Market capitalization changes."
+        },
+        {
+          "index": "sp500",
+          "date": "2008-12-31",
+          "side": "added",
+          "logged_ticker": "OI",
+          "logged_name": "Owens-Illinois",
+          "reason": "Wachovia Bank was acquired by Wells Fargo."
+        },
+        {
+          "index": "sp400",
+          "date": "2016-12-01",
+          "side": "added",
+          "logged_ticker": "OI",
+          "logged_name": "Owens-Illinois",
+          "reason": "OI replaces MAA. Owens-Illinois is ranked near the bottom of the S&P 500 and has a market capitalization more representative of the mid-cap market space."
+        },
+        {
+          "index": "sp500",
+          "date": "2016-12-02",
+          "side": "removed",
+          "logged_ticker": "OI",
+          "logged_name": "Owens-Illinois",
+          "reason": "Market capitalization changes."
+        }
+      ]
+    },
+    {
+      "key": "PCG",
+      "the_labs_numbers_and_their_names": {
+        "0001004980": [
+          "PG&E Corp",
+          "PG&E CORP",
+          "PG&E Corp",
+          "PG&E PARENT CO INC"
+        ]
+      },
+      "the_labs_names": [
+        "PG&E CORP",
+        "PG&E Corp",
+        "PG&E PARENT CO INC"
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 87,
+          "min": "2016-01",
+          "max": "2026-12"
+        },
+        "sp400": null
+      },
+      "rows": [
+        {
+          "index": "sp500",
+          "date": "2019-01-18",
+          "side": "removed",
+          "logged_ticker": "PCG",
+          "logged_name": "Pacific Gas & Electric Company",
+          "reason": "Pacific Gas & Electric Company filed for bankruptcy."
+        }
+      ]
+    },
+    {
+      "key": "Q",
+      "the_labs_numbers_and_their_names": {
+        "0002058873": [
+          "Qnity Electronics, Inc.",
+          "Novus SpinCo 1, Inc."
+        ],
+        "0001478242": [
+          "IQVIA HOLDINGS INC.",
+          "Quintiles IMS Holdings, Inc.",
+          "Quintiles Transnational Holdings Inc."
+        ]
+      },
+      "the_labs_names": [
+        "IQVIA HOLDINGS INC.",
+        "Novus SpinCo 1, Inc.",
+        "Qnity Electronics, Inc.",
+        "Quintiles IMS Holdings, Inc.",
+        "Quintiles Transnational Holdings Inc."
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 16,
+          "min": "2017-09",
+          "max": "2026-12"
+        },
+        "sp400": null
+      },
+      "rows": [
+        {
+          "index": "sp500",
+          "date": "2011-03-31",
+          "side": "removed",
+          "logged_ticker": "Q",
+          "logged_name": "Qwest Communications",
+          "reason": "Qwest was acquired by CenturyLink."
+        },
+        {
+          "index": "sp500",
+          "date": "2017-08-29",
+          "side": "added",
+          "logged_ticker": "Q",
+          "logged_name": "QuintilesIMS",
+          "reason": "Amazon acquired Whole Foods Market."
+        },
+        {
+          "index": "sp500",
+          "date": "2017-11-15",
+          "side": "removed",
+          "logged_ticker": "Q",
+          "logged_name": "QuintilesIMS",
+          "reason": "QuintilesIMS changed its name to IQVIA and ticker symbol from Q to IQV."
+        }
+      ]
+    },
+    {
+      "key": "RCII",
+      "the_labs_numbers_and_their_names": {
+        "0000933036": [
+          "UPBOUND GROUP, INC.",
+          "RENT A CENTER INC DE",
+          "RENTERS CHOICE INC"
+        ]
+      },
+      "the_labs_names": [
+        "RENT A CENTER INC DE",
+        "RENTERS CHOICE INC",
+        "UPBOUND GROUP, INC."
+      ],
+      "member_months": {
+        "sp500": null,
+        "sp400": {
+          "count": 2,
+          "min": "2016-01",
+          "max": "2016-02"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2016-02-09",
+          "side": "removed",
+          "logged_ticker": "RCII",
+          "logged_name": "Rent-A-Center",
+          "reason": "F.N.B. acquired Metro Bancorp."
+        }
+      ]
+    },
+    {
+      "key": "SIRI",
+      "the_labs_numbers_and_their_names": {
+        "0000908937": [
+          "SIRIUS XM HOLDINGS INC.",
+          "SIRIUS XM HOLDINGS INC.",
+          "SIRIUS XM RADIO INC.",
+          "SIRIUS SATELLITE RADIO INC",
+          "CD RADIO INC"
+        ]
+      },
+      "the_labs_names": [
+        "CD RADIO INC",
+        "SIRIUS SATELLITE RADIO INC",
+        "SIRIUS XM HOLDINGS INC.",
+        "SIRIUS XM RADIO INC."
+      ],
+      "member_months": {
+        "sp500": null,
+        "sp400": {
+          "count": 6,
+          "min": "2026-07",
+          "max": "2026-12"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2026-06-11",
+          "side": "added",
+          "logged_ticker": "SIRI",
+          "logged_name": "SiriusXM",
+          "reason": "S&P 500 & 100 constituent Danaher Corporation acquired Masimo."
+        }
+      ]
+    },
+    {
+      "key": "SMCI",
+      "the_labs_numbers_and_their_names": {
+        "0001375365": [
+          "Super Micro Computer, Inc."
+        ]
+      },
+      "the_labs_names": [
+        "Super Micro Computer, Inc."
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 33,
+          "min": "2024-04",
+          "max": "2026-12"
+        },
+        "sp400": {
+          "count": 15,
+          "min": "2023-01",
+          "max": "2024-03"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2022-12-22",
+          "side": "added",
+          "logged_ticker": "SMCI",
+          "logged_name": "Supermicro",
+          "reason": "Market capitalization change."
+        },
+        {
+          "index": "sp400",
+          "date": "2024-03-18",
+          "side": "removed",
+          "logged_ticker": "SMCI",
+          "logged_name": "Supermicro",
+          "reason": "Market capitalization change."
+        },
+        {
+          "index": "sp500",
+          "date": "2024-03-18",
+          "side": "added",
+          "logged_ticker": "SMCI",
+          "logged_name": "Supermicro",
+          "reason": "Market capitalization changes."
+        }
+      ]
+    },
+    {
+      "key": "TCF",
+      "the_labs_numbers_and_their_names": {
+        "0000814184": [
+          "TCF FINANCIAL CORP"
+        ]
+      },
+      "the_labs_names": [
+        "TCF FINANCIAL CORP"
+      ],
+      "member_months": {
+        "sp500": null,
+        "sp400": {
+          "count": 44,
+          "min": "2016-01",
+          "max": "2019-08"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2019-08-01",
+          "side": "removed",
+          "logged_ticker": "CHFC",
+          "logged_name": "Chemical Financial",
+          "reason": "Chemical Financial Corp. (NASD: CHFC) acquired TCF Financial Corporation and was renamed TCF Financial Corporation"
+        }
+      ]
+    },
+    {
+      "key": "TSS",
+      "the_labs_numbers_and_their_names": {
+        "0000721683": [
+          "TOTAL SYSTEM SERVICES INC"
+        ]
+      },
+      "the_labs_names": [
+        "TOTAL SYSTEM SERVICES INC"
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 45,
+          "min": "2016-01",
+          "max": "2019-09"
+        },
+        "sp400": null
+      },
+      "rows": [
+        {
+          "index": "sp500",
+          "date": "2019-09-23",
+          "side": "removed",
+          "logged_ticker": "TSS",
+          "logged_name": "TSYS",
+          "reason": "Global Payments acquired TSS."
+        }
+      ]
+    },
+    {
+      "key": "VFC",
+      "the_labs_numbers_and_their_names": {
+        "0000103379": [
+          "V F CORP",
+          "V F CORP/NC",
+          "V F CORP /PA/"
+        ]
+      },
+      "the_labs_names": [
+        "V F CORP",
+        "V F CORP /PA/",
+        "V F CORP/NC"
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 100,
+          "min": "2016-01",
+          "max": "2024-04"
+        },
+        "sp400": {
+          "count": 21,
+          "min": "2025-04",
+          "max": "2026-12"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp500",
+          "date": "2024-04-03",
+          "side": "removed",
+          "logged_ticker": "VFC",
+          "logged_name": "VF Corporation",
+          "reason": "Market capitalization changes."
+        },
+        {
+          "index": "sp400",
+          "date": "2025-03-24",
+          "side": "added",
+          "logged_ticker": "VFC",
+          "logged_name": "VF Corporation",
+          "reason": "Market capitalization change."
+        }
+      ]
+    },
+    {
+      "key": "WSM",
+      "the_labs_numbers_and_their_names": {
+        "0000719955": [
+          "WILLIAMS SONOMA INC"
+        ]
+      },
+      "the_labs_names": [
+        "WILLIAMS SONOMA INC"
+      ],
+      "member_months": {
+        "sp500": {
+          "count": 21,
+          "min": "2025-04",
+          "max": "2026-12"
+        },
+        "sp400": {
+          "count": 111,
+          "min": "2016-01",
+          "max": "2025-03"
+        }
+      },
+      "rows": [
+        {
+          "index": "sp400",
+          "date": "2025-03-24",
+          "side": "removed",
+          "logged_ticker": "WSM",
+          "logged_name": "Williams-Sonoma, Inc.",
+          "reason": "Market capitalization change."
+        },
+        {
+          "index": "sp500",
+          "date": "2025-03-24",
+          "side": "added",
+          "logged_ticker": "WSM",
+          "logged_name": "Williams-Sonoma, Inc.",
+          "reason": "Market capitalization changes."
+        }
+      ]
+    }
+  ]
+}

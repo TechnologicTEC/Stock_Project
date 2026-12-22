@@ -1,0 +1,419 @@
+{
+  "run": {
+    "repo_commit": "75496ab3dea60cf6ba070f49aa5d22d57a601a41",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "commit": "75496ab3dea60cf6ba070f49aa5d22d57a601a41",
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "a check of the tool from a fresh git worktree; no return, no score, no call",
+  "a_data_folder_is_set": true,
+  "this_working_copy_holds_panels_of_its_own": false,
+  "indexes": {
+    "sp500": {
+      "shape": {
+        "trading_days": 8517,
+        "first_day": "1993-01-29",
+        "last_day": "2026-11-30",
+        "months": 132,
+        "first_month": "2016-01",
+        "last_month": "2026-12",
+        "months_by_split": {
+          "discovery": 70,
+          "validation": 31,
+          "lockbox": 31
+        },
+        "months_with_no_split": 0,
+        "member_months": 66547,
+        "member_months_with_a_sector": 66400,
+        "member_months_with_a_market_cap": 64268,
+        "months_ruled_to_have_no_return": 2
+      },
+      "months_searched": 101,
+      "first": "2016-01",
+      "last": "2024-05",
+      "config": {
+        "purpose": "new_feature",
+        "universe": "sp500",
+        "holds": [
+          21,
+          63,
+          126,
+          252
+        ],
+        "registry_folder": "the working copy's own"
+      },
+      "paths": [
+        {
+          "in": "the data folder",
+          "path": "panels/phase1/membership_monthly_sp500.parquet",
+          "exists": true
+        },
+        {
+          "in": "the data folder",
+          "path": "panels/phase1/universe_sp500.parquet",
+          "exists": true
+        },
+        {
+          "in": "the data folder",
+          "path": "raw/yfinance/SPY/SPY.jsonl",
+          "exists": true
+        },
+        {
+          "in": "the data folder",
+          "path": "raw/alpaca/phase1_2016",
+          "exists": true
+        },
+        {
+          "in": "the data folder",
+          "path": "raw/alpaca/phase1_2016_earlier",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/series_rulings.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/price_pieces.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/split_list_fixes.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/dividends_listed_twice.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/spin_offs_in_no_list.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/dividends_of_another_company.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/dividends_at_the_filed_amount.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/no_return_months.csv",
+          "exists": true
+        },
+        {
+          "in": "the data folder",
+          "path": "raw/edgar/company_tickers.json",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/ws-00/past_members.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/new_members.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/predecessors.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/earlier_numbers.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/carried_on.csv",
+          "exists": true
+        },
+        {
+          "in": "the data folder",
+          "path": "raw/edgar/companyfacts",
+          "exists": true
+        },
+        {
+          "in": "the data folder",
+          "path": "raw/edgar_phase1/companyfacts",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/results/spin_off_first_closes.json",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/results/spin_off_as_is_first_closes.json",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/results/spin_off_closes_by_rule.json",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/results/spin_off_closes_by_changed_rule.json",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/results/spin_off_no_list_first_closes.json",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/results/big_steps_first_closes.json",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/results/seven_first_closes.json",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/results/seven_closes_on_the_day.json",
+          "exists": true
+        }
+      ],
+      "member_names_asked_of_the_price_door": 675,
+      "names_the_door_refused": {},
+      "names_with_no_price_file": 6,
+      "names_handed_over_by_the_source": 10,
+      "names_the_source_did_not_hand_over": {},
+      "seconds": 26.4
+    },
+    "sp400": {
+      "shape": {
+        "trading_days": 8517,
+        "first_day": "1993-01-29",
+        "last_day": "2026-11-30",
+        "months": 132,
+        "first_month": "2016-01",
+        "last_month": "2026-12",
+        "months_by_split": {
+          "discovery": 70,
+          "validation": 31,
+          "lockbox": 31
+        },
+        "months_with_no_split": 0,
+        "member_months": 52800,
+        "member_months_with_a_sector": 52546,
+        "member_months_with_a_market_cap": 50921,
+        "months_ruled_to_have_no_return": 2
+      },
+      "months_searched": 101,
+      "first": "2016-01",
+      "last": "2024-05",
+      "config": {
+        "purpose": "new_feature",
+        "universe": "sp400",
+        "holds": [
+          21,
+          63,
+          126,
+          252
+        ],
+        "registry_folder": "the working copy's own"
+      },
+      "paths": [
+        {
+          "in": "the data folder",
+          "path": "panels/phase1/membership_monthly_sp400.parquet",
+          "exists": true
+        },
+        {
+          "in": "the data folder",
+          "path": "panels/phase1/universe_sp400.parquet",
+          "exists": true
+        },
+        {
+          "in": "the data folder",
+          "path": "raw/yfinance/SPY/SPY.jsonl",
+          "exists": true
+        },
+        {
+          "in": "the data folder",
+          "path": "raw/alpaca/phase1_2016",
+          "exists": true
+        },
+        {
+          "in": "the data folder",
+          "path": "raw/alpaca/phase1_2016_earlier",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/series_rulings.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/price_pieces.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/split_list_fixes.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/dividends_listed_twice.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/spin_offs_in_no_list.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/dividends_of_another_company.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/dividends_at_the_filed_amount.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/no_return_months.csv",
+          "exists": true
+        },
+        {
+          "in": "the data folder",
+          "path": "raw/edgar/company_tickers.json",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/ws-00/past_members.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/new_members.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/predecessors.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/earlier_numbers.csv",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/carried_on.csv",
+          "exists": true
+        },
+        {
+          "in": "the data folder",
+          "path": "raw/edgar/companyfacts",
+          "exists": true
+        },
+        {
+          "in": "the data folder",
+          "path": "raw/edgar_phase1/companyfacts",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/results/spin_off_first_closes.json",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/results/spin_off_as_is_first_closes.json",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/results/spin_off_closes_by_rule.json",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/results/spin_off_closes_by_changed_rule.json",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/results/spin_off_no_list_first_closes.json",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/results/big_steps_first_closes.json",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/results/seven_first_closes.json",
+          "exists": true
+        },
+        {
+          "in": "the repository",
+          "path": "research/workstreams/phase-1/results/seven_closes_on_the_day.json",
+          "exists": true
+        }
+      ],
+      "member_names_asked_of_the_price_door": 806,
+      "names_the_door_refused": {},
+      "names_with_no_price_file": 0,
+      "names_handed_over_by_the_source": 10,
+      "names_the_source_did_not_hand_over": {},
+      "seconds": 11.3
+    }
+  },
+  "the_registry": {
+    "folder_is_this_working_copys_own": true,
+    "files": 3,
+    "git_answers_for_it": true
+  },
+  "what_holds": {
+    "a_clean_and_no_panels_of_its_own": true,
+    "b_the_counts_are_run_settings_checks": {
+      "sp500": true,
+      "sp400": true
+    },
+    "c_every_path_exists": {
+      "sp500": true,
+      "sp400": true
+    },
+    "d_the_price_door_refuses_no_name": {
+      "sp500": true,
+      "sp400": true
+    },
+    "e_the_source_hands_over_every_name_asked": {
+      "sp500": true,
+      "sp400": true
+    },
+    "the_registry": true
+  },
+  "passes": true
+}

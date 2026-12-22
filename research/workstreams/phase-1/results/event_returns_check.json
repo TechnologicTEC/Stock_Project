@@ -1,0 +1,839 @@
+{
+  "run": {
+    "repo_commit": "e5a758e7492eacfbfa424404af25e3dc4f7cf426",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "horizon_trading_days": 21,
+  "dividends_file": "cash_dividends_2016-01-01_to_2026-11-30.json",
+  "calendar": [
+    "1993-01-29",
+    "2026-11-30"
+  ],
+  "by_index": {
+    "sp500": {
+      "rows": 32845,
+      "rows_left_out_by_the_lock": 0,
+      "compared": 32424,
+      "counts": {
+        "the same to rounding, an event in the hold": 8091,
+        "the same to rounding, no event in the hold": 24098,
+        "a difference, an event in the hold": 79,
+        "a difference, no event in the hold": 156
+      },
+      "not_compared": {
+        "the door gives no return: its first bar is after the entry day": 342,
+        "the door gives no return: no close within 10 days of the entry day": 41,
+        "no own bar on the entry day or the exit day in one stretch": 37,
+        "the door gives no return: the hold contains a join that is ruled to carry no return: t": 1
+      },
+      "largest_difference": {
+        "no event in the hold": 81.1612,
+        "an event in the hold": 42.5594
+      },
+      "names_that_differ": 47,
+      "differences_by_name": {
+        "CTVA": {
+          "rows": 1,
+          "largest": 81.1612,
+          "first_entry": "2026-09-01",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "HON": {
+          "rows": 2,
+          "largest": 42.5594,
+          "first_entry": "2025-10-01",
+          "kinds": {
+            "no event": 1,
+            "split": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "FTV": {
+          "rows": 1,
+          "largest": 37.4324,
+          "first_entry": "2025-06-02",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "FLEX": {
+          "rows": 2,
+          "largest": 34.2305,
+          "first_entry": "2023-12-01",
+          "kinds": {
+            "no event": 2
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "WDC": {
+          "rows": 1,
+          "largest": 32.0976,
+          "first_entry": "2025-02-03",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "EXC": {
+          "rows": 2,
+          "largest": 30.4787,
+          "first_entry": "2022-01-03",
+          "kinds": {
+            "no event": 1,
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "GE": {
+          "rows": 3,
+          "largest": 28.1082,
+          "first_entry": "2023-01-03",
+          "kinds": {
+            "no event": 2,
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "T": {
+          "rows": 1,
+          "largest": 25.2424,
+          "first_entry": "2022-04-01",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "MMM": {
+          "rows": 1,
+          "largest": 24.9472,
+          "first_entry": "2024-03-01",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "BDX": {
+          "rows": 1,
+          "largest": 23.1489,
+          "first_entry": "2026-02-02",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "J": {
+          "rows": 2,
+          "largest": 23.1384,
+          "first_entry": "2024-09-03",
+          "kinds": {
+            "no event": 1,
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "FDX": {
+          "rows": 1,
+          "largest": 20.2102,
+          "first_entry": "2026-05-01",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "LH": {
+          "rows": 1,
+          "largest": 19.1855,
+          "first_entry": "2023-06-01",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "DHR": {
+          "rows": 1,
+          "largest": 11.8918,
+          "first_entry": "2023-09-01",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "BWA": {
+          "rows": 1,
+          "largest": 11.7812,
+          "first_entry": "2023-07-03",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "LEN": {
+          "rows": 1,
+          "largest": 8.8383,
+          "first_entry": "2025-01-02",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "CMCSA": {
+          "rows": 1,
+          "largest": 6.8675,
+          "first_entry": "2026-01-02",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "K": {
+          "rows": 1,
+          "largest": 6.3086,
+          "first_entry": "2023-09-01",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "SPGI": {
+          "rows": 1,
+          "largest": 5.5423,
+          "first_entry": "2026-06-01",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "WTW": {
+          "rows": 1,
+          "largest": 4.2268,
+          "first_entry": "2021-12-01",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "EXE": {
+          "rows": 12,
+          "largest": 3.1882,
+          "first_entry": "2021-11-01",
+          "kinds": {
+            "no event": 12
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "ILMN": {
+          "rows": 1,
+          "largest": 2.9502,
+          "first_entry": "2024-06-03",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "DOC": {
+          "rows": 17,
+          "largest": 2.0938,
+          "first_entry": "2021-11-01",
+          "kinds": {
+            "no event": 10,
+            "dividend": 7
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "BF-B": {
+          "rows": 18,
+          "largest": 1.704,
+          "first_entry": "2021-12-01",
+          "kinds": {
+            "no event": 18
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "BNY": {
+          "rows": 54,
+          "largest": 1.3078,
+          "first_entry": "2021-10-01",
+          "kinds": {
+            "dividend": 53,
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "SKYD": {
+          "rows": 20,
+          "largest": 1.2066,
+          "first_entry": "2021-12-01",
+          "kinds": {
+            "no event": 20
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "VMRK": {
+          "rows": 18,
+          "largest": 1.1476,
+          "first_entry": "2021-12-01",
+          "kinds": {
+            "no event": 18
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "GAP": {
+          "rows": 2,
+          "largest": 0.6616,
+          "first_entry": "2021-10-01",
+          "kinds": {
+            "no event": 2
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "EG": {
+          "rows": 7,
+          "largest": 0.6461,
+          "first_entry": "2021-11-01",
+          "kinds": {
+            "no event": 6,
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "GEN": {
+          "rows": 4,
+          "largest": 0.5491,
+          "first_entry": "2021-11-01",
+          "kinds": {
+            "no event": 4
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "TDG": {
+          "rows": 1,
+          "largest": 0.4466,
+          "first_entry": "2025-08-01",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "FBIN": {
+          "rows": 4,
+          "largest": 0.4037,
+          "first_entry": "2021-11-01",
+          "kinds": {
+            "no event": 4
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "MRSH": {
+          "rows": 17,
+          "largest": 0.3987,
+          "first_entry": "2021-10-01",
+          "kinds": {
+            "no event": 17
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "COR": {
+          "rows": 7,
+          "largest": 0.3475,
+          "first_entry": "2022-02-01",
+          "kinds": {
+            "no event": 7
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "ELV": {
+          "rows": 2,
+          "largest": 0.3204,
+          "first_entry": "2021-12-01",
+          "kinds": {
+            "no event": 2
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "TKO": {
+          "rows": 7,
+          "largest": 0.2462,
+          "first_entry": "2021-12-01",
+          "kinds": {
+            "no event": 7
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "BALL": {
+          "rows": 2,
+          "largest": 0.2103,
+          "first_entry": "2021-11-01",
+          "kinds": {
+            "no event": 2
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "RVTY": {
+          "rows": 7,
+          "largest": 0.0548,
+          "first_entry": "2021-10-01",
+          "kinds": {
+            "no event": 7
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "VZ": {
+          "rows": 1,
+          "largest": 0.0445,
+          "first_entry": "2026-04-01",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "GIS": {
+          "rows": 1,
+          "largest": 0.0431,
+          "first_entry": "2026-04-01",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "BMY": {
+          "rows": 1,
+          "largest": 0.0297,
+          "first_entry": "2026-04-01",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "AMT": {
+          "rows": 1,
+          "largest": 0.0286,
+          "first_entry": "2026-04-01",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "MAA": {
+          "rows": 1,
+          "largest": 0.0265,
+          "first_entry": "2026-04-01",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "DELL": {
+          "rows": 1,
+          "largest": 0.0197,
+          "first_entry": "2026-04-01",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "DRI": {
+          "rows": 1,
+          "largest": 0.0194,
+          "first_entry": "2026-04-01",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "HUM": {
+          "rows": 1,
+          "largest": 0.0181,
+          "first_entry": "2026-03-02",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "FERG": {
+          "rows": 1,
+          "largest": 0.0148,
+          "first_entry": "2026-03-02",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        }
+      }
+    },
+    "sp400": {
+      "rows": 29459,
+      "rows_left_out_by_the_lock": 584,
+      "compared": 29020,
+      "counts": {
+        "the same to rounding, no event in the hold": 23002,
+        "the same to rounding, an event in the hold": 5850,
+        "a difference, no event in the hold": 141,
+        "a difference, an event in the hold": 27
+      },
+      "not_compared": {
+        "the door gives no return: its first bar is after the entry day": 286,
+        "the door gives no return: no close within 10 days of the entry day": 83,
+        "no own bar on the entry day or the exit day in one stretch": 67,
+        "the door gives no return: the hold contains a join that is ruled to carry no return: t": 2,
+        "an event on a day with no bar: a dividend of 2023-05-29 falls inside the hold on ": 1
+      },
+      "largest_difference": {
+        "no event in the hold": 44.7019,
+        "an event in the hold": 46.3656
+      },
+      "names_that_differ": 37,
+      "differences_by_name": {
+        "WOR": {
+          "rows": 1,
+          "largest": 46.3656,
+          "first_entry": "2023-11-01",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "XPO": {
+          "rows": 1,
+          "largest": 44.7019,
+          "first_entry": "2022-10-03",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "POST": {
+          "rows": 1,
+          "largest": 36.5664,
+          "first_entry": "2022-03-01",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "HR": {
+          "rows": 2,
+          "largest": 28.8265,
+          "first_entry": "2021-09-01",
+          "kinds": {
+            "no event": 1,
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "ARMK": {
+          "rows": 1,
+          "largest": 24.5515,
+          "first_entry": "2023-09-01",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "MIDD": {
+          "rows": 1,
+          "largest": 18.9092,
+          "first_entry": "2026-07-01",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "EHC": {
+          "rows": 1,
+          "largest": 18.4218,
+          "first_entry": "2022-06-01",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "BFH": {
+          "rows": 1,
+          "largest": 17.2761,
+          "first_entry": "2021-11-01",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "BWA": {
+          "rows": 1,
+          "largest": 11.7812,
+          "first_entry": "2023-07-03",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "BERY": {
+          "rows": 1,
+          "largest": 9.0591,
+          "first_entry": "2024-11-01",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "CNH": {
+          "rows": 3,
+          "largest": 3.8661,
+          "first_entry": "2022-04-01",
+          "kinds": {
+            "no event": 3
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "FNF": {
+          "rows": 1,
+          "largest": 3.3179,
+          "first_entry": "2025-12-01",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "WPC": {
+          "rows": 1,
+          "largest": 2.4994,
+          "first_entry": "2023-11-01",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "GAP": {
+          "rows": 13,
+          "largest": 2.3709,
+          "first_entry": "2021-10-01",
+          "kinds": {
+            "no event": 13
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "DOC": {
+          "rows": 18,
+          "largest": 2.0938,
+          "first_entry": "2021-09-01",
+          "kinds": {
+            "dividend": 8,
+            "no event": 10
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "FLG": {
+          "rows": 12,
+          "largest": 1.9249,
+          "first_entry": "2021-11-01",
+          "kinds": {
+            "no event": 12
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "CADE": {
+          "rows": 2,
+          "largest": 1.7029,
+          "first_entry": "2021-09-01",
+          "kinds": {
+            "no event": 1,
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "CHRD": {
+          "rows": 6,
+          "largest": 1.2213,
+          "first_entry": "2021-11-01",
+          "kinds": {
+            "no event": 2,
+            "dividend": 4
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "CDP": {
+          "rows": 5,
+          "largest": 1.132,
+          "first_entry": "2021-09-01",
+          "kinds": {
+            "no event": 5
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "TXNM": {
+          "rows": 13,
+          "largest": 1.0871,
+          "first_entry": "2021-10-01",
+          "kinds": {
+            "no event": 13
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "EXE": {
+          "rows": 4,
+          "largest": 0.8276,
+          "first_entry": "2023-11-01",
+          "kinds": {
+            "no event": 4
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "MZTI": {
+          "rows": 16,
+          "largest": 0.7396,
+          "first_entry": "2021-09-01",
+          "kinds": {
+            "no event": 16
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "WLY": {
+          "rows": 2,
+          "largest": 0.6951,
+          "first_entry": "2021-10-01",
+          "kinds": {
+            "no event": 2
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "CXT": {
+          "rows": 6,
+          "largest": 0.4774,
+          "first_entry": "2021-11-01",
+          "kinds": {
+            "no event": 5,
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "FBIN": {
+          "rows": 4,
+          "largest": 0.4037,
+          "first_entry": "2021-11-01",
+          "kinds": {
+            "no event": 4
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "RRX": {
+          "rows": 1,
+          "largest": 0.3937,
+          "first_entry": "2021-10-01",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "MOG-A": {
+          "rows": 19,
+          "largest": 0.3652,
+          "first_entry": "2021-11-01",
+          "kinds": {
+            "no event": 19
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "SGI": {
+          "rows": 13,
+          "largest": 0.3604,
+          "first_entry": "2021-11-01",
+          "kinds": {
+            "no event": 13
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "TKO": {
+          "rows": 8,
+          "largest": 0.2462,
+          "first_entry": "2021-09-01",
+          "kinds": {
+            "no event": 8
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "TXCP": {
+          "rows": 1,
+          "largest": 0.1915,
+          "first_entry": "2026-05-01",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "NLY": {
+          "rows": 3,
+          "largest": 0.1883,
+          "first_entry": "2022-03-01",
+          "kinds": {
+            "dividend": 2,
+            "dividend, split": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "COR": {
+          "rows": 1,
+          "largest": 0.1598,
+          "first_entry": "2021-09-01",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "AZTA": {
+          "rows": 1,
+          "largest": 0.1503,
+          "first_entry": "2021-09-01",
+          "kinds": {
+            "no event": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "RYN": {
+          "rows": 1,
+          "largest": 0.0871,
+          "first_entry": "2024-12-02",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "VNOM": {
+          "rows": 1,
+          "largest": 0.0605,
+          "first_entry": "2023-03-01",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "KRC": {
+          "rows": 1,
+          "largest": 0.0471,
+          "first_entry": "2025-03-03",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        },
+        "CIVI": {
+          "rows": 1,
+          "largest": 0.0338,
+          "first_entry": "2024-09-03",
+          "kinds": {
+            "dividend": 1
+          },
+          "alpacas_own_spin_off_in_a_hold": false
+        }
+      }
+    }
+  }
+}

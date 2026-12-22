@@ -1,0 +1,1020 @@
+{
+  "run": {
+    "repo_commit": "2d8a855207c38fb24a5aff4a24501680d5d2a8d1",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "names": 11,
+  "settled": 11,
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "annual_reports": 0,
+    "company_facts": 0
+  },
+  "errors": {},
+  "rows": [
+    {
+      "key": "SKYD",
+      "names": [
+        "CBS Corp",
+        "ViacomCBS Inc."
+      ],
+      "tickers": [
+        "CBS",
+        "VIAC"
+      ],
+      "first": "2016-01-04",
+      "last": "2021-08-31",
+      "names_from": "S&P's release of 27 Nov 2019 ('CBS Corp. (NYSE: CBS)'); SEC's dated ticker lists ('ViacomCBS Inc.' as VIAC)",
+      "name_tier": "exact",
+      "candidates_found": 3,
+      "candidates": [
+        {
+          "cik": "0000018366",
+          "annual_reports": [],
+          "sec_name": "CBS BROADCASTING INC",
+          "former_names": [
+            "CBS INC (to 1996-02-15)"
+          ],
+          "tickers_today": [],
+          "annual_reports_in_span": []
+        },
+        {
+          "cik": "0000106413",
+          "annual_reports": [],
+          "sec_name": "CBS CORP",
+          "former_names": [
+            "WESTINGHOUSE ELECTRIC CORP (to 1997-02-11)"
+          ],
+          "tickers_today": [],
+          "annual_reports_in_span": []
+        },
+        {
+          "cik": "0000813828",
+          "annual_reports": [
+            {
+              "form": "10-K",
+              "filed": "2015-02-13",
+              "accession": "0000813828-15-000009",
+              "document": "cbs_10k-123114.htm",
+              "chars_read": 316530,
+              "states_ticker": {
+                "CBS": [
+                  {
+                    "where": "body",
+                    "snippet": "nd traded on the New York Stock Exchange (\u201cNYSE\u201d) under the symbols \u201cCBS.A\u201d and \u201cCBS\u201d, respectively. The"
+                  }
+                ]
+              },
+              "registered_shares": "Registered Pursuant to Section 12(b) of the Act: Title of Each Class Name of Each Exchange on Which Registered Class A Common Stock, $0.001 par value New York Stock Exchange Class B Common Stock, $0.001 par value New York Stock Exchange 7.625% Senior Debentures due 2016 NYSE MKT Securities Registered Pursuant to Section 12(g) of the Act: None (Title of Class) Indicate by check mark if the registrant is a well-known seasoned issuer (as defined in Rule 405 of the Securities Act of 1933). Yes x No "
+            },
+            {
+              "form": "10-K",
+              "filed": "2021-02-24",
+              "accession": "0000813828-21-000005",
+              "document": "viac-20201231.htm",
+              "chars_read": 322096,
+              "states_ticker": {
+                "VIAC": [
+                  {
+                    "where": "cover",
+                    "snippet": "nt to Section 12(b) of the Act: Title of Each Class Trading Symbols Name of Each Exchange on Which Registered Class A Common Stock, $0.001 par value VIACA The Nasdaq Stock Market LLC Class B Common Stock, $0.001 par value VIAC The Nasdaq St"
+                  },
+                  {
+                    "where": "body",
+                    "snippet": "listed and traded on The Nasdaq Stock Market LLC under the symbols \u201cVIACA\u201d and \u201cVIAC\u201d, respectively. We"
+                  }
+                ]
+              },
+              "registered_shares": "Registered Pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbols Name of Each Exchange on Which Registered Class A Common Stock, $0.001 par value VIACA The Nasdaq Stock Market LLC Class B Common Stock, $0.001 par value VIAC The Nasdaq Stock Market LLC Securities Registered Pursuant to Section 12(g) of the Act: None (Title of Class) Indicate by check mark if the registrant is a well-known seasoned issuer (as defined in Rule 405 of the Securities Act of 1933). Yes \u2612 No \u2610 Indica"
+            }
+          ],
+          "sec_name": "Paramount Global",
+          "former_names": [
+            "ViacomCBS Inc. (to 2022-02-15)",
+            "CBS CORP (to 2019-12-04)",
+            "VIACOM INC (to 2006-01-05)"
+          ],
+          "tickers_today": [],
+          "annual_reports_in_span": [
+            "2015-02-13",
+            "2016-02-16",
+            "2017-02-17",
+            "2018-02-20",
+            "2019-02-15",
+            "2020-02-20",
+            "2021-02-24"
+          ]
+        }
+      ],
+      "cik": "0000813828",
+      "how": "automatic",
+      "evidence": "The only candidate whose own annual report states CBS or VIAC: filed 2015-02-13 (0000813828-15-000009, body); filed 2021-02-24 (0000813828-21-000005, cover).",
+      "sec_name": "Paramount Global",
+      "periodic_reports": {
+        "count": 127,
+        "first_filed": "1994-03-31",
+        "last_filed": "2025-07-31"
+      },
+      "filings_already_held": true,
+      "filings_saved": true
+    },
+    {
+      "key": "VTRS",
+      "names": [
+        "Mylan N.V."
+      ],
+      "tickers": [
+        "MYL"
+      ],
+      "first": "2016-01-04",
+      "last": "2020-11-16",
+      "names_from": "Alpha Vantage's delisted list ('Mylan N.V.', MYL)",
+      "name_tier": "exact",
+      "candidates_found": 3,
+      "candidates": [
+        {
+          "cik": "0000069499",
+          "annual_reports": [
+            {
+              "form": "10-K",
+              "filed": "2015-03-02",
+              "accession": "0000069499-15-000003",
+              "document": "myl10k_20141231xdoc.htm",
+              "chars_read": 469885,
+              "states_ticker": {
+                "MYL": [
+                  {
+                    "where": "cover",
+                    "snippet": "not Mylan Inc., traded on the NASDAQ Stock Market under the symbol \u201cMYL\u201d. MYLAN INC. INDEX"
+                  },
+                  {
+                    "where": "body",
+                    "snippet": "y shares began trading on the NASDAQ Stock Market under the symbol \u201c MYL \u201d on March 2, 2015."
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of Each Class: Name of Each Exchange on Which Registered: Common Stock, par value $0.50 per share The NASDAQ Stock Market Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u00fe No \u00a8 Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Ye"
+            }
+          ],
+          "sec_name": "MYLAN INC.",
+          "former_names": [
+            "MYLAN LABORATORIES INC (to 2007-10-05)"
+          ],
+          "tickers_today": [],
+          "annual_reports_in_span": [
+            "2015-03-02"
+          ]
+        },
+        {
+          "cik": "0001343801",
+          "annual_reports": [],
+          "sec_name": "Mylan Inc.",
+          "former_names": [],
+          "tickers_today": [],
+          "annual_reports_in_span": []
+        },
+        {
+          "cik": "0001623613",
+          "annual_reports": [
+            {
+              "form": "10-K",
+              "filed": "2016-02-16",
+              "accession": "0001623613-16-000046",
+              "document": "myl10k_20151231xdoc.htm",
+              "chars_read": 526622,
+              "states_ticker": {
+                "MYL": [
+                  {
+                    "where": "body",
+                    "snippet": "n N.V. \u2019s ordinary shares began trading on NASDAQ under the symbol \u201c MYL \u201d on March 2, 2015."
+                  },
+                  {
+                    "where": "body",
+                    "snippet": "ading on the Tel Aviv Stock Exchange (the \u201cTASE\u201d) under the symbol \u201c MYL .\u201d The following ta"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of Each Class: Name of Each Exchange on Which Registered: Ordinary shares, nominal value \u20ac0.01 The NASDAQ Stock Market Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u00fe No \u00a8 Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes \u00a8"
+            },
+            {
+              "form": "10-K",
+              "filed": "2020-02-28",
+              "accession": "0001623613-20-000011",
+              "document": "myl10k20191231doc.htm",
+              "chars_read": 365874,
+              "states_ticker": {
+                "MYL": [
+                  {
+                    "where": "cover",
+                    "snippet": "t to Section 12(b) of the Act: Title of Each Class: Trading Symbol(s) Name of Each Exchange on Which Registered: Ordinary shares, nominal value \u20ac0.01 MYL The NASDAQ Stock Ma"
+                  },
+                  {
+                    "where": "body",
+                    "snippet": "nary shares are traded on the NASDAQ Stock Market under the symbol \u201cMYL\u201d. As of February 18"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of Each Class: Trading Symbol(s) Name of Each Exchange on Which Registered: Ordinary shares, nominal value \u20ac0.01 MYL The NASDAQ Stock Market Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u2611 No \u2610 Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 1"
+            }
+          ],
+          "sec_name": "Mylan II B.V.",
+          "former_names": [
+            "Mylan N.V. (to 2020-11-06)",
+            "New Moon B.V. (to 2014-12-24)"
+          ],
+          "tickers_today": [],
+          "annual_reports_in_span": [
+            "2016-02-16",
+            "2017-03-01",
+            "2018-03-01",
+            "2019-02-27",
+            "2020-02-28"
+          ]
+        }
+      ],
+      "cik": "0001623613",
+      "how": "read by the lead",
+      "evidence": "Rule 2, old company against successor. Two companies' reports state MYL. 0000069499 (Mylan Inc.) states it once, in the report filed 2015-03-02 (0000069499-15-000003), whose cover says the shares trading under MYL are Mylan N.V.'s, 'not Mylan Inc.', and that they 'began trading on the NASDAQ Stock Market under the symbol \"MYL\" on March 2, 2015'. It filed no annual report after that. 0001623613 (then Mylan N.V., SEC former name to 2020-11-06) filed an annual report in every year of the member months, 2016 to 2020, and states MYL in the first and the last (0001623613-16-000046; 0001623613-20-000011, on the cover).",
+      "sec_name": "Mylan II B.V.",
+      "periodic_reports": {
+        "count": 23,
+        "first_filed": "2015-05-08",
+        "last_filed": "2020-11-06"
+      },
+      "filings_already_held": true,
+      "filings_saved": true
+    },
+    {
+      "key": "LIN",
+      "names": [
+        "Praxair Inc"
+      ],
+      "tickers": [
+        "PX"
+      ],
+      "first": "2016-01-04",
+      "last": "2018-10-30",
+      "names_from": "Alpha Vantage's delisted list ('Praxair Inc', PX)",
+      "name_tier": "exact",
+      "candidates_found": 1,
+      "candidates": [
+        {
+          "cik": "0000884905",
+          "annual_reports": [
+            {
+              "form": "10-K",
+              "filed": "2015-02-25",
+              "accession": "0000884905-15-000016",
+              "document": "px201410k.htm",
+              "chars_read": 177070,
+              "states_ticker": {
+                "PX": [
+                  {
+                    "where": "body",
+                    "snippet": "The principal market for the company\u2019s common stock (ticker symbol: PX) is the New York St"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of each class: Registered on: Common Stock ($0.01 par value) New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None ___________________________________ Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u00fe No \u00a8 Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes"
+            },
+            {
+              "form": "10-K",
+              "filed": "2018-02-28",
+              "accession": "0000884905-18-000014",
+              "document": "px201710-k.htm",
+              "chars_read": 179083,
+              "states_ticker": {
+                "PX": [
+                  {
+                    "where": "body",
+                    "snippet": "The principal market for the company\u2019s common stock (ticker symbol: PX) is the New York St"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of each class: Registered on: Common Stock ($0.01 par value) New York Stock Exchange 1.50% Euro notes due 2020 New York Stock Exchange 1.20% Euro notes due 2024 New York Stock Exchange 1.625% Euro notes due 2025 New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None ___________________________________ Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Secu"
+            }
+          ],
+          "sec_name": "LINDE INC",
+          "former_names": [
+            "PRAXAIR INC (to 2022-02-03)"
+          ],
+          "tickers_today": [],
+          "annual_reports_in_span": [
+            "2015-02-25",
+            "2016-02-24",
+            "2017-03-01",
+            "2018-02-28"
+          ]
+        }
+      ],
+      "cik": "0000884905",
+      "how": "automatic",
+      "evidence": "The only candidate whose own annual report states PX: filed 2015-02-25 (0000884905-15-000016, body); filed 2018-02-28 (0000884905-18-000014, body).",
+      "sec_name": "LINDE INC",
+      "periodic_reports": {
+        "count": 90,
+        "first_filed": "1996-08-07",
+        "last_filed": "2018-11-09"
+      },
+      "filings_already_held": true,
+      "filings_saved": true
+    },
+    {
+      "key": "JHG",
+      "names": [
+        "Janus Capital Group Inc"
+      ],
+      "tickers": [
+        "JNS"
+      ],
+      "first": "2016-01-04",
+      "last": "2017-05-26",
+      "names_from": "Alpha Vantage's delisted list ('Janus Capital Group Inc', JNS)",
+      "name_tier": "exact",
+      "candidates_found": 1,
+      "candidates": [
+        {
+          "cik": "0001065865",
+          "annual_reports": [
+            {
+              "form": "10-K",
+              "filed": "2015-02-24",
+              "accession": "0001047469-15-001127",
+              "document": "a2223079z10-k.htm",
+              "chars_read": 274136,
+              "states_ticker": {
+                "JNS": [
+                  {
+                    "where": "body",
+                    "snippet": "on stock is traded on the New York Stock Exchange (\"NYSE\") (symbol: JNS). The following tab"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of Each Class Name of Each Exchange on Which Registered Common Stock, $0.01 Per Share Par Value New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u00fd No o Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes "
+            },
+            {
+              "form": "10-K",
+              "filed": "2017-02-16",
+              "accession": "0001047469-17-000706",
+              "document": "a2230904z10-k.htm",
+              "chars_read": 284597,
+              "states_ticker": {
+                "JNS": [
+                  {
+                    "where": "body",
+                    "snippet": "JCG Common Stock JCG's common stock is traded on the NYSE (symbol: JNS). The following tab"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of Each Class Name of Each Exchange on Which Registered Common Stock, $ 0.01 Per Share Par Value New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u00fd No o Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes"
+            }
+          ],
+          "sec_name": "JANUS CAPITAL GROUP INC",
+          "former_names": [
+            "STILWELL FINANCIAL INC (to 2003-01-10)"
+          ],
+          "tickers_today": [],
+          "annual_reports_in_span": [
+            "2015-02-24",
+            "2016-02-24",
+            "2017-02-16"
+          ]
+        }
+      ],
+      "cik": "0001065865",
+      "how": "automatic",
+      "evidence": "The only candidate whose own annual report states JNS: filed 2015-02-24 (0001047469-15-001127, body); filed 2017-02-16 (0001047469-17-000706, body).",
+      "sec_name": "JANUS CAPITAL GROUP INC",
+      "periodic_reports": {
+        "count": 68,
+        "first_filed": "2000-08-14",
+        "last_filed": "2017-04-20"
+      },
+      "filings_already_held": true,
+      "filings_saved": true
+    },
+    {
+      "key": "FTI",
+      "names": [
+        "FMC Technologies"
+      ],
+      "tickers": [
+        "FTI"
+      ],
+      "first": "2016-01-04",
+      "last": "2017-01-13",
+      "names_from": "the S&P 500 log's name for FTI in 2016",
+      "name_tier": "exact",
+      "candidates_found": 1,
+      "candidates": [
+        {
+          "cik": "0001135152",
+          "annual_reports": [
+            {
+              "form": "10-K",
+              "filed": "2015-02-20",
+              "accession": "0001135152-15-000004",
+              "document": "fmc20141231-10k.htm",
+              "chars_read": 260593,
+              "states_ticker": {
+                "FTI": [
+                  {
+                    "where": "body",
+                    "snippet": "is listed on the New York Stock Exchange (\u201cNYSE\u201d) under the symbol \u201cFTI.\u201d 2014 2013 4th Qtr"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of each class Name of each exchange on which registered Common Stock, $0.01 par value New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. YES \u00fd NO \u00a8 Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. YES \u00a8 NO \u00fd Ind"
+            },
+            {
+              "form": "10-K",
+              "filed": "2016-02-24",
+              "accession": "0001135152-16-000039",
+              "document": "fmc20151231-10k.htm",
+              "chars_read": 276151,
+              "states_ticker": {},
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of each class Name of each exchange on which registered Common Stock, $0.01 par value New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. YES \u00fd NO \u00a8 Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. YES \u00a8 NO \u00fd Ind"
+            }
+          ],
+          "sec_name": "FMC TECHNOLOGIES INC",
+          "former_names": [],
+          "tickers_today": [],
+          "annual_reports_in_span": [
+            "2015-02-20",
+            "2016-02-24"
+          ]
+        }
+      ],
+      "cik": "0001135152",
+      "how": "automatic",
+      "evidence": "The only candidate whose own annual report states FTI: filed 2015-02-20 (0001135152-15-000004, body).",
+      "sec_name": "FMC TECHNOLOGIES INC",
+      "periodic_reports": {
+        "count": 62,
+        "first_filed": "2001-08-14",
+        "last_filed": "2016-10-27"
+      },
+      "filings_already_held": true,
+      "filings_saved": true
+    },
+    {
+      "key": "AA",
+      "names": [
+        "Alcoa Inc."
+      ],
+      "tickers": [
+        "AA"
+      ],
+      "first": "2016-01-04",
+      "last": "2016-10-31",
+      "names_from": "S&P's release of 24 Oct 2016 ('Alcoa Inc. (NYSE: AA)')",
+      "name_tier": "exact",
+      "candidates_found": 2,
+      "candidates": [
+        {
+          "cik": "0000004281",
+          "annual_reports": [
+            {
+              "form": "10-K",
+              "filed": "2015-02-19",
+              "accession": "0001193125-15-054376",
+              "document": "d836461d10k.htm",
+              "chars_read": 583556,
+              "states_ticker": {
+                "AA": [
+                  {
+                    "where": "body",
+                    "snippet": "ed on the New York Stock Exchange where it trades under the symbol AA. The Company\u2019s quar"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of each class Name of each exchange on which registered Common Stock, par value $1.00 per share New York Stock Exchange Depositary Shares, each representing a 1/10 th ownership interest in a share of 5.375% Class B Mandatory Convertible Preferred Stock, Series 1, par value $1.00 per share New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned "
+            },
+            {
+              "form": "10-K",
+              "filed": "2017-02-28",
+              "accession": "0001193125-17-062657",
+              "document": "d293282d10k.htm",
+              "chars_read": 502812,
+              "states_ticker": {
+                "AA": [
+                  {
+                    "where": "cover",
+                    "snippet": "tion is now an independent public company trading under the symbol \u201cAA\u201d on the New York St"
+                  },
+                  {
+                    "where": "body",
+                    "snippet": "om the Company, the Company\u2019s common stock traded under the symbol \u201cAA.\u201d In connection wit"
+                  },
+                  {
+                    "where": "body",
+                    "snippet": "tion is now an independent public company trading under the symbol \u201cAA\u201d on the New York St"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of each class Name of each exchange on which registered Common Stock, par value $1.00 per share New York Stock Exchange Depositary Shares, each representing a 1/10 th ownership interest in a share of 5.375% Class B Mandatory Convertible Preferred Stock, Series 1, par value $1.00 per share New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned "
+            }
+          ],
+          "sec_name": "Howmet Aerospace Inc.",
+          "former_names": [
+            "Arconic Inc. (to 2020-03-26)",
+            "ALCOA INC. (to 2016-10-27)",
+            "ALCOA INC (to 2014-10-03)",
+            "ALUMINUM CO OF AMERICA (to 1999-01-04)"
+          ],
+          "tickers_today": [
+            "HWM"
+          ],
+          "annual_reports_in_span": [
+            "2015-02-19",
+            "2016-02-19",
+            "2017-02-28"
+          ]
+        },
+        {
+          "cik": "0001675149",
+          "annual_reports": [],
+          "sec_name": "Alcoa Corp",
+          "former_names": [
+            "Alcoa Upstream Corp (to 2016-10-31)"
+          ],
+          "tickers_today": [
+            "AA"
+          ],
+          "annual_reports_in_span": []
+        }
+      ],
+      "cik": "0000004281",
+      "how": "automatic",
+      "evidence": "The only candidate whose own annual report states AA: filed 2015-02-19 (0001193125-15-054376, body); filed 2017-02-28 (0001193125-17-062657, cover).",
+      "sec_name": "Howmet Aerospace Inc.",
+      "periodic_reports": {
+        "count": 132,
+        "first_filed": "1994-03-11",
+        "last_filed": "2026-10-29"
+      },
+      "filings_already_held": true,
+      "filings_saved": true
+    },
+    {
+      "key": "ASH",
+      "names": [
+        "Ashland Inc."
+      ],
+      "tickers": [
+        "ASH"
+      ],
+      "first": "2016-01-04",
+      "last": "2016-09-19",
+      "names_from": "the company before SEC's record of 'ASHLAND GLOBAL HOLDINGS INC' (registered 2016-05-31)",
+      "name_tier": "exact",
+      "candidates_found": 3,
+      "candidates": [
+        {
+          "cik": "0000007694",
+          "annual_reports": [],
+          "sec_name": "ASHLAND INC",
+          "former_names": [
+            "ASHLAND OIL INC (to 1995-01-12)"
+          ],
+          "tickers_today": [],
+          "annual_reports_in_span": []
+        },
+        {
+          "cik": "0001305014",
+          "annual_reports": [
+            {
+              "form": "10-K",
+              "filed": "2015-11-20",
+              "accession": "0001305014-15-000119",
+              "document": "a9302015ash10k.htm",
+              "chars_read": 391419,
+              "states_ticker": {
+                "ASH": [
+                  {
+                    "where": "body",
+                    "snippet": "ock is listed on the New York Stock Exchange (NYSE) (ticker symbol ASH) and has trading pr"
+                  }
+                ]
+              },
+              "registered_shares": "Registered Pursuant to Section 12(b) of the Act: Title of each class Name of each exchange on which registered Common Stock, par value $.01 per share New York Stock Exchange Securities Registered Pursuant to Section 12(g) of the Act: None Indicate by check mark if the Registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u00fe No o Indicate by check mark if the Registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes o"
+            }
+          ],
+          "sec_name": "ASHLAND LLC",
+          "former_names": [
+            "ASHLAND INC. (to 2016-09-20)",
+            "New EXM Inc. (to 2005-06-30)"
+          ],
+          "tickers_today": [],
+          "annual_reports_in_span": [
+            "2015-11-20"
+          ]
+        },
+        {
+          "cik": "0001674862",
+          "annual_reports": [
+            {
+              "form": "10-K",
+              "filed": "2016-11-21",
+              "accession": "0001674862-16-000008",
+              "document": "a9302016ash10k.htm",
+              "chars_read": 423158,
+              "states_ticker": {
+                "ASH": [
+                  {
+                    "where": "body",
+                    "snippet": "oldings Inc.\u2019s common stock began trading on NYSE under the symbol \u201cASH\u201d on September 20, 2"
+                  },
+                  {
+                    "where": "body",
+                    "snippet": "ock is listed on the New York Stock Exchange (NYSE) (ticker symbol ASH) and has trading pr"
+                  }
+                ]
+              },
+              "registered_shares": "Registered Pursuant to Section 12(b) of the Act: Title of each class Name of each exchange on which registered Common Stock, par value $.01 per share New York Stock Exchange Securities Registered Pursuant to Section 12(g) of the Act: None Indicate by check mark if the Registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u00fe No o Indicate by check mark if the Registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes o"
+            }
+          ],
+          "sec_name": "ASHLAND INC.",
+          "former_names": [
+            "ASHLAND INC. (to 2026-12-01)",
+            "ASHLAND GLOBAL HOLDINGS INC (to 2022-07-28)"
+          ],
+          "tickers_today": [
+            "ASH"
+          ],
+          "annual_reports_in_span": [
+            "2016-11-21"
+          ]
+        }
+      ],
+      "cik": "0001305014",
+      "how": "read by the lead",
+      "evidence": "Rule 2, old company against successor. Two companies' reports state ASH. 0001305014 (now Ashland LLC, SEC former name 'ASHLAND INC.' to 2016-09-20) states it in the report filed 2015-11-20 (0001305014-15-000119), the last annual report before the member months end. 0001674862 (today's company) states it in its first annual report, filed 2016-11-21 (0001674862-16-000008), which says 'Ashland Global Holdings Inc.'s common stock began trading on NYSE under the symbol \"ASH\" on September 20, 2016'. So to 19 September 2016 the company under ASH was 0001305014.",
+      "sec_name": "ASHLAND LLC",
+      "periodic_reports": {
+        "count": 45,
+        "first_filed": "2005-08-08",
+        "last_filed": "2016-08-08"
+      },
+      "filings_already_held": true,
+      "filings_saved": true
+    },
+    {
+      "key": "SNDK",
+      "names": [
+        "SanDisk Corp"
+      ],
+      "tickers": [
+        "SNDK"
+      ],
+      "first": "2016-01-04",
+      "last": "2016-05-12",
+      "names_from": "S&P's release of 10 May 2016 ('SanDisk Corp. (NASD: SNDK)')",
+      "name_tier": "exact",
+      "candidates_found": 2,
+      "candidates": [
+        {
+          "cik": "0001000180",
+          "annual_reports": [
+            {
+              "form": "10-K",
+              "filed": "2015-02-10",
+              "accession": "0001000180-15-000013",
+              "document": "sndk201410-k.htm",
+              "chars_read": 381190,
+              "states_ticker": {
+                "SNDK": [
+                  {
+                    "where": "body",
+                    "snippet": "ed on the NASDAQ Global Select Market, or NASDAQ, under the symbol \u201cSNDK.\u201d The following tab"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of each class Name of each exchange on which registered Common Stock, $0.001 par value; Rights to Purchase Series A Junior Participating Preferred Stock NASDAQ Global Select Market Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u00fe No o Indicate by check mark if the registrant is not required to file rep"
+            },
+            {
+              "form": "10-K",
+              "filed": "2016-02-12",
+              "accession": "0001000180-16-000068",
+              "document": "sndk201510-k.htm",
+              "chars_read": 400961,
+              "states_ticker": {
+                "SNDK": [
+                  {
+                    "where": "body",
+                    "snippet": "ed on the NASDAQ Global Select Market, or NASDAQ, under the symbol \u201cSNDK.\u201d The following tab"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of each class Name of each exchange on which registered Common Stock, $0.001 par value; Rights to Purchase Series A Junior Participating Preferred Stock NASDAQ Global Select Market Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u00fe No o Indicate by check mark if the registrant is not required to file rep"
+            }
+          ],
+          "sec_name": "SANDISK CORP",
+          "former_names": [],
+          "tickers_today": [],
+          "annual_reports_in_span": [
+            "2015-02-10",
+            "2016-02-12"
+          ]
+        },
+        {
+          "cik": "0002023554",
+          "annual_reports": [],
+          "sec_name": "Sandisk Corp",
+          "former_names": [],
+          "tickers_today": [
+            "SNDK"
+          ],
+          "annual_reports_in_span": []
+        }
+      ],
+      "cik": "0001000180",
+      "how": "automatic",
+      "evidence": "The only candidate whose own annual report states SNDK: filed 2015-02-10 (0001000180-15-000013, body); filed 2016-02-12 (0001000180-16-000068, body).",
+      "sec_name": "SANDISK CORP",
+      "periodic_reports": {
+        "count": 80,
+        "first_filed": "1996-08-14",
+        "last_filed": "2016-05-02"
+      },
+      "filings_already_held": true,
+      "filings_saved": true
+    },
+    {
+      "key": "Q",
+      "names": [
+        "Quintiles IMS Holdings Inc."
+      ],
+      "tickers": [
+        "Q"
+      ],
+      "first": "2017-08-29",
+      "last": "2017-11-14",
+      "names_from": "S&P's release of 24 Aug 2017 ('Quintiles IMS Holdings Inc. (NYSE: Q)')",
+      "name_tier": "exact",
+      "candidates_found": 1,
+      "candidates": [
+        {
+          "cik": "0001478242",
+          "annual_reports": [
+            {
+              "form": "10-K",
+              "filed": "2017-02-16",
+              "accession": "0001193125-17-046709",
+              "document": "d321341d10k.htm",
+              "chars_read": 511720,
+              "states_ticker": {
+                "Q": [
+                  {
+                    "where": "body",
+                    "snippet": "Common Stock Our common stock trades on the NYSE under the symbol \u201cQ.\u201d The following tab"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of Each Class: Name of Each Exchange on which Registered Common Stock, par value $0.01 per share New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u2612 No \u2610 Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or section 15(d) of the Exchange"
+            },
+            {
+              "form": "10-K",
+              "filed": "2018-02-16",
+              "accession": "0001564590-18-002340",
+              "document": "iqv-10k_20171231.htm",
+              "chars_read": 304843,
+              "states_ticker": {},
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of Each Class: Name of Each Exchange on which Registered Common Stock, par value $0.01 per share New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u2612 No \u2610 Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or section 15(d) of the Exchange"
+            }
+          ],
+          "sec_name": "IQVIA HOLDINGS INC.",
+          "former_names": [
+            "Quintiles IMS Holdings, Inc. (to 2017-11-03)",
+            "Quintiles Transnational Holdings Inc. (to 2016-09-22)"
+          ],
+          "tickers_today": [
+            "IQV"
+          ],
+          "annual_reports_in_span": [
+            "2017-02-16",
+            "2018-02-16"
+          ]
+        }
+      ],
+      "cik": "0001478242",
+      "how": "automatic",
+      "evidence": "The only candidate whose own annual report states Q: filed 2017-02-16 (0001193125-17-046709, body).",
+      "sec_name": "IQVIA HOLDINGS INC.",
+      "periodic_reports": {
+        "count": 55,
+        "first_filed": "2013-05-14",
+        "last_filed": "2026-10-27"
+      },
+      "filings_already_held": true,
+      "filings_saved": true
+    },
+    {
+      "key": "DD",
+      "names": [
+        "DUPONT E I DE NEMOURS & CO",
+        "E I DUPONT DENEMOURS & CO",
+        "E I DUPONT DENEMOURS & COMPANY/132-129/",
+        "EI DU PONT DE NEMOURS & CO"
+      ],
+      "tickers": [
+        "DD"
+      ],
+      "first": "2016-01-04",
+      "last": "2017-08-31",
+      "names_from": "S&P's release of 24 Aug 2017 ('E. I. du Pont de Nemours and Co.'), in the four spellings SEC's list has for it",
+      "name_tier": "exact",
+      "candidates_found": 4,
+      "candidates": [
+        {
+          "cik": "0000030554",
+          "annual_reports": [
+            {
+              "form": "10-K",
+              "filed": "2015-02-05",
+              "accession": "0000030554-15-000004",
+              "document": "dd-12312014x10k.htm",
+              "chars_read": 288659,
+              "states_ticker": {
+                "DD": [
+                  {
+                    "where": "body",
+                    "snippet": "ommon stock is listed on the New York Stock Exchange, Inc. (symbol DD) and certain non-U."
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act (Each class is registered on the New York Stock Exchange, Inc.): Title of Each Class __________________________________________________ Common Stock ($.30 par value) Preferred Stock (without par value-cumulative) $4.50 Series $3.50 Series No securities are registered pursuant to Section 12(g) of the Act. _____________________________________________________ Indicate by check mark whether the registrant is a well-known seasoned issuer (as defined in"
+            },
+            {
+              "form": "10-K",
+              "filed": "2017-02-02",
+              "accession": "0000030554-17-000004",
+              "document": "dd-12312016x10k.htm",
+              "chars_read": 352330,
+              "states_ticker": {
+                "DD": [
+                  {
+                    "where": "body",
+                    "snippet": "ommon stock is listed on the New York Stock Exchange, Inc. (symbol DD). The number of rec"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act (Each class is registered on the New York Stock Exchange, Inc.): Title of Each Class __________________________________________________ Common Stock ($.30 par value) Preferred Stock (without par value-cumulative) $4.50 Series $3.50 Series No securities are registered pursuant to Section 12(g) of the Act. _____________________________________________________ Indicate by check mark whether the registrant is a well-known seasoned issuer (as defined in"
+            }
+          ],
+          "sec_name": "EIDP, Inc.",
+          "former_names": [
+            "DUPONT E I DE NEMOURS & CO (to 2022-11-04)"
+          ],
+          "tickers_today": [
+            "CTA-PB",
+            "CTA-PA"
+          ],
+          "annual_reports_in_span": [
+            "2015-02-05",
+            "2016-02-04",
+            "2017-02-02"
+          ]
+        },
+        {
+          "cik": "0000885922",
+          "annual_reports": [],
+          "sec_name": "E I DUPONT DENEMOURS & COMPANY/132-129/",
+          "former_names": [],
+          "tickers_today": [],
+          "annual_reports_in_span": []
+        },
+        {
+          "cik": "0000944975",
+          "annual_reports": [],
+          "sec_name": "E I DUPONT DENEMOURS & CO",
+          "former_names": [],
+          "tickers_today": [],
+          "annual_reports_in_span": []
+        },
+        {
+          "cik": "0001137191",
+          "annual_reports": [],
+          "sec_name": "EI DU PONT DE NEMOURS & CO",
+          "former_names": [],
+          "tickers_today": [],
+          "annual_reports_in_span": []
+        }
+      ],
+      "cik": "0000030554",
+      "how": "automatic",
+      "evidence": "The only candidate whose own annual report states DD: filed 2015-02-05 (0000030554-15-000004, body); filed 2017-02-02 (0000030554-17-000004, body).",
+      "sec_name": "EIDP, Inc.",
+      "periodic_reports": {
+        "count": 132,
+        "first_filed": "1994-03-21",
+        "last_filed": "2026-11-12"
+      },
+      "filings_already_held": true,
+      "filings_saved": true
+    },
+    {
+      "key": "PRG",
+      "names": [
+        "Aaron's, Inc.",
+        "Aaron's Inc"
+      ],
+      "tickers": [
+        "AAN"
+      ],
+      "first": "2016-01-04",
+      "last": "2020-10-16",
+      "names_from": "S&P's release of 25 Nov 2020 names the successor 'Aaron's Holdings Co. (NYSE: AAN)'; the earlier company's name is that without 'Holdings'",
+      "name_tier": "exact",
+      "candidates_found": 2,
+      "candidates": [
+        {
+          "cik": "0000706688",
+          "annual_reports": [
+            {
+              "form": "10-K",
+              "filed": "2015-03-02",
+              "accession": "0000706688-15-000089",
+              "document": "a10k4q2014.htm",
+              "chars_read": 330919,
+              "states_ticker": {
+                "AAN": [
+                  {
+                    "where": "body",
+                    "snippet": "ingle class on the New York Stock Exchange under the ticker symbol \u201cAAN.\u201d The CUSIP number"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of each class Name of each exchange on which registered Common Stock, $.50 Par Value New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: NONE Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u00fd No \u00a8 Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes \u00a8 No \u00fd Indi"
+            },
+            {
+              "form": "10-K",
+              "filed": "2020-02-20",
+              "accession": "0000706688-20-000012",
+              "document": "a10k4q2019.htm",
+              "chars_read": 336734,
+              "states_ticker": {
+                "AAN": [
+                  {
+                    "where": "cover",
+                    "snippet": "nt to Section 12(b) of the Act: Title of each class Trading Symbol Name of each exchange on which registered Common Stock, $0.50 Par Value AAN New York Stock Exch"
+                  },
+                  {
+                    "where": "cover",
+                    "snippet": "'s, Inc. is listed on the New York Stock Exchange under the symbol AAN. The Company is a l"
+                  },
+                  {
+                    "where": "body",
+                    "snippet": "ingle class on the New York Stock Exchange under the ticker symbol \"AAN.\" The CUSIP number"
+                  }
+                ]
+              },
+              "registered_shares": "registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol Name of each exchange on which registered Common Stock, $0.50 Par Value AAN New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: NONE Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u2612 No \u2610 Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the "
+            }
+          ],
+          "sec_name": "AARON'S INC",
+          "former_names": [
+            "AARON RENTS INC (to 2009-05-06)"
+          ],
+          "tickers_today": [],
+          "annual_reports_in_span": [
+            "2015-03-02",
+            "2016-02-29",
+            "2017-02-24",
+            "2018-03-01",
+            "2019-02-14",
+            "2020-02-20"
+          ]
+        },
+        {
+          "cik": "0001821393",
+          "annual_reports": [],
+          "sec_name": "Aaron's Company, Inc.",
+          "former_names": [
+            "Aaron's SpinCo, Inc. (to 2020-11-02)"
+          ],
+          "tickers_today": [],
+          "annual_reports_in_span": []
+        }
+      ],
+      "cik": "0000706688",
+      "how": "automatic",
+      "evidence": "The only candidate whose own annual report states AAN: filed 2015-03-02 (0000706688-15-000089, body); filed 2020-02-20 (0000706688-20-000012, cover).",
+      "sec_name": "AARON'S INC",
+      "periodic_reports": {
+        "count": 103,
+        "first_filed": "1995-02-14",
+        "last_filed": "2020-07-29"
+      },
+      "filings_already_held": true,
+      "filings_saved": true
+    }
+  ]
+}

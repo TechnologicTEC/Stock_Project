@@ -1,0 +1,1063 @@
+{
+  "run": {
+    "repo_commit": "d246f7684a3c5d094aa0efa567871e0114a4bb34",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "joins": 12,
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 5
+  },
+  "errors": {},
+  "rows": [
+    {
+      "key": "BBWI",
+      "last": "2021-08-02",
+      "first": "2021-08-03",
+      "ciks": [
+        "0000701985"
+      ],
+      "window": [
+        "2021-07-21",
+        "2021-08-11"
+      ],
+      "companies": [
+        {
+          "cik": "0000701985",
+          "sec_name": "Bath & Body Works, Inc.",
+          "former_names": [
+            "L Brands, Inc. (to 2021-07-30)",
+            "LIMITED BRANDS INC (to 2013-03-22)",
+            "LIMITED INC (to 2002-06-12)"
+          ],
+          "filed_near_the_join": [
+            "2021-07-30 8-K 0000950103-21-011559 items 8.01,9.01",
+            "2021-08-03 8-K 0001140361-21-026658 items 1.01,2.01,5.02,5.03,8.01,9.01"
+          ],
+          "read": [
+            {
+              "filed": "2021-07-30",
+              "form": "8-K",
+              "accession": "0000950103-21-011559",
+              "items": "8.01,9.01",
+              "sentences": [
+                "(Exact Name of Registrant as Specified in Its Charter) Delaware (State or Other Jurisdiction of Incorporation) 1-8344 31-1029810 (Commission File Number) (IRS Employer Identification No.) Three Limited Parkway Columbus , OH 43230 (Address of Principal Executive Offices) (Zip Code) ( 614 ) 415-7000 (Registrant\u2019s Telephone Number, Including Area Code) Not Applicable (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Solicitin",
+                "Following the planned August 2, 2021 spin-off of Victoria\u2019s Secret & Co., the settlement terms will apply to both L Brands (to be renamed Bath & Body Works, Inc.) and Victoria\u2019s Secret & Co."
+              ]
+            },
+            {
+              "filed": "2021-08-03",
+              "form": "8-K",
+              "accession": "0001140361-21-026658",
+              "items": "1.01,2.01,5.02,5.03,8.01,9.01",
+              "sentences": [
+                "(Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class",
+                "Entry into a Material Definitive Agreement Completion of Separation of Victoria\u2019s Secret from Bath & Body Works On August 2, 2021 (the \u201cDistribution Date\u201d), after the New York Stock Exchange market closing, the previously-announced separation (the \u201cSeparation\u201d) of Victoria\u2019s Secret & Co.",
+                "The separation of Victoria\u2019s Secret, which comprises Victoria\u2019s Secret Lingerie, PINK and Victoria\u2019s Secret Beauty (the \u201cSpin Business\u201d), was achieved through Bath & Body Works\u2019 distribution (the \u201cDistribution\u201d) of 100% of the shares of Victoria\u2019s Secret common stock to holders of Bath & Body Works common stock as of the close of business on the record date of July 22, 2021 (the \u201cRecord Date\u201d).",
+                "Following the Distribution, Victoria\u2019s Secret became an independent, publicly-traded company, and Bath & Body Works retains no ownership interest in Victoria\u2019s Secret.",
+                "In connection with the Separation, Victoria\u2019s Secret entered into several agreements with Bath & Body Works on August 2, 2021 that, among other things, effect the Separation and provide a framework for its relationship with Bath & Body Works after the Separation, including the following agreements: \u25cf A Separation and Distribution Agreement; \u25cf A Tax Matters Agreement; \u25cf An L Brands to VS Transition Services Agreement; \u25cf A VS to L Brands Transition Services Agreement; \u25cf An Employee Matters Agreement; and \u25cf A Domestic Transportation Services Agreement.",
+                "Separation and Distribution Agreement The Separation and Distribution Agreement governs the overall terms of the Separation.",
+                "Generally, the Separation and Distribution Agreement includes Bath & Body Works\u2019 and Victoria\u2019s Secret\u2019s agreements relating to the restructuring steps taken to complete the Separation, including the assets and rights transferred, liabilities assumed and related matters.",
+                "The Separation and Distribution Agreement provides for Bath & Body Works and Victoria\u2019s Secret to transfer specified assets between the companies that operate the Spin Business after the Distribution, on the one hand, and Bath & Body Works\u2019 remaining businesses, on the other hand.",
+                "The Separation and Distribution Agreement requires Bath & Body Works and Victoria\u2019s Secret to use commercially reasonable efforts to obtain consents, approvals and amendments required to assign the assets and liabilities transferred pursuant to the Separation and Distribution Agreement.",
+                "Unless otherwise provided in the Separation and Distribution Agreement or any of the related ancillary agreements, all assets were transferred on an \u201cas is, where is\u201d basis.",
+                "Generally, if the transfer of any assets or any claim or right or benefit arising thereunder required a consent that was not obtained before the Distribution, or if the transfer or assignment of any such asset or such claim or right or benefit arising thereunder was ineffective, adversely affected the rights of the transferor thereunder or was in violation of any applicable law, the party retaining any asset that otherwise would have been transferred shall hold such asset in trust for the use and benefit of the party entitled thereto and retain such liability for the account of the party by whom such liability is to be assumed, and take such other action in order to place such party, insofar",
+                "In addition, Victoria\u2019s Secret also grants and receives licenses under certain intellectual property in connection with the Separation and Distribution Agreement, which generally provides Victoria\u2019s Secret and Bath & Body Works the freedom to continue operating their respective businesses following the Distribution, including as follows: \u25cf Victoria\u2019s Secret grants Bath & Body Works a non-exclusive, worldwide, perpetual, irrevocable, fully paid-up and royalty-free license to certain intellectual property transferred to Victoria\u2019s Secret in connection with the Separation but used by Bath & Body Works in its business as of the Distribution in order for Bath & Body Works to continue operating it",
+                "In addition, the Separation and Distribution Agreement governs the treatment of indemnification, insurance and litigation responsibility and management.",
+                "Generally, the Separation and Distribution Agreement provides for uncapped cross-indemnities principally designed to place financial responsibility for the obligations and liabilities of the Spin Business with Victoria\u2019s Secret and financial responsibility for the obligations and liabilities of Bath & Body Works\u2019 retained businesses with Bath & Body Works.",
+                "The Separation and Distribution Agreement also establishes procedures for handling claims subject to indemnification and related matters.",
+                "Tax Matters Agreement The Tax Matters Agreement governs the parties\u2019 respective rights, responsibilities and obligations with respect to taxes, including taxes arising in the ordinary course of business, and taxes, if any, incurred as a result of the failure of the Distribution (and certain related transactions) to qualify for tax-free treatment for U.S. federal income tax purposes.",
+                "In general, the Tax Matters Agreement governs the rights and obligations that Victoria\u2019s Secret and Bath & Body Works have after the Separation with respect to taxes for both pre- and post-closing periods.",
+                "Under the Tax Matters Agreement, Bath & Body Works is generally responsible for all of Victoria\u2019s Secret\u2019s pre-closing taxes that are reported on combined tax returns with Bath & Body Works or any of its affiliates, all of Victoria\u2019s Secret\u2019s pre-closing income taxes that are reported on tax returns that include only Victoria\u2019s Secret and/or Victoria\u2019s Secret subsidiaries (\u201cseparate tax returns\u201d) for taxable years that end before the Separation and all of Victoria\u2019s Secret pre-closing non-income taxes that are reported on separate tax returns.",
+                "In the Tax Matters Agreement, Victoria\u2019s Secret also agreed to certain covenants that contain restrictions intended to preserve the tax-free treatment of the Distribution.",
+                "Victoria\u2019s Secret will be barred from taking any action, or failing to take any action, where such action or failure to act adversely affects or could reasonably be expected to adversely affect the tax-free treatment of the Distribution, for all relevant time periods.",
+                "In addition, these covenants will include specific restrictions on Victoria\u2019s Secret: \u25cf Discontinuing the active conduct of Victoria\u2019s Secret\u2019s trade or business; \u25cf Issuance or sale of stock or other securities (including securities convertible into Victoria\u2019s Secret stock but excluding certain compensatory arrangements); \u25cf Amending Victoria\u2019s Secret\u2019s certificate of incorporation (or other organizational documents) or take any other action, whether through a stockholder vote or otherwise, affecting the voting rights of Victoria\u2019s Secret\u2019s common stock; and \u25cf Entering into certain corporate transactions that could jeopardize the tax-free treatment of the Distribution.",
+                "Victoria\u2019s Secret generally agreed to indemnify Bath & Body Works against any and all tax-related liabilities incurred by them relating to the Distribution to the extent caused by any action undertaken by Victoria\u2019s Secret.",
+                "The transition services include various services or functions, many of which currently use a shared technology platform, including human resources, payroll, certain logistics functions and information technology services, generally for a period of up to two years following the Distribution for all such services other than information technology services, which will be provided for a period of up to three years following the Distribution, but may be extended for a maximum of two additional one-year periods subject to increased administrative charges.",
+                "VS to L Brands Transition Services Agreement The VS to L Brands Transition Services Agreement sets forth the terms on which Victoria\u2019s Secret provides to Bath & Body Works, on a transitional basis, certain services or functions transferred to Victoria\u2019s Secret in connection with the Separation that the companies have historically shared.",
+                "The transition services include various services or functions, including information technology, certain logistics functions, customer marketing and customer call center services, generally for a period of up to two years following the Distribution for all such services other than information technology and internal audit services, which will be provided for a period of up to three years following the Distribution, but, in the case of information technology services, may be extended for a maximum of two additional one-year periods subject to increased administrative charges.",
+                "The Employee Matters Agreement sets forth general principles relating to employee matters in connection with the Separation, such as the assignment of employees, the assumption and retention of liabilities and related assets, expense reimbursements, workers\u2019 compensation, leaves of absence, the provision of comparable benefits, employee service credit, the sharing of employee information and duplication or acceleration of benefits.",
+                "The Employee Matters Agreement generally allocates liabilities and responsibilities relating to employment, compensation and benefits-related matters, with (i) Bath & Body Works generally retaining liabilities (both pre- and post-Distribution) and responsibilities with respect to (a) Bath & Body Works employees and participants who will remain with (or who will otherwise transfer to) Bath & Body Works and former employees who were last actively employed by Bath & Body Works primarily in its business and (b) benefit plans and programs sponsored by Bath & Body Works and (ii) Victoria\u2019s Secret generally assuming liabilities (both pre- and post-Distribution) and responsibilities with respect to ",
+                "The Employee Matters Agreement provides that, following the Distribution, Victoria\u2019s Secret active employees generally will no longer participate in benefit plans sponsored or maintained by Bath & Body Works and will commence participation in Victoria\u2019s Secret benefit plans, subject to the terms of the L Brands to VS Transition Services Agreement.",
+                "In addition, during the 24-month period following the Separation (or, for employees providing transition services under the L Brands to VS Transition Services Agreement or the VS to L Brands Transition Services Agreement, as applicable, through the date on which the applicable transition service period ends, if later), each of Bath & Body Works and Victoria\u2019s Secret will be subject to mutual nonsolicit and no-hire restrictions, subject to certain exceptions set forth in the Employee Matters Agreement.",
+                "Effective on or prior to the Distribution, except as otherwise expressly provided in the Employee Matters Agreement, the L Brands to VS Transition Services Agreement or otherwise agreed between Bath & Body Works and Victoria\u2019s Secret, to the extent not already employed by Victoria\u2019s Secret or one of its applicable subsidiaries, the employment of each Victoria\u2019s Secret employee has been transferred to Victoria\u2019s Secret or one of its applicable subsidiaries, and Victoria\u2019s Secret or one of its subsidiaries will generally assume responsibility for any individual employment, retention, severance or similar agreements applicable to such Victoria\u2019s Secret employee.",
+                "Any employees who transfer to Victoria\u2019s Secret following the Distribution Date (including in connection with any transition services) will be deemed a Victoria\u2019s Secret employee as of the date of such transfer, and any employees who transfer from Victoria\u2019s Secret to Bath & Body Works following the Distribution (including in connection with any transition services) will be deemed a Bath & Body Works employee as of the date of such transfer.",
+                "Specifically, in connection with the Separation, (i) outstanding Bath & Body Works\u2019 equity awards held by individuals who will continue to be employed by or provide services to Bath & Body Works\u2019 as well as former Victoria\u2019s Secret employees will be equitably adjusted to reflect the difference in the value of Bath & Body Works\u2019 common stock before and after the Distribution in a manner that is intended to preserve the overall intrinsic value of the awards by taking into account the relative value of Bath & Body Works\u2019 common stock before and after the Distribution, and (ii) outstanding Bath & Body Works\u2019 equity awards held by individuals who are then-currently employed by or otherwise provid",
+                "In addition, any Bath & Body Works\u2019 equity awards held by employees who are intended to transfer to Victoria\u2019s Secret following the Distribution Date (including in connection with any transition services) will be treated in the same manner as other Bath & Body Works\u2019 employees on the Distribution Date, as described above.",
+                "Upon the transfer of their employment to Victoria\u2019s Secret following the Distribution Date, Victoria\u2019s Secret will be required to grant such employees Victoria\u2019s Secret equity awards to replace any Bath & Body Works\u2019 equity awards forfeited by such employees in connection with the transfer of their employment.",
+                "Any Victoria\u2019s Secret equity awards held by employees who are intended to transfer to Bath & Body Works following the Distribution Date (including in connection with any transition services) will be forfeited.",
+                "Upon the transfer of their employment to Bath & Body Works following the Distribution Date, Bath & Body Works will be required to grant such employees Bath & Body Works equity awards to replace any Victoria\u2019s Secret equity awards forfeited by such employees in connection with the transfer of their employment.",
+                "The Employee Matters Agreement also provides that (i) the Distribution does not constitute a change in control under Bath & Body Works\u2019 or Victoria\u2019s Secret\u2019s plans, programs, agreements or arrangements and (ii) the Distribution and the assignment, transfer or continuation of the employment of employees with another entity will not constitute a severance event under applicable plans, programs, agreements or arrangements.",
+                "Domestic Transportation Services Agreement The Domestic Transportation Services Agreement provides that Bath & Body Works\u2019 subsidiary will continue to provide transportation services for certain personal care and apparel merchandise of the Spin Business in the United States and Canada for an initial term of three years following the Distribution, which term will thereafter continuously renew unless and until Victoria\u2019s Secret or Bath & Body Works\u2019 subsidiary elect to terminate the arrangement upon 18 or 36 months\u2019 prior written notice, respectively.",
+                "Other Agreements Victoria\u2019s Secret also entered into certain other commercial arrangements with Bath & Body Works in connection with the Separation.",
+                "These commercial arrangements include a campus security and emergency operations services agreement pursuant to which Victoria\u2019s Secret or a subsidiary thereof continues to provide campus security and emergency operations services for Bath & Body Works for an initial term of three years following the Distribution, which term will thereafter continuously renew unless and until Victoria\u2019s Secret or Bath & Body Works elect to terminate the arrangement upon 12 months\u2019 prior notice.",
+                "Victoria\u2019s Secret and Bath & Body Works also entered into an agreement pursuant to which Bath & Body Works leases to Victoria\u2019s Secret a portion of one of Bath & Body Works\u2019 distribution centers and an agreement pursuant to which Bath & Body Works grants Victoria\u2019s Secret a limited, non-exclusive, royalty-bearing license to use certain Bath & Body Works formulas relating to certain candle bases in certain Victoria\u2019s Secret candle products for up to two years following the Distribution.",
+                "The ABL Facility was undrawn at the Separation.",
+                "As of July 3, 2021, on an as adjusted basis to give effect to (i) the Separation and (ii) the establishment of the ABL Facility, Bath & Body Works estimates that it would have had a borrowing base of approximately $528 million and availability under the ABL Facility of $509 million, after considering letters of credit of $19 million.",
+                "On the Distribution Date, Bath & Body Works completed the previously-announced separation of Victoria\u2019s Secret.",
+                "Eastern Time on the Distribution Date, the common stock of Victoria\u2019s Secret was distributed, on a pro rata basis, to Bath & Body Works\u2019 stockholders of record as of the close of business on the Record Date.",
+                "On the Distribution Date, each of the stockholders of Bath & Body Works received one share of Victoria\u2019s Secret common stock for every three shares of Bath & Body Works\u2019 common stock held by such stockholder on the Record Date.",
+                "Fractional shares of Victoria\u2019s Secret common stock were not delivered in the Distribution.",
+                "The Separation was completed pursuant to the Separation and Distribution Agreement.",
+                "The description of the Separation included under Item 1.01 of this Current Report on Form 8-K and the Separation and Distribution Agreement attached as Exhibit 2.1 to this Current Report on Form 8-K are incorporated by reference in this Item 2.01.",
+                "(b) a cash bonus in the amount of $2,000,000, subject to the consummation of the separation of Victoria\u2019s Secret & Co. from Bath & Body Works; and (c) to the extent Mr.",
+                "Eastern Time on the Distribution Date (the \u201cCompany Name Change\u201d).",
+                "New NYSE Ticker Symbol and CUSIP Effective at the open of business on August 3, 2021, Bath & Body Works\u2019 shares of common stock, par value $0.50 per share, began trading on the New York Stock Exchange under the new ticker symbol \u201cBBWI\u201d and the new CUSIP number \u201c070830104.\u201d Item 8.01.",
+                "On August 3, 2021, Bath & Body Works issued a press release announcing the completion of the Separation.",
+                "Description 2.1 Separation and Distribution Agreement between L Brands, Inc. and Victoria\u2019s Secret & Co., dated August 2, 2021. 3.1 Certificate of Amendment of the Amended and Restated Certificate of Incorporation of L Brands, Inc. 3.2 Amended and Restated Bylaws of Bath & Body Works, Inc., adopted as of August 2, 2021. 10.1 L Brands to VS Transition Services Agreement between L Brands, Inc. and Victoria\u2019s Secret & Co., dated August 2, 2021. 10.2 VS to L Brands Transition Services Agreement between L Brands, Inc. and Victoria\u2019s Secret & Co., dated August 2, 2021. 10.3 Tax Matters Agreement between L Brands, Inc. and Victoria\u2019s Secret & Co., dated August 2, 2021. 10.4 Employee Matters Agreeme"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "SKYD",
+      "last": "2025-08-06",
+      "first": "2025-08-07",
+      "ciks": [
+        "0000813828",
+        "0002041610"
+      ],
+      "window": [
+        "2025-07-25",
+        "2025-08-15"
+      ],
+      "companies": [
+        {
+          "cik": "0000813828",
+          "sec_name": "Paramount Global",
+          "former_names": [
+            "ViacomCBS Inc. (to 2022-02-15)",
+            "CBS CORP (to 2019-12-04)",
+            "VIACOM INC (to 2006-01-05)"
+          ],
+          "filed_near_the_join": [
+            "2025-07-25 8-K 0001193125-25-165497 items 5.04,7.01,9.01",
+            "2025-07-31 8-K 0001193125-25-170521 items 2.02,9.01",
+            "2025-08-07 25-NSE 0001354457-25-000781 items ",
+            "2025-08-07 8-K 0001193125-25-175027 items 1.01,1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01"
+          ],
+          "read": [
+            {
+              "filed": "2025-07-25",
+              "form": "8-K",
+              "accession": "0001193125-25-165497",
+              "items": "5.04,7.01,9.01",
+              "sentences": [
+                "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): July 25, 2025 Paramount Global (Exact Name of Registrant as Specified in its Charter) Delaware 001-09553 04-2949533 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 1515 Broadway New York , New York 10036 (Address of Principal Executive Offices) (Zip Code) Registrant\u2019s telephone number, including area code: (212) 258-6000 Not Applicable (Former name or former address if changed since last report) Check the appropriate ",
+                "During the blackout period, participants and beneficiaries in the Plan will be unable to: (1) invest in the Funds or diversify the portion of their Plan account invested in the Funds; and (2) obtain a loan, withdrawal or distribution from the Plan with respect to any portion of the participant\u2019s account invested in the Funds."
+              ]
+            },
+            {
+              "filed": "2025-07-31",
+              "form": "8-K",
+              "accession": "0001193125-25-170521",
+              "items": "2.02,9.01",
+              "sentences": [
+                "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): July 31, 2025 Paramount Global (Exact name of registrant as specified in its charter) Delaware 001-09553 04-2949533 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification Number) 1515 Broadway New York , New York 10036 (Address of principal executive offices) (Zip Code) Registrant\u2019s telephone number, including area code: (212) 258-6000 Not Applicable (Former name or former address, if changed since last report) Check the appropri"
+              ]
+            },
+            {
+              "filed": "2025-08-07",
+              "form": "8-K",
+              "accession": "0001193125-25-175027",
+              "items": "1.01,1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",
+              "sentences": [
+                "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): August 7, 2025 Paramount Global (Exact name of registrant as specified in its charter) Delaware 001-09553 04-2949533 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification Number) 1515 Broadway New York , New York 10036 (Address of principal executive offices) (Zip Code) Registrant\u2019s telephone number, including area code: (212) 258-6000 Not Applicable (Former name or former address, if changed since last report) Check the appropr",
+                "At the Pre-Closing Paramount Merger Effective Time (as defined in the Transaction Agreement), by virtue of the Pre-Closing Paramount Merger and without any action on the part of Paramount, Paramount Skydance Corporation, Paramount Merger Sub or the holders of any shares of Paramount Class A common stock, par value $0.001 per share (\u201c Paramount Class A Common Stock \u201d and each, a \u201c Paramount Class A Share \u201d) or shares of Paramount Class B common stock, par value $0.001 per share (\u201c Paramount Class B Common Stock \u201d and each, a \u201c Paramount Class B Share \u201d) (the Paramount Class B Common Stock together with Paramount Class A Common Stock, \u201c Paramount Common Stock \u201d, and the Paramount Class B Share",
+                "At the New Paramount Merger Effective Time (as defined in the Transaction Agreement) by virtue of the New Paramount Merger and without any action on the part of Paramount, Paramount Skydance Corporation, Paramount Merger Sub II or the holders of any shares of New Paramount Class A Common Stock or shares of New Paramount Class B Common Stock: \u2022 each New Paramount Share that was held directly or indirectly by Skydance or any wholly owned subsidiary of Skydance (collectively, the \u201c New Paramount Merger Cancelled Shares \u201d and, together with the Pre-Closing Paramount Merger Cancelled Shares, the \u201c Cancelled Shares \u201d) was cancelled and ceased to exist for no consideration; \u2022 each New Paramount Cla",
+                "As a result, the elections made by holders of New Paramount Class B Common Shares for the Class B Cash Consideration were subject to a proration mechanism pursuant to the Transaction Agreement, such that only 285,889,212 shares of New Paramount Class B Common Shares that elected to receive the Class B Cash Consideration were converted at the New Paramount Merger Effective Time into the right to receive the Class B Cash Consideration and the balance received Class B Stock Consideration and remained issued and outstanding as shares of New Paramount Class B Common Stock following the Transactions as a result.",
+                "In connection with the Transactions, at the Pre-Closing Paramount Merger Effective Time (i) each stock option to purchase shares of Paramount Class B Common Stock (a \u201c Paramount Option \u201d) that was outstanding and unexercised immediately prior to the Pre-Closing Paramount Merger Effective Time was assumed by Paramount Skydance Corporation and converted into a stock option to purchase an equivalent number of shares of New Paramount Class B Common Stock, with an exercise price per share of New Paramount Class B Common Stock equal to the exercise price per share of such Paramount Option immediately prior to the Pre-Closing Paramount Merger Effective Time, with such converted option having the sa",
+                "At the effective time of the Skydance Merger (the \u201c Skydance Merger Effective Time \u201d and, together with the Pre-Closing Paramount Merger Effective Time and the New Paramount Merger Effective Time, the \u201c Merger Effective Times \u201d), by virtue of the Skydance Merger and without any action on the part of Paramount Skydance Corporation, Skydance, Skydance Merger Sub or the holders of any Skydance Membership Units (as defined below), each outstanding membership unit of Skydance (the \u201c Skydance Membership Units \u201d) (other than any Skydance Membership Unit that was held, directly or indirectly, by Paramount Skydance Corporation or Skydance) was converted into the right to receive the applicable portio",
+                "In addition, at the Skydance Merger Effective Time, each award of \u201c Phantom Units \u201d (as defined in the Skydance 2019 Phantom Unit Plan, as amended from time to time) and each award of phantom units issued under the phantom unit plan adopted by Skydance Sports, LLC, in each case, that was outstanding immediately prior to the Skydance Merger Effective Time was cancelled and terminated and converted into the right to receive the applicable portion of the Skydance Merger Consideration (as defined in the Transaction Agreement) as set forth in the allocation statement described above, less applicable withholding taxes.",
+                "Accordingly, on August 6, 2025, Paramount notified Nasdaq of its intent to remove its securities from listing on the Nasdaq and requested that Nasdaq file with the SEC an application on Form 25 (the \u201c Form 25 \u201d) for Paramount to report the delisting of its securities from Nasdaq."
+              ]
+            }
+          ]
+        },
+        {
+          "cik": "0002041610",
+          "sec_name": "Skydance Corp",
+          "former_names": [
+            "Paramount Skydance Corp (to 2026-10-06)",
+            "New Pluto Global, Inc. (to 2025-08-01)"
+          ],
+          "filed_near_the_join": [
+            "2025-08-07 8-K12B 0001193125-25-175046 items 1.01,1.02,2.01,2.03,3.01,3.02,3.03,5.01,5.02,5.03,5.05,7.01,9.01"
+          ],
+          "read": [
+            {
+              "filed": "2025-08-07",
+              "form": "8-K12B",
+              "accession": "0001193125-25-175046",
+              "items": "1.01,1.02,2.01,2.03,3.01,3.02,3.03,5.01,5.02,5.03,5.05,7.01,9.01",
+              "sentences": [
+                "(Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class",
+                "Following the Closing, each share of Paramount Class A Common Stock and Paramount Class B Common Stock (each as defined below) has been converted into cash or Class B Common Stock, other than the shares of Paramount Class A Common Stock held by NAI and its subsidiaries, which have been converted into shares of Class A common stock, par value $0.001 per share, of Paramount Skydance Corporation (\u201c Class A Common Stock \u201d and together with the Class B Common Stock, the \u201c Common Stock \u201d).",
+                "As a result of the Transactions, (i) NAI and its subsidiaries directly hold 100% of the shares of Class A Common Stock (which will not be listed for trading on any stock exchange) and (ii) shares of Class B Common Stock will trade on the Nasdaq Stock Market LLC (\u201c Nasdaq \u201d) under the ticker symbol \u201cPSKY\u201d.",
+                "On August 6, 2025, at the effective time of the Pre-Closing Paramount Merger (the \u201c Pre-Closing Paramount Merger Effective Time \u201d), (i) each issued and outstanding share of Class A common stock, par value $0.001 per share, of Paramount (the \u201c Paramount Class A Common Stock \u201d), other than any Pre-Closing Paramount Merger Cancelled Shares (as defined below), was converted into the right to receive one (1) share of Class A Common Stock, (ii) each issued and outstanding share of Class B common stock, par value $0.001 per share, of Paramount (\u201c Paramount Class B Common Stock \u201d and, together with the Paramount Class A Common Stock, the \u201c Paramount Common Stock \u201d), other than any Pre-Closing Paramo",
+                "(iii) each issued and outstanding share of Class A Common Stock (x) that was not held by a Specified Stockholder and was not a Cancelled Share and (y) with respect to which a cash election was properly made and not revoked by the holder thereof prior to the New Paramount Merger Effective Time in accordance with the requirements set forth in the Transaction Agreement, was converted into the right to receive $23.00 per share in cash, without interest (the \u201c Class A Cash Consideration \u201d);",
+                "(iv) each issued and outstanding share of Class A Common Stock (x) that was not held by a Specified Stockholder and was not a Cancelled Share and (y) with respect to which (A) a stock election was properly made and not revoked by the holder thereof prior to the New Paramount Merger Effective Time in accordance with the requirements set forth in the Transaction Agreement or (B) neither a cash or stock election was made by the holder thereof, was converted into the right to receive 1.5333 shares of Class B Common Stock (the \u201c Class A Stock Consideration \u201d);",
+                "(vi) each issued and outstanding share of Class B Common Stock (x) that was not held by a Specified Stockholder or a PIPE Equity Investor and was not a Cancelled Share and (y) with respect to which a cash election was properly made and not revoked by the holder thereof prior to the New Paramount Merger Effective Time in accordance with the requirements set forth in the Transaction Agreement, subject to proration in accordance with the Transaction Agreement, was converted into the right to receive $15.00 per share in cash, without interest (the \u201c Class B Cash Consideration \u201d); and (vii) each issued and outstanding share of Class B Common Stock (x) that was not held by a Specified Stockholder ",
+                "As a result, the elections made by holders of Paramount Class B Common Stock for the Class B Cash Consideration were subject to a proration mechanism pursuant to the Transaction Agreement, such that only 285,889,212 shares of Class B Common Stock that elected to receive the Class B Cash Consideration (or approximately 0.60925910 multiplied by the number of shares of Class B Common Stock for which a cash election was properly made as calculated in accordance with the Transaction Agreement) were converted at the New Paramount Merger Effective Time into the right to receive the Class B Cash Consideration and the balance received Class B Stock Consideration and remained issued and outstanding as",
+                "In connection with the Transactions, at the Pre-Closing Paramount Merger Effective Time (i) each stock option to purchase shares of Paramount Class B Common Stock (a \u201c Paramount Option \u201d) that was outstanding and unexercised immediately prior to the Pre-Closing Paramount Merger Effective Time was assumed by Paramount Skydance Corporation and converted into a stock option to purchase an equivalent number of shares of Class B Common Stock, with an exercise price per share of Class B Common Stock equal to the exercise price per share of such Paramount Option immediately prior to the Pre-Closing Paramount Merger Effective Time, with such converted option having the same terms (including vesting ",
+                "At the effective time of the Skydance Merger (the \u201c Skydance Merger Effective Time \u201d), each outstanding membership unit of Skydance (the \u201c Skydance Membership Units \u201d) (other than any Skydance Membership Unit that was held, directly or indirectly, by Paramount Skydance Corporation or Skydance) was converted into the right to receive the applicable portion, as determined in accordance with Skydance\u2019s limited liability company agreement and set forth in the allocation statement delivered by Skydance to Paramount prior to the Closing, of 313,822,776 (after reduction in connection with certain tax withholding requirements) shares of Class B Common Stock.",
+                "In addition, at the Skydance Merger Effective Time, each award of \u201cPhantom Units\u201d (as defined in the Skydance 2019 Phantom Unit Plan, as amended from time to time) and each award of phantom units issued under the phantom unit plan adopted by Skydance Sports, LLC, in each case, that was outstanding immediately prior to the Skydance Merger Effective Time was cancelled and terminated and converted into the right to receive the applicable portion of the Skydance Merger Consideration (as defined in the Transaction Agreement) as set forth in the allocation statement described above, less applicable withholding taxes.",
+                "Accordingly, on August 6, 2025, Paramount notified Nasdaq of its intent to remove its securities from listing on the Nasdaq and requested that Nasdaq file with the SEC an application on Form 25 for Paramount to report the delisting of its securities from Nasdaq (the \u201c Form 25 \u201d).",
+                "Lansing spent almost 30 years in the motion picture business, playing a key role in the production, marketing, and distribution of more than 200 films, including Academy Award winners Forrest Gump , Braveheart , and Titanic .",
+                "In the event that a change in control of the Company (as defined in the 2025 Plan) occurs and outstanding awards are not assumed, substituted, converted or replaced with awards of substantially the same value as, and vesting terms that are no less favorable than those applicable to, the underlying awards as of immediately prior to the change in control, and provided the participant has not had a termination of service, such awards will become fully vested, exercisable and/or payable (as applicable) immediately prior to the change in control, with performance goals deemed attained at such level(s) as provided in the applicable award agreement, and each such award will terminate upon the chang"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "CXT",
+      "last": "2023-04-03",
+      "first": "2023-04-04",
+      "ciks": [
+        "0000025445"
+      ],
+      "window": [
+        "2023-03-22",
+        "2023-04-12"
+      ],
+      "companies": [
+        {
+          "cik": "0000025445",
+          "sec_name": "Crane NXT, Co.",
+          "former_names": [
+            "Crane Holdings, Co. (to 2023-03-20)",
+            "CRANE CO /DE/ (to 2022-05-27)"
+          ],
+          "filed_near_the_join": [
+            "2023-04-03 8-K 0001193125-23-089723 items 1.01,1.02,2.01,2.03,3.03,5.02,5.03,8.01,9.01",
+            "2023-04-04 8-K 0001193125-23-090929 items 1.02"
+          ],
+          "read": [
+            {
+              "filed": "2023-04-03",
+              "form": "8-K",
+              "accession": "0001193125-23-089723",
+              "items": "1.01,1.02,2.01,2.03,3.03,5.02,5.03,8.01,9.01",
+              "sentences": [
+                "Employer Identification No.) 950 Winter Street 4 th Floor Waltham , MA 02451 (Address of Principal Executive Offices) (Zip Code) Registrant\u2019s telephone number, including area code: 610 - 430-2510 Crane Holdings, Co. 100 First Stamford Place Stamford , CT 06902 (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communica",
+                "The definitive agreements were entered into in connection with Crane NXT\u2019s previously announced plan to separate into two independent, publicly-traded companies, in a transaction in which Crane NXT will retain its Payment & Merchandising Technologies segment and spin-off its Aerospace & Electronics, Process Flow Technologies and Engineered Materials segments to Crane NXT\u2019s stockholders (the \u201cSpin-Off\u201d).",
+                "The definitive agreements entered into between Crane NXT and Crane Company in connection with the Spin-Off set forth the terms and conditions of the Spin-Off and provide a framework for Crane NXT\u2019s relationship with Crane Company following the Spin-Off, including the allocation between Crane NXT and Crane Company of Crane NXT\u2019s and Crane Company\u2019s assets, liabilities and obligations attributable to periods prior to, at and after the Spin-Off.",
+                "These agreements include the Separation and Distribution Agreement (as described below), which contains certain key provisions related to the Spin-Off, as well as a Transition Services Agreement, a Tax Matters Agreement, an Employee Matters Agreement and an Intellectual Property Matters Agreement (each, as described below) (collectively, the \u201cSeparation Agreements\u201d).",
+                "Separation and Distribution Agreement On April 3, 2023, Crane NXT and Crane Company entered into a Separation and Distribution Agreement that sets forth, among other things, the agreements between Crane NXT and Crane Company regarding the principal transactions necessary to effect the Spin-Off.",
+                "It also sets forth other agreements that govern certain aspects of Crane NXT\u2019s ongoing relationship with Crane Company after the completion of the Spin-Off.",
+                "A summary of certain important terms and conditions of the Separation and Distribution Agreement can be found in the section entitled \u201cCertain Relationships and Related Party Transactions\u2014Agreements with Crane Holdings, Co. / Crane NXT, Co.\u2014The Separation and Distribution Agreement\u201d in Crane Company\u2019s Information Statement (the \u201cInformation Statement\u201d), which is included as Exhibit 99.1 to Crane NXT\u2019s Current Report on Form 8-K that was filed with the U.S.",
+                "The foregoing description of the Separation and Distribution Agreement does not purport to be complete and is subject to, and qualified in its entirety by, the full text of the Separation and Distribution Agreement, a copy of which is filed as Exhibit 2.1 hereto and is incorporated into this Item 1.01 by reference.",
+                "The Transition Services Agreement was negotiated in the context of a parent-subsidiary relationship and in the context of the Spin-Off.",
+                "Tax Matters Agreement On April 3, 2023, Crane NXT and Crane Company entered into a Tax Matters Agreement which, among other things, governs Crane NXT\u2019s and Crane Company\u2019s respective rights, responsibilities and obligations after the Spin-Off with respect to tax liabilities and benefits (including any taxes imposed that are attributable to the failure of the Distribution (as defined below) and certain related transactions to qualify as a transaction that is tax-free for U.S. federal income tax purposes), tax attributes, the preparation and filing of tax returns, the control of audits and other tax proceedings 1 and other matters regarding taxes.",
+                "Employee Matters Agreement On April 3, 2023, Crane NXT and Crane Company entered into an Employee Matters Agreement which, among other things, governs Crane NXT\u2019s, Crane Company\u2019s and their respective subsidiaries\u2019 rights, responsibilities and obligations after the Spin-Off with respect to the following matters: (i) employees and former employees (and their respective dependents and beneficiaries) who are or were employed with Crane NXT, Crane Company or their respective subsidiaries, (ii) the allocation of assets and liabilities generally relating to employees, employment or service-related matters and employee benefit plans, (iii) employee compensation plans and director compensation plans",
+                "Immediately prior to the consummation of the Spin-Off, Crane Company was a wholly-owned subsidiary of Crane NXT.",
+                "New York City time on April 3, 2023 (the \u201cDistribution Date\u201d), Crane NXT completed the Spin-Off through a pro rata distribution to holders of record of Crane NXT\u2019s common stock, par value $1.00 per share (\u201cCrane NXT Common Stock\u201d), as of 5:00 p.m.",
+                "New York City time on March 23, 2023 (the \u201cRecord Date\u201d), of one share of Crane Company\u2019s common stock, par value $1.00 per share (\u201cCrane Company Common Stock\u201d), for every one share of Crane NXT Common Stock held by such Crane NXT stockholders as of the Record Date (the \u201cDistribution\u201d).",
+                "Crane Company is now an independent public company and expects that Crane Company Common Stock will commence trading \u201cregular way\u201d under the symbol \u201cCR\u201d on the New York Stock Exchange (the \u201cNYSE\u201d) on April 4, 2023, which is the next trading day following the Distribution Date.",
+                "Immediately following the Spin-Off, Crane NXT completed the Name Change, and Crane NXT expects that, on April 4, 2023, Crane NXT Common Stock will cease trading under the ticker symbol \u201cCR\u201d and will commence trading under its new symbol \u201cCXT\u201d on the NYSE on April 4, 2023, which is the next trading day following the Distribution Date.",
+                "Crane NXT did not issue fractional shares of Crane Company Common Stock in connection with the Distribution.",
+                "Following the Spin-Off, Crane NXT does not beneficially own any shares of Crane Company Common Stock and will no longer consolidate Crane Company within Crane NXT\u2019s financial results.",
+                "Crane NXT also used the proceeds from the Term Loan to pay fees and expenses incurred in connection with transactions related to the Spin-Off and, to the extent of any remaining proceeds after the foregoing application, for general corporate purposes of Crane NXT. 3 The description of the Credit Agreement is set forth under Item 1.01 in Crane NXT\u2019s Current Report on Form 8-K filed with the SEC on March 20, 2023 (the \u201cPrior Financing 8-K\u201d), which description is incorporated into this Item 2.03 by reference.",
+                "Resignation and Appointment of Directors Effective as of the consummation of the Spin-Off on April 3, 2023, each of Martin R.",
+                "Effective as of the consummation of the Spin-Off on April 3, 2023, each of Aaron W.",
+                "Effective as of the consummation of the Spin-Off on April 3, 2023, the Crane NXT Board consists of John S.",
+                "Stroup serving as the chairman of the Crane NXT Board. 4 Also, effective as of the consummation of the Spin-Off on April 3, 2023: \u2022 William Grogan was appointed as an additional member of the audit committee of the Crane NXT Board (the \u201cAudit Committee\u201d).",
+                "Effective as of the consummation of the Spin-Off on April 3, 2023, the Audit Committee consists of John S.",
+                "Effective as of the consummation of the Spin-Off on April 3, 2023, the Compensation Committee consists of Ellen McClain, James L.",
+                "Effective as of the consummation of the Spin-Off on April 3, 2023, the Nominating Committee consists of Cristen Kogl, Michael Dinkins, Ellen McClain and James L.",
+                "Effective as of the consummation of the Spin-Off on April 3, 2023, the Executive Committee consists of John S.",
+                "Resignation and Appointment of Certain Executive Officers Effective upon the consummation of the Spin-Off, the following individuals resigned as executive officers of Crane NXT: Name Position Max H.",
+                "D\u2019Iorio Executive Vice President, General Counsel and Secretary Alejandro Alcala Executive Vice President As of the consummation of the Spin-Off, the following individuals serve in the positions noted below at Crane NXT: Name Position Aaron W.",
+                "Cristiano previously entered into offer letters with Crane NXT, as described in the Prior Officer 8-Ks, and no changes are being made to their compensatory arrangements as a result of the Spin-Off.",
+                "Certain Compensatory Plans As described in the Employee Matters Agreement, certain compensatory plans in which Crane NXT\u2019s named executive officers participate were assigned to Crane Company in connection with the Spin-Off.",
+                "As provided in the Employee Matters Agreement, Crane NXT has replaced those plans with substantially similar plans, effective as of the Spin-Off, entitled the Crane NXT Benefit Equalization Plan and the Crane NXT, Co.",
+                "Certificate of Amendment to the Certificate of Incorporation On April 3, 2023, Crane NXT filed a Certificate of Amendment (the \u201cCertificate of Amendment\u201d) to Crane NXT\u2019s Amended and Restated Certificate of Incorporation (the \u201cCertificate of Incorporation\u201d) with the Secretary of State of the State of Delaware, which became effective as of immediately following the consummation of the Spin-Off, pursuant to which Crane NXT changed its name from \u201cCrane Holdings, Co.\u201d to \u201cCrane NXT, Co.\u201d (the \u201cName Change\u201d).",
+                "The foregoing description of the Certificate of Amendment and Certificate of Incorporation does not purport to be complete and is subject to, and qualified in its entirety by, the full text of the Certificate of Amendment and Certificate of Incorporation, copies of which are filed as Exhibits 3.1 and 3.2, respectively, hereto and are incorporated into this Item 5.03 by reference. 6 Amended and Restated By-laws In addition, on April 3, 2023, the by-laws of Crane NXT were amended and restated (the \u201cAmended and Restated By-laws\u201d), effective as of the Spin-Off.",
+                "Item 8.01 Other Events Press Releases On March 28, 2023, Crane NXT issued a press release announcing, among other things, the board of directors and executive leadership team of Crane Company following the Spin-Off (the \u201cCrane Company Leadership Press Release\u201d).",
+                "On March 28, 2023, Crane NXT issued a press release announcing, among other things, the board of directors and executive leadership team of Crane NXT following the Spin-Off (the \u201cCrane NXT Leadership Press Release\u201d).",
+                "A copy of Crane NXT Leadership Press Release is attached as Exhibit 99.2 hereto and is incorporated into this Item 8.01 by reference. 7 On April 3, 2023, Crane NXT issued a press release (the \u201cSpin-Off Press Release\u201d) announcing, among other things, the consummation of the Spin-Off.",
+                "A copy of the Spin-Off Press Release is attached as Exhibit 99.3 hereto and is incorporated into this Item 8.01 by reference.",
+                "Receipt of Dividend On April 3, 2023, prior to the consummation of the Spin-Off, Crane Company paid a dividend to Crane NXT in the amount of $275 million.",
+                "Due to Crane Company\u2019s larger operations, greater tangible assets, greater fair value and greater net sales, in each case, relative to Crane NXT, Co., among other factors, Crane Company will be treated as the \u201caccounting spinnor\u201d and therefore will be the \u201caccounting successor\u201d to Crane Holdings, Co. for accounting purposes, notwithstanding the legal form of the Spin-Off.",
+                "Therefore, following the Spin-Off, the historical consolidated financial statements of Crane Company will reflect the historical consolidated financial statements of Crane Holdings, Co., and Crane NXT, Co.\u2019s historical financial statements are comprised solely of combined carve-out financial statements representing only those operations, assets, liabilities and equity of Crane NXT, Co., on a stand-alone basis derived from the consolidated financial statements and accounting records of Crane Holdings, Co.",
+                "Description 2.1 Separation and Distribution Agreement, dated as of April 3, 2023, by and between Crane Holdings, Co. and Crane Company* 3.1 Certificate of Amendment to the Certificate of Incorporation of Crane NXT, Co., dated as of April 3, 2023 3.2 Amended and Restated Certificate of Incorporation of Crane NXT, Co., dated as of May 16, 2022 3.3 Amended and Restated By-laws of Crane NXT, Co., dated as of April 3, 2023 10.1 Transition Services Agreement, dated as of April 3, 2023, by and between Crane Holdings, Co. and Crane Company* 10.2 Tax Matters Agreement, dated as of April 3, 2023, by and between Crane Holdings, Co. and Crane Company 10.3 Employee Matters Agreement, dated as of April 3,"
+              ]
+            },
+            {
+              "filed": "2023-04-04",
+              "form": "8-K",
+              "accession": "0001193125-23-090929",
+              "items": "1.02",
+              "sentences": [
+                "Employer Identification No.) 950 Winter Street 4 th Floor Waltham , MA 02451 (Address of Principal Executive Offices) (Zip Code) Registrant\u2019s telephone number, including area code: 610 - 430-2510 N/A (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CF"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "WLY",
+      "last": "2022-03-31",
+      "first": "2022-04-01",
+      "ciks": [
+        "0000107140"
+      ],
+      "days_before": 75,
+      "days_after": 120,
+      "also_read": [
+        "10-K"
+      ],
+      "window": [
+        "2022-01-15",
+        "2022-07-30"
+      ],
+      "companies": [
+        {
+          "cik": "0000107140",
+          "sec_name": "JOHN WILEY & SONS, INC.",
+          "former_names": [
+            "WILEY JOHN & SONS, INC. (to 2019-07-25)",
+            "WILEY JOHN & SONS INC (to 2007-08-08)"
+          ],
+          "filed_near_the_join": [
+            "2022-03-08 8-K 0000107140-22-000003 items 2.02,7.01,9.01",
+            "2022-06-15 8-K 0000107140-22-000012 items 2.02,7.01,9.01",
+            "2022-06-24 10-K 0000107140-22-000022 items ",
+            "2022-06-27 8-K 0000107140-22-000026 items 5.02,8.01,9.01",
+            "2022-07-21 8-K 0000107140-22-000028 items 5.02",
+            "2022-07-22 8-K/A 0000107140-22-000031 items 2.02",
+            "2022-07-28 8-K/A 0001140361-22-027284 items 8.01"
+          ],
+          "read": [
+            {
+              "filed": "2022-03-08",
+              "form": "8-K",
+              "accession": "0000107140-22-000003",
+              "items": "2.02,7.01,9.01",
+              "sentences": [
+                "(Exact name of registrant as specified in its charter) New York (State or other jurisdiction of incorporation) 001-11507 13-5593032 ---------------------------------------------------- --------------------------------------------- (Commission File Number) (IRS Employer Identification No.) 111 River Street , Hoboken New Jersey 07030 ---------------------------------------------------- --------------------------------------------- (Address of principal executive offices) (Zip Code) Registrant\u2019s telephone number, including area code: ( 201 ) 748-6000 --------------------------------------------- Not Applicable (Former name or former address, if changed since last report.) Check the appropriate "
+              ]
+            },
+            {
+              "filed": "2022-06-15",
+              "form": "8-K",
+              "accession": "0000107140-22-000012",
+              "items": "2.02,7.01,9.01",
+              "sentences": [
+                "(Exact name of registrant as specified in its charter) New York (State or other jurisdiction of incorporation) 001-11507 13-5593032 ---------------------------------------------------- --------------------------------------------- (Commission File Number) (IRS Employer Identification No.) 111 River Street , Hoboken New Jersey 07030 ---------------------------------------------------- --------------------------------------------- (Address of principal executive offices) (Zip Code) Registrant\u2019s telephone number, including area code: ( 201 ) 748-6000 --------------------------------------------- Not Applicable (Former name or former address, if changed since last report.) Check the appropriate "
+              ]
+            },
+            {
+              "filed": "2022-06-24",
+              "form": "10-K",
+              "accession": "0000107140-22-000022",
+              "items": "",
+              "sentences": [
+                "Employer Identification No. 111 River Street , Hoboken , NJ 07030 Address of principal executive offices Zip Code ( 201 ) 748-6000 Registrant\u2019s telephone number including area code Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol Name of each exchange on which registered Class A Common Stock, par value $1.00 per share WLY New York Stock Exchange Class B Common Stock, par value $1.00 per share WLYB New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act.",
+                "For example: \u2022 Adjusted EPS, Adjusted Contribution to Profit, Adjusted Operating Income, Adjusted Income Before Taxes, Adjusted Income Tax Provision, Adjusted Effective Tax Rate, Adjusted EBITDA, and organic revenue (excluding acquisitions) provide a more comparable basis to analyze operating results and earnings, and are measures commonly used by shareholders to measure our performance. \u2022 Free Cash Flow less Product Development Spending helps assess our ability, over the long term, to create value for our shareholders as it represents cash available to repay debt, pay common stock dividends, and fund share repurchases and acquisitions. \u2022 Results on a constant currency basis remove distortio",
+                "Research Publishing & Platforms products are sold and distributed globally through multiple channels, including research libraries and library consortia, independent subscription agents, direct sales to professional society members, and other customers.",
+                "These society alliances bring mutual benefit: The societies gain Wiley\u2019s publishing, marketing, sales, and distribution expertise, while Wiley benefits from being affiliated with prestigious societies and their members.",
+                "Products are developed for worldwide distribution through multiple channels, including chain and online booksellers, libraries, colleges and universities, corporations, direct to consumer, websites, distributor networks, and other online applications.",
+                "The graphs below present revenue by product type for the years ended April 30, 2022, and 2021: Key strategies for the Academic & Professional Learning business include developing and acquiring products and services to drive career-connected education, developing leading brands and franchises, executing strategic acquisitions and partnerships, and innovating digital content and courseware formats while expanding their global discoverability and distribution.",
+                "In fiscal year 2016, we entered into an agreement to outsource our US-based book distribution operations to Cengage Learning, with the continued aim of improving efficiency in our distribution activities and moving to a more variable cost model.",
+                "As of April 30, 2022, we had one global warehousing and distribution facility remaining, which is in the UK.",
+                "STM books (Reference) are sold and distributed globally in digital and print formats through multiple channels, including research libraries and library consortia, independent subscription agents, direct sales to professional society members, bookstores, online booksellers, and other customers.",
+                "Specialized formats for digital textbooks go to distributors servicing the academic market, and digital book collections are sold by subscription through independent third-party aggregators servicing distinct communities.",
+                "The ability to join Wiley\u2019s product development, sales, marketing, distribution, and technology with a partner\u2019s content, technology, and/or brand name has contributed to our success. 9 Index Digital Courseware We offer high-quality online learning solutions, including WileyPLUS , a research-based, online environment for effective teaching and learning that is integrated with a complete digital textbook.",
+                "Licensing and Other Licensing and distribution services are made available to other publishers under agency arrangements.",
+                "Wiley also realizes advertising revenue from branded websites (e.g., Dummies.com) and online applications. 10 Index Corporate Training Our corporate training businesses include high-demand soft-skills training solutions that are delivered to organizational clients through online digital delivery platforms, either directly or through an authorized distributor network of independent consultants, trainers, and coaches.",
+                "The extent to which our business, results of operations, and financial condition may be impacted by the COVID-19 pandemic in the future will depend largely on continued developments, which are highly uncertain and cannot be accurately predicted, including new information which may emerge concerning the severity of the outbreak, including variants of the virus, and actions taken by government authorities to contain the outbreak or treat its impact, including the effectiveness and distribution of vaccines.",
+                "A common trend facing each of our businesses is the digitization of content and proliferation of distribution channels through the Internet and other electronic means, which are replacing traditional print formats.",
+                "New distribution channels, such as digital formats, the Internet, online retailers, and growing delivery platforms (e.g., tablets and e-readers), combined with the concentration of retailer power, present both risks and opportunities to our traditional publishing models, potentially impacting both sales volumes and pricing.",
+                "This is particularly true in the current environment, where investment in new technology is ongoing and there are rapid changes in the products competitors are offering, the products our customers are seeking, and our sales and distribution channels.",
+                "The cybersecurity risks we face range from cyberattacks common to most industries, such as the development and deployment of malicious software to gain access to our networks and attempt to steal confidential information, launch distributed denial of service attacks, or attempt other coordinated disruptions, to more advanced threats that target us because of our prominence in the global research and advisory field.",
+                "We have outsourced certain business functions, principally in technology, content management, printing, warehousing, fulfillment, distribution, returns processing, and certain other transactional processing functions, to third-party service providers to achieve cost savings and efficiencies.",
+                "The conduct of our business, including the sourcing of content, distribution, sales, marketing, and advertising, is subject to various laws and regulations administered by governments around the world.",
+                "Properties We occupy office, warehouse, and distribution facilities in various parts of the world, as listed below (excluding those locations with less than 10,000 square feet of floor area, none of which is considered material property).",
+                "United States: New Jersey Corporate Headquarters Leased 294,000 Florida Office Leased 58,000 Kentucky Office Leased 47,000 Indiana Office Leased 42,000 Minnesota Office Leased 28,000 Massachusetts Office Leased 26,000 California Offices Leased 21,000 North Carolina Office Leased 12,000 Texas Office Leased 11,000 International: England Distribution Centers Leased 298,000 Offices Leased 85,000 Offices Owned 70,000 Germany Office Owned 104,000 Office Leased 18,000 China Offices Leased 40,000 Sri Lanka Office Leased 38,000 India Distribution Centers Leased 12,000 Office Leased 25,000 France Offices Leased 36,000 Australia Offices Leased 34,000 Russia Office Leased 27,000 Jordan Office Leased 24,",
+                "Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities Our Class A and Class B shares are listed on the New York Stock Exchange under the symbols WLY and WLYB, respectively.",
+                "In addition, as a result of Brexit, certain tax benefits applicable to distributions from subsidiaries of our UK companies were eliminated or reduced effective January 1, 2021.",
+                "Also, projections of any evaluation of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate. /s/ KPMG LLP New York, New York June 24, 2022 57 Index John Wiley & Sons, Inc. and Subsidiaries CONSOLIDATED STATEMENTS OF FINANCIAL POSITION In thousands April 30, 2022 2021 Assets: Current assets Cash and cash equivalents $ 100,397 $ 93,795 Accounts receivable, net 331,960 311,571 Inventories, net 36,585 42,538 Prepaid expenses and other current assets 81,924 78,393 Total current assets 550,866 526,297 Technology, property, and equipment, net 271,",
+                "Products are developed for worldwide distribution through multiple channels, including chain and online booksellers, libraries, colleges and universities, corporations, direct to consumer, web sites, distributor networks, and other online applications.",
+                "Corporate Training Corporate Training through our authorized distributor network includes multiple performance obligations.",
+                "Note 12 \u2014 Operating Leases We have contractual obligations as a lessee with respect to offices, warehouses and distribution centers, automobiles, and office equipment.",
+                "The following table summarizes the share repurchases of Class A and B Common Stock during the years ended April 30 (shares in thousands): 2022 2021 2020 Shares repurchased \u2013 Class A 542 308 1,080 Shares repurchased \u2013 Class B 2 2 2 Average price \u2013 Class A and Class B $ 55.14 $ 50.93 $ 43.05 99 Index Dividends The following table summarizes the cash dividends paid during the year ended April 30, 2022: Date of Declaration by Board of Directors Quarterly Cash Dividend Total Dividend Class of Common Stock Dividend Paid Date Shareholders of Record as of Date June 22, 2021 $ 0.3450 per common share $ 19.3 million Class A and Class B July 21, 2021 July 6, 2021 September 29, 2021 $ 0.3450 per common ",
+                "Changes in Class A Common Stock: 2022 2021 2020 Number of shares, beginning of year 70,208 70,166 70,127 Common stock class conversions 18 42 39 Number of shares issued, end of year 70,226 70,208 70,166 Changes in Class A Common Stock in treasury: Number of shares held, beginning of year 23,419 23,405 22,634 Purchases of treasury shares 542 308 1,080 Restricted shares issued under stock-based compensation plans \u2013 non-PSU Awards ( 323 ) ( 268 ) ( 232 ) Restricted shares issued under stock-based compensation plans \u2013 PSU Awards ( 108 ) ( 88 ) ( 68 ) Shares issued under the Director Plan to Directors ( 2 ) ( 6 ) ( 97 ) Restricted shares, forfeited \u2014 \u2014 1 Restricted shares issued from exercise of ",
+                "Kissner under the Executive Long-Term Incentive Plan, under the Business Officer Equity Program, pursuant to the 2014 Key Employee Stock Plan (incorporated by reference to the Company\u2019s Quarterly Report on Form 10-Q for the period ended July 31, 2020). 10.21 Separation and Release Agreement, dated June 11, 2021 between Matthew S."
+              ]
+            },
+            {
+              "filed": "2022-06-27",
+              "form": "8-K",
+              "accession": "0000107140-22-000026",
+              "items": "5.02,8.01,9.01",
+              "sentences": [
+                "(Exact name of registrant as specified in its charter) New York (State or other jurisdiction of incorporation) 001-11507 13-5593032 ---------------------------------------------------- --------------------------------------------- (Commission File Number) (IRS Employer Identification No.) 111 River Street , Hoboken New Jersey 07030 ---------------------------------------------------- --------------------------------------------- (Address of principal executive offices) (Zip Code) Registrant\u2019s telephone number, including area code: ( 201 ) 748-6000 --------------------------------------------- Not Applicable (Former name or former address, if changed since last report.) Check the appropriate "
+              ]
+            },
+            {
+              "filed": "2022-07-21",
+              "form": "8-K",
+              "accession": "0000107140-22-000028",
+              "items": "5.02",
+              "sentences": [
+                "(Exact name of registrant as specified in its charter) New York (State or other jurisdiction of incorporation) 001-11507 13-5593032 ---------------------------------------------------- --------------------------------------------- (Commission File Number) (IRS Employer Identification No.) 111 River Street , Hoboken New Jersey 07030 ---------------------------------------------------- --------------------------------------------- (Address of principal executive offices) (Zip Code) Registrant\u2019s telephone number, including area code: ( 201 ) 748-6000 --------------------------------------------- Not Applicable (Former name or former address, if changed since last report.) Check the appropriate "
+              ]
+            },
+            {
+              "filed": "2022-07-22",
+              "form": "8-K/A",
+              "accession": "0000107140-22-000031",
+              "items": "2.02",
+              "sentences": [
+                "(Exact name of registrant as specified in its charter) New York (State or other jurisdiction of incorporation) 001-11507 13-5593032 ---------------------------------------------------- --------------------------------------------- (Commission File Number) (IRS Employer Identification No.) 111 River Street , Hoboken New Jersey 07030 ---------------------------------------------------- --------------------------------------------- (Address of principal executive offices) (Zip Code) Registrant\u2019s telephone number, including area code: ( 201 ) 748-6000 --------------------------------------------- Not Applicable (Former name or former address, if changed since last report.) Check the appropriate "
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "VTRS",
+      "last": "2020-11-16",
+      "first": "2020-11-17",
+      "ciks": [
+        "0001623613",
+        "0001792044"
+      ],
+      "window": [
+        "2020-11-04",
+        "2020-11-25"
+      ],
+      "companies": [
+        {
+          "cik": "0001623613",
+          "sec_name": "Mylan II B.V.",
+          "former_names": [
+            "Mylan N.V. (to 2020-11-06)",
+            "New Moon B.V. (to 2014-12-24)"
+          ],
+          "filed_near_the_join": [
+            "2020-11-06 8-K 0001623613-20-000033 items 2.02,9.01",
+            "2020-11-16 25-NSE 0001354457-20-000696 items ",
+            "2020-11-19 8-K 0001193125-20-298224 items 1.01,1.02,2.01,2.03,3.01,3.03,5.01,5.02,9.01"
+          ],
+          "read": [
+            {
+              "filed": "2020-11-06",
+              "form": "8-K",
+              "accession": "0001623613-20-000033",
+              "items": "2.02,9.01",
+              "sentences": [
+                "Employer Identification No.) Building 4 , Trident Place , Mosquito Way , Hatfield , Hertfordshire, AL10 9UL , England (Address of Principal Executive Offices) Registrant's telephone number, including area code: + 44 (0) 1707 - 853-000 Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2 (b)) \u2610 Pre-comm"
+              ]
+            },
+            {
+              "filed": "2020-11-19",
+              "form": "8-K",
+              "accession": "0001193125-20-298224",
+              "items": "1.01,1.02,2.01,2.03,3.01,3.03,5.01,5.02,9.01",
+              "sentences": [
+                "Employer Identification No.) Building 4 , Trident Place , Mosquito Way , Hatfield , Hertfordshire , AL10 9UL , England (Address of Principal Executive Offices) Registrant\u2019s telephone number, including area code: + 44 (0) 1707 - 853-000 Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-comm",
+                "In accordance with the terms and conditions of a Business Combination Agreement, dated as of July 29, 2019, as amended (the \u201cBCA\u201d), among Viatris, Mylan, Pfizer and certain of their affiliates, and a Separation and Distribution Agreement, dated as of July 29, 2019, as amended (the \u201cSDA\u201d) between Viatris and Pfizer, (1) Pfizer contributed the Upjohn Business to Viatris (the \u201cContribution\u201d), so that the Upjohn Business was separated from the remainder of Pfizer\u2019s businesses (the \u201cSeparation\u201d), (2) following the Separation, Pfizer distributed, on a pro rata basis (based on the number of shares of Pfizer common stock held by holders of Pfizer common stock as of the record date of November 13, 20",
+                "In addition, pursuant to the SDA and immediately prior to the Distribution, Viatris made a cash payment to Pfizer equal to $12 billion as partial consideration for the Contribution.",
+                "Upon completion of the Distribution and the Combination, holders of Pfizer\u2019s common stock as of the Record Date owned approximately 57% of the outstanding shares of Viatris common stock, and former Mylan shareholders owned approximately 43% of the outstanding shares of Viatris common stock, in each case on a fully diluted, as-converted and as-exercised basis.",
+                "Upon the consummation of the Distribution, the guarantees previously issued by Pfizer of the Viatris Notes were automatically and unconditionally terminated and released.",
+                "In connection with the closing of the transactions on November 16, 2020, Mylan notified The Nasdaq Stock Market LLC (\u201cNasdaq\u201d) of the closing of the transactions and requested that trading of ordinary shares, nominal value \u20ac0.01 per share, of Mylan (the \u201cMylan Shares\u201d) should be suspended and listing of the Mylan Shares on Nasdaq should be removed.",
+                "(included as Exhibit 2.1 to the Mylan June 8-K and incorporated herein by reference).* 2.3 Separation and Distribution Agreement, dated as of July 29, 2019, by and between Pfizer Inc. and Upjohn Inc.",
+                "(included as Annex B to the Mylan Proxy Statement and incorporated herein by reference).* 2.4 Amendment No. 1 to the Separation and Distribution Agreement, dated as of February 18, 2020, by and between Pfizer Inc. and Upjohn Inc.",
+                "(included as Exhibit 2.1 to the Mylan Q1 10-Q and incorporated herein by reference).* 2.5 Amendment No. 2 to the Separation and Distribution Agreement, dated as of May 29, 2020, by and between Pfizer Inc. and Upjohn Inc.",
+                "(included as Exhibit 2.2 to the Mylan June 8-K and incorporated herein by reference).* 2.6 Amendment No. 3 to the Separation and Distribution Agreement, dated as of September 18, 2020, by and between Pfizer Inc. and Upjohn Inc.",
+                "(included as Exhibit 2.1 to the Mylan Q3 10-Q and incorporated herein by reference).* 2.7 Amendment No. 4 to the Separation and Distribution Agreement, dated as of November 15, 2020, by and between Pfizer Inc. and Upjohn Inc.* 4.1 First Supplemental Indenture dated November 16, 2020, by and among Viatris Inc., Utah Acquisition Sub Inc., Mylan II B.V., Mylan Inc. and the Bank of New York Mellon, as trustee, to the Indenture dated December 9, 2015, by and among Mylan N.V., Mylan Inc. and the Bank of New York Mellon, as trustee. 4.2 First Supplemental Indenture dated November 16, 2020, by and among Viatris Inc., Utah Acquisition Sub Inc., Mylan II B.V., Mylan Inc. and the Bank of New York Mello"
+              ]
+            }
+          ]
+        },
+        {
+          "cik": "0001792044",
+          "sec_name": "Viatris Inc",
+          "former_names": [
+            "Upjohn Inc (to 2020-11-10)"
+          ],
+          "filed_near_the_join": [
+            "2020-11-19 8-K/A 0001193125-20-298236 items 1.01,1.02,2.03,8.01,9.01",
+            "2020-11-19 8-K 0001193125-20-298226 items 1.01,2.01,2.05,5.01,5.02,5.03,5.05,9.01",
+            "2020-11-25 8-K 0001193125-20-303718 items 1.01,4.01,5.02,9.01"
+          ],
+          "read": [
+            {
+              "filed": "2020-11-19",
+              "form": "8-K/A",
+              "accession": "0001193125-20-298236",
+              "items": "1.01,1.02,2.03,8.01,9.01",
+              "sentences": [
+                "Employer Identification No.) 1000 Mylan Boulevard , Canonsburg , Pennsylvania , 15317 (Address of Principal Executive Offices) Registrant\u2019s telephone number, including area code: ( 724 ) 514-1800 Upjohn Inc. 235 East 42nd Street , New York , New York , 10017 (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communicati"
+              ]
+            },
+            {
+              "filed": "2020-11-19",
+              "form": "8-K",
+              "accession": "0001193125-20-298226",
+              "items": "1.01,2.01,2.05,5.01,5.02,5.03,5.05,9.01",
+              "sentences": [
+                "Employer Identification No.) 1000 Mylan Boulevard , Canonsburg , Pennsylvania , 15317 (Address of Principal Executive Offices) Registrant\u2019s telephone number, including area code: ( 724 ) 514-1800 Upjohn Inc. 235 East 42nd Street , New York , New York , 10017 (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communicati",
+                "In accordance with the terms and conditions of a Business Combination Agreement, dated as of July 29, 2019, as amended (the \u201cBCA\u201d), among Viatris, Mylan, Pfizer and certain of their affiliates, and a Separation and Distribution Agreement, dated as of July 29, 2019, as amended (the \u201cSDA\u201d) between Viatris and Pfizer, (1) Pfizer contributed the Upjohn Business to Viatris (the \u201cContribution\u201d), so that the Upjohn Business was separated from the remainder of Pfizer\u2019s businesses (the \u201cSeparation\u201d), (2) following the Separation, Pfizer distributed, on a pro rata basis (based on the number of shares of Pfizer common stock held by holders of Pfizer common stock as of the record date of November 13, 20",
+                "In addition, pursuant to the SDA and immediately prior to the Distribution, Viatris made a cash payment to Pfizer equal to $12 billion as partial consideration for the Contribution.",
+                "Upon completion of the Distribution and the Combination, holders of Pfizer\u2019s common stock as of the Record Date owned approximately 57% of the outstanding shares of Viatris common stock, and former Mylan shareholders owned approximately 43% of the outstanding shares of Viatris common stock, in each case on a fully diluted, as-converted and as-exercised basis.",
+                "Coury was also elected, effective immediately prior to the consummation of the Distribution, as Executive Chairman of the Viatris Board.",
+                "Appointment of Officers In connection with the transactions, the following individuals were elected, effective as of the Distribution Time, as officers of Viatris in each case until their successors are chosen and qualify in their stead or until their earlier death, resignation or removal: Robert J.",
+                "Viatris Inc. 2020 Stock Incentive Plan Effective prior to the consummation of the Distribution, Viatris adopted and Pfizer, in its capacity as Viatris\u2019 sole stockholder at such time, approved, the Viatris Inc. 2020 Stock Incentive Plan (the \u201c2020 LTIP\u201d), which became effective as of the Distribution.",
+                "Effective prior to the consummation of the Distribution, Upjohn amended and restated its certificate of incorporation (the \u201cCharter\u201d) and also amended and restated its bylaws to take effect upon the effectiveness of the amended and restated certificate of incorporation.",
+                "(included as Annex B to the Final Information Statement and incorporated herein by reference).* 2.3 Separation and Distribution Agreement, dated as of July 29, 2019, by and between Pfizer Inc. and Upjohn Inc.",
+                "(included as Annex C to the Final Information Statement and incorporated herein by reference).* 2.4 Amendment No. 1 to the Separation and Distribution Agreement, dated as of February 18, 2020, by and between Pfizer Inc. and Upjohn Inc.",
+                "(included as Annex D to the Final Information Statement and incorporated herein by reference).* 2.5 Amendment No. 2 to the Separation and Distribution Agreement, dated as of May 29, 2020, by and between Pfizer Inc. and Upjohn Inc.",
+                "(included as Annex E to the Final Information Statement and incorporated herein by reference).* 2.6 Amendment No. 3 to the Separation and Distribution Agreement, dated as of September 18, 2020, by and between Pfizer Inc. and Upjohn Inc.* 2.7 Amendment No. 4 to the Separation and Distribution Agreement, dated as of November 15, 2020, by and between Pfizer Inc. and Upjohn Inc.* 3.1 Amended and Restated Certificate of Incorporation of Upjohn Inc., effective as of November 13, 2020. 3.2 Amended and Restated Bylaws of Upjohn Inc., effective as of November 13, 2020. 3.3 Certificate of Amendment to Amended and Restated Certificate of Incorporation of Upjohn Inc., effective as of November 16, 2020. "
+              ]
+            },
+            {
+              "filed": "2020-11-25",
+              "form": "8-K",
+              "accession": "0001193125-20-303718",
+              "items": "1.01,4.01,5.02,9.01",
+              "sentences": [
+                "Employer Identification No.) 1000 Mylan Boulevard , Canonsburg , Pennsylvania , 15317 (Address of Principal Executive Offices) Registrant\u2019s telephone number, including area code: (724) 514-1800 Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-commencement communications pursuant to Rule 1",
+                "Coury received a grant of 1.6 million performance-based restricted stock units, which are divided into five separate vesting tranches requiring share price appreciation and shareholder returns (including dividends and other distributions) of 25%, 50%, 75%, 100% and 150% from the date of grant through December 30, 2025.",
+                "Malik entered into a retention agreement with Viatris pursuant to which he will have the opportunity to earn the value of the separation benefit under his Transition and Succession Agreement (approximately $11 million) following a service period of two years following the Combination (the \u201cRetention Agreement\u201d)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "PRG",
+      "last": "2020-11-30",
+      "first": "2020-12-01",
+      "ciks": [
+        "0001808834"
+      ],
+      "window": [
+        "2020-11-18",
+        "2020-12-09"
+      ],
+      "companies": [
+        {
+          "cik": "0001808834",
+          "sec_name": "PROG Holdings, Inc.",
+          "former_names": [
+            "Aaron's Holdings Company, Inc. (to 2020-11-23)"
+          ],
+          "filed_near_the_join": [
+            "2020-11-18 8-K 0001193125-20-297055 items 7.01,9.01",
+            "2020-11-18 8-K 0001193125-20-296512 items 8.01,9.01",
+            "2020-12-01 8-K 0001193125-20-306234 items 1.01,1.02,2.01,2.03,5.02,5.03,8.01,9.01",
+            "2020-12-04 8-K 0001808834-20-000017 items 2.01,7.01,9.01"
+          ],
+          "read": [
+            {
+              "filed": "2020-11-18",
+              "form": "8-K",
+              "accession": "0001193125-20-297055",
+              "items": "7.01,9.01",
+              "sentences": [
+                "(Exact name of registrant as specified in its charter) Georgia 1-39628 85-2484385 (State or other jurisdiction of incorporation or organization) (Commission File Number) (IRS Employer Identification No.) 400 Galleria Parkway SE , Suite 300 Atlanta , Georgia 30339-3194 (Address of principal executive offices) (Zip code) Registrant\u2019s telephone number, including area code: (678) 402-3000 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): \u2610 Written communications ",
+                "(\u201cAaron\u2019s SpinCo\u201d), currently a wholly-owned subsidiary of the Company, intend to make a series of presentations to the investment community in anticipation of the Company\u2019s previously announced spin-off of its Aaron\u2019s Business segment."
+              ]
+            },
+            {
+              "filed": "2020-11-18",
+              "form": "8-K",
+              "accession": "0001193125-20-296512",
+              "items": "8.01,9.01",
+              "sentences": [
+                "(Exact name of registrant as specified in its charter) Georgia 1-39628 85-2484385 (State or other jurisdiction of incorporation or organization) (Commission File Number) (IRS Employer Identification No.) 400 Galleria Parkway SE , Suite 300 Atlanta , Georgia 30339-3194 (Address of principal executive offices) (Zip code) Registrant\u2019s telephone number, including area code: (678) 402-3000 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): \u2610 Written communications ",
+                "(the \u201cCompany\u201d) set a record date of the close of business on November 27, 2020, for the previously announced spin-off of its wholly-owned subsidiary, The Aaron\u2019s Company, Inc.",
+                "No fractional shares will be distributed in connection with the spin-off.",
+                "The Company anticipates that the effective time and date of the distribution will be 11:59 p.m., Eastern Time, on November 30, 2020.",
+                "The spin-off is conditioned on Aaron\u2019s SpinCo\u2019s registration statement on Form 10 being declared effective by the Securities and Exchange Commission, which is expected to occur in the coming days, as well as authorization by the New York Stock Exchange and other conditions described in the registration statement.",
+                "On November 17, 2020, the Company issued a press release relating to the spin-off which is attached hereto as Exhibit 99.1 and incorporated herein by reference."
+              ]
+            },
+            {
+              "filed": "2020-12-01",
+              "form": "8-K",
+              "accession": "0001193125-20-306234",
+              "items": "1.01,1.02,2.01,2.03,5.02,5.03,8.01,9.01",
+              "sentences": [
+                "Data Drive Draper , Utah 84020-2315 (Address of principal executive offices) (Zip code) Registrant\u2019s telephone number, including area code: 385 - 351-1369 Aaron\u2019s Holdings Company, Inc. 400 Galleria Parkway SE , Suite 300 Atlanta , Georgia 30339-3194 (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ",
+                "Entry into a Material Definitive Agreement On November 29, 2020, in connection with the previously announced Separation (as defined below), PROG Holdings, Inc.",
+                "(formerly Aaron\u2019s Holdings Company, Inc.) (the \u201cCompany\u201d) entered into a Separation and Distribution Agreement (the \u201cSeparation and Distribution Agreement\u201d) with The Aaron\u2019s Company, Inc.",
+                "(\u201cAaron\u2019s SpinCo\u201d), pursuant to which the Company agreed to transfer its Aaron\u2019s Business segment to Aaron\u2019s SpinCo (the \u201cSeparation\u201d) and distribute 100% of the outstanding shares of common stock of Aaron\u2019s SpinCo to shareholders of the Company in a tax-free distribution (the \u201cDistribution\u201d).",
+                "The Distribution was effectuated as of 11:59 p.m., Eastern Time, on November 30, 2020 (the \u201cEffective Time\u201d), to shareholders of the Company as of the close of business on November 27, 2020 (the \u201cRecord Date\u201d).",
+                "In connection with the Distribution, on November 30, 2020, the Company changed its name to \u201cPROG Holdings, Inc.\u201d Its common stock continues to be listed on the New York Stock Exchange under the new symbol \u201cPRG.\u201d In connection with the Separation and Distribution, on November 29, 2020, the Company entered into various agreements with Aaron\u2019s SpinCo contemplated by the Separation and Distribution Agreement to provide a framework for the Company\u2019s relationship with Aaron\u2019s SpinCo after the Separation and Distribution, including the following agreements: \u2022 a Transition Services Agreement, dated as of November 29, 2020; \u2022 a Tax Matters Agreement, dated as of November 29, 2020; \u2022 an Employee Matte",
+                "Separation and Distribution Agreement Transfer of Assets and Assumption of Liabilities The Separation and Distribution Agreement identifies certain transfers of assets and assumptions of liabilities that are necessary in advance of Aaron SpinCo\u2019s separation from the Company so that Aaron\u2019s SpinCo and the Company retain the assets of, and the liabilities associated with, their respective businesses, and provides for when and how these transfers and assumptions occur.",
+                "The Separation and Distribution Agreement also provides for the settlement or extinguishment of certain liabilities and other obligations between Aaron\u2019s SpinCo and the Company.",
+                "In particular, the Separation and Distribution Agreement provides that, among other things, subject to the terms and conditions contained therein: \u2022 certain assets (whether tangible or intangible) related to the Aaron\u2019s Business segment (the \u201cAaron\u2019s Assets\u201d), will be retained by or transferred to Aaron\u2019s SpinCo or one of its subsidiaries, including: \u2022 equity interests in certain subsidiaries of the Company that hold assets relating to the Aaron\u2019s Business; \u2022 rights to technology, software and intellectual property primarily related to the Aaron\u2019s Business; \u2022 certain real property and associated rights thereto, including Aaron\u2019s SpinCo\u2019s company-operated stores and the Woodhaven manufacturin",
+                "Except as expressly set forth in the Separation and Distribution Agreement or any ancillary agreement, neither the Company nor Aaron\u2019s SpinCo makes any representation or warranty as to the assets, business or liabilities transferred, licensed or assumed as part of the Separation, as to any approvals or notifications required in connection with the transfers, as to the value or freedom from any security interests of any of, or any other matter concerning, the assets transferred, as to the absence or presence of any defenses to or right of setoff against or freedom from counterclaim with respect to any proceeding or other asset, including any accounts receivable, of either the Company or Aaron",
+                "Except as expressly set forth in the Separation and Distribution Agreement or any ancillary agreement, all assets were transferred on an \u201cas is,\u201d \u201cwhere is\u201d basis, and the respective transferees will bear the economic and legal risks that any conveyance and assumption instrument or any other ancillary agreement will prove to be insufficient to vest in the transferee good and marketable title, free and clear of all security interests, that any necessary consents or governmental approvals are not obtained, or that any requirements of law, agreements, security interests, or judgments are not complied with.",
+                "Claims In general, each party to the Separation and Distribution Agreement will assume liability for all claims, demands, proceedings and similar legal matters primarily relating to, arising out of or resulting from its respective assets, business or its assumed or retained liabilities, and will indemnify the other party for any liability to the extent arising out of or resulting from such assumed or retained legal matters.",
+                "Releases The Separation and Distribution Agreement provides that Aaron\u2019s SpinCo and its subsidiaries will release and discharge the Company and its subsidiaries from all Aaron\u2019s Liabilities, from all liabilities arising from or in connection with the transactions and all other activities to implement the Separation and Distribution, and from all liabilities arising from or in connection with actions, inactions, events, omissions, conditions, factors or circumstances occurring or existing prior to the Separation and Distribution (whether or not such liabilities cease being contingent, mature, become known, are asserted or foreseen, or accrue, in each case, before, at or after the Separation a",
+                "The Company and its subsidiaries will release and discharge Aaron\u2019s SpinCo from all Company Liabilities, from all liabilities arising from or in connection with the transactions and all other activities to implement the Separation and Distribution, and from all liabilities arising from or in connection with actions, inactions, events, omissions, conditions, factors or circumstances occurring or existing prior to the 3 Separation and Distribution (whether or not such liabilities cease being contingent, mature, become known, are asserted or foreseen, or accrue, in each case, before, at or after the Separation and Distribution) to the extent relating to, arising out of or resulting from the Com",
+                "These releases will not extend to obligations or liabilities under any agreements between the parties that remain in effect following the Separation, which agreements include, but are not limited to, the Separation and Distribution Agreement, the Transition Services Agreement, the Tax Matters agreement, and the Employee Matters Agreement.",
+                "Indemnification In the Separation and Distribution Agreement, Aaron\u2019s SpinCo agreed to indemnify, defend and hold harmless the Company, each of its subsidiaries and each of their respective directors, officers and employees, from and against all liabilities relating to, arising out of or resulting from: \u2022 the Aaron\u2019s Liabilities; \u2022 the failure of Aaron\u2019s SpinCo, any of its subsidiaries or any other person to pay, perform or otherwise promptly discharge any of the Aaron\u2019s Liabilities, in accordance with their respective terms, whether prior to, at or after the Distribution; \u2022 any breach by Aaron\u2019s SpinCo or any of its subsidiaries of the Separation and Distribution Agreement or any of the anc",
+                "In the Separation and Distribution Agreement, the Company agreed to indemnify, defend and hold harmless Aaron\u2019s SpinCo, each of its subsidiaries and each of its respective directors, officers and employees from and against all liabilities relating to, arising out of or resulting from: \u2022 the Company Liabilities; \u2022 the failure of the Company, any Company subsidiaries or any other person to pay, perform or otherwise promptly discharge any of the Company Liabilities, in accordance with their respective terms, whether prior to, at or after the Distribution; \u2022 any breach by the Company or any Company subsidiaries of the Separation and Distribution Agreement or any of the ancillary agreements, unle",
+                "The Separation and Distribution Agreement also establishes procedures with respect to claims subject to indemnification and related matters.",
+                "Insurance The Separation and Distribution Agreement provides for the allocation between the parties of rights and obligations under existing insurance policies with respect to occurrences prior to the Distribution and sets forth procedures for the administration of insured claims under such policies. 4 Further Assurances In addition to the actions specifically provided for in the Separation and Distribution Agreement, both the Company and Aaron\u2019s SpinCo agree to cause their respective subsidiaries to use commercially reasonable efforts, prior to and after the Distribution, to take, or cause to be taken, all actions, and to do, or cause to be done, all things reasonably necessary, proper or a",
+                "Dispute Resolution The Separation and Distribution Agreement contains provisions that govern, except as otherwise provided in any ancillary agreement, the resolution of disputes, controversies or claims that may arise between the Company and Aaron\u2019s SpinCo related to the Separation or Distribution.",
+                "If such efforts are not successful, either the Company or Aaron\u2019s SpinCo may submit the dispute, controversy or claim to binding arbitration, subject to the provisions of the Separation and Distribution Agreement.",
+                "Expenses Except as expressly set forth in the Separation and Distribution Agreement or in any ancillary agreement, the Company is responsible for all costs and expenses incurred in connection with the Separation incurred prior to the Distribution.",
+                "Except as expressly set forth in the Separation and Distribution Agreement or in any ancillary agreement, or as otherwise agreed in writing by the Company and Aaron\u2019s, all costs and expenses incurred in connection with the Separation after the Distribution will be paid by the party incurring such cost and expense.",
+                "Other Matters Other matters governed by the Separation and Distribution Agreement include access to financial and other information, the provision of litigation support, confidentiality, access to and provision of records and treatment of outstanding guarantees and similar credit support.",
+                "Termination After the Distribution, the Separation and Distribution Agreement may not be terminated except by an agreement in writing signed by a duly authorized officer of each of the parties to the Separation and Distribution Agreement.",
+                "Transition Services Agreement Pursuant to the Transition Services Agreement, the Company will provide Aaron\u2019s SpinCo, and Aaron\u2019s SpinCo will provide to the Company, specified services for a limited time to help ensure an orderly transition following the Distribution.",
+                "Tax Matters Agreement The Tax Matters Agreement governs the parties\u2019 respective rights, responsibilities and obligations after the Distribution with respect to taxes (including taxes arising in the ordinary course of business and taxes, if any, incurred as a result of any failure of the Distribution and certain related transactions to qualify as tax-free for U.S. federal income tax purposes), tax attributes, the preparation and filing of tax returns, tax elections, the control of audits and other tax proceedings and assistance and cooperation in respect of tax matters.",
+                "The Tax Matters Agreement also imposes certain restrictions on Aaron\u2019s SpinCo and its subsidiaries (including, among others, restrictions on share issuances, business combinations, sales of assets and similar transactions) designed to preserve the tax-free status of the Distribution and certain related transactions.",
+                "The Tax Matters Agreement provides special rules that allocate tax liabilities in the event the Distribution, together with certain related transactions, is not tax-free.",
+                "In general, under the Tax Matters Agreement, each party is responsible for any taxes imposed on the Company or Aaron\u2019s SpinCo that arise from the failure of the Distribution, together with certain related transactions, to qualify as a transaction that is generally tax-free under Sections 355 and 368(a)(1)(D) and certain other relevant provisions of the Internal Revenue Code, to the extent that the failure to so qualify is attributable to actions, events or transactions relating to such party\u2019s respective stock, assets or business, or a breach of the relevant representations or covenants made by that party in the Tax Matters Agreement.",
+                "The Employee Matters Agreement generally provides that, unless otherwise specified, the Company will be responsible for liabilities associated with employees who will be employed by the Company following the Separation and certain specified current and former employees (collectively, the \u201cCompany Employees\u201d), and Aaron\u2019s SpinCo will be responsible for liabilities associated with employees who will be employed by Aaron\u2019s SpinCo following the Separation and certain specified current and former employees (collectively, the \u201cAaron\u2019s SpinCo Employees\u201d).",
+                "Aaron\u2019s SpinCo Employees will be eligible to participate in the Aaron\u2019s SpinCo benefit plans following the Separation in accordance with the terms and conditions of the Aaron\u2019s SpinCo benefit plans as in effect from time to time.",
+                "In general, Aaron\u2019s SpinCo will credit each Aaron\u2019s SpinCo Employee with his or her service with the Company prior to the Separation for all purposes under the Aaron\u2019s SpinCo benefit plans to the same extent such service was recognized by the Company for similar purposes under the Company\u2019s comparable benefits plans immediately before the Separation and so long as such crediting does not result in a duplication of benefits.",
+                "In connection with the Separation, assets, liabilities and account balances (as applicable) of Aaron\u2019s SpinCo Employees were transferred from the Company or the Company\u2019s plans to Aaron\u2019s SpinCo or Aaron\u2019s SpinCo\u2019s plans, as applicable, and the Company or the Company plans retain assets, liabilities and account balances (as applicable) of the Company Employees.",
+                "Effective as of the Separation, Aaron\u2019s SpinCo Employees ceased to participate in the Company\u2019s employee stock purchase plan (the \u201cESPP\u201d), and the last purchase of common stock under the ESPP occurred prior to the Separation.",
+                "Assignment Agreement Also in connection with the Separation and Distribution, on November 29, 2020, Prog Leasing, LLC (\u201cProgressive Leasing\u201d), Aaron\u2019s, LLC and the Company entered into an Assignment Agreement (the \u201cAssignment Agreement\u201d).",
+                "The foregoing descriptions of the Separation and Distribution Agreement, Transition Services Agreement, Tax Matters Agreement, Employee Matters Agreement and Assignment Agreement do not purport to be complete and are subject to, and qualified in their entirety by, reference to the full text of such agreements, which are attached hereto as Exhibits 2.1 (Separation and Distribution Agreement), 10.1 (Transition Services Agreement), 10.2 (Tax Matters Agreement), 10.3 (Employee Matters Agreement) and 10.4 (Assignment Agreement), respectively, each of which is incorporated herein by reference.",
+                "New Credit Agreement In connection with the Separation and Distribution, on November 24, 2020, the Company, PROG Holding Company, LLC (formerly Aaron\u2019s Progressive Holding Company), Progressive Finance Holdings, LLC (the \u201cBorrower\u201d), and certain of the Company\u2019s other subsidiaries entered into a senior unsecured revolving credit facility (the \u201cCredit Agreement\u201d) with the financial institutions party thereto, and JPMorgan Chase Bank, N.A., as administrative agent.",
+                "The Credit Agreement provides for borrowings under a revolving credit facility up to $350,000,000, including a $20,000,000 sublimit for the issuance of standby letters of credit and a $25,000,000 sublimit for swingline loans, all of which became available upon the completion of the Separation and Distribution.",
+                "In addition, the Credit Agreement contains a number of covenants that, among other things and subject to certain exceptions, will restrict the Company\u2019s ability and the ability of its restricted subsidiaries to: \u2022 incur additional indebtedness; \u2022 pay dividends and other distributions; \u2022 make investments, loans and advances; \u2022 engage in transactions with its affiliates; \u2022 sell assets or otherwise dispose of property or assets; \u2022 alter the business conducted; \u2022 merge and engage in other fundamental changes; \u2022 prepay, redeem or repurchase certain debt; and \u2022 incur liens.",
+                "Completion of Acquisition or Disposition of Asset As discussed in Item 1.01 hereto, on November 30, 2020, the Company completed the Separation and Distribution of Aaron\u2019s SpinCo from the Company.",
+                "Aaron\u2019s SpinCo is now an independent public company trading under the symbol \u201cAAN\u201d on the New York Stock Exchange.",
+                "The Distribution was made as of the Effective Time to the Company\u2019s shareholders of record as of the close of business on the Record Date, and such shareholders received one share of Aaron\u2019s SpinCo\u2019s common stock for every two shares of common stock of the Company held as of close of business on the Record Date.",
+                "Sewell will also receive a target long-term incentive award of $70,500. 10 Robinson Transition Agreement In connection with the completion of the Separation and Distribution, on November 30, 2020, the Company and Aaron\u2019s SpinCo entered into a Transition Agreement (the \u201cTransition Agreement\u201d) with John W.",
+                "Robinson in 2018, 2019 and 2020 will be 100% vested as promptly as practicable following the completion of the Separation and Distribution.",
+                "Change in Fiscal Year As discussed in Item 1.01 hereto, on November 30, 2020, the Company changed its name from Aaron\u2019s Holdings Company, Inc. to PROG Holdings, Inc. in connection with the Separation and Distribution.",
+                "The Company\u2019s common stock began regular-way trading on the New York Stock Exchange under the symbol \u201cPRG\u201d with the CUSIP No. 74319R 101 on December 1, 2020.",
+                "Other Events On December 1, 2020 the Company issued a press release announcing the completion of the Separation and Distribution.",
+                "Description of Exhibit 2.1 Separation and Distribution Agreement, dated as of November 29, 2020, by and between PROG Holdings, Inc."
+              ]
+            },
+            {
+              "filed": "2020-12-04",
+              "form": "8-K",
+              "accession": "0001808834-20-000017",
+              "items": "2.01,7.01,9.01",
+              "sentences": [
+                "Data Drive Draper Utah 84020-2315 (Address of principal executive offices) (Zip Code) Registrant\u2019s telephone number, including area code: ( 385 ) 351-1369 Not Applicable (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Ac",
+                "(the \u201cCompany\u201d) filed a Current Report on Form 8-K to disclose that, among other things, on November 30, 2020, the Company completed the previously announced separation of The Aaron's Company, Inc. from PROG Holdings, Inc.",
+                "This Current Report on Form 8-K is being filed to provide the unaudited pro forma condensed consolidated financial statements required by Item 9.01(b) by the fourth business day following the completion of the separation."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "LIN",
+      "last": "2018-10-30",
+      "first": "2018-10-31",
+      "ciks": [
+        "0000884905",
+        "0001707925"
+      ],
+      "window": [
+        "2018-10-18",
+        "2018-11-08"
+      ],
+      "companies": [
+        {
+          "cik": "0000884905",
+          "sec_name": "LINDE INC",
+          "former_names": [
+            "PRAXAIR INC (to 2022-02-03)"
+          ],
+          "filed_near_the_join": [
+            "2018-10-22 8-K 0001193125-18-304144 items 5.02,9.01",
+            "2018-10-22 8-K 0001157523-18-002086 items 8.01,9.01",
+            "2018-10-31 8-K 0001193125-18-313154 items 2.01,3.01,3.03,5.01,5.02,5.03,9.01",
+            "2018-10-31 25-NSE 0000876661-18-001152 items ",
+            "2018-11-01 25 0001193125-18-315793 items "
+          ],
+          "read": [
+            {
+              "filed": "2018-10-22",
+              "form": "8-K",
+              "accession": "0001193125-18-304144",
+              "items": "5.02,9.01",
+              "sentences": []
+            },
+            {
+              "filed": "2018-10-22",
+              "form": "8-K",
+              "accession": "0001157523-18-002086",
+              "items": "8.01,9.01",
+              "sentences": []
+            },
+            {
+              "filed": "2018-10-31",
+              "form": "8-K",
+              "accession": "0001193125-18-313154",
+              "items": "2.01,3.01,3.03,5.01,5.02,5.03,9.01",
+              "sentences": [
+                "In the Merger, each issued and outstanding share of common stock of the Company, par value $0.01 per share (the \u201cCompany Shares\u201d), was converted into the right to receive one ordinary share, nominal value \u20ac0.001 per share, of Linde plc (the \u201cLinde plc Shares\u201d).",
+                "The Company intends to apply for listing of the Euro Notes on an alternate securities exchange."
+              ]
+            }
+          ]
+        },
+        {
+          "cik": "0001707925",
+          "sec_name": "LINDE PLC",
+          "former_names": [
+            "ZAMALIGHT PLC (to 2017-07-12)"
+          ],
+          "filed_near_the_join": [
+            "2018-10-31 8-K 0001193125-18-313073 items 2.01,3.01,3.03,5.01,5.02,5.03,7.01,8.01,9.01",
+            "2018-11-01 8-K 0001193125-18-315340 items 8.01",
+            "2018-11-02 8-K12B 0001193125-18-317160 items 8.01"
+          ],
+          "read": [
+            {
+              "filed": "2018-10-31",
+              "form": "8-K",
+              "accession": "0001193125-18-313073",
+              "items": "2.01,3.01,3.03,5.01,5.02,5.03,7.01,8.01,9.01",
+              "sentences": [
+                "In the Merger, each issued and outstanding share of common stock of Praxair, par value $0.01 per share (the \u201cPraxair Shares\u201d), was converted into the right to receive one ordinary share, nominal value \u20ac0.001 per share, of Linde plc (the \u201cLinde plc Shares\u201d).",
+                "The Linde plc Shares will trade on the New York Stock Exchange (\u201cNYSE\u201d) and the Frankfurt Stock Exchange (\u201cFSE\u201d) under the ticker symbol \u201cLIN\u201d.",
+                "Prior to the completion of the Business Combination, the Praxair Shares were registered pursuant to Section 12(b) of the Exchange Act and listed on the NYSE under the symbol \u201cPX\u201d.",
+                "The Linde AG Shares were listed on the FSE under the symbol \u201cLIN\u201d.",
+                "The Linde AG Shares that were not tendered in the Exchange Offer will continue trading on the FSE under the ticker symbol \u201cLNA\u201d until the effective time of the Company\u2019s intended cash-merger squeeze-out.",
+                "He served as Managing Director of Praxair\u2019s business in Mexico from 2004 \u2014 2007, as Vice President and General Manager for Praxair Distribution, Inc. from 2003 \u2014 2004 and as Vice President, U.S.",
+                "On October 24, 2018, in connection with the listing of the Linde plc Shares on the Frankfurt Stock Exchange, the Central Bank of Ireland approved the publication of the Company\u2019s European Listing Prospectus (the \u201cEuropean Listing Prospectus\u201d) and passported such prospectus to Germany."
+              ]
+            },
+            {
+              "filed": "2018-11-01",
+              "form": "8-K",
+              "accession": "0001193125-18-315340",
+              "items": "8.01",
+              "sentences": []
+            },
+            {
+              "filed": "2018-11-02",
+              "form": "8-K12B",
+              "accession": "0001193125-18-317160",
+              "items": "8.01",
+              "sentences": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "JHG",
+      "last": "2017-05-26",
+      "first": "2017-05-30",
+      "ciks": [
+        "0001065865",
+        "0001274173"
+      ],
+      "window": [
+        "2017-05-14",
+        "2017-06-07"
+      ],
+      "companies": [
+        {
+          "cik": "0001065865",
+          "sec_name": "JANUS CAPITAL GROUP INC",
+          "former_names": [
+            "STILWELL FINANCIAL INC (to 2003-01-10)"
+          ],
+          "filed_near_the_join": [
+            "2017-05-30 8-K 0001104659-17-036203 items 1.01,1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",
+            "2017-05-30 25-NSE 0000876661-17-000283 items "
+          ],
+          "read": [
+            {
+              "filed": "2017-05-30",
+              "form": "8-K",
+              "accession": "0001104659-17-036203",
+              "items": "1.01,1.02,2.01,3.01,3.03,5.01,5.02,5.03,9.01",
+              "sentences": [
+                "At the effective time of the Merger (the \u201cEffective Time\u201d), each share of common stock, par value $0.01 per share, of JCG issued and outstanding immediately prior to the completion of the Merger was automatically converted into the right to receive 0.47190 (the \u201cExchange Ratio\u201d) fully paid up Janus Henderson ordinary shares, par value $1.50 per share, together with cash in lieu of fractional Janus Henderson ordinary shares (the \u201cMerger Consideration\u201d).",
+                "Pursuant to the Merger Agreement, at the Effective Time, each JCG restricted stock award that was outstanding immediately prior to the Effective Time became converted into a number of restricted shares of Janus Henderson multiplied by the Exchange Ratio. 3 The foregoing references to the Merger and the Merger Agreement do not purport to be complete and are qualified in their entirety by reference to the Merger Agreement, which was filed as Exhibit 2.1 of the JCG\u2019s Current Report on Form 8-K filed on October 3, 2016 and is incorporated by reference into this Item 2.01.",
+                "Pursuant to the Merger Agreement and in connection with the consummation of the Merger, each outstanding share of common stock of JCG was converted into the right to receive the Merger Consideration."
+              ]
+            }
+          ]
+        },
+        {
+          "cik": "0001274173",
+          "sec_name": "Janus Henderson Group Ltd.",
+          "former_names": [
+            "Janus Henderson Group Ltc. (to 2026-07-01)",
+            "JANUS HENDERSON GROUP PLC (to 2026-06-30)",
+            "HENDERSON GROUP PLC (to 2017-05-25)",
+            "HHG PLC (to 2005-04-18)"
+          ],
+          "filed_near_the_join": [
+            "2017-05-30 8-K 0001104659-17-036183 items 1.01,2.01,2.03,3.02,3.03,5.02,5.03,5.05,9.01",
+            "2017-05-30 8-K 0001104659-17-036175 items 7.01,8.01,9.01"
+          ],
+          "read": [
+            {
+              "filed": "2017-05-30",
+              "form": "8-K",
+              "accession": "0001104659-17-036183",
+              "items": "1.01,2.01,2.03,3.02,3.03,5.02,5.03,5.05,9.01",
+              "sentences": [
+                "The executive committee consists of 10 members as follows: Name Age Position Andrew Formica 46 Director and co-Chief Executive Officer Richard Weil 53 Director and co-Chief Executive Officer Roger Thompson 49 Chief Financial Officer Enrique Chang 54 Global Chief Investment Officer Phil Wagstaff 53 Global Head of Distribution Bruce Koepfgen 64 Head of North America Rob Adams 52 Head of Asia Pacific Jennifer McPeek 47 Chief Operating and Strategy Officer David Kowalski 60 Chief Risk Officer Jacqui Irvine 45 Group General Counsel and Company Secretary Set forth below are brief biographical descriptions of the members of the Janus Henderson executive committee.",
+                "He was a member of the board of trustees for the PIMCO funds from February 2009 to February 2010 and PIMCO\u2019s Chief Operating Officer from 2000 to 2009, during which time he led the development of PIMCO\u2019s global business, founded PIMCO\u2019s German operations, was responsible for PIMCO\u2019s operations, technology, fund administration, finance, human resources, legal, compliance, and distribution functions, managed PIMCO\u2019s non-U.S. offices, and served on PIMCO\u2019s executive committee.",
+                "Phil Wagstaff Global Head of Distribution of Janus Henderson.",
+                "He has over 28 years of experience in the fund management industry and was the Global Head of Distribution at Henderson beginning in 2012.",
+                "Prior to this he was Global Head of Distribution at Gartmore Investment Management Limited from 2007 to 2011, and he has also held managing director roles in U.K.",
+                "From 7 1992 to 2000, he served as General Manager, Distribution and Marketing, for Colonial First State Investments Australia.",
+                "He served in various capacities overseeing distributor, investment adviser and investment company compliance for 50 open-end funds, 39 closed-end funds and 3,000 unit investment trusts.",
+                "Trading Symbol Effective May 30, 2017, the Company\u2019s ordinary shares trade under the ticker symbol \u201cJHG\u201d on the New York Stock Exchange with the new CUSIP number of G4474Y 214."
+              ]
+            },
+            {
+              "filed": "2017-05-30",
+              "form": "8-K",
+              "accession": "0001104659-17-036175",
+              "items": "7.01,8.01,9.01",
+              "sentences": [
+                "As previously announced, as of May 30, 2017, Henderson\u2019s ordinary shares have been cancelled from the UKLA Official List and have ceased trading on the main market of the London Stock Exchange."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "XL",
+      "last": "2016-07-22",
+      "first": "2016-07-25",
+      "ciks": [
+        "0000875159"
+      ],
+      "window": [
+        "2016-07-10",
+        "2016-08-02"
+      ],
+      "companies": [
+        {
+          "cik": "0000875159",
+          "sec_name": "XL GROUP LTD",
+          "former_names": [
+            "XL GROUP PLC (to 2016-07-13)",
+            "XL CAPITAL LTD (to 2010-07-01)",
+            "EXEL LTD (to 1999-02-19)"
+          ],
+          "filed_near_the_join": [
+            "2016-07-13 8-K 0000875159-16-000154 items 8.01,9.01",
+            "2016-07-25 25-NSE 0000876661-16-001140 items ",
+            "2016-07-25 8-K12B 0000875159-16-000163 items 1.01,3.02,3.03,5.01,5.02,8.01,9.01",
+            "2016-07-27 8-K 0000875159-16-000171 items 2.02,9.01"
+          ],
+          "read": [
+            {
+              "filed": "2016-07-13",
+              "form": "8-K",
+              "accession": "0000875159-16-000154",
+              "items": "8.01,9.01",
+              "sentences": []
+            },
+            {
+              "filed": "2016-07-25",
+              "form": "8-K12B",
+              "accession": "0000875159-16-000163",
+              "items": "1.01,3.02,3.03,5.01,5.02,8.01,9.01",
+              "sentences": [
+                "(the \u201cNYSE\u201d) under the symbol \u201cXL\u201d and registered under Section 12(b) of the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d).",
+                "The XL-Bermuda common shares will begin trading on the NYSE under the symbol \u201cXL,\u201d the same symbol under which the XL-Ireland ordinary shares previously traded, at the opening of the NYSE on July 25, 2016.",
+                "The XL-Bermuda common shares also will begin trading on the Bermuda Stock Exchange in place of the XL-Ireland ordinary shares at the opening of the Bermuda Stock Exchange on July 25, 2016.",
+                "As described above under the heading \u201cBackground,\u201d on July 25, 2016, pursuant to the Redomestication, all of the existing XL-Ireland ordinary shares were cancelled, the reserves created on cancellation of the XL-Ireland ordinary shares were used to issue XL-Ireland ordinary shares to XL-Bermuda and, in return for such issuance of new XL-Ireland ordinary shares to XL-Bermuda, XL-Bermuda issued XL-Bermuda common shares to former holders of XL-Ireland ordinary shares (other than XL-Bermuda) on a one-for-one basis."
+              ]
+            },
+            {
+              "filed": "2016-07-27",
+              "form": "8-K",
+              "accession": "0000875159-16-000171",
+              "items": "2.02,9.01",
+              "sentences": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "DHC",
+      "last": "2016-06-30",
+      "first": "2016-07-01",
+      "ciks": [
+        "0001075415"
+      ],
+      "window": [
+        "2016-06-18",
+        "2016-07-09"
+      ],
+      "companies": [
+        {
+          "cik": "0001075415",
+          "sec_name": "DIVERSIFIED HEALTHCARE TRUST",
+          "former_names": [
+            "SENIOR HOUSING PROPERTIES TRUST (to 2019-11-07)"
+          ],
+          "filed_near_the_join": [
+            "2016-06-20 8-K 0001104659-16-128207 items 3.01",
+            "2016-06-30 25 0001104659-16-130417 items ",
+            "2016-06-30 25 0001104659-16-130416 items ",
+            "2016-06-30 25 0001104659-16-130413 items ",
+            "2016-07-01 8-K 0001104659-16-130814 items 1.01,7.01,9.01"
+          ],
+          "read": [
+            {
+              "filed": "2016-06-20",
+              "form": "8-K",
+              "accession": "0001104659-16-128207",
+              "items": "3.01",
+              "sentences": [
+                "The Common Shares and the Notes have been authorized for listing on The NASDAQ Stock Market LLC, or the NASDAQ, and are expected to begin trading on the NASDAQ at the commencement of trading on July 1, 2016.",
+                "The Common Shares will continue to trade under the symbol \u201cSNH\u201d, the 5.625% Notes will trade under the symbol \u201cSNHNI\u201d (NYSE: SNHN) and the 6.25% Notes will trade under the symbol \u201cSNHNL\u201d (NYSE: SNHO).",
+                "The Company\u2019s Board of Trustees approved the delisting of the Common Shares and the Notes from the NYSE and the listing and trading of the Common Shares and the Notes on the NASDAQ on June 17, 2016.",
+                "FOR EXAMPLE, THIS REPORT STATES THAT THE COMMON SHARES AND THE NOTES ARE EXPECTED TO BEGIN TRADING ON THE NASDAQ ON JULY 1, 2016;"
+              ]
+            },
+            {
+              "filed": "2016-07-01",
+              "form": "8-K",
+              "accession": "0001104659-16-130814",
+              "items": "1.01,7.01,9.01",
+              "sentences": [
+                "Information Regarding Certain Relationships and Related Person Transactions Five Star was our 100% owned subsidiary until we distributed its common shares to our shareholders in 2001."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "SVC",
+      "last": "2016-06-30",
+      "first": "2016-07-01",
+      "ciks": [
+        "0000945394"
+      ],
+      "window": [
+        "2016-06-18",
+        "2016-07-09"
+      ],
+      "companies": [
+        {
+          "cik": "0000945394",
+          "sec_name": "Service Properties Trust",
+          "former_names": [
+            "HOSPITALITY PROPERTIES TRUST (to 2019-09-23)"
+          ],
+          "filed_near_the_join": [
+            "2016-06-20 8-K 0001104659-16-128205 items 3.01",
+            "2016-06-22 8-K 0001104659-16-128847 items 1.01,9.01",
+            "2016-06-30 25 0001104659-16-130404 items ",
+            "2016-06-30 25 0001104659-16-130403 items ",
+            "2016-07-01 8-K 0001104659-16-130619 items 8.01,9.01"
+          ],
+          "read": [
+            {
+              "filed": "2016-06-20",
+              "form": "8-K",
+              "accession": "0001104659-16-128205",
+              "items": "3.01",
+              "sentences": [
+                "The Common Shares and the Preferred Shares have been authorized for listing on The NASDAQ Stock Market LLC, or the NASDAQ, and are expected to begin trading on the NASDAQ at the commencement of trading on July 1, 2016.",
+                "The Common Shares will continue to trade under the symbol \u201cHPT\u201d and the Preferred Shares will trade under the symbol \u201cHPTRP\u201d (NYSE: HPT-PD).",
+                "The Company\u2019s Board of Trustees approved the delisting of the Common Shares and the Preferred Shares from the NYSE and the listing and trading of the Common Shares and the Preferred Shares on the NASDAQ on June 17, 2016.",
+                "FOR EXAMPLE, THIS REPORT STATES THAT THE COMMON SHARES AND THE PREFERRED SHARES ARE EXPECTED TO BEGIN TRADING ON THE NASDAQ ON JULY 1, 2016;"
+              ]
+            },
+            {
+              "filed": "2016-06-22",
+              "form": "8-K",
+              "accession": "0001104659-16-128847",
+              "items": "1.01,9.01",
+              "sentences": [
+                "Information Regarding Certain Relationships and Related Person Transactions TA was our 100% owned subsidiary until we distributed its common shares to our shareholders in 2007."
+              ]
+            },
+            {
+              "filed": "2016-07-01",
+              "form": "8-K",
+              "accession": "0001104659-16-130619",
+              "items": "8.01,9.01",
+              "sentences": [
+                "Information Regarding Certain Relationships and Related Person Transactions TA was our 100% owned subsidiary until we distributed its common shares to our shareholders in 2007."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "UAA",
+      "last": "2016-04-07",
+      "first": "2016-04-08",
+      "ciks": [
+        "0001336917"
+      ],
+      "days_before": 75,
+      "window": [
+        "2016-01-23",
+        "2016-04-16"
+      ],
+      "companies": [
+        {
+          "cik": "0001336917",
+          "sec_name": "Under Armour, Inc.",
+          "former_names": [],
+          "filed_near_the_join": [
+            "2016-01-28 8-K 0001336917-16-000061 items 2.02,9.01",
+            "2016-03-04 8-K 0001336917-16-000066 items 7.01,9.01",
+            "2016-03-16 8-K 0001336917-16-000068 items 8.01,9.01"
+          ],
+          "read": [
+            {
+              "filed": "2016-01-28",
+              "form": "8-K",
+              "accession": "0001336917-16-000061",
+              "items": "2.02,9.01",
+              "sentences": []
+            },
+            {
+              "filed": "2016-03-04",
+              "form": "8-K",
+              "accession": "0001336917-16-000066",
+              "items": "7.01,9.01",
+              "sentences": []
+            },
+            {
+              "filed": "2016-03-16",
+              "form": "8-K",
+              "accession": "0001336917-16-000068",
+              "items": "8.01,9.01",
+              "sentences": [
+                "(the \u201cCompany\u201d) issued a press release announcing that the Board of Directors of the Company has approved the issuance of the Company\u2019s new Class C non-voting common stock through a stock dividend to existing shareholders.",
+                "Exhibit 99.1: Under Armour, Inc. press release dated March 16, 2016 announcing dividend of Class C common stock."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

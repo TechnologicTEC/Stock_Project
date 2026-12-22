@@ -1,0 +1,65 @@
+{
+  "run": {
+    "repo_commit": "aa6cfdad0b90b64cd07fc0a504746c0d7d47ad79",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "passages gathered for the lead to read; nothing is decided here",
+  "company": "0001722992",
+  "name_in_its_filing_list": "SMTA Liquidating Trust",
+  "forms_it_filed": [
+    "10-12B",
+    "10-12B/A",
+    "10-K",
+    "10-Q",
+    "15-12B",
+    "25-NSE",
+    "3",
+    "4",
+    "425",
+    "8-K",
+    "CERT",
+    "CORRESP",
+    "DEF 14A",
+    "DEFA14A",
+    "DEFM14A",
+    "DRS",
+    "PREM14A",
+    "S-8",
+    "S-8 POS",
+    "SC 13G",
+    "SC 13G/A",
+    "UPLOAD"
+  ],
+  "sec_calls": {
+    "filing_indexes": 1,
+    "older_filing_lists": 0,
+    "filings": 2
+  },
+  "documents": [
+    {
+      "form": "10-12B/A",
+      "filed": "2018-05-04",
+      "accession": "0001193125-18-153015",
+      "chars": 12247,
+      "the_word_symbol_occurs": 0,
+      "passages": []
+    },
+    {
+      "form": "10-K",
+      "filed": "2019-03-22",
+      "accession": "0001722992-19-000012",
+      "chars": 504882,
+      "the_word_symbol_occurs": 2,
+      "passages": [
+        "Our common shares are listed on the NYSE under the symbol \u201cSMTA",
+        "strant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities MARKET INFORMATION FOR COMMON SHARE, HOLDERS OF RECORD AND DIVIDEND POLICY Our common shares are traded on the NYSE under the symbol \u201cSMTA"
+      ]
+    }
+  ]
+}

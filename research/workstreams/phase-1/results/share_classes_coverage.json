@@ -1,0 +1,517 @@
+{
+  "run": {
+    "repo_commit": "9c2001fd14e99c6ab9333021e1b3435c1f1a837f",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "a count of name-months before the ruling is put into the market cap; nothing is changed",
+  "by_kind_of_ruling": {
+    "average": {
+      "name_months": 6241,
+      "the ruling's count only": 5367,
+      "neither": 640,
+      "both": 166,
+      "both: ordinary over ruling within 2%": 52,
+      "both: ordinary over ruling between 10% and 2x": 8,
+      "an ordinary count only": 68,
+      "both: ordinary over ruling beyond 2x": 10,
+      "both: ordinary over ruling within 10%": 96
+    },
+    "berkshire": {
+      "name_months": 132,
+      "the ruling's count only": 4,
+      "neither": 128
+    },
+    "visa": {
+      "name_months": 132,
+      "neither": 3,
+      "the ruling's count only": 129
+    },
+    "none": {
+      "name_months": 1065,
+      "neither": 1003,
+      "an ordinary count only": 62
+    }
+  },
+  "the_group_months_with_neither_by_month_of_the_year": {
+    "01": 31,
+    "02": 39,
+    "03": 35,
+    "04": 39,
+    "05": 220,
+    "06": 29,
+    "07": 20,
+    "08": 47,
+    "09": 36,
+    "10": 39,
+    "11": 76,
+    "12": 29
+  },
+  "by_name": {
+    "ABNB": {
+      "name_months": 39,
+      "the ruling's count only": 36,
+      "neither": 3
+    },
+    "ACN": {
+      "name_months": 132,
+      "the ruling's count only": 132
+    },
+    "AMCX": {
+      "name_months": 60,
+      "the ruling's count only": 55,
+      "neither": 5
+    },
+    "AMH": {
+      "name_months": 33,
+      "the ruling's count only": 30,
+      "neither": 3
+    },
+    "AOS": {
+      "name_months": 132,
+      "the ruling's count only": 124,
+      "neither": 6,
+      "both": 2,
+      "both: between 10% and 2x": 2
+    },
+    "APPF": {
+      "name_months": 32,
+      "the ruling's count only": 32
+    },
+    "ARES": {
+      "name_months": 12,
+      "neither": 12
+    },
+    "BF-B": {
+      "name_months": 132,
+      "the ruling's count only": 81,
+      "both": 48,
+      "both: within 2%": 45,
+      "both: between 10% and 2x": 3,
+      "an ordinary count only": 2,
+      "neither": 1
+    },
+    "BIO": {
+      "name_months": 132,
+      "the ruling's count only": 124,
+      "neither": 8
+    },
+    "BRK-B": {
+      "name_months": 132,
+      "the ruling's count only": 4,
+      "neither": 128
+    },
+    "BSY": {
+      "name_months": 14,
+      "the ruling's count only": 13,
+      "neither": 1
+    },
+    "CHTR": {
+      "name_months": 123,
+      "both": 4,
+      "both: between 10% and 2x": 2,
+      "both: within 2%": 2,
+      "the ruling's count only": 119
+    },
+    "CHWY": {
+      "name_months": 25,
+      "the ruling's count only": 23,
+      "neither": 2
+    },
+    "CMCSA": {
+      "name_months": 132,
+      "the ruling's count only": 132
+    },
+    "CME": {
+      "name_months": 132,
+      "the ruling's count only": 123,
+      "neither": 9
+    },
+    "CNM": {
+      "name_months": 37,
+      "the ruling's count only": 34,
+      "neither": 3
+    },
+    "COKE": {
+      "name_months": 53,
+      "neither": 53
+    },
+    "CVNA": {
+      "name_months": 12,
+      "neither": 12
+    },
+    "DASH": {
+      "name_months": 21,
+      "the ruling's count only": 19,
+      "neither": 2
+    },
+    "DBX": {
+      "name_months": 42,
+      "the ruling's count only": 39,
+      "neither": 3
+    },
+    "DDOG": {
+      "name_months": 17,
+      "the ruling's count only": 16,
+      "neither": 1
+    },
+    "DDS": {
+      "name_months": 40,
+      "neither": 40
+    },
+    "DKS": {
+      "name_months": 132,
+      "the ruling's count only": 130,
+      "neither": 2
+    },
+    "DLB": {
+      "name_months": 40,
+      "the ruling's count only": 39,
+      "neither": 1
+    },
+    "DUOL": {
+      "name_months": 32,
+      "neither": 32
+    },
+    "ECHO": {
+      "name_months": 21,
+      "the ruling's count only": 19,
+      "neither": 2
+    },
+    "EL": {
+      "name_months": 132,
+      "the ruling's count only": 125,
+      "neither": 7
+    },
+    "ERIE": {
+      "name_months": 40,
+      "neither": 40
+    },
+    "EV": {
+      "name_months": 63,
+      "both": 40,
+      "both: within 10%": 40,
+      "an ordinary count only": 4,
+      "the ruling's count only": 17,
+      "neither": 2
+    },
+    "EVR": {
+      "name_months": 105,
+      "the ruling's count only": 96,
+      "neither": 9
+    },
+    "EXPE": {
+      "name_months": 132,
+      "the ruling's count only": 66,
+      "neither": 3,
+      "both": 58,
+      "both: within 10%": 56,
+      "both: within 2%": 2,
+      "an ordinary count only": 5
+    },
+    "F": {
+      "name_months": 132,
+      "the ruling's count only": 130,
+      "neither": 2
+    },
+    "FHI": {
+      "name_months": 132,
+      "the ruling's count only": 117,
+      "neither": 15
+    },
+    "FOX": {
+      "name_months": 93,
+      "an ordinary count only": 2,
+      "both": 5,
+      "both: beyond 2x": 5,
+      "neither": 7,
+      "the ruling's count only": 79
+    },
+    "FOXA": {
+      "name_months": 93,
+      "an ordinary count only": 2,
+      "both": 5,
+      "both: beyond 2x": 5,
+      "neither": 7,
+      "the ruling's count only": 79
+    },
+    "GEF": {
+      "name_months": 132,
+      "neither": 132
+    },
+    "GHC": {
+      "name_months": 132,
+      "the ruling's count only": 126,
+      "neither": 6
+    },
+    "GWR": {
+      "name_months": 48,
+      "the ruling's count only": 44,
+      "neither": 4
+    },
+    "H": {
+      "name_months": 38,
+      "the ruling's count only": 36,
+      "neither": 2
+    },
+    "HIMS": {
+      "name_months": 21,
+      "the ruling's count only": 19,
+      "neither": 2
+    },
+    "HLI": {
+      "name_months": 36,
+      "the ruling's count only": 34,
+      "neither": 2
+    },
+    "HLNE": {
+      "name_months": 27,
+      "neither": 27
+    },
+    "HOOD": {
+      "name_months": 15,
+      "the ruling's count only": 15
+    },
+    "HRL": {
+      "name_months": 132,
+      "the ruling's count only": 124,
+      "neither": 8
+    },
+    "HSY": {
+      "name_months": 132,
+      "the ruling's count only": 2,
+      "both": 2,
+      "both: within 2%": 2,
+      "an ordinary count only": 53,
+      "neither": 75
+    },
+    "IBKR": {
+      "name_months": 107,
+      "the ruling's count only": 98,
+      "neither": 9
+    },
+    "ISCA": {
+      "name_months": 46,
+      "the ruling's count only": 42,
+      "neither": 4
+    },
+    "LAMR": {
+      "name_months": 132,
+      "the ruling's count only": 121,
+      "neither": 11
+    },
+    "LEN": {
+      "name_months": 132,
+      "neither": 17,
+      "the ruling's count only": 115
+    },
+    "MA": {
+      "name_months": 132,
+      "the ruling's count only": 130,
+      "neither": 2
+    },
+    "MDP": {
+      "name_months": 52,
+      "the ruling's count only": 50,
+      "neither": 2
+    },
+    "META": {
+      "name_months": 132,
+      "the ruling's count only": 130,
+      "neither": 2
+    },
+    "MKC": {
+      "name_months": 132,
+      "the ruling's count only": 132
+    },
+    "NKE": {
+      "name_months": 132,
+      "both": 2,
+      "both: within 2%": 1,
+      "both: between 10% and 2x": 1,
+      "the ruling's count only": 119,
+      "neither": 11
+    },
+    "NWS": {
+      "name_months": 132,
+      "the ruling's count only": 118,
+      "neither": 14
+    },
+    "NWSA": {
+      "name_months": 132,
+      "the ruling's count only": 118,
+      "neither": 14
+    },
+    "NYT": {
+      "name_months": 132,
+      "the ruling's count only": 127,
+      "neither": 5
+    },
+    "OKTA": {
+      "name_months": 20,
+      "the ruling's count only": 20
+    },
+    "PBF": {
+      "name_months": 89,
+      "neither": 7,
+      "the ruling's count only": 82
+    },
+    "PINS": {
+      "name_months": 12,
+      "the ruling's count only": 11,
+      "neither": 1
+    },
+    "PLNT": {
+      "name_months": 42,
+      "neither": 42
+    },
+    "REGN": {
+      "name_months": 132,
+      "the ruling's count only": 123,
+      "neither": 9
+    },
+    "RL": {
+      "name_months": 132,
+      "the ruling's count only": 121,
+      "neither": 11
+    },
+    "RYAN": {
+      "name_months": 30,
+      "neither": 30
+    },
+    "SAM": {
+      "name_months": 129,
+      "neither": 28,
+      "the ruling's count only": 101
+    },
+    "SF": {
+      "name_months": 132,
+      "an ordinary count only": 50,
+      "neither": 82
+    },
+    "SKX": {
+      "name_months": 117,
+      "the ruling's count only": 107,
+      "neither": 10
+    },
+    "SKYD": {
+      "name_months": 132,
+      "neither": 120,
+      "an ordinary count only": 12
+    },
+    "SPG": {
+      "name_months": 132,
+      "neither": 71,
+      "the ruling's count only": 61
+    },
+    "STZ": {
+      "name_months": 132,
+      "neither": 132
+    },
+    "TAP": {
+      "name_months": 129,
+      "the ruling's count only": 118,
+      "neither": 11
+    },
+    "TKO": {
+      "name_months": 100,
+      "neither": 100
+    },
+    "TR": {
+      "name_months": 72,
+      "the ruling's count only": 66,
+      "neither": 6
+    },
+    "TSN": {
+      "name_months": 132,
+      "neither": 132
+    },
+    "TTD": {
+      "name_months": 14,
+      "the ruling's count only": 13,
+      "neither": 1
+    },
+    "UA": {
+      "name_months": 74,
+      "the ruling's count only": 55,
+      "neither": 19
+    },
+    "UA/UAA": {
+      "name_months": 42,
+      "neither": 5,
+      "the ruling's count only": 37
+    },
+    "UAA": {
+      "name_months": 78,
+      "the ruling's count only": 59,
+      "neither": 19
+    },
+    "UHS": {
+      "name_months": 132,
+      "the ruling's count only": 121,
+      "neither": 11
+    },
+    "UPS": {
+      "name_months": 132,
+      "the ruling's count only": 122,
+      "neither": 10
+    },
+    "V": {
+      "name_months": 132,
+      "neither": 3,
+      "the ruling's count only": 129
+    },
+    "VIAB": {
+      "name_months": 48,
+      "the ruling's count only": 44,
+      "neither": 4
+    },
+    "VICR": {
+      "name_months": 31,
+      "the ruling's count only": 29,
+      "neither": 2
+    },
+    "VNOM": {
+      "name_months": 27,
+      "neither": 27
+    },
+    "VSH": {
+      "name_months": 108,
+      "the ruling's count only": 99,
+      "neither": 9
+    },
+    "WDAY": {
+      "name_months": 24,
+      "the ruling's count only": 24
+    },
+    "WLY": {
+      "name_months": 90,
+      "the ruling's count only": 83,
+      "neither": 7
+    },
+    "WMG": {
+      "name_months": 30,
+      "neither": 30
+    },
+    "WSO": {
+      "name_months": 132,
+      "the ruling's count only": 73,
+      "neither": 59
+    },
+    "WTS": {
+      "name_months": 58,
+      "the ruling's count only": 53,
+      "neither": 5
+    },
+    "XYZ": {
+      "name_months": 17,
+      "the ruling's count only": 16,
+      "neither": 1
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "run": {
+    "repo_commit": "19959eacf573533e2a61028b5d1fcc5dfbb0a859",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "the_read": {
+    "file": "prod_bars_read.json",
+    "read_at_utc": "2026-12-07T09:14:21.177418+00:00",
+    "statements_sent_then": 4
+  },
+  "calls_made_by_this_script": 0,
+  "same_close_within": 0.0001,
+  "each": {
+    "Q": {
+      "production": {
+        "bars": 274,
+        "first_day": "2025-11-03",
+        "last_day": "2026-12-04",
+        "sources": [
+          "alpaca"
+        ]
+      },
+      "what_p1_g1_hands_the_engine": "bars only from 2025-11-03",
+      "the_stores_first_day_is_that_day": true
+    },
+    "SKYD": {
+      "production": {
+        "bars": 335,
+        "first_day": "2025-08-07",
+        "last_day": "2026-12-04",
+        "sources": [
+          "alpaca"
+        ]
+      },
+      "what_p1_g1_hands_the_engine": "bars only from 2025-08-07",
+      "the_stores_first_day_is_that_day": true
+    },
+    "CR": {
+      "production": {
+        "bars": 304,
+        "first_day": "2025-09-22",
+        "last_day": "2026-12-04",
+        "sources": [
+          "alpaca"
+        ]
+      },
+      "the_labs_first_own_day": "2023-04-04",
+      "stored_bars_on_days_the_lab_rules_not_the_keys_own": 0,
+      "first_of_them": null,
+      "last_of_them": null,
+      "on_those_days_against_the_labs_split_adjusted_file": {
+        "days_in_both": 0,
+        "same_close": 0,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "on_those_days_against_the_labs_closes_as_traded": {
+        "days_in_both": 0,
+        "same_close": 0,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "on_the_keys_own_days_against_the_labs_split_adjusted_file": {
+        "days_in_both": 300,
+        "same_close": 300,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "closes_at_the_pass": {
+        "2023-04-03": {
+          "production": null,
+          "the_labs_split_adjusted": 114.42,
+          "the_labs_as_traded": 114.42
+        },
+        "2023-04-04": {
+          "production": null,
+          "the_labs_split_adjusted": 79.0,
+          "the_labs_as_traded": 79.0
+        }
+      }
+    },
+    "SW": {
+      "production": {
+        "bars": 1598,
+        "first_day": "2020-07-28",
+        "last_day": "2026-12-04",
+        "sources": [
+          "alpaca"
+        ]
+      },
+      "the_labs_first_own_day": "2024-07-08",
+      "stored_bars_on_days_the_lab_rules_not_the_keys_own": 991,
+      "first_of_them": "2020-07-28",
+      "last_of_them": "2024-07-05",
+      "on_those_days_against_the_labs_split_adjusted_file": {
+        "days_in_both": 991,
+        "same_close": 991,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "on_those_days_against_the_labs_closes_as_traded": {
+        "days_in_both": 991,
+        "same_close": 991,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "on_the_keys_own_days_against_the_labs_split_adjusted_file": {
+        "days_in_both": 603,
+        "same_close": 603,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      },
+      "closes_at_the_pass": {
+        "2024-07-05": {
+          "production": 51.51,
+          "the_labs_split_adjusted": 51.51,
+          "the_labs_as_traded": 51.51
+        },
+        "2024-07-08": {
+          "production": 46.22,
+          "the_labs_split_adjusted": 46.22,
+          "the_labs_as_traded": 46.22
+        }
+      },
+      "on_those_days_against_the_labs_WRK_file_as_traded": {
+        "days_in_both": 991,
+        "same_close": 991,
+        "differ": 0,
+        "first_differ": null,
+        "last_differ": null
+      }
+    }
+  },
+  "goes_on_the_phase_4_list": [
+    "SW"
+  ],
+  "not_shown_by_this_read": "what the monthly job fetches from Alpaca for days production's store lacks"
+}

@@ -1,0 +1,65 @@
+{
+  "run": {
+    "repo_commit": "6b9e2db724079cedd8d2c9b203a4577e569f7615",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "levels only: what the loader hands the engine for WRK around Ingevity's spin-off; no return, no score",
+  "each": [
+    {
+      "asked_for": "2016-05-16",
+      "bars_handed": 93,
+      "first_bar_handed": "2016-01-04",
+      "last_bar_handed": "2016-05-16",
+      "close_as_traded": {
+        "13_may": 42.56,
+        "16_may": 39.63
+      },
+      "the_engines_factor_for_the_day": 0.8985036275695284,
+      "close_handed_for_13_may": 38.24029678268826,
+      "expected": 38.24031438935913,
+      "gap": 1.760667086614376e-05,
+      "rounding_allows": 0.019141853083434097,
+      "the_doors_figure_of_7_dec": 38.240297,
+      "close_handed_for_16_may": 39.63,
+      "close_as_traded_handed_with_it": 39.63,
+      "how_the_bars_before_end": null,
+      "1_equal_within_rounding": true,
+      "2_the_doors_figure": true,
+      "3_the_day_itself_unchanged": true,
+      "4_no_cut": true,
+      "5_nothing_later": true
+    },
+    {
+      "asked_for": "2016-05-31",
+      "bars_handed": 103,
+      "first_bar_handed": "2016-01-04",
+      "last_bar_handed": "2016-05-31",
+      "close_as_traded": {
+        "13_may": 42.56,
+        "16_may": 39.63
+      },
+      "the_engines_factor_for_the_day": 0.8985036275695284,
+      "close_handed_for_13_may": 38.24029678268826,
+      "expected": 38.24031438935913,
+      "gap": 1.760667086614376e-05,
+      "rounding_allows": 0.019141853083434097,
+      "the_doors_figure_of_7_dec": 38.240297,
+      "close_handed_for_16_may": 39.63,
+      "close_as_traded_handed_with_it": 39.61,
+      "how_the_bars_before_end": null,
+      "1_equal_within_rounding": true,
+      "2_the_doors_figure": true,
+      "3_the_day_itself_unchanged": true,
+      "4_no_cut": true,
+      "5_nothing_later": true
+    }
+  ],
+  "passes": true
+}

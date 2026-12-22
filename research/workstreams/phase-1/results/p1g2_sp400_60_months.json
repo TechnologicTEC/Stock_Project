@@ -1,0 +1,61 @@
+{
+  "run": {
+    "repo_commit": "4e9d10219ab8e9470871d451eb15ee1fc56ecee6",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring and research/registry/phase-1.yaml (P1-G2, the addition of 5 Dec 2026), both committed before the run",
+  "what_this_is": "the S&P 400 half of gate P1-G2 on all 60 months of Phase 0's saved panel, after the lock lifted; a check of the tool",
+  "index": "sp400",
+  "rows": 30043,
+  "rows_entered_before_1_september_2021": 584,
+  "entry_days_before_1_september_2021": [
+    "2021-08-02"
+  ],
+  "on_all_60_months": {
+    "the_labs_figure": {
+      "mean_ic": 0.0226,
+      "t": 1.66,
+      "months": 60
+    },
+    "unrounded": {
+      "mean_ic": 0.02264543771863662,
+      "t": 1.662098405936764
+    },
+    "points": 23730,
+    "bar_students_t": 2.000995378088267,
+    "clears_the_bar": false,
+    "must_match": {
+      "mean_ic": 0.0226,
+      "t": 1.66,
+      "months": 60
+    },
+    "passes": true
+  },
+  "on_the_59_months_entered_from_1_september_2021": {
+    "the_labs_figure": {
+      "mean_ic": 0.02,
+      "t": 1.47,
+      "months": 59
+    },
+    "unrounded": {
+      "mean_ic": 0.019980371032065677,
+      "t": 1.470244474547969
+    },
+    "points": 23337,
+    "bar_students_t": 2.0017174841452356,
+    "clears_the_bar": false,
+    "must_match": {
+      "mean_ic": 0.02,
+      "t": 1.47,
+      "months": 59
+    },
+    "passes": true
+  },
+  "passes": true
+}

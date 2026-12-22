@@ -1,0 +1,77 @@
+{
+  "run": {
+    "repo_commit": "bb31865d5f2a87998ea576169c37093a8c8b917b",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "passages gathered for the lead to read; nothing is decided here",
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 3
+  },
+  "rows": [
+    {
+      "key": "XRX",
+      "day": "2017-01-03",
+      "company": "0000108772",
+      "company_name": "XEROX CORP",
+      "document": {
+        "form": "10-K",
+        "filed": "2017-02-27",
+        "accession": "0000108772-17-000008",
+        "name": "xrx-123116x10xk.htm",
+        "chars": 457704,
+        "the_words_for_each_or_for_every_occur": 11,
+        "passages_found": 1,
+        "passages": [
+          "Xerox Corporation stockholders received one share of Conduent\u2019s common stock for every five shares of Xerox Corporation\u2019s common stock held as of the close of business on the record date"
+        ]
+      }
+    },
+    {
+      "key": "HSIC",
+      "day": "2019-02-08",
+      "company": "0001000228",
+      "company_name": "HENRY SCHEIN INC",
+      "document": {
+        "form": "10-K",
+        "filed": "2019-02-20",
+        "accession": "0001000228-19-000015",
+        "name": "the10k_2018.htm",
+        "chars": 595738,
+        "the_words_for_each_or_for_every_occur": 13,
+        "passages_found": 1,
+        "passages": [
+          "Subsequent to the Share Sale, we distributed, on a pro rata basis, all of the shares of the common stock of Covetrus held by us to our stockholders of record as of the close of business on January 17, 2019 (the \u201cAnimal Health Spin-off\u201d)"
+        ]
+      }
+    },
+    {
+      "key": "TT",
+      "day": "2020-03-02",
+      "company": "0001466258",
+      "company_name": "Trane Technologies plc",
+      "document": {
+        "form": "10-Q",
+        "filed": "2020-05-05",
+        "accession": "0001466258-20-000117",
+        "name": "tt-10qxq1x03312020.htm",
+        "chars": 152353,
+        "the_words_for_each_or_for_every_occur": 6,
+        "passages_found": 3,
+        "passages": [
+          "(Gardner Denver) whereby the Company separated its former Industrial segment (Ingersoll Rand Industrial) through a pro rata distribution to shareholders of record as of February 24, 2020",
+          "Ingersoll Rand Industrial employees will continue to participate in the plan with the target number of PSUs prorated based on the portion of the performance cycle completed as of the transaction date with payout based on actual performance at the end of the respective three year performance period for each award",
+          "(Gardner Denver) whereby we separated our former Industrial segment (Ingersoll Rand Industrial) through a pro rata distribution to shareholders of record as of February 24, 2020"
+        ]
+      }
+    }
+  ]
+}

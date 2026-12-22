@@ -1,0 +1,48 @@
+{
+  "source": "Alpaca daily bars as traded, read only, for the close on the day of five companies that already traded and were handed out in a spin-off no list holds (Tane, 8 and 12 Dec 2026), by research/workstreams/phase-1/seven_closes_on_the_day.py",
+  "pulled_at": "2026-12-11T23:00:28.817125+00:00",
+  "files": [
+    {
+      "file": "BRBR.first.json",
+      "rows": 27,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1277,
+      "sha256": "5c09a1c58dd7bd2da964e6bfcfef1e6e241ac7a91407519bf4c3ab4d05c434b8"
+    },
+    {
+      "file": "NXT.first.json",
+      "rows": 26,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1252,
+      "sha256": "cde0d4286ab162a7514ab6ad3dc600c6360e4a16f7dabc0793e26614d691c244"
+    },
+    {
+      "file": "WAB.first.json",
+      "rows": 25,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1201,
+      "sha256": "0fcf21f458140aaaeba084664ea4701cb10e148cac16e7ef7f135dc629e9a96d"
+    },
+    {
+      "file": "WAB.second.json",
+      "rows": 30,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1406,
+      "sha256": "8f6121206a0ade3aab10110c591794160921d20e0f9d3a2ad830ab1170a03f65"
+    },
+    {
+      "file": "WAT.first.json",
+      "rows": 25,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1239,
+      "sha256": "ca2a4c388276cbb54223a16ed33a143a937d8404e4204111e470d3f5d928c961"
+    },
+    {
+      "file": "WBD.first.json",
+      "rows": 10,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 598,
+      "sha256": "63defb2f9e8959bc0375dd89bb13b57daebd97c6d1ad1ad5fcf7753e011dcd92"
+    }
+  ]
+}

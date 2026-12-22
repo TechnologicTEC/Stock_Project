@@ -1,0 +1,90 @@
+{
+  "run": {
+    "repo_commit": "908dc4d309b934d4a4fe888db2a23d081a95e7ae",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "passages gathered for the lead to read; nothing is decided and nothing is fixed here",
+  "key": "MAC",
+  "day": "2020-04-21",
+  "company": "0000912242",
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 2
+  },
+  "documents": [
+    {
+      "form": "8-K",
+      "filed": "2020-03-16",
+      "accession": "0001193125-20-074958",
+      "document": "d890877d8k.htm",
+      "items": "8.01,9.01",
+      "chars": 2926,
+      "plain_words": {
+        "split": 0,
+        "reverse": 0,
+        "spin": 0,
+        "distribut": 0,
+        "for every": 0,
+        "dividend": 1,
+        "separation": 0,
+        "merger": 0
+      },
+      "sentences_found": 0,
+      "sentences": [],
+      "dividend_sentences_with_a_dollar_figure": 0,
+      "dividend_sentences": []
+    },
+    {
+      "form": "10-Q",
+      "filed": "2020-05-11",
+      "accession": "0000912242-20-000007",
+      "document": "mac-20200331.htm",
+      "items": "",
+      "chars": 131897,
+      "plain_words": {
+        "split": 0,
+        "reverse": 0,
+        "spin": 0,
+        "distribut": 20,
+        "for every": 0,
+        "dividend": 22,
+        "separation": 0,
+        "merger": 1
+      },
+      "sentences_found": 37,
+      "sentences": [
+        "Yes \u2610 No \u2612 Number of shares outstanding as of May 8, 2020 of the registrant's common stock, par value $0.01 per share: 141,534,987 shares THE MACERICH COMPANY FORM 10-Q INDEX Part I Financial Information Item 1.",
+        "Exhibits 41 Signature 43 2 Table of Contents THE MACERICH COMPANY CONSOLIDATED BALANCE SHEETS (Dollars in thousands, except par value) (Unaudited) March 31, 2020 December 31, 2019 ASSETS: Property, net $ 6,558,075 $ 6,643,513 Cash and cash equivalents 652,354 100,005 Restricted cash 10,753 14,211 Tenant and other receivables, net 133,589 144,035 Right-of-use assets, net 143,637 148,087 Deferred charges and other assets, net 250,648 277,866 Due from affiliates 9,766 6,157 Investments in unconsolidated joint ventures 1,540,826 1,519,697 Total assets $ 9,299,648 $ 8,853,571 LIABILITIES AND EQUITY",
+        "Earnings Per Share (\"EPS\"): The following table reconciles the numerator and denominator used in the computation of EPS for the three months ended March 31, 2020 and 2019 (shares in thousands): For the Three Months Ended March 31, 2020 2019 Numerator Net income $ 8,731 $ 8,843 Less net income attributable to noncontrolling interests ( 1,209 ) ( 1,019 ) Net income attributable to the Company 7,522 7,824 Allocation of earnings to participating securities ( 322 ) ( 281 ) Numerator for basic and diluted EPS\u2014net income attributable to common stockholders $ 7,200 $ 7,543 Denominator Denominator for ",
+        "Combined and Condensed Balance Sheets of Unconsolidated Joint Ventures: March 31, 2020 December 31, 2019 Assets(1): Property, net $ 9,414,762 $ 9,424,591 Other assets 752,159 772,116 Total assets $ 10,166,921 $ 10,196,707 Liabilities and partners' capital(1): Mortgage and other notes payable $ 6,125,614 $ 6,144,685 Other liabilities 495,817 565,412 Company's capital 1,916,313 1,904,145 Outside partners' capital 1,629,177 1,582,465 Total liabilities and partners' capital $ 10,166,921 $ 10,196,707 Investments in unconsolidated joint ventures: Company's capital $ 1,916,313 $ 1,904,145 Basis adjus",
+        "Estimated recoveries from certain tenants for their pro rata share of real estate taxes, insurance and other shopping center operating expenses are recognized as revenues in the period the applicable expenses are incurred.",
+        "Distributions to the partner, excluding distributions of excess loan proceeds, and changes in fair value of the financing arrangement obligation are recognized as interest (income) expense in the Company's consolidated statements of operations.",
+        "During the three months ended March 31, 2020 and 2019, the Company incurred interest income in connection with the financing arrangement as follows: For the Three Months Ended March 31, 2020 2019 Distributions of the partner's share of net income $ 1,464 $ 1,897 Distributions in excess of the partner's share of net income 2,677 1,921 Adjustment to fair value of financing arrangement obligation ( 48,384 ) ( 14,265 ) $ ( 44,243 ) $ ( 10,447 ) On June 27, 2019, the Company replaced the existing mortgage note payable on Chandler Fashion Center with a new $ 256,000 loan.",
+        "In connection with the refinancing transaction, the Company distributed $ 27,945 of the excess loan proceeds to its joint venture partner, which was recorded as a reduction to the financing arrangement obligation. 13.",
+        "Stockholders' Equity: Stock Dividend On March 16, 2020, the Company announced a dividend/distribution of $ 0.50 per share for common stockholders and OP Unit holders of record on April 22, 2020.",
+        "All dividends/distributions will be paid in a combination of cash and shares of the Company's common stock and OP Units, as applicable, on June 3, 2020.",
+        "The Company plans to use the cash savings from the stock dividend to pay down its line of credit and for general corporate purposes.",
+        "Upon the occurrence of specified events and subject to the satisfaction of applicable vesting conditions, LTIP Units (after conversion into OP Units) are ultimately redeemable for common stock of the Company, or cash at the Company's option, on a one -unit for one -share basis.",
+        "The total cost of the project is estimated to be between $500.0 million and $550.0 million, with $125.0 million to $137.5 million estimated to be the Company's pro rata share.",
+        "The Company has funded $36.1 million of the total $72.1 million incurred by the joint venture as of March 31, 2020. 26 Table of Contents In connection with the closures and lease rejections of several Sears stores owned or partially owned by the Company, the Company anticipates spending between $130.0 million to $160.0 million at the Company\u2019s pro rata sha re to redevelop the Sears stores."
+      ],
+      "dividend_sentences_with_a_dollar_figure": 6,
+      "dividend_sentences": [
+        "6 Table of Contents THE MACERICH COMPANY CONSOLIDATED STATEMENTS OF CASH FLOWS (Dollars in thousands) (Unaudited) For the Three Months Ended March 31, 2020 2019 Cash flows from operating activities: Net income $ 8,731 $ 8,843 Adjustments to reconcile net income to net cash provided by operating activities: Loss on extinguishment of debt, net \u2014 351 Loss on sale or write down of assets, net 36,703 6,316 Depreciation and amortization 83,827 83,233 Amortization of premium on mortgage notes payable ( 229 ) ( 234 ) Amortization of share and unit-based plans 4,224 5,519 Straight-line rent and amortization of above and below market leases ( 243 ) ( 2,650 ) Provision for doubtful accounts 913 1,826 I",
+        "Stockholders' Equity: Stock Dividend On March 16, 2020, the Company announced a dividend/distribution of $ 0.50 per share for common stockholders and OP Unit holders of record on April 22, 2020.",
+        "The cash component of the dividend will not exceed 20 % in aggregate, or $ 0.10 per share.",
+        "\u2022 The Company recently announced a reduction to its upcoming quarterly dividend and the use of a stock dividend for at least 80% of that dividend, which if implemented on an annual basis, would allow it to retain approximately $400 million of cash (See Note 14\u2014Stockholders' Equity in the Company's Notes to the Consolidated Financial Statements).",
+        "The combination of the dividend reduction and the stock dividend will result in the Company retaining incremental cash in excess of $98 million on a quarterly basis, and approximately $400 million if implemented annually.",
+        "Cash dividends and distributions for the three months ended March 31, 2020 were $114.7 million."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "run": {
+    "repo_commit": "0c574699c3380ae7eeba1f4d8419b44816a6f13e",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring and registry phase-1.yaml (how_a_spin_offs_factor_is_compared), both committed before the run",
+  "what_this_is": "closes on one day, the factor they give and its comparison with the series' own; nothing is applied to a series",
+  "calls_made_this_run": 7,
+  "events": 17,
+  "with_a_factor": 13,
+  "listed_with_none": [
+    [
+      "CUZ",
+      "2016-10-07",
+      [
+        "PKY"
+      ]
+    ],
+    [
+      "MET",
+      "2017-08-07",
+      [
+        "BHF"
+      ]
+    ],
+    [
+      "DD",
+      "2019-04-02",
+      [
+        "DOW"
+      ]
+    ],
+    [
+      "DWDP",
+      "2019-04-02",
+      [
+        "DOW"
+      ]
+    ]
+  ],
+  "differ_by_more_than_1pct": [
+    [
+      "DHR",
+      "2016-07-05"
+    ],
+    [
+      "APD",
+      "2016-10-03"
+    ],
+    [
+      "XRX",
+      "2017-01-03"
+    ],
+    [
+      "DOV",
+      "2018-05-09"
+    ],
+    [
+      "FTV",
+      "2020-10-09"
+    ],
+    [
+      "AIV",
+      "2020-12-15"
+    ]
+  ],
+  "spin_offs_left_as_is_with_no_cited_terms": [
+    "DELL 2021-11-02",
+    "FMC 2019-03-04",
+    "HPE 2017-04-03",
+    "HPE 2017-09-01",
+    "HSIC 2019-02-08",
+    "TT 2020-03-02"
+  ],
+  "each": [
+    {
+      "key": "DHR",
+      "day": "2016-07-05",
+      "what": "spin-off (Fortive)",
+      "parents_close_on_the_day": 80.4,
+      "handed_out": [
+        {
+          "new_company": "Fortive Corporation",
+          "symbol": "FTV",
+          "rate_in_the_filing": "1/2",
+          "rate_per_share_after_the_day": 0.5,
+          "close_on_the_day": 48.6,
+          "first_bar": "2016-07-05",
+          "bars_in_the_answer": 6
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.7679083094555874,
+      "list_factor": 1.3191,
+      "the_series_factor_one_over_it": 0.7580926389204761,
+      "the_engines_factor_times_the_list_factor": 1.0129478510028653,
+      "differs_by_more_than_1pct": true
+    },
+    {
+      "key": "APD",
+      "day": "2016-10-03",
+      "what": "spin-off (Versum)",
+      "parents_close_on_the_day": 140.57,
+      "handed_out": [
+        {
+          "new_company": "Versum",
+          "symbol": "VSM",
+          "rate_in_the_filing": "1/2",
+          "rate_per_share_after_the_day": 0.5,
+          "close_on_the_day": 28.0,
+          "first_bar": "2016-10-03",
+          "bars_in_the_answer": 6
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.9094261499644174,
+      "list_factor": 1.081,
+      "the_series_factor_one_over_it": 0.9250693802035153,
+      "the_engines_factor_times_the_list_factor": 0.9830896681115352,
+      "differs_by_more_than_1pct": true
+    },
+    {
+      "key": "CUZ",
+      "day": "2016-10-07",
+      "what": "spin-off (New Parkway)",
+      "parents_close_on_the_day": 7.57,
+      "handed_out": [
+        {
+          "new_company": "New Parkway",
+          "symbol": "PKY",
+          "rate_in_the_filing": "1/8",
+          "rate_per_share_after_the_day": 0.125,
+          "close_on_the_day": null,
+          "first_bar": "2016-10-06",
+          "bars_in_the_answer": 7
+        }
+      ],
+      "no_first_close_for": [
+        "PKY"
+      ],
+      "the_engines_spin_off_factor": null,
+      "list_factor": 1.417,
+      "the_series_factor_one_over_it": 0.7057163020465772,
+      "the_engines_factor_times_the_list_factor": null,
+      "differs_by_more_than_1pct": null
+    },
+    {
+      "key": "DOC",
+      "day": "2016-11-01",
+      "what": "spin-off (Quality Care Properties)",
+      "parents_close_on_the_day": 30.47,
+      "handed_out": [
+        {
+          "new_company": "Quality Care Properties",
+          "symbol": "QCP",
+          "rate_in_the_filing": "1/5",
+          "rate_per_share_after_the_day": 0.2,
+          "close_on_the_day": 14.9,
+          "first_bar": "2016-11-01",
+          "bars_in_the_answer": 6
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.910911808669656,
+      "list_factor": 1.0981,
+      "the_series_factor_one_over_it": 0.9106638739641197,
+      "the_engines_factor_times_the_list_factor": 1.0002722571001494,
+      "differs_by_more_than_1pct": false
+    },
+    {
+      "key": "CAG",
+      "day": "2016-11-10",
+      "what": "spin-off (Lamb Weston)",
+      "parents_close_on_the_day": 34.3,
+      "handed_out": [
+        {
+          "new_company": "Lamb Weston",
+          "symbol": "LW",
+          "rate_in_the_filing": "1/3",
+          "rate_per_share_after_the_day": 0.3333333333333333,
+          "close_on_the_day": 30.33,
+          "first_bar": "2016-11-10",
+          "bars_in_the_answer": 6
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.77234857014186,
+      "list_factor": 1.285,
+      "the_series_factor_one_over_it": 0.7782101167315175,
+      "the_engines_factor_times_the_list_factor": 0.9924679126322901,
+      "differs_by_more_than_1pct": false
+    },
+    {
+      "key": "XRX",
+      "day": "2017-01-03",
+      "what": "spin-off (Conduent)",
+      "parents_close_on_the_day": 6.89,
+      "handed_out": [
+        {
+          "new_company": "Conduent Incorporated",
+          "symbol": "CNDT",
+          "rate_in_the_filing": "1/5",
+          "rate_per_share_after_the_day": 0.2,
+          "close_on_the_day": 13.72,
+          "first_bar": "2017-01-03",
+          "bars_in_the_answer": 6
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.7151754203861324,
+      "list_factor": 1.5182,
+      "the_series_factor_one_over_it": 0.6586747464102226,
+      "the_engines_factor_times_the_list_factor": 1.0857793232302262,
+      "differs_by_more_than_1pct": true
+    },
+    {
+      "key": "VNO",
+      "day": "2017-07-18",
+      "what": "spin-off (JBG SMITH)",
+      "parents_close_on_the_day": 77.59,
+      "handed_out": [
+        {
+          "new_company": "JBG SMITH Properties",
+          "symbol": "JBGS",
+          "rate_in_the_filing": "1/2",
+          "rate_per_share_after_the_day": 0.5,
+          "close_on_the_day": 37.24,
+          "first_bar": "2017-07-18",
+          "bars_in_the_answer": 6
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.8064650244257353,
+      "list_factor": 1.2371,
+      "the_series_factor_one_over_it": 0.8083420903726456,
+      "the_engines_factor_times_the_list_factor": 0.9976778817170773,
+      "differs_by_more_than_1pct": false
+    },
+    {
+      "key": "MET",
+      "day": "2017-08-07",
+      "what": "spin-off (Brighthouse)",
+      "parents_close_on_the_day": 48.53,
+      "handed_out": [
+        {
+          "new_company": "Brighthouse Financial",
+          "symbol": "BHF",
+          "rate_in_the_filing": "1/11",
+          "rate_per_share_after_the_day": 0.09090909090909091,
+          "close_on_the_day": null,
+          "first_bar": "2017-07-31",
+          "bars_in_the_answer": 11
+        }
+      ],
+      "no_first_close_for": [
+        "BHF"
+      ],
+      "the_engines_spin_off_factor": null,
+      "list_factor": 1.122,
+      "the_series_factor_one_over_it": 0.89126559714795,
+      "the_engines_factor_times_the_list_factor": null,
+      "differs_by_more_than_1pct": null
+    },
+    {
+      "key": "DOV",
+      "day": "2018-05-09",
+      "what": "spin-off (Apergy)",
+      "parents_close_on_the_day": 76.89,
+      "handed_out": [
+        {
+          "new_company": "Apergy",
+          "symbol": "APY",
+          "rate_in_the_filing": "1/2",
+          "rate_per_share_after_the_day": 0.5,
+          "close_on_the_day": 40.91,
+          "first_bar": "2018-05-09",
+          "bars_in_the_answer": 6
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.7898710770969233,
+      "list_factor": 1.238,
+      "the_series_factor_one_over_it": 0.8077544426494346,
+      "the_engines_factor_times_the_list_factor": 0.977860393445991,
+      "differs_by_more_than_1pct": true
+    },
+    {
+      "key": "DXC",
+      "day": "2018-06-01",
+      "what": "spin-off (Perspecta)",
+      "parents_close_on_the_day": 83.4,
+      "handed_out": [
+        {
+          "new_company": "Perspecta Inc.",
+          "symbol": "PRSP",
+          "rate_in_the_filing": "1/2",
+          "rate_per_share_after_the_day": 0.5,
+          "close_on_the_day": 24.55,
+          "first_bar": "2018-06-01",
+          "bars_in_the_answer": 6
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.8717010713352495,
+      "list_factor": 1.156,
+      "the_series_factor_one_over_it": 0.8650519031141869,
+      "the_engines_factor_times_the_list_factor": 1.0076864384635484,
+      "differs_by_more_than_1pct": false
+    },
+    {
+      "key": "HON",
+      "day": "2018-10-01",
+      "what": "spin-off (Garrett Motion)",
+      "parents_close_on_the_day": 166.44,
+      "handed_out": [
+        {
+          "new_company": "Garrett Motion Inc.",
+          "symbol": "GTX",
+          "rate_in_the_filing": "1/10",
+          "rate_per_share_after_the_day": 0.1,
+          "close_on_the_day": 18.39,
+          "first_bar": "2018-10-01",
+          "bars_in_the_answer": 6
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.9890717201789885,
+      "list_factor": 1.011,
+      "the_series_factor_one_over_it": 0.9891196834817014,
+      "the_engines_factor_times_the_list_factor": 0.9999515091009572,
+      "differs_by_more_than_1pct": false
+    },
+    {
+      "key": "HON",
+      "day": "2018-10-29",
+      "what": "spin-off (Resideo)",
+      "parents_close_on_the_day": 141.06,
+      "handed_out": [
+        {
+          "new_company": "Resideo Technologies, Inc.",
+          "symbol": "REZI",
+          "rate_in_the_filing": "1/6",
+          "rate_per_share_after_the_day": 0.16666666666666666,
+          "close_on_the_day": 25.82,
+          "first_bar": "2018-10-29",
+          "bars_in_the_answer": 6
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.9703960191703547,
+      "list_factor": 1.032,
+      "the_series_factor_one_over_it": 0.9689922480620154,
+      "the_engines_factor_times_the_list_factor": 1.0014486917838061,
+      "differs_by_more_than_1pct": false
+    },
+    {
+      "key": "DD",
+      "day": "2019-04-02",
+      "what": "spin-off (Dow)",
+      "parents_close_on_the_day": 36.49,
+      "handed_out": [
+        {
+          "new_company": "Dow",
+          "symbol": "DOW",
+          "rate_in_the_filing": "1/3",
+          "rate_per_share_after_the_day": 0.3333333333333333,
+          "close_on_the_day": null,
+          "first_bar": "2019-03-26",
+          "bars_in_the_answer": 11
+        }
+      ],
+      "no_first_close_for": [
+        "DOW"
+      ],
+      "the_engines_spin_off_factor": null,
+      "list_factor": 1.487,
+      "the_series_factor_one_over_it": 0.6724949562878278,
+      "the_engines_factor_times_the_list_factor": null,
+      "differs_by_more_than_1pct": null
+    },
+    {
+      "key": "DWDP",
+      "day": "2019-04-02",
+      "what": "spin-off (Dow); the same event as DD's under a second key",
+      "parents_close_on_the_day": 36.49,
+      "handed_out": [
+        {
+          "new_company": "Dow",
+          "symbol": "DOW",
+          "rate_in_the_filing": "1/3",
+          "rate_per_share_after_the_day": 0.3333333333333333,
+          "close_on_the_day": null,
+          "first_bar": "2019-03-26",
+          "bars_in_the_answer": 11
+        }
+      ],
+      "no_first_close_for": [
+        "DOW"
+      ],
+      "the_engines_spin_off_factor": null,
+      "list_factor": 1.487,
+      "the_series_factor_one_over_it": 0.6724949562878278,
+      "the_engines_factor_times_the_list_factor": null,
+      "differs_by_more_than_1pct": null
+    },
+    {
+      "key": "VFC",
+      "day": "2019-05-23",
+      "what": "spin-off (Kontoor Brands)",
+      "parents_close_on_the_day": 84.09,
+      "handed_out": [
+        {
+          "new_company": "Kontoor Brands, Inc.",
+          "symbol": "KTB",
+          "rate_in_the_filing": "1/7",
+          "rate_per_share_after_the_day": 0.14285714285714285,
+          "close_on_the_day": 38.6,
+          "first_bar": "2019-05-23",
+          "bars_in_the_answer": 5
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.9384595762320042,
+      "list_factor": 1.062,
+      "the_series_factor_one_over_it": 0.9416195856873822,
+      "the_engines_factor_times_the_list_factor": 0.9966440699583885,
+      "differs_by_more_than_1pct": false
+    },
+    {
+      "key": "FTV",
+      "day": "2020-10-09",
+      "what": "spin-off (Vontier)",
+      "parents_close_on_the_day": 69.82,
+      "handed_out": [
+        {
+          "new_company": "Vontier",
+          "symbol": "VNT",
+          "rate_in_the_filing": "2/5",
+          "rate_per_share_after_the_day": 0.4,
+          "close_on_the_day": 28.11,
+          "first_bar": "2020-10-09",
+          "bars_in_the_answer": 6
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.8612947794335339,
+      "list_factor": 1.195,
+      "the_series_factor_one_over_it": 0.8368200836820083,
+      "the_engines_factor_times_the_list_factor": 1.0292472614230732,
+      "differs_by_more_than_1pct": true
+    },
+    {
+      "key": "AIV",
+      "day": "2020-12-15",
+      "what": "spin-off (Apartment Income REIT)",
+      "parents_close_on_the_day": 5.04,
+      "handed_out": [
+        {
+          "new_company": "Apartment Income REIT Corp.",
+          "symbol": "AIRC",
+          "rate_in_the_filing": "1/1",
+          "rate_per_share_after_the_day": 1.0,
+          "close_on_the_day": 37.95,
+          "first_bar": "2020-12-15",
+          "bars_in_the_answer": 6
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.11723656664340544,
+      "list_factor": 9.2949,
+      "the_series_factor_one_over_it": 0.10758588042905248,
+      "the_engines_factor_times_the_list_factor": 1.0897021632937893,
+      "differs_by_more_than_1pct": true
+    }
+  ]
+}

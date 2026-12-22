@@ -1,0 +1,436 @@
+{
+  "run": {
+    "repo_commit": "adb5991376b66021c8103a0df22a4fc676303aff",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "alpaca_calls_made_now": 0,
+  "asked_utc": [
+    "2026-12-04T08:33:16.505548+00:00",
+    "2026-12-04T08:34:57.931769+00:00"
+  ],
+  "asks_by_process_day": [
+    [
+      "cash_dividends_2026-12-01_to_2026-12-04.json",
+      "2026-12-01",
+      "2026-12-04"
+    ],
+    [
+      "cash_dividends_2026-12-05_to_2027-03-31.json",
+      "2026-12-05",
+      "2027-03-31"
+    ]
+  ],
+  "phase0_adjusted_closes_pulled_utc": "2026-12-02T09:57:33+00:00",
+  "ex_dates_in_the_answers": {
+    "2026-10-20": 1,
+    "2026-10-30": 1,
+    "2026-11-02": 2,
+    "2026-11-03": 1,
+    "2026-11-04": 2,
+    "2026-11-05": 2,
+    "2026-11-06": 6,
+    "2026-11-09": 4,
+    "2026-11-10": 12,
+    "2026-11-12": 9,
+    "2026-11-13": 22,
+    "2026-11-16": 24,
+    "2026-11-17": 10,
+    "2026-11-18": 11,
+    "2026-11-19": 14,
+    "2026-11-20": 18,
+    "2026-11-23": 13,
+    "2026-11-24": 12,
+    "2026-11-25": 15,
+    "2026-11-27": 14,
+    "2026-11-30": 32,
+    "2026-12-01": 44,
+    "2026-12-02": 12,
+    "2026-12-03": 8,
+    "2026-12-04": 41,
+    "2026-12-07": 10,
+    "2026-12-08": 5,
+    "2026-12-09": 8,
+    "2026-12-10": 15,
+    "2026-12-11": 17,
+    "2026-12-14": 10,
+    "2026-12-15": 37,
+    "2026-12-16": 8,
+    "2026-12-17": 10,
+    "2026-12-18": 6,
+    "2026-12-21": 3,
+    "2026-12-22": 3,
+    "2026-12-23": 3,
+    "2026-12-24": 3,
+    "2026-12-28": 1,
+    "2026-12-31": 13,
+    "2027-01-04": 13,
+    "2027-01-05": 3,
+    "2027-01-06": 5,
+    "2027-01-07": 1,
+    "2027-01-08": 10,
+    "2027-01-11": 3,
+    "2027-01-12": 1,
+    "2027-01-13": 2,
+    "2027-01-14": 1,
+    "2027-01-15": 5,
+    "2027-01-20": 2,
+    "2027-01-22": 3,
+    "2027-01-27": 1,
+    "2027-02-16": 1,
+    "2027-02-17": 1,
+    "2027-02-18": 1,
+    "2027-03-01": 1,
+    "2027-03-12": 1
+  },
+  "rule": "between the pulls = an ex-date from 2026-12-02 to the New York date of the lab's own pull of that name (3 Dec for the first run, 4 Dec for the names pulled later), for a name whose bars run to 30 Nov 2026",
+  "cash_dividend_rows": 537,
+  "symbols_with_one": 528,
+  "names_with_a_dividend_between_the_pulls": 25,
+  "the_four_flagged": {
+    "J": {
+      "dividends_between_the_pulls": [
+        {
+          "ex_date": "2026-12-03",
+          "rate": 0.36,
+          "special": false,
+          "record_date": "2026-12-03",
+          "payable_date": "2026-12-18"
+        }
+      ],
+      "confirmed": true,
+      "all_dividends_alpaca_lists_1_to_4_dec": [
+        {
+          "cusip": "46982L108",
+          "ex_date": "2026-12-03",
+          "foreign": false,
+          "id": "d9d7600f-baf7-495e-a4d5-5033b8b55899",
+          "payable_date": "2026-12-18",
+          "process_date": "2026-12-18",
+          "rate": 0.36,
+          "record_date": "2026-12-03",
+          "special": false,
+          "symbol": "J"
+        }
+      ],
+      "shift_seen_on_30_nov": 0.99765,
+      "shift_a_dividend_of_that_size_gives": 0.99751
+    },
+    "QCOM": {
+      "dividends_between_the_pulls": [
+        {
+          "ex_date": "2026-12-03",
+          "rate": 0.92,
+          "special": false,
+          "record_date": "2026-12-03",
+          "payable_date": "2026-12-17"
+        }
+      ],
+      "confirmed": true,
+      "all_dividends_alpaca_lists_1_to_4_dec": [
+        {
+          "cusip": "747525103",
+          "ex_date": "2026-12-03",
+          "foreign": false,
+          "id": "ff36bbdf-996c-4c1a-b078-77c2578526e5",
+          "payable_date": "2026-12-17",
+          "process_date": "2026-12-17",
+          "rate": 0.92,
+          "record_date": "2026-12-03",
+          "special": false,
+          "symbol": "QCOM"
+        }
+      ],
+      "shift_seen_on_30_nov": 0.99449,
+      "shift_a_dividend_of_that_size_gives": 0.99461
+    },
+    "HRB": {
+      "dividends_between_the_pulls": [
+        {
+          "ex_date": "2026-12-03",
+          "rate": 0.46,
+          "special": false,
+          "record_date": "2026-12-03",
+          "payable_date": "2027-01-06"
+        }
+      ],
+      "confirmed": true,
+      "all_dividends_alpaca_lists_1_to_4_dec": [
+        {
+          "cusip": "093671105",
+          "ex_date": "2026-12-03",
+          "foreign": false,
+          "id": "bdf9e346-2522-49c6-96ab-26d03e3fe51f",
+          "payable_date": "2027-01-06",
+          "process_date": "2027-01-06",
+          "rate": 0.46,
+          "record_date": "2026-12-03",
+          "special": false,
+          "symbol": "HRB"
+        }
+      ],
+      "shift_seen_on_30_nov": 0.98979,
+      "shift_a_dividend_of_that_size_gives": 0.99
+    },
+    "CRI": {
+      "dividends_between_the_pulls": [
+        {
+          "ex_date": "2026-12-03",
+          "rate": 0.25,
+          "special": false,
+          "record_date": "2026-12-03",
+          "payable_date": "2026-12-18"
+        }
+      ],
+      "confirmed": true,
+      "all_dividends_alpaca_lists_1_to_4_dec": [
+        {
+          "cusip": "146229109",
+          "ex_date": "2026-12-03",
+          "foreign": false,
+          "id": "f48d4748-1c60-43d1-b078-6b90bef3f8bc",
+          "payable_date": "2026-12-18",
+          "process_date": "2026-12-18",
+          "rate": 0.25,
+          "record_date": "2026-12-03",
+          "special": false,
+          "symbol": "CRI"
+        }
+      ],
+      "shift_seen_on_30_nov": 0.99328,
+      "shift_a_dividend_of_that_size_gives": 0.993
+    }
+  },
+  "names": {
+    "ARMK": [
+      {
+        "ex_date": "2026-12-04",
+        "rate": 0.14,
+        "special": false,
+        "record_date": "2026-12-04",
+        "payable_date": "2026-12-16"
+      }
+    ],
+    "AVT": [
+      {
+        "ex_date": "2026-12-02",
+        "rate": 0.37,
+        "special": false,
+        "record_date": "2026-12-02",
+        "payable_date": "2026-12-16"
+      }
+    ],
+    "AVY": [
+      {
+        "ex_date": "2026-12-02",
+        "rate": 1,
+        "special": false,
+        "record_date": "2026-12-02",
+        "payable_date": "2026-12-16"
+      }
+    ],
+    "CI": [
+      {
+        "ex_date": "2026-12-03",
+        "rate": 1.56,
+        "special": false,
+        "record_date": "2026-12-03",
+        "payable_date": "2026-12-17"
+      }
+    ],
+    "CRI": [
+      {
+        "ex_date": "2026-12-03",
+        "rate": 0.25,
+        "special": false,
+        "record_date": "2026-12-03",
+        "payable_date": "2026-12-18"
+      }
+    ],
+    "EPC": [
+      {
+        "ex_date": "2026-12-03",
+        "rate": 0.15,
+        "special": false,
+        "record_date": "2026-12-03",
+        "payable_date": "2027-01-07"
+      }
+    ],
+    "EXPO": [
+      {
+        "ex_date": "2026-12-04",
+        "rate": 0.31,
+        "special": false,
+        "record_date": "2026-12-04",
+        "payable_date": "2026-12-18"
+      }
+    ],
+    "GLPI": [
+      {
+        "ex_date": "2026-12-04",
+        "rate": 0.82,
+        "special": false,
+        "record_date": "2026-12-04",
+        "payable_date": "2026-12-18"
+      }
+    ],
+    "GS": [
+      {
+        "ex_date": "2026-12-02",
+        "rate": 5,
+        "special": false,
+        "record_date": "2026-12-02",
+        "payable_date": "2026-12-30"
+      }
+    ],
+    "HAL": [
+      {
+        "ex_date": "2026-12-02",
+        "rate": 0.17,
+        "special": false,
+        "record_date": "2026-12-02",
+        "payable_date": "2026-12-23"
+      }
+    ],
+    "HD": [
+      {
+        "ex_date": "2026-12-03",
+        "rate": 2.33,
+        "special": false,
+        "record_date": "2026-12-03",
+        "payable_date": "2026-12-17"
+      }
+    ],
+    "HRB": [
+      {
+        "ex_date": "2026-12-03",
+        "rate": 0.46,
+        "special": false,
+        "record_date": "2026-12-03",
+        "payable_date": "2027-01-06"
+      }
+    ],
+    "J": [
+      {
+        "ex_date": "2026-12-03",
+        "rate": 0.36,
+        "special": false,
+        "record_date": "2026-12-03",
+        "payable_date": "2026-12-18"
+      }
+    ],
+    "LIN": [
+      {
+        "ex_date": "2026-12-03",
+        "rate": 1.6,
+        "special": false,
+        "record_date": "2026-12-03",
+        "payable_date": "2026-12-17"
+      }
+    ],
+    "LRCX": [
+      {
+        "ex_date": "2026-12-02",
+        "rate": 0.33,
+        "special": false,
+        "record_date": "2026-12-02",
+        "payable_date": "2027-01-06"
+      }
+    ],
+    "MLI": [
+      {
+        "ex_date": "2026-12-04",
+        "rate": 0.175,
+        "special": false,
+        "record_date": "2026-12-04",
+        "payable_date": "2026-12-18"
+      }
+    ],
+    "NSP": [
+      {
+        "ex_date": "2026-12-02",
+        "rate": 0.6,
+        "special": false,
+        "record_date": "2026-12-02",
+        "payable_date": "2026-12-16"
+      }
+    ],
+    "NVDA": [
+      {
+        "ex_date": "2026-12-02",
+        "rate": 0.25,
+        "special": false,
+        "record_date": "2026-12-02",
+        "payable_date": "2026-12-23"
+      }
+    ],
+    "ODFL": [
+      {
+        "ex_date": "2026-12-02",
+        "rate": 0.29,
+        "special": false,
+        "record_date": "2026-12-02",
+        "payable_date": "2026-12-16"
+      }
+    ],
+    "ONB": [
+      {
+        "ex_date": "2026-12-04",
+        "rate": 0.145,
+        "special": false,
+        "record_date": "2026-12-05",
+        "payable_date": "2026-12-15"
+      }
+    ],
+    "PFG": [
+      {
+        "ex_date": "2026-12-02",
+        "rate": 0.85,
+        "special": false,
+        "record_date": "2026-12-02",
+        "payable_date": "2026-12-18"
+      }
+    ],
+    "QCOM": [
+      {
+        "ex_date": "2026-12-03",
+        "rate": 0.92,
+        "special": false,
+        "record_date": "2026-12-03",
+        "payable_date": "2026-12-17"
+      }
+    ],
+    "SLB": [
+      {
+        "ex_date": "2026-12-02",
+        "rate": 0.295,
+        "special": false,
+        "record_date": "2026-12-02",
+        "payable_date": "2027-01-07"
+      }
+    ],
+    "TTEK": [
+      {
+        "ex_date": "2026-12-02",
+        "rate": 0.072,
+        "special": false,
+        "record_date": "2026-12-02",
+        "payable_date": "2026-12-11"
+      }
+    ],
+    "VSH": [
+      {
+        "ex_date": "2026-12-02",
+        "rate": 0.1,
+        "special": false,
+        "record_date": "2026-12-02",
+        "payable_date": "2026-12-15"
+      }
+    ]
+  }
+}

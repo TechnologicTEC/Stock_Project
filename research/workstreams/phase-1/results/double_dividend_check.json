@@ -1,0 +1,1774 @@
+{
+  "run": {
+    "repo_commit": "e5a63561c18ad745c20ce4c1d3eb8e36ede06d9d",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "price levels (the adjusted close against the close as traded on the same day, on two days); no return, score or IC; the table it writes changes no series until the price door is given it",
+  "symbol_days": 45,
+  "of_the_25_the_scan_read_as_every_row": {
+    "cannot be settled": 3,
+    "every row": 22
+  },
+  "of_the_other_20": {
+    "cannot be settled": 2,
+    "every row": 18
+  },
+  "fixed": 43,
+  "fixed_of_the_other_20": [
+    [
+      "APA",
+      "2021-01-21"
+    ],
+    [
+      "APA",
+      "2021-04-21"
+    ],
+    [
+      "BG",
+      "2023-08-17"
+    ],
+    [
+      "LIN",
+      "2023-03-13"
+    ],
+    [
+      "MRVL",
+      "2021-04-08"
+    ],
+    [
+      "SLG",
+      "2020-11-27"
+    ],
+    [
+      "SLG",
+      "2021-01-28"
+    ],
+    [
+      "SLG",
+      "2021-02-25"
+    ],
+    [
+      "SLG",
+      "2021-03-30"
+    ],
+    [
+      "SLG",
+      "2021-04-29"
+    ],
+    [
+      "SLG",
+      "2021-05-27"
+    ],
+    [
+      "SLG",
+      "2021-06-29"
+    ],
+    [
+      "SLG",
+      "2021-07-29"
+    ],
+    [
+      "SLG",
+      "2021-08-30"
+    ],
+    [
+      "SLG",
+      "2021-09-29"
+    ],
+    [
+      "SLG",
+      "2021-10-28"
+    ],
+    [
+      "SLG",
+      "2022-01-28"
+    ],
+    [
+      "UFPI",
+      "2020-05-29"
+    ]
+  ],
+  "LISTED_of_the_25_not_read_as_every_row_by_rounding_and_fixed_by_his_word": [
+    [
+      "AIV",
+      "2020-02-13",
+      "cannot be settled"
+    ],
+    [
+      "AIV",
+      "2020-05-14",
+      "cannot be settled"
+    ],
+    [
+      "NBR",
+      "2020-03-11",
+      "cannot be settled"
+    ]
+  ],
+  "LISTED_of_the_other_20_not_settled_or_read_as_once_and_not_fixed": [
+    [
+      "AAN",
+      "2020-09-16",
+      "cannot be settled"
+    ],
+    [
+      "GE",
+      "2021-06-25",
+      "cannot be settled"
+    ]
+  ],
+  "table": "dividends_listed_twice.csv",
+  "each": [
+    {
+      "symbol": "AAN",
+      "key": "AAN",
+      "ex_day": "2020-09-16",
+      "rows": 2,
+      "rate": 0.04,
+      "cusips": [
+        "002535300",
+        "00258R109"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "no bars",
+      "reads": "cannot be settled",
+      "why": "the scan could not read it: the ex-day is not one of the key's own traded days",
+      "fix": "none"
+    },
+    {
+      "symbol": "AIV",
+      "key": "AIV",
+      "ex_day": "2020-02-13",
+      "rows": 2,
+      "rate": 0.41,
+      "cusips": [
+        "03748R747",
+        "03748R754"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "every row",
+      "the_day_before": "2020-02-12",
+      "close_as_traded": [
+        54.09,
+        54.13
+      ],
+      "close_adjusted": [
+        1.309,
+        1.33
+      ],
+      "the_series_step": 1.0152919639884574,
+      "once": 1.0076378539493294,
+      "every_row": 1.01533404471161,
+      "rounding_allows": 0.007763916946522996,
+      "off_once": 0.007596092196346715,
+      "off_every_row": 4.1445200593459575e-05,
+      "reads": "cannot be settled",
+      "fix": "take out once",
+      "the_multiplier": 1.0076378539493294,
+      "too_high_by_pct": 0.7637853949329365,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: cannot be settled"
+    },
+    {
+      "symbol": "AIV",
+      "key": "AIV",
+      "ex_day": "2020-05-14",
+      "rows": 2,
+      "rate": 0.41,
+      "cusips": [
+        "03748R747",
+        "03748R754"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "every row",
+      "the_day_before": "2020-05-13",
+      "close_as_traded": [
+        34.28,
+        33.55
+      ],
+      "close_adjusted": [
+        0.8421,
+        0.8442
+      ],
+      "the_series_step": 1.0243065956569084,
+      "once": 1.0121051077649836,
+      "every_row": 1.0243567491639691,
+      "rounding_allows": 0.012155193165916674,
+      "off_once": 0.012055554110253608,
+      "off_every_row": 4.896097682927092e-05,
+      "reads": "cannot be settled",
+      "fix": "take out once",
+      "the_multiplier": 1.0121051077649836,
+      "too_high_by_pct": 1.2105107764983636,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: cannot be settled"
+    },
+    {
+      "symbol": "AIV",
+      "key": "AIV",
+      "ex_day": "2020-08-13",
+      "rows": 2,
+      "rate": 0.41,
+      "cusips": [
+        "03748R747",
+        "03748R754"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "every row",
+      "the_day_before": "2020-08-12",
+      "close_as_traded": [
+        37.45,
+        36.22
+      ],
+      "close_adjusted": [
+        0.9423,
+        0.9317
+      ],
+      "the_series_step": 1.0223280584009908,
+      "once": 1.0110691144708421,
+      "every_row": 1.022260754236853,
+      "rounding_allows": 0.010944256684088698,
+      "off_once": 0.011135681793663865,
+      "off_every_row": 6.583854839292691e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0110691144708421,
+      "too_high_by_pct": 1.1069114470842134,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "AIV",
+      "key": "AIV",
+      "ex_day": "2020-11-03",
+      "rows": 2,
+      "rate": 8.2,
+      "cusips": [
+        "03748R747",
+        "03748R754"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "every row",
+      "the_day_before": "2020-11-02",
+      "close_as_traded": [
+        32.12,
+        26.96
+      ],
+      "close_adjusted": [
+        0.8262,
+        1.25
+      ],
+      "the_series_step": 1.8025215727936772,
+      "once": 1.342809364548495,
+      "every_row": 1.8031369895191331,
+      "rounding_allows": 0.010392929629633833,
+      "off_once": 0.34235105919130615,
+      "off_every_row": 0.00034130336687288043,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.342809364548495,
+      "too_high_by_pct": 34.28093645484951,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "APA",
+      "key": "APA",
+      "ex_day": "2021-01-21",
+      "rows": 2,
+      "rate": 0.025,
+      "cusips": [
+        "037411105",
+        "03743Q108"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2021-01-20",
+      "close_as_traded": [
+        17.47,
+        16.64
+      ],
+      "close_adjusted": [
+        14.83,
+        14.17
+      ],
+      "the_series_step": 1.0031555546190154,
+      "once": 1.001433075379765,
+      "every_row": 1.0028682044645738,
+      "rounding_allows": 0.0012766982597015879,
+      "off_once": 0.001720014329062769,
+      "off_every_row": 0.00028652833259878996,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.001433075379765,
+      "too_high_by_pct": 0.1433075379764892,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "APA",
+      "key": "APA",
+      "ex_day": "2021-04-21",
+      "rows": 2,
+      "rate": 0.025,
+      "cusips": [
+        "037411105",
+        "03743Q108"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2021-04-20",
+      "close_as_traded": [
+        17.0,
+        17.14
+      ],
+      "close_adjusted": [
+        14.47,
+        14.64
+      ],
+      "the_series_step": 1.0034844554258235,
+      "once": 1.0014727540500736,
+      "every_row": 1.0029476771046393,
+      "rounding_allows": 0.0012729054893123248,
+      "off_once": 0.0020087429913737687,
+      "off_every_row": 0.0005352007222687583,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0014727540500736,
+      "too_high_by_pct": 0.14727540500736325,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "BG",
+      "key": "BG",
+      "ex_day": "2023-02-15",
+      "rows": 2,
+      "rate": 0.625,
+      "cusips": [
+        "G16962105",
+        "H11356104"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": false
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "every row",
+      "the_day_before": "2023-02-14",
+      "close_as_traded": [
+        99.96,
+        99.4
+      ],
+      "close_adjusted": [
+        88.13,
+        88.74
+      ],
+      "the_series_step": 1.0125943908087125,
+      "once": 1.0062918407409271,
+      "every_row": 1.0126232687417636,
+      "rounding_allows": 0.00021340056538073754,
+      "off_once": 0.0062631433671813674,
+      "off_every_row": 2.851794338776248e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0062918407409271,
+      "too_high_by_pct": 0.6291840740927146,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "BG",
+      "key": "BG",
+      "ex_day": "2023-08-17",
+      "rows": 2,
+      "rate": 0.6625,
+      "cusips": [
+        "G16962105",
+        "H11356104"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2023-08-16",
+      "close_as_traded": [
+        111.26,
+        111.07
+      ],
+      "close_adjusted": [
+        100.03,
+        101.06
+      ],
+      "the_series_step": 1.0120251580958595,
+      "once": 1.0059901896516648,
+      "every_row": 1.0120162616753925,
+      "rounding_allows": 0.00018941700042911838,
+      "off_once": 0.005999033098209816,
+      "off_every_row": 8.790788057266852e-06,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0059901896516648,
+      "too_high_by_pct": 0.5990189651664757,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "CHRD",
+      "key": "CHRD",
+      "ex_day": "2023-11-13",
+      "rows": 2,
+      "rate": 1.25,
+      "cusips": [
+        "674215207"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": true
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "every row",
+      "the_day_before": "2023-11-10",
+      "close_as_traded": [
+        162.2,
+        160.47
+      ],
+      "close_adjusted": [
+        136.75,
+        137.4
+      ],
+      "the_series_step": 1.015585274016261,
+      "once": 1.007766387076732,
+      "every_row": 1.0155930909216895,
+      "rounding_allows": 0.000134937785746009,
+      "off_once": 0.007758630412559864,
+      "off_every_row": 7.696887167063515e-06,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.007766387076732,
+      "too_high_by_pct": 0.776638707673194,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "F",
+      "key": "F",
+      "ex_day": "2025-02-18",
+      "rows": 2,
+      "rate": 0.15,
+      "cusips": [
+        "345370860"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "every row",
+      "the_day_before": "2025-02-14",
+      "close_as_traded": [
+        9.48,
+        9.29
+      ],
+      "close_adjusted": [
+        8.43,
+        8.529
+      ],
+      "the_series_step": 1.0324360560661028,
+      "once": 1.0160771704180065,
+      "every_row": 1.0324128162446626,
+      "rounding_allows": 0.002244994300500906,
+      "off_once": 0.016100042520752922,
+      "off_every_row": 2.2510202386527567e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0160771704180065,
+      "too_high_by_pct": 1.6077170418006492,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "FRT",
+      "key": "FRT",
+      "ex_day": "2020-12-31",
+      "rows": 2,
+      "rate": 1.06,
+      "cusips": [
+        "313745101",
+        "313747206"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "every row",
+      "the_day_before": "2020-12-30",
+      "close_as_traded": [
+        85.88,
+        85.12
+      ],
+      "close_adjusted": [
+        63.65,
+        64.67
+      ],
+      "the_series_step": 1.0250967904836719,
+      "once": 1.0124970525819383,
+      "every_row": 1.0251502814871125,
+      "rounding_allows": 0.0002728315724080024,
+      "off_once": 0.012444221807464295,
+      "off_every_row": 5.2178694584181784e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0124970525819383,
+      "too_high_by_pct": 1.249705258193834,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "FRT",
+      "key": "FRT",
+      "ex_day": "2021-03-15",
+      "rows": 2,
+      "rate": 1.06,
+      "cusips": [
+        "313745101",
+        "313747206"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "every row",
+      "the_day_before": "2021-03-12",
+      "close_as_traded": [
+        110.37,
+        109.6
+      ],
+      "close_adjusted": [
+        83.86,
+        84.89
+      ],
+      "the_series_step": 1.019394213243832,
+      "once": 1.0096971914737902,
+      "every_row": 1.0194884184700599,
+      "rounding_allows": 0.00020944553751371604,
+      "off_once": 0.009603891000120157,
+      "off_every_row": 9.240441040925251e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0096971914737902,
+      "too_high_by_pct": 0.9697191473790223,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "FRT",
+      "key": "FRT",
+      "ex_day": "2021-06-21",
+      "rows": 2,
+      "rate": 1.06,
+      "cusips": [
+        "313745101",
+        "313747206"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "every row",
+      "the_day_before": "2021-06-18",
+      "close_as_traded": [
+        117.29,
+        119.73
+      ],
+      "close_adjusted": [
+        90.85,
+        94.44
+      ],
+      "the_series_step": 1.018331201174023,
+      "once": 1.009119848576099,
+      "every_row": 1.018322868790249,
+      "rounding_allows": 0.00019236944943858754,
+      "off_once": 0.009128105656549756,
+      "off_every_row": 8.182457675642851e-06,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.009119848576099,
+      "too_high_by_pct": 0.9119848576099043,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "FRT",
+      "key": "FRT",
+      "ex_day": "2021-09-21",
+      "rows": 2,
+      "rate": 1.07,
+      "cusips": [
+        "313745101",
+        "313747206"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "every row",
+      "the_day_before": "2021-09-20",
+      "close_as_traded": [
+        117.93,
+        116.76
+      ],
+      "close_adjusted": [
+        93.02,
+        93.79
+      ],
+      "the_series_step": 1.0183812927542908,
+      "once": 1.00915625534828,
+      "every_row": 1.018396347708563,
+      "rounding_allows": 0.00019228338607930464,
+      "off_once": 0.00914133699030284,
+      "off_every_row": 1.4783001044738064e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.00915625534828,
+      "too_high_by_pct": 0.9156255348280018,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "FRT",
+      "key": "FRT",
+      "ex_day": "2021-12-31",
+      "rows": 2,
+      "rate": 1.07,
+      "cusips": [
+        "313745101",
+        "313747206"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "every row",
+      "the_day_before": "2021-12-30",
+      "close_as_traded": [
+        137.12,
+        136.32
+      ],
+      "close_adjusted": [
+        110.15,
+        111.23
+      ],
+      "the_series_step": 1.0157308961957552,
+      "once": 1.007864755604557,
+      "every_row": 1.0157913655898334,
+      "rounding_allows": 0.00016348736234770764,
+      "off_once": 0.007804758076374707,
+      "off_every_row": 5.9529344436870524e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.007864755604557,
+      "too_high_by_pct": 0.7864755604557017,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "GE",
+      "key": "GE",
+      "ex_day": "2021-06-25",
+      "rows": 2,
+      "rate": 0.01,
+      "cusips": [
+        "369604103",
+        "369604301"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2021-06-24",
+      "close_as_traded": [
+        13.15,
+        13.16
+      ],
+      "close_adjusted": [
+        63.57,
+        63.71
+      ],
+      "the_series_step": 1.0014407447836504,
+      "once": 1.0007610350076104,
+      "every_row": 1.0015226491895035,
+      "rounding_allows": 0.0009173014147831784,
+      "off_once": 0.0006791928864764429,
+      "off_every_row": 8.177988377933154e-05,
+      "reads": "cannot be settled",
+      "fix": "none",
+      "the_multiplier": null,
+      "too_high_by_pct": 0.07610350076103778,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: cannot be settled"
+    },
+    {
+      "symbol": "LIN",
+      "key": "LIN",
+      "ex_day": "2023-03-13",
+      "rows": 2,
+      "rate": 1.275,
+      "cusips": [
+        "G5494J103",
+        "G54950103"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2023-03-10",
+      "close_as_traded": [
+        341.54,
+        334.83
+      ],
+      "close_adjusted": [
+        322.99,
+        319.02
+      ],
+      "the_series_step": 1.0075022981482946,
+      "once": 1.0037470794821683,
+      "every_row": 1.0075081995689823,
+      "rounding_allows": 6.0725878732445226e-05,
+      "off_once": 0.003741200092022723,
+      "off_every_row": 5.857441845336098e-06,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0037470794821683,
+      "too_high_by_pct": 0.37470794821683473,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "MRVL",
+      "key": "MRVL",
+      "ex_day": "2021-04-08",
+      "rows": 2,
+      "rate": 0.06,
+      "cusips": [
+        "573874104",
+        "G5876H105"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2021-04-07",
+      "close_as_traded": [
+        50.36,
+        50.38
+      ],
+      "close_adjusted": [
+        49.25,
+        49.39
+      ],
+      "the_series_step": 1.0024445281847805,
+      "once": 1.001192842942346,
+      "every_row": 1.002387108758977,
+      "rounding_allows": 0.00040128878984261213,
+      "off_once": 0.0012501939573958953,
+      "off_every_row": 5.7282685802295674e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.001192842942346,
+      "too_high_by_pct": 0.11928429423460063,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "NBR",
+      "key": "NBR",
+      "ex_day": "2020-03-11",
+      "rows": 2,
+      "rate": 0.01,
+      "cusips": [
+        "G6359F103",
+        "G6359F137"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "every row",
+      "the_day_before": "2020-03-10",
+      "close_as_traded": [
+        0.44,
+        0.3966
+      ],
+      "close_adjusted": [
+        21.01,
+        19.83
+      ],
+      "the_series_step": 1.0471204188481673,
+      "once": 1.0232558139534884,
+      "every_row": 1.0470524607896161,
+      "rounding_allows": 0.024460922361731065,
+      "off_once": 0.023322227510709004,
+      "off_every_row": 6.490415819282447e-05,
+      "reads": "cannot be settled",
+      "fix": "take out once",
+      "the_multiplier": 1.0232558139534884,
+      "too_high_by_pct": 2.3255813953488413,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: cannot be settled"
+    },
+    {
+      "symbol": "NLY",
+      "key": "NLY",
+      "ex_day": "2021-06-29",
+      "rows": 2,
+      "rate": 0.22,
+      "cusips": [
+        "035710409",
+        "035710839"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "every row",
+      "the_day_before": "2021-06-28",
+      "close_as_traded": [
+        9.19,
+        8.88
+      ],
+      "close_adjusted": [
+        14.54,
+        14.75
+      ],
+      "the_series_step": 1.0498570269031067,
+      "once": 1.024526198439242,
+      "every_row": 1.049653931288365,
+      "rounding_allows": 0.0017899947094325356,
+      "off_once": 0.02472443213502351,
+      "off_every_row": 0.00019348816661168833,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.024526198439242,
+      "too_high_by_pct": 2.4526198439241975,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "NLY",
+      "key": "NLY",
+      "ex_day": "2021-09-29",
+      "rows": 2,
+      "rate": 0.22,
+      "cusips": [
+        "035710409",
+        "035710839"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": false
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "every row",
+      "the_day_before": "2021-09-28",
+      "close_as_traded": [
+        8.81,
+        8.48
+      ],
+      "close_adjusted": [
+        14.64,
+        14.82
+      ],
+      "the_series_step": 1.0516886405815031,
+      "once": 1.0256111757857975,
+      "every_row": 1.051878283896726,
+      "rounding_allows": 0.0018360715023813708,
+      "off_once": 0.02542626817197635,
+      "off_every_row": 0.00018029017057019647,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0256111757857975,
+      "too_high_by_pct": 2.5611175785797524,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "NLY",
+      "key": "NLY",
+      "ex_day": "2021-12-30",
+      "rows": 2,
+      "rate": 0.22,
+      "cusips": [
+        "035710409",
+        "035710839"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": false
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "every row",
+      "the_day_before": "2021-12-29",
+      "close_as_traded": [
+        8.21,
+        7.95
+      ],
+      "close_adjusted": [
+        14.35,
+        14.67
+      ],
+      "the_series_step": 1.055733350864506,
+      "once": 1.027534418022528,
+      "every_row": 1.0558269802208955,
+      "rounding_allows": 0.0019272079008291418,
+      "off_once": 0.02744329761356923,
+      "off_every_row": 8.867869276274476e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.027534418022528,
+      "too_high_by_pct": 2.7534418022528095,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "NLY",
+      "key": "NLY",
+      "ex_day": "2022-03-30",
+      "rows": 2,
+      "rate": 0.22,
+      "cusips": [
+        "035710409",
+        "035710839"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": false
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "every row",
+      "the_day_before": "2022-03-29",
+      "close_as_traded": [
+        7.43,
+        7.09
+      ],
+      "close_adjusted": [
+        13.71,
+        13.89
+      ],
+      "the_series_step": 1.0617135732208276,
+      "once": 1.030513176144244,
+      "every_row": 1.061957406206898,
+      "rounding_allows": 0.0021028346314095085,
+      "off_once": 0.030276562977411547,
+      "off_every_row": 0.00022960712420783125,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.030513176144244,
+      "too_high_by_pct": 3.051317614424409,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "NLY",
+      "key": "NLY",
+      "ex_day": "2022-06-29",
+      "rows": 2,
+      "rate": 0.22,
+      "cusips": [
+        "035710409",
+        "035710839"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": false
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "every row",
+      "the_day_before": "2022-06-28",
+      "close_as_traded": [
+        6.19,
+        5.9
+      ],
+      "close_adjusted": [
+        12.13,
+        12.43
+      ],
+      "the_series_step": 1.0751002557044447,
+      "once": 1.0368509212730317,
+      "every_row": 1.0750598329447345,
+      "rounding_allows": 0.0024696658385733056,
+      "off_once": 0.03688990735953723,
+      "off_every_row": 3.76004743842806e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0368509212730317,
+      "too_high_by_pct": 3.685092127303169,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "NLY",
+      "key": "NLY",
+      "ex_day": "2022-09-29",
+      "rows": 2,
+      "rate": 0.88,
+      "cusips": [
+        "035710409",
+        "035710839"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": false
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "every row",
+      "the_day_before": "2022-09-28",
+      "close_as_traded": [
+        19.42,
+        17.51
+      ],
+      "close_adjusted": [
+        10.23,
+        10.12
+      ],
+      "the_series_step": 1.097154928366586,
+      "once": 1.0474649406688241,
+      "every_row": 1.0971828019303431,
+      "rounding_allows": 0.001525847342520269,
+      "off_once": 0.04743833017077792,
+      "off_every_row": 2.540466703271349e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0474649406688241,
+      "too_high_by_pct": 4.746494066882412,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2020-10-29",
+      "rows": 2,
+      "rate": 0.295,
+      "cusips": [
+        "78440X101",
+        "78440X804"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "every row",
+      "the_day_before": "2020-10-28",
+      "close_as_traded": [
+        42.01,
+        41.65
+      ],
+      "close_adjusted": [
+        25.95,
+        26.09
+      ],
+      "the_series_step": 1.0140850791183527,
+      "once": 1.0070717967158096,
+      "every_row": 1.014193603740409,
+      "rounding_allows": 0.000623389835855581,
+      "off_once": 0.006964034168580824,
+      "off_every_row": 0.00010700582379541412,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0070717967158096,
+      "too_high_by_pct": 0.7071796715809597,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2020-11-27",
+      "rows": 2,
+      "rate": 0.295,
+      "cusips": [
+        "78440X101",
+        "78440X804"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2020-11-25",
+      "close_as_traded": [
+        60.68,
+        60.55
+      ],
+      "close_adjusted": [
+        38.01,
+        38.3
+      ],
+      "the_series_step": 1.0097929377096861,
+      "once": 1.0048853192017886,
+      "every_row": 1.0097945047472805,
+      "rounding_allows": 0.00042706848910921365,
+      "off_once": 0.004883759782455366,
+      "off_every_row": 1.551838108682091e-06,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0048853192017886,
+      "too_high_by_pct": 0.4885319201788585,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2020-12-14",
+      "rows": 2,
+      "rate": 2.0,
+      "cusips": [
+        "78440X101",
+        "78440X804"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "every row",
+      "the_day_before": "2020-12-11",
+      "close_as_traded": [
+        61.05,
+        58.35
+      ],
+      "close_adjusted": [
+        38.62,
+        39.45
+      ],
+      "the_series_step": 1.068758412000655,
+      "once": 1.033869602032176,
+      "every_row": 1.0688863540061702,
+      "rounding_allows": 0.00042379919472539286,
+      "off_once": 0.03374585141095299,
+      "off_every_row": 0.00011969654681776021,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.033869602032176,
+      "too_high_by_pct": 3.386960203217604,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-01-28",
+      "rows": 2,
+      "rate": 0.3033,
+      "cusips": [
+        "78440X804",
+        "78440X887"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2021-01-27",
+      "close_as_traded": [
+        66.5,
+        67.45
+      ],
+      "close_adjusted": [
+        43.69,
+        44.72
+      ],
+      "the_series_step": 1.0091586368750383,
+      "once": 1.0045817993948338,
+      "every_row": 1.0091845916753621,
+      "rounding_allows": 0.00037556641643625796,
+      "off_once": 0.004555962971817262,
+      "off_every_row": 2.571858561650764e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0045817993948338,
+      "too_high_by_pct": 0.458179939483383,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-02-25",
+      "rows": 2,
+      "rate": 0.3033,
+      "cusips": [
+        "78440X804",
+        "78440X887"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2021-02-24",
+      "close_as_traded": [
+        71.26,
+        67.46
+      ],
+      "close_adjusted": [
+        47.25,
+        45.11
+      ],
+      "the_series_step": 1.0084874438624811,
+      "once": 1.0042744377909343,
+      "every_row": 1.0085671464002972,
+      "rounding_allows": 0.0003609438609408287,
+      "off_once": 0.004195074486625483,
+      "off_every_row": 7.902551466265617e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0042744377909343,
+      "too_high_by_pct": 0.42744377909342823,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-03-30",
+      "rows": 2,
+      "rate": 0.3033,
+      "cusips": [
+        "78440X804",
+        "78440X887"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2021-03-29",
+      "close_as_traded": [
+        71.37,
+        72.19
+      ],
+      "close_adjusted": [
+        47.73,
+        48.69
+      ],
+      "the_series_step": 1.0085257590291143,
+      "once": 1.0042678216379823,
+      "every_row": 1.0085538575774984,
+      "rounding_allows": 0.0003467655272680755,
+      "off_once": 0.004239842499570656,
+      "off_every_row": 2.7860235894072716e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0042678216379823,
+      "too_high_by_pct": 0.42678216379823386,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-04-29",
+      "rows": 2,
+      "rate": 0.3033,
+      "cusips": [
+        "78440X804",
+        "78440X887"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": true
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2021-04-28",
+      "close_as_traded": [
+        74.42,
+        75.01
+      ],
+      "close_adjusted": [
+        50.19,
+        51.0
+      ],
+      "the_series_step": 1.0081461144889787,
+      "once": 1.0040921951463029,
+      "every_row": 1.008201136353721,
+      "rounding_allows": 0.0003315046734406471,
+      "off_once": 0.004037397524123909,
+      "off_every_row": 5.457429351984899e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0040921951463029,
+      "too_high_by_pct": 0.40921951463028794,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-05-27",
+      "rows": 2,
+      "rate": 0.3033,
+      "cusips": [
+        "78440X804",
+        "78440X887"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": true
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2021-05-26",
+      "close_as_traded": [
+        77.8,
+        78.46
+      ],
+      "close_adjusted": [
+        52.9,
+        53.77
+      ],
+      "the_series_step": 1.0078958514735696,
+      "once": 1.003913715035608,
+      "every_row": 1.0078427472365956,
+      "rounding_allows": 0.00031550070572122633,
+      "off_once": 0.003966612247966461,
+      "off_every_row": 5.269099481997053e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.003913715035608,
+      "too_high_by_pct": 0.391371503560789,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-06-29",
+      "rows": 2,
+      "rate": 0.3033,
+      "cusips": [
+        "78440X804",
+        "78440X887"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": true
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2021-06-28",
+      "close_as_traded": [
+        81.76,
+        80.52
+      ],
+      "close_adjusted": [
+        56.03,
+        55.59
+      ],
+      "the_series_step": 1.007426030285564,
+      "once": 1.0037234506185495,
+      "every_row": 1.0074607653216079,
+      "rounding_allows": 0.00030243311523560915,
+      "off_once": 0.003688844436914085,
+      "off_every_row": 3.447780523024857e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0037234506185495,
+      "too_high_by_pct": 0.37234506185495064,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-07-29",
+      "rows": 2,
+      "rate": 0.3033,
+      "cusips": [
+        "78440X804",
+        "78440X887"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": true
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2021-07-28",
+      "close_as_traded": [
+        76.29,
+        75.64
+      ],
+      "close_adjusted": [
+        52.67,
+        52.64
+      ],
+      "the_series_step": 1.008018858026343,
+      "once": 1.0039914879840814,
+      "every_row": 1.00799890794449,
+      "rounding_allows": 0.0003215574834146501,
+      "off_once": 0.00401135875200298,
+      "off_every_row": 1.9791769312105245e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0039914879840814,
+      "too_high_by_pct": 0.3991487984081443,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-08-30",
+      "rows": 2,
+      "rate": 0.3033,
+      "cusips": [
+        "78440X804",
+        "78440X887"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": true
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2021-08-27",
+      "close_as_traded": [
+        70.91,
+        69.79
+      ],
+      "close_adjusted": [
+        49.35,
+        48.99
+      ],
+      "the_series_step": 1.0086362430757316,
+      "once": 1.0042956263357443,
+      "every_row": 1.008609705077105,
+      "rounding_allows": 0.00034553418627570486,
+      "off_once": 0.004322050824640655,
+      "off_every_row": 2.63114646756879e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0042956263357443,
+      "too_high_by_pct": 0.4295626335744318,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-09-29",
+      "rows": 2,
+      "rate": 0.3033,
+      "cusips": [
+        "78440X804",
+        "78440X887"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": true
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2021-09-28",
+      "close_as_traded": [
+        73.35,
+        71.98
+      ],
+      "close_adjusted": [
+        51.49,
+        50.94
+      ],
+      "the_series_step": 1.0081480737592943,
+      "once": 1.0041521382896146,
+      "every_row": 1.0083215168316053,
+      "rounding_allows": 0.00033289099177729995,
+      "off_once": 0.003979412399087279,
+      "off_every_row": 0.0001720116742683908,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0041521382896146,
+      "too_high_by_pct": 0.4152138289614582,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-10-28",
+      "rows": 2,
+      "rate": 0.3033,
+      "cusips": [
+        "78440X804",
+        "78440X887"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": true
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2021-10-27",
+      "close_as_traded": [
+        70.28,
+        70.32
+      ],
+      "close_adjusted": [
+        49.74,
+        50.2
+      ],
+      "the_series_step": 1.0086740012799207,
+      "once": 1.0043342998455198,
+      "every_row": 1.0086873858461904,
+      "rounding_allows": 0.0003423718339415067,
+      "off_once": 0.004320973041614051,
+      "off_every_row": 1.3269290820461244e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0043342998455198,
+      "too_high_by_pct": 0.4334299845519807,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2022-01-28",
+      "rows": 2,
+      "rate": 0.3108,
+      "cusips": [
+        "78440X804",
+        "78440X887"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": true
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2022-01-27",
+      "close_as_traded": [
+        69.96,
+        71.97
+      ],
+      "close_adjusted": [
+        50.57,
+        52.49
+      ],
+      "the_series_step": 1.0089785119912285,
+      "once": 1.0044623628124947,
+      "every_row": 1.0089446383068597,
+      "rounding_allows": 0.0003350718915822311,
+      "off_once": 0.004496086011713363,
+      "off_every_row": 3.3573382604679125e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0044623628124947,
+      "too_high_by_pct": 0.446236281249468,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "STX",
+      "key": "STX",
+      "ex_day": "2021-05-11",
+      "rows": 2,
+      "rate": 0.67,
+      "cusips": [
+        "G7945M107",
+        "G7997R103"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "every row",
+      "the_day_before": "2021-05-10",
+      "close_as_traded": [
+        89.99,
+        86.76
+      ],
+      "close_adjusted": [
+        76.68,
+        75.04
+      ],
+      "the_series_step": 1.0150453117420433,
+      "once": 1.0075011195700851,
+      "every_row": 1.015058505934975,
+      "rounding_allows": 0.00024502915461875504,
+      "off_once": 0.0074880236115046905,
+      "off_every_row": 1.2998455610868653e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0075011195700851,
+      "too_high_by_pct": 0.7501119570085146,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "TDG",
+      "key": "TDG",
+      "ex_day": "2025-09-02",
+      "rows": 2,
+      "rate": 90.0,
+      "cusips": [
+        "893641100"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "every row",
+      "the_day_before": "2025-08-29",
+      "close_as_traded": [
+        1398.88,
+        1304.88
+      ],
+      "close_adjusted": [
+        1224.67,
+        1304.88
+      ],
+      "the_series_step": 1.14225056545845,
+      "once": 1.0687610781737058,
+      "every_row": 1.1422502422190222,
+      "rounding_allows": 1.5320560435401926e-05,
+      "off_once": 0.06876138061681925,
+      "off_every_row": 2.829847751684156e-07,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0687610781737058,
+      "too_high_by_pct": 6.87610781737058,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "TPL",
+      "key": "TPL",
+      "ex_day": "2020-12-10",
+      "rows": 2,
+      "rate": 10.0,
+      "cusips": [
+        "882610108",
+        "88262P102"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "every row",
+      "the_day_before": "2020-12-09",
+      "close_as_traded": [
+        682.88,
+        693.02
+      ],
+      "close_adjusted": [
+        68.82,
+        71.93
+      ],
+      "the_series_step": 1.0298975315708996,
+      "once": 1.0148614909047675,
+      "every_row": 1.0299438457214476,
+      "rounding_allows": 0.00015670205368254836,
+      "off_once": 0.014815854972216158,
+      "off_every_row": 4.496764628514338e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0148614909047675,
+      "too_high_by_pct": 1.4861490904767516,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "UFPI",
+      "key": "UFPI",
+      "ex_day": "2020-05-29",
+      "rows": 2,
+      "rate": 0.125,
+      "cusips": [
+        "90278Q108",
+        "913543104"
+      ],
+      "member_that_month": {
+        "sp500": false,
+        "sp400": false
+      },
+      "before_1_september_2021": true,
+      "the_scan_read": "too small to tell",
+      "the_day_before": "2020-05-28",
+      "close_as_traded": [
+        45.05,
+        45.73
+      ],
+      "close_adjusted": [
+        41.45,
+        42.31
+      ],
+      "the_series_step": 1.0055694817512029,
+      "once": 1.0027824151363383,
+      "every_row": 1.0055725721066675,
+      "rounding_allows": 0.0004591278406200361,
+      "off_once": 0.0027793333556669353,
+      "off_every_row": 3.0732296707469686e-06,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.0027824151363383,
+      "too_high_by_pct": 0.27824151363382565,
+      "why": "too small to tell at 0.3%; by what rounding allows it reads: every row"
+    },
+    {
+      "symbol": "XEL",
+      "key": "XEL",
+      "ex_day": "2024-06-14",
+      "rows": 2,
+      "rate": 0.5475,
+      "cusips": [
+        "98389B100"
+      ],
+      "member_that_month": {
+        "sp500": true,
+        "sp400": false
+      },
+      "before_1_september_2021": false,
+      "the_scan_read": "every row",
+      "the_day_before": "2024-06-13",
+      "close_as_traded": [
+        54.34,
+        53.77
+      ],
+      "close_adjusted": [
+        49.56,
+        50.04
+      ],
+      "the_series_step": 1.020388607020936,
+      "once": 1.010177998791653,
+      "every_row": 1.020459589242709,
+      "rounding_allows": 0.0003858097819930904,
+      "off_once": 0.0101077317477678,
+      "off_every_row": 6.955907173722409e-05,
+      "reads": "every row",
+      "fix": "take out once",
+      "the_multiplier": 1.010177998791653,
+      "too_high_by_pct": 1.0177998791653042,
+      "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row"
+    }
+  ]
+}

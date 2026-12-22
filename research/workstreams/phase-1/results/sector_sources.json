@@ -1,0 +1,1992 @@
+{
+  "run": {
+    "repo_commit": "f1b6da4e02150e025f57598955a3cdd05a32f2b0",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what": "SEC industry code bucket (research/lab/sectors.py) against the Finnhub bucket (engine.screener.classify_sector_bucket), name by name",
+  "sources": {
+    "finnhub_today": "prod_snapshot/2026-12-02/api_cache.profile (1051 rows)",
+    "finnhub_past": "raw/finnhub/past_members (the one pull of 2 Dec 2026)",
+    "sec": "raw/edgar/submissions (saved filing indexes)",
+    "lists": "engine/data/sp500.txt and sp400.txt in this working copy; research/workstreams/ws-00/past_members.csv"
+  },
+  "missing": {
+    "sp500_today": {
+      "no_company_number": [],
+      "no_filing_index": [],
+      "no_profile": []
+    },
+    "sp400_today": {
+      "no_company_number": [
+        "BKH",
+        "NWE"
+      ],
+      "no_filing_index": [
+        "OZK"
+      ],
+      "no_profile": []
+    },
+    "past_members": {
+      "no_filing_index": [
+        "CADE",
+        "FRC"
+      ],
+      "no_profile": []
+    }
+  },
+  "groups": {
+    "sp500_today": {
+      "n": 500,
+      "counts": {
+        "same_bucket": 374,
+        "different_bucket": 44,
+        "only_sec_names_a_sector": 57,
+        "only_finnhub_names_a_sector": 18,
+        "neither_names_a_sector": 7,
+        "no_sec_code": 0,
+        "no_finnhub_industry": 0,
+        "no_source_at_all": 0
+      },
+      "both_name_a_sector": 418,
+      "share_same_of_both": 0.8947368421052632,
+      "by_finnhub_bucket": {
+        "Banks / Financials": {
+          "n": 66,
+          "same": 63
+        },
+        "Biotech / Pharma": {
+          "n": 18,
+          "same": 15
+        },
+        "Energy": {
+          "n": 21,
+          "same": 19
+        },
+        "Healthcare Services": {
+          "n": 34,
+          "same": 30
+        },
+        "Industrials / Materials": {
+          "n": 65,
+          "same": 61
+        },
+        "Real Estate / REITs": {
+          "n": 29,
+          "same": 29
+        },
+        "Retail / Consumer": {
+          "n": 70,
+          "same": 59
+        },
+        "Technology / Software": {
+          "n": 65,
+          "same": 56
+        },
+        "Telecom / Media": {
+          "n": 19,
+          "same": 11
+        },
+        "Utilities": {
+          "n": 31,
+          "same": 31
+        }
+      },
+      "cells": {
+        "Retail / Consumer -> Industrials / Materials": 11,
+        "Technology / Software -> Biotech / Pharma": 8,
+        "Telecom / Media -> Technology / Software": 5,
+        "Banks / Financials -> Technology / Software": 3,
+        "Telecom / Media -> Retail / Consumer": 3,
+        "Biotech / Pharma -> Technology / Software": 2,
+        "Healthcare Services -> Biotech / Pharma": 2,
+        "Industrials / Materials -> Retail / Consumer": 2,
+        "Biotech / Pharma -> Healthcare Services": 1,
+        "Energy -> Banks / Financials": 1,
+        "Energy -> Utilities": 1,
+        "Healthcare Services -> Retail / Consumer": 1,
+        "Healthcare Services -> Technology / Software": 1,
+        "Industrials / Materials -> Healthcare Services": 1,
+        "Industrials / Materials -> Technology / Software": 1,
+        "Technology / Software -> Industrials / Materials": 1
+      },
+      "different": [
+        {
+          "key": "ABBV",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "ABT",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "AMGN",
+          "sic": "2836",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "APP",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "BIIB",
+          "sic": "2836",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "BKNG",
+          "sic": "4700",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Hotels, Restaurants & Leisure",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "CCL",
+          "sic": "4400",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Hotels, Restaurants & Leisure",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "CVS",
+          "sic": "5912",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "DHI",
+          "sic": "1531",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "DHR",
+          "sic": "3823",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Life Sciences Tools & Services",
+          "finnhub": "Biotech / Pharma"
+        },
+        {
+          "key": "DIS",
+          "sic": "7990",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "ECL",
+          "sic": "2840",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Chemicals",
+          "finnhub": "Industrials / Materials"
+        },
+        {
+          "key": "EXPE",
+          "sic": "4700",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Hotels, Restaurants & Leisure",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "FDS",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Financial Services",
+          "finnhub": "Banks / Financials"
+        },
+        {
+          "key": "FTV",
+          "sic": "3823",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Machinery",
+          "finnhub": "Industrials / Materials"
+        },
+        {
+          "key": "GILD",
+          "sic": "2836",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "GOOGL",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "GRMN",
+          "sic": "3812",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "IDXX",
+          "sic": "2835",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "INCY",
+          "sic": "8731",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "JKHY",
+          "sic": "7373",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Financial Services",
+          "finnhub": "Banks / Financials"
+        },
+        {
+          "key": "KMB",
+          "sic": "2670",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "LEN",
+          "sic": "1520",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "LRCX",
+          "sic": "3559",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Semiconductors",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "LYV",
+          "sic": "7900",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "META",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "MMM",
+          "sic": "3841",
+          "sec": "Healthcare Services",
+          "finnhub_industry": "Industrial Conglomerates",
+          "finnhub": "Industrials / Materials"
+        },
+        {
+          "key": "MRNA",
+          "sic": "2836",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "NCLH",
+          "sic": "4400",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Hotels, Restaurants & Leisure",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "NVR",
+          "sic": "1531",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "OKE",
+          "sic": "4923",
+          "sec": "Utilities",
+          "finnhub_industry": "Energy",
+          "finnhub": "Energy"
+        },
+        {
+          "key": "PHM",
+          "sic": "1531",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "RCL",
+          "sic": "4400",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Hotels, Restaurants & Leisure",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "RDDT",
+          "sic": "7374",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "REGN",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "SHW",
+          "sic": "5200",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Chemicals",
+          "finnhub": "Industrials / Materials"
+        },
+        {
+          "key": "TKO",
+          "sic": "7900",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "TMO",
+          "sic": "3829",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Life Sciences Tools & Services",
+          "finnhub": "Biotech / Pharma"
+        },
+        {
+          "key": "TPL",
+          "sic": "6792",
+          "sec": "Banks / Financials",
+          "finnhub_industry": "Energy",
+          "finnhub": "Energy"
+        },
+        {
+          "key": "TTWO",
+          "sic": "7372",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "VEEV",
+          "sic": "7372",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "VRTX",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "WST",
+          "sic": "3841",
+          "sec": "Healthcare Services",
+          "finnhub_industry": "Life Sciences Tools & Services",
+          "finnhub": "Biotech / Pharma"
+        },
+        {
+          "key": "XYZ",
+          "sic": "7372",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Financial Services",
+          "finnhub": "Banks / Financials"
+        }
+      ]
+    },
+    "sp400_today": {
+      "n": 400,
+      "counts": {
+        "same_bucket": 294,
+        "different_bucket": 28,
+        "only_sec_names_a_sector": 55,
+        "only_finnhub_names_a_sector": 8,
+        "neither_names_a_sector": 12,
+        "no_sec_code": 2,
+        "no_finnhub_industry": 0,
+        "no_source_at_all": 1
+      },
+      "both_name_a_sector": 322,
+      "share_same_of_both": 0.9130434782608695,
+      "by_finnhub_bucket": {
+        "Banks / Financials": {
+          "n": 59,
+          "same": 57
+        },
+        "Biotech / Pharma": {
+          "n": 9,
+          "same": 8
+        },
+        "Energy": {
+          "n": 17,
+          "same": 17
+        },
+        "Healthcare Services": {
+          "n": 17,
+          "same": 15
+        },
+        "Industrials / Materials": {
+          "n": 67,
+          "same": 65
+        },
+        "Real Estate / REITs": {
+          "n": 32,
+          "same": 31
+        },
+        "Retail / Consumer": {
+          "n": 61,
+          "same": 55
+        },
+        "Technology / Software": {
+          "n": 42,
+          "same": 30
+        },
+        "Telecom / Media": {
+          "n": 5,
+          "same": 3
+        },
+        "Utilities": {
+          "n": 13,
+          "same": 13
+        }
+      },
+      "cells": {
+        "Technology / Software -> Biotech / Pharma": 9,
+        "Retail / Consumer -> Industrials / Materials": 4,
+        "Technology / Software -> Banks / Financials": 2,
+        "Banks / Financials -> Retail / Consumer": 1,
+        "Banks / Financials -> Technology / Software": 1,
+        "Biotech / Pharma -> Healthcare Services": 1,
+        "Healthcare Services -> Biotech / Pharma": 1,
+        "Healthcare Services -> Technology / Software": 1,
+        "Industrials / Materials -> Banks / Financials": 1,
+        "Industrials / Materials -> Retail / Consumer": 1,
+        "Real Estate / REITs -> Retail / Consumer": 1,
+        "Retail / Consumer -> Energy": 1,
+        "Retail / Consumer -> Technology / Software": 1,
+        "Technology / Software -> Industrials / Materials": 1,
+        "Telecom / Media -> Retail / Consumer": 1,
+        "Telecom / Media -> Technology / Software": 1
+      },
+      "different": [
+        {
+          "key": "ARWR",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "BC",
+          "sic": "3510",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Leisure Products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "BMRN",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "CTVA",
+          "sic": "0100",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Chemicals",
+          "finnhub": "Industrials / Materials"
+        },
+        {
+          "key": "CYTK",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "DLB",
+          "sic": "6794",
+          "sec": "Banks / Financials",
+          "finnhub_industry": "Technology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "DOCS",
+          "sic": "7371",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "DUOL",
+          "sic": "7372",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Diversified Consumer Services",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "ENTG",
+          "sic": "3089",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Semiconductors",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "EXEL",
+          "sic": "2836",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "FCFS",
+          "sic": "5900",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Financial Services",
+          "finnhub": "Banks / Financials"
+        },
+        {
+          "key": "HALO",
+          "sic": "2836",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "IDCC",
+          "sic": "6794",
+          "sec": "Banks / Financials",
+          "finnhub_industry": "Technology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "KBH",
+          "sic": "1531",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "KRYS",
+          "sic": "2836",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "LNTH",
+          "sic": "2835",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "NBIX",
+          "sic": "2836",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "PII",
+          "sic": "3790",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Leisure Products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "PINS",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "PK",
+          "sic": "7011",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Real Estate",
+          "finnhub": "Real Estate / REITs"
+        },
+        {
+          "key": "RGLD",
+          "sic": "6795",
+          "sec": "Banks / Financials",
+          "finnhub_industry": "Metals & Mining",
+          "finnhub": "Industrials / Materials"
+        },
+        {
+          "key": "ROIV",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "SHC",
+          "sic": "8090",
+          "sec": "Healthcare Services",
+          "finnhub_industry": "Life Sciences Tools & Services",
+          "finnhub": "Biotech / Pharma"
+        },
+        {
+          "key": "TOL",
+          "sic": "1531",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "TOST",
+          "sic": "7374",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Financial Services",
+          "finnhub": "Banks / Financials"
+        },
+        {
+          "key": "UTHR",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "VVV",
+          "sic": "2990",
+          "sec": "Energy",
+          "finnhub_industry": "Retail",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "WMG",
+          "sic": "7900",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        }
+      ]
+    },
+    "sp500_past_members": {
+      "n": 73,
+      "counts": {
+        "same_bucket": 41,
+        "different_bucket": 4,
+        "only_sec_names_a_sector": 8,
+        "only_finnhub_names_a_sector": 2,
+        "neither_names_a_sector": 2,
+        "no_sec_code": 0,
+        "no_finnhub_industry": 15,
+        "no_source_at_all": 1
+      },
+      "both_name_a_sector": 45,
+      "share_same_of_both": 0.9111111111111111,
+      "by_finnhub_bucket": {
+        "Banks / Financials": {
+          "n": 5,
+          "same": 5
+        },
+        "Biotech / Pharma": {
+          "n": 3,
+          "same": 3
+        },
+        "Energy": {
+          "n": 3,
+          "same": 3
+        },
+        "Healthcare Services": {
+          "n": 2,
+          "same": 2
+        },
+        "Industrials / Materials": {
+          "n": 3,
+          "same": 3
+        },
+        "Real Estate / REITs": {
+          "n": 1,
+          "same": 1
+        },
+        "Retail / Consumer": {
+          "n": 16,
+          "same": 15
+        },
+        "Technology / Software": {
+          "n": 6,
+          "same": 6
+        },
+        "Telecom / Media": {
+          "n": 6,
+          "same": 3
+        }
+      },
+      "cells": {
+        "Telecom / Media -> Technology / Software": 3,
+        "Retail / Consumer -> Industrials / Materials": 1
+      },
+      "different": [
+        {
+          "key": "EA",
+          "sic": "7372",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "MTCH",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "NWL",
+          "sic": "3089",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "TTD",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        }
+      ]
+    },
+    "sp400_past_members": {
+      "n": 191,
+      "counts": {
+        "same_bucket": 115,
+        "different_bucket": 20,
+        "only_sec_names_a_sector": 17,
+        "only_finnhub_names_a_sector": 6,
+        "neither_names_a_sector": 4,
+        "no_sec_code": 1,
+        "no_finnhub_industry": 28,
+        "no_source_at_all": 0
+      },
+      "both_name_a_sector": 135,
+      "share_same_of_both": 0.8518518518518519,
+      "by_finnhub_bucket": {
+        "Banks / Financials": {
+          "n": 15,
+          "same": 15
+        },
+        "Biotech / Pharma": {
+          "n": 3,
+          "same": 2
+        },
+        "Energy": {
+          "n": 5,
+          "same": 4
+        },
+        "Healthcare Services": {
+          "n": 14,
+          "same": 11
+        },
+        "Industrials / Materials": {
+          "n": 18,
+          "same": 17
+        },
+        "Real Estate / REITs": {
+          "n": 13,
+          "same": 13
+        },
+        "Retail / Consumer": {
+          "n": 36,
+          "same": 29
+        },
+        "Technology / Software": {
+          "n": 17,
+          "same": 13
+        },
+        "Telecom / Media": {
+          "n": 11,
+          "same": 8
+        },
+        "Utilities": {
+          "n": 3,
+          "same": 3
+        }
+      },
+      "cells": {
+        "Retail / Consumer -> Industrials / Materials": 4,
+        "Technology / Software -> Biotech / Pharma": 3,
+        "Healthcare Services -> Biotech / Pharma": 2,
+        "Telecom / Media -> Technology / Software": 2,
+        "Biotech / Pharma -> Industrials / Materials": 1,
+        "Energy -> Industrials / Materials": 1,
+        "Healthcare Services -> Technology / Software": 1,
+        "Industrials / Materials -> Technology / Software": 1,
+        "Retail / Consumer -> Healthcare Services": 1,
+        "Retail / Consumer -> Real Estate / REITs": 1,
+        "Retail / Consumer -> Technology / Software": 1,
+        "Technology / Software -> Banks / Financials": 1,
+        "Telecom / Media -> Retail / Consumer": 1
+      },
+      "different": [
+        {
+          "key": "APPS",
+          "sic": "6794",
+          "sec": "Banks / Financials",
+          "finnhub_industry": "Technology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "AZTA",
+          "sic": "3559",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Life Sciences Tools & Services",
+          "finnhub": "Biotech / Pharma"
+        },
+        {
+          "key": "BLD",
+          "sic": "1700",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "CHX",
+          "sic": "3530",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Energy",
+          "finnhub": "Energy"
+        },
+        {
+          "key": "EBS",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "ENR",
+          "sic": "3690",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "GTM",
+          "sic": "7372",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "MRCY",
+          "sic": "3670",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Aerospace & Defense",
+          "finnhub": "Industrials / Materials"
+        },
+        {
+          "key": "NEOG",
+          "sic": "2835",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "NKTR",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "NUS",
+          "sic": "5122",
+          "sec": "Healthcare Services",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "OMCL",
+          "sic": "3571",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "QDEL",
+          "sic": "2835",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "SABR",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Hotels, Restaurants & Leisure",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "SRPT",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "TMHC",
+          "sic": "1531",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "TPH",
+          "sic": "1531",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "TRIP",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "VAC",
+          "sic": "6531",
+          "sec": "Real Estate / REITs",
+          "finnhub_industry": "Hotels, Restaurants & Leisure",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "YELP",
+          "sic": "7200",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        }
+      ]
+    },
+    "all_names": {
+      "n": 1154,
+      "counts": {
+        "same_bucket": 817,
+        "different_bucket": 96,
+        "only_sec_names_a_sector": 135,
+        "only_finnhub_names_a_sector": 33,
+        "neither_names_a_sector": 25,
+        "no_sec_code": 3,
+        "no_finnhub_industry": 43,
+        "no_source_at_all": 2
+      },
+      "both_name_a_sector": 913,
+      "share_same_of_both": 0.8948521358159912,
+      "by_finnhub_bucket": {
+        "Banks / Financials": {
+          "n": 143,
+          "same": 138
+        },
+        "Biotech / Pharma": {
+          "n": 32,
+          "same": 27
+        },
+        "Energy": {
+          "n": 46,
+          "same": 43
+        },
+        "Healthcare Services": {
+          "n": 67,
+          "same": 58
+        },
+        "Industrials / Materials": {
+          "n": 153,
+          "same": 146
+        },
+        "Real Estate / REITs": {
+          "n": 75,
+          "same": 74
+        },
+        "Retail / Consumer": {
+          "n": 180,
+          "same": 155
+        },
+        "Technology / Software": {
+          "n": 129,
+          "same": 104
+        },
+        "Telecom / Media": {
+          "n": 41,
+          "same": 25
+        },
+        "Utilities": {
+          "n": 47,
+          "same": 47
+        }
+      },
+      "cells": {
+        "Retail / Consumer -> Industrials / Materials": 20,
+        "Technology / Software -> Biotech / Pharma": 20,
+        "Telecom / Media -> Technology / Software": 11,
+        "Healthcare Services -> Biotech / Pharma": 5,
+        "Telecom / Media -> Retail / Consumer": 5,
+        "Banks / Financials -> Technology / Software": 4,
+        "Healthcare Services -> Technology / Software": 3,
+        "Industrials / Materials -> Retail / Consumer": 3,
+        "Technology / Software -> Banks / Financials": 3,
+        "Biotech / Pharma -> Healthcare Services": 2,
+        "Biotech / Pharma -> Technology / Software": 2,
+        "Industrials / Materials -> Technology / Software": 2,
+        "Retail / Consumer -> Technology / Software": 2,
+        "Technology / Software -> Industrials / Materials": 2,
+        "Banks / Financials -> Retail / Consumer": 1,
+        "Biotech / Pharma -> Industrials / Materials": 1,
+        "Energy -> Banks / Financials": 1,
+        "Energy -> Industrials / Materials": 1,
+        "Energy -> Utilities": 1,
+        "Healthcare Services -> Retail / Consumer": 1,
+        "Industrials / Materials -> Banks / Financials": 1,
+        "Industrials / Materials -> Healthcare Services": 1,
+        "Real Estate / REITs -> Retail / Consumer": 1,
+        "Retail / Consumer -> Energy": 1,
+        "Retail / Consumer -> Healthcare Services": 1,
+        "Retail / Consumer -> Real Estate / REITs": 1
+      },
+      "different": [
+        {
+          "key": "ABBV",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "ABT",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "AMGN",
+          "sic": "2836",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "APP",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "BIIB",
+          "sic": "2836",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "BKNG",
+          "sic": "4700",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Hotels, Restaurants & Leisure",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "CCL",
+          "sic": "4400",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Hotels, Restaurants & Leisure",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "CVS",
+          "sic": "5912",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "DHI",
+          "sic": "1531",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "DHR",
+          "sic": "3823",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Life Sciences Tools & Services",
+          "finnhub": "Biotech / Pharma"
+        },
+        {
+          "key": "DIS",
+          "sic": "7990",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "ECL",
+          "sic": "2840",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Chemicals",
+          "finnhub": "Industrials / Materials"
+        },
+        {
+          "key": "EXPE",
+          "sic": "4700",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Hotels, Restaurants & Leisure",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "FDS",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Financial Services",
+          "finnhub": "Banks / Financials"
+        },
+        {
+          "key": "FTV",
+          "sic": "3823",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Machinery",
+          "finnhub": "Industrials / Materials"
+        },
+        {
+          "key": "GILD",
+          "sic": "2836",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "GOOGL",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "GRMN",
+          "sic": "3812",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "IDXX",
+          "sic": "2835",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "INCY",
+          "sic": "8731",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "JKHY",
+          "sic": "7373",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Financial Services",
+          "finnhub": "Banks / Financials"
+        },
+        {
+          "key": "KMB",
+          "sic": "2670",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "LEN",
+          "sic": "1520",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "LRCX",
+          "sic": "3559",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Semiconductors",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "LYV",
+          "sic": "7900",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "META",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "MMM",
+          "sic": "3841",
+          "sec": "Healthcare Services",
+          "finnhub_industry": "Industrial Conglomerates",
+          "finnhub": "Industrials / Materials"
+        },
+        {
+          "key": "MRNA",
+          "sic": "2836",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "NCLH",
+          "sic": "4400",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Hotels, Restaurants & Leisure",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "NVR",
+          "sic": "1531",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "OKE",
+          "sic": "4923",
+          "sec": "Utilities",
+          "finnhub_industry": "Energy",
+          "finnhub": "Energy"
+        },
+        {
+          "key": "PHM",
+          "sic": "1531",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "RCL",
+          "sic": "4400",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Hotels, Restaurants & Leisure",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "RDDT",
+          "sic": "7374",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "REGN",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "SHW",
+          "sic": "5200",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Chemicals",
+          "finnhub": "Industrials / Materials"
+        },
+        {
+          "key": "TKO",
+          "sic": "7900",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "TMO",
+          "sic": "3829",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Life Sciences Tools & Services",
+          "finnhub": "Biotech / Pharma"
+        },
+        {
+          "key": "TPL",
+          "sic": "6792",
+          "sec": "Banks / Financials",
+          "finnhub_industry": "Energy",
+          "finnhub": "Energy"
+        },
+        {
+          "key": "TTWO",
+          "sic": "7372",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "VEEV",
+          "sic": "7372",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "VRTX",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "WST",
+          "sic": "3841",
+          "sec": "Healthcare Services",
+          "finnhub_industry": "Life Sciences Tools & Services",
+          "finnhub": "Biotech / Pharma"
+        },
+        {
+          "key": "XYZ",
+          "sic": "7372",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Financial Services",
+          "finnhub": "Banks / Financials"
+        },
+        {
+          "key": "ARWR",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "BC",
+          "sic": "3510",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Leisure Products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "BMRN",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "CTVA",
+          "sic": "0100",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Chemicals",
+          "finnhub": "Industrials / Materials"
+        },
+        {
+          "key": "CYTK",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "DLB",
+          "sic": "6794",
+          "sec": "Banks / Financials",
+          "finnhub_industry": "Technology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "DOCS",
+          "sic": "7371",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "DUOL",
+          "sic": "7372",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Diversified Consumer Services",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "ENTG",
+          "sic": "3089",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Semiconductors",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "EXEL",
+          "sic": "2836",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "FCFS",
+          "sic": "5900",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Financial Services",
+          "finnhub": "Banks / Financials"
+        },
+        {
+          "key": "HALO",
+          "sic": "2836",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "IDCC",
+          "sic": "6794",
+          "sec": "Banks / Financials",
+          "finnhub_industry": "Technology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "KBH",
+          "sic": "1531",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "KRYS",
+          "sic": "2836",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "LNTH",
+          "sic": "2835",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "NBIX",
+          "sic": "2836",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "PII",
+          "sic": "3790",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Leisure Products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "PINS",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "PK",
+          "sic": "7011",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Real Estate",
+          "finnhub": "Real Estate / REITs"
+        },
+        {
+          "key": "RGLD",
+          "sic": "6795",
+          "sec": "Banks / Financials",
+          "finnhub_industry": "Metals & Mining",
+          "finnhub": "Industrials / Materials"
+        },
+        {
+          "key": "ROIV",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "SHC",
+          "sic": "8090",
+          "sec": "Healthcare Services",
+          "finnhub_industry": "Life Sciences Tools & Services",
+          "finnhub": "Biotech / Pharma"
+        },
+        {
+          "key": "TOL",
+          "sic": "1531",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "TOST",
+          "sic": "7374",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Financial Services",
+          "finnhub": "Banks / Financials"
+        },
+        {
+          "key": "UTHR",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "VVV",
+          "sic": "2990",
+          "sec": "Energy",
+          "finnhub_industry": "Retail",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "WMG",
+          "sic": "7900",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "EA",
+          "sic": "7372",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "MTCH",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "NWL",
+          "sic": "3089",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "TTD",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "APPS",
+          "sic": "6794",
+          "sec": "Banks / Financials",
+          "finnhub_industry": "Technology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "AZTA",
+          "sic": "3559",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Life Sciences Tools & Services",
+          "finnhub": "Biotech / Pharma"
+        },
+        {
+          "key": "BLD",
+          "sic": "1700",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "CHX",
+          "sic": "3530",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Energy",
+          "finnhub": "Energy"
+        },
+        {
+          "key": "EBS",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "ENR",
+          "sic": "3690",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "GTM",
+          "sic": "7372",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "MRCY",
+          "sic": "3670",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Aerospace & Defense",
+          "finnhub": "Industrials / Materials"
+        },
+        {
+          "key": "NEOG",
+          "sic": "2835",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "NKTR",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "NUS",
+          "sic": "5122",
+          "sec": "Healthcare Services",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "OMCL",
+          "sic": "3571",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "QDEL",
+          "sic": "2835",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Health Care",
+          "finnhub": "Healthcare Services"
+        },
+        {
+          "key": "SABR",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Hotels, Restaurants & Leisure",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "SRPT",
+          "sic": "2834",
+          "sec": "Biotech / Pharma",
+          "finnhub_industry": "Biotechnology",
+          "finnhub": "Technology / Software"
+        },
+        {
+          "key": "TMHC",
+          "sic": "1531",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "TPH",
+          "sic": "1531",
+          "sec": "Industrials / Materials",
+          "finnhub_industry": "Consumer products",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "TRIP",
+          "sic": "7370",
+          "sec": "Technology / Software",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        },
+        {
+          "key": "VAC",
+          "sic": "6531",
+          "sec": "Real Estate / REITs",
+          "finnhub_industry": "Hotels, Restaurants & Leisure",
+          "finnhub": "Retail / Consumer"
+        },
+        {
+          "key": "YELP",
+          "sic": "7200",
+          "sec": "Retail / Consumer",
+          "finnhub_industry": "Media",
+          "finnhub": "Telecom / Media"
+        }
+      ]
+    }
+  },
+  "sec_codes_sent_to_general": {
+    "7389": {
+      "n": 30,
+      "description": "Services-Business Services, NEC",
+      "names": [
+        "ACN",
+        "AKAM",
+        "BR",
+        "CPAY",
+        "CSGP",
+        "DASH",
+        "EBAY",
+        "FICO",
+        "FIS",
+        "FISV",
+        "GPN",
+        "MA",
+        "MSCI",
+        "PYPL",
+        "UBER",
+        "V",
+        "CART",
+        "EXLS",
+        "FOUR",
+        "HQY",
+        "MMS",
+        "RBA",
+        "WEX",
+        "AMTM",
+        "ETSY",
+        "NLSN",
+        "WU",
+        "CDK",
+        "CNXC",
+        "ENV"
+      ]
+    },
+    "7320": {
+      "n": 4,
+      "description": "Services-Consumer Credit Reporting, Collection Agencies",
+      "names": [
+        "EFX",
+        "MCO",
+        "SPGI",
+        "TRU"
+      ]
+    },
+    "7363": {
+      "n": 4,
+      "description": "Services-Help Supply Services",
+      "names": [
+        "RHI",
+        "ASGN",
+        "MAN",
+        "NSP"
+      ]
+    },
+    "8742": {
+      "n": 4,
+      "description": "Services-Management Consulting Services",
+      "names": [
+        "BAH",
+        "EXPO",
+        "FCN",
+        "G"
+      ]
+    },
+    "7340": {
+      "n": 3,
+      "description": "Services-To Dwellings & Other Buildings",
+      "names": [
+        "ABNB",
+        "ROL",
+        "APG"
+      ]
+    },
+    "7510": {
+      "n": 3,
+      "description": "Services-Auto Rental & Leasing (No Drivers)",
+      "names": [
+        "CAR",
+        "R",
+        "HTZ"
+      ]
+    },
+    "8200": {
+      "n": 3,
+      "description": "Services-Educational Services",
+      "names": [
+        "GHC",
+        "LOPE",
+        "STRA"
+      ]
+    },
+    "7359": {
+      "n": 2,
+      "description": "Services-Equipment Rental & Leasing, NEC",
+      "names": [
+        "URI",
+        "PRG"
+      ]
+    },
+    "8711": {
+      "n": 2,
+      "description": "Services-Engineering Services",
+      "names": [
+        "ACM",
+        "TTEK"
+      ]
+    },
+    "8741": {
+      "n": 2,
+      "description": "Services-Management Services",
+      "names": [
+        "IT",
+        "RCM"
+      ]
+    },
+    "7381": {
+      "n": 1,
+      "description": "Services-Detective, Guard & Armored Car Services",
+      "names": [
+        "ALLE"
+      ]
+    },
+    "8700": {
+      "n": 1,
+      "description": "Services-Engineering, Accounting, Research, Management",
+      "names": [
+        "PAYX"
+      ]
+    },
+    "8734": {
+      "n": 1,
+      "description": "Services-Testing Laboratories",
+      "names": [
+        "ULS"
+      ]
+    }
+  },
+  "past_members_with_no_finnhub_industry": {
+    "names_with_no_finnhub_industry": 44,
+    "same_bucket": 37,
+    "different": [
+      {
+        "key": "CERN",
+        "sic": "7373",
+        "sic_description": "Services-Computer Integrated Systems Design",
+        "phase0_fallback": "General",
+        "digits_matched": 4,
+        "lab_table": "Technology / Software"
+      },
+      {
+        "key": "INFO",
+        "sic": "7370",
+        "sic_description": "Services-Computer Programming, Data Processing, Etc.",
+        "phase0_fallback": "Telecom / Media",
+        "digits_matched": 4,
+        "lab_table": "Technology / Software"
+      },
+      {
+        "key": "KSU",
+        "sic": "4011",
+        "sic_description": "Railroads, Line-Haul Operating",
+        "phase0_fallback": "General",
+        "digits_matched": 4,
+        "lab_table": "Industrials / Materials"
+      },
+      {
+        "key": "NLSN",
+        "sic": "7389",
+        "sic_description": "Services-Business Services, NEC",
+        "phase0_fallback": "Banks / Financials",
+        "digits_matched": 4,
+        "lab_table": "General"
+      },
+      {
+        "key": "TWTR",
+        "sic": "7370",
+        "sic_description": "Services-Computer Programming, Data Processing, Etc.",
+        "phase0_fallback": "Telecom / Media",
+        "digits_matched": 4,
+        "lab_table": "Technology / Software"
+      },
+      {
+        "key": "CDK",
+        "sic": "7389",
+        "sic_description": "Services-Business Services, NEC",
+        "phase0_fallback": "Banks / Financials",
+        "digits_matched": 4,
+        "lab_table": "General"
+      },
+      {
+        "key": "LNW",
+        "sic": "7373",
+        "sic_description": "Services-Computer Integrated Systems Design",
+        "phase0_fallback": "General",
+        "digits_matched": 4,
+        "lab_table": "Technology / Software"
+      }
+    ],
+    "past_members": 254
+  },
+  "finnhub_biotechnology_names": {
+    "n": 20,
+    "names": [
+      "ABBV",
+      "AMGN",
+      "ARWR",
+      "BIIB",
+      "BMRN",
+      "CYTK",
+      "EBS",
+      "EXEL",
+      "GILD",
+      "HALO",
+      "INCY",
+      "KRYS",
+      "MRNA",
+      "NBIX",
+      "NKTR",
+      "REGN",
+      "ROIV",
+      "SRPT",
+      "UTHR",
+      "VRTX"
+    ],
+    "engine_bucket": "Technology / Software"
+  }
+}

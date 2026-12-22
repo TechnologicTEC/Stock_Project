@@ -1,0 +1,938 @@
+{
+  "run": {
+    "repo_commit": "6c4243f7563bf1838f46099dc5c45befbeaaff26",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "a count from dates; nothing is built, no close is compared, no return or score",
+  "rule": "this script's docstring, committed before the run",
+  "a_year_of_bars": 253,
+  "look_back_calendar_days": 400,
+  "member_months": {
+    "before_1_september_2021": 61536,
+    "from_1_september_2021": 57811
+  },
+  "no_year_since_the_cut": {
+    "before_1_september_2021": {
+      "no return across": 43
+    },
+    "from_1_september_2021": {
+      "gone": 12,
+      "no return across": 40
+    }
+  },
+  "no_year_of_bars_either_way": {
+    "before_1_september_2021": 11160,
+    "from_1_september_2021": 215
+  },
+  "by_name": [
+    {
+      "key": "BBWI",
+      "the_stretch_before_ends": "no return across",
+      "member_months": 12
+    },
+    {
+      "key": "CXT",
+      "the_stretch_before_ends": "no return across",
+      "member_months": 12
+    },
+    {
+      "key": "IR",
+      "the_stretch_before_ends": "no return across",
+      "member_months": 12
+    },
+    {
+      "key": "JCI",
+      "the_stretch_before_ends": "no return across",
+      "member_months": 8
+    },
+    {
+      "key": "JHG",
+      "the_stretch_before_ends": "no return across",
+      "member_months": 12
+    },
+    {
+      "key": "PRG",
+      "the_stretch_before_ends": "no return across",
+      "member_months": 12
+    },
+    {
+      "key": "Q",
+      "the_stretch_before_ends": "gone",
+      "member_months": 12
+    },
+    {
+      "key": "SKYD",
+      "the_stretch_before_ends": "no return across",
+      "member_months": 12
+    },
+    {
+      "key": "UAA",
+      "the_stretch_before_ends": "no return across",
+      "member_months": 3
+    }
+  ],
+  "load_errors": {},
+  "each": [
+    {
+      "key": "JCI",
+      "universe": "sp500",
+      "month": "2017-02",
+      "bars_since_the_cut": 102,
+      "bars_in_all": 272,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2016-09-06: a merger; the 0.955 is the other company's consolidation; the member's shares became cash and 0.8357 o"
+    },
+    {
+      "key": "UAA",
+      "universe": "sp500",
+      "month": "2017-02",
+      "bars_since_the_cut": 206,
+      "bars_in_all": 272,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "JCI",
+      "universe": "sp500",
+      "month": "2017-03",
+      "bars_since_the_cut": 121,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2016-09-06: a merger; the 0.955 is the other company's consolidation; the member's shares became cash and 0.8357 o"
+    },
+    {
+      "key": "UAA",
+      "universe": "sp500",
+      "month": "2017-03",
+      "bars_since_the_cut": 225,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "JCI",
+      "universe": "sp500",
+      "month": "2017-04",
+      "bars_since_the_cut": 144,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2016-09-06: a merger; the 0.955 is the other company's consolidation; the member's shares became cash and 0.8357 o"
+    },
+    {
+      "key": "UAA",
+      "universe": "sp500",
+      "month": "2017-04",
+      "bars_since_the_cut": 248,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "JCI",
+      "universe": "sp500",
+      "month": "2017-05",
+      "bars_since_the_cut": 163,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2016-09-06: a merger; the 0.955 is the other company's consolidation; the member's shares became cash and 0.8357 o"
+    },
+    {
+      "key": "JCI",
+      "universe": "sp500",
+      "month": "2017-06",
+      "bars_since_the_cut": 185,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2016-09-06: a merger; the 0.955 is the other company's consolidation; the member's shares became cash and 0.8357 o"
+    },
+    {
+      "key": "JCI",
+      "universe": "sp500",
+      "month": "2017-07",
+      "bars_since_the_cut": 207,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2016-09-06: a merger; the 0.955 is the other company's consolidation; the member's shares became cash and 0.8357 o"
+    },
+    {
+      "key": "JCI",
+      "universe": "sp500",
+      "month": "2017-08",
+      "bars_since_the_cut": 227,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2016-09-06: a merger; the 0.955 is the other company's consolidation; the member's shares became cash and 0.8357 o"
+    },
+    {
+      "key": "JCI",
+      "universe": "sp500",
+      "month": "2017-09",
+      "bars_since_the_cut": 250,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2016-09-06: a merger; the 0.955 is the other company's consolidation; the member's shares became cash and 0.8357 o"
+    },
+    {
+      "key": "IR",
+      "universe": "sp500",
+      "month": "2020-04",
+      "bars_since_the_cut": 22,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2020-03-02: a merger's exchange ratio; not one for one"
+    },
+    {
+      "key": "IR",
+      "universe": "sp500",
+      "month": "2020-05",
+      "bars_since_the_cut": 43,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2020-03-02: a merger's exchange ratio; not one for one"
+    },
+    {
+      "key": "IR",
+      "universe": "sp500",
+      "month": "2020-06",
+      "bars_since_the_cut": 63,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2020-03-02: a merger's exchange ratio; not one for one"
+    },
+    {
+      "key": "IR",
+      "universe": "sp500",
+      "month": "2020-07",
+      "bars_since_the_cut": 85,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2020-03-02: a merger's exchange ratio; not one for one"
+    },
+    {
+      "key": "IR",
+      "universe": "sp500",
+      "month": "2020-08",
+      "bars_since_the_cut": 107,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2020-03-02: a merger's exchange ratio; not one for one"
+    },
+    {
+      "key": "IR",
+      "universe": "sp500",
+      "month": "2020-09",
+      "bars_since_the_cut": 128,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2020-03-02: a merger's exchange ratio; not one for one"
+    },
+    {
+      "key": "IR",
+      "universe": "sp500",
+      "month": "2020-10",
+      "bars_since_the_cut": 149,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2020-03-02: a merger's exchange ratio; not one for one"
+    },
+    {
+      "key": "IR",
+      "universe": "sp500",
+      "month": "2020-11",
+      "bars_since_the_cut": 171,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2020-03-02: a merger's exchange ratio; not one for one"
+    },
+    {
+      "key": "IR",
+      "universe": "sp500",
+      "month": "2020-12",
+      "bars_since_the_cut": 191,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2020-03-02: a merger's exchange ratio; not one for one"
+    },
+    {
+      "key": "IR",
+      "universe": "sp500",
+      "month": "2021-01",
+      "bars_since_the_cut": 213,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2020-03-02: a merger's exchange ratio; not one for one"
+    },
+    {
+      "key": "IR",
+      "universe": "sp500",
+      "month": "2021-02",
+      "bars_since_the_cut": 232,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2020-03-02: a merger's exchange ratio; not one for one"
+    },
+    {
+      "key": "IR",
+      "universe": "sp500",
+      "month": "2021-03",
+      "bars_since_the_cut": 251,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "ruled on the split lists, 2020-03-02: a merger's exchange ratio; not one for one"
+    },
+    {
+      "key": "BBWI",
+      "universe": "sp500",
+      "month": "2021-09",
+      "bars_since_the_cut": 21,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "BBWI",
+      "universe": "sp500",
+      "month": "2021-10",
+      "bars_since_the_cut": 42,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "BBWI",
+      "universe": "sp500",
+      "month": "2021-11",
+      "bars_since_the_cut": 63,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "BBWI",
+      "universe": "sp500",
+      "month": "2021-12",
+      "bars_since_the_cut": 84,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "BBWI",
+      "universe": "sp500",
+      "month": "2022-01",
+      "bars_since_the_cut": 106,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "BBWI",
+      "universe": "sp500",
+      "month": "2022-02",
+      "bars_since_the_cut": 126,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "BBWI",
+      "universe": "sp500",
+      "month": "2022-03",
+      "bars_since_the_cut": 145,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "BBWI",
+      "universe": "sp500",
+      "month": "2022-04",
+      "bars_since_the_cut": 168,
+      "bars_in_all": 278,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "BBWI",
+      "universe": "sp500",
+      "month": "2022-05",
+      "bars_since_the_cut": 188,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "BBWI",
+      "universe": "sp500",
+      "month": "2022-06",
+      "bars_since_the_cut": 209,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "BBWI",
+      "universe": "sp500",
+      "month": "2022-07",
+      "bars_since_the_cut": 230,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "BBWI",
+      "universe": "sp500",
+      "month": "2022-08",
+      "bars_since_the_cut": 250,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "SKYD",
+      "universe": "sp500",
+      "month": "2025-09",
+      "bars_since_the_cut": 17,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "SKYD",
+      "universe": "sp500",
+      "month": "2025-10",
+      "bars_since_the_cut": 38,
+      "bars_in_all": 274,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "SKYD",
+      "universe": "sp500",
+      "month": "2025-11",
+      "bars_since_the_cut": 61,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "Q",
+      "universe": "sp500",
+      "month": "2025-12",
+      "bars_since_the_cut": 19,
+      "bars_in_all": 274,
+      "the_stretch_before_ends": "gone",
+      "why": "the bars that follow are another company's"
+    },
+    {
+      "key": "SKYD",
+      "universe": "sp500",
+      "month": "2025-12",
+      "bars_since_the_cut": 80,
+      "bars_in_all": 274,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "Q",
+      "universe": "sp500",
+      "month": "2026-01",
+      "bars_since_the_cut": 41,
+      "bars_in_all": 273,
+      "the_stretch_before_ends": "gone",
+      "why": "the bars that follow are another company's"
+    },
+    {
+      "key": "SKYD",
+      "universe": "sp500",
+      "month": "2026-01",
+      "bars_since_the_cut": 102,
+      "bars_in_all": 273,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "Q",
+      "universe": "sp500",
+      "month": "2026-02",
+      "bars_since_the_cut": 61,
+      "bars_in_all": 273,
+      "the_stretch_before_ends": "gone",
+      "why": "the bars that follow are another company's"
+    },
+    {
+      "key": "SKYD",
+      "universe": "sp500",
+      "month": "2026-02",
+      "bars_since_the_cut": 122,
+      "bars_in_all": 273,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "Q",
+      "universe": "sp500",
+      "month": "2026-03",
+      "bars_since_the_cut": 80,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "gone",
+      "why": "the bars that follow are another company's"
+    },
+    {
+      "key": "SKYD",
+      "universe": "sp500",
+      "month": "2026-03",
+      "bars_since_the_cut": 141,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "Q",
+      "universe": "sp500",
+      "month": "2026-04",
+      "bars_since_the_cut": 102,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "gone",
+      "why": "the bars that follow are another company's"
+    },
+    {
+      "key": "SKYD",
+      "universe": "sp500",
+      "month": "2026-04",
+      "bars_since_the_cut": 163,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "Q",
+      "universe": "sp500",
+      "month": "2026-05",
+      "bars_since_the_cut": 123,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "gone",
+      "why": "the bars that follow are another company's"
+    },
+    {
+      "key": "SKYD",
+      "universe": "sp500",
+      "month": "2026-05",
+      "bars_since_the_cut": 184,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "Q",
+      "universe": "sp500",
+      "month": "2026-06",
+      "bars_since_the_cut": 143,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "gone",
+      "why": "the bars that follow are another company's"
+    },
+    {
+      "key": "SKYD",
+      "universe": "sp500",
+      "month": "2026-06",
+      "bars_since_the_cut": 204,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "Q",
+      "universe": "sp500",
+      "month": "2026-07",
+      "bars_since_the_cut": 164,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "gone",
+      "why": "the bars that follow are another company's"
+    },
+    {
+      "key": "SKYD",
+      "universe": "sp500",
+      "month": "2026-07",
+      "bars_since_the_cut": 225,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "Q",
+      "universe": "sp500",
+      "month": "2026-08",
+      "bars_since_the_cut": 186,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "gone",
+      "why": "the bars that follow are another company's"
+    },
+    {
+      "key": "SKYD",
+      "universe": "sp500",
+      "month": "2026-08",
+      "bars_since_the_cut": 247,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "Q",
+      "universe": "sp500",
+      "month": "2026-09",
+      "bars_since_the_cut": 207,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "gone",
+      "why": "the bars that follow are another company's"
+    },
+    {
+      "key": "Q",
+      "universe": "sp500",
+      "month": "2026-10",
+      "bars_since_the_cut": 228,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "gone",
+      "why": "the bars that follow are another company's"
+    },
+    {
+      "key": "Q",
+      "universe": "sp500",
+      "month": "2026-11",
+      "bars_since_the_cut": 250,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "gone",
+      "why": "the bars that follow are another company's"
+    },
+    {
+      "key": "JHG",
+      "universe": "sp400",
+      "month": "2017-06",
+      "bars_since_the_cut": 2,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "JHG",
+      "universe": "sp400",
+      "month": "2017-07",
+      "bars_since_the_cut": 24,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "JHG",
+      "universe": "sp400",
+      "month": "2017-08",
+      "bars_since_the_cut": 44,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "JHG",
+      "universe": "sp400",
+      "month": "2017-09",
+      "bars_since_the_cut": 67,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "JHG",
+      "universe": "sp400",
+      "month": "2017-10",
+      "bars_since_the_cut": 87,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "JHG",
+      "universe": "sp400",
+      "month": "2017-11",
+      "bars_since_the_cut": 109,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "JHG",
+      "universe": "sp400",
+      "month": "2017-12",
+      "bars_since_the_cut": 130,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "JHG",
+      "universe": "sp400",
+      "month": "2018-01",
+      "bars_since_the_cut": 150,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "JHG",
+      "universe": "sp400",
+      "month": "2018-02",
+      "bars_since_the_cut": 171,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "JHG",
+      "universe": "sp400",
+      "month": "2018-03",
+      "bars_since_the_cut": 190,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "JHG",
+      "universe": "sp400",
+      "month": "2018-04",
+      "bars_since_the_cut": 211,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "JHG",
+      "universe": "sp400",
+      "month": "2018-05",
+      "bars_since_the_cut": 232,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "PRG",
+      "universe": "sp400",
+      "month": "2021-01",
+      "bars_since_the_cut": 22,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "PRG",
+      "universe": "sp400",
+      "month": "2021-02",
+      "bars_since_the_cut": 41,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "PRG",
+      "universe": "sp400",
+      "month": "2021-03",
+      "bars_since_the_cut": 60,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "PRG",
+      "universe": "sp400",
+      "month": "2021-04",
+      "bars_since_the_cut": 83,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "PRG",
+      "universe": "sp400",
+      "month": "2021-05",
+      "bars_since_the_cut": 104,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "PRG",
+      "universe": "sp400",
+      "month": "2021-06",
+      "bars_since_the_cut": 124,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "PRG",
+      "universe": "sp400",
+      "month": "2021-07",
+      "bars_since_the_cut": 146,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "PRG",
+      "universe": "sp400",
+      "month": "2021-08",
+      "bars_since_the_cut": 167,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "PRG",
+      "universe": "sp400",
+      "month": "2021-09",
+      "bars_since_the_cut": 189,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "PRG",
+      "universe": "sp400",
+      "month": "2021-10",
+      "bars_since_the_cut": 210,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "PRG",
+      "universe": "sp400",
+      "month": "2021-11",
+      "bars_since_the_cut": 231,
+      "bars_in_all": 277,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "PRG",
+      "universe": "sp400",
+      "month": "2021-12",
+      "bars_since_the_cut": 252,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "CXT",
+      "universe": "sp400",
+      "month": "2023-05",
+      "bars_since_the_cut": 18,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "CXT",
+      "universe": "sp400",
+      "month": "2023-06",
+      "bars_since_the_cut": 40,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "CXT",
+      "universe": "sp400",
+      "month": "2023-07",
+      "bars_since_the_cut": 61,
+      "bars_in_all": 274,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "CXT",
+      "universe": "sp400",
+      "month": "2023-08",
+      "bars_since_the_cut": 81,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "CXT",
+      "universe": "sp400",
+      "month": "2023-09",
+      "bars_since_the_cut": 104,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "CXT",
+      "universe": "sp400",
+      "month": "2023-10",
+      "bars_since_the_cut": 124,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "CXT",
+      "universe": "sp400",
+      "month": "2023-11",
+      "bars_since_the_cut": 146,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "CXT",
+      "universe": "sp400",
+      "month": "2023-12",
+      "bars_since_the_cut": 167,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "CXT",
+      "universe": "sp400",
+      "month": "2024-01",
+      "bars_since_the_cut": 187,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "CXT",
+      "universe": "sp400",
+      "month": "2024-02",
+      "bars_since_the_cut": 208,
+      "bars_in_all": 274,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "CXT",
+      "universe": "sp400",
+      "month": "2024-03",
+      "bars_since_the_cut": 228,
+      "bars_in_all": 275,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    },
+    {
+      "key": "CXT",
+      "universe": "sp400",
+      "month": "2024-04",
+      "bars_since_the_cut": 248,
+      "bars_in_all": 276,
+      "the_stretch_before_ends": "no return across",
+      "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+    }
+  ]
+}

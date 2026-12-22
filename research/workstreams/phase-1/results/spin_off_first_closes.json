@@ -1,0 +1,291 @@
+{
+  "run": {
+    "repo_commit": "a3683de286bda4c99f70cd2975fbab003f06c1c6",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "closes on one day and the factor they give; nothing is applied to a series",
+  "calls_made_this_run": 17,
+  "events": 14,
+  "with_a_factor": 13,
+  "listed_with_none": [
+    [
+      "EBS",
+      "2016-08-01",
+      [
+        "APVO"
+      ]
+    ]
+  ],
+  "each": [
+    {
+      "key": "CYH",
+      "day": "2016-05-02",
+      "parents_close_on_the_day": 15.74,
+      "handed_out": [
+        {
+          "new_company": "Quorum Health Corporation",
+          "symbol": "QHC",
+          "rate_in_the_filing": "1/4",
+          "rate_per_share_after_the_day": 0.25,
+          "close_on_the_day": 13.08,
+          "first_bar": "2016-05-02"
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.8279852709100473
+    },
+    {
+      "key": "WRK",
+      "day": "2016-05-16",
+      "parents_close_on_the_day": 39.63,
+      "handed_out": [
+        {
+          "new_company": "Ingevity",
+          "symbol": "NGVT",
+          "rate_in_the_filing": "1/6",
+          "rate_per_share_after_the_day": 0.16666666666666666,
+          "close_on_the_day": 26.86,
+          "first_bar": "2016-05-16"
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.8985036275695284
+    },
+    {
+      "key": "EBS",
+      "day": "2016-08-01",
+      "parents_close_on_the_day": 30.97,
+      "handed_out": [
+        {
+          "new_company": "Aptevo",
+          "symbol": "APVO",
+          "rate_in_the_filing": "1/2",
+          "rate_per_share_after_the_day": 0.5,
+          "close_on_the_day": null,
+          "first_bar": "2016-07-25"
+        }
+      ],
+      "no_first_close_for": [
+        "APVO"
+      ],
+      "the_engines_spin_off_factor": null
+    },
+    {
+      "key": "RRD",
+      "day": "2016-10-03",
+      "parents_close_on_the_day": 23.81,
+      "handed_out": [
+        {
+          "new_company": "Donnelley Financial",
+          "symbol": "DFIN",
+          "rate_in_the_filing": "1/8",
+          "rate_per_share_after_the_day": 0.375,
+          "close_on_the_day": 22.97,
+          "first_bar": "2016-10-03"
+        },
+        {
+          "new_company": "LSC Communications",
+          "symbol": "LKSD",
+          "rate_in_the_filing": "1/8",
+          "rate_per_share_after_the_day": 0.375,
+          "close_on_the_day": 28.61,
+          "first_bar": "2016-10-03"
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.5517640924627772
+    },
+    {
+      "key": "HLT",
+      "day": "2017-01-04",
+      "parents_close_on_the_day": 58.0,
+      "handed_out": [
+        {
+          "new_company": "Park",
+          "symbol": "PK",
+          "rate_in_the_filing": "1/5",
+          "rate_per_share_after_the_day": 0.6,
+          "close_on_the_day": 29.9,
+          "first_bar": "2017-01-04"
+        },
+        {
+          "new_company": "HGV",
+          "symbol": "HGV",
+          "rate_in_the_filing": "1/10",
+          "rate_per_share_after_the_day": 0.3,
+          "close_on_the_day": 25.85,
+          "first_bar": "2017-01-04"
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.692992412927893
+    },
+    {
+      "key": "TGNA",
+      "day": "2017-06-01",
+      "parents_close_on_the_day": 15.35,
+      "handed_out": [
+        {
+          "new_company": "Cars.com",
+          "symbol": "CARS",
+          "rate_in_the_filing": "1/3",
+          "rate_per_share_after_the_day": 0.3333333333333333,
+          "close_on_the_day": 27.28,
+          "first_bar": "2017-06-01"
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.6279830901404608
+    },
+    {
+      "key": "FNF",
+      "day": "2017-10-02",
+      "parents_close_on_the_day": 34.4,
+      "handed_out": [
+        {
+          "new_company": "New Black Knight",
+          "symbol": "BKI",
+          "rate_in_the_filing": "0.30663",
+          "rate_per_share_after_the_day": 0.30663,
+          "close_on_the_day": 42.0,
+          "first_bar": "2017-10-02"
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.7276040717062273
+    },
+    {
+      "key": "CNX",
+      "day": "2017-11-29",
+      "parents_close_on_the_day": 13.5,
+      "handed_out": [
+        {
+          "new_company": "the coal company (CoalCo)",
+          "symbol": "CEIX",
+          "rate_in_the_filing": "1/8",
+          "rate_per_share_after_the_day": 0.125,
+          "close_on_the_day": 23.22,
+          "first_bar": "2017-11-29"
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.823045267489712
+    },
+    {
+      "key": "APTV",
+      "day": "2017-12-05",
+      "parents_close_on_the_day": 88.77,
+      "handed_out": [
+        {
+          "new_company": "Delphi Technologies",
+          "symbol": "DLPH",
+          "rate_in_the_filing": "1/3",
+          "rate_per_share_after_the_day": 0.3333333333333333,
+          "close_on_the_day": 56.5,
+          "first_bar": "2017-12-05"
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.8249744431709055
+    },
+    {
+      "key": "SRC",
+      "day": "2018-06-01",
+      "parents_close_on_the_day": 7.64,
+      "handed_out": [
+        {
+          "new_company": "Spirit MTA REIT",
+          "symbol": "SMTA",
+          "rate_in_the_filing": "1/10",
+          "rate_per_share_after_the_day": 0.1,
+          "close_on_the_day": 9.12,
+          "first_bar": "2018-06-01"
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.8933582787652011
+    },
+    {
+      "key": "TRN",
+      "day": "2018-11-01",
+      "parents_close_on_the_day": 22.72,
+      "handed_out": [
+        {
+          "new_company": "Arcosa",
+          "symbol": "ACA",
+          "rate_in_the_filing": "1/3",
+          "rate_per_share_after_the_day": 0.3333333333333333,
+          "close_on_the_day": 27.5,
+          "first_bar": "2018-11-01"
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.7125235208028434
+    },
+    {
+      "key": "EQT",
+      "day": "2018-11-13",
+      "parents_close_on_the_day": 18.56,
+      "handed_out": [
+        {
+          "new_company": "Equitrans Midstream",
+          "symbol": "ETRN",
+          "rate_in_the_filing": "0.8",
+          "rate_per_share_after_the_day": 0.8,
+          "close_on_the_day": 20.89,
+          "first_bar": "2018-11-13"
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.5261964164209572
+    },
+    {
+      "key": "DD",
+      "day": "2019-06-03",
+      "parents_close_on_the_day": 76.1,
+      "handed_out": [
+        {
+          "new_company": "Corteva",
+          "symbol": "CTVA",
+          "rate_in_the_filing": "1/3",
+          "rate_per_share_after_the_day": 1.0,
+          "close_on_the_day": 24.81,
+          "first_bar": "2019-06-03"
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.7541373501139629
+    },
+    {
+      "key": "RTX",
+      "day": "2020-04-03",
+      "parents_close_on_the_day": 49.93,
+      "handed_out": [
+        {
+          "new_company": "Carrier",
+          "symbol": "CARR",
+          "rate_in_the_filing": "1",
+          "rate_per_share_after_the_day": 1.0,
+          "close_on_the_day": 16.92,
+          "first_bar": "2020-04-03"
+        },
+        {
+          "new_company": "Otis",
+          "symbol": "OTIS",
+          "rate_in_the_filing": "1/2",
+          "rate_per_share_after_the_day": 0.5,
+          "close_on_the_day": 47.32,
+          "first_bar": "2020-04-03"
+        }
+      ],
+      "no_first_close_for": [],
+      "the_engines_spin_off_factor": 0.5516517511877141
+    }
+  ]
+}

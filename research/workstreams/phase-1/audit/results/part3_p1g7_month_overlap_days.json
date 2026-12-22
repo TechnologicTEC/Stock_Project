@@ -1,0 +1,57 @@
+{
+  "run": {
+    "repo_commit": "00f73d9b58e4433c3aad59d3767ff14c755cbd16",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring; written after the study's counts were seen",
+  "what_this_is": "days only: no price, no return, no random number",
+  "hold_trading_days": 21,
+  "the_validation_months": {
+    "months": 31,
+    "first": "2021-11",
+    "last": "2024-05",
+    "pairs": 30,
+    "trading_days_from_one_entry_to_the_next": {
+      "19": 3,
+      "20": 9,
+      "21": 10,
+      "22": 4,
+      "23": 4
+    },
+    "pairs_that_share_a_day": 12,
+    "days_shared": {
+      "0": 18,
+      "1": 9,
+      "2": 3
+    },
+    "mean_days_shared": 0.5,
+    "mean_share_of_the_hold": 0.023809523809523808
+  },
+  "every_month_of_the_calendar_with_a_finished_hold": {
+    "months": 130,
+    "first": "2016-01",
+    "last": "2026-10",
+    "pairs": 129,
+    "trading_days_from_one_entry_to_the_next": {
+      "19": 17,
+      "20": 27,
+      "21": 45,
+      "22": 27,
+      "23": 13
+    },
+    "pairs_that_share_a_day": 44,
+    "days_shared": {
+      "0": 85,
+      "1": 27,
+      "2": 17
+    },
+    "mean_days_shared": 0.4728682170542636,
+    "mean_share_of_the_hold": 0.022517534145441123
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "run": {
+    "repo_commit": "76f24abbef72a60ca1f93980308cbf7423f5bed3",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "price levels (the adjusted close against the close as traded on the same day, on two days) and a count from days; no return, score or IC; nothing is fixed here",
+  "days": 1,
+  "each": [
+    {
+      "key": "MAC",
+      "symbol": "MAC",
+      "ex_day": "2020-04-21",
+      "the_day_before": "2020-04-20",
+      "close_as_traded_the_day_before": 6.26,
+      "the_lists_rows_that_day": [
+        1.4,
+        0.5
+      ],
+      "listed_rate": 1.9,
+      "filed_rate": 0.5,
+      "accession": "0000912242-20-000007",
+      "says": "On March 16, 2020, the Company announced a dividend/distribution of $ 0.50 per share for common stockholders and OP Unit holders of record on April 22, 2020.",
+      "sentence_in_its_document": true,
+      "also_says": "The cash component of the dividend will not exceed 20 % in aggregate, or $ 0.10 per share.",
+      "also_in_its_document": true,
+      "the_series_step": 1.3995695689421008,
+      "the_split_adjusted_step": 1.0,
+      "as_listed_one_dividend_of_the_sum": 1.4357798165137616,
+      "as_listed_each_row_in_turn": 1.39987711476909,
+      "the_step_off_each_row_in_turn_pct": 0.02196948744603855,
+      "rounding_allows_pct": 0.4239335726963093,
+      "as_filed_one_dividend": 1.0868055555555556,
+      "the_fix_multiplies_the_closes_before_the_day_by": 1.287782862157588,
+      "too_high_by_pct": 28.778286215758797,
+      "what_a_fix_would_touch": {
+        "sp500": {
+          "member_months_of_the_key": 48,
+          "by_hold": {
+            "21": {
+              "discovery": 0,
+              "validation": 0,
+              "lockbox": 0
+            },
+            "63": {
+              "discovery": 0,
+              "validation": 0,
+              "lockbox": 0
+            },
+            "126": {
+              "discovery": 2,
+              "validation": 0,
+              "lockbox": 0
+            },
+            "252": {
+              "discovery": 8,
+              "validation": 0,
+              "lockbox": 0
+            }
+          }
+        },
+        "sp400": {
+          "member_months_of_the_key": 42,
+          "by_hold": {
+            "21": {
+              "discovery": 1,
+              "validation": 0,
+              "lockbox": 0
+            },
+            "63": {
+              "discovery": 3,
+              "validation": 0,
+              "lockbox": 0
+            },
+            "126": {
+              "discovery": 4,
+              "validation": 0,
+              "lockbox": 0
+            },
+            "252": {
+              "discovery": 4,
+              "validation": 0,
+              "lockbox": 0
+            }
+          }
+        }
+      },
+      "row_for_a_table": {
+        "key": "MAC",
+        "symbol": "MAC",
+        "ex_day": "2020-04-21",
+        "listed_rate": 1.9,
+        "filed_rate": 0.5,
+        "the_series_step": 1.39957,
+        "accession": "0000912242-20-000007",
+        "says": "On March 16, 2020, the Company announced a dividend/distribution of $ 0.50 per share for common stockholders and OP Unit holders of record on April 22, 2020."
+      }
+    }
+  ]
+}

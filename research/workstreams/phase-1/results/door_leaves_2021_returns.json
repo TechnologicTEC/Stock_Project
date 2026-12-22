@@ -1,0 +1,154 @@
+{
+  "run": {
+    "repo_commit": "6461139834d64bfe60e76b31e15bae02a7b07cfb",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "same_within_percentage_points": 1e-06,
+  "purpose": "existing_score",
+  "by_index": {
+    "sp500": {
+      "rows_left_out_by_the_lock": 0,
+      "names_in_the_panel": 589,
+      "names_with_a_ruling_that_changes_their_series": {
+        "APTV": [
+          "2017-12-05 spin-off factor"
+        ],
+        "DD": [
+          "2019-06-03 split 1/3 and spin-off factor"
+        ],
+        "EQT": [
+          "2018-11-13 spin-off factor"
+        ],
+        "HLT": [
+          "2017-01-04 split 1/3 and spin-off factor"
+        ],
+        "IR": [
+          "2020-03-02 no return across"
+        ],
+        "JCI": [
+          "2016-09-06 no return across"
+        ],
+        "RTX": [
+          "2020-04-03 spin-off factor"
+        ],
+        "SW": [
+          "2016-05-16 no return across"
+        ],
+        "WRK": [
+          "2016-05-16 spin-off factor"
+        ]
+      },
+      "rows_asked": 514,
+      "by_horizon": {
+        "21": {
+          "counts": {
+            "both_none": 0,
+            "same": 514,
+            "differ": 0
+          },
+          "rows_that_differ": []
+        },
+        "63": {
+          "counts": {
+            "both_none": 8,
+            "same": 506,
+            "differ": 0
+          },
+          "rows_that_differ": []
+        },
+        "126": {
+          "counts": {
+            "both_none": 24,
+            "same": 490,
+            "differ": 0
+          },
+          "rows_that_differ": []
+        },
+        "252": {
+          "counts": {
+            "both_none": 80,
+            "same": 434,
+            "differ": 0
+          },
+          "rows_that_differ": []
+        }
+      }
+    },
+    "sp400": {
+      "rows_left_out_by_the_lock": 584,
+      "names_in_the_panel": 623,
+      "names_with_a_ruling_that_changes_their_series": {
+        "CIVI": [
+          "2017-05-01 no return across"
+        ],
+        "CNX": [
+          "2017-11-29 spin-off factor"
+        ],
+        "EBS": [
+          "2016-08-01 remove"
+        ],
+        "EQT": [
+          "2018-11-13 spin-off factor"
+        ],
+        "FNF": [
+          "2017-10-02 spin-off factor"
+        ],
+        "SLGN": [
+          "2017-05-30 split 2"
+        ],
+        "SRC": [
+          "2018-06-01 spin-off factor"
+        ],
+        "TGNA": [
+          "2017-06-01 spin-off factor"
+        ],
+        "TRN": [
+          "2018-11-01 spin-off factor"
+        ]
+      },
+      "rows_asked": 298,
+      "by_horizon": {
+        "21": {
+          "counts": {
+            "both_none": 0,
+            "same": 298,
+            "differ": 0
+          },
+          "rows_that_differ": []
+        },
+        "63": {
+          "counts": {
+            "both_none": 0,
+            "same": 298,
+            "differ": 0
+          },
+          "rows_that_differ": []
+        },
+        "126": {
+          "counts": {
+            "both_none": 3,
+            "same": 295,
+            "differ": 0
+          },
+          "rows_that_differ": []
+        },
+        "252": {
+          "counts": {
+            "both_none": 26,
+            "same": 272,
+            "differ": 0
+          },
+          "rows_that_differ": []
+        }
+      }
+    }
+  },
+  "passes": true
+}

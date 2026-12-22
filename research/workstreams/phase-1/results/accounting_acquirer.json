@@ -1,0 +1,544 @@
+{
+  "run": {
+    "repo_commit": "6f610611033a0c7dc435b2b8ceeeacbd47ee1590",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "sentences gathered for the lead to read; nothing is decided here",
+  "names": 10,
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 20
+  },
+  "rows": [
+    {
+      "key": "BLK",
+      "earlier": "0001364742",
+      "new": "0002012383",
+      "new_name": "BlackRock, Inc.",
+      "notice": "8-K12B 2024-10-01 0001193125-24-229601",
+      "reports": [
+        "10-Q 2024-11-06 0000950170-24-122256",
+        "10-K 2025-02-25 0000950170-25-026584"
+      ],
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2024-10-01",
+          "accession": "0001193125-24-229601",
+          "chars": 14929,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "This Current Report on Form 8-K establishes New BlackRock as the successor issuer to Old BlackRock pursuant to Rule 12g-3(a) under the Exchange Act.",
+              "Effective as of the Merger Effective Time, New BlackRock changed its name from \u201cBlackRock Funding, Inc.\u201d to \u201cBlackRock, Inc.\u201d and Old BlackRock changed its name from \u201cBlackRock, Inc.\u201d to \u201cBlackRock Finance, Inc.\u201d This Current Report on Form 8-K is being filed for the purpose of establishing New BlackRock as the successor issuer to Old BlackRock pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934, as a"
+            ]
+          }
+        },
+        {
+          "form": "10-Q",
+          "filed": "2024-11-06",
+          "accession": "0000950170-24-122256",
+          "chars": 236946,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": []
+          }
+        },
+        {
+          "form": "10-K",
+          "filed": "2025-02-25",
+          "accession": "0000950170-25-026584",
+          "chars": 603380,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "The Company accounts for the acquisition under the acquisition method of accounting for business combinations.",
+              "F- 15 The GIP Transaction was accounted for as a business combination under the acquisition method of accounting.",
+              "Goodwill and Intangible Assets The Company accounts for business combinations using the acquisition method of accounting, where the purchase price is allocated to the assets acquired and liabilities assumed based on their fair values at the date of the transaction."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "DIS",
+      "earlier": "0001001039",
+      "new": "0001744489",
+      "new_name": "Walt Disney Co",
+      "notice": "8-K12B 2019-03-20 0000950157-19-000301",
+      "reports": [
+        "10-Q 2019-05-08 0001744489-19-000100",
+        "10-Q 2019-08-06 0001744489-19-000167"
+      ],
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2019-03-20",
+          "accession": "0000950157-19-000301",
+          "chars": 28765,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "This Current Report on Form 8-K establishes Disney as the successor issuer to Old Disney pursuant to Rule 12g-3(a) under the Exchange Act.",
+              "This Current Report on Form 8-K is being filed for the purpose of establishing Disney as the successor issuer to Old Disney pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934, as amended (the \u201c Exchange Act \u201d), and to disclose certain events with respect to Disney in connection with the consummation of the Mergers."
+            ]
+          }
+        },
+        {
+          "form": "10-Q",
+          "filed": "2019-05-08",
+          "accession": "0001744489-19-000100",
+          "chars": 241407,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": []
+          }
+        },
+        {
+          "form": "10-Q",
+          "filed": "2019-08-06",
+          "accession": "0001744489-19-000167",
+          "chars": 248703,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "CI",
+      "earlier": "0000701221",
+      "new": "0001739940",
+      "new_name": "Cigna Group",
+      "notice": "8-K12B 2018-12-20 0001140361-18-045479",
+      "reports": [
+        "10-K 2019-02-28 0001047469-19-000792",
+        "10-Q 2019-05-02 0001104659-19-026396"
+      ],
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2018-12-20",
+          "accession": "0001140361-18-045479",
+          "chars": 36695,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "This Current Report on Form 8-K establishes New Cigna as the successor issuer to Cigna and Express Scripts pursuant to Rule 12g-3(c) under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d)."
+            ]
+          }
+        },
+        {
+          "form": "10-K",
+          "filed": "2019-02-28",
+          "accession": "0001047469-19-000792",
+          "chars": 675128,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": []
+          }
+        },
+        {
+          "form": "10-Q",
+          "filed": "2019-05-02",
+          "accession": "0001104659-19-026396",
+          "chars": 202391,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "WRK",
+      "earlier": "0001636023",
+      "new": "0001732845",
+      "new_name": "WestRock Co",
+      "notice": "8-K12B 2018-11-07 0001171843-18-007722",
+      "reports": [
+        "10-K 2018-11-16 0001564590-18-029723",
+        "10-Q 2019-02-08 0001564590-19-002324"
+      ],
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2018-11-07",
+          "accession": "0001171843-18-007722",
+          "chars": 28987,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "This Current Report on Form 8-K establishes the Company as the successor issuer to WRKCo and KapStone pursuant to Rule 12g-3(c) under the Exchange Act.",
+              "This Current Report on Form 8-K is being filed for the purpose of establishing the Company as the successor issuer to WRKCo and KapStone pursuant to Rule 12g-3(c) under the Securities Exchange Act of 1934, as amended (the \u201c Exchange Act \u201d), and to disclose certain events with respect to the Company in connection with the consummation of the Mergers."
+            ]
+          }
+        },
+        {
+          "form": "10-K",
+          "filed": "2018-11-16",
+          "accession": "0001564590-18-029723",
+          "chars": 575833,
+          "said": {
+            "accounting_acquirer": [
+              "RockTenn was the accounting acquirer in the Combination.",
+              "WRKCo was the accounting acquirer in the transaction; therefore, the historical consolidated financial statements of WRKCo for periods prior to the Mergers (including the fiscal year ended September 30, 2018) are also considered to be the historical financial statements of the Company.",
+              "However, in order to provide continuity of information to investors and to meet the Company\u2019s obligations pursuant to Rule 12b-3(g) under the Exchange Act, this Annual Report on Form 10-K (the \u201c Form 10-K \u201d) filed by the Company under the Company\u2019s new CIK code is also a complete Annual Report on Form 10-K of the Company\u2019s predecessor registrant WRKCo with respect to WRKCo\u2019s last full fiscal year (the fiscal year end",
+              "RockTenn was the accounting acquirer in the Combination; therefore, the historical consolidated financial statements of RockTenn for periods prior to the Combination are considered to be the historical financial statements of WestRock and thus WestRock\u2019s consolidated financial statements for fiscal 2015 reflect RockTenn\u2019s consolidated financial statements for periods from October 1, 2014 through June 30, 2015, and We"
+            ],
+            "how_it_was_accounted_for": [
+              "The Company is the successor issuer to both WRKCo and KapStone pursuant to Rule 12g-3(c) under the Securities Exchange Act of 1934, as amended (the \u201c Exchange Act \u201d).",
+              "The acquisition method of accounting requires us to make significant estimates and assumptions regarding the fair values of the elements of a business combination as of the date of acquisition, including the fair values of identifiable intangible assets, deferred tax asset valuation allowances, liabilities including those related to debt, pensions and other postretirement plans, uncertain tax positions, contingent co"
+            ]
+          }
+        },
+        {
+          "form": "10-Q",
+          "filed": "2019-02-08",
+          "accession": "0001564590-19-002324",
+          "chars": 181855,
+          "said": {
+            "accounting_acquirer": [
+              "WRKCo was the accounting acquirer in the acquisition of KapStone; therefore, the historical consolidated financial statements of WRKCo for periods prior to November 2, 2018 (including the quarter ended December 31, 2017) are also considered to be the historical financial statements of the Company."
+            ],
+            "how_it_was_accounted_for": [
+              "To determine whether decision-making fees represent a variable interest, an entity considers indirect interests held through related parties under common control on a proportionate basis, rather than in their entirety, as currently required under generally accepted accounting principles in the United States (\u201c GAAP \u201d)."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "DINO",
+      "earlier": "0000048039",
+      "new": "0001915657",
+      "new_name": "HF Sinclair Corp",
+      "notice": "8-K12B 2022-03-14 0001193125-22-074381",
+      "reports": [
+        "10-Q 2022-05-09 0001915657-22-000011",
+        "10-Q 2022-08-08 0001915657-22-000040"
+      ],
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2022-03-14",
+          "accession": "0001193125-22-074381",
+          "chars": 41747,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "Successor Issuer Pursuant to Rule 12g-3(a) of the Exchange Act, HF Sinclair is the successor issuer to HollyFrontier.",
+              "At the effective time of the HFC Merger (as defined in Item 2.01 of this Current Report on Form 8-K (\u201cCurrent Report\u201d)), HollyFrontier became a wholly-owned subsidiary of HF Sinclair, and HF Sinclair replaced HollyFrontier as the public company trading on the New York Stock Exchange (\u201cNYSE\u201d) under the symbol \u201cDINO.\u201d This Current Report is being filed for the purpose of establishing HF Sinclair as the successor issuer"
+            ]
+          }
+        },
+        {
+          "form": "10-Q",
+          "filed": "2022-05-09",
+          "accession": "0001915657-22-000011",
+          "chars": 220095,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "Pursuant to the HFC Merger, HF Sinclair became the successor issuer to HollyFrontier pursuant to Rule 12g-3(a) under the Securities and Exchange Act of 1934, as amended (the \u201cExchange Act\u201d), and replaced HollyFrontier as the public company trading on the New York Stock Exchange (\u201cNYSE\u201d) under the symbol \u201cDINO.\u201d In connection with the closing of the HFC Transactions, HF Sinclair issued 60,230,036 shares of HF Sinclair"
+            ]
+          }
+        },
+        {
+          "form": "10-Q",
+          "filed": "2022-08-08",
+          "accession": "0001915657-22-000040",
+          "chars": 233571,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "The Sinclair Transactions were accounted for as a business combination using the acquisition method of accounting, with the assets acquired and liabilities assumed at their respective acquisition date fair values at the effective date, with the excess consideration recorded as goodwill.",
+              "Pursuant to the HFC Merger, HF Sinclair became the successor issuer to HollyFrontier pursuant to Rule 12g-3(a) under the Securities and Exchange Act of 1934, as amended (the \u201cExchange Act\u201d), and replaced HollyFrontier as the public company trading on the New York Stock Exchange (\u201cNYSE\u201d) under the symbol \u201cDINO.\u201d In connection with the closing of the HFC Transactions, HF Sinclair issued 60,230,036 shares of HF Sinclair",
+              "At the effective time of the HFC Merger, all of HollyFrontier\u2019s outstanding shares were automatically converted into equivalent corresponding shares of HF Sinclair, and HF Sinclair became the successor issuer to HollyFrontier pursuant to Rule 12g-3(a) under the Securities and Exchange Act of 1934, as amended (the \u201cExchange Act\u201d), and replaced HollyFrontier as the public company trading on the New York Stock Exchange "
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "VNOM",
+      "earlier": "0001602065",
+      "new": "0002074176",
+      "new_name": "Viper Energy, Inc.",
+      "notice": "8-K12B 2025-08-19 0001193125-25-183036",
+      "reports": [
+        "10-Q 2025-11-05 0002074176-25-000053",
+        "10-K 2026-02-25 0002074176-26-000010"
+      ],
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2025-08-19",
+          "accession": "0001193125-25-183036",
+          "chars": 38192,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "This Current Report on Form 8-K (this \u201cCurrent Report\u201d) establishes New Viper as the successor issuer to Former Viper pursuant to Rule 12g-3(c) under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d)."
+            ]
+          }
+        },
+        {
+          "form": "10-Q",
+          "filed": "2025-11-05",
+          "accession": "0002074176-25-000053",
+          "chars": 159291,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "The 2025 Drop Down was accounted for as a transaction between entities under common control, with the Endeavor Mineral and Royalty Interests recorded at Endeavor\u2019s historical carrying value in the Company\u2019s condensed consolidated balance sheet.",
+              "The $10 million in transaction expenses recorded in the second quarter of 2025 are costs related to the 2025 Drop Down, which was accounted for as a common control transaction, including $5 million of deal advisory fees and other individually insignificant costs for accounting, legal and filing fees.",
+              "The $25 million in transaction expenses recorded in the nine months ended September 30, 2025, are (i) $15 million in employee severance costs related to the Sitio Acquisition, and (ii) costs related to the 2025 Drop Down, which was accounted for as a common control transaction, including $5 million of deal advisory fees and other individually insignificant costs for accounting, legal and filing fees."
+            ]
+          }
+        },
+        {
+          "form": "10-K",
+          "filed": "2026-02-25",
+          "accession": "0002074176-26-000010",
+          "chars": 387904,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "The 2023 Drop Down was accounted for as a transaction between entities under common control with the acquired properties recorded at Diamondback\u2019s historical carrying value in the Company\u2019s consolidated balance sheet.",
+              "The 2025 Drop Down was accounted for as a transaction between entities under common control, with the Endeavor Mineral and Royalty Interests recorded at Endeavor\u2019s historical carrying value in the Company\u2019s consolidated balance sheet.",
+              "Acquisitions of mineral and royalty interests from related parties are typically recorded at the parent\u2019s historical carrying value and related transaction costs are expensed as incurred in accordance with guidance in ASC 805 for transactions between entities under common control.",
+              "For example, on August 16, 2012, the EPA published final regulations under the federal CAA that establish new emission controls for oil and natural gas production and processing operations, which are discussed in more detail below in \u201c\u2014Regulation of Hydraulic Fracturing.\u201d Also, on May 12, 2016, the EPA issued a final rule regarding the criteria for aggregating multiple small surface sites into a single source if they"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "RCM",
+      "earlier": "0001472595",
+      "new": "0001910851",
+      "new_name": "R1 RCM Inc. /DE",
+      "notice": "8-K12B 2022-06-21 0001193125-22-177741",
+      "reports": [
+        "10-Q 2022-08-03 0001628280-22-020356",
+        "10-Q 2022-11-08 0001628280-22-028782"
+      ],
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2022-06-21",
+          "accession": "0001193125-22-177741",
+          "chars": 57652,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "This Current Report on Form 8-K establishes the Company as the successor issuer to Old R1 RCM pursuant to Rule 12g-3(a) under the Exchange Act.",
+              "This Current Report on Form 8-K is being filed for the purpose of establishing the Company as the successor issuer to Old R1 RCM pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d), and to disclose certain events with respect to the Company in connection with the consummation of the Transactions."
+            ]
+          }
+        },
+        {
+          "form": "10-Q",
+          "filed": "2022-08-03",
+          "accession": "0001628280-22-020356",
+          "chars": 115219,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "Immediately prior to the consummation of the Holding Company Reorganization, the name of Old R1 RCM was changed to \u201cR1 RCM Holdco Inc.\u201d and the name of the Company was changed to \u201cR1 RCM Inc.\u201d The Company is the successor issuer to Old R1 RCM pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d)."
+            ]
+          }
+        },
+        {
+          "form": "10-Q",
+          "filed": "2022-11-08",
+          "accession": "0001628280-22-028782",
+          "chars": 125434,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "Immediately prior to the consummation of the Holding Company Reorganization, the name of Old R1 RCM was changed to \u201cR1 RCM Holdco Inc.\u201d and the name of the Company was changed to \u201cR1 RCM Inc.\u201d The Company is the successor issuer to Old R1 RCM pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d)."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "QDEL",
+      "earlier": "0000353569",
+      "new": "0001906324",
+      "new_name": "QuidelOrtho Corp",
+      "notice": "8-K12B 2022-05-27 0001193125-22-161806",
+      "reports": [
+        "10-Q 2022-08-05 0001906324-22-000011",
+        "10-Q 2022-11-04 0001906324-22-000033"
+      ],
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2022-05-27",
+          "accession": "0001193125-22-161806",
+          "chars": 36441,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "As a result of the Combinations, the Company became the successor issuer to Quidel pursuant to Rule 12g-3(a) under the Exchange Act.",
+              "8-K12B UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): May 27, 2022 QUIDELORTHO CORPORATION (Exact name of Registrant as specified in its Charter) Delaware 000-10961 87-4496285 (State or other jurisdiction of incorporation) (Commission File Number) (I"
+            ]
+          }
+        },
+        {
+          "form": "10-Q",
+          "filed": "2022-08-05",
+          "accession": "0001906324-22-000011",
+          "chars": 319130,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "As a result of the Combinations, QuidelOrtho became the successor issuer to Quidel.",
+              "The Combinations have been accounted for as a business combination using the acquisition method of accounting in conformity with ASC Topic 805, Business Combinations .",
+              "The Combinations have been accounted for as a business combination using the acquisition method of accounting in conformity with Accounting Standards Codification (\u201cASC\u201d) Topic 805, Business Combinations , with Quidel considered the accounting and the legal acquirer."
+            ]
+          }
+        },
+        {
+          "form": "10-Q",
+          "filed": "2022-11-04",
+          "accession": "0001906324-22-000033",
+          "chars": 155717,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "As a result of the Combinations, QuidelOrtho became the successor issuer to Quidel.",
+              "The Combinations have been accounted for as a business combination using the acquisition method of accounting in conformity with ASC Topic 805, Business Combinations .",
+              "The Combinations have been accounted for as a business combination using the acquisition method of accounting in conformity with Accounting Standards Codification (\u201cASC\u201d) Topic 805, Business Combinations , with Quidel considered the accounting and the legal acquirer."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "PNFP",
+      "earlier": "0001115055",
+      "new": "0002082866",
+      "new_name": "Pinnacle Financial Partners, Inc.",
+      "notice": "8-K12B 2026-01-02 0001140361-26-000050",
+      "reports": [
+        "10-K 2026-03-02 0002082866-26-000018",
+        "10-Q 2026-05-06 0002082866-26-000043"
+      ],
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2026-01-02",
+          "accession": "0001140361-26-000050",
+          "chars": 45741,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "This Current Report on Form 8-K establishes New Pinnacle as the successor issuer to each of Synovus and Legacy Pinnacle pursuant to Rule 12g-3(c) under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d)."
+            ]
+          }
+        },
+        {
+          "form": "10-K",
+          "filed": "2026-03-02",
+          "accession": "0002082866-26-000018",
+          "chars": 894158,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": []
+          }
+        },
+        {
+          "form": "10-Q",
+          "filed": "2026-05-06",
+          "accession": "0002082866-26-000043",
+          "chars": 339867,
+          "said": {
+            "accounting_acquirer": [
+              "The transaction was accounted for as a business combination in accordance with Topic 805, Business Combinations, ASC 805, with Pinnacle as the accounting acquirer.",
+              "The unaudited pro forma adjustments are based upon available information and certain assumptions that Pinnacle (as the accounting acquirer) believes are reasonable."
+            ],
+            "how_it_was_accounted_for": [
+              "Business Combinations The acquisition method of accounting generally requires that the identifiable assets acquired and liabilities assumed in business combinations are recorded at fair value as of the acquisition date.",
+              "Business Combinations Business combinations are accounted for under the acquisition method, in which the identifiable assets acquired and liabilities assumed are generally measured and recognized at fair value as of the acquisition date, with the excess of the purchase price over the fair value of the net assets acquired capitalized as goodwill."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "LIN",
+      "earlier": "0000884905",
+      "new": "0001707925",
+      "new_name": "LINDE PLC",
+      "notice": "8-K12B 2018-11-02 0001193125-18-317160",
+      "reports": [
+        "10-Q 2018-11-09 0001707925-18-000033",
+        "10-K 2019-03-18 0001628280-19-003050"
+      ],
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2018-11-02",
+          "accession": "0001193125-18-317160",
+          "chars": 2790,
+          "said": {
+            "accounting_acquirer": [],
+            "how_it_was_accounted_for": [
+              "On October 31, 2018, Linde plc (the \u201cCompany\u201d) filed a Current Report on Form 8-K (Acc-no: 0001193125-18-313073) that established the Company as the successor issuer to Praxair, Inc., a Delaware corporation, under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d)."
+            ]
+          }
+        },
+        {
+          "form": "10-Q",
+          "filed": "2018-11-09",
+          "accession": "0001707925-18-000033",
+          "chars": 45960,
+          "said": {
+            "accounting_acquirer": [
+              "The business combination will be accounted for using the acquisition method of accounting under ASC 805, with Praxair representing the accounting acquirer under this guidance."
+            ],
+            "how_it_was_accounted_for": [
+              "The acquisition method of accounting is used to account for business combinations by the group.",
+              "On October 31, 2018, Linde plc became the successor issuer to Praxair, Inc. in connection with the business combination.",
+              "On October 31, 2018, the Company filed a Current Report on Form 8-K with the Securities and Exchange Commission (\u201cSEC\u201d) that established the Company as the successor issuer to Praxair under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d).",
+              "Pursuant to Rule 12g-3(a) under the Exchange Act, as of October 31, 2018, Linde plc is the successor issuer to Praxair, the Linde plc Shares are deemed to be registered under Section 12(b) of the Exchange Act, and the Company is subject to the informational requirements of the Exchange Act and the rules and regulations promulgated thereunder."
+            ]
+          }
+        },
+        {
+          "form": "10-K",
+          "filed": "2019-03-18",
+          "accession": "0001628280-19-003050",
+          "chars": 430041,
+          "said": {
+            "accounting_acquirer": [
+              "Praxair was determined to be the accounting acquirer for the merger.",
+              "Praxair was determined to be the accounting acquirer in the business combination.",
+              "Preliminary Allocation of Purchase Price In accordance with the FASB\u2019s ASC 805, \"Business Combinations\" , Praxair was determined to be the accounting acquirer.",
+              "Because Praxair is the accounting acquirer, the fair value of the equity issued by Linde plc to Linde AG shareholders in the exchange transaction was determined by reference to the market price of Praxair shares.",
+              "Business Combination of Praxair, Inc. and Linde AG The business combination has been accounted for using the acquisition method of accounting in accordance with the provisions of Financial Accounting Standards Board (\u201cFASB\u201d) Accounting Standards Codification (\"ASC\") 805, \u201cBusiness Combinations\u201d , with Praxair representing the accounting acquirer."
+            ],
+            "how_it_was_accounted_for": [
+              "Pursuant to Rule 12g-3(a) under the Exchange Act, as of October 31, 2018, the company became the successor issuer to Praxair.",
+              "Goodwill \u2013 Acquisitions are accounted for using the acquisition method which requires allocation of the purchase price to assets acquired and liabilities assumed based on estimated fair values.",
+              "As such, the company has applied the acquisition method of accounting with respect to the identifiable assets and liabilities of Linde AG, which have been measured at estimated fair value as of the date of the business combination.",
+              "As of December 31, 2018, the net carrying value of goodwill and other indefinite-lived intangible assets was $27 billion and $2 billion, respectively, primarily as a result of the business combination and the related acquisition method of accounting applied to Linde AG."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

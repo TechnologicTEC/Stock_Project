@@ -1,0 +1,176 @@
+{
+  "run": {
+    "repo_commit": "7eed241afa5273d19a4c358f4493f5c6c325a533",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring and research/registry/phase-1.yaml (P1-C4), both committed before the run",
+  "what_this_is": "two paths to the same figures compared on noise features and real returns; a check of the tool, no signal",
+  "seed": 26121104,
+  "features": 400,
+  "months": {
+    "first": "2016-01",
+    "last": "2024-05",
+    "n": 101
+  },
+  "by_hold": {
+    "21": {
+      "months": 101,
+      "rows": 50953,
+      "dropped": {},
+      "rows_with_both_controls": 49045
+    },
+    "63": {
+      "months": 97,
+      "rows": 48937,
+      "dropped": {
+        "crosses into validation": 2,
+        "crosses into lockbox": 2
+      }
+    },
+    "126": {
+      "months": 90,
+      "rows": 45410,
+      "dropped": {
+        "crosses into validation": 5,
+        "crosses into lockbox": 6
+      }
+    }
+  },
+  "within": 1e-09,
+  "parts": {
+    "a_ics_21": {
+      "differ": 0,
+      "largest": 5.551115123125783e-17,
+      "the_same_dates_have_an_ic": true,
+      "holds": true
+    },
+    "b_t_every_month_21": {
+      "differ": 0,
+      "largest": 1.3322676295501878e-15,
+      "holds": true
+    },
+    "b_t_discovery_21": {
+      "differ": 0,
+      "largest": 1.1102230246251565e-15,
+      "holds": true
+    },
+    "b_t_validation_21": {
+      "differ": 0,
+      "largest": 1.1102230246251565e-15,
+      "holds": true
+    },
+    "d_incremental_ics_21": {
+      "differ": 0,
+      "largest": 5.551115123125783e-17,
+      "the_same_dates_have_an_ic": true,
+      "holds": true
+    },
+    "d_t_incremental_21": {
+      "differ": 0,
+      "largest": 1.5543122344752192e-15,
+      "holds": true
+    },
+    "e_noise_bar_every_month_21": {
+      "differ": 0,
+      "largest": 0.0,
+      "holds": true
+    },
+    "e_noise_bar_discovery_21": {
+      "differ": 0,
+      "largest": 4.440892098500626e-16,
+      "holds": true
+    },
+    "e_noise_bar_validation_21": {
+      "differ": 0,
+      "largest": 8.881784197001252e-16,
+      "holds": true
+    },
+    "e_noise_bar_incremental_21": {
+      "differ": 0,
+      "largest": 4.440892098500626e-16,
+      "holds": true
+    },
+    "a_ics_63": {
+      "differ": 0,
+      "largest": 5.551115123125783e-17,
+      "the_same_dates_have_an_ic": true,
+      "holds": true
+    },
+    "c_t_fixed_offset_63": {
+      "differ": 0,
+      "largest": 1.1102230246251565e-15,
+      "holds": true
+    },
+    "e_noise_bar_the_fixed_offset_63": {
+      "differ": 0,
+      "largest": 0.0,
+      "holds": true
+    },
+    "a_ics_126": {
+      "differ": 0,
+      "largest": 5.551115123125783e-17,
+      "the_same_dates_have_an_ic": true,
+      "holds": true
+    },
+    "c_t_fixed_offset_126": {
+      "differ": 0,
+      "largest": 8.881784197001252e-16,
+      "holds": true
+    },
+    "e_noise_bar_the_fixed_offset_126": {
+      "differ": 0,
+      "largest": 0.0,
+      "holds": true
+    }
+  },
+  "noise_bars_from_the_400": {
+    "every month, 21": {
+      "exact": 2.127816522347681,
+      "fast": 2.127816522347681,
+      "difference": 0.0,
+      "features_with_a_t": 400
+    },
+    "discovery, 21": {
+      "exact": 2.310905908414069,
+      "fast": 2.3109059084140684,
+      "difference": 4.440892098500626e-16,
+      "features_with_a_t": 400
+    },
+    "validation, 21": {
+      "exact": 2.1472303368751264,
+      "fast": 2.1472303368751255,
+      "difference": 8.881784197001252e-16,
+      "features_with_a_t": 400
+    },
+    "incremental, 21": {
+      "exact": 2.180893641802876,
+      "fast": 2.1808936418028764,
+      "difference": 4.440892098500626e-16,
+      "features_with_a_t": 400
+    },
+    "the fixed offset, 63": {
+      "exact": 2.366582639148388,
+      "fast": 2.366582639148388,
+      "difference": 0.0,
+      "features_with_a_t": 400
+    },
+    "the fixed offset, 126": {
+      "exact": 2.2480798232996024,
+      "fast": 2.2480798232996024,
+      "difference": 0.0,
+      "features_with_a_t": 400
+    }
+  },
+  "seconds": {
+    "exact": 232.55032014846802,
+    "fast": 9.53151273727417
+  },
+  "minutes_in_all": 4.7,
+  "passes": true
+}

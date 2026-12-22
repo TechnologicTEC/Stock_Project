@@ -1,0 +1,910 @@
+{
+  "run": {
+    "repo_commit": "e650d613622c2e11f92fb06c4e597fd17e5f5578",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "where the name-dates with no share count under Tane's rule sit; the corrected company-number mapping; no price change, return or score read",
+  "measured_on_5_dec_with_the_old_mapping": {
+    "name_dates": 119347,
+    "no_share_count": 9719,
+    "pct": 8.1
+  },
+  "all": {
+    "name_dates": 119347,
+    "no_share_count": 8897,
+    "pct": 7.5,
+    "names_with_one": 213,
+    "why": {
+      "the newest count is over 200 days old": 4327,
+      "no count filed by the day under either source": 3845,
+      "no facts file": 393,
+      "no SEC company number": 332
+    },
+    "by_sector": {
+      "Retail / Consumer": {
+        "name_dates": 19073,
+        "no_share_count": 2368,
+        "pct": 12.4
+      },
+      "Telecom / Media": {
+        "name_dates": 3348,
+        "no_share_count": 1567,
+        "pct": 46.8
+      },
+      "Banks / Financials": {
+        "name_dates": 16205,
+        "no_share_count": 1056,
+        "pct": 6.5
+      },
+      "Industrials / Materials": {
+        "name_dates": 26305,
+        "no_share_count": 1049,
+        "pct": 4.0
+      },
+      "sector not known": {
+        "name_dates": 656,
+        "no_share_count": 638,
+        "pct": 97.3
+      },
+      "General": {
+        "name_dates": 5609,
+        "no_share_count": 626,
+        "pct": 11.2
+      },
+      "Technology / Software": {
+        "name_dates": 15503,
+        "no_share_count": 605,
+        "pct": 3.9
+      },
+      "Real Estate / REITs": {
+        "name_dates": 8571,
+        "no_share_count": 318,
+        "pct": 3.7
+      },
+      "Biotech / Pharma": {
+        "name_dates": 5301,
+        "no_share_count": 273,
+        "pct": 5.1
+      },
+      "Healthcare Services": {
+        "name_dates": 7194,
+        "no_share_count": 190,
+        "pct": 2.6
+      },
+      "Energy": {
+        "name_dates": 5694,
+        "no_share_count": 179,
+        "pct": 3.1
+      },
+      "Utilities": {
+        "name_dates": 5888,
+        "no_share_count": 28,
+        "pct": 0.5
+      }
+    },
+    "by_size_third": {
+      "largest third": {
+        "name_dates": 38848,
+        "no_share_count": 2235,
+        "pct": 5.8
+      },
+      "middle third": {
+        "name_dates": 38767,
+        "no_share_count": 1810,
+        "pct": 4.7
+      },
+      "smallest third": {
+        "name_dates": 38676,
+        "no_share_count": 2819,
+        "pct": 7.3
+      },
+      "cannot be sized": {
+        "name_dates": 3056,
+        "no_share_count": 2033,
+        "pct": 66.5
+      }
+    },
+    "the_names_with_the_most": [
+      [
+        "ACN",
+        132
+      ],
+      [
+        "BRK-B",
+        132
+      ],
+      [
+        "CMCSA",
+        132
+      ],
+      [
+        "CME",
+        132
+      ],
+      [
+        "EL",
+        132
+      ],
+      [
+        "F",
+        132
+      ],
+      [
+        "HRL",
+        132
+      ],
+      [
+        "LEN",
+        132
+      ],
+      [
+        "MA",
+        132
+      ],
+      [
+        "META",
+        132
+      ],
+      [
+        "MKC",
+        132
+      ],
+      [
+        "NWS",
+        132
+      ],
+      [
+        "NWSA",
+        132
+      ],
+      [
+        "REGN",
+        132
+      ],
+      [
+        "RL",
+        132
+      ],
+      [
+        "SPG",
+        132
+      ],
+      [
+        "STZ",
+        132
+      ],
+      [
+        "TSN",
+        132
+      ],
+      [
+        "UHS",
+        132
+      ],
+      [
+        "UPS",
+        132
+      ]
+    ]
+  },
+  "sp500": {
+    "name_dates": 66547,
+    "no_share_count": 4911,
+    "pct": 7.4,
+    "names_with_one": 111,
+    "why": {
+      "the newest count is over 200 days old": 3125,
+      "no count filed by the day under either source": 1642,
+      "no SEC company number": 77,
+      "no facts file": 67
+    },
+    "by_sector": {
+      "Retail / Consumer": {
+        "name_dates": 11133,
+        "no_share_count": 1512,
+        "pct": 13.6
+      },
+      "Telecom / Media": {
+        "name_dates": 2123,
+        "no_share_count": 1126,
+        "pct": 53.0
+      },
+      "Industrials / Materials": {
+        "name_dates": 13227,
+        "no_share_count": 493,
+        "pct": 3.7
+      },
+      "General": {
+        "name_dates": 3082,
+        "no_share_count": 459,
+        "pct": 14.9
+      },
+      "Banks / Financials": {
+        "name_dates": 8260,
+        "no_share_count": 406,
+        "pct": 4.9
+      },
+      "Technology / Software": {
+        "name_dates": 9464,
+        "no_share_count": 241,
+        "pct": 2.5
+      },
+      "Biotech / Pharma": {
+        "name_dates": 3442,
+        "no_share_count": 184,
+        "pct": 5.3
+      },
+      "Healthcare Services": {
+        "name_dates": 4354,
+        "no_share_count": 140,
+        "pct": 3.2
+      },
+      "Real Estate / REITs": {
+        "name_dates": 4000,
+        "no_share_count": 137,
+        "pct": 3.4
+      },
+      "sector not known": {
+        "name_dates": 147,
+        "no_share_count": 129,
+        "pct": 87.8
+      },
+      "Energy": {
+        "name_dates": 3321,
+        "no_share_count": 61,
+        "pct": 1.8
+      },
+      "Utilities": {
+        "name_dates": 3994,
+        "no_share_count": 23,
+        "pct": 0.6
+      }
+    },
+    "by_size_third": {
+      "largest third": {
+        "name_dates": 21624,
+        "no_share_count": 1315,
+        "pct": 6.1
+      },
+      "middle third": {
+        "name_dates": 21591,
+        "no_share_count": 854,
+        "pct": 4.0
+      },
+      "smallest third": {
+        "name_dates": 21548,
+        "no_share_count": 1563,
+        "pct": 7.3
+      },
+      "cannot be sized": {
+        "name_dates": 1784,
+        "no_share_count": 1179,
+        "pct": 66.1
+      }
+    },
+    "the_names_with_the_most": [
+      [
+        "ACN",
+        132
+      ],
+      [
+        "BRK-B",
+        132
+      ],
+      [
+        "CMCSA",
+        132
+      ],
+      [
+        "CME",
+        132
+      ],
+      [
+        "EL",
+        132
+      ],
+      [
+        "F",
+        132
+      ],
+      [
+        "HRL",
+        132
+      ],
+      [
+        "LEN",
+        132
+      ],
+      [
+        "MA",
+        132
+      ],
+      [
+        "META",
+        132
+      ],
+      [
+        "MKC",
+        132
+      ],
+      [
+        "NWS",
+        132
+      ],
+      [
+        "NWSA",
+        132
+      ],
+      [
+        "REGN",
+        132
+      ],
+      [
+        "RL",
+        132
+      ],
+      [
+        "SPG",
+        132
+      ],
+      [
+        "STZ",
+        132
+      ],
+      [
+        "TSN",
+        132
+      ],
+      [
+        "UHS",
+        132
+      ],
+      [
+        "UPS",
+        132
+      ]
+    ]
+  },
+  "sp400": {
+    "name_dates": 52800,
+    "no_share_count": 3986,
+    "pct": 7.5,
+    "names_with_one": 110,
+    "why": {
+      "no count filed by the day under either source": 2203,
+      "the newest count is over 200 days old": 1202,
+      "no facts file": 326,
+      "no SEC company number": 255
+    },
+    "by_sector": {
+      "Retail / Consumer": {
+        "name_dates": 7940,
+        "no_share_count": 856,
+        "pct": 10.8
+      },
+      "Banks / Financials": {
+        "name_dates": 7945,
+        "no_share_count": 650,
+        "pct": 8.2
+      },
+      "Industrials / Materials": {
+        "name_dates": 13078,
+        "no_share_count": 556,
+        "pct": 4.3
+      },
+      "sector not known": {
+        "name_dates": 509,
+        "no_share_count": 509,
+        "pct": 100.0
+      },
+      "Telecom / Media": {
+        "name_dates": 1225,
+        "no_share_count": 441,
+        "pct": 36.0
+      },
+      "Technology / Software": {
+        "name_dates": 6039,
+        "no_share_count": 364,
+        "pct": 6.0
+      },
+      "Real Estate / REITs": {
+        "name_dates": 4571,
+        "no_share_count": 181,
+        "pct": 4.0
+      },
+      "General": {
+        "name_dates": 2527,
+        "no_share_count": 167,
+        "pct": 6.6
+      },
+      "Energy": {
+        "name_dates": 2373,
+        "no_share_count": 118,
+        "pct": 5.0
+      },
+      "Biotech / Pharma": {
+        "name_dates": 1859,
+        "no_share_count": 89,
+        "pct": 4.8
+      },
+      "Healthcare Services": {
+        "name_dates": 2840,
+        "no_share_count": 50,
+        "pct": 1.8
+      },
+      "Utilities": {
+        "name_dates": 1894,
+        "no_share_count": 5,
+        "pct": 0.3
+      }
+    },
+    "by_size_third": {
+      "largest third": {
+        "name_dates": 17224,
+        "no_share_count": 920,
+        "pct": 5.3
+      },
+      "middle third": {
+        "name_dates": 17176,
+        "no_share_count": 956,
+        "pct": 5.6
+      },
+      "smallest third": {
+        "name_dates": 17128,
+        "no_share_count": 1256,
+        "pct": 7.3
+      },
+      "cannot be sized": {
+        "name_dates": 1272,
+        "no_share_count": 854,
+        "pct": 67.1
+      }
+    },
+    "the_names_with_the_most": [
+      [
+        "BKH",
+        132
+      ],
+      [
+        "DKS",
+        132
+      ],
+      [
+        "FHI",
+        132
+      ],
+      [
+        "GEF",
+        132
+      ],
+      [
+        "GHC",
+        132
+      ],
+      [
+        "LAMR",
+        132
+      ],
+      [
+        "NYT",
+        132
+      ],
+      [
+        "OZK",
+        132
+      ],
+      [
+        "WSO",
+        132
+      ],
+      [
+        "SAM",
+        129
+      ],
+      [
+        "NWE",
+        123
+      ],
+      [
+        "CADE",
+        122
+      ],
+      [
+        "SKX",
+        117
+      ],
+      [
+        "VSH",
+        108
+      ],
+      [
+        "EVR",
+        105
+      ],
+      [
+        "MSM",
+        94
+      ],
+      [
+        "IBKR",
+        91
+      ],
+      [
+        "WLY",
+        90
+      ],
+      [
+        "PBF",
+        89
+      ],
+      [
+        "SF",
+        82
+      ]
+    ]
+  },
+  "before_2021_09": {
+    "sp500": {
+      "name_dates": 34336,
+      "no_share_count": 2542,
+      "pct": 7.4,
+      "names_with_one": 63,
+      "why": {
+        "the newest count is over 200 days old": 1579,
+        "no count filed by the day under either source": 863,
+        "no SEC company number": 69,
+        "no facts file": 31
+      },
+      "by_sector": {
+        "Retail / Consumer": {
+          "name_dates": 6002,
+          "no_share_count": 805,
+          "pct": 13.4
+        },
+        "Telecom / Media": {
+          "name_dates": 1192,
+          "no_share_count": 651,
+          "pct": 54.6
+        },
+        "Industrials / Materials": {
+          "name_dates": 6710,
+          "no_share_count": 293,
+          "pct": 4.4
+        },
+        "General": {
+          "name_dates": 1518,
+          "no_share_count": 204,
+          "pct": 13.4
+        },
+        "Banks / Financials": {
+          "name_dates": 4322,
+          "no_share_count": 142,
+          "pct": 3.3
+        },
+        "sector not known": {
+          "name_dates": 118,
+          "no_share_count": 100,
+          "pct": 84.7
+        },
+        "Biotech / Pharma": {
+          "name_dates": 1765,
+          "no_share_count": 82,
+          "pct": 4.6
+        },
+        "Technology / Software": {
+          "name_dates": 4448,
+          "no_share_count": 80,
+          "pct": 1.8
+        },
+        "Healthcare Services": {
+          "name_dates": 2179,
+          "no_share_count": 72,
+          "pct": 3.3
+        },
+        "Real Estate / REITs": {
+          "name_dates": 2084,
+          "no_share_count": 68,
+          "pct": 3.3
+        },
+        "Energy": {
+          "name_dates": 1999,
+          "no_share_count": 43,
+          "pct": 2.2
+        },
+        "Utilities": {
+          "name_dates": 1999,
+          "no_share_count": 2,
+          "pct": 0.1
+        }
+      },
+      "by_size_third": {
+        "largest third": {
+          "name_dates": 11053,
+          "no_share_count": 652,
+          "pct": 5.9
+        },
+        "middle third": {
+          "name_dates": 11048,
+          "no_share_count": 455,
+          "pct": 4.1
+        },
+        "smallest third": {
+          "name_dates": 11028,
+          "no_share_count": 766,
+          "pct": 6.9
+        },
+        "cannot be sized": {
+          "name_dates": 1207,
+          "no_share_count": 669,
+          "pct": 55.4
+        }
+      },
+      "the_names_with_the_most": [
+        [
+          "ACN",
+          68
+        ],
+        [
+          "BRK-B",
+          68
+        ],
+        [
+          "CMCSA",
+          68
+        ],
+        [
+          "CME",
+          68
+        ],
+        [
+          "DISCA",
+          68
+        ],
+        [
+          "DISCK",
+          68
+        ],
+        [
+          "EL",
+          68
+        ],
+        [
+          "F",
+          68
+        ],
+        [
+          "HRL",
+          68
+        ],
+        [
+          "LEN",
+          68
+        ],
+        [
+          "MA",
+          68
+        ],
+        [
+          "META",
+          68
+        ],
+        [
+          "MKC",
+          68
+        ],
+        [
+          "NWS",
+          68
+        ],
+        [
+          "NWSA",
+          68
+        ],
+        [
+          "REGN",
+          68
+        ],
+        [
+          "RL",
+          68
+        ],
+        [
+          "SKYD",
+          68
+        ],
+        [
+          "SPG",
+          68
+        ],
+        [
+          "STZ",
+          68
+        ]
+      ]
+    },
+    "sp400": {
+      "name_dates": 27200,
+      "no_share_count": 1916,
+      "pct": 7.0,
+      "names_with_one": 62,
+      "why": {
+        "no count filed by the day under either source": 1109,
+        "the newest count is over 200 days old": 476,
+        "no facts file": 204,
+        "no SEC company number": 127
+      },
+      "by_sector": {
+        "Retail / Consumer": {
+          "name_dates": 3903,
+          "no_share_count": 417,
+          "pct": 10.7
+        },
+        "Telecom / Media": {
+          "name_dates": 795,
+          "no_share_count": 312,
+          "pct": 39.2
+        },
+        "Industrials / Materials": {
+          "name_dates": 6463,
+          "no_share_count": 285,
+          "pct": 4.4
+        },
+        "sector not known": {
+          "name_dates": 263,
+          "no_share_count": 263,
+          "pct": 100.0
+        },
+        "Banks / Financials": {
+          "name_dates": 4063,
+          "no_share_count": 260,
+          "pct": 6.4
+        },
+        "Technology / Software": {
+          "name_dates": 3222,
+          "no_share_count": 83,
+          "pct": 2.6
+        },
+        "Real Estate / REITs": {
+          "name_dates": 2524,
+          "no_share_count": 81,
+          "pct": 3.2
+        },
+        "General": {
+          "name_dates": 1214,
+          "no_share_count": 81,
+          "pct": 6.7
+        },
+        "Biotech / Pharma": {
+          "name_dates": 861,
+          "no_share_count": 62,
+          "pct": 7.2
+        },
+        "Energy": {
+          "name_dates": 1306,
+          "no_share_count": 43,
+          "pct": 3.3
+        },
+        "Healthcare Services": {
+          "name_dates": 1578,
+          "no_share_count": 29,
+          "pct": 1.8
+        },
+        "Utilities": {
+          "name_dates": 1008,
+          "no_share_count": 0,
+          "pct": 0.0
+        }
+      },
+      "by_size_third": {
+        "largest third": {
+          "name_dates": 8802,
+          "no_share_count": 367,
+          "pct": 4.2
+        },
+        "middle third": {
+          "name_dates": 8774,
+          "no_share_count": 474,
+          "pct": 5.4
+        },
+        "smallest third": {
+          "name_dates": 8753,
+          "no_share_count": 619,
+          "pct": 7.1
+        },
+        "cannot be sized": {
+          "name_dates": 871,
+          "no_share_count": 456,
+          "pct": 52.4
+        }
+      },
+      "the_names_with_the_most": [
+        [
+          "BKH",
+          68
+        ],
+        [
+          "CADE",
+          68
+        ],
+        [
+          "DKS",
+          68
+        ],
+        [
+          "FHI",
+          68
+        ],
+        [
+          "GEF",
+          68
+        ],
+        [
+          "GHC",
+          68
+        ],
+        [
+          "LAMR",
+          68
+        ],
+        [
+          "MSM",
+          68
+        ],
+        [
+          "NYT",
+          68
+        ],
+        [
+          "OZK",
+          68
+        ],
+        [
+          "SAM",
+          68
+        ],
+        [
+          "SBNY",
+          68
+        ],
+        [
+          "SKX",
+          68
+        ],
+        [
+          "TR",
+          68
+        ],
+        [
+          "VSH",
+          68
+        ],
+        [
+          "WLY",
+          68
+        ],
+        [
+          "WSO",
+          68
+        ],
+        [
+          "AMCX",
+          60
+        ],
+        [
+          "NWE",
+          59
+        ],
+        [
+          "BIO",
+          54
+        ]
+      ]
+    }
+  }
+}

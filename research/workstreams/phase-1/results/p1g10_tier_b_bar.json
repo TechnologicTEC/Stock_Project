@@ -1,0 +1,78 @@
+{
+  "run": {
+    "repo_commit": "522426b6c1fc7fd097466bf591e199dc57ec371d",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring and research/registry/phase-1.yaml (P1-G10), both committed before the run",
+  "what_this_is": "a check of the tool on noise features and real returns; no signal is tested",
+  "seed": 26121210,
+  "p1c4_passed": true,
+  "months": {
+    "first": "2016-01",
+    "last": "2024-05",
+    "n": 101
+  },
+  "table": {
+    "months": 101,
+    "rows": 50953,
+    "dropped": {}
+  },
+  "share": 0.005,
+  "accepted": {
+    "sticky": [
+      12,
+      29
+    ],
+    "plain_at_most": 29
+  },
+  "headline": {
+    "dates": 101,
+    "students_bar_at_half_a_percent": 2.870651523836545,
+    "noise_bar_at_half_a_percent": 3.240537700190588,
+    "noise_bar_interval": [
+      3.1884721242568186,
+      3.3430098133342696
+    ],
+    "noise_features": 20000,
+    "noise_features_with_a_t": 20000,
+    "share_of_the_noise_beyond_the_students_bar": 0.01365,
+    "fresh": {
+      "plain": {
+        "features": 4000,
+        "with_a_t": 4000,
+        "clear_both": 8,
+        "clear_the_students_bar_alone": 17,
+        "clear_the_noise_bar_alone": 8
+      },
+      "sticky": {
+        "features": 4000,
+        "with_a_t": 4000,
+        "clear_both": 17,
+        "clear_the_students_bar_alone": 48,
+        "clear_the_noise_bar_alone": 17
+      }
+    },
+    "inside": {
+      "sticky": true,
+      "plain": true
+    }
+  },
+  "beside_the_five_percent_bar_from_the_first_ten_blocks": {
+    "students_bar": 1.9839715185235518,
+    "noise_bar": 2.248480378804127,
+    "noise_bar_interval": [
+      2.2008890228721234,
+      2.3304412063272957
+    ],
+    "noise_features": 4000,
+    "share_of_the_noise_beyond_the_students_bar": 0.08425
+  },
+  "minutes": 2.9,
+  "passes": true
+}

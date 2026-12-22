@@ -1,0 +1,772 @@
+{
+  "run": {
+    "repo_commit": "85e15896e4c60600e3e8f07049d783866f1ccf3d",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "a count from dates; nothing is built, no close is read, no return is computed",
+  "rule": "this script's docstring, committed before the run",
+  "a_year_of_bars": 253,
+  "look_back_calendar_days": 400,
+  "totals": {
+    "his_cases": {
+      "month_entered_on_the_day_ruled_no_return": {
+        "before_1_september_2021": 2,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_the_day": {
+        "21": {
+          "before_1_september_2021": 2,
+          "from_1_september_2021": 1
+        },
+        "63": {
+          "before_1_september_2021": 8,
+          "from_1_september_2021": 4
+        },
+        "126": {
+          "before_1_september_2021": 16,
+          "from_1_september_2021": 7
+        },
+        "252": {
+          "before_1_september_2021": 33,
+          "from_1_september_2021": 13
+        }
+      },
+      "no_twelve_month_momentum": {
+        "before_1_september_2021": 32,
+        "from_1_september_2021": 16
+      },
+      "momentum_a_join_would_recover": {
+        "before_1_september_2021": 30,
+        "from_1_september_2021": 16
+      }
+    },
+    "the_two_like_joins_beside_them": {
+      "month_entered_on_the_day_ruled_no_return": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_the_day": {
+        "21": {
+          "before_1_september_2021": 2,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 10,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 17,
+          "from_1_september_2021": 0
+        }
+      },
+      "no_twelve_month_momentum": {
+        "before_1_september_2021": 12,
+        "from_1_september_2021": 12
+      },
+      "momentum_a_join_would_recover": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 12
+      }
+    }
+  },
+  "each": [
+    {
+      "case": "Alcoa Inc. to Arconic Inc.",
+      "his_case": true,
+      "the_day": "2016-11-01",
+      "before": [
+        "AA",
+        "earlier"
+      ],
+      "after": [
+        "ARNC",
+        null
+      ],
+      "sec_number": "0000004281",
+      "rests_on": "predecessors.csv (AA, 2016-01-04 to 2016-10-31, 0000004281: the only candidate whose own annual report states AA); settled_names.csv (ARNC: 0000004281 states ARNC in its annual reports filed 2017 to 2020); price_pieces.csv (AA: from 1 November 2016 the bars under AA are the new Alcoa Corporation's, another company number). THE HAND-OUT'S OWN FILING (its rate) HAS NOT BEEN READ.",
+      "last_own_bar_before_the_day": "2016-10-31",
+      "first_own_bar_from_the_day": "2016-11-01",
+      "member_months_of_the_name": 112,
+      "how_the_stretch_before_the_day_ends_today": [
+        "gone"
+      ],
+      "returns": {
+        "month_entered_on_the_day_ruled_no_return": {
+          "before_1_september_2021": [
+            "2016-11 AA sp500"
+          ],
+          "from_1_september_2021": []
+        },
+        "holds_that_contain_the_day": {
+          "21": {
+            "before_1_september_2021": [
+              "2016-10 AA sp500"
+            ],
+            "from_1_september_2021": []
+          },
+          "63": {
+            "before_1_september_2021": [
+              "2016-09 AA sp500",
+              "2016-10 AA sp500"
+            ],
+            "from_1_september_2021": []
+          },
+          "126": {
+            "before_1_september_2021": [
+              "2016-06 AA sp500",
+              "2016-07 AA sp500",
+              "2016-08 AA sp500",
+              "2016-09 AA sp500",
+              "2016-10 AA sp500"
+            ],
+            "from_1_september_2021": []
+          },
+          "252": {
+            "before_1_september_2021": [
+              "2016-01 AA sp500",
+              "2016-02 AA sp500",
+              "2016-03 AA sp500",
+              "2016-04 AA sp500",
+              "2016-05 AA sp500",
+              "2016-06 AA sp500",
+              "2016-07 AA sp500",
+              "2016-08 AA sp500",
+              "2016-09 AA sp500",
+              "2016-10 AA sp500"
+            ],
+            "from_1_september_2021": []
+          }
+        }
+      },
+      "momentum": {
+        "member_months_with_no_twelve_month_momentum_from_the_bars_after_the_day": {
+          "before_1_september_2021": [
+            "2016-12 ARNC sp500",
+            "2017-01 ARNC sp500",
+            "2017-02 ARNC sp500",
+            "2017-03 ARNC sp500",
+            "2017-04 ARNC sp500",
+            "2017-05 ARNC sp500",
+            "2017-06 ARNC sp500",
+            "2017-07 ARNC sp500",
+            "2017-08 ARNC sp500",
+            "2017-09 ARNC sp500",
+            "2017-10 ARNC sp500",
+            "2017-11 ARNC sp500"
+          ],
+          "from_1_september_2021": []
+        },
+        "of_them_a_join_would_recover": {
+          "before_1_september_2021": [
+            "2017-02 ARNC sp500",
+            "2017-03 ARNC sp500",
+            "2017-04 ARNC sp500",
+            "2017-05 ARNC sp500",
+            "2017-06 ARNC sp500",
+            "2017-07 ARNC sp500",
+            "2017-08 ARNC sp500",
+            "2017-09 ARNC sp500",
+            "2017-10 ARNC sp500",
+            "2017-11 ARNC sp500"
+          ],
+          "from_1_september_2021": []
+        },
+        "of_them_no_year_of_bars_either_way": {
+          "before_1_september_2021": [
+            "2016-12 ARNC sp500",
+            "2017-01 ARNC sp500"
+          ],
+          "from_1_september_2021": []
+        },
+        "of_them_under_20_bars_no_momentum_at_all": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": []
+        }
+      }
+    },
+    {
+      "case": "Arconic Inc. to Howmet Aerospace",
+      "his_case": true,
+      "the_day": "2020-04-01",
+      "before": [
+        "ARNC",
+        null
+      ],
+      "after": [
+        "HWM",
+        null
+      ],
+      "sec_number": "0000004281",
+      "rests_on": "the company's current report 0001104659-20-043824: 'received one share of Arconic Corporation common stock for every four shares of the Company's common stock held as of the Record Date' (split_list_rulings.csv); settled_names.csv (0000004281, then Arconic Inc., now Howmet Aerospace; 0001790982 is Arconic Corp, the company spun off on 1 April 2020).",
+      "last_own_bar_before_the_day": "2020-03-31",
+      "first_own_bar_from_the_day": "2020-04-01",
+      "member_months_of_the_name": 121,
+      "how_the_stretch_before_the_day_ends_today": [
+        "no return across"
+      ],
+      "returns": {
+        "month_entered_on_the_day_ruled_no_return": {
+          "before_1_september_2021": [
+            "2020-04 ARNC sp500"
+          ],
+          "from_1_september_2021": []
+        },
+        "holds_that_contain_the_day": {
+          "21": {
+            "before_1_september_2021": [],
+            "from_1_september_2021": []
+          },
+          "63": {
+            "before_1_september_2021": [
+              "2020-01 ARNC sp500",
+              "2020-02 ARNC sp500",
+              "2020-03 ARNC sp500"
+            ],
+            "from_1_september_2021": []
+          },
+          "126": {
+            "before_1_september_2021": [
+              "2019-10 ARNC sp500",
+              "2019-11 ARNC sp500",
+              "2019-12 ARNC sp500",
+              "2020-01 ARNC sp500",
+              "2020-02 ARNC sp500",
+              "2020-03 ARNC sp500"
+            ],
+            "from_1_september_2021": []
+          },
+          "252": {
+            "before_1_september_2021": [
+              "2019-05 ARNC sp500",
+              "2019-06 ARNC sp500",
+              "2019-07 ARNC sp500",
+              "2019-08 ARNC sp500",
+              "2019-09 ARNC sp500",
+              "2019-10 ARNC sp500",
+              "2019-11 ARNC sp500",
+              "2019-12 ARNC sp500",
+              "2020-01 ARNC sp500",
+              "2020-02 ARNC sp500",
+              "2020-03 ARNC sp500"
+            ],
+            "from_1_september_2021": []
+          }
+        }
+      },
+      "momentum": {
+        "member_months_with_no_twelve_month_momentum_from_the_bars_after_the_day": {
+          "before_1_september_2021": [
+            "2020-05 HWM sp500",
+            "2020-06 HWM sp500",
+            "2020-07 HWM sp500",
+            "2020-08 HWM sp500",
+            "2020-09 HWM sp500",
+            "2020-10 HWM sp500",
+            "2020-11 HWM sp500",
+            "2020-12 HWM sp500",
+            "2021-01 HWM sp500",
+            "2021-02 HWM sp500",
+            "2021-03 HWM sp500",
+            "2021-04 HWM sp500"
+          ],
+          "from_1_september_2021": []
+        },
+        "of_them_a_join_would_recover": {
+          "before_1_september_2021": [
+            "2020-05 HWM sp500",
+            "2020-06 HWM sp500",
+            "2020-07 HWM sp500",
+            "2020-08 HWM sp500",
+            "2020-09 HWM sp500",
+            "2020-10 HWM sp500",
+            "2020-11 HWM sp500",
+            "2020-12 HWM sp500",
+            "2021-01 HWM sp500",
+            "2021-02 HWM sp500",
+            "2021-03 HWM sp500",
+            "2021-04 HWM sp500"
+          ],
+          "from_1_september_2021": []
+        },
+        "of_them_no_year_of_bars_either_way": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": []
+        },
+        "of_them_under_20_bars_no_momentum_at_all": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": []
+        }
+      }
+    },
+    {
+      "case": "Aaron's Holdings to PROG Holdings",
+      "his_case": true,
+      "the_day": "2020-12-01",
+      "before": [
+        "PRG",
+        "earlier"
+      ],
+      "after": [
+        "PRG",
+        "first"
+      ],
+      "sec_number": "the number PRG has today (Aaron's, Inc. before October 2020 has another: predecessors.csv)",
+      "rests_on": "the company's current report 0001193125-20-306234: its shareholders 'received one share of Aaron's SpinCo's common stock for every two shares of common stock of the Company', and its own stock 'began regular-way trading ... under the symbol PRG ... on December 1, 2020'; from that day the bars under AAN are another company's (price_pieces.csv).",
+      "last_own_bar_before_the_day": "2020-11-30",
+      "first_own_bar_from_the_day": "2020-12-01",
+      "member_months_of_the_name": 76,
+      "how_the_stretch_before_the_day_ends_today": [
+        "no return across"
+      ],
+      "returns": {
+        "month_entered_on_the_day_ruled_no_return": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": []
+        },
+        "holds_that_contain_the_day": {
+          "21": {
+            "before_1_september_2021": [
+              "2020-11 PRG sp400"
+            ],
+            "from_1_september_2021": []
+          },
+          "63": {
+            "before_1_september_2021": [
+              "2020-09 PRG sp400",
+              "2020-10 PRG sp400",
+              "2020-11 PRG sp400"
+            ],
+            "from_1_september_2021": []
+          },
+          "126": {
+            "before_1_september_2021": [
+              "2020-07 PRG sp400",
+              "2020-08 PRG sp400",
+              "2020-09 PRG sp400",
+              "2020-10 PRG sp400",
+              "2020-11 PRG sp400"
+            ],
+            "from_1_september_2021": []
+          },
+          "252": {
+            "before_1_september_2021": [
+              "2019-12 PRG sp400",
+              "2020-01 PRG sp400",
+              "2020-02 PRG sp400",
+              "2020-03 PRG sp400",
+              "2020-04 PRG sp400",
+              "2020-05 PRG sp400",
+              "2020-06 PRG sp400",
+              "2020-07 PRG sp400",
+              "2020-08 PRG sp400",
+              "2020-09 PRG sp400",
+              "2020-10 PRG sp400",
+              "2020-11 PRG sp400"
+            ],
+            "from_1_september_2021": []
+          }
+        }
+      },
+      "momentum": {
+        "member_months_with_no_twelve_month_momentum_from_the_bars_after_the_day": {
+          "before_1_september_2021": [
+            "2021-01 PRG sp400",
+            "2021-02 PRG sp400",
+            "2021-03 PRG sp400",
+            "2021-04 PRG sp400",
+            "2021-05 PRG sp400",
+            "2021-06 PRG sp400",
+            "2021-07 PRG sp400",
+            "2021-08 PRG sp400"
+          ],
+          "from_1_september_2021": [
+            "2021-09 PRG sp400",
+            "2021-10 PRG sp400",
+            "2021-11 PRG sp400",
+            "2021-12 PRG sp400"
+          ]
+        },
+        "of_them_a_join_would_recover": {
+          "before_1_september_2021": [
+            "2021-01 PRG sp400",
+            "2021-02 PRG sp400",
+            "2021-03 PRG sp400",
+            "2021-04 PRG sp400",
+            "2021-05 PRG sp400",
+            "2021-06 PRG sp400",
+            "2021-07 PRG sp400",
+            "2021-08 PRG sp400"
+          ],
+          "from_1_september_2021": [
+            "2021-09 PRG sp400",
+            "2021-10 PRG sp400",
+            "2021-11 PRG sp400",
+            "2021-12 PRG sp400"
+          ]
+        },
+        "of_them_no_year_of_bars_either_way": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": []
+        },
+        "of_them_under_20_bars_no_momentum_at_all": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": []
+        }
+      }
+    },
+    {
+      "case": "Crane Holdings to Crane NXT",
+      "his_case": true,
+      "the_day": "2023-04-04",
+      "before": [
+        "CXT",
+        "earlier"
+      ],
+      "after": [
+        "CXT",
+        "first"
+      ],
+      "sec_number": "0000025445",
+      "rests_on": "the company's current report 0001193125-23-089723: 'one share of Crane Company's common stock ... for every one share of Crane NXT Common Stock held', its own stock to 'commence trading under its new symbol CXT' on 4 April 2023; SEC's dated ticker lists carry 0000025445 as CR to 2023-04-02 and CXT after (price_pieces.csv).",
+      "last_own_bar_before_the_day": "2023-04-03",
+      "first_own_bar_from_the_day": "2023-04-04",
+      "member_months_of_the_name": 132,
+      "how_the_stretch_before_the_day_ends_today": [
+        "no return across"
+      ],
+      "returns": {
+        "month_entered_on_the_day_ruled_no_return": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": []
+        },
+        "holds_that_contain_the_day": {
+          "21": {
+            "before_1_september_2021": [],
+            "from_1_september_2021": [
+              "2023-04 CXT sp400"
+            ]
+          },
+          "63": {
+            "before_1_september_2021": [],
+            "from_1_september_2021": [
+              "2023-01 CXT sp400",
+              "2023-02 CXT sp400",
+              "2023-03 CXT sp400",
+              "2023-04 CXT sp400"
+            ]
+          },
+          "126": {
+            "before_1_september_2021": [],
+            "from_1_september_2021": [
+              "2022-10 CXT sp400",
+              "2022-11 CXT sp400",
+              "2022-12 CXT sp400",
+              "2023-01 CXT sp400",
+              "2023-02 CXT sp400",
+              "2023-03 CXT sp400",
+              "2023-04 CXT sp400"
+            ]
+          },
+          "252": {
+            "before_1_september_2021": [],
+            "from_1_september_2021": [
+              "2022-04 CXT sp400",
+              "2022-05 CXT sp400",
+              "2022-06 CXT sp400",
+              "2022-07 CXT sp400",
+              "2022-08 CXT sp400",
+              "2022-09 CXT sp400",
+              "2022-10 CXT sp400",
+              "2022-11 CXT sp400",
+              "2022-12 CXT sp400",
+              "2023-01 CXT sp400",
+              "2023-02 CXT sp400",
+              "2023-03 CXT sp400",
+              "2023-04 CXT sp400"
+            ]
+          }
+        }
+      },
+      "momentum": {
+        "member_months_with_no_twelve_month_momentum_from_the_bars_after_the_day": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": [
+            "2023-05 CXT sp400",
+            "2023-06 CXT sp400",
+            "2023-07 CXT sp400",
+            "2023-08 CXT sp400",
+            "2023-09 CXT sp400",
+            "2023-10 CXT sp400",
+            "2023-11 CXT sp400",
+            "2023-12 CXT sp400",
+            "2024-01 CXT sp400",
+            "2024-02 CXT sp400",
+            "2024-03 CXT sp400",
+            "2024-04 CXT sp400"
+          ]
+        },
+        "of_them_a_join_would_recover": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": [
+            "2023-05 CXT sp400",
+            "2023-06 CXT sp400",
+            "2023-07 CXT sp400",
+            "2023-08 CXT sp400",
+            "2023-09 CXT sp400",
+            "2023-10 CXT sp400",
+            "2023-11 CXT sp400",
+            "2023-12 CXT sp400",
+            "2024-01 CXT sp400",
+            "2024-02 CXT sp400",
+            "2024-03 CXT sp400",
+            "2024-04 CXT sp400"
+          ]
+        },
+        "of_them_no_year_of_bars_either_way": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": []
+        },
+        "of_them_under_20_bars_no_momentum_at_all": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": [
+            "2023-05 CXT sp400"
+          ]
+        }
+      }
+    },
+    {
+      "case": "L Brands to Bath & Body Works (NOT his case: the old ticker did not pass to the company handed out)",
+      "his_case": false,
+      "the_day": "2021-08-03",
+      "before": [
+        "BBWI",
+        "earlier"
+      ],
+      "after": [
+        "BBWI",
+        "first"
+      ],
+      "sec_number": "0000701985",
+      "rests_on": "the company's current report 0001140361-21-026658: a 'distribution ... of 100% of the shares of Victoria's Secret common stock to holders of Bath & Body Works common stock' (price_pieces.csv).",
+      "last_own_bar_before_the_day": "2021-08-02",
+      "first_own_bar_from_the_day": "2021-08-03",
+      "member_months_of_the_name": 127,
+      "how_the_stretch_before_the_day_ends_today": [
+        "no return across"
+      ],
+      "returns": {
+        "month_entered_on_the_day_ruled_no_return": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": []
+        },
+        "holds_that_contain_the_day": {
+          "21": {
+            "before_1_september_2021": [
+              "2021-08 BBWI sp500"
+            ],
+            "from_1_september_2021": []
+          },
+          "63": {
+            "before_1_september_2021": [
+              "2021-06 BBWI sp500",
+              "2021-07 BBWI sp500",
+              "2021-08 BBWI sp500"
+            ],
+            "from_1_september_2021": []
+          },
+          "126": {
+            "before_1_september_2021": [
+              "2021-03 BBWI sp500",
+              "2021-04 BBWI sp500",
+              "2021-05 BBWI sp500",
+              "2021-06 BBWI sp500",
+              "2021-07 BBWI sp500",
+              "2021-08 BBWI sp500"
+            ],
+            "from_1_september_2021": []
+          },
+          "252": {
+            "before_1_september_2021": [
+              "2020-08 BBWI sp500",
+              "2020-09 BBWI sp500",
+              "2020-10 BBWI sp500",
+              "2020-11 BBWI sp500",
+              "2020-12 BBWI sp500",
+              "2021-01 BBWI sp500",
+              "2021-02 BBWI sp500",
+              "2021-03 BBWI sp500",
+              "2021-04 BBWI sp500",
+              "2021-05 BBWI sp500",
+              "2021-06 BBWI sp500",
+              "2021-07 BBWI sp500",
+              "2021-08 BBWI sp500"
+            ],
+            "from_1_september_2021": []
+          }
+        }
+      },
+      "momentum": {
+        "member_months_with_no_twelve_month_momentum_from_the_bars_after_the_day": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": [
+            "2021-09 BBWI sp500",
+            "2021-10 BBWI sp500",
+            "2021-11 BBWI sp500",
+            "2021-12 BBWI sp500",
+            "2022-01 BBWI sp500",
+            "2022-02 BBWI sp500",
+            "2022-03 BBWI sp500",
+            "2022-04 BBWI sp500",
+            "2022-05 BBWI sp500",
+            "2022-06 BBWI sp500",
+            "2022-07 BBWI sp500",
+            "2022-08 BBWI sp500"
+          ]
+        },
+        "of_them_a_join_would_recover": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": [
+            "2021-09 BBWI sp500",
+            "2021-10 BBWI sp500",
+            "2021-11 BBWI sp500",
+            "2021-12 BBWI sp500",
+            "2022-01 BBWI sp500",
+            "2022-02 BBWI sp500",
+            "2022-03 BBWI sp500",
+            "2022-04 BBWI sp500",
+            "2022-05 BBWI sp500",
+            "2022-06 BBWI sp500",
+            "2022-07 BBWI sp500",
+            "2022-08 BBWI sp500"
+          ]
+        },
+        "of_them_no_year_of_bars_either_way": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": []
+        },
+        "of_them_under_20_bars_no_momentum_at_all": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": []
+        }
+      }
+    },
+    {
+      "case": "Under Armour class A, UA to UAA (NOT his case: a class of share was handed out, not a company)",
+      "his_case": false,
+      "the_day": "2016-04-08",
+      "before": [
+        "UAA",
+        "earlier"
+      ],
+      "after": [
+        "UAA",
+        "first"
+      ],
+      "sec_number": "0001336917",
+      "rests_on": "the company's current report 0001336917-16-000068: 'the issuance of the Company's new Class C non-voting common stock through a stock dividend to existing shareholders' (price_pieces.csv).",
+      "last_own_bar_before_the_day": "2016-04-07",
+      "first_own_bar_from_the_day": "2016-04-08",
+      "member_months_of_the_name": 78,
+      "how_the_stretch_before_the_day_ends_today": [
+        "no return across"
+      ],
+      "returns": {
+        "month_entered_on_the_day_ruled_no_return": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": []
+        },
+        "holds_that_contain_the_day": {
+          "21": {
+            "before_1_september_2021": [
+              "2016-04 UAA sp500"
+            ],
+            "from_1_september_2021": []
+          },
+          "63": {
+            "before_1_september_2021": [
+              "2016-02 UAA sp500",
+              "2016-03 UAA sp500",
+              "2016-04 UAA sp500"
+            ],
+            "from_1_september_2021": []
+          },
+          "126": {
+            "before_1_september_2021": [
+              "2016-01 UAA sp500",
+              "2016-02 UAA sp500",
+              "2016-03 UAA sp500",
+              "2016-04 UAA sp500"
+            ],
+            "from_1_september_2021": []
+          },
+          "252": {
+            "before_1_september_2021": [
+              "2016-01 UAA sp500",
+              "2016-02 UAA sp500",
+              "2016-03 UAA sp500",
+              "2016-04 UAA sp500"
+            ],
+            "from_1_september_2021": []
+          }
+        }
+      },
+      "momentum": {
+        "member_months_with_no_twelve_month_momentum_from_the_bars_after_the_day": {
+          "before_1_september_2021": [
+            "2016-05 UAA sp500",
+            "2016-06 UAA sp500",
+            "2016-07 UAA sp500",
+            "2016-08 UAA sp500",
+            "2016-09 UAA sp500",
+            "2016-10 UAA sp500",
+            "2016-11 UAA sp500",
+            "2016-12 UAA sp500",
+            "2017-01 UAA sp500",
+            "2017-02 UAA sp500",
+            "2017-03 UAA sp500",
+            "2017-04 UAA sp500"
+          ],
+          "from_1_september_2021": []
+        },
+        "of_them_a_join_would_recover": {
+          "before_1_september_2021": [
+            "2017-02 UAA sp500",
+            "2017-03 UAA sp500",
+            "2017-04 UAA sp500"
+          ],
+          "from_1_september_2021": []
+        },
+        "of_them_no_year_of_bars_either_way": {
+          "before_1_september_2021": [
+            "2016-05 UAA sp500",
+            "2016-06 UAA sp500",
+            "2016-07 UAA sp500",
+            "2016-08 UAA sp500",
+            "2016-09 UAA sp500",
+            "2016-10 UAA sp500",
+            "2016-11 UAA sp500",
+            "2016-12 UAA sp500",
+            "2017-01 UAA sp500"
+          ],
+          "from_1_september_2021": []
+        },
+        "of_them_under_20_bars_no_momentum_at_all": {
+          "before_1_september_2021": [
+            "2016-05 UAA sp500"
+          ],
+          "from_1_september_2021": []
+        }
+      }
+    }
+  ]
+}

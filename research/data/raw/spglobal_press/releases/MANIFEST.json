@@ -1,0 +1,2106 @@
+{
+  "source": "S&P Dow Jones Indices press releases (press.spglobal.com), one page each, by research/workstreams/phase-1/press_release_fetch.py",
+  "pulled_at": "2026-12-04T03:09:32.222708+00:00",
+  "files": [
+    {
+      "file": "2015-12-09-j2-Global-Set-to-Join-the-S-P-MidCap-400-Installed-Building-Products-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2015-12-09-j2-Global-Set-to-Join-the-S-P-MidCap-400-Installed-Building-Products-to-Join-S-P-SmallCap-600",
+      "bytes": 47838,
+      "sha256": "0509c0a6ac588da416105b2d8ea7b700cc8a57043cefda84bc1359801ac6d6f5"
+    },
+    {
+      "file": "2015-12-17-Five-Below-Set-to-Join-the-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2015-12-17-Five-Below-Set-to-Join-the-S-P-SmallCap-600",
+      "bytes": 45229,
+      "sha256": "67aea1a82ad6a6f75efd9d8a71eb92daff8c3a57eee29e02d5415bfc91b4b13b"
+    },
+    {
+      "file": "2015-12-22-Church-Dwight-Set-to-Join-the-S-P-500-SYNNEX-to-Join-S-P-MidCap-400-Greenbrier-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2015-12-22-Church-Dwight-Set-to-Join-the-S-P-500-SYNNEX-to-Join-S-P-MidCap-400-Greenbrier-to-Join-S-P-SmallCap-600",
+      "bytes": 50064,
+      "sha256": "715b86e4fbf0140d8ddf961d5f7ddb7d5f0e7b0afa76931cec0a95ac4812ed51"
+    },
+    {
+      "file": "2015-12-28-Willis-Group-Holdings-Set-to-Join-the-S-P-500-Fossil-Group-to-Join-S-P-MidCap-400-Adeptus-Health-to-Join-S-P-SmallCap-60.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2015-12-28-Willis-Group-Holdings-Set-to-Join-the-S-P-500-Fossil-Group-to-Join-S-P-MidCap-400-Adeptus-Health-to-Join-S-P-SmallCap-600",
+      "bytes": 50975,
+      "sha256": "a52172433ad1f2ffe6b23b6b946ec6d0b683d2e178db54f129c10f1ac18528f4"
+    },
+    {
+      "file": "2016-01-11-Microsemi-Set-to-Join-the-S-P-MidCap-400-Atwood-Oceanics-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-01-11-Microsemi-Set-to-Join-the-S-P-MidCap-400-Atwood-Oceanics-to-Join-S-P-SmallCap-600",
+      "bytes": 47891,
+      "sha256": "34fa7cbe2f42da0535a51c81df337b3dc686ad6238f37e9dd04a901e7872e0f8"
+    },
+    {
+      "file": "2016-01-13-Extra-Space-Storage-Set-to-Join-the-S-P-500-EPR-Properties-to-Join-S-P-MidCap-400-U-S-Concrete-World-Wrestling-Entertain.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-01-13-Extra-Space-Storage-Set-to-Join-the-S-P-500-EPR-Properties-to-Join-S-P-MidCap-400-U-S-Concrete-World-Wrestling-Entertainment-to-Join-S-P-SmallCap-600",
+      "bytes": 53104,
+      "sha256": "e80381161459c1deaa75d619a7a5641e388cddd924eed005915b88065ca0f028"
+    },
+    {
+      "file": "2016-01-20-Belmond-Set-to-Join-the-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-01-20-Belmond-Set-to-Join-the-S-P-SmallCap-600",
+      "bytes": 45270,
+      "sha256": "344f4c62569da971530ba18b581ec21f1ab7d1cd5016434af81eca8d0833dd02"
+    },
+    {
+      "file": "2016-01-22-Federal-Realty-Investment-Trust-Set-to-Join-the-S-P-500-Curtiss-Wright-Pool-to-Join-S-P-MidCap-400-Cray-Asbury-Automotiv.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-01-22-Federal-Realty-Investment-Trust-Set-to-Join-the-S-P-500-Curtiss-Wright-Pool-to-Join-S-P-MidCap-400-Cray-Asbury-Automotive-to-Join-S-P-SmallCap-600",
+      "bytes": 54375,
+      "sha256": "316be72dea50d9a54de31a2a9867905e70eb0219150950977070c4c793ec24e1"
+    },
+    {
+      "file": "2016-01-25-comScore-Set-to-Join-the-S-P-MidCap-400-Chemours-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-01-25-comScore-Set-to-Join-the-S-P-MidCap-400-Chemours-to-Join-S-P-SmallCap-600",
+      "bytes": 47811,
+      "sha256": "75c58268286efead9b46547ea6171b1038c9c808ed31d9003d574c44613c5ce4"
+    },
+    {
+      "file": "2016-01-26-Citizens-Financial-Group-Set-to-Join-the-S-P-500-ZELTIQ-Aesthetics-RE-MAX-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-01-26-Citizens-Financial-Group-Set-to-Join-the-S-P-500-ZELTIQ-Aesthetics-RE-MAX-to-Join-S-P-SmallCap-600",
+      "bytes": 50504,
+      "sha256": "049592ef4ddeb7d0e4dc9b09d0c945159530a5c7ba0b25e554b3c7a66eab6938"
+    },
+    {
+      "file": "2016-02-05-Sprouts-Farmers-Market-Set-to-Join-the-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-02-05-Sprouts-Farmers-Market-Set-to-Join-the-S-P-MidCap-400",
+      "bytes": 45504,
+      "sha256": "021a5293dec7857041e9741475fa2e0e677fe123c5d9756e20027c234814b1b8"
+    },
+    {
+      "file": "2016-02-09-F-N-B-Set-to-Join-the-S-P-MidCap-400-Rent-A-Center-Surgical-Care-Affiliates-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-02-09-F-N-B-Set-to-Join-the-S-P-MidCap-400-Rent-A-Center-Surgical-Care-Affiliates-to-Join-S-P-SmallCap-600",
+      "bytes": 50518,
+      "sha256": "59cd77dd093f6e96253e0a85cda5d5edc7a8c0dbb7d82f611a306762e5d152d1"
+    },
+    {
+      "file": "2016-02-16-Concho-Resources-Set-to-Join-the-S-P-500.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-02-16-Concho-Resources-Set-to-Join-the-S-P-500",
+      "bytes": 45358,
+      "sha256": "d753862e198b132483e8365dc8a6c411500d2bd7771bf5ae186736d98ef2ea1f"
+    },
+    {
+      "file": "2016-02-23-Snyders-Lance-Set-to-Join-the-S-P-MidCap-400-Trex-AMAG-Pharmaceuticals-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-02-23-Snyders-Lance-Set-to-Join-the-S-P-MidCap-400-Trex-AMAG-Pharmaceuticals-to-Join-S-P-SmallCap-600",
+      "bytes": 50375,
+      "sha256": "8ebaff84f6f51eda8fef53c7293768bc327986e2d03bba6682786fe42c6c716b"
+    },
+    {
+      "file": "2016-02-26-New-Jersey-Resources-Set-to-Join-the-S-P-MidCap-400-California-Water-Services-Vera-Bradley-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-02-26-New-Jersey-Resources-Set-to-Join-the-S-P-MidCap-400-California-Water-Services-Vera-Bradley-to-Join-S-P-SmallCap-600",
+      "bytes": 50686,
+      "sha256": "da17b394b1ad5465716a0d42667707b1c4d7d63cca8bd547d122cc110bb8f322"
+    },
+    {
+      "file": "2016-02-26-PrivateBancorp-Set-to-Join-the-S-P-MidCap-400-Cogent-Communications-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-02-26-PrivateBancorp-Set-to-Join-the-S-P-MidCap-400-Cogent-Communications-to-Join-S-P-SmallCap-600",
+      "bytes": 47952,
+      "sha256": "5fe4b73730c780e86adcf5a107b1987d2cbb099de63f01c59c75f828fe50cc9e"
+    },
+    {
+      "file": "2016-02-29-Qualys-Set-to-Join-the-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-02-29-Qualys-Set-to-Join-the-S-P-SmallCap-600",
+      "bytes": 45302,
+      "sha256": "a93bc72c5afe297db10e727bc8b3a44b6abfe45cd877b64124265c3fc19818f6"
+    },
+    {
+      "file": "2016-03-01-American-Water-Works-Set-to-Join-the-S-P-500-CONSOL-Energy-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-03-01-American-Water-Works-Set-to-Join-the-S-P-500-CONSOL-Energy-to-Join-S-P-MidCap-400",
+      "bytes": 47646,
+      "sha256": "14feac01659febafffd7adc3df522c9b9d9807e08584f546f4a3d36ba8c8e9d0"
+    },
+    {
+      "file": "2016-03-01-S-P-Dow-Jones-Indices-Announces-Changes-to-U-S-Indices-Intraday-Calculations.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-03-01-S-P-Dow-Jones-Indices-Announces-Changes-to-U-S-Indices-Intraday-Calculations",
+      "bytes": 44723,
+      "sha256": "aa1a34306bf77743050f35a4f94346782354b505f221990b818d7619379f33fa"
+    },
+    {
+      "file": "2016-03-03-UDR-Set-to-Join-the-S-P-500-Healthcare-Realty-Trust-to-Join-S-P-MidCap-400-Proto-Labs-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-03-03-UDR-Set-to-Join-the-S-P-500-Healthcare-Realty-Trust-to-Join-S-P-MidCap-400-Proto-Labs-to-Join-S-P-SmallCap-600",
+      "bytes": 50084,
+      "sha256": "e27c902a48e924019e04e09bdc0983356c6157d0c181792476650bf78109664a"
+    },
+    {
+      "file": "2016-03-22-Diplomat-Pharmacy-Set-to-Join-the-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-03-22-Diplomat-Pharmacy-Set-to-Join-the-S-P-SmallCap-600",
+      "bytes": 45938,
+      "sha256": "f8692ab350790c5836124e3c937d6c76280d761b8c1e4a0ff0754b8fa6eee4bd"
+    },
+    {
+      "file": "2016-03-24-Hologic-Centene-Set-to-Join-the-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-03-24-Hologic-Centene-Set-to-Join-the-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "bytes": 55673,
+      "sha256": "fce340edd615f09d1452bcac0eea7f46a8d68f6d56285cefb8803281fbe16c65"
+    },
+    {
+      "file": "2016-03-28-Foot-Locker-Set-to-Join-the-S-P-500-DCT-Industrial-Trust-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-03-28-Foot-Locker-Set-to-Join-the-S-P-500-DCT-Industrial-Trust-to-Join-S-P-MidCap-400",
+      "bytes": 47302,
+      "sha256": "42d216b2710105fa1e905feb7b823b6fe0202395411a182ce06f42239d0e4b67"
+    },
+    {
+      "file": "2016-03-30-WebMD-Health-Set-to-Join-the-S-P-MidCap-400-SciClone-Pharmaceuticals-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-03-30-WebMD-Health-Set-to-Join-the-S-P-MidCap-400-SciClone-Pharmaceuticals-to-Join-S-P-SmallCap-600",
+      "bytes": 48107,
+      "sha256": "5eec23b7980cc423b28d63f25d2413f90308fe1957999c2b48ac11b9a963a702"
+    },
+    {
+      "file": "2016-04-04-Restoration-Hardware-Holdings-Set-to-Join-the-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-04-04-Restoration-Hardware-Holdings-Set-to-Join-the-S-P-MidCap-400",
+      "bytes": 45497,
+      "sha256": "6bcc6cd8b715e1db47b89d396482184815ac6600b354a49043037e6b7c6b1b18"
+    },
+    {
+      "file": "2016-04-07-Ulta-Salon-Cosmetics-Fragrance-Set-to-Join-the-S-P-500-Tenet-Healthcare-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-04-07-Ulta-Salon-Cosmetics-Fragrance-Set-to-Join-the-S-P-500-Tenet-Healthcare-to-Join-S-P-MidCap-400",
+      "bytes": 47431,
+      "sha256": "69a4439cab50e708eba525ad21cbea4a5be41622ba50921fbb411a7acfa8f62a"
+    },
+    {
+      "file": "2016-04-11-Prestige-Brands-Holdings-Set-to-Join-the-S-P-MidCap-400-Great-Western-Bancorp-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-04-11-Prestige-Brands-Holdings-Set-to-Join-the-S-P-MidCap-400-Great-Western-Bancorp-to-Join-S-P-SmallCap-600",
+      "bytes": 47988,
+      "sha256": "355fe93edda8afac1a4ea0907cd6a6e6709c99cbf8d34cb07fe71ffd60bd4f06"
+    },
+    {
+      "file": "2016-04-19-Global-Payments-Set-to-Join-the-S-P-500-GameStop-to-Join-S-P-MidCap-400-Chuys-Holdings-and-Krispy-Kreme-to-Join-SmallCap.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-04-19-Global-Payments-Set-to-Join-the-S-P-500-GameStop-to-Join-S-P-MidCap-400-Chuys-Holdings-and-Krispy-Kreme-to-Join-SmallCap-600",
+      "bytes": 52397,
+      "sha256": "fccc6a57704051890b405d5c6aa43e5047ac87e6dffc82d98e0b68598b9f7a6b"
+    },
+    {
+      "file": "2016-04-26-Acuity-Brands-Set-to-Join-the-S-P-500-ViaSat-to-Join-S-P-MidCap-400-Multi-Color-and-Opus-Bank-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-04-26-Acuity-Brands-Set-to-Join-the-S-P-500-ViaSat-to-Join-S-P-MidCap-400-Multi-Color-and-Opus-Bank-to-Join-S-P-SmallCap-600",
+      "bytes": 52667,
+      "sha256": "40922b2e931122a4d31b7f19711c97aa2c19fafd7f4e3bc68f9e24d2f6c572cd"
+    },
+    {
+      "file": "2016-04-27-Quorum-Health-Set-to-Join-the-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-04-27-Quorum-Health-Set-to-Join-the-S-P-SmallCap-600",
+      "bytes": 45541,
+      "sha256": "936a3762eeb076626547682a03263e10214c83ee52c9dd0df5b33efbb8b3b17d"
+    },
+    {
+      "file": "2016-05-09-Customers-Bancorp-and-Ingevity-Set-to-Join-the-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-05-09-Customers-Bancorp-and-Ingevity-Set-to-Join-the-S-P-SmallCap-600",
+      "bytes": 48035,
+      "sha256": "162ca9671390bec299969b9ac3219ec00ced5f5addb21534d7d46a162947934f"
+    },
+    {
+      "file": "2016-05-10-Alaska-Air-Group-Set-to-Join-the-S-P-500-Texas-Roadhouse-to-Join-S-P-MidCap-400-Cavco-Industries-to-Join-S-P-SmallCap-60.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-05-10-Alaska-Air-Group-Set-to-Join-the-S-P-500-Texas-Roadhouse-to-Join-S-P-MidCap-400-Cavco-Industries-to-Join-S-P-SmallCap-600",
+      "bytes": 50088,
+      "sha256": "7c863681538bd194a271aa09eb3c13f1deb7bbc80e7b55994ea9e3bfa04d8922"
+    },
+    {
+      "file": "2016-05-13-Digital-Realty-Trust-Set-to-Join-the-S-P-500.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-05-13-Digital-Realty-Trust-Set-to-Join-the-S-P-500",
+      "bytes": 45339,
+      "sha256": "8410626754eaa1711f5b06fcd2139c0902d4a187ab5e327d051dc119bb5c30e9"
+    },
+    {
+      "file": "2016-05-18-LKQ-Set-to-Join-the-S-P-500-Medical-Properties-Trust-to-Join-S-P-MidCap-400-Alamo-Group-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-05-18-LKQ-Set-to-Join-the-S-P-500-Medical-Properties-Trust-to-Join-S-P-MidCap-400-Alamo-Group-to-Join-S-P-SmallCap-600",
+      "bytes": 49980,
+      "sha256": "9df417a8a7329dabba9561d41f666ac19f3e668a1a495cea18a7205459964a57"
+    },
+    {
+      "file": "2016-05-24-Arthur-J-Gallagher-Co-Set-to-Join-the-S-P-500-Education-Realty-Trust-to-Join-S-P-MidCap-400-American-Axle-Manufacturing-.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-05-24-Arthur-J-Gallagher-Co-Set-to-Join-the-S-P-500-Education-Realty-Trust-to-Join-S-P-MidCap-400-American-Axle-Manufacturing-Holdings-to-Join-S-P-SmallCap-600",
+      "bytes": 50056,
+      "sha256": "9a5cc8310f7ba0a134b1ba98536554db728ab12acdb8f130abdf9cf8d35c03aa"
+    },
+    {
+      "file": "2016-05-27-TransDigm-Group-Set-to-Join-the-S-P-500-Helen-of-Troy-and-Brocade-Communications-Systems-to-Join-S-P-MidCap-400-Team-and.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-05-27-TransDigm-Group-Set-to-Join-the-S-P-500-Helen-of-Troy-and-Brocade-Communications-Systems-to-Join-S-P-MidCap-400-Team-and-MDC-Holdings-to-Join-S-P-SmallCap-600",
+      "bytes": 53012,
+      "sha256": "97a85bdae9fb2dfc34dfda51be5206703411cb722c2438bc7e3190839247bbbc"
+    },
+    {
+      "file": "2016-06-07-S-P-Dow-Jones-Indices-Announces-Changes-to-the-Financial-Services-Select-Sector-Real-Estate-Select-Sector-and-Financial-.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-06-07-S-P-Dow-Jones-Indices-Announces-Changes-to-the-Financial-Services-Select-Sector-Real-Estate-Select-Sector-and-Financial-Select-Sector-Indices",
+      "bytes": 46622,
+      "sha256": "ae1ee5f1b032beece03de56148a3b46f8bc80cdd10ee0954e6b7893fce9e7e7e"
+    },
+    {
+      "file": "2016-06-21-Fortune-Brands-Home-Security-Set-to-Join-the-S-P-500-Churchill-Downs-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-06-21-Fortune-Brands-Home-Security-Set-to-Join-the-S-P-500-Churchill-Downs-to-Join-S-P-MidCap-400",
+      "bytes": 46103,
+      "sha256": "87e0f6261a9abfdceb52d226b4083b5ab75777199c404f62ee020a963ac73654"
+    },
+    {
+      "file": "2016-06-23-Albemarle-and-Fortive-Set-to-Join-the-S-P-500-EMCOR-to-Join-S-P-MidCap-400-Inteliquent-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-06-23-Albemarle-and-Fortive-Set-to-Join-the-S-P-500-EMCOR-to-Join-S-P-MidCap-400-Inteliquent-to-Join-S-P-SmallCap-600",
+      "bytes": 51925,
+      "sha256": "7232253f41d7f7f8fb297fe36b1c817db43b505ef2f440a0fb27fef57d52cad1"
+    },
+    {
+      "file": "2016-06-29-Alliant-Energy-Set-to-Join-the-S-P-500-Southwest-Gas-to-Join-S-P-MidCap-400-Shutterstock-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-06-29-Alliant-Energy-Set-to-Join-the-S-P-500-Southwest-Gas-to-Join-S-P-MidCap-400-Shutterstock-to-Join-S-P-SmallCap-600",
+      "bytes": 48918,
+      "sha256": "246092eb0bfdff31c7b95799240fde00776fe4b2e1a91e909cfd7f0901c46393"
+    },
+    {
+      "file": "2016-07-20-LGI-Homes-Set-to-Join-the-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-07-20-LGI-Homes-Set-to-Join-the-S-P-SmallCap-600",
+      "bytes": 44152,
+      "sha256": "c9e68358b1cb56166e2ec86bca975c9215a09f860dc3bef43211384d46c4f654"
+    },
+    {
+      "file": "2016-07-25-MB-Financial-to-Join-S-P-MidCap-400-BioTelemetry-and-Raven-Industries-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-07-25-MB-Financial-to-Join-S-P-MidCap-400-BioTelemetry-and-Raven-Industries-to-Join-S-P-SmallCap-600",
+      "bytes": 47772,
+      "sha256": "78b57175f38b378e5c67c0b48eb1257e9cb3d8d4dc90319523042db5a25ce923"
+    },
+    {
+      "file": "2016-07-26-Fiesta-Restaurant-Group-and-Maiden-Holdings-to-Join-the-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-07-26-Fiesta-Restaurant-Group-and-Maiden-Holdings-to-Join-the-S-P-SmallCap-600",
+      "bytes": 46939,
+      "sha256": "b21e98574f4388dae741a4c61bc926a322a8ad89f6928f934cf7dadbf5b1879b"
+    },
+    {
+      "file": "2016-08-08-Cooper-Standard-Holdings-Set-to-Join-the-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-08-08-Cooper-Standard-Holdings-Set-to-Join-the-S-P-SmallCap-600",
+      "bytes": 44485,
+      "sha256": "1bfa0a1a66d81a45424108da4a0093fdcb8f5576342341dc1b4386ab0b303311"
+    },
+    {
+      "file": "2016-08-16-Dycom-Industries-to-Join-S-P-MidCap-400-Patrick-Industries-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-08-16-Dycom-Industries-to-Join-S-P-MidCap-400-Patrick-Industries-to-Join-S-P-SmallCap-600",
+      "bytes": 46585,
+      "sha256": "ed883b32d106ddf58b68ba5dddb9b375eabfb53791d912b3f8d131469c1545af"
+    },
+    {
+      "file": "2016-08-22-Chemical-Financial-Set-to-Join-S-P-MidCap-400-Supervalu-Shoe-Carnival-and-Eagle-Pharmaceuticals-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-08-22-Chemical-Financial-Set-to-Join-S-P-MidCap-400-Supervalu-Shoe-Carnival-and-Eagle-Pharmaceuticals-to-Join-S-P-SmallCap-600",
+      "bytes": 51730,
+      "sha256": "5a6a179ff398c8ddacd6a47a07563b31e94e3968cff813bd9342e9a6ed8fab71"
+    },
+    {
+      "file": "2016-08-23-EnerSys-to-Join-S-P-MidCap-400-Wabash-National-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-08-23-EnerSys-to-Join-S-P-MidCap-400-Wabash-National-to-Join-S-P-SmallCap-600",
+      "bytes": 46559,
+      "sha256": "7e3d02b5219f82d4a3d101dad239c5a642c6f648164f773be7388f7ec4d22f7f"
+    },
+    {
+      "file": "2016-08-25-Mettler-Toledo-International-Set-to-Join-the-S-P-500-Monolithic-Power-Systems-to-Join-S-P-MidCap-400-WCI-Communities-and.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-08-25-Mettler-Toledo-International-Set-to-Join-the-S-P-500-Monolithic-Power-Systems-to-Join-S-P-MidCap-400-WCI-Communities-and-Nautilus-to-Join-S-P-SmallCap-600",
+      "bytes": 52237,
+      "sha256": "2d0c10522fe2d7de7f0d647330b4cbd0934274d053e841ba0ead34b7ebbe46bd"
+    },
+    {
+      "file": "2016-08-31-Kraft-Heinz-Set-to-Join-S-P-100-Charter-Communications-to-Join-S-P-500.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-08-31-Kraft-Heinz-Set-to-Join-S-P-100-Charter-Communications-to-Join-S-P-500",
+      "bytes": 44245,
+      "sha256": "61cfb151c30893cfd4bac51957cd1769779c0b845c9f890b6584242c4965084f"
+    },
+    {
+      "file": "2016-09-08-El-Pollo-Loco-Holdings-Set-to-Join-the-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-09-08-El-Pollo-Loco-Holdings-Set-to-Join-the-S-P-SmallCap-600",
+      "bytes": 44439,
+      "sha256": "7974d75c42e7a6bfbb81762dbf30c7e31c6d6f2fa6f3556002eeb733a04a10aa"
+    },
+    {
+      "file": "2016-09-15-Avis-Budget-Group-Set-to-Join-the-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-09-15-Avis-Budget-Group-Set-to-Join-the-S-P-MidCap-400",
+      "bytes": 44260,
+      "sha256": "c17af9a355df84050051d6132962a6951a599deb678ead511e9e6fba1503b8c3"
+    },
+    {
+      "file": "2016-09-19-Cirrus-Logic-Set-to-Join-the-S-P-MidCap-400-Amphastar-Pharmaceuticals-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-09-19-Cirrus-Logic-Set-to-Join-the-S-P-MidCap-400-Amphastar-Pharmaceuticals-to-Join-S-P-SmallCap-600",
+      "bytes": 46899,
+      "sha256": "b728aa38d0c8af76dd550590e1df4ad3c5a14dc1ad7fffdbb638fe4016837099"
+    },
+    {
+      "file": "2016-09-20-The-Cooper-Companies-Set-to-Join-the-S-P-500-Northwestern-and-NuVasive-to-Join-S-P-MidCap-400-SPS-Commerce-and-Fox-Facto.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-09-20-The-Cooper-Companies-Set-to-Join-the-S-P-500-Northwestern-and-NuVasive-to-Join-S-P-MidCap-400-SPS-Commerce-and-Fox-Factory-to-Join-S-P-SmallCap-600",
+      "bytes": 52034,
+      "sha256": "b12cb1f97ebaeedfbbc9c38f2d63385ceb7ff715a781c31da8333ec2ec9c318f"
+    },
+    {
+      "file": "2016-09-23-Sally-Beauty-Holdings-Versum-Materials-Set-to-Join-the-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-09-23-Sally-Beauty-Holdings-Versum-Materials-Set-to-Join-the-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600",
+      "bytes": 57785,
+      "sha256": "b9cf43092dd12357a60e9beabe8616a6db19f8c934d222a9fbfd74cf8a99b655"
+    },
+    {
+      "file": "2016-09-27-Coty-Set-to-Join-the-S-P-500-Diamond-Offshore-Drilling-to-Join-S-P-MidCap-400-Tile-Shop-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-09-27-Coty-Set-to-Join-the-S-P-500-Diamond-Offshore-Drilling-to-Join-S-P-MidCap-400-Tile-Shop-to-Join-S-P-SmallCap-600",
+      "bytes": 49606,
+      "sha256": "30fa50d6753ed000c163cdc131959cecce141f3f669f0dce744527612462b509"
+    },
+    {
+      "file": "2016-09-30-Dave-Busters-Entertainment-Set-to-Join-the-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-09-30-Dave-Busters-Entertainment-Set-to-Join-the-S-P-SmallCap-600",
+      "bytes": 44455,
+      "sha256": "7b670d760cc5c4ce3e900f98094c41dbdd74283d3013aaa26efc7b146aa01741"
+    },
+    {
+      "file": "2016-10-03-Cousins-Properties-to-Join-S-P-MidCap-400-Community-Health-Systems-Ollies-Bargain-Outlet-and-Parkway-to-Join-S-P-SmallCa.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-10-03-Cousins-Properties-to-Join-S-P-MidCap-400-Community-Health-Systems-Ollies-Bargain-Outlet-and-Parkway-to-Join-S-P-SmallCap-600",
+      "bytes": 51218,
+      "sha256": "f6b1775d8e02726c8e86dc115fc4198a0fd9fb43861ed567006b69555b4c1101"
+    },
+    {
+      "file": "2016-10-24-Quality-Care-Properties-Set-to-Join-the-S-P-MidCap-400-Guess-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-10-24-Quality-Care-Properties-Set-to-Join-the-S-P-MidCap-400-Guess-to-Join-S-P-SmallCap-600",
+      "bytes": 48523,
+      "sha256": "42c59adfbe53976b65ee423c8892445e7fe8ef59fb0216f46a291b3ec50fc523"
+    },
+    {
+      "file": "2016-11-03-Lamb-Weston-Set-to-Join-the-S-P-Midcap-400-Ascena-Retail-Group-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-11-03-Lamb-Weston-Set-to-Join-the-S-P-Midcap-400-Ascena-Retail-Group-to-Join-S-P-SmallCap-600",
+      "bytes": 46697,
+      "sha256": "8f222ea5091359410e52704e836d4bf2b867bede805843650543a80702ab4dcf"
+    },
+    {
+      "file": "2016-11-07-Innoviva-Set-to-Join-the-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-11-07-Innoviva-Set-to-Join-the-S-P-SmallCap-600",
+      "bytes": 44198,
+      "sha256": "2feda002f28c48b322dbfe120d490f9e54465ae96bd720c5289718a5c12561b1"
+    },
+    {
+      "file": "2016-11-23-Littelfuse-Set-to-Join-the-S-P-MidCap-400-Insteel-Industries-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-11-23-Littelfuse-Set-to-Join-the-S-P-MidCap-400-Insteel-Industries-to-Join-S-P-SmallCap-600",
+      "bytes": 47993,
+      "sha256": "dfce56b09a0e207187a5969d137ec243d6899cb95c266701178573d74fd2f076"
+    },
+    {
+      "file": "2016-11-29-Mid-America-Apartment-Communities-AmSurg-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-11-29-Mid-America-Apartment-Communities-AmSurg-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "bytes": 55604,
+      "sha256": "604e1f277850ed440ef7b8370d8e73c1dae58738c8e7234f2f418ab0b79b7470"
+    },
+    {
+      "file": "2016-12-01-National-Bank-Holdings-and-New-Media-Investment-Group-Set-to-Join-the-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-12-01-National-Bank-Holdings-and-New-Media-Investment-Group-Set-to-Join-the-S-P-SmallCap-600",
+      "bytes": 48190,
+      "sha256": "f21cb1a7871afb17fcba9e9d06729e61021eb62744c0c875f779827fd4aae121"
+    },
+    {
+      "file": "2016-12-02-Globus-Medical-and-UMB-Financial-Set-to-Join-S-P-MidCap-400-HomeStreet-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2016-12-02-Globus-Medical-and-UMB-Financial-Set-to-Join-S-P-MidCap-400-HomeStreet-to-Join-S-P-SmallCap-600",
+      "bytes": 49745,
+      "sha256": "66a062a8b954bf9c18e18ee3088ccc1452c25ecfec4c7b1a0f4743527ee26e04"
+    },
+    {
+      "file": "2017-01-03-IDEXX-Laboratories-Set-to-Join-the-S-P-500-Chemours-to-Join-S-P-MidCap-400-Shake-Shack-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-01-03-IDEXX-Laboratories-Set-to-Join-the-S-P-500-Chemours-to-Join-S-P-MidCap-400-Shake-Shack-to-Join-S-P-SmallCap-600",
+      "bytes": 50085,
+      "sha256": "494e6b2359d43511f97dca6bfc3242319657eb8e358f349279fad8605628081d"
+    },
+    {
+      "file": "2017-01-24-LogMeIn-and-Bioverativ-Set-to-Join-the-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-01-24-LogMeIn-and-Bioverativ-Set-to-Join-the-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600",
+      "bytes": 53993,
+      "sha256": "2c941e473ed0fd6427faada2824fc787b0dc97c391d79644c7c012de3a6c57f1"
+    },
+    {
+      "file": "2017-02-07-Cooper-Tire-Rubber-to-Join-S-P-MidCap-400-Hersha-Hospitality-Trust-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-02-07-Cooper-Tire-Rubber-to-Join-S-P-MidCap-400-Hersha-Hospitality-Trust-to-Join-S-P-SmallCap-600",
+      "bytes": 48596,
+      "sha256": "1ddb30419cd2b3a16b6bda8e6ea46dcb307be5c6d0d1609086f5f4221d418f5f"
+    },
+    {
+      "file": "2017-02-10-Myriad-Genetics-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-02-10-Myriad-Genetics-to-Join-S-P-SmallCap-600",
+      "bytes": 45242,
+      "sha256": "04b6d1eccbb88d574d6ea03536ed7f326f87e58dc35da00c8ba7843ebe1c58e8"
+    },
+    {
+      "file": "2017-02-15-Progenics-Pharmaceuticals-and-Shutterfly-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-02-15-Progenics-Pharmaceuticals-and-Shutterfly-to-Join-S-P-SmallCap-600",
+      "bytes": 47383,
+      "sha256": "1995ffc7e34fb424876721400a240042dbba03cfcf0dda64e3b3fa31cfc0d5e2"
+    },
+    {
+      "file": "2017-02-17-Sucampo-Pharmaceuticals-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-02-17-Sucampo-Pharmaceuticals-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45589,
+      "sha256": "de91f3030570e9fb8f2050996e3ffb805484588ff85455801875082c0a4cfea9"
+    },
+    {
+      "file": "2017-02-23-Incyte-CBOE-Holdings-Regency-Centers-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-02-23-Incyte-CBOE-Holdings-Regency-Centers-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400",
+      "bytes": 57938,
+      "sha256": "b7d376a279ba60850791e890422ff902ce0cbe964975539d8c0bf6fbea75979b"
+    },
+    {
+      "file": "2017-02-28-William-Lyon-Homes-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-02-28-William-Lyon-Homes-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45200,
+      "sha256": "d7ebc3c4467dfeea0be9ab130e315310b3abb4a64d0c52797f6c8638403f0b4e"
+    },
+    {
+      "file": "2017-03-06-Dish-Network-Set-to-Join-S-P-500.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-03-06-Dish-Network-Set-to-Join-S-P-500",
+      "bytes": 44998,
+      "sha256": "acd8da2994ddc1319a0210cfceb2167e099173cc72a19aa5555917209dc8422d"
+    },
+    {
+      "file": "2017-03-10-S-P-Dow-Jones-Indices-Announces-Changes-to-U-S-Indices-and-Updates-to-U-S-Indices-Methodology-and-Market-Cap-Guidelines.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-03-10-S-P-Dow-Jones-Indices-Announces-Changes-to-U-S-Indices-and-Updates-to-U-S-Indices-Methodology-and-Market-Cap-Guidelines",
+      "bytes": 64006,
+      "sha256": "6fccf2bf7d48f7ec7a71123f0bf03ca57704a0aa7c7cca130705faf0346f7d91"
+    },
+    {
+      "file": "2017-03-13-Synopsys-Set-to-Join-S-P-500-The-GEO-Group-to-Join-S-P-MidCap-400-Coca-Cola-Bottling-and-Orthofix-International-to-Join-.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-03-13-Synopsys-Set-to-Join-S-P-500-The-GEO-Group-to-Join-S-P-MidCap-400-Coca-Cola-Bottling-and-Orthofix-International-to-Join-S-P-SmallCap-600",
+      "bytes": 51248,
+      "sha256": "cde66bb0c767c3777b4b8ca4c021c42dd1ba007aa69d25923a7b010c942192ad"
+    },
+    {
+      "file": "2017-03-20-OraSure-Technologies-and-John-B-Sanfilippo-Son-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-03-20-OraSure-Technologies-and-John-B-Sanfilippo-Son-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 47713,
+      "sha256": "1d0b95cc3e88dfaea2c6703a1eb234c8390ed64ab62433b4d79831513405e08b"
+    },
+    {
+      "file": "2017-03-22-Penn-National-Gaming-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-03-22-Penn-National-Gaming-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45230,
+      "sha256": "16776c5aa846691fcb75ba3450cacf24c5df7d7a57300150a84845fb302c55c0"
+    },
+    {
+      "file": "2017-03-24-Texas-Capital-Bancshares-and-The-Michael-Companies-Set-to-Join-S-P-MidCap-400-DSW-and-WisdomTree-Investments-to-Join-S-P.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-03-24-Texas-Capital-Bancshares-and-The-Michael-Companies-Set-to-Join-S-P-MidCap-400-DSW-and-WisdomTree-Investments-to-Join-S-P-SmallCap-600",
+      "bytes": 50530,
+      "sha256": "f4ace081a2a2e73dbadf5d3e761a9752e9a8051bd282914e322d68db8102175e"
+    },
+    {
+      "file": "2017-03-28-Computer-Sciences-Set-to-Join-S-P-500-Southwestern-Energy-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-03-28-Computer-Sciences-Set-to-Join-S-P-500-Southwestern-Energy-to-Join-S-P-MidCap-400",
+      "bytes": 47646,
+      "sha256": "bd3c9943e8b270f99f0734d8efe6e07aff212308179b633306bdeb4c5b6133a8"
+    },
+    {
+      "file": "2017-03-29-Gartner-Set-to-Join-S-P-500-Dun-Bradstreet-Wintrust-Financial-and-INC-Research-to-Join-S-P-MidCap-400-Heska-to-Join-S-P-.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-03-29-Gartner-Set-to-Join-S-P-500-Dun-Bradstreet-Wintrust-Financial-and-INC-Research-to-Join-S-P-MidCap-400-Heska-to-Join-S-P-SmallCap-600",
+      "bytes": 54600,
+      "sha256": "f1199ff16e5ff0e1316fec9a3d2839498e99b08aeb581de5eefbd43cf451feeb"
+    },
+    {
+      "file": "2017-04-03-Acadia-Healthcare-Set-to-Join-the-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-04-03-Acadia-Healthcare-Set-to-Join-the-S-P-MidCap-400",
+      "bytes": 45483,
+      "sha256": "d120e915fb0df05a022f6f8611ba14286b5e747784f2b8444574ce20a08a26b0"
+    },
+    {
+      "file": "2017-04-06-United-Bankshares-Set-to-Join-S-P-MidCap-400-and-Oclaro-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-04-06-United-Bankshares-Set-to-Join-S-P-MidCap-400-and-Oclaro-to-Join-S-P-SmallCap-600",
+      "bytes": 47170,
+      "sha256": "def63ce34d44249f942ce5de6d84a55abe4f3c93a50f689357d64088f2aade44"
+    },
+    {
+      "file": "2017-04-13-Sabre-Set-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-04-13-Sabre-Set-to-Join-S-P-MidCap-400",
+      "bytes": 45248,
+      "sha256": "1222280feabea2127b46638fbda7b39eec265ab0e906a2a529537de6eeffb04c"
+    },
+    {
+      "file": "2017-04-17-Gigamon-CBL-Associates-Properties-and-Cytokinetics-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-04-17-Gigamon-CBL-Associates-Properties-and-Cytokinetics-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 49615,
+      "sha256": "efafc26ea72ce9b279c765b6ee909278d76b7299f34d64f6991f51d2ba5e4189"
+    },
+    {
+      "file": "2017-04-20-Applied-Optoelectronics-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-04-20-Applied-Optoelectronics-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45967,
+      "sha256": "5fee52388dd854324d4d4c01d5cde0c1ee529d3189bec5cd3be2d4a1bab73ae6"
+    },
+    {
+      "file": "2017-04-25-PBF-Energy-Set-to-Join-S-P-MidCap-400-Apollo-Commercial-Real-Estate-Finance-and-Waddell-Reed-Financial-to-Join-S-P-Small.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-04-25-PBF-Energy-Set-to-Join-S-P-MidCap-400-Apollo-Commercial-Real-Estate-Finance-and-Waddell-Reed-Financial-to-Join-S-P-SmallCap-600",
+      "bytes": 49552,
+      "sha256": "c78cda9c800a5f0cfa864956701953e41556cb6df747ec5c1806341e2e351a1f"
+    },
+    {
+      "file": "2017-05-01-LeMaitre-Vascular-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-05-01-LeMaitre-Vascular-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45747,
+      "sha256": "ac401356015e3e3f1e2ecc71a30b4d27f6b7cb17b388d5cc032f86c3c8880574"
+    },
+    {
+      "file": "2017-05-05-Ramco-Gershenson-Properties-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-05-05-Ramco-Gershenson-Properties-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45703,
+      "sha256": "b78d9c8679f5e0e7b82af13a40b4dd903e75a0f3d93b442e09a815135a5b58d7"
+    },
+    {
+      "file": "2017-05-08-Valvoline-Set-to-Join-S-P-MidCap-400-Noble-Lantheus-and-MaxLinear-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-05-08-Valvoline-Set-to-Join-S-P-MidCap-400-Noble-Lantheus-and-MaxLinear-to-Join-S-P-SmallCap-600",
+      "bytes": 51729,
+      "sha256": "e98ae8dff17af7de0f248f006b1377d073e55a6bc52704eaaf71f15878d26f14"
+    },
+    {
+      "file": "2017-05-24-IHS-Markit-Set-to-Join-S-P-500-TEGNA-and-Cars-com-to-Join-S-P-MidCap-400-J-C-Penney-Time-and-Independence-Realty-Trust-t.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-05-24-IHS-Markit-Set-to-Join-S-P-500-TEGNA-and-Cars-com-to-Join-S-P-MidCap-400-J-C-Penney-Time-and-Independence-Realty-Trust-to-Join-S-P-SmallCap-600",
+      "bytes": 55305,
+      "sha256": "10f5db6c16c30b714bf7e7fd4f9ec01169c186642f60888f4a4e346ad2d9a0f8"
+    },
+    {
+      "file": "2017-05-25-Matador-Resources-Set-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-05-25-Matador-Resources-Set-to-Join-S-P-MidCap-400",
+      "bytes": 45502,
+      "sha256": "9394f623b77690004ed384ccce5c5dbd7292bac9f09e724fd7397ef94896d18c"
+    },
+    {
+      "file": "2017-05-30-Home-BancShares-Set-to-Join-S-P-MidCap-400-and-Chatham-Lodging-Trust-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-05-30-Home-BancShares-Set-to-Join-S-P-MidCap-400-and-Chatham-Lodging-Trust-to-Join-S-P-SmallCap-600",
+      "bytes": 47769,
+      "sha256": "5445a87e4e9e7b8b9e00a9d38cb6cccd57ce96c14b0a95d604fbb26524669c16"
+    },
+    {
+      "file": "2017-06-09-Hilton-Worldwide-Align-Technology-ANSYS-Set-to-Join-S-P-500-Teradata-and-Ryder-System-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-06-09-Hilton-Worldwide-Align-Technology-ANSYS-Set-to-Join-S-P-500-Teradata-and-Ryder-System-to-Join-S-P-MidCap-400",
+      "bytes": 51349,
+      "sha256": "a383ba62cea5a9706321b9322bbb2c456a4c6a85e629e0aad7a7ed4d82e7ed51"
+    },
+    {
+      "file": "2017-06-12-Everest-Re-Group-Set-to-Join-S-P-500-Pinnacle-Financial-Partners-to-Join-S-P-MidCap-400-and-Armada-Hoffler-Properties-to.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-06-12-Everest-Re-Group-Set-to-Join-S-P-500-Pinnacle-Financial-Partners-to-Join-S-P-MidCap-400-and-Armada-Hoffler-Properties-to-Join-S-P-SmallCap-600",
+      "bytes": 51419,
+      "sha256": "f2cb6e79cbe031ce1103b9c38816d41ae49359a68969a0cea9621d731c4d3484"
+    },
+    {
+      "file": "2017-06-20-Medidata-Solutions-Set-to-Join-S-P-MidCap-400-McDermott-International-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-06-20-Medidata-Solutions-Set-to-Join-S-P-MidCap-400-McDermott-International-to-Join-S-P-SmallCap-600",
+      "bytes": 47881,
+      "sha256": "7d3226c8486f4864fe80da65d855e45a67c9780a86fdc5cb4b29e7cca451ea20"
+    },
+    {
+      "file": "2017-06-26-Blackbaud-Set-to-Join-S-P-MidCap-400-National-Storage-Affiliates-Trust-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-06-26-Blackbaud-Set-to-Join-S-P-MidCap-400-National-Storage-Affiliates-Trust-to-Join-S-P-SmallCap-600",
+      "bytes": 48392,
+      "sha256": "996fce7bceb650dd3a0f4a566a294b2222d17f98b0cb8a365fa8e40287eaa6b1"
+    },
+    {
+      "file": "2017-07-06-Knight-Transportation-Core-Laboratories-Set-to-Join-S-P-MidCap-400-SolarEdge-Technologies-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-07-06-Knight-Transportation-Core-Laboratories-Set-to-Join-S-P-MidCap-400-SolarEdge-Technologies-to-Join-S-P-SmallCap-600",
+      "bytes": 49033,
+      "sha256": "078f5f07e39a67b85e5c9e701c519b81f3f267d43cd2eefebae9f1b5ec05720b"
+    },
+    {
+      "file": "2017-07-11-JBG-SMITH-Properties-Set-to-Join-S-P-MidCap-400-Chicos-FAS-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-07-11-JBG-SMITH-Properties-Set-to-Join-S-P-MidCap-400-Chicos-FAS-to-Join-S-P-SmallCap-600",
+      "bytes": 48421,
+      "sha256": "db5f392bf708b07315e721022ba05cc7788c3566afef2f4f8ab837b1f3cd59ad"
+    },
+    {
+      "file": "2017-07-11-MSCI-And-S-P-Dow-Jones-Indices-Announce-Consultation-On-Potential-Changes-To-The-Telecommunication-Services-Sector-In-Th.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-07-11-MSCI-And-S-P-Dow-Jones-Indices-Announce-Consultation-On-Potential-Changes-To-The-Telecommunication-Services-Sector-In-The-Global-Industry-Classification-Standard-GICS-R-In-2018",
+      "bytes": 52886,
+      "sha256": "16c5bdaf4f96acd66b84a4a13b457925dc1b540eb5de4e845ff44f1432f807f9"
+    },
+    {
+      "file": "2017-07-19-MGM-Resorts-ResMed-Packaging-Corporation-of-America-A-O-Smith-and-Duke-Realty-Set-to-Join-S-P-500-Others-to-Join-S-P-Mid.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-07-19-MGM-Resorts-ResMed-Packaging-Corporation-of-America-A-O-Smith-and-Duke-Realty-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400",
+      "bytes": 55448,
+      "sha256": "f5c9c027fd050162e998d08ded8b7c324835c5de34019c1a1856a9e7e322486e"
+    },
+    {
+      "file": "2017-07-31-Brighthouse-Financial-Set-to-Join-S-P-500-AutoNation-to-Join-S-P-MidCap-400-FTI-Consulting-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-07-31-Brighthouse-Financial-Set-to-Join-S-P-500-AutoNation-to-Join-S-P-MidCap-400-FTI-Consulting-to-Join-S-P-SmallCap-600",
+      "bytes": 50668,
+      "sha256": "caf739968a6d818d17a9ffc663eeb381ddc5ef0b56753fc94d943c52d935d739"
+    },
+    {
+      "file": "2017-07-31-S-P-Dow-Jones-Indices-Announces-Changes-to-the-S-P-U-S-Indices-Methodology-and-to-the-Pricing-of-Bankrupt-U-S-Listed-Sec.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-07-31-S-P-Dow-Jones-Indices-Announces-Changes-to-the-S-P-U-S-Indices-Methodology-and-to-the-Pricing-of-Bankrupt-U-S-Listed-Securities",
+      "bytes": 55291,
+      "sha256": "173d47b764d0b52ec20759aec2c0dde87047a5c3d0c62011298291dd5f84b096"
+    },
+    {
+      "file": "2017-08-07-CoreSite-Realty-Set-to-Join-S-P-MidCap-400-Vonage-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-08-07-CoreSite-Realty-Set-to-Join-S-P-MidCap-400-Vonage-to-Join-S-P-SmallCap-600",
+      "bytes": 47656,
+      "sha256": "99d97433403b5cf7bea74c076660dce6e77630ba88321689a1de57c8470433a0"
+    },
+    {
+      "file": "2017-08-10-Sabra-Health-Care-REIT-Set-to-Join-S-P-MidCap-400-Barracuda-Networks-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-08-10-Sabra-Health-Care-REIT-Set-to-Join-S-P-MidCap-400-Barracuda-Networks-to-Join-S-P-SmallCap-600",
+      "bytes": 47404,
+      "sha256": "a3b6f3cf7019cfe3269cc02d68a477399bb687d275ca14a3f252bc8f0924ec1f"
+    },
+    {
+      "file": "2017-08-17-Control4-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-08-17-Control4-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 46235,
+      "sha256": "0fefc6818e1d58c510be8917aa75bea45d7e29d3d2957055e69a58500f8a95fb"
+    },
+    {
+      "file": "2017-08-24-Charter-Communications-Set-to-Join-S-P-100-Quintiles-IMS-Holdings-and-SBA-Communications-to-Join-S-P-500.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-08-24-Charter-Communications-Set-to-Join-S-P-100-Quintiles-IMS-Holdings-and-SBA-Communications-to-Join-S-P-500",
+      "bytes": 51613,
+      "sha256": "856edc6ac08a434e4d1c56f6f9996a63849eb449c4fee4ff9e15a4f64b31528a"
+    },
+    {
+      "file": "2017-09-08-Cadence-Design-Systems-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-09-08-Cadence-Design-Systems-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "bytes": 56402,
+      "sha256": "91b7ed51852cd83a9eeebeb393701c8dccac6773cae234a40e6a12fa4ae8ff95"
+    },
+    {
+      "file": "2017-09-20-Sanderson-Farms-Set-to-Join-S-P-MidCap-400-Third-Point-Reinsurance-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-09-20-Sanderson-Farms-Set-to-Join-S-P-MidCap-400-Third-Point-Reinsurance-to-Join-S-P-SmallCap-600",
+      "bytes": 48503,
+      "sha256": "36d1ee06ff6a069f2be471fce2c00e105402dd1b9682398e3668b5bd33e66455"
+    },
+    {
+      "file": "2017-09-26-Six-Flags-Entertainment-and-Sterling-Bancorp-Set-to-Join-S-P-MidCap-400-Oil-States-Intl-and-KEMET-to-Join-S-P-SmallCap-6.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-09-26-Six-Flags-Entertainment-and-Sterling-Bancorp-Set-to-Join-S-P-MidCap-400-Oil-States-Intl-and-KEMET-to-Join-S-P-SmallCap-600",
+      "bytes": 51259,
+      "sha256": "2bc90a50f4c8be585d8e07ce3e01d180bb99c68401518f91cb89811c14d8477c"
+    },
+    {
+      "file": "2017-09-28-Par-Pacific-Holdings-and-Photronics-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-09-28-Par-Pacific-Holdings-and-Photronics-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 47845,
+      "sha256": "ea974784d243afa454a851b7f6d38bbadda8fc37edb85d2d337f4312ddcc74cd"
+    },
+    {
+      "file": "2017-10-04-Norwegian-Cruise-Line-Set-to-Join-S-P-500-Pacific-Premier-Bancorp-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-10-04-Norwegian-Cruise-Line-Set-to-Join-S-P-500-Pacific-Premier-Bancorp-to-Join-S-P-SmallCap-600",
+      "bytes": 49156,
+      "sha256": "a5cef29b7725a9bc44d1ee159e910b97928f4e58140207cfd9d427c692cb44cf"
+    },
+    {
+      "file": "2017-10-11-NMI-Holdings-and-Axcelis-Technologies-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-10-11-NMI-Holdings-and-Axcelis-Technologies-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 49196,
+      "sha256": "dcdaa3ae789dc6f1c33db5d7fb85b5236b89bbecb114f615c07bba5dd29dab5f"
+    },
+    {
+      "file": "2017-11-17-MKS-Instruments-Set-to-Join-S-P-MidCap-400-Invesco-Mortgage-Capital-and-Tactile-Systems-Technology-to-Join-S-P-SmallCap-.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-11-17-MKS-Instruments-Set-to-Join-S-P-MidCap-400-Invesco-Mortgage-Capital-and-Tactile-Systems-Technology-to-Join-S-P-SmallCap-600",
+      "bytes": 50286,
+      "sha256": "61bdc4358b95ffc826f4381bfb49f1930d307ae0c068f06e95c354e0aa291514"
+    },
+    {
+      "file": "2017-11-21-CONSOL-Energy-new-and-PDF-Solutions-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-11-21-CONSOL-Energy-new-and-PDF-Solutions-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 48401,
+      "sha256": "42b217d6d4cbd4a299fea047f40c37c7c9439872da28c688dc7d9272fa9a1139"
+    },
+    {
+      "file": "2017-11-28-Delphi-Technologies-Set-to-Join-S-P-MidCap-400-and-Frontier-Communications-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-11-28-Delphi-Technologies-Set-to-Join-S-P-MidCap-400-and-Frontier-Communications-to-Join-S-P-SmallCap-600",
+      "bytes": 49559,
+      "sha256": "280c9b9576b354ba34f275941dfe220ef87ae928470a71892da6bcfd29814263"
+    },
+    {
+      "file": "2017-12-07-Easterly-Government-Properties-and-Cutera-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-12-07-Easterly-Government-Properties-and-Cutera-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 47798,
+      "sha256": "3822e6204474fd7f1dfecd9f02937e4ce3c3438b7430a3e896d5ebfef7d6f0c6"
+    },
+    {
+      "file": "2017-12-18-Community-Healthcare-Trust-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-12-18-Community-Healthcare-Trust-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45535,
+      "sha256": "b3ae6922c699994ceee7c4800ff5fcd33dcedbe1baa939fa92be085e5ed5e99f"
+    },
+    {
+      "file": "2017-12-20-Interactive-Brokers-Group-Set-to-Join-S-P-MidCap-400-Alarm-com-Holdings-and-Corcept-Therapeutics-to-Join-S-P-SmallCap-60.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-12-20-Interactive-Brokers-Group-Set-to-Join-S-P-MidCap-400-Alarm-com-Holdings-and-Corcept-Therapeutics-to-Join-S-P-SmallCap-600",
+      "bytes": 50030,
+      "sha256": "0ea202fc0e6c5970a9d10297486b09e25d39e7914ecce8418726b05fd01e0fd1"
+    },
+    {
+      "file": "2017-12-28-Huntington-Ingalls-Industries-Set-to-Join-S-P-500-Scientific-Games-to-Join-S-P-MidCap-400-and-Ultra-Clean-Holdings-to-Jo.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2017-12-28-Huntington-Ingalls-Industries-Set-to-Join-S-P-500-Scientific-Games-to-Join-S-P-MidCap-400-and-Ultra-Clean-Holdings-to-Join-S-P-SmallCap-600",
+      "bytes": 50248,
+      "sha256": "ea9edd262ca29f7021679d965b960b33dc259bff8c3193084d315986d28c2f4b"
+    },
+    {
+      "file": "2018-01-11-Travelport-Worldwide-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-01-11-Travelport-Worldwide-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45736,
+      "sha256": "49bdb0aebefb326891b2b02d558efa9bf01db70d8c21448845dec58390568751"
+    },
+    {
+      "file": "2018-01-18-S-P-Dow-Jones-Indices-Announces-Changes-to-the-S-P-U-S-Indices-and-S-P-DJIs-Equity-Indices-Policies-Practices-Methodolog.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-01-18-S-P-Dow-Jones-Indices-Announces-Changes-to-the-S-P-U-S-Indices-and-S-P-DJIs-Equity-Indices-Policies-Practices-Methodologies",
+      "bytes": 45918,
+      "sha256": "7228d9a7d1dd20ad7f0489e0f706dad13661f5332370d1552fc5293672933c70"
+    },
+    {
+      "file": "2018-01-29-Healthcare-Services-Group-Set-to-Join-S-P-MidCap-400-Green-Bancorp-Extreme-Networks-and-PennyMac-Mortgage-Investment-Tru.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-01-29-Healthcare-Services-Group-Set-to-Join-S-P-MidCap-400-Green-Bancorp-Extreme-Networks-and-PennyMac-Mortgage-Investment-Trust-to-Join-S-P-SmallCap-600",
+      "bytes": 52699,
+      "sha256": "41cf512a5514e272f4222123dc9c4ef8c5aa05588ae288b10a45377004644063"
+    },
+    {
+      "file": "2018-02-06-Boyd-Gaming-Set-to-Join-S-P-MidCap-400-Ring-Energy-James-River-Group-Holdings-and-EVERTEC-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-02-06-Boyd-Gaming-Set-to-Join-S-P-MidCap-400-Ring-Energy-James-River-Group-Holdings-and-EVERTEC-to-Join-S-P-SmallCap-600",
+      "bytes": 53074,
+      "sha256": "4dfcdddee59ce14a1c4b9a4225273bf4b08bb77a5e1fb303df60058962ff279d"
+    },
+    {
+      "file": "2018-02-14-Seacoast-Banking-Corporation-of-Florida-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-02-14-Seacoast-Banking-Corporation-of-Florida-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45617,
+      "sha256": "89f0df21d6e4d916755a017aae88b976e3c26f44d4eed628332b442d0e92bee9"
+    },
+    {
+      "file": "2018-03-02-IPG-Photonics-Set-to-Join-S-P-500-ALLETE-and-LendingTree-to-Join-S-P-MidCap-400-New-York-Mortgage-Trust-Global-Net-Lease.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-03-02-IPG-Photonics-Set-to-Join-S-P-500-ALLETE-and-LendingTree-to-Join-S-P-MidCap-400-New-York-Mortgage-Trust-Global-Net-Lease-and-Finisar-to-Join-S-P-SmallCap-600",
+      "bytes": 56840,
+      "sha256": "2c04ab8e61252c2e1b1496b395ccb13045bcbeee87f2e6453241113b78fd63e6"
+    },
+    {
+      "file": "2018-03-06-FormFactor-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-03-06-FormFactor-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45411,
+      "sha256": "652ce89445429f66dcfb3a3bd392672f869d3422b1fe17160dd90e962e3a87fd"
+    },
+    {
+      "file": "2018-03-09-Take-Two-Interactive-Software-SVB-Financial-and-Nektar-Pharmaceuticals-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-03-09-Take-Two-Interactive-Software-SVB-Financial-and-Nektar-Pharmaceuticals-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "bytes": 59764,
+      "sha256": "38ca98793ffde9cda697428c71552fccddf233345f3eccfa653889a55b4bbb50"
+    },
+    {
+      "file": "2018-03-21-Evercore-Set-to-Join-S-P-MidCap-400-MGP-Ingredients-and-Tabula-Rasa-HealthCare-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-03-21-Evercore-Set-to-Join-S-P-MidCap-400-MGP-Ingredients-and-Tabula-Rasa-HealthCare-to-Join-S-P-SmallCap-600",
+      "bytes": 50034,
+      "sha256": "cdd7be52c84e6c662537ce9ab2e09aad7b24b84cddbe3bd55731e741eb674798"
+    },
+    {
+      "file": "2018-03-28-MSCI-Set-to-Join-S-P-500-Lumentum-Holdings-to-Join-S-P-MidCap-400-C-J-Energy-Services-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-03-28-MSCI-Set-to-Join-S-P-500-Lumentum-Holdings-to-Join-S-P-MidCap-400-C-J-Energy-Services-to-Join-S-P-SmallCap-600",
+      "bytes": 51016,
+      "sha256": "a2aeade8b80786ab0685d731c54b99b4e10a8b38920390ba27b6e85bd7b5fa02"
+    },
+    {
+      "file": "2018-04-16-Five-Below-Set-to-Join-S-P-MidCap-400-ProPetro-Holding-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-04-16-Five-Below-Set-to-Join-S-P-MidCap-400-ProPetro-Holding-to-Join-S-P-SmallCap-600",
+      "bytes": 48003,
+      "sha256": "1dff2827269f2783b76b04eeaf130b5af3d6bb58194620d096fce54590ad445d"
+    },
+    {
+      "file": "2018-04-24-nVent-Electric-Set-to-Join-S-P-MidCap-400-Knowles-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-04-24-nVent-Electric-Set-to-Join-S-P-MidCap-400-Knowles-to-Join-S-P-SmallCap-600",
+      "bytes": 47894,
+      "sha256": "651bb5aba98e7540984b2bccc5ea4ea03c4bb3f211c71cae820ddf026afc3990"
+    },
+    {
+      "file": "2018-04-26-Oasis-Petroleum-Set-to-Join-S-P-MidCap-400-Washington-Prime-Group-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-04-26-Oasis-Petroleum-Set-to-Join-S-P-MidCap-400-Washington-Prime-Group-to-Join-S-P-SmallCap-600",
+      "bytes": 47672,
+      "sha256": "42b495c83ae186c329f3d5a36997007cd23c06ee540349aee010f961e5ab20ab"
+    },
+    {
+      "file": "2018-04-26-S-P-Dow-Jones-Indices-Announces-Changes-to-the-S-P-U-S-Indices-and-Equity-Indices-Policies-Practices-Methodologies.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-04-26-S-P-Dow-Jones-Indices-Announces-Changes-to-the-S-P-U-S-Indices-and-Equity-Indices-Policies-Practices-Methodologies",
+      "bytes": 44698,
+      "sha256": "302dd69d68e2e3e68a48b360c35cf55dcfedb50d641a521ef970c1c70cc0efea"
+    },
+    {
+      "file": "2018-05-02-Apergy-Set-to-Join-S-P-MidCap-400-3D-Systems-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-05-02-Apergy-Set-to-Join-S-P-MidCap-400-3D-Systems-to-Join-S-P-SmallCap-600",
+      "bytes": 48592,
+      "sha256": "2d49c2c23d87bf9d588848f6393bbacd7c963fa20974a6d1326b13b9f3aec611"
+    },
+    {
+      "file": "2018-05-03-McDermott-International-Set-to-Join-S-P-MidCap-400-Diebold-Nixdorf-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-05-03-McDermott-International-Set-to-Join-S-P-MidCap-400-Diebold-Nixdorf-to-Join-S-P-SmallCap-600",
+      "bytes": 48223,
+      "sha256": "889aa7966ae786e36ee6528fb0ee6d32f025ef2e39245f422accc136140d4ac9"
+    },
+    {
+      "file": "2018-05-11-Renewable-Energy-Group-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-05-11-Renewable-Energy-Group-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45576,
+      "sha256": "53e84e3869b9b0b139addbf135c606333861c3ca9e31b518af2dd60c258394fb"
+    },
+    {
+      "file": "2018-05-25-ABIOMED-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-05-25-ABIOMED-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "bytes": 57772,
+      "sha256": "e0c203259e03954139f2c2289d6737b3c04456363b84a9c7c8c206a0b8ce8aa0"
+    },
+    {
+      "file": "2018-05-31-Evergy-Set-to-Join-S-P-500-Navient-and-Integra-Lifesciences-Holdings-to-Join-S-P-MidCap-400-Ambac-Financial-Group-to-Joi.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-05-31-Evergy-Set-to-Join-S-P-500-Navient-and-Integra-Lifesciences-Holdings-to-Join-S-P-MidCap-400-Ambac-Financial-Group-to-Join-S-P-SmallCap-600",
+      "bytes": 52155,
+      "sha256": "3b17a390a6934f2d6f81f086d91652b1092e929c5fe6163acaeccb53e3830279"
+    },
+    {
+      "file": "2018-06-04-Netflix-Set-to-Join-S-P-100-Twitter-to-Join-S-P-500-REGENXBIO-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-06-04-Netflix-Set-to-Join-S-P-100-Twitter-to-Join-S-P-500-REGENXBIO-to-Join-S-P-SmallCap-600",
+      "bytes": 50055,
+      "sha256": "aaa2711b95dca511d4a15c75cd0bd607c179b3d68a02627d06b5b692aea369e9"
+    },
+    {
+      "file": "2018-06-06-Ollies-Bargain-Outlet-Holdings-Set-to-Join-S-P-MidCap-400-Berkshire-Hills-Bancorp-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-06-06-Ollies-Bargain-Outlet-Holdings-Set-to-Join-S-P-MidCap-400-Berkshire-Hills-Bancorp-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 48052,
+      "sha256": "9d0a3fcc8e5384294bc558ccdfb855eb57dbac57f2a48c173f93497e9a3af7e3"
+    },
+    {
+      "file": "2018-06-08-HollyFrontier-Broadridge-Financial-Solutions-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-06-08-HollyFrontier-Broadridge-Financial-Solutions-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "bytes": 57967,
+      "sha256": "9f8191562a057700afec81b73b588756f79f5a9e6ae428066af7e108779c613b"
+    },
+    {
+      "file": "2018-06-15-NVIDIA-Set-to-Join-S-P-100-FleetCor-Technologies-to-Join-S-P-500-Penn-Virginia-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-06-15-NVIDIA-Set-to-Join-S-P-100-FleetCor-Technologies-to-Join-S-P-500-Penn-Virginia-to-Join-S-P-SmallCap-600",
+      "bytes": 50667,
+      "sha256": "f80beb252c91c2311964384336d8cde70ee564067bd7e551957eaf7a45f474c0"
+    },
+    {
+      "file": "2018-06-25-Copart-Set-to-Join-S-P-500-Exelixis-to-Join-S-P-MidCap-400-Clarifications-to-S-P-U-S-Indices-Methodology.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-06-25-Copart-Set-to-Join-S-P-500-Exelixis-to-Join-S-P-MidCap-400-Clarifications-to-S-P-U-S-Indices-Methodology",
+      "bytes": 50678,
+      "sha256": "32643890ce36c0eccbd6da6f7b1bab9abeffd5f585d86a4501438f1be32cb690"
+    },
+    {
+      "file": "2018-06-27-Heritage-Financial-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-06-27-Heritage-Financial-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45645,
+      "sha256": "596485cedcef0f716e2cf574686cb03420bc1f3d19a5bc195e526f9654046fc9"
+    },
+    {
+      "file": "2018-06-29-Preferred-Bank-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-06-29-Preferred-Bank-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45469,
+      "sha256": "84de6ad639131c4de3827fa69af28a7323c24293fb51f63fb1e1632e4703d698"
+    },
+    {
+      "file": "2018-07-05-Visteon-Set-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-07-05-Visteon-Set-to-Join-S-P-MidCap-400",
+      "bytes": 45421,
+      "sha256": "bbee84c8830bac3c00907be4591792c06297522962547ebf04fa0207a97af1f0"
+    },
+    {
+      "file": "2018-07-19-Redwood-Trust-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-07-19-Redwood-Trust-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45216,
+      "sha256": "fcf7b44244d971e00ca526084b94a48cf81c7287a2520ac653a7d2323ba9646e"
+    },
+    {
+      "file": "2018-07-25-Bonanza-Creek-Energy-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-07-25-Bonanza-Creek-Energy-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45844,
+      "sha256": "ff54fda170fe7c25077ea2356f719481a48b5fee223bacdafc71d0234a80766a"
+    },
+    {
+      "file": "2018-07-26-World-Wrestling-Entertainment-Set-to-Join-S-P-MidCap-400-Granite-Point-Mortgage-Trust-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-07-26-World-Wrestling-Entertainment-Set-to-Join-S-P-MidCap-400-Granite-Point-Mortgage-Trust-to-Join-S-P-SmallCap-600",
+      "bytes": 48560,
+      "sha256": "d06a725bff31d8f6d8bf492bd41edd6d83eb4b33405bd9c72c0a6de4a4e0c83d"
+    },
+    {
+      "file": "2018-07-31-Triumph-Bancorp-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-07-31-Triumph-Bancorp-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45328,
+      "sha256": "1677c971fadb470a15b638775ab55db615bc21df747169cfba045bd112676635"
+    },
+    {
+      "file": "2018-08-14-Adient-and-Eldorado-Resorts-Set-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-08-14-Adient-and-Eldorado-Resorts-Set-to-Join-S-P-MidCap-400",
+      "bytes": 47972,
+      "sha256": "f7f1bb287e46b3cd308a776d679cb42b5454b804f395b4b811cff3dac9ffed7a"
+    },
+    {
+      "file": "2018-08-21-iStar-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-08-21-iStar-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45188,
+      "sha256": "b868d8a265177ba2ed841a886f957e5ef0612a8e53a63bd421aa38c24c784d1a"
+    },
+    {
+      "file": "2018-08-23-Arista-Networks-Set-to-Join-S-P-500-and-Ichor-Holdings-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-08-23-Arista-Networks-Set-to-Join-S-P-500-and-Ichor-Holdings-to-Join-S-P-SmallCap-600",
+      "bytes": 48261,
+      "sha256": "eabe4112322218b8e27918214a4b4037a6415ad70097b8027436daf94c0f8870"
+    },
+    {
+      "file": "2018-08-28-Marriot-Vacations-Worldwide-Set-to-Join-S-P-MidCap-400-and-Unisys-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-08-28-Marriot-Vacations-Worldwide-Set-to-Join-S-P-MidCap-400-and-Unisys-to-Join-S-P-SmallCap-600",
+      "bytes": 48107,
+      "sha256": "1f9fd245532c12787868aa5cb27861bff380b346fb370d3fcd336aa7345b604a"
+    },
+    {
+      "file": "2018-09-07-Weight-Watchers-International-Set-to-Join-S-P-MidCap-400-KLX-Energy-Services-Holdings-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-09-07-Weight-Watchers-International-Set-to-Join-S-P-MidCap-400-KLX-Energy-Services-Holdings-to-Join-S-P-SmallCap-600",
+      "bytes": 48732,
+      "sha256": "61d7e270e83983bb3495283ad9cee2abdf38796cc4762e35550c4df14b0415b8"
+    },
+    {
+      "file": "2018-09-11-WellCare-Health-Plans-Set-to-Join-S-P-500-HealthEquity-to-Join-S-P-MidCap-400-Laredo-Petroleum-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-09-11-WellCare-Health-Plans-Set-to-Join-S-P-500-HealthEquity-to-Join-S-P-MidCap-400-Laredo-Petroleum-to-Join-S-P-SmallCap-600",
+      "bytes": 50956,
+      "sha256": "8d871cfab1adfa0ed52898f5a7d8d17d340f93a9f5ef148626abfcfc464442b2"
+    },
+    {
+      "file": "2018-09-13-Realogy-Holdings-Set-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-09-13-Realogy-Holdings-Set-to-Join-S-P-MidCap-400",
+      "bytes": 45524,
+      "sha256": "9e99600c6968ba7fadfb0f6cee6598dc3f679bfcb7711b3ccb3198778b11ee42"
+    },
+    {
+      "file": "2018-09-25-Rollins-Set-to-Join-S-P-500-Inogen-to-Join-S-P-MidCap-400-Vanda-Pharmaceuticals-and-Garrett-Motion-to-Join-S-P-SmallCap-.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-09-25-Rollins-Set-to-Join-S-P-500-Inogen-to-Join-S-P-MidCap-400-Vanda-Pharmaceuticals-and-Garrett-Motion-to-Join-S-P-SmallCap-600",
+      "bytes": 52623,
+      "sha256": "c6ec4d43785befdf7057e75926a50ac42b7d80b1f385a33b8a702ad524beff91"
+    },
+    {
+      "file": "2018-10-04-Fortinet-Set-to-Join-S-P-500-ASGN-and-Penn-National-Gaming-to-Join-S-P-MidCap-400-Veritex-Holdings-and-The-Chefs-Warehou.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-10-04-Fortinet-Set-to-Join-S-P-500-ASGN-and-Penn-National-Gaming-to-Join-S-P-MidCap-400-Veritex-Holdings-and-The-Chefs-Warehouse-to-Join-S-P-SmallCap-600",
+      "bytes": 54295,
+      "sha256": "197a37d85b01a7cba7bdc8e0239d369d9977493a9ead896494f65d550e158a2e"
+    },
+    {
+      "file": "2018-10-18-Flagstar-Bancorp-and-TechTarget-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-10-18-Flagstar-Bancorp-and-TechTarget-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 46998,
+      "sha256": "6a6f0bbf5513ffaaafc32fa29d1ff542ded28382a7f489b7200eeef16cac6fa1"
+    },
+    {
+      "file": "2018-10-23-Resideo-Technologies-Set-to-Join-S-P-MidCap-400-Akorn-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-10-23-Resideo-Technologies-Set-to-Join-S-P-MidCap-400-Akorn-to-Join-S-P-SmallCap-600",
+      "bytes": 48712,
+      "sha256": "e21e02e1cfefc29f88434c0f4018e9e807c2db6abf12513a1e025ab8aed318fe"
+    },
+    {
+      "file": "2018-10-30-Keysight-Technologies-Set-to-Join-S-P-500-Ligand-Pharmaceuticals-to-Join-S-P-MidCap-400-Marcus-Millichap-and-Arcosa-to-J.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-10-30-Keysight-Technologies-Set-to-Join-S-P-500-Ligand-Pharmaceuticals-to-Join-S-P-MidCap-400-Marcus-Millichap-and-Arcosa-to-Join-S-P-SmallCap-600",
+      "bytes": 53089,
+      "sha256": "5c0d054959987929dbcebf7f510d41441cc387062a883f31b70fef7ca5b5d148"
+    },
+    {
+      "file": "2018-11-07-Jack-Henry-Associates-Set-to-Join-S-P-500-EQT-Equitrans-Midstream-MasTec-to-Join-S-P-MidCap-400-Superior-Energy-Services.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-11-07-Jack-Henry-Associates-Set-to-Join-S-P-500-EQT-Equitrans-Midstream-MasTec-to-Join-S-P-MidCap-400-Superior-Energy-Services-United-Natural-Foods-to-Join-S-P-SmallCap-600",
+      "bytes": 57462,
+      "sha256": "e8d2ab3c25535c516bd87a0c599bed92b25d27148c0bc445bff49e25701ad182"
+    },
+    {
+      "file": "2018-11-13-Insperity-Set-to-Join-S-P-MidCap-400-and-Eagle-Bancorp-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-11-13-Insperity-Set-to-Join-S-P-MidCap-400-and-Eagle-Bancorp-to-Join-S-P-SmallCap-600",
+      "bytes": 48103,
+      "sha256": "e1a1580493d56cc2f20d3879c4bc0043596640f0a212b0a8b695932113d4231a"
+    },
+    {
+      "file": "2018-11-26-Lamb-Weston-Holdings-Maxim-Integrated-Products-and-Diamondback-Energy-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-11-26-Lamb-Weston-Holdings-Maxim-Integrated-Products-and-Diamondback-Energy-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "bytes": 55565,
+      "sha256": "711eaacf5ccc3ce58a507227e82e5db11e14a985feae646c817e42d932a7d424"
+    },
+    {
+      "file": "2018-12-04-Universal-Display-Set-to-Join-S-P-MidCap-400-and-Nabors-Industries-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-12-04-Universal-Display-Set-to-Join-S-P-MidCap-400-and-Nabors-Industries-to-Join-S-P-SmallCap-600",
+      "bytes": 48110,
+      "sha256": "c503c0af1ff047c934b1adf24dbc66fba155beb5cf4eec2c2b9304e1578870ed"
+    },
+    {
+      "file": "2018-12-06-Yelp-Set-to-Join-S-P-MidCap-400-Gulfport-Energy-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-12-06-Yelp-Set-to-Join-S-P-MidCap-400-Gulfport-Energy-to-Join-S-P-SmallCap-600",
+      "bytes": 48148,
+      "sha256": "f6a4903f5938096f39ddc5d910b84333768930d7785d9e6e68e21d0e7a4079b9"
+    },
+    {
+      "file": "2018-12-17-SMART-Global-Holdings-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-12-17-SMART-Global-Holdings-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45690,
+      "sha256": "44dc7141d7a89857f033b2b999fb3b455c3c2182f5b04d634927ad97fcfe4ca5"
+    },
+    {
+      "file": "2018-12-19-Celanese-Set-to-Join-S-P-500.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-12-19-Celanese-Set-to-Join-S-P-500",
+      "bytes": 45782,
+      "sha256": "592d96de3095f6eff8cab656be8b87735f76128eac7db43929a6da57bc39220e"
+    },
+    {
+      "file": "2018-12-20-Arlo-Technologies-and-Care-com-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-12-20-Arlo-Technologies-and-Care-com-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 47502,
+      "sha256": "c0e5b2b78972574e0a887861d8cb73598e104e53b63b8a35f215a1081ac0b61c"
+    },
+    {
+      "file": "2018-12-21-Medpace-Holdings-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-12-21-Medpace-Holdings-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45776,
+      "sha256": "2976b116b1fe55ac861228b758ad99ae5f71709f532fee4a002071b359f2e66f"
+    },
+    {
+      "file": "2018-12-26-Phoenix-Replaces-Seattle-In-Top-Three-Cities-In-Annual-Gains-According-To-S-P-CoreLogic-Case-Shiller-Index.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-12-26-Phoenix-Replaces-Seattle-In-Top-Three-Cities-In-Annual-Gains-According-To-S-P-CoreLogic-Case-Shiller-Index",
+      "bytes": 86742,
+      "sha256": "820ada50db701b2cb63733aff5f6c1bcc1b5de356e114e200c61b00c237cfb2b"
+    },
+    {
+      "file": "2018-12-27-First-Republic-Bank-Set-to-Join-S-P-500.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-12-27-First-Republic-Bank-Set-to-Join-S-P-500",
+      "bytes": 45623,
+      "sha256": "e74459242f289c012e03bacd806799ffdc393c3a779d811e55dad77125aebbcb"
+    },
+    {
+      "file": "2019-01-08-NeoGenomics-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-01-08-NeoGenomics-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 46012,
+      "sha256": "b43f5c3c91f3edbe2dbc2255dd7fbb63b49e9d3a5977682e4eec0fb508e08b75"
+    },
+    {
+      "file": "2019-01-15-Teleflex-Set-to-Join-S-P-500-Green-Dot-to-Join-S-P-MidCap-400-Mercer-International-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-01-15-Teleflex-Set-to-Join-S-P-500-Green-Dot-to-Join-S-P-MidCap-400-Mercer-International-to-Join-S-P-SmallCap-600",
+      "bytes": 49788,
+      "sha256": "233681c2febbb53babb5b509ce91010fed0d541ce319dc9c685c6e5f66095b94"
+    },
+    {
+      "file": "2019-01-29-Caesars-Entertainment-Set-to-Join-S-P-MidCap-400-Conns-and-Dril-Quip-to-Join-S-P-SmallCap-600-New-Fox-Continues-in-S-P-5.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-01-29-Caesars-Entertainment-Set-to-Join-S-P-MidCap-400-Conns-and-Dril-Quip-to-Join-S-P-SmallCap-600-New-Fox-Continues-in-S-P-500",
+      "bytes": 50761,
+      "sha256": "5045eb4139a37b26cc47f13897c57af57f7555897921ae745454d25b39217ed1"
+    },
+    {
+      "file": "2019-01-31-Brixmor-Property-Group-Set-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-01-31-Brixmor-Property-Group-Set-to-Join-S-P-MidCap-400",
+      "bytes": 45839,
+      "sha256": "5e3498ac060b649d7236c8fd073d95e125e90279be4bf3fc2494be70fd069513"
+    },
+    {
+      "file": "2019-02-05-Covetrus-Set-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-02-05-Covetrus-Set-to-Join-S-P-MidCap-400",
+      "bytes": 45869,
+      "sha256": "abdb83f83162cf893ba04a6842cf9a3bcf59aec14c1d75a1a87a0be227110a0f"
+    },
+    {
+      "file": "2019-02-08-Atmos-Energy-Set-to-Join-S-P-500-Spire-to-Join-S-P-MidCap-400-NorthStar-Realty-Europe-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-02-08-Atmos-Energy-Set-to-Join-S-P-500-Spire-to-Join-S-P-MidCap-400-NorthStar-Realty-Europe-to-Join-S-P-SmallCap-600",
+      "bytes": 50356,
+      "sha256": "ccdd7d9a594006513c46a60543ae633c52affdb264c48d6c69ff212a23430ef2"
+    },
+    {
+      "file": "2019-02-14-Amedisys-Set-to-Join-S-P-MidCap-400-Innovative-Industrial-Properties-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-02-14-Amedisys-Set-to-Join-S-P-MidCap-400-Innovative-Industrial-Properties-to-Join-S-P-SmallCap-600",
+      "bytes": 48005,
+      "sha256": "b57fd543f80760d800c839494f83dc56de8ddf569534c7eb05b69239eabf2946"
+    },
+    {
+      "file": "2019-02-21-Wabtec-Set-to-Join-S-P-500-and-The-Goodyear-Tire-Rubber-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-02-21-Wabtec-Set-to-Join-S-P-500-and-The-Goodyear-Tire-Rubber-to-Join-S-P-MidCap-400",
+      "bytes": 48398,
+      "sha256": "dee288aabb3f6a487ace21e27a0f73c5657b7ad11d7bad5fb30859f353047f03"
+    },
+    {
+      "file": "2019-02-26-Livent-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-02-26-Livent-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45961,
+      "sha256": "ad82982cb90306d1ec67383463c1e707b021a236e34bca49de6ca9e5d2630438"
+    },
+    {
+      "file": "2019-03-01-Washington-Real-Estate-Investment-Trust-and-Cardiovascular-Systems-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-03-01-Washington-Real-Estate-Investment-Trust-and-Cardiovascular-Systems-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 49363,
+      "sha256": "7a7e1c09f06ddb1e33cb6f0129d945f242a7a84e6e7e518bfb276b47e523f1f4"
+    },
+    {
+      "file": "2019-03-08-XPO-Logistics-and-Colfax-Set-to-Join-S-P-MidCap-400-Diamond-Offshore-Drilling-and-Big-Lots-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-03-08-XPO-Logistics-and-Colfax-Set-to-Join-S-P-MidCap-400-Diamond-Offshore-Drilling-and-Big-Lots-to-Join-S-P-SmallCap-600",
+      "bytes": 51164,
+      "sha256": "fcc210188c8b646c992eeb1b83e42ccdf626ed79a580b49dea174f544ef2095a"
+    },
+    {
+      "file": "2019-03-12-Ingevity-Set-to-Join-S-P-MidCap-400-Whiting-Petroleum-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-03-12-Ingevity-Set-to-Join-S-P-MidCap-400-Whiting-Petroleum-to-Join-S-P-SmallCap-600",
+      "bytes": 48167,
+      "sha256": "7430557a570016d6d4217923811dd078604ba2d3d5c85b8e2c97bd26635e46c0"
+    },
+    {
+      "file": "2019-03-14-Fox-Set-to-Join-S-P-500-Adobe-to-Join-S-P-100.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-03-14-Fox-Set-to-Join-S-P-500-Adobe-to-Join-S-P-100",
+      "bytes": 50155,
+      "sha256": "a052fa7003b8f3f84d2f9c39ea6f027a23751c156fdf21b0130d0d2b5b32b17b"
+    },
+    {
+      "file": "2019-03-18-First-Financial-Bankshares-Set-to-Join-S-P-MidCap-400-Ferro-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-03-18-First-Financial-Bankshares-Set-to-Join-S-P-MidCap-400-Ferro-to-Join-S-P-SmallCap-600",
+      "bytes": 47667,
+      "sha256": "37450f83bfe51e6268239da946740ccffb0fe75e2b8fc9fa9ec5eb86bd599f6e"
+    },
+    {
+      "file": "2019-03-26-Dow-Set-to-Join-S-P-500-and-S-P-100-Brighthouse-Financial-and-Trex-Company-to-Join-S-P-MidCap-400-Pitney-Bowes-and-Xenia.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-03-26-Dow-Set-to-Join-S-P-500-and-S-P-100-Brighthouse-Financial-and-Trex-Company-to-Join-S-P-MidCap-400-Pitney-Bowes-and-Xenia-Hotels-Resorts-to-Join-S-P-SmallCap-600",
+      "bytes": 58437,
+      "sha256": "ad08d5f77b8a45fe9566a11630b5905e8394bc113d32b0fc1a92fa1e0a8c6c15"
+    },
+    {
+      "file": "2019-04-04-Semtech-and-PS-Business-Parks-Set-to-Join-S-P-MidCap-400-Century-Communities-and-Boot-Barn-Holdings-to-Join-S-P-SmallCap.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-04-04-Semtech-and-PS-Business-Parks-Set-to-Join-S-P-MidCap-400-Century-Communities-and-Boot-Barn-Holdings-to-Join-S-P-SmallCap-600",
+      "bytes": 51190,
+      "sha256": "b3613d9493fa5218bf9a2a082d95381df2a1d6f8179711113dc1aa13c7e89411"
+    },
+    {
+      "file": "2019-04-12-DMC-Global-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-04-12-DMC-Global-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45654,
+      "sha256": "fbdb134a99296706559faf0bcc6b411bf416a8fa5611d6b2384d942a40f92a27"
+    },
+    {
+      "file": "2019-05-01-EastGroup-Properties-Set-to-Join-S-P-MidCap-400-GMS-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-05-01-EastGroup-Properties-Set-to-Join-S-P-MidCap-400-GMS-to-Join-S-P-SmallCap-600",
+      "bytes": 48072,
+      "sha256": "ebc97883562b046929942f69789f1ff37d325693011b0b84320bcff71a5d54f8"
+    },
+    {
+      "file": "2019-05-20-Kontoor-Brands-and-Arrowhead-Pharmaceuticals-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-05-20-Kontoor-Brands-and-Arrowhead-Pharmaceuticals-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 48000,
+      "sha256": "5b24b75e4c56d82a0abf55b1ffe708dba6b7479be7378a00cb2948f82c641582"
+    },
+    {
+      "file": "2019-05-28-Corteva-Set-to-Join-S-P-500-Fluor-to-Join-S-P-MidCap-400-and-Realogy-and-Bloomin-Brands-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-05-28-Corteva-Set-to-Join-S-P-500-Fluor-to-Join-S-P-MidCap-400-and-Realogy-and-Bloomin-Brands-to-Join-S-P-SmallCap-600",
+      "bytes": 53832,
+      "sha256": "a893d2e97a97ec3e52dd8c644574bc39d576ee77483907af320cfd09418b19c4"
+    },
+    {
+      "file": "2019-06-03-Bemis-Set-to-Join-S-P-500-Mattel-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-06-03-Bemis-Set-to-Join-S-P-500-Mattel-to-Join-S-P-MidCap-400",
+      "bytes": 47573,
+      "sha256": "02f096896e22f43443935bfebfb90986f9e1f92ba0a9b998f2e4dbe48148adcb"
+    },
+    {
+      "file": "2019-06-24-MarketAxess-Holdings-Set-to-Join-S-P-500-Axon-Enterprise-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-06-24-MarketAxess-Holdings-Set-to-Join-S-P-500-Axon-Enterprise-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600",
+      "bytes": 54708,
+      "sha256": "20d46c14522d3aaec57cf8b998f1ab298fbfbce74ae316d3dc5774c1df5d2894"
+    },
+    {
+      "file": "2019-07-01-Spirit-Realty-Capital-Set-to-Join-S-P-MidCap-400-SM-Energy-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-07-01-Spirit-Realty-Capital-Set-to-Join-S-P-MidCap-400-SM-Energy-to-Join-S-P-SmallCap-600",
+      "bytes": 47647,
+      "sha256": "23a82c7bd16253321e94df3f5b011a5a74640369729f63c03dcd4bac0bfaee83"
+    },
+    {
+      "file": "2019-07-09-T-Mobile-US-Set-to-Join-S-P-500.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-07-09-T-Mobile-US-Set-to-Join-S-P-500",
+      "bytes": 45756,
+      "sha256": "341f376605fbe4610348a1253a2a8dc4abc0816c748b16a7fb0b2338e9f4b613"
+    },
+    {
+      "file": "2019-07-23-Genomic-Health-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-07-23-Genomic-Health-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45521,
+      "sha256": "d421b2448bbbaaaa637bf7484069517f664ecc9fcc107a8ee38d59a2a2ff674d"
+    },
+    {
+      "file": "2019-07-25-Tetra-Tech-Set-to-Join-S-P-MidCap-400-Vector-Group-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-07-25-Tetra-Tech-Set-to-Join-S-P-MidCap-400-Vector-Group-to-Join-S-P-SmallCap-600",
+      "bytes": 47827,
+      "sha256": "e0cd12b9f192da2502c19c7a648b265a9c02f326d7b51d9666eaabd991f5c5cc"
+    },
+    {
+      "file": "2019-07-31-RPC-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-07-31-RPC-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45497,
+      "sha256": "ee285112144d997e6d95ca49da6f8dfdc240d67b176992df2b213f3c21c7c89c"
+    },
+    {
+      "file": "2019-08-01-Leidos-Holdings-IDEX-Set-to-Join-S-P-500-Grubhub-Foot-Locker-to-Join-S-P-MidCap-400-National-Beverage-to-Join-S-P-SmallC.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-08-01-Leidos-Holdings-IDEX-Set-to-Join-S-P-500-Grubhub-Foot-Locker-to-Join-S-P-MidCap-400-National-Beverage-to-Join-S-P-SmallCap-600",
+      "bytes": 53511,
+      "sha256": "e9d5fd1a97164035e62cb39b37475baa80adce8a0be2d5e3f4b112f917710eba"
+    },
+    {
+      "file": "2019-08-26-Trinseo-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-08-26-Trinseo-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45407,
+      "sha256": "6f672f8be6bcb0e33f475208e468f5370c2bfadc33c81afeb02a3085f52cd148"
+    },
+    {
+      "file": "2019-08-27-Phoenix-Replaces-Las-Vegas-As-Top-City-in-Annual-Gains-According-to-S-P-CoreLogic-Case-Shiller-Index.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-08-27-Phoenix-Replaces-Las-Vegas-As-Top-City-in-Annual-Gains-According-to-S-P-CoreLogic-Case-Shiller-Index",
+      "bytes": 85349,
+      "sha256": "f27693eb9fe90e2e2357e766acba9c82c199e2508c0990aaf860aed7632d396e"
+    },
+    {
+      "file": "2019-09-06-S-P-Dow-Jones-Indices-Announces-Nine-Companies-Set-to-Join-S-P-MidCap-400-Ten-Companies-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-09-06-S-P-Dow-Jones-Indices-Announces-Nine-Companies-Set-to-Join-S-P-MidCap-400-Ten-Companies-to-Join-S-P-SmallCap-600",
+      "bytes": 65278,
+      "sha256": "106fe5bf7923a45eb8f65969a5705e92773ec158b94cfb556e84200138170961"
+    },
+    {
+      "file": "2019-09-12-Park-Hotels-Resorts-Set-to-Join-S-P-MidCap-400-Inogen-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-09-12-Park-Hotels-Resorts-Set-to-Join-S-P-MidCap-400-Inogen-to-Join-S-P-SmallCap-600",
+      "bytes": 48521,
+      "sha256": "ceb031f988bc44f0b64b31cd63979ebc91236073a451cf550229040e33eb98b2"
+    },
+    {
+      "file": "2019-09-17-CDW-Set-to-Join-S-P-500.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-09-17-CDW-Set-to-Join-S-P-500",
+      "bytes": 45305,
+      "sha256": "7beb28eb8cf3562af712d6d879a29ccb36a444799fd8fa1ead179c214e40e482"
+    },
+    {
+      "file": "2019-09-20-NVR-Set-to-Join-S-P-500-Jefferies-Financial-Group-II-VI-to-Join-S-P-MidCap-400-Callon-Petroleum-PriceSmart-to-Join-S-P-S.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-09-20-NVR-Set-to-Join-S-P-500-Jefferies-Financial-Group-II-VI-to-Join-S-P-MidCap-400-Callon-Petroleum-PriceSmart-to-Join-S-P-SmallCap-600",
+      "bytes": 52452,
+      "sha256": "e648496ed00df43804eb9dad146055a3297609d62d0c201595bd9db6d062cb2c"
+    },
+    {
+      "file": "2019-09-23-Fresh-Del-Monte-Produce-and-Jagged-Peak-Energy-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-09-23-Fresh-Del-Monte-Produce-and-Jagged-Peak-Energy-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 47563,
+      "sha256": "2743e118dce02791598dd528b950f7095ebd5103b599bbffbb62beea1a01b389"
+    },
+    {
+      "file": "2019-09-24-Pacira-BioSciences-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-09-24-Pacira-BioSciences-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45569,
+      "sha256": "992d2f92f452475310a9b042b6eaf332abd4e038f21c9193f0066165082ee33b"
+    },
+    {
+      "file": "2019-09-26-Las-Vegas-Sands-Set-to-Join-S-P-500-Nektar-Therapeutics-to-Join-S-P-MidCap-400-The-Pennant-Group-to-Join-S-P-SmallCap-60.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-09-26-Las-Vegas-Sands-Set-to-Join-S-P-500-Nektar-Therapeutics-to-Join-S-P-MidCap-400-The-Pennant-Group-to-Join-S-P-SmallCap-600",
+      "bytes": 51192,
+      "sha256": "8b0373dea68d549b75056831271dfe5cc42cbc6883352b0248e2d64d512b93d0"
+    },
+    {
+      "file": "2019-10-02-Mercury-Systems-Set-to-Join-S-P-MidCap-400-Cleveland-Cliffs-and-Essential-Properties-Realty-Trust-to-Join-S-P-SmallCap-6.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-10-02-Mercury-Systems-Set-to-Join-S-P-MidCap-400-Cleveland-Cliffs-and-Essential-Properties-Realty-Trust-to-Join-S-P-SmallCap-600",
+      "bytes": 50830,
+      "sha256": "679535267b80465febc2dc12b3073f522be5ff35be8d9e68731dc8824265d025"
+    },
+    {
+      "file": "2019-10-07-Allegiance-Bancshares-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-10-07-Allegiance-Bancshares-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45678,
+      "sha256": "28345386f76f2fe8ec229f45e8de90be7d12950568fb2d1292b3885df1a85710"
+    },
+    {
+      "file": "2019-10-14-SolarEdge-Technologies-Set-to-Join-S-P-MidCap-400-Glu-Mobile-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-10-14-SolarEdge-Technologies-Set-to-Join-S-P-MidCap-400-Glu-Mobile-to-Join-S-P-SmallCap-600",
+      "bytes": 48019,
+      "sha256": "e687abc18a74b820118c7f407d78d5a8242069e6b1a7a9c3e8832be80039fc35"
+    },
+    {
+      "file": "2019-10-22-Hanger-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-10-22-Hanger-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45893,
+      "sha256": "32bba8cc19143a60503e425003be78bb8bc4af66b413c85f49bc002a0ee925cc"
+    },
+    {
+      "file": "2019-10-24-FTI-Consulting-Set-to-Join-S-P-MidCap-400-KKR-Real-Estate-Finance-Trust-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-10-24-FTI-Consulting-Set-to-Join-S-P-MidCap-400-KKR-Real-Estate-Finance-Trust-to-Join-S-P-SmallCap-600",
+      "bytes": 48479,
+      "sha256": "519bc8cbd1cb7ddc051e5e8328d5f5f60b374fb48b6cd17be6b15bc83839ac63"
+    },
+    {
+      "file": "2019-10-28-FGL-Holdings-and-Talos-Energy-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-10-28-FGL-Holdings-and-Talos-Energy-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 46898,
+      "sha256": "53f770f8c20e414d01e32892ae89aba7243d651c961ff2eaabbf2a15570c5b0d"
+    },
+    {
+      "file": "2019-10-30-Ceridian-HCM-Holding-BJs-Wholesale-Club-Holdings-Set-to-Join-S-P-MidCap-400-Oceaneering-International-Covetrus-to-Join-S.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-10-30-Ceridian-HCM-Holding-BJs-Wholesale-Club-Holdings-Set-to-Join-S-P-MidCap-400-Oceaneering-International-Covetrus-to-Join-S-P-SmallCap-600",
+      "bytes": 51333,
+      "sha256": "a4b1c298055df64410e121ac64f22fd9b9ff7e1561b97652810ebd317846f8fe"
+    },
+    {
+      "file": "2019-11-04-Shenandoah-Telecommunications-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-11-04-Shenandoah-Telecommunications-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45945,
+      "sha256": "6a264a1af93f1f47a63bec0b1813a00e7d4fa852c5a65d7d376d2bd6ca138073"
+    },
+    {
+      "file": "2019-11-12-Kinsale-Capital-Group-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-11-12-Kinsale-Capital-Group-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45422,
+      "sha256": "ae901a7b4395983549e2eeb3cad9c643043a87af36d0177b3b3f195efa34a2e6"
+    },
+    {
+      "file": "2019-11-14-RadNet-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-11-14-RadNet-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45607,
+      "sha256": "74220eaecf67c7c81ad963d9c0124fe429abaf3a19f34e9d0098385e46341e8b"
+    },
+    {
+      "file": "2019-11-19-Thermo-Fisher-Scientific-Set-to-Join-S-P-100-ServiceNow-to-Join-S-P-500.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-11-19-Thermo-Fisher-Scientific-Set-to-Join-S-P-100-ServiceNow-to-Join-S-P-500",
+      "bytes": 47568,
+      "sha256": "76640b829927ff5c9993fc84b5dfe432e4d3fa5e98cd8a7b99fd331437527c6a"
+    },
+    {
+      "file": "2019-11-25-Safehold-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-11-25-Safehold-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45269,
+      "sha256": "d39916c721cf560c07eec14f83a80ce5bde3d3e95c25a28cd786242fb1d07e17"
+    },
+    {
+      "file": "2019-11-27-W-R-Berkley-Set-to-Join-S-P-500-RLI-to-Join-S-P-MidCap-400-The-St-Joe-Company-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-11-27-W-R-Berkley-Set-to-Join-S-P-500-RLI-to-Join-S-P-MidCap-400-The-St-Joe-Company-to-Join-S-P-SmallCap-600",
+      "bytes": 50359,
+      "sha256": "7ee2cba307e519de149b752ee4d5eda80b5c2d18ad03174c94332547fb085348"
+    },
+    {
+      "file": "2019-12-02-Old-Dominion-Freight-Line-Set-to-Join-S-P-500-Cabot-Microelectronics-to-Join-S-P-MidCap-400-Ready-Capital-and-Industrial.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-12-02-Old-Dominion-Freight-Line-Set-to-Join-S-P-500-Cabot-Microelectronics-to-Join-S-P-MidCap-400-Ready-Capital-and-Industrial-Logistics-Properties-Trust-to-Join-S-P-SmallCap-600",
+      "bytes": 52628,
+      "sha256": "a2d4cd597c1c7f9156a09ea36691cab6c5a4d8ae59e782f7c6e1e06f947a05e3"
+    },
+    {
+      "file": "2019-12-10-Choice-Hotels-International-Set-to-Join-S-P-MidCap-400-and-Plantronics-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-12-10-Choice-Hotels-International-Set-to-Join-S-P-MidCap-400-and-Plantronics-to-Join-S-P-SmallCap-600",
+      "bytes": 48584,
+      "sha256": "c376f50ff5aa45e2316cf38435c08302200c557addc1fd0d5218e51d7462cd18"
+    },
+    {
+      "file": "2019-12-13-Live-Nation-Entertainment-Zebra-Technologies-STERIS-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-6.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-12-13-Live-Nation-Entertainment-Zebra-Technologies-STERIS-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "bytes": 63177,
+      "sha256": "ff72c1869036e24a88082f7f276e3db9f6e8e2a92f958edc21d96325d387e348"
+    },
+    {
+      "file": "2019-12-17-Columbia-Sportswear-Set-to-Join-S-P-MidCap-400-and-Uniti-Group-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-12-17-Columbia-Sportswear-Set-to-Join-S-P-MidCap-400-and-Uniti-Group-to-Join-S-P-SmallCap-600",
+      "bytes": 48554,
+      "sha256": "45d4ad9e900a1501869cf4997c3d08e90e1ac2a8eef10b17e829563bcca81710"
+    },
+    {
+      "file": "2019-12-26-RH-Set-to-Join-S-P-MidCap-400-and-Foundation-Building-Materials-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-12-26-RH-Set-to-Join-S-P-MidCap-400-and-Foundation-Building-Materials-to-Join-S-P-SmallCap-600",
+      "bytes": 48590,
+      "sha256": "ca78ccba577311ac9a733b3b98e3fcb6630a53a68bc38614818a6b0cacc6d888"
+    },
+    {
+      "file": "2019-12-30-NexPoint-Residential-Trust-and-Meritor-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2019-12-30-NexPoint-Residential-Trust-and-Meritor-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 47785,
+      "sha256": "63fb4ba73814b93b3b76ea52640bf5db0e49b956e358fbdda73b0de04b697bd6"
+    },
+    {
+      "file": "2020-01-06-PC-Connection-and-Dorian-LPG-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-01-06-PC-Connection-and-Dorian-LPG-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 47786,
+      "sha256": "d11d8c106c1cf4d86a10c845018e9196374691abdc2e42ac37a15c5348aeac12"
+    },
+    {
+      "file": "2020-01-21-CIT-Group-Set-to-Join-S-P-MidCap-400-and-Tanger-Factory-Outlet-Centers-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-01-21-CIT-Group-Set-to-Join-S-P-MidCap-400-and-Tanger-Factory-Outlet-Centers-to-Join-S-P-SmallCap-600",
+      "bytes": 48437,
+      "sha256": "657a0d4aaeab8433c2135aa43df9a69c8c7f00ff6352490eb869bb2dca3708af"
+    },
+    {
+      "file": "2020-01-22-Paycom-Software-Set-to-Join-S-P-500.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-01-22-Paycom-Software-Set-to-Join-S-P-500",
+      "bytes": 45563,
+      "sha256": "cd15e224ccbc6bc7c2f92bad939335ef03b2e45b8a365c7cd0fc7c838195c8c4"
+    },
+    {
+      "file": "2020-01-29-Darling-Ingredients-Set-to-Join-S-P-MidCap-400-and-Sunrun-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-01-29-Darling-Ingredients-Set-to-Join-S-P-MidCap-400-and-Sunrun-to-Join-S-P-SmallCap-600",
+      "bytes": 47455,
+      "sha256": "f95506560a39c8b04ca10e1adecae7b4c4c9f0281292e1c209b892977d8567e6"
+    },
+    {
+      "file": "2020-01-31-Taylor-Morrison-Home-Set-to-Join-S-P-MidCap-400-and-Green-Dot-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-01-31-Taylor-Morrison-Home-Set-to-Join-S-P-MidCap-400-and-Green-Dot-to-Join-S-P-SmallCap-600",
+      "bytes": 47544,
+      "sha256": "92a1a75c3178e394ff854a85d2947719e6a11aa940dcbd3b0f46c8f820d12c22"
+    },
+    {
+      "file": "2020-02-04-Investors-Real-Estate-Trust-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-02-04-Investors-Real-Estate-Trust-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45738,
+      "sha256": "0684d6aa387411dc6d36d5f24807d98e56a216af1bc46485a767ffaea04c40a3"
+    },
+    {
+      "file": "2020-02-07-Generac-Holdings-Set-to-Join-S-P-MidCap-400-Alexander-Baldwin-and-Americas-Car-Mart-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-02-07-Generac-Holdings-Set-to-Join-S-P-MidCap-400-Alexander-Baldwin-and-Americas-Car-Mart-to-Join-S-P-SmallCap-600",
+      "bytes": 49945,
+      "sha256": "e5486756e0002610de2d44752e3b9c5ac8908d36c158bfe9d41e6c79d4d23686"
+    },
+    {
+      "file": "2020-02-27-Gardner-Denver-Holdings-Set-to-Join-S-P-500-Cimarex-Energy-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-02-27-Gardner-Denver-Holdings-Set-to-Join-S-P-500-Cimarex-Energy-to-Join-S-P-MidCap-400",
+      "bytes": 48234,
+      "sha256": "fd83b6d66846040b6938b5a76428304e72151614fc2b3e0b448cda60a50601ab"
+    },
+    {
+      "file": "2020-03-09-Glaukos-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-03-09-Glaukos-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45814,
+      "sha256": "8747357a28ae85c8f1c9792c80df61b004697cf14466a78b255340b2e19c827b"
+    },
+    {
+      "file": "2020-03-31-Otis-Worldwide-and-Carrier-Global-Set-to-Join-S-P-500-American-Tower-to-Join-S-P-100-and-Macys-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-03-31-Otis-Worldwide-and-Carrier-Global-Set-to-Join-S-P-500-American-Tower-to-Join-S-P-100-and-Macys-to-Join-S-P-SmallCap-600",
+      "bytes": 51867,
+      "sha256": "0ece4afcceb8a026fa74766c429d2b6b7bfd0d26aa800e12c680f9de9e6a8b6d"
+    },
+    {
+      "file": "2020-04-01-Arconic-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-04-01-Arconic-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45791,
+      "sha256": "65eb86fdb6a273060fad141c950b77ebe621623bd6982de1cd87bf405787e9dd"
+    },
+    {
+      "file": "2020-04-13-LHC-Group-Set-to-Join-S-P-MidCap-400-and-YETI-Holdings-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-04-13-LHC-Group-Set-to-Join-S-P-MidCap-400-and-YETI-Holdings-to-Join-S-P-SmallCap-600",
+      "bytes": 47516,
+      "sha256": "7ab960fddcda99deb107168fc67dcf90cac671812197bec3eebb44181f647b13"
+    },
+    {
+      "file": "2020-04-27-Enphase-Energy-and-Paylocity-Set-to-Join-S-P-MidCap-400-Core-Laboratories-and-Meredith-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-04-27-Enphase-Energy-and-Paylocity-Set-to-Join-S-P-MidCap-400-Core-Laboratories-and-Meredith-to-Join-S-P-SmallCap-600",
+      "bytes": 50496,
+      "sha256": "cac6f828d34c2309502ccf240a574cf6b0d34cc116b6ae3078a0beaae56f1fba"
+    },
+    {
+      "file": "2020-05-06-DexCom-Dominos-Pizza-Set-to-Join-S-P-500-Salesforce-com-to-Join-S-P-100-STORE-Capital-to-Join-S-P-MidCap-400-Capri-Holdi.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-05-06-DexCom-Dominos-Pizza-Set-to-Join-S-P-500-Salesforce-com-to-Join-S-P-100-STORE-Capital-to-Join-S-P-MidCap-400-Capri-Holdings-to-Join-S-P-SmallCap-600",
+      "bytes": 53194,
+      "sha256": "3f5a972fdf5d885b3183a9f2b99ac1daa2f292e1d74e5028f7bd5d9eeb72cc91"
+    },
+    {
+      "file": "2020-05-18-West-Pharmaceutical-Services-Set-to-Join-S-P-500-Physicians-Realty-Trust-to-Join-S-P-MidCap-400-Helmerich-Payne-to-Join-.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-05-18-West-Pharmaceutical-Services-Set-to-Join-S-P-500-Physicians-Realty-Trust-to-Join-S-P-MidCap-400-Helmerich-Payne-to-Join-S-P-SmallCap-600",
+      "bytes": 50381,
+      "sha256": "333ae6cb7bd9faa825d49002841202284c2659f1950d9e2d4d0cbfbff9af0f3b"
+    },
+    {
+      "file": "2020-05-26-Essent-Group-Set-to-Join-S-P-MidCap-400-Coherus-BioSciences-Patterson-UTI-Energy-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-05-26-Essent-Group-Set-to-Join-S-P-MidCap-400-Coherus-BioSciences-Patterson-UTI-Energy-to-Join-S-P-SmallCap-600",
+      "bytes": 49073,
+      "sha256": "15b3f46c122d670cbc8e0c8613959a0723ef92ca978a3dfcfe12ff446895a176"
+    },
+    {
+      "file": "2020-05-27-Hudson-Pacific-Properties-Set-to-Join-S-P-MidCap-400-Diversified-Healthcare-Trust-Palomar-Holdings-Simulations-Plus-to-J.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-05-27-Hudson-Pacific-Properties-Set-to-Join-S-P-MidCap-400-Diversified-Healthcare-Trust-Palomar-Holdings-Simulations-Plus-to-Join-S-P-SmallCap-600",
+      "bytes": 50943,
+      "sha256": "9ce9c525ba62d362b1629dbe0ab1ee9c35db2a4fa1dd252eba05d9e1f50c580d"
+    },
+    {
+      "file": "2020-06-10-Zynex-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-06-10-Zynex-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45453,
+      "sha256": "c4f95b3bb80bc3eec1505e4888eaf9ef99b03d7b1768c68b6a745825455fee6f"
+    },
+    {
+      "file": "2020-06-12-S-P-Dow-Jones-Indices-Announces-Tyler-Technologies-Bio-Rad-Laboratories-and-Teledyne-Technologies-Set-to-Join-S-P-500-Ot.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-06-12-S-P-Dow-Jones-Indices-Announces-Tyler-Technologies-Bio-Rad-Laboratories-and-Teledyne-Technologies-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "bytes": 69898,
+      "sha256": "e3c69bd6c6d2533680f22da95f0924ef784335678d27fc6af032c5a2d99a76b9"
+    },
+    {
+      "file": "2020-06-17-Independent-Bank-Group-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-06-17-Independent-Bank-Group-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45580,
+      "sha256": "96d8aa615c43daa65d4241d78eb33decfd0a9640599e744bd2fd8a86bc519992"
+    },
+    {
+      "file": "2020-06-22-Grocery-Outlet-Holding-Set-to-Join-S-P-MidCap-400-Brinker-International-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-06-22-Grocery-Outlet-Holding-Set-to-Join-S-P-MidCap-400-Brinker-International-to-Join-S-P-SmallCap-600",
+      "bytes": 47785,
+      "sha256": "622f98ee99f7aba178207c2df144242c5bb2abe434cfdb4959b9b95f08a31e77"
+    },
+    {
+      "file": "2020-06-24-TopBuild-Set-to-Join-S-P-MidCap-400-Retail-Properties-of-America-and-Brandywine-Realty-Trust-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-06-24-TopBuild-Set-to-Join-S-P-MidCap-400-Retail-Properties-of-America-and-Brandywine-Realty-Trust-to-Join-S-P-SmallCap-600",
+      "bytes": 49838,
+      "sha256": "c04785f1cef93582aa5dcfdf42a7e621436511361c70bba45860b1a0fad176f6"
+    },
+    {
+      "file": "2020-06-25-SITE-Centers-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-06-25-SITE-Centers-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45623,
+      "sha256": "a6f29afc5555ac6dabe73f45f1348ca13ee93c133c8dc68d5f810483d209184b"
+    },
+    {
+      "file": "2020-07-20-Emergent-BioSolutions-Set-to-Join-S-P-MidCap-400-First-Hawaiian-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-07-20-Emergent-BioSolutions-Set-to-Join-S-P-MidCap-400-First-Hawaiian-to-Join-S-P-SmallCap-600",
+      "bytes": 47870,
+      "sha256": "7290f2c0246dc94d3706dfe911d53b587479abd3328f7dcb5f9cb049ff6e22f8"
+    },
+    {
+      "file": "2020-07-28-Sunrun-IAA-Rexford-Industrial-Realty-Set-to-Join-S-P-MidCap-400-Bancfirst-Deluxe-Carpenter-Technology-to-Join-S-P-SmallC.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-07-28-Sunrun-IAA-Rexford-Industrial-Realty-Set-to-Join-S-P-MidCap-400-Bancfirst-Deluxe-Carpenter-Technology-to-Join-S-P-SmallCap-600",
+      "bytes": 53517,
+      "sha256": "c8fb812d4a51df424a5e9d654bd234819fdb2170049128124608b361f575742e"
+    },
+    {
+      "file": "2020-07-29-Park-National-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-07-29-Park-National-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45623,
+      "sha256": "c0313153adf09bcc14fa453db3efbbe3845f7a6e904291cd9c86eb2642f0eb46"
+    },
+    {
+      "file": "2020-08-11-Builders-FirstSource-Set-to-Join-S-P-MidCap-400-FB-Financial-CoreCivic-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-08-11-Builders-FirstSource-Set-to-Join-S-P-MidCap-400-FB-Financial-CoreCivic-to-Join-S-P-SmallCap-600",
+      "bytes": 49010,
+      "sha256": "0cde14f62a4e0902544b138f671d42fe70deece479e7c4b95b57f07191505ceb"
+    },
+    {
+      "file": "2020-08-25-Lithia-Motors-Set-to-Join-S-P-MidCap-400-BankUnited-Trupanion-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-08-25-Lithia-Motors-Set-to-Join-S-P-MidCap-400-BankUnited-Trupanion-to-Join-S-P-SmallCap-600",
+      "bytes": 49729,
+      "sha256": "7cd3d730b25d2aa9776cd75846e729999046e9d784ccb3350a0063d1154fc344"
+    },
+    {
+      "file": "2020-09-04-Etsy-Teradyne-and-Catalent-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-09-04-Etsy-Teradyne-and-Catalent-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "bytes": 63784,
+      "sha256": "b5a62b9b7e5f281515aeb2fc5efeed58791a3fe5c19a09342b6f5441eeb28a86"
+    },
+    {
+      "file": "2020-09-21-Fulgent-Genetics-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-09-21-Fulgent-Genetics-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 46121,
+      "sha256": "595f68a0431261e7485da932eebe70b022629a5e4c25ab51a992b841e3c7878c"
+    },
+    {
+      "file": "2020-09-25-Chesapeake-Utilities-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-09-25-Chesapeake-Utilities-to-Join-S-P-SmallCap-600",
+      "bytes": 45834,
+      "sha256": "a07c8b1ffc0a28cc6d95ac590c22d0bc0bf7369bc7247013c6873674f57797ad"
+    },
+    {
+      "file": "2020-09-30-SailPoint-Technologies-Holdings-Set-to-Join-S-P-MidCap-400-Sally-Beauty-Holdings-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-09-30-SailPoint-Technologies-Holdings-Set-to-Join-S-P-MidCap-400-Sally-Beauty-Holdings-to-Join-S-P-SmallCap-600",
+      "bytes": 47846,
+      "sha256": "8fb90f095e5a55caaaf7dccb822ce38486159e646669e1db1b7f44404410d267"
+    },
+    {
+      "file": "2020-10-01-Pool-Set-to-Join-S-P-500-Neogen-Simpson-Manufacturing-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-10-01-Pool-Set-to-Join-S-P-500-Neogen-Simpson-Manufacturing-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600",
+      "bytes": 54617,
+      "sha256": "1de08b9e6061da8510d06e1a6afa1a145256fdaa0e45f314f164236412de0abb"
+    },
+    {
+      "file": "2020-10-05-Vontier-Set-to-Join-S-P-500.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-10-05-Vontier-Set-to-Join-S-P-500",
+      "bytes": 45878,
+      "sha256": "a1991bae022ee20e954198f462a633ffc891991572c6ce76d99e5cc57d9b0e69"
+    },
+    {
+      "file": "2020-11-05-MGIC-Investment-Halozyme-Therapeutics-Set-to-Join-S-P-MidCap-400-First-Bancorp-The-Geo-Group-Mednax-to-Join-S-P-SmallCap.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-11-05-MGIC-Investment-Halozyme-Therapeutics-Set-to-Join-S-P-MidCap-400-First-Bancorp-The-Geo-Group-Mednax-to-Join-S-P-SmallCap-600",
+      "bytes": 51463,
+      "sha256": "e992e41f6b06a047c047392865bafc09dfc4137337f7c3d37627339a053f65ec"
+    },
+    {
+      "file": "2020-11-16-Tesla-Set-to-Join-S-P-500.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-11-16-Tesla-Set-to-Join-S-P-500",
+      "bytes": 45026,
+      "sha256": "b955e807677f1bf6cab78ef930c7358f03ce41f34ac361af4e69192cdfd5df05"
+    },
+    {
+      "file": "2020-11-25-Concentrix-Set-to-Join-S-P-MidCap-400-AMC-Networks-The-Aarons-Company-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-11-25-Concentrix-Set-to-Join-S-P-MidCap-400-AMC-Networks-The-Aarons-Company-to-Join-S-P-SmallCap-600",
+      "bytes": 51249,
+      "sha256": "82375d0f3be4129bb2b11a31c81631ec8a1d16914e1c20eb4718440c160eb16d"
+    },
+    {
+      "file": "2020-11-30-S-P-Dow-Jones-Indices-Announces-Implementation-of-Teslas-Addition-to-S-P-500.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-11-30-S-P-Dow-Jones-Indices-Announces-Implementation-of-Teslas-Addition-to-S-P-500",
+      "bytes": 43860,
+      "sha256": "af94bfb4706cd0ac907b14dc0a543ded0f1ed24fc58d943d12c8ef0ddc292c48"
+    },
+    {
+      "file": "2020-12-11-Tesla-Set-to-Join-S-P-500-100-Apartment-Income-REIT-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-12-11-Tesla-Set-to-Join-S-P-500-100-Apartment-Income-REIT-to-Join-S-P-MidCap-400",
+      "bytes": 49745,
+      "sha256": "19bd24600cb7467edd7abe41caf04e072a1de0fbcb3924c0cd7fb97c38a75fe1"
+    },
+    {
+      "file": "2020-12-21-Kinsale-Capital-Group-Set-to-Join-S-P-MidCap-400-The-Simply-Good-Foods-Company-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-12-21-Kinsale-Capital-Group-Set-to-Join-S-P-MidCap-400-The-Simply-Good-Foods-Company-to-Join-S-P-SmallCap-600",
+      "bytes": 47981,
+      "sha256": "6058b8bf18e06c56aa57379c4001d8b0caaceea3bd038c2b1176dbe5e8e237bf"
+    },
+    {
+      "file": "2020-12-30-Enphase-Energy-Set-to-Join-S-P-500-Capri-Holdings-Brooks-Automation-to-Join-S-P-MidCap-400-Celsius-Holdings-e-l-f-Beauty.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2020-12-30-Enphase-Energy-Set-to-Join-S-P-500-Capri-Holdings-Brooks-Automation-to-Join-S-P-MidCap-400-Celsius-Holdings-e-l-f-Beauty-to-Join-S-P-SmallCap-600",
+      "bytes": 51780,
+      "sha256": "d5f7c0b684c51fd1f3cd0c87c90a20d795462c273445e263c6a1e49946478e84"
+    },
+    {
+      "file": "2021-01-15-Trimble-Set-to-Join-S-P-500-YETI-Holdings-to-Join-S-P-MidCap-400-Hilltop-Holdings-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-01-15-Trimble-Set-to-Join-S-P-500-YETI-Holdings-to-Join-S-P-MidCap-400-Hilltop-Holdings-to-Join-S-P-SmallCap-600",
+      "bytes": 49301,
+      "sha256": "dce9254c6561892b8fa5a32fec4b2b6398380ba8519252b29f275c8be0900cbf"
+    },
+    {
+      "file": "2021-01-25-Staar-Surgical-Set-to-Join-S-P-MidCap-400-Prestige-Consumer-Healthcare-Bridge-Bancorp-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-01-25-Staar-Surgical-Set-to-Join-S-P-MidCap-400-Prestige-Consumer-Healthcare-Bridge-Bancorp-to-Join-S-P-SmallCap-600",
+      "bytes": 49961,
+      "sha256": "511f1e156f2d7d7456673689d131c1c150729f10218722f13b710868dab12c5b"
+    },
+    {
+      "file": "2021-02-02-Investors-Bancorp-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-02-02-Investors-Bancorp-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45642,
+      "sha256": "6423d7e886582b047a8124e8404f2edbd980f086a0a775065c8b13b50f51ac96"
+    },
+    {
+      "file": "2021-02-08-Monolithic-Power-Systems-Set-to-Join-S-P-500-Iridium-Communications-to-Join-S-P-MidCap-400-Collegium-Pharmaceutical-to-J.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-02-08-Monolithic-Power-Systems-Set-to-Join-S-P-500-Iridium-Communications-to-Join-S-P-MidCap-400-Collegium-Pharmaceutical-to-Join-S-P-SmallCap-600",
+      "bytes": 50408,
+      "sha256": "73446b599c378cc0f99c2be7a2cf22025958dc3ea109f46ba963f7a5797bb615"
+    },
+    {
+      "file": "2021-02-10-Amkor-Technology-Set-to-Join-S-P-MidCap-400-HNI-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-02-10-Amkor-Technology-Set-to-Join-S-P-MidCap-400-HNI-to-Join-S-P-SmallCap-600",
+      "bytes": 47113,
+      "sha256": "9ffc3dc68f65b0b889ed666058342cf388d7c3cff03b825c7030537925ac17a4"
+    },
+    {
+      "file": "2021-02-23-Cleveland-Cliffs-Set-to-Join-S-P-MidCap-400-WSFS-Financial-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-02-23-Cleveland-Cliffs-Set-to-Join-S-P-MidCap-400-WSFS-Financial-to-Join-S-P-SmallCap-600",
+      "bytes": 47135,
+      "sha256": "1ad31889cbe687e81154a6a292ddee92a690b6e3ecef2f091cfa9a928acea9ae"
+    },
+    {
+      "file": "2021-03-12-NXP-Semiconductors-Penn-National-Gaming-Generac-Holdings-and-Caesars-Entertainment-Set-to-Join-S-P-500-Others-to-Join-S-.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-03-12-NXP-Semiconductors-Penn-National-Gaming-Generac-Holdings-and-Caesars-Entertainment-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-S-P-SmallCap-600-and-S-P-100",
+      "bytes": 59152,
+      "sha256": "564024a000767eef67dca5244ddbd8e5206b2769aed81f674e3857cd5826f723"
+    },
+    {
+      "file": "2021-03-17-Vericel-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-03-17-Vericel-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45481,
+      "sha256": "028ddac2f3c5ae72ee594392478cd78e38cb63a2713b035158807e97791b7a20"
+    },
+    {
+      "file": "2021-03-24-Neurocrine-Biosciences-Set-to-Join-S-P-MidCap-400-O-I-Glass-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-03-24-Neurocrine-Biosciences-Set-to-Join-S-P-MidCap-400-O-I-Glass-to-Join-S-P-SmallCap-600",
+      "bytes": 47134,
+      "sha256": "7dd10da42af13d876cb14a4e40013d567b7f1be2ed7f2abdd039a68425fb9f1e"
+    },
+    {
+      "file": "2021-04-05-Cara-Therapeutics-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-04-05-Cara-Therapeutics-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45461,
+      "sha256": "f1c416e72e6846aae60dfd3d6bc9c98da4d75cee5d9632a56cab30a961d2af73"
+    },
+    {
+      "file": "2021-04-06-Envista-Holdings-Set-to-Join-S-P-MidCap-400-InterDigital-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-04-06-Envista-Holdings-Set-to-Join-S-P-MidCap-400-InterDigital-to-Join-S-P-SmallCap-600",
+      "bytes": 47191,
+      "sha256": "56c5bb1f7a7162a100dd9a57986072270b9b6b80da2980f647531b7e2ccd2b6e"
+    },
+    {
+      "file": "2021-04-12-B-Riley-Financial-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-04-12-B-Riley-Financial-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45772,
+      "sha256": "852c591793e39b0eace23a83dd13c416935e66cf7f5bfb87283ed9555317c90e"
+    },
+    {
+      "file": "2021-04-15-PTC-Set-to-Join-S-P-500-Lattice-Semiconductor-Progyny-to-Join-S-P-MidCap-400-Domtar-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-04-15-PTC-Set-to-Join-S-P-500-Lattice-Semiconductor-Progyny-to-Join-S-P-MidCap-400-Domtar-to-Join-S-P-SmallCap-600",
+      "bytes": 50015,
+      "sha256": "b6a777f6aac945a2a5929921e2a9cbbd0ae7ffe15a579cd7d7d5fed532358092"
+    },
+    {
+      "file": "2021-04-27-Genpact-Set-to-Join-S-P-MidCap-400-Unitil-Genworth-Financial-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-04-27-Genpact-Set-to-Join-S-P-MidCap-400-Unitil-Genworth-Financial-to-Join-S-P-SmallCap-600",
+      "bytes": 49577,
+      "sha256": "a23f59423ca2ed9342d049773b09315575d826a39df595dbf011064a6b899f29"
+    },
+    {
+      "file": "2021-05-03-R1-RCM-Set-to-Join-S-P-MidCap-400-Bancorp-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-05-03-R1-RCM-Set-to-Join-S-P-MidCap-400-Bancorp-to-Join-S-P-SmallCap-600",
+      "bytes": 46866,
+      "sha256": "442a7acf02a139c1245f15b981a45bdd731e4df6638039c5d4165a1f2c1c543c"
+    },
+    {
+      "file": "2021-05-10-Charles-River-Laboratories-International-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-05-10-Charles-River-Laboratories-International-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "bytes": 52818,
+      "sha256": "2ded7da501f1f97044540850a5c2db03384b5c0b2ab7a128c5e2a1639cefcc86"
+    },
+    {
+      "file": "2021-05-24-The-Joint-Corp-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-05-24-The-Joint-Corp-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45649,
+      "sha256": "e1343ea4b9e90c01d59900e4bea5101c67615912169433608139682a73d52dfa"
+    },
+    {
+      "file": "2021-05-26-Crocs-Set-to-Join-S-P-MidCap-400-and-Organogenesis-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-05-26-Crocs-Set-to-Join-S-P-MidCap-400-and-Organogenesis-to-Join-S-P-SmallCap-600",
+      "bytes": 47428,
+      "sha256": "3134e0721abe972a40278860c9b2522aa0b07e6669feb9a4f234b08266189191"
+    },
+    {
+      "file": "2021-05-27-Organon-Set-to-Join-S-P-500-HollyFrontier-to-Join-S-P-MidCap-400-Service-Properties-Trust-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-05-27-Organon-Set-to-Join-S-P-500-HollyFrontier-to-Join-S-P-MidCap-400-Service-Properties-Trust-to-Join-S-P-SmallCap-600",
+      "bytes": 49101,
+      "sha256": "92626a489d0b712c430e651f2c5839da107040def42693d64a07f64cf7422647"
+    },
+    {
+      "file": "2021-06-03-Targa-Resources-Envestnet-Set-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-06-03-Targa-Resources-Envestnet-Set-to-Join-S-P-MidCap-400",
+      "bytes": 46905,
+      "sha256": "a36e36b14b983fb4aeabf1e44629def4fa26e4ebdf17135158bf4267e72f9938"
+    },
+    {
+      "file": "2021-06-07-SelectQuote-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-06-07-SelectQuote-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45721,
+      "sha256": "b4cd0d7813e69377f2404aced64d36d15a10b289735d35546dcdd4786d8ca8b4"
+    },
+    {
+      "file": "2021-06-10-Callaway-Golf-Set-to-Join-S-P-MidCap-400-Apollo-Medical-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-06-10-Callaway-Golf-Set-to-Join-S-P-MidCap-400-Apollo-Medical-to-Join-S-P-SmallCap-600",
+      "bytes": 47204,
+      "sha256": "2760590c0bf87485ea9d428c030b94fd5fcb65285806e5da416f512b22873145"
+    },
+    {
+      "file": "2021-06-16-Two-Harbors-Investment-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-06-16-Two-Harbors-Investment-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45782,
+      "sha256": "eb25644c01608581c2e2fbf4cfb730270be9f6dcdf7223f7a18ea245221ac640"
+    },
+    {
+      "file": "2021-06-28-DT-Midstream-Set-to-Join-S-P-MidCap-400.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-06-28-DT-Midstream-Set-to-Join-S-P-MidCap-400",
+      "bytes": 45701,
+      "sha256": "9fddb394f28a3487e7601f83ef321fdff57653e4a00a96613dc21e7867751a56"
+    },
+    {
+      "file": "2021-07-01-Cerence-Set-to-Join-S-P-MidCap-400-Adtalem-Global-Education-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-07-01-Cerence-Set-to-Join-S-P-MidCap-400-Adtalem-Global-Education-to-Join-S-P-SmallCap-600",
+      "bytes": 47860,
+      "sha256": "2f630ca2ba07e19dee62f172e7a2fbb5a229bfcf11636c544cbb5181f9d9703d"
+    },
+    {
+      "file": "2021-07-12-Middlesex-Water-Set-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-07-12-Middlesex-Water-Set-to-Join-S-P-SmallCap-600",
+      "bytes": 45532,
+      "sha256": "eb21608b08ab9acc5203919c375f05bf88b99c2ab4f3313b17d4cd022102352f"
+    },
+    {
+      "file": "2021-07-15-Moderna-Set-to-Join-S-P-500.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-07-15-Moderna-Set-to-Join-S-P-500",
+      "bytes": 45772,
+      "sha256": "9624705db6f9f88cfd63ae66fc30568b40a95dc5358d876bcab9434fb84145f5"
+    },
+    {
+      "file": "2021-07-27-GXO-Logistics,-Victorias-Secret-GameStop-Set-to-Join-S-P-MidCap-400-Strategic-Education,-World-Fuel-Services-Lakeland-Fi.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-07-27-GXO-Logistics,-Victorias-Secret-GameStop-Set-to-Join-S-P-MidCap-400-Strategic-Education,-World-Fuel-Services-Lakeland-Financial-to-Join-S-P-SmallCap-600",
+      "bytes": 55633,
+      "sha256": "b616e7debe377abc4b2cc8e14c95cfb81e7c38d7764d6d440e801cc343edb69b"
+    },
+    {
+      "file": "2021-08-24-Bio-Techne-Set-to-Join-S-P-500-Saia,-Mimecast-Option-Care-Health-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-08-24-Bio-Techne-Set-to-Join-S-P-500-Saia,-Mimecast-Option-Care-Health-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600",
+      "bytes": 54967,
+      "sha256": "93eebe049e62263cdfe21ef8d7addf270c1c285cd1c2a781a2806832a0ea9de6"
+    },
+    {
+      "file": "2021-08-30-Performance-Food-Group-Digital-Turbine-Set-to-Join-S-P-MidCap-400-TreeHouse-Foods-Ligand-Pharmaceuticals-to-Join-S-P-Sma.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2021-08-30-Performance-Food-Group-Digital-Turbine-Set-to-Join-S-P-MidCap-400-TreeHouse-Foods-Ligand-Pharmaceuticals-to-Join-S-P-SmallCap-600",
+      "bytes": 54966,
+      "sha256": "580cacfd7080717a3ecf2af9a51f6efc0ce745542cc9b181df08b800d87e5450"
+    }
+  ]
+}

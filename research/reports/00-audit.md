@@ -179,7 +179,8 @@ A correction to carry: three level figures for today's S&P 400 list were wrong
 in the stage files, because SharkNinja (SN) and Talen (TLN) carry another
 company's price bars before they listed. The average stock returned +3.23% per
 91 days, not +4.69%. The stage files were left as they were; the corrected
-figures are recorded in `research/CHANGELOG.md` and `research/LOG.md` only.
+figures are recorded in `research/archive/CHANGELOG-archive.md` and
+`research/archive/LOG-archive.md` only.
 **No result file holds them.** No true-member set and no IC is affected.
 
 **S&P 400 data quality.** Its change log starts in January 2012 and all 628
@@ -491,7 +492,8 @@ Seven names had wrong or incomplete cached price rows in production.
 - The file's list of cliffs with no match in the fresh pull also holds BIIB
   (4 Nov 2020) and CCL (9 Nov 2020). Both dates fall before the fresh pull
   begins (10 Nov 2020), so the file cannot say whether they are faults.
-  LOG.md does not count them as faults, and neither does this report.
+  The log (`research/archive/LOG-archive.md`) does not count them as faults,
+  and neither does this report.
 
 The effect on the validation IC was under 0.001. The effect on those names'
 own scores was large (the biggest single change was 27.2 points). The rows
@@ -987,7 +989,7 @@ been computed for it.**
 
 **Approved by Tane on 3 Dec 2026,** with the 90% gate as written and two
 additions. They are marked "added at approval" below, and logged in
-`research/CHANGELOG.md`.
+`research/archive/CHANGELOG-archive.md`.
 
 **Status of the period: it may have been seen.**
 PROGRAM.md says the 2016-2021 holdout "has been looked at twice". The search
@@ -1057,7 +1059,8 @@ So the test is registered like this:
    and the missing ones are not a random sample (Section 3.4).
 2. The S&P 400 change log, read back to 2016, leaves 25 unresolved rows (420
    names instead of 400). It needs more alias work
-   (`research/LOG.md`, Step 3; no result file holds this count).
+   (`research/archive/LOG-archive.md`, Step 3; no result file holds this
+   count).
 3. Alpaca's history starts on 4 Jan 2016 (measured 3 Dec, Section 3.5). So
    there is no price for the planned first date, 31 Dec 2015, and no 12-month
    momentum score before about January 2017. The comparability check's
@@ -1188,7 +1191,7 @@ before any paid source is used.
 | Golden cross is "level with SPY" | True only because its account is the SPY harness's. It has never placed an order of its own | `bot_live_audit.json` |
 | "Each trades its own $10k Alpaca paper account" | Four do. Golden cross and the SPY harness open the same account | `bot_audit.md` |
 | "All five trail SPY (-3.8%) ... creator at -17.1%" | Figures for an earlier day. On 1 Dec: SPY -3.41% with dividends, creator -14.46%. A figure needs its date | `bot_live_audit.json` |
-| "1,674 tests" | pytest collects 1,699 outside `tests/research` on this branch. `main` has 24 more since the page-view counter | `feature_usage_audit.md`; `research/HANDOFF.md` for the 24 (no result file) |
+| "1,674 tests" | pytest collects 1,699 outside `tests/research` on this branch. `main` has 24 more since the page-view counter | `feature_usage_audit.md`; `research/archive/HANDOFF-archive.md` ("Phase 0 hand-over") for the 24 (no result file) |
 | Usable filings "from about 2010" | For the existing score, 59% of names have all three fundamental factors in 2016 | `step4_panel_tests.json`, X1 |
 | Mid caps "did not replicate" | Reproduced as stored (+0.015, t 0.72). The cause was the universe, not the market | `gate2b_sp400.json`; `step4_panel_tests.json`, M1 |
 | "Valuation alone clears its stricter bar (t = 3.12)" | Reproduced as stored. t 1.05 once both errors are fixed | `gate2a.json`; `s1_split_test.json` |
@@ -1200,7 +1203,8 @@ t = 3.12 (`gate2a.json`); Sharpe error about +-2.0 (`bot_live_audit.json`:
 
 Two lines in `CLAUDE.md` are also out of date. It says 1,687 tests. And it
 says `.env`'s `DATABASE_URL` is local SQLite: on this PC it is a Postgres
-address (`research/LOG.md`, Step 0; no result file). That one matters for
+address (`research/archive/LOG-archive.md`, Step 0; no result file). That one
+matters for
 safety, because `scripts/check_fills.py` creates tables on whatever it is
 pointed at.
 
@@ -1368,8 +1372,10 @@ Stated here, not fixed quietly.
     them alone: the 254-name pull and the two later source tests have
     scripts, and the production price rows were corrected and re-checked by
     `gate2b_fresh_rebuild.py`.
-- Numbers that exist only in `LOG.md`, `CHANGELOG.md` or `HANDOFF.md`, in no
-  result file: the corrected S&P 400 level returns (Section 3.2); the 25
+- Numbers that exist only in the log, the changelog or the hand-over of
+  Phase 0 (now `research/archive/LOG-archive.md`, `CHANGELOG-archive.md` and
+  `HANDOFF-archive.md`), in no result file: the corrected S&P 400 level
+  returns (Section 3.2); the 25
   unresolved S&P 400 rows back to 2016 (Section 8); the test counts on `main`
   (Section 10); the `.env` finding (Section 10).
 - Rows in and rows out are reported per result file, not repeated for every

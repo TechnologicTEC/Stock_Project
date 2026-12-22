@@ -1,0 +1,134 @@
+{
+  "run": {
+    "repo_commit": "496f6329d9dd22cb257dc114c808e248b24a1ecc",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "passages gathered for the lead to read; nothing is decided here",
+  "sec_calls_counted_beforehand": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 3,
+    "exact": true
+  },
+  "sec_calls_made": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 3
+  },
+  "calls_made_are_the_calls_counted": true,
+  "rows": [
+    {
+      "key": "CCE",
+      "company": "0001491675",
+      "company_name": "COCA-COLA EUROPEAN PARTNERS US, LLC",
+      "for": "the day of the pass (2016-05-31)",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2016-06-01",
+          "accession": "0001193125-16-610069",
+          "items": "1.01,2.01,3.01,3.03,5.01,5.02,5.03,9.01",
+          "chars": 11390,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 0,
+            "one share": 0,
+            "converted into": 2,
+            "exchange ratio": 0,
+            "closing price": 0,
+            "high": 0,
+            "low": 3,
+            "delist": 2
+          },
+          "sentences_found": {
+            "trading": 2,
+            "shares": 2,
+            "price": 0
+          },
+          "sentences": {
+            "trading": [
+              "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard;",
+              "The NYSE has filed a Notification of Removal from Listing and/or Registration on Form 25 to delist CCE Common Stock and terminate the registration of such shares under Section 12(b) of the Exchange Act of 1934, as amended (the \u201c Exchange Act \u201d)."
+            ],
+            "shares": [
+              "At the Effective Time, each outstanding share of common stock, par value $1.00, of CCE (\u201c CCE Common Stock \u201d) that was outstanding immediately prior to the effective time of the Merger, other than shares of CCE Common Stock that are (i) owned by Red, Olive Holdco, Olive, Orange or any of their subsidiaries, (ii) held as treasury stock or (iii) owned by stockholders who have made and not withdrawn, or otherwise lost their rights to, a demand for appraisal rights pursuant to Section 262 of the Delaware General Corporation Law (collectively, the \u201c Excluded Shares \u201d), was converted into the right ",
+              "As a result of the Merger, each share of CCE Common Stock was cancelled and converted into the right to receive Merger Consideration."
+            ],
+            "price": []
+          },
+          "price_windows": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2016-05-25",
+          "accession": "0001193125-16-601566",
+          "items": "7.01,9.01",
+          "chars": 10363,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 0,
+            "one share": 0,
+            "converted into": 0,
+            "exchange ratio": 0,
+            "closing price": 0,
+            "high": 0,
+            "low": 3,
+            "delist": 0
+          },
+          "sentences_found": {
+            "trading": 0,
+            "shares": 0,
+            "price": 0
+          },
+          "sentences": {
+            "trading": [],
+            "shares": [],
+            "price": []
+          },
+          "price_windows": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2016-05-24",
+          "accession": "0001491675-16-000082",
+          "items": "5.07",
+          "chars": 2738,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 0,
+            "one share": 0,
+            "converted into": 0,
+            "exchange ratio": 0,
+            "closing price": 0,
+            "high": 0,
+            "low": 3,
+            "delist": 0
+          },
+          "sentences_found": {
+            "trading": 0,
+            "shares": 0,
+            "price": 0
+          },
+          "sentences": {
+            "trading": [],
+            "shares": [],
+            "price": []
+          },
+          "price_windows": []
+        }
+      ]
+    }
+  ]
+}

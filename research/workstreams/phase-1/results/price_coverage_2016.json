@@ -1,0 +1,1279 @@
+{
+  "run": {
+    "repo_commit": "b1447a6d839c1eb9249ccced0b169c0da0d5f484",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "names": 1184,
+  "files_by_series": {
+    "raw": 1178,
+    "split": 1178,
+    "all": 1178
+  },
+  "names_with_traded_bars": 1178,
+  "names_without": {
+    "ACE": "no price file",
+    "DISCK": "no price file",
+    "FOX": "no price file",
+    "GOOG": "no price file",
+    "NWS": "no price file",
+    "UA": "no price file"
+  },
+  "not_one_series": [],
+  "rulings_applied": [
+    "BMS",
+    "DPS",
+    "DWDP",
+    "FOXA",
+    "GRUB",
+    "HR@2022-07-21",
+    "KLXI",
+    "PAY",
+    "VAL",
+    "YHOO"
+  ],
+  "no_traded_bar": [],
+  "names_built_from_pieces": [
+    "AA",
+    "APTV",
+    "ASH",
+    "BBWI",
+    "BMS",
+    "CXT",
+    "DD",
+    "DHC",
+    "FTI",
+    "JHG",
+    "LIN",
+    "PRG",
+    "Q",
+    "SKYD",
+    "SNDK",
+    "SVC",
+    "TCF",
+    "TFCFA",
+    "TLN",
+    "UAA",
+    "VAL",
+    "VTRS",
+    "WLY",
+    "XL"
+  ],
+  "gap_rule": "a name is gone at its last bar before a gap of more than 30 days; later bars stand alone",
+  "names_gone_at_a_gap_before_2021_09": {
+    "CHK": [
+      {
+        "last_bar": "2020-06-26",
+        "why": "a gap of 229 days with no traded bar, to 2021-02-10"
+      }
+    ],
+    "CRC": [
+      {
+        "last_bar": "2020-07-15",
+        "why": "a gap of 105 days with no traded bar, to 2020-10-28"
+      }
+    ],
+    "DO": [
+      {
+        "last_bar": "2020-04-24",
+        "why": "a gap of 705 days with no traded bar, to 2022-03-30"
+      }
+    ],
+    "DOW": [
+      {
+        "last_bar": "2017-08-31",
+        "why": "a gap of 579 days with no traded bar, to 2019-04-02"
+      }
+    ],
+    "EXE": [
+      {
+        "last_bar": "2020-06-26",
+        "why": "a gap of 229 days with no traded bar, to 2021-02-10"
+      }
+    ],
+    "GPOR": [
+      {
+        "last_bar": "2020-11-25",
+        "why": "a gap of 174 days with no traded bar, to 2021-05-18"
+      }
+    ],
+    "MNK": [
+      {
+        "last_bar": "2020-10-09",
+        "why": "a gap of 748 days with no traded bar, to 2022-10-27"
+      }
+    ],
+    "NE": [
+      {
+        "last_bar": "2020-07-30",
+        "why": "a gap of 314 days with no traded bar, to 2021-06-09"
+      }
+    ],
+    "OAS": [
+      {
+        "last_bar": "2020-10-09",
+        "why": "a gap of 42 days with no traded bar, to 2020-11-20"
+      }
+    ],
+    "SNDK": [
+      {
+        "last_bar": "2016-05-11",
+        "why": "a gap of 3200 days with no traded bar, to 2025-02-13"
+      }
+    ],
+    "SPN": [
+      {
+        "last_bar": "2019-09-26",
+        "why": "a gap of 91 days with no traded bar, to 2019-12-26"
+      }
+    ],
+    "TLN": [
+      {
+        "last_bar": "2016-12-05",
+        "why": "a gap of 2774 days with no traded bar, to 2024-07-10"
+      }
+    ],
+    "VAL": [
+      {
+        "last_bar": "2020-08-14",
+        "why": "a gap of 262 days with no traded bar, to 2021-05-03"
+      }
+    ]
+  },
+  "joins_shown_to_be_the_same_shares": {
+    "APTV": [
+      {
+        "last_bar": "2017-11-16",
+        "why": "the link to the next piece: exact"
+      }
+    ],
+    "BMS": [
+      {
+        "last_bar": "2019-05-14",
+        "why": "the link to the next piece: checked on price"
+      }
+    ],
+    "DHC": [
+      {
+        "last_bar": "2016-06-30",
+        "why": "the link to the next piece: shown by a filing"
+      }
+    ],
+    "LIN": [
+      {
+        "last_bar": "2018-10-30",
+        "why": "the link to the next piece: shown by a filing"
+      }
+    ],
+    "SVC": [
+      {
+        "last_bar": "2016-06-30",
+        "why": "the link to the next piece: shown by a filing"
+      }
+    ],
+    "VTRS": [
+      {
+        "last_bar": "2020-11-16",
+        "why": "the link to the next piece: shown by a filing"
+      }
+    ],
+    "XL": [
+      {
+        "last_bar": "2016-07-22",
+        "why": "the link to the next piece: shown by a filing"
+      }
+    ]
+  },
+  "joins_not_ruled": {
+    "WLY": [
+      {
+        "last_bar": "2022-03-31",
+        "why": "how this piece meets the next has not been ruled on"
+      }
+    ]
+  },
+  "joins_ruled_to_carry_no_return": {
+    "BBWI": [
+      {
+        "last_bar": "2021-08-02",
+        "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+      }
+    ],
+    "CXT": [
+      {
+        "last_bar": "2023-04-03",
+        "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+      }
+    ],
+    "JHG": [
+      {
+        "last_bar": "2017-05-26",
+        "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+      }
+    ],
+    "PRG": [
+      {
+        "last_bar": "2020-11-30",
+        "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+      }
+    ],
+    "SKYD": [
+      {
+        "last_bar": "2025-08-06",
+        "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+      }
+    ],
+    "UAA": [
+      {
+        "last_bar": "2016-04-07",
+        "why": "the company's filing shows the join is not one share for one, or that something was handed out at it"
+      }
+    ]
+  },
+  "known_names_whose_closes_differ_from_phase0": {},
+  "new_names_bars_to_their_exit": {
+    "covered": 259,
+    "not_covered": [],
+    "ruled_its_own": [
+      "DPS",
+      "KLXI",
+      "YHOO"
+    ]
+  },
+  "by_index": {
+    "sp500": {
+      "months": 68,
+      "months_below_90_percent_priced": [],
+      "lowest": {
+        "month": "2016-11",
+        "entry": "2016-11-01",
+        "members": 505,
+        "priced": 499,
+        "share": 0.9881
+      },
+      "share_range": [
+        0.9881,
+        0.9921
+      ],
+      "name_months": 34336,
+      "name_months_unpriced_by_reason": {
+        "its first bar is after the month's entry day": 39,
+        "no price file": 298,
+        "ruled: no return for this name-month (no_return_months.csv)": 1
+      },
+      "names_unpriced": {
+        "AA": {
+          "why": "ruled: no return for this name-month (no_return_months.csv)",
+          "months": 1
+        },
+        "ACE": {
+          "why": "no price file",
+          "months": 1
+        },
+        "DISCK": {
+          "why": "no price file",
+          "months": 68
+        },
+        "FOX": {
+          "why": "no price file",
+          "months": 29
+        },
+        "GOOG": {
+          "why": "no price file",
+          "months": 68
+        },
+        "NWS": {
+          "why": "no price file",
+          "months": 68
+        },
+        "TFCF": {
+          "why": "its first bar is after the month's entry day",
+          "months": 39
+        },
+        "UA": {
+          "why": "no price file",
+          "months": 64
+        }
+      },
+      "per_month": [
+        {
+          "month": "2016-01",
+          "entry": "2016-01-04",
+          "members": 504,
+          "priced": 499,
+          "share": 0.9901
+        },
+        {
+          "month": "2016-02",
+          "entry": "2016-02-01",
+          "members": 504,
+          "priced": 500,
+          "share": 0.9921
+        },
+        {
+          "month": "2016-03",
+          "entry": "2016-03-01",
+          "members": 504,
+          "priced": 500,
+          "share": 0.9921
+        },
+        {
+          "month": "2016-04",
+          "entry": "2016-04-01",
+          "members": 504,
+          "priced": 500,
+          "share": 0.9921
+        },
+        {
+          "month": "2016-05",
+          "entry": "2016-05-02",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2016-06",
+          "entry": "2016-06-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2016-07",
+          "entry": "2016-07-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2016-08",
+          "entry": "2016-08-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2016-09",
+          "entry": "2016-09-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2016-10",
+          "entry": "2016-10-03",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2016-11",
+          "entry": "2016-11-01",
+          "members": 505,
+          "priced": 499,
+          "share": 0.9881
+        },
+        {
+          "month": "2016-12",
+          "entry": "2016-12-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2017-01",
+          "entry": "2017-01-03",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2017-02",
+          "entry": "2017-02-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2017-03",
+          "entry": "2017-03-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2017-04",
+          "entry": "2017-04-03",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2017-05",
+          "entry": "2017-05-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2017-06",
+          "entry": "2017-06-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2017-07",
+          "entry": "2017-07-03",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2017-08",
+          "entry": "2017-08-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2017-09",
+          "entry": "2017-09-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2017-10",
+          "entry": "2017-10-02",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2017-11",
+          "entry": "2017-11-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2017-12",
+          "entry": "2017-12-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2018-01",
+          "entry": "2018-01-02",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2018-02",
+          "entry": "2018-02-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2018-03",
+          "entry": "2018-03-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2018-04",
+          "entry": "2018-04-02",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2018-05",
+          "entry": "2018-05-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2018-06",
+          "entry": "2018-06-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2018-07",
+          "entry": "2018-07-02",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2018-08",
+          "entry": "2018-08-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2018-09",
+          "entry": "2018-09-04",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2018-10",
+          "entry": "2018-10-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2018-11",
+          "entry": "2018-11-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2018-12",
+          "entry": "2018-12-03",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2019-01",
+          "entry": "2019-01-02",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2019-02",
+          "entry": "2019-02-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2019-03",
+          "entry": "2019-03-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2019-04",
+          "entry": "2019-04-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2019-05",
+          "entry": "2019-05-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2019-06",
+          "entry": "2019-06-03",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2019-07",
+          "entry": "2019-07-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2019-08",
+          "entry": "2019-08-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2019-09",
+          "entry": "2019-09-03",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2019-10",
+          "entry": "2019-10-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2019-11",
+          "entry": "2019-11-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2019-12",
+          "entry": "2019-12-02",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2020-01",
+          "entry": "2020-01-02",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2020-02",
+          "entry": "2020-02-03",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2020-03",
+          "entry": "2020-03-02",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2020-04",
+          "entry": "2020-04-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2020-05",
+          "entry": "2020-05-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2020-06",
+          "entry": "2020-06-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2020-07",
+          "entry": "2020-07-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2020-08",
+          "entry": "2020-08-03",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2020-09",
+          "entry": "2020-09-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2020-10",
+          "entry": "2020-10-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2020-11",
+          "entry": "2020-11-02",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2020-12",
+          "entry": "2020-12-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2021-01",
+          "entry": "2021-01-04",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2021-02",
+          "entry": "2021-02-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2021-03",
+          "entry": "2021-03-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2021-04",
+          "entry": "2021-04-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2021-05",
+          "entry": "2021-05-03",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2021-06",
+          "entry": "2021-06-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2021-07",
+          "entry": "2021-07-01",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        },
+        {
+          "month": "2021-08",
+          "entry": "2021-08-02",
+          "members": 505,
+          "priced": 500,
+          "share": 0.9901
+        }
+      ]
+    },
+    "sp400": {
+      "months": 68,
+      "months_below_90_percent_priced": [],
+      "lowest": {
+        "month": "2016-01",
+        "entry": "2016-01-04",
+        "members": 400,
+        "priced": 400,
+        "share": 1.0
+      },
+      "share_range": [
+        1.0,
+        1.0
+      ],
+      "name_months": 27200,
+      "name_months_unpriced_by_reason": {},
+      "names_unpriced": {},
+      "per_month": [
+        {
+          "month": "2016-01",
+          "entry": "2016-01-04",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2016-02",
+          "entry": "2016-02-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2016-03",
+          "entry": "2016-03-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2016-04",
+          "entry": "2016-04-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2016-05",
+          "entry": "2016-05-02",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2016-06",
+          "entry": "2016-06-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2016-07",
+          "entry": "2016-07-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2016-08",
+          "entry": "2016-08-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2016-09",
+          "entry": "2016-09-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2016-10",
+          "entry": "2016-10-03",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2016-11",
+          "entry": "2016-11-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2016-12",
+          "entry": "2016-12-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2017-01",
+          "entry": "2017-01-03",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2017-02",
+          "entry": "2017-02-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2017-03",
+          "entry": "2017-03-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2017-04",
+          "entry": "2017-04-03",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2017-05",
+          "entry": "2017-05-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2017-06",
+          "entry": "2017-06-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2017-07",
+          "entry": "2017-07-03",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2017-08",
+          "entry": "2017-08-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2017-09",
+          "entry": "2017-09-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2017-10",
+          "entry": "2017-10-02",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2017-11",
+          "entry": "2017-11-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2017-12",
+          "entry": "2017-12-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2018-01",
+          "entry": "2018-01-02",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2018-02",
+          "entry": "2018-02-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2018-03",
+          "entry": "2018-03-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2018-04",
+          "entry": "2018-04-02",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2018-05",
+          "entry": "2018-05-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2018-06",
+          "entry": "2018-06-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2018-07",
+          "entry": "2018-07-02",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2018-08",
+          "entry": "2018-08-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2018-09",
+          "entry": "2018-09-04",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2018-10",
+          "entry": "2018-10-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2018-11",
+          "entry": "2018-11-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2018-12",
+          "entry": "2018-12-03",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2019-01",
+          "entry": "2019-01-02",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2019-02",
+          "entry": "2019-02-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2019-03",
+          "entry": "2019-03-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2019-04",
+          "entry": "2019-04-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2019-05",
+          "entry": "2019-05-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2019-06",
+          "entry": "2019-06-03",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2019-07",
+          "entry": "2019-07-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2019-08",
+          "entry": "2019-08-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2019-09",
+          "entry": "2019-09-03",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2019-10",
+          "entry": "2019-10-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2019-11",
+          "entry": "2019-11-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2019-12",
+          "entry": "2019-12-02",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2020-01",
+          "entry": "2020-01-02",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2020-02",
+          "entry": "2020-02-03",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2020-03",
+          "entry": "2020-03-02",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2020-04",
+          "entry": "2020-04-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2020-05",
+          "entry": "2020-05-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2020-06",
+          "entry": "2020-06-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2020-07",
+          "entry": "2020-07-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2020-08",
+          "entry": "2020-08-03",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2020-09",
+          "entry": "2020-09-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2020-10",
+          "entry": "2020-10-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2020-11",
+          "entry": "2020-11-02",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2020-12",
+          "entry": "2020-12-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2021-01",
+          "entry": "2021-01-04",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2021-02",
+          "entry": "2021-02-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2021-03",
+          "entry": "2021-03-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2021-04",
+          "entry": "2021-04-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2021-05",
+          "entry": "2021-05-03",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2021-06",
+          "entry": "2021-06-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2021-07",
+          "entry": "2021-07-01",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        },
+        {
+          "month": "2021-08",
+          "entry": "2021-08-02",
+          "members": 400,
+          "priced": 400,
+          "share": 1.0
+        }
+      ]
+    }
+  }
+}

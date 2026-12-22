@@ -1,0 +1,14 @@
+{
+  "script": "research/workstreams/phase-1/p1g1_inputs_both_ways.py",
+  "arguments": [],
+  "commit": "00f73d9b58e4433c3aad59d3767ff14c755cbd16",
+  "started_nz": "2026-12-13 19:28:58",
+  "finished_nz": "2026-12-13 19:29:01",
+  "minutes": 0.04,
+  "exit_code": 0,
+  "error": null,
+  "files_written": [
+    "part3_p1g1_inputs_both_ways.json (the script asked for p1g1_inputs_both_ways.json)"
+  ],
+  "scratch_database_still_the_lab_s": true
+}

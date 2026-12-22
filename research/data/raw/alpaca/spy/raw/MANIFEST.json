@@ -1,0 +1,13 @@
+{
+  "source": "Alpaca daily bars, adjustment=raw, read only, by research/workstreams/phase-1/pull_spy.py",
+  "pulled_at": "2026-12-12T07:37:13.764620+00:00",
+  "files": [
+    {
+      "file": "SPY.json",
+      "rows": 1,
+      "query": "StockBarsRequest(SPY, adjustment=raw, 2016-01-04..2026-11-30)",
+      "bytes": 154418,
+      "sha256": "e3db61c45a5c8c4309152c26c635532a19d10abbe8a1abe6ade15d99ed1e1244"
+    }
+  ]
+}

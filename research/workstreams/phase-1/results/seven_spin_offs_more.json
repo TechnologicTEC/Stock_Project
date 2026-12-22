@@ -1,0 +1,68 @@
+{
+  "run": {
+    "repo_commit": "711109459f549cb6e99043b9ff8572595f930bfb",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "passages gathered for the lead to read; nothing is decided and nothing is fixed here",
+  "parent": "BFH",
+  "day": "2021-11-08",
+  "company": "0001870997",
+  "secs_name": "Loyalty Ventures Inc.",
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 1
+  },
+  "documents": [
+    {
+      "form": "8-K",
+      "filed": "2021-11-08",
+      "accession": "0001870997-21-000009",
+      "document": "form_8-k.htm",
+      "items": "1.01,5.02,5.03,8.01,9.01",
+      "chars": 23971,
+      "plain_words": {
+        "split": 0,
+        "reverse": 0,
+        "spin": 0,
+        "distribut": 42,
+        "for every": 1,
+        "dividend": 0,
+        "separation": 39,
+        "merger": 0
+      },
+      "sentences_found": 37,
+      "sentences": [
+        "Completion of Separation of Loyalty Ventures from ADS On November 5, 2021 (the \u201cDistribution Date\u201d), after the Nasdaq Global Select Market closing, the previously-announced separation (the \u201cSeparation\u201d) of Loyalty Ventures Inc.",
+        "The separation of Loyalty Ventures, which comprises the LoyaltyOne segment of ADS, was achieved through ADS\u2019 distribution (the \u201cDistribution\u201d) of 81% of the shares of Loyalty Ventures common stock to holders of ADS common stock as of the close of business on the record date of October 27, 2021 (the \u201cRecord Date\u201d).",
+        "ADS stockholders of record received one share of Loyalty Ventures common stock for every two and a half shares of ADS common stock.",
+        "Following the Distribution, Loyalty Ventures became an independent, publicly-traded company with its common stock listed under the symbol \u201cLYLT\u201d on the Nasdaq Global Select Market, and ADS retains a 19% ownership interest in Loyalty Ventures.",
+        "In connection with the Separation, Loyalty Ventures entered into several agreements with ADS on November 3, 2021 with respect to the Separation and Distribution Agreement and November 5, 2021 as to the remainder, that, among other things, effect the Separation and provide a framework for its relationship with ADS after the Separation, including the following agreements: \u2022 A Separation and Distribution Agreement; \u2022 A Tax Matters Agreement; \u2022 A Transition Services Agreement; \u2022 An Employee Matters Agreement; and \u2022 A Registration Rights Agreement.",
+        "Separation and Distribution Agreement The Separation and Distribution Agreement governs the overall terms of the Separation.",
+        "Generally, the Separation and Distribution Agreement includes ADS\u2019 and Loyalty Ventures\u2019 agreements relating to the restructuring steps taken to complete the Separation, including the assets and rights transferred, liabilities assumed and related matters.",
+        "The Separation and Distribution Agreement provides for ADS and Loyalty Ventures to transfer specified assets between the companies that operate the LoyaltyOne segment of ADS after the Distribution, on the one hand, and ADS\u2019 remaining businesses, on the other hand.",
+        "The Separation and Distribution Agreement requires ADS and Loyalty Ventures to use commercially reasonable efforts to obtain consents and approvals required to assign the assets and liabilities transferred pursuant to the Separation and Distribution Agreement.",
+        "Unless otherwise provided in the Separation and Distribution Agreement or any of the related ancillary agreements, all assets were transferred on an \u201cas is, where is\u201d basis.",
+        "Generally, if the transfer of any assets or any claim or right or benefit arising thereunder required a consent that was not obtained before the Distribution, or if the transfer or assignment of any such asset or such claim or right or benefit arising thereunder was ineffective or adversely affected the rights of the transferor thereunder, the party retaining any asset that otherwise would have been transferred shall hold such asset in trust for the use and benefit of the party entitled thereto and retain such liability for the account of the party by whom such liability is to be assumed, and ",
+        "In addition, the Separation and Distribution Agreement governs the treatment of indemnification, insurance and litigation responsibility and management.",
+        "Generally, the Separation and Distribution Agreement provides for uncapped cross-indemnities principally designed to place financial responsibility for the obligations and liabilities of the LoyaltyOne business with Loyalty Ventures and financial responsibility for the obligations and liabilities of ADS\u2019 retained businesses with ADS.",
+        "The Separation and Distribution Agreement also establishes procedures for handling claims subject to indemnification and related matters."
+      ],
+      "cover_table_of_securities": "Title of each class Trading symbol Name of each exchange on which registered Common stock , par value $0.01 per share LYLT The Nasdaq Stock Market LLC ",
+      "symbol_sentences": [
+        "(Exact Name of Registrant as Specified in Charter) Delaware 001-40776 87-1353472 (State or Other Jurisdiction (Commission (IRS Employer of Incorporation) File Number) Identification No.) 7500 DALLAS PARKWAY , SUITE 700 PLANO , Texas 75024 (Address and Zip Code of Principal Executive Offices) ( 972 ) 338-5170 (Registrant\u2019s Telephone Number, including Area Code) NOT APPLICABLE (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K is intended to simultaneously satisfy the filing obligation of the Registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Solic",
+        "Following the Distribution, Loyalty Ventures became an independent, publicly-traded company with its common stock listed under the symbol \u201cLYLT\u201d on the Nasdaq Global Select Market, and ADS retains a 19% ownership interest in Loyalty Ventures."
+      ],
+      "rate_sentences": [
+        "ADS stockholders of record received one share of Loyalty Ventures common stock for every two and a half shares of ADS common stock."
+      ]
+    }
+  ]
+}

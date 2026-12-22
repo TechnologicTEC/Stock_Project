@@ -1,0 +1,2204 @@
+# WS-00: the archive of research/registry/ws-00.yaml.
+#
+# Moved here on 11 Dec 2026 as housekeeping (Tane's word): the settled blocks
+# of the entry WS00-H2016, the one-time 2016-2021 test of the existing score,
+# which has its result. Line for line, in their order: nothing was deleted
+# and no word changed. The entry itself (its name, status, count, result,
+# corrections list and report path) is in ws-00.yaml, and the lock reads its
+# result there. This file holds no entry of its own: the registry check counts
+# nothing in it. It is a record of what was written then: it is not added to.
+
+workstream: ws-00
+registered_on: 2026-12-02
+archive_of: research/registry/ws-00.yaml
+
+ws00_h2016_settled_blocks:
+    registered_on: >
+      2026-12-03, at the end of Phase 0. NOTHING has been computed for it: no
+      score, no return and no coverage figure for any as-of date before either
+      index's stored window. It is a proposal until Tane approves it. Until the
+      run, any change to it goes in research/CHANGELOG.md with the reason.
+    approved: >
+      2026-12-03, by Tane, with the 90% gate as written and two additions made
+      at approval: the price-source test that comes first (gate 0) and the
+      comparability check with its all-four-factors secondary test. Both were
+      written here before anything was computed. Logged in CHANGELOG.md.
+    runs: >
+      In Phase 1, ONCE, by the lead session, after the Phase 1 harness has
+      reproduced the Phase 0 baseline on 2021-26 (WS00-F1) and Tane has said go.
+    seen_status: >
+      MAY HAVE BEEN SEEN. PROGRAM.md Section 4 says the 2016-2021 holdout "has
+      been looked at twice". The Step 7b search (git history on all branches,
+      the experiment log, every stored result, the scripts) found no trace of
+      any evaluation on those dates, and the only first-hand record
+      (docs/scoring-experiment-plan.md) says the holdout was never touched. The
+      search cannot prove there was none: a run from a notebook, a chat or the
+      Validation page with a custom window leaves nothing behind. Tane's answer
+      on 2 Dec 2026 was "not sure: treat as untouched".
+      Search record: research/workstreams/ws-00/results/holdout_2016_2021_search.md
+    what_a_result_may_be_called: >
+      A pass is SUPPORTING EVIDENCE. It is not a clean holdout and must not be
+      written up as one, in the report, the README or the app. Live forward
+      data (the weekly leaderboard, the bots, and the snapshot store if it is
+      built) stays the decisive test of the existing score.
+    hypothesis: >
+      The existing four-factor composite score ranks forward returns among the
+      true index members in the years before the stored validation window.
+    what_is_tested: >
+      The score exactly as the Phase 0 baseline defines it, so the two periods
+      can be read side by side: the engine's own reconstruction functions at
+      the commit the Phase 1 gate names, scoring every company that was an
+      index member on the date (set D of WS00-U1), with the market cap
+      corrected by the WS00-S1 rule (raw close x share count, count scaled
+      across a split that was already public). Four factors (valuation, growth,
+      profitability, momentum); sentiment and analyst are not reconstructable
+      and are not in it. The other input faults Phase 0 counted (the skipped
+      fourth quarter, EPS across a split, old share counts) are left as the
+      engine has them, because Phase 0's baseline left them too.
+      S&P 500 and S&P 400 are measured separately and never pooled.
+    grid_and_returns: >
+      Grid M as fixed in CHANGELOG.md (2 Dec 2026, Step 4): the score uses
+      everything public up to the last trading day of a month; entry at the
+      close of the first trading day of the next month; held 21 trading days;
+      total return (dividends included); the WS00-U4 delisting rule for a name
+      that stops trading inside the holding period.
+    dates: >
+      First as-of date: 31 Dec 2015, or the first later month-end at which the
+      gates below pass. The start is fixed by the gates, which read no return,
+      BEFORE any IC is computed.
+      Last as-of date: the last month-end whose whole 21-day holding period
+      ends before that index's stored window starts (S&P 500: 1 Sep 2021;
+      S&P 400: 28 Jul 2021). No observation may overlap the years already
+      measured.
+    gates_checked_before_any_return_is_read: >
+      (0) Price source, FIRST, before anything else is computed for this test
+      (added at approval, 3 Dec 2026). The WS00-U4 source test is repeated with
+      Alpaca only, on companies that left either index between 1 Jan 2016 and
+      31 Dec 2020. Sample fixed by the WS00-U4 rule before any price is asked
+      for: from each index's change log, the 3 most recent takeovers and the 3
+      most recent failures or distressed removals inside those five years (12
+      names if every slot can be filled; fewer is stated, as in WS00-U4).
+      A name passes when Alpaca returns daily bars that are that company's own
+      (not a later company on the same ticker) and that run to its last trading
+      day. The first bar date of each name is recorded too. The test passes
+      only if every sampled name passes.
+      If it fails: STOP. Nothing further is computed for this test. The names
+      and what came back are reported to Tane, who decides. The lead does not
+      fall back to a paid source, or to any other source, on its own.
+      RUN on 3 Dec 2026, in Phase 0, on Tane's instruction (CHANGELOG.md):
+      PASSED, 8 of 8. See gate_0_result.
+      EXTENDED the same day (Tane): the 3 earliest removals of 2016-2018 in each
+      index, whatever the reason, same read-only rules. 5 of 6 covered; ACE was
+      not. See gate_0_extension. The test does not run until Tane has ruled.
+      RULED the same day (Tane): 5 of 6 accepted, ACE recorded as a change-log
+      quirk, and that sample replaced by names that were members through 2016
+      and left in 2017-2018. The replacement PASSED, 6 of 6. See
+      gate_0_replacement. Gate 0 stands as passed.
+      (1) Membership. The WS00-U0 count check on every as-of date: rebuilt
+      company count within 5 of 500 (S&P 500) and within 12 of 400 (S&P 400).
+      (2) Coverage. On each as-of date at least 90% of the true members must
+      have a composite score and an entry price. 90% is the platform's own
+      completeness rule (the bots refuse an S&P 500 list under 90% complete).
+      A date that fails either gate is listed and left out. If more than 20% of
+      an index's dates fail, that index's result is reported as "not reliable",
+      not as a result (the WS00-U0 rule).
+      (3) Coverage is reported per factor, per date and per sector whatever the
+      gates say.
+    gate_0_result: >
+      3 Dec 2026. Bar dates only: no price read, no return, score or IC.
+      Sample by the rule, fixed on disk before any price was asked for: 8
+      names, not 12 (each index has one failure in 2016-2020 by the log's
+      wording). S&P 500: NBL, ETFC, AGN (takeovers, 2020), PCG (bankruptcy,
+      2019). S&P 400: TCO, DNKN, DLPH (takeovers, 2020), SCOR (delisted, 2017).
+      All 8 covered: daily bars from before the removal to the last trading
+      day. 24 Alpaca data calls.
+      Found on the way: (a) Alpaca's first bar is 4 Jan 2016 for every sampled
+      name listed before then. (b) Asked as of the day before the removal,
+      which was after the last trade, Alpaca answered for the symbol and not
+      the company for 2 of the 8: DLPH came back joined to the earlier company
+      on that ticker (1,196 bars against its own 711), SCOR with bars running
+      to today (2,745 against 277). The rule written beforehand keeps the
+      longest answer; judged instead on the answers asked 15 and 45 days
+      before the removal, all 8 are still covered. Phase 1 must ask only as of
+      dates when the name still traded.
+      Script and files: research/workstreams/ws-00/delisted_source_test_2016_2020.py;
+      results/delisted_sample_2016_2020.json, results/delisted_price_test_2016_2020.json
+    gate_0_extension: >
+      3 Dec 2026, on Tane's instruction. Sample fixed on disk before any price
+      was asked for: S&P 500 FOSL (5 Jan 2016), ACE (19 Jan 2016), PCP (1 Feb
+      2016); S&P 400 TW (5 Jan 2016), ATW and EXR (19 Jan 2016). Judged by the
+      identity rule below. Covered: FOSL, PCP, TW, ATW, EXR. NOT COVERED: ACE.
+      The log removes ticker ACE under the name "Chubb" ("ACE Ltd acquired
+      Chubb and retained the CB ticker"); Alpaca's bars for ACE run on to
+      today, and the rule expects a takeover's bars to stop. The lead stopped
+      there. No other ticker was asked. All six left within a month of
+      Alpaca's first bar (4 Jan 2016); TW has one bar. 7 Alpaca data calls.
+      Files: results/delisted_sample_2016_2018_earliest.json,
+      results/delisted_price_test_2016_2018_earliest.json
+    gate_0_ruling_on_ace: >
+      Tane, 3 Dec 2026. 5 of 6 accepted. ACE is a change-log quirk: ACE was the
+      buyer. The old Chubb Corp left in mid-January 2016, before this test's
+      first possible date, so it can never enter the test. No call was made
+      for CB: that ticker was reused, and the identity rule cannot verify a
+      series from before 2021.
+    gate_0_replacement: >
+      Tane, 3 Dec 2026: the earliest-leavers sample was a poor choice, because
+      names that left in January 2016 test almost nothing. Replaced by 3 names
+      per index that were members through 2016 and left in 2017-2018, any exit
+      reason, same read-only bar-dates rules.
+      How the lead drew them (fixed on disk before any price was asked for):
+      the 3 earliest removals dated 2017-2018 in each index among names with no
+      row adding them from 1 Jan 2016 to their removal
+      (membership.earliest_exits_of_standing_members). 49 of the S&P 500's 52
+      removals in those two years qualify, and 83 of the S&P 400's 103.
+      Sample: S&P 500 STJ (5 Jan 2017, taken over), SE (28 Feb 2017, taken
+      over), PBI (1 Mar 2017, other). S&P 400 IDXX (4 Jan 2017, other), TGI
+      (2 Feb 2017, other), ISIL (28 Feb 2017, taken over).
+      Result: 6 of 6 covered. For every name the answers asked 15 and 45 days
+      before the removal are one series, and its first bar is 4 Jan 2016. 12
+      Alpaca data calls.
+      Files: results/delisted_sample_2017_2018_members_through_2016.json,
+      results/delisted_price_test_2017_2018_members_through_2016.json
+    identity_rule: >
+      3 Dec 2026 (Tane). "Keep the longest answer" is replaced. A price series
+      is accepted as a company's own only if its traded bars (volume above
+      zero) fall on dates when SEC's dated ticker lists carry that company's
+      number (research/lab0/identity.py: listed_span, series_verdict). Alpaca's
+      asset ID is not used: its records hold no dates and 85 of the 254 past
+      members of 2021-26 have none. Where no dated SEC list exists (before
+      2021), a name is asked only as of days when the change log says it was
+      still a member, and those answers must be one series
+      (past_prices.same_series) whose dates cover the exit.
+      All 254 past members of 2021-26 judged from saved files: 235 own, 11
+      padded, 8 flagged as spliced (results/past_members_series_check.json).
+      No Phase 0 number was recomputed.
+      A company's series ends at its last bar with volume, so padded
+      zero-volume bars never count as trading (past_prices.end_at_last_trade,
+      used by identity.own_bars; tests in tests/research). Added 3 Dec 2026.
+    comparability_check: >
+      Added at approval, 3 Dec 2026 (Tane). The reason: a company counts as
+      scored with a factor missing, so early months can test a different mix of
+      factors from the baseline (thin valuation in 2016; no 12-month momentum
+      until Alpaca holds a year of prices).
+      Measured per index, on the months that pass the gates, over the true
+      members that have a composite score, and before any return is read:
+      (a) Valuation coverage: the share of scored name-dates that have a
+      valuation score, measured the way WS00-M1 measured it. If it is under 60%
+      the check fails. For comparison, 2021-26 (step4_panel_tests.json, M1):
+      S&P 500 76% on the platform's scores and 77% on the baseline; S&P 400 80%
+      and 81%.
+      (b) Momentum: if the momentum score is missing for more than 20% of the
+      scored names in more than 20% of the months, the check fails.
+      If either fails, that index's main result is labelled "not comparable to
+      the baseline" whatever its sign or size. The number is still reported,
+      under that label. It is then neither supporting evidence nor evidence
+      against the score.
+    statistic: >
+      As the conventions at the top of this file. Per-date Spearman rank IC
+      across names (minimum 20 names), mean over dates, t = mean / (sd /
+      sqrt(dates)) on the non-overlapping monthly grid, against the two-sided
+      5% Student's t at dates - 1 degrees of freedom
+      (engine.screener_validation.t_critical). Never 1.96.
+    primary_test: >
+      ONE number per index: the composite's mean IC and its t, on the dates
+      that pass the gates.
+    predicted_sign: >
+      Positive in both indexes. Size: no larger than the 2021-26 baseline
+      (+0.027 in the S&P 500 and +0.023 in the S&P 400, WS00-F1). No prediction
+      that it clears the bar: the baseline did not (t 1.80 and 1.66).
+    reading_fixed_in_advance: >
+      Positive and at or beyond the bar: supporting evidence that the composite
+      has a small real edge in that index. Not a replication.
+      Positive and inside the bar: consistent with the 2021-26 baseline, and
+      still unproven.
+      Negative, or beyond the bar on the negative side: evidence against the
+      score in that index. Reported with the same weight as a pass.
+      All three readings apply only if the comparability check passes. If it
+      fails, the label "not comparable to the baseline" replaces them.
+      The two periods are NOT pooled into one t to claim significance. If a
+      pooled figure is shown it is labelled descriptive and partly seen.
+    secondary_tests: >
+      Each is counted as a test and labelled secondary. None can turn a failed
+      primary test into a pass.
+      (a) Valuation, growth, profitability and momentum alone, against
+      bonferroni_t_threshold(4, df).
+      (b) Valuation alone as the re-test of its t = 3.12 that WS-01 asks for.
+      (c) The composite sector-neutral (the CHANGELOG definition of 2 Dec 2026).
+      (d) The platform version beside the baseline (today's lists on every
+      date, the engine's market cap, price-only returns), to show what the
+      monthly job would have printed.
+      (e) Holding periods of 63, 126 and 252 trading days, each only on dates
+      whose holding period ends before the stored window.
+      (f) The composite on the names that have all four factors present, same
+      dates and returns (added at approval, 3 Dec 2026). It cannot rescue the
+      main test, and it cannot lift a "not comparable" label.
+      (g) DELISTING SENSITIVITY (registered 4 Dec 2026 on Tane's word, before
+      anything was computed for this test). The main result keeps Phase 0's
+      rule, as registered: a name that stops trading inside the holding period
+      gets its return to the last traded price (WS00-U4). The same test is run
+      twice more, with a -30% and with a -100% return for bankruptcy and
+      failure delistings. Both are reported beside the main result. Neither
+      can rescue it.
+      The two details Tane's words left open were written here as the lead's
+      proposed reading before any return was read. CONFIRMED BY TANE ON 4 DEC
+      2026 (about 8:55pm NZ), WITH ONE CHANGE, still before anything was computed
+      for this test (CHANGELOG.md). The check stands registered at BOTH -30%
+      and -100%, and the takeover exclusion below applies to BOTH:
+      - Which names: a name that goes inside the holding period (WS00-U4's
+        "gone") AND whose going is a failure, meaning either the change log's
+        reason for its removal reads as "failed or delisted"
+        (research.lab0.membership.exit_kind), or its series ends at a gap under
+        the bankruptcy-gap rule (phase_1_decisions, bankruptcy_gaps).
+        THE CHANGE (the takeover exclusion): a series that ends at a gap counts
+        only where the log's reason for the name's removal does NOT read as a
+        takeover or merger (exit_kind "taken over or merged") and does not say
+        the company was renamed (see the last point below). A takeover or a
+        rename is not a failure and keeps its last traded price, in both runs.
+      - How the figure is applied: on top of the return to the last traded
+        price, as (1 + return to last trade) x (1 - 0.30) - 1, and the same
+        with 1.00. With -100% the two readings give the same answer.
+      WHAT THE CHECK CAN REACH, measured on 4 Dec 2026 from lists and bar DATES
+      only (no price, no return), and written here before the run:
+      - Removals of 2016 to August 2021 whose reason reads as a failure: two.
+        PCG (S&P 500, 18 Jan 2019, bankruptcy) traded on every day to today, so
+        it is never "gone" and its return is its real one. SCOR (S&P 400, 13
+        Feb 2017, delisted) has its last traded bar on 7 Feb 2017, inside the
+        hold entered on 1 Feb 2017.
+      - Series that end at a gap, 13 names. At 21 trading days only two member
+        holds contain such a gap: SNDK (May 2016) and TLN (December 2016),
+        both takeovers by the log and so excluded. The nine bankruptcies (CHK
+        and EXE, CRC, DO, GPOR, MNK, NE, OAS, SPN, VAL) had all left their
+        index before their shares stopped trading.
+      - So at 21 trading days the check changes ONE name-month: SCOR, S&P 400,
+        February 2017. The S&P 500 runs will equal the main result.
+      - RENAMES ARE EXCLUDED TOO, like takeovers, in both runs (Tane, 4 Dec
+        2026, about 9:20pm NZ; still before anything was computed for this
+        test). A series that ends at a gap does not count as a failure where
+        the log's reason for the name's removal says the company was renamed
+        (the reason holds "renamed" or "changed its name"). Of the 13 names
+        gone at a gap this is one: DOW, whose removal of 1 Sep 2017 reads "The
+        Dow Chemical Company renamed to DowDuPont Inc.", which exit_kind reads
+        as neither a takeover nor a failure. It cannot change the 21-day check:
+        no 21-day hold contains DOW's gap.
+    n_variants_planned: 1
+    variants_rule: >
+      One run. A re-run forced by a fault is written in CHANGELOG.md before it
+      is made, both results are kept, and the count goes up.
+    limits_known_in_advance: >
+      (1) Filings. On 1 January 2016 the engine can give all three fundamental
+      factors to 59% of the 1,154 names that were in an index in 2021-26, and
+      valuation to 62% (WS00-X1). Those are not the 2016 members, and the
+      missing names are not a random sample.
+      (2) Membership. The S&P 400 change log starts in January 2012. Read back
+      to 2016 without more alias work it leaves 25 unresolved rows (420 names
+      instead of 400). The S&P 400 has no independent check at all (WS00-U0).
+      (3) Prices. Alpaca returned bars for every past member of the 2021-26
+      window. Whether it does for companies that left an index in 2016-2020 is
+      not tested, and its documentation says its history starts in 2016, so a
+      12-month momentum score may not exist for the first year.
+      Updated 3 Dec 2026 after gate 0: 8 of 8 sampled 2016-2020 leavers have
+      bars. The first bar is 4 Jan 2016, so there is no price for 31 Dec 2015
+      and no 12-month momentum before about January 2017. A company that
+      failed in 2016-2018 was not in the sample.
+      (4) Sectors are today's labels applied to the past (WS00-L1: no free
+      dated source).
+      (5) Survivorship is worse the further back the test goes, so the run is
+      only meaningful on true members and the corrected market cap.
+      (6) Identity before 2021 (added 3 Dec 2026, Tane). There are no dated SEC
+      ticker lists before January 2021. For every as-of date of this test, which
+      company a ticker meant rests on the change log alone: a name is asked for
+      only as of days when the log says it was a member, and answers asked on
+      different such days must be one series. A spliced series cannot be ruled
+      out by a company number, as it can from 2021 on. A ticker reused inside
+      2016-2020 by a company the log does not name would not be seen.
+      Any of these can make gate (1) or (2) fail. A test that cannot be run
+      honestly is reported as not run, with the reason.
+      (7) Dividends missing from the price series (added 5 Dec 2026, on Tane's
+      decision of 4 Dec 2026, before anything was computed for this test;
+      CHANGELOG.md). The test is on total return from Alpaca's fully adjusted
+      series, and that series follows Alpaca's list of cash dividends, which
+      lacks some dividends the companies' own filings declare. Known cases:
+      Cracker Barrel, one of a regular and a special dividend on each July
+      ex-date of 2016 to 2019; Ford, 0.40 a share filed for the first quarter
+      of 2016 against 0.15 in the series. An automatic count against the
+      filings, 2016 to 2020: on the registered sample 211 of 213 filed
+      dividends are in the series; on every January member 10,139 of 10,388
+      (97.6%), with 249 flagged (2.4%). The flag rate is not a measured miss
+      rate: it includes tagging and rounding that are not missing dividends,
+      and a planted missing dividend is seen about 6 times in 10 (full
+      figures: phase_1_decisions, dividends_missing_from_the_price_series).
+      No series is patched and the test runs on the adjusted series as
+      registered. Expected direction (Tane's words): missing dividends
+      understate dividend payers' returns, which leans against the valuation
+      factor. That payers tend to score as cheap on valuation is the usual
+      pattern and has not been measured in the lab. This limit does not touch
+      gate (1) or (2). TO BE SAID WITH THE RESULT, whatever the result is.
+    depends_on: >
+      Full-history backtests of the three score bots wait for this test and get
+      their own registration in Phase 1.
+    added_4_dec_2026: >
+      Added by Tane on 4 Dec 2026, at the start of Phase 1, before anything was
+      computed for this test. Logged in CHANGELOG.md. None of it changes what
+      is tested or how the result is read.
+      (a) SEQUENCING LOCK. This test runs once, as soon as the Phase 1 harness
+      reproduces the Phase 0 baseline and Tane says go, and BEFORE any
+      workstream or other analysis touches a return dated before September
+      2021. The lab enforces it: its one returns function refuses any return
+      whose holding period starts before 1 September 2021 while the `result`
+      field below still reads "not run". This test's own run is the only thing
+      let through. Pulling and checking prices and filings for those years is
+      allowed; returns are not. One exception, already in phase_1_conventions:
+      reproducing the stored S&P 400 result on its own window (from 28 July
+      2021).
+      (b) DIVIDENDS FIRST. The test is registered on total return. Before it
+      runs, the lead confirms that dividends are available back to January
+      2016. If they are not: STOP, and bring Tane the options.
+      (c) THE S&P 400 ROWS FIRST. The 25 unresolved change-log rows (420 names
+      instead of 400, limit 2 below) are resolved before the test, and the 2016
+      member counts are reported against gate (1).
+      (d) SECTORS. From Phase 1 the lab has one sector source, SEC industry
+      codes. This test is registered on the Phase 0 baseline, which used the
+      Finnhub buckets, and names that left before 2021 have none. Tane's lean,
+      NOT YET CONFIRMED: Finnhub where held and SEC codes elsewhere, with the
+      fallback share reported. He confirms after seeing how often the two
+      sources disagree. The test does not run before he has.
+    sector_source_confirmed: >
+      CONFIRMED by Tane on 4 Dec 2026, after the numbers
+      (research/workstreams/phase-1/results/sector_sources.json), and before
+      anything was computed for this test. The test uses EXACTLY what the Phase
+      0 baseline used, so it matches its registration:
+      (1) the Finnhub industry where one is held and the company name agrees,
+      read by engine.screener.classify_sector_bucket;
+      (2) elsewhere Phase 0's own fallback, research.lab0.sectors.bucket_for_sic:
+      the most common Finnhub bucket among today's names with the same SEC
+      industry code, matching on 4 digits, then 3, then 2;
+      (3) the biotech quirk INCLUDED: the engine files every Finnhub
+      "Biotechnology" company under "Technology / Software" (20 of 1,154 names
+      on 4 Dec 2026). The engine's sector classification is frozen until this
+      test's result is recorded (research/lab/engine_pin.py and its snapshot;
+      a test fails if it changes).
+      The lab's new SEC-code table (research/lab/sectors.py) is NOT used by this
+      test. The share of names on the fallback is reported with the result. For
+      scale: 44 of the 254 past members of 2021-26 have no Finnhub industry
+      (17.3%), and every name that left an index in 2016-2020 will be on the
+      fallback, because no Finnhub profile is saved for them and none is asked
+      for.
+    returns_series_confirmed: >
+      CONFIRMED by Tane on 4 Dec 2026 (about 10pm NZ), before anything was
+      computed for this test. The main result uses total returns from Alpaca's
+      fully adjusted series, as registered (grid_and_returns; the Phase 0
+      baseline's own source). The lab's later way of building total returns,
+      from raw closes plus dividend and split events (plan task 2.17), is used
+      on this test's dates only as a DATA CHECK that the two agree. It is not
+      a second test, it gives no second result, and it is not counted as a
+      variant. A disagreement is investigated as a data problem, and what is
+      found is written in CHANGELOG.md.
+    membership_prepared: >
+      4 Dec 2026, before anything was computed for this test. Lists, dates and
+      SEC records only; no price, score or return read. This is preparation
+      for gate (1), not the gate's own run: the gate is run and reported with
+      the other no-return checks before the test.
+      The S&P 400's unresolved rows (limit 2 below; 20 when replayed on today's
+      files, 25 in Phase 0's note) and the S&P 500's 3 are resolved by 28
+      aliases and 3 rows the S&P 400 log does not have, each with evidence
+      (research/workstreams/phase-1/aliases_2016_2021.csv,
+      extra_changes_2016_2021.csv; CHANGELOG.md). Rebuilt on the shared
+      month-end calendar: exactly 500 and exactly 400 companies on all 68
+      months before September 2021
+      (research/workstreams/phase-1/results/membership_2016.json).
+      A limit found on the way: a row missing from a log, when it both adds
+      and removes a name, leaves the count right and is invisible to gate (1).
+      Three such rows were found for June 2018. The S&P 400 log still has no
+      independent check.
+      UPDATED the same day, still before anything was computed for this test:
+      on Tane's word both logs were checked against S&P Dow Jones Indices' own
+      press releases, December 2015 to August 2021 (300 releases, 825 S&P 500
+      and S&P 400 additions and deletions). Three more rows missing from the
+      S&P 400 log were found and added with the release as evidence (Inogen
+      for Rollins, Resideo for Akorn, Spire for Atmos Energy). Nothing was
+      missing from the S&P 500 log. Counts are still exactly 500 and 400 on
+      all 68 months (research/workstreams/phase-1/results/
+      press_release_check.json, membership_2016.json; CHANGELOG.md).
+      Limit 2 below now reads: the S&P 400 log has been checked against the
+      index provider's releases, by company name, for the releases whose
+      titles announce a change.
+    company_numbers_corrected: >
+      RECORDED ON 5 DEC 2026, BEFORE THE RUN, on Tane's decision of that day.
+      Nothing had been computed for this test: no score, no return.
+      THE TEST USES THE CORRECTED MAPPING from a name to its SEC company
+      number. A wrong company number is a data error, not part of the score's
+      definition, so correcting it is not a change to what is tested.
+      What was wrong: the lab, like Phase 0, held 56 names under the number of
+      a LATER company (mostly a new holding company), which has no annual or
+      quarterly report filed on some of the name's member days. On those days
+      the name had no filings at all, so no fundamental factor: 1,008
+      name-dates, 698 of them before September 2021 (476 in the S&P 500, 222
+      in the S&P 400).
+      What is corrected: for the 21 names with five or more such name-dates
+      (947 of the 1,008) the earlier company's number was found and its
+      filings saved (research/workstreams/phase-1/earlier_numbers.py,
+      earlier_numbers.csv, results/earlier_numbers.json; 126 SEC calls). 12
+      from SEC's dated ticker lists and 9 by name, each judged on its own
+      annual reports stating the ticker; 20 settled automatically and one
+      (Steris) read under rule 2 with its citations. Exxon, BlackRock,
+      Pinnacle Financial, HF Sinclair, APA, TKO, Xerox, Skydance, Disney,
+      Steris, Cigna, WestRock, Broadcom, QuidelOrtho, Dow, R1 RCM, L3, Viper,
+      Aspen Technology, Bunge, Southwest Gas.
+      How it is applied (research.lab.company_numbers.number_for, tested): a
+      month scored on or before the day before today's number first reported
+      uses the earlier company's number; a later month uses today's. Together
+      with the 11 predecessors of 4 Dec (predecessors.csv).
+      What is NOT corrected, and is said with the result: (1) the other 35
+      names, 61 name-dates, were listed and not searched (mostly a new company
+      in the months before its first report); (2) after a change of number the
+      lab uses today's number alone, whose first reports hold only part of the
+      earlier history, so a twelve-month figure can be missing for up to a
+      year after the change; whether the earlier company's filings are carried
+      on across the change is open, for Tane; (3) BKH and NWE have no company
+      number in the lab's lists and OZK, CADE, SBNY and FRC no facts file.
+      The Phase 0 baseline this test is read beside was made with the
+      uncorrected mapping. The effect of the correction on that baseline is
+      measured on 2021-26 and reported beside Phase 0's numbers, which are not
+      overwritten (results/earlier_numbers_baseline_effect.json).
+      ADDED LATER ON 5 DEC 2026, still before the run, on Tane's ruling on
+      point (2): an earlier company's filings are carried across a change of
+      number ONLY where the new company's own filing at the change shows a
+      holding-company reorganisation (it took over as successor issuer and
+      each old share became one new share). Never for a merger. Each ruling
+      cites the filing (research/workstreams/phase-1/carried_on.csv, from
+      successor_filings.py; applied by research.lab.company_numbers
+      .filings_for and facts_together, tested). Of the 31 changes of number:
+      CARRIED ON, 9: Exxon, APA, Xerox, Steris, L3, Southwest Gas, Bunge,
+      Ashland, PROG Holdings. NOT CARRIED ON, 12. FOR TANE, 10, and NOT
+      carried on until he rules: the filing shows a successor issuer, but the
+      same step also brought in another company (BlackRock, Disney, Cigna,
+      WestRock, HF Sinclair, Viper, R1 RCM, QuidelOrtho, Pinnacle Financial,
+      Linde). The earlier company's filings are read only up to its last day.
+      THE TEN RULED BY TANE, later on 5 Dec 2026, still before the run: carried
+      on only where the new company's filing shows the earlier company as the
+      ACCOUNTING ACQUIRER (accounting_acquirer.py; the notice and the first
+      two annual or quarterly reports read for each; carried_on.csv cites
+      each). SHOWN, 3, now carried on: WestRock ("WRKCo was the accounting
+      acquirer"), Pinnacle Financial ("with Pinnacle as the accounting
+      acquirer"), Linde ("Praxair was determined to be the accounting
+      acquirer"). NOT SHOWN in the three documents read, 7, NOT carried on:
+      BlackRock, Disney, Cigna, HF Sinclair, Viper, R1 RCM, QuidelOrtho. So of
+      the 31 changes of number 12 are carried on and 19 are not.
+      THEN, on Tane's word, the first annual report after each of those seven
+      changes was read (accounting_acquirer_annual.py). QuidelOrtho's says
+      "with Quidel considered the accounting and legal acquirer" and it is
+      now carried on. The other six have no such statement. FINAL, before
+      the run: 13 of the 31 changes are carried on and 18 are not.
+    split_scaling_fixed: >
+      RECORDED ON 5 DEC 2026, BEFORE THE RUN, on Tane's decision of that day.
+      Nothing had been computed for this test: no score, no return.
+      THE TEST USES THE FIXED SPLIT SCALING, as a correct implementation of
+      its registered definition. What is tested is unchanged: "the market cap
+      corrected by the WS00-S1 rule (raw close x share count, count scaled
+      across a split that was already public)".
+      The fault in Phase 0's implementation: it scaled a count by EVERY split
+      after the day the count describes. A company restates its share count
+      for a split that happens before it files, so such a count is already on
+      the new basis, and the split was applied a second time (Alphabet's
+      count for 30 June 2022, filed 26 July after its 20-for-1 split of 18
+      July: a market cap 20 times too large).
+      The fix (research.lab.market_cap.split_scaling and
+      phase0_correction_fixed, tests first; research.lab0 is not edited): a
+      split that took effect after the day a count describes but on or before
+      the day it was filed is not applied again where the count already
+      stands on it. Whether it does is read from the count before it in the
+      same series: on the new basis the count is about the split factor times
+      that one, on the old basis about equal to it, and whichever it is
+      nearer to decides. With no count before it the registered scaling
+      stands. The same share count and the same closes are used.
+      HOW MUCH IT TOUCHES (results/split_timing_count.json; counts of
+      name-months only, no score or return): in Phase 0's panels from
+      September 2021, 26 rows of the S&P 500 panel (8 names) and 16 of the
+      S&P 400 panel (6 names); in this test's own months, January 2016 to
+      August 2021, 14 name-months in the S&P 500 (5 names) and 17 in the S&P
+      400 (7 names).
+      ITS EFFECT ON THE PHASE 0 BASELINE, measured on 2021-26 and reported
+      beside Phase 0's numbers, which are not overwritten
+      (results/split_timing_effect.json): S&P 500 composite +0.0274 (t 1.80)
+      to +0.0273 (t 1.80); S&P 400, on the 59 months from September 2021,
+      +0.0200 (t 1.47) to +0.0201 (t 1.48).
+      A LIMIT, said with the result: where a split's factor is close to 1 (SL
+      Green, 0.97) "nearer to" is decided by a difference of a few percent in
+      the share count and can go either way. The size of that is the 3%.
+    split_lists_corrected: >
+      RECORDED ON 7 DEC 2026, BEFORE THE RUN, on Tane's ruling of that day
+      (CHANGELOG.md, 2026-12-07). Nothing had been computed for this test: no
+      score, no return. These are IMPLEMENTATION FIXES. What is tested is
+      unchanged: the registered market cap ("count scaled across a split that
+      was already public") and total return.
+      THE FAULT. The lab reads a split from the price series (the close as
+      traded against the split-adjusted close), as Phase 0 did. Alpaca's
+      record, and so the series, also carries a factor on the day of a
+      spin-off, a merger or a reorganisation, and those are not splits of
+      the company's shares. Counted from share counts alone (registry
+      phase-1.yaml, P1-C2), then every doubtful event read in the company's
+      own filings (research/workstreams/phase-1/split_list_rulings.csv, 87
+      rows, each citing a filing and a sentence): of the 197 listed events,
+      40 of the 86 read are splits and 35 are spin-offs; 3 are a reverse
+      split with spin-offs the same day, where the listed factor is not the
+      split's; the rest are a merger exchange (Sirius), a merger's ratio
+      (Ingersoll Rand, Johnson Controls), a bankruptcy (CIVI), a data error
+      (CMD), one not settled (SW) and one pending (SunPower, November 2026).
+      One split is MISSING from the series: Silgan's two for one of May 2017.
+      THE FIXES (research/workstreams/phase-1/split_list_fixes.csv; one door
+      each in research/lab, tests first; lab0 is not edited):
+      (1) WHAT SCALES A SHARE COUNT (research.lab.prices.share_splits; this
+      test's market-cap correction, research.lab.market_cap
+      .phase0_correction_fixed, takes its events from it). The spin-offs'
+      factors, CMD's, the mergers', the bankruptcy's and SW's scale no count.
+      RRD (October 2016), Hilton (January 2017) and DuPont (June 2019) scale
+      by the split's own one for three. Silgan's two for one is added.
+      Sirius, by his word, is not a split and scales no count, though its
+      count follows the one for ten (2024: outside this test's months).
+      How much it touches in this test's months, January 2016 to August
+      2021, counted before the fix (results/split_list_touch.json): 200
+      member months on which the engine's share count is scaled by an event
+      that is not a split.
+      (2) THE PRICE SERIES (returns and momentum). The 23 spin-offs whose
+      listed factor is over 1 are left as they are: the series runs level
+      across the day, which is the ordinary adjustment for a spin-off. For
+      the 12 spin-offs with a factor under 1, the false factor is taken out
+      and the engine's own spin-off factor (engine.spinoffs.factor, from the
+      new company's first close) is put in; where no first close can be
+      found, the false factor is taken out and nothing put in, and the event
+      is listed. The three mixed events keep the split's one for three and
+      are treated as spin-offs for the rest. CMD's factor is taken out.
+      Silgan's split is put in. No return crosses the day for Ingersoll Rand
+      (March 2020), Johnson Controls (September 2016), CIVI (May 2017, its
+      later bars a separate stretch), SW (May 2016) and Sirius (September
+      2024). STATE ON 7 DEC 2026: ruled; NOT YET BUILT. The first closes
+      need an Alpaca pull whose dry run goes to Tane first. What it touches,
+      counted from the calendar before the fix: 144 momentum months that
+      look back over a factor under 1, and 8 holding periods of 21 days.
+      NOT FIXED, SAID WITH THE RESULT: a share count restated BEFORE a split
+      takes effect is scaled a second time (First Financial Bankshares,
+      June 2019); how many there are is counted before this test runs. Of
+      the opposite fault only Silgan has been read; the other member-time
+      jumps get its level check.
+      The engine's twelve recorded spin-off adjustments (October 2025 to
+      October 2026) fall on none of these events: nothing is fixed twice.
+      ADDED LATER ON 7 DEC 2026 (6:14pm NZ), still before the run, on
+      Tane's answers of about 6:05pm (CHANGELOG.md). Nothing above is edited.
+      (a) THE FIRST CLOSES ARE PULLED (17 read-only Alpaca calls;
+      results/spin_off_first_closes.json; the terms, each rate and symbol
+      cited from a filing, in spin_off_terms.csv). A close is used only
+      where the new company's first bar is the listed day. The engine's
+      factor for 13 of the 14 events: Community Health 0.8280, WestRock
+      0.8985, RRD 0.5518, Hilton 0.6930, TEGNA 0.6280, FNF 0.7276, CNX
+      0.8230, Aptiv 0.8250, Spirit 0.8934, Trinity 0.7125, EQT 0.5262,
+      DuPont (June 2019) 0.7541, RTX 0.5517. For the three events with a
+      one-for-three reverse split the rate per share on the day is three
+      times the filing's (Tane); a test checks that both share bases give
+      one factor. NO FACTOR FOR EMERGENT (August 2016): Alpaca's bars for
+      the new company begin seven days before the listed day, so the check
+      fails; its false factor is taken out and nothing put in. No member
+      month is touched by it.
+      (b) SIRIUS (September 2024, outside this test's months) is re-ruled by
+      the test used for Johnson Controls: its filing shows each old share
+      became a fixed tenth of a new share with cash only for fractions, so
+      the count scales by one for ten and a return crosses at that ratio.
+      (c) ARCONIC (1 April 2020): no return across. Two things follow and
+      are SAID WITH THE RESULT. The member's last month under the key ARNC
+      is entered on 1 April 2020, the day the ticker passed to the company
+      handed out, so its bars from that day are not the member's (the case
+      of AA in November 2016, which is ruled "no return" in
+      no_return_months.csv; this one is NOT ruled yet). And the parent's
+      bars under its new key, HWM, begin on 1 April 2020, so Howmet has no
+      twelve-month momentum on its 12 member months from May 2020 to April
+      2021: they count in the momentum-missing check (comparability_check,
+      b).
+      (d) UNCHECKED, of the opposite fault. Silgan's level check could not
+      be made on five member-time jumps, because the jump is before the
+      first bar (4 January 2016) or the two counts are years apart: Global
+      Payments, Edwards Lifesciences, Ross Stores (counts that about double
+      between 2015 and January 2016), Coty (2013 to 2017) and Envision
+      Healthcare (2015 to 2016). Member months of 2016 to August 2021 scored
+      between the two counts: 1, 2, 3, 14 and 3. In the lab's table one of
+      them (Edwards, February 2016) carries the earlier count with a market
+      cap. None has been read in a filing. They are NOT cleared.
+      (e) First Financial's kind is counted (results/
+      count_restated_early.json): 3 member months of the engine's count,
+      all Aimco's in 2019, by 3%. Not fixed.
+      STILL NOT BUILT on 7 Dec 2026: the price-series door that applies (2).
+      ADDED ON THE EVENING OF 7 DEC 2026 (7:08pm NZ, from the clock), still
+      before the run, on Tane's answers of that evening (CHANGELOG.md).
+      Nothing above is edited. Nothing had been computed for this test: no
+      score, and no return dated before 1 September 2021.
+      (f) THE PRICE-SERIES DOOR IS BUILT (research.lab.prices.price_changes
+      and fixed_closes; research.lab.split_lists.for_price_series; tests
+      first). research.lab.prices.stretches_for applies it to the fully
+      adjusted closes this test's returns are read from. NOT YET APPLIED to
+      the split-adjusted closes the engine reads for momentum: that is the
+      loader of plan task 2.14, which must use the same two functions. This
+      test does not run before it does.
+      CHECKED ON EVERY REAL EVENT, levels only (price_door_level_check.py,
+      its rule committed before it read a close; results/
+      price_door_level_check.json): all 21 rows whose series is changed
+      hold. For the 16 with a multiplier, after the fix the split-adjusted
+      close of the day before equals the close as traded x the right factor
+      x every later split, within what rounding four closes to a cent
+      allows. No return from September 2021 moves (door_leaves_2021_returns
+      .py: 812 rows of 18 names at four holds, none differs; and the returns
+      match, registry phase-1.yaml P1-C1, passes on its fourth run).
+      SAID WITH THE RESULT: (1) Silgan's fully adjusted series carries a
+      cash dividend of 0.09 a share on 30 May 2017, the day of the split the
+      series lacks; its factor there is 0.9985, which is what 0.09 on the
+      unsplit close gives, where 0.09 on the half close would give 0.9971.
+      Not fixed. One name, one day, about 0.14%. (2) For Hilton (January
+      2017) and DuPont (June 2019) the listed factor is, by the lead's
+      arithmetic, a third times a spin-off adjustment of Alpaca's own (0.684
+      and 0.706); by Tane's ruling the engine's factor from the first closes
+      is used (0.693 and 0.754). The 23 spin-offs left "as is" keep Alpaca's
+      own factor, which has not been compared with the engine's.
+      (g) ARCONIC, APRIL 2020: NO RETURN (Tane: "no return, the same as AA
+      in November 2016"). In no_return_months.csv with AA's. Two member
+      months of this test have no return by ruling.
+      (h) THE SAME-COMPANY JOIN IS COUNTED AND NOT BUILT (Tane: "do not join
+      the series yet"; same_company_join_count.py; results/
+      same_company_join_count.json). A member's ticker passed to a company
+      it handed out, with one SEC company number for the member on both
+      sides, three times in this test's months: Alcoa Inc. to Arconic Inc.
+      (1 November 2016), Arconic Inc. to Howmet Aerospace (1 April 2020),
+      Aaron's Holdings to PROG Holdings (1 December 2020). At 21 trading days
+      they touch 4 member months of returns: the 2 ruled to have none, and 2
+      holds that contain the day (Alcoa, October 2016, which the lab cuts
+      short at the last bar before the day; Aaron's, November 2020, which
+      has no return). And 32 member months have no twelve-month momentum
+      because the bars after the day are under a year old (Arconic 12,
+      Howmet 12, PROG 8); they count in the momentum-missing check
+      (comparability_check, b). A join would give back 30 of the 32. UNLESS
+      TANE RULES A JOIN BEFORE THE RUN, THIS IS A KNOWN LIMIT, SAID WITH THE
+      RESULT.
+      (i) THE FIVE UNCHECKED JUMPS ARE READ IN THE FILINGS (11 SEC calls;
+      unchecked_jump_rulings.csv, each row citing a filing and a sentence;
+      Tane: "A split scales the count from its date. A merger or share issue
+      scales nothing, and the count steps up on the deal date."). THREE ARE
+      TWO-FOR-ONE SPLITS OF 2015, before the first price bar, so no price
+      file's list could hold them: Global Payments (paid 2 November 2015),
+      Edwards Lifesciences (paid 11 December 2015), Ross Stores (effective
+      11 June 2015). They are in split_list_fixes.csv and scale a share
+      count by 2 from that day; no close is changed. What it changes,
+      counted before the rows were added (results/jump_splits_effect.json):
+      this test's market-cap correction on SIX member months, on which the
+      engine's count is from before the split and is now doubled: Edwards,
+      January and February 2016; Global Payments, January 2016; Ross
+      Stores, January to March 2016. The three Januaries are scored on 31
+      December 2015, before the first bar, and have no price whatever is
+      done. (The lab's own market cap changes on one name-month, Edwards,
+      February 2016, from 8.44 to 16.87 billion dollars.) TWO ARE MERGERS
+      AND SCALE NOTHING: Coty (409.7 million shares issued on 1 October
+      2016) and Envision Healthcare (62,582,161 shares issued on 1 December
+      2016). A KNOWN LIMIT, SAID WITH THE RESULT: the engine's count for
+      Coty in use on its 13 member months from November 2016 to November
+      2017 is the one of May 2013, from before the deal, about half the
+      count after it; the count steps up only when the next one is filed.
+      Envision has no such month. This replaces (d) above: none of the five
+      is unchecked now.
+      (j) FIRST FINANCIAL'S KIND IS A KNOWN LIMIT, NOT FIXED (Tane: "not
+      fixed. Record it under WS00-H2016 as a known limit (3 member months,
+      3%)"). A share count restated before a split takes effect is scaled a
+      second time: 3 member months of the engine's count, all Aimco's in
+      2019, by 3% (results/count_restated_early.json). SAID WITH THE RESULT.
+      (k) AS THEY STAND (Tane): Emergent (August 2016) accepted as listed,
+      its false factor taken out and nothing put in; SunPower (November
+      2026) pending; SW (May 2016) no scaling and no return across. Dell
+      (November 2021) is on the Phase 4 list and nothing is done now.
+      ADDED ON 7 DEC 2026, ABOUT 8PM NZ (8:06pm, from the clock), still
+      before the run, on Tane's answers in that session's starter prompt
+      (CHANGELOG.md, "a fresh session, 8pm"). Nothing above is edited.
+      Nothing had been computed for this test: no score, and no return dated
+      before 1 September 2021.
+      (l) NO JOIN (Tane: "No join. A known limit, said with the result.").
+      Point (h) stands as a KNOWN LIMIT, SAID WITH THE RESULT: the three
+      passes of this test's months leave 32 member months without
+      twelve-month momentum (Arconic 12, Howmet 12, PROG 8), of which a
+      same-company join would have given back 30.
+      (m) ONE RULE FOR A PASS (Tane: "One rule: a hold that contains a pass
+      gets no return, at every horizon, as for AA's and Arconic's months.").
+      A pass is the day a member's ticker passed to a company it handed out.
+      Until now Alcoa Inc.'s bars under AA ended "gone" at 31 October 2016
+      and a hold that contained 1 November 2016 was cut short there, the
+      rule for a delisted name; the other three passes already gave no
+      return. Now AA's ends "no return across" (price_pieces.csv, the link
+      "passed to a company handed out"; research.lab.series, test first).
+      WHAT MOVES, counted from dates before the change (results/
+      same_company_join_count.json): holds of AA that contain the day go
+      from a return cut short to no return on 1 member month at 21 trading
+      days (October 2016, this test's main horizon), 2 at 63, 5 at 126 and
+      10 at 252. With the two months ruled to have no return (point g), 4
+      member months of this test have no 21-day return because of a pass:
+      AA October and November 2016, ARNC April 2020, PRG November 2020.
+      (n) MOMENTUM AT A CUT (Tane: "as recommended. A cut is a day ruled no
+      return across, or a join that is not one share for one. The 67 member
+      months count in the momentum-missing check."). The loader hands the
+      engine only a name's bars since its last cut, the rule returns follow.
+      43 member months of this test lose twelve-month momentum by it
+      (Ingersoll Rand 12, Janus Henderson 12, Johnson Controls 8, PROG 8,
+      Under Armour 3; results/momentum_across_cuts_count.json), 67 with
+      Arconic's and Howmet's 24 of point (l), of 61,536. ALL 67 COUNT AS
+      MOMENTUM MISSING in comparability_check (b).
+      (o) KNOWN LIMITS, each SAID WITH THE RESULT, by his word:
+      - Silgan's dividend of 30 May 2017 (point f, 1): about 0.14%, one
+        name, one day. Not fixed.
+      - Hilton and DuPont keep the engine's spin-off factor (point f, 2).
+        BEFORE THIS TEST RUNS the 23 spin-offs left "as is" are compared
+        with the engine's factor, and any that differ by more than 1% are
+        brought to him. That needs their first closes: a dry run with its
+        call count, then his go. NOT YET DONE.
+      - Coty (point i): no deal-day rule. Its 13 member months on a count
+        from before the deal are part of Phase 0's limit on old share
+        counts (phase_1_plan_items, market_cap_share_count).
+      - OZK, CADE, SBNY and FRC have no facts file, "as in Phase 0": 235
+        member months of this test with no filings.
+      - The six succession cases not carried on (company_numbers_corrected):
+        24 member months at most within a year of the change (Disney 12,
+        Cigna 12). Broadcom: 12 at most. The 35 names not searched for an
+        earlier number: 44, in 23 names. (results/open_items_size.json.)
+      (p) BKH AND NWE (127 member months with no filings): each one's
+      earlier SEC company number is to be found, the calls counted first.
+      NOT YET DONE; the result is recorded here before the run.
+      (q) CLOSED, by his word: the same-bars pairs with no ruling (none
+      shown wrong) and the dividend check's flag sorting (nothing reads
+      it). SW (16 May 2016) stays as ruled.
+      (r) THE RETURNS FROM EVENTS (returns_series_confirmed; plan task
+      2.17) use, on a spin-off's day, the engine's factor where the first
+      closes were pulled (13 events) and, for the 23 spin-offs left "as is",
+      the factor Alpaca's own series carries. SAID BESIDE THAT CHECK: for
+      those 23 it compares Alpaca with itself.
+    identity_cuts: >
+      RECORDED ON 7 DEC 2026 (about 11:17pm NZ, from the clock), BEFORE THE RUN, on
+      Tane's rulings of that night (CHANGELOG.md, "a fresh session, 9:45pm"
+      and "11pm"). Nothing above is edited. Nothing had been computed for
+      this test: no score, and no return dated before 1 September 2021.
+      These are IMPLEMENTATION FIXES to which bars are a key's own; what is
+      tested is unchanged.
+      THE RULE (identity_rule, above) was counted across every key on 7 Dec
+      and flagged 30 names. By his rulings:
+      (a) BEFORE JANUARY 2021 THE CHANGE LOG GOVERNS: a day before the first
+      dated list (3 January 2021) is never flagged, and nothing is cut by it.
+      The two names with member months on such bars were held against prices
+      their own filings state, levels only (results/
+      identity_levels_check.json, commit 496f632): International Speedway, 18
+      filed prices, none missed, 928 of its 955 days covered; Talen, 2 filed
+      closes, none missed. TALEN'S IS A THIN CHECK, accepted as such by Tane:
+      2 of its 234 days. SAID WITH THE RESULT.
+      (b) TWO NUMBERS RULED THE SAME SHARES ARE ONE COMPANY for the rule
+      (research.lab.identity): the changes ruled carried on, and TKO, HF
+      Sinclair and R1, each cited (identity_same_shares.csv).
+      (c) THE CUTS, each a row with its evidence (series_rulings.csv,
+      price_pieces.csv). By the day a filing gives: CR from 4 April 2023; SW
+      from 8 July 2024; WestRock ended 5 July 2024; Coca-Cola Enterprises
+      (CCE) ended before 31 May 2016; Aspen (AZPN), no return across 17 May
+      2022 (rule A: $87.69 in cash and 0.42 of a share). By the list's own
+      date: Noble, Core Lab, IHS Markit, SunPower, Uniti, Navient.
+      WHAT THE CUTS TOUCH IN THIS TEST'S MONTHS (January 2016 to August 2021),
+      counted from dates before the run (results/identity_cuts_effect.json,
+      made at commit 839c118; its first run kept as _run1):
+      - Coca-Cola Enterprises: ONE member month at 21 trading days, this
+        test's horizon (entered 2 May 2016). Its hold ran on into another
+        company's bars; now the name is gone at its last bar and the return
+        is to its last traded close (the WS00-U4 rule). At 63, 126 and 252
+        trading days: 3, 5 and 5.
+      - Aspen: no member month at 21 trading days (3 at 252).
+      - CR, SW and WestRock: none in these months. Noble, Core Lab, IHS
+        Markit, SunPower, Uniti and Navient: no member month and no hold, in
+        any month.
+      (d) LEFT AS THEY ARE, by his word, and still flagged by the count:
+      Realogy (the lab's number for it is a subsidiary's; 9 member months,
+      2018-19, none handed a flagged bar) and Apollo, Ferguson, Marvell and
+      Roivant (no member month handed a flagged bar). Q and SKYD are flagged
+      by the count and cut already by the lab's pieces.
+      ON 2021-26, reported beside Phase 0's numbers and not in their place
+      (the same result file): with every cut the baselines are +0.0274 (t
+      1.80) for the S&P 500 and +0.0200 (t 1.47, 59 months) for the S&P 400,
+      the saved figures to the rounding; with every correction and every
+      cut, +0.0268 (t 1.77) and +0.0207 (t 1.53).
+    failures_ruled: >
+      RECORDED ON 8 DEC 2026 (11:52am NZ, from the clock), BEFORE THE RUN, on
+      Tane's ruling of that day (CHANGELOG.md, "a fresh session, 11:40am").
+      Nothing above is edited. Nothing had been computed for this test: no
+      score, and no return dated before 1 September 2021. NOTHING IN THE
+      LAB'S CODE OR TABLES IS CHANGED BY IT.
+      (a) EXE STAYS "GONE" (Chesapeake; the keys EXE and CHK hold the same
+      bars): gone at its last traded bar before the gap, 26 June 2020, by the
+      gap rule as it stands. Tane: "A failure is not a pass: for a pass
+      (Arconic, Alcoa, PROG) the company carries on and no return is right;
+      for a failure the old holders lost everything, and the return to the
+      last traded close keeps most of the fall." The filing is cited on the
+      Phase 4 list (a_bankruptcy_read_as_a_return_under_exe). What the rule
+      decides, counted from days (results/exe_gap_check.json, made at commit
+      ad46de4): 2 member months of the S&P 400 at 126 trading days and 8 at
+      252, entered July 2019 to February 2020; none at 21 or 63 trading days;
+      none for CHK.
+      (b) EXE COUNTS IN THE FAILURE SENSITIVITY CHECK (secondary test g, at
+      -30% and at -100%), by his word. Read against the check's registered
+      exclusion, from the log's text alone (results/failures_exe_civi.json):
+      the two logs remove the name three times (S&P 500, 19 March 2018, as
+      CHK; S&P 400, 27 February 2020, as CHK; S&P 400, 24 March 2025, as
+      EXE), each time for a change of market capitalisation. None reads as a
+      takeover or a merger and none says the company was renamed, so the
+      registered exclusion does not shut the name out. AS REGISTERED ON 4 DEC
+      AND STILL TRUE: no member hold of 21 trading days reaches the gap, so
+      at the main test's hold the check changes no name-month of EXE's. The
+      member months of (a) are at 126 and 252 trading days; whether the
+      sensitivity check is also run at those holds is not registered, and is
+      not decided here.
+      (c) CIVI IS ALSO A FAILURE, by his word (Bonanza Creek's reorganisation
+      in bankruptcy, 1 May 2017). NOT CHANGED: its day stays "no return
+      across" (split_lists_corrected). Counted from days (the same result
+      file): 1, 3, 6 and 12 months of the calendar have a hold that gets no
+      return because of the day, at 21, 63, 126 and 252 trading days, and
+      NONE of them is a member month of the key in either index (its member
+      months are the S&P 400's, October 2023 to January 2026). So giving CIVI
+      the gap rule's ending would move no member month, of this test or of
+      any other. Brought to Tane; his to say.
+    failures_ruled_afternoon_of_8_dec: >
+      RECORDED ON 8 DEC 2026 (12:42pm NZ, from the clock), BEFORE THE RUN, on
+      Tane's answers of that afternoon (CHANGELOG.md, "a fresh session,
+      12:30pm"). Nothing above is edited. Nothing had been computed for this
+      test: no score, and no return dated before 1 September 2021.
+      (a) THE FAILURE SENSITIVITY CHECK RUNS AT EVERY HOLD AT WHICH THIS TEST
+      REPORTS A FIGURE. Tane: "EXE: yes. The failure sensitivity check runs at
+      every hold at which WS00-H2016 reports a figure, 126 and 252 included."
+      So secondary test (g), at -30% and at -100%, with the takeover
+      exclusion as registered, is run on the main test at 21 trading days AND
+      on each hold of secondary test (e): 63, 126 and 252 trading days. This
+      settles what failures_ruled (b) left open. At 126 and 252 trading days
+      it reaches EXE's member months (2 and 8, results/exe_gap_check.json).
+      As for every secondary test, none of these runs can rescue the main
+      result. SAID, NOT COUNTED: what the check reaches at 63, 126 and 252
+      trading days has been counted for EXE only; "what the check can reach"
+      above was counted at 21 trading days.
+      (b) CIVI GETS THE GAP RULE'S ENDING. Tane: "CIVI: give it the gap rule's
+      ending ("gone"), for the same reason as EXE. Record it; no member month
+      moves." This settles failures_ruled (c). The row of the table of fixes
+      for 1 May 2017 (research/workstreams/phase-1/split_list_fixes.csv) now
+      ends "gone": the stretch before the day ends as it ends at a bankruptcy
+      gap, so a hold that contains the day runs to the last traded close, 28
+      April 2017. No close changes, and the bars from 1 May 2017 stay a
+      stretch of their own. The price door reads the new ending (commit
+      2252278, tests first). COUNTED AGAIN ON THE CHANGED TABLE, from days and
+      price levels only (results/civi_gone_check.json, made at commit
+      2252278): the ruling changes the answer of 1, 3, 6 and 12 holds of the
+      calendar at 21, 63, 126 and 252 trading days, and NONE is a member
+      month of the key in either index; none of its 28 member months (S&P
+      400, October 2023 to January 2026) is priced by the stretch before the
+      day; and in all 28 the loader hands the engine the same closes as
+      before. So no member month moves, of this test or of any other. Like
+      EXE, CIVI's removal does not read as a takeover, so the registered
+      exclusion of test (g) does not shut it out; no member hold reaches its
+      day, so the check changes none of its name-months.
+      (c) THIS TEST WAITS FOR GATE P1-G7 TO PASS. Tane: "WS00-H2016 waits for
+      this gate to pass: it runs once, and its secondary tests are at 63, 126
+      and 252 days." P1-G7, the calibration, did not pass on 8 Dec
+      (registry phase-1.yaml). The test does not run until it has, on a new
+      seed and range registered before that second run. Until then a figure
+      at a hold longer than 21 trading days is reported with both t's, marked
+      "not calibrated", with no verdict (phase-1.yaml,
+      decisions_added_8_dec_2026).
+    long_holds_and_the_bar_amended_8_dec: >
+      RECORDED ON 8 DEC 2026 (2:08pm NZ, from the clock), BEFORE THE RUN, on
+      Tane's answers of that afternoon (CHANGELOG.md, "a fresh session,
+      1:50pm"). AN AMENDMENT TO SECONDARY TESTS (e) AND (g) AND TO THE BAR.
+      Nothing above is edited. Nothing had been computed for this test: no
+      score, and no return dated before 1 September 2021.
+      (a) SECONDARY TEST (e) AT 63 AND 126 TRADING DAYS. Tane: "only dates
+      whose holds do not overlap. The offset is fixed now, before any
+      result: holds that start in the window's first month. The other
+      offsets are shown beside it, with no verdict from them. The bar is the
+      exact Student's t at those dates less one." THE WINDOW is this test's
+      own dates in each index, as its gates fix them: its first month is the
+      first month entered that passes the gates, in that index. The figure
+      with a t that is judged is the composite's mean IC on that month and
+      every 3rd (63 trading days) or 6th (126) calendar month after it, by
+      the ordinary t, mean / (sd / root of those dates), against the exact
+      Student's t at those dates less one. The other offsets (two at 63
+      days, five at 126) are shown beside it with their dates, mean IC and
+      t; no bar is held against them and no verdict is taken from them. A
+      month with no IC is not replaced by its neighbour. As registered in
+      (e), each hold counts only on dates whose holding period ends before
+      the stored window. The platform's t and the Newey-West t on every
+      month are still shown, marked "not calibrated", with no verdict.
+      (b) SECONDARY TEST (e) AT 252 TRADING DAYS. Tane: "figures only. The
+      mean IC at each offset, no t, no verdict." The composite's mean IC on
+      each of the 12 offsets, with its number of dates. No t, no bar and no
+      verdict at any offset.
+      (c) SECONDARY TEST (g) AT THOSE HOLDS (the failure sensitivity check,
+      run at every hold by failures_ruled_afternoon_of_8_dec) is reported
+      the same way: at 63 and 126 trading days on the fixed offset with the
+      other offsets beside it, at 252 trading days as figures only.
+      (d) THE BAR, AT EVERY HOLD. Tane: "The lab's own tests use the exact
+      Student's t at every degree of freedom. P1-G1 keeps the engine's
+      function, since it copies production." THE LEAD'S READING, for him to
+      overrule before the run if it is not what he meant: this test is one
+      of the lab's own, so every bar in it is the exact figure
+      (research.lab.stats.students_t_bar): the two-sided 5% Student's t at
+      the dates less one for the main test and for secondary tests (b), (c),
+      (d), (f) and (g), in place of engine.screener_validation.t_critical as
+      written in `statistic` above; and for secondary test (a) the exact
+      two-sided Student's t at 5% shared between the four factors (1.25%
+      each), in place of bonferroni_t_threshold(4, df). The engine's figure
+      is shown beside each. The engine's own note says the two agree within
+      0.005 from 5 degrees of freedom up; measured on 8 Dec 2026 they agree
+      to four places from 9 up (phase_4_list,
+      the_bar_function_below_5_degrees_of_freedom).
+      (e) THE REMEDY IS NOT YET CALIBRATED. Its second calibration run
+      (phase-1.yaml, second_calibration_run_of_p1_g7; seed 8122026, six
+      counts inside 12 to 29) had not been made when this was written. This
+      test still waits for gate P1-G7 to pass, as registered in
+      failures_ruled_afternoon_of_8_dec (c), and the verdict of the fixed
+      offset is given only once that run has passed and Tane has said so.
+    what_the_failure_check_reaches_at_each_hold: >
+      COUNTED ON 8 DEC 2026 (2:30pm NZ, from the clock), BEFORE THE RUN, on
+      Tane's word of that afternoon ("count from dates alone, before the
+      run, what the failure check reaches at 63, 126 and 252 days, as at
+      21"). Nothing above is edited. From days and the logs' text only
+      (research/workstreams/phase-1/failure_check_reach.py, its rule
+      committed first at 9a401a1; results/failure_check_reach.json): no
+      return was computed for a month entered before 1 September 2021.
+      THE RULE COUNTED: a member month entered from January 2016 whose hold
+      ends before the index's stored window; the name gone inside the hold
+      by the returns door's own rule, followed from days (held to the door's
+      own answer on 208,669 holds entered from September 2021: none
+      differs); its going a failure by secondary test (g)'s words. "The
+      log's reason for the name's removal" is read as any removal of the key
+      in either log; the removals of each reached name are in the result.
+      S&P 500: the check reaches NO member month at any hold (34,336, 33,326,
+      31,811 and 28,276 member months counted at 21, 63, 126 and 252 trading
+      days; 61, 185, 349 and 598 of them have the name gone inside the hold,
+      none with a failure reading; 2, 6, 11 and 17 end at a gap and are shut
+      out as a takeover, a merger or a rename). So at every hold the S&P 500
+      runs of the check will equal the result they stand beside.
+      S&P 400 (26,400, 25,600, 24,400 and 22,000 member months counted):
+        21 trading days    1   SCOR 1 (February 2017), as registered on 4 Dec
+        63 trading days    3   SCOR 3
+        126 trading days   7   SCOR 6, EXE 1
+        252 trading days  23   SCOR 12, EXE 7, OAS 2, SPN 1, VAL 1
+      SCOR is a failure by the log (delisted); EXE, OAS, SPN and VAL are
+      failures at a gap. EXE: 1 member month at 126 trading days (February
+      2020) and 7 at 252 (August 2019 to February 2020), where
+      results/exe_gap_check.json counted 2 and 8 whose hold reaches the gap.
+      The two not reached (January 2020 at 126 trading days, July 2019 at
+      252) are holds whose last five trading days hold the last traded bar,
+      26 June 2020: the door does not call the name gone there, and the
+      return is to that same last close. CIVI: none, as recorded (no member
+      hold reaches its day).
+      SAID, as on 4 Dec, so that "the check moved little" is not read as
+      "failures do not matter": the logs' wording and the dates of leaving
+      an index are why. Most names that failed had left their index, for
+      size, before their shares stopped trading.
+    the_bar_confirmed_and_the_report_amended_8_dec: >
+      RECORDED ON 8 DEC 2026 (3:50pm NZ, from the clock), BEFORE THE RUN, on
+      Tane's answers of that afternoon (CHANGELOG.md, "a fresh session,
+      3:44pm"). Nothing above is edited. Nothing had been computed for this
+      test: no score, and no return dated before 1 September 2021.
+      (a) THE BAR IS THE EXACT STUDENT'S t, CONFIRMED. Tane: "Yes: WS00-H2016
+      uses the exact Student's t, with the engine's figure beside each." So
+      the lead's reading in long_holds_and_the_bar_amended_8_dec (d) stands
+      as written and is no longer open: the two-sided 5% Student's t at the
+      dates less one for the main test and for secondary tests (b), (c),
+      (d), (f) and (g); for secondary test (a) the exact figure at 5% shared
+      between the four factors; the engine's figure shown beside each.
+      (b) THE PLATFORM'S t AND THE NEWEY-WEST t AT A LONG HOLD LEAVE THE
+      REPORT. Tane: "Take the platform's t and the Newey-West t at long
+      holds out of the report; keep them in the result files only." This
+      amends the last sentence of long_holds_and_the_bar_amended_8_dec (a)
+      ("still shown, marked 'not calibrated', with no verdict"): at 63, 126
+      and 252 trading days this test's written report does not show them or
+      the bar they were held to; its result file keeps them, marked "not
+      calibrated", with no verdict. What is judged at 63 and 126 trading
+      days is unchanged: the fixed offset, by the remedy; at 252 trading
+      days, figures only (registry phase-1.yaml,
+      decisions_added_8_dec_2026_late_afternoon).
+      (c) THIS TEST STILL WAITS FOR GATE P1-G7. Tane: "Do not change 12 to
+      29: P1-G7 stays failed as registered ... I decide what follows after
+      the measurement." The measurement (phase-1.yaml,
+      measurement_on_the_real_returns_4000_features) is not a gate and does
+      not release this test.
+    bkh_and_nwe_given_their_company_numbers_8_dec: >
+      RECORDED ON 8 DEC 2026 (4:15pm NZ, from the clock), BEFORE THE RUN AND
+      BEFORE THE TABLE WAS CHANGED, on Tane's answer of that afternoon
+      (CHANGELOG.md, "a fresh session, 3:44pm"): "BKH: 0001130464. NWE:
+      0000073088 to 1 October 2023, 0001993004 from 2 October 2023, provided
+      the filing shows a one-for-one share exchange; cite that sentence.
+      Then the 2 SEC calls, and put all three into the lab's table, recorded
+      under WS00-H2016 first with what it touches." Nothing above is edited.
+      Nothing had been computed for this test: no score, and no return dated
+      before 1 September 2021. AN IMPLEMENTATION FIX, of the same kind as
+      company_numbers_corrected above, whose point (3) it closes: a key with
+      no company number is a data gap, not part of the score's definition.
+      WHAT WAS MISSING: neither ticker is on SEC's list of 2 December 2026,
+      so the lab's lists gave BKH and NWE no company number in any month, and
+      in every member month they had no filings and no fundamental factor.
+      WHAT IS PUT IN, three rows of earlier_numbers.csv (the list
+      research.lab.company_numbers.number_for reads):
+      BKH is 0001130464 (Black Hills Corp /SD/, on SEC's record Bright
+      Horizon Energy Corp since 16 November 2026) from 4 January 2016 to its
+      last member day, 1 December 2026: SEC's dated ticker lists carry BKH as
+      that number on all 58 copies, and it is the only candidate whose own
+      annual reports state BKH (0001130464-15-000083, 0001193125-26-046028).
+      NWE is 0000073088 (NorthWestern Corp) from 4 January 2016 to 1 October
+      2023, and 0001993004 (NorthWestern Energy Group, Inc.) from 2 October
+      2023 to its last member day, 1 December 2026.
+      THE PROVISO, cited from the successor's own annual report filed 15
+      February 2024 (0001993004-24-000006): "In this reorganization,
+      shareholders of NW Corp (the predecessor publicly held parent company)
+      became shareholders of NorthWestern Energy Group, maintaining the same
+      number of shares and ownership percentage as held in NW Corp
+      immediately prior to the reorganization." And, in the same report:
+      "On October 2, 2023, pursuant to an internal merger transaction,
+      NorthWestern Energy Group became the successor issuer to NW Corp". THE
+      LEAD'S READING, for Tane to overrule before the run: the words "one
+      for one" are not in that report; every holder keeping the same number
+      of shares is one new share for each old share.
+      WHAT IT TOUCHES, counted before the change from the lab's membership
+      (results/bkh_nwe_numbers.json at commit 9e0d7cd and
+      results/bkh_nwe_table_effect_before.json at commit 1b9b658, which
+      agree): BKH has 132 member months, all in the S&P 400, 68 of them
+      entered before September 2021; NWE has 123, all in the S&P 400, 59
+      before September 2021. In none of the 255 did the key mean a company
+      number. So in this test's window it is 127 member months of the S&P
+      400 (68 and 59) that go from no filings to their company's filings;
+      the S&P 500 is not touched. Only NorthWestern Corp's number falls in
+      this test's window: the successor's first month is November 2023.
+      THE MONTH OF THE CHANGE. October 2023 is scored on 29 September and
+      entered on 2 October 2023, so both of NWE's rows cover it, and the
+      lab's rule is that a company is never chosen between. It is not a
+      choice here: what was public on the score day was NorthWestern Corp's.
+      research.lab.company_numbers.number_for now gives the month to the one
+      row whose own days hold the score day, and still stops where two rows
+      both hold it or neither does (tests first; one seen to fail). COUNTED
+      before the change, on the lists as they stood: of the 119,347 member
+      months of the two indexes none is covered by rows of two companies,
+      and no key has rows of more than one company. So the new rule moves
+      no month's answer but NWE's October 2023.
+      NOT DONE, listed for Tane: NorthWestern Corp's filings are not carried
+      on into the successor's months. A carried-on row (his rule of 5 Dec)
+      is read only for the number a key has today, and NWE has none. It
+      falls outside this test's window.
+    the_placebo_bar_added_8_dec: >
+      RECORDED ON 8 DEC 2026 (5:38pm NZ, from the clock), BEFORE THE RUN, on
+      Tane's answers of that evening (CHANGELOG.md, "a fresh session,
+      5:30pm"), with the measurement on the real returns in front of him
+      (phase-1.yaml, measurement_on_the_real_returns_4000_features: on the
+      2021-24 history 7.25% of sticky noise clears the Student's bar at 21
+      trading days). AN AMENDMENT TO THE BAR OF THE MAIN TEST AND OF
+      SECONDARY TESTS (e) AND (g). Nothing above is edited. Nothing had been
+      computed for this test: no score, no return dated before 1 September
+      2021, and no number drawn from the seed below.
+      TANE: "WS00-H2016, amended now, before its run: inside the one run,
+      score 4,000 sticky noise features (a seed registered now) on the same
+      2016-2021 months. At every hold that gets a verdict, the composite
+      must clear BOTH the exact Student's t bar and the t that 5% of that
+      noise clears (same sidedness as the ordinary bar). Report both bars,
+      the t, and the share of noise beyond it."
+      (a) THE SEED IS 20162021, written here before any number was drawn.
+      Not 20261204, 20261208, 63126252, 40002112, 8122026, 21004000 or
+      26120808 (gate P1-G8's). One draw for each index, inside the one run.
+      (b) THE NOISE. For each index, 4,000 sticky noise features (one
+      number a name, held all period) in ten blocks of 400: block c (0 to 9)
+      is research.lab.calibration.draw from the seed [20162021, 500, c] for
+      the S&P 500 and [20162021, 400, c] for the S&P 400, its sticky part
+      only, for the months of that index that pass this test's gates and
+      the names that are members in any of them. THE LEAD'S READING of "on
+      the same 2016-2021 months": a noise feature has a value for exactly
+      the member months the composite has a score for, and its rank IC is
+      worked out on this test's own returns (total return, the WS00-U4
+      rule), so the noise is measured on the same names, months and returns
+      as the composite.
+      (c) THE HOLDS THAT GET A VERDICT: 21 trading days, the main test (the
+      ordinary t on every month that passes the gates); 63 and 126 trading
+      days, secondary test (e), by the remedy (the ordinary t on the fixed
+      offset, long_holds_and_the_bar_amended_8_dec). At 252 trading days
+      there are figures only and no bar of either kind.
+      (d) BOTH BARS. At each such hold THE NOISE BAR is the |t| that 5% of
+      that index's 4,000 noise features are beyond
+      (research.lab.stats.t_that_a_share_are_beyond). The composite CLEARS
+      THE BAR only if its |t| is above the exact Student's bar AND above the
+      noise bar. Two-sided, as the ordinary bar is. So in
+      reading_fixed_in_advance, "at or beyond the bar" and "inside the bar"
+      are read against BOTH: positive and beyond both is supporting
+      evidence; positive and not beyond both is consistent with the
+      baseline and still unproven; negative and beyond both is evidence
+      against the score.
+      (e) REPORTED at each such hold, per index: the Student's bar (with the
+      engine's figure beside it), the noise bar (with its interval from
+      ranks), the composite's t, and THE SHARE OF THE 4,000 NOISE FEATURES
+      WHOSE |t| IS BEYOND THE COMPOSITE'S |t|. THE LEAD'S READING of "the
+      share of noise beyond it": "it" is the composite's t. Shown beside:
+      the share of the noise beyond the Student's bar.
+      (f) SECONDARY TEST (g), the failure sensitivity runs: the same rule,
+      with the noise scored on each run's own returns.
+      (g) NOT SETTLED, LISTED FOR TANE BEFORE HIS GO: the secondary tests
+      that are not the composite on every scored member, (a) each factor
+      alone, (b) valuation alone, (c) the composite sector-neutral, (d) the
+      platform version, (f) the names with all four factors. His words name
+      the composite. Until he says, each keeps the Student's bar as
+      registered and is labelled "Student's bar only: no noise bar".
+      (h) THE RULE IS CHECKED FIRST: gate P1-G8 (phase-1.yaml), on the
+      validation months, on the seed 26120808.
+      (i) WHAT RELEASES THIS TEST. Tane: "WS00-H2016 is released only when
+      P1-G8 passes, the points below are closed or recorded as known limits,
+      and I give my go." This takes the place of "waits for gate P1-G7 to
+      pass" in failures_ruled_afternoon_of_8_dec (c),
+      long_holds_and_the_bar_amended_8_dec (e) and
+      the_bar_confirmed_and_the_report_amended_8_dec (c). P1-G7 stays failed
+      on record.
+      (j) THE THREE READINGS ARE CONFIRMED. Tane: "All three readings
+      confirmed." NorthWestern's sentence is a one-for-one exchange; the
+      month of a change of company goes to the earlier company; "the
+      distribution day" is the day in the table of fixes. Nothing in
+      bkh_and_nwe_given_their_company_numbers_8_dec is open any longer but
+      the carrying on of NorthWestern Corp's filings, which he has put AFTER
+      this test and before Phase 2.
+    spin_offs_take_the_engines_factor_8_dec: >
+      RECORDED ON 8 DEC 2026 (6:20pm NZ, from the clock), BEFORE THE RUN AND
+      BEFORE ANY ROW OF THE TABLE OF FIXES WAS CHANGED, on Tane's answers of
+      that evening (CHANGELOG.md, "a fresh session, 5:30pm"): "One rule:
+      wherever a first close is cited and pulled, the engine's factor is
+      used. DHR, APD, DOV, FTV (and the two within 1%) move to it. Count what
+      moves, and record it under WS00-H2016 first." Nothing above is edited.
+      Nothing had been computed for this test: no score, and no return dated
+      before 1 September 2021. AN IMPLEMENTATION FIX to the price series the
+      test's returns and momentum are read from, of the same kind as
+      split_lists_corrected above.
+      WHAT MOVES, 15 rows of split_list_fixes.csv. From "as is" (the price
+      files' own closes) to "spin-off factor" (the engine's factor in the
+      place of the listed one): DHR 5 Jul 2016, APD 3 Oct 2016, DOC 1 Nov
+      2016, CAG 10 Nov 2016, VNO 18 Jul 2017, DOV 9 May 2018, DXC 1 Jun
+      2018, HON 1 Oct 2018, HON 29 Oct 2018, VFC 23 May 2019 and FTV 9 Oct
+      2020 (new listings, their first bar on the listed day;
+      results/spin_off_as_is_first_closes.json); HPE 3 Apr 2017, HPE 1 Sep
+      2017 and FMC 4 Mar 2019 (a company that already traded was handed
+      out, by his general rule; results/spin_off_closes_by_rule.json). From
+      "remove" to "spin-off factor": EBS 1 Aug 2016 (Aptevo: its bars begin 8
+      trading days before the listed day, inside his 10; the same file).
+      WHAT THE MOVE DOES. Every adjusted close BEFORE the day is multiplied
+      by the engine's factor times the listed factor (for EBS, whose listed
+      factor is already taken out, by the engine's factor): DHR 1.0129, APD
+      0.9831, DOC 1.0003, CAG 0.9925, VNO 0.9977, DOV 0.9779, DXC 1.0077, HON
+      1.0000 and 1.0014, VFC 0.9966, FTV 1.0292, HPE 1.0015 and 1.0073, FMC
+      1.0035, EBS 0.9554. Closes on and after the day do not change, so a
+      figure moves only if it is read across the day.
+      WHAT IT TOUCHES, counted from days alone before the change
+      (research/workstreams/phase-1/as_is_moves_count.py, committed first at
+      ee922c1; results/as_is_moves_count.json; no price and no return read).
+      Member months whose hold contains one of the 15 days, entered before 1
+      September 2021: S&P 500, 12 at 21 trading days, 39 at 63, 82 at 126
+      and 157 at 252; S&P 400, NONE at any hold (Emergent's 16 member months
+      of the S&P 400 are none of them near its day). Member months whose
+      twelve-month momentum (the engine's look-back of 400 days) looks back
+      over one of the days: S&P 500, 180 entered before 1 September 2021;
+      S&P 400, none. So in this test's window the fix moves 12 returns of
+      the S&P 500's main test (one a row, two for FMC, none for DXC, HPE and
+      EBS) by the figures above, and the momentum of 180 S&P 500 member
+      months; the S&P 400's inputs do not move.
+      AFTER THE WINDOW (the years already measured): no hold entered from 1
+      September 2021 contains any of the days. Three member months do look
+      back over one: FTV's, entered September, October and November 2021
+      (closes before 9 October 2020 scaled by 1.0292).
+      WHAT DOES NOT MOVE, 9 rows left "as is", each listed for Tane: CUZ 7
+      Oct 2016, XRX 3 Jan 2017, AIV 15 Dec 2020 and DELL 2 Nov 2021 (the
+      engine's factor is 5.46%, 8.58%, 8.97% and 5.52% from the series' own;
+      Tane on PKY: "a 5.5% gap is too big to take on trust"; the lead's
+      reading is that a gap that reads 5.5% or more is not moved and is
+      brought to him); MET 7 Aug 2017, DD and DWDP 2 Apr 2019 (the new
+      company has bars more than 10 trading days before its listed day, 15
+      and at least 21, so his rule for bars before the day does not cover
+      them); HSIC 8 Feb 2019 (its rate is an expectation to one figure,
+      "approximately 0.4"); TT 2 Mar 2020 (no rate in the completion 8-Ks or
+      the registration filing). A KNOWN LIMIT UNTIL HE RULES: for these nine
+      the test reads Alpaca's own adjustment across the day.
+    open_points_before_the_go_8_dec: >
+      RECORDED ON 8 DEC 2026 (6:39pm NZ, from the clock), BEFORE THE RUN.
+      Tane: "WS00-H2016 is released only when P1-G8 passes, the points below
+      are closed or recorded as known limits, and I give my go." Nothing
+      above is edited. Nothing had been computed for this test: no score,
+      and no return dated before 1 September 2021. GATE P1-G8 PASSED on 8
+      Dec 2026 (phase-1.yaml). What follows is every point still open, each
+      either a known limit or a ruling he has yet to give. NONE IS CLOSED BY
+      THE LEAD.
+      (1) A FAULT IN THE ADJUSTED SERIES, FOUND 8 DEC AND NOT FIXED: A
+      DIVIDEND ALPACA'S LIST HOLDS TWICE IS TAKEN OUT TWICE. Measured on
+      price levels (research/workstreams/phase-1/double_dividend_rows.py,
+      results/double_dividend_rows.json): of 45 symbol-days on which the
+      list of cash dividends holds one dividend more than once at one rate
+      (41 under two CUSIPs), 25 read as carried for every row, 19 are too
+      small to tell (each within 0.06% of the doubled figure) and none
+      reads as carried once. Where a dividend is carried twice the series'
+      return across the ex-day is too high by one dividend. In this test's
+      window, by days alone (results/double_dividend_touch.json): 10 member
+      holds of the S&P 500 contain one of the 25 days at 21 trading days
+      (32 at 63, 65 at 126, 139 at 252), and none of the S&P 400. The
+      largest: Aimco on 3 November 2020, one special dividend of 8.20 a
+      share by its own filing (0001193125-20-274940), carried twice: the
+      return across that day is too high by 34.28%, in the month entered 2
+      November 2020. The others in the window are under 3.4% (Aimco three
+      more times, SL Green twice, Federal Realty three times, Seagate). THE
+      DIRECTION: it overstates a payer's return, the opposite of limit (7)
+      above. No rule is adopted: a fix is Tane's to choose, and it would be
+      an implementation fix recorded here before the run.
+      (2) NINE SPIN-OFFS STILL READ ALPACA'S OWN ADJUSTMENT
+      (spin_offs_take_the_engines_factor_8_dec): CUZ, XRX, AIV and DELL (a
+      gap that reads 5.5% or more); MET, DD and DWDP (the new company
+      traded more than 10 trading days before its listed day); HSIC (an
+      expected rate to one figure); TT (no rate).
+      (3) THREE MORE SPIN-OFFS OF THE WINDOW ARE IN NO LIST OF THE LAB'S,
+      read in their filings on 8 Dec (results/steps_2016_2021_filings.json):
+      Varian on 30 January 2017 (Varex, 0.4 of a share: 0001193125-17-022651),
+      TechnipFMC on 16 February 2021 (Technip Energies, one for five:
+      0001681459-21-000043) and DTE on 1 July 2021 (DT Midstream, one for
+      two: 0001193125-21-205726). Their symbols and first closes are not
+      cited or pulled, so the series keeps Alpaca's own adjustment.
+      (4) THREE SPECIAL DIVIDENDS THE SERIES CARRIES AND ALPACA'S LIST LACKS,
+      read in filings the same day: Equity Residential's 8.00 on 1 March
+      2016 (the key VMRK; 0000906107-16-000037), Symantec's 4.00 on 4 March
+      2016 (0000849399-16-000022) and NortonLifeLock's 12.00 on 3 February
+      2020 (0001104659-20-011259), both the key GEN. The series' step on
+      each day is the dividend's, so the returns this test reads are right
+      there; only the lab's lists of events lack them.
+      (5) ALTABA'S STEP OF 24 SEPTEMBER 2019 (the key YHOO, 3.668) is said
+      by no filing read. It was not an index member that month.
+      (6) THE PLACEBO BAR'S REACH: the secondary tests that are not the
+      composite on every scored member, (a), (b), (c), (d) and (f), have no
+      noise bar until he says (the_placebo_bar_added_8_dec, g).
+      (7) EIGHT KEYS HAVE NO PRICE SERIES IN THE WINDOW. Six are second
+      share classes that are never priced, each the same company as a key
+      that is priced in every one of its months (GOOG through GOOGL, NWS
+      through NWSA, FOX through FOXA, DISCK through DISCA, UA through UAA,
+      TFCF through TFCFA). ACE and TW are members only in January 2016,
+      which has no price for any name.
+    rulings_on_the_open_points_8_dec_night: >
+      RECORDED ON 8 DEC 2026 (8:46pm NZ, from the clock), BEFORE THE RUN, on
+      Tane's answers of that night to the points of
+      open_points_before_the_go_8_dec (CHANGELOG.md, "a fresh session,
+      8:30pm", his words in full). Nothing above is edited. Nothing had been
+      computed for this test: no score, no return dated before 1 September
+      2021, and no number drawn from the seed 20162021.
+      (a) THE MAIN RESULT IS THE ONLY VERDICT. Tane: "WS00-H2016's secondary
+      tests: figures and both t's, no verdict. Amend that now, before the
+      run. The headline result is the only verdict." AN AMENDMENT to
+      secondary_tests, to long_holds_and_the_bar_amended_8_dec (a) and (c)
+      and to the_placebo_bar_added_8_dec (c), (f) and (g). The primary test,
+      the composite's mean IC and its t at 21 trading days on the months
+      that pass the gates, one an index, is held to both bars and read by
+      reading_fixed_in_advance: that is the only verdict this test gives.
+      EVERY secondary test, (a) to (g), is reported as figures: its mean IC
+      and its dates, the ordinary t and the Newey-West t beside it; at 63
+      and 126 trading days the fixed offset's t as registered, with the two
+      overlapping t's in the result file only; at 252 trading days figures
+      only. Each bar already registered for it is SHOWN beside its t (the
+      exact Student's bar; for (e) at 63 and 126 trading days and for the
+      runs of (g), also the noise bar and the share of the noise beyond the
+      t). NO secondary test is said to clear or not to clear a bar. THE
+      LEAD'S READING, for him to overrule before his go: "the headline
+      result is the only verdict" covers (e) and (g) too, which
+      the_placebo_bar_added_8_dec had given a verdict; and "both t's" are
+      the ordinary t and the Newey-West t. This settles
+      open_points_before_the_go_8_dec (6) and the_placebo_bar_added_8_dec
+      (g). As before, no secondary test can turn the primary result.
+      (b) HIS STANDING RULE (research/RULES.md): "an item that touches no
+      member month in the test window, or moves no member hold by more than
+      1%, is recorded as a known limit without asking me."
+      (c) KNOWN LIMITS BY HIS WORD, each SAID WITH THE RESULT. HSIC, 8
+      February 2019 (Covetrus): "an expected rate is not a cited rate. As
+      is, listed." TT, 2 March 2020: no rate; as is, listed (his word of
+      5:30pm). TechnipFMC, 16 February 2021 (Technip Energies, one for
+      five, listed in Paris): "a known limit"; the series keeps Alpaca's own
+      adjustment. Altaba's step of 24 September 2019 (the key YHOO): "leave
+      it, listed"; not a member that month. For these the test reads the
+      series as Alpaca adjusted it. This settles
+      open_points_before_the_go_8_dec (5), and (2) and (3) in part.
+      (d) TO BE FIXED BEFORE THE RUN, each recorded under this test WITH
+      WHAT IT TOUCHES BEFORE ANY SERIES IS CHANGED, in its own entry below:
+      the dividends Alpaca's list holds twice ("where Alpaca's list holds
+      one dividend twice, take it out once"); CUZ, XRX, AIV and DELL to the
+      engine's factor ("Wherever terms and a close are cited and checked,
+      the engine's factor is used, whatever the gap"); MET, DD and DWDP
+      likewise, by his changed rule for bars before the listed day ("Bars
+      with no volume never count (the padded-bar rule). The limit for bars
+      with volume is 20 trading days. Dow and Brighthouse use the listed
+      day's close."); Varian (Varex) and DTE (DT Midstream), once their
+      first closes are pulled on his go ("cite the symbols and pull first
+      closes (calls counted and shown first)").
+      (e) STILL TRUE: this test is released only by his go. Its run script
+      lists every correction it uses and draws the noise from the seed
+      20162021.
+    seven_more_spin_offs_take_the_engines_factor_8_dec_night: >
+      RECORDED ON 8 DEC 2026 (8:59pm NZ, from the clock), BEFORE THE RUN AND
+      BEFORE ANY ROW OF THE TABLE OF FIXES WAS CHANGED, on Tane's answers of
+      that night (rulings_on_the_open_points_8_dec_night, d). Nothing above
+      is edited. Nothing had been computed for this test: no score, and no
+      return dated before 1 September 2021. AN IMPLEMENTATION FIX to the
+      price series, of the same kind as spin_offs_take_the_engines_factor_8_dec.
+      WHAT MOVES, 7 rows of split_list_fixes.csv, each from "as is" to
+      "spin-off factor": CUZ 7 Oct 2016 (New Parkway), XRX 3 Jan 2017
+      (Conduent), AIV 15 Dec 2020 (Apartment Income REIT) and DELL 2 Nov 2021
+      (VMware), whose terms and closes were cited and checked on 8 Dec and
+      which the lead had held back for a gap of 5.5% or more ("not a
+      threshold", Tane); MET 7 Aug 2017 (Brighthouse) and DD and DWDP 2 Apr
+      2019 (Dow), by his changed rule for bars before the listed day: the
+      saved answers judged again with no call
+      (results/spin_off_closes_by_changed_rule.json: Brighthouse has 14 bars
+      with volume before its day, the furthest 15 trading days before, and 1
+      with none; Dow has 21 bars before its day, none with volume; both
+      pass; Aptevo's and New Parkway's factors are unchanged by the changed
+      rule). THE ENGINE'S FACTORS: CUZ 0.7443, XRX 0.7152, AIV 0.1172, DELL
+      0.4789, MET 0.8964, DD and DWDP 0.6606.
+      WHAT THE MOVE DOES. Every adjusted close BEFORE the day is multiplied
+      by the engine's factor times the listed factor: CUZ 1.0546, XRX 1.0858,
+      MET 1.0057, DD and DWDP 0.9823, AIV 1.0897, DELL 0.9448. Closes on and
+      after the day do not change.
+      WHAT IT TOUCHES, counted from days alone before the change
+      (research/workstreams/phase-1/as_is_moves_count_night.py, committed
+      first at 55bc4d0; results/as_is_moves_count_night.json; no price and
+      no return read). Member months whose hold contains one of the 7 days,
+      entered before 1 September 2021: S&P 500, 4 at 21 trading days (one
+      each for XRX, MET, DWDP and AIV), 13 at 63, 24 at 126 and 49 at 252;
+      S&P 400, NONE at any hold. Member months whose twelve-month momentum
+      looks back over one of the days: S&P 500, 39 entered before 1
+      September 2021 (XRX 13, MET 13, DD 11, DWDP 2); S&P 400, 13 (Cousins).
+      AFTER THE WINDOW (the years already measured): NO hold entered from 1
+      September 2021 contains any of the days and NO member month looks
+      back over one. DELL was not a member of either index until September
+      2024: none of its 27 member months reads across 2 November 2021. So
+      by the count the move changes nothing measured on 2021-26, DELL's row
+      included; that is checked on the baseline itself beside the dividend
+      fix.
+      WHAT STAYS "AS IS", 2 spin-offs of the table, known limits by his
+      word: HSIC 8 Feb 2019 (an expected rate) and TT 2 Mar 2020 (no rate).
+    dividends_listed_twice_taken_out_once_8_dec_night: >
+      RECORDED ON 8 DEC 2026 (9:09pm NZ, from the clock), BEFORE THE RUN AND
+      BEFORE ANY SERIES WAS CHANGED (the price door had not been given the
+      table), on Tane's answer of that night: "Fix the doubled dividends
+      before the test: where Alpaca's list holds one dividend twice, take it
+      out once. Fix the 25 that read as doubled; put the other 20 through
+      the same check and list any it cannot settle. Record the fix under
+      WS00-H2016 with what it touches before any series changes". Nothing
+      above is edited. Nothing had been computed for this test: no score,
+      and no return dated before 1 September 2021. AN IMPLEMENTATION FIX to
+      the fully adjusted series the test's total returns are read from. What
+      is tested is unchanged. This settles open_points_before_the_go_8_dec
+      (1).
+      THE FAULT. Alpaca's fully adjusted series takes a dividend out once
+      for every row its list of cash dividends holds for it. Where the list
+      holds one dividend twice (one symbol, one ex-day, one rate; 41 of the
+      45 such symbol-days under two CUSIPs), the series' return across the
+      ex-day is too high by one dividend.
+      THE FIX (research.lab.double_dividends; research.lab.prices
+      .dividend_changes, applied by stretches_for to the fully adjusted
+      closes only; tests first). The fully adjusted closes BEFORE the ex-day
+      are multiplied by ONCE to the power of the rows less one, where ONCE
+      is the name's own close as traded the day before over that close less
+      the rate: each repeat comes out and one dividend stays in. The
+      split-adjusted closes (momentum, market cap) carry no dividend and are
+      not touched. The lab's list of dividend events counts a fixed
+      symbol-day once (research.lab.event_returns.dividends_by_symbol). A
+      ruling must find the step it was made on in the file, or the run
+      stops. The saved files and research/lab0 are not edited.
+      WHICH SYMBOL-DAYS (research/workstreams/phase-1/double_dividend_check
+      .py, its rule committed first at e5a6356; results/double_dividend_check
+      .json; the table dividends_listed_twice.csv). 43 OF THE 45 ARE FIXED.
+      The 25 the scan of 6:38pm read as carried for every row, by his word:
+      by what rounding allows (half a cent on each of the four closes) 22
+      of them read as every row and 3 CANNOT BE SETTLED, LISTED FOR HIM:
+      Aimco on 13 February and 14 May 2020 and Nabors on 11 March 2020 (the
+      adjusted closes are a few dollars or less, so half a cent allows both
+      figures; each step is within 0.007% of the doubled figure). Of the
+      other 20, 18 read as every row and are fixed (APA twice, BG, LIN,
+      MRVL, UFPI and SL Green twelve times); 2 CANNOT BE SETTLED AND ARE NOT
+      FIXED, LISTED: Aaron's on 16 September 2020 (0.04 a share; the ex-day
+      is not one of the key's own traded days) and GE on 25 June 2021 (0.01
+      a share; once and twice are 0.08% apart). None of the 45 reads as
+      carried once. The 43 are of 16 symbols: AIV, APA, BG, CHRD, F, FRT,
+      LIN, MRVL, NBR, NLY, SLG, STX, TDG, TPL, UFPI, XEL; 26 before 1
+      September 2021 and 17 from it; 32 fall in a month the key was a
+      member.
+      WHAT IT TOUCHES, counted from days alone before the door was given
+      the table (double_dividend_touch_fixed.py, committed first at b21b211;
+      results/double_dividend_touch_fixed.json; no return read). Member
+      months whose hold contains a fixed ex-day, ENTERED BEFORE 1 SEPTEMBER
+      2021 (this test's window): S&P 500, 16 at 21 trading days, 53 at 63,
+      115 at 126 and 269 at 252; S&P 400, 5, 15, 25 and 30 (SL Green, from
+      April 2021). At 21 trading days 5 of those holds move by more than
+      1%: Aimco entered 2 November 2020 by 34.28%, SL Green entered 1
+      December 2020 by 3.39%, Federal Realty entered 1 December 2020 by
+      1.25%, Aimco entered 1 May 2020 by 1.21% and 3 August 2020 by 1.11%.
+      The rest are under 1%.
+      ENTERED FROM 1 SEPTEMBER 2021 (the years already measured): S&P 500,
+      7 at 21 trading days, 19, 34 and 58; S&P 400, 4, 9, 14 and 16. At 21
+      trading days 3 move by more than 1%: TransDigm entered 1 August 2025
+      by 6.88%, Ford entered 3 February 2025 by 1.61%, Xcel entered 3 June
+      2024 by 1.02%. So Phase 0's total-return baseline read these too: its
+      effect on the 2021-26 baseline is measured and reported beside Phase
+      0's numbers, which are not overwritten.
+      NOT FIXED, A KNOWN LIMIT under his standing rule: GE's hold entered 1
+      June 2021 is too high by 0.08% if its dividend is carried twice (1
+      S&P 500 hold at 21 trading days in the window, 3, 6 and 12 at the
+      longer holds); Aaron's touches no member hold.
+      THE DIRECTION, said with the result: before the fix these holds
+      overstated a payer's return, the opposite of limit (7), which stands
+      (dividends missing from the list understate it).
+    rulings_before_stage_1_10_dec: >
+      RECORDED ON 10 DEC 2026 (12:54pm NZ, from the clock), BEFORE THE RUN, on
+      Tane's answers of that day to the six open points of the hand-over of
+      8 Dec (CHANGELOG.md, "a fresh session, 12:45pm", his words in full).
+      Nothing above is edited. Nothing had been computed for this test: no
+      score, no return dated before 1 September 2021, and no number drawn
+      from the seed 20162021.
+      (a) HIS GO IS FOR STAGE 1 ONLY. Tane: "My go for STAGE 1 only, after
+      everything below is done and committed. STOP with stage 1's result.
+      Stage 2 waits for a second go from me." Stage 1 is the checks that
+      read no return (gates_checked_before_any_return_is_read 1 to 3 and
+      comparability_check): the scores, the entry prices, the two gates, the
+      comparability check and the coverage tables. Stage 2, the returns and
+      every figure, is NOT run without his second go; then "run it in the
+      background, and touch nothing in the working copy until its result
+      file is written".
+      (b) BEFORE STAGE 1, by his word. A subagent that has not seen this
+      work compares the run script and research/lab/h2016.py with this
+      entry's text, line by line, reading no data; every mismatch it lists
+      is brought to him with what was done about it (CHANGELOG.md). "The
+      script refuses to run with an unclean working copy, and writes the
+      commit hash into its result. Tag that commit locally
+      (research/ws00-h2016-run); the tag is never pushed." THE LEAD'S
+      READING: each stage refuses to start if git shows any change or any
+      untracked file, and writes the commit it ran from into its result;
+      stage 2 also refuses if anything but a record or a result file differs
+      between stage 1's commit and its own, so that the tag names the code
+      both stages ran.
+      (c) VAREX AND DT MIDSTREAM TAKE THE ENGINE'S FACTOR, BEFORE THE RUN.
+      Tane: "yes, the 3 calls, before the test, noon to midnight NZ. Your
+      reading confirmed: the engine's factor goes into both series, and the
+      step in Alpaca's own adjusted series is taken out. Count what moves,
+      record it under WS00-H2016, build, level check." What moves is in its
+      own entry below, recorded before any series is changed.
+      (d) TECHNIP ENERGIES. Tane: "if TechnipFMC has member months whose
+      momentum reads across its day, apply the step Alpaca's own adjusted
+      series carries to the closes used for momentum; otherwise record it by
+      the materiality rule." Counted from days first; what is found and
+      what is done is in the same entry below. This takes the place of
+      "TechnipFMC ... a known limit" in
+      rulings_on_the_open_points_8_dec_night (c) where the count finds such
+      a month.
+      (e) THE LEVEL CHECK'S RULE FOR A DIVIDEND ROW IS CORRECTED IN ITS
+      WORDS. Tane: "Linde: correct the rule's words to 'in the file that
+      holds the ex-day', recorded as a correction of the check's wording,
+      not of the door. Confirm no return crosses from one of Linde's two
+      price files to the other over the ex-day. Run it a fifth time." The
+      door is not changed. The lead wrote rule 5b wrongly on 8 Dec for a
+      name with two price files.
+      (f) THE 13 OPENS. Tane: "nothing more. Record that Alpaca's
+      convention varies." RECORDED: how Alpaca makes the factor its series
+      carries on a spin-off's day varies from event to event (of the 13
+      read on 8 Dec, 3 read as made from the new company's open, 7 do not,
+      3 cannot be told). Nothing in this test rests on it: wherever terms
+      and a close are cited and checked the engine's factor is used.
+      (g) ONE VERDICT AN INDEX, AT 21 TRADING DAYS, CONFIRMED. Tane:
+      "Confirmed: one verdict per index, at 21 trading days; everything
+      else is figures only." So rulings_on_the_open_points_8_dec_night (a)
+      stands for (e) at 63 and 126 trading days and for the runs of (g).
+      (h) "BOTH t'S", OVERRULED. AN AMENDMENT to
+      rulings_on_the_open_points_8_dec_night (a), where the lead read "both
+      t's" as the ordinary t and the Newey-West t. Tane: "Overruled. 'Both
+      t's' was my loose wording: each secondary figure shows its t with its
+      Student's bar (the fixed-offset t at 63 and 126); no Newey-West or
+      platform t at long holds, as ruled before." So every secondary test,
+      (a) to (g), is reported as its mean IC and its dates and ONE t with
+      the exact Student's bar shown beside it (the engine's figure beside
+      that): at 21 trading days the ordinary t on every month that passes
+      the gates; at 63 and 126 trading days the fixed offset's t, the other
+      offsets beside it; at 252 trading days figures only and no t. No
+      Newey-West t is given for a secondary figure at 21 trading days. At
+      63, 126 and 252 trading days the platform's t and the Newey-West t on
+      every month are in no line of the report, as ruled on 8 Dec
+      (the_bar_confirmed_and_the_report_amended_8_dec, b: "keep them in the
+      result files only"), marked "not calibrated". THE LEAD'S READING, for
+      him to overrule before stage 2: for (e) at 63 and 126 trading days
+      and for the runs of (g) the noise bar and the share of the noise
+      beyond the t are still shown beside the Student's bar, with no
+      verdict, as rulings_on_the_open_points_8_dec_night (a) has it; and
+      the primary test's figures in the result file keep a Newey-West t
+      beside the ordinary t, which alone is held to both bars.
+      (i) HIS STANDING RULE IS BOTH CONDITIONS, CONFIRMED: an item is
+      brought to him only if it touches a member month of this test's
+      window AND moves a member hold by more than 1%.
+      (j) THE VERDICT'S WORDS, FIXED BEFORE THE RUN. AN AMENDMENT to
+      reading_fixed_in_advance and to the_placebo_bar_added_8_dec (d): the
+      three readings there are replaced by his three sentences, word for
+      word. Tane: "Fix the verdict's words now, in the registry, before the
+      run: positive and beyond both bars: 'the composite worked in
+      2016-2021 (supporting evidence, not a clean holdout)'; not beyond
+      both bars, either sign: 'not shown in 2016-2021'; negative and beyond
+      both bars: 'the composite worked the wrong way in 2016-2021'."
+      "Beyond both bars" is the_placebo_bar_added_8_dec (d): the |t| of the
+      composite's mean IC at 21 trading days above the exact Student's bar
+      AND above the noise bar. THE LEAD'S READING, for him to overrule
+      before stage 2: the two labels registered on 3 Dec still take the
+      place of any of the three sentences, "not reliable" where more than a
+      fifth of an index's months fail a gate
+      (gates_checked_before_any_return_is_read) and "not comparable to the
+      baseline" where the comparability check fails (comparability_check).
+      The two periods are still not pooled.
+      (k) A MEMBER IS A COMPANY, CONFIRMED: the six second share classes
+      have no row, as in Phase 0.
+      (l) THE LISTED ITEMS. Tane: "Fine as listed. The gates' rows moved by
+      the dividend fix fall under the materiality rule." Aimco (twice) and
+      Nabors stay fixed; GE and Aaron's stay not fixed; no gate is run
+      again on the changed returns (3, 8 and 13 rows of the gates' returns
+      tables at 21, 63 and 126 trading days, each under 0.8%).
+    varex_and_dt_midstream_take_the_engines_factor_10_dec: >
+      RECORDED ON 10 DEC 2026 (1:09pm NZ, from the clock), BEFORE THE RUN AND
+      BEFORE ANY SERIES WAS CHANGED (no table held the two days and the
+      price door had no rule for them), on Tane's answer of that day
+      (rulings_before_stage_1_10_dec, c and d). Nothing above is edited.
+      Nothing had been computed for this test: no score, and no return dated
+      before 1 September 2021. AN IMPLEMENTATION FIX to the price series the
+      test's returns and momentum are read from, of the same kind as
+      spin_offs_take_the_engines_factor_8_dec. What is tested is unchanged.
+      This settles open_points_before_the_go_8_dec (3) and the last part of
+      rulings_on_the_open_points_8_dec_night (d).
+      THE TWO DAYS are spin-offs that no list of the lab's holds: Varian on
+      30 January 2017 (Varex, 0.4 of a share a share) and DTE on 1 July 2021
+      (DT Midstream, one share for every two), terms and symbols cited in
+      spin_off_terms_no_list.csv. On each the split-adjusted file carries no
+      factor and the fully adjusted file carries a step, Alpaca's own
+      adjustment: 1.1402 (Varian) and 1.1752 (DTE), measured in the lab's
+      files (research.lab.prices.series_step). No cash dividend of the
+      parent goes ex on either day (the saved list).
+      THE FIRST CLOSES, PULLED ON HIS GO: 3 read-only Alpaca calls on 10 Dec
+      2026 at 1:07pm NZ, the count his ruling names
+      (spin_off_no_list_first_closes.py, committed on 8 Dec;
+      results/spin_off_no_list_first_closes.json). Both pass the check for a
+      new listing (research.lab.spin_off_rules.a_new_listing). Varex: bars
+      with volume from 20 January 2017, 6 trading days before the listed day
+      and inside the 20; the listed day's bar traded (18,184,562 shares);
+      the two answers are one series; its close 27.31. DT Midstream: its
+      first bar is the listed day's (30,270,270 shares); SEC's dated lists
+      carry 0001842022 and only it under DTM on 3 of 3 copies; its close
+      42.02. The parents' closes as traded on the day: 77.68 and 111.88.
+      THE ENGINE'S FACTORS: Varian 0.8767, DTE 0.8419. Alpaca's own (one over
+      the step): 0.8770 and 0.8509. The gap: 0.04% and 1.06%. It decides
+      nothing.
+      THE FIX, as he confirmed it ("the engine's factor goes into both
+      series, and the step in Alpaca's own adjusted series is taken out").
+      For the closes BEFORE the day: the split-adjusted closes (momentum,
+      the price in the market cap) are multiplied by the engine's factor,
+      0.8767 for Varian and 0.8419 for DTE; the fully adjusted closes
+      (returns) by the engine's factor times the step that file carries,
+      0.9996 and 0.9894. Closes on and after the day do not change. No
+      share count is scaled: nothing was listed, so nothing scaled one. A
+      ruling must find the step it was made on in the fully adjusted file
+      and no step in the split-adjusted file, or the run stops.
+      WHAT IT TOUCHES, counted from days alone before the change
+      (research/workstreams/phase-1/no_list_moves_count.py, committed first
+      at 3058c9a; results/no_list_moves_count.json; no return read). Both
+      names are S&P 500 members only (Varian 64 member months, DTE 132).
+      RETURNS, member months whose hold contains the day, entered before 1
+      September 2021: Varian 1 at 21 trading days (entered 3 January 2017),
+      3 at 63, 6 at 126 and 12 at 252, each moved by 0.04%; DTE none at 21
+      trading days, 3 at 63, 6 at 126 and 12 at 252, each moved by 1.06%.
+      MOMENTUM, member months whose twelve-month momentum looks back over
+      the day: Varian 14 (entered February 2017 to March 2018); DTE 1 in
+      this test's window (entered 2 August 2021) and 12 AFTER IT (entered
+      September 2021 to August 2022). For these months the closes before
+      the day fall by 12.33% (Varian) and 15.81% (DTE): until now momentum
+      read the fall on the day (88.80 to 77.68; 129.60 to 111.88) as a fall
+      in price. The S&P 400: nothing.
+      SO IN THIS TEST'S WINDOW the fix moves one return of the main test by
+      0.04%, 3, 6 and 12 returns of DTE's at the longer holds by 1.06%, and
+      the momentum of 15 S&P 500 member months.
+      AFTER THE WINDOW (the years already measured): no hold entered from 1
+      September 2021 contains either day. DTE's momentum on 12 member
+      months, September 2021 to August 2022, does look back over 1 July
+      2021, so Phase 0's baseline and the platform's own validation read
+      DTE's momentum there with the fall in it. NOT MEASURED: the effect on
+      the 2021-26 baseline (one name of about 500 in 12 of 60 months; the
+      months would have to be scored again). NOT READ: what production's
+      prices show. On the Phase 4 list (a_spin_off_no_list_holds), for Tane.
+      TECHNIP ENERGIES IS NOT CHANGED: A KNOWN LIMIT. Counted by the same
+      script: TechnipFMC (the key FTI) has NO member month whose momentum
+      looks back over 16 February 2021. Its S&P 500 months end with the one
+      entered 1 February 2021, scored before the day; its 15 S&P 400 months
+      are October 2025 to December 2026. So by his word nothing is applied
+      and it is recorded by the materiality rule. SAID WITH THE RESULT: one
+      S&P 500 member hold at 21 trading days (entered 1 February 2021; 3, 6
+      and 12 at the longer holds) contains the day and reads it through
+      Alpaca's own adjustment, a factor of 0.7003 (the step 1.4279; as
+      traded 10.31 to 8.09). The engine's factor cannot be made (the new
+      company is listed in Paris and no first close is pulled), so how far
+      Alpaca's factor is from it is NOT KNOWN. THE TABLE the door reads is
+      research/workstreams/phase-1/spin_offs_in_no_list.csv: Varian's and
+      DTE's rows ruled "spin-off factor", TechnipFMC's "as is".
+    the_leads_readings_and_the_comparison_10_dec: >
+      RECORDED ON 10 DEC 2026 (1:40pm NZ, from the clock), BEFORE THE RUN.
+      Nothing above is edited. Nothing had been computed for this test: no
+      score, no return dated before 1 September 2021, and no number drawn
+      from the seed 20162021. STAGE 1 HAS NOT BEEN RUN.
+      (a) THE COMPARISON TANE ASKED FOR (rulings_before_stage_1_10_dec, b)
+      WAS MADE: a subagent that had seen none of this work read this entry
+      and the two files (the run script and research/lab/h2016.py, at commit
+      ca41717), read no data and ran nothing. Its list, with what was done
+      about each point, is in CHANGELOG.md ("the comparison with the
+      registered text").
+      (b) THREE POINTS OF IT ARE TANE'S TO RULE BEFORE STAGE 1 READS ITS
+      DATA, because each decides how stage 1 judges and the registered words
+      can be read two ways. STAGE 1 WAITS FOR HIS WORD ON THEM. NONE IS
+      CLOSED BY THE LEAD.
+      (b1) WHAT "MOMENTUM MISSING" MEANS in comparability_check (b). The
+      code counts a name as missing momentum only where the engine gives no
+      momentum score at all. The engine gives one from 20 bars up: with
+      under a year of bars (fewer than 253) it scores "its six-month figure"
+      (engine.screener._momentum_return: the return over the bars there
+      are, up to 126, on the fallback curve). So as coded: the 67 member
+      months of split_lists_corrected (l) and (n) would mostly NOT count as
+      momentum missing, where (n) says "ALL 67 COUNT AS MOMENTUM MISSING";
+      and of the months entered January 2016 to January 2017, which have no
+      twelve-month momentum for any name (the first bar is 4 January 2016),
+      only two would count. COUNTED FROM THE CALENDAR ALONE on 10 Dec (bars
+      from 4 January 2016 to each score day; no price read): under 20 bars
+      on the score days of the months entered January and February 2016 (0
+      and 19); 39 to 252 bars, so the fallback, on the eleven months entered
+      March 2016 to January 2017; 272 bars, so twelve-month momentum, from
+      the month entered February 2017. THE TWO READINGS, by that count and
+      before any gate: "no momentum score at all", 2 months of 68 (S&P 500)
+      and 2 of 66 (S&P 400), 2.9% and 3.0%; "no twelve-month momentum", 13
+      of 68 and 13 of 66, 19.1% and 19.7%, against the line of "more than
+      20% of the months". Either reading passes by this count; the second
+      by less than one month.
+      (b2) WHETHER MONTHS BEFORE THE WINDOW'S FIRST MONTH COUNT AS FAILING.
+      `dates` says "First as-of date: 31 Dec 2015, or the first later
+      month-end at which the gates below pass. The start is fixed by the
+      gates"; gates_checked_before_any_return_is_read says "If more than
+      20% of an index's dates fail, that index's result is reported as 'not
+      reliable'". The code counts every month from January 2016 that fails
+      a gate, the early ones included, over all the months that count.
+      (b3) WHAT IS SHOWN FOR AN INDEX THAT IS "NOT RELIABLE".
+      gates_checked_before_any_return_is_read: "reported as 'not reliable',
+      not as a result"; of the other label comparability_check says "The
+      number is still reported, under that label." The code computes and
+      prints the primary figures either way and puts "not reliable" in the
+      verdict's place. Stage 2 only.
+      (c) CORRECTED IN THE CODE ON 10 DEC, with no rule changed (tests
+      first where there is a rule). The run now STOPS where a ruling does
+      not find its series: every name with a row in a table of rulings is
+      loaded in both kinds of closes before anything else, with the error
+      not caught (the run script had kept such a name as "could not be
+      loaded"; the registered words are "or the run stops"). Each stage
+      checks that the local tag is on the commit it should be on; stage 2
+      holds the scores file to the hash stage 1 wrote; the aliases and the
+      rows the logs lack are stamped with the other tables. The share of
+      scored member rows on the sector fallback is carried into stage 2's
+      result (sector_source_confirmed). Coverage is also reported for every
+      member row of a sector, scored or not. A test with no month or no
+      mean IC reads "not run: ..." (limits_known_in_advance). The list of
+      what is said with the result gains what this entry says is said with
+      it and the list lacked: the SL Green limit of split_scaling_fixed; the
+      direction of the dividends listed twice; that a failure check that
+      moves little is not "failures do not matter"; the four member months
+      with no return because of a pass; Hilton's and DuPont's factors;
+      Broadcom and the counts of (o); that the data check compares Alpaca
+      with itself on the spin-offs left as they are and shows the three
+      special dividends of open_points_before_the_go_8_dec (4) as
+      differences; and, from phase-1.yaml, that the fixed offset's dates at
+      63 and 126 trading days are not quite apart (12 of the 26 neighbouring
+      pairs at 63 trading days share 1 to 3 trading days, 11 of 19 at 126):
+      SAID WITH THE RESULT.
+      (d) THE LEAD'S READINGS IN THE RUN SCRIPT, on record in CHANGELOG.md
+      since 8 Dec and put to Tane then; written here so that this entry
+      holds them. Each stands unless he overrules it before the run.
+      (1) Two stages, a go for each. (2) "An entry price" is the returns
+      door's own rule read from bar days: the latest stretch that has
+      started holds a bar within 10 days of the entry day. (3) The noise is
+      drawn for the member COMPANIES of the months that pass the gates (the
+      six second share classes have no row), and has a value where the
+      composite has a score; the share of the noise beyond a t is of the
+      features that have a t. (4) The window's first month, which fixes the
+      offset at 63 and 126 trading days, is the first month that passes the
+      gates. (5) Secondary test (d), the platform version, is today's list
+      on the lab's own bars with the lab's cuts and corrections, the
+      engine's market cap and price-only returns through the door, on the
+      months that pass the gates: the lab's reading of it, not what the
+      monthly job would have printed to the row. (6) The bar shown for (a)
+      is the exact Student's t at 5% shared between four, the engine's
+      Bonferroni figure beside it. (7) For (g), where a run reaches no row
+      it is the result it stands beside; where it does, its noise is scored
+      on its own returns. (8) The data check is event_returns_check.py's
+      rule on every member hold of the main test: the same when the two
+      returns differ by no more than rounding two closes to half a cent
+      allows plus 0.01 of a point. (9) A name is "gone" when it has no bar
+      in the last five trading days of the hold (the returns door's rule,
+      held to Phase 0's on the 2021-26 returns); WS00-U4's words are "no
+      traded price for more than 5 trading days before the end of the
+      horizon". It decides which rows test (g) reaches, never a return.
+      (10) Where both labels apply, "not reliable" is the one given. (11)
+      The sector rule is the run script's own function, by the rule of
+      sector_source_confirmed; a name with no bucket by SEC industry code
+      takes the engine's default bucket, and a name with no profile at all
+      is not scored. (12) This test reports total return; a price-only
+      figure appears only inside secondary test (d). The convention at the
+      top of this file ("Every new measurement reports total return ... as
+      the main figure and price-only beside it") is not read as adding a
+      figure to a test registered on total return.
+    rulings_on_the_three_points_10_dec_evening: >
+      RECORDED ON 10 DEC 2026 (5:28pm NZ, from the clock), BEFORE THE RUN AND
+      BEFORE ANY OF IT IS BUILT, on Tane's answers of that evening to the
+      seven open points of the hand-over of that afternoon (CHANGELOG.md, "an
+      evening session", his words in full). Nothing above is edited. Nothing
+      had been computed for this test: no score, no return dated before 1
+      September 2021, and no number drawn from the seed 20162021. STAGE 1 HAS
+      NOT BEEN RUN.
+      (a) "MOMENTUM MISSING" MEANS NO TWELVE-MONTH MOMENTUM. A CORRECTION of
+      the sentence of comparability_check (b); it settles
+      the_leads_readings_and_the_comparison_10_dec (b1). Tane: "(B):
+      'momentum missing' means no twelve-month momentum (fewer than 253 bars
+      handed to the engine). Correct the registry's sentence accordingly. The
+      verdict stays exactly as registered." THE SENTENCE, CORRECTED, reads:
+      "(b) Momentum: if twelve-month momentum is missing (fewer than 253 bars
+      handed to the engine) for more than 20% of the scored names in more
+      than 20% of the months, the check fails." The sentence above is left as
+      it was written, by this file's rule; this one holds. The two lines of
+      20%, the months (those that pass the gates), the names (the true
+      members that have a composite score) and the label "not comparable to
+      the baseline" are unchanged. So is the verdict: one an index, at 21
+      trading days, in the three sentences of rulings_before_stage_1_10_dec
+      (j). split_lists_corrected (n) stands as written: the 67 member months
+      count.
+      HOW THE BARS ARE COUNTED, THE LEAD'S READING of "handed to the engine":
+      the bars the engine's momentum reads on the score day. They are the
+      name's closes the loader hands over (its own bars since its last cut,
+      dated on or before the score day) that fall inside the engine's own
+      look-back of 400 calendar days (engine.screener.MOMENTUM_LOOKBACK_DAYS,
+      cut by the engine's own function, engine.price_history.window). The
+      engine gives twelve-month momentum from 253 such bars
+      (MOMENTUM_12_1_LOOKBACK_DAYS + 1); a test holds the 253 to the engine's
+      constant. The count is one new column of stage 1's scores. BOTH COUNTS
+      ARE SHOWN: beside the count that judges, the months in which more than
+      20% of the scored names have no momentum score at all (the reading the
+      code had), which judges nothing; and the number of scored rows with 253
+      bars or more and no momentum score, expected to be none.
+      (b) ONE FIGURE ADDED, WRITTEN DOWN NOW. Tane: "Add, written down now,
+      one figure only: the primary IC on February 2017 to the window's end
+      (the months where every name has a full year), with no verdict."
+      SECONDARY TEST (h): the composite exactly as in the primary test (the
+      same scores, names, returns and gates), on the months entered from
+      February 2017 to the window's end that pass the gates: by the calendar
+      55 of the 68 months for the S&P 500 and 53 of the 66 for the S&P 400,
+      before any gate. February 2017 is the first month whose score day has
+      253 bars for a name with bars from 4 January 2016 (272, counted from
+      the calendar on 10 Dec; the month before has 252). It is counted as a
+      test and labelled secondary; it has NO VERDICT and can turn nothing.
+      THE LEAD'S READING, for him to overrule before stage 2: it is reported
+      as every secondary figure at 21 trading days is
+      (rulings_before_stage_1_10_dec, h): its mean IC, its months and one
+      ordinary t with the exact Student's bar shown beside it; no noise bar
+      is drawn for it.
+      (c) WHY THE PRICE FILES START IN JANUARY 2016, confirmed from the
+      records with no call: Alpaca's free history starts in 2016 (its own
+      page, as recorded in research/data/LIMITS.md on 2 Dec 2026), and Phase
+      0's price test asked for bars from 1 January 2015 and got a first bar
+      of 4 January 2016, the first trading day of that year, for every
+      sampled name listed before then (gate_0_result;
+      delisted_source_test_2016_2020.py, BARS_FROM). It is the source's
+      limit, not a choice of the pull.
+      (d) MONTHS BEFORE THE WINDOW'S FIRST MONTH DO NOT COUNT. It settles
+      (b2). Tane: "months that fail a gate before the window's first month
+      are not in the window and do not count; they are listed. Every month
+      from the start onward counts, failures included." So: the window's
+      first month is the first month that passes both gates (`dates`); a
+      month before it is listed as "before the window" with the gate it
+      failed, and is in neither part of the fraction; "more than 20% of an
+      index's dates fail" is the months from the first month onward that
+      fail a gate, over all the months from the first month onward. THE
+      LEAD'S READING where no month passes: there is no window, and the test
+      is "not run: no month passes the gates", as before.
+      (e) AN INDEX THAT IS "NOT RELIABLE" SHOWS NO NUMBER. It settles (b3).
+      Tane: "an index that is 'not reliable' prints 'not reliable' and why,
+      not its number; the number is kept in the result file under that
+      label." So for such an index the run prints the words "not reliable"
+      and why (how many of the window's months fail a gate, and which), and
+      no figure. THE LEAD'S READING, for him to overrule before stage 2: "its
+      number" is every figure of that index, the secondary figures included
+      (gates_checked_before_any_return_is_read: "that index's result is
+      reported as 'not reliable', not as a result"); all of them are kept in
+      the result file under one key that carries the label, and none is in a
+      line that is printed or in this entry's result. The data check is not
+      a figure of the test and stays where it is. For "not comparable to the
+      baseline" nothing changes: the number is still reported, under that
+      label.
+      (f) HIS GO FOR STAGE 1. Tane: "My go for stage 1, once 1 to 3 and 7 are
+      recorded under WS00-H2016, built test first, smoke-run, tested and
+      committed. Tag that commit research/ws00-h2016-run (never pushed), run
+      --go gates, commit its result, and STOP. Bring me the gates file's
+      figures and the list of months that failed." Stage 2 is NOT run
+      without a second go.
+      (g) DT MIDSTREAM'S 12 MONTHS OF 2021-22, AFTER THE TEST. Tane: "After
+      the test: measure DT Midstream's 12 months against the 2021-26
+      baseline, beside Phase 0's numbers. Production waits for Phase 4."
+      Nothing of it is measured before this test's result is recorded.
+      (h) TECHNIP ENERGIES, A KNOWN LIMIT. Tane: "Accepted as a known limit;
+      say that its effect cannot be shown to be under 1%." SAID WITH THE
+      RESULT: the one S&P 500 member hold at 21 trading days (entered 1
+      February 2021; 3, 6 and 12 at the longer holds) reads Alpaca's own
+      factor, 0.7003; the engine's factor cannot be made, so the effect on
+      those holds CANNOT BE SHOWN TO BE UNDER 1%.
+      (i) THE READINGS PUT TO HIM, CONFIRMED EXCEPT ONE. Tane: "Confirmed,
+      except one: overruled on 'no price-only figure'. My standing decision
+      is total return as the main figure, price-only beside it. Add the
+      price-only figure beside the composite: a figure, no verdict." The four
+      confirmed: readings (5) and (9) of
+      the_leads_readings_and_the_comparison_10_dec (d) (the platform version
+      is the lab's reading of it; "gone" is no bar in the last five trading
+      days of the hold), and the two of rulings_before_stage_1_10_dec (h)
+      (the noise bar is still shown, with no verdict, for (e) and (g); the
+      primary's result file keeps a Newey-West t that is not printed). The
+      other readings of (d) stand as recorded. READING (12) IS OVERRULED.
+      SECONDARY TEST (i), ADDED: the composite exactly as in the primary test
+      (the same scores, names, months and gates) against PRICE-ONLY returns
+      at 21 trading days: the returns door's return from the split-adjusted
+      closes, which hold no dividend (with the lab's corrections to that
+      series and the WS00-U4 rule, as for every return of this test). It
+      stands beside the primary's figure. It is counted as a test and
+      labelled secondary; it has NO VERDICT and can turn nothing. THE LEAD'S
+      READING, for him to overrule before stage 2: it is reported as (b)
+      above is: its mean IC, its months and one ordinary t with the exact
+      Student's bar shown beside it; no noise bar.
+    built_before_stage_1_10_dec_evening: >
+      RECORDED ON 10 DEC 2026 (5:54pm NZ, from the clock), BEFORE THE RUN.
+      Nothing above is edited. Nothing had been computed for this test: no
+      score, no return dated before 1 September 2021, and no number drawn
+      from the seed 20162021. STAGE 1 HAS NOT BEEN RUN.
+      (a) THE RULINGS ABOVE ARE BUILT, tests first (research.lab.h2016:
+      bars_handed, comparability, gates, why_not_reliable,
+      kept_as_not_reliable; the run script: one new column of the scores,
+      secondary tests (h) and (i), the two stages' lines). The count of bars
+      is held to the engine by two tests: 253 is the engine's own line, on
+      the engine's own function; and the rows counted for a name are the
+      rows the engine's momentum function is handed through the wrapped
+      scoring.
+      (b) A SECOND COMPARISON WITH THE REGISTERED TEXT, by a subagent that
+      had seen none of the work, read no data and ran no test (the lead's
+      choice; Tane did not ask for it this time). It found NO place where the
+      code judges otherwise than
+      rulings_on_the_three_points_10_dec_evening says. What it did find, and
+      what was done, is in CHANGELOG.md.
+      (c) IMPLEMENTATION FIXES FROM IT, with no rule changed. The lock that
+      lets this test's returns through read and parsed this whole file for
+      every return: 0.064 s a time, measured, on about 350,000 returns in
+      stage 2, some six hours. It now parses the file again only when its
+      modified time or size has changed (350,000 checks in 7.6 s, measured);
+      a changed or missing file is read at once, as tested. Stage 1 makes
+      both indexes before it writes any file, so a fault in the second
+      leaves nothing of the first. Each stage writes its result BEFORE it
+      prints a line of it, and a line with a missing number prints "none"
+      and cannot stop a run. Where no month passes, stage 1's file says "not
+      run: no month passes the gates", stage 2's own words.
+      (d) NOT BUILT, SAID PLAINLY: stage 2 writes nothing until both indexes
+      are done, so a fault in the second index loses the first's figures.
+      Nothing is printed before the file is written, so no figure would have
+      been seen. For "not reliable", the share of scored rows on the sector
+      fallback (a coverage figure of stage 1, not a figure of the test) is
+      still printed.
+      (e) PROCEDURE: STAGE 1'S OUTCOME IS NOT WRITTEN INTO `result`. The lock
+      reads `result`: any text there that does not begin "not run" means
+      "recorded", and stage 2 would be refused. Stage 1's outcome goes in a
+      field of its own; `result` stays "not run" until stage 2 is done.
+    stage_1_run_10_dec: >
+      STAGE 1 WAS RUN ON 10 DEC 2026, ON TANE'S GO (6:01pm to 6:10pm NZ, from
+      the run's own lines; 9.0 minutes), from commit 1c8cc0b, which the local
+      tag research/ws00-h2016-run is on. NO RETURN WAS READ, no IC was
+      computed and no number was drawn from the seed 20162021. THIS IS NOT
+      THE TEST'S RESULT: `result` below stays "not run" until stage 2 is
+      done, and stage 2 waits for his second go. Files:
+      research/workstreams/phase-1/results/ws00_h2016_gates.json, and the two
+      scores files it names by hash (42,075 rows for the S&P 500 and 41,951
+      for the S&P 400; members and today's list). No name the lab could not
+      load. Every figure below is copied from that file.
+      THE GATES: NO MONTH FAILS, IN EITHER INDEX. S&P 500: 68 of 68 months
+      pass both gates; S&P 400: 66 of 66. So the window's first month is
+      January 2016 in both, no month is listed before it, and both indexes
+      are reliable. Gate 1: exactly 500 and 400 companies on every month.
+      Gate 2 (a composite score and an entry price): the lowest month is
+      99.4% for the S&P 500 (January 2016 and May 2020, 497 of 500) and
+      98.5% for the S&P 400 (January 2016, 394 of 400), against 90%.
+      THE MONTHS THAT COUNT, after the gates: S&P 500 68, 66, 63 and 56 at
+      21, 63, 126 and 252 trading days (January 2016 to August 2021 at 21);
+      S&P 400 66, 64, 61 and 55 (to June 2021).
+      THE COMPARABILITY CHECK PASSES IN BOTH, the momentum half by under one
+      month. Valuation coverage of the scored name-dates: 71.6% (S&P 500,
+      33,959) and 75.5% (S&P 400, 26,189), against 60%. Months with no
+      twelve-month momentum for more than a fifth of the scored names: 13 of
+      68, 19.1%, and 13 of 66, 19.7%, against "more than 20%": the months
+      entered January 2016 to January 2017, where the share is 100% of the
+      names; from February 2017 the largest month is 1.2% (S&P 500) and 2.0%
+      (S&P 400). Beside it, by "no momentum score at all": 2 months in each
+      (January and February 2016). Scored rows with 253 bars or more and no
+      momentum score: none. Scored rows with fewer and a momentum score (the
+      engine's fallback): 5,690 and 4,551.
+      FOUND, SAID PLAINLY, FOR TANE: JANUARY 2016 PASSES THE GATES WITH A
+      COMPOSITE OF TWO FACTORS. It is scored on 31 December 2015, before the
+      first bar, so no name has a price: valuation coverage that month is
+      0.0% and momentum 0.0% in both indexes, and the composite is growth and
+      profitability only (497 of 500 and 394 of 400 scored). Gate 2 asks for
+      a composite score and an entry price (the entry day, 4 January 2016,
+      has one), so by the registered words the month passes and the window
+      starts there. February 2016 has valuation (69.5% and 70.5%) and no
+      momentum score (19 bars). Nothing is changed by the lead. Secondary
+      test (h) shows the composite without these months.
+      COVERAGE: member rows with a composite score 33,959 of 34,000 (S&P 500)
+      and 26,189 of 26,400 (S&P 400). Of the scored: valuation 71.6% and
+      75.5%, growth 98.8% and 98.5%, profitability 99.4% and 99.5%, a
+      momentum score 97.1% and 97.0%, all four 69.5% and 73.3%. Not scored:
+      S&P 500 31 with no fundamentals, 9 with no score, 1 with no sector
+      profile; S&P 400 198 with no fundamentals (banks: 95.5% of the member
+      rows of Banks / Financials are scored), 13 with no score.
+      THE SECTOR SOURCE of the scored member rows (sector_source_confirmed:
+      "reported with the result"): on Phase 0's fallback by SEC industry
+      code, 9.1% (S&P 500, 3,085 rows) and 24.9% (S&P 400, 6,533 rows).
+    the_second_go_10_dec: >
+      RECORDED ON 10 DEC 2026 (6:25pm NZ, from the clock), AFTER STAGE 1 AND
+      BEFORE STAGE 2, on Tane's answer to stage 1's result (CHANGELOG.md, "the
+      second go", his words in full). Nothing above is edited. No return
+      dated before 1 September 2021 had been read, no IC computed and no
+      number drawn from the seed 20162021.
+      (a) HIS SECOND GO. Tane: "My second go: yes, run stage 2 as it stands,
+      in the background." It runs from the code of commit 1c8cc0b, which the
+      tag is on, on the months and scores stage 1 fixed.
+      (b) JANUARY 2016 STANDS. Tane: "January 2016 (two factors) stands as
+      registered; say it with the result." SAID WITH THE RESULT, in these
+      words: "January 2016 is in the window on a composite of two factors,
+      growth and profitability. It is scored on 31 December 2015, the day
+      before the first bar, so no name has a valuation or a momentum score
+      that month. By the registered words it passes the gates, and it stands
+      as registered (Tane, 10 Dec 2026)." THE LEAD'S READING of "say it with
+      the result": the list the run writes into its result file is in the
+      code, and the code may not change between the stages. So the sentence
+      is not in that file's list; it is in this entry's `result` and
+      wherever the result is reported.
+      (c) THE MOMENTUM CHECK'S NARROW PASS STANDS. Tane: "The momentum
+      check's narrow pass stands as registered." 13 of 68 months (19.1%) and
+      13 of 66 (19.7%) against "more than 20%": both indexes are comparable
+      to the baseline.
+      (d) THE LEAD'S THREE READINGS OF THE EVENING ARE CONFIRMED. Tane: "Your
+      three readings of the evening are confirmed." They are, in
+      rulings_on_the_three_points_10_dec_evening: how "bars handed to the
+      engine" is counted (a); secondary tests (h) and (i) are reported as
+      every secondary figure at 21 trading days is, with one t and its
+      Student's bar and no noise bar (b, i); for an index that is "not
+      reliable" every figure, the secondary ones included, is kept under the
+      label (e).
+      (e) IF STAGE 2 STOPS WITH AN ERROR before its result file is written.
+      Tane: "read only the error's type and where it happened, not any
+      values or partial output, and STOP and bring it to me. No figure will
+      have been seen, so a fix is allowed, but it means a new commit, stage
+      1 again and a new tag, on my word." Nothing is fixed, re-run or
+      started again by the lead.
+      (f) AFTER THE RESULT. Tane: "touch nothing in the working copy until
+      results/ws00_h2016.json is written; commit the result; put the result
+      into the registry exactly as it comes, in the registered words; STOP.
+      ... No re-run and no variation of any kind after the result." The
+      point of the comparison left unbuilt (stage 2 writes nothing until
+      both indexes are done) stays unbuilt: "as it stands".
+    stage_2_stopped_with_an_error_10_dec: >
+      RECORDED ON 10 DEC 2026 (6:42pm NZ, from the clock). STAGE 2 WAS
+      STARTED ON TANE'S SECOND GO (6:27pm, from commit 5b22b54, records only
+      after the tag's 1c8cc0b) AND STOPPED WITH AN ERROR BEFORE ITS RESULT
+      FILE WAS WRITTEN (between 6:37pm and 6:41pm). THERE IS NO RESULT AND NO
+      FIGURE WAS SEEN: the run prints nothing of the test before its file is
+      written, no file was written, and by Tane's word (the_second_go_10_dec,
+      e) only the error's type and place were read. `result` below stays
+      "not run". Nothing was fixed, re-run or started again.
+      THE ERROR: an AttributeError in the run script, line 593, in `name`
+      inside data_check (called from stage_run, line 754; main, line 989). By
+      the count of the lines it had printed (7, not read) it was in the S&P
+      500, the first index, at the data check, after that index's figures
+      were made in memory. So returns dated before 1 September 2021 were read
+      by the process and the seed [20162021, 500] was drawn in it; none of it
+      was printed, written or seen. The S&P 400 was not reached.
+      THE CAUSE, read from the code and confirmed with no price and no return
+      read: the data check asks the World for `ticker_of`, which is only set
+      inside World.source(); stage 1 calls source() and stage 2 never does. A
+      newly made World has no such attribute (checked: False; True after
+      source()). THE SMOKE COULD NOT SHOW IT: it runs both stages on ONE
+      World, in one process, so stage 2 found what stage 1 had left. The
+      fault is older than this evening's changes (the data check and that
+      line are of 8 Dec). The lead's, said plainly: the two stages were
+      never walked apart.
+      WHAT A FIX NEEDS, ON TANE'S WORD ONLY (his words: "a fix is allowed,
+      but it means a new commit, stage 1 again and a new tag, on my word"):
+      the fix, test first; the smoke made to hand stage 2 a NEW World, as the
+      real run does; stage 1's gates file and scores files of this evening
+      kept under another name, not written over; a new commit and a new tag;
+      stage 1 again; then stage 2. variants_rule says of a re-run forced by
+      a fault that "the count goes up": whether a run that produced no
+      figure counts is his to say.
+    the_fix_and_the_conditional_go_10_dec_night: >
+      RECORDED ON 10 DEC 2026 (7:09pm NZ, from the clock), BEFORE ANY CODE IS
+      CHANGED, on Tane's answers to the five open points of the hand-over of
+      6:43pm (CHANGELOG.md, "a night session", his words in full). Nothing
+      above is edited. THERE IS STILL NO RESULT: `result` below stays "not
+      run". This session had read no return dated before 1 September 2021,
+      computed no IC and drawn no number from the seed 20162021.
+      (a) HIS WORD ON THE FIX. Tane: "Yes, make the fix, in the order you set
+      out, each step recorded under WS00-H2016 before it is done. One change:
+      the smoke runs as the real run does, stage 1 as one command and stage 2
+      as a SECOND command, reading only the two files stage 1 wrote. Also
+      list everything stage 2 takes from stage 1, and show each is in those
+      two files. Tests, smoke, one commit. Then stage 1 from that commit, in
+      its own process." THE STEPS, IN ORDER, written before any is done:
+      (1) the fix, test first: a World knows ticker_of from the moment it is
+      made; (2) the smoke in two commands, the second a new process that is
+      given only the folder the first wrote to, the one-process smoke taken
+      out; (3) the list of everything stage 2 takes from stage 1, each shown
+      to be in the files; (4) stage 1's gates file renamed _run1 and
+      committed, its two scores files renamed _run1 where they are; (5) the
+      rule of (c) below and the script that applies it; (6) the research
+      tests, the whole suite, the two-process smoke, ONE commit; (7) the tag
+      of (e) on that commit; (8) stage 1 from it, in its own process, and
+      the comparison; (9) his condition, (b).
+      THE LEAD'S READING of "the two files stage 1 wrote": the gates file and
+      the scores. The scores are one file an index, so on disk they are
+      three files (ws00_h2016_gates.json and two
+      ws00_h2016_scores_<index>.parquet).
+      (b) HIS GO FOR STAGE 2, ON A CONDITION. Tane: "Condition, recorded now:
+      if stage 1's figures equal _run1's exactly and the two-process smoke
+      passed, my go stands for stage 2: run it at once, in its own process,
+      touching nothing in the working copy until results/ws00_h2016.json is
+      written. If anything differs, STOP and bring it to me."
+      (c) WHAT "EQUAL EXACTLY" IS, THE LEAD'S READING, WRITTEN BEFORE STAGE 1
+      IS RUN AGAIN: every value of the new gates file equals the first's, key
+      for key, over the whole file, except the four that name the run and
+      not what it found: commit, tag, minutes and run.repo_commit. So every
+      figure of both indexes, every table's hash, the corrections, the
+      engine's tree, the names the lab could not load, and both scores
+      files byte for byte (the gates file holds each one's hash and rows)
+      must be the same. A scores file whose bytes differ is a difference and
+      a STOP. WHAT "THE SMOKE PASSED" IS, THE LEAD'S READING: both commands
+      end without an error, the second given only the folder, with the
+      counts of the one-process smoke of this evening on the same months (18
+      of 18 months pass the gates in each index; failure rows reached 2, 7,
+      16 and 34 for the S&P 500 and none for the S&P 400; the data check
+      compares 8,983 and 7,177 rows; no name the lab could not load). A
+      count that differs is a STOP for him, not a pass.
+      (d) THE CRASH PROTOCOL HOLDS. Tane: "The crash protocol of my second go
+      still holds: on an error, read only its type and where it happened,
+      and STOP." (the_second_go_10_dec, e.)
+      (e) THE TAG. Tane: "research/ws00-h2016-run stays on 1c8cc0b as the
+      record of the first attempt; the new commit gets
+      research/ws00-h2016-run-2 (never pushed)." The script holds the new
+      name; both stages check it.
+      (f) THE STOPPED RUN COUNTS. Tane: "It counts, by the conservative
+      reading: the count goes from 39 to 40, recorded in CHANGELOG.md before
+      the re-run as 'a run stopped by a fault, no figure seen, counted'."
+      n_variants_tried below goes from 0 to 1 with this entry (the program's
+      count: 39 on arrival, from the registry check's own answer). The
+      re-run is written in CHANGELOG.md before it is made (variants_rule).
+      What is kept of the stopped run: stage 1's gates file and scores, as
+      _run1; it wrote no result. THE LEAD'S READING, for him to overrule:
+      when the re-run's result is recorded it is the second run of this
+      test, so this entry's count becomes 2 and the program's 41.
+      (g) NOTHING IS WRITTEN UNTIL BOTH INDEXES ARE DONE. Tane: "Leave it".
+      built_before_stage_1_10_dec_evening (d) stays as it is.
+      (h) DT MIDSTREAM'S 12 MONTHS: "After the test, as before."
+      (i) AFTER THE RESULT. Tane: "commit it, put it into the registry
+      exactly as it comes, in the registered words, and STOP. Bring me: the
+      verdict for each index, the mean IC with its t and both bars, the
+      secondary figures (h) and (i), and everything the run says with the
+      result. No re-run and no variation after a result."
+    the_fix_built_10_dec_night: >
+      RECORDED ON 10 DEC 2026 (7:37pm NZ, from the clock), BEFORE STAGE 1 IS
+      RUN AGAIN. Nothing above is edited. THERE IS STILL NO RESULT. This
+      session had read no return dated before 1 September 2021, computed no
+      IC and drawn no number from the seed 20162021. No rule of this test is
+      changed by any of it: what is judged, on what, and how it is read are
+      as they were at commit 1c8cc0b.
+      (a) THE FIX, tests first (26 seen to fail). The run script's World
+      reads the two tables of members as it is made and has ticker_of from
+      then on (research.lab.h2016.ticker_of: a past member's row, else a new
+      member's, else the key: the rule the script has had since 8 Dec).
+      Tests that read the script's own text hold that no World attribute is
+      first set outside its making, that stage 2 asks a World only for what
+      a newly made World has, and that no function runs both stages.
+      (b) THE SMOKE IS TWO COMMANDS, each through the same function as the
+      real stage (do_gates, do_run): the first writes the gates file and
+      the scores into a folder outside the working copy and the data folder;
+      the second is a new process that has only that folder. The one-process
+      smoke is taken out. IT PASSES, with every count of the one-process
+      smoke of this evening (18 of 18 months in each index; failure rows
+      reached 2, 7, 16 and 34 and none; the data check compares 8,983 and
+      7,177 rows; no name the lab could not load). Run on a World put back
+      as it was before the fix, its second command stops with the real
+      stop's error at the real stop's place.
+      (c) EVERYTHING STAGE 2 TAKES FROM STAGE 1 is listed in the script
+      (TAKEN_FROM_STAGE_1) and in CHANGELOG.md: from the gates file, the
+      tables' hashes, the engine's tree and the rest of `run`, stage 1's
+      commit, each scores file's hash, the corrections, and for each index
+      its gates (passing, first_month, reliable; failing and
+      months_in_the_window for an index that is not reliable), whether it is
+      comparable, and the share of scored rows on the sector fallback; from
+      the scores, 13 columns. Stage 2 now stops before anything is run if a
+      named part is not in the files. MEASURED: each command of the smoke
+      left nothing new, gone or changed among the 12,799 files of the data
+      folder and nothing in the working copy by git's list. A reader that
+      had seen none of the work made the same list from the code alone and
+      found nothing that would break or change a real run.
+      (d) WALKED BESIDE IT, on that reader's point: the data check's loading
+      of every member company of the real window (629 of the S&P 500, 671 of
+      the S&P 400), from price levels and tables alone, with no return read
+      or computed: no error.
+      (e) STAGE 1'S FIRST FILES ARE KEPT as results/ws00_h2016_gates_run1.json
+      and panels/phase1/ws00_h2016_scores_<index>_run1.parquet. THE
+      COMPARISON (ws00_h2016_stage_1_compare.py) applies the rule of
+      the_fix_and_the_conditional_go_10_dec_night (c) and is committed with
+      the fix, before stage 1 is run again.
+      (f) THE TAG research/ws00-h2016-run-2 goes on the commit that holds
+      this entry; stage 1 runs from it.
+    stage_1_again_and_the_condition_met_10_dec_night: >
+      RECORDED ON 10 DEC 2026 (7:49pm NZ, from the clock), AFTER STAGE 1 WAS
+      RUN AGAIN AND BEFORE STAGE 2 IS STARTED. Nothing above is edited. THIS
+      IS NOT THE TEST'S RESULT: `result` below stays "not run" until stage 2
+      is done. No return dated before 1 September 2021 had been read by this
+      session, no IC computed and no number drawn from the seed 20162021.
+      STAGE 1 WAS RUN AGAIN (7:42pm to 7:48pm NZ, 6.4 minutes, a process of
+      its own) from commit 2c34003, the one commit of the fix, which the
+      local tag research/ws00-h2016-run-2 is on. Files:
+      research/workstreams/phase-1/results/ws00_h2016_gates.json and the two
+      scores files it names by hash.
+      ITS RESULT IS THE SAME AS THE FIRST RUN'S (stage_1_run_10_dec), by the
+      rule of the_fix_and_the_conditional_go_10_dec_night (c), applied by
+      ws00_h2016_stage_1_compare.py (results/ws00_h2016_stage_1_compare.json):
+      3,041 values of the gates file compared with those of
+      ws00_h2016_gates_run1.json, 0 differences; not compared, as the rule
+      says, commit, tag, minutes and run.repo_commit; the scores files of
+      each index (42,075 and 41,951 rows) the same byte for byte, and each
+      of the four the one its gates file names. So every figure of
+      stage_1_run_10_dec stands as written there.
+      TANE'S CONDITION IS MET: stage 1's figures equal _run1's exactly, and
+      the two-process smoke passed (the_fix_built_10_dec_night, b). By his
+      word his go stands for stage 2, which is started at once, in its own
+      process, from the commit that holds this entry (records and result
+      files only after 2c34003). THE RE-RUN IS WRITTEN IN CHANGELOG.md BEFORE
+      IT IS MADE (variants_rule). Nothing in the working copy is touched
+      until results/ws00_h2016.json is written; on an error only its type
+      and place are read, and STOP.
+    stage_2_run_10_dec_night: >
+      RECORDED ON 10 DEC 2026 (8:47pm NZ, from the clock), AFTER THE RESULT
+      FILE WAS WRITTEN AND COMMITTED AS IT CAME (c23849c). Nothing above is
+      edited. STAGE 2 RAN ON TANE'S CONDITIONAL GO, 7:51pm to 8:45pm NZ, 54.0
+      minutes, as a process of its own, from commit 0f7daa9 (records and
+      result files only after 2c34003, which the local tag
+      research/ws00-h2016-run-2 is on); no line on its error stream; nothing
+      in the working copy was touched while it ran. File:
+      research/workstreams/phase-1/results/ws00_h2016.json. No name the lab
+      could not load. THE RESULT IS IN `result` BELOW, every figure copied
+      from that file. It is the second run of this test: the first attempt
+      was stopped by a fault with no figure seen and is counted
+      (the_fix_and_the_conditional_go_10_dec_night, f), so n_variants_tried
+      is 2 and the program's count 41 (THE LEAD'S READING, recorded before
+      the run for Tane to overrule). By Tane's word there is no re-run and
+      no variation of any kind after this result.

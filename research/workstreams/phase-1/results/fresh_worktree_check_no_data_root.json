@@ -1,0 +1,32 @@
+{
+  "run": {
+    "repo_commit": "d7e5bb063acea8e55daf52cea86c0c81a18338c9",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "commit": "d7e5bb063acea8e55daf52cea86c0c81a18338c9",
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "a check of the tool from a fresh git worktree; no return, no score, no call",
+  "a_data_folder_is_set": false,
+  "this_working_copy_holds_panels_of_its_own": false,
+  "with_no_data_folder_set": {
+    "sp500": {
+      "refused": true,
+      "error": "DataMissingError",
+      "names_what_is_missing": true,
+      "said": "<the working copy>\\research\\data\\raw\\yfinance\\SPY\\SPY.jsonl is not there. Nothing was read; this is not an empty result."
+    },
+    "sp400": {
+      "refused": true,
+      "error": "DataMissingError",
+      "names_what_is_missing": true,
+      "said": "<the working copy>\\research\\data\\raw\\yfinance\\SPY\\SPY.jsonl is not there. Nothing was read; this is not an empty result."
+    }
+  },
+  "passes": true
+}

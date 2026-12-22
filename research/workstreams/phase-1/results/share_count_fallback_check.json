@@ -1,0 +1,472 @@
+{
+  "run": {
+    "repo_commit": "c173f5e16fff130d9075ca59a5e142d54df9609a",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "a measurement before adoption; nothing is changed",
+  "distinct_counts_used": 37784,
+  "flagged_counts": 3375,
+  "flagged_rows": 9874,
+  "the_20_good_counts_after_a_spike": {
+    "in_the_earlier_measurement": 20,
+    "still_flagged_by_this_rule": 1,
+    "which": [
+      [
+        "0000018349",
+        "cover page",
+        "2018-08-06"
+      ]
+    ]
+  },
+  "the_23_spikes": {
+    "in_the_earlier_measurement": 23,
+    "flagged_by_this_rule": 23
+  },
+  "lasting_jumps": {
+    "counts": 3217,
+    "by_outcome": {
+      "the two sources agree with each other: not settled by Tane's words": 2197,
+      "only one source: not settled by Tane's words": 998,
+      "the sources disagree; the other one fits the earlier counts: use it": 17,
+      "the sources disagree and neither fits the earlier counts: no market cap": 5
+    }
+  },
+  "name_months": {
+    "with a count today": 110450,
+    "count not flagged: unchanged": 100576,
+    "flagged: the last unflagged count is over 200 days old, so no market cap": 9702,
+    "   of flagged, the two sources agree with each other: not settled by Tane's words": 6448,
+    "   of flagged, only one source: not settled by Tane's words": 3009,
+    "flagged: falls back to the last unflagged count": 172,
+    "   of flagged, not a lasting jump": 357,
+    "   of flagged, the sources disagree; the other one fits the earlier counts: use it": 47,
+    "   of flagged, the sources disagree and neither fits the earlier counts: no market cap": 13
+  },
+  "names_left_with_no_market_cap_by_kind": {
+    "the two sources agree with each other: not settled by Tane's words": {
+      "names": 114,
+      "name_months": 6401,
+      "the_most": [
+        [
+          "AAPL",
+          131
+        ],
+        [
+          "BEN",
+          131
+        ],
+        [
+          "CCI",
+          131
+        ],
+        [
+          "MSI",
+          131
+        ],
+        [
+          "NFLX",
+          130
+        ],
+        [
+          "TFC",
+          130
+        ],
+        [
+          "WY",
+          130
+        ],
+        [
+          "CNC",
+          130
+        ],
+        [
+          "WST",
+          130
+        ],
+        [
+          "MANH",
+          130
+        ],
+        [
+          "AIG",
+          129
+        ],
+        [
+          "NJR",
+          128
+        ],
+        [
+          "LDOS",
+          127
+        ],
+        [
+          "ICE",
+          126
+        ],
+        [
+          "SRE",
+          125
+        ],
+        [
+          "PLD",
+          124
+        ],
+        [
+          "KMI",
+          123
+        ],
+        [
+          "VFC",
+          119
+        ],
+        [
+          "ETN",
+          118
+        ],
+        [
+          "CLH",
+          118
+        ],
+        [
+          "SNV",
+          113
+        ],
+        [
+          "HOMB",
+          113
+        ],
+        [
+          "QRVO",
+          108
+        ],
+        [
+          "SBRA",
+          105
+        ],
+        [
+          "BLK",
+          104
+        ],
+        [
+          "APTV",
+          102
+        ],
+        [
+          "ACIW",
+          95
+        ],
+        [
+          "TJX",
+          91
+        ],
+        [
+          "OGE",
+          91
+        ],
+        [
+          "HBI",
+          87
+        ]
+      ]
+    },
+    "only one source: not settled by Tane's words": {
+      "names": 60,
+      "name_months": 2990,
+      "the_most": [
+        [
+          "EOG",
+          131
+        ],
+        [
+          "FCX",
+          131
+        ],
+        [
+          "FLS",
+          130
+        ],
+        [
+          "THC",
+          130
+        ],
+        [
+          "C",
+          122
+        ],
+        [
+          "CTRA",
+          121
+        ],
+        [
+          "WBA",
+          114
+        ],
+        [
+          "TRIP",
+          93
+        ],
+        [
+          "FFIN",
+          91
+        ],
+        [
+          "PACW",
+          88
+        ],
+        [
+          "AMCR",
+          84
+        ],
+        [
+          "CERN",
+          77
+        ],
+        [
+          "MIDD",
+          77
+        ],
+        [
+          "DXC",
+          72
+        ],
+        [
+          "LIN",
+          72
+        ],
+        [
+          "RTX",
+          72
+        ],
+        [
+          "TDS",
+          72
+        ],
+        [
+          "DD",
+          70
+        ],
+        [
+          "CF",
+          65
+        ],
+        [
+          "VTRS",
+          65
+        ],
+        [
+          "ALXN",
+          64
+        ],
+        [
+          "PRGO",
+          63
+        ],
+        [
+          "CSX",
+          62
+        ],
+        [
+          "CRM",
+          59
+        ],
+        [
+          "NBL",
+          56
+        ],
+        [
+          "SKT",
+          49
+        ],
+        [
+          "GOOG",
+          48
+        ],
+        [
+          "GOOGL",
+          48
+        ],
+        [
+          "BKR",
+          44
+        ],
+        [
+          "NUS",
+          42
+        ]
+      ]
+    },
+    "not a lasting jump": {
+      "names": 134,
+      "name_months": 287,
+      "the_most": [
+        [
+          "SNV",
+          8
+        ],
+        [
+          "GRMN",
+          7
+        ],
+        [
+          "PLD",
+          7
+        ],
+        [
+          "C",
+          6
+        ],
+        [
+          "SRE",
+          6
+        ],
+        [
+          "OGE",
+          6
+        ],
+        [
+          "PCG",
+          5
+        ],
+        [
+          "LDOS",
+          5
+        ],
+        [
+          "LLL",
+          4
+        ],
+        [
+          "CTRA",
+          4
+        ],
+        [
+          "CRM",
+          4
+        ],
+        [
+          "LOGM",
+          4
+        ],
+        [
+          "CLH",
+          4
+        ],
+        [
+          "CTSH",
+          3
+        ],
+        [
+          "DHR",
+          3
+        ],
+        [
+          "CHTR",
+          3
+        ],
+        [
+          "WRK",
+          3
+        ],
+        [
+          "JCI",
+          3
+        ],
+        [
+          "ALXN",
+          3
+        ],
+        [
+          "LKQ",
+          3
+        ],
+        [
+          "CSX",
+          3
+        ],
+        [
+          "BLK",
+          3
+        ],
+        [
+          "SKYD",
+          3
+        ],
+        [
+          "LULU",
+          3
+        ],
+        [
+          "CY",
+          3
+        ],
+        [
+          "EDR",
+          3
+        ],
+        [
+          "CAA",
+          3
+        ],
+        [
+          "NTCT",
+          3
+        ],
+        [
+          "HAIN",
+          3
+        ],
+        [
+          "SLGN",
+          3
+        ]
+      ]
+    },
+    "the sources disagree; the other one fits the earlier counts: use it": {
+      "names": 5,
+      "name_months": 13,
+      "the_most": [
+        [
+          "TXNM",
+          4
+        ],
+        [
+          "CZR",
+          4
+        ],
+        [
+          "GRMN",
+          2
+        ],
+        [
+          "OLN",
+          2
+        ],
+        [
+          "TGNA",
+          1
+        ]
+      ]
+    },
+    "the sources disagree and neither fits the earlier counts: no market cap": {
+      "names": 2,
+      "name_months": 11,
+      "the_most": [
+        [
+          "AM",
+          7
+        ],
+        [
+          "ICE",
+          4
+        ]
+      ]
+    }
+  },
+  "his_condition_holds": false
+}

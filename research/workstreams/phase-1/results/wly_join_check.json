@@ -1,0 +1,30 @@
+{
+  "run": {
+    "repo_commit": "47abce55420cd14609a0f5f9bd0cda56bfb4e806",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "name": "WLY",
+  "rule": {
+    "tolerance": 0.05,
+    "factor_places": 4,
+    "logged_in": "research/LOG.md, before the run"
+  },
+  "raw_close": {
+    "2022-03-31": 53.03,
+    "2022-04-01": 54.88
+  },
+  "change": 0.034886,
+  "within_tolerance": true,
+  "split_factor": {
+    "2022-03-31": 1.0,
+    "2022-04-01": 1.0
+  },
+  "same_split_factor": true,
+  "the_join_passes": true
+}

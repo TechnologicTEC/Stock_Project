@@ -1,6 +1,6 @@
 # Stock_Project: Signal Research & Platform Rebuild Program
 
-> **How to use this file (for Delta):** commit it to the repo as `research/PROGRAM.md`. Every Claude Code session in this program starts by reading it. Section 11 has the kickoff prompts to paste into each session. Run Phase 0 and Phase 1 first, in one lead session. Only after their gates pass, open the parallel workstream sessions.
+> **How to use this file (for Delta):** commit it to the repo as `research/PROGRAM.md`. It is the plan for every Claude Code session in this program; a session reads the parts its step needs, not the whole file. What a session reads at its start is set in `research/RULES.md` ("Added on 13 Dec 2026": `RULES.md`, `HANDOFF.md` and the last entry of `LOG.md`; a workstream adds its own `HANDOFF.md` and `LOG.md`). (Corrected 14 Dec 2026 on Delta's ruling on report 01a, 6.15; until then this line said every session starts by reading this file.) Section 11 has the kickoff prompts to paste into each session. Run Phase 0 and Phase 1 first, in one lead session. Only after their gates pass, open the parallel workstream sessions.
 
 ---
 
@@ -29,14 +29,14 @@ The core purpose stays the same: an explainable, honest, point-in-time research 
 ## 2. What exists today
 
 - Live at `delta247-investment-project.hf.space`, multi-user, deployed on Hugging Face Spaces, entirely on free tiers. Streamlit front end, FastAPI-ready modules, Postgres on Supabase.
-- About 17,100 lines of engine code across 63 modules, 14 data-source clients, and 1,723 tests on `main` with external calls mocked (counted 3 Dec 2026; the number moves with every merge).
+- About 17,100 lines of engine code across 63 modules, 14 data-source clients, and 1,723 tests on `main` with external calls mocked (counted for Phase 0's report on 3 Dec 2026; `CLAUDE.md` gives 2,191 for the same day, counted after the research merge at 11:11pm NZ. The number moves with every merge: `python -m pytest --collect-only -q` gives today's).
 - **Screener:** explainable six-factor score (valuation, growth, profitability, momentum, sentiment, analyst) mapped to Strong Buy … Strong Sell, with per-factor reasons and sector-adjusted thresholds.
 - **Weekly live-scored leaderboard of about 900 stocks** (S&P 500 plus S&P 400 mid caps), with its own measured track record. Stocks with stale prices (over 14 days old, e.g. after a merger) are named and held out, not scored on old data.
 - **Point-in-time history:** every historical score is rebuilt from raw SEC XBRL filings by filing date, not later revised figures.
 - **Monthly automatic validation:** 499-name S&P 500 universe, 30,027 point-in-time reconstructions over five years. IC steady at about +0.05, positive on about 70% of dates, but t = 2.05 against a bar of 2.09, so the app labels it "not statistically significant". About two-thirds stock selection, one-third sector tilt.
 - **Mid caps did not replicate:** the same test on the S&P 400 gave IC +0.015 (t = 0.72). Reported as a failure. Phase 0 reproduced that figure as stored and found its cause was the universe (today's index list, which leaves out the companies that left), not the market.
 - **Valuation alone** clears its stricter bar (t = 3.12), but over the same years as before, so it is a re-measurement, not a replication. Weights were not changed. Phase 0 reproduced 3.12 as stored; with the survivorship and market-cap errors fixed it is t = 1.05.
-- **Two pre-registered improvements** were tested against a 2016–2021 holdout. Both failed, one significantly. Results kept.
+- **Two pre-registered improvements** (July 2026) were tested on the 2021–2026 development years. Both failed there, one significantly (t = -2.30), so neither went on to the 2016–2021 holdout (`docs/scoring-experiment-plan.md`, "Verdict: STOP. Holdout never touched."). Results kept. (Corrected 14 Dec 2026 on Delta's ruling on report 01a, 6.15; until then this line said they were tested against the holdout, which Section 4's paragraph on the 2016–2021 years contradicted.)
 - **Statistical traps already caught:** overlapping 91-day returns sampled monthly (206 observations, about 56 independent); six factors tested at once means about a 26% false-positive chance, so the multi-factor bar was raised (the stored run used t = 2.76; 2.58 is the four-factor bar at 60 monthly dates); a straight IC comparison had no power, so a paired per-date design was used; measuring on Delta's own holdings flipped three of four factor signs versus a neutral universe; five years holds only about 20 independent dates, so significance uses Student's t with 19 degrees of freedom (bar 2.09), which downgraded a previously "significant" run.
 - **Self-warning:** the app warns when evidence doesn't support its recommendation, including when the score has worked against the user for a ticker. The projection's lean switches itself off until a validation run clears the bar.
 - **Five autonomous paper-trading bots**, live since 1 Sep 2026: golden cross, top 15 by score, Strong Buy threshold, creator conviction, top decile. Four trade their own $10k Alpaca paper account and golden cross runs on the account the retired SPY harness opened; each runs twice a day, and logs every decision including refused trades and why. Owner-only stop per strategy and a global off switch. Compared against SPY.
@@ -55,7 +55,7 @@ The core purpose stays the same: an explainable, honest, point-in-time research 
 
 1. **Point-in-time or it doesn't count.** Every feature value must be computable from information public at its `as_of` timestamp. Use SEC filing *acceptance* time, then trade no earlier than the next session's open. Prices use the close of the day before the signal date. No restated figures, no today's index membership, no today's sector labels applied to the past unless proven stable.
 2. **Pre-register before you look.** Every hypothesis gets an ID, a written prediction (sign, rough size, horizon), and a test plan in the registry *before* you compute its result. Results that weren't pre-registered are labelled `exploratory` and can't be promoted without a fresh test.
-3. **Count every test.** Each signal variant, horizon, universe and parameter you try is a test. Log it, including the ones you abandon. Multiple-testing corrections (Section 6) use the full count.
+3. **Count every test.** Each signal variant, horizon, parameter and universe other than the two indexes that you try is a test; one registry entry covers both indexes (Delta, 22 Dec 2026). Log it, including the ones you abandon. Multiple-testing corrections (Section 6) use the full count.
 4. **Keep negative results.** A clean "this doesn't work" is a deliverable. Never delete or quietly drop a failed test.
 5. **The lockbox is touched once.** See Section 6.3. Nobody looks at lockbox-period performance of any *new* feature until Phase 3, and then only for the shortlisted, frozen candidates.
 6. **One definition of each factor.** Research and production import the same feature function. No re-implementing a factor for the app.
@@ -75,7 +75,7 @@ These are the first things Phase 0 must confirm or rule out. Several of them cou
 - **The current score is borderline, not proven.** t = 2.05 against a bar of 2.09 with about 20 independent dates. It might be a real small edge or luck. This is the honest reason to rethink the model rather than tune it.
 - **It didn't replicate on mid caps.** +0.015 (t = 0.72) on the S&P 400. Possible explanations, each testable: the S&P 500 result is partly luck; some factors work only in large caps (or only in mid caps) and cancel out in the composite; data quality is worse for mid caps (coverage, sectors, analyst data). WS-00 must diagnose this factor by factor.
 - **Valuation's t = 3.12 is a re-measurement.** It needs a genuinely new test: earlier years not yet used, the mid-cap universe, or live forward data.
-- **One period is still untouched for the existing score.** The 2016–2021 years have not been looked at. An earlier draft of this file said they had been looked at twice; nothing in the repo supports that, and the experiment log says the holdout was never touched. They are kept for one pre-registered test of the existing score (WS00-H2016, in the Phase 0 audit). The recent five years are re-measured monthly. So for the *existing* factors the clean tests left are that one test and live forward data. For *new* features, all periods are fresh, so a proper lockbox can still be set (Section 6.3).
+- **The 2016–2021 years were used once, for the existing score.** An earlier draft of this file said they had been looked at twice; nothing in the repo supports that, and the experiment log says the holdout was never touched before it. They were kept for one pre-registered test of the existing score, WS00-H2016, which ran on 10 Dec 2026: both indexes read "not shown in 2016-2021" (`research/registry/ws-00.yaml`). It is never run again or varied, and the lock on those years is lifted. The recent five years are re-measured monthly. So for the *existing* factors the clean test left is live forward data. For *new* features, all periods are fresh, so a proper lockbox can still be set (Section 6.3). (Reworded 14 Dec 2026 on Delta's ruling on report 01a, 6.13; until then this line said the years had not been looked at.)
 - **Low statistical power everywhere.** About 20 independent dates in five years at the 3-month horizon. Ways to buy power honestly: the 1-month horizon (non-overlapping when sampled monthly), longer history back to the start of usable XBRL data, a second universe (S&P 400) as replication rather than as a pooled boost, and prior published evidence.
 - **Live bot results cannot decide anything soon.** With Sharpe error bars of ±2.0 after three months, a -14.46% bot and a level-with-SPY bot are not yet statistically different. Strategy choices must come from long backtests; live results check the backtest is honest.
 - **Sector tilt is about one-third of the IC.** That may be real sector rotation or a few lucky sector bets. Every factor must be reported raw and sector-neutral.
@@ -109,14 +109,14 @@ Deliver `research/reports/00-audit.md` containing:
 
 Build under `research/lab/`. It is the one shared tool every workstream uses.
 
-- **Storage:** Parquet files queried with DuckDB (or Polars). Keep research data out of the production Postgres and within free-tier limits.
-- **Universe table:** `(date, cik, ticker, universe [SP500 | SP400], in_universe, sector, industry, market_cap, adv_dollar, price_stale)` with historical membership and delisted names. Key on SEC CIK, not ticker, because tickers get reused. Apply the same 14-day stale-price hold-out rule the leaderboard uses.
+- **Storage:** Parquet files read with pandas and pyarrow (Delta, 4 Dec 2026; both were already installed and Phase 0's panels are Parquet). DuckDB or Polars only if something proves slow. Keep research data out of the production Postgres and within free-tier limits.
+- **Universe table:** `(date, cik, ticker, universe [SP500 | SP400], in_universe, sector, industry, market_cap, adv_dollar, price_stale)` with historical membership and delisted names. Key on SEC CIK, not ticker, because tickers get reused. Apply the same 14-day stale-price hold-out rule the leaderboard uses. **One sector source for every name in the lab: SEC industry codes, mapped once** (Delta, 4 Dec 2026). The Finnhub buckets are kept only to reproduce platform numbers, and the lab reports how often the two disagree.
 - **Prices and returns:** daily adjusted prices, including delisted names and their final return. Forward excess returns at 21, 63, 126 and 252 trading days, relative to (a) the equal-weighted universe and (b) the stock's sector.
 - **Fundamentals:** reuse the existing SEC XBRL point-in-time pipeline, keyed by acceptance timestamp.
 - **Feature interface:** each feature is a pure function `compute(panel, as_of) -> Series[cik -> value]` with metadata: `id`, `workstream`, `inputs`, `lag_rule`, `expected_sign`, `literature_ref`. These live in a shared package that production will import in Phase 4.
-- **Evaluation harness:** `evaluate(feature_id, config) -> report` that produces every metric in Section 6.2 as a standard Markdown and JSON report with charts. It refuses to evaluate new features on lockbox dates unless run in `lockbox` mode by the lead with Delta's approval. It reuses (or replaces, with Delta's approval) the monthly validation's statistics so both agree.
+- **Evaluation harness:** `evaluate(feature_id, config) -> report` that produces every metric in Section 6.2 as a standard Markdown and JSON report with charts. It refuses to evaluate new features on lockbox dates, under every purpose: Phase 3's one lockbox run needs a code change first, and Delta's approval (registry `ws-00.yaml`, `phase_3_list`). It reuses (or replaces, with Delta's approval) the monthly validation's statistics so both agree.
 - **Registry:** `research/registry/<workstream>.yaml` (one file per workstream to avoid merge conflicts; the lead compiles them). Each entry: `id`, `hypothesis`, `predicted_sign`, `horizon`, `universe`, `prior_evidence`, `status` (pre-registered / tested / exploratory / promoted / rejected / watchlist), `n_variants_tried`, `result_summary`, `report_path`.
-- **Gate checks:** reproduce the monthly validation's numbers (IC about +0.05, t about 2.05 on S&P 500; +0.015, t about 0.72 on S&P 400) within noise, then show both on the survivorship-corrected universes. Write tests for the harness itself, including a planted-lookahead test (a feature built from future returns must trip an alarm).
+- **Gate checks:** reproduce the monthly validation's numbers (IC about +0.05, t about 2.05 on S&P 500; +0.015, t about 0.72 on S&P 400) within noise, then show both on the survivorship-corrected universes. Write tests for the harness itself, including a planted-lookahead test (a feature built from future returns must trip an alarm) and a calibration test (of 400 random features, about 5% should clear the bar). The tolerances, the alarm's threshold and the calibration's accepted range were fixed on 4 Dec 2026, before any of it ran: `research/registry/phase-1.yaml`.
 
 **Price data with delisted stocks is the hardest free-tier gap.** yfinance generally lacks delisted tickers. Alpha Vantage `LISTING_STATUS` (state=delisted) already gives the list of delisted symbols with delisting dates in one call; what's missing is their price history. First test the connected sources (Financial Datasets `get_stock_prices`, FMP, Alpha Vantage) on a sample of delisted former S&P 500 and S&P 400 members, then look for other free routes (public historical-constituent lists, SEC filings for merger terms and final prices). If none is good enough, list paid options (for example Tiingo, EODHD, Nasdaq Data Link / Sharadar, Polygon/Massive, Financial Modeling Prep) with cost, history and delisting coverage, and let Delta decide. If we stay without delisted prices, measure and state the likely bias.
 
@@ -126,24 +126,30 @@ Build under `research/lab/`. It is the one shared tool every workstream uses.
 
 Changes to this section after Phase 1 need Delta's written approval and a note in `research/CHANGELOG.md`.
 
+**Amended on 12 Dec 2026 with what Phase 1 decided, on Delta's written approval of that day** (`research/CHANGELOG.md`, 12 Dec 2026). Each line added names the ruling it comes from. **The section is frozen: Gate 1 passed on 22 Dec 2026** (Delta: "Section 6 is frozen."; registry `phase-1.yaml`, `gate_1`), after the audit had checked it.
+
+**Amended again with Delta's rulings of 14 Dec 2026 on the audit of Phase 1 (report 01a), on his written approval** (`research/CHANGELOG.md`, 14 Dec 2026, session C3; his written approval of 14 Dec 2026). Each line added names the ruling it comes from.
+
+**Amended again with Delta's rulings of 20 and 22 Dec 2026 on the delta check (report 01c), on his written approval** (`research/CHANGELOG.md`, 22 Dec 2026, "THE WORDS").
+
 ### 6.1 Setup
 
 - **Rebalance:** monthly, on the first trading day, using information available at the prior close.
 - **Universes:** (U1) point-in-time S&P 500 members; (U2) point-in-time S&P 400 members. Report each separately. U2 is a **replication universe**: a factor that works in both is far more credible than one that works in one. A factor that works in only one must have a stated reason (for example analyst coverage is thinner in mid caps), pre-registered, not invented afterwards.
-- **Horizons:** 1, 3, 6, 12 months. The 1-month horizon is primary because monthly sampling makes its observations non-overlapping.
+- **Horizons:** 1, 3, 6, 12 months. The 1-month horizon is primary because monthly sampling makes its observations non-overlapping. In the lab a hold is counted in trading days: 21, 63, 126 and 252. A hold of 21 trading days is the 1-month horizon, and it is the only one judged on every month. At 63 and 126 trading days a figure is judged only on dates whose holds do not overlap: the window's first month and every third or sixth month after it, the offset fixed before any result. The other offsets are shown beside it with no verdict. At 252 trading days there are figures only: the mean IC at each offset, no t and no verdict. (Delta, 8 Dec 2026; registry `phase-1.yaml`, `remedy_for_holds_longer_than_the_step`.)
 - **Transforms:** cross-sectional rank or winsorised z-score per date. Report raw, sector-neutral, and size-neutral versions.
 
 ### 6.2 Metrics every report must include
 
-1. Mean rank IC, its t-statistic (Newey-West standard errors with lag at least the overlap length), the effective number of independent observations, the Student's t critical value at those degrees of freedom, and the share of positive dates.
+1. Mean rank IC, its t-statistic on the effective number of independent dates, that number of dates, and the share of positive dates. A figure that gets a verdict must clear BOTH bars: the exact Student's t critical value at its effective dates less one, and the noise bar, the |t| that 5% of 4,000 sticky noise features are beyond on the same names, months and returns. A sticky noise feature is one random number for each name, held for the whole period, which is closer to how a real factor behaves than fresh noise each month. The report gives both bars, the t, and the share of the noise beyond it. A figure with no noise bar has no verdict. (Delta, 8 Dec 2026; gate P1-G8.) Why both: gate P1-G7 did not pass. On the real returns of the 31 validation months in the S&P 500, 7.25% of 4,000 sticky noise features clear the Student's bar alone at 21 trading days, where 5% is honest. The platform's t and the Newey-West t at a hold longer than 21 trading days are not calibrated, and neither is asked for: the harness keeps both in the result file with no verdict and leaves them out of the written report. Beside the headline every report gives a price-only figure: the rank IC at 21 trading days on the same months, names and values, with each return read from the split-adjusted closes. A figure, with no bar and no verdict. The names its door refused are listed beside it and stop nothing. (Delta, 14 Dec 2026, 1.2: "Every report gives a price-only headline beside the total-return one: a figure, no verdict. One line in Section 6.2."; his word on session C1's reading: "the price-only figure from the split-adjusted closes, no bar, the names its door refused listed and stopping nothing: stands".)
 2. IC information ratio (mean IC / std IC), annualised.
 3. Quintile forward excess returns, with a monotonicity check and top-minus-bottom spread.
 4. **Long-only top-quintile excess return over the equal-weighted universe and over SPY**, because the bots are long-only.
 5. IC decay across horizons (how fast the signal fades; this sets rebalance frequency).
-6. Turnover of the top quintile and estimated cost drag (start at 10 bps per side for S&P 500 names and more for mid caps; refine using the bots' graded fills).
+6. Turnover of the top quintile and estimated cost drag (10 basis points a side for the S&P 500; 20 for the S&P 400, with the figure at 10 shown beside it; an index with no registered cost is refused, not costed at a default: Delta, 7 Dec 2026, registry `phase-1.yaml`, `decisions_added_7_dec_2026`, `costs`; refine using the bots' graded fills).
 7. **Incremental value:** IC after regressing out existing and already-promoted features (or Fama-MacBeth with controls). A factor that only repeats momentum or valuation adds nothing.
 8. **Stability:** results by sub-period (each 3-year block), by sector, by universe, and in up vs down markets.
-9. Coverage % by date and sector, and the effect of missing-data handling.
+9. Coverage % by date and sector, and the effect of missing-data handling. A feature whose data starts late still runs on every month; months with too few names drop out and its coverage says so. Every report also lists the names the price door refused, with the reasons. (Delta, 14 Dec 2026, 6.2 and 4.6.)
 10. Exposure to standard factors (market, size, value, profitability, investment, momentum from the Kenneth French Data Library), so we know whether the "alpha" is just a known factor.
 
 ### 6.3 Time splits
@@ -159,16 +165,22 @@ Rewritten on 3 Dec 2026 from what Phase 0 measured. The first version assumed us
 
 **The splits, by the rule this section always carried** ("if Phase 0 finds history is shorter, shift the boundaries proportionally and record the change"). The first plan gave discovery 108 months of 203 (53%), validation 48 (24%) and the lockbox 47 (23%). Applied to the 131 months from January 2016 to November 2026:
 
-- **Discovery:** January 2016 to October 2021 (70 months). Free to explore for new features.
-- **Validation:** November 2021 to May 2024 (31 months). Used to confirm discovery results, never to search.
-- **Lockbox (new features only):** June 2024 to the latest complete month (30 months on 3 Dec 2026). **No one computes any new feature's result on these dates until Phase 3.** The harness enforces this. The existing monthly validation keeps running on the existing score as before, but must not be extended to report new candidate features.
+- **Discovery:** January 2016 to October 2021 (70 months, `2016-01` to `2021-10`). Free to explore for new features.
+- **Validation:** November 2021 to May 2024 (31 months, `2021-11` to `2024-05`). Used to confirm discovery results, never to search.
+- **Lockbox (new features only):** June 2024 on (`2024-06` on): 30 complete months on 3 Dec 2026. **No one computes any new feature's result on these dates until Phase 3.** The harness enforces this. The lockbox grows with each finished month until the Phase 3 freeze (Section 10, step 4); months after the freeze are live-forward data. The existing monthly validation keeps running on the existing score as before, but must not be extended to report new candidate features.
+  - Under "new_feature" any freeze is refused, at the returns door and in the harness, until Phase 3 records one in one place, read as the 2016-2021 lock reads its result. That place is `research/registry/phase-3.yaml`, entry `P3-FREEZE`, field `freeze`; nothing is written there before Phase 3, and no file under `research/workstreams/` names it. (Delta, 14 Dec 2026, 4.1 and 6.7; his word on session B1's first reading: "The freeze's one place, research/registry/phase-3.yaml, entry P3-FREEZE, field freeze: stands. Add to session C's scans: a scan fails if any file under research/workstreams/ names phase-3.yaml or P3-FREEZE.") Recorded for Phase 3: the lockbox run needs a code change first (6.10).
 - **Live forward:** the snapshot store, the weekly leaderboard and the bots are the only truly unseen data for the existing score. Use them as they accumulate.
 
-**These dates are the proportional rule's answer, not yet a decision.** Delta confirms or changes them in Phase 1, before the protocol is frozen.
+**The dates as the lab uses them** (added 12 Dec 2026). A month is named by the month its return is entered in, at the close of that month's first trading day. `research/lab/calendar.py` puts the months `2016-01` to `2021-10` in discovery, `2021-11` to `2024-05` in validation and `2024-06` on in the lockbox, and `research/lab/run_settings.py` takes a run's months from there. With nothing asked it hands a run discovery and validation: 101 months, which is everything a new feature may be measured on. It hands over the lockbox only when asked by name, and the harness and the returns function still refuse a new feature there. On the lab's tables of 12 Dec 2026 each index has 132 months: 70 of discovery, 31 of validation and 31 of the lockbox (`research/workstreams/phase-1/results/run_settings_check.json`). The 31st lockbox month is December 2026, entered on 1 December: its hold is not finished, and the harness drops such a month.
+
+**Confirmed by Delta on 4 Dec 2026, as written.** Two rules were decided with them:
+
+- **The lockbox's end.** It grows with each finished month until the Phase 3 freeze. It does not stop at November 2026.
+- **Boundaries.** A month counts in a split only if its whole holding period ends before the next split starts. A return that starts in one split and finishes in the next is dropped, not moved. How it is read in code (`research/lab/calendar.py`): the holding period's last close is no later than the next split's first entry close, so no part of the return is earned inside a return the next split measures. What it costs, counted on the real calendar on 4 Dec 2026 (`research/workstreams/phase-1/results/split_months.json`): nothing at 21 trading days (October 2021 and May 2024 both end on or before the next split's first entry close), 2 months at each boundary at 63 days, 5 and 6 at 126 days, 12 and 11 at 252 days. Months that count: discovery 70 / 68 / 65 / 58, validation 31 / 29 / 25 / 20, lockbox 30 / 28 / 25 / 19 (at 21 / 63 / 126 / 252 trading days). For a new feature the rule also sits at the returns door: a return whose hold crosses into the next split is refused, with the reason. (Delta, 14 Dec 2026, 6.3: "The boundary rule sits at the returns door for "new_feature": a return whose hold crosses into the next split is refused, with the reason.")
 
 **Two things come first on the discovery years:**
 
-- The one-time 2016–2021 test of the *existing* score (WS00-H2016) runs before any new feature is explored on those years. Until it has run, no score-versus-return number is computed before each index's stored window.
+- **The pre-September-2021 lock, now lifted (Delta, 4 and 10 Dec 2026).** Discovery (2016–2021) is also the period of the one-time test of the *existing* score (WS00-H2016). So no return dated before 1 September 2021 was computed or read until that test had its result. The lock lifted on 10 Dec 2026, when the result of WS00-H2016 was recorded (`research/registry/ws-00.yaml`): both indexes "not shown in 2016-2021". Returns and scores dated before 1 September 2021 may be computed and read. WS00-H2016 ran once. It is not run again and not varied, and its result stands with the data it ran on.
 - From Phase 1 on, both indexes use one shared month-end calendar. The two stored windows (S&P 500 from 1 September 2021, S&P 400 from 28 July 2021) are used only to reproduce old results.
 
 The lockbox is short, so its power is low. A candidate doesn't need to be significant in the lockbox alone. It must not reverse sign, and its lockbox IC must sit inside a range stated in advance from its validation IC.
@@ -182,11 +194,49 @@ Two tiers, because prior evidence matters. All t-statistics are judged against S
 - Everything else is **rejected** or **watchlist** (promising, not proven; keep collecting live data).
 - For any backtested strategy Sharpe ratio, also report the Deflated Sharpe Ratio (Bailey & López de Prado, 2014) using the number of strategies tried, and the Sharpe standard error the bots page already shows.
 
+**How the harness reads these rules** (Delta, 8, 11 and 12 Dec 2026; registry `phase-1.yaml`):
+
+- **The headline is judged in the S&P 500 (U1).** "Clears the 5% two-sided critical value ... on the 1-month horizon over discovery+validation" is the headline rank IC at 21 trading days, on every discovery and validation month of the run, in the S&P 500.
+- **Where a tier asks for a bar, both bars** (6.2, item 1): the Student's bar and the noise bar, at 5% for Tier A.
+- **Tier B's bar** is both bars at 0.5%: the exact two-sided 0.5% Student's t, and the |t| that 0.5% of 20,000 sticky noise features are beyond (gate P1-G10).
+- **What an entry registers before its run:** its predicted sign, its tier and its noise seed, a number no other entry has used. The harness takes all three from the registry entry, not from the session, and the S&P 500's report gives the verdict at the registered tier. The entry also gives the rough size and the horizon predicted, the test plan and, for a Tier B entry not expected to work in both indexes, the reason: the registry's check does not require these, and the red team reads them. A variant (another window, transform or lag, or another universe than the two indexes) is an entry of its own; one entry covers both indexes. The verdict is the harness's: a session records it as the report gives it. (Delta, 12 Dec 2026; the added fields and the two indexes, 22 Dec 2026, 4.10 and 4.7.)
+- **What the harness refuses, so that no new feature skips the registry** (Delta, 12 Dec 2026; added on his written approval of that evening). A run under the purpose "new_feature", which is anything a workstream tests, is made from the feature's registry entry or not at all. The other purposes accept only the existing score's own features (`research/lab/features/existing.py`); any other feature under another purpose is refused. The entry's own registry file must be clean: known to git, with no uncommitted change. A noise seed is refused if another entry's seed field, or a gate's recorded seed, holds the same number; numbers in words, comments, hashes and results do not block a seed. A workstream's seed is in its own range: `ws_XX.yaml` gives XX,000,001 to XX,999,999, and an entry in a registry file whose name gives no range is refused; the lead's files keep their seeds as registered. (Delta, 14 Dec 2026: "The seed rule, changed: a noise seed is refused if another entry's seed field, or a gate's recorded seed, holds the same number. Numbers in words, comments, hashes and results no longer block a seed."; 6.15: "The harness refuses a seed outside the workstream's range (the file's name gives it)"; his word on session B1's third reading: "A registry file named ws_XX.yaml, phase-N.yaml or ws-00.yaml, and no other: stands.") The lead's files are a fixed list, `phase-1.yaml` to `phase-4.yaml` and `ws-00.yaml` (Delta, 20 Dec 2026, 2g). `ws-00-archive.yaml`, in the same folder, holds the settled records of WS00-H2016 and no entry. No noise seed, Tier B switch or size of noise is passed by hand: the seed is the entry's, Tier B's bar is made in every run, and the noise is the lab's own size (4,000 features for the 5% bar, 20,000 for Tier B's). A harness check is a field of the entry (`harness_check: true`), and only an entry in `phase-1.yaml` to `phase-4.yaml` may carry it.
+- **A new feature's run** (Delta, 14 Dec 2026; added on his written approval). Under "new_feature":
+  - its Config is exactly what `research.lab.run_settings` makes: the protocol's months, the four holds, a step of 21, the default minimum of names, and the working copy's own registry folder, control result, SPY closes, factor table, sectors, market caps and loader. Anything else is refused, not stamped (6.2, 4.3, 4.2, 1.3, 6.7);
+  - it runs from a clean working copy, and its report and the report's Markdown name the commit; a run's stamp is not passed by hand (4.4);
+  - one report per entry and index: the harness writes the report itself, `<ENTRY-ID>_<index>`, into `research/workstreams/ws_XX/results/`, after a record of the run written before any return is read. A run counts from its record, so one that stops partway counts, and a second run is refused. A run again is made only on the lead's recorded word, a `runs_again_<date>` line in `phase-1.yaml` to `phase-4.yaml` (4.5; his choice A; Delta, 20 Dec 2026, 2a and 2g). A report stamped "suspect" is recorded as "suspect: with the lead", and under no other status until a `clears_<date>` line in one of those four files clears it (6.9; Delta, 20 Dec 2026, 2h, and 22 Dec 2026);
+  - any reason the price door gives for refusing a name, but "no price file", stops the run (4.6);
+  - a value that is not a number, an infinite value or a repeated key is refused (4.12);
+  - when no month has at least 20 names with a value and at least two different values among them, the run is refused before its record is written, and no run is used (Delta, 22 Dec 2026).
+- **Where a tier judges a row by its sign, it is judged by its sign.** "Has the predicted sign in discovery and validation": each of the two split rows reads whether its mean IC is on the side the feature's registration predicts. "Has positive incremental IC": the incremental row reads whether its mean IC is in the predicted direction (its mean times the feature's predicted sign is above zero; the harness does not orient a feature). Each row's noise bar is shown beside it, and no verdict is taken from it (gate P1-G9 checked those bars).
+- **What the incremental IC is measured beyond** (Delta, 12 Dec 2026; added on his written approval of that evening). The controls are the existing score's four factors: valuation, growth, profitability and momentum, scored by the engine's own code for every member month of discovery and validation in both indexes and kept in the lab's control table, which every run is handed. "Already-promoted features" (6.2, item 7) is none until Phase 3. A name that lacks any of the four is left out of the incremental row. Under "new_feature", the harness refuses a run whose controls are not the control table held to its hash: no other controls, and not none (Delta, 12 Dec 2026, later that night; added on his written approval). Each report prints the incremental row's coverage (names and months) beside the headline's. (Delta, 12 Dec 2026, session 4: "Each report prints the incremental row's coverage (names and months) beside the headline's"; 13 Dec: "It is written after the audit, with the audit's fixes, before the freeze.")
+- **"Does not reverse in U2"** (Delta, 12 Dec 2026): the S&P 400's headline mean IC is on the predicted side. It is judged by its sign. Its bars are shown, and no verdict is taken from them.
+- **Tier B's "works in both U1 and U2"** (Delta, 12 Dec 2026): the S&P 400's headline clears both bars at 5%; or, with a reason registered before its run, it does not reverse there.
+- **The S&P 400's clause** (Delta, 12 Dec 2026; added on his written approval of that evening). The S&P 400's report gives what this section asks of the S&P 400, under that label, and not the headline's verdict at the tier: for every entry, whether its headline mean IC is on the predicted side, judged by its sign; for a Tier B entry, also whether it clears both bars at 5%. The headline's verdict at the registered tier is the S&P 500's alone.
+- **The FDR step** (Delta, 12 Dec 2026): Benjamini-Hochberg at 10%. One test per registered entry, its S&P 500 headline. Every variant and every failure counts. An entry's p is the larger of its Student's p and the share of the 20,000 noise features at or beyond its |t|. A headline with no t has a p of 1 and is never left out (Delta, 22 Dec 2026). An entry registered as a harness check is outside the family.
+- **The verdicts at 63 and 126 trading days stay**, by both bars on the fixed offset. They are not part of a tier's rule.
+- Every other row of a report (the lockbox's, sector-neutral, size-neutral, by sector, by three-year block, by market direction, every row at 252 trading days, and every offset at 63 and 126 other than the fixed one) is figures with no verdict. A figure with no verdict is not cited as evidence for or against a feature, in a findings report or anywhere else. (Delta, 12 Dec 2026.)
+
+### 6.5 Data, identity and a result that looks too good
+
+Added on 12 Dec 2026, so that the rules the lab enforces are in the frozen text.
+
+- **The identity rule** (Delta, 3 Dec 2026; registry `ws-00.yaml`, `price_series_identity`). Tickers get reused, so the price history that comes back for a ticker is not always one company's. A company is never guessed, and the length of an answer is never the reason to keep it.
+  - *From January 2021* there are SEC's dated ticker lists. What is compared: each traded day of the series against the lists. A day is the company's own only if the lists carry the company's SEC number under that ticker on that day. When it fails: the days that fail are not the company's. Where its own bars start and stop is then a ruling that cites its evidence (`series_rulings.csv`, `price_pieces.csv`), and the price function hands out only those bars.
+  - *Before January 2021* there are no dated lists, so the check is weaker and rests on the index change log. For a company that left an index, the price source is asked for the ticker's history twice, as of two different days on which the change log says the company was still a member (15 and 45 days before the log removes it). What is compared: the two answers' first bar, last bar and number of bars. If they are the same, the series is taken as the company's. When it fails: neither answer is taken on trust. Both are kept, the name is listed for a person, and it gets a series only by a ruling that cites a filing. Said plainly: this check cannot see a ticker reused by a company the change log does not name.
+  - Where two pieces of a history meet and nobody has ruled on the join, no return is handed out across it.
+- **The returns door stays on the fully adjusted closes with the ruled fixes; the events stay the check** (Delta, 14 Dec 2026, 1.1; registry `ws-00.yaml`, a dated line under the decision of 4 Dec). Recorded for Phase 3: a new pull re-bases every adjusted close, so before the lockbox run either the door moves to events or every ruled table is checked again on the new pull.
+- **One door.** Prices come through `research.lab.prices`, returns through `research.lab.returns`, a run's months, members, sectors and market caps through `research.lab.run_settings`, and a feature reads only what the feature interface hands it, cut off at its as-of day. New data comes in as a panel table with a "date" column, the day it became public, and a feature reads it only through `view.table`. A table's date is a plain calendar date. A feature module never opens a file, and a workstream's feature reaches the lab only through `research.lab.features`, never Phase 0's code, the engine, `db` or the workstreams' scripts. (Delta, 14 Dec 2026, 6.1: "New data comes in as a panel table with a "date" column, the day it became public, and a feature reads it only through view.table. A feature module never opens a file; a scan test fails one that does."; his word on session C1's reading 2: "a plain datetime.date; a workstream's feature reaches the lab only through research.lab.features, never Phase 0's code, the engine, db or the workstreams' scripts: stands".)
+- **Data faults found from Phase 2 on: the materiality rule.** An item that touches no member month in the test window, or moves no member hold by more than 1%, is recorded as a known limit without asking; a workstream records its own in its findings report, under "Data" (Delta, 22 Dec 2026, 4.21). An item above that line is brought to Delta, and a fix goes into the lab's tables only after it is recorded with what it touches. The size is read from price levels, never from a return. (Delta, 8 and 10 Dec 2026; registry `phase-1.yaml`, `what_is_brought_to_tane`, `the_materiality_rule_for_phase_2`.)
+- **A rule, tolerance or sample is written down and committed before the data it judges is read. A result file is never written over.** (`research/RULES.md`.)
+- **The suspect stamp.** A mean rank IC of 0.10 or more, either sign, at any holding period is treated as a bug until explained. The harness stamps the report "suspect", and the result cannot be recorded as tested until the lead clears it (6.4). On a stamp the session stops: the second index is not run until Delta rules. (Gate P1-G3; Delta, 20 Dec 2026, 2h.)
+- **Scans in the research tests hold the workstreams' code to these rules,** and the pre-commit hook runs them at every commit. They fail: a feature module that opens a file (6.1); a write into a results folder not through the results door, and a script under `research/workstreams/` with neither the scratch start nor `no_network` (4.7, 1.4); a script that asks the engine for bars outside `no_network` (3.3: "Any script that asks the engine for bars runs inside no_network"); a setting passed by hand in a workstream's own files, `run=`, `settings=` and `dataclasses.replace` among them (6.7, with session B2's additions); a file under `research/workstreams/` that names the freeze. A false alarm is never an exemption: the workstream renames its own code, or brings it to the lead. The scripts that ran before the scans are listed as records as they ran, on lists that only shrink. (Delta, 14 Dec 2026, and his word on session C1's readings 3 and 5.)
+
 ---
 
 ## 7. Research workstreams
 
-Each workstream runs in its own session, git worktree and branch (`research/ws-XX-name`). It writes only inside `research/workstreams/ws-XX/`, its own registry file, and its findings report. Shared lab code changes go through the lead.
+Each workstream runs in its own session, git worktree and branch (`research/ws-XX-name`). It writes only inside the paths listed in Section 9, the one list of them. Shared lab code changes go through the lead.
 
 All workstreams carry equal weight; none is a priority over another. Hypothesis lists below are starting points, not limits. Each workstream should also **brainstorm at least 10 more ideas of its own**, pre-register the best ones, and record why the rest weren't tested. Citations are pointers; verify each before relying on it.
 
@@ -313,7 +363,7 @@ All workstreams carry equal weight; none is a priority over another. Hypothesis 
 - Review the five scheduled jobs and the GitHub backup schedule: anything redundant once features are cut?
 - Profile the slowest pages and jobs; report before/after timings. Stay within free-tier compute.
 - Review the assistant's 17 tools: keep the ones that map to core features, cut the rest.
-- Keep the test suite (1,723 tests on `main` on 3 Dec 2026, minus tests for removed features) green; follow TDD for every change.
+- Keep the test suite (1,723 tests on `main` on 3 Dec 2026, counted for Phase 0's report; `CLAUDE.md` gives 2,191 for the same day, counted after the research merge at 11:11pm NZ. The number moves with every merge: `python -m pytest --collect-only -q` gives today's. Minus tests for removed features) green; follow TDD for every change.
 
 ### WS-17: Literature map (can run in claude.ai deep research, in parallel)
 - For each workstream, a short literature review: key papers, effect sizes, whether the effect survived out of sample and post-publication, and whether it differs between large and mid caps.
@@ -321,13 +371,13 @@ All workstreams carry equal weight; none is a priority over another. Hypothesis 
 - Output feeds the "prior evidence" field in each registry entry and the Tier A / Tier B decision.
 
 ### Red team (runs throughout, separate sessions)
-A reviewer that has not seen the work being produced. For every findings report it checks: lookahead (timestamps, restated data, sector labels, index membership), survivorship, data snooping (how many variants were really tried?), the effective-sample and t-distribution handling, coverage gaps (especially sectors) that bias the result, U1/U2 consistency, and whether the conclusion is stronger than the evidence. It writes `research/reviews/ws-XX-review.md`. A workstream's results can't be promoted until its review is resolved.
+A reviewer that has not seen the work being produced. For every findings report it checks: lookahead (timestamps, restated data, sector labels, index membership), survivorship, data snooping (how many variants were really tried?), the effective-sample and t-distribution handling, coverage gaps (especially sectors) that bias the result, U1/U2 consistency, the locks (was any return computed or read by any route other than the lab's returns function; did any new feature get a return entered in the lockbox, from June 2024, before Phase 3? The lock on 2016-2021 was lifted on 10 Dec 2026 with WS00-H2016's result), and whether the conclusion is stronger than the evidence. It writes `research/reviews/ws_XX_review.md`. (The lock's words reworded 14 Dec 2026 on Delta's ruling on report 01a, 6.13.) A workstream's results can't be promoted until its review is resolved.
 
 ---
 
 ## 8. Findings report template
 
-Every workstream submits `research/findings/ws-XX.md` in exactly this shape so the synthesis can compare like with like:
+Every workstream submits `research/findings/ws_XX.md` in exactly this shape so the synthesis can compare like with like. Brought in line with what the harness gives on 14 Dec 2026 (Delta's ruling on report 01a, 6.11): every figure is copied from the harness's report for its entry, with the report's file named; none is worked out by hand. Reports are tables; no charts (Delta, 14 Dec 2026).
 
 ```
 # WS-XX: <name> — Findings
@@ -336,16 +386,20 @@ Every workstream submits `research/findings/ws-XX.md` in exactly this shape so t
 What works, what doesn't, how confident we are, what to do about it.
 
 ## Hypotheses tested
-| ID | Hypothesis | Pred. sign | Tier | Variants tried | IC 1m (U1) | t / df (U1) | IC 1m (U2) | t / df (U2) | Incremental IC | Sector-neutral IC | Verdict |
+One row an entry. Each variant is an entry of its own (its n_variants_tried is 1).
+| ID | Hypothesis | Pred. sign | Tier | S&P 500: mean rank IC, 21 trading days | t | Student's bar | Noise bar | Verdict at the tier | Price-only mean rank IC | S&P 400: mean rank IC, 21 trading days | The S&P 400's clause | Incremental IC (t) | Sector-neutral IC |
+- Verdict at the tier: the harness's own words in the S&P 500's report ("clears both bars" or "not shown"). The S&P 400 gets no verdict at the tier: its report gives the clause, "on the predicted side: yes" or "no".
+- Price-only, sector-neutral and incremental: figures, no verdict. (The price-only headline is Delta's ruling 1.2 of 14 Dec 2026; the harness gives it in every report.)
+- Promotion is Section 6.4's, not the report's.
 
 ## What worked (promote / watchlist)
-Per factor: definition, data source, lag rule, metrics table, stability charts, cost drag, correlation with existing factors.
+Per factor: definition, data source, lag rule, and from the harness's report in each index: both bars (Tier B's at 0.5% where it is Tier B), the dates whose holds do not overlap, quintile returns and the long-only top quintile over SPY, IC decay, turnover and cost drag, incremental value beyond the four controls (with the months and name-months it is measured on), stability (the splits, three-year blocks, up and down markets, sector-neutral and size-neutral), coverage, and the known factors.
 
 ## What didn't work (rejected)
 Per factor: same metrics, plus a short note on why we think it failed.
 
 ## Data
-Sources used, history, coverage, free or paid, gaps, and what more data would settle the open questions.
+Sources used, history, coverage, free or paid, gaps, and what more data would settle the open questions. The workstream's known limits: each data fault below the materiality line (Section 6.5), with what it touches.
 
 ## Ideas not tested and why
 
@@ -361,10 +415,20 @@ Which features to add, drop or change in the screener and bots, with expected ef
 ## 9. Orchestration rules for multi-session work
 
 - **Lead session** (use the strongest model available, for example Claude Fable 5.2 for design, synthesis and red-team work) owns `research/PROGRAM.md`, `research/lab/`, the compiled registry, the protocol, the lockbox, and all merges.
-- **Workstream sessions** each get a git worktree and branch. They may add features under `research/lab/features/ws-XX/` and analysis under `research/workstreams/ws-XX/`. They may not edit the harness, the protocol, or another workstream's files. If they need a harness change, they write a request in `research/requests/`.
-- **Shared data:** raw downloads are cached once under `research/data/raw/<source>/` with a manifest (source, date pulled, query, row count). Workstreams read from the cache and add new sources through the lead's client layer so everyone benefits.
+- **Workstream sessions** each get a git worktree and branch (`research/ws-XX-<name>`). **Where a workstream writes: this is the one list** (Delta, 14 Dec 2026, his ruling on report 01a, 6.5; `XX` is the workstream's two digits, and the folders use an underscore so that they import):
+  - `research/lab/features/ws_XX/`: its features;
+  - `research/workstreams/ws_XX/`: its scripts, tables and results, with its own `HANDOFF.md` and `LOG.md`, and its notes on papers in `literature/` (the lead moves them to `research/literature/` at its merge: Delta, 20 Dec 2026);
+  - `research/registry/ws_XX.yaml`: its registry entries;
+  - `research/findings/ws_XX.md`: its findings report (Section 8);
+  - `tests/research/ws_XX/`: its tests;
+  - a request in `research/requests/`, when it needs a harness change or data the lab does not have.
+
+  A request is one file, `ws_XX_<what it asks for>.md`, committed on the workstream's branch and named to Tane. It says what is needed and for which registry entry or hypothesis. For data it also says the source, the names and dates, the day each value became public, whether it is free, and the number of calls if that can be counted. For the harness it says what it does now and what it should do.
+
+  Nothing else. It may not edit the harness, the protocol, or another workstream's files. `research/RULES.md` and prompt 11.2 point here.
+- **Shared data:** raw downloads are cached once under `research/data/raw/<source>/` with a manifest (source, date pulled, query, row count). Workstreams read from the cache. A workstream does not pull data: it writes a request in `research/requests/` and the lead pulls, so the pull rules hold with several workstreams at once (Delta, 20 Dec 2026).
 - **Use subagents inside a session** for independent sub-tasks (for example one subagent per hypothesis family, or one to verify citations), following the `dispatching-parallel-agents` and `subagent-driven-development` skills.
-- **Progress log:** each session appends to `research/LOG.md`: date, workstream, what was done, what's next, blockers. Keep entries short.
+- **Progress log:** the lead session appends to `research/LOG.md`: date, what was done, what's next, blockers. Keep entries short. A workstream keeps its own `research/workstreams/ws_XX/HANDOFF.md` and `research/workstreams/ws_XX/LOG.md` and writes nothing to `research/LOG.md`; the lead adds one line there at the merge (Delta, 12 Dec 2026).
 - **Secrets:** never commit API keys. Use the existing secrets pattern. The `.env` leak lesson applies.
 - **Free tiers first:** respect rate limits; cache everything; never re-download what's cached; spread large SEC pulls over time within EDGAR's fair-access limits. Report paid-data options with prices for Delta rather than signing up for anything.
 - **Don't disturb live systems:** research jobs must not share the production database's free-tier quotas in a way that could slow or break the live app, the bots or the scheduled jobs.
@@ -376,7 +440,9 @@ Which features to add, drop or change in the screener and bots, with expected ef
 
 ## 9A. Tools: skills, plugins and connectors
 
-These are installed on Delta's account. At the start of every session, run `/mcp` and check the skills list to confirm what this session can actually see. If a connector is missing in Claude Code, say so and fall back to the platform's own API clients. Don't guess at tool names.
+These are installed on Delta's account. At the start of every session, read the session's own list of tools and skills to confirm what it can actually see (`/mcp` is a command a person types). If a connector is missing in Claude Code, say so and fall back to the platform's own API clients. If a skill is missing from the list, read its file: `evaluate-factor` is `.claude/skills/evaluate-factor/SKILL.md`. Don't guess at tool names.
+
+**Off for now (Delta, 14 Dec 2026, his ruling on report 01a, 6.14): Exa and GitHub.** A session does not use `exa:search`, `exa:exa-agent`, the Exa connector or the GitHub plugin or connector, even where one is still offered. **No pull requests:** a workstream does not push, and the lead merges (`research/RULES.md`). The lines below that name them stand as written and are read with this one. **Supabase too** (Delta, 20 Dec 2026): no session of the research program uses the Supabase connector or plugin, even where one is offered. Production is read only as `research/RULES.md` says.
 
 ### 9A.1 Skills by phase
 
@@ -395,7 +461,7 @@ These are installed on Delta's account. At the start of every session, run `/mcp
 | All build work | `superpowers:test-driven-development` | Every lab feature, harness change and production change |
 | Phase 2 setup | `superpowers:using-git-worktrees` | One worktree and branch per workstream |
 | Phase 2 | `superpowers:dispatching-parallel-agents`, `superpowers:subagent-driven-development` | Subagents per hypothesis family inside a workstream |
-| WS-17 and every workstream's lit review | `deep-research`, `exa:search`, `exa:exa-agent` | Finding the papers and data sources for an area |
+| WS-17 and every workstream's lit review | `deep-research` (`exa:search` and `exa:exa-agent` are off for now: see above) | Finding the papers and data sources for an area |
 | WS-17 | `research-desk:research-litnote`, `research-desk:paper-compare` | One structured note per key paper (effect size, sample, out-of-sample result); comparing papers that disagree |
 | Any findings report | `research-desk:citation-check` | Every reference is real and supports the sentence it is attached to |
 | Red team | `research-desk:paper-critique` | Reviewing a findings report like a referee: claims vs evidence, missing controls, statistical weak points |
@@ -410,17 +476,17 @@ Not relevant to this program and should not be loaded: career, job-search, desig
 
 ### 9A.2 Plugins
 
-- **GitHub plugin / connector:** branches and pull requests for each workstream, PR reviews, and checking scheduled job runs. The YAML registry in the repo stays the source of truth; GitHub issues may mirror it but don't replace it.
-- **Exa:** finding papers, datasets and data providers. Search results are leads, not evidence. Read the source.
+- **GitHub plugin / connector (off for now, with no pull requests: see above):** branches and pull requests for each workstream, PR reviews, and checking scheduled job runs. The YAML registry in the repo stays the source of truth; GitHub issues may mirror it but don't replace it.
+- **Exa (off for now: see above):** finding papers, datasets and data providers. Search results are leads, not evidence. Read the source.
 - **Research Desk:** see the skills table above.
 - **browser-use:** only for public pages with no API that a workstream truly needs (for example historical index-change announcements). Check the site's terms first, never sign in on Delta's behalf, never get around a paywall or a block, and cache what you read with the URL and date.
 
 ### 9A.3 Data connectors (MCP)
 
-Delta has three market-data connectors and GitHub connected. They are useful, but they come with three hard rules:
+Delta had three market-data connectors and GitHub connected when this was written. A session may be offered none of them: go by its own tool list. They are useful, but they come with three hard rules:
 
 1. **Rate limits are tight on free keys.** The Alpha Vantage free key allows **25 requests per day and about 1 per second** (confirmed from its own rate-limit message). FMP and Financial Datasets have plan limits too, and some Financial Datasets endpoints (KPI guidance) cost 2 to 8 standard calls each. Check each provider's limits in Phase 0, write them into `research/data/LIMITS.md`, and plan pulls to fit. Ask Delta before any call that uses paid credits.
-2. **Connectors are for exploring and checking, not for building the research panel.** In a session, use them to look at what a source offers, spot-check our own data, and pull single bulk lists. Any data that feeds a backtest must be fetched by code through the platform's client layer into `research/data/raw/` with a manifest, so the result can be rerun. A number seen only in a chat tool call is not research data.
+2. **Connectors are for exploring and checking, not for building the research panel.** In a session, use them to look at what a source offers, spot-check our own data, and pull single bulk lists. Any data that feeds a backtest must be fetched by code through the platform's client layer into `research/data/raw/` with a manifest, so the result can be rerun. The lead does that, on a workstream's request (Section 9). A number seen only in a chat tool call is not research data.
 3. **Vendor data is usually not point-in-time.** Most vendor fundamentals are the latest, restated figures with a fiscal period end but not the date the market learned them. Use them to cross-check our SEC XBRL pipeline, never as a point-in-time source, unless the record carries a filing or report date (and then verify it against EDGAR for a sample).
 
 **What each connector is good for here:**
@@ -498,38 +564,89 @@ Phase 0 gate for my review before starting Phase 1.
 
 ### 11.2 Workstream session (fill in XX and the name)
 
+Refreshed on 12 Dec 2026, on Delta's approval of that day (`research/CHANGELOG.md`). The standing rules are in `research/RULES.md`, which the prompt names; they are not repeated here. `RULES.md` calls Delta "Tane". Changed on 14 Dec 2026 on his rulings on report 01a: the workstream's folders and files are written `ws_XX` (6.5, Section 9's list), and the four numbers in the seed ranges already taken are listed (6.15). Changed again on 14 Dec 2026 (session B1) on his seed rule of that day: only real seeds block a seed, and the one in the ranges is named. Changed on 22 Dec 2026 on his rulings on report 01c: a workstream pulls no data, where its notes go, the identity rule before 2021, the literature file's name, and what to do when a skill is not listed.
+
 ```
-Read research/PROGRAM.md in full, then research/reports/00-audit.md and the lab's
-README. You are the session for WS-XX: <name>.
+You are the session for WS-XX: <name>. Follow research/RULES.md.
 
-Work in a git worktree on branch research/ws-XX-<name>. Write only inside the paths
-Section 9 allows for your workstream.
+Read these now:
+1. research/RULES.md
+2. research/HANDOFF.md, all of it
+3. research/workstreams/ws_XX/HANDOFF.md and LOG.md (its last entry), if your
+   workstream has them yet: where it stands
+4. research/PROGRAM.md: Section 3 (principles), Section 6 (the evaluation
+   protocol), your workstream's part of Section 7, Section 8 (the findings
+   template) and Section 9. Search for each heading; do not read the file whole.
+5. research/reports/01-factor-lab.md: "In plain words", "Bottom line" and
+   "For Phase 2"
+6. research/literature/methods.md and the file in research/literature/ whose
+   name starts ws-XX (WS-16 and WS-17 have none)
 
-0. Run /mcp and check the skills list. Use the tools Section 9A assigns to your
-   workstream, including the data connectors in its table, within the limits in
+Work in a git worktree on branch research/ws-XX-<name>, started from main after
+the Phase 1 merge, in the main folder's .claude/worktrees/. Write only inside
+the paths Section 9 lists for a workstream (its one list), with your two digits
+for XX. Do not push.
+
+Three rules of the lab, in short:
+- BOTH BARS. A figure clears the bar only if its |t| is above the exact
+  Student's t at its effective dates AND above the noise bar, the |t| that 5%
+  of sticky noise features are beyond on the same names, months and returns.
+  For Tier B, both bars at 0.5%. A row with no noise bar has no verdict; the
+  harness gives the verdict, you do not.
+- IDENTITY. A price series is a company's own only while SEC's dated lists
+  carry its number under the ticker. The lists start in January 2021; before
+  that the check is weaker and rests on the index change log (Section 6.5). A
+  company is never guessed: take prices, filings and returns only through the
+  lab's doors.
+- NOISE SEEDS BY RANGE. WS-XX takes its noise seeds from XX,000,001 to
+  XX,999,999 (WS-06: 6,000,001 to 6,999,999), each used once; the harness
+  reads your range from your file's name, ws_XX.yaml, and refuses a seed
+  outside it (his ruling 6.15, built 14 Dec 2026). One number
+  in those ranges is already taken, and the harness refuses it as a seed:
+  8,122,026 (WS-08's range), gate P1-G7's second run's seed. The harness
+  refuses a seed that another entry's seed field, or a gate's recorded
+  seed, holds; a number written in words, a comment, a hash or a result
+  does not block one.
+
+The locks: the lock on 2016-2021 is lifted (WS00-H2016 has its result, and it
+is never run again or varied). The lockbox is not: no new feature gets a return
+entered in a month from June 2024 on until Phase 3. The returns function
+refuses one. Do not work around it.
+
+Pulls: you do not pull data. Write a request in research/requests/ (Section 9
+says what it holds) and tell Tane: the lead pulls, one pull at a time, because
+the limits are shared by every session.
+
+0. Read your own list of tools and skills. If evaluate-factor is not in it, read
+   .claude/skills/evaluate-factor/SKILL.md. Use the tools Section 9A assigns to
+   your workstream, within the limits in research/RULES.md and
    research/data/LIMITS.md. Connectors are for exploring and spot-checking; data
-   that feeds a backtest goes through the client layer into the cache.
-1. Read the WS-17 literature notes for your area if they exist. If not, use
-   exa:search or deep-research to find the key papers, and research-desk:research-litnote
-   to write a note on each.
-2. Brainstorm (superpowers:brainstorming): take the starting hypotheses in Section 7
-   and add at least 10 of your own. Use superpowers:dispatching-parallel-agents to
-   explore hypothesis families in parallel if useful. Use the evaluate-factor skill
-   if it exists.
-3. Pre-register the ones worth testing in research/registry/ws-XX.yaml BEFORE
-   computing any result. Record every variant you try.
-4. Build features through the lab's feature interface and evaluate them only with the
-   harness, on discovery and validation dates, in both the S&P 500 and S&P 400
-   universes. Never touch the lockbox.
-5. Write research/findings/ws-XX.md in the Section 8 template. Include the failures.
-   Run research-desk:citation-check on it and verification-before-completion on
-   every number before you hand it over.
-6. Append a short entry to research/LOG.md and open a PR for your branch with the
-   GitHub tools.
+   that feeds a backtest is a request.
+1. Read the literature report for your area (above). If a paper you need is not
+   in it, find it and write a note on it in
+   research/workstreams/ws_XX/literature/. The lead moves it to
+   research/literature/ at your merge.
+2. Brainstorm: take the starting hypotheses in Section 7 and add at least 10 of
+   your own.
+3. Register the ones worth testing in research/registry/ws_XX.yaml, each with
+   its predicted sign, its tier (A or B) and its noise seed, BEFORE computing
+   any result. Record every variant you try, the failures included.
+4. Build features through the lab's feature interface and evaluate them only
+   with the harness (use the evaluate-factor skill), on discovery and validation
+   months, in both the S&P 500 and the S&P 400.
+5. Write research/findings/ws_XX.md in the Section 8 template. Include the
+   failures. Check every number in it against its result file before you hand
+   it over.
+6. Bring research/workstreams/ws_XX/HANDOFF.md and
+   research/workstreams/ws_XX/LOG.md up to date. Write nothing to
+   research/LOG.md: the lead adds one line there at the merge.
 
-If you need data we don't have, check if it is free and point-in-time. If it costs
-money, stop and list the options and prices for me. If you need a harness change,
-write a request in research/requests/ instead of editing the harness.
+If you need data we don't have, check that it is free and point-in-time, and
+write the request. If it costs money, stop and list the options and prices for
+Tane. If you need a harness change, write a request in research/requests/
+instead of editing the harness. If you find a data fault, apply the materiality rule (Section 6.5):
+below the line, record it as a known limit in your findings report, under
+"Data"; above it, bring it to Tane.
 ```
 
 ### 11.3 Red-team session
@@ -538,12 +655,18 @@ write a request in research/requests/ instead of editing the harness.
 Read research/PROGRAM.md, Sections 3, 4 and 6 especially. You are the red team. You
 did not produce the work you are reviewing.
 
-Review research/findings/ws-XX.md and the code and registry behind it. Try to break
+Review research/findings/ws_XX.md and the code and registry behind it. Try to break
 every positive result: check timestamps and lag rules, restated data, historical
 sector and index membership, sector coverage, delisted coverage, how many variants
 were really tried, the effective-sample and Student's t handling, S&P 500 vs S&P 400
-consistency, and whether conclusions outrun the evidence. Rerun the key numbers
-yourself from the harness.
+consistency, and whether conclusions outrun the evidence. Check the locks: no
+return may have been computed or read by any route other than the lab's returns
+function, and no new feature may have had a return entered in the lockbox (from
+June 2024) before Phase 3. (The lock on 2016-2021 was lifted on 10 Dec 2026, with
+the result of WS00-H2016 recorded.) Reproduce the key numbers yourself from the
+report and the committed code. Do not run the harness again on a registered entry:
+the lab refuses a second run, and a run again is made only on the lead's word
+(research/RULES.md, "Added on 22 Dec 2026").
 
 Use research-desk:paper-critique on the report, writing-quality:claim-boundary-checker
 to separate supported from unsupported claims, research-desk:citation-check on the
@@ -551,7 +674,7 @@ references, and engineering:code-review on the feature code. Spot-check a sample
 the workstream's data against a second source (SEC EDGAR or one of the data
 connectors), within the limits in research/data/LIMITS.md.
 
-Write research/reviews/ws-XX-review.md with each issue, its severity, and what would
+Write research/reviews/ws_XX_review.md with each issue, its severity, and what would
 resolve it. Don't fix the workstream's code; report.
 ```
 
@@ -575,7 +698,7 @@ Read research/PROGRAM.md (especially WS-15), the bot audit in
 research/reports/00-audit.md, and research/reports/03-synthesis.md. Keep the existing
 bot infrastructure (Alpaca paper accounts, decision logs, fill grading, stops,
 pg_cron timing) and rebuild the strategies as a portfolio layer on the approved score.
-Pre-register the strategies and tournament rules in research/registry/ws-15.yaml,
+Pre-register the strategies and tournament rules in research/registry/ws_15.yaml,
 include SPY buy-and-hold and equal-weight benchmark bots, and backtest with costs
 calibrated from our graded fills and with delisted names before anything replaces a
 live strategy. Paper trading only. Use writing-plans, test-driven-development,

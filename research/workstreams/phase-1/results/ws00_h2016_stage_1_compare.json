@@ -1,0 +1,60 @@
+{
+  "what_this_is": "stage 1 of WS00-H2016 run a second time (after the fix of 10 Dec) set beside its first run: the rule that decides whether stage 2 is started. No return is read and no cell of a scores file",
+  "the_rule": "every value of the second gates file equals the first's, place for place, with no tolerance, but for the four that name a run; each scores file on disk is the one its gates file names, so the two of an index are the same byte for byte",
+  "the_first": {
+    "file": "ws00_h2016_gates_run1.json",
+    "commit": "1c8cc0be99d1f4688fe134be8f066cad1a58df25",
+    "tag": "research/ws00-h2016-run",
+    "minutes": 9.0
+  },
+  "the_second": {
+    "file": "ws00_h2016_gates.json",
+    "commit": "2c34003fafdffb28657e8d261fec4ea7c2bca189",
+    "tag": "research/ws00-h2016-run-2",
+    "minutes": 6.4
+  },
+  "not_compared_because_they_name_the_run": [
+    "commit",
+    "tag",
+    "minutes",
+    "run.repo_commit"
+  ],
+  "places_found_and_not_compared": [
+    "commit",
+    "minutes",
+    "run.repo_commit",
+    "tag"
+  ],
+  "values_compared": 3041,
+  "differences": [],
+  "the_gates_files_are_the_same": true,
+  "scores_files": {
+    "sp500": {
+      "the_first_file_is_the_one_its_gates_file_names": true,
+      "the_second_file_is_the_one_its_gates_file_names": true,
+      "the_two_files_are_the_same_byte_for_byte": true,
+      "rows": [
+        42075,
+        42075
+      ],
+      "sha256": [
+        "7743ff415302cdc1d8bbedf55f669c452a6a9d1970d5abc3df683ba72ab0a4c9",
+        "7743ff415302cdc1d8bbedf55f669c452a6a9d1970d5abc3df683ba72ab0a4c9"
+      ]
+    },
+    "sp400": {
+      "the_first_file_is_the_one_its_gates_file_names": true,
+      "the_second_file_is_the_one_its_gates_file_names": true,
+      "the_two_files_are_the_same_byte_for_byte": true,
+      "rows": [
+        41951,
+        41951
+      ],
+      "sha256": [
+        "a27889c77f1672a7ef9909a738cf9460b5f35ac1f5e727e15d0b1cc767cc1da0",
+        "a27889c77f1672a7ef9909a738cf9460b5f35ac1f5e727e15d0b1cc767cc1da0"
+      ]
+    }
+  },
+  "THE_SAME": true
+}

@@ -1,0 +1,57 @@
+{
+  "rule": "this script's docstring",
+  "old_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+  "new_engine_tree": "a438fc0a9aac45e84c2abdec7e36359a815edd1b",
+  "files_that_differ": [
+    "M\tdata_sources/alpaca_client.py",
+    "M\tsnapshot.py"
+  ],
+  "lab_files_searched": 76,
+  "engine_functions_the_search_reaches": 553,
+  "changed": [
+    {
+      "file": "data_sources/alpaca_client.py",
+      "function": "get_raw_close",
+      "how": "changed",
+      "the_lab_names_it": [],
+      "engine_code_that_names_it": [
+        "spinoffs.py:plan"
+      ],
+      "reached_from_the_lab_by": [
+        "research/lab/h2016.py",
+        "spinoffs.py:plan",
+        "data_sources/alpaca_client.py:get_raw_close"
+      ]
+    },
+    {
+      "file": "snapshot.py",
+      "function": "(top-level code)",
+      "how": "changed",
+      "the_lab_names_it": [],
+      "engine_code_that_names_it": [],
+      "reached_from_the_lab_by": [
+        "research/lab0/fundamentals_fix.py",
+        "bot/decile_spread.py:current",
+        "snapshot.py:(top-level code)"
+      ]
+    },
+    {
+      "file": "snapshot.py",
+      "function": "_check_headline_rate",
+      "how": "added",
+      "the_lab_names_it": [],
+      "engine_code_that_names_it": [
+        "snapshot.py:take_snapshot"
+      ],
+      "reached_from_the_lab_by": null
+    },
+    {
+      "file": "snapshot.py",
+      "function": "take_snapshot",
+      "how": "changed",
+      "the_lab_names_it": [],
+      "engine_code_that_names_it": [],
+      "reached_from_the_lab_by": null
+    }
+  ]
+}

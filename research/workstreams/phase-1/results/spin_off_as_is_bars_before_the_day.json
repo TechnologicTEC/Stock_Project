@@ -1,0 +1,346 @@
+{
+  "run": {
+    "repo_commit": "69cd6df25349d19b00174bc8299161d2dd4c37cf",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "a measurement for Tane's ruling, not the registered check; no call; nothing is applied to a series",
+  "events_with_no_factor_by_the_registered_check": [
+    "CUZ 2016-10-07",
+    "DD 2019-04-02",
+    "DWDP 2019-04-02",
+    "MET 2017-08-07"
+  ],
+  "each": [
+    {
+      "key": "CUZ",
+      "day": "2016-10-07",
+      "new_symbol": "PKY",
+      "asked": {
+        "asked_from": "2016-10-07",
+        "asked_to": "2016-10-14",
+        "asof": "2016-10-14",
+        "adjustment": "raw"
+      },
+      "bars": [
+        {
+          "day": "2016-10-06",
+          "close": 16.53,
+          "volume": 0.0
+        },
+        {
+          "day": "2016-10-07",
+          "close": 20.81,
+          "volume": 9733244.0
+        },
+        {
+          "day": "2016-10-10",
+          "close": 19.64,
+          "volume": 2722806.0
+        },
+        {
+          "day": "2016-10-11",
+          "close": 19.2,
+          "volume": 2531374.0
+        },
+        {
+          "day": "2016-10-12",
+          "close": 18.92,
+          "volume": 795549.0
+        },
+        {
+          "day": "2016-10-13",
+          "close": 18.97,
+          "volume": 1445372.0
+        },
+        {
+          "day": "2016-10-14",
+          "close": 18.66,
+          "volume": 2471464.0
+        }
+      ],
+      "first_bar": "2016-10-06",
+      "bars_before_the_listed_day": 1,
+      "volume_before_the_day": [
+        0.0
+      ],
+      "volume_on_the_day": 9733244.0,
+      "parents_close_on_the_day": 7.57,
+      "rate_per_share_after_the_day": 0.125,
+      "NOT_THE_REGISTERED_CHECK_what_the_listed_days_close_would_give": {
+        "close_on_the_day": 20.81,
+        "the_engines_factor": 0.744254639301954,
+        "list_factor": 1.417,
+        "the_engines_factor_times_the_list_factor": 1.0546088238908689,
+        "would_differ_by_more_than_1pct": true
+      }
+    },
+    {
+      "key": "MET",
+      "day": "2017-08-07",
+      "new_symbol": "BHF",
+      "asked": {
+        "asked_from": "2017-08-07",
+        "asked_to": "2017-08-14",
+        "asof": "2017-08-14",
+        "adjustment": "raw"
+      },
+      "bars": [
+        {
+          "day": "2017-07-31",
+          "close": 66.0,
+          "volume": 19079.0
+        },
+        {
+          "day": "2017-08-01",
+          "close": 66.25,
+          "volume": 26784.0
+        },
+        {
+          "day": "2017-08-02",
+          "close": 64.89,
+          "volume": 112432.0
+        },
+        {
+          "day": "2017-08-03",
+          "close": 64.0,
+          "volume": 34296.0
+        },
+        {
+          "day": "2017-08-04",
+          "close": 64.57,
+          "volume": 349189.0
+        },
+        {
+          "day": "2017-08-07",
+          "close": 61.72,
+          "volume": 14525729.0
+        },
+        {
+          "day": "2017-08-08",
+          "close": 56.9,
+          "volume": 4190171.0
+        },
+        {
+          "day": "2017-08-09",
+          "close": 56.72,
+          "volume": 4613019.0
+        },
+        {
+          "day": "2017-08-10",
+          "close": 58.5,
+          "volume": 3295146.0
+        },
+        {
+          "day": "2017-08-11",
+          "close": 57.97,
+          "volume": 1807969.0
+        },
+        {
+          "day": "2017-08-14",
+          "close": 57.36,
+          "volume": 2460375.0
+        }
+      ],
+      "first_bar": "2017-07-31",
+      "bars_before_the_listed_day": 5,
+      "volume_before_the_day": [
+        19079.0,
+        26784.0,
+        112432.0,
+        34296.0,
+        349189.0
+      ],
+      "volume_on_the_day": 14525729.0,
+      "parents_close_on_the_day": 48.53,
+      "rate_per_share_after_the_day": 0.09090909090909091,
+      "NOT_THE_REGISTERED_CHECK_what_the_listed_days_close_would_give": {
+        "close_on_the_day": 61.72,
+        "the_engines_factor": 0.8963647048946353,
+        "list_factor": 1.122,
+        "the_engines_factor_times_the_list_factor": 1.005721198891781,
+        "would_differ_by_more_than_1pct": false
+      }
+    },
+    {
+      "key": "DD",
+      "day": "2019-04-02",
+      "new_symbol": "DOW",
+      "asked": {
+        "asked_from": "2019-04-02",
+        "asked_to": "2019-04-09",
+        "asof": "2019-04-09",
+        "adjustment": "raw"
+      },
+      "bars": [
+        {
+          "day": "2019-03-26",
+          "close": 66.65,
+          "volume": 0.0
+        },
+        {
+          "day": "2019-03-27",
+          "close": 66.65,
+          "volume": 0.0
+        },
+        {
+          "day": "2019-03-28",
+          "close": 66.65,
+          "volume": 0.0
+        },
+        {
+          "day": "2019-03-29",
+          "close": 66.65,
+          "volume": 0.0
+        },
+        {
+          "day": "2019-04-01",
+          "close": 66.65,
+          "volume": 0.0
+        },
+        {
+          "day": "2019-04-02",
+          "close": 56.25,
+          "volume": 18608225.0
+        },
+        {
+          "day": "2019-04-03",
+          "close": 56.88,
+          "volume": 15711212.0
+        },
+        {
+          "day": "2019-04-04",
+          "close": 59.71,
+          "volume": 13648529.0
+        },
+        {
+          "day": "2019-04-05",
+          "close": 57.24,
+          "volume": 17389086.0
+        },
+        {
+          "day": "2019-04-08",
+          "close": 57.15,
+          "volume": 11084891.0
+        },
+        {
+          "day": "2019-04-09",
+          "close": 56.27,
+          "volume": 9457703.0
+        }
+      ],
+      "first_bar": "2019-03-26",
+      "bars_before_the_listed_day": 5,
+      "volume_before_the_day": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "volume_on_the_day": 18608225.0,
+      "parents_close_on_the_day": 36.49,
+      "rate_per_share_after_the_day": 0.3333333333333333,
+      "NOT_THE_REGISTERED_CHECK_what_the_listed_days_close_would_give": {
+        "close_on_the_day": 56.25,
+        "the_engines_factor": 0.6605720492396814,
+        "list_factor": 1.487,
+        "the_engines_factor_times_the_list_factor": 0.9822706372194063,
+        "would_differ_by_more_than_1pct": true
+      }
+    },
+    {
+      "key": "DWDP",
+      "day": "2019-04-02",
+      "new_symbol": "DOW",
+      "asked": {
+        "asked_from": "2019-04-02",
+        "asked_to": "2019-04-09",
+        "asof": "2019-04-09",
+        "adjustment": "raw"
+      },
+      "bars": [
+        {
+          "day": "2019-03-26",
+          "close": 66.65,
+          "volume": 0.0
+        },
+        {
+          "day": "2019-03-27",
+          "close": 66.65,
+          "volume": 0.0
+        },
+        {
+          "day": "2019-03-28",
+          "close": 66.65,
+          "volume": 0.0
+        },
+        {
+          "day": "2019-03-29",
+          "close": 66.65,
+          "volume": 0.0
+        },
+        {
+          "day": "2019-04-01",
+          "close": 66.65,
+          "volume": 0.0
+        },
+        {
+          "day": "2019-04-02",
+          "close": 56.25,
+          "volume": 18608225.0
+        },
+        {
+          "day": "2019-04-03",
+          "close": 56.88,
+          "volume": 15711212.0
+        },
+        {
+          "day": "2019-04-04",
+          "close": 59.71,
+          "volume": 13648529.0
+        },
+        {
+          "day": "2019-04-05",
+          "close": 57.24,
+          "volume": 17389086.0
+        },
+        {
+          "day": "2019-04-08",
+          "close": 57.15,
+          "volume": 11084891.0
+        },
+        {
+          "day": "2019-04-09",
+          "close": 56.27,
+          "volume": 9457703.0
+        }
+      ],
+      "first_bar": "2019-03-26",
+      "bars_before_the_listed_day": 5,
+      "volume_before_the_day": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "volume_on_the_day": 18608225.0,
+      "parents_close_on_the_day": 36.49,
+      "rate_per_share_after_the_day": 0.3333333333333333,
+      "NOT_THE_REGISTERED_CHECK_what_the_listed_days_close_would_give": {
+        "close_on_the_day": 56.25,
+        "the_engines_factor": 0.6605720492396814,
+        "list_factor": 1.487,
+        "the_engines_factor_times_the_list_factor": 0.9822706372194063,
+        "would_differ_by_more_than_1pct": true
+      }
+    }
+  ]
+}

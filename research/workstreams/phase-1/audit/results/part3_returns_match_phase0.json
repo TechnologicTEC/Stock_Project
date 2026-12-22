@@ -1,0 +1,2305 @@
+{
+  "run": {
+    "repo_commit": "00f73d9b58e4433c3aad59d3767ff14c755cbd16",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": {
+    "registered": "research/registry/phase-1.yaml, P1-C1, rule_for_run_3",
+    "same_within_percentage_points": 0.01,
+    "series_check_for_a_confirmed_dividend_and_a_moved_base": {
+      "constant_within_of_the_dividends_factor": 0.0005,
+      "every_shared_day_within": 0.015
+    },
+    "purpose": "existing_score"
+  },
+  "market_days": [
+    "1993-01-29",
+    "2026-12-02"
+  ],
+  "last_day_the_price_files_cover": "2026-11-30",
+  "calendar": [
+    "1993-01-29",
+    "2026-11-30"
+  ],
+  "by_index": {
+    "sp500": {
+      "rows": 32845,
+      "rows_left_out_by_the_lock": 0,
+      "months_left_out_by_the_lock": [],
+      "by_horizon": {
+        "21": {
+          "counts": {
+            "plain": {
+              "both_none": 308,
+              "same": 31526,
+              "differ": 85,
+              "only_phase0": 0,
+              "only_lab": 0
+            },
+            "not_plain": {
+              "both_none": 42,
+              "same": 753,
+              "differ": 2,
+              "only_phase0": 34,
+              "only_lab": 95
+            }
+          },
+          "plain_names_pass": false,
+          "largest_difference_plain": 13.8999,
+          "rows_over_0_01_of_names_judged_on_their_series": 7,
+          "names_that_differ": {
+            "BDX": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.2446,
+              "first_entry": "2026-02-02",
+              "lab_says": ""
+            },
+            "BG": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 2,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.6364,
+              "first_entry": "2023-02-01",
+              "lab_says": ""
+            },
+            "BNY": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 53,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.5998,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "BWA": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 2.8769,
+              "first_entry": "2023-07-03",
+              "lab_says": ""
+            },
+            "COR": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.6911,
+              "first_entry": "2021-11-01",
+              "lab_says": ""
+            },
+            "CTVA": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 3.3315,
+              "first_entry": "2026-09-01",
+              "lab_says": ""
+            },
+            "DELL": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 5.7577,
+              "first_entry": "2021-11-01",
+              "lab_says": ""
+            },
+            "DHR": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.1074,
+              "first_entry": "2023-09-01",
+              "lab_says": ""
+            },
+            "DOC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 7,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.9272,
+              "first_entry": "2022-03-01",
+              "lab_says": ""
+            },
+            "EXC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 2,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.5254,
+              "first_entry": "2022-01-03",
+              "lab_says": ""
+            },
+            "F": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.594,
+              "first_entry": "2025-02-03",
+              "lab_says": ""
+            },
+            "FDX": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.7541,
+              "first_entry": "2026-05-01",
+              "lab_says": ""
+            },
+            "FLEX": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 2,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 3.1297,
+              "first_entry": "2023-12-01",
+              "lab_says": ""
+            },
+            "FRT": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.892,
+              "first_entry": "2021-12-01",
+              "lab_says": ""
+            },
+            "FTV": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 13.8999,
+              "first_entry": "2025-06-02",
+              "lab_says": ""
+            },
+            "GE": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.2487,
+              "first_entry": "2023-01-03",
+              "lab_says": ""
+            },
+            "LH": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.8444,
+              "first_entry": "2023-06-01",
+              "lab_says": ""
+            },
+            "LIN": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.3741,
+              "first_entry": "2023-03-01",
+              "lab_says": ""
+            },
+            "MMM": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 6.3716,
+              "first_entry": "2024-03-01",
+              "lab_says": ""
+            },
+            "Q": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 49,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "SKYD": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 46,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "SW": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 34,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": "its first bar is after the entry day"
+            },
+            "T": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.3256,
+              "first_entry": "2022-04-01",
+              "lab_says": ""
+            },
+            "TDG": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 6.0501,
+              "first_entry": "2025-08-01",
+              "lab_says": ""
+            },
+            "WDC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 9.4201,
+              "first_entry": "2025-02-03",
+              "lab_says": ""
+            },
+            "WRK": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 13.4703,
+              "first_entry": "2024-07-01",
+              "lab_says": ""
+            },
+            "XEL": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.981,
+              "first_entry": "2024-06-03",
+              "lab_says": ""
+            }
+          }
+        },
+        "63": {
+          "counts": {
+            "plain": {
+              "both_none": 799,
+              "same": 30978,
+              "differ": 142,
+              "only_phase0": 0,
+              "only_lab": 0
+            },
+            "not_plain": {
+              "both_none": 58,
+              "same": 735,
+              "differ": 6,
+              "only_phase0": 34,
+              "only_lab": 93
+            }
+          },
+          "plain_names_pass": false,
+          "largest_difference_plain": 13.3023,
+          "rows_over_0_01_of_names_judged_on_their_series": 11,
+          "names_that_differ": {
+            "BDX": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.3171,
+              "first_entry": "2025-12-01",
+              "lab_says": ""
+            },
+            "BG": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.7568,
+              "first_entry": "2022-12-01",
+              "lab_says": ""
+            },
+            "BNY": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 53,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.9652,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "BWA": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 4,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 3.26,
+              "first_entry": "2023-04-03",
+              "lab_says": ""
+            },
+            "COR": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 2,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.8339,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "CTVA": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 3.5691,
+              "first_entry": "2026-08-03",
+              "lab_says": ""
+            },
+            "DELL": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 2,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 6.1219,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "DHR": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.2306,
+              "first_entry": "2023-07-03",
+              "lab_says": ""
+            },
+            "DOC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 25,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 2.1422,
+              "first_entry": "2021-11-01",
+              "lab_says": ""
+            },
+            "EXC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.5843,
+              "first_entry": "2021-12-01",
+              "lab_says": ""
+            },
+            "F": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.6798,
+              "first_entry": "2024-12-02",
+              "lab_says": ""
+            },
+            "FDX": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.842,
+              "first_entry": "2026-03-02",
+              "lab_says": ""
+            },
+            "FLEX": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 3.9615,
+              "first_entry": "2023-11-01",
+              "lab_says": ""
+            },
+            "FRT": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.8926,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "FTV": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 13.3023,
+              "first_entry": "2025-04-01",
+              "lab_says": ""
+            },
+            "GE": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 7,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.3128,
+              "first_entry": "2022-11-01",
+              "lab_says": ""
+            },
+            "LH": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.8434,
+              "first_entry": "2023-04-03",
+              "lab_says": ""
+            },
+            "LIN": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.4217,
+              "first_entry": "2023-01-03",
+              "lab_says": ""
+            },
+            "MMM": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 6.9202,
+              "first_entry": "2024-01-02",
+              "lab_says": ""
+            },
+            "Q": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 49,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "SKYD": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 44,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "SW": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 34,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": "its first bar is after the entry day"
+            },
+            "T": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.3657,
+              "first_entry": "2022-02-01",
+              "lab_says": ""
+            },
+            "TDG": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 6.5963,
+              "first_entry": "2025-06-02",
+              "lab_says": ""
+            },
+            "WDC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 9.5979,
+              "first_entry": "2024-12-02",
+              "lab_says": ""
+            },
+            "WRK": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 17.1956,
+              "first_entry": "2024-05-01",
+              "lab_says": ""
+            },
+            "XEL": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.1628,
+              "first_entry": "2024-04-01",
+              "lab_says": ""
+            }
+          }
+        },
+        "126": {
+          "counts": {
+            "plain": {
+              "both_none": 1785,
+              "same": 29935,
+              "differ": 199,
+              "only_phase0": 0,
+              "only_lab": 0
+            },
+            "not_plain": {
+              "both_none": 89,
+              "same": 701,
+              "differ": 12,
+              "only_phase0": 34,
+              "only_lab": 90
+            }
+          },
+          "plain_names_pass": false,
+          "largest_difference_plain": 16.1949,
+          "rows_over_0_01_of_names_judged_on_their_series": 14,
+          "names_that_differ": {
+            "BDX": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.3502,
+              "first_entry": "2025-09-02",
+              "lab_says": ""
+            },
+            "BG": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 12,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.732,
+              "first_entry": "2022-09-01",
+              "lab_says": ""
+            },
+            "BNY": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 53,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 4.2393,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "BWA": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 7,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 3.7517,
+              "first_entry": "2023-01-03",
+              "lab_says": ""
+            },
+            "COR": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 2,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.9751,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "CTVA": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 3.5029,
+              "first_entry": "2026-04-01",
+              "lab_says": ""
+            },
+            "DELL": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 2,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 5.3182,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "DHR": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.3548,
+              "first_entry": "2023-04-03",
+              "lab_says": ""
+            },
+            "DOC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 27,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 3.7871,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "EXC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 5,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.7074,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "F": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 2.006,
+              "first_entry": "2024-09-03",
+              "lab_says": ""
+            },
+            "FDX": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 2.5143,
+              "first_entry": "2025-12-01",
+              "lab_says": ""
+            },
+            "FLEX": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 4.2621,
+              "first_entry": "2023-08-01",
+              "lab_says": ""
+            },
+            "FRT": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.821,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "FTV": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 14.0869,
+              "first_entry": "2025-01-02",
+              "lab_says": ""
+            },
+            "GE": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 13,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.3987,
+              "first_entry": "2022-08-01",
+              "lab_says": ""
+            },
+            "LH": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.9281,
+              "first_entry": "2023-01-03",
+              "lab_says": ""
+            },
+            "LIN": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.4899,
+              "first_entry": "2022-10-03",
+              "lab_says": ""
+            },
+            "MMM": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 9.3574,
+              "first_entry": "2023-10-02",
+              "lab_says": ""
+            },
+            "Q": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 49,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "SKYD": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 41,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "SW": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 34,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": "its first bar is after the entry day"
+            },
+            "T": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.3929,
+              "first_entry": "2021-11-01",
+              "lab_says": ""
+            },
+            "TDG": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 6.9954,
+              "first_entry": "2025-03-03",
+              "lab_says": ""
+            },
+            "WDC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 16.1949,
+              "first_entry": "2024-09-03",
+              "lab_says": ""
+            },
+            "WRK": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 25.1454,
+              "first_entry": "2024-02-01",
+              "lab_says": ""
+            },
+            "XEL": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.3357,
+              "first_entry": "2024-01-02",
+              "lab_says": ""
+            }
+          }
+        },
+        "252": {
+          "counts": {
+            "plain": {
+              "both_none": 5285,
+              "same": 26355,
+              "differ": 279,
+              "only_phase0": 0,
+              "only_lab": 0
+            },
+            "not_plain": {
+              "both_none": 193,
+              "same": 591,
+              "differ": 24,
+              "only_phase0": 34,
+              "only_lab": 84
+            }
+          },
+          "plain_names_pass": false,
+          "largest_difference_plain": 57.6429,
+          "rows_over_0_01_of_names_judged_on_their_series": 17,
+          "names_that_differ": {
+            "BDX": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 9,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.7721,
+              "first_entry": "2025-03-03",
+              "lab_says": ""
+            },
+            "BG": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 18,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.5653,
+              "first_entry": "2022-03-01",
+              "lab_says": ""
+            },
+            "BNY": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 50,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 10.1125,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "BWA": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 13,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 4.3005,
+              "first_entry": "2022-07-01",
+              "lab_says": ""
+            },
+            "COR": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 2,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.9559,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "CTVA": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 2,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 4.6351,
+              "first_entry": "2025-10-01",
+              "lab_says": ""
+            },
+            "DELL": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 2,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 4.1465,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "DHR": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 12,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.5384,
+              "first_entry": "2022-10-03",
+              "lab_says": ""
+            },
+            "DOC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 27,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 5.8779,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "EXC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 5,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.5796,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "F": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 12,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 2.43,
+              "first_entry": "2024-03-01",
+              "lab_says": ""
+            },
+            "FDX": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 3.1949,
+              "first_entry": "2025-06-02",
+              "lab_says": ""
+            },
+            "FLEX": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 13,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 5.0979,
+              "first_entry": "2023-01-03",
+              "lab_says": ""
+            },
+            "FRT": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.7365,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "FTV": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 12,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 16.5494,
+              "first_entry": "2024-07-01",
+              "lab_says": ""
+            },
+            "GE": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 26,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.448,
+              "first_entry": "2022-01-03",
+              "lab_says": ""
+            },
+            "LH": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 12,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.8046,
+              "first_entry": "2022-07-01",
+              "lab_says": ""
+            },
+            "LIN": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 12,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.5186,
+              "first_entry": "2022-04-01",
+              "lab_says": ""
+            },
+            "MMM": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 12,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 10.3604,
+              "first_entry": "2023-04-03",
+              "lab_says": ""
+            },
+            "Q": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 49,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "SKYD": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 35,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "SW": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 34,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": "its first bar is after the entry day"
+            },
+            "T": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 7,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.3668,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "TDG": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 12,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 8.1124,
+              "first_entry": "2024-09-03",
+              "lab_says": ""
+            },
+            "WDC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 12,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 57.6429,
+              "first_entry": "2024-03-01",
+              "lab_says": ""
+            },
+            "WRK": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 12,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 25.7326,
+              "first_entry": "2023-08-01",
+              "lab_says": ""
+            },
+            "XEL": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 12,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.4653,
+              "first_entry": "2023-07-03",
+              "lab_says": ""
+            }
+          }
+        }
+      },
+      "names": 589,
+      "names_not_plain": 18,
+      "why_not_plain": {
+        "APTV": "a ruling or pieces",
+        "BBWI": "a ruling or pieces",
+        "DD": "a ruling or pieces",
+        "DOW": "2 stretches (a gap of more than 30 days)",
+        "EXE": "2 stretches (a gap of more than 30 days)",
+        "FOXA": "a ruling or pieces",
+        "INFO": "a ruling or pieces",
+        "IR": "2 stretches (a gap of more than 30 days)",
+        "JCI": "2 stretches (a gap of more than 30 days)",
+        "LIN": "a ruling or pieces",
+        "Q": "a ruling or pieces",
+        "SKYD": "a ruling or pieces",
+        "SMCI": "2 stretches (a gap of more than 30 days)",
+        "SNDK": "a ruling or pieces",
+        "SW": "a ruling or pieces",
+        "UAA": "a ruling or pieces",
+        "VTRS": "a ruling or pieces",
+        "WRK": "a ruling or pieces"
+      }
+    },
+    "sp400": {
+      "rows": 30043,
+      "rows_left_out_by_the_lock": 584,
+      "months_left_out_by_the_lock": [
+        "2021-08-02"
+      ],
+      "by_horizon": {
+        "21": {
+          "counts": {
+            "plain": {
+              "both_none": 266,
+              "same": 28329,
+              "differ": 27,
+              "only_phase0": 0,
+              "only_lab": 0
+            },
+            "not_plain": {
+              "both_none": 36,
+              "same": 705,
+              "differ": 1,
+              "only_phase0": 69,
+              "only_lab": 26
+            }
+          },
+          "plain_names_pass": false,
+          "largest_difference_plain": 10.5386,
+          "rows_over_0_01_of_names_judged_on_their_series": 204,
+          "names_that_differ": {
+            "AZPN": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 1,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2022-05-02",
+              "lab_says": "the hold contains a join that is ruled to carry no return: the company's filing shows the join is not one share for one, or that something was handed out at it"
+            },
+            "BFH": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 2.6228,
+              "first_entry": "2021-11-01",
+              "lab_says": ""
+            },
+            "BWA": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 2.8769,
+              "first_entry": "2023-07-03",
+              "lab_says": ""
+            },
+            "CADE": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 6.2791,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "CART": {
+              "plain": false,
+              "why_not_plain": "2 stretches (a gap of more than 30 days)",
+              "differ": 0,
+              "only_phase0": 25,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "no close within 10 days of the entry day"
+            },
+            "CHRD": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.7666,
+              "first_entry": "2023-11-01",
+              "lab_says": ""
+            },
+            "COR": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 2,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.8786,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "CR": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 20,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "its first bar is after the entry day"
+            },
+            "CXT": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 19,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "DOC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 8,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.9272,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "EHC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.8445,
+              "first_entry": "2022-06-01",
+              "lab_says": ""
+            },
+            "HR@2022-07-21": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 28.4933,
+              "first_entry": "2022-07-01",
+              "lab_says": ""
+            },
+            "MIDD": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.5297,
+              "first_entry": "2026-07-01",
+              "lab_says": ""
+            },
+            "NLY": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 5,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 3.5211,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "POST": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 5.8407,
+              "first_entry": "2022-03-01",
+              "lab_says": ""
+            },
+            "SLG": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.4344,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "SN": {
+              "plain": false,
+              "why_not_plain": "2 stretches (a gap of more than 30 days)",
+              "differ": 0,
+              "only_phase0": 23,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "no close within 10 days of the entry day"
+            },
+            "WLY": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 7,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "WOR": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 10.5386,
+              "first_entry": "2023-11-01",
+              "lab_says": ""
+            },
+            "XPO": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 3.9352,
+              "first_entry": "2022-10-03",
+              "lab_says": ""
+            }
+          }
+        },
+        "63": {
+          "counts": {
+            "plain": {
+              "both_none": 266,
+              "same": 28283,
+              "differ": 73,
+              "only_phase0": 0,
+              "only_lab": 0
+            },
+            "not_plain": {
+              "both_none": 39,
+              "same": 701,
+              "differ": 3,
+              "only_phase0": 71,
+              "only_lab": 23
+            }
+          },
+          "plain_names_pass": false,
+          "largest_difference_plain": 13.5926,
+          "rows_over_0_01_of_names_judged_on_their_series": 216,
+          "names_that_differ": {
+            "AZPN": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 3,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2022-03-01",
+              "lab_says": "the hold contains a join that is ruled to carry no return: the company's filing shows the join is not one share for one, or that something was handed out at it"
+            },
+            "BFH": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 2.6837,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "BWA": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 4,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 3.26,
+              "first_entry": "2023-04-03",
+              "lab_says": ""
+            },
+            "CADE": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 2,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 6.335,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "CART": {
+              "plain": false,
+              "why_not_plain": "2 stretches (a gap of more than 30 days)",
+              "differ": 0,
+              "only_phase0": 25,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "no close within 10 days of the entry day"
+            },
+            "CHRD": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.8329,
+              "first_entry": "2023-09-01",
+              "lab_says": ""
+            },
+            "COR": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.5377,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "CR": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 20,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "its first bar is after the entry day"
+            },
+            "CXT": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 16,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "DOC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 26,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 2.1422,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "EHC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.8865,
+              "first_entry": "2022-04-01",
+              "lab_says": ""
+            },
+            "HR@2022-07-21": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 28.1175,
+              "first_entry": "2022-05-02",
+              "lab_says": ""
+            },
+            "MIDD": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.9235,
+              "first_entry": "2026-05-01",
+              "lab_says": ""
+            },
+            "NLY": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 13,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 4.2617,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "POST": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 7.0103,
+              "first_entry": "2022-01-03",
+              "lab_says": ""
+            },
+            "SLG": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 5,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.8142,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "SN": {
+              "plain": false,
+              "why_not_plain": "2 stretches (a gap of more than 30 days)",
+              "differ": 0,
+              "only_phase0": 23,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "no close within 10 days of the entry day"
+            },
+            "WLY": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 7,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "WOR": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 13.5926,
+              "first_entry": "2023-09-01",
+              "lab_says": ""
+            },
+            "XPO": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 2,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 4.0084,
+              "first_entry": "2022-09-01",
+              "lab_says": ""
+            }
+          }
+        },
+        "126": {
+          "counts": {
+            "plain": {
+              "both_none": 670,
+              "same": 27854,
+              "differ": 98,
+              "only_phase0": 0,
+              "only_lab": 0
+            },
+            "not_plain": {
+              "both_none": 53,
+              "same": 684,
+              "differ": 6,
+              "only_phase0": 74,
+              "only_lab": 20
+            }
+          },
+          "plain_names_pass": false,
+          "largest_difference_plain": 14.1299,
+          "rows_over_0_01_of_names_judged_on_their_series": 194,
+          "names_that_differ": {
+            "AZPN": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 6,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-12-01",
+              "lab_says": "the hold contains a join that is ruled to carry no return: the company's filing shows the join is not one share for one, or that something was handed out at it"
+            },
+            "BFH": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 2.3233,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "BWA": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 7,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 3.7517,
+              "first_entry": "2023-01-03",
+              "lab_says": ""
+            },
+            "CADE": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 2,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 6.8368,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "CART": {
+              "plain": false,
+              "why_not_plain": "2 stretches (a gap of more than 30 days)",
+              "differ": 0,
+              "only_phase0": 25,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "no close within 10 days of the entry day"
+            },
+            "CHRD": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.9219,
+              "first_entry": "2023-06-01",
+              "lab_says": ""
+            },
+            "COR": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.9673,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "CR": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 20,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "its first bar is after the entry day"
+            },
+            "CTVA": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 3.5029,
+              "first_entry": "2026-04-01",
+              "lab_says": ""
+            },
+            "CXT": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 13,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "DOC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 28,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 3.7871,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "EHC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.0709,
+              "first_entry": "2022-01-03",
+              "lab_says": ""
+            },
+            "HR@2022-07-21": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 26.4078,
+              "first_entry": "2022-02-01",
+              "lab_says": ""
+            },
+            "MIDD": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.8214,
+              "first_entry": "2026-01-02",
+              "lab_says": ""
+            },
+            "NLY": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 13,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 7.6732,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "POST": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 7.5815,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "SLG": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 5,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.4899,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "SN": {
+              "plain": false,
+              "why_not_plain": "2 stretches (a gap of more than 30 days)",
+              "differ": 0,
+              "only_phase0": 23,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "no close within 10 days of the entry day"
+            },
+            "WLY": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 7,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "WOR": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 5,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 14.1299,
+              "first_entry": "2023-07-03",
+              "lab_says": ""
+            },
+            "XPO": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 5,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 4.2558,
+              "first_entry": "2022-06-01",
+              "lab_says": ""
+            }
+          }
+        },
+        "252": {
+          "counts": {
+            "plain": {
+              "both_none": 3592,
+              "same": 24904,
+              "differ": 126,
+              "only_phase0": 0,
+              "only_lab": 0
+            },
+            "not_plain": {
+              "both_none": 138,
+              "same": 597,
+              "differ": 11,
+              "only_phase0": 77,
+              "only_lab": 14
+            }
+          },
+          "plain_names_pass": false,
+          "largest_difference_plain": 16.3617,
+          "rows_over_0_01_of_names_judged_on_their_series": 184,
+          "names_that_differ": {
+            "AZPN": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 9,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "the hold contains a join that is ruled to carry no return: the company's filing shows the join is not one share for one, or that something was handed out at it"
+            },
+            "BFH": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.4297,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "BWA": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 13,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 4.3005,
+              "first_entry": "2022-07-01",
+              "lab_says": ""
+            },
+            "CADE": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 2,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 5.66,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "CART": {
+              "plain": false,
+              "why_not_plain": "2 stretches (a gap of more than 30 days)",
+              "differ": 0,
+              "only_phase0": 25,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "no close within 10 days of the entry day"
+            },
+            "CHRD": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 12,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.0292,
+              "first_entry": "2022-12-01",
+              "lab_says": ""
+            },
+            "COR": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 2.0085,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "CR": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 20,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "its first bar is after the entry day"
+            },
+            "CTVA": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 2,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 4.6351,
+              "first_entry": "2025-10-01",
+              "lab_says": ""
+            },
+            "CXT": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 7,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "DOC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 28,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 5.8779,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "EHC": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 10,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 1.2185,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "HR@2022-07-21": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 11,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 20.9574,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "MIDD": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 4,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 2.0494,
+              "first_entry": "2025-08-01",
+              "lab_says": ""
+            },
+            "NLY": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 13,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 11.8285,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "POST": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 7,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 8.7851,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "SLG": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 5,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 0.8433,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "SN": {
+              "plain": false,
+              "why_not_plain": "2 stretches (a gap of more than 30 days)",
+              "differ": 0,
+              "only_phase0": 23,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "no close within 10 days of the entry day"
+            },
+            "WLY": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 7,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "WOR": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 12,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 16.3617,
+              "first_entry": "2022-12-01",
+              "lab_says": ""
+            },
+            "XPO": {
+              "plain": true,
+              "why_not_plain": null,
+              "differ": 12,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 8.9964,
+              "first_entry": "2021-11-01",
+              "lab_says": ""
+            }
+          }
+        }
+      },
+      "names": 623,
+      "names_not_plain": 20,
+      "why_not_plain": {
+        "AA": "a ruling or pieces",
+        "ASH": "a ruling or pieces",
+        "AZPN": "a ruling or pieces",
+        "BBWI": "a ruling or pieces",
+        "CART": "2 stretches (a gap of more than 30 days)",
+        "CIVI": "2 stretches (a gap of more than 30 days)",
+        "CR": "a ruling or pieces",
+        "CXT": "a ruling or pieces",
+        "EXE": "2 stretches (a gap of more than 30 days)",
+        "FTI": "a ruling or pieces",
+        "HR@2022-07-21": "a ruling or pieces",
+        "JHG": "a ruling or pieces",
+        "NAVI": "a ruling or pieces",
+        "PRG": "a ruling or pieces",
+        "SMCI": "2 stretches (a gap of more than 30 days)",
+        "SN": "2 stretches (a gap of more than 30 days)",
+        "SPWR": "a ruling or pieces",
+        "TLN": "a ruling or pieces",
+        "VAL": "a ruling or pieces",
+        "WLY": "a ruling or pieces"
+      }
+    }
+  },
+  "load_errors": {},
+  "names_judged_on_their_series": {
+    "ARMK": {
+      "shared_days": 1520,
+      "constant": 0.99769,
+      "expected_factor": 0.997692,
+      "constant_matches": true,
+      "largest_gap": 0.00967,
+      "day_of_largest_gap": "2023-08-16",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 4.2826
+    },
+    "CI": {
+      "shared_days": 1520,
+      "constant": 0.994213,
+      "expected_factor": 0.994213,
+      "constant_matches": true,
+      "largest_gap": 0.009739,
+      "day_of_largest_gap": "2025-04-02",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.0072
+    },
+    "CRI": {
+      "shared_days": 1520,
+      "constant": 0.993159,
+      "expected_factor": 0.993162,
+      "constant_matches": true,
+      "largest_gap": 0.010073,
+      "day_of_largest_gap": "2023-05-10",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.0233
+    },
+    "EXPO": {
+      "shared_days": 1520,
+      "constant": 0.996654,
+      "expected_factor": 0.996653,
+      "constant_matches": true,
+      "largest_gap": 0.009683,
+      "day_of_largest_gap": "2026-07-01",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.0207
+    },
+    "GLPI": {
+      "shared_days": 1520,
+      "constant": 0.978138,
+      "expected_factor": 0.978133,
+      "constant_matches": true,
+      "largest_gap": 0.009726,
+      "day_of_largest_gap": "2023-06-12",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.0417
+    },
+    "HD": {
+      "shared_days": 1520,
+      "constant": 0.993461,
+      "expected_factor": 0.993461,
+      "constant_matches": true,
+      "largest_gap": 0.009682,
+      "day_of_largest_gap": "2024-07-23",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.004
+    },
+    "HRB": {
+      "shared_days": 1520,
+      "constant": 0.989677,
+      "expected_factor": 0.989679,
+      "constant_matches": true,
+      "largest_gap": 0.009733,
+      "day_of_largest_gap": "2025-09-29",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.0825
+    },
+    "J": {
+      "shared_days": 1520,
+      "constant": 0.99763,
+      "expected_factor": 0.99763,
+      "constant_matches": true,
+      "largest_gap": 0.009754,
+      "day_of_largest_gap": "2022-12-09",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.6238
+    },
+    "MLI": {
+      "shared_days": 1520,
+      "constant": 0.996745,
+      "expected_factor": 0.996745,
+      "constant_matches": true,
+      "largest_gap": 0.009894,
+      "day_of_largest_gap": "2021-10-28",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.1203
+    },
+    "ONB": {
+      "shared_days": 1520,
+      "constant": 0.993731,
+      "expected_factor": 0.993718,
+      "constant_matches": true,
+      "largest_gap": 0.010017,
+      "day_of_largest_gap": "2025-09-08",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.1663
+    },
+    "QCOM": {
+      "shared_days": 1520,
+      "constant": 0.994479,
+      "expected_factor": 0.994478,
+      "constant_matches": true,
+      "largest_gap": 0.010028,
+      "day_of_largest_gap": "2026-06-10",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.014
+    }
+  },
+  "names_whose_series_check_failed": [],
+  "names_whose_base_moved_with_no_confirmed_dividend": [],
+  "passes": false
+}

@@ -1,0 +1,3384 @@
+{
+  "run": {
+    "repo_commit": "0f95d9cb5899a2ecf3692efe9493609b9603993d",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "price levels (the adjusted close against the close as traded on the same day, on two days) and a count from days; no return, score or IC; nothing is fixed here",
+  "keys": [
+    "BNY",
+    "COR"
+  ],
+  "stopped_on_the_order": true,
+  "each": [
+    {
+      "key": "BNY",
+      "rows_under_the_symbol": 124,
+      "days_under_the_symbol": 124,
+      "days_not_read": 0,
+      "by_ruling": {
+        "the other company's": 122,
+        "the key's own": 2,
+        "not settled": 0
+      },
+      "the_other_companys": {
+        "first": "2016-01-13",
+        "last": "2026-02-06",
+        "smallest_step_pct": 0.27889033470946956,
+        "largest_step_pct": 0.7476660154516424,
+        "from_september_2021": 54
+      },
+      "the_keys_own": {
+        "first": "2026-07-27",
+        "last": "2026-10-26"
+      },
+      "in_order": true,
+      "not_settled_days": {},
+      "what_a_fix_would_touch": {
+        "sp500": {
+          "member_months_of_the_key": 132,
+          "by_hold": {
+            "21": {
+              "member_months": {
+                "discovery": 70,
+                "validation": 31,
+                "lockbox": 21
+              },
+              "holds": 122,
+              "too_high_by_pct_largest": 0.7476660154516424,
+              "too_high_by_pct_middle": 0.3892189253773548,
+              "holds_too_high_by_more_than_1_pct": 0
+            },
+            "63": {
+              "member_months": {
+                "discovery": 70,
+                "validation": 31,
+                "lockbox": 21
+              },
+              "holds": 122,
+              "too_high_by_pct_largest": 1.5899070611677502,
+              "too_high_by_pct_middle": 1.1788034298113925,
+              "holds_too_high_by_more_than_1_pct": 103
+            },
+            "126": {
+              "member_months": {
+                "discovery": 70,
+                "validation": 31,
+                "lockbox": 21
+              },
+              "holds": 122,
+              "too_high_by_pct_largest": 3.1795510660399984,
+              "too_high_by_pct_middle": 2.3362356935421547,
+              "holds_too_high_by_more_than_1_pct": 120
+            },
+            "252": {
+              "member_months": {
+                "discovery": 70,
+                "validation": 31,
+                "lockbox": 18
+              },
+              "holds": 119,
+              "too_high_by_pct_largest": 6.316015844764911,
+              "too_high_by_pct_middle": 4.728216555289277,
+              "holds_too_high_by_more_than_1_pct": 119
+            }
+          }
+        },
+        "sp400": {
+          "member_months_of_the_key": 0,
+          "by_hold": {
+            "21": {
+              "member_months": {
+                "discovery": 0,
+                "validation": 0,
+                "lockbox": 0
+              },
+              "holds": 0,
+              "too_high_by_pct_largest": null,
+              "too_high_by_pct_middle": null,
+              "holds_too_high_by_more_than_1_pct": 0
+            },
+            "63": {
+              "member_months": {
+                "discovery": 0,
+                "validation": 0,
+                "lockbox": 0
+              },
+              "holds": 0,
+              "too_high_by_pct_largest": null,
+              "too_high_by_pct_middle": null,
+              "holds_too_high_by_more_than_1_pct": 0
+            },
+            "126": {
+              "member_months": {
+                "discovery": 0,
+                "validation": 0,
+                "lockbox": 0
+              },
+              "holds": 0,
+              "too_high_by_pct_largest": null,
+              "too_high_by_pct_middle": null,
+              "holds_too_high_by_more_than_1_pct": 0
+            },
+            "252": {
+              "member_months": {
+                "discovery": 0,
+                "validation": 0,
+                "lockbox": 0
+              },
+              "holds": 0,
+              "too_high_by_pct_largest": null,
+              "too_high_by_pct_middle": null,
+              "holds_too_high_by_more_than_1_pct": 0
+            }
+          }
+        }
+      },
+      "rows_for_a_table": [
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2016-01-13",
+          "rate": 0.069,
+          "the_series_step": 1.004199
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2016-02-11",
+          "rate": 0.069,
+          "the_series_step": 1.004429
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2016-03-11",
+          "rate": 0.064,
+          "the_series_step": 1.003958
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2016-04-13",
+          "rate": 0.064,
+          "the_series_step": 1.003949
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2016-05-12",
+          "rate": 0.064,
+          "the_series_step": 1.004316
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2016-06-13",
+          "rate": 0.06,
+          "the_series_step": 1.003808
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2016-07-13",
+          "rate": 0.06,
+          "the_series_step": 1.003687
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2016-08-11",
+          "rate": 0.06,
+          "the_series_step": 1.003675
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2016-09-13",
+          "rate": 0.06,
+          "the_series_step": 1.003691
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2016-10-12",
+          "rate": 0.06,
+          "the_series_step": 1.003846
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2016-11-10",
+          "rate": 0.06,
+          "the_series_step": 1.00421
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2016-12-08",
+          "rate": 0.06,
+          "the_series_step": 1.004085
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2017-01-11",
+          "rate": 0.06,
+          "the_series_step": 1.004341
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2017-02-13",
+          "rate": 0.06,
+          "the_series_step": 1.004151
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2017-03-13",
+          "rate": 0.06,
+          "the_series_step": 1.004423
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2017-04-11",
+          "rate": 0.06,
+          "the_series_step": 1.004066
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2017-05-11",
+          "rate": 0.06,
+          "the_series_step": 1.004072
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2017-06-13",
+          "rate": 0.06,
+          "the_series_step": 1.004194
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2017-07-12",
+          "rate": 0.06,
+          "the_series_step": 1.003762
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2017-08-11",
+          "rate": 0.06,
+          "the_series_step": 1.003828
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2017-09-14",
+          "rate": 0.06,
+          "the_series_step": 1.004153
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2017-10-13",
+          "rate": 0.06,
+          "the_series_step": 1.004057
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2017-11-14",
+          "rate": 0.06,
+          "the_series_step": 1.003948
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2017-12-11",
+          "rate": 0.053041,
+          "the_series_step": 1.003414
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2018-01-12",
+          "rate": 0.0505,
+          "the_series_step": 1.003321
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2018-02-14",
+          "rate": 0.0505,
+          "the_series_step": 1.003585
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2018-03-14",
+          "rate": 0.0505,
+          "the_series_step": 1.004056
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2018-04-13",
+          "rate": 0.0505,
+          "the_series_step": 1.003898
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2018-05-14",
+          "rate": 0.0505,
+          "the_series_step": 1.003952
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2018-06-14",
+          "rate": 0.0505,
+          "the_series_step": 1.004039
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2018-07-13",
+          "rate": 0.0445,
+          "the_series_step": 1.003745
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2018-08-14",
+          "rate": 0.0445,
+          "the_series_step": 1.003418
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2018-09-13",
+          "rate": 0.0445,
+          "the_series_step": 1.003564
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2018-10-12",
+          "rate": 0.0445,
+          "the_series_step": 1.003646
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2018-11-14",
+          "rate": 0.0445,
+          "the_series_step": 1.003764
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2018-12-12",
+          "rate": 0.045328,
+          "the_series_step": 1.00358
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2019-01-14",
+          "rate": 0.0445,
+          "the_series_step": 1.003461
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2019-02-14",
+          "rate": 0.0445,
+          "the_series_step": 1.0037
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2019-03-14",
+          "rate": 0.0445,
+          "the_series_step": 1.003438
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2019-04-12",
+          "rate": 0.0445,
+          "the_series_step": 1.003588
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2019-05-14",
+          "rate": 0.0445,
+          "the_series_step": 1.003341
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2019-06-13",
+          "rate": 0.0445,
+          "the_series_step": 1.003334
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2019-07-12",
+          "rate": 0.0445,
+          "the_series_step": 1.003234
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2019-08-14",
+          "rate": 0.0445,
+          "the_series_step": 1.003126
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2019-09-13",
+          "rate": 0.0445,
+          "the_series_step": 1.003484
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2019-10-11",
+          "rate": 0.046,
+          "the_series_step": 1.003344
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2019-11-14",
+          "rate": 0.046,
+          "the_series_step": 1.002989
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2019-12-13",
+          "rate": 0.046,
+          "the_series_step": 1.003515
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2020-01-14",
+          "rate": 0.046,
+          "the_series_step": 1.003243
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2020-02-13",
+          "rate": 0.046,
+          "the_series_step": 1.003041
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2020-03-13",
+          "rate": 0.048,
+          "the_series_step": 1.004019
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2020-04-14",
+          "rate": 0.048,
+          "the_series_step": 1.003521
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2020-05-14",
+          "rate": 0.048,
+          "the_series_step": 1.003998
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2020-06-12",
+          "rate": 0.05,
+          "the_series_step": 1.003774
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2020-07-14",
+          "rate": 0.05,
+          "the_series_step": 1.003674
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2020-08-13",
+          "rate": 0.05,
+          "the_series_step": 1.003265
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2020-09-14",
+          "rate": 0.05,
+          "the_series_step": 1.003712
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2020-10-14",
+          "rate": 0.0565,
+          "the_series_step": 1.004108
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2020-11-13",
+          "rate": 0.0565,
+          "the_series_step": 1.003979
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2020-12-14",
+          "rate": 0.0565,
+          "the_series_step": 1.003781
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2021-01-14",
+          "rate": 0.0565,
+          "the_series_step": 1.003981
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2021-02-12",
+          "rate": 0.0565,
+          "the_series_step": 1.003695
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2021-03-12",
+          "rate": 0.0565,
+          "the_series_step": 1.003816
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2021-04-07",
+          "rate": 0.118166,
+          "the_series_step": 1.007477
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2021-05-13",
+          "rate": 0.0565,
+          "the_series_step": 1.004022
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2021-06-14",
+          "rate": 0.0565,
+          "the_series_step": 1.003999
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2021-07-14",
+          "rate": 0.0565,
+          "the_series_step": 1.003726
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2021-08-13",
+          "rate": 0.0565,
+          "the_series_step": 1.00365
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2021-09-14",
+          "rate": 0.0565,
+          "the_series_step": 1.003781
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2021-10-14",
+          "rate": 0.0565,
+          "the_series_step": 1.003734
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2021-11-12",
+          "rate": 0.0565,
+          "the_series_step": 1.003703
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2021-12-16",
+          "rate": 0.05975,
+          "the_series_step": 1.004017
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2022-01-13",
+          "rate": 0.0565,
+          "the_series_step": 1.003965
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2022-02-14",
+          "rate": 0.0565,
+          "the_series_step": 1.004228
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2022-03-14",
+          "rate": 0.0465,
+          "the_series_step": 1.003812
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2022-04-13",
+          "rate": 0.0465,
+          "the_series_step": 1.003768
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2022-05-13",
+          "rate": 0.0465,
+          "the_series_step": 1.004247
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2022-06-14",
+          "rate": 0.0465,
+          "the_series_step": 1.00398
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2022-07-14",
+          "rate": 0.0465,
+          "the_series_step": 1.004086
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2022-08-12",
+          "rate": 0.0465,
+          "the_series_step": 1.00401
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2022-09-14",
+          "rate": 0.0465,
+          "the_series_step": 1.004343
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2022-10-13",
+          "rate": 0.0375,
+          "the_series_step": 1.003887
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2022-11-14",
+          "rate": 0.0375,
+          "the_series_step": 1.003811
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2022-12-15",
+          "rate": 0.0375,
+          "the_series_step": 1.003712
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2023-01-12",
+          "rate": 0.0375,
+          "the_series_step": 1.003389
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2023-02-14",
+          "rate": 0.0375,
+          "the_series_step": 1.003314
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2023-03-14",
+          "rate": 0.0305,
+          "the_series_step": 1.002947
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2023-04-13",
+          "rate": 0.0305,
+          "the_series_step": 1.002789
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2023-05-12",
+          "rate": 0.0305,
+          "the_series_step": 1.00281
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2023-06-14",
+          "rate": 0.0305,
+          "the_series_step": 1.00303
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2023-07-13",
+          "rate": 0.0305,
+          "the_series_step": 1.00302
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2023-08-14",
+          "rate": 0.0305,
+          "the_series_step": 1.003258
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2023-09-14",
+          "rate": 0.0305,
+          "the_series_step": 1.003122
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2023-10-13",
+          "rate": 0.0305,
+          "the_series_step": 1.003198
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2023-11-14",
+          "rate": 0.0305,
+          "the_series_step": 1.003337
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2023-12-14",
+          "rate": 0.04311,
+          "the_series_step": 1.004176
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2024-01-11",
+          "rate": 0.043,
+          "the_series_step": 1.003895
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2024-02-14",
+          "rate": 0.043,
+          "the_series_step": 1.004071
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2024-03-14",
+          "rate": 0.043,
+          "the_series_step": 1.004106
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2024-04-12",
+          "rate": 0.043,
+          "the_series_step": 1.004092
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2024-05-14",
+          "rate": 0.043,
+          "the_series_step": 1.004072
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2024-06-14",
+          "rate": 0.043,
+          "the_series_step": 1.003852
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2024-07-15",
+          "rate": 0.043,
+          "the_series_step": 1.003919
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2024-08-15",
+          "rate": 0.043,
+          "the_series_step": 1.004106
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2024-09-16",
+          "rate": 0.043,
+          "the_series_step": 1.00389
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2024-10-15",
+          "rate": 0.051,
+          "the_series_step": 1.004719
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2024-11-15",
+          "rate": 0.051,
+          "the_series_step": 1.00491
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2024-12-16",
+          "rate": 0.051,
+          "the_series_step": 1.00478
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2025-01-15",
+          "rate": 0.051,
+          "the_series_step": 1.00496
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2025-02-14",
+          "rate": 0.051,
+          "the_series_step": 1.004914
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2025-03-14",
+          "rate": 0.051,
+          "the_series_step": 1.004953
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2025-04-15",
+          "rate": 0.051,
+          "the_series_step": 1.005364
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2025-05-15",
+          "rate": 0.051,
+          "the_series_step": 1.005186
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2025-06-13",
+          "rate": 0.051,
+          "the_series_step": 1.005245
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2025-07-15",
+          "rate": 0.051,
+          "the_series_step": 1.005331
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2025-08-15",
+          "rate": 0.051,
+          "the_series_step": 1.00524
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2025-09-15",
+          "rate": 0.051,
+          "the_series_step": 1.005016
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2025-10-15",
+          "rate": 0.051,
+          "the_series_step": 1.00503
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2025-11-14",
+          "rate": 0.051,
+          "the_series_step": 1.005069
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2025-12-22",
+          "rate": 0.051,
+          "the_series_step": 1.005056
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2026-01-20",
+          "rate": 0.051,
+          "the_series_step": 1.004961
+        },
+        {
+          "key": "BNY",
+          "symbol": "BNY",
+          "ex_day": "2026-02-06",
+          "rate": 0.051,
+          "the_series_step": 1.004952
+        }
+      ],
+      "each_day": {
+        "2016-01-13": {
+          "rates_under_the_symbol": [
+            0.069
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2016-01-12",
+          "close_as_traded_the_day_before": 37.72,
+          "the_series_step": 1.0041989180139899,
+          "once_at_the_keys_own_close": 1.001832620647526,
+          "rounding_allows": 0.0008425569787325055,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 16.501804777351655
+        },
+        "2016-02-11": {
+          "rates_under_the_symbol": [
+            0.069
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2016-02-10",
+          "close_as_traded_the_day_before": 33.56,
+          "the_series_step": 1.004428929220451,
+          "once_at_the_keys_own_close": 1.002060254993879,
+          "rounding_allows": 0.0009366914418124961,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.648386475942557
+        },
+        "2016-03-11": {
+          "rates_under_the_symbol": [
+            0.064
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2016-03-10",
+          "close_as_traded_the_day_before": 36.87,
+          "the_series_step": 1.0039581139978488,
+          "once_at_the_keys_own_close": 1.0017388469271316,
+          "rounding_allows": 0.000830124086907504,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 16.233317011784475
+        },
+        "2016-04-13": {
+          "rates_under_the_symbol": [
+            0.064
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2016-04-12",
+          "close_as_traded_the_day_before": 36.13,
+          "the_series_step": 1.0039485909187467,
+          "once_at_the_keys_own_close": 1.0017745244828924,
+          "rounding_allows": 0.0008360396943292585,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 16.272313628071117
+        },
+        "2016-05-12": {
+          "rates_under_the_symbol": [
+            0.064
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2016-05-11",
+          "close_as_traded_the_day_before": 39.87,
+          "the_series_step": 1.0043157934172329,
+          "once_at_the_keys_own_close": 1.0016077978194242,
+          "rounding_allows": 0.0007715168944281205,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.893254742464974
+        },
+        "2016-06-13": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2016-06-10",
+          "close_as_traded_the_day_before": 41.24,
+          "the_series_step": 1.0038078594924813,
+          "once_at_the_keys_own_close": 1.0014570179698883,
+          "rounding_allows": 0.0007453209963339044,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.816883918241105
+        },
+        "2016-07-13": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2016-07-12",
+          "close_as_traded_the_day_before": 39.37,
+          "the_series_step": 1.0036873645688127,
+          "once_at_the_keys_own_close": 1.0015263291783263,
+          "rounding_allows": 0.0007756589861916319,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 16.33178405614515
+        },
+        "2016-08-11": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2016-08-10",
+          "close_as_traded_the_day_before": 39.84,
+          "the_series_step": 1.0036749513940697,
+          "once_at_the_keys_own_close": 1.0015082956259427,
+          "rounding_allows": 0.0007607210049261888,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 16.386746551484094
+        },
+        "2016-09-13": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2016-09-12",
+          "close_as_traded_the_day_before": 41.46,
+          "the_series_step": 1.0036912795327657,
+          "once_at_the_keys_own_close": 1.001449275362319,
+          "rounding_allows": 0.0007374224572089061,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 16.314526233358563
+        },
+        "2016-10-12": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2016-10-11",
+          "close_as_traded_the_day_before": 39.95,
+          "the_series_step": 1.0038460215497598,
+          "once_at_the_keys_own_close": 1.0015041363750314,
+          "rounding_allows": 0.000755096534667593,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.660536612632109
+        },
+        "2016-11-10": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2016-11-09",
+          "close_as_traded_the_day_before": 45.54,
+          "the_series_step": 1.0042102638258108,
+          "once_at_the_keys_own_close": 1.0013192612137203,
+          "rounding_allows": 0.0006553836095062854,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.310888419906759
+        },
+        "2016-12-08": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2016-12-07",
+          "close_as_traded_the_day_before": 48.55,
+          "the_series_step": 1.0040847134599298,
+          "once_at_the_keys_own_close": 1.0012373685295939,
+          "rounding_allows": 0.0006136177019294664,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.748912842623511
+        },
+        "2017-01-11": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2017-01-10",
+          "close_as_traded_the_day_before": 47.72,
+          "the_series_step": 1.0043405974762083,
+          "once_at_the_keys_own_close": 1.0012589173310953,
+          "rounding_allows": 0.0006245192059889972,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 13.882981819639543
+        },
+        "2017-02-13": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2017-02-10",
+          "close_as_traded_the_day_before": 45.56,
+          "the_series_step": 1.0041505553146384,
+          "once_at_the_keys_own_close": 1.0013186813186814,
+          "rounding_allows": 0.0006486648569090692,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.515896970795643
+        },
+        "2017-03-13": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2017-03-10",
+          "close_as_traded_the_day_before": 48.17,
+          "the_series_step": 1.0044233203482713,
+          "once_at_the_keys_own_close": 1.0012471419663271,
+          "rounding_allows": 0.000614384535451531,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 13.624470867105169
+        },
+        "2017-04-11": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2017-04-10",
+          "close_as_traded_the_day_before": 47.06,
+          "the_series_step": 1.0040661588376358,
+          "once_at_the_keys_own_close": 1.001276595744681,
+          "rounding_allows": 0.0006269899621670328,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.815941023416947
+        },
+        "2017-05-11": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2017-05-10",
+          "close_as_traded_the_day_before": 47.16,
+          "the_series_step": 1.0040721319974253,
+          "once_at_the_keys_own_close": 1.0012738853503185,
+          "rounding_allows": 0.000625105034711072,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.794296441750244
+        },
+        "2017-06-13": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2017-06-12",
+          "close_as_traded_the_day_before": 49.1,
+          "the_series_step": 1.0041942560059907,
+          "once_at_the_keys_own_close": 1.0012234910277324,
+          "rounding_allows": 0.0005944916420073733,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.365278436581265
+        },
+        "2017-07-12": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2017-07-11",
+          "close_as_traded_the_day_before": 51.47,
+          "the_series_step": 1.0037620871824615,
+          "once_at_the_keys_own_close": 1.0011670881151526,
+          "rounding_allows": 0.000568368275509714,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 16.008593716731056
+        },
+        "2017-08-11": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2017-08-10",
+          "close_as_traded_the_day_before": 51.95,
+          "the_series_step": 1.0038277088831238,
+          "once_at_the_keys_own_close": 1.001156292156485,
+          "rounding_allows": 0.0005585584362313732,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.735173277815948
+        },
+        "2017-09-14": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2017-09-13",
+          "close_as_traded_the_day_before": 51.59,
+          "the_series_step": 1.0041528949435519,
+          "once_at_the_keys_own_close": 1.001164370269746,
+          "rounding_allows": 0.0005648748208222862,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.50775290864546
+        },
+        "2017-10-13": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2017-10-12",
+          "close_as_traded_the_day_before": 54.74,
+          "the_series_step": 1.0040569238655503,
+          "once_at_the_keys_own_close": 1.001097293343087,
+          "rounding_allows": 0.0005289399187298217,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.849530685920616
+        },
+        "2017-11-14": {
+          "rates_under_the_symbol": [
+            0.06
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2017-11-13",
+          "close_as_traded_the_day_before": 51.02,
+          "the_series_step": 1.0039478811980327,
+          "once_at_the_keys_own_close": 1.001177394034537,
+          "rounding_allows": 0.0005594997014932552,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.258025723240777
+        },
+        "2017-12-11": {
+          "rates_under_the_symbol": [
+            0.053041
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2017-12-08",
+          "close_as_traded_the_day_before": 54.67,
+          "the_series_step": 1.0034141236833303,
+          "once_at_the_keys_own_close": 1.0009711452444652,
+          "rounding_allows": 0.0005256581674691277,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.588799197330802
+        },
+        "2018-01-12": {
+          "rates_under_the_symbol": [
+            0.0505
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2018-01-11",
+          "close_as_traded_the_day_before": 57.83,
+          "the_series_step": 1.0033209352634214,
+          "once_at_the_keys_own_close": 1.0008740124092455,
+          "rounding_allows": 0.0004926775592323367,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.257059596699953
+        },
+        "2018-02-14": {
+          "rates_under_the_symbol": [
+            0.0505
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2018-02-13",
+          "close_as_traded_the_day_before": 54.81,
+          "the_series_step": 1.0035854426356345,
+          "once_at_the_keys_own_close": 1.000922214410285,
+          "rounding_allows": 0.0005143711285761484,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.135232383694403
+        },
+        "2018-03-14": {
+          "rates_under_the_symbol": [
+            0.0505
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2018-03-13",
+          "close_as_traded_the_day_before": 55.96,
+          "the_series_step": 1.004055880702433,
+          "once_at_the_keys_own_close": 1.0009032454234075,
+          "rounding_allows": 0.0005128858507364085,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 12.501556553440611
+        },
+        "2018-04-13": {
+          "rates_under_the_symbol": [
+            0.0505
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2018-04-12",
+          "close_as_traded_the_day_before": 52.01,
+          "the_series_step": 1.0038976217467868,
+          "once_at_the_keys_own_close": 1.000971910815154,
+          "rounding_allows": 0.0005473886689482601,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 13.007119005328583
+        },
+        "2018-05-14": {
+          "rates_under_the_symbol": [
+            0.0505
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2018-05-11",
+          "close_as_traded_the_day_before": 57.18,
+          "the_series_step": 1.0039517443102897,
+          "once_at_the_keys_own_close": 1.000883956624861,
+          "rounding_allows": 0.0004926205777472265,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 12.829666877904017
+        },
+        "2018-06-14": {
+          "rates_under_the_symbol": [
+            0.0505
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2018-06-13",
+          "close_as_traded_the_day_before": 57.32,
+          "the_series_step": 1.0040388082614828,
+          "once_at_the_keys_own_close": 1.000881795720235,
+          "rounding_allows": 0.0004929218164477907,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 12.55418839778975
+        },
+        "2018-07-13": {
+          "rates_under_the_symbol": [
+            0.0445
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2018-07-12",
+          "close_as_traded_the_day_before": 53.5,
+          "the_series_step": 1.003745240010966,
+          "once_at_the_keys_own_close": 1.000832468127695,
+          "rounding_allows": 0.0005267869045309181,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 11.926248531389959
+        },
+        "2018-08-14": {
+          "rates_under_the_symbol": [
+            0.0445
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2018-08-13",
+          "close_as_traded_the_day_before": 50.14,
+          "the_series_step": 1.0034183759247985,
+          "once_at_the_keys_own_close": 1.0008883033406195,
+          "rounding_allows": 0.0005519601651551824,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 13.062377781427097
+        },
+        "2018-09-13": {
+          "rates_under_the_symbol": [
+            0.0445
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2018-09-12",
+          "close_as_traded_the_day_before": 52.01,
+          "the_series_step": 1.0035636816872704,
+          "once_at_the_keys_own_close": 1.0008563373776833,
+          "rounding_allows": 0.00053930790210573,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 12.531586082619441
+        },
+        "2018-10-12": {
+          "rates_under_the_symbol": [
+            0.0445
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2018-10-11",
+          "close_as_traded_the_day_before": 49.19,
+          "the_series_step": 1.0036459381424452,
+          "once_at_the_keys_own_close": 1.0009054745602344,
+          "rounding_allows": 0.0005650782298733333,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 12.24986341029512
+        },
+        "2018-11-14": {
+          "rates_under_the_symbol": [
+            0.0445
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2018-11-13",
+          "close_as_traded_the_day_before": 48.2,
+          "the_series_step": 1.003764423731022,
+          "once_at_the_keys_own_close": 1.0009240896678469,
+          "rounding_allows": 0.0005723696085341534,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 11.865698456827092
+        },
+        "2018-12-12": {
+          "rates_under_the_symbol": [
+            0.045328
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2018-12-11",
+          "close_as_traded_the_day_before": 47.67,
+          "the_series_step": 1.0035801784247216,
+          "once_at_the_keys_own_close": 1.0009517755838822,
+          "rounding_allows": 0.000575237339777014,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 12.706149507387401
+        },
+        "2019-01-14": {
+          "rates_under_the_symbol": [
+            0.0445
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2019-01-11",
+          "close_as_traded_the_day_before": 48.08,
+          "the_series_step": 1.003460949551514,
+          "once_at_the_keys_own_close": 1.0009263981846759,
+          "rounding_allows": 0.0005693884781572934,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 12.90224303775437
+        },
+        "2019-02-14": {
+          "rates_under_the_symbol": [
+            0.0445
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2019-02-13",
+          "close_as_traded_the_day_before": 52.43,
+          "the_series_step": 1.0037003127026618,
+          "once_at_the_keys_own_close": 1.0008494717049565,
+          "rounding_allows": 0.000524344530726528,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 12.070510657961016
+        },
+        "2019-03-14": {
+          "rates_under_the_symbol": [
+            0.0445
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2019-03-13",
+          "close_as_traded_the_day_before": 52.44,
+          "the_series_step": 1.0034382970043698,
+          "once_at_the_keys_own_close": 1.0008493095781126,
+          "rounding_allows": 0.0005182610741413194,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 12.986953762267813
+        },
+        "2019-04-12": {
+          "rates_under_the_symbol": [
+            0.0445
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2019-04-11",
+          "close_as_traded_the_day_before": 51.69,
+          "the_series_step": 1.0035879568263586,
+          "once_at_the_keys_own_close": 1.0008616433183917,
+          "rounding_allows": 0.000520624978159505,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 12.447101857715925
+        },
+        "2019-05-14": {
+          "rates_under_the_symbol": [
+            0.0445
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2019-05-13",
+          "close_as_traded_the_day_before": 47.15,
+          "the_series_step": 1.0033412244856463,
+          "once_at_the_keys_own_close": 1.0009446879876023,
+          "rounding_allows": 0.0005743958496530381,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 13.362970576032437
+        },
+        "2019-06-13": {
+          "rates_under_the_symbol": [
+            0.0445
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2019-06-12",
+          "close_as_traded_the_day_before": 44.1,
+          "the_series_step": 1.0033342066521946,
+          "once_at_the_keys_own_close": 1.0010100895461407,
+          "rounding_allows": 0.0006089674287072027,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 13.391003274087549
+        },
+        "2019-07-12": {
+          "rates_under_the_symbol": [
+            0.0445
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2019-07-11",
+          "close_as_traded_the_day_before": 43.65,
+          "the_series_step": 1.0032340249282399,
+          "once_at_the_keys_own_close": 1.0010205134673378,
+          "rounding_allows": 0.0006176059961547544,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 13.804443410275372
+        },
+        "2019-08-14": {
+          "rates_under_the_symbol": [
+            0.0445
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2019-08-13",
+          "close_as_traded_the_day_before": 43.67,
+          "the_series_step": 1.0031258707926962,
+          "once_at_the_keys_own_close": 1.001020045615523,
+          "rounding_allows": 0.0006254850240762753,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.280533077239316
+        },
+        "2019-09-13": {
+          "rates_under_the_symbol": [
+            0.0445
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2019-09-12",
+          "close_as_traded_the_day_before": 46.31,
+          "the_series_step": 1.0034843600405166,
+          "once_at_the_keys_own_close": 1.0009618398158455,
+          "rounding_allows": 0.000573216942496478,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 12.815855279749519
+        },
+        "2019-10-11": {
+          "rates_under_the_symbol": [
+            0.046
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2019-10-10",
+          "close_as_traded_the_day_before": 43.5,
+          "the_series_step": 1.0033442635265053,
+          "once_at_the_keys_own_close": 1.001058590693607,
+          "rounding_allows": 0.0006085270366530426,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 13.800896895960154
+        },
+        "2019-11-14": {
+          "rates_under_the_symbol": [
+            0.046
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2019-11-13",
+          "close_as_traded_the_day_before": 48.35,
+          "the_series_step": 1.002989303112626,
+          "once_at_the_keys_own_close": 1.0009523020867837,
+          "rounding_allows": 0.0005475671266024381,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.43420195439819
+        },
+        "2019-12-13": {
+          "rates_under_the_symbol": [
+            0.046
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2019-12-12",
+          "close_as_traded_the_day_before": 51.22,
+          "the_series_step": 1.0035150802706037,
+          "once_at_the_keys_own_close": 1.000898893969594,
+          "rounding_allows": 0.000521350442432125,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 13.132472131147203
+        },
+        "2020-01-14": {
+          "rates_under_the_symbol": [
+            0.046
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2020-01-13",
+          "close_as_traded_the_day_before": 50.88,
+          "the_series_step": 1.0032431338573715,
+          "once_at_the_keys_own_close": 1.0009049061651651,
+          "rounding_allows": 0.0005179399635297627,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.229811715154593
+        },
+        "2020-02-13": {
+          "rates_under_the_symbol": [
+            0.046
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2020-02-12",
+          "close_as_traded_the_day_before": 46.56,
+          "the_series_step": 1.0030408122178458,
+          "once_at_the_keys_own_close": 1.0009889495635722,
+          "rounding_allows": 0.0005665275640460316,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.173537218522593
+        },
+        "2020-03-13": {
+          "rates_under_the_symbol": [
+            0.048
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2020-03-12",
+          "close_as_traded_the_day_before": 29.52,
+          "the_series_step": 1.0040193063070335,
+          "once_at_the_keys_own_close": 1.001628664495114,
+          "rounding_allows": 0.0008267057048727089,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 11.99035928622893
+        },
+        "2020-04-14": {
+          "rates_under_the_symbol": [
+            0.048
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2020-04-13",
+          "close_as_traded_the_day_before": 36.0,
+          "the_series_step": 1.0035209573807018,
+          "once_at_the_keys_own_close": 1.0013351134846462,
+          "rounding_allows": 0.0007218320068238579,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 13.680655783647316
+        },
+        "2020-05-14": {
+          "rates_under_the_symbol": [
+            0.048
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2020-05-13",
+          "close_as_traded_the_day_before": 32.49,
+          "the_series_step": 1.0039984741211678,
+          "once_at_the_keys_own_close": 1.001479563528759,
+          "rounding_allows": 0.0007981009059535173,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 12.052579383392427
+        },
+        "2020-06-12": {
+          "rates_under_the_symbol": [
+            0.05
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2020-06-11",
+          "close_as_traded_the_day_before": 37.68,
+          "the_series_step": 1.0037742501160956,
+          "once_at_the_keys_own_close": 1.0013287270794577,
+          "rounding_allows": 0.0006792342988482043,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 13.297664691529473
+        },
+        "2020-07-14": {
+          "rates_under_the_symbol": [
+            0.05
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2020-07-13",
+          "close_as_traded_the_day_before": 38.86,
+          "the_series_step": 1.0036735850428669,
+          "once_at_the_keys_own_close": 1.0012883277505797,
+          "rounding_allows": 0.0006628192672901673,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 13.660682593856459
+        },
+        "2020-08-13": {
+          "rates_under_the_symbol": [
+            0.05
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2020-08-12",
+          "close_as_traded_the_day_before": 37.98,
+          "the_series_step": 1.003264584326816,
+          "once_at_the_keys_own_close": 1.0013182177695754,
+          "rounding_allows": 0.0006804724741464724,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.365885575168038
+        },
+        "2020-09-14": {
+          "rates_under_the_symbol": [
+            0.05
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2020-09-11",
+          "close_as_traded_the_day_before": 36.0,
+          "the_series_step": 1.0037115136824464,
+          "once_at_the_keys_own_close": 1.0013908205841446,
+          "rounding_allows": 0.0007100851143314037,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 13.521592530151482
+        },
+        "2020-10-14": {
+          "rates_under_the_symbol": [
+            0.0565
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2020-10-13",
+          "close_as_traded_the_day_before": 36.88,
+          "the_series_step": 1.0041077625116979,
+          "once_at_the_keys_own_close": 1.0015343462734394,
+          "rounding_allows": 0.0006938997593193294,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 13.810946572581283
+        },
+        "2020-11-13": {
+          "rates_under_the_symbol": [
+            0.0565
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2020-11-12",
+          "close_as_traded_the_day_before": 37.73,
+          "the_series_step": 1.0039794753673557,
+          "once_at_the_keys_own_close": 1.001499727925465,
+          "rounding_allows": 0.0006619339354535852,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.254351421189922
+        },
+        "2020-12-14": {
+          "rates_under_the_symbol": [
+            0.0565
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2020-12-11",
+          "close_as_traded_the_day_before": 40.24,
+          "the_series_step": 1.0037806677621453,
+          "once_at_the_keys_own_close": 1.0014060497467867,
+          "rounding_allows": 0.0006302370898931508,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.000949910600156
+        },
+        "2021-01-14": {
+          "rates_under_the_symbol": [
+            0.0565
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2021-01-13",
+          "close_as_traded_the_day_before": 46.32,
+          "the_series_step": 1.0039812547755484,
+          "once_at_the_keys_own_close": 1.0012212651442283,
+          "rounding_allows": 0.0005422055705302986,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.248005740101101
+        },
+        "2021-02-12": {
+          "rates_under_the_symbol": [
+            0.0565
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2021-02-11",
+          "close_as_traded_the_day_before": 42.13,
+          "the_series_step": 1.0036948511087531,
+          "once_at_the_keys_own_close": 1.0013428880411661,
+          "rounding_allows": 0.0005947510045964538,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.34804987224026
+        },
+        "2021-03-12": {
+          "rates_under_the_symbol": [
+            0.0565
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2021-03-11",
+          "close_as_traded_the_day_before": 45.73,
+          "the_series_step": 1.0038161499916773,
+          "once_at_the_keys_own_close": 1.0012370411726712,
+          "rounding_allows": 0.0005400618398835957,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.861997719749244
+        },
+        "2021-04-07": {
+          "rates_under_the_symbol": [
+            0.118166
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2021-04-06",
+          "close_as_traded_the_day_before": 47.78,
+          "the_series_step": 1.0074766601545164,
+          "once_at_the_keys_own_close": 1.0024792583516615,
+          "rounding_allows": 0.0005200158496435199,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.922816413142057
+        },
+        "2021-05-13": {
+          "rates_under_the_symbol": [
+            0.0565
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2021-05-12",
+          "close_as_traded_the_day_before": 51.03,
+          "the_series_step": 1.0040221934196376,
+          "once_at_the_keys_own_close": 1.0011084190805026,
+          "rounding_allows": 0.0004805692004002922,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.103561915060828
+        },
+        "2021-06-14": {
+          "rates_under_the_symbol": [
+            0.0565
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2021-06-11",
+          "close_as_traded_the_day_before": 50.41,
+          "the_series_step": 1.0039986156138148,
+          "once_at_the_keys_own_close": 1.001122066986406,
+          "rounding_allows": 0.0004922763117683015,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.186390306234655
+        },
+        "2021-07-14": {
+          "rates_under_the_symbol": [
+            0.0565
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2021-07-13",
+          "close_as_traded_the_day_before": 49.96,
+          "the_series_step": 1.0037258912916425,
+          "once_at_the_keys_own_close": 1.0011321851172763,
+          "rounding_allows": 0.0004952341800324915,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.220656862744255
+        },
+        "2021-08-13": {
+          "rates_under_the_symbol": [
+            0.0565
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2021-08-12",
+          "close_as_traded_the_day_before": 54.89,
+          "the_series_step": 1.0036504547985892,
+          "once_at_the_keys_own_close": 1.0010303920048875,
+          "rounding_allows": 0.0004490689471195723,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.5340235189425
+        },
+        "2021-09-14": {
+          "rates_under_the_symbol": [
+            0.0565
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2021-09-13",
+          "close_as_traded_the_day_before": 52.24,
+          "the_series_step": 1.003780902852969,
+          "once_at_the_keys_own_close": 1.001082717717286,
+          "rounding_allows": 0.00047139778555816764,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.000020687296685
+        },
+        "2021-10-14": {
+          "rates_under_the_symbol": [
+            0.0565
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2021-10-13",
+          "close_as_traded_the_day_before": 55.29,
+          "the_series_step": 1.003733853038537,
+          "once_at_the_keys_own_close": 1.001022929924774,
+          "rounding_allows": 0.00043474901264306114,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.188322119635355
+        },
+        "2021-11-12": {
+          "rates_under_the_symbol": [
+            0.0565
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2021-11-11",
+          "close_as_traded_the_day_before": 59.99,
+          "the_series_step": 1.0037025285730137,
+          "once_at_the_keys_own_close": 1.0009427115052516,
+          "rounding_allows": 0.0004026986966103527,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 15.31634172325034
+        },
+        "2021-12-16": {
+          "rates_under_the_symbol": [
+            0.05975
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2021-12-15",
+          "close_as_traded_the_day_before": 56.9,
+          "the_series_step": 1.0040172524578044,
+          "once_at_the_keys_own_close": 1.0010511917171372,
+          "rounding_allows": 0.0004184350289906387,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.933099541158054
+        },
+        "2022-01-13": {
+          "rates_under_the_symbol": [
+            0.0565
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2022-01-12",
+          "close_as_traded_the_day_before": 63.55,
+          "the_series_step": 1.003964663846785,
+          "once_at_the_keys_own_close": 1.0008898548670335,
+          "rounding_allows": 0.0003784000343357303,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 14.307392934042237
+        },
+        "2022-02-14": {
+          "rates_under_the_symbol": [
+            0.0565
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2022-02-11",
+          "close_as_traded_the_day_before": 62.33,
+          "the_series_step": 1.0042275563808356,
+          "once_at_the_keys_own_close": 1.0009072880117547,
+          "rounding_allows": 0.00038656113756017874,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 13.421194615576477
+        },
+        "2022-03-14": {
+          "rates_under_the_symbol": [
+            0.0465
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2022-03-11",
+          "close_as_traded_the_day_before": 50.0,
+          "the_series_step": 1.0038120657000225,
+          "once_at_the_keys_own_close": 1.0009308657051057,
+          "rounding_allows": 0.00047490351179098333,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 12.244610856202376
+        },
+        "2022-04-13": {
+          "rates_under_the_symbol": [
+            0.0465
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2022-04-12",
+          "close_as_traded_the_day_before": 47.65,
+          "the_series_step": 1.0037681592496688,
+          "once_at_the_keys_own_close": 1.0009768189313812,
+          "rounding_allows": 0.0004962835369633924,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 12.386742786736551
+        },
+        "2022-05-13": {
+          "rates_under_the_symbol": [
+            0.0465
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2022-05-12",
+          "close_as_traded_the_day_before": 42.81,
+          "the_series_step": 1.004247191298773,
+          "once_at_the_keys_own_close": 1.0010873759163774,
+          "rounding_allows": 0.0005483787353377551,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.994911957199562
+        },
+        "2022-06-14": {
+          "rates_under_the_symbol": [
+            0.0465
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2022-06-13",
+          "close_as_traded_the_day_before": 41.47,
+          "the_series_step": 1.0039797259245353,
+          "once_at_the_keys_own_close": 1.0011225512088548,
+          "rounding_allows": 0.0005750916507587429,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 11.73072169811348
+        },
+        "2022-07-14": {
+          "rates_under_the_symbol": [
+            0.0465
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2022-07-13",
+          "close_as_traded_the_day_before": 41.27,
+          "the_series_step": 1.0040858088963547,
+          "once_at_the_keys_own_close": 1.0011279973801352,
+          "rounding_allows": 0.000576215354680652,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 11.427355340906258
+        },
+        "2022-08-12": {
+          "rates_under_the_symbol": [
+            0.0465
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2022-08-11",
+          "close_as_traded_the_day_before": 44.37,
+          "the_series_step": 1.0040095138956135,
+          "once_at_the_keys_own_close": 1.0010491048766457,
+          "rounding_allows": 0.0005236019219515206,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 11.643915849056333
+        },
+        "2022-09-14": {
+          "rates_under_the_symbol": [
+            0.0465
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2022-09-13",
+          "close_as_traded_the_day_before": 44.11,
+          "the_series_step": 1.004342723784253,
+          "once_at_the_keys_own_close": 1.0010552951989742,
+          "rounding_allows": 0.0005308867906893459,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.754065645462372
+        },
+        "2022-10-13": {
+          "rates_under_the_symbol": [
+            0.0375
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2022-10-12",
+          "close_as_traded_the_day_before": 37.29,
+          "the_series_step": 1.0038868835126087,
+          "once_at_the_keys_own_close": 1.001006643849406,
+          "rounding_allows": 0.0006084766990013163,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 9.685332223001748
+        },
+        "2022-11-14": {
+          "rates_under_the_symbol": [
+            0.0375
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2022-11-11",
+          "close_as_traded_the_day_before": 44.52,
+          "the_series_step": 1.0038109527300698,
+          "once_at_the_keys_own_close": 1.0008430281571405,
+          "rounding_allows": 0.0005242844381570502,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 9.8775590760707
+        },
+        "2022-12-15": {
+          "rates_under_the_symbol": [
+            0.0375
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2022-12-14",
+          "close_as_traded_the_day_before": 44.94,
+          "the_series_step": 1.0037120740868886,
+          "once_at_the_keys_own_close": 1.0008351428094204,
+          "rounding_allows": 0.000516815830254387,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.13966906296515
+        },
+        "2023-01-12": {
+          "rates_under_the_symbol": [
+            0.0375
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2023-01-11",
+          "close_as_traded_the_day_before": 48.18,
+          "the_series_step": 1.0033886863656316,
+          "once_at_the_keys_own_close": 1.0007789375292102,
+          "rounding_allows": 0.0004773949969005442,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 11.103735099337868
+        },
+        "2023-02-14": {
+          "rates_under_the_symbol": [
+            0.0375
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2023-02-13",
+          "close_as_traded_the_day_before": 51.92,
+          "the_series_step": 1.0033142259975394,
+          "once_at_the_keys_own_close": 1.0007227870669302,
+          "rounding_allows": 0.00044104176630016187,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 11.352359043360714
+        },
+        "2023-03-14": {
+          "rates_under_the_symbol": [
+            0.0305
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2023-03-13",
+          "close_as_traded_the_day_before": 44.12,
+          "the_series_step": 1.0029474365860478,
+          "once_at_the_keys_own_close": 1.0006917746855828,
+          "rounding_allows": 0.0005079159463994387,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.378474963864079
+        },
+        "2023-04-13": {
+          "rates_under_the_symbol": [
+            0.0305
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2023-04-12",
+          "close_as_traded_the_day_before": 45.83,
+          "the_series_step": 1.0027889033470947,
+          "once_at_the_keys_own_close": 1.000665946134783,
+          "rounding_allows": 0.0004949170955464966,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.96669828445214
+        },
+        "2023-05-12": {
+          "rates_under_the_symbol": [
+            0.0305
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2023-05-11",
+          "close_as_traded_the_day_before": 40.68,
+          "the_series_step": 1.0028103127875811,
+          "once_at_the_keys_own_close": 1.0007503167320633,
+          "rounding_allows": 0.0005598054036015899,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.883384467088637
+        },
+        "2023-06-14": {
+          "rates_under_the_symbol": [
+            0.0305
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2023-06-13",
+          "close_as_traded_the_day_before": 44.14,
+          "the_series_step": 1.0030304491744229,
+          "once_at_the_keys_own_close": 1.0006914610231357,
+          "rounding_allows": 0.0005114980115323046,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.09501461302219
+        },
+        "2023-07-13": {
+          "rates_under_the_symbol": [
+            0.0305
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2023-07-12",
+          "close_as_traded_the_day_before": 45.22,
+          "the_series_step": 1.003019919855973,
+          "once_at_the_keys_own_close": 1.0006749355491873,
+          "rounding_allows": 0.0004967957783492901,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.130105769230811
+        },
+        "2023-08-14": {
+          "rates_under_the_symbol": [
+            0.0305
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2023-08-11",
+          "close_as_traded_the_day_before": 46.01,
+          "the_series_step": 1.0032575221689244,
+          "once_at_the_keys_own_close": 1.0006633390967714,
+          "rounding_allows": 0.0004912055981993969,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 9.393444722513111
+        },
+        "2023-09-14": {
+          "rates_under_the_symbol": [
+            0.0305
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2023-09-13",
+          "close_as_traded_the_day_before": 45.27,
+          "the_series_step": 1.0031216596475763,
+          "once_at_the_keys_own_close": 1.0006741895909548,
+          "rounding_allows": 0.0004908835289434942,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 9.800943752149745
+        },
+        "2023-10-13": {
+          "rates_under_the_symbol": [
+            0.0305
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2023-10-12",
+          "close_as_traded_the_day_before": 41.25,
+          "the_series_step": 1.003197611257381,
+          "once_at_the_keys_own_close": 1.00073994104732,
+          "rounding_allows": 0.0005414501144693605,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 9.56887022233294
+        },
+        "2023-11-14": {
+          "rates_under_the_symbol": [
+            0.0305
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2023-11-13",
+          "close_as_traded_the_day_before": 45.4,
+          "the_series_step": 1.0033366328347526,
+          "once_at_the_keys_own_close": 1.0006722577943332,
+          "rounding_allows": 0.00048240543993586664,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 9.171451824944011
+        },
+        "2023-12-14": {
+          "rates_under_the_symbol": [
+            0.04311
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2023-12-13",
+          "close_as_traded_the_day_before": 50.95,
+          "the_series_step": 1.0041758915887162,
+          "once_at_the_keys_own_close": 1.0008468401821442,
+          "rounding_allows": 0.00043105853508481744,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.366653867012444
+        },
+        "2024-01-11": {
+          "rates_under_the_symbol": [
+            0.043
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2024-01-10",
+          "close_as_traded_the_day_before": 52.73,
+          "the_series_step": 1.0038946162657503,
+          "once_at_the_keys_own_close": 1.000816140603944,
+          "rounding_allows": 0.00041829604964573926,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 11.08388235294128
+        },
+        "2024-02-14": {
+          "rates_under_the_symbol": [
+            0.043
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2024-02-13",
+          "close_as_traded_the_day_before": 53.89,
+          "the_series_step": 1.0040714416301186,
+          "once_at_the_keys_own_close": 1.000798558879789,
+          "rounding_allows": 0.0004044475490294471,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.60436963426071
+        },
+        "2024-03-14": {
+          "rates_under_the_symbol": [
+            0.043
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2024-03-13",
+          "close_as_traded_the_day_before": 55.28,
+          "the_series_step": 1.004106020410602,
+          "once_at_the_keys_own_close": 1.0007784637109185,
+          "rounding_allows": 0.0003985689321999745,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.515427240977742
+        },
+        "2024-04-12": {
+          "rates_under_the_symbol": [
+            0.043
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2024-04-11",
+          "close_as_traded_the_day_before": 55.37,
+          "the_series_step": 1.0040920883029583,
+          "once_at_the_keys_own_close": 1.0007771973900628,
+          "rounding_allows": 0.0003951693814992283,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.55108213716076
+        },
+        "2024-05-14": {
+          "rates_under_the_symbol": [
+            0.043
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2024-05-13",
+          "close_as_traded_the_day_before": 57.85,
+          "the_series_step": 1.0040722166812603,
+          "once_at_the_keys_own_close": 1.000743854550487,
+          "rounding_allows": 0.00037323438063649797,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.602359524722408
+        },
+        "2024-06-14": {
+          "rates_under_the_symbol": [
+            0.043
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2024-06-13",
+          "close_as_traded_the_day_before": 58.5,
+          "the_series_step": 1.0038516407193825,
+          "once_at_the_keys_own_close": 1.0007355834202918,
+          "rounding_allows": 0.00037140851793576485,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 11.207073477469633
+        },
+        "2024-07-15": {
+          "rates_under_the_symbol": [
+            0.043
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2024-07-12",
+          "close_as_traded_the_day_before": 64.69,
+          "the_series_step": 1.0039193485766713,
+          "once_at_the_keys_own_close": 1.0006651507417206,
+          "rounding_allows": 0.000331178393746086,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 11.014210944579848
+        },
+        "2024-08-15": {
+          "rates_under_the_symbol": [
+            0.043
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2024-08-14",
+          "close_as_traded_the_day_before": 64.11,
+          "the_series_step": 1.0041062525087288,
+          "once_at_the_keys_own_close": 1.000671172366429,
+          "rounding_allows": 0.00033249247551407943,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.514835306911678
+        },
+        "2024-09-16": {
+          "rates_under_the_symbol": [
+            0.043
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2024-09-13",
+          "close_as_traded_the_day_before": 68.7,
+          "the_series_step": 1.0038897622417968,
+          "once_at_the_keys_own_close": 1.0006263017609276,
+          "rounding_allows": 0.0003076706443014531,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 11.097660240656861
+        },
+        "2024-10-15": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2024-10-14",
+          "close_as_traded_the_day_before": 76.51,
+          "the_series_step": 1.0047192100768367,
+          "once_at_the_keys_own_close": 1.0006670241567377,
+          "rounding_allows": 0.0002797625463470301,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.857893350716232
+        },
+        "2024-11-15": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2024-11-14",
+          "close_as_traded_the_day_before": 77.57,
+          "the_series_step": 1.0049104601411616,
+          "once_at_the_keys_own_close": 1.0006579032237257,
+          "rounding_allows": 0.0002725887454994813,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.436992052454686
+        },
+        "2024-12-16": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2024-12-13",
+          "close_as_traded_the_day_before": 78.83,
+          "the_series_step": 1.0047804517925698,
+          "once_at_the_keys_own_close": 1.0006473806471268,
+          "rounding_allows": 0.0002683602450161919,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.719447714349615
+        },
+        "2025-01-15": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2025-01-14",
+          "close_as_traded_the_day_before": 75.94,
+          "the_series_step": 1.0049599054217395,
+          "once_at_the_keys_own_close": 1.0006720341551476,
+          "rounding_allows": 0.00026795999467715,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.33345413238423
+        },
+        "2025-02-14": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2025-02-13",
+          "close_as_traded_the_day_before": 86.88,
+          "the_series_step": 1.004914281427017,
+          "once_at_the_keys_own_close": 1.0005873613654424,
+          "rounding_allows": 0.00024059959177754985,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.428916030534772
+        },
+        "2025-03-14": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2025-03-13",
+          "close_as_traded_the_day_before": 79.66,
+          "the_series_step": 1.0049525420067373,
+          "once_at_the_keys_own_close": 1.0006406310844251,
+          "rounding_allows": 0.0002598030178036749,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.348742034417937
+        },
+        "2025-04-15": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2025-04-14",
+          "close_as_traded_the_day_before": 77.52,
+          "the_series_step": 1.0053638224190042,
+          "once_at_the_keys_own_close": 1.000658327847268,
+          "rounding_allows": 0.00026927323995405423,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 9.559144754998844
+        },
+        "2025-05-15": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2025-05-14",
+          "close_as_traded_the_day_before": 87.94,
+          "the_series_step": 1.0051864791974607,
+          "once_at_the_keys_own_close": 1.000580277395351,
+          "rounding_allows": 0.00023442321960952866,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 9.884260302088704
+        },
+        "2025-06-13": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2025-06-12",
+          "close_as_traded_the_day_before": 89.71,
+          "the_series_step": 1.0052447143661691,
+          "once_at_the_keys_own_close": 1.000568821869528,
+          "rounding_allows": 0.00023249258715693743,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 9.775075791233567
+        },
+        "2025-07-15": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2025-07-14",
+          "close_as_traded_the_day_before": 95.25,
+          "the_series_step": 1.0053309569834683,
+          "once_at_the_keys_own_close": 1.0005357199130243,
+          "rounding_allows": 0.00021712583345719294,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 9.617762620323957
+        },
+        "2025-08-15": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2025-08-14",
+          "close_as_traded_the_day_before": 103.35,
+          "the_series_step": 1.0052398781822256,
+          "once_at_the_keys_own_close": 1.0004937124270323,
+          "rounding_allows": 0.00020123021769538897,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 9.78405069820114
+        },
+        "2025-09-15": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2025-09-12",
+          "close_as_traded_the_day_before": 106.48,
+          "the_series_step": 1.0050164710402296,
+          "once_at_the_keys_own_close": 1.0004791927012375,
+          "rounding_allows": 0.00019261416127416082,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.217509402926005
+        },
+        "2025-10-15": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2025-10-14",
+          "close_as_traded_the_day_before": 107.11,
+          "the_series_step": 1.005029672508513,
+          "once_at_the_keys_own_close": 1.0004763728411437,
+          "rounding_allows": 0.00018934281068820423,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.190825190144867
+        },
+        "2025-11-14": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2025-11-13",
+          "close_as_traded_the_day_before": 111.04,
+          "the_series_step": 1.0050687907313542,
+          "once_at_the_keys_own_close": 1.0004595049959906,
+          "rounding_allows": 0.00018371762665318696,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.112571428571139
+        },
+        "2025-12-22": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2025-12-19",
+          "close_as_traded_the_day_before": 115.84,
+          "the_series_step": 1.0050563126880987,
+          "once_at_the_keys_own_close": 1.0004404563473215,
+          "rounding_allows": 0.00017415294946864312,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.137401523395035
+        },
+        "2026-01-20": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2026-01-16",
+          "close_as_traded_the_day_before": 121.33,
+          "the_series_step": 1.004960638936776,
+          "once_at_the_keys_own_close": 1.000420517979205,
+          "rounding_allows": 0.00016730506503734148,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.331933696244008
+        },
+        "2026-02-06": {
+          "rates_under_the_symbol": [
+            0.051
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2026-02-05",
+          "close_as_traded_the_day_before": 120.51,
+          "the_series_step": 1.0049521571260702,
+          "once_at_the_keys_own_close": 1.0004233805693223,
+          "rounding_allows": 0.00016463763910596848,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 10.349542372881189
+        },
+        "2026-07-27": {
+          "rates_under_the_symbol": [
+            0.63
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2026-07-24",
+          "close_as_traded_the_day_before": 158.91,
+          "the_series_step": 1.0040299925017417,
+          "once_at_the_keys_own_close": 1.0039802880970432,
+          "rounding_allows": 0.00012671284341781689,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 156.95783428944634
+        },
+        "2026-10-26": {
+          "rates_under_the_symbol": [
+            0.63
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2026-10-23",
+          "close_as_traded_the_day_before": 145.27,
+          "the_series_step": 1.0043556415929205,
+          "once_at_the_keys_own_close": 1.0043556415929202,
+          "rounding_allows": 0.00013693126688904664,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 145.2699999999976
+        }
+      }
+    },
+    {
+      "key": "COR",
+      "rows_under_the_symbol": 37,
+      "days_under_the_symbol": 37,
+      "days_not_read": 0,
+      "by_ruling": {
+        "the other company's": 22,
+        "the key's own": 15,
+        "not settled": 0
+      },
+      "the_other_companys": {
+        "first": "2016-03-29",
+        "last": "2021-12-01",
+        "smallest_step_pct": 0.6225247578437898,
+        "largest_step_pct": 1.2950711082025945,
+        "from_september_2021": 2
+      },
+      "the_keys_own": {
+        "first": "2016-12-28",
+        "last": "2026-11-13"
+      },
+      "in_order": false,
+      "not_settled_days": {},
+      "what_a_fix_would_touch": {
+        "sp500": {
+          "member_months_of_the_key": 132,
+          "by_hold": {
+            "21": {
+              "member_months": {
+                "discovery": 21,
+                "validation": 1,
+                "lockbox": 0
+              },
+              "holds": 22,
+              "too_high_by_pct_largest": 1.2950711082025945,
+              "too_high_by_pct_middle": 0.9696522453462308,
+              "holds_too_high_by_more_than_1_pct": 9
+            },
+            "63": {
+              "member_months": {
+                "discovery": 64,
+                "validation": 1,
+                "lockbox": 0
+              },
+              "holds": 65,
+              "too_high_by_pct_largest": 1.6475533996735514,
+              "too_high_by_pct_middle": 0.9800702890643942,
+              "holds_too_high_by_more_than_1_pct": 28
+            },
+            "126": {
+              "member_months": {
+                "discovery": 67,
+                "validation": 1,
+                "lockbox": 0
+              },
+              "holds": 68,
+              "too_high_by_pct_largest": 2.357530394352758,
+              "too_high_by_pct_middle": 1.934996285433166,
+              "holds_too_high_by_more_than_1_pct": 60
+            },
+            "252": {
+              "member_months": {
+                "discovery": 70,
+                "validation": 1,
+                "lockbox": 0
+              },
+              "holds": 71,
+              "too_high_by_pct_largest": 4.690176336708363,
+              "too_high_by_pct_middle": 3.91992749662895,
+              "holds_too_high_by_more_than_1_pct": 69
+            }
+          }
+        },
+        "sp400": {
+          "member_months_of_the_key": 52,
+          "by_hold": {
+            "21": {
+              "member_months": {
+                "discovery": 17,
+                "validation": 1,
+                "lockbox": 0
+              },
+              "holds": 18,
+              "too_high_by_pct_largest": 1.2950711082025945,
+              "too_high_by_pct_middle": 1.0028576165968306,
+              "holds_too_high_by_more_than_1_pct": 9
+            },
+            "63": {
+              "member_months": {
+                "discovery": 50,
+                "validation": 1,
+                "lockbox": 0
+              },
+              "holds": 51,
+              "too_high_by_pct_largest": 1.6475533996735514,
+              "too_high_by_pct_middle": 1.0126035210579198,
+              "holds_too_high_by_more_than_1_pct": 28
+            },
+            "126": {
+              "member_months": {
+                "discovery": 50,
+                "validation": 1,
+                "lockbox": 0
+              },
+              "holds": 51,
+              "too_high_by_pct_largest": 2.357530394352758,
+              "too_high_by_pct_middle": 2.03295670205752,
+              "holds_too_high_by_more_than_1_pct": 49
+            },
+            "252": {
+              "member_months": {
+                "discovery": 50,
+                "validation": 1,
+                "lockbox": 0
+              },
+              "holds": 51,
+              "too_high_by_pct_largest": 4.690176336708363,
+              "too_high_by_pct_middle": 4.2415410792586705,
+              "holds_too_high_by_more_than_1_pct": 49
+            }
+          }
+        }
+      },
+      "rows_for_a_table": [],
+      "each_day": {
+        "2016-03-29": {
+          "rates_under_the_symbol": [
+            0.53
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2016-03-28",
+          "close_as_traded_the_day_before": 86.48,
+          "the_series_step": 1.0079298401793175,
+          "once_at_the_keys_own_close": 1.0061663757998838,
+          "rounding_allows": 0.0002832222726126189,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 67.36615155099096
+        },
+        "2016-06-28": {
+          "rates_under_the_symbol": [
+            0.53
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2016-06-27",
+          "close_as_traded_the_day_before": 73.85,
+          "the_series_step": 1.006225247578438,
+          "once_at_the_keys_own_close": 1.007228587015821,
+          "rounding_allows": 0.0003260774717458374,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 85.66717620416215
+        },
+        "2016-09-28": {
+          "rates_under_the_symbol": [
+            0.53
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2016-09-27",
+          "close_as_traded_the_day_before": 83.25,
+          "the_series_step": 1.0069252245341778,
+          "once_at_the_keys_own_close": 1.006407156673114,
+          "rounding_allows": 0.00029044313163152055,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 77.0618145836735
+        },
+        "2016-12-28": {
+          "rates_under_the_symbol": [
+            0.8
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2016-12-27",
+          "close_as_traded_the_day_before": 78.82,
+          "the_series_step": 1.010304764226593,
+          "once_at_the_keys_own_close": 1.0102537810817738,
+          "rounding_allows": 0.0003052203071212057,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 78.43399359836654
+        },
+        "2017-03-29": {
+          "rates_under_the_symbol": [
+            0.8
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2017-03-28",
+          "close_as_traded_the_day_before": 87.5,
+          "the_series_step": 1.009128041534831,
+          "once_at_the_keys_own_close": 1.0092272202998847,
+          "rounding_allows": 0.0002689022886426966,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 88.44202013622994
+        },
+        "2017-06-28": {
+          "rates_under_the_symbol": [
+            0.9
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2017-06-27",
+          "close_as_traded_the_day_before": 95.53,
+          "the_series_step": 1.0084902262355322,
+          "once_at_the_keys_own_close": 1.009510725985417,
+          "rounding_allows": 0.0002461325522149854,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 106.90424241151942
+        },
+        "2017-09-28": {
+          "rates_under_the_symbol": [
+            0.9
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2017-09-27",
+          "close_as_traded_the_day_before": 82.43,
+          "the_series_step": 1.00828047087911,
+          "once_at_the_keys_own_close": 1.0110388813933522,
+          "rounding_allows": 0.0002869114326837661,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 109.58947106263349
+        },
+        "2017-12-28": {
+          "rates_under_the_symbol": [
+            0.98
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2017-12-27",
+          "close_as_traded_the_day_before": 92.6,
+          "the_series_step": 1.0085969070923364,
+          "once_at_the_keys_own_close": 1.0106963545077494,
+          "rounding_allows": 0.0002512559646660801,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 114.97448539738261
+        },
+        "2018-03-28": {
+          "rates_under_the_symbol": [
+            0.98
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2018-03-27",
+          "close_as_traded_the_day_before": 84.01,
+          "the_series_step": 1.009800702890644,
+          "once_at_the_keys_own_close": 1.0118029627845357,
+          "rounding_allows": 0.00027311899698628735,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 100.97282816087976
+        },
+        "2018-06-28": {
+          "rates_under_the_symbol": [
+            1.03
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2018-06-27",
+          "close_as_traded_the_day_before": 89.82,
+          "the_series_step": 1.009456578844075,
+          "once_at_the_keys_own_close": 1.0116004054510643,
+          "rounding_allows": 0.00026057835817375934,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 109.9488825031943
+        },
+        "2018-09-27": {
+          "rates_under_the_symbol": [
+            1.03
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2018-09-26",
+          "close_as_traded_the_day_before": 90.31,
+          "the_series_step": 1.0095923420162807,
+          "once_at_the_keys_own_close": 1.0115367383512546,
+          "rounding_allows": 0.0002505630777318039,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 108.40732226935096
+        },
+        "2018-12-28": {
+          "rates_under_the_symbol": [
+            1.1
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2018-12-27",
+          "close_as_traded_the_day_before": 73.53,
+          "the_series_step": 1.012950711082026,
+          "once_at_the_keys_own_close": 1.0151870771779647,
+          "rounding_allows": 0.00030559972661136736,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 86.03742104452226
+        },
+        "2019-03-28": {
+          "rates_under_the_symbol": [
+            1.1
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2019-03-27",
+          "close_as_traded_the_day_before": 76.5,
+          "the_series_step": 1.0104887560127704,
+          "once_at_the_keys_own_close": 1.0145888594164456,
+          "rounding_allows": 0.00028935481243829835,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 105.97420993115921
+        },
+        "2019-06-27": {
+          "rates_under_the_symbol": [
+            1.22
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2019-06-26",
+          "close_as_traded_the_day_before": 83.78,
+          "the_series_step": 1.0107520306778746,
+          "once_at_the_keys_own_close": 1.0147771317829457,
+          "rounding_allows": 0.00026142660484859036,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 114.68693815806394
+        },
+        "2019-09-27": {
+          "rates_under_the_symbol": [
+            1.22
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2019-09-26",
+          "close_as_traded_the_day_before": 82.0,
+          "the_series_step": 1.0101260352105792,
+          "once_at_the_keys_own_close": 1.0151027482050012,
+          "rounding_allows": 0.0002695498449272542,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 121.70150876716305
+        },
+        "2019-12-30": {
+          "rates_under_the_symbol": [
+            1.22
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2019-12-27",
+          "close_as_traded_the_day_before": 84.91,
+          "the_series_step": 1.0109358976180656,
+          "once_at_the_keys_own_close": 1.0145776078384514,
+          "rounding_allows": 0.00025844844342656835,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 112.77920095526696
+        },
+        "2020-03-30": {
+          "rates_under_the_symbol": [
+            1.22
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2020-03-27",
+          "close_as_traded_the_day_before": 81.78,
+          "the_series_step": 1.0111463565200203,
+          "once_at_the_keys_own_close": 1.0151439920556107,
+          "rounding_allows": 0.00025468056915462216,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 110.6728061980368
+        },
+        "2020-06-29": {
+          "rates_under_the_symbol": [
+            1.22
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2020-06-26",
+          "close_as_traded_the_day_before": 99.18,
+          "the_series_step": 1.010383697237715,
+          "once_at_the_keys_own_close": 1.0124540628828094,
+          "rounding_allows": 0.00021616614597970072,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 118.71186942477462
+        },
+        "2020-09-29": {
+          "rates_under_the_symbol": [
+            1.22
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2020-09-28",
+          "close_as_traded_the_day_before": 97.58,
+          "the_series_step": 1.010296197159324,
+          "once_at_the_keys_own_close": 1.0126608551266085,
+          "rounding_allows": 0.00021943524818234458,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 119.71034950687492
+        },
+        "2020-12-30": {
+          "rates_under_the_symbol": [
+            1.23
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2020-12-29",
+          "close_as_traded_the_day_before": 97.12,
+          "the_series_step": 1.0099311171213574,
+          "once_at_the_keys_own_close": 1.0128271978308478,
+          "rounding_allows": 0.00021740335423210078,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 125.08313605403167
+        },
+        "2021-03-30": {
+          "rates_under_the_symbol": [
+            1.23
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2021-03-29",
+          "close_as_traded_the_day_before": 119.05,
+          "the_series_step": 1.0101682419670879,
+          "once_at_the_keys_own_close": 1.0104396537090476,
+          "rounding_allows": 0.00017589627799732802,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 122.19486334424472
+        },
+        "2021-06-29": {
+          "rates_under_the_symbol": [
+            1.27
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2021-06-28",
+          "close_as_traded_the_day_before": 114.74,
+          "the_series_step": 1.0095400135046915,
+          "once_at_the_keys_own_close": 1.0111923856525953,
+          "rounding_allows": 0.00018147078773786093,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 134.39350127968365
+        },
+        "2021-09-29": {
+          "rates_under_the_symbol": [
+            1.27
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2021-09-28",
+          "close_as_traded_the_day_before": 121.29,
+          "the_series_step": 1.0089969039243973,
+          "once_at_the_keys_own_close": 1.0105815697383769,
+          "rounding_allows": 0.00016946786277561971,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 142.42967122379505
+        },
+        "2021-12-01": {
+          "rates_under_the_symbol": [
+            1.27
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2021-11-30",
+          "close_as_traded_the_day_before": 115.75,
+          "the_series_step": 1.0074119455106856,
+          "once_at_the_keys_own_close": 1.011093640810622,
+          "rounding_allows": 0.00017866883565656987,
+          "reads": "another size",
+          "ruled": "the other company's",
+          "the_price_the_step_implies": 172.6150265074223
+        },
+        "2023-11-10": {
+          "rates_under_the_symbol": [
+            0.51
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2023-11-09",
+          "close_as_traded_the_day_before": 196.82,
+          "the_series_step": 1.002599799274305,
+          "once_at_the_keys_own_close": 1.002597931842494,
+          "rounding_allows": 0.00010274243094311054,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 196.67899082962373
+        },
+        "2024-02-08": {
+          "rates_under_the_symbol": [
+            0.51
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2024-02-07",
+          "close_as_traded_the_day_before": 237.67,
+          "the_series_step": 1.0021492764015552,
+          "once_at_the_keys_own_close": 1.0021504469556417,
+          "rounding_allows": 8.649944257268966e-05,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 237.79916375343163
+        },
+        "2024-05-09": {
+          "rates_under_the_symbol": [
+            0.51
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2024-05-08",
+          "close_as_traded_the_day_before": 224.11,
+          "the_series_step": 1.0022793262267486,
+          "once_at_the_keys_own_close": 1.0022808586762075,
+          "rounding_allows": 9.019561076535898e-05,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 224.2603320125824
+        },
+        "2024-08-09": {
+          "rates_under_the_symbol": [
+            0.51
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2024-08-08",
+          "close_as_traded_the_day_before": 237.0,
+          "the_series_step": 1.002167566267422,
+          "once_at_the_keys_own_close": 1.0021565393885576,
+          "rounding_allows": 8.505375250925082e-05,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 235.79692417166163
+        },
+        "2024-11-15": {
+          "rates_under_the_symbol": [
+            0.55
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2024-11-14",
+          "close_as_traded_the_day_before": 243.41,
+          "the_series_step": 1.0022632067107642,
+          "once_at_the_keys_own_close": 1.002264679239068,
+          "rounding_allows": 8.340207129128807e-05,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 243.56801394636258
+        },
+        "2025-02-14": {
+          "rates_under_the_symbol": [
+            0.55
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2025-02-13",
+          "close_as_traded_the_day_before": 244.53,
+          "the_series_step": 1.0022634211189496,
+          "once_at_the_keys_own_close": 1.0022542831379622,
+          "rounding_allows": 8.270539790131861e-05,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 243.5449934615981
+        },
+        "2025-05-16": {
+          "rates_under_the_symbol": [
+            0.55
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2025-05-15",
+          "close_as_traded_the_day_before": 285.97,
+          "the_series_step": 1.0019065645891159,
+          "once_at_the_keys_own_close": 1.0019269847943382,
+          "rounding_allows": 6.985583730534538e-05,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 289.02698270482773
+        },
+        "2025-08-15": {
+          "rates_under_the_symbol": [
+            0.55
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2025-08-14",
+          "close_as_traded_the_day_before": 294.87,
+          "the_series_step": 1.0018888576159284,
+          "once_at_the_keys_own_close": 1.0018687143245448,
+          "rounding_allows": 6.842007947923347e-05,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 291.73129146524394
+        },
+        "2025-11-14": {
+          "rates_under_the_symbol": [
+            0.6
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2025-11-13",
+          "close_as_traded_the_day_before": 365.45,
+          "the_series_step": 1.0016368933589004,
+          "once_at_the_keys_own_close": 1.0016445114430588,
+          "rounding_allows": 5.5231671696434476e-05,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 367.1480079918396
+        },
+        "2026-02-13": {
+          "rates_under_the_symbol": [
+            0.6
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2026-02-12",
+          "close_as_traded_the_day_before": 351.06,
+          "the_series_step": 1.0017213143595551,
+          "once_at_the_keys_own_close": 1.0017120356103408,
+          "rounding_allows": 5.639608274033355e-05,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 349.1708445231639
+        },
+        "2026-05-15": {
+          "rates_under_the_symbol": [
+            0.6
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2026-05-14",
+          "close_as_traded_the_day_before": 261.11,
+          "the_series_step": 1.002339296128962,
+          "once_at_the_keys_own_close": 1.0023031745422442,
+          "rounding_allows": 7.729346472779827e-05,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 257.0874077170354
+        },
+        "2026-08-14": {
+          "rates_under_the_symbol": [
+            0.6
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2026-08-13",
+          "close_as_traded_the_day_before": 310.01,
+          "the_series_step": 1.001933630228246,
+          "once_at_the_keys_own_close": 1.00193917455803,
+          "rounding_allows": 6.421406033294e-05,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 310.89717638634147
+        },
+        "2026-11-13": {
+          "rates_under_the_symbol": [
+            0.66
+          ],
+          "sorted": "not the own company's",
+          "the_day_before": "2026-11-12",
+          "close_as_traded_the_day_before": 349.38,
+          "the_series_step": 1.001892635925671,
+          "once_at_the_keys_own_close": 1.001892635925671,
+          "rounding_allows": 5.650204193691947e-05,
+          "reads": "once",
+          "ruled": "the key's own",
+          "the_price_the_step_implies": 349.37999999999374
+        }
+      }
+    }
+  ]
+}

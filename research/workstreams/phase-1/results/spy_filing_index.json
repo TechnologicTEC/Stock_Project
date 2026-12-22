@@ -1,0 +1,81 @@
+{
+  "run": {
+    "repo_commit": "6157f8451667d6c60cbc23903130836861f64ad8",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "the fund's filing lists, saved; forms and days only; no document is read and nothing is decided here",
+  "fund": {
+    "cik": "0000884394",
+    "name": "SPDR S&P 500 ETF TRUST"
+  },
+  "sec_name": "SPDR S&P 500 ETF TRUST",
+  "stage": "index",
+  "calls_counted_beforehand": 1,
+  "sec_calls": {
+    "filing_indexes": 1,
+    "older_filing_lists": 0,
+    "filings": 0
+  },
+  "calls_made": 1,
+  "after": {
+    "index_saved": true,
+    "calls": 0,
+    "older_lists_named": 0,
+    "older_lists_not_saved": 0,
+    "filings_held": 277
+  },
+  "forms_filed_since_2016": {
+    "24F-2NT": {
+      "filings": 10,
+      "first": "2016-12-29",
+      "last": "2025-12-17"
+    },
+    "485BPOS": {
+      "filings": 11,
+      "first": "2016-01-20",
+      "last": "2026-01-26"
+    },
+    "497": {
+      "filings": 32,
+      "first": "2016-01-22",
+      "last": "2026-01-27"
+    },
+    "N-30D": {
+      "filings": 22,
+      "first": "2016-05-27",
+      "last": "2026-11-27"
+    },
+    "N-CEN": {
+      "filings": 8,
+      "first": "2019-03-14",
+      "last": "2026-03-13"
+    },
+    "NPORT-EX": {
+      "filings": 1,
+      "first": "2019-08-29",
+      "last": "2019-08-29"
+    },
+    "NPORT-P": {
+      "filings": 29,
+      "first": "2019-11-18",
+      "last": "2026-11-25"
+    },
+    "NSAR-U": {
+      "filings": 3,
+      "first": "2016-02-29",
+      "last": "2018-01-19"
+    },
+    "NT N-CEN": {
+      "filings": 1,
+      "first": "2019-02-05",
+      "last": "2019-02-05"
+    }
+  }
+}

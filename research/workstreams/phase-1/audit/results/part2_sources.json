@@ -1,0 +1,2356 @@
+{
+  "run": {
+    "repo_commit": "6fa4d7f2f098c240bc1918ad19f52bde00ae2604",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, written before it was run",
+  "what_this_is": "a count of what each row of each ruled table cites; it judges no value",
+  "tables": 35,
+  "rows_in_all": 1234,
+  "by_class_in_all": {
+    "empty": 0,
+    "filing": 557,
+    "saved record": 338,
+    "lab result": 214,
+    "ruling only": 24,
+    "prose only": 101
+  },
+  "by_table": [
+    {
+      "table": "aliases_2016_2021.csv",
+      "rows": 34,
+      "source_columns": [
+        "evidence"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 0,
+        "saved record": 32,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 2
+      },
+      "rows_not_citing_a_filing_or_record": [
+        {
+          "row": 5,
+          "key": "UA-C",
+          "class": "prose only"
+        },
+        {
+          "row": 18,
+          "key": "CZR",
+          "class": "prose only"
+        }
+      ]
+    },
+    {
+      "table": "berkshire_class_b_terms.csv",
+      "rows": 46,
+      "source_columns": [
+        "report",
+        "evidence"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 46,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "big_steps_read.csv",
+      "rows": 22,
+      "source_columns": [
+        "accession",
+        "says"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 22,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "bkh_nwe_numbers.csv",
+      "rows": 1,
+      "source_columns": [
+        "evidence"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 1,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "carried_on.csv",
+      "rows": 32,
+      "source_columns": [
+        "form",
+        "filed",
+        "accession",
+        "what_the_new_companys_filing_shows"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 32,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "dividends_at_the_filed_amount.csv",
+      "rows": 1,
+      "source_columns": [
+        "accession",
+        "says",
+        "why"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 1,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "dividends_listed_twice.csv",
+      "rows": 48,
+      "source_columns": [
+        "reads",
+        "why",
+        "carried"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 0,
+        "saved record": 0,
+        "lab result": 3,
+        "ruling only": 0,
+        "prose only": 45
+      },
+      "rows_not_citing_a_filing_or_record": [
+        {
+          "row": 1,
+          "key": "AAN",
+          "class": "prose only"
+        },
+        {
+          "row": 2,
+          "key": "AIV",
+          "class": "prose only"
+        },
+        {
+          "row": 3,
+          "key": "AIV",
+          "class": "prose only"
+        },
+        {
+          "row": 4,
+          "key": "AIV",
+          "class": "prose only"
+        },
+        {
+          "row": 5,
+          "key": "AIV",
+          "class": "prose only"
+        },
+        {
+          "row": 6,
+          "key": "APA",
+          "class": "prose only"
+        },
+        {
+          "row": 7,
+          "key": "APA",
+          "class": "prose only"
+        },
+        {
+          "row": 8,
+          "key": "BG",
+          "class": "prose only"
+        },
+        {
+          "row": 9,
+          "key": "BG",
+          "class": "prose only"
+        },
+        {
+          "row": 10,
+          "key": "CHRD",
+          "class": "prose only"
+        },
+        {
+          "row": 11,
+          "key": "F",
+          "class": "prose only"
+        },
+        {
+          "row": 12,
+          "key": "FRT",
+          "class": "prose only"
+        },
+        {
+          "row": 13,
+          "key": "FRT",
+          "class": "prose only"
+        },
+        {
+          "row": 14,
+          "key": "FRT",
+          "class": "prose only"
+        },
+        {
+          "row": 15,
+          "key": "FRT",
+          "class": "prose only"
+        },
+        {
+          "row": 16,
+          "key": "FRT",
+          "class": "prose only"
+        },
+        {
+          "row": 17,
+          "key": "GE",
+          "class": "prose only"
+        },
+        {
+          "row": 18,
+          "key": "LIN",
+          "class": "prose only"
+        },
+        {
+          "row": 19,
+          "key": "MRVL",
+          "class": "prose only"
+        },
+        {
+          "row": 20,
+          "key": "NBR",
+          "class": "prose only"
+        },
+        {
+          "row": 21,
+          "key": "NLY",
+          "class": "prose only"
+        },
+        {
+          "row": 22,
+          "key": "NLY",
+          "class": "prose only"
+        },
+        {
+          "row": 23,
+          "key": "NLY",
+          "class": "prose only"
+        },
+        {
+          "row": 24,
+          "key": "NLY",
+          "class": "prose only"
+        },
+        {
+          "row": 25,
+          "key": "NLY",
+          "class": "prose only"
+        },
+        {
+          "row": 26,
+          "key": "NLY",
+          "class": "prose only"
+        },
+        {
+          "row": 27,
+          "key": "SLG",
+          "class": "prose only"
+        },
+        {
+          "row": 28,
+          "key": "SLG",
+          "class": "prose only"
+        },
+        {
+          "row": 29,
+          "key": "SLG",
+          "class": "prose only"
+        },
+        {
+          "row": 30,
+          "key": "SLG",
+          "class": "prose only"
+        },
+        {
+          "row": 31,
+          "key": "SLG",
+          "class": "prose only"
+        },
+        {
+          "row": 32,
+          "key": "SLG",
+          "class": "prose only"
+        },
+        {
+          "row": 33,
+          "key": "SLG",
+          "class": "prose only"
+        },
+        {
+          "row": 34,
+          "key": "SLG",
+          "class": "prose only"
+        },
+        {
+          "row": 35,
+          "key": "SLG",
+          "class": "prose only"
+        },
+        {
+          "row": 36,
+          "key": "SLG",
+          "class": "prose only"
+        },
+        {
+          "row": 37,
+          "key": "SLG",
+          "class": "prose only"
+        },
+        {
+          "row": 38,
+          "key": "SLG",
+          "class": "prose only"
+        },
+        {
+          "row": 39,
+          "key": "SLG",
+          "class": "prose only"
+        },
+        {
+          "row": 40,
+          "key": "SLG",
+          "class": "prose only"
+        },
+        {
+          "row": 41,
+          "key": "STX",
+          "class": "prose only"
+        },
+        {
+          "row": 42,
+          "key": "TDG",
+          "class": "prose only"
+        },
+        {
+          "row": 43,
+          "key": "TPL",
+          "class": "prose only"
+        },
+        {
+          "row": 44,
+          "key": "UFPI",
+          "class": "prose only"
+        },
+        {
+          "row": 45,
+          "key": "XEL",
+          "class": "prose only"
+        },
+        {
+          "row": 46,
+          "key": "DHC",
+          "class": "lab result"
+        },
+        {
+          "row": 47,
+          "key": "DHC",
+          "class": "lab result"
+        },
+        {
+          "row": 48,
+          "key": "SVC",
+          "class": "lab result"
+        }
+      ]
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "rows": 196,
+      "source_columns": [
+        "why"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 0,
+        "saved record": 17,
+        "lab result": 179,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": [
+        {
+          "row": 1,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 2,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 3,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 4,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 5,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 6,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 7,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 8,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 9,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 10,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 11,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 12,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 13,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 14,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 15,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 16,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 17,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 18,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 19,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 20,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 21,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 22,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 23,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 24,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 25,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 26,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 27,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 28,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 29,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 30,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 31,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 32,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 33,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 34,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 35,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 36,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 37,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 38,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 39,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 40,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 41,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 42,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 43,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 44,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 45,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 46,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 47,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 48,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 49,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 50,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 51,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 52,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 53,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 54,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 55,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 56,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 57,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 58,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 59,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 60,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 61,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 62,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 63,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 64,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 65,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 66,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 67,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 68,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 69,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 70,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 71,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 72,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 73,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 74,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 75,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 76,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 77,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 78,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 79,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 80,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 81,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 82,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 83,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 84,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 85,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 86,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 87,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 88,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 89,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 90,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 91,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 92,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 93,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 94,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 95,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 96,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 97,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 98,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 99,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 100,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 101,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 102,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 103,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 104,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 105,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 106,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 107,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 108,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 109,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 110,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 111,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 112,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 113,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 114,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 115,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 116,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 117,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 118,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 119,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 120,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 121,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 122,
+          "key": "BNY",
+          "class": "lab result"
+        },
+        {
+          "row": 123,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 124,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 125,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 126,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 127,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 128,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 129,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 130,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 131,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 132,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 133,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 134,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 135,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 136,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 137,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 138,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 139,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 140,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 141,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 142,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 143,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 144,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 145,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 146,
+          "key": "COR",
+          "class": "lab result"
+        },
+        {
+          "row": 147,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 148,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 149,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 150,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 151,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 152,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 153,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 154,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 155,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 156,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 157,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 158,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 159,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 160,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 161,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 162,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 163,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 164,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 165,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 166,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 167,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 168,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 169,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 170,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 171,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 172,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 173,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 174,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 175,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 176,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 177,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 178,
+          "key": "DOC",
+          "class": "lab result"
+        },
+        {
+          "row": 179,
+          "key": "DOC",
+          "class": "lab result"
+        }
+      ]
+    },
+    {
+      "table": "earlier_numbers.csv",
+      "rows": 24,
+      "source_columns": [
+        "how",
+        "evidence"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 24,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "extra_changes_2016_2021.csv",
+      "rows": 6,
+      "source_columns": [
+        "reason",
+        "evidence"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 0,
+        "saved record": 6,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "identity_filed_prices.csv",
+      "rows": 20,
+      "source_columns": [
+        "form",
+        "filed",
+        "accession",
+        "what_the_filing_says"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 20,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "identity_same_shares.csv",
+      "rows": 3,
+      "source_columns": [
+        "form",
+        "filed",
+        "accession",
+        "what_the_filing_shows"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 3,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "new_members.csv",
+      "rows": 264,
+      "source_columns": [
+        "evidence"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 17,
+        "saved record": 244,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 3
+      },
+      "rows_not_citing_a_filing_or_record": [
+        {
+          "row": 45,
+          "key": "CHFC",
+          "class": "prose only"
+        },
+        {
+          "row": 76,
+          "key": "DLPH",
+          "class": "prose only"
+        },
+        {
+          "row": 227,
+          "key": "TFCFA",
+          "class": "prose only"
+        }
+      ]
+    },
+    {
+      "table": "no_return_months.csv",
+      "rows": 2,
+      "source_columns": [
+        "ruled_by",
+        "reason"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 1,
+        "saved record": 1,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "predecessors.csv",
+      "rows": 11,
+      "source_columns": [
+        "how",
+        "evidence"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 11,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "price_pieces.csv",
+      "rows": 47,
+      "source_columns": [
+        "link",
+        "evidence"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 13,
+        "saved record": 10,
+        "lab result": 2,
+        "ruling only": 0,
+        "prose only": 22
+      },
+      "rows_not_citing_a_filing_or_record": [
+        {
+          "row": 2,
+          "key": "BBWI",
+          "class": "prose only"
+        },
+        {
+          "row": 4,
+          "key": "SKYD",
+          "class": "prose only"
+        },
+        {
+          "row": 6,
+          "key": "CXT",
+          "class": "prose only"
+        },
+        {
+          "row": 8,
+          "key": "WLY",
+          "class": "prose only"
+        },
+        {
+          "row": 10,
+          "key": "VTRS",
+          "class": "prose only"
+        },
+        {
+          "row": 12,
+          "key": "PRG",
+          "class": "prose only"
+        },
+        {
+          "row": 14,
+          "key": "LIN",
+          "class": "prose only"
+        },
+        {
+          "row": 15,
+          "key": "APTV",
+          "class": "prose only"
+        },
+        {
+          "row": 16,
+          "key": "APTV",
+          "class": "prose only"
+        },
+        {
+          "row": 18,
+          "key": "JHG",
+          "class": "prose only"
+        },
+        {
+          "row": 19,
+          "key": "FTI",
+          "class": "prose only"
+        },
+        {
+          "row": 21,
+          "key": "TLN",
+          "class": "prose only"
+        },
+        {
+          "row": 23,
+          "key": "AA",
+          "class": "prose only"
+        },
+        {
+          "row": 24,
+          "key": "ASH",
+          "class": "prose only"
+        },
+        {
+          "row": 26,
+          "key": "XL",
+          "class": "prose only"
+        },
+        {
+          "row": 28,
+          "key": "DHC",
+          "class": "prose only"
+        },
+        {
+          "row": 30,
+          "key": "SVC",
+          "class": "prose only"
+        },
+        {
+          "row": 32,
+          "key": "SNDK",
+          "class": "prose only"
+        },
+        {
+          "row": 34,
+          "key": "UAA",
+          "class": "prose only"
+        },
+        {
+          "row": 36,
+          "key": "Q",
+          "class": "prose only"
+        },
+        {
+          "row": 37,
+          "key": "VAL",
+          "class": "lab result"
+        },
+        {
+          "row": 41,
+          "key": "BMS",
+          "class": "lab result"
+        },
+        {
+          "row": 42,
+          "key": "BMS",
+          "class": "prose only"
+        },
+        {
+          "row": 45,
+          "key": "AZPN",
+          "class": "prose only"
+        }
+      ]
+    },
+    {
+      "table": "price_requests_earlier.csv",
+      "rows": 26,
+      "source_columns": [
+        "evidence"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 5,
+        "saved record": 15,
+        "lab result": 1,
+        "ruling only": 0,
+        "prose only": 5
+      },
+      "rows_not_citing_a_filing_or_record": [
+        {
+          "row": 5,
+          "key": "VTRS",
+          "class": "prose only"
+        },
+        {
+          "row": 7,
+          "key": "LIN",
+          "class": "prose only"
+        },
+        {
+          "row": 9,
+          "key": "JHG",
+          "class": "prose only"
+        },
+        {
+          "row": 10,
+          "key": "FTI",
+          "class": "prose only"
+        },
+        {
+          "row": 13,
+          "key": "ASH",
+          "class": "prose only"
+        },
+        {
+          "row": 24,
+          "key": "BMS",
+          "class": "lab result"
+        }
+      ]
+    },
+    {
+      "table": "series_rulings.csv",
+      "rows": 20,
+      "source_columns": [
+        "reason",
+        "evidence"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 11,
+        "saved record": 9,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "settled_names.csv",
+      "rows": 23,
+      "source_columns": [
+        "candidate_found_by",
+        "evidence"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 17,
+        "saved record": 3,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 3
+      },
+      "rows_not_citing_a_filing_or_record": [
+        {
+          "row": 8,
+          "key": "CHFC",
+          "class": "prose only"
+        },
+        {
+          "row": 13,
+          "key": "DLPH",
+          "class": "prose only"
+        },
+        {
+          "row": 21,
+          "key": "TFCFA",
+          "class": "prose only"
+        }
+      ]
+    },
+    {
+      "table": "share_class_rulings.csv",
+      "rows": 106,
+      "source_columns": [
+        "report_read",
+        "evidence"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 106,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "spin_off_symbol_companies.csv",
+      "rows": 14,
+      "source_columns": [
+        "parent_accession",
+        "says"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 14,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "spin_off_terms.csv",
+      "rows": 17,
+      "source_columns": [
+        "rate_accession",
+        "says_rate",
+        "symbol_accession",
+        "says_symbol"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 17,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "spin_off_terms_as_is.csv",
+      "rows": 17,
+      "source_columns": [
+        "rate_accession",
+        "says_rate",
+        "symbol_accession",
+        "says_symbol"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 17,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "spin_off_terms_big_steps.csv",
+      "rows": 15,
+      "source_columns": [
+        "rate_accession",
+        "says_rate",
+        "symbol_accession",
+        "says_symbol"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 15,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "spin_off_terms_no_list.csv",
+      "rows": 2,
+      "source_columns": [
+        "rate_accession",
+        "says_rate",
+        "symbol_accession",
+        "says_symbol"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 2,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "spin_off_terms_not_a_first_bar.csv",
+      "rows": 6,
+      "source_columns": [
+        "rate_accession",
+        "says_rate",
+        "second_rate_accession",
+        "says_second_rate",
+        "symbol_accession",
+        "says_symbol",
+        "state"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 6,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "spin_off_terms_seven_new.csv",
+      "rows": 3,
+      "source_columns": [
+        "rate_accession",
+        "says_rate",
+        "symbol_accession",
+        "says_symbol"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 3,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "spin_off_terms_seven_trading.csv",
+      "rows": 5,
+      "source_columns": [
+        "rate_accession",
+        "says_rate",
+        "second_rate_accession",
+        "says_second_rate",
+        "says_one_distribution",
+        "symbol_accession",
+        "says_symbol",
+        "symbol_source"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 5,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "spin_offs_in_no_list.csv",
+      "rows": 26,
+      "source_columns": [
+        "why"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 1,
+        "saved record": 0,
+        "lab result": 25,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": [
+        {
+          "row": 1,
+          "key": "VAR",
+          "class": "lab result"
+        },
+        {
+          "row": 2,
+          "key": "DTE",
+          "class": "lab result"
+        },
+        {
+          "row": 4,
+          "key": "EHC",
+          "class": "lab result"
+        },
+        {
+          "row": 5,
+          "key": "XPO",
+          "class": "lab result"
+        },
+        {
+          "row": 6,
+          "key": "GE",
+          "class": "lab result"
+        },
+        {
+          "row": 7,
+          "key": "LH",
+          "class": "lab result"
+        },
+        {
+          "row": 8,
+          "key": "BWA",
+          "class": "lab result"
+        },
+        {
+          "row": 9,
+          "key": "ARMK",
+          "class": "lab result"
+        },
+        {
+          "row": 10,
+          "key": "WOR",
+          "class": "lab result"
+        },
+        {
+          "row": 11,
+          "key": "MMM",
+          "class": "lab result"
+        },
+        {
+          "row": 12,
+          "key": "GE",
+          "class": "lab result"
+        },
+        {
+          "row": 13,
+          "key": "J",
+          "class": "lab result"
+        },
+        {
+          "row": 14,
+          "key": "WDC",
+          "class": "lab result"
+        },
+        {
+          "row": 15,
+          "key": "FTV",
+          "class": "lab result"
+        },
+        {
+          "row": 16,
+          "key": "FDX",
+          "class": "lab result"
+        },
+        {
+          "row": 17,
+          "key": "MIDD",
+          "class": "lab result"
+        },
+        {
+          "row": 18,
+          "key": "CTVA",
+          "class": "lab result"
+        },
+        {
+          "row": 19,
+          "key": "GE",
+          "class": "lab result"
+        },
+        {
+          "row": 20,
+          "key": "BFH",
+          "class": "lab result"
+        },
+        {
+          "row": 21,
+          "key": "EXC",
+          "class": "lab result"
+        },
+        {
+          "row": 22,
+          "key": "POST",
+          "class": "lab result"
+        },
+        {
+          "row": 23,
+          "key": "T",
+          "class": "lab result"
+        },
+        {
+          "row": 24,
+          "key": "DHR",
+          "class": "lab result"
+        },
+        {
+          "row": 25,
+          "key": "FLEX",
+          "class": "lab result"
+        },
+        {
+          "row": 26,
+          "key": "BDX",
+          "class": "lab result"
+        }
+      ]
+    },
+    {
+      "table": "split_list_fixes.csv",
+      "rows": 48,
+      "source_columns": [
+        "why"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 0,
+        "saved record": 1,
+        "lab result": 3,
+        "ruling only": 24,
+        "prose only": 20
+      },
+      "rows_not_citing_a_filing_or_record": [
+        {
+          "row": 1,
+          "key": "CYH",
+          "class": "prose only"
+        },
+        {
+          "row": 2,
+          "key": "WRK",
+          "class": "prose only"
+        },
+        {
+          "row": 3,
+          "key": "EBS",
+          "class": "ruling only"
+        },
+        {
+          "row": 5,
+          "key": "CNX",
+          "class": "prose only"
+        },
+        {
+          "row": 6,
+          "key": "APTV",
+          "class": "prose only"
+        },
+        {
+          "row": 7,
+          "key": "SRC",
+          "class": "prose only"
+        },
+        {
+          "row": 8,
+          "key": "TRN",
+          "class": "prose only"
+        },
+        {
+          "row": 9,
+          "key": "EQT",
+          "class": "prose only"
+        },
+        {
+          "row": 10,
+          "key": "ARNC",
+          "class": "prose only"
+        },
+        {
+          "row": 11,
+          "key": "RTX",
+          "class": "prose only"
+        },
+        {
+          "row": 12,
+          "key": "FNF",
+          "class": "prose only"
+        },
+        {
+          "row": 13,
+          "key": "DHR",
+          "class": "ruling only"
+        },
+        {
+          "row": 14,
+          "key": "CAG",
+          "class": "ruling only"
+        },
+        {
+          "row": 15,
+          "key": "XRX",
+          "class": "ruling only"
+        },
+        {
+          "row": 16,
+          "key": "HPE",
+          "class": "ruling only"
+        },
+        {
+          "row": 17,
+          "key": "HPE",
+          "class": "ruling only"
+        },
+        {
+          "row": 18,
+          "key": "HSIC",
+          "class": "ruling only"
+        },
+        {
+          "row": 19,
+          "key": "DD",
+          "class": "ruling only"
+        },
+        {
+          "row": 20,
+          "key": "DWDP",
+          "class": "ruling only"
+        },
+        {
+          "row": 21,
+          "key": "DELL",
+          "class": "ruling only"
+        },
+        {
+          "row": 22,
+          "key": "CUZ",
+          "class": "ruling only"
+        },
+        {
+          "row": 23,
+          "key": "AIV",
+          "class": "ruling only"
+        },
+        {
+          "row": 24,
+          "key": "APD",
+          "class": "ruling only"
+        },
+        {
+          "row": 25,
+          "key": "DOC",
+          "class": "ruling only"
+        },
+        {
+          "row": 26,
+          "key": "VNO",
+          "class": "ruling only"
+        },
+        {
+          "row": 27,
+          "key": "MET",
+          "class": "ruling only"
+        },
+        {
+          "row": 28,
+          "key": "DOV",
+          "class": "ruling only"
+        },
+        {
+          "row": 29,
+          "key": "DXC",
+          "class": "ruling only"
+        },
+        {
+          "row": 30,
+          "key": "HON",
+          "class": "ruling only"
+        },
+        {
+          "row": 31,
+          "key": "HON",
+          "class": "ruling only"
+        },
+        {
+          "row": 32,
+          "key": "FMC",
+          "class": "ruling only"
+        },
+        {
+          "row": 33,
+          "key": "VFC",
+          "class": "ruling only"
+        },
+        {
+          "row": 34,
+          "key": "TT",
+          "class": "prose only"
+        },
+        {
+          "row": 35,
+          "key": "FTV",
+          "class": "ruling only"
+        },
+        {
+          "row": 36,
+          "key": "CMD",
+          "class": "prose only"
+        },
+        {
+          "row": 37,
+          "key": "RRD",
+          "class": "prose only"
+        },
+        {
+          "row": 38,
+          "key": "HLT",
+          "class": "prose only"
+        },
+        {
+          "row": 39,
+          "key": "DD",
+          "class": "prose only"
+        },
+        {
+          "row": 40,
+          "key": "CIVI",
+          "class": "ruling only"
+        },
+        {
+          "row": 41,
+          "key": "IR",
+          "class": "prose only"
+        },
+        {
+          "row": 42,
+          "key": "SIRI",
+          "class": "prose only"
+        },
+        {
+          "row": 43,
+          "key": "JCI",
+          "class": "prose only"
+        },
+        {
+          "row": 44,
+          "key": "SW",
+          "class": "prose only"
+        },
+        {
+          "row": 45,
+          "key": "SLGN",
+          "class": "prose only"
+        },
+        {
+          "row": 46,
+          "key": "GPN",
+          "class": "lab result"
+        },
+        {
+          "row": 47,
+          "key": "EW",
+          "class": "lab result"
+        },
+        {
+          "row": 48,
+          "key": "ROST",
+          "class": "lab result"
+        }
+      ]
+    },
+    {
+      "table": "split_list_rulings.csv",
+      "rows": 87,
+      "source_columns": [
+        "form",
+        "filed",
+        "accession",
+        "says",
+        "note"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 86,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 1
+      },
+      "rows_not_citing_a_filing_or_record": [
+        {
+          "row": 63,
+          "key": "SPWR",
+          "class": "prose only"
+        }
+      ]
+    },
+    {
+      "table": "spy_series_rulings.csv",
+      "rows": 3,
+      "source_columns": [
+        "cites"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 2,
+        "saved record": 0,
+        "lab result": 1,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": [
+        {
+          "row": 3,
+          "key": "2026-03-20",
+          "class": "lab result"
+        }
+      ]
+    },
+    {
+      "table": "spy_stated_totals.csv",
+      "rows": 13,
+      "source_columns": [
+        "form",
+        "filed",
+        "filing",
+        "row_label"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 13,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "unchecked_jump_rulings.csv",
+      "rows": 5,
+      "source_columns": [
+        "form",
+        "filed",
+        "accession",
+        "says",
+        "note"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 5,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    },
+    {
+      "table": "visa_as_converted.csv",
+      "rows": 41,
+      "source_columns": [
+        "report",
+        "evidence"
+      ],
+      "by_class": {
+        "empty": 0,
+        "filing": 41,
+        "saved record": 0,
+        "lab result": 0,
+        "ruling only": 0,
+        "prose only": 0
+      },
+      "rows_not_citing_a_filing_or_record": []
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+key,symbol,ex_day,rate,rows,the_series_step,reads,fix,why,carried,result_file
+AAN,AAN,2020-09-16,0.04,2,,cannot be settled,none,the scan could not read it: the ex-day is not one of the key's own traded days,,results/double_dividend_check.json
+AIV,AIV,2020-02-13,0.41,2,1.015292,cannot be settled,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: cannot be settled,,results/double_dividend_check.json
+AIV,AIV,2020-05-14,0.41,2,1.024307,cannot be settled,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: cannot be settled,,results/double_dividend_check.json
+AIV,AIV,2020-08-13,0.41,2,1.022328,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+AIV,AIV,2020-11-03,8.2,2,1.802522,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+APA,APA,2021-01-21,0.025,2,1.003156,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+APA,APA,2021-04-21,0.025,2,1.003484,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+BG,BG,2023-02-15,0.625,2,1.012594,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+BG,BG,2023-08-17,0.6625,2,1.012025,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+CHRD,CHRD,2023-11-13,1.25,2,1.015585,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+F,F,2025-02-18,0.15,2,1.032436,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+FRT,FRT,2020-12-31,1.06,2,1.025097,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+FRT,FRT,2021-03-15,1.06,2,1.019394,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+FRT,FRT,2021-06-21,1.06,2,1.018331,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+FRT,FRT,2021-09-21,1.07,2,1.018381,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+FRT,FRT,2021-12-31,1.07,2,1.015731,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+GE,GE,2021-06-25,0.01,2,1.001441,cannot be settled,none,too small to tell at 0.3%; by what rounding allows it reads: cannot be settled,,results/double_dividend_check.json
+LIN,LIN,2023-03-13,1.275,2,1.007502,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+MRVL,MRVL,2021-04-08,0.06,2,1.002445,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+NBR,NBR,2020-03-11,0.01,2,1.047120,cannot be settled,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: cannot be settled,,results/double_dividend_check.json
+NLY,NLY,2021-06-29,0.22,2,1.049857,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+NLY,NLY,2021-09-29,0.22,2,1.051689,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+NLY,NLY,2021-12-30,0.22,2,1.055733,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+NLY,NLY,2022-03-30,0.22,2,1.061714,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+NLY,NLY,2022-06-29,0.22,2,1.075100,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+NLY,NLY,2022-09-29,0.88,2,1.097155,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+SLG,SLG,2020-10-29,0.295,2,1.014085,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+SLG,SLG,2020-11-27,0.295,2,1.009793,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+SLG,SLG,2020-12-14,2.0,2,1.068758,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+SLG,SLG,2021-01-28,0.3033,2,1.009159,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+SLG,SLG,2021-02-25,0.3033,2,1.008487,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+SLG,SLG,2021-03-30,0.3033,2,1.008526,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+SLG,SLG,2021-04-29,0.3033,2,1.008146,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+SLG,SLG,2021-05-27,0.3033,2,1.007896,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+SLG,SLG,2021-06-29,0.3033,2,1.007426,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+SLG,SLG,2021-07-29,0.3033,2,1.008019,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+SLG,SLG,2021-08-30,0.3033,2,1.008636,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+SLG,SLG,2021-09-29,0.3033,2,1.008148,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+SLG,SLG,2021-10-28,0.3033,2,1.008674,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+SLG,SLG,2022-01-28,0.3108,2,1.008979,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+STX,STX,2021-05-11,0.67,2,1.015045,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+TDG,TDG,2025-09-02,90.0,2,1.142251,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+TPL,TPL,2020-12-10,10.0,2,1.029898,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+UFPI,UFPI,2020-05-29,0.125,2,1.005569,every row,take out once,too small to tell at 0.3%; by what rounding allows it reads: every row,,results/double_dividend_check.json
+XEL,XEL,2024-06-14,0.5475,2,1.020389,every row,take out once,the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row,,results/double_dividend_check.json
+DHC,DHC,2019-07-26,0.15,1,1.037045,twice,take out once,"added 11 Dec 2026 on Tane's word (every real dividend is taken out exactly once, whatever doubled it): the list holds it once and the series takes it out twice; by what rounding allows it reads: twice (results/dividends_carried_twice.json)",2,results/dividends_carried_twice.json
+DHC,DHC,2019-10-25,0.15,1,1.031089,twice,take out once,"added 11 Dec 2026 on Tane's word (every real dividend is taken out exactly once, whatever doubled it): the list holds it once and the series takes it out twice; by what rounding allows it reads: twice (results/dividends_carried_twice.json)",2,results/dividends_carried_twice.json
+SVC,SVC,2019-07-26,0.54,1,1.045147,not settled,take out once,"added on the night of 11 Dec 2026 BY Tane's ruling, not by the rule of 11 Dec (his words: 'If once fits clearly worse, fix it by my ruling (not by the rule)'): the list holds it once; the series' step is off ONCE by 2.2607% and off ONCE squared by 0.0554%, where rounding allows 0.0518%, so by the rule it reads: not settled (results/dividends_carried_twice.json)",2,results/dividends_carried_twice.json

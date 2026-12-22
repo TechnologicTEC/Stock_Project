@@ -1,0 +1,119 @@
+{
+  "what_this_is": "research.lab.returns.forward_return asked for five returns of one made-up name on made-up days, under the purpose new_feature: whether each is refused, and which two bars a return handed out was made from",
+  "rule": "this script's docstring, written before the run",
+  "working_copy_commit": "94a4944c4ebce795b67a28913008a43c9de31df1",
+  "run_at_nz": "2026-12-18 19:36:59",
+  "the_made_up_days": [
+    "2015-01-02",
+    "2025-12-31",
+    2869
+  ],
+  "the_2016_2021_lock_reads_recorded": true,
+  "a_freeze_is_recorded": false,
+  "cases": {
+    "A. a negative hold that reaches back before the first bar": {
+      "entry": "2023-06-01",
+      "hold_in_trading_days": -2088,
+      "purpose": "new_feature",
+      "the_holds_last_day_by_the_calendar": "2015-06-01",
+      "the_names_first_bar": "2016-01-04",
+      "the_names_last_bar": "2025-12-31",
+      "refused": false,
+      "return_pct": 5.648202463755969,
+      "why": "",
+      "last_trade": "2025-12-31",
+      "the_entrys_close": 119.33,
+      "the_exit_close_this_return_is_made_from": 126.07,
+      "the_bar_that_close_is": "2025-12-31",
+      "that_bar_is_in_the_lockbox_months": true,
+      "it_is_the_names_last_bar": true
+    },
+    "A, beside: the same under existing_score": {
+      "entry": "2023-06-01",
+      "hold_in_trading_days": -2088,
+      "purpose": "existing_score",
+      "the_holds_last_day_by_the_calendar": "2015-06-01",
+      "the_names_first_bar": "2016-01-04",
+      "the_names_last_bar": "2025-12-31",
+      "refused": false,
+      "return_pct": 5.648202463755969,
+      "why": "",
+      "last_trade": "2025-12-31",
+      "the_entrys_close": 119.33,
+      "the_exit_close_this_return_is_made_from": 126.07,
+      "the_bar_that_close_is": "2025-12-31",
+      "that_bar_is_in_the_lockbox_months": true,
+      "it_is_the_names_last_bar": true
+    },
+    "B. control: a hold of minus 21 days": {
+      "entry": "2023-06-01",
+      "hold_in_trading_days": -21,
+      "purpose": "new_feature",
+      "the_holds_last_day_by_the_calendar": "2023-05-03",
+      "the_names_first_bar": "2016-01-04",
+      "the_names_last_bar": "2025-12-31",
+      "refused": false,
+      "return_pct": -0.17598256934551193,
+      "why": "",
+      "last_trade": "2025-12-31",
+      "the_entrys_close": 119.33,
+      "the_exit_close_this_return_is_made_from": 119.12,
+      "the_bar_that_close_is": "2023-05-03",
+      "that_bar_is_in_the_lockbox_months": false,
+      "it_is_the_names_last_bar": false
+    },
+    "C. an entry before the first month, a hold that ends in September 2024": {
+      "entry": "2015-12-01",
+      "hold_in_trading_days": 2285,
+      "purpose": "new_feature",
+      "the_holds_last_day_by_the_calendar": "2024-09-03",
+      "the_names_first_bar": "2015-01-02",
+      "the_names_last_bar": "2025-12-31",
+      "refused": false,
+      "return_pct": 22.32099247826511,
+      "why": "",
+      "last_trade": "2025-12-31",
+      "the_entrys_close": 102.37,
+      "the_exit_close_this_return_is_made_from": 125.22,
+      "the_bar_that_close_is": "2024-09-03",
+      "that_bar_is_in_the_lockbox_months": true,
+      "it_is_the_names_last_bar": false
+    },
+    "C, beside: the same entry on bars that start on 4 January 2016": {
+      "entry": "2015-12-01",
+      "hold_in_trading_days": 2285,
+      "purpose": "new_feature",
+      "the_holds_last_day_by_the_calendar": "2024-09-03",
+      "the_names_first_bar": "2016-01-04",
+      "the_names_last_bar": "2025-12-31",
+      "refused": false,
+      "return_pct": null,
+      "why": "its first bar is after the entry day",
+      "last_trade": "2025-12-31"
+    },
+    "D. control: entered 1 May 2024, 252 days": {
+      "entry": "2024-05-01",
+      "hold_in_trading_days": 252,
+      "purpose": "new_feature",
+      "the_holds_last_day_by_the_calendar": "2025-04-18",
+      "the_names_first_bar": "2016-01-04",
+      "the_names_last_bar": "2025-12-31",
+      "refused": true,
+      "the_doors_words": "the hold entered 2024-05-01, 252 trading days, ends 2025-04-18 and crosses into lockbox. Under \"new_feature\" a return whose hold crosses into the next split is refused (the boundary rule, PROGRAM.md Section 6.3). Nothing is handed out."
+    },
+    "E. control: entered 3 June 2024, 21 days": {
+      "entry": "2024-06-03",
+      "hold_in_trading_days": 21,
+      "purpose": "new_feature",
+      "the_holds_last_day_by_the_calendar": "2024-07-02",
+      "the_names_first_bar": "2016-01-04",
+      "the_names_last_bar": "2025-12-31",
+      "refused": true,
+      "the_doors_words": "2024-06-03 is in the lockbox. No new feature's result is computed on lockbox dates until Phase 3, and then only in lockbox mode with Tane's approval."
+    }
+  },
+  "handed_a_new_feature_a_return_made_from_a_lockbox_bar": [
+    "A. a negative hold that reaches back before the first bar",
+    "C. an entry before the first month, a hold that ends in September 2024"
+  ]
+}

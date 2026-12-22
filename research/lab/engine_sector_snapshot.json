@@ -1,0 +1,165 @@
+{
+  "what": "engine.screener's sector classification as the lab found it. Compared with the live engine by research/lab/engine_pin.py.",
+  "made_on": "2026-12-04",
+  "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+  "sources": {
+    "profiles_today": 1051,
+    "blank_today": 9,
+    "profiles_past": 254,
+    "blank_past": 44
+  },
+  "default": "General",
+  "keywords": [
+    [
+      "Technology / Software",
+      [
+        "software",
+        "internet",
+        "semiconductor",
+        "technology",
+        "it services",
+        "computer",
+        "electronics"
+      ]
+    ],
+    [
+      "Biotech / Pharma",
+      [
+        "biotechnology",
+        "pharmaceutical",
+        "drug",
+        "life sciences"
+      ]
+    ],
+    [
+      "Banks / Financials",
+      [
+        "bank",
+        "insurance",
+        "financial services",
+        "asset management",
+        "capital markets",
+        "credit"
+      ]
+    ],
+    [
+      "Utilities",
+      [
+        "utilit"
+      ]
+    ],
+    [
+      "Energy",
+      [
+        "oil",
+        "gas",
+        "energy",
+        "coal"
+      ]
+    ],
+    [
+      "Real Estate / REITs",
+      [
+        "reit",
+        "real estate"
+      ]
+    ],
+    [
+      "Retail / Consumer",
+      [
+        "retail",
+        "apparel",
+        "restaurant",
+        "grocery",
+        "consumer",
+        "e-commerce",
+        "leisure",
+        "beverage",
+        "food"
+      ]
+    ],
+    [
+      "Industrials / Materials",
+      [
+        "industrial",
+        "machinery",
+        "aerospace",
+        "defense",
+        "construction",
+        "airlines",
+        "chemicals",
+        "materials",
+        "metals",
+        "mining",
+        "auto",
+        "transportation",
+        "marine"
+      ]
+    ],
+    [
+      "Telecom / Media",
+      [
+        "telecom",
+        "communication services",
+        "media",
+        "broadcasting",
+        "entertainment"
+      ]
+    ],
+    [
+      "Healthcare Services",
+      [
+        "health care",
+        "healthcare",
+        "hospital",
+        "medical"
+      ]
+    ]
+  ],
+  "industries": {
+    "Aerospace & Defense": "Industrials / Materials",
+    "Airlines": "Industrials / Materials",
+    "Auto Components": "Industrials / Materials",
+    "Automobiles": "Industrials / Materials",
+    "Banking": "Banks / Financials",
+    "Beverages": "Retail / Consumer",
+    "Biotechnology": "Technology / Software",
+    "Building": "General",
+    "Chemicals": "Industrials / Materials",
+    "Commercial Services & Supplies": "General",
+    "Communications": "General",
+    "Construction": "Industrials / Materials",
+    "Consumer products": "Retail / Consumer",
+    "Distributors": "General",
+    "Diversified Consumer Services": "Retail / Consumer",
+    "Electrical Equipment": "General",
+    "Energy": "Energy",
+    "Financial Services": "Banks / Financials",
+    "Food Products": "Retail / Consumer",
+    "Health Care": "Healthcare Services",
+    "Hotels, Restaurants & Leisure": "Retail / Consumer",
+    "Industrial Conglomerates": "Industrials / Materials",
+    "Insurance": "Banks / Financials",
+    "Leisure Products": "Retail / Consumer",
+    "Life Sciences Tools & Services": "Biotech / Pharma",
+    "Logistics & Transportation": "Industrials / Materials",
+    "Machinery": "Industrials / Materials",
+    "Marine": "Industrials / Materials",
+    "Media": "Telecom / Media",
+    "Metals & Mining": "Industrials / Materials",
+    "N/A": "General",
+    "Packaging": "General",
+    "Pharmaceuticals": "Biotech / Pharma",
+    "Professional Services": "General",
+    "Real Estate": "Real Estate / REITs",
+    "Retail": "Retail / Consumer",
+    "Road & Rail": "General",
+    "Semiconductors": "Technology / Software",
+    "Technology": "Technology / Software",
+    "Telecommunication": "Telecom / Media",
+    "Textiles, Apparel & Luxury Goods": "Retail / Consumer",
+    "Tobacco": "General",
+    "Trading Companies & Distributors": "General",
+    "Utilities": "Utilities"
+  }
+}

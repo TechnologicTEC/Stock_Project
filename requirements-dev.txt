@@ -1,3 +1,4 @@
 # Dev-only — not needed to run the app itself, only to run the test suite.
 # (Streamlit itself is a runtime dep in requirements.txt.)
 pytest>=8.0
+pytest-xdist>=3.9   # runs the tests in parallel (-n auto); the research hook uses it

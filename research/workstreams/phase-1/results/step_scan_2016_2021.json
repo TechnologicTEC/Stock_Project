@@ -1,0 +1,247 @@
+{
+  "run": {
+    "repo_commit": "dba69f5b913b049267c7f2716df0db27e21f5388",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "a scan of price levels (the adjusted close against the close as traded), day by day; no return, score or IC is computed; nothing is fixed and no cause is claimed",
+  "span": [
+    "2016-01-04",
+    "2021-08-31"
+  ],
+  "member_months": [
+    "2016-01",
+    "2021-08"
+  ],
+  "keys_that_are_members_in_the_span": 1184,
+  "scanned": {
+    "keys": 1176,
+    "stretches": 1201,
+    "days": 1496820
+  },
+  "the_series_steps_nothing_listed_days_by_size": {
+    "by under 1%": 942,
+    "by 1% to 10%": 174,
+    "by 10% or more": 7
+  },
+  "steps_of_10pct_or_more_with_nothing_listed": {
+    "days": 7,
+    "keys": 6,
+    "in_a_month_the_key_was_a_member": 6,
+    "keys_in_a_member_month": 5,
+    "each": [
+      {
+        "key": "VMRK",
+        "day": "2016-03-01",
+        "the_series_step": 1.120406,
+        "one_over_it": 0.892534,
+        "the_day_before": "2016-02-29",
+        "close_as_traded": [
+          74.49,
+          68.62
+        ],
+        "close_adjusted": [
+          42.97,
+          44.35
+        ],
+        "member_that_month": {
+          "sp500": true,
+          "sp400": false
+        },
+        "the_lists_hold_within_7_days": [],
+        "dividends_listed_under_the_symbol": 1,
+        "symbol": "VMRK"
+      },
+      {
+        "key": "GEN",
+        "day": "2016-03-04",
+        "the_series_step": 1.24204,
+        "one_over_it": 0.805127,
+        "the_day_before": "2016-03-03",
+        "close_as_traded": [
+          20.52,
+          16.62
+        ],
+        "close_adjusted": [
+          7.86,
+          7.907
+        ],
+        "member_that_month": {
+          "sp500": true,
+          "sp400": false
+        },
+        "the_lists_hold_within_7_days": [],
+        "dividends_listed_under_the_symbol": 16,
+        "symbol": "GEN"
+      },
+      {
+        "key": "VAR",
+        "day": "2017-01-30",
+        "the_series_step": 1.140216,
+        "one_over_it": 0.877027,
+        "the_day_before": "2017-01-27",
+        "close_as_traded": [
+          88.8,
+          77.68
+        ],
+        "close_adjusted": [
+          77.88,
+          77.68
+        ],
+        "member_that_month": {
+          "sp500": true,
+          "sp400": false
+        },
+        "the_lists_hold_within_7_days": [],
+        "dividends_listed_under_the_symbol": 0,
+        "symbol": "VAR"
+      },
+      {
+        "key": "YHOO",
+        "day": "2019-09-24",
+        "the_series_step": 3.668394,
+        "one_over_it": 0.272599,
+        "the_day_before": "2019-09-23",
+        "close_as_traded": [
+          70.8,
+          19.51
+        ],
+        "close_adjusted": [
+          19.3,
+          19.51
+        ],
+        "member_that_month": {
+          "sp500": false,
+          "sp400": false
+        },
+        "the_lists_hold_within_7_days": [],
+        "dividends_listed_under_the_symbol": 0,
+        "symbol": "YHOO"
+      },
+      {
+        "key": "GEN",
+        "day": "2020-02-03",
+        "the_series_step": 1.73082,
+        "one_over_it": 0.577761,
+        "the_day_before": "2020-01-31",
+        "close_as_traded": [
+          28.42,
+          17.15
+        ],
+        "close_adjusted": [
+          14.17,
+          14.8
+        ],
+        "member_that_month": {
+          "sp500": true,
+          "sp400": false
+        },
+        "the_lists_hold_within_7_days": [],
+        "dividends_listed_under_the_symbol": 16,
+        "symbol": "GEN"
+      },
+      {
+        "key": "FTI",
+        "day": "2021-02-16",
+        "the_series_step": 1.427898,
+        "one_over_it": 0.70033,
+        "the_day_before": "2021-02-12",
+        "close_as_traded": [
+          10.31,
+          8.09
+        ],
+        "close_adjusted": [
+          7.066,
+          7.917
+        ],
+        "member_that_month": {
+          "sp500": true,
+          "sp400": false
+        },
+        "the_lists_hold_within_7_days": [],
+        "dividends_listed_under_the_symbol": 23,
+        "symbol": "FTI"
+      },
+      {
+        "key": "DTE",
+        "day": "2021-07-01",
+        "the_series_step": 1.175237,
+        "one_over_it": 0.850892,
+        "the_day_before": "2021-06-30",
+        "close_as_traded": [
+          129.6,
+          111.88
+        ],
+        "close_adjusted": [
+          92.79,
+          94.14
+        ],
+        "member_that_month": {
+          "sp500": true,
+          "sp400": false
+        },
+        "the_lists_hold_within_7_days": [],
+        "dividends_listed_under_the_symbol": 43,
+        "symbol": "DTE"
+      }
+    ]
+  },
+  "both_step_and_the_sizes_differ_by_10pct_or_more": {
+    "days": 1,
+    "each": [
+      {
+        "key": "AIV",
+        "day": "2020-11-03",
+        "the_series_step": 1.802522,
+        "the_listed_step": 2.043257,
+        "listed": [
+          "a dividend"
+        ]
+      }
+    ]
+  },
+  "keys_with_no_bars_to_scan": {
+    "keys": 8,
+    "each": [
+      {
+        "key": "ACE",
+        "why": "no stretch with two traded days in the span"
+      },
+      {
+        "key": "DISCK",
+        "why": "no stretch with two traded days in the span"
+      },
+      {
+        "key": "FOX",
+        "why": "no stretch with two traded days in the span"
+      },
+      {
+        "key": "GOOG",
+        "why": "no stretch with two traded days in the span"
+      },
+      {
+        "key": "NWS",
+        "why": "no stretch with two traded days in the span"
+      },
+      {
+        "key": "TFCF",
+        "why": "no stretch with two traded days in the span"
+      },
+      {
+        "key": "TW",
+        "why": "no stretch with two traded days in the span"
+      },
+      {
+        "key": "UA",
+        "why": "no stretch with two traded days in the span"
+      }
+    ]
+  },
+  "said_with_it": "a dividend is matched by the key's symbol (ws-00/past_members.csv), as in the sort"
+}

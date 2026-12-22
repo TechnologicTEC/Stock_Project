@@ -1,0 +1,27 @@
+{
+  "source": "Alpaca daily bars as traded, read only, for the first closes of the companies handed out in 3 spin-offs of 2021-26 read further on 11 Dec 2026 (Tane, 12 Dec 2026), by research/workstreams/phase-1/seven_first_closes.py",
+  "pulled_at": "2026-12-11T23:00:11.554609+00:00",
+  "files": [
+    {
+      "file": "CEG.first.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 436,
+      "sha256": "a279e66a526219a2b466bdc3a731d6ac267108fd5070284a0488e228f29b10f9"
+    },
+    {
+      "file": "LYLT.first.json",
+      "rows": 10,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 576,
+      "sha256": "7899451c1a11f9a542afa7637b0d413a38ef4636fb1b9ed08f850e849d3d307f"
+    },
+    {
+      "file": "VLTO.first.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 437,
+      "sha256": "7c612ff100b9157fc4b2095929f7c861bf21a55f60f999111e114898da0c4516"
+    }
+  ]
+}

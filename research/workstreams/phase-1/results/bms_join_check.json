@@ -1,0 +1,30 @@
+{
+  "run": {
+    "repo_commit": "fb26232c0dbcd69140ea05a4743802254854c297",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "name": "BMS",
+  "rule": {
+    "tolerance": 0.05,
+    "factor_places": 4,
+    "logged_in": "research/LOG.md, commit fb26232"
+  },
+  "raw_close": {
+    "2019-05-14": 58.14,
+    "2019-05-15": 57.89
+  },
+  "change": -0.0043,
+  "within_tolerance": true,
+  "split_factor": {
+    "2019-05-14": 1.0,
+    "2019-05-15": 1.0
+  },
+  "same_split_factor": true,
+  "the_join_passes": true
+}

@@ -1,0 +1,460 @@
+{
+  "run": {
+    "repo_commit": "454bb66a969bd42bb0ce0bf832887e3dbcf78571",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "a count from days and two levels a day; no return, no score; nothing is fixed",
+  "events": 8,
+  "days_where_the_split_adjusted_file_carries_no_step": 8,
+  "momentum_months": {
+    "in_the_terms_table": {
+      "discovery": 13,
+      "validation": 58,
+      "lockbox": 19
+    },
+    "not_in_it": {
+      "discovery": 0,
+      "validation": 0,
+      "lockbox": 0
+    }
+  },
+  "holds_at_21_trading_days": {
+    "in_the_terms_table": {
+      "discovery": 1,
+      "validation": 6,
+      "lockbox": 1
+    },
+    "not_in_it": {
+      "discovery": 0,
+      "validation": 0,
+      "lockbox": 0
+    }
+  },
+  "each": [
+    {
+      "key": "GE",
+      "day": "2019-02-25",
+      "in_the_terms_table": true,
+      "the_step_the_fully_adjusted_file_carries": 1.0403669757389271,
+      "the_step_the_split_adjusted_file_carries": 1.0,
+      "a_cash_dividend_of_the_parent_with_that_ex_day": [],
+      "momentum_months": {
+        "discovery": 13,
+        "validation": 0,
+        "lockbox": 0
+      },
+      "momentum_months_by_index": {
+        "sp500": 13,
+        "sp400": 0
+      },
+      "holds": {
+        "21": {
+          "discovery": 1,
+          "validation": 0,
+          "lockbox": 0
+        },
+        "63": {
+          "discovery": 3,
+          "validation": 0,
+          "lockbox": 0
+        },
+        "126": {
+          "discovery": 6,
+          "validation": 0,
+          "lockbox": 0
+        },
+        "252": {
+          "discovery": 12,
+          "validation": 0,
+          "lockbox": 0
+        }
+      },
+      "the_momentum_months": [
+        "sp500 2019-03",
+        "sp500 2019-04",
+        "sp500 2019-05",
+        "sp500 2019-06",
+        "sp500 2019-07",
+        "sp500 2019-08",
+        "sp500 2019-09",
+        "sp500 2019-10",
+        "sp500 2019-11",
+        "sp500 2019-12",
+        "sp500 2020-01",
+        "sp500 2020-02",
+        "sp500 2020-03"
+      ]
+    },
+    {
+      "key": "BFH",
+      "day": "2021-11-08",
+      "in_the_terms_table": true,
+      "the_step_the_fully_adjusted_file_carries": 1.2269867011131939,
+      "the_step_the_split_adjusted_file_carries": 1.0,
+      "a_cash_dividend_of_the_parent_with_that_ex_day": [],
+      "momentum_months": {
+        "discovery": 0,
+        "validation": 12,
+        "lockbox": 0
+      },
+      "momentum_months_by_index": {
+        "sp500": 0,
+        "sp400": 12
+      },
+      "holds": {
+        "21": {
+          "discovery": 0,
+          "validation": 1,
+          "lockbox": 0
+        },
+        "63": {
+          "discovery": 2,
+          "validation": 1,
+          "lockbox": 0
+        },
+        "126": {
+          "discovery": 5,
+          "validation": 1,
+          "lockbox": 0
+        },
+        "252": {
+          "discovery": 11,
+          "validation": 1,
+          "lockbox": 0
+        }
+      },
+      "the_momentum_months": [
+        "sp400 2021-12",
+        "sp400 2022-01",
+        "sp400 2022-02",
+        "sp400 2022-03",
+        "sp400 2022-04",
+        "sp400 2022-05",
+        "sp400 2022-06",
+        "sp400 2022-07",
+        "sp400 2022-08",
+        "sp400 2022-09",
+        "sp400 2022-10",
+        "sp400 2022-11"
+      ]
+    },
+    {
+      "key": "EXC",
+      "day": "2022-02-02",
+      "in_the_terms_table": true,
+      "the_step_the_fully_adjusted_file_carries": 1.4052858953248606,
+      "the_step_the_split_adjusted_file_carries": 1.0,
+      "a_cash_dividend_of_the_parent_with_that_ex_day": [],
+      "momentum_months": {
+        "discovery": 0,
+        "validation": 13,
+        "lockbox": 0
+      },
+      "momentum_months_by_index": {
+        "sp500": 13,
+        "sp400": 0
+      },
+      "holds": {
+        "21": {
+          "discovery": 0,
+          "validation": 2,
+          "lockbox": 0
+        },
+        "63": {
+          "discovery": 0,
+          "validation": 3,
+          "lockbox": 0
+        },
+        "126": {
+          "discovery": 2,
+          "validation": 4,
+          "lockbox": 0
+        },
+        "252": {
+          "discovery": 8,
+          "validation": 4,
+          "lockbox": 0
+        }
+      },
+      "the_momentum_months": [
+        "sp500 2022-03",
+        "sp500 2022-04",
+        "sp500 2022-05",
+        "sp500 2022-06",
+        "sp500 2022-07",
+        "sp500 2022-08",
+        "sp500 2022-09",
+        "sp500 2022-10",
+        "sp500 2022-11",
+        "sp500 2022-12",
+        "sp500 2023-01",
+        "sp500 2023-02",
+        "sp500 2023-03"
+      ]
+    },
+    {
+      "key": "POST",
+      "day": "2022-03-11",
+      "in_the_terms_table": true,
+      "the_step_the_fully_adjusted_file_carries": 1.5545736434108526,
+      "the_step_the_split_adjusted_file_carries": 1.0,
+      "a_cash_dividend_of_the_parent_with_that_ex_day": [],
+      "momentum_months": {
+        "discovery": 0,
+        "validation": 13,
+        "lockbox": 0
+      },
+      "momentum_months_by_index": {
+        "sp500": 0,
+        "sp400": 13
+      },
+      "holds": {
+        "21": {
+          "discovery": 0,
+          "validation": 1,
+          "lockbox": 0
+        },
+        "63": {
+          "discovery": 0,
+          "validation": 3,
+          "lockbox": 0
+        },
+        "126": {
+          "discovery": 1,
+          "validation": 5,
+          "lockbox": 0
+        },
+        "252": {
+          "discovery": 7,
+          "validation": 5,
+          "lockbox": 0
+        }
+      },
+      "the_momentum_months": [
+        "sp400 2022-04",
+        "sp400 2022-05",
+        "sp400 2022-06",
+        "sp400 2022-07",
+        "sp400 2022-08",
+        "sp400 2022-09",
+        "sp400 2022-10",
+        "sp400 2022-11",
+        "sp400 2022-12",
+        "sp400 2023-01",
+        "sp400 2023-02",
+        "sp400 2023-03",
+        "sp400 2023-04"
+      ]
+    },
+    {
+      "key": "T",
+      "day": "2022-04-11",
+      "in_the_terms_table": true,
+      "the_step_the_fully_adjusted_file_carries": 1.3093682815406629,
+      "the_step_the_split_adjusted_file_carries": 1.0,
+      "a_cash_dividend_of_the_parent_with_that_ex_day": [],
+      "momentum_months": {
+        "discovery": 0,
+        "validation": 13,
+        "lockbox": 0
+      },
+      "momentum_months_by_index": {
+        "sp500": 13,
+        "sp400": 0
+      },
+      "holds": {
+        "21": {
+          "discovery": 0,
+          "validation": 1,
+          "lockbox": 0
+        },
+        "63": {
+          "discovery": 0,
+          "validation": 3,
+          "lockbox": 0
+        },
+        "126": {
+          "discovery": 0,
+          "validation": 6,
+          "lockbox": 0
+        },
+        "252": {
+          "discovery": 6,
+          "validation": 6,
+          "lockbox": 0
+        }
+      },
+      "the_momentum_months": [
+        "sp500 2022-05",
+        "sp500 2022-06",
+        "sp500 2022-07",
+        "sp500 2022-08",
+        "sp500 2022-09",
+        "sp500 2022-10",
+        "sp500 2022-11",
+        "sp500 2022-12",
+        "sp500 2023-01",
+        "sp500 2023-02",
+        "sp500 2023-03",
+        "sp500 2023-04",
+        "sp500 2023-05"
+      ]
+    },
+    {
+      "key": "DHR",
+      "day": "2023-10-02",
+      "in_the_terms_table": true,
+      "the_step_the_fully_adjusted_file_carries": 1.1463812015112682,
+      "the_step_the_split_adjusted_file_carries": 1.0,
+      "a_cash_dividend_of_the_parent_with_that_ex_day": [],
+      "momentum_months": {
+        "discovery": 0,
+        "validation": 7,
+        "lockbox": 6
+      },
+      "momentum_months_by_index": {
+        "sp500": 13,
+        "sp400": 0
+      },
+      "holds": {
+        "21": {
+          "discovery": 0,
+          "validation": 1,
+          "lockbox": 0
+        },
+        "63": {
+          "discovery": 0,
+          "validation": 3,
+          "lockbox": 0
+        },
+        "126": {
+          "discovery": 0,
+          "validation": 6,
+          "lockbox": 0
+        },
+        "252": {
+          "discovery": 0,
+          "validation": 12,
+          "lockbox": 0
+        }
+      },
+      "the_momentum_months": [
+        "sp500 2023-11",
+        "sp500 2023-12",
+        "sp500 2024-01",
+        "sp500 2024-02",
+        "sp500 2024-03",
+        "sp500 2024-04",
+        "sp500 2024-05",
+        "sp500 2024-06",
+        "sp500 2024-07",
+        "sp500 2024-08",
+        "sp500 2024-09",
+        "sp500 2024-10",
+        "sp500 2024-11"
+      ]
+    },
+    {
+      "key": "FLEX",
+      "day": "2024-01-03",
+      "in_the_terms_table": true,
+      "the_step_the_fully_adjusted_file_carries": 1.3747731397459166,
+      "the_step_the_split_adjusted_file_carries": 1.0,
+      "a_cash_dividend_of_the_parent_with_that_ex_day": [],
+      "momentum_months": {
+        "discovery": 0,
+        "validation": 0,
+        "lockbox": 3
+      },
+      "momentum_months_by_index": {
+        "sp500": 0,
+        "sp400": 3
+      },
+      "holds": {
+        "21": {
+          "discovery": 0,
+          "validation": 0,
+          "lockbox": 0
+        },
+        "63": {
+          "discovery": 0,
+          "validation": 0,
+          "lockbox": 0
+        },
+        "126": {
+          "discovery": 0,
+          "validation": 0,
+          "lockbox": 0
+        },
+        "252": {
+          "discovery": 0,
+          "validation": 0,
+          "lockbox": 0
+        }
+      },
+      "the_momentum_months": [
+        "sp400 2024-12",
+        "sp400 2025-01",
+        "sp400 2025-02"
+      ]
+    },
+    {
+      "key": "BDX",
+      "day": "2026-02-10",
+      "in_the_terms_table": true,
+      "the_step_the_fully_adjusted_file_carries": 1.272457304691469,
+      "the_step_the_split_adjusted_file_carries": 1.0,
+      "a_cash_dividend_of_the_parent_with_that_ex_day": [],
+      "momentum_months": {
+        "discovery": 0,
+        "validation": 0,
+        "lockbox": 10
+      },
+      "momentum_months_by_index": {
+        "sp500": 10,
+        "sp400": 0
+      },
+      "holds": {
+        "21": {
+          "discovery": 0,
+          "validation": 0,
+          "lockbox": 1
+        },
+        "63": {
+          "discovery": 0,
+          "validation": 0,
+          "lockbox": 3
+        },
+        "126": {
+          "discovery": 0,
+          "validation": 0,
+          "lockbox": 6
+        },
+        "252": {
+          "discovery": 0,
+          "validation": 0,
+          "lockbox": 9
+        }
+      },
+      "the_momentum_months": [
+        "sp500 2026-03",
+        "sp500 2026-04",
+        "sp500 2026-05",
+        "sp500 2026-06",
+        "sp500 2026-07",
+        "sp500 2026-08",
+        "sp500 2026-09",
+        "sp500 2026-10",
+        "sp500 2026-11",
+        "sp500 2026-12"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "script": "research/workstreams/phase-1/p1g7_control_21_days.py",
+  "arguments": [],
+  "commit": "00f73d9b58e4433c3aad59d3767ff14c755cbd16",
+  "started_nz": "2026-12-13 19:07:44",
+  "finished_nz": "2026-12-13 19:13:11",
+  "minutes": 5.44,
+  "exit_code": 0,
+  "error": null,
+  "files_written": [
+    "part3_p1g7_control_21_days.json (the script asked for p1g7_control_21_days.json)"
+  ],
+  "scratch_database_still_the_lab_s": true
+}

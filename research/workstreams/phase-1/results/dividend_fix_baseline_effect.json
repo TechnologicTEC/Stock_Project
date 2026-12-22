@@ -1,0 +1,413 @@
+{
+  "run": {
+    "repo_commit": "f1411c8dabfaff91ef5aca85966f572a6bc27fd4",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "the 2021-26 baseline from Phase 0's saved panels, with the returns the dividend fix changes replaced; reported beside Phase 0's numbers and not in their place",
+  "the_saved_tables_are_the_ones_on_file": true,
+  "rows_entered_on_a_day_off_the_labs_calendar": 0,
+  "true_member_rows_whose_hold_contains_a_fixed_ex_day": {
+    "sp500": 6,
+    "sp400": 4
+  },
+  "of_them_scored_and_so_in_the_baseline": {
+    "sp500": 6,
+    "sp400": 4
+  },
+  "listed_saved_and_door_differ": [],
+  "dell_2_november_2021": {
+    "rows_of_the_key": 60,
+    "true_member_rows": 24,
+    "holds_that_contain_the_day": [
+      [
+        "sp500",
+        "2021-11-01",
+        false
+      ]
+    ],
+    "scored_within_the_momentum_look_back_after_the_day": [
+      [
+        "sp500",
+        "2021-11-30",
+        false
+      ],
+      [
+        "sp500",
+        "2021-12-31",
+        false
+      ],
+      [
+        "sp500",
+        "2022-01-31",
+        false
+      ],
+      [
+        "sp500",
+        "2022-02-28",
+        false
+      ],
+      [
+        "sp500",
+        "2022-03-31",
+        false
+      ],
+      [
+        "sp500",
+        "2022-04-29",
+        false
+      ],
+      [
+        "sp500",
+        "2022-05-31",
+        false
+      ],
+      [
+        "sp500",
+        "2022-06-30",
+        false
+      ],
+      [
+        "sp500",
+        "2022-07-29",
+        false
+      ],
+      [
+        "sp500",
+        "2022-08-31",
+        false
+      ],
+      [
+        "sp500",
+        "2022-09-30",
+        false
+      ],
+      [
+        "sp500",
+        "2022-10-31",
+        false
+      ],
+      [
+        "sp500",
+        "2022-11-30",
+        false
+      ]
+    ],
+    "first_row": "2021-09-30",
+    "the_baseline_reads_across_the_day": true,
+    "returns": [
+      {
+        "index": "sp500",
+        "entry": "2021-11-01",
+        "with_the_row_as_is": -1.4625585023400944,
+        "with_the_engines_factor": 4.295146123723148
+      }
+    ]
+  },
+  "phase0_reported": {
+    "sp500": {
+      "mean": 0.0274,
+      "t": 1.8
+    },
+    "sp400": {
+      "mean": 0.0226,
+      "t": 1.66
+    }
+  },
+  "tables": {
+    "sp500": {
+      "saved_panel": {
+        "name_dates": 29914,
+        "composite": {
+          "mean_ic": 0.0274,
+          "t": 1.8,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.0218,
+          "t": 1.17,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": 0.0077,
+          "t": 0.48,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": -0.0023,
+          "t": -0.2,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0262,
+          "t": 0.94,
+          "months": 60,
+          "t_bar": 2.0
+        }
+      },
+      "saved_panel_with_the_dividend_fix": {
+        "name_dates": 29914,
+        "composite": {
+          "mean_ic": 0.0274,
+          "t": 1.8,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.0218,
+          "t": 1.17,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": 0.0077,
+          "t": 0.48,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": -0.0023,
+          "t": -0.2,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0263,
+          "t": 0.94,
+          "months": 60,
+          "t_bar": 2.0
+        }
+      }
+    },
+    "sp400": {
+      "saved_panel": {
+        "name_dates": 23337,
+        "composite": {
+          "mean_ic": 0.02,
+          "t": 1.47,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.023,
+          "t": 1.35,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": -0.0004,
+          "t": -0.03,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": 0.0071,
+          "t": 0.64,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0121,
+          "t": 0.52,
+          "months": 59,
+          "t_bar": 2.0
+        }
+      },
+      "saved_panel_with_the_dividend_fix": {
+        "name_dates": 23337,
+        "composite": {
+          "mean_ic": 0.02,
+          "t": 1.47,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.023,
+          "t": 1.35,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": -0.0004,
+          "t": -0.02,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": 0.007,
+          "t": 0.64,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0121,
+          "t": 0.52,
+          "months": 59,
+          "t_bar": 2.0
+        }
+      }
+    }
+  },
+  "each": [
+    {
+      "index": "sp500",
+      "key": "FRT",
+      "scored_on": "2021-11-30",
+      "entry": "2021-12-01",
+      "ex_days_in_the_hold": [
+        "2021-12-31"
+      ],
+      "scored": true,
+      "saved_return_pct": 14.304799095673616,
+      "door_return_without_the_fix_pct": 14.304799095673616,
+      "door_return_with_the_fix_pct": 13.412834867024493,
+      "the_fix_divides_one_plus_the_return_by": 1.007864755604557,
+      "saved_and_door_differ_by_more_than_0_05_points": false
+    },
+    {
+      "index": "sp500",
+      "key": "LIN",
+      "scored_on": "2023-02-28",
+      "entry": "2023-03-01",
+      "ex_days_in_the_hold": [
+        "2023-03-13"
+      ],
+      "scored": true,
+      "saved_return_pct": 1.1774980425224513,
+      "door_return_without_the_fix_pct": 1.1811261478975155,
+      "door_return_with_the_fix_pct": 0.803407766921449,
+      "the_fix_divides_one_plus_the_return_by": 1.0037470794821681,
+      "saved_and_door_differ_by_more_than_0_05_points": false
+    },
+    {
+      "index": "sp500",
+      "key": "BG",
+      "scored_on": "2023-07-31",
+      "entry": "2023-08-01",
+      "ex_days_in_the_hold": [
+        "2023-08-17"
+      ],
+      "scored": true,
+      "saved_return_pct": 6.873204759950768,
+      "door_return_without_the_fix_pct": 6.873204759950768,
+      "door_return_with_the_fix_pct": 6.236826024075626,
+      "the_fix_divides_one_plus_the_return_by": 1.005990189651665,
+      "saved_and_door_differ_by_more_than_0_05_points": false
+    },
+    {
+      "index": "sp500",
+      "key": "XEL",
+      "scored_on": "2024-05-31",
+      "entry": "2024-06-03",
+      "ex_days_in_the_hold": [
+        "2024-06-14"
+      ],
+      "scored": true,
+      "saved_return_pct": -2.6378421261404217,
+      "door_return_without_the_fix_pct": -2.6378421261404217,
+      "door_return_with_the_fix_pct": -3.6188097639015093,
+      "the_fix_divides_one_plus_the_return_by": 1.010177998791653,
+      "saved_and_door_differ_by_more_than_0_05_points": false
+    },
+    {
+      "index": "sp500",
+      "key": "F",
+      "scored_on": "2025-01-31",
+      "entry": "2025-02-03",
+      "ex_days_in_the_hold": [
+        "2025-02-18"
+      ],
+      "scored": true,
+      "saved_return_pct": 0.7390562819783897,
+      "door_return_without_the_fix_pct": 0.7390562819783897,
+      "door_return_with_the_fix_pct": -0.85491612754659,
+      "the_fix_divides_one_plus_the_return_by": 1.0160771704180065,
+      "saved_and_door_differ_by_more_than_0_05_points": false
+    },
+    {
+      "index": "sp500",
+      "key": "TDG",
+      "scored_on": "2025-07-31",
+      "entry": "2025-08-01",
+      "ex_days_in_the_hold": [
+        "2025-09-02"
+      ],
+      "scored": true,
+      "saved_return_pct": -5.962049855506935,
+      "door_return_without_the_fix_pct": -5.962049855506935,
+      "door_return_with_the_fix_pct": -12.012186760033682,
+      "the_fix_divides_one_plus_the_return_by": 1.0687610781737058,
+      "saved_and_door_differ_by_more_than_0_05_points": false
+    },
+    {
+      "index": "sp400",
+      "key": "SLG",
+      "scored_on": "2021-08-31",
+      "entry": "2021-09-01",
+      "ex_days_in_the_hold": [
+        "2021-09-29"
+      ],
+      "scored": true,
+      "saved_return_pct": 2.789400278940035,
+      "door_return_without_the_fix_pct": 2.789400278940035,
+      "door_return_with_the_fix_pct": 2.3643692618357415,
+      "the_fix_divides_one_plus_the_return_by": 1.0041521382896144,
+      "saved_and_door_differ_by_more_than_0_05_points": false
+    },
+    {
+      "index": "sp400",
+      "key": "SLG",
+      "scored_on": "2021-09-30",
+      "entry": "2021-10-01",
+      "ex_days_in_the_hold": [
+        "2021-10-28"
+      ],
+      "scored": true,
+      "saved_return_pct": 0.6590424500872105,
+      "door_return_without_the_fix_pct": 0.6590424500872105,
+      "door_return_with_the_fix_pct": 0.22463881356031834,
+      "the_fix_divides_one_plus_the_return_by": 1.0043342998455198,
+      "saved_and_door_differ_by_more_than_0_05_points": false
+    },
+    {
+      "index": "sp400",
+      "key": "SLG",
+      "scored_on": "2021-12-31",
+      "entry": "2022-01-03",
+      "ex_days_in_the_hold": [
+        "2022-01-28"
+      ],
+      "scored": true,
+      "saved_return_pct": -3.616830796777082,
+      "door_return_without_the_fix_pct": -3.616830796777082,
+      "door_return_with_the_fix_pct": -4.045016745724517,
+      "the_fix_divides_one_plus_the_return_by": 1.0044623628124947,
+      "saved_and_door_differ_by_more_than_0_05_points": false
+    },
+    {
+      "index": "sp400",
+      "key": "CHRD",
+      "scored_on": "2023-10-31",
+      "entry": "2023-11-01",
+      "ex_days_in_the_hold": [
+        "2023-11-13"
+      ],
+      "scored": true,
+      "saved_return_pct": -0.5308084068574748,
+      "door_return_without_the_fix_pct": -0.5308084068574748,
+      "door_return_with_the_fix_pct": -1.2973712273964932,
+      "the_fix_divides_one_plus_the_return_by": 1.007766387076732,
+      "saved_and_door_differ_by_more_than_0_05_points": false
+    }
+  ]
+}

@@ -1,0 +1,4173 @@
+{
+  "run": {
+    "repo_commit": "2c34003fafdffb28657e8d261fec4ea7c2bca189",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "commit": "2c34003fafdffb28657e8d261fec4ea7c2bca189",
+  "tag": "research/ws00-h2016-run-2",
+  "stage": "1: the checks that read no return",
+  "registration": "research/registry/ws-00.yaml, WS00-H2016",
+  "what_this_is": "the scores, the entry prices, the gates and the comparability check; no return is read and no IC is computed",
+  "market_cap": "phase0 fixed",
+  "corrections": [
+    {
+      "recorded_under": "company_numbers_corrected",
+      "what": "the corrected mapping from a name to its SEC company number: 21 earlier companies found, 11 predecessors; a month scored before today's number first reported uses the earlier company's",
+      "applied_by": "research.lab.company_numbers.number_for, by research.lab.loader.Lab",
+      "tables": [
+        "earlier_numbers.csv",
+        "predecessors.csv"
+      ]
+    },
+    {
+      "recorded_under": "company_numbers_corrected (the later rulings of 5 Dec)",
+      "what": "an earlier company's filings are carried across a change of number where its filing shows a holding-company reorganisation or the earlier company as the accounting acquirer: 13 of 31 changes",
+      "applied_by": "research.lab.company_numbers.filings_for and facts_together",
+      "tables": [
+        "carried_on.csv"
+      ]
+    },
+    {
+      "recorded_under": "bkh_and_nwe_given_their_company_numbers_8_dec",
+      "what": "BKH and NorthWestern Corp given their company numbers (127 member months of the S&P 400)",
+      "applied_by": "the same list and function",
+      "tables": [
+        "earlier_numbers.csv"
+      ]
+    },
+    {
+      "recorded_under": "split_scaling_fixed",
+      "what": "a split the share count already stands on is not applied a second time",
+      "applied_by": "research.lab.market_cap.phase0_correction_fixed, by research.lab.features.existing.score_names(market_cap='phase0 fixed')",
+      "tables": []
+    },
+    {
+      "recorded_under": "split_lists_corrected (1) and (i)",
+      "what": "what scales a share count: a spin-off's, a merger's, a bankruptcy's or a data error's listed factor scales no count; RRD, Hilton and DuPont scale by the split's own one for three; Silgan's two for one is added; three splits of 2015 (GPN, EW, ROST) are added",
+      "applied_by": "research.lab.prices.share_splits",
+      "tables": [
+        "split_list_fixes.csv"
+      ]
+    },
+    {
+      "recorded_under": "split_lists_corrected (2), spin_offs_take_the_engines_factor_8_dec, seven_more_spin_offs_take_the_engines_factor_8_dec_night",
+      "what": "the price series on the day of a spin-off: the listed factor out and the engine's own factor in, for the 35 rows whose terms and close are cited and checked; CMD's false factor out; Silgan's split in; no return across Ingersoll Rand's, Johnson Controls', Arconic's and SW's days",
+      "applied_by": "research.lab.prices.price_changes, applied by stretches_for to the fully adjusted closes (returns) and to the split-adjusted closes (momentum)",
+      "tables": [
+        "split_list_fixes.csv",
+        "results/spin_off_first_closes.json",
+        "results/spin_off_as_is_first_closes.json",
+        "results/spin_off_closes_by_rule.json",
+        "results/spin_off_closes_by_changed_rule.json"
+      ]
+    },
+    {
+      "recorded_under": "rulings_before_stage_1_10_dec (c), varex_and_dt_midstream_take_the_engines_factor_10_dec",
+      "what": "two spin-offs that no list of the price files holds, Varian's of 30 January 2017 (Varex) and DTE's of 1 July 2021 (DT Midstream): the engine's factor into both series, and the step Alpaca's own adjusted series carries taken out of the fully adjusted one. Technip Energies' day (TechnipFMC, 16 February 2021) is in the table and left as it is",
+      "applied_by": "research.lab.prices.no_list_changes, applied by stretches_for to the split-adjusted closes (momentum) and to the fully adjusted closes (returns)",
+      "tables": [
+        "spin_offs_in_no_list.csv",
+        "results/spin_off_no_list_first_closes.json"
+      ]
+    },
+    {
+      "recorded_under": "failures_ruled, failures_ruled_afternoon_of_8_dec",
+      "what": "EXE is gone at its last traded bar before the gap; CIVI's day of 1 May 2017 ends its stretch as gone",
+      "applied_by": "research.lab.series (the gap rule) and the table of fixes ('gone')",
+      "tables": [
+        "split_list_fixes.csv"
+      ]
+    },
+    {
+      "recorded_under": "identity_rule, identity_cuts",
+      "what": "which bars are a key's own: a series ends at its last bar with volume (padded bars never count as trading); the cuts by a filing's day or by SEC's dated lists (CR, SW, WRK, CCE, AZPN and six more)",
+      "applied_by": "research.lab.series.pieces_for and own_stretches, by research.lab.prices.stretches_for",
+      "tables": [
+        "series_rulings.csv",
+        "price_pieces.csv"
+      ]
+    },
+    {
+      "recorded_under": "split_lists_corrected (g), (m)",
+      "what": "a hold that contains a pass gets no return: AA October and November 2016, ARNC April 2020, PRG November 2020",
+      "applied_by": "price_pieces.csv ('passed to a company handed out') and no_return_months.csv, by research.lab.returns.for_members",
+      "tables": [
+        "no_return_months.csv",
+        "price_pieces.csv"
+      ]
+    },
+    {
+      "recorded_under": "split_lists_corrected (n)",
+      "what": "momentum is never read across a cut: the engine is handed only a name's bars since its last cut",
+      "applied_by": "research.lab.loader.segment_closes",
+      "tables": []
+    },
+    {
+      "recorded_under": "dividends_listed_twice_taken_out_once_8_dec_night",
+      "what": "a dividend Alpaca's list holds twice is taken out of the fully adjusted closes once: 43 symbol-days of 16 names",
+      "applied_by": "research.lab.prices.dividend_changes, applied by stretches_for to the fully adjusted closes only; the list of dividend events counts such a day once",
+      "tables": [
+        "dividends_listed_twice.csv"
+      ]
+    },
+    {
+      "recorded_under": "sector_source_confirmed",
+      "what": "the Phase 0 baseline's sectors exactly: the Finnhub industry where one is held and the name agrees, else Phase 0's fallback by SEC industry code; the biotech quirk included; the engine's classification pinned",
+      "applied_by": "profile_of in this script (the rule of wrapped_match_phase0.py); research.lab.engine_pin",
+      "tables": []
+    },
+    {
+      "recorded_under": "membership_prepared",
+      "what": "membership back to January 2016: 28 aliases and 6 rows the logs lack; exactly 500 and 400 companies on all 68 months",
+      "applied_by": "the lab's monthly membership tables (panels/phase1/membership_monthly_<index>.parquet)",
+      "tables": []
+    },
+    {
+      "recorded_under": "grid_and_returns (the WS00-U4 rule), secondary_tests (g) (the bankruptcy-gap rule); both rules are registered in ws-00.yaml outside this entry: WS00-U4 and phase_1_decisions, bankruptcy_gaps",
+      "what": "a name is gone at its last bar before a gap of more than 30 days; its return runs to its last traded close",
+      "applied_by": "research.lab.series and research.lab.returns.forward_return",
+      "tables": []
+    },
+    {
+      "recorded_under": "long_holds_and_the_bar_amended_8_dec, the_bar_confirmed_and_the_report_amended_8_dec",
+      "what": "every bar is the exact Student's t, with the engine's figure beside it; 63 and 126 trading days on the fixed offset; 252 as figures only",
+      "applied_by": "research.lab.stats.students_t_bar and non_overlapping, by research.lab.h2016",
+      "tables": []
+    },
+    {
+      "recorded_under": "the_placebo_bar_added_8_dec, rulings_on_the_open_points_8_dec_night (a), rulings_before_stage_1_10_dec (g), (h) and (j)",
+      "what": "both bars for the primary test: 4,000 sticky noise features an index from the seed 20162021, drawn inside this run; the primary test is the only verdict, in the three sentences fixed before the run; every secondary figure shows one t with its Student's bar",
+      "applied_by": "research.lab.placebo.sticky_ts, research.lab.h2016.primary, reading and figures",
+      "tables": []
+    },
+    {
+      "recorded_under": "rulings_on_the_three_points_10_dec_evening (a), (b), (d), (e) and (i)",
+      "what": "how the run judges and what it shows, ruled before stage 1: 'momentum missing' is fewer than 253 bars handed to the engine; a month that fails a gate before the window's first month is listed and does not count; an index that is 'not reliable' shows no number; two figures added with no verdict, (h) the months entered from February 2017 and (i) price-only returns beside the composite",
+      "applied_by": "research.lab.h2016.bars_handed, comparability, gates, why_not_reliable and kept_as_not_reliable; secondary tests (h) and (i) in stage_run",
+      "tables": []
+    }
+  ],
+  "recorded_and_not_applied": [],
+  "tables": {
+    "aliases_2016_2021.csv": {
+      "sha256": "062f100c4b8de390b3a1edf702de3a8568d2190303369201fdf1fa8ec8a7be61",
+      "bytes": 8151,
+      "rows": 30
+    },
+    "carried_on.csv": {
+      "sha256": "580e2daf9141d3208411a46a2a7319ee8fad9be8d161fc1dec657851f7542bf1",
+      "bytes": 15751,
+      "rows": 31
+    },
+    "dividends_listed_twice.csv": {
+      "sha256": "0bc83dab3a96f5a803eb1f584a9bf156fd0fbb567ed68101567360ef44d65ced",
+      "bytes": 6639,
+      "rows": 45
+    },
+    "earlier_numbers.csv": {
+      "sha256": "7b4aa850e9ef3a3b69a3bffe701382a0cea60b77ddec1fe9013b32b726f9bc71",
+      "bytes": 11795,
+      "rows": 24
+    },
+    "extra_changes_2016_2021.csv": {
+      "sha256": "a6aea295000e97ccf39a75f21888f82b31a0ddcc5d4671bdfad3c3f452d2ae89",
+      "bytes": 3516,
+      "rows": 6
+    },
+    "lab/engine_sector_snapshot.json": {
+      "sha256": "3c70c77b579b560731bcd4fcf24942b2f75feb6187e38613810645309d80a9dc",
+      "bytes": 4139,
+      "rows": null
+    },
+    "new_members.csv": {
+      "sha256": "3b52a5508b6674a8d3cc5eb17a71ff9bacc463e8b31e668bb3bb0e2d8c9de917",
+      "bytes": 54885,
+      "rows": 262
+    },
+    "no_return_months.csv": {
+      "sha256": "10f3fbfbb630a5c79a28ffd4c59d03caffe6e342d94ee48c3724119a43510fd4",
+      "bytes": 1365,
+      "rows": 2
+    },
+    "panels/phase1/membership_monthly_sp400.parquet": {
+      "sha256": "a87148d4be770244138c93dbbc7099de253b29625366b17bc7d073c32ef3979d",
+      "bytes": 33332,
+      "rows": null
+    },
+    "panels/phase1/membership_monthly_sp500.parquet": {
+      "sha256": "ce1b48fe9a4d7c7bc93e998e4996bdfa8938cb9227f1fa1b97a30e949a549e49",
+      "bytes": 36169,
+      "rows": null
+    },
+    "predecessors.csv": {
+      "sha256": "a0d13d3cc1f20262951d2930010c0df3903932155208e4339b1476afe32d21f9",
+      "bytes": 3744,
+      "rows": 11
+    },
+    "price_pieces.csv": {
+      "sha256": "2ad6c178d7af93e4289440a03ca93119d3cb923bd5a55b82a9009e792b2956ee",
+      "bytes": 20700,
+      "rows": 45
+    },
+    "results/spin_off_as_is_first_closes.json": {
+      "sha256": "405bf8279d914e8253dec64a36dc122f807ff96712e19772512558fbebf9c0ce",
+      "bytes": 14337,
+      "rows": null
+    },
+    "results/spin_off_closes_by_changed_rule.json": {
+      "sha256": "6e854789c892ba3995f63cda4f33303f379039d6bc3fac3339106e52f91c2a3e",
+      "bytes": 7285,
+      "rows": null
+    },
+    "results/spin_off_closes_by_rule.json": {
+      "sha256": "b6febf9a7a6690816e43a82a52dde47a1d2889f31414ba5b99fd53f1cdd0f0f3",
+      "bytes": 17894,
+      "rows": null
+    },
+    "results/spin_off_first_closes.json": {
+      "sha256": "785dbc8b99f1a00129238968908ede4a3c7f1152a13fa717e762d6905d56dd3a",
+      "bytes": 8090,
+      "rows": null
+    },
+    "results/spin_off_no_list_first_closes.json": {
+      "sha256": "186c332939f8a4f3a89ba0967850cc33ef870f098418d85a7b368a84db183f24",
+      "bytes": 4017,
+      "rows": null
+    },
+    "series_rulings.csv": {
+      "sha256": "2922c46cef20ea3f686a5dba0834d3e3607f66e38f552b55ffb2e943da9b1fce",
+      "bytes": 15647,
+      "rows": 20
+    },
+    "spin_offs_in_no_list.csv": {
+      "sha256": "145d1bc913c65116aa97658c2a9a1dedfe554928cd4d6330b2a50bc522d0bf58",
+      "bytes": 1409,
+      "rows": 3
+    },
+    "split_list_fixes.csv": {
+      "sha256": "20c2e2cca0323a9be3c06bae4faa7009e244081079c186a05d23857352d79caf",
+      "bytes": 7589,
+      "rows": 48
+    },
+    "ws-00/aliases.csv": {
+      "sha256": "16543e1b50255204f26fbbc6cf127724e7531f9edcd4f3020da955842f311a3e",
+      "bytes": 2838,
+      "rows": 15
+    },
+    "ws-00/extra_changes.csv": {
+      "sha256": "18731253fa07c89a8949581bea7ca6af952467a49b286432d746e250e634ffec",
+      "bytes": 463,
+      "rows": 1
+    },
+    "ws-00/past_members.csv": {
+      "sha256": "aaacbd60bf0ef8389eec6cf553633b22ac5e8d3935091e8a779b2e4b89d9184f",
+      "bytes": 34587,
+      "rows": 256
+    }
+  },
+  "indexes": {
+    "sp500": {
+      "months_that_count_by_hold": {
+        "21": {
+          "months": 68,
+          "first": "2016-01",
+          "last": "2021-08"
+        },
+        "63": {
+          "months": 66,
+          "first": "2016-01",
+          "last": "2021-06"
+        },
+        "126": {
+          "months": 63,
+          "first": "2016-01",
+          "last": "2021-03"
+        },
+        "252": {
+          "months": 56,
+          "first": "2016-01",
+          "last": "2020-08"
+        }
+      },
+      "the_stored_window_starts": "2021-09-01",
+      "gate_1_membership": {
+        "2016-01": {
+          "keys": 504,
+          "companies": 500,
+          "passes": true
+        },
+        "2016-02": {
+          "keys": 504,
+          "companies": 500,
+          "passes": true
+        },
+        "2016-03": {
+          "keys": 504,
+          "companies": 500,
+          "passes": true
+        },
+        "2016-04": {
+          "keys": 504,
+          "companies": 500,
+          "passes": true
+        },
+        "2016-05": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2016-06": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2016-07": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2016-08": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2016-09": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2016-10": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2016-11": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2016-12": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2017-01": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2017-02": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2017-03": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2017-04": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2017-05": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2017-06": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2017-07": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2017-08": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2017-09": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2017-10": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2017-11": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2017-12": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2018-01": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2018-02": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2018-03": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2018-04": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2018-05": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2018-06": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2018-07": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2018-08": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2018-09": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2018-10": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2018-11": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2018-12": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2019-01": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2019-02": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2019-03": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2019-04": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2019-05": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2019-06": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2019-07": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2019-08": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2019-09": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2019-10": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2019-11": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2019-12": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2020-01": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2020-02": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2020-03": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2020-04": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2020-05": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2020-06": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2020-07": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2020-08": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2020-09": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2020-10": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2020-11": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2020-12": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2021-01": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2021-02": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2021-03": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2021-04": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2021-05": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2021-06": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2021-07": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        },
+        "2021-08": {
+          "keys": 505,
+          "companies": 500,
+          "passes": true
+        }
+      },
+      "gate_2_coverage": {
+        "2016-01": {
+          "companies": 500,
+          "with_a_score": 497,
+          "with_an_entry_price": 499,
+          "with_both": 497,
+          "coverage": 0.994,
+          "passes": true
+        },
+        "2016-02": {
+          "companies": 500,
+          "with_a_score": 498,
+          "with_an_entry_price": 500,
+          "with_both": 498,
+          "coverage": 0.996,
+          "passes": true
+        },
+        "2016-03": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2016-04": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2016-05": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2016-06": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2016-07": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2016-08": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2016-09": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2016-10": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2016-11": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2016-12": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2017-01": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2017-02": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2017-03": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2017-04": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2017-05": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2017-06": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2017-07": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2017-08": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2017-09": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2017-10": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2017-11": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2017-12": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2018-01": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2018-02": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2018-03": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2018-04": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2018-05": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2018-06": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2018-07": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2018-08": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2018-09": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2018-10": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2018-11": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2018-12": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2019-01": {
+          "companies": 500,
+          "with_a_score": 500,
+          "with_an_entry_price": 500,
+          "with_both": 500,
+          "coverage": 1.0,
+          "passes": true
+        },
+        "2019-02": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2019-03": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2019-04": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2019-05": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2019-06": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2019-07": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2019-08": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2019-09": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2019-10": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2019-11": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2019-12": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2020-01": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2020-02": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2020-03": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2020-04": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2020-05": {
+          "companies": 500,
+          "with_a_score": 497,
+          "with_an_entry_price": 500,
+          "with_both": 497,
+          "coverage": 0.994,
+          "passes": true
+        },
+        "2020-06": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2020-07": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2020-08": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2020-09": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2020-10": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2020-11": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2020-12": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2021-01": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2021-02": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2021-03": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2021-04": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2021-05": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2021-06": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2021-07": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        },
+        "2021-08": {
+          "companies": 500,
+          "with_a_score": 499,
+          "with_an_entry_price": 500,
+          "with_both": 499,
+          "coverage": 0.998,
+          "passes": true
+        }
+      },
+      "gates": {
+        "months": 68,
+        "before_the_window": [],
+        "first_month": "2016-01",
+        "months_in_the_window": 68,
+        "passing": [
+          "2016-01",
+          "2016-02",
+          "2016-03",
+          "2016-04",
+          "2016-05",
+          "2016-06",
+          "2016-07",
+          "2016-08",
+          "2016-09",
+          "2016-10",
+          "2016-11",
+          "2016-12",
+          "2017-01",
+          "2017-02",
+          "2017-03",
+          "2017-04",
+          "2017-05",
+          "2017-06",
+          "2017-07",
+          "2017-08",
+          "2017-09",
+          "2017-10",
+          "2017-11",
+          "2017-12",
+          "2018-01",
+          "2018-02",
+          "2018-03",
+          "2018-04",
+          "2018-05",
+          "2018-06",
+          "2018-07",
+          "2018-08",
+          "2018-09",
+          "2018-10",
+          "2018-11",
+          "2018-12",
+          "2019-01",
+          "2019-02",
+          "2019-03",
+          "2019-04",
+          "2019-05",
+          "2019-06",
+          "2019-07",
+          "2019-08",
+          "2019-09",
+          "2019-10",
+          "2019-11",
+          "2019-12",
+          "2020-01",
+          "2020-02",
+          "2020-03",
+          "2020-04",
+          "2020-05",
+          "2020-06",
+          "2020-07",
+          "2020-08",
+          "2020-09",
+          "2020-10",
+          "2020-11",
+          "2020-12",
+          "2021-01",
+          "2021-02",
+          "2021-03",
+          "2021-04",
+          "2021-05",
+          "2021-06",
+          "2021-07",
+          "2021-08"
+        ],
+        "failing": [],
+        "share_failing": 0.0,
+        "which_gate_failed": {},
+        "reliable": true
+      },
+      "result_if_not_reliable": null,
+      "why_not_reliable": null,
+      "comparability_check": {
+        "scored_name_dates": 33959,
+        "valuation_coverage": 0.7158632468565034,
+        "valuation_passes": true,
+        "momentum_missing_means": "no twelve-month momentum: fewer than 253 bars handed to the engine (Tane, 10 Dec 2026). A name the engine scored on its six-month fallback has a momentum score and still counts as missing",
+        "momentum_missing_by_month": {
+          "2016-01": 1.0,
+          "2016-02": 1.0,
+          "2016-03": 1.0,
+          "2016-04": 1.0,
+          "2016-05": 1.0,
+          "2016-06": 1.0,
+          "2016-07": 1.0,
+          "2016-08": 1.0,
+          "2016-09": 1.0,
+          "2016-10": 1.0,
+          "2016-11": 1.0,
+          "2016-12": 1.0,
+          "2017-01": 1.0,
+          "2017-02": 0.01,
+          "2017-03": 0.01,
+          "2017-04": 0.01,
+          "2017-05": 0.01,
+          "2017-06": 0.01,
+          "2017-07": 0.012,
+          "2017-08": 0.008016032064128256,
+          "2017-09": 0.012,
+          "2017-10": 0.012,
+          "2017-11": 0.012,
+          "2017-12": 0.01,
+          "2018-01": 0.008,
+          "2018-02": 0.008,
+          "2018-03": 0.008,
+          "2018-04": 0.008,
+          "2018-05": 0.006,
+          "2018-06": 0.006,
+          "2018-07": 0.006012024048096192,
+          "2018-08": 0.004,
+          "2018-09": 0.004,
+          "2018-10": 0.002,
+          "2018-11": 0.002,
+          "2018-12": 0.002,
+          "2019-01": 0.002,
+          "2019-02": 0.002004008016032064,
+          "2019-03": 0.002004008016032064,
+          "2019-04": 0.004008016032064128,
+          "2019-05": 0.006012024048096192,
+          "2019-06": 0.006012024048096192,
+          "2019-07": 0.008016032064128256,
+          "2019-08": 0.008016032064128256,
+          "2019-09": 0.008016032064128256,
+          "2019-10": 0.008016032064128256,
+          "2019-11": 0.008016032064128256,
+          "2019-12": 0.008016032064128256,
+          "2020-01": 0.008016032064128256,
+          "2020-02": 0.008016032064128256,
+          "2020-03": 0.008016032064128256,
+          "2020-04": 0.008016032064128256,
+          "2020-05": 0.008048289738430584,
+          "2020-06": 0.012024048096192385,
+          "2020-07": 0.008016032064128256,
+          "2020-08": 0.008016032064128256,
+          "2020-09": 0.008016032064128256,
+          "2020-10": 0.008016032064128256,
+          "2020-11": 0.01002004008016032,
+          "2020-12": 0.01002004008016032,
+          "2021-01": 0.01002004008016032,
+          "2021-02": 0.01002004008016032,
+          "2021-03": 0.01002004008016032,
+          "2021-04": 0.006012024048096192,
+          "2021-05": 0.0,
+          "2021-06": 0.0,
+          "2021-07": 0.002004008016032064,
+          "2021-08": 0.002004008016032064
+        },
+        "months_with_momentum_missing_for_more_than_a_fifth": [
+          "2016-01",
+          "2016-02",
+          "2016-03",
+          "2016-04",
+          "2016-05",
+          "2016-06",
+          "2016-07",
+          "2016-08",
+          "2016-09",
+          "2016-10",
+          "2016-11",
+          "2016-12",
+          "2017-01"
+        ],
+        "share_of_months": 0.19117647058823528,
+        "momentum_passes": true,
+        "passes": true,
+        "label": null,
+        "beside_it_no_momentum_score_at_all": {
+          "what_this_is": "the same count where 'missing' is no momentum score at all, the reading the code had before Tane's ruling of 10 Dec 2026; shown, it judges nothing",
+          "by_month": {
+            "2016-01": 1.0,
+            "2016-02": 1.0,
+            "2016-03": 0.0,
+            "2016-04": 0.0,
+            "2016-05": 0.002,
+            "2016-06": 0.0,
+            "2016-07": 0.0,
+            "2016-08": 0.0,
+            "2016-09": 0.0,
+            "2016-10": 0.002,
+            "2016-11": 0.0,
+            "2016-12": 0.0,
+            "2017-01": 0.0,
+            "2017-02": 0.0,
+            "2017-03": 0.0,
+            "2017-04": 0.0,
+            "2017-05": 0.002,
+            "2017-06": 0.0,
+            "2017-07": 0.0,
+            "2017-08": 0.0,
+            "2017-09": 0.0,
+            "2017-10": 0.0,
+            "2017-11": 0.0,
+            "2017-12": 0.0,
+            "2018-01": 0.0,
+            "2018-02": 0.0,
+            "2018-03": 0.0,
+            "2018-04": 0.0,
+            "2018-05": 0.0,
+            "2018-06": 0.0,
+            "2018-07": 0.0,
+            "2018-08": 0.0,
+            "2018-09": 0.0,
+            "2018-10": 0.0,
+            "2018-11": 0.0,
+            "2018-12": 0.0,
+            "2019-01": 0.0,
+            "2019-02": 0.0,
+            "2019-03": 0.0,
+            "2019-04": 0.002004008016032064,
+            "2019-05": 0.0,
+            "2019-06": 0.0,
+            "2019-07": 0.002004008016032064,
+            "2019-08": 0.0,
+            "2019-09": 0.0,
+            "2019-10": 0.0,
+            "2019-11": 0.0,
+            "2019-12": 0.0,
+            "2020-01": 0.0,
+            "2020-02": 0.0,
+            "2020-03": 0.0,
+            "2020-04": 0.0,
+            "2020-05": 0.0,
+            "2020-06": 0.0,
+            "2020-07": 0.0,
+            "2020-08": 0.0,
+            "2020-09": 0.0,
+            "2020-10": 0.0,
+            "2020-11": 0.002004008016032064,
+            "2020-12": 0.0,
+            "2021-01": 0.0,
+            "2021-02": 0.0,
+            "2021-03": 0.0,
+            "2021-04": 0.0,
+            "2021-05": 0.0,
+            "2021-06": 0.0,
+            "2021-07": 0.0,
+            "2021-08": 0.0
+          },
+          "months_over_a_fifth": [
+            "2016-01",
+            "2016-02"
+          ],
+          "share_of_months": 0.029411764705882353
+        },
+        "scored_rows_with_a_full_year_of_bars_and_no_momentum_score": 0,
+        "scored_rows_without_a_full_year_that_have_a_momentum_score": 5690
+      },
+      "coverage": {
+        "member_rows": 34000,
+        "with_a_composite_score": 33959,
+        "share_with_a_composite_score": 0.9987941176470588,
+        "of_the_scored": {
+          "rows": 33959,
+          "valuation": 0.7158632468565034,
+          "growth": 0.9883977737860361,
+          "profitability": 0.9939633086957802,
+          "momentum": 0.9705232780706146,
+          "all_four": 0.6953973909714656
+        },
+        "by_month": {
+          "2016-01": {
+            "member_rows": 500,
+            "with_a_composite_score": 497,
+            "valuation": 0.0,
+            "growth": 0.9798792756539235,
+            "profitability": 0.9919517102615694,
+            "momentum": 0.0,
+            "all_four": 0.0
+          },
+          "2016-02": {
+            "member_rows": 500,
+            "with_a_composite_score": 498,
+            "valuation": 0.6947791164658634,
+            "growth": 0.9799196787148594,
+            "profitability": 0.9919678714859438,
+            "momentum": 0.0,
+            "all_four": 0.0
+          },
+          "2016-03": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.706,
+            "growth": 0.982,
+            "profitability": 0.986,
+            "momentum": 1.0,
+            "all_four": 0.694
+          },
+          "2016-04": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.712,
+            "growth": 0.988,
+            "profitability": 0.99,
+            "momentum": 1.0,
+            "all_four": 0.7
+          },
+          "2016-05": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.714,
+            "growth": 0.988,
+            "profitability": 0.99,
+            "momentum": 0.998,
+            "all_four": 0.702
+          },
+          "2016-06": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.714,
+            "growth": 0.99,
+            "profitability": 0.99,
+            "momentum": 1.0,
+            "all_four": 0.704
+          },
+          "2016-07": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.716,
+            "growth": 0.986,
+            "profitability": 0.992,
+            "momentum": 1.0,
+            "all_four": 0.702
+          },
+          "2016-08": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.717434869739479,
+            "growth": 0.9859719438877755,
+            "profitability": 0.9919839679358717,
+            "momentum": 1.0,
+            "all_four": 0.7034068136272545
+          },
+          "2016-09": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.718,
+            "growth": 0.982,
+            "profitability": 0.992,
+            "momentum": 1.0,
+            "all_four": 0.702
+          },
+          "2016-10": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.714,
+            "growth": 0.98,
+            "profitability": 0.992,
+            "momentum": 0.998,
+            "all_four": 0.694
+          },
+          "2016-11": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.714,
+            "growth": 0.98,
+            "profitability": 0.992,
+            "momentum": 1.0,
+            "all_four": 0.696
+          },
+          "2016-12": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.714,
+            "growth": 0.98,
+            "profitability": 0.992,
+            "momentum": 1.0,
+            "all_four": 0.696
+          },
+          "2017-01": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.712,
+            "growth": 0.98,
+            "profitability": 0.99,
+            "momentum": 1.0,
+            "all_four": 0.696
+          },
+          "2017-02": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.712,
+            "growth": 0.978,
+            "profitability": 0.988,
+            "momentum": 1.0,
+            "all_four": 0.694
+          },
+          "2017-03": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.716,
+            "growth": 0.978,
+            "profitability": 0.988,
+            "momentum": 1.0,
+            "all_four": 0.698
+          },
+          "2017-04": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.714,
+            "growth": 0.98,
+            "profitability": 0.988,
+            "momentum": 1.0,
+            "all_four": 0.696
+          },
+          "2017-05": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.714,
+            "growth": 0.978,
+            "profitability": 0.988,
+            "momentum": 0.998,
+            "all_four": 0.696
+          },
+          "2017-06": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.716,
+            "growth": 0.982,
+            "profitability": 0.992,
+            "momentum": 1.0,
+            "all_four": 0.702
+          },
+          "2017-07": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.718,
+            "growth": 0.984,
+            "profitability": 0.994,
+            "momentum": 1.0,
+            "all_four": 0.706
+          },
+          "2017-08": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7134268537074149,
+            "growth": 0.9839679358717435,
+            "profitability": 0.9939879759519038,
+            "momentum": 1.0,
+            "all_four": 0.7014028056112225
+          },
+          "2017-09": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.71,
+            "growth": 0.976,
+            "profitability": 0.992,
+            "momentum": 1.0,
+            "all_four": 0.698
+          },
+          "2017-10": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.712,
+            "growth": 0.974,
+            "profitability": 0.99,
+            "momentum": 1.0,
+            "all_four": 0.7
+          },
+          "2017-11": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.714,
+            "growth": 0.974,
+            "profitability": 0.992,
+            "momentum": 1.0,
+            "all_four": 0.7
+          },
+          "2017-12": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.714,
+            "growth": 0.974,
+            "profitability": 0.994,
+            "momentum": 1.0,
+            "all_four": 0.696
+          },
+          "2018-01": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.714,
+            "growth": 0.974,
+            "profitability": 0.994,
+            "momentum": 1.0,
+            "all_four": 0.696
+          },
+          "2018-02": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.714,
+            "growth": 0.974,
+            "profitability": 0.994,
+            "momentum": 1.0,
+            "all_four": 0.696
+          },
+          "2018-03": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.716,
+            "growth": 0.978,
+            "profitability": 0.994,
+            "momentum": 1.0,
+            "all_four": 0.7
+          },
+          "2018-04": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.718,
+            "growth": 0.98,
+            "profitability": 0.994,
+            "momentum": 1.0,
+            "all_four": 0.704
+          },
+          "2018-05": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.718,
+            "growth": 0.984,
+            "profitability": 0.996,
+            "momentum": 1.0,
+            "all_four": 0.706
+          },
+          "2018-06": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.72,
+            "growth": 0.986,
+            "profitability": 0.996,
+            "momentum": 1.0,
+            "all_four": 0.71
+          },
+          "2018-07": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7214428857715431,
+            "growth": 0.9879759519038076,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7114228456913828
+          },
+          "2018-08": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.72,
+            "growth": 0.988,
+            "profitability": 0.994,
+            "momentum": 1.0,
+            "all_four": 0.71
+          },
+          "2018-09": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.722,
+            "growth": 0.992,
+            "profitability": 0.996,
+            "momentum": 1.0,
+            "all_four": 0.714
+          },
+          "2018-10": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.722,
+            "growth": 0.99,
+            "profitability": 0.996,
+            "momentum": 1.0,
+            "all_four": 0.712
+          },
+          "2018-11": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.722,
+            "growth": 0.992,
+            "profitability": 0.996,
+            "momentum": 1.0,
+            "all_four": 0.712
+          },
+          "2018-12": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.722,
+            "growth": 0.99,
+            "profitability": 0.996,
+            "momentum": 1.0,
+            "all_four": 0.71
+          },
+          "2019-01": {
+            "member_rows": 500,
+            "with_a_composite_score": 500,
+            "valuation": 0.724,
+            "growth": 0.992,
+            "profitability": 0.996,
+            "momentum": 1.0,
+            "all_four": 0.714
+          },
+          "2019-02": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7214428857715431,
+            "growth": 0.9919839679358717,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7114228456913828
+          },
+          "2019-03": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7294589178356713,
+            "growth": 0.9959919839679359,
+            "profitability": 0.9939879759519038,
+            "momentum": 1.0,
+            "all_four": 0.7214428857715431
+          },
+          "2019-04": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7294589178356713,
+            "growth": 0.9959919839679359,
+            "profitability": 0.9939879759519038,
+            "momentum": 0.9979959919839679,
+            "all_four": 0.7214428857715431
+          },
+          "2019-05": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7294589178356713,
+            "growth": 0.9979959919839679,
+            "profitability": 0.9939879759519038,
+            "momentum": 1.0,
+            "all_four": 0.7214428857715431
+          },
+          "2019-06": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7294589178356713,
+            "growth": 0.9959919839679359,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7234468937875751
+          },
+          "2019-07": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7294589178356713,
+            "growth": 0.9939879759519038,
+            "profitability": 0.9959919839679359,
+            "momentum": 0.9979959919839679,
+            "all_four": 0.7214428857715431
+          },
+          "2019-08": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7294589178356713,
+            "growth": 0.9939879759519038,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7214428857715431
+          },
+          "2019-09": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7274549098196392,
+            "growth": 0.9939879759519038,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7194388777555111
+          },
+          "2019-10": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7274549098196392,
+            "growth": 0.9959919839679359,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7214428857715431
+          },
+          "2019-11": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7294589178356713,
+            "growth": 0.9919839679358717,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7214428857715431
+          },
+          "2019-12": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7334669338677354,
+            "growth": 0.9939879759519038,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7254509018036072
+          },
+          "2020-01": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7354709418837675,
+            "growth": 0.9939879759519038,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7274549098196392
+          },
+          "2020-02": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7354709418837675,
+            "growth": 0.9939879759519038,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7274549098196392
+          },
+          "2020-03": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7374749498997996,
+            "growth": 0.9959919839679359,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7314629258517034
+          },
+          "2020-04": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7374749498997996,
+            "growth": 0.9959919839679359,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7314629258517034
+          },
+          "2020-05": {
+            "member_rows": 500,
+            "with_a_composite_score": 497,
+            "valuation": 0.738430583501006,
+            "growth": 0.9959758551307847,
+            "profitability": 0.9959758551307847,
+            "momentum": 1.0,
+            "all_four": 0.7323943661971831
+          },
+          "2020-06": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7354709418837675,
+            "growth": 0.9959919839679359,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7294589178356713
+          },
+          "2020-07": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7354709418837675,
+            "growth": 0.9959919839679359,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7294589178356713
+          },
+          "2020-08": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7394789579158316,
+            "growth": 0.9959919839679359,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7314629258517034
+          },
+          "2020-09": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7414829659318637,
+            "growth": 0.9959919839679359,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7334669338677354
+          },
+          "2020-10": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7454909819639278,
+            "growth": 0.9959919839679359,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7374749498997996
+          },
+          "2020-11": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7474949899799599,
+            "growth": 0.9939879759519038,
+            "profitability": 0.9959919839679359,
+            "momentum": 0.9979959919839679,
+            "all_four": 0.7354709418837675
+          },
+          "2020-12": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7474949899799599,
+            "growth": 0.9919839679358717,
+            "profitability": 0.9939879759519038,
+            "momentum": 1.0,
+            "all_four": 0.7374749498997996
+          },
+          "2021-01": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7474949899799599,
+            "growth": 0.9919839679358717,
+            "profitability": 0.9939879759519038,
+            "momentum": 1.0,
+            "all_four": 0.7374749498997996
+          },
+          "2021-02": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.749498997995992,
+            "growth": 0.9919839679358717,
+            "profitability": 0.9939879759519038,
+            "momentum": 1.0,
+            "all_four": 0.7394789579158316
+          },
+          "2021-03": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.751503006012024,
+            "growth": 0.9979959919839679,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.749498997995992
+          },
+          "2021-04": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7555110220440882,
+            "growth": 0.9959919839679359,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.751503006012024
+          },
+          "2021-05": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7555110220440882,
+            "growth": 0.9979959919839679,
+            "profitability": 0.9959919839679359,
+            "momentum": 1.0,
+            "all_four": 0.7535070140280561
+          },
+          "2021-06": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7575150300601202,
+            "growth": 1.0,
+            "profitability": 0.9979959919839679,
+            "momentum": 1.0,
+            "all_four": 0.7555110220440882
+          },
+          "2021-07": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7555110220440882,
+            "growth": 1.0,
+            "profitability": 0.9979959919839679,
+            "momentum": 1.0,
+            "all_four": 0.7535070140280561
+          },
+          "2021-08": {
+            "member_rows": 500,
+            "with_a_composite_score": 499,
+            "valuation": 0.7575150300601202,
+            "growth": 1.0,
+            "profitability": 0.9979959919839679,
+            "momentum": 1.0,
+            "all_four": 0.7555110220440882
+          }
+        },
+        "by_sector": {
+          "Banks / Financials": {
+            "rows": 5170,
+            "valuation": 0.695357833655706,
+            "growth": 0.997678916827853,
+            "profitability": 0.981431334622824,
+            "momentum": 0.9723404255319149,
+            "all_four": 0.6723404255319149
+          },
+          "Biotech / Pharma": {
+            "rows": 1308,
+            "valuation": 0.5290519877675841,
+            "growth": 0.9915902140672783,
+            "profitability": 0.9954128440366973,
+            "momentum": 0.9694189602446484,
+            "all_four": 0.5214067278287462
+          },
+          "Energy": {
+            "rows": 2080,
+            "valuation": 0.5913461538461539,
+            "growth": 0.9509615384615384,
+            "profitability": 0.9971153846153846,
+            "momentum": 0.9615384615384616,
+            "all_four": 0.5581730769230769
+          },
+          "General": {
+            "rows": 3549,
+            "valuation": 0.834319526627219,
+            "growth": 0.9971823048746126,
+            "profitability": 1.0,
+            "momentum": 0.9715412792335869,
+            "all_four": 0.8196675119752043
+          },
+          "Healthcare Services": {
+            "rows": 2324,
+            "valuation": 0.6596385542168675,
+            "growth": 0.9969879518072289,
+            "profitability": 0.9707401032702238,
+            "momentum": 0.9728915662650602,
+            "all_four": 0.6234939759036144
+          },
+          "Industrials / Materials": {
+            "rows": 4420,
+            "valuation": 0.7321266968325791,
+            "growth": 0.9880090497737557,
+            "profitability": 0.9995475113122172,
+            "momentum": 0.9714932126696832,
+            "all_four": 0.7156108597285068
+          },
+          "Real Estate / REITs": {
+            "rows": 2084,
+            "valuation": 0.9299424184261037,
+            "growth": 1.0,
+            "profitability": 0.9990403071017274,
+            "momentum": 0.97552783109405,
+            "all_four": 0.918426103646833
+          },
+          "Retail / Consumer": {
+            "rows": 5971,
+            "valuation": 0.5945402780103836,
+            "growth": 0.976888293418188,
+            "profitability": 0.997320381845587,
+            "momentum": 0.9686819628202981,
+            "all_four": 0.5717635236978731
+          },
+          "Technology / Software": {
+            "rows": 3569,
+            "valuation": 0.8803586438778369,
+            "growth": 0.989072569347156,
+            "profitability": 0.9994396189408798,
+            "momentum": 0.9717007565144298,
+            "all_four": 0.8590641636312693
+          },
+          "Telecom / Media": {
+            "rows": 1568,
+            "valuation": 0.5197704081632653,
+            "growth": 0.9885204081632653,
+            "profitability": 0.9961734693877551,
+            "momentum": 0.9674744897959183,
+            "all_four": 0.5044642857142857
+          },
+          "Utilities": {
+            "rows": 1916,
+            "valuation": 0.8444676409185804,
+            "growth": 0.9979123173277662,
+            "profitability": 0.9994780793319415,
+            "momentum": 0.9697286012526096,
+            "all_four": 0.8298538622129437
+          }
+        },
+        "members_by_sector": {
+          "Biotech / Pharma": {
+            "member_rows": 1308,
+            "with_a_composite_score": 1308,
+            "share_with_a_composite_score": 1.0
+          },
+          "Industrials / Materials": {
+            "member_rows": 4422,
+            "with_a_composite_score": 4420,
+            "share_with_a_composite_score": 0.9995477159656264
+          },
+          "Retail / Consumer": {
+            "member_rows": 5971,
+            "with_a_composite_score": 5971,
+            "share_with_a_composite_score": 1.0
+          },
+          "Technology / Software": {
+            "member_rows": 3573,
+            "with_a_composite_score": 3569,
+            "share_with_a_composite_score": 0.9988804925832634
+          },
+          "Healthcare Services": {
+            "member_rows": 2324,
+            "with_a_composite_score": 2324,
+            "share_with_a_composite_score": 1.0
+          },
+          "General": {
+            "member_rows": 3581,
+            "with_a_composite_score": 3549,
+            "share_with_a_composite_score": 0.9910639486177045
+          },
+          "Utilities": {
+            "member_rows": 1917,
+            "with_a_composite_score": 1916,
+            "share_with_a_composite_score": 0.9994783515910276
+          },
+          "Banks / Financials": {
+            "member_rows": 5170,
+            "with_a_composite_score": 5170,
+            "share_with_a_composite_score": 1.0
+          },
+          "Real Estate / REITs": {
+            "member_rows": 2084,
+            "with_a_composite_score": 2084,
+            "share_with_a_composite_score": 1.0
+          },
+          "Energy": {
+            "member_rows": 2081,
+            "with_a_composite_score": 2080,
+            "share_with_a_composite_score": 0.9995194617972128
+          },
+          "Telecom / Media": {
+            "member_rows": 1568,
+            "with_a_composite_score": 1568,
+            "share_with_a_composite_score": 1.0
+          },
+          "no sector": {
+            "member_rows": 1,
+            "with_a_composite_score": 0,
+            "share_with_a_composite_score": 0.0
+          }
+        },
+        "status": {
+          "scored": 33959,
+          "no_fundamentals": 31,
+          "no_score": 9,
+          "no sector profile": 1
+        }
+      },
+      "member_rows_not_scored_by_status": {
+        "no_score": 9,
+        "no sector profile": 1,
+        "no_fundamentals": 31
+      },
+      "sector_source_of_the_scored_member_rows": {
+        "rows": 33959,
+        "by_source": {
+          "the platform's profile": 27601,
+          "the Finnhub industry held for a past member": 3273,
+          "Phase 0's fallback by SEC industry code": 3085
+        },
+        "share_on_the_fallback": 0.09084484230984423
+      },
+      "names_of_todays_list_scored_beside": 500
+    },
+    "sp400": {
+      "months_that_count_by_hold": {
+        "21": {
+          "months": 66,
+          "first": "2016-01",
+          "last": "2021-06"
+        },
+        "63": {
+          "months": 64,
+          "first": "2016-01",
+          "last": "2021-04"
+        },
+        "126": {
+          "months": 61,
+          "first": "2016-01",
+          "last": "2021-01"
+        },
+        "252": {
+          "months": 55,
+          "first": "2016-01",
+          "last": "2020-07"
+        }
+      },
+      "the_stored_window_starts": "2021-07-28",
+      "gate_1_membership": {
+        "2016-01": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2016-02": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2016-03": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2016-04": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2016-05": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2016-06": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2016-07": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2016-08": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2016-09": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2016-10": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2016-11": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2016-12": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2017-01": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2017-02": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2017-03": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2017-04": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2017-05": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2017-06": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2017-07": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2017-08": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2017-09": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2017-10": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2017-11": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2017-12": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2018-01": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2018-02": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2018-03": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2018-04": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2018-05": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2018-06": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2018-07": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2018-08": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2018-09": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2018-10": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2018-11": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2018-12": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2019-01": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2019-02": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2019-03": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2019-04": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2019-05": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2019-06": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2019-07": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2019-08": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2019-09": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2019-10": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2019-11": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2019-12": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2020-01": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2020-02": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2020-03": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2020-04": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2020-05": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2020-06": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2020-07": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2020-08": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2020-09": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2020-10": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2020-11": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2020-12": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2021-01": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2021-02": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2021-03": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2021-04": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2021-05": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        },
+        "2021-06": {
+          "keys": 400,
+          "companies": 400,
+          "passes": true
+        }
+      },
+      "gate_2_coverage": {
+        "2016-01": {
+          "companies": 400,
+          "with_a_score": 394,
+          "with_an_entry_price": 400,
+          "with_both": 394,
+          "coverage": 0.985,
+          "passes": true
+        },
+        "2016-02": {
+          "companies": 400,
+          "with_a_score": 396,
+          "with_an_entry_price": 400,
+          "with_both": 396,
+          "coverage": 0.99,
+          "passes": true
+        },
+        "2016-03": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2016-04": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2016-05": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2016-06": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2016-07": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2016-08": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2016-09": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2016-10": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2016-11": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2016-12": {
+          "companies": 400,
+          "with_a_score": 396,
+          "with_an_entry_price": 400,
+          "with_both": 396,
+          "coverage": 0.99,
+          "passes": true
+        },
+        "2017-01": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2017-02": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2017-03": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2017-04": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2017-05": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2017-06": {
+          "companies": 400,
+          "with_a_score": 396,
+          "with_an_entry_price": 400,
+          "with_both": 396,
+          "coverage": 0.99,
+          "passes": true
+        },
+        "2017-07": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2017-08": {
+          "companies": 400,
+          "with_a_score": 396,
+          "with_an_entry_price": 400,
+          "with_both": 396,
+          "coverage": 0.99,
+          "passes": true
+        },
+        "2017-09": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2017-10": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2017-11": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2017-12": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2018-01": {
+          "companies": 400,
+          "with_a_score": 396,
+          "with_an_entry_price": 400,
+          "with_both": 396,
+          "coverage": 0.99,
+          "passes": true
+        },
+        "2018-02": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2018-03": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2018-04": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2018-05": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2018-06": {
+          "companies": 400,
+          "with_a_score": 396,
+          "with_an_entry_price": 400,
+          "with_both": 396,
+          "coverage": 0.99,
+          "passes": true
+        },
+        "2018-07": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2018-08": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2018-09": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2018-10": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2018-11": {
+          "companies": 400,
+          "with_a_score": 396,
+          "with_an_entry_price": 400,
+          "with_both": 396,
+          "coverage": 0.99,
+          "passes": true
+        },
+        "2018-12": {
+          "companies": 400,
+          "with_a_score": 396,
+          "with_an_entry_price": 400,
+          "with_both": 396,
+          "coverage": 0.99,
+          "passes": true
+        },
+        "2019-01": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2019-02": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2019-03": {
+          "companies": 400,
+          "with_a_score": 396,
+          "with_an_entry_price": 400,
+          "with_both": 396,
+          "coverage": 0.99,
+          "passes": true
+        },
+        "2019-04": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2019-05": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2019-06": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2019-07": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2019-08": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2019-09": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2019-10": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2019-11": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2019-12": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2020-01": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2020-02": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2020-03": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2020-04": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2020-05": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2020-06": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2020-07": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2020-08": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2020-09": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2020-10": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2020-11": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2020-12": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2021-01": {
+          "companies": 400,
+          "with_a_score": 396,
+          "with_an_entry_price": 400,
+          "with_both": 396,
+          "coverage": 0.99,
+          "passes": true
+        },
+        "2021-02": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2021-03": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2021-04": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2021-05": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        },
+        "2021-06": {
+          "companies": 400,
+          "with_a_score": 397,
+          "with_an_entry_price": 400,
+          "with_both": 397,
+          "coverage": 0.9925,
+          "passes": true
+        }
+      },
+      "gates": {
+        "months": 66,
+        "before_the_window": [],
+        "first_month": "2016-01",
+        "months_in_the_window": 66,
+        "passing": [
+          "2016-01",
+          "2016-02",
+          "2016-03",
+          "2016-04",
+          "2016-05",
+          "2016-06",
+          "2016-07",
+          "2016-08",
+          "2016-09",
+          "2016-10",
+          "2016-11",
+          "2016-12",
+          "2017-01",
+          "2017-02",
+          "2017-03",
+          "2017-04",
+          "2017-05",
+          "2017-06",
+          "2017-07",
+          "2017-08",
+          "2017-09",
+          "2017-10",
+          "2017-11",
+          "2017-12",
+          "2018-01",
+          "2018-02",
+          "2018-03",
+          "2018-04",
+          "2018-05",
+          "2018-06",
+          "2018-07",
+          "2018-08",
+          "2018-09",
+          "2018-10",
+          "2018-11",
+          "2018-12",
+          "2019-01",
+          "2019-02",
+          "2019-03",
+          "2019-04",
+          "2019-05",
+          "2019-06",
+          "2019-07",
+          "2019-08",
+          "2019-09",
+          "2019-10",
+          "2019-11",
+          "2019-12",
+          "2020-01",
+          "2020-02",
+          "2020-03",
+          "2020-04",
+          "2020-05",
+          "2020-06",
+          "2020-07",
+          "2020-08",
+          "2020-09",
+          "2020-10",
+          "2020-11",
+          "2020-12",
+          "2021-01",
+          "2021-02",
+          "2021-03",
+          "2021-04",
+          "2021-05",
+          "2021-06"
+        ],
+        "failing": [],
+        "share_failing": 0.0,
+        "which_gate_failed": {},
+        "reliable": true
+      },
+      "result_if_not_reliable": null,
+      "why_not_reliable": null,
+      "comparability_check": {
+        "scored_name_dates": 26189,
+        "valuation_coverage": 0.7545152544961625,
+        "valuation_passes": true,
+        "momentum_missing_means": "no twelve-month momentum: fewer than 253 bars handed to the engine (Tane, 10 Dec 2026). A name the engine scored on its six-month fallback has a momentum score and still counts as missing",
+        "momentum_missing_by_month": {
+          "2016-01": 1.0,
+          "2016-02": 1.0,
+          "2016-03": 1.0,
+          "2016-04": 1.0,
+          "2016-05": 1.0,
+          "2016-06": 1.0,
+          "2016-07": 1.0,
+          "2016-08": 1.0,
+          "2016-09": 1.0,
+          "2016-10": 1.0,
+          "2016-11": 1.0,
+          "2016-12": 1.0,
+          "2017-01": 1.0,
+          "2017-02": 0.007556675062972292,
+          "2017-03": 0.010075566750629723,
+          "2017-04": 0.010075566750629723,
+          "2017-05": 0.010075566750629723,
+          "2017-06": 0.012626262626262626,
+          "2017-07": 0.017632241813602016,
+          "2017-08": 0.017676767676767676,
+          "2017-09": 0.020151133501259445,
+          "2017-10": 0.017632241813602016,
+          "2017-11": 0.015113350125944584,
+          "2017-12": 0.010075566750629723,
+          "2018-01": 0.010101010101010102,
+          "2018-02": 0.010075566750629723,
+          "2018-03": 0.010075566750629723,
+          "2018-04": 0.010075566750629723,
+          "2018-05": 0.010075566750629723,
+          "2018-06": 0.010101010101010102,
+          "2018-07": 0.015113350125944584,
+          "2018-08": 0.012594458438287154,
+          "2018-09": 0.012594458438287154,
+          "2018-10": 0.012594458438287154,
+          "2018-11": 0.012626262626262626,
+          "2018-12": 0.015151515151515152,
+          "2019-01": 0.015113350125944584,
+          "2019-02": 0.015113350125944584,
+          "2019-03": 0.015151515151515152,
+          "2019-04": 0.017632241813602016,
+          "2019-05": 0.017632241813602016,
+          "2019-06": 0.012594458438287154,
+          "2019-07": 0.007556675062972292,
+          "2019-08": 0.007556675062972292,
+          "2019-09": 0.007556675062972292,
+          "2019-10": 0.007556675062972292,
+          "2019-11": 0.0025188916876574307,
+          "2019-12": 0.0,
+          "2020-01": 0.0,
+          "2020-02": 0.0,
+          "2020-03": 0.0,
+          "2020-04": 0.0,
+          "2020-05": 0.0,
+          "2020-06": 0.0,
+          "2020-07": 0.0,
+          "2020-08": 0.0,
+          "2020-09": 0.0,
+          "2020-10": 0.0,
+          "2020-11": 0.0,
+          "2020-12": 0.0,
+          "2021-01": 0.005050505050505051,
+          "2021-02": 0.007556675062972292,
+          "2021-03": 0.007556675062972292,
+          "2021-04": 0.010075566750629723,
+          "2021-05": 0.010075566750629723,
+          "2021-06": 0.010075566750629723
+        },
+        "months_with_momentum_missing_for_more_than_a_fifth": [
+          "2016-01",
+          "2016-02",
+          "2016-03",
+          "2016-04",
+          "2016-05",
+          "2016-06",
+          "2016-07",
+          "2016-08",
+          "2016-09",
+          "2016-10",
+          "2016-11",
+          "2016-12",
+          "2017-01"
+        ],
+        "share_of_months": 0.19696969696969696,
+        "momentum_passes": true,
+        "passes": true,
+        "label": null,
+        "beside_it_no_momentum_score_at_all": {
+          "what_this_is": "the same count where 'missing' is no momentum score at all, the reading the code had before Tane's ruling of 10 Dec 2026; shown, it judges nothing",
+          "by_month": {
+            "2016-01": 1.0,
+            "2016-02": 1.0,
+            "2016-03": 0.0,
+            "2016-04": 0.0,
+            "2016-05": 0.0,
+            "2016-06": 0.0,
+            "2016-07": 0.0,
+            "2016-08": 0.0,
+            "2016-09": 0.0,
+            "2016-10": 0.0,
+            "2016-11": 0.0,
+            "2016-12": 0.0,
+            "2017-01": 0.0,
+            "2017-02": 0.0,
+            "2017-03": 0.0,
+            "2017-04": 0.0,
+            "2017-05": 0.0,
+            "2017-06": 0.0,
+            "2017-07": 0.0,
+            "2017-08": 0.0,
+            "2017-09": 0.0,
+            "2017-10": 0.0,
+            "2017-11": 0.0,
+            "2017-12": 0.0,
+            "2018-01": 0.0,
+            "2018-02": 0.0,
+            "2018-03": 0.0,
+            "2018-04": 0.0,
+            "2018-05": 0.0,
+            "2018-06": 0.0,
+            "2018-07": 0.0,
+            "2018-08": 0.0,
+            "2018-09": 0.0,
+            "2018-10": 0.0,
+            "2018-11": 0.0,
+            "2018-12": 0.0,
+            "2019-01": 0.0,
+            "2019-02": 0.0,
+            "2019-03": 0.0,
+            "2019-04": 0.0,
+            "2019-05": 0.0,
+            "2019-06": 0.0,
+            "2019-07": 0.0,
+            "2019-08": 0.0,
+            "2019-09": 0.0,
+            "2019-10": 0.0,
+            "2019-11": 0.0,
+            "2019-12": 0.0,
+            "2020-01": 0.0,
+            "2020-02": 0.0,
+            "2020-03": 0.0,
+            "2020-04": 0.0,
+            "2020-05": 0.0,
+            "2020-06": 0.0,
+            "2020-07": 0.0,
+            "2020-08": 0.0,
+            "2020-09": 0.0,
+            "2020-10": 0.0,
+            "2020-11": 0.0,
+            "2020-12": 0.0,
+            "2021-01": 0.0,
+            "2021-02": 0.0,
+            "2021-03": 0.0,
+            "2021-04": 0.0,
+            "2021-05": 0.0,
+            "2021-06": 0.0
+          },
+          "months_over_a_fifth": [
+            "2016-01",
+            "2016-02"
+          ],
+          "share_of_months": 0.030303030303030304
+        },
+        "scored_rows_with_a_full_year_of_bars_and_no_momentum_score": 0,
+        "scored_rows_without_a_full_year_that_have_a_momentum_score": 4551
+      },
+      "coverage": {
+        "member_rows": 26400,
+        "with_a_composite_score": 26189,
+        "share_with_a_composite_score": 0.9920075757575758,
+        "of_the_scored": {
+          "rows": 26189,
+          "valuation": 0.7545152544961625,
+          "growth": 0.985299171407843,
+          "profitability": 0.9946542441483065,
+          "momentum": 0.9698346634083012,
+          "all_four": 0.7331704150597579
+        },
+        "by_month": {
+          "2016-01": {
+            "member_rows": 400,
+            "with_a_composite_score": 394,
+            "valuation": 0.0,
+            "growth": 0.9670050761421319,
+            "profitability": 0.9974619289340102,
+            "momentum": 0.0,
+            "all_four": 0.0
+          },
+          "2016-02": {
+            "member_rows": 400,
+            "with_a_composite_score": 396,
+            "valuation": 0.7045454545454546,
+            "growth": 0.9671717171717171,
+            "profitability": 0.9924242424242424,
+            "momentum": 0.0,
+            "all_four": 0.0
+          },
+          "2016-03": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7153652392947103,
+            "growth": 0.9798488664987406,
+            "profitability": 0.9924433249370277,
+            "momentum": 1.0,
+            "all_four": 0.7002518891687658
+          },
+          "2016-04": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7204030226700252,
+            "growth": 0.9848866498740554,
+            "profitability": 0.9924433249370277,
+            "momentum": 1.0,
+            "all_four": 0.7103274559193955
+          },
+          "2016-05": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7153652392947103,
+            "growth": 0.9798488664987406,
+            "profitability": 0.9924433249370277,
+            "momentum": 1.0,
+            "all_four": 0.7052896725440806
+          },
+          "2016-06": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7153652392947103,
+            "growth": 0.9798488664987406,
+            "profitability": 0.9924433249370277,
+            "momentum": 1.0,
+            "all_four": 0.7052896725440806
+          },
+          "2016-07": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7128463476070529,
+            "growth": 0.982367758186398,
+            "profitability": 0.9924433249370277,
+            "momentum": 1.0,
+            "all_four": 0.7052896725440806
+          },
+          "2016-08": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7153652392947103,
+            "growth": 0.9848866498740554,
+            "profitability": 0.9924433249370277,
+            "momentum": 1.0,
+            "all_four": 0.707808564231738
+          },
+          "2016-09": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.72544080604534,
+            "growth": 0.982367758186398,
+            "profitability": 0.9949622166246851,
+            "momentum": 1.0,
+            "all_four": 0.7128463476070529
+          },
+          "2016-10": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7304785894206549,
+            "growth": 0.982367758186398,
+            "profitability": 0.9924433249370277,
+            "momentum": 1.0,
+            "all_four": 0.7153652392947103
+          },
+          "2016-11": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7279596977329975,
+            "growth": 0.9773299748110831,
+            "profitability": 0.9899244332493703,
+            "momentum": 1.0,
+            "all_four": 0.7103274559193955
+          },
+          "2016-12": {
+            "member_rows": 400,
+            "with_a_composite_score": 396,
+            "valuation": 0.7272727272727273,
+            "growth": 0.9772727272727273,
+            "profitability": 0.98989898989899,
+            "momentum": 1.0,
+            "all_four": 0.7095959595959596
+          },
+          "2017-01": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7279596977329975,
+            "growth": 0.9773299748110831,
+            "profitability": 0.9899244332493703,
+            "momentum": 1.0,
+            "all_four": 0.7103274559193955
+          },
+          "2017-02": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7304785894206549,
+            "growth": 0.9798488664987406,
+            "profitability": 0.9924433249370277,
+            "momentum": 1.0,
+            "all_four": 0.7128463476070529
+          },
+          "2017-03": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7279596977329975,
+            "growth": 0.9773299748110831,
+            "profitability": 0.9899244332493703,
+            "momentum": 1.0,
+            "all_four": 0.7103274559193955
+          },
+          "2017-04": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7355163727959698,
+            "growth": 0.9773299748110831,
+            "profitability": 0.9899244332493703,
+            "momentum": 1.0,
+            "all_four": 0.7153652392947103
+          },
+          "2017-05": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7355163727959698,
+            "growth": 0.9722921914357683,
+            "profitability": 0.9899244332493703,
+            "momentum": 1.0,
+            "all_four": 0.7128463476070529
+          },
+          "2017-06": {
+            "member_rows": 400,
+            "with_a_composite_score": 396,
+            "valuation": 0.73989898989899,
+            "growth": 0.9747474747474747,
+            "profitability": 0.98989898989899,
+            "momentum": 1.0,
+            "all_four": 0.7146464646464646
+          },
+          "2017-07": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7405541561712846,
+            "growth": 0.9722921914357683,
+            "profitability": 0.9874055415617129,
+            "momentum": 1.0,
+            "all_four": 0.7153652392947103
+          },
+          "2017-08": {
+            "member_rows": 400,
+            "with_a_composite_score": 396,
+            "valuation": 0.7474747474747475,
+            "growth": 0.9772727272727273,
+            "profitability": 0.9873737373737373,
+            "momentum": 1.0,
+            "all_four": 0.7247474747474747
+          },
+          "2017-09": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7556675062972292,
+            "growth": 0.9773299748110831,
+            "profitability": 0.9924433249370277,
+            "momentum": 1.0,
+            "all_four": 0.7329974811083123
+          },
+          "2017-10": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7581863979848866,
+            "growth": 0.9748110831234257,
+            "profitability": 0.9924433249370277,
+            "momentum": 1.0,
+            "all_four": 0.7329974811083123
+          },
+          "2017-11": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7581863979848866,
+            "growth": 0.9748110831234257,
+            "profitability": 0.9924433249370277,
+            "momentum": 1.0,
+            "all_four": 0.7329974811083123
+          },
+          "2017-12": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.760705289672544,
+            "growth": 0.9773299748110831,
+            "profitability": 0.9924433249370277,
+            "momentum": 1.0,
+            "all_four": 0.7380352644836272
+          },
+          "2018-01": {
+            "member_rows": 400,
+            "with_a_composite_score": 396,
+            "valuation": 0.76010101010101,
+            "growth": 0.9772727272727273,
+            "profitability": 0.9924242424242424,
+            "momentum": 1.0,
+            "all_four": 0.7373737373737373
+          },
+          "2018-02": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.760705289672544,
+            "growth": 0.9748110831234257,
+            "profitability": 0.9899244332493703,
+            "momentum": 1.0,
+            "all_four": 0.7380352644836272
+          },
+          "2018-03": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7682619647355163,
+            "growth": 0.982367758186398,
+            "profitability": 0.9899244332493703,
+            "momentum": 1.0,
+            "all_four": 0.7506297229219143
+          },
+          "2018-04": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7682619647355163,
+            "growth": 0.9848866498740554,
+            "profitability": 0.9899244332493703,
+            "momentum": 1.0,
+            "all_four": 0.7531486146095718
+          },
+          "2018-05": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7682619647355163,
+            "growth": 0.9848866498740554,
+            "profitability": 0.9899244332493703,
+            "momentum": 1.0,
+            "all_four": 0.7531486146095718
+          },
+          "2018-06": {
+            "member_rows": 400,
+            "with_a_composite_score": 396,
+            "valuation": 0.7676767676767676,
+            "growth": 0.98989898989899,
+            "profitability": 0.98989898989899,
+            "momentum": 1.0,
+            "all_four": 0.7575757575757576
+          },
+          "2018-07": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7556675062972292,
+            "growth": 0.9848866498740554,
+            "profitability": 0.9899244332493703,
+            "momentum": 1.0,
+            "all_four": 0.7455919395465995
+          },
+          "2018-08": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7556675062972292,
+            "growth": 0.982367758186398,
+            "profitability": 0.9899244332493703,
+            "momentum": 1.0,
+            "all_four": 0.7455919395465995
+          },
+          "2018-09": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.760705289672544,
+            "growth": 0.9848866498740554,
+            "profitability": 0.9949622166246851,
+            "momentum": 1.0,
+            "all_four": 0.7481108312342569
+          },
+          "2018-10": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7581863979848866,
+            "growth": 0.982367758186398,
+            "profitability": 0.9949622166246851,
+            "momentum": 1.0,
+            "all_four": 0.7455919395465995
+          },
+          "2018-11": {
+            "member_rows": 400,
+            "with_a_composite_score": 396,
+            "valuation": 0.7575757575757576,
+            "growth": 0.9823232323232324,
+            "profitability": 0.9949494949494949,
+            "momentum": 1.0,
+            "all_four": 0.7449494949494949
+          },
+          "2018-12": {
+            "member_rows": 400,
+            "with_a_composite_score": 396,
+            "valuation": 0.7525252525252525,
+            "growth": 0.9772727272727273,
+            "profitability": 0.9974747474747475,
+            "momentum": 1.0,
+            "all_four": 0.7424242424242424
+          },
+          "2019-01": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7556675062972292,
+            "growth": 0.9773299748110831,
+            "profitability": 0.9974811083123426,
+            "momentum": 1.0,
+            "all_four": 0.7455919395465995
+          },
+          "2019-02": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7581863979848866,
+            "growth": 0.9773299748110831,
+            "profitability": 0.9974811083123426,
+            "momentum": 1.0,
+            "all_four": 0.7481108312342569
+          },
+          "2019-03": {
+            "member_rows": 400,
+            "with_a_composite_score": 396,
+            "valuation": 0.7651515151515151,
+            "growth": 0.9873737373737373,
+            "profitability": 0.9974747474747475,
+            "momentum": 1.0,
+            "all_four": 0.7575757575757576
+          },
+          "2019-04": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7657430730478589,
+            "growth": 0.9848866498740554,
+            "profitability": 0.9949622166246851,
+            "momentum": 1.0,
+            "all_four": 0.7581863979848866
+          },
+          "2019-05": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7682619647355163,
+            "growth": 0.9848866498740554,
+            "profitability": 0.9949622166246851,
+            "momentum": 1.0,
+            "all_four": 0.760705289672544
+          },
+          "2019-06": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7732997481108312,
+            "growth": 0.982367758186398,
+            "profitability": 0.9949622166246851,
+            "momentum": 1.0,
+            "all_four": 0.7632241813602015
+          },
+          "2019-07": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7808564231738035,
+            "growth": 0.9899244332493703,
+            "profitability": 0.9974811083123426,
+            "momentum": 1.0,
+            "all_four": 0.7707808564231738
+          },
+          "2019-08": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7808564231738035,
+            "growth": 0.9899244332493703,
+            "profitability": 0.9974811083123426,
+            "momentum": 1.0,
+            "all_four": 0.7707808564231738
+          },
+          "2019-09": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.783375314861461,
+            "growth": 0.9848866498740554,
+            "profitability": 0.9974811083123426,
+            "momentum": 1.0,
+            "all_four": 0.7707808564231738
+          },
+          "2019-10": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7884130982367759,
+            "growth": 0.9874055415617129,
+            "profitability": 0.9974811083123426,
+            "momentum": 1.0,
+            "all_four": 0.7758186397984886
+          },
+          "2019-11": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7934508816120907,
+            "growth": 0.9899244332493703,
+            "profitability": 0.9974811083123426,
+            "momentum": 1.0,
+            "all_four": 0.783375314861461
+          },
+          "2019-12": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7959697732997482,
+            "growth": 0.9949622166246851,
+            "profitability": 0.9974811083123426,
+            "momentum": 1.0,
+            "all_four": 0.7909319899244333
+          },
+          "2020-01": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.801007556675063,
+            "growth": 0.9949622166246851,
+            "profitability": 0.9974811083123426,
+            "momentum": 1.0,
+            "all_four": 0.7959697732997482
+          },
+          "2020-02": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.7984886649874056,
+            "growth": 0.9974811083123426,
+            "profitability": 1.0,
+            "momentum": 1.0,
+            "all_four": 0.7959697732997482
+          },
+          "2020-03": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.8035264483627204,
+            "growth": 1.0,
+            "profitability": 1.0,
+            "momentum": 1.0,
+            "all_four": 0.8035264483627204
+          },
+          "2020-04": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.8035264483627204,
+            "growth": 1.0,
+            "profitability": 1.0,
+            "momentum": 1.0,
+            "all_four": 0.8035264483627204
+          },
+          "2020-05": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.8060453400503779,
+            "growth": 1.0,
+            "profitability": 1.0,
+            "momentum": 1.0,
+            "all_four": 0.8060453400503779
+          },
+          "2020-06": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.8060453400503779,
+            "growth": 0.9974811083123426,
+            "profitability": 1.0,
+            "momentum": 1.0,
+            "all_four": 0.8035264483627204
+          },
+          "2020-07": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.8085642317380353,
+            "growth": 0.9974811083123426,
+            "profitability": 1.0,
+            "momentum": 1.0,
+            "all_four": 0.8060453400503779
+          },
+          "2020-08": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.8110831234256927,
+            "growth": 0.9974811083123426,
+            "profitability": 1.0,
+            "momentum": 1.0,
+            "all_four": 0.8085642317380353
+          },
+          "2020-09": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.8110831234256927,
+            "growth": 0.9974811083123426,
+            "profitability": 1.0,
+            "momentum": 1.0,
+            "all_four": 0.8085642317380353
+          },
+          "2020-10": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.8060453400503779,
+            "growth": 0.9974811083123426,
+            "profitability": 1.0,
+            "momentum": 1.0,
+            "all_four": 0.8035264483627204
+          },
+          "2020-11": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.8060453400503779,
+            "growth": 0.9974811083123426,
+            "profitability": 1.0,
+            "momentum": 1.0,
+            "all_four": 0.8035264483627204
+          },
+          "2020-12": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.8060453400503779,
+            "growth": 1.0,
+            "profitability": 1.0,
+            "momentum": 1.0,
+            "all_four": 0.8060453400503779
+          },
+          "2021-01": {
+            "member_rows": 400,
+            "with_a_composite_score": 396,
+            "valuation": 0.8055555555555556,
+            "growth": 0.9974747474747475,
+            "profitability": 0.9974747474747475,
+            "momentum": 1.0,
+            "all_four": 0.8055555555555556
+          },
+          "2021-02": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.8085642317380353,
+            "growth": 0.9949622166246851,
+            "profitability": 0.9949622166246851,
+            "momentum": 1.0,
+            "all_four": 0.8085642317380353
+          },
+          "2021-03": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.8085642317380353,
+            "growth": 0.9949622166246851,
+            "profitability": 0.9949622166246851,
+            "momentum": 1.0,
+            "all_four": 0.8085642317380353
+          },
+          "2021-04": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.8085642317380353,
+            "growth": 0.9974811083123426,
+            "profitability": 0.9974811083123426,
+            "momentum": 1.0,
+            "all_four": 0.8085642317380353
+          },
+          "2021-05": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.8110831234256927,
+            "growth": 0.9974811083123426,
+            "profitability": 1.0,
+            "momentum": 1.0,
+            "all_four": 0.8085642317380353
+          },
+          "2021-06": {
+            "member_rows": 400,
+            "with_a_composite_score": 397,
+            "valuation": 0.8110831234256927,
+            "growth": 0.9924433249370277,
+            "profitability": 1.0,
+            "momentum": 1.0,
+            "all_four": 0.8035264483627204
+          }
+        },
+        "by_sector": {
+          "Banks / Financials": {
+            "rows": 4213,
+            "valuation": 0.6999762639449324,
+            "growth": 0.9978637550439117,
+            "profitability": 0.9995252788986471,
+            "momentum": 0.9710420128174697,
+            "all_four": 0.6890576786138144
+          },
+          "Biotech / Pharma": {
+            "rows": 642,
+            "valuation": 0.8037383177570093,
+            "growth": 0.985981308411215,
+            "profitability": 0.9906542056074766,
+            "momentum": 0.9719626168224299,
+            "all_four": 0.778816199376947
+          },
+          "Energy": {
+            "rows": 1296,
+            "valuation": 0.6489197530864198,
+            "growth": 0.9552469135802469,
+            "profitability": 1.0,
+            "momentum": 0.966820987654321,
+            "all_four": 0.6219135802469136
+          },
+          "General": {
+            "rows": 4465,
+            "valuation": 0.7536394176931691,
+            "growth": 0.9885778275475924,
+            "profitability": 0.9986562150055991,
+            "momentum": 0.9686450167973124,
+            "all_four": 0.7366181410974244
+          },
+          "Healthcare Services": {
+            "rows": 1404,
+            "valuation": 0.7905982905982906,
+            "growth": 0.9572649572649573,
+            "profitability": 0.9935897435897436,
+            "momentum": 0.9722222222222222,
+            "all_four": 0.7621082621082621
+          },
+          "Industrials / Materials": {
+            "rows": 3490,
+            "valuation": 0.7186246418338109,
+            "growth": 0.9914040114613181,
+            "profitability": 0.9991404011461318,
+            "momentum": 0.9702005730659026,
+            "all_four": 0.7042979942693409
+          },
+          "Real Estate / REITs": {
+            "rows": 2379,
+            "valuation": 0.8713745271122321,
+            "growth": 0.9583858764186634,
+            "profitability": 0.9705758722152165,
+            "momentum": 0.9705758722152165,
+            "all_four": 0.8272383354350568
+          },
+          "Retail / Consumer": {
+            "rows": 4311,
+            "valuation": 0.7476223614010671,
+            "growth": 0.9851542565530039,
+            "profitability": 0.9902574808629089,
+            "momentum": 0.972628160519601,
+            "all_four": 0.7151472976107631
+          },
+          "Technology / Software": {
+            "rows": 2124,
+            "valuation": 0.8526365348399246,
+            "growth": 1.0,
+            "profitability": 1.0,
+            "momentum": 0.966572504708098,
+            "all_four": 0.8394538606403014
+          },
+          "Telecom / Media": {
+            "rows": 835,
+            "valuation": 0.6107784431137725,
+            "growth": 0.9964071856287425,
+            "profitability": 0.9976047904191617,
+            "momentum": 0.962874251497006,
+            "all_four": 0.6
+          },
+          "Utilities": {
+            "rows": 1030,
+            "valuation": 0.829126213592233,
+            "growth": 0.9980582524271845,
+            "profitability": 1.0,
+            "momentum": 0.9669902912621359,
+            "all_four": 0.8155339805825242
+          }
+        },
+        "members_by_sector": {
+          "Real Estate / REITs": {
+            "member_rows": 2382,
+            "with_a_composite_score": 2379,
+            "share_with_a_composite_score": 0.9987405541561712
+          },
+          "Technology / Software": {
+            "member_rows": 2124,
+            "with_a_composite_score": 2124,
+            "share_with_a_composite_score": 1.0
+          },
+          "Industrials / Materials": {
+            "member_rows": 3491,
+            "with_a_composite_score": 3490,
+            "share_with_a_composite_score": 0.9997135491263248
+          },
+          "Retail / Consumer": {
+            "member_rows": 4312,
+            "with_a_composite_score": 4311,
+            "share_with_a_composite_score": 0.9997680890538033
+          },
+          "Banks / Financials": {
+            "member_rows": 4412,
+            "with_a_composite_score": 4213,
+            "share_with_a_composite_score": 0.9548957388939256
+          },
+          "Biotech / Pharma": {
+            "member_rows": 642,
+            "with_a_composite_score": 642,
+            "share_with_a_composite_score": 1.0
+          },
+          "Healthcare Services": {
+            "member_rows": 1407,
+            "with_a_composite_score": 1404,
+            "share_with_a_composite_score": 0.997867803837953
+          },
+          "Telecom / Media": {
+            "member_rows": 836,
+            "with_a_composite_score": 835,
+            "share_with_a_composite_score": 0.9988038277511961
+          },
+          "General": {
+            "member_rows": 4466,
+            "with_a_composite_score": 4465,
+            "share_with_a_composite_score": 0.9997760859829825
+          },
+          "Utilities": {
+            "member_rows": 1030,
+            "with_a_composite_score": 1030,
+            "share_with_a_composite_score": 1.0
+          },
+          "Energy": {
+            "member_rows": 1298,
+            "with_a_composite_score": 1296,
+            "share_with_a_composite_score": 0.9984591679506933
+          }
+        },
+        "status": {
+          "scored": 26189,
+          "no_fundamentals": 198,
+          "no_score": 13
+        }
+      },
+      "member_rows_not_scored_by_status": {
+        "no_fundamentals": 198,
+        "no_score": 13
+      },
+      "sector_source_of_the_scored_member_rows": {
+        "rows": 26189,
+        "by_source": {
+          "Phase 0's fallback by SEC industry code": 6533,
+          "the Finnhub industry held for a past member": 5921,
+          "the platform's profile": 13735
+        },
+        "share_on_the_fallback": 0.24945587842223835
+      },
+      "names_of_todays_list_scored_beside": 400
+    }
+  },
+  "scores_files": {
+    "sp500": {
+      "file": "ws00_h2016_scores_sp500.parquet",
+      "rows": 42075,
+      "sha256": "7743ff415302cdc1d8bbedf55f669c452a6a9d1970d5abc3df683ba72ab0a4c9"
+    },
+    "sp400": {
+      "file": "ws00_h2016_scores_sp400.parquet",
+      "rows": 41951,
+      "sha256": "a27889c77f1672a7ef9909a738cf9460b5f35ac1f5e727e15d0b1cc767cc1da0"
+    }
+  },
+  "names_the_lab_could_not_load": {},
+  "minutes": 6.4
+}

@@ -1,0 +1,322 @@
+{
+  "run": {
+    "repo_commit": "509bd92e927d65f3c5cec4a32ba9114088fe2517",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "commit": "509bd92e927d65f3c5cec4a32ba9114088fe2517",
+  "entry": "P1-KNOWN-NULL",
+  "rule": "the registry entry and this script's docstring, both committed before the run",
+  "what_this_is": "a check of the harness on one known-null feature; a harness check, outside the FDR family; run once",
+  "indexes": {
+    "sp500": {
+      "report": [
+        "known_null_sp500.json",
+        "known_null_sp500.md"
+      ],
+      "registered": {
+        "id": "P1-KNOWN-NULL",
+        "file": "phase-1.yaml",
+        "block": "harness_checks_added_12_dec_2026",
+        "status": "pre-registered",
+        "tier": "A",
+        "predicted_sign": 1,
+        "noise_seed": 26121231,
+        "harness_check": true,
+        "commit": "509bd92e927d65f3c5cec4a32ba9114088fe2517"
+      },
+      "verdict_at_the_registered_tier": {
+        "tier": "A",
+        "level": 0.05,
+        "hold": 21,
+        "judged": "the headline rank IC at 21 trading days, on every month, held to both bars",
+        "t": 0.4460340085647933,
+        "students_bar": 1.9839715185235518,
+        "noise_bar": 2.2440804108450996,
+        "noise_features_with_a_t": 4000,
+        "clears_both": false,
+        "reads": "not shown",
+        "in_this_index": {
+          "index": "sp500",
+          "section_6_4": "the headline is judged in the S&P 500 (PROGRAM.md Section 6.4): this is the figure the tier's bar is asked of"
+        }
+      },
+      "fdr_input": {
+        "what_it_is": "the FDR step's input (PROGRAM.md Section 6.4): the larger of the headline's two-sided Student's p at its effective dates less one and the share of the Tier B noise features at or beyond its |t|; no verdict is taken from it",
+        "outside_the_family": true,
+        "p": 0.6948,
+        "t": 0.4460340085647933,
+        "students_p": 0.6565369525371634,
+        "share_of_noise_at_or_beyond_the_t": 0.6948,
+        "noise_features_with_a_t": 20000
+      },
+      "headline_at_21_trading_days": {
+        "mean_ic": 0.002096449329136787,
+        "t": 0.4460340085647933,
+        "dates": 101,
+        "independent_dates": 101.0,
+        "students_bar": 1.9839715185235518,
+        "both_bars_at_5_percent": {
+          "t": 0.4460340085647933,
+          "students_bar": 1.9839715185235518,
+          "noise_bar": 2.2440804108450996,
+          "noise_bar_interval": [
+            2.1710554838279075,
+            2.306632409775796
+          ],
+          "noise_features": 4000,
+          "noise_features_with_a_t": 4000,
+          "share_of_noise_beyond": 0.05,
+          "clears_both": false,
+          "share_of_noise_beyond_the_t": 0.699,
+          "share_of_noise_beyond_the_students_bar": 0.0845,
+          "seed": 26121231
+        },
+        "tier_b": {
+          "t": 0.4460340085647933,
+          "students_bar": 2.870651523836545,
+          "noise_bar": 3.1661628816243934,
+          "noise_bar_interval": [
+            3.1084490562353038,
+            3.2376427195439743
+          ],
+          "noise_features": 20000,
+          "noise_features_with_a_t": 20000,
+          "share_of_noise_beyond": 0.005,
+          "clears_both": false,
+          "share_of_noise_beyond_the_t": 0.6948,
+          "share_of_noise_beyond_the_students_bar": 0.0119,
+          "seed": 26121231,
+          "alpha": 0.005
+        }
+      },
+      "sign_rows": {
+        "discovery": {
+          "mean_ic": 0.008244788095424532,
+          "dates": 70,
+          "holds": true
+        },
+        "validation": {
+          "mean_ic": -0.011786896272158117,
+          "dates": 31,
+          "holds": false
+        }
+      },
+      "incremental": {
+        "controls": [],
+        "ic": null
+      },
+      "fixed_offset_verdicts": {
+        "63": {
+          "t": 1.184609621696262,
+          "clears_both": false
+        },
+        "126": {
+          "t": 1.3911642028339117,
+          "clears_both": false
+        }
+      },
+      "mean_ic_by_hold": {
+        "21": 0.002096449329136787,
+        "63": 0.00813325936455998,
+        "126": 0.01628066926464465,
+        "252": 0.02766007432040279
+      },
+      "months": {
+        "21": {
+          "counted": 101,
+          "dropped": {}
+        },
+        "63": {
+          "counted": 97,
+          "dropped": {
+            "crosses into validation": 2,
+            "crosses into lockbox": 2
+          }
+        },
+        "126": {
+          "counted": 90,
+          "dropped": {
+            "crosses into validation": 5,
+            "crosses into lockbox": 6
+          }
+        },
+        "252": {
+          "counted": 78,
+          "dropped": {
+            "crosses into validation": 12,
+            "crosses into lockbox": 11
+          }
+        }
+      },
+      "coverage": {
+        "names": 50953,
+        "with_a_value": 50953,
+        "pct": 100.0
+      },
+      "stamp": null,
+      "may_be_recorded_as_tested": true,
+      "over_spy_at_21": null,
+      "factor_exposure_computed": false,
+      "names_the_door_refused": {},
+      "seconds": 238.8
+    },
+    "sp400": {
+      "report": [
+        "known_null_sp400.json",
+        "known_null_sp400.md"
+      ],
+      "registered": {
+        "id": "P1-KNOWN-NULL",
+        "file": "phase-1.yaml",
+        "block": "harness_checks_added_12_dec_2026",
+        "status": "pre-registered",
+        "tier": "A",
+        "predicted_sign": 1,
+        "noise_seed": 26121231,
+        "harness_check": true,
+        "commit": "509bd92e927d65f3c5cec4a32ba9114088fe2517"
+      },
+      "verdict_at_the_registered_tier": {
+        "tier": "A",
+        "level": 0.05,
+        "hold": 21,
+        "judged": "the headline rank IC at 21 trading days, on every month, held to both bars",
+        "t": -0.2710683823645946,
+        "students_bar": 1.9839715185235518,
+        "noise_bar": 2.0431290393856774,
+        "noise_features_with_a_t": 4000,
+        "clears_both": false,
+        "reads": "not shown",
+        "in_this_index": {
+          "index": "sp400",
+          "section_6_4": "for promotion PROGRAM.md Section 6.4 asks of the S&P 400 that the feature does not reverse: its headline mean IC is on the predicted side, judged by its sign; its bars are shown, and no verdict for promotion is taken from them",
+          "on_the_predicted_side": false,
+          "clears_both_at_5_percent": false
+        }
+      },
+      "fdr_input": {
+        "what_it_is": "the FDR step's input (PROGRAM.md Section 6.4): the larger of the headline's two-sided Student's p at its effective dates less one and the share of the Tier B noise features at or beyond its |t|; no verdict is taken from it",
+        "outside_the_family": true,
+        "p": null,
+        "why": "the FDR step's test is the entry's S&P 500 headline (PROGRAM.md Section 6.4): its input is in the S&P 500's report"
+      },
+      "headline_at_21_trading_days": {
+        "mean_ic": -0.0012228679243804354,
+        "t": -0.2710683823645946,
+        "dates": 101,
+        "independent_dates": 101.0,
+        "students_bar": 1.9839715185235518,
+        "both_bars_at_5_percent": {
+          "t": -0.2710683823645946,
+          "students_bar": 1.9839715185235518,
+          "noise_bar": 2.0431290393856774,
+          "noise_bar_interval": [
+            1.9930793787203753,
+            2.124961765980488
+          ],
+          "noise_features": 4000,
+          "noise_features_with_a_t": 4000,
+          "share_of_noise_beyond": 0.05,
+          "clears_both": false,
+          "share_of_noise_beyond_the_t": 0.8005,
+          "share_of_noise_beyond_the_students_bar": 0.05825,
+          "seed": 26121231
+        },
+        "tier_b": {
+          "t": -0.2710683823645946,
+          "students_bar": 2.870651523836545,
+          "noise_bar": 2.934546960382588,
+          "noise_bar_interval": [
+            2.888345545175285,
+            2.9865924179562575
+          ],
+          "noise_features": 20000,
+          "noise_features_with_a_t": 20000,
+          "share_of_noise_beyond": 0.005,
+          "clears_both": false,
+          "share_of_noise_beyond_the_t": 0.79555,
+          "share_of_noise_beyond_the_students_bar": 0.00635,
+          "seed": 26121231,
+          "alpha": 0.005
+        }
+      },
+      "sign_rows": {
+        "discovery": {
+          "mean_ic": -0.0007838475931008903,
+          "dates": 70,
+          "holds": false
+        },
+        "validation": {
+          "mean_ic": -0.0022142041563019883,
+          "dates": 31,
+          "holds": false
+        }
+      },
+      "incremental": {
+        "controls": [],
+        "ic": null
+      },
+      "fixed_offset_verdicts": {
+        "63": {
+          "t": -0.7701927460391517,
+          "clears_both": false
+        },
+        "126": {
+          "t": -0.6727343738486135,
+          "clears_both": false
+        }
+      },
+      "mean_ic_by_hold": {
+        "21": -0.0012228679243804354,
+        "63": -0.006342988113632843,
+        "126": -0.008060609290109204,
+        "252": -0.006639442848819464
+      },
+      "months": {
+        "21": {
+          "counted": 101,
+          "dropped": {}
+        },
+        "63": {
+          "counted": 97,
+          "dropped": {
+            "crosses into validation": 2,
+            "crosses into lockbox": 2
+          }
+        },
+        "126": {
+          "counted": 90,
+          "dropped": {
+            "crosses into validation": 5,
+            "crosses into lockbox": 6
+          }
+        },
+        "252": {
+          "counted": 78,
+          "dropped": {
+            "crosses into validation": 12,
+            "crosses into lockbox": 11
+          }
+        }
+      },
+      "coverage": {
+        "names": 40400,
+        "with_a_value": 40400,
+        "pct": 100.0
+      },
+      "stamp": null,
+      "may_be_recorded_as_tested": true,
+      "over_spy_at_21": null,
+      "factor_exposure_computed": false,
+      "names_the_door_refused": {},
+      "seconds": 198.7
+    }
+  },
+  "seconds_for_both_indexes": 438.5
+}

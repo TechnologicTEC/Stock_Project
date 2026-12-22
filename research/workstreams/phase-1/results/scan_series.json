@@ -1,0 +1,401 @@
+{
+  "run": {
+    "repo_commit": "1b9434c700784b56cd5bd7fb43f639517d343fb3",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "files": {
+    "first_pull": 1416,
+    "earlier_pull": 23
+  },
+  "gap_rule": "more than 30 days with no traded bar, starting before 2021-09-01",
+  "names_with_a_gap": 18,
+  "gaps": {
+    "CART": {
+      "has_a_ruling": false,
+      "gaps": [
+        {
+          "days": 1358,
+          "last_bar_before": "2019-12-31",
+          "first_bar_after": "2023-09-19"
+        }
+      ]
+    },
+    "CHK": {
+      "has_a_ruling": false,
+      "gaps": [
+        {
+          "days": 229,
+          "last_bar_before": "2020-06-26",
+          "first_bar_after": "2021-02-10"
+        }
+      ]
+    },
+    "CRC": {
+      "has_a_ruling": false,
+      "gaps": [
+        {
+          "days": 105,
+          "last_bar_before": "2020-07-15",
+          "first_bar_after": "2020-10-28"
+        }
+      ]
+    },
+    "DO": {
+      "has_a_ruling": false,
+      "gaps": [
+        {
+          "days": 705,
+          "last_bar_before": "2020-04-24",
+          "first_bar_after": "2022-03-30"
+        }
+      ]
+    },
+    "DOW": {
+      "has_a_ruling": false,
+      "gaps": [
+        {
+          "days": 579,
+          "last_bar_before": "2017-08-31",
+          "first_bar_after": "2019-04-02"
+        }
+      ]
+    },
+    "EXE": {
+      "has_a_ruling": false,
+      "gaps": [
+        {
+          "days": 229,
+          "last_bar_before": "2020-06-26",
+          "first_bar_after": "2021-02-10"
+        }
+      ]
+    },
+    "GPOR": {
+      "has_a_ruling": false,
+      "gaps": [
+        {
+          "days": 174,
+          "last_bar_before": "2020-11-25",
+          "first_bar_after": "2021-05-18"
+        }
+      ]
+    },
+    "MNK": {
+      "has_a_ruling": false,
+      "gaps": [
+        {
+          "days": 748,
+          "last_bar_before": "2020-10-09",
+          "first_bar_after": "2022-10-27"
+        }
+      ]
+    },
+    "NE": {
+      "has_a_ruling": false,
+      "gaps": [
+        {
+          "days": 314,
+          "last_bar_before": "2020-07-30",
+          "first_bar_after": "2021-06-09"
+        }
+      ]
+    },
+    "OAS": {
+      "has_a_ruling": false,
+      "gaps": [
+        {
+          "days": 42,
+          "last_bar_before": "2020-10-09",
+          "first_bar_after": "2020-11-20"
+        }
+      ]
+    },
+    "PAY": {
+      "has_a_ruling": true,
+      "gaps": [
+        {
+          "days": 1013,
+          "last_bar_before": "2018-08-17",
+          "first_bar_after": "2021-05-26"
+        }
+      ]
+    },
+    "SMCI": {
+      "has_a_ruling": false,
+      "gaps": [
+        {
+          "days": 510,
+          "last_bar_before": "2018-08-22",
+          "first_bar_after": "2020-01-14"
+        }
+      ]
+    },
+    "SN": {
+      "has_a_ruling": false,
+      "gaps": [
+        {
+          "days": 1623,
+          "last_bar_before": "2019-02-19",
+          "first_bar_after": "2023-07-31"
+        }
+      ]
+    },
+    "SPN": {
+      "has_a_ruling": false,
+      "gaps": [
+        {
+          "days": 91,
+          "last_bar_before": "2019-09-26",
+          "first_bar_after": "2019-12-26"
+        }
+      ]
+    },
+    "VAL": {
+      "has_a_ruling": true,
+      "gaps": [
+        {
+          "days": 791,
+          "last_bar_before": "2017-05-31",
+          "first_bar_after": "2019-07-31"
+        },
+        {
+          "days": 262,
+          "last_bar_before": "2020-08-14",
+          "first_bar_after": "2021-05-03"
+        }
+      ]
+    },
+    "BBWI (earlier, asked LB)": {
+      "has_a_ruling": true,
+      "gaps": [
+        {
+          "days": 1061,
+          "last_bar_before": "2021-08-02",
+          "first_bar_after": "2024-06-28"
+        }
+      ]
+    },
+    "DD (earlier, asked DD)": {
+      "has_a_ruling": true,
+      "gaps": [
+        {
+          "days": 641,
+          "last_bar_before": "2017-08-31",
+          "first_bar_after": "2019-06-03"
+        }
+      ]
+    },
+    "VAL (earlier, asked ESV)": {
+      "has_a_ruling": true,
+      "gaps": [
+        {
+          "days": 262,
+          "last_bar_before": "2020-08-14",
+          "first_bar_after": "2021-05-03"
+        }
+      ]
+    }
+  },
+  "same_bars_rule": "the same day, close and volume on 20 days or more",
+  "pairs_with_the_same_bars": 24,
+  "pairs": [
+    {
+      "one": "CR",
+      "other": "CXT (earlier, asked CR)",
+      "same": 2743,
+      "first_same": "2016-01-04",
+      "last_same": "2026-11-30",
+      "has_a_ruling": true
+    },
+    {
+      "one": "DD",
+      "other": "DWDP",
+      "same": 2743,
+      "first_same": "2016-01-04",
+      "last_same": "2026-11-30",
+      "has_a_ruling": true
+    },
+    {
+      "one": "DPS",
+      "other": "KDP",
+      "same": 2743,
+      "first_same": "2016-01-04",
+      "last_same": "2026-11-30",
+      "has_a_ruling": true
+    },
+    {
+      "one": "EHC",
+      "other": "HLS",
+      "same": 2743,
+      "first_same": "2016-01-04",
+      "last_same": "2026-11-30",
+      "has_a_ruling": false
+    },
+    {
+      "one": "FBHS",
+      "other": "FBIN",
+      "same": 2743,
+      "first_same": "2016-01-04",
+      "last_same": "2026-11-30",
+      "has_a_ruling": false
+    },
+    {
+      "one": "FOXA",
+      "other": "TFCFA (earlier, asked FOXA)",
+      "same": 2743,
+      "first_same": "2016-01-04",
+      "last_same": "2026-11-30",
+      "has_a_ruling": true
+    },
+    {
+      "one": "IQV",
+      "other": "Q (earlier, asked Q)",
+      "same": 2743,
+      "first_same": "2016-01-04",
+      "last_same": "2026-11-30",
+      "has_a_ruling": true
+    },
+    {
+      "one": "SW",
+      "other": "WRK",
+      "same": 2743,
+      "first_same": "2016-01-04",
+      "last_same": "2026-11-30",
+      "has_a_ruling": false
+    },
+    {
+      "one": "TNL",
+      "other": "WYN",
+      "same": 2743,
+      "first_same": "2016-01-04",
+      "last_same": "2026-11-30",
+      "has_a_ruling": false
+    },
+    {
+      "one": "UA/UAA",
+      "other": "UAA",
+      "same": 2677,
+      "first_same": "2016-04-08",
+      "last_same": "2026-11-30",
+      "has_a_ruling": true
+    },
+    {
+      "one": "CHK",
+      "other": "EXE",
+      "same": 2587,
+      "first_same": "2016-01-04",
+      "last_same": "2026-11-30",
+      "has_a_ruling": false
+    },
+    {
+      "one": "ASH",
+      "other": "ASH (earlier, asked ASH)",
+      "same": 2563,
+      "first_same": "2016-09-20",
+      "last_same": "2026-11-30",
+      "has_a_ruling": true
+    },
+    {
+      "one": "AA",
+      "other": "AA (earlier, asked AA)",
+      "same": 2551,
+      "first_same": "2016-10-06",
+      "last_same": "2026-11-30",
+      "has_a_ruling": true
+    },
+    {
+      "one": "FTI",
+      "other": "FTI (earlier, asked FTI)",
+      "same": 2482,
+      "first_same": "2017-01-17",
+      "last_same": "2026-11-30",
+      "has_a_ruling": true
+    },
+    {
+      "one": "DD",
+      "other": "DD (earlier, asked DD)",
+      "same": 1885,
+      "first_same": "2019-06-03",
+      "last_same": "2026-11-30",
+      "has_a_ruling": true
+    },
+    {
+      "one": "DD (earlier, asked DD)",
+      "other": "DWDP",
+      "same": 1885,
+      "first_same": "2019-06-03",
+      "last_same": "2026-11-30",
+      "has_a_ruling": true
+    },
+    {
+      "one": "VAL",
+      "other": "VAL (earlier, asked ESV)",
+      "same": 1666,
+      "first_same": "2019-07-31",
+      "last_same": "2026-11-30",
+      "has_a_ruling": true
+    },
+    {
+      "one": "CHFC",
+      "other": "TCF",
+      "same": 1367,
+      "first_same": "2016-01-04",
+      "last_same": "2021-06-08",
+      "has_a_ruling": true
+    },
+    {
+      "one": "HR",
+      "other": "HR@2022-07-21",
+      "same": 1095,
+      "first_same": "2022-07-21",
+      "last_same": "2026-11-30",
+      "has_a_ruling": true
+    },
+    {
+      "one": "APTV (earlier, asked DLPH)",
+      "other": "DLPH",
+      "same": 711,
+      "first_same": "2017-12-05",
+      "last_same": "2020-10-01",
+      "has_a_ruling": true
+    },
+    {
+      "one": "DD",
+      "other": "DOW",
+      "same": 420,
+      "first_same": "2016-01-04",
+      "last_same": "2017-08-31",
+      "has_a_ruling": true
+    },
+    {
+      "one": "DOW",
+      "other": "DWDP",
+      "same": 420,
+      "first_same": "2016-01-04",
+      "last_same": "2017-08-31",
+      "has_a_ruling": true
+    },
+    {
+      "one": "CHRD",
+      "other": "OAS",
+      "same": 405,
+      "first_same": "2020-11-20",
+      "last_same": "2022-07-01",
+      "has_a_ruling": false
+    },
+    {
+      "one": "VAL",
+      "other": "VAL@2017-06-02",
+      "same": 355,
+      "first_same": "2016-01-04",
+      "last_same": "2017-05-31",
+      "has_a_ruling": true
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+# Rules that hold for every research session
+
+These are Tane's standing rules for work in `research/`. A starter prompt
+says "follow research/RULES.md" instead of repeating them. Where a rule here
+and `research/PROGRAM.md` differ, ask. Moved here from the starter prompts on
+7 Dec 2026; each section headed "Added on" holds what was added that day
+(this line corrected on 14 Dec 2026: it said "the last section").
+
+## Where the work happens
+
+- Phase 1 is on branch `research/phase-1`, in the working copy
+  `.claude/worktrees/research-phase-1`. Work there. Do not switch the main
+  folder's branch, do not make a second Phase 1 branch, and do not push.
+  Nothing goes to `main`. The branch is squashed at merge. Before it is
+  squashed, the full branch is tagged locally `research/phase-1-archive`, as
+  Phase 0's was (`research/phase-0-archive`). That tag is never pushed.
+- Every research script starts on the lab's scratch database:
+  `guard.use_scratch(paths.scratch_db())` (`research.lab0.guard`,
+  `research.lab.paths`), or `pull.start_up()` / `pull.start_up_sec()` for a
+  pull. With no path, `use_scratch` opens the working copy's own file, which
+  is an empty one in a new worktree.
+- To run a lab script from the working copy, set `RESEARCH_DATA_ROOT` to the
+  main folder's `research/data`. For a pull, set `RESEARCH_ENV_FILE` to the
+  main folder's `.env`. A price pull reads only the two Alpaca market-data key
+  lines from it; an SEC step reads only `EDGAR_USER_AGENT`. Nothing else, ever.
+
+## Outside sources
+
+- Alpaca: read only, only between noon and midnight NZ, at most 100 calls a
+  minute.
+- SEC: 0.11 s apart, one script at a time.
+- A dry run with the call count first, shown to Tane. A dry run makes no call
+  (`pull.no_network`; every new script with a dry run is wrapped in
+  `no_network_on_a_dry_run`). Where a dry run says a list is not saved, fetch
+  the lists first and count again.
+- No Finnhub call without asking.
+- Production is read-only, through `research/lab0/prod_read.py` only, and not
+  from the working copy (it may not read production's address). No production
+  code, schema, bot, schedule or data change without asking.
+
+## The locks
+
+- **The lock on 2016-2021 lifted on 10 Dec 2026, with `WS00-H2016`'s result
+  recorded** (Tane, 10 Dec 2026; registry `ws-00.yaml`). Returns and scores
+  dated before 1 September 2021 may now be computed and read on this branch;
+  the lab's returns function hands them out. `CLAUDE.md` on `main` still
+  carries the lock's words: they change at the merge, not before (his word).
+- **The lockbox stays locked until Phase 3**: no new feature gets a return
+  entered in a month from June 2024 on. The lab's returns function refuses
+  one.
+- **`WS00-H2016` has run. No re-run and no variation of any kind** (Tane, 10
+  Dec 2026). Neither stage of `ws00_h2016_run.py` is called again, not even
+  to watch it refuse. Its result stands as recorded, with the data it ran on,
+  whatever is later found or fixed in the lab's tables. The S&P 400's
+  sector-neutral figure (t -2.06) gets no follow-up of any kind on that
+  window.
+- `research/lab0` is not edited without Tane's go. The biotech sector fix is
+  a production fix: it is brought to him with what it would touch, and
+  nothing is changed before his word.
+
+## How a measurement is made
+
+- A rule, tolerance or sample is written down and committed before the data
+  it judges is read. If a check fails, stop and bring Tane what failed. Keep
+  every run's result file. Do not change a rule to make a check pass.
+- A result file is never written over: scripts write through
+  `research.lab.results.write_new`. To run a script again, rename its earlier
+  result (`_run1`, ...) and commit it first, with a line saying why it is
+  run again.
+- Measure a suggestion before you put it to Tane. Do not adopt a rule he has
+  not chosen.
+- A company is never guessed, and a guess from amounts is not a finding. A
+  label made for scoring is not a finding either. Look for an earlier
+  measurement before calling something new. Count the plain word as a check
+  on any search pattern. What the rules do not settle is listed for him.
+
+## How code is written and committed
+
+- Test first, and see each test fail (use an empty stub where a test would
+  otherwise fail only for want of the module).
+- Write and change files with the file tools only: no shell here-documents
+  for file edits.
+- **The hook is the check** (Tane, 12 Dec 2026, session 3). The pre-commit
+  hook runs the research tests and refuses a commit on any failure or
+  error. Never bypass it (no `--no-verify`). No second run by hand just
+  before a commit. When any run fails, show the FAILED lines with the last
+  line before running anything again; the hook prints them last. The hook
+  is in the main folder's `.git/hooks`, on this PC only: it runs for every
+  working copy of the repository here, and it is not part of a commit.
+- Commit after each step or decision. No Claude attribution.
+- Nothing per account is published. No path that names a folder on one
+  computer in a committed file. The tags `research/phase-0-archive` and
+  `research/phase-1-archive` are never pushed.
+
+## How to report
+
+- Plain English, bottom line first, numbers grounded in data.
+- NZ time, read from the clock or from `git log`. **Read the clock before
+  writing any time** (times were written ahead of it on 4, 5 and 7 Dec).
+- Before stopping at the end of a session, bring `HANDOFF.md`, `LOG.md` and
+  `CHANGELOG.md` fully up to date, with one starter prompt for the next
+  session. A new `HANDOFF.md` replaces the old one: the old one is not
+  copied into the archive (Tane, 11 Dec 2026). Git keeps every version.
+
+## Added on 7 Dec 2026
+
+- **A dry run must count exactly what the run will fetch.** One counted only
+  the filing lists an event needed (13) while the fetch took every older list
+  of a company (55). Count with the same function that fetches.
+- **Every ruling on what an event is cites a filing and a sentence.** A
+  vendor's record (Alpaca's typed list, or how it writes a rate) may sort the
+  work; it rules nothing.
+- **Say whose list a count used.** A count of what Phase 0's correction
+  touches was made on the lab's lists and reported as Phase 0's panels; Phase
+  0's own lists are shorter.
+- **A fix to the inputs of `WS00-H2016` is an implementation fix**, recorded
+  under it before the run, with what it touches counted first.
+- **A failure inside 2021-26 is a production item too**: bring it to Tane
+  with what production's prices show. A production fix is his to decide, on
+  its own branch.
+- **A research script names its price source, and Yahoo Finance is never
+  one** (added that night, after 4 fetches from Yahoo that nobody counted).
+  The engine picks a source by itself, and with nothing set and no key it
+  picks Yahoo. Set `PRICE_HISTORY_SOURCE` to `alpaca` before the engine is
+  asked for a bar (a pull's start-up does). The lab enforces it
+  (`research/lab/price_source.py`, put in place by importing `research.lab`):
+  in a research run, asking for bars with no source named is an error, never
+  a fallback. A script that only reads stored bars reads the store
+  (`engine.cache.get_price_history(ticker, "alpaca", ...)`) and never calls
+  `ensure_cached` or `get_history_df` with a span that runs past the stored
+  days: those fetch.
+- **A script that should make no call runs inside `pull.no_network()`.** If
+  it is not a pull, it has no business on the network, and this makes that
+  true instead of assumed.
+- **A figure carried into a check names its result file and commit** (added
+  that evening). A check was held to "233 rows" that had been right for 27
+  minutes: a ruling changed the table it was measured on, and nobody measured
+  again. When a ruling changes a table, every figure measured on it before is
+  out of date until it is measured again.
+
+## Added on 8 Dec 2026
+
+- **A figure goes into a file only after the run that produces it, copied
+  from its output.** A hand-over's test count was written before the run it
+  named. It matched; that is luck, not a measurement.
+- **No time is written ahead of the clock, and a test checks it.**
+  `tests/research/test_lab_clock_check.py` fails if any time written today in
+  `LOG.md`, `CHANGELOG.md`, `HANDOFF.md`, `archive/HANDOFF-archive.md` or the
+  registry is later than the clock. It is part of the research tests, which run before
+  each commit. In a workstream's own `HANDOFF.md` and `LOG.md` the rule holds
+  by hand: the test does not read them (Tane, 22 Dec 2026).
+- **The 24 Phase 0 scripts outside the price-source guard stay as they ran.**
+  Any one of them run again in Phase 1 gets the import line (`research.lab`)
+  then, and comes off the list in `tests/research/test_lab_script_scan.py`.
+- **When a test fails, write down its name before running anything again**
+  (added that evening). A research test failed once at 4:37pm and passed four
+  minutes later; nobody had its name, so what failed is a guess.
+- **What is brought to Tane, and what is recorded without asking** (added
+  that night, his words): "an item that touches no member month in the test
+  window, or moves no member hold by more than 1%, is recorded as a known
+  limit without asking me. Bring me only what is above that line." The size
+  is read from price levels, never from a return. A workstream records its
+  known limits in its findings report, under "Data" (Tane, 22 Dec 2026).
+- **A pull needs its count shown to Tane and his go, unless his ruling names
+  the count** (added that night). A rule of his that needs calls does not
+  carry the calls with it.
+- **Wherever a spin-off's terms and a close are cited and checked, the
+  engine's factor is used, whatever the gap** (added that night). A gap is
+  a reason to check the terms and the close, not a threshold.
+
+## Added on 10 Dec 2026
+
+- **The `WS00-H2016` run refuses an unclean working copy and writes its
+  commit into its result.** The commit stage 1 runs from is tagged locally,
+  `research/ws00-h2016-run`. That tag is never pushed.
+- **Stage 2 of `WS00-H2016` runs in the background, and nothing in the
+  working copy is touched until its result file is written.**
+- **Added that night.** The tag of the commit stage 1 runs from is
+  `research/ws00-h2016-run-2`. `research/ws00-h2016-run` stays on `1c8cc0b`,
+  the record of the first attempt, whose stage 2 stopped with an error
+  before any result. Neither is ever pushed.
+- **A smoke run of a script in stages runs one stage a command**, each a
+  process of its own, sharing only the files the real stages share. A smoke
+  that runs two stages in one process lets the second find what the first
+  left in memory, and proves less than it looks to.
+
+## Added on 11 Dec 2026: the archives, and how much is read
+
+- **Where the older records are.** `LOG.md` and `CHANGELOG.md` hold the
+  entries from 10 Dec 2026 on. Everything dated before that is in
+  `archive/LOG-archive.md` and `archive/CHANGELOG-archive.md`; the hand-overs
+  up to 10 Dec 2026 are in `archive/HANDOFF-archive.md` (the three were moved
+  into `research/archive/` later on 11 Dec 2026). The settled blocks of
+  `WS00-H2016` (its registration, every ruling, the records of both stages)
+  are in `registry/ws-00-archive.yaml`; its result, its corrections list and
+  a pointer stay in `registry/ws-00.yaml`, where the lock reads the result.
+  Moved word for word on 11 Dec 2026; nothing was deleted
+  (`research/workstreams/phase-1/housekeeping_archive.py`). An archive is a
+  record of what was written then: it is not added to and not reworded.
+- **Read the last entry of a long file with a search or a tail, not the
+  whole file.** Find the last `## ` heading, then read from there.
+- **Read no file over 500 lines whole unless the step needs it.** Search it,
+  then read the part.
+- **Scripts and test runs print summaries, not tables.** The rows go into
+  the result file; the screen gets the counts.
+- **Use a subagent for a broad search across many files.** It brings back
+  the conclusion with the file and line, not the files.
+- **Every real dividend is taken out of the adjusted series exactly once,
+  whatever doubled it** (Tane, 11 Dec 2026), by the materiality rule.
+- **Data clean-up for Phase 1 stops after the fixes of 11 Dec and (b), (d)
+  and (e)** (his word). Anything found later goes through the materiality
+  rule during Phase 2: above the line it is brought to him, below it it is
+  recorded as a known limit.
+
+## Added on 12 Dec 2026: what a workstream session needs that was missing
+
+Tane approved the refreshed workstream prompt that day (`PROGRAM.md` Section
+11.2) and asked that every standing rule be here and not in the prompt.
+Every rule above holds for a workstream session as written, except the two
+lines this section replaces for it.
+
+- **Where a workstream works.** The first bullet of "Where the work
+  happens" is Phase 1's. A workstream session works in its own git worktree,
+  on branch `research/ws-XX-<name>`, started from `main` after the Phase 1
+  merge, in the main folder's `.claude/worktrees/`. It writes only inside the paths `PROGRAM.md` Section 9 lists, the
+  one list of them (Tane, 14 Dec 2026).
+  **It does not push,** and nothing of it goes to `main`: the lead merges.
+- **A workstream's own records.** "How to report" asks for `HANDOFF.md`,
+  `LOG.md` and `CHANGELOG.md` to be brought up to date: that is the lead's.
+  A workstream keeps `research/workstreams/ws_XX/HANDOFF.md` and
+  `research/workstreams/ws_XX/LOG.md` (an underscore since 14 Dec 2026, so
+  the folder imports), reads its own HANDOFF after
+  `research/HANDOFF.md`, and brings both up to date before it stops. It
+  writes nothing to `research/LOG.md`. The lead adds one line there at the
+  merge.
+- **The hook is the check, for a workstream too** (Tane, 12 Dec 2026,
+  session 3). The pre-commit hook runs the research tests at
+  every commit, in the working copy being committed, and refuses the commit
+  on any failure or error. Never bypass it (no `--no-verify`), and make no
+  second run by hand just before a commit. Read the line the hook prints:
+  the last line of pytest, which says how many passed (for example "1,726
+  passed, 3 skipped"). When any run fails, a commit's or one made by hand,
+  show the lines that start FAILED with the last line before running
+  anything again. One commit a command. (Six commits were made in one
+  command with their tests on 12 Dec 2026.)
+- **One person, two names.** `PROGRAM.md` calls Tane "Delta".
+
+## Added on 13 Dec 2026: how a session is run
+
+Tane's answers to the usage check, in his words (report 01b is kept in the
+archive tag).
+
+*For a workstream (Tane, 14 Dec 2026, his ruling 6.12 on report 01a):*
+this section holds for a workstream session too, except that a workstream
+reads its own `HANDOFF.md` and `LOG.md` at the start, and reads its own
+statistics from the harness.
+
+- **One piece of work a session.** A session writes its hand-over at each
+  natural stop and stops. When Tane says the context is past about 400,000
+  tokens, finish the current step, write the hand-over and stop.
+- **The starter reading is `RULES.md`, `HANDOFF.md` and the last entry of
+  `LOG.md`.** The changelog is not read at the start: `HANDOFF.md` must
+  stand on its own. A changelog entry is read only when the hand-over names
+  it for a step, by searching for that one heading.
+- **A changelog entry says what was done, why, any ruling in Tane's words,
+  and each figure with its file.** About half the length of the entries of
+  12 Dec. Every ruling and figure stays. The hand-over is written once, at
+  the end.
+- **A file over 500 lines is read in parts.** A large output that Claude
+  Code saves to a file is searched, never read whole. A command that reads
+  a result file prints only the fields the step needs.
+- **Subagents, by model.** Searching files, finding where something is,
+  summarising a long file or test output: haiku or sonnet. Mechanical edits
+  to an exact spec, boilerplate tests, running scripts and reporting
+  counts: sonnet. Building lab code to a plan: opus. Rulings, statistics,
+  design, review of a subagent's work, audits: the lead. The lead checks
+  what a subagent hands back before it is used.
+
+## Added on 14 Dec 2026: his rulings on the audit (report 01a)
+
+*For a workstream (Tane, 20 Dec 2026, his ruling 4 on report 01c):* this
+section holds for a workstream session too. What it asks of the lead is the
+lead's.
+
+- **`WinError 1450` at collection means the PC ran short of memory, not
+  that a test is broken** (Tane, 14 Dec 2026, H1). The hook runs four test
+  workers since that day. A run that stops at collection with `OSError:
+  [WinError 1450]`, an `ImportError` and "Different tests were collected"
+  failed for want of memory. Show its FAILED and ERROR lines with the last
+  line, as for any failure; then wait until no other test run or heavy
+  script is going, and commit again. Nothing is changed for it.
+- **An exception to "every ruling on what an event is cites a filing and a
+  sentence" (7 Dec), his word, 14 Dec 2026 (2.1):** two tables,
+  `dividends_of_another_company.csv` and `dividends_listed_twice.csv`, are
+  ruled from the vendor's lists and his rulings, since their values were
+  checked. Each row names the result file that read it. No other table is
+  excepted.
+- **The hook's time line is five minutes with one session working and seven
+  with two** (Tane, 22 Dec 2026, his second word that day; it was three from
+  13 Dec; put here on his ruling 1.7 of 14 Dec, since a hand-over is replaced
+  each session). The hook runs four workers to stay under it (H1). **A
+  session runs nothing of its own beside a commit** (the same word): it waits
+  for the hook to finish. A time over the line with
+  another program busy on the PC is noted in the log and not brought to him.
+  Any other time over it: the lead brings it to him; a workstream notes it
+  in its own log and tells the lead.
+- **Any script that asks the engine for bars runs inside
+  `pull.no_network()`** (Tane, 14 Dec 2026, 3.3). The engine can write notes
+  into the cache table and can try to fetch (P1-C3's run of 7 Dec left 808
+  rows in the scratch database).
+- **A number check for a Phase 2 report names the exact path of each
+  figure** in its result file (Tane, 14 Dec 2026, 5.3). Phase 1's check
+  passes a figure if any value on a path holding every hint rounds to it;
+  Phase 2's own checks do not.
+- **Where a workstream writes is the one list in `PROGRAM.md` Section 9**
+  (Tane, 14 Dec 2026, 6.5): `research/lab/features/ws_XX/`,
+  `research/workstreams/ws_XX/` (with its `HANDOFF.md` and `LOG.md`),
+  `research/registry/ws_XX.yaml`, `research/findings/ws_XX.md`,
+  `tests/research/ws_XX/`, and a request in `research/requests/`.
+- **Before a workstream's branch is merged, the lead checks it changes
+  nothing outside Section 9's list; the lead's registry files and
+  `research/lab/` above all** (Tane, 14 Dec 2026, his word on session B1's
+  first reading). A change to a lead's registry file is accepted only when
+  it came from `main`.
+
+## Added on 22 Dec 2026: his rulings on the delta check (report 01c)
+
+His rulings of 20 Dec 2026, unless a line says otherwise. They hold for
+every session, the workstreams' above all.
+
+- **How a workstream's script is run**: from its worktree's top, as a module:
+  `python -m research.workstreams.ws_XX.<script>`. Run by its path it cannot
+  import the lab. (Phase 1's scripts each carry lines of their own for that.)
+- **"A workstream does not pull data: it writes a request in
+  research/requests/ and the lead pulls, so the pull rules hold with several
+  workstreams at once."** The rules above on pulls are the lead's. What a
+  request holds is in `PROGRAM.md` Section 9.
+- **"A literature note goes in the workstream's own folder, and the lead
+  moves it to research/literature/ at its merge."**
+- **"A red team reproduces a number from the report and the committed code; a
+  run again only on the lead's word."**
+- **"On a stamp the session stops; the second index is not run until I
+  rule."** A stamp is the harness's "suspect". The lead's word that clears it
+  is a `clears_<date>` line in `phase-1.yaml` to `phase-4.yaml`.
+- **How the lead's word reaches a workstream** (a run again, a clearance): the
+  lead commits it on `main`, and the workstream merges `main` into its branch.
+- **At most two workstream sessions run at once.**
+- **No session of the research program uses the Supabase connector or
+  plugin**, even where one is offered.

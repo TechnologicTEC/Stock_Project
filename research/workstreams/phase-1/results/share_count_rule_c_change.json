@@ -1,0 +1,1791 @@
+{
+  "run": {
+    "repo_commit": "cc2990f3fbb34c7b669b01c0ff3a64a60798cdf2",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "rule C with Tane's change, measured before it is built; nothing is changed",
+  "shell_under_shares": 100000,
+  "name_months_with_a_count_today": 110448,
+  "what_must_hold": {
+    "1_no_wrong_spike_is_used": true,
+    "2_no_count_of_the_four_held_lasting_errors_is_used": true,
+    "3_no_more_name_months_on_a_wrong_count_than_rule_c_name_by_name": true,
+    "4_no_count_accepted_after_a_shell_is_wrong": true
+  },
+  "all_four_hold": true,
+  "every_name_month": {
+    "C as measured": [
+      {
+        "what_is_used": "the newest count, as today",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "",
+        "name_months": 110246
+      },
+      {
+        "what_is_used": "the last accepted count instead",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "a spike: one count that comes back",
+        "name_months": 49
+      },
+      {
+        "what_is_used": "the newest count, as today",
+        "that_count_is": "WRONG",
+        "the_jump_that_made_the_newest_pending": "",
+        "name_months": 43
+      },
+      {
+        "what_is_used": "the last accepted count instead",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "a new level that lasts",
+        "name_months": 43
+      },
+      {
+        "what_is_used": "the last accepted count instead",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "a lasting error: several counts that come back",
+        "name_months": 19
+      },
+      {
+        "what_is_used": "no count",
+        "that_count_is": "",
+        "the_jump_that_made_the_newest_pending": "a new level that lasts",
+        "name_months": 19
+      },
+      {
+        "what_is_used": "no count",
+        "that_count_is": "",
+        "the_jump_that_made_the_newest_pending": "a lasting error: several counts that come back",
+        "name_months": 17
+      },
+      {
+        "what_is_used": "no count",
+        "that_count_is": "",
+        "the_jump_that_made_the_newest_pending": "far from the count before, and the last count",
+        "name_months": 6
+      },
+      {
+        "what_is_used": "the last accepted count instead",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "far from the count before, and the last count",
+        "name_months": 4
+      },
+      {
+        "what_is_used": "no count",
+        "that_count_is": "",
+        "the_jump_that_made_the_newest_pending": "a spike: one count that comes back",
+        "name_months": 2
+      }
+    ],
+    "C with the change": [
+      {
+        "what_is_used": "the newest count, as today",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "",
+        "name_months": 110263
+      },
+      {
+        "what_is_used": "the last accepted count instead",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "a spike: one count that comes back",
+        "name_months": 49
+      },
+      {
+        "what_is_used": "the newest count, as today",
+        "that_count_is": "WRONG",
+        "the_jump_that_made_the_newest_pending": "",
+        "name_months": 43
+      },
+      {
+        "what_is_used": "the last accepted count instead",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "a new level that lasts",
+        "name_months": 33
+      },
+      {
+        "what_is_used": "the last accepted count instead",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "a lasting error: several counts that come back",
+        "name_months": 19
+      },
+      {
+        "what_is_used": "no count",
+        "that_count_is": "",
+        "the_jump_that_made_the_newest_pending": "a lasting error: several counts that come back",
+        "name_months": 17
+      },
+      {
+        "what_is_used": "no count",
+        "that_count_is": "",
+        "the_jump_that_made_the_newest_pending": "a new level that lasts",
+        "name_months": 12
+      },
+      {
+        "what_is_used": "the newest count, as today",
+        "that_count_is": "not judged",
+        "the_jump_that_made_the_newest_pending": "",
+        "name_months": 6
+      },
+      {
+        "what_is_used": "no count",
+        "that_count_is": "",
+        "the_jump_that_made_the_newest_pending": "far from the count before, and the last count",
+        "name_months": 3
+      },
+      {
+        "what_is_used": "no count",
+        "that_count_is": "",
+        "the_jump_that_made_the_newest_pending": "a spike: one count that comes back",
+        "name_months": 2
+      },
+      {
+        "what_is_used": "the last accepted count instead",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "far from the count before, and the last count",
+        "name_months": 1
+      }
+    ],
+    "C with the line at 10,000": [
+      {
+        "what_is_used": "the newest count, as today",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "",
+        "name_months": 110257
+      },
+      {
+        "what_is_used": "the last accepted count instead",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "a spike: one count that comes back",
+        "name_months": 49
+      },
+      {
+        "what_is_used": "the newest count, as today",
+        "that_count_is": "WRONG",
+        "the_jump_that_made_the_newest_pending": "",
+        "name_months": 43
+      },
+      {
+        "what_is_used": "the last accepted count instead",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "a new level that lasts",
+        "name_months": 35
+      },
+      {
+        "what_is_used": "the last accepted count instead",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "a lasting error: several counts that come back",
+        "name_months": 19
+      },
+      {
+        "what_is_used": "no count",
+        "that_count_is": "",
+        "the_jump_that_made_the_newest_pending": "a lasting error: several counts that come back",
+        "name_months": 17
+      },
+      {
+        "what_is_used": "no count",
+        "that_count_is": "",
+        "the_jump_that_made_the_newest_pending": "a new level that lasts",
+        "name_months": 16
+      },
+      {
+        "what_is_used": "the newest count, as today",
+        "that_count_is": "not judged",
+        "the_jump_that_made_the_newest_pending": "",
+        "name_months": 6
+      },
+      {
+        "what_is_used": "no count",
+        "that_count_is": "",
+        "the_jump_that_made_the_newest_pending": "far from the count before, and the last count",
+        "name_months": 3
+      },
+      {
+        "what_is_used": "no count",
+        "that_count_is": "",
+        "the_jump_that_made_the_newest_pending": "a spike: one count that comes back",
+        "name_months": 2
+      },
+      {
+        "what_is_used": "the last accepted count instead",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "far from the count before, and the last count",
+        "name_months": 1
+      }
+    ],
+    "C with the line at 1,000,000": [
+      {
+        "what_is_used": "the newest count, as today",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "",
+        "name_months": 110263
+      },
+      {
+        "what_is_used": "the last accepted count instead",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "a spike: one count that comes back",
+        "name_months": 49
+      },
+      {
+        "what_is_used": "the newest count, as today",
+        "that_count_is": "WRONG",
+        "the_jump_that_made_the_newest_pending": "",
+        "name_months": 43
+      },
+      {
+        "what_is_used": "the last accepted count instead",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "a new level that lasts",
+        "name_months": 33
+      },
+      {
+        "what_is_used": "the last accepted count instead",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "a lasting error: several counts that come back",
+        "name_months": 19
+      },
+      {
+        "what_is_used": "no count",
+        "that_count_is": "",
+        "the_jump_that_made_the_newest_pending": "a lasting error: several counts that come back",
+        "name_months": 17
+      },
+      {
+        "what_is_used": "no count",
+        "that_count_is": "",
+        "the_jump_that_made_the_newest_pending": "a new level that lasts",
+        "name_months": 12
+      },
+      {
+        "what_is_used": "the newest count, as today",
+        "that_count_is": "not judged",
+        "the_jump_that_made_the_newest_pending": "",
+        "name_months": 6
+      },
+      {
+        "what_is_used": "no count",
+        "that_count_is": "",
+        "the_jump_that_made_the_newest_pending": "far from the count before, and the last count",
+        "name_months": 3
+      },
+      {
+        "what_is_used": "no count",
+        "that_count_is": "",
+        "the_jump_that_made_the_newest_pending": "a spike: one count that comes back",
+        "name_months": 2
+      },
+      {
+        "what_is_used": "the last accepted count instead",
+        "that_count_is": "good",
+        "the_jump_that_made_the_newest_pending": "far from the count before, and the last count",
+        "name_months": 1
+      }
+    ]
+  },
+  "name_months_on_a_wrong_count": {
+    "C as measured": {
+      "name_months": 43,
+      "by_name": {
+        "DOW": 1,
+        "ARNC": 38,
+        "HXL": 4
+      }
+    },
+    "C with the change": {
+      "name_months": 43,
+      "by_name": {
+        "DOW": 1,
+        "ARNC": 38,
+        "HXL": 4
+      }
+    },
+    "C with the line at 10,000": {
+      "name_months": 43,
+      "by_name": {
+        "DOW": 1,
+        "ARNC": 38,
+        "HXL": 4
+      }
+    },
+    "C with the line at 1,000,000": {
+      "name_months": 43,
+      "by_name": {
+        "DOW": 1,
+        "ARNC": 38,
+        "HXL": 4
+      }
+    }
+  },
+  "name_months_with_no_count": {
+    "C as measured": {
+      "name_months": 44,
+      "names": 16,
+      "the_most": [
+        [
+          "GRMN",
+          9
+        ],
+        [
+          "TXNM",
+          6
+        ],
+        [
+          "LIN",
+          4
+        ],
+        [
+          "WBD",
+          4
+        ],
+        [
+          "CHTR",
+          3
+        ],
+        [
+          "SKYD",
+          3
+        ],
+        [
+          "AJG",
+          2
+        ],
+        [
+          "BKR",
+          2
+        ],
+        [
+          "CRWD",
+          2
+        ],
+        [
+          "OLN",
+          2
+        ],
+        [
+          "NXT",
+          2
+        ],
+        [
+          "YUM",
+          1
+        ],
+        [
+          "DXC",
+          1
+        ],
+        [
+          "HPQ",
+          1
+        ],
+        [
+          "CTRA",
+          1
+        ],
+        [
+          "TGNA",
+          1
+        ]
+      ]
+    },
+    "C with the change": {
+      "name_months": 34,
+      "names": 12,
+      "the_most": [
+        [
+          "GRMN",
+          9
+        ],
+        [
+          "TXNM",
+          6
+        ],
+        [
+          "WBD",
+          4
+        ],
+        [
+          "CHTR",
+          3
+        ],
+        [
+          "AJG",
+          2
+        ],
+        [
+          "CRWD",
+          2
+        ],
+        [
+          "OLN",
+          2
+        ],
+        [
+          "NXT",
+          2
+        ],
+        [
+          "YUM",
+          1
+        ],
+        [
+          "HPQ",
+          1
+        ],
+        [
+          "CTRA",
+          1
+        ],
+        [
+          "TGNA",
+          1
+        ]
+      ]
+    },
+    "C with the line at 10,000": {
+      "name_months": 38,
+      "names": 13,
+      "the_most": [
+        [
+          "GRMN",
+          9
+        ],
+        [
+          "TXNM",
+          6
+        ],
+        [
+          "LIN",
+          4
+        ],
+        [
+          "WBD",
+          4
+        ],
+        [
+          "CHTR",
+          3
+        ],
+        [
+          "AJG",
+          2
+        ],
+        [
+          "CRWD",
+          2
+        ],
+        [
+          "OLN",
+          2
+        ],
+        [
+          "NXT",
+          2
+        ],
+        [
+          "YUM",
+          1
+        ],
+        [
+          "HPQ",
+          1
+        ],
+        [
+          "CTRA",
+          1
+        ],
+        [
+          "TGNA",
+          1
+        ]
+      ]
+    },
+    "C with the line at 1,000,000": {
+      "name_months": 34,
+      "names": 12,
+      "the_most": [
+        [
+          "GRMN",
+          9
+        ],
+        [
+          "TXNM",
+          6
+        ],
+        [
+          "WBD",
+          4
+        ],
+        [
+          "CHTR",
+          3
+        ],
+        [
+          "AJG",
+          2
+        ],
+        [
+          "CRWD",
+          2
+        ],
+        [
+          "OLN",
+          2
+        ],
+        [
+          "NXT",
+          2
+        ],
+        [
+          "YUM",
+          1
+        ],
+        [
+          "HPQ",
+          1
+        ],
+        [
+          "CTRA",
+          1
+        ],
+        [
+          "TGNA",
+          1
+        ]
+      ]
+    }
+  },
+  "name_months_on_the_last_accepted_count": {
+    "C as measured": {
+      "name_months": 115,
+      "names": 41,
+      "the_most": [
+        [
+          "PKG",
+          9
+        ],
+        [
+          "GRMN",
+          7
+        ],
+        [
+          "NTAP",
+          4
+        ],
+        [
+          "CCL",
+          3
+        ],
+        [
+          "CMG",
+          3
+        ],
+        [
+          "CTRA",
+          3
+        ],
+        [
+          "IFF",
+          3
+        ],
+        [
+          "PSA",
+          3
+        ],
+        [
+          "RTX",
+          3
+        ],
+        [
+          "YUM",
+          3
+        ],
+        [
+          "ZTS",
+          3
+        ],
+        [
+          "GOOG",
+          3
+        ],
+        [
+          "AJG",
+          3
+        ],
+        [
+          "ARNC",
+          3
+        ],
+        [
+          "IR",
+          3
+        ],
+        [
+          "SW",
+          3
+        ],
+        [
+          "SKYD",
+          3
+        ],
+        [
+          "ARW",
+          3
+        ],
+        [
+          "SLGN",
+          3
+        ],
+        [
+          "SNV",
+          3
+        ],
+        [
+          "TXNM",
+          3
+        ],
+        [
+          "WWD",
+          3
+        ],
+        [
+          "FFIN",
+          3
+        ],
+        [
+          "CIT",
+          3
+        ],
+        [
+          "HXL",
+          3
+        ],
+        [
+          "KRG",
+          3
+        ],
+        [
+          "EIX",
+          2
+        ],
+        [
+          "HPQ",
+          2
+        ],
+        [
+          "TGNA",
+          2
+        ],
+        [
+          "WFC",
+          2
+        ]
+      ]
+    },
+    "C with the change": {
+      "name_months": 102,
+      "names": 35,
+      "the_most": [
+        [
+          "PKG",
+          9
+        ],
+        [
+          "GRMN",
+          7
+        ],
+        [
+          "NTAP",
+          4
+        ],
+        [
+          "CCL",
+          3
+        ],
+        [
+          "CMG",
+          3
+        ],
+        [
+          "CTRA",
+          3
+        ],
+        [
+          "IFF",
+          3
+        ],
+        [
+          "PSA",
+          3
+        ],
+        [
+          "RTX",
+          3
+        ],
+        [
+          "YUM",
+          3
+        ],
+        [
+          "ZTS",
+          3
+        ],
+        [
+          "GOOG",
+          3
+        ],
+        [
+          "AJG",
+          3
+        ],
+        [
+          "ARNC",
+          3
+        ],
+        [
+          "IR",
+          3
+        ],
+        [
+          "ARW",
+          3
+        ],
+        [
+          "SLGN",
+          3
+        ],
+        [
+          "SNV",
+          3
+        ],
+        [
+          "TXNM",
+          3
+        ],
+        [
+          "WWD",
+          3
+        ],
+        [
+          "FFIN",
+          3
+        ],
+        [
+          "CIT",
+          3
+        ],
+        [
+          "HXL",
+          3
+        ],
+        [
+          "KRG",
+          3
+        ],
+        [
+          "EIX",
+          2
+        ],
+        [
+          "HPQ",
+          2
+        ],
+        [
+          "TGNA",
+          2
+        ],
+        [
+          "WFC",
+          2
+        ],
+        [
+          "RMD",
+          2
+        ],
+        [
+          "CAA",
+          2
+        ]
+      ]
+    },
+    "C with the line at 10,000": {
+      "name_months": 104,
+      "names": 36,
+      "the_most": [
+        [
+          "PKG",
+          9
+        ],
+        [
+          "GRMN",
+          7
+        ],
+        [
+          "NTAP",
+          4
+        ],
+        [
+          "CCL",
+          3
+        ],
+        [
+          "CMG",
+          3
+        ],
+        [
+          "CTRA",
+          3
+        ],
+        [
+          "IFF",
+          3
+        ],
+        [
+          "PSA",
+          3
+        ],
+        [
+          "RTX",
+          3
+        ],
+        [
+          "YUM",
+          3
+        ],
+        [
+          "ZTS",
+          3
+        ],
+        [
+          "GOOG",
+          3
+        ],
+        [
+          "AJG",
+          3
+        ],
+        [
+          "ARNC",
+          3
+        ],
+        [
+          "IR",
+          3
+        ],
+        [
+          "ARW",
+          3
+        ],
+        [
+          "SLGN",
+          3
+        ],
+        [
+          "SNV",
+          3
+        ],
+        [
+          "TXNM",
+          3
+        ],
+        [
+          "WWD",
+          3
+        ],
+        [
+          "FFIN",
+          3
+        ],
+        [
+          "CIT",
+          3
+        ],
+        [
+          "HXL",
+          3
+        ],
+        [
+          "KRG",
+          3
+        ],
+        [
+          "EIX",
+          2
+        ],
+        [
+          "HPQ",
+          2
+        ],
+        [
+          "TGNA",
+          2
+        ],
+        [
+          "WFC",
+          2
+        ],
+        [
+          "RMD",
+          2
+        ],
+        [
+          "AMCR",
+          2
+        ]
+      ]
+    },
+    "C with the line at 1,000,000": {
+      "name_months": 102,
+      "names": 35,
+      "the_most": [
+        [
+          "PKG",
+          9
+        ],
+        [
+          "GRMN",
+          7
+        ],
+        [
+          "NTAP",
+          4
+        ],
+        [
+          "CCL",
+          3
+        ],
+        [
+          "CMG",
+          3
+        ],
+        [
+          "CTRA",
+          3
+        ],
+        [
+          "IFF",
+          3
+        ],
+        [
+          "PSA",
+          3
+        ],
+        [
+          "RTX",
+          3
+        ],
+        [
+          "YUM",
+          3
+        ],
+        [
+          "ZTS",
+          3
+        ],
+        [
+          "GOOG",
+          3
+        ],
+        [
+          "AJG",
+          3
+        ],
+        [
+          "ARNC",
+          3
+        ],
+        [
+          "IR",
+          3
+        ],
+        [
+          "ARW",
+          3
+        ],
+        [
+          "SLGN",
+          3
+        ],
+        [
+          "SNV",
+          3
+        ],
+        [
+          "TXNM",
+          3
+        ],
+        [
+          "WWD",
+          3
+        ],
+        [
+          "FFIN",
+          3
+        ],
+        [
+          "CIT",
+          3
+        ],
+        [
+          "HXL",
+          3
+        ],
+        [
+          "KRG",
+          3
+        ],
+        [
+          "EIX",
+          2
+        ],
+        [
+          "HPQ",
+          2
+        ],
+        [
+          "TGNA",
+          2
+        ],
+        [
+          "WFC",
+          2
+        ],
+        [
+          "RMD",
+          2
+        ],
+        [
+          "CAA",
+          2
+        ]
+      ]
+    }
+  },
+  "real_changes_waiting_name_months": {
+    "C as measured": {
+      "the last accepted count instead": 43,
+      "no count": 19
+    },
+    "C with the change": {
+      "the last accepted count instead": 33,
+      "no count": 12
+    },
+    "C with the line at 10,000": {
+      "no count": 16,
+      "the last accepted count instead": 35
+    },
+    "C with the line at 1,000,000": {
+      "the last accepted count instead": 33,
+      "no count": 12
+    }
+  },
+  "the_22_wrong_spikes": [
+    {
+      "key": "ARW",
+      "on": "2017-09-30",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "BALL",
+      "on": "2022-02-14",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "CCL",
+      "on": "2021-01-14",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "CIT",
+      "on": "2021-04-22",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "CMG",
+      "on": "2022-04-25",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "EIX",
+      "on": "2020-02-20",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "FAF",
+      "on": "2019-02-15",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "HPQ",
+      "on": "2017-11-30",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "LIVN",
+      "on": "2015-11-30",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "MSCC",
+      "on": "2015-11-04",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "NNN",
+      "on": "2023-10-27",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "NTAP",
+      "on": "2024-02-23",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "PKG",
+      "on": "2023-04-28",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "PKG",
+      "on": "2024-05-03",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "PKG",
+      "on": "2026-02-20",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "PSA",
+      "on": "2016-05-05",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "RMD",
+      "on": "2021-08-12",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "ROP",
+      "on": "2015-09-30",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "SNV",
+      "on": "2018-05-03",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "WWD",
+      "on": "2020-08-06",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "YUM",
+      "on": "2016-10-07",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "ZTS",
+      "on": "2019-08-02",
+      "name_months_using_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    }
+  ],
+  "lasting_errors_that_touch_a_name_month": [
+    {
+      "key": "AJG",
+      "on": "2020-03-31",
+      "counts_in_the_run": 2,
+      "value": 189621000000000.0,
+      "held_by_rule_c_on_5_dec": true,
+      "name_months_using_a_count_of_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "ARNC",
+      "on": "2016-11-07",
+      "counts_in_the_run": 14,
+      "value": 438478283.0,
+      "held_by_rule_c_on_5_dec": false,
+      "name_months_using_a_count_of_it": {
+        "C as measured": 38,
+        "C with the change": 38,
+        "C with the line at 10,000": 38,
+        "C with the line at 1,000,000": 38
+      }
+    },
+    {
+      "key": "DOW",
+      "on": "2017-09-30",
+      "counts_in_the_run": 6,
+      "value": 100.0,
+      "held_by_rule_c_on_5_dec": false,
+      "name_months_using_a_count_of_it": {
+        "C as measured": 1,
+        "C with the change": 1,
+        "C with the line at 10,000": 1,
+        "C with the line at 1,000,000": 1
+      }
+    },
+    {
+      "key": "GRMN",
+      "on": "2016-04-25",
+      "counts_in_the_run": 3,
+      "value": 208077418000.0,
+      "held_by_rule_c_on_5_dec": true,
+      "name_months_using_a_count_of_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "GRMN",
+      "on": "2018-07-30",
+      "counts_in_the_run": 2,
+      "value": 198077418000.0,
+      "held_by_rule_c_on_5_dec": true,
+      "name_months_using_a_count_of_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    },
+    {
+      "key": "HXL",
+      "on": "2024-07-15",
+      "counts_in_the_run": 2,
+      "value": 81748036000000.0,
+      "held_by_rule_c_on_5_dec": false,
+      "name_months_using_a_count_of_it": {
+        "C as measured": 4,
+        "C with the change": 4,
+        "C with the line at 10,000": 4,
+        "C with the line at 1,000,000": 4
+      }
+    },
+    {
+      "key": "TXNM",
+      "on": "2019-07-26",
+      "counts_in_the_run": 3,
+      "value": 79653624000.0,
+      "held_by_rule_c_on_5_dec": true,
+      "name_months_using_a_count_of_it": {
+        "C as measured": 0,
+        "C with the change": 0,
+        "C with the line at 10,000": 0,
+        "C with the line at 1,000,000": 0
+      }
+    }
+  ],
+  "counts_accepted_after_a_shells_count": {
+    "counts": 27,
+    "used_by_a_name_month": 12,
+    "each": [
+      {
+        "key": "AHR",
+        "cik": "0001632970",
+        "on": "2016-04-29",
+        "filed": "2016-05-04",
+        "value": 359058.0,
+        "the_shells_count": 20833.0,
+        "label": "far from both its neighbours, which are far from each other",
+        "that_count_is": "not judged",
+        "name_months_using_it": 0
+      },
+      {
+        "key": "AMCR",
+        "cik": "0001748790",
+        "on": "2019-08-29",
+        "filed": "2019-09-03",
+        "value": 1625907855.0,
+        "the_shells_count": 13001.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 2
+      },
+      {
+        "key": "ANF",
+        "cik": "0001018840",
+        "on": "2011-09-02",
+        "filed": "2011-09-07",
+        "value": 86940167.0,
+        "the_shells_count": 87846.0,
+        "label": "back at the earlier level",
+        "that_count_is": "good",
+        "name_months_using_it": 0
+      },
+      {
+        "key": "ARRS",
+        "cik": "0001645494",
+        "on": "2016-01-31",
+        "filed": "2016-02-29",
+        "value": 195192022.0,
+        "the_shells_count": 100.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 3
+      },
+      {
+        "key": "AZPN",
+        "cik": "0001897982",
+        "on": "2022-10-25",
+        "filed": "2022-11-01",
+        "value": 64540036.0,
+        "the_shells_count": 1000.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 2
+      },
+      {
+        "key": "BKR",
+        "cik": "0001701605",
+        "on": "2023-02-06",
+        "filed": "2023-02-14",
+        "value": 1011217705.0,
+        "the_shells_count": 100.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 2
+      },
+      {
+        "key": "CRC",
+        "cik": "0001609253",
+        "on": "2015-01-31",
+        "filed": "2015-02-27",
+        "value": 385639582.0,
+        "the_shells_count": 1000.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 0
+      },
+      {
+        "key": "CTVA",
+        "cik": "0001755672",
+        "on": "2019-07-26",
+        "filed": "2019-08-06",
+        "value": 748893017.0,
+        "the_shells_count": 100.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 2
+      },
+      {
+        "key": "DNOW",
+        "cik": "0001599617",
+        "on": "2014-08-01",
+        "filed": "2014-08-08",
+        "value": 107057698.0,
+        "the_shells_count": 1000.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 0
+      },
+      {
+        "key": "DOW",
+        "cik": "0000029915",
+        "on": "2026-06-30",
+        "filed": "2026-07-24",
+        "value": 722340711.0,
+        "the_shells_count": 100.0,
+        "label": "back at the earlier level",
+        "that_count_is": "good",
+        "name_months_using_it": 0
+      },
+      {
+        "key": "DXC",
+        "cik": "0001688568",
+        "on": "2017-08-01",
+        "filed": "2017-08-09",
+        "value": 284689520.0,
+        "the_shells_count": 100.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 3
+      },
+      {
+        "key": "ETN",
+        "cik": "0001551182",
+        "on": "2013-01-31",
+        "filed": "2013-02-28",
+        "value": 471100000.0,
+        "the_shells_count": 100.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 0
+      },
+      {
+        "key": "FTI",
+        "cik": "0001681459",
+        "on": "2017-04-28",
+        "filed": "2017-05-04",
+        "value": 466592009.0,
+        "the_shells_count": 1.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 3
+      },
+      {
+        "key": "ICE",
+        "cik": "0001571949",
+        "on": "2014-02-12",
+        "filed": "2014-02-14",
+        "value": 114961022.0,
+        "the_shells_count": 1.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 0
+      },
+      {
+        "key": "IRT",
+        "cik": "0001466085",
+        "on": "2012-03-09",
+        "filed": "2012-03-09",
+        "value": 320000.0,
+        "the_shells_count": 20000.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 0
+      },
+      {
+        "key": "KNF",
+        "cik": "0001955520",
+        "on": "2023-08-03",
+        "filed": "2023-08-08",
+        "value": 56566214.0,
+        "the_shells_count": 1000.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 3
+      },
+      {
+        "key": "LIN",
+        "cik": "0001707925",
+        "on": "2018-09-30",
+        "filed": "2018-11-09",
+        "value": 551054569.0,
+        "the_shells_count": 25000.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 4
+      },
+      {
+        "key": "NUS",
+        "cik": "0001021561",
+        "on": "2010-12-31",
+        "filed": "2011-02-23",
+        "value": 61821041.0,
+        "the_shells_count": 9.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 0
+      },
+      {
+        "key": "PRGO",
+        "cik": "0001585364",
+        "on": "2014-01-31",
+        "filed": "2014-02-06",
+        "value": 133747488.0,
+        "the_shells_count": 2000.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 0
+      },
+      {
+        "key": "QRVO",
+        "cik": "0001604778",
+        "on": "2015-01-26",
+        "filed": "2015-02-03",
+        "value": 148468717.0,
+        "the_shells_count": 1000.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 0
+      },
+      {
+        "key": "SKYD",
+        "cik": "0002041610",
+        "on": "2025-11-05",
+        "filed": "2025-11-10",
+        "value": 1071666977.0,
+        "the_shells_count": 1000.0,
+        "label": "far from the count before, and the last count",
+        "that_count_is": "not judged",
+        "name_months_using_it": 6
+      },
+      {
+        "key": "SW",
+        "cik": "0002005951",
+        "on": "2024-08-06",
+        "filed": "2024-08-09",
+        "value": 519358323.0,
+        "the_shells_count": 100.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 3
+      },
+      {
+        "key": "TIME",
+        "cik": "0001591517",
+        "on": "2014-07-31",
+        "filed": "2014-08-05",
+        "value": 108938560.0,
+        "the_shells_count": 100.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 0
+      },
+      {
+        "key": "TMHC",
+        "cik": "0001562476",
+        "on": "2014-06-30",
+        "filed": "2014-08-05",
+        "value": 122281240.0,
+        "the_shells_count": 1000.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 0
+      },
+      {
+        "key": "TRIP",
+        "cik": "0001526520",
+        "on": "2011-12-31",
+        "filed": "2012-03-15",
+        "value": 120661808.0,
+        "the_shells_count": 1000.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 0
+      },
+      {
+        "key": "VTRS",
+        "cik": "0001792044",
+        "on": "2021-02-22",
+        "filed": "2021-03-01",
+        "value": 1207082624.0,
+        "the_shells_count": 100.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 1
+      },
+      {
+        "key": "WBA",
+        "cik": "0001618921",
+        "on": "2015-03-31",
+        "filed": "2015-04-09",
+        "value": 1090756509.0,
+        "the_shells_count": 100.0,
+        "label": "a new level that lasts",
+        "that_count_is": "good",
+        "name_months_using_it": 0
+      }
+    ]
+  },
+  "counts_accepted_after_a_shell_with_the_line_elsewhere": {
+    "C as measured": 0,
+    "C with the change": 27,
+    "C with the line at 10,000": 22,
+    "C with the line at 1,000,000": 29
+  },
+  "name_months_that_change_between_the_two": [
+    {
+      "key": "AMCR",
+      "under_c": "the last accepted count instead",
+      "with_the_change": "the newest count, as today",
+      "name_months": 2
+    },
+    {
+      "key": "BKR",
+      "under_c": "no count",
+      "with_the_change": "the newest count, as today",
+      "name_months": 2
+    },
+    {
+      "key": "CTVA",
+      "under_c": "the last accepted count instead",
+      "with_the_change": "the newest count, as today",
+      "name_months": 2
+    },
+    {
+      "key": "DXC",
+      "under_c": "no count",
+      "with_the_change": "the newest count, as today",
+      "name_months": 1
+    },
+    {
+      "key": "DXC",
+      "under_c": "the last accepted count instead",
+      "with_the_change": "the newest count, as today",
+      "name_months": 2
+    },
+    {
+      "key": "LIN",
+      "under_c": "no count",
+      "with_the_change": "the newest count, as today",
+      "name_months": 4
+    },
+    {
+      "key": "SKYD",
+      "under_c": "no count",
+      "with_the_change": "the newest count, as today",
+      "name_months": 3
+    },
+    {
+      "key": "SKYD",
+      "under_c": "the last accepted count instead",
+      "with_the_change": "the newest count, as today",
+      "name_months": 3
+    },
+    {
+      "key": "SW",
+      "under_c": "the last accepted count instead",
+      "with_the_change": "the newest count, as today",
+      "name_months": 3
+    },
+    {
+      "key": "VTRS",
+      "under_c": "the last accepted count instead",
+      "with_the_change": "the newest count, as today",
+      "name_months": 1
+    }
+  ],
+  "name_months_whose_count_is_under_the_line_with_the_change": {
+    "name_months": 55,
+    "by_name": {
+      "FOX": 7,
+      "FOXA": 7,
+      "BKR": 6,
+      "SKYD": 6,
+      "AZPN": 6,
+      "FTI": 4,
+      "DXC": 4,
+      "VTRS": 4,
+      "AMCR": 3,
+      "CTVA": 2,
+      "ARRS": 2,
+      "KNF": 2,
+      "DOW": 1,
+      "SW": 1
+    }
+  }
+}

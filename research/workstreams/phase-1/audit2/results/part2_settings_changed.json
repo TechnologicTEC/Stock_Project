@@ -1,0 +1,130 @@
+{
+  "what_this_is": "one test of a new feature's run, run three times in one process: with the lab's own settings as they are made, with their months changed after they are made, and with their members changed. What harness.evaluate did each time is written down. No file is edited; the test runs on its own made-up world",
+  "rule": "this script's docstring, written before the run",
+  "working_copy_commit": "94a4944c4ebce795b67a28913008a43c9de31df1",
+  "run_at_nz": "2026-12-18 19:33:26",
+  "test": "tests/research/test_lab_harness_registry.py::test_a_registered_feature_runs_on_its_entrys_noise_seed",
+  "runs": {
+    "1. nothing changed": {
+      "pytest_exit_code": 0,
+      "the_tests_own_outcome": "passed",
+      "seen": [
+        {
+          "the_settings_before": {
+            "months": 8,
+            "months_in": 8,
+            "members_a_month": [
+              40
+            ],
+            "labs_own": true
+          },
+          "the_settings_when_the_config_is_made": {
+            "months": 8,
+            "months_in": 8,
+            "members_a_month": [
+              40
+            ],
+            "labs_own": true
+          },
+          "purpose": "new_feature"
+        },
+        {
+          "harness_evaluate": "returned a report",
+          "purpose": "new_feature",
+          "months": {
+            "first": "2023-01",
+            "last": "2023-08",
+            "n": 8
+          },
+          "names_with_a_value_and_a_return_at_21": 320,
+          "months_counted_at_21": 8,
+          "registered": "WS06-NOISE",
+          "working_copy_clean": true
+        }
+      ],
+      "what_the_harness_did": "returned a report"
+    },
+    "2. the months changed": {
+      "pytest_exit_code": 1,
+      "the_tests_own_outcome": "failed",
+      "seen": [
+        {
+          "the_settings_before": {
+            "months": 8,
+            "months_in": 8,
+            "members_a_month": [
+              40
+            ],
+            "labs_own": true
+          },
+          "the_settings_when_the_config_is_made": {
+            "months": 6,
+            "months_in": 6,
+            "members_a_month": [
+              40
+            ],
+            "labs_own": true
+          },
+          "purpose": "new_feature"
+        },
+        {
+          "harness_evaluate": "returned a report",
+          "purpose": "new_feature",
+          "months": {
+            "first": "2023-03",
+            "last": "2023-08",
+            "n": 6
+          },
+          "names_with_a_value_and_a_return_at_21": 240,
+          "months_counted_at_21": 6,
+          "registered": "WS06-NOISE",
+          "working_copy_clean": true
+        }
+      ],
+      "what_the_harness_did": "returned a report"
+    },
+    "3. the members changed": {
+      "pytest_exit_code": 1,
+      "the_tests_own_outcome": "failed",
+      "seen": [
+        {
+          "the_settings_before": {
+            "months": 8,
+            "months_in": 8,
+            "members_a_month": [
+              40
+            ],
+            "labs_own": true
+          },
+          "the_settings_when_the_config_is_made": {
+            "months": 8,
+            "months_in": 8,
+            "members_a_month": [
+              30
+            ],
+            "labs_own": true
+          },
+          "purpose": "new_feature"
+        },
+        {
+          "harness_evaluate": "returned a report",
+          "purpose": "new_feature",
+          "months": {
+            "first": "2023-01",
+            "last": "2023-08",
+            "n": 8
+          },
+          "names_with_a_value_and_a_return_at_21": 240,
+          "months_counted_at_21": 8,
+          "registered": "WS06-NOISE",
+          "working_copy_clean": true
+        }
+      ],
+      "what_the_harness_did": "returned a report"
+    }
+  },
+  "the_harness_ran_on_settings_changed_after_they_were_made": {
+    "2. the months changed": true,
+    "3. the members changed": true
+  }
+}

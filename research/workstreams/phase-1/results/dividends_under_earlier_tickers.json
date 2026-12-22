@@ -1,0 +1,116 @@
+{
+  "run": {
+    "repo_commit": "2c11aae354f40ab3c9db2a86e475d8338cecb503",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "Alpaca's cash dividends under the earlier tickers, saved as they came; counts only; the match is whose_dividends_match.py",
+  "calls_this_run": 1,
+  "rows": 132,
+  "tickers": {
+    "BNY": {
+      "company": "0001390777",
+      "name": "Bank of New York Mellon Corp",
+      "asked": [
+        {
+          "symbol": "BK",
+          "source": "SEC's dated ticker lists carry BK for 0001390777 on 53 copies, 2021-01-03 to 2026-04-21"
+        }
+      ],
+      "not_asked": [
+        {
+          "symbol": "BK-PC",
+          "why": "another class of security (SEC's dated ticker lists carry BK-PC for 0001390777 on 2 copies, 2021-01-03 to 2021-02-03)"
+        },
+        {
+          "symbol": "BK-PK",
+          "why": "another class of security (SEC's dated ticker lists carry BK-PK for 0001390777 on 7 copies, 2025-06-21 to 2026-04-21)"
+        },
+        {
+          "symbol": "BNY-PK",
+          "why": "another class of security (SEC's dated ticker lists carry BNY-PK for 0001390777 on 5 copies, 2026-07-16 to 2026-11-01)"
+        }
+      ]
+    },
+    "COR": {
+      "company": "0001140859",
+      "name": "Cencora, Inc.",
+      "asked": [
+        {
+          "symbol": "ABC",
+          "source": "SEC's dated ticker lists carry ABC for 0001140859 on 31 copies, 2021-01-03 to 2023-09-02"
+        }
+      ],
+      "not_asked": []
+    },
+    "DOC": {
+      "company": "0000765880",
+      "name": "HEALTHPEAK PROPERTIES, INC.",
+      "asked": [
+        {
+          "symbol": "PEAK",
+          "source": "SEC's dated ticker lists carry PEAK for 0000765880 on 37 copies, 2021-01-03 to 2024-03-01"
+        },
+        {
+          "symbol": "HCP",
+          "source": "the company's own filing 0001104659-16-153366, cited in spin_off_terms_as_is.csv: 'one share of QCP common stock for every five shares of HCP common stock'"
+        }
+      ],
+      "not_asked": []
+    },
+    "CADE": {
+      "company": "0001299939",
+      "name": "Cadence Bank",
+      "asked": [
+        {
+          "symbol": "BXS",
+          "source": "SEC's dated ticker lists carry BXS for 0001299939 on 12 copies, 2021-01-03 to 2022-01-03"
+        }
+      ],
+      "not_asked": [
+        {
+          "symbol": "BXS-PA",
+          "why": "another class of security (SEC's dated ticker lists carry BXS-PA for 0001299939 on 12 copies, 2021-01-03 to 2022-01-03)"
+        },
+        {
+          "symbol": "CADE-PA",
+          "why": "another class of security (SEC's dated ticker lists carry CADE-PA for 0001299939 on 35 copies, 2021-12-01 to 2026-01-05)"
+        }
+      ]
+    }
+  },
+  "rows_a_symbol": {
+    "ABC": {
+      "rows": 31,
+      "first_ex_day": "2016-02-18",
+      "last_ex_day": "2023-08-10"
+    },
+    "BK": {
+      "rows": 42,
+      "first_ex_day": "2016-01-29",
+      "last_ex_day": "2026-04-27"
+    },
+    "BXS": {
+      "rows": 24,
+      "first_ex_day": "2016-03-11",
+      "last_ex_day": "2021-12-14"
+    },
+    "HCP": {
+      "rows": 16,
+      "first_ex_day": "2016-02-04",
+      "last_ex_day": "2019-11-01"
+    },
+    "PEAK": {
+      "rows": 19,
+      "first_ex_day": "2019-08-02",
+      "last_ex_day": "2024-02-13"
+    }
+  },
+  "symbols_in_the_answer_that_were_not_asked": []
+}

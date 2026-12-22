@@ -1,0 +1,835 @@
+{
+  "run": {
+    "repo_commit": "839c1187e1009c453821b643137b4cd7f2dacf84",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "the_cuts": {
+    "CR": {
+      "not_before": "2023-04-04",
+      "not_after": null
+    },
+    "SW": {
+      "not_before": "2024-07-08",
+      "not_after": null
+    },
+    "WRK": {
+      "not_before": null,
+      "not_after": "2024-07-05"
+    },
+    "CCE": {
+      "not_before": null,
+      "not_after": "2016-05-30"
+    },
+    "NE": {
+      "not_before": null,
+      "not_after": "2022-11-05"
+    },
+    "CLB": {
+      "not_before": null,
+      "not_after": "2023-06-01"
+    },
+    "INFO": {
+      "not_before": null,
+      "not_after": "2022-04-01"
+    },
+    "SPWR": {
+      "not_before": null,
+      "not_after": "2025-01-11"
+    },
+    "UNIT": {
+      "not_before": null,
+      "not_after": "2025-08-19"
+    },
+    "NAVI": {
+      "not_before": null,
+      "not_after": "2026-11-01"
+    },
+    "AZPN": {
+      "not_before": null,
+      "not_after": null,
+      "a_day_no_return_crosses": true
+    }
+  },
+  "before_the_cuts_is_commit": "496f632",
+  "part_1_the_count_again": {
+    "keys": 1422,
+    "still_flagged": [
+      "APO",
+      "AZPN",
+      "FERG",
+      "MRVL",
+      "Q",
+      "RLGY",
+      "ROIV",
+      "SKYD"
+    ],
+    "not_said_beforehand": [],
+    "said_beforehand_and_not_flagged": [],
+    "each": [
+      {
+        "key": "APO",
+        "flagged_days": 252,
+        "by_kind": {
+          "before": 252
+        },
+        "first_flagged": "2021-01-04",
+        "last_flagged": "2021-12-31",
+        "member_months": 24,
+        "member_months_handed_a_flagged_bar": {}
+      },
+      {
+        "key": "AZPN",
+        "flagged_days": 14,
+        "by_kind": {
+          "before": 14
+        },
+        "first_flagged": "2022-05-16",
+        "last_flagged": "2022-06-03",
+        "member_months": 46,
+        "member_months_handed_a_flagged_bar": {
+          "latest_bar_flagged_from_1_september_2021": 1,
+          "a_flagged_bar_in_the_look_back_from_1_september_2021": 14
+        }
+      },
+      {
+        "key": "FERG",
+        "flagged_days": 857,
+        "by_kind": {
+          "before": 857
+        },
+        "first_flagged": "2021-03-08",
+        "last_flagged": "2024-08-01",
+        "member_months": 4,
+        "member_months_handed_a_flagged_bar": {}
+      },
+      {
+        "key": "MRVL",
+        "flagged_days": 63,
+        "by_kind": {
+          "before": 63
+        },
+        "first_flagged": "2021-01-04",
+        "last_flagged": "2021-04-05",
+        "member_months": 6,
+        "member_months_handed_a_flagged_bar": {}
+      },
+      {
+        "key": "Q",
+        "flagged_days": 1161,
+        "by_kind": {
+          "before": 1161
+        },
+        "first_flagged": "2021-01-04",
+        "last_flagged": "2025-08-18",
+        "member_months": 16,
+        "member_months_handed_a_flagged_bar": {
+          "a_flagged_bar_in_the_look_back_from_1_september_2021": 10
+        }
+      },
+      {
+        "key": "RLGY",
+        "flagged_days": 1260,
+        "by_kind": {
+          "never": 1260
+        },
+        "first_flagged": "2021-01-04",
+        "last_flagged": "2026-01-08",
+        "member_months": 9,
+        "member_months_handed_a_flagged_bar": {}
+      },
+      {
+        "key": "ROIV",
+        "flagged_days": 83,
+        "by_kind": {
+          "before": 83
+        },
+        "first_flagged": "2021-01-04",
+        "last_flagged": "2021-05-03",
+        "member_months": 32,
+        "member_months_handed_a_flagged_bar": {}
+      },
+      {
+        "key": "SKYD",
+        "flagged_days": 35,
+        "by_kind": {
+          "before": 35
+        },
+        "first_flagged": "2025-05-14",
+        "last_flagged": "2025-07-03",
+        "member_months": 132,
+        "member_months_handed_a_flagged_bar": {
+          "latest_bar_flagged_from_1_september_2021": 2,
+          "a_flagged_bar_in_the_look_back_from_1_september_2021": 15
+        }
+      }
+    ]
+  },
+  "part_2_what_the_cuts_touch_from_dates": {
+    "each": {
+      "CR": {
+        "own_days_before": 2743,
+        "own_days_lost": 1825,
+        "first_lost": "2016-01-04",
+        "last_lost": "2023-04-03",
+        "stretches_before": [
+          [
+            "2016-01-04",
+            "2026-11-30",
+            "end of the bars"
+          ]
+        ],
+        "stretches_now": [
+          [
+            "2023-04-04",
+            "2026-11-30",
+            "end of the bars"
+          ]
+        ],
+        "member_months": 44,
+        "touched": {
+          "a_lost_bar_in_the_look_back_from_1_september_2021": 13
+        }
+      },
+      "SW": {
+        "own_days_before": 2743,
+        "own_days_lost": 2140,
+        "first_lost": "2016-01-04",
+        "last_lost": "2024-07-05",
+        "stretches_before": [
+          [
+            "2016-01-04",
+            "2016-05-13",
+            "no return across"
+          ],
+          [
+            "2016-05-16",
+            "2026-11-30",
+            "end of the bars"
+          ]
+        ],
+        "stretches_now": [
+          [
+            "2024-07-08",
+            "2026-11-30",
+            "end of the bars"
+          ]
+        ],
+        "member_months": 29,
+        "touched": {
+          "a_lost_bar_in_the_look_back_from_1_september_2021": 13
+        }
+      },
+      "WRK": {
+        "own_days_before": 2743,
+        "own_days_lost": 603,
+        "first_lost": "2024-07-08",
+        "last_lost": "2026-11-30",
+        "stretches_before": [
+          [
+            "2016-01-04",
+            "2026-11-30",
+            "end of the bars"
+          ]
+        ],
+        "stretches_now": [
+          [
+            "2016-01-04",
+            "2024-07-05",
+            "end of the bars"
+          ]
+        ],
+        "member_months": 103,
+        "touched": {
+          "hold_of_126_broken_by_a_cut_from_1_september_2021": 6,
+          "hold_of_21_broken_by_a_cut_from_1_september_2021": 1,
+          "hold_of_252_broken_by_a_cut_from_1_september_2021": 12,
+          "hold_of_63_broken_by_a_cut_from_1_september_2021": 3
+        }
+      },
+      "CCE": {
+        "own_days_before": 2743,
+        "own_days_lost": 2641,
+        "first_lost": "2016-05-31",
+        "last_lost": "2026-11-30",
+        "stretches_before": [
+          [
+            "2016-01-04",
+            "2026-11-30",
+            "end of the bars"
+          ]
+        ],
+        "stretches_now": [
+          [
+            "2016-01-04",
+            "2016-05-27",
+            "end of the bars"
+          ]
+        ],
+        "member_months": 5,
+        "touched": {
+          "hold_of_126_broken_by_a_cut_before_1_september_2021": 5,
+          "hold_of_21_broken_by_a_cut_before_1_september_2021": 1,
+          "hold_of_252_broken_by_a_cut_before_1_september_2021": 5,
+          "hold_of_63_broken_by_a_cut_before_1_september_2021": 3
+        }
+      },
+      "NE": {
+        "own_days_before": 2528,
+        "own_days_lost": 1019,
+        "first_lost": "2022-11-07",
+        "last_lost": "2026-11-30",
+        "stretches_before": [
+          [
+            "2016-01-04",
+            "2020-07-30",
+            "gone"
+          ],
+          [
+            "2021-06-09",
+            "2026-11-30",
+            "end of the bars"
+          ]
+        ],
+        "stretches_now": [
+          [
+            "2016-01-04",
+            "2020-07-30",
+            "gone"
+          ],
+          [
+            "2021-06-09",
+            "2022-11-04",
+            "end of the bars"
+          ]
+        ],
+        "member_months": 17,
+        "touched": {}
+      },
+      "CLB": {
+        "own_days_before": 2743,
+        "own_days_lost": 877,
+        "first_lost": "2023-06-02",
+        "last_lost": "2026-11-30",
+        "stretches_before": [
+          [
+            "2016-01-04",
+            "2026-11-30",
+            "end of the bars"
+          ]
+        ],
+        "stretches_now": [
+          [
+            "2016-01-04",
+            "2023-06-01",
+            "end of the bars"
+          ]
+        ],
+        "member_months": 33,
+        "touched": {}
+      },
+      "INFO": {
+        "own_days_before": 1949,
+        "own_days_lost": 532,
+        "first_lost": "2024-10-10",
+        "last_lost": "2026-11-30",
+        "stretches_before": [
+          [
+            "2016-07-13",
+            "2022-02-25",
+            "gone"
+          ],
+          [
+            "2024-10-10",
+            "2026-11-30",
+            "end of the bars"
+          ]
+        ],
+        "stretches_now": [
+          [
+            "2016-07-13",
+            "2022-02-25",
+            "end of the bars"
+          ]
+        ],
+        "member_months": 57,
+        "touched": {}
+      },
+      "SPWR": {
+        "own_days_before": 2574,
+        "own_days_lost": 405,
+        "first_lost": "2025-04-22",
+        "last_lost": "2026-11-30",
+        "stretches_before": [
+          [
+            "2016-01-04",
+            "2024-08-15",
+            "gone"
+          ],
+          [
+            "2025-04-22",
+            "2026-11-30",
+            "end of the bars"
+          ]
+        ],
+        "stretches_now": [
+          [
+            "2016-01-04",
+            "2024-08-15",
+            "end of the bars"
+          ]
+        ],
+        "member_months": 20,
+        "touched": {}
+      },
+      "UNIT": {
+        "own_days_before": 2743,
+        "own_days_lost": 322,
+        "first_lost": "2025-08-20",
+        "last_lost": "2026-11-30",
+        "stretches_before": [
+          [
+            "2016-01-04",
+            "2026-11-30",
+            "end of the bars"
+          ]
+        ],
+        "stretches_now": [
+          [
+            "2016-01-04",
+            "2025-08-19",
+            "end of the bars"
+          ]
+        ],
+        "member_months": 48,
+        "touched": {}
+      },
+      "NAVI": {
+        "own_days_before": 2743,
+        "own_days_lost": 20,
+        "first_lost": "2026-11-02",
+        "last_lost": "2026-11-30",
+        "stretches_before": [
+          [
+            "2016-01-04",
+            "2026-11-30",
+            "end of the bars"
+          ]
+        ],
+        "stretches_now": [
+          [
+            "2016-01-04",
+            "2026-10-30",
+            "end of the bars"
+          ]
+        ],
+        "member_months": 90,
+        "touched": {}
+      },
+      "AZPN": {
+        "own_days_before": 2310,
+        "own_days_lost": 0,
+        "first_lost": null,
+        "last_lost": null,
+        "stretches_before": [
+          [
+            "2016-01-04",
+            "2025-03-11",
+            "end of the bars"
+          ]
+        ],
+        "stretches_now": [
+          [
+            "2016-01-04",
+            "2022-05-16",
+            "no return across"
+          ],
+          [
+            "2022-05-17",
+            "2025-03-11",
+            "end of the bars"
+          ]
+        ],
+        "member_months": 46,
+        "touched": {
+          "a_lost_bar_in_the_look_back_from_1_september_2021": 13,
+          "hold_of_126_broken_by_a_cut_from_1_september_2021": 6,
+          "hold_of_21_broken_by_a_cut_from_1_september_2021": 1,
+          "hold_of_252_broken_by_a_cut_before_1_september_2021": 3,
+          "hold_of_252_broken_by_a_cut_from_1_september_2021": 9,
+          "hold_of_63_broken_by_a_cut_from_1_september_2021": 3
+        }
+      }
+    },
+    "all_cut_keys": {
+      "a_lost_bar_in_the_look_back_from_1_september_2021": 39,
+      "hold_of_126_broken_by_a_cut_before_1_september_2021": 5,
+      "hold_of_126_broken_by_a_cut_from_1_september_2021": 12,
+      "hold_of_21_broken_by_a_cut_before_1_september_2021": 1,
+      "hold_of_21_broken_by_a_cut_from_1_september_2021": 2,
+      "hold_of_252_broken_by_a_cut_before_1_september_2021": 8,
+      "hold_of_252_broken_by_a_cut_from_1_september_2021": 21,
+      "hold_of_63_broken_by_a_cut_before_1_september_2021": 3,
+      "hold_of_63_broken_by_a_cut_from_1_september_2021": 6
+    },
+    "trading_days_are": "AAPL's traded days in the lab's first pull"
+  },
+  "part_3_the_check": {
+    "rows_that_differ_from_the_saved_panel_with_no_cut": 0,
+    "rows_that_differ_from_the_corrected_panel_with_no_cut": 0
+  },
+  "part_3_the_baselines": {
+    "cut_keys_with_rows": [
+      "AZPN",
+      "CR",
+      "INFO",
+      "NAVI",
+      "SPWR",
+      "SW",
+      "WRK"
+    ],
+    "rows_changed_on_the_saved_panel": {
+      "sp500": {
+        "rows": 47,
+        "members_rows": 13,
+        "members_rows_composite_changed": 13,
+        "members_rows_momentum_changed": 13,
+        "members_returns_replaced": 1
+      },
+      "sp400": {
+        "rows": 44,
+        "members_rows": 24,
+        "members_rows_composite_changed": 24,
+        "members_rows_momentum_changed": 24,
+        "members_returns_replaced": 1
+      }
+    },
+    "rows_changed_on_the_corrected_panel": {
+      "sp500": {
+        "rows": 47,
+        "members_rows": 13,
+        "members_rows_composite_changed": 13,
+        "members_rows_momentum_changed": 13,
+        "members_returns_replaced": 1
+      },
+      "sp400": {
+        "rows": 44,
+        "members_rows": 24,
+        "members_rows_composite_changed": 24,
+        "members_rows_momentum_changed": 24,
+        "members_returns_replaced": 1
+      }
+    },
+    "returns_of_holds_that_contain_a_cut": [
+      {
+        "index": "sp500",
+        "key": "WRK",
+        "scored_on": "2024-06-28",
+        "entry": "2024-07-01",
+        "saved_return_pct": -9.556756756756757,
+        "lab_return_without_the_cut_pct": -9.556756756756757,
+        "lab_return_with_the_cut_pct": 3.9135135135135224,
+        "with_the_cut": {
+          "gone": true,
+          "last_trade": "2024-07-05",
+          "why": ""
+        }
+      },
+      {
+        "index": "sp400",
+        "key": "AZPN",
+        "scored_on": "2022-04-29",
+        "entry": "2022-05-02",
+        "saved_return_pct": 26.390554959277736,
+        "lab_return_without_the_cut_pct": 26.390554959277736,
+        "lab_return_with_the_cut_pct": null,
+        "with_the_cut": {
+          "gone": false,
+          "last_trade": "2022-05-16",
+          "why": "the hold contains a join that is ruled to carry no return: the company's filing shows the join is not one share for one, or that something was handed out at it"
+        }
+      }
+    ],
+    "the_figures_on_file": {
+      "file": "corrections_together_effect.json",
+      "commit": "0f2f30f646ea2200f3ca1405edda4fcec20a9649"
+    },
+    "the_saved_and_corrected_tables_are_the_ones_on_file": true,
+    "tables": {
+      "sp500": {
+        "saved_panel": {
+          "name_dates": 29914,
+          "composite": {
+            "mean_ic": 0.0274,
+            "t": 1.8,
+            "months": 60,
+            "t_bar": 2.0
+          },
+          "valuation": {
+            "mean_ic": 0.0218,
+            "t": 1.17,
+            "months": 60,
+            "t_bar": 2.0
+          },
+          "growth": {
+            "mean_ic": 0.0077,
+            "t": 0.48,
+            "months": 60,
+            "t_bar": 2.0
+          },
+          "profitability": {
+            "mean_ic": -0.0023,
+            "t": -0.2,
+            "months": 60,
+            "t_bar": 2.0
+          },
+          "momentum": {
+            "mean_ic": 0.0262,
+            "t": 0.94,
+            "months": 60,
+            "t_bar": 2.0
+          }
+        },
+        "saved_panel_with_the_cuts": {
+          "name_dates": 29914,
+          "composite": {
+            "mean_ic": 0.0274,
+            "t": 1.8,
+            "months": 60,
+            "t_bar": 2.0
+          },
+          "valuation": {
+            "mean_ic": 0.0219,
+            "t": 1.17,
+            "months": 60,
+            "t_bar": 2.0
+          },
+          "growth": {
+            "mean_ic": 0.0076,
+            "t": 0.48,
+            "months": 60,
+            "t_bar": 2.0
+          },
+          "profitability": {
+            "mean_ic": -0.0024,
+            "t": -0.21,
+            "months": 60,
+            "t_bar": 2.0
+          },
+          "momentum": {
+            "mean_ic": 0.0262,
+            "t": 0.94,
+            "months": 60,
+            "t_bar": 2.0
+          }
+        },
+        "every_correction": {
+          "name_dates": 29914,
+          "composite": {
+            "mean_ic": 0.0268,
+            "t": 1.78,
+            "months": 60,
+            "t_bar": 2.0
+          },
+          "valuation": {
+            "mean_ic": 0.0215,
+            "t": 1.15,
+            "months": 60,
+            "t_bar": 2.0
+          },
+          "growth": {
+            "mean_ic": 0.007,
+            "t": 0.44,
+            "months": 60,
+            "t_bar": 2.0
+          },
+          "profitability": {
+            "mean_ic": -0.0022,
+            "t": -0.2,
+            "months": 60,
+            "t_bar": 2.0
+          },
+          "momentum": {
+            "mean_ic": 0.0262,
+            "t": 0.94,
+            "months": 60,
+            "t_bar": 2.0
+          }
+        },
+        "every_correction_with_the_cuts": {
+          "name_dates": 29914,
+          "composite": {
+            "mean_ic": 0.0268,
+            "t": 1.77,
+            "months": 60,
+            "t_bar": 2.0
+          },
+          "valuation": {
+            "mean_ic": 0.0216,
+            "t": 1.16,
+            "months": 60,
+            "t_bar": 2.0
+          },
+          "growth": {
+            "mean_ic": 0.007,
+            "t": 0.43,
+            "months": 60,
+            "t_bar": 2.0
+          },
+          "profitability": {
+            "mean_ic": -0.0023,
+            "t": -0.2,
+            "months": 60,
+            "t_bar": 2.0
+          },
+          "momentum": {
+            "mean_ic": 0.0262,
+            "t": 0.94,
+            "months": 60,
+            "t_bar": 2.0
+          }
+        }
+      },
+      "sp400": {
+        "saved_panel": {
+          "name_dates": 23337,
+          "composite": {
+            "mean_ic": 0.02,
+            "t": 1.47,
+            "months": 59,
+            "t_bar": 2.0
+          },
+          "valuation": {
+            "mean_ic": 0.023,
+            "t": 1.35,
+            "months": 59,
+            "t_bar": 2.0
+          },
+          "growth": {
+            "mean_ic": -0.0004,
+            "t": -0.03,
+            "months": 59,
+            "t_bar": 2.0
+          },
+          "profitability": {
+            "mean_ic": 0.0071,
+            "t": 0.64,
+            "months": 59,
+            "t_bar": 2.0
+          },
+          "momentum": {
+            "mean_ic": 0.0121,
+            "t": 0.52,
+            "months": 59,
+            "t_bar": 2.0
+          }
+        },
+        "saved_panel_with_the_cuts": {
+          "name_dates": 23334,
+          "composite": {
+            "mean_ic": 0.02,
+            "t": 1.47,
+            "months": 59,
+            "t_bar": 2.0
+          },
+          "valuation": {
+            "mean_ic": 0.023,
+            "t": 1.35,
+            "months": 59,
+            "t_bar": 2.0
+          },
+          "growth": {
+            "mean_ic": -0.0004,
+            "t": -0.03,
+            "months": 59,
+            "t_bar": 2.0
+          },
+          "profitability": {
+            "mean_ic": 0.0071,
+            "t": 0.64,
+            "months": 59,
+            "t_bar": 2.0
+          },
+          "momentum": {
+            "mean_ic": 0.0124,
+            "t": 0.53,
+            "months": 59,
+            "t_bar": 2.0
+          }
+        },
+        "every_correction": {
+          "name_dates": 23337,
+          "composite": {
+            "mean_ic": 0.0207,
+            "t": 1.53,
+            "months": 59,
+            "t_bar": 2.0
+          },
+          "valuation": {
+            "mean_ic": 0.0229,
+            "t": 1.35,
+            "months": 59,
+            "t_bar": 2.0
+          },
+          "growth": {
+            "mean_ic": 0.0001,
+            "t": 0.01,
+            "months": 59,
+            "t_bar": 2.0
+          },
+          "profitability": {
+            "mean_ic": 0.0074,
+            "t": 0.67,
+            "months": 59,
+            "t_bar": 2.0
+          },
+          "momentum": {
+            "mean_ic": 0.0121,
+            "t": 0.52,
+            "months": 59,
+            "t_bar": 2.0
+          }
+        },
+        "every_correction_with_the_cuts": {
+          "name_dates": 23334,
+          "composite": {
+            "mean_ic": 0.0207,
+            "t": 1.53,
+            "months": 59,
+            "t_bar": 2.0
+          },
+          "valuation": {
+            "mean_ic": 0.023,
+            "t": 1.35,
+            "months": 59,
+            "t_bar": 2.0
+          },
+          "growth": {
+            "mean_ic": 0.0002,
+            "t": 0.01,
+            "months": 59,
+            "t_bar": 2.0
+          },
+          "profitability": {
+            "mean_ic": 0.0072,
+            "t": 0.66,
+            "months": 59,
+            "t_bar": 2.0
+          },
+          "momentum": {
+            "mean_ic": 0.0124,
+            "t": 0.53,
+            "months": 59,
+            "t_bar": 2.0
+          }
+        }
+      }
+    }
+  }
+}

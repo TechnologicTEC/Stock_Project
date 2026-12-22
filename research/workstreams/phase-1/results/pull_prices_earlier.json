@@ -1,0 +1,265 @@
+{
+  "run": {
+    "repo_commit": "3f138e3ca208c5feba8963e77e01109d398d7439",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "requests": 26,
+  "calls_made": 8,
+  "minutes": 0.09,
+  "started_utc": "2026-12-11T07:29:21.852018+00:00",
+  "finished_utc": "2026-12-11T07:29:28.316079+00:00",
+  "errors": {},
+  "rows": [
+    {
+      "key": "BBWI",
+      "symbol": "LB",
+      "asofs": [
+        "2021-07-19",
+        "2021-06-19"
+      ]
+    },
+    {
+      "key": "SKYD",
+      "symbol": "VIAC",
+      "asofs": [
+        "2021-08-15",
+        "2021-07-16"
+      ]
+    },
+    {
+      "key": "CXT",
+      "symbol": "CR",
+      "asofs": [
+        "2023-03-19",
+        "2023-02-17"
+      ]
+    },
+    {
+      "key": "WLY",
+      "symbol": "JW.A",
+      "asofs": [
+        "2022-03-17",
+        "2022-02-15"
+      ]
+    },
+    {
+      "key": "VTRS",
+      "symbol": "MYL",
+      "asofs": [
+        "2020-10-28",
+        "2020-09-28"
+      ]
+    },
+    {
+      "key": "PRG",
+      "symbol": "AAN",
+      "asofs": [
+        "2020-11-16",
+        "2020-10-17"
+      ]
+    },
+    {
+      "key": "LIN",
+      "symbol": "PX",
+      "asofs": [
+        "2018-10-16",
+        "2018-09-16"
+      ]
+    },
+    {
+      "key": "APTV",
+      "symbol": "DLPH",
+      "asofs": [
+        "2017-11-02",
+        "2017-10-03"
+      ]
+    },
+    {
+      "key": "JHG",
+      "symbol": "JNS",
+      "asofs": [
+        "2017-05-15",
+        "2017-04-15"
+      ]
+    },
+    {
+      "key": "FTI",
+      "symbol": "FTI",
+      "asofs": [
+        "2017-01-02",
+        "2016-12-03"
+      ]
+    },
+    {
+      "key": "TLN",
+      "symbol": "TLN",
+      "asofs": [
+        "2016-11-21",
+        "2016-10-22"
+      ]
+    },
+    {
+      "key": "AA",
+      "symbol": "AA",
+      "asofs": [
+        "2016-09-17",
+        "2016-08-18"
+      ]
+    },
+    {
+      "key": "ASH",
+      "symbol": "ASH",
+      "asofs": [
+        "2016-09-05",
+        "2016-08-06"
+      ]
+    },
+    {
+      "key": "XL",
+      "symbol": "XL",
+      "asofs": [
+        "2016-07-10",
+        "2016-06-10"
+      ]
+    },
+    {
+      "key": "DHC",
+      "symbol": "SNH",
+      "asofs": [
+        "2016-06-16",
+        "2016-05-17"
+      ]
+    },
+    {
+      "key": "SVC",
+      "symbol": "HPT",
+      "asofs": [
+        "2016-06-16",
+        "2016-05-17"
+      ]
+    },
+    {
+      "key": "SNDK",
+      "symbol": "SNDK",
+      "asofs": [
+        "2016-04-28",
+        "2016-03-29"
+      ]
+    },
+    {
+      "key": "UAA",
+      "symbol": "UA",
+      "asofs": [
+        "2016-03-24",
+        "2016-02-23"
+      ]
+    },
+    {
+      "key": "Q",
+      "symbol": "Q",
+      "asofs": [
+        "2017-10-31",
+        "2017-10-01"
+      ]
+    },
+    {
+      "key": "VAL",
+      "symbol": "ESV",
+      "asofs": [
+        "2019-07-16",
+        "2019-06-16"
+      ]
+    },
+    {
+      "key": "TFCFA",
+      "symbol": "FOXA",
+      "asofs": [
+        "2019-03-04",
+        "2019-02-02"
+      ]
+    },
+    {
+      "key": "TCF",
+      "symbol": "TCF",
+      "asofs": [
+        "2019-07-17",
+        "2019-06-17"
+      ]
+    },
+    {
+      "key": "DD",
+      "symbol": "DD",
+      "asofs": [
+        "2017-08-17",
+        "2017-07-18"
+      ]
+    },
+    {
+      "key": "BMS",
+      "symbol": "BMS",
+      "asofs": [
+        "2019-04-27"
+      ]
+    },
+    {
+      "key": "COR@2021-12-28",
+      "symbol": "COR",
+      "asofs": [
+        "2021-12-13",
+        "2021-11-13"
+      ],
+      "answers": [
+        {
+          "asof": "2021-12-13",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        },
+        {
+          "asof": "2021-11-13",
+          "bars": 2743,
+          "first": "2016-01-04",
+          "last": "2026-11-30"
+        }
+      ],
+      "one_series": true
+    },
+    {
+      "key": "DOC@2024-03-01",
+      "symbol": "DOC",
+      "asofs": [
+        "2024-02-15",
+        "2024-01-16"
+      ],
+      "answers": [
+        {
+          "asof": "2024-02-15",
+          "bars": 2053,
+          "first": "2016-01-04",
+          "last": "2024-02-29"
+        },
+        {
+          "asof": "2024-01-16",
+          "bars": 2053,
+          "first": "2016-01-04",
+          "last": "2024-02-29"
+        }
+      ],
+      "one_series": true
+    }
+  ],
+  "runs": [
+    {
+      "started_utc": "2026-12-11T07:29:21.852018+00:00",
+      "finished_utc": "2026-12-11T07:29:28.316079+00:00",
+      "calls_made": 8,
+      "errors": {}
+    }
+  ]
+}

@@ -1,0 +1,2078 @@
+{
+  "source": "SEC EDGAR XBRL company facts (data.sec.gov/api/xbrl/companyfacts), by research/workstreams/phase-1",
+  "pulled_at": "2026-12-11T07:30:15.357204+00:00",
+  "files": [
+    {
+      "file": "CIK0000003116.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 158016,
+      "sha256": "82b7545d3547540c666295564dec35b8342e41eaeafa8a687fe64f95a8ad1dfe"
+    },
+    {
+      "file": "CIK0000004281.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 329001,
+      "sha256": "c24dbe181908cd4ee8bdda23c2767d553c42fd0a5d185888f7309097928ea06f"
+    },
+    {
+      "file": "CIK0000006769.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 283659,
+      "sha256": "09ee9eecf378c3522955ac168b4cf8d34cb52f044e2ec8124182319f01ddb770"
+    },
+    {
+      "file": "CIK0000008411.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 81795,
+      "sha256": "472e480261a810c4943aa5a66af3fac2e2dce3dbf3b54942d16f546f5fde1e5a"
+    },
+    {
+      "file": "CIK0000008868.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 242231,
+      "sha256": "1b9cce25c5a1e6f193d6d6188179d9c04bd41d43e983e0ca74318a4168eaa848"
+    },
+    {
+      "file": "CIK0000009892.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 114104,
+      "sha256": "d70b22792412145c57fcfe4a5b378baae19cf31d6db1a3893f446e3c1b4d47f8"
+    },
+    {
+      "file": "CIK0000011199.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 116085,
+      "sha256": "4124e43ab7cf1fcb249313c2d04182c714b03aa50b9564f9de9270de8764be06"
+    },
+    {
+      "file": "CIK0000019446.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 137809,
+      "sha256": "e9d2ecf324c78833207a47a3af94827d3650466e50d29b1c9d93bdb2d44df5f4"
+    },
+    {
+      "file": "CIK0000019612.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 232342,
+      "sha256": "aad3007601678d8dcf7fb7bc905300f3360429dcbf05c0967803b0535557a47b"
+    },
+    {
+      "file": "CIK0000020520.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 204045,
+      "sha256": "3d8d055406cae2aff11cfb23b43bf5d656d194bc5087d451fb8565e4648a08fc"
+    },
+    {
+      "file": "CIK0000020740.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 100159,
+      "sha256": "a0b5bfb7b485d3b61033fdc978f68d3262f94eb9a79f0c3ee6f8c2b030c45bb7"
+    },
+    {
+      "file": "CIK0000023082.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 140515,
+      "sha256": "49b8a999bff14f69050ca387e64c6abba37c3739ec152cd4ca55e952223bf3f9"
+    },
+    {
+      "file": "CIK0000024491.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 173186,
+      "sha256": "ef55a117f307caedda47ef9c8b1887dfe9903d14a501a48d98a1fb948894a118"
+    },
+    {
+      "file": "CIK0000027996.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 312209,
+      "sha256": "8e76c27f5d83c6a8a9d19adfbb4c928d3ebef29552ef7a32b13973ecb256e307"
+    },
+    {
+      "file": "CIK0000028823.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 356983,
+      "sha256": "19598c30f2acc417cb4e07a3043a024ae5f628d8d413b54059258f36552ca9b8"
+    },
+    {
+      "file": "CIK0000028917.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 196282,
+      "sha256": "5a1062306e050502fcfdcb8d6c9c299bec34d725543be038b59abab59ba00f88"
+    },
+    {
+      "file": "CIK0000029669.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 214987,
+      "sha256": "5e1f59ff4b7362120c6051465c3be503a4bf1deb300007f12003dc5f4f37c700"
+    },
+    {
+      "file": "CIK0000029915.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 203051,
+      "sha256": "d21d2240cbf8963683646476a2372f5051ef5aca4f697d93b28c268707fb4d3f"
+    },
+    {
+      "file": "CIK0000030554.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 142855,
+      "sha256": "b8185a751eff0442e9c469be71ed582667de850671f6486acc0bfa01a2bfa398"
+    },
+    {
+      "file": "CIK0000033619.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 158397,
+      "sha256": "0b068ad823b83996f56d9dab150df0a2f8692e669ea10072db6382a5ea987b89"
+    },
+    {
+      "file": "CIK0000034088.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 209566,
+      "sha256": "42eaaa415f3b0f6e6f67b9d49a0991280d7a1af955929f5b8cad36723018398f"
+    },
+    {
+      "file": "CIK0000036047.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 199435,
+      "sha256": "f01421cd37f131704c15bf4954fcf618637b2ea306f1229d9fa3d0ed3c71f92f"
+    },
+    {
+      "file": "CIK0000046765.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 309951,
+      "sha256": "06d65d4b596f7d1fe5ecea02220cad4e59a36bd0439da15baf565d4383818d3a"
+    },
+    {
+      "file": "CIK0000048039.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 248477,
+      "sha256": "c0cb90ebaf8f4e3bb5082c4e7414c2cddd3a8ce12700c9159a54058a32b11320"
+    },
+    {
+      "file": "CIK0000048287.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 251297,
+      "sha256": "d0086efd9dccd7db702dc1b250e9a260abda78971591978c3994466cae95cabc"
+    },
+    {
+      "file": "CIK0000050104.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 142579,
+      "sha256": "bc1679ca6ededc08939d62286b28cad1d9a0d3b2caf8c22266f661def280640d"
+    },
+    {
+      "file": "CIK0000051548.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 100912,
+      "sha256": "d76e1ee2025edb2b9479d397e0b0c3cbe2659419b687e4a8d5196fe212c5edda"
+    },
+    {
+      "file": "CIK0000054507.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 133043,
+      "sha256": "97fb3dd02b58619bf490ba85f7076903a7555c4855e6bba3f2775dfe95998b03"
+    },
+    {
+      "file": "CIK0000057528.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 130331,
+      "sha256": "b7efe20bff521d5184880d65a04d2764f68d65daffb13c4c3d7b531ba919ae41"
+    },
+    {
+      "file": "CIK0000065011.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 153132,
+      "sha256": "e376d0347ea3973cdcd9bba2279fa24db58dfbc862ff7a7f95528a7dbe59160c"
+    },
+    {
+      "file": "CIK0000072207.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 201354,
+      "sha256": "f75776ecc485f7180e3b801ff5e6fdd364efffa6e84959e9edf42a9da9c095d1"
+    },
+    {
+      "file": "CIK0000073088.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 187360,
+      "sha256": "99195b45b1e9b0b03bc1a57dbc3a5ec4cb06decfc5008b092f5b8eddbbe245c1"
+    },
+    {
+      "file": "CIK0000073756.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 205730,
+      "sha256": "d74b50388ccc35db3e48375cce2a878b5e9f1ddd222870b5186dc051fe15a0df"
+    },
+    {
+      "file": "CIK0000075252.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 237323,
+      "sha256": "5811a39c0647871bedaee027f26f3264c0f83ef0b32412b1edb4edb10fad2eb0"
+    },
+    {
+      "file": "CIK0000078814.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 402021,
+      "sha256": "930ed938e4e78588d112ab73377d25e242b7da312a5acae116dd2ca7ceef36e4"
+    },
+    {
+      "file": "CIK0000079958.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 113923,
+      "sha256": "7a592ea10e73342b70f242c8670b1016d6338a76036245c42fe1c760822f4863"
+    },
+    {
+      "file": "CIK0000085408.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 146192,
+      "sha256": "e3d78b7ad9e224884330cad23b69154a1cfa1488ed31e1d00c1697e824437a24"
+    },
+    {
+      "file": "CIK0000092416.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 131270,
+      "sha256": "aec0d2980492be1f4b218bc2aefba1c31a986aed8da18174f706c330828b8af8"
+    },
+    {
+      "file": "CIK0000095521.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 132860,
+      "sha256": "d4902ffd2d0a9d33685c257d9a7eb1180cf7b04f0b2a07e549116b610f3f5cb6"
+    },
+    {
+      "file": "CIK0000098246.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 149899,
+      "sha256": "4cdc8aed408576ba977e76571450f3bb240a818f1759f68e036a9e21313e8a59"
+    },
+    {
+      "file": "CIK0000102741.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 108400,
+      "sha256": "9d8afbd0dca54098e32e1bc02788a6e4a7217cdc9a3f04c0a022cdd6f7d734c7"
+    },
+    {
+      "file": "CIK0000108772.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 212537,
+      "sha256": "1eb7aed1dff8a34de8d2a16f5817da64e7579a824dcfb8b7673feb36c95260e7"
+    },
+    {
+      "file": "CIK0000203077.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 112092,
+      "sha256": "f351ee175278c308842e0b7570f0910b037400ad1dfbc65dd9b3d06f143ddbf9"
+    },
+    {
+      "file": "CIK0000203527.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 226974,
+      "sha256": "85feec98ab616c1c395495af88fd2c1ca9dc068aa66a647453290721dfede305"
+    },
+    {
+      "file": "CIK0000277595.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 154838,
+      "sha256": "44e6bf5e9b7ae181735f227b66715d1d9fd87c2291902c9bf50e3f641a11ad72"
+    },
+    {
+      "file": "CIK0000310568.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 94371,
+      "sha256": "fc50b18fe82ccd9a7e8d49a34fa810195d128bf1dee467fa82b234ac35996f42"
+    },
+    {
+      "file": "CIK0000316206.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 126974,
+      "sha256": "a740cdceea89b0324bad5db956b7e313f2c02b52b8d550e56f05ac13a6c96bf6"
+    },
+    {
+      "file": "CIK0000350563.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 102505,
+      "sha256": "50a4d7da4ef29adcb5ecb23879514289eaf33f1b89056924c039f2ed1e767716"
+    },
+    {
+      "file": "CIK0000350797.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 163047,
+      "sha256": "4bd73bc6a4f4e4095ce204abe8275714e5db1a205627500b358e159793a3bad3"
+    },
+    {
+      "file": "CIK0000352363.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 100797,
+      "sha256": "e82c82cad222f93b7576b70a0ca78876bfb5bdc48371592744d15b0a5e757ebb"
+    },
+    {
+      "file": "CIK0000353569.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 159495,
+      "sha256": "bd8f496902b25ee4f6cf573ca2dbe051586e70409425d964682e1b26848a7b91"
+    },
+    {
+      "file": "CIK0000354869.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 158831,
+      "sha256": "973426972cb4832f283b4a0dca8ad3a17b34bc108eccc17946e62f61dfd0846e"
+    },
+    {
+      "file": "CIK0000354908.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 175407,
+      "sha256": "6a8efbaebabcfe74b2db4dd76945b95553a460712d035d7696139978059cf09a"
+    },
+    {
+      "file": "CIK0000356028.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 128715,
+      "sha256": "db8b31ac707b1abf9b5d2a7d97da2205cca5f09a004ef41f9c0741825e3b6f63"
+    },
+    {
+      "file": "CIK0000701221.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 154907,
+      "sha256": "cd23503dc78a03414907477072a46a8561bbc6c9674017f9bdf7a71bd1da84cb"
+    },
+    {
+      "file": "CIK0000701811.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 105639,
+      "sha256": "f10f9f1a0749613e31816ce57f218d7df7296c85452da9cd0e08f400ffebec67"
+    },
+    {
+      "file": "CIK0000703361.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 124396,
+      "sha256": "f2be50d7bcc369f845bf6df3a0ad3e1a178f788b18045c88771ffccefc13d773"
+    },
+    {
+      "file": "CIK0000704051.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 109571,
+      "sha256": "948a6c7935c770a5d3072d16d8507772b2a41c6f1f35c22c40791253f80df09c"
+    },
+    {
+      "file": "CIK0000706688.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 131285,
+      "sha256": "327d14c67b2b1516d1b4ab1b811b33df4747379bc3ac92b9187be97f4ceec14a"
+    },
+    {
+      "file": "CIK0000708819.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 201219,
+      "sha256": "ba3a20ed08e6d89da412ba1ea053bc1a2e96a115f1cbc46dd2f6fe56134cfc2a"
+    },
+    {
+      "file": "CIK0000714603.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 119469,
+      "sha256": "14ee1a049f4d8f57e416a6501ac5c8124ec9735e54a679527ffc9b2e155d2217"
+    },
+    {
+      "file": "CIK0000721683.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 137569,
+      "sha256": "911d814140cc2fd197650761b7f8f811e578e587a27184a8af93ab9d740a6fc3"
+    },
+    {
+      "file": "CIK0000724606.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 89253,
+      "sha256": "eea77c78c805d559565ae412a22fbbe6486c8c99797c9e535ecc06b335d39fdd"
+    },
+    {
+      "file": "CIK0000730464.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 322507,
+      "sha256": "9647d0add1bffccdd09c738a876f73152b014fe097a60891420995cadddd45a9"
+    },
+    {
+      "file": "CIK0000743316.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 192858,
+      "sha256": "bf36f0c6775abc4f057d49078930857f12d4e5d26304c92bef3cd1005f83bad8"
+    },
+    {
+      "file": "CIK0000750556.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 267986,
+      "sha256": "b9a80618f2de7c2b12946033d0bf6741fa454a54186d703d7dc664b88e0f2745"
+    },
+    {
+      "file": "CIK0000751652.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 116852,
+      "sha256": "04f07d42d48fa55838d38b256a7ae661d7ea0aed29e57fb53c67e13c652d4d46"
+    },
+    {
+      "file": "CIK0000754737.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 123483,
+      "sha256": "235c7b8c581453bd01d730c7d0811a5de34d1cc567accc52fc99f839417b9804"
+    },
+    {
+      "file": "CIK0000768835.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 199307,
+      "sha256": "c4b258aa94d44a893fe66fc370b476924b1c68afc424464211450fd14706f6aa"
+    },
+    {
+      "file": "CIK0000773141.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 209095,
+      "sha256": "b756612d89dfbcc05864f0262e1525bd41fca9c0e48bd1a3a327a20fb1e9583f"
+    },
+    {
+      "file": "CIK0000773910.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 175419,
+      "sha256": "f8010f361fdfa87dfa4276a91828dbc46aaeee711e473247a4076f29c59587bf"
+    },
+    {
+      "file": "CIK0000785161.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 290555,
+      "sha256": "8d9eb6016193aa91cc872f4e8acb0209d5ba387fbbe95a92535964a9a7941f5a"
+    },
+    {
+      "file": "CIK0000790070.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 143322,
+      "sha256": "7f4c69d5568f0e75582f55ff636a5e9f9973da7c3c301c1917fc415a1c2f242e"
+    },
+    {
+      "file": "CIK0000790703.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 120642,
+      "sha256": "13551d770e90e7cb10476ba9de3b445e82419075c9a07a5b3e98b4bca1077475"
+    },
+    {
+      "file": "CIK0000791519.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 127191,
+      "sha256": "27f7ce12f90a7b51ff466c5c29b235fa2d3bfe74438d93b3eada7a429e15e040"
+    },
+    {
+      "file": "CIK0000791907.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 82998,
+      "sha256": "05642fc15f67a083d0147f539cbe7521c0b4b1aa94f5043b812c9bf3594cede4"
+    },
+    {
+      "file": "CIK0000791915.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 191509,
+      "sha256": "548542d2aaea38e925bbb475fd828905d196b5b5343a7ee921c02f26b6ba0fd0"
+    },
+    {
+      "file": "CIK0000794323.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 196289,
+      "sha256": "25af74f4343a5a7288fc2f3f192e691188c684be64e2f86ee0a8213bbfb6fe75"
+    },
+    {
+      "file": "CIK0000799729.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 110448,
+      "sha256": "66dccacc8fc1a422d3ea65f1fd131b4c046f8e28c16771389e26dfe40e18bcbe"
+    },
+    {
+      "file": "CIK0000800240.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 235767,
+      "sha256": "239c2f3308e4504a5c6754372d6b5635e79528e53fe415068f85caa3a2fae7cd"
+    },
+    {
+      "file": "CIK0000800459.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 141038,
+      "sha256": "1bdab3e1a51f4657caa9b7b7eedcd1ce01f41a18c3cb6a89f811344303a56a9b"
+    },
+    {
+      "file": "CIK0000801898.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 112863,
+      "sha256": "44acab912c1d83e9ba4037b327f9c29943fd9769be5f7ee83dc5d6dd644badc8"
+    },
+    {
+      "file": "CIK0000804212.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 89422,
+      "sha256": "449ef7f73e63187f8dc0ac15a32f3d1e3f48ffa13c79f2970ad6b72bb8534c40"
+    },
+    {
+      "file": "CIK0000808362.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 219347,
+      "sha256": "8755516c606fdd55e9ba065528dac5d3de0985c87e13707397c1046097ecf8c0"
+    },
+    {
+      "file": "CIK0000812074.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 256948,
+      "sha256": "665f473fa448903bfcb8ff66af0568ceec579186f1235a3cb97c1e1a8699bc29"
+    },
+    {
+      "file": "CIK0000813828.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 289883,
+      "sha256": "5d31e561752ca5ebac050d6192c18a77332016d1d5868d3ba292e996802e3304"
+    },
+    {
+      "file": "CIK0000814184.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 195054,
+      "sha256": "88c8652105318e627d5f4da92d117cf103590aa0ce58ef3bd69d1e9f334c6038"
+    },
+    {
+      "file": "CIK0000816284.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 179614,
+      "sha256": "c3fa662dc7e3801df3d1cd9da673a443f3a2b32e3bc67d6de11c00be6a3b8c70"
+    },
+    {
+      "file": "CIK0000817366.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 114249,
+      "sha256": "7f5ea7d576c281571524af43ee4ff2191b8ee81f602ac8164542185b873e1185"
+    },
+    {
+      "file": "CIK0000823094.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 184598,
+      "sha256": "4c0e2a92e4e403579e54923433d6795641f70419bfe91beba291c0b482f69c81"
+    },
+    {
+      "file": "CIK0000832988.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 311750,
+      "sha256": "c228b75e21a74b889fed89eda9139b98a7e0ecd1281bc4bb3fbdf554139451b0"
+    },
+    {
+      "file": "CIK0000833444.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 341251,
+      "sha256": "062878778506b3863acef1f9ba9922494ede2a9b7fd4480b3189f04aa1dd4a78"
+    },
+    {
+      "file": "CIK0000849213.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 6278,
+      "sha256": "c4d3d294ef840446d6c904e800f9a9408ad32ff7ae729456d7487617215135c2"
+    },
+    {
+      "file": "CIK0000858339.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 168474,
+      "sha256": "7cd4b758d3cf37dfea02d80d27abe8770c5f9f5bd7c8b7f12a98ae0942fa8e37"
+    },
+    {
+      "file": "CIK0000861361.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 73265,
+      "sha256": "f242fc71bbb50e6d36dab47bbec5d63ddfb26fa64b80fd6838c8bd10f400732d"
+    },
+    {
+      "file": "CIK0000861459.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 262752,
+      "sha256": "48e37ef06308e1d8a781f0ee3d7a9dd0ee496715c05547595965c323c53b4e39"
+    },
+    {
+      "file": "CIK0000865436.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 106409,
+      "sha256": "a4943cf3c541dba04c14591e02bd6ed104b0e60f363deea58b7cf813dd960502"
+    },
+    {
+      "file": "CIK0000866121.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 162150,
+      "sha256": "de108185a0a1cb163eb8b58a40339b16a480e81f4032e40ca59237aa7ffc6539"
+    },
+    {
+      "file": "CIK0000872448.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 91870,
+      "sha256": "bca5e569860fb3126710495e7a87e962f831018a9848cda1e41d621bb384762e"
+    },
+    {
+      "file": "CIK0000874499.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 263176,
+      "sha256": "f03754d0e0297c046aacbf612448c02e253a72a59f82650fabfb5dad6143f20b"
+    },
+    {
+      "file": "CIK0000875159.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 183831,
+      "sha256": "2202ff0ea8a69db75a8a4ffc473bac342af8722b0672fd251ea68922c290dd04"
+    },
+    {
+      "file": "CIK0000878560.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 73290,
+      "sha256": "a8d32651a5db82d448c66a69b40813d56ee4195e26ef83c15600a5bba84013c4"
+    },
+    {
+      "file": "CIK0000880631.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 204295,
+      "sha256": "a3def50c7dfc0af0ab99eefb4977ba952d8191f913138a5272d1c4a3fc048dd7"
+    },
+    {
+      "file": "CIK0000883569.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 271385,
+      "sha256": "6dabaeae1156e440318de110347d133616a96489cb7249c11fab14b515cec39d"
+    },
+    {
+      "file": "CIK0000884905.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 136465,
+      "sha256": "b935ba3b3a2bb40d609fec06b55ce54e7bfdc9b73155a81527a0e7c2164ce833"
+    },
+    {
+      "file": "CIK0000886158.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 168016,
+      "sha256": "8c720f6b1d3fe3f7bb470d9bf6a7141ee64f17d2a78597d9a83f82e5b37db76c"
+    },
+    {
+      "file": "CIK0000886835.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 219387,
+      "sha256": "7fd8f9fee2c1f9d0318eb53094aadb845633c77fa73dac5b96c43dc37beffb17"
+    },
+    {
+      "file": "CIK0000887596.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 204397,
+      "sha256": "6d9307d64f360c49819322f2893d52497a367219ab7be503989914a05ba5a5aa"
+    },
+    {
+      "file": "CIK0000889900.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 247243,
+      "sha256": "b382ad55bffff68fb8425d063182eb8863e235eb7e16c77e3549d28a2fe68604"
+    },
+    {
+      "file": "CIK0000889936.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 165977,
+      "sha256": "234e0f86700a1d6e868ab48e11c85957998f5d44e40d0d9e5e8e0ab43e8e91bb"
+    },
+    {
+      "file": "CIK0000890319.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 148554,
+      "sha256": "3bebd3be8b580363f4f1623ea9ace1b5e157e8b40d7dcc716e9ab7b449df9a73"
+    },
+    {
+      "file": "CIK0000893538.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 227882,
+      "sha256": "bb7f8d597c6b4ff12ddb2f0a0b54a5e39454120d6aec9a4e7fc31c72fdd6df93"
+    },
+    {
+      "file": "CIK0000893949.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 227662,
+      "sha256": "73c8eeb03cf063e5f1fa5d038f47cf43221fb2d7d215519e8159b7a7d41a0bdd"
+    },
+    {
+      "file": "CIK0000895126.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 332414,
+      "sha256": "1a6fd79c16f008f67a8a2e50dcf44dc351298e037179538cc1d72cef70d80869"
+    },
+    {
+      "file": "CIK0000895655.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 80596,
+      "sha256": "781c5d4af3609e94b43f823a57d27fbad8d25c8e7b8833db2ad95d64c31f534c"
+    },
+    {
+      "file": "CIK0000895930.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 103644,
+      "sha256": "31f8cba187c218e148c4eddefd04a2d42a69f39a6f5c3ff4f69f4b38b9f5fe28"
+    },
+    {
+      "file": "CIK0000897429.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 168628,
+      "sha256": "5beca80c7b7ae9a37840bdce42cca5901f378e57f03b496178d82b4da690c3f4"
+    },
+    {
+      "file": "CIK0000899715.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 81940,
+      "sha256": "7da1a8f7f35813371c070d899a2eab47a1bc8a66d925f6e2dc07513fb9fa7463"
+    },
+    {
+      "file": "CIK0000899866.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 183810,
+      "sha256": "fe5a48c5bfa4fa75f00da137d380d259e37448d42ef8014b8af4b1a05f8f7633"
+    },
+    {
+      "file": "CIK0000903127.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 92074,
+      "sha256": "394d09ab881e6d4d027dcd37d8bfa954943c261338e77dfb7a020b298a2a0bd3"
+    },
+    {
+      "file": "CIK0000909954.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 110382,
+      "sha256": "2e761f66e4ef68e17564cef1f65353173093271fcd941123cc437702ba2025fb"
+    },
+    {
+      "file": "CIK0000910638.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 258379,
+      "sha256": "f276ad4468940249eef8a41f9bc20c5868261b469d7bb7d8e58fb239fdf488a4"
+    },
+    {
+      "file": "CIK0000912463.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 279523,
+      "sha256": "0c6ec1b8b0fbe0f6cd1b8e8052446a1bdebda69cf652d6b1c2ed70a27c976993"
+    },
+    {
+      "file": "CIK0000912750.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 141657,
+      "sha256": "9ae04fa4b4172f1316ca6fe638b85414826eb7bfba2d3e8878f6596ef1e8f301"
+    },
+    {
+      "file": "CIK0000914025.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 183806,
+      "sha256": "39e15bbdd6232a7023bf100514ef704ac9bdf474546a4f469dc23ff89575c472"
+    },
+    {
+      "file": "CIK0000914329.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 91434,
+      "sha256": "ad1045b9c7acb977fa8a4f38eeab4fd4a1114d53a81ea5ea67a6dbed2ab38221"
+    },
+    {
+      "file": "CIK0000916085.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 97855,
+      "sha256": "1daf49c4ede4ab91f86ac4894fb188a76b2b0030c9ed6c19ee4af8b420884703"
+    },
+    {
+      "file": "CIK0000921112.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 136713,
+      "sha256": "acb71a6ec893982fe8ae5d787a40655a7db38e9bdf2de0308934a46815537c44"
+    },
+    {
+      "file": "CIK0000922864.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 245112,
+      "sha256": "989d7751f1445e65fe15b58b31ac302dde90c4def68f4ac5b1bc1c8477fe0caf"
+    },
+    {
+      "file": "CIK0000923796.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 295056,
+      "sha256": "6c5f7651c01c3521cabd55208002a20967f7d3cdbd865006d8ec8e6015379396"
+    },
+    {
+      "file": "CIK0000924901.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 245599,
+      "sha256": "3a4ba5ad0e1673116676cc5091e7f4289d3773dbba953e6d9b0b476483db4aa8"
+    },
+    {
+      "file": "CIK0000928022.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 155563,
+      "sha256": "c55558f5ae2f29c787d136948ce672b0707e1539eb87f1a61382d60213b60431"
+    },
+    {
+      "file": "CIK0000929940.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 136521,
+      "sha256": "48ac69bb90a24e5f9714430f7b3039e269585c78b0c11116ee1c9aeefdaddf05"
+    },
+    {
+      "file": "CIK0000931336.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 166182,
+      "sha256": "e393d7bc44a96696fe3ff99dcc3d54a14e7b06b5a18b909d4846d26314e3505b"
+    },
+    {
+      "file": "CIK0000933036.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 204901,
+      "sha256": "03a068e7aa64140e2ead8b2c6ece4f60ba426e84786c0bb70746f3905d144491"
+    },
+    {
+      "file": "CIK0000941548.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 116700,
+      "sha256": "cca13202fc3c69b668f29f9de7b19a3bba993ea993ec485801158c985dd7d2ca"
+    },
+    {
+      "file": "CIK0000945394.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 188784,
+      "sha256": "b6e425d4ef383982da71d0f6277f6b15e8269bf4055e3652ad04ce8a20eaf8f9"
+    },
+    {
+      "file": "CIK0000945436.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 141167,
+      "sha256": "f9a848dc4cd6c75f3106653941986ffa153cc77f38a97aad1067218e999237fe"
+    },
+    {
+      "file": "CIK0000945764.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 213623,
+      "sha256": "542ed92e3347f50b5589377f238827f4eafe5921f6e0c607a873eb329b0cf8a7"
+    },
+    {
+      "file": "CIK0000949039.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 217952,
+      "sha256": "8a50e236efc16540e913b966b402687a13e6c053aae41fc669442c12346f6b73"
+    },
+    {
+      "file": "CIK0001000180.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 113115,
+      "sha256": "2f302769d5f149ed29c7a63f6d46df59f68b63cd65b76936259191f529c3296e"
+    },
+    {
+      "file": "CIK0001000229.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 212596,
+      "sha256": "1f013417565f5891f92028441f10e3da2caea2565856814fcf1f6c0670a83d42"
+    },
+    {
+      "file": "CIK0001001039.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 173476,
+      "sha256": "b507a1a919138bcc1f8b06451b2b0e5cb1fccf2351fefa8c261d7fadd4257a42"
+    },
+    {
+      "file": "CIK0001001288.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 98764,
+      "sha256": "e76669830d42e85aef2113631c5ed87c4c97b8b4157d5ce0e0e4bd18780cacfb"
+    },
+    {
+      "file": "CIK0001004155.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 150689,
+      "sha256": "2d9b2a7ff99760db985730eec81fcc0d28cb6239f193685fc904ceba4f685ebd"
+    },
+    {
+      "file": "CIK0001008654.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 237474,
+      "sha256": "7a74013059e6106aa397e6a12cda7fa4d209dcb790d2374affceb6d3fa68a8a1"
+    },
+    {
+      "file": "CIK0001009626.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 128257,
+      "sha256": "d46822322778765875e0b1ff99139383df3b8a5b5687de6eeecf51699c936f31"
+    },
+    {
+      "file": "CIK0001010552.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 117177,
+      "sha256": "180b98eb8067479bef4f56f646ac4ae945172e2256ef5dd0a1073b40bfd82c37"
+    },
+    {
+      "file": "CIK0001011006.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 144851,
+      "sha256": "2f0ae750801f976010f8d89f24e4ac8950f916a74688c441c7e84ab0801c6861"
+    },
+    {
+      "file": "CIK0001012620.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 129942,
+      "sha256": "96d07c9958ca85c8e9c3a65288cab9a0fa2a8a72c4e3366db9202410867e9b9b"
+    },
+    {
+      "file": "CIK0001014507.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 90096,
+      "sha256": "8bf9dcb8c8a38ce2d9c5bdf89110f39c553b53addf7d93788052773be606465f"
+    },
+    {
+      "file": "CIK0001015780.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 221081,
+      "sha256": "3b01436084d91c0cbcb680b2ac0bb98b61fb447a4810151681f10f45e62b1dd2"
+    },
+    {
+      "file": "CIK0001016125.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 108506,
+      "sha256": "a486792377a576c0ba3928e00f29c365dfa570929ab992b16b372c447f6642c3"
+    },
+    {
+      "file": "CIK0001018003.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 80205,
+      "sha256": "c462177e7f5236e5580271af5a7354e80a5863f13bff9bc40b3b61799b02843a"
+    },
+    {
+      "file": "CIK0001020859.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 249807,
+      "sha256": "7301cb65a3bc236c0a548c9b0a2515a8162ef8f2fb6f947dc6f8d63f4db21e95"
+    },
+    {
+      "file": "CIK0001021162.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 248045,
+      "sha256": "20ab357a205c667959c6038ffba1d70c02ff2c016ec6546d8f7ef43ae25b5731"
+    },
+    {
+      "file": "CIK0001036960.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 84728,
+      "sha256": "41d2af61f83db33f2fc2173b75116bd3353686c82601042a9cdc98aa31e6ab55"
+    },
+    {
+      "file": "CIK0001039101.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 65522,
+      "sha256": "80086cc7baa0005538c23ce22d63f80e00d0ae1a93be302719e70810fdfee750"
+    },
+    {
+      "file": "CIK0001042810.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 118961,
+      "sha256": "8bc40baac7f16dd85295a85d61b82e6a2810147212dee2442d4c4e8eb73a7932"
+    },
+    {
+      "file": "CIK0001042893.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 205552,
+      "sha256": "1789bea382b00448b807d498fda976aff975a027878080a1ccdb8a43c8a5f01e"
+    },
+    {
+      "file": "CIK0001047122.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 187808,
+      "sha256": "446537fe99f648a13103f590ac554e303db8b482360b97f2e1b1653242813982"
+    },
+    {
+      "file": "CIK0001051741.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 117918,
+      "sha256": "680cf725b7a252d66f3680df14c3849d93c62deb4b9889f9df8d889fb50631bc"
+    },
+    {
+      "file": "CIK0001052100.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 142806,
+      "sha256": "6d8fcf01b2d5e46c88a4c0ce27e7f0c62b416c7d6a8131b1e25a9c2da01c0fcf"
+    },
+    {
+      "file": "CIK0001053112.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 125771,
+      "sha256": "dcad8c0cc2c0ed775910a3657cc3ca5c8a33f4d4f7051f8beb425f64a0ee83b4"
+    },
+    {
+      "file": "CIK0001053532.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 133909,
+      "sha256": "4e375815f9eff5113a186903b46195b3b47954a7c9ef358c2cdd5ac6b9a043f5"
+    },
+    {
+      "file": "CIK0001054374.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 97105,
+      "sha256": "5856bac2de4cee3f4d2d96e8a26416417bac1d211266db20beec5c3a38b243df"
+    },
+    {
+      "file": "CIK0001056239.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 142512,
+      "sha256": "9f00c9c75ae0adc1b067220e845e4b60d103c83c9aaf5e4f835893715e219a19"
+    },
+    {
+      "file": "CIK0001057058.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 86711,
+      "sha256": "63ca1fdc4705f853141c059e3e1f553933c641db632a0226e99e22332ce6a51d"
+    },
+    {
+      "file": "CIK0001062047.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 137859,
+      "sha256": "b2c945693ce6e44ef14c694be3e1f581b79b604fcd48b33740b664768b65dd9f"
+    },
+    {
+      "file": "CIK0001062449.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 84376,
+      "sha256": "26156a130d2c1597afef0b8590f3ae4c929171a9510ccb31af33b56512b6e074"
+    },
+    {
+      "file": "CIK0001065865.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 84371,
+      "sha256": "02339a58abb04e1ce0e10fac5e4d2b687eac00741f8ce2292265797ae1b03c93"
+    },
+    {
+      "file": "CIK0001066104.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 94222,
+      "sha256": "51de23251d03ce2156cf1af56f88b8395e6e0ba4a0b720bf1aacfcdd81430e92"
+    },
+    {
+      "file": "CIK0001070985.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 197003,
+      "sha256": "b1b74b1ed03fdf2a6f3432265b4d14b8e4d71238b51a27503f95c1770d6d9ce1"
+    },
+    {
+      "file": "CIK0001075415.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 174246,
+      "sha256": "5586636fc3ecbf3dd994d2905d98128a1acc4f729e8f4387d9dab0e867f1e4f5"
+    },
+    {
+      "file": "CIK0001079577.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 102760,
+      "sha256": "dabaf5b9e143a123fa5c2c8575931b113cf912321487f6beb24099541777c237"
+    },
+    {
+      "file": "CIK0001087423.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 161961,
+      "sha256": "3b9c1bc15ae63ddc976a32e5bfffd2665fa972948468fd078f235a141c34458f"
+    },
+    {
+      "file": "CIK0001089819.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 230579,
+      "sha256": "65cfac45d359797551644751a89c9880094158e0daf973409bd2d9278aa1cfec"
+    },
+    {
+      "file": "CIK0001091907.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 173988,
+      "sha256": "64caa94cb728a09b1b2420ac68d7671f36e890b60c78879a8968d678fbefcd36"
+    },
+    {
+      "file": "CIK0001096325.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 104817,
+      "sha256": "e020f4a055509608d32cef54bf083c38c445606f9504048658bc593d9968c419"
+    },
+    {
+      "file": "CIK0001096385.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 95039,
+      "sha256": "33f25b1bc8236f759b25de762effd628764e96e0ccc952db041eab70bff2a86b"
+    },
+    {
+      "file": "CIK0001096752.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 247344,
+      "sha256": "f3878a13d7ccccea4b4e405a6cbb5c9124dd0becfc1c82fce7c0e019b65597e7"
+    },
+    {
+      "file": "CIK0001103601.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 88356,
+      "sha256": "5aadd77cfcd19d4d2e773a80f1eaa48a08c129986008383ccfabdd9e4c405246"
+    },
+    {
+      "file": "CIK0001105705.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 144766,
+      "sha256": "0fddc9161533244fb2eadc656a41f4965840a9ee0e781bff7f8f3819e4029974"
+    },
+    {
+      "file": "CIK0001107694.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 82790,
+      "sha256": "aa2a73743820d673c58562a6ba906dad43772bdc04b613ab43a40bdf82b3bd7b"
+    },
+    {
+      "file": "CIK0001108109.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 270891,
+      "sha256": "22570f32a98292fb181d194a90b4d4f193043bd85ed82f9f1140f06dad47d57d"
+    },
+    {
+      "file": "CIK0001108827.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 165202,
+      "sha256": "82313cf2eea3271cb6e7780930fb50d01d22cce9b7928e6e6a5276d41d578463"
+    },
+    {
+      "file": "CIK0001110783.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 189655,
+      "sha256": "341f61af258a72cdcf03bea761e8e9f480c7ece97df5f2bc3822d14614579598"
+    },
+    {
+      "file": "CIK0001115055.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 309778,
+      "sha256": "97d54f222214ec8b7d777aac69bb57d100d99f330d22b288858a3851bf25eba9"
+    },
+    {
+      "file": "CIK0001115222.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 130365,
+      "sha256": "da7506a03d199fa15f923176811a5693745633db8f2e7fd1c115809a0caef7e2"
+    },
+    {
+      "file": "CIK0001121484.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 255692,
+      "sha256": "6e642eb5e040eb45f9187a383c63e9b9dc538ee3ace3ac55ab29a4d653dbe4db"
+    },
+    {
+      "file": "CIK0001122304.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 141207,
+      "sha256": "1b9626777d82b563a9d8410a1d4a3d6f2198b112b189519c7943c0d9f7bc5aa6"
+    },
+    {
+      "file": "CIK0001124804.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 262425,
+      "sha256": "9656362bd1d4958c342707fcaa6b2da0d619cfe7535c0f2a0d37b9d0228d2a73"
+    },
+    {
+      "file": "CIK0001130464.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 287823,
+      "sha256": "fa618847a89e2f83c690dd4cc4a6a098e758b5d573a13894411a05fc85175286"
+    },
+    {
+      "file": "CIK0001135152.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 116048,
+      "sha256": "82bfc9544b0099cb00ab17c5d16a76a6b27afa53d00c4a0f3415ec6536a62f9e"
+    },
+    {
+      "file": "CIK0001135971.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 105506,
+      "sha256": "af34ad1335c884eab8afb30ad9d34df1eeb4ace3054481ea3b9abf2890d8987e"
+    },
+    {
+      "file": "CIK0001137411.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 138941,
+      "sha256": "2c595713061b10fb29ef27aaf5496b01c1ddc456b8f7261ee079cfe2891785c6"
+    },
+    {
+      "file": "CIK0001139812.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 162663,
+      "sha256": "78742e685f14fe74106319d85555183b831a88844a8351c24a426930b217daf0"
+    },
+    {
+      "file": "CIK0001143068.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 102696,
+      "sha256": "d6e510630214f4aba9dceb609b81f37455b77f08f208d4bf27af282686b29e93"
+    },
+    {
+      "file": "CIK0001144519.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 247384,
+      "sha256": "26fc3a121ccfd439927cfa77067e3a9e945e569311d26b78a36c8db363bb652c"
+    },
+    {
+      "file": "CIK0001158172.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 231589,
+      "sha256": "83dd0b9703aa1fc0f123fc69e492debd9601e984fff4c8ff3553f61f794243d8"
+    },
+    {
+      "file": "CIK0001163739.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 324465,
+      "sha256": "050aa0419eb073f6fa31c73eae45518222c1376a852e51f273a241908348786f"
+    },
+    {
+      "file": "CIK0001166126.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 177676,
+      "sha256": "1a194ed0afe06210d53644d39f92d631983e7cf37024d374323a6cf3c7e71368"
+    },
+    {
+      "file": "CIK0001170991.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 122456,
+      "sha256": "7172ee9c76afcf3b2d474e369ac4ddd7559190d104c465db15047aa85b196e98"
+    },
+    {
+      "file": "CIK0001179755.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 133097,
+      "sha256": "9c1d103812844abc9bc282a2d8e6de9305e3b049b803db296fbe48ab06edb82a"
+    },
+    {
+      "file": "CIK0001265888.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 114757,
+      "sha256": "c78f6476dd1d58591a1a226676b6b3102b81f4e7f854b8ca0bf879425597970b"
+    },
+    {
+      "file": "CIK0001267130.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 138374,
+      "sha256": "9ff8a778b1612fca7b32504aade539db0a0630fa3824eb1e960efd7d3a04026f"
+    },
+    {
+      "file": "CIK0001267395.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 220738,
+      "sha256": "514325585ab31a3eb876804e3a8afbfe8dce2b37763d48c4d4da5b22a87e9cbc"
+    },
+    {
+      "file": "CIK0001275283.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 125304,
+      "sha256": "3db51a57ccf719e441167d127dd9237c44642e00ba4a793d8a652469aa8ce268"
+    },
+    {
+      "file": "CIK0001276520.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 410106,
+      "sha256": "dbf96437a2999007d5aa8b79b05509cd28a0b3b932073791e13fcce734ae467a"
+    },
+    {
+      "file": "CIK0001279363.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 115706,
+      "sha256": "89b4bbfbbfd43320b8aa1afdefc6565ee8d6408734e2e5464c29a292327fe86d"
+    },
+    {
+      "file": "CIK0001289236.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 45309,
+      "sha256": "3f0339b7b6b1f7eb8de615dd3f3bee55665dbd6defc25143d5d4d7349bbf536f"
+    },
+    {
+      "file": "CIK0001294133.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 186247,
+      "sha256": "21d5ea691c332e13bbff5e4d3bc1c34f0335eb96f4e209364e7d54a27d15bb1a"
+    },
+    {
+      "file": "CIK0001295947.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 240198,
+      "sha256": "b07e2f2ca82d79417d3536fa600ed1abcc49006ae3c85f3257f4fe76ed2152ad"
+    },
+    {
+      "file": "CIK0001297401.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 73719,
+      "sha256": "5e550ed78cd8aa17cafe69ec9690b20d0f4c8db074bbc9607093d9956f7eb718"
+    },
+    {
+      "file": "CIK0001301611.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 124550,
+      "sha256": "2d90c11529299722a0edeae3da02cdffee0226209cd01134e5781ba0ff3549dc"
+    },
+    {
+      "file": "CIK0001302343.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 122597,
+      "sha256": "be68f15391083ba506b0e72f1a301cc79596217f5b9aacc6726729b2f41c791b"
+    },
+    {
+      "file": "CIK0001305014.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 108163,
+      "sha256": "7a6184fdf51fe26877d8c642bbb5b2e88b2ab6b0a06b2b2026f6ccbee73bf936"
+    },
+    {
+      "file": "CIK0001308161.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 154860,
+      "sha256": "a041b76f9529e58d1bcff22dd4fc6dab82a75ff2bec67b503ad1679b558232f1"
+    },
+    {
+      "file": "CIK0001312073.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 138401,
+      "sha256": "523c75f117ae863dc03cb802a2fcabb71e8b6671d57ff89761b6c5e7feb61656"
+    },
+    {
+      "file": "CIK0001324245.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 86178,
+      "sha256": "eba9eee957937f2e4049347295a6e7438635886fafcad760eba39aad3aaa6dfc"
+    },
+    {
+      "file": "CIK0001326583.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 82675,
+      "sha256": "f2d5e926203e77e8f323cb01c500fd6b7f3cdad5216ec055810e79238a1e5385"
+    },
+    {
+      "file": "CIK0001339048.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 134129,
+      "sha256": "01ef7c57f61f8343033c50e6fd2f30ccfb0ccdc054a2b44410ca7c368990ad59"
+    },
+    {
+      "file": "CIK0001339947.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 159213,
+      "sha256": "42f66757250a9f5bfde80f37bf2fad2d90d10d08199fb06b5a80e4ca8a3a638a"
+    },
+    {
+      "file": "CIK0001355001.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 24814,
+      "sha256": "26dde583fee6ec32fc1e4675faab4bcb25e9a9f12bf6f1bc455d3bb2b56ae256"
+    },
+    {
+      "file": "CIK0001357204.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 169252,
+      "sha256": "49ae6cc17a499dea08d8322b5369fc03a979f6a2f8fa5ba626e87df4924e119b"
+    },
+    {
+      "file": "CIK0001358071.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 165255,
+      "sha256": "c0f98525f0666443404fbe11ef8ab66b6ab403f0e79d836f7d49376a8619355f"
+    },
+    {
+      "file": "CIK0001361658.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 296664,
+      "sha256": "424fabbe98753ef8cc3b597ed002be01bc23901f688360810f20b675c9cb50a5"
+    },
+    {
+      "file": "CIK0001364742.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 242041,
+      "sha256": "453214da5449d77fdc1a9b73076e30f3089986170aa2c61b06e751f8213ab8f7"
+    },
+    {
+      "file": "CIK0001368458.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 201403,
+      "sha256": "c53bd5d82e3876b2e0087f0860e70c0c2628f26efc2aa3c3aac8a3974944e3b0"
+    },
+    {
+      "file": "CIK0001373835.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 107269,
+      "sha256": "97b4e8916045cc645b8e9e02e6ee5eefc47f83ecf8104f340d099f821a82bf73"
+    },
+    {
+      "file": "CIK0001377013.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 107796,
+      "sha256": "6bb05614783c9b0d399b0d2f5e8ff796aa7753e043428988230bec5c671b376a"
+    },
+    {
+      "file": "CIK0001381531.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 230435,
+      "sha256": "cce4ae710828bda89a851dc07eadc03932039aedb12bf8f40ebecd2cdb9e56f8"
+    },
+    {
+      "file": "CIK0001386278.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 229929,
+      "sha256": "e06683fcf43d4dfa44b0232c21009628ed05aa908d17fc1862b219db4a900ce3"
+    },
+    {
+      "file": "CIK0001418135.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 326809,
+      "sha256": "479a806325552e94107872dbf5c4c6a0e5f540484b16fe5971db8dd3ab5606dd"
+    },
+    {
+      "file": "CIK0001420302.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 133482,
+      "sha256": "fdc406047516101b960e9591e71f804b305a1b784a46158393b16c6cd8dd2a59"
+    },
+    {
+      "file": "CIK0001428669.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 64734,
+      "sha256": "3e4a17dd917526b0313a6a8344045db1fbe96e4d029fdba8044b5bdff5b3f97b"
+    },
+    {
+      "file": "CIK0001430602.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 148702,
+      "sha256": "ecd8cbdc394589288a47bda4f4035c1e6da34c87675cac51146d9f103a361c39"
+    },
+    {
+      "file": "CIK0001434620.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 117508,
+      "sha256": "1932b4dc7392c49f39521c0a1f5d5d198a4f92b0ba6cb8656f786f05a5efc7e7"
+    },
+    {
+      "file": "CIK0001434729.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 97481,
+      "sha256": "9a5c67dc4ed73009abd9a7de9b37dd37914a6074f230570fdc2400a40788b1fb"
+    },
+    {
+      "file": "CIK0001451505.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 273657,
+      "sha256": "e9d792b96b7e77b7260b8e94c77fb1966fa9d9b167490b8f108da585b9b9b680"
+    },
+    {
+      "file": "CIK0001452575.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 107328,
+      "sha256": "bcd45c7d05d3afc6c21326b3cdb045cf1fec37f62c1db92c77943977cfbf7aa1"
+    },
+    {
+      "file": "CIK0001453814.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 120563,
+      "sha256": "8057a1e51bd487831fa32d3eed6fcac06e57328443928d1eda2c098bd3cff3ce"
+    },
+    {
+      "file": "CIK0001458891.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 179694,
+      "sha256": "e4a4e389bb2acc0741b5e5f162614498da1b5a822cafe9710a3e185e2099dd04"
+    },
+    {
+      "file": "CIK0001470215.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 82949,
+      "sha256": "ba8046abb24a4180d3c639af4439a92e3d29d3a35e1ccdcdd5f28c531fce75c6"
+    },
+    {
+      "file": "CIK0001472595.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 151977,
+      "sha256": "a26f477abb7ad30d27801cd0f48cf829e3c580005c08f1d926880e9d1dba211e"
+    },
+    {
+      "file": "CIK0001478242.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 205752,
+      "sha256": "3945dbf1136cea9a143d00fdae6752da129d33d0751c51bc29c755b55bb639c7"
+    },
+    {
+      "file": "CIK0001486159.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 248471,
+      "sha256": "7c358885790099b17f8cca5a7fff7a1d4c61a02969b2c95c0b0d628fe02dbab0"
+    },
+    {
+      "file": "CIK0001490892.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 126288,
+      "sha256": "4d6742f537ef8a737e0aabefbbbf0ae7e990d28c65f0a446361c327a1bbfce53"
+    },
+    {
+      "file": "CIK0001491675.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 90639,
+      "sha256": "88c8ac73f181e2e9113c37b708be3d845596f040338b9a3be74b4a8858de923c"
+    },
+    {
+      "file": "CIK0001496048.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 204107,
+      "sha256": "7433ed83a76f497de5f5e913850fdc94e4d6b38b6b7b0a03b188aa3d730a0c2c"
+    },
+    {
+      "file": "CIK0001498301.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 141981,
+      "sha256": "8aeb3a23bd5244dc72a2bbef531c6d2519c251089fd4f0cdb27304a8e146831c"
+    },
+    {
+      "file": "CIK0001514991.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 267436,
+      "sha256": "1220975a2fabab89ce8cb66bf4ce4f974057f0f2ceeadf20eb03f3958d578a56"
+    },
+    {
+      "file": "CIK0001518832.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 156924,
+      "sha256": "feb61dbbda99832031fe545d0d441ab66d6d6de49dfc0d4334fb5ad4a0fb8951"
+    },
+    {
+      "file": "CIK0001519751.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 217772,
+      "sha256": "000f46688f129bd62d14dd6659ff6f19e1a4b35ba95054499d3cd138ba15a463"
+    },
+    {
+      "file": "CIK0001532063.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 104713,
+      "sha256": "a2d37472775da31bbca71ab8705c3b1280e650124863f426d51abddf68c6bf78"
+    },
+    {
+      "file": "CIK0001545654.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 214743,
+      "sha256": "aa7b139a91b5dce91a8a87374a3082ab2b7fbf449b0ab5ccdd4acd542200086d"
+    },
+    {
+      "file": "CIK0001546640.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 43762,
+      "sha256": "cb3d06b9fd27d8a1eeaf3b90fa16dad738c4b29704d7746868e0c2a23e0288d7"
+    },
+    {
+      "file": "CIK0001555365.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 89412,
+      "sha256": "dbeafde2ad477d44d89e5a982de267ba30f5c9602a19446ff8b5c59617ea1739"
+    },
+    {
+      "file": "CIK0001562039.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 76934,
+      "sha256": "561438683ae3b2c6d3d5dbe55116113be23fe55c9bbfa8d073560f607f431eb1"
+    },
+    {
+      "file": "CIK0001567892.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 229287,
+      "sha256": "b1dae31e9a2bc18852bc57305ded97c209124c637b90458e3a4f6c304090edc0"
+    },
+    {
+      "file": "CIK0001574540.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 143905,
+      "sha256": "fc1c50962e1909b695122f0b8f145e0e5eb9ec756194fda1a47b71b7286d36be"
+    },
+    {
+      "file": "CIK0001578845.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 133430,
+      "sha256": "6a22bc430ee47bfc3dbeac900770d65e778569b72b277d08245d834221c8be68"
+    },
+    {
+      "file": "CIK0001587523.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 190808,
+      "sha256": "d1bec190bfa52fd6200104eda348f2e18ae71dfdaf177d546c3c689e99b54f08"
+    },
+    {
+      "file": "CIK0001591517.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 73316,
+      "sha256": "96ed3a8a3eb4c792d40a46ebfe5e28552e5895c0fd41ab8f74cac9677818d993"
+    },
+    {
+      "file": "CIK0001593034.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 199030,
+      "sha256": "cd98d1f92fe85347ab3dbce765d53724d2af05c8c656b8433fe88e9534665b5c"
+    },
+    {
+      "file": "CIK0001593936.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 86169,
+      "sha256": "4ef76a47c9d9c1c3c4a8b40b0935af1ae76a03251636ee1f1f1160afc23e08e5"
+    },
+    {
+      "file": "CIK0001594109.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 98055,
+      "sha256": "982c74c3dade07d578f6c41e89db9bc3454d949a916e05217042f74026f8ca95"
+    },
+    {
+      "file": "CIK0001594686.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 97160,
+      "sha256": "5fa89f8bd468ccc939f8df2902424195d724677693105cca155a019507bf8cbb"
+    },
+    {
+      "file": "CIK0001599617.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 125294,
+      "sha256": "1ed9b23072e6ad25d33b231a870b25f0b122ea8ba6138a2169b88bec7012b9e6"
+    },
+    {
+      "file": "CIK0001602065.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 107550,
+      "sha256": "2abac64608a0e0c39ad4aca01b0ee7e8bc2baf1015d201282b6f8db78e064b33"
+    },
+    {
+      "file": "CIK0001606498.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 141566,
+      "sha256": "d358708597949abc65dc73005980da44b49515cec3227d3e842def5183fe24a2"
+    },
+    {
+      "file": "CIK0001609253.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 157383,
+      "sha256": "047de24ef5413dd4f42bb37ce1cb4c8469368e1e4cb34847102053c53cb66be0"
+    },
+    {
+      "file": "CIK0001613859.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 95431,
+      "sha256": "bac39b740d743a5f42089efeeaf83591efce29f25e500ef4e301ea5864931497"
+    },
+    {
+      "file": "CIK0001616318.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 167604,
+      "sha256": "c79fb9c047fcc9f41cd48638bea3e48ec386793bf051fd847d98d7aeea450316"
+    },
+    {
+      "file": "CIK0001617898.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 41140,
+      "sha256": "75b03ac6d3e134aa75e2f5d594ebc31ec67f6bc5afe2a1224beb0b11fd3ae70f"
+    },
+    {
+      "file": "CIK0001620280.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 135973,
+      "sha256": "d6df9be432c3a0862918db4b580ab62fc846981e90468561f68ef26fc892db1f"
+    },
+    {
+      "file": "CIK0001620546.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 37216,
+      "sha256": "15a017a27a140964373853d1dfc88a8a11056fe4d934b905b7eee38548735feb"
+    },
+    {
+      "file": "CIK0001623613.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 110228,
+      "sha256": "29683b7a702b5106d6d34dcf01da69089927e28df821e06bcc191ba54df335a8"
+    },
+    {
+      "file": "CIK0001624899.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 74917,
+      "sha256": "56457913c7ac451be9a30e51abedeb73b5b921d6ff42a7c29812421ef839d4e9"
+    },
+    {
+      "file": "CIK0001629995.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 44165,
+      "sha256": "bee5c216af18a1bb7a2c32211317d998e5b9e0b895b73154a753c423e176c429"
+    },
+    {
+      "file": "CIK0001636023.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 57711,
+      "sha256": "b7abcdc19969eae69c19de2dd2d3fc1896fd4e101c5e6aa7d1a1d4e661e90eb0"
+    },
+    {
+      "file": "CIK0001639947.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 39629,
+      "sha256": "a869a20ce6408b47e575a979c9137ad7e2fa57686e03f033ca1c03abdb286b6b"
+    },
+    {
+      "file": "CIK0001645494.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 79810,
+      "sha256": "d527beb6e362812372c07828791c914c3ad7796b1f329f83170a54377594bb40"
+    },
+    {
+      "file": "CIK0001646383.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 49876,
+      "sha256": "80b266336afe685772787ed47dc057f25eab53a5ddd3df8812abfc92b5fdeec9"
+    },
+    {
+      "file": "CIK0001649338.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 46871,
+      "sha256": "7e5e132a850a80d3dc0074f0e4e6de6ee96fe5a349877abd796ca8a180d4ef45"
+    },
+    {
+      "file": "CIK0001660690.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 49727,
+      "sha256": "6bf40131e7b187e3122613cf6a1dde6fd13dfb5aed722dd5b7d68b5351e9285e"
+    },
+    {
+      "file": "CIK0001666700.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 194032,
+      "sha256": "5205bd59db0968ab1226566dcc28c2d27475841eacc14fb3d11c6e37af607fae"
+    },
+    {
+      "file": "CIK0001677203.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 25699,
+      "sha256": "d0584862bce11649b263a7ae61eb0a51e314e5d5a783a3615f5ea655cf14c410"
+    },
+    {
+      "file": "CIK0001678531.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 44701,
+      "sha256": "6625085bc9c591afe495cdd775ec7a133952910fae5b8dc4fbc1cedf9cbf7fe2"
+    },
+    {
+      "file": "CIK0001681689.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 20344,
+      "sha256": "a95ea4659017bf71b9b73d2e3145e20643fd32689333eba78b4063ffa01ab149"
+    },
+    {
+      "file": "CIK0001683606.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 107832,
+      "sha256": "43e6e8cc45dd293f156af53b6b5621960a9273d76ab0f1f974bd54e4de41fd49"
+    },
+    {
+      "file": "CIK0001707092.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 57741,
+      "sha256": "e673eedd9c268132822b89e9eeba519b410a69c778607358c84cb5c4b4e57ddf"
+    },
+    {
+      "file": "CIK0001724670.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 50624,
+      "sha256": "413a054f087054556c3faf60fd23fd464c6653c136b909c4aa17d0cacc578815"
+    },
+    {
+      "file": "CIK0001740332.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 104910,
+      "sha256": "62e978ac6912f5a2f8a3906e606ece1bce35c62477aed7cde03b96d1fb4bace1"
+    },
+    {
+      "file": "CIK0001752836.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 55552,
+      "sha256": "d1cbde0e6b1c5c274451dba7012a23214a4c8af02ac587bc00a492821dc96e14"
+    },
+    {
+      "file": "CIK0001993004.json.gz",
+      "rows": 1,
+      "query": "GET data.sec.gov/api/xbrl/companyfacts/<file>",
+      "bytes": 54600,
+      "sha256": "adec2901c065ba89f1a4c10db716c1cd17a9feb80a4cffa0e648ff406c4cf3b4"
+    }
+  ]
+}

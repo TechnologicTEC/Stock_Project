@@ -1,0 +1,146 @@
+{
+  "source": "S&P Dow Jones Indices press release listing pages (press.spglobal.com), titles and dates, by research/workstreams/phase-1/press_release_count.py",
+  "pulled_at": "2026-12-04T06:19:41.201407+00:00",
+  "files": [
+    {
+      "file": "listing_2015_o0000.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 123077,
+      "sha256": "9dde158e075e71ecc2106bcc9ccc9ac1dc953cd0774304988e3d634d02ea4935"
+    },
+    {
+      "file": "listing_2015_o0100.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 121205,
+      "sha256": "40ee54e2950ce48ccafe82c9fc6dfd0f16a29991a8f669d385b1cf91745413e7"
+    },
+    {
+      "file": "listing_2015_o0200.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 123683,
+      "sha256": "5f629306188e9da1e01908642ed9b8b3f4d43cee9d1380a21114b4847e5c5105"
+    },
+    {
+      "file": "listing_2015_o0300.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 105428,
+      "sha256": "914b320b1c21c9211e044db6694a5cb28a53bb29dd536095dc158d888bda97e1"
+    },
+    {
+      "file": "listing_2016_o0000.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 119134,
+      "sha256": "cb3ca7d5d61f67cf2eba386d04b5cd50653d9b5672ef2c8fae2c06a822baea16"
+    },
+    {
+      "file": "listing_2016_o0100.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 121075,
+      "sha256": "595fa1896f527b4f2909be3ac755c0d408b4c242137408c774143230721a5e18"
+    },
+    {
+      "file": "listing_2016_o0200.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 102368,
+      "sha256": "f2bf02cef50411aa88c047a946a805b3afe1a21ca419480ae99e1083984084c7"
+    },
+    {
+      "file": "listing_2017_o0000.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 119883,
+      "sha256": "293564a2ab7dfe8efa0f4f89582960165cdfe49e693f22351251af04373cab76"
+    },
+    {
+      "file": "listing_2017_o0100.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 106325,
+      "sha256": "41d0ad0c51e83e71498df54adaf02b88f9d021d94c53d33488ac2ea68eeaf44b"
+    },
+    {
+      "file": "listing_2018_o0000.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 119552,
+      "sha256": "1c01daf2429f7af4aa534e0efc29ba26ee675a6decf03b227d29d0fa9156be43"
+    },
+    {
+      "file": "listing_2018_o0100.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 101477,
+      "sha256": "7d6607f43d0869391fd4896533e95d18bd93450d2bf711e288faa3844c0dfe64"
+    },
+    {
+      "file": "listing_2019_o0000.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 119688,
+      "sha256": "9048579d5ed30128847c704c7788a3aeca22a9d538adc5f667606336eb0cf3d1"
+    },
+    {
+      "file": "listing_2019_o0100.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 105687,
+      "sha256": "576b559f049845f2df9cfe768e10a296ca30f879c4a18bd7253f3d4f882795c0"
+    },
+    {
+      "file": "listing_2020_o0000.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 123107,
+      "sha256": "4a8d06885fe75182e1e26d26234a03dab2041056009e0325ca2d62625b00a9f8"
+    },
+    {
+      "file": "listing_2020_o0100.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 123402,
+      "sha256": "74b6f1459dd51aacdb26bf6fb69dac0b8f54c2573bddd47ca32deb11dfcc5b80"
+    },
+    {
+      "file": "listing_2020_o0200.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 88674,
+      "sha256": "2c132736c5b6c728da3174b7547b23d23346928d3e226f34d2209b9375890c61"
+    },
+    {
+      "file": "listing_2021_o0000.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 120584,
+      "sha256": "69a07429c43b0340d46b0a689716e28c12edcdbb3c97dd94f080e6511d9f6a82"
+    },
+    {
+      "file": "listing_2021_o0100.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 120973,
+      "sha256": "bddf51deda0fdf42995bc58165f45584820a8b10abaa70815e921d0540989646"
+    },
+    {
+      "file": "listing_2021_o0200.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 121201,
+      "sha256": "0703cfc9d272f1cf1f7a36cf99eff53c88234bbaf90c980f0e42b8cec4010ab9"
+    },
+    {
+      "file": "listing_2021_o0300.html",
+      "rows": 1,
+      "query": "GET press.spglobal.com/index.php?s=2429&year=<year>&l=100&o=<offset>",
+      "bytes": 81334,
+      "sha256": "22deedbed05c64df0f8fb4d99392c38e9ddbf106ffb44f23f22889786f126c8f"
+    }
+  ]
+}

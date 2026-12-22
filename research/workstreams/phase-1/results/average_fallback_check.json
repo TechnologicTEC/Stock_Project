@@ -1,0 +1,64 @@
+{
+  "run": {
+    "repo_commit": "1229f387ac368f3938b33f0c938bf5f1faa19d2a",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": {
+    "max_age_days": 200,
+    "quarter_days": [
+      75,
+      100
+    ],
+    "within": 0.02,
+    "needed_pct": 90.0
+  },
+  "name_dates": 119347,
+  "name_dates_with_a_real_count": 109628,
+  "the_deciding_figure_quarters_average_both_indexes": {
+    "name_dates_with_both": 101383,
+    "within_2pct": 88720,
+    "pct": 87.51,
+    "name_dates_it_would_add": 6112
+  },
+  "the_fallback_is_in_the_rule": false,
+  "by_index": {
+    "sp500": {
+      "name_dates_with_both": 56840,
+      "within_2pct": 50485,
+      "pct": 88.82,
+      "name_dates_it_would_add": 3560
+    },
+    "sp400": {
+      "name_dates_with_both": 44543,
+      "within_2pct": 38235,
+      "pct": 85.84,
+      "name_dates_it_would_add": 2552
+    }
+  },
+  "beside_it_the_wider_average_of_task_2_10": {
+    "both_indexes": {
+      "name_dates_with_both": 107149,
+      "within_2pct": 91657,
+      "pct": 85.54,
+      "name_dates_it_would_add": 6507
+    },
+    "sp500": {
+      "name_dates_with_both": 59787,
+      "within_2pct": 51954,
+      "pct": 86.9,
+      "name_dates_it_would_add": 3748
+    },
+    "sp400": {
+      "name_dates_with_both": 47362,
+      "within_2pct": 39703,
+      "pct": 83.83,
+      "name_dates_it_would_add": 2759
+    }
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "run": {
+    "repo_commit": "2252278a73db265bc2e28c3db1f06795e54128a0",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "days and price levels only for CIVI; no return computed, nothing changed",
+  "a_the_stretches": {
+    "now": [
+      {
+        "first": "2016-01-04",
+        "last": "2017-04-28",
+        "bars": 333,
+        "ends": "gone",
+        "why": "ruled on the split lists, 2017-05-01: a reorganisation in bankruptcy: a failure and gone at the last traded close before the day as at a bankruptcy gap (Tane 8 Dec 2026); the later bars are a separate stretch"
+      },
+      {
+        "first": "2017-05-01",
+        "last": "2026-01-29",
+        "bars": 2200,
+        "ends": "end of the bars",
+        "why": ""
+      }
+    ],
+    "with_the_row_put_back": [
+      {
+        "first": "2016-01-04",
+        "last": "2017-04-28",
+        "bars": 333,
+        "ends": "no return across",
+        "why": "ruled on the split lists, 2017-05-01: a reorganisation in bankruptcy: a failure and gone at the last traded close before the day as at a bankruptcy gap (Tane 8 Dec 2026); the later bars are a separate stretch"
+      },
+      {
+        "first": "2017-05-01",
+        "last": "2026-01-29",
+        "bars": 2200,
+        "ends": "end of the bars",
+        "why": ""
+      }
+    ],
+    "the_same_number_of_stretches": true,
+    "the_same_days_in_each": true,
+    "largest_difference_in_a_close": 0.0,
+    "how_each_ends": {
+      "now": [
+        "gone",
+        "end of the bars"
+      ],
+      "with_the_row_put_back": [
+        "no return across",
+        "end of the bars"
+      ]
+    }
+  },
+  "b_the_holds_whose_answer_changes": {
+    "last_traded_bar_before_the_day": "2017-04-28",
+    "holds_whose_answer_changes_by_horizon": {
+      "21": 1,
+      "63": 3,
+      "126": 6,
+      "252": 12
+    },
+    "member_months_among_them": []
+  },
+  "c_the_member_months": {
+    "member_months": {
+      "sp500": {
+        "n": 0,
+        "first": null,
+        "last": null
+      },
+      "sp400": {
+        "n": 28,
+        "first": "2023-10",
+        "last": "2026-01"
+      }
+    },
+    "priced_by_the_stretch_before_the_day": []
+  },
+  "d_what_the_loader_hands_the_engine": {
+    "member_months": 28,
+    "with_the_same_closes": 28,
+    "how_the_stretch_before_the_segment_ends": {
+      "now": [
+        "gone"
+      ],
+      "with_the_row_put_back": [
+        "no return across"
+      ]
+    },
+    "first_bar_handed_is_on_or_after_the_day": true,
+    "each": [
+      {
+        "index": "sp400",
+        "month": "2023-10",
+        "as_of": "2023-09-29",
+        "bars": 1616,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2023-11",
+        "as_of": "2023-10-31",
+        "bars": 1638,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2023-12",
+        "as_of": "2023-11-30",
+        "bars": 1659,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2024-01",
+        "as_of": "2023-12-29",
+        "bars": 1679,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2024-02",
+        "as_of": "2024-01-31",
+        "bars": 1700,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2024-03",
+        "as_of": "2024-02-29",
+        "bars": 1720,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2024-04",
+        "as_of": "2024-03-28",
+        "bars": 1740,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2024-05",
+        "as_of": "2024-04-30",
+        "bars": 1762,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2024-06",
+        "as_of": "2024-05-31",
+        "bars": 1784,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2024-07",
+        "as_of": "2024-06-28",
+        "bars": 1803,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2024-08",
+        "as_of": "2024-07-31",
+        "bars": 1825,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2024-09",
+        "as_of": "2024-08-30",
+        "bars": 1847,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2024-10",
+        "as_of": "2024-09-30",
+        "bars": 1867,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2024-11",
+        "as_of": "2024-10-31",
+        "bars": 1890,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2024-12",
+        "as_of": "2024-11-29",
+        "bars": 1910,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2025-01",
+        "as_of": "2024-12-31",
+        "bars": 1931,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2025-02",
+        "as_of": "2025-01-31",
+        "bars": 1951,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2025-03",
+        "as_of": "2025-02-28",
+        "bars": 1970,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2025-04",
+        "as_of": "2025-03-31",
+        "bars": 1991,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2025-05",
+        "as_of": "2025-04-30",
+        "bars": 2012,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2025-06",
+        "as_of": "2025-05-30",
+        "bars": 2033,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2025-07",
+        "as_of": "2025-06-30",
+        "bars": 2053,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2025-08",
+        "as_of": "2025-07-31",
+        "bars": 2075,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2025-09",
+        "as_of": "2025-08-29",
+        "bars": 2096,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2025-10",
+        "as_of": "2025-09-30",
+        "bars": 2117,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2025-11",
+        "as_of": "2025-10-31",
+        "bars": 2140,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2025-12",
+        "as_of": "2025-11-28",
+        "bars": 2159,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      },
+      {
+        "index": "sp400",
+        "month": "2026-01",
+        "as_of": "2025-12-31",
+        "bars": 2181,
+        "the_same_closes": true,
+        "cut_before": {
+          "now": "gone",
+          "with_the_row_put_back": "no return across"
+        }
+      }
+    ]
+  },
+  "passes": {
+    "a_the_same_bars_and_only_the_ending_differs": true,
+    "b_no_member_month_among_the_holds_that_change": true,
+    "c_no_member_month_is_priced_by_the_stretch_before_the_day": true,
+    "d_the_loader_hands_the_same_closes": true
+  },
+  "every_pass_holds": true
+}

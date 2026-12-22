@@ -1,0 +1,14 @@
+{
+  "script": "research/workstreams/phase-1/p1g2_sp400_60_months.py",
+  "arguments": [],
+  "commit": "00f73d9b58e4433c3aad59d3767ff14c755cbd16",
+  "started_nz": "2026-12-13 18:16:37",
+  "finished_nz": "2026-12-13 18:16:39",
+  "minutes": 0.03,
+  "exit_code": 0,
+  "error": null,
+  "files_written": [
+    "part3_p1g2_sp400_60_months.json (the script asked for p1g2_sp400_60_months.json)"
+  ],
+  "scratch_database_still_the_lab_s": true
+}

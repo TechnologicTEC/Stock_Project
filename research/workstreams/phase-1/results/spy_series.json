@@ -1,0 +1,231 @@
+{
+  "run": {
+    "repo_commit": "55077098309d78eed7f6d34173d807643fd6a75d",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged",
+    "commit": "55077098309d78eed7f6d34173d807643fd6a75d"
+  },
+  "rule": "this script's docstring and research.lab.spy's, committed before the run",
+  "what_this_is": "the check on SPY's series as a run is handed it; results/pull_spy.json is the pull's own result and stays as it came",
+  "files": {
+    "raw": {
+      "file": "SPY.json",
+      "sha256": "e3db61c45a5c8c4309152c26c635532a19d10abbe8a1abe6ade15d99ed1e1244"
+    },
+    "split": {
+      "file": "SPY.json",
+      "sha256": "d96ee834507fa629546c073372348140c1cf8259772567745de9d9964e59f457"
+    },
+    "all": {
+      "file": "SPY.json",
+      "sha256": "96a28b28a910bc9f68962448dcf25808dea15db68727387cd32ed33291336ddc"
+    },
+    "dividends": {
+      "file": "cash_dividends.json",
+      "sha256": "804438e2c8f2a7b14dc8244b46a50f6676a618031027845379cf118ec6bef8db"
+    }
+  },
+  "the_pulls_result": {
+    "file": "pull_spy.json",
+    "passes": false
+  },
+  "rulings": {
+    "table": "spy_series_rulings.csv",
+    "sha256": "e168860a985b21f18fd9d627aa68e3447b37e1c52320df385c5f39a76a42fe5d",
+    "rows": 3,
+    "the_hash_is_of": "the table's lines, whatever ends them (research.lab.spy.table_hash)",
+    "take_out_once": [
+      "2016-03-18",
+      "2018-06-15"
+    ],
+    "known_limits": [
+      "2026-03-20"
+    ]
+  },
+  "the_record": {
+    "file": "spdr-etf-historical-distributions.xlsx",
+    "address": "https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx",
+    "downloaded_at_utc": "2026-12-12T08:44:24+00:00",
+    "sha256": "7012b78bb2fea80ba3c341f571c26e22a90f60923a94cabfcf6ed2c900efdc3a"
+  },
+  "the_comparison": {
+    "file": "spy_record_check.json",
+    "listed_rows": 41,
+    "agree": 41,
+    "differ": 0,
+    "not_listed": [
+      "2016-03-18",
+      "2018-06-15"
+    ]
+  },
+  "bars": 2743,
+  "first": "2016-01-04",
+  "last": "2026-11-30",
+  "check": {
+    "passes": true,
+    "a_every_trading_day_has_a_bar": {
+      "passes": true,
+      "trading_days": 2743,
+      "bars": 2743,
+      "days_with_no_bar": [],
+      "bars_on_no_trading_day": [],
+      "first": "2016-01-04",
+      "last": "2026-11-30"
+    },
+    "b_never_split": {
+      "passes": true,
+      "days_that_differ": 0,
+      "first_day_that_differs": null
+    },
+    "c_every_listed_dividend_is_taken_out_once": {
+      "passes": true,
+      "listed": 43,
+      "listed_in_the_span": 43,
+      "outside_the_bars": 0,
+      "read_once": 42,
+      "not_once": [],
+      "days_listed_more_than_once": [],
+      "known_limits": [
+        {
+          "ex_date": "2026-03-20",
+          "listed": 1.796999,
+          "the_series_takes_out": 1.8225690376566956,
+          "gap_in_dollars": 0.025570037656695632,
+          "gap_as_a_share_of_the_price": 3.875422500256992e-05,
+          "the_step": 1.0027699567673485,
+          "once": 1.0027309890642886,
+          "allowed": 3.0673208463232566e-05,
+          "close_before": 659.8,
+          "ruling": "Tane, 12 Dec 2026: '20 March 2026: a known limit, named in the result. Its size (0.004%) is far below the line, including for the lockbox in Phase 3.' The fund's own record and Alpaca's list agree on the day and on 1.796999 a unit (results/spy_record_check.json); Alpaca's fully adjusted series takes out more (results/pull_spy.json: the step 1.0027699567673485 on a close of 659.80, where one dividend of 1.796999 is 1.0027309890642886). Nothing is changed."
+        }
+      ],
+      "ruled_a_known_limit_and_not_found": [],
+      "added_by_ruling": 2
+    },
+    "d_no_step_without_a_listed_dividend": {
+      "passes": true,
+      "steps_the_series_implies": 43,
+      "steps_with_no_listed_dividend": []
+    },
+    "e_four_ex_dates_in_every_full_year": {
+      "passes": true,
+      "years": {
+        "2016": {
+          "ex_dates": [
+            "2016-03-18",
+            "2016-06-17",
+            "2016-09-16",
+            "2016-12-16"
+          ],
+          "passes": true
+        },
+        "2017": {
+          "ex_dates": [
+            "2017-03-17",
+            "2017-06-16",
+            "2017-09-15",
+            "2017-12-15"
+          ],
+          "passes": true
+        },
+        "2018": {
+          "ex_dates": [
+            "2018-03-16",
+            "2018-06-15",
+            "2018-09-21",
+            "2018-12-21"
+          ],
+          "passes": true
+        },
+        "2019": {
+          "ex_dates": [
+            "2019-03-15",
+            "2019-06-21",
+            "2019-09-20",
+            "2019-12-20"
+          ],
+          "passes": true
+        },
+        "2020": {
+          "ex_dates": [
+            "2020-03-20",
+            "2020-06-19",
+            "2020-09-18",
+            "2020-12-18"
+          ],
+          "passes": true
+        },
+        "2021": {
+          "ex_dates": [
+            "2021-03-19",
+            "2021-06-18",
+            "2021-09-17",
+            "2021-12-17"
+          ],
+          "passes": true
+        },
+        "2022": {
+          "ex_dates": [
+            "2022-03-18",
+            "2022-06-17",
+            "2022-09-16",
+            "2022-12-16"
+          ],
+          "passes": true
+        },
+        "2023": {
+          "ex_dates": [
+            "2023-03-17",
+            "2023-06-16",
+            "2023-09-15",
+            "2023-12-15"
+          ],
+          "passes": true
+        },
+        "2024": {
+          "ex_dates": [
+            "2024-03-15",
+            "2024-06-21",
+            "2024-09-20",
+            "2024-12-20"
+          ],
+          "passes": true
+        },
+        "2025": {
+          "ex_dates": [
+            "2025-03-21",
+            "2025-06-20",
+            "2025-09-19",
+            "2025-12-19"
+          ],
+          "passes": true
+        }
+      },
+      "years_that_fail": []
+    },
+    "taken_out_by_ruling": [
+      {
+        "ex_date": "2016-03-18",
+        "amount": 1.049604,
+        "close_before": 204.63,
+        "closes_before_divided_by": 1.0051557223614005,
+        "closes_changed": 52,
+        "cites": "The fund's own record: State Street's file of the historical distributions of its SPDR ETFs (spdr-etf-historical-distributions.xlsx, downloaded 2026-12-12T08:44:24+00:00 from https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx, sha256 7012b78bb2fea80ba3c341f571c26e22a90f60923a94cabfcf6ed2c900efdc3a). Its row for SPY with EX-DATE 03/18/2016 prints DIVIDEND ($) 1.049604. Alpaca's list and its adjusted series hold no dividend of SPY on that day (results/pull_spy.json; results/spy_record_check.json). The trust's prospectus (0001193125-17-013300): 'The regular quarterly ex-dividend date for Units is the third (3rd) Friday in each of March, June, September and December'. Tane, 12 Dec 2026: 'take the two out by a ruled table that cites the record, as members' days are ... It is for SPY alone'."
+      },
+      {
+        "ex_date": "2018-06-15",
+        "amount": 1.245568,
+        "close_before": 278.68,
+        "closes_before_divided_by": 1.0044895941394902,
+        "closes_changed": 617,
+        "cites": "The fund's own record: State Street's file of the historical distributions of its SPDR ETFs (spdr-etf-historical-distributions.xlsx, downloaded 2026-12-12T08:44:24+00:00 from https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx, sha256 7012b78bb2fea80ba3c341f571c26e22a90f60923a94cabfcf6ed2c900efdc3a). Its row for SPY with EX-DATE 06/15/2018 prints DIVIDEND ($) 1.245568. Alpaca's list and its adjusted series hold no dividend of SPY on that day (results/pull_spy.json; results/spy_record_check.json). The trust's prospectus (0001193125-19-011524): 'The regular quarterly ex-dividend date for Units is the third (3rd) Friday in each of March, June, September and December'. Tane, 12 Dec 2026: 'take the two out by a ruled table that cites the record, as members' days are ... It is for SPY alone'."
+      }
+    ]
+  },
+  "passes": true
+}

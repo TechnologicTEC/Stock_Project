@@ -1,0 +1,1052 @@
+{
+  "run": {
+    "repo_commit": "b3f02cdddf35ec8a7e473647f73d298d43f666da",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "a count from dates; nothing is cut, no close is compared, no return or score",
+  "rule": "this script's docstring, committed before the run",
+  "dated_lists": {
+    "copies": 58,
+    "first": "2021-01-03",
+    "last": "2026-11-01"
+  },
+  "keys": 1422,
+  "keys_flagged": 30,
+  "keys_flagged_by_kind": {
+    "after": 14,
+    "before": 14,
+    "never": 2
+  },
+  "keys_flagged_not_known_beforehand": [
+    "APA",
+    "APO",
+    "AZPN",
+    "BG",
+    "CART",
+    "CCE",
+    "CLB",
+    "CR",
+    "DINO",
+    "FERG",
+    "INFO",
+    "ISCA",
+    "MRVL",
+    "NAVI",
+    "NE",
+    "Q",
+    "QDEL",
+    "RCM",
+    "RLGY",
+    "ROIV",
+    "SKYD",
+    "SN",
+    "SPWR",
+    "SW",
+    "TKO",
+    "TLN",
+    "TPL",
+    "UNIT",
+    "XOM"
+  ],
+  "member_months_handed_a_flagged_bar": {
+    "latest_bar_flagged_before_1_september_2021": 57,
+    "latest_bar_flagged_from_1_september_2021": 8,
+    "a_flagged_bar_in_the_look_back_before_1_september_2021": 63,
+    "a_flagged_bar_in_the_look_back_from_1_september_2021": 144
+  },
+  "keys_with_no_company_number": [
+    "ACE",
+    "BKH",
+    "DISCK",
+    "NWE"
+  ],
+  "days_two_rows_cover": [],
+  "load_errors": {},
+  "each": [
+    {
+      "key": "APA",
+      "numbers": [
+        "0000006769",
+        "0001841666"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 22,
+      "by_kind": {
+        "after": 22
+      },
+      "first_flagged": {
+        "after": "2021-04-07"
+      },
+      "last_flagged": {
+        "after": "2021-05-06"
+      },
+      "spans": {
+        "0000006769": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2021-03-01",
+          "copies": 3,
+          "absent_before": null,
+          "absent_after": "2021-04-06"
+        },
+        "0001841666": {
+          "first_seen": "2021-04-06",
+          "last_seen": "2026-11-01",
+          "copies": 55,
+          "absent_before": "2021-03-01",
+          "absent_after": null
+        }
+      },
+      "member_months": 132,
+      "member_months_handed_a_flagged_bar": {
+        "latest_bar_flagged_before_1_september_2021": 1,
+        "a_flagged_bar_in_the_look_back_before_1_september_2021": 4,
+        "a_flagged_bar_in_the_look_back_from_1_september_2021": 10
+      },
+      "known_beforehand": false
+    },
+    {
+      "key": "APO",
+      "numbers": [
+        "0001858681"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 1511,
+      "by_kind": {
+        "before": 1511
+      },
+      "first_flagged": {
+        "before": "2016-01-04"
+      },
+      "last_flagged": {
+        "before": "2021-12-31"
+      },
+      "spans": {
+        "0001858681": {
+          "first_seen": "2022-02-01",
+          "last_seen": "2026-11-01",
+          "copies": 45,
+          "absent_before": "2022-01-03",
+          "absent_after": null
+        }
+      },
+      "member_months": 24,
+      "member_months_handed_a_flagged_bar": {},
+      "known_beforehand": false
+    },
+    {
+      "key": "AZPN",
+      "numbers": [
+        "0000929940",
+        "0001897982"
+      ],
+      "own_traded_days": 2310,
+      "flagged_days": 14,
+      "by_kind": {
+        "before": 14
+      },
+      "first_flagged": {
+        "before": "2022-05-16"
+      },
+      "last_flagged": {
+        "before": "2022-06-03"
+      },
+      "spans": {
+        "0000929940": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2022-06-05",
+          "copies": 18,
+          "absent_before": null,
+          "absent_after": "2022-08-01"
+        },
+        "0001897982": {
+          "first_seen": "2022-08-01",
+          "last_seen": "2025-01-11",
+          "copies": 27,
+          "absent_before": "2022-06-05",
+          "absent_after": "2025-03-19"
+        }
+      },
+      "member_months": 46,
+      "member_months_handed_a_flagged_bar": {
+        "latest_bar_flagged_from_1_september_2021": 1,
+        "a_flagged_bar_in_the_look_back_from_1_september_2021": 14
+      },
+      "known_beforehand": false
+    },
+    {
+      "key": "BG",
+      "numbers": [
+        "0001144519",
+        "0001996862"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 54,
+      "by_kind": {
+        "after": 54
+      },
+      "first_flagged": {
+        "after": "2023-12-04"
+      },
+      "last_flagged": {
+        "after": "2024-02-21"
+      },
+      "spans": {
+        "0001144519": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2023-11-02",
+          "copies": 33,
+          "absent_before": null,
+          "absent_after": "2023-12-03"
+        },
+        "0001996862": {
+          "first_seen": "2023-12-03",
+          "last_seen": "2026-11-01",
+          "copies": 25,
+          "absent_before": "2023-11-02",
+          "absent_after": null
+        }
+      },
+      "member_months": 45,
+      "member_months_handed_a_flagged_bar": {
+        "latest_bar_flagged_from_1_september_2021": 2,
+        "a_flagged_bar_in_the_look_back_from_1_september_2021": 15
+      },
+      "known_beforehand": false
+    },
+    {
+      "key": "CART",
+      "numbers": [
+        "0001579091"
+      ],
+      "own_traded_days": 1649,
+      "flagged_days": 846,
+      "by_kind": {
+        "before": 846
+      },
+      "first_flagged": {
+        "before": "2016-01-05"
+      },
+      "last_flagged": {
+        "before": "2019-12-31"
+      },
+      "spans": {
+        "0001579091": {
+          "first_seen": "2023-10-03",
+          "last_seen": "2026-11-01",
+          "copies": 27,
+          "absent_before": "2023-09-02",
+          "absent_after": null
+        }
+      },
+      "member_months": 23,
+      "member_months_handed_a_flagged_bar": {},
+      "known_beforehand": false
+    },
+    {
+      "key": "CCE",
+      "numbers": [
+        "0001491675"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 1484,
+      "by_kind": {
+        "never": 1484
+      },
+      "first_flagged": {
+        "never": "2021-01-04"
+      },
+      "last_flagged": {
+        "never": "2026-11-30"
+      },
+      "spans": {
+        "0001491675": null
+      },
+      "member_months": 5,
+      "member_months_handed_a_flagged_bar": {},
+      "known_beforehand": false
+    },
+    {
+      "key": "CLB",
+      "numbers": [
+        "0001000229"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 877,
+      "by_kind": {
+        "after": 877
+      },
+      "first_flagged": {
+        "after": "2023-06-02"
+      },
+      "last_flagged": {
+        "after": "2026-11-30"
+      },
+      "spans": {
+        "0001000229": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2023-05-02",
+          "copies": 27,
+          "absent_before": null,
+          "absent_after": "2023-06-01"
+        }
+      },
+      "member_months": 33,
+      "member_months_handed_a_flagged_bar": {},
+      "known_beforehand": false
+    },
+    {
+      "key": "CR",
+      "numbers": [
+        "0001944013"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 1801,
+      "by_kind": {
+        "before": 1801
+      },
+      "first_flagged": {
+        "before": "2016-01-04"
+      },
+      "last_flagged": {
+        "before": "2023-02-28"
+      },
+      "spans": {
+        "0001944013": {
+          "first_seen": "2023-04-02",
+          "last_seen": "2026-11-01",
+          "copies": 33,
+          "absent_before": "2023-03-01",
+          "absent_after": null
+        }
+      },
+      "member_months": 44,
+      "member_months_handed_a_flagged_bar": {
+        "a_flagged_bar_in_the_look_back_from_1_september_2021": 12
+      },
+      "known_beforehand": false
+    },
+    {
+      "key": "DINO",
+      "numbers": [
+        "0000048039",
+        "0001915657"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 24,
+      "by_kind": {
+        "after": 24
+      },
+      "first_flagged": {
+        "after": "2022-04-04"
+      },
+      "last_flagged": {
+        "after": "2022-05-06"
+      },
+      "spans": {
+        "0000048039": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2022-03-01",
+          "copies": 15,
+          "absent_before": null,
+          "absent_after": "2022-04-01"
+        },
+        "0001915657": {
+          "first_seen": "2022-04-01",
+          "last_seen": "2026-11-01",
+          "copies": 43,
+          "absent_before": "2022-03-01",
+          "absent_after": null
+        }
+      },
+      "member_months": 132,
+      "member_months_handed_a_flagged_bar": {
+        "latest_bar_flagged_from_1_september_2021": 1,
+        "a_flagged_bar_in_the_look_back_from_1_september_2021": 14
+      },
+      "known_beforehand": false
+    },
+    {
+      "key": "FERG",
+      "numbers": [
+        "0002011641"
+      ],
+      "own_traded_days": 1441,
+      "flagged_days": 857,
+      "by_kind": {
+        "before": 857
+      },
+      "first_flagged": {
+        "before": "2021-03-08"
+      },
+      "last_flagged": {
+        "before": "2024-08-01"
+      },
+      "spans": {
+        "0002011641": {
+          "first_seen": "2024-09-18",
+          "last_seen": "2026-11-01",
+          "copies": 17,
+          "absent_before": "2024-08-02",
+          "absent_after": null
+        }
+      },
+      "member_months": 4,
+      "member_months_handed_a_flagged_bar": {},
+      "known_beforehand": false
+    },
+    {
+      "key": "INFO",
+      "numbers": [
+        "0001598014"
+      ],
+      "own_traded_days": 1949,
+      "flagged_days": 532,
+      "by_kind": {
+        "after": 532
+      },
+      "first_flagged": {
+        "after": "2024-10-10"
+      },
+      "last_flagged": {
+        "after": "2026-11-30"
+      },
+      "spans": {
+        "0001598014": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2022-03-01",
+          "copies": 15,
+          "absent_before": null,
+          "absent_after": "2022-04-01"
+        }
+      },
+      "member_months": 57,
+      "member_months_handed_a_flagged_bar": {},
+      "known_beforehand": false
+    },
+    {
+      "key": "ISCA",
+      "numbers": [
+        "0000051548"
+      ],
+      "own_traded_days": 955,
+      "flagged_days": 955,
+      "by_kind": {
+        "before": 955
+      },
+      "first_flagged": {
+        "before": "2016-01-04"
+      },
+      "last_flagged": {
+        "before": "2019-10-17"
+      },
+      "spans": {
+        "0000051548": {
+          "first_seen": "2021-04-06",
+          "last_seen": "2022-10-03",
+          "copies": 17,
+          "absent_before": "2021-03-01",
+          "absent_after": "2022-11-05"
+        }
+      },
+      "member_months": 46,
+      "member_months_handed_a_flagged_bar": {
+        "latest_bar_flagged_before_1_september_2021": 45,
+        "a_flagged_bar_in_the_look_back_before_1_september_2021": 45
+      },
+      "known_beforehand": false
+    },
+    {
+      "key": "MRVL",
+      "numbers": [
+        "0001835632"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 1322,
+      "by_kind": {
+        "before": 1322
+      },
+      "first_flagged": {
+        "before": "2016-01-04"
+      },
+      "last_flagged": {
+        "before": "2021-04-05"
+      },
+      "spans": {
+        "0001835632": {
+          "first_seen": "2021-05-04",
+          "last_seen": "2026-11-01",
+          "copies": 54,
+          "absent_before": "2021-04-06",
+          "absent_after": null
+        }
+      },
+      "member_months": 6,
+      "member_months_handed_a_flagged_bar": {},
+      "known_beforehand": false
+    },
+    {
+      "key": "NAVI",
+      "numbers": [
+        "0001593538"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 20,
+      "by_kind": {
+        "after": 20
+      },
+      "first_flagged": {
+        "after": "2026-11-02"
+      },
+      "last_flagged": {
+        "after": "2026-11-30"
+      },
+      "spans": {
+        "0001593538": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2026-10-08",
+          "copies": 57,
+          "absent_before": null,
+          "absent_after": "2026-11-01"
+        }
+      },
+      "member_months": 90,
+      "member_months_handed_a_flagged_bar": {},
+      "known_beforehand": false
+    },
+    {
+      "key": "NE",
+      "numbers": [
+        "0001458891"
+      ],
+      "own_traded_days": 2528,
+      "flagged_days": 1019,
+      "by_kind": {
+        "after": 1019
+      },
+      "first_flagged": {
+        "after": "2022-11-07"
+      },
+      "last_flagged": {
+        "after": "2026-11-30"
+      },
+      "spans": {
+        "0001458891": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2022-10-03",
+          "copies": 16,
+          "absent_before": null,
+          "absent_after": "2022-11-05"
+        }
+      },
+      "member_months": 17,
+      "member_months_handed_a_flagged_bar": {},
+      "known_beforehand": false
+    },
+    {
+      "key": "Q",
+      "numbers": [
+        "0001478242",
+        "0002058873"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 2365,
+      "by_kind": {
+        "before": 2365
+      },
+      "first_flagged": {
+        "before": "2016-01-04"
+      },
+      "last_flagged": {
+        "before": "2025-08-18"
+      },
+      "spans": {
+        "0001478242": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2026-11-01",
+          "copies": 58,
+          "absent_before": null,
+          "absent_after": null
+        },
+        "0002058873": {
+          "first_seen": "2025-12-06",
+          "last_seen": "2026-11-01",
+          "copies": 9,
+          "absent_before": "2025-08-19",
+          "absent_after": null
+        }
+      },
+      "member_months": 16,
+      "member_months_handed_a_flagged_bar": {
+        "a_flagged_bar_in_the_look_back_before_1_september_2021": 3,
+        "a_flagged_bar_in_the_look_back_from_1_september_2021": 10
+      },
+      "known_beforehand": false
+    },
+    {
+      "key": "QDEL",
+      "numbers": [
+        "0000353569",
+        "0001906324"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 3,
+      "by_kind": {
+        "after": 3
+      },
+      "first_flagged": {
+        "after": "2022-08-02"
+      },
+      "last_flagged": {
+        "after": "2022-08-04"
+      },
+      "spans": {
+        "0000353569": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2022-06-05",
+          "copies": 18,
+          "absent_before": null,
+          "absent_after": "2022-08-01"
+        },
+        "0001906324": {
+          "first_seen": "2022-08-01",
+          "last_seen": "2026-11-01",
+          "copies": 40,
+          "absent_before": "2022-06-05",
+          "absent_after": null
+        }
+      },
+      "member_months": 49,
+      "member_months_handed_a_flagged_bar": {
+        "a_flagged_bar_in_the_look_back_from_1_september_2021": 13
+      },
+      "known_beforehand": false
+    },
+    {
+      "key": "RCM",
+      "numbers": [
+        "0001472595",
+        "0001910851"
+      ],
+      "own_traded_days": 1934,
+      "flagged_days": 1,
+      "by_kind": {
+        "after": 1
+      },
+      "first_flagged": {
+        "after": "2022-08-02"
+      },
+      "last_flagged": {
+        "after": "2022-08-02"
+      },
+      "spans": {
+        "0001472595": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2022-06-05",
+          "copies": 18,
+          "absent_before": null,
+          "absent_after": "2022-08-01"
+        },
+        "0001910851": {
+          "first_seen": "2022-08-01",
+          "last_seen": "2024-12-07",
+          "copies": 26,
+          "absent_before": "2022-06-05",
+          "absent_after": "2025-01-11"
+        }
+      },
+      "member_months": 42,
+      "member_months_handed_a_flagged_bar": {
+        "a_flagged_bar_in_the_look_back_from_1_september_2021": 13
+      },
+      "known_beforehand": false
+    },
+    {
+      "key": "RLGY",
+      "numbers": [
+        "0001355001"
+      ],
+      "own_traded_days": 2519,
+      "flagged_days": 1260,
+      "by_kind": {
+        "never": 1260
+      },
+      "first_flagged": {
+        "never": "2021-01-04"
+      },
+      "last_flagged": {
+        "never": "2026-01-08"
+      },
+      "spans": {
+        "0001355001": null
+      },
+      "member_months": 9,
+      "member_months_handed_a_flagged_bar": {},
+      "known_beforehand": false
+    },
+    {
+      "key": "ROIV",
+      "numbers": [
+        "0001635088"
+      ],
+      "own_traded_days": 1501,
+      "flagged_days": 100,
+      "by_kind": {
+        "before": 100
+      },
+      "first_flagged": {
+        "before": "2020-12-08"
+      },
+      "last_flagged": {
+        "before": "2021-05-03"
+      },
+      "spans": {
+        "0001635088": {
+          "first_seen": "2021-06-03",
+          "last_seen": "2026-11-01",
+          "copies": 53,
+          "absent_before": "2021-05-04",
+          "absent_after": null
+        }
+      },
+      "member_months": 32,
+      "member_months_handed_a_flagged_bar": {},
+      "known_beforehand": false
+    },
+    {
+      "key": "SKYD",
+      "numbers": [
+        "0000813828",
+        "0002041610"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 35,
+      "by_kind": {
+        "before": 35
+      },
+      "first_flagged": {
+        "before": "2025-05-14"
+      },
+      "last_flagged": {
+        "before": "2025-07-03"
+      },
+      "spans": {
+        "0000813828": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2025-08-19",
+          "copies": 49,
+          "absent_before": null,
+          "absent_after": "2025-12-06"
+        },
+        "0002041610": {
+          "first_seen": "2025-08-19",
+          "last_seen": "2026-11-01",
+          "copies": 10,
+          "absent_before": "2025-07-04",
+          "absent_after": null
+        }
+      },
+      "member_months": 132,
+      "member_months_handed_a_flagged_bar": {
+        "latest_bar_flagged_from_1_september_2021": 2,
+        "a_flagged_bar_in_the_look_back_from_1_september_2021": 15
+      },
+      "known_beforehand": false
+    },
+    {
+      "key": "SN",
+      "numbers": [
+        "0001957132"
+      ],
+      "own_traded_days": 1625,
+      "flagged_days": 787,
+      "by_kind": {
+        "before": 787
+      },
+      "first_flagged": {
+        "before": "2016-01-04"
+      },
+      "last_flagged": {
+        "before": "2019-02-19"
+      },
+      "spans": {
+        "0001957132": {
+          "first_seen": "2023-07-11",
+          "last_seen": "2026-11-01",
+          "copies": 30,
+          "absent_before": "2023-06-01",
+          "absent_after": null
+        }
+      },
+      "member_months": 7,
+      "member_months_handed_a_flagged_bar": {},
+      "known_beforehand": false
+    },
+    {
+      "key": "SPWR",
+      "numbers": [
+        "0000867773"
+      ],
+      "own_traded_days": 2574,
+      "flagged_days": 405,
+      "by_kind": {
+        "after": 405
+      },
+      "first_flagged": {
+        "after": "2025-04-22"
+      },
+      "last_flagged": {
+        "after": "2026-11-30"
+      },
+      "spans": {
+        "0000867773": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2024-12-07",
+          "copies": 44,
+          "absent_before": null,
+          "absent_after": "2025-01-11"
+        }
+      },
+      "member_months": 20,
+      "member_months_handed_a_flagged_bar": {},
+      "known_beforehand": false
+    },
+    {
+      "key": "SW",
+      "numbers": [
+        "0002005951"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 2053,
+      "by_kind": {
+        "before": 2053
+      },
+      "first_flagged": {
+        "before": "2016-01-04"
+      },
+      "last_flagged": {
+        "before": "2024-02-29"
+      },
+      "spans": {
+        "0002005951": {
+          "first_seen": "2024-04-01",
+          "last_seen": "2026-11-01",
+          "copies": 21,
+          "absent_before": "2024-03-01",
+          "absent_after": null
+        }
+      },
+      "member_months": 29,
+      "member_months_handed_a_flagged_bar": {
+        "a_flagged_bar_in_the_look_back_from_1_september_2021": 9
+      },
+      "known_beforehand": false
+    },
+    {
+      "key": "TKO",
+      "numbers": [
+        "0001091907",
+        "0001973266"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 24,
+      "by_kind": {
+        "after": 24
+      },
+      "first_flagged": {
+        "after": "2023-10-04"
+      },
+      "last_flagged": {
+        "after": "2023-11-06"
+      },
+      "spans": {
+        "0001091907": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2023-09-02",
+          "copies": 31,
+          "absent_before": null,
+          "absent_after": "2023-10-03"
+        },
+        "0001973266": {
+          "first_seen": "2023-06-01",
+          "last_seen": "2026-11-01",
+          "copies": 31,
+          "absent_before": "2023-05-02",
+          "absent_after": null
+        }
+      },
+      "member_months": 100,
+      "member_months_handed_a_flagged_bar": {
+        "latest_bar_flagged_from_1_september_2021": 1,
+        "a_flagged_bar_in_the_look_back_from_1_september_2021": 14
+      },
+      "known_beforehand": false
+    },
+    {
+      "key": "TLN",
+      "numbers": [
+        "0001622536"
+      ],
+      "own_traded_days": 835,
+      "flagged_days": 234,
+      "by_kind": {
+        "before": 234
+      },
+      "first_flagged": {
+        "before": "2016-01-04"
+      },
+      "last_flagged": {
+        "before": "2016-12-05"
+      },
+      "spans": {
+        "0001622536": {
+          "first_seen": "2024-08-02",
+          "last_seen": "2026-11-01",
+          "copies": 18,
+          "absent_before": "2024-06-06",
+          "absent_after": null
+        }
+      },
+      "member_months": 28,
+      "member_months_handed_a_flagged_bar": {
+        "latest_bar_flagged_before_1_september_2021": 11,
+        "a_flagged_bar_in_the_look_back_before_1_september_2021": 11
+      },
+      "known_beforehand": false
+    },
+    {
+      "key": "TPL",
+      "numbers": [
+        "0001811074"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 1259,
+      "by_kind": {
+        "before": 1259
+      },
+      "first_flagged": {
+        "before": "2016-01-04"
+      },
+      "last_flagged": {
+        "before": "2020-12-31"
+      },
+      "spans": {
+        "0001811074": {
+          "first_seen": "2021-02-03",
+          "last_seen": "2026-11-01",
+          "copies": 57,
+          "absent_before": "2021-01-03",
+          "absent_after": null
+        }
+      },
+      "member_months": 30,
+      "member_months_handed_a_flagged_bar": {},
+      "known_beforehand": false
+    },
+    {
+      "key": "UNIT",
+      "numbers": [
+        "0001620280"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 322,
+      "by_kind": {
+        "after": 322
+      },
+      "first_flagged": {
+        "after": "2025-08-20"
+      },
+      "last_flagged": {
+        "after": "2026-11-30"
+      },
+      "spans": {
+        "0001620280": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2025-07-04",
+          "copies": 48,
+          "absent_before": null,
+          "absent_after": "2025-08-19"
+        }
+      },
+      "member_months": 48,
+      "member_months_handed_a_flagged_bar": {},
+      "known_beforehand": false
+    },
+    {
+      "key": "WRK",
+      "numbers": [
+        "0001636023",
+        "0001732845"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 583,
+      "by_kind": {
+        "after": 583
+      },
+      "first_flagged": {
+        "after": "2024-08-05"
+      },
+      "last_flagged": {
+        "after": "2026-11-30"
+      },
+      "spans": {
+        "0001636023": null,
+        "0001732845": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2024-06-06",
+          "copies": 40,
+          "absent_before": null,
+          "absent_after": "2024-08-02"
+        }
+      },
+      "member_months": 103,
+      "member_months_handed_a_flagged_bar": {},
+      "known_beforehand": true
+    },
+    {
+      "key": "XOM",
+      "numbers": [
+        "0000034088",
+        "0002115436"
+      ],
+      "own_traded_days": 2743,
+      "flagged_days": 11,
+      "by_kind": {
+        "after": 11
+      },
+      "first_flagged": {
+        "after": "2026-07-17"
+      },
+      "last_flagged": {
+        "after": "2026-07-31"
+      },
+      "spans": {
+        "0000034088": {
+          "first_seen": "2021-01-03",
+          "last_seen": "2026-04-21",
+          "copies": 53,
+          "absent_before": null,
+          "absent_after": "2026-07-16"
+        },
+        "0002115436": {
+          "first_seen": "2026-07-16",
+          "last_seen": "2026-11-01",
+          "copies": 5,
+          "absent_before": "2026-04-21",
+          "absent_after": null
+        }
+      },
+      "member_months": 132,
+      "member_months_handed_a_flagged_bar": {
+        "latest_bar_flagged_from_1_september_2021": 1,
+        "a_flagged_bar_in_the_look_back_from_1_september_2021": 5
+      },
+      "known_beforehand": false
+    }
+  ]
+}

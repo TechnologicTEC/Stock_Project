@@ -1,0 +1,1011 @@
+{
+  "run": {
+    "repo_commit": "885b6d17768db5dc79494b016c62da7d26615376",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "what the plausibility check would flag, measured with the check off; no table is written",
+  "range_dollars": [
+    200000000.0,
+    6000000000000.0
+  ],
+  "indexes": {
+    "sp500": {
+      "name_months_with_a_market_cap_before_the_check": 64295,
+      "flagged": 27,
+      "flagged_pct": 0.042,
+      "under_the_range": 27,
+      "over_the_range": 0,
+      "names": 9,
+      "by_kind": {
+        "OUT OF LINE": 27
+      },
+      "by_year": {
+        "2017": 13,
+        "2019": 6,
+        "2021": 3,
+        "2026": 2,
+        "2018": 1,
+        "2020": 1,
+        "2024": 1
+      },
+      "by_sector": {
+        "Energy": 10,
+        "Retail / Consumer": 5,
+        "Technology / Software": 4,
+        "Biotech / Pharma": 4,
+        "Industrials / Materials": 2,
+        "Telecom / Media": 2
+      },
+      "by_source": {
+        "cover page": 19,
+        "engine tag": 6,
+        "quarter's average (more than one class of share)": 2
+      },
+      "by_how": {
+        "the newest count, accepted": 25,
+        "the ruling for names with more than one class of share": 2
+      }
+    },
+    "sp400": {
+      "name_months_with_a_market_cap_before_the_check": 50694,
+      "flagged": 26,
+      "flagged_pct": 0.051,
+      "under_the_range": 22,
+      "over_the_range": 4,
+      "names": 6,
+      "by_kind": {
+        "OUT OF LINE": 25,
+        "LEVEL": 1
+      },
+      "by_year": {
+        "2025": 11,
+        "2022": 6,
+        "2026": 3,
+        "2016": 2,
+        "2023": 2,
+        "2024": 2
+      },
+      "by_sector": {
+        "Telecom / Media": 12,
+        "Technology / Software": 8,
+        "Industrials / Materials": 6
+      },
+      "by_source": {
+        "cover page": 14,
+        "quarter's average (more than one class of share)": 12
+      },
+      "by_how": {
+        "the newest count, accepted": 14,
+        "the ruling for names with more than one class of share": 12
+      }
+    }
+  },
+  "flagged_name_months": 53,
+  "name_months_with_a_market_cap_before_the_check": 114989,
+  "flagged_share": 0.00046,
+  "tripwire_share": 0.01,
+  "the_tripwire_holds": true,
+  "level": {
+    "name_months": 1,
+    "names": 1,
+    "each": [
+      {
+        "key": "SUNE",
+        "index": "sp400",
+        "name_months": 1,
+        "first": "2016-04",
+        "last": "2016-04",
+        "under_or_over": "under",
+        "smallest": 171092885.1544,
+        "largest": 171092885.1544,
+        "sources": {
+          "cover page": 1
+        },
+        "rows": [
+          {
+            "month": "2016-04",
+            "close": 0.5402,
+            "shares": 316721372.0,
+            "market_cap_unchecked": 171092885.1544,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2016-03",
+              "shares": 316721372.0,
+              "flagged_over_it": 1.0
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "out_of_line": {
+    "name_months": 52,
+    "names": 14,
+    "each": [
+      {
+        "key": "ECHO",
+        "index": "sp400",
+        "name_months": 12,
+        "first": "2025-04",
+        "last": "2026-03",
+        "under_or_over": "under",
+        "smallest": 5079875.49,
+        "largest": 33278532.03,
+        "sources": {
+          "quarter's average (more than one class of share)": 12
+        },
+        "rows": [
+          {
+            "month": "2025-04",
+            "close": 25.58,
+            "shares": 271736.0,
+            "market_cap_unchecked": 6951006.88,
+            "source": "quarter's average (more than one class of share)",
+            "how": "the ruling for names with more than one class of share",
+            "nearest_unflagged_month": null
+          },
+          {
+            "month": "2025-05",
+            "close": 22.48,
+            "shares": 271736.0,
+            "market_cap_unchecked": 6108625.28,
+            "source": "quarter's average (more than one class of share)",
+            "how": "the ruling for names with more than one class of share",
+            "nearest_unflagged_month": null
+          },
+          {
+            "month": "2025-06",
+            "close": 17.73,
+            "shares": 286513.0,
+            "market_cap_unchecked": 5079875.49,
+            "source": "quarter's average (more than one class of share)",
+            "how": "the ruling for names with more than one class of share",
+            "nearest_unflagged_month": null
+          },
+          {
+            "month": "2025-07",
+            "close": 27.7,
+            "shares": 286513.0,
+            "market_cap_unchecked": 7936410.1,
+            "source": "quarter's average (more than one class of share)",
+            "how": "the ruling for names with more than one class of share",
+            "nearest_unflagged_month": null
+          },
+          {
+            "month": "2025-08",
+            "close": 32.59,
+            "shares": 286513.0,
+            "market_cap_unchecked": 9337458.670000002,
+            "source": "quarter's average (more than one class of share)",
+            "how": "the ruling for names with more than one class of share",
+            "nearest_unflagged_month": null
+          },
+          {
+            "month": "2025-09",
+            "close": 61.79,
+            "shares": 287505.0,
+            "market_cap_unchecked": 17764933.95,
+            "source": "quarter's average (more than one class of share)",
+            "how": "the ruling for names with more than one class of share",
+            "nearest_unflagged_month": null
+          },
+          {
+            "month": "2025-10",
+            "close": 76.36,
+            "shares": 287505.0,
+            "market_cap_unchecked": 21953881.8,
+            "source": "quarter's average (more than one class of share)",
+            "how": "the ruling for names with more than one class of share",
+            "nearest_unflagged_month": null
+          },
+          {
+            "month": "2025-11",
+            "close": 74.87,
+            "shares": 287505.0,
+            "market_cap_unchecked": 21525499.35,
+            "source": "quarter's average (more than one class of share)",
+            "how": "the ruling for names with more than one class of share",
+            "nearest_unflagged_month": null
+          },
+          {
+            "month": "2025-12",
+            "close": 73.29,
+            "shares": 288051.0,
+            "market_cap_unchecked": 21111257.790000003,
+            "source": "quarter's average (more than one class of share)",
+            "how": "the ruling for names with more than one class of share",
+            "nearest_unflagged_month": null
+          },
+          {
+            "month": "2026-01",
+            "close": 108.7,
+            "shares": 288051.0,
+            "market_cap_unchecked": 31311143.7,
+            "source": "quarter's average (more than one class of share)",
+            "how": "the ruling for names with more than one class of share",
+            "nearest_unflagged_month": null
+          },
+          {
+            "month": "2026-02",
+            "close": 113.22,
+            "shares": 288051.0,
+            "market_cap_unchecked": 32613134.22,
+            "source": "quarter's average (more than one class of share)",
+            "how": "the ruling for names with more than one class of share",
+            "nearest_unflagged_month": null
+          },
+          {
+            "month": "2026-03",
+            "close": 115.53,
+            "shares": 288051.0,
+            "market_cap_unchecked": 33278532.03,
+            "source": "quarter's average (more than one class of share)",
+            "how": "the ruling for names with more than one class of share",
+            "nearest_unflagged_month": null
+          }
+        ]
+      },
+      {
+        "key": "BKR",
+        "index": "sp500",
+        "name_months": 6,
+        "first": "2017-08",
+        "last": "2018-01",
+        "under_or_over": "under",
+        "smallest": 2973.0,
+        "largest": 3689.0,
+        "sources": {
+          "engine tag": 6
+        },
+        "rows": [
+          {
+            "month": "2017-08",
+            "close": 36.89,
+            "shares": 100.0,
+            "market_cap_unchecked": 3689.0,
+            "source": "engine tag",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2023-03",
+              "shares": 1011217705.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2017-09",
+            "close": 33.9,
+            "shares": 100.0,
+            "market_cap_unchecked": 3390.0,
+            "source": "engine tag",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2023-03",
+              "shares": 1011217705.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2017-10",
+            "close": 36.62,
+            "shares": 100.0,
+            "market_cap_unchecked": 3661.9999999999995,
+            "source": "engine tag",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2023-03",
+              "shares": 1011217705.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2017-11",
+            "close": 31.43,
+            "shares": 100.0,
+            "market_cap_unchecked": 3143.0,
+            "source": "engine tag",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2023-03",
+              "shares": 1011217705.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2017-12",
+            "close": 29.73,
+            "shares": 100.0,
+            "market_cap_unchecked": 2973.0,
+            "source": "engine tag",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2023-03",
+              "shares": 1011217705.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2018-01",
+            "close": 31.64,
+            "shares": 100.0,
+            "market_cap_unchecked": 3164.0,
+            "source": "engine tag",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2023-03",
+              "shares": 1011217705.0,
+              "flagged_over_it": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "key": "AZPN",
+        "index": "sp400",
+        "name_months": 6,
+        "first": "2022-06",
+        "last": "2022-11",
+        "under_or_over": "under",
+        "smallest": 183680.0,
+        "largest": 241450.0,
+        "sources": {
+          "cover page": 6
+        },
+        "rows": [
+          {
+            "month": "2022-06",
+            "close": 193.49,
+            "shares": 1000.0,
+            "market_cap_unchecked": 193490.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2022-05",
+              "shares": 66609310.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2022-07",
+            "close": 183.68,
+            "shares": 1000.0,
+            "market_cap_unchecked": 183680.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2022-05",
+              "shares": 66609310.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2022-08",
+            "close": 204.09,
+            "shares": 1000.0,
+            "market_cap_unchecked": 204090.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2022-05",
+              "shares": 66609310.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2022-09",
+            "close": 210.6,
+            "shares": 1000.0,
+            "market_cap_unchecked": 210600.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2022-12",
+              "shares": 64540036.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2022-10",
+            "close": 238.2,
+            "shares": 1000.0,
+            "market_cap_unchecked": 238200.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2022-12",
+              "shares": 64540036.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2022-11",
+            "close": 241.45,
+            "shares": 1000.0,
+            "market_cap_unchecked": 241450.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2022-12",
+              "shares": 64540036.0,
+              "flagged_over_it": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "key": "DXC",
+        "index": "sp500",
+        "name_months": 4,
+        "first": "2017-05",
+        "last": "2017-08",
+        "under_or_over": "under",
+        "smallest": 7534.0,
+        "largest": 7838.0,
+        "sources": {
+          "cover page": 4
+        },
+        "rows": [
+          {
+            "month": "2017-05",
+            "close": 75.34,
+            "shares": 100.0,
+            "market_cap_unchecked": 7534.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2017-09",
+              "shares": 284689520.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2017-06",
+            "close": 77.52,
+            "shares": 100.0,
+            "market_cap_unchecked": 7752.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2017-09",
+              "shares": 284689520.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2017-07",
+            "close": 76.72,
+            "shares": 100.0,
+            "market_cap_unchecked": 7672.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2017-09",
+              "shares": 284689520.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2017-08",
+            "close": 78.38,
+            "shares": 100.0,
+            "market_cap_unchecked": 7838.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2017-09",
+              "shares": 284689520.0,
+              "flagged_over_it": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "key": "FTI",
+        "index": "sp500",
+        "name_months": 4,
+        "first": "2017-02",
+        "last": "2017-05",
+        "under_or_over": "under",
+        "smallest": 30.13,
+        "largest": 33.62,
+        "sources": {
+          "cover page": 4
+        },
+        "rows": [
+          {
+            "month": "2017-02",
+            "close": 33.62,
+            "shares": 1.0,
+            "market_cap_unchecked": 33.62,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2017-01",
+              "shares": 225702027.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2017-03",
+            "close": 32.32,
+            "shares": 1.0,
+            "market_cap_unchecked": 32.32,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2017-01",
+              "shares": 225702027.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2017-04",
+            "close": 32.5,
+            "shares": 1.0,
+            "market_cap_unchecked": 32.5,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2017-06",
+              "shares": 466592009.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2017-05",
+            "close": 30.13,
+            "shares": 1.0,
+            "market_cap_unchecked": 30.13,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2017-06",
+              "shares": 466592009.0,
+              "flagged_over_it": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "key": "VTRS",
+        "index": "sp500",
+        "name_months": 4,
+        "first": "2020-12",
+        "last": "2021-03",
+        "under_or_over": "under",
+        "smallest": 1485.0,
+        "largest": 1873.9999999999998,
+        "sources": {
+          "cover page": 4
+        },
+        "rows": [
+          {
+            "month": "2020-12",
+            "close": 16.82,
+            "shares": 100.0,
+            "market_cap_unchecked": 1682.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2020-11",
+              "shares": 516946981.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2021-01",
+            "close": 18.74,
+            "shares": 100.0,
+            "market_cap_unchecked": 1873.9999999999998,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2020-11",
+              "shares": 516946981.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2021-02",
+            "close": 16.99,
+            "shares": 100.0,
+            "market_cap_unchecked": 1698.9999999999998,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2021-04",
+              "shares": 1207082624.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2021-03",
+            "close": 14.85,
+            "shares": 100.0,
+            "market_cap_unchecked": 1485.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2021-04",
+              "shares": 1207082624.0,
+              "flagged_over_it": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "key": "HXL",
+        "index": "sp400",
+        "name_months": 4,
+        "first": "2024-11",
+        "last": "2025-02",
+        "under_or_over": "over",
+        "smallest": 4754014892320000.0,
+        "largest": 5281338745600000.0,
+        "sources": {
+          "cover page": 4
+        },
+        "rows": [
+          {
+            "month": "2024-11",
+            "close": 58.69,
+            "shares": 81002128000000.0,
+            "market_cap_unchecked": 4754014892320000.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2024-10",
+              "shares": 83114360.0,
+              "flagged_over_it": 974586.4373
+            }
+          },
+          {
+            "month": "2024-12",
+            "close": 63.39,
+            "shares": 81002128000000.0,
+            "market_cap_unchecked": 5134724893920000.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2024-10",
+              "shares": 83114360.0,
+              "flagged_over_it": 974586.4373
+            }
+          },
+          {
+            "month": "2025-01",
+            "close": 62.7,
+            "shares": 81002128000000.0,
+            "market_cap_unchecked": 5078833425600000.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2025-03",
+              "shares": 81131632.0,
+              "flagged_over_it": 998403.7792
+            }
+          },
+          {
+            "month": "2025-02",
+            "close": 65.2,
+            "shares": 81002128000000.0,
+            "market_cap_unchecked": 5281338745600000.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2025-03",
+              "shares": 81131632.0,
+              "flagged_over_it": 998403.7792
+            }
+          }
+        ]
+      },
+      {
+        "key": "AMCR",
+        "index": "sp500",
+        "name_months": 3,
+        "first": "2019-07",
+        "last": "2019-09",
+        "under_or_over": "under",
+        "smallest": 127669.82,
+        "largest": 149381.49,
+        "sources": {
+          "cover page": 3
+        },
+        "rows": [
+          {
+            "month": "2019-07",
+            "close": 11.49,
+            "shares": 13001.0,
+            "market_cap_unchecked": 149381.49,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2019-10",
+              "shares": 1625907855.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2019-08",
+            "close": 10.6,
+            "shares": 13001.0,
+            "market_cap_unchecked": 137810.6,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2019-10",
+              "shares": 1625907855.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2019-09",
+            "close": 9.82,
+            "shares": 13001.0,
+            "market_cap_unchecked": 127669.82,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2019-10",
+              "shares": 1625907855.0,
+              "flagged_over_it": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "key": "CTVA",
+        "index": "sp500",
+        "name_months": 2,
+        "first": "2019-07",
+        "last": "2019-08",
+        "under_or_over": "under",
+        "smallest": 2950.0,
+        "largest": 2957.0,
+        "sources": {
+          "cover page": 2
+        },
+        "rows": [
+          {
+            "month": "2019-07",
+            "close": 29.57,
+            "shares": 100.0,
+            "market_cap_unchecked": 2957.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2019-09",
+              "shares": 748893017.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2019-08",
+            "close": 29.5,
+            "shares": 100.0,
+            "market_cap_unchecked": 2950.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2019-09",
+              "shares": 748893017.0,
+              "flagged_over_it": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "key": "ECHO",
+        "index": "sp500",
+        "name_months": 2,
+        "first": "2026-04",
+        "last": "2026-05",
+        "under_or_over": "under",
+        "smallest": 33722130.57,
+        "largest": 35470600.14,
+        "sources": {
+          "quarter's average (more than one class of share)": 2
+        },
+        "rows": [
+          {
+            "month": "2026-04",
+            "close": 117.07,
+            "shares": 288051.0,
+            "market_cap_unchecked": 33722130.57,
+            "source": "quarter's average (more than one class of share)",
+            "how": "the ruling for names with more than one class of share",
+            "nearest_unflagged_month": {
+              "month": "2026-06",
+              "shares": 289014000.0,
+              "flagged_over_it": 0.001
+            }
+          },
+          {
+            "month": "2026-05",
+            "close": 123.14,
+            "shares": 288051.0,
+            "market_cap_unchecked": 35470600.14,
+            "source": "quarter's average (more than one class of share)",
+            "how": "the ruling for names with more than one class of share",
+            "nearest_unflagged_month": {
+              "month": "2026-06",
+              "shares": 289014000.0,
+              "flagged_over_it": 0.001
+            }
+          }
+        ]
+      },
+      {
+        "key": "KNF",
+        "index": "sp400",
+        "name_months": 2,
+        "first": "2023-07",
+        "last": "2023-08",
+        "under_or_over": "under",
+        "smallest": 43470.0,
+        "largest": 43500.0,
+        "sources": {
+          "cover page": 2
+        },
+        "rows": [
+          {
+            "month": "2023-07",
+            "close": 43.5,
+            "shares": 1000.0,
+            "market_cap_unchecked": 43500.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2023-09",
+              "shares": 56566214.0,
+              "flagged_over_it": 0.0
+            }
+          },
+          {
+            "month": "2023-08",
+            "close": 43.47,
+            "shares": 1000.0,
+            "market_cap_unchecked": 43470.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2023-09",
+              "shares": 56566214.0,
+              "flagged_over_it": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "key": "DOW",
+        "index": "sp500",
+        "name_months": 1,
+        "first": "2019-05",
+        "last": "2019-05",
+        "under_or_over": "under",
+        "smallest": 5673.0,
+        "largest": 5673.0,
+        "sources": {
+          "cover page": 1
+        },
+        "rows": [
+          {
+            "month": "2019-05",
+            "close": 56.73,
+            "shares": 100.0,
+            "market_cap_unchecked": 5673.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2019-06",
+              "shares": 748824164.0,
+              "flagged_over_it": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "key": "SW",
+        "index": "sp500",
+        "name_months": 1,
+        "first": "2024-08",
+        "last": "2024-08",
+        "under_or_over": "under",
+        "smallest": 4484.0,
+        "largest": 4484.0,
+        "sources": {
+          "cover page": 1
+        },
+        "rows": [
+          {
+            "month": "2024-08",
+            "close": 44.84,
+            "shares": 100.0,
+            "market_cap_unchecked": 4484.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2024-09",
+              "shares": 519358323.0,
+              "flagged_over_it": 0.0
+            }
+          }
+        ]
+      },
+      {
+        "key": "ARRS",
+        "index": "sp400",
+        "name_months": 1,
+        "first": "2016-02",
+        "last": "2016-02",
+        "under_or_over": "under",
+        "smallest": 2547.0,
+        "largest": 2547.0,
+        "sources": {
+          "cover page": 1
+        },
+        "rows": [
+          {
+            "month": "2016-02",
+            "close": 25.47,
+            "shares": 100.0,
+            "market_cap_unchecked": 2547.0,
+            "source": "cover page",
+            "how": "the newest count, accepted",
+            "nearest_unflagged_month": {
+              "month": "2016-03",
+              "shares": 195192022.0,
+              "flagged_over_it": 0.0
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "the_known_wrong_counts": {
+    "HXL": {
+      "name_months_with_a_market_cap": 78,
+      "flagged": 4,
+      "months_flagged": [
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02"
+      ]
+    },
+    "DOW": {
+      "name_months_with_a_market_cap": 112,
+      "flagged": 1,
+      "months_flagged": [
+        "2019-05"
+      ]
+    },
+    "ECHO": {
+      "name_months_with_a_market_cap": 21,
+      "flagged": 14,
+      "months_flagged": [
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05"
+      ]
+    }
+  }
+}

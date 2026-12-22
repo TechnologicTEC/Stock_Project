@@ -1,0 +1,2556 @@
+{
+  "run": {
+    "repo_commit": "44a9216ee129ad28bea30e7827bf7a58ae48af47",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "the audit's sample of rows to re-read; it judges nothing",
+  "seed": 20261213,
+  "share": 0.1,
+  "at_least": 20,
+  "tables": 35,
+  "rows_in_all": 1234,
+  "rows_drawn": 142,
+  "by_table": [
+    {
+      "table": "aliases_2016_2021.csv",
+      "rows": 34,
+      "drawn": 4,
+      "hash_of_its_lines": "5cc3d2196f3ad278f042095ef50552c22e268fd47f0ea4eb201a4412c6db848c",
+      "columns": [
+        "index",
+        "ticker",
+        "canonical",
+        "on",
+        "side",
+        "evidence"
+      ],
+      "sample": [
+        {
+          "row": 19,
+          "values": {
+            "index": "sp400",
+            "ticker": "CZR",
+            "canonical": "CZR@2020-07-24",
+            "on": "2020-07-24",
+            "side": "removed",
+            "evidence": "The Caesars Entertainment removed on 2020-07-24 is the acquired company (same log row), not the Eldorado that then took the name and ticker"
+          }
+        },
+        {
+          "row": 23,
+          "values": {
+            "index": "sp400",
+            "ticker": "DOC",
+            "canonical": "DOC@2024-03-01",
+            "on": "2024-03-01",
+            "side": "removed",
+            "evidence": "Added 11 Dec 2026 on Tane's word. The 'Physicians Realty Trust' removed on 2024-03-01 is CIK 0001574540: 'S&P 500 constituent Healthpeak Properties acquired Physicians Realty Trust' (the log's own reason), not today's DOC (Healthpeak)"
+          }
+        },
+        {
+          "row": 31,
+          "values": {
+            "index": "sp500",
+            "ticker": "HFC",
+            "canonical": "DINO",
+            "on": "",
+            "side": "",
+            "evidence": "Same company: the S&P 500 log removes HFC 'HollyFrontier' on 2021-06-04, the day the S&P 400 log adds it"
+          }
+        },
+        {
+          "row": 34,
+          "values": {
+            "index": "sp400",
+            "ticker": "TCF",
+            "canonical": "CHFC",
+            "on": "2021-06-09",
+            "side": "removed",
+            "evidence": "The TCF Financial removed on 2021-06-09 is Chemical Financial under its later name: SEC 0000019612 has TCF on its annual report covers filed 2020-03-02 and 2021-02-26 and CHFC in its reports filed 2016-02-26 and 2019-02-28. Keyed CHFC so that one key is one company for the whole of its membership"
+          }
+        }
+      ]
+    },
+    {
+      "table": "berkshire_class_b_terms.csv",
+      "rows": 46,
+      "drawn": 5,
+      "hash_of_its_lines": "d75a9c8a072ef18c1199d218c8e0bb3dd9342fec17fe94d2ca461a5a11eb15d3",
+      "columns": [
+        "key",
+        "cik",
+        "describes",
+        "filed",
+        "class_a",
+        "class_b",
+        "class_b_terms",
+        "report",
+        "evidence"
+      ],
+      "sample": [
+        {
+          "row": 2,
+          "values": {
+            "key": "BRK-B",
+            "cik": "0001067983",
+            "describes": "2015-10-30",
+            "filed": "2015-11-06",
+            "class_a": "811129",
+            "class_b": "1248359021",
+            "class_b_terms": "2465052521",
+            "report": "10-Q 2015-11-06 0001193125-15-370187",
+            "evidence": "the cover-page counts of class A and class B in brka-20150930.xml; class A x 1,500 + class B, the ratio cited from 10-Q 2026-11-09 0001193125-26-452412"
+          }
+        },
+        {
+          "row": 8,
+          "values": {
+            "key": "BRK-B",
+            "cik": "0001067983",
+            "describes": "2017-04-27",
+            "filed": "2017-05-05",
+            "class_a": "768910",
+            "class_b": "1313501653",
+            "class_b_terms": "2466866653",
+            "report": "10-Q 2017-05-05 0001193125-17-160889",
+            "evidence": "the cover-page counts of class A and class B in brka-20170331.xml; class A x 1,500 + class B, the ratio cited from 10-Q 2026-11-09 0001193125-26-452412"
+          }
+        },
+        {
+          "row": 23,
+          "values": {
+            "key": "BRK-B",
+            "cik": "0001067983",
+            "describes": "2021-02-16",
+            "filed": "2021-03-01",
+            "class_a": "640586",
+            "class_b": "1336348609",
+            "class_b_terms": "2297227609",
+            "report": "10-K 2021-03-01 0001564590-21-009611",
+            "evidence": "the cover-page counts of class A and class B in brka-10k_20201231_htm.xml; class A x 1,500 + class B, the ratio cited from 10-Q 2026-11-09 0001193125-26-452412"
+          }
+        },
+        {
+          "row": 30,
+          "values": {
+            "key": "BRK-B",
+            "cik": "0001067983",
+            "describes": "2022-10-26",
+            "filed": "2022-11-07",
+            "class_a": "596826",
+            "class_b": "1301981370",
+            "class_b_terms": "2197220370",
+            "report": "10-Q 2022-11-07 0000950170-22-022287",
+            "evidence": "the cover-page counts of class A and class B in brka-20220930_htm.xml; class A x 1,500 + class B, the ratio cited from 10-Q 2026-11-09 0001193125-26-452412"
+          }
+        },
+        {
+          "row": 38,
+          "values": {
+            "key": "BRK-B",
+            "cik": "0001067983",
+            "describes": "2024-10-21",
+            "filed": "2024-11-04",
+            "class_a": "551977",
+            "class_b": "1328446516",
+            "class_b_terms": "2156412016",
+            "report": "10-Q 2024-11-04 0000950170-24-120241",
+            "evidence": "the cover-page counts of class A and class B in brka-20240930_htm.xml; class A x 1,500 + class B, the ratio cited from 10-Q 2026-11-09 0001193125-26-452412"
+          }
+        }
+      ]
+    },
+    {
+      "table": "big_steps_read.csv",
+      "rows": 22,
+      "drawn": 3,
+      "hash_of_its_lines": "56f1c83858d8a93c488a8718d9dc9aa366d59626b802444f570b88cb9659dbef",
+      "columns": [
+        "key",
+        "day",
+        "the_series_step",
+        "what_it_is",
+        "handed_out",
+        "accession",
+        "says"
+      ],
+      "sample": [
+        {
+          "row": 7,
+          "values": {
+            "key": "GE",
+            "day": "2023-01-04",
+            "the_series_step": "1.2847",
+            "what_it_is": "spin-off",
+            "handed_out": "GE HealthCare Technologies Inc.",
+            "accession": "0001193125-23-001157",
+            "says": "Each holder of record of GE common stock received one share of GE HealthCare common stock for every three shares of GE common stock held on December 16, 2022, the record date for the distribution"
+          }
+        },
+        {
+          "row": 11,
+          "values": {
+            "key": "DHR",
+            "day": "2023-10-02",
+            "the_series_step": "1.1464",
+            "what_it_is": "spin-off",
+            "handed_out": "Veralto Corporation",
+            "accession": "0000313616-23-000252",
+            "says": "On September 30, 2023, Danaher issued a press release announcing the completion of the Separation and Distribution and the start of Veralto's operations as a separate public company"
+          }
+        },
+        {
+          "row": 19,
+          "values": {
+            "key": "BDX",
+            "day": "2026-02-10",
+            "the_series_step": "1.2725",
+            "what_it_is": "spin-off merged the same day into another company",
+            "handed_out": "the Biosciences and Diagnostic Solutions business (into Waters)",
+            "accession": "0001193125-26-042827",
+            "says": "was converted into the right to receive 0.135343148384084 shares of common stock, $0.01 par value per share, of Waters"
+          }
+        }
+      ]
+    },
+    {
+      "table": "bkh_nwe_numbers.csv",
+      "rows": 1,
+      "drawn": 1,
+      "hash_of_its_lines": "3ab86fc3bb38ce2795410160445743ac240df264c557350b321d27fa108b2690",
+      "columns": [
+        "key",
+        "traded_as",
+        "first_day",
+        "last_day",
+        "cik",
+        "sec_name",
+        "its_last_periodic_report",
+        "how",
+        "name_searched",
+        "evidence"
+      ],
+      "sample": [
+        {
+          "row": 1,
+          "values": {
+            "key": "BKH",
+            "traded_as": "BKH",
+            "first_day": "2016-01-04",
+            "last_day": "2026-12-01",
+            "cik": "0001130464",
+            "sec_name": "Bright Horizon Energy Corp",
+            "its_last_periodic_report": "2026-11-05",
+            "how": "automatic",
+            "name_searched": "",
+            "evidence": "SEC's dated ticker lists carry BKH as this number on 58 copies, 2021-01-03 to 2026-11-01. The only candidate whose own annual report states BKH: filed 2015-02-25 (0001130464-15-000083, body); filed 2026-02-11 (0001193125-26-046028, cover). Its annual and quarterly reports: 104, filed 2001-03-19 to 2026-11-05."
+          }
+        }
+      ]
+    },
+    {
+      "table": "carried_on.csv",
+      "rows": 32,
+      "drawn": 4,
+      "hash_of_its_lines": "a895d869a86c0a88160beb12efde790b9ed93b2c51f9fa23effc9a45260d32ef",
+      "columns": [
+        "key",
+        "earlier_cik",
+        "new_cik",
+        "ruling",
+        "form",
+        "filed",
+        "accession",
+        "what_the_new_companys_filing_shows"
+      ],
+      "sample": [
+        {
+          "row": 1,
+          "values": {
+            "key": "XOM",
+            "earlier_cik": "0000034088",
+            "new_cik": "0002115436",
+            "ruling": "carried on",
+            "form": "8-K12B",
+            "filed": "2026-07-01",
+            "accession": "0001193125-26-291990",
+            "what_the_new_companys_filing_shows": "Successor: 'ExxonMobil Holdings Corporation is also deemed to be the successor registrant of ExxonMobil Common Stock pursuant to Rule 12g-3(a)'. One for one: each ExxonMobil share 'was automatically exchanged for one share of common stock' of the new company. No other company in the step."
+          }
+        },
+        {
+          "row": 4,
+          "values": {
+            "key": "STE",
+            "earlier_cik": "0001624899",
+            "new_cik": "0001757898",
+            "ruling": "carried on",
+            "form": "8-K",
+            "filed": "2019-03-28",
+            "accession": "0001193125-19-089164",
+            "what_the_new_companys_filing_shows": "Successor: 'Pursuant to Rule 12g-3(a) ... STERIS Ireland is the successor issuer to STERIS UK'. One for one: 'the shareholders of Scheme Shares received one ordinary share ... of STERIS Ireland ... for each Scheme Share they held'. No other company in the step. It filed no form 8-K12B; this is its first current report."
+          }
+        },
+        {
+          "row": 7,
+          "values": {
+            "key": "BG",
+            "earlier_cik": "0001144519",
+            "new_cik": "0001996862",
+            "ruling": "carried on",
+            "form": "8-K12G3",
+            "filed": "2023-11-01",
+            "accession": "0001104659-23-113123",
+            "what_the_new_companys_filing_shows": "Successor: 'Pursuant to Rule 12g-3(a) under the Exchange Act, Bunge Global is the successor issuer to Bunge Bermuda'. One for one: 'Bunge Global issued one Common Share, in exchange for, on a one-for-one basis, each issued and outstanding Bunge Bermuda common share'. A move of the company's home (the 'Redomestication'); no other company in the step."
+          }
+        },
+        {
+          "row": 14,
+          "values": {
+            "key": "DINO",
+            "earlier_cik": "0000048039",
+            "new_cik": "0001915657",
+            "ruling": "not carried on",
+            "form": "8-K12B",
+            "filed": "2022-03-14",
+            "accession": "0001193125-22-074381",
+            "what_the_new_companys_filing_shows": "ALSO NOT SHOWN in the first annual report after the change, filed 2023-02-28 (0001915657-23-000015): the words 'acquirer' and 'predecessor' are not in it (it speaks of the 'acquisition method' and of being 'successor issuer'). ACCOUNTING ACQUIRER NOT SHOWN in the three documents read (Tane's test of 5 Dec 2026): the notice and the quarterly reports filed 2022-05-09 (0001915657-22-000011) and 2022-08-08 (0001915657-22-000040). None uses the words. The nearest: 'The Sinclair Transactions were accounted for as a business combination using the acquisition method of accounting' (the August report). Not shown, so not carried on. The notice, read earlier:Successor: 'HF Sinclair hereby reports this succession in accordance with Rule 12g-3(f)'. The filing speaks of each share of HollyFrontier common stock (read only in part). BUT the same step brought in another business: 'acquisition of Sinclair Transportation Company' and 'Financial Statements of Business Acquired'."
+          }
+        }
+      ]
+    },
+    {
+      "table": "dividends_at_the_filed_amount.csv",
+      "rows": 1,
+      "drawn": 1,
+      "hash_of_its_lines": "6609dd57917e5a21c1ed30803bb8dfc45e8b833a4fd8eff0f1a180f550c09439",
+      "columns": [
+        "key",
+        "symbol",
+        "ex_day",
+        "listed_rate",
+        "filed_rate",
+        "the_series_step",
+        "accession",
+        "says",
+        "why"
+      ],
+      "sample": [
+        {
+          "row": 1,
+          "values": {
+            "key": "MAC",
+            "symbol": "MAC",
+            "ex_day": "2020-04-21",
+            "listed_rate": "1.9",
+            "filed_rate": "0.5",
+            "the_series_step": "1.399570",
+            "accession": "0000912242-20-000007",
+            "says": "On March 16, 2020, the Company announced a dividend/distribution of $ 0.50 per share for common stockholders and OP Unit holders of record on April 22, 2020.",
+            "why": "Alpaca's list holds another amount that day than the company's own filing gives, and the series takes out what the list holds. Tane 12 Dec 2026: 'where Alpaca lists a dividend at an amount different from the filing, and the filing is cited, the filed amount is used' (results/dividends_at_the_filed_amount_check.json)"
+          }
+        }
+      ]
+    },
+    {
+      "table": "dividends_listed_twice.csv",
+      "rows": 48,
+      "drawn": 5,
+      "hash_of_its_lines": "2eda53f37eaa6890b0b519277ce93e9bd7db0e020a3fcc54bd23552f875e0c59",
+      "columns": [
+        "key",
+        "symbol",
+        "ex_day",
+        "rate",
+        "rows",
+        "the_series_step",
+        "reads",
+        "fix",
+        "why",
+        "carried"
+      ],
+      "sample": [
+        {
+          "row": 3,
+          "values": {
+            "key": "AIV",
+            "symbol": "AIV",
+            "ex_day": "2020-05-14",
+            "rate": "0.41",
+            "rows": "2",
+            "the_series_step": "1.024307",
+            "reads": "cannot be settled",
+            "fix": "take out once",
+            "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: cannot be settled",
+            "carried": null
+          }
+        },
+        {
+          "row": 5,
+          "values": {
+            "key": "AIV",
+            "symbol": "AIV",
+            "ex_day": "2020-11-03",
+            "rate": "8.2",
+            "rows": "2",
+            "the_series_step": "1.802522",
+            "reads": "every row",
+            "fix": "take out once",
+            "why": "the scan of 6:38pm read it as carried for every row; by what rounding allows it reads: every row",
+            "carried": null
+          }
+        },
+        {
+          "row": 18,
+          "values": {
+            "key": "LIN",
+            "symbol": "LIN",
+            "ex_day": "2023-03-13",
+            "rate": "1.275",
+            "rows": "2",
+            "the_series_step": "1.007502",
+            "reads": "every row",
+            "fix": "take out once",
+            "why": "too small to tell at 0.3%; by what rounding allows it reads: every row",
+            "carried": null
+          }
+        },
+        {
+          "row": 33,
+          "values": {
+            "key": "SLG",
+            "symbol": "SLG",
+            "ex_day": "2021-04-29",
+            "rate": "0.3033",
+            "rows": "2",
+            "the_series_step": "1.008146",
+            "reads": "every row",
+            "fix": "take out once",
+            "why": "too small to tell at 0.3%; by what rounding allows it reads: every row",
+            "carried": null
+          }
+        },
+        {
+          "row": 40,
+          "values": {
+            "key": "SLG",
+            "symbol": "SLG",
+            "ex_day": "2022-01-28",
+            "rate": "0.3108",
+            "rows": "2",
+            "the_series_step": "1.008979",
+            "reads": "every row",
+            "fix": "take out once",
+            "why": "too small to tell at 0.3%; by what rounding allows it reads: every row",
+            "carried": null
+          }
+        }
+      ]
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "rows": 196,
+      "drawn": 20,
+      "hash_of_its_lines": "3860f05d434aa4d37967f2f7603601d5dfc332847329221851db2fff54084807",
+      "columns": [
+        "key",
+        "symbol",
+        "ex_day",
+        "rate",
+        "the_series_step",
+        "why"
+      ],
+      "sample": [
+        {
+          "row": 3,
+          "values": {
+            "key": "BNY",
+            "symbol": "BNY",
+            "ex_day": "2016-03-11",
+            "rate": "0.064",
+            "the_series_step": "1.003958",
+            "why": "listed under the symbol while another company used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is not one dividend at the key's own close (results/whose_dividends_match.json: confirmed; results/other_companys_dividends.json)"
+          }
+        },
+        {
+          "row": 4,
+          "values": {
+            "key": "BNY",
+            "symbol": "BNY",
+            "ex_day": "2016-04-13",
+            "rate": "0.064",
+            "the_series_step": "1.003949",
+            "why": "listed under the symbol while another company used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is not one dividend at the key's own close (results/whose_dividends_match.json: confirmed; results/other_companys_dividends.json)"
+          }
+        },
+        {
+          "row": 5,
+          "values": {
+            "key": "BNY",
+            "symbol": "BNY",
+            "ex_day": "2016-05-12",
+            "rate": "0.064",
+            "the_series_step": "1.004316",
+            "why": "listed under the symbol while another company used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is not one dividend at the key's own close (results/whose_dividends_match.json: confirmed; results/other_companys_dividends.json)"
+          }
+        },
+        {
+          "row": 19,
+          "values": {
+            "key": "BNY",
+            "symbol": "BNY",
+            "ex_day": "2017-07-12",
+            "rate": "0.06",
+            "the_series_step": "1.003762",
+            "why": "listed under the symbol while another company used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is not one dividend at the key's own close (results/whose_dividends_match.json: confirmed; results/other_companys_dividends.json)"
+          }
+        },
+        {
+          "row": 29,
+          "values": {
+            "key": "BNY",
+            "symbol": "BNY",
+            "ex_day": "2018-05-14",
+            "rate": "0.0505",
+            "the_series_step": "1.003952",
+            "why": "listed under the symbol while another company used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is not one dividend at the key's own close (results/whose_dividends_match.json: confirmed; results/other_companys_dividends.json)"
+          }
+        },
+        {
+          "row": 30,
+          "values": {
+            "key": "BNY",
+            "symbol": "BNY",
+            "ex_day": "2018-06-14",
+            "rate": "0.0505",
+            "the_series_step": "1.004039",
+            "why": "listed under the symbol while another company used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is not one dividend at the key's own close (results/whose_dividends_match.json: confirmed; results/other_companys_dividends.json)"
+          }
+        },
+        {
+          "row": 31,
+          "values": {
+            "key": "BNY",
+            "symbol": "BNY",
+            "ex_day": "2018-07-13",
+            "rate": "0.0445",
+            "the_series_step": "1.003745",
+            "why": "listed under the symbol while another company used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is not one dividend at the key's own close (results/whose_dividends_match.json: confirmed; results/other_companys_dividends.json)"
+          }
+        },
+        {
+          "row": 34,
+          "values": {
+            "key": "BNY",
+            "symbol": "BNY",
+            "ex_day": "2018-10-12",
+            "rate": "0.0445",
+            "the_series_step": "1.003646",
+            "why": "listed under the symbol while another company used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is not one dividend at the key's own close (results/whose_dividends_match.json: confirmed; results/other_companys_dividends.json)"
+          }
+        },
+        {
+          "row": 49,
+          "values": {
+            "key": "BNY",
+            "symbol": "BNY",
+            "ex_day": "2020-01-14",
+            "rate": "0.046",
+            "the_series_step": "1.003243",
+            "why": "listed under the symbol while another company used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is not one dividend at the key's own close (results/whose_dividends_match.json: confirmed; results/other_companys_dividends.json)"
+          }
+        },
+        {
+          "row": 54,
+          "values": {
+            "key": "BNY",
+            "symbol": "BNY",
+            "ex_day": "2020-06-12",
+            "rate": "0.05",
+            "the_series_step": "1.003774",
+            "why": "listed under the symbol while another company used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is not one dividend at the key's own close (results/whose_dividends_match.json: confirmed; results/other_companys_dividends.json)"
+          }
+        },
+        {
+          "row": 59,
+          "values": {
+            "key": "BNY",
+            "symbol": "BNY",
+            "ex_day": "2020-11-13",
+            "rate": "0.0565",
+            "the_series_step": "1.003979",
+            "why": "listed under the symbol while another company used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is not one dividend at the key's own close (results/whose_dividends_match.json: confirmed; results/other_companys_dividends.json)"
+          }
+        },
+        {
+          "row": 88,
+          "values": {
+            "key": "BNY",
+            "symbol": "BNY",
+            "ex_day": "2023-04-13",
+            "rate": "0.0305",
+            "the_series_step": "1.002789",
+            "why": "listed under the symbol while another company used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is not one dividend at the key's own close (results/whose_dividends_match.json: confirmed; results/other_companys_dividends.json)"
+          }
+        },
+        {
+          "row": 107,
+          "values": {
+            "key": "BNY",
+            "symbol": "BNY",
+            "ex_day": "2024-11-15",
+            "rate": "0.051",
+            "the_series_step": "1.004910",
+            "why": "listed under the symbol while another company used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is not one dividend at the key's own close (results/whose_dividends_match.json: confirmed; results/other_companys_dividends.json)"
+          }
+        },
+        {
+          "row": 108,
+          "values": {
+            "key": "BNY",
+            "symbol": "BNY",
+            "ex_day": "2024-12-16",
+            "rate": "0.051",
+            "the_series_step": "1.004780",
+            "why": "listed under the symbol while another company used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is not one dividend at the key's own close (results/whose_dividends_match.json: confirmed; results/other_companys_dividends.json)"
+          }
+        },
+        {
+          "row": 131,
+          "values": {
+            "key": "COR",
+            "symbol": "COR",
+            "ex_day": "2018-03-28",
+            "rate": "0.98",
+            "the_series_step": "1.009801",
+            "why": "listed under the symbol while another company (CoreSite Realty) used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is one dividend at CoreSite's own close the day before. Tane 12 Dec 2026: 'hold the step to CoreSite's own close' (results/whose_dividends_match.json: confirmed; results/other_companys_dividends_by_ruling.json)"
+          }
+        },
+        {
+          "row": 138,
+          "values": {
+            "key": "COR",
+            "symbol": "COR",
+            "ex_day": "2019-12-30",
+            "rate": "1.22",
+            "the_series_step": "1.010936",
+            "why": "listed under the symbol while another company (CoreSite Realty) used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is one dividend at CoreSite's own close the day before. Tane 12 Dec 2026: 'hold the step to CoreSite's own close' (results/whose_dividends_match.json: confirmed; results/other_companys_dividends_by_ruling.json)"
+          }
+        },
+        {
+          "row": 142,
+          "values": {
+            "key": "COR",
+            "symbol": "COR",
+            "ex_day": "2020-12-30",
+            "rate": "1.23",
+            "the_series_step": "1.009931",
+            "why": "listed under the symbol while another company (CoreSite Realty) used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is one dividend at CoreSite's own close the day before. Tane 12 Dec 2026: 'hold the step to CoreSite's own close' (results/whose_dividends_match.json: confirmed; results/other_companys_dividends_by_ruling.json)"
+          }
+        },
+        {
+          "row": 150,
+          "values": {
+            "key": "DOC",
+            "symbol": "DOC",
+            "ex_day": "2016-10-04",
+            "rate": "0.225",
+            "the_series_step": "1.010839",
+            "why": "listed under the symbol while another company (Physicians Realty Trust) used the ticker; the own company lists no dividend that day under its earlier tickers, and the step is not one dividend at the key's own close. Confirmed BY Tane's ruling of 12 Dec 2026, not by the rule of the match, which read DOC 'between' (results/other_companys_dividends_by_ruling.json)"
+          }
+        },
+        {
+          "row": 169,
+          "values": {
+            "key": "DOC",
+            "symbol": "DOC",
+            "ex_day": "2021-07-01",
+            "rate": "0.23",
+            "the_series_step": "1.012808",
+            "why": "listed under the symbol while another company (Physicians Realty Trust) used the ticker; the own company lists no dividend that day under its earlier tickers, and the step is not one dividend at the key's own close. Confirmed BY Tane's ruling of 12 Dec 2026, not by the rule of the match, which read DOC 'between' (results/other_companys_dividends_by_ruling.json)"
+          }
+        },
+        {
+          "row": 185,
+          "values": {
+            "key": "CADE",
+            "symbol": "CADE",
+            "ex_day": "2019-05-30",
+            "rate": "0.175",
+            "the_series_step": "1.008767",
+            "why": "listed under the symbol while another company (Cadence Bancorporation, 0001614184) used the ticker: SEC's dated lists carry CADE under that number on 11 copies, 3 January to 1 November 2021, and under the member's (0001299939) from 1 December 2021; the own company lists no dividend that day under its earlier ticker BXS. Tane 12 Dec 2026: 'rule all 17 days the other company's, by SEC's dated lists' (results/cade_by_ruling.json; the other company's by the rule of 11 Dec too)"
+          }
+        }
+      ]
+    },
+    {
+      "table": "earlier_numbers.csv",
+      "rows": 24,
+      "drawn": 3,
+      "hash_of_its_lines": "63eaa867b8640b15e560a6474e80c3fe9399737a58919713ee39d70854ce4159",
+      "columns": [
+        "key",
+        "traded_as",
+        "first_day",
+        "last_day",
+        "cik",
+        "sec_name",
+        "its_last_periodic_report",
+        "how",
+        "name_searched",
+        "evidence"
+      ],
+      "sample": [
+        {
+          "row": 2,
+          "values": {
+            "key": "BLK",
+            "traded_as": "BLK",
+            "first_day": "2016-01-04",
+            "last_day": "2024-11-05",
+            "cik": "0001364742",
+            "sec_name": "BlackRock Finance, Inc.",
+            "its_last_periodic_report": "2024-08-06",
+            "how": "automatic",
+            "name_searched": "BlackRock, Inc. | BlackRock Funding, Inc. /DE",
+            "evidence": "SEC's dated ticker lists carry BLK as this number on 42 copies, 2021-01-03 to 2024-09-18. The only candidate whose own annual report states BLK: filed 2015-02-27 (0001193125-15-069955, body); filed 2024-02-23 (0000950170-24-019271, cover). Its annual and quarterly reports: 72, filed 2006-11-14 to 2024-08-06. Today's number 0002012383 first reported on 2024-11-06."
+          }
+        },
+        {
+          "row": 10,
+          "values": {
+            "key": "STE",
+            "traded_as": "STE",
+            "first_day": "2016-01-04",
+            "last_day": "2019-05-29",
+            "cik": "0001624899",
+            "sec_name": "STERIS Ltd",
+            "its_last_periodic_report": "2019-02-11",
+            "how": "read by the lead",
+            "name_searched": "STERIS plc | STERIS Ltd",
+            "evidence": "Rule 2, old company against successor. Two companies' annual reports state STE. 0000815065 (STERIS CORP) states it in the report filed 2015-05-27 (0000815065-15-000004); it filed its last annual or quarterly report on 2015-10-30 and none in the months without a report. 0001624899 (now STERIS Ltd; SEC former names 'New STERIS Ltd' to 2015-11-02 and 'STERIS plc' to 2019-04-08) filed 13 annual and quarterly reports from 2016-02-09 to 2019-02-11, every one of them in those months, and states STE in the first and the last annual report of the span (0001624899-16-000005; 0001624899-18-000003). So from 2016 to the day today's number 0001757898 first reported, the company under STE was 0001624899. Its first report is dated 2016-02-09, so the first two member months of 2016 still have none."
+          }
+        },
+        {
+          "row": 13,
+          "values": {
+            "key": "AVGO",
+            "traded_as": "AVGO",
+            "first_day": "2016-01-04",
+            "last_day": "2018-06-13",
+            "cik": "0001649338",
+            "sec_name": "Broadcom Pte. Ltd.",
+            "its_last_periodic_report": "2018-03-15",
+            "how": "automatic",
+            "name_searched": "Broadcom Inc. | Broadcom Ltd",
+            "evidence": "Found by name (exact). The only candidate whose own annual report states AVGO: filed 2016-12-23 (0001649338-16-000151, body); filed 2017-12-21 (0001649338-17-000158, body). Its annual and quarterly reports: 9, filed 2016-03-10 to 2018-03-15. Today's number 0001730168 first reported on 2018-06-14."
+          }
+        }
+      ]
+    },
+    {
+      "table": "extra_changes_2016_2021.csv",
+      "rows": 6,
+      "drawn": 1,
+      "hash_of_its_lines": "3cca5a432bf790080afacea05bd2b6e21a6e83e643416b33f88eff6de090a1c7",
+      "columns": [
+        "index",
+        "date",
+        "added",
+        "added_name",
+        "removed",
+        "removed_name",
+        "reason",
+        "evidence"
+      ],
+      "sample": [
+        {
+          "row": 3,
+          "values": {
+            "index": "sp400",
+            "date": "2018-10-01",
+            "added": "INGN",
+            "added_name": "Inogen",
+            "removed": "ROL",
+            "removed_name": "Rollins",
+            "reason": "Rollins moved up to the S&P 500 (replacing Andeavor); Inogen replaced it",
+            "evidence": "The S&P 400 log has no row for this. S&P Dow Jones Indices press release of 25 Sep 2018 (press.spglobal.com/2018-09-25-Rollins-Set-to-Join-S-P-500-Inogen-to-Join-S-P-MidCap-400-..., read 4 Dec 2026, saved in research/data/raw/spglobal_press/releases/): summary table, S&P MidCap 400, 1 October 2018, ADDED Inogen, DELETED Rollins. The S&P 500 log adds ROL the same day. The S&P 400 log only removes INGN (2019-09-18), so without this row Inogen read as a member from January 2016 and Rollins was missing. Found by the press-release check"
+          }
+        }
+      ]
+    },
+    {
+      "table": "identity_filed_prices.csv",
+      "rows": 20,
+      "drawn": 2,
+      "hash_of_its_lines": "2bf4f981e015d1d87a5b92a0eec771f4e142e1558598503f6309bf150f157b38",
+      "columns": [
+        "key",
+        "kind",
+        "first_day",
+        "last_day",
+        "low",
+        "high",
+        "close",
+        "form",
+        "filed",
+        "accession",
+        "what_the_filing_says"
+      ],
+      "sample": [
+        {
+          "row": 9,
+          "values": {
+            "key": "ISCA",
+            "kind": "quarter",
+            "first_day": "2017-12-01",
+            "last_day": "2018-02-28",
+            "low": "38.55",
+            "high": "47.45",
+            "close": "",
+            "form": "10-K",
+            "filed": "2019-01-25",
+            "accession": "0000051548-19-000005",
+            "what_the_filing_says": "'Fiscal 2018 First Quarter $ 47.45 $ 38.55'"
+          }
+        },
+        {
+          "row": 18,
+          "values": {
+            "key": "ISCA",
+            "kind": "close",
+            "first_day": "2019-05-20",
+            "last_day": "2019-05-20",
+            "low": "",
+            "high": "",
+            "close": "43.96",
+            "form": "DEFM14A",
+            "filed": "2019-09-17",
+            "accession": "0001140361-19-016819",
+            "what_the_filing_says": "'the closing price of $43.96 per share of the Company's Class A Common Stock as of May 20, 2019'"
+          }
+        }
+      ]
+    },
+    {
+      "table": "identity_same_shares.csv",
+      "rows": 3,
+      "drawn": 1,
+      "hash_of_its_lines": "6ade3175c81043656e08ff9847dfe5f0721501713e00d77ab1a2d645ed8677b6",
+      "columns": [
+        "key",
+        "earlier_cik",
+        "new_cik",
+        "form",
+        "filed",
+        "accession",
+        "what_the_filing_shows"
+      ],
+      "sample": [
+        {
+          "row": 3,
+          "values": {
+            "key": "RCM",
+            "earlier_cik": "0001472595",
+            "new_cik": "0001910851",
+            "form": "8-K12B",
+            "filed": "2022-06-21",
+            "accession": "0001193125-22-177741",
+            "what_the_filing_shows": "One share for one: 'each issued and outstanding share of Old R1 RCM Common Stock as of immediately prior to the Holding Company Reorganization was converted into one share of Company Common Stock.' (Its filings are NOT carried on, carried_on.csv: that is the accounting-acquirer test, another question.)"
+          }
+        }
+      ]
+    },
+    {
+      "table": "new_members.csv",
+      "rows": 264,
+      "drawn": 27,
+      "hash_of_its_lines": "3626089b86117ed4fa4bf747fbc39f469a42e38f4289673a1c7eebd1d55342e2",
+      "columns": [
+        "key",
+        "ticker",
+        "cik",
+        "status",
+        "log_name",
+        "sec_name",
+        "removed",
+        "name_match",
+        "evidence"
+      ],
+      "sample": [
+        {
+          "row": 3,
+          "values": {
+            "key": "AGN",
+            "ticker": "AGN",
+            "cik": "0001578845",
+            "status": "matched",
+            "log_name": "Allergan",
+            "sec_name": "Allergan plc",
+            "removed": "2020-05-12",
+            "name_match": "exact",
+            "evidence": "22 annual or quarterly reports filed in its membership years; 2 company(ies) of that name in SEC's list; the only one filing reports both when its membership began and when it ended"
+          }
+        },
+        {
+          "row": 5,
+          "values": {
+            "key": "AIV",
+            "ticker": "AIV",
+            "cik": "0000922864",
+            "status": "matched",
+            "log_name": "Aimco",
+            "sec_name": "APARTMENT INVESTMENT & MANAGEMENT CO",
+            "removed": "2020-12-21",
+            "name_match": "exact",
+            "evidence": "settled by rule 2 old company against successor (automatic): The only candidate whose own annual report states AIV: filed 2015-02-27 (0000922864-15-000011, body); filed 2021-03-12 (0001564590-21-012671, cover). 1 other candidate(s) with annual reports in those years do not state it."
+          }
+        },
+        {
+          "row": 12,
+          "values": {
+            "key": "APC",
+            "ticker": "APC",
+            "cik": "0000773910",
+            "status": "matched",
+            "log_name": "Anadarko Petroleum",
+            "sec_name": "ANADARKO PETROLEUM CORP",
+            "removed": "2019-08-09",
+            "name_match": "exact",
+            "evidence": "19 annual or quarterly reports filed in its membership years; 1 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 21,
+          "values": {
+            "key": "AVP",
+            "ticker": "AVP",
+            "cik": "0000008868",
+            "status": "matched",
+            "log_name": "Avon Products",
+            "sec_name": "AVON PRODUCTS INC",
+            "removed": "2018-03-19",
+            "name_match": "exact",
+            "evidence": "14 annual or quarterly reports filed in its membership years; 1 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 34,
+          "values": {
+            "key": "BXLT",
+            "ticker": "BXLT",
+            "cik": "0001620546",
+            "status": "matched",
+            "log_name": "Baxalta",
+            "sec_name": "Baxalta Inc",
+            "removed": "2016-06-03",
+            "name_match": "exact",
+            "evidence": "4 annual or quarterly reports filed in its membership years; 1 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 35,
+          "values": {
+            "key": "CA",
+            "ticker": "CA",
+            "cik": "0000356028",
+            "status": "matched",
+            "log_name": "CA Technologies",
+            "sec_name": "CA, INC.",
+            "removed": "2018-11-06",
+            "name_match": "",
+            "evidence": "settled by rule hard-to-match name: the same evidence (automatic): The only candidate whose own annual report states CA: filed 2015-05-08 (0000356028-15-000076, body); filed 2018-05-09 (0000356028-18-000064, body). 1 other candidate(s) with annual reports in those years do not state it."
+          }
+        },
+        {
+          "row": 45,
+          "values": {
+            "key": "CHFC",
+            "ticker": "TCF",
+            "cik": "0000019612",
+            "status": "matched",
+            "log_name": "Chemical Financial (later TCF Financial Corporation) / TCF Financial Corporation",
+            "sec_name": "TCF FINANCIAL CORP",
+            "removed": "2021-06-09",
+            "name_match": "exact",
+            "evidence": "settled by rule 3 shared number, one company (read by the lead): 0000019612 states CHFC in its reports filed 2016-02-26 and 2019-02-28 and TCF on its covers from 2020: one company, Chemical Financial, renamed TCF Financial in August 2019. See TCF."
+          }
+        },
+        {
+          "row": 50,
+          "values": {
+            "key": "CLGX",
+            "ticker": "CLGX",
+            "cik": "0000036047",
+            "status": "matched",
+            "log_name": "CoreLogic",
+            "sec_name": "CORELOGIC, INC.",
+            "removed": "2021-06-09",
+            "name_match": "exact",
+            "evidence": "26 annual or quarterly reports filed in its membership years; 1 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 51,
+          "values": {
+            "key": "CLI",
+            "ticker": "CLI",
+            "cik": "0000924901",
+            "status": "matched",
+            "log_name": "Mack-Cali Realty",
+            "sec_name": "Veris Residential, Inc.",
+            "removed": "2020-09-21",
+            "name_match": "exact",
+            "evidence": "settled by rule 1 parent against subsidiary (read by the lead): One combined annual report for both (filed 2020-02-26, 0001562762-20-000075). Its cover lists 'Mack-Cali Realty Corporation Common Stock ... CLI New York Stock Exchange' and, for Mack-Cali Realty, L.P., 'None'. 0000924901 is the corporation (SEC former name MACK CALI REALTY CORP)."
+          }
+        },
+        {
+          "row": 65,
+          "values": {
+            "key": "CXO",
+            "ticker": "CXO",
+            "cik": "0001358071",
+            "status": "matched",
+            "log_name": "Concho Resources",
+            "sec_name": "CONCHO RESOURCES INC",
+            "removed": "2021-01-21",
+            "name_match": "exact",
+            "evidence": "24 annual or quarterly reports filed in its membership years; 2 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 81,
+          "values": {
+            "key": "DNR",
+            "ticker": "DNR",
+            "cik": "0000945764",
+            "status": "matched",
+            "log_name": "Denbury Resources",
+            "sec_name": "DENBURY INC",
+            "removed": "2017-03-20",
+            "name_match": "exact",
+            "evidence": "10 annual or quarterly reports filed in its membership years; 1 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 109,
+          "values": {
+            "key": "GDOT",
+            "ticker": "GDOT",
+            "cik": "0001386278",
+            "status": "matched",
+            "log_name": "Green Dot / Green Dot Corp",
+            "sec_name": "GREEN DOT CORP",
+            "removed": "2020-01-31",
+            "name_match": "exact",
+            "evidence": "10 annual or quarterly reports filed in its membership years; 1 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 112,
+          "values": {
+            "key": "GGP",
+            "ticker": "GGP",
+            "cik": "0001496048",
+            "status": "matched",
+            "log_name": "GGP Inc. / General Growth Properties",
+            "sec_name": "Brookfield Property REIT Inc.",
+            "removed": "2018-08-28",
+            "name_match": "exact",
+            "evidence": "16 annual or quarterly reports filed in its membership years; 3 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 118,
+          "values": {
+            "key": "GWR",
+            "ticker": "GWR",
+            "cik": "0001012620",
+            "status": "matched",
+            "log_name": "Genesee & Wyoming",
+            "sec_name": "GENESEE & WYOMING INC",
+            "removed": "2019-12-26",
+            "name_match": "exact",
+            "evidence": "20 annual or quarterly reports filed in its membership years; 1 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 138,
+          "values": {
+            "key": "KN",
+            "ticker": "KN",
+            "cik": "0001587523",
+            "status": "matched",
+            "log_name": "Knowles Corporation",
+            "sec_name": "Knowles Corp",
+            "removed": "2018-05-02",
+            "name_match": "exact",
+            "evidence": "15 annual or quarterly reports filed in its membership years; 1 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 163,
+          "values": {
+            "key": "NBL",
+            "ticker": "NBL",
+            "cik": "0000072207",
+            "status": "matched",
+            "log_name": "Noble Energy",
+            "sec_name": "NOBLE ENERGY INC",
+            "removed": "2020-10-12",
+            "name_match": "exact",
+            "evidence": "23 annual or quarterly reports filed in its membership years; 1 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 188,
+          "values": {
+            "key": "PTEN",
+            "ticker": "PTEN",
+            "cik": "0000889900",
+            "status": "matched",
+            "log_name": "Patterson-UTI Energy",
+            "sec_name": "PATTERSON UTI ENERGY INC",
+            "removed": "2020-05-26",
+            "name_match": "exact",
+            "evidence": "23 annual or quarterly reports filed in its membership years; 1 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 203,
+          "values": {
+            "key": "SCG",
+            "ticker": "SCG",
+            "cik": "0000754737",
+            "status": "matched",
+            "log_name": "SCANA",
+            "sec_name": "SCANA CORP",
+            "removed": "2019-01-02",
+            "name_match": "exact",
+            "evidence": "17 annual or quarterly reports filed in its membership years; 2 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 205,
+          "values": {
+            "key": "SE",
+            "ticker": "SE",
+            "cik": "0001373835",
+            "status": "matched",
+            "log_name": "Spectra Energy",
+            "sec_name": "Spectra Energy Corp.",
+            "removed": "2017-02-28",
+            "name_match": "exact",
+            "evidence": "9 annual or quarterly reports filed in its membership years; 1 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 206,
+          "values": {
+            "key": "SFG",
+            "ticker": "SFG",
+            "cik": "0001079577",
+            "status": "matched",
+            "log_name": "StanCorp Financial",
+            "sec_name": "STANCORP FINANCIAL GROUP INC",
+            "removed": "2016-03-08",
+            "name_match": "loose",
+            "evidence": "5 annual or quarterly reports filed in its membership years; 1 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 210,
+          "values": {
+            "key": "SLH",
+            "ticker": "SLH",
+            "cik": "0001324245",
+            "status": "matched",
+            "log_name": "Solera Holdings",
+            "sec_name": "SOLERA HOLDINGS, INC",
+            "removed": "2016-03-04",
+            "name_match": "exact",
+            "evidence": "5 annual or quarterly reports filed in its membership years; 1 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 227,
+          "values": {
+            "key": "TFCFA",
+            "ticker": "TFCFA",
+            "cik": "0001308161",
+            "status": "matched",
+            "log_name": "21st Century Fox",
+            "sec_name": "TWENTY-FIRST CENTURY FOX, INC.",
+            "removed": "2019-03-20",
+            "name_match": "",
+            "evidence": "settled by rule 3 shared number, one company (read by the lead): The class A share of the same company (FOXA until 19 March 2019). See TFCF."
+          }
+        },
+        {
+          "row": 232,
+          "values": {
+            "key": "TUP",
+            "ticker": "TUP",
+            "cik": "0001008654",
+            "status": "matched",
+            "log_name": "Tupperware Brands Corp",
+            "sec_name": "TUPPERWARE BRANDS CORP",
+            "removed": "2019-09-23",
+            "name_match": "exact",
+            "evidence": "20 annual or quarterly reports filed in its membership years; 1 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 233,
+          "values": {
+            "key": "TW",
+            "ticker": "TW",
+            "cik": "0001470215",
+            "status": "matched",
+            "log_name": "Towers Watson",
+            "sec_name": "Towers Watson & Co.",
+            "removed": "2016-01-05",
+            "name_match": "exact",
+            "evidence": "4 annual or quarterly reports filed in its membership years; 1 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 242,
+          "values": {
+            "key": "VAR",
+            "ticker": "VAR",
+            "cik": "0000203527",
+            "status": "matched",
+            "log_name": "Varian Medical Systems",
+            "sec_name": "VARIAN MEDICAL SYSTEMS INC",
+            "removed": "2021-04-20",
+            "name_match": "exact",
+            "evidence": "25 annual or quarterly reports filed in its membership years; 1 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 250,
+          "values": {
+            "key": "WDR",
+            "ticker": "WDR",
+            "cik": "0001052100",
+            "status": "matched",
+            "log_name": "Waddell & Reed",
+            "sec_name": "WADDELL & REED FINANCIAL INC",
+            "removed": "2017-04-28",
+            "name_match": "loose",
+            "evidence": "11 annual or quarterly reports filed in its membership years; 3 company(ies) of that name in SEC's list"
+          }
+        },
+        {
+          "row": 254,
+          "values": {
+            "key": "WNR",
+            "ticker": "WNR",
+            "cik": "0001339048",
+            "status": "matched",
+            "log_name": "Western Refining",
+            "sec_name": "Western Refining, Inc.",
+            "removed": "2017-06-02",
+            "name_match": "exact",
+            "evidence": "10 annual or quarterly reports filed in its membership years; 3 company(ies) of that name in SEC's list"
+          }
+        }
+      ]
+    },
+    {
+      "table": "no_return_months.csv",
+      "rows": 2,
+      "drawn": 1,
+      "hash_of_its_lines": "cb16fd1ad5a1a9f5cab19c65e15a51407fc16fe559bc86813362c0b530da554d",
+      "columns": [
+        "key",
+        "index",
+        "month",
+        "ruled_by",
+        "reason"
+      ],
+      "sample": [
+        {
+          "row": 2,
+          "values": {
+            "key": "ARNC",
+            "index": "sp500",
+            "month": "2020-04",
+            "ruled_by": "Tane, 7 Dec 2026",
+            "reason": "The same case as AA in November 2016 (his words: 'no return, the same as AA in November 2016'). The lab's membership table has ARNC (Arconic Inc., SEC company number 0000004281) as a member of the S&P 500 in the month of April 2020, dated 31 March and entered on 1 April 2020. On that day Arconic Inc. handed out Arconic Corporation (its current report 0001104659-20-043824: 'received one share of Arconic Corporation common stock for every four shares of the Company's common stock held as of the Record Date') and traded on as Howmet Aerospace under HWM; the bars under ARNC from that day are not shown to be the member's (split_list_fixes.csv: no return across). No bar of the member's own exists under this key at the entry day, so the name-month has no return. It is counted as missing."
+          }
+        }
+      ]
+    },
+    {
+      "table": "predecessors.csv",
+      "rows": 11,
+      "drawn": 2,
+      "hash_of_its_lines": "94ac8df57c27683d737751d0e515fedd6f6ed46a1d51f51ff1454692d29cea52",
+      "columns": [
+        "key",
+        "traded_as",
+        "first_day",
+        "last_day",
+        "cik",
+        "sec_name",
+        "its_last_periodic_report",
+        "how",
+        "name_searched",
+        "evidence"
+      ],
+      "sample": [
+        {
+          "row": 10,
+          "values": {
+            "key": "DD",
+            "traded_as": "DD",
+            "first_day": "2016-01-04",
+            "last_day": "2017-08-31",
+            "cik": "0000030554",
+            "sec_name": "EIDP, Inc.",
+            "its_last_periodic_report": "2026-11-12",
+            "how": "automatic",
+            "name_searched": "DUPONT E I DE NEMOURS & CO | E I DUPONT DENEMOURS & CO | E I DUPONT DENEMOURS & COMPANY/132-129/ | EI DU PONT DE NEMOURS & CO",
+            "evidence": "The only candidate whose own annual report states DD: filed 2015-02-05 (0000030554-15-000004, body); filed 2017-02-02 (0000030554-17-000004, body)."
+          }
+        },
+        {
+          "row": 11,
+          "values": {
+            "key": "PRG",
+            "traded_as": "AAN",
+            "first_day": "2016-01-04",
+            "last_day": "2020-10-16",
+            "cik": "0000706688",
+            "sec_name": "AARON'S INC",
+            "its_last_periodic_report": "2020-07-29",
+            "how": "automatic",
+            "name_searched": "Aaron's, Inc. | Aaron's Inc",
+            "evidence": "The only candidate whose own annual report states AAN: filed 2015-03-02 (0000706688-15-000089, body); filed 2020-02-20 (0000706688-20-000012, cover)."
+          }
+        }
+      ]
+    },
+    {
+      "table": "price_pieces.csv",
+      "rows": 47,
+      "drawn": 5,
+      "hash_of_its_lines": "5d8ef08d534cc6f1d0e1f49b2f00b2ca33964722e6a8df55cd7e070bc1c13a78",
+      "columns": [
+        "key",
+        "piece",
+        "not_before",
+        "not_after",
+        "bars_are",
+        "meets_next",
+        "link",
+        "evidence"
+      ],
+      "sample": [
+        {
+          "row": 16,
+          "values": {
+            "key": "APTV",
+            "piece": "first",
+            "not_before": "2017-11-17",
+            "not_after": "",
+            "bars_are": "Delphi Automotive then Aptiv",
+            "meets_next": "",
+            "link": "",
+            "evidence": "The first pull's file, unchanged."
+          }
+        },
+        {
+          "row": 25,
+          "values": {
+            "key": "XL",
+            "piece": "earlier",
+            "not_before": "",
+            "not_after": "2016-07-22",
+            "bars_are": "XL Group plc under XL",
+            "meets_next": "ticker change",
+            "link": "shown by a filing",
+            "evidence": "RULED 4 Dec 2026 under Tane's rule on joins: ONE SHARE FOR ONE, shown by the company's own filing, so a return crosses. Its current report (8-K12B) filed 2016-07-25 (0000875159-16-000163): XL-Bermuda 'issued XL-Bermuda common shares to former holders of XL-Ireland ordinary shares ... on a one-for-one basis', and they 'will begin trading on the NYSE under the symbol XL, the same symbol under which the XL-Ireland ordinary shares previously traded, at the opening of the NYSE on July 25, 2016'.Asked as XL as of June and July 2016. Traded bars 2016-01-04 to 2016-07-22. The first pull's XL file starts 2016-07-25, the next trading day; no shared day. Same SEC company number on both sides (0000875159; SEC former name 'XL GROUP PLC' to 2016-07-13)."
+          }
+        },
+        {
+          "row": 27,
+          "values": {
+            "key": "DHC",
+            "piece": "earlier",
+            "not_before": "",
+            "not_after": "2016-06-30",
+            "bars_are": "Senior Housing Properties Trust under SNH",
+            "meets_next": "ticker change",
+            "link": "shown by a filing",
+            "evidence": "RULED 4 Dec 2026 under Tane's rule on joins: THE SAME SHARES, shown by the company's own filing, so a return crosses. Its current report filed 2016-06-20 (0001104659-16-128207), Item 3.01: the common shares move their listing to NASDAQ, 'are expected to begin trading on the NASDAQ at the commencement of trading on July 1, 2016', and 'will continue to trade under the symbol SNH'. Nothing is exchanged or handed out. This is also why Alpaca's two answers break on 1 July 2016: the listing moved from one exchange to another.Asked as SNH. Traded bars 2016-01-04 to 2016-06-30. The first pull's DHC file starts 2016-07-01, the next trading day; no shared day. Same SEC company number on both sides (0001075415). Why Alpaca's two answers break on 1 July 2016 is not known."
+          }
+        },
+        {
+          "row": 34,
+          "values": {
+            "key": "UAA",
+            "piece": "first",
+            "not_before": "2016-04-08",
+            "not_after": "",
+            "bars_are": "Under Armour class A under UAA",
+            "meets_next": "",
+            "link": "",
+            "evidence": "The first pull's file, unchanged."
+          }
+        },
+        {
+          "row": 45,
+          "values": {
+            "key": "AZPN",
+            "piece": "first",
+            "not_before": "2022-05-17",
+            "not_after": "",
+            "bars_are": "the new Aspen Technology's shares (company number 0001897982)",
+            "meets_next": "",
+            "link": "",
+            "evidence": "The same file from 17 May 2022, the first day of the new shares. A separate stretch of this name's life."
+          }
+        }
+      ]
+    },
+    {
+      "table": "price_requests_earlier.csv",
+      "rows": 26,
+      "drawn": 3,
+      "hash_of_its_lines": "a24745e9e1e3dde1deb390daf8f845e98969ba75a02de6efbd9070228de40a73",
+      "columns": [
+        "key",
+        "ask_symbol",
+        "asof_1",
+        "asof_2",
+        "months_missing",
+        "company_number_in_those_years",
+        "evidence"
+      ],
+      "sample": [
+        {
+          "row": 19,
+          "values": {
+            "key": "Q",
+            "ask_symbol": "Q",
+            "asof_1": "2017-10-31",
+            "asof_2": "2017-10-01",
+            "months_missing": "2017-09 to 2017-11 (3)",
+            "company_number_in_those_years": "DIFFERENT: today's number 0002058873 (Qnity Electronics) was registered in 2025. In those months the member was Quintiles IMS Holdings (IQVIA today; the lab already holds IQV's series); its number is still to be found by name",
+            "evidence": "S&P's release of 24 Aug 2017 names 'Quintiles IMS Holdings Inc. (NYSE: Q)'. The S&P 500 log adds Q on 2017-08-29 and on 2017-11-15 removes Q and adds IQV ('QuintilesIMS changed its name to IQVIA and ticker symbol'). Alpaca's bars for today's Q start 2025-11-03."
+          }
+        },
+        {
+          "row": 20,
+          "values": {
+            "key": "VAL",
+            "ask_symbol": "ESV",
+            "asof_1": "2019-07-16",
+            "asof_2": "2019-06-16",
+            "months_missing": "2016-04 to 2019-07 (40)",
+            "company_number_in_those_years": "same (0000314808)",
+            "evidence": "The ruling on VAL (series_rulings.csv). SEC former names of this number: 'Ensco plc' to 2019-03-29, 'Ensco Rowan plc' to 2019-08-01. S&P's release of 24 Mar 2016 names 'Ensco plc (NYSE: ESV)'. The S&P 400 log adds ESV on 2016-03-30."
+          }
+        },
+        {
+          "row": 22,
+          "values": {
+            "key": "TCF",
+            "ask_symbol": "TCF",
+            "asof_1": "2019-07-17",
+            "asof_2": "2019-06-17",
+            "months_missing": "2016-01 to 2019-07 (43): the file now holds the wrong company's bars",
+            "company_number_in_those_years": "same (0000814184)",
+            "evidence": "The re-keying of TCF and CHFC (aliases_2016_2021.csv). The first pull asked for TCF as of May 2021 and got Chemical Financial's history; this key is now the old TCF Financial, which left the index on 2019-08-01. Its own annual reports filed 2018-02-23 and 2019-02-26 give its symbol as TCF ('TCB' before 2018)."
+          }
+        }
+      ]
+    },
+    {
+      "table": "series_rulings.csv",
+      "rows": 20,
+      "drawn": 2,
+      "hash_of_its_lines": "f9d9cc76cddbf9c13aa20ffdfbedfa9cd45bc7d67c5ed56dc298e00f83c317db",
+      "columns": [
+        "key",
+        "ruling",
+        "not_before",
+        "not_after",
+        "reason",
+        "evidence"
+      ],
+      "sample": [
+        {
+          "row": 9,
+          "values": {
+            "key": "HR@2022-07-21",
+            "ruling": "end",
+            "not_before": "",
+            "not_after": "2022-07-20",
+            "reason": "The ticker passed to another company. This key is the old Healthcare Realty Trust, a member of the S&P 400 from April 2016 to July 2022. Its last trading day is 20 July 2022: the exchange's delisting notice is dated the next day. From 21 July 2022 the ticker HR is the company that took it over and its name (Healthcare Trust of America until then; the key HR), so the bars from that day are not this company's. There is no gap in the bars; only the filings and the other file show the change. Ruled by Tane on 4 Dec 2026, like PAY.",
+            "evidence": "SEC filing index 0000899749 (now 'HRTI, LLC', former name 'HEALTHCARE REALTY TRUST INC' to 2022-07-20): Form 25-NSE dated 2022-07-21 (0000876661-22-000574), Form 15-12G dated 2022-08-01, last quarterly report filed 2022-05-05. SEC filing index 0001360604 (today's 'Healthcare Realty Trust Inc'): former name 'HEALTHCARE TRUST OF AMERICA, INC.' to 2022-07-21. SEC's dated ticker lists carry HR as 0000899749 to the list of 2022-08-01 and as 0001360604 from the list of 2022-10-03. This key's file (asked as HR as of 2022-06-23) and the key HR's file hold the same bars on all 1,095 shared days from 2022-07-21 and differ on all 1,648 shared days to 2022-07-20 (results/scan_series.json). The S&P 400 log's row of 2022-07-21: 'Healthcare Trust of America acquired Healthcare Realty Trust'."
+          }
+        },
+        {
+          "row": 12,
+          "values": {
+            "key": "SW",
+            "ruling": "cut before",
+            "not_before": "2024-07-08",
+            "not_after": "",
+            "reason": "The bars before 8 July 2024 are another company's: WestRock's. This key's file and the WRK file hold the same bar on every one of their 2,743 days. This key is Smurfit Westrock plc, a member of the S&P 500 from August 2024. Tane, 7 Dec 2026: 'CR and SW: cut, as the rule says.' The identity rule flags every bar before 1 March 2024; SEC listed this company's number from April 2024, three months before its shares traded, so the list's date does not give the day. SAID PLAINLY: no sentence read says in so many words that SW first traded on 8 July 2024. It is the first trading day after WestRock's shares were suspended, by WestRock's own filing.",
+            "evidence": "WestRock (0001732845), current report filed 2024-07-09 (0000950142-24-001867): 'On July 5, 2024, WestRock notified the New York Stock Exchange (\"NYSE\") that the Merger had been consummated and requested that the NYSE suspend trading of WestRock Common Stock on the NYSE prior to the opening of trading on July 8, 2024.' The same report: each WestRock share 'was cancelled and automatically converted into the right to receive, without interest, $5.00 in cash ... and one validly issued, fully paid and non-assessable ordinary share of Smurfit WestRock'. Smurfit Westrock (0002005951), current report filed 2024-07-08 (0001104659-24-078355), cover: 'Ordinary shares, par value $0.001 per share / SW / New York Stock Exchange'."
+          }
+        }
+      ]
+    },
+    {
+      "table": "settled_names.csv",
+      "rows": 23,
+      "drawn": 3,
+      "hash_of_its_lines": "b829f18d2eadb2066b5be556d43c2825d4d5cbd718cc2e92f1c6f585ea357df3",
+      "columns": [
+        "key",
+        "cik",
+        "sec_name",
+        "rule",
+        "how",
+        "candidate_found_by",
+        "was",
+        "evidence"
+      ],
+      "sample": [
+        {
+          "row": 12,
+          "values": {
+            "key": "CZR@2020-07-24",
+            "cik": "0000858339",
+            "sec_name": "CAESARS HOLDINGS, INC.",
+            "rule": "2 old company against successor",
+            "how": "automatic",
+            "candidate_found_by": "name match",
+            "was": "ambiguous",
+            "evidence": "The only candidate whose own annual report states CZR: filed 2018-03-08 (0000858339-18-000052, body); filed 2019-02-22 (0000858339-19-000015, body); filed 2020-02-25 (0000858339-20-000023, cover). 1 other candidate(s) with annual reports in those years do not state it."
+          }
+        },
+        {
+          "row": 16,
+          "values": {
+            "key": "FTR",
+            "cik": "0000020520",
+            "sec_name": "Frontier Communications Parent, Inc.",
+            "rule": "3 shared number, one company",
+            "how": "automatic",
+            "candidate_found_by": "name match",
+            "was": "shared number",
+            "evidence": "The only candidate whose own annual report states FTR: filed 2015-02-25 (0000020520-15-000011, body); filed 2018-03-01 (0000020520-18-000007, body)."
+          }
+        },
+        {
+          "row": 20,
+          "values": {
+            "key": "TFCF",
+            "cik": "0001308161",
+            "sec_name": "TWENTY-FIRST CENTURY FOX, INC.",
+            "rule": "3 shared number, one company",
+            "how": "read by the lead",
+            "candidate_found_by": "S&P release table name 'Twenty-First Century Fox'",
+            "was": "unmatched",
+            "evidence": "Twenty-First Century Fox, Inc. Its reports filed 2015-08-13 and 2018-08-13 say its two share classes trade 'under the symbols \"FOXA\" and \"FOX\"'. TFCF is the class B share (FOX until 19 March 2019). Found by the name in S&P's release table ('Twenty-First Century Fox'), not by the log's '21st Century Fox'."
+          }
+        }
+      ]
+    },
+    {
+      "table": "share_class_rulings.csv",
+      "rows": 106,
+      "drawn": 11,
+      "hash_of_its_lines": "d477a25221762ddaf4c6af73cb2495512350fcb4faa8e77b655d20d1bb0aca95",
+      "columns": [
+        "key",
+        "cik",
+        "ruling",
+        "name_months_without_a_count",
+        "report_read",
+        "classes_on_its_cover",
+        "evidence"
+      ],
+      "sample": [
+        {
+          "row": 10,
+          "values": {
+            "key": "BKR",
+            "cik": "0001701605",
+            "ruling": "not a class matter: not settled",
+            "name_months_without_a_count": "61",
+            "report_read": "10-Q 2026-10-28 0001701605-26-000035",
+            "classes_on_its_cover": "None 993,078,473",
+            "evidence": "one count on the cover"
+          }
+        },
+        {
+          "row": 12,
+          "values": {
+            "key": "BSY",
+            "cik": "0001031308",
+            "ruling": "add the classes up",
+            "name_months_without_a_count": "14",
+            "report_read": "10-Q 2026-11-05 0001031308-26-000034",
+            "classes_on_its_cover": "CommonClassAMember 11,515,127; CommonClassBMember 290,923,096",
+            "evidence": "sum over its average count 0.9741 on its newest report"
+          }
+        },
+        {
+          "row": 14,
+          "values": {
+            "key": "CHWY",
+            "cik": "0001766502",
+            "ruling": "add the classes up",
+            "name_months_without_a_count": "25",
+            "report_read": "10-Q 2026-09-09 0001628280-26-061018",
+            "classes_on_its_cover": "CommonClassAMember 225,449,020; CommonClassBMember 176,478,229",
+            "evidence": "sum over its average count 0.989 on its newest report"
+          }
+        },
+        {
+          "row": 24,
+          "values": {
+            "key": "DDS",
+            "cik": "0000028917",
+            "ruling": "add the classes up",
+            "name_months_without_a_count": "40",
+            "report_read": "10-Q 2026-09-04 0000028917-26-000027",
+            "classes_on_its_cover": "CommonClassAMember 11,859,528; CommonClassBMember 3,759,923",
+            "evidence": "sum over its average count 1.0 on its newest report"
+          }
+        },
+        {
+          "row": 46,
+          "values": {
+            "key": "HLI",
+            "cik": "0001302215",
+            "ruling": "add the classes up",
+            "name_months_without_a_count": "36",
+            "report_read": "10-Q 2026-10-30 0001302215-26-000074",
+            "classes_on_its_cover": "CommonClassAMember 53,974,184; CommonClassBMember 15,442,114",
+            "evidence": "sum over its average count 1.0423 on its newest report"
+          }
+        },
+        {
+          "row": 59,
+          "values": {
+            "key": "MKC",
+            "cik": "0000063754",
+            "ruling": "add the classes up",
+            "name_months_without_a_count": "132",
+            "report_read": "10-Q 2026-10-01 0000063754-26-000329",
+            "classes_on_its_cover": "CommonStockMember 14,522,864; NonvotingCommonStockMember 254,541,615",
+            "evidence": "sum over its average count 0.9991 on its newest report"
+          }
+        },
+        {
+          "row": 60,
+          "values": {
+            "key": "MSM",
+            "cik": "0001003078",
+            "ruling": "not a class matter: not settled",
+            "name_months_without_a_count": "94",
+            "report_read": "10-Q 2026-07-01 0001003078-26-000080",
+            "classes_on_its_cover": "None 55,846,298",
+            "evidence": "one count on the cover"
+          }
+        },
+        {
+          "row": 64,
+          "values": {
+            "key": "NWS",
+            "cik": "0001564708",
+            "ruling": "add the classes up",
+            "name_months_without_a_count": "132",
+            "report_read": "10-Q 2026-11-05 0001564708-26-000250",
+            "classes_on_its_cover": "CommonClassAMember 358,254,762; CommonClassBMember 178,920,372",
+            "evidence": "sum over its average count 0.9929 on its newest report"
+          }
+        },
+        {
+          "row": 69,
+          "values": {
+            "key": "PBF",
+            "cik": "0001534504",
+            "ruling": "add the classes up",
+            "name_months_without_a_count": "89",
+            "report_read": "10-Q 2026-10-29 0001534504-26-000041",
+            "classes_on_its_cover": "CommonClassAMember 121,325,133; CommonClassBMember 7",
+            "evidence": "sum over its average count 1.0099 on its newest report"
+          }
+        },
+        {
+          "row": 94,
+          "values": {
+            "key": "UHS",
+            "cik": "0000352915",
+            "ruling": "add the classes up",
+            "name_months_without_a_count": "132",
+            "report_read": "10-Q 2026-11-06 0001193125-26-451866",
+            "classes_on_its_cover": "CommonClassAMember 6,574,600; CommonClassBMember 50,403,612; CommonClassCMember 661,688; CommonClassDMember 12,217",
+            "evidence": "sum over its average count 0.9806 on its newest report"
+          }
+        },
+        {
+          "row": 98,
+          "values": {
+            "key": "VICR",
+            "cik": "0000751978",
+            "ruling": "add the classes up",
+            "name_months_without_a_count": "31",
+            "report_read": "10-Q 2026-10-26 0001193125-26-431231",
+            "classes_on_its_cover": "CommonStockMember 34,430,882; CommonClassBMember 11,717,718",
+            "evidence": "sum over its average count 1.0004 on its newest report"
+          }
+        }
+      ]
+    },
+    {
+      "table": "spin_off_symbol_companies.csv",
+      "rows": 14,
+      "drawn": 2,
+      "hash_of_its_lines": "1fc2c9e48f827c1bc1dba9b394dbca043967aca4943791fba0ddaa6d4042bf94",
+      "columns": [
+        "key",
+        "day",
+        "handed_out",
+        "read_as",
+        "cik",
+        "name_on_secs_list",
+        "parent_accession",
+        "says"
+      ],
+      "sample": [
+        {
+          "row": 4,
+          "values": {
+            "key": "HSIC",
+            "day": "2019-02-08",
+            "handed_out": "Covetrus",
+            "read_as": "the company handed out",
+            "cik": "0001752836",
+            "name_on_secs_list": "COVETRUS, INC.",
+            "parent_accession": "0001193125-19-032454",
+            "says": "Following the Separation and the Merger, Covetrus was an independent, publicly traded company on the Nasdaq Global Select Market"
+          }
+        },
+        {
+          "row": 11,
+          "values": {
+            "key": "FMC",
+            "day": "2019-03-04",
+            "handed_out": "Livent Corporation",
+            "read_as": "the company handed out",
+            "cik": "0001742924",
+            "name_on_secs_list": "LIVENT CORP.",
+            "parent_accession": "0000037785-19-000033",
+            "says": "of its interest in Livent Corporation"
+          }
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms.csv",
+      "rows": 17,
+      "drawn": 2,
+      "hash_of_its_lines": "36dff14d178e1e4a3af766ac096983c2f05a0de18c6568465ce8d4fd9544a45a",
+      "columns": [
+        "key",
+        "day",
+        "new_company",
+        "new_symbol",
+        "rate",
+        "rate_per_share_after_the_day",
+        "rate_accession",
+        "says_rate",
+        "symbol_accession",
+        "says_symbol"
+      ],
+      "sample": [
+        {
+          "row": 3,
+          "values": {
+            "key": "EBS",
+            "day": "2016-08-01",
+            "new_company": "Aptevo",
+            "new_symbol": "APVO",
+            "rate": "1/2",
+            "rate_per_share_after_the_day": "1/2",
+            "rate_accession": "0001367644-16-000071",
+            "says_rate": "received one share of Aptevo common stock for every two shares of Emergent common stock held of record as of the Record Date",
+            "symbol_accession": "0001367644-16-000071",
+            "says_symbol": "Aptevo is now an independent public company, whose common stock trades under the symbol APVO on The NASDAQ Stock Market LLC"
+          }
+        },
+        {
+          "row": 17,
+          "values": {
+            "key": "DD",
+            "day": "2019-06-03",
+            "new_company": "Corteva",
+            "new_symbol": "CTVA",
+            "rate": "1/3",
+            "rate_per_share_after_the_day": "1",
+            "rate_accession": "0001193125-19-163322",
+            "says_rate": "received one (1) share of Corteva Common Stock for every three (3) shares of Company Common Stock held by such stockholders",
+            "symbol_accession": "0001193125-19-163322",
+            "says_symbol": "Corteva will commence trading regular way under the symbol CTVA on the New York Stock Exchange on June 3, 2019"
+          }
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms_as_is.csv",
+      "rows": 17,
+      "drawn": 2,
+      "hash_of_its_lines": "99a7c44c2ee4302887aa5708501a98a43d255e6c6b66ab0ff83d39fde08ef9cc",
+      "columns": [
+        "key",
+        "day",
+        "new_company",
+        "new_symbol",
+        "rate",
+        "rate_per_share_after_the_day",
+        "rate_accession",
+        "says_rate",
+        "symbol_accession",
+        "says_symbol"
+      ],
+      "sample": [
+        {
+          "row": 3,
+          "values": {
+            "key": "CUZ",
+            "day": "2016-10-07",
+            "new_company": "New Parkway",
+            "new_symbol": "PKY",
+            "rate": "1/8",
+            "rate_per_share_after_the_day": "1/8",
+            "rate_accession": "0001193125-16-734646",
+            "says_rate": "Cousins distributed one share of New Parkway's common or limited voting stock for every eight shares of common or limited voting preferred stock of Cousins",
+            "symbol_accession": "0001193125-16-734646",
+            "says_symbol": "New Parkway is now an independent public company and its common stock is listed under the symbol PKY on the New York Stock Exchange"
+          }
+        },
+        {
+          "row": 10,
+          "values": {
+            "key": "FTV",
+            "day": "2020-10-09",
+            "new_company": "Vontier",
+            "new_symbol": "VNT",
+            "rate": "2/5",
+            "rate_per_share_after_the_day": "2/5",
+            "rate_accession": "0001193125-20-268470",
+            "says_rate": "received two shares of Vontier common stock for every five shares of Fortive common stock held as of the Record Date",
+            "symbol_accession": "0001193125-20-268470",
+            "says_symbol": "Vontier is now an independent public company trading under the symbol VNT on the New York Stock Exchange"
+          }
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms_big_steps.csv",
+      "rows": 15,
+      "drawn": 2,
+      "hash_of_its_lines": "9d225f710cfbc8e3de27a45428c7e6756bf8e765c337314702d816a76d94e28b",
+      "columns": [
+        "key",
+        "day",
+        "new_company",
+        "new_symbol",
+        "rate",
+        "rate_per_share_after_the_day",
+        "rate_accession",
+        "says_rate",
+        "symbol_accession",
+        "says_symbol",
+        "cik",
+        "name_on_secs_list"
+      ],
+      "sample": [
+        {
+          "row": 3,
+          "values": {
+            "key": "GE",
+            "day": "2023-01-04",
+            "new_company": "GE HealthCare Technologies Inc.",
+            "new_symbol": "GEHC",
+            "rate": "1/3",
+            "rate_per_share_after_the_day": "1/3",
+            "rate_accession": "0001193125-23-001157",
+            "says_rate": "Each holder of record of GE common stock received one share of GE HealthCare common stock for every three shares of GE common stock held on December 16, 2022, the record date for the distribution.",
+            "symbol_accession": "0001193125-23-001157",
+            "says_symbol": "On January 4, 2023, GE HealthCare\u2019s common stock began trading on The Nasdaq Stock Market LLC under the ticker symbol \u201cGEHC.\u201d",
+            "cik": "0001932393",
+            "name_on_secs_list": "GE HealthCare Technologies Inc."
+          }
+        },
+        {
+          "row": 15,
+          "values": {
+            "key": "CTVA",
+            "day": "2026-10-01",
+            "new_company": "Vylor Inc.",
+            "new_symbol": "VYLR",
+            "rate": "1",
+            "rate_per_share_after_the_day": "1",
+            "rate_accession": "0001193125-26-391369",
+            "says_rate": "Effective upon the Distribution, each Corteva stockholder of record as of the Record Date will receive one share of Vylor Common Stock for every share of Corteva common stock held of record by such stockholder as of the Record Date.",
+            "symbol_accession": "0001193125-26-414490",
+            "says_symbol": "Vylor common stock commenced regular-way trading on the New York Stock Exchange under the symbol \u201cVYLR\u201d on October 1, 2026.",
+            "cik": "0002128626",
+            "name_on_secs_list": "Vylor Inc."
+          }
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms_no_list.csv",
+      "rows": 2,
+      "drawn": 1,
+      "hash_of_its_lines": "759643db004d2472257d1eb5706468ff974e83bbed259900b297055bc574501c",
+      "columns": [
+        "key",
+        "day",
+        "new_company",
+        "new_symbol",
+        "rate",
+        "rate_per_share_after_the_day",
+        "rate_accession",
+        "says_rate",
+        "symbol_accession",
+        "says_symbol",
+        "cik",
+        "name_on_secs_list"
+      ],
+      "sample": [
+        {
+          "row": 1,
+          "values": {
+            "key": "VAR",
+            "day": "2017-01-30",
+            "new_company": "Varex Imaging Corporation",
+            "new_symbol": "VREX",
+            "rate": "0.4",
+            "rate_per_share_after_the_day": "0.4",
+            "rate_accession": "0001193125-17-022651",
+            "says_rate": "The Distribution was made to Varian stockholders of record as of the close of business on January 20, 2017 (the Record Date), who received 0.4 of a share of Varex common stock for each share of Varian common stock held as of the Record Date",
+            "symbol_accession": "0001193125-17-022651",
+            "says_symbol": "Varex is now an independent public company trading under the symbol VREX on The Nasdaq Global Select Market",
+            "cik": "",
+            "name_on_secs_list": ""
+          }
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms_not_a_first_bar.csv",
+      "rows": 6,
+      "drawn": 1,
+      "hash_of_its_lines": "297e2e73d675b1b3552da2469b10c8bf59337bc041100148c0f4e110c9626cb6",
+      "columns": [
+        "key",
+        "day",
+        "kind",
+        "company",
+        "symbol",
+        "rate",
+        "rate_accession",
+        "says_rate",
+        "second_rate_accession",
+        "says_second_rate",
+        "symbol_accession",
+        "says_symbol",
+        "state"
+      ],
+      "sample": [
+        {
+          "row": 3,
+          "values": {
+            "key": "TT",
+            "day": "2020-03-02",
+            "kind": "merged the same day into a company that already traded",
+            "company": "Ingersoll Rand Inc.",
+            "symbol": "IR",
+            "rate": "",
+            "rate_accession": "",
+            "says_rate": "",
+            "second_rate_accession": "0001140361-20-004816",
+            "says_second_rate": "was converted in to the right to receive 0.8824 shares of common stock",
+            "symbol_accession": "0001140361-20-004816",
+            "says_symbol": "ceased trading under the ticker symbol GDI on Friday, February 28, 2020 and, on March 2, 2020, commenced trading under the ticker symbol IR",
+            "state": "RATE NOT COMPLETE: 0.8824 Ingersoll Rand shares for each share of the business is cited; how many shares of the business a Trane share received is in no filing read; no factor until it is cited. READ 8 DEC, on Tane's word, the completion 8-Ks (0001466258-20-000089, 0001140361-20-004816) and the registration filing (the prospectus 0001140361-20-000992): the prospectus gives a formula and no number ('a number of shares of Ingersoll Rand Industrial common stock equal to (i) the total number of shares of Ingersoll Rand Industrial common stock held by Ingersoll Rand on the date of the Distribution, multiplied by (ii) a fraction'); STILL NO RATE, so it stays as is, listed"
+          }
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms_seven_new.csv",
+      "rows": 3,
+      "drawn": 1,
+      "hash_of_its_lines": "39b7a8da1fdd468d346669f1285365a0f329aceaa53a24fda5eb4330eb24c8ed",
+      "columns": [
+        "key",
+        "day",
+        "new_company",
+        "new_symbol",
+        "rate",
+        "rate_per_share_after_the_day",
+        "rate_accession",
+        "says_rate",
+        "symbol_accession",
+        "says_symbol",
+        "cik",
+        "name_on_secs_list"
+      ],
+      "sample": [
+        {
+          "row": 1,
+          "values": {
+            "key": "BFH",
+            "day": "2021-11-08",
+            "new_company": "Loyalty Ventures Inc.",
+            "new_symbol": "LYLT",
+            "rate": "2/5",
+            "rate_per_share_after_the_day": "2/5",
+            "rate_accession": "0001101215-21-000188",
+            "says_rate": "ADS stockholders of record received one share of Loyalty Ventures common stock for every two and a half shares of ADS common stock.",
+            "symbol_accession": "0001870997-21-000009",
+            "says_symbol": "Following the Distribution, Loyalty Ventures became an independent, publicly-traded company with its common stock listed under the symbol \u201cLYLT\u201d on the Nasdaq Global Select Market",
+            "cik": "0001870997",
+            "name_on_secs_list": "Loyalty Ventures Inc."
+          }
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms_seven_trading.csv",
+      "rows": 5,
+      "drawn": 1,
+      "hash_of_its_lines": "9f0b177adcaf14cf27fc49db46e03f7b88ea8fb4d295d69d1c0e0395e23a3d15",
+      "columns": [
+        "key",
+        "day",
+        "company",
+        "symbol",
+        "rate",
+        "rate_is_approximate",
+        "rate_accession",
+        "says_rate",
+        "second_rate",
+        "second_rate_accession",
+        "says_second_rate",
+        "says_one_distribution",
+        "symbol_accession",
+        "says_symbol",
+        "symbol_source",
+        "cik",
+        "name_on_secs_list"
+      ],
+      "sample": [
+        {
+          "row": 5,
+          "values": {
+            "key": "BDX",
+            "day": "2026-02-10",
+            "company": "Waters Corporation",
+            "symbol": "WAT",
+            "rate": "0.135343148384084",
+            "rate_is_approximate": "",
+            "rate_accession": "0001193125-26-042827",
+            "says_rate": "the Company distributed, on a pro rata basis (the \u201cDistribution\u201d), one share of SpinCo common stock, par value $0.01 per share (\u201cSpinCo Common Stock\u201d), to each holder of Company common stock",
+            "second_rate": "0.135343148384084",
+            "second_rate_accession": "0001193125-26-042827",
+            "says_second_rate": "was converted into the right to receive 0.135343148384084 shares of common stock, $0.01 par value per share, of Waters",
+            "says_one_distribution": "(3) following the Distribution, Merger Sub merged with and into SpinCo, with SpinCo as the surviving entity (the \u201cMerger\u201d and, together with the Separation and the Distribution, the \u201cTransactions\u201d)",
+            "symbol_accession": "0001193125-26-042819",
+            "says_symbol": "Common stock, par value $0.01 per share WAT New York Stock Exchange, Inc.",
+            "symbol_source": "a saved sentence",
+            "cik": "0001000697",
+            "name_on_secs_list": "WATERS CORP /DE/"
+          }
+        }
+      ]
+    },
+    {
+      "table": "spin_offs_in_no_list.csv",
+      "rows": 26,
+      "drawn": 3,
+      "hash_of_its_lines": "9344d8a870e6ccd04b69f058f2ea1dbb975573913a8a932a0508c531156f333b",
+      "columns": [
+        "key",
+        "day",
+        "new_symbol",
+        "price_series",
+        "the_series_step",
+        "why"
+      ],
+      "sample": [
+        {
+          "row": 3,
+          "values": {
+            "key": "FTI",
+            "day": "2021-02-16",
+            "new_symbol": "",
+            "price_series": "as is",
+            "the_series_step": "1.427898",
+            "why": "spin-off (Technip Energies; one for five; listed in Paris; 0001681459-21-000043); no first close can be pulled. No member month's momentum looks back over the day (results/no_list_moves_count.json) so by Tane's word of 10 Dec 2026 nothing is applied: a known limit. The fully adjusted file carries Alpaca's own step and the split-adjusted file none"
+          }
+        },
+        {
+          "row": 21,
+          "values": {
+            "key": "EXC",
+            "day": "2022-02-02",
+            "new_symbol": "CEG",
+            "price_series": "spin-off factor",
+            "the_series_step": "1.405286",
+            "why": "spin-off (Constellation Energy Corporation, CEG; 1/3 of a share a share; a new listing); in no list of the price files: the split-adjusted file carries no factor on the day and the fully adjusted file carries Alpaca's own step. Tane 10 Dec 2026: the engine's factor goes into both series and the step in Alpaca's own adjusted series is taken out; 12 Dec 2026: his go for the nine calls. Terms cited in spin_off_terms_seven_new.csv; first close pulled on 12 Dec 2026 (results/seven_first_closes.json)"
+          }
+        },
+        {
+          "row": 23,
+          "values": {
+            "key": "T",
+            "day": "2022-04-11",
+            "new_symbol": "WBD",
+            "price_series": "spin-off factor",
+            "the_series_step": "1.309368",
+            "why": "spin-off (Warner Bros. Discovery, Inc., WBD; 0.241917 of a share a share; a company that already trades); in no list of the price files: the split-adjusted file carries no factor on the day and the fully adjusted file carries Alpaca's own step. Tane 10 Dec 2026: the engine's factor goes into both series and the step in Alpaca's own adjusted series is taken out; 12 Dec 2026: his go for the nine calls. Terms cited in spin_off_terms_seven_trading.csv; close on the day pulled on 12 Dec 2026 (results/seven_closes_on_the_day.json)"
+          }
+        }
+      ]
+    },
+    {
+      "table": "split_list_fixes.csv",
+      "rows": 48,
+      "drawn": 5,
+      "hash_of_its_lines": "e52f761299f4de0fab85e508cd926e8ad503dd101c16172e23e2767f9bd14461",
+      "columns": [
+        "key",
+        "day",
+        "list_factor",
+        "count_scaling",
+        "price_series",
+        "why"
+      ],
+      "sample": [
+        {
+          "row": 7,
+          "values": {
+            "key": "SRC",
+            "day": "2018-06-01",
+            "list_factor": "0.1",
+            "count_scaling": "none",
+            "price_series": "spin-off factor",
+            "why": "spin-off (Spirit MTA REIT)"
+          }
+        },
+        {
+          "row": 28,
+          "values": {
+            "key": "DOV",
+            "day": "2018-05-09",
+            "list_factor": "1.238",
+            "count_scaling": "none",
+            "price_series": "spin-off factor",
+            "why": "spin-off (Apergy); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)"
+          }
+        },
+        {
+          "row": 29,
+          "values": {
+            "key": "DXC",
+            "day": "2018-06-01",
+            "list_factor": "1.156",
+            "count_scaling": "none",
+            "price_series": "spin-off factor",
+            "why": "spin-off (Perspecta); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)"
+          }
+        },
+        {
+          "row": 38,
+          "values": {
+            "key": "HLT",
+            "day": "2017-01-04",
+            "list_factor": "0.4873",
+            "count_scaling": "1/3",
+            "price_series": "split 1/3 and spin-off factor",
+            "why": "a one-for-three reverse split with two spin-offs the same day"
+          }
+        },
+        {
+          "row": 45,
+          "values": {
+            "key": "SLGN",
+            "day": "2017-05-30",
+            "list_factor": "",
+            "count_scaling": "2",
+            "price_series": "split 2",
+            "why": "a two-for-one split missing from the lists and from the price series"
+          }
+        }
+      ]
+    },
+    {
+      "table": "split_list_rulings.csv",
+      "rows": 87,
+      "drawn": 9,
+      "hash_of_its_lines": "653c4d4cc220879f371c71e42ca88dceb00c1e2610f81b810a0acfbf9f72a8a3",
+      "columns": [
+        "key",
+        "day",
+        "factor",
+        "count_verdict",
+        "kind",
+        "a_split_of_the_companys_shares",
+        "form",
+        "filed",
+        "accession",
+        "says",
+        "note"
+      ],
+      "sample": [
+        {
+          "row": 1,
+          "values": {
+            "key": "CYH",
+            "day": "2016-05-02",
+            "factor": "0.25",
+            "count_verdict": "does not follow",
+            "kind": "spin-off",
+            "a_split_of_the_companys_shares": "no",
+            "form": "8-K",
+            "filed": "2016-05-02",
+            "accession": "0001193125-16-572664",
+            "says": "completed the spin-off of Quorum Health Corporation (QHC) through the distribution of 100% of the outstanding common stock ... of QHC, to Company stockholders",
+            "note": ""
+          }
+        },
+        {
+          "row": 12,
+          "values": {
+            "key": "APTV",
+            "day": "2017-12-05",
+            "factor": "0.3333",
+            "count_verdict": "does not follow",
+            "kind": "spin-off",
+            "a_split_of_the_companys_shares": "no",
+            "form": "8-K",
+            "filed": "2017-12-07",
+            "accession": "0001193125-17-363912",
+            "says": "completed the previously announced separation (the Spin-Off) of the Company's Powertrain Systems segment into a new, independent publicly traded company, Delphi Technologies PLC",
+            "note": ""
+          }
+        },
+        {
+          "row": 16,
+          "values": {
+            "key": "HSIC",
+            "day": "2019-02-08",
+            "factor": "1.275",
+            "count_verdict": "does not follow",
+            "kind": "spin-off",
+            "a_split_of_the_companys_shares": "no",
+            "form": "8-K",
+            "filed": "2019-02-08",
+            "accession": "0001193125-19-032454",
+            "says": "the Company distributed, on a pro rata basis, all of the shares of the common stock of Covetrus held by the Company to the Company's stockholders of record",
+            "note": ""
+          }
+        },
+        {
+          "row": 49,
+          "values": {
+            "key": "VAL",
+            "day": "2019-04-11",
+            "factor": "0.25",
+            "count_verdict": "neither",
+            "kind": "split",
+            "a_split_of_the_companys_shares": "yes",
+            "form": "8-K",
+            "filed": "2019-04-11",
+            "accession": "0001104659-19-020867",
+            "says": "the Company effected a consolidation (being a reverse stock split under English law) of Existing Company Shares whereby every four Existing Company Shares",
+            "note": "Shares were issued in a merger in the same days: the count ratio is 0.45."
+          }
+        },
+        {
+          "row": 65,
+          "values": {
+            "key": "XRX",
+            "day": "2017-06-15",
+            "factor": "0.25",
+            "count_verdict": "the sources disagree",
+            "kind": "split",
+            "a_split_of_the_companys_shares": "yes",
+            "form": "8-K",
+            "filed": "2017-06-14",
+            "accession": "0001193125-17-203567",
+            "says": "to effect a one-for-four share reverse stock split of Xerox common stock",
+            "note": ""
+          }
+        },
+        {
+          "row": 71,
+          "values": {
+            "key": "VNO",
+            "day": "2017-07-18",
+            "factor": "1.2371",
+            "count_verdict": "too close",
+            "kind": "spin-off",
+            "a_split_of_the_companys_shares": "no",
+            "form": "8-K",
+            "filed": "2017-07-21",
+            "accession": "0001104659-17-046314",
+            "says": "VRLP distributed to holders of its common limited partnership units, including Vornado, all of the outstanding common limited partnership units of JBGSLP",
+            "note": "The earlier report 0001104659-17-041536: 'The distribution of JBG SMITH common shares ... is expected to occur on July 17, 2017.'"
+          }
+        },
+        {
+          "row": 79,
+          "values": {
+            "key": "FMC",
+            "day": "2019-03-04",
+            "factor": "1.153",
+            "count_verdict": "too close",
+            "kind": "spin-off",
+            "a_split_of_the_companys_shares": "no",
+            "form": "8-K",
+            "filed": "2019-03-07",
+            "accession": "0000037785-19-000045",
+            "says": "completed the previously announced distribution of 123 million shares of common stock of Livent as a pro rata dividend on shares of FMC common stock",
+            "note": ""
+          }
+        },
+        {
+          "row": 82,
+          "values": {
+            "key": "TT",
+            "day": "2020-03-02",
+            "factor": "1.1374",
+            "count_verdict": "too close",
+            "kind": "spin-off",
+            "a_split_of_the_companys_shares": "no",
+            "form": "8-K",
+            "filed": "2020-03-05",
+            "accession": "0001466258-20-000089",
+            "says": "we completed the separation of our Industrial segment businesses through a spin-off of Ingersoll-Rand U.S.",
+            "note": ""
+          }
+        },
+        {
+          "row": 87,
+          "values": {
+            "key": "SLGN",
+            "day": "2017-05-30",
+            "factor": "2.0",
+            "count_verdict": "the opposite fault: not in the lists",
+            "kind": "A SPLIT MISSING FROM THE LISTS",
+            "a_split_of_the_companys_shares": "yes",
+            "form": "8-K",
+            "filed": "2017-05-04",
+            "accession": "0000849869-17-000020",
+            "says": "declared a two-for-one stock split of its issued Common Stock, to be effected in the form of a stock dividend ... Such additional shares of Common Stock of the Registrant will be distributed on May 26, 2017.",
+            "note": "NOT AN EVENT OF THE LISTS. The share count goes from 55.1 million (28 April 2017) to 110.3 million (31 July 2017). The close as traded is 62.79 on 26 May 2017 and 31.47 on 30 May, and the split-adjusted and fully adjusted files show the same step: the price series has no split there. The day is the first bar at the new level; the factor is the filing's two for one."
+          }
+        }
+      ]
+    },
+    {
+      "table": "spy_series_rulings.csv",
+      "rows": 3,
+      "drawn": 1,
+      "hash_of_its_lines": "69d6d9f0e1cc82b6cf698b29ca7b4a4ff0498486e55038b7427d4802739c2404",
+      "columns": [
+        "ex_date",
+        "amount",
+        "ruling",
+        "the_series_step",
+        "cites"
+      ],
+      "sample": [
+        {
+          "row": 2,
+          "values": {
+            "ex_date": "2018-06-15",
+            "amount": "1.245568",
+            "ruling": "take out once",
+            "the_series_step": "",
+            "cites": "The fund's own record: State Street's file of the historical distributions of its SPDR ETFs (spdr-etf-historical-distributions.xlsx, downloaded 2026-12-12T08:44:24+00:00 from https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx, sha256 7012b78bb2fea80ba3c341f571c26e22a90f60923a94cabfcf6ed2c900efdc3a). Its row for SPY with EX-DATE 06/15/2018 prints DIVIDEND ($) 1.245568. Alpaca's list and its adjusted series hold no dividend of SPY on that day (results/pull_spy.json; results/spy_record_check.json). The trust's prospectus (0001193125-19-011524): 'The regular quarterly ex-dividend date for Units is the third (3rd) Friday in each of March, June, September and December'. Tane, 12 Dec 2026: 'take the two out by a ruled table that cites the record, as members' days are ... It is for SPY alone'."
+          }
+        }
+      ]
+    },
+    {
+      "table": "spy_stated_totals.csv",
+      "rows": 13,
+      "drawn": 2,
+      "hash_of_its_lines": "8edc0525c2d7d5ffcb5a93875d9d8cb461d8b77a4759e26e86635602ee526872",
+      "columns": [
+        "period_end",
+        "months",
+        "a_unit",
+        "form",
+        "filed",
+        "filing",
+        "row_label"
+      ],
+      "sample": [
+        {
+          "row": 4,
+          "values": {
+            "period_end": "2018-09-30",
+            "months": "12",
+            "a_unit": "5.02",
+            "form": "N-30D",
+            "filed": "2018-11-27",
+            "filing": "0001193125-18-334730",
+            "row_label": "Less Distributions from: Net investment income"
+          }
+        },
+        {
+          "row": 9,
+          "values": {
+            "period_end": "2023-09-30",
+            "months": "12",
+            "a_unit": "6.51",
+            "form": "N-30D",
+            "filed": "2023-11-29",
+            "filing": "0001193125-23-285083",
+            "row_label": "Less Distributions from: Net investment income"
+          }
+        }
+      ]
+    },
+    {
+      "table": "unchecked_jump_rulings.csv",
+      "rows": 5,
+      "drawn": 1,
+      "hash_of_its_lines": "9006eaae5b70364ea8f0d93c8c3259acad5c7ebb57fa5b2a88eacb3d464858de",
+      "columns": [
+        "key",
+        "company",
+        "counts",
+        "what",
+        "day",
+        "scales_a_count_by",
+        "form",
+        "filed",
+        "accession",
+        "says",
+        "note"
+      ],
+      "sample": [
+        {
+          "row": 1,
+          "values": {
+            "key": "GPN",
+            "company": "0001123360",
+            "counts": "64.9 million (22 Sep 2015) to 129.3 million (7 Jan 2016)",
+            "what": "split",
+            "day": "2015-11-02",
+            "scales_a_count_by": "2",
+            "form": "10-K",
+            "filed": "2016-07-28",
+            "accession": "0001123360-16-000094",
+            "says": "adjusted to reflect a two-for-one stock split of Global Payments common stock, paid to Global Payments shareholders in the form of a stock dividend on November 2, 2015",
+            "note": "A split of the company's shares. Its quarterly report of 11 January 2016 (0001123360-16-000045), in which the later count was filed, says the same. The day is the day the filing gives. In split_list_fixes.csv."
+          }
+        }
+      ]
+    },
+    {
+      "table": "visa_as_converted.csv",
+      "rows": 41,
+      "drawn": 5,
+      "hash_of_its_lines": "df33a65e368e4d2d59ac6b49417063580a626aa894f420be34216e32deb2b64a",
+      "columns": [
+        "key",
+        "cik",
+        "describes",
+        "filed",
+        "as_converted_total",
+        "report",
+        "evidence"
+      ],
+      "sample": [
+        {
+          "row": 7,
+          "values": {
+            "key": "V",
+            "cik": "0001403161",
+            "describes": "2017-12-31",
+            "filed": "2018-02-01",
+            "as_converted_total": "2335000000",
+            "report": "10-Q 2018-02-01 0001403161-18-000009",
+            "evidence": "its own fact SharesOutstandingAsConvertedBasis for the whole company in v-20171231.xml; the classes on that day add up to 2,335,000,000"
+          }
+        },
+        {
+          "row": 9,
+          "values": {
+            "key": "V",
+            "cik": "0001403161",
+            "describes": "2018-06-30",
+            "filed": "2018-07-27",
+            "as_converted_total": "2302000000",
+            "report": "10-Q 2018-07-27 0001403161-18-000034",
+            "evidence": "its own fact SharesOutstandingAsConvertedBasis for the whole company in v-20180630.xml; the classes on that day add up to 2,302,000,000"
+          }
+        },
+        {
+          "row": 12,
+          "values": {
+            "key": "V",
+            "cik": "0001403161",
+            "describes": "2019-06-30",
+            "filed": "2019-07-26",
+            "as_converted_total": "2251000000",
+            "report": "10-Q 2019-07-26 0001403161-19-000030",
+            "evidence": "its own fact SharesOutstandingAsConvertedBasis for the whole company in v63019form10q_htm.xml; the classes on that day add up to 2,251,000,000"
+          }
+        },
+        {
+          "row": 15,
+          "values": {
+            "key": "V",
+            "cik": "0001403161",
+            "describes": "2020-03-31",
+            "filed": "2020-05-04",
+            "as_converted_total": "2210000000",
+            "report": "10-Q 2020-05-04 0001403161-20-000028",
+            "evidence": "its own fact SharesOutstandingAsConvertedBasis for the whole company in v033120form10q_htm.xml; the classes on that day add up to 2,210,000,000"
+          }
+        },
+        {
+          "row": 41,
+          "values": {
+            "key": "V",
+            "cik": "0001403161",
+            "describes": "2026-09-30",
+            "filed": "2026-11-05",
+            "as_converted_total": "1867000000",
+            "report": "10-K 2026-11-05 0001403161-26-000134",
+            "evidence": "its own fact SharesOutstandingAsConvertedBasis for the whole company in v-20260930_htm.xml; the classes on that day add up to 1,867,000,000"
+          }
+        }
+      ]
+    }
+  ]
+}

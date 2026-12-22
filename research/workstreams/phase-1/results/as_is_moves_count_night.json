@@ -1,0 +1,741 @@
+{
+  "run": {
+    "repo_commit": "55bc4d0072d7ac36925e91d6a8843b01f5ec6b6d",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "a count from days alone, before any row of the table of fixes is changed; no price and no return is read",
+  "rows_that_move": 7,
+  "the_momentum_look_back_in_days": 400,
+  "totals": {
+    "holds": {
+      "sp500": {
+        "21": {
+          "before_1_september_2021": 4,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 13,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 24,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 49,
+          "from_1_september_2021": 0
+        }
+      },
+      "sp400": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    "momentum_months": {
+      "sp500": {
+        "before_1_september_2021": 39,
+        "from_1_september_2021": 0
+      },
+      "sp400": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      }
+    }
+  },
+  "each": [
+    {
+      "key": "CUZ",
+      "day": "2016-10-07",
+      "from": "as is",
+      "to": "spin-off factor",
+      "what": "spin-off (New Parkway)",
+      "the_engines_factor": 0.744254639301954,
+      "list_factor": 1.417,
+      "closes_before_the_day_are_multiplied_by": 1.0546088238908689,
+      "by_pct": 5.460882389086885,
+      "member_months_of_the_key": {
+        "sp500": 0,
+        "sp400": 122
+      },
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "holds_that_contain_the_day_months": {
+        "sp500": {
+          "21": [],
+          "63": [],
+          "126": [],
+          "252": []
+        },
+        "sp400": {
+          "21": [],
+          "63": [],
+          "126": [],
+          "252": []
+        }
+      },
+      "momentum_months_that_look_back_over_the_day": {
+        "sp500": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "sp400": {
+          "before_1_september_2021": 13,
+          "from_1_september_2021": 0
+        }
+      },
+      "momentum_months_from_september_2021": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "key": "XRX",
+      "day": "2017-01-03",
+      "from": "as is",
+      "to": "spin-off factor",
+      "what": "spin-off (Conduent)",
+      "the_engines_factor": 0.7151754203861324,
+      "list_factor": 1.5182,
+      "closes_before_the_day_are_multiplied_by": 1.0857793232302262,
+      "by_pct": 8.577932323022619,
+      "member_months_of_the_key": {
+        "sp500": 63,
+        "sp400": 30
+      },
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 5,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "holds_that_contain_the_day_months": {
+        "sp500": {
+          "21": [
+            "2016-12-01"
+          ],
+          "63": [
+            "2016-10-03",
+            "2016-11-01",
+            "2016-12-01"
+          ],
+          "126": [
+            "2016-08-01",
+            "2016-09-01",
+            "2016-10-03",
+            "2016-11-01",
+            "2016-12-01"
+          ],
+          "252": [
+            "2016-01-04",
+            "2016-02-01",
+            "2016-03-01",
+            "2016-04-01",
+            "2016-05-02",
+            "2016-06-01",
+            "2016-07-01",
+            "2016-08-01",
+            "2016-09-01",
+            "2016-10-03",
+            "2016-11-01",
+            "2016-12-01"
+          ]
+        },
+        "sp400": {
+          "21": [],
+          "63": [],
+          "126": [],
+          "252": []
+        }
+      },
+      "momentum_months_that_look_back_over_the_day": {
+        "sp500": {
+          "before_1_september_2021": 13,
+          "from_1_september_2021": 0
+        },
+        "sp400": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      },
+      "momentum_months_from_september_2021": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "key": "MET",
+      "day": "2017-08-07",
+      "from": "as is",
+      "to": "spin-off factor",
+      "what": "spin-off (Brighthouse)",
+      "the_engines_factor": 0.8963647048946353,
+      "list_factor": 1.122,
+      "closes_before_the_day_are_multiplied_by": 1.005721198891781,
+      "by_pct": 0.572119889178091,
+      "member_months_of_the_key": {
+        "sp500": 132,
+        "sp400": 0
+      },
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "holds_that_contain_the_day_months": {
+        "sp500": {
+          "21": [
+            "2017-08-01"
+          ],
+          "63": [
+            "2017-06-01",
+            "2017-07-03",
+            "2017-08-01"
+          ],
+          "126": [
+            "2017-03-01",
+            "2017-04-03",
+            "2017-05-01",
+            "2017-06-01",
+            "2017-07-03",
+            "2017-08-01"
+          ],
+          "252": [
+            "2016-09-01",
+            "2016-10-03",
+            "2016-11-01",
+            "2016-12-01",
+            "2017-01-03",
+            "2017-02-01",
+            "2017-03-01",
+            "2017-04-03",
+            "2017-05-01",
+            "2017-06-01",
+            "2017-07-03",
+            "2017-08-01"
+          ]
+        },
+        "sp400": {
+          "21": [],
+          "63": [],
+          "126": [],
+          "252": []
+        }
+      },
+      "momentum_months_that_look_back_over_the_day": {
+        "sp500": {
+          "before_1_september_2021": 13,
+          "from_1_september_2021": 0
+        },
+        "sp400": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      },
+      "momentum_months_from_september_2021": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "key": "DD",
+      "day": "2019-04-02",
+      "from": "as is",
+      "to": "spin-off factor",
+      "what": "spin-off (Dow)",
+      "the_engines_factor": 0.6605720492396814,
+      "list_factor": 1.487,
+      "closes_before_the_day_are_multiplied_by": 0.9822706372194063,
+      "by_pct": -1.7729362780593672,
+      "member_months_of_the_key": {
+        "sp500": 111,
+        "sp400": 0
+      },
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "holds_that_contain_the_day_months": {
+        "sp500": {
+          "21": [],
+          "63": [],
+          "126": [],
+          "252": []
+        },
+        "sp400": {
+          "21": [],
+          "63": [],
+          "126": [],
+          "252": []
+        }
+      },
+      "momentum_months_that_look_back_over_the_day": {
+        "sp500": {
+          "before_1_september_2021": 11,
+          "from_1_september_2021": 0
+        },
+        "sp400": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      },
+      "momentum_months_from_september_2021": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "key": "DWDP",
+      "day": "2019-04-02",
+      "from": "as is",
+      "to": "spin-off factor",
+      "what": "spin-off (Dow); the same event as DD's under a second key",
+      "the_engines_factor": 0.6605720492396814,
+      "list_factor": 1.487,
+      "closes_before_the_day_are_multiplied_by": 0.9822706372194063,
+      "by_pct": -1.7729362780593672,
+      "member_months_of_the_key": {
+        "sp500": 21,
+        "sp400": 0
+      },
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 4,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 7,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 13,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "holds_that_contain_the_day_months": {
+        "sp500": {
+          "21": [
+            "2019-04-01"
+          ],
+          "63": [
+            "2019-01-02",
+            "2019-02-01",
+            "2019-03-01",
+            "2019-04-01"
+          ],
+          "126": [
+            "2018-10-01",
+            "2018-11-01",
+            "2018-12-03",
+            "2019-01-02",
+            "2019-02-01",
+            "2019-03-01",
+            "2019-04-01"
+          ],
+          "252": [
+            "2018-04-02",
+            "2018-05-01",
+            "2018-06-01",
+            "2018-07-02",
+            "2018-08-01",
+            "2018-09-04",
+            "2018-10-01",
+            "2018-11-01",
+            "2018-12-03",
+            "2019-01-02",
+            "2019-02-01",
+            "2019-03-01",
+            "2019-04-01"
+          ]
+        },
+        "sp400": {
+          "21": [],
+          "63": [],
+          "126": [],
+          "252": []
+        }
+      },
+      "momentum_months_that_look_back_over_the_day": {
+        "sp500": {
+          "before_1_september_2021": 2,
+          "from_1_september_2021": 0
+        },
+        "sp400": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      },
+      "momentum_months_from_september_2021": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "key": "AIV",
+      "day": "2020-12-15",
+      "from": "as is",
+      "to": "spin-off factor",
+      "what": "spin-off (Apartment Income REIT)",
+      "the_engines_factor": 0.11723656664340544,
+      "list_factor": 9.2949,
+      "closes_before_the_day_are_multiplied_by": 1.0897021632937893,
+      "by_pct": 8.970216329378932,
+      "member_months_of_the_key": {
+        "sp500": 60,
+        "sp400": 0
+      },
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "holds_that_contain_the_day_months": {
+        "sp500": {
+          "21": [
+            "2020-12-01"
+          ],
+          "63": [
+            "2020-10-01",
+            "2020-11-02",
+            "2020-12-01"
+          ],
+          "126": [
+            "2020-07-01",
+            "2020-08-03",
+            "2020-09-01",
+            "2020-10-01",
+            "2020-11-02",
+            "2020-12-01"
+          ],
+          "252": [
+            "2020-01-02",
+            "2020-02-03",
+            "2020-03-02",
+            "2020-04-01",
+            "2020-05-01",
+            "2020-06-01",
+            "2020-07-01",
+            "2020-08-03",
+            "2020-09-01",
+            "2020-10-01",
+            "2020-11-02",
+            "2020-12-01"
+          ]
+        },
+        "sp400": {
+          "21": [],
+          "63": [],
+          "126": [],
+          "252": []
+        }
+      },
+      "momentum_months_that_look_back_over_the_day": {
+        "sp500": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "sp400": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      },
+      "momentum_months_from_september_2021": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "key": "DELL",
+      "day": "2021-11-02",
+      "from": "as is",
+      "to": "spin-off factor",
+      "what": "spin-off (VMware)",
+      "the_engines_factor": 0.47887870181389536,
+      "list_factor": 1.9729,
+      "closes_before_the_day_are_multiplied_by": 0.9447797908086342,
+      "by_pct": -5.522020919136583,
+      "member_months_of_the_key": {
+        "sp500": 27,
+        "sp400": 0
+      },
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "holds_that_contain_the_day_months": {
+        "sp500": {
+          "21": [],
+          "63": [],
+          "126": [],
+          "252": []
+        },
+        "sp400": {
+          "21": [],
+          "63": [],
+          "126": [],
+          "252": []
+        }
+      },
+      "momentum_months_that_look_back_over_the_day": {
+        "sp500": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "sp400": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      },
+      "momentum_months_from_september_2021": {
+        "sp500": [],
+        "sp400": []
+      }
+    }
+  ]
+}

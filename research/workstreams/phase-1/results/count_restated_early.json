@@ -1,0 +1,125 @@
+{
+  "run": {
+    "repo_commit": "1ca429747142b7a91583c2b275a15d36d4616dde",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "a count; nothing is fixed",
+  "splits_looked_at": 157,
+  "counts_restated_early": 5,
+  "names": 3,
+  "by_source": {
+    "cover page": 4,
+    "engine tag": 1
+  },
+  "the_labs_market_cap_name_months": {
+    "before_1_september_2021": 3,
+    "from_1_september_2021": 0
+  },
+  "the_engines_count_member_months": {
+    "before_1_september_2021": 3,
+    "from_1_september_2021": 0
+  },
+  "each": [
+    {
+      "key": "AIV",
+      "split_day": "2019-02-21",
+      "factor": 0.9696806931024049,
+      "source": "cover page",
+      "count_describes": "2019-02-15",
+      "count_filed": "2019-02-20",
+      "count": 148766616.0,
+      "the_count_before": 155644246.0,
+      "ratio": 0.9558,
+      "the_labs_market_cap_name_months": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "the_engines_count_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      }
+    },
+    {
+      "key": "AIV",
+      "split_day": "2019-02-21",
+      "factor": 0.9696806931024049,
+      "source": "engine tag",
+      "count_describes": "2018-12-31",
+      "count_filed": "2019-02-20",
+      "count": 149133826.0,
+      "the_count_before": 157352109.0,
+      "ratio": 0.9478,
+      "the_labs_market_cap_name_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "the_engines_count_member_months": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      }
+    },
+    {
+      "key": "FFIN",
+      "split_day": "2019-06-04",
+      "factor": 2.0,
+      "source": "cover page",
+      "count_describes": "2019-04-30",
+      "count_filed": "2019-04-30",
+      "count": 135702134.0,
+      "the_count_before": 67816714.0,
+      "ratio": 2.001,
+      "the_labs_market_cap_name_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "the_engines_count_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      }
+    },
+    {
+      "key": "SLG",
+      "split_day": "2021-01-21",
+      "factor": 0.9715650242014051,
+      "source": "cover page",
+      "count_describes": "2020-08-07",
+      "count_filed": "2020-08-10",
+      "count": 73250611.0,
+      "the_count_before": 76538603.0,
+      "ratio": 0.957,
+      "the_labs_market_cap_name_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "the_engines_count_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      }
+    },
+    {
+      "key": "SLG",
+      "split_day": "2022-01-24",
+      "factor": 0.9703288846520496,
+      "source": "cover page",
+      "count_describes": "2021-08-05",
+      "count_filed": "2021-08-06",
+      "count": 67158759.0,
+      "the_count_before": 69353968.0,
+      "ratio": 0.9683,
+      "the_labs_market_cap_name_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "the_engines_count_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      }
+    }
+  ]
+}

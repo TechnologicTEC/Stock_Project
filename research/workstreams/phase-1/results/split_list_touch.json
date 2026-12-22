@@ -1,0 +1,2582 @@
+{
+  "run": {
+    "repo_commit": "4e2b02a9529afda3927368bab725e7c8833f91a1",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "a count from dates and levels; nothing is fixed, no return is read",
+  "events": 46,
+  "by_kind": {
+    "spin-off": 35,
+    "a split and spin-offs together: the list's factor is not the split's": 3,
+    "not settled": 3,
+    "no event in the filings read": 1,
+    "a reorganisation in bankruptcy": 1,
+    "a share consolidation at a merger": 1,
+    "a merger's exchange ratio": 1,
+    "A SPLIT MISSING FROM THE LISTS": 1
+  },
+  "the_split_adjusted_file_carries_a_step": {
+    "True": 45,
+    "False": 1
+  },
+  "the_fully_adjusted_file_carries_a_step": {
+    "True": 45,
+    "False": 1
+  },
+  "totals": {
+    "the_labs_market_cap_name_months": {
+      "before_1_september_2021": 81,
+      "from_1_september_2021": 0
+    },
+    "phase0s_correction_member_months": {
+      "before_1_september_2021": 200,
+      "from_1_september_2021": 155
+    },
+    "phase0s_panel_rows": 153,
+    "phase0s_panel_members_rows": 149,
+    "momentum_months": {
+      "before_1_september_2021": 416,
+      "from_1_september_2021": 3
+    },
+    "holds": {
+      "21": {
+        "before_1_september_2021": 27,
+        "from_1_september_2021": 0
+      },
+      "63": {
+        "before_1_september_2021": 91,
+        "from_1_september_2021": 0
+      },
+      "126": {
+        "before_1_september_2021": 185,
+        "from_1_september_2021": 0
+      },
+      "252": {
+        "before_1_september_2021": 352,
+        "from_1_september_2021": 0
+      }
+    }
+  },
+  "each": [
+    {
+      "key": "CYH",
+      "day": "2016-05-02",
+      "factor": 0.25,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.25,
+          "from_the_day": 1.0,
+          "step": 0.25
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.25,
+          "from_the_day": 1.0,
+          "step": 0.25
+        }
+      },
+      "member_months_of_the_key": 10,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 5,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 4,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 4,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "WRK",
+      "day": "2016-05-16",
+      "factor": 0.1666,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.1666,
+          "from_the_day": 1.0,
+          "step": 0.1666
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.2285,
+          "from_the_day": 1.3718,
+          "step": 0.1666
+        }
+      },
+      "member_months_of_the_key": 103,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 5,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 5,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "DHR",
+      "day": "2016-07-05",
+      "factor": 1.3191,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.3191,
+          "from_the_day": 1.0,
+          "step": 1.3191
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.5943,
+          "from_the_day": 1.2087,
+          "step": 1.3191
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 7,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 7,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "CMD",
+      "day": "2016-07-25",
+      "factor": 2.9996,
+      "kind": "no event in the filings read",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 2.9996,
+          "from_the_day": 1.0,
+          "step": 2.9996
+        },
+        "first: as traded over all-adjusted": {
+          "before": 3.021,
+          "from_the_day": 1.0068,
+          "step": 3.0005
+        }
+      },
+      "member_months_of_the_key": 39,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "EBS",
+      "day": "2016-08-01",
+      "factor": 0.5,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.5,
+          "from_the_day": 1.0,
+          "step": 0.5
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.5,
+          "from_the_day": 1.0,
+          "step": 0.5
+        }
+      },
+      "member_months_of_the_key": 16,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "CAG",
+      "day": "2016-11-10",
+      "factor": 1.285,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.285,
+          "from_the_day": 1.0,
+          "step": 1.285
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.9098,
+          "from_the_day": 1.4862,
+          "step": 1.285
+        }
+      },
+      "member_months_of_the_key": 126,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 2,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 11,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "XRX",
+      "day": "2017-01-03",
+      "factor": 1.5182,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.3795,
+          "from_the_day": 0.25,
+          "step": 1.5182
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.6239,
+          "from_the_day": 0.411,
+          "step": 1.5182
+        }
+      },
+      "member_months_of_the_key": 93,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 1,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 5,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "HPE",
+      "day": "2017-04-03",
+      "factor": 1.3346,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.7203,
+          "from_the_day": 1.289,
+          "step": 1.3346
+        },
+        "first: as traded over all-adjusted": {
+          "before": 2.2607,
+          "from_the_day": 1.6936,
+          "step": 1.3348
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 2,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 2,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 11,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "TGNA",
+      "day": "2017-06-01",
+      "factor": 0.3333,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.3333,
+          "from_the_day": 1.0,
+          "step": 0.3333
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.4103,
+          "from_the_day": 1.2308,
+          "step": 0.3334
+        }
+      },
+      "member_months_of_the_key": 105,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 4,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 9,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 2,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "HPE",
+      "day": "2017-09-01",
+      "factor": 1.2891,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.2891,
+          "from_the_day": 1.0,
+          "step": 1.2891
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.6874,
+          "from_the_day": 1.3092,
+          "step": 1.2888
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 2,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 5,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "CNX",
+      "day": "2017-11-29",
+      "factor": 0.125,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.125,
+          "from_the_day": 1.0,
+          "step": 0.125
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.125,
+          "from_the_day": 1.0,
+          "step": 0.125
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 14,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "APTV",
+      "day": "2017-12-05",
+      "factor": 0.3333,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.3333,
+          "from_the_day": 1.0,
+          "step": 0.3333
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.4026,
+          "from_the_day": 1.2079,
+          "step": 0.3333
+        },
+        "earlier: as traded over split-adjusted": {
+          "before": 0.3333,
+          "from_the_day": 1.0,
+          "step": 0.3333
+        },
+        "earlier: as traded over all-adjusted": {
+          "before": 0.3395,
+          "from_the_day": 1.0185,
+          "step": 0.3333
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 2,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 2,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "SRC",
+      "day": "2018-06-01",
+      "factor": 0.1,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.02,
+          "from_the_day": 0.2,
+          "step": 0.1
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.0287,
+          "from_the_day": 0.2872,
+          "step": 0.1
+        }
+      },
+      "member_months_of_the_key": 54,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "TRN",
+      "day": "2018-11-01",
+      "factor": 0.3333,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.3333,
+          "from_the_day": 1.0,
+          "step": 0.3333
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.4496,
+          "from_the_day": 1.3491,
+          "step": 0.3333
+        }
+      },
+      "member_months_of_the_key": 78,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 2,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 5,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "EQT",
+      "day": "2018-11-13",
+      "factor": 0.8,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.8,
+          "from_the_day": 1.0,
+          "step": 0.8
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.8754,
+          "from_the_day": 1.0941,
+          "step": 0.8001
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "HSIC",
+      "day": "2019-02-08",
+      "factor": 1.275,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.275,
+          "from_the_day": 1.0,
+          "step": 1.275
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.275,
+          "from_the_day": 1.0,
+          "step": 1.275
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "DD",
+      "day": "2019-04-02",
+      "factor": 1.487,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.2342,
+          "from_the_day": 0.1575,
+          "step": 1.487
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.6488,
+          "from_the_day": 0.4363,
+          "step": 1.4869
+        },
+        "earlier: as traded over split-adjusted": {
+          "before": 0.1575,
+          "from_the_day": 0.1575,
+          "step": 1.0
+        },
+        "earlier: as traded over all-adjusted": {
+          "before": 0.4347,
+          "from_the_day": 0.4347,
+          "step": 1.0
+        }
+      },
+      "member_months_of_the_key": 111,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 11,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "DWDP",
+      "day": "2019-04-02",
+      "factor": 1.487,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.4957,
+          "from_the_day": 0.3333,
+          "step": 1.487
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.3732,
+          "from_the_day": 0.9235,
+          "step": 1.487
+        }
+      },
+      "member_months_of_the_key": 21,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 1,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 2,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 4,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 7,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 13,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "ARNC",
+      "day": "2020-04-01",
+      "factor": 0.25,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.25,
+          "from_the_day": 1.0,
+          "step": 0.25
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.25,
+          "from_the_day": 1.0,
+          "step": 0.25
+        }
+      },
+      "member_months_of_the_key": 41,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 11,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "DELL",
+      "day": "2021-11-02",
+      "factor": 1.9729,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.9729,
+          "from_the_day": 1.0,
+          "step": 1.9729
+        },
+        "first: as traded over all-adjusted": {
+          "before": 2.1746,
+          "from_the_day": 1.1022,
+          "step": 1.9729
+        }
+      },
+      "member_months_of_the_key": 27,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 4,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "RRD",
+      "day": "2016-10-03",
+      "factor": 0.125,
+      "kind": "a split and spin-offs together: the list's factor is not the split's",
+      "a_split_of_the_companys_shares": "yes but not at the list's factor",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.125,
+          "from_the_day": 1.0,
+          "step": 0.125
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.147,
+          "from_the_day": 1.1758,
+          "step": 0.125
+        }
+      },
+      "member_months_of_the_key": 9,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 2,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 5,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 9,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "CUZ",
+      "day": "2016-10-07",
+      "factor": 1.417,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.3543,
+          "from_the_day": 0.25,
+          "step": 1.417
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.5292,
+          "from_the_day": 0.3735,
+          "step": 1.4169
+        }
+      },
+      "member_months_of_the_key": 122,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 1,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "HLT",
+      "day": "2017-01-04",
+      "factor": 0.4873,
+      "kind": "a split and spin-offs together: the list's factor is not the split's",
+      "a_split_of_the_companys_shares": "yes but not at the list's factor",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.4873,
+          "from_the_day": 1.0,
+          "step": 0.4873
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.5069,
+          "from_the_day": 1.0404,
+          "step": 0.4873
+        }
+      },
+      "member_months_of_the_key": 114,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 8,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "CIVI",
+      "day": "2017-05-01",
+      "factor": 0.009,
+      "kind": "a reorganisation in bankruptcy",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.009,
+          "from_the_day": 1.0,
+          "step": 0.009
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.0136,
+          "from_the_day": 1.5162,
+          "step": 0.009
+        }
+      },
+      "member_months_of_the_key": 28,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "DD",
+      "day": "2019-06-03",
+      "factor": 0.4725,
+      "kind": "a split and spin-offs together: the list's factor is not the split's",
+      "a_split_of_the_companys_shares": "yes but not at the list's factor",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.1575,
+          "from_the_day": 0.3333,
+          "step": 0.4725
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.4347,
+          "from_the_day": 0.92,
+          "step": 0.4725
+        },
+        "earlier: as traded over split-adjusted": {
+          "before": 0.1575,
+          "from_the_day": 0.3333,
+          "step": 0.4725
+        },
+        "earlier: as traded over all-adjusted": {
+          "before": 0.4347,
+          "from_the_day": 0.92,
+          "step": 0.4725
+        }
+      },
+      "member_months_of_the_key": 111,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 2,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "RTX",
+      "day": "2020-04-03",
+      "factor": 0.5,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.5,
+          "from_the_day": 1.0,
+          "step": 0.5
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.5825,
+          "from_the_day": 1.165,
+          "step": 0.5
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 6,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 17,
+        "from_1_september_2021": 63
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 60,
+        "members_rows": 60
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "AIV",
+      "day": "2020-12-15",
+      "factor": 9.2949,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 9.2949,
+          "from_the_day": 1.0,
+          "step": 9.2949
+        },
+        "first: as traded over all-adjusted": {
+          "before": 26.6974,
+          "from_the_day": 2.8718,
+          "step": 9.2964
+        }
+      },
+      "member_months_of_the_key": 60,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "SW",
+      "day": "2016-05-16",
+      "factor": 0.1666,
+      "kind": "not settled",
+      "a_split_of_the_companys_shares": "not settled",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.1666,
+          "from_the_day": 1.0,
+          "step": 0.1666
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.2285,
+          "from_the_day": 1.3718,
+          "step": 0.1666
+        }
+      },
+      "member_months_of_the_key": 29,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "FNF",
+      "day": "2017-10-02",
+      "factor": 0.3066,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.3066,
+          "from_the_day": 1.0,
+          "step": 0.3066
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.4455,
+          "from_the_day": 1.4527,
+          "step": 0.3066
+        }
+      },
+      "member_months_of_the_key": 39,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "OVV",
+      "day": "2020-01-27",
+      "factor": 0.2,
+      "kind": "not settled",
+      "a_split_of_the_companys_shares": "not settled",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.2,
+          "from_the_day": 1.0,
+          "step": 0.2
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.2432,
+          "from_the_day": 1.2157,
+          "step": 0.2
+        }
+      },
+      "member_months_of_the_key": 42,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "SPWR",
+      "day": "2026-11-18",
+      "factor": 0.0286,
+      "kind": "not settled",
+      "a_split_of_the_companys_shares": "not settled",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.0286,
+          "from_the_day": 1.0,
+          "step": 0.0286
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.0286,
+          "from_the_day": 1.0,
+          "step": 0.0286
+        }
+      },
+      "member_months_of_the_key": 20,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "JCI",
+      "day": "2016-09-06",
+      "factor": 0.955,
+      "kind": "a share consolidation at a merger",
+      "a_split_of_the_companys_shares": "yes for the company; the key's bars before the day are not checked",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.955,
+          "from_the_day": 1.0,
+          "step": 0.955
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.1781,
+          "from_the_day": 1.2338,
+          "step": 0.9549
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 2,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 60,
+        "from_1_september_2021": 63
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 60,
+        "members_rows": 60
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 9,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "APD",
+      "day": "2016-10-03",
+      "factor": 1.081,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.081,
+          "from_the_day": 1.0,
+          "step": 1.081
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.39,
+          "from_the_day": 1.2857,
+          "step": 1.0811
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 1,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 2,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 5,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 9,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "DOC",
+      "day": "2016-11-01",
+      "factor": 1.0981,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.0981,
+          "from_the_day": 1.0,
+          "step": 1.0981
+        },
+        "first: as traded over all-adjusted": {
+          "before": 2.8201,
+          "from_the_day": 2.569,
+          "step": 1.0978
+        }
+      },
+      "member_months_of_the_key": 178,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 2,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 5,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 10,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "VNO",
+      "day": "2017-07-18",
+      "factor": 1.2371,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.2371,
+          "from_the_day": 1.0,
+          "step": 1.2371
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.7836,
+          "from_the_day": 1.4419,
+          "step": 1.237
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "MET",
+      "day": "2017-08-07",
+      "factor": 1.122,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.122,
+          "from_the_day": 1.0,
+          "step": 1.122
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.5394,
+          "from_the_day": 1.3623,
+          "step": 1.13
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "DOV",
+      "day": "2018-05-09",
+      "factor": 1.238,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.238,
+          "from_the_day": 1.0,
+          "step": 1.238
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.4098,
+          "from_the_day": 1.1388,
+          "step": 1.238
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 2,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "DXC",
+      "day": "2018-06-01",
+      "factor": 1.156,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.156,
+          "from_the_day": 1.0,
+          "step": 1.156
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.211,
+          "from_the_day": 1.0453,
+          "step": 1.1586
+        }
+      },
+      "member_months_of_the_key": 78,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 2,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 2,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "HON",
+      "day": "2018-10-01",
+      "factor": 1.011,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.5217,
+          "from_the_day": 0.516,
+          "step": 1.011
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.2488,
+          "from_the_day": 1.2353,
+          "step": 1.011
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 4,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 4,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 5,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "HON",
+      "day": "2018-10-29",
+      "factor": 1.032,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.516,
+          "from_the_day": 0.5,
+          "step": 1.032
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.2353,
+          "from_the_day": 1.197,
+          "step": 1.032
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 4,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 4,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 14,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "FMC",
+      "day": "2019-03-04",
+      "factor": 1.153,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.153,
+          "from_the_day": 1.0,
+          "step": 1.153
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.4296,
+          "from_the_day": 1.2399,
+          "step": 1.153
+        }
+      },
+      "member_months_of_the_key": 111,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 2,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 2,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 4,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 7,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 13,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "VFC",
+      "day": "2019-05-23",
+      "factor": 1.062,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.062,
+          "from_the_day": 1.0,
+          "step": 1.062
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.3343,
+          "from_the_day": 1.2564,
+          "step": 1.062
+        }
+      },
+      "member_months_of_the_key": 121,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 3,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "IR",
+      "day": "2020-03-02",
+      "factor": 0.8824,
+      "kind": "a merger's exchange ratio",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 0.8824,
+          "from_the_day": 1.0,
+          "step": 0.8824
+        },
+        "first: as traded over all-adjusted": {
+          "before": 0.9083,
+          "from_the_day": 1.0292,
+          "step": 0.8825
+        }
+      },
+      "member_months_of_the_key": 81,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 5,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 11,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "TT",
+      "day": "2020-03-02",
+      "factor": 1.1374,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.1374,
+          "from_the_day": 1.0,
+          "step": 1.1374
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.2344,
+          "from_the_day": 1.0853,
+          "step": 1.1374
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 2,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 18,
+        "from_1_september_2021": 29
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 29,
+        "members_rows": 29
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 13,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "FTV",
+      "day": "2020-10-09",
+      "factor": 1.195,
+      "kind": "spin-off",
+      "a_split_of_the_companys_shares": "no",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.195,
+          "from_the_day": 1.0,
+          "step": 1.195
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.8322,
+          "from_the_day": 1.5332,
+          "step": 1.195
+        }
+      },
+      "member_months_of_the_key": 125,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 4,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 10,
+        "from_1_september_2021": 3
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    },
+    {
+      "key": "SLGN",
+      "day": "2017-05-30",
+      "factor": 2.0,
+      "kind": "A SPLIT MISSING FROM THE LISTS",
+      "a_split_of_the_companys_shares": "yes",
+      "the_price_series": {
+        "first: as traded over split-adjusted": {
+          "before": 1.0,
+          "from_the_day": 1.0,
+          "step": 1.0
+        },
+        "first: as traded over all-adjusted": {
+          "before": 1.1588,
+          "from_the_day": 1.1572,
+          "step": 1.0014
+        }
+      },
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_scaled_by_it": {
+        "before_1_september_2021": 6,
+        "from_1_september_2021": 0
+      },
+      "phase0s_correction_scaled_by_it_member_months": {
+        "before_1_september_2021": 10,
+        "from_1_september_2021": 0
+      },
+      "phase0s_panel_rows_from_september_2021_scaled_by_it": {
+        "rows": 0,
+        "members_rows": 0
+      },
+      "momentum_months_that_look_back_over_it": {
+        "before_1_september_2021": 14,
+        "from_1_september_2021": 0
+      },
+      "holds_that_contain_it": {
+        "21": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 0
+        },
+        "63": {
+          "before_1_september_2021": 3,
+          "from_1_september_2021": 0
+        },
+        "126": {
+          "before_1_september_2021": 6,
+          "from_1_september_2021": 0
+        },
+        "252": {
+          "before_1_september_2021": 12,
+          "from_1_september_2021": 0
+        }
+      }
+    }
+  ]
+}

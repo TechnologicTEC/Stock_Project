@@ -1,0 +1,178 @@
+{
+  "run": {
+    "repo_commit": "4ad0e8f1cb613cc4e3c33f58c87497f90fee4acc",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "a measurement on a sample of older reports; nothing is changed; no pass mark is set",
+  "trial_of_one_report": true,
+  "sampled_months": 146,
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 1,
+    "folder_listings": 1,
+    "filings": 1
+  },
+  "what_was_found": {
+    "more than one class; measured": 1
+  },
+  "sum_over_the_quarters_average": {
+    "all": {
+      "months": 1,
+      "within_2pct": 1,
+      "within_5pct": 1,
+      "within_10pct": 1
+    },
+    "report filed before July 2019": {
+      "months": 0,
+      "within_2pct": 0,
+      "within_5pct": 0,
+      "within_10pct": 0
+    },
+    "report filed from July 2019": {
+      "months": 1,
+      "within_2pct": 1,
+      "within_5pct": 1,
+      "within_10pct": 1
+    },
+    "earliest": {
+      "months": 1,
+      "within_2pct": 1,
+      "within_5pct": 1,
+      "within_10pct": 1
+    },
+    "middle": {
+      "months": 0,
+      "within_2pct": 0,
+      "within_5pct": 0,
+      "within_10pct": 0
+    }
+  },
+  "sum_over_the_newest_average_of_any_period": {
+    "months": 1,
+    "within_2pct": 1,
+    "within_5pct": 1,
+    "within_10pct": 1
+  },
+  "rows": [
+    {
+      "key": "ABNB",
+      "cik": "0001559720",
+      "month": "2023-10",
+      "as_of": "2023-09-29",
+      "which": "earliest",
+      "name_months_without_a_count": 39,
+      "read_on_5_dec": "0001559720-26-000032",
+      "report": "10-Q 2023-08-03 0001559720-23-000015",
+      "data_file": "abnb-20230630_htm.xml",
+      "classes": 4,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 426358871.0,
+          "on": "2023-07-21"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 211724761.0,
+          "on": "2023-07-21"
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 0.0,
+          "on": "2023-07-21"
+        },
+        {
+          "class": "CommonClassHMember",
+          "shares": 9200000.0,
+          "on": "2023-07-21"
+        }
+      ],
+      "sum": 647283632.0,
+      "quarters_average": 635000000.0,
+      "quarters_average_describes": "2023-06-30",
+      "sum_over_quarters_average": 1.0193,
+      "sum_over_newest_average_of_any_period": 1.0193,
+      "read": "more than one class; measured",
+      "folder": [
+        "0001559720-23-000015-index-headers.html",
+        "0001559720-23-000015-index.html",
+        "0001559720-23-000015.txt",
+        "0001559720-23-000015-xbrl.zip",
+        "abnb-20230630.htm",
+        "abnb-20230630.xsd",
+        "abnb-20230630_cal.xml",
+        "abnb-20230630_def.xml",
+        "abnb-20230630_g1.jpg",
+        "abnb-20230630_htm.xml",
+        "abnb-20230630_lab.xml",
+        "abnb-20230630_pre.xml",
+        "exh311-certification_q22023.htm",
+        "exh312-certification_q22023.htm",
+        "exh321-certification_q22023.htm",
+        "FilingSummary.xml",
+        "Financial_Report.xlsx",
+        "MetaLinks.json",
+        "R1.htm",
+        "R10.htm",
+        "R11.htm",
+        "R12.htm",
+        "R13.htm",
+        "R14.htm",
+        "R15.htm",
+        "R16.htm",
+        "R17.htm",
+        "R18.htm",
+        "R19.htm",
+        "R2.htm",
+        "R20.htm",
+        "R21.htm",
+        "R22.htm",
+        "R23.htm",
+        "R24.htm",
+        "R25.htm",
+        "R26.htm",
+        "R27.htm",
+        "R28.htm",
+        "R29.htm",
+        "R3.htm",
+        "R30.htm",
+        "R31.htm",
+        "R32.htm",
+        "R33.htm",
+        "R34.htm",
+        "R35.htm",
+        "R36.htm",
+        "R37.htm",
+        "R38.htm",
+        "R39.htm",
+        "R4.htm",
+        "R40.htm",
+        "R41.htm",
+        "R42.htm",
+        "R43.htm",
+        "R44.htm",
+        "R45.htm",
+        "R46.htm",
+        "R47.htm",
+        "R48.htm",
+        "R49.htm",
+        "R5.htm",
+        "R50.htm",
+        "R51.htm",
+        "R52.htm",
+        "R6.htm",
+        "R7.htm",
+        "R8.htm",
+        "R9.htm",
+        "report.css",
+        "Show.js"
+      ]
+    }
+  ]
+}

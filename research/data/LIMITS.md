@@ -1,5 +1,11 @@
 # Provider limits
 
+**`research/RULES.md` sets the limits a research session works to** ("Outside
+sources"): Alpaca, for one, at most 100 calls a minute, between noon and
+midnight NZ. This file says what each provider allows and what Phase 0 did. A
+workstream does not pull data: it writes a request in `research/requests/` and
+the lead pulls. (Added 22 Dec 2026, on Tane's rulings on report 01c.)
+
 Checked 2 Dec 2026 (UTC). Every limit below comes from one of three places, and
 the table says which:
 
@@ -65,8 +71,9 @@ or confirmed before any of these is recommended.
 1. **SEC**: stay at the code's 0.11 s gap (about 9 a second). Download each
    company's facts once into `research/data/raw/edgar/` and never again. Map
    tickers to CIKs from one saved copy of the ticker file, not per call.
-2. **Alpaca**: 200 calls a minute. One call per ticker covers the full history, so
-   about 900 names is about 5 minutes per price series type.
+2. **Alpaca**: 200 calls a minute is what it allows; a session makes at most
+   100 (`research/RULES.md`). One call per ticker covers the full history, so
+   about 900 names is about 9 minutes per price series type at that pace.
 3. **Finnhub**: 60 a minute, shared with the live jobs on the same key. Research
    does not call it, with one exception (2 Dec 2026): a single paced pull of
    sector profiles for past index members, at most 270 calls, 1.5 seconds apart
@@ -87,7 +94,8 @@ or confirmed before any of these is recommended.
    minutes, 12.3 a minute, from 08:36 to 08:57 UTC on 2 Dec. No live job ran
    in that time.
 4. **Alpha Vantage**: 8 calls a day at most in Phase 0, each one written in
-   `research/LOG.md` before it is spent.
+   `research/LOG.md` before it is spent. A workstream that uses the connector
+   writes its calls in its own `LOG.md`.
 5. **Gemini, Supadata**: not called by Phase 0 at all.
 6. **Production database**: small read-only reads only. 23.8 MB was read once on
    2 Dec 2026 against a 5 GB monthly egress allowance. On 3 Dec 2026 the
@@ -105,6 +113,63 @@ or confirmed before any of these is recommended.
 | GitHub repository | ideally under 1 GB, under 5 GB strongly recommended; 100 MB a file | docs.github.com, "About large files on GitHub" |
 
 Nothing was uploaded to any of them; these are the published figures only.
+
+## What the data itself is missing (found in Phase 1, 4 and 5 Dec 2026)
+
+Limits of what a provider holds, not of how fast it may be asked. Each is
+measured; the files are in `research/workstreams/phase-1/results/`.
+
+- **Alpaca's dividend list misses some special dividends. WS-07 must build
+  dividend features from SEC filings, not from Alpaca** (Tane, 4 Dec 2026).
+  Alpaca's fully adjusted prices follow its own list, so a dividend the list
+  lacks is missing from total returns too.
+  - Known cases: Cracker Barrel, where the filings give a regular and a
+    special dividend for the quarter to late July in each of 2016 to 2019
+    (4.40, 4.70, 5.00 and 4.30 a share) and Alpaca lists one dividend each
+    July (3.25, 1.20, 3.75 and 1.30). Ford, first quarter of 2016: 0.40 a
+    share in its filings, 0.15 listed.
+  - Cadence Bank (the key CADE), 14 December 2021: its own dividend of 0.20
+    a share is listed under its earlier ticker BXS, six weeks after the
+    ticker changed, and is neither in the list under CADE nor in the
+    series, which carries no step that day. It is 0.69% of the close the
+    day before (29.17). One S&P 400 member hold of 21 trading days contains
+    it, a validation month. A known limit, not fixed (Tane, 12 Dec 2026;
+    `other_companys_dividends_by_ruling.json`).
+  - Where Alpaca lists a dividend at an amount DIFFERENT from a cited
+    filing, the filed amount is used (Tane, 12 Dec 2026): a table of such
+    days, `dividends_at_the_filed_amount.csv`, read by the price door. It
+    holds one day, Macerich's of 21 April 2020 (listed 1.40 and 0.50, filed
+    0.50). No other day was looked for under the rule. Cracker Barrel's and
+    Ford's above are not in the table and stay known limits.
+  - How common, as far as an automatic count against the filings can say
+    (`dividend_check_extension.json`, 5 Dec 2026): of 10,388 dividends or
+    years filed by January members of the two indexes in 2016 to 2020, 10,139
+    are in the series (97.6%) and 249 are flagged (2.4%). The flag rate is not
+    a miss rate. It includes tagging and rounding that are not missing
+    dividends, and a planted missing dividend is seen only about 6 times in
+    10. Declarations were not read beyond the two known companies.
+  - Where Alpaca does list two dividends on one day, the series has both
+    (133 of 152 such days; the other 19 are too small to see or fit neither;
+    `same_day_dividends.json`).
+- **SEC filings do not give every company's dividend per share as a tagged
+  fact.** 1,137 of 4,524 name-years (2016 to 2020) have no per-share fact
+  under `CommonStockDividendsPerShareDeclared` or
+  `CommonStockDividendsPerShareCashPaid`, and the price series shows
+  dividends in some of them (236 of all the name-years not judged). A
+  dividend feature built from filings needs more than those two tags.
+- **A dividend read back out of adjusted prices is good to about a cent,
+  times any later split.** Closes are saved to the cent. Behind a 5-for-1
+  split a cent of rounding is 5 cents a share (Tractor Supply, 2016).
+- **Alpaca's corporate-actions `start` and `end` are matched against the day
+  a dividend is paid, not its ex-date.** Asking for 1 to 4 December returned
+  dividends with ex-dates in October and November. To find an ex-date, ask
+  for pay days up to a few months after it (`dividends_between_pulls.json`).
+- **An adjusted close depends on the day it is asked for.** Two pulls two
+  days apart differ for every name with a dividend in between. Chain
+  returns; never compare adjusted levels between two files.
+- **Asked by an old ticker, Alpaca carries on into whoever used that ticker
+  next,** with no error (13 of 23 answers on 4 Dec). Every piece of a series
+  needs an end date with evidence (`price_pieces.csv`).
 
 ## Not verified (to recheck)
 

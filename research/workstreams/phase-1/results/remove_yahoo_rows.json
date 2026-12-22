@@ -1,0 +1,31 @@
+{
+  "what_this_is": "the Yahoo Finance rows of 7 Dec 2026 taken out of the scratch database, on Tane's word",
+  "rule": "this script's docstring, committed before the run",
+  "where": "source = 'yfinance' and ticker in ('Q', 'SKYD', 'CR', 'SW') and fetched_at >= '2026-12-07 09:17:00' and fetched_at < '2026-12-07 09:17:15'",
+  "before": {
+    "all_rows": 1354514,
+    "by_source": {
+      "alpaca": 1347311,
+      "yfinance": 7203
+    },
+    "matching": {
+      "CR": 926,
+      "Q": 279,
+      "SKYD": 2999,
+      "SW": 2999
+    },
+    "marker_rows_left_alone": 4
+  },
+  "after": {
+    "all_rows": 1347311,
+    "by_source": {
+      "alpaca": 1347311
+    },
+    "matching": {},
+    "marker_rows_left_alone": 4
+  },
+  "deleted": 7203,
+  "the_difference": 7203,
+  "expected": 7203,
+  "a_copy_was_kept_as": "raw/removed/yahoo_rows_2026-12-07.json"
+}

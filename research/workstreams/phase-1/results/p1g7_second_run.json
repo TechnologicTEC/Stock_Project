@@ -1,0 +1,555 @@
+{
+  "run": {
+    "repo_commit": "6b8b02854ed1d6646c7728151295248492c45e8d",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, research/registry/phase-1.yaml (second_calibration_run_of_p1_g7) and research/CHANGELOG.md ('a fresh session, 1:50pm'), all committed before the run",
+  "what_this_is": "gate P1-G7's second run, with the remedy for long holds; a check of the tool on noise, not a test of a signal",
+  "seed": 8122026,
+  "features": 400,
+  "accepted_range": [
+    12,
+    29
+  ],
+  "expected": 20,
+  "step": 21,
+  "holds": [
+    21,
+    63,
+    126
+  ],
+  "months": [
+    "2021-11",
+    "2024-05"
+  ],
+  "n_months": 31,
+  "the_windows_first_month": "2021-11",
+  "names_drawn_for": 544,
+  "months_by_hold": {
+    "21": {
+      "counted": 31,
+      "first": "2021-11",
+      "last": "2024-05",
+      "dropped": {},
+      "rows": 15607,
+      "rows_with_a_return": 15500
+    },
+    "63": {
+      "counted": 29,
+      "first": "2021-11",
+      "last": "2024-03",
+      "dropped": {
+        "crosses into lockbox": 2
+      },
+      "rows": 14601,
+      "rows_with_a_return": 14500,
+      "the_fixed_offsets_months": [
+        "2021-11",
+        "2022-02",
+        "2022-05",
+        "2022-08",
+        "2022-11",
+        "2023-02",
+        "2023-05",
+        "2023-08",
+        "2023-11",
+        "2024-02"
+      ],
+      "neighbouring_holds_of_the_fixed_offset_that_share_a_day": [
+        {
+          "offset": 0,
+          "entered": "2022-02-01",
+          "next_entered": "2022-05-02",
+          "trading_days_shared": 1
+        },
+        {
+          "offset": 0,
+          "entered": "2022-05-02",
+          "next_entered": "2022-08-01",
+          "trading_days_shared": 1
+        },
+        {
+          "offset": 0,
+          "entered": "2022-11-01",
+          "next_entered": "2023-02-01",
+          "trading_days_shared": 1
+        },
+        {
+          "offset": 0,
+          "entered": "2023-02-01",
+          "next_entered": "2023-05-01",
+          "trading_days_shared": 2
+        },
+        {
+          "offset": 0,
+          "entered": "2023-11-01",
+          "next_entered": "2024-02-01",
+          "trading_days_shared": 1
+        }
+      ]
+    },
+    "126": {
+      "counted": 25,
+      "first": "2021-11",
+      "last": "2023-11",
+      "dropped": {
+        "crosses into lockbox": 6
+      },
+      "rows": 12589,
+      "rows_with_a_return": 12500,
+      "the_fixed_offsets_months": [
+        "2021-11",
+        "2022-05",
+        "2022-11",
+        "2023-05",
+        "2023-11"
+      ],
+      "neighbouring_holds_of_the_fixed_offset_that_share_a_day": [
+        {
+          "offset": 0,
+          "entered": "2021-11-01",
+          "next_entered": "2022-05-02",
+          "trading_days_shared": 1
+        },
+        {
+          "offset": 0,
+          "entered": "2022-11-01",
+          "next_entered": "2023-05-01",
+          "trading_days_shared": 3
+        }
+      ]
+    }
+  },
+  "the_returns_tables_are_the_ones_already_measured_on": true,
+  "the_tie": {
+    "each": {
+      "plain, 21 trading days": {
+        "through_the_harness": {
+          "n_dates": 31,
+          "mean": 0.005915494136935159,
+          "t": 0.6475621354657515,
+          "t_bar": 2.0422724563012378
+        },
+        "direct": {
+          "n_dates": 31,
+          "mean": 0.005915494136935159,
+          "t": 0.6475621354657515,
+          "t_bar": 2.0422724563012378
+        },
+        "gaps": {
+          "mean": 0.0,
+          "t": 0.0,
+          "t_bar": 0.0
+        },
+        "the_harnesss_verdict_is_as_it_should_be": true,
+        "the_same": true
+      },
+      "plain, 63 trading days": {
+        "through_the_harness": {
+          "n_dates": 10,
+          "mean": -0.017730272521090083,
+          "t": -1.1567467387738006,
+          "t_bar": 2.262157162798205
+        },
+        "direct": {
+          "n_dates": 10,
+          "mean": -0.017730272521090083,
+          "t": -1.1567467387738006,
+          "t_bar": 2.262157162798205
+        },
+        "gaps": {
+          "mean": 0.0,
+          "t": 0.0,
+          "t_bar": 0.0
+        },
+        "the_harnesss_verdict_is_as_it_should_be": true,
+        "the_same": true
+      },
+      "plain, 126 trading days": {
+        "through_the_harness": {
+          "n_dates": 5,
+          "mean": 0.0029363829455317848,
+          "t": 0.11291684068596766,
+          "t_bar": 2.7764451051977934
+        },
+        "direct": {
+          "n_dates": 5,
+          "mean": 0.0029363829455317848,
+          "t": 0.11291684068596766,
+          "t_bar": 2.7764451051977934
+        },
+        "gaps": {
+          "mean": 0.0,
+          "t": 0.0,
+          "t_bar": 0.0
+        },
+        "the_harnesss_verdict_is_as_it_should_be": true,
+        "the_same": true
+      },
+      "sticky, 21 trading days": {
+        "through_the_harness": {
+          "n_dates": 31,
+          "mean": 0.006835959889594535,
+          "t": 0.7227870032421925,
+          "t_bar": 2.0422724563012378
+        },
+        "direct": {
+          "n_dates": 31,
+          "mean": 0.006835959889594535,
+          "t": 0.7227870032421925,
+          "t_bar": 2.0422724563012378
+        },
+        "gaps": {
+          "mean": 0.0,
+          "t": 0.0,
+          "t_bar": 0.0
+        },
+        "the_harnesss_verdict_is_as_it_should_be": true,
+        "the_same": true
+      },
+      "sticky, 63 trading days": {
+        "through_the_harness": {
+          "n_dates": 10,
+          "mean": 0.015896809187236745,
+          "t": 1.1687427875502194,
+          "t_bar": 2.262157162798205
+        },
+        "direct": {
+          "n_dates": 10,
+          "mean": 0.015896809187236745,
+          "t": 1.1687427875502194,
+          "t_bar": 2.262157162798205
+        },
+        "gaps": {
+          "mean": 0.0,
+          "t": 0.0,
+          "t_bar": 0.0
+        },
+        "the_harnesss_verdict_is_as_it_should_be": true,
+        "the_same": true
+      },
+      "sticky, 126 trading days": {
+        "through_the_harness": {
+          "n_dates": 5,
+          "mean": 0.018968408673634696,
+          "t": 2.00390995342355,
+          "t_bar": 2.7764451051977934
+        },
+        "direct": {
+          "n_dates": 5,
+          "mean": 0.018968408673634696,
+          "t": 2.00390995342355,
+          "t_bar": 2.7764451051977934
+        },
+        "gaps": {
+          "mean": 0.0,
+          "t": 0.0,
+          "t_bar": 0.0
+        },
+        "the_harnesss_verdict_is_as_it_should_be": true,
+        "the_same": true
+      }
+    },
+    "holds": true,
+    "within": 1e-12
+  },
+  "the_six_counts": {
+    "plain, 21 trading days": 23,
+    "plain, 63 trading days": 14,
+    "plain, 126 trading days": 13,
+    "sticky, 21 trading days": 37,
+    "sticky, 63 trading days": 26,
+    "sticky, 126 trading days": 20
+  },
+  "inside_the_range": {
+    "plain, 21 trading days": true,
+    "plain, 63 trading days": true,
+    "plain, 126 trading days": true,
+    "sticky, 21 trading days": false,
+    "sticky, 63 trading days": true,
+    "sticky, 126 trading days": true
+  },
+  "detail": {
+    "plain, 21 trading days": {
+      "judged_by": "the ordinary t on every month, against the exact Student's t at the dates less one",
+      "dates": 31,
+      "bar": 2.0422724563012378,
+      "clear": 23,
+      "spread_of_the_t": 1.0867294496106654,
+      "a_students_t_has_by_itself": 1.0350983390135313
+    },
+    "plain, 63 trading days": {
+      "judged_by": "the remedy: the ordinary t on the fixed offset, against the exact Student's t at its dates less one",
+      "dates": 10,
+      "bar": 2.262157162798205,
+      "clear": 14,
+      "spread_of_the_t": 1.0509355637356466,
+      "a_students_t_has_by_itself": 1.1338934190276817,
+      "each_offset_no_pass_mark_but_the_first": [
+        {
+          "offset": 0,
+          "first_month": "2021-11",
+          "dates": 10,
+          "bar_exact_students_t_at_the_dates_less_one": 2.262157162798205,
+          "clear": 14,
+          "no_t": 0,
+          "spread_of_the_t": 1.0509355637356466,
+          "a_students_t_has_by_itself": 1.1338934190276817
+        },
+        {
+          "offset": 1,
+          "first_month": "2021-12",
+          "dates": 10,
+          "bar_exact_students_t_at_the_dates_less_one": 2.262157162798205,
+          "clear": 25,
+          "no_t": 0,
+          "spread_of_the_t": 1.2397197429156295,
+          "a_students_t_has_by_itself": 1.1338934190276817
+        },
+        {
+          "offset": 2,
+          "first_month": "2022-01",
+          "dates": 9,
+          "bar_exact_students_t_at_the_dates_less_one": 2.306004135204166,
+          "clear": 17,
+          "no_t": 0,
+          "spread_of_the_t": 1.1631071159930815,
+          "a_students_t_has_by_itself": 1.1547005383792515
+        }
+      ],
+      "every_month_no_pass_mark": {
+        "dates": 29,
+        "independent_dates": 9.666666666666666,
+        "bar": 2.275489702909206,
+        "clear_by_the_platforms_t": 0,
+        "clear_by_the_newey_west_t": 17,
+        "spread_of_the_platforms_t": 0.5787035440711366,
+        "spread_of_the_newey_west_t": 1.105969464583405
+      }
+    },
+    "plain, 126 trading days": {
+      "judged_by": "the remedy: the ordinary t on the fixed offset, against the exact Student's t at its dates less one",
+      "dates": 5,
+      "bar": 2.7764451051977934,
+      "clear": 13,
+      "spread_of_the_t": 1.361132779433335,
+      "a_students_t_has_by_itself": 1.4142135623730951,
+      "each_offset_no_pass_mark_but_the_first": [
+        {
+          "offset": 0,
+          "first_month": "2021-11",
+          "dates": 5,
+          "bar_exact_students_t_at_the_dates_less_one": 2.7764451051977934,
+          "clear": 13,
+          "no_t": 0,
+          "spread_of_the_t": 1.361132779433335,
+          "a_students_t_has_by_itself": 1.4142135623730951
+        },
+        {
+          "offset": 1,
+          "first_month": "2021-12",
+          "dates": 4,
+          "bar_exact_students_t_at_the_dates_less_one": 3.1824463052837078,
+          "clear": 24,
+          "no_t": 0,
+          "spread_of_the_t": 1.8897064365463871,
+          "a_students_t_has_by_itself": 1.7320508075688772
+        },
+        {
+          "offset": 2,
+          "first_month": "2022-01",
+          "dates": 4,
+          "bar_exact_students_t_at_the_dates_less_one": 3.1824463052837078,
+          "clear": 24,
+          "no_t": 0,
+          "spread_of_the_t": 1.7918925613908379,
+          "a_students_t_has_by_itself": 1.7320508075688772
+        },
+        {
+          "offset": 3,
+          "first_month": "2022-02",
+          "dates": 4,
+          "bar_exact_students_t_at_the_dates_less_one": 3.1824463052837078,
+          "clear": 19,
+          "no_t": 0,
+          "spread_of_the_t": 1.4144008499503882,
+          "a_students_t_has_by_itself": 1.7320508075688772
+        },
+        {
+          "offset": 4,
+          "first_month": "2022-03",
+          "dates": 4,
+          "bar_exact_students_t_at_the_dates_less_one": 3.1824463052837078,
+          "clear": 19,
+          "no_t": 0,
+          "spread_of_the_t": 1.8067763841069824,
+          "a_students_t_has_by_itself": 1.7320508075688772
+        },
+        {
+          "offset": 5,
+          "first_month": "2022-04",
+          "dates": 4,
+          "bar_exact_students_t_at_the_dates_less_one": 3.1824463052837078,
+          "clear": 18,
+          "no_t": 0,
+          "spread_of_the_t": 1.56460088265307,
+          "a_students_t_has_by_itself": 1.7320508075688772
+        }
+      ],
+      "every_month_no_pass_mark": {
+        "dates": 25,
+        "independent_dates": 4.166666666666666,
+        "bar": 3.0897563674042,
+        "clear_by_the_platforms_t": 0,
+        "clear_by_the_newey_west_t": 8,
+        "spread_of_the_platforms_t": 0.40402445125640196,
+        "spread_of_the_newey_west_t": 1.271123121632748
+      }
+    },
+    "sticky, 21 trading days": {
+      "judged_by": "the ordinary t on every month, against the exact Student's t at the dates less one",
+      "dates": 31,
+      "bar": 2.0422724563012378,
+      "clear": 37,
+      "spread_of_the_t": 1.2069837206347087,
+      "a_students_t_has_by_itself": 1.0350983390135313
+    },
+    "sticky, 63 trading days": {
+      "judged_by": "the remedy: the ordinary t on the fixed offset, against the exact Student's t at its dates less one",
+      "dates": 10,
+      "bar": 2.262157162798205,
+      "clear": 26,
+      "spread_of_the_t": 1.145628079550994,
+      "a_students_t_has_by_itself": 1.1338934190276817,
+      "each_offset_no_pass_mark_but_the_first": [
+        {
+          "offset": 0,
+          "first_month": "2021-11",
+          "dates": 10,
+          "bar_exact_students_t_at_the_dates_less_one": 2.262157162798205,
+          "clear": 26,
+          "no_t": 0,
+          "spread_of_the_t": 1.145628079550994,
+          "a_students_t_has_by_itself": 1.1338934190276817
+        },
+        {
+          "offset": 1,
+          "first_month": "2021-12",
+          "dates": 10,
+          "bar_exact_students_t_at_the_dates_less_one": 2.262157162798205,
+          "clear": 29,
+          "no_t": 0,
+          "spread_of_the_t": 1.2864592757976316,
+          "a_students_t_has_by_itself": 1.1338934190276817
+        },
+        {
+          "offset": 2,
+          "first_month": "2022-01",
+          "dates": 9,
+          "bar_exact_students_t_at_the_dates_less_one": 2.306004135204166,
+          "clear": 28,
+          "no_t": 0,
+          "spread_of_the_t": 1.2448944287721602,
+          "a_students_t_has_by_itself": 1.1547005383792515
+        }
+      ],
+      "every_month_no_pass_mark": {
+        "dates": 29,
+        "independent_dates": 9.666666666666666,
+        "bar": 2.275489702909206,
+        "clear_by_the_platforms_t": 22,
+        "clear_by_the_newey_west_t": 51,
+        "spread_of_the_platforms_t": 1.1511371971368094,
+        "spread_of_the_newey_west_t": 1.5237497987069557
+      }
+    },
+    "sticky, 126 trading days": {
+      "judged_by": "the remedy: the ordinary t on the fixed offset, against the exact Student's t at its dates less one",
+      "dates": 5,
+      "bar": 2.7764451051977934,
+      "clear": 20,
+      "spread_of_the_t": 1.4214044727368176,
+      "a_students_t_has_by_itself": 1.4142135623730951,
+      "each_offset_no_pass_mark_but_the_first": [
+        {
+          "offset": 0,
+          "first_month": "2021-11",
+          "dates": 5,
+          "bar_exact_students_t_at_the_dates_less_one": 2.7764451051977934,
+          "clear": 20,
+          "no_t": 0,
+          "spread_of_the_t": 1.4214044727368176,
+          "a_students_t_has_by_itself": 1.4142135623730951
+        },
+        {
+          "offset": 1,
+          "first_month": "2021-12",
+          "dates": 4,
+          "bar_exact_students_t_at_the_dates_less_one": 3.1824463052837078,
+          "clear": 25,
+          "no_t": 0,
+          "spread_of_the_t": 2.0444787528939883,
+          "a_students_t_has_by_itself": 1.7320508075688772
+        },
+        {
+          "offset": 2,
+          "first_month": "2022-01",
+          "dates": 4,
+          "bar_exact_students_t_at_the_dates_less_one": 3.1824463052837078,
+          "clear": 21,
+          "no_t": 0,
+          "spread_of_the_t": 1.5752215406645662,
+          "a_students_t_has_by_itself": 1.7320508075688772
+        },
+        {
+          "offset": 3,
+          "first_month": "2022-02",
+          "dates": 4,
+          "bar_exact_students_t_at_the_dates_less_one": 3.1824463052837078,
+          "clear": 27,
+          "no_t": 0,
+          "spread_of_the_t": 1.9448919963220115,
+          "a_students_t_has_by_itself": 1.7320508075688772
+        },
+        {
+          "offset": 4,
+          "first_month": "2022-03",
+          "dates": 4,
+          "bar_exact_students_t_at_the_dates_less_one": 3.1824463052837078,
+          "clear": 27,
+          "no_t": 0,
+          "spread_of_the_t": 1.789397085417064,
+          "a_students_t_has_by_itself": 1.7320508075688772
+        },
+        {
+          "offset": 5,
+          "first_month": "2022-04",
+          "dates": 4,
+          "bar_exact_students_t_at_the_dates_less_one": 3.1824463052837078,
+          "clear": 26,
+          "no_t": 0,
+          "spread_of_the_t": 1.9931803531275856,
+          "a_students_t_has_by_itself": 1.7320508075688772
+        }
+      ],
+      "every_month_no_pass_mark": {
+        "dates": 25,
+        "independent_dates": 4.166666666666666,
+        "bar": 3.0897563674042,
+        "clear_by_the_platforms_t": 12,
+        "clear_by_the_newey_west_t": 45,
+        "spread_of_the_platforms_t": 1.3442195651569118,
+        "spread_of_the_newey_west_t": 2.1016664265571023
+      }
+    }
+  },
+  "names_the_lab_could_not_load": {},
+  "passes": false,
+  "minutes": 2.7
+}

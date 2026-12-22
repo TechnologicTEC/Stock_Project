@@ -1,0 +1,956 @@
+{
+  "run": {
+    "repo_commit": "6461139834d64bfe60e76b31e15bae02a7b07cfb",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "levels only: an adjusted close against the close as traded on the same day, on two days; no return",
+  "rule": "this script's docstring, committed before the run",
+  "rows_checked": 21,
+  "by_kind": {
+    "spin-off factor": {
+      "rows": 10,
+      "hold": 10,
+      "failed": 0,
+      "no_bar_before_the_day": 0
+    },
+    "no return across": {
+      "rows": 5,
+      "hold": 5,
+      "failed": 0,
+      "no_bar_before_the_day": 0
+    },
+    "remove": {
+      "rows": 2,
+      "hold": 2,
+      "failed": 0,
+      "no_bar_before_the_day": 0
+    },
+    "split 1/3 and spin-off factor": {
+      "rows": 3,
+      "hold": 3,
+      "failed": 0,
+      "no_bar_before_the_day": 0
+    },
+    "split 2": {
+      "rows": 1,
+      "hold": 1,
+      "failed": 0,
+      "no_bar_before_the_day": 0
+    }
+  },
+  "failed": [],
+  "fully_adjusted_rows_that_differ_beyond_rounding": [
+    {
+      "key": "SLGN",
+      "day": "2017-05-30",
+      "kind": "split 2",
+      "the_factor_it_implies_on_the_day": 0.998519,
+      "gap": 0.040176,
+      "rounding_allows": 0.01396
+    }
+  ],
+  "rows_with_no_bar_before_the_day": [],
+  "passes": true,
+  "each": [
+    {
+      "key": "APTV",
+      "day": "2017-12-05",
+      "kind": "spin-off factor",
+      "why": "spin-off (Delphi Technologies)",
+      "file": "first",
+      "the_day_before": "2017-12-04",
+      "as_traded": {
+        "the_day_before": 104.3,
+        "the_day": 88.77
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 312.9,
+          "the_day": 88.77
+        },
+        "after_the_fix_the_day_before": 86.044834,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.824974,
+        "the_doors_multiplier": 0.27499148,
+        "expected_the_day_before": 86.044834,
+        "gap": 0.0,
+        "rounding_allows": 0.015193,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.0
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 259.06,
+          "the_day": 73.49
+        },
+        "after_the_fix_the_day_before": 71.239293,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.824974,
+        "the_doors_multiplier": 0.27499148,
+        "expected_the_day_before": 71.233918,
+        "gap": 0.005375,
+        "rounding_allows": 0.013649,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.000075
+      }
+    },
+    {
+      "key": "ARNC",
+      "day": "2020-04-01",
+      "kind": "no return across",
+      "why": "spin-off (Arconic Corporation); the parent trades on as HWM under another key and no filing read states the new company'",
+      "file": "first",
+      "the_day_before": "2020-03-31",
+      "as_traded": {
+        "the_day_before": 16.06,
+        "the_day": 6.92
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 64.24,
+          "the_day": 6.92
+        },
+        "after_the_fix_the_day_before": 64.24,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "no_close_changed": true
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 64.24,
+          "the_day": 6.92
+        },
+        "after_the_fix_the_day_before": 64.24,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "no_close_changed": true
+      },
+      "stretches": {
+        "one_ends_on_the_day_before_with_no_return_across": true,
+        "its_reason": "ruled on the split lists, 2020-04-01: spin-off (Arconic Corporation); the parent trades on as HWM under another key and no filing read states the new company's symbol; the bars under this key from the day are not shown to be the parent's. No member month is touched. FOR TANE",
+        "one_starts_on_the_day": true,
+        "stretches_of_the_name": 2
+      }
+    },
+    {
+      "key": "CIVI",
+      "day": "2017-05-01",
+      "kind": "no return across",
+      "why": "a reorganisation in bankruptcy; the later bars are a separate stretch",
+      "file": "first",
+      "the_day_before": "2017-04-28",
+      "as_traded": {
+        "the_day_before": 0.505,
+        "the_day": 39.2
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 56.35,
+          "the_day": 39.2
+        },
+        "after_the_fix_the_day_before": 56.35,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "no_close_changed": true
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 37.17,
+          "the_day": 25.86
+        },
+        "after_the_fix_the_day_before": 37.17,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "no_close_changed": true
+      },
+      "stretches": {
+        "one_ends_on_the_day_before_with_no_return_across": true,
+        "its_reason": "ruled on the split lists, 2017-05-01: a reorganisation in bankruptcy; the later bars are a separate stretch",
+        "one_starts_on_the_day": true,
+        "stretches_of_the_name": 2
+      }
+    },
+    {
+      "key": "CMD",
+      "day": "2016-07-25",
+      "kind": "remove",
+      "why": "data error: no event in the filings read",
+      "file": "first",
+      "the_day_before": "2016-07-22",
+      "as_traded": {
+        "the_day_before": 65.93,
+        "the_day": 65.11
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 21.98,
+          "the_day": 65.11
+        },
+        "after_the_fix_the_day_before": 65.930179,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 1.0,
+        "the_doors_multiplier": 2.99955317,
+        "expected_the_day_before": 65.93,
+        "gap": 0.000179,
+        "rounding_allows": 0.030124,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.000003
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 21.83,
+          "the_day": 64.67
+        },
+        "after_the_fix_the_day_before": 65.480246,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 1.0,
+        "the_doors_multiplier": 2.99955317,
+        "expected_the_day_before": 65.484459,
+        "gap": 0.004213,
+        "rounding_allows": 0.030056,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 0.999936
+      }
+    },
+    {
+      "key": "CNX",
+      "day": "2017-11-29",
+      "kind": "spin-off factor",
+      "why": "spin-off (the coal company)",
+      "file": "first",
+      "the_day_before": "2017-11-28",
+      "as_traded": {
+        "the_day_before": 16.16,
+        "the_day": 13.5
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 129.28,
+          "the_day": 13.5
+        },
+        "after_the_fix_the_day_before": 13.300412,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.823045,
+        "the_doors_multiplier": 0.10288066,
+        "expected_the_day_before": 13.300412,
+        "gap": 0.0,
+        "rounding_allows": 0.014482,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.0
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 129.28,
+          "the_day": 13.5
+        },
+        "after_the_fix_the_day_before": 13.300412,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.823045,
+        "the_doors_multiplier": 0.10288066,
+        "expected_the_day_before": 13.300412,
+        "gap": 0.0,
+        "rounding_allows": 0.014482,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.0
+      }
+    },
+    {
+      "key": "CYH",
+      "day": "2016-05-02",
+      "kind": "spin-off factor",
+      "why": "spin-off (Quorum Health)",
+      "file": "first",
+      "the_day_before": "2016-04-29",
+      "as_traded": {
+        "the_day_before": 19.08,
+        "the_day": 15.74
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 76.32,
+          "the_day": 15.74
+        },
+        "after_the_fix_the_day_before": 15.797959,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.827985,
+        "the_doors_multiplier": 0.20699632,
+        "expected_the_day_before": 15.797959,
+        "gap": 0.0,
+        "rounding_allows": 0.015212,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.0
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 76.32,
+          "the_day": 15.74
+        },
+        "after_the_fix_the_day_before": 15.797959,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.827985,
+        "the_doors_multiplier": 0.20699632,
+        "expected_the_day_before": 15.797959,
+        "gap": 0.0,
+        "rounding_allows": 0.015212,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.0
+      }
+    },
+    {
+      "key": "DD",
+      "day": "2019-06-03",
+      "kind": "split 1/3 and spin-off factor",
+      "why": "a one-for-three reverse split with a spin-off the same day",
+      "file": "first",
+      "the_day_before": "2019-05-31",
+      "as_traded": {
+        "the_day_before": 30.52,
+        "the_day": 76.1
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 193.78,
+          "the_day": 228.3
+        },
+        "after_the_fix_the_day_before": 207.146447,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 2.262412,
+        "the_doors_multiplier": 1.06897743,
+        "expected_the_day_before": 207.146447,
+        "gap": 0.0,
+        "rounding_allows": 0.057428,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.0
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 70.21,
+          "the_day": 82.72
+        },
+        "after_the_fix_the_day_before": 75.052906,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 2.262412,
+        "the_doors_multiplier": 1.06897743,
+        "expected_the_day_before": 75.055428,
+        "gap": 0.002522,
+        "rounding_allows": 0.027109,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 0.999966
+      }
+    },
+    {
+      "key": "EBS",
+      "day": "2016-08-01",
+      "kind": "remove",
+      "why": "spin-off (Aptevo); NO FIRST CLOSE PASSES THE CHECK: Alpaca's bars for APVO begin on 25 July 2016 and not on the listed d",
+      "file": "first",
+      "the_day_before": "2016-07-29",
+      "as_traded": {
+        "the_day_before": 33.39,
+        "the_day": 30.97
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 66.78,
+          "the_day": 30.97
+        },
+        "after_the_fix_the_day_before": 33.39,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 1.0,
+        "the_doors_multiplier": 0.5,
+        "expected_the_day_before": 33.39,
+        "gap": 0.0,
+        "rounding_allows": 0.018281,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.0
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 66.78,
+          "the_day": 30.97
+        },
+        "after_the_fix_the_day_before": 33.39,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 1.0,
+        "the_doors_multiplier": 0.5,
+        "expected_the_day_before": 33.39,
+        "gap": 0.0,
+        "rounding_allows": 0.018281,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.0
+      }
+    },
+    {
+      "key": "EQT",
+      "day": "2018-11-13",
+      "kind": "spin-off factor",
+      "why": "spin-off (Equitrans Midstream)",
+      "file": "first",
+      "the_day_before": "2018-11-12",
+      "as_traded": {
+        "the_day_before": 34.64,
+        "the_day": 18.56
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 43.3,
+          "the_day": 18.56
+        },
+        "after_the_fix_the_day_before": 18.227444,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.526196,
+        "the_doors_multiplier": 0.42095713,
+        "expected_the_day_before": 18.227444,
+        "gap": 0.0,
+        "rounding_allows": 0.014557,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.0
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 39.57,
+          "the_day": 16.96
+        },
+        "after_the_fix_the_day_before": 16.657274,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.526196,
+        "the_doors_multiplier": 0.42095713,
+        "expected_the_day_before": 16.656112,
+        "gap": 0.001161,
+        "rounding_allows": 0.013906,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.00007
+      }
+    },
+    {
+      "key": "FNF",
+      "day": "2017-10-02",
+      "kind": "spin-off factor",
+      "why": "spin-off (Black Knight)",
+      "file": "first",
+      "the_day_before": "2017-09-29",
+      "as_traded": {
+        "the_day_before": 47.46,
+        "the_day": 34.4
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 154.78,
+          "the_day": 34.4
+        },
+        "after_the_fix_the_day_before": 34.532553,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.727604,
+        "the_doors_multiplier": 0.22310734,
+        "expected_the_day_before": 34.532089,
+        "gap": 0.000464,
+        "rounding_allows": 0.014792,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.000013
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 106.55,
+          "the_day": 23.68
+        },
+        "after_the_fix_the_day_before": 23.772087,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.727604,
+        "the_doors_multiplier": 0.22310734,
+        "expected_the_day_before": 23.770927,
+        "gap": 0.00116,
+        "rounding_allows": 0.012094,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.000049
+      }
+    },
+    {
+      "key": "HLT",
+      "day": "2017-01-04",
+      "kind": "split 1/3 and spin-off factor",
+      "why": "a one-for-three reverse split with two spin-offs the same day",
+      "file": "first",
+      "the_day_before": "2017-01-03",
+      "as_traded": {
+        "the_day_before": 27.39,
+        "the_day": 58.0
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 56.2,
+          "the_day": 58.0
+        },
+        "after_the_fix_the_day_before": 56.935796,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 2.078977,
+        "the_doors_multiplier": 1.01309245,
+        "expected_the_day_before": 56.943187,
+        "gap": 0.007391,
+        "rounding_allows": 0.025278,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 0.99987
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 54.03,
+          "the_day": 55.75
+        },
+        "after_the_fix_the_day_before": 54.737385,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 2.078977,
+        "the_doors_multiplier": 1.01309245,
+        "expected_the_day_before": 54.734184,
+        "gap": 0.003201,
+        "rounding_allows": 0.024684,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.000058
+      }
+    },
+    {
+      "key": "IR",
+      "day": "2020-03-02",
+      "kind": "no return across",
+      "why": "a merger's exchange ratio; not one for one",
+      "file": "first",
+      "the_day_before": "2020-02-28",
+      "as_traded": {
+        "the_day_before": 32.79,
+        "the_day": 32.8
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 37.16,
+          "the_day": 32.8
+        },
+        "after_the_fix_the_day_before": 37.16,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "no_close_changed": true
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 36.1,
+          "the_day": 31.87
+        },
+        "after_the_fix_the_day_before": 36.1,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "no_close_changed": true
+      },
+      "stretches": {
+        "one_ends_on_the_day_before_with_no_return_across": true,
+        "its_reason": "ruled on the split lists, 2020-03-02: a merger's exchange ratio; not one for one",
+        "one_starts_on_the_day": true,
+        "stretches_of_the_name": 2
+      }
+    },
+    {
+      "key": "JCI",
+      "day": "2016-09-06",
+      "kind": "no return across",
+      "why": "a merger; the 0.955 is the other company's consolidation; the member's shares became cash and 0.8357 of a share",
+      "file": "first",
+      "the_day_before": "2016-09-02",
+      "as_traded": {
+        "the_day_before": 45.45,
+        "the_day": 48.9
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 47.59,
+          "the_day": 48.9
+        },
+        "after_the_fix_the_day_before": 47.59,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "no_close_changed": true
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 38.58,
+          "the_day": 39.64
+        },
+        "after_the_fix_the_day_before": 38.58,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "no_close_changed": true
+      },
+      "stretches": {
+        "one_ends_on_the_day_before_with_no_return_across": true,
+        "its_reason": "ruled on the split lists, 2016-09-06: a merger; the 0.955 is the other company's consolidation; the member's shares became cash and 0.8357 of a share",
+        "one_starts_on_the_day": true,
+        "stretches_of_the_name": 2
+      }
+    },
+    {
+      "key": "RRD",
+      "day": "2016-10-03",
+      "kind": "split 1/3 and spin-off factor",
+      "why": "a one-for-three reverse split with two spin-offs the same day",
+      "file": "first",
+      "the_day_before": "2016-09-30",
+      "as_traded": {
+        "the_day_before": 15.72,
+        "the_day": 23.81
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 125.76,
+          "the_day": 23.81
+        },
+        "after_the_fix_the_day_before": 26.021195,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 1.655292,
+        "the_doors_multiplier": 0.20691153,
+        "expected_the_day_before": 26.021195,
+        "gap": 0.0,
+        "rounding_allows": 0.02024,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.0
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 106.97,
+          "the_day": 20.25
+        },
+        "after_the_fix_the_day_before": 22.133327,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 1.655292,
+        "the_doors_multiplier": 0.20691153,
+        "expected_the_day_before": 22.130583,
+        "gap": 0.002743,
+        "rounding_allows": 0.018185,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.000124
+      }
+    },
+    {
+      "key": "RTX",
+      "day": "2020-04-03",
+      "kind": "spin-off factor",
+      "why": "spin-offs (Otis and Carrier)",
+      "file": "first",
+      "the_day_before": "2020-04-02",
+      "as_traded": {
+        "the_day_before": 86.01,
+        "the_day": 49.93
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 172.02,
+          "the_day": 49.93
+        },
+        "after_the_fix_the_day_before": 47.447567,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.551652,
+        "the_doors_multiplier": 0.27582588,
+        "expected_the_day_before": 47.447567,
+        "gap": 0.0,
+        "rounding_allows": 0.01364,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.0
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 147.65,
+          "the_day": 42.86
+        },
+        "after_the_fix_the_day_before": 40.725691,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.551652,
+        "the_doors_multiplier": 0.27582588,
+        "expected_the_day_before": 40.729075,
+        "gap": 0.003385,
+        "rounding_allows": 0.012577,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 0.999917
+      }
+    },
+    {
+      "key": "SLGN",
+      "day": "2017-05-30",
+      "kind": "split 2",
+      "why": "a two-for-one split missing from the lists and from the price series",
+      "file": "first",
+      "the_day_before": "2017-05-26",
+      "as_traded": {
+        "the_day_before": 62.79,
+        "the_day": 31.47
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 62.79,
+          "the_day": 31.47
+        },
+        "after_the_fix_the_day_before": 31.395,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.5,
+        "the_doors_multiplier": 0.5,
+        "expected_the_day_before": 31.395,
+        "gap": 0.0,
+        "rounding_allows": 0.014976,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.0
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 54.19,
+          "the_day": 27.2
+        },
+        "after_the_fix_the_day_before": 27.095,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.5,
+        "the_doors_multiplier": 0.5,
+        "expected_the_day_before": 27.135176,
+        "gap": 0.040176,
+        "rounding_allows": 0.01396,
+        "equal_within_rounding": false,
+        "ratio_of_fixed_to_expected": 0.998519
+      }
+    },
+    {
+      "key": "SRC",
+      "day": "2018-06-01",
+      "kind": "spin-off factor",
+      "why": "spin-off (Spirit MTA REIT)",
+      "file": "first",
+      "the_day_before": "2018-05-31",
+      "as_traded": {
+        "the_day_before": 8.76,
+        "the_day": 7.64
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 438.0,
+          "the_day": 38.2
+        },
+        "after_the_fix_the_day_before": 39.129093,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.893358,
+        "the_doors_multiplier": 0.08933583,
+        "expected_the_day_before": 39.129093,
+        "gap": 0.0,
+        "rounding_allows": 0.05351,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.0
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 304.95,
+          "the_day": 26.6
+        },
+        "after_the_fix_the_day_before": 27.242961,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.893358,
+        "the_doors_multiplier": 0.08933583,
+        "expected_the_day_before": 27.24696,
+        "gap": 0.003999,
+        "rounding_allows": 0.038952,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 0.999853
+      }
+    },
+    {
+      "key": "SW",
+      "day": "2016-05-16",
+      "kind": "no return across",
+      "why": "not settled after the next report was read",
+      "file": "first",
+      "the_day_before": "2016-05-13",
+      "as_traded": {
+        "the_day_before": 42.56,
+        "the_day": 39.63
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 255.46,
+          "the_day": 39.63
+        },
+        "after_the_fix_the_day_before": 255.46,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "no_close_changed": true
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 186.22,
+          "the_day": 28.89
+        },
+        "after_the_fix_the_day_before": 186.22,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "no_close_changed": true
+      },
+      "stretches": {
+        "one_ends_on_the_day_before_with_no_return_across": true,
+        "its_reason": "ruled on the split lists, 2016-05-16: not settled after the next report was read",
+        "one_starts_on_the_day": true,
+        "stretches_of_the_name": 2
+      }
+    },
+    {
+      "key": "TGNA",
+      "day": "2017-06-01",
+      "kind": "spin-off factor",
+      "why": "spin-off (Cars.com)",
+      "file": "first",
+      "the_day_before": "2017-05-31",
+      "as_traded": {
+        "the_day_before": 23.74,
+        "the_day": 15.35
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 71.22,
+          "the_day": 15.35
+        },
+        "after_the_fix_the_day_before": 14.908319,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.627983,
+        "the_doors_multiplier": 0.2093277,
+        "expected_the_day_before": 14.908319,
+        "gap": 0.0,
+        "rounding_allows": 0.013899,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.0
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 57.86,
+          "the_day": 12.47
+        },
+        "after_the_fix_the_day_before": 12.111701,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.627983,
+        "the_doors_multiplier": 0.2093277,
+        "expected_the_day_before": 12.111188,
+        "gap": 0.000513,
+        "rounding_allows": 0.012399,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.000042
+      }
+    },
+    {
+      "key": "TRN",
+      "day": "2018-11-01",
+      "kind": "spin-off factor",
+      "why": "spin-off (Arcosa)",
+      "file": "first",
+      "the_day_before": "2018-10-31",
+      "as_traded": {
+        "the_day_before": 28.55,
+        "the_day": 22.72
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 85.65,
+          "the_day": 22.72
+        },
+        "after_the_fix_the_day_before": 20.342547,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.712524,
+        "the_doors_multiplier": 0.23750784,
+        "expected_the_day_before": 20.342547,
+        "gap": 0.0,
+        "rounding_allows": 0.013704,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.0
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 63.49,
+          "the_day": 16.84
+        },
+        "after_the_fix_the_day_before": 15.079373,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.712524,
+        "the_doors_multiplier": 0.23750784,
+        "expected_the_day_before": 15.077838,
+        "gap": 0.001535,
+        "rounding_allows": 0.011623,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.000102
+      }
+    },
+    {
+      "key": "WRK",
+      "day": "2016-05-16",
+      "kind": "spin-off factor",
+      "why": "spin-off (Ingevity)",
+      "file": "first",
+      "the_day_before": "2016-05-13",
+      "as_traded": {
+        "the_day_before": 42.56,
+        "the_day": 39.63
+      },
+      "split_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 255.46,
+          "the_day": 39.63
+        },
+        "after_the_fix_the_day_before": 38.240297,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.898504,
+        "the_doors_multiplier": 0.14969192,
+        "expected_the_day_before": 38.240314,
+        "gap": 1.8e-05,
+        "rounding_allows": 0.01489,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 1.0
+      },
+      "fully_adjusted": {
+        "before_the_fix": {
+          "the_day_before": 186.22,
+          "the_day": 28.89
+        },
+        "after_the_fix_the_day_before": 27.875629,
+        "closes_from_the_day_unchanged": true,
+        "closes_before_the_day_all_multiplied_by_the_one_figure": true,
+        "the_right_factor": 0.898504,
+        "the_doors_multiplier": 0.14969192,
+        "expected_the_day_before": 27.876929,
+        "gap": 0.0013,
+        "rounding_allows": 0.012365,
+        "equal_within_rounding": true,
+        "ratio_of_fixed_to_expected": 0.999953
+      }
+    }
+  ]
+}

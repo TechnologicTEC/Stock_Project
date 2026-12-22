@@ -1,0 +1,14 @@
+{
+  "script": "research/workstreams/phase-1/p1c4_faster_path.py",
+  "arguments": [],
+  "commit": "00f73d9b58e4433c3aad59d3767ff14c755cbd16",
+  "started_nz": "2026-12-13 18:45:33",
+  "finished_nz": "2026-12-13 18:51:02",
+  "minutes": 5.47,
+  "exit_code": 0,
+  "error": null,
+  "files_written": [
+    "part3_p1c4_faster_path.json (the script asked for p1c4_faster_path.json)"
+  ],
+  "scratch_database_still_the_lab_s": true
+}

@@ -1,0 +1,1433 @@
+{
+  "run": {
+    "repo_commit": "68b8010d35034fd02c5ae329930e9d28daaed314",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "a measurement for Tane's choice of the share-count rule; no rule is chosen; no price, return or score was read",
+  "name_dates": {
+    "all": 119347,
+    "sp500": 66547,
+    "sp500, months before 2021-09": 34336,
+    "sp500, months from 2021-09": 32211,
+    "sp400": 52800,
+    "sp400, months before 2021-09": 27200,
+    "sp400, months from 2021-09": 25600
+  },
+  "companies_with_a_facts_file": 1406,
+  "names": 1612,
+  "inventory_tags_counted_in_shares_by_companies_using_them": [
+    {
+      "tag": "us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding",
+      "companies": 1387,
+      "share_of_companies": 98.6
+    },
+    {
+      "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+      "companies": 1385,
+      "share_of_companies": 98.5
+    },
+    {
+      "tag": "dei:EntityCommonStockSharesOutstanding",
+      "companies": 1307,
+      "share_of_companies": 93.0
+    },
+    {
+      "tag": "us-gaap:CommonStockSharesAuthorized",
+      "companies": 1306,
+      "share_of_companies": 92.9
+    },
+    {
+      "tag": "us-gaap:CommonStockSharesIssued",
+      "companies": 1257,
+      "share_of_companies": 89.4
+    },
+    {
+      "tag": "us-gaap:AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount",
+      "companies": 1115,
+      "share_of_companies": 79.3
+    },
+    {
+      "tag": "us-gaap:CommonStockSharesOutstanding",
+      "companies": 1088,
+      "share_of_companies": 77.4
+    },
+    {
+      "tag": "us-gaap:PreferredStockSharesAuthorized",
+      "companies": 1057,
+      "share_of_companies": 75.2
+    },
+    {
+      "tag": "us-gaap:IncrementalCommonSharesAttributableToShareBasedPaymentArrangements",
+      "companies": 883,
+      "share_of_companies": 62.8
+    },
+    {
+      "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber",
+      "companies": 883,
+      "share_of_companies": 62.8
+    },
+    {
+      "tag": "us-gaap:StockIssuedDuringPeriodSharesStockOptionsExercised",
+      "companies": 867,
+      "share_of_companies": 61.7
+    },
+    {
+      "tag": "us-gaap:PreferredStockSharesIssued",
+      "companies": 860,
+      "share_of_companies": 61.2
+    },
+    {
+      "tag": "us-gaap:PreferredStockSharesOutstanding",
+      "companies": 775,
+      "share_of_companies": 55.1
+    },
+    {
+      "tag": "us-gaap:TreasuryStockShares",
+      "companies": 746,
+      "share_of_companies": 53.1
+    },
+    {
+      "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsExercisableNumber",
+      "companies": 713,
+      "share_of_companies": 50.7
+    },
+    {
+      "tag": "us-gaap:TreasuryStockCommonShares",
+      "companies": 663,
+      "share_of_companies": 47.2
+    },
+    {
+      "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsGrantsInPeriodGross",
+      "companies": 634,
+      "share_of_companies": 45.1
+    },
+    {
+      "tag": "us-gaap:TreasuryStockSharesAcquired",
+      "companies": 630,
+      "share_of_companies": 44.8
+    },
+    {
+      "tag": "us-gaap:WeightedAverageNumberDilutedSharesOutstandingAdjustment",
+      "companies": 541,
+      "share_of_companies": 38.5
+    },
+    {
+      "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardNumberOfSharesAvailableForGrant",
+      "companies": 521,
+      "share_of_companies": 37.1
+    },
+    {
+      "tag": "us-gaap:StockRepurchasedDuringPeriodShares",
+      "companies": 493,
+      "share_of_companies": 35.1
+    },
+    {
+      "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsForfeituresInPeriod",
+      "companies": 471,
+      "share_of_companies": 33.5
+    },
+    {
+      "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsGrantsInPeriod",
+      "companies": 402,
+      "share_of_companies": 28.6
+    },
+    {
+      "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardNumberOfSharesAuthorized",
+      "companies": 373,
+      "share_of_companies": 26.5
+    },
+    {
+      "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsGrantsInPeriod",
+      "companies": 363,
+      "share_of_companies": 25.8
+    },
+    {
+      "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsVestedAndExpectedToVestOutstandingNumber",
+      "companies": 362,
+      "share_of_companies": 25.7
+    },
+    {
+      "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsForfeituresAndExpirationsInPeriod",
+      "companies": 338,
+      "share_of_companies": 24.0
+    },
+    {
+      "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsNonvestedNumber",
+      "companies": 317,
+      "share_of_companies": 22.5
+    },
+    {
+      "tag": "us-gaap:StockRepurchasedAndRetiredDuringPeriodShares",
+      "companies": 310,
+      "share_of_companies": 22.0
+    },
+    {
+      "tag": "us-gaap:ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsVestedInPeriod",
+      "companies": 296,
+      "share_of_companies": 21.1
+    }
+  ],
+  "a_source_has_a_count_pct_of_name_dates": {
+    "all": {
+      "engine tag": {
+        "no limit": 75.8,
+        "400 days": 68.0,
+        "270 days": 63.6,
+        "200 days": 61.6,
+        "160 days": 60.5,
+        "135 days": 59.1,
+        "100 days": 44.9
+      },
+      "cover page": {
+        "no limit": 94.3,
+        "400 days": 91.3,
+        "270 days": 91.2,
+        "200 days": 91.2,
+        "160 days": 91.1,
+        "135 days": 90.9,
+        "100 days": 86.5
+      },
+      "issued": {
+        "no limit": 88.2,
+        "400 days": 82.0,
+        "270 days": 78.0,
+        "200 days": 76.2,
+        "160 days": 75.2,
+        "135 days": 73.9,
+        "100 days": 55.9
+      },
+      "average": {
+        "no limit": 97.0,
+        "400 days": 95.8,
+        "270 days": 95.6,
+        "200 days": 95.2,
+        "160 days": 95.0,
+        "135 days": 94.2,
+        "100 days": 71.9
+      }
+    },
+    "sp500": {
+      "engine tag": {
+        "no limit": 74.4,
+        "400 days": 66.5,
+        "270 days": 61.5,
+        "200 days": 59.2,
+        "160 days": 58.0,
+        "135 days": 56.6,
+        "100 days": 43.8
+      },
+      "cover page": {
+        "no limit": 94.9,
+        "400 days": 91.0,
+        "270 days": 90.9,
+        "200 days": 90.8,
+        "160 days": 90.7,
+        "135 days": 90.6,
+        "100 days": 85.6
+      },
+      "issued": {
+        "no limit": 86.7,
+        "400 days": 79.5,
+        "270 days": 75.2,
+        "200 days": 73.3,
+        "160 days": 72.3,
+        "135 days": 71.0,
+        "100 days": 54.5
+      },
+      "average": {
+        "no limit": 97.2,
+        "400 days": 96.1,
+        "270 days": 95.8,
+        "200 days": 95.5,
+        "160 days": 95.2,
+        "135 days": 94.6,
+        "100 days": 73.7
+      }
+    },
+    "sp400": {
+      "engine tag": {
+        "no limit": 77.7,
+        "400 days": 69.9,
+        "270 days": 66.3,
+        "200 days": 64.6,
+        "160 days": 63.7,
+        "135 days": 62.3,
+        "100 days": 46.4
+      },
+      "cover page": {
+        "no limit": 93.4,
+        "400 days": 91.8,
+        "270 days": 91.7,
+        "200 days": 91.6,
+        "160 days": 91.5,
+        "135 days": 91.4,
+        "100 days": 87.7
+      },
+      "issued": {
+        "no limit": 90.1,
+        "400 days": 85.2,
+        "270 days": 81.5,
+        "200 days": 79.9,
+        "160 days": 79.0,
+        "135 days": 77.6,
+        "100 days": 57.6
+      },
+      "average": {
+        "no limit": 96.7,
+        "400 days": 95.5,
+        "270 days": 95.2,
+        "200 days": 94.9,
+        "160 days": 94.7,
+        "135 days": 93.8,
+        "100 days": 69.7
+      }
+    },
+    "sp500, months before 2021-09": {
+      "engine tag": {
+        "no limit": 71.4,
+        "400 days": 64.5,
+        "270 days": 59.6,
+        "200 days": 57.5,
+        "160 days": 56.2,
+        "135 days": 54.7,
+        "100 days": 41.8
+      },
+      "cover page": {
+        "no limit": 94.7,
+        "400 days": 90.5,
+        "270 days": 90.4,
+        "200 days": 90.4,
+        "160 days": 90.3,
+        "135 days": 90.2,
+        "100 days": 84.9
+      },
+      "issued": {
+        "no limit": 85.0,
+        "400 days": 78.8,
+        "270 days": 74.5,
+        "200 days": 72.5,
+        "160 days": 71.4,
+        "135 days": 69.9,
+        "100 days": 53.1
+      },
+      "average": {
+        "no limit": 96.6,
+        "400 days": 95.3,
+        "270 days": 94.9,
+        "200 days": 94.6,
+        "160 days": 94.2,
+        "135 days": 93.5,
+        "100 days": 71.9
+      }
+    },
+    "sp400, months before 2021-09": {
+      "engine tag": {
+        "no limit": 75.3,
+        "400 days": 69.5,
+        "270 days": 66.0,
+        "200 days": 64.4,
+        "160 days": 63.4,
+        "135 days": 61.8,
+        "100 days": 45.5
+      },
+      "cover page": {
+        "no limit": 93.9,
+        "400 days": 92.3,
+        "270 days": 92.1,
+        "200 days": 92.1,
+        "160 days": 92.0,
+        "135 days": 91.8,
+        "100 days": 87.9
+      },
+      "issued": {
+        "no limit": 89.0,
+        "400 days": 84.4,
+        "270 days": 80.8,
+        "200 days": 79.2,
+        "160 days": 78.3,
+        "135 days": 76.7,
+        "100 days": 56.4
+      },
+      "average": {
+        "no limit": 96.6,
+        "400 days": 95.3,
+        "270 days": 94.9,
+        "200 days": 94.6,
+        "160 days": 94.3,
+        "135 days": 93.2,
+        "100 days": 68.4
+      }
+    },
+    "sp500, months from 2021-09": {
+      "engine tag": {
+        "no limit": 77.6,
+        "400 days": 68.6,
+        "270 days": 63.4,
+        "200 days": 61.1,
+        "160 days": 60.0,
+        "135 days": 58.7,
+        "100 days": 45.8
+      },
+      "cover page": {
+        "no limit": 95.3,
+        "400 days": 91.4,
+        "270 days": 91.4,
+        "200 days": 91.2,
+        "160 days": 91.1,
+        "135 days": 91.0,
+        "100 days": 86.4
+      },
+      "issued": {
+        "no limit": 88.5,
+        "400 days": 80.2,
+        "270 days": 75.9,
+        "200 days": 74.0,
+        "160 days": 73.1,
+        "135 days": 72.0,
+        "100 days": 56.1
+      },
+      "average": {
+        "no limit": 97.9,
+        "400 days": 96.9,
+        "270 days": 96.8,
+        "200 days": 96.5,
+        "160 days": 96.2,
+        "135 days": 95.7,
+        "100 days": 75.6
+      }
+    },
+    "sp400, months from 2021-09": {
+      "engine tag": {
+        "no limit": 80.2,
+        "400 days": 70.4,
+        "270 days": 66.6,
+        "200 days": 64.9,
+        "160 days": 64.0,
+        "135 days": 62.8,
+        "100 days": 47.4
+      },
+      "cover page": {
+        "no limit": 92.9,
+        "400 days": 91.3,
+        "270 days": 91.2,
+        "200 days": 91.2,
+        "160 days": 91.1,
+        "135 days": 90.9,
+        "100 days": 87.5
+      },
+      "issued": {
+        "no limit": 91.3,
+        "400 days": 86.2,
+        "270 days": 82.3,
+        "200 days": 80.6,
+        "160 days": 79.7,
+        "135 days": 78.4,
+        "100 days": 59.0
+      },
+      "average": {
+        "no limit": 96.9,
+        "400 days": 95.8,
+        "270 days": 95.5,
+        "200 days": 95.3,
+        "160 days": 95.2,
+        "135 days": 94.6,
+        "100 days": 71.1
+      }
+    }
+  },
+  "a_rule_gives_a_count_pct_of_name_dates": {
+    "all": {
+      "1. engine tag only": {
+        "no limit": 75.8,
+        "400 days": 68.0,
+        "270 days": 63.6,
+        "200 days": 61.6,
+        "160 days": 60.5,
+        "135 days": 59.1,
+        "100 days": 44.9
+      },
+      "2. cover page only": {
+        "no limit": 94.3,
+        "400 days": 91.3,
+        "270 days": 91.2,
+        "200 days": 91.2,
+        "160 days": 91.1,
+        "135 days": 90.9,
+        "100 days": 86.5
+      },
+      "3. engine tag, else cover page": {
+        "no limit": 95.4,
+        "400 days": 92.2,
+        "270 days": 92.0,
+        "200 days": 91.9,
+        "160 days": 91.8,
+        "135 days": 91.6,
+        "100 days": 87.1
+      },
+      "4. cover page, else engine tag": {
+        "no limit": 95.4,
+        "400 days": 92.2,
+        "270 days": 92.0,
+        "200 days": 91.9,
+        "160 days": 91.8,
+        "135 days": 91.6,
+        "100 days": 87.1
+      },
+      "5. the newer of engine tag and cover page": {
+        "no limit": 95.4,
+        "400 days": 92.2,
+        "270 days": 92.0,
+        "200 days": 91.9,
+        "160 days": 91.8,
+        "135 days": 91.6,
+        "100 days": 87.1
+      },
+      "6. the newer of engine tag and cover page, else the average": {
+        "no limit": 98.2,
+        "400 days": 97.5,
+        "270 days": 97.4,
+        "200 days": 97.3,
+        "160 days": 97.2,
+        "135 days": 97.1,
+        "100 days": 91.1
+      }
+    },
+    "sp500": {
+      "1. engine tag only": {
+        "no limit": 74.4,
+        "400 days": 66.5,
+        "270 days": 61.5,
+        "200 days": 59.2,
+        "160 days": 58.0,
+        "135 days": 56.6,
+        "100 days": 43.8
+      },
+      "2. cover page only": {
+        "no limit": 94.9,
+        "400 days": 91.0,
+        "270 days": 90.9,
+        "200 days": 90.8,
+        "160 days": 90.7,
+        "135 days": 90.6,
+        "100 days": 85.6
+      },
+      "3. engine tag, else cover page": {
+        "no limit": 96.4,
+        "400 days": 92.1,
+        "270 days": 91.9,
+        "200 days": 91.8,
+        "160 days": 91.6,
+        "135 days": 91.5,
+        "100 days": 86.3
+      },
+      "4. cover page, else engine tag": {
+        "no limit": 96.4,
+        "400 days": 92.1,
+        "270 days": 91.9,
+        "200 days": 91.8,
+        "160 days": 91.6,
+        "135 days": 91.5,
+        "100 days": 86.3
+      },
+      "5. the newer of engine tag and cover page": {
+        "no limit": 96.4,
+        "400 days": 92.1,
+        "270 days": 91.9,
+        "200 days": 91.8,
+        "160 days": 91.6,
+        "135 days": 91.5,
+        "100 days": 86.3
+      },
+      "6. the newer of engine tag and cover page, else the average": {
+        "no limit": 98.4,
+        "400 days": 97.7,
+        "270 days": 97.5,
+        "200 days": 97.4,
+        "160 days": 97.3,
+        "135 days": 97.1,
+        "100 days": 90.6
+      }
+    },
+    "sp400": {
+      "1. engine tag only": {
+        "no limit": 77.7,
+        "400 days": 69.9,
+        "270 days": 66.3,
+        "200 days": 64.6,
+        "160 days": 63.7,
+        "135 days": 62.3,
+        "100 days": 46.4
+      },
+      "2. cover page only": {
+        "no limit": 93.4,
+        "400 days": 91.8,
+        "270 days": 91.7,
+        "200 days": 91.6,
+        "160 days": 91.5,
+        "135 days": 91.4,
+        "100 days": 87.7
+      },
+      "3. engine tag, else cover page": {
+        "no limit": 94.2,
+        "400 days": 92.2,
+        "270 days": 92.1,
+        "200 days": 92.0,
+        "160 days": 91.9,
+        "135 days": 91.8,
+        "100 days": 88.0
+      },
+      "4. cover page, else engine tag": {
+        "no limit": 94.2,
+        "400 days": 92.2,
+        "270 days": 92.1,
+        "200 days": 92.0,
+        "160 days": 91.9,
+        "135 days": 91.8,
+        "100 days": 88.0
+      },
+      "5. the newer of engine tag and cover page": {
+        "no limit": 94.2,
+        "400 days": 92.2,
+        "270 days": 92.1,
+        "200 days": 92.0,
+        "160 days": 91.9,
+        "135 days": 91.8,
+        "100 days": 88.0
+      },
+      "6. the newer of engine tag and cover page, else the average": {
+        "no limit": 97.9,
+        "400 days": 97.4,
+        "270 days": 97.3,
+        "200 days": 97.2,
+        "160 days": 97.1,
+        "135 days": 97.0,
+        "100 days": 91.7
+      }
+    },
+    "sp500, months before 2021-09": {
+      "1. engine tag only": {
+        "no limit": 71.4,
+        "400 days": 64.5,
+        "270 days": 59.6,
+        "200 days": 57.5,
+        "160 days": 56.2,
+        "135 days": 54.7,
+        "100 days": 41.8
+      },
+      "2. cover page only": {
+        "no limit": 94.7,
+        "400 days": 90.5,
+        "270 days": 90.4,
+        "200 days": 90.4,
+        "160 days": 90.3,
+        "135 days": 90.2,
+        "100 days": 84.9
+      },
+      "3. engine tag, else cover page": {
+        "no limit": 95.8,
+        "400 days": 91.6,
+        "270 days": 91.4,
+        "200 days": 91.2,
+        "160 days": 91.2,
+        "135 days": 91.0,
+        "100 days": 85.5
+      },
+      "4. cover page, else engine tag": {
+        "no limit": 95.8,
+        "400 days": 91.6,
+        "270 days": 91.4,
+        "200 days": 91.2,
+        "160 days": 91.2,
+        "135 days": 91.0,
+        "100 days": 85.5
+      },
+      "5. the newer of engine tag and cover page": {
+        "no limit": 95.8,
+        "400 days": 91.6,
+        "270 days": 91.4,
+        "200 days": 91.2,
+        "160 days": 91.2,
+        "135 days": 91.0,
+        "100 days": 85.5
+      },
+      "6. the newer of engine tag and cover page, else the average": {
+        "no limit": 97.9,
+        "400 days": 97.1,
+        "270 days": 96.9,
+        "200 days": 96.8,
+        "160 days": 96.7,
+        "135 days": 96.5,
+        "100 days": 89.6
+      }
+    },
+    "sp400, months before 2021-09": {
+      "1. engine tag only": {
+        "no limit": 75.3,
+        "400 days": 69.5,
+        "270 days": 66.0,
+        "200 days": 64.4,
+        "160 days": 63.4,
+        "135 days": 61.8,
+        "100 days": 45.5
+      },
+      "2. cover page only": {
+        "no limit": 93.9,
+        "400 days": 92.3,
+        "270 days": 92.1,
+        "200 days": 92.1,
+        "160 days": 92.0,
+        "135 days": 91.8,
+        "100 days": 87.9
+      },
+      "3. engine tag, else cover page": {
+        "no limit": 94.1,
+        "400 days": 92.6,
+        "270 days": 92.5,
+        "200 days": 92.4,
+        "160 days": 92.3,
+        "135 days": 92.3,
+        "100 days": 88.2
+      },
+      "4. cover page, else engine tag": {
+        "no limit": 94.1,
+        "400 days": 92.6,
+        "270 days": 92.5,
+        "200 days": 92.4,
+        "160 days": 92.3,
+        "135 days": 92.3,
+        "100 days": 88.2
+      },
+      "5. the newer of engine tag and cover page": {
+        "no limit": 94.1,
+        "400 days": 92.6,
+        "270 days": 92.5,
+        "200 days": 92.4,
+        "160 days": 92.3,
+        "135 days": 92.3,
+        "100 days": 88.2
+      },
+      "6. the newer of engine tag and cover page, else the average": {
+        "no limit": 97.7,
+        "400 days": 97.6,
+        "270 days": 97.4,
+        "200 days": 97.3,
+        "160 days": 97.3,
+        "135 days": 97.1,
+        "100 days": 91.7
+      }
+    },
+    "sp500, months from 2021-09": {
+      "1. engine tag only": {
+        "no limit": 77.6,
+        "400 days": 68.6,
+        "270 days": 63.4,
+        "200 days": 61.1,
+        "160 days": 60.0,
+        "135 days": 58.7,
+        "100 days": 45.8
+      },
+      "2. cover page only": {
+        "no limit": 95.3,
+        "400 days": 91.4,
+        "270 days": 91.4,
+        "200 days": 91.2,
+        "160 days": 91.1,
+        "135 days": 91.0,
+        "100 days": 86.4
+      },
+      "3. engine tag, else cover page": {
+        "no limit": 97.0,
+        "400 days": 92.7,
+        "270 days": 92.5,
+        "200 days": 92.3,
+        "160 days": 92.2,
+        "135 days": 92.0,
+        "100 days": 87.2
+      },
+      "4. cover page, else engine tag": {
+        "no limit": 97.0,
+        "400 days": 92.7,
+        "270 days": 92.5,
+        "200 days": 92.3,
+        "160 days": 92.2,
+        "135 days": 92.0,
+        "100 days": 87.2
+      },
+      "5. the newer of engine tag and cover page": {
+        "no limit": 97.0,
+        "400 days": 92.7,
+        "270 days": 92.5,
+        "200 days": 92.3,
+        "160 days": 92.2,
+        "135 days": 92.0,
+        "100 days": 87.2
+      },
+      "6. the newer of engine tag and cover page, else the average": {
+        "no limit": 98.9,
+        "400 days": 98.3,
+        "270 days": 98.2,
+        "200 days": 98.0,
+        "160 days": 97.9,
+        "135 days": 97.7,
+        "100 days": 91.6
+      }
+    },
+    "sp400, months from 2021-09": {
+      "1. engine tag only": {
+        "no limit": 80.2,
+        "400 days": 70.4,
+        "270 days": 66.6,
+        "200 days": 64.9,
+        "160 days": 64.0,
+        "135 days": 62.8,
+        "100 days": 47.4
+      },
+      "2. cover page only": {
+        "no limit": 92.9,
+        "400 days": 91.3,
+        "270 days": 91.2,
+        "200 days": 91.2,
+        "160 days": 91.1,
+        "135 days": 90.9,
+        "100 days": 87.5
+      },
+      "3. engine tag, else cover page": {
+        "no limit": 94.3,
+        "400 days": 91.7,
+        "270 days": 91.6,
+        "200 days": 91.5,
+        "160 days": 91.5,
+        "135 days": 91.4,
+        "100 days": 87.7
+      },
+      "4. cover page, else engine tag": {
+        "no limit": 94.3,
+        "400 days": 91.7,
+        "270 days": 91.6,
+        "200 days": 91.5,
+        "160 days": 91.5,
+        "135 days": 91.4,
+        "100 days": 87.7
+      },
+      "5. the newer of engine tag and cover page": {
+        "no limit": 94.3,
+        "400 days": 91.7,
+        "270 days": 91.6,
+        "200 days": 91.5,
+        "160 days": 91.5,
+        "135 days": 91.4,
+        "100 days": 87.7
+      },
+      "6. the newer of engine tag and cover page, else the average": {
+        "no limit": 98.2,
+        "400 days": 97.2,
+        "270 days": 97.1,
+        "200 days": 97.1,
+        "160 days": 97.0,
+        "135 days": 96.9,
+        "100 days": 91.8
+      }
+    }
+  },
+  "by_year_at_200_days_pct_of_name_dates": {
+    "sp500": {
+      "2016": {
+        "name_dates": 6056,
+        "1. engine tag only": 55.8,
+        "2. cover page only": 90.0,
+        "3. engine tag, else cover page": 90.9,
+        "4. cover page, else engine tag": 90.9,
+        "5. the newer of engine tag and cover page": 90.9,
+        "6. the newer of engine tag and cover page, else the average": 96.4
+      },
+      "2017": {
+        "name_dates": 6060,
+        "1. engine tag only": 56.1,
+        "2. cover page only": 89.9,
+        "3. engine tag, else cover page": 91.0,
+        "4. cover page, else engine tag": 91.0,
+        "5. the newer of engine tag and cover page": 91.0,
+        "6. the newer of engine tag and cover page, else the average": 96.4
+      },
+      "2018": {
+        "name_dates": 6060,
+        "1. engine tag only": 57.1,
+        "2. cover page only": 89.9,
+        "3. engine tag, else cover page": 91.0,
+        "4. cover page, else engine tag": 91.0,
+        "5. the newer of engine tag and cover page": 91.0,
+        "6. the newer of engine tag and cover page, else the average": 96.5
+      },
+      "2019": {
+        "name_dates": 6060,
+        "1. engine tag only": 57.7,
+        "2. cover page only": 90.6,
+        "3. engine tag, else cover page": 91.5,
+        "4. cover page, else engine tag": 91.5,
+        "5. the newer of engine tag and cover page": 91.5,
+        "6. the newer of engine tag and cover page, else the average": 96.9
+      },
+      "2020": {
+        "name_dates": 6060,
+        "1. engine tag only": 58.4,
+        "2. cover page only": 91.1,
+        "3. engine tag, else cover page": 91.7,
+        "4. cover page, else engine tag": 91.7,
+        "5. the newer of engine tag and cover page": 91.7,
+        "6. the newer of engine tag and cover page, else the average": 97.2
+      },
+      "2021": {
+        "name_dates": 6060,
+        "1. engine tag only": 59.2,
+        "2. cover page only": 91.1,
+        "3. engine tag, else cover page": 91.7,
+        "4. cover page, else engine tag": 91.7,
+        "5. the newer of engine tag and cover page": 91.7,
+        "6. the newer of engine tag and cover page, else the average": 97.4
+      },
+      "2022": {
+        "name_dates": 6046,
+        "1. engine tag only": 60.2,
+        "2. cover page only": 91.5,
+        "3. engine tag, else cover page": 92.3,
+        "4. cover page, else engine tag": 92.3,
+        "5. the newer of engine tag and cover page": 92.3,
+        "6. the newer of engine tag and cover page, else the average": 97.6
+      },
+      "2023": {
+        "name_dates": 6036,
+        "1. engine tag only": 61.3,
+        "2. cover page only": 92.1,
+        "3. engine tag, else cover page": 92.9,
+        "4. cover page, else engine tag": 92.9,
+        "5. the newer of engine tag and cover page": 92.9,
+        "6. the newer of engine tag and cover page, else the average": 98.1
+      },
+      "2024": {
+        "name_dates": 6037,
+        "1. engine tag only": 62.3,
+        "2. cover page only": 92.0,
+        "3. engine tag, else cover page": 93.0,
+        "4. cover page, else engine tag": 93.0,
+        "5. the newer of engine tag and cover page": 93.0,
+        "6. the newer of engine tag and cover page, else the average": 98.3
+      },
+      "2025": {
+        "name_dates": 6036,
+        "1. engine tag only": 62.1,
+        "2. cover page only": 91.3,
+        "3. engine tag, else cover page": 92.6,
+        "4. cover page, else engine tag": 92.6,
+        "5. the newer of engine tag and cover page": 92.6,
+        "6. the newer of engine tag and cover page, else the average": 98.5
+      },
+      "2026": {
+        "name_dates": 6036,
+        "1. engine tag only": 61.3,
+        "2. cover page only": 89.3,
+        "3. engine tag, else cover page": 91.0,
+        "4. cover page, else engine tag": 91.0,
+        "5. the newer of engine tag and cover page": 91.0,
+        "6. the newer of engine tag and cover page, else the average": 97.9
+      }
+    },
+    "sp400": {
+      "2016": {
+        "name_dates": 4800,
+        "1. engine tag only": 61.1,
+        "2. cover page only": 92.0,
+        "3. engine tag, else cover page": 92.3,
+        "4. cover page, else engine tag": 92.3,
+        "5. the newer of engine tag and cover page": 92.3,
+        "6. the newer of engine tag and cover page, else the average": 97.4
+      },
+      "2017": {
+        "name_dates": 4800,
+        "1. engine tag only": 62.2,
+        "2. cover page only": 91.8,
+        "3. engine tag, else cover page": 92.0,
+        "4. cover page, else engine tag": 92.0,
+        "5. the newer of engine tag and cover page": 92.0,
+        "6. the newer of engine tag and cover page, else the average": 97.0
+      },
+      "2018": {
+        "name_dates": 4800,
+        "1. engine tag only": 63.4,
+        "2. cover page only": 91.6,
+        "3. engine tag, else cover page": 91.9,
+        "4. cover page, else engine tag": 91.9,
+        "5. the newer of engine tag and cover page": 91.9,
+        "6. the newer of engine tag and cover page, else the average": 97.3
+      },
+      "2019": {
+        "name_dates": 4800,
+        "1. engine tag only": 64.9,
+        "2. cover page only": 92.0,
+        "3. engine tag, else cover page": 92.2,
+        "4. cover page, else engine tag": 92.2,
+        "5. the newer of engine tag and cover page": 92.2,
+        "6. the newer of engine tag and cover page, else the average": 97.5
+      },
+      "2020": {
+        "name_dates": 4800,
+        "1. engine tag only": 67.3,
+        "2. cover page only": 92.5,
+        "3. engine tag, else cover page": 93.0,
+        "4. cover page, else engine tag": 93.0,
+        "5. the newer of engine tag and cover page": 93.0,
+        "6. the newer of engine tag and cover page, else the average": 97.7
+      },
+      "2021": {
+        "name_dates": 4800,
+        "1. engine tag only": 67.6,
+        "2. cover page only": 92.7,
+        "3. engine tag, else cover page": 93.2,
+        "4. cover page, else engine tag": 93.2,
+        "5. the newer of engine tag and cover page": 93.2,
+        "6. the newer of engine tag and cover page, else the average": 97.0
+      },
+      "2022": {
+        "name_dates": 4800,
+        "1. engine tag only": 66.9,
+        "2. cover page only": 93.2,
+        "3. engine tag, else cover page": 93.5,
+        "4. cover page, else engine tag": 93.5,
+        "5. the newer of engine tag and cover page": 93.5,
+        "6. the newer of engine tag and cover page, else the average": 97.4
+      },
+      "2023": {
+        "name_dates": 4800,
+        "1. engine tag only": 65.6,
+        "2. cover page only": 92.8,
+        "3. engine tag, else cover page": 93.1,
+        "4. cover page, else engine tag": 93.1,
+        "5. the newer of engine tag and cover page": 93.1,
+        "6. the newer of engine tag and cover page, else the average": 97.4
+      },
+      "2024": {
+        "name_dates": 4800,
+        "1. engine tag only": 64.5,
+        "2. cover page only": 90.9,
+        "3. engine tag, else cover page": 91.2,
+        "4. cover page, else engine tag": 91.2,
+        "5. the newer of engine tag and cover page": 91.2,
+        "6. the newer of engine tag and cover page, else the average": 96.9
+      },
+      "2025": {
+        "name_dates": 4800,
+        "1. engine tag only": 63.2,
+        "2. cover page only": 89.5,
+        "3. engine tag, else cover page": 89.8,
+        "4. cover page, else engine tag": 89.8,
+        "5. the newer of engine tag and cover page": 89.8,
+        "6. the newer of engine tag and cover page, else the average": 96.4
+      },
+      "2026": {
+        "name_dates": 4800,
+        "1. engine tag only": 64.0,
+        "2. cover page only": 88.9,
+        "3. engine tag, else cover page": 89.5,
+        "4. cover page, else engine tag": 89.5,
+        "5. the newer of engine tag and cover page": 89.5,
+        "6. the newer of engine tag and cover page, else the average": 97.2
+      }
+    }
+  },
+  "names_with_a_count_on_any_of_their_dates_at_200_days": {
+    "1. engine tag only": 1183,
+    "2. cover page only": 1480,
+    "3. engine tag, else cover page": 1495,
+    "4. cover page, else engine tag": 1495,
+    "5. the newer of engine tag and cover page": 1495,
+    "6. the newer of engine tag and cover page, else the average": 1585
+  },
+  "age_of_the_newest_public_count_days": {
+    "engine tag": {
+      "n": 90522,
+      "median": 91.0,
+      "p90": 489,
+      "p99": 4535,
+      "largest": 6362
+    },
+    "cover page": {
+      "n": 112502,
+      "median": 60.0,
+      "p90": 97,
+      "p99": 3745,
+      "largest": 6178
+    },
+    "issued": {
+      "n": 105281,
+      "median": 91,
+      "p90": 304,
+      "p99": 4169,
+      "largest": 6635
+    },
+    "average": {
+      "n": 115765,
+      "median": 90,
+      "p90": 123,
+      "p99": 791,
+      "largest": 5632
+    }
+  },
+  "do_two_sources_agree_both_within_200_days": {
+    "cover page over engine tag": {
+      "name_dates": 72659,
+      "median_ratio": 1.0,
+      "within_2pct": 95.4,
+      "within_5pct": 97.2,
+      "within_10pct": 97.9,
+      "beyond_50pct": 0.6
+    },
+    "average over engine tag": {
+      "name_dates": 72047,
+      "median_ratio": 1.0,
+      "within_2pct": 86.6,
+      "within_5pct": 94.8,
+      "within_10pct": 97.1,
+      "beyond_50pct": 0.8
+    },
+    "issued over engine tag": {
+      "name_dates": 62982,
+      "median_ratio": 1.0,
+      "within_2pct": 61.3,
+      "within_5pct": 66.0,
+      "within_10pct": 70.9,
+      "beyond_50pct": 10.3
+    },
+    "average over cover page": {
+      "name_dates": 106616,
+      "median_ratio": 1.0003,
+      "within_2pct": 85.7,
+      "within_5pct": 95.3,
+      "within_10pct": 97.8,
+      "beyond_50pct": 0.8
+    }
+  },
+  "left_with_no_count_under_rule_6_at_200_days": {
+    "every count is over 200 days old": {
+      "name_dates": 1032,
+      "names": 69,
+      "the_most": [
+        [
+          "V",
+          132
+        ],
+        [
+          "BRK-B",
+          128
+        ],
+        [
+          "DISCA",
+          76
+        ],
+        [
+          "HSY",
+          75
+        ],
+        [
+          "SPG",
+          66
+        ],
+        [
+          "BKR",
+          61
+        ],
+        [
+          "COKE",
+          53
+        ],
+        [
+          "WSO",
+          42
+        ],
+        [
+          "PLNT",
+          42
+        ],
+        [
+          "DUOL",
+          32
+        ],
+        [
+          "RYAN",
+          30
+        ],
+        [
+          "WMG",
+          30
+        ],
+        [
+          "SAM",
+          28
+        ],
+        [
+          "HLNE",
+          27
+        ],
+        [
+          "DDS",
+          23
+        ],
+        [
+          "UA",
+          17
+        ],
+        [
+          "UAA",
+          17
+        ],
+        [
+          "ARES",
+          12
+        ],
+        [
+          "FHI",
+          10
+        ],
+        [
+          "FOUR",
+          10
+        ],
+        [
+          "SCOR",
+          9
+        ],
+        [
+          "RLGY",
+          9
+        ],
+        [
+          "GDDY",
+          8
+        ],
+        [
+          "FOX",
+          7
+        ],
+        [
+          "FOXA",
+          7
+        ]
+      ]
+    },
+    "the company number held has no annual or quarterly report filed by that day": {
+      "name_dates": 1008,
+      "names": 56,
+      "the_most": [
+        [
+          "XOM",
+          128
+        ],
+        [
+          "BLK",
+          107
+        ],
+        [
+          "PNFP",
+          105
+        ],
+        [
+          "DINO",
+          77
+        ],
+        [
+          "APA",
+          65
+        ],
+        [
+          "TKO",
+          63
+        ],
+        [
+          "XRX",
+          47
+        ],
+        [
+          "SKYD",
+          45
+        ],
+        [
+          "DIS",
+          41
+        ],
+        [
+          "STE",
+          41
+        ],
+        [
+          "CI",
+          38
+        ],
+        [
+          "WRK",
+          35
+        ],
+        [
+          "AVGO",
+          30
+        ],
+        [
+          "QDEL",
+          26
+        ],
+        [
+          "DOW",
+          22
+        ],
+        [
+          "RCM",
+          15
+        ],
+        [
+          "LLL",
+          14
+        ],
+        [
+          "VNOM",
+          14
+        ],
+        [
+          "AZPN",
+          12
+        ],
+        [
+          "BG",
+          11
+        ],
+        [
+          "SWX",
+          11
+        ],
+        [
+          "CVET",
+          4
+        ],
+        [
+          "CNXC",
+          4
+        ],
+        [
+          "EVHC",
+          3
+        ],
+        [
+          "AMTM",
+          3
+        ]
+      ]
+    },
+    "its reports hold no count under any source": {
+      "name_dates": 447,
+      "names": 7,
+      "the_most": [
+        [
+          "STZ",
+          132
+        ],
+        [
+          "TSN",
+          132
+        ],
+        [
+          "GEF",
+          132
+        ],
+        [
+          "ERIE",
+          40
+        ],
+        [
+          "LEN",
+          7
+        ],
+        [
+          "GOOG",
+          2
+        ],
+        [
+          "GOOGL",
+          2
+        ]
+      ]
+    },
+    "no facts file": {
+      "name_dates": 393,
+      "names": 4,
+      "the_most": [
+        [
+          "OZK",
+          132
+        ],
+        [
+          "CADE",
+          122
+        ],
+        [
+          "SBNY",
+          87
+        ],
+        [
+          "FRC",
+          52
+        ]
+      ]
+    },
+    "no SEC company number": {
+      "name_dates": 332,
+      "names": 4,
+      "the_most": [
+        [
+          "BKH",
+          132
+        ],
+        [
+          "NWE",
+          123
+        ],
+        [
+          "DISCK",
+          76
+        ],
+        [
+          "ACE",
+          1
+        ]
+      ]
+    }
+  },
+  "the_example_walmart_on_1_june_2024": {
+    "as_of": "2024-05-31",
+    "engine tag": {
+      "shares": 3418000000.0,
+      "describes": "2012-01-31",
+      "filed": "2012-03-27",
+      "age_days": 4504
+    },
+    "cover page": {
+      "shares": 8058048674.0,
+      "describes": "2024-03-13",
+      "filed": "2024-03-15",
+      "age_days": 79
+    },
+    "issued": {
+      "shares": 3418000000.0,
+      "describes": "2012-01-31",
+      "filed": "2012-03-27",
+      "age_days": 4504
+    },
+    "average": {
+      "shares": 8077000000.0,
+      "describes": "2024-01-31",
+      "filed": "2024-03-15",
+      "age_days": 121
+    }
+  }
+}

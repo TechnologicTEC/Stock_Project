@@ -1,0 +1,700 @@
+{
+  "run": {
+    "repo_commit": "6fa4d7f2f098c240bc1918ad19f52bde00ae2604",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "the audit's sort of registry figures against the named result files; the audit reads 'not found' by hand",
+  "totals": {
+    "entries": 40,
+    "figures": 1193,
+    "agrees": 1088,
+    "agrees in size only": 10,
+    "not found": 95,
+    "entries_with_no_file_read": 0
+  },
+  "entries": [
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/gates/0",
+      "id": "P1-G1",
+      "files": [
+        "research/workstreams/phase-1/results/gate_checks.json"
+      ],
+      "files_missing": [],
+      "figures": 25,
+      "not_found": [],
+      "size_only": [],
+      "agree": 25
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/gates/1",
+      "id": "P1-G2",
+      "files": [
+        "research/workstreams/phase-1/results/gate_checks.json"
+      ],
+      "files_missing": [],
+      "figures": 16,
+      "not_found": [
+        "+0.0226",
+        "1.66"
+      ],
+      "size_only": [],
+      "agree": 14
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/gates/2",
+      "id": "P1-G3",
+      "files": [
+        "research/workstreams/phase-1/results/gate_checks.json",
+        "research/workstreams/phase-1/results/p1g3_planted_lookahead_sp500.json"
+      ],
+      "files_missing": [],
+      "figures": 8,
+      "not_found": [
+        "252"
+      ],
+      "size_only": [],
+      "agree": 7
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/gates/3",
+      "id": "P1-G4",
+      "files": [
+        "research/workstreams/phase-1/results/gate_checks.json"
+      ],
+      "files_missing": [],
+      "figures": 5,
+      "not_found": [],
+      "size_only": [],
+      "agree": 5
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/gates/4",
+      "id": "P1-G5",
+      "files": [
+        "research/workstreams/phase-1/results/gate_checks.json"
+      ],
+      "files_missing": [],
+      "figures": 2,
+      "not_found": [],
+      "size_only": [],
+      "agree": 2
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/gates/5",
+      "id": "P1-G6",
+      "files": [
+        "research/workstreams/phase-1/results/gate_checks.json"
+      ],
+      "files_missing": [],
+      "figures": 3,
+      "not_found": [],
+      "size_only": [],
+      "agree": 3
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/gates/6",
+      "id": "P1-G7",
+      "files": [
+        "research/workstreams/phase-1/results/gate_checks.json"
+      ],
+      "files_missing": [],
+      "figures": 19,
+      "not_found": [
+        "2.25%"
+      ],
+      "size_only": [],
+      "agree": 18
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/checks_added_after_registration/1",
+      "id": "P1-C2",
+      "files": [
+        "research/workstreams/phase-1/results/split_list_count.json"
+      ],
+      "files_missing": [],
+      "figures": 5,
+      "not_found": [],
+      "size_only": [],
+      "agree": 5
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/checks_added_after_registration/2",
+      "id": "P1-C3",
+      "files": [
+        "research/workstreams/phase-1/results/wrapped_match_phase0.json",
+        "research/workstreams/phase-1/results/corrections_together_effect_run1.json",
+        "research/workstreams/phase-1/results/sirius_row_check.json"
+      ],
+      "files_missing": [],
+      "figures": 34,
+      "not_found": [
+        "62,304",
+        "500",
+        "400",
+        "524",
+        "400",
+        "550"
+      ],
+      "size_only": [],
+      "agree": 28
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/checks_added_after_registration/3",
+      "id": "P1-G8",
+      "files": [
+        "research/workstreams/phase-1/results/p1g8_placebo_bar.json"
+      ],
+      "files_missing": [],
+      "figures": 44,
+      "not_found": [
+        "274",
+        "151",
+        "175",
+        "7.25%",
+        "2.825",
+        "2.695",
+        "2.982",
+        "2.70",
+        "2.79",
+        "1.1"
+      ],
+      "size_only": [],
+      "agree": 34
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/study_of_the_cause_of_p1_g7",
+      "id": null,
+      "files": [
+        "research/workstreams/phase-1/results/p1g7_cause_study.json",
+        "research/workstreams/phase-1/results/p1g7_month_overlap_days.json"
+      ],
+      "files_missing": [],
+      "figures": 9,
+      "not_found": [
+        "1.02"
+      ],
+      "size_only": [],
+      "agree": 8
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/control_at_21_trading_days_larger_run",
+      "id": "The control at 21 trading days, on 4,000 features of each kind",
+      "files": [
+        "research/workstreams/phase-1/results/p1g7_control_21_days.json"
+      ],
+      "files_missing": [],
+      "figures": 34,
+      "not_found": [
+        "4.97%",
+        "5.55%",
+        "1.035",
+        "5.55%",
+        "5.4%",
+        "5.5%",
+        "1.6"
+      ],
+      "size_only": [],
+      "agree": 27
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/second_calibration_run_of_p1_g7",
+      "id": "Calibration on random features, the second run, with the remedy for long holds",
+      "files": [
+        "research/workstreams/phase-1/results/p1g7_second_run.json"
+      ],
+      "files_missing": [],
+      "figures": 29,
+      "not_found": [
+        "1,200",
+        "7.3%",
+        "222",
+        "4,000",
+        "5.55%",
+        "1,200",
+        "5.6%"
+      ],
+      "size_only": [],
+      "agree": 22
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/measurement_on_the_real_returns_4000_features",
+      "id": "Noise on the real returns, 4,000 features of each kind (a measurement, not a gate)",
+      "files": [
+        "research/workstreams/phase-1/results/p1g7_real_returns_4000.json"
+      ],
+      "files_missing": [],
+      "figures": 77,
+      "not_found": [
+        "5.55%"
+      ],
+      "size_only": [],
+      "agree": 76
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/checks_added_11_dec_2026_night/0",
+      "id": "P1-C4",
+      "files": [
+        "research/workstreams/phase-1/results/p1c4_faster_path.json"
+      ],
+      "files_missing": [],
+      "figures": 23,
+      "not_found": [
+        "126",
+        "126",
+        "126",
+        "4,000"
+      ],
+      "size_only": [],
+      "agree": 19
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/checks_added_11_dec_2026_night/1",
+      "id": "P1-G9",
+      "files": [
+        "research/workstreams/phase-1/results/p1g9_row_bars.json"
+      ],
+      "files_missing": [],
+      "figures": 34,
+      "not_found": [
+        "2.1924",
+        "1.4"
+      ],
+      "size_only": [],
+      "agree": 32
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/checks_added_12_dec_2026/0",
+      "id": "P1-G10",
+      "files": [
+        "research/workstreams/phase-1/results/p1g10_tier_b_bar.json"
+      ],
+      "files_missing": [],
+      "figures": 35,
+      "not_found": [
+        "2.156",
+        "2.277",
+        "7.625%",
+        "2.7",
+        "1.5",
+        "7.6%"
+      ],
+      "size_only": [],
+      "agree": 29
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/harness_checks_added_12_dec_2026/0",
+      "id": "P1-KNOWN-NULL",
+      "files": [
+        "research/workstreams/phase-1/results/known_null_run.json",
+        "research/workstreams/phase-1/results/known_null_sp500.json",
+        "research/workstreams/phase-1/results/known_null_sp400.json"
+      ],
+      "files_missing": [],
+      "figures": 49,
+      "not_found": [
+        "500",
+        "500",
+        "500",
+        "500"
+      ],
+      "size_only": [],
+      "agree": 45
+    },
+    {
+      "registry": "research/registry/phase-1.yaml",
+      "where": "/harness_checks_added_12_dec_2026_session_3/0",
+      "id": "P1-KNOWN-NULL-2",
+      "files": [
+        "research/workstreams/phase-1/results/known_null_2_run.json",
+        "research/workstreams/phase-1/results/known_null_2_sp500.json",
+        "research/workstreams/phase-1/results/known_null_2_sp400.json"
+      ],
+      "files_missing": [],
+      "figures": 103,
+      "not_found": [
+        "6.2",
+        "174.4",
+        "82.2",
+        "79.6"
+      ],
+      "size_only": [],
+      "agree": 99
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/gates/0",
+      "id": "WS00-G1",
+      "files": [
+        "research/workstreams/ws-00/results/gate1.json"
+      ],
+      "files_missing": [],
+      "figures": 1,
+      "not_found": [],
+      "size_only": [],
+      "agree": 1
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/gates/1",
+      "id": "WS00-G2",
+      "files": [
+        "research/workstreams/ws-00/results/gate2a.json",
+        "research/workstreams/ws-00/results/gate2b_sp500.json",
+        "research/workstreams/ws-00/results/gate2b_sp400.json"
+      ],
+      "files_missing": [],
+      "figures": 14,
+      "not_found": [],
+      "size_only": [],
+      "agree": 14
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/0",
+      "id": "WS00-S1",
+      "files": [
+        "research/workstreams/ws-00/results/s1_split_test.json",
+        "research/workstreams/ws-00/results/s1_splits_crosscheck.json",
+        "research/workstreams/ws-00/results/factor_tables.json"
+      ],
+      "files_missing": [],
+      "figures": 100,
+      "not_found": [
+        "400",
+        "400",
+        "400",
+        "400",
+        "400"
+      ],
+      "size_only": [],
+      "agree": 95
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/3",
+      "id": "WS00-U0",
+      "files": [
+        "research/workstreams/ws-00/results/membership_stage1.json",
+        "research/workstreams/ws-00/results/membership_date_added_check.json"
+      ],
+      "files_missing": [],
+      "figures": 5,
+      "not_found": [],
+      "size_only": [],
+      "agree": 5
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/4",
+      "id": "WS00-U1",
+      "files": [
+        "research/workstreams/ws-00/results/survivorship_stage2.json",
+        "research/workstreams/ws-00/results/survivorship_stage34.json",
+        "research/workstreams/ws-00/results/past_members_identity.json",
+        "research/workstreams/ws-00/results/past_members_pull.json",
+        "research/workstreams/ws-00/results/factor_tables.json",
+        "research/workstreams/ws-00/results/return_panel.json"
+      ],
+      "files_missing": [],
+      "figures": 47,
+      "not_found": [
+        "+0.0675"
+      ],
+      "size_only": [
+        "2.60",
+        "-1.53"
+      ],
+      "agree": 44
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/5",
+      "id": "WS00-U4",
+      "files": [
+        "research/workstreams/ws-00/results/delisted_price_test.json",
+        "research/workstreams/ws-00/results/delisted_sample.json"
+      ],
+      "files_missing": [],
+      "figures": 3,
+      "not_found": [
+        "400",
+        "0.006",
+        "9,660"
+      ],
+      "size_only": [],
+      "agree": 0
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/6",
+      "id": "WS00-F1",
+      "files": [
+        "research/workstreams/ws-00/results/factor_tables.json",
+        "research/workstreams/ws-00/results/return_panel.json"
+      ],
+      "files_missing": [],
+      "figures": 91,
+      "not_found": [
+        "500",
+        "500",
+        "500",
+        "126",
+        "252",
+        "500"
+      ],
+      "size_only": [],
+      "agree": 85
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/7",
+      "id": "WS00-F2",
+      "files": [
+        "research/workstreams/ws-00/results/factor_tables.json"
+      ],
+      "files_missing": [],
+      "figures": 23,
+      "not_found": [
+        "500",
+        "400",
+        "500",
+        "400"
+      ],
+      "size_only": [],
+      "agree": 19
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/8",
+      "id": "WS00-F3",
+      "files": [
+        "research/workstreams/ws-00/results/factor_tables.json"
+      ],
+      "files_missing": [],
+      "figures": 10,
+      "not_found": [
+        "500",
+        "400"
+      ],
+      "size_only": [],
+      "agree": 8
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/9",
+      "id": "WS00-M1",
+      "files": [
+        "research/workstreams/ws-00/results/step4_panel_tests.json"
+      ],
+      "files_missing": [],
+      "figures": 25,
+      "not_found": [],
+      "size_only": [],
+      "agree": 25
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/10",
+      "id": "WS00-T1",
+      "files": [
+        "research/workstreams/ws-00/results/step4_rescored.json"
+      ],
+      "files_missing": [],
+      "figures": 15,
+      "not_found": [
+        "500",
+        "400",
+        "500",
+        "400",
+        "7,667"
+      ],
+      "size_only": [
+        "-0.0041",
+        "-0.0028",
+        "-0.22",
+        "-0.0020",
+        "-0.62",
+        "-0.0060",
+        "-0.67"
+      ],
+      "agree": 3
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/11",
+      "id": "WS00-C1",
+      "files": [
+        "research/workstreams/ws-00/results/step4_panel_tests.json"
+      ],
+      "files_missing": [],
+      "figures": 42,
+      "not_found": [],
+      "size_only": [],
+      "agree": 42
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/12",
+      "id": "WS00-B1",
+      "files": [
+        "research/workstreams/ws-00/results/step4_panel_tests.json",
+        "research/workstreams/ws-00/results/step4_rescored.json"
+      ],
+      "files_missing": [],
+      "figures": 22,
+      "not_found": [
+        "1,139",
+        "149"
+      ],
+      "size_only": [],
+      "agree": 20
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/13",
+      "id": "WS00-L1",
+      "files": [
+        "research/workstreams/ws-00/results/step4_panel_tests.json"
+      ],
+      "files_missing": [],
+      "figures": 13,
+      "not_found": [
+        "8.4%",
+        "13.7%"
+      ],
+      "size_only": [],
+      "agree": 11
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/14",
+      "id": "WS00-R1",
+      "files": [
+        "research/workstreams/ws-00/results/factor_tables.json"
+      ],
+      "files_missing": [],
+      "figures": 27,
+      "not_found": [
+        "500",
+        "400",
+        "500",
+        "400",
+        "500",
+        "400"
+      ],
+      "size_only": [],
+      "agree": 21
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/15",
+      "id": "WS00-H1",
+      "files": [
+        "research/workstreams/ws-00/results/step4_panel_tests.json"
+      ],
+      "files_missing": [],
+      "figures": 11,
+      "not_found": [],
+      "size_only": [],
+      "agree": 11
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/16",
+      "id": "WS00-X1",
+      "files": [
+        "research/workstreams/ws-00/results/step4_panel_tests.json"
+      ],
+      "files_missing": [],
+      "figures": 3,
+      "not_found": [],
+      "size_only": [],
+      "agree": 3
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/17",
+      "id": "WS00-P1",
+      "files": [
+        "research/workstreams/ws-00/results/step4_panel_tests.json"
+      ],
+      "files_missing": [],
+      "figures": 8,
+      "not_found": [],
+      "size_only": [],
+      "agree": 8
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/18",
+      "id": "WS00-A1",
+      "files": [
+        "research/workstreams/ws-00/results/feature_usage_audit.md"
+      ],
+      "files_missing": [],
+      "figures": 4,
+      "not_found": [],
+      "size_only": [],
+      "agree": 4
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/questions/19",
+      "id": "WS00-BT",
+      "files": [
+        "research/workstreams/ws-00/results/bot_audit.md"
+      ],
+      "files_missing": [],
+      "figures": 32,
+      "not_found": [],
+      "size_only": [],
+      "agree": 32
+    },
+    {
+      "registry": "research/registry/ws-00.yaml",
+      "where": "/pre_registered_for_phase_1/0",
+      "id": "WS00-H2016",
+      "files": [
+        "research/reports/00-audit.md",
+        "research/workstreams/phase-1/results/ws00_h2016_gates.json",
+        "research/workstreams/phase-1/results/ws00_h2016.json"
+      ],
+      "files_missing": [],
+      "figures": 143,
+      "not_found": [
+        "33,261",
+        "25,802",
+        "481"
+      ],
+      "size_only": [
+        "-100%"
+      ],
+      "agree": 139
+    }
+  ]
+}

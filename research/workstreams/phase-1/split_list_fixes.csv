@@ -1,0 +1,49 @@
+key,day,list_factor,count_scaling,price_series,why
+CYH,2016-05-02,0.25,none,spin-off factor,spin-off (Quorum Health)
+WRK,2016-05-16,0.1666,none,spin-off factor,spin-off (Ingevity)
+EBS,2016-08-01,0.5,none,spin-off factor,spin-off (Aptevo); until 8 Dec 2026 this row read "remove" because Alpaca's bars for APVO begin before the listed day. Tane's rule of 8 Dec: bars up to 10 trading days before the listed day are trading before issue and are ignored; APVO's begin 8 trading days before (20 July 2016) and its close on the listed day passes the identity rule. No member month is touched
+TGNA,2017-06-01,0.3333,none,spin-off factor,spin-off (Cars.com)
+CNX,2017-11-29,0.125,none,spin-off factor,spin-off (the coal company)
+APTV,2017-12-05,0.3333,none,spin-off factor,spin-off (Delphi Technologies)
+SRC,2018-06-01,0.1,none,spin-off factor,spin-off (Spirit MTA REIT)
+TRN,2018-11-01,0.3333,none,spin-off factor,spin-off (Arcosa)
+EQT,2018-11-13,0.8,none,spin-off factor,spin-off (Equitrans Midstream)
+ARNC,2020-04-01,0.25,none,no return across,spin-off (Arconic Corporation); the parent trades on as HWM under another key and no filing read states the new company's symbol; the bars under this key from the day are not shown to be the parent's. No member month is touched. FOR TANE
+RTX,2020-04-03,0.5,none,spin-off factor,spin-offs (Otis and Carrier)
+FNF,2017-10-02,0.3066,none,spin-off factor,spin-off (Black Knight)
+DHR,2016-07-05,1.3191,none,spin-off factor,spin-off (Fortive); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)
+CAG,2016-11-10,1.285,none,spin-off factor,spin-off (Lamb Weston); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)
+XRX,2017-01-03,1.5182,none,spin-off factor,spin-off (Conduent); as is until the night of 8 Dec 2026 (Tane: wherever terms and a close are cited and checked the engine's factor is used whatever the gap)
+HPE,2017-04-03,1.3346,none,spin-off factor,spin-off (the enterprise services business); as is until 8 Dec 2026 (Tane: a company that already trades is handed out: DXC's close on the day times the cited rate)
+HPE,2017-09-01,1.2891,none,spin-off factor,spin-off (the software business); as is until 8 Dec 2026 (Tane: a company that already trades is handed out: Micro Focus's close on the day times the cited rate)
+HSIC,2019-02-08,1.275,none,as is,spin-off (Covetrus); a known limit (Tane 8 Dec 2026: an expected rate is not a cited rate)
+DD,2019-04-02,1.487,none,spin-off factor,spin-off (Dow); as is until the night of 8 Dec 2026 (Tane: bars with no volume never count; Dow uses the listed day's close)
+DWDP,2019-04-02,1.487,none,spin-off factor,spin-off (Dow); the same event as DD's under a second key; as is until the night of 8 Dec 2026 (Tane: bars with no volume never count; Dow uses the listed day's close)
+DELL,2021-11-02,1.9729,none,spin-off factor,spin-off (VMware); as is until the night of 8 Dec 2026 (Tane: wherever terms and a close are cited and checked the engine's factor is used whatever the gap)
+CUZ,2016-10-07,1.417,none,spin-off factor,spin-off (New Parkway); as is until the night of 8 Dec 2026 (Tane: wherever terms and a close are cited and checked the engine's factor is used whatever the gap)
+AIV,2020-12-15,9.2949,none,spin-off factor,spin-off (Apartment Income REIT); as is until the night of 8 Dec 2026 (Tane: wherever terms and a close are cited and checked the engine's factor is used whatever the gap)
+APD,2016-10-03,1.081,none,spin-off factor,spin-off (Versum); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)
+DOC,2016-11-01,1.0981,none,spin-off factor,spin-off (Quality Care Properties); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)
+VNO,2017-07-18,1.2371,none,spin-off factor,spin-off (JBG SMITH); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)
+MET,2017-08-07,1.122,none,spin-off factor,spin-off (Brighthouse); as is until the night of 8 Dec 2026 (Tane: the limit for bars with volume is 20 trading days; Brighthouse uses the listed day's close)
+DOV,2018-05-09,1.238,none,spin-off factor,spin-off (Apergy); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)
+DXC,2018-06-01,1.156,none,spin-off factor,spin-off (Perspecta); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)
+HON,2018-10-01,1.011,none,spin-off factor,spin-off (Garrett Motion); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)
+HON,2018-10-29,1.032,none,spin-off factor,spin-off (Resideo); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)
+FMC,2019-03-04,1.153,none,spin-off factor,spin-off (Livent); as is until 8 Dec 2026 (Tane: a company that already trades is handed out: Livent's close on the day times the cited rate)
+VFC,2019-05-23,1.062,none,spin-off factor,spin-off (Kontoor Brands); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)
+TT,2020-03-02,1.1374,none,as is,spin-off (the Industrial segment); a known limit (no rate in any filing read)
+FTV,2020-10-09,1.195,none,spin-off factor,spin-off (Vontier); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)
+CMD,2016-07-25,2.9996,none,remove,data error: no event in the filings read
+RRD,2016-10-03,0.125,1/3,split 1/3 and spin-off factor,a one-for-three reverse split with two spin-offs the same day
+HLT,2017-01-04,0.4873,1/3,split 1/3 and spin-off factor,a one-for-three reverse split with two spin-offs the same day
+DD,2019-06-03,0.4725,1/3,split 1/3 and spin-off factor,a one-for-three reverse split with a spin-off the same day
+CIVI,2017-05-01,0.009,none,gone,a reorganisation in bankruptcy: a failure and gone at the last traded close before the day as at a bankruptcy gap (Tane 8 Dec 2026); the later bars are a separate stretch
+IR,2020-03-02,0.8824,none,no return across,a merger's exchange ratio; not one for one
+SIRI,2024-09-10,0.1,1/10,as is,a merger in which each old share became a fixed tenth of a new share with cash only for fractions (Tane's test of 7 Dec as for JCI): the count scales by one for ten and a return crosses at that ratio
+JCI,2016-09-06,0.955,none,no return across,a merger; the 0.955 is the other company's consolidation; the member's shares became cash and 0.8357 of a share
+SW,2016-05-16,0.1666,none,no return across,not settled after the next report was read
+SLGN,2017-05-30,,2,split 2,a two-for-one split missing from the lists and from the price series
+GPN,2015-11-02,,2,as is,a two-for-one split paid on 2 November 2015 (unchecked_jump_rulings.csv); before the first price bar (4 January 2016) so no price file's list holds it and there is no close before it to change. Tane 7 Dec 2026: a split scales the count from its date
+EW,2015-12-11,,2,as is,a two-for-one split paid on 11 December 2015 (unchecked_jump_rulings.csv); before the first price bar (4 January 2016) so no price file's list holds it and there is no close before it to change. Tane 7 Dec 2026: a split scales the count from its date
+ROST,2015-06-11,,2,as is,a two-for-one split effective 11 June 2015 (unchecked_jump_rulings.csv); before the first price bar (4 January 2016) so no price file's list holds it and there is no close before it to change. Tane 7 Dec 2026: a split scales the count from its date

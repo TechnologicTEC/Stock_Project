@@ -1,0 +1,2484 @@
+{
+  "run": {
+    "repo_commit": "d221b375d9341265efa03e34f41bd1b597900193",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "a measurement; nothing is changed; no ratio between classes is guessed or applied",
+  "names_with_a_name_month_without_a_count": 205,
+  "names_read": 106,
+  "name_months_of_the_names_read": 7866,
+  "names_under_12_not_read": 99,
+  "name_months_of_those": 306,
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 101
+  },
+  "what_was_found": {
+    "more than one class; the classes add up to the average": {
+      "names": 73,
+      "name_months": 6007
+    },
+    "more than one class; the classes DO NOT add up to the average": {
+      "names": 10,
+      "name_months": 600
+    },
+    "one count on the cover": {
+      "names": 10,
+      "name_months": 448
+    },
+    "more than one class; no average to test the sum against": {
+      "names": 8,
+      "name_months": 667
+    },
+    "no cover-page count found in the report": {
+      "names": 5,
+      "name_months": 144
+    }
+  },
+  "rows": [
+    {
+      "key": "ABNB",
+      "cik": "0001559720",
+      "name": "Airbnb, Inc.",
+      "name_months_without_a_count": 39,
+      "report": "10-Q 2026-11-05 0001559720-26-000032",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 424579862.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 162962335.0
+        },
+        {
+          "class": "CommonClassHMember",
+          "shares": 9200000.0
+        }
+      ],
+      "sum": 596742197.0,
+      "average": 589000000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0131,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "ACN",
+      "cik": "0001467373",
+      "name": "Accenture plc",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-06-18 0001467373-26-000032",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 667510210.0
+        },
+        {
+          "class": "CommonClassXMember",
+          "shares": 300673.0
+        }
+      ],
+      "sum": 667810883.0,
+      "average": 612213453.0,
+      "average_describes": "2026-05-31",
+      "sum_over_average": 1.0908,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "AMCX",
+      "cik": "0001514991",
+      "name": "AMC Global Media Inc.",
+      "name_months_without_a_count": 60,
+      "report": "10-Q 2026-11-09 0001514991-26-000110",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 29674947.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 11484408.0
+        }
+      ],
+      "sum": 41159355.0,
+      "average": 41847000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9836,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "AMH",
+      "cik": "0001562401",
+      "name": "American Homes 4 Rent",
+      "name_months_without_a_count": 33,
+      "report": "10-Q 2026-11-05 0001562401-26-000058",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 356860908.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 635075.0
+        }
+      ],
+      "sum": 357495983.0,
+      "average": 359624780.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9941,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "AOS",
+      "cik": "0000091142",
+      "name": "SMITH A O CORP",
+      "name_months_without_a_count": 130,
+      "report": "10-Q 2026-10-29 0000091142-26-000104",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 25860239.0
+        },
+        {
+          "class": "CommonStockClassUndefinedMember",
+          "shares": 108468717.0
+        }
+      ],
+      "sum": 134328956.0,
+      "average": 135363668.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9924,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "APPF",
+      "cik": "0001433195",
+      "name": "APPFOLIO INC",
+      "name_months_without_a_count": 32,
+      "report": "10-Q 2026-10-22 0001433195-26-000064",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 24126151.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 11329625.0
+        }
+      ],
+      "sum": 35455776.0,
+      "average": 35436000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0006,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "ARES",
+      "cik": "0001176948",
+      "name": "Ares Management Corp",
+      "name_months_without_a_count": 12,
+      "report": "10-Q 2026-11-06 0001628280-26-071628",
+      "classes": 5,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 224138030.0
+        },
+        {
+          "class": "NonvotingCommonStockMember",
+          "shares": 3489911.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1000.0
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 102689992.0
+        },
+        {
+          "class": "SeriesBMandatoryConvertiblePreferredStockMember",
+          "shares": 30000000.0
+        }
+      ],
+      "sum": 360318933.0,
+      "average": 80676232.0,
+      "average_describes": "2015-09-30",
+      "sum_over_average": 4.4662,
+      "read": "more than one class; the classes DO NOT add up to the average"
+    },
+    {
+      "key": "BF-B",
+      "cik": "0000014693",
+      "name": "BROWN FORMAN CORP",
+      "name_months_without_a_count": 82,
+      "report": "10-Q 2026-09-02 0000014693-26-000052",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 168480849.0
+        },
+        {
+          "class": "NonvotingCommonStockMember",
+          "shares": 290383416.0
+        }
+      ],
+      "sum": 458864265.0,
+      "average": 458824000.0,
+      "average_describes": "2026-07-31",
+      "sum_over_average": 1.0001,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "BIO",
+      "cik": "0000012208",
+      "name": "BIO-RAD LABORATORIES, INC.",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-11-04 0000012208-26-000058",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 21832130.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 5060815.0
+        }
+      ],
+      "sum": 26892945.0,
+      "average": 26780000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0042,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "BKR",
+      "cik": "0001701605",
+      "name": "Baker Hughes Co",
+      "name_months_without_a_count": 61,
+      "report": "10-Q 2026-10-28 0001701605-26-000035",
+      "classes": 1,
+      "counts": [
+        {
+          "class": null,
+          "shares": 993078473.0
+        }
+      ],
+      "sum": 993078473.0,
+      "average": null,
+      "average_describes": null,
+      "sum_over_average": null,
+      "read": "one count on the cover"
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "name": "BERKSHIRE HATHAWAY INC",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-11-09 0001193125-26-452412",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 480476.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1403805594.0
+        }
+      ],
+      "sum": 1404286070.0,
+      "average": 1643316.0,
+      "average_describes": "2015-09-30",
+      "sum_over_average": 854.5441,
+      "read": "more than one class; the classes DO NOT add up to the average"
+    },
+    {
+      "key": "BSY",
+      "cik": "0001031308",
+      "name": "BENTLEY SYSTEMS INC",
+      "name_months_without_a_count": 14,
+      "report": "10-Q 2026-11-05 0001031308-26-000034",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 11515127.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 290923096.0
+        }
+      ],
+      "sum": 302438223.0,
+      "average": 310474561.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9741,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "CHTR",
+      "cik": "0001091667",
+      "name": "CHARTER COMMUNICATIONS, INC. /MO/",
+      "name_months_without_a_count": 119,
+      "report": "10-Q 2026-11-06 0001091667-26-000073",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 114454220.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1.0
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 1.0
+        }
+      ],
+      "sum": 114454222.0,
+      "average": 116944459.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9787,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "CHWY",
+      "cik": "0001766502",
+      "name": "Chewy, Inc.",
+      "name_months_without_a_count": 25,
+      "report": "10-Q 2026-09-09 0001628280-26-061018",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 225449020.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 176478229.0
+        }
+      ],
+      "sum": 401927249.0,
+      "average": 406400000.0,
+      "average_describes": "2026-08-02",
+      "sum_over_average": 0.989,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "CMCSA",
+      "cik": "0001166691",
+      "name": "COMCAST CORP",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-10-22 0001628280-26-066863",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 3541561960.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 9444375.0
+        }
+      ],
+      "sum": 3551006335.0,
+      "average": 3554000000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9992,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "CME",
+      "cik": "0001156375",
+      "name": "CME GROUP INC.",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-10-23 0001156375-26-000068",
+      "classes": 5,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 357930746.0
+        },
+        {
+          "class": "ClassBCommonStockClassB1Member",
+          "shares": 625.0
+        },
+        {
+          "class": "ClassBCommonStockClassB2Member",
+          "shares": 813.0
+        },
+        {
+          "class": "ClassBCommonStockClassB3Member",
+          "shares": 1287.0
+        },
+        {
+          "class": "ClassBCommonStockClassB4Member",
+          "shares": 413.0
+        }
+      ],
+      "sum": 357933884.0,
+      "average": 358019000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9998,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "CNM",
+      "cik": "0001856525",
+      "name": "Core & Main, Inc.",
+      "name_months_without_a_count": 37,
+      "report": "10-Q 2026-09-09 0001856525-26-000092",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 184192708.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 6301342.0
+        }
+      ],
+      "sum": 190494050.0,
+      "average": 186639659.0,
+      "average_describes": "2026-08-02",
+      "sum_over_average": 1.0207,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "COKE",
+      "cik": "0000317540",
+      "name": "Coca-Cola Consolidated, Inc.",
+      "name_months_without_a_count": 53,
+      "report": "10-Q 2026-11-04 0001628280-26-070175",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassUndefinedMember",
+          "shares": 56517334.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 10046960.0
+        }
+      ],
+      "sum": 66564294.0,
+      "average": 7141000.0,
+      "average_describes": "2019-12-29",
+      "sum_over_average": 9.3214,
+      "read": "more than one class; the classes DO NOT add up to the average"
+    },
+    {
+      "key": "CRWD",
+      "cik": "0001535527",
+      "name": "CrowdStrike Holdings, Inc.",
+      "name_months_without_a_count": 12,
+      "report": "10-Q 2026-11-23 0001535527-26-000038",
+      "classes": 1,
+      "counts": [
+        {
+          "class": null,
+          "shares": 1030596521.0
+        }
+      ],
+      "sum": 1030596521.0,
+      "average": 1025830000.0,
+      "average_describes": "2026-10-31",
+      "sum_over_average": 1.0046,
+      "read": "one count on the cover"
+    },
+    {
+      "key": "CVNA",
+      "cik": "0001690820",
+      "name": "CARVANA CO.",
+      "name_months_without_a_count": 12,
+      "report": "10-Q 2026-10-28 0001690820-26-000067",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 722713745.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 380547355.0
+        }
+      ],
+      "sum": 1103261100.0,
+      "average": 720857000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.5305,
+      "read": "more than one class; the classes DO NOT add up to the average"
+    },
+    {
+      "key": "DASH",
+      "cik": "0001792789",
+      "name": "DoorDash, Inc.",
+      "name_months_without_a_count": 21,
+      "report": "10-Q 2026-10-30 0001792789-26-000070",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 411998576.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 23977755.0
+        }
+      ],
+      "sum": 435976331.0,
+      "average": 434409000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0036,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "DBX",
+      "cik": "0001467623",
+      "name": "DROPBOX, INC.",
+      "name_months_without_a_count": 42,
+      "report": "10-Q 2026-11-06 0001467623-26-000061",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 149273511.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 74283472.0
+        }
+      ],
+      "sum": 223556983.0,
+      "average": 218200000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0246,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "DDOG",
+      "cik": "0001561550",
+      "name": "Datadog, Inc.",
+      "name_months_without_a_count": 17,
+      "report": "10-Q 2026-11-04 0001628280-26-070292",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 337307033.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 23735512.0
+        }
+      ],
+      "sum": 361042545.0,
+      "average": 358617000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0068,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "DDS",
+      "cik": "0000028917",
+      "name": "DILLARD'S, INC.",
+      "name_months_without_a_count": 40,
+      "report": "10-Q 2026-09-04 0000028917-26-000027",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 11859528.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 3759923.0
+        }
+      ],
+      "sum": 15619451.0,
+      "average": 15619000.0,
+      "average_describes": "2026-08-01",
+      "sum_over_average": 1.0,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "DISCA",
+      "cik": "0001437107",
+      "name": "Warner Bros. Discovery, Inc.",
+      "name_months_without_a_count": 76,
+      "report": "10-Q 2026-08-06 0001437107-26-000075",
+      "classes": 1,
+      "counts": [
+        {
+          "class": null,
+          "shares": 2510703314.0
+        }
+      ],
+      "sum": 2510703314.0,
+      "average": 2511000000.0,
+      "average_describes": "2026-06-30",
+      "sum_over_average": 0.9999,
+      "read": "one count on the cover"
+    },
+    {
+      "key": "DISH",
+      "cik": "0001001082",
+      "name": "DISH Network CORP",
+      "name_months_without_a_count": 75,
+      "report": "10-Q 2025-11-14 0001104659-25-111709",
+      "classes": 1,
+      "counts": [
+        {
+          "class": null,
+          "shares": 1000.0
+        }
+      ],
+      "sum": 1000.0,
+      "average": 534034000.0,
+      "average_describes": "2023-09-30",
+      "sum_over_average": 0.0,
+      "read": "one count on the cover"
+    },
+    {
+      "key": "DKS",
+      "cik": "0001089063",
+      "name": "DICK'S SPORTING GOODS, INC.",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-09-03 0001089063-26-000036",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 65355923.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 23570633.0
+        }
+      ],
+      "sum": 88926556.0,
+      "average": 88829000.0,
+      "average_describes": "2026-08-01",
+      "sum_over_average": 1.0011,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "DLB",
+      "cik": "0001308547",
+      "name": "Dolby Laboratories, Inc.",
+      "name_months_without_a_count": 40,
+      "report": "10-Q 2026-07-30 0001308547-26-000013",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 59416894.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 34251901.0
+        }
+      ],
+      "sum": 93668795.0,
+      "average": 94242000.0,
+      "average_describes": "2026-06-26",
+      "sum_over_average": 0.9939,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "DUOL",
+      "cik": "0001562088",
+      "name": "Duolingo, Inc.",
+      "name_months_without_a_count": 32,
+      "report": "10-Q 2026-11-04 0001628280-26-069692",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 40779003.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 6399257.0
+        }
+      ],
+      "sum": 47178260.0,
+      "average": 40618000.0,
+      "average_describes": "2023-03-31",
+      "sum_over_average": 1.1615,
+      "read": "more than one class; the classes DO NOT add up to the average"
+    },
+    {
+      "key": "ECHO",
+      "cik": "0001415404",
+      "name": "EchoStar CORP",
+      "name_months_without_a_count": 21,
+      "report": "10-Q 2026-11-03 0001104659-26-121675",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 159629687.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 131348468.0
+        }
+      ],
+      "sum": 290978155.0,
+      "average": 290724000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0009,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "EL",
+      "cik": "0001001250",
+      "name": "ESTEE LAUDER COMPANIES INC",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-11-02 0001001250-26-000060",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 247823116.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 114507344.0
+        }
+      ],
+      "sum": 362330460.0,
+      "average": 363300000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9973,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "ERIE",
+      "cik": "0000922621",
+      "name": "ERIE INDEMNITY CO",
+      "name_months_without_a_count": 40,
+      "report": "10-Q 2026-10-29 0001628280-26-068274",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 46189068.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 2542.0
+        }
+      ],
+      "sum": 46191610.0,
+      "average": null,
+      "average_describes": null,
+      "sum_over_average": null,
+      "read": "more than one class; no average to test the sum against"
+    },
+    {
+      "key": "EV",
+      "cik": "0000350797",
+      "name": "Mirror Merger Sub 2, LLC",
+      "name_months_without_a_count": 19,
+      "report": "10-Q 2020-09-04 0001562762-20-000354",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "NonvotingCommonStockMember",
+          "shares": 114173283.0
+        },
+        {
+          "class": "CommonClassAMember",
+          "shares": 464716.0
+        }
+      ],
+      "sum": 114637999.0,
+      "average": 109183000.0,
+      "average_describes": "2020-07-31",
+      "sum_over_average": 1.05,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "EVR",
+      "cik": "0001360901",
+      "name": "Evercore Inc.",
+      "name_months_without_a_count": 105,
+      "report": "10-Q 2026-11-04 0001628280-26-070100",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 37980760.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 46.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 54.0
+        }
+      ],
+      "sum": 37980860.0,
+      "average": 38333000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9908,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "EXPE",
+      "cik": "0001324424",
+      "name": "Expedia Group, Inc.",
+      "name_months_without_a_count": 69,
+      "report": "10-Q 2026-11-05 0001324424-26-000062",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 113050852.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 5523452.0
+        }
+      ],
+      "sum": 118574304.0,
+      "average": 119867000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9892,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "F",
+      "cik": "0000037996",
+      "name": "FORD MOTOR CO",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-10-29 0000037996-26-000191",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 3922365390.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 70852076.0
+        }
+      ],
+      "sum": 3993217466.0,
+      "average": 3990000000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0008,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "FHI",
+      "cik": "0001056288",
+      "name": "FEDERATED HERMES, INC.",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-10-30 0001056288-26-000030",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 9000.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 73921682.0
+        }
+      ],
+      "sum": 73930682.0,
+      "average": 70996000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0413,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "FOUR",
+      "cik": "0001794669",
+      "name": "Shift4 Payments, Inc.",
+      "name_months_without_a_count": 15,
+      "report": "10-Q 2026-11-05 0001794669-26-000051",
+      "classes": 1,
+      "counts": [
+        {
+          "class": null,
+          "shares": 74943944.0
+        }
+      ],
+      "sum": 74943944.0,
+      "average": 1333686.0,
+      "average_describes": "2025-12-31",
+      "sum_over_average": 56.1931,
+      "read": "one count on the cover"
+    },
+    {
+      "key": "FOX",
+      "cik": "0001754301",
+      "name": "Fox Corp",
+      "name_months_without_a_count": 86,
+      "report": "10-Q 2026-11-02 0001628280-26-068670",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 201552650.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 220248764.0
+        }
+      ],
+      "sum": 421801414.0,
+      "average": 421000000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0019,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "FOXA",
+      "cik": "0001754301",
+      "name": "Fox Corp",
+      "name_months_without_a_count": 86,
+      "report": "10-Q 2026-11-02 0001628280-26-068670",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 201552650.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 220248764.0
+        }
+      ],
+      "sum": 421801414.0,
+      "average": 421000000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0019,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "GEF",
+      "cik": "0000043920",
+      "name": "GREIF, INC",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-07-29 0001628280-26-050547",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 24808643.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 21359678.0
+        }
+      ],
+      "sum": 46168321.0,
+      "average": null,
+      "average_describes": null,
+      "sum_over_average": null,
+      "read": "more than one class; no average to test the sum against"
+    },
+    {
+      "key": "GHC",
+      "cik": "0000104889",
+      "name": "Graham Holdings Co",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-10-29 0001628280-26-068026",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 964001.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 3204785.0
+        }
+      ],
+      "sum": 4168786.0,
+      "average": 4198000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.993,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "GWR",
+      "cik": "0001012620",
+      "name": "GENESEE & WYOMING INC",
+      "name_months_without_a_count": 48,
+      "report": "10-Q 2019-11-06 0001012620-19-000031",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 57037678.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 2072.0
+        }
+      ],
+      "sum": 57039750.0,
+      "average": 56638000.0,
+      "average_describes": "2019-09-30",
+      "sum_over_average": 1.0071,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "H",
+      "cik": "0001468174",
+      "name": "Hyatt Hotels Corp",
+      "name_months_without_a_count": 38,
+      "report": "10-Q 2026-10-29 0001468174-26-000034",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 40754281.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 52635807.0
+        }
+      ],
+      "sum": 93390088.0,
+      "average": 94022649.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9933,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "HIMS",
+      "cik": "0001773751",
+      "name": "Hims & Hers Health, Inc.",
+      "name_months_without_a_count": 21,
+      "report": "10-Q 2026-11-09 0001773751-26-000246",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 226034799.0
+        },
+        {
+          "class": "CommonClassVMember",
+          "shares": 8377623.0
+        }
+      ],
+      "sum": 234412422.0,
+      "average": 233821898.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0025,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "HLI",
+      "cik": "0001302215",
+      "name": "HOULIHAN LOKEY, INC.",
+      "name_months_without_a_count": 36,
+      "report": "10-Q 2026-10-30 0001302215-26-000074",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 53974184.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 15442114.0
+        }
+      ],
+      "sum": 69416298.0,
+      "average": 66600000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0423,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "HLNE",
+      "cik": "0001433642",
+      "name": "Hamilton Lane INC",
+      "name_months_without_a_count": 27,
+      "report": "10-Q 2026-11-03 0001433642-26-000056",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 43993851.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 11761471.0
+        }
+      ],
+      "sum": 55755322.0,
+      "average": null,
+      "average_describes": null,
+      "sum_over_average": null,
+      "read": "more than one class; no average to test the sum against"
+    },
+    {
+      "key": "HOOD",
+      "cik": "0001783879",
+      "name": "Robinhood Markets, Inc.",
+      "name_months_without_a_count": 15,
+      "report": "10-Q 2026-10-28 0001783879-26-000167",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 793425151.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 107066126.0
+        }
+      ],
+      "sum": 900491277.0,
+      "average": 898000000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0028,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "HRL",
+      "cik": "0000048465",
+      "name": "HORMEL FOODS CORP /DE/",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-08-27 0000048465-26-000055",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 550350800.0
+        },
+        {
+          "class": "NonvotingCommonStockMember",
+          "shares": 0.0
+        }
+      ],
+      "sum": 550350800.0,
+      "average": 550675000.0,
+      "average_describes": "2026-07-26",
+      "sum_over_average": 0.9994,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "HSY",
+      "cik": "0000047111",
+      "name": "HERSHEY CO",
+      "name_months_without_a_count": 77,
+      "report": "10-Q 2026-10-29 0001628280-26-068136",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 146366875.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 54613514.0
+        }
+      ],
+      "sum": 200980389.0,
+      "average": 218731000.0,
+      "average_describes": "2015-10-04",
+      "sum_over_average": 0.9188,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "IBKR",
+      "cik": "0001381197",
+      "name": "Interactive Brokers Group, Inc.",
+      "name_months_without_a_count": 107,
+      "report": "10-Q 2026-11-05 0001381197-26-000163",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 453103399.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 400.0
+        }
+      ],
+      "sum": 453103799.0,
+      "average": 452266631.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0019,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "ISCA",
+      "cik": "0000051548",
+      "name": "INTERNATIONAL SPEEDWAY CORP",
+      "name_months_without_a_count": 46,
+      "report": "10-Q 2019-10-03 0000051548-19-000043",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 23874277.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 19610940.0
+        }
+      ],
+      "sum": 43485217.0,
+      "average": 43483743.0,
+      "average_describes": "2019-08-31",
+      "sum_over_average": 1.0,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "KNX",
+      "cik": "0001492691",
+      "name": "Knight-Swift Transportation Holdings Inc.",
+      "name_months_without_a_count": 13,
+      "report": "10-Q 2026-10-28 0001492691-26-000069",
+      "classes": 1,
+      "counts": [
+        {
+          "class": null,
+          "shares": 162777000.0
+        }
+      ],
+      "sum": 162777000.0,
+      "average": 162758000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0001,
+      "read": "one count on the cover"
+    },
+    {
+      "key": "LAMR",
+      "cik": "0001090425",
+      "name": "LAMAR ADVERTISING CO/NEW",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-11-05 0001090425-26-000030",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 87160261.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 14420085.0
+        },
+        {
+          "class": null,
+          "shares": 100.0
+        }
+      ],
+      "sum": 101580446.0,
+      "average": 101493028.0,
+      "average_describes": "2026-06-30",
+      "sum_over_average": 1.0009,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "LEN",
+      "cik": "0000920760",
+      "name": "LENNAR CORP /NEW/",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-10-02 0001628280-26-064557",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 207876222.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 30024017.0
+        }
+      ],
+      "sum": 237900239.0,
+      "average": 237756000.0,
+      "average_describes": "2026-08-31",
+      "sum_over_average": 1.0006,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "MA",
+      "cik": "0001141391",
+      "name": "Mastercard Inc",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-10-29 0001141391-26-000124",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 864657109.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 6519005.0
+        }
+      ],
+      "sum": 871176114.0,
+      "average": 875000000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9956,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "MDP",
+      "cik": "0000065011",
+      "name": "Hawkeye Acquisition, Inc.",
+      "name_months_without_a_count": 52,
+      "report": "10-Q 2021-11-12 0000065011-21-000115",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 40741018.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 5060957.0
+        }
+      ],
+      "sum": 45801975.0,
+      "average": 46500000.0,
+      "average_describes": "2021-09-30",
+      "sum_over_average": 0.985,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "META",
+      "cik": "0001326801",
+      "name": "Meta Platforms, Inc.",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-10-22 0001628280-26-066773",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 2214472367.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 341768886.0
+        }
+      ],
+      "sum": 2556241253.0,
+      "average": 2552000000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0017,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "MKC",
+      "cik": "0000063754",
+      "name": "MCCORMICK & CO INC",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-10-01 0000063754-26-000329",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 14522864.0
+        },
+        {
+          "class": "NonvotingCommonStockMember",
+          "shares": 254541615.0
+        }
+      ],
+      "sum": 269064479.0,
+      "average": 269300000.0,
+      "average_describes": "2026-08-31",
+      "sum_over_average": 0.9991,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "MSM",
+      "cik": "0001003078",
+      "name": "MSC INDUSTRIAL DIRECT CO INC",
+      "name_months_without_a_count": 94,
+      "report": "10-Q 2026-07-01 0001003078-26-000080",
+      "classes": 1,
+      "counts": [
+        {
+          "class": null,
+          "shares": 55846298.0
+        }
+      ],
+      "sum": 55846298.0,
+      "average": 55838000.0,
+      "average_describes": "2026-05-30",
+      "sum_over_average": 1.0001,
+      "read": "one count on the cover"
+    },
+    {
+      "key": "NKE",
+      "cik": "0000320187",
+      "name": "NIKE, Inc.",
+      "name_months_without_a_count": 130,
+      "report": "10-Q 2026-10-02 0000320187-26-000193",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 281387752.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1203921077.0
+        }
+      ],
+      "sum": 1485308829.0,
+      "average": 1483600000.0,
+      "average_describes": "2026-08-31",
+      "sum_over_average": 1.0012,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "NSR",
+      "cik": "0001265888",
+      "name": "NEUSTAR INC",
+      "name_months_without_a_count": 20,
+      "report": "10-Q 2017-08-09 0001265888-17-000025",
+      "classes": 0,
+      "counts": [],
+      "sum": 0,
+      "average": 55865000.0,
+      "average_describes": "2017-06-30",
+      "sum_over_average": null,
+      "read": "no cover-page count found in the report"
+    },
+    {
+      "key": "NUS",
+      "cik": "0001021561",
+      "name": "NU SKIN ENTERPRISES, INC.",
+      "name_months_without_a_count": 27,
+      "report": "10-Q 2026-11-06 0001140361-26-042155",
+      "classes": 1,
+      "counts": [
+        {
+          "class": null,
+          "shares": 48678057.0
+        }
+      ],
+      "sum": 48678057.0,
+      "average": 48677000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0,
+      "read": "one count on the cover"
+    },
+    {
+      "key": "NWS",
+      "cik": "0001564708",
+      "name": "NEWS CORP",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-11-05 0001564708-26-000250",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 358254762.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 178920372.0
+        }
+      ],
+      "sum": 537175134.0,
+      "average": 541000000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9929,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "NWSA",
+      "cik": "0001564708",
+      "name": "NEWS CORP",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-11-05 0001564708-26-000250",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 358254762.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 178920372.0
+        }
+      ],
+      "sum": 537175134.0,
+      "average": 541000000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9929,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "NXT",
+      "cik": "0001852131",
+      "name": "Nextpower Inc.",
+      "name_months_without_a_count": 27,
+      "report": "10-Q 2026-11-02 0001852131-26-000058",
+      "classes": 1,
+      "counts": [
+        {
+          "class": null,
+          "shares": 150575535.0
+        }
+      ],
+      "sum": 150575535.0,
+      "average": 151495892.0,
+      "average_describes": "2026-10-02",
+      "sum_over_average": 0.9939,
+      "read": "one count on the cover"
+    },
+    {
+      "key": "NYT",
+      "cik": "0000071691",
+      "name": "NEW YORK TIMES CO",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-11-04 0000071691-26-000041",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 159124622.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 780724.0
+        }
+      ],
+      "sum": 159905346.0,
+      "average": 161321000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9912,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "OKTA",
+      "cik": "0001660134",
+      "name": "Okta, Inc.",
+      "name_months_without_a_count": 20,
+      "report": "10-Q 2026-08-27 0001660134-26-000069",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 167139757.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 7681171.0
+        }
+      ],
+      "sum": 174820928.0,
+      "average": 174298000.0,
+      "average_describes": "2026-07-31",
+      "sum_over_average": 1.003,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "PBF",
+      "cik": "0001534504",
+      "name": "PBF Energy Inc.",
+      "name_months_without_a_count": 89,
+      "report": "10-Q 2026-10-29 0001534504-26-000041",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 121325133.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 7.0
+        }
+      ],
+      "sum": 121325140.0,
+      "average": 120131825.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0099,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "PINS",
+      "cik": "0001506293",
+      "name": "PINTEREST, INC.",
+      "name_months_without_a_count": 12,
+      "report": "10-Q 2026-10-29 0001506293-26-000153",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 500526454.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 72981386.0
+        }
+      ],
+      "sum": 573507840.0,
+      "average": 567154000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0112,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "PLNT",
+      "cik": "0001637207",
+      "name": "Planet Fitness, Inc.",
+      "name_months_without_a_count": 42,
+      "report": "10-Q 2026-11-05 0001637207-26-000051",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 74252489.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 266128.0
+        }
+      ],
+      "sum": 74518617.0,
+      "average": null,
+      "average_describes": null,
+      "sum_over_average": null,
+      "read": "more than one class; no average to test the sum against"
+    },
+    {
+      "key": "PNRA",
+      "cik": "0000724606",
+      "name": "PANERA BREAD CO",
+      "name_months_without_a_count": 19,
+      "report": "10-Q 2017-04-26 0000724606-17-000012",
+      "classes": 0,
+      "counts": [],
+      "sum": 0,
+      "average": 22488000.0,
+      "average_describes": "2017-03-28",
+      "sum_over_average": null,
+      "read": "no cover-page count found in the report"
+    },
+    {
+      "key": "REGN",
+      "cik": "0000872589",
+      "name": "REGENERON PHARMACEUTICALS, INC.",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-10-30 0000872589-26-000034",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 1817146.0
+        },
+        {
+          "class": "CommonStockMember",
+          "shares": 101630713.0
+        }
+      ],
+      "sum": 103447859.0,
+      "average": 101700000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0172,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "RL",
+      "cik": "0001037038",
+      "name": "RALPH LAUREN CORP",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-11-05 0001628280-26-070697",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 37220433.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 21881276.0
+        }
+      ],
+      "sum": 59101709.0,
+      "average": 60000000.0,
+      "average_describes": "2026-09-26",
+      "sum_over_average": 0.985,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "RYAN",
+      "cik": "0001849253",
+      "name": "RYAN SPECIALTY HOLDINGS, INC.",
+      "name_months_without_a_count": 30,
+      "report": "10-Q 2026-10-30 0001849253-26-000047",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 119694115.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 131887106.0
+        }
+      ],
+      "sum": 251581221.0,
+      "average": null,
+      "average_describes": null,
+      "sum_over_average": null,
+      "read": "more than one class; no average to test the sum against"
+    },
+    {
+      "key": "SAM",
+      "cik": "0000949870",
+      "name": "BOSTON BEER CO INC",
+      "name_months_without_a_count": 129,
+      "report": "10-Q 2026-10-22 0001193125-26-428979",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 8082058.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 2068000.0
+        }
+      ],
+      "sum": 10150058.0,
+      "average": 10254000.0,
+      "average_describes": "2026-09-26",
+      "sum_over_average": 0.9899,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "SCHW",
+      "cik": "0000316709",
+      "name": "SCHWAB CHARLES CORP",
+      "name_months_without_a_count": 48,
+      "report": "10-Q 2026-11-06 0000316709-26-000038",
+      "classes": 1,
+      "counts": [
+        {
+          "class": null,
+          "shares": 1726007705.0
+        }
+      ],
+      "sum": 1726007705.0,
+      "average": 1728000000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9988,
+      "read": "one count on the cover"
+    },
+    {
+      "key": "SF",
+      "cik": "0000720672",
+      "name": "STIFEL FINANCIAL CORP",
+      "name_months_without_a_count": 82,
+      "report": "10-Q 2026-11-04 0001193125-26-446268",
+      "classes": 5,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 149236808.0
+        },
+        {
+          "class": "DepositorySharesEachRepresentingOneByThousandthInterestInShareOfSixPointTwoFivePercentageNonCumulativePreferredStockSeriesBMember",
+          "shares": 6400.0
+        },
+        {
+          "class": "DepositorySharesEachRepresentingOneByThousandthInterestInShareOfSixPointOneTwoFivePercentageNonCumulativePreferredStockSeriesCPreferredStockMember",
+          "shares": 9000.0
+        },
+        {
+          "class": "DepositorySharesEachRepresentingOneByThousandthInterestInShareOfFourPointFiveZeroPercentageNonCumulativePreferredStockSeriesDPreferredStockMember",
+          "shares": 12000.0
+        },
+        {
+          "class": "SeniorNotes520Due2047Member",
+          "shares": 225000000.0
+        }
+      ],
+      "sum": 374264208.0,
+      "average": 151956000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 2.463,
+      "read": "more than one class; the classes DO NOT add up to the average"
+    },
+    {
+      "key": "SKX",
+      "cik": "0001065837",
+      "name": "SKECHERS USA INC",
+      "name_months_without_a_count": 117,
+      "report": "10-Q 2025-08-08 0000950170-25-105871",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 130962336.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 19313651.0
+        }
+      ],
+      "sum": 150275987.0,
+      "average": 150001000.0,
+      "average_describes": "2025-06-30",
+      "sum_over_average": 1.0018,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "SKYD",
+      "cik": "0002041610",
+      "name": "Skydance Corp",
+      "name_months_without_a_count": 120,
+      "report": "10-Q 2026-11-09 0002041610-26-000067",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 31500087.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 5012722281.0
+        }
+      ],
+      "sum": 5044222368.0,
+      "average": 1120000000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 4.5038,
+      "read": "more than one class; the classes DO NOT add up to the average"
+    },
+    {
+      "key": "SNI",
+      "cik": "0001430602",
+      "name": "Scripps Networks Interactive, Inc.",
+      "name_months_without_a_count": 27,
+      "report": "10-Q 2017-11-03 0001564590-17-021475",
+      "classes": 0,
+      "counts": [],
+      "sum": 0,
+      "average": 130313000.0,
+      "average_describes": "2017-09-30",
+      "sum_over_average": null,
+      "read": "no cover-page count found in the report"
+    },
+    {
+      "key": "SPG",
+      "cik": "0001063761",
+      "name": "SIMON PROPERTY GROUP INC.",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-11-06 0001104659-26-123591",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 322462211.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 8000.0
+        }
+      ],
+      "sum": 322470211.0,
+      "average": 323370997.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9972,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "STZ",
+      "cik": "0000016918",
+      "name": "CONSTELLATION BRANDS, INC.",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-10-07 0000016918-26-000040",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 169198487.0
+        },
+        {
+          "class": "ConvertibleCommonStockMember",
+          "shares": 25733.0
+        }
+      ],
+      "sum": 169224220.0,
+      "average": null,
+      "average_describes": null,
+      "sum_over_average": null,
+      "read": "more than one class; no average to test the sum against"
+    },
+    {
+      "key": "TAP",
+      "cik": "0000024545",
+      "name": "MOLSON COORS BEVERAGE CO",
+      "name_months_without_a_count": 129,
+      "report": "10-Q 2026-11-05 0000024545-26-000079",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 2563034.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 173017657.0
+        }
+      ],
+      "sum": 175580691.0,
+      "average": 186500000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9415,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "TFCF",
+      "cik": "0001308161",
+      "name": "TWENTY-FIRST CENTURY FOX, INC.",
+      "name_months_without_a_count": 39,
+      "report": "10-Q 2019-02-06 0001564590-19-002155",
+      "classes": 0,
+      "counts": [],
+      "sum": 0,
+      "average": 1856000000.0,
+      "average_describes": "2018-12-31",
+      "sum_over_average": null,
+      "read": "no cover-page count found in the report"
+    },
+    {
+      "key": "TFCFA",
+      "cik": "0001308161",
+      "name": "TWENTY-FIRST CENTURY FOX, INC.",
+      "name_months_without_a_count": 39,
+      "report": "10-Q 2019-02-06 0001564590-19-002155",
+      "classes": 0,
+      "counts": [],
+      "sum": 0,
+      "average": 1856000000.0,
+      "average_describes": "2018-12-31",
+      "sum_over_average": null,
+      "read": "no cover-page count found in the report"
+    },
+    {
+      "key": "TKO",
+      "cik": "0001973266",
+      "name": "TKO Group Holdings, Inc.",
+      "name_months_without_a_count": 100,
+      "report": "10-Q 2026-11-04 0001193125-26-447266",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 72440231.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 116158615.0
+        }
+      ],
+      "sum": 188598846.0,
+      "average": 73101667.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 2.58,
+      "read": "more than one class; the classes DO NOT add up to the average"
+    },
+    {
+      "key": "TR",
+      "cik": "0000098677",
+      "name": "TOOTSIE ROLL INDUSTRIES INC",
+      "name_months_without_a_count": 72,
+      "report": "10-Q 2026-11-06 0001104659-26-123807",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 42735294.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 31992884.0
+        }
+      ],
+      "sum": 74728178.0,
+      "average": 74806000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.999,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "TSN",
+      "cik": "0000100493",
+      "name": "TYSON FOODS, INC.",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-08-03 0000100493-26-000058",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 281792507.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 70009005.0
+        }
+      ],
+      "sum": 351801512.0,
+      "average": null,
+      "average_describes": null,
+      "sum_over_average": null,
+      "read": "more than one class; no average to test the sum against"
+    },
+    {
+      "key": "TTD",
+      "cik": "0001671933",
+      "name": "Trade Desk, Inc.",
+      "name_months_without_a_count": 14,
+      "report": "10-Q 2026-11-09 0001671933-26-000116",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 429792121.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 43095689.0
+        }
+      ],
+      "sum": 472887810.0,
+      "average": 468996000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0083,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "UA",
+      "cik": "0001336917",
+      "name": "Under Armour, Inc.",
+      "name_months_without_a_count": 74,
+      "report": "10-Q 2026-11-06 0001336917-26-000163",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 188839506.0
+        },
+        {
+          "class": "ConvertibleCommonStockMember",
+          "shares": 34450000.0
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 206666000.0
+        }
+      ],
+      "sum": 429955506.0,
+      "average": 429679000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0006,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "UA/UAA",
+      "cik": "0001336917",
+      "name": "Under Armour, Inc.",
+      "name_months_without_a_count": 42,
+      "report": "10-Q 2026-11-06 0001336917-26-000163",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 188839506.0
+        },
+        {
+          "class": "ConvertibleCommonStockMember",
+          "shares": 34450000.0
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 206666000.0
+        }
+      ],
+      "sum": 429955506.0,
+      "average": 429679000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0006,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "UAA",
+      "cik": "0001336917",
+      "name": "Under Armour, Inc.",
+      "name_months_without_a_count": 78,
+      "report": "10-Q 2026-11-06 0001336917-26-000163",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 188839506.0
+        },
+        {
+          "class": "ConvertibleCommonStockMember",
+          "shares": 34450000.0
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 206666000.0
+        }
+      ],
+      "sum": 429955506.0,
+      "average": 429679000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0006,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "UHS",
+      "cik": "0000352915",
+      "name": "UNIVERSAL HEALTH SERVICES INC",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-11-06 0001193125-26-451866",
+      "classes": 4,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 6574600.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 50403612.0
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 661688.0
+        },
+        {
+          "class": "CommonClassDMember",
+          "shares": 12217.0
+        }
+      ],
+      "sum": 57652117.0,
+      "average": 58795000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 0.9806,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "UPS",
+      "cik": "0001090727",
+      "name": "UNITED PARCEL SERVICE INC",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-11-04 0001628280-26-070246",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 99812037.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 751657335.0
+        }
+      ],
+      "sum": 851469372.0,
+      "average": 851000000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0006,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "name": "VISA INC.",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-07-29 0001403161-26-000104",
+      "classes": 5,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 1704112694.0
+        },
+        {
+          "class": "CommonClassB1Member",
+          "shares": 2180148.0
+        },
+        {
+          "class": "CommonClassB2Member",
+          "shares": 486669.0
+        },
+        {
+          "class": "CommonClassB3Member",
+          "shares": 60589871.0
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 17059152.0
+        }
+      ],
+      "sum": 1784428534.0,
+      "average": null,
+      "average_describes": null,
+      "sum_over_average": null,
+      "read": "more than one class; no average to test the sum against"
+    },
+    {
+      "key": "VIAB",
+      "cik": "0001339947",
+      "name": "Viacom Inc.",
+      "name_months_without_a_count": 48,
+      "report": "10-Q 2019-08-08 0001339947-19-000031",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 49430524.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 353964838.0
+        }
+      ],
+      "sum": 403395362.0,
+      "average": 403500000.0,
+      "average_describes": "2019-06-30",
+      "sum_over_average": 0.9997,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "VICR",
+      "cik": "0000751978",
+      "name": "VICOR CORP",
+      "name_months_without_a_count": 31,
+      "report": "10-Q 2026-10-26 0001193125-26-431231",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 34430882.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 11717718.0
+        }
+      ],
+      "sum": 46148600.0,
+      "average": 46129000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0004,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "VNOM",
+      "cik": "0002074176",
+      "name": "Viper Energy, Inc.",
+      "name_months_without_a_count": 27,
+      "report": "10-Q 2026-11-04 0002074176-26-000066",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 192668368.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 168551337.0
+        }
+      ],
+      "sum": 361219705.0,
+      "average": 193988000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.8621,
+      "read": "more than one class; the classes DO NOT add up to the average"
+    },
+    {
+      "key": "VSH",
+      "cik": "0000103730",
+      "name": "VISHAY INTERTECHNOLOGY INC",
+      "name_months_without_a_count": 108,
+      "report": "10-Q 2026-11-04 0000103730-26-000080",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 141287327.0
+        },
+        {
+          "class": "ClassBConvertibleCommonStockMember",
+          "shares": 12097148.0
+        }
+      ],
+      "sum": 153384475.0,
+      "average": 153523000.0,
+      "average_describes": "2026-10-03",
+      "sum_over_average": 0.9991,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "WDAY",
+      "cik": "0001327811",
+      "name": "Workday, Inc.",
+      "name_months_without_a_count": 24,
+      "report": "10-Q 2026-11-24 0001327811-26-000058",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 194000000.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 44000000.0
+        }
+      ],
+      "sum": 238000000.0,
+      "average": 240490000.0,
+      "average_describes": "2026-10-31",
+      "sum_over_average": 0.9896,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "WLY",
+      "cik": "0000107140",
+      "name": "JOHN WILEY & SONS, INC.",
+      "name_months_without_a_count": 90,
+      "report": "10-Q 2026-09-04 0001628280-26-060632",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 41925511.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 8758419.0
+        }
+      ],
+      "sum": 50683930.0,
+      "average": 50752000.0,
+      "average_describes": "2026-07-31",
+      "sum_over_average": 0.9987,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "WMG",
+      "cik": "0001319161",
+      "name": "Warner Music Group Corp.",
+      "name_months_without_a_count": 30,
+      "report": "10-Q 2026-08-05 0001319161-26-000032",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 147729456.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 375380313.0
+        }
+      ],
+      "sum": 523109769.0,
+      "average": 151800000.0,
+      "average_describes": "2011-06-30",
+      "sum_over_average": 3.446,
+      "read": "more than one class; the classes DO NOT add up to the average"
+    },
+    {
+      "key": "WSO",
+      "cik": "0000105016",
+      "name": "WATSCO INC",
+      "name_months_without_a_count": 132,
+      "report": "10-Q 2026-11-06 0001193125-26-451798",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 35977548.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 5372539.0
+        }
+      ],
+      "sum": 41350087.0,
+      "average": 38546977.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0727,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "WTS",
+      "cik": "0000795403",
+      "name": "WATTS WATER TECHNOLOGIES INC",
+      "name_months_without_a_count": 58,
+      "report": "10-Q 2026-11-05 0001104659-26-123118",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 27462713.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 5912640.0
+        }
+      ],
+      "sum": 33375353.0,
+      "average": 33500000.0,
+      "average_describes": "2026-09-27",
+      "sum_over_average": 0.9963,
+      "read": "more than one class; the classes add up to the average"
+    },
+    {
+      "key": "XYZ",
+      "cik": "0001512673",
+      "name": "Block, Inc.",
+      "name_months_without_a_count": 17,
+      "report": "10-Q 2026-11-03 0001628280-26-069524",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 544546000.0
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 59976000.0
+        }
+      ],
+      "sum": 604522000.0,
+      "average": 602507000.0,
+      "average_describes": "2026-09-30",
+      "sum_over_average": 1.0033,
+      "read": "more than one class; the classes add up to the average"
+    }
+  ]
+}

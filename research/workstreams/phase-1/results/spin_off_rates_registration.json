@@ -1,0 +1,142 @@
+{
+  "run": {
+    "repo_commit": "0523409a7559eef4a1a7cae8a25ca91e91d3cf7a",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "passages gathered for the lead to read; nothing is decided here",
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 2
+  },
+  "rows": [
+    {
+      "key": "HSIC",
+      "day": "2019-02-08",
+      "what": "the completion 8-K of the parent",
+      "company": "0001000228",
+      "company_name": "HENRY SCHEIN INC",
+      "document": {
+        "form": "8-K",
+        "filed": "2019-02-08",
+        "accession": "0001193125-19-032454",
+        "name": "d702540d8k.htm",
+        "chars": 8651,
+        "the_words_for_each_or_for_every_occur": 1,
+        "the_words_pro_rata_occur": 1,
+        "passages_found": 0,
+        "passages": []
+      }
+    },
+    {
+      "key": "HSIC",
+      "day": "2019-02-08",
+      "what": "the completion 8-K of the company handed out",
+      "company": "0001752836",
+      "company_name": "COVETRUS, INC.",
+      "document": {
+        "form": "8-K",
+        "filed": "2019-02-07",
+        "accession": "0001193125-19-030866",
+        "name": "d701454d8k.htm",
+        "chars": 62726,
+        "the_words_for_each_or_for_every_occur": 5,
+        "the_words_pro_rata_occur": 1,
+        "passages_found": 0,
+        "passages": []
+      }
+    },
+    {
+      "key": "HSIC",
+      "day": "2019-02-08",
+      "what": "the registration filing (the prospectus of the Form S-4)",
+      "company": "0001752836",
+      "company_name": "COVETRUS, INC.",
+      "document": {
+        "form": "424B3",
+        "filed": "2019-02-07",
+        "accession": "0001193125-19-030715",
+        "name": "d690304d424b3.htm",
+        "chars": 1234281,
+        "the_words_for_each_or_for_every_occur": 33,
+        "the_words_pro_rata_occur": 23,
+        "passages_found": 3,
+        "passages": [
+          "e sky laws in connection with the issuance of shares of Covetrus common stock pursuant to the Transactions; \u2022 assistance as any party may reasonably request and as may be reasonably necessary or appropriate in effectuating the provisions of the Merger Agreement; \u2022 seeking the cooperation of any third parties necessary for each party to fulfill its obligations under the Merger Agreement, any other Transaction Agreement or any Support Agreement (as defined below); \u2022 Vets First Choice\u2019s obligation to circulate a written consent or hold a meeting of Vets First Choice stockholders to approve the Merger Agreement and the Merger no later than five",
+          "Voting Rights Each holder of shares of Henry Schein common stock is entitled to one vote in respect of each share held",
+          "Each holder of shares of Covetrus\u2019 common stock will be entitled to one vote in respect of each share held"
+        ]
+      }
+    },
+    {
+      "key": "TT",
+      "day": "2020-03-02",
+      "what": "the completion 8-K of the parent",
+      "company": "0001466258",
+      "company_name": "Trane Technologies plc",
+      "document": {
+        "form": "8-K",
+        "filed": "2020-03-05",
+        "accession": "0001466258-20-000089",
+        "name": "a8-kdiscontinuedoperat.htm",
+        "chars": 8784,
+        "the_words_for_each_or_for_every_occur": 1,
+        "the_words_pro_rata_occur": 1,
+        "passages_found": 0,
+        "passages": []
+      }
+    },
+    {
+      "key": "TT",
+      "day": "2020-03-02",
+      "what": "the completion 8-K of the acquirer",
+      "company": "0001699150",
+      "company_name": "Ingersoll Rand Inc.",
+      "document": {
+        "form": "8-K",
+        "filed": "2020-03-04",
+        "accession": "0001140361-20-004816",
+        "name": "form8k.htm",
+        "chars": 31042,
+        "the_words_for_each_or_for_every_occur": 1,
+        "the_words_pro_rata_occur": 1,
+        "passages_found": 0,
+        "passages": []
+      }
+    },
+    {
+      "key": "TT",
+      "day": "2020-03-02",
+      "what": "the registration filing (the prospectus of the Form S-4)",
+      "company": "0001699150",
+      "company_name": "Ingersoll Rand Inc.",
+      "document": {
+        "form": "424B3",
+        "filed": "2020-01-16",
+        "accession": "0001140361-20-000992",
+        "name": "nt10006906x5_424b3.htm",
+        "chars": 2791394,
+        "the_words_for_each_or_for_every_occur": 63,
+        "the_words_pro_rata_occur": 29,
+        "passages_found": 8,
+        "passages": [
+          "Denver restricted stock units (which may be settled in or whose value is otherwise determined by reference to the value of Gardner Denver common stock), with the number of restricted stock units to be granted to be determined by dividing (i) the average of the actual performance stock units by such Industrial Employee for each of the last three years ending prior to the year in which the closing of the merger occurs, by (ii) the Gardner Denver Ratio (rounded up to the nearest whole share) and with the number of Gardner Denver restricted stock units then prorated based on the number of days remaining in the applicable performance period(s) f",
+          "The exchange ratio will be determined prior to the closing of the merger based on the number of outstanding shares of Gardner Denver common stock on a fully-diluted, as-converted and as-exercised basis, on the one hand, and the number of shares of Ingersoll Rand Industrial common stock, on the other hand, in each case outstanding immedi",
+          "Voting Rights Holders of Gardner Denver\u2019s common stock are entitled to one vote for each share held of record on all matters to which stockholders are entitled to vote generally, including the election or removal of directors",
+          "A holder of Ingersoll Rand Industrial common stock is entitled to one vote for each share on all matters to be voted upon by the stockholders, and there are no cumulative voting rights",
+          "Gardner Denver\u2019s amended and restated bylaws provide that, when a quorum is present or represented at any meeting, the vote of the holders of a majority of Where a poll is demanded at a general meeting, every shareholder shall have one vote for each ordinary share that he or she holds as of the record date for the meeting",
+          "Holders of Gardner Denver common stock are entitled to one vote for each share held of record on all matters to which stockholders are entitled to vote generally, including the election or removal of directors",
+          "ner Denver restricted stock units (which may be settled in or whose value is otherwise determined by reference to the value of Gardner Denver common stock), with the number of restricted stock units to be granted to be determined by dividing the average of the actual performance stock units by such Industrial Employee for each of the last three years ending prior to the year in which the closing of the merger occurs, by the Gardner Denver Ratio (rounded up to the nearest whole share) and with the number of Gardner Denver restricted stock units then prorated based on the number of days remaining in the applicable performance period(s) for th",
+          "The Committee may grant restricted shares of Gardner Denver common stock or restricted stock units, representing the right to receive, upon vesting and the expiration of any applicable restricted period, one share of common stock for each restricted stock unit or, in the sole discretion of the Committee, the cash value thereof (or any combination thereof)"
+        ]
+      }
+    }
+  ]
+}

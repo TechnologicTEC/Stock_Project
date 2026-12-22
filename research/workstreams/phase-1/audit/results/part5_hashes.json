@@ -1,0 +1,366 @@
+{
+  "run": {
+    "repo_commit": "cb0ebbbd287ac9a565dbe000296ddc1e2c33d93d",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "the audit's check that every cited commit hash exists; it judges nothing else",
+  "head": "cb0ebbb",
+  "counted": [
+    {
+      "file": "research/reports/01-factor-lab.md",
+      "lines": 494,
+      "cited": 0,
+      "distinct": 0,
+      "by_status": {},
+      "unnamed_references": 0,
+      "not_on_the_branch": []
+    },
+    {
+      "file": "research/registry/phase-1.yaml",
+      "lines": 2463,
+      "cited": 19,
+      "distinct": 17,
+      "by_status": {
+        "on the branch": 19
+      },
+      "unnamed_references": 1,
+      "not_on_the_branch": []
+    },
+    {
+      "file": "research/registry/ws-00.yaml",
+      "lines": 2143,
+      "cited": 10,
+      "distinct": 10,
+      "by_status": {
+        "on the branch": 10
+      },
+      "unnamed_references": 0,
+      "not_on_the_branch": []
+    },
+    {
+      "file": "research/registry/ws-00-archive.yaml",
+      "lines": 2204,
+      "cited": 23,
+      "distinct": 17,
+      "by_status": {
+        "on the branch": 23
+      },
+      "unnamed_references": 2,
+      "not_on_the_branch": []
+    },
+    {
+      "file": "research/HANDOFF.md",
+      "lines": 248,
+      "cited": 11,
+      "distinct": 8,
+      "by_status": {
+        "on the branch": 11
+      },
+      "unnamed_references": 1,
+      "not_on_the_branch": []
+    },
+    {
+      "file": "research/LOG.md",
+      "lines": 983,
+      "cited": 146,
+      "distinct": 124,
+      "by_status": {
+        "on the branch": 146
+      },
+      "unnamed_references": 15,
+      "not_on_the_branch": []
+    },
+    {
+      "file": "research/CHANGELOG.md",
+      "lines": 7362,
+      "cited": 212,
+      "distinct": 124,
+      "by_status": {
+        "on the branch": 206,
+        "elsewhere": 3,
+        "not a commit": 3
+      },
+      "unnamed_references": 17,
+      "not_on_the_branch": [
+        {
+          "line": 4983,
+          "word": "8bd6e64",
+          "status": "elsewhere",
+          "tags": [],
+          "branches": [
+            "+ main",
+            "remotes/origin/HEAD -> origin/main",
+            "remotes/origin/main",
+            "remotes/space/main"
+          ],
+          "text": "it. The main folder was not touched: still on `main` at `8bd6e64`."
+        },
+        {
+          "line": 5379,
+          "word": "8bd6e64",
+          "status": "elsewhere",
+          "tags": [],
+          "branches": [
+            "+ main",
+            "remotes/origin/HEAD -> origin/main",
+            "remotes/origin/main",
+            "remotes/space/main"
+          ],
+          "text": "- **The main folder:** still on `main` at `8bd6e64`. The one thing changed"
+        },
+        {
+          "line": 5794,
+          "word": "ba8a24fbb85f",
+          "status": "not a commit",
+          "git_says": "unknown to git",
+          "text": "`ba8a24fbb85f`) and the commit are in the result, and the commit is in"
+        },
+        {
+          "line": 6207,
+          "word": "8bd6e64",
+          "status": "elsewhere",
+          "tags": [],
+          "branches": [
+            "+ main",
+            "remotes/origin/HEAD -> origin/main",
+            "remotes/origin/main",
+            "remotes/space/main"
+          ],
+          "text": "- **The main folder:** still on `main` at `8bd6e64`. The one thing changed"
+        },
+        {
+          "line": 7012,
+          "word": "ba8a24fbb85f",
+          "status": "not a commit",
+          "git_says": "unknown to git",
+          "text": "`ba8a24fbb85f`) and the factors."
+        },
+        {
+          "line": 7153,
+          "word": "ba8a24fbb85f",
+          "status": "not a commit",
+          "git_says": "unknown to git",
+          "text": "table,** with its hash (it starts `ba8a24fbb85f`)."
+        }
+      ]
+    }
+  ],
+  "counted_apart": [
+    {
+      "file": "research/archive/CHANGELOG-archive.md",
+      "lines": 8189,
+      "cited": 169,
+      "distinct": 128,
+      "by_status": {
+        "on the branch": 167,
+        "not a commit": 1,
+        "elsewhere": 1
+      },
+      "unnamed_references": 4,
+      "not_on_the_branch": [
+        {
+          "line": 736,
+          "word": "0a0be478",
+          "status": "not a commit",
+          "git_says": "tree",
+          "text": "engine tree `0a0be478` (the same on `main` and on this branch; last commit"
+        },
+        {
+          "line": 1778,
+          "word": "269699d",
+          "status": "elsewhere",
+          "tags": [],
+          "branches": [
+            "+ fix/raw-close-end-date",
+            "+ fix/snapshot-headlines-weekday",
+            "+ main",
+            "remotes/origin/HEAD -> origin/main",
+            "remotes/origin/main",
+            "remotes/space/main"
+          ],
+          "text": "Tane: merge the weekend test (done on `main`, `269699d`, not pushed; he"
+        }
+      ]
+    },
+    {
+      "file": "research/archive/LOG-archive.md",
+      "lines": 4319,
+      "cited": 286,
+      "distinct": 273,
+      "by_status": {
+        "on the branch": 280,
+        "not a commit": 1,
+        "elsewhere": 4,
+        "object store only": 1
+      },
+      "unnamed_references": 18,
+      "not_on_the_branch": [
+        {
+          "line": 863,
+          "word": "b1f4e6a2c9d0",
+          "status": "not a commit",
+          "git_says": "unknown to git",
+          "text": "- Tane applied migration `b1f4e6a2c9d0`. Checked read-only: revision at head,"
+        },
+        {
+          "line": 1898,
+          "word": "c3461ad",
+          "status": "elsewhere",
+          "tags": [],
+          "branches": [
+            "+ fix/raw-close-end-date",
+            "+ fix/snapshot-headlines-weekday",
+            "fix/weekend-price-test",
+            "+ main",
+            "remotes/origin/HEAD -> origin/main",
+            "remotes/origin/main",
+            "remotes/space/main"
+          ],
+          "text": "`c3461ad`. One file changed, `CLAUDE.md`, 11 lines added. The merged tree is"
+        },
+        {
+          "line": 2767,
+          "word": "b7d9b14",
+          "status": "object store only",
+          "text": "`b7d9b14` the 21 earlier numbers, `earlier_numbers.csv`, and"
+        },
+        {
+          "line": 2775,
+          "word": "37e6d3b",
+          "status": "elsewhere",
+          "tags": [],
+          "branches": [
+            "+ fix/raw-close-end-date",
+            "+ fix/snapshot-headlines-weekday",
+            "fix/weekend-price-test",
+            "+ main",
+            "remotes/origin/HEAD -> origin/main",
+            "remotes/origin/main",
+            "remotes/space/main"
+          ],
+          "text": "commit `37e6d3b`): the weekend test fixed with a fixed date and a held"
+        },
+        {
+          "line": 2824,
+          "word": "269699d",
+          "status": "elsewhere",
+          "tags": [],
+          "branches": [
+            "+ fix/raw-close-end-date",
+            "+ fix/snapshot-headlines-weekday",
+            "+ main",
+            "remotes/origin/HEAD -> origin/main",
+            "remotes/origin/main",
+            "remotes/space/main"
+          ],
+          "text": "- `main`: `269699d`, the weekend test merged. Not pushed."
+        },
+        {
+          "line": 3024,
+          "word": "269699d",
+          "status": "elsewhere",
+          "tags": [],
+          "branches": [
+            "+ fix/raw-close-end-date",
+            "+ fix/snapshot-headlines-weekday",
+            "+ main",
+            "remotes/origin/HEAD -> origin/main",
+            "remotes/origin/main",
+            "remotes/space/main"
+          ],
+          "text": "(`269699d`, the weekend test; Tane pushes)."
+        }
+      ]
+    },
+    {
+      "file": "research/archive/HANDOFF-archive.md",
+      "lines": 2710,
+      "cited": 43,
+      "distinct": 27,
+      "by_status": {
+        "on the branch": 38,
+        "elsewhere": 4,
+        "not a commit": 1
+      },
+      "unnamed_references": 2,
+      "not_on_the_branch": [
+        {
+          "line": 1103,
+          "word": "269699d",
+          "status": "elsewhere",
+          "tags": [],
+          "branches": [
+            "+ fix/raw-close-end-date",
+            "+ fix/snapshot-headlines-weekday",
+            "+ main",
+            "remotes/origin/HEAD -> origin/main",
+            "remotes/origin/main",
+            "remotes/space/main"
+          ],
+          "text": "- **The weekend test** is fixed on `main` (`269699d`) and on this branch."
+        },
+        {
+          "line": 1301,
+          "word": "37e6d3b",
+          "status": "elsewhere",
+          "tags": [],
+          "branches": [
+            "+ fix/raw-close-end-date",
+            "+ fix/snapshot-headlines-weekday",
+            "fix/weekend-price-test",
+            "+ main",
+            "remotes/origin/HEAD -> origin/main",
+            "remotes/origin/main",
+            "remotes/space/main"
+          ],
+          "text": "`main`, commit `37e6d3b`, working copy `.claude/worktrees/weekend-price-test`):"
+        },
+        {
+          "line": 1307,
+          "word": "269699d",
+          "status": "elsewhere",
+          "tags": [],
+          "branches": [
+            "+ fix/raw-close-end-date",
+            "+ fix/snapshot-headlines-weekday",
+            "+ main",
+            "remotes/origin/HEAD -> origin/main",
+            "remotes/origin/main",
+            "remotes/space/main"
+          ],
+          "text": "- **The weekend test is merged into `main`** (`269699d`). Not pushed: Tane"
+        },
+        {
+          "line": 1755,
+          "word": "c3461ad",
+          "status": "elsewhere",
+          "tags": [],
+          "branches": [
+            "+ fix/raw-close-end-date",
+            "+ fix/snapshot-headlines-weekday",
+            "fix/weekend-price-test",
+            "+ main",
+            "remotes/origin/HEAD -> origin/main",
+            "remotes/origin/main",
+            "remotes/space/main"
+          ],
+          "text": "was merged on Tane's word on 4 Dec (`c3461ad`), not pushed."
+        },
+        {
+          "line": 2430,
+          "word": "b1f4e6a2c9d0",
+          "status": "not a commit",
+          "git_says": "unknown to git",
+          "text": "`b1f4e6a2c9d0` and deployed the Space."
+        }
+      ]
+    }
+  ]
+}

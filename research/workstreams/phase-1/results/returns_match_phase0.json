@@ -1,0 +1,681 @@
+{
+  "run": {
+    "repo_commit": "6461139834d64bfe60e76b31e15bae02a7b07cfb",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": {
+    "registered": "research/registry/phase-1.yaml, P1-C1, rule_for_run_3",
+    "same_within_percentage_points": 0.01,
+    "series_check_for_a_confirmed_dividend_and_a_moved_base": {
+      "constant_within_of_the_dividends_factor": 0.0005,
+      "every_shared_day_within": 0.015
+    },
+    "purpose": "existing_score"
+  },
+  "market_days": [
+    "1993-01-29",
+    "2026-12-02"
+  ],
+  "last_day_the_price_files_cover": "2026-11-30",
+  "calendar": [
+    "1993-01-29",
+    "2026-11-30"
+  ],
+  "by_index": {
+    "sp500": {
+      "rows": 32845,
+      "rows_left_out_by_the_lock": 0,
+      "months_left_out_by_the_lock": [],
+      "by_horizon": {
+        "21": {
+          "counts": {
+            "plain": {
+              "both_none": 308,
+              "same": 31645,
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 0
+            },
+            "not_plain": {
+              "both_none": 42,
+              "same": 755,
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 95
+            }
+          },
+          "plain_names_pass": true,
+          "largest_difference_plain": 0.0,
+          "rows_over_0_01_of_names_judged_on_their_series": 6,
+          "names_that_differ": {
+            "Q": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 49,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "SKYD": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 46,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            }
+          }
+        },
+        "63": {
+          "counts": {
+            "plain": {
+              "both_none": 799,
+              "same": 31154,
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 0
+            },
+            "not_plain": {
+              "both_none": 58,
+              "same": 741,
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 93
+            }
+          },
+          "plain_names_pass": true,
+          "largest_difference_plain": 0.0,
+          "rows_over_0_01_of_names_judged_on_their_series": 8,
+          "names_that_differ": {
+            "Q": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 49,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "SKYD": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 44,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            }
+          }
+        },
+        "126": {
+          "counts": {
+            "plain": {
+              "both_none": 1785,
+              "same": 30168,
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 0
+            },
+            "not_plain": {
+              "both_none": 89,
+              "same": 713,
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 90
+            }
+          },
+          "plain_names_pass": true,
+          "largest_difference_plain": 0.0,
+          "rows_over_0_01_of_names_judged_on_their_series": 8,
+          "names_that_differ": {
+            "Q": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 49,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "SKYD": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 41,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            }
+          }
+        },
+        "252": {
+          "counts": {
+            "plain": {
+              "both_none": 5285,
+              "same": 26668,
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 0
+            },
+            "not_plain": {
+              "both_none": 193,
+              "same": 615,
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 84
+            }
+          },
+          "plain_names_pass": true,
+          "largest_difference_plain": 0.0,
+          "rows_over_0_01_of_names_judged_on_their_series": 7,
+          "names_that_differ": {
+            "Q": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 49,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            },
+            "SKYD": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 35,
+              "largest_difference": 0.0,
+              "first_entry": "2021-10-01",
+              "lab_says": ""
+            }
+          }
+        }
+      },
+      "names": 589,
+      "names_not_plain": 17,
+      "why_not_plain": {
+        "APTV": "a ruling or pieces",
+        "BBWI": "a ruling or pieces",
+        "DD": "a ruling or pieces",
+        "DOW": "2 stretches (a gap of more than 30 days)",
+        "EXE": "2 stretches (a gap of more than 30 days)",
+        "FOXA": "a ruling or pieces",
+        "INFO": "2 stretches (a gap of more than 30 days)",
+        "IR": "2 stretches (a gap of more than 30 days)",
+        "JCI": "2 stretches (a gap of more than 30 days)",
+        "LIN": "a ruling or pieces",
+        "Q": "a ruling or pieces",
+        "SKYD": "a ruling or pieces",
+        "SMCI": "2 stretches (a gap of more than 30 days)",
+        "SNDK": "a ruling or pieces",
+        "SW": "2 stretches (a gap of more than 30 days)",
+        "UAA": "a ruling or pieces",
+        "VTRS": "a ruling or pieces"
+      }
+    },
+    "sp400": {
+      "rows": 30043,
+      "rows_left_out_by_the_lock": 584,
+      "months_left_out_by_the_lock": [
+        "2021-08-02"
+      ],
+      "by_horizon": {
+        "21": {
+          "counts": {
+            "plain": {
+              "both_none": 266,
+              "same": 28480,
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 0
+            },
+            "not_plain": {
+              "both_none": 36,
+              "same": 602,
+              "differ": 1,
+              "only_phase0": 48,
+              "only_lab": 26
+            }
+          },
+          "plain_names_pass": true,
+          "largest_difference_plain": 0.0,
+          "rows_over_0_01_of_names_judged_on_their_series": 204,
+          "names_that_differ": {
+            "CART": {
+              "plain": false,
+              "why_not_plain": "2 stretches (a gap of more than 30 days)",
+              "differ": 0,
+              "only_phase0": 25,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "no close within 10 days of the entry day"
+            },
+            "CXT": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 19,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "HR@2022-07-21": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 1,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 28.4933,
+              "first_entry": "2022-07-01",
+              "lab_says": ""
+            },
+            "SN": {
+              "plain": false,
+              "why_not_plain": "2 stretches (a gap of more than 30 days)",
+              "differ": 0,
+              "only_phase0": 23,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "no close within 10 days of the entry day"
+            },
+            "WLY": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 7,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            }
+          }
+        },
+        "63": {
+          "counts": {
+            "plain": {
+              "both_none": 266,
+              "same": 28480,
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 0
+            },
+            "not_plain": {
+              "both_none": 39,
+              "same": 600,
+              "differ": 3,
+              "only_phase0": 48,
+              "only_lab": 23
+            }
+          },
+          "plain_names_pass": true,
+          "largest_difference_plain": 0.0,
+          "rows_over_0_01_of_names_judged_on_their_series": 215,
+          "names_that_differ": {
+            "CART": {
+              "plain": false,
+              "why_not_plain": "2 stretches (a gap of more than 30 days)",
+              "differ": 0,
+              "only_phase0": 25,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "no close within 10 days of the entry day"
+            },
+            "CXT": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 16,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "HR@2022-07-21": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 3,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 28.1175,
+              "first_entry": "2022-05-02",
+              "lab_says": ""
+            },
+            "SN": {
+              "plain": false,
+              "why_not_plain": "2 stretches (a gap of more than 30 days)",
+              "differ": 0,
+              "only_phase0": 23,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "no close within 10 days of the entry day"
+            },
+            "WLY": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 7,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            }
+          }
+        },
+        "126": {
+          "counts": {
+            "plain": {
+              "both_none": 671,
+              "same": 28075,
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 0
+            },
+            "not_plain": {
+              "both_none": 52,
+              "same": 587,
+              "differ": 6,
+              "only_phase0": 48,
+              "only_lab": 20
+            }
+          },
+          "plain_names_pass": true,
+          "largest_difference_plain": 0.0,
+          "rows_over_0_01_of_names_judged_on_their_series": 193,
+          "names_that_differ": {
+            "CART": {
+              "plain": false,
+              "why_not_plain": "2 stretches (a gap of more than 30 days)",
+              "differ": 0,
+              "only_phase0": 25,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "no close within 10 days of the entry day"
+            },
+            "CXT": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 13,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "HR@2022-07-21": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 6,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 26.4078,
+              "first_entry": "2022-02-01",
+              "lab_says": ""
+            },
+            "SN": {
+              "plain": false,
+              "why_not_plain": "2 stretches (a gap of more than 30 days)",
+              "differ": 0,
+              "only_phase0": 23,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "no close within 10 days of the entry day"
+            },
+            "WLY": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 7,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            }
+          }
+        },
+        "252": {
+          "counts": {
+            "plain": {
+              "both_none": 3600,
+              "same": 25146,
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 0
+            },
+            "not_plain": {
+              "both_none": 130,
+              "same": 510,
+              "differ": 11,
+              "only_phase0": 48,
+              "only_lab": 14
+            }
+          },
+          "plain_names_pass": true,
+          "largest_difference_plain": 0.0,
+          "rows_over_0_01_of_names_judged_on_their_series": 183,
+          "names_that_differ": {
+            "CART": {
+              "plain": false,
+              "why_not_plain": "2 stretches (a gap of more than 30 days)",
+              "differ": 0,
+              "only_phase0": 25,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "no close within 10 days of the entry day"
+            },
+            "CXT": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 7,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "HR@2022-07-21": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 11,
+              "only_phase0": 0,
+              "only_lab": 0,
+              "largest_difference": 20.9574,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            },
+            "SN": {
+              "plain": false,
+              "why_not_plain": "2 stretches (a gap of more than 30 days)",
+              "differ": 0,
+              "only_phase0": 23,
+              "only_lab": 0,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": "no close within 10 days of the entry day"
+            },
+            "WLY": {
+              "plain": false,
+              "why_not_plain": "a ruling or pieces",
+              "differ": 0,
+              "only_phase0": 0,
+              "only_lab": 7,
+              "largest_difference": 0.0,
+              "first_entry": "2021-09-01",
+              "lab_says": ""
+            }
+          }
+        }
+      },
+      "names": 623,
+      "names_not_plain": 17,
+      "why_not_plain": {
+        "AA": "a ruling or pieces",
+        "ASH": "a ruling or pieces",
+        "BBWI": "a ruling or pieces",
+        "CART": "2 stretches (a gap of more than 30 days)",
+        "CIVI": "2 stretches (a gap of more than 30 days)",
+        "CXT": "a ruling or pieces",
+        "EXE": "2 stretches (a gap of more than 30 days)",
+        "FTI": "a ruling or pieces",
+        "HR@2022-07-21": "a ruling or pieces",
+        "JHG": "a ruling or pieces",
+        "PRG": "a ruling or pieces",
+        "SMCI": "2 stretches (a gap of more than 30 days)",
+        "SN": "2 stretches (a gap of more than 30 days)",
+        "SPWR": "2 stretches (a gap of more than 30 days)",
+        "TLN": "a ruling or pieces",
+        "VAL": "a ruling or pieces",
+        "WLY": "a ruling or pieces"
+      }
+    }
+  },
+  "load_errors": {},
+  "names_judged_on_their_series": {
+    "ARMK": {
+      "shared_days": 1520,
+      "constant": 0.99769,
+      "expected_factor": 0.997692,
+      "constant_matches": true,
+      "largest_gap": 0.00967,
+      "day_of_largest_gap": "2023-08-16",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.0608
+    },
+    "CI": {
+      "shared_days": 1520,
+      "constant": 0.994213,
+      "expected_factor": 0.994213,
+      "constant_matches": true,
+      "largest_gap": 0.009739,
+      "day_of_largest_gap": "2025-04-02",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.0072
+    },
+    "CRI": {
+      "shared_days": 1520,
+      "constant": 0.993159,
+      "expected_factor": 0.993162,
+      "constant_matches": true,
+      "largest_gap": 0.010073,
+      "day_of_largest_gap": "2023-05-10",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.0233
+    },
+    "EXPO": {
+      "shared_days": 1520,
+      "constant": 0.996654,
+      "expected_factor": 0.996653,
+      "constant_matches": true,
+      "largest_gap": 0.009683,
+      "day_of_largest_gap": "2026-07-01",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.0207
+    },
+    "GLPI": {
+      "shared_days": 1520,
+      "constant": 0.978138,
+      "expected_factor": 0.978133,
+      "constant_matches": true,
+      "largest_gap": 0.009726,
+      "day_of_largest_gap": "2023-06-12",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.0417
+    },
+    "HD": {
+      "shared_days": 1520,
+      "constant": 0.993461,
+      "expected_factor": 0.993461,
+      "constant_matches": true,
+      "largest_gap": 0.009682,
+      "day_of_largest_gap": "2024-07-23",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.004
+    },
+    "HRB": {
+      "shared_days": 1520,
+      "constant": 0.989677,
+      "expected_factor": 0.989679,
+      "constant_matches": true,
+      "largest_gap": 0.009733,
+      "day_of_largest_gap": "2025-09-29",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.0825
+    },
+    "J": {
+      "shared_days": 1520,
+      "constant": 0.99763,
+      "expected_factor": 0.99763,
+      "constant_matches": true,
+      "largest_gap": 0.009754,
+      "day_of_largest_gap": "2022-12-09",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.022
+    },
+    "MLI": {
+      "shared_days": 1520,
+      "constant": 0.996745,
+      "expected_factor": 0.996745,
+      "constant_matches": true,
+      "largest_gap": 0.009894,
+      "day_of_largest_gap": "2021-10-28",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.1203
+    },
+    "ONB": {
+      "shared_days": 1520,
+      "constant": 0.993731,
+      "expected_factor": 0.993718,
+      "constant_matches": true,
+      "largest_gap": 0.010017,
+      "day_of_largest_gap": "2025-09-08",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.1663
+    },
+    "QCOM": {
+      "shared_days": 1520,
+      "constant": 0.994479,
+      "expected_factor": 0.994478,
+      "constant_matches": true,
+      "largest_gap": 0.010028,
+      "day_of_largest_gap": "2026-06-10",
+      "days_over": 0,
+      "passes": true,
+      "largest_return_difference": 0.014
+    }
+  },
+  "names_whose_series_check_failed": [],
+  "names_whose_base_moved_with_no_confirmed_dividend": [],
+  "passes": true
+}

@@ -1,0 +1,608 @@
+{
+  "run": {
+    "repo_commit": "20aa3349e3bf76428125cc025a272d09e3edb33b",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rows_dropped_by_the_lock": {
+    "sp500": 0,
+    "sp400": 584
+  },
+  "names": [
+    "COO",
+    "CPRT",
+    "CTAS",
+    "ENOV",
+    "FLG",
+    "GOOGL",
+    "ISRG",
+    "LRCX",
+    "MCHP",
+    "MLI",
+    "NEOG",
+    "RLI",
+    "SLG",
+    "WRB"
+  ],
+  "the_check_values_that_differ_from_the_saved_panel": 0,
+  "rows_whose_correction_factor_changes": [
+    {
+      "key": "COO",
+      "date": "2024-03-28",
+      "k_registered": 4.0001,
+      "k_fixed": 1.0,
+      "valuation_registered": 6.654291861315781,
+      "valuation_fixed": 43.46312123991341,
+      "score_registered": 38.0,
+      "score_fixed": 47.9
+    },
+    {
+      "key": "COO",
+      "date": "2024-04-30",
+      "k_registered": 4.0001,
+      "k_fixed": 1.0,
+      "valuation_registered": 7.937870404178978,
+      "valuation_fixed": 47.969238231421464,
+      "score_registered": 37.9,
+      "score_fixed": 48.6
+    },
+    {
+      "key": "CPRT",
+      "date": "2022-11-30",
+      "k_registered": 4.0,
+      "k_fixed": 2.0,
+      "valuation_registered": 8.908706896573856,
+      "valuation_fixed": 32.57976477561984,
+      "score_registered": 43.2,
+      "score_fixed": 49.5
+    },
+    {
+      "key": "CPRT",
+      "date": "2022-12-30",
+      "k_registered": 3.9993,
+      "k_fixed": 1.9997,
+      "valuation_registered": 10.638859132576771,
+      "valuation_fixed": 36.10006962169687,
+      "score_registered": 45.8,
+      "score_fixed": 52.6
+    },
+    {
+      "key": "CPRT",
+      "date": "2023-01-31",
+      "k_registered": 3.9994,
+      "k_fixed": 1.9997,
+      "valuation_registered": 8.893997244243733,
+      "valuation_fixed": 32.549150616547045,
+      "score_registered": 48.6,
+      "score_fixed": 54.9
+    },
+    {
+      "key": "CPRT",
+      "date": "2023-09-29",
+      "k_registered": 2.0,
+      "k_fixed": 1.0,
+      "valuation_registered": 5.3263107631099365,
+      "valuation_fixed": 25.119862372668518,
+      "score_registered": 50.4,
+      "score_fixed": 55.7
+    },
+    {
+      "key": "CPRT",
+      "date": "2023-10-31",
+      "k_registered": 2.0,
+      "k_fixed": 1.0,
+      "valuation_registered": 5.281306953649725,
+      "valuation_fixed": 24.760245056350467,
+      "score_registered": 49.5,
+      "score_fixed": 54.7
+    },
+    {
+      "key": "CTAS",
+      "date": "2024-10-31",
+      "k_registered": 4.0,
+      "k_fixed": 1.0,
+      "valuation_registered": 0.7478132826919875,
+      "valuation_fixed": 18.964855864002242,
+      "score_registered": 52.5,
+      "score_fixed": 57.3
+    },
+    {
+      "key": "CTAS",
+      "date": "2024-11-29",
+      "k_registered": 4.0,
+      "k_fixed": 1.0,
+      "valuation_registered": 0.5911929581661116,
+      "valuation_fixed": 16.85804774079523,
+      "score_registered": 51.7,
+      "score_fixed": 56.1
+    },
+    {
+      "key": "CTAS",
+      "date": "2024-12-31",
+      "k_registered": 4.0,
+      "k_fixed": 1.0,
+      "valuation_registered": 1.3551848053400803,
+      "valuation_fixed": 21.922558162303186,
+      "score_registered": 51.8,
+      "score_fixed": 57.3
+    },
+    {
+      "key": "ENOV",
+      "date": "2022-05-31",
+      "k_registered": 0.3333,
+      "k_fixed": 1.0,
+      "valuation_registered": 97.97604066492762,
+      "valuation_fixed": 75.11083146342045,
+      "score_registered": 64.1,
+      "score_fixed": 58.0
+    },
+    {
+      "key": "ENOV",
+      "date": "2022-06-30",
+      "k_registered": 0.3333,
+      "k_fixed": 1.0,
+      "valuation_registered": 99.5429942202445,
+      "valuation_fixed": 79.74724239169352,
+      "score_registered": 64.5,
+      "score_fixed": 59.3
+    },
+    {
+      "key": "ENOV",
+      "date": "2022-07-29",
+      "k_registered": 0.3333,
+      "k_fixed": 1.0,
+      "valuation_registered": 98.89078780215846,
+      "valuation_fixed": 77.00797543573219,
+      "score_registered": 64.4,
+      "score_fixed": 58.5
+    },
+    {
+      "key": "FLG",
+      "date": "2024-08-30",
+      "k_registered": 0.3333,
+      "k_fixed": 1.0,
+      "valuation_registered": 50.0,
+      "valuation_fixed": 50.0,
+      "score_registered": 23.7,
+      "score_fixed": 23.7
+    },
+    {
+      "key": "FLG",
+      "date": "2024-09-30",
+      "k_registered": 0.3333,
+      "k_fixed": 1.0,
+      "valuation_registered": 50.0,
+      "valuation_fixed": 50.0,
+      "score_registered": 23.7,
+      "score_fixed": 23.7
+    },
+    {
+      "key": "FLG",
+      "date": "2024-10-31",
+      "k_registered": 0.3333,
+      "k_fixed": 1.0,
+      "valuation_registered": 50.0,
+      "valuation_fixed": 50.0,
+      "score_registered": 23.7,
+      "score_fixed": 23.7
+    },
+    {
+      "key": "GOOGL",
+      "date": "2022-07-29",
+      "k_registered": 19.9996,
+      "k_fixed": 1.0,
+      "valuation_registered": 0.0,
+      "valuation_fixed": 31.65761759585864,
+      "score_registered": 53.9,
+      "score_fixed": 62.3
+    },
+    {
+      "key": "GOOGL",
+      "date": "2022-08-31",
+      "k_registered": 19.9996,
+      "k_fixed": 1.0,
+      "valuation_registered": 0.0,
+      "valuation_fixed": 35.793269347571666,
+      "score_registered": 53.3,
+      "score_fixed": 62.9
+    },
+    {
+      "key": "GOOGL",
+      "date": "2022-09-30",
+      "k_registered": 19.9996,
+      "k_fixed": 1.0,
+      "valuation_registered": 0.0,
+      "valuation_fixed": 42.23595622676445,
+      "score_registered": 53.6,
+      "score_fixed": 64.9
+    },
+    {
+      "key": "ISRG",
+      "date": "2021-10-29",
+      "k_registered": 3.0,
+      "k_fixed": 1.0,
+      "valuation_registered": 0.0,
+      "valuation_fixed": 5.933735619665652,
+      "score_registered": 63.6,
+      "score_fixed": 65.1
+    },
+    {
+      "key": "ISRG",
+      "date": "2021-11-30",
+      "k_registered": 3.0,
+      "k_fixed": 1.0,
+      "valuation_registered": 0.0,
+      "valuation_fixed": 7.93238455571534,
+      "score_registered": 64.8,
+      "score_fixed": 66.9
+    },
+    {
+      "key": "ISRG",
+      "date": "2021-12-31",
+      "k_registered": 3.0,
+      "k_fixed": 1.0,
+      "valuation_registered": 0.0,
+      "valuation_fixed": 5.9906079998044985,
+      "score_registered": 59.7,
+      "score_fixed": 61.3
+    },
+    {
+      "key": "ISRG",
+      "date": "2022-01-31",
+      "k_registered": 3.0,
+      "k_fixed": 1.0,
+      "valuation_registered": 0.3412501643060044,
+      "valuation_fixed": 10.49139935791806,
+      "score_registered": 64.7,
+      "score_fixed": 67.4
+    },
+    {
+      "key": "LRCX",
+      "date": "2024-10-31",
+      "k_registered": 9.9999,
+      "k_fixed": 1.0,
+      "valuation_registered": 0.0,
+      "valuation_fixed": 65.83160333806445,
+      "score_registered": 38.5,
+      "score_fixed": 56.1
+    },
+    {
+      "key": "LRCX",
+      "date": "2024-11-29",
+      "k_registered": 9.9999,
+      "k_fixed": 1.0,
+      "valuation_registered": 0.0,
+      "valuation_fixed": 66.09500813202693,
+      "score_registered": 32.3,
+      "score_fixed": 49.9
+    },
+    {
+      "key": "LRCX",
+      "date": "2024-12-31",
+      "k_registered": 9.9999,
+      "k_fixed": 1.0,
+      "valuation_registered": 0.0,
+      "valuation_fixed": 67.01972708955475,
+      "score_registered": 28.9,
+      "score_fixed": 46.8
+    },
+    {
+      "key": "MCHP",
+      "date": "2021-11-30",
+      "k_registered": 1.9999,
+      "k_fixed": 1.0,
+      "valuation_registered": 18.3579470727441,
+      "valuation_fixed": 46.33618855068192,
+      "score_registered": 39.7,
+      "score_fixed": 47.2
+    },
+    {
+      "key": "MCHP",
+      "date": "2021-12-31",
+      "k_registered": 1.9999,
+      "k_fixed": 1.0,
+      "valuation_registered": 16.90870037340407,
+      "valuation_fixed": 44.43639668251669,
+      "score_registered": 41.8,
+      "score_fixed": 49.1
+    },
+    {
+      "key": "MCHP",
+      "date": "2022-01-31",
+      "k_registered": 1.9999,
+      "k_fixed": 1.0,
+      "valuation_registered": 21.166518837215307,
+      "valuation_fixed": 49.450172466820504,
+      "score_registered": 42.9,
+      "score_fixed": 50.4
+    },
+    {
+      "key": "MLI",
+      "date": "2023-10-31",
+      "k_registered": 3.9995,
+      "k_fixed": 1.9995,
+      "valuation_registered": 57.13492011711211,
+      "valuation_fixed": 83.81060703461404,
+      "score_registered": 53.2,
+      "score_fixed": 60.3
+    },
+    {
+      "key": "MLI",
+      "date": "2023-11-30",
+      "k_registered": 3.9996,
+      "k_fixed": 1.9995,
+      "valuation_registered": 51.823525902793484,
+      "valuation_fixed": 81.29270335404017,
+      "score_registered": 50.5,
+      "score_fixed": 58.4
+    },
+    {
+      "key": "MLI",
+      "date": "2023-12-29",
+      "k_registered": 3.9997,
+      "k_fixed": 1.9996,
+      "valuation_registered": 44.343052176230806,
+      "valuation_fixed": 77.08997701180878,
+      "score_registered": 54.1,
+      "score_fixed": 62.8
+    },
+    {
+      "key": "MLI",
+      "date": "2024-01-31",
+      "k_registered": 4.0005,
+      "k_fixed": 2.0,
+      "valuation_registered": 43.27574861493364,
+      "valuation_fixed": 76.40054216826063,
+      "score_registered": 54.6,
+      "score_fixed": 63.4
+    },
+    {
+      "key": "NEOG",
+      "date": "2021-08-31",
+      "k_registered": 2.0,
+      "k_fixed": 1.0,
+      "valuation_registered": 6.344192623495228,
+      "valuation_fixed": 22.53916297828407,
+      "score_registered": 39.3,
+      "score_fixed": 43.6
+    },
+    {
+      "key": "RLI",
+      "date": "2025-02-28",
+      "k_registered": 2.0,
+      "k_fixed": 1.0,
+      "valuation_registered": 6.904575838105377,
+      "valuation_fixed": 26.075325507371712,
+      "score_registered": 36.1,
+      "score_fixed": 41.2
+    },
+    {
+      "key": "RLI",
+      "date": "2025-03-31",
+      "k_registered": 2.0,
+      "k_fixed": 1.0,
+      "valuation_registered": 5.702313744090364,
+      "valuation_fixed": 24.27779688098089,
+      "score_registered": 37.1,
+      "score_fixed": 42.0
+    },
+    {
+      "key": "SLG",
+      "date": "2022-02-28",
+      "k_registered": 0.9703,
+      "k_fixed": 1.0,
+      "valuation_registered": 76.0914251023493,
+      "valuation_fixed": 74.82351788352968,
+      "score_registered": 63.1,
+      "score_fixed": 62.8
+    },
+    {
+      "key": "SLG",
+      "date": "2022-03-31",
+      "k_registered": 0.9703,
+      "k_fixed": 1.0,
+      "valuation_registered": 75.2258509505344,
+      "valuation_fixed": 73.93147584963175,
+      "score_registered": 65.9,
+      "score_fixed": 65.5
+    },
+    {
+      "key": "SLG",
+      "date": "2022-04-29",
+      "k_registered": 0.9703,
+      "k_fixed": 1.0,
+      "valuation_registered": 81.4621562852973,
+      "valuation_fixed": 80.35847749145053,
+      "score_registered": 67.7,
+      "score_fixed": 67.4
+    },
+    {
+      "key": "WRB",
+      "date": "2024-08-30",
+      "k_registered": 1.5,
+      "k_fixed": 1.0,
+      "valuation_registered": 31.16568140605557,
+      "valuation_fixed": 52.78134016260668,
+      "score_registered": 59.4,
+      "score_fixed": 65.1
+    },
+    {
+      "key": "WRB",
+      "date": "2024-09-30",
+      "k_registered": 1.5,
+      "k_fixed": 1.0,
+      "valuation_registered": 32.8903535371111,
+      "valuation_fixed": 55.36533379270816,
+      "score_registered": 60.5,
+      "score_fixed": 66.5
+    },
+    {
+      "key": "WRB",
+      "date": "2024-10-31",
+      "k_registered": 1.5,
+      "k_fixed": 1.0,
+      "valuation_registered": 32.63484655473251,
+      "valuation_fixed": 54.982519921582,
+      "score_registered": 58.7,
+      "score_fixed": 64.7
+    }
+  ],
+  "indexes": {
+    "sp500": {
+      "phase0_reported_baseline_composite": {
+        "mean": 0.0274,
+        "t": 1.8
+      },
+      "months": "all of Phase 0's",
+      "rows_changed": 26,
+      "members_rows_changed": 26,
+      "saved_panel": {
+        "name_dates": 29914,
+        "composite": {
+          "mean_ic": 0.0274,
+          "t": 1.8,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.0218,
+          "t": 1.17,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": 0.0077,
+          "t": 0.48,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": -0.0023,
+          "t": -0.2,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0262,
+          "t": 0.94,
+          "months": 60,
+          "t_bar": 2.0
+        }
+      },
+      "with_the_fixed_split_scaling": {
+        "name_dates": 29914,
+        "composite": {
+          "mean_ic": 0.0273,
+          "t": 1.8,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.0216,
+          "t": 1.16,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": 0.0077,
+          "t": 0.48,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": -0.0023,
+          "t": -0.2,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0262,
+          "t": 0.94,
+          "months": 60,
+          "t_bar": 2.0
+        }
+      }
+    },
+    "sp400": {
+      "phase0_reported_baseline_composite": {
+        "mean": 0.0226,
+        "t": 1.66
+      },
+      "months": "entered from 1 September 2021 (one month fewer than Phase 0's)",
+      "rows_changed": 16,
+      "members_rows_changed": 12,
+      "saved_panel": {
+        "name_dates": 23337,
+        "composite": {
+          "mean_ic": 0.02,
+          "t": 1.47,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.023,
+          "t": 1.35,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": -0.0004,
+          "t": -0.03,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": 0.0071,
+          "t": 0.64,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0121,
+          "t": 0.52,
+          "months": 59,
+          "t_bar": 2.0
+        }
+      },
+      "with_the_fixed_split_scaling": {
+        "name_dates": 23337,
+        "composite": {
+          "mean_ic": 0.0201,
+          "t": 1.48,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.0231,
+          "t": 1.36,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": -0.0004,
+          "t": -0.03,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": 0.0071,
+          "t": 0.64,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0121,
+          "t": 0.52,
+          "months": 59,
+          "t_bar": 2.0
+        }
+      }
+    }
+  },
+  "the_saved_sp500_panel_reproduces_phase0": true
+}

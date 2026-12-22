@@ -1,19 +1,20 @@
 # Stock_Project: instructions for Claude
 
-**For research work, read `research/PROGRAM.md` first.** It is the plan for the
-research program (Factor Lab, workstreams, evaluation protocol, lockbox) and
-overrides this file where they differ on research.
+**For research work, read these first: `research/RULES.md` (the standing
+rules), `research/HANDOFF.md` (where the work stands) and the last entry of
+`research/LOG.md`.** A workstream session also reads its own `HANDOFF.md` and
+`LOG.md`. `research/PROGRAM.md` is the plan for the research program (Factor
+Lab, workstreams, evaluation protocol, lockbox) and overrides this file where
+they differ on research: read the parts your step needs, not the whole file.
 
-**Research lock: no return dated before September 2021 (Tane, 4 Dec 2026).**
-Until the one-time 2016-2021 test of the existing score (`WS00-H2016`) has run
-and its result is recorded in `research/registry/ws-00.yaml`, no workstream and
-no other analysis computes or reads a return dated before 1 September 2021.
-That test runs once, by the lead session, after the Phase 1 lab reproduces the
-Phase 0 baseline and Tane says go. Pulling and checking prices and filings for
-those years is allowed; returns are not. The one exception is reproducing the
-stored S&P 400 result on its own window, which starts 28 July 2021. The lab
-refuses such a return in code once it is built; until then the rule holds by
-hand. Don't work around it (`research/PROGRAM.md`, Section 6.3).
+**Research lock: the lock on 2016-2021 is lifted; the lockbox is not (Tane, 4
+and 10 Dec 2026).** The one-time 2016-2021 test of the existing score
+(`WS00-H2016`) ran on 10 Dec 2026 and its result is recorded in
+`research/registry/ws-00.yaml`. So returns dated before 1 September 2021 may be
+computed and read, through the lab's returns function. That test is never run
+again and no variation of it is made. **The lockbox stays locked until Phase
+3:** no new feature gets a return entered in a month from June 2024 on. The lab
+refuses one in code. Don't work around it (`research/PROGRAM.md`, Section 6.3).
 
 ## The project
 
@@ -53,7 +54,7 @@ decisions. Propose, build, measure and report honestly; don't decide for him.
 | `db/models.py`, `alembic/` | Schema and migrations |
 | `scripts/` | Job entry points (`run_bot.py`, `warm_cache.py`, `screen_universe.py`, `validate_universe.py`, `scan_creators.py`, `snapshot_data.py`) and tools (`check_fills.py`, `setup_github_timer.py`, `timer_guard.py`, `mirror_snapshots.py`, `setup_snapshot_copy_task.py`, `pre_push_check.py`, `install_pre_push_hook.py`) |
 | `.github/workflows/` | The six scheduled jobs. The sixth, `snapshot-data.yml`, only reads the database and writes dated files to a private Hugging Face dataset (`docs/snapshot-job-deploy.md`) |
-| `tests/` | 2,191 tests on 3 Dec 2026, external calls mocked (12 Postgres ones opt in via `TEST_POSTGRES_URL`). `tests/research/` holds the research lab's. The count moves with every merge: `python -m pytest --collect-only -q` gives today's |
+| `tests/` | 4,358 tests on 22 Dec 2026, external calls mocked (15 Postgres ones opt in via `TEST_POSTGRES_URL`). `tests/research/` holds the research lab's. The count moves with every merge: `python -m pytest --collect-only -q` gives today's |
 | `research/` | Research program (see `research/PROGRAM.md`). `research/HANDOFF.md` is where it stands; `research/reports/00-audit.md` is the Phase 0 report |
 | `README.md`, `DEPLOY.md`, `multi_user_plan.md`, `docs/` | Long-form docs, deployment, design history |
 
@@ -64,6 +65,13 @@ streamlit run app/main.py      # local app, on whatever DATABASE_URL in .env poi
 python -m pytest -q            # full suite, no API keys needed
 ```
 
+- The research tests need the lab's own libraries as well:
+  `pip install -r requirements.txt -r requirements-dev.txt -r research/requirements.txt`.
+  No scheduled job and no part of the website installs `research/requirements.txt`.
+- **A hook runs the research tests before every commit** and refuses the commit
+  if one fails. Never bypass it. It is on this PC only (the main folder's
+  `.git/hooks/pre-commit`, not part of a commit), needs pytest-xdist
+  (`requirements-dev.txt`) and runs four workers.
 - Use test-driven development for every code change, and run the relevant tests
   before saying anything works.
 - **`DATABASE_URL` in `.env` decides which database a local run touches.** With

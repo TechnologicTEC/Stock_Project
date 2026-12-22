@@ -1,0 +1,52 @@
+{
+  "what_this_is": "the span and the write times of production's bars under the source yfinance, read-only; no row read",
+  "rule": "this script's docstring, committed before the read",
+  "read_at_utc": "2026-12-07T22:13:41.994243+00:00",
+  "statements_sent": 1,
+  "statements_counted_beforehand": 1,
+  "statement": "select ticker, min(date) as first_day, max(date) as last_day, count(*) as bars, min(fetched_at) as first_written, max(fetched_at) as last_written from price_cache where source = :source group by ticker order by ticker",
+  "alpaca_calls": 0,
+  "tickers": 4,
+  "bars": 1004,
+  "each": [
+    {
+      "ticker": "AAPL",
+      "first_day": "2025-10-27",
+      "last_day": "2026-10-26",
+      "bars": 251,
+      "first_written_utc": "2026-10-27T10:09:27",
+      "last_written_utc": "2026-10-27T10:09:27",
+      "last_written_before_the_fix_of_2_november_2026": true
+    },
+    {
+      "ticker": "KO",
+      "first_day": "2025-10-27",
+      "last_day": "2026-10-26",
+      "bars": 251,
+      "first_written_utc": "2026-10-27T10:09:28",
+      "last_written_utc": "2026-10-27T10:09:28",
+      "last_written_before_the_fix_of_2_november_2026": true
+    },
+    {
+      "ticker": "MSFT",
+      "first_day": "2025-10-27",
+      "last_day": "2026-10-26",
+      "bars": 251,
+      "first_written_utc": "2026-10-27T10:09:28",
+      "last_written_utc": "2026-10-27T10:09:28",
+      "last_written_before_the_fix_of_2_november_2026": true
+    },
+    {
+      "ticker": "a ticker on neither list (4)",
+      "first_day": "2025-10-27",
+      "last_day": "2026-10-26",
+      "bars": 251,
+      "first_written_utc": "2026-10-27T10:09:28",
+      "last_written_utc": "2026-10-27T10:09:28",
+      "last_written_before_the_fix_of_2_november_2026": true
+    }
+  ],
+  "every_row_was_last_written_before_the_fix_of_2_november_2026": true,
+  "sha256": "a72a05a2a04ee42dd38096c698d1db4149e0e137137d2fb06bad2c764289304c",
+  "saved_as": "raw/prod_bars/2026-12-07/yahoo_spans.json"
+}

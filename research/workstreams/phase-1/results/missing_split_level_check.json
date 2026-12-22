@@ -1,0 +1,1233 @@
+{
+  "run": {
+    "repo_commit": "31ce428d609ff887ea979cb5b60f1dbd4cd0f0fb",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "a list from levels; nothing is fixed and no filing has been read for these",
+  "jumps_checked": 53,
+  "with_price_files_over_the_window": 48,
+  "jumps_with_a_day_that_looks_like_a_missing_split": 2,
+  "look_like_missing_splits": [
+    {
+      "key": "SLGN",
+      "day": "2017-05-30",
+      "the_bar_before": "2017-05-26",
+      "close_as_traded": [
+        62.79,
+        31.47
+      ],
+      "split_adjusted_close": [
+        62.79,
+        31.47
+      ],
+      "the_count_goes": [
+        55142166.0,
+        110315624.0
+      ],
+      "ratio": 2.0005674786151855
+    }
+  ],
+  "each": [
+    {
+      "keys": [
+        "SLGN"
+      ],
+      "company": "0000849869",
+      "source": "cover page",
+      "before": {
+        "on": "2017-04-28",
+        "filed": "2017-05-05",
+        "value": 55142166.0
+      },
+      "after": {
+        "on": "2017-07-31",
+        "filed": "2017-08-09",
+        "value": 110315624.0
+      },
+      "ratio": 2.0005674786151855,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": [
+        {
+          "key": "SLGN",
+          "day": "2017-05-30",
+          "the_bar_before": "2017-05-26",
+          "close_as_traded": [
+            62.79,
+            31.47
+          ],
+          "split_adjusted_close": [
+            62.79,
+            31.47
+          ]
+        }
+      ]
+    },
+    {
+      "keys": [
+        "NTAP"
+      ],
+      "company": "0001002047",
+      "source": "cover page",
+      "before": {
+        "on": "2023-11-28",
+        "filed": "2023-11-30",
+        "value": 206031047.0
+      },
+      "after": {
+        "on": "2024-02-23",
+        "filed": "2024-02-29",
+        "value": 20637666.0
+      },
+      "ratio": 0.10016774801906433,
+      "nearest": 0.1,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "NEOG"
+      ],
+      "company": "0000711377",
+      "source": "cover page",
+      "before": {
+        "on": "2022-08-31",
+        "filed": "2022-09-30",
+        "value": 107837730.0
+      },
+      "after": {
+        "on": "2022-11-30",
+        "filed": "2023-01-09",
+        "value": 216154283.0
+      },
+      "ratio": 2.0044402177234257,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "NEOG"
+      ],
+      "company": "0000711377",
+      "source": "engine tag",
+      "before": {
+        "on": "2022-08-31",
+        "filed": "2022-09-30",
+        "value": 107837730.0
+      },
+      "after": {
+        "on": "2022-11-30",
+        "filed": "2023-01-09",
+        "value": 216154283.0
+      },
+      "ratio": 2.0044402177234257,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "SLGN"
+      ],
+      "company": "0000849869",
+      "source": "engine tag",
+      "before": {
+        "on": "2016-12-31",
+        "filed": "2017-03-01",
+        "value": 55051158.0
+      },
+      "after": {
+        "on": "2017-12-31",
+        "filed": "2018-03-01",
+        "value": 110385344.0
+      },
+      "ratio": 2.005141181589677,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": [
+        {
+          "key": "SLGN",
+          "day": "2017-05-30",
+          "the_bar_before": "2017-05-26",
+          "close_as_traded": [
+            62.79,
+            31.47
+          ],
+          "split_adjusted_close": [
+            62.79,
+            31.47
+          ]
+        }
+      ]
+    },
+    {
+      "keys": [
+        "NTAP"
+      ],
+      "company": "0001002047",
+      "source": "cover page",
+      "before": {
+        "on": "2024-02-23",
+        "filed": "2024-02-29",
+        "value": 20637666.0
+      },
+      "after": {
+        "on": "2024-05-30",
+        "filed": "2024-06-10",
+        "value": 205801761.0
+      },
+      "ratio": 9.972143216195088,
+      "nearest": 10.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "WFC"
+      ],
+      "company": "0000072971",
+      "source": "cover page",
+      "before": {
+        "on": "2023-07-21",
+        "filed": "2023-08-01",
+        "value": 1823028137.0
+      },
+      "after": {
+        "on": "2023-10-20",
+        "filed": "2023-10-31",
+        "value": 3631639714.0
+      },
+      "ratio": 1.9920919706572802,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "GPN"
+      ],
+      "company": "0001123360",
+      "source": "cover page",
+      "before": {
+        "on": "2015-09-22",
+        "filed": "2015-10-07",
+        "value": 64941999.0
+      },
+      "after": {
+        "on": "2016-01-07",
+        "filed": "2016-01-11",
+        "value": 129348466.0
+      },
+      "ratio": 1.991753687779152,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": false,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "EW"
+      ],
+      "company": "0001099800",
+      "source": "cover page",
+      "before": {
+        "on": "2015-10-23",
+        "filed": "2015-10-29",
+        "value": 107854829.0
+      },
+      "after": {
+        "on": "2016-01-31",
+        "filed": "2016-02-19",
+        "value": 214597594.0
+      },
+      "ratio": 1.9896892516514026,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": false,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "HPQ"
+      ],
+      "company": "0000047217",
+      "source": "cover page",
+      "before": {
+        "on": "2017-11-30",
+        "filed": "2017-12-15",
+        "value": 165228387.0
+      },
+      "after": {
+        "on": "2018-01-31",
+        "filed": "2018-03-01",
+        "value": 1641373766.0
+      },
+      "ratio": 9.933969554517288,
+      "nearest": 10.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "WBS"
+      ],
+      "company": "0000801337",
+      "source": "cover page",
+      "before": {
+        "on": "2021-10-29",
+        "filed": "2021-11-03",
+        "value": 90588670.0
+      },
+      "after": {
+        "on": "2022-02-18",
+        "filed": "2022-02-25",
+        "value": 179590244.0
+      },
+      "ratio": 1.982480193163229,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "HPQ"
+      ],
+      "company": "0000047217",
+      "source": "cover page",
+      "before": {
+        "on": "2017-07-31",
+        "filed": "2017-08-31",
+        "value": 1670254371.0
+      },
+      "after": {
+        "on": "2017-11-30",
+        "filed": "2017-12-15",
+        "value": 165228387.0
+      },
+      "ratio": 0.09892408597684191,
+      "nearest": 0.1,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "CTRA"
+      ],
+      "company": "0000858470",
+      "source": "cover page",
+      "before": {
+        "on": "2021-07-28",
+        "filed": "2021-07-30",
+        "value": 399664181.0
+      },
+      "after": {
+        "on": "2021-11-01",
+        "filed": "2021-11-03",
+        "value": 813577639.0
+      },
+      "ratio": 2.035653124991954,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "RYN"
+      ],
+      "company": "0000052827",
+      "source": "cover page",
+      "before": {
+        "on": "2025-10-31",
+        "filed": "2025-11-07",
+        "value": 153899831.0
+      },
+      "after": {
+        "on": "2026-02-13",
+        "filed": "2026-02-23",
+        "value": 302298328.0
+      },
+      "ratio": 1.9642538009024844,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "COTY"
+      ],
+      "company": "0001024305",
+      "source": "engine tag",
+      "before": {
+        "on": "2013-05-31",
+        "filed": "2014-08-28",
+        "value": 382800000.0
+      },
+      "after": {
+        "on": "2017-06-30",
+        "filed": "2017-11-09",
+        "value": 747900000.0
+      },
+      "ratio": 1.9537617554858935,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": false,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "MODG"
+      ],
+      "company": "0000837465",
+      "source": "engine tag",
+      "before": {
+        "on": "2020-12-31",
+        "filed": "2022-03-01",
+        "value": 95648648.0
+      },
+      "after": {
+        "on": "2021-12-31",
+        "filed": "2022-03-01",
+        "value": 186171615.0
+      },
+      "ratio": 1.946411359625282,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "PNFP"
+      ],
+      "company": "0002082866",
+      "source": "cover page",
+      "before": {
+        "on": "2025-12-31",
+        "filed": "2026-03-02",
+        "value": 77661626.0
+      },
+      "after": {
+        "on": "2026-04-30",
+        "filed": "2026-05-06",
+        "value": 151106812.0
+      },
+      "ratio": 1.9457075493114193,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "LDOS"
+      ],
+      "company": "0001336920",
+      "source": "engine tag",
+      "before": {
+        "on": "2016-07-01",
+        "filed": "2016-07-29",
+        "value": 73000000.0
+      },
+      "after": {
+        "on": "2016-09-30",
+        "filed": "2016-11-04",
+        "value": 150000000.0
+      },
+      "ratio": 2.0547945205479454,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "LUMN"
+      ],
+      "company": "0000018926",
+      "source": "engine tag",
+      "before": {
+        "on": "2017-09-30",
+        "filed": "2017-11-09",
+        "value": 549654000.0
+      },
+      "after": {
+        "on": "2017-12-31",
+        "filed": "2018-03-01",
+        "value": 1069169000.0
+      },
+      "ratio": 1.9451673234434754,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "LUMN"
+      ],
+      "company": "0000018926",
+      "source": "cover page",
+      "before": {
+        "on": "2017-07-27",
+        "filed": "2017-08-07",
+        "value": 549609275.0
+      },
+      "after": {
+        "on": "2017-11-02",
+        "filed": "2017-11-09",
+        "value": 1069003333.0
+      },
+      "ratio": 1.9450241865004916,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "PNFP"
+      ],
+      "company": "0002082866",
+      "source": "engine tag",
+      "before": {
+        "on": "2025-12-31",
+        "filed": "2026-03-02",
+        "value": 77662000.0
+      },
+      "after": {
+        "on": "2026-03-31",
+        "filed": "2026-05-06",
+        "value": 151000000.0
+      },
+      "ratio": 1.9443228348484458,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "WFC"
+      ],
+      "company": "0000072971",
+      "source": "cover page",
+      "before": {
+        "on": "2023-04-21",
+        "filed": "2023-05-02",
+        "value": 3752223519.0
+      },
+      "after": {
+        "on": "2023-07-21",
+        "filed": "2023-08-01",
+        "value": 1823028137.0
+      },
+      "ratio": 0.48585275577768694,
+      "nearest": 0.5,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "ROST"
+      ],
+      "company": "0000745732",
+      "source": "engine tag",
+      "before": {
+        "on": "2015-01-31",
+        "filed": "2015-03-31",
+        "value": 207470000.0
+      },
+      "after": {
+        "on": "2016-01-30",
+        "filed": "2016-03-29",
+        "value": 402339000.0
+      },
+      "ratio": 1.9392635079770568,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": false,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "LOGM"
+      ],
+      "company": "0001420302",
+      "source": "engine tag",
+      "before": {
+        "on": "2016-12-31",
+        "filed": "2017-03-01",
+        "value": 25552000.0
+      },
+      "after": {
+        "on": "2017-03-31",
+        "filed": "2017-05-05",
+        "value": 52676000.0
+      },
+      "ratio": 2.0615216030056356,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "LOGM"
+      ],
+      "company": "0001420302",
+      "source": "cover page",
+      "before": {
+        "on": "2016-10-24",
+        "filed": "2016-10-28",
+        "value": 25486892.0
+      },
+      "after": {
+        "on": "2017-02-24",
+        "filed": "2017-03-01",
+        "value": 52572017.0
+      },
+      "ratio": 2.0627080383124,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "LDOS"
+      ],
+      "company": "0001336920",
+      "source": "cover page",
+      "before": {
+        "on": "2016-07-19",
+        "filed": "2016-07-29",
+        "value": 72800585.0
+      },
+      "after": {
+        "on": "2016-10-25",
+        "filed": "2016-11-04",
+        "value": 150363756.0
+      },
+      "ratio": 2.0654196116693293,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "CZR"
+      ],
+      "company": "0001590895",
+      "source": "cover page",
+      "before": {
+        "on": "2020-05-06",
+        "filed": "2020-05-11",
+        "value": 77816973.0
+      },
+      "after": {
+        "on": "2020-07-31",
+        "filed": "2020-08-06",
+        "value": 160833608.0
+      },
+      "ratio": 2.0668191244087586,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "SYNH"
+      ],
+      "company": "0001610950",
+      "source": "cover page",
+      "before": {
+        "on": "2017-07-20",
+        "filed": "2017-07-27",
+        "value": 54181239.0
+      },
+      "after": {
+        "on": "2017-11-02",
+        "filed": "2017-11-09",
+        "value": 104344972.0
+      },
+      "ratio": 1.9258506067017036,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "SYNH"
+      ],
+      "company": "0001610950",
+      "source": "engine tag",
+      "before": {
+        "on": "2017-06-30",
+        "filed": "2017-07-27",
+        "value": 54179374.0
+      },
+      "after": {
+        "on": "2017-09-30",
+        "filed": "2017-11-09",
+        "value": 104219471.0
+      },
+      "ratio": 1.9236005015487998,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "WBS"
+      ],
+      "company": "0000801337",
+      "source": "engine tag",
+      "before": {
+        "on": "2021-12-31",
+        "filed": "2022-02-25",
+        "value": 90583621.0
+      },
+      "after": {
+        "on": "2022-12-31",
+        "filed": "2023-03-10",
+        "value": 174007573.0
+      },
+      "ratio": 1.9209606668296026,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "GPN"
+      ],
+      "company": "0001123360",
+      "source": "engine tag",
+      "before": {
+        "on": "2019-06-30",
+        "filed": "2019-07-30",
+        "value": 156674688.0
+      },
+      "after": {
+        "on": "2019-09-30",
+        "filed": "2019-10-31",
+        "value": 300544949.0
+      },
+      "ratio": 1.9182737992750942,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "GPN"
+      ],
+      "company": "0001123360",
+      "source": "cover page",
+      "before": {
+        "on": "2019-07-25",
+        "filed": "2019-07-30",
+        "value": 156678101.0
+      },
+      "after": {
+        "on": "2019-10-27",
+        "filed": "2019-10-31",
+        "value": 300548018.0
+      },
+      "ratio": 1.9182516004581904,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "A"
+      ],
+      "company": "0001090872",
+      "source": "engine tag",
+      "before": {
+        "on": "2016-10-31",
+        "filed": "2017-03-08",
+        "value": 614000000.0
+      },
+      "after": {
+        "on": "2017-01-31",
+        "filed": "2017-03-08",
+        "value": 322000000.0
+      },
+      "ratio": 0.5244299674267101,
+      "nearest": 0.5,
+      "band": "within 5%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "FIS"
+      ],
+      "company": "0001136893",
+      "source": "cover page",
+      "before": {
+        "on": "2019-04-29",
+        "filed": "2019-04-30",
+        "value": 323630424.0
+      },
+      "after": {
+        "on": "2019-08-05",
+        "filed": "2019-08-06",
+        "value": 613444279.0
+      },
+      "ratio": 1.8955086836953252,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "PEB"
+      ],
+      "company": "0001474098",
+      "source": "engine tag",
+      "before": {
+        "on": "2018-09-30",
+        "filed": "2018-11-01",
+        "value": 68912185.0
+      },
+      "after": {
+        "on": "2018-12-31",
+        "filed": "2019-03-01",
+        "value": 130311289.0
+      },
+      "ratio": 1.8909760153447464,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "PEB"
+      ],
+      "company": "0001474098",
+      "source": "cover page",
+      "before": {
+        "on": "2018-10-29",
+        "filed": "2018-11-01",
+        "value": 69039917.0
+      },
+      "after": {
+        "on": "2019-02-22",
+        "filed": "2019-03-01",
+        "value": 130518284.0
+      },
+      "ratio": 1.8904756794536703,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "LHX"
+      ],
+      "company": "0000202058",
+      "source": "cover page",
+      "before": {
+        "on": "2019-04-26",
+        "filed": "2019-05-02",
+        "value": 118125597.0
+      },
+      "after": {
+        "on": "2019-08-16",
+        "filed": "2019-08-22",
+        "value": 223280849.0
+      },
+      "ratio": 1.89019869249846,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "CZR"
+      ],
+      "company": "0001590895",
+      "source": "engine tag",
+      "before": {
+        "on": "2020-06-30",
+        "filed": "2020-08-06",
+        "value": 98565678.0
+      },
+      "after": {
+        "on": "2020-12-31",
+        "filed": "2021-03-01",
+        "value": 208049417.0
+      },
+      "ratio": 2.110769399871627,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "ETRN"
+      ],
+      "company": "0001747009",
+      "source": "cover page",
+      "before": {
+        "on": "2020-04-30",
+        "filed": "2020-05-14",
+        "value": 229330000.0
+      },
+      "after": {
+        "on": "2020-07-31",
+        "filed": "2020-08-04",
+        "value": 432470000.0
+      },
+      "ratio": 1.885797758688353,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "DD",
+        "DWDP"
+      ],
+      "company": "0001666700",
+      "source": "engine tag",
+      "before": {
+        "on": "2017-01-01",
+        "filed": "2020-02-14",
+        "value": 414265000.0
+      },
+      "after": {
+        "on": "2017-09-01",
+        "filed": "2020-02-14",
+        "value": 779512000.0
+      },
+      "ratio": 1.8816747733938421,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "PR"
+      ],
+      "company": "0001658566",
+      "source": "engine tag",
+      "before": {
+        "on": "2022-12-31",
+        "filed": "2024-02-29",
+        "value": 288532257.0
+      },
+      "after": {
+        "on": "2023-12-31",
+        "filed": "2024-02-29",
+        "value": 540789758.0
+      },
+      "ratio": 1.8742783341551998,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "LHX"
+      ],
+      "company": "0000202058",
+      "source": "engine tag",
+      "before": {
+        "on": "2019-06-28",
+        "filed": "2019-08-22",
+        "value": 118552599.0
+      },
+      "after": {
+        "on": "2019-09-27",
+        "filed": "2019-10-31",
+        "value": 221568200.0
+      },
+      "ratio": 1.8689442649840178,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "RYN"
+      ],
+      "company": "0000052827",
+      "source": "engine tag",
+      "before": {
+        "on": "2025-12-31",
+        "filed": "2026-02-23",
+        "value": 161425616.0
+      },
+      "after": {
+        "on": "2026-03-31",
+        "filed": "2026-05-08",
+        "value": 301675323.0
+      },
+      "ratio": 1.8688194010051045,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "CHFC"
+      ],
+      "company": "0000019612",
+      "source": "cover page",
+      "before": {
+        "on": "2019-07-26",
+        "filed": "2019-07-31",
+        "value": 71558755.0
+      },
+      "after": {
+        "on": "2019-11-08",
+        "filed": "2019-11-12",
+        "value": 153406792.0
+      },
+      "ratio": 2.143787884515319,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "CHFC"
+      ],
+      "company": "0000019612",
+      "source": "engine tag",
+      "before": {
+        "on": "2019-06-30",
+        "filed": "2019-07-31",
+        "value": 71558755.0
+      },
+      "after": {
+        "on": "2019-08-01",
+        "filed": "2019-11-12",
+        "value": 153500000.0
+      },
+      "ratio": 2.145090422548576,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "SNX"
+      ],
+      "company": "0001177394",
+      "source": "cover page",
+      "before": {
+        "on": "2021-06-30",
+        "filed": "2021-07-07",
+        "value": 51934555.0
+      },
+      "after": {
+        "on": "2021-09-30",
+        "filed": "2021-10-05",
+        "value": 96008186.0
+      },
+      "ratio": 1.8486378866633209,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "CHFC"
+      ],
+      "company": "0000019612",
+      "source": "cover page",
+      "before": {
+        "on": "2016-07-21",
+        "filed": "2016-07-28",
+        "value": 38268487.0
+      },
+      "after": {
+        "on": "2016-11-04",
+        "filed": "2016-11-09",
+        "value": 70546621.0
+      },
+      "ratio": 1.8434651205311565,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "CHFC"
+      ],
+      "company": "0000019612",
+      "source": "engine tag",
+      "before": {
+        "on": "2016-06-30",
+        "filed": "2016-07-28",
+        "value": 38267118.0
+      },
+      "after": {
+        "on": "2016-09-30",
+        "filed": "2016-11-09",
+        "value": 70497027.0
+      },
+      "ratio": 1.842235075032303,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "TLN"
+      ],
+      "company": "0001622536",
+      "source": "engine tag",
+      "before": {
+        "on": "2016-09-30",
+        "filed": "2016-11-10",
+        "value": 128529000.0
+      },
+      "after": {
+        "on": "2023-05-17",
+        "filed": "2025-02-28",
+        "value": 59028843.0
+      },
+      "ratio": 0.45926478071096793,
+      "nearest": 0.5,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "EVHC"
+      ],
+      "company": "0001678531",
+      "source": "engine tag",
+      "before": {
+        "on": "2015-12-31",
+        "filed": "2017-03-01",
+        "value": 54294000.0
+      },
+      "after": {
+        "on": "2016-12-31",
+        "filed": "2017-03-01",
+        "value": 117478000.0
+      },
+      "ratio": 2.1637381662798836,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": false,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "SBRA"
+      ],
+      "company": "0001492298",
+      "source": "cover page",
+      "before": {
+        "on": "2017-07-26",
+        "filed": "2017-08-02",
+        "value": 65437678.0
+      },
+      "after": {
+        "on": "2017-10-30",
+        "filed": "2017-11-01",
+        "value": 178232213.0
+      },
+      "ratio": 2.7236940314416413,
+      "nearest": 3.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "OKE"
+      ],
+      "company": "0001039684",
+      "source": "engine tag",
+      "before": {
+        "on": "2017-03-31",
+        "filed": "2017-05-03",
+        "value": 210906018.0
+      },
+      "after": {
+        "on": "2017-06-30",
+        "filed": "2017-08-02",
+        "value": 380004718.0
+      },
+      "ratio": 1.801772759277073,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    },
+    {
+      "keys": [
+        "OKE"
+      ],
+      "company": "0001039684",
+      "source": "cover page",
+      "before": {
+        "on": "2017-04-24",
+        "filed": "2017-05-03",
+        "value": 210909327.0
+      },
+      "after": {
+        "on": "2017-07-24",
+        "filed": "2017-08-02",
+        "value": 380008256.0
+      },
+      "ratio": 1.8017612658732727,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "the_price_files_cover_the_window": true,
+      "days_that_look_like_a_missing_split": []
+    }
+  ]
+}

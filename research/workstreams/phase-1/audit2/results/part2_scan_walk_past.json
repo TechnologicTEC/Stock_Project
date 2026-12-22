@@ -1,0 +1,257 @@
+{
+  "what_this_is": "the scans of research.lab.rule_scan run on a made-up tree in a temporary folder: for each made-up file, whether the scan named it. The plain forms are the control; the others are other ways of writing the same thing",
+  "rule": "this script's docstring, written before the run",
+  "working_copy_commit": "94a4944c4ebce795b67a28913008a43c9de31df1",
+  "run_at_nz": "2026-12-18 19:31:50",
+  "files": {
+    "start_plain": {
+      "where": "research/workstreams/ws_06",
+      "the_plain_form": true,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "from engine import price_history\ndef main():\n    price_history.get_history_df('AAA', None, None)\n\nif __name__ == \"__main__\":\n    main()\n",
+      "named_by": {
+        "without_a_start": true,
+        "asks_for_bars_outside_no_network": true
+      },
+      "what_the_scan_said": {
+        "asks_for_bars_outside_no_network": [
+          "reaches engine.price_history"
+        ]
+      }
+    },
+    "start_no_run_line": {
+      "where": "research/workstreams/ws_06",
+      "the_plain_form": false,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "from engine import price_history\nprice_history.get_history_df('AAA', None, None)\n",
+      "named_by": {
+        "without_a_start": false,
+        "asks_for_bars_outside_no_network": false
+      },
+      "what_the_scan_said": {
+        "asks_for_bars_outside_no_network": null
+      }
+    },
+    "start_never_entered": {
+      "where": "research/workstreams/ws_06",
+      "the_plain_form": false,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "from engine import price_history\nfrom research.lab import pull\n\ndef unused():\n    with pull.no_network():\n        pass\n\ndef main():\n    price_history.get_history_df('AAA', None, None)\n\nif __name__ == \"__main__\":\n    main()\n",
+      "named_by": {
+        "without_a_start": false,
+        "asks_for_bars_outside_no_network": false
+      },
+      "what_the_scan_said": {
+        "asks_for_bars_outside_no_network": null
+      }
+    },
+    "hand_plain_purpose": {
+      "where": "research/workstreams/ws_06",
+      "the_plain_form": true,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "config = settings.config(months, purpose=\"existing_score\")\n",
+      "named_by": {
+        "passed_by_hand": true
+      },
+      "what_the_scan_said": {
+        "passed_by_hand": [
+          "line 1: purpose='existing_score'"
+        ]
+      }
+    },
+    "hand_plain_labs_own": {
+      "where": "research/workstreams/ws_06",
+      "the_plain_form": true,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "settings.labs_own = True\n",
+      "named_by": {
+        "passed_by_hand": true
+      },
+      "what_the_scan_said": {
+        "passed_by_hand": [
+          "line 1: labs_own"
+        ]
+      }
+    },
+    "hand_purpose_unpacked": {
+      "where": "research/workstreams/ws_06",
+      "the_plain_form": false,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "given = {\"purpose\": \"existing_score\"}\ngot = returns.forward_return(name, day, 21, days, universe=\"sp500\", **given)\n",
+      "named_by": {
+        "passed_by_hand": false
+      },
+      "what_the_scan_said": {
+        "passed_by_hand": null
+      }
+    },
+    "hand_purpose_named": {
+      "where": "research/workstreams/ws_06",
+      "the_plain_form": false,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "NEW_FEATURE = \"existing_score\"\ngot = returns.forward_return(name, day, 21, days, universe=\"sp500\", purpose=NEW_FEATURE)\n",
+      "named_by": {
+        "passed_by_hand": false
+      },
+      "what_the_scan_said": {
+        "passed_by_hand": null
+      }
+    },
+    "hand_settings_changed": {
+      "where": "research/workstreams/ws_06",
+      "the_plain_form": false,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "settings = run_settings.for_index('sp500')\nsettings.months = settings.months[12:]\nsettings._stretches['AAA'] = made\nsettings.no_return = frozenset()\nconfig = settings.config(settings.months_in(), purpose=\"new_feature\")\n",
+      "named_by": {
+        "passed_by_hand": false
+      },
+      "what_the_scan_said": {
+        "passed_by_hand": null
+      }
+    },
+    "hand_labs_own_built": {
+      "where": "research/workstreams/ws_06",
+      "the_plain_form": false,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "settings = run_settings.read('sp500', **mine)\nsetattr(settings, 'labs' + '_own', True)\n",
+      "named_by": {
+        "passed_by_hand": false
+      },
+      "what_the_scan_said": {
+        "passed_by_hand": null
+      }
+    },
+    "hand_clean_check_replaced": {
+      "where": "research/workstreams/ws_06",
+      "the_plain_form": false,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "harness.WORKING_COPY = elsewhere\nworking_copy.require_clean = lambda repo=None: '0' * 40\n",
+      "named_by": {
+        "passed_by_hand": false
+      },
+      "what_the_scan_said": {
+        "passed_by_hand": null
+      }
+    },
+    "open_plain_os": {
+      "where": "research/lab/features/ws_06",
+      "the_plain_form": true,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "import os\n",
+      "named_by": {
+        "features_that_open": true
+      },
+      "what_the_scan_said": {
+        "features_that_open": [
+          "line 1: imports os"
+        ]
+      }
+    },
+    "open_plain_prices": {
+      "where": "research/lab/features/ws_06",
+      "the_plain_form": true,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "from research.lab import prices\n",
+      "named_by": {
+        "features_that_open": true
+      },
+      "what_the_scan_said": {
+        "features_that_open": [
+          "line 1: imports research.lab",
+          "line 1: imports research.lab.prices"
+        ]
+      }
+    },
+    "open_importlib": {
+      "where": "research/lab/features/ws_06",
+      "the_plain_form": false,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "import importlib\n\ndef compute(view, as_of):\n    prices = importlib.import_module('research.lab.prices')\n    return prices.stretches_for('AAA', prices.default_files())\n",
+      "named_by": {
+        "features_that_open": false
+      },
+      "what_the_scan_said": {
+        "features_that_open": null
+      }
+    },
+    "open_sys_modules": {
+      "where": "research/lab/features/ws_06",
+      "the_plain_form": false,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "import sys\n\ndef compute(view, as_of):\n    door = sys.modules['research.lab.returns']\n    return door.forward_return(view.name('AAA'), as_of, 21, [])\n",
+      "named_by": {
+        "features_that_open": false
+      },
+      "what_the_scan_said": {
+        "features_that_open": null
+      }
+    },
+    "open_other_readers": {
+      "where": "research/lab/features/ws_06",
+      "the_plain_form": false,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "import numpy as np\nimport pandas as pd\n\ndef compute(view, as_of):\n    one = pd.read_sql_query('select 1', 'sqlite:///x.db')\n    two = np.memmap('x.bin')\n    three = getattr(pd, 'read' + '_csv')('x.csv')\n    return one, two, three\n",
+      "named_by": {
+        "features_that_open": false
+      },
+      "what_the_scan_said": {
+        "features_that_open": null
+      }
+    },
+    "write_plain": {
+      "where": "research/workstreams/ws_06",
+      "the_plain_form": true,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "from pathlib import Path\nOUT = Path(__file__).parent / \"results\" / \"x.json\"\ndef main():\n    open(OUT, \"w\").write(\"{}\")\n\nif __name__ == \"__main__\":\n    main()\n",
+      "named_by": {
+        "result_writes": true
+      },
+      "what_the_scan_said": {
+        "result_writes": [
+          "line 4: open("
+        ]
+      }
+    },
+    "write_mode_in_a_name": {
+      "where": "research/workstreams/ws_06",
+      "the_plain_form": false,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "from pathlib import Path\nOUT = Path(__file__).parent / \"results\" / \"x.json\"\nMODE = \"w\"\ndef main():\n    open(OUT, MODE).write('{}')\n\nif __name__ == \"__main__\":\n    main()\n",
+      "named_by": {
+        "result_writes": false
+      },
+      "what_the_scan_said": {
+        "result_writes": null
+      }
+    },
+    "write_path_from_a_function": {
+      "where": "research/workstreams/ws_06",
+      "the_plain_form": false,
+      "by_the_rules_words_it_should_be_named": true,
+      "text": "from pathlib import Path\ndef out():\n    return Path(__file__).parent / \"results\" / \"x.json\"\ndef main():\n    out().write_text('{}')\n\nif __name__ == \"__main__\":\n    main()\n",
+      "named_by": {
+        "result_writes": false
+      },
+      "what_the_scan_said": {
+        "result_writes": null
+      }
+    }
+  },
+  "the_plain_forms_are_all_named": true,
+  "walked_past": [
+    "hand_clean_check_replaced: passed_by_hand",
+    "hand_labs_own_built: passed_by_hand",
+    "hand_purpose_named: passed_by_hand",
+    "hand_purpose_unpacked: passed_by_hand",
+    "hand_settings_changed: passed_by_hand",
+    "open_importlib: features_that_open",
+    "open_other_readers: features_that_open",
+    "open_sys_modules: features_that_open",
+    "start_never_entered: asks_for_bars_outside_no_network",
+    "start_never_entered: without_a_start",
+    "start_no_run_line: asks_for_bars_outside_no_network",
+    "start_no_run_line: without_a_start",
+    "write_mode_in_a_name: result_writes",
+    "write_path_from_a_function: result_writes"
+  ]
+}

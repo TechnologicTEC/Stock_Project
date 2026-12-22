@@ -1,0 +1,14 @@
+{
+  "script": "research/workstreams/phase-1/split_list_count.py",
+  "arguments": [],
+  "commit": "00f73d9b58e4433c3aad59d3767ff14c755cbd16",
+  "started_nz": "2026-12-13 18:38:26",
+  "finished_nz": "2026-12-13 18:45:05",
+  "minutes": 6.67,
+  "exit_code": 0,
+  "error": null,
+  "files_written": [
+    "part3_split_list_count.json (the script asked for split_list_count.json)"
+  ],
+  "scratch_database_still_the_lab_s": true
+}

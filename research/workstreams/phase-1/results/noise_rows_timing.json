@@ -1,0 +1,53 @@
+{
+  "run": {
+    "repo_commit": "1a8da41eb616c95934decf1c105d8f5cade1c0c8",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "a timing on made-up numbers, for choosing a design; not a result; nothing of the lab's data is read",
+  "made_up_table": {
+    "names": 500,
+    "months": 31,
+    "sectors": 11,
+    "features_timed_a_row": 20,
+    "seed": 20261211
+  },
+  "noise_features": 4000,
+  "each_row": {
+    "the headline": {
+      "seconds_a_feature": 0.16783776500001296,
+      "minutes_for_the_noise_features": 11.189184333334197
+    },
+    "by split, block and market direction, from the headline's ICs": {
+      "seconds_a_feature": 0.0014382800000021234,
+      "minutes_for_the_noise_features": 0.09588533333347489
+    },
+    "sector-neutral": {
+      "seconds_a_feature": 0.26659873499997955,
+      "minutes_for_the_noise_features": 17.77324899999864
+    },
+    "size-neutral": {
+      "seconds_a_feature": 0.1491224199999806,
+      "minutes_for_the_noise_features": 9.941494666665372
+    },
+    "by sector": {
+      "seconds_a_feature": 0.3416661550000072,
+      "minutes_for_the_noise_features": 22.777743666667146
+    },
+    "incremental, two controls": {
+      "seconds_a_feature": 0.08563206499998159,
+      "minutes_for_the_noise_features": 5.708804333332107
+    }
+  },
+  "minutes_one_hold": {
+    "the_headline_as_today": 11.189184333334197,
+    "every_other_row": 56.29717699999673,
+    "together": 67.48636133333093
+  }
+}

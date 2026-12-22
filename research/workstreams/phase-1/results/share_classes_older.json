@@ -1,0 +1,4531 @@
+{
+  "run": {
+    "repo_commit": "2686c4de0f6fbc692fa65945f9d1cafa4c718c53",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": true,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "a measurement on a sample of older reports; nothing is changed; no pass mark is set",
+  "trial_of_one_report": false,
+  "sampled_months": 146,
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "folder_listings": 141,
+    "filings": 141
+  },
+  "what_was_found": {
+    "more than one class; measured": 129,
+    "more than one class; no quarter's average in age on the as-of day": 13,
+    "the same report as its earliest month": 2,
+    "the same report as its middle month": 2
+  },
+  "sum_over_the_quarters_average": {
+    "all": {
+      "months": 129,
+      "within_2pct": 102,
+      "within_5pct": 115,
+      "within_10pct": 124
+    },
+    "report filed before July 2019": {
+      "months": 51,
+      "within_2pct": 44,
+      "within_5pct": 47,
+      "within_10pct": 50
+    },
+    "report filed from July 2019": {
+      "months": 78,
+      "within_2pct": 58,
+      "within_5pct": 68,
+      "within_10pct": 74
+    },
+    "earliest": {
+      "months": 64,
+      "within_2pct": 52,
+      "within_5pct": 58,
+      "within_10pct": 61
+    },
+    "middle": {
+      "months": 65,
+      "within_2pct": 50,
+      "within_5pct": 57,
+      "within_10pct": 63
+    }
+  },
+  "sum_over_the_newest_average_of_any_period": {
+    "months": 129,
+    "within_2pct": 100,
+    "within_5pct": 116,
+    "within_10pct": 125
+  },
+  "rows": [
+    {
+      "key": "ABNB",
+      "cik": "0001559720",
+      "month": "2023-10",
+      "as_of": "2023-09-29",
+      "which": "earliest",
+      "name_months_without_a_count": 39,
+      "read_on_5_dec": "0001559720-26-000032",
+      "report": "10-Q 2023-08-03 0001559720-23-000015",
+      "data_file": "abnb-20230630_htm.xml",
+      "classes": 4,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 426358871.0,
+          "on": "2023-07-21"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 211724761.0,
+          "on": "2023-07-21"
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 0.0,
+          "on": "2023-07-21"
+        },
+        {
+          "class": "CommonClassHMember",
+          "shares": 9200000.0,
+          "on": "2023-07-21"
+        }
+      ],
+      "sum": 647283632.0,
+      "quarters_average": 635000000.0,
+      "quarters_average_describes": "2023-06-30",
+      "sum_over_quarters_average": 1.0193,
+      "sum_over_newest_average_of_any_period": 1.0193,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "ABNB",
+      "cik": "0001559720",
+      "month": "2025-05",
+      "as_of": "2025-04-30",
+      "which": "middle",
+      "name_months_without_a_count": 39,
+      "read_on_5_dec": "0001559720-26-000032",
+      "report": "10-K 2025-02-13 0001559720-25-000010",
+      "data_file": "abnb-20241231_htm.xml",
+      "classes": 4,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 432876657.0,
+          "on": "2025-01-31"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 188462942.0,
+          "on": "2025-01-31"
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 0.0,
+          "on": "2025-01-31"
+        },
+        {
+          "class": "CommonClassHMember",
+          "shares": 9200000.0,
+          "on": "2025-01-31"
+        }
+      ],
+      "sum": 630539599.0,
+      "quarters_average": null,
+      "quarters_average_describes": null,
+      "sum_over_quarters_average": null,
+      "sum_over_newest_average_of_any_period": 0.9977,
+      "read": "more than one class; no quarter's average in age on the as-of day"
+    },
+    {
+      "key": "ACN",
+      "cik": "0001467373",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001467373-26-000032",
+      "report": "10-Q 2015-12-17 0001467373-15-000591",
+      "data_file": "acn-20151130.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassXMember",
+          "shares": 23012296.0,
+          "on": "2015-12-07"
+        },
+        {
+          "class": "CommonClassAMember",
+          "shares": 809947440.0,
+          "on": "2015-12-07"
+        }
+      ],
+      "sum": 832959736.0,
+      "quarters_average": 626463124.0,
+      "quarters_average_describes": "2015-11-30",
+      "sum_over_quarters_average": 1.3296,
+      "sum_over_newest_average_of_any_period": 1.3296,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "ACN",
+      "cik": "0001467373",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001467373-26-000032",
+      "report": "10-Q 2021-06-24 0001467373-21-000161",
+      "data_file": "acn-20210531_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 666431662.0,
+          "on": "2021-06-10"
+        },
+        {
+          "class": "CommonClassXMember",
+          "shares": 515704.0,
+          "on": "2021-06-10"
+        }
+      ],
+      "sum": 666947366.0,
+      "quarters_average": 635203753.0,
+      "quarters_average_describes": "2021-05-31",
+      "sum_over_quarters_average": 1.05,
+      "sum_over_newest_average_of_any_period": 1.05,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "AMCX",
+      "cik": "0001514991",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 60,
+      "read_on_5_dec": "0001514991-26-000110",
+      "report": "10-Q 2015-11-05 0001514991-15-000035",
+      "data_file": "amcx-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 60904498.0,
+          "on": "2015-10-31"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 11484408.0,
+          "on": "2015-10-31"
+        }
+      ],
+      "sum": 72388906.0,
+      "quarters_average": 72503000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 0.9984,
+      "sum_over_newest_average_of_any_period": 0.9984,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "AMCX",
+      "cik": "0001514991",
+      "month": "2018-07",
+      "as_of": "2018-06-29",
+      "which": "middle",
+      "name_months_without_a_count": 60,
+      "read_on_5_dec": "0001514991-26-000110",
+      "report": "10-Q 2018-05-10 0001514991-18-000010",
+      "data_file": "amcx-20180331.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 45975467.0,
+          "on": "2018-05-04"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 11484408.0,
+          "on": "2018-05-04"
+        }
+      ],
+      "sum": 57459875.0,
+      "quarters_average": 60967000.0,
+      "quarters_average_describes": "2018-03-31",
+      "sum_over_quarters_average": 0.9425,
+      "sum_over_newest_average_of_any_period": 0.9425,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "AMH",
+      "cik": "0001562401",
+      "month": "2024-04",
+      "as_of": "2024-03-28",
+      "which": "earliest",
+      "name_months_without_a_count": 33,
+      "read_on_5_dec": "0001562401-26-000058",
+      "report": "10-K 2024-02-23 0001562401-24-000021",
+      "data_file": "amh-20231231_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 365492702.0,
+          "on": "2024-02-21"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 635075.0,
+          "on": "2024-02-21"
+        }
+      ],
+      "sum": 366127777.0,
+      "quarters_average": 362426273.0,
+      "quarters_average_describes": "2023-09-30",
+      "sum_over_quarters_average": 1.0102,
+      "sum_over_newest_average_of_any_period": 1.0113,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "AMH",
+      "cik": "0001562401",
+      "month": "2025-08",
+      "as_of": "2025-07-31",
+      "which": "middle",
+      "name_months_without_a_count": 33,
+      "read_on_5_dec": "0001562401-26-000058",
+      "report": "10-Q 2025-05-02 0001562401-25-000037",
+      "data_file": "amh-20250331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 369525621.0,
+          "on": "2025-04-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 635075.0,
+          "on": "2025-04-30"
+        }
+      ],
+      "sum": 370160696.0,
+      "quarters_average": 370372388.0,
+      "quarters_average_describes": "2025-03-31",
+      "sum_over_quarters_average": 0.9994,
+      "sum_over_newest_average_of_any_period": 0.9994,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "AOS",
+      "cik": "0000091142",
+      "month": "2016-03",
+      "as_of": "2016-02-29",
+      "which": "earliest",
+      "name_months_without_a_count": 130,
+      "read_on_5_dec": "0000091142-26-000104",
+      "report": "10-K 2016-02-17 0001193125-16-467088",
+      "data_file": "aos-20151231.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 13121508.0,
+          "on": "2016-02-10"
+        },
+        {
+          "class": "CommonStockClassUndefinedMember",
+          "shares": 74677900.0,
+          "on": "2016-02-10"
+        }
+      ],
+      "sum": 87799408.0,
+      "quarters_average": 88698196.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 0.9899,
+      "sum_over_newest_average_of_any_period": 0.9886,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "AOS",
+      "cik": "0000091142",
+      "month": "2021-08",
+      "as_of": "2021-07-30",
+      "which": "middle",
+      "name_months_without_a_count": 130,
+      "read_on_5_dec": "0000091142-26-000104",
+      "report": "10-Q 2021-07-30 0000091142-21-000131",
+      "data_file": "aos-20210630_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 25980767.0,
+          "on": "2021-07-29"
+        },
+        {
+          "class": "CommonStockClassUndefinedMember",
+          "shares": 133197582.0,
+          "on": "2021-07-29"
+        }
+      ],
+      "sum": 159178349.0,
+      "quarters_average": 160241814.0,
+      "quarters_average_describes": "2021-06-30",
+      "sum_over_quarters_average": 0.9934,
+      "sum_over_newest_average_of_any_period": 0.9934,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "APPF",
+      "cik": "0001433195",
+      "month": "2024-05",
+      "as_of": "2024-04-30",
+      "which": "earliest",
+      "name_months_without_a_count": 32,
+      "read_on_5_dec": "0001433195-26-000064",
+      "report": "10-Q 2024-04-26 0001433195-24-000054",
+      "data_file": "appf-20240331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 22326649.0,
+          "on": "2024-04-18"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 13886648.0,
+          "on": "2024-04-18"
+        }
+      ],
+      "sum": 36213297.0,
+      "quarters_average": 36087000.0,
+      "quarters_average_describes": "2024-03-31",
+      "sum_over_quarters_average": 1.0035,
+      "sum_over_newest_average_of_any_period": 1.0035,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "APPF",
+      "cik": "0001433195",
+      "month": "2025-09",
+      "as_of": "2025-08-29",
+      "which": "middle",
+      "name_months_without_a_count": 32,
+      "read_on_5_dec": "0001433195-26-000064",
+      "report": "10-Q 2025-07-31 0001433195-25-000105",
+      "data_file": "appf-20250630_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 22871704.0,
+          "on": "2025-07-24"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 12981324.0,
+          "on": "2025-07-24"
+        }
+      ],
+      "sum": 35853028.0,
+      "quarters_average": 35922000.0,
+      "quarters_average_describes": "2025-06-30",
+      "sum_over_quarters_average": 0.9981,
+      "sum_over_newest_average_of_any_period": 0.9981,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "BF-B",
+      "cik": "0000014693",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 82,
+      "read_on_5_dec": "0000014693-26-000052",
+      "report": "10-Q 2015-12-02 0000014693-15-000033",
+      "data_file": "bfb-20151031.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 84528000.0,
+          "on": "2015-11-30"
+        },
+        {
+          "class": "NonvotingCommonStockMember",
+          "shares": 116819323.0,
+          "on": "2015-11-30"
+        }
+      ],
+      "sum": 201347323.0,
+      "quarters_average": 204055000.0,
+      "quarters_average_describes": "2015-10-31",
+      "sum_over_quarters_average": 0.9867,
+      "sum_over_newest_average_of_any_period": 0.9867,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "BF-B",
+      "cik": "0000014693",
+      "month": "2021-12",
+      "as_of": "2021-11-30",
+      "which": "middle",
+      "name_months_without_a_count": 82,
+      "read_on_5_dec": "0000014693-26-000052",
+      "report": "10-Q 2021-09-01 0000014693-21-000158",
+      "data_file": "bfb-20210731_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 169136738.0,
+          "on": "2021-08-31"
+        },
+        {
+          "class": "NonvotingCommonStockMember",
+          "shares": 309715974.0,
+          "on": "2021-08-31"
+        }
+      ],
+      "sum": 478852712.0,
+      "quarters_average": 478793000.0,
+      "quarters_average_describes": "2021-07-31",
+      "sum_over_quarters_average": 1.0001,
+      "sum_over_newest_average_of_any_period": 1.0001,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "BIO",
+      "cik": "0000012208",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0000012208-26-000058",
+      "report": "10-Q 2015-11-05 0000012208-15-000044",
+      "data_file": "bio-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 24176951.0,
+          "on": "2015-10-28"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 5128494.0,
+          "on": "2015-10-28"
+        }
+      ],
+      "sum": 29305445.0,
+      "quarters_average": 29195000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 1.0038,
+      "sum_over_newest_average_of_any_period": 1.0038,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "BIO",
+      "cik": "0000012208",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0000012208-26-000058",
+      "report": "10-Q 2021-04-30 0000012208-21-000024",
+      "data_file": "bio-20210331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 24692554.0,
+          "on": "2021-04-23"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 5071060.0,
+          "on": "2021-04-23"
+        }
+      ],
+      "sum": 29763614.0,
+      "quarters_average": 29823000.0,
+      "quarters_average_describes": "2021-03-31",
+      "sum_over_quarters_average": 0.998,
+      "sum_over_newest_average_of_any_period": 0.998,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "BSY",
+      "cik": "0001031308",
+      "month": "2025-11",
+      "as_of": "2025-10-31",
+      "which": "earliest",
+      "name_months_without_a_count": 14,
+      "read_on_5_dec": "0001031308-26-000034",
+      "report": "10-Q 2025-08-06 0001031308-25-000007",
+      "data_file": "bsy-20250630_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 11537627.0,
+          "on": "2025-07-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 292093306.0,
+          "on": "2025-07-30"
+        }
+      ],
+      "sum": 303630933.0,
+      "quarters_average": 314622491.0,
+      "quarters_average_describes": "2025-06-30",
+      "sum_over_quarters_average": 0.9651,
+      "sum_over_newest_average_of_any_period": 0.9651,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "BSY",
+      "cik": "0001031308",
+      "month": "2026-06",
+      "as_of": "2026-05-29",
+      "which": "middle",
+      "name_months_without_a_count": 14,
+      "read_on_5_dec": "0001031308-26-000034",
+      "report": "10-Q 2026-05-07 0001031308-26-000017",
+      "data_file": "bsy-20260331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 11515127.0,
+          "on": "2026-04-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 292281547.0,
+          "on": "2026-04-30"
+        }
+      ],
+      "sum": 303796674.0,
+      "quarters_average": 312593358.0,
+      "quarters_average_describes": "2026-03-31",
+      "sum_over_quarters_average": 0.9719,
+      "sum_over_newest_average_of_any_period": 0.9719,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "CHTR",
+      "cik": "0001091667",
+      "month": "2017-02",
+      "as_of": "2017-01-31",
+      "which": "earliest",
+      "name_months_without_a_count": 119,
+      "read_on_5_dec": "0001091667-26-000073",
+      "report": "10-Q 2016-11-03 0001091667-16-000576",
+      "data_file": "chtr-20160930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 270665391.0,
+          "on": "2016-09-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1.0,
+          "on": "2016-09-30"
+        }
+      ],
+      "sum": 270665392.0,
+      "quarters_average": 271263259.0,
+      "quarters_average_describes": "2016-09-30",
+      "sum_over_quarters_average": 0.9978,
+      "sum_over_newest_average_of_any_period": 0.9978,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "CHTR",
+      "cik": "0001091667",
+      "month": "2022-01",
+      "as_of": "2021-12-31",
+      "which": "middle",
+      "name_months_without_a_count": 119,
+      "read_on_5_dec": "0001091667-26-000073",
+      "report": "10-Q 2021-10-29 0001091667-21-000163",
+      "data_file": "chtr-20210930_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 179291073.0,
+          "on": "2021-09-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1.0,
+          "on": "2021-09-30"
+        }
+      ],
+      "sum": 179291074.0,
+      "quarters_average": 181925180.0,
+      "quarters_average_describes": "2021-09-30",
+      "sum_over_quarters_average": 0.9855,
+      "sum_over_newest_average_of_any_period": 0.9855,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "CHWY",
+      "cik": "0001766502",
+      "month": "2024-12",
+      "as_of": "2024-11-29",
+      "which": "earliest",
+      "name_months_without_a_count": 25,
+      "read_on_5_dec": "0001628280-26-061018",
+      "report": "10-Q 2024-08-28 0001766502-24-000047",
+      "data_file": "chwy-20240728_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 143738664.0,
+          "on": "2024-08-21"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 274646551.0,
+          "on": "2024-08-21"
+        }
+      ],
+      "sum": 418385215.0,
+      "quarters_average": 429377000.0,
+      "quarters_average_describes": "2024-07-28",
+      "sum_over_quarters_average": 0.9744,
+      "sum_over_newest_average_of_any_period": 0.9744,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "CHWY",
+      "cik": "0001766502",
+      "month": "2025-12",
+      "as_of": "2025-11-28",
+      "which": "middle",
+      "name_months_without_a_count": 25,
+      "read_on_5_dec": "0001628280-26-061018",
+      "report": "10-Q 2025-09-10 0001766502-25-000039",
+      "data_file": "chwy-20250803_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 225061523.0,
+          "on": "2025-09-03"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 189758441.0,
+          "on": "2025-09-03"
+        }
+      ],
+      "sum": 414819964.0,
+      "quarters_average": 414200000.0,
+      "quarters_average_describes": "2025-08-03",
+      "sum_over_quarters_average": 1.0015,
+      "sum_over_newest_average_of_any_period": 1.0015,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "CMCSA",
+      "cik": "0001166691",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001628280-26-066863",
+      "report": "10-Q 2015-10-27 0001193125-15-354626",
+      "data_file": "cmcsa-20150930.xml",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 2100458460.0,
+          "on": "2015-09-30"
+        },
+        {
+          "class": "ClassaSpecialCommonStockMember",
+          "shares": 347326688.0,
+          "on": "2015-09-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 9444375.0,
+          "on": "2015-09-30"
+        }
+      ],
+      "sum": 2457229523.0,
+      "quarters_average": 2472000000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 0.994,
+      "sum_over_newest_average_of_any_period": 0.994,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "CMCSA",
+      "cik": "0001166691",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001628280-26-066863",
+      "report": "10-Q 2021-04-29 0001166691-21-000020",
+      "data_file": "cmcsa-20210331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 4584571926.0,
+          "on": "2021-03-31"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 9444375.0,
+          "on": "2021-03-31"
+        }
+      ],
+      "sum": 4594016301.0,
+      "quarters_average": 4591000000.0,
+      "quarters_average_describes": "2021-03-31",
+      "sum_over_quarters_average": 1.0007,
+      "sum_over_newest_average_of_any_period": 1.0007,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "CME",
+      "cik": "0001156375",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001156375-26-000068",
+      "report": "10-Q 2015-11-06 0001156375-15-000108",
+      "data_file": "cme-20150930.xml",
+      "classes": 5,
+      "counts": [
+        {
+          "class": "ClassBCommonStockClassB1Member",
+          "shares": 625.0,
+          "on": "2015-10-14"
+        },
+        {
+          "class": "ClassBCommonStockClassB2Member",
+          "shares": 813.0,
+          "on": "2015-10-14"
+        },
+        {
+          "class": "ClassBCommonStockClassB3Member",
+          "shares": 1287.0,
+          "on": "2015-10-14"
+        },
+        {
+          "class": "ClassBCommonStockClassB4Member",
+          "shares": 413.0,
+          "on": "2015-10-14"
+        },
+        {
+          "class": "CommonClassAMember",
+          "shares": 338233253.0,
+          "on": "2015-10-14"
+        }
+      ],
+      "sum": 338236391.0,
+      "quarters_average": 336323000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 1.0057,
+      "sum_over_newest_average_of_any_period": 1.0057,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "CME",
+      "cik": "0001156375",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001156375-26-000068",
+      "report": "10-Q 2021-05-05 0001156375-21-000052",
+      "data_file": "cme-20210331_htm.xml",
+      "classes": 5,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 359094042.0,
+          "on": "2021-04-14"
+        },
+        {
+          "class": "ClassBCommonStockClassB1Member",
+          "shares": 625.0,
+          "on": "2021-04-14"
+        },
+        {
+          "class": "ClassBCommonStockClassB2Member",
+          "shares": 813.0,
+          "on": "2021-04-14"
+        },
+        {
+          "class": "ClassBCommonStockClassB3Member",
+          "shares": 1287.0,
+          "on": "2021-04-14"
+        },
+        {
+          "class": "ClassBCommonStockClassB4Member",
+          "shares": 413.0,
+          "on": "2021-04-14"
+        }
+      ],
+      "sum": 359097180.0,
+      "quarters_average": 358147000.0,
+      "quarters_average_describes": "2021-03-31",
+      "sum_over_quarters_average": 1.0027,
+      "sum_over_newest_average_of_any_period": 1.0027,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "CNM",
+      "cik": "0001856525",
+      "month": "2023-12",
+      "as_of": "2023-11-30",
+      "which": "earliest",
+      "name_months_without_a_count": 37,
+      "read_on_5_dec": "0001856525-26-000092",
+      "report": "10-Q 2023-09-06 0001856525-23-000043",
+      "data_file": "cnm-20230730_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 169304578.0,
+          "on": "2023-09-01"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 56917299.0,
+          "on": "2023-09-01"
+        }
+      ],
+      "sum": 226221877.0,
+      "quarters_average": 167312292.0,
+      "quarters_average_describes": "2023-07-30",
+      "sum_over_quarters_average": 1.3521,
+      "sum_over_newest_average_of_any_period": 1.3521,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "CNM",
+      "cik": "0001856525",
+      "month": "2025-06",
+      "as_of": "2025-05-30",
+      "which": "middle",
+      "name_months_without_a_count": 37,
+      "read_on_5_dec": "0001856525-26-000092",
+      "report": "10-K 2025-03-25 0001856525-25-000081",
+      "data_file": "cnm-20250202_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 190058509.0,
+          "on": "2025-03-21"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 7828361.0,
+          "on": "2025-03-21"
+        }
+      ],
+      "sum": 197886870.0,
+      "quarters_average": null,
+      "quarters_average_describes": null,
+      "sum_over_quarters_average": null,
+      "sum_over_newest_average_of_any_period": 1.0327,
+      "read": "more than one class; no quarter's average in age on the as-of day"
+    },
+    {
+      "key": "DASH",
+      "cik": "0001792789",
+      "month": "2025-04",
+      "as_of": "2025-03-31",
+      "which": "earliest",
+      "name_months_without_a_count": 21,
+      "read_on_5_dec": "0001792789-26-000070",
+      "report": "10-K 2025-02-14 0001628280-25-005715",
+      "data_file": "dash-20241231_htm.xml",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 394485016.0,
+          "on": "2025-02-07"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 25611068.0,
+          "on": "2025-02-07"
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 0.0,
+          "on": "2025-02-07"
+        }
+      ],
+      "sum": 420096084.0,
+      "quarters_average": 413106000.0,
+      "quarters_average_describes": "2024-09-30",
+      "sum_over_quarters_average": 1.0169,
+      "sum_over_newest_average_of_any_period": 1.0208,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "DASH",
+      "cik": "0001792789",
+      "month": "2026-02",
+      "as_of": "2026-01-30",
+      "which": "middle",
+      "name_months_without_a_count": 21,
+      "read_on_5_dec": "0001792789-26-000070",
+      "report": "10-Q 2025-11-06 0001792789-25-000020",
+      "data_file": "dash-20250930_htm.xml",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 406334617.0,
+          "on": "2025-10-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 24663902.0,
+          "on": "2025-10-30"
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 0.0,
+          "on": "2025-10-30"
+        }
+      ],
+      "sum": 430998519.0,
+      "quarters_average": 428911000.0,
+      "quarters_average_describes": "2025-09-30",
+      "sum_over_quarters_average": 1.0049,
+      "sum_over_newest_average_of_any_period": 1.0049,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "DBX",
+      "cik": "0001467623",
+      "month": "2023-07",
+      "as_of": "2023-06-30",
+      "which": "earliest",
+      "name_months_without_a_count": 42,
+      "read_on_5_dec": "0001467623-26-000061",
+      "report": "10-Q 2023-05-09 0001467623-23-000029",
+      "data_file": "dbx-20230331_htm.xml",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 268167245.0,
+          "on": "2023-05-03"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 81500186.0,
+          "on": "2023-05-03"
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 0.0,
+          "on": "2023-05-03"
+        }
+      ],
+      "sum": 349667431.0,
+      "quarters_average": 347100000.0,
+      "quarters_average_describes": "2023-03-31",
+      "sum_over_quarters_average": 1.0074,
+      "sum_over_newest_average_of_any_period": 1.0074,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "DBX",
+      "cik": "0001467623",
+      "month": "2025-04",
+      "as_of": "2025-03-31",
+      "which": "middle",
+      "name_months_without_a_count": 42,
+      "read_on_5_dec": "0001467623-26-000061",
+      "report": "10-K 2025-02-21 0001467623-25-000011",
+      "data_file": "dbx-20241231_htm.xml",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 224824684.0,
+          "on": "2025-02-18"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 76925771.0,
+          "on": "2025-02-18"
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 0.0,
+          "on": "2025-02-18"
+        }
+      ],
+      "sum": 301750455.0,
+      "quarters_average": 314500000.0,
+      "quarters_average_describes": "2024-09-30",
+      "sum_over_quarters_average": 0.9595,
+      "sum_over_newest_average_of_any_period": 0.9483,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "DDOG",
+      "cik": "0001561550",
+      "month": "2025-08",
+      "as_of": "2025-07-31",
+      "which": "earliest",
+      "name_months_without_a_count": 17,
+      "read_on_5_dec": "0001628280-26-070292",
+      "report": "10-Q 2025-05-07 0001561550-25-000123",
+      "data_file": "ddog-20250331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 319498060.0,
+          "on": "2025-04-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 25855171.0,
+          "on": "2025-04-30"
+        }
+      ],
+      "sum": 345353231.0,
+      "quarters_average": 343097000.0,
+      "quarters_average_describes": "2025-03-31",
+      "sum_over_quarters_average": 1.0066,
+      "sum_over_newest_average_of_any_period": 1.0066,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "DDOG",
+      "cik": "0001561550",
+      "month": "2026-04",
+      "as_of": "2026-03-31",
+      "which": "middle",
+      "name_months_without_a_count": 17,
+      "read_on_5_dec": "0001628280-26-070292",
+      "report": "10-K 2026-02-18 0001628280-26-008819",
+      "data_file": "ddog-20251231_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 328274648.0,
+          "on": "2026-02-05"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 24301433.0,
+          "on": "2026-02-05"
+        }
+      ],
+      "sum": 352576081.0,
+      "quarters_average": 348645000.0,
+      "quarters_average_describes": "2025-09-30",
+      "sum_over_quarters_average": 1.0113,
+      "sum_over_newest_average_of_any_period": 1.0152,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "DDS",
+      "cik": "0000028917",
+      "month": "2017-03",
+      "as_of": "2017-02-28",
+      "which": "earliest",
+      "name_months_without_a_count": 40,
+      "read_on_5_dec": "0000028917-26-000027",
+      "report": "10-Q 2016-12-01 0000028917-16-000420",
+      "data_file": "dds-20161029.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 29386967.0,
+          "on": "2016-11-26"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 4010401.0,
+          "on": "2016-11-26"
+        }
+      ],
+      "sum": 33397368.0,
+      "quarters_average": null,
+      "quarters_average_describes": null,
+      "sum_over_quarters_average": null,
+      "sum_over_newest_average_of_any_period": 0.8562,
+      "read": "more than one class; no quarter's average in age on the as-of day"
+    },
+    {
+      "key": "DDS",
+      "cik": "0000028917",
+      "month": "2018-11",
+      "as_of": "2018-10-31",
+      "which": "middle",
+      "name_months_without_a_count": 40,
+      "read_on_5_dec": "0000028917-26-000027",
+      "report": "10-Q 2018-09-07 0000028917-18-000385",
+      "data_file": "dds-20180804.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 23460949.0,
+          "on": "2018-09-01"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 4010401.0,
+          "on": "2018-09-01"
+        }
+      ],
+      "sum": 27471350.0,
+      "quarters_average": null,
+      "quarters_average_describes": null,
+      "sum_over_quarters_average": null,
+      "sum_over_newest_average_of_any_period": 0.9316,
+      "read": "more than one class; no quarter's average in age on the as-of day"
+    },
+    {
+      "key": "DKS",
+      "cik": "0001089063",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001089063-26-000036",
+      "report": "10-Q 2015-11-25 0001089063-15-000086",
+      "data_file": "dks-20151031.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 90081362.0,
+          "on": "2015-11-20"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 24900870.0,
+          "on": "2015-11-20"
+        }
+      ],
+      "sum": 114982232.0,
+      "quarters_average": 114978000.0,
+      "quarters_average_describes": "2015-10-31",
+      "sum_over_quarters_average": 1.0,
+      "sum_over_newest_average_of_any_period": 1.0,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "DKS",
+      "cik": "0001089063",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001089063-26-000036",
+      "report": "10-Q 2021-05-26 0001089063-21-000083",
+      "data_file": "dks-20210501_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 65533744.0,
+          "on": "2021-05-21"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 23735633.0,
+          "on": "2021-05-21"
+        }
+      ],
+      "sum": 89269377.0,
+      "quarters_average": 84750000.0,
+      "quarters_average_describes": "2021-05-01",
+      "sum_over_quarters_average": 1.0533,
+      "sum_over_newest_average_of_any_period": 1.0533,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "DLB",
+      "cik": "0001308547",
+      "month": "2023-09",
+      "as_of": "2023-08-31",
+      "which": "earliest",
+      "name_months_without_a_count": 40,
+      "read_on_5_dec": "0001308547-26-000013",
+      "report": "10-Q 2023-08-03 0001628280-23-027347",
+      "data_file": "dlb-20230630_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 59555465.0,
+          "on": "2023-07-28"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 36085779.0,
+          "on": "2023-07-28"
+        }
+      ],
+      "sum": 95641244.0,
+      "quarters_average": 95658000.0,
+      "quarters_average_describes": "2023-06-30",
+      "sum_over_quarters_average": 0.9998,
+      "sum_over_newest_average_of_any_period": 0.9998,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "DLB",
+      "cik": "0001308547",
+      "month": "2025-05",
+      "as_of": "2025-04-30",
+      "which": "middle",
+      "name_months_without_a_count": 40,
+      "read_on_5_dec": "0001308547-26-000013",
+      "report": "10-Q 2025-01-30 0001628280-25-003175",
+      "data_file": "dlb-20241227_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 61206298.0,
+          "on": "2025-01-24"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 35170779.0,
+          "on": "2025-01-24"
+        }
+      ],
+      "sum": 96377077.0,
+      "quarters_average": 95615000.0,
+      "quarters_average_describes": "2024-12-27",
+      "sum_over_quarters_average": 1.008,
+      "sum_over_newest_average_of_any_period": 1.008,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "ECHO",
+      "cik": "0001415404",
+      "month": "2025-04",
+      "as_of": "2025-03-31",
+      "which": "earliest",
+      "name_months_without_a_count": 21,
+      "read_on_5_dec": "0001104659-26-121675",
+      "report": "10-K 2025-02-27 0001558370-25-001663",
+      "data_file": "tmb-20241231x10k_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 155094308.0,
+          "on": "2025-02-20"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 131348468.0,
+          "on": "2025-02-20"
+        }
+      ],
+      "sum": 286442776.0,
+      "quarters_average": 271736.0,
+      "quarters_average_describes": "2024-09-30",
+      "sum_over_quarters_average": 1054.1216,
+      "sum_over_newest_average_of_any_period": 1.0451,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "ECHO",
+      "cik": "0001415404",
+      "month": "2026-02",
+      "as_of": "2026-01-30",
+      "which": "middle",
+      "name_months_without_a_count": 21,
+      "read_on_5_dec": "0001104659-26-121675",
+      "report": "10-Q 2025-11-06 0001104659-25-107277",
+      "data_file": "tmb-20250930x10q_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 156527847.0,
+          "on": "2025-10-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 131348468.0,
+          "on": "2025-10-30"
+        }
+      ],
+      "sum": 287876315.0,
+      "quarters_average": 288051.0,
+      "quarters_average_describes": "2025-09-30",
+      "sum_over_quarters_average": 999.3936,
+      "sum_over_newest_average_of_any_period": 999.3936,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "EL",
+      "cik": "0001001250",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001001250-26-000060",
+      "report": "10-Q 2015-11-02 0001104659-15-074840",
+      "data_file": "el-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 222578287.0,
+          "on": "2015-10-26"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 146658737.0,
+          "on": "2015-10-26"
+        }
+      ],
+      "sum": 369237024.0,
+      "quarters_average": 372500000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 0.9912,
+      "sum_over_newest_average_of_any_period": 0.9912,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "EL",
+      "cik": "0001001250",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001001250-26-000060",
+      "report": "10-Q 2021-05-03 0001001250-21-000062",
+      "data_file": "el-20210331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 231894845.0,
+          "on": "2021-04-26"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 130617029.0,
+          "on": "2021-04-26"
+        }
+      ],
+      "sum": 362511874.0,
+      "quarters_average": 363600000.0,
+      "quarters_average_describes": "2021-03-31",
+      "sum_over_quarters_average": 0.997,
+      "sum_over_newest_average_of_any_period": 0.997,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "EV",
+      "cik": "0000350797",
+      "month": "2019-09",
+      "as_of": "2019-08-30",
+      "which": "earliest",
+      "name_months_without_a_count": 19,
+      "read_on_5_dec": "0001562762-20-000354",
+      "report": "10-Q 2019-06-05 0001144204-19-029876",
+      "data_file": "ev-20190430.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "NonvotingCommonStockMember",
+          "shares": 114068374.0,
+          "on": "2019-04-30"
+        },
+        {
+          "class": "CommonClassAMember",
+          "shares": 422935.0,
+          "on": "2019-04-30"
+        }
+      ],
+      "sum": 114491309.0,
+      "quarters_average": 110379000.0,
+      "quarters_average_describes": "2019-04-30",
+      "sum_over_quarters_average": 1.0373,
+      "sum_over_newest_average_of_any_period": 1.0373,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "EV",
+      "cik": "0000350797",
+      "month": "2020-06",
+      "as_of": "2020-05-29",
+      "which": "middle",
+      "name_months_without_a_count": 19,
+      "read_on_5_dec": "0001562762-20-000354",
+      "report": "10-Q 2020-03-06 0000350797-20-000069",
+      "data_file": "ev-20200131_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "NonvotingCommonStockMember",
+          "shares": 114257084.0,
+          "on": "2020-01-31"
+        },
+        {
+          "class": "CommonClassAMember",
+          "shares": 478643.0,
+          "on": "2020-01-31"
+        }
+      ],
+      "sum": 114735727.0,
+      "quarters_average": 109380000.0,
+      "quarters_average_describes": "2020-01-31",
+      "sum_over_quarters_average": 1.049,
+      "sum_over_newest_average_of_any_period": 1.049,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "EVR",
+      "cik": "0001360901",
+      "month": "2018-04",
+      "as_of": "2018-03-29",
+      "which": "earliest",
+      "name_months_without_a_count": 105,
+      "read_on_5_dec": "0001628280-26-070100",
+      "report": "10-K 2018-02-23 0001360901-18-000006",
+      "data_file": "evr-20171231.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 41243531.0,
+          "on": "2018-02-15"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 82.0,
+          "on": "2018-02-15"
+        }
+      ],
+      "sum": 41243613.0,
+      "quarters_average": 39045000.0,
+      "quarters_average_describes": "2017-09-30",
+      "sum_over_quarters_average": 1.0563,
+      "sum_over_newest_average_of_any_period": 1.0404,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "EVR",
+      "cik": "0001360901",
+      "month": "2022-08",
+      "as_of": "2022-07-29",
+      "which": "middle",
+      "name_months_without_a_count": 105,
+      "read_on_5_dec": "0001628280-26-070100",
+      "report": "10-Q 2022-05-06 0001360901-22-000009",
+      "data_file": "evr-20220331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 40595011.0,
+          "on": "2022-04-22"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 50.0,
+          "on": "2022-04-22"
+        }
+      ],
+      "sum": 40595061.0,
+      "quarters_average": 39176000.0,
+      "quarters_average_describes": "2022-03-31",
+      "sum_over_quarters_average": 1.0362,
+      "sum_over_newest_average_of_any_period": 1.0362,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "EXPE",
+      "cik": "0001324424",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 69,
+      "read_on_5_dec": "0001324424-26-000062",
+      "report": "10-Q 2015-10-30 0001193125-15-358395",
+      "data_file": "expe-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 117039127.0,
+          "on": "2015-10-16"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 12799999.0,
+          "on": "2015-10-16"
+        }
+      ],
+      "sum": 129839126.0,
+      "quarters_average": 129989000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 0.9988,
+      "sum_over_newest_average_of_any_period": 0.9988,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "EXPE",
+      "cik": "0001324424",
+      "month": "2018-11",
+      "as_of": "2018-10-31",
+      "which": "middle",
+      "name_months_without_a_count": 69,
+      "read_on_5_dec": "0001324424-26-000062",
+      "report": "10-Q 2018-10-26 0001324424-18-000053",
+      "data_file": "expe-20180930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassBMember",
+          "shares": 12799999.0,
+          "on": "2018-10-12"
+        },
+        {
+          "class": "CommonStockMember",
+          "shares": 136174433.0,
+          "on": "2018-10-12"
+        }
+      ],
+      "sum": 148974432.0,
+      "quarters_average": 149482000.0,
+      "quarters_average_describes": "2018-09-30",
+      "sum_over_quarters_average": 0.9966,
+      "sum_over_newest_average_of_any_period": 0.9966,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "F",
+      "cik": "0000037996",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0000037996-26-000191",
+      "report": "10-Q 2015-10-27 0000037996-15-000064",
+      "data_file": "f-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassBMember",
+          "shares": 70852076.0,
+          "on": "2015-10-20"
+        },
+        {
+          "class": "CommonStockMember",
+          "shares": 3897778098.0,
+          "on": "2015-10-20"
+        }
+      ],
+      "sum": 3968630174.0,
+      "quarters_average": 3969000000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 0.9999,
+      "sum_over_newest_average_of_any_period": 0.9999,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "F",
+      "cik": "0000037996",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0000037996-26-000191",
+      "report": "10-Q 2021-04-29 0000037996-21-000026",
+      "data_file": "f-20210331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 3920792383.0,
+          "on": "2021-04-23"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 70852076.0,
+          "on": "2021-04-23"
+        }
+      ],
+      "sum": 3991644459.0,
+      "quarters_average": 3980000000.0,
+      "quarters_average_describes": "2021-03-31",
+      "sum_over_quarters_average": 1.0029,
+      "sum_over_newest_average_of_any_period": 1.0029,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "FHI",
+      "cik": "0001056288",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001056288-26-000030",
+      "report": "10-Q 2015-10-23 0001056288-15-000019",
+      "data_file": "fii-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 9000.0,
+          "on": "2015-10-19"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 104103163.0,
+          "on": "2015-10-19"
+        }
+      ],
+      "sum": 104112163.0,
+      "quarters_average": 100449000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 1.0365,
+      "sum_over_newest_average_of_any_period": 1.0365,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "FHI",
+      "cik": "0001056288",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001056288-26-000030",
+      "report": "10-Q 2021-05-04 0001056288-21-000013",
+      "data_file": "fhi-20210331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 9000.0,
+          "on": "2021-04-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 98478017.0,
+          "on": "2021-04-30"
+        }
+      ],
+      "sum": 98487017.0,
+      "quarters_average": null,
+      "quarters_average_describes": null,
+      "sum_over_quarters_average": null,
+      "sum_over_newest_average_of_any_period": 1.0117,
+      "read": "more than one class; no quarter's average in age on the as-of day"
+    },
+    {
+      "key": "FOX",
+      "cik": "0001754301",
+      "month": "2019-11",
+      "as_of": "2019-10-31",
+      "which": "earliest",
+      "name_months_without_a_count": 86,
+      "read_on_5_dec": "0001628280-26-068670",
+      "report": "10-K 2019-08-09 0001564590-19-031285",
+      "data_file": "fox-20190630.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 354434371.0,
+          "on": "2019-08-06"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 266173651.0,
+          "on": "2019-08-06"
+        }
+      ],
+      "sum": 620608022.0,
+      "quarters_average": null,
+      "quarters_average_describes": null,
+      "sum_over_quarters_average": null,
+      "sum_over_newest_average_of_any_period": 0.9994,
+      "read": "more than one class; no quarter's average in age on the as-of day"
+    },
+    {
+      "key": "FOX",
+      "cik": "0001754301",
+      "month": "2023-06",
+      "as_of": "2023-05-31",
+      "which": "middle",
+      "name_months_without_a_count": 86,
+      "read_on_5_dec": "0001628280-26-068670",
+      "report": "10-Q 2023-05-09 0001628280-23-016651",
+      "data_file": "fox-20230331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 269056516.0,
+          "on": "2023-05-05"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 235581025.0,
+          "on": "2023-05-05"
+        }
+      ],
+      "sum": 504637541.0,
+      "quarters_average": 521000000.0,
+      "quarters_average_describes": "2023-03-31",
+      "sum_over_quarters_average": 0.9686,
+      "sum_over_newest_average_of_any_period": 0.9686,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "FOXA",
+      "cik": "0001754301",
+      "month": "2019-11",
+      "as_of": "2019-10-31",
+      "which": "earliest",
+      "name_months_without_a_count": 86,
+      "read_on_5_dec": "0001628280-26-068670",
+      "report": "10-K 2019-08-09 0001564590-19-031285",
+      "read": "the same report as its earliest month: counted once"
+    },
+    {
+      "key": "FOXA",
+      "cik": "0001754301",
+      "month": "2023-06",
+      "as_of": "2023-05-31",
+      "which": "middle",
+      "name_months_without_a_count": 86,
+      "read_on_5_dec": "0001628280-26-068670",
+      "report": "10-Q 2023-05-09 0001628280-23-016651",
+      "read": "the same report as its middle month: counted once"
+    },
+    {
+      "key": "GHC",
+      "cik": "0000104889",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001628280-26-068026",
+      "report": "10-Q 2015-11-05 0000104889-15-000069",
+      "data_file": "ghc-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 964001.0,
+          "on": "2015-10-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 4876353.0,
+          "on": "2015-10-30"
+        }
+      ],
+      "sum": 5840354.0,
+      "quarters_average": 5738000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 1.0178,
+      "sum_over_newest_average_of_any_period": 1.0178,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "GHC",
+      "cik": "0000104889",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001628280-26-068026",
+      "report": "10-Q 2021-05-05 0000104889-21-000030",
+      "data_file": "ghc-20210331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 964001.0,
+          "on": "2021-04-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 4037648.0,
+          "on": "2021-04-30"
+        }
+      ],
+      "sum": 5001649.0,
+      "quarters_average": 4967000.0,
+      "quarters_average_describes": "2021-03-31",
+      "sum_over_quarters_average": 1.007,
+      "sum_over_newest_average_of_any_period": 1.007,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "GWR",
+      "cik": "0001012620",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 48,
+      "read_on_5_dec": "0001012620-19-000031",
+      "report": "10-Q 2015-11-06 0001012620-15-000018",
+      "data_file": "gwr-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 56893966.0,
+          "on": "2015-11-02"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 794938.0,
+          "on": "2015-11-02"
+        }
+      ],
+      "sum": 57688904.0,
+      "quarters_average": 56819000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 1.0153,
+      "sum_over_newest_average_of_any_period": 1.0153,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "GWR",
+      "cik": "0001012620",
+      "month": "2018-01",
+      "as_of": "2017-12-29",
+      "which": "middle",
+      "name_months_without_a_count": 48,
+      "read_on_5_dec": "0001012620-19-000031",
+      "report": "10-Q 2017-11-08 0001012620-17-000022",
+      "data_file": "gwr-20170930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 61671666.0,
+          "on": "2017-11-02"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 713138.0,
+          "on": "2017-11-02"
+        }
+      ],
+      "sum": 62384804.0,
+      "quarters_average": 61629000.0,
+      "quarters_average_describes": "2017-09-30",
+      "sum_over_quarters_average": 1.0123,
+      "sum_over_newest_average_of_any_period": 1.0123,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "H",
+      "cik": "0001468174",
+      "month": "2023-11",
+      "as_of": "2023-10-31",
+      "which": "earliest",
+      "name_months_without_a_count": 38,
+      "read_on_5_dec": "0001468174-26-000034",
+      "report": "10-Q 2023-08-03 0001468174-23-000079",
+      "data_file": "h-20230630_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 45917088.0,
+          "on": "2023-07-28"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 58917749.0,
+          "on": "2023-07-28"
+        }
+      ],
+      "sum": 104834837.0,
+      "quarters_average": 105533506.0,
+      "quarters_average_describes": "2023-06-30",
+      "sum_over_quarters_average": 0.9934,
+      "sum_over_newest_average_of_any_period": 0.9934,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "H",
+      "cik": "0001468174",
+      "month": "2025-06",
+      "as_of": "2025-05-30",
+      "which": "middle",
+      "name_months_without_a_count": 38,
+      "read_on_5_dec": "0001468174-26-000034",
+      "report": "10-Q 2025-05-01 0001468174-25-000057",
+      "data_file": "h-20250331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 41943709.0,
+          "on": "2025-04-25"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 53512578.0,
+          "on": "2025-04-25"
+        }
+      ],
+      "sum": 95456287.0,
+      "quarters_average": 95980414.0,
+      "quarters_average_describes": "2025-03-31",
+      "sum_over_quarters_average": 0.9945,
+      "sum_over_newest_average_of_any_period": 0.9945,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "HIMS",
+      "cik": "0001773751",
+      "month": "2025-04",
+      "as_of": "2025-03-31",
+      "which": "earliest",
+      "name_months_without_a_count": 21,
+      "read_on_5_dec": "0001773751-26-000246",
+      "report": "10-K 2025-02-24 0001773751-25-000062",
+      "data_file": "hims-20241231_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 213787949.0,
+          "on": "2025-02-21"
+        },
+        {
+          "class": "CommonClassVMember",
+          "shares": 8377623.0,
+          "on": "2025-02-21"
+        }
+      ],
+      "sum": 222165572.0,
+      "quarters_average": 216617143.0,
+      "quarters_average_describes": "2024-09-30",
+      "sum_over_quarters_average": 1.0256,
+      "sum_over_newest_average_of_any_period": 1.0288,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "HIMS",
+      "cik": "0001773751",
+      "month": "2026-02",
+      "as_of": "2026-01-30",
+      "which": "middle",
+      "name_months_without_a_count": 21,
+      "read_on_5_dec": "0001773751-26-000246",
+      "report": "10-Q 2025-11-03 0001773751-25-000354",
+      "data_file": "hims-20250930_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 219270891.0,
+          "on": "2025-10-31"
+        },
+        {
+          "class": "CommonClassVMember",
+          "shares": 8377623.0,
+          "on": "2025-10-31"
+        }
+      ],
+      "sum": 227648514.0,
+      "quarters_average": 226346815.0,
+      "quarters_average_describes": "2025-09-30",
+      "sum_over_quarters_average": 1.0058,
+      "sum_over_newest_average_of_any_period": 1.0058,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "HLI",
+      "cik": "0001302215",
+      "month": "2024-01",
+      "as_of": "2023-12-29",
+      "which": "earliest",
+      "name_months_without_a_count": 36,
+      "read_on_5_dec": "0001302215-26-000074",
+      "report": "10-Q 2023-11-08 0001302215-23-000089",
+      "data_file": "hli-20230930_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 51614392.0,
+          "on": "2023-11-02"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 17370751.0,
+          "on": "2023-11-02"
+        }
+      ],
+      "sum": 68985143.0,
+      "quarters_average": 64551353.0,
+      "quarters_average_describes": "2023-09-30",
+      "sum_over_quarters_average": 1.0687,
+      "sum_over_newest_average_of_any_period": 1.0687,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "HLI",
+      "cik": "0001302215",
+      "month": "2025-07",
+      "as_of": "2025-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 36,
+      "read_on_5_dec": "0001302215-26-000074",
+      "report": "10-K 2025-05-15 0001302215-25-000024",
+      "data_file": "hli-20250331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 53789857.0,
+          "on": "2025-05-12"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 16003904.0,
+          "on": "2025-05-12"
+        }
+      ],
+      "sum": 69793761.0,
+      "quarters_average": 65831122.0,
+      "quarters_average_describes": "2024-12-31",
+      "sum_over_quarters_average": 1.0602,
+      "sum_over_newest_average_of_any_period": 1.0619,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "HOOD",
+      "cik": "0001783879",
+      "month": "2025-10",
+      "as_of": "2025-09-30",
+      "which": "earliest",
+      "name_months_without_a_count": 15,
+      "read_on_5_dec": "0001783879-26-000167",
+      "report": "10-Q 2025-07-31 0001783879-25-000251",
+      "data_file": "hood-20250630_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 773963666.0,
+          "on": "2025-07-24"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 114711427.0,
+          "on": "2025-07-24"
+        }
+      ],
+      "sum": 888675093.0,
+      "quarters_average": 882149402.0,
+      "quarters_average_describes": "2025-06-30",
+      "sum_over_quarters_average": 1.0074,
+      "sum_over_newest_average_of_any_period": 1.0074,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "HOOD",
+      "cik": "0001783879",
+      "month": "2026-05",
+      "as_of": "2026-04-30",
+      "which": "middle",
+      "name_months_without_a_count": 15,
+      "read_on_5_dec": "0001783879-26-000167",
+      "report": "10-Q 2026-04-29 0001783879-26-000062",
+      "data_file": "hood-20260331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 791184698.0,
+          "on": "2026-04-23"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 109320359.0,
+          "on": "2026-04-23"
+        }
+      ],
+      "sum": 900505057.0,
+      "quarters_average": 899154939.0,
+      "quarters_average_describes": "2026-03-31",
+      "sum_over_quarters_average": 1.0015,
+      "sum_over_newest_average_of_any_period": 1.0015,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "HRL",
+      "cik": "0000048465",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0000048465-26-000055",
+      "report": "10-K 2015-12-16 0001104659-15-085151",
+      "data_file": "hrl-20151025.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 264228740.0,
+          "on": "2015-11-27"
+        },
+        {
+          "class": "NonvotingCommonStockMember",
+          "shares": 0.0,
+          "on": "2015-11-27"
+        }
+      ],
+      "sum": 264228740.0,
+      "quarters_average": 264258000.0,
+      "quarters_average_describes": "2015-07-26",
+      "sum_over_quarters_average": 0.9999,
+      "sum_over_newest_average_of_any_period": 1.0006,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "HRL",
+      "cik": "0000048465",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0000048465-26-000055",
+      "report": "10-Q 2021-06-01 0000048465-21-000038",
+      "data_file": "hrl-20210425_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 542074906.0,
+          "on": "2021-05-30"
+        },
+        {
+          "class": "NonvotingCommonStockMember",
+          "shares": 0.0,
+          "on": "2021-05-30"
+        }
+      ],
+      "sum": 542074906.0,
+      "quarters_average": 540195000.0,
+      "quarters_average_describes": "2021-04-25",
+      "sum_over_quarters_average": 1.0035,
+      "sum_over_newest_average_of_any_period": 1.0035,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "HSY",
+      "cik": "0000047111",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 77,
+      "read_on_5_dec": "0001628280-26-068136",
+      "report": "10-Q 2015-10-30 0000047111-15-000070",
+      "data_file": "hsy-20151004.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 156173507.0,
+          "on": "2015-10-23"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 60619777.0,
+          "on": "2015-10-23"
+        }
+      ],
+      "sum": 216793284.0,
+      "quarters_average": 218731000.0,
+      "quarters_average_describes": "2015-10-04",
+      "sum_over_quarters_average": 0.9911,
+      "sum_over_newest_average_of_any_period": 0.9911,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "HSY",
+      "cik": "0000047111",
+      "month": "2021-09",
+      "as_of": "2021-08-31",
+      "which": "middle",
+      "name_months_without_a_count": 77,
+      "read_on_5_dec": "0001628280-26-068136",
+      "report": "10-Q 2021-07-29 0000047111-21-000046",
+      "data_file": "hsy-20210704_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 145425767.0,
+          "on": "2021-07-23"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 60613777.0,
+          "on": "2021-07-23"
+        }
+      ],
+      "sum": 206039544.0,
+      "quarters_average": null,
+      "quarters_average_describes": null,
+      "sum_over_quarters_average": null,
+      "sum_over_newest_average_of_any_period": 0.942,
+      "read": "more than one class; no quarter's average in age on the as-of day"
+    },
+    {
+      "key": "IBKR",
+      "cik": "0001381197",
+      "month": "2018-02",
+      "as_of": "2018-01-31",
+      "which": "earliest",
+      "name_months_without_a_count": 107,
+      "read_on_5_dec": "0001381197-26-000163",
+      "report": "10-Q 2017-11-08 0001381197-17-000035",
+      "data_file": "ibkr-20170930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 71473741.0,
+          "on": "2017-11-03"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 100.0,
+          "on": "2017-11-03"
+        }
+      ],
+      "sum": 71473841.0,
+      "quarters_average": 71109577.0,
+      "quarters_average_describes": "2017-09-30",
+      "sum_over_quarters_average": 1.0051,
+      "sum_over_newest_average_of_any_period": 1.0051,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "IBKR",
+      "cik": "0001381197",
+      "month": "2022-07",
+      "as_of": "2022-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 107,
+      "read_on_5_dec": "0001381197-26-000163",
+      "report": "10-Q 2022-05-09 0001381197-22-000023",
+      "data_file": "ibkr-20220331x10q_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 98262340.0,
+          "on": "2022-05-06"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 100.0,
+          "on": "2022-05-06"
+        }
+      ],
+      "sum": 98262440.0,
+      "quarters_average": 98226147.0,
+      "quarters_average_describes": "2022-03-31",
+      "sum_over_quarters_average": 1.0004,
+      "sum_over_newest_average_of_any_period": 1.0004,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "ISCA",
+      "cik": "0000051548",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 46,
+      "read_on_5_dec": "0000051548-19-000043",
+      "report": "10-Q 2015-10-08 0000051548-15-000034",
+      "data_file": "isca-20150531.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 26703344.0,
+          "on": "2015-08-31"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 19946636.0,
+          "on": "2015-08-31"
+        }
+      ],
+      "sum": 46649980.0,
+      "quarters_average": 46647480.0,
+      "quarters_average_describes": "2015-08-31",
+      "sum_over_quarters_average": 1.0001,
+      "sum_over_newest_average_of_any_period": 1.0001,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "ISCA",
+      "cik": "0000051548",
+      "month": "2017-12",
+      "as_of": "2017-11-30",
+      "which": "middle",
+      "name_months_without_a_count": 46,
+      "read_on_5_dec": "0000051548-19-000043",
+      "report": "10-Q 2017-10-10 0000051548-17-000030",
+      "data_file": "isca-20170831.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 24455713.0,
+          "on": "2017-08-31"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 19733394.0,
+          "on": "2017-08-31"
+        }
+      ],
+      "sum": 44189107.0,
+      "quarters_average": 44482281.0,
+      "quarters_average_describes": "2017-08-31",
+      "sum_over_quarters_average": 0.9934,
+      "sum_over_newest_average_of_any_period": 0.9934,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "LAMR",
+      "cik": "0001090425",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001090425-26-000030",
+      "report": "10-Q 2015-11-05 0001193125-15-368451",
+      "data_file": "lamr-20150930.xml",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "ClassUnitsMember",
+          "shares": 100.0,
+          "on": "2015-11-01"
+        },
+        {
+          "class": "CommonClassAMember",
+          "shares": 81987031.0,
+          "on": "2015-11-01"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 14610365.0,
+          "on": "2015-11-01"
+        }
+      ],
+      "sum": 96597496.0,
+      "quarters_average": 96541766.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 1.0006,
+      "sum_over_newest_average_of_any_period": 1.0006,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "LAMR",
+      "cik": "0001090425",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001090425-26-000030",
+      "report": "10-Q 2021-05-04 0001628280-21-008791",
+      "data_file": "lamr-20210331_htm.xml",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 86689531.0,
+          "on": "2021-04-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 14420085.0,
+          "on": "2021-04-30"
+        },
+        {
+          "class": null,
+          "shares": 100.0,
+          "on": "2021-04-30"
+        }
+      ],
+      "sum": 101109716.0,
+      "quarters_average": 100967861.0,
+      "quarters_average_describes": "2021-03-31",
+      "sum_over_quarters_average": 1.0014,
+      "sum_over_newest_average_of_any_period": 1.0014,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "LEN",
+      "cik": "0000920760",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001628280-26-064557",
+      "report": "10-Q 2015-10-09 0001628280-15-007631",
+      "data_file": "len-20150831.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 179042166.0,
+          "on": "2015-09-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 31303195.0,
+          "on": "2015-09-30"
+        }
+      ],
+      "sum": 210345361.0,
+      "quarters_average": null,
+      "quarters_average_describes": null,
+      "sum_over_quarters_average": null,
+      "sum_over_newest_average_of_any_period": null,
+      "read": "more than one class; no quarter's average in age on the as-of day"
+    },
+    {
+      "key": "LEN",
+      "cik": "0000920760",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001628280-26-064557",
+      "report": "10-Q 2021-04-01 0001628280-21-006359",
+      "data_file": "len-20210228_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 275760461.0,
+          "on": "2021-02-28"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 37621152.0,
+          "on": "2021-02-28"
+        }
+      ],
+      "sum": 313381613.0,
+      "quarters_average": 309020000.0,
+      "quarters_average_describes": "2021-02-28",
+      "sum_over_quarters_average": 1.0141,
+      "sum_over_newest_average_of_any_period": 1.0141,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "MA",
+      "cik": "0001141391",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001141391-26-000124",
+      "report": "10-Q 2015-10-29 0001141391-15-000065",
+      "data_file": "ma-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 1100233562.0,
+          "on": "2015-10-22"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 22535195.0,
+          "on": "2015-10-22"
+        }
+      ],
+      "sum": 1122768757.0,
+      "quarters_average": 1130000000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 0.9936,
+      "sum_over_newest_average_of_any_period": 0.9936,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "MA",
+      "cik": "0001141391",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001141391-26-000124",
+      "report": "10-Q 2021-04-29 0001141391-21-000091",
+      "data_file": "ma-20210331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 982905062.0,
+          "on": "2021-04-26"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 8142424.0,
+          "on": "2021-04-26"
+        }
+      ],
+      "sum": 991047486.0,
+      "quarters_average": 994000000.0,
+      "quarters_average_describes": "2021-03-31",
+      "sum_over_quarters_average": 0.997,
+      "sum_over_newest_average_of_any_period": 0.997,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "MDP",
+      "cik": "0000065011",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 52,
+      "read_on_5_dec": "0000065011-21-000115",
+      "report": "10-Q 2015-11-06 0000065011-15-000138",
+      "data_file": "mdp-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassBMember",
+          "shares": 6940624.0,
+          "on": "2015-10-31"
+        },
+        {
+          "class": "CommonStockMember",
+          "shares": 37690724.0,
+          "on": "2015-10-31"
+        }
+      ],
+      "sum": 44631348.0,
+      "quarters_average": 44612000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 1.0004,
+      "sum_over_newest_average_of_any_period": 1.0004,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "MDP",
+      "cik": "0000065011",
+      "month": "2018-03",
+      "as_of": "2018-02-28",
+      "which": "middle",
+      "name_months_without_a_count": 52,
+      "read_on_5_dec": "0000065011-21-000115",
+      "report": "10-Q 2018-02-08 0000065011-18-000032",
+      "data_file": "mdp-20171231.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassBMember",
+          "shares": 5108980.0,
+          "on": "2018-01-31"
+        },
+        {
+          "class": "CommonStockMember",
+          "shares": 39626226.0,
+          "on": "2018-01-31"
+        }
+      ],
+      "sum": 44735206.0,
+      "quarters_average": 44857000.0,
+      "quarters_average_describes": "2017-12-31",
+      "sum_over_quarters_average": 0.9973,
+      "sum_over_newest_average_of_any_period": 0.9973,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "META",
+      "cik": "0001326801",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001628280-26-066773",
+      "report": "10-Q 2015-11-05 0001326801-15-000032",
+      "data_file": "fb-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 2270457461.0,
+          "on": "2015-11-02"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 557536592.0,
+          "on": "2015-11-02"
+        }
+      ],
+      "sum": 2827994053.0,
+      "quarters_average": 2808000000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 1.0071,
+      "sum_over_newest_average_of_any_period": 1.0071,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "META",
+      "cik": "0001326801",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001628280-26-066773",
+      "report": "10-Q 2021-04-29 0001326801-21-000033",
+      "data_file": "fb-20210331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 2396047121.0,
+          "on": "2021-04-23"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 439417713.0,
+          "on": "2021-04-23"
+        }
+      ],
+      "sum": 2835464834.0,
+      "quarters_average": 2847000000.0,
+      "quarters_average_describes": "2021-03-31",
+      "sum_over_quarters_average": 0.9959,
+      "sum_over_newest_average_of_any_period": 0.9959,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "MKC",
+      "cik": "0000063754",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0000063754-26-000329",
+      "report": "10-Q 2015-10-05 0000063754-15-000050",
+      "data_file": "mkc-20150831.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 11758265.0,
+          "on": "2015-08-31"
+        },
+        {
+          "class": "NonvotingCommonStockMember",
+          "shares": 116288620.0,
+          "on": "2015-08-31"
+        }
+      ],
+      "sum": 128046885.0,
+      "quarters_average": 128000000.0,
+      "quarters_average_describes": "2015-08-31",
+      "sum_over_quarters_average": 1.0004,
+      "sum_over_newest_average_of_any_period": 1.0004,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "MKC",
+      "cik": "0000063754",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0000063754-26-000329",
+      "report": "10-Q 2021-03-30 0000063754-21-000071",
+      "data_file": "mkc-20210228_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 18032535.0,
+          "on": "2021-02-28"
+        },
+        {
+          "class": "NonvotingCommonStockMember",
+          "shares": 249002627.0,
+          "on": "2021-02-28"
+        }
+      ],
+      "sum": 267035162.0,
+      "quarters_average": 267100000.0,
+      "quarters_average_describes": "2021-02-28",
+      "sum_over_quarters_average": 0.9998,
+      "sum_over_newest_average_of_any_period": 0.9998,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "NKE",
+      "cik": "0000320187",
+      "month": "2016-03",
+      "as_of": "2016-02-29",
+      "which": "earliest",
+      "name_months_without_a_count": 130,
+      "read_on_5_dec": "0000320187-26-000193",
+      "report": "10-Q 2016-01-06 0000320187-16-000242",
+      "data_file": "nke-20151130.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 353251752.0,
+          "on": "2016-01-04"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1349896678.0,
+          "on": "2016-01-04"
+        }
+      ],
+      "sum": 1703148430.0,
+      "quarters_average": 1706500000.0,
+      "quarters_average_describes": "2015-11-30",
+      "sum_over_quarters_average": 0.998,
+      "sum_over_newest_average_of_any_period": 0.998,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "NKE",
+      "cik": "0000320187",
+      "month": "2021-08",
+      "as_of": "2021-07-30",
+      "which": "middle",
+      "name_months_without_a_count": 130,
+      "read_on_5_dec": "0000320187-26-000193",
+      "report": "10-K 2021-07-20 0000320187-21-000028",
+      "data_file": "nke-20210531_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 305011252.0,
+          "on": "2021-07-09"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1276789972.0,
+          "on": "2021-07-09"
+        }
+      ],
+      "sum": 1581801224.0,
+      "quarters_average": 1578000000.0,
+      "quarters_average_describes": "2021-02-28",
+      "sum_over_quarters_average": 1.0024,
+      "sum_over_newest_average_of_any_period": 1.0056,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "NWS",
+      "cik": "0001564708",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001564708-26-000250",
+      "report": "10-Q 2015-11-06 0001193125-15-369166",
+      "data_file": "nws-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 381545045.0,
+          "on": "2015-10-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 199630240.0,
+          "on": "2015-10-30"
+        }
+      ],
+      "sum": 581175285.0,
+      "quarters_average": 581000000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 1.0003,
+      "sum_over_newest_average_of_any_period": 1.0003,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "NWS",
+      "cik": "0001564708",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001564708-26-000250",
+      "report": "10-Q 2021-05-07 0001564708-21-000023",
+      "data_file": "nws-20210331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 391181517.0,
+          "on": "2021-04-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 199630240.0,
+          "on": "2021-04-30"
+        }
+      ],
+      "sum": 590811757.0,
+      "quarters_average": 590800000.0,
+      "quarters_average_describes": "2021-03-31",
+      "sum_over_quarters_average": 1.0,
+      "sum_over_newest_average_of_any_period": 1.0,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "NWSA",
+      "cik": "0001564708",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001564708-26-000250",
+      "report": "10-Q 2015-11-06 0001193125-15-369166",
+      "read": "the same report as its earliest month: counted once"
+    },
+    {
+      "key": "NWSA",
+      "cik": "0001564708",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001564708-26-000250",
+      "report": "10-Q 2021-05-07 0001564708-21-000023",
+      "read": "the same report as its middle month: counted once"
+    },
+    {
+      "key": "NYT",
+      "cik": "0000071691",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0000071691-26-000041",
+      "report": "10-Q 2015-11-04 0000071691-15-000020",
+      "data_file": "nyt-20150927.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 161074241.0,
+          "on": "2015-10-27"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 816635.0,
+          "on": "2015-10-27"
+        }
+      ],
+      "sum": 161890876.0,
+      "quarters_average": 165052000.0,
+      "quarters_average_describes": "2015-09-27",
+      "sum_over_quarters_average": 0.9808,
+      "sum_over_newest_average_of_any_period": 0.9808,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "NYT",
+      "cik": "0000071691",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0000071691-26-000041",
+      "report": "10-Q 2021-05-05 0000071691-21-000019",
+      "data_file": "nyt-20210328_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 167079231.0,
+          "on": "2021-04-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 781724.0,
+          "on": "2021-04-30"
+        }
+      ],
+      "sum": 167860955.0,
+      "quarters_average": 167647000.0,
+      "quarters_average_describes": "2021-03-28",
+      "sum_over_quarters_average": 1.0013,
+      "sum_over_newest_average_of_any_period": 1.0013,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "OKTA",
+      "cik": "0001660134",
+      "month": "2025-06",
+      "as_of": "2025-05-30",
+      "which": "earliest",
+      "name_months_without_a_count": 19,
+      "read_on_5_dec": "0001660134-26-000069",
+      "report": "10-Q 2025-05-28 0001660134-25-000093",
+      "data_file": "okta-20250430_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 167163429.0,
+          "on": "2025-05-22"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 7909862.0,
+          "on": "2025-05-22"
+        }
+      ],
+      "sum": 175073291.0,
+      "quarters_average": 174172000.0,
+      "quarters_average_describes": "2025-04-30",
+      "sum_over_quarters_average": 1.0052,
+      "sum_over_newest_average_of_any_period": 1.0052,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "OKTA",
+      "cik": "0001660134",
+      "month": "2026-03",
+      "as_of": "2026-02-27",
+      "which": "middle",
+      "name_months_without_a_count": 19,
+      "read_on_5_dec": "0001660134-26-000069",
+      "report": "10-Q 2025-12-03 0001660134-25-000171",
+      "data_file": "okta-20251031_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 169459250.0,
+          "on": "2025-11-28"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 7770971.0,
+          "on": "2025-11-28"
+        }
+      ],
+      "sum": 177230221.0,
+      "quarters_average": 176524000.0,
+      "quarters_average_describes": "2025-10-31",
+      "sum_over_quarters_average": 1.004,
+      "sum_over_newest_average_of_any_period": 1.004,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "PBF",
+      "cik": "0001534504",
+      "month": "2017-05",
+      "as_of": "2017-04-28",
+      "which": "earliest",
+      "name_months_without_a_count": 89,
+      "read_on_5_dec": "0001534504-26-000041",
+      "report": "10-K 2017-02-24 0001534504-17-000017",
+      "data_file": "pbf-20161231.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 109283665.0,
+          "on": "2017-02-22"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 28.0,
+          "on": "2017-02-22"
+        }
+      ],
+      "sum": 109283693.0,
+      "quarters_average": null,
+      "quarters_average_describes": null,
+      "sum_over_quarters_average": null,
+      "sum_over_newest_average_of_any_period": 1.1113,
+      "read": "more than one class; no quarter's average in age on the as-of day"
+    },
+    {
+      "key": "PBF",
+      "cik": "0001534504",
+      "month": "2023-04",
+      "as_of": "2023-03-31",
+      "which": "middle",
+      "name_months_without_a_count": 89,
+      "read_on_5_dec": "0001534504-26-000041",
+      "report": "10-K 2023-02-16 0001534504-23-000011",
+      "data_file": "pbf-20221231_htm.xml",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 128975077.0,
+          "on": "2023-02-09"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 13.0,
+          "on": "2023-02-09"
+        },
+        {
+          "class": "CommonClassAMember",
+          "shares": 0.0,
+          "on": "2023-02-09"
+        }
+      ],
+      "sum": 128975090.0,
+      "quarters_average": 122113570.0,
+      "quarters_average_describes": "2022-09-30",
+      "sum_over_quarters_average": 1.0562,
+      "sum_over_newest_average_of_any_period": 1.052,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "PINS",
+      "cik": "0001506293",
+      "month": "2026-01",
+      "as_of": "2025-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 12,
+      "read_on_5_dec": "0001506293-26-000153",
+      "report": "10-Q 2025-11-04 0001506293-25-000229",
+      "data_file": "pins-20250930_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 595837793.0,
+          "on": "2025-10-29"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 79720002.0,
+          "on": "2025-10-29"
+        }
+      ],
+      "sum": 675557795.0,
+      "quarters_average": 677819000.0,
+      "quarters_average_describes": "2025-09-30",
+      "sum_over_quarters_average": 0.9967,
+      "sum_over_newest_average_of_any_period": 0.9967,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "PINS",
+      "cik": "0001506293",
+      "month": "2026-07",
+      "as_of": "2026-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 12,
+      "read_on_5_dec": "0001506293-26-000153",
+      "report": "10-Q 2026-05-04 0001506293-26-000068",
+      "data_file": "pins-20260331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 481750308.0,
+          "on": "2026-04-28"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 78407019.0,
+          "on": "2026-04-28"
+        }
+      ],
+      "sum": 560157327.0,
+      "quarters_average": 636586000.0,
+      "quarters_average_describes": "2026-03-31",
+      "sum_over_quarters_average": 0.8799,
+      "sum_over_newest_average_of_any_period": 0.8799,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "REGN",
+      "cik": "0000872589",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0000872589-26-000034",
+      "report": "10-Q 2015-11-04 0001532176-15-000037",
+      "data_file": "regn-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 1913776.0,
+          "on": "2015-10-16"
+        },
+        {
+          "class": "CommonStockMember",
+          "shares": 102151256.0,
+          "on": "2015-10-16"
+        }
+      ],
+      "sum": 104065032.0,
+      "quarters_average": 103348000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 1.0069,
+      "sum_over_newest_average_of_any_period": 1.0069,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "REGN",
+      "cik": "0000872589",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0000872589-26-000034",
+      "report": "10-Q 2021-05-06 0001804220-21-000017",
+      "data_file": "regn-20210331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 1848970.0,
+          "on": "2021-04-13"
+        },
+        {
+          "class": "CommonStockMember",
+          "shares": 104694835.0,
+          "on": "2021-04-13"
+        }
+      ],
+      "sum": 106543805.0,
+      "quarters_average": 105400000.0,
+      "quarters_average_describes": "2021-03-31",
+      "sum_over_quarters_average": 1.0109,
+      "sum_over_newest_average_of_any_period": 1.0109,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "RL",
+      "cik": "0001037038",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001628280-26-070697",
+      "report": "10-Q 2015-11-05 0001037038-15-000013",
+      "data_file": "rl-20150926.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 58813247.0,
+          "on": "2015-10-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 25881276.0,
+          "on": "2015-10-30"
+        }
+      ],
+      "sum": 84694523.0,
+      "quarters_average": 85600000.0,
+      "quarters_average_describes": "2015-09-26",
+      "sum_over_quarters_average": 0.9894,
+      "sum_over_newest_average_of_any_period": 0.9894,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "RL",
+      "cik": "0001037038",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001628280-26-070697",
+      "report": "10-K 2021-05-20 0001037038-21-000022",
+      "data_file": "rl-20210327_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 48250036.0,
+          "on": "2021-05-14"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 24881276.0,
+          "on": "2021-05-14"
+        }
+      ],
+      "sum": 73131312.0,
+      "quarters_average": 73600000.0,
+      "quarters_average_describes": "2020-12-26",
+      "sum_over_quarters_average": 0.9936,
+      "sum_over_newest_average_of_any_period": 0.995,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "SAM",
+      "cik": "0000949870",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 129,
+      "read_on_5_dec": "0001193125-26-428979",
+      "report": "10-Q 2015-10-29 0001193125-15-358046",
+      "data_file": "sam-20150926.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 9549171.0,
+          "on": "2015-10-27"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 3367355.0,
+          "on": "2015-10-27"
+        }
+      ],
+      "sum": 12916526.0,
+      "quarters_average": null,
+      "quarters_average_describes": null,
+      "sum_over_quarters_average": null,
+      "sum_over_newest_average_of_any_period": 1.0099,
+      "read": "more than one class; no quarter's average in age on the as-of day"
+    },
+    {
+      "key": "SAM",
+      "cik": "0000949870",
+      "month": "2021-05",
+      "as_of": "2021-04-30",
+      "which": "middle",
+      "name_months_without_a_count": 129,
+      "read_on_5_dec": "0001193125-26-428979",
+      "report": "10-Q 2021-04-22 0001564590-21-020124",
+      "data_file": "sam-10q_20210327_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 10108792.0,
+          "on": "2021-04-16"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 2177983.0,
+          "on": "2021-04-16"
+        }
+      ],
+      "sum": 12286775.0,
+      "quarters_average": 12271000.0,
+      "quarters_average_describes": "2021-03-27",
+      "sum_over_quarters_average": 1.0013,
+      "sum_over_newest_average_of_any_period": 1.0013,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "SKX",
+      "cik": "0001065837",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 117,
+      "read_on_5_dec": "0000950170-25-105871",
+      "report": "10-Q 2015-11-06 0001564590-15-009892",
+      "data_file": "skx-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 129968874.0,
+          "on": "2015-11-01"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 26278458.0,
+          "on": "2015-11-01"
+        }
+      ],
+      "sum": 156247332.0,
+      "quarters_average": 152895000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 1.0219,
+      "sum_over_newest_average_of_any_period": 1.0219,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "SKX",
+      "cik": "0001065837",
+      "month": "2020-11",
+      "as_of": "2020-10-30",
+      "which": "middle",
+      "name_months_without_a_count": 117,
+      "read_on_5_dec": "0000950170-25-105871",
+      "report": "10-Q 2020-08-07 0001564590-20-038338",
+      "data_file": "skx-10q_20200630_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 136302312.0,
+          "on": "2020-07-28"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 21570477.0,
+          "on": "2020-07-28"
+        }
+      ],
+      "sum": 157872789.0,
+      "quarters_average": 154138000.0,
+      "quarters_average_describes": "2020-06-30",
+      "sum_over_quarters_average": 1.0242,
+      "sum_over_newest_average_of_any_period": 1.0242,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "SPG",
+      "cik": "0001063761",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001104659-26-123591",
+      "report": "10-Q 2015-11-04 0001047469-15-008315",
+      "data_file": "spg-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 309410080.0,
+          "on": "2015-09-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 8000.0,
+          "on": "2015-09-30"
+        }
+      ],
+      "sum": 309418080.0,
+      "quarters_average": null,
+      "quarters_average_describes": null,
+      "sum_over_quarters_average": null,
+      "sum_over_newest_average_of_any_period": 0.9956,
+      "read": "more than one class; no quarter's average in age on the as-of day"
+    },
+    {
+      "key": "SPG",
+      "cik": "0001063761",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001104659-26-123591",
+      "report": "10-Q 2021-05-10 0001558370-21-006672",
+      "data_file": "spg-20210331x10q_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 328531392.0,
+          "on": "2021-03-31"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 8000.0,
+          "on": "2021-03-31"
+        }
+      ],
+      "sum": 328539392.0,
+      "quarters_average": null,
+      "quarters_average_describes": null,
+      "sum_over_quarters_average": null,
+      "sum_over_newest_average_of_any_period": 1.0595,
+      "read": "more than one class; no quarter's average in age on the as-of day"
+    },
+    {
+      "key": "TAP",
+      "cik": "0000024545",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 129,
+      "read_on_5_dec": "0000024545-26-000079",
+      "report": "10-Q 2015-11-05 0000024545-15-000043",
+      "data_file": "tap-20150930.xml",
+      "classes": 4,
+      "counts": [
+        {
+          "class": "ClassBExchangeableSharesMember",
+          "shares": 16157303.0,
+          "on": "2015-10-30"
+        },
+        {
+          "class": "ClassExchangeableSharesMember",
+          "shares": 2891237.0,
+          "on": "2015-10-30"
+        },
+        {
+          "class": "CommonClassAMember",
+          "shares": 2562594.0,
+          "on": "2015-10-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 162902990.0,
+          "on": "2015-10-30"
+        }
+      ],
+      "sum": 184514124.0,
+      "quarters_average": 185000000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 0.9974,
+      "sum_over_newest_average_of_any_period": 0.9974,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "TAP",
+      "cik": "0000024545",
+      "month": "2021-05",
+      "as_of": "2021-04-30",
+      "which": "middle",
+      "name_months_without_a_count": 129,
+      "read_on_5_dec": "0000024545-26-000079",
+      "report": "10-Q 2021-04-29 0000024545-21-000008",
+      "data_file": "tap-20210331_htm.xml",
+      "classes": 4,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 2561670.0,
+          "on": "2021-04-22"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 200532624.0,
+          "on": "2021-04-22"
+        },
+        {
+          "class": "ClassExchangeableSharesMember",
+          "shares": 2718267.0,
+          "on": "2021-04-22"
+        },
+        {
+          "class": "ClassBExchangeableSharesMember",
+          "shares": 11104565.0,
+          "on": "2021-04-22"
+        }
+      ],
+      "sum": 216917126.0,
+      "quarters_average": 217000000.0,
+      "quarters_average_describes": "2021-03-31",
+      "sum_over_quarters_average": 0.9996,
+      "sum_over_newest_average_of_any_period": 0.9996,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "TR",
+      "cik": "0000098677",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 72,
+      "read_on_5_dec": "0001104659-26-123807",
+      "report": "10-Q 2015-11-06 0001558370-15-002379",
+      "data_file": "tr-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 37687773.0,
+          "on": "2015-09-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 23554967.0,
+          "on": "2015-09-30"
+        }
+      ],
+      "sum": 61242740.0,
+      "quarters_average": 61357000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 0.9981,
+      "sum_over_newest_average_of_any_period": 0.9981,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "TR",
+      "cik": "0000098677",
+      "month": "2019-01",
+      "as_of": "2018-12-31",
+      "which": "middle",
+      "name_months_without_a_count": 72,
+      "read_on_5_dec": "0001104659-26-123807",
+      "report": "10-Q 2018-11-09 0001558370-18-009091",
+      "data_file": "tr-20180930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 38621418.0,
+          "on": "2018-09-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 25599198.0,
+          "on": "2018-09-30"
+        }
+      ],
+      "sum": 64220616.0,
+      "quarters_average": 64155000.0,
+      "quarters_average_describes": "2018-09-30",
+      "sum_over_quarters_average": 1.001,
+      "sum_over_newest_average_of_any_period": 1.001,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "TTD",
+      "cik": "0001671933",
+      "month": "2025-08",
+      "as_of": "2025-07-31",
+      "which": "earliest",
+      "name_months_without_a_count": 14,
+      "read_on_5_dec": "0001671933-26-000116",
+      "report": "10-Q 2025-05-08 0001671933-25-000062",
+      "data_file": "ttd-20250331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 448135991.0,
+          "on": "2025-04-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 43302678.0,
+          "on": "2025-04-30"
+        }
+      ],
+      "sum": 491438669.0,
+      "quarters_average": 494927000.0,
+      "quarters_average_describes": "2025-03-31",
+      "sum_over_quarters_average": 0.993,
+      "sum_over_newest_average_of_any_period": 0.993,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "TTD",
+      "cik": "0001671933",
+      "month": "2026-03",
+      "as_of": "2026-02-27",
+      "which": "middle",
+      "name_months_without_a_count": 14,
+      "read_on_5_dec": "0001671933-26-000116",
+      "report": "10-K 2026-02-27 0001671933-26-000014",
+      "data_file": "ttd-20251231_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 432868418.0,
+          "on": "2026-01-31"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 43108629.0,
+          "on": "2026-01-31"
+        }
+      ],
+      "sum": 475977047.0,
+      "quarters_average": 487729000.0,
+      "quarters_average_describes": "2025-09-30",
+      "sum_over_quarters_average": 0.9759,
+      "sum_over_newest_average_of_any_period": 0.9748,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "UA",
+      "cik": "0001336917",
+      "month": "2016-05",
+      "as_of": "2016-04-29",
+      "which": "earliest",
+      "name_months_without_a_count": 74,
+      "read_on_5_dec": "0001336917-26-000163",
+      "report": "10-Q 2016-04-29 0001336917-16-000077",
+      "data_file": "ua-20160331.xml",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 183141109.0,
+          "on": "2016-03-31"
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 217591109.0,
+          "on": "2016-03-31"
+        },
+        {
+          "class": "ConvertibleCommonStockMember",
+          "shares": 34450000.0,
+          "on": "2016-03-31"
+        }
+      ],
+      "sum": 435182218.0,
+      "quarters_average": 433626000.0,
+      "quarters_average_describes": "2016-03-31",
+      "sum_over_quarters_average": 1.0036,
+      "sum_over_newest_average_of_any_period": 1.0036,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "UA",
+      "cik": "0001336917",
+      "month": "2019-06",
+      "as_of": "2019-05-31",
+      "which": "middle",
+      "name_months_without_a_count": 74,
+      "read_on_5_dec": "0001336917-26-000163",
+      "report": "10-Q 2019-05-09 0001336917-19-000037",
+      "data_file": "ua-20190331_htm.xml",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 188015392.0,
+          "on": "2019-04-30"
+        },
+        {
+          "class": "ConvertibleCommonStockMember",
+          "shares": 34450000.0,
+          "on": "2019-04-30"
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 228546551.0,
+          "on": "2019-04-30"
+        }
+      ],
+      "sum": 451011943.0,
+      "quarters_average": 449749000.0,
+      "quarters_average_describes": "2019-03-31",
+      "sum_over_quarters_average": 1.0028,
+      "sum_over_newest_average_of_any_period": 1.0028,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "UA/UAA",
+      "cik": "0001336917",
+      "month": "2022-07",
+      "as_of": "2022-06-30",
+      "which": "earliest",
+      "name_months_without_a_count": 42,
+      "read_on_5_dec": "0001336917-26-000163",
+      "report": "10-K 2022-02-23 0001336917-22-000010",
+      "data_file": "ua-20211231_htm.xml",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 188668560.0,
+          "on": "2022-02-14"
+        },
+        {
+          "class": "ConvertibleCommonStockMember",
+          "shares": 34450000.0,
+          "on": "2022-02-14"
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 253217673.0,
+          "on": "2022-02-14"
+        }
+      ],
+      "sum": 476336233.0,
+      "quarters_average": null,
+      "quarters_average_describes": null,
+      "sum_over_quarters_average": null,
+      "sum_over_newest_average_of_any_period": 1.0135,
+      "read": "more than one class; no quarter's average in age on the as-of day"
+    },
+    {
+      "key": "UA/UAA",
+      "cik": "0001336917",
+      "month": "2024-04",
+      "as_of": "2024-03-28",
+      "which": "middle",
+      "name_months_without_a_count": 42,
+      "read_on_5_dec": "0001336917-26-000163",
+      "report": "10-Q 2024-02-08 0001336917-24-000024",
+      "data_file": "ua-20231231_htm.xml",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 188802043.0,
+          "on": "2024-01-31"
+        },
+        {
+          "class": "ConvertibleCommonStockMember",
+          "shares": 34450000.0,
+          "on": "2024-01-31"
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 212029068.0,
+          "on": "2024-01-31"
+        }
+      ],
+      "sum": 435281111.0,
+      "quarters_average": 437314000.0,
+      "quarters_average_describes": "2023-12-31",
+      "sum_over_quarters_average": 0.9954,
+      "sum_over_newest_average_of_any_period": 0.9954,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "UAA",
+      "cik": "0001336917",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 78,
+      "read_on_5_dec": "0001336917-26-000163",
+      "report": "10-Q 2015-11-04 0001336917-15-000050",
+      "data_file": "ua-20150930.xml",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 180115884.0,
+          "on": "2015-09-30"
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 0.0,
+          "on": "2015-09-30"
+        },
+        {
+          "class": "ConvertibleCommonStockMember",
+          "shares": 35700000.0,
+          "on": "2015-09-30"
+        }
+      ],
+      "sum": 215815884.0,
+      "quarters_average": 215743000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 1.0003,
+      "sum_over_newest_average_of_any_period": 1.0003,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "UAA",
+      "cik": "0001336917",
+      "month": "2019-04",
+      "as_of": "2019-03-29",
+      "which": "middle",
+      "name_months_without_a_count": 78,
+      "read_on_5_dec": "0001336917-26-000163",
+      "report": "10-K 2019-02-25 0001336917-19-000011",
+      "data_file": "ua-20181231_htm.xml",
+      "classes": 3,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 187788898.0,
+          "on": "2019-01-31"
+        },
+        {
+          "class": "ConvertibleCommonStockMember",
+          "shares": 34450000.0,
+          "on": "2019-01-31"
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 226515394.0,
+          "on": "2019-01-31"
+        }
+      ],
+      "sum": 448754292.0,
+      "quarters_average": 447070000.0,
+      "quarters_average_describes": "2018-09-30",
+      "sum_over_quarters_average": 1.0038,
+      "sum_over_newest_average_of_any_period": 1.0038,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "UHS",
+      "cik": "0000352915",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001193125-26-451866",
+      "report": "10-Q 2015-11-06 0001564590-15-009816",
+      "data_file": "uhs-20150930.xml",
+      "classes": 4,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 6595308.0,
+          "on": "2015-10-31"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 91189549.0,
+          "on": "2015-10-31"
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 663940.0,
+          "on": "2015-10-31"
+        },
+        {
+          "class": "CommonClassDMember",
+          "shares": 23742.0,
+          "on": "2015-10-31"
+        }
+      ],
+      "sum": 98472539.0,
+      "quarters_average": 98858000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 0.9961,
+      "sum_over_newest_average_of_any_period": 0.9961,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "UHS",
+      "cik": "0000352915",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001193125-26-451866",
+      "report": "10-Q 2021-05-07 0001564590-21-025562",
+      "data_file": "uhs-10q_20210331_htm.xml",
+      "classes": 4,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 6577100.0,
+          "on": "2021-04-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 77972436.0,
+          "on": "2021-04-30"
+        },
+        {
+          "class": "CommonClassCMember",
+          "shares": 661688.0,
+          "on": "2021-04-30"
+        },
+        {
+          "class": "CommonClassDMember",
+          "shares": 18191.0,
+          "on": "2021-04-30"
+        }
+      ],
+      "sum": 85229415.0,
+      "quarters_average": 84782000.0,
+      "quarters_average_describes": "2021-03-31",
+      "sum_over_quarters_average": 1.0053,
+      "sum_over_newest_average_of_any_period": 1.0053,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "UPS",
+      "cik": "0001090727",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001628280-26-070246",
+      "report": "10-Q 2015-11-05 0001090727-15-000043",
+      "data_file": "ups-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 194272074.0,
+          "on": "2015-10-26"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 696142653.0,
+          "on": "2015-10-26"
+        }
+      ],
+      "sum": 890414727.0,
+      "quarters_average": 895000000.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 0.9949,
+      "sum_over_newest_average_of_any_period": 0.9949,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "UPS",
+      "cik": "0001090727",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001628280-26-070246",
+      "report": "10-Q 2021-05-05 0001090727-21-000019",
+      "data_file": "ups-20210331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 147215404.0,
+          "on": "2021-04-22"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 723317204.0,
+          "on": "2021-04-22"
+        }
+      ],
+      "sum": 870532608.0,
+      "quarters_average": 872000000.0,
+      "quarters_average_describes": "2021-03-31",
+      "sum_over_quarters_average": 0.9983,
+      "sum_over_newest_average_of_any_period": 0.9983,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "VIAB",
+      "cik": "0001339947",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 48,
+      "read_on_5_dec": "0001339947-19-000031",
+      "report": "10-K 2015-11-12 0001339947-15-000042",
+      "data_file": "viab-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 49476685.0,
+          "on": "2015-11-04"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 347166576.0,
+          "on": "2015-11-04"
+        }
+      ],
+      "sum": 396643261.0,
+      "quarters_average": 397500000.0,
+      "quarters_average_describes": "2015-06-30",
+      "sum_over_quarters_average": 0.9978,
+      "sum_over_newest_average_of_any_period": 0.9862,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "VIAB",
+      "cik": "0001339947",
+      "month": "2018-01",
+      "as_of": "2017-12-29",
+      "which": "middle",
+      "name_months_without_a_count": 48,
+      "read_on_5_dec": "0001339947-19-000031",
+      "report": "10-K 2017-11-16 0001339947-17-000049",
+      "data_file": "viab-20170930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 49431181.0,
+          "on": "2017-10-31"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 352826905.0,
+          "on": "2017-10-31"
+        }
+      ],
+      "sum": 402258086.0,
+      "quarters_average": 402000000.0,
+      "quarters_average_describes": "2017-06-30",
+      "sum_over_quarters_average": 1.0006,
+      "sum_over_newest_average_of_any_period": 1.0059,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "VICR",
+      "cik": "0000751978",
+      "month": "2022-01",
+      "as_of": "2021-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 31,
+      "read_on_5_dec": "0001193125-26-431231",
+      "report": "10-Q 2021-11-03 0001193125-21-317927",
+      "data_file": "d202833d10q_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 32010275.0,
+          "on": "2021-10-22"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 11758218.0,
+          "on": "2021-10-22"
+        }
+      ],
+      "sum": 43768493.0,
+      "quarters_average": 43710000.0,
+      "quarters_average_describes": "2021-09-30",
+      "sum_over_quarters_average": 1.0013,
+      "sum_over_newest_average_of_any_period": 1.0013,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "VICR",
+      "cik": "0000751978",
+      "month": "2023-04",
+      "as_of": "2023-03-31",
+      "which": "middle",
+      "name_months_without_a_count": 31,
+      "read_on_5_dec": "0001193125-26-431231",
+      "report": "10-K 2023-02-28 0001193125-23-053976",
+      "data_file": "d425264d10k_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 32373459.0,
+          "on": "2023-02-16"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 11743218.0,
+          "on": "2023-02-16"
+        }
+      ],
+      "sum": 44116677.0,
+      "quarters_average": 44031000.0,
+      "quarters_average_describes": "2022-09-30",
+      "sum_over_quarters_average": 1.0019,
+      "sum_over_newest_average_of_any_period": 1.0025,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "VSH",
+      "cik": "0000103730",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 108,
+      "read_on_5_dec": "0000103730-26-000080",
+      "report": "10-Q 2015-11-03 0000103730-15-000046",
+      "data_file": "vsh-20151003.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 135440811.0,
+          "on": "2015-10-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 12129227.0,
+          "on": "2015-10-30"
+        }
+      ],
+      "sum": 147570038.0,
+      "quarters_average": 147701000.0,
+      "quarters_average_describes": "2015-10-03",
+      "sum_over_quarters_average": 0.9991,
+      "sum_over_newest_average_of_any_period": 0.9991,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "VSH",
+      "cik": "0000103730",
+      "month": "2020-07",
+      "as_of": "2020-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 108,
+      "read_on_5_dec": "0000103730-26-000080",
+      "report": "10-Q 2020-05-12 0000103730-20-000035",
+      "data_file": "vishayintertech_10q_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockParValue010PerShareMember",
+          "shares": 132547608.0,
+          "on": "2020-05-08"
+        },
+        {
+          "class": "ClassBConvertibleCommonStockMember",
+          "shares": 12097409.0,
+          "on": "2020-05-08"
+        }
+      ],
+      "sum": 144645017.0,
+      "quarters_average": 144792000.0,
+      "quarters_average_describes": "2020-04-04",
+      "sum_over_quarters_average": 0.999,
+      "sum_over_newest_average_of_any_period": 0.999,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "WDAY",
+      "cik": "0001327811",
+      "month": "2025-01",
+      "as_of": "2024-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 24,
+      "read_on_5_dec": "0001327811-26-000058",
+      "report": "10-Q 2024-12-05 0001327811-24-000242",
+      "data_file": "wday-20241031_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 214000000.0,
+          "on": "2024-11-29"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 52000000.0,
+          "on": "2024-11-29"
+        }
+      ],
+      "sum": 266000000.0,
+      "quarters_average": 265411000.0,
+      "quarters_average_describes": "2024-10-31",
+      "sum_over_quarters_average": 1.0022,
+      "sum_over_newest_average_of_any_period": 1.0022,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "WDAY",
+      "cik": "0001327811",
+      "month": "2026-01",
+      "as_of": "2025-12-31",
+      "which": "middle",
+      "name_months_without_a_count": 24,
+      "read_on_5_dec": "0001327811-26-000058",
+      "report": "10-Q 2025-11-26 0001327811-25-000198",
+      "data_file": "wday-20251031_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 213000000.0,
+          "on": "2025-11-24"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 50000000.0,
+          "on": "2025-11-24"
+        }
+      ],
+      "sum": 263000000.0,
+      "quarters_average": 265870000.0,
+      "quarters_average_describes": "2025-10-31",
+      "sum_over_quarters_average": 0.9892,
+      "sum_over_newest_average_of_any_period": 0.9892,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "WLY",
+      "cik": "0000107140",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 90,
+      "read_on_5_dec": "0001628280-26-060632",
+      "report": "10-Q 2015-12-10 0000107140-15-000037",
+      "data_file": "jwa-20151031.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": null,
+          "shares": 48586722.0,
+          "on": "2015-11-30"
+        },
+        {
+          "class": null,
+          "shares": 9479628.0,
+          "on": "2015-11-30"
+        }
+      ],
+      "sum": 58066350.0,
+      "quarters_average": 58163000.0,
+      "quarters_average_describes": "2015-10-31",
+      "sum_over_quarters_average": 0.9983,
+      "sum_over_newest_average_of_any_period": 0.9983,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "WLY",
+      "cik": "0000107140",
+      "month": "2019-10",
+      "as_of": "2019-09-30",
+      "which": "middle",
+      "name_months_without_a_count": 90,
+      "read_on_5_dec": "0001628280-26-060632",
+      "report": "10-Q 2019-09-06 0001140361-19-016270",
+      "data_file": "form10q_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 47349487.0,
+          "on": "2019-08-31"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 9119828.0,
+          "on": "2019-08-31"
+        }
+      ],
+      "sum": 56469315.0,
+      "quarters_average": 56536000.0,
+      "quarters_average_describes": "2019-07-31",
+      "sum_over_quarters_average": 0.9988,
+      "sum_over_newest_average_of_any_period": 0.9988,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "WSO",
+      "cik": "0000105016",
+      "month": "2016-01",
+      "as_of": "2015-12-31",
+      "which": "earliest",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001193125-26-451798",
+      "report": "10-Q 2015-11-05 0001193125-15-368339",
+      "data_file": "wso-20150930.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 30249084.0,
+          "on": "2015-11-02"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 5034991.0,
+          "on": "2015-11-02"
+        }
+      ],
+      "sum": 35284075.0,
+      "quarters_average": 32458906.0,
+      "quarters_average_describes": "2015-09-30",
+      "sum_over_quarters_average": 1.087,
+      "sum_over_newest_average_of_any_period": 1.087,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "WSO",
+      "cik": "0000105016",
+      "month": "2021-07",
+      "as_of": "2021-06-30",
+      "which": "middle",
+      "name_months_without_a_count": 132,
+      "read_on_5_dec": "0001193125-26-451798",
+      "report": "10-Q 2021-05-06 0001193125-21-152745",
+      "data_file": "d124355d10q_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonStockMember",
+          "shares": 32913087.0,
+          "on": "2021-05-03"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 5768007.0,
+          "on": "2021-05-03"
+        }
+      ],
+      "sum": 38681094.0,
+      "quarters_average": 35179521.0,
+      "quarters_average_describes": "2021-03-31",
+      "sum_over_quarters_average": 1.0995,
+      "sum_over_newest_average_of_any_period": 1.0995,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "WTS",
+      "cik": "0000795403",
+      "month": "2022-03",
+      "as_of": "2022-02-28",
+      "which": "earliest",
+      "name_months_without_a_count": 58,
+      "read_on_5_dec": "0001104659-26-123118",
+      "report": "10-K 2022-02-22 0001558370-22-001530",
+      "data_file": "wts-20211231x10k_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 27580055.0,
+          "on": "2022-01-23"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 6024290.0,
+          "on": "2022-01-23"
+        }
+      ],
+      "sum": 33604345.0,
+      "quarters_average": 33700000.0,
+      "quarters_average_describes": "2021-09-26",
+      "sum_over_quarters_average": 0.9972,
+      "sum_over_newest_average_of_any_period": 0.9942,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "WTS",
+      "cik": "0000795403",
+      "month": "2024-08",
+      "as_of": "2024-07-31",
+      "which": "middle",
+      "name_months_without_a_count": 58,
+      "read_on_5_dec": "0001104659-26-123118",
+      "report": "10-Q 2024-05-09 0001558370-24-007502",
+      "data_file": "wts-20240331x10q_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 27412374.0,
+          "on": "2024-04-28"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 5958290.0,
+          "on": "2024-04-28"
+        }
+      ],
+      "sum": 33370664.0,
+      "quarters_average": 33400000.0,
+      "quarters_average_describes": "2024-03-31",
+      "sum_over_quarters_average": 0.9991,
+      "sum_over_newest_average_of_any_period": 0.9991,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "XYZ",
+      "cik": "0001512673",
+      "month": "2025-08",
+      "as_of": "2025-07-31",
+      "which": "earliest",
+      "name_months_without_a_count": 17,
+      "read_on_5_dec": "0001628280-26-069524",
+      "report": "10-Q 2025-05-01 0001628280-25-021538",
+      "data_file": "sq-20250331_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 555001000.0,
+          "on": "2025-04-25"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 60018000.0,
+          "on": "2025-04-25"
+        }
+      ],
+      "sum": 615019000.0,
+      "quarters_average": 619370000.0,
+      "quarters_average_describes": "2025-03-31",
+      "sum_over_quarters_average": 0.993,
+      "sum_over_newest_average_of_any_period": 0.993,
+      "read": "more than one class; measured"
+    },
+    {
+      "key": "XYZ",
+      "cik": "0001512673",
+      "month": "2026-04",
+      "as_of": "2026-03-31",
+      "which": "middle",
+      "name_months_without_a_count": 17,
+      "read_on_5_dec": "0001628280-26-069524",
+      "report": "10-K 2026-02-26 0001628280-26-012254",
+      "data_file": "xyz-20251231_htm.xml",
+      "classes": 2,
+      "counts": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 539103000.0,
+          "on": "2026-02-20"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 59993000.0,
+          "on": "2026-02-20"
+        }
+      ],
+      "sum": 599096000.0,
+      "quarters_average": 610199000.0,
+      "quarters_average_describes": "2025-09-30",
+      "sum_over_quarters_average": 0.9818,
+      "sum_over_newest_average_of_any_period": 0.9785,
+      "read": "more than one class; measured"
+    }
+  ]
+}

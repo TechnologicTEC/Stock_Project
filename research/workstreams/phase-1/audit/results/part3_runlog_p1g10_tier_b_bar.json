@@ -1,0 +1,14 @@
+{
+  "script": "research/workstreams/phase-1/p1g10_tier_b_bar.py",
+  "arguments": [],
+  "commit": "00f73d9b58e4433c3aad59d3767ff14c755cbd16",
+  "started_nz": "2026-12-13 19:04:50",
+  "finished_nz": "2026-12-13 19:07:28",
+  "minutes": 2.64,
+  "exit_code": 0,
+  "error": null,
+  "files_written": [
+    "part3_p1g10_tier_b_bar.json (the script asked for p1g10_tier_b_bar.json)"
+  ],
+  "scratch_database_still_the_lab_s": true
+}

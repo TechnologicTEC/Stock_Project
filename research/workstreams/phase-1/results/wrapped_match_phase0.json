@@ -1,0 +1,285 @@
+{
+  "run": {
+    "repo_commit": "ee0947747bbddb6d7e1c70876f6809f3c5369db9",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "rows": {
+    "sp500": 32845,
+    "sp400": 29459
+  },
+  "rows_dropped_by_the_lock": {
+    "sp500": 0,
+    "sp400": 584
+  },
+  "values_compared_a_row": [
+    "status",
+    "score",
+    "score_corrected",
+    "f_valuation_corrected",
+    "k",
+    "f_valuation",
+    "f_growth",
+    "f_profitability",
+    "f_momentum"
+  ],
+  "run_1_phase0_inputs": {
+    "rows_scored": 60977,
+    "names_left_out_for_want_of_a_profile": [],
+    "rows_that_differ": {
+      "sp500": 0,
+      "sp400": 0
+    },
+    "values_that_differ": {
+      "sp500": 0,
+      "sp400": 0
+    },
+    "saved_rows_not_scored": {
+      "sp500": 0,
+      "sp400": 0
+    },
+    "first_differences": {
+      "sp500": [],
+      "sp400": []
+    },
+    "first_saved_rows_not_scored": {
+      "sp500": [],
+      "sp400": []
+    },
+    "by_name": [],
+    "passes": true
+  },
+  "run_2_corrected_inputs": {
+    "rows_scored": 60977,
+    "names_left_out_for_want_of_a_profile": [],
+    "rows_that_differ_from_the_saved_panel": {
+      "sp500": 318,
+      "sp400": 232
+    },
+    "expected": {
+      "sp500": 318,
+      "sp400": 233
+    },
+    "values_that_differ": {
+      "sp500": 1662,
+      "sp400": 1112
+    },
+    "saved_rows_not_scored": {
+      "sp500": 0,
+      "sp400": 0
+    },
+    "by_name": [
+      [
+        "BG",
+        60
+      ],
+      [
+        "XOM",
+        60
+      ],
+      [
+        "APA",
+        60
+      ],
+      [
+        "PNFP",
+        59
+      ],
+      [
+        "VNOM",
+        51
+      ],
+      [
+        "SKYD",
+        44
+      ],
+      [
+        "BLK",
+        38
+      ],
+      [
+        "QDEL",
+        35
+      ],
+      [
+        "TKO",
+        27
+      ],
+      [
+        "RCM",
+        12
+      ],
+      [
+        "AZPN",
+        9
+      ],
+      [
+        "DINO",
+        9
+      ],
+      [
+        "PRG",
+        8
+      ],
+      [
+        "XRX",
+        6
+      ],
+      [
+        "CPRT",
+        5
+      ],
+      [
+        "MLI",
+        4
+      ],
+      [
+        "ISRG",
+        4
+      ],
+      [
+        "DELL",
+        4
+      ],
+      [
+        "CTAS",
+        3
+      ],
+      [
+        "GOOGL",
+        3
+      ],
+      [
+        "MCHP",
+        3
+      ],
+      [
+        "SLG",
+        3
+      ],
+      [
+        "LRCX",
+        3
+      ],
+      [
+        "FLG",
+        3
+      ],
+      [
+        "ENOV",
+        3
+      ],
+      [
+        "WRB",
+        3
+      ],
+      [
+        "COO",
+        2
+      ],
+      [
+        "RLI",
+        2
+      ],
+      [
+        "NEOG",
+        1
+      ]
+    ],
+    "the_tally_by_name_is_the_one_measured": false,
+    "names_only_here": [],
+    "names_only_in_the_measurement": [
+      "SIRI"
+    ],
+    "baseline_with_the_rows_replaced": {
+      "sp500": {
+        "name_dates": 29914,
+        "composite": {
+          "mean_ic": 0.0268,
+          "t": 1.78,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.0215,
+          "t": 1.15,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": 0.007,
+          "t": 0.44,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": -0.0022,
+          "t": -0.2,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0262,
+          "t": 0.94,
+          "months": 60,
+          "t_bar": 2.0
+        }
+      },
+      "sp400": {
+        "name_dates": 23337,
+        "composite": {
+          "mean_ic": 0.0207,
+          "t": 1.53,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.0229,
+          "t": 1.35,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": 0.0001,
+          "t": 0.01,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": 0.0074,
+          "t": 0.67,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0121,
+          "t": 0.52,
+          "months": 59,
+          "t_bar": 2.0
+        }
+      }
+    },
+    "expected_baseline_composite": {
+      "sp500": {
+        "mean_ic": 0.0268,
+        "t": 1.78,
+        "months": 60
+      },
+      "sp400": {
+        "mean_ic": 0.0207,
+        "t": 1.53,
+        "months": 59
+      }
+    },
+    "the_baseline_is_the_one_measured": true,
+    "passes": false
+  },
+  "passes": false,
+  "minutes": 9.9
+}

@@ -1,0 +1,77 @@
+{
+  "run": {
+    "repo_commit": "38b68d30c3e80722053d29e743ffde404415ae52",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "sec_calls": 0,
+  "filings_read": [
+    {
+      "filed": "2018-06-26",
+      "accession": "0001104659-18-042081",
+      "document": "a18-16019_28k.htm",
+      "sentences": []
+    },
+    {
+      "filed": "2018-06-26",
+      "accession": "0001104659-18-042333",
+      "document": "a18-16019_18k.htm",
+      "sentences": [
+        "(\u201cDPS\u201d or the \u201cCompany\u201d) issued a press release announcing that its Board of Directors has conditionally set July 6, 2018 as the record date for the special dividend (the \u201cSpecial Dividend\u201d) of $103.75 per share on the Company\u2019s common stock contemplated by the Agreement and Plan of Merger among the Company, a special purpose merger subsidiary of the Company (\u201cMerger Sub\u201d) and Maple Parent Holdings Corp."
+      ]
+    },
+    {
+      "filed": "2018-07-02",
+      "accession": "0001104659-18-043578",
+      "document": "a18-16312_18k.htm",
+      "sentences": []
+    },
+    {
+      "filed": "2018-07-09",
+      "accession": "0001104659-18-044357",
+      "document": "a18-16509_38k.htm",
+      "sentences": [
+        "In connection with the Merger, on June 29, 2018, the board of directors of the Company (the \u201c Board \u201d) declared a special cash dividend (the \u201c Special Cash Dividend \u201d), payable on July 10, 2018, in an amount equal to $103.75 in respect of each share of the Company\u2019s common stock held by a holder of record as of the close of business on July 6, 2018."
+      ]
+    },
+    {
+      "filed": "2018-07-10",
+      "accession": "0001104659-18-044526",
+      "document": "a18-17059_38k.htm",
+      "sentences": []
+    }
+  ],
+  "stated": {
+    "amount": 103.75,
+    "declared": "2018-06-29",
+    "record": "2018-07-06",
+    "paid": "2018-07-10",
+    "source": "8-K filed 2018-07-09, accession 0001104659-18-044357"
+  },
+  "rule": {
+    "tolerance": 0.02,
+    "window": [
+      "2018-06-29",
+      "2018-07-17"
+    ]
+  },
+  "factor_at_window_start": 0.131393,
+  "factor_at_window_end": 0.815705,
+  "steps_in_window": [
+    {
+      "first_day_without": "2018-07-10",
+      "day_before": "2018-07-09",
+      "factor_before": 0.131328,
+      "factor_after": 0.815683,
+      "step": 0.161004,
+      "expected_for_this_dividend": 0.161006,
+      "within_tolerance": true
+    }
+  ],
+  "in_the_series": true
+}

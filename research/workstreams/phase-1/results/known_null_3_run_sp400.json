@@ -1,0 +1,450 @@
+{
+  "run": {
+    "repo_commit": "5efce093767d917449a91d9844c8d1878b7a547b",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "commit": "5efce093767d917449a91d9844c8d1878b7a547b",
+  "entry": "P1-KNOWN-NULL-3",
+  "index": "sp400",
+  "rule": "the registry entry and this script's docstring, both committed before the run",
+  "what_this_is": "a check of the harness on one known-null feature: the finished report, part by part, and the ten metrics of Section 6.2; a harness check, outside the FDR family; one index a run (Tane, 14 Dec 2026)",
+  "indexes": {
+    "sp400": {
+      "report": [
+        "P1-KNOWN-NULL-3_sp400.json",
+        "P1-KNOWN-NULL-3_sp400.md"
+      ],
+      "registered": {
+        "id": "P1-KNOWN-NULL-3",
+        "file": "phase-1.yaml",
+        "block": "harness_checks_added_14_dec_2026_session_c2",
+        "status": "pre-registered",
+        "tier": "A",
+        "predicted_sign": 1,
+        "noise_seed": 214121501,
+        "harness_check": true,
+        "commit": "5efce093767d917449a91d9844c8d1878b7a547b"
+      },
+      "verdict_at_the_registered_tier": null,
+      "the_sp400s_clause": {
+        "label": "the S&P 400's clause",
+        "index": "sp400",
+        "tier": "A",
+        "hold": 21,
+        "section_6_4": "for promotion PROGRAM.md Section 6.4 asks of the S&P 400 that the feature does not reverse: its headline mean IC is on the predicted side, judged by its sign; its bars are shown, and no verdict for promotion is taken from them",
+        "predicted_sign": 1,
+        "mean": 0.004275034538698337,
+        "on_the_predicted_side": true
+      },
+      "fdr_input": {
+        "what_it_is": "the FDR step's input (PROGRAM.md Section 6.4): the larger of the headline's two-sided Student's p at its effective dates less one and the share of the Tier B noise features at or beyond its |t|; no verdict is taken from it",
+        "outside_the_family": true,
+        "p": null,
+        "why": "the FDR step's test is the entry's S&P 500 headline (PROGRAM.md Section 6.4): its input is in the S&P 500's report"
+      },
+      "all_ten_metrics_filled": true,
+      "ten_metrics": {
+        "1. mean rank IC, its t, its dates and both bars": {
+          "filled": true,
+          "dates": 101,
+          "independent_dates": 101.0,
+          "share_positive": 0.5148514851485149
+        },
+        "2. IC information ratio": {
+          "filled": true
+        },
+        "3. quintile excess returns": {
+          "filled": true
+        },
+        "4. long-only top quintile, over the universe and over SPY": {
+          "filled": true,
+          "dates": {
+            "21": 101,
+            "63": 97,
+            "126": 90,
+            "252": 78
+          },
+          "dates_with_spy": {
+            "21": 101,
+            "63": 97,
+            "126": 90,
+            "252": 78
+          }
+        },
+        "5. IC decay across holds": {
+          "filled": true,
+          "holds": [
+            21,
+            63,
+            126,
+            252
+          ]
+        },
+        "6. turnover and cost drag": {
+          "filled": true
+        },
+        "7. incremental value": {
+          "filled": true,
+          "controls": [
+            "valuation",
+            "growth",
+            "profitability",
+            "momentum"
+          ],
+          "dates": {
+            "21": 99,
+            "63": 95,
+            "126": 88,
+            "252": 76
+          }
+        },
+        "8. stability": {
+          "filled": true,
+          "rows": {
+            "by_split": 2,
+            "by_three_year_block": 3,
+            "by_market_direction": 2,
+            "by_sector": 11
+          }
+        },
+        "9. coverage": {
+          "filled": true,
+          "with_a_value": 40400,
+          "names": 40400
+        },
+        "10. exposure to the known factors": {
+          "filled": true,
+          "factors": [
+            "CMA",
+            "HML",
+            "Mkt-RF",
+            "Mom",
+            "RMW",
+            "SMB"
+          ],
+          "dates": 101,
+          "downloaded_utc": "2026-12-07T22:49:43+00:00",
+          "why_not": null
+        }
+      },
+      "headline_at_21_trading_days": {
+        "mean_ic": 0.004275034538698337,
+        "t": 0.8581784874015449,
+        "dates": 101,
+        "independent_dates": 101.0,
+        "students_bar": 1.9839715185235518,
+        "both_bars_at_5_percent": {
+          "t": 0.8581784874015449,
+          "students_bar": 1.9839715185235518,
+          "noise_bar": 2.0834705942305995,
+          "noise_bar_interval": [
+            2.0367332991091023,
+            2.1330182676175045
+          ],
+          "noise_features": 4000,
+          "noise_features_with_a_t": 4000,
+          "share_of_noise_beyond": 0.05,
+          "clears_both": false,
+          "share_of_noise_beyond_the_t": 0.40975,
+          "share_of_noise_beyond_the_students_bar": 0.0655,
+          "seed": 214121501
+        },
+        "tier_b": {
+          "t": 0.8581784874015449,
+          "students_bar": 2.870651523836545,
+          "noise_bar": 2.9424455949876522,
+          "noise_bar_interval": [
+            2.8819680228283078,
+            3.005378177379813
+          ],
+          "noise_features": 20000,
+          "noise_features_with_a_t": 20000,
+          "share_of_noise_beyond": 0.005,
+          "clears_both": false,
+          "share_of_noise_beyond_the_t": 0.41795,
+          "share_of_noise_beyond_the_students_bar": 0.00615,
+          "seed": 214121501,
+          "alpha": 0.005
+        }
+      },
+      "sign_rows": {
+        "discovery": {
+          "mean_ic": 0.005222495079050247,
+          "dates": 70,
+          "holds": true
+        },
+        "validation": {
+          "mean_ic": 0.0021356075120972508,
+          "dates": 31,
+          "holds": true
+        }
+      },
+      "incremental_at_21": {
+        "controls": [
+          "valuation",
+          "growth",
+          "profitability",
+          "momentum"
+        ],
+        "mean_ic": 0.0003411739141301118,
+        "t": 0.06354363455505406,
+        "dates": 99,
+        "in_the_predicted_direction": true,
+        "bars_beside": {
+          "t": 0.06354363455505406,
+          "students_bar": 1.9844674545084815,
+          "noise_bar": 2.240823690665096,
+          "noise_bar_interval": [
+            2.155677221028071,
+            2.3498597913046746
+          ],
+          "noise_features": 4000,
+          "noise_features_with_a_t": 4000,
+          "share_of_noise_beyond": 0.05,
+          "share_of_noise_beyond_the_t": 0.956,
+          "share_of_noise_beyond_the_students_bar": 0.07775,
+          "seed": 214121501
+        }
+      },
+      "incremental_dates_by_hold": {
+        "21": 99,
+        "63": 95,
+        "126": 88,
+        "252": 76
+      },
+      "over_universe_by_hold": {
+        "21": 0.1976437720226714,
+        "63": 0.4794237984280509,
+        "126": 1.154740565939757,
+        "252": 2.452218864589515
+      },
+      "over_spy_by_hold": {
+        "21": 0.0644475648527385,
+        "63": 0.09831757434129915,
+        "126": 0.2997780067270842,
+        "252": 0.06811699216815534
+      },
+      "dates_with_spy_by_hold": {
+        "21": 101,
+        "63": 97,
+        "126": 90,
+        "252": 78
+      },
+      "factor_exposure": {
+        "computed": true,
+        "alpha": 0.1844280655618905,
+        "betas": {
+          "CMA": -0.10306829589566703,
+          "HML": 0.016651607131934865,
+          "Mkt-RF": 0.0057944405157595025,
+          "Mom": -0.013965967512392808,
+          "RMW": 0.021300117688984405,
+          "SMB": 0.01969329176998084
+        },
+        "t": {
+          "alpha": 1.8052760696503538,
+          "CMA": -1.8028143400993093,
+          "HML": 0.470269212379568,
+          "Mkt-RF": 0.2382635765556831,
+          "Mom": -0.49678844269865935,
+          "RMW": 0.43255470593340933,
+          "SMB": 0.41227565158859075
+        },
+        "r_squared": 0.08004210741229789,
+        "n_dates": 101,
+        "of": "the top quintile's return less the equal-weighted universe's, 21 trading days",
+        "source": {
+          "library": "the Kenneth French Data Library",
+          "files": [
+            {
+              "file": "F-F_Research_Data_5_Factors_2x3_daily_CSV.zip",
+              "downloaded_at_utc": "2026-12-07T22:49:43+00:00",
+              "sha256": "e58577223032aa45071a46686f7068900c371b516c9eb04e28e974c34264f84f",
+              "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_daily_CSV.zip"
+            },
+            {
+              "file": "F-F_Momentum_Factor_daily_CSV.zip",
+              "downloaded_at_utc": "2026-12-07T22:49:44+00:00",
+              "sha256": "e56d5bc845544e2993e77353b12c611cfce3149ef754f9b59fc67904ddadd369",
+              "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Momentum_Factor_daily_CSV.zip"
+            }
+          ],
+          "downloaded_utc": "2026-12-07T22:49:43+00:00",
+          "downloaded_nz": "8 December 2026, 11:49am NZ",
+          "crsp_vintage": "202609",
+          "factors": {
+            "Mkt-RF": "market",
+            "SMB": "size",
+            "HML": "value",
+            "RMW": "profitability",
+            "CMA": "investment",
+            "Mom": "momentum"
+          },
+          "known_limit": "the Kenneth French Data Library revises past values when it rebuilds its files: these are the factors as they stood on the day of download, and a later download can give other figures",
+          "first_day": "1963-07-01",
+          "last_day": "2026-09-30"
+        }
+      },
+      "fixed_offset_verdicts": {
+        "63": {
+          "t": 0.5184035776450997,
+          "clears_both": false
+        },
+        "126": {
+          "t": 0.9071301102711284,
+          "clears_both": false
+        }
+      },
+      "mean_ic_by_hold": {
+        "21": 0.004275034538698337,
+        "63": 0.005223293988248544,
+        "126": 0.004501881113894588,
+        "252": 0.007148075769959676
+      },
+      "months": {
+        "21": {
+          "counted": 101,
+          "dropped": {}
+        },
+        "63": {
+          "counted": 97,
+          "dropped": {
+            "crosses into validation": 2,
+            "crosses into lockbox": 2
+          }
+        },
+        "126": {
+          "counted": 90,
+          "dropped": {
+            "crosses into validation": 5,
+            "crosses into lockbox": 6
+          }
+        },
+        "252": {
+          "counted": 78,
+          "dropped": {
+            "crosses into validation": 12,
+            "crosses into lockbox": 11
+          }
+        }
+      },
+      "coverage": {
+        "names": 40400,
+        "with_a_value": 40400,
+        "pct": 100.0
+      },
+      "stamp": null,
+      "may_be_recorded_as_tested": true,
+      "names_the_door_refused": {},
+      "seconds": 253.7,
+      "where_the_time_went": {
+        "making the settings and the config": 2.8,
+        "seconds_in_evaluate": 250.9,
+        "writing the report": 0.0
+      },
+      "the_finished_report": {
+        "4.4 the commit of a clean working copy": {
+          "holds": true,
+          "working_copy": {
+            "commit": "5efce093767d917449a91d9844c8d1878b7a547b",
+            "clean": true
+          }
+        },
+        "4.5 its own name, run 1": {
+          "holds": true,
+          "name": "P1-KNOWN-NULL-3_sp400",
+          "this_run": 1,
+          "files": [
+            "P1-KNOWN-NULL-3_sp400.json",
+            "P1-KNOWN-NULL-3_sp400.md"
+          ]
+        },
+        "1.2 the price-only figure beside the headline": {
+          "holds": true,
+          "mean": 0.0038204332660559366,
+          "t": 0.7651326205472904,
+          "dates": 101,
+          "names_the_price_only_door_refused": 0
+        },
+        "4.6 the names the price door refused": {
+          "holds": true,
+          "names": 0,
+          "no_price_file": 0,
+          "other_reasons": 0
+        },
+        "6.4 the incremental row's coverage beside the headline's": {
+          "holds": true,
+          "incremental": {
+            "months": 99,
+            "name_months": 30321,
+            "names_a_month": 306.27272727272725
+          },
+          "headline": {
+            "months": 101,
+            "name_months": 40396,
+            "names_a_month": 399.96039603960395
+          }
+        },
+        "6.2 the four controls from the lab's control table": {
+          "holds": true,
+          "names": [
+            "valuation",
+            "growth",
+            "profitability",
+            "momentum"
+          ],
+          "table_sha256": "ba8a24fbb85fc8225c019dab9fac46dd9ee75b585ff1acdb51c87c0623012b59"
+        },
+        "6.2 the months with too few names": {
+          "holds": true,
+          "too_few_names": {
+            "min_names": 20,
+            "months": []
+          }
+        },
+        "Tier B's bar, made in the run": {
+          "holds": true,
+          "noise_features": 20000
+        },
+        "the verdict at the registered tier, or the S&P 400's clause": {
+          "holds": true,
+          "verdict": null,
+          "clause": {
+            "label": "the S&P 400's clause",
+            "index": "sp400",
+            "tier": "A",
+            "hold": 21,
+            "section_6_4": "for promotion PROGRAM.md Section 6.4 asks of the S&P 400 that the feature does not reverse: its headline mean IC is on the predicted side, judged by its sign; its bars are shown, and no verdict for promotion is taken from them",
+            "predicted_sign": 1,
+            "mean": 0.004275034538698337,
+            "on_the_predicted_side": true
+          }
+        },
+        "the engine's stamp": {
+          "holds": true,
+          "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f"
+        }
+      },
+      "price_only_headline": {
+        "what": "the headline rank IC at the hold of one step, on the same months, names and values, with each return read from the split-adjusted closes (no dividends): a figure beside the total-return headline, with no bar and no verdict (Tane, 14 Dec 2026, his ruling 1.2)",
+        "hold": 21,
+        "verdict": "no verdict",
+        "computed": true,
+        "mean": 0.0038204332660559366,
+        "t": 0.7651326205472904,
+        "n_dates": 101,
+        "n_dates_eff": 101.0,
+        "names_with_a_value_and_a_return": 40396,
+        "names_the_door_refused": {}
+      },
+      "every_part_held": true
+    }
+  },
+  "seconds": 253.7
+}

@@ -1,0 +1,59 @@
+{
+  "run": {
+    "repo_commit": "f0d34dcff27b7b5f5af5a7308105b1686af5948c",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "the filing lists and company facts of CoreSite Realty and Physicians Realty Trust, saved; the name each file gives, for a person to hold against the log's name; nothing is put into a table here",
+  "sec_calls_this_run": {
+    "filing_indexes": 0,
+    "older_filing_lists": 1,
+    "filings": 0,
+    "facts": 2
+  },
+  "errors": {},
+  "each": {
+    "0001490892": {
+      "key": "COR@2021-12-28",
+      "the_logs_name": "CoreSite Realty",
+      "ticker_then": "COR",
+      "name_in_the_filing_list": "CoreSite Realty Corp",
+      "tickers_in_the_filing_list": [],
+      "former_names": [],
+      "sic": "6798",
+      "name_in_the_facts_file": "CoreSite Realty Corp",
+      "filings": 1128,
+      "first_filed": "2010-05-13",
+      "last_filed": "2022-02-11",
+      "annual_and_quarterly_reports": 45,
+      "first_of_them": "2010-11-12",
+      "last_of_them": "2021-10-29",
+      "fact_tags": 337
+    },
+    "0001574540": {
+      "key": "DOC@2024-03-01",
+      "the_logs_name": "Physicians Realty Trust",
+      "ticker_then": "DOC",
+      "name_in_the_filing_list": "DOC DR Holdco, LLC",
+      "tickers_in_the_filing_list": [],
+      "former_names": [
+        "Physicians Realty Trust"
+      ],
+      "sic": "6798",
+      "name_in_the_facts_file": "PHYSICIANS REALTY TRUST",
+      "filings": 780,
+      "first_filed": "2013-04-16",
+      "last_filed": "2025-08-07",
+      "annual_and_quarterly_reports": 43,
+      "first_of_them": "2013-08-30",
+      "last_of_them": "2024-02-22",
+      "fact_tags": 369
+    }
+  }
+}

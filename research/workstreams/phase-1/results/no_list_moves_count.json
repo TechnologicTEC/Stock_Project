@@ -1,0 +1,392 @@
+{
+  "run": {
+    "repo_commit": "3058c9a5c5dfa80ee559df4cacf0608a5d3fbc0b",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "a count from days alone, before any series is changed, and the steps the files carry (levels); no return and no score is read",
+  "the_momentum_look_back_in_days": 400,
+  "stops": [],
+  "technipfmc_member_months_whose_momentum_looks_back_over_its_day": 0,
+  "technipfmc_takes_the_series_own_step_for_momentum": false,
+  "each": [
+    {
+      "key": "VAR",
+      "day": "2017-01-30",
+      "new_company": "Varex Imaging (VREX)",
+      "what_would_be_done": "the engine's factor",
+      "the_day_before": "2017-01-27",
+      "close_as_traded_the_day_before": 88.8,
+      "close_as_traded_on_the_day": 77.68,
+      "file_that_holds_the_day": "first",
+      "the_step_the_fully_adjusted_file_carries": 1.140215716486903,
+      "the_step_the_split_adjusted_file_carries": 1.0,
+      "a_cash_dividend_of_the_parent_with_that_ex_day": [],
+      "the_engines_factor": 0.8767098550855491,
+      "the_series_own_factor_one_over_its_step": 0.8770270270270271,
+      "split_adjusted_closes_before_the_day_would_be_multiplied_by": 0.8767098550855491,
+      "split_adjusted_by_pct": -12.32901449144509,
+      "fully_adjusted_closes_before_the_day_would_be_multiplied_by": 0.9996383555674981,
+      "fully_adjusted_by_pct": -0.036164443250186196,
+      "member_months_of_the_key": {
+        "sp500": 64,
+        "sp400": 0
+      },
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "holds_that_contain_the_day_months": {
+        "sp500": {
+          "21": [
+            "2017-01-03"
+          ],
+          "63": [
+            "2016-11-01",
+            "2016-12-01",
+            "2017-01-03"
+          ],
+          "126": [
+            "2016-08-01",
+            "2016-09-01",
+            "2016-10-03",
+            "2016-11-01",
+            "2016-12-01",
+            "2017-01-03"
+          ],
+          "252": [
+            "2016-02-01",
+            "2016-03-01",
+            "2016-04-01",
+            "2016-05-02",
+            "2016-06-01",
+            "2016-07-01",
+            "2016-08-01",
+            "2016-09-01",
+            "2016-10-03",
+            "2016-11-01",
+            "2016-12-01",
+            "2017-01-03"
+          ]
+        },
+        "sp400": {
+          "21": [],
+          "63": [],
+          "126": [],
+          "252": []
+        }
+      },
+      "momentum_months_that_look_back_over_the_day": {
+        "sp500": {
+          "before_1_september_2021": 14,
+          "from_1_september_2021": 0
+        },
+        "sp400": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      },
+      "momentum_months": {
+        "sp500": [
+          "2017-02-01",
+          "2017-03-01",
+          "2017-04-03",
+          "2017-05-01",
+          "2017-06-01",
+          "2017-07-03",
+          "2017-08-01",
+          "2017-09-01",
+          "2017-10-02",
+          "2017-11-01",
+          "2017-12-01",
+          "2018-01-02",
+          "2018-02-01",
+          "2018-03-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "key": "DTE",
+      "day": "2021-07-01",
+      "new_company": "DT Midstream (DTM)",
+      "what_would_be_done": "the engine's factor",
+      "the_day_before": "2021-06-30",
+      "close_as_traded_the_day_before": 129.6,
+      "close_as_traded_on_the_day": 111.88,
+      "file_that_holds_the_day": "first",
+      "the_step_the_fully_adjusted_file_carries": 1.1752372900575543,
+      "the_step_the_split_adjusted_file_carries": 1.0,
+      "a_cash_dividend_of_the_parent_with_that_ex_day": [],
+      "the_engines_factor": 0.8418993152231169,
+      "the_series_own_factor_one_over_its_step": 0.8508919930127706,
+      "split_adjusted_closes_before_the_day_would_be_multiplied_by": 0.8418993152231169,
+      "split_adjusted_by_pct": -15.810068477688311,
+      "fully_adjusted_closes_before_the_day_would_be_multiplied_by": 0.9894314697241265,
+      "fully_adjusted_by_pct": -1.0568530275873456,
+      "member_months_of_the_key": {
+        "sp500": 132,
+        "sp400": 0
+      },
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "holds_that_contain_the_day_months": {
+        "sp500": {
+          "21": [],
+          "63": [
+            "2021-04-01",
+            "2021-05-03",
+            "2021-06-01"
+          ],
+          "126": [
+            "2021-01-04",
+            "2021-02-01",
+            "2021-03-01",
+            "2021-04-01",
+            "2021-05-03",
+            "2021-06-01"
+          ],
+          "252": [
+            "2020-07-01",
+            "2020-08-03",
+            "2020-09-01",
+            "2020-10-01",
+            "2020-11-02",
+            "2020-12-01",
+            "2021-01-04",
+            "2021-02-01",
+            "2021-03-01",
+            "2021-04-01",
+            "2021-05-03",
+            "2021-06-01"
+          ]
+        },
+        "sp400": {
+          "21": [],
+          "63": [],
+          "126": [],
+          "252": []
+        }
+      },
+      "momentum_months_that_look_back_over_the_day": {
+        "sp500": {
+          "before_1_september_2021": 1,
+          "from_1_september_2021": 12
+        },
+        "sp400": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      },
+      "momentum_months": {
+        "sp500": [
+          "2021-08-02",
+          "2021-09-01",
+          "2021-10-01",
+          "2021-11-01",
+          "2021-12-01",
+          "2022-01-03",
+          "2022-02-01",
+          "2022-03-01",
+          "2022-04-01",
+          "2022-05-02",
+          "2022-06-01",
+          "2022-07-01",
+          "2022-08-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "key": "FTI",
+      "day": "2021-02-16",
+      "new_company": "Technip Energies (listed in Paris)",
+      "what_would_be_done": "the series' own step, for momentum only",
+      "the_day_before": "2021-02-12",
+      "close_as_traded_the_day_before": 10.31,
+      "close_as_traded_on_the_day": 8.09,
+      "file_that_holds_the_day": "earlier",
+      "the_step_the_fully_adjusted_file_carries": 1.4278979020690319,
+      "the_step_the_split_adjusted_file_carries": 1.0,
+      "a_cash_dividend_of_the_parent_with_that_ex_day": [],
+      "the_engines_factor": null,
+      "the_series_own_factor_one_over_its_step": 0.7003301836573851,
+      "split_adjusted_closes_before_the_day_would_be_multiplied_by": 0.7003301836573851,
+      "split_adjusted_by_pct": -29.96698163426149,
+      "fully_adjusted_closes_before_the_day_would_be_multiplied_by": 1.0,
+      "fully_adjusted_by_pct": 0.0,
+      "member_months_of_the_key": {
+        "sp500": 62,
+        "sp400": 15
+      },
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "holds_that_contain_the_day_months": {
+        "sp500": {
+          "21": [
+            "2021-02-01"
+          ],
+          "63": [
+            "2020-12-01",
+            "2021-01-04",
+            "2021-02-01"
+          ],
+          "126": [
+            "2020-09-01",
+            "2020-10-01",
+            "2020-11-02",
+            "2020-12-01",
+            "2021-01-04",
+            "2021-02-01"
+          ],
+          "252": [
+            "2020-03-02",
+            "2020-04-01",
+            "2020-05-01",
+            "2020-06-01",
+            "2020-07-01",
+            "2020-08-03",
+            "2020-09-01",
+            "2020-10-01",
+            "2020-11-02",
+            "2020-12-01",
+            "2021-01-04",
+            "2021-02-01"
+          ]
+        },
+        "sp400": {
+          "21": [],
+          "63": [],
+          "126": [],
+          "252": []
+        }
+      },
+      "momentum_months_that_look_back_over_the_day": {
+        "sp500": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        },
+        "sp400": {
+          "before_1_september_2021": 0,
+          "from_1_september_2021": 0
+        }
+      },
+      "momentum_months": {
+        "sp500": [],
+        "sp400": []
+      }
+    }
+  ]
+}

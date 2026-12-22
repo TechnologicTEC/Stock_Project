@@ -1,0 +1,42 @@
+{
+  "run": {
+    "repo_commit": "1b9b65861bafa17dd12df895225563a501c625c9",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "the company facts files of NWE's two companies, saved; BKH's beside them; nothing is put into a table here",
+  "sec_calls_this_run": 2,
+  "errors": {},
+  "each": {
+    "0000073088": {
+      "what": "NorthWestern Corp, NWE to 1 October 2023",
+      "saved": true,
+      "name_in_the_file": "NorthWestern Corporation",
+      "tags": 420,
+      "first_filed": "2010-07-29",
+      "last_filed": "2023-10-27"
+    },
+    "0001993004": {
+      "what": "NorthWestern Energy Group, Inc., NWE from 2 October 2023",
+      "saved": true,
+      "name_in_the_file": "NORTHWESTERN ENERGY GROUP, INC.",
+      "tags": 262,
+      "first_filed": "2023-10-27",
+      "last_filed": "2026-11-05"
+    },
+    "0001130464": {
+      "what": "Black Hills Corp /SD/ (now Bright Horizon Energy Corp), BKH",
+      "saved": true,
+      "name_in_the_file": "Bright Horizon Energy Corp",
+      "tags": 654,
+      "first_filed": "2010-08-06",
+      "last_filed": "2026-11-19"
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "run": {
+    "repo_commit": "29a25e0f2e17090d14f42c3aa997d605a22628ff",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "closes on one day, the factor they give and its comparison with the series' own step; nothing is applied to a series and no table is changed",
+  "calls_made_this_run": 3,
+  "answers": 3,
+  "events": 3,
+  "with_a_factor": 3,
+  "no_factor": [],
+  "each": [
+    {
+      "key": "BFH",
+      "day": "2021-11-08",
+      "symbol": "LYLT",
+      "new_company": "Loyalty Ventures Inc.",
+      "rate": 0.4,
+      "rate_in_the_filing": "2/5",
+      "rate_accession": "0001101215-21-000188",
+      "symbol_accession": "0001870997-21-000009",
+      "the_companys_bar_on_the_day": {
+        "close": 49.08,
+        "volume": 7113335.0,
+        "open": 42.5,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 49.08,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 3,
+          "first_bar": "2021-11-02",
+          "trading_days_before_the_listed_day": 4,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 1
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001870997 under the symbol (3 of 3 copies)"
+      },
+      "sec_lists": {
+        "ciks": {
+          "0001870997": 3
+        },
+        "titles": {
+          "0001870997": "Loyalty Ventures Inc."
+        },
+        "copies_in_span": 3
+      },
+      "the_series": {
+        "the_day_before": "2021-11-05",
+        "parents_close_the_day_before": 91.92,
+        "parents_close_on_the_day": 74.97,
+        "fully_adjusted_step": 1.2269867011131939,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.7924779602968224,
+      "the_series_own_factor_one_over_its_step": 0.8150047584808716,
+      "the_engines_factor_times_the_series_step": 0.9723599182095107,
+      "gap": 0.027640081790489268,
+      "a_cash_dividend_of_the_parent_on_the_day": []
+    },
+    {
+      "key": "EXC",
+      "day": "2022-02-02",
+      "symbol": "CEG",
+      "new_company": "Constellation Energy Corporation",
+      "rate": 0.3333333333333333,
+      "rate_in_the_filing": "1/3",
+      "rate_accession": "0001104659-22-010604",
+      "symbol_accession": "0001104659-22-010603",
+      "the_companys_bar_on_the_day": {
+        "close": 53.01,
+        "volume": 36292274.0,
+        "open": 50.0348,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 53.01,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2022-02-02",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001868275 under the symbol (3 of 3 copies)"
+      },
+      "sec_lists": {
+        "ciks": {
+          "0001868275": 3
+        },
+        "titles": {
+          "0001868275": "Constellation Energy Corp"
+        },
+        "copies_in_span": 3
+      },
+      "the_series": {
+        "the_day_before": "2022-02-01",
+        "parents_close_the_day_before": 57.83,
+        "parents_close_on_the_day": 42.86,
+        "fully_adjusted_step": 1.4052858953248606,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.7080786386915578,
+      "the_series_own_factor_one_over_its_step": 0.7115989730821496,
+      "the_engines_factor_times_the_series_step": 0.9950529237340744,
+      "gap": 0.0049470762659256096,
+      "a_cash_dividend_of_the_parent_on_the_day": []
+    },
+    {
+      "key": "DHR",
+      "day": "2023-10-02",
+      "symbol": "VLTO",
+      "new_company": "Veralto Corporation",
+      "rate": 0.3333333333333333,
+      "rate_in_the_filing": "1/3",
+      "rate_accession": "0001967680-23-000005",
+      "symbol_accession": "0001967680-23-000005",
+      "the_companys_bar_on_the_day": {
+        "close": 85.12,
+        "volume": 23045074.0,
+        "open": 83.11,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 85.12,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2023-10-02",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001967680 under the symbol (3 of 3 copies)"
+      },
+      "sec_lists": {
+        "ciks": {
+          "0001967680": 3
+        },
+        "titles": {
+          "0001967680": "Veralto Corp"
+        },
+        "copies_in_span": 3
+      },
+      "the_series": {
+        "the_day_before": "2023-09-29",
+        "parents_close_the_day_before": 248.1,
+        "parents_close_on_the_day": 213.74,
+        "fully_adjusted_step": 1.1463812015112682,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.8828097034446678,
+      "the_series_own_factor_one_over_its_step": 0.8723101867700773,
+      "the_engines_factor_times_the_series_step": 1.0120364485407047,
+      "gap": 0.012036448540704736,
+      "a_cash_dividend_of_the_parent_on_the_day": []
+    }
+  ]
+}

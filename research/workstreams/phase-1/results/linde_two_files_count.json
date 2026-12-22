@@ -1,0 +1,97 @@
+{
+  "run": {
+    "repo_commit": "3058c9a5c5dfa80ee559df4cacf0608a5d3fbc0b",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "a count from days alone; no price and no return is read",
+  "fixed_names": 16,
+  "fixed_names_with_more_than_one_file": [
+    "LIN"
+  ],
+  "the_longest_hold_in_trading_days": 252,
+  "the_momentum_look_back_in_days": 400,
+  "months_of_the_calendar_tried": 132,
+  "returns_or_look_backs_that_cross_a_join_and_a_fixed_ex_day": 0,
+  "confirmed_nothing_crosses": true,
+  "each": [
+    {
+      "key": "LIN",
+      "files": [
+        {
+          "file": "earlier",
+          "first_own_day": "2016-01-04",
+          "last_own_day": "2018-10-30"
+        },
+        {
+          "file": "first",
+          "first_own_day": "2018-10-31",
+          "last_own_day": "2026-11-30"
+        }
+      ],
+      "fixed_ex_days": [
+        "2023-03-13"
+      ],
+      "joins_before_a_fixed_ex_day": [
+        {
+          "earlier_file": "earlier",
+          "its_last_own_day": "2018-10-30",
+          "later_file": "first",
+          "its_first_own_day": "2018-10-31",
+          "the_fixed_ex_day": "2023-03-13",
+          "trading_days_from_the_join_to_the_ex_day": 1097,
+          "calendar_days_from_the_join_to_the_ex_day": 1595,
+          "holds_that_start_in_the_earlier_file_and_end_on_or_after_the_ex_day": {
+            "21": {
+              "months_of_the_calendar": 0,
+              "member_months": {
+                "sp500": 0,
+                "sp400": 0
+              },
+              "months": []
+            },
+            "63": {
+              "months_of_the_calendar": 0,
+              "member_months": {
+                "sp500": 0,
+                "sp400": 0
+              },
+              "months": []
+            },
+            "126": {
+              "months_of_the_calendar": 0,
+              "member_months": {
+                "sp500": 0,
+                "sp400": 0
+              },
+              "months": []
+            },
+            "252": {
+              "months_of_the_calendar": 0,
+              "member_months": {
+                "sp500": 0,
+                "sp400": 0
+              },
+              "months": []
+            }
+          },
+          "momentum_months_whose_look_back_holds_both": {
+            "months_of_the_calendar": 0,
+            "member_months": {
+              "sp500": 0,
+              "sp400": 0
+            },
+            "months": []
+          },
+          "anything_crosses": false
+        }
+      ]
+    }
+  ]
+}

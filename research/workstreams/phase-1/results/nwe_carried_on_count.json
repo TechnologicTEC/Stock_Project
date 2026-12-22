@@ -1,0 +1,867 @@
+{
+  "run": {
+    "repo_commit": "99e07df84b1f2c3e7fe12b66a9117923b9b4abb0",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "whose filings stand for a key in a month, before and after NorthWestern Corp's filings are carried on; no price, no return, no score",
+  "member_months": 119347,
+  "differing": 38,
+  "differing_by_key_and_index": {
+    "NWE sp400": 38
+  },
+  "differing_by_split": {
+    "validation": 7,
+    "lockbox": 31
+  },
+  "first_and_last_differing_month": [
+    "2023-11",
+    "2026-12"
+  ],
+  "not_as_ruled": [],
+  "passes": true,
+  "each": [
+    {
+      "index": "sp400",
+      "month": "2023-11",
+      "key": "NWE",
+      "split": "validation",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2023-12",
+      "key": "NWE",
+      "split": "validation",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2024-01",
+      "key": "NWE",
+      "split": "validation",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2024-02",
+      "key": "NWE",
+      "split": "validation",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2024-03",
+      "key": "NWE",
+      "split": "validation",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2024-04",
+      "key": "NWE",
+      "split": "validation",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2024-05",
+      "key": "NWE",
+      "split": "validation",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2024-06",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2024-07",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2024-08",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2024-09",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2024-10",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2024-11",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2024-12",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2025-01",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2025-02",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2025-03",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2025-04",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2025-05",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2025-06",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2025-07",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2025-08",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2025-09",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2025-10",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2025-11",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2025-12",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2026-01",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2026-02",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2026-03",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2026-04",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2026-05",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2026-06",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2026-07",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2026-08",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2026-09",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2026-10",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2026-11",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    },
+    {
+      "index": "sp400",
+      "month": "2026-12",
+      "key": "NWE",
+      "split": "lockbox",
+      "as_it_was": [
+        [
+          "0001993004",
+          null
+        ]
+      ],
+      "as_it_is": [
+        [
+          "0001993004",
+          null
+        ],
+        [
+          "0000073088",
+          "2023-10-01"
+        ]
+      ]
+    }
+  ]
+}

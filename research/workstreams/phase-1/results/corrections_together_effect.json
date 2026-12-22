@@ -1,0 +1,525 @@
+{
+  "run": {
+    "repo_commit": "0f2f30f646ea2200f3ca1405edda4fcec20a9649",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rows_dropped_by_the_lock": {
+    "sp500": 0,
+    "sp400": 584
+  },
+  "corrections": [
+    "corrected company numbers, with the filings carried on where ruled",
+    "fixed split scaling",
+    "the split-list fix (share-count scaling) on Phase 0's own lists"
+  ],
+  "names_looked_at": {
+    "APA": [
+      "filings carried on"
+    ],
+    "APD": [
+      "split lists"
+    ],
+    "APTV": [
+      "split lists"
+    ],
+    "ASH": [
+      "filings carried on"
+    ],
+    "AZPN": [
+      "company numbers"
+    ],
+    "BG": [
+      "company numbers",
+      "filings carried on"
+    ],
+    "BLK": [
+      "company numbers"
+    ],
+    "CAG": [
+      "split lists"
+    ],
+    "CIVI": [
+      "split lists"
+    ],
+    "CNX": [
+      "split lists"
+    ],
+    "COO": [
+      "split timing"
+    ],
+    "CPRT": [
+      "split timing"
+    ],
+    "CTAS": [
+      "split timing"
+    ],
+    "CUZ": [
+      "split lists"
+    ],
+    "DD": [
+      "split lists"
+    ],
+    "DELL": [
+      "split lists"
+    ],
+    "DHR": [
+      "split lists"
+    ],
+    "DINO": [
+      "company numbers"
+    ],
+    "DOC": [
+      "split lists"
+    ],
+    "DOV": [
+      "split lists"
+    ],
+    "DXC": [
+      "split lists"
+    ],
+    "EBS": [
+      "split lists"
+    ],
+    "ENOV": [
+      "split timing"
+    ],
+    "EQT": [
+      "split lists"
+    ],
+    "EW": [
+      "split lists"
+    ],
+    "FLG": [
+      "split timing"
+    ],
+    "FMC": [
+      "split lists"
+    ],
+    "FNF": [
+      "split lists"
+    ],
+    "FTV": [
+      "split lists"
+    ],
+    "GOOGL": [
+      "split timing"
+    ],
+    "GPN": [
+      "split lists"
+    ],
+    "HLT": [
+      "split lists"
+    ],
+    "HON": [
+      "split lists"
+    ],
+    "HPE": [
+      "split lists"
+    ],
+    "HSIC": [
+      "split lists"
+    ],
+    "IR": [
+      "split lists"
+    ],
+    "ISRG": [
+      "split timing"
+    ],
+    "JCI": [
+      "split lists"
+    ],
+    "LIN": [
+      "filings carried on"
+    ],
+    "LRCX": [
+      "split timing"
+    ],
+    "MCHP": [
+      "split timing"
+    ],
+    "MET": [
+      "split lists"
+    ],
+    "MLI": [
+      "split timing"
+    ],
+    "NEOG": [
+      "split timing"
+    ],
+    "PNFP": [
+      "company numbers",
+      "filings carried on"
+    ],
+    "PRG": [
+      "filings carried on"
+    ],
+    "QDEL": [
+      "company numbers",
+      "filings carried on"
+    ],
+    "RCM": [
+      "company numbers"
+    ],
+    "RLI": [
+      "split timing"
+    ],
+    "ROST": [
+      "split lists"
+    ],
+    "RTX": [
+      "split lists"
+    ],
+    "SIRI": [
+      "split lists"
+    ],
+    "SKYD": [
+      "company numbers"
+    ],
+    "SLG": [
+      "split timing"
+    ],
+    "SLGN": [
+      "split lists"
+    ],
+    "SRC": [
+      "split lists"
+    ],
+    "STE": [
+      "filings carried on"
+    ],
+    "SW": [
+      "split lists"
+    ],
+    "SWX": [
+      "filings carried on"
+    ],
+    "TGNA": [
+      "split lists"
+    ],
+    "TKO": [
+      "company numbers"
+    ],
+    "TRN": [
+      "split lists"
+    ],
+    "TT": [
+      "split lists"
+    ],
+    "VFC": [
+      "split lists"
+    ],
+    "VNO": [
+      "split lists"
+    ],
+    "VNOM": [
+      "company numbers"
+    ],
+    "WRB": [
+      "split timing"
+    ],
+    "WRK": [
+      "filings carried on",
+      "split lists"
+    ],
+    "XOM": [
+      "company numbers",
+      "filings carried on"
+    ],
+    "XRX": [
+      "filings carried on",
+      "split lists"
+    ]
+  },
+  "rows_scored": 3495,
+  "the_check_values_that_differ_from_the_saved_panel": 0,
+  "rows_that_change": 524,
+  "rows_that_change_by_name": [
+    [
+      "XOM",
+      60
+    ],
+    [
+      "APA",
+      60
+    ],
+    [
+      "BG",
+      60
+    ],
+    [
+      "PNFP",
+      59
+    ],
+    [
+      "VNOM",
+      51
+    ],
+    [
+      "SKYD",
+      44
+    ],
+    [
+      "BLK",
+      38
+    ],
+    [
+      "QDEL",
+      35
+    ],
+    [
+      "TKO",
+      27
+    ],
+    [
+      "RCM",
+      12
+    ],
+    [
+      "AZPN",
+      9
+    ],
+    [
+      "DINO",
+      9
+    ],
+    [
+      "PRG",
+      8
+    ],
+    [
+      "XRX",
+      6
+    ],
+    [
+      "CPRT",
+      5
+    ],
+    [
+      "MLI",
+      4
+    ],
+    [
+      "DELL",
+      4
+    ],
+    [
+      "ISRG",
+      4
+    ],
+    [
+      "WRB",
+      3
+    ],
+    [
+      "MCHP",
+      3
+    ],
+    [
+      "CTAS",
+      3
+    ],
+    [
+      "ENOV",
+      3
+    ],
+    [
+      "GOOGL",
+      3
+    ],
+    [
+      "FLG",
+      3
+    ],
+    [
+      "LRCX",
+      3
+    ],
+    [
+      "SLG",
+      3
+    ],
+    [
+      "RLI",
+      2
+    ],
+    [
+      "COO",
+      2
+    ],
+    [
+      "NEOG",
+      1
+    ]
+  ],
+  "indexes": {
+    "sp500": {
+      "phase0_reported_baseline_composite": {
+        "mean": 0.0274,
+        "t": 1.8
+      },
+      "months": "all of Phase 0's",
+      "rows_changed": {
+        "rows": 318,
+        "members_rows": 270,
+        "composite_changed": 318,
+        "gained_valuation": 162,
+        "gained_growth": 210,
+        "gained_profitability": 207
+      },
+      "saved_panel": {
+        "name_dates": 29914,
+        "composite": {
+          "mean_ic": 0.0274,
+          "t": 1.8,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.0218,
+          "t": 1.17,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": 0.0077,
+          "t": 0.48,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": -0.0023,
+          "t": -0.2,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0262,
+          "t": 0.94,
+          "months": 60,
+          "t_bar": 2.0
+        }
+      },
+      "with_every_correction": {
+        "name_dates": 29914,
+        "composite": {
+          "mean_ic": 0.0268,
+          "t": 1.78,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.0215,
+          "t": 1.15,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": 0.007,
+          "t": 0.44,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": -0.0022,
+          "t": -0.2,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0262,
+          "t": 0.94,
+          "months": 60,
+          "t_bar": 2.0
+        }
+      }
+    },
+    "sp400": {
+      "phase0_reported_baseline_composite": {
+        "mean": 0.0226,
+        "t": 1.66
+      },
+      "months": "entered from 1 September 2021 (one month fewer than Phase 0's)",
+      "rows_changed": {
+        "rows": 232,
+        "members_rows": 191,
+        "composite_changed": 225,
+        "gained_valuation": 97,
+        "gained_growth": 189,
+        "gained_profitability": 177
+      },
+      "saved_panel": {
+        "name_dates": 23337,
+        "composite": {
+          "mean_ic": 0.02,
+          "t": 1.47,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.023,
+          "t": 1.35,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": -0.0004,
+          "t": -0.03,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": 0.0071,
+          "t": 0.64,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0121,
+          "t": 0.52,
+          "months": 59,
+          "t_bar": 2.0
+        }
+      },
+      "with_every_correction": {
+        "name_dates": 23337,
+        "composite": {
+          "mean_ic": 0.0207,
+          "t": 1.53,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.0229,
+          "t": 1.35,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": 0.0001,
+          "t": 0.01,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": 0.0074,
+          "t": 0.67,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0121,
+          "t": 0.52,
+          "months": 59,
+          "t_bar": 2.0
+        }
+      }
+    }
+  },
+  "the_saved_sp500_panel_reproduces_phase0": true
+}

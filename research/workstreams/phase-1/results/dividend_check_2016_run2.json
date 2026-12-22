@@ -1,0 +1,1862 @@
+{
+  "run": {
+    "repo_commit": "c6dc049afd63762e7975e1d4f845e4eac0075989",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": {
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020
+    ],
+    "per_index_year": 12,
+    "tag": "CommonStockDividendsPerShareDeclared",
+    "min_step": 0.025,
+    "too_small": 0.05,
+    "within": 0.02,
+    "within_share": 0.05,
+    "days_after": 100
+  },
+  "totals": {
+    "name_years": 120,
+    "judged": 66,
+    "filed_dividends_judged": 213,
+    "matched": 212,
+    "missing": 1,
+    "too_small_to_judge": 3,
+    "not_judged": {
+      "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year": 53,
+      "fewer than 60 bars in the stretch": 1
+    }
+  },
+  "passes": false,
+  "missing": [
+    {
+      "key": "CBRL",
+      "index": "sp400",
+      "year": 2017,
+      "cik": [
+        "0001067294"
+      ],
+      "quarter": [
+        "2017-04-29",
+        "2017-07-28"
+      ],
+      "filed": 4.7,
+      "how": "the year less its three filed quarters",
+      "steps_in_its_window": [
+        [
+          "2017-07-12",
+          1.2058
+        ],
+        [
+          "2017-10-12",
+          1.2001
+        ]
+      ]
+    }
+  ],
+  "not_judged_for_want_of_a_filed_fact_but_the_series_shows_steps": [
+    {
+      "key": "COP",
+      "index": "sp500",
+      "year": 2016,
+      "steps_in_the_year": 4,
+      "largest": 0.2538
+    },
+    {
+      "key": "PLD",
+      "index": "sp500",
+      "year": 2016,
+      "steps_in_the_year": 4,
+      "largest": 0.4269
+    },
+    {
+      "key": "COO",
+      "index": "sp500",
+      "year": 2017,
+      "steps_in_the_year": 7,
+      "largest": 0.0386
+    },
+    {
+      "key": "LLY",
+      "index": "sp500",
+      "year": 2017,
+      "steps_in_the_year": 4,
+      "largest": 0.5236
+    },
+    {
+      "key": "MTB",
+      "index": "sp500",
+      "year": 2017,
+      "steps_in_the_year": 4,
+      "largest": 0.7563
+    },
+    {
+      "key": "SHW",
+      "index": "sp500",
+      "year": 2017,
+      "steps_in_the_year": 5,
+      "largest": 0.8665
+    },
+    {
+      "key": "BF-B",
+      "index": "sp500",
+      "year": 2019,
+      "steps_in_the_year": 4,
+      "largest": 0.1735
+    },
+    {
+      "key": "KSS",
+      "index": "sp500",
+      "year": 2019,
+      "steps_in_the_year": 4,
+      "largest": 0.6717
+    },
+    {
+      "key": "MOS",
+      "index": "sp500",
+      "year": 2019,
+      "steps_in_the_year": 4,
+      "largest": 0.0514
+    },
+    {
+      "key": "PBCT",
+      "index": "sp500",
+      "year": 2019,
+      "steps_in_the_year": 4,
+      "largest": 0.1786
+    },
+    {
+      "key": "TRIP",
+      "index": "sp500",
+      "year": 2019,
+      "steps_in_the_year": 1,
+      "largest": 3.5
+    },
+    {
+      "key": "WELL",
+      "index": "sp500",
+      "year": 2019,
+      "steps_in_the_year": 4,
+      "largest": 0.8733
+    },
+    {
+      "key": "BF-B",
+      "index": "sp500",
+      "year": 2020,
+      "steps_in_the_year": 4,
+      "largest": 0.1785
+    },
+    {
+      "key": "WHR",
+      "index": "sp500",
+      "year": 2020,
+      "steps_in_the_year": 4,
+      "largest": 1.2487
+    },
+    {
+      "key": "MAA",
+      "index": "sp400",
+      "year": 2016,
+      "steps_in_the_year": 4,
+      "largest": 0.8253
+    },
+    {
+      "key": "SPN",
+      "index": "sp400",
+      "year": 2016,
+      "steps_in_the_year": 1,
+      "largest": 0.0798
+    },
+    {
+      "key": "OGS",
+      "index": "sp400",
+      "year": 2017,
+      "steps_in_the_year": 4,
+      "largest": 0.4254
+    },
+    {
+      "key": "ENS",
+      "index": "sp400",
+      "year": 2018,
+      "steps_in_the_year": 4,
+      "largest": 0.1813
+    },
+    {
+      "key": "ORI",
+      "index": "sp400",
+      "year": 2019,
+      "steps_in_the_year": 4,
+      "largest": 1.1982
+    },
+    {
+      "key": "CBT",
+      "index": "sp400",
+      "year": 2020,
+      "steps_in_the_year": 4,
+      "largest": 0.3531
+    },
+    {
+      "key": "CSL",
+      "index": "sp400",
+      "year": 2020,
+      "steps_in_the_year": 4,
+      "largest": 0.5322
+    },
+    {
+      "key": "WLY",
+      "index": "sp400",
+      "year": 2020,
+      "steps_in_the_year": 4,
+      "largest": 0.346
+    }
+  ],
+  "rows": [
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "AIG",
+      "members": 504,
+      "ciks": [
+        "0000005272"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0061
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "BIIB",
+      "members": 504,
+      "ciks": [
+        "0000875045"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "COP",
+      "members": 504,
+      "ciks": [
+        "0001163165"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "EBAY",
+      "members": 504,
+      "ciks": [
+        "0001065088"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "GAS",
+      "members": 504,
+      "ciks": [
+        "0001004155"
+      ],
+      "filed_quarters": 1,
+      "steps_in_the_year": 2,
+      "matched": 1,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.005
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "IFF",
+      "members": 504,
+      "ciks": [
+        "0000051253"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0025
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "LOW",
+      "members": 504,
+      "ciks": [
+        "0000060667"
+      ],
+      "filed_quarters": 3,
+      "steps_in_the_year": 4,
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0049
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "NDAQ",
+      "members": 504,
+      "ciks": [
+        "0001120193"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 5,
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0256
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "PLD",
+      "members": 504,
+      "ciks": [
+        "0001045609"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "SJM",
+      "members": 504,
+      "ciks": [
+        "0000091419"
+      ],
+      "filed_quarters": 3,
+      "steps_in_the_year": 4,
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0039
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "TSCO",
+      "members": 504,
+      "ciks": [
+        "0000916365"
+      ],
+      "filed_quarters": 3,
+      "steps_in_the_year": 8,
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0104
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "WM",
+      "members": 504,
+      "ciks": [
+        "0000823768"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0038
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "AJG",
+      "members": 505,
+      "ciks": [
+        "0000354190"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0079
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "BFH",
+      "members": 505,
+      "ciks": [
+        "0001101215"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0079
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "COO",
+      "members": 505,
+      "ciks": [
+        "0000711404"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 7,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "EA",
+      "members": 505,
+      "ciks": [
+        "0000712515"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "FSLR",
+      "members": 505,
+      "ciks": [
+        "0001274494"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "HUM",
+      "members": 505,
+      "ciks": [
+        "0000049071"
+      ],
+      "filed_quarters": 3,
+      "steps_in_the_year": 5,
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0015
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "LLY",
+      "members": 505,
+      "ciks": [
+        "0000059478"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "MTB",
+      "members": 505,
+      "ciks": [
+        "0000036270"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "PGR",
+      "members": 505,
+      "ciks": [
+        "0000080661"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 1,
+      "matched": 1,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0025
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "SHW",
+      "members": 505,
+      "ciks": [
+        "0000089800"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 5,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "TSCO",
+      "members": 505,
+      "ciks": [
+        "0000916365"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 9,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0206
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "WM",
+      "members": 505,
+      "ciks": [
+        "0000823768"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0032
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "AJG",
+      "members": 505,
+      "ciks": [
+        "0000354190"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0036
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "BDX",
+      "members": 505,
+      "ciks": [
+        "0000010795"
+      ],
+      "filed_quarters": 3,
+      "steps_in_the_year": 4,
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.004
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "CMI",
+      "members": 505,
+      "ciks": [
+        "0000026172"
+      ],
+      "filed_quarters": 3,
+      "steps_in_the_year": 4,
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0045
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "DRI",
+      "members": 505,
+      "ciks": [
+        "0000940944"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0048
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "FITB",
+      "members": 505,
+      "ciks": [
+        "0000035527"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0055
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "HRB",
+      "members": 505,
+      "ciks": [
+        "0000012659"
+      ],
+      "filed_quarters": 2,
+      "steps_in_the_year": 4,
+      "matched": 2,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0056
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "KSU",
+      "members": 505,
+      "ciks": [
+        "0000054480"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0052
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "MPC",
+      "members": 505,
+      "ciks": [
+        "0001510295"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0028
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "PDCO",
+      "members": 505,
+      "ciks": [
+        "0000891024"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.004
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "RTX",
+      "members": 505,
+      "ciks": [
+        "0000101829"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.005
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "TRIP",
+      "members": 505,
+      "ciks": [
+        "0001526520"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "WHR",
+      "members": 505,
+      "ciks": [
+        "0000106640"
+      ],
+      "filed_quarters": 3,
+      "steps_in_the_year": 4,
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0077
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "AJG",
+      "members": 505,
+      "ciks": [
+        "0000354190"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0019
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "BF-B",
+      "members": 505,
+      "ciks": [
+        "0000014693"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "CNC",
+      "members": 505,
+      "ciks": [
+        "0001071739"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "DUK",
+      "members": 505,
+      "ciks": [
+        "0001326160"
+      ],
+      "filed_quarters": 1,
+      "steps_in_the_year": 4,
+      "matched": 1,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0009
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "FLR",
+      "members": 505,
+      "ciks": [
+        "0001124198"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0046
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "HSIC",
+      "members": 505,
+      "ciks": [
+        "0001000228"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "KSS",
+      "members": 505,
+      "ciks": [
+        "0000885639"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "MOS",
+      "members": 505,
+      "ciks": [
+        "0001285785"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "PBCT",
+      "members": 505,
+      "ciks": [
+        "0001378946"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "RSG",
+      "members": 505,
+      "ciks": [
+        "0001060391"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0045
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "TRIP",
+      "members": 505,
+      "ciks": [
+        "0001526520"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 1,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "WELL",
+      "members": 505,
+      "ciks": [
+        "0000766704"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "AJG",
+      "members": 505,
+      "ciks": [
+        "0000354190"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0044
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "BF-B",
+      "members": 505,
+      "ciks": [
+        "0000014693"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "CNP",
+      "members": 505,
+      "ciks": [
+        "0001130310"
+      ],
+      "filed_quarters": 3,
+      "steps_in_the_year": 4,
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0059
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "DRI",
+      "members": 505,
+      "ciks": [
+        "0000940944"
+      ],
+      "filed_quarters": 3,
+      "steps_in_the_year": 2,
+      "matched": 2,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0054
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "FLS",
+      "members": 505,
+      "ciks": [
+        "0000030625"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0014
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "HRL",
+      "members": 505,
+      "ciks": [
+        "0000048465"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0015
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "KR",
+      "members": 505,
+      "ciks": [
+        "0000056873"
+      ],
+      "filed_quarters": 3,
+      "steps_in_the_year": 4,
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0052
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "MNST",
+      "members": 505,
+      "ciks": [
+        "0000865752"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "ORLY",
+      "members": 505,
+      "ciks": [
+        "0000898173"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "ROST",
+      "members": 505,
+      "ciks": [
+        "0000745732"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 1,
+      "matched": 2,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0014
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "TROW",
+      "members": 505,
+      "ciks": [
+        "0001113169"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0055
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "WHR",
+      "members": 505,
+      "ciks": [
+        "0000106640"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "ANF",
+      "members": 400,
+      "ciks": [
+        "0001018840"
+      ],
+      "filed_quarters": 3,
+      "steps_in_the_year": 4,
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0007
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "CAB",
+      "members": 400,
+      "ciks": [
+        "0001267130"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "CRC",
+      "members": 400,
+      "ciks": [
+        "0001609253"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "EAT",
+      "members": 400,
+      "ciks": [
+        "0000703351"
+      ],
+      "filed_quarters": 3,
+      "steps_in_the_year": 4,
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0013
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "GNTX",
+      "members": 400,
+      "ciks": [
+        "0000355811"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0067
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "JAH",
+      "members": 400,
+      "ciks": [
+        "0000895655"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "MAA",
+      "members": 400,
+      "ciks": [
+        "0000912595"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "ODP",
+      "members": 400,
+      "ciks": [
+        "0000800240"
+      ],
+      "filed_quarters": 1,
+      "steps_in_the_year": 2,
+      "matched": 0,
+      "missing": 0,
+      "too_small_to_judge": 1,
+      "largest_distance": 0.0
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "RGA",
+      "members": 400,
+      "ciks": [
+        "0000898174"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0044
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "SPN",
+      "members": 400,
+      "ciks": [
+        "0000886835"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 1,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "TW",
+      "members": 400,
+      "ciks": [
+        "0001470215"
+      ],
+      "filed_quarters": 0,
+      "not_judged": "fewer than 60 bars in the stretch"
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "WOOF",
+      "members": 400,
+      "ciks": [
+        "0000817366"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "ARRS",
+      "members": 400,
+      "ciks": [
+        "0001645494"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "CBRL",
+      "members": 400,
+      "ciks": [
+        "0001067294"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 3,
+      "missing": 1,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0089
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "CUZ",
+      "members": 400,
+      "ciks": [
+        "0000025232"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 5,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0007
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "ENH",
+      "members": 400,
+      "ciks": [
+        "0001179755"
+      ],
+      "filed_quarters": 1,
+      "steps_in_the_year": 1,
+      "matched": 1,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0002
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "GXP",
+      "members": 400,
+      "ciks": [
+        "0001143068"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0024
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "JOY",
+      "members": 400,
+      "ciks": [
+        "0000801898"
+      ],
+      "filed_quarters": 1,
+      "steps_in_the_year": 0,
+      "matched": 0,
+      "missing": 0,
+      "too_small_to_judge": 1,
+      "largest_distance": 0.0
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "MDRX",
+      "members": 400,
+      "ciks": [
+        "0001124804"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "OGS",
+      "members": 400,
+      "ciks": [
+        "0001587732"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "RGA",
+      "members": 400,
+      "ciks": [
+        "0000898174"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0056
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "SPN",
+      "members": 400,
+      "ciks": [
+        "0000886835"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "UE",
+      "members": 400,
+      "ciks": [
+        "0001611547"
+      ],
+      "filed_quarters": 2,
+      "steps_in_the_year": 4,
+      "matched": 2,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0031
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "WOOF",
+      "members": 400,
+      "ciks": [
+        "0000817366"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "ASH",
+      "members": 400,
+      "ciks": [
+        "0001674862"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0068
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "CBT",
+      "members": 400,
+      "ciks": [
+        "0000016040"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0058
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "CVLT",
+      "members": 400,
+      "ciks": [
+        "0001169561"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "ENS",
+      "members": 400,
+      "ciks": [
+        "0001289308"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "HELE",
+      "members": 400,
+      "ciks": [
+        "0000916789"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "KLXI",
+      "members": 400,
+      "ciks": [
+        "0001617898"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "MIK",
+      "members": 400,
+      "ciks": [
+        "0001593936"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "OGE",
+      "members": 400,
+      "ciks": [
+        "0001021635"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0079
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "RGLD",
+      "members": 400,
+      "ciks": [
+        "0000085535"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0138
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "STE",
+      "members": 400,
+      "ciks": [
+        "0001757898"
+      ],
+      "filed_quarters": 3,
+      "steps_in_the_year": 4,
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0058
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "TXCP",
+      "members": 400,
+      "ciks": [
+        "0001077428"
+      ],
+      "filed_quarters": 1,
+      "steps_in_the_year": 0,
+      "matched": 0,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "WOLF",
+      "members": 400,
+      "ciks": [
+        "0000895419"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "ASGN",
+      "members": 400,
+      "ciks": [
+        "0000890564"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "CC",
+      "members": 400,
+      "ciks": [
+        "0001627223"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0051
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "CW",
+      "members": 400,
+      "ciks": [
+        "0000026324"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0042
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "EWBC",
+      "members": 400,
+      "ciks": [
+        "0001069157"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0038
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "HQY",
+      "members": 400,
+      "ciks": [
+        "0001428336"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "LECO",
+      "members": 400,
+      "ciks": [
+        "0000059527"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0045
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "MPWR",
+      "members": 400,
+      "ciks": [
+        "0001280452"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0026
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "ORI",
+      "members": 400,
+      "ciks": [
+        "0000074260"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "RNR",
+      "members": 400,
+      "ciks": [
+        "0000913144"
+      ],
+      "filed_quarters": 3,
+      "steps_in_the_year": 4,
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0066
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "STLD",
+      "members": 400,
+      "ciks": [
+        "0001022671"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0034
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "TXCP",
+      "members": 400,
+      "ciks": [
+        "0001077428"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "WOLF",
+      "members": 400,
+      "ciks": [
+        "0000895419"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "ARWR",
+      "members": 400,
+      "ciks": [
+        "0000879407"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "CBT",
+      "members": 400,
+      "ciks": [
+        "0000016040"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "CSL",
+      "members": 400,
+      "ciks": [
+        "0000790051"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "EQT",
+      "members": 400,
+      "ciks": [
+        "0000033213"
+      ],
+      "filed_quarters": 1,
+      "steps_in_the_year": 1,
+      "matched": 0,
+      "missing": 0,
+      "too_small_to_judge": 1,
+      "largest_distance": 0.0
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "GNW",
+      "members": 400,
+      "ciks": [
+        "0001276520"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "KBH",
+      "members": 400,
+      "ciks": [
+        "0000795266"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0041
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "MKSI",
+      "members": 400,
+      "ciks": [
+        "0001049502"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0043
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "OHI",
+      "members": 400,
+      "ciks": [
+        "0000888491"
+      ],
+      "filed_quarters": 4,
+      "steps_in_the_year": 4,
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "largest_distance": 0.0085
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "REZI",
+      "members": 400,
+      "ciks": [
+        "0001740332"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "SMTC",
+      "members": 400,
+      "ciks": [
+        "0000088941"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "TREX",
+      "members": 400,
+      "ciks": [
+        "0001069878"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "WLY",
+      "members": 400,
+      "ciks": [
+        "0000107140"
+      ],
+      "filed_quarters": 0,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no CommonStockDividendsPerShareDeclared for a quarter ending that year"
+    }
+  ]
+}

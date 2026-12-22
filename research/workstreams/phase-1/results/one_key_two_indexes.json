@@ -1,0 +1,291 @@
+{
+  "run": {
+    "repo_commit": "da7092acaccb57fdfca9eeb77799a5b9d7fd0ee4",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "a count from the membership tables and what saved files say beside it; nothing is ruled, nothing is fixed; no price, no return, no score",
+  "key_months_in_both_indexes": 100,
+  "keys": [
+    "COR",
+    "DOC",
+    "OKTA",
+    "XEC"
+  ],
+  "each": [
+    {
+      "key": "COR",
+      "months_in_both": 52,
+      "first": "2017-09",
+      "last": "2021-12",
+      "the_labs_number_for_the_key_today": "0001140859",
+      "its_name_in_secs_current_file": "Cencora, Inc.",
+      "secs_dated_lists_over_the_months_in_both": {
+        "from": "2021-01-04",
+        "to": "2021-12-01",
+        "copies_looked_at": 11,
+        "numbers_under_the_ticker": {
+          "0001490892": {
+            "copies": 11,
+            "name_on_the_list": "CoreSite Realty Corp"
+          }
+        }
+      },
+      "by_index": {
+        "sp500": {
+          "member_months": 132,
+          "first": "2016-01",
+          "last": "2026-12",
+          "in_the_window_of_ws00_h2016": 68,
+          "discovery": 70,
+          "validation": 31,
+          "lockbox": 31,
+          "the_change_log": [],
+          "logged_names_agree_with_the_labs_company": {},
+          "rows_in_phase_0s_monthly_panel": 60
+        },
+        "sp400": {
+          "member_months": 52,
+          "first": "2017-09",
+          "last": "2021-12",
+          "in_the_window_of_ws00_h2016": 46,
+          "discovery": 50,
+          "validation": 2,
+          "lockbox": 0,
+          "the_change_log": [
+            {
+              "date": "2017-08-10",
+              "side": "added",
+              "logged_ticker": "COR",
+              "logged_name": "CoreSite Realty",
+              "reason": "NeuStar was acquired by a private investment group led by Golden Gate Capital."
+            },
+            {
+              "date": "2021-12-28",
+              "side": "removed",
+              "logged_ticker": "COR",
+              "logged_name": "CoreSite",
+              "reason": "S&P 500/100 constituent American Tower acquired CoreSite Realty."
+            }
+          ],
+          "logged_names_agree_with_the_labs_company": {
+            "CoreSite Realty": false,
+            "CoreSite": false
+          },
+          "rows_in_phase_0s_monthly_panel": 5
+        }
+      }
+    },
+    {
+      "key": "DOC",
+      "months_in_both": 46,
+      "first": "2020-06",
+      "last": "2024-03",
+      "the_labs_number_for_the_key_today": "0000765880",
+      "its_name_in_secs_current_file": "HEALTHPEAK PROPERTIES, INC.",
+      "secs_dated_lists_over_the_months_in_both": {
+        "from": "2021-01-04",
+        "to": "2024-03-01",
+        "copies_looked_at": 36,
+        "numbers_under_the_ticker": {
+          "0001574540": {
+            "copies": 36,
+            "name_on_the_list": "Physicians Realty Trust"
+          }
+        }
+      },
+      "by_index": {
+        "sp500": {
+          "member_months": 132,
+          "first": "2016-01",
+          "last": "2026-12",
+          "in_the_window_of_ws00_h2016": 68,
+          "discovery": 70,
+          "validation": 31,
+          "lockbox": 31,
+          "the_change_log": [],
+          "logged_names_agree_with_the_labs_company": {},
+          "rows_in_phase_0s_monthly_panel": 60
+        },
+        "sp400": {
+          "member_months": 46,
+          "first": "2020-06",
+          "last": "2024-03",
+          "in_the_window_of_ws00_h2016": 13,
+          "discovery": 17,
+          "validation": 29,
+          "lockbox": 0,
+          "the_change_log": [
+            {
+              "date": "2020-05-18",
+              "side": "added",
+              "logged_ticker": "DOC",
+              "logged_name": "Physicians Realty Trust",
+              "reason": "Physicians Realty Trust replaced West Pharmaceutical Services."
+            },
+            {
+              "date": "2024-03-01",
+              "side": "removed",
+              "logged_ticker": "DOC",
+              "logged_name": "Physicians Realty Trust",
+              "reason": "S&P 500 constituent Healthpeak Properties acquired Physicians Realty Trust."
+            }
+          ],
+          "logged_names_agree_with_the_labs_company": {
+            "Physicians Realty Trust": false
+          },
+          "rows_in_phase_0s_monthly_panel": 32
+        }
+      }
+    },
+    {
+      "key": "OKTA",
+      "months_in_both": 1,
+      "first": "2026-11",
+      "last": "2026-11",
+      "the_labs_number_for_the_key_today": "0001660134",
+      "its_name_in_secs_current_file": "Okta, Inc.",
+      "secs_dated_lists_over_the_months_in_both": {
+        "from": "2026-11-02",
+        "to": "2026-11-02",
+        "copies_looked_at": 0,
+        "numbers_under_the_ticker": {}
+      },
+      "by_index": {
+        "sp500": {
+          "member_months": 2,
+          "first": "2026-11",
+          "last": "2026-12",
+          "in_the_window_of_ws00_h2016": 0,
+          "discovery": 0,
+          "validation": 0,
+          "lockbox": 2,
+          "the_change_log": [
+            {
+              "date": "2026-10-30",
+              "side": "added",
+              "logged_ticker": "OKTA",
+              "logged_name": "Okta, Inc.",
+              "reason": "S&P 500 constituent Kimberly-Clark acquired Kenvue."
+            }
+          ],
+          "logged_names_agree_with_the_labs_company": {
+            "Okta, Inc.": true
+          },
+          "rows_in_phase_0s_monthly_panel": 60
+        },
+        "sp400": {
+          "member_months": 18,
+          "first": "2025-06",
+          "last": "2026-11",
+          "in_the_window_of_ws00_h2016": 0,
+          "discovery": 0,
+          "validation": 0,
+          "lockbox": 18,
+          "the_change_log": [
+            {
+              "date": "2025-05-01",
+              "side": "added",
+              "logged_ticker": "OKTA",
+              "logged_name": "Okta, Inc.",
+              "reason": "S&P 500 constituent Amcor plc acquired Berry Global Group."
+            },
+            {
+              "date": "2026-11-04",
+              "side": "removed",
+              "logged_ticker": "OKTA",
+              "logged_name": "Okta, Inc.",
+              "reason": "Market capitalization change."
+            }
+          ],
+          "logged_names_agree_with_the_labs_company": {
+            "Okta, Inc.": true
+          },
+          "rows_in_phase_0s_monthly_panel": 14
+        }
+      }
+    },
+    {
+      "key": "XEC",
+      "months_in_both": 1,
+      "first": "2020-03",
+      "last": "2020-03",
+      "the_labs_number_for_the_key_today": null,
+      "its_name_in_secs_current_file": null,
+      "secs_dated_lists_over_the_months_in_both": null,
+      "by_index": {
+        "sp500": {
+          "member_months": 51,
+          "first": "2016-01",
+          "last": "2020-03",
+          "in_the_window_of_ws00_h2016": 51,
+          "discovery": 51,
+          "validation": 0,
+          "lockbox": 0,
+          "the_change_log": [
+            {
+              "date": "2014-06-20",
+              "side": "added",
+              "logged_ticker": "XEC",
+              "logged_name": "Cimarex Energy",
+              "reason": "Market capitalization changes."
+            },
+            {
+              "date": "2020-03-03",
+              "side": "removed",
+              "logged_ticker": "XEC",
+              "logged_name": "Cimarex Energy",
+              "reason": "Gardner Denver acquired Ingersoll Rand's industrial businesses then changed its name to the \"new\" Ingersoll Rand Inc."
+            }
+          ],
+          "logged_names_agree_with_the_labs_company": {
+            "Cimarex Energy": false
+          },
+          "rows_in_phase_0s_monthly_panel": 0
+        },
+        "sp400": {
+          "member_months": 20,
+          "first": "2020-03",
+          "last": "2021-10",
+          "in_the_window_of_ws00_h2016": 16,
+          "discovery": 20,
+          "validation": 0,
+          "lockbox": 0,
+          "the_change_log": [
+            {
+              "date": "2014-06-20",
+              "side": "removed",
+              "logged_ticker": "XEC",
+              "logged_name": "Cimarex Energy",
+              "reason": "Market capitalization change."
+            },
+            {
+              "date": "2020-02-27",
+              "side": "added",
+              "logged_ticker": "XEC",
+              "logged_name": "Cimarex Energy",
+              "reason": "Market capitalization change."
+            },
+            {
+              "date": "2021-10-05",
+              "side": "removed",
+              "logged_ticker": "XEC",
+              "logged_name": "Cimarex Energy",
+              "reason": "S&P 500 constituent Cabot Oil & Gas acquired Cimarex Energy."
+            }
+          ],
+          "logged_names_agree_with_the_labs_company": {
+            "Cimarex Energy": false
+          },
+          "rows_in_phase_0s_monthly_panel": 3
+        }
+      }
+    }
+  ]
+}

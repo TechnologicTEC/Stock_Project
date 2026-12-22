@@ -1,0 +1,7220 @@
+{
+  "run": {
+    "repo_commit": "d812b6d7df850b975437517a0756771ed0b8a547",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "an extension beside the registered dividend check; nothing is corrected",
+  "part_a_the_name_years_the_registered_check_could_not_judge": {
+    "name_years": 54,
+    "judged": 21,
+    "by_route": {
+      "paid, by quarter": 12,
+      "declared, a year": 5,
+      "paid, a year": 4
+    },
+    "filed_dividends_or_years_judged": 52,
+    "found_in_the_series": 49,
+    "missing": 3,
+    "of_the_found_matched_only_by_several_steps_together": 3,
+    "name_years_with_a_missing_one": 3,
+    "too_small_to_judge": 1,
+    "not_judged": {
+      "its filings give no per-share dividend fact for the year under either tag": 32,
+      "fewer than 60 bars in the stretch": 1
+    },
+    "not_judged_but_the_series_shows_steps": 2
+  },
+  "part_a_and_the_registered_check_together_on_the_sample": {
+    "name_years": 120,
+    "judged": 87,
+    "by_route": {
+      "declared, by quarter (the registered rule)": 66,
+      "paid, by quarter": 12,
+      "declared, a year": 5,
+      "paid, a year": 4
+    },
+    "filed_dividends_or_years_judged": 265,
+    "found_in_the_series": 261,
+    "missing": 4,
+    "of_the_found_matched_only_by_several_steps_together": 7,
+    "name_years_with_a_missing_one": 4,
+    "too_small_to_judge": 4,
+    "not_judged": {
+      "its filings give no per-share dividend fact for the year under either tag": 32,
+      "fewer than 60 bars in the stretch": 1
+    },
+    "not_judged_but_the_series_shows_steps": 2
+  },
+  "part_b_every_name": {
+    "name_years": 4524,
+    "judged": 3287,
+    "by_route": {
+      "paid, by quarter": 560,
+      "declared, by quarter (the registered rule)": 2502,
+      "declared, a year": 191,
+      "paid, a year": 34
+    },
+    "filed_dividends_or_years_judged": 10389,
+    "found_in_the_series": 10216,
+    "missing": 173,
+    "of_the_found_matched_only_by_several_steps_together": 373,
+    "name_years_with_a_missing_one": 141,
+    "too_small_to_judge": 257,
+    "not_judged": {
+      "the year straddles a join between two price files": 25,
+      "no price file": 21,
+      "its filings give no per-share dividend fact for the year under either tag": 1137,
+      "its paid-dividend facts for the year reach back before the first bar": 26,
+      "fewer than 60 bars in the stretch": 16,
+      "the year is not all inside the bars ruled to be the company's own": 3,
+      "no SEC company number for the name": 9
+    },
+    "not_judged_but_the_series_shows_steps": 236
+  },
+  "part_b_what_the_flagged_periods_look_like": {
+    "several payments filed as one (a year or half-year declared at once)": 63,
+    "close to a step but outside the tolerance, or timing at the edge of the period": 37,
+    "a step is within the cent rounding a later split magnifies": 26,
+    "no step in its window at all": 21,
+    "the filings give LESS than a step (a split restated, or another figure under the tag)": 20,
+    "the filings give MORE than a step and not a whole number of steps: a dividend may not be in the series": 6
+  },
+  "part_b_by_route": {
+    "declared, a year": {
+      "name_years": 191,
+      "judged": 191,
+      "by_route": {
+        "declared, a year": 191
+      },
+      "filed_dividends_or_years_judged": 167,
+      "found_in_the_series": 157,
+      "missing": 10,
+      "of_the_found_matched_only_by_several_steps_together": 145,
+      "name_years_with_a_missing_one": 10,
+      "too_small_to_judge": 3,
+      "not_judged": {},
+      "not_judged_but_the_series_shows_steps": 0
+    },
+    "declared, by quarter (the registered rule)": {
+      "name_years": 2502,
+      "judged": 2502,
+      "by_route": {
+        "declared, by quarter (the registered rule)": 2502
+      },
+      "filed_dividends_or_years_judged": 8401,
+      "found_in_the_series": 8270,
+      "missing": 131,
+      "of_the_found_matched_only_by_several_steps_together": 187,
+      "name_years_with_a_missing_one": 103,
+      "too_small_to_judge": 175,
+      "not_judged": {},
+      "not_judged_but_the_series_shows_steps": 0
+    },
+    "paid, a year": {
+      "name_years": 34,
+      "judged": 34,
+      "by_route": {
+        "paid, a year": 34
+      },
+      "filed_dividends_or_years_judged": 30,
+      "found_in_the_series": 25,
+      "missing": 5,
+      "of_the_found_matched_only_by_several_steps_together": 18,
+      "name_years_with_a_missing_one": 5,
+      "too_small_to_judge": 2,
+      "not_judged": {},
+      "not_judged_but_the_series_shows_steps": 0
+    },
+    "paid, by quarter": {
+      "name_years": 560,
+      "judged": 560,
+      "by_route": {
+        "paid, by quarter": 560
+      },
+      "filed_dividends_or_years_judged": 1791,
+      "found_in_the_series": 1764,
+      "missing": 27,
+      "of_the_found_matched_only_by_several_steps_together": 23,
+      "name_years_with_a_missing_one": 23,
+      "too_small_to_judge": 77,
+      "not_judged": {},
+      "not_judged_but_the_series_shows_steps": 0
+    }
+  },
+  "missing": [
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "CHD",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 1,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-07-01",
+            "2016-09-30"
+          ],
+          "filed": 0.177,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-05-12",
+              0.3568
+            ],
+            [
+              "2016-08-11",
+              0.3559
+            ]
+          ],
+          "steps_together": 0.7127,
+          "largest_split_factor": 2.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "CMCSA",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-10-01",
+            "2016-12-31"
+          ],
+          "filed": 0.275,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-10-03",
+              0.2543
+            ],
+            [
+              "2016-12-30",
+              0.2664
+            ],
+            [
+              "2017-04-03",
+              0.1587
+            ]
+          ],
+          "steps_together": 0.6794,
+          "largest_split_factor": 2.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "CME",
+      "in_the_sample": false,
+      "route": "declared, a year",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-01-01",
+            "2016-12-31"
+          ],
+          "filed": 4.9,
+          "how": "a year, as filed",
+          "steps_in_its_window": [
+            [
+              "2016-03-08",
+              0.5932
+            ],
+            [
+              "2016-06-08",
+              0.598
+            ],
+            [
+              "2016-09-07",
+              0.5995
+            ],
+            [
+              "2016-12-07",
+              0.599
+            ],
+            [
+              "2016-12-23",
+              3.2474
+            ],
+            [
+              "2017-03-08",
+              0.6655
+            ]
+          ],
+          "steps_together": 6.3027,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "CNX",
+      "in_the_sample": false,
+      "route": "declared, a year",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-01-01",
+            "2016-12-31"
+          ],
+          "filed": 0.145,
+          "how": "a year, as filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "CPGX",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-04-01",
+            "2016-06-30"
+          ],
+          "filed": 0.14,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-04-27",
+              0.1319
+            ]
+          ],
+          "steps_together": 0.1319,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "CTRA",
+      "in_the_sample": false,
+      "route": "declared, a year",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-01-01",
+            "2016-12-31"
+          ],
+          "filed": 0.08,
+          "how": "a year, as filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "DD",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-10-01",
+            "2016-12-31"
+          ],
+          "filed": 0.46,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-11-10",
+              0.3784
+            ],
+            [
+              "2017-02-13",
+              0.3794
+            ]
+          ],
+          "steps_together": 0.7579,
+          "largest_split_factor": 0.16,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "DE",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-05-02",
+            "2016-07-31"
+          ],
+          "filed": 0.6,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-06-28",
+              0.5955
+            ],
+            [
+              "2016-09-28",
+              0.6012
+            ]
+          ],
+          "steps_together": 1.1967,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        },
+        {
+          "period": [
+            "2016-08-01",
+            "2016-10-31"
+          ],
+          "filed": 0.6,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-09-28",
+              0.6012
+            ],
+            [
+              "2016-12-28",
+              0.6034
+            ]
+          ],
+          "steps_together": 1.2046,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "DPS",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-10-01",
+            "2016-12-31"
+          ],
+          "filed": 0.53,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-12-09",
+              0.4793
+            ],
+            [
+              "2016-12-12",
+              0.0256
+            ],
+            [
+              "2017-01-11",
+              0.0375
+            ],
+            [
+              "2017-02-08",
+              0.0332
+            ],
+            [
+              "2017-03-10",
+              0.567
+            ],
+            [
+              "2017-03-30",
+              0.0367
+            ],
+            [
+              "2017-04-06",
+              0.0566
+            ]
+          ],
+          "steps_together": 1.2359,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "F",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-01-01",
+            "2016-03-31"
+          ],
+          "filed": 0.4,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-01-27",
+              0.1506
+            ],
+            [
+              "2016-04-27",
+              0.1487
+            ]
+          ],
+          "steps_together": 0.2993,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "FTI",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-10-01",
+            "2016-12-31"
+          ],
+          "filed": 2.0,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "FTR",
+      "in_the_sample": false,
+      "route": "declared, a year",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-01-01",
+            "2016-12-31"
+          ],
+          "filed": 6.35,
+          "how": "a year, as filed",
+          "steps_in_its_window": [
+            [
+              "2016-03-09",
+              0.1052
+            ],
+            [
+              "2016-06-13",
+              0.1049
+            ],
+            [
+              "2016-09-13",
+              0.1052
+            ],
+            [
+              "2016-12-13",
+              0.1049
+            ],
+            [
+              "2017-03-13",
+              0.1049
+            ]
+          ],
+          "steps_together": 0.5251,
+          "largest_split_factor": 0.07,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "GRMN",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-03-27",
+            "2016-06-25"
+          ],
+          "filed": 2.04,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-06-16",
+              0.511
+            ],
+            [
+              "2016-09-13",
+              0.5119
+            ]
+          ],
+          "steps_together": 1.0229,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "ICE",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-04-01",
+            "2016-06-30"
+          ],
+          "filed": 0.17,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-05-04",
+              0.0341
+            ],
+            [
+              "2016-06-14",
+              0.8311
+            ],
+            [
+              "2016-07-18",
+              0.0331
+            ],
+            [
+              "2016-08-29",
+              0.0299
+            ],
+            [
+              "2016-09-13",
+              0.0305
+            ],
+            [
+              "2016-09-14",
+              0.8274
+            ],
+            [
+              "2016-09-28",
+              0.0295
+            ]
+          ],
+          "steps_together": 1.8157,
+          "largest_split_factor": 5.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        },
+        {
+          "period": [
+            "2016-10-01",
+            "2016-12-31"
+          ],
+          "filed": 0.17,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-10-24",
+              0.0261
+            ],
+            [
+              "2016-12-13",
+              0.1682
+            ],
+            [
+              "2017-03-14",
+              0.2001
+            ]
+          ],
+          "steps_together": 0.3943,
+          "largest_split_factor": 5.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "IRM",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-04-01",
+            "2016-06-30"
+          ],
+          "filed": 0.5174,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-06-02",
+              0.4823
+            ],
+            [
+              "2016-09-08",
+              0.4885
+            ]
+          ],
+          "steps_together": 0.9709,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "LMT",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-03-28",
+            "2016-06-26"
+          ],
+          "filed": 3.3,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-05-27",
+              1.6534
+            ],
+            [
+              "2016-08-30",
+              1.6502
+            ]
+          ],
+          "steps_together": 3.3036,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "MSFT",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-07-02",
+            "2016-09-30"
+          ],
+          "filed": 0.39,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-08-16",
+              0.3626
+            ],
+            [
+              "2016-11-15",
+              0.3925
+            ]
+          ],
+          "steps_together": 0.755,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "PLD",
+      "in_the_sample": true,
+      "route": "declared, a year",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-01-01",
+            "2016-12-31"
+          ],
+          "filed": 0.15,
+          "how": "a year, as filed",
+          "steps_in_its_window": [
+            [
+              "2016-03-16",
+              0.4234
+            ],
+            [
+              "2016-06-09",
+              0.4269
+            ],
+            [
+              "2016-09-15",
+              0.4172
+            ],
+            [
+              "2016-12-15",
+              0.4196
+            ],
+            [
+              "2017-03-13",
+              0.4405
+            ]
+          ],
+          "steps_together": 2.1276,
+          "largest_split_factor": 1.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "SPGI",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-10-01",
+            "2016-12-31"
+          ],
+          "filed": 0.36,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2016-11-23",
+              0.3605
+            ],
+            [
+              "2017-02-22",
+              0.4131
+            ]
+          ],
+          "steps_together": 0.7736,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "SRE",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-10-01",
+            "2016-12-31"
+          ],
+          "filed": 0.75,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2016-12-07",
+              0.3814
+            ],
+            [
+              "2016-12-27",
+              0.7532
+            ],
+            [
+              "2017-03-21",
+              0.8209
+            ]
+          ],
+          "steps_together": 1.9555,
+          "largest_split_factor": 2.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "SYK",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-07-01",
+            "2016-09-30"
+          ],
+          "filed": 1.14,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-09-28",
+              0.3815
+            ],
+            [
+              "2016-12-28",
+              0.4179
+            ]
+          ],
+          "steps_together": 0.7994,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "TJX",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-05-01",
+            "2016-07-30"
+          ],
+          "filed": 0.26,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-05-10",
+              0.2577
+            ],
+            [
+              "2016-08-09",
+              0.2606
+            ]
+          ],
+          "steps_together": 0.5183,
+          "largest_split_factor": 2.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "TYC",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 4,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-01-01",
+            "2016-03-31"
+          ],
+          "filed": 0.29,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-01-20",
+              0.2014
+            ],
+            [
+              "2016-04-20",
+              0.201
+            ]
+          ],
+          "steps_together": 0.4024,
+          "largest_split_factor": 0.96,
+          "looks_like": "the filings give MORE than a step and not a whole number of steps: a dividend may not be in the series"
+        },
+        {
+          "period": [
+            "2016-04-01",
+            "2016-06-30"
+          ],
+          "filed": 0.29,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-04-20",
+              0.201
+            ],
+            [
+              "2016-07-20",
+              0.2078
+            ],
+            [
+              "2016-08-03",
+              0.2348
+            ]
+          ],
+          "steps_together": 0.6436,
+          "largest_split_factor": 0.96,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        },
+        {
+          "period": [
+            "2016-07-01",
+            "2016-09-30"
+          ],
+          "filed": 0.29,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-07-20",
+              0.2078
+            ],
+            [
+              "2016-08-03",
+              0.2348
+            ]
+          ],
+          "steps_together": 0.4426,
+          "largest_split_factor": 0.96,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        },
+        {
+          "period": [
+            "2016-10-01",
+            "2016-12-31"
+          ],
+          "filed": 0.25,
+          "how": "filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "WMT",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-02-01",
+            "2016-04-30"
+          ],
+          "filed": 2.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-03-09",
+              0.4745
+            ],
+            [
+              "2016-05-11",
+              0.4993
+            ]
+          ],
+          "steps_together": 0.9738,
+          "largest_split_factor": 3.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "APH",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-07-01",
+            "2017-09-30"
+          ],
+          "filed": 0.19,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2017-09-05",
+              0.0327
+            ],
+            [
+              "2017-09-15",
+              0.2334
+            ],
+            [
+              "2017-10-19",
+              0.0276
+            ],
+            [
+              "2017-11-07",
+              0.0399
+            ],
+            [
+              "2017-11-24",
+              0.0415
+            ],
+            [
+              "2017-12-14",
+              0.0522
+            ],
+            [
+              "2017-12-15",
+              0.1668
+            ],
+            [
+              "2017-12-18",
+              0.027
+            ],
+            [
+              "2018-01-04",
+              0.0682
+            ]
+          ],
+          "steps_together": 0.6893,
+          "largest_split_factor": 8.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "AVGO",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-10-31",
+            "2017-01-29"
+          ],
+          "filed": 1.02,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-11-08",
+              0.1005
+            ],
+            [
+              "2016-11-29",
+              0.0486
+            ],
+            [
+              "2016-12-08",
+              0.0359
+            ],
+            [
+              "2016-12-13",
+              0.0842
+            ],
+            [
+              "2016-12-14",
+              0.9058
+            ],
+            [
+              "2016-12-15",
+              0.0273
+            ],
+            [
+              "2016-12-30",
+              0.0341
+            ],
+            [
+              "2017-01-13",
+              0.0273
+            ],
+            [
+              "2017-02-24",
+              0.028
+            ],
+            [
+              "2017-02-28",
+              0.0646
+            ],
+            [
+              "2017-03-16",
+              0.9553
+            ],
+            [
+              "2017-03-17",
+              0.0552
+            ],
+            [
+              "2017-03-20",
+              0.1139
+            ],
+            [
+              "2017-03-29",
+              0.0815
+            ],
+            [
+              "2017-04-13",
+              0.0396
+            ]
+          ],
+          "steps_together": 2.6018,
+          "largest_split_factor": 10.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        },
+        {
+          "period": [
+            "2017-07-31",
+            "2017-10-29"
+          ],
+          "filed": 1.02,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2017-08-21",
+              0.0396
+            ],
+            [
+              "2017-08-29",
+              0.0907
+            ],
+            [
+              "2017-09-08",
+              0.0507
+            ],
+            [
+              "2017-09-18",
+              1.0417
+            ],
+            [
+              "2017-09-27",
+              0.0449
+            ],
+            [
+              "2017-10-12",
+              0.0319
+            ],
+            [
+              "2017-10-17",
+              0.0519
+            ],
+            [
+              "2017-11-15",
+              0.0304
+            ],
+            [
+              "2017-11-24",
+              0.0325
+            ],
+            [
+              "2017-11-29",
+              0.0425
+            ],
+            [
+              "2017-12-08",
+              0.0669
+            ],
+            [
+              "2017-12-18",
+              1.7083
+            ],
+            [
+              "2017-12-19",
+              0.0355
+            ]
+          ],
+          "steps_together": 3.2674,
+          "largest_split_factor": 10.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "FTR",
+      "in_the_sample": false,
+      "route": "declared, a year",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-01-01",
+            "2017-12-31"
+          ],
+          "filed": 3.42,
+          "how": "a year, as filed",
+          "steps_in_its_window": [
+            [
+              "2017-03-13",
+              0.1049
+            ],
+            [
+              "2017-06-13",
+              0.0401
+            ],
+            [
+              "2017-09-14",
+              0.5994
+            ],
+            [
+              "2017-12-14",
+              0.6
+            ]
+          ],
+          "steps_together": 1.3443,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "GRMN",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-04-02",
+            "2017-07-01"
+          ],
+          "filed": 2.04,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2017-06-15",
+              0.5058
+            ],
+            [
+              "2017-09-13",
+              0.5104
+            ]
+          ],
+          "steps_together": 1.0162,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "LMT",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-06-26",
+            "2017-09-24"
+          ],
+          "filed": 1.82,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2017-08-30",
+              1.8199
+            ],
+            [
+              "2017-11-30",
+              1.9985
+            ]
+          ],
+          "steps_together": 3.8185,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        },
+        {
+          "period": [
+            "2017-09-25",
+            "2017-12-31"
+          ],
+          "filed": 0.18,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2017-11-30",
+              1.9985
+            ],
+            [
+              "2018-02-28",
+              1.9985
+            ]
+          ],
+          "steps_together": 3.997,
+          "largest_split_factor": 1.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "SEE",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-07-01",
+            "2017-09-30"
+          ],
+          "filed": 160000.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2017-08-30",
+              0.1578
+            ],
+            [
+              "2017-11-30",
+              0.1628
+            ]
+          ],
+          "steps_together": 0.3205,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "WMT",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-02-01",
+            "2017-04-30"
+          ],
+          "filed": 2.04,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2017-02-06",
+              0.0274
+            ],
+            [
+              "2017-03-08",
+              0.5041
+            ],
+            [
+              "2017-05-10",
+              0.486
+            ],
+            [
+              "2017-07-27",
+              0.0304
+            ]
+          ],
+          "steps_together": 1.0478,
+          "largest_split_factor": 3.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "AFL",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 2,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-01-01",
+            "2018-03-31"
+          ],
+          "filed": 0.26,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2017-11-14",
+              0.4328
+            ],
+            [
+              "2018-02-20",
+              0.5292
+            ]
+          ],
+          "steps_together": 0.962,
+          "largest_split_factor": 2.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "AIV",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-10-01",
+            "2018-12-31"
+          ],
+          "filed": 0.38,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2018-11-15",
+              0.4001
+            ]
+          ],
+          "steps_together": 0.4001,
+          "largest_split_factor": 7.28,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "CB",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-01-01",
+            "2018-03-31"
+          ],
+          "filed": 0.66,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-03-28",
+              0.7108
+            ],
+            [
+              "2018-06-21",
+              0.7344
+            ]
+          ],
+          "steps_together": 1.4452,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "CSX",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-07-01",
+            "2018-09-30"
+          ],
+          "filed": 0.22,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-05-30",
+              0.2214
+            ],
+            [
+              "2018-08-30",
+              0.1922
+            ]
+          ],
+          "steps_together": 0.4136,
+          "largest_split_factor": 3.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "CTAS",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-12-01",
+            "2018-02-28"
+          ],
+          "filed": 1.62,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-01-02",
+              0.0294
+            ],
+            [
+              "2018-03-12",
+              0.0378
+            ],
+            [
+              "2018-05-17",
+              0.0253
+            ],
+            [
+              "2018-05-31",
+              0.0266
+            ]
+          ],
+          "steps_together": 0.119,
+          "largest_split_factor": 4.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "FAST",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-04-01",
+            "2018-06-30"
+          ],
+          "filed": 0.185,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-04-06",
+              0.0409
+            ],
+            [
+              "2018-04-24",
+              0.3708
+            ],
+            [
+              "2018-07-24",
+              0.3918
+            ],
+            [
+              "2018-08-29",
+              0.0352
+            ]
+          ],
+          "steps_together": 0.8387,
+          "largest_split_factor": 4.0,
+          "looks_like": "the filings give MORE than a step and not a whole number of steps: a dividend may not be in the series"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "JEF",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-04-01",
+            "2018-06-30"
+          ],
+          "filed": 0.1,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-09-14",
+              0.1274
+            ]
+          ],
+          "steps_together": 0.1274,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "JPM",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-10-01",
+            "2018-12-31"
+          ],
+          "filed": 0.24,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2018-10-04",
+              0.8005
+            ],
+            [
+              "2019-01-03",
+              0.7947
+            ],
+            [
+              "2019-04-04",
+              0.8004
+            ]
+          ],
+          "steps_together": 2.3956,
+          "largest_split_factor": 1.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "KLAC",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-04-01",
+            "2018-06-30"
+          ],
+          "filed": 0.75,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2018-04-11",
+              0.0483
+            ],
+            [
+              "2018-05-14",
+              0.8101
+            ],
+            [
+              "2018-05-21",
+              0.0335
+            ],
+            [
+              "2018-06-01",
+              0.0464
+            ],
+            [
+              "2018-07-17",
+              0.031
+            ],
+            [
+              "2018-08-09",
+              0.04
+            ],
+            [
+              "2018-08-14",
+              0.7932
+            ],
+            [
+              "2018-08-22",
+              0.0295
+            ],
+            [
+              "2018-08-31",
+              0.0525
+            ]
+          ],
+          "steps_together": 1.8844,
+          "largest_split_factor": 10.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "LRCX",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-12-25",
+            "2018-03-25"
+          ],
+          "filed": 0.5,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-01-12",
+              0.0434
+            ],
+            [
+              "2018-01-19",
+              0.0457
+            ],
+            [
+              "2018-03-02",
+              0.0397
+            ],
+            [
+              "2018-03-06",
+              0.5487
+            ],
+            [
+              "2018-04-05",
+              0.0351
+            ],
+            [
+              "2018-04-12",
+              0.0377
+            ],
+            [
+              "2018-05-01",
+              0.0327
+            ],
+            [
+              "2018-05-09",
+              0.0326
+            ],
+            [
+              "2018-06-05",
+              1.1085
+            ],
+            [
+              "2018-06-07",
+              0.0648
+            ]
+          ],
+          "steps_together": 1.9891,
+          "largest_split_factor": 10.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "ROK",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-10-01",
+            "2018-12-31"
+          ],
+          "filed": 970000.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-11-08",
+              0.9712
+            ],
+            [
+              "2019-02-15",
+              0.9704
+            ]
+          ],
+          "steps_together": 1.9416,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "SBUX",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-07-02",
+            "2018-09-30"
+          ],
+          "filed": 0.36,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2018-08-08",
+              0.3571
+            ]
+          ],
+          "steps_together": 0.3571,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "SEE",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-04-01",
+            "2018-06-30"
+          ],
+          "filed": 160000.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-05-31",
+              0.1577
+            ],
+            [
+              "2018-09-06",
+              0.1599
+            ]
+          ],
+          "steps_together": 0.3176,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        },
+        {
+          "period": [
+            "2018-07-01",
+            "2018-09-30"
+          ],
+          "filed": 160000.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-09-06",
+              0.1599
+            ],
+            [
+              "2018-12-06",
+              0.1611
+            ]
+          ],
+          "steps_together": 0.321,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "TFC",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-04-01",
+            "2018-06-30"
+          ],
+          "filed": 0.375,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-05-10",
+              0.3698
+            ],
+            [
+              "2018-08-09",
+              0.399
+            ]
+          ],
+          "steps_together": 0.7687,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "UPS",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 2,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-04-01",
+            "2018-06-30"
+          ],
+          "filed": 0.81,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-02-16",
+              0.9106
+            ],
+            [
+              "2018-05-18",
+              0.9088
+            ]
+          ],
+          "steps_together": 1.8194,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "WMT",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-02-01",
+            "2018-04-30"
+          ],
+          "filed": 2.08,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-03-08",
+              0.5182
+            ],
+            [
+              "2018-05-10",
+              0.5258
+            ]
+          ],
+          "steps_together": 1.044,
+          "largest_split_factor": 3.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "WYN",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-04-01",
+            "2018-06-30"
+          ],
+          "filed": 0.41,
+          "how": "filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "AIV",
+      "in_the_sample": false,
+      "route": "declared, a year",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-01-01",
+            "2019-12-31"
+          ],
+          "filed": 3.19,
+          "how": "a year, as filed",
+          "steps_in_its_window": [
+            [
+              "2019-05-16",
+              0.3803
+            ],
+            [
+              "2019-08-13",
+              0.0283
+            ],
+            [
+              "2019-08-15",
+              0.3873
+            ],
+            [
+              "2019-11-14",
+              0.3957
+            ],
+            [
+              "2020-02-13",
+              0.8141
+            ]
+          ],
+          "steps_together": 2.0058,
+          "largest_split_factor": 7.51,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "ARNC",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-01-01",
+            "2019-03-31"
+          ],
+          "filed": 0.08,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-02-07",
+              0.0589
+            ]
+          ],
+          "steps_together": 0.0589,
+          "largest_split_factor": 0.25,
+          "looks_like": "the filings give MORE than a step and not a whole number of steps: a dividend may not be in the series"
+        },
+        {
+          "period": [
+            "2019-04-01",
+            "2019-06-30"
+          ],
+          "filed": 0.08,
+          "how": "filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "BF-B",
+      "in_the_sample": true,
+      "route": "paid, a year",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-05-01",
+            "2019-04-30"
+          ],
+          "filed": 0.648,
+          "how": "a year, as filed",
+          "steps_in_its_window": [
+            [
+              "2018-03-02",
+              0.158
+            ],
+            [
+              "2018-03-29",
+              0.9971
+            ],
+            [
+              "2018-06-05",
+              0.1545
+            ],
+            [
+              "2018-09-05",
+              0.161
+            ],
+            [
+              "2018-12-06",
+              0.1676
+            ],
+            [
+              "2019-03-01",
+              0.1644
+            ]
+          ],
+          "steps_together": 1.8025,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "CTAS",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-12-01",
+            "2019-02-28"
+          ],
+          "filed": 2.05,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-05-16",
+              0.0265
+            ]
+          ],
+          "steps_together": 0.0265,
+          "largest_split_factor": 4.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "DIS",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-03-31",
+            "2019-06-29"
+          ],
+          "filed": 0.88,
+          "how": "filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "GRMN",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-03-31",
+            "2019-06-29"
+          ],
+          "filed": 2.28,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-06-14",
+              0.5692
+            ],
+            [
+              "2019-09-13",
+              0.5736
+            ]
+          ],
+          "steps_together": 1.1428,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "JPM",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-10-01",
+            "2019-12-31"
+          ],
+          "filed": 0.1,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2019-10-03",
+              0.8987
+            ],
+            [
+              "2020-01-03",
+              0.9035
+            ],
+            [
+              "2020-04-03",
+              0.9021
+            ]
+          ],
+          "steps_together": 2.7043,
+          "largest_split_factor": 1.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "KHC",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-06-30",
+            "2019-09-28"
+          ],
+          "filed": 400.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-08-20",
+              0.3991
+            ],
+            [
+              "2019-11-14",
+              0.391
+            ]
+          ],
+          "steps_together": 0.7901,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "KLAC",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-07-01",
+            "2019-09-30"
+          ],
+          "filed": 0.75,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-07-25",
+              0.0532
+            ],
+            [
+              "2019-07-26",
+              0.0318
+            ],
+            [
+              "2019-08-14",
+              0.7268
+            ],
+            [
+              "2019-09-09",
+              0.0293
+            ],
+            [
+              "2019-09-30",
+              0.056
+            ],
+            [
+              "2019-10-24",
+              0.065
+            ],
+            [
+              "2019-10-31",
+              0.0643
+            ],
+            [
+              "2019-11-15",
+              0.819
+            ],
+            [
+              "2020-01-07",
+              0.0336
+            ]
+          ],
+          "steps_together": 1.8788,
+          "largest_split_factor": 10.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "LRCX",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-07-01",
+            "2019-09-29"
+          ],
+          "filed": 1.15,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-07-11",
+              0.0561
+            ],
+            [
+              "2019-07-29",
+              0.0272
+            ],
+            [
+              "2019-08-02",
+              0.0259
+            ],
+            [
+              "2019-08-05",
+              0.0327
+            ],
+            [
+              "2019-08-13",
+              0.0543
+            ],
+            [
+              "2019-08-23",
+              0.0327
+            ],
+            [
+              "2019-09-20",
+              0.0454
+            ],
+            [
+              "2019-09-30",
+              1.0921
+            ],
+            [
+              "2019-10-29",
+              0.026
+            ],
+            [
+              "2019-11-06",
+              0.0433
+            ],
+            [
+              "2019-11-20",
+              0.0722
+            ],
+            [
+              "2019-11-27",
+              0.0657
+            ],
+            [
+              "2019-12-09",
+              0.0543
+            ],
+            [
+              "2019-12-10",
+              1.0494
+            ],
+            [
+              "2019-12-11",
+              0.0448
+            ],
+            [
+              "2019-12-18",
+              0.0801
+            ],
+            [
+              "2020-01-03",
+              0.0733
+            ]
+          ],
+          "steps_together": 2.8755,
+          "largest_split_factor": 10.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        },
+        {
+          "period": [
+            "2019-09-30",
+            "2019-12-29"
+          ],
+          "filed": 1.15,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-09-30",
+              1.0921
+            ],
+            [
+              "2019-10-29",
+              0.026
+            ],
+            [
+              "2019-11-06",
+              0.0433
+            ],
+            [
+              "2019-11-20",
+              0.0722
+            ],
+            [
+              "2019-11-27",
+              0.0657
+            ],
+            [
+              "2019-12-09",
+              0.0543
+            ],
+            [
+              "2019-12-10",
+              1.0494
+            ],
+            [
+              "2019-12-11",
+              0.0448
+            ],
+            [
+              "2019-12-18",
+              0.0801
+            ],
+            [
+              "2020-01-03",
+              0.0733
+            ],
+            [
+              "2020-01-22",
+              0.0322
+            ],
+            [
+              "2020-02-06",
+              0.0576
+            ],
+            [
+              "2020-02-28",
+              0.0636
+            ],
+            [
+              "2020-03-24",
+              1.2134
+            ]
+          ],
+          "steps_together": 3.9681,
+          "largest_split_factor": 10.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "MOS",
+      "in_the_sample": true,
+      "route": "paid, by quarter",
+      "matched": 2,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-01-01",
+            "2019-03-31"
+          ],
+          "filed": 0.1,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-03-06",
+              0.0269
+            ]
+          ],
+          "steps_together": 0.0269,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "PG",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-04-01",
+            "2019-06-30"
+          ],
+          "filed": 0.8484,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2019-01-17",
+              0.7174
+            ],
+            [
+              "2019-04-17",
+              0.7452
+            ]
+          ],
+          "steps_together": 1.4626,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "PPG",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-10-01",
+            "2019-12-31"
+          ],
+          "filed": 1.9653,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2019-08-09",
+              0.51
+            ],
+            [
+              "2019-11-08",
+              0.51
+            ]
+          ],
+          "steps_together": 1.0201,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "ROK",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-01-01",
+            "2019-03-31"
+          ],
+          "filed": 970000.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-02-15",
+              0.9704
+            ],
+            [
+              "2019-05-10",
+              0.9729
+            ]
+          ],
+          "steps_together": 1.9434,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        },
+        {
+          "period": [
+            "2019-04-01",
+            "2019-06-30"
+          ],
+          "filed": 1940000.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-05-10",
+              0.9729
+            ],
+            [
+              "2019-08-09",
+              0.9709
+            ]
+          ],
+          "steps_together": 1.9439,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "SEE",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 3,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-01-01",
+            "2019-03-31"
+          ],
+          "filed": 160000.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-03-07",
+              0.1598
+            ],
+            [
+              "2019-06-06",
+              0.1626
+            ]
+          ],
+          "steps_together": 0.3224,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        },
+        {
+          "period": [
+            "2019-04-01",
+            "2019-06-30"
+          ],
+          "filed": 160000.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-06-06",
+              0.1626
+            ],
+            [
+              "2019-09-05",
+              0.1599
+            ]
+          ],
+          "steps_together": 0.3226,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        },
+        {
+          "period": [
+            "2019-07-01",
+            "2019-09-30"
+          ],
+          "filed": 160000.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-09-05",
+              0.1599
+            ],
+            [
+              "2019-12-05",
+              0.1564
+            ]
+          ],
+          "steps_together": 0.3163,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "SYK",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-07-01",
+            "2019-09-30"
+          ],
+          "filed": 0.52,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-12-30",
+              0.5814
+            ]
+          ],
+          "steps_together": 0.5814,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "WMT",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-02-01",
+            "2019-04-30"
+          ],
+          "filed": 2.12,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-03-14",
+              0.5333
+            ],
+            [
+              "2019-05-09",
+              0.5195
+            ],
+            [
+              "2019-08-08",
+              0.5479
+            ]
+          ],
+          "steps_together": 1.6008,
+          "largest_split_factor": 3.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "AAL",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-10-01",
+            "2020-12-31"
+          ],
+          "filed": 0.1,
+          "how": "filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "AIV",
+      "in_the_sample": false,
+      "route": "declared, a year",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-01-01",
+            "2020-12-31"
+          ],
+          "filed": 47.5,
+          "how": "a year, as filed",
+          "steps_in_its_window": [
+            [
+              "2020-02-13",
+              0.8141
+            ],
+            [
+              "2020-05-14",
+              0.8186
+            ],
+            [
+              "2020-08-13",
+              0.816
+            ],
+            [
+              "2020-11-03",
+              14.2997
+            ]
+          ],
+          "steps_together": 16.7484,
+          "largest_split_factor": 7.51,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "ALK",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-04-01",
+            "2020-06-30"
+          ],
+          "filed": 0.375,
+          "how": "filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        },
+        {
+          "period": [
+            "2020-07-01",
+            "2020-09-30"
+          ],
+          "filed": 0.375,
+          "how": "filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "FRT",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-10-01",
+            "2020-12-31"
+          ],
+          "filed": 1.06,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2020-12-31",
+              2.1096
+            ],
+            [
+              "2021-03-15",
+              2.1047
+            ]
+          ],
+          "steps_together": 4.2143,
+          "largest_split_factor": 1.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "FTI",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-04-01",
+            "2020-06-30"
+          ],
+          "filed": 0.13,
+          "how": "filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        },
+        {
+          "period": [
+            "2020-07-01",
+            "2020-09-30"
+          ],
+          "filed": 0.13,
+          "how": "filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "GE",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-10-01",
+            "2020-12-31"
+          ],
+          "filed": 0.08,
+          "how": "filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "GRMN",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-03-29",
+            "2020-06-27"
+          ],
+          "filed": 2.44,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-06-12",
+              0.6157
+            ],
+            [
+              "2020-09-14",
+              0.609
+            ]
+          ],
+          "steps_together": 1.2247,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "HCA",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-10-01",
+            "2020-12-31"
+          ],
+          "filed": 0.43,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-12-30",
+              0.2727
+            ],
+            [
+              "2021-03-16",
+              0.4775
+            ]
+          ],
+          "steps_together": 0.7502,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "KIM",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-01-01",
+            "2020-03-31"
+          ],
+          "filed": 0.28,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-04-01",
+              0.3263
+            ]
+          ],
+          "steps_together": 0.3263,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "LRCX",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-12-30",
+            "2020-03-29"
+          ],
+          "filed": 1.15,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-01-03",
+              0.0733
+            ],
+            [
+              "2020-01-22",
+              0.0322
+            ],
+            [
+              "2020-02-06",
+              0.0576
+            ],
+            [
+              "2020-02-28",
+              0.0636
+            ],
+            [
+              "2020-03-24",
+              1.2134
+            ],
+            [
+              "2020-04-13",
+              0.0468
+            ],
+            [
+              "2020-04-15",
+              0.027
+            ],
+            [
+              "2020-04-24",
+              0.0601
+            ],
+            [
+              "2020-05-04",
+              0.0253
+            ],
+            [
+              "2020-06-04",
+              0.0258
+            ],
+            [
+              "2020-06-10",
+              0.0467
+            ],
+            [
+              "2020-06-16",
+              1.0834
+            ],
+            [
+              "2020-07-02",
+              0.0261
+            ]
+          ],
+          "steps_together": 2.7813,
+          "largest_split_factor": 10.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        },
+        {
+          "period": [
+            "2020-03-30",
+            "2020-06-28"
+          ],
+          "filed": 1.15,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2020-04-13",
+              0.0468
+            ],
+            [
+              "2020-04-15",
+              0.027
+            ],
+            [
+              "2020-04-24",
+              0.0601
+            ],
+            [
+              "2020-05-04",
+              0.0253
+            ],
+            [
+              "2020-06-04",
+              0.0258
+            ],
+            [
+              "2020-06-10",
+              0.0467
+            ],
+            [
+              "2020-06-16",
+              1.0834
+            ],
+            [
+              "2020-07-02",
+              0.0261
+            ],
+            [
+              "2020-07-21",
+              0.0408
+            ],
+            [
+              "2020-08-06",
+              0.0405
+            ],
+            [
+              "2020-08-26",
+              0.0264
+            ],
+            [
+              "2020-09-02",
+              0.0401
+            ],
+            [
+              "2020-09-29",
+              1.3438
+            ]
+          ],
+          "steps_together": 2.8329,
+          "largest_split_factor": 10.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "MKC",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-03-01",
+            "2020-05-31"
+          ],
+          "filed": 0.31,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-04-09",
+              0.6136
+            ],
+            [
+              "2020-07-02",
+              0.6201
+            ]
+          ],
+          "steps_together": 1.2338,
+          "largest_split_factor": 2.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        },
+        {
+          "period": [
+            "2020-06-01",
+            "2020-08-31"
+          ],
+          "filed": 0.31,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-07-02",
+              0.6201
+            ],
+            [
+              "2020-10-02",
+              0.6272
+            ]
+          ],
+          "steps_together": 1.2473,
+          "largest_split_factor": 2.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "NVDA",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-01-27",
+            "2020-04-26"
+          ],
+          "filed": 0.16,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-02-27",
+              0.131
+            ],
+            [
+              "2020-06-04",
+              0.1059
+            ],
+            [
+              "2020-06-05",
+              0.0433
+            ],
+            [
+              "2020-07-16",
+              0.1838
+            ],
+            [
+              "2020-07-23",
+              0.325
+            ],
+            [
+              "2020-07-30",
+              0.4397
+            ]
+          ],
+          "steps_together": 1.2287,
+          "largest_split_factor": 40.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "ODFL",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-10-01",
+            "2020-12-31"
+          ],
+          "filed": 0.15,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2020-12-01",
+              0.1505
+            ],
+            [
+              "2021-03-02",
+              0.1972
+            ]
+          ],
+          "steps_together": 0.3477,
+          "largest_split_factor": 2.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "PPG",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 1,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-10-01",
+            "2020-12-31"
+          ],
+          "filed": 1.5498,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2020-08-07",
+              0.5369
+            ],
+            [
+              "2020-11-09",
+              0.5392
+            ]
+          ],
+          "steps_together": 1.0761,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "ROL",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-10-01",
+            "2020-12-31"
+          ],
+          "filed": 0.05,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2020-08-07",
+              0.0739
+            ],
+            [
+              "2020-11-09",
+              0.2112
+            ]
+          ],
+          "steps_together": 0.2851,
+          "largest_split_factor": 1.5,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "SLG",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-10-01",
+            "2020-12-31"
+          ],
+          "filed": 2.7258,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2020-10-29",
+              0.5901
+            ],
+            [
+              "2020-11-27",
+              0.5976
+            ],
+            [
+              "2020-12-14",
+              3.9262
+            ],
+            [
+              "2021-01-28",
+              0.5999
+            ],
+            [
+              "2021-02-25",
+              0.6122
+            ],
+            [
+              "2021-03-30",
+              0.6042
+            ]
+          ],
+          "steps_together": 6.9302,
+          "largest_split_factor": 0.97,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "WMT",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-02-01",
+            "2020-04-30"
+          ],
+          "filed": 2.16,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-03-19",
+              0.5178
+            ],
+            [
+              "2020-05-07",
+              0.5277
+            ]
+          ],
+          "steps_together": 1.0455,
+          "largest_split_factor": 3.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "AOS",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-01-01",
+            "2016-03-31"
+          ],
+          "filed": 0.12,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-02-03",
+              0.2276
+            ],
+            [
+              "2016-04-27",
+              0.233
+            ]
+          ],
+          "steps_together": 0.4606,
+          "largest_split_factor": 2.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        },
+        {
+          "period": [
+            "2016-04-01",
+            "2016-06-30"
+          ],
+          "filed": 0.12,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-04-27",
+              0.233
+            ],
+            [
+              "2016-07-27",
+              0.2438
+            ]
+          ],
+          "steps_together": 0.4768,
+          "largest_split_factor": 2.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "CNK",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 5,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-04-01",
+            "2016-06-30"
+          ],
+          "filed": 0.27,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-06-06",
+              0.2671
+            ],
+            [
+              "2016-08-29",
+              0.2695
+            ]
+          ],
+          "steps_together": 0.5366,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "CXT",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-01-01",
+            "2016-03-31"
+          ],
+          "filed": 330000.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-02-25",
+              0.3315
+            ],
+            [
+              "2016-05-26",
+              0.3324
+            ]
+          ],
+          "steps_together": 0.6639,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "MCY",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-07-01",
+            "2016-09-30"
+          ],
+          "filed": 620.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-09-13",
+              0.6219
+            ],
+            [
+              "2016-12-13",
+              0.6275
+            ]
+          ],
+          "steps_together": 1.2494,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "RRD",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-07-01",
+            "2016-09-30"
+          ],
+          "filed": 0.78,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2016-08-11",
+              0.2595
+            ],
+            [
+              "2016-11-10",
+              0.142
+            ]
+          ],
+          "steps_together": 0.4014,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        },
+        {
+          "period": [
+            "2016-10-01",
+            "2016-12-31"
+          ],
+          "filed": 1.18,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2016-11-10",
+              0.142
+            ],
+            [
+              "2017-02-13",
+              0.1365
+            ]
+          ],
+          "steps_together": 0.2785,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "CBRL",
+      "in_the_sample": true,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-04-29",
+            "2017-07-28"
+          ],
+          "filed": 4.7,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2017-07-12",
+              1.2058
+            ],
+            [
+              "2017-10-12",
+              1.2001
+            ]
+          ],
+          "steps_together": 2.4059,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "DST",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-04-01",
+            "2017-06-30"
+          ],
+          "filed": 0.18,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2017-02-22",
+              0.3522
+            ],
+            [
+              "2017-05-24",
+              0.3643
+            ]
+          ],
+          "steps_together": 0.7165,
+          "largest_split_factor": 2.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "IDA",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-10-01",
+            "2017-12-31"
+          ],
+          "filed": 0.43,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2017-11-03",
+              0.5814
+            ],
+            [
+              "2018-02-02",
+              0.5901
+            ]
+          ],
+          "steps_together": 1.1715,
+          "largest_split_factor": 1.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "ISCA",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 1,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-12-01",
+            "2017-02-28"
+          ],
+          "filed": 0.41,
+          "how": "filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "KRC",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-10-01",
+            "2017-12-31"
+          ],
+          "filed": 0.375,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2017-12-28",
+              0.4225
+            ],
+            [
+              "2018-03-28",
+              0.4238
+            ]
+          ],
+          "steps_together": 0.8463,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "MKTX",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-10-01",
+            "2017-12-31"
+          ],
+          "filed": 0.33,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2017-11-07",
+              0.3332
+            ],
+            [
+              "2018-02-13",
+              0.4201
+            ]
+          ],
+          "steps_together": 0.7532,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "SWX",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 3,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-04-01",
+            "2017-06-30"
+          ],
+          "filed": 0.495,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2017-05-11",
+              0.4938
+            ],
+            [
+              "2017-08-11",
+              0.4959
+            ]
+          ],
+          "steps_together": 0.9897,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        },
+        {
+          "period": [
+            "2017-10-01",
+            "2017-12-31"
+          ],
+          "filed": 0.495,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2017-11-14",
+              0.4916
+            ],
+            [
+              "2018-02-14",
+              0.4895
+            ]
+          ],
+          "steps_together": 0.9811,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        },
+        {
+          "period": [
+            "2017-10-01",
+            "2017-12-31"
+          ],
+          "filed": 0.495,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2017-11-14",
+              0.4916
+            ],
+            [
+              "2018-02-14",
+              0.4895
+            ]
+          ],
+          "steps_together": 0.9811,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "WRB",
+      "in_the_sample": false,
+      "route": "paid, a year",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-01-01",
+            "2017-12-31"
+          ],
+          "filed": 1.03,
+          "how": "a year, as filed",
+          "steps_in_its_window": [
+            [
+              "2016-11-09",
+              0.5123
+            ],
+            [
+              "2016-11-29",
+              0.122
+            ],
+            [
+              "2017-03-13",
+              0.1322
+            ],
+            [
+              "2017-06-13",
+              0.6227
+            ],
+            [
+              "2017-09-19",
+              0.1518
+            ],
+            [
+              "2017-11-29",
+              0.646
+            ]
+          ],
+          "steps_together": 2.1871,
+          "largest_split_factor": 3.38,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "ALEX",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-01-01",
+            "2018-03-31"
+          ],
+          "filed": 11.65,
+          "how": "filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "CBSH",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-10-01",
+            "2018-12-31"
+          ],
+          "filed": 0.212,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2018-09-06",
+              0.2378
+            ],
+            [
+              "2018-11-29",
+              0.2367
+            ]
+          ],
+          "steps_together": 0.4745,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "CHDN",
+      "in_the_sample": false,
+      "route": "paid, a year",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-01-01",
+            "2018-12-31"
+          ],
+          "filed": 0.543,
+          "how": "a year, as filed",
+          "steps_in_its_window": [
+            [
+              "2017-11-20",
+              0.0399
+            ],
+            [
+              "2017-11-30",
+              1.4659
+            ],
+            [
+              "2017-12-04",
+              0.0639
+            ],
+            [
+              "2017-12-13",
+              0.0373
+            ],
+            [
+              "2018-01-24",
+              0.0325
+            ],
+            [
+              "2018-02-28",
+              0.0267
+            ],
+            [
+              "2018-05-09",
+              0.025
+            ],
+            [
+              "2018-07-18",
+              0.0314
+            ],
+            [
+              "2018-10-11",
+              0.0275
+            ],
+            [
+              "2018-11-19",
+              0.0425
+            ],
+            [
+              "2018-12-06",
+              1.5675
+            ]
+          ],
+          "steps_together": 3.36,
+          "largest_split_factor": 6.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "INT",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-07-01",
+            "2018-09-30"
+          ],
+          "filed": 0.6,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-09-20",
+              0.0632
+            ],
+            [
+              "2018-12-13",
+              0.0618
+            ]
+          ],
+          "steps_together": 0.125,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "PLT",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 5,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-10-01",
+            "2018-12-31"
+          ],
+          "filed": 0.15,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-11-19",
+              0.1487
+            ],
+            [
+              "2019-02-19",
+              0.1466
+            ]
+          ],
+          "steps_together": 0.2953,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "RGA",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-10-01",
+            "2018-12-31"
+          ],
+          "filed": 2198.4,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2018-11-05",
+              0.6057
+            ],
+            [
+              "2019-02-06",
+              0.5988
+            ]
+          ],
+          "steps_together": 1.2045,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "ROL",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-10-01",
+            "2018-12-31"
+          ],
+          "filed": 0.05,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2018-08-09",
+              0.1503
+            ],
+            [
+              "2018-11-08",
+              0.2728
+            ]
+          ],
+          "steps_together": 0.4232,
+          "largest_split_factor": 2.25,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "VAL",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-10-01",
+            "2018-12-31"
+          ],
+          "filed": 0.13,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "WRB",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 0,
+      "missing": 4,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-01-01",
+            "2018-03-31"
+          ],
+          "filed": 0.09,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2017-11-29",
+              0.646
+            ],
+            [
+              "2018-03-13",
+              0.1345
+            ]
+          ],
+          "steps_together": 0.7805,
+          "largest_split_factor": 3.38,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        },
+        {
+          "period": [
+            "2018-04-01",
+            "2018-06-30"
+          ],
+          "filed": 0.43,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-03-13",
+              0.1345
+            ],
+            [
+              "2018-06-08",
+              0.5133
+            ],
+            [
+              "2018-06-14",
+              0.1256
+            ]
+          ],
+          "steps_together": 0.7734,
+          "largest_split_factor": 3.38,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        },
+        {
+          "period": [
+            "2018-07-01",
+            "2018-09-30"
+          ],
+          "filed": 0.43,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-06-08",
+              0.5133
+            ],
+            [
+              "2018-06-14",
+              0.1256
+            ],
+            [
+              "2018-09-18",
+              0.6559
+            ]
+          ],
+          "steps_together": 1.2948,
+          "largest_split_factor": 3.38,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        },
+        {
+          "period": [
+            "2018-10-01",
+            "2018-12-31"
+          ],
+          "filed": 0.44,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2018-09-18",
+              0.6559
+            ],
+            [
+              "2018-11-27",
+              0.6344
+            ]
+          ],
+          "steps_together": 1.2903,
+          "largest_split_factor": 3.37,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "WSM",
+      "in_the_sample": false,
+      "route": "declared, a year",
+      "matched": 1,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-01-30",
+            "2018-01-28"
+          ],
+          "filed": 1.56,
+          "how": "a year, as filed",
+          "steps_in_its_window": [
+            [
+              "2017-04-26",
+              0.3874
+            ],
+            [
+              "2017-07-19",
+              0.3858
+            ],
+            [
+              "2017-10-26",
+              0.4013
+            ],
+            [
+              "2018-01-24",
+              0.386
+            ],
+            [
+              "2018-04-26",
+              0.426
+            ]
+          ],
+          "steps_together": 1.9865,
+          "largest_split_factor": 2.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "ADNT",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-04-01",
+            "2019-06-30"
+          ],
+          "filed": 0.275,
+          "how": "filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "AEO",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-11-04",
+            "2019-02-02"
+          ],
+          "filed": 0.0875,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2018-12-13",
+              0.1377
+            ],
+            [
+              "2019-04-11",
+              0.1365
+            ]
+          ],
+          "steps_together": 0.2742,
+          "largest_split_factor": 1.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "ASH",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-04-01",
+            "2019-06-30"
+          ],
+          "filed": 0.25,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-05-31",
+              0.2802
+            ],
+            [
+              "2019-08-29",
+              0.2785
+            ]
+          ],
+          "steps_together": 0.5588,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        },
+        {
+          "period": [
+            "2019-10-01",
+            "2019-12-31"
+          ],
+          "filed": 0.25,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-11-29",
+              0.2705
+            ],
+            [
+              "2020-02-27",
+              0.2718
+            ]
+          ],
+          "steps_together": 0.5423,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "CBRL",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-05-04",
+            "2019-08-02"
+          ],
+          "filed": 4.3,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2019-07-18",
+              1.2996
+            ],
+            [
+              "2019-10-17",
+              1.2986
+            ]
+          ],
+          "steps_together": 2.5981,
+          "largest_split_factor": 1.0,
+          "looks_like": "the filings give MORE than a step and not a whole number of steps: a dividend may not be in the series"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "CBSH",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-10-01",
+            "2019-12-31"
+          ],
+          "filed": 0.21,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2019-09-05",
+              0.2562
+            ],
+            [
+              "2019-12-02",
+              0.2605
+            ]
+          ],
+          "steps_together": 0.5167,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "CUZ",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-10-01",
+            "2019-12-31"
+          ],
+          "filed": 0.5075,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2019-10-02",
+              0.2936
+            ],
+            [
+              "2020-01-02",
+              0.2842
+            ],
+            [
+              "2020-04-02",
+              0.3035
+            ]
+          ],
+          "steps_together": 0.8813,
+          "largest_split_factor": 1.0,
+          "looks_like": "the filings give MORE than a step and not a whole number of steps: a dividend may not be in the series"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "DHC",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-07-01",
+            "2019-09-30"
+          ],
+          "filed": 0.15,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-07-26",
+              0.298
+            ],
+            [
+              "2019-10-25",
+              0.3
+            ]
+          ],
+          "steps_together": 0.598,
+          "largest_split_factor": 1.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "RGA",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-04-01",
+            "2019-06-30"
+          ],
+          "filed": 600.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-05-08",
+              0.6004
+            ],
+            [
+              "2019-08-07",
+              0.6963
+            ]
+          ],
+          "steps_together": 1.2967,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        },
+        {
+          "period": [
+            "2019-07-01",
+            "2019-09-30"
+          ],
+          "filed": 700.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-08-07",
+              0.6963
+            ],
+            [
+              "2019-11-08",
+              0.6968
+            ]
+          ],
+          "steps_together": 1.3932,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "SCI",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-10-01",
+            "2019-12-31"
+          ],
+          "filed": 0.14,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2019-12-12",
+              0.1821
+            ],
+            [
+              "2020-03-12",
+              0.1931
+            ]
+          ],
+          "steps_together": 0.3753,
+          "largest_split_factor": 1.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "SWX",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-10-01",
+            "2019-12-31"
+          ],
+          "filed": 2178.365,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2019-11-14",
+              0.5443
+            ],
+            [
+              "2020-02-14",
+              0.5388
+            ]
+          ],
+          "steps_together": 1.0831,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "TECH",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-10-01",
+            "2019-12-31"
+          ],
+          "filed": 0.32,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-11-07",
+              0.3317
+            ],
+            [
+              "2020-02-13",
+              0.3506
+            ]
+          ],
+          "steps_together": 0.6823,
+          "largest_split_factor": 4.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "TFX",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-04-01",
+            "2019-06-30"
+          ],
+          "filed": 340.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-05-14",
+              0.3374
+            ],
+            [
+              "2019-08-14",
+              0.3397
+            ]
+          ],
+          "steps_together": 0.6771,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "WRB",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-01-01",
+            "2019-03-31"
+          ],
+          "filed": 0.1,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2018-11-27",
+              0.6344
+            ],
+            [
+              "2019-03-13",
+              0.1415
+            ]
+          ],
+          "steps_together": 0.7759,
+          "largest_split_factor": 3.38,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "ADNT",
+      "in_the_sample": false,
+      "route": "declared, a year",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-10-01",
+            "2020-09-30"
+          ],
+          "filed": 0.275,
+          "how": "a year, as filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "AEO",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-05-03",
+            "2020-08-01"
+          ],
+          "filed": 0.1375,
+          "how": "filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        },
+        {
+          "period": [
+            "2020-08-02",
+            "2020-10-31"
+          ],
+          "filed": 0.375,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-12-15",
+              0.1404
+            ]
+          ],
+          "steps_together": 0.1404,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "CBSH",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-10-01",
+            "2020-12-31"
+          ],
+          "filed": 0.219,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2020-09-03",
+              0.2674
+            ],
+            [
+              "2020-12-01",
+              1.3199
+            ]
+          ],
+          "steps_together": 1.5874,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "CHH",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-10-01",
+            "2020-12-31"
+          ],
+          "filed": 0.215,
+          "how": "filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "CPT",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-10-01",
+            "2020-12-31"
+          ],
+          "filed": 3.32,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-12-15",
+              0.8285
+            ],
+            [
+              "2021-03-30",
+              0.8295
+            ]
+          ],
+          "steps_together": 1.658,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "DCI",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-11-01",
+            "2020-01-31"
+          ],
+          "filed": 420.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-12-09",
+              0.2055
+            ],
+            [
+              "2020-02-13",
+              0.2145
+            ]
+          ],
+          "steps_together": 0.42,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "DHC",
+      "in_the_sample": false,
+      "route": "paid, a year",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-01-01",
+            "2020-12-31"
+          ],
+          "filed": 0.18,
+          "how": "a year, as filed",
+          "steps_in_its_window": [
+            [
+              "2019-10-25",
+              0.3
+            ],
+            [
+              "2020-01-24",
+              0.1509
+            ]
+          ],
+          "steps_together": 0.4509,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "FHI",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-07-01",
+            "2020-09-30"
+          ],
+          "filed": 0.27,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-08-06",
+              0.2737
+            ],
+            [
+              "2020-11-05",
+              1.2717
+            ]
+          ],
+          "steps_together": 1.5455,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "IDA",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-01-01",
+            "2020-03-31"
+          ],
+          "filed": 1.89,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-02-04",
+              0.6703
+            ],
+            [
+              "2020-05-04",
+              0.6663
+            ]
+          ],
+          "steps_together": 1.3367,
+          "largest_split_factor": 1.0,
+          "looks_like": "the filings give MORE than a step and not a whole number of steps: a dividend may not be in the series"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "ITT",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-07-01",
+            "2020-09-30"
+          ],
+          "filed": 0.169,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-09-10",
+              0.168
+            ],
+            [
+              "2020-12-04",
+              0.1715
+            ]
+          ],
+          "steps_together": 0.3394,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "LEA",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-01-05",
+            "2020-04-04"
+          ],
+          "filed": 0.77,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-02-27",
+              0.7661
+            ]
+          ],
+          "steps_together": 0.7661,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "MAC",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 2,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-04-01",
+            "2020-06-30"
+          ],
+          "filed": 0.1,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-02-20",
+              0.7449
+            ],
+            [
+              "2020-04-21",
+              1.788
+            ]
+          ],
+          "steps_together": 2.5329,
+          "largest_split_factor": 1.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        },
+        {
+          "period": [
+            "2020-10-01",
+            "2020-12-31"
+          ],
+          "filed": 0.55,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2020-08-18",
+              0.1499
+            ],
+            [
+              "2020-11-06",
+              0.1498
+            ]
+          ],
+          "steps_together": 0.2997,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "OGE",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-01-01",
+            "2020-03-31"
+          ],
+          "filed": 1.505,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-01-09",
+              0.3887
+            ],
+            [
+              "2020-04-08",
+              0.3883
+            ],
+            [
+              "2020-07-09",
+              0.3939
+            ]
+          ],
+          "steps_together": 1.1709,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "ORI",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-10-01",
+            "2020-12-31"
+          ],
+          "filed": 1.21,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2020-09-03",
+              0.2104
+            ],
+            [
+              "2020-12-03",
+              0.2038
+            ]
+          ],
+          "steps_together": 0.4142,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "RGA",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 2,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-04-01",
+            "2020-06-30"
+          ],
+          "filed": 700.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-05-20",
+              0.7054
+            ],
+            [
+              "2020-08-13",
+              0.6922
+            ]
+          ],
+          "steps_together": 1.3975,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        },
+        {
+          "period": [
+            "2020-07-01",
+            "2020-09-30"
+          ],
+          "filed": 700.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-08-13",
+              0.6922
+            ],
+            [
+              "2020-11-16",
+              0.699
+            ]
+          ],
+          "steps_together": 1.3911,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "SCI",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 4,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-01-01",
+            "2020-03-31"
+          ],
+          "filed": 190.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-03-12",
+              0.1931
+            ],
+            [
+              "2020-06-12",
+              0.1865
+            ]
+          ],
+          "steps_together": 0.3796,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        },
+        {
+          "period": [
+            "2020-04-01",
+            "2020-06-30"
+          ],
+          "filed": 190.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-06-12",
+              0.1865
+            ],
+            [
+              "2020-09-14",
+              0.1837
+            ]
+          ],
+          "steps_together": 0.3702,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        },
+        {
+          "period": [
+            "2020-07-01",
+            "2020-09-30"
+          ],
+          "filed": 190.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-09-14",
+              0.1837
+            ],
+            [
+              "2020-12-14",
+              0.2121
+            ]
+          ],
+          "steps_together": 0.3958,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        },
+        {
+          "period": [
+            "2020-10-01",
+            "2020-12-31"
+          ],
+          "filed": 210.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-12-14",
+              0.2121
+            ],
+            [
+              "2021-03-12",
+              0.203
+            ]
+          ],
+          "steps_together": 0.4151,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "SF",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-10-01",
+            "2020-12-31"
+          ],
+          "filed": 0.11,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-11-30",
+              0.1525
+            ],
+            [
+              "2021-02-26",
+              0.1563
+            ]
+          ],
+          "steps_together": 0.3088,
+          "largest_split_factor": 2.25,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "SVC",
+      "in_the_sample": false,
+      "route": "paid, a year",
+      "matched": 0,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-01-01",
+            "2020-12-31"
+          ],
+          "filed": 0.57,
+          "how": "a year, as filed",
+          "steps_in_its_window": [
+            [
+              "2019-10-25",
+              0.5403
+            ],
+            [
+              "2020-01-24",
+              0.541
+            ]
+          ],
+          "steps_together": 1.0814,
+          "largest_split_factor": 0.2,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "SWX",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-10-01",
+            "2020-12-31"
+          ],
+          "filed": 2278.29,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2020-11-13",
+              0.5699
+            ],
+            [
+              "2021-02-12",
+              0.5711
+            ]
+          ],
+          "steps_together": 1.141,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "TECH",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-01-01",
+            "2020-03-31"
+          ],
+          "filed": 0.32,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-02-13",
+              0.3506
+            ],
+            [
+              "2020-05-08",
+              0.3448
+            ]
+          ],
+          "steps_together": 0.6954,
+          "largest_split_factor": 4.0,
+          "looks_like": "a step is within the cent rounding a later split magnifies"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "TEX",
+      "in_the_sample": false,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-04-01",
+            "2020-06-30"
+          ],
+          "filed": 0.12,
+          "how": "filed",
+          "steps_in_its_window": [],
+          "steps_together": 0,
+          "largest_split_factor": 1.0,
+          "looks_like": "no step in its window at all"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "TR",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 2,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-07-01",
+            "2020-09-30"
+          ],
+          "filed": 0.09,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2020-06-12",
+              0.0858
+            ]
+          ],
+          "steps_together": 0.0858,
+          "largest_split_factor": 1.0,
+          "looks_like": "close to a step but outside the tolerance, or timing at the edge of the period"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "UGI",
+      "in_the_sample": false,
+      "route": "paid, by quarter",
+      "matched": 2,
+      "missing": 1,
+      "missing_detail": [
+        {
+          "period": [
+            "2020-01-01",
+            "2020-03-31"
+          ],
+          "filed": 300000.0,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-12-13",
+              0.3237
+            ],
+            [
+              "2020-03-13",
+              0.327
+            ]
+          ],
+          "steps_together": 0.6508,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    }
+  ],
+  "sample_rows": [
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "AIG",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "BIIB",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "COP",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "paid, by quarter",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "EBAY",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "GAS",
+      "in_the_sample": true,
+      "steps_in_the_year": 2,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "IFF",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "LOW",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "NDAQ",
+      "in_the_sample": true,
+      "steps_in_the_year": 5,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 1
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "PLD",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, a year",
+      "matched": 0,
+      "missing": 1,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0,
+      "missing_detail": [
+        {
+          "period": [
+            "2016-01-01",
+            "2016-12-31"
+          ],
+          "filed": 0.15,
+          "how": "a year, as filed",
+          "steps_in_its_window": [
+            [
+              "2016-03-16",
+              0.4234
+            ],
+            [
+              "2016-06-09",
+              0.4269
+            ],
+            [
+              "2016-09-15",
+              0.4172
+            ],
+            [
+              "2016-12-15",
+              0.4196
+            ],
+            [
+              "2017-03-13",
+              0.4405
+            ]
+          ],
+          "steps_together": 2.1276,
+          "largest_split_factor": 1.0,
+          "looks_like": "the filings give LESS than a step (a split restated, or another figure under the tag)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "SJM",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "TSCO",
+      "in_the_sample": true,
+      "steps_in_the_year": 8,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2016,
+      "key": "WM",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "AJG",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "BFH",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "COO",
+      "in_the_sample": true,
+      "steps_in_the_year": 7,
+      "route": "paid, a year",
+      "matched": 0,
+      "missing": 0,
+      "too_small_to_judge": 1,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "EA",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "FSLR",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "HUM",
+      "in_the_sample": true,
+      "steps_in_the_year": 5,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "LLY",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, a year",
+      "matched": 1,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 1
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "MTB",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "paid, by quarter",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "PGR",
+      "in_the_sample": true,
+      "steps_in_the_year": 1,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "SHW",
+      "in_the_sample": true,
+      "steps_in_the_year": 5,
+      "route": "paid, by quarter",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "TSCO",
+      "in_the_sample": true,
+      "steps_in_the_year": 9,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 1
+    },
+    {
+      "index": "sp500",
+      "year": 2017,
+      "key": "WM",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "AJG",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "BDX",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "CMI",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "DRI",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "FITB",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "HRB",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "KSU",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "MPC",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "PDCO",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "RTX",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "TRIP",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "route": "declared, a year",
+      "matched": 0,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2018,
+      "key": "WHR",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "AJG",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "BF-B",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "paid, a year",
+      "matched": 0,
+      "missing": 1,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0,
+      "missing_detail": [
+        {
+          "period": [
+            "2018-05-01",
+            "2019-04-30"
+          ],
+          "filed": 0.648,
+          "how": "a year, as filed",
+          "steps_in_its_window": [
+            [
+              "2018-03-02",
+              0.158
+            ],
+            [
+              "2018-03-29",
+              0.9971
+            ],
+            [
+              "2018-06-05",
+              0.1545
+            ],
+            [
+              "2018-09-05",
+              0.161
+            ],
+            [
+              "2018-12-06",
+              0.1676
+            ],
+            [
+              "2019-03-01",
+              0.1644
+            ]
+          ],
+          "steps_together": 1.8025,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "CNC",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "DUK",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "FLR",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "HSIC",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "KSS",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "paid, by quarter",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "MOS",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "paid, by quarter",
+      "matched": 2,
+      "missing": 1,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0,
+      "missing_detail": [
+        {
+          "period": [
+            "2019-01-01",
+            "2019-03-31"
+          ],
+          "filed": 0.1,
+          "how": "filed",
+          "steps_in_its_window": [
+            [
+              "2019-03-06",
+              0.0269
+            ]
+          ],
+          "steps_together": 0.0269,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "PBCT",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "paid, a year",
+      "matched": 1,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 1
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "RSG",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "TRIP",
+      "in_the_sample": true,
+      "steps_in_the_year": 1,
+      "route": "declared, a year",
+      "matched": 1,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2019,
+      "key": "WELL",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "paid, by quarter",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "AJG",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "BF-B",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "paid, a year",
+      "matched": 1,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 1
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "CNP",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "DRI",
+      "in_the_sample": true,
+      "steps_in_the_year": 2,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "FLS",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "HRL",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "KR",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "MNST",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "ORLY",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "ROST",
+      "in_the_sample": true,
+      "steps_in_the_year": 1,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "TROW",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp500",
+      "year": 2020,
+      "key": "WHR",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "paid, by quarter",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "ANF",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "CAB",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "CRC",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "EAT",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "GNTX",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "JAH",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "MAA",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "ODP",
+      "in_the_sample": true,
+      "steps_in_the_year": 2,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 0,
+      "too_small_to_judge": 1,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "RGA",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "SPN",
+      "in_the_sample": true,
+      "steps_in_the_year": 1,
+      "route": "declared, a year",
+      "matched": 1,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "TW",
+      "in_the_sample": true,
+      "not_judged": "fewer than 60 bars in the stretch"
+    },
+    {
+      "index": "sp400",
+      "year": 2016,
+      "key": "WOOF",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "ARRS",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "CBRL",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 1,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0,
+      "missing_detail": [
+        {
+          "period": [
+            "2017-04-29",
+            "2017-07-28"
+          ],
+          "filed": 4.7,
+          "how": "the year less its three filed quarters",
+          "steps_in_its_window": [
+            [
+              "2017-07-12",
+              1.2058
+            ],
+            [
+              "2017-10-12",
+              1.2001
+            ]
+          ],
+          "steps_together": 2.4059,
+          "largest_split_factor": 1.0,
+          "looks_like": "several payments filed as one (a year or half-year declared at once)"
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "CUZ",
+      "in_the_sample": true,
+      "steps_in_the_year": 5,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 1
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "ENH",
+      "in_the_sample": true,
+      "steps_in_the_year": 1,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 1,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "GXP",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "JOY",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 0,
+      "too_small_to_judge": 1,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "MDRX",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "OGS",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "paid, by quarter",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "RGA",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "SPN",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "UE",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 2,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 1
+    },
+    {
+      "index": "sp400",
+      "year": 2017,
+      "key": "WOOF",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "ASH",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "CBT",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "CVLT",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "ENS",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "paid, by quarter",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "HELE",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "KLXI",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "MIK",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "OGE",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "RGLD",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "STE",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "TXCP",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2018,
+      "key": "WOLF",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "ASGN",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "CC",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "CW",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "EWBC",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "HQY",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "LECO",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "MPWR",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "ORI",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "paid, by quarter",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "RNR",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "STLD",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "TXCP",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2019,
+      "key": "WOLF",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "ARWR",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "CBT",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "paid, by quarter",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "CSL",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "paid, by quarter",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "EQT",
+      "in_the_sample": true,
+      "steps_in_the_year": 1,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 0,
+      "missing": 0,
+      "too_small_to_judge": 1,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "GNW",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "KBH",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "MKSI",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 4,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "OHI",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "route": "declared, by quarter (the registered rule)",
+      "matched": 3,
+      "missing": 0,
+      "too_small_to_judge": 0,
+      "matched_by_several_steps": 0
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "REZI",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "SMTC",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "TREX",
+      "in_the_sample": true,
+      "steps_in_the_year": 0,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    },
+    {
+      "index": "sp400",
+      "year": 2020,
+      "key": "WLY",
+      "in_the_sample": true,
+      "steps_in_the_year": 4,
+      "not_judged": "its filings give no per-share dividend fact for the year under either tag"
+    }
+  ]
+}

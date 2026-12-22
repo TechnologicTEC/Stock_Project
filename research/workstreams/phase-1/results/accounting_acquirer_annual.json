@@ -1,0 +1,83 @@
+{
+  "run": {
+    "repo_commit": "32a2a064ac4ae48e7482da5f46e7feb7cae0b94e",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "passages gathered for the lead to read; nothing is decided here",
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 4
+  },
+  "rows": [
+    {
+      "key": "BLK",
+      "new": "0002012383",
+      "new_name": "BlackRock, Inc.",
+      "notice_filed": "2024-10-01",
+      "annual_report": "10-K 2025-02-25 0000950170-25-026584",
+      "passages": [],
+      "chars": 603380
+    },
+    {
+      "key": "DIS",
+      "new": "0001744489",
+      "new_name": "Walt Disney Co",
+      "notice_filed": "2019-03-20",
+      "annual_report": "10-K 2019-11-20 0001744489-19-000225",
+      "passages": [],
+      "chars": 466960
+    },
+    {
+      "key": "CI",
+      "new": "0001739940",
+      "new_name": "Cigna Group",
+      "notice_filed": "2018-12-20",
+      "annual_report": "10-K 2019-02-28 0001047469-19-000792",
+      "passages": [],
+      "chars": 675128
+    },
+    {
+      "key": "DINO",
+      "new": "0001915657",
+      "new_name": "HF Sinclair Corp",
+      "notice_filed": "2022-03-14",
+      "annual_report": "10-K 2023-02-28 0001915657-23-000015",
+      "passages": [],
+      "chars": 559959
+    },
+    {
+      "key": "VNOM",
+      "new": "0002074176",
+      "new_name": "Viper Energy, Inc.",
+      "notice_filed": "2025-08-19",
+      "annual_report": "10-K 2026-02-25 0002074176-26-000010",
+      "passages": [],
+      "chars": 387904
+    },
+    {
+      "key": "RCM",
+      "new": "0001910851",
+      "new_name": "R1 RCM Inc. /DE",
+      "notice_filed": "2022-06-21",
+      "annual_report": "10-K 2023-02-16 0001628280-23-003926",
+      "passages": [],
+      "chars": 380744
+    },
+    {
+      "key": "QDEL",
+      "new": "0001906324",
+      "new_name": "QuidelOrtho Corp",
+      "notice_filed": "2022-05-27",
+      "annual_report": "10-K 2023-02-23 0001906324-23-000014",
+      "passages": [],
+      "chars": 493427
+    }
+  ]
+}

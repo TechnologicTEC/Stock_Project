@@ -1,0 +1,188 @@
+{
+  "source": "Alpaca daily bars, adjustment=split, by an earlier ticker, read only, by research/workstreams/phase-1/pull_prices_earlier.py",
+  "pulled_at": "2026-12-11T07:29:28.316079+00:00",
+  "files": [
+    {
+      "file": "AA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 57421,
+      "sha256": "e04fcde0f73d872936583b6e0bc3f69e490c09e10521ffeb611d9ca7d563e21a"
+    },
+    {
+      "file": "APTV.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 25591,
+      "sha256": "1e98b27b96a884b795468010d2dcd8af83b216d650179da47940f88c16ce4456"
+    },
+    {
+      "file": "ASH.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 58034,
+      "sha256": "c38ffe268ec4081be314b34311b1b36d631b56542cd3ea8ea5f0b622deba775c"
+    },
+    {
+      "file": "BBWI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 57541,
+      "sha256": "18c048c878b0abddf07d4fbcacb627174280f9f060f744a04889d90810a6480b"
+    },
+    {
+      "file": "BMS.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 17852,
+      "sha256": "59d9d6111dfba9bfcf57fb62a62e87e42c1969a4e970466990028ee33b3fc06d"
+    },
+    {
+      "file": "COR@2021-12-28.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 59824,
+      "sha256": "08450c781da6e9aafbc4315bf9400deefe03158267da47803b8d3632841d171d"
+    },
+    {
+      "file": "CXT.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 58469,
+      "sha256": "e5716e4fade100d5b22dca110877b569ca3dc7c941bfccb43457f8c09a0dac6c"
+    },
+    {
+      "file": "DD.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 60251,
+      "sha256": "676544157de15d0987ce509666039213df7ab8d077040981226e60853891f85a"
+    },
+    {
+      "file": "DHC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 2785,
+      "sha256": "79ce065b5b313066d0a51068605624c7a0b5295afcb2b20a83a3f5c983dba4f4"
+    },
+    {
+      "file": "DOC@2024-03-01.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 43077,
+      "sha256": "61791545437681c371cdf2e3da6d8b26015e2404f4874017bb200913685f9293"
+    },
+    {
+      "file": "FTI.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 56864,
+      "sha256": "bda6b985ce732e026fffc9d7c6b4efd2b682f5789e6909662e961dcecdd1dab0"
+    },
+    {
+      "file": "JHG.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 7555,
+      "sha256": "bd9b5745b9416b5d617310ea2e40436adc22eab294457b03b45dc82a85fd8db9"
+    },
+    {
+      "file": "LIN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 15757,
+      "sha256": "d52d04670311a6614d2f67cc8700622898aad1dc18e71e32f2c17504ad7fc19f"
+    },
+    {
+      "file": "PRG.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 46936,
+      "sha256": "96feb4bcb0cc01f7b6b65f5d48396eb55f3e4f5aa3765f307b058aea05589bae"
+    },
+    {
+      "file": "Q.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 59660,
+      "sha256": "df72d91b682d2935bdda4576feb6bd5d7c6e29486347580b9051842076f06dfc"
+    },
+    {
+      "file": "SKYD.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 50543,
+      "sha256": "5d119298bdc48929def6b084a02e3e10838e5b14bdcf1c7a35effc9086e8f8fc"
+    },
+    {
+      "file": "SNDK.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 2069,
+      "sha256": "a0623b7e7e6b3c4ffd40a7fe91e2999c68613c3b9ece1dcdf483205a6ed30bb1"
+    },
+    {
+      "file": "SVC.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 2783,
+      "sha256": "a3d752dca3c1d6a37a0dba3b4acef63d9334863d798cedb0dcd213406179efaa"
+    },
+    {
+      "file": "TCF.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 18990,
+      "sha256": "b86de59206b59d9e4b63583bf347740ec2b1da311e7ae55beffa3e6fbb611563"
+    },
+    {
+      "file": "TFCFA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 57499,
+      "sha256": "bd3c0bf5a9ba49ba19882284749b2960f126bd5c4606e7eb381b0a842c9c16d4"
+    },
+    {
+      "file": "TLN.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 4993,
+      "sha256": "80baa18b8bd91d623e53409131915d0135b36ec2bf93d6fa0a35fd06f382b746"
+    },
+    {
+      "file": "UAA.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 56221,
+      "sha256": "928755a0630492c80840135d0596dd135f2d0fd7cee5e2f53502bfabfd92cd20"
+    },
+    {
+      "file": "VAL.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 57130,
+      "sha256": "18977bff937396f2f8d1cef8423265c2926bd9e417f9478338ea18ba1f5ce3c1"
+    },
+    {
+      "file": "VTRS.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 25865,
+      "sha256": "ced1c7280ea6122861d8cf1c234afff523cd0976503490ee656afc5c3875ac22"
+    },
+    {
+      "file": "WLY.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 32829,
+      "sha256": "3daeb0bb74e627647736e63502db6398736181ee6dba9e7e93efd23d70c19aff"
+    },
+    {
+      "file": "XL.json",
+      "rows": 1,
+      "query": "StockBarsRequest(adjustment=split, 2016-01-04..2026-11-30)",
+      "bytes": 3096,
+      "sha256": "8fdcc33049bbff35a454ce4b57c8e5e1c5c48bd3e4308fa5c924ba33f08c7903"
+    }
+  ]
+}

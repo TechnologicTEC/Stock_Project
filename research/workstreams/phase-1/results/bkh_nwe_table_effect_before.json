@@ -1,0 +1,99 @@
+{
+  "run": {
+    "repo_commit": "1b9b65861bafa17dd12df895225563a501c625c9",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "counts of filing days only; no price, return or score is read or computed",
+  "the_table_as_found": "the rows are NOT in the table yet: the counts show how it stands before",
+  "rows_in_the_table": {
+    "BKH": [],
+    "NWE": []
+  },
+  "the_number_each_has_today": {
+    "BKH": null,
+    "NWE": null
+  },
+  "reports_in_each_facts_file": {},
+  "each": {
+    "BKH": {
+      "sp400": {
+        "by_group": {
+          "all": {
+            "member_months": 132,
+            "meant_a_number_with_the_keys_rows_left_out": 0,
+            "means_a_number": 0,
+            "the_number_has_a_facts_file": 0,
+            "an_annual_report_filed_by_the_as_of_day": 0,
+            "a_year_of_quarters_filed_by_the_as_of_day": 0
+          },
+          "entered_before_2021_09": {
+            "member_months": 68,
+            "meant_a_number_with_the_keys_rows_left_out": 0,
+            "means_a_number": 0,
+            "the_number_has_a_facts_file": 0,
+            "an_annual_report_filed_by_the_as_of_day": 0,
+            "a_year_of_quarters_filed_by_the_as_of_day": 0
+          },
+          "entered_from_2021_09": {
+            "member_months": 64,
+            "meant_a_number_with_the_keys_rows_left_out": 0,
+            "means_a_number": 0,
+            "the_number_has_a_facts_file": 0,
+            "an_annual_report_filed_by_the_as_of_day": 0,
+            "a_year_of_quarters_filed_by_the_as_of_day": 0
+          }
+        },
+        "member_months_by_number": {}
+      }
+    },
+    "NWE": {
+      "sp400": {
+        "by_group": {
+          "all": {
+            "member_months": 123,
+            "meant_a_number_with_the_keys_rows_left_out": 0,
+            "means_a_number": 0,
+            "the_number_has_a_facts_file": 0,
+            "an_annual_report_filed_by_the_as_of_day": 0,
+            "a_year_of_quarters_filed_by_the_as_of_day": 0
+          },
+          "entered_before_2021_09": {
+            "member_months": 59,
+            "meant_a_number_with_the_keys_rows_left_out": 0,
+            "means_a_number": 0,
+            "the_number_has_a_facts_file": 0,
+            "an_annual_report_filed_by_the_as_of_day": 0,
+            "a_year_of_quarters_filed_by_the_as_of_day": 0
+          },
+          "entered_from_2021_09": {
+            "member_months": 64,
+            "meant_a_number_with_the_keys_rows_left_out": 0,
+            "means_a_number": 0,
+            "the_number_has_a_facts_file": 0,
+            "an_annual_report_filed_by_the_as_of_day": 0,
+            "a_year_of_quarters_filed_by_the_as_of_day": 0
+          }
+        },
+        "member_months_by_number": {},
+        "months_entered_from_the_change_of_2_october_2023": {
+          "months": 0,
+          "as_they_are": {
+            "an_annual_report": 0,
+            "a_year_of_quarters": 0
+          },
+          "if_the_earlier_companys_reports_were_carried_on": {
+            "an_annual_report": 0,
+            "a_year_of_quarters": 0
+          }
+        }
+      }
+    }
+  }
+}

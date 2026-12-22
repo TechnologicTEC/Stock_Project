@@ -1,0 +1,784 @@
+{
+  "run": {
+    "repo_commit": "1372e7d35c582d1e961ac884c4ddb0b1779b1a4c",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring and research.lab.spy_record's, committed before the record's rows of SPY were read",
+  "the_list": {
+    "file": "cash_dividends.json",
+    "sha256": "804438e2c8f2a7b14dc8244b46a50f6676a618031027845379cf118ec6bef8db",
+    "rows": 41
+  },
+  "the_record": {
+    "file": "spdr-etf-historical-distributions.xlsx",
+    "address": "https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx",
+    "downloaded_at_utc": "2026-12-12T08:44:24+00:00",
+    "sha256": "7012b78bb2fea80ba3c341f571c26e22a90f60923a94cabfcf6ed2c900efdc3a",
+    "rows_of_spy": 136,
+    "first_ex_date": "1993-03-19",
+    "last_ex_date": "2026-09-18",
+    "decimal_places_printed": [
+      6
+    ]
+  },
+  "the_bars": [
+    "2016-01-04",
+    "2026-11-30"
+  ],
+  "held": {
+    "listed_rows": 41,
+    "agree": 41,
+    "differ": [],
+    "not_listed": [
+      {
+        "ex_date": "2016-03-18",
+        "record": "1.049604",
+        "capital_gain": 0.0
+      },
+      {
+        "ex_date": "2018-06-15",
+        "record": "1.245568",
+        "capital_gain": 0.0
+      }
+    ],
+    "record_rows": 136,
+    "record_rows_inside_the_bars": 43,
+    "record_rows_with_a_capital_gain": [],
+    "listed": [
+      {
+        "ex_date": "2016-06-17",
+        "listed": 1.078442,
+        "record": "1.078442",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2016-09-16",
+        "listed": 1.082068,
+        "record": "1.082068",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2016-12-16",
+        "listed": 1.32893,
+        "record": "1.328930",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2017-03-17",
+        "listed": 1.033118,
+        "record": "1.033118",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2017-06-16",
+        "listed": 1.183108,
+        "record": "1.183108",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2017-09-15",
+        "listed": 1.234574,
+        "record": "1.234574",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2017-12-15",
+        "listed": 1.351333,
+        "record": "1.351333",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2018-03-16",
+        "listed": 1.096775,
+        "record": "1.096775",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2018-09-21",
+        "listed": 1.322611,
+        "record": "1.322611",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2018-12-21",
+        "listed": 1.435429,
+        "record": "1.435429",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2019-03-15",
+        "listed": 1.233119,
+        "record": "1.233119",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2019-06-21",
+        "listed": 1.43164,
+        "record": "1.431640",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2019-09-20",
+        "listed": 1.383619,
+        "record": "1.383619",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2019-12-20",
+        "listed": 1.569992,
+        "record": "1.569992",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2020-03-20",
+        "listed": 1.405559,
+        "record": "1.405559",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2020-06-19",
+        "listed": 1.3662419,
+        "record": "1.366242",
+        "gap": -1.0000000005838672e-07,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2020-09-18",
+        "listed": 1.339224,
+        "record": "1.339224",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2020-12-18",
+        "listed": 1.58,
+        "record": "1.580000",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2021-03-19",
+        "listed": 1.277788,
+        "record": "1.277788",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2021-06-18",
+        "listed": 1.375875,
+        "record": "1.375875",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2021-09-17",
+        "listed": 1.428117,
+        "record": "1.428117",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2021-12-17",
+        "listed": 1.636431,
+        "record": "1.636431",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2022-03-18",
+        "listed": 1.366009,
+        "record": "1.366009",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2022-06-17",
+        "listed": 1.576871,
+        "record": "1.576871",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2022-09-16",
+        "listed": 1.596398,
+        "record": "1.596398",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2022-12-16",
+        "listed": 1.7814,
+        "record": "1.781400",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2023-03-17",
+        "listed": 1.506204,
+        "record": "1.506204",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2023-06-16",
+        "listed": 1.638367,
+        "record": "1.638367",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2023-09-15",
+        "listed": 1.583169,
+        "record": "1.583169",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2023-12-15",
+        "listed": 1.906073,
+        "record": "1.906073",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2024-03-15",
+        "listed": 1.594937,
+        "record": "1.594937",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2024-06-21",
+        "listed": 1.759024,
+        "record": "1.759024",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2024-09-20",
+        "listed": 1.745531,
+        "record": "1.745531",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2024-12-20",
+        "listed": 1.965548,
+        "record": "1.965548",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2025-03-21",
+        "listed": 1.695528,
+        "record": "1.695528",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2025-06-20",
+        "listed": 1.761117,
+        "record": "1.761117",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2025-09-19",
+        "listed": 1.831114,
+        "record": "1.831114",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2025-12-19",
+        "listed": 1.993368,
+        "record": "1.993368",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2026-03-20",
+        "listed": 1.796999,
+        "record": "1.796999",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2026-06-18",
+        "listed": 1.903516,
+        "record": "1.903516",
+        "gap": 0.0,
+        "reads": "agrees"
+      },
+      {
+        "ex_date": "2026-09-18",
+        "listed": 1.888834,
+        "record": "1.888834",
+        "gap": 0.0,
+        "reads": "agrees"
+      }
+    ]
+  },
+  "what_follows": {
+    "carry_on": true,
+    "stops": []
+  },
+  "stated_totals": {
+    "table": "spy_stated_totals.csv",
+    "rows": 13,
+    "each_is_its_filings_figure": true,
+    "of_the_list": [
+      {
+        "period_end": "2016-03-31",
+        "months": 6,
+        "first_day": "2015-10-01",
+        "filing": "0001193125-16-605805",
+        "stated": 2.26,
+        "dividends": 0,
+        "ex_dates": [],
+        "sum": 0,
+        "stated_less_sum": 2.26,
+        "agrees": false
+      },
+      {
+        "period_end": "2016-09-30",
+        "months": 12,
+        "first_day": "2015-10-01",
+        "filing": "0001193125-16-777823",
+        "stated": 4.42,
+        "dividends": 2,
+        "ex_dates": [
+          "2016-06-17",
+          "2016-09-16"
+        ],
+        "sum": 2.16051,
+        "stated_less_sum": 2.25949,
+        "agrees": false
+      },
+      {
+        "period_end": "2017-09-30",
+        "months": 12,
+        "first_day": "2016-10-01",
+        "filing": "0001193125-17-355427",
+        "stated": 4.78,
+        "dividends": 4,
+        "ex_dates": [
+          "2016-12-16",
+          "2017-03-17",
+          "2017-06-16",
+          "2017-09-15"
+        ],
+        "sum": 4.77973,
+        "stated_less_sum": 0.00027,
+        "agrees": true
+      },
+      {
+        "period_end": "2018-09-30",
+        "months": 12,
+        "first_day": "2017-10-01",
+        "filing": "0001193125-18-334730",
+        "stated": 5.02,
+        "dividends": 3,
+        "ex_dates": [
+          "2017-12-15",
+          "2018-03-16",
+          "2018-09-21"
+        ],
+        "sum": 3.770719,
+        "stated_less_sum": 1.249281,
+        "agrees": false
+      },
+      {
+        "period_end": "2019-09-30",
+        "months": 12,
+        "first_day": "2018-10-01",
+        "filing": "0001193125-19-302203",
+        "stated": 5.48,
+        "dividends": 4,
+        "ex_dates": [
+          "2018-12-21",
+          "2019-03-15",
+          "2019-06-21",
+          "2019-09-20"
+        ],
+        "sum": 5.483807,
+        "stated_less_sum": -0.003807,
+        "agrees": true
+      },
+      {
+        "period_end": "2020-09-30",
+        "months": 12,
+        "first_day": "2019-10-01",
+        "filing": "0001193125-20-305082",
+        "stated": 5.68,
+        "dividends": 4,
+        "ex_dates": [
+          "2019-12-20",
+          "2020-03-20",
+          "2020-06-19",
+          "2020-09-18"
+        ],
+        "sum": 5.681017,
+        "stated_less_sum": -0.001017,
+        "agrees": true
+      },
+      {
+        "period_end": "2021-09-30",
+        "months": 12,
+        "first_day": "2020-10-01",
+        "filing": "0001193125-21-342303",
+        "stated": 5.66,
+        "dividends": 4,
+        "ex_dates": [
+          "2020-12-18",
+          "2021-03-19",
+          "2021-06-18",
+          "2021-09-17"
+        ],
+        "sum": 5.66178,
+        "stated_less_sum": -0.00178,
+        "agrees": true
+      },
+      {
+        "period_end": "2022-09-30",
+        "months": 12,
+        "first_day": "2021-10-01",
+        "filing": "0001193125-22-293237",
+        "stated": 6.18,
+        "dividends": 4,
+        "ex_dates": [
+          "2021-12-17",
+          "2022-03-18",
+          "2022-06-17",
+          "2022-09-16"
+        ],
+        "sum": 6.175709,
+        "stated_less_sum": 0.004291,
+        "agrees": true
+      },
+      {
+        "period_end": "2023-09-30",
+        "months": 12,
+        "first_day": "2022-10-01",
+        "filing": "0001193125-23-285083",
+        "stated": 6.51,
+        "dividends": 4,
+        "ex_dates": [
+          "2022-12-16",
+          "2023-03-17",
+          "2023-06-16",
+          "2023-09-15"
+        ],
+        "sum": 6.50914,
+        "stated_less_sum": 0.00086,
+        "agrees": true
+      },
+      {
+        "period_end": "2024-09-30",
+        "months": 12,
+        "first_day": "2023-10-01",
+        "filing": "0001193125-24-266771",
+        "stated": 7.01,
+        "dividends": 4,
+        "ex_dates": [
+          "2023-12-15",
+          "2024-03-15",
+          "2024-06-21",
+          "2024-09-20"
+        ],
+        "sum": 7.005565,
+        "stated_less_sum": 0.004435,
+        "agrees": true
+      },
+      {
+        "period_end": "2025-09-30",
+        "months": 12,
+        "first_day": "2024-10-01",
+        "filing": "0001193125-25-297563",
+        "stated": 7.25,
+        "dividends": 4,
+        "ex_dates": [
+          "2024-12-20",
+          "2025-03-21",
+          "2025-06-20",
+          "2025-09-19"
+        ],
+        "sum": 7.253307,
+        "stated_less_sum": -0.003307,
+        "agrees": true
+      },
+      {
+        "period_end": "2026-03-31",
+        "months": 6,
+        "first_day": "2025-10-01",
+        "filing": "0001193125-26-247066",
+        "stated": 5.62,
+        "dividends": 2,
+        "ex_dates": [
+          "2025-12-19",
+          "2026-03-20"
+        ],
+        "sum": 3.790367,
+        "stated_less_sum": 1.829633,
+        "agrees": false
+      },
+      {
+        "period_end": "2026-09-30",
+        "months": 12,
+        "first_day": "2025-10-01",
+        "filing": "0001193125-26-480231",
+        "stated": 7.58,
+        "dividends": 4,
+        "ex_dates": [
+          "2025-12-19",
+          "2026-03-20",
+          "2026-06-18",
+          "2026-09-18"
+        ],
+        "sum": 7.582717,
+        "stated_less_sum": -0.002717,
+        "agrees": true
+      }
+    ],
+    "of_the_record": [
+      {
+        "period_end": "2016-03-31",
+        "months": 6,
+        "first_day": "2015-10-01",
+        "filing": "0001193125-16-605805",
+        "stated": 2.26,
+        "dividends": 2,
+        "ex_dates": [
+          "2015-12-18",
+          "2016-03-18"
+        ],
+        "sum": 2.261154,
+        "stated_less_sum": -0.001154,
+        "agrees": true
+      },
+      {
+        "period_end": "2016-09-30",
+        "months": 12,
+        "first_day": "2015-10-01",
+        "filing": "0001193125-16-777823",
+        "stated": 4.42,
+        "dividends": 4,
+        "ex_dates": [
+          "2015-12-18",
+          "2016-03-18",
+          "2016-06-17",
+          "2016-09-16"
+        ],
+        "sum": 4.421664,
+        "stated_less_sum": -0.001664,
+        "agrees": true
+      },
+      {
+        "period_end": "2017-09-30",
+        "months": 12,
+        "first_day": "2016-10-01",
+        "filing": "0001193125-17-355427",
+        "stated": 4.78,
+        "dividends": 4,
+        "ex_dates": [
+          "2016-12-16",
+          "2017-03-17",
+          "2017-06-16",
+          "2017-09-15"
+        ],
+        "sum": 4.77973,
+        "stated_less_sum": 0.00027,
+        "agrees": true
+      },
+      {
+        "period_end": "2018-09-30",
+        "months": 12,
+        "first_day": "2017-10-01",
+        "filing": "0001193125-18-334730",
+        "stated": 5.02,
+        "dividends": 4,
+        "ex_dates": [
+          "2017-12-15",
+          "2018-03-16",
+          "2018-06-15",
+          "2018-09-21"
+        ],
+        "sum": 5.016287,
+        "stated_less_sum": 0.003713,
+        "agrees": true
+      },
+      {
+        "period_end": "2019-09-30",
+        "months": 12,
+        "first_day": "2018-10-01",
+        "filing": "0001193125-19-302203",
+        "stated": 5.48,
+        "dividends": 4,
+        "ex_dates": [
+          "2018-12-21",
+          "2019-03-15",
+          "2019-06-21",
+          "2019-09-20"
+        ],
+        "sum": 5.483807,
+        "stated_less_sum": -0.003807,
+        "agrees": true
+      },
+      {
+        "period_end": "2020-09-30",
+        "months": 12,
+        "first_day": "2019-10-01",
+        "filing": "0001193125-20-305082",
+        "stated": 5.68,
+        "dividends": 4,
+        "ex_dates": [
+          "2019-12-20",
+          "2020-03-20",
+          "2020-06-19",
+          "2020-09-18"
+        ],
+        "sum": 5.681017,
+        "stated_less_sum": -0.001017,
+        "agrees": true
+      },
+      {
+        "period_end": "2021-09-30",
+        "months": 12,
+        "first_day": "2020-10-01",
+        "filing": "0001193125-21-342303",
+        "stated": 5.66,
+        "dividends": 4,
+        "ex_dates": [
+          "2020-12-18",
+          "2021-03-19",
+          "2021-06-18",
+          "2021-09-17"
+        ],
+        "sum": 5.66178,
+        "stated_less_sum": -0.00178,
+        "agrees": true
+      },
+      {
+        "period_end": "2022-09-30",
+        "months": 12,
+        "first_day": "2021-10-01",
+        "filing": "0001193125-22-293237",
+        "stated": 6.18,
+        "dividends": 4,
+        "ex_dates": [
+          "2021-12-17",
+          "2022-03-18",
+          "2022-06-17",
+          "2022-09-16"
+        ],
+        "sum": 6.175709,
+        "stated_less_sum": 0.004291,
+        "agrees": true
+      },
+      {
+        "period_end": "2023-09-30",
+        "months": 12,
+        "first_day": "2022-10-01",
+        "filing": "0001193125-23-285083",
+        "stated": 6.51,
+        "dividends": 4,
+        "ex_dates": [
+          "2022-12-16",
+          "2023-03-17",
+          "2023-06-16",
+          "2023-09-15"
+        ],
+        "sum": 6.50914,
+        "stated_less_sum": 0.00086,
+        "agrees": true
+      },
+      {
+        "period_end": "2024-09-30",
+        "months": 12,
+        "first_day": "2023-10-01",
+        "filing": "0001193125-24-266771",
+        "stated": 7.01,
+        "dividends": 4,
+        "ex_dates": [
+          "2023-12-15",
+          "2024-03-15",
+          "2024-06-21",
+          "2024-09-20"
+        ],
+        "sum": 7.005565,
+        "stated_less_sum": 0.004435,
+        "agrees": true
+      },
+      {
+        "period_end": "2025-09-30",
+        "months": 12,
+        "first_day": "2024-10-01",
+        "filing": "0001193125-25-297563",
+        "stated": 7.25,
+        "dividends": 4,
+        "ex_dates": [
+          "2024-12-20",
+          "2025-03-21",
+          "2025-06-20",
+          "2025-09-19"
+        ],
+        "sum": 7.253307,
+        "stated_less_sum": -0.003307,
+        "agrees": true
+      },
+      {
+        "period_end": "2026-03-31",
+        "months": 6,
+        "first_day": "2025-10-01",
+        "filing": "0001193125-26-247066",
+        "stated": 5.62,
+        "dividends": 2,
+        "ex_dates": [
+          "2025-12-19",
+          "2026-03-20"
+        ],
+        "sum": 3.790367,
+        "stated_less_sum": 1.829633,
+        "agrees": false
+      },
+      {
+        "period_end": "2026-09-30",
+        "months": 12,
+        "first_day": "2025-10-01",
+        "filing": "0001193125-26-480231",
+        "stated": 7.58,
+        "dividends": 4,
+        "ex_dates": [
+          "2025-12-19",
+          "2026-03-20",
+          "2026-06-18",
+          "2026-09-18"
+        ],
+        "sum": 7.582717,
+        "stated_less_sum": -0.002717,
+        "agrees": true
+      }
+    ]
+  }
+}

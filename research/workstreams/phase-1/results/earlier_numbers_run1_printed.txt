@@ -1,0 +1,76 @@
+searched: 21 | settled: 20 | SEC calls: {'filing_indexes': 24, 'older_filing_lists': 41, 'annual_reports': 41, 'company_facts': 19} | errors: {}
+
+XOM (128 name-dates, 2016-01-04 to 2026-07-31; held 0002115436 ExxonMobil Holdings Corp, first report 2026-08-03; tickers ['XOM']): 1 candidate(s) dated ticker lists -> 0000034088 EXXON MOBIL CORP [automatic] filings saved: True
+   0000034088 EXXON MOBIL CORP                   former ['EXXON CORP (to 1999-11-30)'] | periodic {'count': 131, 'first_filed': '1994-03-11', 'last_filed': '2026-08-03', 'filed_in_the_months_without_a_report': 42} | ticker stated: ['2015-02-25 NOT STATED', '2026-02-18 cover']
+
+BLK (107 name-dates, 2016-01-04 to 2024-10-31; held 0002012383 BlackRock, Inc., first report 2024-11-06; tickers ['BLK']): 1 candidate(s) dated ticker lists -> 0001364742 BlackRock Finance, Inc. [automatic] filings saved: True
+   0001364742 BlackRock Finance, Inc.            former ['BlackRock Inc. (to 2024-09-26)', 'BlackRock, Inc. (to 2006 | periodic {'count': 72, 'first_filed': '2006-11-14', 'last_filed': '2024-08-06', 'filed_in_the_months_without_a_report': 35} | ticker stated: ['2015-02-27 body', '2024-02-23 body+cover']
+
+PNFP (105 name-dates, 2017-07-03 to 2026-02-27; held 0002082866 Pinnacle Financial Partners, Inc., first report 2026-03-02; tickers ['PNFP']): 1 candidate(s) dated ticker lists -> 0001115055 PINNACLE FINANCIAL PARTNERS INC [automatic] filings saved: True
+   0001115055 PINNACLE FINANCIAL PARTNERS INC    former [] | periodic {'count': 87, 'first_filed': '2004-05-06', 'last_filed': '2025-11-04', 'filed_in_the_months_without_a_report': 34} | ticker stated: ['2017-02-27 body', '2025-02-25 body+cover']
+
+DINO (77 name-dates, 2016-01-04 to 2022-04-29; held 0001915657 HF Sinclair Corp, first report 2022-05-09; tickers ['DINO', 'HFC']): 1 candidate(s) dated ticker lists -> 0000048039 HollyFrontier Corp [automatic] filings saved: True
+   0000048039 HollyFrontier Corp                 former ['HOLLY CORP (to 2011-06-29)'] | periodic {'count': 113, 'first_filed': '1994-03-11', 'last_filed': '2022-02-23', 'filed_in_the_months_without_a_report': 25} | ticker stated: ['2015-02-25 body+cover', '2022-02-23 body+cover']
+
+APA (65 name-dates, 2016-01-04 to 2021-04-30; held 0001841666 APA Corp, first report 2021-05-07; tickers ['APA']): 1 candidate(s) dated ticker lists -> 0000006769 APACHE CORP [automatic] filings saved: True
+   0000006769 APACHE CORP                        former [] | periodic {'count': 124, 'first_filed': '1994-03-21', 'last_filed': '2024-11-07', 'filed_in_the_months_without_a_report': 21} | ticker stated: ['2015-02-27 body', '2021-02-26 cover']
+
+TKO (63 name-dates, 2018-09-04 to 2023-10-31; held 0001973266 TKO Group Holdings, Inc., first report 2023-11-07; tickers ['TKO', 'WWE']): 1 candidate(s) dated ticker lists -> 0001091907 WORLD WRESTLING ENTERTAINMENT, LLC [automatic] filings saved: True
+   0001091907 WORLD WRESTLING ENTERTAINMENT, LLC former ['WORLD WRESTLING ENTERTAINMENTINC (to 2023-09-07)', 'WORLD  | periodic {'count': 96, 'first_filed': '1999-12-13', 'last_filed': '2023-08-02', 'filed_in_the_months_without_a_report': 20} | ticker stated: ['2018-02-08 body', '2023-02-02 body+cover']
+
+XRX (47 name-dates, 2016-01-04 to 2019-10-31; held 0001770450 Xerox Holdings Corp, first report 2019-11-06; tickers ['XRX']): 1 candidate(s) by name (exact) -> 0000108772 XEROX CORP [automatic] filings saved: True
+   0000108772 XEROX CORP                         former [] | periodic {'count': 128, 'first_filed': '1995-03-30', 'last_filed': '2026-11-05', 'filed_in_the_months_without_a_report': 15} | ticker stated: ['2015-02-24 NOT STATED', '2020-02-28 cover']
+
+SKYD (45 name-dates, 2021-09-01 to 2025-04-30; held 0002041610 Skydance Corp, first report 2025-05-14; tickers ['SKYD', 'VIAC', 'PARA']): 1 candidate(s) dated ticker lists -> 0000813828 Paramount Global [automatic] filings saved: True
+   0000813828 Paramount Global                   former ['ViacomCBS Inc. (to 2022-02-15)', 'CBS CORP (to 2019-12-04) | periodic {'count': 127, 'first_filed': '1994-03-31', 'last_filed': '2025-07-31', 'filed_in_the_months_without_a_report': 14} | ticker stated: ['2021-02-24 body+cover', '2025-02-26 body+cover']
+
+DIS (41 name-dates, 2016-01-04 to 2019-04-30; held 0001744489 Walt Disney Co, first report 2019-05-08; tickers ['DIS']): 3 candidate(s) by name (exact) -> 0001001039 TWDC Enterprises 18 Corp. [automatic] filings saved: True
+   0000029082 DISNEY ENTERPRISES INC             former ['DISNEY WALT CO (to 1996-01-05)'] | periodic {'count': 9, 'first_filed': '1993-12-22', 'last_filed': '1995-12-19', 'filed_in_the_months_without_a_report': 0} | ticker stated: []
+   0000926480 WALT DISNEY CO                     former [] | periodic {'count': 0, 'first_filed': None, 'last_filed': None, 'filed_in_the_months_without_a_report': 0} | ticker stated: []
+   0001001039 TWDC Enterprises 18 Corp.          former ['WALT DISNEY CO/ (to 2019-03-18)', 'DC HOLDCO INC (to 1996- | periodic {'count': 93, 'first_filed': '1996-02-14', 'last_filed': '2019-02-05', 'filed_in_the_months_without_a_report': 13} | ticker stated: ['2015-11-25 body', '2018-11-21 body']
+
+STE (41 name-dates, 2016-01-04 to 2019-04-30; held 0001757898 STERIS plc, first report 2019-05-30; tickers ['STE']): 2 candidate(s) by name (exact) -> None None [NOT SETTLED]
+   0000815065 STERIS CORP                        former [] | periodic {'count': 79, 'first_filed': '1996-06-25', 'last_filed': '2015-10-30', 'filed_in_the_months_without_a_report': 0} | ticker stated: ['2015-05-27 body']
+   0001624899 STERIS Ltd                         former ['Steris plc (to 2019-04-08)', 'STERIS plc (to 2019-04-08)', | periodic {'count': 13, 'first_filed': '2016-02-09', 'last_filed': '2019-02-11', 'filed_in_the_months_without_a_report': 13} | ticker stated: ['2016-05-31 body', '2018-05-30 body']
+
+CI (38 name-dates, 2016-01-04 to 2019-01-31; held 0001739940 Cigna Group, first report 2019-02-28; tickers ['CI']): 1 candidate(s) by name (exact) -> 0000701221 Cigna Holding Co [automatic] filings saved: True
+   0000701221 Cigna Holding Co                   former ['CIGNA CORP (to 2018-12-19)'] | periodic {'count': 100, 'first_filed': '1994-03-25', 'last_filed': '2018-11-01', 'filed_in_the_months_without_a_report': 12} | ticker stated: ['2015-02-26 body', '2018-02-28 body']
+
+WRK (35 name-dates, 2016-01-04 to 2018-10-31; held 0001732845 WestRock Co, first report 2018-11-16; tickers ['WRK']): 1 candidate(s) by name (exact) -> 0001636023 WRKCo Inc. [automatic] filings saved: True
+   0001636023 WRKCo Inc.                         former ['WestRock Co (to 2018-11-01)', 'Rome-Milan Holdings, Inc. ( | periodic {'count': 13, 'first_filed': '2015-08-10', 'last_filed': '2018-08-03', 'filed_in_the_months_without_a_report': 11} | ticker stated: ['2015-11-27 body+cover', '2017-11-20 body']
+
+AVGO (30 name-dates, 2016-01-04 to 2018-05-31; held 0001730168 Broadcom Inc., first report 2018-06-14; tickers ['AVGO']): 2 candidate(s) by name (exact) -> 0001649338 Broadcom Pte. Ltd. [automatic] filings saved: True
+   0001054374 BROADCOM CORP                      former [] | periodic {'count': 71, 'first_filed': '1998-05-15', 'last_filed': '2015-10-26', 'filed_in_the_months_without_a_report': 0} | ticker stated: ['2015-01-29 NOT STATED']
+   0001649338 Broadcom Pte. Ltd.                 former ['Broadcom Ltd (to 2018-04-04)', 'Pavonia Ltd (to 2015-10-20 | periodic {'count': 9, 'first_filed': '2016-03-10', 'last_filed': '2018-03-15', 'filed_in_the_months_without_a_report': 9} | ticker stated: ['2016-12-23 body', '2017-12-21 body']
+
+QDEL (26 name-dates, 2020-07-01 to 2022-07-29; held 0001906324 QuidelOrtho Corp, first report 2022-08-05; tickers ['QDEL']): 1 candidate(s) dated ticker lists -> 0000353569 QUIDEL CORP /DE/ [automatic] filings saved: True
+   0000353569 QUIDEL CORP /DE/                   former [] | periodic {'count': 108, 'first_filed': '1995-08-14', 'last_filed': '2022-05-05', 'filed_in_the_months_without_a_report': 8} | ticker stated: ['2020-02-13 body+cover', '2022-02-18 body+cover']
+
+DOW (22 name-dates, 2016-01-04 to 2019-04-30; held 0001751788 DOW INC., first report 2019-05-03; tickers ['DOW']): 2 candidate(s) by name (exact) -> 0000029915 DOW CHEMICAL CO /DE/ [automatic] filings saved: True
+   0000029915 DOW CHEMICAL CO /DE/               former [] | periodic {'count': 129, 'first_filed': '1995-03-23', 'last_filed': '2026-10-23', 'filed_in_the_months_without_a_report': 13} | ticker stated: ['2015-02-13 body', '2019-02-11 body']
+   0000936498 DOW CHEMICAL CO                    former [] | periodic {'count': 0, 'first_filed': None, 'last_filed': None, 'filed_in_the_months_without_a_report': 0} | ticker stated: []
+
+RCM (15 name-dates, 2021-06-01 to 2022-07-29; held 0001910851 R1 RCM Inc. /DE, first report 2022-08-03; tickers ['RCM']): 1 candidate(s) dated ticker lists -> 0001472595 R1 RCM Holdco Inc. [automatic] filings saved: True
+   0001472595 R1 RCM Holdco Inc.                 former ['R1 RCM INC. (to 2022-06-14)', 'Accretive Health, Inc. (to  | periodic {'count': 44, 'first_filed': '2010-08-13', 'last_filed': '2022-05-09', 'filed_in_the_months_without_a_report': 4} | ticker stated: ['2021-02-18 body+cover', '2022-02-17 body+cover']
+
+LLL (14 name-dates, 2016-01-04 to 2017-01-31; held 0001039101 L3 TECHNOLOGIES, INC., first report 2017-02-23; tickers ['LLL']): 2 candidate(s) by name (loose) -> 0001056239 L 3 COMMUNICATIONS HOLDINGS INC [automatic] filings saved: True
+   0001056239 L 3 COMMUNICATIONS HOLDINGS INC    former [] | periodic {'count': 74, 'first_filed': '1998-11-16', 'last_filed': '2016-10-27', 'filed_in_the_months_without_a_report': 4} | ticker stated: ['2015-02-26 body', '2016-02-26 body']
+   0001568647 L-3 Communications Holdings, Inc   former [] | periodic {'count': 0, 'first_filed': None, 'last_filed': None, 'filed_in_the_months_without_a_report': 0} | ticker stated: []
+
+VNOM (14 name-dates, 2024-10-01 to 2025-10-31; held 0002074176 Viper Energy, Inc., first report 2025-11-05; tickers ['VNOM']): 1 candidate(s) dated ticker lists -> 0001602065 VNOM Sub, Inc. [automatic] filings saved: True
+   0001602065 VNOM Sub, Inc.                     former ['Viper Energy, Inc. (to 2025-08-13)', 'Viper Energy Partner | periodic {'count': 45, 'first_filed': '2014-08-07', 'last_filed': '2025-08-06', 'filed_in_the_months_without_a_report': 4} | ticker stated: ['2024-02-22 body+cover', '2025-02-26 body+cover']
+
+AZPN (12 name-dates, 2021-06-01 to 2022-04-29; held 0001897982 Aspen Technology, Inc., first report 2022-05-16; tickers ['AZPN']): 1 candidate(s) dated ticker lists -> 0000929940 ASPENTECH Corp [automatic] filings saved: True
+   0000929940 ASPENTECH Corp                     former ['ASPEN TECHNOLOGY INC /DE/ (to 2022-05-13)', 'ASPEN TECHNOL | periodic {'count': 104, 'first_filed': '1996-09-30', 'last_filed': '2022-04-27', 'filed_in_the_months_without_a_report': 4} | ticker stated: ['2020-12-09 body+cover', '2021-08-18 body+cover']
+
+BG (11 name-dates, 2023-04-03 to 2024-01-31; held 0001996862 Bunge Global SA, first report 2024-02-22; tickers ['BG']): 1 candidate(s) dated ticker lists -> 0001144519 BUNGELTD [automatic] filings saved: True
+   0001144519 BUNGELTD                           former ['BUNGE LTD (to 2020-04-09)', 'Bunge LTD (to 2020-04-09)'] | periodic {'count': 83, 'first_filed': '2002-03-28', 'last_filed': '2023-10-26', 'filed_in_the_months_without_a_report': 3} | ticker stated: ['2023-02-24 body+cover']
+
+SWX (11 name-dates, 2016-07-01 to 2017-04-28; held 0001692115 Southwest Gas Holdings, Inc., first report 2017-05-09; tickers ['SWX']): 1 candidate(s) by name (loose) -> 0000092416 SOUTHWEST GAS CORP [automatic] filings saved: True
+   0000092416 SOUTHWEST GAS CORP                 former [] | periodic {'count': 132, 'first_filed': '1994-03-30', 'last_filed': '2026-11-04', 'filed_in_the_months_without_a_report': 3} | ticker stated: ['2016-02-25 NOT STATED', '2017-02-28 cover']
+
+listed and not searched: [('AA', 1), ('AIRC', 3), ('ALTM', 1), ('AMTM', 3), ('ASH', 2), ('BIVV', 3), ('CARR', 1), ('CHX', 1), ('CNXC', 4), ('CR', 1), ('CVET', 4), ('DD', 1), ('DLPH', 2), ('DTM', 1), ('DWDP', 2), ('ESAB', 1), ('ETRN', 1), ('EVHC', 3), ('EVRG', 2), ('FDXF', 2), ('FTV', 1), ('GEHC', 1), ('HONA', 2), ('JBGS', 1), ('JHG', 3), ('LW', 2), ('OTIS', 1), ('PRSP', 2), ('REZI', 1), ('SOLS', 1), ('SOLV', 1), ('VSCO (NOW VSXY)', 1), ('VSM', 2), ('VSTS', 2), ('VYLR', 1)]
+wrote results/earlier_numbers.json and earlier_numbers.csv
+(This is what the first run of 5 Dec 2026 printed. Its result file was overwritten by the second run: the
+lead's rename of it did nothing and was not checked. The folder part of the two paths in the line above
+is cut, because it named a folder on one computer. Nothing else is changed.)

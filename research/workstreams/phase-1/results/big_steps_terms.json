@@ -1,0 +1,951 @@
+{
+  "run": {
+    "repo_commit": "4fe36b8bf7db114dc26415d362160d784a096c02",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "the cited terms of the 22 events, each sentence checked against its saved document; nothing is applied to a series",
+  "events": 22,
+  "in_the_table": 15,
+  "not_in_the_table": [
+    [
+      "BFH",
+      "2021-11-08",
+      [
+        "no symbol in a saved sentence"
+      ]
+    ],
+    [
+      "EXC",
+      "2022-02-02",
+      [
+        "no symbol in a saved sentence"
+      ]
+    ],
+    [
+      "POST",
+      "2022-03-11",
+      [
+        "the rate is not a fraction this script can write",
+        "no symbol in a saved sentence",
+        "not read as a new listing (not clear): the rule for a company that already trades needs that company's close and its own terms"
+      ]
+    ],
+    [
+      "T",
+      "2022-04-11",
+      [
+        "the rate is not a fraction this script can write",
+        "no symbol in a saved sentence",
+        "not read as a new listing (not clear): the rule for a company that already trades needs that company's close and its own terms"
+      ]
+    ],
+    [
+      "DHR",
+      "2023-10-02",
+      [
+        "no rate for each parent share in a saved sentence",
+        "no symbol in a saved sentence"
+      ]
+    ],
+    [
+      "FLEX",
+      "2024-01-03",
+      [
+        "no rate for each parent share in a saved sentence",
+        "no symbol in a saved sentence",
+        "not read as a new listing (not clear): the rule for a company that already trades needs that company's close and its own terms"
+      ]
+    ],
+    [
+      "BDX",
+      "2026-02-10",
+      [
+        "no rate for each parent share in a saved sentence",
+        "no symbol in a saved sentence",
+        "not read as a new listing (not clear): the rule for a company that already trades needs that company's close and its own terms"
+      ]
+    ]
+  ],
+  "sentences_proposed_and_not_found_in_their_document": [],
+  "table": "spin_off_terms_big_steps.csv",
+  "each": [
+    {
+      "key": "BFH",
+      "day": "2021-11-08",
+      "handed_out_company": "Loyalty Ventures Inc. (\u201cLoyalty Ventures\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": null,
+      "rate": "2/5",
+      "symbol": null,
+      "rate_accession": "0001101215-21-000188",
+      "rate_filed": "2021-11-08",
+      "says_rate": "ADS stockholders of record received one share of Loyalty Ventures common stock for every two and a half shares of ADS common stock.",
+      "symbol_accession": null,
+      "says_symbol": "not in the saved documents",
+      "secs_list": null,
+      "names_agree": null,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "the same rate per parent share, said a second time in the same filing",
+          "says": "On the Distribution Date, each of the stockholders of ADS received one share of Loyalty Ventures\u2019 common stock for every two and a half shares of ADS\u2019 common stock held by such stockholder on the Record Date.",
+          "accession": "0001101215-21-000188",
+          "document": "form_8-k.htm",
+          "filed": "2021-11-08",
+          "part_of_a_longer_sentence": false
+        },
+        {
+          "what_kind_of_rate": "the same rate per parent share, announced before the day (will receive)",
+          "says": "Alliance Data stockholders of record at the close of business on October 27, 2021 will receive one share of Loyalty Ventures common stock for every two and one-half (2.5) shares of Alliance Data common stock.",
+          "accession": "0001101215-21-000164",
+          "document": "form_8-k.htm",
+          "filed": "2021-10-13",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "the filing of 2021-11-08 is the later; the figures agree"
+        }
+      ],
+      "notes_as_proposed": "No saved document names a ticker symbol or an exchange for Loyalty Ventures; the only 'symbol' in the 8 documents is the cover page's column heading. The first regular-way day is not stated. The completion filing says the separation was completed on November 5, 2021 'after the Nasdaq Global Select Market closing'; the filing of 2021-10-13 says 'after the New York Stock Exchange market closes on November 5, 2021': two different markets are named for the close. 81% of the shares were distributed; ADS kept 19%.",
+      "in_the_table": false,
+      "lacks": [
+        "no symbol in a saved sentence"
+      ]
+    },
+    {
+      "key": "EXC",
+      "day": "2022-02-02",
+      "handed_out_company": "Constellation Energy Corporation (\u201cConstellation\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": null,
+      "rate": "1/3",
+      "symbol": null,
+      "rate_accession": "0001104659-22-010604",
+      "rate_filed": "2022-02-02",
+      "says_rate": "Each Exelon shareholder received one share of Constellation\u2019s common stock for every three shares of Exelon common stock held by such shareholder at 5:00 p.m. Eastern Time, on January 20, 2022, the record date.",
+      "symbol_accession": null,
+      "says_symbol": "not in the saved documents",
+      "secs_list": null,
+      "names_agree": null,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "the same rate per parent share, announced before the day (will receive)",
+          "says": "On the Distribution Date, each Exelon shareholder of record as of the Record Date will receive a distribution of one share of Constellation common stock for every three shares of common stock of Exelon that the shareholder holds on the Record Date.",
+          "accession": "0001109357-22-000003",
+          "document": "exc-20220106.htm",
+          "filed": "2022-01-06",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "the filing of 2022-02-02 is the later; the figures agree"
+        }
+      ],
+      "notes_as_proposed": "No saved document names a ticker symbol or an exchange for Constellation; the only 'symbol' in the 10 documents is the cover page's column heading. The first regular-way day is not stated. The distribution was at 12:01 a.m. Eastern Time on February 1, 2022 (same filing, Item 2.01).",
+      "in_the_table": false,
+      "lacks": [
+        "no symbol in a saved sentence"
+      ]
+    },
+    {
+      "key": "POST",
+      "day": "2022-03-11",
+      "handed_out_company": "BellRing Brands, Inc. (formerly known as BellRing Distribution, LLC) (\u201cNew BellRing\u201d)",
+      "kind_as_proposed": "not clear",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": null,
+      "rate": null,
+      "symbol": null,
+      "rate_accession": "0001193125-22-071987",
+      "rate_filed": "2022-03-10",
+      "says_rate": "Based on the shares of Post common stock outstanding as of 5:00 p.m. Central Time on February 25, 2022 (the \u201cDistribution Record Date\u201d), Post shareholders received 1.267788 shares of New BellRing common stock in the Distribution for each share of Post common stock held as of the Distribution Record Date.",
+      "symbol_accession": null,
+      "says_symbol": "not in the saved documents",
+      "secs_list": null,
+      "names_agree": null,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "the same rate per parent share, announced before the day (will receive)",
+          "says": "Based on the number of shares of Post common stock outstanding as of 5:00 p.m. Central Time on February 25, 2022 (the \u201crecord date\u201d), Post shareholders will receive 1.267788 shares of New BellRing common stock for each share of Post common stock held as of the record date.",
+          "accession": "0001193125-22-058103",
+          "document": "d297405d8k.htm",
+          "filed": "2022-02-28",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "the filing of 2022-03-10 is the later; the rate agrees (the total differs: 78,076,819 shares expected, 78,076,841 distributed)"
+        },
+        {
+          "what_kind_of_rate": "NOT a rate per parent share: what a share of Class A common stock of Old BellRing (the company that was listed before) became in the merger of the same day",
+          "says": "Upon completion of the Distribution, on the terms and subject to the conditions set forth in the Transaction Agreement, at the effective time of the Merger on the Closing Date, each share of Class A common stock of Old BellRing outstanding prior to the Merger was converted into the right to receive one share of New BellRing common stock and $2.97 in cash.",
+          "accession": "0001193125-22-071987",
+          "document": "d683386d8k.htm",
+          "filed": "2022-03-10",
+          "part_of_a_longer_sentence": false
+        }
+      ],
+      "notes_as_proposed": "No saved document names a ticker symbol or an exchange for New BellRing, and none says whether its shares traded before the day; the only 'symbol' in the 11 documents is the cover page's column heading. What the documents show: New BellRing is a new company (BellRing Distribution, LLC, converted and renamed on March 10, 2022); on the same day the old listed company (Old BellRing, renamed BellRing Intermediate Holdings, Inc.) became its subsidiary and each Old BellRing Class A share became one New BellRing share and $2.97 in cash. So the shares handed out are of a new legal company that took the old one's place; whether the price series carried on under one symbol is not in the saved documents. The distribution was 'after market close at 4:01 p.m. Eastern Time' on March 10, 2022. big_steps_filings.json lists 14 documents for this event; 3 are repeats, 11 distinct documents were searched.",
+      "in_the_table": false,
+      "lacks": [
+        "the rate is not a fraction this script can write",
+        "no symbol in a saved sentence",
+        "not read as a new listing (not clear): the rule for a company that already trades needs that company's close and its own terms"
+      ]
+    },
+    {
+      "key": "T",
+      "day": "2022-04-11",
+      "handed_out_company": "Magallanes, Inc. (\u201cSpinco\u201d), each share of which became, in the merger of the same day, shares of Discovery, Inc., renamed Warner Bros. Discovery, Inc. (\u201cWBD\u201d)",
+      "kind_as_proposed": "not clear",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": null,
+      "rate": null,
+      "symbol": null,
+      "rate_accession": "0000732717-22-000037",
+      "rate_filed": "2022-04-21",
+      "says_rate": "Each AT&T shareholder was entitled to receive 0.241917 shares of WBD common stock for each share of AT&T common stock held as of the record date.",
+      "symbol_accession": null,
+      "says_symbol": "not in the saved documents",
+      "secs_list": null,
+      "names_agree": null,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "shares of Spinco (the company first handed out) for each parent share",
+          "says": "such that each holder of shares of common stock, par value $1.00 per share, of AT&T (the \u201cAT&T Common Stock\u201d) was entitled to receive one share of Spinco Common Stock for each share of AT&T common stock held as of the record date, April 5, 2022",
+          "accession": "0001193125-22-101751",
+          "document": "d315217d8k.htm",
+          "filed": "2022-04-11",
+          "part_of_a_longer_sentence": true
+        },
+        {
+          "what_kind_of_rate": "NOT a rate per parent share: shares of the acquirer (WBD) for each share of Spinco, the 'Exchange Ratio'",
+          "says": "Upon completion of the Merger, Spinco became a wholly owned subsidiary of WBD and the holders of Spinco Common Stock were entitled to receive 0.241917 shares of WBD common stock (the \u201cExchange Ratio\u201d) for each share of Spinco Common Stock held on the closing date.",
+          "accession": "0001193125-22-101751",
+          "document": "d315217d8k.htm",
+          "filed": "2022-04-11",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "filed 2022-04-11; the sentence that gives the rate for each AT&T share was filed later, 2022-04-21; the figures agree (1 x 0.241917)"
+        }
+      ],
+      "notes_as_proposed": "The per-AT&T-share rate is stated in one sentence, in shares of WBD. No saved sentence gives the regular ticker symbol of WBD common stock: 'WBD' appears only as the documents' short name for Warner Bros. Discovery, Inc.; the symbols stated are temporary ones ('T WD', 'WBDWV') and AT&T's own 'T'. Kind: the documents show the shares finally held are those of an existing company, Discovery, Inc., renamed in connection with the merger (a Reverse Morris Trust, in AT&T's words), so this LEANS 'already trades'; but no saved sentence says that Discovery's shares, or WBD common stock, traded before the day, so it is recorded 'not clear'. The transactions were completed on April 8, 2022; the filing of 2022-04-11 refers to 'the closing price of the shares of WBD common stock on the Nasdaq Global Select Market on April 11, 2022'.",
+      "in_the_table": false,
+      "lacks": [
+        "the rate is not a fraction this script can write",
+        "no symbol in a saved sentence",
+        "not read as a new listing (not clear): the rule for a company that already trades needs that company's close and its own terms"
+      ]
+    },
+    {
+      "key": "EHC",
+      "day": "2022-07-01",
+      "handed_out_company": "Enhabit, Inc. (\u201cEnhabit\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": true,
+      "rate": "1/2",
+      "symbol": "EHAB",
+      "rate_accession": "0000785161-22-000034",
+      "rate_filed": "2022-07-07",
+      "says_rate": "The Distribution was completed in accordance with the Separation and Distribution Agreement and structured as a pro rata distribution of one share of Enhabit common stock for every two shares of Encompass Health common stock held of record as of the Record Date.",
+      "symbol_accession": "0000785161-22-000034",
+      "says_symbol": "As a result of the Distribution, Enhabit is now an independent public company and its common stock is listed under the symbol \u201cEHAB\u201d on the New York Stock Exchange.",
+      "secs_list": {
+        "first_copy_from_the_day": "2022-08-01",
+        "cik": "0001803737",
+        "name": "Enhabit, Inc."
+      },
+      "names_agree": true,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "the same rate per parent share, announced before the day (expects to distribute)",
+          "says": "As further described in the Information Statement, Encompass expects to distribute one share of Enhabit Common Stock for every two shares of Encompass common stock, par value $0.01 per share (\u201cEncompass Common Stock\u201d), held as of 5:00 p.m. Eastern Time on June 24, 2022, the record date for the distribution.",
+          "accession": "0001140361-22-023676",
+          "document": "ny20003383x1_8k.htm",
+          "filed": "2022-06-21",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "the filing of 2022-07-07 is the later; the figures agree"
+        }
+      ],
+      "notes_as_proposed": "When-issued trading under 'EHAB WI' from on or around June 23, 2022; regular way from July 1, 2022, the distribution day (effective 12:01 a.m. Eastern Time, July 1, 2022).",
+      "in_the_table": true,
+      "lacks": []
+    },
+    {
+      "key": "XPO",
+      "day": "2022-11-01",
+      "handed_out_company": "RXO, Inc. (\u201cRXO\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": true,
+      "rate": "1",
+      "symbol": "RXO",
+      "rate_accession": "0001628280-22-027576",
+      "rate_filed": "2022-11-01",
+      "says_rate": "The company\u2019s stockholders of record as of the close of business on October 20, 2022 (the \u201cRecord Date\u201d) received one share of RXO common stock for every one share of the company\u2019s common stock held as of the Record Date.",
+      "symbol_accession": "0001628280-22-027576",
+      "says_symbol": "As a result of the Distribution, RXO is now an independent public company trading under the symbol \u201cRXO\u201d on the New York Stock Exchange.",
+      "secs_list": {
+        "first_copy_from_the_day": "2022-11-05",
+        "cik": "0001929561",
+        "name": "RXO, Inc."
+      },
+      "names_agree": true,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "the same rate per parent share, announced before the day (expects to distribute)",
+          "says": "As further described in the Information Statement, XPO expects to distribute one share of RXO Common Stock for each share of XPO common stock, par value $0.001 per share, held as of the close of business on October 20, 2022, the record date for the distribution.",
+          "accession": "0001628280-22-026700",
+          "document": "xpo-20221017.htm",
+          "filed": "2022-10-20",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "the filing of 2022-11-01 is the later; the figures agree"
+        },
+        {
+          "what_kind_of_rate": "the same rate per parent share, announced before the day (will distribute)",
+          "says": "If the Spin-Off occurs, the company will distribute one share of common stock of RXO for every one share of common stock of XPO held by the company\u2019s stockholders of record as of the record date.",
+          "accession": "0000950142-22-002856",
+          "document": "eh220293929_8k.htm",
+          "filed": "2022-10-11",
+          "part_of_a_longer_sentence": false
+        }
+      ],
+      "notes_as_proposed": "When-issued trading under 'RXO WI' from on or around October 27, 2022; regular way from November 1, 2022, the distribution day (12:01 a.m. Eastern Time).",
+      "in_the_table": true,
+      "lacks": []
+    },
+    {
+      "key": "GE",
+      "day": "2023-01-04",
+      "handed_out_company": "GE HealthCare Technologies Inc. (\u201cGE HealthCare\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": true,
+      "rate": "1/3",
+      "symbol": "GEHC",
+      "rate_accession": "0001193125-23-001157",
+      "rate_filed": "2023-01-04",
+      "says_rate": "Each holder of record of GE common stock received one share of GE HealthCare common stock for every three shares of GE common stock held on December 16, 2022, the record date for the distribution.",
+      "symbol_accession": "0001193125-23-001157",
+      "says_symbol": "On January 4, 2023, GE HealthCare\u2019s common stock began trading on The Nasdaq Stock Market LLC under the ticker symbol \u201cGEHC.\u201d",
+      "secs_list": {
+        "first_copy_from_the_day": "2023-02-03",
+        "cik": "0001932393",
+        "name": "GE HealthCare Technologies Inc."
+      },
+      "names_agree": true,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "the same rate per parent share, repeated in the amendment",
+          "says": "Each holder of record of GE common stock received one share of GE HealthCare common stock for every three shares of GE common stock held on December 16, 2022, the record date for the distribution.",
+          "accession": "0000040545-23-000015",
+          "document": "ge-20230103.htm",
+          "filed": "2023-01-09",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "the amendment of 2023-01-09 is the later; the figures agree"
+        }
+      ],
+      "notes_as_proposed": "The distribution was on January 3, 2023 at 5:00 p.m. New York City time; the first trading day stated is January 4, 2023, the day after. About 80.1% of GE HealthCare's shares were distributed.",
+      "in_the_table": true,
+      "lacks": []
+    },
+    {
+      "key": "LH",
+      "day": "2023-07-03",
+      "handed_out_company": "Fortrea Holdings Inc. (\u201cFortrea\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": true,
+      "rate": "1",
+      "symbol": "FTRE",
+      "rate_accession": "0000920148-23-000050",
+      "rate_filed": "2023-07-03",
+      "says_rate": "Each holder of record of Labcorp common stock received one share of Fortrea common stock for every share of Labcorp common stock held at 5:00 p.m., Burlington, North Carolina, time on June 20, 2023, the record date for the distribution.",
+      "symbol_accession": "0000920148-23-000050",
+      "says_symbol": "On July 3, 2023, Fortrea\u2019s common stock will begin trading on the NASDAQ Stock Market under the ticker symbol \u201cFTRE.\u201d",
+      "secs_list": {
+        "first_copy_from_the_day": "2023-07-11",
+        "cik": "0001965040",
+        "name": "Fortrea Holdings Inc."
+      },
+      "names_agree": true,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "the same rate per parent share, said a second time in the same filing",
+          "says": "Each holder of record of our common stock received one share of Fortrea\u2019s common stock for every one share of Labcorp common stock held on the Record Date.",
+          "accession": "0000920148-23-000050",
+          "document": "lh-20230630.htm",
+          "filed": "2023-07-03",
+          "part_of_a_longer_sentence": false
+        },
+        {
+          "what_kind_of_rate": "the same rate per parent share, announced before the day (will receive)",
+          "says": "The spin-off is expected to be effected through the distribution of 100 percent of the common stock of Fortrea to holders of Labcorp\u2019s common stock whereby Labcorp\u2019s stockholders will receive one share of Fortrea common stock for every share of Labcorp common stock they hold as of the record date.",
+          "accession": "0000920148-23-000044",
+          "document": "lh-20230609.htm",
+          "filed": "2023-06-09",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "the filing of 2023-07-03 is the later; the figures agree"
+        }
+      ],
+      "notes_as_proposed": "The distribution was on June 30, 2023 at 11:59 p.m.; the first trading day stated is July 3, 2023 ('will begin trading' in the filing of 2023-07-03, 'began trading' in the amendment of 2023-07-07).",
+      "in_the_table": true,
+      "lacks": []
+    },
+    {
+      "key": "BWA",
+      "day": "2023-07-05",
+      "handed_out_company": "PHINIA Inc. (\u201cPHINIA\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": true,
+      "rate": "1/5",
+      "symbol": "PHIN",
+      "rate_accession": "0001104659-23-079180",
+      "rate_filed": "2023-07-07",
+      "says_rate": "Each holder of record of common stock of the Company received one share of PHINIA common stock for every five shares of common stock of the Company held on June 23, 2023, the record date for the distribution.",
+      "symbol_accession": "0001628280-23-021988",
+      "says_symbol": "The distribution is expected to be effective at 5:00 P.M. Eastern time on July 3, 2023 (the \u201cDistribution Date\u201d), and PHINIA is expected to begin trading \u201cregular way\u201d on the New York Stock Exchange on July 5, 2023 under the ticker symbol \u201cPHIN.\u201d",
+      "secs_list": {
+        "first_copy_from_the_day": "2023-07-11",
+        "cik": "0001968915",
+        "name": "PHINIA INC."
+      },
+      "names_agree": true,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "the same rate per parent share, repeated in a second completion filing",
+          "says": "Each holder of record of common stock of the Company received one share of PHINIA common stock for every five shares of common stock of the Company held on June 23, 2023, the record date for the distribution.",
+          "accession": "0000908255-23-000036",
+          "document": "bwa-20230703.htm",
+          "filed": "2023-07-10",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "filed 2023-07-10, the later of the two completion filings; the figures agree"
+        },
+        {
+          "what_kind_of_rate": "the same rate per parent share, announced before the day (will be entitled to receive)",
+          "says": "Holders of BorgWarner common stock will be entitled to receive one share of PHINIA common stock for every five shares of BorgWarner common stock held on June 23, 2023, the record date for the distribution.",
+          "accession": "0001628280-23-021988",
+          "document": "bwa-20230613.htm",
+          "filed": "2023-06-13",
+          "part_of_a_longer_sentence": false
+        }
+      ],
+      "notes_as_proposed": "The symbol sentence is the announcement of 2023-06-13 ('is expected to begin trading'); neither completion filing restates the symbol. The distribution was at 5:00 p.m. on July 3, 2023; regular way expected July 5, 2023.",
+      "in_the_table": true,
+      "lacks": []
+    },
+    {
+      "key": "ARMK",
+      "day": "2023-10-02",
+      "handed_out_company": "Vestis Corporation (\u201cVestis\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": true,
+      "rate": "1/2",
+      "symbol": "VSTS",
+      "rate_accession": "0001628280-23-033364",
+      "rate_filed": "2023-10-02",
+      "says_rate": "The Company\u2019s stockholders of record received one share of Vestis Common Stock for every two shares of common stock, par value $0.01, of the Company.",
+      "symbol_accession": "0001628280-23-033364",
+      "says_symbol": "As a result of the Distribution, Vestis is now an independent public company and the Vestis Common Stock is listed on the New York Stock Exchange under the symbol \u201cVSTS.\u201d",
+      "secs_list": {
+        "first_copy_from_the_day": "2023-10-03",
+        "cik": "0001967649",
+        "name": "Vestis Corp"
+      },
+      "names_agree": true,
+      "other_rates_as_proposed": [],
+      "notes_as_proposed": "The first regular-way day is not stated; the distribution was effective at 12:01 a.m. Eastern Time on September 30, 2023 (a date given in the filing; the weekday is not).",
+      "in_the_table": true,
+      "lacks": []
+    },
+    {
+      "key": "DHR",
+      "day": "2023-10-02",
+      "handed_out_company": "Veralto Corporation (\u201cVeralto\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": null,
+      "symbol_sentence_in_its_document": null,
+      "rate": null,
+      "symbol": null,
+      "rate_accession": null,
+      "rate_filed": null,
+      "says_rate": "not in the saved documents",
+      "symbol_accession": null,
+      "says_symbol": "not in the saved documents",
+      "secs_list": null,
+      "names_agree": null,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "NO RATE: the distribution described without a number of shares",
+          "says": "On September 29, 2023, Danaher Corporation (\u201cDanaher\u201d) entered into definitive agreements with Veralto Corporation (\u201cVeralto\u201d), a wholly owned subsidiary of Danaher at that time, that, among other things, set forth the terms and conditions of the separation of Veralto from Danaher (the \u201cSeparation\u201d) and the distribution of all of Veralto\u2019s outstanding common stock to holders of Danaher common stock (the \u201cDistribution\u201d).",
+          "accession": "0000313616-23-000252",
+          "document": "dhr-20230929.htm",
+          "filed": "2023-10-02",
+          "part_of_a_longer_sentence": false
+        }
+      ],
+      "notes_as_proposed": "NEITHER the rate NOR the symbol is in the 3 saved documents. None contains 'for each' or 'for every'; the words 'ratio', 'one-third', 'three shares', 'share(s) of Veralto' give no rate (searched as plain words); the only 'symbol' is the cover page's column heading; no exchange is named. The rate and the symbol are in the press release (Exhibit 99.2) or the information statement, which are not saved. Kind is from the one sentence quoted ('a separate public company'); no saved sentence speaks of a listing or a first trading day.",
+      "in_the_table": false,
+      "lacks": [
+        "no rate for each parent share in a saved sentence",
+        "no symbol in a saved sentence"
+      ]
+    },
+    {
+      "key": "WOR",
+      "day": "2023-12-01",
+      "handed_out_company": "Worthington Steel, Inc. (\u201c Worthington Steel \u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": true,
+      "rate": "1",
+      "symbol": "WS",
+      "rate_accession": "0001193125-23-289222",
+      "rate_filed": "2023-12-05",
+      "says_rate": "Each holder of record of Worthington Enterprises common shares received one common share of Worthington Steel for every one common share of Worthington Enterprises held at the close of business on the Record Date (the \u201c Distribution \u201d).",
+      "symbol_accession": "0001193125-23-289222",
+      "says_symbol": "Simultaneously, on December 1, 2023, Worthington Steel became an independent, publicly traded company and its common shares began trading on the NYSE under the ticker symbol \u201cWS.\u201d",
+      "secs_list": {
+        "first_copy_from_the_day": "2023-12-03",
+        "cik": "0001968487",
+        "name": "Worthington Steel, Inc."
+      },
+      "names_agree": true,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "the same rate per parent share, said a second time in the same filing",
+          "says": "On the Distribution Date, each of our shareholders received one common share of Worthington Steel for every one common share of the Company held by such shareholder on the Record Date.",
+          "accession": "0001193125-23-289222",
+          "document": "d652347d8k.htm",
+          "filed": "2023-12-05",
+          "part_of_a_longer_sentence": false
+        },
+        {
+          "what_kind_of_rate": "the same rate per parent share, announced before the day (will receive)",
+          "says": "As a result of the Distribution, each holder of record of Worthington common shares will receive one common share of Worthington Steel for every one common share of Worthington held at the close of business on the Record Date.",
+          "accession": "0000950170-23-062135",
+          "document": "wor-20231109.htm",
+          "filed": "2023-11-09",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "the filing of 2023-12-05 is the later; the figures agree"
+        }
+      ],
+      "notes_as_proposed": "Regular trading began on December 1, 2023, the distribution day (12:01 a.m. Eastern time). The parent changed its name to Worthington Enterprises, Inc. and kept the symbol 'WOR'.",
+      "in_the_table": true,
+      "lacks": []
+    },
+    {
+      "key": "FLEX",
+      "day": "2024-01-03",
+      "handed_out_company": "Yuma, Inc. (\u201cYuma\u201d), each share of which became, in the merger of the same day, Class A common stock of Nextracker Inc. (\u201cNextracker\u201d)",
+      "kind_as_proposed": "not clear",
+      "rate_sentence_in_its_document": null,
+      "symbol_sentence_in_its_document": null,
+      "rate": null,
+      "symbol": null,
+      "rate_accession": null,
+      "rate_filed": null,
+      "says_rate": "not in the saved documents",
+      "symbol_accession": null,
+      "says_symbol": "not in the saved documents",
+      "secs_list": null,
+      "names_agree": null,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "shares of Yuma (the company first handed out) for each parent share, announced before the day (will hold)",
+          "says": "Immediately following the Distribution, each holder of Ordinary Shares will hold one share of Yuma Common Stock for each Ordinary Share held by such holder as of the Distribution Record Date.",
+          "accession": "0000866374-23-000072",
+          "document": "flex-20231218.htm",
+          "filed": "2023-12-18",
+          "part_of_a_longer_sentence": false
+        },
+        {
+          "what_kind_of_rate": "NOT a rate per parent share: shares of the acquirer (Nextracker Class A) for each share of Yuma, 'an exchange ratio of 0.174185'",
+          "says": "Pursuant to the Merger Agreement, as a result of the Merger, each share of Yuma Common Stock issued and outstanding as of immediately prior to the closing of the Merger automatically converted into the right to receive a number of shares of Class A common stock, par value $0.0001, of Nextracker (\u201cNextracker Class A Common Stock\u201d) based on an exchange ratio of 0.174185, which is equal to the quotient of (i) 74,432,619, which was the number of shares of Nextracker Class A Common Stock held by Yuma and Yuma Subsidiary, Inc., a wholly-owned subsidiary of Yuma (\u201cYuma Sub\u201d) (assuming the exchange by Yuma and Yuma Sub of all the common units of Nextracker LLC (\u201cNextracker LLC Common Units\u201d), together with a corresponding number of shares of Class B common stock, par value $0.0001, of Nextracker (\u201cNextracker Class B Common Stock\u201d), held by Yuma and Yuma Sub for shares of Nextracker Class A Common Stock) divided by (ii) 427,320,196, which was the number of issued and outstanding shares of Yuma Common Stock as of immediately prior to the effective time of the Merger.",
+          "accession": "0000866374-24-000005",
+          "document": "flex-20240102.htm",
+          "filed": "2024-01-02",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "filed 2024-01-02, the later; the filing of 2023-12-18 gives no figure ('an exchange ratio set forth in the Merger Agreement')"
+        },
+        {
+          "what_kind_of_rate": "the distribution as completed, WITHOUT a number per share ('on a pro rata basis based on the number ordinary shares')",
+          "says": "On January 2, 2024, Flex completed the previously announced distribution in specie of all of the shares of common stock, par value $0.001 per share (\u201cYuma Common Stock\u201d), of Yuma to the shareholders of Flex on a pro rata basis based on the number ordinary shares of Flex (each, an \u201cOrdinary Share\u201d) held by each shareholder of Flex (the \u201cDistribution\u201d) as of December 29, 2023, which was the record date of the Distribution, pursuant to that certain Agreement and Plan of Merger by and among Nextracker, Flex, Yuma and Yuma Acquisition Corp. (\u201cMerger Sub\u201d), dated as of February 7, 2023 (the \u201cMerger Agreement\u201d).",
+          "accession": "0000866374-24-000005",
+          "document": "flex-20240102.htm",
+          "filed": "2024-01-02",
+          "part_of_a_longer_sentence": false
+        }
+      ],
+      "notes_as_proposed": "NO SENTENCE gives Nextracker shares for each Flex share. The two steps are stated apart: one Yuma share for each Flex ordinary share (announced 2023-12-18 as what holders 'will hold'), and 0.174185 Nextracker Class A shares for each Yuma share (2024-01-02); they are NOT combined here. The exchange ratio is itself said to be the quotient of 74,432,619 Nextracker Class A shares by 427,320,196 Yuma shares. No saved document names a ticker symbol or an exchange for Nextracker; the only 'symbol' in the 2 documents is the cover page's column heading. Kind: the documents show Nextracker Inc. is an existing company whose Class A shares Flex's subsidiaries already held, so this LEANS 'already trades'; no saved sentence says Nextracker's shares traded before the day, so it is recorded 'not clear'.",
+      "in_the_table": false,
+      "lacks": [
+        "no rate for each parent share in a saved sentence",
+        "no symbol in a saved sentence",
+        "not read as a new listing (not clear): the rule for a company that already trades needs that company's close and its own terms"
+      ]
+    },
+    {
+      "key": "MMM",
+      "day": "2024-04-01",
+      "handed_out_company": "Solventum Corporation (\u201cSolventum\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": true,
+      "rate": "1/4",
+      "symbol": "SOLV",
+      "rate_accession": "0000066740-24-000044",
+      "rate_filed": "2024-04-04",
+      "says_rate": "3M stockholders of record as of the close of business on March 18, 2024 received one share of Solventum common stock for every four shares of 3M common stock held as of such time, subject to the payment of cash in lieu of fractional shares of Solventum common stock.",
+      "symbol_accession": "0000066740-24-000044",
+      "says_symbol": "As a result of the Distribution, Solventum became an independent public company and its common stock is listed under the symbol \u201cSOLV\u201d on the New York Stock Exchange.",
+      "secs_list": {
+        "first_copy_from_the_day": "2024-04-01",
+        "cik": "0001964738",
+        "name": "Solventum Corp"
+      },
+      "names_agree": true,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "the same rate per parent share, in the other filing of the same date",
+          "says": "3M stockholders of record as of the close of business on March 18, 2024 received one share of Solventum common stock for every four shares of 3M common stock held as of such time, subject to the payment of cash in lieu of fractional shares of Solventum common stock.",
+          "accession": "0001628280-24-014795",
+          "document": "mmm-20240331.htm",
+          "filed": "2024-04-04",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "both filed 2024-04-04; the figures agree"
+        },
+        {
+          "what_kind_of_rate": "the same rate per parent share, announced before the day (will be entitled to receive)",
+          "says": "Holders of 3M common stock will be entitled to receive one share of Solventum common stock for every four shares of 3M common stock held as of the close of business on March 18, 2024, the record date for the distribution, with cash paid in lieu of fractional shares of Solventum common stock.",
+          "accession": "0000066740-24-000023",
+          "document": "mmm-20240308.htm",
+          "filed": "2024-03-08",
+          "part_of_a_longer_sentence": false
+        }
+      ],
+      "notes_as_proposed": "The first regular-way day is not stated in so many words; the distribution was effective at 3:30 a.m. Eastern Time on April 1, 2024, and the announcement of 2024-03-08 expects it 'prior to the opening of trading on April 1, 2024'. 80.1% of Solventum's shares were distributed.",
+      "in_the_table": true,
+      "lacks": []
+    },
+    {
+      "key": "GE",
+      "day": "2024-04-02",
+      "handed_out_company": "GE Vernova Inc. (\u201cGE Vernova\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": true,
+      "rate": "1/4",
+      "symbol": "GEV",
+      "rate_accession": "0001193125-24-084038",
+      "rate_filed": "2024-04-02",
+      "says_rate": "Each holder of record of the Company\u2019s common stock received one share of GE Vernova common stock for every four shares of the Company\u2019s common stock held on March 19, 2024, the record date for the distribution.",
+      "symbol_accession": "0001193125-24-084038",
+      "says_symbol": "On April 2, 2024, GE Vernova\u2019s common stock began trading on the New York Stock Exchange under the ticker symbol \u201cGEV.\u201d",
+      "secs_list": {
+        "first_copy_from_the_day": "2024-05-02",
+        "cik": "0001996810",
+        "name": "GE Vernova Inc."
+      },
+      "names_agree": true,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "the same rate per parent share, repeated in a later filing",
+          "says": "Each holder of record of the Company\u2019s common stock received one share of GE Vernova common stock for every four shares of the Company\u2019s common stock held on March 19, 2024, the record date for the distribution.",
+          "accession": "0000040545-24-000097",
+          "document": "ge-20240411.htm",
+          "filed": "2024-04-11",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "filed 2024-04-11, the later; the figures agree"
+        }
+      ],
+      "notes_as_proposed": "The distribution was on April 2, 2024 at 12:10 a.m. Eastern Time; trading began the same day.",
+      "in_the_table": true,
+      "lacks": []
+    },
+    {
+      "key": "J",
+      "day": "2024-09-30",
+      "handed_out_company": "Amazon Holdco Inc., renamed Amentum Holdings, Inc. in connection with the Merger (\u201cSpinCo\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": true,
+      "rate": "1",
+      "symbol": "AMTM",
+      "rate_accession": "0001193125-24-228379",
+      "rate_filed": "2024-09-30",
+      "says_rate": "such that each holder of shares of common stock, par value $1.00 per share, of Jacobs (the \u201cJacobs Common Stock\u201d) was entitled to receive one share of SpinCo Common Stock for each share of Jacobs Common Stock held as of the record date, September 23, 2024",
+      "symbol_accession": "0001193125-24-228379",
+      "says_symbol": "As a result of the Transactions, SpinCo is now an independent public company and SpinCo Common Stock is listed on the New York Stock Exchange under the symbol \u201cAMTM.\u201d",
+      "secs_list": {
+        "first_copy_from_the_day": "2024-11-28",
+        "cik": "0002011286",
+        "name": "Amentum Holdings, Inc."
+      },
+      "names_agree": true,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "the same rate per parent share, announced before the day (will be entitled to receive), a whole sentence",
+          "says": "Holders of the Company\u2019s common stock will be entitled to receive one share of SpinCo\u2019s common stock, par value $0.01 per share (\u201cSpinCo Common Stock\u201d), for every one share of the Company\u2019s common stock held as of the close of business on September 23, 2024, the record date for the Distribution.",
+          "accession": "0001193125-24-219294",
+          "document": "d876828d8k.htm",
+          "filed": "2024-09-16",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "the filing of 2024-09-30 is the later; the figures agree"
+        },
+        {
+          "what_kind_of_rate": "the same rate per parent share, announced before the day (expects to distribute)",
+          "says": "As further described in the Information Statement, Jacobs expects to distribute one share of SpinCo\u2019s common stock, par value $0.01 per share (\u201cSpinCo Common Stock\u201d), for every share of Jacobs common stock held as of the close of business on September 23, 2024, the record date for the distribution.",
+          "accession": "0001193125-24-221430",
+          "document": "d871925d8k.htm",
+          "filed": "2024-09-18",
+          "part_of_a_longer_sentence": false
+        }
+      ],
+      "notes_as_proposed": "The rate in the completion filing sits inside one very long sentence; the part quoted is cut from it, and the two earlier filings give the same rate in whole sentences. Here the other company (Amentum) merged INTO SpinCo, which survived and is the company listed: holders keep the SpinCo shares they were handed, so the rate per Jacobs share needs no second step. When-issued trading under 'AMTM WI' from on or about September 24, 2024; the distribution date is given as Friday, September 27, 2024; regular way from September 30, 2024. After the transactions Jacobs' shareholders own about 51% of SpinCo and Jacobs itself about 7.5% (same filing).",
+      "in_the_table": true,
+      "lacks": []
+    },
+    {
+      "key": "WDC",
+      "day": "2025-02-24",
+      "handed_out_company": "Sandisk Corporation (\u201cSandisk\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": true,
+      "rate": "1/3",
+      "symbol": "SNDK",
+      "rate_accession": "0001193125-25-033383",
+      "rate_filed": "2025-02-24",
+      "says_rate": "Effective as of 11:59 p.m. Pacific time on February 21, 2025 (the \u201cDistribution Date\u201d), the Company completed the Spin-Off through a pro rata distribution to holders of record of the Company\u2019s common stock, par value $0.01 per share (\u201cCompany Common Stock\u201d), as of 1:00 p.m. Pacific time on February 12, 2025 (the \u201cRecord Date\u201d), of one-third (1/3) of one share of Sandisk\u2019s common stock, par value $0.01 per share (\u201cSandisk Common Stock\u201d), for every one share of the Company Common Stock held by such Company stockholders as of the Record Date (the \u201cDistribution\u201d).",
+      "symbol_accession": "0001193125-25-033383",
+      "says_symbol": "Sandisk is now an independent public company, and Sandisk Common Stock commenced trading \u201cregular way\u201d under the symbol \u201cSNDK\u201d on the Nasdaq Stock Market LLC (\u201cNasdaq\u201d) on February 24, 2025, which was the next trading day following the Distribution Date.",
+      "secs_list": {
+        "first_copy_from_the_day": "2025-03-19",
+        "cik": "0002023554",
+        "name": "Sandisk Corp"
+      },
+      "names_agree": true,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "the same rate per parent share, repeated in the amendment (the filing big_steps_read.csv cites)",
+          "says": "of one-third (1/3) of one share of common stock of Sandisk Corporation, a then-wholly owned subsidiary of the Company (\u201cSandisk\u201d), par value $0.01 per share (\u201cSandisk Common Stock\u201d), for every one share of Company Common Stock held by such Company stockholders as of the Record Date (the \u201cDistribution\u201d).",
+          "accession": "0000106040-25-000012",
+          "document": "wdc-20250220.htm",
+          "filed": "2025-02-26",
+          "part_of_a_longer_sentence": true,
+          "which_is_later": "the amendment of 2025-02-26 is the later; the figures agree"
+        }
+      ],
+      "notes_as_proposed": "The rate is written as a fraction of a new share for one parent share (one-third), not 'one for every three'. Distribution effective 11:59 p.m. Pacific time on February 21, 2025; regular way from February 24, 2025, 'the next trading day following the Distribution Date'. Western Digital kept 19.9% of Sandisk.",
+      "in_the_table": true,
+      "lacks": []
+    },
+    {
+      "key": "FTV",
+      "day": "2025-06-30",
+      "handed_out_company": "Ralliant Corporation (\u201cRalliant\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": true,
+      "rate": "1/3",
+      "symbol": "RAL",
+      "rate_accession": "0001659166-25-000104",
+      "rate_filed": "2025-06-30",
+      "says_rate": "The Distribution was made to holders of Fortive common stock of record as of the close of business on June 16, 2025 (the \u201cRecord Date\u201d), who received one share of Ralliant common stock for every three shares of Fortive common stock held as of the Record Date.",
+      "symbol_accession": "0001659166-25-000104",
+      "says_symbol": "Following the completion of the Distribution, Ralliant is now an independent public company trading under the symbol \u201cRAL\u201d on the New York Stock Exchange.",
+      "secs_list": {
+        "first_copy_from_the_day": "2025-07-04",
+        "cik": "0002041385",
+        "name": "Ralliant Corp"
+      },
+      "names_agree": true,
+      "other_rates_as_proposed": [],
+      "notes_as_proposed": "The first regular-way day is not stated; the distribution was completed effective as of 12:01 a.m. on June 28, 2025 (same filing).",
+      "in_the_table": true,
+      "lacks": []
+    },
+    {
+      "key": "BDX",
+      "day": "2026-02-10",
+      "handed_out_company": "Augusta SpinCo Corporation (\u201cSpinCo\u201d), each share of which became, in the merger of the same day, common stock of Waters Corporation (\u201cWaters\u201d)",
+      "kind_as_proposed": "not clear",
+      "rate_sentence_in_its_document": null,
+      "symbol_sentence_in_its_document": null,
+      "rate": null,
+      "symbol": null,
+      "rate_accession": null,
+      "rate_filed": null,
+      "says_rate": "not in the saved documents",
+      "symbol_accession": null,
+      "says_symbol": "not in the saved documents",
+      "secs_list": null,
+      "names_agree": null,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "shares of SpinCo (the company first handed out), AS WRITTEN 'one share ... to each holder of Company common stock': a share for each HOLDER, no 'for each share'",
+          "says": "(2) following the Separation, the Company distributed, on a pro rata basis (the \u201cDistribution\u201d), one share of SpinCo common stock, par value $0.01 per share (\u201cSpinCo Common Stock\u201d), to each holder of Company common stock (other than any subsidiary of the Company) as of the close of business on February 5, 2026",
+          "accession": "0001193125-26-042827",
+          "document": "d104936d8k.htm",
+          "filed": "2026-02-09",
+          "part_of_a_longer_sentence": true
+        },
+        {
+          "what_kind_of_rate": "NOT a rate per parent share: shares of the acquirer (Waters) for each share of SpinCo",
+          "says": "each share of SpinCo Common Stock (except for any such shares held as treasury stock, or held by the Company, SpinCo or any subsidiary of the Company, if any, which shares were canceled) was converted into the right to receive 0.135343148384084 shares of common stock, $0.01 par value per share, of Waters (\u201cWaters Common Stock\u201d).",
+          "accession": "0001193125-26-042827",
+          "document": "d104936d8k.htm",
+          "filed": "2026-02-09",
+          "part_of_a_longer_sentence": true
+        },
+        {
+          "what_kind_of_rate": "NOT a rate: the total number of Waters shares issued to the parent's holders",
+          "says": "Upon completion of the Distribution and the Merger, Waters issued 38,541,851 shares of Waters Common Stock to the Record Date Company Shareholders.",
+          "accession": "0001193125-26-042827",
+          "document": "d104936d8k.htm",
+          "filed": "2026-02-09",
+          "part_of_a_longer_sentence": false
+        }
+      ],
+      "notes_as_proposed": "NO SENTENCE gives Waters shares for each BD share. The steps are stated apart inside one long sentence: 'one share of SpinCo common stock ... to each holder of Company common stock' (written per holder; 'pro rata'), then each SpinCo share converted into the right to receive 0.135343148384084 Waters shares; they are NOT combined here. The 2 documents containing 'for each' use it for other things (preferred shares 'in exchange for each 10,000 shares'; voting results). No saved document names a ticker symbol or an exchange for Waters; the only 'symbol' in the 6 documents is the cover page's column heading. Kind: the documents call it a Reverse Morris Trust transaction with Waters Corporation, an existing company that issued 38,541,851 shares to BD's holders, so this LEANS 'already trades'; no saved sentence says Waters' shares traded before the day, so it is recorded 'not clear'. Closing Date February 9, 2026; record date February 5, 2026.",
+      "in_the_table": false,
+      "lacks": [
+        "no rate for each parent share in a saved sentence",
+        "no symbol in a saved sentence",
+        "not read as a new listing (not clear): the rule for a company that already trades needs that company's close and its own terms"
+      ]
+    },
+    {
+      "key": "FDX",
+      "day": "2026-06-01",
+      "handed_out_company": "FedEx Freight Holding Company, Inc., a Delaware corporation (\u201cFedEx Freight\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": true,
+      "rate": "1/2",
+      "symbol": "FDXF",
+      "rate_accession": "0001104659-26-068519",
+      "rate_filed": "2026-06-01",
+      "says_rate": "Each FedEx stockholder received one share of FedEx Freight common stock for every two shares of FedEx common stock held of record as of the close of business on May 15, 2026.",
+      "symbol_accession": "0001104659-26-068519",
+      "says_symbol": "FedEx Freight will begin \u201cregular way\u201d trading on June 1, 2026 on the New York Stock Exchange (\u201cNYSE\u201d) under the ticker symbol \u201cFDXF.\u201d",
+      "secs_list": {
+        "first_copy_from_the_day": "2026-07-16",
+        "cik": "0002082247",
+        "name": "FedEx Freight Holding Company, Inc."
+      },
+      "names_agree": true,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "the same rate per parent share, announced before the day (will be entitled to receive)",
+          "says": "FedEx stockholders will be entitled to receive one share of FedEx Freight common stock for every two shares of FedEx common stock held as of the Record Date.",
+          "accession": "0001104659-26-060233",
+          "document": "tm2520565d17_8k.htm",
+          "filed": "2026-05-13",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "the filing of 2026-06-01 is the later; the figures agree"
+        }
+      ],
+      "notes_as_proposed": "Regular way from June 1, 2026, the distribution day. 80.1% of FedEx Freight's shares were distributed; FedEx kept 19.9%.",
+      "in_the_table": true,
+      "lacks": []
+    },
+    {
+      "key": "MIDD",
+      "day": "2026-07-07",
+      "handed_out_company": "Midera Food Processing, Inc., a Delaware corporation (\u201cMidera\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": true,
+      "rate": "1",
+      "symbol": "MFP",
+      "rate_accession": "0001193125-26-295648",
+      "rate_filed": "2026-07-06",
+      "says_rate": "Each Company stockholder received one share of Midera common stock for every one share of Company common stock held of record as of 4:00 p.m., Central Time, on June 26, 2026.",
+      "symbol_accession": "0001193125-26-295648",
+      "says_symbol": "Midera is now an independent public company, and Midera common stock is expected to commence trading \u201cregular way\u201d under the symbol \u201cMFP\u201d on The Nasdaq Stock Market LLC (\u201cNasdaq\u201d) on July 7, 2026, the next trading day following the Distribution Date.",
+      "secs_list": {
+        "first_copy_from_the_day": "2026-07-16",
+        "cik": "0002088281",
+        "name": "Midera Food Processing, Inc."
+      },
+      "names_agree": true,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "the same rate per parent share, repeated in the amendment",
+          "says": "Each company stockholder received one share of Midera common stock for every one share of company common stock held of record as of 4:00 p.m., Central Time, on June 26, 2026.",
+          "accession": "0000769520-26-000041",
+          "document": "midd-20260705.htm",
+          "filed": "2026-07-09",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "the amendment of 2026-07-09 is the later; the figures agree"
+        },
+        {
+          "what_kind_of_rate": "the same rate per parent share, announced before the day (will receive)",
+          "says": "On the Distribution Date, holders of Company common stock will receive one share of Midera common stock for every one share of Company common stock they hold as of the close of business on the Record Date.",
+          "accession": "0001193125-26-276741",
+          "document": "d887362d8k.htm",
+          "filed": "2026-06-22",
+          "part_of_a_longer_sentence": false
+        },
+        {
+          "what_kind_of_rate": "the same rate per parent share, announced before the day (are expected to receive)",
+          "says": "As previously announced, the Distribution is expected to be effective as of 12:01 a.m., New York City time, on July 6, 2026 (the \u201cExpected Distribution Date\u201d) and the Record Holders are expected to receive one share of Midera common stock for every share of Company common stock they hold as of the close of business on the Record Date.",
+          "accession": "0001193125-26-274367",
+          "document": "d85919d8k.htm",
+          "filed": "2026-06-17",
+          "part_of_a_longer_sentence": false
+        }
+      ],
+      "notes_as_proposed": "The distribution was on July 6, 2026; regular way from July 7, 2026, 'the next trading day following the Distribution Date' ('is expected to commence' in the filing of 2026-07-06, 'commenced' in the amendment of 2026-07-09). The symbol as the documents give it is 'MFP'.",
+      "in_the_table": true,
+      "lacks": []
+    },
+    {
+      "key": "CTVA",
+      "day": "2026-10-01",
+      "handed_out_company": "Vylor Inc. (\u201cVylor\u201d)",
+      "kind_as_proposed": "new listing",
+      "rate_sentence_in_its_document": true,
+      "symbol_sentence_in_its_document": true,
+      "rate": "1",
+      "symbol": "VYLR",
+      "rate_accession": "0001193125-26-391369",
+      "rate_filed": "2026-09-15",
+      "says_rate": "Effective upon the Distribution, each Corteva stockholder of record as of the Record Date will receive one share of Vylor Common Stock for every share of Corteva common stock held of record by such stockholder as of the Record Date.",
+      "symbol_accession": "0001193125-26-414490",
+      "says_symbol": "Vylor common stock commenced regular-way trading on the New York Stock Exchange under the symbol \u201cVYLR\u201d on October 1, 2026.",
+      "secs_list": {
+        "first_copy_from_the_day": "2026-10-08",
+        "cik": "0002128626",
+        "name": "Vylor Inc."
+      },
+      "names_agree": true,
+      "other_rates_as_proposed": [
+        {
+          "what_kind_of_rate": "NO RATE: the completed distribution described without a number of shares ('a pro rata distribution of all of the outstanding shares')",
+          "says": "The Separation was effected through a pro rata distribution of all of the outstanding shares of common stock, par value $0.01 per share, of Vylor (\u201cVylor common stock\u201d) to holders of common stock, par value $0.01 per share, of the Company as of the close of business on September 24, 2026 (the \u201cDistribution\u201d).",
+          "accession": "0001193125-26-414490",
+          "document": "ck0001755672-20260929.htm",
+          "filed": "2026-10-05",
+          "part_of_a_longer_sentence": false,
+          "which_is_later": "filed 2026-10-05, after the day; it does not restate the rate"
+        },
+        {
+          "what_kind_of_rate": "NO RATE: the dividend as declared, 'on each share of common stock ... of Corteva', without a number of Vylor shares",
+          "says": "In connection with the Separation, the board of directors of Corteva has declared a pro rata dividend of the shares of common stock, par value $0.01 per share, of Vylor on each share of common stock, par value $0.01 per share, of Corteva issued and outstanding as of the close of business on September 24, 2026 (the \u201cDistribution\u201d).",
+          "accession": "0001193125-26-409549",
+          "document": "d23835d8k.htm",
+          "filed": "2026-10-01",
+          "part_of_a_longer_sentence": false
+        }
+      ],
+      "notes_as_proposed": "THE RATE IS STATED ONLY BEFORE THE DAY, in the filing of 2026-09-15 ('will receive'); none of the filings on or after October 1, 2026 restates it. The series step read for this event is 6.6628, by far the largest of the 22 (the others run 1.14 to 1.64). A rate of one for one does not by itself fix the size of a step (that depends on the two companies' prices), so this is not a contradiction, but it was looked at: the saved documents show no reverse split or other change of the share count on the day (the word 'split' is in none of the 13 documents). One filing (0001755672-26-000028) says Vylor, the company legally handed out, is treated as the 'accounting spinnor' because of its 'relative significance to New Corteva': the business handed out is the larger part. That is offered as what the documents say, not as an explanation of the step. Regular way from October 1, 2026, the distribution day (12:03 a.m. New York City time); when-issued under 'VYLR WI' from September 25, 2026.",
+      "in_the_table": true,
+      "lacks": []
+    }
+  ]
+}

@@ -1,0 +1,1766 @@
+{
+  "run": {
+    "repo_commit": "a0410dd06d2ff3ddd0ee13c8d534328e5d8e2c23",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "arithmetic on steps already measured, and SEC's dated lists beside it; a ratio is not a finding; nothing is fixed; no price file, no return, no score",
+  "sec_dated_copies": 58,
+  "first_copy": "2021-01-03",
+  "last_copy": "2026-11-01",
+  "keys_and_indexes": 16,
+  "each": [
+    {
+      "key": "AVNT",
+      "index": "sp400",
+      "symbol_the_dividends_were_matched_by": "AVNT",
+      "days": 1,
+      "first": "2020-06-11",
+      "last": "2020-06-11",
+      "days_by_what_they_read": {
+        "BOTH STEP, BY DIFFERENT SIZES (a dividend)": 1
+      },
+      "the_series_step_pct_smallest_and_largest": [
+        1.5651,
+        1.5651
+      ],
+      "days_where_the_series_steps_by_more_than_1_pct": 1,
+      "implied_price_over_the_keys_own_close": {
+        "days": 1,
+        "median": 0.4768,
+        "smallest": 0.4768,
+        "largest": 0.4768
+      },
+      "secs_dated_lists_under_the_symbol": {
+        "0001122976": {
+          "name_on_the_list": "AVIENT CORP",
+          "first_copy": "2021-01-03",
+          "last_copy": "2026-11-01",
+          "copies": 58
+        }
+      },
+      "secs_current_file_gives_the_symbol": "0001122976",
+      "each_day": {
+        "2020-06-11": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.015651,
+          "the_listed_step": 1.007402,
+          "dividend_a_share": 0.2025,
+          "implied_price_over_the_keys_own_close": 0.4768
+        }
+      }
+    },
+    {
+      "key": "BNY",
+      "index": "sp500",
+      "symbol_the_dividends_were_matched_by": "BNY",
+      "days": 68,
+      "first": "2016-01-13",
+      "last": "2021-08-13",
+      "days_by_what_they_read": {
+        "BOTH STEP, BY DIFFERENT SIZES (a dividend)": 68
+      },
+      "the_series_step_pct_smallest_and_largest": [
+        0.2989,
+        0.7477
+      ],
+      "days_where_the_series_steps_by_more_than_1_pct": 0,
+      "implied_price_over_the_keys_own_close": {
+        "days": 68,
+        "median": 0.3061,
+        "smallest": 0.2191,
+        "largest": 0.4662
+      },
+      "secs_dated_lists_under_the_symbol": {
+        "0001137390": {
+          "name_on_the_list": "BLACKROCK NEW YORK MUNICIPAL INCOME TRUST",
+          "first_copy": "2021-01-03",
+          "last_copy": "2026-01-05",
+          "copies": 51
+        },
+        "0001390777": {
+          "name_on_the_list": "Bank of New York Mellon Corp",
+          "first_copy": "2026-07-16",
+          "last_copy": "2026-11-01",
+          "copies": 5
+        }
+      },
+      "secs_current_file_gives_the_symbol": "0001390777",
+      "each_day": {
+        "2016-01-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004199,
+          "the_listed_step": 1.001833,
+          "dividend_a_share": 0.069,
+          "implied_price_over_the_keys_own_close": 0.4376
+        },
+        "2016-02-11": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004429,
+          "the_listed_step": 1.00206,
+          "dividend_a_share": 0.069,
+          "implied_price_over_the_keys_own_close": 0.4662
+        },
+        "2016-03-11": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003958,
+          "the_listed_step": 1.001739,
+          "dividend_a_share": 0.064,
+          "implied_price_over_the_keys_own_close": 0.4403
+        },
+        "2016-04-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003949,
+          "the_listed_step": 1.001775,
+          "dividend_a_share": 0.064,
+          "implied_price_over_the_keys_own_close": 0.4505
+        },
+        "2016-05-12": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004316,
+          "the_listed_step": 1.001608,
+          "dividend_a_share": 0.064,
+          "implied_price_over_the_keys_own_close": 0.3736
+        },
+        "2016-06-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003808,
+          "the_listed_step": 1.001457,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.3835
+        },
+        "2016-07-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003687,
+          "the_listed_step": 1.001526,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.4148
+        },
+        "2016-08-11": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003675,
+          "the_listed_step": 1.001508,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.4112
+        },
+        "2016-09-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003691,
+          "the_listed_step": 1.001449,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.3935
+        },
+        "2016-10-12": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003846,
+          "the_listed_step": 1.001504,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.392
+        },
+        "2016-11-10": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.00421,
+          "the_listed_step": 1.001319,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.3142
+        },
+        "2016-12-08": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004085,
+          "the_listed_step": 1.001237,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.3037
+        },
+        "2017-01-11": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004341,
+          "the_listed_step": 1.001259,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.2909
+        },
+        "2017-02-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004151,
+          "the_listed_step": 1.001319,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.3187
+        },
+        "2017-03-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004423,
+          "the_listed_step": 1.001247,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.2828
+        },
+        "2017-04-11": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004066,
+          "the_listed_step": 1.001277,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.3149
+        },
+        "2017-05-11": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004072,
+          "the_listed_step": 1.001274,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.3137
+        },
+        "2017-06-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004194,
+          "the_listed_step": 1.001223,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.2925
+        },
+        "2017-07-12": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003762,
+          "the_listed_step": 1.001167,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.311
+        },
+        "2017-08-11": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003828,
+          "the_listed_step": 1.001156,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.3028
+        },
+        "2017-09-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004153,
+          "the_listed_step": 1.001164,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.2811
+        },
+        "2017-10-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004057,
+          "the_listed_step": 1.001097,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.2712
+        },
+        "2017-11-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003948,
+          "the_listed_step": 1.001177,
+          "dividend_a_share": 0.06,
+          "implied_price_over_the_keys_own_close": 0.299
+        },
+        "2017-12-11": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003414,
+          "the_listed_step": 1.000971,
+          "dividend_a_share": 0.053041,
+          "implied_price_over_the_keys_own_close": 0.2851
+        },
+        "2018-01-12": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003321,
+          "the_listed_step": 1.000874,
+          "dividend_a_share": 0.0505,
+          "implied_price_over_the_keys_own_close": 0.2638
+        },
+        "2018-02-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003585,
+          "the_listed_step": 1.000922,
+          "dividend_a_share": 0.0505,
+          "implied_price_over_the_keys_own_close": 0.2579
+        },
+        "2018-03-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004056,
+          "the_listed_step": 1.000903,
+          "dividend_a_share": 0.0505,
+          "implied_price_over_the_keys_own_close": 0.2233
+        },
+        "2018-04-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003898,
+          "the_listed_step": 1.000972,
+          "dividend_a_share": 0.0505,
+          "implied_price_over_the_keys_own_close": 0.2501
+        },
+        "2018-05-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003952,
+          "the_listed_step": 1.000884,
+          "dividend_a_share": 0.0505,
+          "implied_price_over_the_keys_own_close": 0.2244
+        },
+        "2018-06-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004039,
+          "the_listed_step": 1.000882,
+          "dividend_a_share": 0.0505,
+          "implied_price_over_the_keys_own_close": 0.2191
+        },
+        "2018-07-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003745,
+          "the_listed_step": 1.000832,
+          "dividend_a_share": 0.0445,
+          "implied_price_over_the_keys_own_close": 0.2228
+        },
+        "2018-08-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003418,
+          "the_listed_step": 1.000888,
+          "dividend_a_share": 0.0445,
+          "implied_price_over_the_keys_own_close": 0.2605
+        },
+        "2018-09-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003564,
+          "the_listed_step": 1.000856,
+          "dividend_a_share": 0.0445,
+          "implied_price_over_the_keys_own_close": 0.2408
+        },
+        "2018-10-12": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003646,
+          "the_listed_step": 1.000905,
+          "dividend_a_share": 0.0445,
+          "implied_price_over_the_keys_own_close": 0.2489
+        },
+        "2018-11-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003764,
+          "the_listed_step": 1.000924,
+          "dividend_a_share": 0.0445,
+          "implied_price_over_the_keys_own_close": 0.2462
+        },
+        "2018-12-12": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.00358,
+          "the_listed_step": 1.000952,
+          "dividend_a_share": 0.045328,
+          "implied_price_over_the_keys_own_close": 0.2666
+        },
+        "2019-01-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003461,
+          "the_listed_step": 1.000926,
+          "dividend_a_share": 0.0445,
+          "implied_price_over_the_keys_own_close": 0.2682
+        },
+        "2019-02-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.0037,
+          "the_listed_step": 1.000849,
+          "dividend_a_share": 0.0445,
+          "implied_price_over_the_keys_own_close": 0.2301
+        },
+        "2019-03-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003438,
+          "the_listed_step": 1.000849,
+          "dividend_a_share": 0.0445,
+          "implied_price_over_the_keys_own_close": 0.2476
+        },
+        "2019-04-12": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003588,
+          "the_listed_step": 1.000862,
+          "dividend_a_share": 0.0445,
+          "implied_price_over_the_keys_own_close": 0.2409
+        },
+        "2019-05-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003341,
+          "the_listed_step": 1.000945,
+          "dividend_a_share": 0.0445,
+          "implied_price_over_the_keys_own_close": 0.2835
+        },
+        "2019-06-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003334,
+          "the_listed_step": 1.00101,
+          "dividend_a_share": 0.0445,
+          "implied_price_over_the_keys_own_close": 0.3036
+        },
+        "2019-07-12": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003234,
+          "the_listed_step": 1.001021,
+          "dividend_a_share": 0.0445,
+          "implied_price_over_the_keys_own_close": 0.3164
+        },
+        "2019-08-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003126,
+          "the_listed_step": 1.00102,
+          "dividend_a_share": 0.0445,
+          "implied_price_over_the_keys_own_close": 0.327
+        },
+        "2019-09-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003484,
+          "the_listed_step": 1.000962,
+          "dividend_a_share": 0.0445,
+          "implied_price_over_the_keys_own_close": 0.2768
+        },
+        "2019-10-11": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003344,
+          "the_listed_step": 1.001059,
+          "dividend_a_share": 0.046,
+          "implied_price_over_the_keys_own_close": 0.3174
+        },
+        "2019-11-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.002989,
+          "the_listed_step": 1.000952,
+          "dividend_a_share": 0.046,
+          "implied_price_over_the_keys_own_close": 0.3191
+        },
+        "2019-12-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003515,
+          "the_listed_step": 1.000899,
+          "dividend_a_share": 0.046,
+          "implied_price_over_the_keys_own_close": 0.2564
+        },
+        "2020-01-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003243,
+          "the_listed_step": 1.000905,
+          "dividend_a_share": 0.046,
+          "implied_price_over_the_keys_own_close": 0.2797
+        },
+        "2020-02-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003041,
+          "the_listed_step": 1.000989,
+          "dividend_a_share": 0.046,
+          "implied_price_over_the_keys_own_close": 0.3259
+        },
+        "2020-03-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004019,
+          "the_listed_step": 1.001629,
+          "dividend_a_share": 0.048,
+          "implied_price_over_the_keys_own_close": 0.4063
+        },
+        "2020-04-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003521,
+          "the_listed_step": 1.001335,
+          "dividend_a_share": 0.048,
+          "implied_price_over_the_keys_own_close": 0.38
+        },
+        "2020-05-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003998,
+          "the_listed_step": 1.00148,
+          "dividend_a_share": 0.048,
+          "implied_price_over_the_keys_own_close": 0.3711
+        },
+        "2020-06-12": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003774,
+          "the_listed_step": 1.001329,
+          "dividend_a_share": 0.05,
+          "implied_price_over_the_keys_own_close": 0.353
+        },
+        "2020-07-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003674,
+          "the_listed_step": 1.001288,
+          "dividend_a_share": 0.05,
+          "implied_price_over_the_keys_own_close": 0.3514
+        },
+        "2020-08-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003265,
+          "the_listed_step": 1.001318,
+          "dividend_a_share": 0.05,
+          "implied_price_over_the_keys_own_close": 0.4045
+        },
+        "2020-09-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003712,
+          "the_listed_step": 1.001391,
+          "dividend_a_share": 0.05,
+          "implied_price_over_the_keys_own_close": 0.3756
+        },
+        "2020-10-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004108,
+          "the_listed_step": 1.001534,
+          "dividend_a_share": 0.0565,
+          "implied_price_over_the_keys_own_close": 0.3744
+        },
+        "2020-11-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003979,
+          "the_listed_step": 1.0015,
+          "dividend_a_share": 0.0565,
+          "implied_price_over_the_keys_own_close": 0.3779
+        },
+        "2020-12-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003781,
+          "the_listed_step": 1.001406,
+          "dividend_a_share": 0.0565,
+          "implied_price_over_the_keys_own_close": 0.3727
+        },
+        "2021-01-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003981,
+          "the_listed_step": 1.001221,
+          "dividend_a_share": 0.0565,
+          "implied_price_over_the_keys_own_close": 0.3076
+        },
+        "2021-02-12": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003695,
+          "the_listed_step": 1.001343,
+          "dividend_a_share": 0.0565,
+          "implied_price_over_the_keys_own_close": 0.3643
+        },
+        "2021-03-12": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003816,
+          "the_listed_step": 1.001237,
+          "dividend_a_share": 0.0565,
+          "implied_price_over_the_keys_own_close": 0.325
+        },
+        "2021-04-07": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.007477,
+          "the_listed_step": 1.002479,
+          "dividend_a_share": 0.118166,
+          "implied_price_over_the_keys_own_close": 0.3332
+        },
+        "2021-05-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.004022,
+          "the_listed_step": 1.001108,
+          "dividend_a_share": 0.0565,
+          "implied_price_over_the_keys_own_close": 0.2763
+        },
+        "2021-06-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003999,
+          "the_listed_step": 1.001122,
+          "dividend_a_share": 0.0565,
+          "implied_price_over_the_keys_own_close": 0.2814
+        },
+        "2021-07-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.003726,
+          "the_listed_step": 1.001132,
+          "dividend_a_share": 0.0565,
+          "implied_price_over_the_keys_own_close": 0.3046
+        },
+        "2021-08-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.00365,
+          "the_listed_step": 1.00103,
+          "dividend_a_share": 0.0565,
+          "implied_price_over_the_keys_own_close": 0.2829
+        }
+      }
+    },
+    {
+      "key": "CADE",
+      "index": "sp400",
+      "symbol_the_dividends_were_matched_by": "CADE",
+      "days": 11,
+      "first": "2018-11-30",
+      "last": "2021-05-06",
+      "days_by_what_they_read": {
+        "BOTH STEP, BY DIFFERENT SIZES (a dividend)": 11
+      },
+      "the_series_step_pct_smallest_and_largest": [
+        0.6099,
+        1.1496
+      ],
+      "days_where_the_series_steps_by_more_than_1_pct": 3,
+      "implied_price_over_the_keys_own_close": {
+        "days": 11,
+        "median": 0.5688,
+        "smallest": 0.297,
+        "largest": 0.7659
+      },
+      "secs_dated_lists_under_the_symbol": {
+        "0001614184": {
+          "name_on_the_list": "Cadence Bancorporation",
+          "first_copy": "2021-01-03",
+          "last_copy": "2021-11-01",
+          "copies": 11
+        },
+        "0001299939": {
+          "name_on_the_list": "Cadence Bank",
+          "first_copy": "2021-12-01",
+          "last_copy": "2026-01-05",
+          "copies": 40
+        }
+      },
+      "secs_current_file_gives_the_symbol": null,
+      "each_day": {
+        "2018-11-30": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.007365,
+          "the_listed_step": 1.00502,
+          "dividend_a_share": 0.15,
+          "implied_price_over_the_keys_own_close": 0.6832
+        },
+        "2019-02-28": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.008784,
+          "the_listed_step": 1.005371,
+          "dividend_a_share": 0.175,
+          "implied_price_over_the_keys_own_close": 0.6135
+        },
+        "2019-05-30": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.008767,
+          "the_listed_step": 1.006262,
+          "dividend_a_share": 0.175,
+          "implied_price_over_the_keys_own_close": 0.716
+        },
+        "2019-08-29": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.011496,
+          "the_listed_step": 1.006507,
+          "dividend_a_share": 0.175,
+          "implied_price_over_the_keys_own_close": 0.5688
+        },
+        "2019-11-27": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.011206,
+          "the_listed_step": 1.005639,
+          "dividend_a_share": 0.175,
+          "implied_price_over_the_keys_own_close": 0.506
+        },
+        "2020-02-14": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010821,
+          "the_listed_step": 1.005994,
+          "dividend_a_share": 0.175,
+          "implied_price_over_the_keys_own_close": 0.5566
+        },
+        "2020-05-07": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.008699,
+          "the_listed_step": 1.002568,
+          "dividend_a_share": 0.05,
+          "implied_price_over_the_keys_own_close": 0.297
+        },
+        "2020-07-30": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.006099,
+          "the_listed_step": 1.002274,
+          "dividend_a_share": 0.05,
+          "implied_price_over_the_keys_own_close": 0.3743
+        },
+        "2020-10-30": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.006966,
+          "the_listed_step": 1.003255,
+          "dividend_a_share": 0.075,
+          "implied_price_over_the_keys_own_close": 0.469
+        },
+        "2021-02-04": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.008216,
+          "the_listed_step": 1.00534,
+          "dividend_a_share": 0.15,
+          "implied_price_over_the_keys_own_close": 0.6518
+        },
+        "2021-05-06": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.006519,
+          "the_listed_step": 1.004985,
+          "dividend_a_share": 0.15,
+          "implied_price_over_the_keys_own_close": 0.7659
+        }
+      }
+    },
+    {
+      "key": "CHFC",
+      "index": "sp400",
+      "symbol_the_dividends_were_matched_by": "TCF",
+      "days": 8,
+      "first": "2017-08-11",
+      "last": "2019-05-14",
+      "days_by_what_they_read": {
+        "LISTED, THE SERIES DOES NOT STEP (a dividend)": 8
+      },
+      "the_series_step_pct_smallest_and_largest": [
+        -0.0054,
+        0.016
+      ],
+      "days_where_the_series_steps_by_more_than_1_pct": 0,
+      "implied_price_over_the_keys_own_close": {
+        "days": 0,
+        "median": null,
+        "smallest": null,
+        "largest": null
+      },
+      "secs_dated_lists_under_the_symbol": {
+        "0000019612": {
+          "name_on_the_list": "TCF FINANCIAL CORP",
+          "first_copy": "2021-01-03",
+          "last_copy": "2021-08-02",
+          "copies": 8
+        }
+      },
+      "secs_current_file_gives_the_symbol": null,
+      "each_day": {
+        "2017-08-11": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 1.000131,
+          "the_listed_step": 1.001614,
+          "dividend_a_share": 0.075,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2017-11-14": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 1.000071,
+          "the_listed_step": 1.001434,
+          "dividend_a_share": 0.075,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2018-02-14": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 0.999979,
+          "the_listed_step": 1.002719,
+          "dividend_a_share": 0.15,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2018-05-14": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 1.000091,
+          "the_listed_step": 1.002667,
+          "dividend_a_share": 0.15,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2018-08-14": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 1.000069,
+          "the_listed_step": 1.002635,
+          "dividend_a_share": 0.15,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2018-11-14": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 1.00016,
+          "the_listed_step": 1.003244,
+          "dividend_a_share": 0.15,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2019-02-14": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 0.999946,
+          "the_listed_step": 1.003323,
+          "dividend_a_share": 0.15,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2019-05-14": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 0.999954,
+          "the_listed_step": 1.003708,
+          "dividend_a_share": 0.15,
+          "implied_price_over_the_keys_own_close": null
+        }
+      }
+    },
+    {
+      "key": "COR",
+      "index": "sp400",
+      "symbol_the_dividends_were_matched_by": "COR",
+      "days": 16,
+      "first": "2017-09-28",
+      "last": "2021-06-29",
+      "days_by_what_they_read": {
+        "BOTH STEP, BY DIFFERENT SIZES (a dividend)": 16
+      },
+      "the_series_step_pct_smallest_and_largest": [
+        0.828,
+        1.2951
+      ],
+      "days_where_the_series_steps_by_more_than_1_pct": 9,
+      "implied_price_over_the_keys_own_close": {
+        "days": 16,
+        "median": 1.2342,
+        "smallest": 1.0265,
+        "largest": 1.4842
+      },
+      "secs_dated_lists_under_the_symbol": {
+        "0001490892": {
+          "name_on_the_list": "CoreSite Realty Corp",
+          "first_copy": "2021-01-03",
+          "last_copy": "2022-01-03",
+          "copies": 13
+        },
+        "0001140859": {
+          "name_on_the_list": "Cencora, Inc.",
+          "first_copy": "2023-10-03",
+          "last_copy": "2026-11-01",
+          "copies": 27
+        }
+      },
+      "secs_current_file_gives_the_symbol": "0001140859",
+      "each_day": {
+        "2017-09-28": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.00828,
+          "the_listed_step": 1.011039,
+          "dividend_a_share": 0.9,
+          "implied_price_over_the_keys_own_close": 1.3296
+        },
+        "2017-12-28": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.008597,
+          "the_listed_step": 1.010696,
+          "dividend_a_share": 0.98,
+          "implied_price_over_the_keys_own_close": 1.2416
+        },
+        "2018-03-28": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.009801,
+          "the_listed_step": 1.011803,
+          "dividend_a_share": 0.98,
+          "implied_price_over_the_keys_own_close": 1.2019
+        },
+        "2018-06-28": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.009457,
+          "the_listed_step": 1.0116,
+          "dividend_a_share": 1.03,
+          "implied_price_over_the_keys_own_close": 1.224
+        },
+        "2018-09-27": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.009592,
+          "the_listed_step": 1.011537,
+          "dividend_a_share": 1.03,
+          "implied_price_over_the_keys_own_close": 1.2005
+        },
+        "2018-12-28": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.012951,
+          "the_listed_step": 1.015187,
+          "dividend_a_share": 1.1,
+          "implied_price_over_the_keys_own_close": 1.1701
+        },
+        "2019-03-28": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010489,
+          "the_listed_step": 1.014589,
+          "dividend_a_share": 1.1,
+          "implied_price_over_the_keys_own_close": 1.3853
+        },
+        "2019-06-27": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010752,
+          "the_listed_step": 1.014777,
+          "dividend_a_share": 1.22,
+          "implied_price_over_the_keys_own_close": 1.3689
+        },
+        "2019-09-27": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010126,
+          "the_listed_step": 1.015103,
+          "dividend_a_share": 1.22,
+          "implied_price_over_the_keys_own_close": 1.4842
+        },
+        "2019-12-30": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010936,
+          "the_listed_step": 1.014578,
+          "dividend_a_share": 1.22,
+          "implied_price_over_the_keys_own_close": 1.3282
+        },
+        "2020-03-30": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.011146,
+          "the_listed_step": 1.015144,
+          "dividend_a_share": 1.22,
+          "implied_price_over_the_keys_own_close": 1.3533
+        },
+        "2020-06-29": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010384,
+          "the_listed_step": 1.012454,
+          "dividend_a_share": 1.22,
+          "implied_price_over_the_keys_own_close": 1.1969
+        },
+        "2020-09-29": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010296,
+          "the_listed_step": 1.012661,
+          "dividend_a_share": 1.22,
+          "implied_price_over_the_keys_own_close": 1.2268
+        },
+        "2020-12-30": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.009931,
+          "the_listed_step": 1.012827,
+          "dividend_a_share": 1.23,
+          "implied_price_over_the_keys_own_close": 1.2879
+        },
+        "2021-03-30": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010168,
+          "the_listed_step": 1.01044,
+          "dividend_a_share": 1.23,
+          "implied_price_over_the_keys_own_close": 1.0265
+        },
+        "2021-06-29": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.00954,
+          "the_listed_step": 1.011192,
+          "dividend_a_share": 1.27,
+          "implied_price_over_the_keys_own_close": 1.1712
+        }
+      }
+    },
+    {
+      "key": "COR",
+      "index": "sp500",
+      "symbol_the_dividends_were_matched_by": "COR",
+      "days": 20,
+      "first": "2016-03-29",
+      "last": "2021-06-29",
+      "days_by_what_they_read": {
+        "BOTH STEP, BY DIFFERENT SIZES (a dividend)": 20
+      },
+      "the_series_step_pct_smallest_and_largest": [
+        0.6225,
+        1.2951
+      ],
+      "days_where_the_series_steps_by_more_than_1_pct": 9,
+      "implied_price_over_the_keys_own_close": {
+        "days": 20,
+        "median": 1.2129,
+        "smallest": 0.7789,
+        "largest": 1.4842
+      },
+      "secs_dated_lists_under_the_symbol": {
+        "0001490892": {
+          "name_on_the_list": "CoreSite Realty Corp",
+          "first_copy": "2021-01-03",
+          "last_copy": "2022-01-03",
+          "copies": 13
+        },
+        "0001140859": {
+          "name_on_the_list": "Cencora, Inc.",
+          "first_copy": "2023-10-03",
+          "last_copy": "2026-11-01",
+          "copies": 27
+        }
+      },
+      "secs_current_file_gives_the_symbol": "0001140859",
+      "each_day": {
+        "2016-03-29": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.00793,
+          "the_listed_step": 1.006166,
+          "dividend_a_share": 0.53,
+          "implied_price_over_the_keys_own_close": 0.7789
+        },
+        "2016-06-28": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.006225,
+          "the_listed_step": 1.007229,
+          "dividend_a_share": 0.53,
+          "implied_price_over_the_keys_own_close": 1.1601
+        },
+        "2016-09-28": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.006925,
+          "the_listed_step": 1.006407,
+          "dividend_a_share": 0.53,
+          "implied_price_over_the_keys_own_close": 0.9257
+        },
+        "2017-06-28": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.00849,
+          "the_listed_step": 1.009511,
+          "dividend_a_share": 0.9,
+          "implied_price_over_the_keys_own_close": 1.1191
+        },
+        "2017-09-28": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.00828,
+          "the_listed_step": 1.011039,
+          "dividend_a_share": 0.9,
+          "implied_price_over_the_keys_own_close": 1.3296
+        },
+        "2017-12-28": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.008597,
+          "the_listed_step": 1.010696,
+          "dividend_a_share": 0.98,
+          "implied_price_over_the_keys_own_close": 1.2416
+        },
+        "2018-03-28": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.009801,
+          "the_listed_step": 1.011803,
+          "dividend_a_share": 0.98,
+          "implied_price_over_the_keys_own_close": 1.2019
+        },
+        "2018-06-28": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.009457,
+          "the_listed_step": 1.0116,
+          "dividend_a_share": 1.03,
+          "implied_price_over_the_keys_own_close": 1.224
+        },
+        "2018-09-27": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.009592,
+          "the_listed_step": 1.011537,
+          "dividend_a_share": 1.03,
+          "implied_price_over_the_keys_own_close": 1.2005
+        },
+        "2018-12-28": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.012951,
+          "the_listed_step": 1.015187,
+          "dividend_a_share": 1.1,
+          "implied_price_over_the_keys_own_close": 1.1701
+        },
+        "2019-03-28": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010489,
+          "the_listed_step": 1.014589,
+          "dividend_a_share": 1.1,
+          "implied_price_over_the_keys_own_close": 1.3853
+        },
+        "2019-06-27": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010752,
+          "the_listed_step": 1.014777,
+          "dividend_a_share": 1.22,
+          "implied_price_over_the_keys_own_close": 1.3689
+        },
+        "2019-09-27": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010126,
+          "the_listed_step": 1.015103,
+          "dividend_a_share": 1.22,
+          "implied_price_over_the_keys_own_close": 1.4842
+        },
+        "2019-12-30": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010936,
+          "the_listed_step": 1.014578,
+          "dividend_a_share": 1.22,
+          "implied_price_over_the_keys_own_close": 1.3282
+        },
+        "2020-03-30": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.011146,
+          "the_listed_step": 1.015144,
+          "dividend_a_share": 1.22,
+          "implied_price_over_the_keys_own_close": 1.3533
+        },
+        "2020-06-29": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010384,
+          "the_listed_step": 1.012454,
+          "dividend_a_share": 1.22,
+          "implied_price_over_the_keys_own_close": 1.1969
+        },
+        "2020-09-29": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010296,
+          "the_listed_step": 1.012661,
+          "dividend_a_share": 1.22,
+          "implied_price_over_the_keys_own_close": 1.2268
+        },
+        "2020-12-30": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.009931,
+          "the_listed_step": 1.012827,
+          "dividend_a_share": 1.23,
+          "implied_price_over_the_keys_own_close": 1.2879
+        },
+        "2021-03-30": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010168,
+          "the_listed_step": 1.01044,
+          "dividend_a_share": 1.23,
+          "implied_price_over_the_keys_own_close": 1.0265
+        },
+        "2021-06-29": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.00954,
+          "the_listed_step": 1.011192,
+          "dividend_a_share": 1.27,
+          "implied_price_over_the_keys_own_close": 1.1712
+        }
+      }
+    },
+    {
+      "key": "CTRA",
+      "index": "sp500",
+      "symbol_the_dividends_were_matched_by": "CTRA",
+      "days": 2,
+      "first": "2021-05-12",
+      "last": "2021-08-11",
+      "days_by_what_they_read": {
+        "BOTH STEP, BY DIFFERENT SIZES (a dividend)": 2
+      },
+      "the_series_step_pct_smallest_and_largest": [
+        0.8241,
+        0.8348
+      ],
+      "days_where_the_series_steps_by_more_than_1_pct": 0,
+      "implied_price_over_the_keys_own_close": {
+        "days": 2,
+        "median": 0.7921,
+        "smallest": 0.773,
+        "largest": 0.8112
+      },
+      "secs_dated_lists_under_the_symbol": {
+        "0001704715": {
+          "name_on_the_list": "Alpha Metallurgical Resources, Inc.",
+          "first_copy": "2021-01-03",
+          "last_copy": "2021-04-06",
+          "copies": 4
+        },
+        "0000858470": {
+          "name_on_the_list": "Coterra Energy Inc.",
+          "first_copy": "2021-11-01",
+          "last_copy": "2026-04-21",
+          "copies": 43
+        }
+      },
+      "secs_current_file_gives_the_symbol": null,
+      "each_day": {
+        "2021-05-12": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.008241,
+          "the_listed_step": 1.006358,
+          "dividend_a_share": 0.11,
+          "implied_price_over_the_keys_own_close": 0.773
+        },
+        "2021-08-11": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.008348,
+          "the_listed_step": 1.006761,
+          "dividend_a_share": 0.11,
+          "implied_price_over_the_keys_own_close": 0.8112
+        }
+      }
+    },
+    {
+      "key": "DHC",
+      "index": "sp400",
+      "symbol_the_dividends_were_matched_by": "DHC",
+      "days": 2,
+      "first": "2019-07-26",
+      "last": "2019-10-25",
+      "days_by_what_they_read": {
+        "BOTH STEP, BY DIFFERENT SIZES (a dividend)": 2
+      },
+      "the_series_step_pct_smallest_and_largest": [
+        3.1089,
+        3.7045
+      ],
+      "days_where_the_series_steps_by_more_than_1_pct": 2,
+      "implied_price_over_the_keys_own_close": {
+        "days": 2,
+        "median": 0.502,
+        "smallest": 0.5005,
+        "largest": 0.5035
+      },
+      "secs_dated_lists_under_the_symbol": {
+        "0001075415": {
+          "name_on_the_list": "DIVERSIFIED HEALTHCARE TRUST",
+          "first_copy": "2021-01-03",
+          "last_copy": "2026-11-01",
+          "copies": 58
+        }
+      },
+      "secs_current_file_gives_the_symbol": "0001075415",
+      "each_day": {
+        "2019-07-26": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.037045,
+          "the_listed_step": 1.018315,
+          "dividend_a_share": 0.15,
+          "implied_price_over_the_keys_own_close": 0.5035
+        },
+        "2019-10-25": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.031089,
+          "the_listed_step": 1.015322,
+          "dividend_a_share": 0.15,
+          "implied_price_over_the_keys_own_close": 0.5005
+        }
+      }
+    },
+    {
+      "key": "DOC",
+      "index": "sp400",
+      "symbol_the_dividends_were_matched_by": "DOC",
+      "days": 1,
+      "first": "2020-10-01",
+      "last": "2020-10-01",
+      "days_by_what_they_read": {
+        "BOTH STEP, BY DIFFERENT SIZES (a dividend)": 1
+      },
+      "the_series_step_pct_smallest_and_largest": [
+        1.3437,
+        1.3437
+      ],
+      "days_where_the_series_steps_by_more_than_1_pct": 1,
+      "implied_price_over_the_keys_own_close": {
+        "days": 1,
+        "median": 0.6389,
+        "smallest": 0.6389,
+        "largest": 0.6389
+      },
+      "secs_dated_lists_under_the_symbol": {
+        "0001574540": {
+          "name_on_the_list": "Physicians Realty Trust",
+          "first_copy": "2021-01-03",
+          "last_copy": "2024-03-01",
+          "copies": 37
+        },
+        "0000765880": {
+          "name_on_the_list": "HEALTHPEAK PROPERTIES, INC.",
+          "first_copy": "2024-04-01",
+          "last_copy": "2026-11-01",
+          "copies": 21
+        }
+      },
+      "secs_current_file_gives_the_symbol": "0000765880",
+      "each_day": {
+        "2020-10-01": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.013437,
+          "the_listed_step": 1.008544,
+          "dividend_a_share": 0.23,
+          "implied_price_over_the_keys_own_close": 0.6389
+        }
+      }
+    },
+    {
+      "key": "DOC",
+      "index": "sp500",
+      "symbol_the_dividends_were_matched_by": "DOC",
+      "days": 17,
+      "first": "2016-01-13",
+      "last": "2020-10-01",
+      "days_by_what_they_read": {
+        "BOTH STEP, BY DIFFERENT SIZES (a dividend)": 17
+      },
+      "the_series_step_pct_smallest_and_largest": [
+        1.0839,
+        1.5661
+      ],
+      "days_where_the_series_steps_by_more_than_1_pct": 17,
+      "implied_price_over_the_keys_own_close": {
+        "days": 17,
+        "median": 0.6002,
+        "smallest": 0.4526,
+        "largest": 0.654
+      },
+      "secs_dated_lists_under_the_symbol": {
+        "0001574540": {
+          "name_on_the_list": "Physicians Realty Trust",
+          "first_copy": "2021-01-03",
+          "last_copy": "2024-03-01",
+          "copies": 37
+        },
+        "0000765880": {
+          "name_on_the_list": "HEALTHPEAK PROPERTIES, INC.",
+          "first_copy": "2024-04-01",
+          "last_copy": "2026-11-01",
+          "copies": 21
+        }
+      },
+      "secs_current_file_gives_the_symbol": "0000765880",
+      "each_day": {
+        "2016-01-13": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.013675,
+          "the_listed_step": 1.006143,
+          "dividend_a_share": 0.225,
+          "implied_price_over_the_keys_own_close": 0.4526
+        },
+        "2016-03-30": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.011704,
+          "the_listed_step": 1.006878,
+          "dividend_a_share": 0.225,
+          "implied_price_over_the_keys_own_close": 0.5905
+        },
+        "2016-06-30": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.011294,
+          "the_listed_step": 1.006402,
+          "dividend_a_share": 0.225,
+          "implied_price_over_the_keys_own_close": 0.5696
+        },
+        "2016-10-04": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010839,
+          "the_listed_step": 1.006018,
+          "dividend_a_share": 0.225,
+          "implied_price_over_the_keys_own_close": 0.5579
+        },
+        "2017-01-03": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.012473,
+          "the_listed_step": 1.007628,
+          "dividend_a_share": 0.225,
+          "implied_price_over_the_keys_own_close": 0.6145
+        },
+        "2017-06-29": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.010902,
+          "the_listed_step": 1.007075,
+          "dividend_a_share": 0.23,
+          "implied_price_over_the_keys_own_close": 0.6514
+        },
+        "2017-10-02": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.013604,
+          "the_listed_step": 1.008333,
+          "dividend_a_share": 0.23,
+          "implied_price_over_the_keys_own_close": 0.6157
+        },
+        "2018-01-02": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.013668,
+          "the_listed_step": 1.008897,
+          "dividend_a_share": 0.23,
+          "implied_price_over_the_keys_own_close": 0.654
+        },
+        "2018-04-02": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.015661,
+          "the_listed_step": 1.01,
+          "dividend_a_share": 0.23,
+          "implied_price_over_the_keys_own_close": 0.6421
+        },
+        "2018-07-02": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.01481,
+          "the_listed_step": 1.008988,
+          "dividend_a_share": 0.23,
+          "implied_price_over_the_keys_own_close": 0.6104
+        },
+        "2018-10-02": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.014031,
+          "the_listed_step": 1.008998,
+          "dividend_a_share": 0.23,
+          "implied_price_over_the_keys_own_close": 0.6445
+        },
+        "2019-01-03": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.015136,
+          "the_listed_step": 1.008598,
+          "dividend_a_share": 0.23,
+          "implied_price_over_the_keys_own_close": 0.5717
+        },
+        "2019-04-02": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.012442,
+          "the_listed_step": 1.007431,
+          "dividend_a_share": 0.23,
+          "implied_price_over_the_keys_own_close": 0.6002
+        },
+        "2019-07-02": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.01383,
+          "the_listed_step": 1.007339,
+          "dividend_a_share": 0.23,
+          "implied_price_over_the_keys_own_close": 0.5341
+        },
+        "2019-10-02": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.013252,
+          "the_listed_step": 1.006483,
+          "dividend_a_share": 0.23,
+          "implied_price_over_the_keys_own_close": 0.4925
+        },
+        "2020-01-02": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.012439,
+          "the_listed_step": 1.006717,
+          "dividend_a_share": 0.23,
+          "implied_price_over_the_keys_own_close": 0.5431
+        },
+        "2020-10-01": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.013437,
+          "the_listed_step": 1.008544,
+          "dividend_a_share": 0.23,
+          "implied_price_over_the_keys_own_close": 0.6389
+        }
+      }
+    },
+    {
+      "key": "MAC",
+      "index": "sp400",
+      "symbol_the_dividends_were_matched_by": "MAC",
+      "days": 1,
+      "first": "2020-04-21",
+      "last": "2020-04-21",
+      "days_by_what_they_read": {
+        "BOTH STEP, BY DIFFERENT SIZES (a dividend)": 1
+      },
+      "the_series_step_pct_smallest_and_largest": [
+        39.957,
+        39.957
+      ],
+      "days_where_the_series_steps_by_more_than_1_pct": 1,
+      "implied_price_over_the_keys_own_close": {
+        "days": 1,
+        "median": 1.0631,
+        "smallest": 1.0631,
+        "largest": 1.0631
+      },
+      "secs_dated_lists_under_the_symbol": {
+        "0000912242": {
+          "name_on_the_list": "MACERICH CO",
+          "first_copy": "2021-01-03",
+          "last_copy": "2026-11-01",
+          "copies": 58
+        }
+      },
+      "secs_current_file_gives_the_symbol": "0000912242",
+      "each_day": {
+        "2020-04-21": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.39957,
+          "the_listed_step": 1.43578,
+          "dividend_a_share": 1.9,
+          "implied_price_over_the_keys_own_close": 1.0631
+        }
+      }
+    },
+    {
+      "key": "SLGN",
+      "index": "sp400",
+      "symbol_the_dividends_were_matched_by": "SLGN",
+      "days": 1,
+      "first": "2017-05-30",
+      "last": "2017-05-30",
+      "days_by_what_they_read": {
+        "BOTH STEP, BY DIFFERENT SIZES (a split and a dividend)": 1
+      },
+      "the_series_step_pct_smallest_and_largest": [
+        100.2966,
+        100.2966
+      ],
+      "days_where_the_series_steps_by_more_than_1_pct": 1,
+      "implied_price_over_the_keys_own_close": {
+        "days": 1,
+        "median": 1.0014,
+        "smallest": 1.0014,
+        "largest": 1.0014
+      },
+      "secs_dated_lists_under_the_symbol": {
+        "0000849869": {
+          "name_on_the_list": "SILGAN HOLDINGS INC",
+          "first_copy": "2021-01-03",
+          "last_copy": "2026-11-01",
+          "copies": 58
+        }
+      },
+      "secs_current_file_gives_the_symbol": "0000849869",
+      "each_day": {
+        "2017-05-30": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a split and a dividend)",
+          "the_series_step": 2.002966,
+          "the_listed_step": 2.00575,
+          "dividend_a_share": 0.09,
+          "implied_price_over_the_keys_own_close": 1.0014
+        }
+      }
+    },
+    {
+      "key": "SVC",
+      "index": "sp400",
+      "symbol_the_dividends_were_matched_by": "SVC",
+      "days": 1,
+      "first": "2019-07-26",
+      "last": "2019-07-26",
+      "days_by_what_they_read": {
+        "BOTH STEP, BY DIFFERENT SIZES (a dividend)": 1
+      },
+      "the_series_step_pct_smallest_and_largest": [
+        4.5147,
+        4.5147
+      ],
+      "days_where_the_series_steps_by_more_than_1_pct": 1,
+      "implied_price_over_the_keys_own_close": {
+        "days": 1,
+        "median": 0.4992,
+        "smallest": 0.4992,
+        "largest": 0.4992
+      },
+      "secs_dated_lists_under_the_symbol": {
+        "0000945394": {
+          "name_on_the_list": "Service Properties Trust",
+          "first_copy": "2021-01-03",
+          "last_copy": "2026-11-01",
+          "copies": 58
+        }
+      },
+      "secs_current_file_gives_the_symbol": "0000945394",
+      "each_day": {
+        "2019-07-26": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.045147,
+          "the_listed_step": 1.022041,
+          "dividend_a_share": 0.54,
+          "implied_price_over_the_keys_own_close": 0.4992
+        }
+      }
+    },
+    {
+      "key": "TCF",
+      "index": "sp400",
+      "symbol_the_dividends_were_matched_by": "CHFC",
+      "days": 14,
+      "first": "2016-03-02",
+      "last": "2019-06-06",
+      "days_by_what_they_read": {
+        "LISTED, THE SERIES DOES NOT STEP (a dividend)": 14
+      },
+      "the_series_step_pct_smallest_and_largest": [
+        -0.0419,
+        0.0473
+      ],
+      "days_where_the_series_steps_by_more_than_1_pct": 0,
+      "implied_price_over_the_keys_own_close": {
+        "days": 0,
+        "median": null,
+        "smallest": null,
+        "largest": null
+      },
+      "secs_dated_lists_under_the_symbol": {},
+      "secs_current_file_gives_the_symbol": null,
+      "each_day": {
+        "2016-03-02": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 1.000036,
+          "the_listed_step": 1.022222,
+          "dividend_a_share": 0.26,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2016-06-01": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 1.000405,
+          "the_listed_step": 1.018427,
+          "dividend_a_share": 0.26,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2016-08-26": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 1.000473,
+          "the_listed_step": 1.019397,
+          "dividend_a_share": 0.27,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2016-11-30": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 0.999581,
+          "the_listed_step": 1.016158,
+          "dividend_a_share": 0.27,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2017-03-01": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 1.000164,
+          "the_listed_step": 1.015762,
+          "dividend_a_share": 0.27,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2017-05-31": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 1.000276,
+          "the_listed_step": 1.017976,
+          "dividend_a_share": 0.27,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2017-08-30": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 1.00015,
+          "the_listed_step": 1.018421,
+          "dividend_a_share": 0.28,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2017-11-30": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 1.000217,
+          "the_listed_step": 1.013746,
+          "dividend_a_share": 0.28,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2018-03-01": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 0.999899,
+          "the_listed_step": 1.012716,
+          "dividend_a_share": 0.28,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2018-05-31": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 0.999825,
+          "the_listed_step": 1.010695,
+          "dividend_a_share": 0.28,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2018-09-06": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 0.999675,
+          "the_listed_step": 1.013497,
+          "dividend_a_share": 0.34,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2018-12-06": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 0.999614,
+          "the_listed_step": 1.016346,
+          "dividend_a_share": 0.34,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2019-02-28": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 0.999856,
+          "the_listed_step": 1.014958,
+          "dividend_a_share": 0.34,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2019-06-06": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 1.000366,
+          "the_listed_step": 1.017454,
+          "dividend_a_share": 0.34,
+          "implied_price_over_the_keys_own_close": null
+        }
+      }
+    },
+    {
+      "key": "VAL",
+      "index": "sp400",
+      "symbol_the_dividends_were_matched_by": "VAL",
+      "days": 5,
+      "first": "2016-05-27",
+      "last": "2017-05-30",
+      "days_by_what_they_read": {
+        "LISTED, THE SERIES DOES NOT STEP (a dividend)": 5
+      },
+      "the_series_step_pct_smallest_and_largest": [
+        -0.0186,
+        0.0092
+      ],
+      "days_where_the_series_steps_by_more_than_1_pct": 0,
+      "implied_price_over_the_keys_own_close": {
+        "days": 0,
+        "median": null,
+        "smallest": null,
+        "largest": null
+      },
+      "secs_dated_lists_under_the_symbol": {
+        "0000314808": {
+          "name_on_the_list": "Valaris Ltd",
+          "first_copy": "2021-01-03",
+          "last_copy": "2026-11-01",
+          "copies": 54
+        }
+      },
+      "secs_current_file_gives_the_symbol": "0000314808",
+      "each_day": {
+        "2016-05-27": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 0.999814,
+          "the_listed_step": 1.036264,
+          "dividend_a_share": 0.33,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2016-08-30": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 1.00006,
+          "the_listed_step": 1.043137,
+          "dividend_a_share": 0.33,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2016-11-29": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 1.000092,
+          "the_listed_step": 1.046776,
+          "dividend_a_share": 0.37,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2017-02-27": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 0.999974,
+          "the_listed_step": 1.037755,
+          "dividend_a_share": 0.37,
+          "implied_price_over_the_keys_own_close": null
+        },
+        "2017-05-30": {
+          "reads": "LISTED, THE SERIES DOES NOT STEP (a dividend)",
+          "the_series_step": 0.999988,
+          "the_listed_step": 1.058452,
+          "dividend_a_share": 0.37,
+          "implied_price_over_the_keys_own_close": null
+        }
+      }
+    },
+    {
+      "key": "VAL",
+      "index": "sp500",
+      "symbol_the_dividends_were_matched_by": "VAL",
+      "days": 1,
+      "first": "2016-03-03",
+      "last": "2016-03-03",
+      "days_by_what_they_read": {
+        "BOTH STEP, BY DIFFERENT SIZES (a dividend)": 1
+      },
+      "the_series_step_pct_smallest_and_largest": [
+        0.1165,
+        0.1165
+      ],
+      "days_where_the_series_steps_by_more_than_1_pct": 0,
+      "implied_price_over_the_keys_own_close": {
+        "days": 1,
+        "median": 29.6027,
+        "smallest": 29.6027,
+        "largest": 29.6027
+      },
+      "secs_dated_lists_under_the_symbol": {
+        "0000314808": {
+          "name_on_the_list": "Valaris Ltd",
+          "first_copy": "2021-01-03",
+          "last_copy": "2026-11-01",
+          "copies": 54
+        }
+      },
+      "secs_current_file_gives_the_symbol": "0000314808",
+      "each_day": {
+        "2016-03-03": {
+          "reads": "BOTH STEP, BY DIFFERENT SIZES (a dividend)",
+          "the_series_step": 1.001165,
+          "the_listed_step": 1.035676,
+          "dividend_a_share": 0.33,
+          "implied_price_over_the_keys_own_close": 29.6027
+        }
+      }
+    }
+  ]
+}

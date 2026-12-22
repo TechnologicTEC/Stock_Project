@@ -1,0 +1,182 @@
+{
+  "run": {
+    "repo_commit": "79e869e7f886e4745ddf1b20c612aa958c5a9559",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "a count from days alone; no return is read; no gate is run again",
+  "setting": "the S&P 500, the validation months, the boundary rule",
+  "by_hold": {
+    "21": {
+      "rows_of_the_table": 15607,
+      "rows_the_fix_changes": 3,
+      "the_largest_divisor": 1.007864755604557,
+      "each": [
+        {
+          "month": "2021-12",
+          "key": "FRT",
+          "ex_day": "2021-12-31",
+          "one_plus_the_return_is_divided_by": 1.007864755604557
+        },
+        {
+          "month": "2023-03",
+          "key": "LIN",
+          "ex_day": "2023-03-13",
+          "one_plus_the_return_is_divided_by": 1.0037470794821683
+        },
+        {
+          "month": "2023-08",
+          "key": "BG",
+          "ex_day": "2023-08-17",
+          "one_plus_the_return_is_divided_by": 1.0059901896516648
+        }
+      ]
+    },
+    "63": {
+      "rows_of_the_table": 14601,
+      "rows_the_fix_changes": 8,
+      "the_largest_divisor": 1.007864755604557,
+      "each": [
+        {
+          "month": "2021-11",
+          "key": "FRT",
+          "ex_day": "2021-12-31",
+          "one_plus_the_return_is_divided_by": 1.007864755604557
+        },
+        {
+          "month": "2021-12",
+          "key": "FRT",
+          "ex_day": "2021-12-31",
+          "one_plus_the_return_is_divided_by": 1.007864755604557
+        },
+        {
+          "month": "2023-01",
+          "key": "LIN",
+          "ex_day": "2023-03-13",
+          "one_plus_the_return_is_divided_by": 1.0037470794821683
+        },
+        {
+          "month": "2023-02",
+          "key": "LIN",
+          "ex_day": "2023-03-13",
+          "one_plus_the_return_is_divided_by": 1.0037470794821683
+        },
+        {
+          "month": "2023-03",
+          "key": "LIN",
+          "ex_day": "2023-03-13",
+          "one_plus_the_return_is_divided_by": 1.0037470794821683
+        },
+        {
+          "month": "2023-06",
+          "key": "BG",
+          "ex_day": "2023-08-17",
+          "one_plus_the_return_is_divided_by": 1.0059901896516648
+        },
+        {
+          "month": "2023-07",
+          "key": "BG",
+          "ex_day": "2023-08-17",
+          "one_plus_the_return_is_divided_by": 1.0059901896516648
+        },
+        {
+          "month": "2023-08",
+          "key": "BG",
+          "ex_day": "2023-08-17",
+          "one_plus_the_return_is_divided_by": 1.0059901896516648
+        }
+      ]
+    },
+    "126": {
+      "rows_of_the_table": 12589,
+      "rows_the_fix_changes": 13,
+      "the_largest_divisor": 1.007864755604557,
+      "each": [
+        {
+          "month": "2021-11",
+          "key": "FRT",
+          "ex_day": "2021-12-31",
+          "one_plus_the_return_is_divided_by": 1.007864755604557
+        },
+        {
+          "month": "2021-12",
+          "key": "FRT",
+          "ex_day": "2021-12-31",
+          "one_plus_the_return_is_divided_by": 1.007864755604557
+        },
+        {
+          "month": "2022-10",
+          "key": "LIN",
+          "ex_day": "2023-03-13",
+          "one_plus_the_return_is_divided_by": 1.0037470794821683
+        },
+        {
+          "month": "2022-11",
+          "key": "LIN",
+          "ex_day": "2023-03-13",
+          "one_plus_the_return_is_divided_by": 1.0037470794821683
+        },
+        {
+          "month": "2022-12",
+          "key": "LIN",
+          "ex_day": "2023-03-13",
+          "one_plus_the_return_is_divided_by": 1.0037470794821683
+        },
+        {
+          "month": "2023-01",
+          "key": "LIN",
+          "ex_day": "2023-03-13",
+          "one_plus_the_return_is_divided_by": 1.0037470794821683
+        },
+        {
+          "month": "2023-02",
+          "key": "LIN",
+          "ex_day": "2023-03-13",
+          "one_plus_the_return_is_divided_by": 1.0037470794821683
+        },
+        {
+          "month": "2023-03",
+          "key": "LIN",
+          "ex_day": "2023-03-13",
+          "one_plus_the_return_is_divided_by": 1.0037470794821683
+        },
+        {
+          "month": "2023-04",
+          "key": "BG",
+          "ex_day": "2023-08-17",
+          "one_plus_the_return_is_divided_by": 1.0059901896516648
+        },
+        {
+          "month": "2023-05",
+          "key": "BG",
+          "ex_day": "2023-08-17",
+          "one_plus_the_return_is_divided_by": 1.0059901896516648
+        },
+        {
+          "month": "2023-06",
+          "key": "BG",
+          "ex_day": "2023-08-17",
+          "one_plus_the_return_is_divided_by": 1.0059901896516648
+        },
+        {
+          "month": "2023-07",
+          "key": "BG",
+          "ex_day": "2023-08-17",
+          "one_plus_the_return_is_divided_by": 1.0059901896516648
+        },
+        {
+          "month": "2023-08",
+          "key": "BG",
+          "ex_day": "2023-08-17",
+          "one_plus_the_return_is_divided_by": 1.0059901896516648
+        }
+      ]
+    }
+  }
+}

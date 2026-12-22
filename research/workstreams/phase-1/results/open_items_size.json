@@ -1,0 +1,889 @@
+{
+  "run": {
+    "repo_commit": "c5e73f51785a7e31a91182c01b1b666fd290ad10",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "a list for Tane to rule by size; lists and dates only; nothing is closed or changed",
+  "rule": "this script's docstring, committed before the run",
+  "items": {
+    "1_six_succession_cases_not_carried_on": {
+      "each": {
+        "BLK": {
+          "the_earlier_company": "0001364742",
+          "its_last_day": "2024-11-05",
+          "member_months_scored_within_365_days_after": {
+            "2016_to_august_2021": 0,
+            "from_september_2021": 12,
+            "first_and_last": [
+              "2024-12 sp500",
+              "2025-11 sp500"
+            ]
+          },
+          "member_months_scored_within_730_days_after": {
+            "2016_to_august_2021": 0,
+            "from_september_2021": 24,
+            "first_and_last": [
+              "2024-12 sp500",
+              "2026-11 sp500"
+            ]
+          }
+        },
+        "DIS": {
+          "the_earlier_company": "0001001039",
+          "its_last_day": "2019-05-07",
+          "member_months_scored_within_365_days_after": {
+            "2016_to_august_2021": 12,
+            "from_september_2021": 0,
+            "first_and_last": [
+              "2019-06 sp500",
+              "2020-05 sp500"
+            ]
+          },
+          "member_months_scored_within_730_days_after": {
+            "2016_to_august_2021": 24,
+            "from_september_2021": 0,
+            "first_and_last": [
+              "2019-06 sp500",
+              "2021-05 sp500"
+            ]
+          }
+        },
+        "CI": {
+          "the_earlier_company": "0000701221",
+          "its_last_day": "2019-02-27",
+          "member_months_scored_within_365_days_after": {
+            "2016_to_august_2021": 12,
+            "from_september_2021": 0,
+            "first_and_last": [
+              "2019-03 sp500",
+              "2020-02 sp500"
+            ]
+          },
+          "member_months_scored_within_730_days_after": {
+            "2016_to_august_2021": 25,
+            "from_september_2021": 0,
+            "first_and_last": [
+              "2019-03 sp500",
+              "2021-03 sp500"
+            ]
+          }
+        },
+        "DINO": {
+          "the_earlier_company": "0000048039",
+          "its_last_day": "2022-05-08",
+          "member_months_scored_within_365_days_after": {
+            "2016_to_august_2021": 0,
+            "from_september_2021": 12,
+            "first_and_last": [
+              "2022-06 sp400",
+              "2023-05 sp400"
+            ]
+          },
+          "member_months_scored_within_730_days_after": {
+            "2016_to_august_2021": 0,
+            "from_september_2021": 24,
+            "first_and_last": [
+              "2022-06 sp400",
+              "2024-05 sp400"
+            ]
+          }
+        },
+        "VNOM": {
+          "the_earlier_company": "0001602065",
+          "its_last_day": "2025-11-04",
+          "member_months_scored_within_365_days_after": {
+            "2016_to_august_2021": 0,
+            "from_september_2021": 12,
+            "first_and_last": [
+              "2025-12 sp400",
+              "2026-11 sp400"
+            ]
+          },
+          "member_months_scored_within_730_days_after": {
+            "2016_to_august_2021": 0,
+            "from_september_2021": 13,
+            "first_and_last": [
+              "2025-12 sp400",
+              "2026-12 sp400"
+            ]
+          }
+        },
+        "RCM": {
+          "the_earlier_company": "0001472595",
+          "its_last_day": "2022-08-02",
+          "member_months_scored_within_365_days_after": {
+            "2016_to_august_2021": 0,
+            "from_september_2021": 12,
+            "first_and_last": [
+              "2022-09 sp400",
+              "2023-08 sp400"
+            ]
+          },
+          "member_months_scored_within_730_days_after": {
+            "2016_to_august_2021": 0,
+            "from_september_2021": 24,
+            "first_and_last": [
+              "2022-09 sp400",
+              "2024-08 sp400"
+            ]
+          }
+        }
+      },
+      "total_within_365_days": {
+        "2016_to_august_2021": 24,
+        "from_september_2021": 48
+      },
+      "total_within_730_days": {
+        "2016_to_august_2021": 49,
+        "from_september_2021": 85
+      }
+    },
+    "2_broadcom": {
+      "each": {
+        "AVGO": {
+          "the_earlier_company": "0001649338",
+          "its_last_day": "2018-06-13",
+          "member_months_scored_within_365_days_after": {
+            "2016_to_august_2021": 12,
+            "from_september_2021": 0,
+            "first_and_last": [
+              "2018-07 sp500",
+              "2019-06 sp500"
+            ]
+          },
+          "member_months_scored_within_730_days_after": {
+            "2016_to_august_2021": 24,
+            "from_september_2021": 0,
+            "first_and_last": [
+              "2018-07 sp500",
+              "2020-06 sp500"
+            ]
+          }
+        }
+      },
+      "total_within_365_days": {
+        "2016_to_august_2021": 12,
+        "from_september_2021": 0
+      },
+      "total_within_730_days": {
+        "2016_to_august_2021": 24,
+        "from_september_2021": 0
+      }
+    },
+    "3_names_not_searched_for_an_earlier_number": {
+      "names": 35,
+      "member_months_with_no_report_under_the_held_number": {
+        "2016_to_august_2021": 44,
+        "from_september_2021": 17
+      },
+      "names_with_such_a_month_in_2016_to_august_2021": [
+        "AA",
+        "AIRC",
+        "ASH",
+        "BIVV",
+        "CARR",
+        "CHX",
+        "CNXC",
+        "CVET",
+        "DD",
+        "DLPH",
+        "DTM",
+        "DWDP",
+        "ETRN",
+        "EVHC",
+        "EVRG",
+        "FTV",
+        "JBGS",
+        "JHG",
+        "LW",
+        "OTIS",
+        "PRSP",
+        "REZI",
+        "VSM"
+      ],
+      "each": {
+        "AA": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 1,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2016-11",
+            "2016-11"
+          ]
+        },
+        "AIRC": {
+          "name_dates_listed": 3,
+          "found_in_the_membership_tables": 3,
+          "2016_to_august_2021": 3,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2021-01",
+            "2021-03"
+          ]
+        },
+        "ALTM": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 0,
+          "from_september_2021": 1,
+          "first_and_last": [
+            "2024-02",
+            "2024-02"
+          ]
+        },
+        "AMTM": {
+          "name_dates_listed": 3,
+          "found_in_the_membership_tables": 3,
+          "2016_to_august_2021": 0,
+          "from_september_2021": 3,
+          "first_and_last": [
+            "2024-10",
+            "2024-12"
+          ]
+        },
+        "ASH": {
+          "name_dates_listed": 2,
+          "found_in_the_membership_tables": 2,
+          "2016_to_august_2021": 2,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2016-10",
+            "2016-11"
+          ]
+        },
+        "BIVV": {
+          "name_dates_listed": 3,
+          "found_in_the_membership_tables": 3,
+          "2016_to_august_2021": 3,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2017-03",
+            "2017-05"
+          ]
+        },
+        "CARR": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 1,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2020-05",
+            "2020-05"
+          ]
+        },
+        "CHX": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 1,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2018-06",
+            "2018-06"
+          ]
+        },
+        "CNXC": {
+          "name_dates_listed": 4,
+          "found_in_the_membership_tables": 4,
+          "2016_to_august_2021": 4,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2021-01",
+            "2021-04"
+          ]
+        },
+        "CR": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 0,
+          "from_september_2021": 1,
+          "first_and_last": [
+            "2023-05",
+            "2023-05"
+          ]
+        },
+        "CVET": {
+          "name_dates_listed": 4,
+          "found_in_the_membership_tables": 4,
+          "2016_to_august_2021": 4,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2019-03",
+            "2019-06"
+          ]
+        },
+        "DD": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 1,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2017-09",
+            "2017-09"
+          ]
+        },
+        "DLPH": {
+          "name_dates_listed": 2,
+          "found_in_the_membership_tables": 2,
+          "2016_to_august_2021": 2,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2018-01",
+            "2018-02"
+          ]
+        },
+        "DTM": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 1,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2021-08",
+            "2021-08"
+          ]
+        },
+        "DWDP": {
+          "name_dates_listed": 2,
+          "found_in_the_membership_tables": 2,
+          "2016_to_august_2021": 2,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2017-10",
+            "2017-11"
+          ]
+        },
+        "ESAB": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 0,
+          "from_september_2021": 1,
+          "first_and_last": [
+            "2022-05",
+            "2022-05"
+          ]
+        },
+        "ETRN": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 1,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2018-12",
+            "2018-12"
+          ]
+        },
+        "EVHC": {
+          "name_dates_listed": 3,
+          "found_in_the_membership_tables": 3,
+          "2016_to_august_2021": 3,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2017-01",
+            "2017-03"
+          ]
+        },
+        "EVRG": {
+          "name_dates_listed": 2,
+          "found_in_the_membership_tables": 2,
+          "2016_to_august_2021": 2,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2018-07",
+            "2018-08"
+          ]
+        },
+        "FDXF": {
+          "name_dates_listed": 2,
+          "found_in_the_membership_tables": 2,
+          "2016_to_august_2021": 0,
+          "from_september_2021": 2,
+          "first_and_last": [
+            "2026-07",
+            "2026-08"
+          ]
+        },
+        "FTV": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 1,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2016-08",
+            "2016-08"
+          ]
+        },
+        "GEHC": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 0,
+          "from_september_2021": 1,
+          "first_and_last": [
+            "2023-02",
+            "2023-02"
+          ]
+        },
+        "HONA": {
+          "name_dates_listed": 2,
+          "found_in_the_membership_tables": 2,
+          "2016_to_august_2021": 0,
+          "from_september_2021": 2,
+          "first_and_last": [
+            "2026-07",
+            "2026-08"
+          ]
+        },
+        "JBGS": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 1,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2017-08",
+            "2017-08"
+          ]
+        },
+        "JHG": {
+          "name_dates_listed": 3,
+          "found_in_the_membership_tables": 3,
+          "2016_to_august_2021": 3,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2017-06",
+            "2017-08"
+          ]
+        },
+        "LW": {
+          "name_dates_listed": 2,
+          "found_in_the_membership_tables": 2,
+          "2016_to_august_2021": 2,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2016-12",
+            "2017-01"
+          ]
+        },
+        "OTIS": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 1,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2020-05",
+            "2020-05"
+          ]
+        },
+        "PRSP": {
+          "name_dates_listed": 2,
+          "found_in_the_membership_tables": 2,
+          "2016_to_august_2021": 2,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2018-07",
+            "2018-08"
+          ]
+        },
+        "REZI": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 1,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2018-11",
+            "2018-11"
+          ]
+        },
+        "SOLS": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 0,
+          "from_september_2021": 1,
+          "first_and_last": [
+            "2025-11",
+            "2025-11"
+          ]
+        },
+        "SOLV": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 0,
+          "from_september_2021": 1,
+          "first_and_last": [
+            "2024-05",
+            "2024-05"
+          ]
+        },
+        "VSCO (NOW VSXY)": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 0,
+          "from_september_2021": 1,
+          "first_and_last": [
+            "2021-09",
+            "2021-09"
+          ]
+        },
+        "VSM": {
+          "name_dates_listed": 2,
+          "found_in_the_membership_tables": 2,
+          "2016_to_august_2021": 2,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2016-11",
+            "2016-12"
+          ]
+        },
+        "VSTS": {
+          "name_dates_listed": 2,
+          "found_in_the_membership_tables": 2,
+          "2016_to_august_2021": 0,
+          "from_september_2021": 2,
+          "first_and_last": [
+            "2023-11",
+            "2023-12"
+          ]
+        },
+        "VYLR": {
+          "name_dates_listed": 1,
+          "found_in_the_membership_tables": 1,
+          "2016_to_august_2021": 0,
+          "from_september_2021": 1,
+          "first_and_last": [
+            "2026-11",
+            "2026-11"
+          ]
+        }
+      },
+      "no_sec_company_number": {
+        "BKH": {
+          "2016_to_august_2021": 68,
+          "from_september_2021": 64,
+          "first_and_last": [
+            "2016-01 sp400",
+            "2021-08 sp400"
+          ]
+        },
+        "NWE": {
+          "2016_to_august_2021": 59,
+          "from_september_2021": 64,
+          "first_and_last": [
+            "2016-10 sp400",
+            "2021-08 sp400"
+          ]
+        }
+      },
+      "no_facts_file": {
+        "OZK": {
+          "2016_to_august_2021": 68,
+          "from_september_2021": 64,
+          "first_and_last": [
+            "2016-01 sp400",
+            "2021-08 sp400"
+          ]
+        },
+        "CADE": {
+          "2016_to_august_2021": 68,
+          "from_september_2021": 54,
+          "first_and_last": [
+            "2016-01 sp400",
+            "2021-08 sp400"
+          ]
+        },
+        "SBNY": {
+          "2016_to_august_2021": 68,
+          "from_september_2021": 19,
+          "first_and_last": [
+            "2016-01 sp400",
+            "2021-08 sp400"
+          ]
+        },
+        "FRC": {
+          "2016_to_august_2021": 31,
+          "from_september_2021": 21,
+          "first_and_last": [
+            "2019-02 sp500",
+            "2021-08 sp500"
+          ]
+        }
+      }
+    },
+    "4_a_key_that_was_two_companies": {
+      "Q": {
+        "todays_company_number": "0002058873",
+        "its_bars_begin": "2025-11-03",
+        "the_keys_own_bars_run": [
+          "2016-01-04",
+          "2026-11-30"
+        ],
+        "member_months_by_company_number": {
+          "0001478242": {
+            "2016_to_august_2021": 3,
+            "from_september_2021": 0,
+            "first_and_last": [
+              "2017-09 sp500",
+              "2017-11 sp500"
+            ]
+          },
+          "0002058873": {
+            "2016_to_august_2021": 0,
+            "from_september_2021": 13,
+            "first_and_last": [
+              "2025-12 sp500",
+              "2026-12 sp500"
+            ]
+          }
+        },
+        "member_months_scored_before_the_present_company_began_under_another_number": {
+          "2016_to_august_2021": 3,
+          "from_september_2021": 0,
+          "first_and_last": [
+            "2017-09 sp500",
+            "2017-11 sp500"
+          ]
+        },
+        "months_of_the_calendar_before_the_present_company_began": {
+          "2016_to_august_2021": 68,
+          "from_september_2021": 50,
+          "first_and_last": [
+            "2016-01",
+            "2021-08"
+          ]
+        }
+      },
+      "SKYD": {
+        "todays_company_number": "0002041610",
+        "its_bars_begin": "2025-08-07",
+        "the_keys_own_bars_run": [
+          "2016-01-04",
+          "2026-11-30"
+        ],
+        "member_months_by_company_number": {
+          "0000813828": {
+            "2016_to_august_2021": 68,
+            "from_september_2021": 45,
+            "first_and_last": [
+              "2016-01 sp500",
+              "2021-08 sp500"
+            ]
+          },
+          "0002041610": {
+            "2016_to_august_2021": 0,
+            "from_september_2021": 19,
+            "first_and_last": [
+              "2025-06 sp500",
+              "2026-12 sp500"
+            ]
+          }
+        },
+        "member_months_scored_before_the_present_company_began_under_another_number": {
+          "2016_to_august_2021": 68,
+          "from_september_2021": 45,
+          "first_and_last": [
+            "2016-01 sp500",
+            "2021-08 sp500"
+          ]
+        },
+        "months_of_the_calendar_before_the_present_company_began": {
+          "2016_to_august_2021": 68,
+          "from_september_2021": 48,
+          "first_and_last": [
+            "2016-01",
+            "2021-08"
+          ]
+        }
+      }
+    },
+    "5_same_bars_pairs_with_no_ruling": {
+      "EHC and HLS": {
+        "member_months": {
+          "EHC": {
+            "2016_to_august_2021": 43,
+            "from_september_2021": 64,
+            "first_and_last": [
+              "2018-02 sp400",
+              "2021-08 sp400"
+            ]
+          },
+          "HLS": {
+            "2016_to_august_2021": 14,
+            "from_september_2021": 0,
+            "first_and_last": [
+              "2016-12 sp400",
+              "2018-01 sp400"
+            ]
+          }
+        },
+        "company_numbers": {
+          "EHC": [
+            "0000785161"
+          ],
+          "HLS": [
+            "0000785161"
+          ]
+        },
+        "one_company_number": true,
+        "ruled_in_series_rulings_or_price_pieces": []
+      },
+      "FBHS and FBIN": {
+        "member_months": {
+          "FBHS": {
+            "2016_to_august_2021": 6,
+            "from_september_2021": 0,
+            "first_and_last": [
+              "2016-01 sp400",
+              "2016-06 sp400"
+            ]
+          },
+          "FBIN": {
+            "2016_to_august_2021": 62,
+            "from_september_2021": 64,
+            "first_and_last": [
+              "2016-07 sp500",
+              "2021-08 sp500"
+            ]
+          }
+        },
+        "company_numbers": {
+          "FBHS": [
+            "0001519751"
+          ],
+          "FBIN": [
+            "0001519751"
+          ]
+        },
+        "one_company_number": true,
+        "ruled_in_series_rulings_or_price_pieces": []
+      },
+      "SW and WRK": {
+        "member_months": {
+          "SW": {
+            "2016_to_august_2021": 0,
+            "from_september_2021": 29,
+            "first_and_last": [
+              "2024-08 sp500",
+              "2026-12 sp500"
+            ]
+          },
+          "WRK": {
+            "2016_to_august_2021": 68,
+            "from_september_2021": 35,
+            "first_and_last": [
+              "2016-01 sp500",
+              "2021-08 sp500"
+            ]
+          }
+        },
+        "company_numbers": {
+          "SW": [
+            "0002005951"
+          ],
+          "WRK": [
+            "0001636023",
+            "0001732845"
+          ]
+        },
+        "one_company_number": false,
+        "ruled_in_series_rulings_or_price_pieces": []
+      },
+      "TNL and WYN": {
+        "member_months": {
+          "TNL": {
+            "2016_to_august_2021": 39,
+            "from_september_2021": 64,
+            "first_and_last": [
+              "2018-06 sp400",
+              "2021-08 sp400"
+            ]
+          },
+          "WYN": {
+            "2016_to_august_2021": 29,
+            "from_september_2021": 0,
+            "first_and_last": [
+              "2016-01 sp500",
+              "2018-05 sp500"
+            ]
+          }
+        },
+        "company_numbers": {
+          "TNL": [
+            "0001361658"
+          ],
+          "WYN": [
+            "0001361658"
+          ]
+        },
+        "one_company_number": true,
+        "ruled_in_series_rulings_or_price_pieces": []
+      },
+      "CHK and EXE": {
+        "member_months": {
+          "CHK": {
+            "2016_to_august_2021": 27,
+            "from_september_2021": 0,
+            "first_and_last": [
+              "2016-01 sp500",
+              "2018-03 sp500"
+            ]
+          },
+          "EXE": {
+            "2016_to_august_2021": 23,
+            "from_september_2021": 40,
+            "first_and_last": [
+              "2018-04 sp400",
+              "2020-02 sp400"
+            ]
+          }
+        },
+        "company_numbers": {
+          "CHK": [
+            "0000895126"
+          ],
+          "EXE": [
+            "0000895126"
+          ]
+        },
+        "one_company_number": true,
+        "ruled_in_series_rulings_or_price_pieces": []
+      },
+      "CHRD and OAS": {
+        "member_months": {
+          "CHRD": {
+            "2016_to_august_2021": 0,
+            "from_september_2021": 45,
+            "first_and_last": [
+              "2023-04 sp400",
+              "2026-12 sp400"
+            ]
+          },
+          "OAS": {
+            "2016_to_august_2021": 19,
+            "from_september_2021": 0,
+            "first_and_last": [
+              "2018-06 sp400",
+              "2019-12 sp400"
+            ]
+          }
+        },
+        "company_numbers": {
+          "CHRD": [
+            "0001486159"
+          ],
+          "OAS": [
+            "0001486159"
+          ]
+        },
+        "one_company_number": true,
+        "ruled_in_series_rulings_or_price_pieces": []
+      }
+    },
+    "6_the_dividend_checks_flag_sorting": {
+      "member_months_touched": 0,
+      "why": "it labels the check's flags for reading; no price, count, score or return reads it"
+    }
+  }
+}

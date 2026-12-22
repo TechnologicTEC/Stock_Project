@@ -1,0 +1,210 @@
+{
+  "run": {
+    "repo_commit": "29a4f51fb8d3d4bc33b5d29e809c0bc9cc26eaaf",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "Gate 2b's inputs for the four tickers of decision B, and Gate 2b's own figures with and without the trim; not P1-G1",
+  "productions_first_stored_days_are_from": {
+    "file": "prod_bars_read.json",
+    "read_at_utc": "2026-12-07T09:14:21.177418+00:00"
+  },
+  "part_a_days_and_counts": {
+    "Q": {
+      "index": "sp500",
+      "gate_2b_inputs": {
+        "bars": 270,
+        "first_day": "2025-11-03",
+        "last_day": "2026-11-30",
+        "rows_written_utc": [
+          "2026-12-02 06:25:05",
+          "2026-12-02 06:25:05"
+        ]
+      },
+      "productions_first_stored_day": "2025-11-03",
+      "bars_before_productions_first_stored_day": 0,
+      "of_them_inside_the_span_the_reproduction_reads": 0,
+      "the_span": [
+        "2020-12-15",
+        "2026-11-30"
+      ],
+      "the_trim_names_it": true
+    },
+    "SKYD": {
+      "index": "sp500",
+      "gate_2b_inputs": {
+        "bars": 331,
+        "first_day": "2025-08-07",
+        "last_day": "2026-11-30",
+        "rows_written_utc": [
+          "2026-12-02 06:25:50",
+          "2026-12-02 06:25:50"
+        ]
+      },
+      "productions_first_stored_day": "2025-08-07",
+      "bars_before_productions_first_stored_day": 0,
+      "of_them_inside_the_span_the_reproduction_reads": 0,
+      "the_span": [
+        "2020-12-15",
+        "2026-11-30"
+      ],
+      "the_trim_names_it": true
+    },
+    "CR": {
+      "index": "sp400",
+      "gate_2b_inputs": {
+        "bars": 1520,
+        "first_day": "2020-11-10",
+        "last_day": "2026-11-30",
+        "rows_written_utc": [
+          "2026-12-02 07:52:03",
+          "2026-12-02 07:52:03"
+        ]
+      },
+      "productions_first_stored_day": "2025-09-22",
+      "bars_before_productions_first_stored_day": 1220,
+      "of_them_inside_the_span_the_reproduction_reads": 1220,
+      "the_span": [
+        "2020-11-10",
+        "2026-10-26"
+      ],
+      "the_trim_names_it": true
+    },
+    "SW": {
+      "index": "sp500",
+      "gate_2b_inputs": {
+        "bars": 1520,
+        "first_day": "2020-11-10",
+        "last_day": "2026-11-30",
+        "rows_written_utc": [
+          "2026-12-02 06:26:29",
+          "2026-12-02 07:57:57"
+        ]
+      },
+      "productions_first_stored_day": "2020-07-28",
+      "bars_before_productions_first_stored_day": 0,
+      "of_them_inside_the_span_the_reproduction_reads": 0,
+      "the_span": [
+        "2020-12-15",
+        "2026-11-30"
+      ],
+      "the_trim_names_it": false
+    }
+  },
+  "part_b_the_figures_both_ways": {
+    "sp500": {
+      "tickers_the_trim_names": [
+        "Q",
+        "SKYD"
+      ],
+      "tickers_it_drops_a_bar_of": [],
+      "stored": {
+        "mean_ic": 0.05,
+        "t_stat": 2.05
+      },
+      "tolerance": {
+        "mean_ic": 0.005,
+        "t_stat": 0.3
+      },
+      "gate_2b_on_file": {
+        "mean_ic": 0.0498650920821607,
+        "t_stat": 2.051915368430112,
+        "n_dates": 61,
+        "n_points": 30027
+      },
+      "both_ways": "the same run: the trim drops no bar of any ticker of this index inside the span, so nothing is scored again"
+    },
+    "sp400": {
+      "tickers_the_trim_names": [
+        "CR"
+      ],
+      "tickers_it_drops_a_bar_of": [
+        "CR"
+      ],
+      "stored": {
+        "mean_ic": 0.015,
+        "t_stat": 0.72
+      },
+      "tolerance": {
+        "mean_ic": 0.005,
+        "t_stat": 0.3
+      },
+      "gate_2b_on_file": {
+        "mean_ic": 0.01483778714776764,
+        "t_stat": 0.7319017021623196,
+        "n_dates": 61,
+        "n_points": 23898
+      },
+      "the_tie": {
+        "from_the_saved_panel": {
+          "mean_ic": 0.01483778714776764,
+          "t_stat": 0.7319017021623196,
+          "n_dates": 61,
+          "n_dates_eff": 20.10989010989011,
+          "n_points": 23898
+        },
+        "is_gate_2bs_figure_on_file": true
+      },
+      "each_ticker": {
+        "CR": {
+          "bars_as_they_are": 1496,
+          "bars_trimmed": 276,
+          "the_check_scored_alone_it_is_the_saved_panels_rows": true,
+          "first_differences": [],
+          "as_they_are": {
+            "dates_scored": 61,
+            "points": 61
+          },
+          "trimmed": {
+            "dates_scored": 39,
+            "points": 10,
+            "statuses": {
+              "scored": 39,
+              "no_score": 22
+            },
+            "first_date_with_a_point": "2025-10-05"
+          }
+        }
+      },
+      "both_ways": {
+        "gate_2bs_inputs_as_they_are": {
+          "mean_ic": 0.01483778714776764,
+          "t_stat": 0.7319017021623196,
+          "n_dates": 61,
+          "n_dates_eff": 20.10989010989011,
+          "n_points": 23898
+        },
+        "trimmed": {
+          "mean_ic": 0.01525311435238398,
+          "t_stat": 0.7480104988727844,
+          "n_dates": 61,
+          "n_dates_eff": 20.10989010989011,
+          "n_points": 23847
+        },
+        "difference_trimmed_less_as_they_are": {
+          "mean_ic": 0.00041532720461633955,
+          "t_stat": 0.016108796710464723
+        },
+        "against_the_stored_figure": {
+          "as_they_are": {
+            "mean_ic": -0.00016221285223235946,
+            "t_stat": 0.011901702162319672,
+            "inside_the_tolerance": true
+          },
+          "trimmed": {
+            "mean_ic": 0.0002531143523839801,
+            "t_stat": 0.028010498872784395,
+            "inside_the_tolerance": true
+          }
+        }
+      }
+    }
+  },
+  "stopped": null
+}

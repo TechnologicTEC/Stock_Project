@@ -1,0 +1,164 @@
+{
+  "run": {
+    "repo_commit": "f1b6da4e02150e025f57598955a3cdd05a32f2b0",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "trading_days": {
+    "first": "1993-01-29",
+    "last": "2026-12-02",
+    "n": 8519,
+    "source": "dates of research/data/raw/yfinance/SPY/SPY.jsonl"
+  },
+  "months_by_name": {
+    "discovery": {
+      "n": 70,
+      "first": "2016-01",
+      "last": "2021-10",
+      "first_entry": "2016-01-04",
+      "last_entry": "2021-10-01"
+    },
+    "validation": {
+      "n": 31,
+      "first": "2021-11",
+      "last": "2024-05",
+      "first_entry": "2021-11-01",
+      "last_entry": "2024-05-01"
+    },
+    "lockbox": {
+      "n": 31,
+      "first": "2024-06",
+      "last": "2026-12",
+      "first_entry": "2024-06-03",
+      "last_entry": "2026-12-01"
+    }
+  },
+  "months_that_count": {
+    "discovery": {
+      "21": 70,
+      "63": 68,
+      "126": 65,
+      "252": 58
+    },
+    "validation": {
+      "21": 31,
+      "63": 29,
+      "126": 25,
+      "252": 20
+    },
+    "lockbox": {
+      "21": 30,
+      "63": 28,
+      "126": 25,
+      "252": 19
+    }
+  },
+  "dropped": {
+    "21": {
+      "not finished": 1
+    },
+    "63": {
+      "crosses into validation": 2,
+      "crosses into lockbox": 2,
+      "not finished": 3
+    },
+    "126": {
+      "crosses into validation": 5,
+      "crosses into lockbox": 6,
+      "not finished": 6
+    },
+    "252": {
+      "crosses into validation": 12,
+      "crosses into lockbox": 11,
+      "not finished": 12
+    }
+  },
+  "months_dropped_at_a_boundary": {
+    "21": [],
+    "63": [
+      "2021-09",
+      "2021-10",
+      "2024-04",
+      "2024-05"
+    ],
+    "126": [
+      "2021-06",
+      "2021-07",
+      "2021-08",
+      "2021-09",
+      "2021-10",
+      "2023-12",
+      "2024-01",
+      "2024-02",
+      "2024-03",
+      "2024-04",
+      "2024-05"
+    ],
+    "252": [
+      "2020-11",
+      "2020-12",
+      "2021-01",
+      "2021-02",
+      "2021-03",
+      "2021-04",
+      "2021-05",
+      "2021-06",
+      "2021-07",
+      "2021-08",
+      "2021-09",
+      "2021-10",
+      "2023-07",
+      "2023-08",
+      "2023-09",
+      "2023-10",
+      "2023-11",
+      "2023-12",
+      "2024-01",
+      "2024-02",
+      "2024-03",
+      "2024-04",
+      "2024-05"
+    ]
+  },
+  "months_not_finished": {
+    "21": [
+      "2026-12"
+    ],
+    "63": [
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ],
+    "126": [
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ],
+    "252": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ]
+  },
+  "boundary_closes": {
+    "validation_first_entry": "2021-11-01",
+    "lockbox_first_entry": "2024-06-03"
+  }
+}

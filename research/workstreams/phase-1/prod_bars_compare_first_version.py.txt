@@ -1,0 +1,112 @@
+"""Decision B, second half: are production's stored bars for Q and SKYD the
+bars P1-G1 will hand the engine? And what do production's prices show for CR
+and SW? Written and committed before it is run. It reads the rows
+prod_bars_read.py saved (no call to production here) and compares LEVELS: a
+close on a day in one place against the close of the SAME day in another.
+
+FOR EACH OF Q, SKYD, CR, SW, three places:
+  PRODUCTION   the stored bars as read (raw/prod_bars/<day>/<TICKER>.json)
+  SCRATCH      the scratch database's bars for the ticker: the engine's own
+               fetch of 2 December 2026, which Phase 0's reproduction of the
+               stored validation scored on (WS00-G2) and P1-G1 scores on
+  THE LAB      the lab's own files: the split-adjusted closes of the first
+               pull's file for the key, and which days the lab calls the
+               key's own (research.lab.prices.own_bars)
+What is reported: the first and last day and the number of bars in each; on
+the days two places share, how many closes are the same to a hundredth of a
+cent; and the days one place has and the other has not.
+
+WHAT IT SETTLES FOR P1-G1 (Tane: "P1-G1 uses exactly that"):
+  P1-G1 hands the engine, for a ticker, the scratch database's bars. For Q
+  and SKYD that is "exactly what the monthly job gets" if (a) production's
+  first stored day is the scratch database's first day, and (b) every close
+  on a shared day is the same. If either fails for Q or SKYD, P1-G1 hands the
+  engine production's stored rows for that ticker instead, and that is said
+  with its result. Which it was is written to the result.
+
+FOR CR AND SW (the production items): the day each place's bars begin, and
+the closes each place holds on the last trading day before the pass and on
+the day of it (CR: 3 and 4 April 2023; SW: 5 and 8 July 2024). Both are after
+September 2021. No return is computed.
+
+    RESEARCH_DATA_ROOT=<the data folder> python research/workstreams/phase-1/prod_bars_compare.py
+"""
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, ".")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import share_counts_cover as cover  # noqa: E402  (starts on the scratch database)
+
+import json  # noqa: E402
+from datetime import date  # noqa: E402
+
+from engine import price_history  # noqa: E402
+from research.lab import engine_pin, paths, prices, results  # noqa: E402
+from research.lab0 import guard, past_prices  # noqa: E402
+
+HERE = cover.HERE
+OUT = HERE / "results" / "prod_bars_compare.json"
+READ = HERE / "results" / "prod_bars_read.json"
+SPAN = (date(2015, 1, 1), date(2026, 12, 31))
+SAME_WITHIN = 0.0001
+AROUND = {"CR": ("2023-04-03", "2023-04-04"), "SW": ("2024-07-05", "2024-07-08")}
+DECISION_B = ("Q", "SKYD")
+
+
+def compared(one: dict, other: dict) -> dict:
+    shared = sorted(set(one) & set(other))
+    differ = [day for day in shared if abs(one[day] - other[day]) > SAME_WITHIN]
+    return {"shared_days": len(shared), "same_close": len(shared) - len(differ), "differ": len(differ),
+            "first_differ": differ[0] if differ else None, "last_differ": differ[-1] if differ else None,
+            "only_in_the_first": len(set(one) - set(other)), "only_in_the_second": len(set(other) - set(one))}
+
+
+def span(closes: dict) -> dict:
+    days = sorted(closes)
+    return {"bars": len(days), "first_day": days[0] if days else None, "last_day": days[-1] if days else None}
+
+
+def main() -> int:
+    read = json.loads(READ.read_text(encoding="utf-8"))
+    files = prices.default_files()
+    each = {}
+    for ticker, about in read["each"].items():
+        saved = json.loads(paths.must_exist(paths.raw(*about["saved_as"].split("/")[1:])).read_text(encoding="utf-8"))
+        production = {row["date"][:10]: float(row["close"]) for row in saved["rows"] if row["source"] == "alpaca"}
+        frame = price_history.get_history_df(ticker, *SPAN)          # the scratch database: nothing is fetched for a stored span
+        scratch = {str(day)[:10]: float(close) for day, close in frame["close"].items()} if len(frame) else {}
+        split_file = json.loads((files.first / "split" / f"{past_prices.file_stem(ticker)}.json").read_text(encoding="utf-8"))
+        lab_split = {row[0]: float(row[1]) for row in split_file["rows"] if row[1]}
+        own = [day.isoformat() for day, _, _ in prices.own_bars(ticker, files)]
+        scratch_to = max(scratch) if scratch else None
+        vs_scratch = compared({d: c for d, c in production.items() if scratch_to and d <= scratch_to}, scratch)
+        got = {"production": span(production), "scratch": span(scratch), "the_labs_split_adjusted_file": span(lab_split),
+               "the_labs_own_days": {"days": len(own), "first_day": own[0] if own else None, "last_day": own[-1] if own else None},
+               "production_up_to_the_scratch_databases_last_day_against_scratch": vs_scratch,
+               "production_against_the_labs_split_adjusted_file": compared(production, lab_split),
+               "scratch_against_the_labs_split_adjusted_file": compared(scratch, lab_split)}
+        if ticker in AROUND:
+            got["closes_at_the_pass"] = {day: {"production": production.get(day), "scratch": scratch.get(day), "the_lab": lab_split.get(day)}
+                                         for day in AROUND[ticker]}
+        if ticker in DECISION_B:
+            got["the_scratch_bars_are_what_the_job_gets"] = bool(
+                production and scratch and min(production) == min(scratch) and vs_scratch["differ"] == 0
+                and vs_scratch["only_in_the_second"] == 0)
+        each[ticker] = got
+        print(f"{ticker}: {json.dumps(got)}")
+    hands = {ticker: ("the scratch database's bars" if each[ticker]["the_scratch_bars_are_what_the_job_gets"]
+                      else "production's stored rows, as read") for ticker in DECISION_B}
+    results.write_new(OUT, {"run": engine_pin.stamp(), "rule": "this script's docstring, committed before the run",
+                            "the_read": {"file": READ.name, "read_at_utc": read["read_at_utc"]}, "same_close_within": SAME_WITHIN,
+                            "each": each, "what_p1_g1_hands_the_engine": hands})
+    guard.assert_scratch(paths.scratch_db())
+    print(f"P1-G1 hands the engine: {hands} | wrote {OUT.name}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

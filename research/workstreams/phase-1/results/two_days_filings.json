@@ -1,0 +1,197 @@
+{
+  "run": {
+    "repo_commit": "e79c6f6a2781181af9a632fe59630d60d2d2091c",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "passages gathered for the lead to read; nothing is decided and nothing is fixed here",
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 7
+  },
+  "rows": [
+    {
+      "key": "MAC",
+      "day": "2020-04-21",
+      "the_series_step": 1.39957,
+      "the_listed_step": 1.43578,
+      "listed": "a dividend of 1.90 a share",
+      "company": "0000912242",
+      "company_name": "MACERICH CO",
+      "documents": []
+    },
+    {
+      "key": "GE",
+      "day": "2019-02-25",
+      "the_series_step": 1.040367,
+      "the_listed_step": 1.0,
+      "listed": "nothing",
+      "company": "0000040545",
+      "company_name": "GENERAL ELECTRIC CO",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2019-02-25",
+          "accession": "0001206774-19-000568",
+          "document": "ge3551591-8k.htm",
+          "items": "8.01,9.01",
+          "chars": 8706,
+          "plain_words": {
+            "split": 0,
+            "reverse": 0,
+            "spin": 0,
+            "distribut": 0,
+            "for every": 0,
+            "dividend": 1,
+            "separation": 0,
+            "merger": 0
+          },
+          "sentences_found": 0,
+          "sentences": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2019-02-25",
+          "accession": "0001206774-19-000569",
+          "document": "ge3551581-8k.htm",
+          "items": "8.01,9.01",
+          "chars": 8578,
+          "plain_words": {
+            "split": 0,
+            "reverse": 0,
+            "spin": 1,
+            "distribut": 0,
+            "for every": 0,
+            "dividend": 1,
+            "separation": 0,
+            "merger": 1
+          },
+          "sentences_found": 1,
+          "sentences": [
+            "On February 25, 2019, General Electric Company (\u201cGE\u201d) completed the previously announced spin-off of its transportation business and the subsequent merger of that business with a subsidiary of Westinghouse Air Brake Technologies Corporation (\u201cWabtec\u201d), a U.S. rail equipment manufacturer."
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2019-02-26",
+          "accession": "0001206774-19-000592",
+          "document": "ge3547241-8k.htm",
+          "items": "8.01,9.01",
+          "chars": 2789,
+          "plain_words": {
+            "split": 0,
+            "reverse": 0,
+            "spin": 0,
+            "distribut": 0,
+            "for every": 0,
+            "dividend": 1,
+            "separation": 0,
+            "merger": 0
+          },
+          "sentences_found": 0,
+          "sentences": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2019-02-21",
+          "accession": "0001206774-19-000546",
+          "document": "ge3549871-8k.htm",
+          "items": "5.02",
+          "chars": 4390,
+          "plain_words": {
+            "split": 0,
+            "reverse": 0,
+            "spin": 0,
+            "distribut": 0,
+            "for every": 0,
+            "dividend": 0,
+            "separation": 0,
+            "merger": 0
+          },
+          "sentences_found": 0,
+          "sentences": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2019-02-08",
+          "accession": "0000950103-19-001836",
+          "document": "dp102173_8k.htm",
+          "items": "5.04,9.01",
+          "chars": 14483,
+          "plain_words": {
+            "split": 0,
+            "reverse": 0,
+            "spin": 14,
+            "distribut": 7,
+            "for every": 0,
+            "dividend": 0,
+            "separation": 0,
+            "merger": 10
+          },
+          "sentences_found": 5,
+          "sentences": [
+            "Under applicable Securities and Exchange Commission (the \u201cSEC\u201d) rules, and as a result of General Electric Company\u2019s (\u201cGE\u201d) anticipated spin-off of Transportation Systems Holdings Inc.",
+            "(\u201cMerger Sub\u201d), which is a wholly owned subsidiary of Wabtec, and subject to the satisfaction or waiver of customary closing conditions, GE will distribute by means of a pro rata distribution (the \u201cDistribution\u201d) all of the shares of SpinCo common stock to GE stockholders as of February 14, 2019, which is the record date for the Distribution.",
+            "Immediately following the Distribution, SpinCo will merge with and into Merger Sub (the \u201cMerger\u201d), and SpinCo will continue as the surviving company.",
+            "Based on the number of shares of GE common stock outstanding on December 31, 2018, and the number of shares of Wabtec common stock outstanding on a fully diluted basis as of such date, as a result of the Merger, GE stockholders would receive approximately 0.005403 of a share of Wabtec common stock for each share of GE common stock held as of the record date for the Distribution, including any shares of GE common stock that are held for participants in the Plan who are invested in the GE common stock investment option under the Plan (the \u201cGE Stock Fund\u201d).",
+            "The Blackout Period will apply with respect to the ability of Plan participants to make investment switches into or out of the GE Stock Fund and to take loans, withdrawals or distributions from the portion of their accounts invested in the GE Stock Fund."
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2019-02-04",
+          "accession": "0000950103-19-001657",
+          "document": "dp102007_8k.htm",
+          "items": "8.01,9.01",
+          "chars": 10613,
+          "plain_words": {
+            "split": 0,
+            "reverse": 0,
+            "spin": 15,
+            "distribut": 3,
+            "for every": 0,
+            "dividend": 0,
+            "separation": 0,
+            "merger": 2
+          },
+          "sentences_found": 6,
+          "sentences": [
+            "On February 4, 2019, General Electric Company (\u201cGE\u201d) issued a press release announcing a record date of February 14, 2019 for the previously announced spin-off of a portion of GE Transportation, a business unit of GE.",
+            "Subject to the satisfaction or waiver of customary closing conditions, on the distribution date for the spin-off, GE will distribute all of the shares of Transportation Systems Holdings Inc.",
+            "(\u201cSpinCo\u201d) common stock to GE shareholders as of the record date by means of a pro rata distribution.",
+            "As previously announced, immediately following the spin-off, SpinCo will merge with a subsidiary of Wabtec Corporation (\u201cWabtec\u201d), and SpinCo will continue as the surviving company.",
+            "In the merger, each share of SpinCo common stock will be converted into the right to receive a number of shares of Wabtec common stock.",
+            "The spin-off and the merger are currently expected to occur on February 25, 2019, subject to certain closing conditions being satisfied as of the closing date."
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2019-01-31",
+          "accession": "0000040545-19-000006",
+          "document": "ge4q20188-k.htm",
+          "items": "2.02,9.01",
+          "chars": 3162,
+          "plain_words": {
+            "split": 0,
+            "reverse": 0,
+            "spin": 0,
+            "distribut": 0,
+            "for every": 0,
+            "dividend": 0,
+            "separation": 0,
+            "merger": 0
+          },
+          "sentences_found": 0,
+          "sentences": []
+        }
+      ]
+    }
+  ]
+}

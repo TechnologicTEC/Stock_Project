@@ -1,0 +1,1748 @@
+{
+  "run": {
+    "repo_commit": "723df4fc2553f664cc131086fd940d2e25e44400",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "sentences gathered for the lead to read; nothing is decided here",
+  "changes": 31,
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 53
+  },
+  "rows": [
+    {
+      "key": "SKYD",
+      "earlier": "0000813828",
+      "earlier_name": "Paramount Global",
+      "new": "0002041610",
+      "last_day_of_the_earlier": "2021-08-31",
+      "from": "predecessors.csv",
+      "new_name": "Skydance Corp",
+      "first_filings": [
+        "2024-11-04 S-4",
+        "2024-11-08 DEL AM",
+        "2024-12-04 UPLOAD",
+        "2024-12-16 CORRESP",
+        "2024-12-17 S-4/A",
+        "2025-01-08 UPLOAD",
+        "2025-01-14 S-4/A",
+        "2025-01-14 CORRESP"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2025-08-07",
+          "accession": "0001193125-25-175046",
+          "items": "1.01,1.02,2.01,2.03,3.01,3.02,3.03,5.01,5.02,5.03,5.05,7.01,9.01",
+          "chars": 84871,
+          "said": {
+            "successor": [
+              "Paramount Skydance Corporation hereby reports this succession in accordance with Rule 12g-3(f) under the Exchange Act.",
+              "This Current Report on Form 8-K establishes Paramount Skydance Corporation as the successor issuer to Paramount pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934, as amended (the \u201c Exchange Act \u201d).",
+              "Pursuant to Rule 12g-3(a) under the Exchange Act, shares of Class B Common Stock are deemed to be registered under Section 12(b) of the Exchange Act, and Paramount Skydance Corporation is subject to the informational requirements of the Exchange Act, and the rules and regulations promulgated thereunder."
+            ],
+            "one_for_one": [
+              "On August 6, 2025, at the effective time of the Pre-Closing Paramount Merger (the \u201c Pre-Closing Paramount Merger Effective Time \u201d), (i) each issued and outstanding share of Class A common stock, par value $0.001 per share, of Paramount (the \u201c Paramount Class A Common Stock \u201d), other than any Pre-Closing Paramount Merge"
+            ],
+            "another_company_or_a_ratio": [
+              "(a) Financial Statements of Business Acquired.",
+              "Lansing spent almost 30 years in the motion picture business, playing a key role in the production, marketing, and distribution of more than 200 films, including Academy Award winners Forrest Gump , Braveheart , and Titanic .",
+              "Emerging growth company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Explanatory Note On August 7, 2025, Param",
+              "(iv) each issued and outstanding share of Class A Common Stock (x) that was not held by a Specified Stockholder and was not a Cancelled Share and (y) with respect to which (A) a stock election was properly made and not revoked by the holder thereof prior to the New Paramount Merger Effective Time in accordance with the",
+              "In connection with the Transactions, at the Pre-Closing Paramount Merger Effective Time (i) each stock option to purchase shares of Paramount Class B Common Stock (a \u201c Paramount Option \u201d) that was outstanding and unexercised immediately prior to the Pre-Closing Paramount Merger Effective Time was assumed by Paramount S",
+              "In addition, following the consummation of the Transactions and the business combination between Paramount and Skydance, certain transactions involving the Ellisons and Skydance existing prior to the consummation of the Transactions will become related party transactions with respect to the Paramount Skydance Corporati"
+            ]
+          }
+        },
+        {
+          "form": "8-K12B/A",
+          "filed": "2025-10-23",
+          "accession": "0002041610-25-000029",
+          "items": "7.01,9.01",
+          "chars": 6590,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "(a) Financial Statements of Businesses or Funds Acquired."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "VTRS",
+      "earlier": "0001623613",
+      "earlier_name": "Mylan II B.V.",
+      "new": "0001792044",
+      "last_day_of_the_earlier": "2020-11-16",
+      "from": "predecessors.csv",
+      "new_name": "Viatris Inc",
+      "first_filings": [
+        "2019-10-25 10-12G",
+        "2019-10-25 S-4",
+        "2019-10-25 CORRESP",
+        "2019-11-22 UPLOAD",
+        "2019-11-22 UPLOAD",
+        "2019-12-13 10-12G/A",
+        "2019-12-13 S-4/A",
+        "2019-12-13 CORRESP"
+      ],
+      "read_because": "it filed no notice of succession: its first current reports",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2020-05-29",
+          "accession": "0001193125-20-155866",
+          "items": "2.02,8.01,9.01",
+          "chars": 14285,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "Mylan\u2019s, the Upjohn Business\u2019s and the combined company\u2019s failure to achieve expected or targeted future financial and operating performance and results; the possibility that the combined company may be unable to achieve expected benefits, synergies and operating efficiencies in connection with the Combination within t"
+            ]
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2020-06-02",
+          "accession": "0001193125-20-157465",
+          "items": "1.01,9.01",
+          "chars": 15523,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "As previously disclosed, on July 29, 2019, Pfizer Inc., a Delaware corporation (\u201cPfizer\u201d), Upjohn Inc., a Delaware corporation and wholly owned subsidiary of Pfizer (the \u201cCompany\u201d), Mylan N.V., a public company with limited liability incorporated under the laws of the Netherlands (\u201cMylan\u201d) and certain of their affiliat",
+              "On May 29, 2020, Mylan, Pfizer, the Company and certain of their affiliates entered into Amendment No. 1 to the Business Combination Agreement (the \u201cBCA Amendment\u201d), and Pfizer and the Company entered into Amendment No. 2 to the Separation and Distribution Agreement (the \u201cSDA Amendment\u201d and, together with the BCA Amend",
+              "In light of the ongoing regulatory review process, including delays related to the COVID-19 pandemic, the Amendments provide, among other things, that the closing of the Combination shall not occur prior to October 1, 2020 (unless otherwise agreed to by Mylan and Pfizer) and that the Outside Date (as defined in the Bus",
+              "These documents can be obtained free of charge from the sources indicated above Item 9.01 Financial Statements and Exhibits (d) Exhibits 2.1 Amendment No. 1, dated as of May 29, 2020, to the Business Combination Agreement, dated as of July 29, 2019, by and among Pfizer Inc., Upjohn Inc., Utah Acquisition Sub Inc., Myla"
+            ]
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2020-06-17",
+          "accession": "0001193125-20-170586",
+          "items": "1.01,2.03,9.01",
+          "chars": 30079,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "(\u201cMylan\u201d) in a Reverse Morris Trust transaction pursuant to the Business Combination Agreement, dated as of July 29, 2019, among Pfizer, Mylan, Upjohn and certain of their affiliates, as amended on May 29, 2020, and the Separation and Distribution Agreement (as defined below).",
+              "Up to $1.5 billion under the Revolving Credit Facility will be available to Upjohn in a single draw on the Revolver Closing Date for the sole purpose of funding a portion of the cash payment of $12.0 billion by Upjohn to Pfizer as partial consideration for Pfizer\u2019s contribution of the Upjohn Business to Upjohn (the \u201cCa",
+              "In determining pro forma compliance with the financial covenant described below, any indebtedness that is proposed to be incurred will be added to Upjohn\u2019s consolidated total indebtedness, and if such indebtedness is incurred in connection with an acquisition, the consolidated EBITDA of the acquired business for the tr",
+              "Within one business day after the consummation of the Combination, the Revolving Credit Facility will be guaranteed by each affiliate or subsidiary of Upjohn, including Mylan Inc., that is an issuer or guarantor of the senior unsecured notes issued by Mylan or Mylan Inc., and each other subsidiary of Upjohn that guaran",
+              "Within one business day after the consummation of the Combination, the Term Loan Credit Facility will be guaranteed by each affiliate or subsidiary of Upjohn, including Mylan Inc., that is an issuer or guarantor of the senior unsecured notes issued by Mylan or Mylan Inc., and each other Subsidiary of Upjohn (other than",
+              "Mylan\u2019s, the Upjohn Business\u2019s and the combined company\u2019s failure to achieve expected or targeted future financial and operating performance and results; the possibility that the combined company may be unable to achieve expected benefits, synergies and operating efficiencies in connection with the proposed combination"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "LIN",
+      "earlier": "0000884905",
+      "earlier_name": "LINDE INC",
+      "new": "0001707925",
+      "last_day_of_the_earlier": "2018-10-30",
+      "from": "predecessors.csv",
+      "new_name": "LINDE PLC",
+      "first_filings": [
+        "2017-06-01 425",
+        "2017-06-01 425",
+        "2017-06-01 425",
+        "2017-06-05 S-4",
+        "2017-06-05 425",
+        "2017-06-30 UPLOAD",
+        "2017-07-12 S-4/A",
+        "2017-07-12 CORRESP"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2018-11-02",
+          "accession": "0001193125-18-317160",
+          "items": "8.01",
+          "chars": 2790,
+          "said": {
+            "successor": [
+              "On October 31, 2018, Linde plc (the \u201cCompany\u201d) filed a Current Report on Form 8-K (Acc-no: 0001193125-18-313073) that established the Company as the successor issuer to Praxair, Inc., a Delaware corporation, under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d)."
+            ],
+            "one_for_one": [],
+            "another_company_or_a_ratio": []
+          }
+        },
+        {
+          "form": "8-K12B",
+          "filed": "2023-03-01",
+          "accession": "0001193125-23-055949",
+          "items": "3.01,3.02,3.03,5.01,5.02,5.03,7.01,8.01,9.01",
+          "chars": 16300,
+          "said": {
+            "successor": [
+              "The Company hereby reports this succession in accordance with Rule 12g-3(f) under the Exchange Act.",
+              "This Current Report on Form 8-K establishes the Company as the successor issuer to the Predecessor under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d).",
+              "Pursuant to Rule 12g-3(a) under the Exchange Act, the Company is the successor issuer of the Predecessor, the New Linde Shares are deemed to be registered under Section 12(b) of the Exchange Act, and the Company is subject to the informational requirements of the Exchange Act and the rules and regulations promulgated t"
+            ],
+            "one_for_one": [
+              "As a result of the Reorganization, each outstanding Predecessor Share was exchanged for one New Linde Share, and the Company changed its name from \u201cRounderway plc\u201d to \u201cLinde plc\u201d.",
+              "As a result of the Reorganization, each outstanding ordinary share, \u20ac0.001 nominal value per share, of the Predecessor (the \u201cPredecessor Shares\u201d) was exchanged for one ordinary share, \u20ac0.001 nominal value per share, of the Company (the \u201cNew Linde Shares\u201d), and the Company changed its name from \u201cRounderway plc\u201d to \u201cLind"
+            ],
+            "another_company_or_a_ratio": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "JHG",
+      "earlier": "0001065865",
+      "earlier_name": "JANUS CAPITAL GROUP INC",
+      "new": "0001274173",
+      "last_day_of_the_earlier": "2017-05-26",
+      "from": "predecessors.csv",
+      "new_name": "Janus Henderson Group Ltd.",
+      "first_filings": [
+        "2003-12-16 12G3-2B",
+        "2003-12-16 SUPPL",
+        "2004-04-15 SUPPL",
+        "2004-04-19 SUPPL",
+        "2004-04-19 ARS",
+        "2004-05-03 SUPPL",
+        "2004-05-14 13F-HR",
+        "2004-05-20 13F-HR"
+      ],
+      "read_because": "it filed no notice of succession: its first current reports",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2017-05-30",
+          "accession": "0001104659-17-036175",
+          "items": "7.01,8.01,9.01",
+          "chars": 3340,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": []
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2017-05-30",
+          "accession": "0001104659-17-036183",
+          "items": "1.01,2.01,2.03,3.02,3.03,5.02,5.03,5.05,9.01",
+          "chars": 41563,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "(a) Financial statements of businesses acquired.",
+              "Phil Wagstaff Global Head of Distribution of Janus Henderson."
+            ]
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2017-07-19",
+          "accession": "0001104659-17-045654",
+          "items": "7.01,9.01",
+          "chars": 5635,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "FTI",
+      "earlier": "0001135152",
+      "earlier_name": "FMC TECHNOLOGIES INC",
+      "new": "0001681459",
+      "last_day_of_the_earlier": "2017-01-13",
+      "from": "predecessors.csv",
+      "new_name": "TechnipFMC plc",
+      "first_filings": [
+        "2016-08-10 S-4",
+        "2016-09-08 UPLOAD",
+        "2016-09-19 S-4/A",
+        "2016-09-19 CORRESP",
+        "2016-10-06 UPLOAD",
+        "2016-10-11 CORRESP",
+        "2016-10-11 S-4/A",
+        "2016-10-11 CORRESP"
+      ],
+      "read_because": "it filed no notice of succession: its first current reports",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2016-12-14",
+          "accession": "0001193125-16-793136",
+          "items": "1.01,9.01",
+          "chars": 4737,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "8-K 1 d263181d8k.htm 8-K 8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, DC 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 December 14, 2016 Date of Report (Date of earliest event reported) TechnipFMC Limited (Exact Name of Registrant as Specified i",
+              "Description of Exhibit 2.1 Amendment No. 1, dated as of December 14, 2016, to that certain Business Combination Agreement, dated as of June 14, 2016, by and among FMC Technologies, Inc., TechnipFMC Limited and Technip S.A. 2.2 Joinder Agreement, dated as of December 14, 2016, by and among FMC Technologies, Inc., Techni"
+            ]
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2016-12-21",
+          "accession": "0001193125-16-800621",
+          "items": "8.01,9.01",
+          "chars": 2854,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "The parties also announced the filing of a Delaware certificate of merger pursuant to which FMCTI and a subsidiary of Topco will merge effective immediately after the merger between Technip and Topco on January 16, 2017, which will complete the business combination between FMCTI and Technip."
+            ]
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2017-01-17",
+          "accession": "0001193125-17-010409",
+          "items": "2.01,3.03,5.01,5.02,5.03,7.01,9.01",
+          "chars": 15913,
+          "said": {
+            "successor": [],
+            "one_for_one": [
+              "Pursuant to the FMCTI Merger, each share of common stock of FMCTI (\u201cFMCTI Common Stock\u201d) that was outstanding as of immediately prior to the effective time of the FMCTI Merger, other than FMCTI Common Stock owned by FMCTI, the Company, Merger Sub or their respective subsidiaries, was automatically exchanged for one Com"
+            ],
+            "another_company_or_a_ratio": [
+              "(a) Financial Statements of Business Acquired.",
+              "Pursuant to the Business Combination Agreement, Technip and FMCTI were each entitled to designate seven directors of the Company prior to the closing of the Transaction.",
+              "Description of Exhibit 2.1 Business Combination Agreement, dated as of June 14, 2016, by and among FMC Technologies, Inc., TechnipFMC plc (f/k/a FMC Technologies SIS Limited) and Technip S.A.",
+              "There are no arrangements or understandings between any director and any other person pursuant to which the director was selected as a director, other than the provisions of the Business Combination Agreement or as described in the Registration Statement.",
+              "Transaction Bonuses On January 6, 2017, the Technip board of directors awarded a special, one-time transaction bonus to each of Hallvard Hasselknippe, Thierry Parmentier, Nello Uccelletti and Julian Waldron in recognition of their exceptional contributions to the success of Technip\u2019s combination with FMCTI.",
+              "Paul\u2019s Churchyard London, EC4M 8AP United Kingdom (Address of Principal Executive Offices) +44 2034293950 (Registrant\u2019s Telephone Number, Including Area Code) c/o Legalinx Limited 1 Fetter Lane London, EC4A 1BR United Kingdom (Former name or former address, if changed since last report) Check the appropriate box below ",
+              "On January 16, 2017, pursuant to the Business Combination Agreement, (i) Technip and the Company completed the Technip Merger, with the Company surviving the merger, and immediately thereafter and conditional upon the consummation of the Technip Merger, (ii) Merger Sub and FMCTI completed the FMCTI Merger, with FMCTI s",
+              "The definitive proxy statement/prospectus of FMCTI and the Company, dated October 25, 2016, that forms a part of the Registration Statement contains additional information about the Transaction and the other transactions contemplated by the Business Combination Agreement, including a description of the treatment of equ",
+              "The foregoing description of the Business Combination Agreement and the Transaction does not purport to be complete and is qualified in its entirety by reference to the full text of the Business Combination Agreement filed as Exhibit 2.1 to the Registration Statement, which is incorporated into this Item 2.01 by refere"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "AA",
+      "earlier": "0000004281",
+      "earlier_name": "Howmet Aerospace Inc.",
+      "new": "0001675149",
+      "last_day_of_the_earlier": "2016-10-31",
+      "from": "predecessors.csv",
+      "new_name": "Alcoa Corp",
+      "first_filings": [
+        "2016-06-29 10-12B",
+        "2016-07-26 UPLOAD",
+        "2016-08-12 10-12B/A",
+        "2016-08-12 CORRESP",
+        "2016-08-22 UPLOAD",
+        "2016-09-01 CORRESP",
+        "2016-09-01 10-12B/A",
+        "2016-09-09 UPLOAD"
+      ],
+      "read_because": "it filed no notice of succession: its first current reports",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2016-10-19",
+          "accession": "0001193125-16-741367",
+          "items": "7.01,9.01",
+          "chars": 3284,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": []
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2016-10-31",
+          "accession": "0001193125-16-753767",
+          "items": "1.01,2.03,9.01",
+          "chars": 3609,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": []
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2016-11-01",
+          "accession": "0001193125-16-755437",
+          "items": "8.01,9.01",
+          "chars": 2465,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "ASH",
+      "earlier": "0001305014",
+      "earlier_name": "ASHLAND LLC",
+      "new": "0001674862",
+      "last_day_of_the_earlier": "2016-09-19",
+      "from": "predecessors.csv",
+      "new_name": "ASHLAND INC.",
+      "first_filings": [
+        "2016-05-31 S-4",
+        "2016-05-31 425",
+        "2016-06-07 425",
+        "2016-06-20 425",
+        "2016-06-20 425",
+        "2016-06-27 UPLOAD",
+        "2016-07-11 425",
+        "2016-07-11 S-4/A"
+      ],
+      "read_because": "it filed no notice of succession: its first current reports",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2016-09-20",
+          "accession": "0001193125-16-714093",
+          "items": "1.01,2.01,3.03,5.01,5.02,5.03,9.01",
+          "chars": 15237,
+          "said": {
+            "successor": [
+              "Pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d), Ashland Global is the successor issuer to Ashland, shares of Ashland Global common stock are deemed to be registered under Section 12(b) of the Exchange Act, and Ashland Global is subject to the informational requireme"
+            ],
+            "one_for_one": [
+              "Material Modification to the Rights of Security Holders At the closing of the Merger, each issued and outstanding share of Ashland common stock immediately prior to the effective time of the Merger was converted into the right to receive one share of Ashland Global common stock.",
+              "Completion of Acquisition or Disposition of Assets On September 20, 2016, pursuant to the Agreement and Plan of Merger dated as of May 31, 2016 (the \u201cMerger Agreement\u201d), between and among Ashland, Ashland Global, previously a direct subsidiary of Ashland, and Ashland Merger Sub Corp, a Kentucky corporation and direct s"
+            ],
+            "another_company_or_a_ratio": []
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2016-09-23",
+          "accession": "0001193125-16-717301",
+          "items": "8.01,9.01",
+          "chars": 9867,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": []
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2016-09-28",
+          "accession": "0001193125-16-723813",
+          "items": "1.01,2.03,5.02,8.01,9.01",
+          "chars": 35746,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "Ashland has the sole and absolute discretion to determine the terms of, and whether to proceed with, any subsequent spin-off or disposition of Valvoline stock by Ashland following the IPO.",
+              "The Tax Matters Agreement imposes certain restrictions on Valvoline and Valvoline\u2019s subsidiaries (including restrictions on share issuances or repurchases, business combinations, sales of assets, and similar transactions) that will be designed to preserve the tax-free nature of the Final Separation.",
+              "Valvoline\u2019s expectations and assumptions include, without limitation, internal forecasts and analyses of current and future market conditions and trends, management plans and strategies, operating efficiencies and economic conditions (such as prices, supply and demand, cost of raw materials, and the ability to recover "
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "SNDK",
+      "earlier": "0001000180",
+      "earlier_name": "SANDISK CORP",
+      "new": "0002023554",
+      "last_day_of_the_earlier": "2016-05-12",
+      "from": "predecessors.csv",
+      "new_name": "Sandisk Corp",
+      "first_filings": [
+        "2024-06-13 DRS",
+        "2024-07-10 UPLOAD",
+        "2024-08-09 DRS/A",
+        "2024-08-09 DRSLTR",
+        "2024-08-22 UPLOAD",
+        "2024-10-11 DRSLTR",
+        "2024-10-15 DRS/A",
+        "2024-10-29 UPLOAD"
+      ],
+      "read_because": "it filed no notice of succession: its first current reports",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2025-02-03",
+          "accession": "0001193125-25-019298",
+          "items": "8.01,9.01",
+          "chars": 7391,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "Upon consummation of the Spin-Off, the Company will be an independent, publicly traded company.",
+              "The Spin-Off will be effected through a distribution of 80.1% of the outstanding shares of the Company\u2019s common stock owned by WDC on a pro rata basis to existing stockholders of WDC (the \u201cDistribution\u201d).",
+              "The Registration Statement includes an information statement that describes the Distribution and the Spin-Off and provides important information regarding the Company, including its business and management, certain risks related to an investment in the Company and certain other matters.",
+              "Securities and Exchange Commission (the \u201cSEC\u201d) declared effective Amendment No. 3 to the Registration Statement on Form 10 (the \u201cRegistration Statement\u201d) filed with the SEC on January 27, 2025, by Sandisk Corporation (the \u201cCompany\u201d), a wholly owned subsidiary of Western Digital Corporation (\u201cWDC\u201d), in connection with W",
+              "Financial Statements and Exhibits (d) Exhibits Exhibit Description 99.1 Information Statement of Sandisk Corporation, dated January 31, 2025. 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) Forward-Looking Statements This Current Report on Form 8-K contains forward-looking statements wit",
+              "Key risks and uncertainties that could cause actual results to differ materially from those expressed or implied in the forward-looking statements include: operational, financial and legal challenges and difficulties inherent in implementing the Spin-Off; the future operating results of the stand-alone business; value "
+            ]
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2025-02-14",
+          "accession": "0001193125-25-027285",
+          "items": "3.03,5.03,9.01",
+          "chars": 4069,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": []
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2025-02-24",
+          "accession": "0001193125-25-033433",
+          "items": "1.01,2.03,3.03,5.01,5.02,5.03,5.05,8.01,9.01",
+          "chars": 32580,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "In connection with the Spin-Off, each of Mr.",
+              "Also, effective upon the consummation of the Spin-Off: \u2022 Richard B.",
+              "General Immediately prior to the consummation of the Spin-Off, the Company was a wholly owned subsidiary of WDC.",
+              "Effective upon the consummation of the Spin-Off, the Company Board adopted a Code of Business Conduct and Ethics.",
+              "Certain Compensatory Plans In connection with the Spin-Off, the Company adopted the compensation plans listed below.",
+              "A copy of the Spin-Off Press Release is attached hereto as Exhibit 99.1 and is incorporated into this Item 8.01 by reference.",
+              "Corporate Governance Guidelines In connection with the Spin-Off, the Company Board adopted the Corporate Governance Guidelines.",
+              "It also sets forth other agreements that govern certain aspects of the Company\u2019s relationship with WDC after the completion of the Spin-Off.",
+              "Press Releases On February 24, 2025, the Company issued a press release (the \u201cSpin-Off Press Release\u201d) announcing the completion of the Spin-Off.",
+              "Effective as of the consummation of the Spin-Off on February 21, 2025, the Company Board was expanded to nine (9) directors and each of Richard B.",
+              "Effective upon the consummation of the Spin-Off, the following individuals are now serving on the Company Board in the positions noted below: Name Position David V.",
+              "Following the Spin-Off, WDC beneficially owns 19.9% of the outstanding shares of Company Common Stock and will no longer consolidate the Company within WDC\u2019s financial results.",
+              "These licenses allow each company to rebrand, as necessary, and transition away from the other company\u2019s owned trademarks following the Spin-Off, for a specified, limited transitional period.",
+              "In addition, WDC agreed that it will vote any shares of Company common stock that it retains immediately following the Spin-Off in proportion to the votes cast by the Company\u2019s other stockholders.",
+              "Visoso Lomelin was a party to an offer letter with WDC, dated as of June 30, 2024, which has been assigned to the Company in connection with the Spin-Off, as described in the Employee Matters Agreement.",
+              "The definitive agreements were entered into in connection with WDC\u2019s previously announced plan to separate its flash business from its remaining hard disk drive business, pursuant to a spin-off transaction (the \u201cSpin-Off\u201d).",
+              "Pacific time on February 21, 2025 (the \u201cDistribution Date\u201d), WDC completed the Spin-Off through a pro rata distribution to holders of record of WDC\u2019s common stock, par value $0.01 per share (\u201cWDC Common Stock\u201d), as of 1:00 p.m.",
+              "Appointment of Certain Executive Officers In connection with the consummation of the Spin-Off, the following individuals were appointed to serve as named executive officers of the Company in the positions noted below: Name Position David V.",
+              "Shook Director Biographical information for each member of the Company Board can be found in the Information Statement under the section entitled \u201cManagement\u2014Directors and Executive Officers Following the Spin-Off\u201d which is incorporated into this Item 5.02 by reference.",
+              "Intellectual Property Cross-License Agreement On February 21, 2025, the Company and WDC entered into an Intellectual Property Cross-License Agreement to facilitate freedom-to-operate with respect to non-trademark intellectual property for the parties following the Spin-Off.",
+              "The ability to obtain such an opinion or ruling with respect to a given transaction during the two year period following the Spin-Off will depend upon the detailed facts of a given transaction although in many situations we expect that we may be able to obtain such an opinion.",
+              "Transition Services Agreement On February 21, 2025, the Company and WDC entered into a Transition Services Agreement, which governs the provision of transition services from WDC to the Company and from the Company to WDC, in each case, for a transitional period following the Spin-Off.",
+              "Separation and Distribution Agreement On February 21, 2025, the Company and WDC entered into a Separation and Distribution Agreement that sets forth, among other things, the agreements between the Company and WDC regarding the principal transactions necessary to separate the Company from WDC and effect the Spin-Off.",
+              "The definitive agreements entered into between the Company and WDC in connection with the Spin-Off set forth the terms and conditions of the Spin-Off and provide a framework for WDC\u2019s relationship with the Company following the Spin-Off, including with respect to the allocation between the Company and WDC of WDC\u2019s and ",
+              "These agreements include the Separation and Distribution Agreement (as described below), which contains certain key provisions related to the Spin-Off, as well as a Transition Services Agreement, a Tax Matters Agreement, an Employee Matters Agreement, an Intellectual Property Cross-License Agreement, a Transitional Tra",
+              "Tax Matters Agreement On February 21, 2025, the Company and WDC entered into a Tax Matters Agreement, which, among other things, governs the parties\u2019 respective rights, responsibilities and obligations after the Spin-Off with respect to tax liabilities and benefits, tax attributes, the preparation and filing of tax ret",
+              "To preserve the tax-free treatment to WDC and its stockholders of the Spin-Off and certain related transactions, the Company is restricted under the Tax Matters Agreement from taking certain actions after the Spin-Off that could adversely impact the intended U.S. federal income tax treatment of the Spin-Off, together w",
+              "During the two years following the Spin-Off, the Company is restricted in its ability (among other things) to freely issue stock, to merge or agree to merge with a third party, to be acquired or agree to be acquired by certain parties and to raise additional equity capital, and would be required to indemnify WDC if suc",
+              "The Employee Matters Agreement also sets forth the general principles relating to employee matters in connection with the Spin-Off with respect to both domestic and international employees, including with respect to collective bargaining agreements, workers\u2019 compensation, payroll matters, regulatory filings, paid time ",
+              "Visoso Lomelin Chief Financial Officer and Principal Accounting Officer Biographical information on each of the named executive officers can be found in the Information Statement under the section entitled \u201cManagement\u2014Directors and Executive Officers Following the Spin-Off\u201d which is incorporated into this Item 5.02 by ",
+              "The plans and programs in which the named executive officers of the Company may participate at the Company are substantially similar to those plans and programs in which each named executive officer was eligible to participate in at WDC prior to the Spin-Off, as described in the Information Statement under the heading "
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "Q",
+      "earlier": "0001478242",
+      "earlier_name": "IQVIA HOLDINGS INC.",
+      "new": "0002058873",
+      "last_day_of_the_earlier": "2017-11-14",
+      "from": "predecessors.csv",
+      "new_name": "Qnity Electronics, Inc.",
+      "first_filings": [
+        "2025-04-24 10-12B",
+        "2025-05-21 UPLOAD",
+        "2025-06-18 10-12B/A",
+        "2025-06-18 CORRESP",
+        "2025-08-05 10-12B/A",
+        "2025-08-15 UPLOAD",
+        "2025-09-24 10-12B/A",
+        "2025-09-24 CORRESP"
+      ],
+      "read_because": "it filed no notice of succession: its first current reports",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2025-10-15",
+          "accession": "0001193125-25-240313",
+          "items": "5.03,8.01,9.01",
+          "chars": 11205,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "All statements, other than statements of historical fact, are forward-looking statements, including statements that describe or relate to Qnity\u2019s plans, goals, intentions, strategies, financial estimates, Qnity\u2019s expectations regarding the spin-off, and statements that do not relate to historical or current fact."
+            ]
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2025-11-03",
+          "accession": "0001193125-25-261603",
+          "items": "1.01,2.03,3.03,5.01,5.02,5.03,5.05,8.01,9.01",
+          "chars": 41035,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "Biographical information for each member of the Board can be found in the Information Statement under the section entitled \u201cManagement\u2014Board of Directors Following the Spin-Off\u201d, which section is incorporated by reference into this Item 5.02.",
+              "All statements, other than statements of historical fact, are forward-looking statements, including statements that describe or relate to Qnity\u2019s plans, goals, intentions, strategies, financial estimates, Qnity\u2019s expectations regarding the spin-off, and statements that do not relate to historical or current fact."
+            ]
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2025-11-06",
+          "accession": "0002058873-25-000018",
+          "items": "2.02,9.01",
+          "chars": 3338,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "DD",
+      "earlier": "0000030554",
+      "earlier_name": "EIDP, Inc.",
+      "new": "0001666700",
+      "last_day_of_the_earlier": "2017-08-31",
+      "from": "predecessors.csv",
+      "new_name": "DuPont de Nemours, Inc.",
+      "first_filings": [
+        "2016-03-01 S-4",
+        "2016-03-29 UPLOAD",
+        "2016-04-18 CORRESP",
+        "2016-04-18 S-4/A",
+        "2016-05-04 UPLOAD",
+        "2016-05-23 CORRESP",
+        "2016-05-23 S-4/A",
+        "2016-06-07 S-4/A"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2017-09-01",
+          "accession": "0001193125-17-274834",
+          "items": "2.01,3.01,3.03,5.01,5.02,5.03,8.01,9.01",
+          "chars": 30879,
+          "said": {
+            "successor": [
+              "The Company hereby reports this succession in accordance with Rule 12g-3(f) under the Exchange Act.",
+              "This Current Report on Form 8-K establishes the Company as the successor issuer to Dow and DuPont pursuant to Rule 12g-3(c) under the Securities Exchange Act of 1934, as amended (the \u201c Exchange Act \u201d).",
+              "Pursuant to 12g-3(d) under the Exchange Act, shares of Company Common Stock are deemed to be registered under Section 12(b) of the Exchange Act, and the Company is subject to the informational requirements of the Exchange Act, and the rules and regulations promulgated thereunder."
+            ],
+            "one_for_one": [
+              "Upon completion of the Diamond Merger, each share of common stock, par value $2.50 per share, of Dow (the \u201c Dow Common Stock \u201d) (excluding any shares of Dow Common Stock that were held in treasury immediately prior to the effective time of the Diamond Merger, which were automatically canceled and retired for no conside"
+            ],
+            "another_company_or_a_ratio": [
+              "(a) Financial Statements of Business Acquired.",
+              "(f/k/a Diamond-Orion Holdco, Inc.) (the \u201c Company \u201d) completed the previously announced merger of equals transaction contemplated by the Agreement and Plan of Merger, dated as of December 11, 2015, as amended on March 31, 2017 (the \u201c Merger Agreement \u201d), by and among The Dow Chemical Company (\u201c Dow \u201d), E.",
+              "He was named Vice President and Assistant Controller in January 2009. 60 Compensatory Plans In connection with and effective upon the closing of the Mergers, the Company assumed all Dow and DuPont equity incentive compensation awards outstanding immediately before the Mergers (in the case of DuPont Common Stock, as equ"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "PRG",
+      "earlier": "0000706688",
+      "earlier_name": "AARON'S INC",
+      "new": "0001808834",
+      "last_day_of_the_earlier": "2020-10-16",
+      "from": "predecessors.csv",
+      "new_name": "PROG Holdings, Inc.",
+      "first_filings": [
+        "2020-04-13 S-4",
+        "2020-04-16 UPLOAD",
+        "2020-05-05 S-4/A",
+        "2020-05-05 CORRESP",
+        "2020-05-07 EFFECT",
+        "2020-05-08 424B3",
+        "2020-10-16 8-K12B",
+        "2020-10-16 S-8 POS"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2020-10-16",
+          "accession": "0001193125-20-271107",
+          "items": "3.01,3.03,5.02,5.03,8.01,9.01",
+          "chars": 14767,
+          "said": {
+            "successor": [
+              "HoldCo hereby reports this succession in accordance with Rule 12g-3(f) promulgated under the Exchange Act.",
+              "The Registrant\u2019s common stock is deemed to be registered under Section 12(b) of the Exchange Act by virtue of Rule 12g-3(a).",
+              "Other Events At the Effective Time, HoldCo became the successor issuer to Aaron\u2019s pursuant to Rule 12g-3(a) under the Exchange Act.",
+              "Pursuant to Rule 12g-3(a) under the Exchange Act, shares of HoldCo\u2019s common stock, as the common stock of the successor issuer, are deemed registered under Section 12(b) of the Exchange Act.",
+              "Pursuant to Rule 12g-3(a) under the Exchange Act, shares of HoldCo\u2019s\u2019 common stock, par value $0.50 per share, as the common stock of the successor issuer, are deemed registered under Section 12(b) of the Exchange Act.",
+              "(Exact name of registrant as specified in its charter) Georgia To be assigned* 85-2484385 (State or other jurisdiction of incorporation or organization) (Commission File Number) (IRS Employer Identification No.) 400 Galleria Parkway SE, Suite 300 Atlanta, Georgia 30339-3194 (Address of principal executive offices) (Zip",
+              "Emerging growth company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Introductory Note Aaron\u2019s Holdings Compan"
+            ],
+            "one_for_one": [
+              "At the Effective Time, each outstanding share of Aaron\u2019s common stock issued and outstanding immediately prior to the Effective Time automatically converted into one share of HoldCo common stock."
+            ],
+            "another_company_or_a_ratio": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "XOM",
+      "earlier": "0000034088",
+      "earlier_name": "EXXON MOBIL CORP",
+      "new": "0002115436",
+      "last_day_of_the_earlier": "2026-08-02",
+      "from": "earlier_numbers.csv",
+      "new_name": "ExxonMobil Holdings Corp",
+      "first_filings": [
+        "2026-07-01 8-K12B",
+        "2026-07-01 POSASR",
+        "2026-07-01 S-8 POS",
+        "2026-07-01 S-8 POS",
+        "2026-07-01 S-8 POS",
+        "2026-07-01 S-8 POS",
+        "2026-07-01 S-8 POS",
+        "2026-07-01 S-8 POS"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2026-07-01",
+          "accession": "0001193125-26-291990",
+          "items": "1.01,2.01,2.03,3.03,5.02,5.03,9.01",
+          "chars": 12681,
+          "said": {
+            "successor": [
+              "ExxonMobil Holdings Corporation is also deemed to be the successor registrant of ExxonMobil Common Stock pursuant to Rule 12g-3(a) under the Exchange Act.",
+              "This Current Report on Form 8-K is being filed for the purpose of establishing ExxonMobil Holdings Corporation as the successor registrant of ExxonMobil\u2019s common stock pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934, as amended (the \u201c Exchange Act \u201d) and to disclose certain related matters.",
+              "As of the Effective Time, the rights of shareholders of ExxonMobil Holdings Corporation are governed by the Texas Business Organizations Code (the \u201c TBOC \u201d) and by the Amended and Restated Certificate of Formation of ExxonMobil Holdings Corporation and the ExxonMobil Holdings Corporation By-Laws, copies of which are fi"
+            ],
+            "one_for_one": [
+              "At the Effective Time, each share of common stock, without par value, of ExxonMobil (\u201c ExxonMobil Common Stock \u201d) issued and outstanding immediately prior to the Effective Time (other than treasury shares, which were cancelled) was automatically exchanged for one share of common stock, par value $0.001 per share, of Ex"
+            ],
+            "another_company_or_a_ratio": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "BLK",
+      "earlier": "0001364742",
+      "earlier_name": "BlackRock Finance, Inc.",
+      "new": "0002012383",
+      "last_day_of_the_earlier": "2024-11-05",
+      "from": "earlier_numbers.csv",
+      "new_name": "BlackRock, Inc.",
+      "first_filings": [
+        "2024-02-20 POSASR",
+        "2024-03-05 424B3",
+        "2024-03-05 FWP",
+        "2024-03-07 424B5",
+        "2024-04-09 S-3ASR",
+        "2024-07-17 424B3",
+        "2024-07-17 FWP",
+        "2024-07-19 424B5"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2024-10-01",
+          "accession": "0001193125-24-229601",
+          "items": "1.01,2.03,3.03,5.01,5.02,5.03,8.01,9.01",
+          "chars": 14929,
+          "said": {
+            "successor": [
+              "New BlackRock hereby reports this succession in accordance with Rule 12g-3(f) under the Exchange Act.",
+              "This Current Report on Form 8-K establishes New BlackRock as the successor issuer to Old BlackRock pursuant to Rule 12g-3(a) under the Exchange Act.",
+              "Pursuant to 12g-3(d) under the Exchange Act, shares of New BlackRock Common Stock are deemed to be registered under Section 12(b) of the Exchange Act, and New BlackRock is subject to the informational requirements of the Exchange Act, and the rules and regulations promulgated thereunder.",
+              "Effective as of the Merger Effective Time, New BlackRock changed its name from \u201cBlackRock Funding, Inc.\u201d to \u201cBlackRock, Inc.\u201d and Old BlackRock changed its name from \u201cBlackRock, Inc.\u201d to \u201cBlackRock Finance, Inc.\u201d This Current Report on Form 8-K is being filed for the purpose of establishing New BlackRock as the success"
+            ],
+            "one_for_one": [
+              "As a result of the Merger, among other things, (i) New BlackRock became the ultimate parent of Old BlackRock, GIP and their respective subsidiaries and (ii) each share of common stock, $0.01 par value, of Old BlackRock issued and outstanding immediately prior to the effective time of the Merger (the \u201c Merger Effective ",
+              "In addition to assuming on a one-for-one basis any outstanding awards granted under the plans listed above (including the shares underlying any equity-based awards) and the award agreements evidencing the grants of such awards, including any awards granted to New BlackRock\u2019s directors or executive officers, New BlackRo"
+            ],
+            "another_company_or_a_ratio": [
+              "Pursuant to the terms and subject to the conditions set forth in the Transaction Agreement, (i) Merger Sub merged with and into Old BlackRock at the closing (the \u201c Closing \u201d) of the transaction in accordance with Section 251(g) of the Delaware General Corporation Law, with Old BlackRock continuing as the surviving corp"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "PNFP",
+      "earlier": "0001115055",
+      "earlier_name": "PINNACLE FINANCIAL PARTNERS INC",
+      "new": "0002082866",
+      "last_day_of_the_earlier": "2026-03-01",
+      "from": "earlier_numbers.csv",
+      "new_name": "Pinnacle Financial Partners, Inc.",
+      "first_filings": [
+        "2025-08-26 S-4",
+        "2025-08-28 425",
+        "2025-08-28 425",
+        "2025-09-04 UPLOAD",
+        "2025-09-10 425",
+        "2025-09-10 425",
+        "2025-09-29 S-4/A",
+        "2025-09-29 CORRESP"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2026-01-02",
+          "accession": "0001140361-26-000050",
+          "items": "1.01,2.01,2.03,3.01,3.03,4.01,5.01,5.02,5.03,8.01,9.01",
+          "chars": 45741,
+          "said": {
+            "successor": [
+              "New Pinnacle hereby reports this succession in accordance with Rule 12g-3(f) under the Exchange Act.",
+              "This Current Report on Form 8-K establishes New Pinnacle as the successor issuer to each of Synovus and Legacy Pinnacle pursuant to Rule 12g-3(c) under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d).",
+              "Pursuant to Rule 12g-3(d) under the Exchange Act, shares of New Pinnacle Common Stock, New Pinnacle Series A Preferred Stock, New Pinnacle Series B Preferred Stock and New Pinnacle Series C Depositary Shares have been registered under Section 12(b) of the Exchange Act, pursuant to New Pinnacle\u2019s Registration Statement "
+            ],
+            "one_for_one": [
+              "As a result of the Merger, among other things: \u2022 at the Effective Time, (A) each share of common stock of Synovus, par value $1.00 per share (\u201cSynovus Common Stock\u201d), issued and outstanding immediately prior to the Effective Time (other than certain excluded shares that will be cancelled and retired in connection with "
+            ],
+            "another_company_or_a_ratio": [
+              "As a result of the Merger, among other things: \u2022 at the Effective Time, (A) each share of common stock of Synovus, par value $1.00 per share (\u201cSynovus Common Stock\u201d), issued and outstanding immediately prior to the Effective Time (other than certain excluded shares that will be cancelled and retired in connection with ",
+              "Item 9.01 Financial Statements and Exhibits (a) Financial Statements of Business Acquired The audited consolidated financial statements of Synovus as of December 31, 2024 and 2023 and for each of the years in the three-year period ended December 31, 2024 are filed as Exhibit 99.2 hereto, and the unaudited consolidated "
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "DINO",
+      "earlier": "0000048039",
+      "earlier_name": "HollyFrontier Corp",
+      "new": "0001915657",
+      "last_day_of_the_earlier": "2022-05-08",
+      "from": "earlier_numbers.csv",
+      "new_name": "HF Sinclair Corp",
+      "first_filings": [
+        "2022-03-14 8-K12B",
+        "2022-03-16 3",
+        "2022-03-16 8-K/A",
+        "2022-03-17 SC 13D/A",
+        "2022-03-21 S-8",
+        "2022-03-21 S-3ASR",
+        "2022-03-21 4",
+        "2022-03-22 8-K"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2022-03-14",
+          "accession": "0001193125-22-074381",
+          "items": "1.01,2.01,3.01,3.02,3.03,5.02,5.03,7.01,8.01,9.01",
+          "chars": 41747,
+          "said": {
+            "successor": [
+              "HF Sinclair hereby reports this succession in accordance with Rule 12g-3(f) under the Exchange Act.",
+              "Successor Issuer Pursuant to Rule 12g-3(a) of the Exchange Act, HF Sinclair is the successor issuer to HollyFrontier.",
+              "The shares of HF Sinclair Common Stock are deemed to be registered under Section 12(b) of the Exchange Act, and HF Sinclair is subject to the informational requirements of the Exchange Act, and the rules and regulations promulgated thereunder.",
+              "The information set forth in Item 1.01 and Item 5.03 and in Item 8.01 under the heading \u201cSuccessor Issuer,\u201d describing the succession of HF Sinclair to Exchange Act Section 12(b) and reporting obligations of HollyFrontier is incorporated by reference to this Item 3.01.",
+              "At the effective time of the HFC Merger (as defined in Item 2.01 of this Current Report on Form 8-K (\u201cCurrent Report\u201d)), HollyFrontier became a wholly-owned subsidiary of HF Sinclair, and HF Sinclair replaced HollyFrontier as the public company trading on the New York Stock Exchange (\u201cNYSE\u201d) under the symbol \u201cDINO.\u201d Th",
+              "Pursuant to Rule 12g-3(a) under the Exchange Act, shares of HF Sinclair common stock, par value $.01 per share (\u201cHF Sinclair Common Stock\u201d), are deemed registered under Section 12(b) of the Exchange act as the common stock of the successor issuer and will begin trading at the start of trading on March 15, 2022 under th",
+              "HollyFrontier intends to file a certificate on Form 15 requesting that the HFC Common Stock be deregistered under the Exchange Act and that HollyFrontier\u2019s reporting obligations under Section 15(d) of the Exchange Act be suspended (except to the extent of the succession of HF Sinclair to the Exchange Act Section 12(b) "
+            ],
+            "one_for_one": [
+              "In connection with the HFC Transactions, as more fully described in the Signing 8-K and Item 3.03 of this Current Report, each share of common stock of HollyFrontier, par value $.01 per share (\u201cHFC Common Stock\u201d), issued and outstanding immediately prior to the Effective Time (as defined in the Agreement) (other than t",
+              "At the Effective Time of the HFC Transactions, each share of HFC Common Stock issued and outstanding immediately prior to the Effective Time (other than treasury shares which were cancelled pursuant to the Agreement) was automatically converted into one validly issued, fully paid and nonassessable share of HF Sinclair "
+            ],
+            "another_company_or_a_ratio": [
+              "(a) Financial Statements of Business Acquired .",
+              "In addition, immediately prior to the Closing of the HFC Transactions on March 14, 2022, HEP completed its previously announced acquisition of Sinclair Transportation Company pursuant to the Contribution Agreement.",
+              "Background As previously announced, on August 2, 2021 HollyFrontier (now a wholly owned subsidiary of HF Sinclair) and HEP entered into a Letter Agreement in connection with the HFC Transactions (as defined in Item 2.01 of this Current Report) and the transactions contemplated by that certain Contribution Agreement, da",
+              "The Twenty-Second Amended and Restated Omnibus Agreement amends and restates in its entirety the Twenty-First Amended and Restated Omnibus Agreement effective as of January 1, 2021, to, among other things, exempt certain logistics assets acquired by HF Sinclair pursuant to the HFC Transactions from the restricted busin",
+              "On March 14, 2022 (the \u201cClosing Date\u201d), pursuant to that certain Business Combination Agreement, dated as of August 2, 2021 (as amended on March 14, 2022, the \u201cAgreement\u201d), by and among HollyFrontier, HF Sinclair, Hippo Merger Sub, Inc., a wholly-owned subsidiary of HF Sinclair (\u201cParent Merger Sub\u201d), Sinclair HoldCo, a",
+              "HF Sinclair\u2019s ability to timely obtain or maintain permits, including those necessary for operations or capital projects; the ability of HF Sinclair to acquire refined or lubricant product operations or pipeline and terminal operations on acceptable terms and to integrate any existing or future acquired operations; the",
+              "Description 2.1\u2020 Business Combination Agreement, dated as of August 2, 2021, by and among HollyFrontier Corporation, Hippo Parent Corporation, Hippo Merger Sub, Inc., The Sinclair Companies, and Hippo Holding LLC (incorporated by reference to Exhibit 2.1 of HollyFrontier\u2019s Current Report on Form 8-K filed August 3, 202"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "APA",
+      "earlier": "0000006769",
+      "earlier_name": "APACHE CORP",
+      "new": "0001841666",
+      "last_day_of_the_earlier": "2021-05-06",
+      "from": "earlier_numbers.csv",
+      "new_name": "APA Corp",
+      "first_filings": [
+        "2021-03-01 8-K12B",
+        "2021-03-02 S-8",
+        "2021-03-12 PRE 14A",
+        "2021-03-12 4",
+        "2021-03-16 4",
+        "2021-03-22 4",
+        "2021-03-22 4",
+        "2021-04-01 4"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2021-03-01",
+          "accession": "0001193125-21-063695",
+          "items": "1.01,3.01,3.03,5.02,5.03,8.01,9.01",
+          "chars": 25503,
+          "said": {
+            "successor": [
+              "APA hereby reports this succession in accordance with Rule 12g-3(f) promulgated under the Exchange Act.",
+              "The shares of APA Common Stock are deemed to be registered under Section 12(b) of the Exchange Act, and APA is subject to the informational requirements of the Exchange Act, and the rules and regulations promulgated thereunder.",
+              "This Form 8-K is being filed for the purpose of establishing APA as the successor issuer pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934, as amended (the \u201c Exchange Act \u201d), and to disclose certain other matters.",
+              "Pursuant to Rule 12g-3(a) under the Exchange Act, shares of APA common stock, par value $0.625 per share (\u201c APA Common Stock \u201d), are deemed registered under Section 12(b) of the Exchange Act as the common stock of the successor issuer.",
+              "The information set forth in Item 1.01 and Item 5.03 and in Item 8.01 under the heading \u201cSuccessor Issuer,\u201d describing the succession of APA to Exchange Act Section 12(b) and reporting obligations of Apache, is hereby incorporated by reference in this Item 3.01.",
+              "Immediately after the consummation of the Reorganization, APA had, on a consolidated basis, the same assets, businesses, and operations as Apache had immediately prior to the consummation of the Reorganization. 2 As a result of the Reorganization, APA became the successor issuer to Apache pursuant to Rule 12g-3(a) of t",
+              "Apache intends to file a certificate on Form 15 requesting that the Apache Common Stock be deregistered under the Exchange Act and that Apache\u2019s reporting obligations under Section 15(d) of the Exchange Act be suspended (except to the extent of the succession of APA to the Exchange Act Section 12(b) registration and re",
+              "A copy of the press release is attached as Exhibit 99.1 and incorporated by reference herein. 6 Successor Issuer In connection with the Reorganization and by operation of Rule 12g-3(a) promulgated under the Exchange Act, APA is the successor issuer to Apache and has succeeded to the attributes of Apache as the registra"
+            ],
+            "one_for_one": [
+              "Accordingly, upon consummation of the Reorganization, Apache stockholders automatically became stockholders of APA, on a one-for-one basis, with the same number and ownership percentage of shares of the same class as they held in Apache immediately prior to the Effective Time.",
+              "At the effective time of the Merger (the \u201c Effective Time \u201d), each outstanding share of Apache common stock, par value $0.625 per share (\u201c Apache Common Stock \u201d), was automatically converted into one share of APA Common Stock, having the same designation, rights, powers, and preferences, and qualifications, limitations",
+              "In addition, at the Effective Time: \u2022 each unexercised and unexpired stock option then outstanding under any Apache equity compensation plan, whether or not then exercisable, ceased to represent a right to acquire Apache Common Stock and was converted automatically into a right to acquire the same number of shares of A"
+            ],
+            "another_company_or_a_ratio": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "TKO",
+      "earlier": "0001091907",
+      "earlier_name": "WORLD WRESTLING ENTERTAINMENT, LLC",
+      "new": "0001973266",
+      "last_day_of_the_earlier": "2023-11-06",
+      "from": "earlier_numbers.csv",
+      "new_name": "TKO Group Holdings, Inc.",
+      "first_filings": [
+        "2023-05-12 S-4",
+        "2023-05-17 425",
+        "2023-06-08 UPLOAD",
+        "2023-06-23 S-4/A",
+        "2023-06-23 CORRESP",
+        "2023-06-23 425",
+        "2023-07-17 UPLOAD",
+        "2023-08-10 S-4/A"
+      ],
+      "read_because": "it filed no notice of succession: its first current reports",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2023-09-12",
+          "accession": "0001193125-23-233543",
+          "items": "1.01,2.01,2.03,3.03,5.01,5.02,5.03,5.05,9.01",
+          "chars": 35740,
+          "said": {
+            "successor": [],
+            "one_for_one": [
+              "At the effective time of the Merger (the \u201cEffective Time\u201d), (x) each outstanding share of WWE\u2019s Class A common stock, par value $0.01 per share (the \u201cWWE Class A Common Stock\u201d), and (y) each outstanding share of WWE\u2019s Class B common stock, par value $0.01 per share (the \u201cWWE Class B Common Stock,\u201d and together with the"
+            ],
+            "another_company_or_a_ratio": [
+              "(a) Financial Statements of the Business Acquired The audited consolidated balance sheets of WWE as of December 31, 2022 and 2021, the related consolidated statements of operations, comprehensive income, stockholders\u2019 equity, and cash flows, for each of the three years in the period ended December 31, 2022 and the rela"
+            ]
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2023-09-29",
+          "accession": "0001193125-23-247481",
+          "items": "8.01",
+          "chars": 7178,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": []
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2023-11-01",
+          "accession": "0001193125-23-268188",
+          "items": "2.02,9.01",
+          "chars": 3900,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "XRX",
+      "earlier": "0000108772",
+      "earlier_name": "XEROX CORP",
+      "new": "0001770450",
+      "last_day_of_the_earlier": "2019-11-05",
+      "from": "earlier_numbers.csv",
+      "new_name": "Xerox Holdings Corp",
+      "first_filings": [
+        "2019-03-15 S-4",
+        "2019-04-12 UPLOAD",
+        "2019-04-18 S-4/A",
+        "2019-04-18 CORRESP",
+        "2019-04-22 CORRESP",
+        "2019-04-22 EFFECT",
+        "2019-04-23 424B3",
+        "2019-05-16 425"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2019-07-31",
+          "accession": "0001193125-19-208837",
+          "items": "3.01,3.03,5.02,5.03,8.01,9.01",
+          "chars": 16668,
+          "said": {
+            "successor": [
+              "Holdings hereby reports this succession in accordance with Rule 12g-3(f) promulgated under the Exchange Act.",
+              "At the Effective Time, Holdings became the successor issuer to Xerox pursuant to Rule 12g-3(a) under the Exchange Act.",
+              "The Registrant\u2019s common stock is deemed to be registered under Section 12(b) of the Exchange Act by virtue of Rule 12g-3(a).",
+              "Pursuant to Rule 12g-3(a) under the Exchange Act, shares of Holdings\u2019 common stock, as the common stock of the successor issuer, are deemed registered under Section 12(b) of the Exchange Act.",
+              "Pursuant to Rule 12g-3(a) under the Exchange Act, shares of Holdings\u2019 common stock, par value $1.00 per share, as the common stock of the successor issuer, are deemed registered under Section 12(b) of the Exchange Act.",
+              "Box 4505, 201 Merritt 7 Norwalk, Connecticut 06851-1056 (Address of principal executive offices) (Zip Code) Registrant\u2019s telephone number, including area code: (203) 968-3000 Not applicable (Former name or former address, if changed since last report) * This report is filed by the Registrant as successor issuer to Xero",
+              "Emerging growth company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Introductory Note Xerox Holdings Corporat"
+            ],
+            "one_for_one": [
+              "At the Effective Time, each outstanding share of Xerox common stock issued and outstanding immediately prior to the Effective Time automatically converted into one share of Holdings common stock.",
+              "At the Effective Time, each share of Xerox Series B convertible perpetual preferred stock (\u201cSeries B Preferred Stock\u201d) was exchanged for one share of Holdings Series A convertible perpetual voting preferred stock (\u201cSeries A Preferred Stock\u201d)."
+            ],
+            "another_company_or_a_ratio": [
+              "The adoption of the Merger by the requisite vote of the shareholders of the Xerox Stock Plans constituted approval, without further action by the shareholders of Xerox, of any amendments to the Xerox Stock Plans necessary, appropriate or advisable to authorize (i) the assumption by Holdings of the Xerox Stock Plans, in"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "DIS",
+      "earlier": "0001001039",
+      "earlier_name": "TWDC Enterprises 18 Corp.",
+      "new": "0001744489",
+      "last_day_of_the_earlier": "2019-05-07",
+      "from": "earlier_numbers.csv",
+      "new_name": "Walt Disney Co",
+      "first_filings": [
+        "2018-06-25 S-4",
+        "2018-06-27 UPLOAD",
+        "2018-06-28 S-4/A",
+        "2018-06-28 CORRESP",
+        "2018-06-28 CORRESP",
+        "2018-06-28 424B3",
+        "2018-06-28 EFFECT",
+        "2019-03-20 8-K12B"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2019-03-20",
+          "accession": "0000950157-19-000301",
+          "items": "1.01,2.01,2.03,3.03,5.01,5.02,5.03,8.01,9.01",
+          "chars": 28765,
+          "said": {
+            "successor": [
+              "Disney hereby reports this succession in accordance with Rule 12g-3(f) under the Exchange Act.",
+              "This Current Report on Form 8-K establishes Disney as the successor issuer to Old Disney pursuant to Rule 12g-3(a) under the Exchange Act.",
+              "Pursuant to 12g-3(d) under the Exchange Act, shares of Disney Common Stock are deemed to be registered under Section 12(b) of the Exchange Act, and Disney is subject to the informational requirements of the Exchange Act, and the rules and regulations promulgated thereunder.",
+              "This Current Report on Form 8-K is being filed for the purpose of establishing Disney as the successor issuer to Old Disney pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934, as amended (the \u201c Exchange Act \u201d), and to disclose certain events with respect to Disney in connection with the consummation of"
+            ],
+            "one_for_one": [
+              "Pursuant to the Merger Agreement, at the Disney Effective Time, each share of Old Disney common stock, par value $0.01 per share (\u201c Old Disney Common Stock \u201d), and each share of Old Disney series A preferred stock, par value $0.01 per share (together, \u201c Old Disney Stock \u201d) issued and outstanding immediately prior to th"
+            ],
+            "another_company_or_a_ratio": [
+              "(a) Financial Statements of Business Acquired.",
+              "Shares of 21CF Common Stock with respect to which a valid stock election or no valid election was made by the Election Deadline were exchanged for 0.4517 shares of Disney Common Stock.",
+              "(formerly known as The Walt Disney Company) (\u201c Old Disney \u201d), The Walt Disney Company (formerly known as TWDC Holdco 613 Corp.) (\u201c Disney \u201d), WDC Merger Enterprises I, Inc. and WDC Merger Enterprises II, Inc., Disney acquired all of the outstanding shares of 21CF and Old Disney through a transaction in which: (i) WDC M",
+              "Pursuant to the Merger Agreement, at the 21CF Effective Time, each share of 21CF class A common stock, par value $0.01 per share, and 21CF class B common stock, par value $0.01 per share (together, \u201c 21CF Common Stock \u201d) issued and outstanding immediately prior to the 21CF Effective Time (other than (i) shares held in ",
+              "In accordance with the Merger Agreement, the Per Share Value was calculated as follows: Per Share Value = {[50.0% * ($38.00 + (Equity Adjustment Amount \u00f7 1,877,000,000)] + {50.0% * Average Parent Stock Price * [Base Exchange Ratio + (Equity Adjustment Amount \u00f7 $195,069,102,000.00)]}} * the Distribution Adjustment Multi",
+              "Because the Average Parent Stock Price (as defined in the Merger Agreement), which was determined based on the volume weighted average trading price of a share of Old Disney Common Stock on the New York Stock Exchange (the \u201c NYSE \u201d) over the fifteen consecutive trading day period ending on (and including) the trading d"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "STE",
+      "earlier": "0001624899",
+      "earlier_name": "STERIS Ltd",
+      "new": "0001757898",
+      "last_day_of_the_earlier": "2019-05-29",
+      "from": "earlier_numbers.csv",
+      "new_name": "STERIS plc",
+      "first_filings": [
+        "2018-11-06 S-4",
+        "2018-11-13 425",
+        "2019-01-11 S-4/A",
+        "2019-01-31 424B3",
+        "2019-03-27 CERT",
+        "2019-03-27 8-A12B",
+        "2019-03-27 S-4MEF",
+        "2019-03-27 3"
+      ],
+      "read_because": "it filed no notice of succession: its first current reports",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2019-03-28",
+          "accession": "0001193125-19-089164",
+          "items": "1.01,2.01,2.03,3.03,5.01,5.02,5.03,9.01",
+          "chars": 18627,
+          "said": {
+            "successor": [
+              "Pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934 (the \u201cExchange Act\u201d), STERIS Ireland is the successor issuer to STERIS UK, the STERIS Ireland Shares are deemed to be registered under Section 12(b) of the Exchange Act, and STERIS Ireland is subject to the information requirements of the Exchange Act "
+            ],
+            "one_for_one": [],
+            "another_company_or_a_ratio": []
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2019-05-03",
+          "accession": "0001193125-19-137058",
+          "items": "3.03,5.03,9.01",
+          "chars": 5278,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": []
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2019-05-13",
+          "accession": "0001193125-19-145487",
+          "items": "2.02,7.01,9.01",
+          "chars": 4497,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "CI",
+      "earlier": "0000701221",
+      "earlier_name": "Cigna Holding Co",
+      "new": "0001739940",
+      "last_day_of_the_earlier": "2019-02-27",
+      "from": "earlier_numbers.csv",
+      "new_name": "Cigna Group",
+      "first_filings": [
+        "2018-05-16 S-4",
+        "2018-05-16 CORRESP",
+        "2018-06-14 UPLOAD",
+        "2018-06-20 S-4/A",
+        "2018-06-20 CORRESP",
+        "2018-07-03 UPLOAD",
+        "2018-07-09 S-4/A",
+        "2018-07-09 CORRESP"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2018-12-20",
+          "accession": "0001140361-18-045479",
+          "items": "2.01,2.03,3.03,5.01,5.02,5.03,5.07,8.01,9.01",
+          "chars": 36695,
+          "said": {
+            "successor": [
+              "New Cigna hereby reports this succession in accordance with Rule 12g-3(f) under the Exchange Act.",
+              "This Current Report on Form 8-K establishes New Cigna as the successor issuer to Cigna and Express Scripts pursuant to Rule 12g-3(c) under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d).",
+              "Pursuant to Rule 12g-3(d) under the Exchange Act, shares of New Cigna common stock are deemed to be registered under Section 12(b) of the Exchange Act, and New Cigna is subject to the informational requirements of the Exchange Act and the rules and regulations promulgated thereunder."
+            ],
+            "one_for_one": [
+              "At the Effective Time, each issued and outstanding share of Cigna common stock, par value $0.25 per share (other than shares of Cigna common stock held (a) by Cigna as treasury shares or (b) by New Cigna or Merger Sub 1), was converted automatically into one share of New Cigna common stock, par value $0.01 per share.",
+              "New Cigna also assumed the remaining share reserves available under the Cigna LTIP and the Directors Plan (adjusted to relate to New Cigna common stock on a one-for-one basis), and assumed the remaining share reserve available under the ESI LTIP (adjusted to relate to New Cigna common stock based on the equity award ex"
+            ],
+            "another_company_or_a_ratio": [
+              "(a) Financial Statements of Business Acquired.",
+              "Executive Deferred Compensation Plan of 2005 (adjusted to relate to New Cigna common stock based on the equity award exchange ratio described in the Merger Agreement).",
+              "Also at the Effective Time, Cigna\u2019s name was changed from \u201cCigna Corporation\u201d to \u201cCigna Holding Company\u201d and New Cigna\u2019s name was changed from \u201cHalfmoon Parent, Inc.\u201d to \u201cCigna Corporation.\u201d At the Effective Time, each issued and outstanding share of Express Scripts common stock, par value $0.01 per share (other than s",
+              "New Cigna also assumed the remaining share reserves available under the Cigna LTIP and the Directors Plan (adjusted to relate to New Cigna common stock on a one-for-one basis), and assumed the remaining share reserve available under the ESI LTIP (adjusted to relate to New Cigna common stock based on the equity award ex"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "WRK",
+      "earlier": "0001636023",
+      "earlier_name": "WRKCo Inc.",
+      "new": "0001732845",
+      "last_day_of_the_earlier": "2018-11-15",
+      "from": "earlier_numbers.csv",
+      "new_name": "WestRock Co",
+      "first_filings": [
+        "2018-03-28 S-4",
+        "2018-04-24 UPLOAD",
+        "2018-06-28 S-4/A",
+        "2018-06-28 CORRESP",
+        "2018-07-11 UPLOAD",
+        "2018-07-16 S-4/A",
+        "2018-07-16 CORRESP",
+        "2018-07-19 S-4/A"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2018-11-07",
+          "accession": "0001171843-18-007722",
+          "items": "1.01,2.01,2.03,3.01,3.03,5.01,5.02,5.03,9.01",
+          "chars": 28987,
+          "said": {
+            "successor": [
+              "The Company hereby reports this succession in accordance with Rule 12g-3(f) under the Exchange Act.",
+              "This Current Report on Form 8-K establishes the Company as the successor issuer to WRKCo and KapStone pursuant to Rule 12g-3(c) under the Exchange Act.",
+              "Pursuant to 12g-3(d) under the Exchange Act, shares of Company common stock are deemed to be registered under Section 12(b) of the Exchange Act, and the Company is subject to the informational requirements of the Exchange Act, and the rules and regulations promulgated thereunder.",
+              "This Current Report on Form 8-K is being filed for the purpose of establishing the Company as the successor issuer to WRKCo and KapStone pursuant to Rule 12g-3(c) under the Securities Exchange Act of 1934, as amended (the \u201c Exchange Act \u201d), and to disclose certain events with respect to the Company in connection with t"
+            ],
+            "one_for_one": [
+              "Pursuant to the Merger Agreement, at the Effective Time (a) each issued and outstanding share of common stock, par value $0.01 per share, of WRKCo (\u201c WRKCo common stock \u201d) was converted into one share of common stock, par value $0.01 per share, of the Company (\u201c Company common stock \u201d) and (b) each issued and outstandi"
+            ],
+            "another_company_or_a_ratio": [
+              "(a) Financial Statements of Business Acquired.",
+              "(formerly known as WestRock Company) (\u201c WRKCo \u201d), KapStone Paper and Packaging Corporation (\u201c KapStone \u201d), WestRock Company (formerly known as Whiskey Holdco, Inc.) (the \u201c Company \u201d or \u201c WestRock \u201d), Whiskey Merger Sub, Inc. and Kola Merger Sub, Inc., the Company acquired all of the outstanding shares of KapStone throu",
+              "Pursuant to the Merger Agreement, at the Effective Time (a) each issued and outstanding share of common stock, par value $0.01 per share, of WRKCo (\u201c WRKCo common stock \u201d) was converted into one share of common stock, par value $0.01 per share, of the Company (\u201c Company common stock \u201d) and (b) each issued and outstandi"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "AVGO",
+      "earlier": "0001649338",
+      "earlier_name": "Broadcom Pte. Ltd.",
+      "new": "0001730168",
+      "last_day_of_the_earlier": "2018-06-13",
+      "from": "earlier_numbers.csv",
+      "new_name": "Broadcom Inc.",
+      "first_filings": [
+        "2018-02-06 S-4",
+        "2018-02-23 S-4/A",
+        "2018-03-01 CORRESP",
+        "2018-03-02 EFFECT",
+        "2018-03-09 424B3",
+        "2018-03-23 8-K",
+        "2018-03-26 8-K",
+        "2018-04-04 8-K12B"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2018-04-04",
+          "accession": "0001193125-18-107559",
+          "items": "1.01,3.02,3.03,5.01,5.02,5.03,5.07,8.01,9.01",
+          "chars": 36879,
+          "said": {
+            "successor": [
+              "Broadcom-Delaware hereby reports this succession in accordance with Rule 12g-3(f) under the Exchange Act.",
+              "Pursuant to Rule 12g-3(a) under the Exchange Act, Broadcom-Delaware is the successor issuer to Broadcom-Singapore, Broadcom-Delaware\u2019s common stock is deemed to be registered under Section 12(b) of the Exchange Act, and Broadcom-Delaware is subject to the periodic and current reporting requirements of the Exchange Act "
+            ],
+            "one_for_one": [
+              "Emerging Growth Company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Introductory Note Completion of Redomicil",
+              "(the \u201c Partnership \u201d and such agreement, as amended, the \u201c Partnership Agreement \u201d) which was executed on March 23, 2018 with the requisite consent of the limited partners party thereto, all outstanding exchangeable limited partnership units (the \u201c LP Units \u201d) of the Partnership (other than any LP Units held by Broadco"
+            ],
+            "another_company_or_a_ratio": [
+              "Anti-Takeover Effects of Provisions of the Broadcom-Delaware Certificate and Bylaws and Delaware Law Some provisions of Delaware law and the Broadcom-Delaware Certificate and Bylaws could make the following transactions difficult: acquisition of Broadcom-Delaware by means of a tender offer; acquisition of Broadcom-Dela",
+              "Delaware Anti-Takeover Statute Broadcom-Delaware is subject to Section 203 of the DGCL, which prohibits persons deemed \u201cinterested stockholders\u201d from engaging in a \u201cbusiness combination\u201d with a publicly-held Delaware corporation for three years following the date these persons become interested stockholders unless the ",
+              "Generally, an \u201cinterested stockholder\u201d is a person who, together with affiliates and associates, owns, or within three years prior to the determination of interested stockholder status did own, 15% or more of a corporation\u2019s voting stock and a \u201cbusiness combination\u201d includes a merger, asset or stock sale, or other tran"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "QDEL",
+      "earlier": "0000353569",
+      "earlier_name": "QUIDEL CORP /DE/",
+      "new": "0001906324",
+      "last_day_of_the_earlier": "2022-08-04",
+      "from": "earlier_numbers.csv",
+      "new_name": "QuidelOrtho Corp",
+      "first_filings": [
+        "2022-01-31 S-4",
+        "2022-03-01 UPLOAD",
+        "2022-03-14 S-4/A",
+        "2022-03-14 CORRESP",
+        "2022-03-30 UPLOAD",
+        "2022-04-04 S-4/A",
+        "2022-04-04 CORRESP",
+        "2022-04-08 CORRESP"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2022-05-27",
+          "accession": "0001193125-22-161806",
+          "items": "1.01,2.01,2.03,3.01,3.03,4.01,5.01,5.02,5.03,7.01,9.01",
+          "chars": 36441,
+          "said": {
+            "successor": [
+              "The Registrant\u2019s common stock is deemed to be registered under Section 12(b) of the Exchange Act by virtue of Rule 12g-3(a).",
+              "As a result of the Combinations, the Company became the successor issuer to Quidel pursuant to Rule 12g-3(a) under the Exchange Act.",
+              "This Current Report on Form 8-K (this \u201cForm 8-K\u201d) is being filed for the purpose of establishing the Company as the successor issuer pursuant to Rule 12g-3(a) and to disclose certain related matters.",
+              "Pursuant to Rule 12g-3(a), shares of QuidelOrtho common stock, par value $0.001 per share (each, a \u201cQuidelOrtho Share\u201d), as successor issuer, are deemed registered under Section 12(b) of the Exchange Act.",
+              "8-K12B UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): May 27, 2022 QUIDELORTHO CORPORATION (Exact name of Registrant as specified in its Charter) Dela"
+            ],
+            "one_for_one": [
+              "Merger Sub, was converted into the right to receive one QuidelOrtho Share.",
+              "Upon consummation of the Quidel Merger, each Quidel Share issued and outstanding immediately prior to the Quidel Effective Time automatically converted into the right to receive one QuidelOrtho Share."
+            ],
+            "another_company_or_a_ratio": [
+              "(a) Financial Statements of Business Acquired.",
+              "The Business Combination Agreement has been included to provide investors with information regarding its terms.",
+              "Upon consummation of the Ortho Scheme, each Ortho Share issued and outstanding immediately prior to the Ortho Effective Time was acquired by the Company in exchange for 0.1055 QuidelOrtho Shares and $7.14 in cash.",
+              "The Ortho retention bonuses were put in place to retain key talent during the period between the signing of the Business Combination Agreement and the consummation of the Combinations and the 12-month period following the consummation of the Combinations.",
+              "Exhibit Number Description of Exhibit 2.1* Business Combination Agreement, dated as of December 22, 2021, by and among Quidel Corporation, Ortho Clinical Diagnostics Holdings plc, Coronado Topco, Inc., Orca Holdco, Inc., Laguna Merger Sub, Inc. and Orca Holdco 2, Inc.",
+              "Moreover, information concerning the subject matter of representations and warranties may change after the date of the Business Combination Agreement, which subsequent information may or may not be fully reflected in the Company\u2019s, Quidel\u2019s or Ortho\u2019s respective public disclosures.",
+              "There are no arrangements or understandings between any director and any other person pursuant to which the director was selected as a director, other than the provisions of the Business Combination Agreement, the Principal Stockholders Agreement, or as described in the Registration Statement.",
+              "Pursuant to the Ortho Scheme, each Ortho Share that was outstanding as of immediately prior to the Ortho Effective Time, other than Ortho Shares held by Ortho in treasury, was acquired by a nominee on behalf of and for the benefit of the Company in exchange for 0.1055 QuidelOrtho Shares and $7.14 in cash.",
+              "Emerging growth company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Explanatory Note On May 27, 2022 (the \u201cCl",
+              "Merger Sub\u201d), and Orca Holdco 2, Inc., Quidel and Ortho consummated a business combination (the \u201cCombinations\u201d) by way of (i) a scheme of arrangement undertaken by Ortho under Part 26 of the UK Companies Act 2006 (the \u201cOrtho Scheme\u201d), pursuant to which each issued and outstanding share of Ortho (the \u201cOrtho Shares\u201d) was",
+              "The Company used the proceeds of the Term Loan along with its cash on hand, to (i) pay the cash consideration portion for the Company\u2019s acquisition of the outstanding shares of Ortho, (ii) repay substantially all of Ortho\u2019s outstanding indebtedness, including (a) Ortho\u2019s previous credit agreement, which was terminated ",
+              "On May 27, 2022, pursuant to the Business Combination Agreement, (i) Ortho and the Company effected the Ortho Scheme, pursuant to which a nominee of the Company acquired each issued and outstanding Ortho Share and Ortho became a wholly owned subsidiary of the Company, and following the filing of the Ortho Scheme Order ",
+              "The joint definitive proxy statement/prospectus of Quidel and Ortho, dated April 11, 2022, that forms a part of the Registration Statement contains additional information about the Combinations and the other transactions contemplated by the Business Combination Agreement, including a description of the treatment of equ",
+              "The foregoing description of the Business Combination Agreement and the Combinations does not purport to be complete and is qualified in its entirety by reference to the full text of the Business Combination Agreement filed as Exhibit 2.1 to the Registration Statement, which is incorporated into this Item 2.01 by refer",
+              "The representations, warranties and covenants contained in the Business Combination Agreement were made only for purposes of the Business Combination Agreement and as of specific dates, were solely for the benefit of the respective parties to the Business Combination Agreement, may be subject to limitations agreed upon",
+              "Appointment of Directors of the Company and Resignation of Sole Director Pursuant to the Business Combination Agreement, Quidel was entitled to designate eight directors of the Company prior to the closing of the Combinations, and Ortho was entitled to designate four directors of the Company prior to the closing of the",
+              "Pursuant to the Business Combination Agreement, employees of Quidel and its subsidiaries at the Quidel Effective Time who continue to remain employed with Quidel or its subsidiaries (the \u201cQuidel Continuing Employees\u201d), and employees of Ortho and its subsidiaries at the Ortho Effective Time who continue to remain employ"
+            ]
+          }
+        },
+        {
+          "form": "8-K12B/A",
+          "filed": "2022-08-10",
+          "accession": "0001906324-22-000015",
+          "items": "2.01,9.01",
+          "chars": 6583,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "(a) Financial Statements of Business Acquired.",
+              "Emerging growth company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Explanatory Note This Amendment No. 1 on ",
+              "This Amendment No. 1 amends the Original 8-K to provide the audited financial statements of Ortho (as the acquired business) and the Company\u2019s unaudited pro forma financial information in accordance with the requirements of Article 11 of Regulation S-X under the Securities Act of 1933, as amended, which were omitted fr"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "DOW",
+      "earlier": "0000029915",
+      "earlier_name": "DOW CHEMICAL CO /DE/",
+      "new": "0001751788",
+      "last_day_of_the_earlier": "2019-05-02",
+      "from": "earlier_numbers.csv",
+      "new_name": "DOW INC.",
+      "first_filings": [
+        "2018-09-07 10-12B",
+        "2018-10-05 UPLOAD",
+        "2018-10-19 CORRESP",
+        "2018-10-19 10-12B/A",
+        "2018-11-06 UPLOAD",
+        "2018-11-19 CORRESP",
+        "2018-11-19 10-12B/A",
+        "2019-02-12 10-12B/A"
+      ],
+      "read_because": "it filed no notice of succession: its first current reports",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2019-03-13",
+          "accession": "0001193125-19-073423",
+          "items": "5.04,9.01",
+          "chars": 5145,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "The notice stated that the DowDuPont Stock Fund, DowDuPont ESOP Stock Fund, DowDuPont (ESOP Heritage Dow) Stock Fund, and DowDuPont (ESOP Heritage UCC) Stock Fund (collectively, the \u201cDowDuPont Stock Funds\u201d) in the Plan will be entering a blackout period due to the pending spin-off (the \u201cSpin\u201d) of Dow from DowDuPont, wh"
+            ]
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2019-03-18",
+          "accession": "0001193125-19-077434",
+          "items": "7.01,9.01",
+          "chars": 3157,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": []
+          }
+        },
+        {
+          "form": "8-K",
+          "filed": "2019-04-01",
+          "accession": "0001193125-19-094612",
+          "items": "8.01,9.01",
+          "chars": 3474,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "Dow is voluntarily providing the Information Statement for purposes of incorporating by reference the Information Statement into a Registration Statement on Form S-3 that Dow intends to file today relating to the registration of up to 42,000,000 shares of Dow common stock that may be acquired pursuant to awards under t"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "RCM",
+      "earlier": "0001472595",
+      "earlier_name": "R1 RCM Holdco Inc.",
+      "new": "0001910851",
+      "last_day_of_the_earlier": "2022-08-02",
+      "from": "earlier_numbers.csv",
+      "new_name": "R1 RCM Inc. /DE",
+      "first_filings": [
+        "2022-02-11 DRS",
+        "2022-02-17 UPLOAD",
+        "2022-04-07 S-4",
+        "2022-04-19 S-4/A",
+        "2022-04-20 CORRESP",
+        "2022-04-22 424B3",
+        "2022-04-22 EFFECT",
+        "2022-06-21 3"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2022-06-21",
+          "accession": "0001193125-22-177741",
+          "items": "1.01,1.02,2.01,2.03,3.01,3.02,3.03,5.01,5.02,5.03,7.01,9.01",
+          "chars": 57652,
+          "said": {
+            "successor": [
+              "The Company hereby reports this succession in accordance with Rule 12g-3(f) under the Exchange Act.",
+              "This Current Report on Form 8-K establishes the Company as the successor issuer to Old R1 RCM pursuant to Rule 12g-3(a) under the Exchange Act.",
+              "The information set forth in Item 8.01 under the heading \u201cSuccessor Issuer,\u201d describing the succession of the Company to Exchange Act Section 12(b) and reporting obligations of Old R1 RCM, is incorporated herein by reference.",
+              "Pursuant to 12g-3(d) under the Exchange Act, shares of Company Common Stock are deemed to be registered under Section 12(b) of the Exchange Act, and the Company is subject to the informational requirements of the Exchange Act, and the rules and regulations promulgated thereunder.",
+              "This Current Report on Form 8-K is being filed for the purpose of establishing the Company as the successor issuer to Old R1 RCM pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d), and to disclose certain events with respect to the Company in connection with the consumm",
+              "Old R1 RCM intends to file a certificate on Form 15 requesting that the shares of Old R1 RCM Common Stock be deregistered under the Exchange Act, and that Old R1 RCM\u2019s reporting obligations under Section 15(d) of the Exchange Act be suspended (except to the extent of the succession of the Company to the Exchange Act Se"
+            ],
+            "one_for_one": [
+              "Pursuant to the Transaction Agreement, each issued and outstanding share of Old R1 RCM Common Stock as of immediately prior to the Holding Company Reorganization was converted into one share of Company Common Stock."
+            ],
+            "another_company_or_a_ratio": [
+              "(a) Financial statements of the business acquired In reliance on General Instruction B.3 to Form 8-K, the financial statements of the business acquired have been omitted because the Company previously reported substantially the same information in the Registration Statement."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "LLL",
+      "earlier": "0001056239",
+      "earlier_name": "L 3 COMMUNICATIONS HOLDINGS INC",
+      "new": "0001039101",
+      "last_day_of_the_earlier": "2017-02-22",
+      "from": "earlier_numbers.csv",
+      "new_name": "L3 TECHNOLOGIES, INC.",
+      "first_filings": [
+        "1997-07-21 S-4",
+        "1997-09-12 S-4/A",
+        "1997-09-23 S-4/A",
+        "1997-11-14 10-Q",
+        "1998-01-09 8-K",
+        "1998-01-20 424B3",
+        "1998-02-20 8-K",
+        "1998-02-27 S-1"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2017-01-03",
+          "accession": "0001567619-17-000002",
+          "items": "3.03,5.01,5.03,8.01,9.01",
+          "chars": 7702,
+          "said": {
+            "successor": [
+              "The Successor Registrant\u2019s common stock is deemed to be registered under Section 12(b) of the Exchange Act pursuant to Rule 12g-3(a) thereunder.",
+              "The Merger had been approved by the Board of Directors of the Predecessor Registrant and the Board of Directors of the Successor Registrant on February 9, 2016.",
+              "(Exact name of registrant as specified in its charter) DELAWARE 3 33-46983 13-3937436 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 600 THIRD AVENUE NEW YORK, NEW YORK 10016 (Address of principal executive offices) (Zip code) (Registrant\u2019s telephone number, in",
+              "Each restricted stock unit, performance unit, deferred stock unit, stock appreciation right, put, call or any other right with respect to shares of the Predecessor Registrant\u2019s common stock outstanding immediately prior to the Effective Time was converted into one restricted stock unit, performance unit, deferred stock",
+              "As a result of the Merger and by operation of Rule 12g-3(a) promulgated under the Exchange Act, the Company is the successor registrant to the Predecessor Registrant and succeeds to the attributes of the Predecessor Registrant as the registrant with respect to the Company\u2019s common stock, and the common stock of the Com"
+            ],
+            "one_for_one": [
+              "At the Effective Time, by virtue of the Merger and without any action on the part of the holder of any of the Predecessor Registrant\u2019s common stock, each share of the Predecessor Registrant\u2019s common stock issued and outstanding immediately prior to the Effective Time was converted into one share of common stock, par va",
+              "Each restricted stock unit, performance unit, deferred stock unit, stock appreciation right, put, call or any other right with respect to shares of the Predecessor Registrant\u2019s common stock outstanding immediately prior to the Effective Time was converted into one restricted stock unit, performance unit, deferred stock"
+            ],
+            "another_company_or_a_ratio": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "VNOM",
+      "earlier": "0001602065",
+      "earlier_name": "VNOM Sub, Inc.",
+      "new": "0002074176",
+      "last_day_of_the_earlier": "2025-11-04",
+      "from": "earlier_numbers.csv",
+      "new_name": "Viper Energy, Inc.",
+      "first_filings": [
+        "2025-06-30 S-4",
+        "2025-07-09 S-3ASR",
+        "2025-07-09 424B5",
+        "2025-07-09 FWP",
+        "2025-07-11 424B2",
+        "2025-07-15 UPLOAD",
+        "2025-07-16 S-4/A",
+        "2025-07-17 CORRESP"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2025-08-19",
+          "accession": "0001193125-25-183036",
+          "items": "1.01,2.01,2.03,3.02,3.03,5.02,5.03,7.01,8.01,9.01",
+          "chars": 38192,
+          "said": {
+            "successor": [
+              "New Viper hereby reports this succession in accordance with Rule 12g-3(f) under the Exchange Act.",
+              "This Current Report on Form 8-K (this \u201cCurrent Report\u201d) establishes New Viper as the successor issuer to Former Viper pursuant to Rule 12g-3(c) under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d).",
+              "Pursuant to Rule 12g-3(d) under the Exchange Act, shares of New Viper Class A Common Stock are deemed to be registered under Section 12(b) of the Exchange Act, and New Viper is subject to the informational requirements of the Exchange Act, and the rules and regulations promulgated thereunder."
+            ],
+            "one_for_one": [
+              "As a result of the Mergers, among other things: \u2022 at the effective time of the Sitio Pubco Merger (the \u201cSitio Pubco Merger Effective Time\u201d, which was 12:01 a.m., Eastern Time, on August 19, 2025), (A) each share of Sitio\u2019s Class A common stock, par value $0.0001 per share (\u201cSitio Class A Common Stock\u201d), issued and outs"
+            ],
+            "another_company_or_a_ratio": [
+              "The Merger Agreement provides for, among other things, the acquisition of Sitio by Former Viper in an all-equity transaction through: (i) the merger of Sitio Merger Sub with and into Sitio, with Sitio continuing as the surviving corporation and a wholly owned subsidiary of New Viper (the \u201cSitio Pubco Merger\u201d), (ii) the",
+              "As a result of the Mergers, among other things: \u2022 at the effective time of the Sitio Pubco Merger (the \u201cSitio Pubco Merger Effective Time\u201d, which was 12:01 a.m., Eastern Time, on August 19, 2025), (A) each share of Sitio\u2019s Class A common stock, par value $0.0001 per share (\u201cSitio Class A Common Stock\u201d), issued and outs",
+              "Item 9.01 Financial Statements and Exhibits (a) Financial Statements of Business Acquired To be filed by amendment not later than 71 days after the latest date this Current Report is required to be filed with the SEC. 9 (b) Pro Forma Financial Information To be filed by amendment not later than 71 days after the latest"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "AZPN",
+      "earlier": "0000929940",
+      "earlier_name": "ASPENTECH Corp",
+      "new": "0001897982",
+      "last_day_of_the_earlier": "2022-05-15",
+      "from": "earlier_numbers.csv",
+      "new_name": "Aspen Technology, Inc.",
+      "first_filings": [
+        "2022-01-11 S-4",
+        "2022-02-09 UPLOAD",
+        "2022-02-09 SEC STAFF LETTER",
+        "2022-02-22 S-4/A",
+        "2022-02-22 CORRESP",
+        "2022-03-10 UPLOAD",
+        "2022-03-18 S-4/A",
+        "2022-03-18 CORRESP"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2022-05-17",
+          "accession": "0001140361-22-019477",
+          "items": "1.01,2.01,2.03,3.01,3.02,3.03,5.02,8.01,9.01",
+          "chars": 27560,
+          "said": {
+            "successor": [
+              "New AspenTech hereby reports this succession in accordance with Rule 12g-3(f) under the Exchange Act.",
+              "This Current Report on Form 8-K (this \u201c Current Report \u201d) establishes New Aspen as the successor issuer to Former AspenTech pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934, as amended (the \u201c Exchange Act \u201d).",
+              "Pursuant to Rule 12g-3(a) under the Exchange Act, shares of New AspenTech common stock are deemed to be registered under Section 12(b) of the Exchange Act, and New AspenTech is subject to the informational requirements of the Exchange Act, and the rules and regulations promulgated thereunder."
+            ],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "Item 9.01 Financial Statements and Exhibits (a) Financial Statements of Business Acquired.",
+              "In connection with the Borrower Assignment and Accession Agreement certain subsidiaries acquired in connection with the Transactions also were joined as guarantors and loan parties under the Credit Agreement.",
+              "As a result of the Merger, each issued and outstanding share of Former AspenTech common stock as of immediately prior to the effective time of the Merger (other than Excluded Shares (as defined in the Transaction Agreement), which were cancelled without consideration, and Dissenting Shares (as defined in the Transactio"
+            ]
+          }
+        },
+        {
+          "form": "8-K12B/A",
+          "filed": "2022-05-27",
+          "accession": "0001140361-22-021054",
+          "items": "9.01",
+          "chars": 5281,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "(a) Financial Statements of Business Acquired."
+            ]
+          }
+        },
+        {
+          "form": "8-K12B/A",
+          "filed": "2022-06-02",
+          "accession": "0001140361-22-021640",
+          "items": "9.01",
+          "chars": 5227,
+          "said": {
+            "successor": [],
+            "one_for_one": [],
+            "another_company_or_a_ratio": [
+              "(a) Financial Statements of Business Acquired."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "BG",
+      "earlier": "0001144519",
+      "earlier_name": "BUNGELTD",
+      "new": "0001996862",
+      "last_day_of_the_earlier": "2024-02-21",
+      "from": "earlier_numbers.csv",
+      "new_name": "Bunge Global SA",
+      "first_filings": [
+        "2023-11-01 8-K12G3",
+        "2023-11-01 S-8 POS",
+        "2023-11-01 S-8 POS",
+        "2023-11-01 S-8 POS",
+        "2023-11-01 S-8 POS",
+        "2023-11-01 S-8 POS",
+        "2023-11-01 S-8 POS",
+        "2023-11-01 S-8 POS"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12G3",
+          "filed": "2023-11-01",
+          "accession": "0001104659-23-113123",
+          "items": "1.01,2.01,2.03,3.02,3.03,5.02,5.03,7.01,9.01",
+          "chars": 58603,
+          "said": {
+            "successor": [
+              "Pursuant to Rule 12g-3(a) under the Exchange Act, Bunge Global is the successor issuer to Bunge Bermuda, the Registered Shares are deemed to be registered under Section 12(b) of the Exchange Act, and Bunge Global is subject to the periodic and current reporting requirements of the Exchange Act and the rules and regulat"
+            ],
+            "one_for_one": [
+              "Issued Share Capital : In connection with the Redomestication, Bunge Global issued one Common Share, in exchange for, on a one-for-one basis, each issued and outstanding Bunge Bermuda common share."
+            ],
+            "another_company_or_a_ratio": [
+              "We expect to declare any distribution of dividends and other capital distributions in U.S. dollars.",
+              "Under Swiss law, there is generally no prohibition of business combinations with interested shareholders.",
+              "Swiss companies may be acquired by an acquirer through the direct acquisition of the share capital of the Swiss company.",
+              "Appraisal Rights Business combinations and other transactions that are binding on all shareholders are governed by the Merger Act.",
+              "Bunge Global\u2019s board of directors may propose to shareholders that a distribution of dividend be paid but cannot itself authorize the dividend.",
+              "Approximately 65.6 million shares are reserved for issuance as consideration in connection with the anticipated completion of business combination agreement with Viterra Limited (\"Viterra Acquisition\").",
+              "Reduction of Share Capital Capital distributions may also take the form of a distribution of cash or property that is based upon a reduction of Bunge Global\u2019s share capital recorded in the commercial register.",
+              "Swiss companies generally must maintain a separate company, stand-alone \u201cstatutory\u201d balance sheet for the purpose of, among other things, determining the amounts available for the return of capital to shareholders, including by way of a distribution of dividends.",
+              "In these limited circumstances, minority shareholders of the company being acquired may be compensated in a form other than through shares of the acquiring company (for instance, through cash or securities of a parent company of the acquiring company or of another company).",
+              "Bunge Global\u2019s articles of association provide for this delegation with respect to Bunge Global\u2019s capital band and conditional share capital in the circumstances described below under \u201c\u2014Capital Band\u201d and \u201c\u2014Conditional Share Capital.\u201d Capital Band : Bunge Global\u2019s board of directors is authorized to withdraw or limit th",
+              "The same supermajority voting requirements apply to resolutions in relation to transactions among corporations based on the Merger Act, including a merger, demerger or conversion of a corporation (other than a cash-out or certain squeeze-out mergers, in which minority shareholders of the company being acquired may be c",
+              "For business combinations effected in the form of a statutory merger or demerger and subject to Swiss law, the Merger Act provides that if the equity rights have not been adequately preserved or compensation payments in the transaction are unreasonable, a shareholder may request the competent court to determine a reaso",
+              "Any person who acquires the Common Shares may submit a request to Bunge Global to be entered into the share register as a shareholder with voting rights, provided such persons expressly declare that they have acquired the Common Shares in their own name and for their own account, that there is no agreement on the redem"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "SWX",
+      "earlier": "0000092416",
+      "earlier_name": "SOUTHWEST GAS CORP",
+      "new": "0001692115",
+      "last_day_of_the_earlier": "2017-05-08",
+      "from": "earlier_numbers.csv",
+      "new_name": "Southwest Gas Holdings, Inc.",
+      "first_filings": [
+        "2017-01-03 8-K12B",
+        "2017-01-04 POSASR",
+        "2017-01-04 S-8 POS",
+        "2017-01-04 S-8 POS",
+        "2017-01-04 S-8 POS",
+        "2017-01-04 S-8 POS",
+        "2017-01-04 S-8 POS",
+        "2017-01-04 S-8 POS"
+      ],
+      "read_because": "its notices of succession",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2017-01-03",
+          "accession": "0001193125-17-000274",
+          "items": "1.01,3.03,5.02,5.03,8.01,9.01",
+          "chars": 16370,
+          "said": {
+            "successor": [
+              "Pursuant to Rule 12g-3(a) under the Exchange Act, as SWG Holdings is a successor issuer, its shares of common stock, par value $1.00 per share (\u201c SWG Holdings Common Stock \u201d), are deemed registered under Section 12(b) of the Exchange Act.",
+              "This Current Report on Form 8-K is being filed for the purpose of establishing SWG Holdings as the successor issuer pursuant to Rule 414 under the Securities Act of 1933, as amended (the \u201c Securities Act \u201d), and pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934, as amended (the \u201c Exchange Act \u201d), and ",
+              "Following the consummation of the Merger, shares of SWG Holdings Common Stock are expected to continue to trade on the New York Stock Exchange on an uninterrupted basis under the symbol \u201cSWX\u201d and with the same CUSIP number (#844895102). 2 As a result of the Merger, SWG Holdings became the successor issuer to Old SWG pu"
+            ],
+            "one_for_one": [
+              "After the Merger, stock certificates that previously represented shares of Old SWG Common Stock now represent the same number of shares of SWG Holdings Common Stock.",
+              "In addition, the same number of shares of SWG Holdings Common Stock has been reserved for purposes of the Assumed Plans and is equal to the number of shares of Old SWG Common Stock reserved as of the Merger."
+            ],
+            "another_company_or_a_ratio": []
+          }
+        },
+        {
+          "form": "8-K12B",
+          "filed": "2019-09-20",
+          "accession": "0001193125-19-250669",
+          "items": "1.01,3.03,9.01",
+          "chars": 8318,
+          "said": {
+            "successor": [
+              "Pursuant to Section 12g-3(a) under the Exchange Act, as the Company is a successor issuer, its shares of common stock, par value $1.00 per share, are deemed registered under Section 12(b) of the Exchange Act.",
+              "This Current Report on Form 8-K is being filed for the purpose of establishing the Company as the successor issuer pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d), and to disclose certain related matters."
+            ],
+            "one_for_one": [
+              "Former shareholders of Southwest Gas California now own the same number of shares in the Company that they owned in Southwest Gas California immediately prior to the reincorporation."
+            ],
+            "another_company_or_a_ratio": []
+          }
+        }
+      ]
+    }
+  ]
+}

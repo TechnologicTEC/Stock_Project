@@ -1,0 +1,171 @@
+{
+  "run": {
+    "repo_commit": "00f73d9b58e4433c3aad59d3767ff14c755cbd16",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring and research/registry/phase-1.yaml (P1-G9), both committed before the run",
+  "what_this_is": "a check of the tool on noise features and real returns; no signal is tested",
+  "seed": 26121109,
+  "p1c4_passed": true,
+  "months": {
+    "first": "2016-01",
+    "last": "2024-05",
+    "n": 101
+  },
+  "table": {
+    "months": 101,
+    "rows": 50953,
+    "dropped": {},
+    "months_by_split": {
+      "discovery": 70,
+      "validation": 31
+    },
+    "rows_with_both_controls": 49045
+  },
+  "accepted": {
+    "sticky": [
+      12,
+      29
+    ],
+    "plain_at_most": 29
+  },
+  "rows_with_a_pass_mark": [
+    "discovery",
+    "validation",
+    "incremental"
+  ],
+  "rows": {
+    "every month": {
+      "dates": 101,
+      "students_bar": 1.9839715185235518,
+      "noise_bar": 2.2054224657572474,
+      "noise_bar_interval": [
+        2.1500318880022977,
+        2.2623285486288824
+      ],
+      "noise_features": 4000,
+      "noise_features_with_a_t": 4000,
+      "share_of_the_noise_beyond_the_students_bar": 0.07675,
+      "fresh": {
+        "plain": {
+          "features": 400,
+          "with_a_t": 400,
+          "clear_both": 15,
+          "clear_the_students_bar_alone": 25,
+          "clear_the_noise_bar_alone": 15
+        },
+        "sticky": {
+          "features": 400,
+          "with_a_t": 400,
+          "clear_both": 17,
+          "clear_the_students_bar_alone": 29,
+          "clear_the_noise_bar_alone": 17
+        }
+      }
+    },
+    "discovery": {
+      "dates": 70,
+      "students_bar": 1.9949454151072377,
+      "noise_bar": 2.234912849752739,
+      "noise_bar_interval": [
+        2.1837737765117167,
+        2.2977127166786846
+      ],
+      "noise_features": 4000,
+      "noise_features_with_a_t": 4000,
+      "share_of_the_noise_beyond_the_students_bar": 0.07725,
+      "fresh": {
+        "plain": {
+          "features": 400,
+          "with_a_t": 400,
+          "clear_both": 13,
+          "clear_the_students_bar_alone": 25,
+          "clear_the_noise_bar_alone": 13
+        },
+        "sticky": {
+          "features": 400,
+          "with_a_t": 400,
+          "clear_both": 26,
+          "clear_the_students_bar_alone": 34,
+          "clear_the_noise_bar_alone": 26
+        }
+      },
+      "inside": {
+        "sticky": true,
+        "plain": true
+      }
+    },
+    "validation": {
+      "dates": 31,
+      "students_bar": 2.0422724563012378,
+      "noise_bar": 2.191137637444627,
+      "noise_bar_interval": [
+        2.1342853161955047,
+        2.2429164465111953
+      ],
+      "noise_features": 4000,
+      "noise_features_with_a_t": 4000,
+      "share_of_the_noise_beyond_the_students_bar": 0.068,
+      "fresh": {
+        "plain": {
+          "features": 400,
+          "with_a_t": 400,
+          "clear_both": 14,
+          "clear_the_students_bar_alone": 23,
+          "clear_the_noise_bar_alone": 14
+        },
+        "sticky": {
+          "features": 400,
+          "with_a_t": 400,
+          "clear_both": 15,
+          "clear_the_students_bar_alone": 21,
+          "clear_the_noise_bar_alone": 15
+        }
+      },
+      "inside": {
+        "sticky": true,
+        "plain": true
+      }
+    },
+    "incremental": {
+      "dates": 100,
+      "students_bar": 1.9842169515864172,
+      "noise_bar": 2.2204140723936194,
+      "noise_bar_interval": [
+        2.1528631957986772,
+        2.2837072318435814
+      ],
+      "noise_features": 4000,
+      "noise_features_with_a_t": 4000,
+      "share_of_the_noise_beyond_the_students_bar": 0.0795,
+      "fresh": {
+        "plain": {
+          "features": 400,
+          "with_a_t": 400,
+          "clear_both": 11,
+          "clear_the_students_bar_alone": 22,
+          "clear_the_noise_bar_alone": 11
+        },
+        "sticky": {
+          "features": 400,
+          "with_a_t": 400,
+          "clear_both": 21,
+          "clear_the_students_bar_alone": 31,
+          "clear_the_noise_bar_alone": 21
+        }
+      },
+      "inside": {
+        "sticky": true,
+        "plain": true
+      }
+    }
+  },
+  "minutes": 1.4,
+  "passes": true
+}

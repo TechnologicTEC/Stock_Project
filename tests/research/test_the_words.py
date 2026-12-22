@@ -1,0 +1,108 @@
+"""
+The words a workstream follows, held to the lab and to each other (Tane, 20
+Dec 2026, his ruling 4 on report 01c, and his word of 22 Dec 2026). Each test
+names the finding of report 01c whose fix it holds. The skill's own words are
+held by test_evaluate_factor_skill.py.
+"""
+from __future__ import annotations
+
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[2]
+
+
+def _words(relative: str) -> str:
+    """A document's text on one line: a sentence may run over a line's end."""
+    return " ".join((REPO / relative).read_text(encoding="utf-8").split())
+
+
+RULES, LIMITS = "research/RULES.md", "research/data/LIMITS.md"
+PROGRAM, SKILL = "research/PROGRAM.md", ".claude/skills/evaluate-factor/SKILL.md"
+
+
+def test_the_rules_write_the_scratch_start_with_the_labs_own_file():
+    """5.3 and 4.13: with no path, `use_scratch` opens the working copy's own file and not the lab's."""
+    from research.lab import paths
+    from research.lab0 import guard
+
+    text = _words(RULES)
+    assert "guard.use_scratch(paths.scratch_db())" in text and "guard.use_scratch()" not in text
+    assert callable(paths.scratch_db) and callable(guard.use_scratch)
+
+
+def test_the_rules_say_how_a_workstreams_script_is_run():
+    """5.1: run by its path, a workstream's script cannot import the lab."""
+    assert "python -m research.workstreams.ws_XX.<script>" in _words(RULES)
+
+
+def test_the_rules_say_the_clock_rule_holds_by_hand_in_a_workstreams_own_records():
+    """4.16, his ruling 4c of 22 Dec. The test of the clock reads the lead's files alone."""
+    from research.lab import clock_check
+
+    assert not any("workstreams" in name for name in clock_check.FILES)
+    assert "In a workstream's own `HANDOFF.md` and `LOG.md` the rule holds by hand" in _words(RULES)
+
+
+def test_the_rules_say_a_workstream_does_not_pull_and_where_its_notes_go():
+    """4.1 and 4.2."""
+    text = _words(RULES)
+
+    assert "A workstream does not pull data: it writes a request in research/requests/ and the lead pulls" in text
+    assert "A literature note goes in the workstream's own folder" in text
+
+
+def test_the_rules_give_the_hooks_two_lines():
+    """His second word of 22 Dec: "five minutes with one session working and seven with two. A session runs nothing of its
+    own beside a commit." (That morning's was four and six.)"""
+    text = _words(RULES)
+
+    assert "five minutes with one session working and seven with two" in text and "four minutes with one session" not in text
+    assert "A session runs nothing of its own beside a commit" in text
+
+
+def _part(heading: str, until: str) -> str:
+    """The part of PROGRAM.md from one heading's line to another's, on one line."""
+    text = "\n" + (REPO / PROGRAM).read_text(encoding="utf-8")
+    return " ".join(text.split(f"\n{heading}", 1)[1].split(f"\n{until}", 1)[0].split())
+
+
+def test_the_materiality_rule_has_one_wording_and_a_place_for_known_limits():
+    """4.21: "no member month in the test window", in the rules, Section 6.5 and the skill; known limits under "Data"."""
+    for document in (RULES, PROGRAM, SKILL):
+        assert "no member month in the test window" in _words(document), document
+        assert "no member month," not in _words(document), document
+    assert "known limits" in _part("## Data", "## Ideas not tested")
+
+
+def test_section_6_says_what_the_lab_does_now():
+    """4.7, 4.8, 4.10 and 4.18, and his words of 22 Dec: the text he approved that day, held to the code."""
+    from research.lab import registry, stats
+
+    text = _part("## 6. ", "## 7. ")
+    assert "another universe than the two indexes) is an entry of its own; one entry covers both indexes" in text
+    assert "lag or universe) is an entry" not in text and "once that ruling is built" not in _words(PROGRAM)
+    assert "the registry's check does not require these, and the red team reads them" in text
+    assert "a fixed list, `phase-1.yaml` to `phase-4.yaml` and `ws-00.yaml`" in text and "ws-00-archive.yaml" in text
+    assert registry.LEADS_FILES == ("phase-1.yaml", "phase-2.yaml", "phase-3.yaml", "phase-4.yaml", "ws-00.yaml")
+    assert "A run counts from its record" in text and "`clears_<date>` line in one of those four files" in text
+    assert "On a stamp the session stops: the second index is not run until Delta rules." in text
+    assert f"when no month has at least {stats.MIN_NAMES} names with a value and at least two different values among them" in text
+    assert "A headline with no t has a p of 1 and is never left out" in text
+
+
+def test_a_workstream_is_told_to_request_data_and_never_to_pull_it():
+    """4.1, 4.2, 5.9, 5.10 and 4.20: Section 9 and prompt 11.2 say it as the rules do."""
+    section, prompt = _part("## 9. ", "## 9A. "), _part("### 11.2 ", "### 11.3 ")
+
+    assert "A workstream does not pull data: it writes a request in `research/requests/` and the lead pulls" in section
+    assert "A request is one file" in section and "`literature/`" in section
+    assert "you do not pull data" in prompt and "client layer" not in prompt and "research/workstreams/ws_XX/literature/" in prompt
+    assert ".claude/skills/evaluate-factor/SKILL.md" in prompt and "The lists start in January 2021" in prompt
+    assert (REPO / SKILL).is_file()
+
+
+def test_the_limits_file_says_the_rules_set_the_limits():
+    """4.14: its own figures are the providers' and Phase 0's."""
+    top = _words(LIMITS)[:900]
+
+    assert "`research/RULES.md` sets the limits" in top and "at most 100 calls a minute" in top

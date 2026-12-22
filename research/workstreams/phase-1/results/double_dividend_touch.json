@@ -1,0 +1,2406 @@
+{
+  "run": {
+    "repo_commit": "6e53f3b47b998c023d01ffd15bf549c7ca7653df",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "a count from days alone; no return is read; nothing is fixed",
+  "symbol_days": {
+    "every row": 25,
+    "too small to tell": 19
+  },
+  "holds_that_contain_a_day_carried_for_every_row": {
+    "sp500": {
+      "21": {
+        "before_1_september_2021": 10,
+        "from_1_september_2021": 5
+      },
+      "63": {
+        "before_1_september_2021": 32,
+        "from_1_september_2021": 13
+      },
+      "126": {
+        "before_1_september_2021": 65,
+        "from_1_september_2021": 23
+      },
+      "252": {
+        "before_1_september_2021": 139,
+        "from_1_september_2021": 41
+      }
+    },
+    "sp400": {
+      "21": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 1
+      },
+      "63": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 3
+      },
+      "126": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 6
+      },
+      "252": {
+        "before_1_september_2021": 0,
+        "from_1_september_2021": 8
+      }
+    }
+  },
+  "holds_that_contain_a_day_too_small_to_tell": {
+    "sp500": {
+      "21": {
+        "before_1_september_2021": 7,
+        "from_1_september_2021": 2
+      },
+      "63": {
+        "before_1_september_2021": 24,
+        "from_1_september_2021": 6
+      },
+      "126": {
+        "before_1_september_2021": 56,
+        "from_1_september_2021": 11
+      },
+      "252": {
+        "before_1_september_2021": 142,
+        "from_1_september_2021": 17
+      }
+    },
+    "sp400": {
+      "21": {
+        "before_1_september_2021": 5,
+        "from_1_september_2021": 3
+      },
+      "63": {
+        "before_1_september_2021": 15,
+        "from_1_september_2021": 6
+      },
+      "126": {
+        "before_1_september_2021": 25,
+        "from_1_september_2021": 8
+      },
+      "252": {
+        "before_1_september_2021": 30,
+        "from_1_september_2021": 8
+      }
+    }
+  },
+  "each": [
+    {
+      "symbol": "AIV",
+      "key": "AIV",
+      "ex_day": "2020-02-13",
+      "rate": 0.41,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.0076378539493294,
+      "by_pct": 0.7637853949329365,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2020-02-03"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "AIV",
+      "key": "AIV",
+      "ex_day": "2020-05-14",
+      "rate": 0.41,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.0121051077649836,
+      "by_pct": 1.2105107764983636,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2020-05-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "AIV",
+      "key": "AIV",
+      "ex_day": "2020-08-13",
+      "rate": 0.41,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.0110691144708421,
+      "by_pct": 1.1069114470842134,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2020-08-03"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "AIV",
+      "key": "AIV",
+      "ex_day": "2020-11-03",
+      "rate": 8.2,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.342809364548495,
+      "by_pct": 34.28093645484951,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2020-11-02"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "APA",
+      "key": "APA",
+      "ex_day": "2021-01-21",
+      "rate": 0.025,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.001433075379765,
+      "by_pct": 0.1433075379764892,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2021-01-04"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "APA",
+      "key": "APA",
+      "ex_day": "2021-04-21",
+      "rate": 0.025,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.0014727540500736,
+      "by_pct": 0.14727540500736325,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2021-04-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "BG",
+      "key": "BG",
+      "ex_day": "2023-02-15",
+      "rate": 0.625,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.0062918407409271,
+      "by_pct": 0.6291840740927146,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "BG",
+      "key": "BG",
+      "ex_day": "2023-08-17",
+      "rate": 0.6625,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.0059901896516648,
+      "by_pct": 0.5990189651664757,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 1
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 3
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 5
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 5
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2023-08-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "CHRD",
+      "key": "CHRD",
+      "ex_day": "2023-11-13",
+      "rate": 1.25,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.007766387076732,
+      "by_pct": 0.776638707673194,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 1
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 3
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 6
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 8
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": [
+          "2023-11-01"
+        ]
+      }
+    },
+    {
+      "symbol": "F",
+      "key": "F",
+      "ex_day": "2025-02-18",
+      "rate": 0.15,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.0160771704180065,
+      "by_pct": 1.6077170418006492,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 1
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 3
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 6
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 12
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2025-02-03"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "FRT",
+      "key": "FRT",
+      "ex_day": "2020-12-31",
+      "rate": 1.06,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.0124970525819383,
+      "by_pct": 1.249705258193834,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 5,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2020-12-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "FRT",
+      "key": "FRT",
+      "ex_day": "2021-03-15",
+      "rate": 1.06,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.0096971914737902,
+      "by_pct": 0.9697191473790223,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2021-03-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "FRT",
+      "key": "FRT",
+      "ex_day": "2021-06-21",
+      "rate": 1.06,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.009119848576099,
+      "by_pct": 0.9119848576099043,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2021-06-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "FRT",
+      "key": "FRT",
+      "ex_day": "2021-09-21",
+      "rate": 1.07,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.00915625534828,
+      "by_pct": 0.9156255348280018,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 1
+          },
+          "63": {
+            "before_1_september_2021": 2,
+            "from_1_september_2021": 1
+          },
+          "126": {
+            "before_1_september_2021": 5,
+            "from_1_september_2021": 1
+          },
+          "252": {
+            "before_1_september_2021": 11,
+            "from_1_september_2021": 1
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2021-09-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "FRT",
+      "key": "FRT",
+      "ex_day": "2021-12-31",
+      "rate": 1.07,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.007864755604557,
+      "by_pct": 0.7864755604557017,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 1
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 3
+          },
+          "126": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 4
+          },
+          "252": {
+            "before_1_september_2021": 8,
+            "from_1_september_2021": 4
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2021-12-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "GE",
+      "key": "GE",
+      "ex_day": "2021-06-25",
+      "rate": 0.01,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.0007610350076104,
+      "by_pct": 0.07610350076103778,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2021-06-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "LIN",
+      "key": "LIN",
+      "ex_day": "2023-03-13",
+      "rate": 1.275,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.0037470794821683,
+      "by_pct": 0.37470794821683473,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 1
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 3
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 6
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 12
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2023-03-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "MRVL",
+      "key": "MRVL",
+      "ex_day": "2021-04-08",
+      "rate": 0.06,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.001192842942346,
+      "by_pct": 0.11928429423460063,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "NBR",
+      "key": "NBR",
+      "ex_day": "2020-03-11",
+      "rate": 0.01,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.0232558139534884,
+      "by_pct": 2.3255813953488413,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "NLY",
+      "key": "NLY",
+      "ex_day": "2021-06-29",
+      "rate": 0.22,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.024526198439242,
+      "by_pct": 2.4526198439241975,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "NLY",
+      "key": "NLY",
+      "ex_day": "2021-09-29",
+      "rate": 0.22,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.0256111757857975,
+      "by_pct": 2.5611175785797524,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "NLY",
+      "key": "NLY",
+      "ex_day": "2021-12-30",
+      "rate": 0.22,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.027534418022528,
+      "by_pct": 2.7534418022528095,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "NLY",
+      "key": "NLY",
+      "ex_day": "2022-03-30",
+      "rate": 0.22,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.030513176144244,
+      "by_pct": 3.051317614424409,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "NLY",
+      "key": "NLY",
+      "ex_day": "2022-06-29",
+      "rate": 0.22,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.0368509212730317,
+      "by_pct": 3.685092127303169,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "NLY",
+      "key": "NLY",
+      "ex_day": "2022-09-29",
+      "rate": 0.88,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.0474649406688241,
+      "by_pct": 4.746494066882412,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2020-10-29",
+      "rate": 0.295,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.0070717967158096,
+      "by_pct": 0.7071796715809597,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2020-10-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2020-11-27",
+      "rate": 0.295,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.0048853192017886,
+      "by_pct": 0.4885319201788585,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2020-11-02"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2020-12-14",
+      "rate": 2.0,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.033869602032176,
+      "by_pct": 3.386960203217604,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2020-12-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-01-28",
+      "rate": 0.3033,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.0045817993948338,
+      "by_pct": 0.458179939483383,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2021-01-04"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-02-25",
+      "rate": 0.3033,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.0042744377909343,
+      "by_pct": 0.42744377909342823,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2021-02-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-03-30",
+      "rate": 0.3033,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.0042678216379823,
+      "by_pct": 0.42678216379823386,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2021-03-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-04-29",
+      "rate": 0.3033,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.0040921951463029,
+      "by_pct": 0.40921951463028794,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 2,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 5,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 11,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": [
+          "2021-04-01"
+        ]
+      }
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-05-27",
+      "rate": 0.3033,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.003913715035608,
+      "by_pct": 0.391371503560789,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 4,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 10,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 2,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 2,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 2,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": [
+          "2021-05-03"
+        ]
+      }
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-06-29",
+      "rate": 0.3033,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.0037234506185495,
+      "by_pct": 0.37234506185495064,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 9,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": [
+          "2021-06-01"
+        ]
+      }
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-07-29",
+      "rate": 0.3033,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.0039914879840814,
+      "by_pct": 0.3991487984081443,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 2,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 8,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 4,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 4,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": [
+          "2021-07-01"
+        ]
+      }
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-08-30",
+      "rate": 0.3033,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.0042956263357443,
+      "by_pct": 0.4295626335744318,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 7,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 5,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 5,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": [
+          "2021-08-02"
+        ]
+      }
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-09-29",
+      "rate": 0.3033,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.0041521382896146,
+      "by_pct": 0.4152138289614582,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 1
+          },
+          "63": {
+            "before_1_september_2021": 2,
+            "from_1_september_2021": 1
+          },
+          "126": {
+            "before_1_september_2021": 5,
+            "from_1_september_2021": 1
+          },
+          "252": {
+            "before_1_september_2021": 5,
+            "from_1_september_2021": 1
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": [
+          "2021-09-01"
+        ]
+      }
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2021-10-28",
+      "rate": 0.3033,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.0043342998455198,
+      "by_pct": 0.4334299845519807,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 5,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 1
+          },
+          "63": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 2
+          },
+          "126": {
+            "before_1_september_2021": 4,
+            "from_1_september_2021": 2
+          },
+          "252": {
+            "before_1_september_2021": 5,
+            "from_1_september_2021": 2
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": [
+          "2021-10-01"
+        ]
+      }
+    },
+    {
+      "symbol": "SLG",
+      "key": "SLG",
+      "ex_day": "2022-01-28",
+      "rate": 0.3108,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.0044623628124947,
+      "by_pct": 0.446236281249468,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 2,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 1
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 3
+          },
+          "126": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 5
+          },
+          "252": {
+            "before_1_september_2021": 5,
+            "from_1_september_2021": 5
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": [
+          "2022-01-03"
+        ]
+      }
+    },
+    {
+      "symbol": "STX",
+      "key": "STX",
+      "ex_day": "2021-05-11",
+      "rate": 0.67,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.0075011195700851,
+      "by_pct": 0.7501119570085146,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 1,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 3,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 6,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 12,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2021-05-03"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "TDG",
+      "key": "TDG",
+      "ex_day": "2025-09-02",
+      "rate": 90.0,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.0687610781737058,
+      "by_pct": 6.87610781737058,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 1
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 3
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 6
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 12
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2025-08-01"
+        ],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "TPL",
+      "key": "TPL",
+      "ex_day": "2020-12-10",
+      "rate": 10.0,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.0148614909047675,
+      "by_pct": 1.4861490904767516,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "UFPI",
+      "key": "UFPI",
+      "ex_day": "2020-05-29",
+      "rate": 0.125,
+      "reads": "too small to tell",
+      "the_series_return_across_the_day_is_too_high_by": 1.0027824151363383,
+      "by_pct": 0.27824151363382565,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [],
+        "sp400": []
+      }
+    },
+    {
+      "symbol": "XEL",
+      "key": "XEL",
+      "ex_day": "2024-06-14",
+      "rate": 0.5475,
+      "reads": "every row",
+      "the_series_return_across_the_day_is_too_high_by": 1.010177998791653,
+      "by_pct": 1.0177998791653042,
+      "holds_that_contain_the_day": {
+        "sp500": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 1
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 3
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 6
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 12
+          }
+        },
+        "sp400": {
+          "21": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "63": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "126": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          },
+          "252": {
+            "before_1_september_2021": 0,
+            "from_1_september_2021": 0
+          }
+        }
+      },
+      "months_at_21_trading_days": {
+        "sp500": [
+          "2024-06-03"
+        ],
+        "sp400": []
+      }
+    }
+  ]
+}

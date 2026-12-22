@@ -1,0 +1,551 @@
+{
+  "run": {
+    "repo_commit": "556e98d3c15e90fee015ab235558fdc9f3413029",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, registry phase-1.yaml (decisions_added_8_dec_2026_evening) and research/CHANGELOG.md, all committed before the run",
+  "what_this_is": "closes on one day, the factor they give and its comparison with the series' own; nothing is applied to a series and no row of the table is changed",
+  "calls_made_this_run": 13,
+  "answers": 17,
+  "events": 10,
+  "with_a_factor": 7,
+  "no_factor": [
+    [
+      "MET",
+      "2017-08-07",
+      [
+        "a bar more than 10 trading days before the listed day"
+      ]
+    ],
+    [
+      "DD",
+      "2019-04-02",
+      [
+        "a bar more than 10 trading days before the listed day"
+      ]
+    ],
+    [
+      "DWDP",
+      "2019-04-02",
+      [
+        "a bar more than 10 trading days before the listed day"
+      ]
+    ]
+  ],
+  "not_taken_on_trust": [
+    [
+      "CUZ",
+      "2016-10-07"
+    ],
+    [
+      "MET",
+      "2017-08-07"
+    ],
+    [
+      "DD",
+      "2019-04-02"
+    ],
+    [
+      "DWDP",
+      "2019-04-02"
+    ],
+    [
+      "DELL",
+      "2021-11-02"
+    ]
+  ],
+  "each": [
+    {
+      "key": "EBS",
+      "day": "2016-08-01",
+      "kind": "a new listing with bars before the listed day",
+      "symbol": "APVO",
+      "rate": 0.5,
+      "rate_in_the_filing": "1/2",
+      "rate_accession": "0001367644-16-000071",
+      "symbol_accession": "0001367644-16-000071",
+      "the_rate_is_an_expectation": false,
+      "the_table_now": "remove",
+      "what": "spin-off (Aptevo); NO FIRST CLOSE PASSES THE CHECK: Alpaca's bars for APVO begin on 25 July 2016 and not on the listed day. By Tane's ruling the false factor is taken out and nothing put in. LISTED. No member month is touched",
+      "parents_close_on_the_day": 30.97,
+      "the_companys_bar_on_the_day": {
+        "close": 2.89,
+        "volume": 3566788.0,
+        "open": 4.29,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 2.89,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 8,
+          "first_bar": "2016-07-20",
+          "trading_days_before_the_listed_day": 8,
+          "within": true,
+          "most": 10
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 11,
+          "from": "2016-07-25",
+          "to": "2016-08-08",
+          "differ": []
+        }
+      },
+      "the_engines_spin_off_factor": 0.9554218725898503,
+      "list_factor": 0.5,
+      "the_series_factor_one_over_it": null,
+      "the_engines_factor_times_the_list_factor": null,
+      "gap": null,
+      "taken_on_trust": null,
+      "NOT_A_CHECK": {
+        "parents_close_the_day_before": 33.39,
+        "the_day_before": "2016-07-29",
+        "the_companys_price_the_series_factor_would_imply_from_the_parents_close_the_day_before": null,
+        "the_companys_open_on_the_day": 4.29,
+        "the_companys_close_on_the_day": 2.89
+      }
+    },
+    {
+      "key": "CUZ",
+      "day": "2016-10-07",
+      "kind": "a new listing with bars before the listed day",
+      "symbol": "PKY",
+      "rate": 0.125,
+      "rate_in_the_filing": "1/8",
+      "rate_accession": "0001193125-16-734646",
+      "symbol_accession": "0001193125-16-734646",
+      "the_rate_is_an_expectation": false,
+      "the_table_now": "as is",
+      "what": "spin-off (New Parkway)",
+      "parents_close_on_the_day": 7.57,
+      "the_companys_bar_on_the_day": {
+        "close": 20.81,
+        "volume": 9733244.0,
+        "open": 22.75,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 20.81,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 1,
+          "first_bar": "2016-10-06",
+          "trading_days_before_the_listed_day": 1,
+          "within": true,
+          "most": 10
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 7,
+          "from": "2016-10-06",
+          "to": "2016-10-14",
+          "differ": []
+        }
+      },
+      "the_engines_spin_off_factor": 0.744254639301954,
+      "list_factor": 1.417,
+      "the_series_factor_one_over_it": 0.7057163020465772,
+      "the_engines_factor_times_the_list_factor": 1.0546088238908689,
+      "gap": 0.05460882389086885,
+      "taken_on_trust": false,
+      "NOT_A_CHECK": {
+        "parents_close_the_day_before": 9.99,
+        "the_day_before": "2016-10-06",
+        "the_companys_price_the_series_factor_would_imply_from_the_parents_close_the_day_before": 23.51915314043755,
+        "the_companys_open_on_the_day": 22.75,
+        "the_companys_close_on_the_day": 20.81
+      }
+    },
+    {
+      "key": "MET",
+      "day": "2017-08-07",
+      "kind": "a new listing with bars before the listed day",
+      "symbol": "BHF",
+      "rate": 0.09090909090909091,
+      "rate_in_the_filing": "1/11",
+      "rate_accession": "0001193125-17-252880",
+      "symbol_accession": "0001193125-17-252880",
+      "the_rate_is_an_expectation": false,
+      "the_table_now": "as is",
+      "what": "spin-off (Brighthouse)",
+      "parents_close_on_the_day": 48.53,
+      "the_companys_bar_on_the_day": {
+        "close": 61.72,
+        "volume": 14525729.0,
+        "open": 62.75,
+        "traded": true
+      },
+      "the_check": {
+        "passes": false,
+        "close_on_the_day": null,
+        "why_not": [
+          "a bar more than 10 trading days before the listed day"
+        ],
+        "early": {
+          "bars_before_the_listed_day": 15,
+          "first_bar": "2017-07-17",
+          "trading_days_before_the_listed_day": 15,
+          "within": false,
+          "most": 10
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 11,
+          "from": "2017-07-31",
+          "to": "2017-08-14",
+          "differ": []
+        }
+      },
+      "the_engines_spin_off_factor": null,
+      "list_factor": 1.122,
+      "the_series_factor_one_over_it": 0.89126559714795,
+      "the_engines_factor_times_the_list_factor": null,
+      "gap": null,
+      "taken_on_trust": false,
+      "NOT_A_CHECK": {
+        "parents_close_the_day_before": 53.92,
+        "the_day_before": "2017-08-04",
+        "the_companys_price_the_series_factor_would_imply_from_the_parents_close_the_day_before": 64.49254901960792,
+        "the_companys_open_on_the_day": 62.75,
+        "the_companys_close_on_the_day": 61.72
+      }
+    },
+    {
+      "key": "DD",
+      "day": "2019-04-02",
+      "kind": "a new listing with bars before the listed day",
+      "symbol": "DOW",
+      "rate": 0.3333333333333333,
+      "rate_in_the_filing": "1/3",
+      "rate_accession": "0001193125-19-095042",
+      "symbol_accession": "0001193125-19-095042",
+      "the_rate_is_an_expectation": false,
+      "the_table_now": "as is",
+      "what": "spin-off (Dow)",
+      "parents_close_on_the_day": 36.49,
+      "the_companys_bar_on_the_day": {
+        "close": 56.25,
+        "volume": 18608225.0,
+        "open": 55.12,
+        "traded": true
+      },
+      "the_check": {
+        "passes": false,
+        "close_on_the_day": null,
+        "why_not": [
+          "a bar more than 10 trading days before the listed day"
+        ],
+        "early": {
+          "bars_before_the_listed_day": 21,
+          "first_bar": "2019-03-04",
+          "trading_days_before_the_listed_day": 21,
+          "within": false,
+          "most": 10
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 11,
+          "from": "2019-03-26",
+          "to": "2019-04-09",
+          "differ": []
+        }
+      },
+      "the_engines_spin_off_factor": null,
+      "list_factor": 1.487,
+      "the_series_factor_one_over_it": 0.6724949562878278,
+      "the_engines_factor_times_the_list_factor": null,
+      "gap": null,
+      "taken_on_trust": false,
+      "NOT_A_CHECK": {
+        "parents_close_the_day_before": 54.42,
+        "the_day_before": "2019-04-01",
+        "the_companys_price_the_series_factor_would_imply_from_the_parents_close_the_day_before": 53.46847343644922,
+        "the_companys_open_on_the_day": 55.12,
+        "the_companys_close_on_the_day": 56.25
+      }
+    },
+    {
+      "key": "DWDP",
+      "day": "2019-04-02",
+      "kind": "a new listing with bars before the listed day",
+      "symbol": "DOW",
+      "rate": 0.3333333333333333,
+      "rate_in_the_filing": "1/3",
+      "rate_accession": "0001193125-19-095042",
+      "symbol_accession": "0001193125-19-095042",
+      "the_rate_is_an_expectation": false,
+      "the_table_now": "as is",
+      "what": "spin-off (Dow); the same event as DD's under a second key",
+      "parents_close_on_the_day": 36.49,
+      "the_companys_bar_on_the_day": {
+        "close": 56.25,
+        "volume": 18608225.0,
+        "open": 55.12,
+        "traded": true
+      },
+      "the_check": {
+        "passes": false,
+        "close_on_the_day": null,
+        "why_not": [
+          "a bar more than 10 trading days before the listed day"
+        ],
+        "early": {
+          "bars_before_the_listed_day": 21,
+          "first_bar": "2019-03-04",
+          "trading_days_before_the_listed_day": 21,
+          "within": false,
+          "most": 10
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 11,
+          "from": "2019-03-26",
+          "to": "2019-04-09",
+          "differ": []
+        }
+      },
+      "the_engines_spin_off_factor": null,
+      "list_factor": 1.487,
+      "the_series_factor_one_over_it": 0.6724949562878278,
+      "the_engines_factor_times_the_list_factor": null,
+      "gap": null,
+      "taken_on_trust": false,
+      "NOT_A_CHECK": {
+        "parents_close_the_day_before": 54.42,
+        "the_day_before": "2019-04-01",
+        "the_companys_price_the_series_factor_would_imply_from_the_parents_close_the_day_before": 53.46847343644922,
+        "the_companys_open_on_the_day": 55.12,
+        "the_companys_close_on_the_day": 56.25
+      }
+    },
+    {
+      "key": "HSIC",
+      "day": "2019-02-08",
+      "kind": "a new listing with bars before the listed day",
+      "symbol": "CVET",
+      "rate": 0.4,
+      "rate_in_the_filing": "0.4",
+      "rate_accession": "0001193125-19-030715",
+      "symbol_accession": "0001193125-19-030866",
+      "the_rate_is_an_expectation": true,
+      "the_table_now": "as is",
+      "what": "spin-off (Covetrus)",
+      "parents_close_on_the_day": 59.15,
+      "the_companys_bar_on_the_day": {
+        "close": 41.01,
+        "volume": 24659990.0,
+        "open": 42.96,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 41.01,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 3,
+          "first_bar": "2019-02-05",
+          "trading_days_before_the_listed_day": 3,
+          "within": true,
+          "most": 10
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 9,
+          "from": "2019-02-05",
+          "to": "2019-02-15",
+          "differ": []
+        }
+      },
+      "the_engines_spin_off_factor": 0.7828837652539905,
+      "list_factor": 1.275,
+      "the_series_factor_one_over_it": 0.7843137254901962,
+      "the_engines_factor_times_the_list_factor": 0.9981768006988379,
+      "gap": 0.0018231993011621483,
+      "taken_on_trust": true,
+      "NOT_A_CHECK": {
+        "parents_close_the_day_before": 79.69,
+        "the_day_before": "2019-02-07",
+        "the_companys_price_the_series_factor_would_imply_from_the_parents_close_the_day_before": 42.970098039215664,
+        "the_companys_open_on_the_day": 42.96,
+        "the_companys_close_on_the_day": 41.01
+      }
+    },
+    {
+      "key": "HPE",
+      "day": "2017-04-03",
+      "kind": "a company that already trades",
+      "symbol": "DXC",
+      "rate": 0.086,
+      "rate_in_the_filing": "0.086",
+      "rate_accession": "0001628280-17-003399",
+      "symbol_accession": "0001193125-17-112036",
+      "the_rate_is_an_expectation": false,
+      "the_table_now": "as is",
+      "what": "spin-off (the enterprise services business)",
+      "parents_close_on_the_day": 17.57,
+      "the_companys_bar_on_the_day": {
+        "close": 67.95,
+        "volume": 48098528.0,
+        "open": 69.22,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 67.95,
+        "why_not": [],
+        "identity": "two answers, one series",
+        "sec_lists": null
+      },
+      "the_engines_spin_off_factor": 0.750415355112605,
+      "list_factor": 1.3346,
+      "the_series_factor_one_over_it": 0.749288176232579,
+      "the_engines_factor_times_the_list_factor": 1.0015043329332827,
+      "gap": 0.0015043329332826705,
+      "taken_on_trust": true,
+      "NOT_A_CHECK": {
+        "parents_close_the_day_before": 23.7,
+        "the_day_before": "2017-03-31",
+        "the_companys_price_the_series_factor_would_imply_from_the_parents_close_the_day_before": 69.09151422427765,
+        "the_companys_open_on_the_day": 69.22,
+        "the_companys_close_on_the_day": 67.95
+      }
+    },
+    {
+      "key": "HPE",
+      "day": "2017-09-01",
+      "kind": "a company that already trades",
+      "symbol": "MFGP",
+      "rate": 0.13732611,
+      "rate_in_the_filing": "0.13732611",
+      "rate_accession": "0001567619-17-001826",
+      "symbol_accession": "0001654954-17-008105",
+      "the_rate_is_an_expectation": false,
+      "the_table_now": "as is",
+      "what": "spin-off (the software business)",
+      "parents_close_on_the_day": 14.31,
+      "the_companys_bar_on_the_day": {
+        "close": 29.15,
+        "volume": 36037838.0,
+        "open": 29.52,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 29.15,
+        "why_not": [],
+        "identity": "two answers, one series",
+        "sec_lists": null
+      },
+      "the_engines_spin_off_factor": 0.7814097175687044,
+      "list_factor": 1.2891,
+      "the_series_factor_one_over_it": 0.7757350089209527,
+      "the_engines_factor_times_the_list_factor": 1.0073152669178167,
+      "gap": 0.0073152669178166985,
+      "taken_on_trust": true,
+      "NOT_A_CHECK": {
+        "parents_close_the_day_before": 18.06,
+        "the_day_before": "2017-08-31",
+        "the_companys_price_the_series_factor_would_imply_from_the_parents_close_the_day_before": 29.493486263374052,
+        "the_companys_open_on_the_day": 29.52,
+        "the_companys_close_on_the_day": 29.15
+      }
+    },
+    {
+      "key": "FMC",
+      "day": "2019-03-04",
+      "kind": "a company that already trades",
+      "symbol": "LTHM",
+      "rate": 0.935301,
+      "rate_in_the_filing": "0.935301",
+      "rate_accession": "0001742924-19-000016",
+      "symbol_accession": "0001742924-19-000013",
+      "the_rate_is_an_expectation": false,
+      "the_table_now": "as is",
+      "what": "spin-off (Livent)",
+      "parents_close_on_the_day": 78.96,
+      "the_companys_bar_on_the_day": {
+        "close": 12.58,
+        "volume": 66559672.0,
+        "open": 13.0,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 12.58,
+        "why_not": [],
+        "identity": "two answers, one series",
+        "sec_lists": null
+      },
+      "the_engines_spin_off_factor": 0.8703119794589071,
+      "list_factor": 1.153,
+      "the_series_factor_one_over_it": 0.8673026886383347,
+      "the_engines_factor_times_the_list_factor": 1.00346971231612,
+      "gap": 0.0034697123161200327,
+      "taken_on_trust": true,
+      "NOT_A_CHECK": {
+        "parents_close_the_day_before": 90.44,
+        "the_day_before": "2019-03-01",
+        "the_companys_price_the_series_factor_would_imply_from_the_parents_close_the_day_before": 12.831318302395708,
+        "the_companys_open_on_the_day": 13.0,
+        "the_companys_close_on_the_day": 12.58
+      }
+    },
+    {
+      "key": "DELL",
+      "day": "2021-11-02",
+      "kind": "a company that already trades",
+      "symbol": "VMW",
+      "rate": 0.440626,
+      "rate_in_the_filing": "0.440626",
+      "rate_accession": "0001193125-21-315488",
+      "symbol_accession": "0001193125-21-315510",
+      "the_rate_is_an_expectation": false,
+      "the_table_now": "as is",
+      "what": "spin-off (VMware)",
+      "parents_close_on_the_day": 54.61,
+      "the_companys_bar_on_the_day": {
+        "close": 134.87,
+        "volume": 13632979.0,
+        "open": 125.59,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 134.87,
+        "why_not": [],
+        "identity": "SEC's dated lists carry 0001124610 under the symbol (3 of 3 copies)",
+        "sec_lists": {
+          "ciks": {
+            "0001124610": 3
+          },
+          "titles": {
+            "0001124610": "VMWARE, INC."
+          },
+          "copies_in_span": 3
+        }
+      },
+      "the_engines_spin_off_factor": 0.47887870181389536,
+      "list_factor": 1.9729,
+      "the_series_factor_one_over_it": 0.506868062243398,
+      "the_engines_factor_times_the_list_factor": 0.9447797908086342,
+      "gap": 0.05522020919136583,
+      "taken_on_trust": false,
+      "NOT_A_CHECK": {
+        "parents_close_the_day_before": 111.51,
+        "the_day_before": "2021-11-01",
+        "the_companys_price_the_series_factor_would_imply_from_the_parents_close_the_day_before": 124.79777039765854,
+        "the_companys_open_on_the_day": 125.59,
+        "the_companys_close_on_the_day": 134.87
+      }
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "what_this_is": "the five ruling tables as git holds them at the two commits, compared column by column and as the lab's own readers read them; the level check's fifteenth and sixteenth results beside it. No return is read",
+  "rule": "this script's docstring, written before the run",
+  "before": "d4178e3",
+  "after": "fd650ce",
+  "before_commit": "d4178e36243340e33f016c2fad91d53e9257c20d",
+  "after_commit": "fd650ce36929f662e404e3a3ce92f106e6d01476",
+  "working_copy_commit": "7cd83649816489ff6335a180d38e66423bec8170",
+  "run_at_nz": "2026-12-18 19:18:26",
+  "the_readers_modules_changed_between_the_commits": "none",
+  "tables": {
+    "dividends_listed_twice.csv": {
+      "header_before": [
+        "key",
+        "symbol",
+        "ex_day",
+        "rate",
+        "rows",
+        "the_series_step",
+        "reads",
+        "fix",
+        "why",
+        "carried"
+      ],
+      "header_after": [
+        "key",
+        "symbol",
+        "ex_day",
+        "rate",
+        "rows",
+        "the_series_step",
+        "reads",
+        "fix",
+        "why",
+        "carried",
+        "result_file"
+      ],
+      "before": {
+        "rows": 48,
+        "rows_with_extra_fields": 0,
+        "rows_with_a_missing_field": 45
+      },
+      "after": {
+        "rows": 48,
+        "rows_with_extra_fields": 0,
+        "rows_with_a_missing_field": 0
+      },
+      "the_same_text": false,
+      "columns_that_differ": {
+        "result_file": {
+          "in_before": false,
+          "in_after": true,
+          "rows_that_differ": 48,
+          "keys": [
+            "AAN",
+            "AIV",
+            "APA",
+            "BG",
+            "CHRD",
+            "DHC",
+            "F",
+            "FRT",
+            "GE",
+            "LIN"
+          ]
+        }
+      },
+      "columns_the_same_in_every_row": [
+        "key",
+        "symbol",
+        "ex_day",
+        "rate",
+        "rows",
+        "the_series_step",
+        "reads",
+        "fix",
+        "why",
+        "carried"
+      ],
+      "as_the_labs_reader_reads_it": {
+        "keys_before": 20,
+        "keys_after": 20,
+        "keys_only_before": [],
+        "keys_only_after": [],
+        "identical": true,
+        "fields_that_differ": {},
+        "rows_that_differ_by_field": {},
+        "a_field_the_door_computes_with_differs": false
+      },
+      "reader": "research.lab.double_dividends.read_table"
+    },
+    "dividends_of_another_company.csv": {
+      "header_before": [
+        "key",
+        "symbol",
+        "ex_day",
+        "rate",
+        "the_series_step",
+        "why"
+      ],
+      "header_after": [
+        "key",
+        "symbol",
+        "ex_day",
+        "rate",
+        "the_series_step",
+        "why"
+      ],
+      "before": {
+        "rows": 196,
+        "rows_with_extra_fields": 0,
+        "rows_with_a_missing_field": 0
+      },
+      "after": {
+        "rows": 196,
+        "rows_with_extra_fields": 0,
+        "rows_with_a_missing_field": 0
+      },
+      "the_same_text": false,
+      "columns_that_differ": {
+        "why": {
+          "in_before": true,
+          "in_after": true,
+          "rows_that_differ": 58,
+          "keys": [
+            "BNY",
+            "COR"
+          ]
+        }
+      },
+      "columns_the_same_in_every_row": [
+        "key",
+        "symbol",
+        "ex_day",
+        "rate",
+        "the_series_step"
+      ],
+      "as_the_labs_reader_reads_it": {
+        "keys_before": 4,
+        "keys_after": 4,
+        "keys_only_before": [],
+        "keys_only_after": [],
+        "identical": false,
+        "fields_that_differ": {
+          "why": [
+            "BNY 2021-09-14",
+            "BNY 2021-10-14",
+            "BNY 2021-11-12",
+            "BNY 2021-12-16",
+            "BNY 2022-01-13",
+            "BNY 2022-02-14",
+            "BNY 2022-03-14",
+            "BNY 2022-04-13",
+            "BNY 2022-05-13",
+            "BNY 2022-06-14"
+          ]
+        },
+        "rows_that_differ_by_field": {
+          "why": 58
+        },
+        "a_field_the_door_computes_with_differs": false
+      },
+      "reader": "research.lab.whose_dividends.read_table"
+    },
+    "dividends_at_the_filed_amount.csv": {
+      "header_before": [
+        "key",
+        "symbol",
+        "ex_day",
+        "listed_rate",
+        "filed_rate",
+        "the_series_step",
+        "accession",
+        "says",
+        "why"
+      ],
+      "header_after": [
+        "key",
+        "symbol",
+        "ex_day",
+        "listed_rate",
+        "filed_rate",
+        "the_series_step",
+        "accession",
+        "says",
+        "why"
+      ],
+      "before": {
+        "rows": 1,
+        "rows_with_extra_fields": 0,
+        "rows_with_a_missing_field": 0
+      },
+      "after": {
+        "rows": 1,
+        "rows_with_extra_fields": 0,
+        "rows_with_a_missing_field": 0
+      },
+      "the_same_text": false,
+      "columns_that_differ": {
+        "why": {
+          "in_before": true,
+          "in_after": true,
+          "rows_that_differ": 1,
+          "keys": [
+            "MAC"
+          ]
+        }
+      },
+      "columns_the_same_in_every_row": [
+        "key",
+        "symbol",
+        "ex_day",
+        "listed_rate",
+        "filed_rate",
+        "the_series_step",
+        "accession",
+        "says"
+      ],
+      "as_the_labs_reader_reads_it": {
+        "keys_before": 1,
+        "keys_after": 1,
+        "keys_only_before": [],
+        "keys_only_after": [],
+        "identical": false,
+        "fields_that_differ": {
+          "why": [
+            "MAC 2020-04-21"
+          ]
+        },
+        "rows_that_differ_by_field": {
+          "why": 1
+        },
+        "a_field_the_door_computes_with_differs": false
+      },
+      "reader": "research.lab.filed_dividends.read_table"
+    },
+    "share_class_rulings.csv": {
+      "header_before": [
+        "key",
+        "cik",
+        "ruling",
+        "name_months_without_a_count",
+        "report_read",
+        "classes_on_its_cover",
+        "evidence"
+      ],
+      "header_after": [
+        "key",
+        "cik",
+        "ruling",
+        "name_months_without_a_count",
+        "report_read",
+        "classes_on_its_cover",
+        "evidence"
+      ],
+      "before": {
+        "rows": 106,
+        "rows_with_extra_fields": 0,
+        "rows_with_a_missing_field": 0
+      },
+      "after": {
+        "rows": 106,
+        "rows_with_extra_fields": 0,
+        "rows_with_a_missing_field": 0
+      },
+      "the_same_text": false,
+      "columns_that_differ": {
+        "ruling": {
+          "in_before": true,
+          "in_after": true,
+          "rows_that_differ": 1,
+          "keys": [
+            "V"
+          ]
+        }
+      },
+      "columns_the_same_in_every_row": [
+        "key",
+        "cik",
+        "name_months_without_a_count",
+        "report_read",
+        "classes_on_its_cover",
+        "evidence"
+      ],
+      "as_the_labs_reader_reads_it": {
+        "keys_before": 91,
+        "keys_after": 91,
+        "keys_only_before": [],
+        "keys_only_after": [],
+        "identical": true,
+        "fields_that_differ": {},
+        "rows_that_differ_by_field": {},
+        "a_field_the_door_computes_with_differs": false
+      },
+      "reader": "research.lab.share_classes.read_rulings"
+    },
+    "price_requests_earlier.csv": {
+      "header_before": [
+        "key",
+        "ask_symbol",
+        "asof_1",
+        "asof_2",
+        "months_missing",
+        "company_number_in_those_years",
+        "evidence"
+      ],
+      "header_after": [
+        "key",
+        "ask_symbol",
+        "asof_1",
+        "asof_2",
+        "months_missing",
+        "company_number_in_those_years",
+        "evidence"
+      ],
+      "before": {
+        "rows": 26,
+        "rows_with_extra_fields": 2,
+        "rows_with_a_missing_field": 0
+      },
+      "after": {
+        "rows": 26,
+        "rows_with_extra_fields": 0,
+        "rows_with_a_missing_field": 0
+      },
+      "the_same_text": false,
+      "columns_that_differ": {
+        "evidence": {
+          "in_before": true,
+          "in_after": true,
+          "rows_that_differ": 2,
+          "keys": [
+            "TLN",
+            "UAA"
+          ]
+        }
+      },
+      "columns_the_same_in_every_row": [
+        "key",
+        "ask_symbol",
+        "asof_1",
+        "asof_2",
+        "months_missing",
+        "company_number_in_those_years"
+      ],
+      "reader": "none in research/lab: a pull's list"
+    }
+  },
+  "the_level_check_fifteenth_and_sixteenth": {
+    "leaves_in_the_fifteenth": 5877,
+    "leaves_in_the_sixteenth": 5877,
+    "paths_that_differ": 1,
+    "the_paths": [
+      "/run/repo_commit"
+    ],
+    "each": {
+      "/run/repo_commit": {
+        "fifteenth": "5ee9c40699a8077a277124e18c231a0548de9a0d",
+        "sixteenth": "5d90b2122f205cb89e1f840df4f762e585d933af"
+      }
+    }
+  }
+}

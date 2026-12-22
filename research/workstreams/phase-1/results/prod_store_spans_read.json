@@ -1,0 +1,23 @@
+{
+  "what_this_is": "the span of production's stored bars for every ticker, read-only; counts only, no ticker named",
+  "rule": "this script's docstring, committed before the read",
+  "read_at_utc": "2026-12-07T21:51:17.561955+00:00",
+  "statements_sent": 1,
+  "statements_counted_beforehand": 1,
+  "statement": "select ticker, source, min(date) as first_day, max(date) as last_day, count(*) as bars from price_cache group by ticker, source order by ticker, source",
+  "alpaca_calls": 0,
+  "rows_read": 997,
+  "tickers": 993,
+  "ticker_and_source_pairs_by_source": {
+    "alpaca": 993,
+    "yfinance": 4
+  },
+  "stored_bars_by_source": {
+    "alpaca": 929144,
+    "yfinance": 1004
+  },
+  "first_stored_day_of_any": "2020-03-10",
+  "last_stored_day_of_any": "2026-12-07",
+  "sha256": "3c0f5d0609d3c52b17af0b7d21b3cbbe45fca894bca22e8e9d6670e28b92b7e1",
+  "saved_as": "raw/prod_bars/2026-12-07/store_spans.json"
+}

@@ -1,0 +1,276 @@
+# The Factor Lab
+
+Started 5 Dec 2026, part-way through Phase 1, and brought up to date on 14
+Dec 2026 (Tane's ruling 6.15 on report 01a; until then this paragraph said
+the page "will be completed at the end of Phase 1"). What Phase 1 built is in
+its report, `research/reports/01-factor-lab.md`; `research/HANDOFF.md` says
+where things stand. This page is what a workstream needs to know before it
+uses the lab. A workstream evaluates a feature only through the harness, with
+the `evaluate-factor` skill.
+
+Why it is built the way it is: `ADR-001-factor-lab.md`.
+
+## Rules that are in the code, not only on paper
+
+- **Every script starts on the scratch database** (`research.lab0.guard`).
+- **The lockbox is locked until Phase 3**: no new feature gets a return
+  entered in a month from June 2024 on (`locks.py`, `returns.py`). The lock on
+  returns dated before 1 September 2021 lifted on 10 Dec 2026, when the
+  one-time 2016-2021 test got its recorded result. The code still reads that
+  result, and would lock again if it could not.
+- **A result file is never written over** (`results.write_new`). To run a
+  script again, rename its earlier result first.
+- **A company is never guessed.** Which company a name was in a month comes
+  from lists with their evidence (`company_numbers.number_for`).
+- **A dry run cannot reach the network** (`pull.no_network`).
+
+## What is here
+
+| Module | What it does |
+|---|---|
+| `paths.py` | One setting for where the data is (`RESEARCH_DATA_ROOT`) |
+| `calendar.py` | The shared month-end calendar, the three splits, the boundary rule |
+| `locks.py` | The lockbox refusal, and the pre-September-2021 lock (lifted since 10 Dec 2026) |
+| `membership.py` | Who was in each index each month, back to January 2016 |
+| `company_numbers.py` | A name's SEC company number, and which company it was in a given month |
+| `sectors.py` | SEC industry code to sector: the lab's one sector source |
+| `series.py`, `prices.py` | One price series a name, built from its pieces, rulings and the gap rule |
+| `split_lists.py`, and `prices.share_splits`, `prices.price_changes` | The rulings on the split lists (Tane, 7 Dec 2026): what scales a share count, and what is done to a name's adjusted closes. Two doors, one table (`split_list_fixes.csv`) |
+| `returns.py` | The one door for forward returns |
+| `dividends.py` | Are the dividends in a company's filings in its price series? A check, not a fix |
+| `share_counts.py` | The share counts in a company's filings, as they stood on a day |
+| `share_count_candidates.py` | When a new level of share count is accepted: rule C, the one in use, with the two rules it was measured against |
+| `share_classes.py` | The share count of a name with more than one class of share |
+| `xbrl_instance.py` | Reads one filing's own data file (class counts; a company's own fact) |
+| `market_cap.py` | The market cap, version 1 (`v1_on_day`); the rule before it and Phase 0's fixed correction beside it |
+| `universe.py` | The universe table's rows |
+| `results.py` | The one door a result file is written through |
+| `pull.py`, `env_keys.py` | How a data pull starts, and the only lines it may read from `.env` |
+| `engine_pin.py` | The engine version the lab is pinned to, stamped into every result |
+| `harness.py` | The harness: `evaluate(feature, config)` puts one feature through every metric of `PROGRAM.md` Section 6.2 and gives one report; `write` saves it as JSON and Markdown, never over an earlier one |
+| `registry.py` | The registry check: each registry file's shape, the noise seed's rules, and the program's count of tests |
+| `run_settings.py` | A run's settings for either index: its months, members, loader, sectors and market caps |
+| `controls.py` | The four controls a feature's incremental IC is measured beyond, read from the control table held to its hash |
+| `stats.py` | The statistics of Section 6.2 |
+| `placebo.py` | The noise bar: the \|t\| that a share of noise features are beyond, on the same names, months and returns |
+| `spy.py` | SPY's total-return closes, for the figure "over SPY" |
+| `french.py` | The known factors, from the Kenneth French Data Library's files |
+| `features/` | The feature interface (`interface.py`) and the existing score's own features (`existing.py`) |
+
+*The nine rows above were added on 14 Dec 2026 (Tane's ruling 6.15 on report
+01a): the table had stopped before the harness was built.*
+
+## The universe table
+
+`research/data/panels/phase1/universe_sp500.parquet` and
+`universe_sp400.parquet`, built by
+`research/workstreams/phase-1/build_universe.py` from `universe.py`'s rules
+on 7 Dec 2026 at 7:14pm NZ (the FOURTH build; the first three are kept
+beside it as `_build1`, `_build2` and `_build3` and must not be used). One
+row for each index member each month from January 2016: 66,547 and 52,800
+rows, rows in equal to rows out. The third build (7 Dec) scaled share counts
+by the rulings on the split lists: 77 name-months changed their market cap
+and one gained one. The fourth added three splits of 2015: one name-month
+changed (Edwards, February 2016, 8.44 to 16.87 billion dollars), exactly as
+counted beforehand.
+
+| Column | What it is |
+|---|---|
+| `cik` | The company the name was that month |
+| `sector`, `sic`, `industry` | From the company's SEC industry code |
+| `close`, `price_day`, `price_stale` | The close as traded on the name's newest own bar; stale after the leaderboard's 14 days |
+| `adv_dollar`, `adv_days` | Average daily dollar volume over the last 21 traded bars |
+| `market_cap` | The lab's market cap, **version 1**, below |
+| `market_cap_unchecked` | The same figure before the plausibility check |
+| `shares` | The share count used, scaled for any split since it was made |
+| `share_count_source` | Where the count came from |
+| `share_count_how` | The newest count; or the last accepted one while the newest is pending; or a class ruling |
+| `no_market_cap_why` | The reason, where there is no market cap |
+
+The month of January 2016 has no price for any name: it is dated 31 December
+2015 and the first bar is 4 January 2016. Six second share classes are never
+priced (GOOG, NWS, FOX, DISCK, UA, TFCF).
+
+## Market cap, version 1 (Tane, 5 Dec 2026)
+
+Market cap is a share count, scaled for any split since it was made, times
+the close as traded. Version 1 is how the count is chosen. Each part was
+measured before it was adopted; the measurements are in
+`research/workstreams/phase-1/results/` and `research/CHANGELOG.md`.
+
+1. **The ordinary count.** The newer of two counts from the company's
+   filings: the one on a report's cover page and the one on its balance
+   sheet (the tag the website's engine reads). No more than 200 days old. A
+   count of zero is no count.
+2. **A new level has to be accepted (rule C).** A count more than 2 times,
+   or less than half of, the last accepted count is pending. Until it is
+   accepted the last accepted count is used, while that is no more than 200
+   days old. It is accepted the day it is filed if a known split explains
+   it, if the other source agrees on that day, or if the last accepted count
+   was a shell company's (under 100,000 shares). Otherwise it is accepted
+   when the next filing repeats it, unless the other source contradicts it.
+   A company's counts are walked by the day each was filed, one SEC company
+   number at a time, so nothing from after the day is used.
+3. **Names with more than one class of share.** SEC's facts files hold no
+   cover count for most of them. By his ruling:
+   - 73 names use the **quarter's average count**, up to 280 days old, and
+     never an ordinary count. An average is not a count on a day.
+   - **Berkshire Hathaway** uses the cover counts read from each of its
+     reports: class A x 1,500 + class B, for the class B price.
+   - **Visa** uses its own as-converted total, read from each report.
+   - 16 names get no market cap (`share_class_rulings.csv`).
+4. **The plausibility check.** A market cap under $0.2 billion or over $20
+   trillion is no market cap that month. The unchecked figure stays in
+   `market_cap_unchecked` and the row says why. (The upper line was $6
+   trillion on 5 Dec and is $20 trillion since 7 Dec 2026, Tane's ruling:
+   measured first, it flags exactly the same 53 name-months,
+   `results/plausibility_upper_line.json`. The tables built on 5 Dec keep
+   the old wording of the reason on those rows; no value differs.)
+
+There is no general fallback to the average: it was within 2% of a real
+count on 87.51% of name-dates, against the 90% Tane asked for.
+
+### How much it covers
+
+Of the 117,901 name-months that have a price, **2,965 have no market cap:
+2.5%** (S&P 500 1.9%, S&P 400 3.3%). The first build had none on 8.3% of all
+rows. 169 names have at least one such month. (These figures and the two
+tables below are the SECOND build's. In the fourth build 2,964 have none:
+one name-month, TEGNA's, gained a market cap in the third. No reason or
+sector count moved by more than that one row.)
+
+| Why | Name-months |
+|---|---|
+| More than one class of share and no ruling gives a count (the 16 names) | 1,060 |
+| No SEC company number, or no facts file (BKH, NWE; OZK, CADE, SBNY, FRC) | 642 |
+| The newest count is over 200 days old | 462 |
+| No count filed by the day under either source | 353 |
+| More than one class: the ruling gives no count in age that day | 335 |
+| The newest count is pending and the last accepted one is over 200 days old | 58 |
+| Outside $0.2 billion to $20 trillion (the same 53 at $6 trillion) | 53 |
+| The price is over 14 days old | 2 |
+
+By sector, of the name-months with a price:
+
+| Sector | No market cap | Of | Share |
+|---|---|---|---|
+| Telecom / Media | 465 | 3,052 | 15.2% |
+| Retail / Consumer | 704 | 18,852 | 3.7% |
+| Banks / Financials | 395 | 16,089 | 2.5% |
+| Energy | 101 | 5,636 | 1.8% |
+| Industrials / Materials | 376 | 26,115 | 1.4% |
+| Real Estate / REITs | 91 | 8,509 | 1.1% |
+| Technology / Software | 153 | 15,256 | 1.0% |
+| General | 40 | 5,568 | 0.7% |
+| Utilities | 34 | 5,839 | 0.6% |
+| Healthcare Services | 36 | 7,144 | 0.5% |
+| Biotech / Pharma | 12 | 5,266 | 0.2% |
+| Sector not known | 558 | 575 | 97.0% |
+
+25 names with two years or more in an index have no market cap on any month.
+Among them: Tyson, Constellation Brands, Stifel, Dish, Discovery, Dillard's,
+Erie, Greif, Coca-Cola Consolidated, Warner Music, TKO.
+
+Where each count came from: the cover page on 108,532 name-months, the
+engine's tag on 629, the quarter's average on 5,568, Berkshire's reports on
+131, Visa's on 129. On 96 name-months the count is the last accepted one
+while the newest is pending.
+
+### Limits of version 1. Read these before using it
+
+- **It is not what the 2016-2021 test uses.** That test is registered on
+  Phase 0's market cap, with the fixed split scaling.
+- **Two repeated errors get through rule C, and the plausibility check then
+  takes them out.** Hexcel's cover gives a count a million times too large
+  on two filings of 2024; there is no second source to contradict the
+  repeat, so rule C accepts it. Its four name-months (November 2024 to
+  February 2025) come to about 5,000 trillion dollars and get no market cap.
+  The old Dow Chemical, as a subsidiary, filed 100 shares; that one
+  name-month is also taken out. **Rule C protects against a repeated error
+  only where the second source exists. Without the plausibility check both
+  of these would be in the table.**
+- **A count wrong by less than 2 times passes everything.** Rule C looks for
+  jumps beyond 2 times, and the plausibility range is wide.
+- **The upper line has no notion of the year.** It is $20 trillion since 7
+  Dec 2026; at $6 trillion it sat 8% above the largest real market cap in
+  the table (Nvidia, 5.50 trillion dollars, October 2026). The wrong counts
+  it is there for are far above either line (Hexcel, about 4,750 trillion).
+  A wrong count that lands between a company's real size and 20 trillion
+  passes it.
+- **The $0.2 billion line takes out a real company in trouble.** Measured:
+  one name-month in eleven years (SunEdison, April 2016, 171 million
+  dollars). The smallest market cap left in the table is 218 million. A
+  member that falls under the line is not a random company.
+- **A real change waits one filing where there is no second source to agree
+  with it.** Until then the count from before the change is used (96
+  name-months are on a last accepted count; some of those are right, because
+  the pending count is the wrong one), or there is no market cap (58).
+  Garmin has none from September 2016 to February 2017 for this reason: its
+  wrong counts are held, and the last accepted one grows too old.
+- **The price files' split lists hold events that are not splits of the
+  company's shares, and lack a real split now and then. COUNTED, READ IN THE
+  FILINGS, RULED AND FIXED on 7 Dec 2026** (`registry/phase-1.yaml`, `P1-C2`;
+  `split_list_rulings.csv`, `unchecked_jump_rulings.csv`;
+  `split_list_fixes.csv`, 48 rows). A price file carries a factor on the day
+  of a spin-off or a merger as if the shares had been split (Community
+  Health, 2 May 2016: 0.25, with 113 million shares before and after). Use
+  the two doors, never `own_splits` on its own:
+  - **`prices.share_splits`** for what scales a share count. The 35
+    spin-offs, the data error and the mergers scale none; three reverse
+    splits that came with spin-offs scale by the split's own one for three;
+    Silgan's two for one of 2017 and three two-for-ones of 2015 (Global
+    Payments, Edwards, Ross Stores), which no price file's list holds, are
+    added.
+  - **`prices.price_changes`** (with `fixed_closes`) for the adjusted closes.
+    `stretches_for` applies it to the fully adjusted closes that returns are
+    read from. **Anything else that reads adjusted closes must apply it
+    too.** The split-adjusted closes the engine reads for momentum are not
+    yet put through it: that is the loader of plan task 2.14.
+  What is left, each a known limit: SW (16 May 2016) is not settled, so
+  nothing is scaled and no return crosses the day; SunPower (November 2026)
+  is pending; a count restated before a split takes effect is scaled a
+  second time (3 name-months, all Aimco's in 2019, by 3%); after a merger
+  paid in shares the count in use stays the one from before the deal until
+  the next count is filed; the 23 spin-offs whose listed factor is over 1
+  keep Alpaca's own adjustment, which has not been compared with the
+  engine's; one Silgan dividend, ex on the day of the split the series
+  lacks, is understated by about 0.14%. A company number's counts can also
+  run across several keys (Alcoa, Arconic, Howmet), each key with its own
+  list. **Phase 0's market-cap correction, fixed, reads `share_splits`**
+  (`market_cap.phase0_correction_fixed`).
+- **A name's bars can be cut where no return may cross**: a join between two
+  price files that is not one share for one, or a day ruled "no return
+  across" (Ingersoll Rand, Johnson Controls, CIVI, SW, Arconic). The bars
+  before the day and the bars from it are separate stretches. Two member
+  months are ruled to have no return at all (`no_return_months.csv`: Alcoa,
+  November 2016; Arconic, April 2020).
+- **The 73 names' count is an average over a quarter.** On a sample of older
+  reports the classes' cover counts add up to it within 2% on 102 of 129
+  months and within 10% on 124. Where one of these names also has an
+  ordinary count (177 name-months), the two differ by more than 2% on 118.
+  The average is used regardless.
+- **Nothing checks an average except the plausibility range.** EchoStar's
+  average is filed in thousands in some reports; 14 of its name-months come
+  to 5 to 35 million dollars and get no market cap. An average wrong by a
+  factor that keeps it inside the range would pass.
+- **The 280 days make an average up to nine months old.** They are there
+  because an annual report gives no fourth-quarter average.
+- **Berkshire's 1,500** is cited from its report of 9 November 2026 and
+  applied to all 46 reports. As a check, each report's own average of
+  equivalent class A shares is within 5% of the cover total at 1,500 in 45
+  of them; the report of November 2018 tags no such average.
+- **Visa** has no figure in four annual reports (2015 to 2018); the
+  quarterly report before each covers those months, except January 2016.
+- **Filings are not carried across a change of company number** in the
+  share counts, though 13 changes are ruled "carried on" for the
+  fundamentals (`carried_on.csv`). The first count under a new number is
+  taken as it is.
+- **A shell company's own count is used while it is the newest**; the
+  plausibility check then takes the market cap away (Baker Hughes, Aspen
+  Technology, DXC, TechnipFMC, Viatris, Amcor, Corteva, Knife River, Smurfit
+  Westrock, Arris: 33 name-months).
+
+**What a workstream must do about it.** Report coverage by sector with every
+valuation or size result: Telecom / Media is missing 15% of its name-months.
+Say which rows rest on an average (`share_count_source`). Do not read a
+missing market cap as a small company.

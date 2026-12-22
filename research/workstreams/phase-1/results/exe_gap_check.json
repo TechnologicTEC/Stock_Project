@@ -1,0 +1,166 @@
+{
+  "run": {
+    "repo_commit": "16acc94fde72264871ce1885817a707036a437ce",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "days only: whether the lab reads a return or a momentum across EXE's gap; no return computed, nothing changed",
+  "the_gap": {
+    "last_traded_bar_before": "2020-06-26",
+    "first_traded_bar_after": "2021-02-10"
+  },
+  "each_key": {
+    "EXE": {
+      "1_the_stretches": [
+        {
+          "first": "2016-01-04",
+          "last": "2020-06-26",
+          "ends": "gone",
+          "why": "a gap of 229 days with no traded bar, to 2021-02-10"
+        },
+        {
+          "first": "2021-02-10",
+          "last": "2026-11-30",
+          "ends": "end of the bars",
+          "why": ""
+        }
+      ],
+      "1_confirmed": true,
+      "2_scoring_days_from_10_february_2021": 70,
+      "2_of_them_handed_a_bar_from_before_it": [],
+      "2_scoring_days_inside_the_gap": 8,
+      "2_newest_bar_handed_inside_the_gap": [
+        "2020-06-26"
+      ],
+      "2_confirmed": true,
+      "3_holds_that_reach_the_gap_by_horizon": {
+        "126: entered_before_the_gap": 6,
+        "126: entered_inside_the_gap": 8,
+        "21: entered_before_the_gap": 1,
+        "21: entered_inside_the_gap": 8,
+        "252: entered_before_the_gap": 12,
+        "252: entered_inside_the_gap": 8,
+        "63: entered_before_the_gap": 3,
+        "63: entered_inside_the_gap": 8
+      },
+      "3_of_them_reaching_a_bar_after_the_gap": [],
+      "3_confirmed": true,
+      "member_months_whose_hold_reaches_the_gap": {
+        "sp400, 126 trading days": [
+          {
+            "month": "2020-01",
+            "entry": "2020-01-02",
+            "last_day_of_the_hold": "2020-07-02",
+            "kind": "entered_before_the_gap"
+          },
+          {
+            "month": "2020-02",
+            "entry": "2020-02-03",
+            "last_day_of_the_hold": "2020-08-03",
+            "kind": "entered_before_the_gap"
+          }
+        ],
+        "sp400, 252 trading days": [
+          {
+            "month": "2019-07",
+            "entry": "2019-07-01",
+            "last_day_of_the_hold": "2020-06-30",
+            "kind": "entered_before_the_gap"
+          },
+          {
+            "month": "2019-08",
+            "entry": "2019-08-01",
+            "last_day_of_the_hold": "2020-07-31",
+            "kind": "entered_before_the_gap"
+          },
+          {
+            "month": "2019-09",
+            "entry": "2019-09-03",
+            "last_day_of_the_hold": "2020-09-01",
+            "kind": "entered_before_the_gap"
+          },
+          {
+            "month": "2019-10",
+            "entry": "2019-10-01",
+            "last_day_of_the_hold": "2020-09-30",
+            "kind": "entered_before_the_gap"
+          },
+          {
+            "month": "2019-11",
+            "entry": "2019-11-01",
+            "last_day_of_the_hold": "2020-11-02",
+            "kind": "entered_before_the_gap"
+          },
+          {
+            "month": "2019-12",
+            "entry": "2019-12-02",
+            "last_day_of_the_hold": "2020-12-01",
+            "kind": "entered_before_the_gap"
+          },
+          {
+            "month": "2020-01",
+            "entry": "2020-01-02",
+            "last_day_of_the_hold": "2020-12-31",
+            "kind": "entered_before_the_gap"
+          },
+          {
+            "month": "2020-02",
+            "entry": "2020-02-03",
+            "last_day_of_the_hold": "2021-02-02",
+            "kind": "entered_before_the_gap"
+          }
+        ]
+      },
+      "member_months_whose_hold_reaches_the_gap_counts": {
+        "sp400, 126 trading days": 2,
+        "sp400, 252 trading days": 8
+      }
+    },
+    "CHK": {
+      "1_the_stretches": [
+        {
+          "first": "2016-01-04",
+          "last": "2020-06-26",
+          "ends": "gone",
+          "why": "a gap of 229 days with no traded bar, to 2021-02-10"
+        },
+        {
+          "first": "2021-02-10",
+          "last": "2026-11-30",
+          "ends": "end of the bars",
+          "why": ""
+        }
+      ],
+      "1_confirmed": true,
+      "2_scoring_days_from_10_february_2021": 70,
+      "2_of_them_handed_a_bar_from_before_it": [],
+      "2_scoring_days_inside_the_gap": 8,
+      "2_newest_bar_handed_inside_the_gap": [
+        "2020-06-26"
+      ],
+      "2_confirmed": true,
+      "3_holds_that_reach_the_gap_by_horizon": {
+        "126: entered_before_the_gap": 6,
+        "126: entered_inside_the_gap": 8,
+        "21: entered_before_the_gap": 1,
+        "21: entered_inside_the_gap": 8,
+        "252: entered_before_the_gap": 12,
+        "252: entered_inside_the_gap": 8,
+        "63: entered_before_the_gap": 3,
+        "63: entered_inside_the_gap": 8
+      },
+      "3_of_them_reaching_a_bar_after_the_gap": [],
+      "3_confirmed": true,
+      "member_months_whose_hold_reaches_the_gap": {},
+      "member_months_whose_hold_reaches_the_gap_counts": {}
+    }
+  },
+  "confirmed_no_return_and_no_momentum_across_the_gap": true,
+  "not_settled": "the first stretch ends 'gone' (a hold that reaches the gap gets the return to its last traded close, the registered rule for a delisted name), not 'no return across' as CIVI's does (no return at all); they differ only on the member months listed"
+}

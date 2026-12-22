@@ -1,0 +1,1170 @@
+{
+  "run": {
+    "repo_commit": "c976c1d26e2808a66b4a7064ebf174f799aa3d8b",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "passages gathered for the lead to read; nothing is decided here",
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 72
+  },
+  "summary": {
+    "events": 13,
+    "companies_to_read": 14,
+    "filing_lists_not_saved": 0,
+    "current_reports": 60,
+    "annual_reports": 16,
+    "documents": 76,
+    "documents_not_saved": 72,
+    "not_confirmed_by_an_annual_report": [
+      [
+        "FMC",
+        "2019-03-04",
+        "0000945024"
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "key": "XRX",
+      "day": "2017-01-03",
+      "handed_out": "Conduent Incorporated",
+      "cik": "0001677703",
+      "company_name_in_its_filing_list": "CONDUENT Inc",
+      "read_as": "the company handed out",
+      "filed_an_annual_report_within_500_days_after": true,
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2017-01-03",
+          "accession": "0001193125-17-000332",
+          "document": "d260662d8k.htm",
+          "chars": 13280,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K/A",
+          "filed": "2017-01-05",
+          "accession": "0001193125-17-003098",
+          "document": "d310917d8ka.htm",
+          "chars": 3035,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2016-12-23",
+          "accession": "0001193125-16-803247",
+          "document": "d275811d8k.htm",
+          "chars": 4167,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2016-12-16",
+          "accession": "0001193125-16-795869",
+          "document": "d281432d8k.htm",
+          "chars": 3405,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2016-12-13",
+          "accession": "0001193125-16-791298",
+          "document": "d313486d8k.htm",
+          "chars": 4501,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2016-12-09",
+          "accession": "0001193125-16-789083",
+          "document": "d280613d8k.htm",
+          "chars": 15515,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2016-12-05",
+          "accession": "0001193125-16-784378",
+          "document": "d305758d8k.htm",
+          "chars": 7385,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "10-K",
+          "filed": "2017-03-10",
+          "accession": "0001677703-17-000006",
+          "document": "conduent-123116x10xk.htm",
+          "chars": 406153,
+          "the_word_symbol_occurs": 2,
+          "passages": [
+            "As a result of the spin-off, we now operate as an independent, publicly traded company on the New York Stock Exchange, under the ticker \"CNDT\"",
+            "MARKET FOR THE REGISTRANT'S COMMON EQUITY, RELATED STOCKHOLDER MATTERS AND ISSUER PURCHASES OF EQUITY SECURITIES Stock Exchange Information The common stock of Conduent Incorporated is listed on the New York Stock Exchange (\"NYSE\") with the ticker symbol \"CNDT",
+            "Separation On December 31, 2016, Conduent Incorporated completed its Separation from Xerox Corporation and is now an independent public company trading on the New York Stock Exchange under the symbol \"CNDT\""
+          ],
+          "the_words_for_each_or_for_every_occur": 25,
+          "rate_passages": []
+        }
+      ]
+    },
+    {
+      "key": "HPE",
+      "day": "2017-04-03",
+      "handed_out": "DXC",
+      "cik": "0001688568",
+      "company_name_in_its_filing_list": "DXC Technology Co",
+      "read_as": "the acquirer",
+      "filed_an_annual_report_within_500_days_after": true,
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2017-04-06",
+          "accession": "0001193125-17-112036",
+          "document": "d250548d8k.htm",
+          "chars": 9469,
+          "the_word_symbol_occurs": 1,
+          "passages": [
+            "As a result of the Spin-Off, DXC is now an independent public company, and its common stock began regular-way trading under the symbol \u201cDXC\u201d on the New York Stock Exchange (the \u201c NYSE \u201d) on April 3, 2017"
+          ],
+          "the_words_for_each_or_for_every_occur": 2,
+          "rate_passages": [
+            "085904 shares of DXC Common Stock for every one share of HPE common stock held at the close of business on the record date",
+            "In the Merger, CSC stockholders received one share of DXC Common Stock for every one share of CSC common stock held immediately prior to the Merger"
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2017-04-06",
+          "accession": "0001193125-17-113595",
+          "document": "d371552d8k.htm",
+          "chars": 42642,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 2,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2017-03-27",
+          "accession": "0001193125-17-097766",
+          "document": "d365812d8k.htm",
+          "chars": 6675,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2017-03-08",
+          "accession": "0001193125-17-073915",
+          "document": "d356807d8k.htm",
+          "chars": 9302,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "10-K",
+          "filed": "2018-05-29",
+          "accession": "0001688568-18-000036",
+          "document": "dxcfy1810-k.htm",
+          "chars": 480075,
+          "the_word_symbol_occurs": 3,
+          "passages": [
+            "DXC common stock began regular-way trading under the symbol \u201cDXC\u201d on the New York Stock Exchange on April 3, 2017",
+            "MARKET FOR REGISTRANT'S COMMON EQUITY, RELATED STOCKHOLDER MATTERS AND ISSUER PURCHASES OF EQUITY SECURITIES Market Information Our common stock has been listed on the New York Stock Exchange (\"NYSE\") under the symbol \"DXC\" since April 3, 2017",
+            "DXC common stock began regular-way trading under the symbol \"DXC\" on the New York Stock Exchange on April 3, 2017"
+          ],
+          "the_words_for_each_or_for_every_occur": 15,
+          "rate_passages": [
+            "CSC stockholders received one share of DXC common stock for every one share of CSC common stock held immediately prior to the HPES Merger"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "HPE",
+      "day": "2017-09-01",
+      "handed_out": "Micro Focus",
+      "cik": "0001359711",
+      "company_name_in_its_filing_list": "MICRO FOCUS INTERNATIONAL PLC",
+      "read_as": "the acquirer",
+      "filed_an_annual_report_within_500_days_after": true,
+      "documents": [
+        {
+          "form": "6-K",
+          "filed": "2017-09-01",
+          "accession": "0001567619-17-001824",
+          "document": "s001845x2_6k.htm",
+          "chars": 1810,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "6-K",
+          "filed": "2017-08-31",
+          "accession": "0001654954-17-008034",
+          "document": "a4869p.htm",
+          "chars": 3370,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "6-K",
+          "filed": "2017-08-30",
+          "accession": "0001567619-17-001797",
+          "document": "s001845x3_6k.htm",
+          "chars": 1781,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "6-K",
+          "filed": "2017-09-05",
+          "accession": "0001654954-17-008105",
+          "document": "a7156p.htm",
+          "chars": 5234,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "6-K",
+          "filed": "2017-09-05",
+          "accession": "0001654954-17-008109",
+          "document": "a7343p.htm",
+          "chars": 4897,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "6-K",
+          "filed": "2017-09-05",
+          "accession": "0001654954-17-008111",
+          "document": "a7862p.htm",
+          "chars": 10304,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "6-K",
+          "filed": "2017-09-05",
+          "accession": "0001654954-17-008113",
+          "document": "a8558p.htm",
+          "chars": 6370,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "6-K",
+          "filed": "2017-09-05",
+          "accession": "0001654954-17-008115",
+          "document": "a8689p.htm",
+          "chars": 7512,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "6-K",
+          "filed": "2017-09-06",
+          "accession": "0001654954-17-008156",
+          "document": "a9511p.htm",
+          "chars": 6753,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "6-K",
+          "filed": "2017-09-06",
+          "accession": "0001654954-17-008158",
+          "document": "a9506p.htm",
+          "chars": 19208,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "6-K",
+          "filed": "2017-09-07",
+          "accession": "0001654954-17-008205",
+          "document": "a0364q.htm",
+          "chars": 4612,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "6-K",
+          "filed": "2017-09-07",
+          "accession": "0001654954-17-008219",
+          "document": "a1596q.htm",
+          "chars": 3883,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "6-K",
+          "filed": "2017-09-07",
+          "accession": "0001654954-17-008223",
+          "document": "a1599q.htm",
+          "chars": 3889,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "6-K",
+          "filed": "2017-09-07",
+          "accession": "0001654954-17-008225",
+          "document": "a1601q.htm",
+          "chars": 3889,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "6-K",
+          "filed": "2017-09-07",
+          "accession": "0001654954-17-008227",
+          "document": "a1623q.htm",
+          "chars": 3917,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "20-F",
+          "filed": "2018-01-26",
+          "accession": "0001140361-18-003351",
+          "document": "s002031x1_20f.htm",
+          "chars": 195569,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 5,
+          "rate_passages": []
+        }
+      ]
+    },
+    {
+      "key": "HSIC",
+      "day": "2019-02-08",
+      "handed_out": "Covetrus",
+      "cik": "0001752836",
+      "company_name_in_its_filing_list": "COVETRUS, INC.",
+      "read_as": "the company handed out",
+      "filed_an_annual_report_within_500_days_after": true,
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2019-02-07",
+          "accession": "0001193125-19-030866",
+          "document": "d701454d8k.htm",
+          "chars": 62726,
+          "the_word_symbol_occurs": 2,
+          "passages": [
+            "The Common Stock was approved for listing on the Nasdaq Global Select Market and, on February 4, 2019, the date the Form S-4/S-1 became effective, trading of the Common Stock began on a \u201cwhen-issued\u201d basis under the symbol \u201cCVETV\u201d and such trading continued through February 7, 2019",
+            "\u201cRegular way\u201d trading in the Common Stock will begin on February 8, 2019 under the symbol \u201cCVET\u201d"
+          ],
+          "the_words_for_each_or_for_every_occur": 5,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2019-02-04",
+          "accession": "0001193125-19-026358",
+          "document": "d702637d8k.htm",
+          "chars": 2820,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "10-K",
+          "filed": "2019-03-29",
+          "accession": "0001193125-19-092756",
+          "document": "d728406d10k.htm",
+          "chars": 406087,
+          "the_word_symbol_occurs": 4,
+          "passages": [
+            "Covetrus common stock began regular-way trading under the symbol \u201cCVET\u201d on the Nasdaq Global Select Stock Market on February 8, 2019",
+            "A limited market, commonly known as a \u201cwhen-issued\u201d trading market, for our common stock developed on February 4, 2019 under the symbol \u201cCVETV,\u201d and \u201cregular-way\u201d trading of our common stock began on February 8, 2019",
+            "Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities Our common stock has been listed on the Nasdaq Global Select Market under the symbol \u201cCVET\u201d since February 8, 2019",
+            "A \u201cwhen-issued\u201d trading market for our common stock existed between February 4, 2019 and February 7, 2019 under the symbol \u201cCVETV\u201d"
+          ],
+          "the_words_for_each_or_for_every_occur": 16,
+          "rate_passages": []
+        }
+      ]
+    },
+    {
+      "key": "DELL",
+      "day": "2021-11-02",
+      "handed_out": "VMware",
+      "cik": "0001124610",
+      "company_name_in_its_filing_list": "VMWARE LLC",
+      "read_as": "the company handed out",
+      "filed_an_annual_report_within_500_days_after": true,
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2021-11-01",
+          "accession": "0001193125-21-314362",
+          "document": "d251404d8k.htm",
+          "chars": 10833,
+          "the_word_symbol_occurs": 1,
+          "passages": [
+            "13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A common stock VMW New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the"
+          ],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2021-11-01",
+          "accession": "0001193125-21-315510",
+          "document": "d251333d8k.htm",
+          "chars": 13026,
+          "the_word_symbol_occurs": 2,
+          "passages": [
+            "13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A common stock VMW New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the",
+            "Upon completion of the Transactions, the Class A Common Stock became the sole outstanding class of Common Stock and will continue to trade on the New York Stock Exchange under the symbol \u201cVMW\u201d"
+          ],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2021-10-19",
+          "accession": "0001124610-21-000059",
+          "document": "vmw-20211019.htm",
+          "chars": 7347,
+          "the_word_symbol_occurs": 1,
+          "passages": [
+            "13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A common stock VMW New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the"
+          ],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2021-10-07",
+          "accession": "0001124610-21-000056",
+          "document": "vmw-20211007.htm",
+          "chars": 11726,
+          "the_word_symbol_occurs": 1,
+          "passages": [
+            "13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A common stock VMW New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the"
+          ],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "10-K",
+          "filed": "2021-03-26",
+          "accession": "0001124610-21-000015",
+          "document": "vmw-20210129.htm",
+          "chars": 465153,
+          "the_word_symbol_occurs": 2,
+          "passages": [
+            "ress of principal executive offices) (Zip Code) ( 650 ) 427-5000 (Registrant\u2019s telephone number, including area code) _____________________________________________________ Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A common stock VMW New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None Indicate by a check mark if the registra",
+            "01 per share, trades on the New York Stock Exchange under the symbol VMW"
+          ],
+          "the_words_for_each_or_for_every_occur": 5,
+          "rate_passages": [
+            "1 billion of VMware\u2019s Class B common stock for Pivotal\u2019s Class B common stock held by Dell, at an exchange ratio of 0"
+          ]
+        },
+        {
+          "form": "10-K",
+          "filed": "2022-03-24",
+          "accession": "0001124610-22-000009",
+          "document": "vmw-20220128.htm",
+          "chars": 463655,
+          "the_word_symbol_occurs": 2,
+          "passages": [
+            "ress of principal executive offices) (Zip Code) ( 650 ) 427-5000 (Registrant\u2019s telephone number, including area code) _____________________________________________________ Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A common stock VMW New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None Indicate by a check mark if the registra",
+            "01 per share (\u201cClass A Stock\u201d), trades on the New York Stock Exchange under the symbol VMW"
+          ],
+          "the_words_for_each_or_for_every_occur": 5,
+          "rate_passages": [
+            "1 billion of VMware\u2019s Class B Stock for Pivotal\u2019s Class B common stock held by Dell, at an exchange ratio of 0"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "AIV",
+      "day": "2020-12-15",
+      "handed_out": "Apartment Income REIT Corp.",
+      "cik": "0001820877",
+      "company_name_in_its_filing_list": "Apartment Income REIT Corp.",
+      "read_as": "the company handed out",
+      "filed_an_annual_report_within_500_days_after": true,
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2020-12-15",
+          "accession": "0001193125-20-317473",
+          "document": "d932189d8k.htm",
+          "chars": 27989,
+          "the_word_symbol_occurs": 1,
+          "passages": [
+            "13e-4(c)) Securities registered pursuant to section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Apartment Income REIT Corp"
+          ],
+          "the_words_for_each_or_for_every_occur": 1,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2020-12-21",
+          "accession": "0001193125-20-321741",
+          "document": "d58990d8k.htm",
+          "chars": 5883,
+          "the_word_symbol_occurs": 1,
+          "passages": [
+            "13e-4(c)) Securities registered pursuant to section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Apartment Income REIT Corp"
+          ],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2020-12-22",
+          "accession": "0001564590-20-058058",
+          "document": "airc-8k_20201221.htm",
+          "chars": 4098,
+          "the_word_symbol_occurs": 1,
+          "passages": [
+            "13e-4(c)) Securities registered pursuant to section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Apartment Income REIT Corp"
+          ],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2020-11-30",
+          "accession": "0001193125-20-305781",
+          "document": "d17437d8k.htm",
+          "chars": 10472,
+          "the_word_symbol_occurs": 1,
+          "passages": [
+            "13e-4(c)) Securities registered pursuant to section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Apartment Income REIT Corp"
+          ],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "10-K",
+          "filed": "2021-03-15",
+          "accession": "0001564590-21-012964",
+          "document": "airc-10k_20201231.htm",
+          "chars": 412732,
+          "the_word_symbol_occurs": 2,
+          "passages": [
+            "Ulster Street , Suite 1700 Denver , Colorado 80237 (Zip Code) (Address of principal executive offices) Registrant\u2019s telephone number, including area code ( 303 ) 757-8101 Securities registered pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Class A Common Stock (Apartment Income REIT Corp",
+            "MARKET FOR THE REGISTRANT\u2019S COMMON EQUITY, RELATED STOCKHOLDER MATTERS, AND ISSUER PURCHASES OF EQUITY SECURITIES AIR AIR\u2019s Common Stock began \u201cregular way\u201d trading on the NYSE under the symbol \u201cAIRC\u201d on December 15, 2020"
+          ],
+          "the_words_for_each_or_for_every_occur": 21,
+          "rate_passages": [
+            "(\u201cAIR\u201d) was created when Apartment Investment and Management Company (\u201cAimco\u201d) completed the separation, which was effected by way of a pro rata distribution, in which stockholders received one share of AIR common stock for every one share of Aimco common stock held as of the close of business on December 5, 2020",
+            "Such shares are issued based on an exchange ratio of one share for each common OP Unit",
+            "Unregistered Sales of Equity Securities On December 15, 2020, we completed the Separation through a pro rata distribution, in which unitholders received one share of AIR common OP Units for every one share of Aimco common OP Units held as of the close of business on December 5, 2020",
+            "We completed the Separation, which was effected by way of a pro rata distribution, in which stockholders received one share of AIR common stock for every one share of Aimco common stock held as of the close of business on the record date",
+            "Stockholders of AIR\u2019s Predecessor received one share of Class A common stock of AIR for every one share of Class A common stock of AIR\u2019s Predecessor held as of the close of business on the record date, and received cash in lieu of fractional shares of Class A common stock of AIR"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "VNO",
+      "day": "2017-07-18",
+      "handed_out": "JBG SMITH",
+      "cik": "0001689796",
+      "company_name_in_its_filing_list": "JBG SMITH Properties",
+      "read_as": "the company handed out",
+      "filed_an_annual_report_within_500_days_after": true,
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2017-07-21",
+          "accession": "0001104659-17-046321",
+          "document": "a17-17912_18k.htm",
+          "chars": 29642,
+          "the_word_symbol_occurs": 1,
+          "passages": [
+            "The Company is now an independent public company trading under the symbol \u201cJBGS\u201d on the New York Stock Exchange"
+          ],
+          "the_words_for_each_or_for_every_occur": 2,
+          "rate_passages": [
+            "In the Spin-Off, Vornado distributed one common share of the Company for every two common shares of Vornado, and VRLP distributed one common limited partnership unit of JBG SMITH LP for every two common limited partnership units of VRLP"
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2017-06-27",
+          "accession": "0001047469-17-004268",
+          "document": "a2232527z8-k.htm",
+          "chars": 3062,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "10-K",
+          "filed": "2018-03-12",
+          "accession": "0001689796-18-000004",
+          "document": "jbgs-123117x10xk.htm",
+          "chars": 439223,
+          "the_word_symbol_occurs": 1,
+          "passages": [
+            "MARKET FOR REGISTRANT\u2019S COMMON EQUITY, RELATED STOCKHOLDER MATTERS AND ISSUER PURCHASES OF EQUITY SECURITIES Market Information and Dividends Our common shares began regular way trading on the New York Stock Exchange, or NYSE, on July 18, 2017, under the symbol \"JBGS"
+          ],
+          "the_words_for_each_or_for_every_occur": 32,
+          "rate_passages": [
+            "79 The fair value of the common shares and OP Units purchase consideration was determined as follows (i n thousands, except exchange ratio and price per share/unit): Outstanding common shares and common limited partnership units prior to the Combination 100,571 Exchange ratio (1) 2",
+            "OP Units due to transfer restrictions (43,303 ) Portion of consideration attributable to performance of future services (3) (110,591 ) Fair value of common shares and OP Units purchase consideration $ 1,224,886 ____________________ (1) Represents the implied exchange ratio of one common share and OP Unit of JBG SMITH for 2"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "DXC",
+      "day": "2018-06-01",
+      "handed_out": "Perspecta",
+      "cik": "0001724670",
+      "company_name_in_its_filing_list": "Perspecta Inc.",
+      "read_as": "the company handed out",
+      "filed_an_annual_report_within_500_days_after": true,
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2018-06-06",
+          "accession": "0001193125-18-185743",
+          "document": "d452443d8k.htm",
+          "chars": 41780,
+          "the_word_symbol_occurs": 1,
+          "passages": [
+            "As a result of the Spin-Off, Perspecta is now an independent public company, and its common stock began regular-way trading under the symbol \u201cPRSP\u201d on the New York Stock Exchange (the \u201c NYSE \u201d) on June 1, 2018"
+          ],
+          "the_words_for_each_or_for_every_occur": 3,
+          "rate_passages": [
+            "In the Distribution, DXC stockholders received one share of Perspecta Common Stock for every two shares of DXC common stock held at the close of business on the record date"
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2018-05-25",
+          "accession": "0001193125-18-174223",
+          "document": "d594824d8k.htm",
+          "chars": 5506,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "10-K",
+          "filed": "2018-06-29",
+          "accession": "0001724670-18-000008",
+          "document": "usps10-k.htm",
+          "chars": 485115,
+          "the_word_symbol_occurs": 3,
+          "passages": [
+            "MARKET FOR REGISTRANT'S COMMON EQUITY, RELATED STOCKHOLDER MATTERS AND ISSUER PURCHASES OF EQUITY SECURITIES Market Information Our common stock has been listed on the New York Stock Exchange under the symbol \"PRSP\" since June 1, 2018",
+            "Perspecta\u2019s common stock began regular-way trading on the New York Stock Exchange on June 1, 2018 under the ticker symbol \u201cPRSP\u201d",
+            "Perspecta's common stock began regular-way trading under the symbol \"PRSP\" on the New York Stock Exchange on June 1, 2018"
+          ],
+          "the_words_for_each_or_for_every_occur": 12,
+          "rate_passages": [
+            "In the Distribution, DXC stockholders received one share of Perspecta Common Stock for every two shares of DXC common stock held at the close of business on May 25, 2018"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "HON",
+      "day": "2018-10-01",
+      "handed_out": "Garrett Motion Inc.",
+      "cik": "0001735707",
+      "company_name_in_its_filing_list": "Garrett Motion Inc.",
+      "read_as": "the company handed out",
+      "filed_an_annual_report_within_500_days_after": true,
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2018-10-01",
+          "accession": "0001193125-18-288687",
+          "document": "d622124d8k.htm",
+          "chars": 47942,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 5,
+          "rate_passages": [
+            "The distribution was paid in the amount of one share of the Company\u2019s common stock for every ten shares of Honeywell common stock (the \u201c Distribution \u201d) owned by Honeywell\u2019s stockholders as of 5:00 p",
+            "Following the Distribution Date, the distribution agent will electronically deliver the shares of our common stock to Honeywell stockholders based on the distribution ratio"
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2018-10-01",
+          "accession": "0001193125-18-289579",
+          "document": "d632576d8k.htm",
+          "chars": 2562,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2018-09-21",
+          "accession": "0001193125-18-280079",
+          "document": "d526536d8k.htm",
+          "chars": 7216,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2018-09-14",
+          "accession": "0001193125-18-273578",
+          "document": "d626772d8k.htm",
+          "chars": 14223,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2018-09-07",
+          "accession": "0001193125-18-269183",
+          "document": "d618972d8k.htm",
+          "chars": 2977,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "10-K",
+          "filed": "2019-03-01",
+          "accession": "0001564590-19-005824",
+          "document": "gtx-10k_20181231.htm",
+          "chars": 401749,
+          "the_word_symbol_occurs": 4,
+          "passages": [
+            "In connection with the Spin-Off, Garrett\u00b4s common stock began trading \u201cregular-way\u201d under the ticker symbol \u201cGTX\u201d on the New York Stock Exchange on October 1, 2018",
+            "In connection with the separation, our common stock began trading \"regular-way\" under the ticker symbol \"GTX\" on the New York Stock Exchange on October 1, 2018",
+            "In connection with the separation, Garrett\u00b4s common stock began trading \u201cregular-way\u201d under the ticker symbol \u201cGTX\u201d on the New York Stock Exchange on October 1, 2018"
+          ],
+          "the_words_for_each_or_for_every_occur": 13,
+          "rate_passages": [
+            "Each Honeywell stockholder of record received one share of Garrett common stock for every 10 shares of Honeywell common stock held on the record date",
+            "Each Honeywell stockholder of record received one share of our common stock for every 10 shares of Honeywell common stock held on the record date"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "HON",
+      "day": "2018-10-29",
+      "handed_out": "Resideo Technologies, Inc.",
+      "cik": "0001740332",
+      "company_name_in_its_filing_list": "RESIDEO TECHNOLOGIES, INC.",
+      "read_as": "the company handed out",
+      "filed_an_annual_report_within_500_days_after": true,
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2018-10-29",
+          "accession": "0001193125-18-309912",
+          "document": "d629647d8k.htm",
+          "chars": 8402,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 1,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K/A",
+          "filed": "2018-10-29",
+          "accession": "0001193125-18-310719",
+          "document": "d627996d8ka.htm",
+          "chars": 3301,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2018-10-25",
+          "accession": "0001193125-18-307855",
+          "document": "d644857d8k.htm",
+          "chars": 12399,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 1,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2018-10-19",
+          "accession": "0001193125-18-303216",
+          "document": "d623394d8k.htm",
+          "chars": 31306,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 2,
+          "rate_passages": [
+            "Following the Share Distribution Date, the distribution agent will electronically deliver the shares of our common stock to Honeywell stockholders based on the distribution ratio"
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2018-11-08",
+          "accession": "0001193125-18-321988",
+          "document": "d648172d8k.htm",
+          "chars": 3836,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2018-10-15",
+          "accession": "0001193125-18-298894",
+          "document": "d637091d8k.htm",
+          "chars": 12579,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2018-10-10",
+          "accession": "0001193125-18-296364",
+          "document": "d617866d8k.htm",
+          "chars": 3554,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2018-10-05",
+          "accession": "0001193125-18-293448",
+          "document": "d602902d8k.htm",
+          "chars": 5831,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "10-K",
+          "filed": "2019-03-18",
+          "accession": "0001564590-19-008280",
+          "document": "rezi-10k_20181231.htm",
+          "chars": 427398,
+          "the_word_symbol_occurs": 5,
+          "passages": [
+            "We began trading \u201cregular way\u201d under the ticker symbol \u201cREZI\u201d on the New York Stock Exchange on October 29, 2018",
+            "Solely for convenience, certain of our trademarks, service marks, trade names and copyrights referred to in this Form 10-K are listed without the \u2122, \u00ae or \u00a9 symbols, but such references do not constitute a waiver of any rights that might be associated with the respective trademarks, service marks, trade names and copyrights included or referred to in this Form 1",
+            "Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities Our common stock is traded on the New York Stock Exchange under the symbol \u201cREZI\u201d",
+            "The Company began trading \u201cregular way\u201d under the ticker symbol \u201cREZI\u201d on the New York Stock Exchange on October 29, 2018"
+          ],
+          "the_words_for_each_or_for_every_occur": 15,
+          "rate_passages": [
+            "Summary of Restricted Stock Unit Activity Restricted stock unit (\u201cRSU\u201d) awards entitle the holder to receive one share of common stock for each unit when the units vest"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "FMC",
+      "day": "2019-03-04",
+      "handed_out": "Livent Corporation",
+      "cik": "0001742924",
+      "company_name_in_its_filing_list": "Livent Corp.",
+      "read_as": "the company handed out",
+      "filed_an_annual_report_within_500_days_after": true,
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2019-03-01",
+          "accession": "0001742924-19-000016",
+          "document": "liventcaoannouncement.htm",
+          "chars": 5601,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2019-02-12",
+          "accession": "0001742924-19-000006",
+          "document": "livent1231188k.htm",
+          "chars": 2755,
+          "the_word_symbol_occurs": 0,
+          "passages": [],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "10-K",
+          "filed": "2019-02-28",
+          "accession": "0001742924-19-000013",
+          "document": "livent201810k.htm",
+          "chars": 332099,
+          "the_word_symbol_occurs": 4,
+          "passages": [
+            "Our common stock is listed on the New York Stock Exchange (the \u201cNYSE\u201d) under the symbol \u201cLTHM",
+            "001 par value is traded on the New York Stock Exchange (Symbol: LTHM)"
+          ],
+          "the_words_for_each_or_for_every_occur": 10,
+          "rate_passages": []
+        },
+        {
+          "form": "10-K",
+          "filed": "2020-02-28",
+          "accession": "0001742924-20-000012",
+          "document": "livent201910-k.htm",
+          "chars": 353559,
+          "the_word_symbol_occurs": 3,
+          "passages": [
+            "l executive offices) (Zip Code) Registrant\u2019s telephone number, including area code: 215-299-6000 __________________________________________________________________________ Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol (s) Name of each exchange on which registered Common Stock, $0",
+            "001 par value is traded on the New York Stock Exchange (Symbol: LTHM)",
+            "Our common stock is listed on the New York Stock Exchange (the \u201cNYSE\u201d) under the symbol \u201cLTHM"
+          ],
+          "the_words_for_each_or_for_every_occur": 9,
+          "rate_passages": []
+        }
+      ]
+    },
+    {
+      "key": "FMC",
+      "day": "2019-03-04",
+      "handed_out": "Livent Corporation",
+      "cik": "0000945024",
+      "company_name_in_its_filing_list": "LIVENT INC",
+      "read_as": "the company handed out",
+      "filed_an_annual_report_within_500_days_after": false,
+      "documents": []
+    },
+    {
+      "key": "VFC",
+      "day": "2019-05-23",
+      "handed_out": "Kontoor Brands",
+      "cik": "0001760965",
+      "company_name_in_its_filing_list": "Kontoor Brands, Inc.",
+      "read_as": "the company handed out",
+      "filed_an_annual_report_within_500_days_after": true,
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2019-05-23",
+          "accession": "0001193125-19-155386",
+          "document": "d749655d8k.htm",
+          "chars": 31880,
+          "the_word_symbol_occurs": 1,
+          "passages": [
+            "13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on which Registered Common Stock, no par value KTB New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405"
+          ],
+          "the_words_for_each_or_for_every_occur": 3,
+          "rate_passages": [
+            "VF stockholders of record received one share of Kontoor Brands common stock for every seven shares of VF common stock",
+            "On the Distribution Date, each of the stockholders of the Company received one share of Kontoor Brands for every seven shares of VF\u2019s common stock held by such stockholder on the Record Date",
+            "VF holders of record received one share of Kontoor Brands common stock for every seven shares of VF common stock"
+          ]
+        },
+        {
+          "form": "10-K",
+          "filed": "2020-03-11",
+          "accession": "0001760965-20-000010",
+          "document": "kontoor201910-k1.htm",
+          "chars": 398500,
+          "the_word_symbol_occurs": 3,
+          "passages": [
+            "Elm Street Greensboro , North Carolina 27401 (Address of principal executive offices) ( 336 ) 332-3400 (Registrant\u2019s telephone number, including area code) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading symbol(s) Name of each exchange on which registered Common Stock, No Par Value KTB New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the regi",
+            "Market for Common Stock Kontoor\u2019s Common Stock is listed on the NYSE under the symbol \u201cKTB\u201d"
+          ],
+          "the_words_for_each_or_for_every_occur": 16,
+          "rate_passages": [
+            "The spin-off transaction (the \"Separation\") was effected through a pro-rata distribution to VF shareholders of one share of Kontoor common stock for every seven shares of VF common stock held on the record date of May 10, 2019",
+            "On May 22, 2019, the Separation was effected through a pro-rata distribution of one share of the Company's common stock for every seven shares of VF common stock held at the close of business on the record date of May 10, 2019",
+            "On May 22, 2019, the Separation from VF was effected through a pro-rata distribution of one share of the Company's common stock for every seven shares of VF common stock held at the close of business on the record date of May 10, 2019"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TT",
+      "day": "2020-03-02",
+      "handed_out": "Ingersoll Rand Inc.",
+      "cik": "0001699150",
+      "company_name_in_its_filing_list": "Ingersoll Rand Inc.",
+      "read_as": "the acquirer",
+      "filed_an_annual_report_within_500_days_after": true,
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2020-03-04",
+          "accession": "0001140361-20-004816",
+          "document": "form8k.htm",
+          "chars": 31042,
+          "the_word_symbol_occurs": 4,
+          "passages": [
+            "13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, Par Value $0",
+            "Change of Ticker Symbol In connection with the change of the Company\u2019s name, the Company common stock, which trades on the New York Stock Exchange (\u201cNYSE\u201d), ceased trading under the ticker symbol \u201cGDI\u201d on Friday, February 28, 2020 and, on March 2, 2020, commenced trading under the ticker symbol \u201cIR\u201d"
+          ],
+          "the_words_for_each_or_for_every_occur": 1,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2020-02-25",
+          "accession": "0001140361-20-003947",
+          "document": "form8k.htm",
+          "chars": 6343,
+          "the_word_symbol_occurs": 1,
+          "passages": [
+            "\u2610 Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0"
+          ],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2020-02-20",
+          "accession": "0001140361-20-003708",
+          "document": "form8k.htm",
+          "chars": 4101,
+          "the_word_symbol_occurs": 1,
+          "passages": [
+            "13e\u2212 4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0"
+          ],
+          "the_words_for_each_or_for_every_occur": 0,
+          "rate_passages": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2020-02-13",
+          "accession": "0001140361-20-003023",
+          "document": "nc10008488x2_8k.htm",
+          "chars": 25764,
+          "the_word_symbol_occurs": 1,
+          "passages": [
+            "13e\u2212 4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock , Par Value $0"
+          ],
+          "the_words_for_each_or_for_every_occur": 2,
+          "rate_passages": [
+            "igation Certain Financial Projections The following paragraph on page 74 is hereby amended by adding the following bolded and underlined text: Gardner Denver Adjustments to Ingersoll Rand Financial Projections For purposes of Baird\u2019s financial analysis of the exchange ratio provided for in the merger pursuant to the Merger Agreement, which was reviewed with Gardner Denver\u2019s board of directors, Gardner Denver management calculated (i) Unlevered Free Cash Flows of the Ingersoll Rand Industri",
+            "ence of the second full paragraph on page 80 is hereby amended by adding the following bolded and underlined text: The summation of the present values of the unlevered free cash flows, excluding the Expected Synergies (as set forth below in the Implied Merger Exchange Ratio Analyses) , and the present values of the terminal values implied enterprise values ranging from $7,926",
+            "Assuming that there are 239,596,850 238,401,033 outstanding shares of Ingersoll Rand Industrial common stock and one share of Ingersoll Rand Industrial common stock was distributed for each ordinary share of Ingersoll Rand , the exchange ratio would equal 1",
+            "The actual exchange ratio will depend on the aggregate number of shares of Gardner Denver common stock outstanding on a fully-diluted, as-converted and as-exercised basis and the number of shares of Ingersoll Rand Industrial common stock issued"
+          ]
+        },
+        {
+          "form": "10-K",
+          "filed": "2020-02-26",
+          "accession": "0001140361-20-004146",
+          "document": "form10k.htm",
+          "chars": 447997,
+          "the_word_symbol_occurs": 5,
+          "passages": [
+            "rie Street, Suite 500 Milwaukee , Wisconsin 53202 (Address of Principal Executive Offices) (Zip Code) ( 414 ) 212-4700 (Registrant\u2019s Telephone Number, Including Area Code) Securities Registered Pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock, $0",
+            "Following the Merger, the combined company is expected to be renamed and operate under the Ingersoll Rand name and its common stock is expected to be listed on the New York Stock Exchange under Ingersoll Rand\u2019s existing ticker symbol \u201cIR",
+            "Our common stock is listed on the New York Stock Exchange under the symbol \u201cGDI\u201d and our principal executive offices are located at 222 East Erie Street, Suite 500, Milwaukee, Wisconsin 53202",
+            "01 par value per share, trades on the New York Stock Exchange (\u201cNYSE\u201d) under the symbol \u201cGDI"
+          ],
+          "the_words_for_each_or_for_every_occur": 11,
+          "rate_passages": [
+            "The number of shares to be issued to Ingersoll Rand Industrial stockholders is based on the exchange ratio set forth in the Merger Agreement"
+          ]
+        },
+        {
+          "form": "10-K",
+          "filed": "2021-02-26",
+          "accession": "0001628280-21-003454",
+          "document": "gdi-20201231.htm",
+          "chars": 487213,
+          "the_word_symbol_occurs": 2,
+          "passages": [
+            "Executive Offices) (Zip Code) Registrant\u2019s Telephone Number, Including Area Code: ( 704 ) 655-4000 _______________________________________________________________________ Securities Registered Pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock, $0",
+            "01 par value per share, trades on the New York Stock Exchange (\u201cNYSE\u201d) under the symbol \u201cIR"
+          ],
+          "the_words_for_each_or_for_every_occur": 10,
+          "rate_passages": [
+            "ustrial As of the acquisition date of February 29, 2020, Ingersoll Rand Industrial employees\u2019 unvested equity awards and a limited number of vested awards were converted into equity awards denominated in shares of the Company\u2019s common stock based on a defined exchange ratio",
+            "For converted stock options, the exercise price per share of the converted award was equal to the exercise price per share of the stock option award immediately prior to the completion of the acquisition divided by the exchange ratio"
+          ]
+        }
+      ]
+    }
+  ]
+}

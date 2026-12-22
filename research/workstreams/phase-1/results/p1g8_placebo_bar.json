@@ -1,0 +1,179 @@
+{
+  "run": {
+    "repo_commit": "d6117aeb5a5b8ed463e1f98b4a3fe01ab6f8aac2",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, research/registry/phase-1.yaml (P1-G8) and research/CHANGELOG.md ('a fresh session, 5:30pm'), all committed before the run",
+  "what_this_is": "a check of the tool on noise, on the real returns; not a test of a signal",
+  "seed": 26120808,
+  "noise_blocks": 10,
+  "features_a_block": 400,
+  "noise_features": 4000,
+  "the_fresh_block": 10,
+  "step": 21,
+  "holds": [
+    21,
+    63,
+    126
+  ],
+  "months": [
+    "2021-11",
+    "2024-05"
+  ],
+  "n_months": 31,
+  "the_windows_first_month": "2021-11",
+  "names_drawn_for": 544,
+  "months_by_hold": {
+    "21": {
+      "counted": 31,
+      "first": "2021-11",
+      "last": "2024-05",
+      "dropped": {},
+      "rows": 15607,
+      "rows_with_a_return": 15500
+    },
+    "63": {
+      "counted": 29,
+      "first": "2021-11",
+      "last": "2024-03",
+      "dropped": {
+        "crosses into lockbox": 2
+      },
+      "rows": 14601,
+      "rows_with_a_return": 14500
+    },
+    "126": {
+      "counted": 25,
+      "first": "2021-11",
+      "last": "2023-11",
+      "dropped": {
+        "crosses into lockbox": 6
+      },
+      "rows": 12589,
+      "rows_with_a_return": 12500
+    }
+  },
+  "the_returns_tables_are_the_ones_already_measured_on": true,
+  "accepted": {
+    "sticky": [
+      12,
+      29
+    ],
+    "plain_at_most": 29,
+    "at": "each of the three holds"
+  },
+  "by_hold": {
+    "21": {
+      "dates": 31,
+      "students_bar": 2.0422724563012378,
+      "noise_bar": 2.1923836750757104,
+      "noise_bar_interval_from_ranks": [
+        2.1345775019883315,
+        2.242629697612877
+      ],
+      "noise_features": 4000,
+      "noise_features_with_a_t": 4000,
+      "share_of_the_noise_beyond_the_students_bar": 0.0685,
+      "the_larger_bar": "noise",
+      "fresh": {
+        "plain": {
+          "features": 400,
+          "no_t": 0,
+          "clear_both": 19,
+          "clear_the_students_bar_alone": 23,
+          "clear_the_noise_bar_alone": 19
+        },
+        "sticky": {
+          "features": 400,
+          "no_t": 0,
+          "clear_both": 15,
+          "clear_the_students_bar_alone": 24,
+          "clear_the_noise_bar_alone": 15
+        }
+      }
+    },
+    "63": {
+      "dates": 10,
+      "students_bar": 2.262157162798205,
+      "noise_bar": 2.125537852678356,
+      "noise_bar_interval_from_ranks": [
+        2.0579805740558768,
+        2.197049107364177
+      ],
+      "noise_features": 4000,
+      "noise_features_with_a_t": 4000,
+      "share_of_the_noise_beyond_the_students_bar": 0.03775,
+      "the_larger_bar": "Student's",
+      "fresh": {
+        "plain": {
+          "features": 400,
+          "no_t": 0,
+          "clear_both": 24,
+          "clear_the_students_bar_alone": 24,
+          "clear_the_noise_bar_alone": 27
+        },
+        "sticky": {
+          "features": 400,
+          "no_t": 0,
+          "clear_both": 21,
+          "clear_the_students_bar_alone": 21,
+          "clear_the_noise_bar_alone": 26
+        }
+      }
+    },
+    "126": {
+      "dates": 5,
+      "students_bar": 2.7764451051977934,
+      "noise_bar": 2.625941486977591,
+      "noise_bar_interval_from_ranks": [
+        2.515070280179101,
+        2.784706686331124
+      ],
+      "noise_features": 4000,
+      "noise_features_with_a_t": 4000,
+      "share_of_the_noise_beyond_the_students_bar": 0.04375,
+      "the_larger_bar": "Student's",
+      "fresh": {
+        "plain": {
+          "features": 400,
+          "no_t": 0,
+          "clear_both": 18,
+          "clear_the_students_bar_alone": 18,
+          "clear_the_noise_bar_alone": 21
+        },
+        "sticky": {
+          "features": 400,
+          "no_t": 0,
+          "clear_both": 20,
+          "clear_the_students_bar_alone": 20,
+          "clear_the_noise_bar_alone": 21
+        }
+      }
+    }
+  },
+  "counts_that_clear_both": {
+    "plain, 21 trading days": 19,
+    "sticky, 21 trading days": 15,
+    "plain, 63 trading days": 24,
+    "sticky, 63 trading days": 21,
+    "plain, 126 trading days": 18,
+    "sticky, 126 trading days": 20
+  },
+  "inside": {
+    "plain, 21 trading days": true,
+    "sticky, 21 trading days": true,
+    "plain, 63 trading days": true,
+    "sticky, 63 trading days": true,
+    "plain, 126 trading days": true,
+    "sticky, 126 trading days": true
+  },
+  "passes": true,
+  "names_the_lab_could_not_load": {},
+  "minutes": 8.3
+}

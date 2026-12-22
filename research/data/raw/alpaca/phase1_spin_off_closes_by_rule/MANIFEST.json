@@ -1,0 +1,97 @@
+{
+  "source": "Alpaca daily bars as traded, read only, for the closes Tane's rules of 8 Dec 2026 need (a second answer for a new company with bars before its listed day; the bar of a company that already traded), by research/workstreams/phase-1/spin_off_closes_by_rule.py",
+  "pulled_at": "2026-12-08T05:16:18.090209+00:00",
+  "files": [
+    {
+      "file": "APVO.second.json",
+      "rows": 19,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 903,
+      "sha256": "af76952ea2087e92418eb94ccca8d9d1e238388539831f331d515e6d40b3e2de"
+    },
+    {
+      "file": "BHF.second.json",
+      "rows": 26,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1212,
+      "sha256": "2c06b5d24daf484e7f8f3a005dde2f1b379c4e1d738a9c0884ab8a3fd248f3b5"
+    },
+    {
+      "file": "CVET.first.json",
+      "rows": 9,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 557,
+      "sha256": "7845bb75300e72453301ecb672e944752509920d6b9743511564a4c6be4e2412"
+    },
+    {
+      "file": "CVET.second.json",
+      "rows": 13,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 723,
+      "sha256": "9b03ee8ab0f879ffb2b5ece0881444ee9c90ea114f23490923ade8815075a72f"
+    },
+    {
+      "file": "DOW.second.json",
+      "rows": 32,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1375,
+      "sha256": "bf45ddb526066100ba325bb20135bfc80380e10645e22eb4ac4eb4bd87100284"
+    },
+    {
+      "file": "DXC.first.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 436,
+      "sha256": "1dd22cba923f07d192f3044cad2117761d865f8bfad3cf0b8fabcacb9020cb13"
+    },
+    {
+      "file": "DXC.second.json",
+      "rows": 10,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 598,
+      "sha256": "ff73d6c4574ba381938d386150b84ebe2348cbb6c2975de17c03df83e15c1287"
+    },
+    {
+      "file": "LTHM.first.json",
+      "rows": 25,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1204,
+      "sha256": "c8eceae74d4c4f2560318d398d2c2ef8f095eb5d372a7c4b22298ad3e7339497"
+    },
+    {
+      "file": "LTHM.second.json",
+      "rows": 30,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1409,
+      "sha256": "78822eb59a16c4adc1718657af8eafaf2f4ddc0366cfcc0e676634f8ca28f063"
+    },
+    {
+      "file": "MFGP.first.json",
+      "rows": 5,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 398,
+      "sha256": "b9e057439ad081b05ec3d6344fcc8fc29981dc6a55e5c6132c91760e1a05ec42"
+    },
+    {
+      "file": "MFGP.second.json",
+      "rows": 10,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 603,
+      "sha256": "12e0dac97cd4fc2a7aa54959d3eb9ba7a74d638f944d1ec1a38e9334552ea17f"
+    },
+    {
+      "file": "PKY.second.json",
+      "rows": 12,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 670,
+      "sha256": "42e6b8cce93f44b92de0d555bbb199ca2e29a217cfb86a765d53300fdc823c75"
+    },
+    {
+      "file": "VMW.first.json",
+      "rows": 27,
+      "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)",
+      "bytes": 1334,
+      "sha256": "b690341345f7e9f8641f2a0a652fcc46bc6d08284d120b67b4add28269b5bb75"
+    }
+  ]
+}

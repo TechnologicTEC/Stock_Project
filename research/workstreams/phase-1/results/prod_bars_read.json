@@ -1,0 +1,68 @@
+{
+  "what_this_is": "production's stored daily bars for four tickers, read-only; counts, dates and hashes only",
+  "rule": "this script's docstring, committed before the read",
+  "read_at_utc": "2026-12-07T09:14:21.177418+00:00",
+  "statements_sent": 4,
+  "statements_counted_beforehand": 4,
+  "statement": "select date, open, high, low, close, volume, source, fetched_at from price_cache where ticker = :ticker order by date, source",
+  "what_the_monthly_job_gets": "the bars production stores under the ticker (engine.price_history.ensure_cached, get_history_df); Alpaca is asked only for business days the store lacks",
+  "alpaca_calls": 0,
+  "each": {
+    "Q": {
+      "rows": 274,
+      "by_source": {
+        "alpaca": {
+          "rows": 274,
+          "first_day": "2025-11-03",
+          "last_day": "2026-12-04",
+          "first_fetched": "2026-12-06T13:42:09.717131",
+          "last_fetched": "2026-12-06T13:42:09.717131"
+        }
+      },
+      "sha256": "3dfb49587a4cd171371559e4f0e898180fd7cd251ca6cbdbb9645297e993cc3c",
+      "saved_as": "raw/prod_bars/2026-12-07/Q.json"
+    },
+    "SKYD": {
+      "rows": 335,
+      "by_source": {
+        "alpaca": {
+          "rows": 335,
+          "first_day": "2025-08-07",
+          "last_day": "2026-12-04",
+          "first_fetched": "2026-11-01T11:23:48.302779",
+          "last_fetched": "2026-12-06T13:44:40.997695"
+        }
+      },
+      "sha256": "372c931ced14cc7cde0dd248dbd8e3fa2e02acd3f9715a09d053c070d859d4aa",
+      "saved_as": "raw/prod_bars/2026-12-07/SKYD.json"
+    },
+    "CR": {
+      "rows": 304,
+      "by_source": {
+        "alpaca": {
+          "rows": 304,
+          "first_day": "2025-09-22",
+          "last_day": "2026-12-04",
+          "first_fetched": "2026-10-27T03:26:04.016046",
+          "last_fetched": "2026-12-05T13:21:44.618407"
+        }
+      },
+      "sha256": "4623419dbf9bce78ae773382612686ebc2139ec402378851cb1132760d5f7a36",
+      "saved_as": "raw/prod_bars/2026-12-07/CR.json"
+    },
+    "SW": {
+      "rows": 1598,
+      "by_source": {
+        "alpaca": {
+          "rows": 1598,
+          "first_day": "2020-07-28",
+          "last_day": "2026-12-04",
+          "first_fetched": "2026-07-17T12:13:28.998014",
+          "last_fetched": "2026-12-06T13:44:56.551497"
+        }
+      },
+      "sha256": "c074256b269b1c49be4058b5807542c87d5fbd8fd799102adca4ae5014087d91",
+      "saved_as": "raw/prod_bars/2026-12-07/SW.json"
+    }
+  }
+}

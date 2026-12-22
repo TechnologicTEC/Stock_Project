@@ -1,0 +1,94 @@
+{
+  "run": {
+    "repo_commit": "c21d25a7f84490b4344d71cd14e841134468a47d",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "a check of the tool on the lab's tables; no return, no score",
+  "sp500_against_gate_checks_world": {
+    "trading_days": true,
+    "months": true,
+    "members": true,
+    "sectors": true,
+    "market_caps": true,
+    "no_return": true
+  },
+  "a_config_for_the_validation_months_against_gate_checks_world": {
+    "months": true,
+    "members": true,
+    "universe": true,
+    "trading_days": true,
+    "sectors": true,
+    "market_caps": true,
+    "no_return": true,
+    "horizons": true
+  },
+  "the_two_indexes_share_one_calendar_and_months": true,
+  "what_the_settings_hold": {
+    "sp500": {
+      "trading_days": 8517,
+      "first_day": "1993-01-29",
+      "last_day": "2026-11-30",
+      "months": 132,
+      "first_month": "2016-01",
+      "last_month": "2026-12",
+      "months_by_split": {
+        "discovery": 70,
+        "validation": 31,
+        "lockbox": 31
+      },
+      "months_with_no_split": 0,
+      "member_months": 66547,
+      "member_months_with_a_sector": 66400,
+      "member_months_with_a_market_cap": 64268,
+      "months_ruled_to_have_no_return": 2
+    },
+    "sp400": {
+      "trading_days": 8517,
+      "first_day": "1993-01-29",
+      "last_day": "2026-11-30",
+      "months": 132,
+      "first_month": "2016-01",
+      "last_month": "2026-12",
+      "months_by_split": {
+        "discovery": 70,
+        "validation": 31,
+        "lockbox": 31
+      },
+      "months_with_no_split": 0,
+      "member_months": 52800,
+      "member_months_with_a_sector": 52546,
+      "member_months_with_a_market_cap": 50921,
+      "months_ruled_to_have_no_return": 2
+    }
+  },
+  "the_tables_read_directly": {
+    "sp500": {
+      "membership_rows": 66547,
+      "membership_months": 132,
+      "universe_rows_with_a_sector": 66400,
+      "universe_rows_with_a_market_cap": 64268
+    },
+    "sp400": {
+      "membership_rows": 52800,
+      "membership_months": 132,
+      "universe_rows_with_a_sector": 52546,
+      "universe_rows_with_a_market_cap": 50921
+    }
+  },
+  "the_counts_are_the_tables": {
+    "sp500": true,
+    "sp400": true
+  },
+  "splits": {
+    "discovery_to": "2021-10",
+    "validation_to": "2024-05"
+  },
+  "passes": true
+}

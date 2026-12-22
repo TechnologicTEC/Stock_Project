@@ -1,0 +1,50 @@
+{
+  "run": {
+    "repo_commit": "bfb891ee60e2a47bff0f1828522a6da1849e43a1",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "lower_line": 200000000.0,
+  "upper_line_now": 6000000000000.0,
+  "upper_line_put": 20000000000000.0,
+  "the_lab_has_in_code": [
+    200000000.0,
+    6000000000000.0
+  ],
+  "indexes": {
+    "sp500": {
+      "name_months_with_a_figure_before_the_check": 64295,
+      "flagged_at_6_trillion": 27,
+      "flagged_at_20_trillion": 27,
+      "under_the_lower_line": 27,
+      "over_6_trillion": 0,
+      "over_20_trillion": 0,
+      "between_6_and_20_trillion": [],
+      "the_largest_at_or_under_6_trillion": 5503958000000.0,
+      "the_smallest_over_6_trillion": null,
+      "over_6_trillion_by_key": {}
+    },
+    "sp400": {
+      "name_months_with_a_figure_before_the_check": 50694,
+      "flagged_at_6_trillion": 26,
+      "flagged_at_20_trillion": 26,
+      "under_the_lower_line": 22,
+      "over_6_trillion": 4,
+      "over_20_trillion": 4,
+      "between_6_and_20_trillion": [],
+      "the_largest_at_or_under_6_trillion": 55242463229.94,
+      "the_smallest_over_6_trillion": 4754014892320000.0,
+      "over_6_trillion_by_key": {
+        "HXL": 4
+      }
+    }
+  },
+  "flagged_at_6_trillion_only": [],
+  "flagged_at_20_trillion_only": [],
+  "exactly_the_same_name_months": true
+}

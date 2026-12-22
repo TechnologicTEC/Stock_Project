@@ -1,0 +1,192 @@
+{
+  "rule": "this script's docstring, written and committed before the new file existed",
+  "ran_at_commit": "21aac7126b29de6319fe12065a2e7a2e3a61ce2f",
+  "exit_code": 0,
+  "seconds": 23.9,
+  "leaves": 2905,
+  "equal": 2901,
+  "the_commit_stamp": [
+    {
+      "path": "run/repo_commit",
+      "first": "99b62a7f34ce44e4f3ea55f0b49a42e820206e1b",
+      "second": "21aac7126b29de6319fe12065a2e7a2e3a61ce2f",
+      "equal": false
+    }
+  ],
+  "added_since": [],
+  "differ": [
+    {
+      "path": "run/engine_tree",
+      "first": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+      "second": "a438fc0a9aac45e84c2abdec7e36359a815edd1b"
+    },
+    {
+      "path": "run/engine_last_commit",
+      "first": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+      "second": "8bd6e648736a882b97487d3d419b3fd2a266c48d"
+    },
+    {
+      "path": "run/on_pinned_engine",
+      "first": true,
+      "second": false
+    }
+  ],
+  "differ_known_before_the_run": [
+    "run/engine_tree",
+    "run/engine_last_commit",
+    "run/on_pinned_engine"
+  ],
+  "differ_not_known_before_the_run": [],
+  "the_rule_passes": false,
+  "headline_figures": {
+    "saved": {
+      "rows_part_1_name_dates": 231,
+      "rows_part_1_each": 231,
+      "the_check_values_that_differ_from_the_saved_panel": 0,
+      "the_two_the_audit_quoted_with_the_returns_too": {
+        "sp500": {
+          "mean_ic": 0.0275,
+          "t": 1.81,
+          "months": 60
+        },
+        "sp400": {
+          "mean_ic": 0.0203,
+          "t": 1.49,
+          "months": 59
+        }
+      },
+      "composite_every_table": {
+        "sp500": {
+          "saved_panel": {
+            "mean_ic": 0.0274,
+            "t": 1.8,
+            "months": 60
+          },
+          "with_dt_midstreams_rows_re_scored": {
+            "mean_ic": 0.0274,
+            "t": 1.81,
+            "months": 60
+          },
+          "with_every_spin_off_days_rows_re_scored_too": {
+            "mean_ic": 0.0275,
+            "t": 1.81,
+            "months": 60
+          },
+          "with_the_returns_too": {
+            "mean_ic": 0.0275,
+            "t": 1.81,
+            "months": 60
+          }
+        },
+        "sp400": {
+          "saved_panel": {
+            "mean_ic": 0.02,
+            "t": 1.47,
+            "months": 59
+          },
+          "with_dt_midstreams_rows_re_scored": {
+            "mean_ic": 0.02,
+            "t": 1.47,
+            "months": 59
+          },
+          "with_every_spin_off_days_rows_re_scored_too": {
+            "mean_ic": 0.0202,
+            "t": 1.49,
+            "months": 59
+          },
+          "with_the_returns_too": {
+            "mean_ic": 0.0203,
+            "t": 1.49,
+            "months": 59
+          },
+          "with_the_rows_under_cor_and_doc_left_out_too": {
+            "mean_ic": 0.02,
+            "t": 1.48,
+            "months": 59
+          },
+          "with_a_past_members_rows_that_were_not_re_scored_left_out_too": {
+            "mean_ic": 0.0199,
+            "t": 1.47,
+            "months": 59
+          }
+        }
+      }
+    },
+    "new": {
+      "rows_part_1_name_dates": 231,
+      "rows_part_1_each": 231,
+      "the_check_values_that_differ_from_the_saved_panel": 0,
+      "the_two_the_audit_quoted_with_the_returns_too": {
+        "sp500": {
+          "mean_ic": 0.0275,
+          "t": 1.81,
+          "months": 60
+        },
+        "sp400": {
+          "mean_ic": 0.0203,
+          "t": 1.49,
+          "months": 59
+        }
+      },
+      "composite_every_table": {
+        "sp500": {
+          "saved_panel": {
+            "mean_ic": 0.0274,
+            "t": 1.8,
+            "months": 60
+          },
+          "with_dt_midstreams_rows_re_scored": {
+            "mean_ic": 0.0274,
+            "t": 1.81,
+            "months": 60
+          },
+          "with_every_spin_off_days_rows_re_scored_too": {
+            "mean_ic": 0.0275,
+            "t": 1.81,
+            "months": 60
+          },
+          "with_the_returns_too": {
+            "mean_ic": 0.0275,
+            "t": 1.81,
+            "months": 60
+          }
+        },
+        "sp400": {
+          "saved_panel": {
+            "mean_ic": 0.02,
+            "t": 1.47,
+            "months": 59
+          },
+          "with_dt_midstreams_rows_re_scored": {
+            "mean_ic": 0.02,
+            "t": 1.47,
+            "months": 59
+          },
+          "with_every_spin_off_days_rows_re_scored_too": {
+            "mean_ic": 0.0202,
+            "t": 1.49,
+            "months": 59
+          },
+          "with_the_returns_too": {
+            "mean_ic": 0.0203,
+            "t": 1.49,
+            "months": 59
+          },
+          "with_the_rows_under_cor_and_doc_left_out_too": {
+            "mean_ic": 0.02,
+            "t": 1.48,
+            "months": 59
+          },
+          "with_a_past_members_rows_that_were_not_re_scored_left_out_too": {
+            "mean_ic": 0.0199,
+            "t": 1.47,
+            "months": 59
+          }
+        }
+      }
+    }
+  },
+  "the_check_as_the_new_run_printed_it": [
+    "part 1: 18 keys, 231 name-dates whose momentum looks back over a day | THE CHECK: 231 rows scored from Phase 0's inputs, 2079 values; that differ from the saved panel: 0"
+  ]
+}

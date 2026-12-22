@@ -1,0 +1,241 @@
+{
+  "run": {
+    "repo_commit": "a5d1b6f2f1f1c5a636a36bb62263ca7122079e68",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rows_dropped_by_the_lock": {
+    "sp500": 0,
+    "sp400": 584
+  },
+  "affected_names": {
+    "AZPN": {
+      "held_by_phase0": "0001897982",
+      "earlier_company": "0000929940",
+      "name_dates": 9
+    },
+    "BG": {
+      "held_by_phase0": "0001996862",
+      "earlier_company": "0001144519",
+      "name_dates": 29
+    },
+    "BLK": {
+      "held_by_phase0": "0002012383",
+      "earlier_company": "0001364742",
+      "name_dates": 38
+    },
+    "DINO": {
+      "held_by_phase0": "0001915657",
+      "earlier_company": "0000048039",
+      "name_dates": 9
+    },
+    "PNFP": {
+      "held_by_phase0": "0002082866",
+      "earlier_company": "0001115055",
+      "name_dates": 55
+    },
+    "QDEL": {
+      "held_by_phase0": "0001906324",
+      "earlier_company": "0000353569",
+      "name_dates": 12
+    },
+    "RCM": {
+      "held_by_phase0": "0001910851",
+      "earlier_company": "0001472595",
+      "name_dates": 12
+    },
+    "SKYD": {
+      "held_by_phase0": "0002041610",
+      "earlier_company": "0000813828",
+      "name_dates": 44
+    },
+    "TKO": {
+      "held_by_phase0": "0001973266",
+      "earlier_company": "0001091907",
+      "name_dates": 27
+    },
+    "VNOM": {
+      "held_by_phase0": "0002074176",
+      "earlier_company": "0001602065",
+      "name_dates": 51
+    },
+    "XOM": {
+      "held_by_phase0": "0002115436",
+      "earlier_company": "0000034088",
+      "name_dates": 59
+    }
+  },
+  "the_check_values_that_differ_from_the_saved_panel": 0,
+  "indexes": {
+    "sp500": {
+      "phase0_reported_baseline_composite": {
+        "mean": 0.0274,
+        "t": 1.8
+      },
+      "months": "all of Phase 0's",
+      "saved_panel": {
+        "name_dates": 29914,
+        "composite": {
+          "mean_ic": 0.0274,
+          "t": 1.8,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.0218,
+          "t": 1.17,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": 0.0077,
+          "t": 0.48,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": -0.0023,
+          "t": -0.2,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0262,
+          "t": 0.94,
+          "months": 60,
+          "t_bar": 2.0
+        }
+      },
+      "with_corrected_numbers": {
+        "name_dates": 29914,
+        "composite": {
+          "mean_ic": 0.0273,
+          "t": 1.8,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.0216,
+          "t": 1.16,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": 0.0074,
+          "t": 0.46,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": -0.0023,
+          "t": -0.2,
+          "months": 60,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0262,
+          "t": 0.94,
+          "months": 60,
+          "t_bar": 2.0
+        }
+      },
+      "rows_changed": {
+        "rows": 196,
+        "members_rows": 152,
+        "gained_valuation": 126,
+        "gained_growth": 196,
+        "gained_profitability": 196,
+        "composite_changed": 196
+      },
+      "the_saved_panel_gives_phase0s_reported_figure": true
+    },
+    "sp400": {
+      "phase0_reported_baseline_composite": {
+        "mean": 0.0226,
+        "t": 1.66
+      },
+      "months": "entered from 1 September 2021 (Phase 0's figure has one more month)",
+      "saved_panel": {
+        "name_dates": 23337,
+        "composite": {
+          "mean_ic": 0.02,
+          "t": 1.47,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.023,
+          "t": 1.35,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": -0.0004,
+          "t": -0.03,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": 0.0071,
+          "t": 0.64,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0121,
+          "t": 0.52,
+          "months": 59,
+          "t_bar": 2.0
+        }
+      },
+      "with_corrected_numbers": {
+        "name_dates": 23337,
+        "composite": {
+          "mean_ic": 0.0202,
+          "t": 1.49,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "valuation": {
+          "mean_ic": 0.0227,
+          "t": 1.34,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "growth": {
+          "mean_ic": -0.0004,
+          "t": -0.03,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "profitability": {
+          "mean_ic": 0.0074,
+          "t": 0.67,
+          "months": 59,
+          "t_bar": 2.0
+        },
+        "momentum": {
+          "mean_ic": 0.0121,
+          "t": 0.52,
+          "months": 59,
+          "t_bar": 2.0
+        }
+      },
+      "rows_changed": {
+        "rows": 175,
+        "members_rows": 138,
+        "gained_valuation": 97,
+        "gained_growth": 175,
+        "gained_profitability": 175,
+        "composite_changed": 174
+      },
+      "the_saved_panel_gives_phase0s_reported_figure": "not checked: one month is locked"
+    }
+  },
+  "the_saved_sp500_panel_reproduces_phase0": true
+}

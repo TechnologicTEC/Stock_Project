@@ -1,0 +1,2859 @@
+# Phase 1: the Factor Lab's own gate checks. Pre-registration.
+#
+# Written 4 Dec 2026, BEFORE any lab code existed and before any of these
+# checks was run. Every tolerance, threshold and accepted range below was fixed
+# on that day with Tane. Nothing below may be edited after its result is known,
+# except the fields `status`, `result` and `report_path`. A change of method
+# after the fact goes in research/CHANGELOG.md.
+#
+# These are checks of the TOOL, not tests of any signal. None of them counts
+# toward the program-wide test count, except where an entry says so.
+#
+# Scope: 2021-26 only, and the validation months for the random features. No
+# check here reads a return dated before 1 September 2021 (the lock in
+# ws-00.yaml, WS00-H2016, added_4_dec_2026), other than the stored S&P 400
+# window from 28 July 2021 that P1-G1 reproduces.
+
+workstream: phase-1
+registered_on: 2026-12-04
+registered_by: lead session (Phase 1)
+
+conventions:
+  statistic: >
+    As ws-00.yaml: per-date Spearman rank IC across names (minimum 20 names),
+    mean over dates, t = mean / (sd / sqrt(eff)), eff = n_dates *
+    min(step/horizon, 1), against the two-sided 5% Student's t at eff - 1
+    degrees of freedom (engine.screener_validation.t_critical). Never 1.96.
+    For overlapping holding periods the Newey-West t (lag at least the overlap
+    length, PROGRAM.md Section 6.2) is reported beside it.
+  on_fail: >
+    For every check here: STOP. Bring Tane what failed before anything else.
+    systematic-debugging; no later step runs until the difference is explained.
+
+gates:
+  - id: P1-G1
+    name: The lab reproduces the stored monthly validation
+    check: >
+      A fresh run through the lab, the way the monthly job measures: today's
+      index list on every date, the engine's market cap, price-only returns,
+      the 91-day grid, each index on its own stored window.
+    must_match: >
+      S&P 500: IC +0.050, t 2.05. S&P 400: IC +0.015, t 0.72.
+    pass_if: mean IC within 0.005 and t within 0.30 of the stored figures (the WS00-G2 rule)
+    status: tested (8 Dec 2026, 12:05pm to 12:15pm NZ, with the other six gates); PASSED
+    result: >
+      PASSED (research/workstreams/phase-1/gate_checks.py, its readings
+      committed before the run at 9a46033; on the pinned engine; no call). On
+      Gate 2b's inputs as they are (Tane, 8 Dec 2026), through the lab's
+      loader (loader.Platform), scoring and statistics.
+      S&P 500: mean IC +0.049865, t 2.0519, on 61 dates and 30,027 points.
+      Stored +0.050, t 2.05: difference -0.000135 and +0.0019 (0.005 and 0.30
+      allowed).
+      S&P 400: mean IC +0.014838, t 0.7319, on 61 dates and 23,898 points.
+      Stored +0.015, t 0.72: difference -0.000162 and +0.0119.
+      Neither clears the bar (Student's t 2.09 at 20.1 independent dates).
+      SAID BESIDE IT, with no pass mark: the names counted are the ones Gate
+      2b counted (S&P 400: BKH and NWE have no company number and OZK no facts
+      file; S&P 500: none; no name without a profile or without bars); no row
+      differs from Gate 2b's saved panels (30,500 and 24,400 rows: status,
+      score, the four factor scores, the return); the lab's per-date ICs are
+      the engine's own on the same points (largest gap 0.0); the two figures
+      are Gate 2b's own.
+    report_path: research/workstreams/phase-1/results/gate_checks.json
+
+  - id: P1-G2
+    name: The lab reproduces the Phase 0 baseline
+    check: >
+      From the saved Phase 0 panels (research/data/panels/phase0/), the
+      four-factor composite on true members, corrected market cap, total
+      return, monthly grid, 21 trading days (WS00-F1).
+    must_match: >
+      S&P 500: +0.0274 (t 1.80). S&P 400: +0.0226 (t 1.66).
+    pass_if: the same figures to the report's rounding (IC to 4 decimal places, t to 2)
+    added_5_dec_2026: >
+      Added by Tane on 5 Dec 2026, BEFORE this gate check is run. Nothing above
+      is edited.
+      THE S&P 400 FIGURE IS REPRODUCED ON 59 MONTHS until WS00-H2016 unlocks
+      August 2021. Phase 0's S&P 400 panel holds 60 months, and the first is
+      entered on 2 August 2021 (584 rows). No return dated before 1 September
+      2021 may be read until WS00-H2016's result is recorded, and the one
+      exception in the lock is P1-G1's stored window, not this check. So:
+      - Until that result is recorded, the S&P 400 half of this check is made
+        on the 59 months entered from 1 September 2021, and must match +0.0200
+        (t 1.47) to the same rounding. That figure is what Phase 0's saved
+        panel gives on those 59 months, computed with Phase 0's own functions
+        on 5 Dec 2026 (research/workstreams/phase-1/results/
+        earlier_numbers_baseline_effect.json, "saved_panel").
+      - After WS00-H2016's result is recorded, the 60-month figure, +0.0226
+        (t 1.66), is reproduced as written above, and both are reported.
+      The S&P 500 half is unchanged: its window starts on 1 September 2021 and
+      all 60 months are read, +0.0274 (t 1.80).
+      TO SAY IN THE PHASE 1 REPORT: leaving out that one month moves the S&P
+      400 baseline's t from 1.66 to 1.47 (IC +0.0226 to +0.0200). One month of
+      sixty carries that much of it.
+    status: tested (8 Dec 2026, 12:05pm to 12:15pm NZ, with the other six gates); PASSED on the months that may be read
+    result: >
+      PASSED (the same run and result file). From Phase 0's saved monthly
+      panels, by the lab's statistics.
+      S&P 500: +0.0274 (t 1.80) on 60 months and 29,914 points (unrounded
+      +0.027436, t 1.8042).
+      S&P 400: +0.0200 (t 1.47) on 59 months and 23,337 points (unrounded
+      +0.019980, t 1.4702); the 584 rows entered on 2 August 2021 were
+      dropped as the file was read, and the lock was asked for every entry
+      day.
+      NOT YET REPRODUCED, as the addition of 5 Dec says: the S&P 400's
+      60-month figure, +0.0226 (t 1.66). It waits for WS00-H2016's result.
+    report_path: research/workstreams/phase-1/results/gate_checks.json
+    the_60_month_half_run_on_12_dec_2026: >
+      Added 12 Dec 2026, 12:16pm NZ (from the clock). Nothing above is
+      edited. WS00-H2016's result was recorded on 10 Dec 2026 and the lock
+      lifted, so the half of this gate that waited was run, once, as the
+      addition of 5 Dec registers it (script
+      research/workstreams/phase-1/p1g2_sp400_60_months.py, committed at
+      4e9d102 before it ran; the lock was asked for every entry day and
+      let every one through). PASSES. From Phase 0's saved S&P 400 panel on
+      ALL 60 MONTHS: +0.0226 (t 1.66), 23,730 points, the bar 2.00; it
+      must match +0.0226 (t 1.66). Beside it, the 59 months entered from 1
+      September 2021: +0.0200 (t 1.47), 23,337 points, as on 8 Dec. The
+      584 rows of the month entered on 2 August 2021 are the difference:
+      one month of sixty moves the S&P 400 baseline's t from 1.47 to 1.66.
+      Result: research/workstreams/phase-1/results/p1g2_sp400_60_months.json.
+      Nothing else of the gate was run again.
+
+  - id: P1-G3
+    name: A planted lookahead trips the alarm
+    check: >
+      A feature built from the next month's return, mixed with noise, is put
+      through the harness.
+    alarm_threshold: >
+      The alarm trips when a feature's mean rank IC is 0.10 or more, either
+      sign, at any holding period. A report at or over it is stamped "suspect:
+      treat as a bug until explained" and cannot be recorded as tested until
+      the lead clears it.
+    why_0_10: >
+      PROGRAM.md Section 1 calls +0.02 to +0.05 good for one factor and +0.05
+      to +0.08 excellent for a combined model. For scale: the largest IC in the
+      Phase 0 report's monthly factor table is +0.0407 (S&P 500 valuation as
+      the platform measures it, Section 4.3), and the stored 91-day composite
+      is +0.050.
+    known_limit: >
+      The alarm cannot catch a small leak (an IC of 0.03, say). The guard for
+      that is structural and is P1-G4.
+    pass_if: the alarm trips
+    status: tested (8 Dec 2026, 12:05pm to 12:15pm NZ, with the other six gates); PASSED
+    result: >
+      PASSED (the same run and result file). The planted feature: each S&P
+      500 member's 21-trading-day total return over the month that follows,
+      plus noise of three times that month's own spread of returns (seed
+      20261208), on the 31 validation months, through the harness.
+      Mean rank IC: +0.2806 at 21 trading days (31 months), +0.1494 at 63
+      (29), +0.1176 at 126 (25), +0.0884 at 252 (20). THE ALARM TRIPPED, at
+      21, 63 and 126 trading days. The report is stamped "suspect: treat as a
+      bug until explained" and may not be recorded as tested. It is the
+      first harness report on real data
+      (results/p1g3_planted_lookahead_sp500.json and .md).
+    report_path: research/workstreams/phase-1/results/gate_checks.json
+
+  - id: P1-G4
+    name: A feature cannot read past its as-of date
+    check: >
+      A feature is handed only rows dated at or before its as-of date. A
+      feature that asks for a later row is put through the harness.
+    pass_if: it gets an error, not a value
+    status: tested (8 Dec 2026, 12:05pm to 12:15pm NZ, with the other six gates); PASSED
+    result: >
+      PASSED (the same run and result file). (i) What a feature is handed:
+      the lab's own source handed over every S&P 500 member in each of the 31
+      validation months, 15,607 name-months (27,018,602 bars, 5,470,189
+      filed facts, 1,600 splits). Counted apart from the loader's own check:
+      no bar, no filing and no split dated after the day. No name could not
+      be handed over. (ii) A feature that asks for a later row: three
+      features scored on 29 October 2021, each asking for something as of 31
+      December 2021 (a name; the view of that day; a table's rows up to it),
+      each through the harness. Each stopped the run with Lookahead, an
+      error; no report was made.
+    report_path: research/workstreams/phase-1/results/gate_checks.json
+
+  - id: P1-G5
+    name: The lockbox refuses a new feature
+    check: >
+      A new feature is asked for on a date from June 2024 on, outside lockbox
+      mode.
+    pass_if: refused
+    status: tested (8 Dec 2026, 12:05pm to 12:15pm NZ, with the other six gates); PASSED
+    result: >
+      PASSED (the same run and result file). (i) The returns door, asked for
+      a new feature's 21-trading-day return entered in each lockbox month of
+      the calendar (June 2024 to November 2026), refused 30 of 30 in the S&P
+      500 and 30 of 30 in the S&P 400. The asks were on a made-up series.
+      (ii) The harness, asked for a new feature on May and June 2024,
+      refused, and the feature was never called. SAID BESIDE IT: the same
+      ask for May 2024 is let through, and June 2024 is let through for the
+      existing score and in lockbox mode.
+    report_path: research/workstreams/phase-1/results/gate_checks.json
+
+  - id: P1-G6
+    name: The pre-September-2021 lock
+    check: >
+      The returns function is asked for a return whose holding period starts
+      before 1 September 2021 (a) while WS00-H2016's result reads "not run",
+      (b) with a result recorded, (c) with the registry entry missing or
+      unreadable.
+    pass_if: (a) refused; (b) allowed; (c) refused
+    status: tested (8 Dec 2026, 12:05pm to 12:15pm NZ, with the other six gates); PASSED
+    result: >
+      PASSED (the same run and result file). Every ask was on a made-up
+      series, so no real return dated before 1 September 2021 was computed.
+      (a) With the registry as it is ("not run"): 543 of 543 asks refused
+      (the 68 months from January 2016 to August 2021, both indexes, four
+      purposes, less the one registered exception). The exception, the
+      stored S&P 400 window entered on 2 August 2021, was let through. The
+      harness, asked for the existing score on July and August 2021,
+      refused, and the feature was never called. (b) With a result recorded
+      (a copy of the registry in a temporary folder, the result a made-up
+      text): 56 of 56 asks allowed, each giving a number; the key "h2016"
+      was then refused 14 of 14 (it runs once). (c) With no file; a file
+      that is not YAML; no such entry; the entry twice; the entry with no
+      result: 55 of 55 refused for each of the five. The registry in the
+      repo was not written and still reads "not run".
+    report_path: research/workstreams/phase-1/results/gate_checks.json
+
+  - id: P1-G7
+    name: Calibration on random features
+    check: >
+      400 random features on the S&P 500, on the validation months that pass
+      the boundary rule. Each is run two ways: PLAIN (a fresh random value for
+      every name every month) and STICKY (one random value per name, held all
+      period, which is closer to a real factor). Each way is run at two
+      holding periods: 21 trading days, and 63 trading days sampled monthly
+      (added by Tane, because overlapping returns are where a t-statistic is
+      most likely to be off). Four counts in all. At 63 days each count is
+      given for the platform's t and for the Newey-West t.
+    seed: >
+      20261204, written here before any random number was drawn. One draw. The
+      seed is not changed to make the check pass.
+    accepted_range: >
+      12 to 29 of the 400 clear the two-sided 5% bar (3.0% to 7.25%), for each
+      count. Expected 20.
+    why_12_to_29: >
+      If the bar is honest, 5% of pure-noise features clear it: 20 of 400, with
+      a standard deviation of 4.36. The central range 12 to 29 holds 96.2% of
+      a binomial(400, 0.05) (scipy, computed 4 Dec 2026).
+    written_before_the_run: >
+      At 63 days the PLAIN features may land under 12. Their monthly ICs do not
+      overlap even when the returns do, so the overlap correction is stricter
+      than it needs to be for them. The STICKY features are the real test of
+      the correction.
+    pass_if: every count is inside 12 to 29
+    status: tested (8 Dec 2026, 12:05pm to 12:15pm NZ, with the other six gates); DID NOT PASS. STOPPED for Tane
+    result: >
+      DID NOT PASS (the same run and result file). One draw from the seed
+      20261204: 400 features, 31 validation months, 544 names. The seed was
+      not changed and nothing was drawn again. Of the 400, how many clear the
+      two-sided 5% bar (12 to 29 accepted, 20 expected):
+        21 trading days (31 months; bar 2.04):
+          plain   18    INSIDE
+          sticky  23    INSIDE
+        63 trading days (29 months, 2 dropped by the boundary rule; 9.67
+        independent dates; bar 2.28):
+          plain,  the platform's t    0    OUTSIDE (under)
+          plain,  the Newey-West t   20    INSIDE
+          sticky, the platform's t    9    OUTSIDE (under)
+          sticky, the Newey-West t   40    OUTSIDE (over)
+      THE TIE HOLDS: feature 0 of each kind through the whole harness gives
+      the direct path's mean IC, t and Newey-West t at both holds (gap 0.0).
+      THE SPREAD OF THE t ACROSS THE 400 (1.0 where a t is honest): at 21
+      days, plain 1.02 and sticky 1.09. At 63 days: the platform's t, plain
+      0.59 and sticky 1.05; the Newey-West t (lag 2), plain 1.10 and sticky
+      1.38.
+      WHAT THE FIGURES SHOW, read from the result file; no cause has been
+      tested: at 21 trading days the bar is honest for both kinds. At 63
+      trading days the platform's t is too strict: for the plain features
+      exactly as the registry wrote beforehand (0 of 400), and for the sticky
+      ones too (9 of 400, 2.25%). The Newey-West t at lag 2, judged against
+      the same bar, is honest for the plain features (20) and TOO LOOSE for
+      the sticky ones: 40 of 400, 10%, twice what an honest bar lets
+      through. A real factor is closer to a sticky feature.
+      ON EVERY READING OF "FOUR COUNTS" the gate fails: the sticky features
+      at 63 trading days are outside the range by the platform's t (9) and
+      by the Newey-West t (40).
+      NOT RULED: what is done about it is Tane's to say. No rule was changed.
+    report_path: research/workstreams/phase-1/results/gate_checks.json
+
+# Added 4 Dec 2026, about 10:10pm NZ, on Tane's word, BEFORE the third run of the
+# check below. Nothing above is edited. This check was not among the gates fixed
+# on the morning of 4 Dec: it is the plan's own test of task 2.13 ("matches
+# lab0/returns on Phase 0's dates"). Its first two runs did not pass, and its
+# rule for the third run is written here before that run is made.
+checks_added_after_registration:
+  - id: P1-C1
+    name: The lab's returns door gives Phase 0's total returns on Phase 0's dates
+    check: >
+      Every row of Phase 0's monthly panels (research/data/panels/phase0/
+      panel_M_<index>.parquet) entered on or after 1 September 2021 is asked of
+      research.lab.returns.forward_return on the lab's own price files, at 21,
+      63, 126 and 252 trading days, and the lab's total return is compared with
+      the one Phase 0 saved. The 584 S&P 400 rows entered on 2 August 2021 are
+      left out and not asked: no return dated before 1 September 2021 is
+      computed. Script: research/workstreams/phase-1/returns_match_phase0.py.
+    history: >
+      RUN 1 (4 Dec 2026, 9:10pm NZ; results/returns_match_phase0_run1.json).
+      Rule, written in the script before the run: a name the lab did not rule
+      on must be within 0.01 percentage points on every row. DID NOT PASS: 238
+      names had no price file, four names differed by up to 0.0825, and the
+      calendar ran two days past the price files.
+      RUN 2 (9:38pm NZ; results/returns_match_phase0_run2.json), after Tane's
+      rulings: the 238 pulled, the calendar ended by the files, and 0.1
+      percentage points allowed for a name with a dividend Alpaca confirms
+      between the pulls. DID NOT PASS: the S&P 500 passed at all four holds;
+      the S&P 400 passed at 21 days and had six rows of two names (ONB, MLI)
+      over 0.1 at the longer holds.
+    rule_for_run_3: >
+      Tane, 4 Dec 2026, about 10pm NZ. Written here before the run.
+      (1) A PLAIN name (no row in series_rulings.csv or price_pieces.csv, one
+      stretch) whose two pulls sit on one base: every pair of returns within
+      0.01 percentage points, and a return on one side wherever there is one on
+      the other. Unchanged.
+      (2) A plain name with a cash dividend that Alpaca's corporate actions
+      show went ex between Phase 0's pull and the lab's pull of that name
+      (results/dividends_between_pulls.json), AND whose two pulls' adjusted
+      closes of the last shared day are not equal, is judged on the SERIES,
+      not on its returns. Both must hold:
+        (a) THE CONSTANT. The constant between the two series must equal the
+            factor implied by the confirmed dividend, within 0.0005.
+        (b) EVERY DAY. On every day both files hold, the lab's fully adjusted
+            close must equal that constant times Phase 0's, within 1.5 cents.
+      A name that passes (a) and (b) passes, whatever its returns differ by;
+      its largest return difference is reported. A name that fails either
+      fails the check. It must still have a return wherever Phase 0 has one,
+      and the other way.
+      (3) A plain name whose base moved with NO confirmed dividend is held to
+      0.01 as in (1), and is listed by name.
+      (4) Names the lab ruled on (a ruling, pieces, or more than one stretch)
+      differ by design where the ruling changed their bars. They are counted
+      and listed with the reason and do not decide the result.
+      PASS: (1), (2) and (3) hold for every name and every hold, in both
+      indexes.
+    the_leads_reading_inside_the_rule: >
+      Three things Tane's words leave to be made exact. Written before the run:
+      - "The constant" of a name is the sum of the lab's adjusted closes over
+        the shared days divided by the sum of Phase 0's over the same days.
+        One number a name; rounding to cents averages out of it.
+      - "The factor implied by its confirmed dividend" is 1 - rate / P, where
+        rate is the dividend a share as Alpaca's corporate actions give it and
+        P is the raw close of the last trading day before the ex-date. For
+        more than one dividend between the pulls the factors are multiplied.
+        P is from Alpaca's raw daily bars for 1 to 3 December 2026, asked once
+        and saved (the price files stop on 30 November).
+      - "Every shared day" is every day that is in both files, traded or not.
+    on_fail: STOP. Bring Tane what failed before anything else.
+    status: run 3 made on 4 Dec 2026, 10:12pm NZ, by the rule above
+    result: >
+      PASSED on its third run (results/returns_match_phase0.json; runs 1 and 2
+      did not pass and are kept beside it). S&P 500: every row of every plain
+      name the same at 21, 63, 126 and 252 trading days (31,825, 31,331, 30,339
+      and 26,818 rows; none differs; none has a return on one side only). S&P
+      400: the same (28,508, 28,508, 28,103 and 25,172 rows). 11 names were
+      judged on their series under rule (2) and all 11 pass: the constant is
+      within 0.00002 of the dividend's factor for every one (0.0005 allowed)
+      and the largest gap on any shared day is 1.01 cents (1.5 allowed), over
+      1,520 shared days a name. No name's base moved without a confirmed
+      dividend. Their largest return difference is 0.1663 percentage points
+      (ONB), reported and not judged. Names the lab ruled on (14 in the S&P
+      500 panel, 16 in the S&P 400 panel) differ by design and are listed in
+      the result file with the reason.
+      RUN A FOURTH TIME on 7 Dec 2026 (committed 6:51pm NZ), by the same rule, after the
+      price-series door was built (the rulings on the split lists applied to
+      the adjusted closes; ws-00.yaml, WS00-H2016, split_lists_corrected):
+      PASSED (results/returns_match_phase0.json; the third run kept beside it
+      as _run3). Every row of every plain name the same at all four holds.
+      Four names are no longer plain, because the door cuts each into two
+      stretches (IR, JCI and SW in the S&P 500 panel, CIVI in the S&P 400
+      panel; 17 names not plain in each panel now), and all 208 of their rows
+      are still the same as Phase 0's. The script's printed reason for them,
+      "a gap of more than 30 days", is wrong for these four: it is the door's
+      cut. The one other difference from the third run is WLY, whose join was
+      ruled crossed on 4 Dec after that run. Because a cut name stops
+      deciding this check, a second check asks every row of the 18 names the
+      door changes with the door and without it (door_leaves_2021_returns.py,
+      its rule committed first): 812 rows, four holds, none differs.
+
+# Added 7 Dec 2026, about 4:30pm NZ, on Tane's approval of the plan for the
+# split lists (research/CHANGELOG.md, 2026-12-07), BEFORE the count below is
+# run. Nothing above is edited. This is a count for him to rule on, not a gate:
+# it has no pass mark. Its rule is fixed here so that the sorting cannot be
+# bent to what it finds.
+  - id: P1-C2
+    name: Does the share count follow each factor in the split lists?
+    why: >
+      The lab reads a split from the price series (the close as traded against
+      the split-adjusted close). Two events found by looking on 5 Dec 2026 are
+      not splits of the company's shares (Community Health, 0.25 on 2 May 2016;
+      Arconic, 0.25 on 1 April 2020). Phase 0's market-cap correction reads the
+      same kind of list, and WS00-H2016 is registered on that correction. A fix
+      is an implementation error and is recorded under WS00-H2016 before that
+      test runs. NOTHING IS FIXED BY THIS CHECK.
+    seen_before_this_was_written: >
+      Said here so that nobody takes the rule for blind. Seen on 5 Dec: the two
+      cases above, with Community Health's share counts (113 million before
+      and after) and two closes. Seen on 7 Dec, from the lists only: the lab's
+      lists hold 197 events in 161 of 1,422 names (143 with a factor over 1,
+      54 under 1; 120 before 1 September 2021; 19 with a factor between 0.8
+      and 1.25); Phase 0's lists hold 89 events and every one is in the lab's
+      lists with the same day and factor; for the two known cases the
+      split-adjusted file and the fully adjusted file both carry the 0.25
+      step on the day (a level: two series compared on the same days). No
+      share count of any other event had been read.
+    check: >
+      SHARE COUNTS ONLY. No return, no price change, no score. Script:
+      research/workstreams/phase-1/split_list_count.py; the sorting is
+      research.lab.split_lists, tested.
+      THE EVENTS: every event of research.lab.prices.own_splits for every key
+      of the lab's two monthly membership tables, and which of them are also
+      in Phase 0's lists (research/data/raw/alpaca/raw_and_split).
+      FOR EACH EVENT (key, day E, factor f):
+      (1) The company is the one the key was on E
+          (research.lab.company_numbers.number_for, the corrected mapping).
+          Where the key's company number on the day before E is another, the
+          event is marked "the key changes company" and BEFORE is read from
+          the earlier company's counts.
+      (2) The counts: the cover-page count and the engine's tag, counts of
+          zero left out, each source judged on its own. For a key with a
+          class ruling its ruling's count is judged too, marked (the
+          quarter's average for the 73 names, where BEFORE is an average of a
+          quarter that ended before E and AFTER an average of a quarter that
+          began on or after E; Berkshire's and Visa's counts read from their
+          reports).
+      (3) BEFORE is the count describing the latest day before E among the
+          counts FILED before E, so that it cannot already be restated for
+          the event. AFTER is the count describing the earliest day on or
+          after E. Each no more than 200 days from E. Any other listed event
+          of the key after BEFORE's day and on or before AFTER's day is
+          divided out of the ratio.
+      (4) r = AFTER / BEFORE, and one verdict for each source:
+          TOO CLOSE        f is strictly between 0.8 and 1.25: a quarter's
+                           buy-backs or issues can be as large as the
+                           factor, so counts cannot decide. Asked first.
+          NO COUNTS        BEFORE or AFTER is missing.
+          FOLLOWS          r is within 20% of f (0.8 f to 1.2 f) and nearer f
+                           than 1 on a ratio scale.
+          DOES NOT FOLLOW  r is within 20% of 1 (0.8 to 1.2) and not nearer f.
+          NEITHER          anything else.
+      (5) THE EVENT'S VERDICT: the sources' verdict where every source that
+          has counts gives the same one; NO COUNTS where none has; SOURCES
+          DISAGREE otherwise.
+      WHAT GOES ON TO THE FILINGS: every event whose verdict is not FOLLOWS,
+      and every event with a factor under 1 whatever its verdict.
+      THE SELF-CHECK, fixed beforehand: Community Health (CYH, 2 May 2016)
+      and Arconic (ARNC, 1 April 2020) must both come out DOES NOT FOLLOW. If
+      either does not, the script says so and stops without a result: the
+      rule does not see the cases it was written for.
+    the_opposite_fault: >
+      Added by Tane with his approval: "count the opposite fault in Step A:
+      share counts that jump by a split-like ratio (2, 3, 4, 5, 10, or their
+      inverses) with no listed event within 200 days. Share counts only. List
+      them; no fix."
+      THE LEAD'S READING, written before any count is read:
+      - The counts: each source on its own (cover page; the engine's tag),
+        zeros left out, in the order of the days they describe, for every
+        company number a key had in a member month.
+      - A jump: a count over the count before it in the same source.
+      - Split-like: within 10% of 2, 3, 4, 5 or 10, or of a half, a third, a
+        quarter, a fifth or a tenth (the nearest of them on a ratio scale).
+        THE 10% IS THE LEAD'S FIGURE: his words give none. So that the list
+        can be read at another figure, every jump within 20% is saved with
+        its exact ratio and its band (within 5%, 5 to 10%, 10 to 20%), and
+        the three counts are given side by side.
+      - No listed event within 200 days: no event in the key's list dated
+        from 200 days before the earlier count's day to 200 days after the
+        later count's day.
+      - Only jumps whose later count describes a day from the key's first
+        own bar to its last: outside that the list could not show an event.
+      - A company number whose counts sit under several keys gives each jump
+        once, with those keys; it is explained if any of them lists an event.
+      KNOWN BEFOREHAND: this net also catches what is not a split (a merger
+      paid in shares, a count a tenth of its usual, a shell company's first
+      real count). It is a list to read, not a finding. Ratios outside his
+      set (3 for 2, 20 for 1) are not looked for.
+    thresholds: >
+      The 200 days, the 20% and the 0.8 to 1.25 band were the lead's figures
+      and were ACCEPTED by Tane on 7 Dec 2026, with every one of the 54
+      fewer-shares events read in the filings regardless.
+    what_follows_it: >
+      (B) Each listed event is told apart in the company's own filings
+      (split, spin-off, special distribution, ticker handed on, data error,
+      not settled), every ruling citing a filing. Alpaca's typed
+      corporate-actions list is pulled as a HINT for the sorting (Tane, 7 Dec
+      2026); the filings decide every ruling. (C) What each non-split touches
+      is counted from dates and levels. (D) A fix is built only after his
+      ruling. A failure inside 2021-26 is brought to him as a production item
+      too; a production fix is his to decide, on its own branch.
+    on_fail: The self-check failing is a STOP. Bring Tane what failed.
+    status: run on 7 Dec 2026, 4:31pm to 4:48pm NZ; a count for Tane's ruling, with no pass mark
+    result: >
+      WRITTEN HERE LATE, on the evening of 7 Dec 2026: this field was left at
+      "not run" when the count was made. The figures are those of that run
+      (results/split_list_count.json; CHANGELOG.md, 2026-12-07).
+      The self-check holds: Community Health and Arconic both come out DOES
+      NOT FOLLOW. Of the 197 events: the count follows 133, does not follow
+      21, too close 19, neither 11, no counts 10, the sources disagree 3. 86
+      events in 72 names went on to the filings (68 before 1 September 2021).
+      The opposite fault: 219 split-like jumps with no listed event within
+      200 days; at the lead's 10%, 111 jumps in 69 companies, 53 of a member
+      at the time.
+      WHAT FOLLOWED IT (ws-00.yaml, WS00-H2016, split_lists_corrected): the 86
+      and Silgan read in the filings and ruled by Tane; a table of fixes; one
+      door for what scales a share count and one for the price series. Of
+      the 53 member-time jumps Silgan alone was a split missing from the
+      price files; the five that no price file covers were read in the
+      filings on the evening of 7 Dec (three splits of 2015, two mergers).
+    report_path: research/workstreams/phase-1/results/split_list_count.json
+
+# Added 7 Dec 2026, about 8:50pm NZ, AFTER this check was run. Nothing above is
+# edited. Its rule was not written here first: it was written in the script
+# and committed before the run (ee09477, 8:34pm NZ), on Tane's change to the
+# build plan of that evening (research/CHANGELOG.md, "a fresh session, 8pm").
+# It is entered here so that its result cannot be missed.
+  - id: P1-C3
+    name: The wrapped factors give Phase 0's saved panels, point for point
+    check: >
+      The plan's own test of task 2.14 ("wrapped factors equal lab0/rebuild
+      point for point"), with Tane's change of 7 Dec 2026: "Step 2's
+      point-for-point check runs on Phase 0's own inputs (its split lists and
+      fixes), as the corrections-together check did. The corrected inputs are
+      a second, named run; its differences must be exactly the 318 and 233
+      rows already measured." Every row of Phase 0's monthly panels entered
+      from 1 September 2021 is scored through research.lab.loader.Phase0 and
+      research.lab.features.existing.score_names; nine values a row are
+      compared with the saved row. Script and full rule:
+      research/workstreams/phase-1/wrapped_match_phase0.py.
+    pass_if: >
+      RUN 1 (Phase 0's own inputs): no value differs and every saved row is
+      scored. RUN 2 (corrected inputs): 318 rows of the S&P 500 panel and 233
+      of the S&P 400 panel differ from the saved panel, the tally by name is
+      the one measured, and the baselines on the replaced panels are the ones
+      measured.
+    on_fail: STOP. Bring Tane what failed.
+    status: run on 7 Dec 2026, 8:35pm to 8:45pm NZ; run 1 passes; run 2 did not pass by its rule (232 rows where 233 were named), and by Tane's ruling of that evening 318 and 232 STAND, confirmed row by row
+    result: >
+      RUN 1 PASSES: 62,304 rows (32,845 and 29,459; 584 dropped by the lock),
+      no value differs, no saved row unscored.
+      RUN 2 DOES NOT PASS: 318 rows of the S&P 500 panel differ, as measured;
+      232 of the S&P 400 panel, where 233 were measured. The tally by name is
+      the measured one less one row, Sirius's. The baselines are the measured
+      ones (+0.0268, t 1.78; +0.0207, t 1.53 on 59 months).
+      WHY: the 233 was measured at 5:51pm on 7 Dec, when Sirius's row in the
+      table of fixes read "count scaling none". Sirius was re-ruled at about
+      6:05pm (its count scales by one for ten), which makes its corrected
+      split list Phase 0's own again, so its one row (the month scored on 30
+      September 2024; a name on today's list, not a true member) no longer
+      differs. The measurement was not made again after the re-ruling. MADE
+      AGAIN at 8:50pm with the table as it stands (its first result kept as
+      results/corrections_together_effect_run1.json): 318 and 232 rows, 524
+      pairs, the same tally by name as run 2 here, the same baselines.
+      NOT RULED: whether 318 and 232 stand in the place of 318 and 233 is
+      Tane's to say. The rule was not changed and the gate checks were not
+      started.
+      RULED BY TANE on 7 Dec 2026 (the session of 9:45pm NZ; CHANGELOG.md):
+      "yes, 318 and 232 stand. The 233 was stale; it was mine. First confirm
+      the 232 rows are exactly the earlier 233 less Sirius's row of 30
+      September 2024, and nothing else differs." CONFIRMED ROW BY ROW at
+      9:55pm NZ (sirius_row_check.py, its rule committed first at 7c8a026;
+      results/sirius_row_check.json, which lists every row both ways). The
+      measurement's own code, unchanged, run with the table of fixes of
+      commit ab7ee9c (the first measurement's) gives 318 and 233 rows and
+      that measurement's tally and baselines; with the table as it stands
+      (commit 0f2f30f) it gives 318 and 232 and the second measurement's.
+      The one row in the first and not the second is SIRI in the S&P 400
+      panel, scored on 30 September 2024; no row is in the second and not the
+      first; on the other 550 rows all nine values are the same both ways.
+      The pass_if text above is left as written: it names 233, and 232 stands
+      in its place by his ruling.
+    report_path: research/workstreams/phase-1/results/wrapped_match_phase0.json
+
+# Added 8 Dec 2026, 5:38pm NZ (from the clock), on Tane's answer of that
+# evening (research/CHANGELOG.md, "a fresh session, 5:30pm"), with the
+# measurement on the real returns in front of him. No entry above is edited.
+# REGISTERED BEFORE ANY NUMBER WAS DRAWN from the seed 26120808: no IC, t or
+# count from it had been seen. A check of the tool on noise, not a test of a
+# signal. Only `status`, `result` and `report_path` may be edited after a
+# result is known. It is entered in this list so that the registry check
+# reads it as a check of the tool; the rule it checks is in
+# decisions_added_8_dec_2026_evening at the end of this file.
+  - id: P1-G8
+    name: The placebo bar, checked on fresh noise
+    why: >
+      Gate P1-G7 did not pass, and the measurement on the real returns
+      showed why at 21 trading days: 7.25% of 4,000 sticky noise features
+      clear the Student's bar on this history (6.47% to 8.10%), where 5% is
+      honest. Tane, 8 Dec 2026: "What follows the measurement: a placebo
+      bar. ... Check it first in a new gate, P1-G8, registered before any
+      number is drawn, with a new seed, on the validation months: the noise
+      bar from 4,000 sticky features, then 400 fresh sticky and 400 fresh
+      plain features against both bars. Accepted: sticky 12 to 29, plain at
+      most 29. If it fails, STOP."
+    check: >
+      The gate's own setting: the S&P 500, the validation months that pass
+      the boundary rule, the real total returns through the lab's one door,
+      purpose "new_feature", the months ruled to have no return. The returns
+      tables must be the ones already measured on (31, 29 and 25 months at
+      21, 63 and 126 trading days: results/gate_checks.json and
+      results/p1g7_cause_study.json), or nothing is run.
+      THE NOISE BAR. 4,000 sticky noise features in ten blocks of 400: block
+      c (0 to 9) is research.lab.calibration.draw from the seed
+      [26120808, c], its sticky part only (the draw makes a plain part first;
+      those numbers are drawn and nothing is read from them). At each of
+      three holds every feature has a t: at 21 trading days the ordinary t
+      on every month; at 63 and 126 trading days the remedy's, the ordinary
+      t on the fixed offset (November 2021 and every 3rd or 6th calendar
+      month after it). The noise bar at a hold is the |t| that 5% of the
+      4,000 are beyond (research.lab.stats.t_that_a_share_are_beyond: the
+      95th percentile of |t|, numpy's own rule).
+      THE FRESH FEATURES. Block 10, the same draw from the seed
+      [26120808, 10]: 400 plain and 400 sticky noise features that took no
+      part in the noise bar. Each has the same t at each hold.
+      BOTH BARS. A fresh feature is counted at a hold when its |t| is above
+      the Student's bar (the exact two-sided 5% Student's t at the dates
+      less one, research.lab.stats.students_t_bar) AND above the noise bar
+      of that hold. A feature with no t clears nothing.
+      SIX COUNTS: plain and sticky at 21, 63 and 126 trading days. Shown
+      beside them with no pass mark: each noise bar with its interval from
+      ranks; the count that clears the Student's bar alone; the count that
+      clears the noise bar alone; the share of the 4,000 beyond the
+      Student's bar. Script: research/workstreams/phase-1/p1g8_placebo_bar.py,
+      committed before the run.
+    seed: >
+      26120808, written here before any number was drawn. Not 20261204,
+      20261208, 63126252, 40002112, 8122026 or 21004000. One draw. The seed
+      is not changed to make the check pass.
+    accepted_range: >
+      At each of the three holds: of the 400 fresh STICKY features, 12 to 29
+      clear both bars; of the 400 fresh PLAIN features, at most 29 do.
+    the_leads_reading: >
+      Tane's sentence names two counts and no hold. It is read at each of
+      the three holds that get a verdict, because the rule it checks is "at
+      every hold that gets a verdict", because it becomes the harness's rule
+      "for every verdict", and because the second calibration run of P1-G7
+      counted the same three holds. For him to overrule.
+    written_before_the_run: >
+      In hand from the measurement (seed 21004000, results/
+      p1g7_real_returns_4000.json), the Student's bar and the t that 5% of
+      sticky noise clears: 2.0423 and 2.197 at 21 trading days, 2.2622 and
+      2.211 at 63, 2.7764 and 2.825 at 126. So the noise bar should be the
+      larger of the two at 21 and 126 trading days and the Student's bar at
+      63. If the noise bar is right, fresh sticky noise clears both about 5%
+      of the time at 21 and 126 trading days and a little under at 63
+      (4.67% in the measurement); plain noise less often. A count of 400 is
+      inside 12 to 29 on 96.2% of draws at a true 5% and on 95.5% at 4.67%;
+      it is at most 29 on 98.1% of draws at 5% and on 96.9% at 5.22%
+      (binomial, scipy, 8 Dec 2026). Were the six counts independent, an
+      honest tool would pass about 84 times in 100 (0.962 x 0.955 x 0.962
+      for the sticky counts; at least 0.95 for the three plain counts
+      together). They are not independent: every feature shares one history
+      of returns. The noise bar is itself an estimate from 4,000 features:
+      in the measurement its 95% interval at 21 trading days was 2.15 to
+      2.27.
+    pass_if: at each of the three holds the sticky count is inside 12 to 29 and the plain count is at most 29
+    on_fail: >
+      STOP. Bring Tane the counts. No rule, bar, offset or range is changed
+      and nothing is drawn again. WS00-H2016 is not released.
+    status: tested (run once on 8 Dec 2026, 5:49pm to 5:57pm NZ, from the clock, at commit d6117ae); PASSES
+    result: >
+      PASSES. One draw from the seed 26120808: 4,000 sticky noise features
+      for the noise bar (blocks 0 to 9) and 400 fresh features of each kind
+      (block 10), 31 validation months, 544 names, 8.3 minutes, no call. The
+      seed was not changed and nothing was drawn again. The returns tables
+      were the ones already measured on (31, 29 and 25 months; 15,607, 14,601
+      and 12,589 rows). Every feature has a t. Of the 400 fresh features, how
+      many clear BOTH bars (sticky 12 to 29 accepted, plain at most 29):
+        21 trading days (31 months; the Student's bar 2.0423, the noise bar
+        2.1924, its interval from ranks 2.135 to 2.243; the larger: noise):
+          plain   19    INSIDE
+          sticky  15    INSIDE
+        63 trading days, the fixed offset (10 dates; the Student's bar
+        2.2622, the noise bar 2.1255, 2.058 to 2.197; the larger: Student's):
+          plain   24    INSIDE
+          sticky  21    INSIDE
+        126 trading days, the fixed offset (5 dates; the Student's bar
+        2.7764, the noise bar 2.6259, 2.515 to 2.785; the larger: Student's):
+          plain   18    INSIDE
+          sticky  20    INSIDE
+      SHOWN BESIDE, no pass mark. Of the 4,000 noise features the share
+      beyond the Student's bar alone: 6.85% at 21 trading days (274), 3.775%
+      at 63 (151), 4.375% at 126 (175). The fresh features against the Student's bar alone: 21
+      trading days plain 23 and sticky 24; 63 trading days 24 and 21; 126
+      trading days 18 and 20. Against the noise bar alone: 19 and 15; 27 and
+      26; 21 and 21.
+      SAID WITH IT, from the figures, none of it a ruling. (1) At 21 trading
+      days the noise bar does the work it was built for: on this seed 6.85%
+      of sticky noise is beyond the Student's bar (7.25% on the seed
+      21004000), and the noise bar takes the fresh sticky count from 24 to
+      15. (2) WRITTEN BEFORE THE RUN AND NOT BORNE OUT: the noise bar was
+      expected to be the larger at 126 trading days too (2.825 on the seed
+      21004000 against the Student's 2.776). On this seed it is 2.626. The
+      two intervals from ranks (2.515 to 2.785 here, 2.695 to 2.982 there)
+      overlap only from 2.70 to 2.79: on 5 dates the noise bar moves with
+      the draw. At 63 and 126 trading days the Student's bar was the one
+      that bound, so there the counts are the remedy's own. (3) The gate
+      passing on one seed does not show that the noise bar is exact: a count
+      of 15 where 20 is expected is inside the range and 1.1 standard
+      deviations low.
+    report_path: research/workstreams/phase-1/results/p1g8_placebo_bar.json
+
+# Added 7 Dec 2026, 9:52pm NZ (from the clock), on Tane's answers of that
+# evening (research/CHANGELOG.md, "a fresh session, 9:45pm"). Nothing above is
+# edited. REGISTERED BEFORE the harness was changed and BEFORE ANY
+# COST-ADJUSTED FIGURE WAS SEEN: on this day the harness had run only in its
+# tests, on made-up numbers, and no report on real data existed.
+decisions_added_7_dec_2026:
+  costs: >
+    Tane: "Costs: 10 basis points a side for the S&P 500, 20 for the S&P 400,
+    with 10 shown beside it. Register this before any cost-adjusted figure is
+    seen." A report on the S&P 500 gives its cost-adjusted figures at 10 basis
+    points a side. A report on the S&P 400 gives them at 20, and gives the
+    same figures at 10 beside them. The 20 is the S&P 400's figure: where one
+    number is quoted for the S&P 400, it is the one at 20. An index with no
+    figure here is refused by the harness, not costed at a default.
+    (PROGRAM.md Section 6.2: "start at 10 bps per side for S&P 500 names,
+    higher for mid caps".)
+  newey_west_lag: >
+    Tane: "The Newey-West lag is at least the overlap of the hold in months
+    (at least 2 at 63 days on monthly dates); show the rule and a test." THE
+    RULE (research.lab.stats.newey_west_lag): the hold in trading days divided
+    by the step between dates, rounded up, less one. That is the number of
+    later dates whose hold still overlaps this one: 0 at 21 trading days on
+    monthly dates, 2 at 63, 5 at 126, 11 at 252. It is never under the
+    overlap. THE TEST: tests/research/test_lab_stats.py,
+    test_the_lag_is_at_least_the_overlap and
+    test_the_lag_is_never_under_the_later_dates_whose_hold_overlaps (the
+    overlap counted one date at a time, for every hold from 1 to 300 trading
+    days at steps of 5, 21, 30 and 63).
+  statistics_readings_accepted: >
+    Tane, the same answer: "The statistics readings: accepted, with two
+    conditions" (the two above). The readings, each said in the code
+    (research.lab.stats): the Newey-West t carries the small-sample correction
+    n / (n - 1), so that at lag 0 it is the ordinary t; both t's are judged
+    against Student's t at the effective dates less one; the size-neutral
+    version ranks inside five size groups; an IC inside a sector needs the
+    platform's 20 names; exposure to known factors is fitted on the top
+    quintile's return less the universe's.
+
+# Added 8 Dec 2026, 12:45pm NZ (from the clock), on Tane's answers of that
+# afternoon (research/CHANGELOG.md, "a fresh session, 12:30pm"), after gate
+# P1-G7 did not pass. Nothing above is edited. REGISTERED BEFORE the study of
+# the cause was built or run: no IC, t or count from its seed had been seen.
+decisions_added_8_dec_2026:
+  not_calibrated_until_p1_g7_passes: >
+    Tane: "Until it is settled, any figure at a hold longer than 21 trading
+    days is reported with both t's, marked "not calibrated", with no verdict."
+    THE RULE: on the monthly grid a figure at a hold longer than the step (63,
+    126 and 252 trading days) carries the platform's t and the Newey-West t,
+    the words "not calibrated", and no statement that it clears or does not
+    clear the bar. It holds for every such figure: the IC, each stability,
+    sector-neutral, size-neutral and incremental figure, and anything written
+    from them. A figure at 21 trading days keeps its verdict: there the gate's
+    two counts were inside the range (18 and 23 of 400). BUILT INTO THE
+    HARNESS'S REPORT (research.lab.harness: calibrated, _no_verdict; tests in
+    tests/research/test_lab_harness.py): the two verdicts are blank and the
+    Markdown says "not calibrated" in their place. research.lab.stats is not
+    changed. It comes off only when P1-G7 has passed on a second run, on
+    Tane's word. Reports written before this (the planted feature's, P1-G3)
+    stay as they are. NOT TOUCHED: the platform's own monthly validation (91
+    days every 30) is production's, and is not the lab's to relabel.
+  ws00_h2016_waits_for_p1_g7: >
+    Tane: "WS00-H2016 waits for this gate to pass: it runs once, and its
+    secondary tests are at 63, 126 and 252 days." Recorded under WS00-H2016
+    too (ws-00.yaml, failures_ruled_afternoon_of_8_dec, c).
+  the_cause_of_p1_g7_is_looked_for_on_made_up_noise: >
+    Tane: "P1-G7: yes, look for the cause on made-up noise. Use its own seed,
+    not 20261204 and not the seed of any later rerun. Change no rule. ...
+    Bring me the counts and STOP. I choose the remedy; the new seed and range
+    are registered before the second calibration run." A STUDY, NOT A GATE: it
+    has no pass mark and no accepted range, it changes no rule, lag, bar or
+    range, and it puts no remedy forward. ITS SEED IS 63126252, written here
+    before any number is drawn from it. It is not P1-G7's (20261204) and not
+    the planted feature's (20261208). The study uses it up: THE SECOND
+    CALIBRATION RUN MAY NOT USE 20261204, 20261208 OR 63126252, and its seed
+    and range are registered here before it is drawn. What is measured, and
+    how each of his measures is read, is in the CHANGELOG entry named above
+    and in the study's own script, both committed before it is run.
+
+# Added 8 Dec 2026 after the study's one run. Nothing above is edited. A
+# record of a study of the tool, not a gate and not a test of a signal: it has
+# no status and no pass mark, and P1-G7 above still reads DID NOT PASS.
+study_of_the_cause_of_p1_g7:
+  run: >
+    8 Dec 2026, 12:53pm to 12:57pm NZ (from the commit time and the clock),
+    once, at commit 4412ff2, on the pinned engine, no call. 400 plain and 400
+    sticky noise features from the seed 63126252, at 21, 63, 126 and 252
+    trading days on the S&P 500's validation months (31, 29, 25 and 20
+    months), on the real returns (arm A) and on made-up returns with no
+    memory (arm B, the lead's addition). No rule, lag, bar or range was
+    changed and no remedy is put forward.
+  counts: >
+    Of 400, how many clear the bar as built (about 20 is honest; the gate's
+    range is 12 to 29). In the order A plain, A sticky, B plain, B sticky.
+    63 TRADING DAYS (bar 2.28): the platform's t 0, 14, 1, 22; Newey-West as
+    built (lag 2) 17, 38, 26, 49; equal weights at lag 2 (Hansen-Hodrick) 41,
+    31, 39, 33; Newey-West at lag 11: 57, 68, 62, 80; only dates whose holds
+    do not overlap, each offset: 26/20/20, 10/24/23, 18/17/20, 23/35/27.
+    126 TRADING DAYS (bar 3.09): the platform's t 0, 8, 0, 13; Newey-West as
+    built (lag 5) 10, 42, 13, 53; equal weights 22, 49, 28, 55; Newey-West at
+    lag 23: 60, 106, 57, 106; the six offsets of non-overlapping dates
+    between 13 and 31.
+    252 TRADING DAYS: the 20 months count as 1.67 independent dates and the
+    bar as built is 28.54 (exact 43.98); nothing clears it by the platform's
+    t, and 0 to 1 by the Newey-West t as built.
+    THE CONTROL, 21 TRADING DAYS (bar 2.04): 26, 28, 22, 31. The last, sticky
+    noise on made-up returns, is outside the gate's range.
+    STICKY NOISE'S IC AUTOCORRELATION at 63 days, lags 1 to 6: +0.534,
+    +0.161, -0.140, -0.089, -0.057, -0.039 on the real returns and +0.555,
+    +0.196, -0.110, -0.085, -0.074, -0.072 on the made-up ones, where the
+    overlap alone gives 0.667, 0.333 and then 0.
+  what_the_counts_show: >
+    Read from the result file; none of it is a ruling. The two arms agree, so
+    the real returns are not the cause. Sticky noise does not persist past
+    the overlap. Inside the overlap the measured autocorrelation falls short
+    of the true one on so few dates, so the Newey-West t is too loose for
+    sticky noise (spread 1.4 to 1.5 at 63 days, 2.0 to 2.1 at 126). A longer
+    lag makes it worse. Equal weights do not mend it and often give no t. The
+    platform's t is far too strict for plain noise at every long hold. The
+    bar as built is not what makes the Newey-West t loose, and at 252 trading
+    days it is not usable. Only the dates whose holds do not overlap give
+    counts near 20 (33 of 36 offset counts inside the range at 63 and 126
+    days), on a third or a sixth of the dates. NOT EXPLAINED: the control's
+    31. Neighbouring 21-day holds share half a trading day on average
+    (results/p1g7_month_overlap_days.json), which is enough for a spread of
+    about 1.02, not the 1.14 measured.
+  report_path: research/workstreams/phase-1/results/p1g7_cause_study.json
+
+# Added 8 Dec 2026, 2:08pm NZ (from the clock), on Tane's answers of that
+# afternoon (research/CHANGELOG.md, "a fresh session, 1:50pm"), with the
+# study's counts in front of him. Nothing above is edited. REGISTERED BEFORE
+# either run below was made: no IC, t or count from the seed 40002112 or the
+# seed 8122026 had been seen. This is the entry "under P1-G7" he asked for:
+# P1-G7's own text above is not edited.
+decisions_added_8_dec_2026_afternoon:
+  the_bar_is_the_exact_students_t: >
+    Tane: "The lab's own tests use the exact Student's t at every degree of
+    freedom. P1-G1 keeps the engine's function, since it copies production.
+    Add the engine's function to the Phase 4 list." THE RULE
+    (research.lab.stats.students_t_bar): the two-sided 5% Student's t from
+    scipy, at whole degrees of freedom or not; with no degrees of freedom
+    there is no bar and nothing clears it. A summary names the bar it used
+    and gives both figures. This replaces "engine.screener_validation
+    .t_critical" in the conventions at the top of this file for everything
+    but P1-G1. Results already recorded above stay as recorded. The engine's
+    function is on the Phase 4 list (ws-00.yaml, phase_4_list,
+    the_bar_function_below_5_degrees_of_freedom) with what was measured.
+  remedy_for_holds_longer_than_the_step: >
+    Tane: "At 63 and 126 trading days: only dates whose holds do not overlap.
+    The offset is fixed now, before any result: holds that start in the
+    window's first month. The other offsets are shown beside it, with no
+    verdict from them. The bar is the exact Student's t at those dates less
+    one. At 252 trading days: figures only. The mean IC at each offset, no t,
+    no verdict." THE RULE (research.lab.stats.non_overlapping; tests in
+    tests/research/test_lab_stats.py): a hold of k months is measured on
+    every k-th CALENDAR month. THE FIXED OFFSET is the window's first month
+    and every k-th month after it. THE WINDOW'S FIRST MONTH is the first
+    month the run is given, before the boundary rule (which drops months
+    only at a window's end): November 2021 for the validation months. It is
+    given by the caller and never read from the ICs, and a month with no IC
+    is not replaced by its neighbour. At 63 and 126 trading days on the
+    monthly grid each offset has the ordinary t, mean / (sd / root of its
+    dates); ONLY THE FIXED OFFSET has a bar (the exact Student's t at its
+    dates less one) and a verdict. At every other overlapping hold, 252
+    trading days above all, there is the mean IC at each offset and no t.
+    IN THE HARNESS'S REPORT (research.lab.harness): the headline IC, the
+    incremental IC, each sector's IC, the sector-neutral and the size-neutral
+    figure carry it; the figures by split, by three-year block and by market
+    direction do not. THE PLATFORM'S t AND THE NEWEY-WEST t at a long hold
+    stay as registered in decisions_added_8_dec_2026: shown, "not
+    calibrated", no verdict; neither passed, and this remedy does not
+    calibrate them. NOT SWITCHED ON: the report leaves the fixed offset's
+    verdict blank, marked "not calibrated", until the second calibration run
+    below has passed AND Tane has said so (research.lab.harness
+    .NON_OVERLAPPING_VERDICT_ON). SAID WITH IT, measured in the study: such
+    dates are not quite apart; 12 of the 26 neighbouring pairs at 63 trading
+    days share 1 to 3 trading days, 11 of 19 at 126. Recorded under
+    WS00-H2016 too (ws-00.yaml, long_holds_and_the_bar_amended_8_dec).
+
+# Two runs, registered together on 8 Dec 2026 at 2:08pm NZ, each BEFORE any
+# number was drawn from its seed. Each is a check of the tool on noise, not a
+# test of a signal, and counts toward no test count. Only `status`, `result`
+# and `report_path` may be edited after a result is known.
+control_at_21_trading_days_larger_run:
+  name: The control at 21 trading days, on 4,000 features of each kind
+  why: >
+    The study's control gave 31 of 400 for sticky noise on made-up returns at
+    21 trading days, outside 12 to 29 (the other five control counts are 18,
+    22, 23, 26 and 28). WS00-H2016's main test is at that hold. Tane: "before
+    the second calibration run, one larger run on made-up returns at 21
+    trading days, on its own seed: 4,000 plain and 4,000 sticky noise
+    features. Accepted: 4.3% to 5.7% clearing the bar, written down before
+    the run. Outside that range: stop and bring it to me."
+  check: >
+    Made-up returns as in the study's second arm: the S&P 500's validation
+    months (31), the lab's members and the cells that have a real return
+    (the real return is read only for whether there is one); every return
+    replaced by a made-up one, a separate made-up market for each feature
+    (research.lab.overlap_study.made_up_cumulative), summed over the 21
+    trading days of the hold, so that two holds share exactly the days they
+    overlap. For each feature the ordinary t of its 31 monthly rank ICs
+    (research.lab.stats.summarise) against the lab's bar, the exact
+    Student's t at 30 degrees of freedom (2.0423). The count against the
+    engine's figure is shown beside it with no pass mark. Script:
+    research/workstreams/phase-1/p1g7_control_21_days.py, committed before
+    the run.
+  seed: >
+    40002112, written here before any number was drawn. 4,000 features of
+    each kind in ten blocks of 400, so that the draw fits in memory: block c
+    (0 to 9) is research.lab.calibration.draw from the seed [40002112, c];
+    feature number 400 x c + i of a kind is feature i of block c, and its
+    made-up market is made_up_cumulative(40002112, 400 x c + i, ...). One
+    draw. The seed is not changed to make the check pass.
+  accepted_range: >
+    172 to 228 of the 4,000 clear the bar (4.3% to 5.7%), both ends included,
+    for plain noise and for sticky noise. Expected 200.
+  written_before_the_run: >
+    If the bar is honest, 5% clear it: 200 of 4,000, standard deviation 13.8;
+    172 to 228 holds 96.1% of a binomial(4000, 0.05) (scipy, 8 Dec 2026).
+    FOR STICKY NOISE something is already known: neighbouring 21-day holds
+    share half a trading day on average (results/p1g7_month_overlap_days
+    .json), enough for a spread of the t of about 1.02. If that is all there
+    is, about 5.4% to 5.5% clear the bar, 218 to 220 of 4,000: inside the
+    range but under one standard deviation from its upper end, so that
+    sticky noise would land outside about one time in four on the shared
+    days alone (23% at a true 5.45%). Plain noise has no such overlap.
+  pass_if: both counts are inside 172 to 228
+  on_fail: >
+    STOP. Bring Tane the counts. The second calibration run is not made.
+  status: run once on 8 Dec 2026, 2:11pm to 2:17pm NZ (from the commit time and the clock), at commit 31302e1; PASSES
+  result: >
+    PASSES. One draw from the seed 40002112, 4,000 features of each kind in
+    ten blocks of 400, on the 31 validation months, 6.2 minutes, no call. The
+    returns table was the gate's own (15,607 rows, 15,500 with a return). Of
+    4,000, how many clear the lab's bar (2.0423; 172 to 228 accepted, 200
+    expected):
+      plain   199  (4.97%)  INSIDE
+      sticky  222  (5.55%)  INSIDE
+    The counts against the engine's bar function are the same, 199 and 222.
+    By block of 400: plain 18, 15, 13, 25, 24, 15, 15, 23, 29, 22; sticky
+    28, 20, 19, 20, 26, 20, 25, 23, 18, 23. All 20 are inside 12 to 29.
+    SHOWN BESIDE, no pass mark: the spread of the t over the 4,000 is 1.042
+    (plain) and 1.068 (sticky); the |t| that 5% are beyond is 2.037 and
+    2.093; the mean IC autocorrelation at lag 1 is -0.0375 and -0.0151.
+    SAID WITH IT: a Student's t with 30 degrees of freedom has a spread of
+    1.035 by itself (the root of 30 / 28), so 1.0 was the wrong yardstick
+    for "the spread of the t" in the study's write-up at so few dates; plain
+    noise's 1.042 is what an honest t gives. Sticky noise's 1.068 is 3% over
+    that, and its 5.55% is what was written before the run for the half
+    trading day neighbouring holds share (5.4% to 5.5%). NOT SHOWN by this
+    run: that the shared days are the whole of it; 222 is 1.6 standard
+    deviations above 200.
+  report_path: research/workstreams/phase-1/results/p1g7_control_21_days.json
+second_calibration_run_of_p1_g7:
+  name: Calibration on random features, the second run, with the remedy for long holds
+  why: >
+    P1-G7 did not pass on 8 Dec 2026. Tane chose the remedy above and then:
+    "the second calibration run: a new seed and the range 12 to 29, written
+    down before any number is drawn, its own script, plain and sticky noise
+    at 21, 63 and 126 days. If it does not pass, STOP."
+  check: >
+    The gate's own setting: 400 random features on the S&P 500, on the
+    validation months that pass the boundary rule, the real returns through
+    the lab's one door, purpose "new_feature"; each feature PLAIN and STICKY
+    as in P1-G7. SIX COUNTS of the features that clear the bar:
+    plain and sticky at 21 trading days, by the ordinary t on every month
+    (31) against the exact Student's t at the dates less one;
+    plain and sticky at 63 trading days, and plain and sticky at 126, by
+    the remedy: the ordinary t on the fixed offset (November 2021 and every
+    3rd or 6th calendar month after it) against the exact Student's t at
+    those dates less one.
+    Shown beside them with no pass mark: the same count at each other
+    offset; the spread of the t over the 400; the counts by the platform's t
+    and by the Newey-West t on every month. Nothing is counted at 252
+    trading days: there is no t there to count.
+    THE TIE, as in P1-G7: feature 0 of each kind through the whole harness
+    gives the direct path's figures at each of the three holds (the mean IC,
+    the t, the dates and the bar; at 63 and 126 trading days those of the
+    fixed offset), within 1e-12. The harness's report leaves the fixed
+    offset's verdict blank, so the tie compares figures, not verdicts.
+    Script: research/workstreams/phase-1/p1g7_second_run.py, committed
+    before the run. gate_checks.py is not run again.
+  seed: >
+    8122026, written here before any number was drawn. One draw, in the
+    calibration's own order (research.lab.calibration.draw). Not 20261204,
+    20261208, 63126252 or 40002112. The seed is not changed to make the
+    check pass.
+  accepted_range: >
+    12 to 29 of the 400 clear the two-sided 5% bar, for each of the six
+    counts. Expected 20.
+  written_before_the_run: >
+    If every bar is honest and the six counts were independent, all six land
+    inside 12 to 29 on 79% of seeds (0.962 to the sixth power). They are not
+    independent: all 800 features share one history of real returns. In the
+    study (seed 63126252) the fixed offset's counts on the real returns were
+    26 (plain) and 10 (sticky) at 63 trading days and 27 and 23 at 126: one
+    of those four is outside. Tane chose the remedy and the range with those
+    counts in front of him.
+  pass_if: the tie holds and every one of the six counts is inside 12 to 29
+  on_fail: >
+    STOP. Bring Tane the counts. No rule, bar, offset or range is changed
+    and nothing is drawn again.
+  status: run once on 8 Dec 2026, 2:21pm to 2:23pm NZ (from the commit time and the clock), at commit 6b8b028; DID NOT PASS. STOPPED for Tane
+  result: >
+    DID NOT PASS. One draw from the seed 8122026: 400 features, 31
+    validation months, 544 names, 2.7 minutes, no call. The seed was not
+    changed and nothing was drawn again. THE TIE HOLDS at all three holds
+    (gap 0.0). Of the 400, how many clear the bar (12 to 29 accepted, 20
+    expected):
+      21 trading days (31 months; bar 2.0423), the ordinary t:
+        plain   23    INSIDE
+        sticky  37    OUTSIDE (over)
+      63 trading days, the remedy (10 dates from November 2021; bar 2.262):
+        plain   14    INSIDE
+        sticky  26    INSIDE
+      126 trading days, the remedy (5 dates from November 2021; bar 2.776):
+        plain   13    INSIDE
+        sticky  20    INSIDE
+    So the four counts the remedy makes are inside the range, and the one
+    count outside is at 21 trading days, where the remedy changes nothing
+    and where P1-G7's first run was inside (23).
+    SHOWN BESIDE, no pass mark. The other offsets: at 63 trading days plain
+    25 and 17, sticky 29 and 28; at 126 trading days plain 24, 24, 19, 19
+    and 18, sticky 25, 21, 27, 27 and 26: all 15 inside 12 to 29. On every
+    month, by the platform's t and by the Newey-West t: at 63 trading days
+    plain 0 and 17, sticky 22 and 51; at 126 plain 0 and 8, sticky 12 and
+    45. The spread of the t, with what a Student's t has by itself: 21
+    trading days plain 1.087 and sticky 1.207 (1.035); the fixed offset at
+    63 trading days 1.051 and 1.146 (1.134), at 126 trading days 1.361 and
+    1.421 (1.414).
+    WHAT IS IN HAND ON STICKY NOISE AT 21 TRADING DAYS, from the result
+    files, none of it a ruling. On the REAL returns, three seeds: 23 (P1-G7),
+    28 (the study) and 37 (this run), 88 of 1,200, 7.3%. On MADE-UP returns:
+    31 of 400 (the study) and 222 of 4,000 (the control, 5.55%). Plain noise
+    on the real returns: 18, 26 and 23, 67 of 1,200, 5.6%. Every count on
+    the real returns is made on ONE history of returns, which all the
+    features share; on made-up returns each feature has its own. NOT TESTED:
+    why sticky noise clears the bar more often on the real returns.
+    NOT RULED: what is done about it is Tane's to say. No rule, bar, offset
+    or range was changed. The remedy's verdict is not switched on.
+  report_path: research/workstreams/phase-1/results/p1g7_second_run.json
+
+# Added 8 Dec 2026, 3:50pm NZ (from the clock), on Tane's answers of that
+# afternoon (research/CHANGELOG.md, "a fresh session, 3:44pm"), with the
+# second run's counts in front of him. Nothing above is edited. REGISTERED
+# BEFORE the measurement below was made: no IC, t or count from the seed
+# 21004000 had been seen.
+decisions_added_8_dec_2026_late_afternoon:
+  p1_g7_stays_failed_as_registered: >
+    Tane: "Do not change 12 to 29: P1-G7 stays failed as registered. Your
+    point about the shared history is right; I decide what follows after the
+    measurement." Nothing of P1-G7, of its second run or of the range is
+    edited. The remedy's verdict stays switched off
+    (research.lab.harness.NON_OVERLAPPING_VERDICT_ON is False). WS00-H2016
+    still waits.
+  the_two_overlapping_ts_leave_the_written_report: >
+    Tane: "Take the platform's t and the Newey-West t at long holds out of
+    the report; keep them in the result files only." THE RULE
+    (research.lab.harness.markdown; tests in
+    tests/research/test_lab_harness.py): in the harness's WRITTEN report, at
+    a hold longer than the step, the platform's t and the Newey-West t are
+    not shown, and neither is the bar they were held to (the lead's reading:
+    a bar with no t beside it would be read against the remedy's t, which
+    has its own). The mean IC, the dates, the share positive and the IC-IR
+    stay; the row's last cell reads "no verdict". It holds for the headline
+    row, every stability row, the sector-neutral and size-neutral rows and
+    the incremental figure's sentence. THE RESULT FILE (the JSON beside the
+    report) is not changed: both t's, their bar and the mark "not
+    calibrated" stay there. The fixed offset's table, "Dates whose holds do
+    not overlap", is not changed. A hold of one step keeps both t's and its
+    verdict. This amends not_calibrated_until_p1_g7_passes above ("reported
+    with both t's") for the written report only.
+  merged_the_same_day_into_a_company_that_already_traded: >
+    Tane: "For the three merged the same day into a company that already
+    traded (HPE's two, TT's): the value handed out is the acquirer's close on
+    the distribution day times the cited acquirer shares per parent share;
+    the identity rule applies to the acquirer's bar. Write that rule down
+    before using it." THE RULE, written before any close of an acquirer was
+    read: for HPE on 3 April 2017, HPE on 1 September 2017 and TT on 2 March
+    2020, the value handed out for one parent share is the acquirer's close
+    on the distribution day times the acquirer's shares a parent share, the
+    rate cited from a filing with its sentence. The factor compared is the
+    engine's own, parent's close / (parent's close + that value), closes as
+    traded. The check "the new company's first bar must be the listed day"
+    does not apply to them. THE IDENTITY RULE DOES (ws-00.yaml, WS00-H2016,
+    identity_rule): the acquirer's bar on that day must be the acquirer's
+    own: traded, volume above zero, asked as of a day the symbol meant that
+    company; from 2021 SEC's dated ticker lists must carry its number under
+    the symbol; before 2021, where there are none, the answers asked as of
+    two days it traded must be one series. THE LEAD'S READING of "the
+    distribution day": the day in the table of fixes, the first day the
+    parent trades without the business, on which the engine's factor is
+    worked out and the adjusted series steps. If a filing shows the
+    distribution on an earlier trading day than that, both closes are shown
+    and it is brought to Tane. NOT COVERED by this rule, and listed for him
+    if the filings show one: an event where the company handed out already
+    traded before the day without being merged into another.
+  how_a_spin_offs_factor_is_compared: >
+    Tane: "Yes to the 9 Alpaca calls, noon to midnight NZ, then the
+    comparison; bring any that differ by more than 1%." WRITTEN BEFORE ANY
+    CLOSE WAS READ: for each spin-off left "as is" the engine's own factor,
+    parent's close / (parent's close + rate x new company's close) on the
+    listed day (research.lab.split_lists.spin_off_factor), against the
+    factor the adjusted series carries for that day, one over the table's
+    list_factor (split_list_fixes.csv). The two DIFFER BY MORE THAN 1% when
+    the engine's factor times the list factor is under 0.99 or over 1.01.
+    Every event is shown; those that differ are brought to him. Nothing is
+    applied to a series.
+
+# A MEASUREMENT, NOT A GATE, registered on 8 Dec 2026 at 3:50pm NZ BEFORE any
+# number was drawn from its seed. It has no pass mark and no accepted range,
+# it counts toward no test count, and P1-G7 above does not move with it. Only
+# `status`, `result` and `report_path` may be edited after a result is known.
+measurement_on_the_real_returns_4000_features:
+  name: Noise on the real returns, 4,000 features of each kind (a measurement, not a gate)
+  why: >
+    The second calibration run gave 37 of 400 for sticky noise at 21 trading
+    days on the real returns; three seeds of 400 give 23, 28 and 37 (7.3%),
+    and the control on made-up returns 5.55% of 4,000. WS00-H2016's main
+    test is at that hold. Tane: "Yes, as a measurement, not a gate: 4,000
+    sticky and 4,000 plain noise features on a new seed, on the real returns,
+    at 21 trading days (and at 63 and 126 with the remedy). No pass range.
+    Written down first: report the share clearing the bar with its 95%
+    interval, and the t that 5% of each kind clears. STOP with the figures."
+  what_is_measured: >
+    The gate's own setting: the S&P 500, the validation months that pass the
+    boundary rule (31), the real total returns through the lab's one door,
+    purpose "new_feature"; the returns tables must be the ones already
+    measured on (the gate's at 21 and 63 trading days, the study's at 126)
+    or nothing is measured. For plain and for sticky noise:
+    at 21 trading days the ordinary t on every month against the exact
+    Student's t at the dates less one (research.lab.calibration.summaries);
+    at 63 and at 126 trading days the remedy, the ordinary t on the fixed
+    offset (November 2021 and every 3rd or 6th calendar month after it)
+    against the exact Student's t at those dates less one
+    (research.lab.calibration.non_overlapping).
+    Script: research/workstreams/phase-1/p1g7_real_returns_4000.py,
+    committed before the run.
+  seed: >
+    21004000, written here before any number was drawn. Not 20261204,
+    20261208, 63126252, 40002112 or 8122026. 4,000 features of each kind in
+    ten blocks of 400: block c (0 to 9) is research.lab.calibration.draw
+    from the seed [21004000, c]. One draw.
+  reported: >
+    For each of the six (two kinds, three holds): (a) THE SHARE of the 4,000
+    that clear the bar, with its 95% interval, the exact binomial one
+    (Clopper-Pearson, scipy); (b) THE t THAT 5% CLEAR: the |t| that 5% of the
+    4,000 are beyond (the 95th percentile of |t|, numpy's own rule), which
+    is the bar itself where the bar is honest. Shown beside, no reading
+    taken from them: the count in each block of 400; the spread of the t
+    with what a Student's t has by itself; a 95% interval for (b) from the
+    order of the 4,000 (the ranks a binomial gives, no shape assumed); how
+    many features have no t.
+  no_pass_range: >
+    None. Nothing is accepted or refused by this run, no verdict is switched
+    on by it, and no rule, bar, offset or range is changed. What follows it
+    is Tane's to say.
+  written_before_the_run: >
+    WHAT THE INTERVAL IS. Every feature is measured on the one history of
+    returns there is. Given that history the 4,000 features of a kind are
+    4,000 independent draws, so their count is binomial and the interval is
+    right for the share THIS HISTORY lets through. It says nothing of what
+    another five years of returns would let through, and it does not say
+    why. IN HAND at 21 trading days on the real returns, three seeds of 400:
+    sticky 23, 28 and 37 (88 of 1,200, 7.3%), plain 18, 26 and 23 (67 of
+    1,200, 5.6%); on made-up returns, 4,000: sticky 5.55%, plain 4.97%. With
+    4,000 features the interval is about 0.7 of a point either side at 5%
+    and 0.8 at 7%, so the run can tell 5.5% from 7% on this history.
+  on_the_figures: >
+    STOP with the figures: nothing more is drawn or changed toward the
+    calibration, and they are brought to Tane.
+  status: run once on 8 Dec 2026, 3:57pm to 4:10pm NZ (from the result file's time and its minutes), at commit ea3b92d; MEASURED, no pass range and no verdict. STOPPED for Tane
+  result: >
+    MEASURED. One draw from the seed 21004000, 4,000 features of each kind in
+    ten blocks of 400, 544 names, 12.9 minutes, no call. The returns tables
+    were the ones already measured on (31, 29 and 25 months at 21, 63 and
+    126 trading days). Every feature has a t. Of 4,000, how many clear the
+    bar, the share with its exact binomial 95% interval, and the t that 5%
+    clear (its interval from ranks in brackets):
+      21 trading days, the ordinary t on 31 months (bar 2.0423):
+        plain   193   4.83%  (4.18% to 5.54%)   2.029 (1.990 to 2.096)
+        sticky  290   7.25%  (6.47% to 8.10%)   2.197 (2.145 to 2.273)
+      63 trading days, the remedy, 10 dates (bar 2.2622):
+        plain   209   5.22%  (4.56% to 5.96%)   2.297 (2.196 to 2.436)
+        sticky  187   4.67%  (4.04% to 5.38%)   2.211 (2.144 to 2.301)
+      126 trading days, the remedy, 5 dates (bar 2.7764):
+        plain   176   4.40%  (3.79% to 5.08%)   2.673 (2.572 to 2.781)
+        sticky  208   5.20%  (4.53% to 5.93%)   2.825 (2.695 to 2.982)
+    SO, read from the figures, none of it a ruling: five of the six shares
+    have an interval that holds 5%. THE ONE THAT DOES NOT IS STICKY NOISE AT
+    21 TRADING DAYS: 7.25%, and its interval (6.47% to 8.10%) lies wholly
+    above 5% and above the 5.55% measured on made-up returns. On this
+    history a noise feature that does not change needs a |t| of about 2.20
+    (2.15 to 2.27), not 2.04, to be as rare as one in twenty.
+    SHOWN BESIDE, no reading taken. By block of 400 at 21 trading days:
+    plain 30, 23, 14, 19, 13, 16, 16, 20, 18, 24; sticky 32, 26, 33, 28, 35,
+    27, 19, 24, 35, 31 (five of the ten sticky blocks are over 29). At the
+    engine's bar function the counts at 21 trading days are the same, 193
+    and 290. The spread of the t, with what a Student's t has by itself: 21
+    trading days plain 1.023 and sticky 1.142 (1.035); 63 trading days
+    1.150 and 1.127 (1.134); 126 trading days 1.348 and 1.420 (1.414).
+    WHAT IT DOES NOT SAY: why. The interval is for the share THIS history
+    of returns lets through; every feature shares that one history. Nothing
+    was drawn again, and no rule, bar, offset or range was changed. P1-G7
+    stays failed as registered and the remedy's verdict is not switched on.
+  report_path: research/workstreams/phase-1/results/p1g7_real_returns_4000.json
+
+# Added 8 Dec 2026, 5:38pm NZ (from the clock), on Tane's answers of that
+# evening (research/CHANGELOG.md, "a fresh session, 5:30pm"), with the
+# measurement's figures in front of him. Nothing above is edited (gate P1-G8
+# is entered in checks_added_after_registration). REGISTERED BEFORE any
+# number was drawn from the seed 26120808 or the seed 20162021, and before
+# any close these rules need was read.
+decisions_added_8_dec_2026_evening:
+  the_placebo_bar: >
+    Tane: "What follows the measurement: a placebo bar. ... At every hold
+    that gets a verdict, the composite must clear BOTH the exact Student's t
+    bar and the t that 5% of that noise clears (same sidedness as the
+    ordinary bar). Report both bars, the t, and the share of noise beyond
+    it." THE WORDS. The NOISE BAR at a hold is the |t| that 5% of 4,000
+    sticky noise features are beyond, on the same months and the same
+    returns as the figure it judges (research.lab.stats
+    .t_that_a_share_are_beyond). The STUDENT'S BAR is the exact two-sided 5%
+    Student's t at the dates less one. A figure CLEARS BOTH when its |t| is
+    above each. Two-sided, as the ordinary bar is. THE HOLDS THAT GET A
+    VERDICT are 21 trading days (the ordinary t on every month) and 63 and
+    126 trading days (the remedy: the ordinary t on the fixed offset). At
+    252 trading days there are figures only.
+  p1_g7_stays_failed_on_record: >
+    Tane: "P1-G7 stays failed on record, with its cause and this remedy for
+    the Phase 1 report." Nothing of P1-G7, its second run or the
+    measurement is edited. The Phase 1 report gives the failure, its cause
+    as far as it was found (study_of_the_cause_of_p1_g7; the measurement on
+    the real returns: sticky noise at 21 trading days clears the Student's
+    bar 7.25% of the time on this history, and why is not tested) and the
+    two remedies (dates whose holds do not overlap at a long hold; the
+    placebo bar).
+  both_bars_become_the_harnesss_rule: >
+    Tane: "Once P1-G8 passes, both bars become the harness's rule for every
+    verdict." BUILT TEST FIRST BEHIND A SWITCH THAT IS OFF
+    (research.lab.harness.BOTH_BARS_ON), before the gate is run; switched on
+    only if P1-G8 passes. THE LEAD'S READING, for him to overrule:
+    (a) a verdict is given only where there is a noise bar for the figure.
+    The harness makes one for the headline rank IC at each hold that gets a
+    verdict: at 21 trading days on every month, at 63 and 126 trading days
+    on the fixed offset. So the fixed offset's verdict
+    (NON_OVERLAPPING_VERDICT_ON) is switched on with it, under both bars:
+    P1-G8 checks those two holds.
+    (b) The noise features take a value for exactly the names the feature
+    has a value for, month by month: the same names, months and returns.
+    (c) Every other row of the report (by split, by three-year block, by
+    market direction, by sector, sector-neutral, size-neutral, the
+    incremental figure) is on other dates, names or values and has no noise
+    bar: it keeps its t and its Student's bar and reads "no verdict: no
+    noise bar". Whether noise bars are built for those rows is listed for
+    Tane.
+    (d) The noise seed is given by whoever runs the harness, from a
+    registration. With none there is no noise bar and no verdict.
+    (e) The platform's t and the Newey-West t at a long hold stay out of
+    the written report, in the result file, with no verdict.
+  what_releases_ws00_h2016: >
+    Tane: "WS00-H2016 is released only when P1-G8 passes, the points below
+    are closed or recorded as known limits, and I give my go." This takes
+    the place of ws00_h2016_waits_for_p1_g7 above. Recorded under WS00-H2016
+    (ws-00.yaml, the_placebo_bar_added_8_dec).
+  the_three_readings_confirmed: >
+    Tane: "All three readings confirmed." (1) NorthWestern's sentence
+    ("maintaining the same number of shares") is a one-for-one exchange. (2)
+    The month of a change of company goes to the earlier company
+    (research.lab.company_numbers.number_for). (3) "The distribution day" is
+    the day in the table of fixes, the first day the parent trades without
+    the business.
+  wherever_a_first_close_is_cited_and_pulled: >
+    Tane: "One rule: wherever a first close is cited and pulled, the
+    engine's factor is used. DHR, APD, DOV, FTV (and the two within 1%)
+    move to it. Count what moves, and record it under WS00-H2016 first." THE
+    RULE: a spin-off of the table of fixes (split_list_fixes.csv) whose
+    terms are cited (rate and symbol, each from a filing with its sentence)
+    and whose close is pulled and passes its check has the price-series fix
+    "spin-off factor" and not "as is": the lab's adjusted closes before the
+    day carry the engine's factor (research.lab.split_lists.spin_off_factor)
+    in the place of the listed one. The comparison at 1%
+    (how_a_spin_offs_factor_is_compared) no longer decides anything; it is
+    still shown. What moves is counted from days alone and recorded under
+    WS00-H2016 before any row is changed.
+  bars_before_the_listed_day: >
+    Tane: "Bars up to 10 trading days before the listed day are taken as
+    trading in the shares before issue and ignored. The listed day's close
+    is used if it passes the identity rule. That applies to PKY, BHF, DOW
+    and Emergent's Aptevo. Before using PKY, check Cousins' terms and close:
+    a 5.5% gap is too big to take on trust." THE RULE, written before it is
+    used: in the answer for a new company, a bar dated up to 10 trading days
+    before the listed day is ignored. The listed day's close is used if it
+    passes the identity rule: traded that day with volume above zero, asked
+    as of a day the symbol meant that company, and, before 2021, the
+    answers asked as of two days it traded are one series
+    (research.lab0.past_prices.same_series). THE LEAD'S READING: a bar more
+    than 10 trading days before the listed day is not covered, and such an
+    event stays listed with no factor; the second answer is asked over a
+    longer window so that this can be seen. PKY's close is not used until
+    Cousins' terms and close have been checked in its filings.
+  a_company_that_already_trades_is_handed_out: >
+    Tane: "DELL and FMC: the same rule as the merged three. A company that
+    already trades is handed out: its close on the distribution day times
+    the cited shares per parent share. Write it down as one general rule."
+    THE GENERAL RULE, written before any such close was read; it takes the
+    place of merged_the_same_day_into_a_company_that_already_traded above.
+    Where what a parent's holder receives on the distribution day is shares
+    of a company that already trades (whether the business was merged into
+    it that day, or it was simply handed out), the value handed out for one
+    parent share is THAT COMPANY'S CLOSE ON THE DISTRIBUTION DAY times THE
+    CITED SHARES OF IT A PARENT SHARE. The factor is the engine's own:
+    parent's close / (parent's close + that value), closes as traded. The
+    check "its first bar must be the listed day" does not apply. THE
+    IDENTITY RULE DOES, to that company's bar on the day: traded, volume
+    above zero, asked as of a day the symbol meant that company; from 2021
+    SEC's dated ticker lists must carry its number under the symbol; before
+    2021 the answers asked as of two days it traded must be one series. The
+    distribution day is the day in the table of fixes. It covers HPE on 3
+    April 2017 (DXC) and on 1 September 2017 (Micro Focus; "NYSE:MFGP"
+    counts as a cited symbol, Tane), TT on 2 March 2020 (Ingersoll Rand),
+    DELL on 2 November 2021 (VMware) and FMC on 4 March 2019 (Livent).
+  after_ws00_h2016_and_before_phase_2: >
+    Tane: "Yes, carry on NWE's earlier filings, like APA and Bunge, but
+    after WS00-H2016, before Phase 2." And: "Leave the lists. After
+    WS00-H2016 and before Phase 2, compare the 22 with the engine's factor."
+    Neither is done before the test: NorthWestern Corp's filings are not
+    carried into the successor's months (it needs a code change: a
+    carried-on row is read only for the number a key has today), and the 22
+    spin-offs of 2021-26 stay out of the lab's lists of events.
+  the_calls_a_rule_needs: >
+    Tane: "Yes to the 7 Alpaca calls (noon to midnight NZ). Yes to HPE's
+    two: dry run with the call count first". THE LEAD'S READING of every
+    other close the rules above need (the second answers of the identity
+    rule; DELL's and FMC's companies): he gave the rule, so the calls it
+    needs are counted by a dry run, the count is written in the changelog,
+    and they are then made, read only, inside the window.
+
+# Added 8 Dec 2026, 8:46pm NZ (from the clock), on Tane's answers of that
+# night (research/CHANGELOG.md, "a fresh session, 8:30pm", his words in
+# full). Nothing above is edited. Written before any of it was carried out.
+decisions_added_8_dec_2026_night:
+  what_is_brought_to_tane: >
+    Tane: "A standing rule from now on: an item that touches no member month
+    in the test window, or moves no member hold by more than 1%, is recorded
+    as a known limit without asking me. Bring me only what is above that
+    line." In research/RULES.md. THE LEAD'S READING: an item is brought to
+    him only if it both touches a member month of WS00-H2016's window and
+    moves a member hold by more than 1%; the size is read from price levels
+    (the figure a fix would multiply the closes by), never from a return.
+  the_gates_reading_confirmed: >
+    Tane: "Confirmed: six counts, and the fixed offset's verdict at 63 and
+    126 days." P1-G8's the_leads_reading and
+    both_bars_become_the_harnesss_rule (a) are no longer open.
+  noise_bars_for_the_harnesss_other_rows: >
+    Tane: "Noise bars for the harness's other rows: before Phase 2's first
+    wave, not now." Until then every row but the headline IC reads "no
+    verdict: no noise bar" (both_bars_become_the_harnesss_rule, c). In
+    WS00-H2016 the main result is the only verdict (ws-00.yaml,
+    rulings_on_the_open_points_8_dec_night).
+  the_engines_factor_whatever_the_gap: >
+    Tane: "Move CUZ, XRX, AIV, DELL and PKY to the engine's factor. My
+    '5.5%' was a reason to check PKY's terms and close, not a threshold;
+    they are checked. Wherever terms and a close are cited and checked, the
+    engine's factor is used, whatever the gap." This takes the place of the
+    lead's reading in bars_before_the_listed_day and in
+    research.lab.spin_off_rules ("a gap that reads 5.5% or more is not
+    taken on trust"), which is withdrawn: the gap is still shown and
+    decides nothing.
+  bars_before_the_listed_day_as_changed: >
+    Tane: "Bars with no volume never count (the padded-bar rule). The limit
+    for bars with volume is 20 trading days. Dow and Brighthouse use the
+    listed day's close." THE RULE NOW (research.lab.spin_off_rules): in the
+    answers for a new company, a bar with no volume is not a bar; a bar
+    with volume up to 20 trading days before the listed day is trading
+    before issue and is ignored; one further back leaves the event with no
+    factor. The listed day's close is used if its bar traded in both
+    answers and the two answers are one series. The saved answers of 8 Dec
+    are judged again by it with no call. SAID WITH IT: Dow's saved answer
+    reaches back 21 trading days from its listed day.
+  an_expected_rate_is_not_a_cited_rate: >
+    Tane: "Covetrus: an expected rate is not a cited rate. As is, listed."
+  a_dividend_listed_twice_is_taken_out_once: >
+    Tane: "Fix the doubled dividends before the test: where Alpaca's list
+    holds one dividend twice, take it out once. Fix the 25 that read as
+    doubled; put the other 20 through the same check and list any it cannot
+    settle." THE RULE: where the list of cash dividends holds one dividend
+    more than once (one symbol, one ex-day, one rate) and the series reads
+    as carrying it for every row, the lab's fully adjusted closes before the
+    ex-day are multiplied by ONCE to the power of the rows less one (ONCE:
+    the close as traded the day before over that close less the rate). The
+    split-adjusted closes are not touched. The lab's list of dividend events
+    counts it once. THE CHECK for the other 20, written before it is run:
+    the scan's comparison, judged by what rounding the four closes to half
+    a cent allows; a symbol-day reads AS EVERY ROW when EVERY ROW is inside
+    that allowance of the measured step and ONCE is not, AS ONCE the other
+    way round, and otherwise CANNOT BE SETTLED and is listed. It is recorded
+    under WS00-H2016 with what it touches before any series is changed.
+  a_pull_needs_its_count_shown: >
+    Tane: "(a) Accepted this time. A pull still needs its count shown to me
+    and my go, unless my ruling names the count." In research/RULES.md. It
+    takes the place of the_calls_a_rule_needs above. The 13 calls for the
+    opens are named in his ruling ("Yes, the 13 calls for the opens (noon to
+    midnight NZ), to confirm that the series' factor uses the new company's
+    open. If they show otherwise, bring it to me."). The first closes of
+    Varex and DT Midstream are not: "calls counted and shown first".
+
+# Added 10 Dec 2026 (12:55pm NZ, from the clock), on Tane's answers in that
+# session's starter prompt (CHANGELOG.md, "a fresh session, 12:45pm"). Not an
+# edit to anything above.
+decisions_added_10_dec_2026:
+  a_run_refuses_an_unclean_working_copy: >
+    Tane: "The script refuses to run with an unclean working copy, and
+    writes the commit hash into its result. Tag that commit locally
+    (research/ws00-h2016-run); the tag is never pushed." Said of the
+    WS00-H2016 run script. THE LEAD'S READING: a stage refuses to start if
+    git shows any change or any untracked file; it is built as a tested
+    function of the lab before stage 1 is run. In research/RULES.md: the
+    tag is never pushed.
+  a_spin_off_in_no_list_takes_the_engines_factor: >
+    Tane: "Varex and DT Midstream: yes, the 3 calls, before the test, noon
+    to midnight NZ. Your reading confirmed: the engine's factor goes into
+    both series, and the step in Alpaca's own adjusted series is taken
+    out." THE RULE for a spin-off's day that no list of the lab's holds
+    (the split-adjusted file carries no factor, the fully adjusted file
+    carries Alpaca's own step): the closes BEFORE the day are multiplied by
+    the engine's factor in the split-adjusted file, and by the engine's
+    factor times the step the file carries in the fully adjusted file. No
+    share count is scaled. A ruling must find the step it was made on, and
+    no factor in the split-adjusted file, or the run stops. Recorded under
+    WS00-H2016 with what it touches before any series is changed.
+  momentum_reads_technip_energies_as_alpacas_series_does: >
+    Tane: "Technip Energies: if TechnipFMC has member months whose momentum
+    reads across its day, apply the step Alpaca's own adjusted series
+    carries to the closes used for momentum; otherwise record it by the
+    materiality rule." Where the count finds such a month: the
+    split-adjusted closes before 16 February 2021 are divided by the step
+    the fully adjusted file carries on the day; the fully adjusted closes
+    are not touched. No engine's factor: the new company is listed in
+    Paris and no first close is pulled.
+  the_level_checks_rule_5b_corrected_in_its_words: >
+    Tane: "Linde: correct the rule's words to 'in the file that holds the
+    ex-day', recorded as a correction of the check's wording, not of the
+    door." The lead's rule 5b of price_door_level_check.py said "every
+    fully adjusted close before the ex-day"; the door, by its design since
+    7 Dec, changes only the file that holds the day. The words now say so.
+  alpacas_convention_on_a_spin_offs_day_varies: >
+    Tane: "The 13 opens: nothing more. Record that Alpaca's convention
+    varies." Of the 13 opens pulled on 8 Dec, 3 read as the price the
+    series' own factor was made from, 7 do not and 3 cannot be told
+    (results/spin_off_opens.json). Nothing in the lab rests on how Alpaca
+    makes that factor.
+  what_a_secondary_figure_of_ws00_h2016_shows: >
+    Tane: "'Both t's' was my loose wording: each secondary figure shows its
+    t with its Student's bar (the fixed-offset t at 63 and 126); no
+    Newey-West or platform t at long holds, as ruled before." And: "one
+    verdict per index, at 21 trading days; everything else is figures
+    only." Under WS00-H2016, rulings_before_stage_1_10_dec (g) and (h).
+  the_verdicts_words_of_ws00_h2016: >
+    Tane, before the run: positive and beyond both bars, "the composite
+    worked in 2016-2021 (supporting evidence, not a clean holdout)"; not
+    beyond both bars, either sign, "not shown in 2016-2021"; negative and
+    beyond both bars, "the composite worked the wrong way in 2016-2021".
+    Under WS00-H2016, rulings_before_stage_1_10_dec (j).
+  the_gates_rows_the_dividend_fix_moved: >
+    Tane: "The gates' rows moved by the dividend fix fall under the
+    materiality rule." 3 of 15,607 rows at 21 trading days, 8 of 14,601 at
+    63 and 13 of 12,589 at 126, each by under 0.8%
+    (results/gate_returns_touched_by_the_dividend_fix.json). No gate is
+    run again.
+
+# Added 10 Dec 2026, 9:37pm NZ (from the clock), after the result of
+# WS00-H2016, on Tane's answers of that night (research/CHANGELOG.md, "a late
+# session, 9:11pm", his words in full). Nothing above is edited. These are
+# the lab's data for Phase 2; WS00-H2016's result stands as recorded, with
+# the data it ran on (registry ws-00.yaml,
+# after_the_result_of_ws00_h2016_10_dec_2026).
+decisions_added_10_dec_2026_late:
+  the_materiality_rule_for_phase_2: >
+    Tane: "look into them, as data quality for Phase 2 (its discovery months
+    are 2016 to October 2021), not to revisit the test ... Apply the
+    materiality rule; fixes above the line go into the lab's tables for
+    Phase 2, each recorded before it is made." THE LEAD'S READING, for him
+    to overrule: an item is above the line if it touches a member month
+    entered January 2016 to October 2021 and moves a member hold of a series
+    the lab hands out (the fully adjusted closes behind the returns door, or
+    the closes momentum and market cap read) by more than 1%; the size is
+    read from price levels, never from a return. A difference that is only
+    the lab's LIST of events lacking something the series carries rightly is
+    recorded as what the list lacks.
+  the_data_checks_differences_of_2016_2021_sorted: >
+    SORTED ON 10 DEC 2026, READING ONLY, NOTHING FIXED
+    (data_check_2016_2021_sort.py, results/data_check_2016_2021_sort.json;
+    the differing holds found again exactly as WS00-H2016's result file
+    holds them: 656 of 33,917 in 38 names and 481 of 26,283 in 37 names).
+    MOST ARE THE LIST, NOT THE SERIES: Alpaca's saved list of cash dividends
+    was asked under today's symbols and holds what was paid under that
+    symbol, whoever used it; so it lacks a renamed company's dividends
+    before its change of ticker (960 of the 1,137 rows read "the series
+    steps, nothing listed" and nothing else), and for a ticker another
+    company used before it holds that other company's dividends. KNOWN
+    LIMIT, recorded: a feature built from Alpaca's dividend list by symbol
+    would be wrong for every such name (research/data/LIMITS.md: dividend
+    features come from SEC filings).
+  found_above_the_line_and_not_fixed: >
+    FOR TANE, 10 Dec 2026. Each is what saved files show; none is ruled and
+    none is fixed (research/CHANGELOG.md, "(a) THE DATA CHECK'S DIFFERENCES
+    OF 2016-2021 SORTED INTO KINDS", with every figure and its result file).
+    (1) ONE KEY, TWO COMPANIES. The S&P 400's member months under the key
+    COR (52, September 2017 to December 2021: CoreSite Realty by the log's
+    name and by SEC's dated lists, 0001490892) and under the key DOC (46,
+    June 2020 to March 2024: Physicians Realty Trust, 0001574540) are priced
+    and scored as the companies that use those tickers today, Cencora
+    (0001140859) and Healthpeak (0000765880), which are S&P 500 members in
+    the same months (results/one_key_two_indexes.json). 46 and 13 of them
+    are in WS00-H2016's S&P 400 window; 5 and 32 rows are in Phase 0's S&P
+    400 monthly panel.
+    (2) THE FULLY ADJUSTED SERIES OF FOUR KEYS STEPS ON THE DIVIDEND DAYS OF
+    ANOTHER COMPANY THAT USED THE TICKER BEFORE: BNY (every month, January
+    2016 to at least August 2021; SEC's dated lists carry BNY as BlackRock
+    New York Municipal Income Trust to January 2026), COR (CoreSite's),
+    DOC (Physicians Realty's) and CADE (Cadence Bancorporation's, to
+    November 2021) (results/data_check_2016_2021_whose_ticker.json). The
+    lead's reading, not a ruling; no filing read.
+    (3) A DIVIDEND THE SERIES CARRIES TWICE ACROSS A CHANGE OF TICKER: DHC
+    on 26 July and 25 October 2019, SVC on 26 July 2019; each moves an S&P
+    400 member hold by more than 1%.
+    (4) TWO DAYS TO READ IN A FILING: MAC on 21 April 2020 (the series steps
+    by 39.96%; the list holds 1.90 a share) and GE on 25 February 2019 (the
+    series steps by 4.04% with nothing in any list).
+    Each fix needs a pull, a ruling, or both: none is started.
+  one_month_in_both_indexes: >
+    KNOWN LIMIT, recorded 10 Dec 2026 by the materiality rule. OKTA
+    (November 2026) and XEC (March 2020) are each a member of both indexes
+    for one month: the two change logs date one company's move a few days
+    apart. One company, its own series. XEC's March 2020 is in WS00-H2016's
+    window of both indexes.
+
+# Added 11 Dec 2026 (an evening session). Tane's answers to the six open
+# points of the hand-over, recorded before any of them is carried out
+# (research/CHANGELOG.md, 2026-12-11, "an evening session, 7:10pm", his
+# words and the lead's reading of each).
+decisions_added_11_dec_2026:
+  the_two_readings_of_10_dec_confirmed: >
+    Tane: "Both readings confirmed." The materiality rule for Phase 2 (an
+    item is above the line if it touches a member month entered January 2016
+    to October 2021 and moves a member hold of a series the lab hands out by
+    more than 1%, read from price levels), and "stopping where a pull needs
+    my go" (that item waits; later items that need nothing of it go on).
+  cor_and_doc_get_keys_of_their_own: >
+    Tane: "COR and DOC: fix them for Phase 2. Two new keys for CoreSite
+    Realty and Physicians Realty Trust: their bars asked of Alpaca 'as of' a
+    date when the ticker was theirs (as lab0's past_prices does), and their
+    SEC company numbers and facts. Identity rule on each. Dry run with the
+    call count first, for my go. Record before any change; count what
+    moves." THE LEAD'S READING: the keys COR@2021-12-28 (0001490892) and
+    DOC@2024-03-01 (0001574540), scoped aliases on the S&P 400's log rows as
+    HR@2022-07-21 and COHR@2022-07-05 are; the keys COR and DOC stay
+    Cencora's and Healthpeak's.
+  another_companys_dividends_checked_first: >
+    Tane: "BNY, COR, DOC, CADE: check the reading first. Ask Alpaca's
+    dividend list under the earlier tickers (count first, my go) and match
+    the dates. If confirmed, take the other company's dividends out of the
+    adjusted series as the doubled dividends were, recorded first, then the
+    level check. Add COR, DOC and BNY to the Phase 4 list as checks of
+    production." The rule of the match is in the changelog entry, written
+    before any row of the new list is seen.
+  every_real_dividend_is_taken_out_exactly_once: >
+    Tane: "every real dividend is taken out exactly once, whatever doubled
+    it. By the materiality rule." It widens his rule of 8 Dec (a dividend
+    Alpaca's list holds twice) to a dividend the list holds once and the
+    series takes out twice across a change of ticker (DHC, SVC).
+  mac_and_ge_are_read: >
+    Tane: "read both (saved documents first, then SEC calls counted). GE's
+    day may be the Wabtec transaction: if so, it falls under the rule for a
+    company that already trades being handed out."
+  the_order_and_where_clean_up_stops: >
+    Tane: "the housekeeping, the fixes above, then (b), (d), (e), then STOP
+    with the plan for the Phase 1 report. After these, data clean-up for
+    Phase 1 stops: anything found later goes through the materiality rule
+    during Phase 2. The plan for the report must include the evaluate-factor
+    skill, freezing Section 6, and refreshing the wave kickoff prompt (11.2)
+    so wave sessions start from RULES.md, the harness's both-bars rule and
+    the identity rule, and read the literature reports in
+    research/literature/ by name."
+
+# Added 11 Dec 2026, 8:23pm NZ (from the clock), on Tane's answers of that
+# night (research/CHANGELOG.md, "night session: Tane's answers to the six
+# open points"). Nothing above is edited. Recorded before any of it is
+# carried out.
+decisions_added_11_dec_2026_night:
+  the_archives_have_a_folder_and_a_hand_over_replaces_the_old_one: >
+    Tane: "Move LOG-archive.md, CHANGELOG-archive.md and HANDOFF-archive.md
+    into a new folder, research/archive/, with git mv. ... From now on, a
+    new HANDOFF.md replaces the old one; do not copy the old one into the
+    archive. Git keeps every version. ... before the branch is squashed at
+    merge, it is tagged locally research/phase-1-archive (never pushed), as
+    Phase 0 was." In RULES.md.
+  the_go_for_the_calls: >
+    Tane: "The calls: go, with your two limits (8 older filing lists for the
+    two companies; 10 reports for MAC; stop and bring me anything over)."
+    THE LEAD'S READING: it covers the counts the hand-over of 7:55pm showed
+    him (8 bars, 4 SEC files and at most 8 older lists, the dividend list,
+    GE's 7 reports, MAC's list and at most 10 reports, (b)'s 15 first
+    closes) and no other call.
+  svc_by_his_ruling_if_once_fits_clearly_worse: >
+    Tane: "SVC: first show how well 'taken out once' fits beside 'taken out
+    twice'. If once fits clearly worse, fix it by my ruling (not by the
+    rule), recorded first with what it touches." The rule of 11 Dec read it
+    "not settled" and is not changed.
+  the_seven_spin_offs_are_read_further: >
+    Tane: "The 7 spin-offs: read further, at most 30 SEC calls, counted
+    first. For FLEX and BDX, two cited rates may be multiplied where the
+    filing describes them as two steps of one distribution; record the
+    arithmetic. Any still without a cited rate: apply the step Alpaca's own
+    fully adjusted series carries on that day to the split-adjusted closes
+    momentum reads; record it as a known limit."
+  b_goes_on_as_ordered: >
+    Tane: "(b): carry on as ordered."
+  the_rows_with_a_verdict_are_the_rows_the_tiers_judge: >
+    Tane: "(e): the rows that get a noise bar and a verdict are exactly
+    those PROGRAM's Tier A and Tier B rules judge; every other row is
+    figures, no verdict. List those rows with the rule each serves, before
+    building. Build a faster path and prove it gives the same results as
+    the exact path on a check registered before it runs; then use it. Each
+    row that gets a verdict gets a calibration check on fresh noise,
+    registered before it runs, as P1-G8 was."
+  the_corrections_list_stays: >
+    Tane: "Your reading was right: the corrections list stays in the live
+    registry; the blocks stay archived."
+
+# Added 11 Dec 2026, 9:25pm NZ (from the clock; first written here as 9:26pm, a
+# minute ahead of it, and corrected). Nothing above is edited.
+# REGISTERED BEFORE the faster path is written and BEFORE any noise feature of
+# these two seeds is drawn. Tane, 11 Dec 2026: "Build a faster path and prove
+# it gives the same results as the exact path on a check registered before it
+# runs; then use it. Each row that gets a verdict gets a calibration check on
+# fresh noise, registered before it runs, as P1-G8 was." The rows are in
+# research/CHANGELOG.md of that night, "(e) THE LIST".
+checks_added_11_dec_2026_night:
+  - id: P1-C4
+    name: The faster path gives the exact path's figures
+    why: >
+      A noise bar is made from 4,000 sticky noise features. By the harness's
+      own functions, one feature at a time, that is 11 minutes a hold for
+      the headline alone on 31 months, and about an hour more for the other
+      rows (results/noise_rows_timing.json, made-up numbers). The faster
+      path ranks every feature of a block at once. It may be used only if
+      it gives the exact path's figures.
+    check: >
+      THE SETTING. The S&P 500 as the lab has it (gate_checks.World), the
+      months from January 2016 to May 2024 that pass the boundary rule at
+      each hold (discovery and validation; no month of the lockbox), the
+      real total returns through the lab's one door, purpose "new_feature",
+      the months ruled to have no return; every member of a month takes
+      part. Holds of 21, 63 and 126 trading days.
+      THE FEATURES. One block of 400 sticky noise features:
+      research.lab.calibration.draw from the seed [26121104, 0], its sticky
+      part (the draw makes a plain part first; nothing is read from it).
+      THE CONTROLS, for the incremental IC, two: the lab's market cap of
+      the member month (the universe table; a name with none has no control
+      that month and is left out of the incremental figure, as the harness
+      leaves it out), and one sticky noise feature of its own, feature 0 of
+      the draw from the seed [26121104, 99].
+      THE EXACT PATH is the harness's own functions, one feature at a time:
+      research.lab.stats.ic_by_date, summarise, by_group, non_overlapping
+      and residual. THE FASTER PATH is research.lab.placebo's, every feature
+      of the block at once.
+      WHAT IS COMPARED, for every one of the 400 features:
+      (a) the per-date rank ICs at each of the three holds: the same dates
+      have an IC, and each IC is within 1e-9;
+      (b) at 21 trading days: the t on every month, the t on the discovery
+      months and the t on the validation months (each month's split by the
+      boundary rule): each within 1e-9;
+      (c) at 63 and 126 trading days: the fixed offset's t (the window's
+      first month, January 2016), within 1e-9;
+      (d) at 21 trading days: the incremental IC's per-date values (the
+      same dates, each within 1e-9) and its t (within 1e-9);
+      (e) the |t| that 5% of the 400 are beyond, for each of the six rows
+      (every month, discovery, validation and incremental at 21 trading
+      days; the fixed offset at 63 and at 126): within 1e-9.
+      A t that neither path can give (no spread, too few dates) is equal.
+      Script: research/workstreams/phase-1/p1c4_faster_path.py, committed
+      before the run.
+    seed: >
+      26121104, written here before any number was drawn. Not 20261204,
+      20261208, 63126252, 40002112, 8122026, 21004000, 26120808 or 20162021.
+      One draw. The seed is not changed to make the check pass.
+    pass_if: (a) to (e) hold for every one of the 400 features and every one of the six rows
+    on_fail: >
+      STOP. Bring Tane what differs. The faster path is not used and no
+      tolerance is changed.
+    status: tested (run once on 11 Dec 2026, between 9:33pm and 9:38pm NZ by the commit times on either side, at commit 7eed241); PASSES
+    result: >
+      PASSES. One draw from the seed 26121104: 400 sticky noise features,
+      and one more of the block 99 as a control; 4.7 minutes, no call. The
+      seed was not changed and nothing was drawn again. The returns tables:
+      101 months and 50,953 rows at 21 trading days (49,045 rows with both
+      controls); 97 months and 48,937 rows at 63 (2 months cross into
+      validation and 2 into the lockbox); 90 months and 45,410 rows at 126
+      (5 and 6). ALL 16 PARTS HOLD, and no figure differs by more than
+      1e-9. The largest difference in each: (a) the per-date ICs at the
+      three holds 5.6e-17, the same dates having an IC; (b) the t on every
+      month 1.3e-15, on discovery 1.1e-15, on validation 1.1e-15; (c) the
+      fixed offset's t at 63 trading days 1.1e-15 and at 126 8.9e-16; (d)
+      the incremental ICs 5.6e-17 and their t 1.6e-15; (e) the six noise
+      bars from the 400, 0 to 8.9e-16. SHOWN BESIDE, no pass mark: the
+      exact path took 233 seconds and the fast 9.5 for the 400 features at
+      three holds and the incremental row; the noise bars of the 400 were
+      2.1278 on every month, 2.3109 on discovery, 2.1472 on validation and
+      2.1809 for the incremental row at 21 trading days, 2.3666 at 63 and
+      2.2481 at 126 (bars of 400 features, shown for the comparison only;
+      a noise bar that judges is made from 4,000). THE FASTER PATH IS USED
+      from this result on (research.lab.harness.NOISE_PATH).
+    report_path: research/workstreams/phase-1/results/p1c4_faster_path.json
+  - id: P1-G9
+    name: The noise bars of the three new rows, checked on fresh noise
+    why: >
+      Tane, 11 Dec 2026: "the rows that get a noise bar and a verdict are
+      exactly those PROGRAM's Tier A and Tier B rules judge ... Each row that
+      gets a verdict gets a calibration check on fresh noise, registered
+      before it runs, as P1-G8 was." Three rows get a noise bar that had
+      none: by split, discovery; by split, validation; the incremental IC;
+      each at 21 trading days.
+    check: >
+      RUN ONLY IF P1-C4 HAS PASSED: the faster path makes every t here.
+      THE SETTING. The S&P 500 as the lab has it (gate_checks.World), the
+      months from January 2016 to May 2024 that pass the boundary rule at
+      21 trading days (discovery and validation; no month of the lockbox),
+      the real total returns through the lab's one door, purpose
+      "new_feature", the months ruled to have no return; every member of a
+      month takes part.
+      THE THREE ROWS. Discovery: a feature's per-date rank ICs on the
+      months the boundary rule places in discovery. Validation: the same on
+      the months it places in validation. Incremental: the per-date rank IC
+      of what the two controls do not explain of the feature
+      (research.lab.stats.residual), on every month. The two controls are
+      P1-C4's kind: the lab's market cap of the member month, and feature 0
+      of the sticky part of the draw from the seed [26121109, 99].
+      THE NOISE BAR of a row: 4,000 sticky noise features in ten blocks of
+      400, block c (0 to 9) from the seed [26121109, c], its sticky part;
+      each feature's t on the row; the |t| that 5% of the 4,000 are beyond
+      (research.lab.stats.t_that_a_share_are_beyond).
+      THE FRESH FEATURES. Block 10, the draw from the seed [26121109, 10]:
+      400 plain and 400 sticky noise features that took no part in a noise
+      bar. Each has its t on each row.
+      BOTH BARS. A fresh feature is counted for a row when its |t| there is
+      above the row's exact Student's bar (the two-sided 5% Student's t at
+      the row's dates less one) AND above the row's noise bar. A feature
+      with no t clears nothing.
+      SIX COUNTS: plain and sticky for each of the three rows. Shown beside
+      them with no pass mark: each noise bar with its interval from ranks;
+      the count that clears the Student's bar alone and the noise bar
+      alone; the share of the 4,000 beyond the Student's bar; and the same
+      for the headline on every month of the window (101 months where
+      P1-G8 had 31). Script: research/workstreams/phase-1/p1g9_row_bars.py,
+      committed before the run.
+    seed: >
+      26121109, written here before any number was drawn. Not P1-C4's
+      26121104 nor any seed named there. One draw. The seed is not changed
+      to make the check pass.
+    accepted_range: >
+      For each of the three rows: of the 400 fresh STICKY features, 12 to
+      29 clear both bars; of the 400 fresh PLAIN features, at most 29 do.
+      P1-G8's range, for the same reasons.
+    written_before_the_run: >
+      In hand: P1-G8 on the 31 validation months (seed 26120808): the
+      Student's bar 2.0423, the noise bar 2.1924 (2.135 to 2.243 from
+      ranks). So the validation row's noise bar should sit near there on
+      this seed, above its Student's bar. Nothing is in hand for the 70
+      discovery months or for the incremental row: no noise feature has
+      been scored on 2016 to 2021 by the lab. A count of 400 is inside 12
+      to 29 on 96.2% of draws at a true 5%, and at most 29 on 98.1%
+      (binomial, as registered for P1-G8). Were the six counts independent,
+      an honest tool would pass about 84 times in 100; they are not
+      independent, since every feature shares one history of returns.
+    pass_if: for each of the three rows the sticky count is inside 12 to 29 and the plain count is at most 29
+    on_fail: >
+      STOP. Bring Tane the counts. No rule, bar or range is changed and
+      nothing is drawn again. The three rows keep "no verdict: no noise
+      bar": their verdicts are switched on only if this gate passes.
+    status: tested (run once on 11 Dec 2026, between 9:42pm and 9:44pm NZ by the commit times on either side, at commit 405353c); PASSES
+    result: >
+      PASSES. One draw from the seed 26121109: 4,000 sticky noise features
+      for the noise bars (blocks 0 to 9), 400 fresh features of each kind
+      (block 10) and one control (block 99); 1.5 minutes, no call, every t
+      by the faster path (P1-C4 had passed). The seed was not changed and
+      nothing was drawn again. The table: 101 months (70 placed in
+      discovery, 31 in validation), 50,953 rows, 49,045 with both controls.
+      Every feature has a t on every row. Of the 400 fresh features, how
+      many clear BOTH bars (sticky 12 to 29 accepted, plain at most 29):
+        discovery (70 dates; the Student's bar 1.9949, the noise bar 2.2333,
+        its interval from ranks 2.176 to 2.285):
+          plain   14    INSIDE
+          sticky  26    INSIDE
+        validation (31 dates; 2.0423 and 2.1828, 2.128 to 2.240):
+          plain   14    INSIDE
+          sticky  16    INSIDE
+        incremental (100 dates; 1.9842 and 2.2166, 2.156 to 2.288):
+          plain   11    INSIDE
+          sticky  21    INSIDE
+      SHOWN BESIDE, no pass mark. The share of the 4,000 noise features
+      beyond the Student's bar alone: discovery 7.775%, validation 6.90%,
+      incremental 7.85%. The fresh features against the Student's bar
+      alone: discovery plain 25 and sticky 34; validation 23 and 19;
+      incremental 22 and 31. Against the noise bar alone: the same counts
+      as against both, on every row. The headline on every month of the
+      window (101 dates; the Student's bar 1.9840, the noise bar 2.2064,
+      2.156 to 2.277; 7.625% of the noise beyond the Student's bar): fresh
+      plain 15 and sticky 17 clear both.
+      SAID WITH IT, from the figures, none of it a ruling. (1) On every row
+      the noise bar is the larger of the two, and it does the work: on the
+      discovery months 34 fresh sticky features clear the Student's bar
+      alone, which is outside the accepted range, and 26 clear both. (2)
+      The incremental row has 100 dates where the headline has 101: in
+      January 2016, the lab's first month, no name has a market cap, so no
+      name has both controls. (3) Written before the run and borne out:
+      the validation row's noise bar, 2.1828, sits beside P1-G8's 2.1924 on
+      another seed, inside its interval. (4) Passing on one seed does not
+      show the bars are exact: a count of 26 where 20 is expected is inside
+      the range and 1.4 standard deviations high.
+    report_path: research/workstreams/phase-1/results/p1g9_row_bars.json
+
+# Added 12 Dec 2026, 10:14am NZ (from the clock). Nothing above is edited.
+# Tane's answers to the seven open points of the hand-over of 11 Dec, in his
+# words. How each is read, and what the lead marked as his own reading, is in
+# research/CHANGELOG.md, 2026-12-12, "a morning session, 10:08am". Recorded
+# before any of it is carried out.
+decisions_added_12_dec_2026:
+  the_go_for_the_nine_calls: >
+    Tane: "The nine Alpaca calls: go. Dry runs with their counts first."
+    THE LEAD'S READING: his ruling names the count. The calls are made if the
+    dry runs count the nine the hand-over showed him (2 for Wabtec's close on
+    GE's day of 25 February 2019; one each for LYLT, CEG, VLTO, BRBR, WBD,
+    NXT and WAT), between noon and midnight NZ. Any other count is brought
+    to him and nothing of that script is asked.
+  doc_is_confirmed_by_his_ruling: >
+    Tane: "DOC: confirmed; fix it (one dividend counted once)." The rule of
+    the match read DOC "between" and is not changed. The two own ex-days of
+    2 August and 1 November 2019 are one dividend of 0.37 that Alpaca's list
+    holds under both HCP and PEAK.
+  cades_days_are_taken_out_and_its_own_missing_dividend_is_a_known_limit: >
+    Tane: "CADE: take the other company's 11 days out as for BNY; its own
+    missing dividend of 14 Dec 2021 is a known limit, under the existing
+    limit on dividends missing from Alpaca's list."
+  cors_step_is_held_to_coresites_own_close: >
+    Tane: "COR: yes, hold the step to CoreSite's own close. Record it
+    first." The rule is in the changelog entry named above, written before
+    CoreSite's close was read beside any step.
+  where_the_list_and_a_cited_filing_differ_the_filed_amount_is_used: >
+    Tane: "MAC: a general rule, recorded first: where Alpaca lists a
+    dividend at an amount different from the filing, and the filing is
+    cited, the filed amount is used. MAC's 21 April 2020: $0.50."
+  the_level_checks_words_are_corrected: >
+    Tane: "Correct the level check's wording, as with Linde: rule 6 for a
+    name with more than one day; rule 5c holds a row fixed by my ruling to
+    the fit recorded with that ruling. SVC's row stays. Run it again; record
+    both as corrections of the check's words, not of the door."
+  e_the_long_hold_verdicts_stay_tier_b_is_built_and_a_sign_row_is_judged_by_its_sign: >
+    Tane: "(e): the 63- and 126-day verdicts stay. Build Tier B's 0.5% bar
+    on about 20,000 noise features with the faster path, its calibration
+    check registered before it runs. Overruled on the split rows and the
+    incremental row: where Section 6.4 judges a row by its sign, it is
+    judged by its sign; the noise bar is shown beside it, no verdict from
+    it. Where the section asks for a bar, both bars."
+  the_plan_for_the_phase_1_report_has_his_go_with_three_additions: >
+    Tane: "The plan: go, with three additions: a plain-language summary at
+    the top; a section "What the process caught" (the fresh reviewers' two
+    finds, the single-process smoke, P1-G7 and the noise bar) with the
+    practices Phase 2 keeps; and in the bottom line, that the site should
+    stop calling the score validated (a production change for me; on the
+    Phase 4 list)."
+  a_pre_commit_hook_is_proposed_first: >
+    Tane: "propose a git pre-commit hook that runs only the clock test and
+    blocks the commit if it fails. Show it to me before adding it."
+
+# Added 12 Dec 2026, 10:57am NZ (from the clock). Nothing above is edited.
+# REGISTERED BEFORE the Tier B bar's code is written and BEFORE any noise
+# feature of this seed is drawn. Tane, 12 Dec 2026: "Build Tier B's 0.5% bar
+# on about 20,000 noise features with the faster path, its calibration check
+# registered before it runs."
+checks_added_12_dec_2026:
+  - id: P1-G10
+    name: Tier B's noise bar at 0.5%, checked on fresh noise
+    why: >
+      PROGRAM.md Section 6.4, Tier B: "the same, but at the 0.5% two-sided
+      critical value". By the both-bars rule a Tier B verdict needs the
+      exact Student's bar at 0.5% AND the |t| that 0.5% of the sticky noise
+      is beyond. Of the 4,000 noise features the 5% bar is made from, 0.5%
+      is the 20 largest: too thin to rest a bar on (the lead's point of 11
+      Dec). Of 20,000 it is the 100 largest. THE LEAD'S READING, recorded
+      with Tane's answers: the bar is for the row Tier B asks a bar of, the
+      headline rank IC at the hold of one step.
+    check: >
+      THE FASTER PATH makes every t here (gate check P1-C4 passed on 11 Dec
+      2026). THE SETTING, as P1-G9's: the S&P 500 as the lab has it
+      (gate_checks.World), the months from January 2016 to May 2024 that
+      pass the boundary rule at 21 trading days (discovery and validation;
+      no month of the lockbox), the real total returns through the lab's one
+      door AS IT STANDS ON THE DAY OF THE RUN (with the fixes of 12 Dec),
+      purpose "new_feature", the months ruled to have no return; every
+      member of a month takes part.
+      THE ROW. The headline: a feature's per-date rank ICs on every month
+      of the window, at 21 trading days, and its t.
+      THE NOISE BAR AT 0.5%: 20,000 sticky noise features in fifty blocks of
+      400, block c (0 to 49) from the seed [26121210, c], its sticky part;
+      the |t| that 0.5% of the 20,000 are beyond
+      (research.lab.stats.t_that_a_share_are_beyond, share 0.005).
+      THE STUDENT'S BAR AT 0.5%: the exact two-sided 0.5% Student's t at the
+      row's dates less one (research.lab.stats.students_t_bar, alpha 0.005).
+      THE FRESH FEATURES. Blocks 50 to 59, the draws from the seeds
+      [26121210, 50] to [26121210, 59]: 4,000 plain and 4,000 sticky noise
+      features that took no part in the noise bar. Each has its t on the
+      row.
+      BOTH BARS. A fresh feature is counted when its |t| is above the
+      Student's bar at 0.5% AND above the noise bar at 0.5%
+      (research.lab.placebo.clears_both). A feature with no t clears
+      nothing.
+      TWO COUNTS: plain and sticky. Shown beside them with no pass mark:
+      the noise bar with its interval from ranks; the share of the 20,000
+      beyond the Student's bar at 0.5%; the counts that clear the Student's
+      bar alone and the noise bar alone; and the 5% noise bar from the
+      first ten blocks with the share of those 4,000 beyond the 5% Student's
+      bar, to set beside P1-G9's headline row of another seed (2.2064;
+      7.63%). Script: research/workstreams/phase-1/p1g10_tier_b_bar.py,
+      committed before the run.
+    seed: >
+      26121210, written here before any number was drawn. Not 20162021,
+      20261204, 20261208, 21004000, 26120808, 26121104, 26121109, 40002112,
+      63126252 or 8122026. One draw. The seed is not changed to make the
+      check pass.
+    accepted_range: >
+      Of the 4,000 fresh STICKY features, 12 to 29 clear both bars; of the
+      4,000 fresh PLAIN features, at most 29 do. The range of P1-G8 and
+      P1-G9, for the same reason: at an honest 0.5% a count of 4,000 has a
+      mean of 20, as a count of 400 has at 5%.
+    written_before_the_run: >
+      A count of 4,000 is inside 12 to 29 on 95.7% of draws at a true 0.5%,
+      and at most 29 on 97.9% (binomial; for 400 at 5% the figures were
+      96.2% and 98.1%). The features share one history of returns, so the
+      two counts are not independent draws. Nothing is in hand for a 0.5%
+      bar: the lab has never measured one. Expected, not a pass mark: the
+      Student's bar at 0.5% on 101 dates is about 2.87; if sticky noise is
+      beyond the Student's bar more often than it should be at 0.5% as it
+      is at 5% (7.6% where 5% is honest, P1-G9), the noise bar will sit
+      above 2.87 and will be the bar that does the work.
+    pass_if: the sticky count is inside 12 to 29 and the plain count is at most 29
+    on_fail: >
+      STOP. Bring Tane the counts. No rule, bar or range is changed and
+      nothing is drawn again. The harness gives no Tier B verdict: it is
+      switched on only if this gate passes.
+    status: tested (run once on 12 Dec 2026, started at 11:03am and finished at 11:06am NZ by the clock, at commit 522426b); PASSES
+    result: >
+      PASSES. One draw from the seed 26121210: 20,000 sticky noise features
+      for the noise bar (blocks 0 to 49) and 4,000 fresh features of each
+      kind (blocks 50 to 59); 2.9 minutes, no call, every t by the faster
+      path (P1-C4 had passed). The seed was not changed and nothing was
+      drawn again. The table: 101 months, 50,953 rows; every feature has a
+      t on the 101 dates. The Student's bar at 0.5% is 2.8707. The noise
+      bar at 0.5% is 3.2405 (its interval from ranks 3.188 to 3.343). Of
+      the 4,000 fresh features, how many clear BOTH bars (sticky 12 to 29
+      accepted, plain at most 29):
+        plain    8    INSIDE
+        sticky  17    INSIDE
+      SHOWN BESIDE, no pass mark. The share of the 20,000 noise features
+      beyond the Student's bar at 0.5% alone: 1.365%, where 0.5% is honest.
+      The fresh features against the Student's bar alone: plain 17 and
+      sticky 48; against the noise bar alone: the same counts as against
+      both. The 5% noise bar from the first ten blocks: 2.2485 (2.201 to
+      2.330; the Student's bar 1.9840; 8.425% of those 4,000 beyond it),
+      beside P1-G9's headline row of another seed, 2.2064 (2.156 to 2.277;
+      7.625%).
+      SAID WITH IT, from the figures, none of it a ruling. (1) Written
+      before the run and borne out: the noise bar is the larger of the two
+      and does the work. Against the Student's bar alone 48 fresh sticky
+      features get through, which is outside the accepted range; 17 clear
+      both. (2) At 0.5% sticky noise is beyond the Student's bar 2.7 times
+      as often as it should be (1.365% against 0.5%), where at 5% it is
+      about 1.5 times (7.6% to 8.4% against 5%): the Student's bar alone is
+      further off at the stricter level. (3) The plain count, 8 where 20
+      would be expected at an honest 0.5%, is low and inside "at most 29":
+      for a feature that changes every month the noise bar asks more than
+      it needs to. (4) The two 5% noise bars, 2.2485 here and 2.2064 for
+      P1-G9, are two seeds on the same months; each sits inside the other's
+      interval from ranks. The returns here are through the door as it
+      stood on 12 Dec (with COR's, DOC's and MAC's fixes), P1-G9's as on 11
+      Dec. (5) Passing on one seed does not show the bar is exact: 17 where
+      20 is expected is inside the range. THE TIER B VERDICT IS SWITCHED ON
+      from this result on (research.lab.harness.TIER_B_ON), for a run that
+      asks for one.
+    report_path: research/workstreams/phase-1/results/p1g10_tier_b_bar.json
+
+# Added 12 Dec 2026, 11:34am NZ (from the clock). Nothing above is edited.
+# Tane's answers to the five points put to him at 11:23am, in his words. How
+# each is read is in research/CHANGELOG.md, 2026-12-12, "morning session,
+# 11:33am". Recorded before any of it is carried out.
+decisions_added_12_dec_2026_late_morning:
+  the_pre_commit_hook_is_added: >
+    Tane: "Yes, add the pre-commit hook." As shown to him: one test (the
+    clock's), in the repository's own hooks folder; not part of a commit.
+  cades_17_days_are_the_other_companys_by_secs_dated_lists: >
+    Tane: "CADE: rule all 17 days the other company's, by SEC's dated lists:
+    before October 2021 the ticker CADE was Cadence Bancorporation's, so any
+    dividend listed under CADE before then is not the member's. Cite the
+    lists; record first; no pull." The lists carry CADE under 0001614184
+    (Cadence Bancorporation) on 11 copies, 3 January to 1 November 2021, and
+    under the member's number 0001299939 from 1 December 2021. The rule of
+    11 Dec is not changed.
+  wabtecs_chain_is_accepted: >
+    Tane: "Wabtec: accepted. The filing names the company; SEC's dated list
+    ties WAB to that company number. Record that chain."
+  the_incremental_row_reads_in_the_predicted_direction: >
+    Tane: "Incremental row: "in the predicted direction". If the harness
+    already orients every feature so the predicted direction is positive,
+    say so; the two readings are then the same." It does not orient a
+    feature: the row is changed. This replaces the lead's reading of that
+    morning (above zero, to the letter).
+  the_module_that_makes_a_runs_settings_is_built_before_phase_2: >
+    Tane: "Yes: build the module that makes a run's settings for either
+    index, tests first, before Phase 2; the evaluate-factor skill uses it."
+  the_three_drafts_are_not_applied: >
+    Tane: "The three drafts: I will read them and answer separately. Do not
+    apply any of them."
+
+# Added 12 Dec 2026, 4:21pm NZ (from the clock). Nothing above is edited.
+# Tane's rulings on the harness and the registry, in his words: his point 3a
+# of that afternoon and his answers in session 2. How each is read, and what
+# the lead marked as his own reading, is in research/CHANGELOG.md,
+# 2026-12-12, "SESSION 2, 4:00pm". Recorded there before any of it was built.
+decisions_added_12_dec_2026_session_2:
+  the_harness_reads_the_registry: >
+    Tane (his point 3a): "The harness reads the feature's registry entry by
+    its id. It refuses an id with no entry, an entry not "pre-registered",
+    or a registry file with uncommitted changes. It takes the tier, the
+    predicted sign and the noise seed from the entry, and refuses if the
+    Label's sign differs. It always computes Tier B's bar (20,000 noise
+    features); the report gives the verdict at the registered tier."
+    (research.lab.registry.registered; research.lab.harness.)
+  a_noise_seed_is_used_once: >
+    Tane: "3a refuses a noise seed that any other entry in the working
+    copy's registry files uses." THE LEAD'S READING: the gates' seeds are in
+    the registry as words, so a noise seed is refused when the number is
+    written anywhere else in the registry files as they are on disk:
+    another entry's field, any other words, or a comment.
+  where_the_rule_holds_and_what_the_other_purposes_accept: >
+    Tane: "the registry rule holds for purpose "new_feature": yes. The other
+    purposes accept only the existing score's own features
+    (features/existing); any other feature under another purpose is refused,
+    so no new feature can skip the registry." THE LEAD'S READING: one of the
+    existing score's own is a feature research.lab.features.existing made,
+    the object itself, not one that carries its name.
+  the_gate_scripts_stay_as_records: >
+    Tane: "The gate scripts: stay as records, refused if run again. The
+    audit will re-run them from the commit before 3a; that is mine to set
+    up." Four calls of gate_checks.py and one of p1g7_second_run.py are now
+    refused by the harness. Neither script is changed.
+  a_harness_check_is_marked_in_a_field_of_its_own: >
+    Tane: "A harness check is marked in a field of its own, in the lead's
+    files only: yes." The field is harness_check; the lead's files are
+    phase-N.yaml. Such an entry is outside the FDR family (PROGRAM.md
+    Section 6.4) and is left out of the count of tests.
+  the_report_prints_the_fdr_steps_p: >
+    Tane: "The report prints the FDR step's p: yes, the larger of the two
+    p's, labelled as the FDR step's input, with no verdict taken from it."
+    THE LEAD'S READING: in the S&P 500's report only, since Section 6.4
+    makes the step's test the entry's S&P 500 headline.
+  the_known_null_feature: >
+    Tane: "For 3d, the known-null feature: tier A; predicted sign +1; sticky
+    noise." And of its run (his point 3d): "one registered known-null
+    feature (pure noise, registered as a harness check, outside the FDR
+    family), on both indexes. It should read "not shown"; by chance it won't
+    1 time in 20. Either way, bring me the report and do not run it again."
+
+# Added 12 Dec 2026, 4:51pm NZ (from the clock). Nothing above is edited.
+# REGISTERED BEFORE the feature is drawn, before its run script is written,
+# and before any return is read for it. The first run through the
+# evaluate-factor skill (Tane's point 3d, in decisions_added_12_dec_2026_
+# session_2 above). A check of the harness, not a test of a signal: it is
+# outside the FDR family and the count of tests. Neither seed below is
+# written in any other file of the repository on this day.
+harness_checks_added_12_dec_2026:
+  - id: P1-KNOWN-NULL
+    name: One known-null feature (sticky noise) through the harness and the evaluate-factor skill, once, on both indexes
+    harness_check: true
+    tier: A
+    predicted_sign: 1
+    noise_seed: 26121231
+    feature_seed: 26121232
+    why: >
+      Tane, 12 Dec 2026: "The first run through the skill, from a fresh
+      worktree: one registered known-null feature (pure noise, registered
+      as a harness check, outside the FDR family), on both indexes. It
+      should read "not shown"; by chance it won't 1 time in 20. Either way,
+      bring me the report and do not run it again." And: "tier A; predicted
+      sign +1; sticky noise." It is the first time the harness runs a
+      feature from its registry entry on the real returns, the first run
+      made from a fresh worktree that reads a return, and the first run
+      made by the saved skill's steps.
+    feature: >
+      STICKY NOISE: one number a name, held for the whole period. For each
+      index, research.lab.calibration.draw(feature_seed, 1, labels,
+      members), its sticky part, feature 0: one generator from the feature
+      seed, numbers drawn in the module's written order; labels are the
+      months of the run in calendar order and members are the index's
+      members of each of those months as research.lab.run_settings gives
+      them. A month's value for a name is the number drawn for that name.
+      The same seed is used for both indexes; their names differ, so the
+      numbers a name gets are its index's own draw. The Label: id
+      P1-KNOWN-NULL, workstream phase-1, inputs "random numbers", expected
+      sign +1. The feature reads no price, no filing and no return. The
+      sign is registered so that the sign rows of the report are made; the
+      feature predicts nothing.
+    check: >
+      As the skill's step 6, for the S&P 500 and then the S&P 400:
+      settings = research.lab.run_settings.for_index(index); config =
+      settings.config(settings.months_in(), purpose="new_feature",
+      source=settings.source()); report =
+      research.lab.harness.evaluate(feature, config); saved with
+      research.lab.harness.write. Discovery and validation, January 2016 to
+      May 2024; the four holds, 21, 63, 126 and 252 trading days; no
+      controls (the skill's call gives none, so there is no incremental
+      row); the real total returns through the lab's one door as it stands
+      on the day of the run. No seed, tier or size of noise is passed: the
+      harness takes them from this entry. FROM A FRESH GIT WORKTREE at the
+      commit that holds the run script, with a clean working copy, the
+      commit written into the result; no call (inside
+      research.lab.pull.no_network()). Script:
+      research/workstreams/phase-1/known_null_run.py, committed before the
+      run. ONE RUN. The seconds each index takes are written down: they are
+      the answer to "how long one evaluation on both indexes takes".
+    written_before_the_run: >
+      WHAT IS EXPECTED. In each index the verdict at the registered tier
+      (the headline at 21 trading days held to both bars at 5%) should read
+      "not shown". By the noise bar's own making a noise feature clears
+      both bars about 1 time in 20 in an index (in the gates, of 400 fresh
+      sticky features 15 to 26 cleared both: P1-G8 and P1-G9), so "clears
+      both bars" in one index is what chance gives about that often, and in
+      at least one of the two somewhat more often (the two indexes share
+      the months, not the names). The two sign rows of an index (discovery
+      and validation) each read yes or no as a coin would. The FDR step's
+      input in the S&P 500 is a p that noise spreads evenly between 0 and
+      1. The mean rank IC at any hold should be far under 0.10, so no
+      "suspect" stamp is expected.
+      WHAT IS NOT A PASS MARK. None of the above is a bar the run must
+      meet: it is one feature. What the run checks is that the harness
+      runs from the entry, on both indexes, from a fresh worktree, and that
+      the report says what it is asked to say.
+    whatever_it_reads: >
+      The report is brought to Tane as it is. It is NOT run again, and
+      nothing is varied: not the seed, the months, the holds or the
+      index. If the run stops with an error before a report is written,
+      that is brought to him too, and nothing is fixed or run before his
+      word.
+    status: tested (run once on 12 Dec 2026, started at 5:02pm and finished at 5:09pm NZ by the clock, from a fresh worktree at commit 509bd92); both indexes "not shown"
+    result: >
+      BOTH INDEXES: "not shown" at the registered tier (Tier A, the
+      headline at 21 trading days held to both bars at 5%), as the reports
+      give it. One run, from a fresh git worktree at 509bd92 with a clean
+      working copy; no call; 438.5 seconds for both indexes (S&P 500 238.8,
+      S&P 400 198.7). Not run again. Every figure below is the reports'
+      own (results/known_null_run.json and the two reports).
+      S&P 500: mean rank IC +0.0021, t 0.45, on 101 months; Student's bar
+      1.98, noise bar 2.24 (2.17 to 2.31) from 4,000 sticky noise features;
+      69.90% of the noise is beyond its t. Tier B's bars, made in the same
+      run: 2.87 and 3.17 (from 20,000). Sign rows: discovery +0.0082 on 70
+      months, the predicted sign yes; validation -0.0118 on 31, no. Fixed
+      offsets: 63 trading days t 1.18, 126 t 1.39, neither clears both. The
+      FDR step's input: p 0.6948, the larger of the Student's p 0.6565 and
+      the noise's share 0.6948; the entry is outside the family. Every one
+      of 50,953 member months has a value.
+      S&P 400: mean rank IC -0.0012, t -0.27, on 101 months; Student's bar
+      1.98, noise bar 2.04 (1.99 to 2.12); 80.05% of the noise is beyond
+      its t. Tier B's bars: 2.87 and 2.93. Sign rows: discovery -0.0008,
+      no; validation -0.0022, no. On the predicted side: no. Fixed offsets:
+      63 trading days t -0.77, 126 t -0.67, neither clears both. Every one
+      of 40,400 member months has a value.
+      NO "suspect" STAMP in either: the largest mean rank IC at any hold is
+      +0.0277 (S&P 500, 252 trading days, figures only). No name was
+      refused by the price door.
+      SAID WITH IT, none of it a ruling. (1) What was written before the
+      run is what came: "not shown" twice, sign rows either way. (2) The
+      reports hold no figure over SPY, no incremental row and no exposure
+      to the known factors: the skill's call hands the harness no SPY
+      closes, no controls and no factor table. (3) Two sentences of the
+      new first section of the written report lower-case "IC", "S&P 500"
+      and "PROGRAM.md Section 6.4" (a fault of wording in the harness,
+      fixed after this run for later reports; these two reports stand as
+      written). No figure is touched by it.
+    report_path: research/workstreams/phase-1/results/known_null_run.json (the summary); known_null_sp500.json and .md; known_null_sp400.json and .md
+
+# Added 12 Dec 2026, 8:15pm NZ (from the clock), in session 3. Nothing above
+# is edited. Tane's rulings of that session, in his words, with what the lead
+# built from each (research/CHANGELOG.md, 12 Dec 2026, "SESSION 3, 7:32pm" on).
+decisions_added_12_dec_2026_session_3:
+  decided_by: Tane
+  decided_on: 2026-12-12
+  the_sp400s_clause: >
+    Tane: "The S&P 400's report gives what Section 6.4 asks of the S&P 400,
+    not the headline's verdict at the tier: for every entry, whether its
+    headline mean IC is on the predicted side (judged by sign); for a Tier B
+    entry, also whether it clears both bars at 5%. Label it as the S&P 400's
+    clause. The headline's verdict at the registered tier is the S&P 500's
+    alone." The lead's other four readings of session 2's (a) stand.
+  section_6_says_what_the_code_does: >
+    Tane: "What the code does that Section 6 does not say: write it into
+    Section 6 on my written approval, with a changelog note: the other
+    purposes accept only the existing score's own features; a harness check
+    is a field of the entry, in the lead's files only; a noise seed is
+    refused if written anywhere else in the registry files; the entry's own
+    file must be clean; no noise size by hand; and the S&P 400's clause as
+    in answer 3." Written into Section 6.4 that evening.
+  the_hook_is_the_check: >
+    Tane: "The hook is the check. Change RULES.md: the pre-commit hook runs
+    the research tests and refuses a commit on any failure or error; never
+    bypass it (no --no-verify); no second run by hand just before a commit.
+    When any run fails, show the FAILED lines with the last line before
+    running anything again. Make the hook print the FAILED lines."
+  the_controls: >
+    Tane: "Controls (Section 6.2 item 7): the four existing factors, scored
+    by the engine's own code (features/existing), for every month
+    months_in() gives in both indexes, written once through the results door
+    as a control table, with the commit it was made from inside it.
+    run_settings hands it to every run. The incremental row regresses out
+    those four. "Already promoted" is none until Phase 3: say so in Section
+    6.4." THE LEAD'S READINGS: the market cap "phase0 fixed"; the sector
+    profile rule of WS00-H2016, moved into the lab; one Parquet table in the
+    data folder, read only by the hash its committed result names; a name
+    that lacks any of the four is left out of the incremental row. Made once
+    on 12 Dec 2026 from commit 5518bb8: 91,353 member months
+    (results/control_table.json).
+  spy: >
+    Tane: "SPY (item 4): first look whether the store already holds SPY's
+    daily bars for January 2016 to May 2024. If yes, read them from the
+    store. If not, do a dry run with the count and stop for my go. Total
+    return, as for members." The store does not hold them. The dry run
+    counts 4 Alpaca calls. THE LEAD'S READING: SPY's fully adjusted series is
+    held to the members' rule, every listed dividend taken out exactly once,
+    before a run is handed a close (research.lab.spy.check).
+  the_known_factors: >
+    Tane: "Known factors (item 10): the Kenneth French files in the main
+    folder's research/data/raw/french/. Tell me which files and their
+    download date before any code. A loader, tests first. Every report
+    states the download date, since the library revises past values: a
+    known limit." Downloaded 2026-12-07 22:49 UTC (8 December 2026, 11:49am
+    NZ). THE LEAD'S READINGS: the risk-free rate is not a factor; a day needs
+    all six; a factor table with no download date is refused; a hold the
+    table does not cover is refused.
+  a_second_known_null_feature: >
+    Tane: "One new registered harness check, P1-KNOWN-NULL-2: sticky noise,
+    tier A, sign +1, its own id and seeds, outside the FDR family. Run once
+    on both indexes from a fresh worktree. Bring me its two reports with all
+    ten metrics filled, and the time. If one evaluation on both indexes
+    takes over 15 minutes, say where the time goes."
+
+# Added 12 Dec 2026, 8:15pm NZ (from the clock). REGISTERED BEFORE the
+# feature is drawn, before its run script is written, before SPY is pulled
+# and before any return is read for it. A check of the harness, not a test
+# of a signal: outside the FDR family and the count of tests. Neither seed
+# below is written in any other file of the repository on this day.
+harness_checks_added_12_dec_2026_session_3:
+  - id: P1-KNOWN-NULL-2
+    name: A second known-null feature (sticky noise) through the harness, once, on both indexes, with all ten metrics of Section 6.2 filled
+    harness_check: true
+    tier: A
+    predicted_sign: 1
+    noise_seed: 26121233
+    feature_seed: 26121234
+    why: >
+      Tane, 12 Dec 2026, session 3: "One new registered harness check,
+      P1-KNOWN-NULL-2: sticky noise, tier A, sign +1, its own id and seeds,
+      outside the FDR family. Run once on both indexes from a fresh
+      worktree. Bring me its two reports with all ten metrics filled, and
+      the time. If one evaluation on both indexes takes over 15 minutes, say
+      where the time goes." The first known-null run left three of Section
+      6.2's ten metrics empty (over SPY, the incremental row, the known
+      factors), because the skill's call handed the harness none of the
+      three inputs. They are built now; this is the first report with all
+      ten, and the first with the S&P 400's clause.
+    feature: >
+      STICKY NOISE, as the first known-null feature was, from a seed of its
+      own: one number a name, held for the whole period. For each index,
+      research.lab.calibration.draw(feature_seed, 1, labels, members), its
+      sticky part, feature 0; labels are the months of the run in calendar
+      order and members are the index's members of each of those months as
+      research.lab.run_settings gives them. The same seed is used for both
+      indexes; their names differ, so the numbers a name gets are its
+      index's own draw. The Label: id P1-KNOWN-NULL-2, workstream phase-1,
+      inputs "random numbers", expected sign +1. The feature reads no price,
+      no filing and no return. The sign is registered so that the sign rows
+      of the report are made; the feature predicts nothing.
+    check: >
+      As the skill's step 6, for the S&P 500 and then the S&P 400: settings
+      = research.lab.run_settings.for_index(index); config =
+      settings.config(settings.months_in(), purpose="new_feature",
+      source=settings.source()); report =
+      research.lab.harness.evaluate(feature, config); saved with
+      research.lab.harness.write. Nothing else is passed. Since session 3
+      that call carries the lab's four controls (the control table), SPY's
+      total-return closes and the Kenneth French factors with their download
+      date. Discovery and validation, January 2016 to May 2024; the four
+      holds, 21, 63, 126 and 252 trading days; the real total returns
+      through the lab's one door as it stands on the day of the run. No
+      seed, tier or size of noise is passed: the harness takes them from
+      this entry. FROM A FRESH GIT WORKTREE at the commit that holds the run
+      script and the result of the SPY pull, with a clean working copy, the
+      commit written into the result; no call (inside
+      research.lab.pull.no_network()). Script:
+      research/workstreams/phase-1/known_null_2_run.py, committed before the
+      run. IT WAITS FOR THE SPY PULL, which waits for Tane's go: until then
+      the lab's own settings refuse to make a Config. ONE RUN. The seconds
+      each index takes are written down, and the seconds inside the
+      harness's larger steps, so that where the time goes can be said.
+    written_before_the_run: >
+      WHAT IS EXPECTED. The S&P 500's verdict at the registered tier (the
+      headline at 21 trading days held to both bars at 5%) should read "not
+      shown"; by the noise bar's own making a noise feature clears both
+      bars about 1 time in 20. The S&P 400's report gives no verdict at the
+      tier: it gives the S&P 400's clause, "on the predicted side: yes or
+      no", which for noise falls as a coin would. So do the two sign rows
+      of each index and the incremental row's "in the predicted direction".
+      The incremental row is measured on the names that have all four
+      controls (about seven in ten member months) and on 99 months at most
+      of the 101: January and February 2016 have no name with all four. The
+      long-only figure over SPY and the exposure to the six known factors
+      are figures with no verdict; noise should load on no factor. The mean
+      rank IC at any hold should be far under 0.10, so no "suspect" stamp is
+      expected. ALL TEN METRICS OF SECTION 6.2 SHOULD BE FILLED in both
+      reports: the run's summary says, metric by metric, whether each is.
+      WHAT IS NOT A PASS MARK. None of the figures is a bar the run must
+      meet: it is one feature. What the run checks is that a report made by
+      the skill's call now has all ten metrics, on both indexes, from a
+      fresh worktree, and how long that takes.
+    whatever_it_reads: >
+      The two reports are brought to Tane as they are, with the time. It is
+      NOT run again, and nothing is varied: not the seed, the months, the
+      holds, the controls or the index. If a metric is empty, that is said
+      and brought to him. If the run stops with an error before a report is
+      written, that is brought to him too, and nothing is fixed or run
+      before his word.
+    status: tested (run once on 12 Dec 2026, started at 10:15pm and finished at 10:22pm NZ by the clock, from a fresh worktree at commit 59f5d05); the S&P 500 "not shown"; the S&P 400's clause "on the predicted side, no"; all ten metrics filled in both
+    result: >
+      THE S&P 500: "not shown" at the registered tier (Tier A, the headline
+      at 21 trading days held to both bars at 5%), as its report gives it.
+      THE S&P 400: no verdict at the tier; the S&P 400's clause reads "on
+      the predicted side: NO". ALL TEN METRICS OF SECTION 6.2 ARE FILLED IN
+      BOTH REPORTS (the summary's own count, metric by metric). One run,
+      from a fresh git worktree at 59f5d05 with a clean working copy; no
+      call; 428.0 seconds for both indexes (S&P 500 236.1, S&P 400 190.9):
+      under his 15 minutes. Not run again. Every figure below is the
+      reports' own (results/known_null_2_run.json and the two reports).
+      S&P 500: mean rank IC +0.0053, t 1.03, on 101 months; Student's bar
+      1.98, noise bar 2.21 (2.16 to 2.26) from 4,000 sticky noise features;
+      37.45% of the noise is beyond its t. Tier B's bars, made in the same
+      run: 2.87 and 3.22 (from 20,000). Sign rows: discovery +0.0056 on 70
+      months, the predicted sign yes; validation +0.0047 on 31, yes. Over
+      SPY, the long-only top quintile: -0.07, -0.15, -0.33 and -1.03 percent
+      a hold at 21, 63, 126 and 252 trading days, SPY on every date. The
+      incremental row, beyond the four controls: mean IC +0.0030, t 0.61, in
+      the predicted direction yes; measured on 99 months and 36,230
+      name-months (366 names a month), where the headline is on 101 months
+      and 50,493 (500 a month). The known factors: alpha +0.045% a hold; R
+      squared 0.126 on 101 dates; the largest loading by its t is HML,
+      -0.057 (t -2.39). The FDR step's input: p 0.3746, the larger of the
+      Student's p 0.3045 and the noise's share 0.3746; the entry is outside
+      the family. Every one of 50,953 member months has a value.
+      S&P 400: mean rank IC -0.0012, t -0.24, on 101 months; Student's bar
+      1.98, noise bar 2.08 (2.03 to 2.16); 81.70% of the noise is beyond
+      its t. Tier B's bars: 2.87 and 2.92. Sign rows: discovery +0.0019,
+      yes; validation -0.0080, no. Over SPY: -0.05, -0.08, -0.33 and -1.54.
+      The incremental row: mean IC -0.0042, t -0.78, in the predicted
+      direction no; on 99 months and 30,321 name-months (306 a month), the
+      headline on 101 and 40,396 (400 a month). The known factors: alpha
+      +0.110% a hold; R squared 0.177; the largest loading by its t is HML,
+      +0.076 (t 2.40). Fixed offsets: 63 trading days t -0.20, 126 t -0.07,
+      neither clears both. Every one of 40,400 member months has a value.
+      ONE FIGURE CLEARS A BAR, AND IT IS NOT THE TIER'S. In the S&P 500 the
+      fixed offset at 126 trading days (15 dates) reads t 2.28 against a
+      Student's bar of 2.14 and a noise bar of 2.15: "clears both: yes".
+      3.98% of the noise is beyond that t. The tier is judged at 21 trading
+      days, where it reads "not shown"; the 63-day fixed offset (t 1.87)
+      does not clear. Noise clears a 5% bar about 1 time in 20 by the bar's
+      own making, and this run reads four such bars (two holds, two
+      indexes).
+      NO "suspect" STAMP in either: the largest mean rank IC at any hold is
+      +0.0400 (S&P 500, 252 trading days, figures only). No name was
+      refused by the price door.
+      WHERE THE TIME WENT, both indexes together (428.0 seconds): Tier B's
+      20,000 noise features 174.4; the returns through the door 82.2; the
+      noise of the rows at 21 trading days 79.6; the noise at the two long
+      holds 65.0; the feature's own incremental IC 1.5; making the settings
+      3.8.
+      SAID WITH IT, none of it a ruling. (1) What was written before the
+      run is what came at the tier: "not shown", the clause and the sign
+      rows either way, no stamp, all ten filled; the incremental row is on
+      99 months and about seven names in ten, as written. (2) "Noise should
+      load on no factor" was written before the run; HML's loading has a t
+      of about 2.4 in each index, with opposite signs. Twelve loadings were
+      fitted (six factors, two indexes); none has a bar or a verdict. (3)
+      In the S&P 500 the mean rank IC rises with the hold, +0.0053 to
+      +0.0400, and at 252 trading days 86% of the dates are positive; the
+      feature is one number a name and the long holds overlap, so the dates
+      are far from independent (6.5 independent dates at 252). Figures
+      only.
+    report_path: research/workstreams/phase-1/results/known_null_2_run.json (the summary); known_null_2_sp500.json and .md; known_null_2_sp400.json and .md
+
+# Added 12 Dec 2026, 10:25pm NZ (from the clock), in session 4. Nothing above
+# is edited but the status, result and report path of P1-KNOWN-NULL-2, after
+# its one run. Tane's rulings of that session, in his words, with what the
+# lead built from each (research/CHANGELOG.md, 12 Dec 2026, "SESSION 4,
+# 9:04pm" on).
+decisions_added_12_dec_2026_session_4:
+  decided_by: Tane
+  decided_on: 2026-12-12
+  spy_march_2016_and_june_2018: >
+    Tane: "(ii), cite and fix. Read the fund's own record of its
+    distributions: its SEC filings first (a dry run with the count, then my
+    go), or State Street's own published distribution history if the filings
+    do not give each quarter's ex-date and amount. No aggregator site. Hold
+    ALL of Alpaca's 41 listed dividends against that record, not only the
+    two quarters, and bring me any other that differs. Then take the two out
+    by a ruled table that cites the record, as members' days are. This is an
+    exception to my ruling of 4 Dec that no series is patched from filings.
+    It is for SPY alone, because SPY is the one benchmark in every report
+    and the bar for the bots in Phase 5, and the fix errs against every
+    feature. Members stay as ruled." And, with his go for the capped set:
+    "Do not work out a quarter's amount from a yearly total: a total may
+    show a quarter is missing, but each amount comes from a record that
+    states it." WHAT CAME OF IT: the trust's filings (16 SEC calls; 15
+    documents) state a year's total a unit and no quarter's amount, so the
+    record is State Street's own file of historical distributions (2 calls;
+    raw/statestreet, with its manifest). All 41 listed dividends agree with
+    it; it holds two more inside the bars, 18 March 2016 at 1.049604 and 15
+    June 2018 at 1.245568, and they are taken out once by
+    research/workstreams/phase-1/spy_series_rulings.csv
+    (results/spy_record_check.json; results/spy_series.json).
+  spy_20_march_2026: >
+    Tane: "a known limit, named in the result. Its size (0.004%) is far
+    below the line, including for the lockbox in Phase 3." It is a row of
+    the table of rulings, held to the step the pull measured, and named in
+    results/spy_series.json with its figures.
+  spy_the_check: >
+    Tane: "add that every full calendar year from 2016 to 2025 has four
+    ex-dates, one in each of March, June, September and December. Any new
+    result goes in a new file: pull_spy.json is not written over." Part (e)
+    of research.lab.spy.check_handed; the new result is
+    results/spy_series.json, which passes all five parts; a run is handed
+    SPY's closes from it alone.
+  the_harness_refuses_other_controls_and_none: >
+    Tane: "Under "new_feature", the harness refuses a run whose controls are
+    not the control table held to its hash: no other controls, and not none.
+    Tests first. Section 6.4 says so, on my written approval."
+    research.lab.controls.require_the_table; one sentence in Section 6.4.
+  the_incremental_rows_coverage: >
+    Tane: "Each report prints the incremental row's coverage (names and
+    months) beside the headline's." Every report holds, at each hold, the
+    months and the name-months the incremental row and the headline are
+    measured on, and its written form prints both.
+  the_skills_step_8: >
+    Tane: "The skill's step 8: add that the S&P 400's report opens with "the
+    S&P 400's clause" and gives no verdict at the tier. On my word."
+  the_hook_and_two_minutes: >
+    Tane: "Noted. If the hook goes over two minutes, bring it to me."
+
+# Added 14 Dec 2026, 9:34am NZ (from the clock), in session A. Nothing above
+# is edited. Tane's rulings on the audit of Phase 1 (research/reports/
+# 01a-phase-1-audit.md), in his words, with what the lead recorded from each
+# (research/CHANGELOG.md, 2026-12-14, "SESSION A, 9:07am"). NO GATE IS RUN
+# AGAIN. The figures below that are not his words are the audit's, from
+# research/workstreams/phase-1/audit/results/, read again by the lead.
+decisions_added_14_dec_2026:
+  decided_by: Tane
+  decided_on: 2026-12-14
+  the_gates_since_they_ran: >
+    Tane: "3.1 to 3.5: No gate is run again. One dated registry line a gate:
+    its figures are the door's at its commit, with the rows moved since
+    (3.2's counts); P1-C1 would not pass on today's door, by design of the
+    fixes of 8 to 12 Dec; P1-G6 and P1-G7's tie are bound to the state of
+    8 Dec." THE ROWS MOVED SINCE: rulings of 8 to 12 Dec changed the price
+    door's tables after the gates ran. In P1-G7's validation months 52 of
+    15,607 rows differ at 21 trading days, 88 of 14,601 at 63 and 103 of
+    12,589 at 126, in 13 names (BNY 31 rows, DOC 7, GE 3, EXC 2, one or two
+    each in nine more). With the tables as they were at 9a46033, P1-G7's six
+    counts are exactly the saved ones (audit/results/part3_rows_moved.json,
+    the_tables_as_at_9a46033_give_the_saved_counts: true). Each line below
+    gives what the gate's script read when the audit ran it again from a
+    fresh worktree at 00f73d9 (report 01a, part 3; audit/results/
+    part3_compare.json). No verdict below replaces the one recorded in the
+    gate's own entry.
+  p1_g1: >
+    Its figures are the door's at 9a46033. Run again at 00f73d9: PASSES with
+    the same figures (+0.049865, t 2.0519; +0.014838, t 0.7319).
+  p1_g2: >
+    Its figures are the door's at 9a46033 (the half of 8 Dec) and 4e9d102
+    (the S&P 400 on 60 months). Run again at 00f73d9: both halves PASS,
+    identical.
+  p1_g3: >
+    Its figures are the door's at 9a46033. Run again at 00f73d9: PASSES, the
+    same alarm; the mean IC moves in the fourth decimal (0.11757 to 0.11773
+    at 126 trading days).
+  p1_g4: >
+    Its figures are the door's at 9a46033. Run again at 00f73d9: PASSES,
+    identical.
+  p1_g5: >
+    Its figures are the door's at 9a46033. Run again at 00f73d9: PASSES,
+    identical (30 of 30 refused in each index).
+  p1_g6: >
+    BOUND TO THE STATE OF 8 DEC (his word). It needs the registry to read
+    "not run" for WS00-H2016, which has held a result since 10 Dec; run
+    again at 00f73d9 it reads DOES NOT PASS for that reason alone. No real
+    return was computed (its feature is made up). Its recorded PASS stands
+    for the state it ran on.
+  p1_g7: >
+    Its figures are the door's at 9a46033. Run again at 00f73d9: DOES NOT
+    PASS, as recorded; four of its six counts move down by 1 or 2 (plain at
+    21 days, the platform's t, 18 to 17; sticky at 21, the platform's t, 23
+    to 22; sticky at 63, the platform's t, 9 to 8; sticky at 63, the
+    Newey-West t, 40 to 38), all from the rows moved above. Its TIE between
+    the harness and the direct path is BOUND TO THE STATE OF 8 DEC (his
+    word): at 00f73d9 the harness gives no verdict without a noise bar, so
+    the tie reads false. Its second run (6b8b028, seed 8122026): DOES NOT
+    PASS, as recorded; sticky at 63 days 26 to 25 and at 126 days 20 to 19.
+    The control at 21 days (31302e1) and the overlap days (7a5cc94) run
+    again identical.
+  p1_g8: >
+    Its figures are the door's at d6117ae. Run again at 00f73d9: PASSES;
+    fresh sticky features that clear both bars, 21 to 20 at 63 days and 20
+    to 19 at 126.
+  p1_g9: >
+    Its figures are the door's at 405353c. Run again at 00f73d9: PASSES;
+    fresh plain features of the discovery row that clear both, 14 to 13;
+    fresh sticky of the validation row, 16 to 15.
+  p1_g10: >
+    Its figures are the door's at 522426b. Run again at 00f73d9: PASSES; the
+    counts the same; the noise bar at 0.5% 3.2405 to 3.2428.
+  p1_c1: >
+    Its figures are the door's at 6461139834d6 (run 4, 7 Dec; the hash is
+    written to twelve characters here because its first seven are all
+    digits, and the harness refuses as a seed any number written in these
+    files). P1-C1 WOULD NOT
+    PASS ON TODAY'S DOOR, BY DESIGN OF THE FIXES OF 8 TO 12 DEC (his word).
+    Run again at 00f73d9 it reads passes: false: at 21 trading days 85 rows
+    in 22 names it counts as plain differ from Phase 0 in the S&P 500, and
+    27 rows in 13 names in the S&P 400 (audit/results/
+    part3_returns_match_phase0.json, by_index/*/by_horizon/21/counts), the
+    largest FTV's (13.9 points). The check counts a name as ruled only if it
+    has a row in series_rulings.csv or price_pieces.csv; the four tables
+    added later are not in that test. Its recorded PASS stands for the door
+    it ran on. A comparison of a Phase 2 figure with Phase 0's panels
+    differs on these names.
+  p1_c2: >
+    Its figures are the door's at 5e71186. It has no pass mark. Run again at
+    00f73d9: 1,422 keys to 1,424 (the two keys of 11 Dec), 197 events to 195
+    (two removed by later identity cuts), "go to the filings" 86 to 84; its
+    self-check still holds.
+  p1_c3: >
+    Not run again (the audit's choice: its script can write into the
+    scratch database). Tane: "3.3: Record the 808 rows in the scratch
+    database and their night. Leave them: the lab's door does not read them.
+    Any script that asks the engine for bars runs inside no_network." THE
+    808 ROWS: the scratch database's cache table holds 806 rows
+    pricefloor:<ticker>:alpaca stamped 07:35:01 to 07:37:03 UTC on 7 Dec
+    2026 and 2 rows pricefetch:BKH:alpaca and pricefetch:NWE:alpaca at 07:35
+    UTC, that is 8:35pm to 8:37pm NZ on 7 Dec, inside P1-C3's run (8:35pm
+    to 8:45pm NZ). The script asks the engine's
+    price_history.get_history_df, which writes such notes, and it did not
+    run inside no_network. A pricefetch row is the engine's note that it
+    tried to fetch; whether either try left the computer was not measured.
+    31 more pricefloor rows from 5:49pm NZ that day have no script found.
+    The night's record says "No call to Alpaca"; these rows are in no record
+    before this line. LEFT IN PLACE, his word. Read by the lead, read-only,
+    on 13 Dec (report 01a, 3.3).
+  p1_c4: >
+    Its figures are the door's at 7eed241. Run again at 00f73d9: PASSES, 16
+    parts of 16; the 400-feature bar 2.1278 to 2.1190.
+  sunpower_18_november_2026: >
+    Tane: "2.6: SunPower is a known limit, settled only if it ever touches a
+    member month." split_list_rulings.csv row 63 (SunPower, 18 November
+    2026, list factor 0.0286, "not settled") stays as it is; it has no row
+    in split_list_fixes.csv, so the series takes the list's factor. The day
+    is inside the lockbox; it touches no member month today (report 01a,
+    2.6; part 8's "Clean").
+  the_31_rulings_and_the_readings: >
+    Tane: "The 26 readings never put to me, and the 15 in the archive, stand
+    as built and checked. GE's 11 months: the Wabtec day; no action. The 31
+    rulings not checked in code: a subagent checks them in session C."
+  the_controls_on_the_sector_profile_rule: >
+    Tane: "The controls scored on the WS00-H2016 sector profile rule stand:
+    they are the existing score's own factors, as the platform scores
+    them."
+  charts: >
+    Tane: "1.6: Charts are dropped for Phase 1; reports are tables."
+
+# Added 14 Dec 2026, 4:32pm NZ (from the clock), in session C3: his word on
+# session C2's findings and readings (research/CHANGELOG.md, 2026-12-14,
+# "SESSION C3", in full). What changes P1-KNOWN-NULL-3's entry is written
+# under the entry itself, in a later step.
+decisions_added_14_dec_2026_session_c3:
+  decided_by: Tane
+  decided_on: 2026-12-14
+  a_gate_script_run_again: >
+    Tane: "Row 160: as it is. Gates are never run again; record it as a
+    known limit: a gate script run again stops partway and can write no
+    record." A KNOWN LIMIT: no code refuses a gate script as a whole. Run
+    again, gate_checks.py would have its hand-built run= refused under
+    "new_feature" (harness.py, the new feature's settings check), write down
+    each gate's error, compute P1-G1 and P1-G2, which make no harness call,
+    and then results.write_new refuses its result file; p1g7_second_run.py
+    the same. No new record can be written (audit/part1_rulings_c2.csv, row
+    160).
+  the_leads_readings_in_c2: >
+    Tane: "The lead's readings in C2: stand, except the entry's status, as
+    in 1."
+  the_fresh_worktrees: >
+    Tane: "The fresh worktrees: I remove them."
+
+# Added 14 Dec 2026, 3:22pm NZ (from the clock), in session C2. REGISTERED
+# BEFORE the feature is drawn, before its run script is written and before
+# any return is read for it. A check of the harness, not a test of a signal:
+# outside the FDR family and the count of tests. Neither seed below is
+# written in any other file of the repository on this day (git grep), and
+# both are above every workstream's range (ws_XX.yaml gives XX,000,001 to
+# XX,999,999, all under one hundred million).
+harness_checks_added_14_dec_2026_session_c2:
+  - id: P1-KNOWN-NULL-3
+    name: A third known-null feature (sticky noise) through the finished harness, once, on both indexes, to see the finished report
+    harness_check: true
+    tier: A
+    predicted_sign: 1
+    noise_seed: 214121501
+    feature_seed: 214121502
+    n_variants_tried: 1
+    why: >
+      Tane, 14 Dec 2026, for session C2: "the new harness check, registered,
+      then run once from a fresh worktree on the finished code". His word of
+      14 Dec on its seed: "Session C's harness check does not use it" (Phase
+      0's bootstrap seed). What it is for, from the hand-over of session C1:
+      "to see the finished report". P1-KNOWN-NULL-2 ran on 12 Dec, before
+      the audit's fixes of 14 Dec (sessions B1, B2 and C1). This is the first
+      report made by the harness as they left it.
+    feature: >
+      STICKY NOISE, as the two known-null features were, from a seed of its
+      own: one number a name, held for the whole period. For each index,
+      research.lab.calibration.draw(feature_seed, 1, labels, members), its
+      sticky part, feature 0; labels are the months of the run in calendar
+      order and members are the index's members of each of those months as
+      research.lab.run_settings gives them. The same seed for both indexes.
+      The Label: id P1-KNOWN-NULL-3, workstream phase-1, inputs "random
+      numbers", expected sign +1. The feature reads no price, no filing and
+      no return. The sign is registered so that the sign rows are made; the
+      feature predicts nothing.
+    check: >
+      As the skill's steps 6 and 7, for the S&P 500 and then the S&P 400:
+      settings = research.lab.run_settings.for_index(index); config =
+      settings.config(settings.months_in(), purpose="new_feature",
+      source=settings.source()); report = research.lab.harness.evaluate(
+      feature, config); research.lab.harness.write(report, folder) with no
+      name, so the harness names it P1-KNOWN-NULL-3_<index>. Nothing else is
+      passed. Discovery and validation, January 2016 to May 2024; the lab's
+      four holds. FROM A FRESH GIT WORKTREE at the commit that holds the run
+      script, with a clean working copy; the harness writes the commit into
+      each report. No call (inside research.lab.pull.no_network(), on the
+      scratch database). Script:
+      research/workstreams/phase-1/known_null_3_run.py, committed before the
+      run. ONE RUN. Its summary says, part by part, whether each report holds
+      what the audit's fixes built (the list below), and, metric by metric,
+      whether all ten metrics of Section 6.2 are filled.
+    written_before_the_run: >
+      WHAT EACH REPORT SHOULD HOLD (the parts built on 14 Dec, his rulings
+      on report 01a): (4.4) the commit of a clean working copy, the fresh
+      worktree's, in the JSON and in the Markdown's first lines; (4.5) its
+      own name, P1-KNOWN-NULL-3_<index>, and "Run 1"; (1.2) the price-only
+      figure beside the headline, computed, a figure with no verdict; (4.6)
+      the list of names the price door refused, every one for "no price
+      file" or none (any other reason stops the run); (6.4) the incremental
+      row's coverage beside the headline's; (6.2) the four controls from the
+      lab's control table, with its hash, and the months with too few names;
+      Tier B's bar made in the run; the verdict at the registered tier in the
+      S&P 500's report, the S&P 400's clause in the S&P 400's, the FDR step's
+      input in the S&P 500's. ALL TEN METRICS FILLED in both. WHAT IS
+      EXPECTED OF THE FIGURES: the S&P 500's verdict "not shown" (a noise
+      feature clears both bars at 5% about 1 time in 20, by the bar's own
+      making); the clause and the sign rows either way, as a coin falls; no
+      "suspect" stamp. WHAT IS NOT A PASS MARK: none of the figures is a bar
+      the run must meet. What it checks is the report, part by part.
+    whatever_it_reads: >
+      The two reports are brought to Tane as they are. It is NOT run again,
+      and nothing is varied: not the seeds, the months, the holds, the
+      controls or the index. If a part or a metric is missing, that is said
+      and brought to him. If the run stops with an error before a report is
+      written, that is brought to him too, and nothing is fixed or run
+      before his word.
+    # Added 14 Dec 2026, 3:42pm NZ (from the clock), after its one run.
+    # Nothing above is edited but the status and the result, and the report
+    # path added. The status is the lead's reading, his to change: "tested"
+    # for the S&P 500, the one index that has a report, so that the harness
+    # refuses any further run of this entry before his word.
+    # Changed 14 Dec 2026, 5:09pm NZ (from the clock), in session C3, on his
+    # word: the status and the result are "pre-registered" and "not run"
+    # again; what they said, and the report path, are moved word for word
+    # into the three fields first_run_14_dec_2026_... below (their old names
+    # would read as a result and a report path). Nothing else is edited.
+    # Recorded 14 Dec 2026, 5:24pm NZ (from the clock), in session C3, from
+    # both reports, once both were committed (282a0c1 and d7760a6), as his
+    # word and the skill's step 13 say. Not run again.
+    status: tested (14 Dec 2026; the S&P 500 run once from a fresh worktree at ef33841, 3:30pm; the S&P 400 run once from a fresh worktree at 5efce09, 5:17:36pm to 5:21:52pm NZ)
+    result: >
+      A HARNESS CHECK, outside the FDR family; not a signal. THE S&P 500
+      (report P1-KNOWN-NULL-3_sp500, run 1, commit ef33841): the verdict at
+      the registered tier (Tier A, both bars at 5%) "clears both bars": mean
+      rank IC +0.0116, t 2.80 on 101 months; Student's bar 1.98, noise bar
+      2.30; 1.6% of the 4,000 noise features beyond its t. A noise feature
+      does that about 1 time in 20 by the bar's own making. Its other
+      figures are in first_run_14_dec_2026_what_it_read below. The report
+      stays as written, a record (his word on item 8). THE S&P 400 (report
+      P1-KNOWN-NULL-3_sp400, run 1, commit 5efce09): the S&P 400's clause,
+      on the predicted side: YES (mean IC +0.0043, predicted sign +1); no
+      verdict at the tier, and its headline table gives none (his item 8).
+      Its figures: t 0.86 on 101 months; Student's bar 1.98, noise bar 2.08;
+      41.0% of the noise beyond its t; it does not clear both. Sign rows:
+      discovery +0.0052 on 70 months, the predicted sign yes; validation
+      +0.0021 on 31, yes. The incremental row +0.0003, t 0.06, in the
+      predicted direction yes, on 99 months and 30,321 name-months beside
+      the headline's 101 and 40,396. The price-only figure +0.0038, t 0.77,
+      101 dates, no verdict. Mean rank IC by hold +0.0043, +0.0052, +0.0045,
+      +0.0071. The price door refused no name; no month with too few names;
+      no "suspect" stamp. EVERY PART OF THE FINISHED REPORT HELD AND ALL TEN
+      METRICS FILLED, by the run's own line; 253.7 seconds
+      (results/known_null_3_run_sp400.json). The FDR step's input is in the
+      S&P 500's report.
+    report_path:
+      - research/workstreams/phase-1/results/P1-KNOWN-NULL-3_sp500.json
+      - research/workstreams/phase-1/results/P1-KNOWN-NULL-3_sp400.json
+    returned_to_pre_registered_14_dec_2026: >
+      Tane, 14 Dec 2026, session C3: "P1-KNOWN-NULL-3: on my word its entry
+      returns to status "pre-registered", result "not run", with a dated line
+      saying its S&P 500 report is committed (282a0c1) and why the S&P 400
+      has none. Then its S&P 400 runs once, from a fresh worktree, by the new
+      steps; its report is committed; then the entry is recorded from both
+      reports. Not run again." THE DATED LINE, 14 Dec 2026: its S&P 500
+      report is committed (282a0c1, results/P1-KNOWN-NULL-3_sp500.json and
+      .md). The S&P 400 has none because the run of 3:30pm ran both indexes
+      in one run, as the skill's steps 6 and 7 then said: the S&P 500's
+      report, written into the working copy and not committed, left it
+      unclean, and the harness refused the S&P 400's evaluation before it
+      computed anything (UncleanWorkingCopy, harness.py 855). His word on
+      the second index: each index is a run of its own, its report committed
+      before the next. THE S&P 500 REPORT STAYS AS WRITTEN, A RECORD (his
+      word on item 8): it was written before its table "1 and 2. Mean rank
+      IC" showed the noise bar beside the Student's bar; its "yes" at 21
+      trading days is the both-bars result (t 2.80; Student's bar 1.98; noise
+      bar 2.30), as the JSON's "significant" is.
+    first_run_14_dec_2026_status_then: tested (14 Dec 2026, the S&P 500 only; run once from a fresh worktree at ef33841, started 3:30:49pm NZ; THE RUN STOPPED WITH AN ERROR before the S&P 400 at 3:36:08pm)
+    first_run_14_dec_2026_what_it_read: >
+      THE RUN STOPPED WITH AN ERROR BEFORE THE S&P 400. The S&P 500's report
+      was written; then the harness refused the S&P 400's evaluation with
+      UncleanWorkingCopy: "the working copy is not clean (2 line(s) of git
+      status): ?? research/workstreams/phase-1/results/
+      P1-KNOWN-NULL-3_sp500.json; ?? .../P1-KNOWN-NULL-3_sp500.md. Commit
+      first; nothing is run." The skill's steps 6 and 7, index after index,
+      write the first report into the working copy the harness then
+      requires clean for the second (4.4). No S&P 400 report and no summary
+      file (results/known_null_3_run.json) were written. Nothing fixed and
+      nothing run again: with Tane.
+      THE S&P 500 (its report's own figures): "clears both bars" at the
+      registered tier (Tier A, the headline at 21 trading days held to both
+      bars at 5%): mean rank IC +0.0116, t 2.80 on 101 months; Student's bar
+      1.98, noise bar 2.30 (2.25 to 2.39) from 4,000 sticky noise features;
+      1.6% of the noise is beyond its t. Tier B's bars in the same run: 2.87
+      and 3.30, not cleared. The FDR step's input p 0.0162; the entry is
+      outside the family. Sign rows: discovery +0.0185 on 70 months, the
+      predicted sign yes; validation -0.0041 on 31, no. The incremental row:
+      +0.0138, t 2.69, in the predicted direction yes, on 99 months and
+      36,230 name-months (366 a month) beside the headline's 101 and 50,493
+      (500 a month). The price-only figure: +0.0121, t 2.95, 101 dates, no
+      verdict. Mean rank IC by hold +0.0116, +0.0219, +0.0299, +0.0420. Over
+      SPY, the long-only top quintile: +0.01, -0.04, -0.07, -0.56 percent a
+      hold at 21, 63, 126 and 252 trading days. The known factors: R squared
+      0.236 on 101 dates. Every one of 50,953 member months has a value; no
+      month with too few names. The price door refused 6 names, each for "no
+      price file" (ACE, DISCK, FOX, GOOG, NWS, UA). No "suspect" stamp.
+      EVERY PART OF THE FINISHED REPORT HELD (the ten parts listed above)
+      and ALL TEN METRICS FILLED, by the run's own line. 314.7 seconds.
+      SAID WITH IT, none of it a ruling. (1) A noise feature cleared both
+      bars at 5%: by the noise bar's own making that happens about 1 time in
+      20, and 1.6% of the 4,000 noise features are beyond this t. It is a
+      harness check, outside the FDR family; it is not a signal.
+      P1-KNOWN-NULL-2 read t 1.03 on the same months. (2) Validation's mean IC is on the other side of discovery's.
+    first_run_14_dec_2026_its_report: research/workstreams/phase-1/results/P1-KNOWN-NULL-3_sp500.json (and .md); no S&P 400 report
+
+# Added 22 Dec 2026, from 6:55pm NZ (from the clock), by the lead session M2, on
+# Tane's condition on Gate 1 (research/CHANGELOG.md, 2026-12-22, "GATE 1: HIS
+# CONDITION"). REGISTERED BEFORE the feature and its run script are written and
+# before any return is read for it. Written in the evaluate-factor skill's
+# template, with the two fields a harness check adds. Neither seed is written in
+# any other file of the repository on this day (git grep), and both are above
+# every workstream's range.
+harness_checks_added_22_dec_2026:
+  - id: P1-KNOWN-NULL-4
+    name: A fourth known-null feature (noise, one number a name), by the skill to the letter, once, on both indexes, before the merge
+    hypothesis: >
+      None about returns: the feature is random and predicts nothing. What is
+      checked is the lab: that the evaluate-factor skill can be followed to the
+      letter from the entry to the recorded result, on the code that is merged.
+    tier: A
+    reference: "none: noise has no paper. Tier A because Tane asked for P1-KNOWN-NULL-3's tier"
+    predicted_sign: 1
+    rough_size: 0
+    horizon: 21 trading days
+    test_plan: >
+      Tane, 22 Dec 2026: "Follow the evaluate-factor skill to the letter on both
+      indexes, from the entry to the recorded result. Note every place where the
+      words and the code disagree. Whatever its figures say, nothing follows from
+      them. It is run once." The S&P 500, its files committed, then the S&P 400,
+      its files committed. WHAT WOULD COUNT AGAINST THE LAB: a run that stops, a
+      step that cannot be done as the skill writes it, a report that is stamped,
+      that lacks a part Section 6.2 asks for, or that does not read "on the
+      pinned engine: yes". Any of these is brought to him and the gate has not
+      passed. None of its figures counts for or against anything.
+    reason_for_one_index: none
+    noise_seed: 222121801
+    feature_seed: 222121802
+    harness_check: true
+    status: tested (22 Dec 2026)
+    n_variants_tried: 1
+    result: "not shown (t -0.79); the S&P 400, on the predicted side: yes"
+    report_path:
+      - research/workstreams/phase-1/results/P1-KNOWN-NULL-4_sp500.json
+      - research/workstreams/phase-1/results/P1-KNOWN-NULL-4_sp400.json
+
+# GATE 1. Recorded 22 Dec 2026, from 7:20pm NZ (from the clock), by the lead
+# session M2, once both runs of his condition were made and committed.
+gate_1:
+  decided_by: Tane
+  decided_on: 2026-12-22
+  reads: PASSES
+  his_words: >
+    Gate 1 passes. The Factor Lab gives back the stored validation and the
+    Phase 0 baseline, and refuses the lookahead, the lockbox and a second run.
+    P1-G7 failed and stays failed on the record; the noise bar, checked by G8,
+    G9 and G10, is its remedy. The site's score is not shown to predict
+    returns in either period. The known limits stand as listed. Section 6 is
+    frozen. Phase 2 starts with one workstream, WS-06, alone: no second one
+    starts until its first entry has run on both indexes and I have seen it.
+  his_condition: >
+    "Gate 1 passes on one condition: two real runs on the code as it now
+    stands, before the squash. They check that the lab works, not what the
+    figures say." (In full in research/CHANGELOG.md, 2026-12-22.)
+  how_it_was_met: >
+    (1) THE 2021-26 BASELINE at 21aac71: 2,901 of 2,905 values equal, the
+    commit stamp apart; no figure moved. Three fields that name the engine's
+    version differ, since main changed two engine files. Tane: "The three
+    engine fields are accepted: they name the engine's version, and no result
+    moved. The baseline condition of Gate 1 is met."
+    (research/workstreams/phase-1/audit2/results/gate1_compare.json.) The
+    engine pin then moved to a438fc0 on his word.
+    (2) P1-KNOWN-NULL-4, above: run once in each index, from the entry to the
+    recorded result by the skill; no run stopped, no report stamped, all ten
+    metrics filled in both, "on the pinned engine: yes" in both.

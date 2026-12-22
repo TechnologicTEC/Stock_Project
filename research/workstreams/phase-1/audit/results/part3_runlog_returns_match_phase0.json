@@ -1,0 +1,14 @@
+{
+  "script": "research/workstreams/phase-1/returns_match_phase0.py",
+  "arguments": [],
+  "commit": "00f73d9b58e4433c3aad59d3767ff14c755cbd16",
+  "started_nz": "2026-12-13 18:31:22",
+  "finished_nz": "2026-12-13 18:33:44",
+  "minutes": 2.36,
+  "exit_code": 2,
+  "error": null,
+  "files_written": [
+    "part3_returns_match_phase0.json (the script asked for returns_match_phase0.json)"
+  ],
+  "scratch_database_still_the_lab_s": true
+}

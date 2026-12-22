@@ -1,0 +1,43 @@
+{
+  "run": {
+    "repo_commit": "47fc862ae407fc8773a3cf699f6500081479b341",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "span": [
+    "2016-01-04",
+    "2026-11-30"
+  ],
+  "known_names": 238,
+  "new_names": 0,
+  "known_with_no_phase0_request": [],
+  "names_in_phase0_panels": 1154,
+  "of_which_on_the_first_pulls_list": 916,
+  "left_out": {},
+  "calls_made": 714,
+  "minutes": 7.3,
+  "calls_a_minute": 98.3,
+  "started_utc": "2026-12-04T08:23:47.952145+00:00",
+  "finished_utc": "2026-12-04T08:31:04.961855+00:00",
+  "stopped_by_the_window_at": null,
+  "errors": {},
+  "series": {
+    "raw": {
+      "files": 1416,
+      "names_not_saved": []
+    },
+    "split": {
+      "files": 1416,
+      "names_not_saved": []
+    },
+    "all": {
+      "files": 1416,
+      "names_not_saved": []
+    }
+  }
+}

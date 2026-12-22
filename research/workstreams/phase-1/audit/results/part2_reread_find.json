@@ -1,0 +1,2065 @@
+{
+  "run": {
+    "repo_commit": "6fa4d7f2f098c240bc1918ad19f52bde00ae2604",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, written before it was run",
+  "what_this_is": "where each sampled row's cited filings are saved and whether its quoted words are in them; no value is judged",
+  "counts": {
+    "rows": 142,
+    "rows_citing_an_accession": 74,
+    "accessions": 102,
+    "accessions_saved": 101,
+    "pieces": 96,
+    "exact": 53,
+    "after quotes, dashes and case": 6,
+    "elsewhere": 6,
+    "not found": 31
+  },
+  "rows": [
+    {
+      "table": "aliases_2016_2021.csv",
+      "row": 19,
+      "key": "CZR",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "aliases_2016_2021.csv",
+      "row": 23,
+      "key": "DOC",
+      "accessions": {},
+      "pieces": [
+        {
+          "column": "evidence",
+          "piece": "Physicians Realty Trust",
+          "found": "elsewhere (exact)",
+          "in": "raw/spglobal_press/releases/2020-05-18-West-Pharmaceutical-Services-Set-to-Join-S-P-500-Physicians-Realty-Trust-to-Join-S-P-MidCap-400-Helmerich-Payne-to-Join-.html",
+          "context": "West Pharmaceutical Services Set to Join S&P 500; Physicians Realty Trust to Join S&P MidCap 400; Helmerich & Payne to Join S&P SmallCap 600 - May 18, 2020 <iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-TJB5V4\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe> Press Press_Releases Who We Are What We Do Our Insights Careers Our Company Ou"
+        },
+        {
+          "column": "evidence",
+          "piece": "S&P 500 constituent Healthpeak Properties acquired Physicians Realty Trust",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "aliases_2016_2021.csv",
+      "row": 31,
+      "key": "HFC",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "aliases_2016_2021.csv",
+      "row": 34,
+      "key": "TCF",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "berkshire_class_b_terms.csv",
+      "row": 2,
+      "key": "BRK-B",
+      "accessions": {
+        "0001193125-15-370187": [
+          "raw/edgar_phase1/filings_read/CIK0001067983_0001193125-15-370187_brka-20150930.xml.gz"
+        ],
+        "0001193125-26-452412": [
+          "raw/edgar_phase1/filings_read/CIK0001067983_0001193125-26-452412_brka-20260930.htm",
+          "raw/edgar_phase1/filings_read/CIK0001067983_0001193125-26-452412_brka-20260930_htm.xml.gz"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "berkshire_class_b_terms.csv",
+      "row": 8,
+      "key": "BRK-B",
+      "accessions": {
+        "0001193125-17-160889": [
+          "raw/edgar_phase1/filings_read/CIK0001067983_0001193125-17-160889_brka-20170331.xml.gz"
+        ],
+        "0001193125-26-452412": [
+          "raw/edgar_phase1/filings_read/CIK0001067983_0001193125-26-452412_brka-20260930.htm",
+          "raw/edgar_phase1/filings_read/CIK0001067983_0001193125-26-452412_brka-20260930_htm.xml.gz"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "berkshire_class_b_terms.csv",
+      "row": 23,
+      "key": "BRK-B",
+      "accessions": {
+        "0001564590-21-009611": [
+          "raw/edgar_phase1/filings_read/CIK0001067983_0001564590-21-009611_brka-10k_20201231_htm.xml.gz"
+        ],
+        "0001193125-26-452412": [
+          "raw/edgar_phase1/filings_read/CIK0001067983_0001193125-26-452412_brka-20260930.htm",
+          "raw/edgar_phase1/filings_read/CIK0001067983_0001193125-26-452412_brka-20260930_htm.xml.gz"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "berkshire_class_b_terms.csv",
+      "row": 30,
+      "key": "BRK-B",
+      "accessions": {
+        "0000950170-22-022287": [
+          "raw/edgar_phase1/filings_read/CIK0001067983_0000950170-22-022287_brka-20220930_htm.xml.gz"
+        ],
+        "0001193125-26-452412": [
+          "raw/edgar_phase1/filings_read/CIK0001067983_0001193125-26-452412_brka-20260930.htm",
+          "raw/edgar_phase1/filings_read/CIK0001067983_0001193125-26-452412_brka-20260930_htm.xml.gz"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "berkshire_class_b_terms.csv",
+      "row": 38,
+      "key": "BRK-B",
+      "accessions": {
+        "0000950170-24-120241": [
+          "raw/edgar_phase1/filings_read/CIK0001067983_0000950170-24-120241_brka-20240930_htm.xml.gz"
+        ],
+        "0001193125-26-452412": [
+          "raw/edgar_phase1/filings_read/CIK0001067983_0001193125-26-452412_brka-20260930.htm",
+          "raw/edgar_phase1/filings_read/CIK0001067983_0001193125-26-452412_brka-20260930_htm.xml.gz"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "big_steps_read.csv",
+      "row": 7,
+      "key": "GE",
+      "accessions": {
+        "0001193125-23-001157": [
+          "raw/edgar_phase1/filings_read/CIK0000040545_0001193125-23-001157_d431727d8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says",
+          "piece": "Each holder of record of GE common stock received one share of GE HealthCare common stock for every three shares of GE common stock held on December 16, 2022, the record date for the distribution",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000040545_0001193125-23-001157_d431727d8k.htm",
+          "context": "e \u201cSpin-Off\u201d) of GE HealthCare Technologies Inc. (\u201cGE HealthCare\u201d) from the Company. The Spin-Off of GE HealthCare from GE was achieved through the Company\u2019s pro-rata distribution of approximately 80.1% of the outstanding shares of GE HealthCare common stock to holders of record of GE common stock. Each holder of record of GE common stock received one share of GE HealthCare common stock for every three shares of GE common stock held on December 16, 2022, the record date for the distribution. In lieu of fractional shares of GE HealthCare, shareholders of GE will receive cash. On January 4, 2023, GE HealthCare\u2019s common stock began trading on The Nasdaq Stock Market LLC under the ticker symbol \u201cGEHC.\u201d Item 1.01 Entry into a Material Definitive Agreement In connection with the Spin-Off, t"
+        }
+      ]
+    },
+    {
+      "table": "big_steps_read.csv",
+      "row": 11,
+      "key": "DHR",
+      "accessions": {
+        "0000313616-23-000252": [
+          "raw/edgar_phase1/filings_read/CIK0000313616_0000313616-23-000252_dhr-20230929.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says",
+          "piece": "On September 30, 2023, Danaher issued a press release announcing the completion of the Separation and Distribution and the start of Veralto's operations as a separate public company",
+          "found": "after quotes, dashes and case",
+          "in": "raw/edgar_phase1/filings_read/CIK0000313616_0000313616-23-000252_dhr-20230929.htm",
+          "context": "NSATORY ARRANGEMENTS OF CERTAIN OFFICERS In connection with the Separation and Distribution, Jennifer L. Honeycutt (Executive Vice President) submitted her resignation from her position as an executive officer at Danaher (but not at Veralto), effective as of the Distribution. ITEM 8.01 OTHER EVENTS On September 30, 2023, Danaher issued a press release announcing the completion of the Separation and Distribution and the start of Veralto\u2019s operations as a separate public company. A copy of the press release is attached hereto as Exhibit 99.2 and incorporated herein by reference. ITEM 9.01 FINANCIAL STATEMENTS AND EXHIBITS (d) Exhibits: Exhibit No. Description 2.1 Separation and Distribution Agreement, dated as of September 29, 2023, by and between Veralto Corporation and D"
+        }
+      ]
+    },
+    {
+      "table": "big_steps_read.csv",
+      "row": 19,
+      "key": "BDX",
+      "accessions": {
+        "0001193125-26-042827": [
+          "raw/edgar_phase1/filings_read/CIK0000010795_0001193125-26-042827_d104936d8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says",
+          "piece": "was converted into the right to receive 0.135343148384084 shares of common stock, $0.01 par value per share, of Waters",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000010795_0001193125-26-042827_d104936d8k.htm",
+          "context": " surviving entity (the \u201cMerger\u201d and, together with the Separation and the Distribution, the \u201cTransactions\u201d), and each share of SpinCo Common Stock (except for any such shares held as treasury stock, or held by the Company, SpinCo or any subsidiary of the Company, if any, which shares were canceled) was converted into the right to receive 0.135343148384084 shares of common stock, $0.01 par value per share, of Waters (\u201cWaters Common Stock\u201d). In addition, pursuant to the terms of the Separation Agreement, prior to the Distribution and the Merger, SpinCo made a cash payment to the Company of $4 billion. Upon completion of the Distribution and the Merger, Waters issued 38,541,851 shares of Waters Common Stock to t"
+        }
+      ]
+    },
+    {
+      "table": "bkh_nwe_numbers.csv",
+      "row": 1,
+      "key": "BKH",
+      "accessions": {
+        "0001130464-15-000083": [
+          "raw/edgar_phase1/annual_reports/CIK0001130464_0001130464-15-000083.head.htm"
+        ],
+        "0001193125-26-046028": [
+          "raw/edgar_phase1/annual_reports/CIK0001130464_0001193125-26-046028.head.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "carried_on.csv",
+      "row": 1,
+      "key": "XOM",
+      "accessions": {
+        "0001193125-26-291990": [
+          "raw/edgar_phase1/filings_read/CIK0002115436_0001193125-26-291990_d71068d8k12b.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "what_the_new_companys_filing_shows",
+          "piece": "ExxonMobil Holdings Corporation is also deemed to be the successor registrant of ExxonMobil Common Stock pursuant to Rule 12g-3(a)",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0002115436_0001193125-26-291990_d71068d8k12b.htm",
+          "context": "tion By-Laws, copies of which are filed as Exhibits 3(i) and 3(ii), respectively, hereto. 2 Upon completion of the Redomiciliation Merger, ExxonMobil Holdings Corporation Common Stock was deemed to be registered under Section 12 of the Exchange Act, pursuant to Rule 12g-3(a) promulgated thereunder. ExxonMobil Holdings Corporation is also deemed to be the successor registrant of ExxonMobil Common Stock pursuant to Rule 12g-3(a) under the Exchange Act. The directors and executive officers of ExxonMobil Holdings Corporation, effective upon approval of the Redomiciliation Merger by the ExxonMobil shareholders, are the same individuals who were directors and executive officers, respectively, of ExxonMobil as of immediately pr"
+        },
+        {
+          "column": "what_the_new_companys_filing_shows",
+          "piece": "was automatically exchanged for one share of common stock",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0002115436_0001193125-26-291990_d71068d8k12b.htm",
+          "context": "nt Report on Form 8-K is incorporated by reference into this Item 2.01. At the Effective Time, each share of common stock, without par value, of ExxonMobil (\u201c ExxonMobil Common Stock \u201d) issued and outstanding immediately prior to the Effective Time (other than treasury shares, which were cancelled) was automatically exchanged for one share of common stock, par value $0.001 per share, of ExxonMobil Holdings Corporation (\u201c ExxonMobil Holdings Corporation Common Stock \u201d), and, as a result, the former shareholders of ExxonMobil automatically became shareholders of ExxonMobil Holdings Corporation, holding the same number and percentage of shares of Exxon"
+        }
+      ]
+    },
+    {
+      "table": "carried_on.csv",
+      "row": 4,
+      "key": "STE",
+      "accessions": {
+        "0001193125-19-089164": [
+          "raw/edgar_phase1/filings_read/CIK0001757898_0001193125-19-089164_d725181d8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "what_the_new_companys_filing_shows",
+          "piece": "Pursuant to Rule 12g-3(a)",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001757898_0001193125-19-089164_d725181d8k.htm",
+          "context": "RIS Ireland that forms part of that Registration Statement contains additional information about the Redomiciliation and Scheme, including a description of the treatment of STERIS UK equity awards and information concerning the interests of directors, executive officers and affiliates of STERIS UK. Pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934 (the \u201cExchange Act\u201d), STERIS Ireland is the successor issuer to STERIS UK, the STERIS Ireland Shares are deemed to be registered under Section 12(b) of the Exchange Act, and STERIS Ireland is subject to the information requirements of the Exchange Act and t"
+        },
+        {
+          "column": "what_the_new_companys_filing_shows",
+          "piece": "STERIS Ireland is the successor issuer to STERIS UK",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001757898_0001193125-19-089164_d725181d8k.htm",
+          "context": " about the Redomiciliation and Scheme, including a description of the treatment of STERIS UK equity awards and information concerning the interests of directors, executive officers and affiliates of STERIS UK. Pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934 (the \u201cExchange Act\u201d), STERIS Ireland is the successor issuer to STERIS UK, the STERIS Ireland Shares are deemed to be registered under Section 12(b) of the Exchange Act, and STERIS Ireland is subject to the information requirements of the Exchange Act and the rules and regulations promulgated thereunder. The STERIS Ireland Shares have been approved for listing on the New"
+        },
+        {
+          "column": "what_the_new_companys_filing_shows",
+          "piece": "the shareholders of Scheme Shares received one ordinary share",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001757898_0001193125-19-089164_d725181d8k.htm",
+          "context": "er of Scheme Shares so cancelled was issued to STERIS Ireland. The cancellation of the Scheme Shares and the subsequent issue of the New STERIS UK Shares to STERIS Ireland resulted in STERIS Ireland becoming the owner of the entire issued ordinary share capital of STERIS UK. Pursuant to the Scheme, the shareholders of Scheme Shares received one ordinary share, par value $75 per share, of STERIS Ireland (the \u201cSTERIS Ireland Shares\u201d) for each Scheme Share they held. Following the redemption of STERIS UK\u2019s redeemable preference shares on March 28, 2019, STERIS UK became a wholly owned subsidiary of STERIS Ireland. The issuance of the STERIS Ireland Shares "
+        },
+        {
+          "column": "what_the_new_companys_filing_shows",
+          "piece": "of STERIS Ireland",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001757898_0001193125-19-089164_d725181d8k.htm",
+          "context": "cheme Shares and the subsequent issue of the New STERIS UK Shares to STERIS Ireland resulted in STERIS Ireland becoming the owner of the entire issued ordinary share capital of STERIS UK. Pursuant to the Scheme, the shareholders of Scheme Shares received one ordinary share, par value $75 per share, of STERIS Ireland (the \u201cSTERIS Ireland Shares\u201d) for each Scheme Share they held. Following the redemption of STERIS UK\u2019s redeemable preference shares on March 28, 2019, STERIS UK became a wholly owned subsidiary of STERIS Ireland. The issuance of the STERIS Ireland Shares pursuant to the Scheme was registered under "
+        },
+        {
+          "column": "what_the_new_companys_filing_shows",
+          "piece": "for each Scheme Share they held",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001757898_0001193125-19-089164_d725181d8k.htm",
+          "context": " STERIS UK Shares to STERIS Ireland resulted in STERIS Ireland becoming the owner of the entire issued ordinary share capital of STERIS UK. Pursuant to the Scheme, the shareholders of Scheme Shares received one ordinary share, par value $75 per share, of STERIS Ireland (the \u201cSTERIS Ireland Shares\u201d) for each Scheme Share they held. Following the redemption of STERIS UK\u2019s redeemable preference shares on March 28, 2019, STERIS UK became a wholly owned subsidiary of STERIS Ireland. The issuance of the STERIS Ireland Shares pursuant to the Scheme was registered under the Securities Act of 1933 (the \u201cSecurities Act\u201d), pursuant to"
+        }
+      ]
+    },
+    {
+      "table": "carried_on.csv",
+      "row": 7,
+      "key": "BG",
+      "accessions": {
+        "0001104659-23-113123": [
+          "raw/edgar_phase1/filings_read/CIK0001996862_0001104659-23-113123_tm2329005d3_8k12g3.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "what_the_new_companys_filing_shows",
+          "piece": "Pursuant to Rule 12g-3(a) under the Exchange Act, Bunge Global is the successor issuer to Bunge Bermuda",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001996862_0001104659-23-113123_tm2329005d3_8k12g3.htm",
+          "context": "on under the Exchange Act of BLTD Shares and suspend all its reporting obligations under Sections 12(g) and 15(d) of the Exchange Act 10 days after the date such Form 25 is filed. The Bunge Global Shares were exempt from registration under Section 3(a)(10) of the Securities Act of 1933, as amended. Pursuant to Rule 12g-3(a) under the Exchange Act, Bunge Global is the successor issuer to Bunge Bermuda, the Registered Shares are deemed to be registered under Section 12(b) of the Exchange Act, and Bunge Global is subject to the periodic and current reporting requirements of the Exchange Act and the rules and regulations promulgated thereunder. The Bunge Global Shares began trading on NYSE under th"
+        },
+        {
+          "column": "what_the_new_companys_filing_shows",
+          "piece": "Bunge Global issued one Common Share, in exchange for, on a one-for-one basis, each issued and outstanding Bunge Bermuda common share",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001996862_0001104659-23-113123_tm2329005d3_8k12g3.htm",
+          "context": "e certain share, share capital and par value numbers that were intentionally left blank in the applicable annex to the Redomestication Proxy Statement. Capital Structure The Common Shares are the only outstanding shares of Bunge Global. Issued Share Capital : In connection with the Redomestication, Bunge Global issued one Common Share, in exchange for, on a one-for-one basis, each issued and outstanding Bunge Bermuda common share. Bunge Global also issued 16,141,494 treasury shares to Bunge Bermuda for future use, to satisfy Bunge Global\u2019s obligations to deliver Common Shares in connection with awards granted under equity incentive plans and for such other purposes as Bunge Global\u2019s board of directors may determine. Bunge G"
+        }
+      ]
+    },
+    {
+      "table": "carried_on.csv",
+      "row": 14,
+      "key": "DINO",
+      "accessions": {
+        "0001193125-22-074381": [
+          "raw/edgar_phase1/filings_read/CIK0001915657_0001193125-22-074381_d326950d8k12b.htm"
+        ],
+        "0001915657-23-000015": [
+          "raw/edgar_phase1/filings_read/CIK0001915657_0001915657-23-000015_dino-20221231.htm"
+        ],
+        "0001915657-22-000011": [
+          "raw/edgar_phase1/filings_read/CIK0001915657_0001915657-22-000011_dino-20220331.htm"
+        ],
+        "0001915657-22-000040": [
+          "raw/edgar_phase1/filings_read/CIK0001915657_0001915657-22-000040_dino-20220630.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "what_the_new_companys_filing_shows",
+          "piece": "acquirer' and 'predecessor",
+          "found": "not found"
+        },
+        {
+          "column": "what_the_new_companys_filing_shows",
+          "piece": "acquisition method' and of being 'successor issuer",
+          "found": "not found"
+        },
+        {
+          "column": "what_the_new_companys_filing_shows",
+          "piece": "The Sinclair Transactions were accounted for as a business combination using the acquisition method of accounting",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001915657_0001915657-23-000015_dino-20221231.htm",
+          "context": "to the HollyFrontier business created a combined company with increased scale and ability to diversify and is expected to drive growth through the expanded refining and renewables business. In addition, the HFC Transactions added an integrated branded wholesale distribution network to our business. The Sinclair Transactions were accounted for as a business combination using the acquisition method of accounting, with the assets acquired and liabilities assumed at their respective acquisition date fair values at the effective date, with the excess consideration recorded as goodwill. The following tables present the purchase consideration and preliminary purchase price allocation of the assets acquired and "
+        },
+        {
+          "column": "what_the_new_companys_filing_shows",
+          "piece": "HF Sinclair hereby reports this succession in accordance with Rule 12g-3(f)",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001915657_0001193125-22-074381_d326950d8k12b.htm",
+          "context": ", HF Sinclair is the successor issuer to HollyFrontier. The shares of HF Sinclair Common Stock are deemed to be registered under Section 12(b) of the Exchange Act, and HF Sinclair is subject to the informational requirements of the Exchange Act, and the rules and regulations promulgated thereunder. HF Sinclair hereby reports this succession in accordance with Rule 12g-3(f) under the Exchange Act. Description of Equity Securities The description of HF Sinclair\u2019s common stock provided in Exhibit 4.1, which is incorporated by reference herein, supersedes any prior description of HF Sinclair\u2019s equity securities in any registration statement or report filed with the Commi"
+        },
+        {
+          "column": "what_the_new_companys_filing_shows",
+          "piece": "acquisition of Sinclair Transportation Company",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001915657_0001193125-22-074381_d326950d8k12b.htm",
+          "context": "on cash payment to HF Sinclair related to estimated working capital adjustments pursuant to the Agreement, which reduced the aggregate transaction value to $2,060 million. In addition, immediately prior to the Closing of the HFC Transactions on March 14, 2022, HEP completed its previously announced acquisition of Sinclair Transportation Company pursuant to the Contribution Agreement. The summary description of the terms of the Agreement set forth in HollyFrontier\u2019s Form 8-K filed on August 3, 2021 (the \u201cSigning 8-K\u201d) is incorporated by reference herein. The Sinclair Transactions were subject to the expiration or early termination of the a"
+        },
+        {
+          "column": "what_the_new_companys_filing_shows",
+          "piece": "Financial Statements of Business Acquired",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001915657_0001193125-22-074381_d326950d8k12b.htm",
+          "context": "nditions, circumstances, occurrences or developments subsequent to the date of this communication or otherwise, except as required by law. Readers are advised, however, to consult any further disclosures HF Sinclair makes in its filings with the SEC. Item 9.01 Financial Statements and Exhibits. (a) Financial Statements of Business Acquired . The financial statements required by Item 9.01(a) will be filed with the SEC by amendment to this Current Report not later than 71 days after the date on which this Current Report is required to be filed. (b) Pro Forma Financial Information . The financial statements required by Item 9.01(b) will"
+        }
+      ]
+    },
+    {
+      "table": "dividends_at_the_filed_amount.csv",
+      "row": 1,
+      "key": "MAC",
+      "accessions": {
+        "0000912242-20-000007": [
+          "raw/edgar_phase1/filings_read/CIK0000912242_0000912242-20-000007_mac-20200331.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says",
+          "piece": "On March 16, 2020, the Company announced a dividend/distribution of $ 0.50 per share for common stockholders and OP Unit holders of record on April 22, 2020.",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000912242_0000912242-20-000007_mac-20200331.htm",
+          "context": "are classified as permanent equity. Included in permanent equity are outside ownership interests in various consolidated joint ventures. The joint ventures do not have rights that require the Company to redeem the ownership interests in either cash or stock. 14. Stockholders' Equity: Stock Dividend On March 16, 2020, the Company announced a dividend/distribution of $ 0.50 per share for common stockholders and OP Unit holders of record on April 22, 2020. All dividends/distributions will be paid in a combination of cash and shares of the Company's common stock and OP Units, as applicable, on June 3, 2020. The cash component of the dividend will not exceed 20 % in aggregate, or $ 0.10 per share. The Company plans to use the cash savings from the stoc"
+        },
+        {
+          "column": "why",
+          "piece": "where Alpaca lists a dividend at an amount different from the filing, and the filing is cited, the filed amount is used",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "dividends_listed_twice.csv",
+      "row": 3,
+      "key": "AIV",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_listed_twice.csv",
+      "row": 5,
+      "key": "AIV",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_listed_twice.csv",
+      "row": 18,
+      "key": "LIN",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_listed_twice.csv",
+      "row": 33,
+      "key": "SLG",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_listed_twice.csv",
+      "row": 40,
+      "key": "SLG",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 3,
+      "key": "BNY",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 4,
+      "key": "BNY",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 5,
+      "key": "BNY",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 19,
+      "key": "BNY",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 29,
+      "key": "BNY",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 30,
+      "key": "BNY",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 31,
+      "key": "BNY",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 34,
+      "key": "BNY",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 49,
+      "key": "BNY",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 54,
+      "key": "BNY",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 59,
+      "key": "BNY",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 88,
+      "key": "BNY",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 107,
+      "key": "BNY",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 108,
+      "key": "BNY",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 131,
+      "key": "COR",
+      "accessions": {},
+      "pieces": [
+        {
+          "column": "why",
+          "piece": "hold the step to CoreSite's own close",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 138,
+      "key": "COR",
+      "accessions": {},
+      "pieces": [
+        {
+          "column": "why",
+          "piece": "hold the step to CoreSite's own close",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 142,
+      "key": "COR",
+      "accessions": {},
+      "pieces": [
+        {
+          "column": "why",
+          "piece": "hold the step to CoreSite's own close",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 150,
+      "key": "DOC",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 169,
+      "key": "DOC",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "dividends_of_another_company.csv",
+      "row": 185,
+      "key": "CADE",
+      "accessions": {},
+      "pieces": [
+        {
+          "column": "why",
+          "piece": "rule all 17 days the other company's, by SEC's dated lists",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "earlier_numbers.csv",
+      "row": 2,
+      "key": "BLK",
+      "accessions": {
+        "0001193125-15-069955": [
+          "raw/edgar_phase1/annual_reports/CIK0001364742_0001193125-15-069955.head.htm"
+        ],
+        "0000950170-24-019271": [
+          "raw/edgar_phase1/annual_reports/CIK0001364742_0000950170-24-019271.head.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "earlier_numbers.csv",
+      "row": 10,
+      "key": "STE",
+      "accessions": {
+        "0000815065-15-000004": [
+          "raw/edgar_phase1/annual_reports/CIK0000815065_0000815065-15-000004.head.htm"
+        ],
+        "0001624899-16-000005": [
+          "raw/edgar_phase1/annual_reports/CIK0001624899_0001624899-16-000005.head.htm"
+        ],
+        "0001624899-18-000003": [
+          "raw/edgar_phase1/annual_reports/CIK0001624899_0001624899-18-000003.head.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "evidence",
+          "piece": "New STERIS Ltd' to 2015-11-02 and 'STERIS plc",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "earlier_numbers.csv",
+      "row": 13,
+      "key": "AVGO",
+      "accessions": {
+        "0001649338-16-000151": [
+          "raw/edgar_phase1/annual_reports/CIK0001649338_0001649338-16-000151.head.htm"
+        ],
+        "0001649338-17-000158": [
+          "raw/edgar_phase1/annual_reports/CIK0001649338_0001649338-17-000158.head.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "extra_changes_2016_2021.csv",
+      "row": 3,
+      "key": "",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "identity_filed_prices.csv",
+      "row": 9,
+      "key": "ISCA",
+      "accessions": {
+        "0000051548-19-000005": [
+          "raw/edgar_phase1/filings_read/CIK0000051548_0000051548-19-000005_isc201810-k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "what_the_filing_says",
+          "piece": "Fiscal 2018 First Quarter $ 47.45 $ 38.55",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000051548_0000051548-19-000005_isc201810-k.htm",
+          "context": " or high and low bid information, as applicable, for each quarter indicated are as follows: ISCA ISCB.OB(1) High Low High Low Fiscal 2017 First Quarter $ 39.95 $ 34.70 $ 39.11 $ 35.72 Second Quarter 40.31 34.80 41.50 34.25 Third Quarter 38.50 32.25 36.75 33.10 Fourth Quarter 41.60 34.20 41.10 35.32 Fiscal 2018 First Quarter $ 47.45 $ 38.55 $ 46.61 $ 38.61 Second Quarter 45.95 37.17 44.50 38.50 Third Quarter 49.95 41.80 46.50 41.76 Fourth Quarter 45.59 35.12 45.00 35.37 (1) ISCB quotations were obtained from the OTC Bulletin Board and represent prices between dealers and do not include mark-up, mark-down or commission. Such quotations"
+        }
+      ]
+    },
+    {
+      "table": "identity_filed_prices.csv",
+      "row": 18,
+      "key": "ISCA",
+      "accessions": {
+        "0001140361-19-016819": [
+          "raw/edgar_phase1/filings_read/CIK0000051548_0001140361-19-016819_nc10002714x8_defm14a.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "what_the_filing_says",
+          "piece": "the closing price of $43.96 per share of the Company's Class A Common Stock as of May 20, 2019",
+          "found": "after quotes, dashes and case",
+          "in": "raw/edgar_phase1/filings_read/CIK0000051548_0001140361-19-016819_nc10002714x8_defm14a.htm",
+          "context": "the Board, based on the recommendation of the Special Committee, to approve and adopt the Merger Agreement, the Merger and the other transactions contemplated by the Merger Agreement, and is not necessarily indicative of current market conditions. The various analyses summarized below were based on the closing price of $43.96 per share of the Company\u2019s Class A Common Stock as of May 20, 2019 (the last practical date prior to the meeting of the Board), and are not necessarily indicative of current market conditions. Some of these summaries of financial analyses include information presented in tabular format. In order to fully understand the financial analyses used by DBO, the tables mu"
+        }
+      ]
+    },
+    {
+      "table": "identity_same_shares.csv",
+      "row": 3,
+      "key": "RCM",
+      "accessions": {
+        "0001193125-22-177741": [
+          "raw/edgar_phase1/filings_read/CIK0001910851_0001193125-22-177741_d294195d8k12b.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "what_the_filing_shows",
+          "piece": "One share for one: 'each issued and outstanding share of Old R1 RCM Common Stock as of immediately prior to the Holding Company Reorganization was converted into one share of Company Common Stock.' (Its filings are NOT carried on, carried_on.csv: that is the accounting-acquirer test, another question.)",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "new_members.csv",
+      "row": 3,
+      "key": "AGN",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 5,
+      "key": "AIV",
+      "accessions": {
+        "0000922864-15-000011": [
+          "raw/edgar_phase1/annual_reports/CIK0000922864_0000922864-15-000011.head.htm"
+        ],
+        "0001564590-21-012671": [
+          "raw/edgar_phase1/annual_reports/CIK0000922864_0001564590-21-012671.head.htm",
+          "raw/edgar_phase1/filings_read/CIK0000922864_0001564590-21-012671_aiv-10k_20201231.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 12,
+      "key": "APC",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 21,
+      "key": "AVP",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 34,
+      "key": "BXLT",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 35,
+      "key": "CA",
+      "accessions": {
+        "0000356028-15-000076": [
+          "raw/edgar_phase1/annual_reports/CIK0000356028_0000356028-15-000076.head.htm"
+        ],
+        "0000356028-18-000064": [
+          "raw/edgar_phase1/annual_reports/CIK0000356028_0000356028-18-000064.head.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 45,
+      "key": "CHFC",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 50,
+      "key": "CLGX",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 51,
+      "key": "CLI",
+      "accessions": {
+        "0001562762-20-000075": [
+          "raw/edgar_phase1/annual_reports/CIK0000924901_0001562762-20-000075.head.htm",
+          "raw/edgar_phase1/annual_reports/CIK0001067063_0001562762-20-000075.head.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "evidence",
+          "piece": "Mack-Cali Realty Corporation Common Stock",
+          "found": "exact",
+          "in": "raw/edgar_phase1/annual_reports/CIK0000924901_0001562762-20-000075.head.htm",
+          "context": " , Jersey City , New Jersey 07311 (Address of principal executive offices) (Zip code) ( 732 ) 590-1010 (Registrant\u2019s telephone number, including area code) Securities registered pursuant to Section 12(b) of the Act: (Title of Each Class) Trading Symbol(s) (Name of Each Exchange on Which Registered) Mack-Cali Realty Corporation Common Stock, $0.01 par value CLI New York Stock Exchange Mack-Cali Realty, L.P. None N/A None Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Mack-Cali Realty Corporation YES"
+        },
+        {
+          "column": "evidence",
+          "piece": "CLI New York Stock Exchange",
+          "found": "exact",
+          "in": "raw/edgar_phase1/annual_reports/CIK0000924901_0001562762-20-000075.head.htm",
+          "context": "cutive offices) (Zip code) ( 732 ) 590-1010 (Registrant\u2019s telephone number, including area code) Securities registered pursuant to Section 12(b) of the Act: (Title of Each Class) Trading Symbol(s) (Name of Each Exchange on Which Registered) Mack-Cali Realty Corporation Common Stock, $0.01 par value CLI New York Stock Exchange Mack-Cali Realty, L.P. None N/A None Securities registered pursuant to Section 12(g) of the Act: None Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Mack-Cali Realty Corporation YES \uf078 NO \uf06f Mack-Cali Realty, L.P. YES \uf078 NO \uf06f Ind"
+        }
+      ]
+    },
+    {
+      "table": "new_members.csv",
+      "row": 65,
+      "key": "CXO",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 81,
+      "key": "DNR",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 109,
+      "key": "GDOT",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 112,
+      "key": "GGP",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 118,
+      "key": "GWR",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 138,
+      "key": "KN",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 163,
+      "key": "NBL",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 188,
+      "key": "PTEN",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 203,
+      "key": "SCG",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 205,
+      "key": "SE",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 206,
+      "key": "SFG",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 210,
+      "key": "SLH",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 227,
+      "key": "TFCFA",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 232,
+      "key": "TUP",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 233,
+      "key": "TW",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 242,
+      "key": "VAR",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 250,
+      "key": "WDR",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "new_members.csv",
+      "row": 254,
+      "key": "WNR",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "no_return_months.csv",
+      "row": 2,
+      "key": "ARNC",
+      "accessions": {
+        "0001104659-20-043824": [
+          "raw/edgar_phase1/filings_read/CIK0000004281_0001104659-20-043824_tm2015094d1_8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "reason",
+          "piece": "no return, the same as AA in November 2016",
+          "found": "not found"
+        },
+        {
+          "column": "reason",
+          "piece": "received one share of Arconic Corporation common stock for every four shares of the Company's common stock held as of the Record Date",
+          "found": "after quotes, dashes and case",
+          "in": "raw/edgar_phase1/filings_read/CIK0000004281_0001104659-20-043824_tm2015094d1_8k.htm",
+          "context": "ibution (the \u201cDistribution\u201d) of all of the outstanding shares of Arconic Corporation common stock to the Company\u2019s stockholders who held shares of the Company\u2019s common stock as of the close of business on March 19, 2020 (the \u201cRecord Date\u201d). The Company\u2019s stockholders of record as of the Record Date received one share of Arconic Corporation common stock for every four shares of the Company\u2019s common stock held as of the Record Date. The Company did not issue fractional shares of Arconic Corporation common stock in the Distribution. Instead, each stockholder otherwise entitled to receive a fractional share of Arconic Corporation common stock will receive cash in lieu of fractional shares. 2 Item 5.02. Departure of Directors or"
+        }
+      ]
+    },
+    {
+      "table": "predecessors.csv",
+      "row": 10,
+      "key": "DD",
+      "accessions": {
+        "0000030554-15-000004": [
+          "raw/edgar_phase1/annual_reports/CIK0000030554_0000030554-15-000004.head.htm"
+        ],
+        "0000030554-17-000004": [
+          "raw/edgar_phase1/annual_reports/CIK0000030554_0000030554-17-000004.head.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "predecessors.csv",
+      "row": 11,
+      "key": "PRG",
+      "accessions": {
+        "0000706688-15-000089": [
+          "raw/edgar_phase1/annual_reports/CIK0000706688_0000706688-15-000089.head.htm"
+        ],
+        "0000706688-20-000012": [
+          "raw/edgar_phase1/annual_reports/CIK0000706688_0000706688-20-000012.head.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "price_pieces.csv",
+      "row": 16,
+      "key": "APTV",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "price_pieces.csv",
+      "row": 25,
+      "key": "XL",
+      "accessions": {
+        "0000875159-16-000163": [
+          "raw/edgar_phase1/filings_read/CIK0000875159_0000875159-16-000163_form8-k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "evidence",
+          "piece": "issued XL-Bermuda common shares to former holders of XL-Ireland ordinary shares",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000875159_0000875159-16-000163_form8-k.htm",
+          "context": "mestication, all of the existing XL-Ireland ordinary shares were cancelled, the reserves created on cancellation of the XL-Ireland ordinary shares were used to issue XL-Ireland ordinary shares to XL-Bermuda and, in return for such issuance of new XL-Ireland ordinary shares to XL-Bermuda, XL-Bermuda issued XL-Bermuda common shares to former holders of XL-Ireland ordinary shares (other than XL-Bermuda) on a one-for-one basis. This resulted in the issuance of approximately 274.8 million XL-Bermuda common shares. The terms and conditions of the issuance of the securities in connection with the Redomestication were sanctioned by the High Court of Ireland pursuant to orders is"
+        },
+        {
+          "column": "evidence",
+          "piece": "on a one-for-one basis",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000875159_0000875159-16-000163_form8-k.htm",
+          "context": "ellation of the XL-Ireland ordinary shares were used to issue XL-Ireland ordinary shares to XL-Bermuda and, in return for such issuance of new XL-Ireland ordinary shares to XL-Bermuda, XL-Bermuda issued XL-Bermuda common shares to former holders of XL-Ireland ordinary shares (other than XL-Bermuda) on a one-for-one basis. This resulted in the issuance of approximately 274.8 million XL-Bermuda common shares. The terms and conditions of the issuance of the securities in connection with the Redomestication were sanctioned by the High Court of Ireland pursuant to orders issued on July 20, 2016 and July 22, 2016 after a"
+        },
+        {
+          "column": "evidence",
+          "piece": "will begin trading on the NYSE under the symbol XL, the same symbol under which the XL-Ireland ordinary shares previously traded, at the opening of the NYSE on July 25, 2016",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "price_pieces.csv",
+      "row": 27,
+      "key": "DHC",
+      "accessions": {
+        "0001104659-16-128207": [
+          "raw/edgar_phase1/filings_read/CIK0001075415_0001104659-16-128207_a16-13502_18k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "evidence",
+          "piece": "are expected to begin trading on the NASDAQ at the commencement of trading on July 1, 2016",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001075415_0001104659-16-128207_a16-13502_18k.htm",
+          "context": "5.625% Notes, and its 6.25% Senior Notes due 2046, or the 6.25% Notes and, together with the 5.625% Notes, the Notes, from the NYSE effective at the close of trading on June 30, 2016. The Common Shares and the Notes have been authorized for listing on The NASDAQ Stock Market LLC, or the NASDAQ, and are expected to begin trading on the NASDAQ at the commencement of trading on July 1, 2016. The Common Shares will continue to trade under the symbol \u201cSNH\u201d, the 5.625% Notes will trade under the symbol \u201cSNHNI\u201d (NYSE: SNHN) and the 6.25% Notes will trade under the symbol \u201cSNHNL\u201d (NYSE: SNHO). The Company\u2019s Board of Trustees approved the delisting of the Common Shares and the Notes from th"
+        },
+        {
+          "column": "evidence",
+          "piece": "will continue to trade under the symbol SNH",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "price_pieces.csv",
+      "row": 34,
+      "key": "UAA",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "price_pieces.csv",
+      "row": 45,
+      "key": "AZPN",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "price_requests_earlier.csv",
+      "row": 19,
+      "key": "Q",
+      "accessions": {},
+      "pieces": [
+        {
+          "column": "evidence",
+          "piece": "Quintiles IMS Holdings Inc. (NYSE: Q)",
+          "found": "elsewhere (exact)",
+          "in": "raw/spglobal_press/releases/2017-08-24-Charter-Communications-Set-to-Join-S-P-100-Quintiles-IMS-Holdings-and-SBA-Communications-to-Join-S-P-500.html",
+          "context": "dia Contacts Social Media Directory Press Kit Press Releases Charter Communications Set to Join S&P 100; Quintiles IMS Holdings and SBA Communications to Join S&P 500 NEW YORK , Aug. 24, 2017 / PRNewswire / -- S&P Dow Jones Indices will make the following changes to the S&P 100 and S&P 500 indices: Quintiles IMS Holdings Inc. (NYSE: Q) will replace Whole Foods Market Inc. (NASD: WFM) in the S&P 500 effective prior to the open on Tuesday, August 29 . S&P 100 & 500 constituent Amazon.com Inc. (NASD: AMZN) is acquiring Whole Foods Market in a deal expected to be completed on Monday, August 28 . S&P 500 constituent Charter Communicat"
+        },
+        {
+          "column": "evidence",
+          "piece": "QuintilesIMS changed its name to IQVIA and ticker symbol",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "price_requests_earlier.csv",
+      "row": 20,
+      "key": "VAL",
+      "accessions": {},
+      "pieces": [
+        {
+          "column": "evidence",
+          "piece": "Ensco plc' to 2019-03-29, 'Ensco Rowan plc",
+          "found": "not found"
+        },
+        {
+          "column": "evidence",
+          "piece": "Ensco plc (NYSE: ESV)",
+          "found": "elsewhere (exact)",
+          "in": "raw/spglobal_press/releases/2016-03-24-Hologic-Centene-Set-to-Join-the-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600.html",
+          "context": "c of California Inc. (NYSE: BANC) will replace Abiomed in the S&P SmallCap 600 after the close of trading on Tuesday, March 29 . S&P 500 constituent Exelon Corp. (NYSE: EXC) acquired Pepco Holdings in a deal that was completed today. S&P MidCap 400 constituent Centene Corp. (NYSE: CNC) will replace Ensco plc (NYSE: ESV) in the S&P 500, Ensco will replace Centene in the S&P MidCap 400, and First Industrial Realty Trust Inc. (NYSE: FR) will replace Health Net Inc. (NYSE: HNT) in the S&P MidCap 400 after the close of trading on Tuesday, March 29 . Centene acquired Health Net in a deal that was completed today. Servis"
+        }
+      ]
+    },
+    {
+      "table": "price_requests_earlier.csv",
+      "row": 22,
+      "key": "TCF",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "series_rulings.csv",
+      "row": 9,
+      "key": "HR@2022-07-21",
+      "accessions": {
+        "0000876661-22-000574": []
+      },
+      "pieces": [
+        {
+          "column": "evidence",
+          "piece": "HRTI, LLC', former name 'HEALTHCARE REALTY TRUST INC",
+          "found": "not found"
+        },
+        {
+          "column": "evidence",
+          "piece": "Healthcare Realty Trust Inc",
+          "found": "elsewhere (exact)",
+          "in": "raw/spglobal_press/releases/2016-03-03-UDR-Set-to-Join-the-S-P-500-Healthcare-Realty-Trust-to-Join-S-P-MidCap-400-Proto-Labs-to-Join-S-P-SmallCap-600.html",
+          "context": "R Set to Join the S&P 500; Healthcare Realty Trust to Join S&P MidCap 400; Proto Labs to Join S&P SmallCap 600 NEW YORK , March 3, 2016 / PRNewswire / -- S&P MidCap 400 constituent UDR Inc. (NYSE: UDR) will replace Keurig Green Mountain Inc. (NASD: GMCR) in the S&P 500, S&P SmallCap 600 constituent Healthcare Realty Trust Inc. (NYSE: HR) will replace UDR in the S&P MidCap 400, and Proto Labs Inc. (NYSE: PRLB) will replace Healthcare Realty Trust in the S&P SmallCap 600 after the close of trading on Friday, March 4 . JAB Holding Company acquired Keurig Green Mountain in a deal that was completed today. UDR, a real estate"
+        },
+        {
+          "column": "evidence",
+          "piece": "HEALTHCARE TRUST OF AMERICA, INC.",
+          "found": "not found"
+        },
+        {
+          "column": "evidence",
+          "piece": "Healthcare Trust of America acquired Healthcare Realty Trust",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "series_rulings.csv",
+      "row": 12,
+      "key": "SW",
+      "accessions": {
+        "0000950142-24-001867": [
+          "raw/edgar_phase1/filings_read/CIK0001732845_0000950142-24-001867_eh240504483_8k.htm"
+        ],
+        "0001104659-24-078355": [
+          "raw/edgar_phase1/filings_read/CIK0002005951_0001104659-24-078355_tm2418700d1_8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "reason",
+          "piece": "CR and SW: cut, as the rule says.",
+          "found": "not found"
+        },
+        {
+          "column": "evidence",
+          "piece": "On July 5, 2024, WestRock notified the New York Stock Exchange (\"NYSE\") that the Merger had been consummated and requested that the NYSE suspend trading of WestRock Common Stock on the NYSE prior to the opening of trading on July 8, 2024.",
+          "found": "after quotes, dashes and case",
+          "in": "raw/edgar_phase1/filings_read/CIK0001732845_0000950142-24-001867_eh240504483_8k.htm",
+          "context": "as it relates to the creation of a direct financial obligation of WestRock. Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. The information set forth in Item 2.01 of this Current Report is incorporated by reference into this Item 3.01. On July 5, 2024, WestRock notified the New York Stock Exchange (\u201cNYSE\u201d) that the Merger had been consummated and requested that the NYSE suspend trading of WestRock Common Stock on the NYSE prior to the opening of trading on July 8, 2024. WestRock also requested that the NYSE file with the SEC a notification of removal from listing and registration on Form 25 to effect the delisting of all shares of WestRock Common Stock from the NYSE, as well as the deregistration of such WestRock Common Stock under Section 12(b) of the Securities "
+        },
+        {
+          "column": "evidence",
+          "piece": "was cancelled and automatically converted into the right to receive, without interest, $5.00 in cash",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001732845_0000950142-24-001867_eh240504483_8k.htm",
+          "context": "k Common Stock\u201d), issued and outstanding immediately prior to the Merger Effective Time (other than shares held by a holder of record who did not vote in favor of the approval and adoption of the Transaction Agreement (or consent thereto in writing) and properly demanded appraisal of such shares) , was cancelled and automatically converted into the right to receive , without interest, $5.00 in cash (the \u201cCash Consideration\u201d) and one validly issued, fully paid and non-assessable ordinary share of Smurfit WestRock (a \u201cSmurfit WestRock Share,\u201d each such Smurfit WestRock Share, the \u201cShare Consideration\u201d and, together with the Cash Consideration, the \u201cMerger Consideration\u201d), and all shares of the "
+        },
+        {
+          "column": "evidence",
+          "piece": "and one validly issued, fully paid and non-assessable ordinary share of Smurfit WestRock",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001732845_0000950142-24-001867_eh240504483_8k.htm",
+          "context": "cord who did not vote in favor of the approval and adoption of the Transaction Agreement (or consent thereto in writing) and properly demanded appraisal of such shares) , was cancelled and automatically converted into the right to receive , without interest, $5.00 in cash (the \u201cCash Consideration\u201d) and one validly issued, fully paid and non-assessable ordinary share of Smurfit WestRock (a \u201cSmurfit WestRock Share,\u201d each such Smurfit WestRock Share, the \u201cShare Consideration\u201d and, together with the Cash Consideration, the \u201cMerger Consideration\u201d), and all shares of the WestRock Common Stock owned by WestRock, any subsidiary of WestRock, Smurfit Kappa, Merger Sub or any of their respe"
+        },
+        {
+          "column": "evidence",
+          "piece": "Ordinary shares, par value $0.001 per share / SW / New York Stock Exchange",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "settled_names.csv",
+      "row": 12,
+      "key": "CZR@2020-07-24",
+      "accessions": {
+        "0000858339-18-000052": [
+          "raw/edgar_phase1/annual_reports/CIK0000858339_0000858339-18-000052.head.htm"
+        ],
+        "0000858339-19-000015": [
+          "raw/edgar_phase1/annual_reports/CIK0000858339_0000858339-19-000015.head.htm"
+        ],
+        "0000858339-20-000023": [
+          "raw/edgar_phase1/annual_reports/CIK0000858339_0000858339-20-000023.head.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "settled_names.csv",
+      "row": 16,
+      "key": "FTR",
+      "accessions": {
+        "0000020520-15-000011": [
+          "raw/edgar_phase1/annual_reports/CIK0000020520_0000020520-15-000011.head.htm"
+        ],
+        "0000020520-18-000007": [
+          "raw/edgar_phase1/annual_reports/CIK0000020520_0000020520-18-000007.head.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "settled_names.csv",
+      "row": 20,
+      "key": "TFCF",
+      "accessions": {},
+      "pieces": [
+        {
+          "column": "candidate_found_by",
+          "piece": "Twenty-First Century Fox",
+          "found": "elsewhere (exact)",
+          "in": "raw/spglobal_press/releases/2019-01-29-Caesars-Entertainment-Set-to-Join-S-P-MidCap-400-Conns-and-Dril-Quip-to-Join-S-P-SmallCap-600-New-Fox-Continues-in-S-P-5.html",
+          "context": "Cap 600. S&P MidCap 400 constituent MKS Instruments Inc. (NASD: MKSI) is acquiring Electro Scientific Industries in a deal expected to close on February 1 pending final approvals. On a date to be announced, S&P 100 & 500 constituent Walt Disney Co (NYSE: DIS) is to acquire S&P 100 & 500 constituent Twenty-First Century Fox Inc. (NASD: FOXA, FOX) one day after Twenty-First Century Fox completes a spin-off of a portfolio of its news, sports and broadcast businesses (\"new\" Fox). For index purposes, post the spin-off and merger transactions, \"new\" Fox, to be called Fox Corp., will be considered the surviving entity of Tw"
+        },
+        {
+          "column": "evidence",
+          "piece": "under the symbols \"FOXA\" and \"FOX",
+          "found": "not found"
+        },
+        {
+          "column": "evidence",
+          "piece": "Twenty-First Century Fox",
+          "found": "elsewhere (exact)",
+          "in": "raw/spglobal_press/releases/2019-01-29-Caesars-Entertainment-Set-to-Join-S-P-MidCap-400-Conns-and-Dril-Quip-to-Join-S-P-SmallCap-600-New-Fox-Continues-in-S-P-5.html",
+          "context": "Cap 600. S&P MidCap 400 constituent MKS Instruments Inc. (NASD: MKSI) is acquiring Electro Scientific Industries in a deal expected to close on February 1 pending final approvals. On a date to be announced, S&P 100 & 500 constituent Walt Disney Co (NYSE: DIS) is to acquire S&P 100 & 500 constituent Twenty-First Century Fox Inc. (NASD: FOXA, FOX) one day after Twenty-First Century Fox completes a spin-off of a portfolio of its news, sports and broadcast businesses (\"new\" Fox). For index purposes, post the spin-off and merger transactions, \"new\" Fox, to be called Fox Corp., will be considered the surviving entity of Tw"
+        }
+      ]
+    },
+    {
+      "table": "share_class_rulings.csv",
+      "row": 10,
+      "key": "BKR",
+      "accessions": {
+        "0001701605-26-000035": [
+          "raw/edgar_phase1/filings_read/CIK0001701605_0001701605-26-000035_bkr-20260930.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "share_class_rulings.csv",
+      "row": 12,
+      "key": "BSY",
+      "accessions": {
+        "0001031308-26-000034": [
+          "raw/edgar_phase1/filings_read/CIK0001031308_0001031308-26-000034_bsy-20260930.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "share_class_rulings.csv",
+      "row": 14,
+      "key": "CHWY",
+      "accessions": {
+        "0001628280-26-061018": [
+          "raw/edgar_phase1/filings_read/CIK0001766502_0001628280-26-061018_chwy-20260802.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "share_class_rulings.csv",
+      "row": 24,
+      "key": "DDS",
+      "accessions": {
+        "0000028917-26-000027": [
+          "raw/edgar_phase1/filings_read/CIK0000028917_0000028917-26-000027_dds-20260801x10q.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "share_class_rulings.csv",
+      "row": 46,
+      "key": "HLI",
+      "accessions": {
+        "0001302215-26-000074": [
+          "raw/edgar_phase1/filings_read/CIK0001302215_0001302215-26-000074_hli-20260930.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "share_class_rulings.csv",
+      "row": 59,
+      "key": "MKC",
+      "accessions": {
+        "0000063754-26-000329": [
+          "raw/edgar_phase1/filings_read/CIK0000063754_0000063754-26-000329_mkc-20260831.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "share_class_rulings.csv",
+      "row": 60,
+      "key": "MSM",
+      "accessions": {
+        "0001003078-26-000080": [
+          "raw/edgar_phase1/filings_read/CIK0001003078_0001003078-26-000080_msm-20260530.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "share_class_rulings.csv",
+      "row": 64,
+      "key": "NWS",
+      "accessions": {
+        "0001564708-26-000250": [
+          "raw/edgar_phase1/filings_read/CIK0001564708_0001564708-26-000250_nws-20260930.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "share_class_rulings.csv",
+      "row": 69,
+      "key": "PBF",
+      "accessions": {
+        "0001534504-26-000041": [
+          "raw/edgar_phase1/filings_read/CIK0001534504_0001534504-26-000041_pbf-20260930.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "share_class_rulings.csv",
+      "row": 94,
+      "key": "UHS",
+      "accessions": {
+        "0001193125-26-451866": [
+          "raw/edgar_phase1/filings_read/CIK0000352915_0001193125-26-451866_uhs-20260930.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "share_class_rulings.csv",
+      "row": 98,
+      "key": "VICR",
+      "accessions": {
+        "0001193125-26-431231": [
+          "raw/edgar_phase1/filings_read/CIK0000751978_0001193125-26-431231_vicr-20260930.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "spin_off_symbol_companies.csv",
+      "row": 4,
+      "key": "HSIC",
+      "accessions": {
+        "0001193125-19-032454": [
+          "raw/edgar_phase1/filings_read/CIK0001000228_0001193125-19-032454_d702540d8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says",
+          "piece": "Following the Separation and the Merger, Covetrus was an independent, publicly traded company on the Nasdaq Global Select Market",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001000228_0001193125-19-032454_d702540d8k.htm",
+          "context": "d by certain employees of Vets First Choice. After the Separation and the Merger, the Company no longer beneficially owned any shares of Covetrus common stock and, following the Distribution Date, will not consolidate the financial results of Covetrus for the purpose of its own financial reporting. Following the Separation and the Merger, Covetrus was an independent, publicly traded company on the Nasdaq Global Select Market. The Company\u2019s unaudited pro forma consolidated financial statements as of and for the nine months ended September 29, 2018 and for each of the fiscal years ended December 30, 2017, December 31, 2016 and December 26, 2015 are attached hereto as exhibit 99.1. The unaudited pro forma consolidated fin"
+        }
+      ]
+    },
+    {
+      "table": "spin_off_symbol_companies.csv",
+      "row": 11,
+      "key": "FMC",
+      "accessions": {
+        "0000037785-19-000033": [
+          "raw/edgar_phase1/filings_read/CIK0000037785_0000037785-19-000033_fmcliventfinaldistribution.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says",
+          "piece": "of its interest in Livent Corporation",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000037785_0000037785-19-000033_fmcliventfinaldistribution.htm",
+          "context": "Exchange Act o Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act ITEM 8.01. OTHER EVENTS On February 26, 2019, FMC Corporation (\u201cFMC\u201d) issued a press release announcing the final distribution ratio relating to its previously announced distribution (the \u201cDistribution\u201d) of its interest in Livent Corporation (\u201cLivent\u201d) expected to take place on March 1, 2019. Attached as Exhibit 99.1 to this Current Report on Form 8-K, and incorporated herein by reference, is a copy of FMC\u2019s press release dated February 26, 2019, announcing the final distribution ratio. In connection with the Distribution, on February "
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms.csv",
+      "row": 3,
+      "key": "EBS",
+      "accessions": {
+        "0001367644-16-000071": [
+          "raw/edgar_phase1/filings_read/CIK0001367644_0001367644-16-000071_form8kdistribution08042016.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says_rate",
+          "piece": "received one share of Aptevo common stock for every two shares of Emergent common stock held of record as of the Record Date",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001367644_0001367644-16-000071_form8kdistribution08042016.htm",
+          "context": "rgent stockholders of record as of the Record Date. At the time of the Distribution, Aptevo held certain assets and liabilities of Emergent's former biosciences business. The Distribution was effectuated through the payment of a dividend to Emergent stockholders of record as of the Record Date, who received one share of Aptevo common stock for every two shares of Emergent common stock held of record as of the Record Date, except that any Emergent stockholder who otherwise would have received a fractional share of Aptevo common stock in the Distribution received in lieu of the fractional share a pro rata share of the net cash proceeds from the sale of aggregated fractional shares into the market. Emergent stockholde"
+        },
+        {
+          "column": "says_symbol",
+          "piece": "Aptevo is now an independent public company, whose common stock trades under the symbol APVO on The NASDAQ Stock Market LLC",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms.csv",
+      "row": 17,
+      "key": "DD",
+      "accessions": {
+        "0001193125-19-163322": [
+          "raw/edgar_phase1/filings_read/CIK0001666700_0001193125-19-163322_d715311d8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says_rate",
+          "piece": "received one (1) share of Corteva Common Stock for every three (3) shares of Company Common Stock held by such stockholders",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001666700_0001193125-19-163322_d715311d8k.htm",
+          "context": "the separation of its agriculture business. Corteva will commence trading \u201cregular way\u201d under the symbol \u201cCTVA\u201d on the New York Stock Exchange on June 3, 2019. Prior to the commencement of trading on June 3, 2019, the stockholders of record of the Company as of the close of business on May 24, 2019 received one (1) share of Corteva Common Stock for every three (3) shares of Company Common Stock held by such stockholders as of the close of business on May 24, 2019. The Company did not issue fractional shares of Corteva Common Stock in the Corteva Distribution; the Company\u2019s stockholders will receive cash in lieu of fractional shares. Item 5.02 Departure of Directors and Certain Officers; Election of Directors; Appo"
+        },
+        {
+          "column": "says_symbol",
+          "piece": "Corteva will commence trading regular way under the symbol CTVA on the New York Stock Exchange on June 3, 2019",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms_as_is.csv",
+      "row": 3,
+      "key": "CUZ",
+      "accessions": {
+        "0001193125-16-734646": [
+          "raw/edgar_phase1/filings_read/CIK0000025232_0001193125-16-734646_d190743d8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says_rate",
+          "piece": "Cousins distributed one share of New Parkway's common or limited voting stock for every eight shares of common or limited voting preferred stock of Cousins",
+          "found": "after quotes, dashes and case",
+          "in": "raw/edgar_phase1/filings_read/CIK0000025232_0001193125-16-734646_d190743d8k.htm",
+          "context": "ime of the Merger, Cousins distributed pro rata to its common and limited voting preferred stockholders (including legacy Parkway common and limited voting stockholders) all of the outstanding shares of common and limited voting stock, respectively, of New Parkway (the \u201cSpin-Off\u201d). In the Spin-Off, Cousins distributed one share of New Parkway\u2019s common or limited voting stock for every eight shares of common or limited voting preferred stock of Cousins held of record as of close of business on October 6, 2016, the record date for the Spin-Off, as more fully described in the preliminary information statement included as Exhibit 99.1 to Amendment No. 3 to New Parkway\u2019s Registration Statement on Form 10 (File No. 001-37819) filed on September 9, 201"
+        },
+        {
+          "column": "says_symbol",
+          "piece": "New Parkway is now an independent public company and its common stock is listed under the symbol PKY on the New York Stock Exchange",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms_as_is.csv",
+      "row": 10,
+      "key": "FTV",
+      "accessions": {
+        "0001193125-20-268470": [
+          "raw/edgar_phase1/filings_read/CIK0001659166_0001193125-20-268470_d35176d8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says_rate",
+          "piece": "received two shares of Vontier common stock for every five shares of Fortive common stock held as of the Record Date",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001659166_0001193125-20-268470_d35176d8k.htm",
+          "context": " an independent public company trading under the symbol \u201cVNT\u201d on the New York Stock Exchange, and Fortive retained a 19.9% ownership interest in Vontier. The Distribution was made to holders of Fortive common stock of record as of the close of business on September 25, 2020 (the \u201cRecord Date\u201d), who received two shares of Vontier common stock for every five shares of Fortive common stock held as of the Record Date. Fortive did not issue fractional shares of Vontier common stock in the Distribution. Fractional shares that holders of Fortive common stock would otherwise have been entitled to receive were aggregated and are being sold in the public market by the distribution agent. The aggregate net cash procee"
+        },
+        {
+          "column": "says_symbol",
+          "piece": "Vontier is now an independent public company trading under the symbol VNT on the New York Stock Exchange",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms_big_steps.csv",
+      "row": 3,
+      "key": "GE",
+      "accessions": {
+        "0001193125-23-001157": [
+          "raw/edgar_phase1/filings_read/CIK0000040545_0001193125-23-001157_d431727d8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says_rate",
+          "piece": "Each holder of record of GE common stock received one share of GE HealthCare common stock for every three shares of GE common stock held on December 16, 2022, the record date for the distribution.",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000040545_0001193125-23-001157_d431727d8k.htm",
+          "context": "e \u201cSpin-Off\u201d) of GE HealthCare Technologies Inc. (\u201cGE HealthCare\u201d) from the Company. The Spin-Off of GE HealthCare from GE was achieved through the Company\u2019s pro-rata distribution of approximately 80.1% of the outstanding shares of GE HealthCare common stock to holders of record of GE common stock. Each holder of record of GE common stock received one share of GE HealthCare common stock for every three shares of GE common stock held on December 16, 2022, the record date for the distribution. In lieu of fractional shares of GE HealthCare, shareholders of GE will receive cash. On January 4, 2023, GE HealthCare\u2019s common stock began trading on The Nasdaq Stock Market LLC under the ticker symbol \u201cGEHC.\u201d Item 1.01 Entry into a Material Definitive Agreement In connection with the Spin-Off, th"
+        },
+        {
+          "column": "says_symbol",
+          "piece": "On January 4, 2023, GE HealthCare\u2019s common stock began trading on The Nasdaq Stock Market LLC under the ticker symbol \u201cGEHC.\u201d",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000040545_0001193125-23-001157_d431727d8k.htm",
+          "context": " GE common stock. Each holder of record of GE common stock received one share of GE HealthCare common stock for every three shares of GE common stock held on December 16, 2022, the record date for the distribution. In lieu of fractional shares of GE HealthCare, shareholders of GE will receive cash. On January 4, 2023, GE HealthCare\u2019s common stock began trading on The Nasdaq Stock Market LLC under the ticker symbol \u201cGEHC.\u201d Item 1.01 Entry into a Material Definitive Agreement In connection with the Spin-Off, the Company entered into several agreements with GE HealthCare on or prior to the Distribution Date that, among other things, provide a framework for the Company\u2019s relationship with GE HealthCare after the Spin-Of"
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms_big_steps.csv",
+      "row": 15,
+      "key": "CTVA",
+      "accessions": {
+        "0001193125-26-391369": [
+          "raw/edgar_phase1/filings_read/CIK0001755672_0001193125-26-391369_d71834d8k.htm"
+        ],
+        "0001193125-26-414490": [
+          "raw/edgar_phase1/filings_read/CIK0001755672_0001193125-26-414490_ck0001755672-20260929.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says_rate",
+          "piece": "Effective upon the Distribution, each Corteva stockholder of record as of the Record Date will receive one share of Vylor Common Stock for every share of Corteva common stock held of record by such stockholder as of the Record Date.",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001755672_0001193125-26-391369_d71834d8k.htm",
+          "context": "(the \u201cVylor Common Stock\u201d) to Corteva\u2019s stockholders (the \u201cDistribution\u201d and, together with the Separation, the \u201cSpin-Off\u201d) as of the close of business on September 24, 2026 (the \u201cRecord Date\u201d). The Distribution is expected to be completed prior to 9:30 a.m., New York City time, on October 1, 2026. Effective upon the Distribution, each Corteva stockholder of record as of the Record Date will receive one share of Vylor Common Stock for every share of Corteva common stock held of record by such stockholder as of the Record Date. Corteva will not distribute any fractional shares of Vylor Common Stock to its stockholders as part of the Distribution. Instead, Corteva stockholders of record as of the Record Date will receive cash in lieu of any fractional shares of Vylor Common Stock that they would have otherwise been entitle"
+        },
+        {
+          "column": "says_symbol",
+          "piece": "Vylor common stock commenced regular-way trading on the New York Stock Exchange under the symbol \u201cVYLR\u201d on October 1, 2026.",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001755672_0001193125-26-414490_ck0001755672-20260929.htm",
+          "context": "mmon stock, par value $0.01 per share, of Vylor (\u201cVylor common stock\u201d) to holders of common stock, par value $0.01 per share, of the Company as of the close of business on September 24, 2026 (the \u201cDistribution\u201d). As a result of the Distribution, Vylor became an independent, publicly traded company. Vylor common stock commenced regular-way trading on the New York Stock Exchange under the symbol \u201cVYLR\u201d on October 1, 2026. In connection with the Separation, on September 29, 2026, the Company, Vylor and, solely for specified purposes, EIDP, Inc. entered into a Separation and Distribution Agreement, and on October 1, 2026, the Company and/or certain of its affiliates entered into certain agreements with Vylor and/or ce"
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms_no_list.csv",
+      "row": 1,
+      "key": "VAR",
+      "accessions": {
+        "0001193125-17-022651": [
+          "raw/edgar_phase1/filings_read/CIK0000203527_0001193125-17-022651_d337397d8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says_rate",
+          "piece": "The Distribution was made to Varian stockholders of record as of the close of business on January 20, 2017 (the Record Date), who received 0.4 of a share of Varex common stock for each share of Varian common stock held as of the Record Date",
+          "found": "not found"
+        },
+        {
+          "column": "says_symbol",
+          "piece": "Varex is now an independent public company trading under the symbol VREX on The Nasdaq Global Select Market",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms_not_a_first_bar.csv",
+      "row": 3,
+      "key": "TT",
+      "accessions": {
+        "0001140361-20-004816": [
+          "raw/edgar_phase1/filings_read/CIK0001699150_0001140361-20-004816_form8k.htm"
+        ],
+        "0001466258-20-000089": [
+          "raw/edgar_phase1/filings_read/CIK0001466258_0001466258-20-000089_a8-kdiscontinuedoperat.htm"
+        ],
+        "0001140361-20-000992": [
+          "raw/edgar_phase1/filings_read/CIK0001699150_0001140361-20-000992_nt10006906x5_424b3.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says_second_rate",
+          "piece": "was converted in to the right to receive 0.8824 shares of common stock",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001699150_0001140361-20-004816_form8k.htm",
+          "context": " into SpinCo, the separate corporate existence of Merger Sub ceased and SpinCo continued as the surviving company and as a wholly owned subsidiary of the Company (the \u201cMerger\u201d). Pursuant to the Merger Agreement, each issued and outstanding share of common stock of SpinCo, par value $0.01 per share, was converted in to the right to receive 0.8824 shares of common stock, par value $0.01 per share, of the Company (\u201cCompany common stock\u201d). Immediately after the consummation of the Merger, approximately 50.1% of the outstanding shares of Company common stock on a fully-diluted basis was held by pre-Merger SpinCo stockholders as of the close of business on February 24"
+        },
+        {
+          "column": "says_symbol",
+          "piece": "ceased trading under the ticker symbol GDI on Friday, February 28, 2020 and, on March 2, 2020, commenced trading under the ticker symbol IR",
+          "found": "not found"
+        },
+        {
+          "column": "state",
+          "piece": "a number of shares of Ingersoll Rand Industrial common stock equal to (i) the total number of shares of Ingersoll Rand Industrial common stock held by Ingersoll Rand on the date of the Distribution, multiplied by (ii) a fraction",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001699150_0001140361-20-000992_nt10006906x5_424b3.htm",
+          "context": "e Distribution will be distributed to the holders of record of ordinary shares of Ingersoll Rand in the manner determined by Ingersoll Rand. Each holder of ordinary shares of Ingersoll Rand on the record date will be entitled to receive for each ordinary share held by such holder on the record date a number of shares of Ingersoll Rand Industrial common stock equal to (i) the total number of shares of Ingersoll Rand Industrial common stock held by Ingersoll Rand on the date of the Distribution, multiplied by (ii) a fraction, the numerator of which is the number of shares of ordinary shares of Ingersoll Rand held by such holder on the record date and the denominator of which is the total number of shares of ordinary shares of Ingersoll Rand outstanding on the record date. Upon the consummation of the spin-off, Ingersol"
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms_seven_new.csv",
+      "row": 1,
+      "key": "BFH",
+      "accessions": {
+        "0001101215-21-000188": [
+          "raw/edgar_phase1/filings_read/CIK0001101215_0001101215-21-000188_form_8-k.htm"
+        ],
+        "0001870997-21-000009": [
+          "raw/edgar_phase1/filings_read/CIK0001870997_0001870997-21-000009_form_8-k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says_rate",
+          "piece": "ADS stockholders of record received one share of Loyalty Ventures common stock for every two and a half shares of ADS common stock.",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001101215_0001101215-21-000188_form_8-k.htm",
+          "context": "f Loyalty Ventures, which comprises the LoyaltyOne segment of ADS, was achieved through ADS\u2019 distribution (the \u201cDistribution\u201d) of 81% of the shares of Loyalty Ventures common stock to holders of ADS common stock as of the close of business on the record date of October 27, 2021 (the \u201cRecord Date\u201d). ADS stockholders of record received one share of Loyalty Ventures common stock for every two and a half shares of ADS common stock. Following the Distribution, Loyalty Ventures became an independent, publicly-traded company and ADS retains a 19% ownership interest in Loyalty Ventures. In connection with the Separation, ADS entered into several agreements with Loyalty Ventures on November 3, 2021 with respect to the Separation a"
+        },
+        {
+          "column": "says_symbol",
+          "piece": "Following the Distribution, Loyalty Ventures became an independent, publicly-traded company with its common stock listed under the symbol \u201cLYLT\u201d on the Nasdaq Global Select Market",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001870997_0001870997-21-000009_form_8-k.htm",
+          "context": "% of the shares of Loyalty Ventures common stock to holders of ADS common stock as of the close of business on the record date of October 27, 2021 (the \u201cRecord Date\u201d). ADS stockholders of record received one share of Loyalty Ventures common stock for every two and a half shares of ADS common stock. Following the Distribution, Loyalty Ventures became an independent, publicly-traded company with its common stock listed under the symbol \u201cLYLT\u201d on the Nasdaq Global Select Market, and ADS retains a 19% ownership interest in Loyalty Ventures. In connection with the Separation, Loyalty Ventures entered into several agreements with ADS on November 3, 2021 with respect to the Separation and Distribution Agreement and November 5, 2021 as to the remainder, that, among other thing"
+        }
+      ]
+    },
+    {
+      "table": "spin_off_terms_seven_trading.csv",
+      "row": 5,
+      "key": "BDX",
+      "accessions": {
+        "0001193125-26-042827": [
+          "raw/edgar_phase1/filings_read/CIK0000010795_0001193125-26-042827_d104936d8k.htm"
+        ],
+        "0001193125-26-042819": [
+          "raw/edgar_phase1/filings_read/CIK0001000697_0001193125-26-042819_d23927d8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says_rate",
+          "piece": "the Company distributed, on a pro rata basis (the \u201cDistribution\u201d), one share of SpinCo common stock, par value $0.01 per share (\u201cSpinCo Common Stock\u201d), to each holder of Company common stock",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000010795_0001193125-26-042827_d104936d8k.htm",
+          "context": "titles and interests to and under certain assets and liabilities relating to the Biosciences and Diagnostics Solutions Business such that the Biosciences and Diagnostics Solutions Business was separated from the remainder of the Company\u2019s businesses (the \u201cSeparation\u201d), (2) following the Separation, the Company distributed, on a pro rata basis (the \u201cDistribution\u201d), one share of SpinCo common stock, par value $0.01 per share (\u201cSpinCo Common Stock\u201d), to each holder of Company common stock (other than any subsidiary of the Company) as of the close of business on February 5, 2026 (the \u201cRecord Date\u201d, and such holders of Company common stock as of the Record Date, the \u201cRecord Date Company Shareholders\u201d) and (3) following the Distribution, Merger Sub merged with and into SpinCo, with Spi"
+        },
+        {
+          "column": "says_second_rate",
+          "piece": "was converted into the right to receive 0.135343148384084 shares of common stock, $0.01 par value per share, of Waters",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000010795_0001193125-26-042827_d104936d8k.htm",
+          "context": " surviving entity (the \u201cMerger\u201d and, together with the Separation and the Distribution, the \u201cTransactions\u201d), and each share of SpinCo Common Stock (except for any such shares held as treasury stock, or held by the Company, SpinCo or any subsidiary of the Company, if any, which shares were canceled) was converted into the right to receive 0.135343148384084 shares of common stock, $0.01 par value per share, of Waters (\u201cWaters Common Stock\u201d). In addition, pursuant to the terms of the Separation Agreement, prior to the Distribution and the Merger, SpinCo made a cash payment to the Company of $4 billion. Upon completion of the Distribution and the Merger, Waters issued 38,541,851 shares of Waters Common Stock to t"
+        },
+        {
+          "column": "says_one_distribution",
+          "piece": "(3) following the Distribution, Merger Sub merged with and into SpinCo, with SpinCo as the surviving entity (the \u201cMerger\u201d and, together with the Separation and the Distribution, the \u201cTransactions\u201d)",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000010795_0001193125-26-042827_d104936d8k.htm",
+          "context": " $0.01 per share (\u201cSpinCo Common Stock\u201d), to each holder of Company common stock (other than any subsidiary of the Company) as of the close of business on February 5, 2026 (the \u201cRecord Date\u201d, and such holders of Company common stock as of the Record Date, the \u201cRecord Date Company Shareholders\u201d) and (3) following the Distribution, Merger Sub merged with and into SpinCo, with SpinCo as the surviving entity (the \u201cMerger\u201d and, together with the Separation and the Distribution, the \u201cTransactions\u201d), and each share of SpinCo Common Stock (except for any such shares held as treasury stock, or held by the Company, SpinCo or any subsidiary of the Company, if any, which shares were canceled) was converted into the right to receive 0.135343148384084 shares of common stock, $0.01 par value per share"
+        },
+        {
+          "column": "says_symbol",
+          "piece": "Common stock, par value $0.01 per share WAT New York Stock Exchange, Inc.",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001000697_0001193125-26-042819_d23927d8k.htm",
+          "context": " 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.01 per share WAT New York Stock Exchange, Inc. Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter). Emerging growth company \u2610 If an emerging growth company, ind"
+        }
+      ]
+    },
+    {
+      "table": "spin_offs_in_no_list.csv",
+      "row": 3,
+      "key": "FTI",
+      "accessions": {
+        "0001681459-21-000043": [
+          "raw/edgar_phase1/filings_read/CIK0001681459_0001681459-21-000043_fti-20201231.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "spin_offs_in_no_list.csv",
+      "row": 21,
+      "key": "EXC",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "spin_offs_in_no_list.csv",
+      "row": 23,
+      "key": "T",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "split_list_fixes.csv",
+      "row": 7,
+      "key": "SRC",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "split_list_fixes.csv",
+      "row": 28,
+      "key": "DOV",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "split_list_fixes.csv",
+      "row": 29,
+      "key": "DXC",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "split_list_fixes.csv",
+      "row": 38,
+      "key": "HLT",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "split_list_fixes.csv",
+      "row": 45,
+      "key": "SLGN",
+      "accessions": {},
+      "pieces": []
+    },
+    {
+      "table": "split_list_rulings.csv",
+      "row": 1,
+      "key": "CYH",
+      "accessions": {
+        "0001193125-16-572664": [
+          "raw/edgar_phase1/filings_read/CIK0001108109_0001193125-16-572664_d184924d8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says",
+          "piece": "completed the spin-off of Quorum Health Corporation (QHC) through the distribution of 100% of the outstanding common stock",
+          "found": "not found"
+        },
+        {
+          "column": "says",
+          "piece": "of QHC, to Company stockholders",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001108109_0001193125-16-572664_d184924d8k.htm",
+          "context": " Act (17 CFR 240.13e-4(c)) Item 1.01 Entry into a Material Definitive Agreement On April 29, 2016, Community Health Systems, Inc. (the \u201cCompany\u201d) completed the spin-off of Quorum Health Corporation (\u201cQHC\u201d) through the distribution of 100% of the outstanding common stock, par value $.0001 per share, of QHC, to Company stockholders (the \u201cSpin-off\u201d). To complete the Spin-off, the Board of Directors of the Company declared a pro rata dividend of QHC\u2019s common stock to Company stockholders of record as of the close of business on April 22, 2016 (the \u201cRecord Date\u201d). As a result of the Spin-off, QHC is now an independent public com"
+        }
+      ]
+    },
+    {
+      "table": "split_list_rulings.csv",
+      "row": 12,
+      "key": "APTV",
+      "accessions": {
+        "0001193125-17-363912": [
+          "raw/edgar_phase1/filings_read/CIK0001521332_0001193125-17-363912_d453817d8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says",
+          "piece": "completed the previously announced separation (the Spin-Off) of the Company's Powertrain Systems segment into a new, independent publicly traded company, Delphi Technologies PLC",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "split_list_rulings.csv",
+      "row": 16,
+      "key": "HSIC",
+      "accessions": {
+        "0001193125-19-032454": [
+          "raw/edgar_phase1/filings_read/CIK0001000228_0001193125-19-032454_d702540d8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says",
+          "piece": "the Company distributed, on a pro rata basis, all of the shares of the common stock of Covetrus held by the Company to the Company's stockholders of record",
+          "found": "after quotes, dashes and case",
+          "in": "raw/edgar_phase1/filings_read/CIK0001000228_0001193125-19-032454_d702540d8k.htm",
+          "context": "r to the Distribution, Covetrus issued shares of Covetrus common stock to certain institutional accredited investors (the \u201cShare Sale Investors\u201d) for $361.1 million (the \u201cShare Sale\u201d). The proceeds of the Share Sale were paid to Covetrus and distributed to the Company. Subsequent to the Share Sale, the Company distributed, on a pro rata basis, all of the shares of the common stock of Covetrus held by the Company to the Company\u2019s stockholders of record as of the close of business on January 17, 2019 (the \u201cDistribution\u201d). After the Share Sale and Distribution, Merger Sub consummated the Merger whereby it merged with and into Vets First Choice, with Vets First Choice surviving the Merger as a wholly owned subsidiary of Covetrus. Immediately followi"
+        }
+      ]
+    },
+    {
+      "table": "split_list_rulings.csv",
+      "row": 49,
+      "key": "VAL",
+      "accessions": {
+        "0001104659-19-020867": [
+          "raw/edgar_phase1/filings_read/CIK0000314808_0001104659-19-020867_a19-7374_18k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says",
+          "piece": "the Company effected a consolidation (being a reverse stock split under English law) of Existing Company Shares whereby every four Existing Company Shares",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000314808_0001104659-19-020867_a19-7374_18k.htm",
+          "context": "gate of approximately 362.4 million Existing Company Shares at the Effective Time. At the Effective Time, the Company changed its name from Ensco plc to Ensco Rowan plc. The Company\u2019s ticker symbol \u201cESV\u201d will remain unchanged as a result of the Transaction. Immediately following the Effective Time, the Company effected a consolidation (being a reverse stock split under English law) of Existing Company Shares whereby every four Existing Company Shares shown in the register of members of the Company following the updating of such register to give effect to the provisions of the Scheme of Arrangement were consolidated into one Class A ordinary share of the Company with a nominal value of $0.40 per share. The consolidation affects all Company share"
+        }
+      ]
+    },
+    {
+      "table": "split_list_rulings.csv",
+      "row": 65,
+      "key": "XRX",
+      "accessions": {
+        "0001193125-17-203567": [
+          "raw/edgar_phase1/filings_read/CIK0000108772_0001193125-17-203567_d409562d8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says",
+          "piece": "to effect a one-for-four share reverse stock split of Xerox common stock",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000108772_0001193125-17-203567_d409562d8k.htm",
+          "context": "to recognize. We can provide no assurances relative to the outcome of any potential governmental investigations or any consequences thereof. Item 8.01. Other Events. On June 14, 2017, Xerox Corporation (\u201cXerox\u201d or the \u201cCompany\u201d) filed a certificate of amendment with the New York Department of State to effect a one-for-four share reverse stock split of Xerox common stock, together with a corresponding proportionate reduction in the authorized shares of Xerox common stock. The certificate of amendment became effective upon acceptance for filing on June 14, 2017 (effective date). As of the effective date each holder of Xerox common stock will be entitled to receive, "
+        }
+      ]
+    },
+    {
+      "table": "split_list_rulings.csv",
+      "row": 71,
+      "key": "VNO",
+      "accessions": {
+        "0001104659-17-046314": [
+          "raw/edgar_phase1/filings_read/CIK0000899689_0001104659-17-046314_a17-17950_18k.htm"
+        ],
+        "0001104659-17-041536": [
+          "raw/edgar_phase1/filings_read/CIK0000899689_0001104659-17-041536_a17-15732_18k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says",
+          "piece": "VRLP distributed to holders of its common limited partnership units, including Vornado, all of the outstanding common limited partnership units of JBGSLP",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000899689_0001104659-17-046314_a17-17950_18k.htm",
+          "context": " holders of common shares (the \u201cDistribution\u201d). The Distribution took the form of a distribution by Vornado of one common share of JBGS for every two common shares of Vornado held of record as of the close of business on July 7, 2017 (the \u201cRecord Date\u201d). On July 17, 2017, prior to the Distribution, VRLP distributed to holders of its common limited partnership units, including Vornado, all of the outstanding common limited partnership units of JBGSLP in the form of a distribution of one common limited partnership unit of JBGSLP for every two common limited partnership units of VRLP held of record as of the close of business on the Record Date. Following such distribution by VRLP and prior to the Distribution, Vornado contributed to JBGS all of "
+        },
+        {
+          "column": "note",
+          "piece": "The distribution of JBG SMITH common shares",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000899689_0001104659-17-041536_a17-15732_18k.htm",
+          "context": "ibution, Vornado Realty L.P. (\u201cVRLP\u201d), Vornado\u2019s operating partnership, will distribute one common limited partnership unit of JBG SMITH Properties LP, JBG SMITH\u2019s operating partnership, for every two common limited partnership units of VRLP held by VRLP unitholders of record as of the Record Date. The distribution of JBG SMITH common shares and JBG SMITH Properties LP common limited partnership units is expected to occur on July 17, 2017. The press release announcing certain details of the distribution of JBG SMITH common shares and JBG SMITH Properties LP common limited partnership units is filed as Exhibit 99.1 to this Current Repor"
+        },
+        {
+          "column": "note",
+          "piece": "is expected to occur on July 17, 2017.",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000899689_0001104659-17-041536_a17-15732_18k.htm",
+          "context": "d partnership unit of JBG SMITH Properties LP, JBG SMITH\u2019s operating partnership, for every two common limited partnership units of VRLP held by VRLP unitholders of record as of the Record Date. The distribution of JBG SMITH common shares and JBG SMITH Properties LP common limited partnership units is expected to occur on July 17, 2017. The press release announcing certain details of the distribution of JBG SMITH common shares and JBG SMITH Properties LP common limited partnership units is filed as Exhibit 99.1 to this Current Report on Form 8-K and incorporated herein by reference. Item 9.01 . Financial Statements and Exhibits. ("
+        }
+      ]
+    },
+    {
+      "table": "split_list_rulings.csv",
+      "row": 79,
+      "key": "FMC",
+      "accessions": {
+        "0000037785-19-000045": [
+          "raw/edgar_phase1/filings_read/CIK0000037785_0000037785-19-000045_fmcliventclose8k.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says",
+          "piece": "completed the previously announced distribution of 123 million shares of common stock of Livent as a pro rata dividend on shares of FMC common stock",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000037785_0000037785-19-000045_fmcliventclose8k.htm",
+          "context": "se additional shares. After completion of the IPO and the underwriters' exercise to purchase additional shares of common stock, FMC owned 123 million shares of Livent's common stock, representing approximately 84 percent of the total outstanding shares of Livent's common stock. On March 1, 2019, we completed the previously announced distribution of 123 million shares of common stock of Livent as a pro rata dividend on shares of FMC common stock outstanding at the close of business on the record date of February 25, 2019. In March 2019, as a result of the completed separation of Livent from FMC, our FMC Lithium segment was classified as a discontinued operation. Attached as Exhibit 99.1 to this Current Report on Form 8-K, and incorporated "
+        }
+      ]
+    },
+    {
+      "table": "split_list_rulings.csv",
+      "row": 82,
+      "key": "TT",
+      "accessions": {
+        "0001466258-20-000089": [
+          "raw/edgar_phase1/filings_read/CIK0001466258_0001466258-20-000089_a8-kdiscontinuedoperat.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says",
+          "piece": "we completed the separation of our Industrial segment businesses through a spin-off of Ingersoll-Rand U.S.",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001466258_0001466258-20-000089_a8-kdiscontinuedoperat.htm",
+          "context": "pletion of Acquisition or Disposition of Assets References in this Current Report on Form 8-K to the \u201cCompany,\u201d \u201cwe\u201d or \u201cour\u201d refer, prior to the name change described below, to Ingersoll-Rand plc and, after the name change, to Trane Technologies plc. On February 29, 2020 (the \"Distribution Date\"), we completed the separation of our Industrial segment businesses through a spin-off of Ingersoll-Rand U.S. HoldCo, Inc. (\"Ingersoll-Rand Industrial\") to our shareholders of record as of February 24, 2020 on a pro rata basis (the \"Distribution\") and merger of Ingersoll-Rand Industrial with a wholly owned subsidiary of Ingersoll Rand Inc. (formerly known as Gardner Denver Holdings, Inc., \"Gardner Denver\")"
+        }
+      ]
+    },
+    {
+      "table": "split_list_rulings.csv",
+      "row": 87,
+      "key": "SLGN",
+      "accessions": {
+        "0000849869-17-000020": [
+          "raw/edgar_phase1/filings_read/CIK0000849869_0000849869-17-000020_form8k050417.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says",
+          "piece": "declared a two-for-one stock split of its issued Common Stock, to be effected in the form of a stock dividend",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000849869_0000849869-17-000020_form8k050417.htm",
+          "context": "t has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Section 8\u2014Other Events Item 8.01. Other Events. On May 4, 2017, the Registrant announced that its Board of Directors declared a two-for-one stock split of its issued Common Stock, to be effected in the form of a stock dividend. Stockholders of record at the close of business on May 15, 2017 will be issued one additional share of Common Stock of the Registrant for each share of Common Stock of the Registrant held by such stockholders on that date. Such additional shares of Common Stock of the Registrant will be distribute"
+        },
+        {
+          "column": "says",
+          "piece": "Such additional shares of Common Stock of the Registrant will be distributed on May 26, 2017.",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000849869_0000849869-17-000020_form8k050417.htm",
+          "context": " of its issued Common Stock, to be effected in the form of a stock dividend. Stockholders of record at the close of business on May 15, 2017 will be issued one additional share of Common Stock of the Registrant for each share of Common Stock of the Registrant held by such stockholders on that date. Such additional shares of Common Stock of the Registrant will be distributed on May 26, 2017. The Registrant also announced on May 4, 2017 that its Board of Directors declared a post-split quarterly cash dividend on its Common Stock of $0.09 per share, payable on June 15, 2017 to the holders of record of Common Stock of the Registrant on June 1, 2017. For additional information regarding th"
+        }
+      ]
+    },
+    {
+      "table": "spy_series_rulings.csv",
+      "row": 2,
+      "key": "2018-06-15",
+      "accessions": {
+        "0001193125-19-011524": [
+          "raw/edgar_phase1/filings_read/CIK0000884394_0001193125-19-011524_d678760d485bpos.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "cites",
+          "piece": "The regular quarterly ex-dividend date for Units is the third (3rd) Friday in each of March, June, September and December",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0000884394_0001193125-19-011524_d678760d485bpos.htm",
+          "context": "C are not covered by NSCC\u2019s guarantee of completion of delivery. ADDITIONAL INFORMATION REGARDING DIVIDENDS AND DISTRIBUTIONS The following information supplements and should be read in conjunction with the section included in this prospectus entitled \u201cDividends and Distributions.\u201d General Policies The regular quarterly ex-dividend date for Units is the third (3rd) Friday in each of March, June, September and December, unless such day is not a Business Day, in which case the ex-dividend date is the immediately preceding Business Day (\u201cEx-Dividend 72 Date\u201d). Beneficial Owners reflected on the records of DTC and the DTC Participants on the first (1st) Business Day following the Ex-Dividend Date (\u201cRecord Date\u201d) are"
+        },
+        {
+          "column": "cites",
+          "piece": "take the two out by a ruled table that cites the record, as members",
+          "found": "not found"
+        }
+      ]
+    },
+    {
+      "table": "spy_stated_totals.csv",
+      "row": 4,
+      "key": "2018-09-30",
+      "accessions": {
+        "0001193125-18-334730": [
+          "raw/edgar_phase1/filings_read/CIK0000884394_0001193125-18-334730_d613130dn30d.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "spy_stated_totals.csv",
+      "row": 9,
+      "key": "2023-09-30",
+      "accessions": {
+        "0001193125-23-285083": [
+          "raw/edgar_phase1/filings_read/CIK0000884394_0001193125-23-285083_d505786dn30d.htm"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "unchecked_jump_rulings.csv",
+      "row": 1,
+      "key": "GPN",
+      "accessions": {
+        "0001123360-16-000094": [
+          "raw/edgar_phase1/filings_read/CIK0001123360_0001123360-16-000094_gpn20160531-10k.htm"
+        ],
+        "0001123360-16-000045": [
+          "raw/edgar_phase1/filings_read/CIK0001123360_0001123360-16-000045_gpn20151130-10q.htm"
+        ]
+      },
+      "pieces": [
+        {
+          "column": "says",
+          "piece": "adjusted to reflect a two-for-one stock split of Global Payments common stock, paid to Global Payments shareholders in the form of a stock dividend on November 2, 2015",
+          "found": "exact",
+          "in": "raw/edgar_phase1/filings_read/CIK0001123360_0001123360-16-000094_gpn20160531-10k.htm",
+          "context": "dividends will be at the discretion of our Board of Directors and will depend upon our results of operations, financial condition, capital requirements, compliance with debt covenants and such other factors as the Board of Directors deems relevant. The amounts presented in the table below have been adjusted to reflect a two-for-one stock split of Global Payments common stock, paid to Global Payments shareholders in the form of a stock dividend on November 2, 2015. High Low Dividend Per Share Fiscal 2016: First Quarter $ 59.29 $ 50.69 $ 0.01 Second Quarter 72.91 54.03 0.01 Third Quarter 74.64 51.29 0.01 Fourth Quarter 78.30 58.11 0.01 Fiscal 2015: First Quarter $ 37.23 $ 33.67 $ 0.01 Second Quarter 43.36 34.30 0.01 Third Quarter 46.50 38.58 0.01 Fourth Quart"
+        }
+      ]
+    },
+    {
+      "table": "visa_as_converted.csv",
+      "row": 7,
+      "key": "V",
+      "accessions": {
+        "0001403161-18-000009": [
+          "raw/edgar_phase1/filings_read/CIK0001403161_0001403161-18-000009_v-20171231.xml.gz"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "visa_as_converted.csv",
+      "row": 9,
+      "key": "V",
+      "accessions": {
+        "0001403161-18-000034": [
+          "raw/edgar_phase1/filings_read/CIK0001403161_0001403161-18-000034_v-20180630.xml.gz"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "visa_as_converted.csv",
+      "row": 12,
+      "key": "V",
+      "accessions": {
+        "0001403161-19-000030": [
+          "raw/edgar_phase1/filings_read/CIK0001403161_0001403161-19-000030_v63019form10q_htm.xml.gz"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "visa_as_converted.csv",
+      "row": 15,
+      "key": "V",
+      "accessions": {
+        "0001403161-20-000028": [
+          "raw/edgar_phase1/filings_read/CIK0001403161_0001403161-20-000028_v033120form10q_htm.xml.gz"
+        ]
+      },
+      "pieces": []
+    },
+    {
+      "table": "visa_as_converted.csv",
+      "row": 41,
+      "key": "V",
+      "accessions": {
+        "0001403161-26-000134": [
+          "raw/edgar_phase1/filings_read/CIK0001403161_0001403161-26-000134_v-20260930_htm.xml.gz"
+        ]
+      },
+      "pieces": []
+    }
+  ]
+}

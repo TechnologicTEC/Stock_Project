@@ -1,0 +1,788 @@
+{
+  "run": {
+    "repo_commit": "40aa634592fab3965f3fb205c0e8de6dd2b0162f",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "passages gathered for the lead to read; nothing is decided here",
+  "sec_calls_counted_beforehand": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 10,
+    "exact": true
+  },
+  "sec_calls_made": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 10
+  },
+  "calls_made_are_the_calls_counted": true,
+  "rows": [
+    {
+      "key": "CR",
+      "company": "0001944013",
+      "company_name": "Crane Co",
+      "for": "the day of the pass (2023-04-04)",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2023-04-03",
+          "accession": "0001193125-23-089719",
+          "items": "1.01,2.03,3.03,5.01,5.02,5.03,5.05,8.01,9.01",
+          "chars": 29000,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 1,
+            "symbol": 4,
+            "one share": 2,
+            "converted into": 0,
+            "exchange ratio": 0,
+            "closing price": 0,
+            "high": 1,
+            "low": 22,
+            "delist": 0
+          },
+          "sentences_found": {
+            "trading": 2,
+            "shares": 0,
+            "price": 0
+          },
+          "sentences": {
+            "trading": [
+              "The Company is now an independent public company and expects that Company Common Stock will commence trading \u201cregular way\u201d under the symbol \u201cCR\u201d on the New York Stock Exchange (the \u201cNYSE\u201d) on April 4, 2023, which is the next trading day following the Distribution Date.",
+              "Immediately following the Spin-Off, Crane NXT changed its name from \u201cCrane Holdings, Co.\u201d to \u201cCrane NXT, Co.\u201d, and Crane NXT expects that, on April 4, 2023, Crane NXT Common Stock will cease trading under the ticker symbol \u201cCR\u201d and will commence trading under its new symbol \u201cCXT\u201d on the NYSE on April 4, 2023, which is the next trading day following the Distribution Date."
+            ],
+            "shares": [],
+            "price": []
+          },
+          "price_windows": []
+        }
+      ]
+    },
+    {
+      "key": "SW",
+      "company": "0002005951",
+      "company_name": "Smurfit Westrock plc",
+      "for": "the day of the pass (2024-07-08)",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2024-07-08",
+          "accession": "0001104659-24-078355",
+          "items": "1.01,1.02,2.01,2.03,3.02,3.03,5.01,5.02,5.03,5.05,7.01,9.01",
+          "chars": 70873,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 1,
+            "one share": 0,
+            "converted into": 6,
+            "exchange ratio": 2,
+            "closing price": 0,
+            "high": 1,
+            "low": 29,
+            "delist": 6
+          },
+          "sentences_found": {
+            "trading": 4,
+            "shares": 7,
+            "price": 0
+          },
+          "sentences": {
+            "trading": [
+              "On July 8, 2024, Smurfit Kappa released, via the Regulatory News Service in London and Dublin, an announcement in connection with its delisting from the Official List of the FCA and the LSE and its delisting from Euronext Dublin (the \u201c Delisting Announcement \u201d).",
+              "The Delisting Announcement is furnished as Exhibit 99.4 to this Current Report on Form 8-K and is incorporated herein by reference.",
+              "The Delisting Announcement was made in order to comply with disclosure requirements pursuant to the DTRs and the Listing Rules of Euronext Dublin. 12 Item 9.01.",
+              "Exhibit Number Description of Exhibit 2.1 Transaction Agreement, dated September 12, 2023, by and among Smurfit WestRock, Smurfit Kappa, WestRock and Merger Sub (included as Annex A to the Registration Statement and incorporated herein by reference). 3.1 Amended Constitution of Smurfit WestRock 4.1 2015 Indenture, by and among SKA, the guarantors party thereto and Deutsche Trustee Company Limited, as Trustee, dated as of February 16, 2015 4.2 First Supplemental Indenture to 2015 Indenture, by and among SKA, the Smurfit Bond Debt New Guarantors and Deutsche Trustee Company Limited, as Trustee, "
+            ],
+            "shares": [
+              "Pursuant to the Transaction Agreement, each issued ordinary share, par value \u20ac0.001 per share, of Smurfit Kappa (a \u201c Smurfit Kappa Share \u201d) was exchanged for one ordinary share, par value $0.001 per share, of Smurfit WestRock (a \u201c Smurfit WestRock Share \u201d), and each share of common stock, par value $0.01 per share, of WestRock (the \u201c WestRock Common Stock \u201d), other than shares of WestRock Common Stock issued and outstanding immediately prior to the effective time of the Merger and held by a holder of record who did not vote in favor of the approval and adoption of the Transaction Agreement (or",
+              "Also pursuant to the Transaction Agreement, each Smurfit Kappa equity award was converted into a Smurfit WestRock equity award at the effective time of the Scheme.",
+              "In addition, pursuant to the Transaction Agreement, at the effective time of the Merger (the \u201c Merger Effective Time \u201d): (i) each option to purchase shares of WestRock Common Stock (each a \u201c WestRock Option \u201d) granted under any equity plan of WestRock so designated under the Transaction Agreement (each, a \u201cWestrock Equity Plan\u201d) that was outstanding, unexercised and held by a current employee or independent contractor of WestRock or its subsidiaries as of immediately prior to the Merger Effective Time, whether or not then vested or exercisable, was assumed by Smurfit WestRock and was converted",
+              "(ii) each WestRock Option granted under any WestRock Equity Plan that was outstanding, unexercised and held by an individual who was not a current employee or independent contractor of WestRock or its subsidiaries as of immediately prior to the Merger Effective Time was cancelled in consideration for the right to receive, within ten business days following the Merger Effective Time, the Merger Consideration, without interest and less applicable withholding taxes, in respect of each net WestRock Option share, as calculated in accordance with the Transaction Agreement subject to such WestRock Op",
+              "(iii) each outstanding award of restricted stock units that corresponds to a number of shares of WestRock Common Stock (each, a \u201cWestRock RSU Award\u201d) under any WestRock Equity Plan other than a WestRock Director RSU Award (as defined below) was assumed by Smurfit WestRock and was converted into (a) an award of restricted stock units corresponding to a number of Smurfit WestRock Shares (rounded down to the nearest whole number of shares) equal to the product obtained by multiplying (1) the number of shares of WestRock Common Stock subject to such WestRock RSU Award as of immediately prior to th",
+              "In the case of a performance-based WestRock RSU Award, the number of shares of WestRock Common Stock subject to such WestRock RSU Award as of immediately prior to the Merger Effective Time was determined by deeming the applicable performance goals for any performance period that had not been completed as of the Merger Effective Time to have been achieved at the greater of the target level and the average of the actual level of performance of similar awards over the last three years prior to the Closing Date, except that the performance goals for any performance-based WestRock RSU Award granted",
+              "In connection with the Combination, on July 5, 2024, each Smurfit Kappa Share was exchanged for a Smurfit WestRock Share, and each share of WestRock Common Stock issued and outstanding immediately prior to the effectiveness of the Combination, other than certain shares of WestRock Common Stock held by a holder of record who did not vote in favor of the approval and adoption of the Transaction Agreement (or consent thereto in writing) and properly demanded appraisal of such shares, was converted into the right to receive the Merger Consideration."
+            ],
+            "price": []
+          },
+          "price_windows": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2024-07-02",
+          "accession": "0001104659-24-077378",
+          "items": "3.02,3.03,5.03,9.01",
+          "chars": 7909,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 1,
+            "one share": 0,
+            "converted into": 0,
+            "exchange ratio": 0,
+            "closing price": 0,
+            "high": 4,
+            "low": 4,
+            "delist": 0
+          },
+          "sentences_found": {
+            "trading": 0,
+            "shares": 0,
+            "price": 0
+          },
+          "sentences": {
+            "trading": [],
+            "shares": [],
+            "price": []
+          },
+          "price_windows": []
+        }
+      ]
+    },
+    {
+      "key": "WRK",
+      "company": "0001732845",
+      "company_name": "WestRock Co",
+      "for": "the day of the pass (2024-07-08)",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2024-07-09",
+          "accession": "0000950142-24-001867",
+          "items": "1.01,1.02,2.01,2.03,3.01,3.03,5.01,5.02,5.03,9.01",
+          "chars": 45455,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 1,
+            "one share": 0,
+            "converted into": 4,
+            "exchange ratio": 2,
+            "closing price": 0,
+            "high": 0,
+            "low": 9,
+            "delist": 2
+          },
+          "sentences_found": {
+            "trading": 3,
+            "shares": 6,
+            "price": 0
+          },
+          "sentences": {
+            "trading": [
+              "Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard;",
+              "On July 5, 2024, WestRock notified the New York Stock Exchange (\u201cNYSE\u201d) that the Merger had been consummated and requested that the NYSE suspend trading of WestRock Common Stock on the NYSE prior to the opening of trading on July 8, 2024.",
+              "WestRock also requested that the NYSE file with the SEC a notification of removal from listing and registration on Form 25 to effect the delisting of all shares of WestRock Common Stock from the NYSE, as well as the deregistration of such WestRock Common Stock under Section 12(b) of the Securities Exchange Act of 1934, as amended (\u201cExchange Act\u201d)."
+            ],
+            "shares": [
+              "Pursuant to the terms of the Transaction Agreement, on July 5, 2024, (i) Smurfit WestRock acquired Smurfit Kappa by means of a scheme of arrangement (the \u201cScheme\u201d), and each issued ordinary share of Smurfit Kappa was exchanged for one ordinary share of Smurfit WestRock, as a result of which Smurfit Kappa became a wholly owned subsidiary of Smurfit WestRock, and (ii) following the implementation of the Scheme, Merger Sub merged with and into WestRock (the \u201cMerger,\u201d and together with the Scheme, the \u201cCombination\u201d), with WestRock surviving the Merger and becoming a wholly owned subsidiary (the \u201cS",
+              "Pursuant to the Transaction Agreement, at the Merger Effective Time, each share of common stock, par value $0.01 per share, of WestRock (the \u201cWestRock Common Stock\u201d), issued and outstanding immediately prior to the Merger Effective Time (other than shares held by a holder of record who did not vote in favor of the approval and adoption of the Transaction Agreement (or consent thereto in writing) and properly demanded appraisal of such shares) , was cancelled and automatically converted into the right to receive , without interest, $5.00 in cash (the \u201cCash Consideration\u201d) and one validly issued",
+              "In addition, pursuant to the Transaction Agreement, at the Merger Effective Time: (i) each option to purchase shares of WestRock Common Stock (each a \u201cWestRock Option\u201d) granted under any equity plan of WestRock so designated under the Transaction Agreement (each, a \u201cWestRock Equity Plan\u201d) that was outstanding, unexercised and held by a current employee or independent contractor of WestRock or its subsidiaries as of immediately prior to the Merger Effective Time, whether or not then vested or exercisable, was assumed by Smurfit WestRock and was converted into an option to acquire (a) that numbe",
+              "(ii) each WestRock Option granted under any WestRock Equity Plan that was outstanding, unexercised and held by an individual who was not a current employee or independent contractor of WestRock or its subsidiaries as of immediately prior to the Merger Effective Time was cancelled in consideration for the right to receive, within ten business days following the Merger Effective Time, the Merger Consideration, without interest and less applicable withholding taxes, in respect of each net WestRock option share, as calculated in accordance with the Transaction Agreement subject to such WestRock Op",
+              "(iii) each outstanding award of restricted stock units that corresponds to a number of shares of WestRock Common Stock (each, a \u201cWestRock RSU Award\u201d) under any WestRock Equity Plan other than a WestRock Director RSU Award (as defined below) was assumed by Smurfit WestRock and was converted into (a) an award of restricted stock units corresponding to a number of Smurfit WestRock Shares (rounded down to the nearest whole number of shares) equal to the product obtained by multiplying (1) the number of shares of WestRock Common Stock subject to such WestRock RSU Award as of immediately prior to th",
+              "In the case of a performance-based WestRock RSU Award, the number of shares of WestRock Common Stock subject to such WestRock RSU Award as of immediately prior to the Merger Effective Time was determined by deeming the applicable performance goals for any performance period that had not been completed as of the Merger Effective Time to have been achieved at the greater of the target level and the average of the actual level of performance of similar awards over the last three years prior to the Closing Date, except that the performance goals for any performance-based WestRock RSU Award granted"
+            ],
+            "price": []
+          },
+          "price_windows": []
+        }
+      ]
+    },
+    {
+      "key": "TKO",
+      "company": "0001973266",
+      "company_name": "TKO Group Holdings, Inc.",
+      "for": "one share for one?",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2023-09-12",
+          "accession": "0001193125-23-233543",
+          "items": "1.01,2.01,2.03,3.03,5.01,5.02,5.03,5.05,9.01",
+          "chars": 35740,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 1,
+            "one share": 1,
+            "converted into": 4,
+            "exchange ratio": 0,
+            "closing price": 4,
+            "high": 0,
+            "low": 23,
+            "delist": 0
+          },
+          "sentences_found": {
+            "trading": 0,
+            "shares": 4,
+            "price": 4
+          },
+          "sentences": {
+            "trading": [],
+            "shares": [
+              "(iii) immediately following the Merger, the Company caused the Surviving Entity to be converted into a Delaware limited liability company (\u201cWWE LLC\u201d) and the Company became the sole managing member of WWE LLC (the \u201cConversion\u201d); and (iv) following the Conversion, the Company (x) contributed all of the equity interests of WWE LLC to TKO OpCo in exchange for 49% of the membership interests in TKO OpCo on a fully diluted basis, and (y) issued to EOC and certain of Endeavor\u2019s other subsidiaries a number of shares of the Company\u2019s Class B common stock, par value $0.00001 per share (the \u201cTKO Class B",
+              "At the effective time of the Merger (the \u201cEffective Time\u201d), (x) each outstanding share of WWE\u2019s Class A common stock, par value $0.01 per share (the \u201cWWE Class A Common Stock\u201d), and (y) each outstanding share of WWE\u2019s Class B common stock, par value $0.01 per share (the \u201cWWE Class B Common Stock,\u201d and together with the WWE Class A Common Stock, the \u201cWWE Common Stock\u201d), that was outstanding immediately prior to the Effective Time, but excluding any Cancelled WWE Shares, was, in each case, converted automatically into the right to receive one share of TKO Class A Common Stock.",
+              "In addition, at the Effective Time, (i) each award of WWE Restricted Stock Units (each, an \u201cRSU\u201d) outstanding immediately prior to the Effective Time (including each award of RSUs held following conversion of WWE Performance Stock Units granted as a part of WWE\u2019s annual grant cycle in 2023) (each a \u201c2023 PSU\u201d) as described below was converted into an award of restricted stock units, on the same terms and conditions as were applicable under the award of RSUs immediately prior to the Effective Time (including any provisions for acceleration), with respect to a number of shares of TKO Class A Com",
+              "Prior to the Effective Time, each award of 2023 PSUs was converted into an award of RSUs with respect to a number of shares of WWE Class A Common Stock subject to such award of 2023 PSUs (assuming that the performance condition was satisfied at target), with such RSUs vesting in three equal annal installments, on each of the first, second and third anniversaries of the grant date, subject to the applicable employee\u2019s continued employment or service through the applicable vesting date (and otherwise remaining subject to the same terms and conditions as were applicable under the award of 2023 PS"
+            ],
+            "price": [
+              "Each non-employee director will also receive an annual restricted stock unit award with a grant date value of $182,000, calculated based on the average closing price (as reported on the applicable stock exchange on which shares of TKO Class A Common Stock are traded for the 20 trading days preceding the date of grant or, if such shares have been trading for less than 20 days, the number of days these shares have been trading preceding the date of grant), entitling them to receive shares of TKO Class A Common Stock upon vesting.",
+              "Additionally, each non-employee director who was initially elected or appointed to the Board following the Closing Date will receive a grant of TKO Class A Common Stock with a grant date value, calculated based on the average closing price (as reported on the applicable stock exchange on which shares of TKO Class A Common Stock are traded for the 20 trading days preceding the date of grant or, if such shares have been trading for less than 20 days, the number of days these shares have been trading preceding the date of grant), equal to the product of $182,000, and a fraction calculated as foll",
+              "Emanuel received a grant of RSUs with respect to a number of shares of TKO Class A Common Stock equal to $40,000,000 divided by the closing price of TKO Class A Common Stock on the Closing Date.",
+              "Shapiro received a grant of RSUs with respect to a number of shares of TKO Class A Common Stock equal to $6,250,000 divided by the closing price of TKO Class A Common Stock on the Closing Date."
+            ]
+          },
+          "price_windows": [
+            "arket value of such shares on the Closing Date. Each non-employee director will also receive an annual restricted stock unit award with a grant date value of $182,000, calculated based on the average closing price (as reported on the applicable stock exchange on which shares of TKO Class A Common Stock are traded for the 20 trading days preceding the date of grant or, if such shares have been trading for less than 20 days, the number of days these shares have been trading preceding the date of grant), entitling them to receive shares of TKO Class A Common Stock upon vesting. Additionally, each non-employee director who was initially elected or appointed to the Board following the Closing Date will receive a grant of TKO Class A Common Stock with a grant date value, calculated based on the average closing price (as reported on the applicable stock exchange on which shares of TKO Class A Common Stock are traded for the 20 trading days preceding the date of grant or, if such shares have been trading for less than 20 days, the number of days these shares have been trading preceding the date of grant), equal to the product of $182,000, and a fraction calculated as follows: (i) before the Company\u2019s first annual shareholder meeting, the numerator of which is (x) the number of days between the Closing Date and the anticipated date of the Company\u2019s first annual shareholder meeting (as determined by the Board) minus (y) the number of days in the period beginning on the date of the effective time and ending on such non-employee director\u2019s start date, and the denominator of this fracti",
+            ". Equity Awards Following the consummation of the Transactions, Mr. Emanuel received a grant of RSUs with respect to a number of shares of TKO Class A Common Stock equal to $40,000,000 divided by the closing price of TKO Class A Common Stock on the Closing Date. The RSUs will vest in four equal installments on each of the one-year, two-year, three-year and four-year anniversaries of the Closing Date, subject to his continued employment through the applicable vesting date. Following the consummation of the Transactions, Mr. Shapiro received a grant of RSUs with respect to a number of shares of TKO Class A Common Stock equal to $6,250,000 divided by the closing price of TKO Class A Common Stock on the Closing Date. The RSUs will vest on the one-year anniversary of the Closing Date, subject to his continued employment through the vesting date. Related Person Transactions Vincent K. McMahon On April 2, 2023, concurrently with the execution of the Transaction Agreement, Endeavor and Mr. McMahon entered into a stockholders agreement (the \u201cStockholders Agreement\u201d), pursuant to which, among other things and subject to certain exceptions set forth therein, Mr. McMahon agreed: \u2022 not to transfer shares of WWE Common Stock prior to completion of the Transactions; \u2022 to provide customary assistance in respect of any required regulatory filings and comply with the \u201cclear skies\u201d provision of the transaction agreement; and \u2022 following the completion of the Transactions, to provide Endeavor with a right of first offer in respect of the transfer of his shares of common stock, subject to certa"
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2023-09-29",
+          "accession": "0001193125-23-247481",
+          "items": "8.01",
+          "chars": 7178,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 1,
+            "one share": 0,
+            "converted into": 0,
+            "exchange ratio": 0,
+            "closing price": 0,
+            "high": 0,
+            "low": 5,
+            "delist": 0
+          },
+          "sentences_found": {
+            "trading": 0,
+            "shares": 0,
+            "price": 0
+          },
+          "sentences": {
+            "trading": [],
+            "shares": [],
+            "price": []
+          },
+          "price_windows": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2023-11-01",
+          "accession": "0001193125-23-268188",
+          "items": "2.02,9.01",
+          "chars": 3900,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 1,
+            "one share": 0,
+            "converted into": 0,
+            "exchange ratio": 0,
+            "closing price": 0,
+            "high": 0,
+            "low": 3,
+            "delist": 0
+          },
+          "sentences_found": {
+            "trading": 0,
+            "shares": 0,
+            "price": 0
+          },
+          "sentences": {
+            "trading": [],
+            "shares": [],
+            "price": []
+          },
+          "price_windows": []
+        }
+      ]
+    },
+    {
+      "key": "DINO",
+      "company": "0001915657",
+      "company_name": "HF Sinclair Corp",
+      "for": "one share for one?",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2022-03-14",
+          "accession": "0001193125-22-074381",
+          "items": "1.01,2.01,3.01,3.02,3.03,5.02,5.03,7.01,8.01,9.01",
+          "chars": 41747,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 4,
+            "one share": 0,
+            "converted into": 2,
+            "exchange ratio": 0,
+            "closing price": 0,
+            "high": 0,
+            "low": 29,
+            "delist": 2
+          },
+          "sentences_found": {
+            "trading": 5,
+            "shares": 2,
+            "price": 0
+          },
+          "sentences": {
+            "trading": [
+              "At the effective time of the HFC Merger (as defined in Item 2.01 of this Current Report on Form 8-K (\u201cCurrent Report\u201d)), HollyFrontier became a wholly-owned subsidiary of HF Sinclair, and HF Sinclair replaced HollyFrontier as the public company trading on the New York Stock Exchange (\u201cNYSE\u201d) under the symbol \u201cDINO.\u201d This Current Report is being filed for the purpose of establishing HF Sinclair as the successor issuer to HollyFrontier pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d), and to disclose certain other matters.",
+              "Pursuant to Rule 12g-3(a) under the Exchange Act, shares of HF Sinclair common stock, par value $.01 per share (\u201cHF Sinclair Common Stock\u201d), are deemed registered under Section 12(b) of the Exchange act as the common stock of the successor issuer and will begin trading at the start of trading on March 15, 2022 under the symbol \u201cDINO\u201d.",
+              "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard;",
+              "In connection with the HFC Transactions, HF Sinclair assumed HollyFrontier\u2019s listing on the NYSE and changed its name from \u201cHippo Parent Corporation\u201d to \u201cHF Sinclair Corporation.\u201d The shares of HF Sinclair Common Stock were approved for listing on the NYSE and will begin trading at the start of trading on March 15, 2022, and will trade under the symbol \u201cDINO\u201d with a new CUSIP number 403949 100.",
+              "Securities and Exchange Commission (the \u201cCommission\u201d) an application on Form 25 to delist the HFC Common Stock from the NYSE and deregister the HFC Common Stock under Section 12(b) of the Exchange Act."
+            ],
+            "shares": [
+              "In connection with the HFC Transactions, as more fully described in the Signing 8-K and Item 3.03 of this Current Report, each share of common stock of HollyFrontier, par value $.01 per share (\u201cHFC Common Stock\u201d), issued and outstanding immediately prior to the Effective Time (as defined in the Agreement) (other than treasury shares which were cancelled pursuant to the Agreement) was automatically converted into one validly issued, fully paid and nonassessable share of HF Sinclair Common Stock.",
+              "At the Effective Time of the HFC Transactions, each share of HFC Common Stock issued and outstanding immediately prior to the Effective Time (other than treasury shares which were cancelled pursuant to the Agreement) was automatically converted into one validly issued, fully paid and nonassessable share of HF Sinclair Common Stock, having the same designations, rights, powers, and preferences and the qualifications, limitations, and restrictions as a share of HFC Common Stock immediately prior to the Effective Time."
+            ],
+            "price": []
+          },
+          "price_windows": []
+        }
+      ]
+    },
+    {
+      "key": "RCM",
+      "company": "0001910851",
+      "company_name": "R1 RCM Inc. /DE",
+      "for": "one share for one?",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2022-06-21",
+          "accession": "0001193125-22-177741",
+          "items": "1.01,1.02,2.01,2.03,3.01,3.02,3.03,5.01,5.02,5.03,7.01,9.01",
+          "chars": 57652,
+          "plain_words": {
+            "regular-way": 1,
+            "began trading": 0,
+            "ticker": 1,
+            "symbol": 4,
+            "one share": 1,
+            "converted into": 2,
+            "exchange ratio": 0,
+            "closing price": 0,
+            "high": 0,
+            "low": 27,
+            "delist": 2
+          },
+          "sentences_found": {
+            "trading": 5,
+            "shares": 2,
+            "price": 0
+          },
+          "sentences": {
+            "trading": [
+              "Immediately prior to the consummation of the Holding Company Reorganization, the name of Old R1 RCM was changed to \u201cR1 RCM Holdco Inc.\u201d and the name of the Company was changed to \u201cR1 RCM Inc.\u201d The shares of Company Common Stock, as successor to Old R1 RCM, will begin trading on The Nasdaq Global Select Market (\u201cNasdaq\u201d) under the symbol \u201cRCM\u201d on June 22, 2022.",
+              "The shares of Old R1 RCM Common Stock, which trade under the symbol \u201cRCM\u201d on Nasdaq, will be suspended from trading on Nasdaq, prior to the open of trading on June 22, 2022.",
+              "Shares of Company Common Stock will continue regular-way trading on Nasdaq using Old R1 RCM\u2019s trading history under the ticker symbol \u201cRCM\u201d immediately following the suspension of trading of Old R1 RCM Common Stock.",
+              "NOTICE OF DELISTING OR FAILURE TO SATISFY A CONTINUED LISTING RULE OR STANDARD;",
+              "Securities and Exchange Commission (the \u201c Commission \u201d) an application on Form 25 to delist the Old R1 RCM Common Stock from Nasdaq and deregister the shares of Old R1 RCM Common Stock under Section 12(b) of the Exchange Act."
+            ],
+            "shares": [
+              "Pursuant to the Transaction Agreement, each issued and outstanding share of Old R1 RCM Common Stock as of immediately prior to the Holding Company Reorganization was converted into one share of Company Common Stock.",
+              "In addition, pursuant to the Transaction Agreement and the Assignments, each outstanding warrant to purchase shares of Old R1 RCM Common Stock was converted into a warrant to purchase shares of Company Common Stock with substantially the same terms and conditions as applied to such warrant prior to the closing date."
+            ],
+            "price": []
+          },
+          "price_windows": []
+        }
+      ]
+    },
+    {
+      "key": "AZPN",
+      "company": "0001897982",
+      "company_name": "Aspen Technology, Inc.",
+      "for": "one share for one?",
+      "documents": [
+        {
+          "form": "8-K12B",
+          "filed": "2022-05-17",
+          "accession": "0001140361-22-019477",
+          "items": "1.01,2.01,2.03,3.01,3.02,3.03,5.02,8.01,9.01",
+          "chars": 27560,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 1,
+            "one share": 0,
+            "converted into": 1,
+            "exchange ratio": 0,
+            "closing price": 0,
+            "high": 0,
+            "low": 11,
+            "delist": 3
+          },
+          "sentences_found": {
+            "trading": 3,
+            "shares": 1,
+            "price": 0
+          },
+          "sentences": {
+            "trading": [
+              "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard;",
+              "Accordingly, on May 16, 2022, Former AspenTech notified NASDAQ of its intent to remove the Former AspenTech common stock from listing on NASDAQ and requested that NASDAQ file with the SEC an application on Form 25 to report the delisting of the Former AspenTech common stock from NASDAQ.",
+              "On May 16, 2022, in accordance with Former AspenTech\u2019s request, NASDAQ filed the Form 25 with the SEC in order to provide notification of such delisting of the Former AspenTech common stock under Section 12(b) of the Exchange Act."
+            ],
+            "shares": [
+              "As a result of the Merger, each issued and outstanding share of Former AspenTech common stock as of immediately prior to the effective time of the Merger (other than Excluded Shares (as defined in the Transaction Agreement), which were cancelled without consideration, and Dissenting Shares (as defined in the Transaction Agreement)) were converted into the right to receive (i) $87.69 in cash (calculated by dividing $6,014,000,000 by the number of outstanding shares of Former AspenTech common stock as of the closing of the Transactions on a fully diluted basis) and (ii) 0.42 shares of New AspenT"
+            ],
+            "price": []
+          },
+          "price_windows": []
+        }
+      ]
+    },
+    {
+      "key": "ISCA",
+      "company": "0000051548",
+      "company_name": "INTERNATIONAL SPEEDWAY CORP",
+      "for": "a price stated in a filing of the time",
+      "documents": [
+        {
+          "form": "10-K",
+          "filed": "2017-01-27",
+          "accession": "0000051548-17-000008",
+          "items": "",
+          "chars": 303817,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 2,
+            "one share": 2,
+            "converted into": 0,
+            "exchange ratio": 0,
+            "closing price": 0,
+            "high": 29,
+            "low": 142,
+            "delist": 0
+          },
+          "sentences_found": {
+            "trading": 1,
+            "shares": 1,
+            "price": 1
+          },
+          "sentences": {
+            "trading": [
+              "The class A common stock is traded on the NASDAQ National Market System under the symbol \u201cISCA.\u201d The class B common stock is traded on the Over-The-Counter Bulletin Board under the symbol \u201cISCB.OB\u201d and, at the option of the holder, is convertible to class A common stock at any time."
+            ],
+            "shares": [
+              "Class B Common Stock is convertible into Class A Common Stock, in whole or in part, at any time at the option of the holder on the basis of one share of Class A Common Stock for each share of Class B Common Stock converted."
+            ],
+            "price": [
+              "YES \u00a8 NO \u00fd The aggregate market value of the voting stock held by nonaffiliates of the registrant as of May 31, 2016 was $901,001,669.53 based upon the last reported sale price of the Class A Common Stock on the NASDAQ National Market System on Thursday, May 31, 2016 and the assumption that all directors and executive officers of the Company, and their families, are affiliates."
+            ]
+          },
+          "price_windows": [
+            "y time. As of November 30, 2016 , 11 Table of Contents there were approximately 1,934 record holders of class A common stock and approximately 344 record holders of class B common stock. The reported high and low sales prices or high and low bid information, as applicable, for each quarter indicated are as follows: ISCA ISCB.OB(1) High Low High Low Fiscal 2015 First Quarter $ 32.65 $ 28.54 $ 32.50 $ 30.75 Second Quarter 38.27 30.25 37.85 31.35 Third Quarter 38.06 28.96 37.23 31.52 Fourth Quarter 37.87 30.99 37.77 31.25 Fiscal 2016 First Quarter $ 36.40 $ 29.71 $ 37.77 $ 30.40 Second Quarter 37.80 31.75 37.00 32.08 Third Quarter 36.23 30.30 35.03 32.63 Fourth Quarter 38.05 30.05 37.43 31.23 (1) ISCB quotations were obtained from the OTC Bulletin Board and represent prices between dealers and do not include mark-up, mark-down or commission. Such quotations do not necessarily represent actual transactions. 12 Table of Contents Stock Purchase Plan An important component of our capital allocation strategy is returning capital to shareholders. We have solid operating margins that generate substantial operating cash flow. Using these internally generated proceeds, we have returned a significant amount of capital to shareholders primarily through our share repurchase program. The Company has a share repurchase program (\u201cStock Purchase Plan\u201d) under which it is authorized to purchase up to $330.0 million of its outstanding Class A common shares. In November 2016, the Company's Board of Directors expanded its Stock Purchase Plan by an incremental $200.0 million bringing its total curr"
+          ]
+        },
+        {
+          "form": "10-K",
+          "filed": "2018-01-26",
+          "accession": "0000051548-18-000008",
+          "items": "",
+          "chars": 320736,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 2,
+            "one share": 2,
+            "converted into": 0,
+            "exchange ratio": 0,
+            "closing price": 0,
+            "high": 29,
+            "low": 153,
+            "delist": 0
+          },
+          "sentences_found": {
+            "trading": 1,
+            "shares": 1,
+            "price": 1
+          },
+          "sentences": {
+            "trading": [
+              "The class A common stock is traded on the NASDAQ National Market System under the symbol \u201cISCA.\u201d The Class B common stock is traded on the Over-The-Counter Bulletin Board under the symbol \u201cISCB.OB\u201d and, at the option of the holder, is convertible to Class A common stock at any time."
+            ],
+            "shares": [
+              "Class B Common Stock is convertible into Class A Common Stock, in whole or in part, at any time at the option of the holder on the basis of one share of Class A Common Stock for each share of Class B Common Stock converted."
+            ],
+            "price": [
+              "YES \u00a8 NO \u00fd The aggregate market value of the voting stock held by nonaffiliates of the registrant as of May 31, 2017 was $915,487,926.10 based upon the last reported sale price of the Class A Common Stock on the NASDAQ National Market System on Wednesday, May 31, 2017 and the assumption that all directors and executive officers of the Company, and their families, are affiliates."
+            ]
+          },
+          "price_windows": [
+            " A common stock at any time. As of November 30, 2017 , there were approximately 1,847 record holders of Class A common stock and approximately 290 record holders of Class B common stock. The reported high and low sales prices or high and low bid information, as applicable, for each quarter indicated are as follows: ISCA ISCB.OB(1) High Low High Low Fiscal 2016 First Quarter $ 36.40 $ 29.71 $ 37.77 $ 30.40 Second Quarter 37.80 31.75 37.00 32.08 Third Quarter 36.23 30.30 35.03 32.63 Fourth Quarter 38.05 30.05 37.43 31.23 Fiscal 2017 First Quarter $ 39.95 $ 34.70 $ 39.11 $ 35.72 Second Quarter 40.31 34.80 41.50 34.25 Third Quarter 38.50 32.25 36.75 33.10 Fourth Quarter 41.60 34.20 41.10 35.32 (1) ISCB quotations were obtained from the OTC Bulletin Board and represent prices between dealers and do not include mark-up, mark-down or commission. Such quotations do not necessarily represent actual transactions. 12 Table of Contents Stock Purchase Plan An important component of our capital allocation strategy is returning capital to shareholders. We have solid operating margins that generate substantial operating cash flow. Using these internally generated proceeds, we have returned a significant amount of capital to shareholders primarily through our share repurchase program (\u201cStock Purchase Plan\u201d) under which the Company is authorized to purchase up to $530.0 million of its outstanding Class A common shares. The timing and amount of any shares repurchased under the Stock Purchase Plan will depend on a variety of factors, including price, corporate and regulatory requirements, capi"
+          ]
+        },
+        {
+          "form": "10-K",
+          "filed": "2019-01-25",
+          "accession": "0000051548-19-000005",
+          "items": "",
+          "chars": 347707,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 2,
+            "one share": 2,
+            "converted into": 0,
+            "exchange ratio": 0,
+            "closing price": 0,
+            "high": 32,
+            "low": 171,
+            "delist": 0
+          },
+          "sentences_found": {
+            "trading": 1,
+            "shares": 2,
+            "price": 1
+          },
+          "sentences": {
+            "trading": [
+              "The class A common stock is traded on the NASDAQ National Market System under the symbol \u201cISCA.\u201d The Class B common stock is traded on the Over-The-Counter Bulletin Board under the symbol \u201cISCB.OB\u201d and, at the option of the holder, is convertible to Class A common stock at any time."
+            ],
+            "shares": [
+              "The aforementioned, unused grandstand ticket can be exchanged for a same-series ticket of equal or lesser face value based on event and seating location availability, with the exception of the Daytona 500.",
+              "Class B Common Stock is convertible into Class A Common Stock, in whole or in part, at any time at the option of the holder on the basis of one share of Class A Common Stock for each share of Class B Common Stock converted."
+            ],
+            "price": [
+              "YES \u00a8 NO \u00fd The aggregate market value of the voting stock held by nonaffiliates of the registrant as of May 31, 2018 was $1,058,218,255.60 based upon the last reported sale price of the Class A Common Stock on the NASDAQ National Market System on Wednesday, May 31, 2018 and the assumption that all directors and executive officers of the Company, and their families, are affiliates."
+            ]
+          },
+          "price_windows": [
+            " A common stock at any time. As of November 30, 2018 , there were approximately 1,776 record holders of Class A common stock and approximately 269 record holders of Class B common stock. The reported high and low sales prices or high and low bid information, as applicable, for each quarter indicated are as follows: ISCA ISCB.OB(1) High Low High Low Fiscal 2017 First Quarter $ 39.95 $ 34.70 $ 39.11 $ 35.72 Second Quarter 40.31 34.80 41.50 34.25 Third Quarter 38.50 32.25 36.75 33.10 Fourth Quarter 41.60 34.20 41.10 35.32 Fiscal 2018 First Quarter $ 47.45 $ 38.55 $ 46.61 $ 38.61 Second Quarter 45.95 37.17 44.50 38.50 Third Quarter 49.95 41.80 46.50 41.76 Fourth Quarter 45.59 35.12 45.00 35.37 (1) ISCB quotations were obtained from the OTC Bulletin Board and represent prices between dealers and do not include mark-up, mark-down or commission. Such quotations do not necessarily represent actual transactions. 14 Table of Contents Stock Purchase Plan An important component of our capital allocation strategy is returning capital to shareholders. We have solid operating margins that generate substantial operating cash flow. Using these internally generated proceeds, we have returned a significant amount of capital to shareholders primarily through our share repurchase program (\u201cStock Purchase Plan\u201d) under which the Company is authorized to purchase up to $530.0 million of its outstanding Class A common shares. The timing and amount of any shares repurchased under the Stock Purchase Plan will depend on a variety of factors, including price, corporate and regulatory requirements, capi"
+          ]
+        },
+        {
+          "form": "DEFM14A",
+          "filed": "2019-09-17",
+          "accession": "0001140361-19-016819",
+          "items": "",
+          "chars": 825562,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 10,
+            "one share": 0,
+            "converted into": 20,
+            "exchange ratio": 0,
+            "closing price": 15,
+            "high": 37,
+            "low": 292,
+            "delist": 6
+          },
+          "sentences_found": {
+            "trading": 7,
+            "shares": 33,
+            "price": 16
+          },
+          "sentences": {
+            "trading": [
+              "Waivers 88 Effect of Breach by Certain Individuals 88 AGREEMENTS INVOLVING COMMON STOCK 89 Rollover Commitment Letter 89 BZF Restructuring Agreements 89 PROVISIONS FOR UNAFFILIATED SHAREHOLDERS 91 ii TABLE OF CONTENTS PAGE IMPORTANT INFORMATION REGARDING INTERNATIONAL SPEEDWAY CORPORATION 92 Company Background 92 Directors and Executive Officers 93 Prior Public Offerings 96 Historical Selected Financial Information 97 Book Value Per Share 99 Market Price of the Company Common Stock 99 Dividends 99 Issuer Purchases of Equity Securities 99 Security Ownership of Management and Certain Beneficial ",
+              "For a discussion of Parent\u2019s obligation to cause the Rollover Shareholders to vote all of their shares of Company Common Stock in favor of the Merger Agreement Proposal, see \u201c The Merger Agreement \u2013 Rollover Shareholder Voting Obligations. \u201d Q: What effects will the Merger have on shares of Class A Common Stock and Class B Common Stock of International Speedway Corporation? A: The shares of Class A Common Stock are currently registered under the Exchange Act and are listed on Nasdaq under the symbol \u201cISCA.\u201d The shares of Class B Common Stock are currently registered under the Exchange Act and ",
+              "The shares of Class A Common Stock are currently registered under the Exchange Act and are listed on Nasdaq under the symbol \u201cISCA.\u201d The shares of Class B Common Stock are currently registered under the Exchange Act and are quoted on the OTC under the symbol \u201cISCB.\u201d As a result of the Merger, the Company will be a privately held corporation and there will be no public market for its shares.",
+              "Other Covenants The Merger Agreement contains additional agreements among and obligations of Parent, Merger Sub and the Company, relating to (among other things): \u2022 the filing of this proxy statement and the Schedule 13E-3 with the SEC; \u2022 providing notices of breaches of the Merger Agreement that could result in a condition to the closing of the Merger failing to be satisfied; \u2022 public announcements with respect to the Merger Agreement and the transaction contemplated thereby, including the Merger; \u2022 reporting under Section 16 of the Exchange Act; \u2022 cooperation regarding certain outstanding in",
+              "BECAUSE OF THE COMPLEXITY OF THE PROVISIONS OF FLORIDA LAW RELATING TO DISSENTERS\u2019 APPRAISAL RIGHTS, SHAREHOLDERS WHO ARE CONSIDERING DISSENTING FROM THE MERGER ARE URGED TO CONSULT THEIR OWN LEGAL ADVISORS. 105 TABLE OF CONTENTS DELISTING AND DEREGISTRATION OF COMMON STOCK If the Merger is completed, the shares of Class A Common Stock will cease to be listed on Nasdaq, the shares of Class B Common Stock will cease to be quoted on the OTC and price quotations with respect to sales of shares of Company Common Stock in the public market will no longer be available.",
+              "Regulatory Matters A-40 Section 5.06 Access A-41 Section 5.07 Notification of Certain Matters A-41 Section 5.08 Public Announcements A-41 Section 5.09 Directors\u2019 and Officers\u2019 Indemnification A-42 Section 5.10 Certain Litigation A-43 Section 5.11 Merger Sub Shareholder Approval A-43 Section 5.12 Rule 16b-3 A-43 Section 5.13 Financing A-43 Section 5.14 Cooperation as to Certain Indebtedness A-46 Section 5.15 Takeover Statutes A-47 Section 5.16 Stock Exchange Delisting A-47 Section 5.17 Commitments of Parent A-47 Section 5.18 Voting Matters A-47 Section 5.19 FCC Approvals A-48 ARTICLE VI CONDITI",
+              "Prior to the Closing, the Company and Parent shall cooperate and use their respective reasonable best efforts to take, or cause to be taken, all actions, and do or cause to be done all things, reasonably necessary on its part under applicable Law and the rules and policies of Nasdaq to enable the delisting of the shares of Class A Common Stock from Nasdaq and the deregistration of the shares of Company Common Stock under the Exchange Act as promptly as practicable after the Effective Time."
+            ],
+            "shares": [
+              "If the Merger is completed, and upon the satisfaction of the conditions set forth in the Merger Agreement, holders of Company Common Stock (other than holders who have elected to dissent from the Merger and seek appraisal rights and holders of the Rollover Shares (as defined below)) will be entitled to receive $45.00 in cash for each share held (the \u201cMerger Consideration\u201d).",
+              "The Merger Agreement Proposal You are being asked to consider and vote upon a proposal to approve the Merger Agreement, which provides that at the closing of the Merger, Merger Sub will be merged with and into the Company, and each share of our Class A common stock, par value $0.01 per share (the \u201cClass A Common Stock\u201d), and Class B common stock, par value $0.01 per share (the \u201cClass B Common Stock,\u201d and together with the Class A Common Stock, the \u201cCompany Common Stock\u201d), issued and outstanding prior to the effective time of the Merger, other than shares owned by Parent and Merger Sub (includi",
+              "Upon completion of the Merger, each share of Company Common Stock issued and outstanding immediately prior to the effective time of the Merger, other than shares owned by Parent and Merger Sub (including the Rollover Shares as defined in \u201c Special Factors-Certain Effects of the Merger \u201d), shares owned by the Company as treasury stock and Dissenting Shares will immediately be converted into the right to receive the Merger Consideration, without interest and less applicable withholding taxes and, when so converted, will automatically be canceled and will cease to exist.",
+              "Any restricted share award opportunities may be converted into the opportunity to receive cash awards with an equivalent value based on the Merger Consideration and such cash awards will vest and become payable on May 1, 2020. \u2022 Outstanding Company Options held by a current director will be converted into the right to receive a payment in cash equal to the product of (i) the excess, if any, of the Merger Consideration over the applicable exercise price per share of Company Common Stock of such Company Option, multiplied by (ii) the number of shares of Company Common Stock underlying such Compa",
+              "Q: What will shareholders receive in the Merger? A: If the Merger is completed, shareholders will be entitled to receive $45.00 in cash for each share of Company Common Stock issued and outstanding immediately prior to the effective time of the Merger without interest and less applicable withholding taxes, other than shares owned by Parent and Merger Sub (including the Rollover Shares), shares owned by the Company as treasury stock and Dissenting Shares.",
+              "Q: What happens if I sell my shares of Company Common Stock before completion of the Merger? A: If you transfer your shares of Company Common Stock, you will have transferred your right to receive the Merger Consideration in the Merger.",
+              "So, if you transfer your shares of Company Common Stock after the record date but before the special meeting, you will have transferred your right to receive the Merger Consideration in the Merger, but retained the right to vote at the special meeting.",
+              "Upon consummation of the Merger: \u2022 each share of Company Common Stock issued and outstanding immediately prior to the effective time of the Merger, other than shares owned by Parent and Merger Sub (including the Rollover Shares), shares owned by the Company as treasury stock and Dissenting Shares will be converted into the right to receive the Merger Consideration, without interest and less applicable withholding taxes and, when so converted, will automatically be canceled and will cease to exist; and \u2022 each Company Option with respect to shares of Company Common Stock that is outstanding as o",
+              "As described below under \u201c The Merger Agreement\u2014Treatment of Company Equity Awards ,\u201d at the effective time of the Merger, all unvested Company Restricted Shares that are not held by a Rollover Shareholder and Company Options will vest and the holder thereof will receive the Merger Consideration in exchange for each underlying award (less the applicable exercise price in the case of Company Options). 59 TABLE OF CONTENTS The following table provides information for each of the Company\u2019s non-employee directors regarding the aggregate number of Company Restricted Shares that have not vested and ",
+              "Any restricted share award opportunities previously made available to the executives may be converted into the opportunity to receive cash awards with an equivalent value based on the Merger Consideration and such cash awards will vest and become payable on May 1, 2020.",
+              "Federal Income Tax Consequences of the Merger The following is a discussion of the material U.S. federal income tax consequences of the Merger to holders of Company Common Stock, other than Rollover Shareholders, whose shares are exchanged for cash pursuant to the Merger.",
+              "In the Merger, Company Common Stock, other than shares owned by Parent and Merger Sub, including the Rollover Shares, shares owned by the Company as treasury stock and Dissenting Shares, will be converted into the right to receive the Merger Consideration, without interest and less applicable withholding taxes and, when so converted, will automatically be canceled and will cease to exist.",
+              "The Merger will become effective when the articles of merger has been duly filed with the Department of State of the State of Florida in accordance with the FBCA or at such other subsequent date or time as Parent and the Company may agree and specify in the articles of merger in accordance with the FBCA. 75 TABLE OF CONTENTS Effect of the Merger on the Common Shares of the Company and Merger Sub At the effective time of the Merger, each share of Company Common Stock that is issued and outstanding immediately prior to the effective time of the Merger, other than shares owned by Parent and Merge",
+              "At the effective time of the Merger, each Dissenting Share that is issued and outstanding immediately prior to the effective time will not be converted into the right to receive the Merger Consideration, unless and until the shareholder loses its rights as a dissenting shareholder."
+            ],
+            "price": [
+              "The material factors that led the Special Committee to conclude that the Merger Agreement is fair included: \u2022 the current and historical prices of the Company Common Stock, including the facts that the per share Merger Consideration of $45.00 represents a premium of approximately 15.2% over the closing price of the Class A Common Stock of $39.06 on November 9, 2018 (the unaffected share price prior to the public announcement of the initial Parent proposal), and approximately 20.8% over the volume weighted average price of the Class A Common Stock for the thirty-day period prior to the public a",
+              "The letter indicated that Parent was proposing to acquire all of the outstanding shares of Class A Common Stock and Class B Common Stock of the Company not owned by the controlling shareholders of Parent for a purchase price of $42.00 per share in cash.",
+              "Such materials also included a preliminary analysis of the implied premia represented by the cash consideration of $18.00 per share of SMI common stock contemplated by the SMI Buyout Proposal relative to (1) $13.70, the closing share price of SMI common stock on April 22, 2019 and (2) $14.21, the volume weighted average closing price of SMI common stock for the 30-day period ending on April 22, 2019, which such analysis indicated that the $18.00 per share consideration represented a 31.4% and 26.6% premium to such closing prices of SMI common stock, respectively.",
+              "(C) that the expired motorsports tax provision is currently being considered by Congress, but may not be further extended and (D) the potential loss to operating income relating to the Sponsor Bankruptcy (collectively, the \u201cOngoing Business Pressures\u201d); \u2022 the current and historical prices of the Company Common Stock, including the facts that the per share Merger Consideration of $45.00 represents a premium of approximately 15.2% over the closing price of the Class A Common Stock of $39.06 on November 9, 2018 (the unaffected share price prior to the public announcement of the initial Parent pro",
+              "The various analyses summarized below were based on the closing price of $43.96 per share of the Company\u2019s Class A Common Stock as of May 20, 2019 (the last practical date prior to the meeting of the Board), and are not necessarily indicative of current market conditions.",
+              "DBO observed the following: Applicable Period Low / High Closing Prices Q3 Stub Unaffected Period $35.18 \u2013 $39.50 30 Day Unaffected Period $35.18 \u2013 $39.50 LTM Unaffected Period $35.18 \u2013 $47.15 DBO also noted that the Company\u2019s Class A Common Stock closed at $39.06 on November 9, 2018 and that the maximum intraday trading price for the Company\u2019s Class A Common Stock during the LTM Unaffected Period was $49.95.",
+              "DBO analyzed the value of the per share Merger Consideration in relation to certain per share closing prices of the Company\u2019s Class A Common Stock.",
+              "This analysis indicated that the value of the per share Merger Consideration represented a 15.2% premium to the closing price of $39.06 per share of the Company\u2019s Class A Common Stock on November 9, 2018 and a 20.8% premium to the volume-weighted average closing price of $37.27 per share of the Company\u2019s Class A Common Stock during the 30 Day Unaffected Period.",
+              "DBO also separately calculated the implied premia represented by the cash consideration of $18.00 per share of SMI common stock contemplated by the SMI Buyout Proposal relative to (1) $13.70, the closing share price of SMI common stock on April 22, 2019, the last trading day prior to SMI\u2019s receipt of the SMI Buyout Proposal and (2) $14.21, the volume weighted average closing price of SMI common stock for the 30-day period ending on April 22, 2019.",
+              "DBO noted that $18.00 per share consideration contemplated by the SMI Buyout Proposal represented a 31.4% and 26.6% premium to such closing prices of SMI common stock, respectively.",
+              "(x) an analysis of the price per share of Company Common Stock as of October 26, 2018 in relation to (1) the low and high closing prices per share of Company Common Stock for the 52-week period ended October 26, 2018 and (2) the volume weighted average price (the \u201cVWAP\u201d) of the Company Common Stock during the period from October 8, 2018 to October 26, 2018 and the one month, three month, six month, one year, three year and five year periods ended October 26, 2018;",
+              "(xii) based on information in public filings relating to selected transactions and information Goldman Sachs obtained from Thomson Reuters SDC, Bloomberg and Refinitiv, premiums paid analyses of the Company related to (1) the acquisition premia for selected all-cash acquisition transactions announced during the time period from 2010 to 2018 involving a public company based in the United States as the target where the disclosed enterprise values for the transaction was greater than $1 billion and less than $5 billion, which such analyses indicated a median premium of the price paid in the trans",
+              "The March 25 Presentation The presentation that representatives of Goldman Sachs sent to the management of NASCAR on March 25, 2019 updated certain of the financial and financing considerations and implications presented in the prior presentations, including: (i) based on information Goldman Sachs obtained from Bloomberg, a financial analysis of hypothetical prices per share for Company Common Stock for the Company standalone absent a NASCAR proposal and at $39.06, the undisturbed closing price per share of Company Common Stock as of November 9, 2018, the last full trading day prior to the pub",
+              "The Controlling Purchaser Group Members believe, however, that the Merger is substantively and procedurally fair to the Company\u2019s unaffiliated shareholders based on the following factors, among others: \u2022 the Merger Consideration of $45.00 per share in cash represents a premium of approximately 15.2% and 15.1% over the last trading price for the Class A Common Stock and Class B Common Stock, respectively, before Parent\u2019s proposal to acquire the Company was announced on November 9, 2018, and a premium of 2.0% and 2.9% over the last trading price for the Class A Common Stock and Class B Common St"
+            ]
+          },
+          "price_windows": [
+            "r included: \u2022 the current and historical prices of the Company Common Stock, including the facts that the per share Merger Consideration of $45.00 represents a premium of approximately 15.2% over the closing price of the Class A Common Stock of $39.06 on November 9, 2018 (the unaffected share price prior to the public announcement of the initial Parent proposal), and approximately 20.8% over the volume weighted average price of the Class A Common Stock for the thirty-day period prior to the public announcement of the initial Parent proposal; \u2022 that the Special Committee was able to negotiate an effective increase in the Merger Consideration of $3.00 from the per share consideration offered in the initial Parent proposal, representing an increase of approximately 7.1%, notwithstanding the ongoing headwinds to the business described below during the negotiation period; \u2022 the Special Committee\u2019s consideration of the risks and potential likelihood of achieving greater value for the Company\u2019s public shareholders by pursuing strategic alternatives to the Merger, including continuing as an independent public company and pursuing the Company\u2019s management plan, relative to the benefits of the Merger. In this regard, the Special Committee took into account that the France Family Group had an effective veto over any alternative extraordinary transaction and that Parent stated in its initial proposal on November 9, 2018 that it and its affiliates would like to re-invest in the sport and industry and would not vote for any alternative sale, merger or other extraordinary corporate transa",
+            "per share of SMI common stock contemplated by the SMI Buyout Proposal relative to (1) $13.70, the closing share price of SMI common stock on April 22, 2019 and (2) $14.21, the volume weighted average closing price of SMI common stock for the 30-day period ending on April 22, 2019, which such analysis indicated that the $18.00 per share consideration represented a 31.4% and 26.6% premium to such closing prices of SMI common stock, respectively. These calculations utilized the same methodology as described in \u201c \u2014Opinion of Financial Advisor to the Special Committee\u2014Premiums Paid Analysis \u201d. Although SMI is not identical or directly comparable to the Company, SMI is publicly traded with a controlling shareholder and with operations and/or other criteria, such as lines of business, markets, business risks and growth prospects, that for purposes of its analysis, DBO considered similar to those of the Company. A copy of DBO\u2019s April 25, 2019 materials furnished to the Special Committee is filed as Exhibit (c)(8) to the Schedule 13E-3. On May 20, 2019, the members of the Board other than Mr. France, Ms. Kennedy and Mr. Brian Z. France had a conference call, with representatives of Wachtell Lipton, DBO and Company management also in attendance, in order to receive an update regarding the status of the transaction. Mr. Brown reviewed with the other members of the Board present the Special Committee\u2019s negotiation process with respect to the transaction. At the Special Committee\u2019s request, the representatives of DBO then provided their preliminary perspectives regarding financial aspec",
+            "ressures\u201d); \u2022 the current and historical prices of the Company Common Stock, including the facts that the per share Merger Consideration of $45.00 represents a premium of approximately 15.2% over the closing price of the Class A Common Stock of $39.06 on November 9, 2018 (the unaffected share price prior to the public announcement of the initial Parent proposal), and approximately 20.8% over the volume weighted average price of the Class A Common Stock for the thirty-day period prior to the public announcement of the initial Parent proposal; \u2022 the potential risks to the Company of continuing to have publicly traded common stock, including the Special Committee\u2019s assessment, after consulting with DBO, that the Company\u2019s shares would likely trade materially lower in the event a transaction with Parent could not be finalized; \u2022 the Special Committee\u2019s consideration of the risks and potential likelihood of achieving greater value for the Company\u2019s public shareholders by pursuing strategic alternatives to the Merger, including continuing as an independent public company and pursuing the Company\u2019s management plan (including the potential for reduced expenditures under that plan, and development of existing real estate assets), strategic merger, acquisition and divestiture activity (including sales of real estate or other assets), changes to return of capital plans (e.g., increased share repurchases and/or dividends) and/or a full or partial recapitalization of the Company, relative to the benefits of the Merger. In considering these potential alternatives, the Special Committee n",
+            "nt, the Merger and the other transactions contemplated by the Merger Agreement, and is not necessarily indicative of current market conditions. The various analyses summarized below were based on the closing price of $43.96 per share of the Company\u2019s Class A Common Stock as of May 20, 2019 (the last practical date prior to the meeting of the Board), and are not necessarily indicative of current market conditions. Some of these summaries of financial analyses include information presented in tabular format. In order to fully understand the financial analyses used by DBO, the tables must be read together with the text of each summary. The tables alone do not constitute a complete description of the financial analyses. The analyses listed in the tables and described 31 TABLE OF CONTENTS below must be considered as a whole; considering any portion of such analyses and of the factors considered, without considering all analyses and factors, could create a misleading or incomplete view of the process underlying DBO\u2019s opinion. In performing the financial analyses summarized below and arriving at its opinion, DBO, with the Special Committee\u2019s consent and at the Special Committee\u2019s direction, used and relied upon, among other things, certain financial projections provided by the Company\u2019s management which are referred to in this proxy statement as the \u201cRevised Summary Financial Projections\u201d and the \u201c2019E Financial Projections \u2013 April\u201d (the \u201cApril Projections\u201d) and certain financial projections included in publicly available Wall Street research reports. For more information, please",
+            "nt\u2019s proposal becoming public (the \u201c30 Day Unaffected Period\u201d); and the twelve month period ending November 9, 2018 (\u201cLTM Unaffected Period\u201d). DBO observed the following: Applicable Period Low / High Closing Prices Q3 Stub Unaffected Period $35.18 \u2013 $39.50 30 Day Unaffected Period $35.18 \u2013 $39.50 LTM Unaffected Period $35.18 \u2013 $47.15 DBO also noted that the Company\u2019s Class A Common Stock closed at $39.06 on November 9, 2018 and that the maximum intraday trading price for the Company\u2019s Class A Common Stock during the LTM Unaffected Period was $49.95. DBO analyzed the value of the per share Merger Consideration in relation to certain per share closing prices of the Company\u2019s Class A Common Stock. This analysis indicated that the value of the per share Merger Consideration represented a 15.2% premium to the closing price of $39.06 per share of the Company\u2019s Class A Common Stock on November 9, 2018 and a 20.8% premium to the volume-weighted average closing price of $37.27 per share of the Company\u2019s Class A Common Stock during the 30 Day Unaffected Period. Equity Research Analysts\u2019 Future Price Targets DBO reviewed publicly available share price targets for the Company\u2019s common stock prepared and published by equity research analysts prior to May 22, 2019 (the date on which DBO presented its oral opinion to the Special Committee) and observed price targets from $37 - $46 in reports dated as of January 25, 2019, April 4, 2019 and April 10, 2019. DBO noted commentary from the equity research analyst who issued the $46 price target, stating that such target included consideration o",
+            "lative to (1) $13.70, the closing share price of SMI common stock on April 22, 2019, the last trading day prior to SMI\u2019s receipt of the SMI Buyout Proposal and (2) $14.21, the volume weighted average closing price of SMI common stock for the 30-day period ending on April 22, 2019. DBO noted that $18.00 per share consideration contemplated by the SMI Buyout Proposal represented a 31.4% and 26.6% premium to such closing prices of SMI common stock, respectively. No company or transaction utilized in the premiums paid analysis is identical to the Company or the Merger. In evaluating the precedent transactions, DBO made numerous assumptions with respect to industry performance, general business, regulatory, economic, market and financial conditions and other matters, many of which are beyond the Company\u2019s control. These include, among other things, the impact of competition on the Company\u2019s business and the industry generally, industry growth, and the absence of any adverse material change in the financial condition and prospects of the Company and the industry, and in the financial markets in general, which could affect the public trading value of the companies and the aggregate value and equity value of the transactions to which they are being compared. The fact that points in the range of implied present value per share of the Company derived from the valuation of precedent transactions were less than or greater than the consideration is not necessarily dispositive in connection with DBO\u2019s analysis of the consideration for the Merger, but one of many factors DBO considered. G",
+            ", and a median of 15.6x for Six Flags, SeaWorld and Cedar Fair, collectively; (x) an analysis of the price per share of Company Common Stock as of October 26, 2018 in relation to (1) the low and high closing prices per share of Company Common Stock for the 52-week period ended October 26, 2018 and (2) the volume weighted average price (the \u201cVWAP\u201d) of the Company Common Stock during the period from October 8, 2018 to October 26, 2018 and the one month, three month, six month, one year, three year and five year periods ended October 26, 2018; (xi) an overview of the major shareholders of the Company and their respective estimated cost basis; (xii) based on information in public filings relating to selected transactions and information Goldman Sachs obtained from Thomson Reuters SDC, Bloomberg and Refinitiv, premiums paid analyses of the Company related to (1) the acquisition premia for selected all-cash acquisition transactions announced during the time period from 2010 to 2018 involving a public company based in the United States as the target where the disclosed enterprise values for the transaction was greater than $1 billion and less than $5 billion, which such analyses indicated a median premium of the price paid in the transaction relative to the target\u2019s closing stock price four weeks prior to announcement of the transaction of 34% and a median premium of the price paid in the transaction relative to the target\u2019s closing price one day prior to the announcement of the transaction of 26% and (2) selected all-cash minority buy-outs by controlling shareholders for U.S. tar",
+            "oldman Sachs obtained from Bloomberg, a financial analysis of hypothetical prices per share for Company Common Stock for the Company standalone absent a NASCAR proposal and at $39.06, the undisturbed closing price per share of Company Common Stock as of November 9, 2018, the last full trading day prior to the public announcement of the initial NASCAR proposal (the \u201cUndisturbed Company Common Stock Price\u201d), which such analysis indicated a hypothetical range of Company Common Stock prices absent a NASCAR proposal of $27.25 to $33.72 and (ii) based on the ISC Projections, information in public filings and information Goldman Sachs obtained from IBES, an analysis of the estimated 2019 EBITDA, the estimated 2019 EBITDA minus CapEx and the earnings per share of Company Common Stock at various hypothetical prices per share for Company Common Stock for the Company standalone, which such analysis indicated (1) the $45 per share Merger Consideration was a premium of 15.2% over the Undisturbed Common Stock Price, (2) EV/EBITDA multiples estimated for 2019 of 8.0x for the Company at the $45.00 Merger Consideration and 6.5x at the Undisturbed Common Stock Price, (3) EV/(EBITDA \u2013 CapEx) multiples estimated for 2019 of 14.5x for the Company at the $45.00 Merger Consideration and 10.7x for the Undisturbed Common Stock Price, and (4) P/E multiples estimated for 2019 of 22.0x for the Company at the $45.00 Merger Consideration and 18.9x for the Undisturbed Common Stock Price. Miscellaneous As described above, Goldman Sachs was not asked to, and did not, render any opinion as to the fairness o"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TLN",
+      "company": "0001622536",
+      "company_name": "Talen Energy Corp",
+      "for": "a price stated in a filing of the time",
+      "documents": [
+        {
+          "form": "10-K",
+          "filed": "2016-02-29",
+          "accession": "0001622536-16-000111",
+          "items": "",
+          "chars": 594068,
+          "plain_words": {
+            "regular-way": 0,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 1,
+            "one share": 0,
+            "converted into": 0,
+            "exchange ratio": 0,
+            "closing price": 1,
+            "high": 50,
+            "low": 433,
+            "delist": 0
+          },
+          "sentences_found": {
+            "trading": 1,
+            "shares": 0,
+            "price": 1
+          },
+          "sentences": {
+            "trading": [
+              "Talen Energy Corporation Talen Energy Corporation's common stock is traded on the NYSE under the symbol \"TLN\"."
+            ],
+            "shares": [],
+            "price": [
+              "The aggregate market value of these common shares (based upon the closing price of these shares on the New York Stock Exchange on that date) held by non-affiliates was $1,429,161,711 ."
+            ]
+          },
+          "price_windows": [
+            " LLC Yes No X As of June 30, 2015 , Talen Energy Corporation had 128,508,921 shares of its $0.001 par value Common Stock outstanding. The aggregate market value of these common shares (based upon the closing price of these shares on the New York Stock Exchange on that date) held by non-affiliates was $1,429,161,711 . In determining this figure, the registrant has assumed that the executive officers of the registrant, the registrant's directors, and affiliates of Riverstone Holdings LLC are affiliates of the registrant. Such assumptions shall not be deemed to be conclusive for any other purpose. As of January 29, 2016 , Talen Energy Corporation had 128,526,720 shares of its $0.001 par value Common Stock outstanding. There is no established public trading market for Talen Energy Supply's membership interests, and Talen Energy Corporation indirectly holds all of the membership interests in Talen Energy Supply, LLC. Talen Energy Supply, LLC meets the conditions set forth in General Instructions (I)(1)(a) and (b) of Form 10-K and is therefore filing this form with the reduced disclosure format. Documents incorporated by reference: Talen Energy Corporation has incorporated herein by reference certain sections of Talen Energy Corporation's proxy statement related to its 2016 Annual Meeting of Stockholders, which will be filed with the Securities and Exchange Commission not later than 120 days after December 31, 2015 . Such proxy statement will provide certain of the information required by Part III of this Report. Table of Contents TALEN ENERGY CORPORATION TALEN ENERGY SUPPLY, LLC",
+            "rgy's ability to pay dividends or make distributions. Talen Energy Corporation Talen Energy Corporation's common stock is traded on the NYSE under the symbol \"TLN\". The following table sets forth the high and low sales prices for Talen Energy Corporation's common stock for each quarter of the year 2015, as reported on the NYSE. For the 2015 Quarters Ended Mar. 31 June 30 Sept. 30 Dec. 31 Price per common share: (a) High N/A $ 20.50 $ 18.02 $ 12.09 Low N/A $ 16.87 $ 9.83 $ 5.73 (a) There is no price per common share data available prior to June 1, 2015, which is the date on which Talen Energy Corporation became a publicly traded company. Talen Energy Corporation has not declared or paid dividends and does not currently expect to declare or pay dividends on its common stock. Instead, Talen Energy Corporation intends to retain earnings to finance the growth and development of its business and for working capital and general corporate purposes. Talen Energy Corporation's ability to pay dividends to holders of its common stock is limited by its ability to obtain cash or other assets from its subsidiaries. Further, certain of the agreements governing Talen Energy Corporation's subsidiaries' indebtedness, including the Talen Energy Supply RCF and the First Lien Credit and Guaranty Agreement, restrict the ability of certain of Talen Energy Corporation's subsidiaries to pay dividends or otherwise transfer assets to Talen Energy Corporation. Any payment of dividends will be at the discretion of Talen Energy Corporation's board of directors and will depend upon various factors then ex",
+            "ing end-of-month results for the year ended December 31, 2015 was as follows. Trading VaR Non-Trading VaR 95% Confidence Level, Five-Day Holding Period Period End $ \u2014 $ 37 Average for the Period 1 18 High 4 37 Low \u2014 8 The trading portfolio includes all proprietary trading positions, regardless of the delivery period. All positions not considered proprietary trading are considered non-trading. The non-trading portfolio includes the entire portfolio, including generation, with delivery periods through the next 12 months. Both the trading and non-trading VaR computations exclude FTRs due to the absence of reliable spot and forward markets. The fair value of the non-trading and trading FTR positions was insignificant at December 31, 2015 . Interest Rate Risk Talen Energy, directly or through its subsidiaries, issues debt to finance its operations, which exposes it to interest rate risk. Talen Energy may utilize various financial derivative instruments to adjust the mix of fixed and floating interest rates in its debt portfolio, adjust the duration of its debt portfolio and lock in components of current market interest rates in anticipation of future financing, when appropriate. Risk limits under the risk management policy are designed to mitigate interest rate exposure and volatility in interest expense. Talen Energy had no interest rate hedges outstanding at December 31, 2015 and 2014 . Talen Energy is exposed to a potential increase in interest expense and to changes in the fair value of its debt portfolio. The estimated impact of a 10% adverse movement in interest rates at D"
+          ]
+        },
+        {
+          "form": "DEFM14A",
+          "filed": "2016-09-02",
+          "accession": "0001626129-16-000815",
+          "items": "",
+          "chars": 999639,
+          "plain_words": {
+            "regular-way": 2,
+            "began trading": 0,
+            "ticker": 0,
+            "symbol": 3,
+            "one share": 1,
+            "converted into": 22,
+            "exchange ratio": 0,
+            "closing price": 28,
+            "high": 39,
+            "low": 463,
+            "delist": 6
+          },
+          "sentences_found": {
+            "trading": 9,
+            "shares": 31,
+            "price": 27
+          },
+          "sentences": {
+            "trading": [
+              "Payment of Solicitation Expenses \u200b \u200b \u200b \u200b 110 \u200b \u200b Questions and Additional Information \u200b \u200b \u200b \u200b 110 \u200b \u200b THE MERGER (THE MERGER AGREEMENT PROPOSAL \u2014 PROPOSAL 1) \u200b \u200b \u200b \u200b 111 \u200b \u200b The Proposal \u200b \u200b \u200b \u200b 111 \u200b \u200b Vote Required and Board Recommendation \u200b \u200b \u200b \u200b 111 \u200b \u200b ADJOURNMENT OF THE SPECIAL MEETING (THE ADJOURNMENT PROPOSAL \u2014 PROPOSAL 2) \u200b \u200b \u200b \u200b 112 \u200b \u200b The Proposal \u200b \u200b \u200b \u200b 112 \u200b \u200b Vote Required and Board Recommendation \u200b \u200b \u200b \u200b 112 \u200b \u200b MERGER-RELATED EXECUTIVE COMPENSATION ARRANGEMENTS (THE GOLDEN PARACHUTE PROPOSAL \u2014 PROPOSAL 3) \u200b \u200b \u200b \u200b 113 \u200b \u200b The Proposal \u200b \u200b \u200b \u200b 113 \u200b \u200b Vote Required and Board Re",
+              "The Shares are listed for trading on the New York Stock Exchange, which we refer to as the NYSE, under the symbol \u201cTLN.\u201d We have not declared or paid any cash dividends on the Shares.",
+              "If the Merger is consummated, the Shares will be delisted from the NYSE and will cease to be registered under the Exchange Act (via termination of registration pursuant to Section 12(g) of the Exchange Act).",
+              "Additional Covenants The Merger Agreement also contains certain other customary covenants, including relating to cooperation in the preparation and filing of this proxy statement the Schedule 13E-3, the holding of the Company\u2019s stockholders meeting, public announcements, access to information and confidentiality, applicability of takeover laws, litigation relating to the Merger, matters relating to Section 16 of the Exchange Act, certain tax opinions in connection with the transaction, delisting of the Company\u2019s stock and notification of certain matters.",
+              "See also \u201c Where You Can Find More Information. \u201d The Shares are publicly traded on the NYSE under the symbol \u201cTLN.\u201d Parent and Merger Sub RPH Parent, LLC SPH Parent LLC CRJ Parent LLC RJS Merger Sub Inc. c/o Extol Energy LLC 2901 Via Fortuna Drive Building 6, Suite 650 Austin, Texas 78746-7574 (512) 314-8600 RPH Parent, LLC, SPH Parent LLC and CRJ Parent LLC are each Delaware limited liability companies.",
+              "Market Price of Common Stock and Dividends Our Shares trade on the NYSE under the symbol \u201cTLN.\u201d Our Shares started \u201cregular-way\u201d trading on the NYSE on June 2, 2015, following the completion of the Talen Transactions.",
+              "The following table sets forth, for the periods indicated, the high and low sales prices of our Shares as reported by the NYSE since June 2, 2015, the date that our common stock began \u201cregular-way\u201d trading on the NYSE.",
+              "If the Merger is completed, there will be no further market for the Shares and the Shares will be delisted from the NYSE and deregistered under the Exchange Act.",
+              "In addition, as indicated above, a stockholder may withdraw his, her or its demand for appraisal in accordance with Section 262 and accept the Merger Consideration offered pursuant to the Merger Agreement. 131 TABLE OF CONTENTS \u200b \u200b \u200b DELISTING AND DEREGISTRATION OF COMMON STOCK If the Merger is completed, the Shares will be delisted from the NYSE and deregistered under the Exchange Act."
+            ],
+            "shares": [
+              "If the Merger is completed, each outstanding share of Talen Energy\u2019s common stock, par value $0.001 per share (a \u201cShare\u201d or, collectively, the \u201cShares\u201d) outstanding immediately prior to the effective time of the Merger (other than (i) Shares owned by Raven Power Holdings LLC, Sapphire Power Holdings LLC and C/R Energy Jade, LLC, affiliates of Riverstone (collectively, the \u201cSponsor Entities\u201d), Parent and Merger Sub, Shares owned by the Company\u2019s direct or indirect wholly owned subsidiaries and Shares owned by the Company as treasury stock, (ii) Shares owned by stockholders who have not voted in",
+              "If the Merger is completed, each Share outstanding immediately prior to the effective time of the Merger (other than (i) the Shares owned by the Parent Group and the Shares owned by the Company\u2019s direct or indirect wholly owned subsidiaries and the Shares owned by the Company as treasury stock, (ii) the Shares owned by stockholders who have not voted in favor of adoption of the Merger Agreement or consented thereto in writing and who have properly exercised and not withdrawn a demand for appraisal pursuant to Section 262 of the Delaware General Corporation Law, which we refer to as the DGCL, w",
+              "At the effective time of the Merger, each Share outstanding immediately prior to the effective time of the Merger (other than the Excluded Shares and the Shares underlying the Company\u2019s stock options and the Shares that are subject to the Company\u2019s restricted stock unit awards, the Company\u2019s performance units and the Company\u2019s director stock units) will be converted into the right to receive the Merger Consideration, less applicable withholding taxes, upon the terms and subject to the conditions set forth in the Merger Agreement, whereupon all such Shares will be automatically canceled, will c",
+              "Outstanding director stock units will be converted into a cash payment equal to the product of (i) the Merger Consideration multiplied by (ii) the number of Shares represented by the director stock unit, with such amount payable in accordance with the terms of the Directors Deferred Compensation Plan and any related deferral election.",
+              "Following the consummation of the Merger, your Shares will represent only the right to receive the Merger Consideration, and you will no longer have any interest in our future earnings, growth, or value. \u200b \u200b 8 TABLE OF CONTENTS Q.",
+              "Each record holder of the Shares as of the Record Date is entitled to cast one vote on each matter properly brought before the Special Meeting for each Share that such holder owns of record as of the Record Date.",
+              "If you transfer your Shares after the Record Date but before the Special Meeting you will, unless special arrangements are made, retain your right to vote at the Special Meeting but will transfer the right to receive the Merger Consideration to the person to whom you transfer your Shares.",
+              "If the Merger is completed, the holders of the Shares (other than Excluded Shares) will have the right to receive the Merger Consideration, less any applicable withholding taxes.",
+              "Treatment of the Shares At the effective time of the Merger, each Share outstanding immediately prior to the effective time of the Merger (other than Excluded Shares and the Shares underlying the Company\u2019s stock options and the Shares that are subject to the Company\u2019s restricted stock unit awards, the Company\u2019s performance units and the Company\u2019s director stock units) will be converted into the right to receive the Merger Consideration, less applicable withholding taxes, upon the terms and subject to the conditions set forth in the Merger Agreement, whereupon all such Shares will be automatica",
+              "Farr, McGuire, Hopf and Rausch will be converted into the right to receive a cash payment in an amount equal to the product of (x)(a) the total number of the Shares that would be delivered to the executive officer assuming the target achievement of the performance goals applicable to such performance unit, minus (b) the total number of the Shares that would be delivered to the executive officer upon a \u201cchange in control\u201d under the terms of the applicable performance unit award agreement and (y) the Merger Consideration, which cash amount will be subject to the service-based (but not the perfor",
+              "At the effective time of the Merger, each outstanding director stock unit will be converted into cash payment, without interest, equal to the product of (i) the Merger Consideration multiplied by (ii) the total number of the Shares represented by that director stock unit, with such amount payable or distributed in accordance with the terms of the Directors Deferred Compensation Plan (and any applicable deferral election).",
+              "Benefits of the Merger for the Company\u2019s Unaffiliated Stockholders The primary benefit of the Merger to the unaffiliated stockholders will be their right to receive the Merger Consideration, less applicable withholding taxes, for each Share held by such stockholders as described above, representing a premium of 56% above the closing price of Shares on March 31, 2016, the last trading day before the first public reports of a potential sale of the Company, a premium of 101% over the volume-weighted average price of Shares during the 60 calendar days that ended on March 31, 2016, and a premium of",
+              "Payments to Executive Officers in Respect of Equity Awards Upon the effective time of the Merger, each restricted stock unit, performance unit and director stock unit will be converted into the right to receive the Merger Consideration as described below.",
+              "At the effective time of the Merger, each outstanding director stock unit will be converted into an obligation to pay an amount in cash, without interest, equal to the product of (i) the Merger Consideration multiplied by (ii) the total number of the Shares represented by that director stock unit, with such amount payable or distributed in accordance with the terms of the Directors Deferred Compensation Plan (and any applicable deferral election)."
+            ],
+            "price": [
+              "If the Merger is completed, each outstanding share of Talen Energy\u2019s common stock, par value $0.001 per share (a \u201cShare\u201d or, collectively, the \u201cShares\u201d) outstanding immediately prior to the effective time of the Merger (other than (i) Shares owned by Raven Power Holdings LLC, Sapphire Power Holdings LLC and C/R Energy Jade, LLC, affiliates of Riverstone (collectively, the \u201cSponsor Entities\u201d), Parent and Merger Sub, Shares owned by the Company\u2019s direct or indirect wholly owned subsidiaries and Shares owned by the Company as treasury stock, (ii) Shares owned by stockholders who have not voted in",
+              "If the Merger is completed, each Share outstanding immediately prior to the effective time of the Merger (other than (i) the Shares owned by the Parent Group and the Shares owned by the Company\u2019s direct or indirect wholly owned subsidiaries and the Shares owned by the Company as treasury stock, (ii) the Shares owned by stockholders who have not voted in favor of adoption of the Merger Agreement or consented thereto in writing and who have properly exercised and not withdrawn a demand for appraisal pursuant to Section 262 of the Delaware General Corporation Law, which we refer to as the DGCL, w",
+              "The Company\u2019s purpose for engaging in the Merger is to enable its stockholders to receive the Merger Consideration, which represents a premium of (i) 85% over the closing price of the Shares on December 2, 2015, the day on which the acquisition proposal was first communicated to the chairman of the Board, (ii) 56% over the closing price of the Shares on March 31, 2016, the last trading day before the first public reports of a potential sale of the Company and (iii) 17% over the closing price of the Shares on June 2, 2016, the last trading day before the announcement of the Merger. \u200b \u200b 2 TABLE ",
+              "The closing price of the Shares on March 31, 2016, the last trading day before the first public reports of a potential sale of the Company, was $9.00 per Share. \u200b On September 1, 2016, the most recent practicable date before this proxy statement was distributed to our stockholders, the closing price for the Shares on the NYSE was $13.80 per Share.",
+              "Hoffman communicated in a call to Stuart Graham, chairman of the Board, Riverstone\u2019s interest in acquiring the Company\u2019s outstanding Shares not beneficially owned by Riverstone for $11.00 per Share in cash, which represented an approximate 45% premium to the closing price of the Shares on December 2, 2015, which was followed the same day with an email communication outlining the proposal.",
+              "On February 3, 2016, Riverstone delivered a letter addressed to the Board, outlining its proposal to acquire all of the outstanding Shares not owned by Riverstone for $13.00 per Share in cash, which represented a premium of approximately 88% over the Company\u2019s closing stock price on February 2, 2016.",
+              "The closing price of the Shares on March 31, 2016, the trading day prior to the publication of the SparkSpread report, was $9.00 per Share, which we refer to as the unaffected Share price.",
+              "On April 8, 2016, Kirkland delivered a revised draft of the merger agreement to Wachtell and V&E. 20 TABLE OF CONTENTS On April 13, 2016, Party A delivered a letter to the Company outlining a non-binding expression of interest to acquire the Company at an indicative purchase price range of $13.50 to $14.00 per Share in cash, which represented a premium of approximately 24% to 29% over the market price of the Shares on April 12 and a premium of approximately 78% to 85% over the trailing 30-day volume-weighted average market price of the Shares ending on March 31, 2016, the trading day prior to ",
+              "In addition, the Disinterested Directors noted that a purchase price of $14.00 per Share, in light of the factors discussed (including, among other things, the Company\u2019s stand-alone prospects based on the May Forecasts taking into account the results of the PJM Auction, as well as potential value creating options and associated benefits and risks and Citi\u2019s preliminary financial 24 TABLE OF CONTENTS analysis taking into account the Company\u2019s stand-alone prospects) and noting also that $14.00 per Share represented an attractive premium over the closing price of Shares on March 31, 2016, the las",
+              "In evaluating the Merger, the Disinterested Directors consulted with the Company\u2019s management team, as well as the Company\u2019s legal and financial advisors, and considered the following potentially positive factors, which are not intended to be exhaustive and are not presented in any relative order of importance: \u2022 the Merger Consideration of $14.00 per Share represented a premium of (i) 85% over the closing price of Shares on December 2, 2015, the day on which the acquisition proposal was first communicated to Mr.",
+              "Graham, the chairman of the Board, (ii) 56% over the closing price of Shares on March 31, 2016, the last trading day before the first public reports of a potential sale of the Company and (iii) 17% over the closing price of Shares on June 2, 2016, the last trading day before the announcement of the Merger; \u200b \u2022 the current and historical market prices of the Company\u2019s common stock, including those set forth in the table under \u201c Other Important Information Regarding the Company \u2014 Market Price of Common Stock and Dividends ,\u201d taking into account the market performance of the Company\u2019s common stoc",
+              "In particular, the Riverstone Filing Parties believe that the proposed Merger is both procedurally and substantively fair to the unaffiliated stockholders of the Company based on their consideration of the following factors, among others, which are not presented in any relative order of importance: \u2022 that the Merger Consideration represents a premium of 56% above the closing price of the Shares on March 31, 2016, the last trading day before the first public reports of a potential sale of the Company, a premium of 101% over the volume-weighted average price of the Shares during the 60 calendar ",
+              "However, to the extent that the closing price for the Company\u2019s Shares on the NYSE on March 31, 2016, the last trading day before first public reports of a potential sale of the Company, and June 2, 2016, the last trading day before the announcement of the Merger, represented the per Share going concern value of the Company, the Merger Consideration represented a premium of approximately 56% and 17%, respectively, to the going concern value of the Company.",
+              "This analysis indicated the following approximate implied per Share equity value reference range for the Company, as compared to the Merger Consideration: \u200b Approximate Implied Per Share Equity Value Reference Range \u200b \u200b Merger Consideration \u200b \u200b $10.61 \u2013 $16.29 \u200b \u200b $14.00 \u200b Other Information Citi observed certain additional information that was not considered part of its financial analyses for its opinion but was noted for informational purposes, including the following: \u2022 stock price targets for the Shares as reflected in selected publicly available Wall Street research analysts\u2019 reports and o"
+            ]
+          },
+          "price_windows": [
+            "sons of the Company for the Merger . The Company\u2019s purpose for engaging in the Merger is to enable its stockholders to receive the Merger Consideration, which represents a premium of (i) 85% over the closing price of the Shares on December 2, 2015, the day on which the acquisition proposal was first communicated to the chairman of the Board, (ii) 56% over the closing price of the Shares on March 31, 2016, the last trading day before the first public reports of a potential sale of the Company and (iii) 17% over the closing price of the Shares on June 2, 2016, the last trading day before the announcement of the Merger. \u200b \u200b 2 TABLE OF CONTENTS \u2022 Certain Effects of the Merger . At the effective time of the Merger, each Share outstanding immediately prior to the effective time of the Merger (other than the Excluded Shares and the Shares underlying the Company\u2019s stock options and the Shares that are subject to the Company\u2019s restricted stock unit awards, the Company\u2019s performance units and the Company\u2019s director stock units) will be converted into the right to receive the Merger Consideration, less applicable withholding taxes, upon the terms and subject to the conditions set forth in the Merger Agreement, whereupon all such Shares will be automatically canceled, will cease to be outstanding, and will cease to exist, and the holders of such Shares will cease to have any rights with respect thereto, other than the right to receive the Merger Consideration. For a further discussion of the effects of the Merger, see \u201c Special Factors \u2014 Certain Effects of the Merger .\u201d \u200b \u2022 Treatment o",
+            "ymbol \u201cTLN.\u201d We have not declared or paid any cash dividends on the Shares. The Merger Agreement does not permit us to pay any dividends on the Shares without the prior written consent of Parent. The closing price of the Shares on March 31, 2016, the last trading day before the first public reports of a potential sale of the Company, was $9.00 per Share. \u200b On September 1, 2016, the most recent practicable date before this proxy statement was distributed to our stockholders, the closing price for the Shares on the NYSE was $13.80 per Share. You are encouraged to obtain current market quotations for the Shares in connection with voting your Shares. 7 TABLE OF CONTENTS \u200b QUESTIONS AND ANSWERS ABOUT THE SPECIAL MEETING AND THE MERGER The following questions and answers are intended to address briefly some commonly asked questions regarding the Merger, the Merger Agreement and the Special Meeting. These questions and answers may not address all questions that may be important to you as a stockholder of the Company. Please refer to the \u201c Summary Term Sheet \u201d and the more detailed information contained elsewhere in this proxy statement, the annexes to this proxy statement and the documents referred to or incorporated by reference in this proxy statement, all of which you should read carefully. See \u201c Where You Can Find More Information .\u201d Q. Why am I receiving this document? \u200b A. On June 2, 2016, the Company entered into the Merger Agreement. Pursuant to the Merger Agreement, Merger Sub will merge with and into the Company with the Company surviving the Merger. Parent and Merger Su",
+            "f the Board, Riverstone\u2019s interest in acquiring the Company\u2019s outstanding Shares not beneficially owned by Riverstone for $11.00 per Share in cash, which represented an approximate 45% premium to the closing price of the Shares on December 2, 2015, which was followed the same day with an email communication outlining the proposal. Mr. Hoffman requested that Riverstone be provided an opportunity to present its proposal to the Board at or before its next meeting. Mr. Hoffman\u2019s email was forwarded to the other members of the Board by Mr. Graham on the same day. Prior to December 3, 2015, none of Mr. Hoffman, Mr. Alexander, or any other representative of Riverstone or any of its affiliates had expressed to the Company any interest in Riverstone acquiring additional Shares. On December 7, 2015, the members of the Board, other than Messrs. Alexander and Hoffman, which we refer to as the Disinterested Directors, held a telephonic meeting to discuss the proposal communicated by Mr. Hoffman and preliminary process considerations. The Disinterested Directors discussed the potential engagement of Citi as the Company\u2019s financial advisor, citing, among other things, Citi\u2019s familiarity with the Company and experience and reputation generally and in the merchant power generation industry specifically, and approved the engagement, subject to review of information regarding Citi\u2019s material relationships. Representatives of Kirkland & Ellis LLP, which we refer to as Kirkland, the Company\u2019s legal advisor, provided an overview to the Disinterested Directors regarding their fiduciary duties in ",
+            "1, 2016. On April 1, 2016, SparkSpread, a publication that covers U.S. and European energy markets, published an article that identified the Company as the target of at least one buyout approach. The closing price of the Shares on March 31, 2016, the trading day prior to the publication of the SparkSpread report, was $9.00 per Share, which we refer to as the unaffected Share price. Also on April 1, 2016, representatives of the Company\u2019s management spoke with representatives of Riverstone to discuss the minimum liquidity closing condition. Representatives of the Company requested that Riverstone provide an incremental $150 million of committed financing (in addition to the $250 million proposed on March 29, which would have the effect of reducing the minimum liquidity amount to $350 million) and representatives of Riverstone discussed the possibility of agreeing to such request. On April 2, 2016, the Company sent Riverstone a list of material issues based on the March 15 Riverstone draft merger agreement, which also was separately communicated by Kirkland to Wachtell and V&E. The issues list set forth the Company\u2019s counterproposals with respect to, among others, the minimum liquidity closing condition, the non-Riverstone stockholder approval requirement, the provision of a guarantee from a Riverstone fund, regulatory efforts, termination fees and Riverstone\u2019s support of a superior proposal recommended by the Board. The issues list also stated that, in addition to the matters set forth, numerous other issues remained subject to negotiation. Between April 3 and April 8, 2016, ",
+            "nd Citi\u2019s preliminary financial 24 TABLE OF CONTENTS analysis taking into account the Company\u2019s stand-alone prospects) and noting also that $14.00 per Share represented an attractive premium over the closing price of Shares on March 31, 2016, the last trading day before the first public reports of a potential sale of the Company, and equaled the highest proposal received by the Company, would be acceptable if coupled with an acceptable contract. The Disinterested Directors asked Mr. Graham to communicate this conclusion to Riverstone, and instructed Kirkland to send to Wachtell and V&E a markup of the draft merger agreement reflecting the terms the Company would consider acceptable. Following the meeting of the Disinterested Directors, on May 28, 2016, Mr. Graham had a telephone conversation with representatives of Riverstone to communicate the Disinterested Directors\u2019 determination and that the Company was not prepared to enter into a transaction at a price below $14.00 per Share. On May 29, 2016, Kirkland delivered a revised draft of the merger agreement to Wachtell and V&E. On May 30, 2016, representatives of Riverstone conveyed to Mr. Graham through a call and simultaneous email communication that Riverstone may be prepared to increase its price to $14.00 per Share, but that certain issues remained open in the draft merger agreement and that Riverstone expected the terms of the merger agreement to be closer to those last proposed by Riverstone. Mr. Graham and Mr. Hoffman agreed that the most advisable course of action for all parties was to meet in person to assess whet",
+            "ve factors, which are not intended to be exhaustive and are not presented in any relative order of importance: \u2022 the Merger Consideration of $14.00 per Share represented a premium of (i) 85% over the closing price of Shares on December 2, 2015, the day on which the acquisition proposal was first communicated to Mr. Graham, the chairman of the Board, (ii) 56% over the closing price of Shares on March 31, 2016, the last trading day before the first public reports of a potential sale of the Company and (iii) 17% over the closing price of Shares on June 2, 2016, the last trading day before the announcement of the Merger; \u200b \u2022 the current and historical market prices of the Company\u2019s common stock, including those set forth in the table under \u201c Other Important Information Regarding the Company \u2014 Market Price of Common Stock and Dividends ,\u201d taking into account the market performance of the Company\u2019s common stock relative to the common stock of other participants in the industry in which the Company operates and general market indices, and the fact that the trading price of the Company\u2019s common stock had declined since the initial public offering of the Company, which decline the Disinterested Directors believed reflected increasing uncertainty as to the prospects for the power generation industry in general and specific challenges faced by the Company; \u200b \u2022 information with respect to the Company\u2019s business, operations, financial condition, earnings and prospects, the Company\u2019s long-range plans, and the risk in achieving those prospects and plans, as well as industry, economic and ",
+            "based on their consideration of the following factors, among others, which are not presented in any relative order of importance: \u2022 that the Merger Consideration represents a premium of 56% above the closing price of the Shares on March 31, 2016, the last trading day before the first public reports of a potential sale of the Company, a premium of 101% over the volume-weighted average price of the Shares during the 60 calendar days that ended on March 31, 2016, and a premium of 17% over the closing price of the Shares on June 2, 2016, the last trading day before the announcement of the Merger; \u200b \u2022 that the Merger Consideration is all cash, which provides certainty of value and liquidity to the unaffiliated stockholders; \u200b \u2022 that consummation of the Merger will allow the unaffiliated stockholders not to be exposed to risks and uncertainties relating to the prospects of the Company following completion of the Merger; \u200b \u2022 that the Merger Consideration resulted from lengthy negotiations between the Disinterested Directors and Riverstone both before and after the Company attempted to institute a competitive bidding process involving Party A; \u200b \u2022 that the Merger Agreement and the transactions contemplated thereby were negotiated and unanimously approved by members of the Board (other than Messrs. Alexander and Hoffman, who are affiliated with Riverstone, and accordingly recused themselves from the vote and deliberations) and the fact that, the members of the Board who approved the Merger Agreement and transactions contemplated thereby consisted solely of the Disinterested Director",
+            "e unaffiliated stockholders because following the Merger, the Company will have a different capital structure, cost profile and operating strategy, among other things. However, to the extent that the closing price for the Company\u2019s Shares on the NYSE on March 31, 2016, the last trading day before first public reports of a potential sale of the Company, and June 2, 2016, the last trading day before the announcement of the Merger, represented the per Share going concern value of the Company, the Merger Consideration represented a premium of approximately 56% and 17%, respectively, to the going concern value of the Company. The foregoing discussion of the information and factors considered and weight given by the Riverstone Filing Parties in connection with their evaluation of the fairness to the Company\u2019s unaffiliated stockholders of the Merger is not intended to be exhaustive but is believed to include all material factors considered. The Riverstone Filing Parties did not find it practicable to assign, nor did they assign, relative weight to the individual factors considered in reaching their conclusions as to fairness. The Riverstone Filing Parties believe that these factors provide a reasonable basis for their belief that the proposed Merger is fair to the Company\u2019s unaffiliated stockholders. This belief should not, however, be construed as a recommendation to any of the Company\u2019s stockholders to approve the Merger Agreement. The Riverstone Filing Parties do not make any recommendation as to how stockholders of the Company should vote their Shares on the Merger Agreement P"
+          ]
+        }
+      ]
+    }
+  ]
+}

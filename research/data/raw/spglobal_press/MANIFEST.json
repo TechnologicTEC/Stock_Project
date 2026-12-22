@@ -1,0 +1,13 @@
+{
+  "source": "S&P Dow Jones Indices press releases (press.spglobal.com), read by hand as evidence for change-log rows",
+  "pulled_at": "2026-12-04T01:09:54.017784+00:00",
+  "files": [
+    {
+      "file": "2018-05-25-abiomed-set-to-join-sp-500.html",
+      "rows": 1,
+      "query": "GET https://press.spglobal.com/2018-05-25-ABIOMED-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+      "bytes": 57772,
+      "sha256": "ae03c5cbb246d63141149dc0a69f9b82f03dbbc3d5c7364190fd122ebe45e73a"
+    }
+  ]
+}

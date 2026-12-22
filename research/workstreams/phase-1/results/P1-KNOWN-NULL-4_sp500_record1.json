@@ -1,0 +1,20 @@
+{
+  "what_it_is": "the record of a new feature's run, written by the harness before any figure is computed (Tane, 20 Dec 2026, his ruling 2a on report 01c: \"evaluate records the run before any figure is computed ... A run that stops partway counts as a run.\")",
+  "entry": "P1-KNOWN-NULL-4",
+  "index": "sp500",
+  "run": 1,
+  "commit": "24e8dc3529ab6ca24a611d58a3c3f093e6a3518e",
+  "registered": {
+    "id": "P1-KNOWN-NULL-4",
+    "file": "phase-1.yaml",
+    "block": "harness_checks_added_22_dec_2026",
+    "status": "pre-registered",
+    "tier": "A",
+    "predicted_sign": 1,
+    "noise_seed": 222121801,
+    "harness_check": true,
+    "commit": "24e8dc3529ab6ca24a611d58a3c3f093e6a3518e"
+  },
+  "report": "research/workstreams/phase-1/results/P1-KNOWN-NULL-4_sp500.json",
+  "started_utc": "2026-12-22T06:03:39+00:00"
+}

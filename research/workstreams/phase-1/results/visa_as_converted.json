@@ -1,0 +1,960 @@
+{
+  "run": {
+    "repo_commit": "ea95278b74e586d3935359f723d590ca78c60a63",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "Visa's own as-converted share total, read from each report; nothing in the lab uses it yet",
+  "reports": 45,
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "folder_listings": 45,
+    "filings": 45
+  },
+  "read": 41,
+  "not_read": [
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-K",
+      "filed": "2015-11-20",
+      "accession": "0001403161-15-000013",
+      "data_file": "v-20150930.xml",
+      "read": "no SharesOutstandingAsConvertedBasis fact for the whole company",
+      "facts_under_the_tag": 0
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-K",
+      "filed": "2016-11-15",
+      "accession": "0001403161-16-000058",
+      "data_file": "v-20160930.xml",
+      "read": "no SharesOutstandingAsConvertedBasis fact for the whole company",
+      "facts_under_the_tag": 2
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-K",
+      "filed": "2017-11-17",
+      "accession": "0001403161-17-000044",
+      "data_file": "v-20170930.xml",
+      "read": "no SharesOutstandingAsConvertedBasis fact for the whole company",
+      "facts_under_the_tag": 2
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-K",
+      "filed": "2018-11-16",
+      "accession": "0001403161-18-000055",
+      "data_file": "v-20180930.xml",
+      "read": "no SharesOutstandingAsConvertedBasis fact for the whole company",
+      "facts_under_the_tag": 2
+    }
+  ],
+  "classes_do_not_add_up_to_the_total": [],
+  "the_known_figure_of_29_july_2026_is_read_the_same": true,
+  "rows": [
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-K",
+      "filed": "2015-11-20",
+      "accession": "0001403161-15-000013",
+      "data_file": "v-20150930.xml",
+      "read": "no SharesOutstandingAsConvertedBasis fact for the whole company",
+      "facts_under_the_tag": 0
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2016-01-28",
+      "accession": "0001403161-16-000015",
+      "data_file": "v-20151231.xml",
+      "describes": "2015-12-31",
+      "as_converted_total": 2409000000.0,
+      "classes": {
+        "CommonClassAMember": 1926000000.0,
+        "CommonClassBMember": 405000000.0,
+        "CommonClassCMember": 78000000.0
+      },
+      "classes_sum": 2409000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2016-04-25",
+      "accession": "0001403161-16-000022",
+      "data_file": "v-20160331.xml",
+      "describes": "2016-03-31",
+      "as_converted_total": 2385000000.0,
+      "classes": {
+        "CommonClassAMember": 1905000000.0,
+        "CommonClassBMember": 405000000.0,
+        "CommonClassCMember": 75000000.0
+      },
+      "classes_sum": 2385000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2016-07-25",
+      "accession": "0001403161-16-000039",
+      "data_file": "v-20160630.xml",
+      "describes": "2016-06-30",
+      "as_converted_total": 2442000000.0,
+      "classes": {
+        "CommonClassAMember": 1891000000.0,
+        "CommonClassBMember": 405000000.0,
+        "CommonClassCMember": 67000000.0,
+        "SeriesBPreferredStockMember": 35000000.0,
+        "SeriesCPreferredStockMember": 44000000.0
+      },
+      "classes_sum": 2442000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-K",
+      "filed": "2016-11-15",
+      "accession": "0001403161-16-000058",
+      "data_file": "v-20160930.xml",
+      "read": "no SharesOutstandingAsConvertedBasis fact for the whole company",
+      "facts_under_the_tag": 2
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2017-02-02",
+      "accession": "0001403161-17-000011",
+      "data_file": "v-20161231.xml",
+      "describes": "2016-12-31",
+      "as_converted_total": 2400000000.0,
+      "classes": {
+        "CommonClassAMember": 1854000000.0,
+        "CommonClassBMember": 405000000.0,
+        "CommonClassCMember": 62000000.0,
+        "SeriesBPreferredStockMember": 35000000.0,
+        "SeriesCPreferredStockMember": 44000000.0
+      },
+      "classes_sum": 2400000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2017-04-21",
+      "accession": "0001403161-17-000028",
+      "data_file": "v-20170331.xml",
+      "describes": "2017-03-31",
+      "as_converted_total": 2384000000.0,
+      "classes": {
+        "CommonClassAMember": 1847000000.0,
+        "CommonClassBMember": 405000000.0,
+        "CommonClassCMember": 55000000.0,
+        "SeriesBPreferredStockMember": 33000000.0,
+        "SeriesCPreferredStockMember": 44000000.0
+      },
+      "classes_sum": 2384000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2017-07-20",
+      "accession": "0001403161-17-000037",
+      "data_file": "v-20170630.xml",
+      "describes": "2017-06-30",
+      "as_converted_total": 2366000000.0,
+      "classes": {
+        "CommonClassAMember": 1832000000.0,
+        "CommonClassBMember": 405000000.0,
+        "CommonClassCMember": 53000000.0,
+        "SeriesBPreferredStockMember": 32000000.0,
+        "SeriesCPreferredStockMember": 44000000.0
+      },
+      "classes_sum": 2366000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-K",
+      "filed": "2017-11-17",
+      "accession": "0001403161-17-000044",
+      "data_file": "v-20170930.xml",
+      "read": "no SharesOutstandingAsConvertedBasis fact for the whole company",
+      "facts_under_the_tag": 2
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2018-02-01",
+      "accession": "0001403161-18-000009",
+      "data_file": "v-20171231.xml",
+      "describes": "2017-12-31",
+      "as_converted_total": 2335000000.0,
+      "classes": {
+        "CommonClassAMember": 1805000000.0,
+        "CommonClassBMember": 405000000.0,
+        "CommonClassCMember": 49000000.0,
+        "SeriesBPreferredStockMember": 32000000.0,
+        "SeriesCPreferredStockMember": 44000000.0
+      },
+      "classes_sum": 2335000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2018-04-27",
+      "accession": "0001403161-18-000020",
+      "data_file": "v-20180331.xml",
+      "describes": "2018-03-31",
+      "as_converted_total": 2320000000.0,
+      "classes": {
+        "CommonClassAMember": 1790000000.0,
+        "CommonClassBMember": 405000000.0,
+        "CommonClassCMember": 49000000.0,
+        "SeriesBPreferredStockMember": 32000000.0,
+        "SeriesCPreferredStockMember": 44000000.0
+      },
+      "classes_sum": 2320000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2018-07-27",
+      "accession": "0001403161-18-000034",
+      "data_file": "v-20180630.xml",
+      "describes": "2018-06-30",
+      "as_converted_total": 2302000000.0,
+      "classes": {
+        "CommonClassAMember": 1778000000.0,
+        "CommonClassBMember": 400000000.0,
+        "CommonClassCMember": 48000000.0,
+        "SeriesBPreferredStockMember": 32000000.0,
+        "SeriesCPreferredStockMember": 44000000.0
+      },
+      "classes_sum": 2302000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-K",
+      "filed": "2018-11-16",
+      "accession": "0001403161-18-000055",
+      "data_file": "v-20180930.xml",
+      "read": "no SharesOutstandingAsConvertedBasis fact for the whole company",
+      "facts_under_the_tag": 2
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2019-01-31",
+      "accession": "0001403161-19-000005",
+      "data_file": "v-20181231.xml",
+      "describes": "2018-12-31",
+      "as_converted_total": 2277000000.0,
+      "classes": {
+        "CommonClassAMember": 1754000000.0,
+        "CommonClassBMember": 400000000.0,
+        "CommonClassCMember": 47000000.0,
+        "SeriesBPreferredStockMember": 32000000.0,
+        "SeriesCPreferredStockMember": 44000000.0
+      },
+      "classes_sum": 2277000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2019-04-26",
+      "accession": "0001403161-19-000017",
+      "data_file": "v-20190331.xml",
+      "describes": "2019-03-31",
+      "as_converted_total": 2263000000.0,
+      "classes": {
+        "CommonClassAMember": 1741000000.0,
+        "CommonClassBMember": 400000000.0,
+        "CommonClassCMember": 46000000.0,
+        "SeriesBPreferredStockMember": 32000000.0,
+        "SeriesCPreferredStockMember": 44000000.0
+      },
+      "classes_sum": 2263000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2019-07-26",
+      "accession": "0001403161-19-000030",
+      "data_file": "v63019form10q_htm.xml",
+      "describes": "2019-06-30",
+      "as_converted_total": 2251000000.0,
+      "classes": {
+        "SeriesBPreferredStockMember": 32000000.0,
+        "SeriesCPreferredStockMember": 44000000.0,
+        "CommonClassAMember": 1729000000.0,
+        "CommonClassBMember": 400000000.0,
+        "CommonClassCMember": 46000000.0
+      },
+      "classes_sum": 2251000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-K",
+      "filed": "2019-11-14",
+      "accession": "0001403161-19-000050",
+      "data_file": "v093019form10k_htm.xml",
+      "describes": "2019-09-30",
+      "as_converted_total": 2237000000.0,
+      "classes": {
+        "SeriesBPreferredStockMember": 32000000.0,
+        "SeriesCPreferredStockMember": 44000000.0,
+        "CommonClassAMember": 1718000000.0,
+        "CommonClassBMember": 398000000.0,
+        "CommonClassCMember": 45000000.0
+      },
+      "classes_sum": 2237000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2020-01-31",
+      "accession": "0001403161-20-000012",
+      "data_file": "v123119form10q_htm.xml",
+      "describes": "2019-12-31",
+      "as_converted_total": 2227000000.0,
+      "classes": {
+        "SeriesBPreferredStockMember": 32000000.0,
+        "SeriesCPreferredStockMember": 44000000.0,
+        "CommonClassAMember": 1709000000.0,
+        "CommonClassBMember": 398000000.0,
+        "CommonClassCMember": 44000000.0
+      },
+      "classes_sum": 2227000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2020-05-04",
+      "accession": "0001403161-20-000028",
+      "data_file": "v033120form10q_htm.xml",
+      "describes": "2020-03-31",
+      "as_converted_total": 2210000000.0,
+      "classes": {
+        "SeriesBPreferredStockMember": 32000000.0,
+        "SeriesCPreferredStockMember": 44000000.0,
+        "CommonClassAMember": 1693000000.0,
+        "CommonClassBMember": 398000000.0,
+        "CommonClassCMember": 43000000.0
+      },
+      "classes_sum": 2210000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2020-07-31",
+      "accession": "0001403161-20-000048",
+      "data_file": "v-20200630_htm.xml",
+      "describes": "2020-06-30",
+      "as_converted_total": 2203000000.0,
+      "classes": {
+        "SeriesBPreferredStockMember": 32000000.0,
+        "SeriesCPreferredStockMember": 43000000.0,
+        "CommonClassAMember": 1687000000.0,
+        "CommonClassBMember": 398000000.0,
+        "CommonClassCMember": 43000000.0
+      },
+      "classes_sum": 2203000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-K",
+      "filed": "2020-11-19",
+      "accession": "0001403161-20-000070",
+      "data_file": "v-20200930_htm.xml",
+      "describes": "2020-09-30",
+      "as_converted_total": 2197000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 35000000.0,
+        "SeriesBPreferredStockMember": 16000000.0,
+        "SeriesCPreferredStockMember": 22000000.0,
+        "CommonClassAMember": 1683000000.0,
+        "CommonClassBMember": 398000000.0,
+        "CommonClassCMember": 43000000.0
+      },
+      "classes_sum": 2197000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2021-01-29",
+      "accession": "0001403161-21-000012",
+      "data_file": "v-20201231_htm.xml",
+      "describes": "2020-12-31",
+      "as_converted_total": 2190000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 15000000.0,
+        "SeriesBPreferredStockMember": 16000000.0,
+        "SeriesCPreferredStockMember": 22000000.0,
+        "CommonClassAMember": 1696000000.0,
+        "CommonClassBMember": 398000000.0,
+        "CommonClassCMember": 43000000.0
+      },
+      "classes_sum": 2190000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2021-04-29",
+      "accession": "0001403161-21-000029",
+      "data_file": "v-20210331_htm.xml",
+      "describes": "2021-03-31",
+      "as_converted_total": 2183000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 10000000.0,
+        "SeriesBPreferredStockMember": 16000000.0,
+        "SeriesCPreferredStockMember": 22000000.0,
+        "CommonClassAMember": 1694000000.0,
+        "CommonClassBMember": 398000000.0,
+        "CommonClassCMember": 43000000.0
+      },
+      "classes_sum": 2183000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2021-07-29",
+      "accession": "0001403161-21-000042",
+      "data_file": "v-20210630_htm.xml",
+      "describes": "2021-06-30",
+      "as_converted_total": 2174000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 8000000.0,
+        "SeriesBPreferredStockMember": 16000000.0,
+        "SeriesCPreferredStockMember": 22000000.0,
+        "CommonClassAMember": 1689000000.0,
+        "CommonClassBMember": 398000000.0,
+        "CommonClassCMember": 41000000.0
+      },
+      "classes_sum": 2174000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-K",
+      "filed": "2021-11-18",
+      "accession": "0001403161-21-000060",
+      "data_file": "v-20210930_htm.xml",
+      "describes": "2021-09-30",
+      "as_converted_total": 2161000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 7000000.0,
+        "SeriesBPreferredStockMember": 16000000.0,
+        "SeriesCPreferredStockMember": 22000000.0,
+        "CommonClassAMember": 1677000000.0,
+        "CommonClassBMember": 398000000.0,
+        "CommonClassCMember": 41000000.0
+      },
+      "classes_sum": 2161000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2022-01-28",
+      "accession": "0001403161-22-000013",
+      "data_file": "v-20211231_htm.xml",
+      "describes": "2021-12-31",
+      "as_converted_total": 2142000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 6000000.0,
+        "SeriesBPreferredStockMember": 16000000.0,
+        "SeriesCPreferredStockMember": 22000000.0,
+        "CommonClassAMember": 1661000000.0,
+        "CommonClassBMember": 397000000.0,
+        "CommonClassCMember": 40000000.0
+      },
+      "classes_sum": 2142000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2022-04-28",
+      "accession": "0001403161-22-000027",
+      "data_file": "v-20220331_htm.xml",
+      "describes": "2022-03-31",
+      "as_converted_total": 2129000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 6000000.0,
+        "SeriesBPreferredStockMember": 16000000.0,
+        "SeriesCPreferredStockMember": 22000000.0,
+        "CommonClassAMember": 1648000000.0,
+        "CommonClassBMember": 397000000.0,
+        "CommonClassCMember": 40000000.0
+      },
+      "classes_sum": 2129000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2022-07-28",
+      "accession": "0001403161-22-000058",
+      "data_file": "v-20220630_htm.xml",
+      "describes": "2022-06-30",
+      "as_converted_total": 2114000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 6000000.0,
+        "SeriesBPreferredStockMember": 15000000.0,
+        "SeriesCPreferredStockMember": 22000000.0,
+        "CommonClassAMember": 1637000000.0,
+        "CommonClassBMember": 394000000.0,
+        "CommonClassCMember": 40000000.0
+      },
+      "classes_sum": 2114000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-K",
+      "filed": "2022-11-16",
+      "accession": "0001403161-22-000081",
+      "data_file": "v-20220930_htm.xml",
+      "describes": "2022-09-30",
+      "as_converted_total": 2103000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 16000000.0,
+        "SeriesBPreferredStockMember": 7000000.0,
+        "SeriesCPreferredStockMember": 12000000.0,
+        "CommonClassAMember": 1635000000.0,
+        "CommonClassBMember": 394000000.0,
+        "CommonClassCMember": 39000000.0
+      },
+      "classes_sum": 2103000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2023-01-27",
+      "accession": "0001403161-23-000013",
+      "data_file": "v-20221231_htm.xml",
+      "describes": "2022-12-31",
+      "as_converted_total": 2087000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 11000000.0,
+        "SeriesBPreferredStockMember": 7000000.0,
+        "SeriesCPreferredStockMember": 11000000.0,
+        "CommonClassAMember": 1626000000.0,
+        "CommonClassBMember": 393000000.0,
+        "CommonClassCMember": 39000000.0
+      },
+      "classes_sum": 2087000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2023-04-27",
+      "accession": "0001403161-23-000031",
+      "data_file": "v-20230331_htm.xml",
+      "describes": "2023-03-31",
+      "as_converted_total": 2077000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 9000000.0,
+        "SeriesBPreferredStockMember": 7000000.0,
+        "SeriesCPreferredStockMember": 11000000.0,
+        "CommonClassAMember": 1619000000.0,
+        "CommonClassBMember": 393000000.0,
+        "CommonClassCMember": 38000000.0
+      },
+      "classes_sum": 2077000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2023-07-26",
+      "accession": "0001403161-23-000072",
+      "data_file": "v-20230630_htm.xml",
+      "describes": "2023-06-30",
+      "as_converted_total": 2061000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 8000000.0,
+        "SeriesBPreferredStockMember": 7000000.0,
+        "SeriesCPreferredStockMember": 11000000.0,
+        "CommonClassAMember": 1607000000.0,
+        "CommonClassBMember": 390000000.0,
+        "CommonClassCMember": 38000000.0
+      },
+      "classes_sum": 2061000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-K",
+      "filed": "2023-11-15",
+      "accession": "0001403161-23-000099",
+      "data_file": "v-20230930_htm.xml",
+      "describes": "2023-09-30",
+      "as_converted_total": 2047000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 7000000.0,
+        "SeriesBPreferredStockMember": 7000000.0,
+        "SeriesCPreferredStockMember": 11000000.0,
+        "CommonClassAMember": 1594000000.0,
+        "CommonClassBMember": 390000000.0,
+        "CommonClassCMember": 38000000.0
+      },
+      "classes_sum": 2047000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2024-01-26",
+      "accession": "0001403161-24-000016",
+      "data_file": "v-20231231_htm.xml",
+      "describes": "2023-12-31",
+      "as_converted_total": 2034000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 6000000.0,
+        "SeriesBPreferredStockMember": 7000000.0,
+        "SeriesCPreferredStockMember": 11000000.0,
+        "CommonClassAMember": 1582000000.0,
+        "CommonClassBMember": 390000000.0,
+        "CommonClassCMember": 38000000.0
+      },
+      "classes_sum": 2034000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2024-04-24",
+      "accession": "0001403161-24-000030",
+      "data_file": "v-20240331_htm.xml",
+      "describes": "2024-03-31",
+      "as_converted_total": 2025000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 6000000.0,
+        "SeriesBPreferredStockMember": 7000000.0,
+        "SeriesCPreferredStockMember": 11000000.0,
+        "CommonClassAMember": 1574000000.0,
+        "CommonClassB1Member": 390000000.0,
+        "CommonClassCMember": 37000000.0
+      },
+      "classes_sum": 2025000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2024-07-24",
+      "accession": "0001403161-24-000041",
+      "data_file": "v-20240630_htm.xml",
+      "describes": "2024-06-30",
+      "as_converted_total": 2007000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 5000000.0,
+        "SeriesBPreferredStockMember": 7000000.0,
+        "SeriesCPreferredStockMember": 11000000.0,
+        "CommonClassAMember": 1678000000.0,
+        "CommonClassB1Member": 8000000.0,
+        "CommonClassB2Member": 191000000.0,
+        "CommonClassCMember": 107000000.0
+      },
+      "classes_sum": 2007000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-K",
+      "filed": "2024-11-13",
+      "accession": "0001403161-24-000058",
+      "data_file": "v-20240930_htm.xml",
+      "describes": "2024-09-30",
+      "as_converted_total": 1983000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 9000000.0,
+        "SeriesBPreferredStockMember": 2000000.0,
+        "SeriesCPreferredStockMember": 6000000.0,
+        "CommonClassAMember": 1733000000.0,
+        "CommonClassB1Member": 8000000.0,
+        "CommonClassB2Member": 186000000.0,
+        "CommonClassCMember": 39000000.0
+      },
+      "classes_sum": 1983000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2025-01-31",
+      "accession": "0001403161-25-000017",
+      "data_file": "v-20241231_htm.xml",
+      "describes": "2024-12-31",
+      "as_converted_total": 1972000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 7000000.0,
+        "SeriesBPreferredStockMember": 2000000.0,
+        "SeriesCPreferredStockMember": 6000000.0,
+        "CommonClassAMember": 1726000000.0,
+        "CommonClassB1Member": 8000000.0,
+        "CommonClassB2Member": 186000000.0,
+        "CommonClassCMember": 37000000.0
+      },
+      "classes_sum": 1972000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2025-04-30",
+      "accession": "0001403161-25-000037",
+      "data_file": "v-20250331_htm.xml",
+      "describes": "2025-03-31",
+      "as_converted_total": 1959000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 7000000.0,
+        "SeriesBPreferredStockMember": 2000000.0,
+        "SeriesCPreferredStockMember": 6000000.0,
+        "CommonClassAMember": 1715000000.0,
+        "CommonClassB1Member": 8000000.0,
+        "CommonClassB2Member": 185000000.0,
+        "CommonClassCMember": 36000000.0
+      },
+      "classes_sum": 1959000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2025-07-30",
+      "accession": "0001403161-25-000052",
+      "data_file": "v-20250630_htm.xml",
+      "describes": "2025-06-30",
+      "as_converted_total": 1945000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 6000000.0,
+        "SeriesBPreferredStockMember": 2000000.0,
+        "SeriesCPreferredStockMember": 6000000.0,
+        "CommonClassAMember": 1702000000.0,
+        "CommonClassB1Member": 8000000.0,
+        "CommonClassB2Member": 185000000.0,
+        "CommonClassCMember": 36000000.0
+      },
+      "classes_sum": 1945000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-K",
+      "filed": "2025-11-06",
+      "accession": "0001403161-25-000089",
+      "data_file": "v-20250930_htm.xml",
+      "describes": "2025-09-30",
+      "as_converted_total": 1930000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 8000000.0,
+        "SeriesBPreferredStockMember": 2000000.0,
+        "SeriesCPreferredStockMember": 2000000.0,
+        "CommonClassAMember": 1691000000.0,
+        "CommonClassB1Member": 8000000.0,
+        "CommonClassB2Member": 183000000.0,
+        "CommonClassCMember": 36000000.0
+      },
+      "classes_sum": 1930000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2026-01-30",
+      "accession": "0001403161-26-000045",
+      "data_file": "v-20251231_htm.xml",
+      "describes": "2025-12-31",
+      "as_converted_total": 1918000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 7000000.0,
+        "SeriesBPreferredStockMember": 1000000.0,
+        "SeriesCPreferredStockMember": 2000000.0,
+        "CommonClassAMember": 1683000000.0,
+        "CommonClassB1Member": 7000000.0,
+        "CommonClassB2Member": 182000000.0,
+        "CommonClassCMember": 36000000.0
+      },
+      "classes_sum": 1918000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2026-04-29",
+      "accession": "0001403161-26-000079",
+      "data_file": "v-20260331_htm.xml",
+      "describes": "2026-03-31",
+      "as_converted_total": 1894000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 7000000.0,
+        "SeriesBPreferredStockMember": 1000000.0,
+        "SeriesCPreferredStockMember": 2000000.0,
+        "CommonClassAMember": 1660000000.0,
+        "CommonClassB1Member": 7000000.0,
+        "CommonClassB2Member": 181000000.0,
+        "CommonClassCMember": 36000000.0
+      },
+      "classes_sum": 1894000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-Q",
+      "filed": "2026-07-29",
+      "accession": "0001403161-26-000104",
+      "data_file": "v-20260630_htm.xml",
+      "describes": "2026-06-30",
+      "as_converted_total": 1880000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 7000000.0,
+        "SeriesBPreferredStockMember": 1000000.0,
+        "SeriesCPreferredStockMember": 2000000.0,
+        "CommonClassAMember": 1702000000.0,
+        "CommonClassB1Member": 3000000.0,
+        "CommonClassB2Member": 1000000.0,
+        "CommonClassB3Member": 91000000.0,
+        "CommonClassCMember": 73000000.0
+      },
+      "classes_sum": 1880000000.0,
+      "read": "read",
+      "classes_add_up": true
+    },
+    {
+      "key": "V",
+      "cik": "0001403161",
+      "form": "10-K",
+      "filed": "2026-11-05",
+      "accession": "0001403161-26-000134",
+      "data_file": "v-20260930_htm.xml",
+      "describes": "2026-09-30",
+      "as_converted_total": 1867000000.0,
+      "classes": {
+        "SeriesAPreferredStockMember": 6000000.0,
+        "SeriesBPreferredStockMember": 1000000.0,
+        "SeriesCPreferredStockMember": 2000000.0,
+        "CommonClassAMember": 1728000000.0,
+        "CommonClassB1Member": 3000000.0,
+        "CommonClassB2Member": 1000000.0,
+        "CommonClassB3Member": 90000000.0,
+        "CommonClassCMember": 36000000.0
+      },
+      "classes_sum": 1867000000.0,
+      "read": "read",
+      "classes_add_up": true
+    }
+  ]
+}

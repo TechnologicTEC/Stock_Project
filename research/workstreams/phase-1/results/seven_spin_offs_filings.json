@@ -1,0 +1,375 @@
+{
+  "run": {
+    "repo_commit": "c0e5b51f2d48246871b9ba40b8ccc07d8e3a0071",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "passages gathered for the lead to read; nothing is decided and nothing is fixed here",
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 7
+  },
+  "limit": 30,
+  "rows": [
+    {
+      "parent": "BFH",
+      "day": "2021-11-08",
+      "lab_key": null,
+      "company": "0001870997",
+      "secs_name": "Loyalty Ventures Inc.",
+      "named_by_the_parent": "Loyalty Ventures Inc.",
+      "documents": []
+    },
+    {
+      "parent": "EXC",
+      "day": "2022-02-02",
+      "lab_key": "CEG",
+      "company": "0001868275",
+      "secs_name": "Constellation Energy Corp",
+      "named_by_the_parent": "Constellation Energy Corporation",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2022-02-02",
+          "accession": "0001104659-22-010603",
+          "document": "tm224960d4_8k.htm",
+          "items": "1.01,3.03,5.01,5.02,5.03,7.01,9.01",
+          "chars": 19469,
+          "plain_words": {
+            "split": 0,
+            "reverse": 0,
+            "spin": 0,
+            "distribut": 21,
+            "for every": 1,
+            "dividend": 0,
+            "separation": 4,
+            "merger": 2
+          },
+          "sentences_found": 17,
+          "sentences": [
+            "On February 1, 2022 (the \u201cDistribution Date\u201d), Exelon Corporation (\u201cExelon\u201d) completed the previously announced complete legal and structural separation and distribution to its shareholders of all of the outstanding shares of common stock, no par value, of Constellation Energy Corporation (\u201cConstellation\u201d and, together with its consolidated subsidiaries, \u201cwe,\u201d \u201cus,\u201d \u201cour,\u201d or the \u201cCompany\u201d) to Exelon\u2019s shareholders (the \u201cDistribution\u201d).",
+            "Each Exelon shareholder received one share of Constellation\u2019s common stock for every three shares of Exelon common stock held by such shareholder at 5:00 p.m.",
+            "On January 31, 2022, in connection with the Distribution, Constellation entered into several agreements with Exelon setting forth the principal actions taken or to be taken in connection with the Distribution and governing the relationship of the parties following the Distribution, including the following: \u00b7 a Separation Agreement; \u00b7 a Transition Services Agreement; \u00b7 a Tax Matters Agreement; and \u00b7 an Employee Matters Agreement.",
+            "The summaries of those agreements do not purport to be complete and are qualified in their entirety by reference to the full text of the Separation Agreement, Transition Services Agreement, Tax Matters Agreement and Employee Matters Agreement, which are attached as Exhibits 2.1, 10.1, 10.2 and 10.3, respectively, to this Current Report on Form 8-K and are incorporated herein by reference.",
+            "Immediately prior to the Distribution, we were a wholly owned subsidiary of Exelon.",
+            "On the Distribution Date, Exelon distributed all of the outstanding shares of common stock, no par value, of Constellation held by Exelon in the Distribution.",
+            "As a result of the Distribution, which was effective at 12:01 a.m.",
+            "Eastern Time on the Distribution Date (the \u201cEffective Time\u201d), we became an independent, publicly traded company, and Exelon retained no ownership interest in the Company.",
+            "The Distribution was made without the payment of any consideration or the exchange of any shares by Exelon\u2019s shareholders.",
+            "Board of Directors On January 31, 2022, Christopher Crane and Gayle Littleton, who served as interim members of our Board of Directors (the \u201cBoard\u201d) prior to the Distribution resigned, and each of the persons set forth in the table below were appointed to serve as members of the Board in connection with the Distribution and to serve on the committees set opposite their names.",
+            "On January 31, 2022, the Board adopted certain compensation plans regarding the Company\u2019s directors, to be effective February 1, 2022, which are materially similar to the plans in place for directors of Exelon prior to the Distribution.",
+            "On January 31, 2022, the Board assigned Joseph Dominguez, Julie Holzrichter and Ashish Khandpur as Class I directors, whose terms expire at the first annual meeting of shareholders following the Distribution, which the Company expects to hold in 2023;",
+            "Commencing with the fourth annual meeting of shareholders following the Distribution, expected to be held in 2026, all of our directors will stand for election each year for annual terms, and our Board will therefore no longer be divided into three classes.",
+            "Executive Officers Effective as of the Effective Time, the persons set forth in the table below were appointed to the offices of the Company set forth beside each person\u2019s name: Name Age Position(s) Joseph Dominguez 59 President and Chief Executive Officer Daniel Eggers 46 Executive Vice President and Chief Financial Officer Bryan Hanson 56 Executive Vice President and Chief Generation Officer James McHugh 50 Executive Vice President and Chief Commercial Officer Matthew Bauer 44 Senior Vice President and Controller (Principal Accounting Officer) On January 31, 2022, the Board adopted certain c"
+          ],
+          "cover_table_of_securities": "Title of each class Trading Symbol(s) Name of each exchange on which registered CONSTELLATION ENERGY CORPORATION Common Stock, without par value CEG The Nasdaq Stock Market LLC ",
+          "symbol_sentences": [
+            "20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 January 31, 2022 Date of Report (Date of earliest event reported) Commission File Number Name of Registrant; State or Other Jurisdiction of Incorporation; Address of Principal Executive Offices; and Telephone Number IRS Employer Identification Number 001-41137 CONSTELLATION ENERGY CORPORATION 87-1210716 (a Pennsylvania corporation) 1310 Point Street Baltimore , Maryland 21231 ( 610 ) 765-5959 Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u00a8 Written communications pursua"
+          ],
+          "rate_sentences": [
+            "Each Exelon shareholder received one share of Constellation\u2019s common stock for every three shares of Exelon common stock held by such shareholder at 5:00 p.m.",
+            "Under the LTIP, long-term incentives (\u201cLTI\u201d) for each of the individuals above include performance share awards (accounting for sixty-seven percent of target LTI value) and restricted stock units (accounting for thirty-three percent of target LTI value)."
+          ]
+        }
+      ]
+    },
+    {
+      "parent": "POST",
+      "day": "2022-03-11",
+      "lab_key": "BRBR",
+      "company": "0001772016",
+      "secs_name": "BELLRING BRANDS, INC.",
+      "named_by_the_parent": "BellRing Brands, Inc. (New BellRing)",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2022-03-10",
+          "accession": "0001193125-22-072017",
+          "document": "d212065d8k.htm",
+          "items": "1.01,1.02,2.01,3.03,5.01,5.02,5.03,5.07,9.01",
+          "chars": 15040,
+          "plain_words": {
+            "split": 0,
+            "reverse": 0,
+            "spin": 0,
+            "distribut": 15,
+            "for every": 0,
+            "dividend": 0,
+            "separation": 2,
+            "merger": 18
+          },
+          "sentences_found": 15,
+          "sentences": [
+            "(formerly known as BellRing Distribution, LLC) (\u201cNew BellRing\u201d), and BellRing Merger Sub Corporation (\u201cMerger Sub\u201d).",
+            "On March 9, 2022, pursuant to the transaction agreement, on the terms and subject to the conditions set forth therein, Post contributed its share of Class B common stock of Old BellRing, all of its membership interests of BellRing Brands, LLC (\u201cBellRing LLC\u201d) and $550.4 million in cash to New BellRing in exchange for limited liability company interests of New BellRing and the right to receive $840.0 million in aggregate principal amount of New BellRing\u2019s 7.00% senior notes due 2030 (such contribution, the \u201cseparation\u201d).",
+            "On March 10, 2022, pursuant to the transaction agreement, on the terms and subject to the conditions set forth therein, (i) New BellRing converted into a Delaware corporation and changed its name to \u201cBellRing Brands, Inc.\u201d;",
+            "(ii) following the separation and such conversion, Post distributed an aggregate of 78,076,841 shares of common stock of New BellRing (\u201cNew BellRing common stock\u201d) to Post shareholders in a pro-rata distribution (the \u201cdistribution\u201d); and (iii) following the distribution, Merger Sub merged with and into Old BellRing (the \u201cmerger\u201d), with Old BellRing as the surviving corporation and becoming a wholly-owned subsidiary of New BellRing.",
+            "Following the distribution and the merger, the New BellRing common stock will be traded on the New York Stock Exchange (the \u201cNYSE\u201d) under the ticker symbol \u201cBRBR\u201d.",
+            "(formerly known as BellRing Distribution, LLC) (CIK No. 0001893724) will be the successor registrant to BellRing Intermediate Holdings, Inc. under the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d).",
+            "(formerly known as BellRing Distribution, LLC) under CIK No. 0001772016, which is the CIK number for BellRing Intermediate Holdings, Inc.",
+            "(formerly known as BellRing Distribution, LLC) on or prior to March 10, 2022 can be found under CIK No. 0001893724, the prior CIK number for BellRing Brands, Inc.",
+            "(formerly known as BellRing Distribution, LLC), which will no longer by used by BellRing Brands, Inc.",
+            "(formerly known as BellRing Distribution, LLC).",
+            "On the terms and subject to the conditions set forth in the transaction agreement, at the effective time of the merger on March 10, 2022 (the \u201cmerger effective time\u201d), each outstanding share of Class A common stock of Old BellRing (\u201cOld BellRing Class A common stock\u201d) was converted into the right to receive one share of New BellRing common stock and $2.97 in cash (together, the \u201cmerger consideration\u201d).",
+            "Immediately following the distribution and merger, Post owned approximately 14.2% of the New BellRing common stock, Post shareholders owned approximately 57.3% of the New BellRing common stock and former Old BellRing stockholders owned approximately 28.5% of the New BellRing common stock, with Old BellRing stockholders maintaining their effective ownership interests in the Old BellRing business as of immediately prior to the distribution and merger.",
+            "At the merger effective time, holders of Old BellRing Class A common stock immediately prior to the completion of the merger ceased to have any rights as holders of Old BellRing Class A common stock, other than the right to receive the merger consideration in accordance with the transaction agreement.",
+            "Prior to the distribution and merger, effective as of 9:30 a.m."
+          ],
+          "cover_table_of_securities": "Title of each class Trading Symbol(s) Name of each exchange on which registered Class A Common Stock, $0.01 par value per share BRBR New York Stock Exchange ",
+          "symbol_sentences": [
+            "Louis Missouri 63144 (Address of Principal Executive Offices) (Zip Code) Registrant\u2019s telephone number, including area code: (314) 644-7600 Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) S",
+            "Following the distribution and the merger, the New BellRing common stock will be traded on the New York Stock Exchange (the \u201cNYSE\u201d) under the ticker symbol \u201cBRBR\u201d."
+          ],
+          "rate_sentences": []
+        },
+        {
+          "form": "8-K12B",
+          "filed": "2022-03-10",
+          "accession": "0001193125-22-072132",
+          "document": "d319129d8k12b.htm",
+          "items": "1.01,1.02,2.01,2.03,3.01,3.03,5.01,5.03,8.01,9.01",
+          "chars": 27043,
+          "plain_words": {
+            "split": 0,
+            "reverse": 0,
+            "spin": 1,
+            "distribut": 15,
+            "for every": 0,
+            "dividend": 3,
+            "separation": 0,
+            "merger": 19
+          },
+          "sentences_found": 11,
+          "sentences": [
+            "(formerly known as BellRing Distribution, LLC) (\u201cNew BellRing\u201d) became the new public parent company of, and successor issuer to, BellRing Intermediate Holdings, Inc.",
+            "As a result of the merger, (i) Old BellRing has become a wholly-owned subsidiary of New BellRing and (ii) each share of Old BellRing Class A common stock outstanding prior to the merger was converted into the right to receive one share of New BellRing Common Stock and $2.97 in cash.",
+            "(\u201cPost\u201d) completed the previously announced spin-off of 80.1% of its interest in New BellRing to its shareholders (the \u201cdistribution\u201d).",
+            "Distribution On the Closing Date and prior to the effective time of the merger, Post completed the distribution of an aggregate of 78,076,841 shares of New BellRing Common Stock to Post\u2019s shareholders of record as of 5:00 p.m., Central time, on February 25, 2022 (the \u201cdistribution record date\u201d).",
+            "Following the conversion (as defined in Item 5.03 below) as described below, each Post holder of record received 1.267788 shares of New BellRing Common Stock for each outstanding share of Post common stock owned by such holder as of the distribution record date.",
+            "No fractional shares of New BellRing Common Stock were distributed.",
+            "As a result of the distribution, the pre-transaction shareholders of Post now own shares in two separate public companies: (1) New BellRing, which continues to operate the businesses of Old BellRing and its subsidiaries, and (2) Post, which continues to own Post\u2019s other businesses and subsidiaries.",
+            "The distribution was effectuated pursuant to the terms of the transaction agreement pursuant to which the businesses of Old BellRing were separated from the remaining businesses of Post through a series of transactions.",
+            "As a result of the distribution, Post no longer beneficially owns a majority of the common stock and voting power of New BellRing and Old BellRing, as 80.1% of New BellRing Common Stock beneficially owned by Post was distributed to the holders of Post common stock as part of the distribution.",
+            "On the Closing Date, prior to the distribution, New BellRing converted from a limited liability company named \u201cBellRing Distribution, LLC\u201d into a corporation (the \u201cconversion\u201d).",
+            "(formerly BellRing Distribution, LLC) and Computershare Trust Company, N.A., as trustee.* 4.2 Form of Note (included in Exhibit 4.1). 10.1 Amended and Restated Master Services Agreement, dated March 10, 2022, by and among Post Holdings, Inc., BellRing Brands, Inc. and BellRing Brands, LLC.* 10.2 Registration Rights Agreement, dated March 10, 2022, by and among BellRing Brands, Inc., Post Holdings, Inc. and the other stockholders party thereto from time to time. 10.3 Employee Matters Agreement, dated March 10, 2022, by and among Post Holdings, Inc., BellRing Brands, Inc. and BellRing Intermedia"
+          ],
+          "cover_table_of_securities": "Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.01 par value per share BRBR New York Stock Exchange ",
+          "symbol_sentences": [
+            "Louis Missouri 63144 (Address of Principal Executive Offices) (Zip Code) Registrant\u2019s telephone number, including area code: ( 314 ) 644-7600 Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))",
+            "(formerly known as BellRing Brands, Inc.) (\u201cOld BellRing\u201d), and shares of New BellRing common stock, par value $0.01 per share (\u201cNew BellRing Common Stock), were deemed to be registered under Section 12(b) of the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d), pursuant to Rule 12g-3(a) promulgated thereunder, and commenced trading on the New York Stock Exchange under the ticker symbol \u201cBRBR.\u201d On the Closing Date, as described in Item 2.01 to this Current Report on Form 8-K, Old BellRing completed its previously announced merger (the \u201cmerger\u201d) with BellRing Merger Sub Corporation (\u201cMerger Sub\u201d), a wholly-owned subsidiary of New BellRing, whereby Merger Sub merged with and in",
+            "Successor Issuer As a result of the transactions, New BellRing became the new public parent company of, and successor issuer to, Old BellRing, and New BellRing Common Stock was deemed to be registered under Section 12(b) of the Exchange Act, pursuant to Rule 12g-3(a) promulgated thereunder, and commenced trading on the New York Stock Exchange under the ticker symbol \u201cBRBR.\u201d New BellRing Following the Transactions As previously disclosed in the Proxy Statement/Prospectus and the Prospectus, the directors and executive officers of New BellRing immediately following the transactions are the same individuals who were directors and executive officers, respectively, of Old BellRing immediately pri",
+            "Prior to the consummation of the transactions, the common stock of Old BellRing traded on the New York Stock Exchange under the ticker symbol \u201cBRBR.\u201d As New BellRing is the successor issuer of Old BellRing, following the consummation of the transactions, New BellRing Common Stock has traded on the New York Stock Exchange on an uninterrupted basis under the ticker symbol \u201cBRBR.\u201d The information set forth in the Introductory Note and Items 1.01, 2.01 and 5.03 of this Current Report on Form 8-K is incorporated by reference into this Item 3.01."
+          ],
+          "rate_sentences": [
+            "Following the conversion (as defined in Item 5.03 below) as described below, each Post holder of record received 1.267788 shares of New BellRing Common Stock for each outstanding share of Post common stock owned by such holder as of the distribution record date."
+          ]
+        }
+      ]
+    },
+    {
+      "parent": "T",
+      "day": "2022-04-11",
+      "lab_key": "WBD",
+      "company": "0001437107",
+      "secs_name": "Warner Bros. Discovery, Inc.",
+      "named_by_the_parent": "Warner Bros. Discovery, Inc. (Discovery, Inc. renamed)",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2022-04-12",
+          "accession": "0001193125-22-103051",
+          "document": "d328161d8k.htm",
+          "items": "1.01,2.01,2.03,3.01,3.03,5.02,5.03,5.07,7.01,8.01,9.01",
+          "chars": 48629,
+          "plain_words": {
+            "split": 0,
+            "reverse": 0,
+            "spin": 107,
+            "distribut": 7,
+            "for every": 0,
+            "dividend": 2,
+            "separation": 12,
+            "merger": 43
+          },
+          "sentences_found": 11,
+          "sentences": [
+            "(\u201cAT&T\u201d) completed the previously disclosed transactions contemplated by (1) that certain Agreement and Plan of Merger, dated as of May 17, 2021 (as amended, the \u201cMerger Agreement\u201d), by and among Discovery, Drake Subsidiary, Inc., a Delaware corporation and a direct, wholly owned subsidiary of Discovery (\u201cMerger Sub\u201d), AT&T and Magallanes, Inc., a Delaware corporation and formerly a wholly owned subsidiary of AT&T (\u201cSpinco\u201d), (2) that certain Separation and Distribution Agreement, dated as of May 17, 2021 (as amended, the \u201cSeparation Agreement\u201d), by and among Discovery, AT&T and Spinco, and (3",
+            "Specifically, (1) AT&T transferred the business, operations and activities that constitute the WarnerMedia segment of AT&T (the \u201cWarnerMedia Business\u201d), subject to certain exceptions as set forth in the Separation Agreement, to Spinco (the \u201cSeparation\u201d), (2) thereafter, on the Closing Date, AT&T distributed to its stockholders all of the shares of common stock, par value $0.01 per share, of Spinco (\u201cSpinco common stock\u201d) held by AT&T by way of a pro rata dividend such that each holder of shares of common stock, par value $1.00 per share, of AT&T (\u201cAT&T common stock\u201d) was entitled to receive on",
+            "Pursuant to the Merger Agreement, at the effective time of the Merger, each issued and outstanding share of Spinco common stock on the Closing Date was automatically converted into the right to receive 0.241917 shares of Series A common stock, par value $0.01 per share, of WBD (\u201cWBD common stock\u201d).",
+            "In addition, pursuant to the Separation Agreement and prior to the Distribution, on the Closing Date, Spinco made a cash payment to AT&T of approximately $28.9 billion (the \u201cSpecial Cash Payment\u201d), which is subject to certain post-closing adjustments pursuant to the terms of the Separation Agreement.",
+            "On the Closing Date, the Transactions, including the Merger, were completed pursuant to the Merger Agreement and the Separation Agreement.",
+            "At the effective time of the Merger, each issued and outstanding share of Spinco common stock (except for shares of Spinco common stock held by Spinco as treasury stock or by any subsidiary of Spinco after giving effect to the Separation, which were canceled and ceased to exist and no consideration was delivered in exchange therefor) was automatically converted into the right to receive 0.241917 shares of WBD common stock (or cash payment in lieu of fractional shares), based on the exchange ratio set forth in the Merger Agreement.",
+            "Under the Merger Agreement, exchange ratio means (1)(a) the number of shares WBD common stock outstanding as of immediately prior to the effective time of the Merger on a fully diluted, as-converted (including as a result of the Reclassification) and as-exercised basis in accordance with the treasury stock method multiplied by (b) the quotient of 71 divided by 29 divided by (2) the number of shares of Spinco common stock outstanding immediately prior to the effective time of the Merger, subject to the adjustments set forth in the Merger Agreement.",
+            "As a result, the exchange ratio in the Merger was equal to 0.241917.",
+            "The foregoing description of the Transactions does not purport to be complete and is qualified in its entirety by reference to each of the Merger Agreement and the Separation Agreement, copies of which are attached hereto as Exhibits 2.1 and 2.2, respectively, and incorporated by reference into this Item 2.01.",
+            "At the effective time of the WBD Charter, (1) each share of Discovery Series A common stock issued and outstanding or held by Discovery as treasury stock immediately prior to such effective time was automatically reclassified and converted into one share of WBD common stock, (2) each share of Discovery Series B common stock issued and outstanding or held by Discovery as treasury stock immediately prior to such effective time was automatically reclassified and converted into one share of WBD common stock, (3) each share of Discovery Series C common stock issued and outstanding or held by Discov",
+            "(incorporated by reference to Exhibit 2.1 of Discovery, Inc.\u2019s Current Report on Form 8-K filed on May 20, 2021). 2.2 Separation and Distribution Agreement, dated as of May 17, 2021, by and among AT&T Inc., Magallanes, Inc. and Discovery, Inc."
+          ],
+          "cover_table_of_securities": "Title of each class Trading symbol(s) Name of each exchange on which registered Series A Common Stock WBD Nasdaq ",
+          "symbol_sentences": [
+            "(Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class",
+            "Change of Ticker Symbol In connection with the completion of the Transactions, Discovery Series A common stock, Discovery Series B common stock and Discovery Series C common stock ceased trading on Nasdaq under the ticker symbols \u201cDISCA\u201d, \u201cDISCB\u201d and \u201cDISCK\u201d, respectively, after the close of trading on the Closing Date.",
+            "On April 11, 2022, WBD common stock commenced trading on Nasdaq under the ticker symbol \u201cWBD\u201d."
+          ],
+          "rate_sentences": [
+            "Specifically, (1) AT&T transferred the business, operations and activities that constitute the WarnerMedia segment of AT&T (the \u201cWarnerMedia Business\u201d), subject to certain exceptions as set forth in the Separation Agreement, to Spinco (the \u201cSeparation\u201d), (2) thereafter, on the Closing Date, AT&T distributed to its stockholders all of the shares of common stock, par value $0.01 per share, of Spinco (\u201cSpinco common stock\u201d) held by AT&T by way of a pro rata dividend such that each holder of shares of common stock, par value $1.00 per share, of AT&T (\u201cAT&T common stock\u201d) was entitled to receive one share of Spinco common stock for each share of AT&T common stock held as of the record date, April"
+          ]
+        }
+      ]
+    },
+    {
+      "parent": "DHR",
+      "day": "2023-10-02",
+      "lab_key": "VLTO",
+      "company": "0001967680",
+      "secs_name": "Veralto Corp",
+      "named_by_the_parent": "Veralto Corporation",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2023-10-02",
+          "accession": "0001967680-23-000005",
+          "document": "vlto-20230927.htm",
+          "items": "1.01,3.03,5.01,5.02,5.03,5.05,8.01,9.01",
+          "chars": 26119,
+          "plain_words": {
+            "split": 1,
+            "reverse": 0,
+            "spin": 0,
+            "distribut": 32,
+            "for every": 1,
+            "dividend": 0,
+            "separation": 28,
+            "merger": 0
+          },
+          "sentences_found": 40,
+          "sentences": [
+            "Emerging growth company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 ITEM 1.01 ENTRY INTO A MATERIAL DEFINITIVE AGREEMENT Agreements with Danaher Corporation On September 29, 2023, Danaher Corporation (\u201cDanaher\u201d) entered into definitive agreements with Veralto Corporation (\u201cVeralto\u201d), a wholly owned subsidiary of Danaher at that time, that, among other things, set forth the terms and con",
+            "The agreements provide a framework for Danaher\u2019s relationship with Veralto from and after the Separation, including the allocation between Veralto and Danaher of Danaher\u2019s and Veralto\u2019s assets, employees, services, liabilities and obligations attributable to periods prior to, at and after the Separation.",
+            "In connection with the Separation, Danaher and Veralto entered into a Separation and Distribution Agreement (the \u201cSeparation Agreement\u201d), an Employee Matters Agreement (the \u201cEmployee Matters Agreement\u201d), a Tax Matters Agreement (the \u201cTax Matters Agreement\u201d), a Transition Services Agreement (the \u201cTransition Services Agreement\u201d), an Intellectual Property Matters Agreement (the \u201cIntellectual Property Matters Agreement\u201d), a DBS License Agreement (the \u201cDBS License Agreement\u201d) and a Framework Agreement (the \u201cFramework Agreement\u201d), each dated as of September 29, 2023.",
+            "A summary of certain material features of the Separation Agreement, the Employee Matters Agreement, the Tax Matters Agreement, the Transition Services Agreement, the Intellectual Property Matters Agreement, the DBS License Agreement and the Framework Agreement, all of which are referenced below, can be found in the section entitled \u201cCertain Relationships and Related Person Transactions\u2014Agreements with Danaher\u201d in Veralto\u2019s Information Statement, which is included as Exhibit 99.1 hereto (the \u201cInformation Statement\u201d).",
+            "Separation Agreement The Separation Agreement sets forth, among other things, the agreements between Veralto and Danaher regarding the principal transactions necessary to effect the Separation and the Distribution.",
+            "It also sets forth other agreements that govern certain aspects of Veralto\u2019s ongoing relationship with Danaher after the completion of the Separation and the Distribution.",
+            "The description of the Separation Agreement set forth under this Item 1.01 is qualified in its entirety by reference to the complete terms and conditions of the Separation Agreement filed as Exhibit 2.1 hereto and incorporated herein by reference.",
+            "The Employee Matters Agreement will provide for the treatment of outstanding Danaher equity awards held by Veralto\u2019s employees upon completion of the Distribution, as described in further detail in \u201cTreatment of Outstanding Equity Awards at the Time of the Separation,\u201d and certain other incentive arrangements.",
+            "Tax Matters Agreement The Tax Matters Agreement governs Veralto\u2019s and Danaher\u2019s respective rights, responsibilities and obligations after the Distribution with respect to tax liabilities (including taxes, if any, incurred as a result of any failure of the Distribution or certain related transactions to qualify for tax-free treatment for U.S. federal income tax purposes) and benefits, tax attributes, the preparation and filing of tax returns, the control of audits and other tax proceedings and other matters regarding taxes.",
+            "In general, under the agreement, Veralto will be responsible for any U.S. federal, state, local or foreign taxes (and any related interest, penalties or audit adjustments) imposed with respect to tax returns that include only Veralto and/or any of its subsidiaries for any periods or portions thereof ending on or prior to the consummation of the Separation and Distribution.",
+            "Danaher will generally retain responsibility for any U.S. federal, state, local or foreign taxes (and any related interest, penalties or audit adjustments) imposed with respect to tax returns that include Danaher or any of its subsidiaries and Veralto and/or any of its subsidiaries for periods or portions thereof prior to the consummation of the Separation and Distribution.",
+            "Framework Agreement The Framework Agreement was entered into between Beckman Coulter, Inc . , a subsidiary of Danaher (\u201cBeckman Coulter\u201d), and Hach Company, a subsidiary of Veralto (\u201cHach\u201d), and governs intellectual property rights and manufacturing and distribution rights and obligations relating to the businesses\u2019 particle counting analysis product line (the \u201cParticle Counting Product Line\u201d).",
+            "The agreement provides for an allocation of intellectual property rights between the parties relating to the Particle Counting Product Line; provides that Hach will manufacture for Beckman Coulter certain products relating to the Particle Counting Product Line, upon the terms set forth in the agreement; and provides for an allocation of distribution rights between the parties relating to the Particle Counting Product Line.",
+            "ITEM 5.01 CHANGES IN CONTROL OF REGISTRANT Immediately prior to the Distribution, Veralto was a 100% owned subsidiary of Danaher."
+          ],
+          "cover_table_of_securities": "Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock, $0.01 par value VLTO New York Stock Exchange ",
+          "symbol_sentences": [
+            "Suite 250 Waltham MA 02451 (Address of Principal Executive Offices) (Zip Code) 630 - 860-7300 (Registrant\u2019s Telephone Number, Including Area Code) c/o Danaher Corporation, 2200 Pennsylvania Avenue, N.W., Suite 800W, Washington, DC, 20037 (Former Name or Former Address, if Changed Since Last Report) ______________________________________________________ Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-",
+            "Following the completion of the Distribution, Veralto is now a separate public company trading under the symbol \u201cVLTO\u201d on the New York Stock Exchange."
+          ],
+          "rate_sentences": [
+            "The Distribution was made to holders of Danaher common stock of record as of the close of business on September 13, 2023 (the \u201cRecord Date\u201d), who received one share of Veralto common stock for every three shares of Danaher common stock held as of the Record Date."
+          ]
+        }
+      ]
+    },
+    {
+      "parent": "FLEX",
+      "day": "2024-01-03",
+      "lab_key": "NXT",
+      "company": "0001852131",
+      "secs_name": "Nextpower Inc.",
+      "named_by_the_parent": "Nextracker Inc.",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2024-01-02",
+          "accession": "0000950103-24-000003",
+          "document": "dp204261_8k.htm",
+          "items": "1.01,2.01,5.01,5.02,9.01",
+          "chars": 15138,
+          "plain_words": {
+            "split": 0,
+            "reverse": 0,
+            "spin": 3,
+            "distribut": 9,
+            "for every": 0,
+            "dividend": 0,
+            "separation": 0,
+            "merger": 17
+          },
+          "sentences_found": 12,
+          "sentences": [
+            "On January 2, 2024, immediately prior to the Distribution (as defined below), Flex Ltd.",
+            "On January 2, 2024, Flex closed the spin-off of all of its remaining interests in Nextracker to Flex shareholders.",
+            "Prior to the spin-off, Flex held 100% of the shares of Yuma\u2019s common stock, par value $0.001 per share (\u201c Yuma Common Stock \u201d), and Yuma held, directly and indirectly through its wholly-owned subsidiary, Yuma Subsidiary, Inc.",
+            "Flex effectuated the spin-off through a distribution (the \u201c Distribution \u201d) to Flex shareholders of all of the shares of Yuma Common Stock on a pro-rata basis based on the number of Flex ordinary shares (\u201c Flex Ordinary Shares \u201d) held by each Flex shareholder as of December 29, 2023, the record date of the Distribution.",
+            "The Distribution was effected on January 2, 2024.",
+            "Immediately following the Distribution, each holder of Flex Ordinary Shares held one share of Yuma Common Stock for each Flex Ordinary Share held by such holder as of the record date.",
+            "On January 2, 2024, immediately following the Distribution, Yuma was merged (the \u201c Merger \u201d) with and into Yuma Acquisition Corp., a wholly-owned subsidiary of Nextracker (\u201c Merger Sub \u201d), pursuant to that certain Agreement and Plan of Merger by and among Nextracker, Flex, Yuma and Merger Sub dated as of February 7, 2023 (the \u201c Merger Agreement \u201d).",
+            "As a result of the Merger, Yuma became a wholly-owned subsidiary of Nextracker, and each share of Yuma Common Stock issued and outstanding as of immediately prior to the closing of the Merger was automatically converted into the right to receive a number of shares of Class A common stock of Nextracker (\u201c Class A Common Stock \u201d), based on an Exchange Ratio (as defined below), with cash payments to holders of shares of Yuma Common Stock in lieu of any fractional shares of Class A Common Stock in accordance with the terms of the Merger Agreement.",
+            "The \u201c Exchange Ratio \u201d is equal to the quotient of (i) 74,432,619, which is the number of shares of Class A Common Stock held by Yuma and Yuma Sub (assuming the exchange by Yuma and Yuma Sub of all the common units of Nextracker LLC, together with a corresponding number of shares of Class B Common Stock of Nextracker held by Yuma and Yuma Sub, for shares of Class A Common Stock) divided by (ii) the number of issued and outstanding shares of Yuma Common Stock immediately prior to the effective time of the Merger.",
+            "The Distribution, the Merger and related transactions (the \u201c Transactions \u201d) are described in the Registration Statement.",
+            "As described in Item 2.01 of this Current Report on Form 8-K, Flex disposed of all its shares of Nextracker\u2019s common stock in the Distribution.",
+            "From 2007 to 2017, he held various executive officer roles at SunPower Corporation, including President, Global Business Units, and for eight years serving as President and Chief Executive Officer of SunPower Corporation Systems, a wholly-owned subsidiary of SunPower Corporation."
+          ],
+          "cover_table_of_securities": "Title of each class Trading Symbol Name of exchange on which registered Class A Common Stock, par value $0.0001 NXT The Nasdaq Stock Market LLC ",
+          "symbol_sentences": [
+            "below): \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol Name of exchange on which registered Class A Common Stock, par value $0.0001 NXT The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of"
+          ],
+          "rate_sentences": [
+            "Immediately following the Distribution, each holder of Flex Ordinary Shares held one share of Yuma Common Stock for each Flex Ordinary Share held by such holder as of the record date."
+          ]
+        }
+      ]
+    },
+    {
+      "parent": "BDX",
+      "day": "2026-02-10",
+      "lab_key": "WAT",
+      "company": "0001000697",
+      "secs_name": "WATERS CORP /DE/",
+      "named_by_the_parent": "Waters Corporation",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2026-02-09",
+          "accession": "0001193125-26-042819",
+          "document": "d23927d8k.htm",
+          "items": "1.01,2.01,2.03,5.02,7.01,9.01",
+          "chars": 18995,
+          "plain_words": {
+            "split": 0,
+            "reverse": 0,
+            "spin": 46,
+            "distribut": 7,
+            "for every": 0,
+            "dividend": 0,
+            "separation": 10,
+            "merger": 16
+          },
+          "sentences_found": 8,
+          "sentences": [
+            "On February 9, 2026 (the \u201cClosing Date\u201d), Waters Corporation, a Delaware corporation (\u201cWaters\u201d), and Becton, Dickinson and Company, a New Jersey corporation (\u201cBD\u201d), announced that they consummated the previously announced spin-off of BD\u2019s Biosciences and Diagnostic Solutions business (the \u201cSpinCo Business\u201d) and combination of the SpinCo Business with Waters.",
+            "In accordance with the terms and conditions of the Agreement and Plan of Merger, dated as of July 13, 2025 (the \u201cMerger Agreement\u201d), by and among Waters, BD, Augusta SpinCo Corporation, a Delaware corporation and a wholly owned subsidiary of BD (\u201cSpinCo\u201d), and Beta Merger Sub, Inc., a Delaware corporation and a wholly owned subsidiary of Waters (\u201cMerger Sub\u201d), and the Separation Agreement, dated as of July 13, 2025 (the \u201cSeparation Agreement\u201d), by and among Waters, BD and SpinCo, as amended by that certain Amendment No. 1, by and among Waters, BD and SpinCo, dated as of February 9, 2026, (1) B",
+            "In addition, pursuant to the terms of the Separation Agreement, prior to the Distribution and the Merger, SpinCo made a cash payment to BD of $4.0 billion.",
+            "Upon completion of the Distribution and the Merger, Waters issued 38,541,851 shares of Waters Common Stock to the Record Date BD Shareholders.",
+            "Transaction Agreements On the Closing Date, in connection with the consummation of the Transactions and in accordance with the Merger Agreement and the Separation Agreement, Waters, BD and SpinCo, entered into certain additional agreements, including: \u2022 a Tax Matters Agreement (the \u201cTax Matters Agreement\u201d), which governs the parties\u2019 respective rights, responsibilities and obligations with respect to taxes, tax attributes, the preparation and filing of tax returns, responsibility for and preservation of the expected tax-free status of the transactions contemplated by the Separation Agreement a",
+            "A summary of the material terms of the Tax Matters Agreement, Employee Matters Agreement, Intellectual Property Matters Agreement and Transition Services Agreement described above is also contained in the section entitled \u201cAdditional Agreements Related to the Separation, the Distribution and the Merger\u201d in Waters\u2019 Registration Statement on Form S-4 (Registration No. 333-292087), as amended, which was declared effective by the Securities and Exchange Commission on December 23, 2025 (the \u201cWaters Registration Statement\u201d), which description is incorporated herein by reference.",
+            "On the February 6, 2026 (the \u201cFunding Date\u201d), SpinCo borrowed $4.0 billion of unsecured term loans under the Credit Agreement, consisting of a $3.5 billion tranche which will mature and be payable in full 364 days after the Funding Date (\u201cTranche 1\u201d) and a $500.0 million tranche which will mature and be payable in full on the second anniversary of the Funding Date (\u201cTranche 2\u201d), and such funds were used by SpinCo on the Funding Date to finance a cash distribution to BD in connection with the Transactions.",
+            "Description 2.1 Separation Agreement, dated as of July 13, 2025, by and among Waters Corporation, Becton, Dickinson and Company and Augusta SpinCo Corporation (incorporated herein by reference to Exhibit 2.1 to the Current Report on Form 8-K filed by Waters on July 14, 2025).* 2.2 Amendment No. 1 to Separation Agreement, dated as of February 9, 2026, by and among Waters Corporation, Becton, Dickinson and Company and Augusta SpinCo Corporation.* 2.3 Agreement and Plan of Merger, dated as of July 13, 2025, by and among Waters Corporation, Becton, Dickinson and Company, Beta Merger Sub, Inc. and "
+          ],
+          "cover_table_of_securities": "Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.01 per share WAT New York Stock Exchange, Inc. ",
+          "symbol_sentences": [
+            "Employer Identification No.) 34 Maple Street Milford , Massachusetts 01757 (Address of Principal Executive Offices) (Zip Code) (508) 478-2000 (Registrant\u2019s telephone number, including area code) N/A (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR"
+          ],
+          "rate_sentences": []
+        }
+      ]
+    }
+  ]
+}

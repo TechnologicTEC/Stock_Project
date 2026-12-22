@@ -1,0 +1,13 @@
+{
+  "source": "Alpaca corporate actions (v1beta1), cash dividends of SPY; start and end are matched against the process (pay) day; read only, by research/workstreams/phase-1/pull_spy.py",
+  "pulled_at": "2026-12-12T07:37:13.764620+00:00",
+  "files": [
+    {
+      "file": "cash_dividends.json",
+      "rows": 41,
+      "query": "types=cash_dividend, symbols=SPY, start=2016-01-01, end=2026-11-30",
+      "bytes": 11534,
+      "sha256": "804438e2c8f2a7b14dc8244b46a50f6676a618031027845379cf118ec6bef8db"
+    }
+  ]
+}

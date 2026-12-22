@@ -1,0 +1,268 @@
+{
+  "run": {
+    "repo_commit": "29a25e0f2e17090d14f42c3aa997d605a22628ff",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "closes on one day, the factor they give and its comparison with the series' own step; nothing is applied to a series and no table is changed",
+  "calls_made_this_run": 6,
+  "answers": 6,
+  "events": 5,
+  "with_a_factor": 5,
+  "no_factor": [],
+  "each": [
+    {
+      "key": "GE",
+      "day": "2019-02-25",
+      "symbol": "WAB",
+      "company": "Westinghouse Air Brake Technologies Corporation",
+      "rate": 0.005403,
+      "rate_in_the_table": "0.005403",
+      "rate_is_approximate": true,
+      "second_rate": null,
+      "rate_accession": "0000950103-19-001836",
+      "symbol_accession": null,
+      "symbol_source": "the lab's own member key",
+      "cik": "0000943452",
+      "the_companys_bar_on_the_day": {
+        "close": 78.06,
+        "volume": 5003250.0,
+        "open": 73.46,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 78.06,
+        "why_not": [],
+        "identity": "two answers, one series"
+      },
+      "sec_lists": null,
+      "the_series": {
+        "the_day_before": "2019-02-22",
+        "parents_close_the_day_before": 10.17,
+        "parents_close_on_the_day": 10.82,
+        "fully_adjusted_step": 1.0403669757389271,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.9624828987381759,
+      "the_series_own_factor_one_over_its_step": 0.9611992915189794,
+      "the_engines_factor_times_the_series_step": 1.001335422560672,
+      "gap": 0.0013354225606720949,
+      "a_cash_dividend_of_the_parent_on_the_day": [],
+      "NOT_A_CHECK": {
+        "the_labs_own_close_of_the_symbol_on_the_day": 78.06,
+        "the_answers_close_on_the_day": 78.06
+      }
+    },
+    {
+      "key": "POST",
+      "day": "2022-03-11",
+      "symbol": "BRBR",
+      "company": "BellRing Brands, Inc.",
+      "rate": 1.267788,
+      "rate_in_the_table": "1.267788",
+      "rate_is_approximate": false,
+      "second_rate": null,
+      "rate_accession": "0001193125-22-072132",
+      "symbol_accession": "0001193125-22-072132",
+      "symbol_source": "a saved sentence",
+      "cik": "0001772016",
+      "the_companys_bar_on_the_day": {
+        "close": 24.52,
+        "volume": 11482952.0,
+        "open": 25.47,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 24.52,
+        "why_not": [],
+        "identity": "SEC's dated lists carry 0001772016 under the symbol (3 of 3 copies)"
+      },
+      "sec_lists": {
+        "ciks": {
+          "0001772016": 3
+        },
+        "titles": {
+          "0001772016": "BELLRING BRANDS, INC."
+        },
+        "copies_in_span": 3
+      },
+      "the_series": {
+        "the_day_before": "2022-03-10",
+        "parents_close_the_day_before": 100.27,
+        "parents_close_on_the_day": 66.71,
+        "fully_adjusted_step": 1.5545736434108526,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.682133110333225,
+      "the_series_own_factor_one_over_its_step": 0.6432631893886507,
+      "the_engines_factor_times_the_series_step": 1.0604261546218987,
+      "gap": 0.06042615462189871,
+      "a_cash_dividend_of_the_parent_on_the_day": [],
+      "NOT_A_CHECK": {
+        "the_labs_own_close_of_the_symbol_on_the_day": 24.52,
+        "the_answers_close_on_the_day": 24.52
+      }
+    },
+    {
+      "key": "T",
+      "day": "2022-04-11",
+      "symbol": "WBD",
+      "company": "Warner Bros. Discovery, Inc.",
+      "rate": 0.241917,
+      "rate_in_the_table": "0.241917",
+      "rate_is_approximate": false,
+      "second_rate": null,
+      "rate_accession": "0000732717-22-000037",
+      "symbol_accession": "0001193125-22-103051",
+      "symbol_source": "a saved sentence",
+      "cik": "0001437107",
+      "the_companys_bar_on_the_day": {
+        "close": 24.78,
+        "volume": 70233348.0,
+        "open": 24.075,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 24.78,
+        "why_not": [],
+        "identity": "SEC's dated lists carry 0001437107 under the symbol (1 of 3 copies)"
+      },
+      "sec_lists": {
+        "ciks": {
+          "0001437107": 1
+        },
+        "titles": {
+          "0001437107": "Warner Bros. Discovery, Inc."
+        },
+        "copies_in_span": 3
+      },
+      "the_series": {
+        "the_day_before": "2022-04-08",
+        "parents_close_the_day_before": 24.14,
+        "parents_close_on_the_day": 19.63,
+        "fully_adjusted_step": 1.3093682815406629,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.7660576515101466,
+      "the_series_own_factor_one_over_its_step": 0.7637270690743738,
+      "the_engines_factor_times_the_series_step": 1.0030515907189166,
+      "gap": 0.003051590718916586,
+      "a_cash_dividend_of_the_parent_on_the_day": [],
+      "NOT_A_CHECK": {
+        "the_labs_own_close_of_the_symbol_on_the_day": 24.78,
+        "the_answers_close_on_the_day": 24.78
+      }
+    },
+    {
+      "key": "FLEX",
+      "day": "2024-01-03",
+      "symbol": "NXT",
+      "company": "Nextracker Inc.",
+      "rate": 0.174185,
+      "rate_in_the_table": "0.174185",
+      "rate_is_approximate": false,
+      "second_rate": "0.174185",
+      "rate_accession": "0000950103-24-000003",
+      "symbol_accession": "0000950103-24-000003",
+      "symbol_source": "a saved sentence",
+      "cik": "0001852131",
+      "the_companys_bar_on_the_day": {
+        "close": 46.41,
+        "volume": 11285221.0,
+        "open": 46.21,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 46.41,
+        "why_not": [],
+        "identity": "SEC's dated lists carry 0001852131 under the symbol (3 of 3 copies)"
+      },
+      "sec_lists": {
+        "ciks": {
+          "0001852131": 3
+        },
+        "titles": {
+          "0001852131": "Nextracker Inc."
+        },
+        "copies_in_span": 3
+      },
+      "the_series": {
+        "the_day_before": "2024-01-02",
+        "parents_close_the_day_before": 30.3,
+        "parents_close_on_the_day": 23.74,
+        "fully_adjusted_step": 1.3747731397459166,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.7459796164652012,
+      "the_series_own_factor_one_over_its_step": 0.7273927392739273,
+      "the_engines_factor_times_the_series_step": 1.0255527395143194,
+      "gap": 0.025552739514319356,
+      "a_cash_dividend_of_the_parent_on_the_day": [],
+      "NOT_A_CHECK": {
+        "the_labs_own_close_of_the_symbol_on_the_day": 46.41,
+        "the_answers_close_on_the_day": 46.41
+      }
+    },
+    {
+      "key": "BDX",
+      "day": "2026-02-10",
+      "symbol": "WAT",
+      "company": "Waters Corporation",
+      "rate": 0.135343148384084,
+      "rate_in_the_table": "0.135343148384084",
+      "rate_is_approximate": false,
+      "second_rate": "0.135343148384084",
+      "rate_accession": "0001193125-26-042827",
+      "symbol_accession": "0001193125-26-042819",
+      "symbol_source": "a saved sentence",
+      "cik": "0001000697",
+      "the_companys_bar_on_the_day": {
+        "close": 327.02,
+        "volume": 3754470.0,
+        "open": 327.82,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 327.02,
+        "why_not": [],
+        "identity": "SEC's dated lists carry 0001000697 under the symbol (1 of 1 copies)"
+      },
+      "sec_lists": {
+        "ciks": {
+          "0001000697": 1
+        },
+        "titles": {
+          "0001000697": "WATERS CORP /DE/"
+        },
+        "copies_in_span": 1
+      },
+      "the_series": {
+        "the_day_before": "2026-02-09",
+        "parents_close_the_day_before": 207.39,
+        "parents_close_on_the_day": 171.68,
+        "fully_adjusted_step": 1.272457304691469,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.7950359659038603,
+      "the_series_own_factor_one_over_its_step": 0.7858809850146357,
+      "the_engines_factor_times_the_series_step": 1.0116493223068046,
+      "gap": 0.0116493223068046,
+      "a_cash_dividend_of_the_parent_on_the_day": [],
+      "NOT_A_CHECK": {
+        "the_labs_own_close_of_the_symbol_on_the_day": 327.02,
+        "the_answers_close_on_the_day": 327.02
+      }
+    }
+  ]
+}

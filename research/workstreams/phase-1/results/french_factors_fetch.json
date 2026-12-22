@@ -1,0 +1,42 @@
+{
+  "what_this_is": "the two Kenneth French factor files, downloaded once; shape only, no factor value read",
+  "rule": "this script's docstring, committed before the run",
+  "downloads_counted_beforehand": 2,
+  "downloads_made": 2,
+  "held_before": [],
+  "fetched": [
+    {
+      "file": "F-F_Research_Data_5_Factors_2x3_daily_CSV.zip",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_daily_CSV.zip",
+      "what": "Fama-French five factors (market, size, value, profitability, investment), daily",
+      "downloaded_at_utc": "2026-12-07T22:49:43+00:00",
+      "bytes": 150489,
+      "sha256": "e58577223032aa45071a46686f7068900c371b516c9eb04e28e974c34264f84f",
+      "shape": {
+        "holds": [
+          "F-F_Research_Data_5_Factors_2x3_daily.csv"
+        ],
+        "daily_rows": 15918,
+        "first_day": "1963-07-01",
+        "last_day": "2026-09-30"
+      }
+    },
+    {
+      "file": "F-F_Momentum_Factor_daily_CSV.zip",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Momentum_Factor_daily_CSV.zip",
+      "what": "momentum factor, daily",
+      "downloaded_at_utc": "2026-12-07T22:49:44+00:00",
+      "bytes": 85338,
+      "sha256": "e56d5bc845544e2993e77353b12c611cfce3149ef754f9b59fc67904ddadd369",
+      "shape": {
+        "holds": [
+          "F-F_Momentum_Factor_daily.csv"
+        ],
+        "daily_rows": 26237,
+        "first_day": "1926-11-03",
+        "last_day": "2026-09-30"
+      }
+    }
+  ],
+  "the_manifest": "raw/french/MANIFEST.json"
+}

@@ -1,0 +1,1668 @@
+{
+  "run": {
+    "repo_commit": "bf3c76863bc52c471688186f5167dc80e2c7e721",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "Berkshire's cover-page counts from each report, in class B shares at 1,500 for one class A; nothing in the lab uses it yet",
+  "the_ratio_is_cited_from": "10-Q 2026-11-09 0001193125-26-452412",
+  "reports": 46,
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "folder_listings": 46,
+    "filings": 46
+  },
+  "read": 46,
+  "not_read": [],
+  "no_own_average_within_5pct": [
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2018-11-05",
+      "accession": "0001193125-18-317734",
+      "data_file": "brka-20180930.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 733152.0,
+          "on": "2018-10-25"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1362792906.0,
+          "on": "2018-10-25"
+        }
+      ],
+      "describes": "2018-10-25",
+      "class_a": 733152.0,
+      "class_b": 1362792906.0,
+      "class_b_terms": 2462520906.0,
+      "equivalent_class_a": 1641680.604,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 766245.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "CommonClassAMember"
+        },
+        "period": "2017-01-01 to 2017-09-30",
+        "over_the_cover_total_in_class_a": 0.4667
+      },
+      "an_own_average_is_near": false
+    }
+  ],
+  "rows": [
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2015-08-07",
+      "accession": "0001193125-15-283231",
+      "data_file": "brka-20150630.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 811755.0,
+          "on": "2015-07-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1247366163.0,
+          "on": "2015-07-30"
+        }
+      ],
+      "describes": "2015-07-30",
+      "class_a": 811755.0,
+      "class_b": 1247366163.0,
+      "class_b_terms": 2464998663.0,
+      "equivalent_class_a": 1643332.442,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1643084.0,
+        "given_for": {},
+        "period": "2015-04-01 to 2015-06-30",
+        "over_the_cover_total_in_class_a": 0.9998
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2015-11-06",
+      "accession": "0001193125-15-370187",
+      "data_file": "brka-20150930.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 811129.0,
+          "on": "2015-10-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1248359021.0,
+          "on": "2015-10-30"
+        }
+      ],
+      "describes": "2015-10-30",
+      "class_a": 811129.0,
+      "class_b": 1248359021.0,
+      "class_b_terms": 2465052521.0,
+      "equivalent_class_a": 1643368.3473333332,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1643316.0,
+        "given_for": {},
+        "period": "2015-07-01 to 2015-09-30",
+        "over_the_cover_total_in_class_a": 1.0
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-K",
+      "filed": "2016-02-29",
+      "accession": "0001193125-16-483023",
+      "data_file": "brka-20151231.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 807811.0,
+          "on": "2016-02-17"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1253479359.0,
+          "on": "2016-02-17"
+        }
+      ],
+      "describes": "2016-02-17",
+      "class_a": 807811.0,
+      "class_b": 1253479359.0,
+      "class_b_terms": 2465195859.0,
+      "equivalent_class_a": 1643463.906,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1643456.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "CommonClassAMember"
+        },
+        "period": "2014-01-01 to 2014-12-31",
+        "over_the_cover_total_in_class_a": 1.0
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2016-05-06",
+      "accession": "0001193125-16-582004",
+      "data_file": "brka-20160331.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 806658.0,
+          "on": "2016-04-28"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1255598753.0,
+          "on": "2016-04-28"
+        }
+      ],
+      "describes": "2016-04-28",
+      "class_a": 806658.0,
+      "class_b": 1255598753.0,
+      "class_b_terms": 2465585753.0,
+      "equivalent_class_a": 1643723.8353333334,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1643487.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "CommonClassAMember"
+        },
+        "period": "2016-01-01 to 2016-03-31",
+        "over_the_cover_total_in_class_a": 0.9999
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2016-08-05",
+      "accession": "0001193125-16-673492",
+      "data_file": "brka-20160630.xml",
+      "cover": [
+        {
+          "class": "CommonClassBMember",
+          "shares": 1282442561.0,
+          "on": "2016-07-28"
+        },
+        {
+          "class": "CommonClassAMember",
+          "shares": 788894.0,
+          "on": "2016-07-28"
+        }
+      ],
+      "describes": "2016-07-28",
+      "class_a": 788894.0,
+      "class_b": 1282442561.0,
+      "class_b_terms": 2465783561.0,
+      "equivalent_class_a": 1643855.7073333333,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1643745.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "CommonClassAMember"
+        },
+        "period": "2016-04-01 to 2016-06-30",
+        "over_the_cover_total_in_class_a": 0.9999
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2016-11-04",
+      "accession": "0001193125-16-760194",
+      "data_file": "brka-20160930.xml",
+      "cover": [
+        {
+          "class": "CommonClassBMember",
+          "shares": 1289055322.0,
+          "on": "2016-10-27"
+        },
+        {
+          "class": "CommonClassAMember",
+          "shares": 784669.0,
+          "on": "2016-10-27"
+        }
+      ],
+      "describes": "2016-10-27",
+      "class_a": 784669.0,
+      "class_b": 1289055322.0,
+      "class_b_terms": 2466058822.0,
+      "equivalent_class_a": 1644039.2146666667,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1643913.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "CommonClassAMember"
+        },
+        "period": "2016-07-01 to 2016-09-30",
+        "over_the_cover_total_in_class_a": 0.9999
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-K",
+      "filed": "2017-02-27",
+      "accession": "0001193125-17-056969",
+      "data_file": "brka-20161231.xml",
+      "cover": [
+        {
+          "class": "CommonClassBMember",
+          "shares": 1304592522.0,
+          "on": "2017-02-16"
+        },
+        {
+          "class": "CommonClassAMember",
+          "shares": 774680.0,
+          "on": "2017-02-16"
+        }
+      ],
+      "describes": "2017-02-16",
+      "class_a": 774680.0,
+      "class_b": 1304592522.0,
+      "class_b_terms": 2466612522.0,
+      "equivalent_class_a": 1644408.348,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1643826.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "CommonClassAMember"
+        },
+        "period": "2016-01-01 to 2016-12-31",
+        "over_the_cover_total_in_class_a": 0.9996
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2017-05-05",
+      "accession": "0001193125-17-160889",
+      "data_file": "brka-20170331.xml",
+      "cover": [
+        {
+          "class": "CommonClassBMember",
+          "shares": 1313501653.0,
+          "on": "2017-04-27"
+        },
+        {
+          "class": "CommonClassAMember",
+          "shares": 768910.0,
+          "on": "2017-04-27"
+        }
+      ],
+      "describes": "2017-04-27",
+      "class_a": 768910.0,
+      "class_b": 1313501653.0,
+      "class_b_terms": 2466866653.0,
+      "equivalent_class_a": 1644577.7686666667,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1644425.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "CommonClassAMember"
+        },
+        "period": "2017-01-01 to 2017-03-31",
+        "over_the_cover_total_in_class_a": 0.9999
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2017-08-04",
+      "accession": "0001193125-17-248832",
+      "data_file": "brka-20170630.xml",
+      "cover": [
+        {
+          "class": "CommonClassBMember",
+          "shares": 1333772187.0,
+          "on": "2017-07-27"
+        },
+        {
+          "class": "CommonClassAMember",
+          "shares": 755437.0,
+          "on": "2017-07-27"
+        }
+      ],
+      "describes": "2017-07-27",
+      "class_a": 755437.0,
+      "class_b": 1333772187.0,
+      "class_b_terms": 2466927687.0,
+      "equivalent_class_a": 1644618.458,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1644580.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "CommonClassAMember"
+        },
+        "period": "2017-04-01 to 2017-06-30",
+        "over_the_cover_total_in_class_a": 1.0
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2017-11-03",
+      "accession": "0001193125-17-332829",
+      "data_file": "brka-20170930.xml",
+      "cover": [
+        {
+          "class": "CommonClassBMember",
+          "shares": 1336892283.0,
+          "on": "2017-10-26"
+        },
+        {
+          "class": "CommonClassAMember",
+          "shares": 753528.0,
+          "on": "2017-10-26"
+        }
+      ],
+      "describes": "2017-10-26",
+      "class_a": 753528.0,
+      "class_b": 1336892283.0,
+      "class_b_terms": 2467184283.0,
+      "equivalent_class_a": 1644789.522,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1644656.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2017-07-01 to 2017-09-30",
+        "over_the_cover_total_in_class_a": 0.9999
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-K",
+      "filed": "2018-02-26",
+      "accession": "0001193125-18-057033",
+      "data_file": "brka-20171231.xml",
+      "cover": [
+        {
+          "class": "CommonClassBMember",
+          "shares": 1344332039.0,
+          "on": "2018-02-13"
+        },
+        {
+          "class": "CommonClassAMember",
+          "shares": 748745.0,
+          "on": "2018-02-13"
+        }
+      ],
+      "describes": "2018-02-13",
+      "class_a": 748745.0,
+      "class_b": 1344332039.0,
+      "class_b_terms": 2467449539.0,
+      "equivalent_class_a": 1644966.3593333333,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1644615.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2017-01-01 to 2017-12-31",
+        "over_the_cover_total_in_class_a": 0.9998
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2018-05-07",
+      "accession": "0001193125-18-153460",
+      "data_file": "brka-20180331.xml",
+      "cover": [
+        {
+          "class": "CommonClassBMember",
+          "shares": 1346076963.0,
+          "on": "2018-04-27"
+        },
+        {
+          "class": "CommonClassAMember",
+          "shares": 747677.0,
+          "on": "2018-04-27"
+        }
+      ],
+      "describes": "2018-04-27",
+      "class_a": 747677.0,
+      "class_b": 1346076963.0,
+      "class_b_terms": 2467592463.0,
+      "equivalent_class_a": 1645061.642,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1644958.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2018-01-01 to 2018-03-31",
+        "over_the_cover_total_in_class_a": 0.9999
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2018-08-06",
+      "accession": "0001193125-18-238892",
+      "data_file": "brka-20180630.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 734527.0,
+          "on": "2018-07-26"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1365840748.0,
+          "on": "2018-07-26"
+        }
+      ],
+      "describes": "2018-07-26",
+      "class_a": 734527.0,
+      "class_b": 1365840748.0,
+      "class_b_terms": 2467631248.0,
+      "equivalent_class_a": 1645087.4986666667,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1645057.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2018-04-01 to 2018-06-30",
+        "over_the_cover_total_in_class_a": 1.0
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2018-11-05",
+      "accession": "0001193125-18-317734",
+      "data_file": "brka-20180930.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 733152.0,
+          "on": "2018-10-25"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1362792906.0,
+          "on": "2018-10-25"
+        }
+      ],
+      "describes": "2018-10-25",
+      "class_a": 733152.0,
+      "class_b": 1362792906.0,
+      "class_b_terms": 2462520906.0,
+      "equivalent_class_a": 1641680.604,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 766245.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "CommonClassAMember"
+        },
+        "period": "2017-01-01 to 2017-09-30",
+        "over_the_cover_total_in_class_a": 0.4667
+      },
+      "an_own_average_is_near": false
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-K",
+      "filed": "2019-02-25",
+      "accession": "0001193125-19-048926",
+      "data_file": "brka-20181231.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 725807.0,
+          "on": "2019-02-14"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1372751831.0,
+          "on": "2019-02-14"
+        }
+      ],
+      "describes": "2019-02-14",
+      "class_a": 725807.0,
+      "class_b": 1372751831.0,
+      "class_b_terms": 2461462331.0,
+      "equivalent_class_a": 1640974.8873333333,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1643795.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2018-01-01 to 2018-12-31",
+        "over_the_cover_total_in_class_a": 1.0017
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2019-05-06",
+      "accession": "0001193125-19-137433",
+      "data_file": "brka-20190331.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 723114.0,
+          "on": "2019-04-25"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1368243498.0,
+          "on": "2019-04-25"
+        }
+      ],
+      "describes": "2019-04-25",
+      "class_a": 723114.0,
+      "class_b": 1368243498.0,
+      "class_b_terms": 2452914498.0,
+      "equivalent_class_a": 1635276.332,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1639821.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2019-01-01 to 2019-03-31",
+        "over_the_cover_total_in_class_a": 1.0028
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2019-08-05",
+      "accession": "0001564590-19-028491",
+      "data_file": "brka-10q_20190630_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 709836.0,
+          "on": "2019-07-25"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1386311473.0,
+          "on": "2019-07-25"
+        }
+      ],
+      "describes": "2019-07-25",
+      "class_a": 709836.0,
+      "class_b": 1386311473.0,
+      "class_b_terms": 2451065473.0,
+      "equivalent_class_a": 1634043.6486666666,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1634962.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2019-04-01 to 2019-06-30",
+        "over_the_cover_total_in_class_a": 1.0006
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2019-11-04",
+      "accession": "0000950123-19-009995",
+      "data_file": "brka-10q_20190930_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 707755.0,
+          "on": "2019-10-24"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1383414987.0,
+          "on": "2019-10-24"
+        }
+      ],
+      "describes": "2019-10-24",
+      "class_a": 707755.0,
+      "class_b": 1383414987.0,
+      "class_b_terms": 2445047487.0,
+      "equivalent_class_a": 1630031.658,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1633002.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2019-07-01 to 2019-09-30",
+        "over_the_cover_total_in_class_a": 1.0018
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-K",
+      "filed": "2020-02-24",
+      "accession": "0001564590-20-005874",
+      "data_file": "brka-10k_20191231_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 700396.0,
+          "on": "2020-02-13"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1385994959.0,
+          "on": "2020-02-13"
+        }
+      ],
+      "describes": "2020-02-13",
+      "class_a": 700396.0,
+      "class_b": 1385994959.0,
+      "class_b_terms": 2436588959.0,
+      "equivalent_class_a": 1624392.6393333334,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1633946.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2019-01-01 to 2019-12-31",
+        "over_the_cover_total_in_class_a": 1.0059
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2020-05-04",
+      "accession": "0001564590-20-020599",
+      "data_file": "brka-10q_20200331_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 692885.0,
+          "on": "2020-04-23"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1390707370.0,
+          "on": "2020-04-23"
+        }
+      ],
+      "describes": "2020-04-23",
+      "class_a": 692885.0,
+      "class_b": 1390707370.0,
+      "class_b_terms": 2430034870.0,
+      "equivalent_class_a": 1620023.2466666666,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1622889.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2020-01-01 to 2020-03-31",
+        "over_the_cover_total_in_class_a": 1.0018
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2020-08-10",
+      "accession": "0001564590-20-038544",
+      "data_file": "brka-10q_20200630_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 657906.0,
+          "on": "2020-07-30"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1401356454.0,
+          "on": "2020-07-30"
+        }
+      ],
+      "describes": "2020-07-30",
+      "class_a": 657906.0,
+      "class_b": 1401356454.0,
+      "class_b_terms": 2388215454.0,
+      "equivalent_class_a": 1592143.636,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1611760.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2020-04-01 to 2020-06-30",
+        "over_the_cover_total_in_class_a": 1.0123
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2020-11-09",
+      "accession": "0001564590-20-052144",
+      "data_file": "brka-10q_20200930_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 649184.0,
+          "on": "2020-10-26"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1370951744.0,
+          "on": "2020-10-26"
+        }
+      ],
+      "describes": "2020-10-26",
+      "class_a": 649184.0,
+      "class_b": 1370951744.0,
+      "class_b_terms": 2344727744.0,
+      "equivalent_class_a": 1563151.8293333333,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1586698.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2020-07-01 to 2020-09-30",
+        "over_the_cover_total_in_class_a": 1.0151
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-K",
+      "filed": "2021-03-01",
+      "accession": "0001564590-21-009611",
+      "data_file": "brka-10k_20201231_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 640586.0,
+          "on": "2021-02-16"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1336348609.0,
+          "on": "2021-02-16"
+        }
+      ],
+      "describes": "2021-02-16",
+      "class_a": 640586.0,
+      "class_b": 1336348609.0,
+      "class_b_terms": 2297227609.0,
+      "equivalent_class_a": 1531485.0726666667,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1594469.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2020-01-01 to 2020-12-31",
+        "over_the_cover_total_in_class_a": 1.0411
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2021-05-03",
+      "accession": "0001564590-21-022703",
+      "data_file": "brka-10q_20210331_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 637990.0,
+          "on": "2021-04-22"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1326572128.0,
+          "on": "2021-04-22"
+        }
+      ],
+      "describes": "2021-04-22",
+      "class_a": 637990.0,
+      "class_b": 1326572128.0,
+      "class_b_terms": 2283557128.0,
+      "equivalent_class_a": 1522371.4186666666,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1533284.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2021-01-01 to 2021-03-31",
+        "over_the_cover_total_in_class_a": 1.0072
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2021-08-09",
+      "accession": "0001564590-21-042312",
+      "data_file": "brka-10q_20210630_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 623466.0,
+          "on": "2021-07-26"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1325373100.0,
+          "on": "2021-07-26"
+        }
+      ],
+      "describes": "2021-07-26",
+      "class_a": 623466.0,
+      "class_b": 1325373100.0,
+      "class_b_terms": 2260572100.0,
+      "equivalent_class_a": 1507048.0666666667,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1519576.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2021-04-01 to 2021-06-30",
+        "over_the_cover_total_in_class_a": 1.0083
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2021-11-08",
+      "accession": "0001564590-21-055032",
+      "data_file": "brka-10q_20210930_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 619938.0,
+          "on": "2021-10-27"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1303476707.0,
+          "on": "2021-10-27"
+        }
+      ],
+      "describes": "2021-10-27",
+      "class_a": 619938.0,
+      "class_b": 1303476707.0,
+      "class_b_terms": 2233383707.0,
+      "equivalent_class_a": 1488922.4713333333,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1503013.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2021-07-01 to 2021-09-30",
+        "over_the_cover_total_in_class_a": 1.0095
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-K",
+      "filed": "2022-02-28",
+      "accession": "0001564590-22-007322",
+      "data_file": "brka-10k_20211231_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 615333.0,
+          "on": "2022-02-14"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1291212661.0,
+          "on": "2022-02-14"
+        }
+      ],
+      "describes": "2022-02-14",
+      "class_a": 615333.0,
+      "class_b": 1291212661.0,
+      "class_b_terms": 2214212161.0,
+      "equivalent_class_a": 1476141.4406666667,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1510180.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2021-01-01 to 2021-12-31",
+        "over_the_cover_total_in_class_a": 1.0231
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2022-05-02",
+      "accession": "0001564590-22-016907",
+      "data_file": "brka-10q_20220331_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 613707.0,
+          "on": "2022-04-20"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1285751332.0,
+          "on": "2022-04-20"
+        }
+      ],
+      "describes": "2022-04-20",
+      "class_a": 613707.0,
+      "class_b": 1285751332.0,
+      "class_b_terms": 2206311832.0,
+      "equivalent_class_a": 1470874.5546666668,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1474703.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2022-01-01 to 2022-03-31",
+        "over_the_cover_total_in_class_a": 1.0026
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2022-08-08",
+      "accession": "0001564590-22-028282",
+      "data_file": "brka-10q_20220630_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 599924.0,
+          "on": "2022-07-26"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1301126370.0,
+          "on": "2022-07-26"
+        }
+      ],
+      "describes": "2022-07-26",
+      "class_a": 599924.0,
+      "class_b": 1301126370.0,
+      "class_b_terms": 2201012370.0,
+      "equivalent_class_a": 1467341.58,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1470577.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2022-04-01 to 2022-06-30",
+        "over_the_cover_total_in_class_a": 1.0022
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2022-11-07",
+      "accession": "0000950170-22-022287",
+      "data_file": "brka-20220930_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 596826.0,
+          "on": "2022-10-26"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1301981370.0,
+          "on": "2022-10-26"
+        }
+      ],
+      "describes": "2022-10-26",
+      "class_a": 596826.0,
+      "class_b": 1301981370.0,
+      "class_b_terms": 2197220370.0,
+      "equivalent_class_a": 1464813.58,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1466946.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2022-07-01 to 2022-09-30",
+        "over_the_cover_total_in_class_a": 1.0015
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-K",
+      "filed": "2023-02-27",
+      "accession": "0000950170-23-004451",
+      "data_file": "brka-20221231_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 590835.0,
+          "on": "2023-02-13"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1301100243.0,
+          "on": "2023-02-13"
+        }
+      ],
+      "describes": "2023-02-13",
+      "class_a": 590835.0,
+      "class_b": 1301100243.0,
+      "class_b_terms": 2187352743.0,
+      "equivalent_class_a": 1458235.162,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1468876.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2022-01-01 to 2022-12-31",
+        "over_the_cover_total_in_class_a": 1.0073
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2023-05-08",
+      "accession": "0000950170-23-018438",
+      "data_file": "brka-20230331_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 585848.0,
+          "on": "2023-04-25"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1295970861.0,
+          "on": "2023-04-25"
+        }
+      ],
+      "describes": "2023-04-25",
+      "class_a": 585848.0,
+      "class_b": 1295970861.0,
+      "class_b_terms": 2174742861.0,
+      "equivalent_class_a": 1449828.574,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1456438.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2023-01-01 to 2023-03-31",
+        "over_the_cover_total_in_class_a": 1.0046
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2023-08-07",
+      "accession": "0000950170-23-038705",
+      "data_file": "brka-20230630_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 575320.0,
+          "on": "2023-07-26"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1308070268.0,
+          "on": "2023-07-26"
+        }
+      ],
+      "describes": "2023-07-26",
+      "class_a": 575320.0,
+      "class_b": 1308070268.0,
+      "class_b_terms": 2171050268.0,
+      "equivalent_class_a": 1447366.8453333334,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1449542.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2023-04-01 to 2023-06-30",
+        "over_the_cover_total_in_class_a": 1.0015
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2023-11-06",
+      "accession": "0000950170-23-058993",
+      "data_file": "brka-20230930_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 571726.0,
+          "on": "2023-10-24"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1308414093.0,
+          "on": "2023-10-24"
+        }
+      ],
+      "describes": "2023-10-24",
+      "class_a": 571726.0,
+      "class_b": 1308414093.0,
+      "class_b_terms": 2166003093.0,
+      "equivalent_class_a": 1444002.062,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1446925.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2023-07-01 to 2023-09-30",
+        "over_the_cover_total_in_class_a": 1.002
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-K",
+      "filed": "2024-02-26",
+      "accession": "0000950170-24-019719",
+      "data_file": "brka-20231231_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 566618.0,
+          "on": "2024-02-12"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1310805008.0,
+          "on": "2024-02-12"
+        }
+      ],
+      "describes": "2024-02-12",
+      "class_a": 566618.0,
+      "class_b": 1310805008.0,
+      "class_b_terms": 2160732008.0,
+      "equivalent_class_a": 1440488.0053333333,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1448880.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2023-01-01 to 2023-12-31",
+        "over_the_cover_total_in_class_a": 1.0058
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2024-05-06",
+      "accession": "0000950170-24-053185",
+      "data_file": "brka-20240331_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 562539.0,
+          "on": "2024-04-19"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1311384883.0,
+          "on": "2024-04-19"
+        }
+      ],
+      "describes": "2024-04-19",
+      "class_a": 562539.0,
+      "class_b": 1311384883.0,
+      "class_b_terms": 2155193383.0,
+      "equivalent_class_a": 1436795.5886666668,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1439370.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2024-01-01 to 2024-03-31",
+        "over_the_cover_total_in_class_a": 1.0018
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2024-08-05",
+      "accession": "0000950170-24-090305",
+      "data_file": "brka-20240630_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 553234.0,
+          "on": "2024-07-23"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1325192508.0,
+          "on": "2024-07-23"
+        }
+      ],
+      "describes": "2024-07-23",
+      "class_a": 553234.0,
+      "class_b": 1325192508.0,
+      "class_b_terms": 2155043508.0,
+      "equivalent_class_a": 1436695.672,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1436790.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2024-04-01 to 2024-06-30",
+        "over_the_cover_total_in_class_a": 1.0001
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2024-11-04",
+      "accession": "0000950170-24-120241",
+      "data_file": "brka-20240930_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 551977.0,
+          "on": "2024-10-21"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1328446516.0,
+          "on": "2024-10-21"
+        }
+      ],
+      "describes": "2024-10-21",
+      "class_a": 551977.0,
+      "class_b": 1328446516.0,
+      "class_b_terms": 2156412016.0,
+      "equivalent_class_a": 1437608.0106666666,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1437619.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2024-01-01 to 2024-09-30",
+        "over_the_cover_total_in_class_a": 1.0
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-K",
+      "filed": "2025-02-24",
+      "accession": "0000950170-25-025210",
+      "data_file": "brka-20241231_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 546189.0,
+          "on": "2025-02-10"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1338051639.0,
+          "on": "2025-02-10"
+        }
+      ],
+      "describes": "2025-02-10",
+      "class_a": 546189.0,
+      "class_b": 1338051639.0,
+      "class_b_terms": 2157335139.0,
+      "equivalent_class_a": 1438223.426,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1437720.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2024-01-01 to 2024-12-31",
+        "over_the_cover_total_in_class_a": 0.9996
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2025-05-05",
+      "accession": "0000950170-25-063112",
+      "data_file": "brka-20250331_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 542999.0,
+          "on": "2025-04-21"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1342836639.0,
+          "on": "2025-04-21"
+        }
+      ],
+      "describes": "2025-04-21",
+      "class_a": 542999.0,
+      "class_b": 1342836639.0,
+      "class_b_terms": 2157335139.0,
+      "equivalent_class_a": 1438223.426,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1438223.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2025-01-01 to 2025-03-31",
+        "over_the_cover_total_in_class_a": 1.0
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2025-08-04",
+      "accession": "0000950170-25-101578",
+      "data_file": "brka-20250630_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 519193.0,
+          "on": "2025-07-21"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1378545639.0,
+          "on": "2025-07-21"
+        }
+      ],
+      "describes": "2025-07-21",
+      "class_a": 519193.0,
+      "class_b": 1378545639.0,
+      "class_b_terms": 2157335139.0,
+      "equivalent_class_a": 1438223.426,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1438223.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2025-04-01 to 2025-06-30",
+        "over_the_cover_total_in_class_a": 1.0
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2025-11-03",
+      "accession": "0001193125-25-261548",
+      "data_file": "brka-20250930_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 523010.0,
+          "on": "2025-10-20"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1372820139.0,
+          "on": "2025-10-20"
+        }
+      ],
+      "describes": "2025-10-20",
+      "class_a": 523010.0,
+      "class_b": 1372820139.0,
+      "class_b_terms": 2157335139.0,
+      "equivalent_class_a": 1438223.426,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1438223.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2025-07-01 to 2025-09-30",
+        "over_the_cover_total_in_class_a": 1.0
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-K",
+      "filed": "2026-03-02",
+      "accession": "0001193125-26-083899",
+      "data_file": "brka-20251231_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 511820.0,
+          "on": "2026-01-31"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1389605139.0,
+          "on": "2026-01-31"
+        }
+      ],
+      "describes": "2026-01-31",
+      "class_a": 511820.0,
+      "class_b": 1389605139.0,
+      "class_b_terms": 2157335139.0,
+      "equivalent_class_a": 1438223.426,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1438223.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2025-01-01 to 2025-12-31",
+        "over_the_cover_total_in_class_a": 1.0
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2026-05-04",
+      "accession": "0001193125-26-202243",
+      "data_file": "brka-20260331_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 505697.0,
+          "on": "2026-04-14"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1398308677.0,
+          "on": "2026-04-14"
+        }
+      ],
+      "describes": "2026-04-14",
+      "class_a": 505697.0,
+      "class_b": 1398308677.0,
+      "class_b_terms": 2156854177.0,
+      "equivalent_class_a": 1437902.7846666668,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1438124.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2026-01-01 to 2026-03-31",
+        "over_the_cover_total_in_class_a": 1.0002
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2026-08-10",
+      "accession": "0001193125-26-341032",
+      "data_file": "brka-20260630_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 488450.0,
+          "on": "2026-07-29"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1408035161.0,
+          "on": "2026-07-29"
+        }
+      ],
+      "describes": "2026-07-29",
+      "class_a": 488450.0,
+      "class_b": 1408035161.0,
+      "class_b_terms": 2140710161.0,
+      "equivalent_class_a": 1427140.1073333332,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1436443.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2026-04-01 to 2026-06-30",
+        "over_the_cover_total_in_class_a": 1.0065
+      },
+      "an_own_average_is_near": true
+    },
+    {
+      "key": "BRK-B",
+      "cik": "0001067983",
+      "form": "10-Q",
+      "filed": "2026-11-09",
+      "accession": "0001193125-26-452412",
+      "data_file": "brka-20260930_htm.xml",
+      "cover": [
+        {
+          "class": "CommonClassAMember",
+          "shares": 480476.0,
+          "on": "2026-10-28"
+        },
+        {
+          "class": "CommonClassBMember",
+          "shares": 1403805594.0,
+          "on": "2026-10-28"
+        }
+      ],
+      "describes": "2026-10-28",
+      "class_a": 480476.0,
+      "class_b": 1403805594.0,
+      "class_b_terms": 2124519594.0,
+      "equivalent_class_a": 1416346.396,
+      "read": "read",
+      "nearest_own_average": {
+        "value": 1426372.0,
+        "given_for": {
+          "StatementClassOfStockAxis": "EquivalentClassAMember"
+        },
+        "period": "2026-07-01 to 2026-09-30",
+        "over_the_cover_total_in_class_a": 1.0071
+      },
+      "an_own_average_is_near": true
+    }
+  ]
+}

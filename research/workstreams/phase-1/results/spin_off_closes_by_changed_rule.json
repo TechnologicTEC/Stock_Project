@@ -1,0 +1,235 @@
+{
+  "run": {
+    "repo_commit": "55bc4d0072d7ac36925e91d6a8843b01f5ec6b6d",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring and registry phase-1.yaml (decisions_added_8_dec_2026_night), both committed before the run",
+  "what_this_is": "saved answers judged again by the changed rule, with no call; nothing is applied to a series and no row of the table is changed",
+  "events": 3,
+  "with_a_factor": 3,
+  "no_factor": [],
+  "each": [
+    {
+      "key": "MET",
+      "day": "2017-08-07",
+      "symbol": "BHF",
+      "rate": 0.09090909090909091,
+      "rate_in_the_filing": "1/11",
+      "rate_accession": "0001193125-17-252880",
+      "symbol_accession": "0001193125-17-252880",
+      "the_table_now": "as is",
+      "parents_close_on_the_day": 48.53,
+      "the_companys_bar_on_the_day": {
+        "close": 61.72,
+        "volume": 14525729.0,
+        "open": 62.75,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 61.72,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 14,
+          "first_bar": "2017-07-17",
+          "trading_days_before_the_listed_day": 15,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 1
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 11,
+          "from": "2017-07-31",
+          "to": "2017-08-14",
+          "differ": []
+        },
+        "identity": "two answers, one series"
+      },
+      "the_engines_spin_off_factor": 0.8963647048946353,
+      "list_factor": 1.122,
+      "the_engines_factor_times_the_list_factor": 1.005721198891781,
+      "gap": 0.00572119889178091
+    },
+    {
+      "key": "DD",
+      "day": "2019-04-02",
+      "symbol": "DOW",
+      "rate": 0.3333333333333333,
+      "rate_in_the_filing": "1/3",
+      "rate_accession": "0001193125-19-095042",
+      "symbol_accession": "0001193125-19-095042",
+      "the_table_now": "as is",
+      "parents_close_on_the_day": 36.49,
+      "the_companys_bar_on_the_day": {
+        "close": 56.25,
+        "volume": 18608225.0,
+        "open": 55.12,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 56.25,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2019-04-02",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 21
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 11,
+          "from": "2019-03-26",
+          "to": "2019-04-09",
+          "differ": []
+        },
+        "identity": "two answers, one series"
+      },
+      "the_engines_spin_off_factor": 0.6605720492396814,
+      "list_factor": 1.487,
+      "the_engines_factor_times_the_list_factor": 0.9822706372194063,
+      "gap": 0.01772936278059367
+    },
+    {
+      "key": "DWDP",
+      "day": "2019-04-02",
+      "symbol": "DOW",
+      "rate": 0.3333333333333333,
+      "rate_in_the_filing": "1/3",
+      "rate_accession": "0001193125-19-095042",
+      "symbol_accession": "0001193125-19-095042",
+      "the_table_now": "as is",
+      "parents_close_on_the_day": 36.49,
+      "the_companys_bar_on_the_day": {
+        "close": 56.25,
+        "volume": 18608225.0,
+        "open": 55.12,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 56.25,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2019-04-02",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 21
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 11,
+          "from": "2019-03-26",
+          "to": "2019-04-09",
+          "differ": []
+        },
+        "identity": "two answers, one series"
+      },
+      "the_engines_spin_off_factor": 0.6605720492396814,
+      "list_factor": 1.487,
+      "the_engines_factor_times_the_list_factor": 0.9822706372194063,
+      "gap": 0.01772936278059367
+    }
+  ],
+  "shown_again_and_unchanged": [
+    {
+      "key": "EBS",
+      "day": "2016-08-01",
+      "symbol": "APVO",
+      "rate": 0.5,
+      "rate_in_the_filing": "1/2",
+      "rate_accession": "0001367644-16-000071",
+      "symbol_accession": "0001367644-16-000071",
+      "the_table_now": "spin-off factor",
+      "parents_close_on_the_day": 30.97,
+      "the_companys_bar_on_the_day": {
+        "close": 2.89,
+        "volume": 3566788.0,
+        "open": 4.29,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 2.89,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 7,
+          "first_bar": "2016-07-20",
+          "trading_days_before_the_listed_day": 8,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 1
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 11,
+          "from": "2016-07-25",
+          "to": "2016-08-08",
+          "differ": []
+        },
+        "identity": "two answers, one series"
+      },
+      "the_engines_spin_off_factor": 0.9554218725898503,
+      "list_factor": 0.5,
+      "the_engines_factor_times_the_list_factor": null,
+      "gap": null,
+      "the_engines_factor_by_the_rule_of_6_16pm": 0.9554218725898503,
+      "unchanged": true
+    },
+    {
+      "key": "CUZ",
+      "day": "2016-10-07",
+      "symbol": "PKY",
+      "rate": 0.125,
+      "rate_in_the_filing": "1/8",
+      "rate_accession": "0001193125-16-734646",
+      "symbol_accession": "0001193125-16-734646",
+      "the_table_now": "as is",
+      "parents_close_on_the_day": 7.57,
+      "the_companys_bar_on_the_day": {
+        "close": 20.81,
+        "volume": 9733244.0,
+        "open": 22.75,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 20.81,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2016-10-07",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 1
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 7,
+          "from": "2016-10-06",
+          "to": "2016-10-14",
+          "differ": []
+        },
+        "identity": "two answers, one series"
+      },
+      "the_engines_spin_off_factor": 0.744254639301954,
+      "list_factor": 1.417,
+      "the_engines_factor_times_the_list_factor": 1.0546088238908689,
+      "gap": 0.05460882389086885,
+      "the_engines_factor_by_the_rule_of_6_16pm": 0.744254639301954,
+      "unchanged": true
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "run": {
+    "repo_commit": "6a77b3b121f45e55d2e313a79cc525ea5f47f9cd",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run and after the listing was seen",
+  "the_read": {
+    "read_at_utc": "2026-12-07T21:51:17.561955+00:00",
+    "file": "raw/prod_bars/2026-12-07/store_spans.json"
+  },
+  "part_1_when_the_stores_begin": {
+    "sp500": {
+      "tickers_stored": 500,
+      "first_stored_day_by_month": {
+        "2020-03": 3,
+        "2020-06": 1,
+        "2020-07": 298,
+        "2020-09": 3,
+        "2020-10": 168,
+        "2020-11": 2,
+        "2020-12": 9,
+        "2021-03": 1,
+        "2021-04": 2,
+        "2021-07": 1,
+        "2022-02": 1,
+        "2022-12": 1,
+        "2023-10": 1,
+        "2024-03": 1,
+        "2024-04": 2,
+        "2025-02": 1,
+        "2025-08": 1,
+        "2025-11": 1,
+        "2026-06": 2,
+        "2026-10": 1
+      },
+      "commonest_first_stored_day": "2020-07-28",
+      "tickers_that_share_it": 298,
+      "begin_within_4_days_of_22_september_2025": 0,
+      "earliest": "2020-03-10",
+      "latest": "2026-10-01"
+    },
+    "sp400": {
+      "tickers_stored": 400,
+      "first_stored_day_by_month": {
+        "2020-10": 1,
+        "2023-10": 2,
+        "2025-07": 4,
+        "2025-08": 9,
+        "2025-09": 380,
+        "2025-10": 4
+      },
+      "commonest_first_stored_day": "2025-09-22",
+      "tickers_that_share_it": 380,
+      "begin_within_4_days_of_22_september_2025": 380,
+      "earliest": "2020-10-30",
+      "latest": "2025-10-20"
+    }
+  },
+  "part_2_exe_before_10_february_2021": {
+    "ticker": "EXE",
+    "production": {
+      "first_day": "2020-10-30",
+      "last_day": "2026-12-07",
+      "bars": 1532
+    },
+    "the_scratch_store": {
+      "bars": 1520,
+      "first_day": "2020-11-10",
+      "bars_before_10_february_2021": 62,
+      "of_them_with_no_volume": 62,
+      "different_closes_among_them": 1,
+      "first_of_them": {
+        "day": "2020-11-10",
+        "close": 11.85,
+        "volume": 0
+      },
+      "last_of_them": {
+        "day": "2021-02-09",
+        "close": 11.85,
+        "volume": 0
+      },
+      "first_bar_from_10_february_2021": {
+        "day": "2021-02-10",
+        "close": 44.99,
+        "volume": 1901735
+      }
+    },
+    "the_labs_own_traded_bars": {
+      "last_before_the_gap": {
+        "day": "2020-06-26",
+        "close_as_traded": 11.85,
+        "volume": 3606969.0
+      },
+      "first_after_it": {
+        "day": "2021-02-10",
+        "close_as_traded": 44.99,
+        "volume": 1901735.0
+      },
+      "traded_bars_before_10_february_2021": 1129
+    },
+    "said": "the scratch store's rows are the engine's fetch of 2 December 2026, not production's rows"
+  }
+}

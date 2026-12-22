@@ -1,0 +1,387 @@
+{
+  "run": {
+    "repo_commit": "09b2fede55c9d4f7d0ce312c9fea94d5b5f05065",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "passages gathered for the lead to read; nothing is decided and nothing is fixed here",
+  "fund": {
+    "cik": "0000884394",
+    "name": "SPDR S&P 500 ETF TRUST"
+  },
+  "cap": 15,
+  "documents_the_rule_names": 15,
+  "calls_counted_beforehand": 15,
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 15
+  },
+  "documents": [
+    {
+      "form": "N-30D",
+      "filed": "2016-05-27",
+      "period": "2016-03-31",
+      "accession": "0001193125-16-605805",
+      "document": "d180518dn30d.htm",
+      "why": "the half",
+      "chars": 60253,
+      "plain_words": {
+        "ex-dividend": 1,
+        "distribut": 34,
+        "dividend": 12,
+        "per unit": 10,
+        "quarter": 1,
+        "record date": 0
+      },
+      "passages_found": 3,
+      "passages": [
+        "DECREASE) IN NET ASSETS RESULTING FROM OPERATIONS 14,104,465,385 (793,971,055 ) 26,992,831,900 22,328,841,574 NET EQUALIZATION CREDITS AND CHARGES (NOTE 2) 16,624,851 69,539,438 62,384,940 69,879,138 DISTRIBUTIONS TO UNITHOLDERS FROM NET INVESTMENT INCOME (1,997,442,610 ) (3,768,615,848 ) (3,236,399,773 ) (2,898,906,428 ) INCREASE (DECREASE) IN NET ASSETS FROM UNIT TRANSACTIONS: Proceeds from issuance of Units 240,727,295,156 515,823,857,164 384,831,248,199 421,569,465,638 Cost of Units redeemed (237,663,319,578 ) (524,519,686,326 ) (373,296,420,608 ) (414,539,883,142 ) Net income equalization (Note 2) (16,624,851 ) (69,",
+        "91 30.80 (1.16 ) Total from investment operations 16.05 (1.19 ) 32.63 27.27 33.57 1.26 Net equalization credits and charges(a) 0.02 0.08 0.07 0.08 0.16 0.19 Contribution by Trustee \u2014 0.03 (b) \u2014 \u2014 \u2014 \u2014 Distributions to unitholders from net investment income (2.26 ) (4.13 ) (3.68 ) (3.39 ) (2.85 ) (2.46 ) Net asset value, end of period $ 205.58 $ 191.77 $ 196.98 $ 167.96 $ 144.00 $ 113.12 Total return(c) 8.43 % (0.64 )%(d) 19.57 % 19.09 % 29.96 % 1.01 % Ratios and Supplemental Data: Net assets, end of period (in 000s) $ 181,854,899 $ 166,683,901 $ 179,915,396 $ 144,624,137 $ 118,164,619 $ 80,865,260 Ratios to average net as",
+        "nd Income Recognition Investment transactions are accounted for on the trade date for financial reporting purposes. Dividend income and capital gain distributions, if any, are recognized daily on the ex-dividend date, net of any foreign taxes withheld at source, if any. Non-cash dividends received in the form of stock, if any, are recorded as dividend income at fair value. Distributions received by the Trust may include a return of capital that is estimated by the Trustee. Such amounts are recorded as a reduction of the cost of investments or reclassified to capital gains. The Trust invests in real estat"
+      ]
+    },
+    {
+      "form": "N-30D",
+      "filed": "2016-11-28",
+      "period": "2016-09-30",
+      "accession": "0001193125-16-777823",
+      "document": "d235904dn30d.htm",
+      "why": "the year",
+      "chars": 64298,
+      "plain_words": {
+        "ex-dividend": 1,
+        "distribut": 41,
+        "dividend": 15,
+        "per unit": 10,
+        "quarter": 1,
+        "record date": 0
+      },
+      "passages_found": 3,
+      "passages": [
+        "230,914,248 NET INCREASE (DECREASE) IN NET ASSETS RESULTING FROM OPERATIONS 25,028,802,921 (793,971,055 ) 26,992,831,900 NET EQUALIZATION CREDITS AND CHARGES (NOTE 2) 21,466,005 69,539,438 62,384,940 DISTRIBUTIONS TO UNITHOLDERS FROM NET INVESTMENT INCOME (3,930,525,113 ) (3,768,615,848 ) (3,236,399,773 ) INCREASE (DECREASE) IN NET ASSETS FROM UNIT TRANSACTIONS: Proceeds from issuance of Units 432,172,352,001 515,823,857,164 384,831,248,199 Cost of Units redeemed (422,673,566,737 ) (524,519,686,326 ) (373,296,420,608 ) Net income equalization (Note 2) (21,466,005 ) (69,539,438 ) (62,384,940 ) NET INCREASE (DECREASE) IN N",
+        "76 (5.47 ) 29.03 23.91 30.80 Total from investment operations 29.03 (1.19 ) 32.63 27.27 33.57 Net equalization credits and charges(a) 0.02 0.08 0.07 0.08 0.16 Contribution by Trustee \u2014 0.03 (b) \u2014 \u2014 \u2014 Less Distributions from: Net investment income (4.42 ) (4.13 ) (3.68 ) (3.39 ) (2.85 ) Net asset value, end of period $ 216.40 $ 191.77 $ 196.98 $ 167.96 $ 144.00 Total return(c) 15.30 % (0.64 )%(d) 19.57 % 19.09 % 29.96 % Ratios and Supplemental Data: Net assets, end of period (in 000s) $ 197,280,964 $ 166,683,901 $ 179,915,396 $ 144,624,137 $ 118,164,619 Ratios to average net assets: Total expenses (excluding Tru",
+        "nd Income Recognition Investment transactions are accounted for on the trade date for financial reporting purposes. Dividend income and capital gain distributions, if any, are recognized daily on the ex-dividend date, net of any foreign taxes withheld at source, if any. Non-cash dividends received in the form of stock, if any, are recorded as dividend income at fair value. Distributions received by the Trust may include a return of capital that is estimated by the Trustee. Such amounts are recorded as a reduction of the cost of investments or reclassified to capital gains. The Trust invests in real estat"
+      ]
+    },
+    {
+      "form": "485BPOS",
+      "filed": "2017-01-19",
+      "period": "",
+      "accession": "0001193125-17-013300",
+      "document": "d296550d485bpos.htm",
+      "why": "the words",
+      "chars": 265519,
+      "plain_words": {
+        "ex-dividend": 10,
+        "distribut": 212,
+        "dividend": 126,
+        "per unit": 15,
+        "quarter": 24,
+        "record date": 4
+      },
+      "passages_found": 8,
+      "passages": [
+        "230,914,248 Net increase (decrease) in net assets resulting from operations 25,028,802,921 (793,971,055 ) 26,992,831,900 Net equalization credits and charges (Note 2) 21,466,005 69,539,438 62,384,940 Distributions to Unitholders from net investment income (3,930,525,113 ) (3,768,615,848 ) (3,236,399,773 ) Increase (decrease) in net assets from Unit transactions: Proceeds from issuance of Units 432,172,352,001 515,823,857,164 384,831,248,199 Cost of Units redeemed (422,673,566,737 ) (524,519,686,326 ) (373,296,420,608 ) Net income equalization (Note 2) (21,466,005 ) (69,539,438 ) (62,384,940 ) Net increase (decrease) in n",
+        "6 (5.47 ) 29.03 23.91 30.80 Total from investment operations 29.03 (1.19 ) 32.63 27.27 33.57 Net equalization credits and charges (a) 0.02 0.08 0.07 0.08 0.16 Contribution by Trustee \u2014 0.03 (b) \u2014 \u2014 \u2014 Less distributions from: Net investment income (4.42 ) (4.13 ) (3.68 ) (3.39 ) (2.85 ) Net asset value, end of period $ 216.40 $ 191.77 $ 196.98 $ 167.96 $ 144.00 Total return (c) 15.30 % (0.64 )% (d) 19.57 % 19.09 % 29.96 % Ratios and supplemental data: Net assets, end of period (in 000s) $ 197,280,964 $ 166,683,901 $ 179,915,396 $ 144,624,137 $ 118,164,619 Ratios to average net assets: Total expenses (excluding T",
+        "nd Income Recognition Investment transactions are accounted for on the trade date for financial reporting purposes. Dividend income and capital gain distributions, if any, are recognized daily on the ex-dividend date, net of any foreign taxes withheld at source, if any. Non-cash dividends received in the form of stock, if any, are recorded as dividend income at fair value. Distributions received by the Trust may include a return of capital that is estimated by the Trustee. Such amounts are recorded as a reduction of the cost of investments or reclassified to capital gains. The Trust invests in real estat",
+        "fined below in \u201cPortfolio Adjustments \u2014 Adjustments to the Portfolio Deposit\u201d). \u201cDividend Equivalent Payment\u201d is an amount equal, on a per Creation Unit basis, to the dividends on the Portfolio (with ex-dividend dates within the accumulation period), net of expenses and accrued liabilities for such period (including, without limitation, (i) taxes or other governmental charges against the Trust not previously deducted, if any, (ii) accrued fees of the Trustee and (iii) other expenses of the Trust (including legal and auditing expenses) not previously deducted), calculated as if all of the Portfolio Securi",
+        "stments \u2014 Adjustments to the Portfolio Deposit\u201d on each Business Day. The net asset value of the Trust on a per Unit basis is determined by subtracting all liabilities (including accrued expenses and dividends payable) from the total value of the Portfolio and other assets and dividing the result by the total number of outstanding Units. For the most recent net asset value information, please go to www.spdrs.com. The value of the Portfolio is determined by the Trustee in good faith in the following manner. If Portfolio Securities are listed on one or more national securities exchanges, such evaluation is gener",
+        "ONS The following information supplements and should be read in conjunction with the section included in this prospectus entitled \u201cDividends and Distributions.\u201d General Policies The regular quarterly ex-dividend date for Units is the third (3rd) Friday in each of March, June, September and December, unless such day is not a Business Day, in which case the ex-dividend date is the immediately preceding Business Day 63 (\u201cEx-Dividend Date\u201d). Beneficial Owners reflected on the records of DTC and the DTC Participants on the second (2nd) Business Day following the Ex-Dividend Date (\u201cRecord Date\u201d) are entitled to receive an amount representing dividends accumulated on Portfolio Securities through the quarterly dividend period which ends on the Business Day preceding such Ex-Dividend Date (including stocks with ex-dividend dates falling within such quarterly dividend period), net of fees and expenses, accrued daily for such period. For the purposes of all dividend distributions, dividends per Unit are calculated at least to the nearest 1/1000th of $0.01. The payment of dividends is made on the last Business Day in the calendar month following each Ex-Dividend Date (\u201cDividend Payment Date\u201d). Dividend payments are made through DTC and the DTC Participants to Beneficial Owners then of record with funds received from the Trustee. Dividends payable to the Trust in respect of Portfolio Securities are credited by the Trustee to a non-interest bearing account as of the date on which the Trust receives such dividends. Other moneys received by the Trustee in respect of the Portfolio, including but not limited to the Cash Component, the Cash Redemption Payment, all moneys realized by the Trustee from the sale of options, warrants or other similar",
+        " to facilitate compliance with the rules and regulations applicable to RICs or would otherwise be advantageous to the Trust. In addition, the Trust Agreement permits the Trustee to change the regular ex-dividend date for Units to another date within the month or quarter if it is determined by the Sponsor and the Trustee that such a change would be advantageous to the Trust. Notice of any such variance or change shall be provided to Beneficial Owners via DTC and the DTC Participants. All distributions are made by the Trustee through DTC and the DTC Participants to Beneficial Owners as recorded on the book",
+        "g forth the amount being distributed, expressed as a dollar amount per Unit. The settlement date for the creation of Units or the purchase of Units in the secondary market must occur on or before the Record Date in order for such creator or purchaser to receive a distribution on the next Dividend Payment Date. If the settlement date for such creation or a secondary market purchase occurs after the Record Date, the distribution will be made to the prior securityholder or Beneficial Owner as of such Record Date. As soon as practicable after notice of termination of the Trust, the Trustee will distribute via DTC and the DTC Participants to each Beneficial Owner redeeming Creation Units before the termination date specified in such notice a portion of Portfolio Securities and cash as described above. Otherwise, the Trustee will distribute to each Beneficial Owner (whether in Creation Unit size aggregation"
+      ]
+    },
+    {
+      "form": "N-30D",
+      "filed": "2017-11-29",
+      "period": "2017-09-30",
+      "accession": "0001193125-17-355427",
+      "document": "d418234dn30d.htm",
+      "why": "the year",
+      "chars": 66052,
+      "plain_words": {
+        "ex-dividend": 1,
+        "distribut": 45,
+        "dividend": 15,
+        "per unit": 11,
+        "quarter": 1,
+        "record date": 0
+      },
+      "passages_found": 3,
+      "passages": [
+        "1,584,969 ) NET INCREASE (DECREASE) IN NET ASSETS RESULTING FROM OPERATIONS 38,693,433,431 25,028,802,921 (793,971,055 ) NET EQUALIZATION CREDITS AND CHARGES (NOTE 2) 57,766,713 21,466,005 69,539,438 DISTRIBUTIONS TO UNITHOLDERS FROM NET INVESTMENT INCOME (4,709,369,232 ) (3,930,525,113 ) (3,768,615,848 ) INCREASE (DECREASE) IN NET ASSETS FROM UNIT TRANSACTIONS: Proceeds from issuance of Units 457,292,137,220 432,172,352,001 515,823,857,164 Cost of Units redeemed (445,257,589,858 ) (422,673,566,737 ) (524,519,686,326 ) Net income equalization (Note 2) (57,766,713 ) (21,466,005 ) (69,539,438 ) NET INCREASE (DECREASE) IN N",
+        "97 24.76 (5.47 ) 29.03 23.91 Total from investment operations 39.62 29.03 (1.19 ) 32.63 27.27 Net equalization credits and charges(a) 0.06 0.02 0.08 0.07 0.08 Contribution by Trustee \u2014 \u2014 0.03 (b) \u2014 \u2014 Less Distributions from: Net investment income (4.78 ) (4.42 ) (4.13 ) (3.68 ) (3.39 ) Net asset value, end of period $ 251.30 $ 216.40 $ 191.77 $ 196.98 $ 167.96 Total return(c) 18.44 %(d) 15.30 % (0.64 )%(e) 19.57 % 19.09 % Ratios and Supplemental Data: Net assets, end of period (in 000s) $ 243,299,576 $ 197,280,964 $ 166,683,901 $ 179,915,396 $ 144,624,137 Ratios to average net assets: Total expenses (excluding ",
+        "nd Income Recognition Investment transactions are accounted for on the trade date for financial reporting purposes. Dividend income and capital gain distributions, if any, are recognized daily on the ex-dividend date, net of any foreign taxes withheld at source, if any. Non-cash dividends received in the form of stock, if any, are recorded as dividend income at fair value. Distributions received by the Trust may include a return of capital that is estimated by the Trustee. Such amounts are recorded as a reduction of the cost of investments or reclassified to capital gains. The Trust invests in real estat"
+      ]
+    },
+    {
+      "form": "N-30D",
+      "filed": "2018-11-27",
+      "period": "2018-09-30",
+      "accession": "0001193125-18-334730",
+      "document": "d613130dn30d.htm",
+      "why": "the year",
+      "chars": 69244,
+      "plain_words": {
+        "ex-dividend": 1,
+        "distribut": 47,
+        "dividend": 21,
+        "per unit": 12,
+        "quarter": 1,
+        "record date": 0
+      },
+      "passages_found": 4,
+      "passages": [
+        ",966,723,568 NET INCREASE (DECREASE) IN NET ASSETS RESULTING FROM OPERATIONS 40,667,906,931 38,693,433,431 25,028,802,921 NET EQUALIZATION CREDITS AND CHARGES (NOTE 2) 2,991,782 57,766,713 21,466,005 DISTRIBUTIONS TO UNITHOLDERS(a) (4,894,169,793 ) (4,709,369,232 ) (3,930,525,113 ) INCREASE (DECREASE) IN NET ASSETS FROM UNIT TRANSACTIONS: Proceeds from issuance of Units 617,352,015,478 457,292,137,220 432,172,352,001 Cost of Units redeemed (617,035,693,780 ) (445,257,589,858 ) (422,673,566,737 ) Net income equalization (Note 2) (2,991,782 ) (57,766,713 ) (21,466,005 ) NET INCREASE (DECREASE) IN NET ASSETS FROM ISSUANCE A",
+        "4.97 24.76 (5.47 ) 29.03 Total from investment operations 44.32 39.62 29.03 (1.19 ) 32.63 Net equalization credits and charges(a) 0.00 (b) 0.06 0.02 0.08 0.07 Contribution by Trustee \u2014 \u2014 \u2014 0.03 (c) \u2014 Less Distributions from: Net investment income (5.02 ) (4.78 ) (4.42 ) (4.13 ) (3.68 ) Net asset value, end of period $ 290.60 $ 251.30 $ 216.40 $ 191.77 $ 196.98 Total return(d) 17.72 % 18.44 %(e) 15.30 % (0.64 )%(f) 19.57 % Ratios and Supplemental Data: Net assets, end of period (in 000s) $ 279,389,634 $ 243,299,576 $ 197,280,964 $ 166,683,901 $ 179,915,396 Ratios to average net assets: Total expenses (excluding ",
+        "ions and Income Recognition Investment transactions are accounted for on the trade date for financial reporting purposes. Dividend income and capital gain distributions, if any, are recognized on the ex-dividend date or when the information becomes 14 Table of Contents SPDR S&P 500 \u00ae ETF Trust Notes to Financial Statements (continued) September 30, 2018 Note 2 \u2014 Summary of Significant Accounting Policies \u2013 (continued) available, net of any foreign taxes withheld at source, if any. Non-cash dividends received in the form of stock, if any, are recorded as dividend income at fair value. Distributions receiv",
+        "he current period with the most notable impacts being that the Trust is no longer required to present components of distributable earnings on the Statement of Assets and Liabilities or the sources of distributions to Unitholders and the amount of undistributed net investment income on the Statements of Changes in Net Assets. Note 8 \u2014 Subsequent Events The Trustee has evaluated the impact of all subsequent events on the Trust through the date on which the financial statements were issued and has determined that there were no subsequent events requiring adjustment or disclosure in the financial statements. 19 Table of Cont"
+      ]
+    },
+    {
+      "form": "485BPOS",
+      "filed": "2019-01-17",
+      "period": "",
+      "accession": "0001193125-19-011524",
+      "document": "d678760d485bpos.htm",
+      "why": "the words",
+      "chars": 278770,
+      "plain_words": {
+        "ex-dividend": 10,
+        "distribut": 221,
+        "dividend": 133,
+        "per unit": 17,
+        "quarter": 24,
+        "record date": 4
+      },
+      "passages_found": 9,
+      "passages": [
+        ",966,723,568 NET INCREASE (DECREASE) IN NET ASSETS RESULTING FROM OPERATIONS 40,667,906,931 38,693,433,431 25,028,802,921 NET EQUALIZATION CREDITS AND CHARGES (NOTE 2) 2,991,782 57,766,713 21,466,005 DISTRIBUTIONS TO UNITHOLDERS(a) (4,894,169,793 ) (4,709,369,232 ) (3,930,525,113 ) INCREASE (DECREASE) IN NET ASSETS FROM UNIT TRANSACTIONS: Proceeds from issuance of Units 617,352,015,478 457,292,137,220 432,172,352,001 Cost of Units redeemed (617,035,693,780 ) (445,257,589,858 ) (422,673,566,737 ) Net income equalization (Note 2) (2,991,782 ) (57,766,713 ) (21,466,005 ) NET INCREASE (DECREASE) IN NET ASSETS FROM ISSUANCE A",
+        "4.97 24.76 (5.47 ) 29.03 Total from investment operations 44.32 39.62 29.03 (1.19 ) 32.63 Net equalization credits and charges(a) 0.00 (b) 0.06 0.02 0.08 0.07 Contribution by Trustee \u2014 \u2014 \u2014 0.03 (c) \u2014 Less Distributions from: Net investment income (5.02 ) (4.78 ) (4.42 ) (4.13 ) (3.68 ) Net asset value, end of period $ 290.60 $ 251.30 $ 216.40 $ 191.77 $ 196.98 Total return(d) 17.72 % 18.44 %(e) 15.30 % (0.64 )%(f) 19.57 % Ratios and Supplemental Data: Net assets, end of period (in 000s) $ 279,389,634 $ 243,299,576 $ 197,280,964 $ 166,683,901 $ 179,915,396 Ratios to average net assets: Total expenses (excluding ",
+        "ions and Income Recognition Investment transactions are accounted for on the trade date for financial reporting purposes. Dividend income and capital gain distributions, if any, are recognized on the ex-dividend date or when the information becomes available, net of any foreign taxes withheld at source, if any. Non-cash dividends received in the form of stock, if any, are recorded as dividend income at fair value. Distributions received by the Trust may include a return of capital that is estimated by the Trustee. Such amounts are recorded as a reduction of the cost of investments or reclassified to capi",
+        "he current period with the most notable impacts being that the Trust is no longer required to present components of distributable earnings on the Statement of Assets and Liabilities or the sources of distributions to Unitholders and the amount of undistributed net investment income on the Statements of Changes in Net Assets. Note 8 \u2014 Subsequent Events The Trustee has evaluated the impact of all subsequent events on the Trust through the date on which the financial statements were issued and has determined that there were no subsequent events requiring adjustment or disclosure in the financial statements. 34 SPDR S&P 500 ",
+        "fined below in \u201cPortfolio Adjustments \u2014 Adjustments to the Portfolio Deposit\u201d). \u201cDividend Equivalent Payment\u201d is an amount equal, on a per Creation Unit basis, to the dividends on the Portfolio (with ex-dividend dates within the accumulation period), net of expenses and accrued liabilities for such period (including, without limitation, (i) taxes or other governmental charges against the Trust not previously deducted, if any, (ii) accrued fees of the Trustee and (iii) other expenses of the Trust (including legal and auditing expenses) not previously deducted), calculated as if all of the Portfolio Securi",
+        "stments \u2014 Adjustments to the Portfolio Deposit\u201d on each Business Day. The net asset value of the Trust on a per Unit basis is determined by subtracting all liabilities (including accrued expenses and dividends payable) from the total value of the Portfolio and other assets and dividing the result by the total number of outstanding Units. For the most recent net asset value information, please go to www.spdrs.com. The value of the Portfolio is determined by the Trustee in good faith in the following manner. If Portfolio Securities are listed on one or more national securities exchanges, such evaluation is gener",
+        "ONS The following information supplements and should be read in conjunction with the section included in this prospectus entitled \u201cDividends and Distributions.\u201d General Policies The regular quarterly ex-dividend date for Units is the third (3rd) Friday in each of March, June, September and December, unless such day is not a Business Day, in which case the ex-dividend date is the immediately preceding Business Day (\u201cEx-Dividend 72 Date\u201d). Beneficial Owners reflected on the records of DTC and the DTC Participants on the first (1st) Business Day following the Ex-Dividend Date (\u201cRecord Date\u201d) are entitled to receive an amount representing dividends accumulated on Portfolio Securities through the quarterly dividend period which ends on the Business Day preceding such Ex-Dividend Date (including stocks with ex-dividend dates falling within such quarterly dividend period), net of fees and expenses, accrued daily for such period. For the purposes of all dividend distributions, dividends per Unit are calculated at least to the nearest 1/1000th of $0.01. The payment of dividends is made on the last Business Day in the calendar month following each Ex-Dividend Date (\u201cDividend Payment Date\u201d). Dividend payments are made through DTC and the DTC Participants to Beneficial Owners then of record with funds received from the Trustee. Dividends payable to the Trust in respect of Portfolio Securities are credited by the Trustee to a non-interest bearing account as of the date on which the Trust receives such dividends. Other moneys received by the Trustee in respect of the Portfolio, including but not limited to the Cash Component, the Cash Redemption Payment, all moneys realized by the Trustee from the sale of options, warrants or other similar",
+        " to facilitate compliance with the rules and regulations applicable to RICs or would otherwise be advantageous to the Trust. In addition, the Trust Agreement permits the Trustee to change the regular ex-dividend date for Units to another date within the month or quarter if it is determined by the Sponsor and the Trustee that such a change would be advantageous to the Trust. Notice of any such variance or change shall be provided to Beneficial Owners via DTC and the DTC Participants. All distributions are made by the Trustee through DTC and the DTC Participants to Beneficial Owners as recorded on the book",
+        "g forth the amount being distributed, expressed as a dollar amount per Unit. The settlement date for the creation of Units or the purchase of Units in the secondary market must occur on or before the Record Date in order for such creator or purchaser to receive a distribution on the next Dividend Payment Date. If the settlement date for such creation or a secondary market purchase occurs after the Record Date, the distribution will be made to the prior securityholder or Beneficial Owner as of such Record Date. As soon as practicable after notice of termination of the Trust, the Trustee will distribute via DTC and the DTC Participants to each Beneficial Owner redeeming Creation Units before the termination date specified in such notice a portion of Portfolio Securities and cash as described above. Otherwise, the Trustee will distribute to each Beneficial Owner (whether in Creation Unit size aggregation"
+      ]
+    },
+    {
+      "form": "N-30D",
+      "filed": "2019-11-27",
+      "period": "2019-09-30",
+      "accession": "0001193125-19-302203",
+      "document": "d818891dn30d.htm",
+      "why": "the year",
+      "chars": 67586,
+      "plain_words": {
+        "ex-dividend": 1,
+        "distribut": 47,
+        "dividend": 15,
+        "per unit": 12,
+        "quarter": 1,
+        "record date": 0
+      },
+      "passages_found": 5,
+      "passages": [
+        "75,113,261 NET INCREASE (DECREASE) IN NET ASSETS RESULTING FROM OPERATIONS 9,482,193,994 40,667,906,931 38,693,433,431 NET EQUALIZATION CREDITS AND CHARGES (NOTE 2) (53,196,888 ) 2,991,782 57,766,713 DISTRIBUTIONS TO UNITHOLDERS(a) (5,057,184,141 ) (4,894,169,793 ) (4,709,369,232 ) INCREASE (DECREASE) IN NET ASSETS FROM UNIT TRANSACTIONS: Proceeds from issuance of Units 487,497,849,720 617,352,015,478 457,292,137,220 Cost of Units redeemed (497,053,054,235 ) (617,035,693,780 ) (445,257,589,858 ) Net income equalization (Note 2) 53,196,888 (2,991,782 ) (57,766,713 ) NET INCREASE (DECREASE) IN NET ASSETS FROM ISSUANCE AND ",
+        ",100,000 1,958,700,000 Units redeemed (1,791,100,000 ) (2,281,850,000 ) (1,902,150,000 ) NET INCREASE (DECREASE) (37,450,000 ) (6,750,000 ) 56,550,000 (a) For the period ended September 30, 2017, the distributions to unitholders were $4,709,369,232 from net investment income. See Note 7 on the notes to financial statements. (b) Distribution in excess of net investment income amounted to $(1,093,659,404) as of September 30, 2017. See Note 7 on the notes to financial statements. See accompanying notes to financial statements. 11 Table of Contents SPDR S&P 500 \u00ae ETF Trust Financial Highlights Selected data for a Unit outsta",
+        "6 34.97 24.76 (5.47 ) Total from investment operations 11.76 44.32 39.62 29.03 (1.19 ) Net equalization credits and charges(a) (0.06 ) 0.00 (b) 0.06 0.02 0.08 Contribution by Trustee \u2014 \u2014 \u2014 \u2014 0.03 (c) Less Distributions from: Net investment income (5.48 ) (5.02 ) (4.78 ) (4.42 ) (4.13 ) Net asset value, end of period $ 296.82 $ 290.60 $ 251.30 $ 216.40 $ 191.77 Total return(d) 4.11 % 17.72 % 18.44 %(e) 15.30 % (0.64 )%(f) Ratios and Supplemental Data: Net assets, end of period (in 000s) $ 274,259,440 $ 279,389,634 $ 243,299,576 $ 197,280,964 $ 166,683,901 Ratios to average net assets: Total expenses (excluding T",
+        "ions and Income Recognition Investment transactions are accounted for on the trade date for financial reporting purposes. Dividend income and capital gain distributions, if any, are recognized on the ex-dividend date, or when the information becomes available, net of any foreign taxes withheld at source, if any. Non-cash dividends received in the form of stock, if 14 Table of Contents SPDR S&P 500 \u00ae ETF Trust Notes to Financial Statements (continued) September 30, 2019 Note 2 \u2014 Summary of Significant Accounting Policies \u2013 (continued) any, are recorded as dividend income at fair value. Distributions recei",
+        "inal Rule in 2018 with the most notable impacts being that the Trust is no longer required to present components of distributable earnings on the Statement of Assets and Liabilities or the sources of distributions to Unitholders and the amount of undistributed net investment income on the Statements of Changes in Net Assets. Note 8 \u2014 Subsequent Events The Trustee has evaluated the impact of all subsequent events on the Trust through the date on which the financial statements were issued and has determined that there were no subsequent events requiring adjustment or disclosure in the financial statements. 19 Table of Cont"
+      ]
+    },
+    {
+      "form": "N-30D",
+      "filed": "2020-11-30",
+      "period": "2020-09-30",
+      "accession": "0001193125-20-305082",
+      "document": "d72640dn30d.htm",
+      "why": "the year",
+      "chars": 69355,
+      "plain_words": {
+        "ex-dividend": 1,
+        "distribut": 42,
+        "dividend": 15,
+        "per unit": 12,
+        "quarter": 1,
+        "record date": 0
+      },
+      "passages_found": 3,
+      "passages": [
+        "1,298 ) NET INCREASE (DECREASE) IN NET ASSETS RESULTING FROM OPERATIONS 40,301,412,129 9,482,193,994 40,667,906,931 NET EQUALIZATION CREDITS AND CHARGES (NOTE 2) (28,962,904 ) (53,196,888 ) 2,991,782 DISTRIBUTIONS TO UNITHOLDERS (5,149,353,080 ) (5,057,184,141 ) (4,894,169,793 ) INCREASE (DECREASE) IN NET ASSETS FROM UNIT TRANSACTIONS: Proceeds from issuance of Units 615,842,536,075 487,497,849,720 617,352,015,478 Cost of Units redeemed (631,300,529,687 ) (497,053,054,235 ) (617,035,693,780 ) Net income equalization (Note 2) 28,962,904 53,196,888 (2,991,782 ) NET INCREASE (DECREASE) IN NET ASSETS FROM ISSUANCE AND REDEMP",
+        "lized and unrealized gain (loss) 38.51 6.05 39.46 34.97 24.76 Total from investment operations 44.10 11.76 44.32 39.62 29.03 Net equalization credits and charges(a) (0.03 ) (0.06 ) 0.00 (b) 0.06 0.02 Less Distributions from: Net investment income (5.68 ) (5.48 ) (5.02 ) (4.78 ) (4.42 ) Net asset value, end of period $ 335.21 $ 296.82 $ 290.60 $ 251.30 $ 216.40 Total return(c) 14.98 % 4.11 % 17.72 % 18.44 %(d) 15.30 % Ratios and Supplemental Data: Net assets, end of period (in 000s) $ 293,953,505 $ 274,259,440 $ 279,389,634 $ 243,299,576 $ 197,280,964 Ratios to average net assets: Total expenses (excluding Trust",
+        "ions and Income Recognition Investment transactions are accounted for on the trade date for financial reporting purposes. Dividend income and capital gain distributions, if any, are recognized on the ex-dividend date or when the information becomes available, net of any foreign taxes withheld at source, if any. Non-cash dividends received in the form of stock, if any, are recorded as dividend income at fair value. Distributions received by the Trust may include a return of capital that is estimated by the Trustee. Such amounts are recorded as a reduction of the cost of investments or reclassified to capi"
+      ]
+    },
+    {
+      "form": "N-30D",
+      "filed": "2021-11-29",
+      "period": "2021-09-30",
+      "accession": "0001193125-21-342303",
+      "document": "d254116dn30d.htm",
+      "why": "the year",
+      "chars": 71316,
+      "plain_words": {
+        "ex-dividend": 1,
+        "distribut": 43,
+        "dividend": 18,
+        "per unit": 12,
+        "quarter": 1,
+        "record date": 0
+      },
+      "passages_found": 3,
+      "passages": [
+        "772,543) NET INCREASE (DECREASE) IN NET ASSETS RESULTING FROM OPERATIONS 85,890,349,376 40,301,412,129 9,482,193,994 NET EQUALIZATION CREDITS AND CHARGES (NOTE 2) 14,211,571 (28,962,904) (53,196,888) DISTRIBUTIONS TO UNITHOLDERS (4,958,580,733) (5,149,353,080) (5,057,184,141) INCREASE (DECREASE) IN NET ASSETS FROM UNIT TRANSACTIONS: Proceeds from issuance of Units 653,742,584,343 615,842,536,075 487,497,849,720 Cost of Units redeemed (643,775,317,843) (631,300,529,687) (497,053,054,235) Net income equalization (Note 2) (14,211,571) 28,962,904 53,196,888 NET INCREASE (DECREASE) IN NET ASSETS FROM ISSUANCE AND REDEMPTION O",
+        "ealized and unrealized gain (loss) 94.21 38.51 6.05 39.46 34.97 Total from investment operations 99.65 44.10 11.76 44.32 39.62 Net equalization credits and charges (a) 0.02 (0.03) (0.06) 0.00(b) 0.06 Less Distributions from: Net investment income (5.66) (5.68) (5.48) (5.02) (4.78) Net asset value, end of period $ 429.22 $ 335.21 $ 296.82 $ 290.60 $ 251.30 Total return (c) 29.79% 14.98% 4.11% 17.72% 18.44%(d) Ratios and Supplemental Data: Net assets, end of period (in 000s) $384,852,540 $293,953,505 $274,259,440 $279,389,634 $243,299,576 Ratios to average net assets: Total expenses (excluding Trustee earnings cr",
+        "ions and Income Recognition Investment transactions are accounted for on the trade date for financial reporting purposes. Dividend income and capital gain distributions, if any, are recognized on the ex-dividend date, or when the information becomes available, net of any foreign taxes withheld at source, if any. Non-cash dividends received in the form of stock, if any, are recorded as dividend income at fair value. Distributions received by the Trust may include a return of capital that is estimated by the Trustee. Such amounts are recorded as a reduction of the cost of investments or reclassified to cap"
+      ]
+    },
+    {
+      "form": "N-30D",
+      "filed": "2022-11-28",
+      "period": "2022-09-30",
+      "accession": "0001193125-22-293237",
+      "document": "d309469dn30d.htm",
+      "why": "the year",
+      "chars": 71056,
+      "plain_words": {
+        "ex-dividend": 1,
+        "distribut": 43,
+        "dividend": 19,
+        "per unit": 11,
+        "quarter": 1,
+        "record date": 0
+      },
+      "passages_found": 3,
+      "passages": [
+        "599,327 NET INCREASE (DECREASE) IN NET ASSETS RESULTING FROM OPERATIONS (60,105,789,932) 85,890,349,376 40,301,412,129 NET EQUALIZATION CREDITS AND CHARGES (NOTE 2) 49,404,768 14,211,571 (28,962,904) DISTRIBUTIONS TO UNITHOLDERS (5,672,206,879) (4,958,580,733) (5,149,353,080) INCREASE (DECREASE) IN NET ASSETS FROM UNIT TRANSACTIONS: Proceeds from issuance of Units 752,047,231,926 653,742,584,343 615,842,536,075 Cost of Units redeemed (740,656,771,588) (643,775,317,843) (631,300,529,687) Net income equalization (Note 2) (49,404,768) (14,211,571) 28,962,904 NET INCREASE (DECREASE) IN NET ASSETS FROM ISSUANCE AND REDEMPTION",
+        "zed and unrealized gain (loss) (71.78) 94.21 38.51 6.05 39.46 Total from investment operations (65.80) 99.65 44.10 11.76 44.32 Net equalization credits and charges (a) 0.05 0.02 (0.03) (0.06) 0.00(b) Less Distributions from: Net investment income (6.18) (5.66) (5.68) (5.48) (5.02) Net asset value, end of period $ 357.29 $ 429.22 $ 335.21 $ 296.82 $ 290.60 Total return (c) (15.53)% 29.79% 14.98% 4.11% 17.72% Ratios and Supplemental Data: Net assets, end of period (in 000s) $330,465,004 $384,852,540 $293,953,505 $274,259,440 $279,389,634 Ratios to average net assets: Total expenses (excluding Trustee earnings cre",
+        "ions and Income Recognition Investment transactions are accounted for on the trade date for financial reporting purposes. Dividend income and capital gain distributions, if any, are recognized on the ex-dividend date, or when the information becomes available, net of any foreign taxes withheld at source, if any. Non-cash dividends received in the form of stock, if any, are recorded as dividend income at fair value. Distributions received by the Trust may include a return of capital that is estimated by the Trustee. Such amounts are recorded as a reduction of the cost of investments or reclassified to cap"
+      ]
+    },
+    {
+      "form": "N-30D",
+      "filed": "2023-11-29",
+      "period": "2023-09-30",
+      "accession": "0001193125-23-285083",
+      "document": "d505786dn30d.htm",
+      "why": "the year",
+      "chars": 71625,
+      "plain_words": {
+        "ex-dividend": 1,
+        "distribut": 44,
+        "dividend": 19,
+        "per unit": 10,
+        "quarter": 1,
+        "record date": 0
+      },
+      "passages_found": 3,
+      "passages": [
+        "111,588 NET INCREASE (DECREASE) IN NET ASSETS RESULTING FROM OPERATIONS 71,754,355,144 (60,105,789,932) 85,890,349,376 NET EQUALIZATION CREDITS AND CHARGES (NOTE 2) (13,333,359) 49,404,768 14,211,571 DISTRIBUTIONS TO UNITHOLDERS (6,037,265,137) (5,672,206,879) (4,958,580,733) INCREASE (DECREASE) IN NET ASSETS FROM UNIT TRANSACTIONS: Proceeds from issuance of Units 656,633,347,164 752,047,231,926 653,742,584,343 Cost of Units redeemed (648,847,861,480) (740,656,771,588) (643,775,317,843) Net income equalization (Note 2) 13,333,359 (49,404,768) (14,211,571) NET INCREASE (DECREASE) IN NET ASSETS FROM ISSUANCE AND REDEMPTION",
+        "ized and unrealized gain (loss) 70.13 (71.78) 94.21 38.51 6.05 Total from investment operations 76.54 (65.80) 99.65 44.10 11.76 Net equalization credits and charges (a) (0.01) 0.05 0.02 (0.03) (0.06) Less Distributions from: Net investment income (6.51) (6.18) (5.66) (5.68) (5.48) Net asset value, end of period $ 427.31 $ 357.29 $ 429.22 $ 335.21 $ 296.82 Total return (b) 21.45% (15.53)% 29.79% 14.98% 4.11% Ratios and Supplemental Data: Net assets, end of period (in 000s) $403,967,579 $330,465,004 $384,852,540 $293,953,505 $274,259,440 Ratios to average net assets: Total expenses (excluding Trustee earnings cre",
+        "ions and Income Recognition Investment transactions are accounted for on the trade date for financial reporting purposes. Dividend income and capital gain distributions, if any, are recognized on the ex-dividend date, or when the information becomes available, net of any foreign taxes withheld at source, if any. Non-cash dividends received in the form of stock, if any, are recorded as dividend income at fair value. Distributions received by the Trust may include a return of capital that is estimated by the Trustee. Such amounts are recorded as a reduction of the cost of investments or reclassified to cap"
+      ]
+    },
+    {
+      "form": "N-30D",
+      "filed": "2024-11-27",
+      "period": "2024-09-30",
+      "accession": "0001193125-24-266771",
+      "document": "d814670dn30d.htm",
+      "why": "the year",
+      "chars": 70841,
+      "plain_words": {
+        "ex-dividend": 1,
+        "distribut": 44,
+        "dividend": 18,
+        "per unit": 10,
+        "quarter": 1,
+        "record date": 0
+      },
+      "passages_found": 3,
+      "passages": [
+        "175) NET INCREASE (DECREASE) IN NET ASSETS RESULTING FROM OPERATIONS 151,466,654,282 71,754,355,144 (60,105,789,932) NET EQUALIZATION CREDITS AND CHARGES (NOTE 2) (64,412,896) (13,333,359) 49,404,768 DISTRIBUTIONS TO UNITHOLDERS (6,848,328,973) (6,037,265,137) (5,672,206,879) INCREASE (DECREASE) IN NET ASSETS FROM UNIT TRANSACTIONS: Proceeds from issuance of Units 931,210,511,336 656,633,347,164 752,047,231,926 Cost of Units redeemed (890,145,523,272) (648,847,861,480) (740,656,771,588) Net income equalization (Note 2) 64,412,896 13,333,359 (49,404,768) NET INCREASE (DECREASE) IN NET ASSETS FROM ISSUANCE AND REDEMPTION O",
+        "d and unrealized gain (loss) 146.99 70.13 (71.78) 94.21 38.51 Total from investment operations 153.82 76.54 (65.80) 99.65 44.10 Net equalization credits and charges (a) (0.07) (0.01) 0.05 0.02 (0.03) Less Distributions from: Net investment income (7.01) (6.51) (6.18) (5.66) (5.68) Net asset value, end of period $ 574.05 $ 427.31 $ 357.29 $ 429.22 $ 335.21 Total return (b) 36.15% 21.45% (15.53)% 29.79% 14.98% Ratios and Supplemental Data: Net assets, end of period (in 000s) $589,650,893 $403,967,579 $330,465,004 $384,852,540 $293,953,505 Ratios to average net assets: Total expenses (excluding Trustee earnings cr",
+        "ions and Income Recognition Investment transactions are accounted for on the trade date for financial reporting purposes. Dividend income and capital gain distributions, if any, are recognized on the ex-dividend date, or when the information becomes available, net of any foreign taxes withheld at source, if any. Non-cash dividends received in the form of stock, if any, are recorded as dividend income at fair value. Distributions received by the Trust may include a return of capital that is estimated by the Trustee. Such amounts are recorded as a reduction of the cost of investments or reclassified to cap"
+      ]
+    },
+    {
+      "form": "N-30D",
+      "filed": "2025-11-25",
+      "period": "2025-09-30",
+      "accession": "0001193125-25-297563",
+      "document": "d18808dn30d.htm",
+      "why": "the year",
+      "chars": 71250,
+      "plain_words": {
+        "ex-dividend": 1,
+        "distribut": 44,
+        "dividend": 19,
+        "per unit": 10,
+        "quarter": 1,
+        "record date": 0
+      },
+      "passages_found": 3,
+      "passages": [
+        "92 NET INCREASE (DECREASE) IN NET ASSETS RESULTING FROM OPERATIONS 101,818,090,073 151,466,654,282 71,754,355,144 NET EQUALIZATION CREDITS AND CHARGES (NOTE 3) (142,084,584) (64,412,896) (13,333,359) DISTRIBUTIONS TO UNITHOLDERS (7,379,637,024) (6,848,328,973) (6,037,265,137) INCREASE (DECREASE) IN NET ASSETS FROM UNIT TRANSACTIONS: Proceeds from issuance of Units 992,586,667,258 931,210,511,336 656,633,347,164 Cost of Units redeemed (996,386,735,956) (890,145,523,272) (648,847,861,480) Net income equalization (Note 3) 142,084,584 64,412,896 13,333,359 NET INCREASE (DECREASE) IN NET ASSETS FROM ISSUANCE AND REDEMPTION OF",
+        "d and unrealized gain (loss) 92.49 146.99 70.13 (71.78) 94.21 Total from investment operations 99.65 153.82 76.54 (65.80) 99.65 Net equalization credits and charges (a) (0.14) (0.07) (0.01) 0.05 0.02 Less Distributions from: Net investment income (7.25) (7.01) (6.51) (6.18) (5.66) Net asset value, end of period $ 666.31 $ 574.05 $ 427.31 $ 357.29 $ 429.22 Total return (b) 17.46% 36.15% 21.45% (15.53)% 29.79% Ratios and Supplemental Data: Net assets, end of period (in 000s) $680,289,277 $589,650,893 $403,967,579 $330,465,004 $384,852,540 Ratios to average net assets: Total expenses (excluding Trustee earnings cr",
+        "ions and Income Recognition Investment transactions are accounted for on the trade date for financial reporting purposes. Dividend income and capital gain distributions, if any, are recognized on the ex-dividend date, or when the information becomes available, net of any foreign taxes withheld at source, if any. Non-cash dividends received in the form of stock, if any, are recorded as dividend income at fair value. Distributions received by the Trust may include a return of capital that is estimated by the Trustee. Such amounts are recorded as a reduction of the cost of investments or reclassified to cap"
+      ]
+    },
+    {
+      "form": "N-30D",
+      "filed": "2026-05-29",
+      "period": "2026-03-31",
+      "accession": "0001193125-26-247066",
+      "document": "d75559dn30d.htm",
+      "why": "the half",
+      "chars": 66698,
+      "plain_words": {
+        "ex-dividend": 1,
+        "distribut": 38,
+        "dividend": 14,
+        "per unit": 10,
+        "quarter": 1,
+        "record date": 0
+      },
+      "passages_found": 3,
+      "passages": [
+        "NET ASSETS RESULTING FROM OPERATIONS (11,692,875,187) 101,818,090,073 151,466,654,282 71,754,355,144 NET EQUALIZATION CREDITS AND CHARGES (NOTE 3) (63,240,041) (142,084,584) (64,412,896) (13,333,359) DISTRIBUTIONS TO UNITHOLDERS (3,819,392,345) (7,379,637,024) (6,848,328,973) (6,037,265,137) INCREASE (DECREASE) IN NET ASSETS FROM UNIT TRANSACTIONS: Proceeds from issuance of Units 589,757,863,058 992,586,667,258 931,210,511,336 656,633,347,164 Cost of Units redeemed (606,003,467,139) (996,386,735,956) (890,145,523,272) (648,847,861,480) Net income equalization (Note 3) 63,240,041 142,084,584 64,412,896 13,333,359 NET INCR",
+        "loss) (14.04) 92.49 146.99 70.13 (71.78) 94.21 Total from investment operations (10.23) 99.65 153.82 76.54 (65.80) 99.65 Net equalization credits and charges (a) (0.06) (0.14) (0.07) (0.01) 0.05 0.02 Less Distributions from: Net investment income (5.62) (7.25) (7.01) (6.51) (6.18) (5.66) Net asset value, end of period $ 650.40 $ 666.31 $ 574.05 $ 427.31 $ 357.29 $ 429.22 Total return (b) (1.84)% 17.46% 36.15% 21.45% (15.53)% 29.79% Ratios and Supplemental Data: Net assets, end of period (in 000s) $648,531,406 $680,289,277 $589,650,893 $403,967,579 $330,465,004 $384,852,540 Ratios to average net assets: Total ex",
+        "ions and Income Recognition Investment transactions are accounted for on the trade date for financial reporting purposes. Dividend income and capital gain distributions, if any, are recognized on the ex-dividend date, or when the information becomes available, net of any foreign taxes withheld at source, if any. Non-cash dividends received in the form of stock, if any, are recorded as dividend income at fair value. Distributions received by the Trust may include a return of capital that is estimated by the Trustee. Such amounts are recorded as a reduction of the cost of investments or reclassified to cap"
+      ]
+    },
+    {
+      "form": "N-30D",
+      "filed": "2026-11-27",
+      "period": "2026-09-30",
+      "accession": "0001193125-26-480231",
+      "document": "d149828dn30d.htm",
+      "why": "the year",
+      "chars": 72485,
+      "plain_words": {
+        "ex-dividend": 1,
+        "distribut": 44,
+        "dividend": 19,
+        "per unit": 10,
+        "quarter": 1,
+        "record date": 0
+      },
+      "passages_found": 3,
+      "passages": [
+        " INCREASE (DECREASE) IN NET ASSETS RESULTING FROM OPERATIONS 106,221,009,810 101,818,090,073 151,466,654,282 NET EQUALIZATION CREDITS AND CHARGES (NOTE 3 ) (135,462,095 ) (142,084,584 ) (64,412,896 ) DISTRIBUTIONS TO UNITHOLDERS (7,698,887,304 ) (7,379,637,024 ) (6,848,328,973 ) INCREASE (DECREASE) IN NET ASSETS FROM UNIT TRANSACTIONS: Proceeds from issuance of Units 1,403,855,821,510 992,586,667,258 931,210,511,336 Cost of Units redeemed (1,366,704,955,797 ) (996,386,735,956 ) (890,145,523,272 ) Net income equalization (Note 3 ) 135,462,095 142,084,584 64,412,896 NET INCREASE (DECREASE) IN NET ASSETS FROM ISSUANCE AND R",
+        "ealized gain (loss) 96.14 92.49 146.99 70.13 (71.78 ) Total from investment operations 103.67 99.65 153.82 76.54 (65.80 ) Net equalization credits and charges (a) (0.13 ) (0.14 ) (0.07 ) (0.01 ) 0.05 Less Distributions from: Net investment income (7.58 ) (7.25 ) (7.01 ) (6.51 ) (6.18 ) Net asset value, end of period $ 762.27 $ 666.31 $ 574.05 $ 427.31 $ 357.29 Total return (b) 15.60 % 17.46 % 36.15 % 21.45 % (15.53 )% Ratios and Supplemental Data: Net assets, end of period (in 000s) $ 815,962,265 $ 680,289,277 $ 589,650,893 $ 403,967,579 $ 330,465,004 Ratios to average net assets: Total expenses (excluding Trus",
+        "ions and Income Recognition Investment transactions are accounted for on the trade date for financial reporting purposes. Dividend income and capital gain distributions, if any, are recognized on the ex-dividend date, or when the information becomes available, net of any foreign taxes withheld at source, if any. Non-cash dividends received in the form of stock, if any, are recorded as dividend income at fair value. Distributions received by the Trust may include a return of capital that is estimated by the Trustee. Such amounts are recorded as a reduction of the cost of investments or reclassified to cap"
+      ]
+    }
+  ]
+}

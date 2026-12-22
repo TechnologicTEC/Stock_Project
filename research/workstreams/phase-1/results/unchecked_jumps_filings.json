@@ -1,0 +1,374 @@
+{
+  "run": {
+    "repo_commit": "d0f06aa6520e8f13ef7eff38f66da2dfe67da7e4",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "passages gathered for the lead to read; nothing is decided here",
+  "sec_calls_counted_beforehand": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 7,
+    "exact": true
+  },
+  "sec_calls_made": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 7
+  },
+  "calls_made_are_the_calls_counted": true,
+  "rows": [
+    {
+      "keys": [
+        "GPN"
+      ],
+      "company": "0001123360",
+      "company_name": "GLOBAL PAYMENTS INC",
+      "source": "cover page",
+      "before": {
+        "on": "2015-09-22",
+        "filed": "2015-10-07",
+        "value": 64941999.0
+      },
+      "after": {
+        "on": "2016-01-07",
+        "filed": "2016-01-11",
+        "value": 129348466.0
+      },
+      "ratio": 1.991753687779152,
+      "documents": [
+        {
+          "form": "10-Q",
+          "filed": "2016-01-11",
+          "accession": "0001123360-16-000045",
+          "chars": 116525,
+          "plain_words": {
+            "split": 9,
+            "two-for-one": 1,
+            "2-for-1": 0,
+            "stock dividend": 4,
+            "merger": 23,
+            "issued": 18,
+            "exchange ratio": 0,
+            "converted into": 3
+          },
+          "sentences_found": 14,
+          "sentences": [
+            "Stock split \u2014 Our board of directors declared a two -for-one stock split effected in the form of a stock dividend of one additional share of common stock for each outstanding share of common stock (the \"Stock Split\").",
+            "Common share and per share data in the consolidated financial statements and in the notes to our consolidated financial statements for prior periods have been adjusted to reflect the Stock Split, except for authorized common shares which were not affected.",
+            "During the three months ended November 30, 2015 , our board of directors declared a two -for-one stock split in the form of a stock dividend of one additional share of common stock for each outstanding share of common stock (the \u201cStock Split\u201d).",
+            "As a result, all share and per share information presented herein has been retrospectively adjusted for the Stock Split.",
+            "Net income attributable to Global Payments increased by $15.3 million , or 10.2% , to $165.4 million for the six months ended November 30, 2015 from $150.1 million in the prior year period, and diluted earnings per share increased $0.17 , or 15.5% , to $1.27 from $1.10 in the prior year period; \u2022 We completed a refinancing of our long-term debt that expanded our debt capacity to $3 billion in the aggregate and lowered our borrowing rates; and \u2022 We effected the two-for-one Stock Split.",
+            "ITEM 2 \u2014 UNREGISTERED SALES OF EQUITY SECURITIES AND USE OF PROCEEDS (c) Purchases of Equity Securities by the Issuer and Affiliated Purchasers The shares repurchased in the second quarter of fiscal 2016 , the approximate average price paid per share, including commissions, and the approximate dollar value remaining for share purchases (in each case as adjusted for the Stock Split) are as follows: Plan category Total Number of Shares Purchased (1) Approximate Average Price Paid per Share Total Number of Shares Purchased as Part of Publicly Announced Plans or Programs (2) Maximum Number (or Approximate Dollar Value) of Shares that May Yet Be Purchased Under the Plans or Programs (3) September",
+            "The stock dividend was paid on November 2, 2015 to all shareholders of record as of October 21, 2015 .",
+            "On June 1, 2015 , we completed the acquisition, which included approximately 260 gaming client locations, for $237.5 million funded from borrowings on our revolving credit facility and cash on hand.",
+            "On October 5, 2015 , we paid \u20ac 6.7 million ( $7.5 million equivalent as of October 5, 2015 ) to acquire the remaining shares of Realex after which we own 100% of the outstanding shares. 14 Table of Contents Ezidebit On October 10, 2014 , we completed the acquisition of 100% of the outstanding stock of Ezi Holdings Pty Ltd (\"Ezidebit\") for AUD 302.6 million ( $266.0 million equivalent as of the acquisition date).",
+            "Pursuant to the terms and subject to the conditions set forth in the Merger Agreement, as a result of the transaction, each outstanding share of Heartland\u2019s common stock will be converted into the right to receive $53.28 in cash and 0.6687 shares of our common stock, which at December 15, 2015 represented a transaction value of $4.3 billion , or $100.00 per share of Heartland\u2019s common stock.",
+            "The stock dividend was paid on November 2, 2015 .",
+            "On June 1, 2015 , we completed the acquisition, which included approximately 260 gaming client locations, for $237.5 million , funded from borrowings on our revolving credit facility and cash on hand.",
+            "Important factors, among others, associated with the proposed acquisition of Heartland that could cause actual events or results to differ materially from those anticipated by our forward-looking statements or historical performance include the ability to meet closing conditions at all or on the expected terms and schedule, including without limitation the approval of Heartland\u2019s stockholders and other regulatory approvals required for the merger; the possibility of a delay in closing the acquisition or failure to consummate the transaction as a result of litigation or otherwise; business disruption during the pendency of the acquisition or thereafter making it more difficult to maintain bus",
+            "In connection with the consummation of the proposed acquisition of Heartland, we intend to increase our indebtedness."
+          ]
+        },
+        {
+          "form": "10-K",
+          "filed": "2016-07-28",
+          "accession": "0001123360-16-000094",
+          "chars": 350518,
+          "plain_words": {
+            "split": 9,
+            "two-for-one": 1,
+            "2-for-1": 1,
+            "stock dividend": 4,
+            "merger": 87,
+            "issued": 43,
+            "exchange ratio": 2,
+            "converted into": 1
+          },
+          "sentences_found": 13,
+          "sentences": [
+            "The amounts presented in the table below have been adjusted to reflect a two-for-one stock split of Global Payments common stock, paid to Global Payments shareholders in the form of a stock dividend on November 2, 2015.",
+            "The financial data reflect the retrospective effects of a stock split and the adoption of accounting standard updates as discussed in \"Note 1 - Basis of Presentation and Summary of Significant Accounting Policies\" of the notes to the accompanying consolidated financial statements.",
+            "Diluted earnings per share was $2.04 in fiscal 2016 compared to $2.06 in fiscal 2015 . \u2022 We completed a 2-for-1 stock split in the form of a stock dividend, and our split-adjusted share price increased 49% during fiscal 2016, while the S&P 500 was flat. \u2022 We joined the S&P 500 during fiscal 2016.",
+            "Stock split \u2014 Our board of directors declared a two -for-one stock split effected in the form of a stock dividend of one additional share of common stock for each outstanding share of common stock (the \"Stock Split\"), and the stock dividend was paid on November 2, 2015 to all shareholders of record as of October 21, 2015 .",
+            "Common share and per share data for prior periods in the consolidated financial statements and in the notes to our consolidated financial statements have been adjusted to reflect the Stock Split, except for authorized common shares, which were not affected.",
+            "In addition to the shares we repurchased on the open market as set forth in the table above, during the quarter ended May 31, 2016 , pursuant to our employee incentive plans, we repurchased 2,555 shares at an average price per share of $68.77 in order to satisfy employees\u2019 tax withholding and payment obligations in connection with the vesting of awards of restricted stock, which we repurchased at fair market value on the vesting date. 27 Table of Contents ITEM 6 - SELECTED FINANCIAL DATA You should read the selected financial data set forth below in conjunction with (i) \"Item 7 \u2011 Management's Discussion and Analysis of Financial Condition and Results of Operations,\" (ii) \"Item 8 \u2011 Financial ",
+            "On October 10, 2014 , we completed the acquisition Ezi Holdings Pty Ltd (\"Ezidebit\") for AUD 302.6 million in cash ( $266.0 million equivalent as of the acquisition date).",
+            "In accordance with the terms and subject to the conditions set forth in the Merger Agreement, as a result of the transaction, each outstanding share of Heartland common stock was converted into the right to receive $53.28 in cash and 0.6687 shares of our common stock, which as of the closing date represented total purchase consideration of $3.9 billion .",
+            "The following table summarizes the components of the consideration transferred on April 22, 2016 (in thousands): Cash consideration paid to Heartland's stockholders $ 2,043,362 Fair value of Global Payments common stock issued to Heartland's stockholders 1,879,458 Total purchase consideration $ 3,922,820 The merger date fair value of common stock issued to Heartland stockholders and equity award holders was determined based on 38.4 million shares of Heartland common stock, including common stock outstanding and equity awards accelerated in accordance with the Merger Agreement, multiplied by the exchange ratio of 0.6687 and the closing share price of Global Payments common stock as of April 2",
+            "Ezidebit On October 10, 2014 , we completed the acquisition of 100% of the outstanding stock of Ezi Holdings Pty Ltd (\"Ezidebit\") for AUD 302.6 million in cash ( $266.0 million equivalent as of the acquisition date).",
+            "The trade name has an estimated amortization period of 5 years. 66 Table of Contents Fiscal 2014 PayPros On March 4, 2014 , we completed the acquisition of 100% of the outstanding stock of Payment Processing, Inc.",
+            "NOTE 12\u2014SUPPLEMENTAL CASH FLOW INFORMATION Supplemental cash flow disclosures for the years ended May 31, 2016 , 2015 , and 2014 are as follows: 2016 2015 2014 (in thousands) Income taxes paid, net of refunds $ 89,684 $ 66,726 $ 94,938 Interest paid $ 58,730 $ 36,537 $ 33,214 82 Table of Contents Noncash Investing and Financing Activities We issued 25.6 million shares of our common stock with a fair value of $1.9 billion on April 22, 2016 as a portion of the consideration paid for 100% of the outstanding common stock of Heartland as further discussed in \"Note 2 - Acquisitions.\" NOTE 13\u2014NONCONTROLLING INTERESTS The following table is the reconciliation of net income attributable to noncontrol",
+            "Changes in Internal Control over Financial Reporting During fiscal year 2016 , we completed the acquisition of Heartland, which is being integrated into our North America segment."
+          ]
+        }
+      ]
+    },
+    {
+      "keys": [
+        "EW"
+      ],
+      "company": "0001099800",
+      "company_name": "Edwards Lifesciences Corp",
+      "source": "cover page",
+      "before": {
+        "on": "2015-10-23",
+        "filed": "2015-10-29",
+        "value": 107854829.0
+      },
+      "after": {
+        "on": "2016-01-31",
+        "filed": "2016-02-19",
+        "value": 214597594.0
+      },
+      "ratio": 1.9896892516514026,
+      "documents": [
+        {
+          "form": "10-K",
+          "filed": "2016-02-19",
+          "accession": "0001099800-16-000044",
+          "chars": 299186,
+          "plain_words": {
+            "split": 17,
+            "two-for-one": 5,
+            "2-for-1": 0,
+            "stock dividend": 2,
+            "merger": 3,
+            "issued": 28,
+            "exchange ratio": 0,
+            "converted into": 0
+          },
+          "sentences_found": 13,
+          "sentences": [
+            "The table below sets forth, for the calendar quarters indicated, the high and low closing prices, as adjusted for the two-for-one stock split paid on December 11, 2015 to shareholders of record on November 30, 2015, of our common stock, as reported by the NYSE. 2015 2014 High Low High Low Calendar Quarter Ended: March 31 $ 75.21 $ 61.99 $ 37.81 $ 31.52 June 30 73.65 61.38 44.10 36.40 September 30 79.50 62.53 52.35 42.03 December 31 83.43 70.32 67.14 48.54 Number of Stockholders On January 31, 2016 , there were 12,098 stockholders of record of our common stock.",
+            "(b) The two-for-one stock split paid on December 11, 2015 excluded treasury shares.",
+            "All prices presented have been retroactively adjusted to reflect the two-for-one stock split paid on December 11, 2015 to shareholders of record on November 30, 2015.",
+            "(c) The per share amounts for the prior periods presented have been retroactively adjusted to reflect the two-for-one stock split effected in the fourth quarter of 2015.",
+            "On November 19, 2015, our Board of Directors declared a two-for-one stock split of our outstanding shares of common stock effected in the form of a stock dividend, paid on December 11, 2015 to shareholders of record on November 30, 2015.",
+            "We distributed newly issued shares to effect the stock split.",
+            "All applicable share and per-share amounts in this \u201c Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations\u201d have been retroactively adjusted to give effect to this stock split. 21 Table of Contents Financial Results The following is a summary of our financial performance (dollars in millions, except per share data): Years Ended December 31, Change 2015 2014 2013 2015 2014 Net sales $ 2,493.7 $ 2,322.9 $ 2,045.5 7.4 % 13.6 % Gross profit as a percentage of net sales 75.2 % 73.1 % 74.7 % 2.1 pts.",
+            "Stock Split On November 19, 2015, the Company\u2019s Board of Directors declared a two -for-one stock split of its outstanding shares of common stock effected in the form of a stock dividend, paid on December 11, 2015 to shareholders of record on November 30, 2015.",
+            "The Company distributed newly issued shares to effect the stock split.",
+            "All applicable share and per-share amounts in the consolidated financial statements and the notes to consolidated financial statements have been retroactively adjusted to reflect this stock split.",
+            "The consolidated balance sheet as of December 31, 2014 and the consolidated statements of stockholders\u2019 equity for the years ended December 31, 2014 and 2013 have not been retroactively adjusted to reflect the stock split.",
+            "The following table summarizes the terms of the ASR agreement (dollars and shares in millions, except per-share data): Initial Delivery Final Settlement Agreement Date Amount Paid Shares Received Price per Share (a) Value of Shares as % of Contract Value Settlement Date Total Shares Received Average Price per Share (a) August 2013 $ 250.0 3.1 $ 72.39 90 % October 2013 3.5 $ 71.24 _______________________________________________________________________________ (a) The two -for-one stock split paid on December 11, 2015 excluded treasury shares.",
+            "Also, projections of any evaluation of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate. /s/ PricewaterhouseCoopers LLP Irvine, California February 19, 2016 38 Table of Contents EDWARDS LIFESCIENCES CORPORATION CONSOLIDATED BALANCE SHEETS (in millions, except par value) December 31, 2015 2014 ASSETS Current assets Cash and cash equivalents $ 718.4 $ 653.8 Short-term investments (Note 6) 506.3 785.0 Accounts receivable, net (Note 5) 315.4 288.0 Other receivables 28.7 37.0 Inventories (Note 5) 339.9 296.8 Prepaid expenses 45.1 48.8 Other "
+          ]
+        }
+      ]
+    },
+    {
+      "keys": [
+        "COTY"
+      ],
+      "company": "0001024305",
+      "company_name": "COTY INC.",
+      "source": "engine tag",
+      "before": {
+        "on": "2013-05-31",
+        "filed": "2014-08-28",
+        "value": 382800000.0
+      },
+      "after": {
+        "on": "2017-06-30",
+        "filed": "2017-11-09",
+        "value": 747900000.0
+      },
+      "ratio": 1.9537617554858935,
+      "documents": [
+        {
+          "form": "10-Q",
+          "filed": "2017-11-09",
+          "accession": "0001024305-17-000125",
+          "chars": 177080,
+          "plain_words": {
+            "split": 0,
+            "two-for-one": 0,
+            "2-for-1": 0,
+            "stock dividend": 0,
+            "merger": 8,
+            "issued": 18,
+            "exchange ratio": 0,
+            "converted into": 1
+          },
+          "sentences_found": 8,
+          "sentences": [
+            "On October 1, 2016, (i) Merger Sub was merged with and into Galleria, with Galleria continuing as the surviving corporation and a direct, wholly-owned subsidiary of the Company (the \u201cMerger\u201d) and (ii) each share of Galleria common stock was converted into the right to receive one share of the Company\u2019s common stock.",
+            "The Company issued 409.7 million shares of common stock to the former holders of Galleria common stock, together with cash in lieu of fractional shares.",
+            "Immediately after consummation of the Merger, approximately 54% of the fully-diluted shares of the Company\u2019s common stock was held by pre-Merger holders of Galleria common stock, and approximately 46% of the fully-diluted shares of the Company\u2019s common stock was held by pre-Merger holders of the Company\u2019s common stock.",
+            "The Company recognized acquisition-related costs of $53.6 and $79.4 during the three months ended September 30, 2017 and 2016 , respectively, which are included in Acquisition-related costs in the Condensed Consolidated Statements of Operations. ghd Acquisition On November 21, 2016, the Company completed the acquisition of 100% of the equity interest of Lion/Gloria Topco Limited which held the net assets of ghd (\u201cghd\u201d) which stands for \u201cGood Hair Day\u201d, a premium brand in high-end hair styling appliances, pursuant to a sale and purchase agreement.",
+            "Immediately after any such four fiscal quarter period, there shall be at least two consecutive fiscal quarters during which the Company's Total Net Leverage Ratio is no greater than the maximum Total Net Leverage Ratio that would otherwise have been required in the absence of such Material Acquisition, regardless of whether any additional Material Acquisitions are consummated during such period.",
+            "On October 2, 2017, we completed the acquisition of the exclusive long-term global license rights for Burberry Beauty luxury fragrances, cosmetics and skincare, which will be managed within the Luxury division.",
+            "Immediately after any such four fiscal quarter period, there shall be at least two consecutive fiscal quarters during which our Total Net Leverage Ratio is no greater than the maximum Total Net Leverage Ratio that would otherwise have been required in the absence of such Material Acquisition, regardless of whether any additional Material Acquisitions are consummated during such period.",
+            "Changes in Internal Control over Financial Reporting Except as described below, there were no other changes in our internal control over financial reporting identified in management\u2019s evaluation pursuant to Rules 13a-15(f) of the Exchange Act during first fiscal quarter that materially affected, or are reasonably likely to materially affect, our internal control over financial reporting. 46 Table of Contents We completed the acquisitions of the P&G Beauty Business, ghd, and Younique on October 1, 2016, November 21, 2016 and February 1, 2017, respectively."
+          ]
+        },
+        {
+          "form": "10-K",
+          "filed": "2017-08-23",
+          "accession": "0001024305-17-000071",
+          "chars": 552980,
+          "plain_words": {
+            "split": 0,
+            "two-for-one": 0,
+            "2-for-1": 0,
+            "stock dividend": 0,
+            "merger": 47,
+            "issued": 54,
+            "exchange ratio": 0,
+            "converted into": 4
+          },
+          "sentences_found": 23,
+          "sentences": [
+            "For example, we completed the acquisition of the Hypermarcas Brands in February 2016, acquired the P&G Beauty Business in October 2016 and ghd in November 2016 and entered into a joint venture with Younique in February 2017.",
+            "There can be no assurance that we will be able to identify suitable acquisition candidates, be the successful bidder or consummate acquisitions on favorable terms or otherwise realize the full intended benefit of such transactions.",
+            "Under the Tax Matters Agreement, we and each of our consolidated subsidiaries, including Galleria after the consummation of the Merger (the \u201cCoty Group\u201d), are required to indemnify P&G against tax-related losses (e.g., increased taxes, penalties and interest required to be paid by P&G) if the Distribution were taxable to P&G as a result of the acquisition of a 50% or greater interest (by vote or value) in us as part of a plan or series of related transactions that included the Distribution, except where such acquisition would not have been taxable but for P&G\u2019s breach of certain provisions described in the Tax Matters Agreement.",
+            "Due to these restrictions and indemnification obligations under the Tax Matters Agreement, including the indemnification obligations described in the preceding risk factor, many strategic alternatives may be unavailable to us during the two-year period following the consummation of the Merger, which could have a material adverse effect on our liquidity and financial condition.",
+            "Immediately after any such four fiscal quarter period, there shall be at least two consecutive fiscal quarters during which our Total Net Leverage Ratio is no greater than the maximum Total Net Leverage Ratio that would otherwise have been required in the absence of such Material Acquisition, regardless of whether any additional Material Acquisitions are consummated during such period.",
+            "On October 1, 2016, (i) Merger Sub was merged with and into Galleria, with Galleria continuing as the surviving corporation and a direct, wholly-owned subsidiary of Coty (the \u201cMerger\u201d) and (ii) each share of Galleria common stock was converted into the right to receive one share of our common stock.",
+            "We issued 409.7 million shares of common stock to the former holders of Galleria common stock, together with cash in lieu of fractional shares.",
+            "Immediately after consummation of the Merger, approximately 54% of the fully-diluted shares of our common stock was held by pre-Merger holders of Galleria common stock, and approximately 46% of the fully-diluted shares of our common stock was held by pre-Merger holders of our common stock.",
+            "Acquisition of ghd On November 21, 2016, we completed the acquisition of 100% of the equity interest of Lion/Gloria Topco Limited, which held the assets of ghd (\u201cghd\u201d) which stands for \u201cGood Hair Day\u201d, a premium brand in high-end hair styling appliances, pursuant to a sale and purchase agreement.",
+            "Hypermarcas Brands Acquisition On February 1, 2016, we completed the acquisition of 100% of the net assets of the personal care and beauty business of Hypermarcas S.A.",
+            "Changes in Internal Control over Financial Reporting We completed the acquisitions of the P&G Beauty Business, ghd, and Younique on October 1, 2016, November 21, 2016 and February 1, 2017, respectively.",
+            "We completed the acquisitions of certain assets and liabilities related to The Procter & Gamble Company\u2019s (\u201cP&G\u201d) global fine fragrances, salon professional, cosmetics and retail hair color businesses, along with select hair styling brands (the \u201cP&G Beauty Business\u201d), 100% of the equity interest of Lion/Gloria Topco Limited which held the net assets of ghd (\u201cghd\u201d), and 60% of the membership interest in Foundation, LLC which held the net assets of Younique, LLC, a Utah limited liability company (\u201cYounique\u201d) on October 1, 2016, November 21, 2016 and February 1, 2017, respectively.",
+            "Preferred Stock The Company has issued Series A Preferred Stock that can be converted into Class A Common Stock or settled in cash.",
+            "On October 1, 2016, (i) Merger Sub was merged with and into Galleria, with Galleria continuing as the surviving corporation and a direct, wholly-owned subsidiary of the Company (the \u201cMerger\u201d) and (ii) each share of Galleria common stock was converted into the right to receive one share of the Company\u2019s common stock.",
+            "The Company issued 409.7 million shares of common stock to the former holders of Galleria common stock, together with cash in lieu of fractional shares.",
+            "Immediately after consummation of the Merger, approximately 54% of the fully-diluted shares of the Company\u2019s common stock was held by pre-Merger holders of Galleria common stock, and approximately 46% of the fully-diluted shares of the Company\u2019s common stock was held by pre-Merger holders of the Company\u2019s common stock.",
+            "The Company recognized acquisition-related costs of $344.3 , $163.8 and $30.2 for the fiscal years ended June 30, 2017, 2016 and 2015 , respectively, which are included in Acquisition-related costs in the Consolidated Statements of Operations. ghd Acquisition On November 21, 2016, the Company completed the acquisition of 100% of the equity interest of Lion/Gloria Topco Limited, which held the net assets of ghd (\u201cghd\u201d) which stands for \u201cGood Hair Day\u201d, a premium brand in high-end hair styling appliances, pursuant to a sale and purchase agreement.",
+            "Hypermarcas Brands Acquisition On February 1, 2016, the Company completed the acquisition of 100% of the net assets of the personal care and beauty business of Hypermarcas S.A.",
+            "Immediately after any such four fiscal quarter period, there shall be at least two consecutive fiscal quarters during which the Company's Total Net Leverage Ratio is no greater than the maximum Total Net Leverage Ratio that would otherwise have been required in the absence of such Material Acquisition, regardless of whether any additional Material Acquisitions are consummated during such period.",
+            "On October 1, 2016 the Company issued 409.7 million shares of Class A Common Stock in connection with the closing of the P&G Beauty Business acquisition as described in Note 3 \u2014Business Combinations.",
+            "The Company issued approximately 262.0 million shares of Class A Common Stock to JABC upon the conversion of JABC\u2019s shares of Class B Common Stock.",
+            "During the fiscal year ended June 30, 2015, the Company issued 1.4 million shares of its Class A Common Stock and recorded APIC of $12.5 in relation to the exercise of stock options by Mr.",
+            "Upon the consummation of these sales of the Class B Common Stock, such shares converted into an equal number of Class A Common Stock and the Company reclassified 1.7 million shares from Class B Common Stock to Class A Common Stock on the Consolidated Balance Sheets and Consolidated Statements of Equity and Redeemable Noncontrolling Interests as of June 30, 2015."
+          ]
+        }
+      ]
+    },
+    {
+      "keys": [
+        "ROST"
+      ],
+      "company": "0000745732",
+      "company_name": "ROSS STORES, INC.",
+      "source": "engine tag",
+      "before": {
+        "on": "2015-01-31",
+        "filed": "2015-03-31",
+        "value": 207470000.0
+      },
+      "after": {
+        "on": "2016-01-30",
+        "filed": "2016-03-29",
+        "value": 402339000.0
+      },
+      "ratio": 1.9392635079770568,
+      "documents": [
+        {
+          "form": "10-K",
+          "filed": "2016-03-29",
+          "accession": "0000745732-16-000037",
+          "chars": 188588,
+          "plain_words": {
+            "split": 10,
+            "two-for-one": 4,
+            "2-for-1": 0,
+            "stock dividend": 4,
+            "merger": 0,
+            "issued": 34,
+            "exchange ratio": 0,
+            "converted into": 0
+          },
+          "sentences_found": 8,
+          "sentences": [
+            "In March 2015, our Board of Directors declared a two-for-one stock split of the Company's common stock issued in the form of a stock dividend.",
+            "All share and per share amounts have been adjusted to reflect the stock split.",
+            "Deferred tax assets of $13.0 million, $10.2 million, $20.4 million, and $5.6 million at fiscal year end 2014, 2013, 2012, and 2011, respectively, previously presented in current assets were reclassified to long-term deferred tax liabilities. 4 All per share amounts have been adjusted for the two-for-one stock splits effective June 11, 2015 and December 15, 2011. 5 Comparable stores are stores open for more than 14 complete months. 19 ITEM 7.",
+            "All share and per share amounts have been adjusted for the two-for-one stock split effective June 11, 2015.",
+            "In March 2015, the Company\u2019s Board of Directors declared a two -for-one stock split of the Company\u2019s common stock issued in the form of a stock dividend.",
+            "The sum of the quarters may not equal the total year amount due to the impact of changes in average quarterly shares outstanding. 2 All per share amounts have been adjusted for the two -for-one stock split effective June 11, 2015. 48 Year ended January 31, 2015 : Quarter Ended ($000, except per share data) May 3, 2014 August 2, 2014 November 1, 2014 January 31, 2015 Sales $ 2,680,593 $ 2,729,566 $ 2,598,820 $ 3,032,698 Cost of goods sold 1,908,184 1,944,017 1,882,185 2,203,570 Selling, general and administrative 379,802 395,225 410,002 430,342 Interest (income) expense, net (104 ) (95 ) 777 2,406 Total costs and expenses 2,287,882 2,339,147 2,292,964 2,636,318 Earnings before taxes 392,711 3",
+            "($000, except per share data) 2015 2014 2013 2012 \u00b9 2011 Operations Sales $ 11,939,999 $ 11,041,677 $ 10,230,353 $ 9,721,065 $ 8,608,291 Cost of goods sold 8,576,873 7,937,956 7,360,924 7,011,428 6,240,760 Percent of sales 71.8 % 71.9 % 72.0 % 72.1 % 72.5 % Selling, general and administrative 1,738,755 1,615,371 1,526,366 1,437,886 1,304,065 Percent of sales 14.6 % 14.6 % 14.9 % 14.8 % 15.2 % Interest expense (income), net 12,612 2,984 (247 ) 6,907 10,322 Earnings before taxes 1,611,759 1,485,366 1,343,310 1,264,844 1,053,144 Percent of sales 13.5 % 13.5 % 13.1 % 13.0 % 12.2 % Provision for taxes on earnings 591,098 560,642 506,006 478,081 395,974 Net earnings $ 1,020,661 $ 924,724 $ 837,304",
+            "A performance share award represents a right to receive shares of restricted stock or restricted stock units on a specified settlement date based on the Company\u2019s attainment of a profitability-based performance goal during the performance period, which is the Company\u2019s fiscal year."
+          ]
+        }
+      ]
+    },
+    {
+      "keys": [
+        "EVHC"
+      ],
+      "company": "0001678531",
+      "company_name": "Envision Healthcare Corp",
+      "source": "engine tag",
+      "before": {
+        "on": "2015-12-31",
+        "filed": "2017-03-01",
+        "value": 54294000.0
+      },
+      "after": {
+        "on": "2016-12-31",
+        "filed": "2017-03-01",
+        "value": 117478000.0
+      },
+      "ratio": 2.1637381662798836,
+      "documents": [
+        {
+          "form": "10-K",
+          "filed": "2017-03-01",
+          "accession": "0001678531-17-000044",
+          "chars": 586298,
+          "plain_words": {
+            "split": 7,
+            "two-for-one": 0,
+            "2-for-1": 0,
+            "stock dividend": 7,
+            "merger": 189,
+            "issued": 47,
+            "exchange ratio": 0,
+            "converted into": 7
+          },
+          "sentences_found": 46,
+          "sentences": [
+            "Prior to the Merger, the Company did not conduct any activities other than those incidental to its formation and matters in connection with the consummation of the Merger.",
+            "On December 1, 2016, AmSurg and EHH completed the Merger and the strategic combination of their respective businesses.",
+            "Year Ended December 31, 2016 2015 2014 2013 2012 (Dollars in millions, except per share amounts) Consolidated Statement of Operations Data: Net revenue (1) $ 3,696.0 $ 2,566.9 $ 1,621.9 $ 1,057.2 $ 899.2 Operating expenses 3,349.1 2,002.3 1,238.0 730.0 627.2 Net gain on disposals and deconsolidations (2) 5.7 36.7 3.4 2.2 \u2014 Equity in earnings of unconsolidated affiliates 23.7 16.2 7.1 3.2 1.6 Operating income 376.3 617.5 394.4 332.6 273.6 Interest expense, net 142.4 121.5 83.3 29.5 17.0 Debt extinguishment costs 30.3 \u2014 16.9 \u2014 \u2014 Other income, net 1.0 \u2014 \u2014 \u2014 \u2014 Earnings from continuing operations before income taxes 204.6 496.0 294.2 303.1 256.6 Income tax expense (benefit) (0.9 ) 113.8 48.1 48.7",
+            "Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations - (continued) Table of Contents Year Ended December 31, 2015 Compared to Year Ended December 31, 2014 We experienced significant changes in our consolidated operations during 2015 and 2014 primarily due to the following factors: \u2022 our operating results for the year ended December 31, 2015 include the operating results of Sheridan for a full fiscal year, whereas prior year results only include Sheridan from July 16 through December 31, 2014; \u2022 we incurred additional interest expense associated with the debt financing consummated in July of 2014 to complete the acquisition of Sheridan; \u2022 we completed acquisit",
+            "Net interest expense increased to $121.5 million in the year ended December 31, 2015 from $83.3 million in 2014, primarily due to having the full year impact of the increased indebtedness which resulted due to the financings consummated during 2014 to complete the acquisition of Sheridan.",
+            "(2) On July 16, 2014, we completed the acquisition of Sheridan.",
+            "Percentage of Net Revenue Percentage of Total Volume Year Ended December 31, Year Ended December 31, 2016 (1) 2015 2016 2015 Medicare 15 % 13 % 33 % 36 % Medicaid 6 5 22 22 Commercial and managed care 68 71 34 33 Self-pay 1 1 11 9 Net fee for service revenue 90 % 90 % 100 % 100 % Contract and other revenue 10 10 Net revenue for physician services 100 % 100 % (1) On December 1, 2016, we completed the Merger.",
+            "The increase during the year ended December 31, 2016 , is due to the consummation of one equity method investment completed during the year ended December 31, 2016 , and five separate equity method investments completed during the year ended December 31, 2015 .",
+            "The increase during the year ended December 31, 2015, is due to the consummation of five separate equity method investments.",
+            "Pursuant to the Merger, we issued 62,582,161 shares of common stock to the former stockholders of EHH, which represented the conversion of all outstanding common stock of EHH as of December 1, 2016 pursuant to the terms of the of the merger agreement.",
+            "During December 2015, we issued 5,835,000 shares of our common stock in a public offering, at $80.00 per share, prior to underwriting discounts, commissions and other related offering expenses of approximately $19.1 million .",
+            "On July 16, 2014, we completed the acquisition of Sheridan in a cash and stock transaction valued at approximately $2.35 billion.",
+            "To fund the transaction, we completed offerings of common stock and mandatory convertible preferred stock on July 2, 2014, which resulted in the issuance of 9,775,000 shares of common stock and 1,725,000 shares of mandatory convertible preferred stock.",
+            "Term Loan B - 2023 As a result of the Merger, on December 1, 2016, we incurred term loan borrowings in an aggregate principal amount of $3.50 billion that mature on December 1, 2023 by assuming the term loan borrowings made in connection with the Merger through a wholly owned finance subsidiary of EHH immediately prior to the consummation of the Merger.",
+            "On December 1, 2016, AmSurg Corp. and Envision Healthcare Holdings, Inc. completed the merger.",
+            "Financial Statements and Supplementary Data - (continued) Table of Contents Envision Healthcare Corporation Consolidated Statements of Operations (Dollars in millions, except earnings per share) Year Ended December 31, 2016 2015 2014 Revenues $ 4,588.7 $ 2,833.0 $ 1,738.9 Provision for uncollectibles (892.7 ) (266.1 ) (117.0 ) Net revenue 3,696.0 2,566.9 1,621.9 Operating expenses: Salaries and benefits 2,137.8 1,319.4 699.5 Supply cost 202.8 184.2 164.3 Insurance expense 90.5 56.9 29.3 Other operating expenses 466.8 335.9 250.7 Transaction and integration costs 80.0 8.4 33.9 Impairment charges 221.3 \u2014 \u2014 Depreciation and amortization 149.9 97.5 60.3 Total operating expenses 3,349.1 2,002.3 1",
+            "Under the variable interest model, a controlling financial interest is determined based on which entity, if any, has (i) the power to direct the activities of the VIE that most significantly impacts the VIE\u2019s economic performance and (ii) the obligations to absorb the losses that could potentially be significant to the VIE or the right to receive benefits from the VIE that could potentially be significant to the VIE.",
+            "Net revenue for the Company consists of the following major payors (in millions): Year Ended December 31, 2016 (1) 2015 2014 (2) Medicare $ 806.6 22 % $ 508.6 20 % $ 359.8 22 % Medicaid 212.8 6 96.1 4 45.5 3 Commercial and managed care 2,596.4 70 1,881.2 73 1,174.0 72 Self-pay 714.5 19 217.3 8 105.2 7 Net fee for service revenue 4,330.3 117 2,703.2 105 1,684.5 104 Contract and other revenue 258.4 7 129.8 5 54.4 3 Provision for uncollectibles (892.7 ) (24 ) (266.1 ) (10 ) (117.0 ) (7 ) Net revenue $ 3,696.0 100 % $ 2,566.9 100 % $ 1,621.9 100 % (1) On December 1, 2016, the Company completed the merger with Envision Healthcare Holdings.",
+            "(2) On July 16, 2014, the Company completed the acquisition of Sheridan.",
+            "EHH Merger On December 1, 2016, AmSurg and EHH completed the Merger and the strategic combination of their respective businesses.",
+            "Under the terms of the merger agreement, each share of AmSurg common stock was converted into one share of Company common stock, each share of AmSurg 5.25% mandatory convertible preferred stock, Series A-1 (AmSurg Preferred Stock) was converted into one share of Company 5.25% mandatory convertible preferred stock, Series A-1 (Company Preferred Stock), and each share of EHH common stock was converted into 0.334 shares of Company common stock.",
+            "Pursuant to the Merger, the Company issued 62,582,161 shares of common stock to former EHH stockholders which were valued at approximately $4.26 billion based on the closing price of AmSurg's common stock on November 30, 2016.",
+            "Sheridan Acquisition On July 16, 2014, the Company completed the acquisition of Sheridan in a cash and stock transaction.",
+            "At closing, the Company paid approximately $2.10 billion in cash and issued 5,713,909 shares of its common stock to the former owners of Sheridan in exchange for all of the outstanding equity interests of Sheridan.",
+            "To fund the transaction, the Company completed offerings of common stock and mandatory convertible preferred stock resulting in the issuance of 9,775,000 shares of common stock and 1,725,000 shares of mandatory convertible preferred stock.",
+            "Physician Services Acquisitions The Company completed the acquisition of eleven physician practices in 2016 and nine physician practices in 2015 .",
+            "Financial Statements and Supplementary Data - (continued) Table of Contents Revenues and net earnings included in the years ended December 31, 2016 and 2015 associated with completed individual acquisitions are as follows (in millions): 2016 2015 Net revenue $ 104.0 $ 179.1 Net earnings 12.3 26.9 Less: Net earnings attributable to noncontrolling interests 2.2 7.4 Net earnings attributable to Envision Healthcare Corporation stockholders $ 10.1 $ 19.5 Pro forma The unaudited consolidated pro forma results for the years ended December 31, 2016 and 2015 , assuming the Merger and all 2016 individual acquisitions had occurred on January 1, 2015 and all 2015 individual acquisitions had been consumm",
+            "The changes in the carrying amount of goodwill for the years ended December 31, 2016 and 2015 are as follows (in millions): Physician Services (1) Medical Transportation (1) Ambulatory Services Total Balance at January 1, 2015 $ 1,490.9 $ \u2014 $ 1,890.2 $ 3,381.1 Goodwill acquired, including post acquisition adjustments 469.9 \u2014 204.6 674.5 Goodwill disposed, including impact of deconsolidation transactions (4.1 ) \u2014 (81.3 ) (85.4 ) Balance at December 31, 2015 $ 1,956.7 $ \u2014 $ 2,013.5 $ 3,970.2 Goodwill acquired, including post acquisition adjustments 3,553.0 1,235.0 63.9 4,851.9 Goodwill disposed, including impact of deconsolidation transactions \u2014 \u2014 (3.1 ) (3.1 ) Balance at December 31, 2016 $ 5",
+            "Term Loan B - 2023 On December 1, 2016, the Company incurred term loan borrowings in an aggregate principal amount of $3.50 billion that mature on December 1, 2023, as described below, by assuming the term loan borrowings made in connection with the Merger through a wholly owned finance subsidiary of EHH (the Prior Envision Borrower) immediately prior to the consummation of the Merger.",
+            "Common Stock On December 1, 2016, the Company completed the Merger."
+          ]
+        }
+      ]
+    }
+  ]
+}

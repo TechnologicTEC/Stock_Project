@@ -1,0 +1,20 @@
+{
+  "run": {
+    "repo_commit": "6fa4d7f2f098c240bc1918ad19f52bde00ae2604",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, written before it was run",
+  "saved": "research/workstreams/phase-1/results/price_door_level_check.json",
+  "saved_ran_at_commit": "5ee9c40699a8077a277124e18c231a0548de9a0d",
+  "new": "research/workstreams/phase-1/audit/results/part2_price_door_level_check.json",
+  "saved_passes": true,
+  "new_passes": true,
+  "differences_outside_the_run_block": 0,
+  "the_differences": []
+}

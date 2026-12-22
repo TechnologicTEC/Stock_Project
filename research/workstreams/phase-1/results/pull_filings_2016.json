@@ -1,0 +1,19 @@
+{
+  "run": {
+    "repo_commit": "bf3bed10d46009dfbc4f238c15a8dd67a705ead7",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": true,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "new_names": 262,
+  "matched": 262,
+  "with_filings_saved": 262,
+  "sec_calls": 22,
+  "bytes_saved": 41174452,
+  "errors": {},
+  "not_asked_for": []
+}

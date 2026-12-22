@@ -1,0 +1,81 @@
+{
+  "rule": "this script's docstring",
+  "first_search": "engine_change_reach.json",
+  "new_engine_tree": "a438fc0a9aac45e84c2abdec7e36359a815edd1b",
+  "engine_code_reached": {
+    "research/lab": 136,
+    "research/lab0": 304
+  },
+  "control": {
+    "screener_validation.py:t_critical": [
+      "research/lab/h2016.py",
+      "screener_validation.py:t_critical"
+    ],
+    "screener_history.py:(top-level code)": [
+      "research/lab/market_cap.py",
+      "screener_history.py:(top-level code)"
+    ],
+    "data_sources/edgar_fundamentals.py:(top-level code)": [
+      "research/lab/loader.py",
+      "data_sources/edgar_fundamentals.py:(top-level code)"
+    ],
+    "spinoffs.py:factor": null,
+    "price_history.py:get_history_df": [
+      "research/lab/returns.py",
+      "screener_validation.py:forward_return_pct",
+      "screener_validation.py:_price_on_or_before",
+      "price_history.py:close_on_or_before",
+      "price_history.py:get_history_df"
+    ]
+  },
+  "changed": [
+    {
+      "file": "data_sources/alpaca_client.py",
+      "function": "get_raw_close",
+      "how": "changed",
+      "linked_to_by": [
+        "spinoffs.py:plan"
+      ],
+      "reached_from_research/lab_by": null,
+      "reached_from_research/lab0_by": null,
+      "the_first_search_said": [
+        "research/lab/h2016.py",
+        "spinoffs.py:plan",
+        "data_sources/alpaca_client.py:get_raw_close"
+      ]
+    },
+    {
+      "file": "snapshot.py",
+      "function": "(top-level code)",
+      "how": "changed",
+      "linked_to_by": [],
+      "reached_from_research/lab_by": null,
+      "reached_from_research/lab0_by": null,
+      "the_first_search_said": [
+        "research/lab0/fundamentals_fix.py",
+        "bot/decile_spread.py:current",
+        "snapshot.py:(top-level code)"
+      ]
+    },
+    {
+      "file": "snapshot.py",
+      "function": "_check_headline_rate",
+      "how": "added",
+      "linked_to_by": [
+        "snapshot.py:take_snapshot"
+      ],
+      "reached_from_research/lab_by": null,
+      "reached_from_research/lab0_by": null,
+      "the_first_search_said": null
+    },
+    {
+      "file": "snapshot.py",
+      "function": "take_snapshot",
+      "how": "changed",
+      "linked_to_by": [],
+      "reached_from_research/lab_by": null,
+      "reached_from_research/lab0_by": null,
+      "the_first_search_said": null
+    }
+  ]
+}

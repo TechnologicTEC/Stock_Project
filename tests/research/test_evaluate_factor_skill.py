@@ -1,0 +1,313 @@
+"""
+The evaluate-factor skill as saved (Tane, 12 Dec 2026, his point 3c: "Save
+the skill with skill-creator, as Section 9A.1 says").
+
+The text he approved is kept in research/plans/evaluate-factor-skill-draft.md.
+The saved skill, .claude/skills/evaluate-factor/SKILL.md, must be that text
+word for word, so the two cannot drift apart; and what its steps name in the
+lab must be there.
+"""
+from __future__ import annotations
+
+import importlib
+from pathlib import Path
+
+import yaml
+
+REPO = Path(__file__).resolve().parents[2]
+SAVED = REPO / ".claude" / "skills" / "evaluate-factor" / "SKILL.md"
+APPROVED = REPO / "research" / "plans" / "evaluate-factor-skill-draft.md"
+
+
+def _approved_text() -> str:
+    """The fenced block under "## The skill's text" of the file that holds what he approved."""
+    text = APPROVED.read_text(encoding="utf-8").replace("\r\n", "\n")
+    after = text.split("## The skill's text\n", 1)[1]
+    return after.split("```\n", 1)[1].split("\n```\n", 1)[0] + "\n"
+
+
+def _saved_text() -> str:
+    return SAVED.read_text(encoding="utf-8").replace("\r\n", "\n")
+
+
+def test_the_saved_skill_is_the_approved_text_word_for_word():
+    assert _saved_text() == _approved_text()
+
+
+def test_the_saved_skill_has_a_skills_front_matter_and_is_short_enough_to_be_read_whole():
+    text = _saved_text()
+    assert text.startswith("---\n")
+    front = yaml.safe_load(text.split("---\n", 2)[1])
+
+    assert front["name"] == "evaluate-factor" == SAVED.parent.name
+    assert "factor" in front["description"] and len(front["description"]) <= 1024 and set(front) == {"name", "description"}
+    assert len(text.splitlines()) < 500
+
+
+def test_everything_the_skills_steps_name_in_the_lab_is_there():
+    text = _saved_text()
+    named = {"research.lab.features.interface": ("Feature", "Label", "Lookahead"), "research.lab.prices": (), "research.lab.loader": (),
+             "research.lab.returns": (), "research.lab.pull": ("no_network",), "research.lab.run_settings": ("for_index",),
+             "research.lab.harness": ("evaluate", "write")}
+    for module, parts in named.items():
+        found = importlib.import_module(module)
+        for part in parts:
+            assert f"{module}.{part}" in text.replace("\n", " ") or part in text, (module, part)
+            assert hasattr(found, part), (module, part)
+        assert module in text, module
+    settings = importlib.import_module("research.lab.run_settings").Settings
+    assert all(hasattr(settings, part) for part in ("months_in", "config", "source"))
+    assert 'settings.config(settings.months_in(), purpose="new_feature",' in text and "source=settings.source())" in text
+    label = importlib.import_module("research.lab.features.interface").Label
+    for part in ("id", "workstream", "inputs", "lag_rule", "expected_sign", "literature_ref"):
+        assert part in label.__dataclass_fields__ and part in text, part
+
+
+def test_the_skills_words_for_the_verdict_are_the_harnesss():
+    from research.lab import harness
+
+    text = " ".join(_saved_text().split())                                # a sentence may run over a line's end
+    assert f'"{harness.NOT_SHOWN}"' in text and f'"{harness.CLEARS_BOTH}"' in text
+    assert "The verdict at the registered tier" in text
+
+
+# --- session C1 (14 Dec 2026): the skill brought in line with his rulings on report 01a -------------------------------------
+
+def _step(number: int) -> str:
+    """One step of the saved skill, its lines joined (a sentence may run over a line's end). A step starts at the line its
+    number opens: until 22 Dec 2026 step 6 was read from "Section 6." in the skill's opening, steps 1 to 5 with it."""
+    text = "\n" + _saved_text()
+    return " ".join(text.split(f"\n{number}. ", 1)[1].split(f"\n{number + 1}. ", 1)[0].split("\n## ", 1)[0].split())
+
+
+def _indented_after(words: str) -> str:
+    """The lines indented seven spaces that follow the line holding `words`, dedented, exactly as the skill has them."""
+    lines = _saved_text().splitlines()
+    start = next(i for i, line in enumerate(lines) if words in line)
+    start = next(i for i in range(start, len(lines)) if lines[i].startswith(" " * 7))
+    end = next(i for i in range(start, len(lines)) if not lines[i].startswith(" " * 7))
+    return "\n".join(line[7:] for line in lines[start:end]) + "\n"
+
+
+def _template() -> str:
+    """The template entry of step 1."""
+    return _indented_after("The template, research/registry/ws_XX.yaml")
+
+
+def test_step_1_says_the_hook_is_the_check():
+    """6.4: "Reword the skill's step 1 to match "the hook is the check"" (RULES.md, 12 Dec 2026, session 3)."""
+    step = _step(1)
+
+    assert "the hook is the check" in step and "no second run by hand just before a commit" in step
+    assert "run the research tests in a command of their own" not in step and "--no-verify" in step
+    assert "research/registry/ws_XX.yaml" in step and "ws-XX.yaml" not in _saved_text()
+
+
+def test_the_template_entry_passes_the_registrys_check_is_counted_once_and_its_seed_is_in_the_range(tmp_path):
+    """6.6: "A template entry in the skill, with the file's header lines and every field; n_variants_tried is 1 for
+    each entry"; the file is ws_XX.yaml and its seed inside the range (the hand-over of 14 Dec 2026)."""
+    from research.lab import registry
+
+    template = _template()
+    assert "XX" in template and "n_variants_tried: 1" in template
+    folder = tmp_path / "research" / "registry"
+    folder.mkdir(parents=True)
+    path = folder / "ws_06.yaml"                                  # the template's seed is WS-06's (Tane, 14 Dec 2026, session C3)
+    path.write_text(template.replace("XX", "06"), encoding="utf-8")
+
+    assert registry.check_file(path) == []
+    counted = registry.test_count([path])
+    data = registry._read(path)[0]
+    found = [entry for _, _, entry in registry.entries(data)]
+    assert found and counted["total"] == len(found) and counted["not_counted"] == []
+    first, last = registry.seed_range("ws_06.yaml")
+    assert all(first <= entry["noise_seed"] <= last for entry in found)
+    assert all(entry["status"] == registry.PRE_REGISTERED and entry["result"] == "not run" for entry in found)
+    assert {"id", "name", "tier", "predicted_sign", "noise_seed", "status", "n_variants_tried", "result"} <= set(found[0])
+
+
+def test_step_1_warns_that_a_seed_with_a_leading_zero_is_not_the_number_written():
+    import yaml
+
+    assert yaml.safe_load("seed: 06000001")["seed"] == 1572865                    # read as an octal number, measured 14 Dec 2026
+    assert "no leading zero" in _step(1)
+
+
+def test_step_5_names_the_scans_rules():
+    step = _step(5)
+
+    for words in ("no_network", "use_scratch", "asks the engine for bars", "research.lab.results.write_new", "phase-3.yaml"):
+        assert words in step, words
+
+
+def test_step_6_says_how_new_data_comes_in_and_what_the_harness_checks_since_14_dec():
+    step = _step(6)
+
+    assert 'a panel table with a "date" column, the day it became public' in step and "view.table" in step       # 6.1
+    assert "tables=" in step and "A feature module never opens a file" in step
+    assert "written anywhere else in the registry files" not in step                                              # B1
+    assert "seed field" in step and "XX,000,001 to XX,999,999" in step
+    assert "working copy that is not clean" in step and "its own stamp" in step
+    assert "the registry rule lives in the harness, so a workstream's numbers come only from the harness" in step  # 4.9
+
+
+def test_step_7_says_evaluate_writes_the_runs_files_and_a_run_again_is_the_leads_word():
+    """Since 20 Dec 2026 (2a) evaluate writes them and `write` refuses a new feature's report. The names are the harness's
+    own, in backticks (Tane, 22 Dec 2026)."""
+    from research.lab import harness, registry
+
+    step = _step(7)
+
+    assert "evaluate writes the run's files itself" in step and "harness.write refuses a new feature's report" in step
+    assert "research.lab.harness.write(report, folder)" not in _saved_text()
+    assert harness.report_name("<ENTRY-ID>", "<index>") == "<ENTRY-ID>_<index>"
+    for name in ("`<ENTRY-ID>_<index>_record1.json`", "`<ENTRY-ID>_<index>.json` and `.md`"):
+        assert name in step, name
+    assert registry.RUNS_AGAIN in step and "One report per entry and index" in step
+    assert "A run counts from its record" in step and "rename both files of the earlier report, the .json and the .md" in step
+    assert "commit them: never delete, clean, stash or check them out" in step
+    assert f"{registry.LEADS_PHASE_FILES[0]} to {registry.LEADS_PHASE_FILES[-1]}" in step
+
+
+def test_step_10_gives_the_price_only_figure_as_a_figure_with_no_verdict():
+    assert "price-only" in _step(10) and "no verdict" in _step(10)
+
+
+def test_step_11_and_step_13_give_the_registrys_statuses_and_the_report_path():
+    from research.lab import registry
+
+    assert f'"{registry.SUSPECT_STATUS}"' in _step(11)
+    step = _step(13)
+    assert "report_path" in step and "opens" in step and '"tested' in step
+
+
+# --- session C3 (14 Dec 2026): each index a run of its own; the template's seed ----------------------------------------------
+# Tane, 14 Dec 2026, his word on session C2's finding: "Each index is a run of its own. The run script takes the index;
+# the session runs it for the S&P 500, commits that report (the hook is the check), then runs it for the S&P 400 and
+# commits that. The clean working copy rule stays as built. The entry's result is recorded only when both reports are
+# committed. Change the skill's steps 6, 7 and 13 to say so". The two runs themselves are in test_lab_harness_registry.py.
+
+def test_step_6_says_each_index_is_a_run_of_its_own_and_the_run_script_takes_the_index():
+    step = _step(6)
+
+    assert "Each index is a run of its own" in step and "The run script takes the index" in step
+    assert "For each index in turn" not in step
+    assert step.index("S&P 500") < step.index("S&P 400") and "commit" in step.split("S&P 400", 1)[0]
+
+
+def test_step_7_says_each_report_is_committed_before_the_next_index_is_run():
+    step = _step(7)
+
+    assert "Commit each run's files, unchanged, before the next index is run" in step and "the hook is the check" in step
+    assert "The harness refuses a working copy that is not clean" in step
+
+
+def test_step_13_records_the_result_only_when_both_reports_are_committed():
+    assert "only when both reports are committed" in _step(13)
+
+
+# --- the words of 22 Dec 2026 (his ruling 4 on report 01c, and his approval that day) -----------------------------------------
+
+def test_step_1_asks_for_the_fields_the_red_team_reads_and_the_check_does_not():
+    """4.10 and 4.22."""
+    import yaml
+
+    from research.lab import registry
+
+    step, entry = _step(1), yaml.safe_load(_template())["questions"][0]
+    assert {"rough_size", "horizon", "test_plan", "reason_for_one_index"} <= set(entry)
+    assert "does not ask for these four; the red team reads them" in step and "keeps the hyphen" in step
+    assert registry.prefix_of("ws-06") == "WS06-" and registry.prefix_of("ws_06") == ""
+
+
+def test_step_2_says_one_entry_covers_both_indexes():
+    """4.7."""
+    assert "another universe than the two indexes" in _step(2) and "One entry covers both indexes" in _step(2)
+
+
+def test_step_4s_example_runs_exactly_as_it_stands_and_fails_for_a_feature_that_sees_a_later_row():
+    """5.5. Nothing is handed to it but the feature under test: its imports are its own (Tane, 22 Dec 2026)."""
+    import pandas as pd
+    import pytest
+
+    from research.lab.features import interface
+
+    example = _indented_after("4. Test first")
+    label = interface.Label(id="WS06-X", workstream="ws-06", inputs=("the month's names",), lag_rule="none", expected_sign=1, literature_ref="none")
+
+    exec(example, {"feature": interface.Feature(label, lambda view, as_of: view.table("mine").set_index("key")["x"])})
+    with pytest.raises(AssertionError):
+        exec(example, {"feature": interface.Feature(label, lambda view, as_of: pd.Series({"AAA": 9.0}))})
+
+
+def test_step_5_gives_the_labs_scratch_file_the_module_run_and_no_pulls():
+    """5.1, 5.3, 4.13 and 4.1."""
+    step = _step(5)
+
+    assert "research.lab0.guard.use_scratch(research.lab.paths.scratch_db())" in step
+    assert "also runs inside research.lab.pull.no_network()" in step and "or runs inside" not in step
+    assert "python -m research.workstreams.ws_XX.<script>" in step and "A workstream pulls no data" in step
+
+
+def test_step_6_says_when_a_features_values_are_refused():
+    from research.lab import stats
+
+    step = _step(6)
+    assert f"no month has at least {stats.MIN_NAMES} names with a value and at least two different values among them" in step
+    assert "starts with a zero" in step and "changed since the entry was first committed" in step
+
+
+def test_step_11s_words_for_a_cleared_entry_say_one_index_has_run_and_the_check_accepts_them(tmp_path):
+    """4.8 and 4.9, and Tane, 22 Dec 2026: after a clearance the result does not read a bare "not run"."""
+    import re
+
+    from research.lab import registry
+    from tests.research.test_lab_registry import BACK_TO_PRE_REGISTERED, _with_the_leads
+
+    step = _step(11)
+    assert "STOP: the second index is not run until Tane rules" in step and registry.CLEARS in step
+    words = re.search(r'the result "(not run in the sp400; [^"]+)"', step).group(1)
+    assert "the sp500 run, stamped and cleared" in words
+    assert "result: not run in the S&P 400" in BACK_TO_PRE_REGISTERED
+    path = _with_the_leads(tmp_path, BACK_TO_PRE_REGISTERED.replace("result: not run in the S&P 400", f'result: "{words}"'))
+    assert registry.check_file(path) == []
+    assert registry.registered("WS06-MOM", path.parent)["status"] == registry.PRE_REGISTERED
+
+
+def test_step_13s_result_line_can_be_read_and_gives_the_reports_words():
+    """2b and his word of 22 Dec: the two reports' own words, in quotes, since the clause holds a colon."""
+    import yaml
+
+    from research.lab import harness, registry
+
+    line = _indented_after("the clause holds a colon")
+    result = yaml.safe_load(line)["result"]
+    assert harness.NOT_SHOWN in result
+    assert registry._clause_problems("the report", {"the_sp400s_clause": {"on_the_predicted_side": True}}, result.lower()) == []
+    step = _step(13)
+    assert "PUT THE RESULT IN QUOTES" in step
+    for words in (f"{registry.CLAUSE_SIDE}: yes", f"{registry.CLAUSE_BOTH}: yes", registry.CLAUSE_ANSWERS[None]):
+        assert words in step, words
+
+
+def test_step_14_gives_the_materiality_rule_in_the_rules_words():
+    """4.21: one wording, and where a workstream's known limits go."""
+    assert "no member month in the test window" in _step(14) and 'in your findings report under "Data"' in _step(14)
+
+
+def test_the_templates_seed_is_a_real_one_with_no_leading_zero():
+    """Tane, 14 Dec 2026, session C3: "the skill's template shows a real seed with no leading zero (noise_seed: 6000101,
+    for WS-06) in place of XX000101"."""
+    template = _template()
+
+    assert "noise_seed: 6000101" in template and "XX000101" not in _saved_text()
+
+
+def test_step_8_says_the_sp400s_report_opens_with_its_clause_and_gives_no_verdict_at_the_tier():
+    """Tane, 12 Dec 2026, session 4: "The skill's step 8: add that the S&P 400's report opens with "the S&P 400's
+    clause" and gives no verdict at the tier. On my word." The label is the harness's own."""
+    from research.lab import harness
+
+    text = " ".join(_saved_text().split())
+    step_8 = text.split("8. THE HEADLINE", 1)[1].split("9. THE SIGN ROWS", 1)[0]
+    assert f"The S&P 400's report opens with \"{harness.THE_SP400S_CLAUSE}\" and gives no verdict at the tier." in step_8

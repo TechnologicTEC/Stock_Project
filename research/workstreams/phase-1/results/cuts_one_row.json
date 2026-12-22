@@ -1,0 +1,1701 @@
+{
+  "run": {
+    "repo_commit": "fe96843e0af890f1c14a18ae14e599f083e331aa",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": true,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "the_first_result": {
+    "file": "identity_cuts_effect_run1.json",
+    "commit": "e7c048f7e3d6eac30cab884ec158a59ea0ecbfcc"
+  },
+  "the_second_result": {
+    "file": "identity_cuts_effect.json",
+    "commit": "839c1187e1009c453821b643137b4cd7f2dacf84"
+  },
+  "rows_changed_on_the_saved_panel": {
+    "first": {
+      "sp500": {
+        "rows": 46,
+        "members_rows": 12
+      },
+      "sp400": {
+        "rows": 32,
+        "members_rows": 12
+      }
+    },
+    "second": {
+      "sp500": {
+        "rows": 47,
+        "members_rows": 13
+      },
+      "sp400": {
+        "rows": 44,
+        "members_rows": 24
+      }
+    }
+  },
+  "rows_changed_on_the_corrected_panel": {
+    "first": {
+      "sp500": {
+        "rows": 46,
+        "members_rows": 12
+      },
+      "sp400": {
+        "rows": 32,
+        "members_rows": 12
+      }
+    },
+    "second": {
+      "sp500": {
+        "rows": 47,
+        "members_rows": 13
+      },
+      "sp400": {
+        "rows": 44,
+        "members_rows": 24
+      }
+    }
+  },
+  "a_the_first_run_gives_the_first_results_figures": true,
+  "b_the_second_run_gives_the_second_results_figures": true,
+  "values_compared_a_row": [
+    "status",
+    "score",
+    "score_corrected",
+    "f_valuation_corrected",
+    "k",
+    "f_valuation",
+    "f_growth",
+    "f_profitability",
+    "f_momentum"
+  ],
+  "on_the_saved_panel": {
+    "sp500": {
+      "only_in_the_second": [
+        {
+          "key": "INFO",
+          "scored_on": "2022-02-28",
+          "entry": "2022-03-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 40.8,
+              "first": 40.8,
+              "second": 41.6
+            },
+            "score_corrected": {
+              "saved": 40.8,
+              "first": 40.8,
+              "second": 41.6
+            },
+            "f_momentum": {
+              "saved": 70.36316472114137,
+              "first": 70.36316472114137,
+              "second": 74.42324755989354
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 327,
+              "first": "2020-11-10",
+              "last": "2022-02-28",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": "2022-04-01"
+            },
+            "first_run_leaves": {
+              "bars": 327,
+              "first": "2020-11-10",
+              "last": "2022-02-28",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 326,
+              "first": "2020-11-10",
+              "last": "2022-02-25",
+              "close_as_traded_handed": false
+            },
+            "the_labs_segment_that_day": {
+              "bars": 1417,
+              "first": "2016-07-13",
+              "last": "2022-02-25"
+            },
+            "the_keys_last_own_day": "2022-02-25"
+          }
+        }
+      ],
+      "only_in_the_first": [],
+      "in_both_with_a_value_that_differs": [],
+      "by_name_only_in_the_second": [
+        "INFO"
+      ],
+      "by_name_only_in_the_first": []
+    },
+    "sp400": {
+      "only_in_the_second": [
+        {
+          "key": "AZPN",
+          "scored_on": "2022-05-31",
+          "entry": "2022-06-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "status": {
+              "saved": "scored",
+              "first": "scored",
+              "second": "no_score"
+            },
+            "score": {
+              "saved": 67.6,
+              "first": 67.6,
+              "second": NaN
+            },
+            "score_corrected": {
+              "saved": 67.6,
+              "first": 67.6,
+              "second": NaN
+            },
+            "f_momentum": {
+              "saved": 67.55023355824126,
+              "first": 67.55023355824126,
+              "second": NaN
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 391,
+              "first": "2020-11-10",
+              "last": "2022-05-31",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 391,
+              "first": "2020-11-10",
+              "last": "2022-05-31",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 10,
+              "first": "2022-05-17",
+              "last": "2022-05-31",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 10,
+              "first": "2022-05-17",
+              "last": "2022-05-31"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2022-06-30",
+          "entry": "2022-07-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 90.2,
+              "first": 90.2,
+              "second": 49.7
+            },
+            "score_corrected": {
+              "saved": 90.2,
+              "first": 90.2,
+              "second": 49.7
+            },
+            "f_momentum": {
+              "saved": 90.22635839271,
+              "first": 90.22635839271,
+              "second": 49.652173913043484
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 412,
+              "first": "2020-11-10",
+              "last": "2022-06-30",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 412,
+              "first": "2020-11-10",
+              "last": "2022-06-30",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 31,
+              "first": "2022-05-17",
+              "last": "2022-06-30",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 31,
+              "first": "2022-05-17",
+              "last": "2022-06-30"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2022-07-29",
+          "entry": "2022-08-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 83.4,
+              "first": 83.4,
+              "second": 64.6
+            },
+            "score_corrected": {
+              "saved": 83.4,
+              "first": 83.4,
+              "second": 64.6
+            },
+            "f_momentum": {
+              "saved": 83.44566712517194,
+              "first": 83.44566712517194,
+              "second": 64.55797101449275
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 432,
+              "first": "2020-11-10",
+              "last": "2022-07-29",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 432,
+              "first": "2020-11-10",
+              "last": "2022-07-29",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 51,
+              "first": "2022-05-17",
+              "last": "2022-07-29",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 51,
+              "first": "2022-05-17",
+              "last": "2022-07-29"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2022-08-31",
+          "entry": "2022-09-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 96.8,
+              "first": 96.8,
+              "second": 69.3
+            },
+            "score_corrected": {
+              "saved": 96.8,
+              "first": 96.8,
+              "second": 69.3
+            },
+            "f_momentum": {
+              "saved": 96.83140283140284,
+              "first": 96.83140283140284,
+              "second": 69.27536231884058
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 455,
+              "first": "2020-11-10",
+              "last": "2022-08-31",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 455,
+              "first": "2020-11-10",
+              "last": "2022-08-31",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 74,
+              "first": "2022-05-17",
+              "last": "2022-08-31",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 74,
+              "first": "2022-05-17",
+              "last": "2022-08-31"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2022-09-30",
+          "entry": "2022-10-03",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 100.0,
+              "first": 100.0,
+              "second": 89.3
+            },
+            "score_corrected": {
+              "saved": 100.0,
+              "first": 100.0,
+              "second": 89.3
+            },
+            "f_momentum": {
+              "saved": 100.0,
+              "first": 100.0,
+              "second": 89.27536231884056
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 476,
+              "first": "2020-11-10",
+              "last": "2022-09-30",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 476,
+              "first": "2020-11-10",
+              "last": "2022-09-30",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 95,
+              "first": "2022-05-17",
+              "last": "2022-09-30",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 95,
+              "first": "2022-05-17",
+              "last": "2022-09-30"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2022-10-31",
+          "entry": "2022-11-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 94.0,
+              "first": 94.0,
+              "second": 90.6
+            },
+            "score_corrected": {
+              "saved": 94.0,
+              "first": 94.0,
+              "second": 90.6
+            },
+            "f_momentum": {
+              "saved": 94.00663730933691,
+              "first": 94.00663730933691,
+              "second": 90.61141304347827
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 497,
+              "first": "2020-11-10",
+              "last": "2022-10-31",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 497,
+              "first": "2020-11-10",
+              "last": "2022-10-31",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 116,
+              "first": "2022-05-17",
+              "last": "2022-10-31",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 116,
+              "first": "2022-05-17",
+              "last": "2022-10-31"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2022-11-30",
+          "entry": "2022-12-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 99.4,
+              "first": 99.4,
+              "second": 90.9
+            },
+            "score_corrected": {
+              "saved": 99.4,
+              "first": 99.4,
+              "second": 90.9
+            },
+            "f_momentum": {
+              "saved": 98.82759888758648,
+              "first": 98.82759888758648,
+              "second": 67.73495871018481
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 518,
+              "first": "2020-11-10",
+              "last": "2022-11-30",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 518,
+              "first": "2020-11-10",
+              "last": "2022-11-30",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 137,
+              "first": "2022-05-17",
+              "last": "2022-11-30",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 137,
+              "first": "2022-05-17",
+              "last": "2022-11-30"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2022-12-30",
+          "entry": "2023-01-03",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 98.1,
+              "first": 98.1,
+              "second": 88.8
+            },
+            "score_corrected": {
+              "saved": 98.1,
+              "first": 98.1,
+              "second": 88.8
+            },
+            "f_momentum": {
+              "saved": 93.88157894736842,
+              "first": 93.88157894736842,
+              "second": 60.01483032365001
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 539,
+              "first": "2020-11-10",
+              "last": "2022-12-30",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 539,
+              "first": "2020-11-10",
+              "last": "2022-12-30",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 158,
+              "first": "2022-05-17",
+              "last": "2022-12-30",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 158,
+              "first": "2022-05-17",
+              "last": "2022-12-30"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2023-01-31",
+          "entry": "2023-02-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 60.2,
+              "first": 60.2,
+              "second": 46.5
+            },
+            "score_corrected": {
+              "saved": 60.2,
+              "first": 60.2,
+              "second": 46.5
+            },
+            "f_momentum": {
+              "saved": 91.48226203020724,
+              "first": 91.48226203020724,
+              "second": 41.2528868360277
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 559,
+              "first": "2020-11-10",
+              "last": "2023-01-31",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 559,
+              "first": "2020-11-10",
+              "last": "2023-01-31",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 178,
+              "first": "2022-05-17",
+              "last": "2023-01-31",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 178,
+              "first": "2022-05-17",
+              "last": "2023-01-31"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2023-02-28",
+          "entry": "2023-03-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 56.4,
+              "first": 56.4,
+              "second": 48.3
+            },
+            "score_corrected": {
+              "saved": 56.4,
+              "first": 56.4,
+              "second": 48.3
+            },
+            "f_momentum": {
+              "saved": 78.3992999461497,
+              "first": 78.3992999461497,
+              "second": 48.594913587185616
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 578,
+              "first": "2020-11-10",
+              "last": "2023-02-28",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 578,
+              "first": "2020-11-10",
+              "last": "2023-02-28",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 197,
+              "first": "2022-05-17",
+              "last": "2023-02-28",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 197,
+              "first": "2022-05-17",
+              "last": "2023-02-28"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2023-03-31",
+          "entry": "2023-04-03",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 57.5,
+              "first": 57.5,
+              "second": 46.2
+            },
+            "score_corrected": {
+              "saved": 57.5,
+              "first": 57.5,
+              "second": 46.2
+            },
+            "f_momentum": {
+              "saved": 83.3536845961292,
+              "first": 83.3536845961292,
+              "second": 42.16624685138541
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 601,
+              "first": "2020-11-10",
+              "last": "2023-03-31",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 601,
+              "first": "2020-11-10",
+              "last": "2023-03-31",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 220,
+              "first": "2022-05-17",
+              "last": "2023-03-31",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 220,
+              "first": "2022-05-17",
+              "last": "2023-03-31"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2023-04-28",
+          "entry": "2023-05-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 60.7,
+              "first": 60.7,
+              "second": 37.7
+            },
+            "score_corrected": {
+              "saved": 60.7,
+              "first": 60.7,
+              "second": 37.7
+            },
+            "f_momentum": {
+              "saved": 91.80560205334226,
+              "first": 91.80560205334226,
+              "second": 7.590645010813782
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 620,
+              "first": "2020-11-10",
+              "last": "2023-04-28",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 620,
+              "first": "2020-11-10",
+              "last": "2023-04-28",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 239,
+              "first": "2022-05-17",
+              "last": "2023-04-28",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 239,
+              "first": "2022-05-17",
+              "last": "2023-04-28"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        }
+      ],
+      "only_in_the_first": [],
+      "in_both_with_a_value_that_differs": [],
+      "by_name_only_in_the_second": [
+        "AZPN"
+      ],
+      "by_name_only_in_the_first": []
+    }
+  },
+  "on_the_corrected_panel": {
+    "sp500": {
+      "only_in_the_second": [
+        {
+          "key": "INFO",
+          "scored_on": "2022-02-28",
+          "entry": "2022-03-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 40.8,
+              "first": 40.8,
+              "second": 41.6
+            },
+            "score_corrected": {
+              "saved": 40.8,
+              "first": 40.8,
+              "second": 41.6
+            },
+            "f_momentum": {
+              "saved": 70.36316472114137,
+              "first": 70.36316472114137,
+              "second": 74.42324755989354
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 327,
+              "first": "2020-11-10",
+              "last": "2022-02-28",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": "2022-04-01"
+            },
+            "first_run_leaves": {
+              "bars": 327,
+              "first": "2020-11-10",
+              "last": "2022-02-28",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 326,
+              "first": "2020-11-10",
+              "last": "2022-02-25",
+              "close_as_traded_handed": false
+            },
+            "the_labs_segment_that_day": {
+              "bars": 1417,
+              "first": "2016-07-13",
+              "last": "2022-02-25"
+            },
+            "the_keys_last_own_day": "2022-02-25"
+          }
+        }
+      ],
+      "only_in_the_first": [],
+      "in_both_with_a_value_that_differs": [],
+      "by_name_only_in_the_second": [
+        "INFO"
+      ],
+      "by_name_only_in_the_first": []
+    },
+    "sp400": {
+      "only_in_the_second": [
+        {
+          "key": "AZPN",
+          "scored_on": "2022-05-31",
+          "entry": "2022-06-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "status": {
+              "saved": "scored",
+              "first": "scored",
+              "second": "no_score"
+            },
+            "score": {
+              "saved": 67.6,
+              "first": 67.6,
+              "second": NaN
+            },
+            "score_corrected": {
+              "saved": 67.6,
+              "first": 67.6,
+              "second": NaN
+            },
+            "f_momentum": {
+              "saved": 67.55023355824126,
+              "first": 67.55023355824126,
+              "second": NaN
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 391,
+              "first": "2020-11-10",
+              "last": "2022-05-31",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 391,
+              "first": "2020-11-10",
+              "last": "2022-05-31",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 10,
+              "first": "2022-05-17",
+              "last": "2022-05-31",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 10,
+              "first": "2022-05-17",
+              "last": "2022-05-31"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2022-06-30",
+          "entry": "2022-07-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 90.2,
+              "first": 90.2,
+              "second": 49.7
+            },
+            "score_corrected": {
+              "saved": 90.2,
+              "first": 90.2,
+              "second": 49.7
+            },
+            "f_momentum": {
+              "saved": 90.22635839271,
+              "first": 90.22635839271,
+              "second": 49.652173913043484
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 412,
+              "first": "2020-11-10",
+              "last": "2022-06-30",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 412,
+              "first": "2020-11-10",
+              "last": "2022-06-30",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 31,
+              "first": "2022-05-17",
+              "last": "2022-06-30",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 31,
+              "first": "2022-05-17",
+              "last": "2022-06-30"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2022-07-29",
+          "entry": "2022-08-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 83.4,
+              "first": 83.4,
+              "second": 64.6
+            },
+            "score_corrected": {
+              "saved": 83.4,
+              "first": 83.4,
+              "second": 64.6
+            },
+            "f_momentum": {
+              "saved": 83.44566712517194,
+              "first": 83.44566712517194,
+              "second": 64.55797101449275
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 432,
+              "first": "2020-11-10",
+              "last": "2022-07-29",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 432,
+              "first": "2020-11-10",
+              "last": "2022-07-29",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 51,
+              "first": "2022-05-17",
+              "last": "2022-07-29",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 51,
+              "first": "2022-05-17",
+              "last": "2022-07-29"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2022-08-31",
+          "entry": "2022-09-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 96.8,
+              "first": 96.8,
+              "second": 69.3
+            },
+            "score_corrected": {
+              "saved": 96.8,
+              "first": 96.8,
+              "second": 69.3
+            },
+            "f_momentum": {
+              "saved": 96.83140283140284,
+              "first": 96.83140283140284,
+              "second": 69.27536231884058
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 455,
+              "first": "2020-11-10",
+              "last": "2022-08-31",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 455,
+              "first": "2020-11-10",
+              "last": "2022-08-31",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 74,
+              "first": "2022-05-17",
+              "last": "2022-08-31",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 74,
+              "first": "2022-05-17",
+              "last": "2022-08-31"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2022-09-30",
+          "entry": "2022-10-03",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 100.0,
+              "first": 100.0,
+              "second": 89.3
+            },
+            "score_corrected": {
+              "saved": 100.0,
+              "first": 100.0,
+              "second": 89.3
+            },
+            "f_momentum": {
+              "saved": 100.0,
+              "first": 100.0,
+              "second": 89.27536231884056
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 476,
+              "first": "2020-11-10",
+              "last": "2022-09-30",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 476,
+              "first": "2020-11-10",
+              "last": "2022-09-30",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 95,
+              "first": "2022-05-17",
+              "last": "2022-09-30",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 95,
+              "first": "2022-05-17",
+              "last": "2022-09-30"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2022-10-31",
+          "entry": "2022-11-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 94.0,
+              "first": 94.0,
+              "second": 90.6
+            },
+            "score_corrected": {
+              "saved": 94.0,
+              "first": 94.0,
+              "second": 90.6
+            },
+            "f_momentum": {
+              "saved": 94.00663730933691,
+              "first": 94.00663730933691,
+              "second": 90.61141304347827
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 497,
+              "first": "2020-11-10",
+              "last": "2022-10-31",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 497,
+              "first": "2020-11-10",
+              "last": "2022-10-31",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 116,
+              "first": "2022-05-17",
+              "last": "2022-10-31",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 116,
+              "first": "2022-05-17",
+              "last": "2022-10-31"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2022-11-30",
+          "entry": "2022-12-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 99.4,
+              "first": 99.4,
+              "second": 90.9
+            },
+            "score_corrected": {
+              "saved": 99.4,
+              "first": 99.4,
+              "second": 90.9
+            },
+            "f_momentum": {
+              "saved": 98.82759888758648,
+              "first": 98.82759888758648,
+              "second": 67.73495871018481
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 518,
+              "first": "2020-11-10",
+              "last": "2022-11-30",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 518,
+              "first": "2020-11-10",
+              "last": "2022-11-30",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 137,
+              "first": "2022-05-17",
+              "last": "2022-11-30",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 137,
+              "first": "2022-05-17",
+              "last": "2022-11-30"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2022-12-30",
+          "entry": "2023-01-03",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 98.1,
+              "first": 98.1,
+              "second": 88.8
+            },
+            "score_corrected": {
+              "saved": 98.1,
+              "first": 98.1,
+              "second": 88.8
+            },
+            "f_momentum": {
+              "saved": 93.88157894736842,
+              "first": 93.88157894736842,
+              "second": 60.01483032365001
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 539,
+              "first": "2020-11-10",
+              "last": "2022-12-30",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 539,
+              "first": "2020-11-10",
+              "last": "2022-12-30",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 158,
+              "first": "2022-05-17",
+              "last": "2022-12-30",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 158,
+              "first": "2022-05-17",
+              "last": "2022-12-30"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2023-01-31",
+          "entry": "2023-02-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 60.2,
+              "first": 60.2,
+              "second": 46.5
+            },
+            "score_corrected": {
+              "saved": 60.2,
+              "first": 60.2,
+              "second": 46.5
+            },
+            "f_momentum": {
+              "saved": 91.48226203020724,
+              "first": 91.48226203020724,
+              "second": 41.2528868360277
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 559,
+              "first": "2020-11-10",
+              "last": "2023-01-31",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 559,
+              "first": "2020-11-10",
+              "last": "2023-01-31",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 178,
+              "first": "2022-05-17",
+              "last": "2023-01-31",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 178,
+              "first": "2022-05-17",
+              "last": "2023-01-31"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2023-02-28",
+          "entry": "2023-03-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 56.4,
+              "first": 56.4,
+              "second": 48.3
+            },
+            "score_corrected": {
+              "saved": 56.4,
+              "first": 56.4,
+              "second": 48.3
+            },
+            "f_momentum": {
+              "saved": 78.3992999461497,
+              "first": 78.3992999461497,
+              "second": 48.594913587185616
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 578,
+              "first": "2020-11-10",
+              "last": "2023-02-28",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 578,
+              "first": "2020-11-10",
+              "last": "2023-02-28",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 197,
+              "first": "2022-05-17",
+              "last": "2023-02-28",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 197,
+              "first": "2022-05-17",
+              "last": "2023-02-28"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2023-03-31",
+          "entry": "2023-04-03",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 57.5,
+              "first": 57.5,
+              "second": 46.2
+            },
+            "score_corrected": {
+              "saved": 57.5,
+              "first": 57.5,
+              "second": 46.2
+            },
+            "f_momentum": {
+              "saved": 83.3536845961292,
+              "first": 83.3536845961292,
+              "second": 42.16624685138541
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 601,
+              "first": "2020-11-10",
+              "last": "2023-03-31",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 601,
+              "first": "2020-11-10",
+              "last": "2023-03-31",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 220,
+              "first": "2022-05-17",
+              "last": "2023-03-31",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 220,
+              "first": "2022-05-17",
+              "last": "2023-03-31"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        },
+        {
+          "key": "AZPN",
+          "scored_on": "2023-04-28",
+          "entry": "2023-05-01",
+          "member": true,
+          "values_that_differ_between_the_runs": {
+            "score": {
+              "saved": 60.7,
+              "first": 60.7,
+              "second": 37.7
+            },
+            "score_corrected": {
+              "saved": 60.7,
+              "first": 60.7,
+              "second": 37.7
+            },
+            "f_momentum": {
+              "saved": 91.80560205334226,
+              "first": 91.80560205334226,
+              "second": 7.590645010813782
+            }
+          },
+          "return_replaced": {
+            "first": false,
+            "second": false
+          },
+          "in_the_other_run": false,
+          "why": {
+            "phase_0s_bars_up_to_the_day": {
+              "bars": 620,
+              "first": "2020-11-10",
+              "last": "2023-04-28",
+              "close_as_traded_handed": true
+            },
+            "the_ruling": {
+              "not_before": null,
+              "not_after": null
+            },
+            "first_run_leaves": {
+              "bars": 620,
+              "first": "2020-11-10",
+              "last": "2023-04-28",
+              "close_as_traded_handed": true
+            },
+            "second_run_leaves": {
+              "bars": 239,
+              "first": "2022-05-17",
+              "last": "2023-04-28",
+              "close_as_traded_handed": true
+            },
+            "the_labs_segment_that_day": {
+              "bars": 239,
+              "first": "2022-05-17",
+              "last": "2023-04-28"
+            },
+            "the_keys_last_own_day": "2025-03-11"
+          }
+        }
+      ],
+      "only_in_the_first": [],
+      "in_both_with_a_value_that_differs": [],
+      "by_name_only_in_the_second": [
+        "AZPN"
+      ],
+      "by_name_only_in_the_first": []
+    }
+  },
+  "the_row": [
+    {
+      "key": "INFO",
+      "scored_on": "2022-02-28",
+      "entry": "2022-03-01",
+      "member": true,
+      "values_that_differ_between_the_runs": {
+        "score": {
+          "saved": 40.8,
+          "first": 40.8,
+          "second": 41.6
+        },
+        "score_corrected": {
+          "saved": 40.8,
+          "first": 40.8,
+          "second": 41.6
+        },
+        "f_momentum": {
+          "saved": 70.36316472114137,
+          "first": 70.36316472114137,
+          "second": 74.42324755989354
+        }
+      },
+      "return_replaced": {
+        "first": false,
+        "second": false
+      },
+      "in_the_other_run": false,
+      "why": {
+        "phase_0s_bars_up_to_the_day": {
+          "bars": 327,
+          "first": "2020-11-10",
+          "last": "2022-02-28",
+          "close_as_traded_handed": true
+        },
+        "the_ruling": {
+          "not_before": null,
+          "not_after": "2022-04-01"
+        },
+        "first_run_leaves": {
+          "bars": 327,
+          "first": "2020-11-10",
+          "last": "2022-02-28",
+          "close_as_traded_handed": true
+        },
+        "second_run_leaves": {
+          "bars": 326,
+          "first": "2020-11-10",
+          "last": "2022-02-25",
+          "close_as_traded_handed": false
+        },
+        "the_labs_segment_that_day": {
+          "bars": 1417,
+          "first": "2016-07-13",
+          "last": "2022-02-25"
+        },
+        "the_keys_last_own_day": "2022-02-25"
+      }
+    }
+  ],
+  "it_is_aspens_may_2022_hold": false
+}

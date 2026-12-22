@@ -1,0 +1,128 @@
+{
+  "run": {
+    "repo_commit": "88af16595ffdaa47fd9b933beae2186893fe9786",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "a dry run: no call made, no key read; the call count for the first closes of the spin-offs left as is",
+  "rows_left_as_is_that_are_spin_offs": 23,
+  "events": 22,
+  "with_cited_terms": {
+    "rows": 10,
+    "events": 9,
+    "symbols": [
+      "APY 2018-05-09",
+      "BHF 2017-08-07",
+      "DOW 2019-04-02",
+      "FTV 2016-07-05",
+      "LW 2016-11-10",
+      "PKY 2016-10-07",
+      "QCP 2016-11-01",
+      "VNT 2020-10-09",
+      "VSM 2016-10-03"
+    ]
+  },
+  "calls_a_pull_would_make_now": 9,
+  "would_ask": [
+    "APY 2018-05-09",
+    "BHF 2017-08-07",
+    "DOW 2019-04-02",
+    "FTV 2016-07-05",
+    "LW 2016-11-10",
+    "PKY 2016-10-07",
+    "QCP 2016-11-01",
+    "VNT 2020-10-09",
+    "VSM 2016-10-03"
+  ],
+  "no_cited_symbol_in_the_saved_filings": {
+    "rows": 13,
+    "events": 13,
+    "each": [
+      {
+        "key": "XRX",
+        "day": "2017-01-03",
+        "listed_factor": "1.5182",
+        "what": "spin-off (Conduent)"
+      },
+      {
+        "key": "HPE",
+        "day": "2017-04-03",
+        "listed_factor": "1.3346",
+        "what": "spin-off (the enterprise services business)"
+      },
+      {
+        "key": "HPE",
+        "day": "2017-09-01",
+        "listed_factor": "1.2891",
+        "what": "spin-off (the software business)"
+      },
+      {
+        "key": "HSIC",
+        "day": "2019-02-08",
+        "listed_factor": "1.275",
+        "what": "spin-off (Covetrus)"
+      },
+      {
+        "key": "DELL",
+        "day": "2021-11-02",
+        "listed_factor": "1.9729",
+        "what": "spin-off (VMware)"
+      },
+      {
+        "key": "AIV",
+        "day": "2020-12-15",
+        "listed_factor": "9.2949",
+        "what": "spin-off (Apartment Income REIT)"
+      },
+      {
+        "key": "VNO",
+        "day": "2017-07-18",
+        "listed_factor": "1.2371",
+        "what": "spin-off (JBG SMITH)"
+      },
+      {
+        "key": "DXC",
+        "day": "2018-06-01",
+        "listed_factor": "1.156",
+        "what": "spin-off (Perspecta)"
+      },
+      {
+        "key": "HON",
+        "day": "2018-10-01",
+        "listed_factor": "1.011",
+        "what": "spin-off (Garrett Motion)"
+      },
+      {
+        "key": "HON",
+        "day": "2018-10-29",
+        "listed_factor": "1.032",
+        "what": "spin-off (Resideo)"
+      },
+      {
+        "key": "FMC",
+        "day": "2019-03-04",
+        "listed_factor": "1.153",
+        "what": "spin-off (Livent)"
+      },
+      {
+        "key": "VFC",
+        "day": "2019-05-23",
+        "listed_factor": "1.062",
+        "what": "spin-off (Kontoor Brands)"
+      },
+      {
+        "key": "TT",
+        "day": "2020-03-02",
+        "listed_factor": "1.1374",
+        "what": "spin-off (the Industrial segment)"
+      }
+    ]
+  },
+  "calls_in_all_if_each_of_those_events_hands_out_one_company": 22
+}

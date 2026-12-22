@@ -1,0 +1,270 @@
+{
+  "run": {
+    "repo_commit": "36902dc64bbed34c7f6bbda438f4b751b71a028f",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the builds",
+  "what_this_is": "two builds of two tables compared for equality; no return, score or IC",
+  "membership": {
+    "sp500": {
+      "rows_before": 66547,
+      "rows_now": 66547,
+      "left": {},
+      "came": {},
+      "every_month_has_as_many_members_as_it_had": true
+    },
+    "sp400": {
+      "rows_before": 52800,
+      "rows_now": 52800,
+      "left": {
+        "COR": {
+          "rows": 52,
+          "first": "2017-09",
+          "last": "2021-12",
+          "discovery": 50,
+          "validation": 2,
+          "lockbox": 0
+        },
+        "DOC": {
+          "rows": 46,
+          "first": "2020-06",
+          "last": "2024-03",
+          "discovery": 17,
+          "validation": 29,
+          "lockbox": 0
+        }
+      },
+      "came": {
+        "COR@2021-12-28": {
+          "rows": 52,
+          "first": "2017-09",
+          "last": "2021-12",
+          "discovery": 50,
+          "validation": 2,
+          "lockbox": 0
+        },
+        "DOC@2024-03-01": {
+          "rows": 46,
+          "first": "2020-06",
+          "last": "2024-03",
+          "discovery": 17,
+          "validation": 29,
+          "lockbox": 0
+        }
+      },
+      "every_month_has_as_many_members_as_it_had": true
+    }
+  },
+  "universe": {
+    "sp500": {
+      "rows_before": 66547,
+      "rows_now": 66547,
+      "left": {},
+      "came": {},
+      "company_numbers_of_the_rows_that_left": {},
+      "company_numbers_of_the_rows_that_came": {},
+      "rows_in_both": 66547,
+      "rows_in_both_that_differ_in_any_column": 1,
+      "differing_rows_by_column": {
+        "adv_dollar": 1,
+        "adv_days": 1
+      },
+      "keys_with_a_differing_row": 1,
+      "differing_rows_by_key": {
+        "SW": {
+          "rows": 1,
+          "first": "2024-08",
+          "last": "2024-08",
+          "columns": [
+            "adv_days",
+            "adv_dollar"
+          ],
+          "number_before": [
+            "0002005951"
+          ],
+          "number_now": [
+            "0002005951"
+          ]
+        }
+      },
+      "rows_with_no_company_number": {
+        "before": 77,
+        "now": 77
+      }
+    },
+    "sp400": {
+      "rows_before": 52800,
+      "rows_now": 52800,
+      "left": {
+        "COR": {
+          "rows": 52,
+          "first": "2017-09",
+          "last": "2021-12",
+          "discovery": 50,
+          "validation": 2,
+          "lockbox": 0
+        },
+        "DOC": {
+          "rows": 46,
+          "first": "2020-06",
+          "last": "2024-03",
+          "discovery": 17,
+          "validation": 29,
+          "lockbox": 0
+        }
+      },
+      "came": {
+        "COR@2021-12-28": {
+          "rows": 52,
+          "first": "2017-09",
+          "last": "2021-12",
+          "discovery": 50,
+          "validation": 2,
+          "lockbox": 0
+        },
+        "DOC@2024-03-01": {
+          "rows": 46,
+          "first": "2020-06",
+          "last": "2024-03",
+          "discovery": 17,
+          "validation": 29,
+          "lockbox": 0
+        }
+      },
+      "company_numbers_of_the_rows_that_left": {
+        "0001140859": {
+          "rows": 52,
+          "first": "2017-09",
+          "last": "2021-12",
+          "discovery": 50,
+          "validation": 2,
+          "lockbox": 0
+        },
+        "0000765880": {
+          "rows": 46,
+          "first": "2020-06",
+          "last": "2024-03",
+          "discovery": 17,
+          "validation": 29,
+          "lockbox": 0
+        }
+      },
+      "company_numbers_of_the_rows_that_came": {
+        "0001490892": {
+          "rows": 52,
+          "first": "2017-09",
+          "last": "2021-12",
+          "discovery": 50,
+          "validation": 2,
+          "lockbox": 0
+        },
+        "0001574540": {
+          "rows": 46,
+          "first": "2020-06",
+          "last": "2024-03",
+          "discovery": 17,
+          "validation": 29,
+          "lockbox": 0
+        }
+      },
+      "rows_in_both": 52702,
+      "rows_in_both_that_differ_in_any_column": 256,
+      "differing_rows_by_column": {
+        "cik": 255,
+        "sector": 255,
+        "sic": 255,
+        "industry": 255,
+        "adv_dollar": 1,
+        "adv_days": 1,
+        "market_cap": 252,
+        "market_cap_unchecked": 252,
+        "shares": 252,
+        "share_count_source": 252,
+        "share_count_how": 252,
+        "share_count_on": 252,
+        "share_count_age_days": 252,
+        "no_market_cap_why": 252
+      },
+      "keys_with_a_differing_row": 3,
+      "differing_rows_by_key": {
+        "BKH": {
+          "rows": 132,
+          "first": "2016-01",
+          "last": "2026-12",
+          "columns": [
+            "cik",
+            "industry",
+            "market_cap",
+            "market_cap_unchecked",
+            "no_market_cap_why",
+            "sector",
+            "share_count_age_days",
+            "share_count_how",
+            "share_count_on",
+            "share_count_source",
+            "shares",
+            "sic"
+          ],
+          "number_before": [
+            "nan"
+          ],
+          "number_now": [
+            "0001130464"
+          ]
+        },
+        "CR": {
+          "rows": 1,
+          "first": "2023-05",
+          "last": "2023-05",
+          "columns": [
+            "adv_days",
+            "adv_dollar"
+          ],
+          "number_before": [
+            "0001944013"
+          ],
+          "number_now": [
+            "0001944013"
+          ]
+        },
+        "NWE": {
+          "rows": 123,
+          "first": "2016-10",
+          "last": "2026-12",
+          "columns": [
+            "cik",
+            "industry",
+            "market_cap",
+            "market_cap_unchecked",
+            "no_market_cap_why",
+            "sector",
+            "share_count_age_days",
+            "share_count_how",
+            "share_count_on",
+            "share_count_source",
+            "shares",
+            "sic"
+          ],
+          "number_before": [
+            "nan"
+          ],
+          "number_now": [
+            "0000073088",
+            "0001993004"
+          ]
+        }
+      },
+      "rows_with_no_company_number": {
+        "before": 255,
+        "now": 0
+      }
+    }
+  },
+  "as_expected": false
+}

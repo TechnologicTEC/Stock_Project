@@ -1,0 +1,6868 @@
+{
+  "run": {
+    "repo_commit": "0d16cdc6601a604f69910d0e4e8983995f9139b5",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "a hint for sorting; it rules nothing. Keyed by symbol with no as-of: a reused symbol answers for every company that had it",
+  "asked": {
+    "start": "2016-01-01",
+    "end": "2026-11-30",
+    "types": [
+      "forward_split",
+      "reverse_split",
+      "unit_split",
+      "stock_dividend",
+      "spin_off",
+      "cash_merger",
+      "stock_merger",
+      "stock_and_cash_merger",
+      "name_change",
+      "redemption",
+      "worthless_removal",
+      "rights_distribution"
+    ],
+    "symbols": 1422,
+    "calls_made_this_run": 15,
+    "calls_when_pulled": 15,
+    "asked_utc": "2026-12-07T03:44:51.484719+00:00"
+  },
+  "rows_by_type": {
+    "cash_mergers": 181,
+    "name_changes": 171,
+    "stock_mergers": 163,
+    "forward_splits": 141,
+    "reverse_splits": 60,
+    "spin_offs": 60,
+    "stock_and_cash_mergers": 59,
+    "stock_dividends": 14,
+    "unit_splits": 2
+  },
+  "events": {
+    "all": 197,
+    "what_alpaca_has_within_5_days": {
+      "forward_splits": 137,
+      "reverse_splits": 42,
+      "nothing": 8,
+      "name_changes": 4,
+      "name_changes + reverse_splits": 2,
+      "forward_splits + spin_offs": 1,
+      "reverse_splits + spin_offs": 1,
+      "reverse_splits + stock_mergers": 1,
+      "forward_splits + name_changes": 1
+    },
+    "that_go_to_the_filings": 86,
+    "of_those_what_alpaca_has": {
+      "reverse_splits": 42,
+      "forward_splits": 28,
+      "nothing": 6,
+      "name_changes": 4,
+      "name_changes + reverse_splits": 2,
+      "forward_splits + spin_offs": 1,
+      "reverse_splits + spin_offs": 1,
+      "reverse_splits + stock_mergers": 1,
+      "forward_splits + name_changes": 1
+    },
+    "by_verdict": {
+      "does not follow": {
+        "forward_splits": 10,
+        "reverse_splits": 9,
+        "name_changes + reverse_splits": 1,
+        "nothing": 1
+      },
+      "follows": {
+        "forward_splits": 109,
+        "reverse_splits": 16,
+        "nothing": 4,
+        "name_changes": 2,
+        "reverse_splits + spin_offs": 1,
+        "reverse_splits + stock_mergers": 1
+      },
+      "neither": {
+        "reverse_splits": 7,
+        "forward_splits + spin_offs": 1,
+        "forward_splits": 1,
+        "nothing": 1,
+        "name_changes": 1
+      },
+      "no counts": {
+        "forward_splits": 6,
+        "reverse_splits": 2,
+        "name_changes": 1,
+        "nothing": 1
+      },
+      "the sources disagree": {
+        "reverse_splits": 3
+      },
+      "too close: the factor is between 0.8 and 1.25": {
+        "forward_splits": 11,
+        "reverse_splits": 5,
+        "nothing": 1,
+        "name_changes + reverse_splits": 1,
+        "forward_splits + name_changes": 1
+      }
+    }
+  },
+  "the_opposite_fault_within_10_percent": {
+    "jumps": 111,
+    "what_alpaca_has_between_the_counts": {
+      "nothing": 91,
+      "stock_mergers": 14,
+      "reverse_splits": 2,
+      "stock_and_cash_mergers": 2,
+      "cash_mergers + stock_mergers": 2
+    },
+    "of_a_member_then": {
+      "nothing": 43,
+      "stock_mergers": 6,
+      "stock_and_cash_mergers": 2,
+      "cash_mergers + stock_mergers": 2
+    }
+  },
+  "events_each": [
+    {
+      "key": "AA",
+      "day": "2016-10-06",
+      "factor": 0.3333333333333333,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2016-10-06",
+          "process_date": "2016-10-06",
+          "symbol": "AA",
+          "old_rate": 3,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "AAON",
+      "day": "2023-08-17",
+      "factor": 1.5,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2023-08-17",
+          "process_date": "2023-08-17",
+          "symbol": "AAON",
+          "old_rate": 2,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "AAPL",
+      "day": "2020-08-31",
+      "factor": 3.9999205466391228,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2020-08-31",
+          "process_date": "2020-08-31",
+          "symbol": "AAPL",
+          "old_rate": 1,
+          "new_rate": 4
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "ACGL",
+      "day": "2018-06-21",
+      "factor": 2.9996451251400824,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2018-06-21",
+          "process_date": "2018-06-21",
+          "symbol": "ACGL",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "AFL",
+      "day": "2018-03-19",
+      "factor": 1.999779638607316,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2018-03-19",
+          "process_date": "2018-03-19",
+          "symbol": "AFL",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "AIV",
+      "day": "2019-02-21",
+      "factor": 0.9696806931024049,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2019-02-21",
+          "process_date": "2019-02-21",
+          "symbol": "AIV",
+          "old_rate": 1.03119,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "AIV",
+      "day": "2020-12-01",
+      "factor": 0.8076283401707507,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2020-12-01",
+          "process_date": "2020-12-01",
+          "symbol": "AIV",
+          "old_rate": 1.23821,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "AIV",
+      "day": "2020-12-15",
+      "factor": 9.294930875576037,
+      "verdict": "neither",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2020-12-15",
+          "process_date": "2020-12-15",
+          "symbol": "AIV",
+          "old_rate": 1000,
+          "new_rate": 9295
+        },
+        {
+          "type": "spin_offs",
+          "ex_date": "2020-12-15",
+          "process_date": "2020-12-15",
+          "source_symbol": "AIV",
+          "new_symbol": "AIRC.WI",
+          "new_rate": 1,
+          "source_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits",
+        "spin_offs"
+      ]
+    },
+    {
+      "key": "AMCR",
+      "day": "2026-01-15",
+      "factor": 0.2,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2026-01-15",
+          "process_date": "2026-01-15",
+          "symbol": "AMCR",
+          "old_rate": 5,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "AMZN",
+      "day": "2022-06-06",
+      "factor": 20.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2022-06-06",
+          "process_date": "2022-06-06",
+          "symbol": "AMZN",
+          "old_rate": 1,
+          "new_rate": 20
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "ANET",
+      "day": "2021-11-18",
+      "factor": 4.000377513255416,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2021-11-18",
+          "process_date": "2021-11-18",
+          "symbol": "ANET",
+          "old_rate": 1,
+          "new_rate": 4
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "ANET",
+      "day": "2024-12-04",
+      "factor": 3.999806987068133,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-12-04",
+          "process_date": "2024-12-04",
+          "symbol": "ANET",
+          "old_rate": 1,
+          "new_rate": 4
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "AOS",
+      "day": "2016-10-06",
+      "factor": 1.9998034204835857,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2016-10-06",
+          "process_date": "2016-10-06",
+          "symbol": "AOS",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "APD",
+      "day": "2016-10-03",
+      "factor": 1.0810170221934927,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2016-10-03",
+          "process_date": "2016-10-03",
+          "symbol": "APD",
+          "old_rate": 1000,
+          "new_rate": 1081
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "APG",
+      "day": "2025-07-01",
+      "factor": 1.5,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2025-07-01",
+          "process_date": "2025-07-01",
+          "symbol": "APG",
+          "old_rate": 2,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "APH",
+      "day": "2021-03-05",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2021-03-05",
+          "process_date": "2021-03-05",
+          "symbol": "APH",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "APH",
+      "day": "2024-06-12",
+      "factor": 2.0002868205937183,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-06-12",
+          "process_date": "2024-06-12",
+          "symbol": "APH",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "APH",
+      "day": "2026-09-03",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2026-09-03",
+          "process_date": "2026-09-03",
+          "symbol": "APH",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "APTV",
+      "day": "2017-12-05",
+      "factor": 0.33333333333333337,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2017-12-05",
+          "process_date": "2017-12-05",
+          "symbol": "DLPH",
+          "old_rate": 1,
+          "new_rate": 0.33333
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "ARNC",
+      "day": "2020-04-01",
+      "factor": 0.25,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "name_changes",
+          "process_date": "2020-04-01",
+          "new_symbol": "ARNC",
+          "old_symbol": "ARNC.WI"
+        },
+        {
+          "type": "reverse_splits",
+          "ex_date": "2020-04-01",
+          "process_date": "2020-04-01",
+          "symbol": "ARNC",
+          "old_rate": 1,
+          "new_rate": 0.25
+        },
+        {
+          "type": "name_changes",
+          "process_date": "2020-04-02",
+          "new_symbol": "ARNC",
+          "old_symbol": "ARNC.WI"
+        }
+      ],
+      "alpaca_types": [
+        "name_changes",
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "ASNA",
+      "day": "2019-12-19",
+      "factor": 0.049999999999999996,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2019-12-19",
+          "process_date": "2019-12-19",
+          "symbol": "ASNA",
+          "old_rate": 20,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "AVGO",
+      "day": "2024-07-15",
+      "factor": 9.999823602046217,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-07-15",
+          "process_date": "2024-07-15",
+          "symbol": "AVGO",
+          "old_rate": 1,
+          "new_rate": 10
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "BALL",
+      "day": "2017-05-17",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [],
+      "alpaca_types": []
+    },
+    {
+      "key": "BF-B",
+      "day": "2016-08-19",
+      "factor": 1.9998040368410739,
+      "verdict": "no counts",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2016-08-19",
+          "process_date": "2016-08-19",
+          "symbol": "BF.B",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "BF-B",
+      "day": "2018-03-01",
+      "factor": 1.2499547511312217,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2018-03-01",
+          "process_date": "2018-03-01",
+          "symbol": "BF.B",
+          "old_rate": 4,
+          "new_rate": 5
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "BKNG",
+      "day": "2026-04-06",
+      "factor": 25.00035763247303,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2026-04-06",
+          "process_date": "2026-04-06",
+          "symbol": "BKNG",
+          "old_rate": 1,
+          "new_rate": 25
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "BRO",
+      "day": "2018-03-29",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2018-03-29",
+          "process_date": "2018-03-29",
+          "symbol": "BRO",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CAG",
+      "day": "2016-11-10",
+      "factor": 1.2850267379679146,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2016-11-10",
+          "process_date": "2016-11-10",
+          "symbol": "CAG",
+          "old_rate": 1000,
+          "new_rate": 1285
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CELH",
+      "day": "2023-11-15",
+      "factor": 3.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2023-11-15",
+          "process_date": "2023-11-15",
+          "symbol": "CELH",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CGNX",
+      "day": "2017-12-04",
+      "factor": 1.999860956618465,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2017-12-04",
+          "process_date": "2017-12-04",
+          "symbol": "CGNX",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CHD",
+      "day": "2016-09-02",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2016-09-02",
+          "process_date": "2016-09-02",
+          "symbol": "CHD",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CHDN",
+      "day": "2019-01-28",
+      "factor": 3.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2019-01-28",
+          "process_date": "2019-01-28",
+          "symbol": "CHDN",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CHDN",
+      "day": "2023-05-22",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2023-05-22",
+          "process_date": "2023-05-22",
+          "symbol": "CHDN",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CHK",
+      "day": "2020-04-15",
+      "factor": 0.005,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2020-04-15",
+          "process_date": "2020-04-15",
+          "symbol": "CHK",
+          "old_rate": 200,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "CIVI",
+      "day": "2017-05-01",
+      "factor": 0.00896140350877193,
+      "verdict": "neither",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2017-05-01",
+          "process_date": "2017-05-01",
+          "symbol": "CIVI",
+          "old_rate": 111588,
+          "new_rate": 1000
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "CMCSA",
+      "day": "2017-02-21",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2017-02-21",
+          "process_date": "2017-02-21",
+          "symbol": "CMCSA",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CMD",
+      "day": "2016-07-25",
+      "factor": 2.9995531724754243,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2016-07-25",
+          "process_date": "2016-07-25",
+          "symbol": "CMD",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CMG",
+      "day": "2024-06-26",
+      "factor": 50.00060919890345,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-06-26",
+          "process_date": "2024-06-26",
+          "symbol": "CMG",
+          "old_rate": 1,
+          "new_rate": 50
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CNC",
+      "day": "2019-02-07",
+      "factor": 1.9998468371879305,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2019-02-07",
+          "process_date": "2019-02-07",
+          "symbol": "CNC",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CNX",
+      "day": "2017-11-29",
+      "factor": 0.125,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2017-11-29",
+          "process_date": "2017-11-29",
+          "symbol": "CNX",
+          "old_rate": 1,
+          "new_rate": 0.125
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "COKE",
+      "day": "2025-05-27",
+      "factor": 10.000171688556959,
+      "verdict": "no counts",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2025-05-27",
+          "process_date": "2025-05-27",
+          "symbol": "COKE",
+          "old_rate": 1,
+          "new_rate": 10
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "COO",
+      "day": "2024-02-20",
+      "factor": 4.0001073883161515,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-02-20",
+          "process_date": "2024-02-20",
+          "symbol": "COO",
+          "old_rate": 1,
+          "new_rate": 4
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CPE",
+      "day": "2020-08-10",
+      "factor": 0.1,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2020-08-10",
+          "process_date": "2020-08-10",
+          "symbol": "CPE",
+          "old_rate": 10,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "CPRT",
+      "day": "2017-04-11",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2017-04-11",
+          "process_date": "2017-04-11",
+          "symbol": "CPRT",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CPRT",
+      "day": "2022-11-04",
+      "factor": 2.0000027996710017,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2022-11-04",
+          "process_date": "2022-11-04",
+          "symbol": "CPRT",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CPRT",
+      "day": "2023-08-22",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2023-08-22",
+          "process_date": "2023-08-22",
+          "symbol": "CPRT",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CRC",
+      "day": "2016-06-01",
+      "factor": 0.1,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2016-06-01",
+          "process_date": "2016-06-01",
+          "symbol": "CRC",
+          "old_rate": 10,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "CRWD",
+      "day": "2026-07-02",
+      "factor": 3.9999461584019813,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2026-07-02",
+          "process_date": "2026-07-02",
+          "symbol": "CRWD",
+          "old_rate": 1,
+          "new_rate": 4
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CSGP",
+      "day": "2021-06-28",
+      "factor": 9.999778024417315,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2021-06-28",
+          "process_date": "2021-06-28",
+          "symbol": "CSGP",
+          "old_rate": 1,
+          "new_rate": 10
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CSX",
+      "day": "2021-06-29",
+      "factor": 3.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2021-06-29",
+          "process_date": "2021-06-29",
+          "symbol": "CSX",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CTAS",
+      "day": "2024-09-12",
+      "factor": 3.9999512099921937,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-09-12",
+          "process_date": "2024-09-12",
+          "symbol": "CTAS",
+          "old_rate": 1,
+          "new_rate": 4
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CUZ",
+      "day": "2016-10-07",
+      "factor": 1.4170212765957448,
+      "verdict": "neither",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2016-10-07",
+          "process_date": "2025-12-17",
+          "symbol": "CUZ",
+          "old_rate": 1000,
+          "new_rate": 1417
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CUZ",
+      "day": "2019-06-17",
+      "factor": 0.25,
+      "verdict": "neither",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2019-06-17",
+          "process_date": "2019-06-17",
+          "symbol": "CUZ",
+          "old_rate": 4,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "CVNA",
+      "day": "2026-05-08",
+      "factor": 5.0,
+      "verdict": "no counts",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2026-05-08",
+          "process_date": "2026-05-08",
+          "symbol": "CVNA",
+          "old_rate": 1,
+          "new_rate": 5
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "CYH",
+      "day": "2016-05-02",
+      "factor": 0.25,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2016-05-02",
+          "process_date": "2016-05-02",
+          "symbol": "CYH",
+          "old_rate": 1,
+          "new_rate": 0.25
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "DD",
+      "day": "2019-04-02",
+      "factor": 1.4870014055187868,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [],
+      "alpaca_types": []
+    },
+    {
+      "key": "DD",
+      "day": "2019-06-03",
+      "factor": 0.47249458148415735,
+      "verdict": "neither",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2019-06-03",
+          "process_date": "2019-06-03",
+          "symbol": "DD",
+          "old_rate": 10000,
+          "new_rate": 4725
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "DD",
+      "day": "2026-06-24",
+      "factor": 0.33333333333333337,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2026-06-24",
+          "process_date": "2026-06-24",
+          "symbol": "DD",
+          "old_rate": 3,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "DECK",
+      "day": "2024-09-17",
+      "factor": 6.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-09-17",
+          "process_date": "2024-09-17",
+          "symbol": "DECK",
+          "old_rate": 1,
+          "new_rate": 6
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "DELL",
+      "day": "2021-11-02",
+      "factor": 1.9729299363057324,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2021-11-02",
+          "process_date": "2021-11-02",
+          "symbol": "DELL",
+          "old_rate": 1000,
+          "new_rate": 1973
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "DHR",
+      "day": "2016-07-05",
+      "factor": 1.3190544599712681,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2016-07-05",
+          "process_date": "2016-07-05",
+          "symbol": "DHR",
+          "old_rate": 1000,
+          "new_rate": 1319
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "DOC",
+      "day": "2016-11-01",
+      "factor": 1.0981022836925056,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [],
+      "alpaca_types": []
+    },
+    {
+      "key": "DOV",
+      "day": "2018-05-09",
+      "factor": 1.2379820390913894,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2018-05-09",
+          "process_date": "2018-05-09",
+          "symbol": "DOV",
+          "old_rate": 1000,
+          "new_rate": 1238
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "DST",
+      "day": "2017-06-09",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2017-06-09",
+          "process_date": "2017-06-09",
+          "symbol": "DST",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "DWDP",
+      "day": "2019-04-02",
+      "factor": 1.4870206758356863,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2019-04-02",
+          "process_date": "2019-04-02",
+          "symbol": "DWDP",
+          "old_rate": 1000,
+          "new_rate": 1487
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "DWDP",
+      "day": "2026-06-24",
+      "factor": 0.33333333333333337,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [],
+      "alpaca_types": []
+    },
+    {
+      "key": "DXC",
+      "day": "2018-06-01",
+      "factor": 1.1559509202453988,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2018-06-01",
+          "process_date": "2018-06-01",
+          "symbol": "DXC",
+          "old_rate": 1000,
+          "new_rate": 1156
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "DXCM",
+      "day": "2022-06-13",
+      "factor": 4.000130770236694,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2022-06-13",
+          "process_date": "2022-06-13",
+          "symbol": "DXCM",
+          "old_rate": 1,
+          "new_rate": 4
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "EBS",
+      "day": "2016-08-01",
+      "factor": 0.5,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2016-08-01",
+          "process_date": "2016-08-01",
+          "symbol": "EBS",
+          "old_rate": 1,
+          "new_rate": 0.5
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "ELS",
+      "day": "2019-10-16",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2019-10-16",
+          "process_date": "2019-10-16",
+          "symbol": "ELS",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "ENOV",
+      "day": "2022-04-05",
+      "factor": 0.3333333333333333,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "name_changes",
+          "process_date": "2022-04-05",
+          "new_symbol": "ENOV",
+          "old_symbol": "ENOV.WI"
+        }
+      ],
+      "alpaca_types": [
+        "name_changes"
+      ]
+    },
+    {
+      "key": "EQT",
+      "day": "2018-11-13",
+      "factor": 0.8,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2018-11-13",
+          "process_date": "2018-11-13",
+          "symbol": "EQT",
+          "old_rate": 1,
+          "new_rate": 0.8
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "ETR",
+      "day": "2024-12-13",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-12-13",
+          "process_date": "2024-12-13",
+          "symbol": "ETR",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "EW",
+      "day": "2020-06-01",
+      "factor": 2.9998629010145326,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2020-06-01",
+          "process_date": "2020-06-01",
+          "symbol": "EW",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "EXE",
+      "day": "2020-04-15",
+      "factor": 0.005,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [],
+      "alpaca_types": []
+    },
+    {
+      "key": "EXLS",
+      "day": "2023-08-02",
+      "factor": 4.999645515774548,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2023-08-02",
+          "process_date": "2023-08-02",
+          "symbol": "EXLS",
+          "old_rate": 1,
+          "new_rate": 5
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "EXPO",
+      "day": "2018-06-08",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2018-06-08",
+          "process_date": "2018-06-08",
+          "symbol": "EXPO",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "FAST",
+      "day": "2019-05-23",
+      "factor": 2.00030959752322,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2019-05-23",
+          "process_date": "2019-05-23",
+          "symbol": "FAST",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "FAST",
+      "day": "2025-05-22",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2025-05-22",
+          "process_date": "2025-05-22",
+          "symbol": "FAST",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "FFIN",
+      "day": "2019-06-04",
+      "factor": 2.0,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2019-06-04",
+          "process_date": "2019-06-04",
+          "symbol": "FFIN",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "FISV",
+      "day": "2018-03-20",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2018-03-20",
+          "process_date": "2018-03-20",
+          "symbol": "FISV",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "FLG",
+      "day": "2024-07-12",
+      "factor": 0.33333333333333337,
+      "verdict": "neither",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [],
+      "alpaca_types": []
+    },
+    {
+      "key": "FMC",
+      "day": "2019-03-04",
+      "factor": 1.1529831718510963,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2019-03-04",
+          "process_date": "2019-03-04",
+          "symbol": "FMC",
+          "old_rate": 1000,
+          "new_rate": 1153
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "FNF",
+      "day": "2017-10-02",
+      "factor": 0.3066328850776327,
+      "verdict": "no counts",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2017-10-02",
+          "process_date": "2017-10-02",
+          "symbol": "FNF",
+          "old_rate": 1,
+          "new_rate": 0.30663
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "FTNT",
+      "day": "2022-06-23",
+      "factor": 4.999820434548393,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2022-06-23",
+          "process_date": "2022-06-23",
+          "symbol": "FTNT",
+          "old_rate": 1,
+          "new_rate": 5
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "FTR",
+      "day": "2017-07-10",
+      "factor": 0.06666666666666667,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2017-07-10",
+          "process_date": "2017-07-10",
+          "symbol": "FTR",
+          "old_rate": 15,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "FTV",
+      "day": "2020-10-09",
+      "factor": 1.194981862152358,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2020-10-09",
+          "process_date": "2025-06-27",
+          "symbol": "FTV",
+          "old_rate": 1000,
+          "new_rate": 1195
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "GE",
+      "day": "2021-08-02",
+      "factor": 0.125,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2021-08-02",
+          "process_date": "2021-08-02",
+          "symbol": "GE",
+          "old_rate": 8,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "GEO",
+      "day": "2017-04-25",
+      "factor": 1.5001528584530723,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2017-04-25",
+          "process_date": "2017-04-25",
+          "symbol": "GEO",
+          "old_rate": 2,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "GGG",
+      "day": "2017-12-28",
+      "factor": 3.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2017-12-28",
+          "process_date": "2017-12-28",
+          "symbol": "GGG",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "GME",
+      "day": "2022-07-22",
+      "factor": 4.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2022-07-22",
+          "process_date": "2022-07-22",
+          "symbol": "GME",
+          "old_rate": 1,
+          "new_rate": 4
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "GOOGL",
+      "day": "2022-07-18",
+      "factor": 19.999552692789408,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2022-07-18",
+          "process_date": "2022-07-18",
+          "symbol": "GOOGL",
+          "old_rate": 1,
+          "new_rate": 20
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "HLT",
+      "day": "2017-01-04",
+      "factor": 0.4873032904148784,
+      "verdict": "neither",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2017-01-04",
+          "process_date": "2017-01-04",
+          "symbol": "HLT",
+          "old_rate": 2052,
+          "new_rate": 1000
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "HOMB",
+      "day": "2016-06-09",
+      "factor": 1.9995515695067265,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2016-06-09",
+          "process_date": "2016-06-09",
+          "symbol": "HOMB",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "HON",
+      "day": "2018-10-01",
+      "factor": 1.0110059723156841,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2018-10-01",
+          "process_date": "2018-10-01",
+          "symbol": "HON",
+          "old_rate": 1000,
+          "new_rate": 1011
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "HON",
+      "day": "2018-10-29",
+      "factor": 1.0320016446241347,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2018-10-29",
+          "process_date": "2018-10-29",
+          "symbol": "HON",
+          "old_rate": 1000,
+          "new_rate": 1032
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "HON",
+      "day": "2026-06-29",
+      "factor": 0.5,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2026-06-29",
+          "process_date": "2026-06-29",
+          "symbol": "HON",
+          "old_rate": 2,
+          "new_rate": 1
+        },
+        {
+          "type": "spin_offs",
+          "ex_date": "2026-06-29",
+          "process_date": "2026-06-29",
+          "source_symbol": "HON",
+          "new_symbol": "HONA",
+          "new_rate": 0.5,
+          "source_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits",
+        "spin_offs"
+      ]
+    },
+    {
+      "key": "HPE",
+      "day": "2017-04-03",
+      "factor": 1.3346326368775328,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2017-04-03",
+          "process_date": "2017-04-03",
+          "symbol": "HPE",
+          "old_rate": 10000,
+          "new_rate": 13348
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "HPE",
+      "day": "2017-09-01",
+      "factor": 1.2890792291220556,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2017-09-01",
+          "process_date": "2017-09-01",
+          "symbol": "HPE",
+          "old_rate": 1000,
+          "new_rate": 1289
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "HPP",
+      "day": "2025-12-02",
+      "factor": 0.14285714285714285,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2025-12-02",
+          "process_date": "2025-12-02",
+          "symbol": "HPP",
+          "old_rate": 7,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "HRL",
+      "day": "2016-02-10",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2016-02-10",
+          "process_date": "2016-02-10",
+          "symbol": "HRL",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "HSIC",
+      "day": "2017-09-15",
+      "factor": 1.9998919280285743,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2017-09-15",
+          "process_date": "2017-09-15",
+          "symbol": "HSIC",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "HSIC",
+      "day": "2019-02-08",
+      "factor": 1.2750236817177139,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2019-02-08",
+          "process_date": "2019-02-08",
+          "symbol": "HSIC",
+          "old_rate": 1000,
+          "new_rate": 1275
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "IART",
+      "day": "2017-01-04",
+      "factor": 1.9997686256362797,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2017-01-04",
+          "process_date": "2017-01-04",
+          "symbol": "IART",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "IBKR",
+      "day": "2025-06-18",
+      "factor": 3.9998044201056127,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2025-06-18",
+          "process_date": "2025-06-18",
+          "symbol": "IBKR",
+          "old_rate": 1,
+          "new_rate": 4
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "ICE",
+      "day": "2016-11-04",
+      "factor": 5.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2016-11-04",
+          "process_date": "2016-11-04",
+          "symbol": "ICE",
+          "old_rate": 1,
+          "new_rate": 5
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "IESC",
+      "day": "2026-08-24",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2026-08-24",
+          "process_date": "2026-08-24",
+          "symbol": "IESC",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "IR",
+      "day": "2020-03-02",
+      "factor": 0.882440108668807,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "name_changes",
+          "process_date": "2020-03-02",
+          "new_symbol": "IR",
+          "old_symbol": "GDI"
+        },
+        {
+          "type": "name_changes",
+          "process_date": "2020-03-02",
+          "new_symbol": "TT",
+          "old_symbol": "IR"
+        },
+        {
+          "type": "reverse_splits",
+          "ex_date": "2020-03-02",
+          "process_date": "2020-03-02",
+          "symbol": "IR",
+          "old_rate": 1,
+          "new_rate": 0.8824
+        }
+      ],
+      "alpaca_types": [
+        "name_changes",
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "ISRG",
+      "day": "2017-10-06",
+      "factor": 3.000027936082244,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2017-10-06",
+          "process_date": "2017-10-06",
+          "symbol": "ISRG",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "ISRG",
+      "day": "2021-10-05",
+      "factor": 3.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2021-10-05",
+          "process_date": "2021-10-05",
+          "symbol": "ISRG",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "JCI",
+      "day": "2016-09-06",
+      "factor": 0.9550325698676192,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2016-09-06",
+          "process_date": "2016-09-06",
+          "symbol": "JCI",
+          "old_rate": 1,
+          "new_rate": 0.955
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "KLAC",
+      "day": "2026-06-12",
+      "factor": 10.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2026-06-12",
+          "process_date": "2026-06-12",
+          "symbol": "KLAC",
+          "old_rate": 1,
+          "new_rate": 10
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "LNT",
+      "day": "2016-05-20",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2016-05-20",
+          "process_date": "2016-05-20",
+          "symbol": "LNT",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "LRCX",
+      "day": "2024-10-03",
+      "factor": 9.99987716496745,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-10-03",
+          "process_date": "2024-10-03",
+          "symbol": "LRCX",
+          "old_rate": 1,
+          "new_rate": 10
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "LSI",
+      "day": "2021-01-28",
+      "factor": 1.5,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2021-01-28",
+          "process_date": "2021-01-28",
+          "symbol": "LSI",
+          "old_rate": 2,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "MCHP",
+      "day": "2021-10-13",
+      "factor": 1.9998646453708717,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2021-10-13",
+          "process_date": "2021-10-13",
+          "symbol": "MCHP",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "MDR",
+      "day": "2018-05-10",
+      "factor": 0.3333333333333333,
+      "verdict": "neither",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2018-05-10",
+          "process_date": "2018-05-10",
+          "symbol": "MDR",
+          "old_rate": 3,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "MET",
+      "day": "2017-08-07",
+      "factor": 1.1219910240718074,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2017-08-07",
+          "process_date": "2017-08-07",
+          "symbol": "MET",
+          "old_rate": 1000,
+          "new_rate": 1122
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "MKC",
+      "day": "2020-12-01",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2020-12-01",
+          "process_date": "2020-12-01",
+          "symbol": "MKC",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "MLI",
+      "day": "2023-10-23",
+      "factor": 2.000264237353315,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2023-10-23",
+          "process_date": "2023-10-23",
+          "symbol": "MLI",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "MLI",
+      "day": "2026-07-01",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2026-07-01",
+          "process_date": "2026-07-01",
+          "symbol": "MLI",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "MNST",
+      "day": "2016-11-10",
+      "factor": 3.0005121526062792,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2016-11-10",
+          "process_date": "2016-11-10",
+          "symbol": "MNST",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "MNST",
+      "day": "2023-03-28",
+      "factor": 2.000177587894057,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2023-03-28",
+          "process_date": "2023-03-28",
+          "symbol": "MNST",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "MNST",
+      "day": "2026-08-11",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2026-08-11",
+          "process_date": "2026-08-11",
+          "symbol": "MNST",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "NBR",
+      "day": "2020-04-23",
+      "factor": 0.019992716678805537,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2020-04-23",
+          "process_date": "2020-04-23",
+          "symbol": "NBR",
+          "old_rate": 50,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "NDAQ",
+      "day": "2022-08-29",
+      "factor": 3.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2022-08-29",
+          "process_date": "2022-08-29",
+          "symbol": "NDAQ",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "NEE",
+      "day": "2020-10-27",
+      "factor": 3.9998680216444504,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2020-10-27",
+          "process_date": "2020-10-27",
+          "symbol": "NEE",
+          "old_rate": 1,
+          "new_rate": 4
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "NEOG",
+      "day": "2018-01-02",
+      "factor": 1.3332792734349659,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2018-01-02",
+          "process_date": "2018-01-02",
+          "symbol": "NEOG",
+          "old_rate": 3,
+          "new_rate": 4
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "NEOG",
+      "day": "2021-06-07",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2021-06-07",
+          "process_date": "2021-06-07",
+          "symbol": "NEOG",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "NFLX",
+      "day": "2025-11-17",
+      "factor": 10.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2025-11-17",
+          "process_date": "2025-11-17",
+          "symbol": "NFLX",
+          "old_rate": 1,
+          "new_rate": 10
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "NKTR",
+      "day": "2025-06-09",
+      "factor": 0.06667984189723321,
+      "verdict": "the sources disagree",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2025-06-09",
+          "process_date": "2025-06-09",
+          "symbol": "NKTR",
+          "old_rate": 15,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "NLY",
+      "day": "2022-09-26",
+      "factor": 0.25,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2022-09-26",
+          "process_date": "2022-09-26",
+          "symbol": "NLY",
+          "old_rate": 4,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "NOW",
+      "day": "2025-12-18",
+      "factor": 5.000000000000001,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2025-12-18",
+          "process_date": "2025-12-18",
+          "symbol": "NOW",
+          "old_rate": 1,
+          "new_rate": 5
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "NSP",
+      "day": "2017-12-19",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2017-12-19",
+          "process_date": "2017-12-19",
+          "symbol": "NSP",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "NVDA",
+      "day": "2021-07-20",
+      "factor": 3.9995701697829356,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2021-07-20",
+          "process_date": "2021-07-20",
+          "symbol": "NVDA",
+          "old_rate": 1,
+          "new_rate": 4
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "NVDA",
+      "day": "2024-06-10",
+      "factor": 9.999834710743801,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-06-10",
+          "process_date": "2024-06-10",
+          "symbol": "NVDA",
+          "old_rate": 1,
+          "new_rate": 10
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "ODFL",
+      "day": "2020-03-25",
+      "factor": 1.4999127247338107,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2020-03-25",
+          "process_date": "2020-03-25",
+          "symbol": "ODFL",
+          "old_rate": 2,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "ODFL",
+      "day": "2024-03-28",
+      "factor": 1.9999546567516098,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-03-28",
+          "process_date": "2024-03-28",
+          "symbol": "ODFL",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "ODP",
+      "day": "2020-07-01",
+      "factor": 0.1,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2020-07-01",
+          "process_date": "2020-07-01",
+          "symbol": "ODP",
+          "old_rate": 10,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "OPCH",
+      "day": "2020-02-03",
+      "factor": 0.25,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "name_changes",
+          "process_date": "2020-02-03",
+          "new_symbol": "OPCH",
+          "old_symbol": "BIOS"
+        }
+      ],
+      "alpaca_types": [
+        "name_changes"
+      ]
+    },
+    {
+      "key": "ORLY",
+      "day": "2025-06-10",
+      "factor": 15.0002186509238,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2025-06-10",
+          "process_date": "2025-06-10",
+          "symbol": "ORLY",
+          "old_rate": 1,
+          "new_rate": 15
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "OVV",
+      "day": "2020-01-27",
+      "factor": 0.2,
+      "verdict": "no counts",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "name_changes",
+          "process_date": "2020-01-27",
+          "new_symbol": "OVV",
+          "old_symbol": "ECA"
+        }
+      ],
+      "alpaca_types": [
+        "name_changes"
+      ]
+    },
+    {
+      "key": "PANW",
+      "day": "2022-09-14",
+      "factor": 3.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2022-09-14",
+          "process_date": "2022-09-14",
+          "symbol": "PANW",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "PANW",
+      "day": "2024-12-16",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-12-16",
+          "process_date": "2024-12-16",
+          "symbol": "PANW",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "PCAR",
+      "day": "2023-02-08",
+      "factor": 1.4999328047305471,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2023-02-08",
+          "process_date": "2023-02-08",
+          "symbol": "PCAR",
+          "old_rate": 2,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "PEGA",
+      "day": "2025-06-23",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2025-06-23",
+          "process_date": "2025-06-23",
+          "symbol": "PEGA",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "POWI",
+      "day": "2020-08-19",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2020-08-19",
+          "process_date": "2020-08-19",
+          "symbol": "POWI",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "RJF",
+      "day": "2021-09-22",
+      "factor": 1.5,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2021-09-22",
+          "process_date": "2021-09-22",
+          "symbol": "RJF",
+          "old_rate": 2,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "RLI",
+      "day": "2025-01-16",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2025-01-16",
+          "process_date": "2025-01-16",
+          "symbol": "RLI",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "ROL",
+      "day": "2018-12-11",
+      "factor": 1.5000587889476777,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2018-12-11",
+          "process_date": "2018-12-11",
+          "symbol": "ROL",
+          "old_rate": 2,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "ROL",
+      "day": "2020-12-11",
+      "factor": 1.5001350256548742,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2020-12-11",
+          "process_date": "2020-12-11",
+          "symbol": "ROL",
+          "old_rate": 2,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "RRD",
+      "day": "2016-10-03",
+      "factor": 0.125,
+      "verdict": "neither",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2016-10-03",
+          "process_date": "2016-10-03",
+          "symbol": "RRD",
+          "old_rate": 1,
+          "new_rate": 0.125
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "RTX",
+      "day": "2020-04-03",
+      "factor": 0.5,
+      "verdict": "neither",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "name_changes",
+          "process_date": "2020-04-03",
+          "new_symbol": "RTX",
+          "old_symbol": "UTX"
+        }
+      ],
+      "alpaca_types": [
+        "name_changes"
+      ]
+    },
+    {
+      "key": "SF",
+      "day": "2020-12-17",
+      "factor": 1.5001453206742879,
+      "verdict": "no counts",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2020-12-17",
+          "process_date": "2020-12-17",
+          "symbol": "SF",
+          "old_rate": 2,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "SF",
+      "day": "2026-02-27",
+      "factor": 1.5,
+      "verdict": "no counts",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2026-02-27",
+          "process_date": "2026-02-27",
+          "symbol": "SF",
+          "old_rate": 1,
+          "new_rate": 1.5
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "SGI",
+      "day": "2020-11-24",
+      "factor": 3.999605211212002,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [],
+      "alpaca_types": []
+    },
+    {
+      "key": "SHW",
+      "day": "2021-04-01",
+      "factor": 3.000039666798889,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2021-04-01",
+          "process_date": "2021-04-01",
+          "symbol": "SHW",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "SIRI",
+      "day": "2024-09-10",
+      "factor": 0.1,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2024-09-10",
+          "process_date": "2024-09-10",
+          "symbol": "SIRI",
+          "old_rate": 10,
+          "new_rate": 1
+        },
+        {
+          "type": "stock_mergers",
+          "process_date": "2024-09-10",
+          "acquirer_symbol": "SIRI",
+          "acquiree_symbol": "LSXMA",
+          "acquirer_rate": 0.8375,
+          "acquiree_rate": 1
+        },
+        {
+          "type": "stock_mergers",
+          "process_date": "2024-09-10",
+          "acquirer_symbol": "SIRI",
+          "acquiree_symbol": "LSXMB",
+          "acquirer_rate": 0.8375,
+          "acquiree_rate": 1
+        },
+        {
+          "type": "stock_mergers",
+          "process_date": "2024-09-10",
+          "acquirer_symbol": "SIRI",
+          "acquiree_symbol": "LSXMK",
+          "acquirer_rate": 0.8375,
+          "acquiree_rate": 1
+        },
+        {
+          "type": "stock_mergers",
+          "process_date": "2024-09-10",
+          "acquirer_symbol": "SIRI",
+          "acquiree_symbol": "SIRI",
+          "acquirer_rate": 0.1,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits",
+        "stock_mergers"
+      ]
+    },
+    {
+      "key": "SLG",
+      "day": "2021-01-21",
+      "factor": 0.9715650242014051,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2021-01-21",
+          "process_date": "2021-01-21",
+          "symbol": "SLG",
+          "old_rate": 1.02918,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "SLG",
+      "day": "2022-01-24",
+      "factor": 0.9703288846520496,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2022-01-24",
+          "process_date": "2022-01-24",
+          "symbol": "SLG",
+          "old_rate": 1.0306,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "SMCI",
+      "day": "2024-10-01",
+      "factor": 10.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-10-01",
+          "process_date": "2024-10-01",
+          "symbol": "SMCI",
+          "old_rate": 1,
+          "new_rate": 10
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "SNDK",
+      "day": "2026-11-20",
+      "factor": 7.999728825815782,
+      "verdict": "no counts",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2026-11-20",
+          "process_date": "2026-11-20",
+          "symbol": "SNDK",
+          "old_rate": 1,
+          "new_rate": 8
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "SPWR",
+      "day": "2026-11-18",
+      "factor": 0.02856950249426992,
+      "verdict": "no counts",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2026-11-18",
+          "process_date": "2026-11-18",
+          "symbol": "SPWR",
+          "old_rate": 35,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "SRC",
+      "day": "2018-06-01",
+      "factor": 0.09999999999999999,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2018-06-01",
+          "process_date": "2018-06-01",
+          "symbol": "SRC",
+          "old_rate": 1,
+          "new_rate": 0.1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "SRC",
+      "day": "2018-12-13",
+      "factor": 0.2,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2018-12-13",
+          "process_date": "2018-12-13",
+          "symbol": "SRC",
+          "old_rate": 5,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "SRE",
+      "day": "2023-08-22",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2023-08-22",
+          "process_date": "2023-08-22",
+          "symbol": "SRE",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "SVC",
+      "day": "2026-07-07",
+      "factor": 0.2,
+      "verdict": "the sources disagree",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2026-07-07",
+          "process_date": "2026-07-07",
+          "symbol": "SVC",
+          "old_rate": 5,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "SVU",
+      "day": "2017-08-02",
+      "factor": 0.14285714285714285,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2017-08-02",
+          "process_date": "2017-08-02",
+          "symbol": "SVU",
+          "old_rate": 7,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "SW",
+      "day": "2016-05-16",
+      "factor": 0.16660134817369493,
+      "verdict": "no counts",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [],
+      "alpaca_types": []
+    },
+    {
+      "key": "TECH",
+      "day": "2022-11-30",
+      "factor": 4.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2022-11-30",
+          "process_date": "2022-11-30",
+          "symbol": "TECH",
+          "old_rate": 1,
+          "new_rate": 4
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "TGNA",
+      "day": "2017-06-01",
+      "factor": 0.33333333333333337,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2017-06-01",
+          "process_date": "2017-06-01",
+          "symbol": "TGNA",
+          "old_rate": 1,
+          "new_rate": 0.33333
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "TJX",
+      "day": "2018-11-07",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2018-11-07",
+          "process_date": "2018-11-07",
+          "symbol": "TJX",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "TPL",
+      "day": "2024-03-27",
+      "factor": 2.9999652089204325,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-03-27",
+          "process_date": "2024-03-27",
+          "symbol": "TPL",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "TPL",
+      "day": "2025-12-23",
+      "factor": 3.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2025-12-23",
+          "process_date": "2025-12-23",
+          "symbol": "TPL",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "TREX",
+      "day": "2018-06-19",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2018-06-19",
+          "process_date": "2018-06-19",
+          "symbol": "TREX",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "TREX",
+      "day": "2020-09-15",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2020-09-15",
+          "process_date": "2020-09-15",
+          "symbol": "TREX",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "TRN",
+      "day": "2018-11-01",
+      "factor": 0.3333333333333333,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2018-11-01",
+          "process_date": "2018-11-01",
+          "symbol": "TRN",
+          "old_rate": 1,
+          "new_rate": 0.333333
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "TSCO",
+      "day": "2024-12-20",
+      "factor": 4.999999999999999,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-12-20",
+          "process_date": "2024-12-20",
+          "symbol": "TSCO",
+          "old_rate": 1,
+          "new_rate": 5
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "TSLA",
+      "day": "2020-08-31",
+      "factor": 5.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2020-08-31",
+          "process_date": "2020-08-31",
+          "symbol": "TSLA",
+          "old_rate": 1,
+          "new_rate": 5
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "TSLA",
+      "day": "2022-08-25",
+      "factor": 3.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2022-08-25",
+          "process_date": "2022-08-25",
+          "symbol": "TSLA",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "TT",
+      "day": "2020-03-02",
+      "factor": 1.1374173644777434,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2020-03-02",
+          "process_date": "2020-03-02",
+          "symbol": "TT",
+          "old_rate": 1000,
+          "new_rate": 1289
+        },
+        {
+          "type": "name_changes",
+          "process_date": "2020-03-02",
+          "new_symbol": "TT",
+          "old_symbol": "IR"
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits",
+        "name_changes"
+      ]
+    },
+    {
+      "key": "TTC",
+      "day": "2016-09-19",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2016-09-19",
+          "process_date": "2016-09-19",
+          "symbol": "TTC",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "TTD",
+      "day": "2021-06-17",
+      "factor": 9.999491783838726,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2021-06-17",
+          "process_date": "2021-06-17",
+          "symbol": "TTD",
+          "old_rate": 1,
+          "new_rate": 10
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "TTEK",
+      "day": "2024-09-09",
+      "factor": 4.999789695057834,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-09-09",
+          "process_date": "2024-09-09",
+          "symbol": "TTEK",
+          "old_rate": 1,
+          "new_rate": 5
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "UFPI",
+      "day": "2017-11-15",
+      "factor": 3.0002665955745136,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2017-11-15",
+          "process_date": "2017-11-15",
+          "symbol": "UFPI",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "VAL",
+      "day": "2019-04-11",
+      "factor": 0.25,
+      "verdict": "neither",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2019-04-11",
+          "process_date": "2019-04-11",
+          "symbol": "ESV",
+          "old_rate": 4,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "VFC",
+      "day": "2019-05-23",
+      "factor": 1.0619983715249506,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2019-05-23",
+          "process_date": "2019-05-23",
+          "symbol": "VFC",
+          "old_rate": 1000,
+          "new_rate": 1062
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "VNO",
+      "day": "2017-07-18",
+      "factor": 1.2370533402382187,
+      "verdict": "too close: the factor is between 0.8 and 1.25",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2017-07-18",
+          "process_date": "2017-07-18",
+          "symbol": "VNO",
+          "old_rate": 1000,
+          "new_rate": 1237
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "WMT",
+      "day": "2024-02-26",
+      "factor": 3.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-02-26",
+          "process_date": "2024-02-26",
+          "symbol": "WMT",
+          "old_rate": 1,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "WPG",
+      "day": "2020-12-22",
+      "factor": 0.11111111111111112,
+      "verdict": "follows",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2020-12-22",
+          "process_date": "2020-12-22",
+          "symbol": "WPG",
+          "old_rate": 9,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "WRB",
+      "day": "2019-04-03",
+      "factor": 1.5000444754390083,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2019-04-03",
+          "process_date": "2019-04-03",
+          "symbol": "WRB",
+          "old_rate": 2,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "WRB",
+      "day": "2022-03-24",
+      "factor": 1.5000765579543716,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2022-03-24",
+          "process_date": "2022-03-24",
+          "symbol": "WRB",
+          "old_rate": 2,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "WRB",
+      "day": "2024-07-11",
+      "factor": 1.5,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-07-11",
+          "process_date": "2024-07-11",
+          "symbol": "WRB",
+          "old_rate": 2,
+          "new_rate": 3
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "WRK",
+      "day": "2016-05-16",
+      "factor": 0.16660134817369493,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2016-05-16",
+          "process_date": "2016-05-16",
+          "symbol": "WRK",
+          "old_rate": 1,
+          "new_rate": 0.1666
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "key": "WSM",
+      "day": "2024-07-09",
+      "factor": 2.0,
+      "verdict": "follows",
+      "goes_to_the_filings": false,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2024-07-09",
+          "process_date": "2024-07-09",
+          "symbol": "WSM",
+          "old_rate": 1,
+          "new_rate": 2
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "XRX",
+      "day": "2017-01-03",
+      "factor": 1.5181975736568458,
+      "verdict": "does not follow",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "forward_splits",
+          "ex_date": "2017-01-03",
+          "process_date": "2017-01-03",
+          "symbol": "XRX",
+          "old_rate": 1000,
+          "new_rate": 1518
+        }
+      ],
+      "alpaca_types": [
+        "forward_splits"
+      ]
+    },
+    {
+      "key": "XRX",
+      "day": "2017-06-15",
+      "factor": 0.25,
+      "verdict": "the sources disagree",
+      "goes_to_the_filings": true,
+      "alpaca_within_5_days": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2017-06-15",
+          "process_date": "2017-06-15",
+          "symbol": "XRX",
+          "old_rate": 4,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    }
+  ],
+  "jumps_each": [
+    {
+      "keys": [
+        "SLGN"
+      ],
+      "company": "0000849869",
+      "source": "cover page",
+      "before": {
+        "on": "2017-04-28",
+        "filed": "2017-05-05",
+        "value": 55142166.0
+      },
+      "after": {
+        "on": "2017-07-31",
+        "filed": "2017-08-09",
+        "value": 110315624.0
+      },
+      "ratio": 2.0005674786151855,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "CHK",
+        "EXE"
+      ],
+      "company": "0000895126",
+      "source": "cover page",
+      "before": {
+        "on": "2020-11-05",
+        "filed": "2020-11-09",
+        "value": 9780371.0
+      },
+      "after": {
+        "on": "2021-02-25",
+        "filed": "2021-03-01",
+        "value": 97907081.0
+      },
+      "ratio": 10.01056923096271,
+      "nearest": 10.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "NTAP"
+      ],
+      "company": "0001002047",
+      "source": "cover page",
+      "before": {
+        "on": "2023-11-28",
+        "filed": "2023-11-30",
+        "value": 206031047.0
+      },
+      "after": {
+        "on": "2024-02-23",
+        "filed": "2024-02-29",
+        "value": 20637666.0
+      },
+      "ratio": 0.10016774801906433,
+      "nearest": 0.1,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "NEOG"
+      ],
+      "company": "0000711377",
+      "source": "cover page",
+      "before": {
+        "on": "2022-08-31",
+        "filed": "2022-09-30",
+        "value": 107837730.0
+      },
+      "after": {
+        "on": "2022-11-30",
+        "filed": "2023-01-09",
+        "value": 216154283.0
+      },
+      "ratio": 2.0044402177234257,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "NEOG"
+      ],
+      "company": "0000711377",
+      "source": "engine tag",
+      "before": {
+        "on": "2022-08-31",
+        "filed": "2022-09-30",
+        "value": 107837730.0
+      },
+      "after": {
+        "on": "2022-11-30",
+        "filed": "2023-01-09",
+        "value": 216154283.0
+      },
+      "ratio": 2.0044402177234257,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "SLGN"
+      ],
+      "company": "0000849869",
+      "source": "engine tag",
+      "before": {
+        "on": "2016-12-31",
+        "filed": "2017-03-01",
+        "value": 55051158.0
+      },
+      "after": {
+        "on": "2017-12-31",
+        "filed": "2018-03-01",
+        "value": 110385344.0
+      },
+      "ratio": 2.005141181589677,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "NTAP"
+      ],
+      "company": "0001002047",
+      "source": "cover page",
+      "before": {
+        "on": "2024-02-23",
+        "filed": "2024-02-29",
+        "value": 20637666.0
+      },
+      "after": {
+        "on": "2024-05-30",
+        "filed": "2024-06-10",
+        "value": 205801761.0
+      },
+      "ratio": 9.972143216195088,
+      "nearest": 10.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "PTEN"
+      ],
+      "company": "0000889900",
+      "source": "cover page",
+      "before": {
+        "on": "2023-07-27",
+        "filed": "2023-08-01",
+        "value": 207993589.0
+      },
+      "after": {
+        "on": "2023-11-03",
+        "filed": "2023-11-09",
+        "value": 417283463.0
+      },
+      "ratio": 2.006232331516718,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [
+        {
+          "type": "stock_mergers",
+          "process_date": "2023-09-05",
+          "acquirer_symbol": "PTEN",
+          "acquiree_symbol": "NEX",
+          "acquirer_rate": 0.752,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "stock_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "PTEN"
+      ],
+      "company": "0000889900",
+      "source": "engine tag",
+      "before": {
+        "on": "2023-06-30",
+        "filed": "2023-08-01",
+        "value": 207993589.0
+      },
+      "after": {
+        "on": "2023-09-30",
+        "filed": "2023-11-09",
+        "value": 417303286.0
+      },
+      "ratio": 2.0063276373388605,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [
+        {
+          "type": "stock_mergers",
+          "process_date": "2023-09-05",
+          "acquirer_symbol": "PTEN",
+          "acquiree_symbol": "NEX",
+          "acquirer_rate": 0.752,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "stock_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "WFC"
+      ],
+      "company": "0000072971",
+      "source": "cover page",
+      "before": {
+        "on": "2023-07-21",
+        "filed": "2023-08-01",
+        "value": 1823028137.0
+      },
+      "after": {
+        "on": "2023-10-20",
+        "filed": "2023-10-31",
+        "value": 3631639714.0
+      },
+      "ratio": 1.9920919706572802,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "GPN"
+      ],
+      "company": "0001123360",
+      "source": "cover page",
+      "before": {
+        "on": "2015-09-22",
+        "filed": "2015-10-07",
+        "value": 64941999.0
+      },
+      "after": {
+        "on": "2016-01-07",
+        "filed": "2016-01-11",
+        "value": 129348466.0
+      },
+      "ratio": 1.991753687779152,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "EW"
+      ],
+      "company": "0001099800",
+      "source": "cover page",
+      "before": {
+        "on": "2015-10-23",
+        "filed": "2015-10-29",
+        "value": 107854829.0
+      },
+      "after": {
+        "on": "2016-01-31",
+        "filed": "2016-02-19",
+        "value": 214597594.0
+      },
+      "ratio": 1.9896892516514026,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "HPQ"
+      ],
+      "company": "0000047217",
+      "source": "cover page",
+      "before": {
+        "on": "2017-11-30",
+        "filed": "2017-12-15",
+        "value": 165228387.0
+      },
+      "after": {
+        "on": "2018-01-31",
+        "filed": "2018-03-01",
+        "value": 1641373766.0
+      },
+      "ratio": 9.933969554517288,
+      "nearest": 10.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "AHR"
+      ],
+      "company": "0001632970",
+      "source": "cover page",
+      "before": {
+        "on": "2024-03-15",
+        "filed": "2024-03-22",
+        "value": 65372222.0
+      },
+      "after": {
+        "on": "2024-08-07",
+        "filed": "2024-08-09",
+        "value": 131647015.0
+      },
+      "ratio": 2.0138066440513525,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "TNDM"
+      ],
+      "company": "0001438133",
+      "source": "cover page",
+      "before": {
+        "on": "2017-07-24",
+        "filed": "2017-07-27",
+        "value": 50228931.0
+      },
+      "after": {
+        "on": "2017-10-23",
+        "filed": "2017-10-26",
+        "value": 10118659.0
+      },
+      "ratio": 0.20145081327731224,
+      "nearest": 0.2,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2017-10-10",
+          "process_date": "2017-10-10",
+          "symbol": "TNDM",
+          "old_rate": 10,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "keys": [
+        "TWLO"
+      ],
+      "company": "0001447669",
+      "source": "engine tag",
+      "before": {
+        "on": "2015-12-31",
+        "filed": "2016-11-07",
+        "value": 17324003.0
+      },
+      "after": {
+        "on": "2016-12-31",
+        "filed": "2017-02-22",
+        "value": 87248548.0
+      },
+      "ratio": 5.036281048900765,
+      "nearest": 5.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "ONTO"
+      ],
+      "company": "0000704532",
+      "source": "cover page",
+      "before": {
+        "on": "2019-07-26",
+        "filed": "2019-07-31",
+        "value": 24828384.0
+      },
+      "after": {
+        "on": "2019-11-01",
+        "filed": "2019-11-07",
+        "value": 50062039.0
+      },
+      "ratio": 2.0163228907688877,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "MRNA"
+      ],
+      "company": "0001682852",
+      "source": "engine tag",
+      "before": {
+        "on": "2017-12-31",
+        "filed": "2019-03-13",
+        "value": 65206999.0
+      },
+      "after": {
+        "on": "2018-12-31",
+        "filed": "2019-03-13",
+        "value": 328798904.0
+      },
+      "ratio": 5.042386692262896,
+      "nearest": 5.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "WBS"
+      ],
+      "company": "0000801337",
+      "source": "cover page",
+      "before": {
+        "on": "2021-10-29",
+        "filed": "2021-11-03",
+        "value": 90588670.0
+      },
+      "after": {
+        "on": "2022-02-18",
+        "filed": "2022-02-25",
+        "value": 179590244.0
+      },
+      "ratio": 1.982480193163229,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [
+        {
+          "type": "stock_mergers",
+          "process_date": "2022-01-31",
+          "acquirer_symbol": "WBS",
+          "acquiree_symbol": "STL",
+          "acquirer_rate": 0.463,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "stock_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "ONTO"
+      ],
+      "company": "0000704532",
+      "source": "engine tag",
+      "before": {
+        "on": "2019-09-28",
+        "filed": "2019-11-07",
+        "value": 24842959.0
+      },
+      "after": {
+        "on": "2019-12-31",
+        "filed": "2020-02-25",
+        "value": 50184000.0
+      },
+      "ratio": 2.0200492219948516,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "CG"
+      ],
+      "company": "0001527166",
+      "source": "cover page",
+      "before": {
+        "on": "2019-10-28",
+        "filed": "2019-10-31",
+        "value": 117268088.0
+      },
+      "after": {
+        "on": "2020-02-07",
+        "filed": "2020-02-12",
+        "value": 348229168.0
+      },
+      "ratio": 2.9695134792340094,
+      "nearest": 3.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "PLTR"
+      ],
+      "company": "0001321655",
+      "source": "engine tag",
+      "before": {
+        "on": "2019-12-31",
+        "filed": "2020-11-13",
+        "value": 581497116.0
+      },
+      "after": {
+        "on": "2020-09-30",
+        "filed": "2020-11-13",
+        "value": 1726685755.0
+      },
+      "ratio": 2.9693797397956483,
+      "nearest": 3.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "HPQ"
+      ],
+      "company": "0000047217",
+      "source": "cover page",
+      "before": {
+        "on": "2017-07-31",
+        "filed": "2017-08-31",
+        "value": 1670254371.0
+      },
+      "after": {
+        "on": "2017-11-30",
+        "filed": "2017-12-15",
+        "value": 165228387.0
+      },
+      "ratio": 0.09892408597684191,
+      "nearest": 0.1,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "ENSG"
+      ],
+      "company": "0001125376",
+      "source": "cover page",
+      "before": {
+        "on": "2015-11-02",
+        "filed": "2015-11-03",
+        "value": 25652745.0
+      },
+      "after": {
+        "on": "2016-02-08",
+        "filed": "2016-02-10",
+        "value": 50721035.0
+      },
+      "ratio": 1.9772166682356995,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "CG"
+      ],
+      "company": "0001527166",
+      "source": "engine tag",
+      "before": {
+        "on": "2019-12-31",
+        "filed": "2020-02-12",
+        "value": 117840651.0
+      },
+      "after": {
+        "on": "2020-03-31",
+        "filed": "2020-04-30",
+        "value": 348358623.0
+      },
+      "ratio": 2.956183796031473,
+      "nearest": 3.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "CTRA"
+      ],
+      "company": "0000858470",
+      "source": "cover page",
+      "before": {
+        "on": "2021-07-28",
+        "filed": "2021-07-30",
+        "value": 399664181.0
+      },
+      "after": {
+        "on": "2021-11-01",
+        "filed": "2021-11-03",
+        "value": 813577639.0
+      },
+      "ratio": 2.035653124991954,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "RYN"
+      ],
+      "company": "0000052827",
+      "source": "cover page",
+      "before": {
+        "on": "2025-10-31",
+        "filed": "2025-11-07",
+        "value": 153899831.0
+      },
+      "after": {
+        "on": "2026-02-13",
+        "filed": "2026-02-23",
+        "value": 302298328.0
+      },
+      "ratio": 1.9642538009024844,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [
+        {
+          "type": "stock_and_cash_mergers",
+          "process_date": "2026-02-02",
+          "acquirer_symbol": "RYN",
+          "acquiree_symbol": "PCH",
+          "acquirer_rate": 1.8185,
+          "acquiree_rate": 1
+        },
+        {
+          "type": "stock_and_cash_mergers",
+          "process_date": "2026-02-03",
+          "acquirer_symbol": "RYN",
+          "acquiree_symbol": "PCH",
+          "acquirer_rate": 1.8185,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "stock_and_cash_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "PR"
+      ],
+      "company": "0001658566",
+      "source": "cover page",
+      "before": {
+        "on": "2022-07-31",
+        "filed": "2022-08-04",
+        "value": 285059255.0
+      },
+      "after": {
+        "on": "2023-04-30",
+        "filed": "2023-05-09",
+        "value": 559878410.0
+      },
+      "ratio": 1.9640772933332755,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "CIVI"
+      ],
+      "company": "0001509589",
+      "source": "engine tag",
+      "before": {
+        "on": "2021-12-31",
+        "filed": "2022-03-09",
+        "value": 20839227.0
+      },
+      "after": {
+        "on": "2022-03-31",
+        "filed": "2022-05-05",
+        "value": 84941558.0
+      },
+      "ratio": 4.0760416881106005,
+      "nearest": 4.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "MODG"
+      ],
+      "company": "0000837465",
+      "source": "cover page",
+      "before": {
+        "on": "2021-01-31",
+        "filed": "2021-03-01",
+        "value": 94241747.0
+      },
+      "after": {
+        "on": "2021-03-31",
+        "filed": "2021-05-10",
+        "value": 184671923.0
+      },
+      "ratio": 1.9595553868499487,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "COTY"
+      ],
+      "company": "0001024305",
+      "source": "engine tag",
+      "before": {
+        "on": "2013-05-31",
+        "filed": "2014-08-28",
+        "value": 382800000.0
+      },
+      "after": {
+        "on": "2017-06-30",
+        "filed": "2017-11-09",
+        "value": 747900000.0
+      },
+      "ratio": 1.9537617554858935,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "DRQ"
+      ],
+      "company": "0001042893",
+      "source": "cover page",
+      "before": {
+        "on": "2024-07-30",
+        "filed": "2024-08-07",
+        "value": 34452230.0
+      },
+      "after": {
+        "on": "2024-11-04",
+        "filed": "2024-11-08",
+        "value": 67245002.0
+      },
+      "ratio": 1.951833074375737,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "ROIV"
+      ],
+      "company": "0001635088",
+      "source": "engine tag",
+      "before": {
+        "on": "2021-06-30",
+        "filed": "2021-09-21",
+        "value": 222669799.0
+      },
+      "after": {
+        "on": "2021-09-30",
+        "filed": "2021-11-15",
+        "value": 684789169.0
+      },
+      "ratio": 3.075357197407808,
+      "nearest": 3.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "ROIV"
+      ],
+      "company": "0001635088",
+      "source": "cover page",
+      "before": {
+        "on": "2021-09-20",
+        "filed": "2021-09-21",
+        "value": 222669799.0
+      },
+      "after": {
+        "on": "2021-11-10",
+        "filed": "2021-11-15",
+        "value": 684789169.0
+      },
+      "ratio": 3.075357197407808,
+      "nearest": 3.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "DRQ"
+      ],
+      "company": "0001042893",
+      "source": "engine tag",
+      "before": {
+        "on": "2024-06-30",
+        "filed": "2024-08-07",
+        "value": 34452230.0
+      },
+      "after": {
+        "on": "2024-09-30",
+        "filed": "2024-11-08",
+        "value": 67131395.0
+      },
+      "ratio": 1.9485355519802348,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "MODG"
+      ],
+      "company": "0000837465",
+      "source": "engine tag",
+      "before": {
+        "on": "2020-12-31",
+        "filed": "2022-03-01",
+        "value": 95648648.0
+      },
+      "after": {
+        "on": "2021-12-31",
+        "filed": "2022-03-01",
+        "value": 186171615.0
+      },
+      "ratio": 1.946411359625282,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "PNFP"
+      ],
+      "company": "0002082866",
+      "source": "cover page",
+      "before": {
+        "on": "2025-12-31",
+        "filed": "2026-03-02",
+        "value": 77661626.0
+      },
+      "after": {
+        "on": "2026-04-30",
+        "filed": "2026-05-06",
+        "value": 151106812.0
+      },
+      "ratio": 1.9457075493114193,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [
+        {
+          "type": "stock_mergers",
+          "process_date": "2026-01-02",
+          "acquirer_symbol": "PNFP",
+          "acquiree_symbol": "SNV",
+          "acquirer_rate": 0.5237,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "stock_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "LDOS"
+      ],
+      "company": "0001336920",
+      "source": "engine tag",
+      "before": {
+        "on": "2016-07-01",
+        "filed": "2016-07-29",
+        "value": 73000000.0
+      },
+      "after": {
+        "on": "2016-09-30",
+        "filed": "2016-11-04",
+        "value": 150000000.0
+      },
+      "ratio": 2.0547945205479454,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "LUMN"
+      ],
+      "company": "0000018926",
+      "source": "engine tag",
+      "before": {
+        "on": "2017-09-30",
+        "filed": "2017-11-09",
+        "value": 549654000.0
+      },
+      "after": {
+        "on": "2017-12-31",
+        "filed": "2018-03-01",
+        "value": 1069169000.0
+      },
+      "ratio": 1.9451673234434754,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "LUMN"
+      ],
+      "company": "0000018926",
+      "source": "cover page",
+      "before": {
+        "on": "2017-07-27",
+        "filed": "2017-08-07",
+        "value": 549609275.0
+      },
+      "after": {
+        "on": "2017-11-02",
+        "filed": "2017-11-09",
+        "value": 1069003333.0
+      },
+      "ratio": 1.9450241865004916,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "PNFP"
+      ],
+      "company": "0002082866",
+      "source": "engine tag",
+      "before": {
+        "on": "2025-12-31",
+        "filed": "2026-03-02",
+        "value": 77662000.0
+      },
+      "after": {
+        "on": "2026-03-31",
+        "filed": "2026-05-06",
+        "value": 151000000.0
+      },
+      "ratio": 1.9443228348484458,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [
+        {
+          "type": "stock_mergers",
+          "process_date": "2026-01-02",
+          "acquirer_symbol": "PNFP",
+          "acquiree_symbol": "SNV",
+          "acquirer_rate": 0.5237,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "stock_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "WFC"
+      ],
+      "company": "0000072971",
+      "source": "cover page",
+      "before": {
+        "on": "2023-04-21",
+        "filed": "2023-05-02",
+        "value": 3752223519.0
+      },
+      "after": {
+        "on": "2023-07-21",
+        "filed": "2023-08-01",
+        "value": 1823028137.0
+      },
+      "ratio": 0.48585275577768694,
+      "nearest": 0.5,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "ROST"
+      ],
+      "company": "0000745732",
+      "source": "engine tag",
+      "before": {
+        "on": "2015-01-31",
+        "filed": "2015-03-31",
+        "value": 207470000.0
+      },
+      "after": {
+        "on": "2016-01-30",
+        "filed": "2016-03-29",
+        "value": 402339000.0
+      },
+      "ratio": 1.9392635079770568,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "CART"
+      ],
+      "company": "0001579091",
+      "source": "engine tag",
+      "before": {
+        "on": "2022-12-31",
+        "filed": "2023-11-13",
+        "value": 72230000.0
+      },
+      "after": {
+        "on": "2023-09-30",
+        "filed": "2023-11-13",
+        "value": 280087000.0
+      },
+      "ratio": 3.877710092759241,
+      "nearest": 4.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "LOGM"
+      ],
+      "company": "0001420302",
+      "source": "engine tag",
+      "before": {
+        "on": "2016-12-31",
+        "filed": "2017-03-01",
+        "value": 25552000.0
+      },
+      "after": {
+        "on": "2017-03-31",
+        "filed": "2017-05-05",
+        "value": 52676000.0
+      },
+      "ratio": 2.0615216030056356,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "LOGM"
+      ],
+      "company": "0001420302",
+      "source": "cover page",
+      "before": {
+        "on": "2016-10-24",
+        "filed": "2016-10-28",
+        "value": 25486892.0
+      },
+      "after": {
+        "on": "2017-02-24",
+        "filed": "2017-03-01",
+        "value": 52572017.0
+      },
+      "ratio": 2.0627080383124,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "LDOS"
+      ],
+      "company": "0001336920",
+      "source": "cover page",
+      "before": {
+        "on": "2016-07-19",
+        "filed": "2016-07-29",
+        "value": 72800585.0
+      },
+      "after": {
+        "on": "2016-10-25",
+        "filed": "2016-11-04",
+        "value": 150363756.0
+      },
+      "ratio": 2.0654196116693293,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "CZR"
+      ],
+      "company": "0001590895",
+      "source": "cover page",
+      "before": {
+        "on": "2020-05-06",
+        "filed": "2020-05-11",
+        "value": 77816973.0
+      },
+      "after": {
+        "on": "2020-07-31",
+        "filed": "2020-08-06",
+        "value": 160833608.0
+      },
+      "ratio": 2.0668191244087586,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [
+        {
+          "type": "cash_mergers",
+          "process_date": "2020-07-20",
+          "rate": 12.41027,
+          "acquiree_symbol": "CZR"
+        },
+        {
+          "type": "stock_mergers",
+          "process_date": "2020-07-20",
+          "acquirer_symbol": "",
+          "acquiree_symbol": "CZR",
+          "acquirer_rate": 0.30846,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "cash_mergers",
+        "stock_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "MTCH"
+      ],
+      "company": "0000891103",
+      "source": "cover page",
+      "before": {
+        "on": "2011-04-22",
+        "filed": "2011-05-06",
+        "value": 89888134.0
+      },
+      "after": {
+        "on": "2020-07-31",
+        "filed": "2020-08-10",
+        "value": 260016024.0
+      },
+      "ratio": 2.8926623841140144,
+      "nearest": 3.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "SYNH"
+      ],
+      "company": "0001610950",
+      "source": "cover page",
+      "before": {
+        "on": "2017-07-20",
+        "filed": "2017-07-27",
+        "value": 54181239.0
+      },
+      "after": {
+        "on": "2017-11-02",
+        "filed": "2017-11-09",
+        "value": 104344972.0
+      },
+      "ratio": 1.9258506067017036,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "SYNH"
+      ],
+      "company": "0001610950",
+      "source": "engine tag",
+      "before": {
+        "on": "2017-06-30",
+        "filed": "2017-07-27",
+        "value": 54179374.0
+      },
+      "after": {
+        "on": "2017-09-30",
+        "filed": "2017-11-09",
+        "value": 104219471.0
+      },
+      "ratio": 1.9236005015487998,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "IQV",
+        "Q"
+      ],
+      "company": "0001478242",
+      "source": "cover page",
+      "before": {
+        "on": "2016-07-20",
+        "filed": "2016-07-27",
+        "value": 118480990.0
+      },
+      "after": {
+        "on": "2016-10-26",
+        "filed": "2016-11-03",
+        "value": 246181560.0
+      },
+      "ratio": 2.077814846077839,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "WBS"
+      ],
+      "company": "0000801337",
+      "source": "engine tag",
+      "before": {
+        "on": "2021-12-31",
+        "filed": "2022-02-25",
+        "value": 90583621.0
+      },
+      "after": {
+        "on": "2022-12-31",
+        "filed": "2023-03-10",
+        "value": 174007573.0
+      },
+      "ratio": 1.9209606668296026,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [
+        {
+          "type": "stock_mergers",
+          "process_date": "2022-01-31",
+          "acquirer_symbol": "WBS",
+          "acquiree_symbol": "STL",
+          "acquirer_rate": 0.463,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "stock_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "IQV",
+        "Q"
+      ],
+      "company": "0001478242",
+      "source": "engine tag",
+      "before": {
+        "on": "2016-09-30",
+        "filed": "2016-11-03",
+        "value": 119395000.0
+      },
+      "after": {
+        "on": "2016-12-31",
+        "filed": "2017-02-16",
+        "value": 248300000.0
+      },
+      "ratio": 2.0796515766991917,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "STRA"
+      ],
+      "company": "0001013934",
+      "source": "cover page",
+      "before": {
+        "on": "2018-07-13",
+        "filed": "2018-08-01",
+        "value": 11306527.0
+      },
+      "after": {
+        "on": "2018-11-02",
+        "filed": "2018-11-08",
+        "value": 21709285.0
+      },
+      "ratio": 1.9200666128511434,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "STRA"
+      ],
+      "company": "0001013934",
+      "source": "engine tag",
+      "before": {
+        "on": "2018-06-30",
+        "filed": "2018-08-01",
+        "value": 11306527.0
+      },
+      "after": {
+        "on": "2018-09-30",
+        "filed": "2018-11-08",
+        "value": 21707599.0
+      },
+      "ratio": 1.9199174954431188,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "SM"
+      ],
+      "company": "0000893538",
+      "source": "cover page",
+      "before": {
+        "on": "2025-10-22",
+        "filed": "2025-11-03",
+        "value": 114554192.0
+      },
+      "after": {
+        "on": "2026-02-02",
+        "filed": "2026-02-26",
+        "value": 238359166.0
+      },
+      "ratio": 2.0807546353257855,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [
+        {
+          "type": "stock_mergers",
+          "process_date": "2026-01-30",
+          "acquirer_symbol": "SM",
+          "acquiree_symbol": "CIVI",
+          "acquirer_rate": 1.45,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "stock_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "GPN"
+      ],
+      "company": "0001123360",
+      "source": "engine tag",
+      "before": {
+        "on": "2019-06-30",
+        "filed": "2019-07-30",
+        "value": 156674688.0
+      },
+      "after": {
+        "on": "2019-09-30",
+        "filed": "2019-10-31",
+        "value": 300544949.0
+      },
+      "ratio": 1.9182737992750942,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "GPN"
+      ],
+      "company": "0001123360",
+      "source": "cover page",
+      "before": {
+        "on": "2019-07-25",
+        "filed": "2019-07-30",
+        "value": 156678101.0
+      },
+      "after": {
+        "on": "2019-10-27",
+        "filed": "2019-10-31",
+        "value": 300548018.0
+      },
+      "ratio": 1.9182516004581904,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "TRGP"
+      ],
+      "company": "0001389170",
+      "source": "engine tag",
+      "before": {
+        "on": "2015-12-31",
+        "filed": "2016-02-29",
+        "value": 56020266.0
+      },
+      "after": {
+        "on": "2016-03-31",
+        "filed": "2016-05-10",
+        "value": 160580627.0
+      },
+      "ratio": 2.866473840020681,
+      "nearest": 3.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "TRGP"
+      ],
+      "company": "0001389170",
+      "source": "cover page",
+      "before": {
+        "on": "2015-10-30",
+        "filed": "2015-11-03",
+        "value": 56018652.0
+      },
+      "after": {
+        "on": "2016-02-17",
+        "filed": "2016-02-29",
+        "value": 160563464.0
+      },
+      "ratio": 2.866250048287488,
+      "nearest": 3.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "SM"
+      ],
+      "company": "0000893538",
+      "source": "engine tag",
+      "before": {
+        "on": "2025-12-31",
+        "filed": "2026-02-26",
+        "value": 114630905.0
+      },
+      "after": {
+        "on": "2026-03-31",
+        "filed": "2026-05-07",
+        "value": 239696577.0
+      },
+      "ratio": 2.0910292647519446,
+      "nearest": 2.0,
+      "band": "within 5%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [
+        {
+          "type": "stock_mergers",
+          "process_date": "2026-01-30",
+          "acquirer_symbol": "SM",
+          "acquiree_symbol": "CIVI",
+          "acquirer_rate": 1.45,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "stock_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "A"
+      ],
+      "company": "0001090872",
+      "source": "engine tag",
+      "before": {
+        "on": "2016-10-31",
+        "filed": "2017-03-08",
+        "value": 614000000.0
+      },
+      "after": {
+        "on": "2017-01-31",
+        "filed": "2017-03-08",
+        "value": 322000000.0
+      },
+      "ratio": 0.5244299674267101,
+      "nearest": 0.5,
+      "band": "within 5%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "IRT"
+      ],
+      "company": "0001466085",
+      "source": "engine tag",
+      "before": {
+        "on": "2021-09-30",
+        "filed": "2021-10-29",
+        "value": 105106714.0
+      },
+      "after": {
+        "on": "2021-12-31",
+        "filed": "2022-02-24",
+        "value": 220753735.0
+      },
+      "ratio": 2.1002819572496576,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [
+        {
+          "type": "stock_mergers",
+          "process_date": "2021-12-16",
+          "acquirer_symbol": "IRT",
+          "acquiree_symbol": "STFR",
+          "acquirer_rate": 0.905,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "stock_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "IRT"
+      ],
+      "company": "0001466085",
+      "source": "cover page",
+      "before": {
+        "on": "2021-10-25",
+        "filed": "2021-10-29",
+        "value": 105111943.0
+      },
+      "after": {
+        "on": "2022-02-18",
+        "filed": "2022-02-24",
+        "value": 220970696.0
+      },
+      "ratio": 2.1022415692572634,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [
+        {
+          "type": "stock_mergers",
+          "process_date": "2021-12-16",
+          "acquirer_symbol": "IRT",
+          "acquiree_symbol": "STFR",
+          "acquirer_rate": 0.905,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "stock_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "DAY"
+      ],
+      "company": "0001725057",
+      "source": "engine tag",
+      "before": {
+        "on": "2018-03-31",
+        "filed": "2018-05-24",
+        "value": 65374309.0
+      },
+      "after": {
+        "on": "2018-06-30",
+        "filed": "2018-08-09",
+        "value": 137465215.0
+      },
+      "ratio": 2.102740619407541,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "FIS"
+      ],
+      "company": "0001136893",
+      "source": "cover page",
+      "before": {
+        "on": "2019-04-29",
+        "filed": "2019-04-30",
+        "value": 323630424.0
+      },
+      "after": {
+        "on": "2019-08-05",
+        "filed": "2019-08-06",
+        "value": 613444279.0
+      },
+      "ratio": 1.8955086836953252,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "PEB"
+      ],
+      "company": "0001474098",
+      "source": "engine tag",
+      "before": {
+        "on": "2018-09-30",
+        "filed": "2018-11-01",
+        "value": 68912185.0
+      },
+      "after": {
+        "on": "2018-12-31",
+        "filed": "2019-03-01",
+        "value": 130311289.0
+      },
+      "ratio": 1.8909760153447464,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "PEB"
+      ],
+      "company": "0001474098",
+      "source": "cover page",
+      "before": {
+        "on": "2018-10-29",
+        "filed": "2018-11-01",
+        "value": 69039917.0
+      },
+      "after": {
+        "on": "2019-02-22",
+        "filed": "2019-03-01",
+        "value": 130518284.0
+      },
+      "ratio": 1.8904756794536703,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "LHX"
+      ],
+      "company": "0000202058",
+      "source": "cover page",
+      "before": {
+        "on": "2019-04-26",
+        "filed": "2019-05-02",
+        "value": 118125597.0
+      },
+      "after": {
+        "on": "2019-08-16",
+        "filed": "2019-08-22",
+        "value": 223280849.0
+      },
+      "ratio": 1.89019869249846,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "CZR"
+      ],
+      "company": "0001590895",
+      "source": "engine tag",
+      "before": {
+        "on": "2020-06-30",
+        "filed": "2020-08-06",
+        "value": 98565678.0
+      },
+      "after": {
+        "on": "2020-12-31",
+        "filed": "2021-03-01",
+        "value": 208049417.0
+      },
+      "ratio": 2.110769399871627,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [
+        {
+          "type": "cash_mergers",
+          "process_date": "2020-07-20",
+          "rate": 12.41027,
+          "acquiree_symbol": "CZR"
+        },
+        {
+          "type": "stock_mergers",
+          "process_date": "2020-07-20",
+          "acquirer_symbol": "",
+          "acquiree_symbol": "CZR",
+          "acquirer_rate": 0.30846,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "cash_mergers",
+        "stock_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "CZR@2020-07-24"
+      ],
+      "company": "0000858339",
+      "source": "cover page",
+      "before": {
+        "on": "2017-08-01",
+        "filed": "2017-08-03",
+        "value": 149146067.0
+      },
+      "after": {
+        "on": "2017-11-01",
+        "filed": "2017-11-02",
+        "value": 704131238.0
+      },
+      "ratio": 4.721084854352881,
+      "nearest": 5.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "CHRD"
+      ],
+      "company": "0001486159",
+      "source": "cover page",
+      "before": {
+        "on": "2022-04-29",
+        "filed": "2022-05-05",
+        "value": 19625419.0
+      },
+      "after": {
+        "on": "2022-07-29",
+        "filed": "2022-08-04",
+        "value": 41454152.0
+      },
+      "ratio": 2.112268380104394,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "CHRD"
+      ],
+      "company": "0001486159",
+      "source": "engine tag",
+      "before": {
+        "on": "2022-06-30",
+        "filed": "2022-08-04",
+        "value": 19662862.0
+      },
+      "after": {
+        "on": "2022-09-30",
+        "filed": "2022-11-03",
+        "value": 41555328.0
+      },
+      "ratio": 2.1133916313911985,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "ETRN"
+      ],
+      "company": "0001747009",
+      "source": "cover page",
+      "before": {
+        "on": "2020-04-30",
+        "filed": "2020-05-14",
+        "value": 229330000.0
+      },
+      "after": {
+        "on": "2020-07-31",
+        "filed": "2020-08-04",
+        "value": 432470000.0
+      },
+      "ratio": 1.885797758688353,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [
+        {
+          "type": "stock_mergers",
+          "process_date": "2020-06-17",
+          "acquirer_symbol": "ETRN",
+          "acquiree_symbol": "EQM",
+          "acquirer_rate": 2.44,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "stock_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "DD",
+        "DWDP"
+      ],
+      "company": "0001666700",
+      "source": "engine tag",
+      "before": {
+        "on": "2017-01-01",
+        "filed": "2020-02-14",
+        "value": 414265000.0
+      },
+      "after": {
+        "on": "2017-09-01",
+        "filed": "2020-02-14",
+        "value": 779512000.0
+      },
+      "ratio": 1.8816747733938421,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "SSB"
+      ],
+      "company": "0000764038",
+      "source": "cover page",
+      "before": {
+        "on": "2020-05-01",
+        "filed": "2020-05-04",
+        "value": 33474512.0
+      },
+      "after": {
+        "on": "2020-08-05",
+        "filed": "2020-08-07",
+        "value": 70921674.0
+      },
+      "ratio": 2.118676860770965,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [
+        {
+          "type": "stock_mergers",
+          "process_date": "2020-06-08",
+          "acquirer_symbol": "SSB",
+          "acquiree_symbol": "CSFL",
+          "acquirer_rate": 0.3001,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "stock_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "SPN"
+      ],
+      "company": "0000886835",
+      "source": "engine tag",
+      "before": {
+        "on": "2019-09-30",
+        "filed": "2019-11-06",
+        "value": 156573565.0
+      },
+      "after": {
+        "on": "2019-12-31",
+        "filed": "2020-02-28",
+        "value": 14717051.0
+      },
+      "ratio": 0.09399448112457554,
+      "nearest": 0.1,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "SSB"
+      ],
+      "company": "0000764038",
+      "source": "engine tag",
+      "before": {
+        "on": "2020-03-31",
+        "filed": "2020-05-04",
+        "value": 33444236.0
+      },
+      "after": {
+        "on": "2020-06-30",
+        "filed": "2020-08-07",
+        "value": 70907119.0
+      },
+      "ratio": 2.120159629300547,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [
+        {
+          "type": "stock_mergers",
+          "process_date": "2020-06-08",
+          "acquirer_symbol": "SSB",
+          "acquiree_symbol": "CSFL",
+          "acquirer_rate": 0.3001,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "stock_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "PR"
+      ],
+      "company": "0001658566",
+      "source": "engine tag",
+      "before": {
+        "on": "2022-12-31",
+        "filed": "2024-02-29",
+        "value": 288532257.0
+      },
+      "after": {
+        "on": "2023-12-31",
+        "filed": "2024-02-29",
+        "value": 540789758.0
+      },
+      "ratio": 1.8742783341551998,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [
+        {
+          "type": "stock_mergers",
+          "process_date": "2023-11-03",
+          "acquirer_symbol": "PR",
+          "acquiree_symbol": "ESTE",
+          "acquirer_rate": 1.446,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "stock_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "PCG"
+      ],
+      "company": "0001004980",
+      "source": "engine tag",
+      "before": {
+        "on": "2020-06-30",
+        "filed": "2020-07-30",
+        "value": 529793355.0
+      },
+      "after": {
+        "on": "2020-09-30",
+        "filed": "2020-10-29",
+        "value": 1984562035.0
+      },
+      "ratio": 3.7459171887876925,
+      "nearest": 4.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "LHX"
+      ],
+      "company": "0000202058",
+      "source": "engine tag",
+      "before": {
+        "on": "2019-06-28",
+        "filed": "2019-08-22",
+        "value": 118552599.0
+      },
+      "after": {
+        "on": "2019-09-27",
+        "filed": "2019-10-31",
+        "value": 221568200.0
+      },
+      "ratio": 1.8689442649840178,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "RYN"
+      ],
+      "company": "0000052827",
+      "source": "engine tag",
+      "before": {
+        "on": "2025-12-31",
+        "filed": "2026-02-23",
+        "value": 161425616.0
+      },
+      "after": {
+        "on": "2026-03-31",
+        "filed": "2026-05-08",
+        "value": 301675323.0
+      },
+      "ratio": 1.8688194010051045,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [
+        {
+          "type": "stock_and_cash_mergers",
+          "process_date": "2026-02-02",
+          "acquirer_symbol": "RYN",
+          "acquiree_symbol": "PCH",
+          "acquirer_rate": 1.8185,
+          "acquiree_rate": 1
+        },
+        {
+          "type": "stock_and_cash_mergers",
+          "process_date": "2026-02-03",
+          "acquirer_symbol": "RYN",
+          "acquiree_symbol": "PCH",
+          "acquirer_rate": 1.8185,
+          "acquiree_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "stock_and_cash_mergers"
+      ]
+    },
+    {
+      "keys": [
+        "DOCU"
+      ],
+      "company": "0001261333",
+      "source": "engine tag",
+      "before": {
+        "on": "2018-04-30",
+        "filed": "2018-06-08",
+        "value": 36775658.0
+      },
+      "after": {
+        "on": "2018-07-31",
+        "filed": "2018-09-06",
+        "value": 156785672.0
+      },
+      "ratio": 4.263300251487003,
+      "nearest": 4.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "AVTR"
+      ],
+      "company": "0001722482",
+      "source": "engine tag",
+      "before": {
+        "on": "2018-12-31",
+        "filed": "2019-08-06",
+        "value": 132800000.0
+      },
+      "after": {
+        "on": "2019-06-30",
+        "filed": "2019-08-06",
+        "value": 568800000.0
+      },
+      "ratio": 4.283132530120482,
+      "nearest": 4.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "CHFC"
+      ],
+      "company": "0000019612",
+      "source": "cover page",
+      "before": {
+        "on": "2019-07-26",
+        "filed": "2019-07-31",
+        "value": 71558755.0
+      },
+      "after": {
+        "on": "2019-11-08",
+        "filed": "2019-11-12",
+        "value": 153406792.0
+      },
+      "ratio": 2.143787884515319,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "CZR@2020-07-24"
+      ],
+      "company": "0000858339",
+      "source": "engine tag",
+      "before": {
+        "on": "2016-12-31",
+        "filed": "2018-03-08",
+        "value": 150000000.0
+      },
+      "after": {
+        "on": "2017-12-31",
+        "filed": "2018-03-08",
+        "value": 696000000.0
+      },
+      "ratio": 4.64,
+      "nearest": 5.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "CHFC"
+      ],
+      "company": "0000019612",
+      "source": "engine tag",
+      "before": {
+        "on": "2019-06-30",
+        "filed": "2019-07-31",
+        "value": 71558755.0
+      },
+      "after": {
+        "on": "2019-08-01",
+        "filed": "2019-11-12",
+        "value": 153500000.0
+      },
+      "ratio": 2.145090422548576,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "UBER"
+      ],
+      "company": "0001543151",
+      "source": "engine tag",
+      "before": {
+        "on": "2019-03-31",
+        "filed": "2019-06-04",
+        "value": 457833000.0
+      },
+      "after": {
+        "on": "2019-06-30",
+        "filed": "2019-08-09",
+        "value": 1697614000.0
+      },
+      "ratio": 3.70793280519316,
+      "nearest": 4.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "ARES"
+      ],
+      "company": "0001176948",
+      "source": "engine tag",
+      "before": {
+        "on": "2019-12-31",
+        "filed": "2020-02-28",
+        "value": 115243029.0
+      },
+      "after": {
+        "on": "2020-03-31",
+        "filed": "2020-05-08",
+        "value": 247574364.0
+      },
+      "ratio": 2.148280604460683,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "VRT"
+      ],
+      "company": "0001674101",
+      "source": "engine tag",
+      "before": {
+        "on": "2019-12-31",
+        "filed": "2020-05-07",
+        "value": 118261955.0
+      },
+      "after": {
+        "on": "2020-03-31",
+        "filed": "2020-05-07",
+        "value": 328411705.0
+      },
+      "ratio": 2.776985252780575,
+      "nearest": 3.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "SNX"
+      ],
+      "company": "0001177394",
+      "source": "cover page",
+      "before": {
+        "on": "2021-06-30",
+        "filed": "2021-07-07",
+        "value": 51934555.0
+      },
+      "after": {
+        "on": "2021-09-30",
+        "filed": "2021-10-05",
+        "value": 96008186.0
+      },
+      "ratio": 1.8486378866633209,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "SPN"
+      ],
+      "company": "0000886835",
+      "source": "cover page",
+      "before": {
+        "on": "2019-11-01",
+        "filed": "2019-11-06",
+        "value": 146849439.0
+      },
+      "after": {
+        "on": "2020-02-25",
+        "filed": "2020-02-28",
+        "value": 15798428.0
+      },
+      "ratio": 0.10758248793854773,
+      "nearest": 0.1,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "TNDM"
+      ],
+      "company": "0001438133",
+      "source": "engine tag",
+      "before": {
+        "on": "2017-09-30",
+        "filed": "2017-10-26",
+        "value": 5487000.0
+      },
+      "after": {
+        "on": "2017-12-31",
+        "filed": "2018-03-01",
+        "value": 10119000.0
+      },
+      "ratio": 1.8441771459814107,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [
+        {
+          "type": "reverse_splits",
+          "ex_date": "2017-10-10",
+          "process_date": "2017-10-10",
+          "symbol": "TNDM",
+          "old_rate": 10,
+          "new_rate": 1
+        }
+      ],
+      "alpaca_types": [
+        "reverse_splits"
+      ]
+    },
+    {
+      "keys": [
+        "ILG"
+      ],
+      "company": "0001434620",
+      "source": "cover page",
+      "before": {
+        "on": "2016-05-04",
+        "filed": "2016-05-10",
+        "value": 58026708.0
+      },
+      "after": {
+        "on": "2016-08-02",
+        "filed": "2016-08-05",
+        "value": 125130750.0
+      },
+      "ratio": 2.1564337235881106,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "TNDM"
+      ],
+      "company": "0001438133",
+      "source": "engine tag",
+      "before": {
+        "on": "2017-12-31",
+        "filed": "2018-03-01",
+        "value": 10119000.0
+      },
+      "after": {
+        "on": "2018-03-31",
+        "filed": "2018-04-26",
+        "value": 46636000.0
+      },
+      "ratio": 4.6087558059096745,
+      "nearest": 5.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "CHFC"
+      ],
+      "company": "0000019612",
+      "source": "cover page",
+      "before": {
+        "on": "2016-07-21",
+        "filed": "2016-07-28",
+        "value": 38268487.0
+      },
+      "after": {
+        "on": "2016-11-04",
+        "filed": "2016-11-09",
+        "value": 70546621.0
+      },
+      "ratio": 1.8434651205311565,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "RCM"
+      ],
+      "company": "0001472595",
+      "source": "engine tag",
+      "before": {
+        "on": "2020-12-31",
+        "filed": "2021-02-18",
+        "value": 121144038.0
+      },
+      "after": {
+        "on": "2021-03-31",
+        "filed": "2021-05-04",
+        "value": 261301541.0
+      },
+      "ratio": 2.1569492425207093,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "CHFC"
+      ],
+      "company": "0000019612",
+      "source": "engine tag",
+      "before": {
+        "on": "2016-06-30",
+        "filed": "2016-07-28",
+        "value": 38267118.0
+      },
+      "after": {
+        "on": "2016-09-30",
+        "filed": "2016-11-09",
+        "value": 70497027.0
+      },
+      "ratio": 1.842235075032303,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "TLN"
+      ],
+      "company": "0001622536",
+      "source": "engine tag",
+      "before": {
+        "on": "2016-09-30",
+        "filed": "2016-11-10",
+        "value": 128529000.0
+      },
+      "after": {
+        "on": "2023-05-17",
+        "filed": "2025-02-28",
+        "value": 59028843.0
+      },
+      "ratio": 0.45926478071096793,
+      "nearest": 0.5,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "EVHC"
+      ],
+      "company": "0001678531",
+      "source": "engine tag",
+      "before": {
+        "on": "2015-12-31",
+        "filed": "2017-03-01",
+        "value": 54294000.0
+      },
+      "after": {
+        "on": "2016-12-31",
+        "filed": "2017-03-01",
+        "value": 117478000.0
+      },
+      "ratio": 2.1637381662798836,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "CIVI"
+      ],
+      "company": "0001509589",
+      "source": "cover page",
+      "before": {
+        "on": "2021-10-25",
+        "filed": "2021-10-29",
+        "value": 30861324.0
+      },
+      "after": {
+        "on": "2022-03-04",
+        "filed": "2022-03-09",
+        "value": 84937154.0
+      },
+      "ratio": 2.7522200278899245,
+      "nearest": 3.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "PCG"
+      ],
+      "company": "0001004980",
+      "source": "cover page",
+      "before": {
+        "on": "2020-04-27",
+        "filed": "2020-05-01",
+        "value": 529785896.0
+      },
+      "after": {
+        "on": "2020-07-27",
+        "filed": "2020-07-30",
+        "value": 1941473377.0
+      },
+      "ratio": 3.66463771810188,
+      "nearest": 4.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "LHCG"
+      ],
+      "company": "0001303313",
+      "source": "engine tag",
+      "before": {
+        "on": "2012-12-31",
+        "filed": "2013-03-18",
+        "value": 16925733.0
+      },
+      "after": {
+        "on": "2018-12-31",
+        "filed": "2020-02-27",
+        "value": 30805919.0
+      },
+      "ratio": 1.8200641000304094,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "SBRA"
+      ],
+      "company": "0001492298",
+      "source": "cover page",
+      "before": {
+        "on": "2017-07-26",
+        "filed": "2017-08-02",
+        "value": 65437678.0
+      },
+      "after": {
+        "on": "2017-10-30",
+        "filed": "2017-11-01",
+        "value": 178232213.0
+      },
+      "ratio": 2.7236940314416413,
+      "nearest": 3.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "AM"
+      ],
+      "company": "0001623925",
+      "source": "cover page",
+      "before": {
+        "on": "2019-02-08",
+        "filed": "2019-02-13",
+        "value": 186235845.0
+      },
+      "after": {
+        "on": "2019-04-26",
+        "filed": "2019-05-01",
+        "value": 506847308.0
+      },
+      "ratio": 2.721534664822446,
+      "nearest": 3.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "ILG"
+      ],
+      "company": "0001434620",
+      "source": "engine tag",
+      "before": {
+        "on": "2016-03-31",
+        "filed": "2016-05-10",
+        "value": 58000000.0
+      },
+      "after": {
+        "on": "2016-06-30",
+        "filed": "2016-08-05",
+        "value": 126800000.0
+      },
+      "ratio": 2.1862068965517243,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "VNOM"
+      ],
+      "company": "0001602065",
+      "source": "cover page",
+      "before": {
+        "on": "2018-04-27",
+        "filed": "2018-05-02",
+        "value": 113882045.0
+      },
+      "after": {
+        "on": "2018-08-03",
+        "filed": "2018-08-09",
+        "value": 51550777.0
+      },
+      "ratio": 0.45266817082534827,
+      "nearest": 0.5,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "OKE"
+      ],
+      "company": "0001039684",
+      "source": "engine tag",
+      "before": {
+        "on": "2017-03-31",
+        "filed": "2017-05-03",
+        "value": 210906018.0
+      },
+      "after": {
+        "on": "2017-06-30",
+        "filed": "2017-08-02",
+        "value": 380004718.0
+      },
+      "ratio": 1.801772759277073,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "OKE"
+      ],
+      "company": "0001039684",
+      "source": "cover page",
+      "before": {
+        "on": "2017-04-24",
+        "filed": "2017-05-03",
+        "value": 210909327.0
+      },
+      "after": {
+        "on": "2017-07-24",
+        "filed": "2017-08-02",
+        "value": 380008256.0
+      },
+      "ratio": 1.8017612658732727,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": true,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    },
+    {
+      "keys": [
+        "NXT"
+      ],
+      "company": "0001852131",
+      "source": "cover page",
+      "before": {
+        "on": "2023-10-31",
+        "filed": "2023-11-07",
+        "value": 62096475.0
+      },
+      "after": {
+        "on": "2024-01-31",
+        "filed": "2024-02-07",
+        "value": 136542423.0
+      },
+      "ratio": 2.198875588348614,
+      "nearest": 2.0,
+      "band": "5 to 10%",
+      "a_member_then": false,
+      "alpaca_between_the_counts": [],
+      "alpaca_types": []
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "run": {
+    "repo_commit": "51b6235bdafcd7ae8f3d77e44923de81d5334e41",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "counts of filing days only; no price, return or score is read or computed",
+  "the_table_as_found": "the three rows are in the table",
+  "rows_in_the_table": {
+    "BKH": [
+      [
+        "0001130464",
+        "2016-01-04",
+        "2026-12-01"
+      ]
+    ],
+    "NWE": [
+      [
+        "0000073088",
+        "2016-01-04",
+        "2023-10-01"
+      ],
+      [
+        "0001993004",
+        "2023-10-02",
+        "2026-12-01"
+      ]
+    ]
+  },
+  "the_number_each_has_today": {
+    "BKH": null,
+    "NWE": null
+  },
+  "reports_in_each_facts_file": {
+    "0001130464": {
+      "reports": 66,
+      "first": "2010-08-06",
+      "last": "2026-11-05"
+    },
+    "0000073088": {
+      "reports": 53,
+      "first": "2010-07-29",
+      "last": "2023-10-27"
+    },
+    "0001993004": {
+      "reports": 13,
+      "first": "2023-10-27",
+      "last": "2026-11-05"
+    }
+  },
+  "each": {
+    "BKH": {
+      "sp400": {
+        "by_group": {
+          "all": {
+            "member_months": 132,
+            "meant_a_number_with_the_keys_rows_left_out": 0,
+            "means_a_number": 132,
+            "the_number_has_a_facts_file": 132,
+            "an_annual_report_filed_by_the_as_of_day": 132,
+            "a_year_of_quarters_filed_by_the_as_of_day": 132
+          },
+          "entered_before_2021_09": {
+            "member_months": 68,
+            "meant_a_number_with_the_keys_rows_left_out": 0,
+            "means_a_number": 68,
+            "the_number_has_a_facts_file": 68,
+            "an_annual_report_filed_by_the_as_of_day": 68,
+            "a_year_of_quarters_filed_by_the_as_of_day": 68
+          },
+          "entered_from_2021_09": {
+            "member_months": 64,
+            "meant_a_number_with_the_keys_rows_left_out": 0,
+            "means_a_number": 64,
+            "the_number_has_a_facts_file": 64,
+            "an_annual_report_filed_by_the_as_of_day": 64,
+            "a_year_of_quarters_filed_by_the_as_of_day": 64
+          }
+        },
+        "member_months_by_number": {
+          "0001130464": 132
+        }
+      }
+    },
+    "NWE": {
+      "sp400": {
+        "by_group": {
+          "all": {
+            "member_months": 123,
+            "meant_a_number_with_the_keys_rows_left_out": 0,
+            "means_a_number": 123,
+            "the_number_has_a_facts_file": 123,
+            "an_annual_report_filed_by_the_as_of_day": 119,
+            "a_year_of_quarters_filed_by_the_as_of_day": 114
+          },
+          "entered_before_2021_09": {
+            "member_months": 59,
+            "meant_a_number_with_the_keys_rows_left_out": 0,
+            "means_a_number": 59,
+            "the_number_has_a_facts_file": 59,
+            "an_annual_report_filed_by_the_as_of_day": 59,
+            "a_year_of_quarters_filed_by_the_as_of_day": 59
+          },
+          "entered_from_2021_09": {
+            "member_months": 64,
+            "meant_a_number_with_the_keys_rows_left_out": 0,
+            "means_a_number": 64,
+            "the_number_has_a_facts_file": 64,
+            "an_annual_report_filed_by_the_as_of_day": 60,
+            "a_year_of_quarters_filed_by_the_as_of_day": 55
+          }
+        },
+        "member_months_by_number": {
+          "0000073088": 85,
+          "0001993004": 38
+        },
+        "months_entered_from_the_change_of_2_october_2023": {
+          "months": 38,
+          "as_they_are": {
+            "an_annual_report": 34,
+            "a_year_of_quarters": 29
+          },
+          "if_the_earlier_companys_reports_were_carried_on": {
+            "an_annual_report": 38,
+            "a_year_of_quarters": 38
+          }
+        }
+      }
+    }
+  }
+}

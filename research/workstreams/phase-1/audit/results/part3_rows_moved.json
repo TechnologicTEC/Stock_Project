@@ -1,0 +1,742 @@
+{
+  "rule": "this script's docstring, written before it was run",
+  "settings": {
+    "validation_months (P1-G7, P1-G8)": {
+      "as at 9a46033, 21 trading days": {
+        "rows": 15607,
+        "rows_that_differ": 52,
+        "one_side_only": 0,
+        "largest_gap_points": 6.371643598334973,
+        "by_key": {
+          "BG": 1,
+          "BNY": 31,
+          "BWA": 1,
+          "COR": 1,
+          "DHR": 1,
+          "DOC": 7,
+          "EXC": 2,
+          "FRT": 1,
+          "GE": 3,
+          "LH": 1,
+          "LIN": 1,
+          "MMM": 1,
+          "T": 1
+        },
+        "the_tables_that_changed_for_each_key": {
+          "BNY": [
+            "dividends_of_others"
+          ],
+          "COR": [
+            "dividends_of_others"
+          ],
+          "FRT": [
+            "dividends_twice"
+          ],
+          "EXC": [
+            "no_list"
+          ],
+          "DOC": [
+            "dividends_of_others",
+            "fixes"
+          ],
+          "T": [
+            "no_list"
+          ],
+          "GE": [
+            "dividends_twice",
+            "no_list"
+          ],
+          "LIN": [
+            "dividends_twice"
+          ],
+          "LH": [
+            "no_list"
+          ],
+          "BWA": [
+            "no_list"
+          ],
+          "BG": [
+            "dividends_twice"
+          ],
+          "DHR": [
+            "fixes",
+            "no_list"
+          ],
+          "MMM": [
+            "no_list"
+          ]
+        },
+        "keys_with_no_changed_table": []
+      },
+      "as at 9a46033, 63 trading days": {
+        "rows": 14601,
+        "rows_that_differ": 88,
+        "one_side_only": 0,
+        "largest_gap_points": 6.920248489592872,
+        "by_key": {
+          "BG": 3,
+          "BNY": 29,
+          "BWA": 4,
+          "COR": 1,
+          "DHR": 3,
+          "DOC": 25,
+          "EXC": 3,
+          "FRT": 2,
+          "GE": 6,
+          "LH": 3,
+          "LIN": 3,
+          "MMM": 3,
+          "T": 3
+        },
+        "the_tables_that_changed_for_each_key": {
+          "BNY": [
+            "dividends_of_others"
+          ],
+          "COR": [
+            "dividends_of_others"
+          ],
+          "DOC": [
+            "dividends_of_others",
+            "fixes"
+          ],
+          "FRT": [
+            "dividends_twice"
+          ],
+          "EXC": [
+            "no_list"
+          ],
+          "T": [
+            "no_list"
+          ],
+          "GE": [
+            "dividends_twice",
+            "no_list"
+          ],
+          "LIN": [
+            "dividends_twice"
+          ],
+          "BWA": [
+            "no_list"
+          ],
+          "LH": [
+            "no_list"
+          ],
+          "BG": [
+            "dividends_twice"
+          ],
+          "DHR": [
+            "fixes",
+            "no_list"
+          ],
+          "MMM": [
+            "no_list"
+          ]
+        },
+        "keys_with_no_changed_table": []
+      },
+      "as at d6117ae, 21 trading days": {
+        "rows": 15607,
+        "rows_that_differ": 52,
+        "one_side_only": 0,
+        "largest_gap_points": 6.371643598334973,
+        "by_key": {
+          "BG": 1,
+          "BNY": 31,
+          "BWA": 1,
+          "COR": 1,
+          "DHR": 1,
+          "DOC": 7,
+          "EXC": 2,
+          "FRT": 1,
+          "GE": 3,
+          "LH": 1,
+          "LIN": 1,
+          "MMM": 1,
+          "T": 1
+        },
+        "the_tables_that_changed_for_each_key": {
+          "BNY": [
+            "dividends_of_others"
+          ],
+          "COR": [
+            "dividends_of_others"
+          ],
+          "FRT": [
+            "dividends_twice"
+          ],
+          "EXC": [
+            "no_list"
+          ],
+          "DOC": [
+            "dividends_of_others",
+            "fixes"
+          ],
+          "T": [
+            "no_list"
+          ],
+          "GE": [
+            "dividends_twice",
+            "no_list"
+          ],
+          "LIN": [
+            "dividends_twice"
+          ],
+          "LH": [
+            "no_list"
+          ],
+          "BWA": [
+            "no_list"
+          ],
+          "BG": [
+            "dividends_twice"
+          ],
+          "DHR": [
+            "fixes",
+            "no_list"
+          ],
+          "MMM": [
+            "no_list"
+          ]
+        },
+        "keys_with_no_changed_table": []
+      },
+      "as at d6117ae, 63 trading days": {
+        "rows": 14601,
+        "rows_that_differ": 88,
+        "one_side_only": 0,
+        "largest_gap_points": 6.920248489592872,
+        "by_key": {
+          "BG": 3,
+          "BNY": 29,
+          "BWA": 4,
+          "COR": 1,
+          "DHR": 3,
+          "DOC": 25,
+          "EXC": 3,
+          "FRT": 2,
+          "GE": 6,
+          "LH": 3,
+          "LIN": 3,
+          "MMM": 3,
+          "T": 3
+        },
+        "the_tables_that_changed_for_each_key": {
+          "BNY": [
+            "dividends_of_others"
+          ],
+          "COR": [
+            "dividends_of_others"
+          ],
+          "DOC": [
+            "dividends_of_others",
+            "fixes"
+          ],
+          "FRT": [
+            "dividends_twice"
+          ],
+          "EXC": [
+            "no_list"
+          ],
+          "T": [
+            "no_list"
+          ],
+          "GE": [
+            "dividends_twice",
+            "no_list"
+          ],
+          "LIN": [
+            "dividends_twice"
+          ],
+          "BWA": [
+            "no_list"
+          ],
+          "LH": [
+            "no_list"
+          ],
+          "BG": [
+            "dividends_twice"
+          ],
+          "DHR": [
+            "fixes",
+            "no_list"
+          ],
+          "MMM": [
+            "no_list"
+          ]
+        },
+        "keys_with_no_changed_table": []
+      },
+      "as at d6117ae, 126 trading days": {
+        "rows": 12589,
+        "rows_that_differ": 103,
+        "one_side_only": 0,
+        "largest_gap_points": 6.983625024868136,
+        "by_key": {
+          "BG": 5,
+          "BNY": 25,
+          "BWA": 7,
+          "COR": 1,
+          "DHR": 6,
+          "DOC": 25,
+          "EXC": 4,
+          "FRT": 2,
+          "GE": 8,
+          "LH": 6,
+          "LIN": 6,
+          "MMM": 2,
+          "T": 6
+        },
+        "the_tables_that_changed_for_each_key": {
+          "BNY": [
+            "dividends_of_others"
+          ],
+          "COR": [
+            "dividends_of_others"
+          ],
+          "DOC": [
+            "dividends_of_others",
+            "fixes"
+          ],
+          "EXC": [
+            "no_list"
+          ],
+          "FRT": [
+            "dividends_twice"
+          ],
+          "T": [
+            "no_list"
+          ],
+          "GE": [
+            "dividends_twice",
+            "no_list"
+          ],
+          "LIN": [
+            "dividends_twice"
+          ],
+          "BWA": [
+            "no_list"
+          ],
+          "LH": [
+            "no_list"
+          ],
+          "BG": [
+            "dividends_twice"
+          ],
+          "DHR": [
+            "fixes",
+            "no_list"
+          ],
+          "MMM": [
+            "no_list"
+          ]
+        },
+        "keys_with_no_changed_table": []
+      }
+    },
+    "discovery_and_validation_months (P1-C4, P1-G9, P1-G10)": {
+      "as at 7eed241, 21 trading days": {
+        "rows": 50953,
+        "rows_that_differ": 58,
+        "one_side_only": 0,
+        "largest_gap_points": 1.927244483524703,
+        "by_key": {
+          "COR": 24,
+          "DHR": 1,
+          "DOC": 29,
+          "EXC": 2,
+          "GE": 1,
+          "T": 1
+        },
+        "the_tables_that_changed_for_each_key": {
+          "DOC": [
+            "dividends_of_others"
+          ],
+          "COR": [
+            "dividends_of_others"
+          ],
+          "GE": [
+            "no_list"
+          ],
+          "EXC": [
+            "no_list"
+          ],
+          "T": [
+            "no_list"
+          ],
+          "DHR": [
+            "no_list"
+          ]
+        },
+        "keys_with_no_changed_table": []
+      },
+      "as at 7eed241, 63 trading days": {
+        "rows": 48937,
+        "rows_that_differ": 168,
+        "one_side_only": 0,
+        "largest_gap_points": 3.2513896443212786,
+        "by_key": {
+          "COR": 69,
+          "DHR": 3,
+          "DOC": 87,
+          "EXC": 3,
+          "GE": 3,
+          "T": 3
+        },
+        "the_tables_that_changed_for_each_key": {
+          "COR": [
+            "dividends_of_others"
+          ],
+          "DOC": [
+            "dividends_of_others"
+          ],
+          "GE": [
+            "no_list"
+          ],
+          "EXC": [
+            "no_list"
+          ],
+          "T": [
+            "no_list"
+          ],
+          "DHR": [
+            "no_list"
+          ]
+        },
+        "keys_with_no_changed_table": []
+      },
+      "as at 7eed241, 126 trading days": {
+        "rows": 45410,
+        "rows_that_differ": 180,
+        "one_side_only": 0,
+        "largest_gap_points": 10.46839444110693,
+        "by_key": {
+          "COR": 66,
+          "DHR": 6,
+          "DOC": 90,
+          "EXC": 4,
+          "GE": 6,
+          "MAC": 2,
+          "T": 6
+        },
+        "the_tables_that_changed_for_each_key": {
+          "COR": [
+            "dividends_of_others"
+          ],
+          "DOC": [
+            "dividends_of_others"
+          ],
+          "GE": [
+            "no_list"
+          ],
+          "MAC": [
+            "dividends_filed"
+          ],
+          "EXC": [
+            "no_list"
+          ],
+          "T": [
+            "no_list"
+          ],
+          "DHR": [
+            "no_list"
+          ]
+        },
+        "keys_with_no_changed_table": []
+      },
+      "as at 522426b, 21 trading days": {
+        "rows": 50953,
+        "rows_that_differ": 5,
+        "one_side_only": 0,
+        "largest_gap_points": 1.107351921697063,
+        "by_key": {
+          "DHR": 1,
+          "EXC": 2,
+          "GE": 1,
+          "T": 1
+        },
+        "the_tables_that_changed_for_each_key": {
+          "GE": [
+            "no_list"
+          ],
+          "EXC": [
+            "no_list"
+          ],
+          "T": [
+            "no_list"
+          ],
+          "DHR": [
+            "no_list"
+          ]
+        },
+        "keys_with_no_changed_table": []
+      }
+    }
+  },
+  "the_door_tables_changed": {
+    "9a46033": {
+      "rulings": [],
+      "pieces": [
+        "COR@2021-12-28",
+        "DOC@2024-03-01"
+      ],
+      "fixes": [
+        "AIV",
+        "APD",
+        "CAG",
+        "CIVI",
+        "CUZ",
+        "DD",
+        "DELL",
+        "DHR",
+        "DOC",
+        "DOV",
+        "DWDP",
+        "DXC",
+        "EBS",
+        "FMC",
+        "FTV",
+        "HON",
+        "HPE",
+        "HSIC",
+        "MET",
+        "TT",
+        "VFC",
+        "VNO",
+        "XRX"
+      ],
+      "dividends_twice": [
+        "AAN",
+        "AIV",
+        "APA",
+        "BG",
+        "CHRD",
+        "DHC",
+        "F",
+        "FRT",
+        "GE",
+        "LIN",
+        "MRVL",
+        "NBR",
+        "NLY",
+        "SLG",
+        "STX",
+        "SVC",
+        "TDG",
+        "TPL",
+        "UFPI",
+        "XEL"
+      ],
+      "no_list": [
+        "ARMK",
+        "BDX",
+        "BFH",
+        "BWA",
+        "CTVA",
+        "DHR",
+        "DTE",
+        "EHC",
+        "EXC",
+        "FDX",
+        "FLEX",
+        "FTI",
+        "FTV",
+        "GE",
+        "J",
+        "LH",
+        "MIDD",
+        "MMM",
+        "POST",
+        "T",
+        "VAR",
+        "WDC",
+        "WOR",
+        "XPO"
+      ],
+      "dividends_of_others": [
+        "BNY",
+        "CADE",
+        "COR",
+        "DOC"
+      ],
+      "dividends_filed": [
+        "MAC"
+      ],
+      "spin_off_factor_files_left_out": [
+        "spin_off_as_is_first_closes.json",
+        "spin_off_closes_by_rule.json",
+        "spin_off_closes_by_changed_rule.json",
+        "spin_off_no_list_first_closes.json",
+        "big_steps_first_closes.json",
+        "seven_first_closes.json",
+        "seven_closes_on_the_day.json"
+      ]
+    },
+    "d6117ae": {
+      "rulings": [],
+      "pieces": [
+        "COR@2021-12-28",
+        "DOC@2024-03-01"
+      ],
+      "fixes": [
+        "AIV",
+        "APD",
+        "CAG",
+        "CUZ",
+        "DD",
+        "DELL",
+        "DHR",
+        "DOC",
+        "DOV",
+        "DWDP",
+        "DXC",
+        "EBS",
+        "FMC",
+        "FTV",
+        "HON",
+        "HPE",
+        "HSIC",
+        "MET",
+        "TT",
+        "VFC",
+        "VNO",
+        "XRX"
+      ],
+      "dividends_twice": [
+        "AAN",
+        "AIV",
+        "APA",
+        "BG",
+        "CHRD",
+        "DHC",
+        "F",
+        "FRT",
+        "GE",
+        "LIN",
+        "MRVL",
+        "NBR",
+        "NLY",
+        "SLG",
+        "STX",
+        "SVC",
+        "TDG",
+        "TPL",
+        "UFPI",
+        "XEL"
+      ],
+      "no_list": [
+        "ARMK",
+        "BDX",
+        "BFH",
+        "BWA",
+        "CTVA",
+        "DHR",
+        "DTE",
+        "EHC",
+        "EXC",
+        "FDX",
+        "FLEX",
+        "FTI",
+        "FTV",
+        "GE",
+        "J",
+        "LH",
+        "MIDD",
+        "MMM",
+        "POST",
+        "T",
+        "VAR",
+        "WDC",
+        "WOR",
+        "XPO"
+      ],
+      "dividends_of_others": [
+        "BNY",
+        "CADE",
+        "COR",
+        "DOC"
+      ],
+      "dividends_filed": [
+        "MAC"
+      ],
+      "spin_off_factor_files_left_out": [
+        "spin_off_as_is_first_closes.json",
+        "spin_off_closes_by_rule.json",
+        "spin_off_closes_by_changed_rule.json",
+        "spin_off_no_list_first_closes.json",
+        "big_steps_first_closes.json",
+        "seven_first_closes.json",
+        "seven_closes_on_the_day.json"
+      ]
+    },
+    "7eed241": {
+      "rulings": [],
+      "pieces": [],
+      "fixes": [],
+      "dividends_twice": [],
+      "no_list": [
+        "BDX",
+        "BFH",
+        "DHR",
+        "EXC",
+        "FLEX",
+        "GE",
+        "POST",
+        "T"
+      ],
+      "dividends_of_others": [
+        "CADE",
+        "COR",
+        "DOC"
+      ],
+      "dividends_filed": [
+        "MAC"
+      ],
+      "spin_off_factor_files_left_out": [
+        "seven_first_closes.json",
+        "seven_closes_on_the_day.json"
+      ]
+    },
+    "522426b": {
+      "rulings": [],
+      "pieces": [],
+      "fixes": [],
+      "dividends_twice": [],
+      "no_list": [
+        "BDX",
+        "BFH",
+        "DHR",
+        "EXC",
+        "FLEX",
+        "GE",
+        "POST",
+        "T"
+      ],
+      "dividends_of_others": [
+        "CADE"
+      ],
+      "dividends_filed": [],
+      "spin_off_factor_files_left_out": [
+        "seven_first_closes.json",
+        "seven_closes_on_the_day.json"
+      ]
+    }
+  },
+  "p1_g7_six_counts_on_the_tables_as_at_9a46033": {
+    "plain, 21 trading days, the platform's t": 18,
+    "sticky, 21 trading days, the platform's t": 23,
+    "plain, 63 trading days, the platform's t": 0,
+    "plain, 63 trading days, the Newey-West t": 20,
+    "sticky, 63 trading days, the platform's t": 9,
+    "sticky, 63 trading days, the Newey-West t": 40
+  },
+  "p1_g7_saved_six_counts": {
+    "plain, 21 trading days, the platform's t": 18,
+    "sticky, 21 trading days, the platform's t": 23,
+    "plain, 63 trading days, the platform's t": 0,
+    "plain, 63 trading days, the Newey-West t": 20,
+    "sticky, 63 trading days, the platform's t": 9,
+    "sticky, 63 trading days, the Newey-West t": 40
+  },
+  "the_tables_as_at_9a46033_give_the_saved_counts": true,
+  "minutes": 3.95
+}

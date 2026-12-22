@@ -1,0 +1,412 @@
+{
+  "run": {
+    "repo_commit": "58342836b030d2481b9794b2e86842e47995f92e",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "the cited terms of eight events, each sentence checked against its saved document; nothing is applied to a series",
+  "events": 8,
+  "in_a_table": 8,
+  "new_listings": 3,
+  "companies_that_already_trade": 5,
+  "not_in_a_table": [],
+  "tables": [
+    "spin_off_terms_seven_new.csv",
+    "spin_off_terms_seven_trading.csv"
+  ],
+  "each": [
+    {
+      "key": "BFH",
+      "day": "2021-11-08",
+      "kind": "a new listing",
+      "company": "Loyalty Ventures Inc.",
+      "symbol": "LYLT",
+      "cik": "0001870997",
+      "rate": "2/5",
+      "rate_as_a_number": 0.4,
+      "rate_is_approximate": false,
+      "the_arithmetic": null,
+      "rates": [
+        {
+          "rate": "2/5",
+          "in_words": true,
+          "filer": "0001101215",
+          "accession": "0001101215-21-000188",
+          "document": "form_8-k.htm",
+          "says": "ADS stockholders of record received one share of Loyalty Ventures common stock for every two and a half shares of ADS common stock.",
+          "sentence_in_its_document": true,
+          "figure_in_its_sentence": true
+        }
+      ],
+      "one_distribution": null,
+      "the_day": null,
+      "symbol_sentence": {
+        "filer": "0001870997",
+        "accession": "0001870997-21-000009",
+        "document": "form_8-k.htm",
+        "says": "Following the Distribution, Loyalty Ventures became an independent, publicly-traded company with its common stock listed under the symbol \u201cLYLT\u201d on the Nasdaq Global Select Market",
+        "sentence_in_its_document": true,
+        "the_symbol_is_a_word_of_it": true
+      },
+      "symbol_source": "a saved sentence",
+      "the_labs_universe_table_carries_the_symbol_under": [],
+      "secs_list": {
+        "first_copy_from_the_day": "2021-12-01",
+        "cik": "0001870997",
+        "name": "Loyalty Ventures Inc."
+      },
+      "names_agree": true,
+      "in_a_table": true,
+      "lacks": []
+    },
+    {
+      "key": "EXC",
+      "day": "2022-02-02",
+      "kind": "a new listing",
+      "company": "Constellation Energy Corporation",
+      "symbol": "CEG",
+      "cik": "0001868275",
+      "rate": "1/3",
+      "rate_as_a_number": 0.3333333333333333,
+      "rate_is_approximate": false,
+      "the_arithmetic": null,
+      "rates": [
+        {
+          "rate": "1/3",
+          "in_words": true,
+          "filer": "0001109357",
+          "accession": "0001104659-22-010604",
+          "document": "tm224978d1_8k.htm",
+          "says": "Each Exelon shareholder received one share of Constellation\u2019s common stock for every three shares of Exelon common stock held by such shareholder",
+          "sentence_in_its_document": true,
+          "figure_in_its_sentence": true
+        }
+      ],
+      "one_distribution": null,
+      "the_day": null,
+      "symbol_sentence": {
+        "filer": "0001868275",
+        "accession": "0001104659-22-010603",
+        "document": "tm224960d4_8k.htm",
+        "says": "CONSTELLATION ENERGY CORPORATION Common Stock, without par value CEG The Nasdaq Stock Market LLC",
+        "sentence_in_its_document": true,
+        "the_symbol_is_a_word_of_it": true
+      },
+      "symbol_source": "a saved sentence",
+      "the_labs_universe_table_carries_the_symbol_under": [],
+      "secs_list": {
+        "first_copy_from_the_day": "2022-03-01",
+        "cik": "0001868275",
+        "name": "Constellation Energy Corp"
+      },
+      "names_agree": true,
+      "in_a_table": true,
+      "lacks": []
+    },
+    {
+      "key": "DHR",
+      "day": "2023-10-02",
+      "kind": "a new listing",
+      "company": "Veralto Corporation",
+      "symbol": "VLTO",
+      "cik": "0001967680",
+      "rate": "1/3",
+      "rate_as_a_number": 0.3333333333333333,
+      "rate_is_approximate": false,
+      "the_arithmetic": null,
+      "rates": [
+        {
+          "rate": "1/3",
+          "in_words": true,
+          "filer": "0001967680",
+          "accession": "0001967680-23-000005",
+          "document": "vlto-20230927.htm",
+          "says": "who received one share of Veralto common stock for every three shares of Danaher common stock held as of the Record Date.",
+          "sentence_in_its_document": true,
+          "figure_in_its_sentence": true
+        }
+      ],
+      "one_distribution": null,
+      "the_day": null,
+      "symbol_sentence": {
+        "filer": "0001967680",
+        "accession": "0001967680-23-000005",
+        "document": "vlto-20230927.htm",
+        "says": "Veralto is now a separate public company trading under the symbol \u201cVLTO\u201d on the New York Stock Exchange.",
+        "sentence_in_its_document": true,
+        "the_symbol_is_a_word_of_it": true
+      },
+      "symbol_source": "a saved sentence",
+      "the_labs_universe_table_carries_the_symbol_under": [],
+      "secs_list": {
+        "first_copy_from_the_day": "2023-10-03",
+        "cik": "0001967680",
+        "name": "Veralto Corp"
+      },
+      "names_agree": true,
+      "in_a_table": true,
+      "lacks": []
+    },
+    {
+      "key": "GE",
+      "day": "2019-02-25",
+      "kind": "a company that already trades",
+      "company": "Westinghouse Air Brake Technologies Corporation",
+      "symbol": "WAB",
+      "cik": "0000943452",
+      "rate": "0.005403",
+      "rate_as_a_number": 0.005403,
+      "rate_is_approximate": true,
+      "the_arithmetic": null,
+      "rates": [
+        {
+          "rate": "0.005403",
+          "in_words": false,
+          "filer": "0000040545",
+          "accession": "0000950103-19-001836",
+          "document": "dp102173_8k.htm",
+          "says": "GE stockholders would receive approximately 0.005403 of a share of Wabtec common stock for each share of GE common stock held as of the record date for the Distribution",
+          "sentence_in_its_document": true,
+          "figure_in_its_sentence": true
+        }
+      ],
+      "one_distribution": null,
+      "the_day": {
+        "filer": "0000040545",
+        "accession": "0001206774-19-000569",
+        "document": "ge3551581-8k.htm",
+        "says": "On February 25, 2019, General Electric Company (\u201cGE\u201d) completed the previously announced spin-off of its transportation business and the subsequent merger of that business with a subsidiary of Westinghouse Air Brake Technologies Corporation (\u201cWabtec\u201d)",
+        "sentence_in_its_document": true
+      },
+      "symbol_sentence": null,
+      "symbol_source": "the lab's own member key",
+      "the_labs_universe_table_carries_the_symbol_under": [
+        "0000943452"
+      ],
+      "secs_list": {
+        "first_copy_from_the_day": "2021-01-03",
+        "cik": "0000943452",
+        "name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP"
+      },
+      "names_agree": true,
+      "in_a_table": true,
+      "lacks": []
+    },
+    {
+      "key": "POST",
+      "day": "2022-03-11",
+      "kind": "a company that already trades",
+      "company": "BellRing Brands, Inc.",
+      "symbol": "BRBR",
+      "cik": "0001772016",
+      "rate": "1.267788",
+      "rate_as_a_number": 1.267788,
+      "rate_is_approximate": false,
+      "the_arithmetic": null,
+      "rates": [
+        {
+          "rate": "1.267788",
+          "in_words": false,
+          "filer": "0001772016",
+          "accession": "0001193125-22-072132",
+          "document": "d319129d8k12b.htm",
+          "says": "each Post holder of record received 1.267788 shares of New BellRing Common Stock for each outstanding share of Post common stock owned by such holder as of the distribution record date.",
+          "sentence_in_its_document": true,
+          "figure_in_its_sentence": true
+        }
+      ],
+      "one_distribution": null,
+      "the_day": null,
+      "symbol_sentence": {
+        "filer": "0001772016",
+        "accession": "0001193125-22-072132",
+        "document": "d319129d8k12b.htm",
+        "says": "New BellRing Common Stock has traded on the New York Stock Exchange on an uninterrupted basis under the ticker symbol \u201cBRBR.\u201d",
+        "sentence_in_its_document": true,
+        "the_symbol_is_a_word_of_it": true
+      },
+      "symbol_source": "a saved sentence",
+      "the_labs_universe_table_carries_the_symbol_under": [],
+      "secs_list": {
+        "first_copy_from_the_day": "2022-04-01",
+        "cik": "0001772016",
+        "name": "BELLRING BRANDS, INC."
+      },
+      "names_agree": true,
+      "in_a_table": true,
+      "lacks": []
+    },
+    {
+      "key": "T",
+      "day": "2022-04-11",
+      "kind": "a company that already trades",
+      "company": "Warner Bros. Discovery, Inc.",
+      "symbol": "WBD",
+      "cik": "0001437107",
+      "rate": "0.241917",
+      "rate_as_a_number": 0.241917,
+      "rate_is_approximate": false,
+      "the_arithmetic": null,
+      "rates": [
+        {
+          "rate": "0.241917",
+          "in_words": false,
+          "filer": "0000732717",
+          "accession": "0000732717-22-000037",
+          "document": "t-20220421.htm",
+          "says": "Each AT&T shareholder was entitled to receive 0.241917 shares of WBD common stock for each share of AT&T common stock held as of the record date.",
+          "sentence_in_its_document": true,
+          "figure_in_its_sentence": true
+        }
+      ],
+      "one_distribution": null,
+      "the_day": null,
+      "symbol_sentence": {
+        "filer": "0001437107",
+        "accession": "0001193125-22-103051",
+        "document": "d328161d8k.htm",
+        "says": "On April 11, 2022, WBD common stock commenced trading on Nasdaq under the ticker symbol \u201cWBD\u201d.",
+        "sentence_in_its_document": true,
+        "the_symbol_is_a_word_of_it": true
+      },
+      "symbol_source": "a saved sentence",
+      "the_labs_universe_table_carries_the_symbol_under": [],
+      "secs_list": {
+        "first_copy_from_the_day": "2022-05-03",
+        "cik": "0001437107",
+        "name": "Warner Bros. Discovery, Inc."
+      },
+      "names_agree": true,
+      "in_a_table": true,
+      "lacks": []
+    },
+    {
+      "key": "FLEX",
+      "day": "2024-01-03",
+      "kind": "a company that already trades",
+      "company": "Nextracker Inc.",
+      "symbol": "NXT",
+      "cik": "0001852131",
+      "rate": "0.174185",
+      "rate_as_a_number": 0.174185,
+      "rate_is_approximate": false,
+      "the_arithmetic": "1 x 0.174185 = 0.174185",
+      "rates": [
+        {
+          "rate": "1",
+          "in_words": true,
+          "filer": "0001852131",
+          "accession": "0000950103-24-000003",
+          "document": "dp204261_8k.htm",
+          "says": "each holder of Flex Ordinary Shares held one share of Yuma Common Stock for each Flex Ordinary Share held by such holder as of the record date.",
+          "sentence_in_its_document": true,
+          "figure_in_its_sentence": true
+        },
+        {
+          "rate": "0.174185",
+          "in_words": false,
+          "filer": "0000866374",
+          "accession": "0000866374-24-000005",
+          "document": "flex-20240102.htm",
+          "says": "each share of Yuma Common Stock issued and outstanding as of immediately prior to the closing of the Merger automatically converted into the right to receive a number of shares of Class A common stock, par value $0.0001, of Nextracker (\u201cNextracker Class A Common Stock\u201d) based on an exchange ratio of 0.174185",
+          "sentence_in_its_document": true,
+          "figure_in_its_sentence": true
+        }
+      ],
+      "one_distribution": {
+        "filer": "0001852131",
+        "accession": "0000950103-24-000003",
+        "document": "dp204261_8k.htm",
+        "says": "Flex closed the spin-off of all of its remaining interests in Nextracker to Flex shareholders",
+        "sentence_in_its_document": true
+      },
+      "the_day": null,
+      "symbol_sentence": {
+        "filer": "0001852131",
+        "accession": "0000950103-24-000003",
+        "document": "dp204261_8k.htm",
+        "says": "Class A Common Stock, par value $0.0001 NXT The Nasdaq Stock Market LLC",
+        "sentence_in_its_document": true,
+        "the_symbol_is_a_word_of_it": true
+      },
+      "symbol_source": "a saved sentence",
+      "the_labs_universe_table_carries_the_symbol_under": [],
+      "secs_list": {
+        "first_copy_from_the_day": "2024-01-05",
+        "cik": "0001852131",
+        "name": "Nextracker Inc."
+      },
+      "names_agree": true,
+      "in_a_table": true,
+      "lacks": []
+    },
+    {
+      "key": "BDX",
+      "day": "2026-02-10",
+      "kind": "a company that already trades",
+      "company": "Waters Corporation",
+      "symbol": "WAT",
+      "cik": "0001000697",
+      "rate": "0.135343148384084",
+      "rate_as_a_number": 0.135343148384084,
+      "rate_is_approximate": false,
+      "the_arithmetic": "1 x 0.135343148384084 = 0.135343148384084",
+      "rates": [
+        {
+          "rate": "1",
+          "in_words": true,
+          "filer": "0000010795",
+          "accession": "0001193125-26-042827",
+          "document": "d104936d8k.htm",
+          "says": "the Company distributed, on a pro rata basis (the \u201cDistribution\u201d), one share of SpinCo common stock, par value $0.01 per share (\u201cSpinCo Common Stock\u201d), to each holder of Company common stock",
+          "sentence_in_its_document": true,
+          "figure_in_its_sentence": true
+        },
+        {
+          "rate": "0.135343148384084",
+          "in_words": false,
+          "filer": "0000010795",
+          "accession": "0001193125-26-042827",
+          "document": "d104936d8k.htm",
+          "says": "was converted into the right to receive 0.135343148384084 shares of common stock, $0.01 par value per share, of Waters",
+          "sentence_in_its_document": true,
+          "figure_in_its_sentence": true
+        }
+      ],
+      "one_distribution": {
+        "filer": "0000010795",
+        "accession": "0001193125-26-042827",
+        "document": "d104936d8k.htm",
+        "says": "(3) following the Distribution, Merger Sub merged with and into SpinCo, with SpinCo as the surviving entity (the \u201cMerger\u201d and, together with the Separation and the Distribution, the \u201cTransactions\u201d)",
+        "sentence_in_its_document": true
+      },
+      "the_day": null,
+      "symbol_sentence": {
+        "filer": "0001000697",
+        "accession": "0001193125-26-042819",
+        "document": "d23927d8k.htm",
+        "says": "Common stock, par value $0.01 per share WAT New York Stock Exchange, Inc.",
+        "sentence_in_its_document": true,
+        "the_symbol_is_a_word_of_it": true
+      },
+      "symbol_source": "a saved sentence",
+      "the_labs_universe_table_carries_the_symbol_under": [
+        "0001000697"
+      ],
+      "secs_list": {
+        "first_copy_from_the_day": "2026-03-29",
+        "cik": "0001000697",
+        "name": "WATERS CORP /DE/"
+      },
+      "names_agree": true,
+      "in_a_table": true,
+      "lacks": []
+    }
+  ]
+}

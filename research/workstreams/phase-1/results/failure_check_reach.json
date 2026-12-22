@@ -1,0 +1,683 @@
+{
+  "run": {
+    "repo_commit": "9a401a126ae3ba413aac088cdbfac0a26c640601",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "days and the logs' text only: what WS00-H2016's failure sensitivity check reaches at each hold; no return computed for a month before 1 September 2021, nothing changed",
+  "stored_window_starts": {
+    "sp500": "2021-09-01",
+    "sp400": "2021-07-28"
+  },
+  "first_month_counted": "2016-01",
+  "the_days_only_rule_against_the_door": {
+    "holds_compared": 208669,
+    "differ": 0
+  },
+  "keys": 1422,
+  "keys_the_lab_could_not_load": {},
+  "keys_with_a_removal_that_reads_as_a_failure": [
+    "FRC",
+    "LNW",
+    "MXIM",
+    "PCG",
+    "SBNY",
+    "SCOR",
+    "SIVB"
+  ],
+  "keys_ruled_gone_in_the_table_of_fixes": [
+    "CIVI"
+  ],
+  "by_index_and_hold": {
+    "sp500": {
+      "21": {
+        "member_months_counted": 34336,
+        "by_what_the_door_does": {
+          "held": 33934,
+          "no return: no price series": 298,
+          "no return: its first bar is after the entry day": 39,
+          "gone": 61,
+          "no return: the hold contains a join that is no return across": 4
+        },
+        "gone_inside_the_hold": 61,
+        "gone_by_how_it_reads": {
+          "gone, with no failure reading": 59,
+          "at a gap, shut out: a removal reads as a takeover, a merger or a rename": 2
+        },
+        "reached": 0,
+        "reached_names": [],
+        "reached_by_name": {},
+        "each_reached": []
+      },
+      "63": {
+        "member_months_counted": 33326,
+        "by_what_the_door_does": {
+          "held": 32802,
+          "no return: no price series": 288,
+          "gone": 185,
+          "no return: its first bar is after the entry day": 39,
+          "no return: the hold contains a join that is no return across": 12
+        },
+        "gone_inside_the_hold": 185,
+        "gone_by_how_it_reads": {
+          "gone, with no failure reading": 179,
+          "at a gap, shut out: a removal reads as a takeover, a merger or a rename": 6
+        },
+        "reached": 0,
+        "reached_names": [],
+        "reached_by_name": {},
+        "each_reached": []
+      },
+      "126": {
+        "member_months_counted": 31811,
+        "by_what_the_door_does": {
+          "held": 31128,
+          "no return: no price series": 273,
+          "gone": 349,
+          "no return: its first bar is after the entry day": 39,
+          "no return: the hold contains a join that is no return across": 22
+        },
+        "gone_inside_the_hold": 349,
+        "gone_by_how_it_reads": {
+          "gone, with no failure reading": 338,
+          "at a gap, shut out: a removal reads as a takeover, a merger or a rename": 11
+        },
+        "reached": 0,
+        "reached_names": [],
+        "reached_by_name": {},
+        "each_reached": []
+      },
+      "252": {
+        "member_months_counted": 28276,
+        "by_what_the_door_does": {
+          "held": 27366,
+          "no return: the hold contains a join that is no return across": 35,
+          "no return: no price series": 238,
+          "gone": 598,
+          "no return: its first bar is after the entry day": 39
+        },
+        "gone_inside_the_hold": 598,
+        "gone_by_how_it_reads": {
+          "gone, with no failure reading": 581,
+          "at a gap, shut out: a removal reads as a takeover, a merger or a rename": 17
+        },
+        "reached": 0,
+        "reached_names": [],
+        "reached_by_name": {},
+        "each_reached": []
+      }
+    },
+    "sp400": {
+      "21": {
+        "member_months_counted": 26400,
+        "by_what_the_door_does": {
+          "held": 26308,
+          "gone": 90,
+          "no return: the hold contains a join that is no return across": 2
+        },
+        "gone_inside_the_hold": 90,
+        "gone_by_how_it_reads": {
+          "gone, with no failure reading": 88,
+          "at a gap, shut out: a removal reads as a takeover, a merger or a rename": 1,
+          "a failure by the log": 1
+        },
+        "reached": 1,
+        "reached_names": [
+          "SCOR"
+        ],
+        "reached_by_name": {
+          "SCOR": 1
+        },
+        "each_reached": [
+          {
+            "key": "SCOR",
+            "month": "2017-02",
+            "entry": "2017-02-01",
+            "last_day_of_the_hold": "2017-03-03",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          }
+        ]
+      },
+      "63": {
+        "member_months_counted": 25600,
+        "by_what_the_door_does": {
+          "held": 25313,
+          "gone": 281,
+          "no return: the hold contains a join that is no return across": 6
+        },
+        "gone_inside_the_hold": 281,
+        "gone_by_how_it_reads": {
+          "gone, with no failure reading": 275,
+          "at a gap, shut out: a removal reads as a takeover, a merger or a rename": 3,
+          "a failure by the log": 3
+        },
+        "reached": 3,
+        "reached_names": [
+          "SCOR"
+        ],
+        "reached_by_name": {
+          "SCOR": 3
+        },
+        "each_reached": [
+          {
+            "key": "SCOR",
+            "month": "2016-12",
+            "entry": "2016-12-01",
+            "last_day_of_the_hold": "2017-03-06",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2017-01",
+            "entry": "2017-01-03",
+            "last_day_of_the_hold": "2017-04-04",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2017-02",
+            "entry": "2017-02-01",
+            "last_day_of_the_hold": "2017-05-03",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          }
+        ]
+      },
+      "126": {
+        "member_months_counted": 24400,
+        "by_what_the_door_does": {
+          "held": 23842,
+          "gone": 547,
+          "no return: the hold contains a join that is no return across": 11
+        },
+        "gone_inside_the_hold": 547,
+        "gone_by_how_it_reads": {
+          "gone, with no failure reading": 534,
+          "at a gap, shut out: a removal reads as a takeover, a merger or a rename": 6,
+          "a failure by the log": 6,
+          "a failure at a gap": 1
+        },
+        "reached": 7,
+        "reached_names": [
+          "EXE",
+          "SCOR"
+        ],
+        "reached_by_name": {
+          "SCOR": 6,
+          "EXE": 1
+        },
+        "each_reached": [
+          {
+            "key": "SCOR",
+            "month": "2016-09",
+            "entry": "2016-09-01",
+            "last_day_of_the_hold": "2017-03-06",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2016-10",
+            "entry": "2016-10-03",
+            "last_day_of_the_hold": "2017-04-04",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2016-11",
+            "entry": "2016-11-01",
+            "last_day_of_the_hold": "2017-05-04",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2016-12",
+            "entry": "2016-12-01",
+            "last_day_of_the_hold": "2017-06-05",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2017-01",
+            "entry": "2017-01-03",
+            "last_day_of_the_hold": "2017-07-05",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2017-02",
+            "entry": "2017-02-01",
+            "last_day_of_the_hold": "2017-08-02",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "EXE",
+            "month": "2020-02",
+            "entry": "2020-02-03",
+            "last_day_of_the_hold": "2020-08-03",
+            "last_traded_bar": "2020-06-26",
+            "how": "a failure at a gap",
+            "the_stretch_ends": "gone",
+            "why": "a gap of 229 days with no traded bar, to 2021-02-10"
+          }
+        ]
+      },
+      "252": {
+        "member_months_counted": 22000,
+        "by_what_the_door_does": {
+          "held": 20960,
+          "gone": 1020,
+          "no return: the hold contains a join that is no return across": 20
+        },
+        "gone_inside_the_hold": 1020,
+        "gone_by_how_it_reads": {
+          "gone, with no failure reading": 985,
+          "at a gap, shut out: a removal reads as a takeover, a merger or a rename": 12,
+          "a failure by the log": 12,
+          "a failure at a gap": 11
+        },
+        "reached": 23,
+        "reached_names": [
+          "EXE",
+          "OAS",
+          "SCOR",
+          "SPN",
+          "VAL"
+        ],
+        "reached_by_name": {
+          "SCOR": 12,
+          "SPN": 1,
+          "EXE": 7,
+          "VAL": 1,
+          "OAS": 2
+        },
+        "each_reached": [
+          {
+            "key": "SCOR",
+            "month": "2016-03",
+            "entry": "2016-03-01",
+            "last_day_of_the_hold": "2017-03-01",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2016-04",
+            "entry": "2016-04-01",
+            "last_day_of_the_hold": "2017-03-31",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2016-05",
+            "entry": "2016-05-02",
+            "last_day_of_the_hold": "2017-05-02",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2016-06",
+            "entry": "2016-06-01",
+            "last_day_of_the_hold": "2017-06-01",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2016-07",
+            "entry": "2016-07-01",
+            "last_day_of_the_hold": "2017-07-03",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2016-08",
+            "entry": "2016-08-01",
+            "last_day_of_the_hold": "2017-08-01",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2016-09",
+            "entry": "2016-09-01",
+            "last_day_of_the_hold": "2017-09-01",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2016-10",
+            "entry": "2016-10-03",
+            "last_day_of_the_hold": "2017-10-03",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2016-11",
+            "entry": "2016-11-01",
+            "last_day_of_the_hold": "2017-11-01",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2016-12",
+            "entry": "2016-12-01",
+            "last_day_of_the_hold": "2017-12-01",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2017-01",
+            "entry": "2017-01-03",
+            "last_day_of_the_hold": "2018-01-03",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SCOR",
+            "month": "2017-02",
+            "entry": "2017-02-01",
+            "last_day_of_the_hold": "2018-02-01",
+            "last_traded_bar": "2017-02-07",
+            "how": "a failure by the log",
+            "the_stretch_ends": "end of the bars",
+            "why": ""
+          },
+          {
+            "key": "SPN",
+            "month": "2018-11",
+            "entry": "2018-11-01",
+            "last_day_of_the_hold": "2019-11-04",
+            "last_traded_bar": "2019-09-26",
+            "how": "a failure at a gap",
+            "the_stretch_ends": "gone",
+            "why": "a gap of 91 days with no traded bar, to 2019-12-26"
+          },
+          {
+            "key": "EXE",
+            "month": "2019-08",
+            "entry": "2019-08-01",
+            "last_day_of_the_hold": "2020-07-31",
+            "last_traded_bar": "2020-06-26",
+            "how": "a failure at a gap",
+            "the_stretch_ends": "gone",
+            "why": "a gap of 229 days with no traded bar, to 2021-02-10"
+          },
+          {
+            "key": "EXE",
+            "month": "2019-09",
+            "entry": "2019-09-03",
+            "last_day_of_the_hold": "2020-09-01",
+            "last_traded_bar": "2020-06-26",
+            "how": "a failure at a gap",
+            "the_stretch_ends": "gone",
+            "why": "a gap of 229 days with no traded bar, to 2021-02-10"
+          },
+          {
+            "key": "VAL",
+            "month": "2019-09",
+            "entry": "2019-09-03",
+            "last_day_of_the_hold": "2020-09-01",
+            "last_traded_bar": "2020-08-14",
+            "how": "a failure at a gap",
+            "the_stretch_ends": "gone",
+            "why": "a gap of 262 days with no traded bar, to 2021-05-03"
+          },
+          {
+            "key": "EXE",
+            "month": "2019-10",
+            "entry": "2019-10-01",
+            "last_day_of_the_hold": "2020-09-30",
+            "last_traded_bar": "2020-06-26",
+            "how": "a failure at a gap",
+            "the_stretch_ends": "gone",
+            "why": "a gap of 229 days with no traded bar, to 2021-02-10"
+          },
+          {
+            "key": "EXE",
+            "month": "2019-11",
+            "entry": "2019-11-01",
+            "last_day_of_the_hold": "2020-11-02",
+            "last_traded_bar": "2020-06-26",
+            "how": "a failure at a gap",
+            "the_stretch_ends": "gone",
+            "why": "a gap of 229 days with no traded bar, to 2021-02-10"
+          },
+          {
+            "key": "OAS",
+            "month": "2019-11",
+            "entry": "2019-11-01",
+            "last_day_of_the_hold": "2020-11-02",
+            "last_traded_bar": "2020-10-09",
+            "how": "a failure at a gap",
+            "the_stretch_ends": "gone",
+            "why": "a gap of 42 days with no traded bar, to 2020-11-20"
+          },
+          {
+            "key": "EXE",
+            "month": "2019-12",
+            "entry": "2019-12-02",
+            "last_day_of_the_hold": "2020-12-01",
+            "last_traded_bar": "2020-06-26",
+            "how": "a failure at a gap",
+            "the_stretch_ends": "gone",
+            "why": "a gap of 229 days with no traded bar, to 2021-02-10"
+          },
+          {
+            "key": "OAS",
+            "month": "2019-12",
+            "entry": "2019-12-02",
+            "last_day_of_the_hold": "2020-12-01",
+            "last_traded_bar": "2020-10-09",
+            "how": "a failure at a gap",
+            "the_stretch_ends": "gone",
+            "why": "a gap of 42 days with no traded bar, to 2020-11-20"
+          },
+          {
+            "key": "EXE",
+            "month": "2020-01",
+            "entry": "2020-01-02",
+            "last_day_of_the_hold": "2020-12-31",
+            "last_traded_bar": "2020-06-26",
+            "how": "a failure at a gap",
+            "the_stretch_ends": "gone",
+            "why": "a gap of 229 days with no traded bar, to 2021-02-10"
+          },
+          {
+            "key": "EXE",
+            "month": "2020-02",
+            "entry": "2020-02-03",
+            "last_day_of_the_hold": "2021-02-02",
+            "last_traded_bar": "2020-06-26",
+            "how": "a failure at a gap",
+            "the_stretch_ends": "gone",
+            "why": "a gap of 229 days with no traded bar, to 2021-02-10"
+          }
+        ]
+      }
+    }
+  },
+  "at_21_trading_days": {
+    "reached": [
+      [
+        "sp400",
+        "SCOR",
+        "2017-02"
+      ]
+    ],
+    "registered_on_4_dec": [
+      [
+        "sp400",
+        "SCOR",
+        "2017-02"
+      ]
+    ],
+    "the_same": true
+  },
+  "exe": {
+    "reached_here": {
+      "sp400, 21 trading days": [],
+      "sp400, 63 trading days": [],
+      "sp400, 126 trading days": [
+        "2020-02"
+      ],
+      "sp400, 252 trading days": [
+        "2019-08",
+        "2019-09",
+        "2019-10",
+        "2019-11",
+        "2019-12",
+        "2020-01",
+        "2020-02"
+      ]
+    },
+    "exe_gap_check_counted_as_reaching_the_gap": {
+      "sp400, 126 trading days": [
+        "2020-01",
+        "2020-02"
+      ],
+      "sp400, 252 trading days": [
+        "2019-07",
+        "2019-08",
+        "2019-09",
+        "2019-10",
+        "2019-11",
+        "2019-12",
+        "2020-01",
+        "2020-02"
+      ]
+    }
+  },
+  "the_removals_of_every_reached_name": {
+    "EXE": [
+      {
+        "index": "sp400",
+        "date": "2020-02-27",
+        "logged_ticker": "CHK",
+        "reason": "Market capitalization change.",
+        "exit_kind": null,
+        "says_renamed": false
+      },
+      {
+        "index": "sp400",
+        "date": "2025-03-24",
+        "logged_ticker": "EXE",
+        "reason": "Market capitalization change.",
+        "exit_kind": null,
+        "says_renamed": false
+      }
+    ],
+    "OAS": [
+      {
+        "index": "sp400",
+        "date": "2019-12-13",
+        "logged_ticker": "OAS",
+        "reason": "Market capitalization changes.",
+        "exit_kind": null,
+        "says_renamed": false
+      }
+    ],
+    "SCOR": [
+      {
+        "index": "sp400",
+        "date": "2017-02-13",
+        "logged_ticker": "SCOR",
+        "reason": "NASDAQ announced that comScore will be delisted from its exchange due to non-compliance.",
+        "exit_kind": "failed or delisted",
+        "says_renamed": false
+      }
+    ],
+    "SPN": [
+      {
+        "index": "sp400",
+        "date": "2018-11-14",
+        "logged_ticker": "SPN",
+        "reason": "Superior Energy Services Inc. (NYSE: SPN) was removed from the S&P MidCap 400 and added to the S&P SmallCap 600.",
+        "exit_kind": null,
+        "says_renamed": false
+      }
+    ],
+    "VAL": [
+      {
+        "index": "sp500",
+        "date": "2016-03-30",
+        "logged_ticker": "ESV",
+        "reason": "Centene acquired Health Net.",
+        "exit_kind": null,
+        "says_renamed": false
+      },
+      {
+        "index": "sp400",
+        "date": "2019-09-23",
+        "logged_ticker": "VAL",
+        "reason": "Market capitalization changes",
+        "exit_kind": null,
+        "says_renamed": false
+      }
+    ]
+  },
+  "seconds": 86.5
+}

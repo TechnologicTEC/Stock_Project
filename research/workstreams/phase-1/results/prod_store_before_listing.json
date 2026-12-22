@@ -1,0 +1,71 @@
+{
+  "run": {
+    "repo_commit": "982ceed0f48415ccc876313678c270e45b3673cd",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the read was sent",
+  "the_read": {
+    "read_at_utc": "2026-12-07T21:51:17.561955+00:00",
+    "statement": "select ticker, source, min(date) as first_day, max(date) as last_day, count(*) as bars from price_cache group by ticker, source order by ticker, source",
+    "file": "raw/prod_bars/2026-12-07/store_spans.json"
+  },
+  "tickers_production_stores_under_alpaca": 993,
+  "of_them_on_todays_two_lists": 900,
+  "of_them_on_neither_list_counted_not_named": 93,
+  "ticker_and_source_pairs_under_another_source": {
+    "yfinance": 4
+  },
+  "counts_by_index": {
+    "sp500": {
+      "begins_later_at_the_companys_first_own_day": 16,
+      "begins_on_or_before_the_span": 484,
+      "listed: a gap": 1,
+      "listed: another company's bars": 1,
+      "store_is_about_400_days_long": 1,
+      "stored": 500
+    },
+    "sp400": {
+      "begins_later_at_the_companys_first_own_day": 1,
+      "begins_later_for_neither_reason": 398,
+      "begins_on_or_before_the_span": 1,
+      "store_is_about_400_days_long": 6,
+      "stored": 400
+    }
+  },
+  "span_starts": {
+    "sp500": "2020-12-15",
+    "sp400": "2020-11-10"
+  },
+  "listed": [
+    {
+      "ticker": "EXE",
+      "index": "sp500",
+      "kind": "a gap",
+      "production_first_stored_day": "2020-10-30",
+      "production_last_stored_day": "2026-12-07",
+      "production_bars": 1532,
+      "the_present_companys_first_own_day": "2021-02-10",
+      "market_days_from_the_first_stored_day_to_the_day_before": 69,
+      "the_labs_words": "a gap of 229 days with no traded bar, to 2021-02-10"
+    },
+    {
+      "ticker": "SW",
+      "index": "sp500",
+      "kind": "another company's bars",
+      "production_first_stored_day": "2020-07-28",
+      "production_last_stored_day": "2026-12-04",
+      "production_bars": 1598,
+      "the_present_companys_first_own_day": "2024-07-08",
+      "market_days_from_the_first_stored_day_to_the_day_before": 991,
+      "the_labs_words": "The bars before 8 July 2024 are another company's: WestRock's. This key's file and the WRK file hold the same bar on every one of their 2,743 days. This key is Smurfit Westrock plc, a member of the S&P 500 from August 2024. Tane, 7 Dec 2026: 'CR and SW: cut, as the rule says.' The identity rule flags every bar before 1 March 2024; SEC listed this company's number from April 2024, three months befo"
+    }
+  ],
+  "not_judged": [],
+  "sw_and_cr_come_out_as_known_beforehand": true
+}

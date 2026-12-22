@@ -1,0 +1,100 @@
+{
+  "run": {
+    "repo_commit": "a450cd68bfb40125550dd45ad47aa8b81488f139",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring and research.lab.spy's, committed before the pull",
+  "span": [
+    "2016-01-04",
+    "2026-11-30"
+  ],
+  "calls_counted_beforehand": {
+    "bars": 3,
+    "dividend_list": 1,
+    "calls": 4
+  },
+  "calls_made": 4,
+  "started_utc": "2026-12-12T07:37:09.407903+00:00",
+  "finished_utc": "2026-12-12T07:37:14.421336+00:00",
+  "files": {
+    "raw": {
+      "file": "SPY.json",
+      "bars": 2743,
+      "first": "2016-01-04",
+      "last": "2026-11-30",
+      "pulled_utc": "2026-12-12T07:37:11.617422+00:00",
+      "sha256": "e3db61c45a5c8c4309152c26c635532a19d10abbe8a1abe6ade15d99ed1e1244"
+    },
+    "split": {
+      "file": "SPY.json",
+      "bars": 2743,
+      "first": "2016-01-04",
+      "last": "2026-11-30",
+      "pulled_utc": "2026-12-12T07:37:12.169605+00:00",
+      "sha256": "d96ee834507fa629546c073372348140c1cf8259772567745de9d9964e59f457"
+    },
+    "all": {
+      "file": "SPY.json",
+      "bars": 2743,
+      "first": "2016-01-04",
+      "last": "2026-11-30",
+      "pulled_utc": "2026-12-12T07:37:12.813017+00:00",
+      "sha256": "96a28b28a910bc9f68962448dcf25808dea15db68727387cd32ed33291336ddc"
+    },
+    "dividends": {
+      "file": "cash_dividends.json",
+      "rows": 41,
+      "asked_utc": "2026-12-12T07:37:13.756793+00:00",
+      "calls": 1,
+      "sha256": "804438e2c8f2a7b14dc8244b46a50f6676a618031027845379cf118ec6bef8db"
+    }
+  },
+  "check": {
+    "passes": false,
+    "a_every_trading_day_has_a_bar": {
+      "passes": true,
+      "trading_days": 2743,
+      "bars": 2743,
+      "days_with_no_bar": [],
+      "bars_on_no_trading_day": [],
+      "first": "2016-01-04",
+      "last": "2026-11-30"
+    },
+    "b_never_split": {
+      "passes": true,
+      "days_that_differ": 0,
+      "first_day_that_differs": null
+    },
+    "c_every_listed_dividend_is_taken_out_once": {
+      "passes": false,
+      "listed": 41,
+      "listed_in_the_span": 41,
+      "outside_the_bars": 0,
+      "read_once": 40,
+      "not_once": [
+        {
+          "ex_date": "2026-03-20",
+          "rate": 1.796999,
+          "reads": "not once",
+          "the_step": 1.0027699567673485,
+          "once": 1.0027309890642886,
+          "allowed": 3.0673208463232566e-05,
+          "close_before": 659.8
+        }
+      ],
+      "days_listed_more_than_once": []
+    },
+    "d_no_step_without_a_listed_dividend": {
+      "passes": true,
+      "steps_the_series_implies": 41,
+      "steps_with_no_listed_dividend": []
+    }
+  },
+  "passes": false
+}

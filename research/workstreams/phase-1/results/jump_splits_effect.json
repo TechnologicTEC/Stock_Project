@@ -1,0 +1,269 @@
+{
+  "run": {
+    "repo_commit": "b62efd4f7528730db1bfe1062d1f275b0490bbf0",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "what_this_is": "a count of what three splits would change; levels only; nothing is changed by it",
+  "rule": "this script's docstring, committed before the run",
+  "splits": [
+    {
+      "key": "EW",
+      "day": "2015-12-11",
+      "factor": 2.0,
+      "accession": "0001099800-16-000044",
+      "says": "declared a two-for-one stock split of our outstanding shares of common stock effected in the form of a stock dividend, paid on December 11, 2015 to shareholders of record on November 30, 2015",
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_changed": {
+        "before_1_september_2021": [
+          "2016-02 sp500"
+        ],
+        "from_1_september_2021": []
+      },
+      "phase0s_fixed_correction_changed": {
+        "before_1_september_2021": [
+          "2016-01 sp500",
+          "2016-02 sp500"
+        ],
+        "from_1_september_2021": []
+      },
+      "each_changed_month": [
+        {
+          "month": "2016-01 sp500",
+          "scored_on": "2015-12-31",
+          "the_labs_market_cap": {
+            "was": null,
+            "now": null,
+            "shares_was": null,
+            "shares_now": null,
+            "how_was": null,
+            "how_now": null,
+            "count_of": "None",
+            "count_of_now": "None",
+            "why_none_was": "no close on the day",
+            "why_none_now": "no close on the day"
+          },
+          "the_engines_count": {
+            "describes": "2015-09-30",
+            "filed": "2015-10-29",
+            "value": 107700000.0,
+            "factor_was": 1.0,
+            "factor_now": 2.0
+          }
+        },
+        {
+          "month": "2016-02 sp500",
+          "scored_on": "2016-01-29",
+          "the_labs_market_cap": {
+            "was": 8435326176.089999,
+            "now": 16870652352.179998,
+            "shares_was": 107854829.0,
+            "shares_now": 215709658.0,
+            "how_was": "the newest count, accepted",
+            "how_now": "the newest count, accepted",
+            "count_of": "2015-10-23",
+            "count_of_now": "2015-10-23",
+            "why_none_was": null,
+            "why_none_now": null
+          },
+          "the_engines_count": {
+            "describes": "2015-09-30",
+            "filed": "2015-10-29",
+            "value": 107700000.0,
+            "factor_was": 1.0,
+            "factor_now": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "key": "GPN",
+      "day": "2015-11-02",
+      "factor": 2.0,
+      "accession": "0001123360-16-000045",
+      "says": "The stock dividend was paid on November 2, 2015 to all shareholders of record as of October 21, 2015",
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_changed": {
+        "before_1_september_2021": [],
+        "from_1_september_2021": []
+      },
+      "phase0s_fixed_correction_changed": {
+        "before_1_september_2021": [
+          "2016-01 sp400"
+        ],
+        "from_1_september_2021": []
+      },
+      "each_changed_month": [
+        {
+          "month": "2016-01 sp400",
+          "scored_on": "2015-12-31",
+          "the_labs_market_cap": {
+            "was": null,
+            "now": null,
+            "shares_was": null,
+            "shares_now": null,
+            "how_was": null,
+            "how_now": null,
+            "count_of": "None",
+            "count_of_now": "None",
+            "why_none_was": "no close on the day",
+            "why_none_now": "no close on the day"
+          },
+          "the_engines_count": {
+            "describes": "2015-08-31",
+            "filed": "2015-10-07",
+            "value": 64941393.0,
+            "factor_was": 1.0,
+            "factor_now": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "key": "ROST",
+      "day": "2015-06-11",
+      "factor": 2.0,
+      "accession": "0000745732-16-000037",
+      "says": "All share and per share amounts have been adjusted for the two-for-one stock split effective June 11, 2015",
+      "member_months_of_the_key": 132,
+      "the_labs_market_cap_changed": {
+        "before_1_september_2021": [],
+        "from_1_september_2021": []
+      },
+      "phase0s_fixed_correction_changed": {
+        "before_1_september_2021": [
+          "2016-01 sp500",
+          "2016-02 sp500",
+          "2016-03 sp500"
+        ],
+        "from_1_september_2021": []
+      },
+      "each_changed_month": [
+        {
+          "month": "2016-01 sp500",
+          "scored_on": "2015-12-31",
+          "the_labs_market_cap": {
+            "was": null,
+            "now": null,
+            "shares_was": null,
+            "shares_now": null,
+            "how_was": null,
+            "how_now": null,
+            "count_of": "None",
+            "count_of_now": "None",
+            "why_none_was": "no close on the day",
+            "why_none_now": "no close on the day"
+          },
+          "the_engines_count": {
+            "describes": "2015-01-31",
+            "filed": "2015-03-31",
+            "value": 207470000.0,
+            "factor_was": 1.0,
+            "factor_now": 2.0
+          }
+        },
+        {
+          "month": "2016-02 sp500",
+          "scored_on": "2016-01-29",
+          "the_labs_market_cap": {
+            "was": 22785583662.92,
+            "now": 22785583662.92,
+            "shares_was": 405005042.0,
+            "shares_now": 405005042.0,
+            "how_was": "the newest count, accepted",
+            "how_now": "the newest count, accepted",
+            "count_of": "2015-11-17",
+            "count_of_now": "2015-11-17",
+            "why_none_was": null,
+            "why_none_now": null
+          },
+          "the_engines_count": {
+            "describes": "2015-01-31",
+            "filed": "2015-03-31",
+            "value": 207470000.0,
+            "factor_was": 1.0,
+            "factor_now": 2.0
+          }
+        },
+        {
+          "month": "2016-03 sp500",
+          "scored_on": "2016-02-29",
+          "the_labs_market_cap": {
+            "was": 22267177209.16,
+            "now": 22267177209.16,
+            "shares_was": 405005042.0,
+            "shares_now": 405005042.0,
+            "how_was": "the newest count, accepted",
+            "how_now": "the newest count, accepted",
+            "count_of": "2015-11-17",
+            "count_of_now": "2015-11-17",
+            "why_none_was": null,
+            "why_none_now": null
+          },
+          "the_engines_count": {
+            "describes": "2015-01-31",
+            "filed": "2015-03-31",
+            "value": 207470000.0,
+            "factor_was": 1.0,
+            "factor_now": 2.0
+          }
+        }
+      ]
+    }
+  ],
+  "mergers": [
+    {
+      "key": "COTY",
+      "day": "2016-10-01",
+      "accession": "0001024305-17-000071",
+      "says": "We issued 409.7 million shares of common stock to the former holders of Galleria common stock",
+      "nothing_is_scaled": true,
+      "member_months_from_the_deal_on_a_count_from_before_it": {
+        "the_labs_market_cap": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": []
+        },
+        "the_engines_count": {
+          "before_1_september_2021": [
+            "2016-11 sp500",
+            "2016-12 sp500",
+            "2017-01 sp500",
+            "2017-02 sp500",
+            "2017-03 sp500",
+            "2017-04 sp500",
+            "2017-05 sp500",
+            "2017-06 sp500",
+            "2017-07 sp500",
+            "2017-08 sp500",
+            "2017-09 sp500",
+            "2017-10 sp500",
+            "2017-11 sp500"
+          ],
+          "from_1_september_2021": []
+        }
+      }
+    },
+    {
+      "key": "EVHC",
+      "day": "2016-12-01",
+      "accession": "0001678531-17-000044",
+      "says": "we issued 62,582,161 shares of common stock to the former stockholders of EHH",
+      "nothing_is_scaled": true,
+      "member_months_from_the_deal_on_a_count_from_before_it": {
+        "the_labs_market_cap": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": []
+        },
+        "the_engines_count": {
+          "before_1_september_2021": [],
+          "from_1_september_2021": []
+        }
+      }
+    }
+  ]
+}

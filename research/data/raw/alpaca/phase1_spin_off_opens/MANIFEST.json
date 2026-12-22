@@ -1,0 +1,97 @@
+{
+  "source": "Alpaca daily bars as traded, read only, for the opens of 13 new companies on their listed days (Tane, 8 Dec 2026), by research/workstreams/phase-1/spin_off_opens.py",
+  "pulled_at": "2026-12-08T07:52:39.390751+00:00",
+  "files": [
+    {
+      "file": "AIRC.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 7 days before the listed day to 7 days after, asof the later day), with the open",
+      "bytes": 415,
+      "sha256": "6bbd547d3bcc198f125ea735595162a482adcf2c36628c34c4097ed694d885cc"
+    },
+    {
+      "file": "APY.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 7 days before the listed day to 7 days after, asof the later day), with the open",
+      "bytes": 413,
+      "sha256": "96da4b910b4124895ae845cb9c75dafebaf226474a1eb46a6525a3b13e76b7bd"
+    },
+    {
+      "file": "CNDT.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 7 days before the listed day to 7 days after, asof the later day), with the open",
+      "bytes": 421,
+      "sha256": "8f023bd83b1a4e6cb89836ed5f80cb7d6e22213038b68b3ca04ff07ab5eda3a4"
+    },
+    {
+      "file": "FTV.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 7 days before the listed day to 7 days after, asof the later day), with the open",
+      "bytes": 415,
+      "sha256": "5a7d229e7d86f2e65f3e465b2a44dca2488d0458240639df308110df15da008c"
+    },
+    {
+      "file": "GTX.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 7 days before the listed day to 7 days after, asof the later day), with the open",
+      "bytes": 414,
+      "sha256": "5e0f031fb152be56042b6a5f93e87e169b363f2556d98daff258a6ca8da9af59"
+    },
+    {
+      "file": "JBGS.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 7 days before the listed day to 7 days after, asof the later day), with the open",
+      "bytes": 416,
+      "sha256": "fad97a137920df12b5ac0f6799dfbd972f5f298b94ec00ed84762f46f11e80a5"
+    },
+    {
+      "file": "KTB.json",
+      "rows": 5,
+      "query": "StockBarsRequest(adjustment=raw, 7 days before the listed day to 7 days after, asof the later day), with the open",
+      "bytes": 373,
+      "sha256": "e08769c6e6e7890406cefa8dbb338108375112f2157ae2e0d9420c1a4c44e3f1"
+    },
+    {
+      "file": "LW.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 7 days before the listed day to 7 days after, asof the later day), with the open",
+      "bytes": 415,
+      "sha256": "6aa2ed44f2e0fa61bb64cca7858b58ecf80d2b9188306873ce0f394f52cde7a1"
+    },
+    {
+      "file": "PRSP.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 7 days before the listed day to 7 days after, asof the later day), with the open",
+      "bytes": 417,
+      "sha256": "1c84dd01fb70eb33cf5f4cafe6b3d9ba55d4e877f90007404161f43bf193333f"
+    },
+    {
+      "file": "QCP.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 7 days before the listed day to 7 days after, asof the later day), with the open",
+      "bytes": 412,
+      "sha256": "4bf57869db2311f259800d50f479f76d19c7f9cca45899e7b7686011360b5d0c"
+    },
+    {
+      "file": "REZI.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 7 days before the listed day to 7 days after, asof the later day), with the open",
+      "bytes": 416,
+      "sha256": "82f67bbaf9f99f1e5aadc33ba25f92396a65fc20e467cb0aa218692805db39e8"
+    },
+    {
+      "file": "VNT.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 7 days before the listed day to 7 days after, asof the later day), with the open",
+      "bytes": 417,
+      "sha256": "f02714eacdbdfb419f73ca1c667ed9dc8abe3f03f0ce6d136df5b8bd0f044e7f"
+    },
+    {
+      "file": "VSM.json",
+      "rows": 6,
+      "query": "StockBarsRequest(adjustment=raw, 7 days before the listed day to 7 days after, asof the later day), with the open",
+      "bytes": 414,
+      "sha256": "2448d1638b7f0bffa8dc94c0226dce45c31acae916e947758cc32a1740b319e1"
+    }
+  ]
+}

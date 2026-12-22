@@ -1,0 +1,393 @@
+{
+  "run": {
+    "repo_commit": "cc8c2f2887ee8e44cc605401342fe3ff2f03c401",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "alpaca_calls_made_now": 1,
+  "names": 25,
+  "problems": [],
+  "factor": "1 - rate / the raw close of the last trading day before the ex-date; multiplied over dividends",
+  "by_name": {
+    "ARMK": {
+      "symbol": "ARMK",
+      "dividends": [
+        {
+          "ex_date": "2026-12-04",
+          "rate": 0.14,
+          "close_before": [
+            "2026-12-03",
+            60.67
+          ],
+          "factor": 0.997692
+        }
+      ],
+      "implied_factor": 0.997692
+    },
+    "AVT": {
+      "symbol": "AVT",
+      "dividends": [
+        {
+          "ex_date": "2026-12-02",
+          "rate": 0.37,
+          "close_before": [
+            "2026-12-01",
+            80.71
+          ],
+          "factor": 0.995416
+        }
+      ],
+      "implied_factor": 0.995416
+    },
+    "AVY": {
+      "symbol": "AVY",
+      "dividends": [
+        {
+          "ex_date": "2026-12-02",
+          "rate": 1,
+          "close_before": [
+            "2026-12-01",
+            186.03
+          ],
+          "factor": 0.994625
+        }
+      ],
+      "implied_factor": 0.994625
+    },
+    "CI": {
+      "symbol": "CI",
+      "dividends": [
+        {
+          "ex_date": "2026-12-03",
+          "rate": 1.56,
+          "close_before": [
+            "2026-12-02",
+            269.59
+          ],
+          "factor": 0.994213
+        }
+      ],
+      "implied_factor": 0.994213
+    },
+    "CRI": {
+      "symbol": "CRI",
+      "dividends": [
+        {
+          "ex_date": "2026-12-03",
+          "rate": 0.25,
+          "close_before": [
+            "2026-12-02",
+            36.56
+          ],
+          "factor": 0.993162
+        }
+      ],
+      "implied_factor": 0.993162
+    },
+    "EPC": {
+      "symbol": "EPC",
+      "dividends": [
+        {
+          "ex_date": "2026-12-03",
+          "rate": 0.15,
+          "close_before": [
+            "2026-12-02",
+            28.74
+          ],
+          "factor": 0.994781
+        }
+      ],
+      "implied_factor": 0.994781
+    },
+    "EXPO": {
+      "symbol": "EXPO",
+      "dividends": [
+        {
+          "ex_date": "2026-12-04",
+          "rate": 0.31,
+          "close_before": [
+            "2026-12-03",
+            92.63
+          ],
+          "factor": 0.996653
+        }
+      ],
+      "implied_factor": 0.996653
+    },
+    "GLPI": {
+      "symbol": "GLPI",
+      "dividends": [
+        {
+          "ex_date": "2026-12-04",
+          "rate": 0.82,
+          "close_before": [
+            "2026-12-03",
+            37.5
+          ],
+          "factor": 0.978133
+        }
+      ],
+      "implied_factor": 0.978133
+    },
+    "GS": {
+      "symbol": "GS",
+      "dividends": [
+        {
+          "ex_date": "2026-12-02",
+          "rate": 5,
+          "close_before": [
+            "2026-12-01",
+            849.02
+          ],
+          "factor": 0.994111
+        }
+      ],
+      "implied_factor": 0.994111
+    },
+    "HAL": {
+      "symbol": "HAL",
+      "dividends": [
+        {
+          "ex_date": "2026-12-02",
+          "rate": 0.17,
+          "close_before": [
+            "2026-12-01",
+            32.96
+          ],
+          "factor": 0.994842
+        }
+      ],
+      "implied_factor": 0.994842
+    },
+    "HD": {
+      "symbol": "HD",
+      "dividends": [
+        {
+          "ex_date": "2026-12-03",
+          "rate": 2.33,
+          "close_before": [
+            "2026-12-02",
+            356.33
+          ],
+          "factor": 0.993461
+        }
+      ],
+      "implied_factor": 0.993461
+    },
+    "HRB": {
+      "symbol": "HRB",
+      "dividends": [
+        {
+          "ex_date": "2026-12-03",
+          "rate": 0.46,
+          "close_before": [
+            "2026-12-02",
+            44.57
+          ],
+          "factor": 0.989679
+        }
+      ],
+      "implied_factor": 0.989679
+    },
+    "J": {
+      "symbol": "J",
+      "dividends": [
+        {
+          "ex_date": "2026-12-03",
+          "rate": 0.36,
+          "close_before": [
+            "2026-12-02",
+            151.91
+          ],
+          "factor": 0.99763
+        }
+      ],
+      "implied_factor": 0.99763
+    },
+    "LIN": {
+      "symbol": "LIN",
+      "dividends": [
+        {
+          "ex_date": "2026-12-03",
+          "rate": 1.6,
+          "close_before": [
+            "2026-12-02",
+            523.16
+          ],
+          "factor": 0.996942
+        }
+      ],
+      "implied_factor": 0.996942
+    },
+    "LRCX": {
+      "symbol": "LRCX",
+      "dividends": [
+        {
+          "ex_date": "2026-12-02",
+          "rate": 0.33,
+          "close_before": [
+            "2026-12-01",
+            207.14
+          ],
+          "factor": 0.998407
+        }
+      ],
+      "implied_factor": 0.998407
+    },
+    "MLI": {
+      "symbol": "MLI",
+      "dividends": [
+        {
+          "ex_date": "2026-12-04",
+          "rate": 0.175,
+          "close_before": [
+            "2026-12-03",
+            53.77
+          ],
+          "factor": 0.996745
+        }
+      ],
+      "implied_factor": 0.996745
+    },
+    "NSP": {
+      "symbol": "NSP",
+      "dividends": [
+        {
+          "ex_date": "2026-12-02",
+          "rate": 0.6,
+          "close_before": [
+            "2026-12-01",
+            48.34
+          ],
+          "factor": 0.987588
+        }
+      ],
+      "implied_factor": 0.987588
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "dividends": [
+        {
+          "ex_date": "2026-12-02",
+          "rate": 0.25,
+          "close_before": [
+            "2026-12-01",
+            156.67
+          ],
+          "factor": 0.998404
+        }
+      ],
+      "implied_factor": 0.998404
+    },
+    "ODFL": {
+      "symbol": "ODFL",
+      "dividends": [
+        {
+          "ex_date": "2026-12-02",
+          "rate": 0.29,
+          "close_before": [
+            "2026-12-01",
+            183.01
+          ],
+          "factor": 0.998415
+        }
+      ],
+      "implied_factor": 0.998415
+    },
+    "ONB": {
+      "symbol": "ONB",
+      "dividends": [
+        {
+          "ex_date": "2026-12-04",
+          "rate": 0.145,
+          "close_before": [
+            "2026-12-03",
+            23.08
+          ],
+          "factor": 0.993718
+        }
+      ],
+      "implied_factor": 0.993718
+    },
+    "PFG": {
+      "symbol": "PFG",
+      "dividends": [
+        {
+          "ex_date": "2026-12-02",
+          "rate": 0.85,
+          "close_before": [
+            "2026-12-01",
+            109.9
+          ],
+          "factor": 0.992266
+        }
+      ],
+      "implied_factor": 0.992266
+    },
+    "QCOM": {
+      "symbol": "QCOM",
+      "dividends": [
+        {
+          "ex_date": "2026-12-03",
+          "rate": 0.92,
+          "close_before": [
+            "2026-12-02",
+            166.6
+          ],
+          "factor": 0.994478
+        }
+      ],
+      "implied_factor": 0.994478
+    },
+    "SLB": {
+      "symbol": "SLB",
+      "dividends": [
+        {
+          "ex_date": "2026-12-02",
+          "rate": 0.295,
+          "close_before": [
+            "2026-12-01",
+            49.58
+          ],
+          "factor": 0.99405
+        }
+      ],
+      "implied_factor": 0.99405
+    },
+    "TTEK": {
+      "symbol": "TTEK",
+      "dividends": [
+        {
+          "ex_date": "2026-12-02",
+          "rate": 0.072,
+          "close_before": [
+            "2026-12-01",
+            36.73
+          ],
+          "factor": 0.99804
+        }
+      ],
+      "implied_factor": 0.99804
+    },
+    "VSH": {
+      "symbol": "VSH",
+      "dividends": [
+        {
+          "ex_date": "2026-12-02",
+          "rate": 0.1,
+          "close_before": [
+            "2026-12-01",
+            26.87
+          ],
+          "factor": 0.996278
+        }
+      ],
+      "implied_factor": 0.996278
+    }
+  }
+}

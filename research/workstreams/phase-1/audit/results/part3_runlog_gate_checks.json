@@ -1,0 +1,16 @@
+{
+  "script": "research/workstreams/phase-1/gate_checks.py",
+  "arguments": [],
+  "commit": "00f73d9b58e4433c3aad59d3767ff14c755cbd16",
+  "started_nz": "2026-12-13 18:18:43",
+  "finished_nz": "2026-12-13 18:30:20",
+  "minutes": 11.61,
+  "exit_code": 2,
+  "error": null,
+  "files_written": [
+    "part3_p1g3_planted_lookahead_sp500.json (the script asked for part3_p1g3_planted_lookahead_sp500.json)",
+    "part3_p1g3_planted_lookahead_sp500.md (the script asked for p1g3_planted_lookahead_sp500.md in results)",
+    "part3_gate_checks.json (the script asked for gate_checks.json)"
+  ],
+  "scratch_database_still_the_lab_s": true
+}

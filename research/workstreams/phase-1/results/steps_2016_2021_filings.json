@@ -1,0 +1,1344 @@
+{
+  "run": {
+    "repo_commit": "ef72e608e2206eceafaded62a5e4697bcc0fdb60",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "passages gathered for the lead to read; nothing is decided and nothing is fixed here",
+  "sec_calls": {
+    "filing_indexes": 0,
+    "older_filing_lists": 0,
+    "filings": 41
+  },
+  "summary": {
+    "steps": 8,
+    "step_companies_to_read": 8,
+    "not_read": [],
+    "companies": 7,
+    "filing_lists_not_saved": 0,
+    "companies_with_no_saved_index": [],
+    "current_reports": 35,
+    "next_reports": 7,
+    "documents": 42,
+    "documents_not_saved": 41
+  },
+  "rows": [
+    {
+      "key": "VMRK",
+      "day": "2016-03-01",
+      "kind": "the series steps, nothing listed",
+      "the_series_step": 1.120406,
+      "the_listed_step": null,
+      "company": "0000906107",
+      "company_name": "VIVMARK RESIDENTIAL",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2016-02-02",
+          "accession": "0000906107-16-000026",
+          "document": "a8-kcoverpage4q15.htm",
+          "items": "2.02,9.01",
+          "chars": 2800,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 0,
+          "sentences": []
+        },
+        {
+          "form": "10-Q",
+          "filed": "2016-05-05",
+          "accession": "0000906107-16-000037",
+          "document": "q11610-q.htm",
+          "items": "",
+          "chars": 237632,
+          "plain_words": {
+            "dividend": 30,
+            "special": 13,
+            "spin": 0,
+            "distribut": 42,
+            "separation": 0,
+            "liquidat": 14,
+            "per share": 43
+          },
+          "sentences_found": 37,
+          "sentences": [
+            "Controls and Procedures sections and separate Exhibits 31 and 32 certifications for each of the Company and the Operating Partnership in order to establish that the requisite certifications have been made and that the Company and the Operating Partnership are compliant with Rule 13a-15 or Rule 15d-15 of the Securities Exchange Act of 1934 and 18 U.S.C. \u00a71350.",
+            "Exhibits 67 Table of Contents EQUITY RESIDENTIAL CONSOLIDATED BALANCE SHEETS (Amounts in thousands except for share amounts) (Unaudited) March 31, 2016 December 31, 2015 ASSETS Investment in real estate Land $ 5,777,206 $ 5,864,046 Depreciable property 18,115,815 18,037,087 Projects under development 1,073,822 1,122,376 Land held for development 154,023 158,843 Investment in real estate 25,120,866 25,182,352 Accumulated depreciation (4,977,274 ) (4,905,406 ) Investment in real estate, net 20,143,592 20,276,946 Real estate held for sale \u2014 2,181,135 Cash and cash equivalents 368,049 42,276 Investments in unconsolidated entities 66,476 68,101 Deposits \u2013 restricted 241,741 55,893 Escrow deposits",
+            "These five partnership agreements contain provisions that require the partnerships to be liquidated through the sale of their assets upon reaching a date specified in each respective partnership agreement.",
+            "The Company, as controlling partner, has an obligation to cause the property owning partnerships to distribute the proceeds of liquidation to the Noncontrolling Interests in these Partially Owned Properties only to the extent that the net proceeds received by the partnerships from the sale of their assets warrant a distribution based on the partnership agreements.",
+            "As of March 31, 2016 , the Company estimates the value of Noncontrolling Interest distributions for these five properties would have been approximately $54.0 million (\u201cSettlement Value\u201d) had the partnerships been liquidated.",
+            "Due to, among other things, the inherent uncertainty in the sale of real estate assets, the amount of any potential distribution to the Noncontrolling Interests in the Company's Partially Owned Properties is subject to change.",
+            "The Company\u2019s declaration of trust authorizes it to issue up to 100,000,000 preferred shares of beneficial interest, $0.01 par value per share (the \u201cPreferred Shares\u201d), with specific rights, preferences and other attributes as the Board of Trustees may determine, which may include preferences, powers and rights that are senior to the rights of holders of the Company\u2019s Common Shares.",
+            "The following table presents the Company\u2019s issued and outstanding Preferred Shares as of March 31, 2016 and December 31, 2015 : Amounts in thousands Redemption Date (1) Annual Dividend per Share (2) March 31, 2016 December 31, 2015 Preferred Shares of beneficial interest, $0.01 par value; 100,000,000 shares authorized: 8.29% Series K Cumulative Redeemable Preferred; liquidation value $50 per share; 745,600 shares issued and outstanding at March 31, 2016 and December 31, 2015 12/10/26 $4.145 $ 37,280 $ 37,280 $ 37,280 $ 37,280 (1) On or after the redemption date, redeemable preferred shares may be redeemed for cash at the option of the Company, in whole or in part, at a redemption price equal",
+            "The following table presents the Operating Partnership's issued and outstanding \u201cPreference Units\u201d as of March 31, 2016 and December 31, 2015 : Amounts in thousands Redemption Date (1) Annual Dividend per Unit (2) March 31, 2016 December 31, 2015 Preference Units: 8.29% Series K Cumulative Redeemable Preference Units; liquidation value $50 per unit; 745,600 units issued and outstanding at March 31, 2016 and December 31, 2015 12/10/26 $4.145 $ 37,280 $ 37,280 $ 37,280 $ 37,280 (1) On or after the redemption date, redeemable preference units may be redeemed for cash at the option of the Operating Partnership, in whole or in part, at a redemption price equal to the liquidation price per unit, p",
+            "The following table provides a summary of the aggregate amortization expense for above and below market ground lease intangibles and retail lease intangibles for each of the next five years (amounts in thousands): Remaining 2016 2017 2018 2019 2020 2021 Ground lease intangibles $ 3,241 $ 4,321 $ 4,321 $ 4,321 $ 4,321 $ 4,321 Retail lease intangibles (667 ) (540 ) (71 ) (71 ) (71 ) (67 ) Total $ 2,574 $ 3,781 $ 4,250 $ 4,250 $ 4,250 $ 4,254 Acquisitions and Dispositions During the quarter ended March 31, 2016 , the Company acquired the entire equity interest in the following from unaffiliated parties (purchase price in thousands): Properties Apartment Units Purchase Price Rental Properties \u2013 ",
+            "Markets/Metro Areas Properties Apartment Units South Florida 33 10,742 Denver 18 6,635 Washington D.C. 10 3,020 Seattle 8 1,721 Inland Empire, CA (part of Los Angeles) 3 1,144 Total 72 23,262 The Company used proceeds from the Starwood Transaction and other sales discussed above to pay a special dividend of $8.00 per share/unit (approximately $3.0 billion ) on March 10, 2016 to shareholders and holders of OP Units of record as of March 3, 2016.",
+            "The preferred interests had an aggregate liquidation value of $42.2 million at March 31, 2016 .",
+            "At March 31, 2016 , the remaining preferred interests had an aggregate liquidation value of $42.2 million , our share of which is included in other liabilities in the accompanying consolidated balance sheets.",
+            "The fair values disclosed for mortgage notes payable and unsecured debt (including its commercial paper) were calculated using indicative rates provided by lenders of similar loans in the case of mortgage notes payable and the private unsecured debt (including its commercial paper) and quoted market prices for each underlying issuance in the case of the public unsecured notes.",
+            "The following tables provide a summary of the fair value measurements for each major category of assets and liabilities measured at fair value on a recurring basis and the location within the accompanying consolidated balance sheets at March 31, 2016 and December 31, 2015 , respectively (amounts in thousands): 32 Table of Contents Fair Value Measurements at Reporting Date Using Description Balance Sheet Location 3/31/2016 Quoted Prices in Active Markets for Identical Assets/Liabilities (Level 1) Significant Other Observable Inputs (Level 2) Significant Unobservable Inputs (Level 3) Assets Derivatives designated as hedging instruments: Interest Rate Contracts: Fair Value Hedges Other Assets $",
+            "Earning Per Share and Earnings Per Unit Equity Residential The following tables set forth the computation of net income per share \u2013 basic and net income per share \u2013 diluted for the Company (amounts in thousands except per share amounts): Quarter Ended March 31, 2016 2015 Numerator for net income per share \u2013 basic: Income from continuing operations $ 3,731,988 $ 190,069 Allocation to Noncontrolling Interests \u2013 Operating Partnership, net (143,315 ) (7,053 ) Net (income) attributable to Noncontrolling Interests \u2013 Partially Owned Properties (764 ) (643 ) Preferred distributions (773 ) (891 ) Premium on redemption of Preferred Shares \u2014 (2,789 ) Income from continuing operations available to Commo",
+            "The following table presents a reconciliation of NOI from our rental real estate specific to continuing operations for the quarters ended March 31, 2016 and 2015 , respectively (amounts in thousands): Quarter Ended March 31, 2016 2015 Rental income $ 616,165 $ 664,606 Property and maintenance expense (109,165 ) (124,560 ) Real estate taxes and insurance expense (80,196 ) (86,432 ) Total operating expenses (189,361 ) (210,992 ) Net operating income $ 426,804 $ 453,614 The following tables present NOI for each segment from our rental real estate specific to continuing operations for the quarters ended March 31, 2016 and 2015 , respectively, as well as total assets and capital expenditures at M",
+            "The Company used and expects to use the majority of the proceeds from the Starwood Transaction and other planned 2016 dispositions to pay two special dividends to its shareholders and holders of OP Units of between $10.00 and $12.00 per share/unit in the aggregate.",
+            "On February 22, 2016, the Board of Trustees declared a special dividend of $8.00 per share/unit which was paid on March 10, 2016 to shareholders/unitholders of record as of March 3, 2016.",
+            "The Company expects to pay an additional special dividend of approximately $2.00 to $4.00 per share/unit later in 2016.",
+            "We believe that cash and cash equivalents, securities readily convertible to cash, current availability on our revolving credit facility and commercial paper program, expected debt offerings and disposition proceeds for 2016 will provide sufficient liquidity to meet our funding obligations relating to asset acquisitions, debt maturities, existing development projects and special dividends through 2016.",
+            "The weighted average Acquisition Cap Rate for acquired properties is weighted based on the projected NOI streams and the relative purchase price for each respective property. \u2022 Disposition Yield \u2013 NOI that the Company anticipates giving up in the next 12 months less an estimate of property management costs/management fees allocated to the project (generally ranging from 2.0% to 4.0% of revenues depending on the size and income streams of the asset) and less an estimate for in-the-unit replacement capital expenditures (generally ranging from $100-$450 per apartment unit depending on the age and condition of the asset) divided by the gross sale price of the asset.",
+            "The weighted average Disposition Yield for sold properties is weighted based on the projected NOI streams and the relative sales price for each respective property. \u2022 Unlevered Internal Rate of Return (\u201cIRR\u201d) \u2013 The Unlevered IRR on sold properties refers to the internal rate of return calculated by the Company based on the timing and amount of (i) total revenue earned during the period owned by the Company and (ii) the gross sales price net of selling costs, offset by (iii) the undepreciated capital cost of the properties at the time of sale and (iv) total direct property operating expenses (including real estate taxes and insurance) incurred during the period owned by the Company.",
+            "Comparison of the quarter ended March 31, 2016 to the quarter ended March 31, 2015 For the quarter ended March 31, 2016 , the Company reported diluted earnings per share/unit of $9.76 compared to $0.49 per share/unit in the same period of 2015 .",
+            "During the quarter ended March 31, 2016 , the above proceeds along with net cash flow from operations and availability on the Company's revolving line of credit and commercial paper program were primarily utilized to: \u25aa Acquire three consolidated rental properties for approximately $160.7 million in cash; \u25aa Invest $150.2 million primarily in development projects; \u25aa Pay a special dividend of $8.00 per share/unit (approximately $3.0 billion) on March 10, 2016 to shareholders/unitholders of record as of March 3, 2016; \u25aa Repay $484.8 million of mortgage loans and incur a prepayment penalty of approximately $29.5 million;",
+            "Through April 29, 2016 , EQR has cumulatively issued approximately 16.7 million Common Shares at an average price of $48.53 per share for total consideration of approximately $809.9 million .",
+            "EQR repurchased approximately $1.8 million (31,240 shares at a price of $56.87 per share) of its Common Shares (all related to the vesting of employees' restricted shares) during the quarter ended March 31, 2014.",
+            "The Company calculates the equity component of its market capitalization as the sum of (i) the total outstanding Common Shares and assumed conversion of all Units at the equivalent market value of the closing price of the Company\u2019s Common Shares on the New York Stock Exchange and (ii) the liquidation value of all perpetual preferred shares outstanding. 55 Table of Contents Equity Residential Capital Structure as of March 31, 2016 (Amounts in thousands except for share/unit and per share amounts) Secured Debt $ 4,223,681 49.2 % Unsecured Debt 4,360,137 50.8 % Total Debt 8,583,818 100.0 % 23.1 % Common Shares (includes Restricted Shares) 365,496,019 96.1 % Units (includes OP Units and Restrict",
+            "The Operating Partnership calculates the equity component of its market capitalization as the sum of (i) the total outstanding Units at the equivalent market value of the closing price of the Company\u2019s Common Shares on the New York Stock Exchange and (ii) the liquidation value of all perpetual preference units outstanding.",
+            "ERP Operating Limited Partnership Capital Structure as of March 31, 2016 (Amounts in thousands except for unit and per unit amounts) Secured Debt $ 4,223,681 49.2 % Unsecured Debt 4,360,137 50.8 % Total Debt 8,583,818 100.0 % 23.1 % Total outstanding Units 380,199,636 Common Share Price at March 31, 2016 $ 75.03 28,526,379 99.9 % Perpetual Preference Units (see below) 37,280 0.1 % Total Equity 28,563,659 100.0 % 76.9 % Total Market Capitalization $ 37,147,477 100.0 % 56 Table of Contents ERP Operating Limited Partnership Perpetual Preference Units as of March 31, 2016 (Amounts in thousands except for unit and per unit amounts) Series Redemption Date Outstanding Units Liquidation Value Annual",
+            "The Company expects the 2016 annual dividend payout will be $2.015 per share/unit and the Company intends to pay four quarterly dividends of $0.50375 per share/unit in 2016.",
+            "The Company's anticipated 2016 regular annual dividend will decrease by approximately 8.8% as compared to the $2.21 per share/unit for 2015 due to the large property sales described above.",
+            "In addition to the regular quarterly dividends, the Company anticipates paying two special dividends to its shareholders and holders of OP Units of between $10.00 and $12.00 per share/unit in the aggregate.",
+            "On February 22, 2016, the Board of Trustees declared a special dividend of $8.00 per share/unit that was paid on March 10, 2016 to shareholders/unitholders of record as of March 3, 2016.",
+            "The Company expects to pay an additional special dividend of approximately $2.00 to $4.00 per share/unit later in 2016 from the proceeds of additional asset sales.",
+            "The Company believes that its expected 2016 operating cash flow will be sufficient to cover capital expenditures and regular dividends/distributions, while net sales proceeds will cover the special dividends.",
+            "These costs are reflected on the balance sheets as construction-in-progress for each specific property."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "GEN",
+      "day": "2016-03-04",
+      "kind": "the series steps, nothing listed",
+      "the_series_step": 1.24204,
+      "the_listed_step": null,
+      "company": "0000849399",
+      "company_name": "Gen Digital Inc.",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2016-03-07",
+          "accession": "0001193125-16-495277",
+          "document": "d147312d8k.htm",
+          "items": "1.01,2.03,5.02,9.01",
+          "chars": 11871,
+          "plain_words": {
+            "dividend": 1,
+            "special": 1,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 1,
+            "per share": 2
+          },
+          "sentences_found": 2,
+          "sentences": [
+            "The Notes are convertible into cash, shares of Common Stock or a combination of cash and Common Stock, at the Company\u2019s option, at any time prior to the close of business on the scheduled trading day immediately preceding the Maturity Date, at an initial conversion rate of 59.6341 per $1,000 principal amount of the Notes (which represents an initial conversion price of $16.77 per share, which rate and price reflect an adjustment for the previously-announced special dividend to stockholders of $4.00 per share), in each case subject to certain adjustments determined in the manner set forth in the Indenture.",
+            "The definition of Make-Whole Fundamental Change includes a sale of substantially all the Company\u2019s assets, a change of the control of the Company by way of a tender offer, merger or similar event, and the adoption of a plan relating to the Company\u2019s liquidation or dissolution."
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2016-02-09",
+          "accession": "0001193125-16-455378",
+          "document": "d131313d8k.htm",
+          "items": "1.01,2.03,3.02,8.01,9.01",
+          "chars": 11429,
+          "plain_words": {
+            "dividend": 5,
+            "special": 3,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 3
+          },
+          "sentences_found": 4,
+          "sentences": [
+            "The Notes will be convertible into cash, shares of the Company\u2019s common stock (the \u201cCommon Stock\u201d) or a combination of cash and Common Stock, at the Company\u2019s option, at a conversion rate of 47.6190 per $1,000 principal amount of the Notes (which represents an initial conversion price of $21.00 per share), in each case subject to customary anti-dilution adjustments.",
+            "On February 4, 2016, the Company also announced that the Board declared a special dividend of $4.00 per share on the issued and outstanding shares of Common Stock (the \u201cSpecial Dividend\u201d).",
+            "The Special Dividend will be paid on March 22, 2016 to holders of record as of the close of business on March 8, 2016.",
+            "On February 4, 2016, the Company also announced that the Board declared a quarterly cash dividend of $0.15 per share of Common Stock to be paid on March 16, 2016 to holders of record as of the close of business on February 22, 2016."
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2016-02-04",
+          "accession": "0001157523-16-004470",
+          "document": "a51271790.htm",
+          "items": "2.02,9.01",
+          "chars": 3128,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 0,
+          "sentences": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2016-02-04",
+          "accession": "0001193125-16-450704",
+          "document": "d107836d8k.htm",
+          "items": "2.01,9.01",
+          "chars": 3309,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 0,
+          "sentences": []
+        },
+        {
+          "form": "10-K",
+          "filed": "2016-05-20",
+          "accession": "0000849399-16-000022",
+          "document": "symc4116-10k.htm",
+          "items": "",
+          "chars": 297416,
+          "plain_words": {
+            "dividend": 56,
+            "special": 15,
+            "spin": 0,
+            "distribut": 45,
+            "separation": 32,
+            "liquidat": 2,
+            "per share": 52
+          },
+          "sentences_found": 60,
+          "sentences": [
+            "10-K 1 symc4116-10k.htm 10-K SEC Document Table of Contents UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 Form 10-K (Mark One) \u00fe ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the Fiscal Year Ended April 1, 2016 or o TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the Transition Period from to Commission File Number 000-17781 Symantec Corporation (Exact name of the registrant as specified in its charter) Delaware 77-0181864 (State or other jurisdiction of incorporation or organization) (I.R.S. employer Identification no.) 350 Ellis Street, Mountain View, California 94043 (Address ",
+            "Business highlights During fiscal 2016, we took the following actions in support of our business: \u2022 We completed the divestiture of Veritas and refocused Symantec as a pure cybersecurity company. \u2022 We launched our SecureOne channel partner program designed specifically to help security-focused partners grow their businesses. \u2022 In Enterprise Security, Symantec Endpoint Protection won AV-TEST\u2019s \u201cBest Protection 2015 Award\u201d for corporate users. \u2022 In Consumer Security, Norton Security won AV-TEST\u2019s coveted \u201cBest Protection Award 2015\u201d for \u201chome user\u201d security. \u2022 We released new products and services: \u25e6 We launched Advanced Threat Protection endpoint, email, and network solutions, which detect an",
+            "Additionally, in connection with the divestiture, our Board of Directors committed to returning the proceeds of the sale of Veritas to stockholders in the form of a capital return program, which included the payment of a special dividend in March 2016, entry into multiple share accelerated transactions, and continued repurchases under current and future share repurchase programs.",
+            "During the fourth quarter of fiscal 2016, we paid a special dividend of $4.00 per share, resulting in a substantial decline in the sales price of our common stock on March 4, 2016. 2016 2015 Fourth Quarter Third Quarter Second Quarter First Quarter Fourth Quarter Third Quarter Second Quarter First Quarter High $ 20.88 $ 21.37 $ 23.47 $ 25.90 $ 26.69 $ 26.58 $ 24.77 $ 23.04 Low $ 16.62 $ 19.50 $ 19.33 $ 23.03 $ 23.28 $ 21.94 $ 22.42 $ 19.97 Stockholders As of April 1, 2016 , there were 1,849 stockholders of record.",
+            "Dividends declared and paid each quarter during fiscal 2016 , 2015 and 2014 were $0.15 per share.",
+            "Additionally, a special dividend of $4.00 per share was declared and paid in the fourth quarter of fiscal 2016.",
+            "Our restricted stock and performance-based stock units have dividend equivalent rights entitling holders to dividend equivalents to be paid in the form of cash upon vesting, for each share of the underlying units.",
+            "On May 12, 2016 , we declared a cash dividend of $0.075 per share of common stock to be paid on June 22, 2016 , to all stockholders of record as of the close of business on June 8, 2016 .",
+            "The total shares received and retired under the terms of this ASR transaction were 24.9 million , with an average price paid per share of $20.08 .",
+            "During the fourth quarter of fiscal 2016, 42.4 million shares were delivered and retired under these ASRs, and the final number of shares to be delivered and the average price paid per share will be determined at the conclusion of the purchase period.",
+            "Five-Year Summary Summary of operations: Year Ended (1) April 1, 2016 April 3, 2015 March 28, 2014 March 29, 2013 March 30, 2012 (In millions, except per share data) Net revenues $ 3,600 $ 3,956 $ 4,183 $ 4,268 $ 4,175 Operating income (loss) 457 154 144 (60 ) (50 ) Income (loss) from continuing operations (2) (821 ) 109 91 (138 ) 123 Income from discontinued operations, net of income taxes (3) 3,309 769 807 893 1,064 Net income (4) 2,488 878 898 755 1,187 Income (loss) per share - basic: (5) Continuing operations $ (1.23 ) $ 0.16 $ 0.13 $ (0.20 ) $ 0.17 Discontinued operations $ 4.94 $ 1.12 $ 1.16 $ 1.27 $ 1.44 Net income per share - basic $ 3.71 $ 1.27 $ 1.29 $ 1.08 $ 1.60 Income (loss) pe",
+            "(5) Net income per share amounts may not add due to rounding.",
+            "See Note 6 of the Notes to Consolidated Financial Statements for more information on severance, facilities and separation costs related to our fiscal 2015 plans to separate our security and information management businesses.",
+            "Financial results and trends The following table provides an overview of key financial metrics for each of the last three fiscal years: 2016 2015 2014 (In millions, except percentages) Consolidated Statements of Operations Data: Net revenues $ 3,600 $ 3,956 $ 4,183 Gross profit 2,985 3,229 3,392 Operating income 457 154 144 Operating margin percentage 13 % 4 % 3 % Consolidated Cash Flow Data: Net cash provided by continuing operating activities $ 1,456 $ 17 $ 108 Net revenues decreased $356 million for fiscal 2016 as compared to fiscal 2015 , primarily due to unfavorable foreign currency fluctuations, declines in our consumer security revenue, and the impact of the additional week from the 5",
+            "Recently issued authoritative guidance See Note 1 of the Notes to Consolidated Financial Statements in this annual report for recently issued authoritative guidance, including the respective expected dates of adoption and effects on our results of operations and financial condition. 28 Table of Contents RESULTS OF OPERATIONS The following table sets forth certain Consolidated Statements of Operations data as a percentage of net revenues for the fiscal years indicated below: 2016 2015 2014 Net revenues 100 % 100 % 100 % Cost of revenues 17 % 18 % 19 % Gross profit 83 % 82 % 81 % Operating expenses: Sales and marketing 36 % 42 % 42 % Research and development 21 % 21 % 17 % General and administ",
+            "Our cost of revenues decreased $112 million for fiscal 2016 compared to fiscal 2015 primarily due to favorable currency effects, a decrease in OEM royalty fees, and a decrease in service related and content delivery expenses. 2015 compared to 2014 Our cost of revenues decreased $64 million for fiscal 2015 compared to fiscal 2014 primarily due to favorable currency effects, a decrease in OEM royalty fees, and a decrease in service related and content delivery expenses in our Consumer Security segment. 31 Table of Contents Operating expenses by fiscal year Change in % 2016 2015 2014 2016 v 2015 2015 v 2014 (Dollars in millions) Sales and marketing expense $ 1,292 $ 1,650 $ 1,766 (22) % (7) % R",
+            "Restructuring, separation, and transition costs include severance, facilities, separation, transition and other related costs.",
+            "For fiscal 2016, we incurred $44 million of restructuring costs, $14 million in separation costs, and $78 million in transition costs.",
+            "For further information on restructuring, separation, and transition costs, see Note 6 of the Notes to Consolidated Financial Statements in this annual report. 2015 compared to 2014 We experienced favorable foreign currency effects on our operating expenses in fiscal 2015 as compared to fiscal 2014 .",
+            "For fiscal 2015, we incurred $101 million of restructuring costs, $23 million in separation costs, and $40 million in transition costs.",
+            "The tax expense in fiscal 2015 was reduced by the following benefits: (1) $59 million for tax benefits related to the settlement of the Symantec 2009 through 2013 Internal Revenue Service (\u201cIRS\u201d) audit, (2) $21 million in tax benefits resulting from tax settlements and lapses of statutes of limitations, (3) $14 million in tax benefits related to certain foreign operations, and (4) $14 million in tax benefits resulting from deductible separation costs.",
+            "The timing of the resolution of income tax examinations is highly uncertain, and the amounts ultimately paid, if any, upon resolution of the issues raised by the taxing authorities may differ materially from the amounts accrued for each year.",
+            "In connection with the divestiture of Veritas, our Board of Directors committed to returning the net proceeds of the sale to stockholders through a combination of a special dividend and share repurchases.",
+            "The Board of Directors also resolved to adjust its annual dividend starting fiscal year 2017 to $0.30 per share to reflect reduced projected domestic cash flow following the sale of Veritas, while still enabling our company to invest in its future.",
+            "The total shares received and retired under the terms of the November 2015 ASR were 24.9 million , with an average price paid per share of $20.08 .",
+            "These dividends were comprised of our quarterly dividends and a special dividend of $4.00 per share.",
+            "On May 12, 2016 , we declared a cash dividend of $0.075 per share of common stock to be paid on June 22, 2016 to all stockholders of record as of the close of business on June 8, 2016 .",
+            "We also incurred separation costs in the form of advisory, consulting and disentanglement expenses.",
+            "Selected quarterly financial data Fiscal 2016 Fiscal 2015 Fourth Quarter Third Quarter Second Quarter First Quarter Fourth Quarter Third Quarter Second Quarter First Quarter (In millions, except per share data) Net revenues $ 873 $ 909 $ 906 $ 912 $ 899 $ 970 $ 1,001 $ 1,086 Gross profit 726 759 746 754 723 793 825 888 Operating income 128 146 100 83 (49 ) 34 96 73 Income (loss) from continuing operations (1,013 ) 114 53 25 55 (25 ) 32 47 Income from discontinued operations, net of income taxes 3,058 56 103 92 121 247 212 189 Net income 2,045 170 156 117 176 222 244 236 Income (loss) per share - basic: Continuing operations $ (1.56 ) $ 0.17 $ 0.08 $ 0.04 $ 0.08 $ (0.04 ) $ 0.05 $ 0.07 Discon",
+            "Exhibits: The information required by this Item is set forth in the Exhibit Index that follows the signature page of this Annual Report. 75 41 Table of Contents REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM The Board of Directors and Stockholders Symantec Corporation: We have audited the accompanying consolidated balance sheets of Symantec Corporation and subsidiaries as of April 1, 2016 and April 3, 2015 , and the related consolidated statements of operations, comprehensive income, stockholders\u2019 equity, and cash flows for each of the years in the three-year period ended April 1, 2016 .",
+            "In our opinion, the consolidated financial statements referred to above present fairly, in all material respects, the financial position of Symantec Corporation and subsidiaries as of April 1, 2016 and April 3, 2015 , and the results of their operations and their cash flows for each of the years in the three-year period ended April 1, 2016 , in conformity with U.S. generally accepted accounting principles.",
+            "Prior period amounts have not been reclassified. /s/ KPMG LLP Santa Clara, California May 20, 2016 42 Table of Contents SYMANTEC CORPORATION CONSOLIDATED BALANCE SHEETS April 1, 2016 April 3, 2015 (In millions, except par value) ASSETS Current assets: Cash and cash equivalents $ 5,983 $ 2,843 Short-term investments 42 1,017 Accounts receivable, net of allowance for doubtful accounts of $16 and $5, respectively 556 700 Deferred income taxes \u2014 152 Other current assets 378 295 Current assets of discontinued operations \u2014 415 Total current assets 6,959 5,422 Property and equipment, net 957 950 Intangible assets, net 443 525 Goodwill 3,148 3,146 Equity investments 157 10 Other long-term assets 103",
+            "In the event of liquidation of a foreign subsidiary, the cumulative translation adjustment attributable to that foreign subsidiary is reclassified from accumulated other comprehensive income and included in other income, net.",
+            "We review goodwill for impairment for each reporting unit on an annual basis during the fourth quarter of our fiscal year or more frequently if facts and circumstances warrant.",
+            "Restructuring, separation and transition Restructuring actions generally include significant actions involving employee-related severance charges and contract termination costs.",
+            "Separation and other related costs include advisory, consulting and other costs incurred in connection with the separation of Veritas.",
+            "See Note 6 for more information on severance, facilities and separation costs related to our fiscal 2015 plans to separate our security and information management businesses.",
+            "The Notes are convertible into cash, shares of the Company\u2019s common stock or a combination of cash and common stock at the Company\u2019s option, at any time prior to the maturity date at an initial conversion rate of 59.6341 per $1,000 principal amount of the Notes (which represents an initial conversion price of approximately $16.77 per share).",
+            "A fundamental change, as defined in 58 Table of Contents the indenture governing the Notes, includes a sale of substantially all the Company\u2019s assets, a change of the control of the Company, or a plan for the Company\u2019s liquidation or dissolution.",
+            "Restructuring, Separation, and Transition Our restructuring, separation, and transition costs and liabilities consist primarily of severance, facilities, separation, transition and other related costs."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "VAR",
+      "day": "2017-01-30",
+      "kind": "the series steps, nothing listed",
+      "the_series_step": 1.140216,
+      "the_listed_step": null,
+      "company": "0000203527",
+      "company_name": "VARIAN MEDICAL SYSTEMS INC",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2017-01-30",
+          "accession": "0001193125-17-022651",
+          "document": "d337397d8k.htm",
+          "items": "1.01,2.01,5.02,7.01,9.01",
+          "chars": 9915,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 18,
+            "separation": 15,
+            "liquidat": 0,
+            "per share": 1
+          },
+          "sentences_found": 14,
+          "sentences": [
+            "(\u201cVarian\u201d) entered into several agreements with Varex Imaging Corporation (\u201cVarex\u201d) in connection with the separation of Varian\u2019s imaging components business (the \u201cSeparation\u201d) through the distribution of 100% of the outstanding common stock, par value $0.01 per share, of Varex to Varian\u2019s stockholders of record as of the close of business on January 20, 2017 (the \u201cDistribution\u201d).",
+            "The agreements between Varian and Varex govern the relationship of the parties following the Separation and the Distribution, and include the following: \u2022 Separation and Distribution Agreement; \u2022 Transition Services Agreement; \u2022 Tax Matters Agreement; \u2022 Employee Matters Agreement; \u2022 Intellectual Property Matters Agreement; and \u2022 Trademark License Agreement.",
+            "A summary of certain material terms of the agreements can be found in the section entitled \u201cRelationships with Varian Following Separation and Distribution\u201d in Varex\u2019s Information Statement dated January 20, 2017 (the \u201cInformation Statement\u201d), which was included as Exhibit 99.1 to Varian\u2019s Current Report on 8-K filed with the Securities and Exchange Commission on January 20, 2017.",
+            "This summary is qualified in its entirety by reference to the Separation and Distribution Agreement, Transition Services Agreement, Tax Matters Agreement, Employee Matters Agreement, Intellectual Property Matters Agreement and Trademark License Agreement, which are included with this report as Exhibits 2.1, 10.1, 10.2, 10.3, 10.4 and 10.5, respectively, each of which is incorporated herein by reference.",
+            "Completion of Acquisition or Disposition of Assets At 12:01 a.m., Pacific Time, on January 28, 2017, Varian effected the Distribution and completed the Separation of Varex from Varian.",
+            "The Distribution was made to Varian stockholders of record as of the close of business on January 20, 2017 (the \u201cRecord Date\u201d), who received 0.4 of a share of Varex common stock for each share of Varian common stock held as of the Record Date.",
+            "Resignation of Directors As previously reported in the Current Report on Form 8-K filed by Varian on January 10, 2017, in connection with the Separation and the Distribution, each of Ruediger Naumann-Etienne and Erich R.",
+            "Reinhardt submitted their resignations as directors of Varian, in each case effective as of, and contingent upon, the completion of the Separation and the Distribution, in connection with their expected appointment to the board of directors of Varex. -2- Composition of the Varian Board As a result of these resignations, the board of directors of Varian currently consists of Susan L.",
+            "Laret Resignation and Appointment of Officers As previously reported in the Current Report on Form 8-K filed by Varian on January 10, 2017, in connection with the Separation and the Distribution, Sunny S.",
+            "Verhoef, Varian\u2019s Senior Vice President, Finance and Corporate Controller resigned from their role as an executive officer and the Principal Accounting Officer of Varian, respectively, effective as of the completion of the Separation and the Distribution.",
+            "Effective as of the completion of the Separation and Distribution, Magnus A.",
+            "A copy of the press release issued by Varian on January 30, 2017 announcing completion of the Separation and Distribution is filed as Exhibit 99.1 to this report.",
+            "(d) Exhibits Exhibit Number Description 2.1 Separation and Distribution Agreement, dated as of January 27, 2017, by and between Varian and Varex 10.1 Transition Services Agreement, dated as of January 27, 2017, by and between Varian and Varex 10.2 Tax Matters Agreement, dated as of January 27, 2017, by and between Varian and Varex 10.3 Employee Matters Agreement, dated as of January 27, 2017, by and between Varian and Varex 10.4 Intellectual Property Matters Agreement, dated as of January 27, 2017, by and between Varian and Varex 10.5 Trademark License Agreement, dated as of January 27, 2017, by and between Varian and Varex 99.1 Press release, dated January 30, 2017 -4- SIGNATURES Pursuant t",
+            "Kuo Title: Senior Vice President, General Counsel and Corporate Secretary Dated: January 30, 2017 -5- EXHIBIT INDEX Exhibit Number Description 2.1 Separation and Distribution Agreement, dated as of January 27, 2017, by and between Varian and Varex 10.1 Transition Services Agreement, dated as of January 27, 2017, by and between Varian and Varex 10.2 Tax Matters Agreement, dated as of January 27, 2017, by and between Varian and Varex 10.3 Employee Matters Agreement, dated as of January 27, 2017, by and between Varian and Varex 10.4 Intellectual Property Matters Agreement, dated as of January 27, 2017, by and between Varian and Varex 10.5 Trademark License Agreement, dated as of January 27, 201"
+          ]
+        },
+        {
+          "form": "8-K/A",
+          "filed": "2017-02-02",
+          "accession": "0001144204-17-005474",
+          "document": "v458223_8ka.htm",
+          "items": "9.01",
+          "chars": 3111,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 3,
+            "separation": 1,
+            "liquidat": 0,
+            "per share": 1
+          },
+          "sentences_found": 1,
+          "sentences": [
+            "(b) Pro forma financial information At 12:01 a.m., Pacific Time, on January 28, 2017, Varian completed the separation of Varian\u2019s imaging components business and effected the distribution of 100% of the outstanding common stock, par value $0.01 per share, of Varex Imaging Corporation to Varian\u2019s stockholders of record as of the close of business on January 20, 2017 (the \u201cDistribution\u201d)."
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2017-01-25",
+          "accession": "0001144204-17-003792",
+          "document": "v457488_8k.htm",
+          "items": "2.02,2.06,9.01",
+          "chars": 5343,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 0,
+          "sentences": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2017-02-07",
+          "accession": "0001144204-17-006308",
+          "document": "v458564_8k.htm",
+          "items": "7.01,9.01",
+          "chars": 2379,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 0,
+          "sentences": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2017-01-20",
+          "accession": "0001193125-17-014255",
+          "document": "d316561d8k.htm",
+          "items": "7.01,9.01",
+          "chars": 3671,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 6,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 1,
+          "sentences": [
+            "As further described in the Information Statement, the Company expects to distribute 0.4 of a share of Varex\u2019s common stock for every one share of Company common stock held as of the close of business on January 20, 2017, the record date for the distribution."
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2017-01-10",
+          "accession": "0001193125-17-006350",
+          "document": "d328321d8k.htm",
+          "items": "5.02,8.01,9.01",
+          "chars": 5305,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 14,
+            "separation": 3,
+            "liquidat": 0,
+            "per share": 1
+          },
+          "sentences_found": 4,
+          "sentences": [
+            "On January 9, 2017, the board of directors of Varian approved the separation of Varian\u2019s imaging components business through the distribution of 100% of the outstanding common stock, par value $0.01 per share, of Varex Imaging Corporation, a wholly owned subsidiary of Varian (\u201cVarex\u201d) to Varian\u2019s stockholders (the \u201cDistribution\u201d), subject to the satisfaction or waiver of certain conditions which are described in Varex\u2019s Form 10 Registration Statement.",
+            "Subject to the satisfaction or waiver of the conditions to the Distribution, Varian will distribute 0.4 of a share of Varex common stock for every share of Varian common stock held by Varian stockholders of record as of the Record Date.",
+            "Number Exhibit 99.1 Press Release dated January 10, 2017 entitled \u201cVarian Medical Systems Announces Distribution Ratio and Record Date for Separation of Imaging Components Business\u201d -3- SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.",
+            "Kuo Title: Senior Vice President, General Counsel and Corporate Secretary Dated: January 10, 2017 -4- EXHIBIT INDEX Number Exhibit 99.1 Press Release dated January 10, 2017 entitled \u201cVarian Medical Systems Announces Distribution Ratio and Record Date for Separation of Imaging Components Business\u201d -5-"
+          ]
+        },
+        {
+          "form": "10-Q",
+          "filed": "2017-02-07",
+          "accession": "0001628280-17-000959",
+          "document": "var10qq12017.htm",
+          "items": "",
+          "chars": 327671,
+          "plain_words": {
+            "dividend": 8,
+            "special": 9,
+            "spin": 4,
+            "distribut": 41,
+            "separation": 39,
+            "liquidat": 0,
+            "per share": 27
+          },
+          "sentences_found": 61,
+          "sentences": [
+            "Yes \u00a8 No \u00fd Indicate the number of shares outstanding of each of the issuer\u2019s classes of common stock, as of the latest practicable date: 93,466,827 shares of common stock, par value $1 per share, outstanding as of January 27, 2017 .",
+            "AND SUBSIDIARIES CONDENSED CONSOLIDATED STATEMENTS OF EARNINGS (Unaudited) Three Months Ended December 30, January 1, (In millions, except per share amounts) 2016 2016 Revenues: Product $ 485.2 $ 500.5 Service 278.1 256.6 Total revenues 763.3 757.1 Cost of revenues: Product 313.3 343.4 Service 115.5 104.0 Total cost of revenues 428.8 447.4 Gross margin 334.5 309.7 Operating expenses: Research and development 63.1 60.0 Selling, general and administrative 179.8 133.0 Impairment charges 38.3 \u2014 Separation costs 14.9 \u2014 Total operating expenses 296.1 193.0 Operating earnings 38.4 116.7 Interest income 4.9 3.9 Interest expense (2.9 ) (2.2 ) Earnings before taxes 40.4 118.4 Taxes on earnings 19.4 29",
+            "On May 23, 2016, the Company announced its intention to separate its Imaging Components business from the remainder of its businesses through a pro rata distribution of the common stock of a new entity, named Varex Imaging Corporation (\u201cVarex\u201d).",
+            "Each Varian stockholder received 0.4 of a share of Varex common stock for every one share of Varian common stock held on the close of business on January 20, 2017 (the \"Record date\").",
+            "On January 28, 2017, the Company completed the distribution of 100% of the outstanding common stock of Varex to Varian stockholders.",
+            "Following the separation and distribution, Varex became an independent publicly traded company.",
+            "In the three months ended December 30, 2016 , the Company incurred $14.9 million of costs relating to the separation.",
+            "Separation costs include expenses for transaction advisory services, consulting services, restructuring and other expenses.",
+            "The Company's equity investment in dpiX Holding and fixed cost commitments were transferred to Varex, in conjunction with the separation and distribution of Varex in January 2017.",
+            "In fiscal year 2016, the Company amended its Credit Agreement to obtain the Debt Lenders' consent to the separation of its Imaging Components business, waive any potential default that may arise as a result of the separation, and increase the maximum consolidated leverage ratio that the Company must maintain.",
+            "For derivative instruments that are designated and qualified as cash flow hedges, the Company formally documents for each derivative instrument at the hedge\u2019s inception the relationship between the hedging instrument (foreign currency forward contract) and hedged item (forecasted foreign currency revenues), the nature of the risk being hedged, and its risk management objective and strategy for undertaking the hedge.",
+            "Under the agreement that governs the spin-offs of Varian, Inc., which was acquired by Agilent Technologies Inc.",
+            "(the successor entity hereinafter referred to as \u201cVSEA\u201d), VI and VSEA are each obligated to indemnify the Company for one-third of the environmental cleanup costs associated with corporate, discontinued or sold operations prior to the spin-offs (after adjusting for any insurance proceeds or tax benefits received by the Company), as well as fully indemnify the Company for other liabilities arising from the operations of the business transferred to it as part of the spin-offs. 18 VARIAN MEDICAL SYSTEMS, INC.",
+            "The agreement governing the spin-offs generally provides that if a court prohibits a company from satisfying its shared indemnification obligations, the indemnification obligations will be shared equally by the two other companies.",
+            "The Company repurchased shares of VMS common stock under various authorizations during the periods presented as follows: Three Months Ended (In millions, except per share amounts) December 30, 2016 January 1, 2016 Number of shares 0.5 2.4 Average repurchase price per share $ 98.98 $ 79.20 Total cost $ 49.5 $ 192.1 Other Comprehensive Earnings The changes in accumulated other comprehensive loss by component and related tax effects are summarized as follows: (In millions) Net Unrealized Gains (Losses) Defined Benefit Pension and Post-Retirement Benefit Plans Cumulative Translation Adjustment Accumulated Other Comprehensive Loss Balance at September 30, 2016 $ (63.3 ) $ (37.5 ) $ (100.8 ) Other",
+            "Changes in noncontrolling interests and redeemable noncontrolling interests relating to MeVis and other subsidiaries of the Company were as follows: Three Months Ended Three Months Ended December 30, 2016 January 1, 2016 (In millions) Noncontrolling Interests Redeemable Noncontrolling Interests Noncontrolling Interests Redeemable Noncontrolling Interests Balance at beginning of period $ 3.7 $ 10.3 $ 14.7 $ \u2014 Net earnings attributable to noncontrolling interests 0.5 0.1 \u2014 \u2014 Reclassification of noncontrolling interests in MeVis to redeemable noncontrolling interests \u2014 \u2014 (10.4 ) 10.4 Other \u2014 (0.1 ) (0.5 ) \u2014 Balance at end of period $ 4.2 $ 10.3 $ 3.8 $ 10.4 In conjunction with the separation an",
+            "AND SUBSIDIARIES NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS - (CONTINUED) (Unaudited) For purposes of the total number of shares available for grant under the Third Amended 2005 Plan, any shares subject to awards of stock options are counted against the available-for-grant limit as one share for every one share subject to the award.",
+            "Awards other than stock options are counted against the available-for-grant limit as 2.6 shares for every one share awarded on or after February 9, 2012.",
+            "The shares available for grant limit is further adjusted to reflect a maximum payout that could be issued for each performance unit granted.",
+            "The maximum payouts that could be issued for each performance grant are 1.75 shares beginning in fiscal year 2016, 2.0 shares in fiscal year 2015 and 1.5 shares prior to fiscal year 2015.",
+            "Activity under the Company\u2019s employee stock plans related to stock options is presented below: Options Outstanding (In millions, except per share amounts) Number of Shares Weighted Average Exercise Price Weighted Average Remaining Term (in years) Aggregate Intrinsic Value (1) Balance at September 30, 2016 2.6 $ 78.25 Granted \u2014 \u2014 Cancelled or expired \u2014 75.86 Exercised (0.1 ) 62.96 Balance at December 30, 2016 2.5 $ 78.87 4.6 $ 28.4 Exercisable at December 30, 2016 1.4 $ 78.16 3.6 $ 16.8 (1) The aggregate intrinsic value represents the total pre-tax intrinsic value, which is computed based on the difference between the exercise price and the closing price of VMS common stock of $89.78 as of De",
+            "The activity for restricted stock, restricted stock units, deferred stock units and performance units is summarized as follows: (In millions, except per share amounts) Number of Shares Weighted Average Grant-Date Fair Value Balance at September 30, 2016 1.0 $ 82.51 Granted 0.1 92.33 Vested (0.1 ) 77.40 Cancelled or expired \u2014 78.18 Balance at December 30, 2016 1.0 $ 83.74 As of December 30, 2016 , unrecognized compensation expense totaling $37.1 million was related to awards of restricted stock, restricted stock units, deferred stock units and performance units granted under the Company's employee stock plans.",
+            "EARNINGS PER SHARE Basic net earnings per share is computed by dividing net earnings attributable to Varian by the weighted average number of shares of VMS common stock outstanding for the period.",
+            "Diluted net earnings per share is computed by dividing net earnings 25 VARIAN MEDICAL SYSTEMS, INC.",
+            "The following table sets forth the computation of basic and diluted net earnings per share: Three Months Ended (In millions, except per share amounts) December 30, 2016 January 1, 2016 Net earnings attributable to Varian $ 20.4 $ 89.0 Weighted average shares outstanding - basic 93.5 97.2 Dilutive effect of potential common shares 0.7 0.6 Weighted average shares outstanding - diluted 94.2 97.8 Net earnings per share attributable to Varian - basic $ 0.22 $ 0.92 Net earnings per share attributable to Varian - diluted $ 0.22 $ 0.91 Anti-dilutive employee shared based awards, excluded 0.6 1.2 The Company excludes potentially dilutive common shares (consisting of shares underlying stock options an",
+            "The following table summarizes selected operating results information for each reportable segment: Three Months Ended (In millions) December 30, 2016 January 1, 2016 Revenues Oncology Systems $ 581.1 $ 589.3 Imaging Components 151.9 141.4 Total reportable segments 733.0 730.7 Other 30.3 26.4 Total Company $ 763.3 $ 757.1 Operating Earnings (Loss) (1) Oncology Systems $ 137.4 $ 115.2 Imaging Components 21.8 25.2 Total reportable segments 159.2 140.4 Other (48.7 ) (12.3 ) Corporate (72.1 ) (11.4 ) Total Company $ 38.4 $ 116.7 (1) Operating earnings of reportable segments and Other include an allocation of corporate expenses based on a percentage of their revenues . 17.",
+            "SUBSEQUENT EVENTS On January 9, 2017, the Board of Directors of the Company approved the separation of Varex (consisting primarily of the Imaging Components business) through the distribution of 100% of the outstanding common stock, par value $0.01 per share, of Varex Imaging Corporation, a wholly owned subsidiary of Varian, to Varian's stockholders.",
+            "To consummate the distribution, the Varian Board declared a pro rata dividend of Varex common stock to Varian's stockholders of record as of the close of business on the Record Date.",
+            "Each Varian stockholder received 0.4 of a share of Varex common stock for every one share of Varian common stock held at the close of business on the Record Date.",
+            "In connection with the Distribution, Varian and Varex have entered into a separation and distribution agreement as well as various other agreements that will govern the relationships between the parties going forward, including a transition services agreement, a tax matters agreement, an employee matters agreement, an intellectual property matters agreement, a trademark license agreement and supply/distribution agreements.",
+            "The separation and distribution agreement and other agreements related to the separation were entered into on January 27, 2017.",
+            "In conjunction with the separation and distribution, the Company received approximately $200 million from Varex and used those proceeds to repay a portion of its outstanding 2013 Revolving Credit Facility debt. 29 VARIAN MEDICAL SYSTEMS, INC.",
+            "In connection with the separation and distribution, Varian assigned the MPSA and any rights and obligations to Varex. 30 REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM To the Board of Directors and Stockholders of Varian Medical Systems, Inc.: We have reviewed the accompanying condensed consolidated balance sheet of Varian Medical Systems, Inc. and its subsidiaries as of December 30, 2016 and the related condensed consolidated statements of earnings, of comprehensive earnings and of cash flows for the three-month periods ended December 30, 2016 and January 1, 2016.",
+            "Separation On May 23, 2016, we announced our intention to separate our Imaging Components business from the remainder of our businesses through a pro rata distribution of the common stock of a new entity, named Varex Imaging Corporation (\u201cVarex\u201d).",
+            "Each of our stockholders received 0.4 of a share of Varex common stock for every one share of our common stock held on the close of business on January 20, 2017.",
+            "On January 28, 2017, we completed the distribution of 100% of the outstanding common stock of Varex to our stockholders.",
+            "In conjunction with the separation and distribution, we received approximately $200 million from Varex and used those proceeds to repay a portion of our outstanding 2013 Revolving Credit Facility debt.",
+            "During the first quarter of fiscal year 2017, we incurred $14.9 million of costs relating to the separation of our Imaging Component business, of which approximately $12 million relates to transaction advisory services.",
+            "Further, we expect to incur significant additional expenses for consulting services, restructuring, and other expenses to complete the separation.",
+            "The income approach is based on the present value of estimated future cash flows of the reporting units and the market approach is based on a market multiple calculated for each business unit based on market data of other companies engaged in similar business."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "YHOO",
+      "day": "2019-09-24",
+      "kind": "the series steps, nothing listed",
+      "the_series_step": 3.668394,
+      "the_listed_step": null,
+      "company": "0001011006",
+      "company_name": "ALTABA INC.",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2019-09-23",
+          "accession": "0001193125-19-252251",
+          "document": "d808429d8k.htm",
+          "items": "7.01,9.01",
+          "chars": 6432,
+          "plain_words": {
+            "dividend": 0,
+            "special": 1,
+            "spin": 0,
+            "distribut": 2,
+            "separation": 0,
+            "liquidat": 4,
+            "per share": 1
+          },
+          "sentences_found": 4,
+          "sentences": [
+            "(the \u201cFund\u201d) announced that, in furtherance of the liquidation and dissolution of the Fund (the \u201cDissolution\u201d) pursuant to its Plan of Complete Liquidation and Dissolution (the \u201cPlan\u201d), the Fund intends to file a certificate of dissolution with the Secretary of State of the State of Delaware immediately following the close of regular trading on the Nasdaq Global Select Market (\u201cNasdaq\u201d) on October 4, 2019.",
+            "Upon the filing of the certificate of dissolution, the Fund will close its stock transfer books, after which record holders of the Fund\u2019s common stock, par value $0.001 per share (the \u201cShares\u201d) will be prohibited from transferring record ownership of their Shares, except by will, intestate succession or operation of law.",
+            "As previously disclosed, the Fund will request that, following the filing of the certificate of dissolution and the closing of the Fund\u2019s stock transfer books, The Depository Trust Company (\u201cDTC\u201d) maintain records representing the right to receive any post-dissolution liquidating distributions, including transfers of such rights.",
+            "To the extent that a stockholder\u2019s Shares are not held by a DTC participant as of the filing of the certificate of dissolution and the closing of the Fund\u2019s stock transfer books, it could be more difficult for such stockholder to transfer such stockholder\u2019s rights to receive any post-dissolution liquidating distributions."
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2019-10-04",
+          "accession": "0001193125-19-262790",
+          "document": "d794671d8k.htm",
+          "items": "7.01,9.01",
+          "chars": 7564,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 3,
+            "separation": 0,
+            "liquidat": 6,
+            "per share": 1
+          },
+          "sentences_found": 6,
+          "sentences": [
+            "(the \u201cFund\u201d) announced that it filed a certificate of dissolution (the \u201cCertificate of Dissolution\u201d) with the Secretary of State of the State of Delaware, as contemplated by the Plan of Complete Liquidation and Dissolution (the \u201cPlan\u201d) previously approved by the Fund\u2019s Board of Directors and stockholders.",
+            "In connection with the filing of the Certificate of Dissolution, effective as of the Effective Time, the Fund closed its stock transfer books and discontinued recording transfers of its common stock, $0.001 par value per share (the \u201cShares\u201d).",
+            "The Fund has requested that The Depository Trust Company (\u201cDTC\u201d) maintain records representing the right to receive any post-dissolution liquidating distributions, including transfers of such rights.",
+            "To the extent that a stockholder\u2019s Shares are not held by a DTC participant as of the Effective Time, it could be more difficult for such stockholder to transfer such stockholder\u2019s rights to receive any post-dissolution liquidating distributions.",
+            "CAUTIONARY STATEMENT REGARDING FORWARD-LOOKING INFORMATION This document contains forward-looking statements concerning the Fund\u2019s liquidation and dissolution pursuant to the Plan.",
+            "Such risks and uncertainties relate to, among other things: the availability, timing and amount of post-dissolution liquidating distributions; the amounts that will need to be set aside by the Fund; the adequacy of such reserves to satisfy the Fund\u2019s obligations; the ability of the Fund to favorably resolve certain potential tax claims, litigation matters and other unresolved contingent liabilities of the Fund; the application of, and any changes in, applicable tax laws, regulations, administrative practices, principles and interpretations; and the incurrence by the Fund of expenses relating to the liquidation and dissolution."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "GEN",
+      "day": "2020-02-03",
+      "kind": "the series steps, nothing listed",
+      "the_series_step": 1.73082,
+      "the_listed_step": null,
+      "company": "0000849399",
+      "company_name": "Gen Digital Inc.",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2020-02-05",
+          "accession": "0001104659-20-011259",
+          "document": "tm206781d1_8k.htm",
+          "items": "1.01,2.03,3.02",
+          "chars": 11413,
+          "plain_words": {
+            "dividend": 9,
+            "special": 11,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 1,
+            "per share": 4
+          },
+          "sentences_found": 10,
+          "sentences": [
+            "Rio Salado Parkway , Suite 1000 , Tempe , AZ 85281 (Address of Principal Executive Offices) (Zip Code) Registrant\u2019s Telephone Number, Including Area Code ( 650 ) 527-8000 Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): \u00a8 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u00a8 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u00a8 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u00a8 Pre-commencement communications pur",
+            "Pursuant to the terms of the Investment Agreements, on November 11, 2019, it was agreed that following payment by the Company of the Special Dividend (as defined below), the Company would make a payment (the \u201cSpecial Payment\u201d) of $12.00 for each share underlying $250 million of the $500 million outstanding principal amount of the Existing 2.50% Notes, and $12.00 for each share underlying $625 million of the $1,250 million outstanding principal amount of the Existing 2.00% Notes, in each case in lieu of the adjustment to the conversion price of those Notes that would otherwise result from the Special Dividend.",
+            "The remaining notes would receive a conversion price adjustment with respect to such Special Dividend (the \u201cConversion Price Adjustment\u201d).",
+            "To facilitate this treatment with respect to the Special Dividend, the parties agreed to the exchange of $250 million of the $500 million outstanding principal amount of the Existing 2.50% Notes for new notes (the \u201cNew 2.50% Notes\u201d) and $625 million of the $1,250 million outstanding principal amount of the Existing 2.00% Notes for new notes (the \u201cNew 2.00% Notes\u201d and, together with the New 2.50% Notes, the \u201cNew Notes\u201d), which New Notes would be issued on substantially the same terms as the notes for which they were exchanged, except with respect to adjustments to the conversion price and the prices and adjustments in the tables set forth in the Existing Indentures that apply in the event of ",
+            "On January 30, 2020, prior to the Special Dividend and Exchange and pursuant to the terms of the 2.50% Notes Investment Agreement, the Existing 2.50% Notes Indenture was amended pursuant to a First Supplemental Indenture to, among other things (i) extend the maturity date by one year (to April 1, 2022), (ii) limit the right of the holders of the Existing 2.50% Notes to convert the Existing 2.50% Notes prior to the date that is six months prior to the extended maturity date (subject to certain exceptions described therein), (iii) remove the Company\u2019s redemption right thereunder, (iv) remove the right of the holders to require the Company to repurchase the Existing 2.50% Notes in the year prec",
+            "Similarly, on January 30, 2020, prior to the Special Dividend and Exchange and pursuant to the terms of the 2.00% Notes Investment Agreement, the Existing 2.00% Notes Indenture was amended pursuant to a First Supplemental Indenture to, among other things, (i) extend the maturity date by one year (to August 15, 2022), (ii) limit the right of the holders to convert the Existing 2.00% Notes prior to the date that is six months prior to the extended maturity date (subject to certain exceptions described therein), and (iii) revise the prices and adjustments in the table set forth therein that apply in the event of a make-whole fundamental change to account for the extension of the maturity of the",
+            "On January 31, 2020, the Company paid a special dividend in an amount of $12.00 per share to the holders of the Company\u2019s Common Stock on January 31, 2020 (the \u201cSpecial Dividend\u201d).",
+            "On February 4, 2020, in connection with the Special Dividend, the Company (i) paid the Special Payment, (ii) consummated the Exchange, (iii) issued the New Notes, and (iv) entered into two new indentures with Wells Fargo, one relating to the issuance of the New 2.50% Notes (the \u201cNew 2.50% Notes Indenture\u201d) and the other relating to the issuance of the New 2.00% Notes (the \u201cNew 2.00% Notes Indenture\u201d and, together with the New 2.50% Notes Indenture, the \u201cNew Indentures\u201d).",
+            "The New Notes are convertible into cash, shares of Common Stock or a combination of cash and Common Stock, at the Company\u2019s option, at an initial conversion rate for the New 2.50% Notes of 59.6341 per $1,000 principal amount of the New 2.50% Notes (which represents an initial conversion price of approximately $16.7689 per share) and an initial conversion rate for the New 2.00% Notes of 48.9860 per $1,000 principal amount of the New 2.00% Notes (which represents an initial conversion price of approximately $20.4140 per share), in each case subject to certain limitations and certain adjustments determined in the manner set forth in the New Indentures.",
+            "The definition of Make-Whole Fundamental Change includes a sale of substantially all the Company\u2019s assets, a change of the control of the Company by way of a tender offer, merger or similar event, and the adoption of a plan relating to the Company\u2019s liquidation or dissolution."
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2020-02-06",
+          "accession": "0001157523-20-000166",
+          "document": "a52169472.htm",
+          "items": "2.02,9.01",
+          "chars": 3726,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 1
+          },
+          "sentences_found": 1,
+          "sentences": [
+            "Rio Salado Parkway , Suite 1000 , Tempe , AZ 85281 (Address of Principal Executive Offices) (Zip Code) Registrant\u2019s Telephone Number, Including Area Code ( 650 ) 527-8000 (Former name or former address, if changed since last report) Not applicable Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under"
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2020-01-21",
+          "accession": "0001104659-20-005288",
+          "document": "tm203703-1_8k.htm",
+          "items": "5.02",
+          "chars": 2787,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 1
+          },
+          "sentences_found": 1,
+          "sentences": [
+            "Rio Salado Parkway , Suite 1000 , Tempe , AZ 85281 (Address of Principal Executive Offices) (Zip Code) Registrant\u2019s Telephone Number, Including Area Code ( 650 ) 527-8000 (Former name or former address, if changed since last report.) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): \u00a8 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u00a8 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u00a8 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange "
+          ]
+        },
+        {
+          "form": "8-K/A",
+          "filed": "2020-01-13",
+          "accession": "0001104659-20-003472",
+          "document": "tm201907-1_8ka.htm",
+          "items": "5.02",
+          "chars": 3750,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 1
+          },
+          "sentences_found": 2,
+          "sentences": [
+            "Rio Salado Parkway , Suite 1000 , Tempe , AZ 85281 (Address of Principal Executive Offices) (Zip Code) Registrant\u2019s Telephone Number, Including Area Code ( 650 ) 527-8000 (Former name or former address, if changed since last report.) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): \u00a8 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u00a8 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u00a8 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange ",
+            "On January 10, 2020, the Compensation and Leadership Development Committee of the Board of Directors of the Company approved an additional cash award for Matt Brown, interim Chief Financial Officer, of $25,000 for each month that Mr."
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2020-01-09",
+          "accession": "0001104659-20-002689",
+          "document": "tm201508d1_8k.htm",
+          "items": "8.01,9.01",
+          "chars": 3040,
+          "plain_words": {
+            "dividend": 5,
+            "special": 4,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 2
+          },
+          "sentences_found": 4,
+          "sentences": [
+            "Rio Salado Parkway , Suite 1000 , Tempe , AZ 85281 (Address of Principal Executive Offices) (Zip Code) Registrant\u2019s Telephone Number, Including Area Code ( 650 ) 527-8000 Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): \u00a8 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u00a8 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u00a8 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u00a8 Pre-commencement communications pur",
+            "(the \u201cCompany\u201d) announced that the Company\u2019s Board of Directors declared a special dividend of $12 per share on the issued and outstanding shares of the Company\u2019s Common Stock (the \u201cSpecial Dividend\u201d).",
+            "The Special Dividend is payable on January 31, 2020 to holders of record as of the close of business on January 23, 2020.",
+            "The announcement of the Special Dividend is contained in the press release attached hereto as exhibit 99.01."
+          ]
+        },
+        {
+          "form": "10-Q",
+          "filed": "2020-02-07",
+          "accession": "0000849399-20-000002",
+          "document": "nlok132010-q.htm",
+          "items": "",
+          "chars": 210453,
+          "plain_words": {
+            "dividend": 48,
+            "special": 17,
+            "spin": 0,
+            "distribut": 22,
+            "separation": 6,
+            "liquidat": 2,
+            "per share": 52
+          },
+          "sentences_found": 40,
+          "sentences": [
+            "Rio Salado Parkway, Suite 1000, Tempe, Arizona 85281 (Address of principal executive offices) (Zip code) Registrant\u2019s telephone number, including area code: ( 650 ) 527-8000 Former name or former address, if changed since last report: Not applicable ________________________ Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading symbol(s) Name of each exchange on which registered Common Stock, par value $0.01 per share NLOK The Nasdaq Stock Market LLC Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for such shorter perio",
+            "Yes \u2610 No \u00fe The number of shares of NortonLifeLock common stock, $0.01 par value per share, outstanding as of January 30, 2020 was 600,384,184 shares.",
+            "CONDENSED CONSOLIDATED BALANCE SHEETS (Unaudited, in millions, except par value per share amounts) January 3, 2020 March 29, 2019 ASSETS Current assets: Cash and cash equivalents $ 12,649 $ 1,791 Short-term investments 119 252 Accounts receivable, net 171 708 Assets held for sale 213 \u2014 Other current assets 411 286 Current assets of discontinued operations 8 149 Total current assets 13,571 3,186 Property and equipment, net 365 663 Operating lease assets 107 \u2014 Intangible assets, net 1,119 1,202 Goodwill 2,676 2,677 Other long-term assets 709 1,160 Long-term assets of discontinued operations \u2014 7,050 Total assets $ 18,547 $ 15,938 LIABILITIES AND STOCKHOLDERS\u2019 EQUITY Current liabilities: Account",
+            "CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (Unaudited, in millions, except per share amounts) Three Months Ended Nine Months Ended January 3, 2020 December 28, 2018 January 3, 2020 December 28, 2018 Net revenues $ 618 $ 615 $ 1,876 $ 1,839 Cost of revenues 103 110 296 331 Gross profit 515 505 1,580 1,508 Operating expenses: Sales and marketing 178 166 551 537 Research and development 72 110 258 322 General and administrative 85 98 271 317 Amortization of intangible assets 20 19 61 59 Restructuring, transition and other costs 98 50 128 187 Total operating expenses 453 443 1,269 1,422 Operating income 62 62 311 86 Interest expense ( 51 ) ( 53 ) ( 146 ) ( 157 ) Other income (expense), net ",
+            "CONDENSED CONSOLIDATED STATEMENTS OF STOCKHOLDERS\u2019 EQUITY (Unaudited, in millions, except per share amounts) Three months ended January 3, 2020 Common Stock and Additional Paid-In Capital Accumulated Other Comprehensive Income (Loss) Retained Earnings Total Stockholders\u2019 Equity Shares Amount Balance as of October 4, 2019 623 $ 4,816 $ ( 2 ) $ 1,298 $ 6,112 Net income \u2014 \u2014 \u2014 2,845 2,845 Other comprehensive income \u2014 \u2014 14 \u2014 14 Common stock issued under employee stock incentive plans 5 21 \u2014 \u2014 21 Shares withheld for taxes related to vesting of restricted stock units ( 1 ) ( 7 ) \u2014 \u2014 ( 7 ) Repurchases of common stock ( 13 ) ( 110 ) \u2014 ( 253 ) ( 363 ) Cash dividends declared ($0.125 per share of commo",
+            "CONDENSED CONSOLIDATED STATEMENTS OF STOCKHOLDERS\u2019 EQUITY (Unaudited, in millions, except per share amounts) Three months ended December 28, 2018 Common Stock and Additional Paid-In Capital Accumulated Other Comprehensive Loss Retained Earnings Total Stockholders\u2019 Equity Shares Amount Balance as of September 28, 2018 632 $ 4,867 $ ( 17 ) $ 1,100 $ 5,950 Net income \u2014 \u2014 \u2014 65 65 Other comprehensive income \u2014 \u2014 3 \u2014 3 Common stock issued under employee stock incentive plans 13 2 \u2014 \u2014 2 Shares withheld for taxes related to vesting of restricted stock units ( 6 ) ( 115 ) \u2014 \u2014 ( 115 ) Cash dividends declared ($0.075 per share of common stock) and dividend equivalents accrued \u2014 \u2014 \u2014 ( 49 ) ( 49 ) Stock-b",
+            "The conversion rate for all the 2.0 % Convertible Notes was 48.9860 shares of common stock per $ 1,000 principal amount of the notes, which represented an initial conversion price of approximately $ 20.41 per share.",
+            "The conversion rate for the 2.5 % Convertible Notes was 59.6341 shares of common stock per $ 1,000 principal amount of the notes, which represented an initial conversion price of approximately $ 16.77 per share.",
+            "A fundamental change, as defined, includes a sale of substantially all our assets, a change of the control of NortonLifeLock, or a plan for our liquidation or dissolution.",
+            "On November 11, 2019, we amended the Convertible Senior Notes agreements to provide that, if and when we pay a special dividend of $ 12 to our stockholders, we would exchange $ 250 million of the principal amount underlying the 2.5 % Convertible Notes for new notes to be issued pursuant to a new indenture (the \u201cNew 2.5 % Convertible Notes\u201d) and make a payment of $ 12 for each share underlying the New 2.5 % Convertible Notes, and exchange $ 625 million of the principal amount underlying the 2.0 % Convertible Notes for new notes to be issued pursuant to a new indenture (the \u201cNew 2.0 % Convertible Notes\u201d) and make a payment of $ 12 for each share underlying the New 2.0 % Convertible Notes, in e",
+            "The remaining principal of the Convertible Senior Notes would receive a conversion price adjustment with respect to such special dividend.",
+            "The special dividend was payable to stockholders on January 31, 2020 and on February 4, 2020, we issued the New 2.5 % Convertible Notes and the New 2.0 % Convertible Notes pursuant to two new indentures, and then made the Cash Note Payment.",
+            "After giving effect to the conversion rate adjustment that was made in connection with the payment of the special dividend on January 31, 2020, the conversion rate for the remaining $ 250 million of the 2.5 % Convertible Notes is 118.9814 shares of common stock per $ 1,000 principal amount of the notes, which represents an adjusted conversion price of approximately $ 8.40 per share and the conversion rate for the remaining $ 625 million of the 2.0 % Convertible Notes is 97.7364 shares of common stock per $ 1,000 principal amount of the notes, which represents an adjusted conversion price of approximately $ 10.23 per share.",
+            "During the three and nine months ended January 3, 2020 , we made payments totaling $ 5 million to holders of the Convertible Notes in lieu of conversion price adjustments because our dividend of $ 0.125 per share to our common stockholders that was paid in December 2019 exceeded the amounts defined in the Convertible Senior Notes agreements.",
+            "Restructuring, Transition and Other Costs Our restructuring, transition and other costs consist primarily of severance, facilities, separation, transition and other related costs.",
+            "Separation costs primarily consist of consulting costs incurred in connection with the divestiture of our Enterprise Security business.",
+            "Restructuring, transition and other costs summary Our restructuring, transition and other costs attributable to continuing operations are presented in the table below: Three Months Ended Nine Months Ended (In millions) January 3, 2020 December 28, 2018 January 3, 2020 December 28, 2018 Severance and termination benefit costs 11 4 39 9 Contract cancellation charges 67 \u2014 67 \u2014 Stock-based compensation charges 6 \u2014 6 \u2014 Asset write-offs 10 \u2014 10 2 Other exit and disposal costs 4 3 6 10 Separation costs \u2014 \u2014 \u2014 4 Transition costs \u2014 43 \u2014 162 Total restructuring, transition and other costs $ 98 $ 50 $ 128 $ 187 21 Table of Contents In connection with the agreement to sell certain assets of our Enterpris",
+            "Our restructuring costs attributable to discontinued operations are presented in the table below: Three Months Ended Nine Months Ended (In millions) January 3, 2020 December 28, 2018 January 3, 2020 December 28, 2018 Severance and termination benefit costs 78 1 123 8 Contract cancellation charges 5 \u2014 5 \u2014 Stock-based compensation charges 95 \u2014 95 \u2014 Asset write-offs 13 \u2014 13 \u2014 Other exit and disposal costs \u2014 \u2014 \u2014 3 Separation costs 15 \u2014 22 \u2014 Other \u2014 2 \u2014 7 Total restructuring, transition and other $ 206 $ 3 $ 258 $ 18 Restructuring summary Our activities related to our restructuring plans are presented in the tables below: November 2019 Plan (In millions) Liability Balance as of March 29, 2019 Net",
+            "As of January 3, 2020 , we had $ 1,236 million remaining under the authorization to be completed in future periods with no expiration date. 23 Table of Contents The following table summarizes activity related to this program for the three and nine months ended January 3, 2020 : Three Months Ended January 3, 2020 Nine Months Ended January 3, 2020 (In millions, except per share amounts) Number of shares repurchased 14 39 Average price per share $ 25.79 $ 23.28 Aggregate purchase price $ 364 $ 904 During the three and nine months ended January 3, 2020 , we executed repurchases of $ 18 million for 1 million shares that settled after January 3, 2020 .",
+            "Net Income Per Share Basic income per share is computed by dividing net income by the weighted-average number of common shares outstanding during the period.",
+            "Diluted net income per share also includes the incremental effect of dilutive potentially issuable common shares outstanding during the period using the treasury stock method.",
+            "Diluted loss per share was the same as basic loss per share for the three and nine months ended December 28, 2018 , as there was a loss from continuing operations in the period and inclusion of potentially issuable shares was anti-dilutive. 25 Table of Contents The components of basic and diluted net income (loss) per share are as follows: Three Months Ended Nine Months Ended (In millions, except per share amounts) January 3, 2020 December 28, 2018 January 3, 2020 December 28, 2018 Income (loss) from continuing operations $ 353 $ ( 19 ) $ 429 $ ( 147 ) Income from discontinued operations 2,492 84 3,227 144 Net income (loss) $ 2,845 $ 65 $ 3,656 $ ( 3 ) Income (loss) per share - basic: Contin",
+            "Under the treasury stock method, our Convertible Senior Notes will generally have a dilutive impact on net income per share when our average stock price for the period exceeds approximately $ 16.77 per share for the 2.5 % Convertible Senior Notes and $ 20.41 per share for the 2.0 % Convertible Senior Notes.",
+            "Subsequent Events Dividends On January 9, 2020, we announced that our Board of Directors declared a special cash dividend of $ 12 per share of common stock to be paid in January 2020.",
+            "On February 6, 2020 , we announced that our Board of Directors declared a cash dividend of $ 0.125 per share of common stock to be paid in March 2020 .",
+            "In connection with the special dividend of $ 12 per share, on February 4, 2020, we made approximately $ 550 million of cash payments in lieu of conversion price adjustments to the holders of our Convertible Senior Notes during our fourth quarter of fiscal 2020.",
+            "Subsequent Events Special Dividend As a result of the Broadcom sale, we made a distribution to our stockholders through a special dividend of $12 per share of common stock, which was declared by our Board of Directors on January 9, 2020 and paid on January 31, 2020.",
+            "Concurrent with the payment of the special dividend, on February 4, 2020, we made $546 million of cash payments in lieu of conversion price adjustments to the holders of our Convertible Senior Notes (as defined below) .",
+            "Key financial metrics The following tables provide our key financial metrics for the periods presented: Three Months Ended Nine Months Ended (In millions, except for per share amounts) January 3, 2020 December 28, 2018 January 3, 2020 December 28, 2018 Net revenues $ 618 $ 615 $ 1,876 $ 1,839 Operating income $ 62 $ 62 $ 311 $ 86 Income (loss) from continuing operations $ 353 $ (19 ) $ 429 $ (147 ) Income from discontinued operations $ 2,492 $ 84 $ 3,227 $ 144 Net income (loss) $ 2,845 $ 65 $ 3,656 $ (3 ) Net income (loss) per share from continuing operations - diluted $ 0.55 $ (0.03 ) $ 0.67 $ (0.23 ) Net income per share from discontinued operations - diluted $ 3.85 $ 0.13 $ 5.01 $ 0.23 Ne",
+            "Below are our financial highlights for the first nine months of fiscal 2020, compared to the corresponding period in the prior year unless stated otherwise: \u2022 Net revenues increased $37 million primarily due to the favorable impact from the additional week in the first nine months of fiscal 2020. \u2022 Operating income increased $225 million primarily due to higher revenue, lower outside services expense, and lower restructuring, transition and other expense. \u2022 Income (loss) from continuing operations, increased $576 million primarily due to higher operating income and the gain on the sale of the DigiCert equity method investment, partially offset by higher income tax expense. \u2022 Income from disc",
+            "The timing of the resolution of income tax examinations is highly uncertain, and the amounts ultimately paid, if any, upon resolution of the issues raised by the taxing authorities may differ materially from the amounts accrued for each year.",
+            "The participation exemption system under current U.S. federal tax regulations generally allows us to make distributions of non-U.S. earnings to the U.S. without incurring additional U.S. federal tax, however these distributions may be subject to applicable state or non-U.S. taxes.",
+            "We have not recognized deferred income taxes for local country income and withholding taxes that could be incurred on distributions of certain non-U.S. earnings or for outside basis differences in our subsidiaries, because we plan to indefinitely reinvest such earnings and basis differences.",
+            "As a result of the divestiture, we made a distribution to our stockholders through a special dividend of $12 per share of common stock, which was declared by our Board of Directors on January 9, 2020 and paid on January 31, 2020.",
+            "On February 6, 2020, we announced that our Board of Directors declared a cash dividend of $0.125 per share of common stock to be paid in March 2020.",
+            "Additionally, in connection with the divestiture, our Board of Directors committed to returning the proceeds of the Broadcom sale to stockholders in the form of a capital return program, including a special dividend of $12 per share that was paid in January 2020, and the August 2019 increase of our existing share repurchase authorization from $500 million to $1.6 billion.",
+            "Such initiatives may require significant separation activities that could result in the diversion of management\u2019s time and attention, loss of employees, substantial separation costs, and accounting charges for asset impairments.",
+            "Accordingly, our cash flow may not be sufficient to allow us to pay principal and interest on our debt, including the notes, and meet our other obligations. 50 Table of Contents Our level of indebtedness could have important consequences, including the following: \u2022 We must use a substantial portion of our cash flow from operations to pay interest and principal on the term loans and revolving credit facility, our existing senior notes, and other indebtedness, which reduces funds available to us for other purposes such as working capital, capital expenditures, other general corporate purposes, and potential acquisitions; \u2022 We may be unable to refinance our indebtedness or to obtain additional ",
+            "Our subsidiaries may not be able to, or may not be permitted to, make distributions to enable us to make payments in respect of our indebtedness.",
+            "Stock repurchases during the three months ended January 3, 2020 , were as follows: (In millions, except per share data) Total Number of Shares Purchased (1) Average Price Paid per Share Total Number of Shares Purchased as Part of Publicly Announced Program Maximum Dollar Value of Shares That May Yet Be Purchased Under the Plans or Programs October 5, 2019 to November 1, 2019 \u2014 $ \u2014 \u2014 $ \u2014 November 2, 2019 to November 29, 2019 \u2014 $ \u2014 \u2014 $ \u2014 November 30, 2019 to January 3, 2020 14 $ 25.79 14 $ 1,236 Total number of shares repurchased 14 $ 25.79 14 $ 1,236 (1) The number of shares purchased is reported on trade date."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "FTI",
+      "day": "2021-02-16",
+      "kind": "the series steps, nothing listed",
+      "the_series_step": 1.427898,
+      "the_listed_step": null,
+      "company": "0001681459",
+      "company_name": "TechnipFMC plc",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2021-02-16",
+          "accession": "0001140361-21-004982",
+          "document": "nt10016372x18_8k.htm",
+          "items": "1.01,2.01,2.03,5.02,8.01,9.01",
+          "chars": 22482,
+          "plain_words": {
+            "dividend": 5,
+            "special": 0,
+            "spin": 33,
+            "distribut": 0,
+            "separation": 3,
+            "liquidat": 0,
+            "per share": 2
+          },
+          "sentences_found": 26,
+          "sentences": [
+            "Paul\u2019s Churchyard London United Kingdom EC4M 8AP (Address of principal executive offices) (Zip Code) + 44 203 - 429-3950 (Registrant\u2019s telephone number, including area code) Not Applicable (Former name or former address, if changed since last report) ______________________________________________________ Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to",
+            "Emerging growth company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act . \u2610 Item 1.01 Entry Into a Material Definitive Agreement On February 15 and 16, 2021, TechnipFMC plc (the \u201cCompany\u201d) entered into certain agreements related to its separation into two industry-leading, independent, publicly traded companies: the Company, a fully integrated technology and services provider; and Technip Energies N.V., a leading engineering and technology player (\u201cTechnip Energies\u201d).",
+            "The transaction is structured as a spin-off (the \u201cSpin-off\u201d) of a majority stake in the Company\u2019s Technip Energies segment in the form of a share dividend pursuant to which holders of TechnipFMC shares will receive ordinary shares, \u20ac0.01 nominal value per share, of Technip Energies (the \u201cTechnip Energies Shares\u201d).",
+            "Generally, the Company is liable for all pre-Spin-off taxes attributable to the business of Technip Energies required to be reported on either combined, consolidated, unitary or similar returns that include one or more of the Company and its subsidiaries (other than Technip Energies and its subsidiaries) and one or more of Technip Energies and its subsidiaries or returns that include only one or more of the Company and its subsidiaries (other than Technip Energies and its subsidiaries).",
+            "In addition, the TMA addresses the allocation of liability for taxes that are incurred as a result of the separation undertaken to effectuate the Spin-off.",
+            "As of the completion of the Spin-off, Technip Energies will provide each of its current employees with the same basic salary and contractual benefits that he or she received prior to the date of his or her transfer to Technip Energies.",
+            "The employees of Technip Energies will generally, as of the date of the Spin-off or as of the date of such employee\u2019s applicable employment transfer date, be eligible to participate in Technip Energies employee benefit plans that are substantially similar to those that apply to them prior to the date of the Spin-off.",
+            "Awards granted under share-based incentive schemes will be treated as follows: \u2022 Generally, the restricted stock units of the Company (the \u201cRSUs\u201d) that were scheduled to vest in less than one year from the closing of the Spin-off, to the extent not previously vested, were accelerated, and were settled into the Company shares prior to the Spin-off and are eligible to receive the dividend in kind resulting from the Spin-off if such shares continue to be held on February 17, 2021 (the \u201cRecord Date\u201d).",
+            "This acceleration did not apply to Company executives. \u2022 The performance restricted stock units of the Company (the \u201cPSUs\u201d) that were scheduled to vest in less than one year from the closing of the Spin-off, to the extent not previously accelerated, and were settled into the Company shares prior to the Spin-off based on actual performance as of immediately prior to the acceleration and are eligible to receive the dividend in kind resulting from the Spin-off if such shares continue to be held on the Record Date.",
+            "This acceleration did not apply to Company executives. \u2022 Holders of the Company unvested options, RSUs, and PSUs will not receive the dividend in kind resulting from the Spin-off, and such awards will be treated as described in Technip Energies\u2019 registration statement on Form F-1 (the \u201cForm F-1\u201d) depending upon whether the holder is employed by or is a director of the Company or Technip Energies following the Spin-off.",
+            "In addition, Technip Energies will establish, and employees may be eligible to participate in, the incentive plan described in the Form F-1 following the Spin-off.",
+            "As of the date of the Spin-off or as of the date of the applicable employment transfer date of the employees of Technip Energies, Technip Energies will generally assume sponsorship of and responsibility for any stand-alone employee benefit arrangements relating to its employees and former Technip Energies employees.",
+            "Transition Services Agreement The Company and Technip Energies will, to the extent that shared business functions have not been separated prior to the Spin-off, each provide to the other various services and support on an interim transitional basis until such time as Technip Energies (or the Company in the case of services Technip Energies will provide to the Company) have developed the capability to provide the relevant services and support themselves or have appointed a third-party provider to provide those services and support.",
+            "Services and support will be provided with the same standard of care, quality, priority, timeliness and skill as during the one-year period prior to the Spin-off.",
+            "The services generally commenced on the date of the Spin-off and are generally intended to terminate between three and twelve months after the date of the Spin-off.",
+            "The Company and Technip Energies have each been granted the right to continue to use patent rights that are owned by the Company or Technip Energies in connection with their respective businesses and which are used or anticipated to be used by both the Company and Technip Energies in our and their respective businesses following the completion of the Spin-off.",
+            "The Company will access funding of $400 million of the revolving credit facility established by the Credit Agreement in conjunction with the Spin-off and plans to use the proceeds of the draw to fund short-term needs associated with the Spin-off.",
+            "The need for short-term funding is primarily due to: \u2022 Acceleration of the effective date of the Spin-off relative to the timing of ongoing restructuring of the Company\u2019s global portfolio of cash and liquidity in a manner suitable for the needs of the Company following the Spin-off; \u2022 Timing of the receipt of Bpifrance Participations SA\u2019s (\u201cBPI\u201d) $200 million investment, for which BPI is awaiting final regulatory approval from one competition authority beyond the European Union; and \u2022 Maturity of $80 million in fixed but not yet realized foreign exchange gains, associated with hedges of debt borrowings repaid at the time of separation.",
+            "Pro forma for the events of the Transactions through the effective date of the Spin-off, including the aforementioned draw, we expect our cash and debt profile to consist of the following: \u2022 Cash and cash equivalents of approximately $600 million; \u2022 Debt of approximately $2,800 million; and \u2022 Net debt of approximately $2,200 million, which is modestly above the Company's previous guidance of $1,700 million when excluding the temporary draw on the revolving credit facility due to the items discussed above.",
+            "In connection with the closing of the Spin-off, the Company and certain of its non-U.S. subsidiaries entered into the Supplemental Indenture, pursuant to which the Company and such subsidiaries became guarantors of the Notes under the Indenture.",
+            "In addition, in connection with the closing of the Spin-Off, the Company used the net proceeds from the issuance of the Notes, together with cash on hand, to repay, discharge, repurchase, retire and/or redeem certain existing indebtedness of the Company, including the $500.0 million 3.45% Senior Notes due 2022, the $2.5 billion revolving senior unsecured revolving credit facility agreement dated January 17, 2017 and \u20ac500.0 million revolving credit facility dated May 19, 2020.",
+            "Item 2.01 Completion of Acquisition or Disposition of Assets On February 16, 2021, the Company completed the Spin-off.",
+            "The Spin-off occurred by way of a pro rata dividend to the Company\u2019s shareholders of 50.1% of Technip Energies Shares.",
+            "Each of the Company\u2019s shareholders received one Technip Energies Share for every five shares of the Company held at 5:00 p.m., New York City time, on the Record Date, and cash in lieu of any fractional Technip Energies Shares.",
+            "Item 5.02 Departure of Directors or Certain Officers\u037e Election of Directors\u037e Appointment of Certain Officers\u037e Compensatory Arrangements of Certain Officers In connection with the Spin-off, effective on February 16, 2021, (i) Arnaud Pieton resigned as an officer of the Company and (ii) Arnaud Caudoux, Pascal Colombani, Marie Ange Debon, Didier Houssin, Olivier Piou and Joseph Rinaldi resigned from the board of directors of the Company and any respective committees of the board to which they belonged, which resignations were not the result of any disagreements with the Company relating to the Company\u2019s operations, policies or practices.",
+            "Item 9.01 Financial Statements and Exhibits (b) Unaudited pro forma condensed combined financial information of the Company giving effect to the Spin-off and required by Article 11 of Regulation S-X is attached hereto as Exhibit 99.2 and is incorporated by reference herein."
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2021-02-24",
+          "accession": "0001681459-21-000033",
+          "document": "fti-20210224.htm",
+          "items": "2.02,9.01",
+          "chars": 3178,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 1
+          },
+          "sentences_found": 1,
+          "sentences": [
+            "Paul\u2019s Churchyard London United Kingdom EC4M 8AP (Address of principal executive offices) (Zip Code) + 44 203 - 429-3950 (Registrant's telephone number, including area code) Not Applicable (Former name or former address, if changed since last report) ______________________________________________________ Securities registered pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbol Name of Each Exchange on Which Registered Ordinary shares, $1.00 par value per share FTI New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None."
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2021-01-29",
+          "accession": "0001140361-21-002673",
+          "document": "nt10016372x8_ex8k.htm",
+          "items": "1.01,2.03,7.01,9.01",
+          "chars": 9913,
+          "plain_words": {
+            "dividend": 2,
+            "special": 0,
+            "spin": 6,
+            "distribut": 1,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 1
+          },
+          "sentences_found": 5,
+          "sentences": [
+            "Paul\u2019s Churchyard London United Kingdom EC4M 8AP (Address of principal executive offices) (Zip Code) + 44 203 - 429-3950 (Registrant\u2019s telephone number, including area code) Not Applicable (Former name or former address, if changed since last report) ______________________________________________________ Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to",
+            "The Company intends to use the net proceeds from the issuance of the Notes, together with cash on hand, to (i) fully repay and terminate certain of the Company\u2019s existing indebtedness, (ii) pay fees and expenses related to the previously announced spin-off of its Technip Energies business segment (the \u201cSpin-off\u201d) and (iii) provide working capital and for general corporate purposes.",
+            "The Notes are senior unsecured obligations of the Company and are guaranteed on a senior unsecured basis by substantially all of the Company\u2019s wholly-owned U.S. subsidiaries and, upon consummation of the Spin-off, will be guaranteed on a senior unsecured basis by substantially all of the Company\u2019s non-U.S. subsidiaries in Brazil, the Netherlands, Norway, Singapore and the United Kingdom.",
+            "In addition, if the Spin-off is not consummated on or prior to July 31, 2021 or the Spin-off is terminated or abandoned at any time prior to July 31, 2021, then the Company will be required to redeem all of the Notes at a redemption price equal to 100% of the aggregate principal amount of the Notes, plus accrued and unpaid interest, if any, to but not including the date of the redemption.",
+            "Pending the consummation of the Spin-off, the gross proceeds of the Notes will not be used by the Company for any purpose and will remain in a deposit account held at JPMorgan Chase Bank, N.A."
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2021-01-19",
+          "accession": "0001140361-21-001365",
+          "document": "nt10016372x7_8k.htm",
+          "items": "7.01,8.01,9.01",
+          "chars": 6465,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 5,
+            "distribut": 1,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 1
+          },
+          "sentences_found": 4,
+          "sentences": [
+            "Paul\u2019s Churchyard London United Kingdom EC4M 8AP (Address of principal executive offices) (Zip Code) + 44 203 - 429-3950 (Registrant's telephone number, including area code) Not Applicable (Former name or former address, if changed since last report) ______________________________________________________ Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to",
+            "If the Offering is consummated, the net proceeds from the offering of the Notes will be used, together with cash on hand, to (i) fully repay and terminate certain of the Company\u2019s existing indebtedness, (ii) pay fees and expenses related to the previously announced spin-off of its Technip Energies business segment (the \u201cSpin-off\u201d) and (iii) provide working capital and for general corporate purposes.",
+            "The Spin-off is expected to be completed in the first quarter of 2021, subject to customary conditions and regulatory approvals.",
+            "In order to provide flexibility in the current environment, if the Spin-off is not consummated on or prior to July 31, 2021 or the Spin-off is terminated or abandoned at any time prior to July 31, 2021, then TechnipFMC will be required to redeem all of the Notes at a redemption price equal to 100% of the aggregate principal amount of the Notes, plus accrued and unpaid interest, if any, to but not including the date of the redemption, which shall be determined in accordance with the Offering Memorandum."
+          ]
+        },
+        {
+          "form": "10-K",
+          "filed": "2021-03-05",
+          "accession": "0001681459-21-000043",
+          "document": "fti-20201231.htm",
+          "items": "",
+          "chars": 527484,
+          "plain_words": {
+            "dividend": 35,
+            "special": 14,
+            "spin": 66,
+            "distribut": 31,
+            "separation": 37,
+            "liquidat": 8,
+            "per share": 32
+          },
+          "sentences_found": 106,
+          "sentences": [
+            "Paul\u2019s Churchyard London United Kingdom EC4M 8AP (Address of principal executive offices) (Zip Code) + 44 203 - 429-3950 (Registrant\u2019s telephone number, including area code) Securities registered pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbol Name of Each Exchange on Which Registered Ordinary shares, $1.00 par value per share FTI New York Stock Exchange Securities registered pursuant to Section 12(g) of the Act: None.",
+            "Class Outstanding at February 24, 2021 Ordinary shares, $1.00 par value per share 450,433,770 DOCUMENTS INCORPORATED BY REFERENCE Portions of the registrant\u2019s definitive Proxy Statement relating to its 2021 Annual General Meeting of Shareholders are incorporated by reference into Part III of this Annual Report on Form 10-K where indicated.",
+            "Known material factors that could cause actual results to differ materially from those contemplated in the forward-looking statements include unpredictable trends in the demand for and price of crude oil and natural gas; competition and unanticipated changes relating to competitive factors in our industry, including ongoing industry consolidation; the COVID-19 pandemic and its impact on the demand for our products and services; our inability to develop, implement, and protect new technologies and services; the cumulative loss of major contracts, customers, or alliances; disruptions in the political, regulatory, economic, and social conditions of the countries in which we conduct business; th",
+            "On February 16, 2021, the Company completed the Spin-off.",
+            "Subsequent to the Spin-off, the Company will operate under two reporting segments: Subsea and Surface Technologies, for further details see section \u201cThe Spin-off\u201d below.",
+            "The Spin-off On August 26, 2019, we announced our intention to separate into two diversified pure-play market leaders \u2013 TechnipFMC, focused on subsea and surface hydrocarbon production, and Technip Energies, focused on downstream engineering, procurement, and construction (\u201dEPC\u201d) project execution.",
+            "On February 16, 2021, we completed the separation of the Technip Energies business segment.",
+            "The transaction was structured as a spin-off (the \u201cSpin-off\u201d), which occurred by way of a pro rata dividend (the \u201cDistribution\u201d) to our shareholders of 50.1 percent of the outstanding shares in Technip Energies N.V.",
+            "Each of our shareholders received one ordinary share of Technip Energies N.V. for every five ordinary shares of TechnipFMC held at 5:00 p.m., New York City time on the record date, February 17, 2021.",
+            "In connection with the Spin-off, on January 7, 2021, BPI, which has been one of our substantial shareholders since 2009, entered into a Share Purchase Agreement pursuant to which BPI agreed to purchase a portion of our retained stake in Technip Energies N.V.",
+            "We intend to significantly reduce our shareholding in Technip Energies N.V. over the 18 months following the Spin-off, including in connection with the sale of shares to BPI pursuant to the BPI Investment.",
+            "The Spin-off enables both companies to benefit from distinct and compelling market opportunities across the energy value chain; dedicated focus of management, resources, and capital; and unique value propositions with differentiated investment appeal. \u2022 TechnipFMC is a fully-integrated technology and services provider, driving energy development across deepwater, conventional, and unconventional resources.",
+            "Technip Energies will continue to leverage its industry-leading process technology portfolio, particularly in the areas of ethylene and hydrogen, while pursuing further opportunities to enhance and differentiate this portfolio, and to accelerate the journey to a low-carbon future. 5 BUSINESS SEGMENTS On February 16, 2021, we completed the Spin-off.",
+            "Subsequent to the Spin-off, we will operate under two reporting segments: Subsea and Surface Technologies.",
+            "Our subsea processing systems, which include subsea boosting, subsea gas compression, and subsea separation, are designed to accelerate production, increase recovery, extend field life, and/or lower operators\u2019 production costs for greenfield, subsea tie-back and brownfield applications.",
+            "Our upstream production offering includes well control, safety and integrity systems, multiphase meter modules, in-line separation and processing systems, and standard pumps.",
+            "Our separation portfolio and measurement technologies, combined with our expertise in modularization, enable our customers to achieve first production faster with fully optimized and environmentally conscious, compact systems.",
+            "TechnipFMC provides industry-leading technology for the separation of oil, gas, sand, and water.",
+            "Our family of separation products delivers client success by increasing efficiency and throughput and reducing the footprint of processing facilities.",
+            "Our separation systems offering includes internal components for oil and gas multiphase separation, in-line deliquidisers, and solids removal, as well as fully assembled separation modules and packages designed and fabricated for oil and gas separation, fracturing flowback treatment, solids removal, and primary produced water treatment.",
+            "While our ambition is to create a learning environment and tools and resources for everyone to succeed - some of our content is indeed focused on the following development pathways of Leadership, Technology and Project Management mentioned earlier. \u2022 In October 2020, we launched the global technical expertise program, onboarding more than 650 technical experts and laying the foundation for identifying and nurturing more technical experts who help us in creating differentiated technologies. \u2022 Engagement in the iLearn learning platform gained significant traction in 2020 as we embraced a digital transformation of learning.",
+            "Risks Related to the Spin-off and the Related Transactions \u2022 The Spin-off may subject us to future liabilities and may not achieve some or all of the anticipated benefits. \u2022 We are a significant shareholder of Technip Energies and the value of our investment in Technip Energies may fluctuate substantially and may result in a significant impact to our results of operations. \u2022 We may be required to refund the Purchase Price under the Share Purchase Agreement to BPI in the event that certain conditions thereunder are not met.",
+            "In addition, in connection with Spin-off, we obtained commitments from a syndicate of financial institutions for a senior secured revolving credit facility of up to $1.0 billion.",
+            "In addition, if we determine that an other-than-temporary decline in the fair value exists for a company in which we have invested, we may have to write down that investment to its fair value and recognize the related write-down as an investment loss. 36 In connection with the Spin-off, we agreed to indemnify Technip Energies for certain liabilities and Technip Energies agreed to indemnify us for certain liabilities.",
+            "These contracts may contain clauses related to liquidated damages or financial incentives regarding on-time delivery, and a failure by us to deliver in accordance with customer expectations could subject us to liquidated damages or loss of financial incentives, reduce our margins on these contracts, or result in damage to existing customer relationships.",
+            "Risks Related to the Spin-off and the Other Transactions The Spin-off may subject us to future liabilities.",
+            "On February 16, 2021, we completed the Spin-off, resulting in Technip Energies, which holds our former Technip Energies business segment, becoming a stand-alone publicly traded corporation.",
+            "Pursuant to agreements we entered into with Technip Energies in connection with the Spin-off, we and Technip Energies are each generally responsible for the obligations and liabilities related to our respective businesses.",
+            "Additionally, if a court were to determine that the Spin-off or related transactions were consummated with the actual intent to hinder, delay or defraud current or future creditors or resulted in Technip Energies receiving less than reasonably equivalent value when it was insolvent, or that it was rendered insolvent, inadequately capitalized or unable to pay its debts as they become due, then it is possible that the court could disregard the allocation of obligations and liabilities agreed to between us and Technip Energies, impose substantial obligations and liabilities on us and void some or all of the transactions related to the Spin-off.",
+            "The Spin-off may not achieve some or all of the anticipated benefits.",
+            "We may not realize some or all of the anticipated strategic, financial, operational or other benefits from the Spin-off.",
+            "In addition, other events outside of our control, including, but not limited to, political climate, the severity and duration of the pandemic, and regulatory or legislative changes, could also adversely affect our ability to realize the anticipated benefits from the Spin-off.",
+            "Any such difficulties could have an adverse effect on our business, financial condition, or results of operations, and cause the combined market value of us and Technip Energies after the Spin-off to fall short of the market value of our shares prior to the Spin-off.",
+            "We are a significant shareholder of Technip Energies and the value of our investment in Technip Energies may fluctuate substantially. 44 Following completion of the Spin-off, we own approximately 49.9% of the outstanding shares of common stock of Technip Energies.",
+            "We intend to significantly reduce our shareholding in Technip Energies over the 18 months following the Spin-off, including in connection with the sale of Technip Energies shares to BPI (as defined herein) pursuant to the Investment (as defined herein).",
+            "In connection with the Spin-off, we entered into the Share Purchase Agreement with BPI, pursuant to which BPI agreed to purchase from us for $200.0 million, subject to a purchase price adjustment as described below (the \u201cPurchase Price\u201d), a number of Technip Energies shares (the \u201cPurchased Shares\u201d) determined based upon a thirty day volume-weighted average price of Technip Energies\u2019 shares, less a six percent discount (the \u201cInvestment\u201d).",
+            "Pursuant to the Share Purchase Agreement, BPI paid us the Purchase Price on February 25, 2021, however (i) if the number of Purchased Shares due from us to BPI is less than 11.82% of the number of Technip Energies shares outstanding immediately following completion of the Spin-off, then BPI may, upon written notice to us, terminate the Share Purchase Agreement and we will be required to refund the Purchase Price to BPI or (ii) if the number of Purchased Shares due from us to BPI exceeds 17.25% of the number of Technip Energies shares outstanding immediately following completion of the Spin-off (the \u201cCap\u201d), then we will transfer to BPI an aggregate number of Technip Energies shares equal to t",
+            "Issuer Purchases of Equity Securities Period Total Number of Shares Purchased Average Price Paid per Share Total Number of Shares Purchased as Part of Publicly Announced Plans or Programs Maximum Number of Shares That May Yet Be Purchased Under the Plans or Programs (a) October 1, 2020 \u2013 October 31, 2020 \u2014 $ \u2014 \u2014 14,286,427 November 1, 2020 \u2013 November 30, 2020 \u2014 $ \u2014 \u2014 14,286,427 December 1, 2020 \u2013 December 31, 2020 \u2014 $ \u2014 \u2014 14,286,427 Total \u2014 \u2014 14,286,427 (a) In December 2018, our Board of Directors authorized an extension of our share repurchase program for $300 million for the purchase of ordinary shares.",
+            "SELECTED FINANCIAL DATA The following tables set forth selected financial data for each of the five years in the period ended December 31, 2020.",
+            "Year Ended December 31, (In millions, except per share data) 2020 2019 2018 2017 2016 Statement of income data Total revenue $ 13,050.6 $ 13,409.1 $ 12,552.9 $ 15,056.9 $ 9,199.6 Total costs and expenses $ 15,936.2 $ 14,935.8 $ 13,470.5 $ 14,091.7 $ 8,743.6 Net income (loss) $ (3,237.9) $ (2,412.1) $ (1,910.8) $ 134.2 $ 371.1 Net income (loss) attributable to TechnipFMC plc $ (3,287.6) $ (2,415.2) $ (1,921.6) $ 113.3 $ 393.3 Earnings (loss) per share from continuing operations attributable to TechnipFMC plc Basic earnings (loss) per share $ (7.33) $ (5.39) $ (4.20) $ 0.24 $ 3.29 Diluted earnings (loss) per share $ (7.33) $ (5.39) $ (4.20) $ 0.24 $ 3.16 As of December 31, (In millions) 2020 2"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "DTE",
+      "day": "2021-07-01",
+      "kind": "the series steps, nothing listed",
+      "the_series_step": 1.175237,
+      "the_listed_step": null,
+      "company": "0000936340",
+      "company_name": "DTE ENERGY CO",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2021-07-01",
+          "accession": "0001193125-21-205726",
+          "document": "d139921d8k.htm",
+          "items": "1.01,2.01,7.01,9.01",
+          "chars": 6522,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 6,
+            "distribut": 12,
+            "separation": 6,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 8,
+          "sentences": [
+            "On July 1, 2021 (the \u201cDistribution Date\u201d), DTE Energy Company (\u201cDTE Energy\u201d and, together with its consolidated subsidiaries, \u201cwe,\u201d \u201cus,\u201d \u201cour,\u201d or the \u201cCompany\u201d) completed the previously announced complete legal and structural separation and distribution to its shareholders of all of the outstanding shares of DT Midstream, Inc.",
+            "The distribution was made in the amount of one share of DT Midstream\u2019s common stock for every two shares of the Company\u2019s common stock (the \u201cDistribution\u201d) owned by the Company\u2019s shareholders as of 5:00 p.m.",
+            "On June 25, 2021, in connection with the Spin-Off, the Company entered into several agreements with DT Midstream that set forth the principal actions taken or to be taken in connection with the Spin-Off and that govern the relationship of the parties following the Spin-Off, including the following: \u2022 a Separation and Distribution Agreement; \u2022 a Transition Services Agreement; \u2022 a Tax Matters Agreement; and \u2022 an Employee Matters Agreement.",
+            "The summaries of the Separation and Distribution Agreement, Transition Services Agreement, Tax Matters Agreement and Employee Matters Agreement do not purport to be complete and are qualified in their entirety by reference to the full text of such Separation and Distribution Agreement, Transition Services Agreement, Tax Matters Agreement and Employee Matters Agreement, which are attached as Exhibits 2.1, 10.1, 10.2 and 10.3, respectively, to this Current Report on Form 8-K and are incorporated herein by reference.",
+            "Eastern Time on the Distribution Date, DTE Energy effected the Distribution and completed the separation of DT Midstream from DTE Energy.",
+            "The Spin-Off was made without the payment of any consideration or the exchange of any shares by DTE Energy\u2019s shareholders.",
+            "On July 1, 2021, the Company issued a press release announcing the completion of the Spin-Off of DT Midstream.",
+            "Exhibit Description 2.1 Separation and Distribution Agreement, dated June 25, 2021, between DTE Energy Company and DT Midstream, Inc. 10.1 Transition Services Agreement, dated June 25, 2021, between DTE Energy Company and DT Midstream, Inc. 10.2 Tax Matters Agreement, dated June 25, 2021, between DTE Energy Company and DT Midstream, Inc. 10.3 Employee Matters Agreement, dated June 25, 2021, between DTE Energy Company and DT Midstream, Inc. 99.1 Press Release of DTE Energy Company, dated July 1, 2021 104 Cover Page Interactive Data File (embedded within the Inline XBRL document)."
+          ]
+        },
+        {
+          "form": "8-K/A",
+          "filed": "2021-07-07",
+          "accession": "0000936340-21-000202",
+          "document": "dte-20210625.htm",
+          "items": "9.01",
+          "chars": 3421,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 0,
+          "sentences": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2021-07-07",
+          "accession": "0000936340-21-000203",
+          "document": "dte-20210701.htm",
+          "items": "3.03,9.01",
+          "chars": 4669,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 1,
+          "sentences": [
+            "Under the terms of the Supplemental Indenture, the Indenture terms and related terms under the supplemental indentures for each of the Consent Notes are amended and supplemented with respect to the Consent Notes to, among other things (i) reduce the minimum notice requirement for optional redemptions of the Consent Notes from 30 days to three business days and (ii) change the make whole payment determination date for the Consent Notes to 11:00 a.m., New York City time, on the date that is two business days prior to settlement of such redemptions."
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2021-07-07",
+          "accession": "0000936340-21-000204",
+          "document": "dte-20210707.htm",
+          "items": "7.01,9.01",
+          "chars": 5127,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 0,
+          "sentences": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2021-06-15",
+          "accession": "0001193125-21-191177",
+          "document": "d148391d8k.htm",
+          "items": "1.01,2.03,8.01,9.01",
+          "chars": 24587,
+          "plain_words": {
+            "dividend": 1,
+            "special": 2,
+            "spin": 4,
+            "distribut": 3,
+            "separation": 0,
+            "liquidat": 1,
+            "per share": 0
+          },
+          "sentences_found": 3,
+          "sentences": [
+            "On or after June 15, 2026, DT Midstream may redeem all or a part of the 2031 Notes upon not less than ten nor more than 60 days\u2019 notice, at the redemption prices (expressed as percentages of principal amount) set forth below plus accrued and unpaid interest on the 2031 Notes redeemed, to the applicable 2031 Notes Redemption Date, if redeemed during the twelve-month period beginning on June 15 of each year indicated below, subject to the rights of holders of the 2031 Notes on the relevant record date to receive interest on an interest payment date that is on or prior to the 2031 Notes Redemption Date: Year Percentage 2026 102.188 % 2027 101.458 % 2028 100.729 % 2029 and thereafter 100.000 % A",
+            "The foregoing mandatory prepayments will be applied to the scheduled installments of principal of the Facilities and any incremental term loan facilities incurred under the Credit Agreement on a pro rata basis.",
+            "All obligations under the Credit Agreement and any swap agreements and cash management arrangements provided by any lender party to the Credit Agreement or any of its affiliates and certain other persons, and the guarantees of such obligations, are secured by a perfected, first-priority pledge of all capital stock and a perfected, first-priority security interest in all tangible and intangible personal property assets and certain material fee-owned real property agreed to, in each case owned by DT Midstream or any guarantor and subject to permitted liens, materiality thresholds, and certain customary exceptions. -6- The Credit Agreement contains a number of negative covenants that, among oth"
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2021-06-08",
+          "accession": "0000936340-21-000180",
+          "document": "dte-20210608.htm",
+          "items": "7.01,9.01",
+          "chars": 6187,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 3,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 0,
+          "sentences": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2021-06-07",
+          "accession": "0001193125-21-184400",
+          "document": "d162093d8k.htm",
+          "items": "5.04,9.01",
+          "chars": 5262,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 1,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 1,
+          "sentences": [
+            "On June 7, 2021, DTE Energy Company (the \u201cCompany\u201d) sent a notice (the \u201cBlackout Notice\u201d) to its directors and executive officers informing them that they will be subject to certain trading restrictions with respect to shares of Company common stock (the \u201cCommon Stock\u201d) as a result of a blackout imposed in connection with the previously announced spin-off of DT Midstream, Inc. on participants in the DTE Energy Company Savings and Stock Ownership Plan, DTE Electric Company Savings & Stock Ownership Plan for Employees Represented by Local 223 of the Utility Workers Union of America, DTE Electric Company Savings & Stock Ownership Plan for Employees Represented by Local 17 of the International B"
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2021-06-04",
+          "accession": "0001193125-21-182676",
+          "document": "d127981d8k.htm",
+          "items": "7.01,8.01,9.01",
+          "chars": 5734,
+          "plain_words": {
+            "dividend": 1,
+            "special": 0,
+            "spin": 0,
+            "distribut": 8,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 2,
+          "sentences": [
+            "The DTE Energy board of directors has declared a pro rata dividend of DT Midstream Common Stock to be made effective at 12:01 a.m., Eastern Time, on July 1, 2021 (the \u201cDistribution Date\u201d), to DTE Energy\u2019s shareholders of record as of 5:00 p.m., Eastern Time, on June 18, 2021 (the \u201cRecord Date\u201d).",
+            "On the Distribution Date, each DTE Energy shareholder of record as of the Record Date will receive a distribution of one share of DT Midstream Common Stock for every two shares of common stock, without par value, of DTE Energy, that it holds on the Record Date."
+          ]
+        },
+        {
+          "form": "8-K/A",
+          "filed": "2021-06-04",
+          "accession": "0001193125-21-183154",
+          "document": "d184985d8ka.htm",
+          "items": "7.01,8.01,9.01",
+          "chars": 6146,
+          "plain_words": {
+            "dividend": 1,
+            "special": 0,
+            "spin": 0,
+            "distribut": 8,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 2,
+          "sentences": [
+            "The DTE Energy board of directors has declared a pro rata dividend of DT Midstream Common Stock to be made effective at 12:01 a.m., Eastern Time, on July 1, 2021 (the \u201cDistribution Date\u201d), to DTE Energy\u2019s shareholders of record as of 5:00 p.m., Eastern Time, on June 18, 2021 (the \u201cRecord Date\u201d).",
+            "On the Distribution Date, each DTE Energy shareholder of record as of the Record Date will receive a distribution of one share of DT Midstream Common Stock for every two shares of common stock, without par value, of DTE Energy, that it holds on the Record Date."
+          ]
+        },
+        {
+          "form": "10-Q",
+          "filed": "2021-07-27",
+          "accession": "0000936340-21-000211",
+          "document": "dte-20210630.htm",
+          "items": "",
+          "chars": 238892,
+          "plain_words": {
+            "dividend": 24,
+            "special": 4,
+            "spin": 1,
+            "distribut": 30,
+            "separation": 37,
+            "liquidat": 1,
+            "per share": 13
+          },
+          "sentences_found": 48,
+          "sentences": [
+            "Financial Statements DTE Energy Consolidated Financial Statements (Unaudited) 6 DTE Electric Consolidated Financial Statements (Unaudited) 12 Combined Notes to Consolidated Financial Statements (Unaudited) 18 Note 1 \u2014 Organization and Basis of Presentation 18 Note 2 \u2014 Significant Accounting Policies 21 Note 3 \u2014 New Accounting Pronouncements 25 Note 4 \u2014 Dispositions and Impairments 25 Note 5 \u2014 Revenue 27 Note 6 \u2014 Regulatory Matters 29 Note 7 \u2014 Earnings Per Share 30 Note 8 \u2014 Fair Value 31 Note 9 \u2014 Financial and Other Derivative Instruments 38 Note 10 \u2014 Long-Term Debt 43 Note 11 \u2014 Short-Term Credit Arrangements and Borrowings 44 Note 12 \u2014 Leases 45 Note 13 \u2014 Commitments and Contingencies 46 Not",
+            "Many factors may impact forward-looking statements of the Registrants including, but not limited to, the following: \u2022 Risks related to the separation of DT Midstream, including that providing DT Midstream with transition services could adversely affect our business and that the transaction may not achieve some or all of the anticipated benefits; \u2022 the duration and impact of the COVID-19 pandemic on the Registrants and customers; \u2022 impact of regulation by the EPA, EGLE, the FERC, the MPSC, the NRC, and for DTE Energy, the CFTC and CARB, as well as other applicable governmental proceedings and regulations, including any associated impact on rate structures; \u2022 the amount and timing of cost reco",
+            "Financial Statements DTE Energy Company Consolidated Statements of Operations (Unaudited) Three Months Ended June 30, Six Months Ended June 30, 2021 2020 2021 2020 (In millions, except per share amounts) Operating Revenues Utility operations $ 1,655 $ 1,542 $ 3,608 $ 3,275 Non-utility operations 1,574 1,041 3,399 2,330 3,229 2,583 7,007 5,605 Operating Expenses Fuel, purchased power, and gas \u2014 utility 390 374 934 841 Fuel, purchased power, gas, and other \u2014 non-utility 1,357 789 2,957 1,757 Operation and maintenance 621 564 1,229 1,143 Depreciation and amortization 380 350 748 703 Taxes other than income 114 84 236 203 Asset (gains) losses and impairments, net 45 55 44 45 2,907 2,216 6,148 4,",
+            "The following list indicates the Registrant(s) to which each note applies: Note 1 Organization and Basis of Presentation DTE Energy and DTE Electric Note 2 Significant Accounting Policies DTE Energy and DTE Electric Note 3 New Accounting Pronouncements DTE Energy and DTE Electric Note 4 Dispositions and Impairments DTE Energy Note 5 Revenue DTE Energy and DTE Electric Note 6 Regulatory Matters DTE Energy and DTE Electric Note 7 Earnings per Share DTE Energy Note 8 Fair Value DTE Energy and DTE Electric Note 9 Financial and Other Derivative Instruments DTE Energy and DTE Electric Note 10 Long-Term Debt DTE Energy and DTE Electric Note 11 Short-Term Credit Arrangements and Borrowings DTE Energ",
+            "On July 1, 2021, DTE Energy completed the previously announced separation of its natural gas pipeline, storage and gathering non-utility business.",
+            "Effective with the separation, DTE retains no ownership in the new company, DT Midstream.",
+            "The Consolidated Financial Statements and Combined Notes to Consolidated Financial Statements included herein are prior to the separation and all results as of and for the period ended June 30, 2021 include that of DT Midstream.",
+            "The separation of DT Midstream on July 1, 2021 will impact DTE Energy's effective tax rate in future periods and adjustments will be incorporated beginning in the third quarter 2021.",
+            "There is no further risk of impairment to DTE Energy as the note receivable will transfer to DT Midstream upon its separation on July 1, 2021.",
+            "NOTE 4 \u2014 DISPOSITIONS AND IMPAIRMENTS Separation of DT Midstream On October 27, 2020, DTE Energy announced that its Board of Directors had authorized management to pursue a plan to spin-off its natural gas pipeline, storage and gathering non-utility business.",
+            "On July 1, 2021, DTE Energy completed the separation of the new company, DT Midstream, through the distribution of 96,732,466 shares of DT Midstream common stock to DTE Energy shareholders.",
+            "DTE Energy shareholders received one share of DT Midstream common stock for every two shares of DTE Energy common stock held at the close of business on the record date, with certain shareholders receiving cash in lieu of fractional shares of DT Midstream common stock.",
+            "For U.S. federal income tax purposes, DTE Energy\u2019s U.S. shareholders generally should not recognize gain or loss as a result of the distribution of DT Midstream stock, except with respect to cash received in lieu of fractional shares. 25 DTE Energy Company \u2014 DTE Electric Company Combined Notes to Consolidated Financial Statements (Unaudited) \u2014 (Continued) In June 2021, in order to facilitate the separation and settle intercompany balances with DTE Energy, DT Midstream issued long-term debt in the form of $ 2.1 billion senior notes and a $ 1.0 billion term loan.",
+            "Using the debt proceeds, net of discount and issuance costs of $ 53 million, DT Midstream made the following cash payments: \u2022 Settled Short-term borrowings due to DTE Energy as of June 30, 2021 of $ 2,537 million \u2022 Settled affiliate Accounts Receivable due from DTE Energy and affiliate Accounts payable due to DTE Energy as of June 30, 2021 for net cash paid to DTE Energy of $ 9 million \u2022 Provided a one-time special dividend to DTE Energy of $ 501 million These payments eliminated in consolidation and had no impact on DTE Energy\u2019s Consolidated Financial Statements of Financial Position for the period ended June 30, 2021.",
+            "Through June 30, 2021, DTE Energy has incurred $ 43 million of transaction costs associated with the separation of DT Midstream, including legal, accounting and other professional services fees.",
+            "DTE Energy expects additional transaction costs to be incurred in the third quarter in conjunction with the completed separation.",
+            "Following the separation on July 1, 2021, DT Midstream became an independent public company listed under the symbol \u201cDTM\u201d on the New York Stock Exchange (NYSE) and DTE Energy no longer retains any ownership in DT Midstream.",
+            "In order to govern the ongoing relationships between DT Midstream and DTE Energy after the separation and to facilitate an orderly transition, the parties entered into a series of agreements including the following: \u2022 Separation and Distribution Agreement \u2013 sets forth the principal actions to be taken in connection with the separation, including the transfer of assets and assumption of liabilities, among others, and sets forth other agreements governing aspects of the relationship between DTE Energy and DT Midstream \u2022 Transition Services Agreement \u2013 allows for DTE Energy to provide DT Midstream with specified services for a limited time and no longer than 24 months following the separation, ",
+            "A final MPSC order in this case is expected by December 2021. 29 DTE Energy Company \u2014 DTE Electric Company Combined Notes to Consolidated Financial Statements (Unaudited) \u2014 (Continued) NOTE 7 \u2014 EARNINGS PER SHARE Basic earnings per share is calculated by dividing net income, adjusted for income allocated to participating securities, by the weighted average number of common shares outstanding during the period.",
+            "Diluted earnings per share reflect the dilution that would occur if any potentially dilutive instruments were exercised or converted into common shares.",
+            "The following is a reconciliation of DTE Energy's basic and diluted income per share calculation: Three Months Ended June 30, Six Months Ended June 30, 2021 2020 2021 2020 (In millions, except per share amounts) Basic Earnings per Share Net Income Attributable to DTE Energy Company $ 179 $ 277 $ 576 $ 617 Less: Allocation of earnings to net restricted stock awards 1 \u2014 1 1 Net income available to common shareholders \u2014 basic $ 178 $ 277 $ 575 $ 616 Average number of common shares outstanding \u2014 basic 193 192 193 192 Basic Earnings per Common Share $ 0.92 $ 1.44 $ 2.97 $ 3.20 Diluted Earnings per Share Net Income Attributable to DTE Energy Company $ 179 $ 277 $ 576 $ 617 Less: Allocation of earn",
+            "Distributions are received through the liquidation of the underlying fund assets over the life of the funds.",
+            "For pricing the nuclear decommissioning trusts and other investments, a primary price source is identified by asset type, class, or issue for each security.",
+            "These contracts will not be retained by DTE Energy following the separation of DT Midstream on July 1, 2021. 38 DTE Energy Company \u2014 DTE Electric Company Combined Notes to Consolidated Financial Statements (Unaudited) \u2014 (Continued) Power and Industrial Projects \u2014 This segment manages and operates energy and pulverized coal projects, a coke battery, reduced emissions fuel projects, renewable gas recovery, and power generation assets.",
+            "(b) Proceeds were used for the repayment of short-term borrowings due to DTE Energy to facilitate the separation of DT Midstream, as well as a one-time special dividend provided to DTE Energy.",
+            "The debt will remain with DT Midstream following its separation on July 1, 2021.",
+            "In July 2021, DTE Energy used proceeds from DT Midstream\u2019s repayment of short-term borrowings and one-time special dividend to optionally redeem $ 2.2 billion of additional long-term debt, including the following: Company Month Type Interest Rate Maturity Date Amount (In millions) DTE Energy July Senior notes 3.30 % 2022 $ 300 DTE Energy July Senior notes 2.60 % 2022 300 DTE Energy July Senior notes 3.70 % 2023 600 DTE Energy July Senior notes 3.85 % 2023 135 DTE Energy July Senior notes 3.50 % 2024 350 DTE Energy July Senior notes 3.80 % 2027 350 DTE Energy July Senior notes 3.40 % 2029 21 DTE Energy July Senior notes 6.375 % 2033 191 $ 2,247 Additionally in July 2021, DTE Energy provided n",
+            "NOTE 11 \u2014 SHORT-TERM CREDIT ARRANGEMENTS AND BORROWINGS DTE Energy, DTE Electric, and DTE Gas have unsecured revolving credit agreements that can be used for general corporate borrowings, but are intended to provide liquidity support for each of the companies\u2019 commercial paper programs.",
+            "The amendment was a result of temporary balance sheet impacts resulting from the separation of DT Midstream on July 1, 2021.",
+            "The facility and its available credit will not be retained by DTE Energy following the separation of DT Midstream on July 1, 2021. 44 DTE Energy Company \u2014 DTE Electric Company Combined Notes to Consolidated Financial Statements (Unaudited) \u2014 (Continued) The availability under these facilities as of June 30, 2021 is shown in the following table: DTE Energy DTE Electric DTE Gas Total (In millions) Unsecured revolving credit facility, expiring April 2025 (a) $ 1,500 $ 500 $ 300 $ 2,300 Unsecured Canadian revolving credit facility, expiring May 2023 89 \u2014 \u2014 89 Secured revolving credit facility, expiring June 2026 (b) 33 \u2014 \u2014 33 Unsecured letter of credit facility, expiring in February 2023 150 \u2014 \u2014",
+            "(b) For DT Midstream $ 750 million revolving credit facility, availability shown is limited to $ 33 million available to DTE Energy (c) Uncommitted letter of credit facility with automatic renewal provision for each July and therefore no expiration.",
+            "On July 7, 2021 and in conjunction with the separation of DT Midstream, DTE Energy transferred the credit facility to DT Midstream and DT Midstream assumed the lender role under the credit facility.",
+            "DTE Energy completed the separation of DT Midstream on July 1, 2021 and will have no further activity related to DT Midstream.",
+            "The following table summarizes DTE Energy's financial results: Three Months Ended June 30, Six Months Ended June 30, 2021 2020 2021 2020 (In millions, except per share amounts) Net Income Attributable to DTE Energy Company $ 179 $ 277 $ 576 $ 617 Diluted Earnings per Common Share $ 0.92 $ 1.44 $ 2.97 $ 3.20 The decrease in Net Income for the three months ended June 30, 2021 was primarily due to lower earnings in the Corporate and Other, Energy Trading, and Power and Industrial Projects segments, partially offset by higher earnings in the Electric segment.",
+            "On July 1, 2021, DTE Energy completed the separation of DT Midstream, as discussed in Note 4 to the Consolidated Financial Statements, \u201cDispositions and Impairments.\u201d The separation will result in a reduction to DTE Energy's earnings and cash flows in the near term.",
+            "The increase in both periods was primarily due to transaction costs related to the separation of DT Midstream, higher operation and maintenance costs at Blue Union, and cost savings initiatives in 2020.",
+            "Outlook \u2014 On July 1, 2021, DTE Energy completed the separation of DT Midstream, which is primarily comprised of the Gas Storage and Pipelines segment.",
+            "Effective with the separation, DTE Energy no longer retains ownership in DT Midstream.",
+            "Refer to Note 4 to the Consolidated Financial Statements, \u201cDispositions and Impairments,\u201d for additional information regarding the separation of DT Midstream. 63 POWER AND INDUSTRIAL PROJECTS The Power and Industrial Projects segment is comprised primarily of projects that deliver energy and utility-type products and services to industrial, commercial, and institutional customers, produce reduced emissions fuel, and sell electricity and pipeline-quality gas from renewable energy projects.",
+            "The increase in both periods was also due to effective income tax rate adjustments, higher net interest expense, higher state income taxes, and transaction costs related to the separation of DT Midstream."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "AIV",
+      "day": "2020-11-03",
+      "kind": "both step, by sizes 10% or more apart",
+      "the_series_step": 1.802522,
+      "the_listed_step": 2.043257,
+      "company": "0000922864",
+      "company_name": "APARTMENT INVESTMENT & MANAGEMENT CO",
+      "documents": [
+        {
+          "form": "8-K",
+          "filed": "2020-11-05",
+          "accession": "0001193125-20-286342",
+          "document": "d30257d8k.htm",
+          "items": "7.01,9.01",
+          "chars": 2885,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 0,
+          "sentences": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2020-10-29",
+          "accession": "0001564590-20-048953",
+          "document": "aiv-8k_20201029.htm",
+          "items": "2.02,9.01",
+          "chars": 3880,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 0,
+          "sentences": []
+        },
+        {
+          "form": "8-K",
+          "filed": "2020-10-23",
+          "accession": "0001193125-20-274940",
+          "document": "d63094d8k.htm",
+          "items": "8.01,9.01",
+          "chars": 5682,
+          "plain_words": {
+            "dividend": 16,
+            "special": 11,
+            "spin": 0,
+            "distribut": 1,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 2
+          },
+          "sentences_found": 10,
+          "sentences": [
+            "On October 21, 2020, the Board of Directors (the \u201cBoard\u201d) of Aimco declared a special dividend payable to holders of Aimco\u2019s common stock as of the close of business on November 4, 2020 (the \u201cRecord Date\u201d) with an aggregate value of $8.20 multiplied by the number of outstanding shares of Aimco\u2019s common stock on the Record Date (the \u201cDividend Value\u201d), comprised of cash and Aimco common stock.",
+            "The aggregate cash amount of the special dividend will be $0.82 per share (the \u201cCash Amount\u201d).",
+            "The aggregate value of Aimco common stock distributed pursuant to the special dividend will be determined by subtracting the Cash Amount from the Dividend Value (with the value of a share of Aimco common stock for this purpose to be determined based on the volume weighted average trading price of a share of Aimco common stock during the ten (10) trading day period ending at the close of business on November 24, 2020 (the \u201cValuation Period\u201d)).",
+            "The special dividend will be payable after the close of business on November 30, 2020, to stockholders of record as of the close of business on the Record Date.",
+            "Stockholders will have the opportunity to elect to receive the special dividend in the form of all cash or all stock, subject to proration if either option is oversubscribed.",
+            "Stockholders who fail to return a properly completed election form before 5:00 p.m., Eastern Time, on November 20, 2020, will be deemed to have made an election to receive the special dividend in cash, subject to customary proration.",
+            "To neutralize the dilutive impact of the Aimco common stock issued in the special dividend, the Board also authorized a reverse stock split, which will be effective on November 30, 2020, immediately after the payment of the special dividend.",
+            "The split ratio for the reverse stock split will be determined at a later date shortly after the Valuation Period.",
+            "Total shares of Aimco common stock outstanding following completion of both the special dividend and the reverse stock split will be unchanged from the total shares outstanding immediately prior to the special dividend, however, some individual stockholders may have more Aimco shares, and some individual stockholders may have fewer Aimco shares, after the completion of both the special dividend and the reverse stock split, compared to before, based on their individual elections.",
+            "The reverse split will ensure comparability of Aimco per share results before and after these transactions."
+          ]
+        },
+        {
+          "form": "8-K",
+          "filed": "2020-10-23",
+          "accession": "0001564590-20-047317",
+          "document": "aiv-8k_20201021.htm",
+          "items": "5.02,9.01",
+          "chars": 3428,
+          "plain_words": {
+            "dividend": 0,
+            "special": 0,
+            "spin": 0,
+            "distribut": 0,
+            "separation": 0,
+            "liquidat": 0,
+            "per share": 0
+          },
+          "sentences_found": 0,
+          "sentences": []
+        },
+        {
+          "form": "10-K",
+          "filed": "2021-03-12",
+          "accession": "0001564590-21-012671",
+          "document": "aiv-10k_20201231.htm",
+          "items": "",
+          "chars": 368942,
+          "plain_words": {
+            "dividend": 43,
+            "special": 15,
+            "spin": 6,
+            "distribut": 71,
+            "separation": 109,
+            "liquidat": 3,
+            "per share": 24
+          },
+          "sentences_found": 114,
+          "sentences": [
+            "Table of Contents EXPLANATORY NOTE On December 15, 2020, Apartment Investment and Management Company (\u201cAimco\u201d or \u201cthe Company\u201d) completed the previously announced separation of its business into two, separate and distinct, publicly traded companies, Aimco and Apartment Income REIT Corp.",
+            "The separation was effected by way of a pro rata distribution, in which stockholders of Aimco received one share of Class A common stock of AIR for every one share of Class A common stock of Aimco held as of the close of business on December 5, 2020.",
+            "(\u201cAIR Operating Partnership\u201d) also completed a pro rata distribution of all of the outstanding common limited partnership units of Aimco OP L.P.",
+            "The transactions described in this paragraph are collectively referred to as the \u201cSeparation.\u201d Notwithstanding the legal form of the Separation, for accounting and financial reporting purposes, Aimco is presented as being spun-off from AIR.",
+            "This presentation is in accordance with generally accepted accounting principles in the United States, and is due primarily to the relative significance of Aimco\u2019s business, as measured in terms of revenues, net income, assets, and other relevant indicators, as compared to those indicators for AIR before the Separation.",
+            "A separate capital structure did not exist since the assets, liabilities and operations of Aimco prior to the Separation (Aimco and AIR together, as they existed prior to the Separation, \u201cAimco Predecessor\u201d) were spread across multiple legal entities.",
+            "To help investors understand the differences between Aimco and the Aimco Operating Partnership, this report provides separate consolidated financial statements for Aimco and the Aimco Operating Partnership; a single set of consolidated notes to such financial statements that includes separate discussions of each entity\u2019s stockholders\u2019 equity or partners\u2019 capital, and earnings per share or earnings per unit, as applicable; and a combined Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations section that includes discrete information related to each entity.",
+            "Certain information included in this Annual Report contains or may contain information that is forward-looking, within the meaning of the federal securities laws, including, without limitation, statements regarding: the ongoing relationship between Aimco and AIR following the Separation; the impact of the COVID-19 pandemic, including our ability to maintain current or meet projected occupancy, rental rate and property operating results; the effect of acquisitions, dispositions, redevelopments, and developments; our ability to meet budgeted costs and timelines, and achieve budgeted rental rates related to our development and redevelopment investments; expectations regarding sales of our apart",
+            "Aimco\u2019s ability to maintain current or meet projected occupancy, rental rate and property operating results; ability to meet budgeted costs and timelines, and, if applicable, achieve budgeted rental rates related to development and redevelopment investments; expectations regarding sales of apartment communities and the use of proceeds thereof; insurance risks, including the cost of insurance, and natural disasters and severe weather such as hurricanes; financing risks, including the availability and cost of financing; the risk that cash flows from operations may be insufficient to meet required payments of principal and interest; the risk that earnings may not be sufficient to maintain compl",
+            "On December 15, 2020, Aimco completed the Separation, creating two, separate and distinct, publicly traded companies, Aimco and AIR.",
+            "If Aimco continues to qualify for taxation as a REIT, Aimco will generally not be subject to United States federal corporate income tax on its taxable income that is currently distributed to stockholders.",
+            "Partners in the Aimco Operating Partnership, however, are subject to tax on their allocable share of partnership income, gains, losses, deductions, and credits, regardless of whether the partners receive any actual distributions of cash or other property from the Aimco Operating Partnership during the taxable year.",
+            "We offer benefits reinforcing our value of caring for each other, including paid time for parental leave, paid time annually to volunteer in local communities, and a bonus structure at all levels of the organization.",
+            "Out of hundreds of participating companies in 2020, we were one of only six recognized as a \u201cTop Workplace\u201d in Colorado for each of the past eight years, and were one of only two real estate companies to receive a BEST award from the Association for Talent Development in recognition of our company-wide success in talent development, marking our third consecutive year receiving this award.",
+            "Development and redevelopment are subject to numerous risks, including the following: \u2022 we may be unable to obtain, or experience delays in obtaining, necessary zoning, occupancy, or other required governmental or third-party permits and authorizations, which could result in increased costs or the delay or abandonment of opportunities; \u2022 we may incur costs that exceed our original estimates due to increased material, labor, or other factors and costs, such as litigation and program changes; \u2022 we may be unable to complete construction and lease-up of an apartment community on schedule, resulting in increased construction and financing costs and a decrease in expected rental revenues; \u2022 occupa",
+            "The Separation was designed to minimize conflicts of interest between us and AIR, however, there can be no assurance that such conflicts don\u2019t exist.",
+            "Publicly traded companies have increasingly become subject to campaigns by investors advocating corporate actions such as financial restructuring, increased borrowing, special dividends, stock repurchases, or even sales of assets or the entire company.",
+            "In connection with the Separation, certain of our subsidiaries retained existing secured property-level debt equal to approximately $449.5 million and another became the obligator on two notes payable to the subsidiaries of AIR with an aggregated principal amount equal to approximately $534.1 million (\u201cNotes Payable to AIR\u201d).",
+            "RISKS RELATED TO THE SEPARATION We may be unable to achieve some or all of the benefits that we expect to achieve from the Separation.",
+            "Following the Separation, we and AIR are two, focused and independent companies.",
+            "The Separation could give rise to disputes or other unfavorable effects, which could materially and adversely affect our business, financial position or results of operations.",
+            "In connection with the Separation, we entered into a Separation and Distribution Agreement with AIR, effective as of December 15, 2020 (the \u201cSeparation Agreement\u201d), which, among other things, contains the agreements among the parties regarding the principal transactions necessary to effect the Separation.",
+            "It also sets forth other agreements that govern certain aspects of the parties\u2019 ongoing relationship after the completion of the Separation.",
+            "The Separation may lead to increased operating and other expenses, of both a nonrecurring and a recurring nature, and to changes to certain operations, which expenses or changes could arise pursuant to arrangements made between AIR and us or could trigger contractual rights of, and obligations to, third parties.",
+            "Disputes with third parties could also arise out of these transactions, and we could experience unfavorable reactions to the Separation from employees, lenders, ratings agencies, regulators, OP unitholders or other interested parties.",
+            "In addition, following the Separation, disputes with AIR could arise in connection with each of the Separation Agreement, the Employee Matters Agreement, the Property Management Agreements, the Master Services Agreement, the Master Leasing Agreement, or certain other agreements.",
+            "The agreements related to the Separation, including the Separation Agreement, the Employee Matters Agreement, the Property Management Agreements, the Master Services Agreement, the Master Leasing Agreement, and certain other agreements were entered into in the context of the Separation while both companies were under common control.",
+            "The terms of the agreements entered into in the context of the Separation concern, among other things, allocation of assets and liabilities attributable to periods prior to the Separation and the rights and obligations, including certain indemnification obligations, of AIR and us after the Separation, certain services provided by us to AIR and by AIR to us after the Separation, and our lease from AIR of the Initial Leased Properties.",
+            "Following the Separation, we may be unable to make, on a timely or cost-effective basis, the changes necessary to operate as an independent company.",
+            "Following the Separation, AIR hired substantially all of Aimco\u2019s existing employees (including Aimco\u2019s existing property management employees), and Aimco retained approximately 50 employees.",
+            "We have no significant historical operations as a company independent from AIR and did not, following the Separation, have the infrastructure or personnel necessary to operate as an independent company without relying on AIR to provide certain services (such as those related to technology, payroll, etc.) on an ongoing basis.",
+            "In connection with the Separation, we entered into a Master Services Agreement with AIR pursuant to which AIR will provide certain services to us to allow us to benefit from certain cost efficiencies in sharing certain resources 14 Table of Contents and personnel.",
+            "This would substantially reduce our funds available for general corporate usage or for distribution to our investors.",
+            "We intend to make distributions to Aimco\u2019s stockholders to comply with the requirements applicable to REITs under the Code (which may be all cash or combination of cash and stock satisfying the requirements of applicable law).",
+            "To qualify as a REIT, Aimco must continually satisfy tests concerning, among other things, the sources of its income, the nature and diversification of its assets, the amounts distributed to Aimco stockholders, and the ownership of Aimco stock.",
+            "As a result of these tests, Aimco may be required to make distributions to stockholders at disadvantageous times or when Aimco does not have funds readily available for distribution, forgo otherwise attractive investment opportunities, liquidate assets in adverse market conditions, or contribute assets to a TRS that is subject to regular corporate federal income tax.",
+            "Such securities could have priority over the OP Units as to cash flow, distributions, and liquidation proceeds.",
+            "Aimco Operating Partnership does not intend to make regular distributions to holders of OP Units (other than what is required for Aimco to maintain its REIT status).",
+            "As an equity investor in the REIT subsidiaries and our subsidiaries, our right to receive assets upon their liquidation or reorganization are effectively subordinated to the claims of their creditors and any holders of preferred equity senior to our equity investments.",
+            "LEGAL PR OCEEDINGS As further discussed in Note 5 to the consolidated financial statements in Item 8, we have legal liabilities that relate to occurrences prior to the Separation, including environmental liabilities related to properties that were no longer owned by Aimco or AIR at the time of the Separation, pursuant to the terms of the Separation Agreement, Aimco Operating Partnership will bear the first $17.5 million of such liabilities, in the aggregate, and AIR Operating Partnership will bear any such liabilities in excess of $17.5 million."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+---
+name: evaluate-factor
+description: "Use when a research workstream is about to test a candidate factor (feature) in the Factor Lab: registering it, building it, running the harness on both indexes, and reading the verdict. Not for production code and not for the lockbox."
+---
+
+# Evaluate one factor, the same way every time
+
+The rules are research/RULES.md and research/PROGRAM.md Section 6. This
+skill is the order of work. It adds no rule. If a step here and those two
+disagree, stop and ask Tane.
+
+## Before any number
+
+1. REGISTER FIRST. In research/registry/ws_XX.yaml write the hypothesis, its
+   id, its PREDICTED SIGN (+1 or -1), its tier (A: published and replicated,
+   with the reference; B: our own idea), and its noise seed, a number in
+   WS-XX's range (XX,000,001 to XX,999,999) that no entry has used. Status
+   "pre-registered", result "not run", n_variants_tried 1. Write the seed
+   with no leading zero (WS-06 writes 6000101, as the template does): one
+   that starts with a zero is refused. Write too the rough size and the
+   horizon you predict, the test plan, and for a tier B entry you do not
+   expect to work in both indexes, the reason. The registry check does not
+   ask for these four; the red team reads them.
+   The template, research/registry/ws_XX.yaml (its workstream keeps the
+   hyphen, though the file's name has an underscore):
+       workstream: ws-XX
+       registered_on: YYYY-MM-DD
+       registered_by: the session that registers it
+       questions:
+         - id: WSXX-SHORT-NAME
+           name: the feature, in a few words
+           hypothesis: what is predicted, and why
+           tier: A
+           reference: for tier A the published, replicated paper; for tier B none
+           predicted_sign: 1
+           rough_size: the mean rank IC you expect, for example 0.02
+           horizon: 21 trading days
+           test_plan: what is run, and what would count against the hypothesis
+           reason_for_one_index: for tier B, why it may not work in both; else none
+           noise_seed: 6000101
+           status: pre-registered
+           n_variants_tried: 1
+           result: not run
+   Then commit it: the hook is the check. The pre-commit hook runs the
+   research tests and refuses the commit on any failure or error. Make no
+   second run by hand just before a commit, and never bypass the hook (no
+   --no-verify). READ THE LINE the hook prints: the last line of pytest,
+   which says how many passed and whether any failed or stopped with an
+   error (for example "2,160 passed, 3 skipped"). An exit code is not the
+   line, and neither is "it finished". If the commit is refused, show the
+   lines that start FAILED with the last line, and stop. Only after the
+   commit, compute.
+2. A variant is a new entry. Another window, transform or lag is a variant,
+   and so is another universe than the two indexes. One entry covers both
+   indexes: the S&P 400 is its second run, not a second entry. Every
+   variant is registered and counted, the failures included.
+
+## Build
+
+3. Write the feature as research.lab.features.interface.Feature with its
+   Label (id, workstream, inputs, lag_rule, expected_sign, literature_ref).
+   The Label's id and sign are the entry's, and its workstream is written as
+   the registry file writes it (ws-06). Its inputs are never empty: a
+   feature that reads only the month's names says ("the month's names",).
+   The feature reads only the view it is handed. Asking for anything dated
+   after the as-of day raises Lookahead: that is an error to fix, never to
+   catch.
+4. Test first, and see the test fail. A test makes its own small panel, with
+   a row dated after the as-of day that the feature must not see:
+       from datetime import date
+       import pandas as pd
+       from research.lab import calendar
+       from research.lab.features import interface
+       month = calendar.Month("2020-03", date(2020, 2, 28), date(2020, 3, 2))
+       rows = {"date": [date(2020, 2, 3), date(2020, 3, 2)], "key": ["AAA", "AAA"], "x": [1.0, 9.0]}
+       panel = interface.Panel(None, [month], {"2020-03": ["AAA"]}, universe="sp500", tables={"mine": pd.DataFrame(rows)})
+       assert feature.values(panel.at(month.as_of)).to_dict() == {"AAA": 1.0}
+5. Prices, filings and returns come only through the lab's doors
+   (research.lab.prices, research.lab.loader, research.lab.returns). Every
+   script starts on the lab's scratch database:
+   research.lab0.guard.use_scratch(research.lab.paths.scratch_db()). With no
+   path it opens another file, an empty one in your own worktree. A script
+   that should make no call, and any script that asks the engine for bars,
+   also runs inside research.lab.pull.no_network(). Run a script from the
+   worktree's top as a module, python -m research.workstreams.ws_XX.<script>:
+   run by its path, it cannot import the lab. A workstream pulls no data: it
+   writes a request in research/requests/ and the lead pulls. A result is
+   written only through research.lab.results.write_new; a new feature's
+   report is written by evaluate itself (step 7). No file under
+   research/workstreams/ names phase-3.yaml or P3-FREEZE. Scans in the
+   research tests refuse a commit with a script that has neither the scratch
+   start nor no_network, asks for bars outside no_network, writes a result
+   another way or names the freeze.
+
+## Run
+
+6. Write the run script and commit it. The run script takes the index.
+   Each index is a run of its own: run it for the S&P 500 ("sp500"), commit
+   that run's files (step 7), then run it for the S&P 400 ("sp400") and
+   commit that run's. In each run:
+       settings = research.lab.run_settings.for_index(index)
+       config = settings.config(settings.months_in(), purpose="new_feature",
+                                source=settings.source())
+       report = research.lab.harness.evaluate(feature, config)
+   New data comes in as a panel table with a "date" column, the day it
+   became public, passed as settings.config(..., tables={name: table}) and
+   read in the feature only through view.table(name). A feature module
+   never opens a file: a scan fails one that does.
+   Pass no seed, no tier and no tier_b by hand, and nothing else: under
+   "new_feature" the Config is exactly what these lines make, and anything
+   passed by hand is refused. The harness reads the feature's registry
+   entry by its id and takes the tier, the predicted sign and the noise
+   seed from it. It refuses an id with no entry, an entry that is not
+   "pre-registered", a registry file with uncommitted changes, a noise seed
+   that another entry's seed field or a gate's recorded seed holds, that
+   starts with a zero or that is outside XX,000,001 to XX,999,999, a tier,
+   sign or seed changed since the entry was first committed, and a Label
+   whose sign is not the entry's. It refuses a working copy that is not
+   clean, and takes its own stamp: the report names the commit. It stops
+   the run on a name the price door refused for any reason but "no price
+   file", and on a value that is not a number. It refuses a feature when no
+   month has at least 20 names with a value and at least two different
+   values among them: no run is used. It makes Tier B's bar in every run,
+   and the report gives the verdict at the registered tier. Note: the
+   registry rule lives in the harness, so a workstream's numbers come only
+   from the harness. The returns door checks no entry.
+   months_in() gives discovery and validation only (January 2016 to May
+   2024). The lockbox (June 2024 on) is refused by the harness and by the
+   returns door. Do not work around it. Do not put a run's settings
+   together any other way.
+7. evaluate writes the run's files itself, into
+   research/workstreams/ws_XX/results/: its record before any return is
+   read (`<ENTRY-ID>_<index>_record1.json`), then its report
+   (`<ENTRY-ID>_<index>.json` and `.md`). harness.write refuses a new feature's
+   report. Commit each run's files, unchanged, before the next index is
+   run: the hook is the check. The harness refuses a working copy that is
+   not clean, so the S&P 400's run is refused while the S&P 500's files are
+   uncommitted. When a run's own files are what make the working copy
+   unclean, commit them: never delete, clean, stash or check them out.
+   One report per entry and index: a second run is refused. A run counts
+   from its record, so one that stops partway counts: commit its record and
+   tell the lead. A run again is made only on the lead's recorded word, a
+   runs_again line in one of the lead's files, phase-1.yaml to phase-4.yaml.
+   The lead commits it on main, and you merge main into your branch. First
+   rename both files of the earlier report, the .json and the .md (_run1),
+   and commit that; after a run that stopped partway there is no report to
+   rename, and the line names its record. A result is never written over.
+
+## Read the verdict as the harness gives it
+
+8. THE HEADLINE (rank IC, 21 trading days, every month, in the S&P 500): it
+   clears the bar only if it clears BOTH the Student's bar and the noise
+   bar. Tier A: both bars at 5%. Tier B: both bars at 0.5%. The report's
+   first section gives it in one line, "The verdict at the registered
+   tier": "not shown", or "clears both bars". The S&P 400's report opens
+   with "the S&P 400's clause" and gives no verdict at the tier.
+9. THE SIGN ROWS: by split, discovery and validation, "the predicted sign:
+   yes or no"; the incremental IC, "in the predicted direction: yes or no".
+   Their noise bars are shown beside them and no verdict is taken from
+   them.
+10. 63 and 126 trading days: the fixed offset's verdict, by both bars. It
+    is not part of a tier's rule. 252: figures only. Every other row is
+    figures with no verdict. Do not quote a row without a verdict as
+    evidence: a figure with no verdict is not cited as evidence for or
+    against a feature, in a findings report or anywhere else. The verdict
+    is the harness's: you do not give one. The price-only figure beside
+    the headline (returns from the split-adjusted closes) is a figure with
+    no verdict.
+11. If the report is stamped "suspect" (a mean rank IC of 0.10 or more,
+    either sign), treat it as a bug until explained, and STOP: the second
+    index is not run until Tane rules, and the harness refuses it. Commit
+    the run's files. The entry reads "suspect: with the lead", with the
+    result in step 13's words and that report's path; the registry check
+    names the report under any other status. The lead clears it in a
+    clears_<date> line of phase-1.yaml to phase-4.yaml, committed on main,
+    and you merge main into your branch. Then the entry goes back to
+    "pre-registered" with the result "not run in the sp400; the sp500 run,
+    stamped and cleared" (the check asks that a pre-registered entry's
+    result start with "not run"), the second index is run, and step 13
+    records both.
+
+## Promotion is Section 6.4's, not yours
+
+12. Tier A promotes only if all of these hold:
+    - the predicted sign in discovery and validation;
+    - the S&P 500 headline clears both bars at 5%;
+    - the incremental IC is in the predicted direction;
+    - it does not reverse in the S&P 400: the S&P 400's headline mean IC is
+      on the predicted side. That is judged by its sign; its bars are
+      shown, and no verdict is taken from them;
+    - it survives the FDR step, which the lead runs across the program:
+      Benjamini-Hochberg at 10%; one test per registered entry, its S&P 500
+      headline; every variant and every failure counts; an entry's p is
+      the larger of its Student's p and the share of the 20,000 noise
+      features at or beyond its |t|; an entry registered as a harness
+      check is outside the family. The S&P 500's report prints that p as
+      the FDR step's input: no verdict is taken from it.
+    Tier B: the same, with the headline at both bars at 0.5%, and it must
+    work in both indexes: the S&P 400's headline clears both bars at 5%;
+    or, with a reason registered before its run (reason_for_one_index), it
+    does not reverse there.
+13. Record the result in the registry entry as the reports give it, only
+    when both reports are committed: the status "tested (<date>)", the
+    result, and report_path, the two reports' JSON paths as a list. The
+    result reads the S&P 500 report's verdict ("not shown" or "clears both
+    bars") and the S&P 400 report's clause in their own words: "on the
+    predicted side: yes", "no" or "no figure", and for tier B also "clears
+    both bars at 5%: yes", "no" or "no figure". PUT THE RESULT IN QUOTES:
+    the clause holds a colon, and YAML cannot read the line without them:
+       result: "not shown (t 1.20); the S&P 400, on the predicted side: yes"
+    The registry check opens each report an entry names: there must be one
+    for each index, the harness's own for that entry, with the entry's
+    tier, sign, seed and words, unchanged since the commit that added it,
+    and not stamped unless the lead has cleared it. A failure is recorded
+    like a pass: every variant and every failure counts.
+
+## If the data looks wrong
+
+14. Apply the materiality rule. An item that touches no member month in the
+    test window, or moves no member hold by more than 1%, is recorded as a
+    known limit, in your findings report under "Data". An item above that
+    line is brought to Tane; nothing is fixed before his word, and a fix is
+    recorded with what it touches before it is made.

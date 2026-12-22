@@ -1,0 +1,14 @@
+{
+  "script": "research/workstreams/phase-1/fixes_to_12_dec_baseline_effect.py",
+  "arguments": [],
+  "commit": "00f73d9b58e4433c3aad59d3767ff14c755cbd16",
+  "started_nz": "2026-12-13 18:17:00",
+  "finished_nz": "2026-12-13 18:18:29",
+  "minutes": 1.48,
+  "exit_code": 0,
+  "error": null,
+  "files_written": [
+    "part3_fixes_to_12_dec_baseline_effect.json (the script asked for fixes_to_12_dec_baseline_effect.json)"
+  ],
+  "scratch_database_still_the_lab_s": true
+}

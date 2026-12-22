@@ -1,0 +1,123 @@
+{
+  "run": {
+    "repo_commit": "3058c9a5c5dfa80ee559df4cacf0608a5d3fbc0b",
+    "engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "engine_last_commit": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "rule": "this script's docstring, committed before the run",
+  "what_this_is": "closes on one day, the factor they give and its comparison with the series' own step; nothing is applied to a series and no table is changed",
+  "calls_made_this_run": 3,
+  "answers": 3,
+  "events": 2,
+  "with_a_factor": 2,
+  "no_factor": [],
+  "each": [
+    {
+      "key": "VAR",
+      "day": "2017-01-30",
+      "symbol": "VREX",
+      "new_company": "Varex Imaging Corporation",
+      "rate": 0.4,
+      "rate_in_the_filing": "0.4",
+      "rate_accession": "0001193125-17-022651",
+      "symbol_accession": "0001193125-17-022651",
+      "the_companys_bar_on_the_day": {
+        "close": 27.31,
+        "volume": 18184562.0,
+        "open": 25.0,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 27.31,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 6,
+          "first_bar": "2017-01-20",
+          "trading_days_before_the_listed_day": 6,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": {
+          "one_series": true,
+          "days_compared": 12,
+          "from": "2017-01-20",
+          "to": "2017-02-06",
+          "differ": []
+        },
+        "identity": "two answers, one series"
+      },
+      "sec_lists": null,
+      "the_series": {
+        "the_day_before": "2017-01-27",
+        "parents_close_the_day_before": 88.8,
+        "parents_close_on_the_day": 77.68,
+        "fully_adjusted_step": 1.140215716486903,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.8767098550855491,
+      "the_series_own_factor_one_over_its_step": 0.8770270270270271,
+      "the_engines_factor_times_the_series_step": 0.9996383555674981,
+      "gap": 0.00036164443250186196,
+      "a_cash_dividend_of_the_parent_on_the_day": []
+    },
+    {
+      "key": "DTE",
+      "day": "2021-07-01",
+      "symbol": "DTM",
+      "new_company": "DT Midstream, Inc.",
+      "rate": 0.5,
+      "rate_in_the_filing": "1/2",
+      "rate_accession": "0001193125-21-205726",
+      "symbol_accession": "0000936340-21-000211",
+      "the_companys_bar_on_the_day": {
+        "close": 42.02,
+        "volume": 30270270.0,
+        "open": 38.6535,
+        "traded": true
+      },
+      "the_check": {
+        "passes": true,
+        "close_on_the_day": 42.02,
+        "why_not": [],
+        "early": {
+          "bars_before_the_listed_day": 0,
+          "first_bar": "2021-07-01",
+          "trading_days_before_the_listed_day": 0,
+          "within": true,
+          "most": 20,
+          "bars_with_no_volume_before_the_listed_day": 0
+        },
+        "two_answers": null,
+        "identity": "SEC's dated lists carry 0001842022 under the symbol (3 of 3 copies)"
+      },
+      "sec_lists": {
+        "ciks": {
+          "0001842022": 3
+        },
+        "titles": {
+          "0001842022": "DT Midstream, Inc."
+        },
+        "copies_in_span": 3
+      },
+      "the_series": {
+        "the_day_before": "2021-06-30",
+        "parents_close_the_day_before": 129.6,
+        "parents_close_on_the_day": 111.88,
+        "fully_adjusted_step": 1.1752372900575543,
+        "split_adjusted_step": 1.0
+      },
+      "the_engines_spin_off_factor": 0.8418993152231169,
+      "the_series_own_factor_one_over_its_step": 0.8508919930127706,
+      "the_engines_factor_times_the_series_step": 0.9894314697241265,
+      "gap": 0.010568530275873456,
+      "a_cash_dividend_of_the_parent_on_the_day": []
+    }
+  ]
+}
