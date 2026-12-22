@@ -175,6 +175,101 @@ def test_only_the_commits_being_sent_are_looked_at(repo):
     assert _push(repo, "refs/heads/main", new, old=old) == 0
 
 
+# --------------------------------------------------------------------------
+# Every part of every commit (Tane, 22 Dec 2026). Since that day a branch is
+# merged with a merge commit and never squashed, so all of its history becomes
+# public: the messages, who made each commit, and what a merge itself changed.
+# --------------------------------------------------------------------------
+
+def _merge_with_a_hand_made_change(repo: Path, text: str) -> tuple[str, str]:
+    """(the published start, a merge commit) where the merge writes a line that neither side has."""
+    start = _git(repo, "rev-parse", "HEAD")
+    _git(repo, "checkout", "-q", "-b", "side")
+    _commit(repo, "side.md", "side" + chr(10))
+    _git(repo, "checkout", "-q", "main")
+    _commit(repo, "other.md", "other" + chr(10))
+    _git(repo, "merge", "-q", "--no-ff", "--no-commit", "side")
+    (repo / "readme.md").write_text("hello" + chr(10) + text + chr(10), encoding="utf-8")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-q", "-m", "merge side")
+    return start, _git(repo, "rev-parse", "HEAD")
+
+
+def test_a_line_that_only_a_merge_commit_adds_is_read_too(repo, capsys):
+    start, sha = _merge_with_a_hand_made_change(repo, f"contact: {EMAIL}")
+    assert _push(repo, "refs/heads/main", sha, old=start) == 1
+    out = capsys.readouterr().err
+    assert "readme.md:2" in out and "email" in out and "1 thing(s)" in out
+
+
+def test_a_clean_merge_commit_may_be_pushed(repo):
+    start, sha = _merge_with_a_hand_made_change(repo, "nothing to see")
+    assert _push(repo, "refs/heads/main", sha, old=start) == 0
+
+
+@pytest.mark.parametrize("held, kind", [(EMAIL, "email"), (FOLDER, "user folder"), (HF, "token"), (ACCOUNT, "account number")])
+def test_a_commit_message_is_read_too(repo, capsys, held, kind):
+    start = _git(repo, "rev-parse", "HEAD")
+    (repo / "notes.md").write_text("fine" + chr(10), encoding="utf-8")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-q", "-m", "a fine first line", "-m", f"see {held}")
+    _commit(repo, "more.md", "a later, clean commit does not help" + chr(10))
+    assert _push(repo, "refs/heads/main", _git(repo, "rev-parse", "HEAD"), old=start) == 1
+    out = capsys.readouterr().err
+    assert "commit message:3" in out and kind in out and held not in out
+
+
+@pytest.mark.parametrize("who", ["author", "committer"])
+def test_the_email_a_commit_was_made_with_is_read_too(repo, capsys, who, monkeypatch):
+    start = _git(repo, "rev-parse", "HEAD")
+    monkeypatch.setenv(f"GIT_{who.upper()}_EMAIL", EMAIL)
+    sha = _commit(repo, "notes.md", "fine" + chr(10))
+    assert _push(repo, "refs/heads/main", sha, old=start) == 1
+    out = capsys.readouterr().err
+    assert f"{who}  email" in out and EMAIL not in out and "1 thing(s)" in out
+
+
+def test_githubs_own_noreply_address_is_let_through(repo, monkeypatch):
+    start = _git(repo, "rev-parse", "HEAD")
+    monkeypatch.setenv("GIT_AUTHOR_EMAIL", "123+someone@users.noreply.github.com")
+    monkeypatch.setenv("GIT_COMMITTER_EMAIL", "noreply@github.com")
+    assert _push(repo, "refs/heads/main", _commit(repo, "notes.md", "fine" + chr(10)), old=start) == 0
+
+
+def test_a_branch_that_merges_main_in_is_not_blocked_for_what_main_already_published(repo):
+    """A workstream merges `main` into its branch and pushes again. What the remote holds is public already."""
+    branch_before = _git(repo, "rev-parse", "HEAD")
+    published = _commit(repo, "old.md", f"contact: {EMAIL}" + chr(10))
+    _git(repo, "update-ref", "refs/remotes/origin/main", published)
+    _git(repo, "checkout", "-q", "-b", "ws", branch_before)
+    _commit(repo, "ws.md", "fine" + chr(10))
+    _git(repo, "merge", "-q", "--no-edit", "main")
+    assert _push(repo, "refs/heads/ws", _git(repo, "rev-parse", "HEAD"), old=branch_before) == 0
+
+
+def test_a_line_that_looks_like_a_diffs_own_header_does_not_hide_what_follows(repo, capsys):
+    sha = _commit(repo, "notes.md", "++ a list item" + chr(10) + f"contact: {EMAIL}" + chr(10))
+    assert _push(repo, "refs/heads/main", sha) == 1
+    assert "notes.md:2" in capsys.readouterr().err
+
+
+def test_a_lone_carriage_return_does_not_hide_what_follows(repo, capsys):
+    sha = _commit(repo, "notes.md", "progress" + chr(13) + f"contact: {EMAIL}" + chr(10))
+    assert _push(repo, "refs/heads/main", sha) == 1
+    assert "email" in capsys.readouterr().err
+
+
+@pytest.mark.parametrize("setting", ["diff.noprefix", "diff.mnemonicPrefix"])
+def test_a_persons_own_git_settings_do_not_blind_the_check(repo, setting):
+    _git(repo, "config", setting, "true")
+    assert _push(repo, "refs/heads/main", _commit(repo, "notes.md", f"contact: {EMAIL}" + chr(10))) == 1
+
+
+def test_a_file_name_that_git_puts_in_quotes_does_not_hide_the_file(repo):
+    name = "caf" + chr(233) + ".md"
+    assert _push(repo, "refs/heads/main", _commit(repo, name, f"contact: {EMAIL}" + chr(10))) == 1
+
+
 def test_the_local_archive_is_never_pushed(repo, capsys):
     sha = _git(repo, "rev-parse", "HEAD")
     assert _push(repo, "refs/tags/research/phase-0-archive", sha) == 1
