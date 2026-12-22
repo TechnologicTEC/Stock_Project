@@ -43,8 +43,8 @@ each change.
 **CHANGED THAT EVENING, on his word that work reaches `main` by pull
 request** ("Change the words wherever they say otherwise"). Two sentences:
 step 7 said "The lead commits it on main", and step 11 said "committed on
-main". Both now say that it reaches main by pull request. He has not seen
-the two beside each other before this commit: they are his to strike.
+main". Both now say that it reaches main by pull request. **He ruled on 23
+Dec 2026 that they stand.**
 
 ## Where it lives
 

@@ -10028,3 +10028,33 @@ Branch `lead/pull-requests`, from GitHub's `main` (`948d1f5`). **His words:**
 **Not changed.** Records of what was done then: the logs, the reports, the
 plans, the registry's `squash_at_merge` (it is Phase 1's). Prompt 11.2 says
 "Do not push", which still holds.
+
+## 2026-12-23 (PULL REQUESTS, the four failing tests, from 8:46am: his rulings; the guard measured on SQLAlchemy 2.1)
+
+Same branch, before its first push. **His rulings, his words:**
+
+> The skill's words in steps 7 and 11 stand. The lead's additions at a
+> workstream's merge go on its branch as the last commit before its pull
+> request, after the lead has checked that the branch touches only its own
+> paths.
+
+> Do not upgrade this PC's packages. Put on the Phase 4 list: one locked set
+> of package versions for this PC, GitHub and the Space, moved only after the
+> baseline is compared.
+
+The second ruling is in `RULES.md` ("What the lead adds to a workstream's
+work"), `PROGRAM.md` Section 9 and prompt 11.2, and `HANDOFF.md`. Phase 4's
+items 18 (his word: "Removing the workaround goes on the Phase 4 list") and 19
+are in `registry/ws-00.yaml`; report 01 lists both, dated.
+
+**The scratch guard on SQLAlchemy 2.1, measured before its tests were
+touched** (his word: "If it is the guard, stop and bring it to me"). It is not
+the guard. On 2.0.51 and on 2.1.10 it refused all six addresses it must
+refuse: two made-up production ones, a production one named like the scratch
+file, the app's own SQLite file, another scratch file, and memory. It reads
+the database's kind and file. 2.1 changed only how an address is printed.
+- **A known limit, below the line:** on 2.1 a scratch folder with a percent
+  sign and two hex digits in its name ("per%41cent") is refused, since
+  SQLAlchemy reads that as a letter and would open another file. It fails
+  loudly and safely, and no folder of the project is named so.
+  `research/lab0` is not changed.

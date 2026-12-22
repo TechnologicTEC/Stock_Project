@@ -506,6 +506,12 @@ item, so the list holds 17:
 
 17. A workflow that runs the tests on every push, on a branch of its own.
 
+*Added 23 Dec 2026, on Tane's word:* item 17 was built on 22 Dec, ahead of
+Phase 4. Two more items, so the list holds 19:
+
+18. Remove the fallback for an exchange alpaca-py does not know.
+19. One locked set of package versions for this PC, GitHub and the Space.
+
 **What waits for Tane**
 
 1. **The three drafts** in `research/plans/`: Section 6 as it would be

@@ -133,6 +133,25 @@ def test_the_rules_say_every_commit_becomes_public():
         assert "Removing it in a later commit is not enough: stop and tell Tane before any push" in text, document
 
 
+def test_the_leads_additions_go_on_the_workstreams_branch_as_its_last_commit():
+    """His ruling of 23 Dec 2026: one pull request holds the work and what the lead adds to it."""
+    for document in (RULES, PROGRAM, "research/HANDOFF.md"):
+        text = _words(document)
+        assert "on the workstream's branch as the last commit before its pull request" in text, document
+        assert "after the lead has checked that the branch touches only its own paths" in text, document
+        assert "adds one line there at the merge" not in text, document
+
+
+def test_the_phase_4_list_and_the_hand_over_count_the_same():
+    """Items 18 and 19 on his word of 23 Dec 2026: the fallback for an unknown exchange, and one locked set of versions."""
+    import yaml
+
+    items = yaml.safe_load((REPO / "research/registry/ws-00.yaml").read_text(encoding="utf-8"))["phase_4_list"]
+    assert list(items)[-2:] == ["the_fallback_for_an_exchange_alpaca_py_does_not_know", "one_locked_set_of_package_versions"]
+    assert f"Phase 4 holds {len(items)} items" in _words("research/HANDOFF.md")
+    assert f"so the list holds {len(items)}" in _words("research/reports/01-factor-lab.md")
+
+
 def test_the_limits_file_says_the_rules_set_the_limits():
     """4.14: its own figures are the providers' and Phase 0's."""
     top = _words(LIMITS)[:900]

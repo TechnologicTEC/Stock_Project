@@ -301,11 +301,14 @@ Each writes a new result file and never over an old one.
 **At a workstream's merge**: before Tane pushes its branch, check that it
 changes nothing outside Section 9's list, `research/lab/` and the lead's
 registry files above all, and that none of its commits or commit messages
-holds what `RULES.md` keeps out of them. Then give him the push command and
-the pull request's title and description. Also: one line in `LOG.md`, and its
-literature notes moved to `research/literature/`.
+holds what `RULES.md` keeps out of them. Then add the lead's own part: one
+line in `LOG.md`, and its literature notes moved to `research/literature/`.
+It goes on the workstream's branch as the last commit before its pull request,
+after the lead has checked that the branch touches only its own paths (his
+ruling, 23 Dec). Then give him the push command and the pull request's title
+and description.
 
-**The lists**: Phase 4 holds 17 items (`registry/ws-00.yaml`, `phase_4_list`),
+**The lists**: Phase 4 holds 19 items (`registry/ws-00.yaml`, `phase_4_list`),
 Phase 3 holds 4 (`phase_3_list`: the one lockbox run needs a code change
 first).
 
@@ -339,5 +342,6 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 - **GitHub runs the whole suite on Linux**, on every pull request and on every
   push to `main` (`.github/workflows/tests.yml`; item 17 of the Phase 4 list,
   built early). It installs the newest versions the requirements files allow,
-  so it can fail on a package's new version when nothing here changed. The
-  hook on this PC is still the check at each commit.
+  so it can fail on a package's new version when nothing here changed (item 19
+  is the remedy). This PC's packages are older and are not upgraded without
+  Tane's word. The hook on this PC is still the check at each commit.

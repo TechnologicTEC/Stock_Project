@@ -241,8 +241,13 @@ on records, which this section replaces for it.
   `research/workstreams/ws_XX/LOG.md` (an underscore since 14 Dec 2026, so
   the folder imports), reads its own HANDOFF after
   `research/HANDOFF.md`, and brings both up to date before it stops. It
-  writes nothing to `research/LOG.md`. The lead adds one line there at the
-  merge.
+  writes nothing to `research/LOG.md`: the lead adds one line there.
+- **What the lead adds to a workstream's work** (Tane, 23 Dec 2026): its line
+  in `research/LOG.md`, and its literature notes moved to
+  `research/literature/`. They go on the workstream's branch as the last
+  commit before its pull request, after the lead has checked that the branch
+  touches only its own paths. So the check comes first and is made on the
+  workstream's own commits, and one pull request holds it all.
 - **The hook is the check, for a workstream too** (Tane, 12 Dec 2026,
   session 3). The pre-commit hook runs the research tests at
   every commit, in the working copy being committed, and refuses the commit
@@ -331,7 +336,8 @@ lead's.
   nothing outside Section 9's list; the lead's registry files and
   `research/lab/` above all** (Tane, 14 Dec 2026, his word on session B1's
   first reading). A change to a lead's registry file is accepted only when
-  it came from `main`.
+  it came from `main`. The lead's own last commit comes after this check
+  ("What the lead adds to a workstream's work", above).
 
 ## Added on 22 Dec 2026: his rulings on the delta check (report 01c)
 

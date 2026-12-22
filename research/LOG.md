@@ -1699,3 +1699,31 @@ written before it.
 
 **Blockers**
 - None.
+
+## 2026-12-23 · Lead · PULL REQUESTS: the four failing tests fixed, a commit for each cause; the suite passes on the newest packages, 0 failed; two items for Phase 4 (from 8:46am NZ, from the clock)
+
+**Decided by Tane** (`CHANGELOG.md`, 2026-12-23, his words)
+- The skill's words in steps 7 and 11 stand. The lead's additions at a
+  workstream's merge go on its branch, as the last commit before its pull
+  request, after the check.
+- This PC's packages are not upgraded. Phase 4 gets items 18 and 19.
+
+**Done** (branch `lead/pull-requests`; commit)
+- `0040996` the Texas exchange: what is true of each alpaca-py version, and
+  that the fallback does no harm on 0.45.0, which the jobs install. A new
+  alarm: an exchange the library does not know is still refused.
+- `a4fe238` the exact 1.0: within 1e-12.
+- `c7195f0` SQLAlchemy's `C%3A`: the guard measured first and sound; only the
+  tests' comparison was out of date.
+- The commit that holds this line: the rulings and the two items.
+
+**Numbers**
+- The suite at `c7195f0` in a fresh clone, on Windows, with the newest
+  versions the requirements files allow: 4,371 passed, 15 skipped, 0 failed.
+- Report 01's number check: 239 checks, 0 failed.
+
+**Waiting on Tane**
+- His push, the pull request and its merge. Linux is first tried there.
+
+**Blockers**
+- None.

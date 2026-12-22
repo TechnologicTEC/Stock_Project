@@ -2108,6 +2108,25 @@ phase_4_list:
     ON HIS WORD OF THAT EVENING (branch lead/pull-requests):
     .github/workflows/tests.yml, on every pull request and on a push to main.
     Nothing of this item is left for Phase 4.
+  the_fallback_for_an_exchange_alpaca_py_does_not_know: >
+    ADDED 23 DEC 2026 ON TANE'S WORD, ITEM 18: "Removing the workaround goes on
+    the Phase 4 list." engine/data_sources/alpaca_client.py, all_positions,
+    reads the positions raw when alpaca-py refuses one. It was made for TXSE
+    (3 Nov 2026). alpaca-py 0.45.0 has learned TXSE, and the five jobs that
+    install it ran 0.45.0 by their logs of 1 to 22 Dec 2026. Measured on 23
+    Dec: on 0.45.0 the fallback changes nothing (tests/test_bot_live_view.py).
+    TO WEIGH FIRST: the project's PC has 0.43.4, which still needs it; and
+    0.45.0 still refuses any exchange it does not know, so the next new one
+    would stop a bot's run as TXSE did. A change to engine/ takes the lab off
+    its pinned engine.
+  one_locked_set_of_package_versions: >
+    ADDED 23 DEC 2026 ON TANE'S WORD, ITEM 19: "one locked set of package
+    versions for this PC, GitHub and the Space, moved only after the baseline
+    is compared." The requirements files give the lowest version of most
+    packages and not one set, so each place holds what was newest on the day
+    it installed. On 22 Dec a clean install held pandas 3.1.2, SQLAlchemy
+    2.1.10 and alpaca-py 0.45.0 where this PC has 3.0.3, 2.0.51 (below what
+    requirements.txt asks) and 0.43.4, and four tests failed on the newer set.
 not_a_result:
   sp400_91_day_total_return_t_2_12: >
     The S&P 400 91-day total-return composite, +0.0400 (t 2.12), is one of

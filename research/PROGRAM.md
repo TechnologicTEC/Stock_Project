@@ -429,7 +429,7 @@ Which features to add, drop or change in the screener and bots, with expected ef
   Nothing else. It may not edit the harness, the protocol, or another workstream's files. `research/RULES.md` and prompt 11.2 point here.
 - **Shared data:** raw downloads are cached once under `research/data/raw/<source>/` with a manifest (source, date pulled, query, row count). Workstreams read from the cache. A workstream does not pull data: it writes a request in `research/requests/` and the lead pulls, so the pull rules hold with several workstreams at once (Delta, 20 Dec 2026).
 - **Use subagents inside a session** for independent sub-tasks (for example one subagent per hypothesis family, or one to verify citations), following the `dispatching-parallel-agents` and `subagent-driven-development` skills.
-- **Progress log:** the lead session appends to `research/LOG.md`: date, what was done, what's next, blockers. Keep entries short. A workstream keeps its own `research/workstreams/ws_XX/HANDOFF.md` and `research/workstreams/ws_XX/LOG.md` and writes nothing to `research/LOG.md`; the lead adds one line there at the merge (Delta, 12 Dec 2026).
+- **Progress log:** the lead session appends to `research/LOG.md`: date, what was done, what's next, blockers. Keep entries short. A workstream keeps its own `research/workstreams/ws_XX/HANDOFF.md` and `research/workstreams/ws_XX/LOG.md` and writes nothing to `research/LOG.md` (Delta, 12 Dec 2026). The lead's line there, and the literature notes it moves, go on the workstream's branch as the last commit before its pull request, after the lead has checked that the branch touches only its own paths (Delta, 23 Dec 2026).
 - **Secrets:** never commit API keys. Use the existing secrets pattern. The `.env` leak lesson applies.
 - **Free tiers first:** respect rate limits; cache everything; never re-download what's cached; spread large SEC pulls over time within EDGAR's fair-access limits. Report paid-data options with prices for Delta rather than signing up for anything.
 - **Don't disturb live systems:** research jobs must not share the production database's free-tier quotas in a way that could slow or break the live app, the bots or the scheduled jobs.
@@ -640,7 +640,8 @@ the limits are shared by every session.
    it over.
 6. Bring research/workstreams/ws_XX/HANDOFF.md and
    research/workstreams/ws_XX/LOG.md up to date. Write nothing to
-   research/LOG.md: the lead adds one line there at the merge.
+   research/LOG.md: the lead adds one line there, on your branch, as its last
+   commit before the pull request.
 
 If you need data we don't have, check that it is free and point-in-time, and
 write the request. If it costs money, stop and list the options and prices for

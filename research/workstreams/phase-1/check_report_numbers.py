@@ -444,12 +444,14 @@ def section_11_the_phase_4_list() -> None:
     N += 1
     # 16 from 14 Dec 2026: items 14 to 16 added on Tane's rulings on report 01a (8.2, 8.6, 7.6), dated in the report.
     # 17 from 22 Dec 2026: item 17 added on his ruling on the check before the merge (M1's point 3), dated in the report.
-    if len(listed) != 17:
+    # 19 from 23 Dec 2026: items 18 and 19 added on his word of that day, dated in the report.
+    if len(listed) != 19:
         FAILS.append(("phase_4_list", len(listed)))
-        print(f"FAIL the Phase 4 list holds {len(listed)} items, not 17")
+        print(f"FAIL the Phase 4 list holds {len(listed)} items, not 19")
     quoted("holds 13 production items", "the Phase 4 list")
     quoted("The list now holds 16", "the Phase 4 list")
     quoted("so the list holds 17", "the Phase 4 list")
+    quoted("so the list holds 19", "the Phase 4 list")
     said(WS00, "20 of 1,154 names", shown="20 of 1,154 names")
 
 
