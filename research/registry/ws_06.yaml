@@ -56,3 +56,431 @@ questions:
     report_path:
       - research/workstreams/ws_06/results/WS06-REV1M_sp500.json
       - research/workstreams/ws_06/results/WS06-REV1M_sp400.json
+
+  # THE OTHER 12 OF THE LIST, registered together on 23 Dec 2026, before any of
+  # them was built or run (a project decision). Words that hold for all 12:
+  #   C is the split-adjusted close, with no dividends in it. The newest close
+  #   is at most 14 days old, or the name has no value. A window counts the
+  #   name's own closes, up to the scoring day. "Month end" is a name's last
+  #   close of a calendar month; "this month" is the one the scoring day is in.
+  #   A higher value is the one predicted to do better.
+  # Each definition is the one CANDIDATES.md and candidate_shapes.py were
+  # committed with (ff94a20 and c2ce773), before WS06-REV1M was run. The names
+  # and ratings in Chen and Zimmermann's list are from its table SignalDoc.csv,
+  # release v2.1.0. HXZ is Hou, Xue and Zhang (2020), value-weighted, NYSE
+  # breakpoints, a month's hold.
+  - id: WS06-LOWVOL
+    name: Low total volatility over a year
+    hypothesis: >
+      The stocks of an index whose daily returns varied least over the last year
+      do better over the next 21 trading days than those that varied most. The
+      reason given in the papers is that many investors may not borrow, or like
+      a gamble, and so pay too much for the jumpy ones.
+    definition: >
+      Less the standard deviation (n - 1) of the last 252 daily changes of C. A
+      name needs 253 closes.
+    tier: A
+    reference: >
+      Baker, Bradley and Wurgler (2011), Financial Analysts Journal 67(1). In
+      Chen and Zimmermann's Open Source Asset Pricing it is the clear predictor
+      RealizedVol, "Realized (Total) Volatility", which cites Ang et al. (2006).
+      Theirs reads one month of daily returns, ours one year.
+    prior_evidence: >
+      For: Baker, Bradley and Wurgler (2011) find it among the 1,000 largest US
+      stocks. Against: HXZ, one month of days, 0.39% a month, t 1.18, so it
+      fails there. Novy-Marx (2016), one year of days: 0.35% a month before
+      adjusting for risk (t 1.25) and 0.80% after (t 3.70), and profitability
+      and value explain it, which are both controls here. The published effect
+      is mostly about risk, and the harness ranks plain returns: a known limit.
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400. Values from the month
+      entered in February 2017: 88 months. Against it: the S&P 500's headline
+      does not clear both bars at 5%; the mean IC is on the wrong side in
+      discovery or in validation; the incremental IC is on the wrong side; the
+      S&P 400's headline is on the wrong side.
+    reason_for_one_index: none
+    noise_seed: 6000102
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+  - id: WS06-SEASON
+    name: The same calendar month a year before
+    hypothesis: >
+      The stocks of an index that did best in the calendar month to be held, a
+      year earlier, do better over the next 21 trading days than those that did
+      worst in it.
+    definition: >
+      The return of one calendar month: C at the month end 11 months before this
+      month's, over C at the month end 12 months before it, - 1. For a hold
+      entered in June 2020, scored at the end of May, it is June 2019's return.
+    tier: A
+    reference: >
+      Heston and Sadka (2008), Journal of Financial Economics 87(2). In Chen and
+      Zimmermann's Open Source Asset Pricing it is the clear predictor
+      MomSeasonShort, "Return seasonality last year".
+    prior_evidence: >
+      For: HXZ 0.67% a month, t 3.43, among the strongest price signals there.
+      Against: the month it reads is one of the eleven that 12-1 month momentum
+      adds up (median rank correlation with it +0.30 in the S&P 500), and
+      momentum has been measured here and is not shown: S&P 500 -0.0230 (t
+      -0.91) in 2016 to 2021 and +0.0262 (t 0.94) in 2021 to 2026; S&P 400
+      -0.0236 (t -1.05) and +0.0141 (t 0.61) (registry ws-00.yaml).
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400. Values from the month
+      entered in February 2017: 88 months. About 80% of its top fifth is new
+      each month. Against it: as WS06-LOWVOL.
+    reason_for_one_index: none
+    noise_seed: 6000103
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+  - id: WS06-HIGH52
+    name: Nearness to the 52-week high
+    hypothesis: >
+      The stocks of an index that stand nearest their highest close of the last
+      year do better over the next 21 trading days than those furthest below it.
+      The reason given is that people are slow to pay more than a known high.
+    definition: >
+      The newest C over the highest C of the last 252 closes, the newest
+      included. A name needs 253 closes, as when the list was measured.
+    tier: A
+    reference: >
+      George and Hwang (2004), Journal of Finance 59(5). In Chen and
+      Zimmermann's Open Source Asset Pricing it is the likely predictor High52,
+      "52 week high".
+    prior_evidence: >
+      For: George and Hwang (2004), equal-weighted, 1963 to 2001. Against: HXZ
+      0.13% a month, t 0.38, so it fails there. It is a relative of momentum
+      (median rank correlation +0.63 in the S&P 500), which is not shown here:
+      S&P 500 -0.0230 (t -0.91) in 2016 to 2021 and +0.0262 (t 0.94) in 2021 to
+      2026; S&P 400 -0.0236 (t -1.05) and +0.0141 (t 0.61) (registry
+      ws-00.yaml).
+    predicted_sign: 1
+    rough_size: 0.005
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400. Values from the month
+      entered in February 2017: 88 months. Names at their high share the value
+      1, so a fifth can be cut by ticker. Against it: as WS06-LOWVOL.
+    reason_for_one_index: none
+    noise_seed: 6000104
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+  - id: WS06-REVIND
+    name: One-month reversal inside an industry
+    hypothesis: >
+      The stocks that fell the most last month against the other members of
+      their own industry do better over the next 21 trading days than those that
+      rose the most against them. News about a whole industry lasts; a stock
+      pushed away from its industry by hurried trading comes back.
+    definition: >
+      WS06-REV1M's value less its mean over the index's members of the month
+      that have one and share the name's two-digit SIC code, itself included,
+      where they are 5 or more. REV1M is -(C at this month end / C at the month
+      end before - 1). A name with no code, or with fewer than 5, has no value.
+    tier: B
+    reference: >
+      none in Chen and Zimmermann's list: it has the plain kind (STreversal) and
+      no reversal against the industry. The papers are Hameed and Mian (2015),
+      Journal of Financial and Quantitative Analysis 50(1-2), and Da, Liu and
+      Schaumburg (2014), Management Science 60(3).
+    prior_evidence: >
+      For: both papers find it larger than the plain kind, and there in large,
+      liquid stocks. Hameed and Mian's industry groups were not seen: two-digit
+      codes are our choice. Not among the HXZ rows read. Against: the plain kind
+      is weak in large stocks (HXZ 0.27% a month, t 1.40), costs more than it
+      earns, and WS06-REV1M is not shown here. The two rank the S&P 500's names
+      alike (median rank correlation +0.84). WS06-REV1M's report has a
+      sector-neutral row that is close to this question: this definition was
+      committed (ff94a20) before that report was made, and is not changed.
+    predicted_sign: 1
+    rough_size: 0.015
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400. Values from the month
+      entered in March 2016: 99 months, on 87% of the S&P 500's members and 81%
+      of the S&P 400's. About 78% of its top fifth is new each month. Against
+      it: the S&P 500's headline does not clear both bars at 0.5%; the mean IC
+      is on the wrong side in discovery or in validation; the incremental IC is
+      on the wrong side; the S&P 400's headline does not clear both bars at 5%.
+      The codes are today's, applied to the past (WS00-L1).
+    reason_for_one_index: none
+    noise_seed: 6000105
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+  - id: WS06-INDMOM
+    name: Industry momentum over six months
+    hypothesis: >
+      The stocks of the industries that did best over the last six months do
+      better over the next 21 trading days than those of the industries that did
+      worst, because news about an industry reaches prices slowly.
+    definition: >
+      The mean, over the index's members of the month that share the name's
+      two-digit SIC code and have a six-month return, of that return: C at this
+      month end over C at the month end six months before - 1. Equal weights, the
+      name itself included, 5 names or more. A name with no code, with fewer
+      than 5, or with no six-month return of its own has no value.
+    tier: A
+    reference: >
+      Moskowitz and Grinblatt (1999), Journal of Finance 54(4). In Chen and
+      Zimmermann's Open Source Asset Pricing it is the clear predictor IndMom,
+      "Industry Momentum": six months, two-digit codes, weighted by size where
+      ours is not.
+    prior_evidence: >
+      For: HXZ 0.68% a month, t 2.86. Against: a form of momentum (median rank
+      correlation +0.35 in the S&P 500), which is not shown here: S&P 500
+      -0.0230 (t -0.91) in 2016 to 2021 and +0.0262 (t 0.94) in 2021 to 2026;
+      S&P 400 -0.0236 (t -1.05) and +0.0141 (t 0.61) (registry ws-00.yaml).
+      Novy-Marx and Velikov (2016) find monthly industry momentum loses 0.29% a
+      month after costs.
+    predicted_sign: 1
+    rough_size: 0.015
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400. Values from the month
+      entered in August 2016: 94 months, on 87% of the S&P 500's members and 81%
+      of the S&P 400's. A whole industry has one value, so an industry at the
+      edge of a fifth is cut by ticker: its quintile, top fifth and turnover
+      rows are read with that in mind. The codes are today's, applied to the
+      past (WS00-L1). Against it: as WS06-LOWVOL.
+    reason_for_one_index: none
+    noise_seed: 6000106
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+  - id: WS06-GOLDEN
+    name: Distance of the 50-day average above the 200-day
+    hypothesis: >
+      The stocks of an index whose 50-day average close stands furthest above
+      their 200-day average do better over the next 21 trading days than those
+      whose 50-day average stands furthest below it.
+    definition: >
+      The mean of the last 50 closes over the mean of the last 200, - 1. Above
+      zero is a golden cross. A name needs 200 closes.
+    tier: B
+    reference: none
+    prior_evidence: >
+      A popular rule. For: Avramov, Kaplanski and Subrahmanyam (2021) find that
+      a 21-day average over a 200-day one predicts across US stocks, beyond
+      momentum (t 2.80 in 2001 to 2015, in the 2018 draft). One paper, on other
+      averages, with no result found for large stocks alone. Against: a relative
+      of momentum (median rank correlation +0.76 in the S&P 500), which is not
+      shown here: S&P 500 -0.0230 (t -0.91) in 2016 to 2021 and +0.0262 (t 0.94)
+      in 2021 to 2026; S&P 400 -0.0236 (t -1.05) and +0.0141 (t 0.61) (registry
+      ws-00.yaml).
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400. Values from the month
+      entered in November 2016: 91 months. Against it: as WS06-REVIND.
+    reason_for_one_index: none
+    noise_seed: 6000107
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+  - id: WS06-RSI
+    name: Low 14-day relative strength index
+    hypothesis: >
+      The stocks of an index that are the most oversold by the 14-day RSI do
+      better over the next 21 trading days than the most overbought.
+    definition: >
+      Less the 14-day RSI over the last 100 closes. Of their 99 daily steps in
+      price, the average rise and the average fall start as the means of the
+      first 14 and are carried on by Wilder's smoothing, (13 x the last average
+      + the new step) / 14. RSI is 100 x rise / (rise + fall). A name needs 100
+      closes; one whose price never moved has no value.
+    tier: B
+    reference: none
+    prior_evidence: >
+      A popular rule: buy the oversold. No peer-reviewed test across large US
+      stocks was found in two searches, which is not proof that there is none.
+      Against: it is close to one-month reversal (median rank correlation +0.85
+      in the S&P 500), and WS06-REV1M is not shown here.
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400. Values from the month
+      entered in June 2016: 96 months. About 71% of its top fifth is new each
+      month. Against it: as WS06-REVIND.
+    reason_for_one_index: none
+    noise_seed: 6000108
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+  - id: WS06-MACD
+    name: MACD line above its signal line
+    hypothesis: >
+      The stocks of an index whose MACD line stands furthest above its signal
+      line do better over the next 21 trading days than those whose line stands
+      furthest below it.
+    definition: >
+      Over the last 100 closes: the MACD line is the 12-day exponential average
+      less the 26-day one, the signal line is the 9-day exponential average of
+      that line, each started at its first value with weight 2 / (days + 1). The
+      value is (line - signal line) / C on the newest day. A name needs 100
+      closes.
+    tier: B
+    reference: none
+    prior_evidence: >
+      A popular rule: buy when the line is above its signal. Against: in the
+      2018 draft of Avramov, Kaplanski and Subrahmanyam (2021) it adds nothing
+      for next month's return (t 1.63 over 1977 to 2015, -0.39 in 2001 to 2015).
+      It follows the last few weeks where WS06-RSI and WS06-BOLL bet against
+      them (-0.51 and -0.72), so the three cannot all be right.
+    predicted_sign: 1
+    rough_size: 0.005
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400. Values from the month
+      entered in June 2016: 96 months. About 84% of its top fifth is new each
+      month. Against it: as WS06-REVIND.
+    reason_for_one_index: none
+    noise_seed: 6000109
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+  - id: WS06-BOLL
+    name: Low in the 20-day Bollinger band
+    hypothesis: >
+      The stocks of an index that stand furthest below their 20-day average, in
+      standard deviations, do better over the next 21 trading days than those
+      furthest above it.
+    definition: >
+      Less (the newest C - the mean of the last 20 closes) / the standard
+      deviation (n) of those 20 closes. A name needs 20 closes that are not all
+      the same.
+    tier: B
+    reference: none
+    prior_evidence: >
+      A popular rule: buy at the lower band. No peer-reviewed test across large
+      US stocks was found in two searches, which is not proof that there is
+      none. Against: it is a relative of one-month reversal (median rank
+      correlation +0.69 in the S&P 500), and WS06-REV1M is not shown here.
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400. Values from the month
+      entered in March 2016: 99 months. About 81% of its top fifth is new each
+      month. Against it: as WS06-REVIND.
+    reason_for_one_index: none
+    noise_seed: 6000110
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+  - id: WS06-LOWIVOL
+    name: Low idiosyncratic volatility last month
+    hypothesis: >
+      The stocks of an index whose daily returns last month were best explained
+      by the market's, with the least noise of their own, do better over the
+      next 21 trading days than those with the most.
+    definition: >
+      Less the standard deviation (n - 2) of what is left over when the name's
+      daily changes of C in this month are regressed on SPY's on the same days,
+      with a constant. 15 days or more. SPY's closes are the lab's total-return
+      ones; the name's have no dividends in them.
+    tier: B
+    reference: >
+      none that is a clear or likely predictor: in Chen and Zimmermann's list
+      this definition is IdioVolCAPM, "Idiosyncratic risk (CAPM)", rated
+      "indirect". The clear ones are on three factors (IdioVol3F) or a year of
+      days (IdioVolAHT). The paper is Ang, Hodrick, Xing and Zhang (2006),
+      Journal of Finance 61(1).
+    prior_evidence: >
+      For: Ang, Hodrick, Xing and Zhang (2006). Against: HXZ, on the market
+      alone as here, 0.48% a month, t 1.52, so it fails there; Bali and Cakici
+      (2008) find no robust relation. The harness ranks plain returns, where
+      much of the low-risk evidence is after adjusting for risk: a known limit.
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400. Values from the month
+      entered in February 2016: 100 months. About 59% of its top fifth is new
+      each month. Against it: as WS06-REVIND.
+    reason_for_one_index: none
+    noise_seed: 6000111
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+  - id: WS06-STEADY
+    name: A year of many small rises
+    hypothesis: >
+      The stocks of an index that rose on more days than they fell, over the
+      last year but its latest month, do better over the next 21 trading days
+      than those that fell on more. News that comes in small steps is noticed
+      late.
+    definition: >
+      The share of up days less the share of down days, over the 231 daily steps
+      from 252 to 21 trading days ago. A day with no change counts in neither
+      share and is in the total. A name needs 253 closes.
+    tier: B
+    reference: none
+    prior_evidence: >
+      Our own reading of Da, Gurun and Warachka (2014), Review of Financial
+      Studies 27(7), who find momentum much stronger where it came in many small
+      steps (4.92% over six months among large stocks after 1980, 7.17% among
+      small ones). They test it only together with the past return. Against: a
+      relative of momentum (median rank correlation +0.64 in the S&P 500), which
+      is not shown here: S&P 500 -0.0230 (t -0.91) in 2016 to 2021 and +0.0262
+      (t 0.94) in 2021 to 2026; S&P 400 -0.0236 (t -1.05) and +0.0141 (t 0.61)
+      (registry ws-00.yaml).
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400. Values from the month
+      entered in February 2017: 88 months. Many names can share a value, so a
+      fifth can be cut by ticker. Against it: as WS06-REVIND.
+    reason_for_one_index: none
+    noise_seed: 6000112
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+  - id: WS06-RESMOM
+    name: Momentum that the market does not explain
+    hypothesis: >
+      The stocks of an index that did best over the last year but its latest
+      month, once the market's part is taken out and for the noise they carry,
+      do better over the next 21 trading days than those that did worst.
+    definition: >
+      The name's last 36 monthly changes of C, month end to month end, this
+      month's the latest, are regressed on SPY's with a constant. Of what is
+      left over, the 11 months before this one are summed and divided by their
+      own standard deviation (n - 1). A name needs all 36 changes (37 month
+      ends). SPY's closes are the lab's total-return ones.
+    tier: B
+    reference: >
+      none as defined: Chen and Zimmermann's clear predictor ResidualMomentum,
+      "Momentum based on FF3 residuals", takes out three factors. Taking out SPY
+      alone is our change, because the day each factor value became public is not
+      in the lab. The paper is Blitz, Huij and Martens (2011), Journal of
+      Empirical Finance 18(3).
+    prior_evidence: >
+      For: HXZ, on three factors, 0.61% a month, t 3.72. Against: a form of
+      momentum (median rank correlation +0.78 in the S&P 500), which is not
+      shown here: S&P 500 -0.0230 (t -0.91) in 2016 to 2021 and +0.0262 (t 0.94)
+      in 2021 to 2026; S&P 400 -0.0236 (t -1.05) and +0.0141 (t 0.61) (registry
+      ws-00.yaml).
+    predicted_sign: 1
+    rough_size: 0.015
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400. Values from the month
+      entered in February 2019: 64 months, the fewest of the list, so only a
+      large effect could be seen. Against it: as WS06-REVIND.
+    reason_for_one_index: none
+    noise_seed: 6000113
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run

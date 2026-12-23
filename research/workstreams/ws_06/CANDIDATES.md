@@ -69,10 +69,15 @@ SIC codes are the ones in the lab's universe table: today's code applied to the
 past (known limit WS00-L1). The groups of 5 or more cover 87% of the S&P 500's
 name-months and 81 to 82% of the S&P 400's.
 
-## The tier check (23 Dec 2026): what it found, for the owner to rule on
+## The tier check (23 Dec 2026)
 
 Added after the list was committed, before any of these entries was registered.
 No definition is changed, and the tier column above is as first written.
+
+**Settled that day, a project decision:** tier A is LOWVOL, SEASON, HIGH52 and
+INDMOM. Tier B is REVIND, LOWIVOL, GOLDEN, RSI, MACD, BOLL, STEADY and RESMOM.
+All 12 are registered together. No paper read gives a reason why a tier B entry
+would work in one index only, so each says "none".
 
 Checked against `SignalDoc.csv` of Chen and Zimmermann's own repository
 (github.com/OpenSourceAP/CrossSection), release v2.1.0, 331 signals; SHA-256
