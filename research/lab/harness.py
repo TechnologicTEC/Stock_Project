@@ -733,6 +733,33 @@ def _measured_on(frame: pd.DataFrame, ics: dict) -> dict:
     return {"months": months, "name_months": int(len(rows)), "names_a_month": (len(rows) / months) if months else None}
 
 
+def _why_blank(rows: pd.DataFrame, min_names: int) -> str:
+    """Why one sector has a rank IC in no month (project decision, 23 Dec 2026): the reasons, each with its count of the
+    months the sector has a name in. Read from the names that have both a value and a return, as the IC is
+    (research.lab.stats.rank_ic). A row that has a figure is never asked."""
+    few, one_value, one_return, most = 0, 0, 0, 0
+    months = 0
+    for _, names in rows.groupby("date", sort=True):
+        months += 1
+        both = names[["value", "ret"]].apply(pd.to_numeric, errors="coerce").dropna()
+        if len(both) < min_names:
+            few, most = few + 1, max(most, len(both))
+        elif both["value"].nunique() < 2:
+            one_value += 1
+        else:
+            one_return += 1
+    reasons = [(few, f"fewer than {min_names} of its names have both a value and a return (the most is {most})"),
+               (one_value, "its names all have the same value, so there is nothing to rank"),
+               (one_return, "its names all have the same return, so there is nothing to rank")]
+    return "; ".join(f"in {'each' if count == months else count} of its {months} months {why}" for count, why in reasons if count)
+
+
+def _blank_lines(got: dict) -> list[str]:
+    """The line under a stability table that says why its blank by-sector rows are blank; none where no row is."""
+    blank = [f"sector: {name}: {found['why_blank']}" for name, found in got["by_sector"].items() if found.get("why_blank")]
+    return ["", f"Blank because there is no rank IC: {'. '.join(blank)}."] if blank else []
+
+
 def _measured_on_words(found: dict) -> str:
     average = "-" if found["names_a_month"] is None else f"{found['names_a_month']:.0f}"
     return f"{found['months']} months and {found['name_months']} name-months ({average} names a month on average)"
@@ -1162,6 +1189,9 @@ def evaluate(feature: Feature, config: Config) -> dict:
             incremental["ic"] = _summary(beyond_ics, config, horizon)
             incremental["measured_on"] = _measured_on(beyond, beyond_ics)
         by_sector = {sector: _summary(found, config, horizon) for sector, found in stats.ic_by_sector(part, min_names=config.min_names).items()}
+        for sector, found in by_sector.items():  # a blank row says why (project decision, 23 Dec 2026)
+            if not found["n_dates"]:
+                found["why_blank"] = _why_blank(part[part["sector"] == sector], config.min_names)
         sector_neutral, out_sector = stats.neutral(part, by="sector")
         sized = part.assign(size_group=stats.size_groups(part))
         size_neutral, out_size = stats.neutral(sized, by="size_group")
@@ -1590,7 +1620,7 @@ def markdown(report: dict) -> str:
         for title, part in (("split", "by_split"), ("block", "by_three_year_block"), ("market", "by_market_direction"), ("sector", "by_sector")):
             lines += [_ic_row(f"{title}: {name}", found) for name, found in got[part].items()]
         lines += [_ic_row("sector-neutral", got["sector_neutral"]["ic"]), _ic_row("size-neutral", got["size_neutral"]["ic"]),
-                  "", f"Names left out of the sector-neutral figure: {got['sector_neutral']['names_left_out']}; of the size-neutral: "
+                  *_blank_lines(got), "", f"Names left out of the sector-neutral figure: {got['sector_neutral']['names_left_out']}; of the size-neutral: "
                       f"{got['size_neutral']['names_left_out']}.", ""]
     cover = report["coverage"]
     lines += ["## 9. Coverage", "", f"All: {cover['all']['with_a_value']} of {cover['all']['names']} name-months have a value ({cover['all']['pct']}%).", ""]

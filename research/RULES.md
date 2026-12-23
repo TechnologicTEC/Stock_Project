@@ -122,7 +122,8 @@ and `research/PROGRAM.md` differ, ask. Moved here from the starter prompts on
   writing any time** (times were written ahead of it on 4, 5 and 7 Dec).
 - Before stopping at the end of a session, bring `HANDOFF.md`, `LOG.md` and
   `CHANGELOG.md` fully up to date, with one starter prompt for the next
-  session. A new `HANDOFF.md` replaces the old one: the old one is not
+  session, or with what comes next in place of the prompt (project decision,
+  23 Dec 2026). A new `HANDOFF.md` replaces the old one: the old one is not
   copied into the archive (the owner, 11 Dec 2026). Git keeps every version.
 
 ## Added on 7 Dec 2026
@@ -422,3 +423,18 @@ every session, the workstreams' above all.
 - **A PDF**: the page reader saves the file and cannot read it. Take the text
   out with `pdftotext` (it comes with Git, in Git Bash), and read the page
   itself where a table's rows come out of line.
+
+## How a tier is read off the list (project decisions, 23 Dec 2026)
+
+They settle places 1 to 3 of WS-06's seven new ones. The list is Chen and
+Zimmermann's Open Source Asset Pricing: `SignalDoc.csv` in their repository.
+`PROGRAM.md` Section 6.4 says what Tier A means and is not changed.
+
+- **The list's rating of the exact definition decides the tier.** A definition
+  the list has under its own name and rates neither clear nor likely is tier B,
+  whatever a close relative is rated. WS06-LOWIVOL is the example.
+- **Another window than the list's keeps the tier only if a paper uses that
+  window, and the entry cites it.** WS06-LOWVOL is the example: a year of days
+  is Novy-Marx's (2016).
+- **Where the list's words and its code differ, the code decides.** So a tier
+  is checked against the code, not the table alone.
