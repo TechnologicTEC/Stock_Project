@@ -1,70 +1,63 @@
 # WS-06 hand-over: price-based signals
 
-Written 23 Dec 2026, from 8:50pm NZ (from the clock), after the last of the 13
-entries was run. It replaces the one before it.
+Written 23 Dec 2026, from 9:31pm NZ (from the clock), after the findings report
+was committed (`9c7581e`). It replaces the one before it.
 
 ## Where it stands
 
+- **The findings report is written: `research/findings/ws_06.md`**, in Section
+  8's template. It holds the table of all 13 entries, which is no longer repeated
+  here.
 - **All 13 entries are done, each once in both indexes, and every one is "not
   shown".** None of the 26 reports is stamped. None is run again.
-- **No entry meets Section 6.4's rules for promotion**: each fails at the first
-  one, the S&P 500's headline. The largest t is 0.98 (WS06-BOLL), where the
-  lower of its two bars is 2.87.
+- **None is put forward for promotion or for the watchlist**, and the report
+  supports no change to the screener or the bots.
 - The program's count of tests goes from 42 to 54.
-- No findings report is written yet. Nothing is pushed.
+- Nothing is pushed.
 
-## The 13
+## What the hand-over before this one left out
 
-From each entry's two reports in `results/`, `<ENTRY-ID>_sp500.json` and
-`_sp400.json`. The hold is 21 trading days. The bars are at the entry's tier: 5%
-for A, 0.5% for B. The two sign columns and the incremental one say whether the
-predicted sign holds, with the mean IC: no verdict is taken from their size.
+It said that every entry is "not shown", which is true of the headlines at 21
+trading days. It did not say that **4 of the 52 judged rows at 63 and 126 trading
+days clear both bars at 5%**: SEASON in the S&P 500 at 126 (t -2.23) and in the
+S&P 400 at 63 (t -2.73), MACD in the S&P 400 at 63 (t -2.11), all three on the
+wrong side, and REVIND in the S&P 400 at 126 (t +2.59), on the predicted side.
+They are no part of a tier's rule. The report shows all four and concludes
+nothing from them. Nothing is proposed because of them.
 
-| Entry | Tier | Months | IC | t | Student's bar | Noise bar | Verdict | Sign, discovery | Sign, validation | Incremental IC | S&P 400: on the predicted side | S&P 400: clears both bars at 5% | New each month, 500 / 400 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| REV1M | A | 99 | +0.0152 | 0.85 | 1.98 | 2.26 | not shown | yes (+0.0222) | no (-0.0001) | yes (+0.0077) | yes (+0.0052) | not asked | 79% / 79% |
-| LOWVOL | A | 88 | +0.0126 | 0.45 | 1.99 | 2.18 | not shown | no (-0.0052) | yes (+0.0455) | yes (+0.0066) | yes (+0.0132) | not asked | 8% / 7% |
-| SEASON | A | 88 | -0.0195 | -1.21 | 1.99 | 2.23 | not shown | no (-0.0390) | yes (+0.0164) | no (-0.0192) | no (-0.0275) | not asked | 80% / 79% |
-| HIGH52 | A | 88 | +0.0089 | 0.35 | 1.99 | 2.19 | not shown | yes (+0.0020) | yes (+0.0217) | yes (+0.0139) | yes (+0.0086) | not asked | 48% / 44% |
-| REVIND | B | 99 | +0.0122 | 0.92 | 2.87 | 3.28 | not shown | yes (+0.0191) | no (-0.0030) | yes (+0.0068) | yes (+0.00005) | no | 78% / 77% |
-| INDMOM | A | 94 | +0.0164 | 0.95 | 1.99 | 2.25 | not shown | yes (+0.0176) | yes (+0.0139) | yes (+0.0167) | yes (+0.0036) | not asked | 36% / 37% |
-| GOLDEN | B | 91 | +0.0038 | 0.16 | 2.88 | 3.16 | not shown | yes (+0.0051) | yes (+0.0013) | yes (+0.0112) | no (-0.0020) | no | 22% / 23% |
-| RSI | B | 96 | +0.0123 | 0.74 | 2.87 | 3.18 | not shown | yes (+0.0204) | no (-0.0047) | yes (+0.0086) | yes (+0.0020) | no | 71% / 71% |
-| MACD | B | 96 | +0.0037 | 0.22 | 2.87 | 3.23 | not shown | yes (+0.0054) | yes (+0.0002) | no (-0.0047) | yes (+0.0043) | no | 83% / 83% |
-| BOLL | B | 99 | +0.0144 | 0.98 | 2.87 | 3.27 | not shown | yes (+0.0248) | no (-0.0084) | yes (+0.0111) | yes (+0.0046) | no | 81% / 81% |
-| LOWIVOL | B | 100 | +0.0122 | 0.71 | 2.87 | 3.28 | not shown | no (-0.0004) | yes (+0.0403) | yes (+0.0187) | yes (+0.0168) | no | 59% / 57% |
-| STEADY | B | 88 | +0.0054 | 0.27 | 2.88 | 3.17 | not shown | yes (+0.0025) | yes (+0.0107) | yes (+0.0060) | yes (+0.0063) | no | 21% / 23% |
-| RESMOM | B | 64 | -0.0083 | -0.32 | 2.91 | 2.89 | not shown | no (-0.0346) | yes (+0.0197) | no (-0.0056) | yes (+0.0096) | no | 31% / 33% |
+## How the report is made
 
-Where each figure is: `verdict_at_the_registered_tier` (t, `students_bar`,
-`noise_bar`, `reads`); `by_horizon/21/ic/mean`; `by_horizon/21/by_split`;
-`by_horizon/21/incremental/ic/mean`; the S&P 400's `the_sp400s_clause`;
-`turnover/mean`.
+- `python -m research.workstreams.ws_06.findings` writes it. It reads committed
+  files only and runs nothing again.
+- **To change a word, change `findings_words.md` and run the script.** The report
+  itself is not edited by hand: a test compares the two to the letter.
+- The words hold no figure. Each place names the exact path of its figure in its
+  file. The script writes nothing if a figure is typed by hand, or if a sentence
+  points to a row that has no verdict. An error, not a blank, where a file does
+  not hold what is asked.
+- `tests/research/ws_06/test_findings.py`, 106 tests, reads the report's tables
+  back and holds each cell to its result file by paths of its own.
+- Figures quoted from papers are copied from
+  `research/literature/ws-06-additions.md`. If a row there is renamed, the script
+  stops and says so.
+- **A commit of the words and the report alone gets the hook's short set, which
+  does not hold these tests.** They run with any code change, with a hand-over
+  and on GitHub. After such an edit they are run by hand.
 
-**What "not shown" means here.** On about 90 months a mean IC of roughly 0.024
-to 0.043 is needed for a t of 2 (`CANDIDATES.md`). The papers' effects in large
-stocks are mostly smaller. So these runs do not show that the ideas are worth
-nothing: they show nothing large enough to be seen.
+## The references
 
-## How the 12 were made
-
-- Registered together in `77cfa86`, before any was built. Tier A: LOWVOL,
-  SEASON, HIGH52, INDMOM. Tier B: REVIND, LOWIVOL, GOLDEN, RSI, MACD, BOLL,
-  STEADY, RESMOM (project decisions, 23 Dec 2026; the check behind them is in
-  `CANDIDATES.md`, "The tier check"). No tier B entry has a reason for one index.
-- The features and their tests are in `d266a4d`. On blank stubs 88 of the 121
-  tests of the features failed.
-- **Before any run, on closes only, each feature gave the list's own values**
-  (`candidate_shapes.py`) for every member month of both indexes, 50,953 and
-  40,400: the same names blank, every value equal to the last digit
-  (`results/features_match_*.json`, `41fadc0`).
-- Each run's files were committed before the next run. All ran on the pinned
-  engine, from a clean copy.
+All 17 papers in the report were looked up on 23 Dec 2026 (`citation-check`). 16
+are verified by an index, and one, Barroso and Wang (2021), is a working paper no
+index has: its own PDF was opened and agrees. The report's table says for each
+what was read. For a paper cited only as the source of an idea, no more than its
+record was checked.
 
 ## What is in the folders
 
 | File | What |
 |---|---|
+| `research/findings/ws_06.md` | The findings report |
+| `findings.py`, `findings_words.md` | What writes it, and its words |
 | `CANDIDATES.md` | The list, its definitions, the decisions on it and the tier check |
 | `candidate_shapes.py`, `results/candidate_shapes_*.json` | History, overlap and turnover of the ideas. No return |
 | `features_match.py`, `results/features_match_*.json` | The 12 features beside the list's own script. No return |
@@ -75,23 +68,9 @@ nothing: they show nothing large enough to be seen.
 | `tests/research/ws_06/` | The tests; `made_up.py` makes their closes |
 | `research/registry/ws_06.yaml` | The 13 entries, with their results |
 
-## For the findings report, under "Data"
+## Places where the rules, the skill or the code are unclear
 
-- Low-risk features (LOWVOL, LOWIVOL) are judged on plain returns.
-- SIC codes are today's, applied to the past (WS00-L1): REVIND, INDMOM. They
-  have values for about 87% and 81% of the members.
-- A feature's own closes have no dividends in them, where the papers' returns do.
-  SPY's, in LOWIVOL and RESMOM, have.
-- **Equal values cut by ticker.** INDMOM gives a whole industry one value and
-  STEADY gives many names the same one: at 21 days equal values cross the top
-  fifth's edge in 92 of 94 and 74 of 88 months in the S&P 500 (91 of 94 and 67 of
-  88 in the S&P 400). Their quintile, top fifth and turnover rows partly follow
-  the alphabet. The rank IC does not.
-- RESMOM has 64 months, the fewest: only a large effect could be seen.
-
-## New places where the rules, the skill or the code are unclear
-
-The 18 of the last hand-over are settled and are not repeated.
+1 to 7 are from the last hand-over; 8 to 10 are new.
 
 1. **The tier rule does not cover a definition that is on Chen and Zimmermann's
    list and rated neither clear nor likely, beside a close relative that is
@@ -110,17 +89,30 @@ The 18 of the last hand-over are settled and are not repeated.
    warning ("invalid value encountered in divide") and the report leaves the row
    blank. The headline is not touched.
 6. **The S&P 400's clause is a sign and nothing more.** REVIND reads "on the
-   predicted side: yes" on a mean IC of 0.00005.
+   predicted side: yes" on a mean IC of 0.00005. The findings report says that it
+   is, in effect, zero.
 7. **How a decision is to be worded.** `RULES.md` asks a new line to say "the
-   owner". This session's records say "a project decision" and give no starter
-   prompt, only what comes next, as decided for this workstream on 23 Dec 2026.
+   owner". This workstream's records say "a project decision" and give no starter
+   prompt, only what comes next, as decided for it on 23 Dec 2026.
+8. **Section 8 asks for figures that Section 6.4 says may not be cited**
+   (price-only, sector-neutral, fifths, blocks and more). Read here as: they are
+   in the tables, marked "no verdict", and no sentence rests on one.
+9. **In the S&P 400's reports the longer holds read two ways.** The first table
+   says "no verdict" for every row; the table of both bars says "yes" or "no" at
+   63 and 126 trading days. Read here as judged, by Section 6.4 ("The verdicts at
+   63 and 126 trading days stay").
+10. **Two counts of equal values in one report can differ.** For STEADY in the
+    S&P 400 the fifths' own count is 67 of 88 months and the one beside the
+    turnover is 68, because that one also counts names with no return. The report
+    uses the first. And a three-year block takes its name from an entry's first
+    year with a value, so "2023-2025" is a block that ends in May 2024.
 
 ## What comes next
 
-- The lead's check of the branch and the FDR step across the program. Each S&P
+- The lead's check of the branch, and the FDR step across the program. Each S&P
   500 report holds its input, `fdr_input/p`: the smallest of the 13 is 0.2807
   (SEASON, on the wrong side).
-- The findings report, `research/findings/ws_06.md`, is not started: whether and
-  when is open.
+- The red team's reading of the report. Its "Risks to these conclusions" names
+  the places to look at hard.
 - No further WS-06 entry is registered or proposed. Any new one, or a changed
   definition, is a new idea and a decision of its own.

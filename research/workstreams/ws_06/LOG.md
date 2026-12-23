@@ -123,3 +123,33 @@ Apple's split of 31 August 2020 is not read as a fall.
 
 **Open**
 - When the findings report is written, and the seven new places in `HANDOFF.md`.
+
+## 2026-12-23 · Part 5: the findings report (to 9:32pm NZ, from the clock)
+
+**Done**
+- `9c7581e` `research/findings/ws_06.md`, the script that writes it, its words and
+  its tests. The hook: 2,797 passed, 3 skipped, in 4 minutes 32 seconds.
+- The 17 papers it cites looked up: 16 verified by an index; Barroso and Wang
+  (2021), a working paper in no index, opened itself.
+- The hand-over and this entry: the commit that holds this line.
+
+**Found**
+- 4 of the 52 judged rows at 63 and 126 trading days clear both bars at 5%, 3 of
+  them on the wrong side. The last hand-over did not say so. They are in the
+  report, with nothing concluded from them. No entry was run again and none is
+  proposed.
+- No paper read supports a reason why SEASON, REVIND, INDMOM, GOLDEN, RSI, BOLL
+  or RESMOM is not shown. The report says so for each and offers none.
+
+**Went wrong**
+- The first version printed blanks for the three-year blocks of the entries that
+  start in 2017: the script asked for block names those reports do not have, and
+  the test hid it the same way. Found on reading the report through. The blocks
+  now carry each report's own names, a missing figure is an error in the script,
+  and a test fails on any blank.
+- One command was typed as a shell here-string, by reflex. The guard refused it
+  and nothing ran.
+
+**Open**
+- The lead's check of the branch, the FDR step, and the three new places in
+  `HANDOFF.md` (8 to 10).
