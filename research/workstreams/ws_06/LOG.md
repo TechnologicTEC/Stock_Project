@@ -87,3 +87,39 @@ Apple's split of 31 August 2020 is not read as a fall.
 **Waiting on the owner**
 - His ruling on the tiers of REVIND and LOWIVOL, and which entries are
   registered as a batch.
+
+## 2026-12-23 · Part 4: the other 12 entries, all run in both indexes: none is shown (6:02pm to 8:51pm NZ, from git and the clock)
+
+**Project decisions**
+- All 12 registered together, definitions unchanged. Tier A: LOWVOL, SEASON,
+  HIGH52, INDMOM. Tier B: REVIND, LOWIVOL, GOLDEN, RSI, MACD, BOLL, STEADY,
+  RESMOM. No paper read gives a reason for one index, so each tier B entry says
+  "none".
+- No findings report yet.
+
+**Done**
+- `77cfa86` the 12 entries. The hook: 2,559 passed, 3 skipped.
+- `d266a4d` the features, their tests, the run script and the comparison with
+  its rule. The hook: 2,691 passed, 3 skipped.
+- `41fadc0` the comparison, on closes only: every feature gives the values of
+  `candidate_shapes.py` for every member month of both indexes, to the last
+  digit.
+- The 24 runs, from 6:20pm to 8:48pm, one at a time in the list's order, each
+  one's files committed before the next. Each took between 4 and 6 and a half
+  minutes. The results are recorded up to `8d24883`.
+
+**Found**
+- All 12 read "not shown" in the S&P 500. In the S&P 400, SEASON and GOLDEN are
+  not on the predicted side; the others are; no tier B entry clears both bars at
+  5%. The table of all 13 is in `HANDOFF.md`.
+- Nothing is stamped, and no run stopped.
+
+**Went wrong**
+- One command was typed as a shell here-document, by reflex, while papers were
+  being looked up. The guard refused it and nothing ran.
+- INDMOM's two runs printed a numpy warning. It comes from sectors that are one
+  industry, where there is nothing to rank; those by-sector rows are blank and
+  the headline is not touched.
+
+**Open**
+- When the findings report is written, and the seven new places in `HANDOFF.md`.

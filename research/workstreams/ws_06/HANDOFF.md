@@ -1,162 +1,126 @@
 # WS-06 hand-over: price-based signals
 
-Written 23 Dec 2026, from 11:52am NZ (from the clock), at the end of the first
-session. It replaces the one written at the end of Part 1.
+Written 23 Dec 2026, from 8:50pm NZ (from the clock), after the last of the 13
+entries was run. It replaces the one before it.
 
 ## Where it stands
 
-- **The list is approved**: 13 tests, defined in `CANDIDATES.md`, all to be run
-  whatever the first ones show. The owner's rulings are at its top.
-- **WS06-REV1M, one-month reversal, is done: not shown.** One run in each index,
-  neither stamped. It is not run again.
-- **Nothing else is registered, and nothing is pushed.** The next entry waits
-  for the owner to see this one, and for the lead's rulings below.
-- The program's count of tests goes from 41 to 42 with it.
+- **All 13 entries are done, each once in both indexes, and every one is "not
+  shown".** None of the 26 reports is stamped. None is run again.
+- **No entry meets Section 6.4's rules for promotion**: each fails at the first
+  one, the S&P 500's headline. The largest t is 0.98 (WS06-BOLL), where the
+  lower of its two bars is 2.87.
+- The program's count of tests goes from 42 to 54.
+- No findings report is written yet. Nothing is pushed.
 
-## WS06-REV1M's result
+## The 13
 
-From `results/WS06-REV1M_sp500.md` and `WS06-REV1M_sp400.md` (and the `.json`
-beside each). 99 months in each index: January and February 2016 have no month
-to look back on.
+From each entry's two reports in `results/`, `<ENTRY-ID>_sp500.json` and
+`_sp400.json`. The hold is 21 trading days. The bars are at the entry's tier: 5%
+for A, 0.5% for B. The two sign columns and the incremental one say whether the
+predicted sign holds, with the mean IC: no verdict is taken from their size.
 
-| What Section 6.4 asks | It reads |
-|---|---|
-| The S&P 500's headline clears both bars at 5% | **Not shown**: mean rank IC +0.0152, t 0.85; Student's bar 1.98, noise bar 2.26 |
-| The predicted sign in discovery | yes (+0.0222) |
-| The predicted sign in validation | **no** (-0.0001) |
-| The incremental IC in the predicted direction | yes (+0.0077) |
-| The S&P 400 does not reverse | on the predicted side: yes (+0.0052) |
-| The FDR step's input | p 0.4652; the step is the lead's |
+| Entry | Tier | Months | IC | t | Student's bar | Noise bar | Verdict | Sign, discovery | Sign, validation | Incremental IC | S&P 400: on the predicted side | S&P 400: clears both bars at 5% | New each month, 500 / 400 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| REV1M | A | 99 | +0.0152 | 0.85 | 1.98 | 2.26 | not shown | yes (+0.0222) | no (-0.0001) | yes (+0.0077) | yes (+0.0052) | not asked | 79% / 79% |
+| LOWVOL | A | 88 | +0.0126 | 0.45 | 1.99 | 2.18 | not shown | no (-0.0052) | yes (+0.0455) | yes (+0.0066) | yes (+0.0132) | not asked | 8% / 7% |
+| SEASON | A | 88 | -0.0195 | -1.21 | 1.99 | 2.23 | not shown | no (-0.0390) | yes (+0.0164) | no (-0.0192) | no (-0.0275) | not asked | 80% / 79% |
+| HIGH52 | A | 88 | +0.0089 | 0.35 | 1.99 | 2.19 | not shown | yes (+0.0020) | yes (+0.0217) | yes (+0.0139) | yes (+0.0086) | not asked | 48% / 44% |
+| REVIND | B | 99 | +0.0122 | 0.92 | 2.87 | 3.28 | not shown | yes (+0.0191) | no (-0.0030) | yes (+0.0068) | yes (+0.00005) | no | 78% / 77% |
+| INDMOM | A | 94 | +0.0164 | 0.95 | 1.99 | 2.25 | not shown | yes (+0.0176) | yes (+0.0139) | yes (+0.0167) | yes (+0.0036) | not asked | 36% / 37% |
+| GOLDEN | B | 91 | +0.0038 | 0.16 | 2.88 | 3.16 | not shown | yes (+0.0051) | yes (+0.0013) | yes (+0.0112) | no (-0.0020) | no | 22% / 23% |
+| RSI | B | 96 | +0.0123 | 0.74 | 2.87 | 3.18 | not shown | yes (+0.0204) | no (-0.0047) | yes (+0.0086) | yes (+0.0020) | no | 71% / 71% |
+| MACD | B | 96 | +0.0037 | 0.22 | 2.87 | 3.23 | not shown | yes (+0.0054) | yes (+0.0002) | no (-0.0047) | yes (+0.0043) | no | 83% / 83% |
+| BOLL | B | 99 | +0.0144 | 0.98 | 2.87 | 3.27 | not shown | yes (+0.0248) | no (-0.0084) | yes (+0.0111) | yes (+0.0046) | no | 81% / 81% |
+| LOWIVOL | B | 100 | +0.0122 | 0.71 | 2.87 | 3.28 | not shown | no (-0.0004) | yes (+0.0403) | yes (+0.0187) | yes (+0.0168) | no | 59% / 57% |
+| STEADY | B | 88 | +0.0054 | 0.27 | 2.88 | 3.17 | not shown | yes (+0.0025) | yes (+0.0107) | yes (+0.0060) | yes (+0.0063) | no | 21% / 23% |
+| RESMOM | B | 64 | -0.0083 | -0.32 | 2.91 | 2.89 | not shown | no (-0.0346) | yes (+0.0197) | no (-0.0056) | yes (+0.0096) | no | 31% / 33% |
 
-So it does not meet the rules for promotion: the headline and the validation
-sign both fail. Its top fifth is 79% new each month; the harness puts the cost
-at 1.90% a year in the S&P 500 and 3.77% in the S&P 400.
+Where each figure is: `verdict_at_the_registered_tier` (t, `students_bar`,
+`noise_bar`, `reads`); `by_horizon/21/ic/mean`; `by_horizon/21/by_split`;
+`by_horizon/21/incremental/ic/mean`; the S&P 400's `the_sp400s_clause`;
+`turnover/mean`.
 
-**REVIND's definition was committed before this was run** (`ff94a20`), so the
-sector-neutral row in these reports changes nothing about it (the owner, 23 Dec).
+**What "not shown" means here.** On about 90 months a mean IC of roughly 0.024
+to 0.043 is needed for a t of 2 (`CANDIDATES.md`). The papers' effects in large
+stocks are mostly smaller. So these runs do not show that the ideas are worth
+nothing: they show nothing large enough to be seen.
+
+## How the 12 were made
+
+- Registered together in `77cfa86`, before any was built. Tier A: LOWVOL,
+  SEASON, HIGH52, INDMOM. Tier B: REVIND, LOWIVOL, GOLDEN, RSI, MACD, BOLL,
+  STEADY, RESMOM (project decisions, 23 Dec 2026; the check behind them is in
+  `CANDIDATES.md`, "The tier check"). No tier B entry has a reason for one index.
+- The features and their tests are in `d266a4d`. On blank stubs 88 of the 121
+  tests of the features failed.
+- **Before any run, on closes only, each feature gave the list's own values**
+  (`candidate_shapes.py`) for every member month of both indexes, 50,953 and
+  40,400: the same names blank, every value equal to the last digit
+  (`results/features_match_*.json`, `41fadc0`).
+- Each run's files were committed before the next run. All ran on the pinned
+  engine, from a clean copy.
 
 ## What is in the folders
 
 | File | What |
 |---|---|
-| `CANDIDATES.md` | The list, its definitions and the owner's rulings |
+| `CANDIDATES.md` | The list, its definitions, the decisions on it and the tier check |
 | `candidate_shapes.py`, `results/candidate_shapes_*.json` | History, overlap and turnover of the ideas. No return |
-| `rev1m_run.py` | WS06-REV1M's run script. Not run again |
-| `results/WS06-REV1M_*` | Its six files |
-| `research/literature/ws-06-additions.md` | Papers beyond the literature report (moved there by the lead) |
-| `research/lab/features/ws_06/rev1m.py` | The feature |
-| `tests/research/ws_06/` | 24 tests |
-| `research/registry/ws_06.yaml` | The entry, with its result |
+| `features_match.py`, `results/features_match_*.json` | The 12 features beside the list's own script. No return |
+| `rev1m_run.py`, `run_entry.py` | The run scripts. Not run again |
+| `results/WS06-*` | Six files an entry |
+| `research/literature/ws-06-additions.md` | Papers beyond the literature report |
+| `research/lab/features/ws_06/` | One file a feature; `parts.py` is what several share |
+| `tests/research/ws_06/` | The tests; `made_up.py` makes their closes |
+| `research/registry/ws_06.yaml` | The 13 entries, with their results |
 
-## What the next session needs first
+## For the findings report, under "Data"
 
-1. **The owner's word that the next entry may start.**
-2. ~~The lead's rulings on the places below.~~ Given on 23 Dec 2026
-   (`research/RULES.md`, "Added on 23 Dec 2026"). SIC codes and SPY's closes
-   are ready made, so entries 5, 6, 11 and 13 can be built.
-3. **His ruling on the tiers.** The check is made: `CANDIDATES.md`, "The tier
-   check". It proposes A for LOWVOL, SEASON, HIGH52 and INDMOM, and B for REVIND
-   (not on the list) and LOWIVOL (on it as IdioVolCAPM, rated neither clear nor
-   likely). The first look written here before was wrong on LOWVOL: it is there,
-   as RealizedVol.
+- Low-risk features (LOWVOL, LOWIVOL) are judged on plain returns.
+- SIC codes are today's, applied to the past (WS00-L1): REVIND, INDMOM. They
+  have values for about 87% and 81% of the members.
+- A feature's own closes have no dividends in them, where the papers' returns do.
+  SPY's, in LOWIVOL and RESMOM, have.
+- **Equal values cut by ticker.** INDMOM gives a whole industry one value and
+  STEADY gives many names the same one: at 21 days equal values cross the top
+  fifth's edge in 92 of 94 and 74 of 88 months in the S&P 500 (91 of 94 and 67 of
+  88 in the S&P 400). Their quintile, top fifth and turnover rows partly follow
+  the alphabet. The rank IC does not.
+- RESMOM has 64 months, the fewest: only a large effect could be seen.
 
-## Where the prompt, the rules, the skill and the code disagree, are unclear or slow a session down
+## New places where the rules, the skill or the code are unclear
 
-Fixed nowhere. For the lead, with the eight places already waiting (the owner, 23
-Dec 2026).
+The 18 of the last hand-over are settled and are not repeated.
 
-**Would change how a result reads**
+1. **The tier rule does not cover a definition that is on Chen and Zimmermann's
+   list and rated neither clear nor likely, beside a close relative that is
+   clear.** LOWIVOL was one (theirs: IdioVolCAPM, "indirect"; IdioVol3F, clear).
+   Settled as tier B for this entry only. The skill does not say it.
+2. **How far a window may differ and the idea still be theirs is not written.**
+   LOWVOL reads a year where their RealizedVol reads a month, and is tier A.
+3. **Their table can disagree with their code.** RealizedVol's written definition
+   speaks of residuals; its code takes the plain standard deviation. Who checks a
+   tier has to open the code.
+4. **`research/literature/ws-06-additions.md` is out of date on one point**: its
+   part on Chen and Zimmermann rests on the 2021 paper, which has not got the name
+   RealizedVol. The file is now outside this workstream's paths.
+5. **By-sector rows can be blank with no reason given.** For INDMOM a sector that
+   is one industry has one value, so it has no ranking. The run prints a numpy
+   warning ("invalid value encountered in divide") and the report leaves the row
+   blank. The headline is not touched.
+6. **The S&P 400's clause is a sign and nothing more.** REVIND reads "on the
+   predicted side: yes" on a mean IC of 0.00005.
+7. **How a decision is to be worded.** `RULES.md` asks a new line to say "the
+   owner". This session's records say "a project decision" and give no starter
+   prompt, only what comes next, as decided for this workstream on 23 Dec 2026.
 
-1. **A feature with a minus sign is judged on its wrong end.** The skill and
-   the registry allow a predicted sign of -1. The harness does not turn a
-   feature round, so its top fifth, the figure over SPY and the turnover would
-   be about the stocks predicted to do worst. The skill does not say to write
-   a feature so that higher is better. This workstream does.
-2. **Ties are broken by ticker.** The quintiles order equal values by name
-   (`research/lab/stats.py`, `_groups_on`). For a yes-or-no feature, such as a
-   golden cross, the top fifth is then the end of the alphabet. The skill does
-   not warn of it. GOLDEN is a distance for this reason. INDMOM has it too: a
-   whole industry has one value, so an industry at the edge of the top fifth is
-   cut by ticker, and its quintile, top fifth and turnover rows are read with
-   that in mind (the owner, 23 Dec 2026).
-3. **The sector-neutral row can show a later entry's answer.** WS06-REV1M's is
-   close to what WS06-REVIND asks. Nothing says how an entry close to a row
-   already seen is to be registered. Ruled for REVIND; not in general.
-4. **Tier A is "published and replicated", and the replications disagree.**
-   Ruled by the owner on 23 Dec (Chen and Zimmermann's list decides). It is not yet
-   in `PROGRAM.md` or the skill.
-5. **Low-risk papers are about return for the risk taken; the harness ranks
-   plain returns.** Low volatility could do what its papers say and read "not
-   shown".
+## What comes next
 
-**What a feature may read is not written down in one place**
-
-6. A feature is handed split-adjusted closes only: no dividends, volume, or
-   opening, high and low prices. The skill and the prompt do not say so. Volume
-   is in the raw files and does not reach a feature.
-7. The lab's source hands a feature no sector and no SIC code (the profile is
-   blank). A feature that needs one has to be passed the lab's own universe
-   table as a panel table. The rules speak of tables as "new data", so whether
-   this needs a request is unclear. The same for SPY's closes.
-8. The French factors have no "day it became public", which every table's date
-   must be. A feature cannot use them honestly until that is ruled.
-
-**Small things**
-
-9. The research tests run by hand took 5 minutes 56 seconds with files being
-   read beside them. The commit hook's runs of the same tests took 3 minutes 5
-   seconds to 4 minutes 4 seconds, all under the five-minute line.
-10. `CLAUDE.md` says commit only when the owner asks; `RULES.md` says commit after
-    each step. `RULES.md` was followed, on this branch only.
-11. The Claude app asks for a Claude line at the end of each commit. The
-    project forbids it. The project was followed.
-12. `research/requests/` does not exist yet. The first request makes it.
-13. One link in the literature report is dead (Moskowitz and Grinblatt, the
-    Wharton copy), and it says no paper bears on moving averages for ranking
-    stocks. One does (`research/literature/ws-06-additions.md`).
-14. The page reader cannot read a PDF. It saves the file, and the text has to
-    be taken out with `pdftotext`. That cost one round of five subagents.
-
-**Seen while the first entry was run**
-
-15. The lead's hand-over says a run takes under five minutes in each index.
-    These took about 6 and a half (S&P 500) and 5 and a half (S&P 400).
-16. One entry takes five commits by the skill (entry, feature, each index,
-    result), each with the hook's three to four minutes. With the runs that is
-    about half an hour an entry, so about six hours for the other 12.
-17. The skill's template has no field for the definition or the prior evidence.
-    `PROGRAM.md` Section 5 asks for the second. Both were added to the entry,
-    and the check accepts them.
-18. The table of dates whose holds do not overlap names January 2016 as the
-    fixed offset's first month. This feature has no value there: its first such
-    date is April 2016 at 63 days and July 2016 at 126. The count of dates beside it is right.
-
-## A starter prompt for the next session
-
-```
-You are the session for WS-06: price-based signals. Follow research/RULES.md.
-Work only in the worktree .claude/worktrees/ws-06-price, on its branch, with
-RESEARCH_DATA_ROOT set to the main folder's research/data.
-
-Read research/RULES.md, research/HANDOFF.md, then
-research/workstreams/ws_06/HANDOFF.md, the last entry of its LOG.md and
-CANDIDATES.md. Read the parts of research/PROGRAM.md that prompt 11.2 lists.
-If main has moved, merge main into the branch first: the lead's rulings on the
-places in HANDOFF.md reach you that way.
-
-WS06-REV1M is done (not shown) and is never run again.
-
-FIRST, before any entry is registered: check the tier of every other entry that
-CANDIDATES.md calls A against Chen and Zimmermann's list, quoting its name
-there. One that is not on it is tier B. Where Hou, Xue and Zhang disagree, say
-so in the prior evidence. Bring me the table, and which entries the lead's
-rulings now allow. Then STOP and wait for my word.
-
-THEN, on my word, the next entry or entries I name, one at a time, each by the
-evaluate-factor skill to the letter: register and commit, feature and tests
-first, the S&P 500, commit, the S&P 400, commit, the result recorded. No
-definition changes. If a run stops, a report is stamped, or a rule can't be
-followed as written, stop and bring it to me.
-
-At the end bring HANDOFF.md and LOG.md up to date and stop. No push.
-```
+- The lead's check of the branch and the FDR step across the program. Each S&P
+  500 report holds its input, `fdr_input/p`: the smallest of the 13 is 0.2807
+  (SEASON, on the wrong side).
+- The findings report, `research/findings/ws_06.md`, is not started: whether and
+  when is open.
+- No further WS-06 entry is registered or proposed. Any new one, or a changed
+  definition, is a new idea and a decision of its own.
