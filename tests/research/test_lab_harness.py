@@ -658,6 +658,61 @@ def test_the_sector_neutral_and_size_neutral_versions_say_how_many_names_they_le
     assert sorted(one["by_sector"]) == ["Tech", "Utilities"]
 
 
+# --- why a by-sector row is blank (project decision, 23 Dec 2026, on the fifth of WS-06's seven new places) --------
+
+def _sectors_with(small: int) -> dict:
+    """The last `small` names are Utilities, the rest Tech, in every month."""
+    return {(month.label, key): ("Utilities" if i >= len(NAMES) - small else "Tech") for month in VALIDATION for i, key in enumerate(NAMES)}
+
+
+def _stability(text: str, hold: int = 21) -> str:
+    return text.split("## 8. Stability")[1].split(f"### {hold} trading days")[1].split("\n##")[0]
+
+
+def test_a_sector_with_too_few_names_says_so_and_a_row_with_a_figure_says_nothing():
+    report = harness.evaluate(_noise(), _config(VALIDATION, sectors=_sectors_with(5)))
+
+    for hold in (21, 63):                                              # a hold whose t is left out has the same rows
+        rows = report["by_horizon"][hold]["by_sector"]
+        months = report["by_horizon"][hold]["months"]["counted"]
+        assert rows["Utilities"]["mean"] is None
+        assert rows["Utilities"]["why_blank"] == (f"in each of its {months} months fewer than 20 of its names have both a value and a return "
+                                                  "(the most is 5)")
+        assert rows["Tech"]["mean"] is not None and "why_blank" not in rows["Tech"]
+    said = _stability(harness.markdown(report))
+    assert "Blank because there is no rank IC: sector: Utilities: in each of its 8 months fewer than 20 of its names" in said
+    assert "sector: Tech: " not in said
+
+
+def test_a_sector_whose_names_all_have_one_value_says_that_and_not_that_it_is_small():
+    rng = np.random.default_rng(3)
+    feature = interface.Feature(_label(), lambda view, as_of: pd.Series(
+        [float(rng.normal()) if i < 20 else 7.0 for i in range(len(NAMES))], index=NAMES))
+
+    report = harness.evaluate(feature, _config(VALIDATION, horizons=(21,)))
+
+    rows = report["by_horizon"][21]["by_sector"]
+    assert rows["Utilities"]["why_blank"] == "in each of its 8 months its names all have the same value, so there is nothing to rank"
+    assert "why_blank" not in rows["Tech"]
+    assert "sector: Utilities: in each of its 8 months its names all have the same value" in _stability(harness.markdown(report))
+
+
+def test_a_sector_blank_for_one_reason_in_some_months_and_another_in_the_rest_gives_both_with_their_counts():
+    small = {month.label for month in VALIDATION[:3]}
+    feature = interface.Feature(_label(), lambda view, as_of: pd.Series(
+        [float(i) if i < 20 else np.nan if view.month.label in small and i < 30 else 7.0 for i in range(len(NAMES))], index=NAMES))
+
+    report = harness.evaluate(feature, _config(VALIDATION, horizons=(21,)))
+
+    assert report["by_horizon"][21]["by_sector"]["Utilities"]["why_blank"] == (
+        "in 3 of its 8 months fewer than 20 of its names have both a value and a return (the most is 10); "
+        "in 5 of its 8 months its names all have the same value, so there is nothing to rank")
+
+
+def test_a_report_with_no_blank_sector_row_has_no_such_line():
+    assert "Blank because" not in harness.markdown(harness.evaluate(_noise(), _config(VALIDATION, horizons=(21,))))
+
+
 # --- known factors ------------------------------------------------------------------------------------------------
 
 FACTOR_SOURCE = {"library": "the Kenneth French Data Library", "downloaded_utc": "2026-12-07T22:49:43+00:00",

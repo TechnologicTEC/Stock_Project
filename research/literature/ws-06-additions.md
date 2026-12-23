@@ -78,10 +78,37 @@ one year of daily returns; quintiles, value-weighted, 1968 to 2015.
 
 ## Chen and Zimmermann (2022), Open Source Cross-Sectional Asset Pricing
 
-Read: the Federal Reserve working paper 2021-037. Short-term reversal and
+Read first: the Federal Reserve working paper 2021-037. Short-term reversal and
 return seasonality are in its table of clear predictors; the 52-week high and
 the CAPM beta are "likely". Its table of figures came out of the PDF with rows
 out of line, so none of its t-statistics is quoted.
+
+**Corrected 23 Dec 2026. The 2021 paper is not the list as it stands.** The
+list is the table `SignalDoc.csv` in the authors' own repository
+(github.com/OpenSourceAP/CrossSection). It has a name WS-06 did not find in
+the paper, RealizedVol, and its column "Predictability in OP" holds the rating.
+Read again for this note: release v2.1.0, 331 signals, SHA-256 begins
+`0ceb11020c2138c2`.
+
+| Signal | Rating | Its written definition | Window |
+|---|---|---|---|
+| STreversal | `1_clear` | last month's return | a month |
+| MomSeasonShort | `1_clear` | the same month's return the year before | a month |
+| IndMom | `1_clear` | six-month return of the two-digit industry, by size | six months |
+| High52 | `2_likely` | price over the highest of the last 12 months | a year |
+| RealizedVol | `1_clear` | "residuals from CAPM regressions" | a month of days |
+| IdioVol3F | `1_clear` | residuals from three factors | a month of days |
+| IdioVolAHT | `1_clear` | residuals from CAPM | a year of days |
+| IdioVolCAPM | `indirect` | residuals from CAPM | a month of days |
+
+- **RealizedVol's words and code differ.** The words are IdioVolCAPM's, about
+  residuals. The code (`ZZ0_RealizedVol_IdioVol3F_ReturnSkew3F.py`) takes the
+  plain standard deviation of the daily returns: total volatility. The code
+  decides (`research/RULES.md`, "How a tier is read off the list").
+- **A year of days for total volatility** is Novy-Marx's (2016) window, above.
+  WS06-LOWVOL reads that window and cites him in its entry, so it stays tier A.
+- **The market alone over a month of days** is IdioVolCAPM, which is rated
+  neither clear nor likely. So WS06-LOWIVOL is tier B.
 
 ## Read in abstract only
 
