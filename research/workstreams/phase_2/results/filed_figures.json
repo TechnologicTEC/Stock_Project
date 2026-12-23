@@ -1,0 +1,56 @@
+{
+  "what_it_is": "\nMAKES THE LAB'S TABLE OF FILED FIGURES, once, for both indexes (research/plans/filed-figures-design.md, approved 23 Dec 2026). NO\nRETURN IS READ, NO CALL IS MADE. It writes, through the results door, so nothing is ever written over:\n\n  panels/phase2/filed_figures_<index>.parquet   every figure of every set of filings that stands for a member (research.lab\n                                                .filed_figures.figures_of), dated the day it became public\n  panels/phase2/filed_for_<index>.parquet       whose filings stand for each member in each month of the membership table, the\n                                                months after May 2024 too: they are inputs, and the lockbox is on returns\n  results/filed_figures.json                    the record that names the four files by their hashes, which the lab's settings\n                                                hold them to (research.lab.feature_tables), and the counts below\n\nMarket caps need no file: they are read from the universe table, held already by results/feature_tables.json.\n\nCOUNTED IN THE RECORD, each one a thing the rules settle without saying so. None stops the run:\n  - reports with an acceptance time, and how many were accepted after the day they are dated as filed;\n  - periods for which two different values became public on the same day: the first in SEC's order is kept;\n  - figures whose period ends after the day they became public: a mistake in the filing;\n  - member months with no company number, or whose companies have no facts file;\n  - facts from transition reports (10-KT, 10-QT), which are not among the forms read.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_figures_make\n",
+  "no_return_read": true,
+  "filed_figures": {
+    "sp500": {
+      "file": "filed_figures_sp500.parquet",
+      "sha256": "e43c239518ff8470e5d804156f3713560d1dcb8e5b984de5a1fd5840ba606350",
+      "rows": 1379381
+    },
+    "sp400": {
+      "file": "filed_figures_sp400.parquet",
+      "sha256": "bca137f9888b87ad05d43f3186c7579e53f2cab231ac82c26425dcaa7c060d44",
+      "rows": 1483056
+    }
+  },
+  "filed_for": {
+    "sp500": {
+      "file": "filed_for_sp500.parquet",
+      "sha256": "d0481b017d4beb6de96f524e9b9cad27bffd1136005924e5962e4a8a20680cb3",
+      "rows": 66470
+    },
+    "sp400": {
+      "file": "filed_for_sp400.parquet",
+      "sha256": "564defb5c4491afd0391dcba7d3cb007282d55e22045e01689fb2f7805e3afbc",
+      "rows": 52800
+    }
+  },
+  "counts": {
+    "sp500": {
+      "sets of filings": 726,
+      "member months": 66547,
+      "member months with no company number": 77,
+      "member months with no facts file": 67,
+      "facts from transition reports, not read": 1789,
+      "figures whose period ends after they became public": 88,
+      "no facts file": 2,
+      "periods with two values on one day": 5,
+      "reports": 42705,
+      "reports accepted after their filing day": 8,
+      "reports with an acceptance time": 29731
+    },
+    "sp400": {
+      "sets of filings": 898,
+      "member months": 52800,
+      "member months with no company number": 0,
+      "member months with no facts file": 326,
+      "facts from transition reports, not read": 2584,
+      "figures whose period ends after they became public": 140,
+      "no facts file": 3,
+      "periods with two values on one day": 7,
+      "reports": 48121,
+      "reports accepted after their filing day": 9,
+      "reports with an acceptance time": 39603
+    }
+  }
+}

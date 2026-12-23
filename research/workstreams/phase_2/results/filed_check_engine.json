@@ -1,0 +1,1382 @@
+{
+  "what": "the items shared with one.pit, value by value; the method is the script's own text",
+  "no_return_read": true,
+  "sets_of_filings": 1326,
+  "compared": 224034,
+  "passes": true,
+  "by_item": {
+    "equity": {
+      "the same": 39967,
+      "rule 1": 11
+    },
+    "assets": {
+      "the same": 42373,
+      "rule 1": 11
+    },
+    "long_term_debt": {
+      "the same": 20442,
+      "item list": 7149,
+      "rule 1": 6
+    },
+    "revenue": {
+      "rule 2": 841,
+      "the same": 18586,
+      "item list": 1392,
+      "the table has none": 385
+    },
+    "gross_profit": {
+      "the table has none": 984,
+      "item list": 256,
+      "the same": 10184,
+      "rule 2": 546
+    },
+    "net_income": {
+      "the same": 22393,
+      "rule 2": 896,
+      "item list": 606,
+      "the table has none": 164
+    },
+    "shares_engine_tag": {
+      "the same": 26780,
+      "rule 1": 6
+    },
+    "liabilities": {
+      "the same": 30046,
+      "rule 1": 10
+    }
+  },
+  "unexplained": [],
+  "rule_2_by_size": {
+    "over 10%": 778,
+    "2% to 10%": 1059,
+    "1% to 2%": 446
+  },
+  "rule_2_largest": [
+    {
+      "item": "net_income",
+      "verdict": "rule 2",
+      "filings": "0001321732",
+      "period_end": "2017-06-30",
+      "engine": -8166000.0,
+      "table": 9185000.0,
+      "table_tag": "NetIncomeLoss",
+      "engine_tags": [
+        "NetIncomeLoss"
+      ]
+    },
+    {
+      "item": "revenue",
+      "verdict": "rule 2",
+      "filings": "0000922621",
+      "period_end": "2016-09-30",
+      "engine": 1573398000.0,
+      "table": -1860474000.0,
+      "table_tag": "Revenues",
+      "engine_tags": [
+        "Revenues"
+      ]
+    },
+    {
+      "item": "net_income",
+      "verdict": "rule 2",
+      "filings": "0001604028",
+      "period_end": "2015-09-30",
+      "engine": 7777000.0,
+      "table": -6402000.0,
+      "table_tag": "NetIncomeLoss",
+      "engine_tags": [
+        "NetIncomeLoss"
+      ]
+    },
+    {
+      "item": "net_income",
+      "verdict": "rule 2",
+      "filings": "0001681459",
+      "period_end": "2017-09-30",
+      "engine": 342900000.0,
+      "table": -259911900.0,
+      "table_tag": "NetIncomeLoss",
+      "engine_tags": [
+        "NetIncomeLoss"
+      ]
+    },
+    {
+      "item": "net_income",
+      "verdict": "rule 2",
+      "filings": "0001321732",
+      "period_end": "2017-09-30",
+      "engine": -6822000.0,
+      "table": 10529000.0,
+      "table_tag": "NetIncomeLoss",
+      "engine_tags": [
+        "NetIncomeLoss"
+      ]
+    },
+    {
+      "item": "revenue",
+      "verdict": "rule 2",
+      "filings": "0000922864",
+      "period_end": "2021-06-30",
+      "engine": 334326000.0,
+      "table": -211687000.0,
+      "table_tag": "Revenues",
+      "engine_tags": [
+        "Revenues"
+      ]
+    },
+    {
+      "item": "net_income",
+      "verdict": "rule 2",
+      "filings": "0001564708",
+      "period_end": "2016-06-30",
+      "engine": -289000000.0,
+      "table": 179000000.0,
+      "table_tag": "NetIncomeLoss",
+      "engine_tags": [
+        "NetIncomeLoss"
+      ]
+    },
+    {
+      "item": "net_income",
+      "verdict": "rule 2",
+      "filings": "0000030625",
+      "period_end": "2017-12-31",
+      "engine": -1594000.0,
+      "table": 2652000.0,
+      "table_tag": "NetIncomeLoss",
+      "engine_tags": [
+        "NetIncomeLoss"
+      ]
+    },
+    {
+      "item": "net_income",
+      "verdict": "rule 2",
+      "filings": "0001321732",
+      "period_end": "2017-03-31",
+      "engine": -6423000.0,
+      "table": 10928000.0,
+      "table_tag": "NetIncomeLoss",
+      "engine_tags": [
+        "NetIncomeLoss"
+      ]
+    },
+    {
+      "item": "net_income",
+      "verdict": "rule 2",
+      "filings": "0001616862",
+      "period_end": "2017-06-30",
+      "engine": -3900000.0,
+      "table": 6900000.0,
+      "table_tag": "NetIncomeLoss",
+      "engine_tags": [
+        "NetIncomeLoss"
+      ]
+    }
+  ],
+  "flows_the_table_lacks": [
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000001800",
+      "period_end": "2015-03-31",
+      "engine": 10780000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000001800",
+      "period_end": "2015-06-30",
+      "engine": 10945000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000001800",
+      "period_end": "2015-09-30",
+      "engine": 11074000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000001800",
+      "period_end": "2015-12-31",
+      "engine": 11057000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000001800",
+      "period_end": "2016-03-31",
+      "engine": 10998000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000001800",
+      "period_end": "2016-06-30",
+      "engine": 11098000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000001800",
+      "period_end": "2016-09-30",
+      "engine": 11218000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000001800",
+      "period_end": "2017-03-31",
+      "engine": 11447000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000001800",
+      "period_end": "2017-06-30",
+      "engine": 11618000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000001800",
+      "period_end": "2017-09-30",
+      "engine": 12212000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000001800",
+      "period_end": "2018-03-31",
+      "engine": 14048000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008411",
+      "period_end": "2015-03-31",
+      "engine": 745483000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008411",
+      "period_end": "2015-06-30",
+      "engine": 792023000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008411",
+      "period_end": "2015-09-30",
+      "engine": 836686000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008411",
+      "period_end": "2015-12-31",
+      "engine": 802213000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008411",
+      "period_end": "2016-03-31",
+      "engine": 788921000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008411",
+      "period_end": "2016-06-30",
+      "engine": 743467000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008411",
+      "period_end": "2016-09-30",
+      "engine": 613818000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008670",
+      "period_end": "2015-03-31",
+      "engine": 4646200000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008670",
+      "period_end": "2015-06-30",
+      "engine": 4510800000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008670",
+      "period_end": "2015-09-30",
+      "engine": 4570500000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008670",
+      "period_end": "2015-12-31",
+      "engine": 4624700000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008670",
+      "period_end": "2016-03-31",
+      "engine": 4720600000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008670",
+      "period_end": "2016-06-30",
+      "engine": 4827600000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008670",
+      "period_end": "2016-09-30",
+      "engine": 4933400000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008670",
+      "period_end": "2016-12-31",
+      "engine": 5028400000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008670",
+      "period_end": "2017-03-31",
+      "engine": 5092300000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008670",
+      "period_end": "2017-09-30",
+      "engine": 5149300000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008670",
+      "period_end": "2017-12-31",
+      "engine": 5218500000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008670",
+      "period_end": "2018-03-31",
+      "engine": 5334300000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008670",
+      "period_end": "2018-12-31",
+      "engine": 5856900000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008670",
+      "period_end": "2019-03-31",
+      "engine": 5976900000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "revenue",
+      "verdict": "the table has none",
+      "filings": "0000008818",
+      "period_end": "2018-06-30",
+      "engine": 7045400000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "Revenues",
+        "SalesRevenueNet"
+      ]
+    },
+    {
+      "item": "revenue",
+      "verdict": "the table has none",
+      "filings": "0000008818",
+      "period_end": "2018-09-29",
+      "engine": 7125600000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "Revenues",
+        "SalesRevenueNet"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008868",
+      "period_end": "2018-06-30",
+      "engine": 3451400000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008868",
+      "period_end": "2018-09-30",
+      "engine": 3469400000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008868",
+      "period_end": "2019-06-30",
+      "engine": 2928500000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000008868",
+      "period_end": "2019-09-30",
+      "engine": 2762500000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "revenue",
+      "verdict": "the table has none",
+      "filings": "0000009389",
+      "period_end": "2018-06-30",
+      "engine": 11541000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "SalesRevenueNet"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000009389",
+      "period_end": "2015-06-30",
+      "engine": 1350600000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000009389",
+      "period_end": "2015-09-30",
+      "engine": 1324200000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000009389",
+      "period_end": "2016-06-30",
+      "engine": 1295700000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000009389",
+      "period_end": "2016-09-30",
+      "engine": 1321700000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000009389",
+      "period_end": "2017-06-30",
+      "engine": 1599000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000009389",
+      "period_end": "2017-09-30",
+      "engine": 1682000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000009389",
+      "period_end": "2018-06-30",
+      "engine": 1837000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000009389",
+      "period_end": "2018-09-30",
+      "engine": 1848000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000009389",
+      "period_end": "2019-06-30",
+      "engine": 1767000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000009389",
+      "period_end": "2019-09-30",
+      "engine": 1769000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000014272",
+      "period_end": "2015-06-30",
+      "engine": 12550000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000014272",
+      "period_end": "2015-09-30",
+      "engine": 12608000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000014272",
+      "period_end": "2016-06-30",
+      "engine": 13311000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000014272",
+      "period_end": "2016-09-30",
+      "engine": 13956000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000014272",
+      "period_end": "2017-06-30",
+      "engine": 14729000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000014272",
+      "period_end": "2017-09-30",
+      "engine": 14794000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000014272",
+      "period_end": "2018-06-30",
+      "engine": 15146000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000014272",
+      "period_end": "2018-09-30",
+      "engine": 15507000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000016732",
+      "period_end": "2015-02-01",
+      "engine": 2818000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000016732",
+      "period_end": "2015-05-03",
+      "engine": 2824000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000016732",
+      "period_end": "2015-08-02",
+      "engine": 2805000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000016732",
+      "period_end": "2015-11-01",
+      "engine": 2777000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000016732",
+      "period_end": "2016-01-31",
+      "engine": 2868000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000016732",
+      "period_end": "2016-05-01",
+      "engine": 2846000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000016732",
+      "period_end": "2016-07-31",
+      "engine": 2780000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000016732",
+      "period_end": "2016-10-30",
+      "engine": 2866000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000016732",
+      "period_end": "2017-01-29",
+      "engine": 2872000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000016732",
+      "period_end": "2017-04-30",
+      "engine": 2890000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000016732",
+      "period_end": "2017-10-29",
+      "engine": 3001000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000016732",
+      "period_end": "2018-01-28",
+      "engine": 2942000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000016732",
+      "period_end": "2018-04-29",
+      "engine": 2882000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000018230",
+      "period_end": "2015-03-31",
+      "engine": 12437000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000018230",
+      "period_end": "2015-06-30",
+      "engine": 12064000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000018230",
+      "period_end": "2015-09-30",
+      "engine": 11271000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000018230",
+      "period_end": "2015-12-31",
+      "engine": 10405000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000018230",
+      "period_end": "2016-03-31",
+      "engine": 9245000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000018230",
+      "period_end": "2016-06-30",
+      "engine": 8650000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000018230",
+      "period_end": "2016-09-30",
+      "engine": 8255000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000018230",
+      "period_end": "2017-03-31",
+      "engine": 7878000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000018230",
+      "period_end": "2017-06-30",
+      "engine": 8522000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000018230",
+      "period_end": "2017-09-30",
+      "engine": 9666000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000018230",
+      "period_end": "2018-06-30",
+      "engine": 13826000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "revenue",
+      "verdict": "the table has none",
+      "filings": "0000018349",
+      "period_end": "2020-09-30",
+      "engine": 872595000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "Revenues"
+      ]
+    },
+    {
+      "item": "revenue",
+      "verdict": "the table has none",
+      "filings": "0000021076",
+      "period_end": "2019-03-31",
+      "engine": 6278000000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "Revenues"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000022444",
+      "period_end": "2015-02-28",
+      "engine": 777011000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000022444",
+      "period_end": "2015-05-31",
+      "engine": 829671000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000022444",
+      "period_end": "2015-08-31",
+      "engine": 775402000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000022444",
+      "period_end": "2015-11-30",
+      "engine": 746798000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000022444",
+      "period_end": "2016-02-29",
+      "engine": 660205000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000022444",
+      "period_end": "2016-05-31",
+      "engine": 599727000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000022444",
+      "period_end": "2016-11-30",
+      "engine": 602210000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000022444",
+      "period_end": "2017-02-28",
+      "engine": 615628000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000022444",
+      "period_end": "2017-05-31",
+      "engine": 602920000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000022444",
+      "period_end": "2017-11-30",
+      "engine": 565613000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000022444",
+      "period_end": "2018-02-28",
+      "engine": 544541000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000023217",
+      "period_end": "2015-02-22",
+      "engine": 3301300000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000023217",
+      "period_end": "2015-05-31",
+      "engine": 3308500000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000023217",
+      "period_end": "2015-08-30",
+      "engine": 3313800000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000023217",
+      "period_end": "2015-11-29",
+      "engine": 3262200000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000023217",
+      "period_end": "2016-02-28",
+      "engine": 3242600000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    },
+    {
+      "item": "gross_profit",
+      "verdict": "the table has none",
+      "filings": "0000023217",
+      "period_end": "2016-05-29",
+      "engine": 3090800000.0,
+      "table": null,
+      "table_tag": null,
+      "engine_tags": [
+        "GrossProfit"
+      ]
+    }
+  ]
+}
