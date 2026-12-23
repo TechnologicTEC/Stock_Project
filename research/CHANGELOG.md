@@ -10417,3 +10417,37 @@ now handed over. `one.pit`, the engine, the controls and the baseline did not ch
 
 **Found**: five points no rule settles, `research/reports/02b-filed-figures.md`, Section 5.
 No rule was changed for any of them.
+
+## 2026-12-24 (THE FIVE POINTS on the filed figures: ruled on, built, checked; six wrong figures no rule covers)
+
+**Project decisions**: "All five points of report 02b, Section 5, are approved as
+suggested, with these additions":
+1. "Two bases. Only versions public by the day the figure is dated are compared: a later
+   filing never blanks an earlier day. Where the figure is blanked, no later tag fills it.
+   Revenue alone may use its last full year, from the same tag. Count how often there is no
+   second version to compare, by item, and state it as a known limit."
+2. "A period that ends after the day it became public is not read."
+3. "Words only: the meaning of a bank's revenue goes in the skill. An entry that uses
+   revenue says what it does with banks."
+4. "The mark on a blank also uses only what was public by that day. A feature may read as
+   zero only a blank without the mark, and only where its registered definition says so."
+5. "Transition reports are a known limit."
+
+And: "The dropped goods-only cost tag stays dropped. Gross profit's thinner years, 2016 to
+2018, are a known limit: an entry that uses it gives its coverage by year." Two checks were
+added, no lookahead and what is still extreme.
+
+**Built.** `research/lab/filed_figures.py` (`two bases` rows, the marks, `DROPPED`), the
+helper's column `may_be_zero`, the skill's words, and the tables made again. The files of 23
+Dec are kept as `_run1`.
+
+**Read by the lead, for the owner to strike**: "versions" are all those public by the day,
+not the newest alone (247 of 16,815 blanks turn on it); a blanked figure is not filled by an
+older period of its own tag either; and gross profit does not follow a blanked revenue to
+its last full year.
+
+**Put right with them**: of several ways to put twelve months together, the one first made
+public is kept. Before, a later filing could take its place.
+
+**Found**: slips in the filings that no rule covers, report 02b, Section 6, with their size and
+what is suggested. No rule was made for them.

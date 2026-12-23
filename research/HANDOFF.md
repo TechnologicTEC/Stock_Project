@@ -3,7 +3,8 @@
 Written 22 Dec 2026 by the lead session M2 (the merge of Phase 1), and brought
 up to date on 23 Dec 2026, last from 10:02pm NZ (from the clock), after all 13 of
 WS-06's entries and the approval of two designs; and again on 24 Dec from
-12:13am, with the filed figures built. It is written for a workstream
+12:13am, with the filed figures built, and that morning, with the owner's rulings on them
+built and what is still wrong found. It is written for a workstream
 session. It replaces the hand-over before it. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
@@ -99,7 +100,7 @@ The order of work is the `evaluate-factor` skill
    off at its day. The skill has one table of everything that is, and is not.
    SIC codes, SPY's closes, company numbers by the day each became public, and
    market caps are ready made and need no request (the company numbers wait for the
-   rulings in "What comes next", item 1). Other new data comes in as a table with a "date" column, the day it became public,
+   ruling in "What comes next", item 1). Other new data comes in as a table with a "date" column, the day it became public,
    read through `view.table`.
 3. **Run the S&P 500, commit its files, then run the S&P 400, commit its
    files.** The run's settings come from
@@ -154,7 +155,8 @@ short set once you have merged `main`. Everything takes three to four minutes:
 2026. The line is five minutes with one session and seven with two; a time over
 it goes in your log, and you tell the lead. Run nothing of your own beside a
 commit. On 23 Dec 2026 everything read 2,588 passed, 3 skipped, at `789cc53`; at
-`58ca4b5` that day it took 281 seconds.
+`58ca4b5` that day it took 281 seconds. On 24 Dec it read 3,021 passed, 3 skipped, in
+241 seconds, at `ea0196e`.
 
 ## The scans that read your code
 
@@ -220,6 +222,14 @@ If your result leans on one of these, say so in your findings report, under
   known limit, settled only if it ever touches a member month.
 - Visa's ruling cell in `share_class_rulings.csv` keeps its old words, with a
   dated note that the code uses the company's own as-converted total.
+- **The filed figures** (the owner, 24 Dec 2026; sizes in report 02b, Section 5):
+  - twelve months put together from pieces are held to a second version of their earlier
+    part, and often there is none: for up to 3.6% of member months (debt_raised, S&P 500);
+  - transition reports (10-KT, 10-QT) are not read: 0.1% of member months or less;
+  - gross profit is thinner in 2016 to 2018. An entry that uses it gives its coverage by
+    year;
+  - a bank's revenue is before its interest cost. An entry that uses revenue says what it
+    does with banks.
 
 **What the lab cannot see** (his ruling 1 of 20 Dec: "What takes a deliberate
 trick is a known limit; the red team and the lockbox hold against that")
@@ -286,6 +296,15 @@ is copied again, on the owner's word.
 `baseline_names_compare.py` are the pattern: its rule names the pin's fields, and
 it passed on 23 Dec 2026. The baseline does not call the harness. For a change to
 `engine/`, the pattern is `baseline_engine_words_rerun.py` and its compare.
+
+**The latest baseline is `filed_24_dec_...`**, on today's pin
+(`baseline_points_rerun.py` and its compare). Hold the next one to it.
+
+**Merging `main` into a branch, where `main` brings a workstream's reports and the log
+conflicts.** The hook then runs before the merge is a commit, and the registry check
+refuses every report it brings ("has a change git has not committed"). Merge the
+workstream's own last commit first, which does not touch the log, then `main`. The files
+come out the same, and the hook passes on them all (done on 24 Dec 2026).
 
 **The pin moved on 23 Dec 2026**, on the owner's word, to `975364f`: only the
 engine's comments changed, and the baseline gave the same figures. A branch made
@@ -378,21 +397,22 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 
 ## What comes next
 
-1. **The filed figures are built and checked, on branch `lead/filed-figures`, and five
-   points wait for the owner**: `research/reports/02b-filed-figures.md`, Section 5.
-   **No entry is to use them before the first three are ruled on**: twelve months that
-   mix two bases, a period not yet over, and a bank's revenue. After his answer:
-   - points 1, 2 and 4 change `research/lab/filed_figures.py`, tests first. The two
-     files under `panels/phase2` and the record `results/filed_figures.json` are never
-     written over: rename each (`_run1`) and commit that, then run
-     `filed_figures_make.py` and the three checks again;
-   - point 3 is words in the skill and in `plans/evaluate-factor-skill-draft.md`,
-     which a test holds to be the same;
-   - the baseline's compare did not pass its rule. The rule named a baseline from
-     before the pin moved. The next one is held to `filed_23_dec_...`, which ran on
-     today's pin.
-   Checks 1 and `filed_open_points.py` take five and eight minutes: run them in the
-   background.
+1. **The filed figures: the five points are ruled on, built and checked, and some
+   figures are still wrong with no rule for them. That waits for the owner**:
+   `research/reports/02b-filed-figures.md`, Section 6. **No entry is to use the tables
+   before the answer.** The branch is `lead/filed-figures`, with `main` as of WS-06's
+   merge in it, and it is not to be pushed before then. What is asked:
+   - A, a figure below zero in a line that cannot be: blank it, as suggested, or leave it
+     as a known limit;
+   - B, figures a thousand or a million times off, and C, a new holding company's own
+     balance sheet before its merger: known limits, as suggested, or a rule.
+   **If A is approved**, it changes `research/lab/filed_figures.py` and check 1's second
+   way, tests first. Then rename the four table files and the record, and the results of
+   checks 1 to 5, to `_run2`, and commit that; run `filed_figures_make.py`, the five
+   checks and the baseline again. The next baseline is held to `filed_24_dec_...`.
+   Whatever is ruled a known limit goes in the list above and in the skill.
+   **Times**: the tables 1 min 15 s; checks 2, 3 and 4 together 3 min; check 1 nine
+   minutes and check 5 eight, one after the other, since each needs 3 GB of memory.
 2. **WS-06's branch**, `research/ws-06-price` at `cfbb927`: the lead's check that
    it touches only its own paths, the lead's line in `LOG.md`, then its pull
    request. Its reports were written before a blank by-sector row gave its

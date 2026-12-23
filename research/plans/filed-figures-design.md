@@ -3,8 +3,10 @@
 Written 23 Dec 2026. **Approved that night, with two changes: rule 6 for revenue,
 and the known limit on the controls. The go to build it came later that night, with
 rule 9 added. The items and their tags are `filed-figures-items.md`, approved the same
-night: 40 items, not the 37 below. BUILT AND CHECKED that night: the results, and five
-points these rules don't settle, are `research/reports/02b-filed-figures.md`.** WS-01 (valuation), WS-02 (quality) and WS-03
+night: 40 items, not the 37 below. BUILT AND CHECKED that night. The five points these
+rules did not settle were ruled on on 24 Dec 2026 and are rules 10 to 12 below, with
+rule 7 made stricter; the tables were made again that morning. The results, and what is
+still wrong and waits for the owner, are `research/reports/02b-filed-figures.md`.** WS-01 (valuation), WS-02 (quality) and WS-03
 (debt) all need it. Coverage figures are from
 `research/workstreams/phase_2/results/filings_coverage.json`; the method is the
 text of `filings_coverage.py`, committed at `789cc53` before it was run. No return
@@ -148,12 +150,25 @@ one's figures, unless that is already ruled "carried on".
    only when no tag gives one (project decision, 23 Dec 2026).
 7. **A blank stays blank.** A feature may read "no buyback line" as zero only if
    its registered definition says so, and only where the same company's operating
-   cash flow is there for the same period.
+   cash flow is there for the same period. **And only a blank without the mark**
+   (the owner, 24 Dec 2026): the table marks each item and period for which a figure
+   other than zero was filed, under any tag the item has or had, from the day it was
+   public. The helper's column `may_be_zero` holds all but the definition.
 8. **Amounts in US dollars only.** Share counts carry `one.splits`, as now.
 9. **A figure made from two others** (project decision, 23 Dec 2026, with the go to
    build), such as revenue less cost of revenue or assets less equity, uses the
    same period end and the same length of period for both, or is blank. It is
    dated by the later of the two.
+10. **Two bases are blank** (the owner, 24 Dec 2026). Twelve months are blank where
+   the part of the year before had been filed again at a value over 10% from the
+   first. Only versions public by the day the figure is dated are compared: a later
+   filing never blanks an earlier day. No later tag fills the blank, and no older
+   period. Revenue alone may then use its last full year, from the same tag.
+11. **A period that ends after the day it became public is not read** (the same day).
+12. **Transition reports, a missing second version for rule 10, and gross profit's
+   thinner years 2016 to 2018 are known limits** (the same day). An entry that uses
+   gross profit gives its coverage by year, and one that uses revenue says what it
+   does with banks, whose revenue is before their interest cost.
 
 **One helper** in `research.lab.features` reads them for a feature: the newest
 figure of an item for every name on the view's day, and the one a year before.
@@ -174,8 +189,9 @@ incremental row.** The flaw in the site's score is item 2 of the Phase 4 list
 rule 9. Where revenue is a full year that stands in, a cost of revenue taken from
 it (rule 6 with choice 3) is of the same year.
 
-**Its size**: 1.38 million rows for the S&P 500 and 1.48 million for the S&P 400
-(`results/filed_figures.json`), a file for each index. The rows are
+**Its size**: 2.62 million rows for the S&P 500 and 2.82 million for the S&P 400
+(`results/filed_figures.json`), a file for each index. Not quite half are the marks
+of rule 7. The rows are
 `research/lab/filed_figures.py`, the helper `research/lab/features/filed.py`, and the
 tables are handed over by `research/lab/feature_tables.py`.
 
@@ -187,6 +203,9 @@ tables are handed over by `research/lab/feature_tables.py`.
   explained by a rule above.
 - Coverage printed again from the finished table: it must match this page, but for
   revenue, which rule 6 raises.
+- Two more since 24 Dec 2026: on a sample of days the figures are built again from only
+  the filings public by then; and the most extreme values over assets are listed, and the
+  ten strangest read.
 
 ## What is not in it
 

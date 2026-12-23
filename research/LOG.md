@@ -2044,3 +2044,52 @@ his words): the five points.
 
 **Blockers**
 - None.
+
+## 2026-12-24 · Lead · THE FIVE POINTS on the filed figures are ruled on, built and checked, and the tables made again; six of the ten strangest figures left are wrong and no rule covers them. STOPPED for the owner's answer (first commit 8:48am, written from 9:46am NZ, from the clock)
+
+**Project decisions** (`CHANGELOG.md`, 2026-12-24, "THE FIVE POINTS")
+- All five as suggested, with additions; the goods-only cost tag stays dropped; gross
+  profit's thinner years are a known limit.
+
+**Done** (branch `lead/filed-figures`)
+- `1dbdf0a`, `0dc136f` GitHub's `main` merged, WS-06 in it; both log entries kept. The first
+  try at the merge was refused by the hook on one test: the registry check finds a
+  workstream's reports uncommitted while a merge is unfinished. It was made in two steps
+  instead, to the same files, and the hook passed on them: 2,963 passed, 3 skipped, 3 min
+  51 s. No check was changed.
+- `4a8d3d7` the rulings, tests first; the three checks brought up to them; the two new
+  checks and the baseline's rule, before any table was made. 3,013 passed, 3 skipped, 3 min
+  44 s.
+- `8e0360a` the record and the results of the first table kept as `_run1`. 3,013 passed, 3
+  skipped, 3 min 40 s.
+- `ea0196e` the new tables' record, the results, and the method that measures the slips,
+  before it ran. 3,021 passed, 3 skipped, 4 min.
+- The commit that holds this line: that measure, what changed between the two tables,
+  report 02b, the design, the hand-over.
+
+**Numbers** (`reports/02b-filed-figures.md` names each file)
+- Checks 1, 2 and 4 pass, check 3 gives what it gave, and the baseline passes its rule.
+- Of the ten strangest figures over assets, six are slips in the filings. Below zero in a
+  line that cannot be: 894 and 644 figures. At another scale, shown by another filing or
+  the next period: 657 and 448 at least.
+
+**Failed, or not as it should be**
+- Check 5: a figure is wrong and no rule covers it. The work stopped there, as asked.
+- The first table had a small lookahead: a year given again later with its days a little
+  off could take the earlier figure's place. Found by a new test, and put right under the
+  rule that the first made public is kept. 6,870 of 2.86 million figures changed.
+- The tests of the two new checks and of the last two measures passed at their first run,
+  since each was written with its script. Each was then seen to fail with its function
+  blanked. One part of the first measure made no test fail, and was given one.
+- Checks 1 and 5 take nine and eight minutes.
+
+**Not done**
+- No rule was made or changed for the slips. The branch is not ready to push.
+- The list "For the next lead session" in the entry above, on WS-06, is left as it is and
+  still waits.
+
+**Waiting on the owner**
+- Section 6 of the report: A, B and C.
+
+**Blockers**
+- WS-01, WS-02 and WS-03 wait for that answer.
