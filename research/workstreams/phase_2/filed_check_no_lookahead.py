@@ -22,6 +22,8 @@ the day, as a table that looked ahead would have it. It must be seen every time.
 THE PASS RULE: no row differs, no figure handed differs, every control is seen, and on every day some filings were left out (or the check
 tested nothing). A failure is brought to the owner; neither the rule nor the sample is changed for it.
 
+RUN AGAIN that day on the table made after his ruling on a figure below zero: the same rule and the same sample. The run before is _run1.
+
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_check_no_lookahead
 """
 from __future__ import annotations

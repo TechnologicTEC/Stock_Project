@@ -21,6 +21,8 @@ COUNTED IN THE RECORD, each one a thing the rules settle without saying so. None
     the year before had not been given again by the figure's day, so that there was nothing to compare (a known limit).
 
 MADE AGAIN on 24 Dec 2026, after his rulings on report 02b, Section 5. The files and the record of 23 Dec are kept as `_run1`.
+MADE A THIRD TIME that day, after his ruling on a figure below zero (filed-figures-items.md, Section 6): those before it are `_run2`,
+and the figures blank for it are counted by item too.
 
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_figures_make
 """
@@ -104,13 +106,15 @@ def one_set(parts: tuple) -> tuple[list[tuple], dict]:
 
 def by_item(rows: list[dict]) -> dict:
     """{item: how many twelve months were put together from three pieces, how many of them had no second version of the part of the year
-    before to compare, and how many are blank for two bases}."""
-    out = {name: {"put together": 0, "no second version": 0, "blank for two bases": 0} for name, item in filed.ITEMS.items() if item.flow}
+    before to compare, and how many are blank for two bases; and how many figures of any kind are blank below zero}."""
+    out = {name: {"put together": 0, "no second version": 0, "blank for two bases": 0, "blank below zero": 0} for name in filed.ITEMS}
     for row in rows:
-        if row["kind"] in (filed.TWELVE, filed.BLANKED):
-            out[row["item"]]["put together"] += 1
-            out[row["item"]]["no second version"] += row["second_version"] is False
-            out[row["item"]]["blank for two bases"] += row["kind"] == filed.BLANKED
+        mine = out[row["item"]]
+        if row["kind"] in (filed.TWELVE, filed.BLANKED) or (row["kind"] == filed.BELOW and row["second_version"] is not None):
+            mine["put together"] += 1
+            mine["no second version"] += row["second_version"] is False
+        mine["blank for two bases"] += row["kind"] == filed.BLANKED
+        mine["blank below zero"] += row["kind"] == filed.BELOW
     return out
 
 
@@ -141,7 +145,7 @@ def main() -> None:
 
     folder, record = paths.panels("phase2"), {feature_tables.FILED_FIGURES: {}, feature_tables.FILED_FOR: {}}
     kinds = {name: pd.CategoricalDtype(sorted(values)) for name, values in (
-        ("item", filed.ITEMS), ("kind", (filed.BALANCE, filed.TWELVE, filed.YEAR, filed.BLANKED, filed.MARK)),
+        ("item", filed.ITEMS), ("kind", (filed.BALANCE, filed.TWELVE, filed.YEAR, filed.BLANKED, filed.BELOW, filed.MARK)),
         ("tag", {tag for item in filed.ITEMS.values() for tag in item.tags + item.made} | {tag for tags in filed.DROPPED.values() for tag in tags}))}
     counts = {}
     for index in INDEXES:
@@ -155,7 +159,7 @@ def main() -> None:
             path = results.write_new_table(folder / f"{name}_{index}.parquet", table)
             record[name][index] = {"file": path.name, "sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "rows": len(table)}
         total: Counter = Counter()
-        items = {name: Counter() for name, item in filed.ITEMS.items() if item.flow}
+        items = {name: Counter() for name in filed.ITEMS}
         for parts in mine:
             total.update({what: n for what, n in found[parts][1].items() if what != "by item"})
             for name, n in found[parts][1].get("by item", {}).items():

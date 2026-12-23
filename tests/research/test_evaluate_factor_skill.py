@@ -318,6 +318,10 @@ def test_the_skill_says_what_the_rulings_on_the_filed_figures_ask_of_an_entry():
     assert "over 10%" in bases and "no later tag" in bases and "Revenue alone" in bases
     gross = next(part for part in paragraphs if "gross_profit gives its coverage by year" in part)
     assert "2016 to 2018" in gross
+    below = next(part for part in paragraphs if part.startswith("**Below zero.**"))
+    assert "research.lab.filed_figures.NEVER_BELOW_ZERO" in below and "revenue, income, tax" in below
+    scale = next(part for part in paragraphs if part.startswith("**Another scale.**"))
+    assert "a change in the filed share count says in its registered definition what size of change it treats as blank" in scale and "filed.market_caps" in scale
 
 
 def test_the_filed_figures_the_table_names_are_the_ones_the_engine_gives():

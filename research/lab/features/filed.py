@@ -27,6 +27,9 @@ that month. Everything comes through `view.table`, so nothing filed after the vi
 TWO BASES (the owner, 24 Dec 2026). Twelve months whose pieces are on two bases are blank, and nothing else fills them: no later tag
 and no older period. Revenue alone may then use its last full year, from the same tag (`stands_in`); gross profit does not follow it.
 
+BELOW ZERO (his ruling of the same day). A figure below zero in a line that can never be (filed_figures.NEVER_BELOW_ZERO) is blank in
+the same way, and so is one put together or made from it.
+
 A BLANK IS NOT A ZERO (rule 7). A feature may read one as zero only where `may_be_zero` is True, and only if its registered
 definition says so. It is True where the same company's operating cash flow is there and, by the view's day, no figure other than
 zero had been filed for the line, under any tag it has or had, for a period that ended in the twelve months of that cash flow.
@@ -41,7 +44,7 @@ import numpy as np
 import pandas as pd
 
 from research.lab import filed_figures
-from research.lab.filed_figures import BLANKED, ITEMS, MARK, YEAR
+from research.lab.filed_figures import BELOW, BLANKED, ITEMS, MARK, YEAR
 
 MAX_AGE, STAND_IN_AGE = 200, 400
 CASH_FLOW, A_YEAR_OF_DAYS = "operating_cash_flow", 365
@@ -100,7 +103,7 @@ def _placed(rows: pd.DataFrame, item: str) -> pd.DataFrame:
     group = {tag: k for k, tag in enumerate(spec.tags)} | {tag: len(spec.tags) for tag in spec.made}
     rank = {tag: 0 for tag in spec.tags} | {tag: k for k, tag in enumerate(spec.made)}
     return rows.assign(group=rows["tag"].map(group), rank=rows["tag"].map(rank), made_up=(rows["kind"] != YEAR).astype(int), newness=-rows["age"],
-                       blanked=(rows["kind"] == BLANKED).astype(int))
+                       blanked=rows["kind"].isin((BLANKED, BELOW)).astype(int))
 
 
 def _first(rows: pd.DataFrame) -> pd.DataFrame:
@@ -136,7 +139,7 @@ def _figures(view, item: str, max_age: int) -> pd.DataFrame:
 
 
 def _may_be_zero(view, item: str, out: pd.DataFrame, marks: pd.DataFrame | None, blanked: set, max_age: int) -> list[bool]:
-    """Rule 7 and the marks: a blank, not one blanked for two bases, of a company whose operating cash flow is there, and for which no
+    """Rule 7 and the marks: a blank, not one blanked by a ruling, of a company whose operating cash flow is there, and for which no
     figure other than zero was public on the day for a period that ended in the twelve months of that cash flow."""
     if item == CASH_FLOW:
         return [False] * len(out)

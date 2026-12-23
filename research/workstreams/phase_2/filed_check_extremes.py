@@ -28,6 +28,12 @@ WHAT FOLLOWS. A wrong figure that a rule or a known limit already covers is coun
 THE OWNER, and the work stops there: no rule is made or changed for it here. It is a reading, not a proof: ten figures of over a
 million say what kind of fault is left, and not how many.
 
+RUN AGAIN on 24 Dec 2026, the last round, after his rulings on what the first run found (results/filed_check_extremes_run1.json): a
+figure below zero in a line that can never be is blank; a figure at another scale, and a new holding company's own balance sheet before
+its merger, are known limits. The same method and choice. What is brought to him from this run was written down before it
+(filed-figures-items.md, Section 6): a kind of wrong figure that touches more than 1% of an index's member months in any one item. The
+rest is a known limit.
+
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_check_extremes
 """
 from __future__ import annotations
@@ -141,17 +147,17 @@ def main() -> None:
     from research.lab0 import guard
 
     guard.use_scratch(paths.scratch_db())
-    halves, parts_of = [], {}
+    thirds, parts_of = [], {}
     for index in make.INDEXES:
         settings = run_settings.for_index(index)
         source, months = settings.source(), settings.months_in()
-        halves += [(index, frozenset(month.label for month in months[k::2])) for k in range(2)]
+        thirds += [(index, frozenset(month.label for month in months[k::3])) for k in range(3)]
         for month in months:
             for key in settings.members[month.label]:
                 parts = tuple(numbers.filings_for(key, month.as_of, month.entry, source.today, source.earlier, source.carried))
                 parts_of[filed.name_of(parts)] = parts
-    with ProcessPoolExecutor(len(halves), initializer=cover.start_worker) as pool:
-        every = pd.concat(pool.map(handed, halves), ignore_index=True)
+    with ProcessPoolExecutor(len(thirds), initializer=cover.start_worker) as pool:
+        every = pd.concat(pool.map(handed, thirds), ignore_index=True)
     ten = strangest(every)
     for one in ten:
         facts, accepted = make.read_parts(parts_of[one["filings"]])

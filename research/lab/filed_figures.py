@@ -12,7 +12,7 @@ ONE ROW IS ONE FIGURE: date, filings, item, tag, period_end, kind, value.
   filings     whose filings: `name_of` of what research.lab.company_numbers.filings_for gives
   tag         the SEC tag, or for a figure made from two others, their names
   kind        "balance"; "twelve months" (a year, plus the year to date, less the same part of the year before); or "full year"
-              (twelve months as filed). And two that carry no value: "two bases" and "filed, not zero", below
+              (twelve months as filed). And three that carry no value: "two bases", "below zero" and "filed, not zero", below
 Every period keeps the value FIRST made public for it. Every tag of an item has its own rows: which one is used is settled when
 the table is read, by the item's order. A figure made from two others is there for one period of both or not at all (rule 9).
 
@@ -22,6 +22,9 @@ THE OWNER'S RULINGS OF 24 DEC 2026 (research/reports/02b-filed-figures.md, Secti
                      later never blanks an earlier day. The row stays, with no value, so that no later tag fills it. A figure made
                      from a blanked one is blank. How often there is no second version to compare is a known limit
   a period not over  a fact whose period ends after the day it became public is not read, for anything here
+  below zero         a figure below zero is blank in a line that can never be (NEVER_BELOW_ZERO), as for two bases: the row stays with no
+                     value and nothing fills it. So is twelve months put together from a piece of such a line that is below zero,
+                     whatever it adds up to, and a figure made from a blanked one
   the marks          a row of kind "filed, not zero" for each item and period, on the first day that a figure other than zero was
                      public for the line under any tag of its list, the dropped ones too (DROPPED). A blank may be read as zero
                      only without one (research.lab.features.filed, `may_be_zero`)
@@ -34,7 +37,14 @@ from datetime import date, timedelta
 FORMS = {"10-K", "10-Q", "20-F", "40-F"}                   # and their amendments
 COLUMNS = ("date", "filings", "item", "tag", "period_end", "kind", "value")
 BALANCE, TWELVE, YEAR = "balance", "twelve months", "full year"
-BLANKED, MARK = "two bases", "filed, not zero"            # the two kinds of row that carry no value
+BLANKED, BELOW, MARK = "two bases", "below zero", "filed, not zero"                   # the kinds of row that carry no value
+# The lines that can never be below zero: research/plans/filed-figures-items.md, Section 6, committed before this was built. A test holds
+# the two to be the same.
+NEVER_BELOW_ZERO = frozenset((
+    "capital_spending", "dividends_paid", "buybacks", "debt_repaid", "shares_sold", "debt_raised",
+    "assets", "current_assets", "cash", "short_term_investments", "receivables", "inventory", "plant", "goodwill",
+    "liabilities", "current_liabilities", "payables", "short_term_borrowings", "long_term_debt", "long_term_debt_total",
+    "preferred_stock", "shares_engine_tag", "shares_cover_page"))
 SAME_LENGTH = 5                                            # days apart that two twelve months to one day may begin
 FAR = 0.10                                                 # two versions of one part of a year further apart than this are on two bases
 NAN = float("nan")
@@ -211,12 +221,18 @@ def _first_known(rows: list[dict], accepted: dict, *, flow: bool) -> dict:
     return out
 
 
-def _twelve_months(first: dict, versions: dict) -> list[tuple]:
+def _blank_below(rows: list[tuple]) -> list[tuple]:
+    """The rows of a line that can never be below zero, each that is with no value."""
+    return [(*one[:3], BELOW, NAN, one[5]) if one[4] < 0 else one for one in rows]
+
+
+def _twelve_months(first: dict, versions: dict, never_below: bool = False) -> list[tuple]:
     """[(the day known, start, end, kind, value, was there a second version)]: rule 2, from _first_known's and _versions' answers.
 
     Every way to put the three pieces together is made, and _once keeps the one first made public: a year or a part given again years
     later with its days a little off never takes the place of one that was already there. Between two of one day, the pieces nearest
-    to a year apart. The last field is None for a year as filed."""
+    to a year apart. The last field is None for a year as filed. never_below: a line that can never be below zero, so that a piece of it
+    that is makes the twelve months blank."""
     years, parts = [], []
     for (start, end), (day, value) in first.items():
         days = (end - start).days
@@ -234,7 +250,7 @@ def _twelve_months(first: dict, versions: dict) -> list[tuple]:
                 if abs((p_start - y_start).days) <= 5 and abs((b - p_end).days - 364) <= 9:
                     known = max(day, y_day, p_day)
                     again, two_bases = _second_versions(versions[(p_start, p_end)], known)
-                    kind, total = (BLANKED, NAN) if two_bases else (TWELVE, y_value + value - p_value)
+                    kind, total = (BLANKED, NAN) if two_bases else (BELOW, NAN) if never_below and min(y_value, value, p_value) < 0 else (TWELVE, y_value + value - p_value)
                     order = (abs((b - p_end).days - 365), abs((a - y_end).days - 1), p_start, a, y_start)
                     put.append((order, (known, p_end + timedelta(days=1), b, kind, total, again)))
     return _once(ready + [one for _, one in sorted(put, key=lambda one: one[0])])
@@ -265,7 +281,7 @@ def _made(first: list[tuple], second: list[tuple], sign: int) -> list[tuple]:
     for a in first:
         for b in ends.get(a[2], []):
             if a[1] is None or abs((a[1] - b[1]).days) <= SAME_LENGTH:
-                kind = BLANKED if BLANKED in (a[3], b[3]) else a[3] if a[3] == b[3] else TWELVE
+                kind = next((blank for blank in (BLANKED, BELOW) if blank in (a[3], b[3])), a[3] if a[3] == b[3] else TWELVE)
                 compared = [one[5] for one in (a, b) if one[5] is not None]
                 ready.append((max(a[0], b[0]), a[1], a[2], kind, a[4] + sign * b[4], all(compared) if compared else None))
     return _once(ready)
@@ -275,20 +291,23 @@ def figures_of(facts: dict, accepted: dict) -> list[dict]:
     """Every figure of one set of filings (SEC's company facts, several companies' put together by facts_together): the table's
     rows but for `filings`, and `second_version`: whether the part of the year before had been given again (None: nothing to give)."""
     kept: dict[tuple, list[tuple]] = {}
+    never = {tag for name in NEVER_BELOW_ZERO for tag in ITEMS[name].tags}               # by the item whose own tag it is, wherever it is read
 
     def read(tag: str, item: Item) -> list[tuple]:
         if (tag, item.flow) not in kept:
             rows = _over_when_filed(_rows_of(facts, tag, item.unit), accepted)
             first = _first_known(rows, accepted, flow=item.flow)
-            kept[(tag, item.flow)] = _twelve_months(first, _versions(rows, accepted)) if item.flow else [
+            got = _twelve_months(first, _versions(rows, accepted), tag in never) if item.flow else [
                 (day, None, end, BALANCE, value, None) for (_, end), (day, value) in sorted(first.items(), key=lambda one: one[0][1])]
+            kept[(tag, item.flow)] = _blank_below(got) if tag in never else got
         return kept[(tag, item.flow)]
 
     out = []
     for name, item in ITEMS.items():
         found = [(tag, read(tag, item)) for tag in item.tags]
         if item.parts:
-            found += [(label, _made(read(a, item), read(b, item), item.parts.sign)) for label, a, b in item.parts.labels()]
+            made = [(label, _made(read(a, item), read(b, item), item.parts.sign)) for label, a, b in item.parts.labels()]
+            found += [(label, _blank_below(rows)) for label, rows in made] if name in NEVER_BELOW_ZERO else made
         out += [{"date": day, "item": name, "tag": tag, "period_end": end, "kind": kind, "value": value, "second_version": again}
                 for tag, rows in found for day, _, end, kind, value, again in rows]
     return out

@@ -62,16 +62,24 @@ def test_an_ordinary_change_is_no_jump_and_a_later_correction_is_not_used_by_the
     assert judged([late, SLIP], "2020-03-31")["jump"] is None                                                       # the earlier period was not public yet
 
 
-@pytest.mark.parametrize("item, tag, expected", [("shares_sold", "ProceedsFromIssuanceOfCommonStock", "put together"), ("net_income", "NetIncomeLoss", None)])
-def test_a_receipt_below_zero_is_seen_and_a_loss_is_not(item, tag, expected):
+@pytest.mark.parametrize("item, tag, expected", [("depreciation", "DepreciationDepletionAndAmortization", "put together"), ("net_income", "NetIncomeLoss", None)])
+def test_a_cost_below_zero_is_seen_and_a_loss_is_not(item, tag, expected):
     """Wynn's shape: the year says 4.7 and its own nine months say 841.9. A net income may be below zero."""
     rows = [fact("2021-01-01", "2021-12-31", 4.7, "2022-02-28"), fact("2021-01-01", "2021-09-30", 841.9, "2021-11-09"), fact("2022-01-01", "2022-09-30", 0.0, "2022-11-09")]
 
     assert judged(rows, "2022-11-30", item, tag)["below zero"] == expected
+    assert judged(rows, "2022-11-30", "shares_sold", "ProceedsFromIssuanceOfCommonStock") is None                     # blank by the ruling: nothing is left to count
 
 
 def test_a_year_filed_with_the_wrong_sign_is_told_from_one_put_together():
-    assert judged([fact("2020-10-01", "2021-09-30", -130.7, "2021-11-12")], "2021-11-30", "buybacks", "PaymentsForRepurchaseOfCommonStock")["below zero"] == "as filed"
+    assert judged([fact("2020-10-01", "2021-09-30", -130.7, "2021-11-12")], "2021-11-30", "depreciation", "DepreciationDepletionAndAmortization")["below zero"] == "as filed"
+
+
+def test_the_share_of_member_months_at_another_scale_is_given_by_item_and_index():
+    count = {("a jump that is shown", "assets", "sp500"): 3, ("shown and no jump", "assets", "sp500"): 1, ("a jump that is not", "assets", "sp500"): 90, ("shown and no jump", "cash", "sp400"): 1}
+
+    got = slips.touched(count, {"sp500": 200, "sp400": 400})
+    assert (got["assets"], got["cash"]) == ({"sp500": 2.0, "sp400": 0.0}, {"sp500": 0.0, "sp400": 0.25}) and len(got) == 40
 
 
 def test_a_blank_is_not_judged():

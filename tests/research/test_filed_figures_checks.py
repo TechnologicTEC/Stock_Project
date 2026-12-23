@@ -157,8 +157,56 @@ def test_the_second_way_says_which_blank_may_be_a_zero():
 def test_the_maker_counts_by_item_what_was_put_together_blanked_and_had_no_second_version():
     counted = [make.by_item(filed.figures_of(facts(NetIncomeLoss=rows), {}))["net_income"] for rows in (three(), three(20.0), three(5.0))]
 
-    assert counted == [{"put together": 1, "no second version": 1, "blank for two bases": 0}, {"put together": 1, "no second version": 0, "blank for two bases": 0},
-                       {"put together": 1, "no second version": 0, "blank for two bases": 1}]
+    assert counted == [{"put together": 1, "no second version": 1, "blank for two bases": 0, "blank below zero": 0},
+                       {"put together": 1, "no second version": 0, "blank for two bases": 0, "blank below zero": 0},
+                       {"put together": 1, "no second version": 0, "blank for two bases": 1, "blank below zero": 0}]
+
+
+# --- the ruling on a figure below zero ---------------------------------------------------------------------
+
+SOLD = "ProceedsFromIssuanceOfCommonStock"
+WYNN = flow([("2021-01-01", "2021-12-31", 4.7, "2022-02-28"), ("2021-01-01", "2021-03-31", 841.9, "2021-05-10"), ("2022-01-01", "2022-03-31", 0.0, "2022-05-10")])
+
+
+def test_the_maker_counts_what_is_blank_below_zero_as_filed_and_put_together_and_in_a_balance():
+    counted = make.by_item(filed.figures_of(facts(**{SOLD: WYNN}, PaymentsForRepurchaseOfCommonStock=flow([("2021-01-01", "2021-12-31", -3.0, "2022-02-28")]),
+                                                  LongTermDebt=[balance("2021-12-31", -5.0, "2022-02-28")]), {}))
+
+    assert counted["shares_sold"] == {"put together": 1, "no second version": 1, "blank for two bases": 0, "blank below zero": 1}
+    assert counted["buybacks"]["blank below zero"] == 1 == counted["long_term_debt_total"]["blank below zero"] and counted["buybacks"]["put together"] == 0
+
+
+def test_the_second_way_blanks_a_figure_below_zero_only_in_a_line_on_the_list():
+    when = D("2022-05-31")
+    reading = two_ways.second_reading(facts(**{SOLD: WYNN, "ProceedsFromIssuanceOrSaleOfEquity": flow(TWO_YEARS), "NetCashProvidedByUsedInOperatingActivities": WYNN}))
+
+    assert two_ways.second_way(reading, "shares_sold", when) is None and two_ways.why_blank(reading, "shares_sold", when) == "below zero"
+    assert two_ways.second_way(reading, "operating_cash_flow", when)[2] == pytest.approx(-837.2) and two_ways.why_blank(reading, "operating_cash_flow", when) is None
+    assert two_ways.why_blank(two_ways.second_reading(facts(NetIncomeLoss=three(5.0))), "net_income", when) == "two bases"
+    assert two_ways.second_way(two_ways.second_reading(facts(**{SOLD: WYNN}), points=False), "shares_sold", when)[2] == pytest.approx(-837.2)
+
+
+@pytest.mark.parametrize("pieces", [(-100.0, 20.0, 260.0), (100.0, -20.0, 26.0), (100.0, 20.0, -26.0)])
+def test_the_second_way_blanks_twelve_months_with_a_piece_below_zero(pieces):
+    rows = flow([("2021-01-01", "2021-12-31", pieces[0], "2022-02-28"), ("2021-01-01", "2021-03-31", pieces[1], "2021-05-10"), ("2022-01-01", "2022-03-31", pieces[2], "2022-05-10")])
+
+    assert two_ways.why_blank(two_ways.second_reading(facts(PaymentsForRepurchaseOfCommonStock=rows)), "buybacks", D("2022-05-31")) == "below zero"
+
+
+def test_the_second_way_blanks_a_balance_below_zero_and_what_is_made_from_it():
+    when, group = D("2022-05-31"), "StockholdersEquity"
+    below = two_ways.second_reading(facts(Assets=[balance("2022-03-31", -100.0, "2022-05-01")], **{group: [balance("2022-03-31", -140.0, "2022-05-01")]}))
+    owed = two_ways.second_reading(facts(LongTermDebt=[balance("2022-03-31", 5.0, "2022-05-01")], LongTermDebtCurrent=[balance("2022-03-31", 7.0, "2022-05-01")]))
+
+    assert [two_ways.why_blank(below, name, when) for name in ("assets", "liabilities", "equity")] == ["below zero", "below zero", None]
+    assert two_ways.why_blank(owed, "long_term_debt", when) == "below zero"
+
+
+def test_check_2_puts_a_figure_blanked_below_zero_down_to_its_ruling():
+    row = {"tag": "Assets", "value": float("nan"), "date": D("2022-02-20"), "kind": filed.BELOW}
+
+    assert engine.judge_balance(row, -5.0, D("2022-02-20"), GAVE, False) == "below zero" == engine.judge_flow(row, -5.0, [GAVE] * 4)
+    assert engine.judge_balance(row, 5.0, D("2022-02-20"), GAVE, False) == "below zero"
 
 
 # --- check 2: one.pit ---------------------------------------------------------------------------------

@@ -3,7 +3,8 @@ CHECK 1 OF THE FILED FIGURES: EVERY FIGURE A FEATURE WOULD BE HANDED, READ A SEC
 and the pass rule are this text, committed before the table is made. NO RETURN IS READ, NO CALL IS MADE.
 
 RUN AGAIN after the owner's rulings of 24 Dec 2026 on report 02b, Section 5, and this text was brought up to them before the new table was
-made. The run of 23 Dec is results/filed_check_two_ways_run1.json, and its text is in it.
+made. The run of 23 Dec is results/filed_check_two_ways_run1.json. RUN A THIRD TIME that day, after his ruling on a figure below zero
+(filed-figures-items.md, Section 6), with this text brought up to it in the same way; the run before it is _run2.
 
 THE FIRST WAY is a feature's own: the lab's settings, a panel, a view of each month, research.lab.features.filed.figures.
 THE SECOND WAY shares no code with the table: it reads SEC's facts files, by the filing day alone, and holds the rulings in code of its
@@ -21,14 +22,17 @@ day. Every other difference counts as unexplained until it has been read. One ki
 not know the first days of its twelve months, so it makes a figure from two halves that begin over 5 days apart and the table does
 not. AND THE PAGE: for each item whose tags did not change, the share
 of member months the table covers by its own tags is the design's, to the one decimal it prints, in each index and in all years
-together, ONCE THE TWO RULINGS THAT CHANGE A FIGURE ARE PUT BACK: the member months that a blank for two bases or a period not yet
-over took away are added, and those they gave are taken out, each told by the second way read with and without them. A difference of
+together, ONCE THE THREE RULINGS THAT CHANGE A FIGURE ARE PUT BACK: the member months that a blank for two bases, a period not yet over
+or a figure below zero took away are added, and those they gave are taken out, each told by the second way read with and without
+them. A difference of
 one step is allowed only where rule 1 explained a member month of that item.
 
 COUNTED, deciding nothing:
   coverage            by item, index and year, beside the old page's, and the well-known signals (filings_coverage.SIGNALS)
                       counted again from the table's items
   two bases           by item, index and year: the member months whose figure is blanked (for revenue, before a full year stands in)
+  below zero          by item, index and year: the member months whose figure is blanked because it, or a piece of it, is below zero
+                      in a line that can never be
   no second version   the known limit of ruling 1. By item, index and year: the member months whose figure is a twelve months put
                       together from three pieces where the part of the year before had not been given again by the figure's day, so
                       that there was nothing to compare; and what share that is of the figures put together
@@ -77,9 +81,9 @@ def _facts_in(facts: dict, tag: str, unit: str, *, accepted=None, forms=None, po
     return [row for row in got if row["filed"] >= row["end"]] if points else got
 
 
-def put_together(rows: list[dict]) -> list[tuple]:
-    """[(day known, period end, value or None where it is on two bases, is it a full year as filed, was there a second version)]: of
-    every way to the twelve months to a day, the one public first."""
+def put_together(rows: list[dict], never: bool = False) -> list[tuple]:
+    """[(day known, period end, value or None where a ruling blanks it, is it a full year as filed, was there a second version, the
+    ruling or None)]: of every way to the twelve months to a day, the one public first. never: a line that can never be below zero."""
     given = defaultdict(list)
     for row in rows:
         if row.get("start"):
@@ -89,12 +93,13 @@ def put_together(rows: list[dict]) -> list[tuple]:
     parts = [period for period in first if 75 <= (period[1] - period[0]).days <= 290]
     best: dict = {}
 
-    def offer(known: str, order: tuple, end: date, value, whole: bool, second) -> None:
+    def offer(known: str, order: tuple, end: date, value, whole: bool, second, amounts: list) -> None:
+        why = "two bases" if value is None else "below zero" if never and any(amount < 0 for amount in [value, *amounts]) else None
         if (end, whole) not in best or (known, order) < best[(end, whole)][0]:
-            best[(end, whole)] = ((known, order), (cover._day(known), end, value, whole, second))
+            best[(end, whole)] = ((known, order), (cover._day(known), end, None if why else value, whole, second, why))
 
     for one in years:
-        offer(first[one]["filed"], (abs((one[1] - one[0]).days - 364), one[0]), one[1], float(first[one]["val"]), True, None)
+        offer(first[one]["filed"], (abs((one[1] - one[0]).days - 364), one[0]), one[1], float(first[one]["val"]), True, None, [])
     for now in parts:
         for then in parts:
             if not 355 <= (now[1] - then[1]).days <= 373:
@@ -110,27 +115,30 @@ def put_together(rows: list[dict]) -> list[tuple]:
                 sizes = [abs(float(row["val"]) - old) / max(abs(float(row["val"])), abs(old)) for row in again if float(row["val"]) != old]
                 value = None if any(size > 0.1 + 1e-9 for size in sizes) else float(three[0]["val"]) + float(three[1]["val"]) - old
                 order = (abs((now[1] - then[1]).days - 365), abs((now[0] - whole[1]).days - 1), then[0], now[0], whole[0])
-                offer(known, order, now[1], value, False, bool(again))
+                offer(known, order, now[1], value, False, bool(again), [float(row["val"]) for row in three])
     return [one for _, one in best.values()]
 
 
 def second_reading(facts: dict, accepted: dict | None = None, *, forms=None, points: bool = True) -> dict:
-    """{item: [(tag, [(day known, period end, value, is it a full year as filed, was there a second version)])]}: every period, the made
-    figures last. accepted: wait for these acceptance days too (None: by the filing day alone). forms: report forms read as well.
-    points: by the owner's rulings of 24 Dec 2026 on two bases and on a period not yet over; False: as the design's page was made."""
+    """{item: [(tag, [(day known, period end, value, is it a full year as filed, was there a second version, the ruling that blanks
+    it)])]}: every period, the made figures last. accepted: wait for these acceptance days too (None: by the filing day alone). forms:
+    report forms read as well. points: by the owner's rulings of 24 Dec 2026 on two bases, on a period not yet over and on a figure below
+    zero; False: as the design's page was made."""
     kept: dict = {}
+    listed = {tag for name in filed.NEVER_BELOW_ZERO for tag in filed.ITEMS[name].tags}
 
     def read(tag: str, item) -> list[tuple]:
         if (tag, item.flow) not in kept:
             found = _facts_in(facts, tag, item.unit, accepted=accepted, forms=forms, points=points)
+            never = points and tag in listed
             if not item.flow:
-                got = [(*one, False, None) for one in every_balance(found)]
+                got = [(day, end, None, False, None, "below zero") if never and value < 0 else (day, end, value, False, None, None) for day, end, value in every_balance(found)]
             elif points:
-                got = put_together(found)
+                got = put_together(found, never)
             else:
                 years = [row for row in found if row.get("start") and 350 <= (cover._day(row["end"]) - cover._day(row["start"])).days <= 380]
                 whole = {(known, end, value) for known, end, value in every_twelve(years)}
-                got = [(*one, one in whole, None) for one in every_twelve(found)]
+                got = [(*one, one in whole, None, None) for one in every_twelve(found)]
             kept[(tag, item.flow)] = [one for one in got if one[1] >= SINCE]
         return kept[(tag, item.flow)]
 
@@ -138,25 +146,28 @@ def second_reading(facts: dict, accepted: dict | None = None, *, forms=None, poi
     for name, item in filed.ITEMS.items():
         out[name] = [(tag, read(tag, item)) for tag in item.tags]
         if item.parts:
-            out[name] += [(label, _of_two(read(a, item), read(b, item), item.parts.sign)) for label, a, b in item.parts.labels()]
+            out[name] += [(label, _of_two(read(a, item), read(b, item), item.parts.sign, points and name in filed.NEVER_BELOW_ZERO)) for label, a, b in item.parts.labels()]
     return out
 
 
-def _of_two(firsts: list[tuple], seconds: list[tuple], sign: int) -> list[tuple]:
+def _of_two(firsts: list[tuple], seconds: list[tuple], sign: int, never: bool) -> list[tuple]:
     best: dict = {}
     for x in firsts:
         for y in seconds:
             if x[1] == y[1]:
                 compared = [one for one in (x[4], y[4]) if one is not None]
-                made = (max(x[0], y[0]), x[1], None if None in (x[2], y[2]) else x[2] + sign * y[2], x[3] and y[3], all(compared) if compared else None)
+                value, why = None if None in (x[2], y[2]) else x[2] + sign * y[2], next((word for word in ("two bases", "below zero") if word in (x[5], y[5])), None)
+                if never and value is not None and value < 0:
+                    value, why = None, "below zero"
+                made = (max(x[0], y[0]), x[1], value, x[3] and y[3], all(compared) if compared else None, why)
                 if (made[1], made[3]) not in best or made[0] < best[(made[1], made[3])][0]:
                     best[(made[1], made[3])] = made
     return list(best.values())
 
 
 def newest_of(rows: list[tuple], day: date, *, max_age: int, years_only: bool = False) -> tuple | None:
-    """(period end, value or None where it is blanked, a full year as filed, second version) of the newest period known on the day, as
-    first made public."""
+    """(period end, value or None where it is blanked, a full year as filed, second version, the ruling that blanks it) of the newest
+    period known on the day, as first made public."""
     there = [one for one in rows if one[0] <= day and (day - one[1]).days <= max_age and (one[3] or not years_only)]
     if not there:
         return None
@@ -178,10 +189,14 @@ def _in_date(reading: dict, name: str, day: date) -> tuple | None:
     return _pick(reading[name], len(filed.ITEMS[name].tags), day, max_age=200)
 
 
-def is_blanked(reading: dict, name: str, day: date) -> bool:
-    """Whether the item's figure is blank for two bases, before a full year stands in for a revenue."""
+def why_blank(reading: dict, name: str, day: date) -> str | None:
+    """The ruling that blanks the item's figure, "two bases" or "below zero", before a full year stands in for a revenue; or None."""
     got = _in_date(reading, name, day)
-    return got is not None and got[2] is None
+    return got[5] if got else None
+
+
+def is_blanked(reading: dict, name: str, day: date) -> bool:
+    return why_blank(reading, name, day) is not None
 
 
 def no_second_version(reading: dict, name: str, day: date) -> bool:
@@ -264,7 +279,8 @@ def one_set(job: tuple) -> dict:
                     "own tag": [name for name in filed.ITEMS if got[name] and not got[name][3] and got[name][0] in filed.ITEMS[name].tags],
                     "may be zero": [name for name in filed.ITEMS if may_be_zero(plain, known, name, day)],
                     "may be zero, waiting": [name for name in filed.ITEMS if may_be_zero(waits, known_later, name, day)] if waits else None,
-                    "two bases": [name for name in FLOWS if is_blanked(plain, name, day)],
+                    "two bases": [name for name in FLOWS if why_blank(plain, name, day) == "two bases"],
+                    "below zero": [name for name in filed.ITEMS if why_blank(plain, name, day) == "below zero"],
                     "no second version": [name for name in FLOWS if no_second_version(plain, name, day)],
                     "put together": [name for name in FLOWS if (one := _in_date(plain, name, day)) and one[2] is not None and one[4] is not None],
                     "older": [name for name in filed.ITEMS if older_than_a_later_tag(plain, name, day)],
@@ -272,7 +288,7 @@ def one_set(job: tuple) -> dict:
     return out
 
 
-COUNTED = ("two bases", "no second version", "put together", "older", "transition")
+COUNTED = ("two bases", "below zero", "no second version", "put together", "older", "transition")
 NOTHING = {"plain": {name: None for name in filed.ITEMS}, "waits": {}, "may be zero": [], "may be zero, waiting": None, "own tag": [], "old own tag": [],
            **{word: [] for word in COUNTED}}
 _SETTINGS: dict = {}
@@ -342,12 +358,12 @@ def main() -> None:
                 if parts:
                     jobs[parts].add(month.as_of)
     asked = [(parts, sorted(days)) for parts, days in jobs.items()]
-    halves = [(index, frozenset(labels[k::2])) for index, labels in months_of.items() for k in range(2)]
-    with ProcessPoolExecutor(len(halves), initializer=cover.start_worker) as heavy, ProcessPoolExecutor(make.WORKERS, initializer=cover.start_worker) as light:
-        first, other_way = heavy.map(first_way, halves), light.map(one_set, asked, chunksize=8)
-        second = dict(zip([job[0] for job in asked], other_way))
-        handed: dict = {}
-        for (index, _), got in zip(halves, first):
+    thirds = [(index, frozenset(labels[k::3])) for index, labels in months_of.items() for k in range(3)]
+    with ProcessPoolExecutor(make.WORKERS, initializer=cover.start_worker) as light:
+        second = dict(zip([job[0] for job in asked], light.map(one_set, asked, chunksize=8)))
+    handed: dict = {}
+    with ProcessPoolExecutor(len(thirds), initializer=cover.start_worker) as heavy:                   # each holds a whole table: after the others are gone
+        for (index, _), got in zip(thirds, heavy.map(first_way, thirds)):
             handed.update({(index, *where): found for where, found in got.items()})
 
     total, count = defaultdict(int), defaultdict(int)
@@ -417,7 +433,8 @@ def main() -> None:
               "items_whose_tags_did_not_change": unchanged, "off_the_page": off_the_page, "off_the_page_and_not_by_rule_1": not_the_page,
               "put_back_member_months": {name: {index: count[("put back", name, index, "all")] for index in make.INDEXES} for name in unchanged},
               "covered": table("covered", [*filed.ITEMS, "market_cap"]), "by_its_own_tags": table("own tag", filed.ITEMS), "stands_in": table("stands in", ("revenue", "gross_profit")),
-              "signals": table("signal", cover.SIGNALS), "blank_for_two_bases": table("two bases", FLOWS), "no_second_version": table("no second version", FLOWS),
+              "signals": table("signal", cover.SIGNALS), "blank_for_two_bases": table("two bases", FLOWS), "blank_below_zero": table("below zero", sorted(filed.NEVER_BELOW_ZERO)),
+              "blank_below_zero_member_months": {name: {index: count[("below zero", name, index, "all")] for index in make.INDEXES} for name in filed.ITEMS if any(count[("below zero", name, index, "all")] for index in make.INDEXES)}, "no_second_version": table("no second version", FLOWS),
               "no_second_version_of_those_put_together": table("no second version", FLOWS, of="put together"), "older_period": table("older", filed.ITEMS),
               "blank_beside_a_cash_flow": table("blank beside a cash flow", CASH_LINES), "of_them_marked": table("marked", CASH_LINES),
               "transition_reports": table("transition", filed.ITEMS)}

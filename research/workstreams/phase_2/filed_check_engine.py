@@ -22,9 +22,11 @@ AND TWO MORE since the owner's rulings of 24 Dec 2026 on report 02b, Section 5, 
   two bases    flows alone: the table's twelve months to that day are blank, their pieces being on two bases. Never "the same"
   a period not over   the engine's value, or one of its four quarters, is of a period that ends after the day it was filed. The engine
                reads such a fact and the table does not
+  below zero   the table's figure is blank, being below zero, or made from one that is, in a line that can never be (his ruling later
+               that day). Never "the same"
 THE PASS RULE: nothing is unexplained. The rule 2 ones are counted by size, and the ten largest are printed to be read.
 
-The run of 23 Dec, on the table before those rulings, is results/filed_check_engine_run1.json.
+The run of 23 Dec, on the table before those rulings, is results/filed_check_engine_run1.json, and the one before the last of them _run2.
 
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_check_engine
 """
@@ -65,8 +67,9 @@ def the_tables_row(rows: list[dict], item: str, end: date, kinds: set) -> dict |
     there = {}
     for row in rows:
         if row["period_end"] == end and row["kind"] in kinds:
-            place = (row["kind"] == filed.BLANKED, row["date"])                                      # a blanked one only where the tag has no other
-            if row["tag"] not in there or place < (there[row["tag"]]["kind"] == filed.BLANKED, there[row["tag"]]["date"]):
+            blank = (filed.BLANKED, filed.BELOW)
+            place = (row["kind"] in blank, row["date"])                                              # a blanked one only where the tag has no other
+            if row["tag"] not in there or place < (there[row["tag"]]["kind"] in blank, there[row["tag"]]["date"]):
                 there[row["tag"]] = row
     return next((there[tag] for tag in filed.ITEMS[item].tags + filed.ITEMS[item].made if tag in there), None)
 
@@ -77,6 +80,8 @@ def in_other_money(gave: set) -> bool:
 
 def judge_balance(row: dict | None, value: float, day: date, gave: set, accepted_late: bool, end: date | None = None) -> str:
     """What a balance's comparison comes to. `end`: the last day of the engine's period."""
+    if row is not None and row.get("kind") == filed.BELOW:
+        return "below zero"
     if row is not None and row["value"] == value and row["date"] == day:
         return "the same"
     if end is not None and end > day:
@@ -95,8 +100,8 @@ def judge_flow(row: dict | None, total: float, gave: list[set], early: bool = Fa
     after the day it was filed."""
     if row is None:
         return "the table has none"
-    if row.get("kind") == filed.BLANKED:
-        return "two bases"
+    if row.get("kind") in (filed.BLANKED, filed.BELOW):
+        return row["kind"]
     if abs(row["value"] - total) <= SAME * max(abs(total), abs(row["value"])):
         return "the same"
     if early:
@@ -125,7 +130,7 @@ def one_set(parts: tuple) -> list[tuple]:
             end, day = cover._day(one["end"]), cover._day(one["filed"])
             if end < SINCE or day > FILED_BY:
                 continue
-            row, gave = the_tables_row(ours[item], item, end, {filed.BALANCE}), tags_that_gave(facts, metric, one["end"], float(one["value"]), one["filed"])
+            row, gave = the_tables_row(ours[item], item, end, {filed.BALANCE, filed.BELOW}), tags_that_gave(facts, metric, one["end"], float(one["value"]), one["filed"])
             verdict = judge_balance(row, float(one["value"]), day, gave, late, end)
             if row is None and verdict == "unexplained" and not {tag for _, tag, _ in gave} & set(filed.ITEMS[item].tags):
                 verdict = "item list"                                       # a tag that was dropped, with nothing to make the figure from
@@ -144,7 +149,7 @@ def one_set(parts: tuple) -> list[tuple]:
                 continue
             total = sum(float(one["value"]) for one in four)
             gave = [tags_that_gave(facts, item, one["end"], float(one["value"]), one["filed"]) for one in four]
-            row = the_tables_row(ours[item], item, end, {filed.TWELVE, filed.YEAR, filed.BLANKED})
+            row = the_tables_row(ours[item], item, end, {filed.TWELVE, filed.YEAR, filed.BLANKED, filed.BELOW})
             early = any(one["end"] > one["filed"] for one in four)
             out.append((item, judge_flow(row, total, gave, early), name, end.isoformat(), total, row and row["value"], row and row["tag"], sorted({tag for one in gave for _, tag, _ in one})))
     return out

@@ -185,6 +185,16 @@ and no older period fills it. Revenue alone may then use its last full year, fro
 the same tag. Where the earlier part was not filed again there is nothing to
 compare, and a wrong figure can stand: a known limit.
 
+**Below zero.** A figure below zero is blank, in the same way, in the 23 lines that can
+never be: money paid out or received, things owned, most amounts owed, and share counts
+(research.lab.filed_figures.NEVER_BELOW_ZERO). Not in revenue, income, tax, cash flow,
+equity, retained earnings, a cost, depreciation or debt due in a year.
+
+**Another scale.** Some reports give a figure a thousand or a million times too large or
+too small, and nothing blanks it: a known limit. An entry that uses a change in the
+filed share count says in its registered definition what size of change it treats as
+blank. For a company's size use filed.market_caps, which these slips do not reach.
+
 **A bank's revenue is before its interest cost.** Most come from the tag
 `Revenues`, which is larger than the "total revenue" the bank prints and moves
 with interest rates. An entry that uses revenue says what it does with banks.

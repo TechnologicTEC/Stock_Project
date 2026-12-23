@@ -22,6 +22,10 @@ Every count is over the member months of January 2016 to May 2024 in each index,
    whether the figure is as filed or put together from pieces.
    THE SUGGESTION MEASURED: such a figure is blank. Its cost is the member months lost.
 
+COUNTED AGAIN on 24 Dec 2026, on the table made after the owner's answer: 2 is a rule for the lines that can never be below zero, and what is
+left below zero here is in the lines of LINES that are not on its list (filed-figures-items.md, Section 6); 1 is a known limit, and its
+share of member months is given by item (`touched`: the shown ones, so the least it can be). The count before is _run1.
+
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_slips
 """
 from __future__ import annotations
@@ -97,6 +101,12 @@ def one_set(job: tuple) -> list[tuple]:
     return out
 
 
+def touched(count: dict, total: dict) -> dict:
+    """{item: {index: the share (%) of its member months whose figure is shown to be at another scale}}, for every item."""
+    return {name: {index: round(100.0 * sum(count.get((word, name, index), 0) for word in ("a jump that is shown", "shown and no jump")) / months, 2) for index, months in total.items()}
+            for name in filed.ITEMS}
+
+
 def main() -> None:
     from concurrent.futures import ProcessPoolExecutor
 
@@ -139,7 +149,7 @@ def main() -> None:
     summed = {word: {kind: {**{index: sum(count[(word, name, index)] for name in names) for index in make.INDEXES},
                             "companies": len(set().union(*(companies[(word, name)] for name in names)))} for kind, names in kinds.items()} for word in every}
     result = {"what": "how far the slips that check 5 found reach; the method is the script's own text", "the_method": __doc__, "no_return_read": True, "member_months": dict(total),
-              "figures_by_kind": summed, "by_item": by_item, "cases": sorted(cases.values(), key=lambda one: (one["what"], one["item"], one["filings"], one["period_end"]))}
+              "share_of_member_months_at_another_scale": touched(count, total), "figures_by_kind": summed, "by_item": by_item, "cases": sorted(cases.values(), key=lambda one: (one["what"], one["item"], one["filings"], one["period_end"]))}
     print(results.write_new(RESULT, result, default=str).name, "member months", dict(total))
     for word in every:
         print(word, summed[word])
