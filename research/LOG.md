@@ -1843,9 +1843,17 @@ his words): the five points.
 - The baseline: 2,905 values, 2,904 equal, the last the commit stamp.
 - Left: 705 times in 93 files, 626 of them in the results folders.
 
+**Then, on the owner's word ("Yes, change them")** (to 5:19pm NZ, from the clock)
+- `9e3c853` the approval and the two rules, before a file was changed.
+- `953466b` the name taken out of the results, the manifests, the engine's
+  comments, `research/lab0` and the key that Section 6 names: 86 files.
+- Both rules pass: 328,878 values and lines equal, and the baseline's figures.
+- The commit that holds this line: the engine pin moved to `975364f`, the
+  results of both checks, the records.
+- Left: 61 times in 12 files, where a hash or the registry's check holds them.
+
 **Waiting on the owner**
 - His push, the pull request and its merge. Then WS-06's next session.
-- The name in `engine/`, `research/lab0` and one key that Section 6 names.
 
 **Blockers**
 - None.

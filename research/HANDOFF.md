@@ -270,13 +270,15 @@ is copied again, on the owner's word.
 **When the lab's code changes**, the baseline is run and compared the same way:
 `research/workstreams/phase_2/baseline_names_rerun.py` and
 `baseline_names_compare.py` are the pattern: its rule names the pin's fields, and
-it passed on 23 Dec 2026. The baseline does not call the harness.
+it passed on 23 Dec 2026. The baseline does not call the harness. For a change to
+`engine/`, the pattern is `baseline_engine_words_rerun.py` and its compare.
 
-**The owner's name** is still in `engine/` (17 times), `research/lab0` (twice) and
-the key of `phase-1.yaml` that Section 6 names. Each waits for the owner's word:
-the first moves the pin, the second is not edited without it, and the third
-changes Section 6. The results folders, the pull manifests and five ruling tables
-keep it as evidence (`RULES.md`, "Where the work happens").
+**The pin moved on 23 Dec 2026**, on the owner's word, to `975364f`: only the
+engine's comments changed, and the baseline gave the same figures. A branch made
+before it is off the pin until it merges `main`; its reports would say so.
+
+**The owner's name** stays in 12 files, 61 times, and no more is to be taken out
+(`RULES.md`, "Where the work happens", says which and why).
 
 **A run again** (his choice A, 14 Dec) and **a stamp cleared** (22 Dec) are
 blocks in a lead's file. `phase-2.yaml` does not exist yet: make it

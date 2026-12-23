@@ -33,15 +33,18 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 SNAPSHOT = Path(__file__).resolve().parent / "engine_sector_snapshot.json"
 
-# `git rev-parse HEAD:engine` on 22 Dec 2026, the same on `main` (8bd6e64) and on
-# research/phase-1. Last commit touching engine/: 8bd6e64.
+# `git rev-parse HEAD:engine` on 23 Dec 2026. Last commit touching engine/: 953466b.
+# MOVED ON 23 DEC 2026 ON THE OWNER'S WORD, from a438fc0a (22 Dec 2026). Only comments
+# changed. Its evidence: the 2021-26 baseline run at 953466b, every figure as on the old
+# one (phase_2/results/engine_words_23_dec_compare.json), and the engine's files parsed
+# before and after, no code moved (phase_2/results/names_23_dec_results_compare.json).
 # MOVED ON 22 DEC 2026 ON THE OWNER'S WORD, from 0a0be478 (4 Dec 2026, last commit
 # ebebe0e). Its evidence: the 2021-26 baseline run at 21aac71 on this engine, every
 # figure as on the old one (audit2/results/gate1_compare.json), and a search that the
 # lab reaches none of the code that changed (audit2/results/engine_change_reach_links.json).
 # IT MOVES ONLY ON HIS WORD. When a change to engine/ reaches `main`, the lead runs
 # the baseline and compares it first. No workstream moves it.
-PINNED_ENGINE_TREE = "a438fc0a9aac45e84c2abdec7e36359a815edd1b"
+PINNED_ENGINE_TREE = "975364f597707249bfc24e90b3e765cb16a8a561"
 
 
 class EngineChanged(RuntimeError):

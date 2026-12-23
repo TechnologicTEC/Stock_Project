@@ -1,0 +1,424 @@
+{
+  "rule": "The results files, the pull manifests, engine/ and research/lab0 before and after the owner's name was taken out of them, held\nto each other. WRITTEN AND COMMITTED BEFORE ANY OF THEM IS CHANGED; the rule is not changed after.\n\nWHY. \"A result file is never written over\" (research/RULES.md). The owner set that aside once, on 23 Dec 2026, for the name\nalone. This shows that nothing but the name moved.\n\nTHE RULE. Between the two commits given, for every file changed under a results folder, research/data/raw, engine/ or\nresearch/lab0:\n  a .json file      both parsed. The same shape, the same keys in the same order, and every number, true, false and null\n                    equal and of the same type. Every text and key equal, or equal once one word of the old reads \"the owner\"\n  a .py file        both parsed. The same code, but for texts, held as above\n  any other file    the same lines, held as above\n  no file added, gone or renamed\nAnd ACROSS ALL OF THEM that one word is the same word, whatever its case. Anything else, in any file, and the rule does not pass.\n\n    (from the working copy's top) python -m research.workstreams.phase_2.results_words_compare <before> <after>\n",
+  "before": "9e3c853bf8eee5106418428bc8d635240eafc27b",
+  "after": "953466bf01e51ddd3f0a4495f7ab970500645372",
+  "files": 82,
+  "values_and_lines_equal": 328878,
+  "by_the_name_alone": 654,
+  "differ": 0,
+  "different_words_swapped": 1,
+  "the_rule_passes": true,
+  "what_differs": [],
+  "by_file": {
+    "engine/bot/executor.py": {
+      "equal": 1475,
+      "by_the_name_alone": 4,
+      "differs": []
+    },
+    "engine/bot/risk.py": {
+      "equal": 811,
+      "by_the_name_alone": 2,
+      "differs": []
+    },
+    "engine/bot/strategies/creator_conviction.py": {
+      "equal": 1932,
+      "by_the_name_alone": 4,
+      "differs": []
+    },
+    "engine/bot/strategies/score_threshold.py": {
+      "equal": 624,
+      "by_the_name_alone": 3,
+      "differs": []
+    },
+    "engine/bot/strategies/screener_common.py": {
+      "equal": 1620,
+      "by_the_name_alone": 3,
+      "differs": []
+    },
+    "engine/bot/strategies/top_decile_long.py": {
+      "equal": 1014,
+      "by_the_name_alone": 3,
+      "differs": []
+    },
+    "engine/creator_signals.py": {
+      "equal": 2216,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "engine/projections.py": {
+      "equal": 3004,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "engine/screener_validation.py": {
+      "equal": 4122,
+      "by_the_name_alone": 2,
+      "differs": []
+    },
+    "engine/sponsorship.py": {
+      "equal": 556,
+      "by_the_name_alone": 2,
+      "differs": []
+    },
+    "research/data/raw/alpaca/phase1_spin_off_closes_big_steps/MANIFEST.json": {
+      "equal": 154,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/data/raw/alpaca/phase1_spin_off_closes_by_rule/MANIFEST.json": {
+      "equal": 134,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/data/raw/alpaca/phase1_spin_off_closes_no_list/MANIFEST.json": {
+      "equal": 34,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/data/raw/alpaca/phase1_spin_off_closes_seven_new/MANIFEST.json": {
+      "equal": 34,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/data/raw/alpaca/phase1_spin_off_closes_seven_trading/MANIFEST.json": {
+      "equal": 64,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/data/raw/alpaca/phase1_spin_off_opens/MANIFEST.json": {
+      "equal": 134,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/lab0/prod_read.py": {
+      "equal": 436,
+      "by_the_name_alone": 2,
+      "differs": []
+    },
+    "research/lab0/publishable.py": {
+      "equal": 179,
+      "by_the_name_alone": 2,
+      "differs": []
+    },
+    "research/workstreams/phase-1/audit/results/part2_price_door_level_check.json": {
+      "equal": 12033,
+      "by_the_name_alone": 25,
+      "differs": []
+    },
+    "research/workstreams/phase-1/audit/results/part2_sample.json": {
+      "equal": 3429,
+      "by_the_name_alone": 21,
+      "differs": []
+    },
+    "research/workstreams/phase-1/audit/results/part3_gate_checks.json": {
+      "equal": 957,
+      "by_the_name_alone": 3,
+      "differs": []
+    },
+    "research/workstreams/phase-1/audit/results/part5_hashes.json": {
+      "equal": 434,
+      "by_the_name_alone": 5,
+      "differs": []
+    },
+    "research/workstreams/phase-1/audit2/results/part1_probes.json": {
+      "equal": 11100,
+      "by_the_name_alone": 55,
+      "differs": []
+    },
+    "research/workstreams/phase-1/audit2/results/part1_probes_again.json": {
+      "equal": 10347,
+      "by_the_name_alone": 72,
+      "differs": []
+    },
+    "research/workstreams/phase-1/audit2/results/part2_door_probe.json": {
+      "equal": 198,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/P1-KNOWN-NULL-3_sp400.json": {
+      "equal": 21448,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/P1-KNOWN-NULL-3_sp400.md": {
+      "equal": 269,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/P1-KNOWN-NULL-3_sp500.json": {
+      "equal": 24716,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/P1-KNOWN-NULL-3_sp500.md": {
+      "equal": 267,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/P1-KNOWN-NULL-4_sp400.json": {
+      "equal": 21463,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/P1-KNOWN-NULL-4_sp400.md": {
+      "equal": 270,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/P1-KNOWN-NULL-4_sp400_record1.json": {
+      "equal": 32,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/P1-KNOWN-NULL-4_sp500.json": {
+      "equal": 24731,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/P1-KNOWN-NULL-4_sp500.md": {
+      "equal": 268,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/P1-KNOWN-NULL-4_sp500_record1.json": {
+      "equal": 32,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/as_is_moves_count.json": {
+      "equal": 1738,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/civi_gone_check.json": {
+      "equal": 549,
+      "by_the_name_alone": 2,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/company_numbers_2016.json": {
+      "equal": 13205,
+      "by_the_name_alone": 2,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/failures_exe_civi.json": {
+      "equal": 705,
+      "by_the_name_alone": 2,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/gate_checks.json": {
+      "equal": 897,
+      "by_the_name_alone": 3,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/known_null_3_run_sp400.json": {
+      "equal": 610,
+      "by_the_name_alone": 2,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/no_share_count_by_sector_and_size.json": {
+      "equal": 891,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/open_items_size.json": {
+      "equal": 941,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/other_companys_dividends_by_ruling.json": {
+      "equal": 4267,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/price_door_level_check.json": {
+      "equal": 12033,
+      "by_the_name_alone": 25,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/price_door_level_check_run1.json": {
+      "equal": 1460,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/price_door_level_check_run10.json": {
+      "equal": 9249,
+      "by_the_name_alone": 24,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/price_door_level_check_run11.json": {
+      "equal": 9359,
+      "by_the_name_alone": 25,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/price_door_level_check_run12.json": {
+      "equal": 10959,
+      "by_the_name_alone": 25,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/price_door_level_check_run13.json": {
+      "equal": 11003,
+      "by_the_name_alone": 25,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/price_door_level_check_run14.json": {
+      "equal": 11481,
+      "by_the_name_alone": 25,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/price_door_level_check_run15.json": {
+      "equal": 12033,
+      "by_the_name_alone": 25,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/price_door_level_check_run2.json": {
+      "equal": 2404,
+      "by_the_name_alone": 17,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/price_door_level_check_run3.json": {
+      "equal": 2880,
+      "by_the_name_alone": 24,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/price_door_level_check_run4.json": {
+      "equal": 4274,
+      "by_the_name_alone": 24,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/price_door_level_check_run5.json": {
+      "equal": 4609,
+      "by_the_name_alone": 24,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/price_door_level_check_run6.json": {
+      "equal": 4752,
+      "by_the_name_alone": 24,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/price_door_level_check_run7.json": {
+      "equal": 4834,
+      "by_the_name_alone": 24,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/price_door_level_check_run8.json": {
+      "equal": 8263,
+      "by_the_name_alone": 24,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/price_door_level_check_run9.json": {
+      "equal": 8314,
+      "by_the_name_alone": 24,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/prod_bars_compare_run1.NOT_TO_BE_USED.md": {
+      "equal": 15,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/prod_store_before_listing.json": {
+      "equal": 104,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/pull_prices_2016.json": {
+      "equal": 105,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/remove_marker_rows.json": {
+      "equal": 37,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/remove_yahoo_rows.json": {
+      "equal": 41,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/share_count_fallback_check.json": {
+      "equal": 291,
+      "by_the_name_alone": 6,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/share_count_rule_c_change.json": {
+      "equal": 1875,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/share_count_rule_c_change_run1.json": {
+      "equal": 2101,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/share_counts_cover.json": {
+      "equal": 1928,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/share_counts_cover_run1.json": {
+      "equal": 1908,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/spin_off_as_is_bars_before_the_day.json": {
+      "equal": 434,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/spin_off_opens.json": {
+      "equal": 953,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/spy_series.json": {
+      "equal": 265,
+      "by_the_name_alone": 3,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/whose_dividends_match.json": {
+      "equal": 3088,
+      "by_the_name_alone": 4,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/ws00_h2016.json": {
+      "equal": 8726,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/ws00_h2016_gates.json": {
+      "equal": 6457,
+      "by_the_name_alone": 4,
+      "differs": []
+    },
+    "research/workstreams/phase-1/results/ws00_h2016_gates_run1.json": {
+      "equal": 6457,
+      "by_the_name_alone": 4,
+      "differs": []
+    },
+    "research/workstreams/ws-00/results/bot_audit.md": {
+      "equal": 385,
+      "by_the_name_alone": 2,
+      "differs": []
+    },
+    "research/workstreams/ws-00/results/delisted_price_test_2016_2020.json": {
+      "equal": 929,
+      "by_the_name_alone": 1,
+      "differs": []
+    },
+    "research/workstreams/ws-00/results/feature_usage_audit.md": {
+      "equal": 298,
+      "by_the_name_alone": 13,
+      "differs": []
+    },
+    "research/workstreams/ws-00/results/holdout_2016_2021_search.md": {
+      "equal": 37,
+      "by_the_name_alone": 2,
+      "differs": []
+    },
+    "research/workstreams/ws-00/results/snapshot_proposal.md": {
+      "equal": 197,
+      "by_the_name_alone": 1,
+      "differs": []
+    }
+  }
+}

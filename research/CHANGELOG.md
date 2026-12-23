@@ -10294,3 +10294,20 @@ a result file is never written over is set aside. It stands for everything else.
 `phase-1/results/spin_off_closes_by_rule.json`, whose hashes the 2016-2021 test
 recorded as what it ran on; `spy_series_rulings.csv`, which the lab holds to its
 hash; and WS-06's six run files, which the registry's check refuses if changed.
+
+**DONE, AND BOTH RULES PASS** (`953466b`; 86 files, 649 lines)
+- `names_23_dec_results_compare.json`: 82 files held to themselves before the
+  change. 328,878 values and lines equal, 654 changed by the name alone, none
+  that differs, one word swapped throughout.
+- `engine_words_23_dec_compare.json`: the baseline from a fresh worktree at
+  `953466b`, 5:18pm NZ, 23.5 s, no call. 2,905 values, 2,901 equal; the four that
+  differ are the four the rule names. S&P 500 +0.0275, t 1.81; S&P 400 +0.0203, t
+  1.49.
+- **THE ENGINE PIN MOVED on the owner's word**, from `a438fc0a9aac` to
+  `975364f59770` (`research/lab/engine_pin.py`). What changed in `engine/` between
+  the two: comments in ten files, and no code, so there is no changed function
+  for the lab to reach. Records that name the old pin stay as they are.
+- **Section 6 of `PROGRAM.md`, on the owner's written approval**: in 6.5 the
+  registry's key reads `what_is_brought_to_the_owner`, as `phase-1.yaml` has it
+  now. No rule of Section 6 is changed.
+- The name is left 61 times in 12 files.

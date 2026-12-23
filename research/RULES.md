@@ -26,13 +26,13 @@ and `research/PROGRAM.md` differ, ask. Moved here from the starter prompts on
   `Technologic`, with GitHub's no-reply address, set for this repository on
   this PC: do not change it. A new line says "the owner", as in "(the owner,
   23 Dec 2026)", and a starter prompt or a request says it too.
-- **The files on `main` were cleaned of the name that day**, the archives and
-  the settled registry entries too: the one time their words were changed, and
-  by the name alone. It stays only where a change would break something or
-  touch evidence: every `results/` folder and the pull manifests, five ruling
-  tables held to a recorded hash, `engine/` (the pin), `research/lab0`, and
-  the key of `phase-1.yaml` that `PROGRAM.md` Section 6 names. Do not copy it
-  from there into a new line.
+- **The files on `main` were cleaned of the name that day**: the archives, the
+  settled registry entries and the result files too. It is the one time their
+  words were changed, on the owner's word and by the name alone; a result file
+  is still never written over. The name stays in 12 files: five ruling tables
+  and one result file whose hashes a result records, and WS-06's six run
+  files, which the registry's check refuses if changed. Do not copy it from
+  there into a new line.
 - Do not switch the main folder's branch.
 - Phases 0 and 1 came before this rule: each was squashed into one commit on
   `main`. Their full branches are tagged locally, `research/phase-0-archive`
