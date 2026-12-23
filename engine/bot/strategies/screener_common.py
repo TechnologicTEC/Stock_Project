@@ -24,7 +24,7 @@ from datetime import datetime
 # absorbs one missed weekly run.
 MAX_LEADERBOARD_AGE_DAYS = 14
 
-# The S&P 400 (mid caps) joins the ranking the bots trade from this date: Tane's
+# The S&P 400 (mid caps) joins the ranking the bots trade from this date: the owner's
 # call on 27 Oct 2026, to start at the November rebalance. Made knowing the
 # measurement: on the S&P 400 the composite score showed NO edge (IC +0.015,
 # t=0.72, 5 years, 399 names, vs +0.051 / t=2.15 on the S&P 500). The medians are
@@ -360,7 +360,7 @@ def refused_this_month(ctx) -> list[str]:
     For the monthly strategies, whose rebalance sizes every slot at exactly
     95% / slots: its last buy can come up a few dollars short (2 Nov 2026:
     composite's ZION, $92), and with the book only one name short the monthly
-    gate held that slot in cash until the next month. Tane, 3 Nov: retry it on a
+    gate held that slot in cash until the next month. The owner, 3 Nov: retry it on a
     later run — from this month's own list, never a re-ranking — once the cash
     for the whole position is there (executor.fund still refuses part-buys).
 

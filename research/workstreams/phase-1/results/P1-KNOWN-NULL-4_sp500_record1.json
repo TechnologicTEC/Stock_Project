@@ -1,5 +1,5 @@
 {
-  "what_it_is": "the record of a new feature's run, written by the harness before any figure is computed (Tane, 20 Dec 2026, his ruling 2a on report 01c: \"evaluate records the run before any figure is computed ... A run that stops partway counts as a run.\")",
+  "what_it_is": "the record of a new feature's run, written by the harness before any figure is computed (the owner, 20 Dec 2026, his ruling 2a on report 01c: \"evaluate records the run before any figure is computed ... A run that stops partway counts as a run.\")",
   "entry": "P1-KNOWN-NULL-4",
   "index": "sp500",
   "run": 1,

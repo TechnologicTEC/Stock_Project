@@ -185,7 +185,7 @@
             "remotes/origin/main",
             "remotes/space/main"
           ],
-          "text": "Tane: merge the weekend test (done on `main`, `269699d`, not pushed; he"
+          "text": "the owner: merge the weekend test (done on `main`, `269699d`, not pushed; he"
         }
       ]
     },
@@ -207,7 +207,7 @@
           "word": "b1f4e6a2c9d0",
           "status": "not a commit",
           "git_says": "unknown to git",
-          "text": "- Tane applied migration `b1f4e6a2c9d0`. Checked read-only: revision at head,"
+          "text": "- the owner applied migration `b1f4e6a2c9d0`. Checked read-only: revision at head,"
         },
         {
           "line": 1898,
@@ -275,7 +275,7 @@
             "remotes/origin/main",
             "remotes/space/main"
           ],
-          "text": "(`269699d`, the weekend test; Tane pushes)."
+          "text": "(`269699d`, the weekend test; the owner pushes)."
         }
       ]
     },
@@ -335,7 +335,7 @@
             "remotes/origin/main",
             "remotes/space/main"
           ],
-          "text": "- **The weekend test is merged into `main`** (`269699d`). Not pushed: Tane"
+          "text": "- **The weekend test is merged into `main`** (`269699d`). Not pushed: the owner"
         },
         {
           "line": 1755,
@@ -351,7 +351,7 @@
             "remotes/origin/main",
             "remotes/space/main"
           ],
-          "text": "was merged on Tane's word on 4 Dec (`c3461ad`), not pushed."
+          "text": "was merged on the owner's word on 4 Dec (`c3461ad`), not pushed."
         },
         {
           "line": 2430,

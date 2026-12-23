@@ -31,8 +31,8 @@
   "lasting_jumps": {
     "counts": 3217,
     "by_outcome": {
-      "the two sources agree with each other: not settled by Tane's words": 2197,
-      "only one source: not settled by Tane's words": 998,
+      "the two sources agree with each other: not settled by the owner's words": 2197,
+      "only one source: not settled by the owner's words": 998,
       "the sources disagree; the other one fits the earlier counts: use it": 17,
       "the sources disagree and neither fits the earlier counts: no market cap": 5
     }
@@ -41,15 +41,15 @@
     "with a count today": 110450,
     "count not flagged: unchanged": 100576,
     "flagged: the last unflagged count is over 200 days old, so no market cap": 9702,
-    "   of flagged, the two sources agree with each other: not settled by Tane's words": 6448,
-    "   of flagged, only one source: not settled by Tane's words": 3009,
+    "   of flagged, the two sources agree with each other: not settled by the owner's words": 6448,
+    "   of flagged, only one source: not settled by the owner's words": 3009,
     "flagged: falls back to the last unflagged count": 172,
     "   of flagged, not a lasting jump": 357,
     "   of flagged, the sources disagree; the other one fits the earlier counts: use it": 47,
     "   of flagged, the sources disagree and neither fits the earlier counts: no market cap": 13
   },
   "names_left_with_no_market_cap_by_kind": {
-    "the two sources agree with each other: not settled by Tane's words": {
+    "the two sources agree with each other: not settled by the owner's words": {
       "names": 114,
       "name_months": 6401,
       "the_most": [
@@ -175,7 +175,7 @@
         ]
       ]
     },
-    "only one source: not settled by Tane's words": {
+    "only one source: not settled by the owner's words": {
       "names": 60,
       "name_months": 2990,
       "the_most": [

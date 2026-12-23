@@ -19,7 +19,7 @@ names bought at 1/4, 27 Oct - 9 Nov 2026; see TRIM_FROM) — no top-ups when the
 about it, no trims when it runs. Until 28 Sep 2026 the book was four slots, with
 positions topped up toward 30% as bullish mentions grew; that overcommitted the
 account, since four quarters is already all of it, and the fourth buy went
-$313 overdrawn. Tane's call on 28 Sep, with six names qualifying: eight slots,
+$313 overdrawn. The owner's call on 28 Sep, with six names qualifying: eight slots,
 one size, and the clock below doing the job the top-ups were doing badly.
 
 A buy only happens when the account has the cash for ALL of it
@@ -103,7 +103,7 @@ ENTRY_BULLISH = 3           # arm A: the case made repeatedly
 SUSTAINED_BULLISH = 2       # arm B: fewer explicit calls...
 SUSTAINED_MENTIONS = 4      # ...but sustained coverage, and no dissent at all
 
-# The clock. Tane's numbers, 28 Sep 2026.
+# The clock. The owner's numbers, 28 Sep 2026.
 MAX_DAYS_LEFT = 30
 DAYS_ADDED = {"bullish": 10, "neutral": 5}      # bearish and unknown add nothing
 COUNTED_STANCES = frozenset(DAYS_ADDED)         # what counts as "a mention" for the queue
@@ -116,7 +116,7 @@ MAX_FEED_SILENCE_DAYS = 21
 
 DEFAULT_SLOTS = 8
 
-# The one-off trim, Tane's call on 27 Oct 2026. The four names held when slots
+# The one-off trim, the owner's call on 27 Oct 2026. The four names held when slots
 # went from 4 to 8 (AMD, MSFT, NVDA, NVTS) were bought at a quarter of the
 # account and never resized, so they sat at ~$2,000-2,800 each with cash at
 # -$314 (an overdraft since 24 Sep), and every qualifying name was refused for

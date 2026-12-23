@@ -24,7 +24,7 @@ not.
 without that band a name drifting two points of composite would round-trip. This
 strategy has no such band: the top decile is the book, and a name that leaves it
 at a rebalance is closed. (From the Nov 2026 merge the ranking is ~900 names and
-the book stays at 50 — Tane's call — so it is the top ~5.5%, inside decile 1.)
+the book stays at 50 — the owner's call — so it is the top ~5.5%, inside decile 1.)
 
 That is a deliberate difference, not an oversight. The decile boundary *is* the
 experiment — "does the signal hold across the whole decile" is a question about
@@ -245,7 +245,7 @@ def notes(ctx) -> list[dict]:
 
     # The basket BOUGHT against the same number from the bottom. On the S&P 500
     # alone that is exactly the top and bottom decile (~50 each). On the merged
-    # ranking (~900 names) the book stays at 50 — Tane's call — so a full decile
+    # ranking (~900 names) the book stays at 50 — the owner's call — so a full decile
     # (~90) would no longer be what "Top (bought)" says, and the two ends would
     # stop being comparable with the snapshots before the merge.
     top = book_rows(ctx, rows)

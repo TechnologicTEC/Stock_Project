@@ -11,7 +11,7 @@
   },
   "names": 262,
   "left_out": {
-    "ACE": "Tane's ruling of 3 Dec 2026: a change-log quirk; it can never enter the test"
+    "ACE": "the owner's ruling of 3 Dec 2026: a change-log quirk; it can never enter the test"
   },
   "sec_calls": {
     "filing_indexes": 0,
@@ -23,7 +23,7 @@
     "exact": 217,
     "exact + both-ends rule": 8,
     "loose": 11,
-    "settled by Tane's rules": 23
+    "settled by the owner's rules": 23
   },
   "by_status": {
     "matched": 262

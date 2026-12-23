@@ -75,7 +75,7 @@ standing changes.
   the position and its rule leaves a held position alone.
 - The account's ledger shows the funding and a one-cent fee. No SPY dividend
   was paid in, though SPY went ex-dividend in the window.
-- **Checked again on 3 Dec (decision 8 of Tane's review).** Alpaca's list has
+- **Checked again on 3 Dec (decision 8 of the owner's review).** Alpaca's list has
   the SPY dividend as ex-date 18 Sep, payable 30 Oct, $1.888834 a share. On
   the 13.125418 shares held that is $24.79. It had not been paid 34 days
   after the payable date. The three stock bots were paid 25 dividends
@@ -330,7 +330,7 @@ backtest four; 15 names is a concentrated book; 6 of the 15 names it held on
 2 Dec are mid caps, where the score showed less; or the backtest is still too
 kind.
 
-**Decided 3 Dec (decision 9 of Tane's review): Top 15 is left running.** Six
+**Decided 3 Dec (decision 9 of the owner's review): Top 15 is left running.** Six
 possible reasons are recorded before any is tested:
 
 1. The live bot scores on six factors; the backtest on four.

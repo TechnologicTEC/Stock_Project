@@ -1,9 +1,9 @@
 # Feature usage audit (Phase 0, Step 5, WS00-A1)
 
 Measured 3 Dec 2026, 8:32am NZ. Nothing was deleted or changed. Every label
-below was a proposal for Tane.
+below was a proposal for the owner.
 
-**Decided 3 Dec 2026 (decision 7 of Tane's review).** The labels are approved,
+**Decided 3 Dec 2026 (decision 7 of the owner's review).** The labels are approved,
 with one row added and three changes:
 
 1. **Row 38 added, MEASURE-FIRST:** the history block inside the raw-numbers
@@ -12,7 +12,7 @@ with one row added and three changes:
    waits until WS-05 and WS-10 have reported, in case they reuse the code.
 3. **Row 10** (the track-record note) is changed now to say plainly that
    there is no current result: a separate small production change, on its own
-   branch, shown to Tane before merge. Where its result should come from is
+   branch, shown to the owner before merge. Where its result should come from is
    still decided in Phase 1.
 4. **A "Demo value" column** is added to the table. The mid-January re-read
    of the page-view rows weighs it beside the view counts, because the site
@@ -69,11 +69,11 @@ Count of demo-value grades (38 rows): High 7, Medium 7, Low 9, None 15.
 - **Value to the core purpose** and the **label** are judgement, made under
   rules written in `research/registry/ws-00.yaml` (WS00-A1) before any usage
   figure was read.
-- **Demo value** (added 3 Dec on Tane's instruction) is judgement too: how
+- **Demo value** (added 3 Dec on the owner's instruction) is judgement too: how
   much the row helps a person who is shown the site understand what the
   project is. High, Medium, Low or None, under a rule in the registry
   (`demo_value_rule`). That rule was written after the usage figures were
-  known, so it is not blind to them. Tane can change any grade. "Guest demo:
+  known, so it is not blind to them. The owner can change any grade. "Guest demo:
   open" or "closed" beside a grade is measured from the code: the guest demo
   can open five pages (Dashboard, Holdings, Health, Backtest, Assistant).
   **That was the code on the morning of 3 Dec 2026.** The same evening the
@@ -150,7 +150,7 @@ Count of demo-value grades (38 rows): High 7, Medium 7, Low 9, None 15.
   contradicts its numbers, not its purpose. The fix belongs to Phase 1 and 4.
 - Row 29 (SPY harness). The rules say CUT (dormant, off the core path, still
   carried in 6 files). I label it MERGE because WS-15 plans a SPY benchmark
-  bot, and this is most of one. Tane approved MERGE on 3 Dec.
+  bot, and this is most of one. The owner approved MERGE on 3 Dec.
 
 **What would settle each MEASURE-FIRST row:**
 
@@ -158,7 +158,7 @@ Count of demo-value grades (38 rows): High 7, Medium 7, Low 9, None 15.
 |---|---|
 | 5 Sentiment, 17 News, 37 RSS | WS-10's FinBERT audit, and forward data from the Step 7 snapshot store. The page-view counter says whether anyone reads the News page. |
 | 6 Analyst | WS-05, on recommendation history the snapshot store collects (free history does not exist). |
-| 15 Health, 18 Cross-signal, 19 Backtesting, 21 Assistant | The page-view counter, for about six weeks, weighed beside each row's demo value (Tane, 3 Dec). Three of the four (Health, Backtesting, Assistant) are among the five pages the guest demo can open. |
+| 15 Health, 18 Cross-signal, 19 Backtesting, 21 Assistant | The page-view counter, for about six weeks, weighed beside each row's demo value (the owner, 3 Dec). Three of the four (Health, Backtesting, Assistant) are among the five pages the guest demo can open. |
 | 24 Creator Signals | WS-10's test of the mention history. Step 6 gives a first look through the creator bot. |
 | 28 The five strategies | Step 6 backtests. |
 | 38 Raw-numbers history block | First, how much space the table would hand back without the block (not measured: 51.9 MB is the table on disk, compressed; the block is 153.1 MB of its 156.5 MB of content). Then a check that nothing outside this repo reads it. Nothing is changed until both are done. |
@@ -181,12 +181,12 @@ judgements, not measurements.
 | 25 | YouTube fallbacks | 1 | 1 | 2 | 8 | Goes with whatever is decided for row 24. |
 | 29 | SPY harness | 1 | 1 | 2 | 8 | Fold into WS-15's benchmark bot. |
 
-**Suggested order, if Tane approves any of it** (all of it is Phase 6 work, none
+**Suggested order, if the owner approves any of it** (all of it is Phase 6 work, none
 of it is done here):
 
 1. Now, small and safe: the expired track-record note (row 10) says plainly
    that there is no current result. Decided 3 Dec; built on its own branch
-   and shown to Tane before merge.
+   and shown to the owner before merge.
 2. With the counter running: rows 15, 18, 19, 21 wait about six weeks, and
    are then read beside their demo value.
 3. With Phase 6: rows 20, 9, 16, 35 (small removals), then 8, 36, 25 (move
@@ -205,9 +205,9 @@ Grades (38 rows): High 7, Medium 7, Low 9, None 15. These are judgements.
 - **The guest demo cannot open most of them.** A guest can open five pages:
   Dashboard, Holdings, Health, Backtest and Assistant. The Screener,
   Validation and Trading Bot pages are closed to guests, so rows 1, 3, 27 and
-  28 are seen only when Tane shows them signed in. This is reported, not a
+  28 are seen only when the owner shows them signed in. This is reported, not a
   proposal to change it.
-  **Changed the same evening, on Tane's decision:** those three pages are now
+  **Changed the same evening, on the owner's decision:** those three pages are now
   open to guests, read-only, so rows 1, 3, 27 and 28 can be seen on the demo.
 - **The three CUT rows have little or none:** Paper Trading (20) Low, the
   save buttons (9) Low, the historical inputs (11) None.
@@ -256,7 +256,7 @@ Grades (38 rows): High 7, Medium 7, Low 9, None 15. These are judgements.
 - "Fixes" is a count of commit subjects, not of faults.
 - Timer history only goes back to 21 Nov (the timer started on 17 Nov).
 
-## Proposal for Tane to approve: a page-view counter
+## Proposal for the owner to approve: a page-view counter
 
 Nothing is built. This needs a production code change and one new table, so it
 is a "stop and ask".
@@ -276,7 +276,7 @@ is a "stop and ask".
   views)`. At most 12 pages x 3 roles x 365 days is about 13,000 rows a year,
   well under 1 MB. It needs one migration.
 - **How long:** six weeks, then the MEASURE-FIRST rows above are re-read.
-- **Its limit:** with one active user, the counts mostly tell Tane which pages
+- **Its limit:** with one active user, the counts mostly tell the owner which pages
   he opens himself. That is still the question for rows 15, 18, 19 and 21.
 
 Options, in order of my preference:

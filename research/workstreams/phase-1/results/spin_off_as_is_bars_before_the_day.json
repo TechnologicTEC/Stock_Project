@@ -10,7 +10,7 @@
     "sector_classification": "unchanged"
   },
   "rule": "this script's docstring, committed before the run",
-  "what_this_is": "a measurement for Tane's ruling, not the registered check; no call; nothing is applied to a series",
+  "what_this_is": "a measurement for the owner's ruling, not the registered check; no call; nothing is applied to a series",
   "events_with_no_factor_by_the_registered_check": [
     "CUZ 2016-10-07",
     "DD 2019-04-02",

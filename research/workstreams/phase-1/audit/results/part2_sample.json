@@ -51,7 +51,7 @@
             "canonical": "DOC@2024-03-01",
             "on": "2024-03-01",
             "side": "removed",
-            "evidence": "Added 11 Dec 2026 on Tane's word. The 'Physicians Realty Trust' removed on 2024-03-01 is CIK 0001574540: 'S&P 500 constituent Healthpeak Properties acquired Physicians Realty Trust' (the log's own reason), not today's DOC (Healthpeak)"
+            "evidence": "Added 11 Dec 2026 on the owner's word. The 'Physicians Realty Trust' removed on 2024-03-01 is CIK 0001574540: 'S&P 500 constituent Healthpeak Properties acquired Physicians Realty Trust' (the log's own reason), not today's DOC (Healthpeak)"
           }
         },
         {
@@ -320,7 +320,7 @@
             "form": "8-K12B",
             "filed": "2022-03-14",
             "accession": "0001193125-22-074381",
-            "what_the_new_companys_filing_shows": "ALSO NOT SHOWN in the first annual report after the change, filed 2023-02-28 (0001915657-23-000015): the words 'acquirer' and 'predecessor' are not in it (it speaks of the 'acquisition method' and of being 'successor issuer'). ACCOUNTING ACQUIRER NOT SHOWN in the three documents read (Tane's test of 5 Dec 2026): the notice and the quarterly reports filed 2022-05-09 (0001915657-22-000011) and 2022-08-08 (0001915657-22-000040). None uses the words. The nearest: 'The Sinclair Transactions were accounted for as a business combination using the acquisition method of accounting' (the August report). Not shown, so not carried on. The notice, read earlier:Successor: 'HF Sinclair hereby reports this succession in accordance with Rule 12g-3(f)'. The filing speaks of each share of HollyFrontier common stock (read only in part). BUT the same step brought in another business: 'acquisition of Sinclair Transportation Company' and 'Financial Statements of Business Acquired'."
+            "what_the_new_companys_filing_shows": "ALSO NOT SHOWN in the first annual report after the change, filed 2023-02-28 (0001915657-23-000015): the words 'acquirer' and 'predecessor' are not in it (it speaks of the 'acquisition method' and of being 'successor issuer'). ACCOUNTING ACQUIRER NOT SHOWN in the three documents read (the owner's test of 5 Dec 2026): the notice and the quarterly reports filed 2022-05-09 (0001915657-22-000011) and 2022-08-08 (0001915657-22-000040). None uses the words. The nearest: 'The Sinclair Transactions were accounted for as a business combination using the acquisition method of accounting' (the August report). Not shown, so not carried on. The notice, read earlier:Successor: 'HF Sinclair hereby reports this succession in accordance with Rule 12g-3(f)'. The filing speaks of each share of HollyFrontier common stock (read only in part). BUT the same step brought in another business: 'acquisition of Sinclair Transportation Company' and 'Financial Statements of Business Acquired'."
           }
         }
       ]
@@ -353,7 +353,7 @@
             "the_series_step": "1.399570",
             "accession": "0000912242-20-000007",
             "says": "On March 16, 2020, the Company announced a dividend/distribution of $ 0.50 per share for common stockholders and OP Unit holders of record on April 22, 2020.",
-            "why": "Alpaca's list holds another amount that day than the company's own filing gives, and the series takes out what the list holds. Tane 12 Dec 2026: 'where Alpaca lists a dividend at an amount different from the filing, and the filing is cited, the filed amount is used' (results/dividends_at_the_filed_amount_check.json)"
+            "why": "Alpaca's list holds another amount that day than the company's own filing gives, and the series takes out what the list holds. The owner 12 Dec 2026: 'where Alpaca lists a dividend at an amount different from the filing, and the filing is cited, the filed amount is used' (results/dividends_at_the_filed_amount_check.json)"
           }
         }
       ]
@@ -629,7 +629,7 @@
             "ex_day": "2018-03-28",
             "rate": "0.98",
             "the_series_step": "1.009801",
-            "why": "listed under the symbol while another company (CoreSite Realty) used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is one dividend at CoreSite's own close the day before. Tane 12 Dec 2026: 'hold the step to CoreSite's own close' (results/whose_dividends_match.json: confirmed; results/other_companys_dividends_by_ruling.json)"
+            "why": "listed under the symbol while another company (CoreSite Realty) used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is one dividend at CoreSite's own close the day before. The owner 12 Dec 2026: 'hold the step to CoreSite's own close' (results/whose_dividends_match.json: confirmed; results/other_companys_dividends_by_ruling.json)"
           }
         },
         {
@@ -640,7 +640,7 @@
             "ex_day": "2019-12-30",
             "rate": "1.22",
             "the_series_step": "1.010936",
-            "why": "listed under the symbol while another company (CoreSite Realty) used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is one dividend at CoreSite's own close the day before. Tane 12 Dec 2026: 'hold the step to CoreSite's own close' (results/whose_dividends_match.json: confirmed; results/other_companys_dividends_by_ruling.json)"
+            "why": "listed under the symbol while another company (CoreSite Realty) used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is one dividend at CoreSite's own close the day before. The owner 12 Dec 2026: 'hold the step to CoreSite's own close' (results/whose_dividends_match.json: confirmed; results/other_companys_dividends_by_ruling.json)"
           }
         },
         {
@@ -651,7 +651,7 @@
             "ex_day": "2020-12-30",
             "rate": "1.23",
             "the_series_step": "1.009931",
-            "why": "listed under the symbol while another company (CoreSite Realty) used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is one dividend at CoreSite's own close the day before. Tane 12 Dec 2026: 'hold the step to CoreSite's own close' (results/whose_dividends_match.json: confirmed; results/other_companys_dividends_by_ruling.json)"
+            "why": "listed under the symbol while another company (CoreSite Realty) used the ticker; the own company lists no dividend that day under its earlier ticker, and the step is one dividend at CoreSite's own close the day before. The owner 12 Dec 2026: 'hold the step to CoreSite's own close' (results/whose_dividends_match.json: confirmed; results/other_companys_dividends_by_ruling.json)"
           }
         },
         {
@@ -662,7 +662,7 @@
             "ex_day": "2016-10-04",
             "rate": "0.225",
             "the_series_step": "1.010839",
-            "why": "listed under the symbol while another company (Physicians Realty Trust) used the ticker; the own company lists no dividend that day under its earlier tickers, and the step is not one dividend at the key's own close. Confirmed BY Tane's ruling of 12 Dec 2026, not by the rule of the match, which read DOC 'between' (results/other_companys_dividends_by_ruling.json)"
+            "why": "listed under the symbol while another company (Physicians Realty Trust) used the ticker; the own company lists no dividend that day under its earlier tickers, and the step is not one dividend at the key's own close. Confirmed BY the owner's ruling of 12 Dec 2026, not by the rule of the match, which read DOC 'between' (results/other_companys_dividends_by_ruling.json)"
           }
         },
         {
@@ -673,7 +673,7 @@
             "ex_day": "2021-07-01",
             "rate": "0.23",
             "the_series_step": "1.012808",
-            "why": "listed under the symbol while another company (Physicians Realty Trust) used the ticker; the own company lists no dividend that day under its earlier tickers, and the step is not one dividend at the key's own close. Confirmed BY Tane's ruling of 12 Dec 2026, not by the rule of the match, which read DOC 'between' (results/other_companys_dividends_by_ruling.json)"
+            "why": "listed under the symbol while another company (Physicians Realty Trust) used the ticker; the own company lists no dividend that day under its earlier tickers, and the step is not one dividend at the key's own close. Confirmed BY the owner's ruling of 12 Dec 2026, not by the rule of the match, which read DOC 'between' (results/other_companys_dividends_by_ruling.json)"
           }
         },
         {
@@ -684,7 +684,7 @@
             "ex_day": "2019-05-30",
             "rate": "0.175",
             "the_series_step": "1.008767",
-            "why": "listed under the symbol while another company (Cadence Bancorporation, 0001614184) used the ticker: SEC's dated lists carry CADE under that number on 11 copies, 3 January to 1 November 2021, and under the member's (0001299939) from 1 December 2021; the own company lists no dividend that day under its earlier ticker BXS. Tane 12 Dec 2026: 'rule all 17 days the other company's, by SEC's dated lists' (results/cade_by_ruling.json; the other company's by the rule of 11 Dec too)"
+            "why": "listed under the symbol while another company (Cadence Bancorporation, 0001614184) used the ticker: SEC's dated lists carry CADE under that number on 11 copies, 3 January to 1 November 2021, and under the member's (0001299939) from 1 December 2021; the own company lists no dividend that day under its earlier ticker BXS. The owner 12 Dec 2026: 'rule all 17 days the other company's, by SEC's dated lists' (results/cade_by_ruling.json; the other company's by the rule of 11 Dec too)"
           }
         }
       ]
@@ -1283,7 +1283,7 @@
             "key": "ARNC",
             "index": "sp500",
             "month": "2020-04",
-            "ruled_by": "Tane, 7 Dec 2026",
+            "ruled_by": "the owner, 7 Dec 2026",
             "reason": "The same case as AA in November 2016 (his words: 'no return, the same as AA in November 2016'). The lab's membership table has ARNC (Arconic Inc., SEC company number 0000004281) as a member of the S&P 500 in the month of April 2020, dated 31 March and entered on 1 April 2020. On that day Arconic Inc. handed out Arconic Corporation (its current report 0001104659-20-043824: 'received one share of Arconic Corporation common stock for every four shares of the Company's common stock held as of the Record Date') and traded on as Howmet Aerospace under HWM; the bars under ARNC from that day are not shown to be the member's (split_list_fixes.csv: no return across). No bar of the member's own exists under this key at the entry day, so the name-month has no return. It is counted as missing."
           }
         }
@@ -1378,7 +1378,7 @@
             "bars_are": "XL Group plc under XL",
             "meets_next": "ticker change",
             "link": "shown by a filing",
-            "evidence": "RULED 4 Dec 2026 under Tane's rule on joins: ONE SHARE FOR ONE, shown by the company's own filing, so a return crosses. Its current report (8-K12B) filed 2016-07-25 (0000875159-16-000163): XL-Bermuda 'issued XL-Bermuda common shares to former holders of XL-Ireland ordinary shares ... on a one-for-one basis', and they 'will begin trading on the NYSE under the symbol XL, the same symbol under which the XL-Ireland ordinary shares previously traded, at the opening of the NYSE on July 25, 2016'.Asked as XL as of June and July 2016. Traded bars 2016-01-04 to 2016-07-22. The first pull's XL file starts 2016-07-25, the next trading day; no shared day. Same SEC company number on both sides (0000875159; SEC former name 'XL GROUP PLC' to 2016-07-13)."
+            "evidence": "RULED 4 Dec 2026 under the owner's rule on joins: ONE SHARE FOR ONE, shown by the company's own filing, so a return crosses. Its current report (8-K12B) filed 2016-07-25 (0000875159-16-000163): XL-Bermuda 'issued XL-Bermuda common shares to former holders of XL-Ireland ordinary shares ... on a one-for-one basis', and they 'will begin trading on the NYSE under the symbol XL, the same symbol under which the XL-Ireland ordinary shares previously traded, at the opening of the NYSE on July 25, 2016'.Asked as XL as of June and July 2016. Traded bars 2016-01-04 to 2016-07-22. The first pull's XL file starts 2016-07-25, the next trading day; no shared day. Same SEC company number on both sides (0000875159; SEC former name 'XL GROUP PLC' to 2016-07-13)."
           }
         },
         {
@@ -1391,7 +1391,7 @@
             "bars_are": "Senior Housing Properties Trust under SNH",
             "meets_next": "ticker change",
             "link": "shown by a filing",
-            "evidence": "RULED 4 Dec 2026 under Tane's rule on joins: THE SAME SHARES, shown by the company's own filing, so a return crosses. Its current report filed 2016-06-20 (0001104659-16-128207), Item 3.01: the common shares move their listing to NASDAQ, 'are expected to begin trading on the NASDAQ at the commencement of trading on July 1, 2016', and 'will continue to trade under the symbol SNH'. Nothing is exchanged or handed out. This is also why Alpaca's two answers break on 1 July 2016: the listing moved from one exchange to another.Asked as SNH. Traded bars 2016-01-04 to 2016-06-30. The first pull's DHC file starts 2016-07-01, the next trading day; no shared day. Same SEC company number on both sides (0001075415). Why Alpaca's two answers break on 1 July 2016 is not known."
+            "evidence": "RULED 4 Dec 2026 under the owner's rule on joins: THE SAME SHARES, shown by the company's own filing, so a return crosses. Its current report filed 2016-06-20 (0001104659-16-128207), Item 3.01: the common shares move their listing to NASDAQ, 'are expected to begin trading on the NASDAQ at the commencement of trading on July 1, 2016', and 'will continue to trade under the symbol SNH'. Nothing is exchanged or handed out. This is also why Alpaca's two answers break on 1 July 2016: the listing moved from one exchange to another.Asked as SNH. Traded bars 2016-01-04 to 2016-06-30. The first pull's DHC file starts 2016-07-01, the next trading day; no shared day. Same SEC company number on both sides (0001075415). Why Alpaca's two answers break on 1 July 2016 is not known."
           }
         },
         {
@@ -1496,7 +1496,7 @@
             "ruling": "end",
             "not_before": "",
             "not_after": "2022-07-20",
-            "reason": "The ticker passed to another company. This key is the old Healthcare Realty Trust, a member of the S&P 400 from April 2016 to July 2022. Its last trading day is 20 July 2022: the exchange's delisting notice is dated the next day. From 21 July 2022 the ticker HR is the company that took it over and its name (Healthcare Trust of America until then; the key HR), so the bars from that day are not this company's. There is no gap in the bars; only the filings and the other file show the change. Ruled by Tane on 4 Dec 2026, like PAY.",
+            "reason": "The ticker passed to another company. This key is the old Healthcare Realty Trust, a member of the S&P 400 from April 2016 to July 2022. Its last trading day is 20 July 2022: the exchange's delisting notice is dated the next day. From 21 July 2022 the ticker HR is the company that took it over and its name (Healthcare Trust of America until then; the key HR), so the bars from that day are not this company's. There is no gap in the bars; only the filings and the other file show the change. Ruled by the owner on 4 Dec 2026, like PAY.",
             "evidence": "SEC filing index 0000899749 (now 'HRTI, LLC', former name 'HEALTHCARE REALTY TRUST INC' to 2022-07-20): Form 25-NSE dated 2022-07-21 (0000876661-22-000574), Form 15-12G dated 2022-08-01, last quarterly report filed 2022-05-05. SEC filing index 0001360604 (today's 'Healthcare Realty Trust Inc'): former name 'HEALTHCARE TRUST OF AMERICA, INC.' to 2022-07-21. SEC's dated ticker lists carry HR as 0000899749 to the list of 2022-08-01 and as 0001360604 from the list of 2022-10-03. This key's file (asked as HR as of 2022-06-23) and the key HR's file hold the same bars on all 1,095 shared days from 2022-07-21 and differ on all 1,648 shared days to 2022-07-20 (results/scan_series.json). The S&P 400 log's row of 2022-07-21: 'Healthcare Trust of America acquired Healthcare Realty Trust'."
           }
         },
@@ -1507,7 +1507,7 @@
             "ruling": "cut before",
             "not_before": "2024-07-08",
             "not_after": "",
-            "reason": "The bars before 8 July 2024 are another company's: WestRock's. This key's file and the WRK file hold the same bar on every one of their 2,743 days. This key is Smurfit Westrock plc, a member of the S&P 500 from August 2024. Tane, 7 Dec 2026: 'CR and SW: cut, as the rule says.' The identity rule flags every bar before 1 March 2024; SEC listed this company's number from April 2024, three months before its shares traded, so the list's date does not give the day. SAID PLAINLY: no sentence read says in so many words that SW first traded on 8 July 2024. It is the first trading day after WestRock's shares were suspended, by WestRock's own filing.",
+            "reason": "The bars before 8 July 2024 are another company's: WestRock's. This key's file and the WRK file hold the same bar on every one of their 2,743 days. This key is Smurfit Westrock plc, a member of the S&P 500 from August 2024. The owner, 7 Dec 2026: 'CR and SW: cut, as the rule says.' The identity rule flags every bar before 1 March 2024; SEC listed this company's number from April 2024, three months before its shares traded, so the list's date does not give the day. SAID PLAINLY: no sentence read says in so many words that SW first traded on 8 July 2024. It is the first trading day after WestRock's shares were suspended, by WestRock's own filing.",
             "evidence": "WestRock (0001732845), current report filed 2024-07-09 (0000950142-24-001867): 'On July 5, 2024, WestRock notified the New York Stock Exchange (\"NYSE\") that the Merger had been consummated and requested that the NYSE suspend trading of WestRock Common Stock on the NYSE prior to the opening of trading on July 8, 2024.' The same report: each WestRock share 'was cancelled and automatically converted into the right to receive, without interest, $5.00 in cash ... and one validly issued, fully paid and non-assessable ordinary share of Smurfit WestRock'. Smurfit Westrock (0002005951), current report filed 2024-07-08 (0001104659-24-078355), cover: 'Ordinary shares, par value $0.001 per share / SW / New York Stock Exchange'."
           }
         }
@@ -1994,7 +1994,7 @@
             "says_second_rate": "was converted in to the right to receive 0.8824 shares of common stock",
             "symbol_accession": "0001140361-20-004816",
             "says_symbol": "ceased trading under the ticker symbol GDI on Friday, February 28, 2020 and, on March 2, 2020, commenced trading under the ticker symbol IR",
-            "state": "RATE NOT COMPLETE: 0.8824 Ingersoll Rand shares for each share of the business is cited; how many shares of the business a Trane share received is in no filing read; no factor until it is cited. READ 8 DEC, on Tane's word, the completion 8-Ks (0001466258-20-000089, 0001140361-20-004816) and the registration filing (the prospectus 0001140361-20-000992): the prospectus gives a formula and no number ('a number of shares of Ingersoll Rand Industrial common stock equal to (i) the total number of shares of Ingersoll Rand Industrial common stock held by Ingersoll Rand on the date of the Distribution, multiplied by (ii) a fraction'); STILL NO RATE, so it stays as is, listed"
+            "state": "RATE NOT COMPLETE: 0.8824 Ingersoll Rand shares for each share of the business is cited; how many shares of the business a Trane share received is in no filing read; no factor until it is cited. READ 8 DEC, on the owner's word, the completion 8-Ks (0001466258-20-000089, 0001140361-20-004816) and the registration filing (the prospectus 0001140361-20-000992): the prospectus gives a formula and no number ('a number of shares of Ingersoll Rand Industrial common stock equal to (i) the total number of shares of Ingersoll Rand Industrial common stock held by Ingersoll Rand on the date of the Distribution, multiplied by (ii) a fraction'); STILL NO RATE, so it stays as is, listed"
           }
         }
       ]
@@ -2109,7 +2109,7 @@
             "new_symbol": "",
             "price_series": "as is",
             "the_series_step": "1.427898",
-            "why": "spin-off (Technip Energies; one for five; listed in Paris; 0001681459-21-000043); no first close can be pulled. No member month's momentum looks back over the day (results/no_list_moves_count.json) so by Tane's word of 10 Dec 2026 nothing is applied: a known limit. The fully adjusted file carries Alpaca's own step and the split-adjusted file none"
+            "why": "spin-off (Technip Energies; one for five; listed in Paris; 0001681459-21-000043); no first close can be pulled. No member month's momentum looks back over the day (results/no_list_moves_count.json) so by the owner's word of 10 Dec 2026 nothing is applied: a known limit. The fully adjusted file carries Alpaca's own step and the split-adjusted file none"
           }
         },
         {
@@ -2120,7 +2120,7 @@
             "new_symbol": "CEG",
             "price_series": "spin-off factor",
             "the_series_step": "1.405286",
-            "why": "spin-off (Constellation Energy Corporation, CEG; 1/3 of a share a share; a new listing); in no list of the price files: the split-adjusted file carries no factor on the day and the fully adjusted file carries Alpaca's own step. Tane 10 Dec 2026: the engine's factor goes into both series and the step in Alpaca's own adjusted series is taken out; 12 Dec 2026: his go for the nine calls. Terms cited in spin_off_terms_seven_new.csv; first close pulled on 12 Dec 2026 (results/seven_first_closes.json)"
+            "why": "spin-off (Constellation Energy Corporation, CEG; 1/3 of a share a share; a new listing); in no list of the price files: the split-adjusted file carries no factor on the day and the fully adjusted file carries Alpaca's own step. The owner 10 Dec 2026: the engine's factor goes into both series and the step in Alpaca's own adjusted series is taken out; 12 Dec 2026: his go for the nine calls. Terms cited in spin_off_terms_seven_new.csv; first close pulled on 12 Dec 2026 (results/seven_first_closes.json)"
           }
         },
         {
@@ -2131,7 +2131,7 @@
             "new_symbol": "WBD",
             "price_series": "spin-off factor",
             "the_series_step": "1.309368",
-            "why": "spin-off (Warner Bros. Discovery, Inc., WBD; 0.241917 of a share a share; a company that already trades); in no list of the price files: the split-adjusted file carries no factor on the day and the fully adjusted file carries Alpaca's own step. Tane 10 Dec 2026: the engine's factor goes into both series and the step in Alpaca's own adjusted series is taken out; 12 Dec 2026: his go for the nine calls. Terms cited in spin_off_terms_seven_trading.csv; close on the day pulled on 12 Dec 2026 (results/seven_closes_on_the_day.json)"
+            "why": "spin-off (Warner Bros. Discovery, Inc., WBD; 0.241917 of a share a share; a company that already trades); in no list of the price files: the split-adjusted file carries no factor on the day and the fully adjusted file carries Alpaca's own step. The owner 10 Dec 2026: the engine's factor goes into both series and the step in Alpaca's own adjusted series is taken out; 12 Dec 2026: his go for the nine calls. Terms cited in spin_off_terms_seven_trading.csv; close on the day pulled on 12 Dec 2026 (results/seven_closes_on_the_day.json)"
           }
         }
       ]
@@ -2169,7 +2169,7 @@
             "list_factor": "1.238",
             "count_scaling": "none",
             "price_series": "spin-off factor",
-            "why": "spin-off (Apergy); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)"
+            "why": "spin-off (Apergy); as is until 8 Dec 2026 (the owner: wherever a first close is cited and pulled the engine's factor is used)"
           }
         },
         {
@@ -2180,7 +2180,7 @@
             "list_factor": "1.156",
             "count_scaling": "none",
             "price_series": "spin-off factor",
-            "why": "spin-off (Perspecta); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)"
+            "why": "spin-off (Perspecta); as is until 8 Dec 2026 (the owner: wherever a first close is cited and pulled the engine's factor is used)"
           }
         },
         {
@@ -2392,7 +2392,7 @@
             "amount": "1.245568",
             "ruling": "take out once",
             "the_series_step": "",
-            "cites": "The fund's own record: State Street's file of the historical distributions of its SPDR ETFs (spdr-etf-historical-distributions.xlsx, downloaded 2026-12-12T08:44:24+00:00 from https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx, sha256 7012b78bb2fea80ba3c341f571c26e22a90f60923a94cabfcf6ed2c900efdc3a). Its row for SPY with EX-DATE 06/15/2018 prints DIVIDEND ($) 1.245568. Alpaca's list and its adjusted series hold no dividend of SPY on that day (results/pull_spy.json; results/spy_record_check.json). The trust's prospectus (0001193125-19-011524): 'The regular quarterly ex-dividend date for Units is the third (3rd) Friday in each of March, June, September and December'. Tane, 12 Dec 2026: 'take the two out by a ruled table that cites the record, as members' days are ... It is for SPY alone'."
+            "cites": "The fund's own record: State Street's file of the historical distributions of its SPDR ETFs (spdr-etf-historical-distributions.xlsx, downloaded 2026-12-12T08:44:24+00:00 from https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx, sha256 7012b78bb2fea80ba3c341f571c26e22a90f60923a94cabfcf6ed2c900efdc3a). Its row for SPY with EX-DATE 06/15/2018 prints DIVIDEND ($) 1.245568. Alpaca's list and its adjusted series hold no dividend of SPY on that day (results/pull_spy.json; results/spy_record_check.json). The trust's prospectus (0001193125-19-011524): 'The regular quarterly ex-dividend date for Units is the third (3rd) Friday in each of March, June, September and December'. The owner, 12 Dec 2026: 'take the two out by a ruled table that cites the record, as members' days are ... It is for SPY alone'."
           }
         }
       ]

@@ -5,7 +5,7 @@ ZipTrader closes most videos with "our sponsored segment on <company>, ticker
 symbol <X>" — 40 of 54 scanned videos by Oct 2026 — and extraction recorded
 those stocks as ordinary mentions, usually bullish: VNRX was sponsored three
 times in six weeks, which alone would have cleared creator_conviction's bar.
-Tane, 16 Oct 2026: sponsored segments don't count toward the queue. They are
+The owner, 16 Oct 2026: sponsored segments don't count toward the queue. They are
 kept and labelled (VideoMention.sponsored), and every mention count leaves them
 out (creator_signals.mention_leaderboard / mention_history / ticker_stance).
 

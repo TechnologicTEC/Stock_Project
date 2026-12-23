@@ -1,4 +1,4 @@
-"""What the usage audit may publish (Tane, 3 Dec 2026).
+"""What the usage audit may publish (the owner, 3 Dec 2026).
 
 The repository is public. The usage audit reads production counts grouped by
 role. With one owner and one friend, a "per role" row is a row about one

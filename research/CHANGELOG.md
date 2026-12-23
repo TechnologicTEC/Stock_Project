@@ -4346,7 +4346,7 @@ it is applied).
   the suspect stamp.
 - *One name:* every line added says Delta, as `PROGRAM.md` does. Section 6
   holds the word "the owner" nowhere (counted after the edit). One registry key
-  it cites is named `what_is_brought_to_tane`: that is the key's name.
+  it cites is named `what_is_brought_to_the_owner`: that is the key's name.
 
 **6.3: TODAY'S TEXT BESIDE WHAT `run_settings.py` USES.** The text as it
 stood before the edit:
@@ -4394,7 +4394,7 @@ tables is in `results/run_settings_check.json` (12 Dec).
 | The lock lifted on 10 Dec 2026 | 6.3 | registry `ws-00.yaml`, the status of `WS00-H2016`; `RULES.md` |
 | 0.10 | 6.5 | `research/lab/stats.py`, `ALARM_AT`; registry `phase-1.yaml`, P1-G3 |
 | 15 and 45 days; January 2021 | 6.5 | `research/lab/pull.py`; `research/lab/identity.py` (the first dated list is of 3 January 2021) |
-| 1% | 6.5 | registry `phase-1.yaml`, `what_is_brought_to_tane` |
+| 1% | 6.5 | registry `phase-1.yaml`, `what_is_brought_to_the_owner` |
 | The dates of his rulings (3, 7, 8, 10, 11, 12 Dec) | throughout | the registry blocks each line names |
 
 **ADDED OR DROPPED, AND NOT ON HIS LIST. Each is his to strike before the

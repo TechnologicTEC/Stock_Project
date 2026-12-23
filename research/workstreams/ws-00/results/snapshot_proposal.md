@@ -189,7 +189,7 @@ written on Sunday 6 Dec and Monday 7 Dec, NZ time. As on 2 Dec, I can take a
 read-only copy to this PC by hand each week if asked. That is a stopgap: it
 depends on someone remembering.
 
-## What I need from Tane
+## What I need from the owner
 
 1. Build it, or not.
 2. Where to keep it: C (recommended), D or B.

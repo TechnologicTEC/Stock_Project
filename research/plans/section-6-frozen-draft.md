@@ -132,7 +132,7 @@ data are in the frozen text:
 >   brought to the owner, and a fix goes into the lab's tables only after it is
 >   recorded with what it touches. The size is read from price levels, never
 >   from a return. (the owner, 8 and 10 Dec 2026; registry `phase-1.yaml`,
->   `what_is_brought_to_tane`, `the_materiality_rule_for_phase_2`.)
+>   `what_is_brought_to_the_owner`, `the_materiality_rule_for_phase_2`.)
 > - **A rule, tolerance or sample is written down and committed before the
 >   data it judges is read. A result file is never written over.**
 >   (`research/RULES.md`.)

@@ -624,7 +624,7 @@
    "earliest_first_bar": "2016-01-04"
   },
   "identity_rule": {
-   "what": "answers asked 15 and 45 days before the removal must be one series whose dates cover the exit; replaces 'keep the longest answer' (Tane, 3 Dec 2026)",
+   "what": "answers asked 15 and 45 days before the removal must be one series whose dates cover the exit; replaces 'keep the longest answer' (the owner, 3 Dec 2026)",
    "covered": 8,
    "not_covered": [],
    "passed": true

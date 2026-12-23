@@ -46,7 +46,7 @@ def t_critical(alpha: float, df: float | None) -> float:
     The cross-sectional t-stat rests on ~20 independent dates, not hundreds, so
     the normal's 1.96 is too lenient: at 19 degrees of freedom the bar is 2.09.
     The 1 Nov 2026 S&P 500 run (t = 1.99) was called significant against 1.96
-    and has p ~ 0.06 against the right bar (Tane, 3 Nov 2026: use the honest one).
+    and has p ~ 0.06 against the right bar (the owner, 3 Nov 2026: use the honest one).
 
     Student-t quantile from the normal one by the Cornish-Fisher expansion (Hill
     1970) — no scipy, as elsewhere here. Within 0.005 of the exact value from

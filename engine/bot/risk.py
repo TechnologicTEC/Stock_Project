@@ -217,7 +217,7 @@ def position_notional(equity: float, target_slots: int, max_position_pct: float)
     return max(0.0, equity * (1.0 - CASH_CUSHION) * weight)
 
 
-# The cash cushion — Tane's rule, 29 Sep 2026, all five strategies. Positions are
+# The cash cushion — the owner's rule, 29 Sep 2026, all five strategies. Positions are
 # sized from 95% of the account, so a full book leaves 5% in cash. Since 3 Nov
 # 2026 buys may spend up to half of it (CUSHION_BUYS_MAY_USE, below), and a run
 # of retry buys alone all of it (executor.cushion_for); never below $0.
@@ -236,7 +236,7 @@ def position_notional(equity: float, target_slots: int, max_position_pct: float)
 # among them — so instead each sell-and-replace leaves ~5% of the sale behind.
 CASH_CUSHION = 0.05
 
-# How much of that cushion a run's buys may spend. Tane, 3 Nov 2026: the
+# How much of that cushion a run's buys may spend. The owner, 3 Nov 2026: the
 # cushion is there so cash never goes NEGATIVE, and dipping slightly into it
 # through price movement is fine. Half stays held back for the risk it was built
 # for — a same-run sale filling below its counted price. Positions are still
