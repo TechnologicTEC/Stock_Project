@@ -1,0 +1,20 @@
+{
+  "what_it_is": "the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it (the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")",
+  "entry": "WS06-REVIND",
+  "index": "sp500",
+  "run": 1,
+  "commit": "665ccfe186d3702cc06c84f842625da4868656a7",
+  "registered": {
+    "id": "WS06-REVIND",
+    "file": "ws_06.yaml",
+    "block": "questions",
+    "status": "pre-registered",
+    "tier": "B",
+    "predicted_sign": 1,
+    "noise_seed": 6000105,
+    "harness_check": false,
+    "commit": "665ccfe186d3702cc06c84f842625da4868656a7"
+  },
+  "report": "research/workstreams/ws_06/results/WS06-REVIND_sp500.json",
+  "started_utc": "2026-12-23T05:59:45+00:00"
+}
