@@ -1,0 +1,2026 @@
+{
+  "what": "the 37 items, who supplies each and whether its tags agree; the method is the script's own text",
+  "no_return_read": true,
+  "member_months": {
+    "sp500": 50953,
+    "sp400": 40400
+  },
+  "sets_of_filings": 1326,
+  "companies": 1326,
+  "companies_with_a_facts_file": 1322,
+  "items": {
+    "revenue": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "sp500": 35.0,
+          "sp400": 34.7,
+          "member_months": 31847
+        },
+        {
+          "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+          "sp500": 4.8,
+          "sp400": 5.4,
+          "member_months": 4603
+        },
+        {
+          "tag": "Revenues",
+          "sp500": 36.2,
+          "sp400": 31.3,
+          "member_months": 31112
+        },
+        {
+          "tag": "SalesRevenueNet",
+          "sp500": 12.5,
+          "sp400": 11.2,
+          "member_months": 10904
+        },
+        {
+          "tag": "SalesRevenueGoodsNet",
+          "sp500": 2.5,
+          "sp400": 3.1,
+          "member_months": 2525
+        },
+        {
+          "tag": "RevenuesNetOfInterestExpense",
+          "sp500": 0.6,
+          "sp400": 0.1,
+          "member_months": 340
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 376,
+          "of": 45636
+        },
+        "sp400": {
+          "changes": 231,
+          "of": 33650
+        }
+      }
+    },
+    "cost_of_revenue": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "CostOfRevenue",
+          "sp500": 15.9,
+          "sp400": 13.0,
+          "member_months": 13345
+        },
+        {
+          "tag": "CostOfGoodsAndServicesSold",
+          "sp500": 31.6,
+          "sp400": 33.1,
+          "member_months": 29459
+        },
+        {
+          "tag": "CostOfGoodsSold",
+          "sp500": 8.9,
+          "sp400": 7.5,
+          "member_months": 7604
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 58,
+          "of": 28129
+        },
+        "sp400": {
+          "changes": 30,
+          "of": 21029
+        }
+      }
+    },
+    "gross_profit": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "GrossProfit",
+          "sp500": 35.5,
+          "sp400": 41.8,
+          "member_months": 34967
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 0,
+          "of": 17700
+        },
+        "sp400": {
+          "changes": 0,
+          "of": 16451
+        }
+      }
+    },
+    "operating_income": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "OperatingIncomeLoss",
+          "sp500": 76.2,
+          "sp400": 74.9,
+          "member_months": 69086
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 0,
+          "of": 38256
+        },
+        "sp400": {
+          "changes": 0,
+          "of": 29591
+        }
+      }
+    },
+    "pretax_income": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+          "sp500": 59.3,
+          "sp400": 57.1,
+          "member_months": 53271
+        },
+        {
+          "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments",
+          "sp500": 31.7,
+          "sp400": 31.7,
+          "member_months": 28967
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 212,
+          "of": 45442
+        },
+        "sp400": {
+          "changes": 193,
+          "of": 34882
+        }
+      }
+    },
+    "income_tax": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "IncomeTaxExpenseBenefit",
+          "sp500": 97.4,
+          "sp400": 95.3,
+          "member_months": 88162
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 0,
+          "of": 48944
+        },
+        "sp400": {
+          "changes": 0,
+          "of": 37691
+        }
+      }
+    },
+    "net_income": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "NetIncomeLoss",
+          "sp500": 86.4,
+          "sp400": 86.2,
+          "member_months": 78869
+        },
+        {
+          "tag": "ProfitLoss",
+          "sp500": 10.4,
+          "sp400": 9.0,
+          "member_months": 8930
+        },
+        {
+          "tag": "NetIncomeLossAvailableToCommonStockholdersBasic",
+          "sp500": 1.7,
+          "sp400": 2.1,
+          "member_months": 1733
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 171,
+          "of": 49471
+        },
+        "sp400": {
+          "changes": 211,
+          "of": 38480
+        }
+      }
+    },
+    "interest_expense": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "InterestExpense",
+          "sp500": 68.2,
+          "sp400": 69.7,
+          "member_months": 62937
+        },
+        {
+          "tag": "InterestExpenseDebt",
+          "sp500": 6.5,
+          "sp400": 4.0,
+          "member_months": 4896
+        },
+        {
+          "tag": "InterestAndDebtExpense",
+          "sp500": 4.8,
+          "sp400": 2.7,
+          "member_months": 3540
+        },
+        {
+          "tag": "InterestExpenseNonoperating",
+          "sp500": 0.0,
+          "sp400": 0.0,
+          "member_months": 0
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 135,
+          "of": 39624
+        },
+        "sp400": {
+          "changes": 43,
+          "of": 29945
+        }
+      }
+    },
+    "overheads": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "SellingGeneralAndAdministrativeExpense",
+          "sp500": 54.6,
+          "sp400": 48.9,
+          "member_months": 47608
+        },
+        {
+          "tag": "GeneralAndAdministrativeExpense",
+          "sp500": 22.5,
+          "sp400": 26.1,
+          "member_months": 22022
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 6,
+          "of": 38733
+        },
+        "sp400": {
+          "changes": 22,
+          "of": 29608
+        }
+      }
+    },
+    "research_and_development": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "ResearchAndDevelopmentExpense",
+          "sp500": 28.5,
+          "sp400": 26.2,
+          "member_months": 25115
+        },
+        {
+          "tag": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+          "sp500": 3.5,
+          "sp400": 1.0,
+          "member_months": 2185
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 20,
+          "of": 15506
+        },
+        "sp400": {
+          "changes": 2,
+          "of": 10343
+        }
+      }
+    },
+    "depreciation": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "DepreciationDepletionAndAmortization",
+          "sp500": 51.9,
+          "sp400": 56.7,
+          "member_months": 49363
+        },
+        {
+          "tag": "DepreciationAmortizationAndAccretionNet",
+          "sp500": 8.1,
+          "sp400": 6.4,
+          "member_months": 6690
+        },
+        {
+          "tag": "DepreciationAndAmortization",
+          "sp500": 19.5,
+          "sp400": 18.7,
+          "member_months": 17497
+        },
+        {
+          "tag": "Depreciation",
+          "sp500": 13.7,
+          "sp400": 9.8,
+          "member_months": 10962
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 911,
+          "of": 46622
+        },
+        "sp400": {
+          "changes": 542,
+          "of": 36042
+        }
+      }
+    },
+    "operating_cash_flow": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "sp500": 85.4,
+          "sp400": 83.1,
+          "member_months": 77066
+        },
+        {
+          "tag": "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
+          "sp500": 11.3,
+          "sp400": 12.3,
+          "member_months": 10751
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 73,
+          "of": 48351
+        },
+        "sp400": {
+          "changes": 72,
+          "of": 37536
+        }
+      }
+    },
+    "capital_spending": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "sp500": 67.7,
+          "sp400": 68.4,
+          "member_months": 62093
+        },
+        {
+          "tag": "PaymentsToAcquireProductiveAssets",
+          "sp500": 17.6,
+          "sp400": 13.8,
+          "member_months": 14516
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 116,
+          "of": 42710
+        },
+        "sp400": {
+          "changes": 37,
+          "of": 32402
+        }
+      }
+    },
+    "dividends_paid": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "PaymentsOfDividendsCommonStock",
+          "sp500": 46.5,
+          "sp400": 42.3,
+          "member_months": 40793
+        },
+        {
+          "tag": "PaymentsOfDividends",
+          "sp500": 29.0,
+          "sp400": 19.8,
+          "member_months": 22785
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 29,
+          "of": 37813
+        },
+        "sp400": {
+          "changes": 23,
+          "of": 24444
+        }
+      }
+    },
+    "buybacks": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "PaymentsForRepurchaseOfCommonStock",
+          "sp500": 74.7,
+          "sp400": 63.5,
+          "member_months": 63710
+        },
+        {
+          "tag": "PaymentsForRepurchaseOfEquity",
+          "sp500": 1.3,
+          "sp400": 1.5,
+          "member_months": 1238
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 17,
+          "of": 37739
+        },
+        "sp400": {
+          "changes": 6,
+          "of": 25222
+        }
+      }
+    },
+    "shares_sold": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "ProceedsFromIssuanceOfCommonStock",
+          "sp500": 23.8,
+          "sp400": 22.9,
+          "member_months": 21376
+        },
+        {
+          "tag": "ProceedsFromStockOptionsExercised",
+          "sp500": 26.5,
+          "sp400": 29.9,
+          "member_months": 25601
+        },
+        {
+          "tag": "ProceedsFromIssuanceOrSaleOfEquity",
+          "sp500": 3.9,
+          "sp400": 1.2,
+          "member_months": 2466
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 223,
+          "of": 26515
+        },
+        "sp400": {
+          "changes": 158,
+          "of": 20796
+        }
+      }
+    },
+    "debt_raised": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "ProceedsFromIssuanceOfLongTermDebt",
+          "sp500": 42.3,
+          "sp400": 27.5,
+          "member_months": 32678
+        },
+        {
+          "tag": "ProceedsFromIssuanceOfDebt",
+          "sp500": 6.7,
+          "sp400": 4.7,
+          "member_months": 5317
+        },
+        {
+          "tag": "ProceedsFromDebtNetOfIssuanceCosts",
+          "sp500": 2.6,
+          "sp400": 1.0,
+          "member_months": 1685
+        },
+        {
+          "tag": "ProceedsFromIssuanceOfSeniorLongTermDebt",
+          "sp500": 4.7,
+          "sp400": 4.2,
+          "member_months": 4075
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 42,
+          "of": 27130
+        },
+        "sp400": {
+          "changes": 18,
+          "of": 13864
+        }
+      }
+    },
+    "debt_repaid": {
+      "kind": "twelve months",
+      "tags": [
+        {
+          "tag": "RepaymentsOfLongTermDebt",
+          "sp500": 45.4,
+          "sp400": 35.9,
+          "member_months": 37615
+        },
+        {
+          "tag": "RepaymentsOfDebt",
+          "sp500": 6.4,
+          "sp400": 5.4,
+          "member_months": 5426
+        },
+        {
+          "tag": "RepaymentsOfSeniorDebt",
+          "sp500": 3.0,
+          "sp400": 2.4,
+          "member_months": 2500
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 27,
+          "of": 26796
+        },
+        "sp400": {
+          "changes": 19,
+          "of": 16734
+        }
+      }
+    },
+    "assets": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "Assets",
+          "sp500": 99.5,
+          "sp400": 98.7,
+          "member_months": 90594
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 0,
+          "of": 50020
+        },
+        "sp400": {
+          "changes": 0,
+          "of": 39090
+        }
+      }
+    },
+    "liabilities": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "Liabilities",
+          "sp500": 65.8,
+          "sp400": 72.4,
+          "member_months": 62782
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 0,
+          "of": 33017
+        },
+        "sp400": {
+          "changes": 0,
+          "of": 28626
+        }
+      }
+    },
+    "equity": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "StockholdersEquity",
+          "sp500": 92.0,
+          "sp400": 93.1,
+          "member_months": 84502
+        },
+        {
+          "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+          "sp500": 7.4,
+          "sp400": 5.7,
+          "member_months": 6099
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 189,
+          "of": 49994
+        },
+        "sp400": {
+          "changes": 172,
+          "of": 39114
+        }
+      }
+    },
+    "cash": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "sp500": 89.6,
+          "sp400": 89.9,
+          "member_months": 81995
+        },
+        {
+          "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+          "sp500": 7.2,
+          "sp400": 6.3,
+          "member_months": 6205
+        },
+        {
+          "tag": "CashAndDueFromBanks",
+          "sp500": 1.0,
+          "sp400": 1.3,
+          "member_months": 1046
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 217,
+          "of": 49147
+        },
+        "sp400": {
+          "changes": 206,
+          "of": 38580
+        }
+      }
+    },
+    "short_term_investments": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "ShortTermInvestments",
+          "sp500": 17.5,
+          "sp400": 11.1,
+          "member_months": 13394
+        },
+        {
+          "tag": "MarketableSecuritiesCurrent",
+          "sp500": 8.1,
+          "sp400": 3.2,
+          "member_months": 5422
+        },
+        {
+          "tag": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+          "sp500": 3.9,
+          "sp400": 3.0,
+          "member_months": 3227
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 41,
+          "of": 14663
+        },
+        "sp400": {
+          "changes": 37,
+          "of": 6726
+        }
+      }
+    },
+    "current_assets": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "AssetsCurrent",
+          "sp500": 82.6,
+          "sp400": 76.1,
+          "member_months": 72857
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 0,
+          "of": 41513
+        },
+        "sp400": {
+          "changes": 0,
+          "of": 30122
+        }
+      }
+    },
+    "current_liabilities": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "LiabilitiesCurrent",
+          "sp500": 82.6,
+          "sp400": 76.1,
+          "member_months": 72844
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 0,
+          "of": 41497
+        },
+        "sp400": {
+          "changes": 0,
+          "of": 30122
+        }
+      }
+    },
+    "receivables": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "AccountsReceivableNetCurrent",
+          "sp500": 61.0,
+          "sp400": 57.3,
+          "member_months": 54254
+        },
+        {
+          "tag": "ReceivablesNetCurrent",
+          "sp500": 14.2,
+          "sp400": 12.2,
+          "member_months": 12186
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 127,
+          "of": 37753
+        },
+        "sp400": {
+          "changes": 122,
+          "of": 27442
+        }
+      }
+    },
+    "inventory": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "InventoryNet",
+          "sp500": 58.7,
+          "sp400": 54.2,
+          "member_months": 51807
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 0,
+          "of": 29412
+        },
+        "sp400": {
+          "changes": 0,
+          "of": 21404
+        }
+      }
+    },
+    "payables": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "AccountsPayableCurrent",
+          "sp500": 66.7,
+          "sp400": 64.5,
+          "member_months": 60058
+        },
+        {
+          "tag": "AccountsPayableAndAccruedLiabilitiesCurrent",
+          "sp500": 8.5,
+          "sp400": 6.1,
+          "member_months": 6776
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 260,
+          "of": 37717
+        },
+        "sp400": {
+          "changes": 161,
+          "of": 27912
+        }
+      }
+    },
+    "plant": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "PropertyPlantAndEquipmentNet",
+          "sp500": 86.3,
+          "sp400": 83.8,
+          "member_months": 77848
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 0,
+          "of": 43157
+        },
+        "sp400": {
+          "changes": 0,
+          "of": 33080
+        }
+      }
+    },
+    "goodwill": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "Goodwill",
+          "sp500": 86.3,
+          "sp400": 81.3,
+          "member_months": 76822
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 0,
+          "of": 43164
+        },
+        "sp400": {
+          "changes": 0,
+          "of": 32058
+        }
+      }
+    },
+    "retained_earnings": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "RetainedEarningsAccumulatedDeficit",
+          "sp500": 95.4,
+          "sp400": 93.0,
+          "member_months": 86208
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 0,
+          "of": 47897
+        },
+        "sp400": {
+          "changes": 0,
+          "of": 36743
+        }
+      }
+    },
+    "long_term_debt": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "LongTermDebtNoncurrent",
+          "sp500": 51.9,
+          "sp400": 45.8,
+          "member_months": 44983
+        },
+        {
+          "tag": "LongTermDebtAndCapitalLeaseObligations",
+          "sp500": 22.8,
+          "sp400": 15.7,
+          "member_months": 17970
+        },
+        {
+          "tag": "LongTermDebt",
+          "sp500": 11.7,
+          "sp400": 15.0,
+          "member_months": 12006
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 440,
+          "of": 43288
+        },
+        "sp400": {
+          "changes": 297,
+          "of": 30127
+        }
+      }
+    },
+    "debt_due_in_a_year": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "LongTermDebtCurrent",
+          "sp500": 37.4,
+          "sp400": 33.6,
+          "member_months": 32612
+        },
+        {
+          "tag": "DebtCurrent",
+          "sp500": 15.5,
+          "sp400": 7.3,
+          "member_months": 10836
+        },
+        {
+          "tag": "ShortTermBorrowings",
+          "sp500": 13.8,
+          "sp400": 8.5,
+          "member_months": 10459
+        },
+        {
+          "tag": "LongTermDebtAndCapitalLeaseObligationsCurrent",
+          "sp500": 6.6,
+          "sp400": 8.3,
+          "member_months": 6705
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 877,
+          "of": 36499
+        },
+        "sp400": {
+          "changes": 365,
+          "of": 22566
+        }
+      }
+    },
+    "minority_interest": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "MinorityInterest",
+          "sp500": 52.2,
+          "sp400": 38.3,
+          "member_months": 42095
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 0,
+          "of": 26141
+        },
+        "sp400": {
+          "changes": 0,
+          "of": 15097
+        }
+      }
+    },
+    "preferred_stock": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "PreferredStockValue",
+          "sp500": 40.7,
+          "sp400": 36.8,
+          "member_months": 35587
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 0,
+          "of": 20148
+        },
+        "sp400": {
+          "changes": 0,
+          "of": 14316
+        }
+      }
+    },
+    "shares_engine_tag": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "CommonStockSharesOutstanding",
+          "sp500": 59.2,
+          "sp400": 65.7,
+          "member_months": 56720
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 0,
+          "of": 29155
+        },
+        "sp400": {
+          "changes": 0,
+          "of": 25630
+        }
+      }
+    },
+    "shares_cover_page": {
+      "kind": "balance",
+      "tags": [
+        {
+          "tag": "dei:EntityCommonStockSharesOutstanding",
+          "sp500": 91.9,
+          "sp400": 93.3,
+          "member_months": 84518
+        }
+      ],
+      "changes_of_tag": {
+        "sp500": {
+          "changes": 0,
+          "of": 46179
+        },
+        "sp400": {
+          "changes": 0,
+          "of": 36938
+        }
+      }
+    }
+  },
+  "pairs": [
+    {
+      "item": "revenue",
+      "earlier": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "later": "RevenueFromContractWithCustomerIncludingAssessedTax",
+      "flag": "differ",
+      "companies": 150,
+      "periods": 1400,
+      "off_by_over_1_percent": 25.1,
+      "off_by_over_10_percent": 15.4,
+      "other_is_larger": 18.4,
+      "other_is_smaller": 6.7,
+      "companies_mostly_off": 28
+    },
+    {
+      "item": "revenue",
+      "earlier": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "later": "Revenues",
+      "flag": "differ",
+      "companies": 549,
+      "periods": 9269,
+      "off_by_over_1_percent": 44.4,
+      "off_by_over_10_percent": 26.1,
+      "other_is_larger": 38.8,
+      "other_is_smaller": 5.7,
+      "companies_mostly_off": 162
+    },
+    {
+      "item": "revenue",
+      "earlier": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "later": "SalesRevenueNet",
+      "flag": "differ",
+      "companies": 341,
+      "periods": 2362,
+      "off_by_over_1_percent": 17.3,
+      "off_by_over_10_percent": 7.7,
+      "other_is_larger": 10.9,
+      "other_is_smaller": 6.4,
+      "companies_mostly_off": 62
+    },
+    {
+      "item": "revenue",
+      "earlier": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "later": "SalesRevenueGoodsNet",
+      "flag": "differ",
+      "companies": 195,
+      "periods": 1301,
+      "off_by_over_1_percent": 50.4,
+      "off_by_over_10_percent": 42.5,
+      "other_is_larger": 3.5,
+      "other_is_smaller": 46.9,
+      "companies_mostly_off": 105
+    },
+    {
+      "item": "revenue",
+      "earlier": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "later": "RevenuesNetOfInterestExpense",
+      "flag": "too few to say",
+      "companies": 8,
+      "periods": 198,
+      "off_by_over_1_percent": 100.0,
+      "off_by_over_10_percent": 99.5,
+      "other_is_larger": 100.0,
+      "other_is_smaller": 0.0,
+      "companies_mostly_off": 8
+    },
+    {
+      "item": "revenue",
+      "earlier": "RevenueFromContractWithCustomerIncludingAssessedTax",
+      "later": "Revenues",
+      "flag": "differ",
+      "companies": 153,
+      "periods": 2126,
+      "off_by_over_1_percent": 47.3,
+      "off_by_over_10_percent": 28.9,
+      "other_is_larger": 38.4,
+      "other_is_smaller": 8.9,
+      "companies_mostly_off": 63
+    },
+    {
+      "item": "revenue",
+      "earlier": "RevenueFromContractWithCustomerIncludingAssessedTax",
+      "later": "SalesRevenueNet",
+      "flag": "differ",
+      "companies": 87,
+      "periods": 509,
+      "off_by_over_1_percent": 14.7,
+      "off_by_over_10_percent": 6.5,
+      "other_is_larger": 10.2,
+      "other_is_smaller": 4.5,
+      "companies_mostly_off": 19
+    },
+    {
+      "item": "revenue",
+      "earlier": "RevenueFromContractWithCustomerIncludingAssessedTax",
+      "later": "SalesRevenueGoodsNet",
+      "flag": "differ",
+      "companies": 68,
+      "periods": 401,
+      "off_by_over_1_percent": 45.9,
+      "off_by_over_10_percent": 43.9,
+      "other_is_larger": 7.0,
+      "other_is_smaller": 38.9,
+      "companies_mostly_off": 34
+    },
+    {
+      "item": "revenue",
+      "earlier": "RevenueFromContractWithCustomerIncludingAssessedTax",
+      "later": "RevenuesNetOfInterestExpense",
+      "flag": "too few to say",
+      "companies": 1,
+      "periods": 3,
+      "off_by_over_1_percent": 100.0,
+      "off_by_over_10_percent": 100.0,
+      "other_is_larger": 100.0,
+      "other_is_smaller": 0.0,
+      "companies_mostly_off": 1
+    },
+    {
+      "item": "revenue",
+      "earlier": "Revenues",
+      "later": "SalesRevenueNet",
+      "flag": "differ",
+      "companies": 318,
+      "periods": 3858,
+      "off_by_over_1_percent": 29.3,
+      "off_by_over_10_percent": 13.7,
+      "other_is_larger": 9.8,
+      "other_is_smaller": 19.5,
+      "companies_mostly_off": 70
+    },
+    {
+      "item": "revenue",
+      "earlier": "Revenues",
+      "later": "SalesRevenueGoodsNet",
+      "flag": "differ",
+      "companies": 198,
+      "periods": 3409,
+      "off_by_over_1_percent": 79.9,
+      "off_by_over_10_percent": 67.4,
+      "other_is_larger": 3.0,
+      "other_is_smaller": 76.9,
+      "companies_mostly_off": 141
+    },
+    {
+      "item": "revenue",
+      "earlier": "Revenues",
+      "later": "RevenuesNetOfInterestExpense",
+      "flag": "too few to say",
+      "companies": 13,
+      "periods": 408,
+      "off_by_over_1_percent": 77.9,
+      "off_by_over_10_percent": 25.2,
+      "other_is_larger": 8.1,
+      "other_is_smaller": 69.9,
+      "companies_mostly_off": 9
+    },
+    {
+      "item": "revenue",
+      "earlier": "SalesRevenueNet",
+      "later": "SalesRevenueGoodsNet",
+      "flag": "differ",
+      "companies": 127,
+      "periods": 2706,
+      "off_by_over_1_percent": 87.9,
+      "off_by_over_10_percent": 72.8,
+      "other_is_larger": 0.9,
+      "other_is_smaller": 87.0,
+      "companies_mostly_off": 104
+    },
+    {
+      "item": "revenue",
+      "earlier": "SalesRevenueNet",
+      "later": "RevenuesNetOfInterestExpense",
+      "flag": "too few to say",
+      "companies": 0,
+      "periods": 0,
+      "off_by_over_1_percent": null,
+      "off_by_over_10_percent": null,
+      "other_is_larger": null,
+      "other_is_smaller": null,
+      "companies_mostly_off": 0
+    },
+    {
+      "item": "revenue",
+      "earlier": "SalesRevenueGoodsNet",
+      "later": "RevenuesNetOfInterestExpense",
+      "flag": "too few to say",
+      "companies": 1,
+      "periods": 27,
+      "off_by_over_1_percent": 100.0,
+      "off_by_over_10_percent": 100.0,
+      "other_is_larger": 100.0,
+      "other_is_smaller": 0.0,
+      "companies_mostly_off": 1
+    },
+    {
+      "item": "cost_of_revenue",
+      "earlier": "CostOfRevenue",
+      "later": "CostOfGoodsAndServicesSold",
+      "flag": "differ",
+      "companies": 122,
+      "periods": 1088,
+      "off_by_over_1_percent": 32.2,
+      "off_by_over_10_percent": 21.0,
+      "other_is_larger": 2.8,
+      "other_is_smaller": 29.3,
+      "companies_mostly_off": 21
+    },
+    {
+      "item": "cost_of_revenue",
+      "earlier": "CostOfRevenue",
+      "later": "CostOfGoodsSold",
+      "flag": "differ",
+      "companies": 93,
+      "periods": 1383,
+      "off_by_over_1_percent": 84.5,
+      "off_by_over_10_percent": 74.8,
+      "other_is_larger": 1.6,
+      "other_is_smaller": 82.9,
+      "companies_mostly_off": 53
+    },
+    {
+      "item": "cost_of_revenue",
+      "earlier": "CostOfGoodsAndServicesSold",
+      "later": "CostOfGoodsSold",
+      "flag": "differ",
+      "companies": 282,
+      "periods": 2615,
+      "off_by_over_1_percent": 47.5,
+      "off_by_over_10_percent": 39.8,
+      "other_is_larger": 3.9,
+      "other_is_smaller": 43.6,
+      "companies_mostly_off": 96
+    },
+    {
+      "item": "pretax_income",
+      "earlier": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "later": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments",
+      "flag": "differ",
+      "companies": 665,
+      "periods": 6686,
+      "off_by_over_1_percent": 19.7,
+      "off_by_over_10_percent": 9.9,
+      "other_is_larger": 7.6,
+      "other_is_smaller": 12.1,
+      "companies_mostly_off": 59
+    },
+    {
+      "item": "net_income",
+      "earlier": "NetIncomeLoss",
+      "later": "ProfitLoss",
+      "flag": "differ",
+      "companies": 899,
+      "periods": 38864,
+      "off_by_over_1_percent": 47.7,
+      "off_by_over_10_percent": 14.8,
+      "other_is_larger": 40.2,
+      "other_is_smaller": 7.5,
+      "companies_mostly_off": 357
+    },
+    {
+      "item": "net_income",
+      "earlier": "NetIncomeLoss",
+      "later": "NetIncomeLossAvailableToCommonStockholdersBasic",
+      "flag": "differ",
+      "companies": 642,
+      "periods": 22739,
+      "off_by_over_1_percent": 40.3,
+      "off_by_over_10_percent": 12.0,
+      "other_is_larger": 1.5,
+      "other_is_smaller": 38.8,
+      "companies_mostly_off": 198
+    },
+    {
+      "item": "net_income",
+      "earlier": "ProfitLoss",
+      "later": "NetIncomeLossAvailableToCommonStockholdersBasic",
+      "flag": "differ",
+      "companies": 527,
+      "periods": 19266,
+      "off_by_over_1_percent": 67.3,
+      "off_by_over_10_percent": 26.3,
+      "other_is_larger": 5.9,
+      "other_is_smaller": 61.5,
+      "companies_mostly_off": 319
+    },
+    {
+      "item": "interest_expense",
+      "earlier": "InterestExpense",
+      "later": "InterestExpenseDebt",
+      "flag": "differ",
+      "companies": 178,
+      "periods": 3020,
+      "off_by_over_1_percent": 78.2,
+      "off_by_over_10_percent": 51.6,
+      "other_is_larger": 18.0,
+      "other_is_smaller": 60.2,
+      "companies_mostly_off": 131
+    },
+    {
+      "item": "interest_expense",
+      "earlier": "InterestExpense",
+      "later": "InterestAndDebtExpense",
+      "flag": "differ",
+      "companies": 43,
+      "periods": 477,
+      "off_by_over_1_percent": 41.3,
+      "off_by_over_10_percent": 18.7,
+      "other_is_larger": 16.8,
+      "other_is_smaller": 24.5,
+      "companies_mostly_off": 19
+    },
+    {
+      "item": "interest_expense",
+      "earlier": "InterestExpense",
+      "later": "InterestExpenseNonoperating",
+      "flag": "too few to say",
+      "companies": 2,
+      "periods": 4,
+      "off_by_over_1_percent": 0.0,
+      "off_by_over_10_percent": 0.0,
+      "other_is_larger": 0.0,
+      "other_is_smaller": 0.0,
+      "companies_mostly_off": 0
+    },
+    {
+      "item": "interest_expense",
+      "earlier": "InterestExpenseDebt",
+      "later": "InterestAndDebtExpense",
+      "flag": "differ",
+      "companies": 29,
+      "periods": 473,
+      "off_by_over_1_percent": 79.1,
+      "off_by_over_10_percent": 35.7,
+      "other_is_larger": 48.4,
+      "other_is_smaller": 30.7,
+      "companies_mostly_off": 24
+    },
+    {
+      "item": "interest_expense",
+      "earlier": "InterestExpenseDebt",
+      "later": "InterestExpenseNonoperating",
+      "flag": "too few to say",
+      "companies": 0,
+      "periods": 0,
+      "off_by_over_1_percent": null,
+      "off_by_over_10_percent": null,
+      "other_is_larger": null,
+      "other_is_smaller": null,
+      "companies_mostly_off": 0
+    },
+    {
+      "item": "interest_expense",
+      "earlier": "InterestAndDebtExpense",
+      "later": "InterestExpenseNonoperating",
+      "flag": "too few to say",
+      "companies": 0,
+      "periods": 0,
+      "off_by_over_1_percent": null,
+      "off_by_over_10_percent": null,
+      "other_is_larger": null,
+      "other_is_smaller": null,
+      "companies_mostly_off": 0
+    },
+    {
+      "item": "overheads",
+      "earlier": "SellingGeneralAndAdministrativeExpense",
+      "later": "GeneralAndAdministrativeExpense",
+      "flag": "differ",
+      "companies": 60,
+      "periods": 1104,
+      "off_by_over_1_percent": 92.7,
+      "off_by_over_10_percent": 90.7,
+      "other_is_larger": 7.9,
+      "other_is_smaller": 84.8,
+      "companies_mostly_off": 49
+    },
+    {
+      "item": "research_and_development",
+      "earlier": "ResearchAndDevelopmentExpense",
+      "later": "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost",
+      "flag": "differ",
+      "companies": 23,
+      "periods": 127,
+      "off_by_over_1_percent": 40.9,
+      "off_by_over_10_percent": 23.6,
+      "other_is_larger": 3.1,
+      "other_is_smaller": 37.8,
+      "companies_mostly_off": 9
+    },
+    {
+      "item": "depreciation",
+      "earlier": "DepreciationDepletionAndAmortization",
+      "later": "DepreciationAmortizationAndAccretionNet",
+      "flag": "differ",
+      "companies": 59,
+      "periods": 731,
+      "off_by_over_1_percent": 58.5,
+      "off_by_over_10_percent": 29.7,
+      "other_is_larger": 46.8,
+      "other_is_smaller": 11.8,
+      "companies_mostly_off": 32
+    },
+    {
+      "item": "depreciation",
+      "earlier": "DepreciationDepletionAndAmortization",
+      "later": "DepreciationAndAmortization",
+      "flag": "differ",
+      "companies": 295,
+      "periods": 5387,
+      "off_by_over_1_percent": 47.2,
+      "off_by_over_10_percent": 27.3,
+      "other_is_larger": 12.5,
+      "other_is_smaller": 34.8,
+      "companies_mostly_off": 121
+    },
+    {
+      "item": "depreciation",
+      "earlier": "DepreciationDepletionAndAmortization",
+      "later": "Depreciation",
+      "flag": "differ",
+      "companies": 621,
+      "periods": 9688,
+      "off_by_over_1_percent": 91.6,
+      "off_by_over_10_percent": 74.5,
+      "other_is_larger": 1.3,
+      "other_is_smaller": 90.3,
+      "companies_mostly_off": 558
+    },
+    {
+      "item": "depreciation",
+      "earlier": "DepreciationAmortizationAndAccretionNet",
+      "later": "DepreciationAndAmortization",
+      "flag": "differ",
+      "companies": 40,
+      "periods": 591,
+      "off_by_over_1_percent": 59.2,
+      "off_by_over_10_percent": 42.6,
+      "other_is_larger": 8.6,
+      "other_is_smaller": 50.6,
+      "companies_mostly_off": 24
+    },
+    {
+      "item": "depreciation",
+      "earlier": "DepreciationAmortizationAndAccretionNet",
+      "later": "Depreciation",
+      "flag": "differ",
+      "companies": 69,
+      "periods": 1001,
+      "off_by_over_1_percent": 91.5,
+      "off_by_over_10_percent": 85.1,
+      "other_is_larger": 1.3,
+      "other_is_smaller": 90.2,
+      "companies_mostly_off": 61
+    },
+    {
+      "item": "depreciation",
+      "earlier": "DepreciationAndAmortization",
+      "later": "Depreciation",
+      "flag": "differ",
+      "companies": 310,
+      "periods": 4529,
+      "off_by_over_1_percent": 91.2,
+      "off_by_over_10_percent": 71.4,
+      "other_is_larger": 4.1,
+      "other_is_smaller": 87.1,
+      "companies_mostly_off": 279
+    },
+    {
+      "item": "operating_cash_flow",
+      "earlier": "NetCashProvidedByUsedInOperatingActivities",
+      "later": "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
+      "flag": "differ",
+      "companies": 627,
+      "periods": 5246,
+      "off_by_over_1_percent": 30.6,
+      "off_by_over_10_percent": 15.3,
+      "other_is_larger": 12.6,
+      "other_is_smaller": 18.1,
+      "companies_mostly_off": 108
+    },
+    {
+      "item": "capital_spending",
+      "earlier": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "later": "PaymentsToAcquireProductiveAssets",
+      "flag": "differ",
+      "companies": 176,
+      "periods": 1842,
+      "off_by_over_1_percent": 56.5,
+      "off_by_over_10_percent": 45.9,
+      "other_is_larger": 36.1,
+      "other_is_smaller": 20.4,
+      "companies_mostly_off": 81
+    },
+    {
+      "item": "dividends_paid",
+      "earlier": "PaymentsOfDividendsCommonStock",
+      "later": "PaymentsOfDividends",
+      "flag": "differ",
+      "companies": 129,
+      "periods": 886,
+      "off_by_over_1_percent": 32.5,
+      "off_by_over_10_percent": 17.9,
+      "other_is_larger": 25.5,
+      "other_is_smaller": 7.0,
+      "companies_mostly_off": 33
+    },
+    {
+      "item": "buybacks",
+      "earlier": "PaymentsForRepurchaseOfCommonStock",
+      "later": "PaymentsForRepurchaseOfEquity",
+      "flag": "differ",
+      "companies": 57,
+      "periods": 355,
+      "off_by_over_1_percent": 70.7,
+      "off_by_over_10_percent": 62.5,
+      "other_is_larger": 24.2,
+      "other_is_smaller": 46.5,
+      "companies_mostly_off": 33
+    },
+    {
+      "item": "shares_sold",
+      "earlier": "ProceedsFromIssuanceOfCommonStock",
+      "later": "ProceedsFromStockOptionsExercised",
+      "flag": "differ",
+      "companies": 271,
+      "periods": 2363,
+      "off_by_over_1_percent": 84.7,
+      "off_by_over_10_percent": 81.8,
+      "other_is_larger": 40.5,
+      "other_is_smaller": 44.2,
+      "companies_mostly_off": 221
+    },
+    {
+      "item": "shares_sold",
+      "earlier": "ProceedsFromIssuanceOfCommonStock",
+      "later": "ProceedsFromIssuanceOrSaleOfEquity",
+      "flag": "differ",
+      "companies": 44,
+      "periods": 189,
+      "off_by_over_1_percent": 59.3,
+      "off_by_over_10_percent": 54.5,
+      "other_is_larger": 29.6,
+      "other_is_smaller": 29.6,
+      "companies_mostly_off": 22
+    },
+    {
+      "item": "shares_sold",
+      "earlier": "ProceedsFromStockOptionsExercised",
+      "later": "ProceedsFromIssuanceOrSaleOfEquity",
+      "flag": "differ",
+      "companies": 45,
+      "periods": 251,
+      "off_by_over_1_percent": 84.9,
+      "off_by_over_10_percent": 76.5,
+      "other_is_larger": 57.8,
+      "other_is_smaller": 27.1,
+      "companies_mostly_off": 40
+    },
+    {
+      "item": "debt_raised",
+      "earlier": "ProceedsFromIssuanceOfLongTermDebt",
+      "later": "ProceedsFromIssuanceOfDebt",
+      "flag": "differ",
+      "companies": 108,
+      "periods": 441,
+      "off_by_over_1_percent": 51.0,
+      "off_by_over_10_percent": 42.9,
+      "other_is_larger": 36.5,
+      "other_is_smaller": 14.5,
+      "companies_mostly_off": 38
+    },
+    {
+      "item": "debt_raised",
+      "earlier": "ProceedsFromIssuanceOfLongTermDebt",
+      "later": "ProceedsFromDebtNetOfIssuanceCosts",
+      "flag": "differ",
+      "companies": 44,
+      "periods": 135,
+      "off_by_over_1_percent": 37.8,
+      "off_by_over_10_percent": 34.1,
+      "other_is_larger": 14.8,
+      "other_is_smaller": 23.0,
+      "companies_mostly_off": 11
+    },
+    {
+      "item": "debt_raised",
+      "earlier": "ProceedsFromIssuanceOfLongTermDebt",
+      "later": "ProceedsFromIssuanceOfSeniorLongTermDebt",
+      "flag": "differ",
+      "companies": 75,
+      "periods": 286,
+      "off_by_over_1_percent": 46.2,
+      "off_by_over_10_percent": 44.8,
+      "other_is_larger": 23.1,
+      "other_is_smaller": 23.1,
+      "companies_mostly_off": 29
+    },
+    {
+      "item": "debt_raised",
+      "earlier": "ProceedsFromIssuanceOfDebt",
+      "later": "ProceedsFromDebtNetOfIssuanceCosts",
+      "flag": "too few to say",
+      "companies": 16,
+      "periods": 43,
+      "off_by_over_1_percent": 48.8,
+      "off_by_over_10_percent": 37.2,
+      "other_is_larger": 16.3,
+      "other_is_smaller": 32.6,
+      "companies_mostly_off": 8
+    },
+    {
+      "item": "debt_raised",
+      "earlier": "ProceedsFromIssuanceOfDebt",
+      "later": "ProceedsFromIssuanceOfSeniorLongTermDebt",
+      "flag": "differ",
+      "companies": 30,
+      "periods": 115,
+      "off_by_over_1_percent": 67.0,
+      "off_by_over_10_percent": 67.0,
+      "other_is_larger": 16.5,
+      "other_is_smaller": 50.4,
+      "companies_mostly_off": 14
+    },
+    {
+      "item": "debt_raised",
+      "earlier": "ProceedsFromDebtNetOfIssuanceCosts",
+      "later": "ProceedsFromIssuanceOfSeniorLongTermDebt",
+      "flag": "too few to say",
+      "companies": 10,
+      "periods": 28,
+      "off_by_over_1_percent": 28.6,
+      "off_by_over_10_percent": 17.9,
+      "other_is_larger": 14.3,
+      "other_is_smaller": 14.3,
+      "companies_mostly_off": 2
+    },
+    {
+      "item": "debt_repaid",
+      "earlier": "RepaymentsOfLongTermDebt",
+      "later": "RepaymentsOfDebt",
+      "flag": "differ",
+      "companies": 125,
+      "periods": 581,
+      "off_by_over_1_percent": 61.1,
+      "off_by_over_10_percent": 50.9,
+      "other_is_larger": 34.3,
+      "other_is_smaller": 26.9,
+      "companies_mostly_off": 69
+    },
+    {
+      "item": "debt_repaid",
+      "earlier": "RepaymentsOfLongTermDebt",
+      "later": "RepaymentsOfSeniorDebt",
+      "flag": "differ",
+      "companies": 67,
+      "periods": 284,
+      "off_by_over_1_percent": 64.8,
+      "off_by_over_10_percent": 62.0,
+      "other_is_larger": 22.2,
+      "other_is_smaller": 42.6,
+      "companies_mostly_off": 37
+    },
+    {
+      "item": "debt_repaid",
+      "earlier": "RepaymentsOfDebt",
+      "later": "RepaymentsOfSeniorDebt",
+      "flag": "too few to say",
+      "companies": 17,
+      "periods": 58,
+      "off_by_over_1_percent": 74.1,
+      "off_by_over_10_percent": 74.1,
+      "other_is_larger": 44.8,
+      "other_is_smaller": 29.3,
+      "companies_mostly_off": 11
+    },
+    {
+      "item": "equity",
+      "earlier": "StockholdersEquity",
+      "later": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+      "flag": "differ",
+      "companies": 870,
+      "periods": 23414,
+      "off_by_over_1_percent": 45.3,
+      "off_by_over_10_percent": 14.4,
+      "other_is_larger": 43.9,
+      "other_is_smaller": 1.3,
+      "companies_mostly_off": 341
+    },
+    {
+      "item": "cash",
+      "earlier": "CashAndCashEquivalentsAtCarryingValue",
+      "later": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+      "flag": "differ",
+      "companies": 1095,
+      "periods": 24592,
+      "off_by_over_1_percent": 40.6,
+      "off_by_over_10_percent": 20.1,
+      "other_is_larger": 40.2,
+      "other_is_smaller": 0.4,
+      "companies_mostly_off": 373
+    },
+    {
+      "item": "cash",
+      "earlier": "CashAndCashEquivalentsAtCarryingValue",
+      "later": "CashAndDueFromBanks",
+      "flag": "differ",
+      "companies": 52,
+      "periods": 1054,
+      "off_by_over_1_percent": 87.6,
+      "off_by_over_10_percent": 81.5,
+      "other_is_larger": 0.2,
+      "other_is_smaller": 87.4,
+      "companies_mostly_off": 43
+    },
+    {
+      "item": "cash",
+      "earlier": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+      "later": "CashAndDueFromBanks",
+      "flag": "differ",
+      "companies": 57,
+      "periods": 1192,
+      "off_by_over_1_percent": 79.7,
+      "off_by_over_10_percent": 77.9,
+      "other_is_larger": 0.3,
+      "other_is_smaller": 79.4,
+      "companies_mostly_off": 45
+    },
+    {
+      "item": "short_term_investments",
+      "earlier": "ShortTermInvestments",
+      "later": "MarketableSecuritiesCurrent",
+      "flag": "differ",
+      "companies": 20,
+      "periods": 98,
+      "off_by_over_1_percent": 75.5,
+      "off_by_over_10_percent": 73.5,
+      "other_is_larger": 16.3,
+      "other_is_smaller": 59.2,
+      "companies_mostly_off": 7
+    },
+    {
+      "item": "short_term_investments",
+      "earlier": "ShortTermInvestments",
+      "later": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+      "flag": "differ",
+      "companies": 35,
+      "periods": 197,
+      "off_by_over_1_percent": 52.8,
+      "off_by_over_10_percent": 43.7,
+      "other_is_larger": 6.1,
+      "other_is_smaller": 46.7,
+      "companies_mostly_off": 13
+    },
+    {
+      "item": "short_term_investments",
+      "earlier": "MarketableSecuritiesCurrent",
+      "later": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+      "flag": "differ",
+      "companies": 28,
+      "periods": 147,
+      "off_by_over_1_percent": 30.6,
+      "off_by_over_10_percent": 14.3,
+      "other_is_larger": 8.2,
+      "other_is_smaller": 22.4,
+      "companies_mostly_off": 5
+    },
+    {
+      "item": "receivables",
+      "earlier": "AccountsReceivableNetCurrent",
+      "later": "ReceivablesNetCurrent",
+      "flag": "differ",
+      "companies": 119,
+      "periods": 1134,
+      "off_by_over_1_percent": 71.7,
+      "off_by_over_10_percent": 49.0,
+      "other_is_larger": 62.8,
+      "other_is_smaller": 8.9,
+      "companies_mostly_off": 56
+    },
+    {
+      "item": "payables",
+      "earlier": "AccountsPayableCurrent",
+      "later": "AccountsPayableAndAccruedLiabilitiesCurrent",
+      "flag": "differ",
+      "companies": 105,
+      "periods": 1275,
+      "off_by_over_1_percent": 97.9,
+      "off_by_over_10_percent": 96.9,
+      "other_is_larger": 93.4,
+      "other_is_smaller": 4.5,
+      "companies_mostly_off": 100
+    },
+    {
+      "item": "long_term_debt",
+      "earlier": "LongTermDebtNoncurrent",
+      "later": "LongTermDebtAndCapitalLeaseObligations",
+      "flag": "differ",
+      "companies": 229,
+      "periods": 2108,
+      "off_by_over_1_percent": 25.8,
+      "off_by_over_10_percent": 8.4,
+      "other_is_larger": 19.8,
+      "other_is_smaller": 5.9,
+      "companies_mostly_off": 49
+    },
+    {
+      "item": "long_term_debt",
+      "earlier": "LongTermDebtNoncurrent",
+      "later": "LongTermDebt",
+      "flag": "differ",
+      "companies": 673,
+      "periods": 11299,
+      "off_by_over_1_percent": 59.8,
+      "off_by_over_10_percent": 21.0,
+      "other_is_larger": 57.2,
+      "other_is_smaller": 2.6,
+      "companies_mostly_off": 404
+    },
+    {
+      "item": "long_term_debt",
+      "earlier": "LongTermDebtAndCapitalLeaseObligations",
+      "later": "LongTermDebt",
+      "flag": "differ",
+      "companies": 309,
+      "periods": 3014,
+      "off_by_over_1_percent": 72.2,
+      "off_by_over_10_percent": 22.6,
+      "other_is_larger": 56.2,
+      "other_is_smaller": 16.0,
+      "companies_mostly_off": 218
+    },
+    {
+      "item": "debt_due_in_a_year",
+      "earlier": "LongTermDebtCurrent",
+      "later": "DebtCurrent",
+      "flag": "differ",
+      "companies": 217,
+      "periods": 2296,
+      "off_by_over_1_percent": 50.0,
+      "off_by_over_10_percent": 41.2,
+      "other_is_larger": 45.7,
+      "other_is_smaller": 4.4,
+      "companies_mostly_off": 97
+    },
+    {
+      "item": "debt_due_in_a_year",
+      "earlier": "LongTermDebtCurrent",
+      "later": "ShortTermBorrowings",
+      "flag": "differ",
+      "companies": 249,
+      "periods": 3534,
+      "off_by_over_1_percent": 88.9,
+      "off_by_over_10_percent": 83.3,
+      "other_is_larger": 49.5,
+      "other_is_smaller": 39.4,
+      "companies_mostly_off": 194
+    },
+    {
+      "item": "debt_due_in_a_year",
+      "earlier": "LongTermDebtCurrent",
+      "later": "LongTermDebtAndCapitalLeaseObligationsCurrent",
+      "flag": "differ",
+      "companies": 178,
+      "periods": 1362,
+      "off_by_over_1_percent": 33.2,
+      "off_by_over_10_percent": 20.8,
+      "other_is_larger": 29.9,
+      "other_is_smaller": 3.3,
+      "companies_mostly_off": 42
+    },
+    {
+      "item": "debt_due_in_a_year",
+      "earlier": "DebtCurrent",
+      "later": "ShortTermBorrowings",
+      "flag": "differ",
+      "companies": 125,
+      "periods": 1157,
+      "off_by_over_1_percent": 65.7,
+      "off_by_over_10_percent": 58.6,
+      "other_is_larger": 2.2,
+      "other_is_smaller": 63.4,
+      "companies_mostly_off": 59
+    },
+    {
+      "item": "debt_due_in_a_year",
+      "earlier": "DebtCurrent",
+      "later": "LongTermDebtAndCapitalLeaseObligationsCurrent",
+      "flag": "differ",
+      "companies": 98,
+      "periods": 1085,
+      "off_by_over_1_percent": 54.5,
+      "off_by_over_10_percent": 45.3,
+      "other_is_larger": 2.8,
+      "other_is_smaller": 51.7,
+      "companies_mostly_off": 39
+    },
+    {
+      "item": "debt_due_in_a_year",
+      "earlier": "ShortTermBorrowings",
+      "later": "LongTermDebtAndCapitalLeaseObligationsCurrent",
+      "flag": "differ",
+      "companies": 117,
+      "periods": 2135,
+      "off_by_over_1_percent": 95.4,
+      "off_by_over_10_percent": 90.4,
+      "other_is_larger": 50.3,
+      "other_is_smaller": 45.1,
+      "companies_mostly_off": 108
+    },
+    {
+      "item": "liabilities, made",
+      "earlier": "Liabilities",
+      "later": "Assets less StockholdersEquity",
+      "flag": "differ",
+      "companies": 966,
+      "periods": 29645,
+      "off_by_over_1_percent": 25.5,
+      "off_by_over_10_percent": 5.9,
+      "other_is_larger": 25.2,
+      "other_is_smaller": 0.3,
+      "companies_mostly_off": 247
+    },
+    {
+      "item": "liabilities, made",
+      "earlier": "Liabilities",
+      "later": "Assets less StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+      "flag": "differ",
+      "companies": 667,
+      "periods": 18134,
+      "off_by_over_1_percent": 13.9,
+      "off_by_over_10_percent": 3.0,
+      "other_is_larger": 13.7,
+      "other_is_smaller": 0.2,
+      "companies_mostly_off": 81
+    },
+    {
+      "item": "gross_profit, made",
+      "earlier": "GrossProfit",
+      "later": "revenue less CostOfRevenue",
+      "flag": "differ",
+      "companies": 233,
+      "periods": 8601,
+      "off_by_over_1_percent": 7.5,
+      "off_by_over_10_percent": 4.6,
+      "other_is_larger": 3.3,
+      "other_is_smaller": 4.2,
+      "companies_mostly_off": 14
+    },
+    {
+      "item": "gross_profit, made",
+      "earlier": "GrossProfit",
+      "later": "revenue less CostOfGoodsAndServicesSold",
+      "flag": "differ",
+      "companies": 459,
+      "periods": 17477,
+      "off_by_over_1_percent": 8.2,
+      "off_by_over_10_percent": 5.4,
+      "other_is_larger": 4.4,
+      "other_is_smaller": 3.8,
+      "companies_mostly_off": 39
+    },
+    {
+      "item": "gross_profit, made",
+      "earlier": "GrossProfit",
+      "later": "revenue less CostOfGoodsSold",
+      "flag": "differ",
+      "companies": 303,
+      "periods": 7343,
+      "off_by_over_1_percent": 34.3,
+      "off_by_over_10_percent": 28.5,
+      "other_is_larger": 31.3,
+      "other_is_smaller": 3.0,
+      "companies_mostly_off": 105
+    },
+    {
+      "item": "gross_profit, made",
+      "earlier": "GrossProfit",
+      "later": "revenue less the first that has the period",
+      "flag": "differ",
+      "companies": 617,
+      "periods": 29540,
+      "off_by_over_1_percent": 8.1,
+      "off_by_over_10_percent": 5.6,
+      "other_is_larger": 4.9,
+      "other_is_smaller": 3.2,
+      "companies_mostly_off": 51
+    }
+  ]
+}
