@@ -1,0 +1,254 @@
+{
+  "what_it_is": "\nMAKES THE LAB'S TABLE OF FILED FIGURES, once, for both indexes (research/plans/filed-figures-design.md, approved 23 Dec 2026). NO\nRETURN IS READ, NO CALL IS MADE. It writes, through the results door, so nothing is ever written over:\n\n  panels/phase2/filed_figures_<index>.parquet   every figure of every set of filings that stands for a member (research.lab\n                                                .filed_figures.table_rows), dated the day it became public, and the marks\n  panels/phase2/filed_for_<index>.parquet       whose filings stand for each member in each month of the membership table, the\n                                                months after May 2024 too: they are inputs, and the lockbox is on returns\n  results/filed_figures.json                    the record that names the four files by their hashes, which the lab's settings\n                                                hold them to (research.lab.feature_tables), and the counts below\n\nMarket caps need no file: they are read from the universe table, held already by results/feature_tables.json.\n\nCOUNTED IN THE RECORD, each one a thing the rules settle without saying so. None stops the run:\n  - reports with an acceptance time, and how many were accepted after the day they are dated as filed;\n  - periods for which two different values became public on the same day: the first in SEC's order is kept;\n  - facts whose period ends after the day they became public, a mistake in the filing: not read (the owner, 24 Dec 2026);\n  - member months with no company number, or whose companies have no facts file;\n  - facts from transition reports (10-KT, 10-QT), which are not among the forms read: a known limit (his word that day);\n  - by item, the twelve months put together from three pieces, how many of them are blank for two bases, and for how many the part of\n    the year before had not been given again by the figure's day, so that there was nothing to compare (a known limit).\n\nMADE AGAIN on 24 Dec 2026, after his rulings on report 02b, Section 5. The files and the record of 23 Dec are kept as `_run1`.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_figures_make\n",
+  "no_return_read": true,
+  "filed_figures": {
+    "sp500": {
+      "file": "filed_figures_sp500.parquet",
+      "sha256": "88e24d22bac57ec1b82b0580ec02007f2b9c46039912acf9845ff4f04b430958",
+      "rows": 2621003
+    },
+    "sp400": {
+      "file": "filed_figures_sp400.parquet",
+      "sha256": "44a3e19360c6c365a2ccd9827b0dc6335b1acf0462e963215fd56bdff0cce3ba",
+      "rows": 2824414
+    }
+  },
+  "filed_for": {
+    "sp500": {
+      "file": "filed_for_sp500.parquet",
+      "sha256": "d0481b017d4beb6de96f524e9b9cad27bffd1136005924e5962e4a8a20680cb3",
+      "rows": 66470
+    },
+    "sp400": {
+      "file": "filed_for_sp400.parquet",
+      "sha256": "564defb5c4491afd0391dcba7d3cb007282d55e22045e01689fb2f7805e3afbc",
+      "rows": 52800
+    }
+  },
+  "counts": {
+    "sp500": {
+      "sets of filings": 726,
+      "member months": 66547,
+      "member months with no company number": 77,
+      "member months with no facts file": 67,
+      "facts from transition reports, not read": 1789,
+      "facts whose period ends after they became public, not read": 116,
+      "no facts file": 2,
+      "periods with two values on one day": 5,
+      "reports": 42705,
+      "reports accepted after their filing day": 8,
+      "reports with an acceptance time": 29731,
+      "rows by kind": {
+        "filed, not zero": 1241668,
+        "balance": 761777,
+        "twelve months": 424644,
+        "full year": 183743,
+        "two bases": 9171
+      },
+      "by item": {
+        "revenue": {
+          "put together": 32173,
+          "no second version": 4104,
+          "blank for two bases": 831
+        },
+        "cost_of_revenue": {
+          "put together": 14750,
+          "no second version": 1686,
+          "blank for two bases": 402
+        },
+        "gross_profit": {
+          "put together": 28676,
+          "no second version": 3629,
+          "blank for two bases": 812
+        },
+        "operating_income": {
+          "put together": 24451,
+          "no second version": 1953,
+          "blank for two bases": 713
+        },
+        "pretax_income": {
+          "put together": 29103,
+          "no second version": 3563,
+          "blank for two bases": 927
+        },
+        "income_tax": {
+          "put together": 31038,
+          "no second version": 2397,
+          "blank for two bases": 1286
+        },
+        "net_income": {
+          "put together": 57207,
+          "no second version": 6089,
+          "blank for two bases": 623
+        },
+        "interest_expense": {
+          "put together": 25305,
+          "no second version": 3309,
+          "blank for two bases": 385
+        },
+        "overheads": {
+          "put together": 17326,
+          "no second version": 1347,
+          "blank for two bases": 546
+        },
+        "research_and_development": {
+          "put together": 8925,
+          "no second version": 784,
+          "blank for two bases": 207
+        },
+        "depreciation": {
+          "put together": 26694,
+          "no second version": 2783,
+          "blank for two bases": 573
+        },
+        "operating_cash_flow": {
+          "put together": 32951,
+          "no second version": 4451,
+          "blank for two bases": 745
+        },
+        "capital_spending": {
+          "put together": 27649,
+          "no second version": 2433,
+          "blank for two bases": 513
+        },
+        "dividends_paid": {
+          "put together": 21908,
+          "no second version": 2087,
+          "blank for two bases": 101
+        },
+        "buybacks": {
+          "put together": 21056,
+          "no second version": 2717,
+          "blank for two bases": 153
+        },
+        "shares_sold": {
+          "put together": 8019,
+          "no second version": 1341,
+          "blank for two bases": 76
+        },
+        "debt_raised": {
+          "put together": 12348,
+          "no second version": 2736,
+          "blank for two bases": 83
+        },
+        "debt_repaid": {
+          "put together": 14236,
+          "no second version": 2443,
+          "blank for two bases": 195
+        }
+      }
+    },
+    "sp400": {
+      "sets of filings": 898,
+      "member months": 52800,
+      "member months with no company number": 0,
+      "member months with no facts file": 326,
+      "facts from transition reports, not read": 2584,
+      "facts whose period ends after they became public, not read": 177,
+      "no facts file": 3,
+      "periods with two values on one day": 7,
+      "reports": 48121,
+      "reports accepted after their filing day": 9,
+      "reports with an acceptance time": 39603,
+      "rows by kind": {
+        "filed, not zero": 1341409,
+        "balance": 817244,
+        "twelve months": 453782,
+        "full year": 201045,
+        "two bases": 10934
+      },
+      "by item": {
+        "revenue": {
+          "put together": 33989,
+          "no second version": 4721,
+          "blank for two bases": 862
+        },
+        "cost_of_revenue": {
+          "put together": 16709,
+          "no second version": 2134,
+          "blank for two bases": 451
+        },
+        "gross_profit": {
+          "put together": 34064,
+          "no second version": 4588,
+          "blank for two bases": 976
+        },
+        "operating_income": {
+          "put together": 28053,
+          "no second version": 2441,
+          "blank for two bases": 1132
+        },
+        "pretax_income": {
+          "put together": 32701,
+          "no second version": 4359,
+          "blank for two bases": 1180
+        },
+        "income_tax": {
+          "put together": 34091,
+          "no second version": 2977,
+          "blank for two bases": 1435
+        },
+        "net_income": {
+          "put together": 62460,
+          "no second version": 7160,
+          "blank for two bases": 909
+        },
+        "interest_expense": {
+          "put together": 27240,
+          "no second version": 3757,
+          "blank for two bases": 422
+        },
+        "overheads": {
+          "put together": 17490,
+          "no second version": 1542,
+          "blank for two bases": 615
+        },
+        "research_and_development": {
+          "put together": 9675,
+          "no second version": 932,
+          "blank for two bases": 243
+        },
+        "depreciation": {
+          "put together": 31989,
+          "no second version": 3395,
+          "blank for two bases": 687
+        },
+        "operating_cash_flow": {
+          "put together": 36433,
+          "no second version": 5350,
+          "blank for two bases": 855
+        },
+        "capital_spending": {
+          "put together": 30062,
+          "no second version": 2993,
+          "blank for two bases": 541
+        },
+        "dividends_paid": {
+          "put together": 19477,
+          "no second version": 1958,
+          "blank for two bases": 79
+        },
+        "buybacks": {
+          "put together": 19658,
+          "no second version": 3045,
+          "blank for two bases": 147
+        },
+        "shares_sold": {
+          "put together": 8453,
+          "no second version": 1504,
+          "blank for two bases": 87
+        },
+        "debt_raised": {
+          "put together": 9034,
+          "no second version": 2194,
+          "blank for two bases": 97
+        },
+        "debt_repaid": {
+          "put together": 13138,
+          "no second version": 2250,
+          "blank for two bases": 216
+        }
+      }
+    }
+  }
+}
