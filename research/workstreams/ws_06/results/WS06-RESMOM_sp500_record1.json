@@ -1,0 +1,20 @@
+{
+  "what_it_is": "the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it (the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")",
+  "entry": "WS06-RESMOM",
+  "index": "sp500",
+  "run": 1,
+  "commit": "2a63c6b69fd31a30e3f4e6696e27d6c783c24b75",
+  "registered": {
+    "id": "WS06-RESMOM",
+    "file": "ws_06.yaml",
+    "block": "questions",
+    "status": "pre-registered",
+    "tier": "B",
+    "predicted_sign": 1,
+    "noise_seed": 6000113,
+    "harness_check": false,
+    "commit": "2a63c6b69fd31a30e3f4e6696e27d6c783c24b75"
+  },
+  "report": "research/workstreams/ws_06/results/WS06-RESMOM_sp500.json",
+  "started_utc": "2026-12-23T07:40:53+00:00"
+}
