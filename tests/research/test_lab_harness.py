@@ -326,6 +326,20 @@ def test_the_markdown_at_252_days_has_no_t_and_says_figures_only():
     assert len(rows) == 12 and all(row.split(" | ")[5] == "-" and row.endswith("| figures only |") for row in rows)
 
 
+def test_the_offsets_table_names_the_first_month_that_has_a_value():
+    """The owner, 23 Dec 2026, his ruling 18 on WS-06's places. A feature with no value in the window's first two months."""
+    late = {month.as_of for month in VALIDATION[:2]}
+    noise = _noise()
+    feature = interface.Feature(_label("LATE"), lambda view, as_of: noise.compute(view, as_of) * (float("nan") if as_of in late else 1.0))
+
+    text = harness.markdown(harness.evaluate(feature, _config(VALIDATION)))
+
+    rows = _remedy_rows(text, 63)
+    assert [row.split(" | ")[2] for row in rows] == ["2023-04", "2023-05", "2023-03"]
+    assert "| First month with a value |" in text and "Its first month" not in text
+    assert f"The fixed offset is 0: the window's first month, {VALIDATION[0].label}" in text         # the offset does not move
+
+
 def test_a_report_with_the_remedy_in_it_can_be_written(tmp_path):
     report = harness.evaluate(_noise(), _config(VALIDATION))
 

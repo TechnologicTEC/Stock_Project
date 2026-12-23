@@ -302,6 +302,24 @@ def test_an_offset_with_one_date_or_none_has_a_mean_or_nothing_and_no_t():
     assert two["n_dates"] == 2 and two["t_bar"] == pytest.approx(12.7062, abs=5e-5)
 
 
+def test_each_offset_names_the_first_month_that_has_a_value_and_the_offsets_do_not_move():
+    """The owner, 23 Dec 2026, his ruling 18 on WS-06's places: "The table names the first month that has a value." WS06-REV1M's
+    table named January 2016, and the feature has no value there: its first such date is April 2016."""
+    ics = {date(2022, month, 1): 0.01 * month for month in (3, 4, 5, 6, 7)}                     # January and February have none
+
+    got = stats.non_overlapping(ics, first_month="2022-01", step=21, horizon=63)
+
+    assert [one["first_month_with_a_value"] for one in got["by_offset"]] == ["2022-04", "2022-05", "2022-03"]
+    assert [one["first_month"] for one in got["by_offset"]] == ["2022-01", "2022-02", "2022-03"]
+    assert [one["n_dates"] for one in got["by_offset"]] == [2, 1, 2] and got["fixed_offset"] == 0
+
+
+def test_an_offset_with_no_value_in_any_month_names_none():
+    got = stats.non_overlapping({date(2022, 1, 3): 0.01}, first_month="2022-01", step=21, horizon=63)
+
+    assert [one["first_month_with_a_value"] for one in got["by_offset"]] == ["2022-01", None, None]
+
+
 # --- 3 and 4. quintiles, monotonicity, top minus bottom, the long-only top quintile -----------------
 
 def _ten(day, returns=None) -> list:

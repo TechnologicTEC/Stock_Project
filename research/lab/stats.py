@@ -208,7 +208,8 @@ def non_overlapping(ics: dict, *, first_month: str, step: int, horizon: int, alp
 
     A hold of k steps (horizon / step, rounded up) is measured on every k-th CALENDAR month. Offset 0 is the
     window's first month and every k-th after it: THE FIXED OFFSET. A month with no IC is not replaced by
-    its neighbour.
+    its neighbour. Each offset says the month it opens on ("first_month") and the first of its months that has
+    an IC ("first_month_with_a_value"; None where none has), which is later for a feature whose data starts late.
 
     Where a t is given (T_GIVEN_AT: the two holds the second calibration run tests), each offset has the
     ordinary t, mean / (sd / root of its dates). ONLY THE FIXED OFFSET has a bar, the exact Student's t at
@@ -236,7 +237,9 @@ def non_overlapping(ics: dict, *, first_month: str, step: int, horizon: int, alp
         values = [part[day] for day in sorted(part)]
         n = len(values)
         opens = first + offset
-        one = {"offset": offset, "first_month": f"{opens // 12:04d}-{opens % 12 + 1:02d}", "n_dates": n, "dates": sorted(part),
+        held = min(part) if part else None       # the first month that has a value (the owner, 23 Dec 2026); it moves no offset
+        one = {"offset": offset, "first_month": f"{opens // 12:04d}-{opens % 12 + 1:02d}",
+               "first_month_with_a_value": f"{held.year:04d}-{held.month:02d}" if held else None, "n_dates": n, "dates": sorted(part),
                "mean": sum(values) / n if n else None, "sd": None, "t": None, "t_bar": None, "significant": None}
         if t_given and n >= 2:
             sd = math.sqrt(sum((v - one["mean"]) ** 2 for v in values) / (n - 1))

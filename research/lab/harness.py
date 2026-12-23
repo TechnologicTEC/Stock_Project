@@ -1310,7 +1310,7 @@ def _apart_lines(report: dict, holds: list) -> list[str]:
     lines = ["", "### Dates whose holds do not overlap", "",
              f"{_sentence(NON_OVERLAPPING_WHY)}. The fixed offset is 0: the window's first month, {first}. Such dates are not quite "
              "apart: a quarter is not always 63 trading days, so two neighbouring holds can share a day or two.", "",
-             "| Holding period | Offset | Its first month | Dates | Mean IC | t | Bar (exact Student's t) | Clears the bar |",
+             "| Holding period | Offset | First month with a value | Dates | Mean IC | t | Bar (exact Student's t) | Clears the bar |",
              "|---|---|---|---|---|---|---|---|"]
     for hold, block in blocks.items():
         for one in block["by_offset"]:
@@ -1325,7 +1325,7 @@ def _apart_lines(report: dict, holds: list) -> list[str]:
                 verdict = NOT_CALIBRATED
             else:
                 verdict = "yes" if one["significant"] else "no"
-            lines.append(f"| {hold} | {one['offset']}{' (fixed)' if fixed else ''} | {one['first_month']} | {one['n_dates']} | "
+            lines.append(f"| {hold} | {one['offset']}{' (fixed)' if fixed else ''} | {one['first_month_with_a_value'] or '-'} | {one['n_dates']} | "
                          f"{_n(one['mean'], signed=True)} | {_n(one['t'], 2)} | {_n(one['t_bar'], 2)} | {verdict} |")
     return lines
 
