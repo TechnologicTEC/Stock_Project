@@ -1,7 +1,8 @@
 # A design: one extra entry for each new workstream, the equal-weight combination of its entries
 
 Written 23 Dec 2026. **Approved that night, with one change: which members are in
-is settled before the first entry runs. Nothing is built.** WS-06 gets none: its 13
+is settled before the first entry runs. Built on 24 Dec 2026, with two rules added
+("As built", at the end).** WS-06 gets none: its 13
 results have been seen, so a combination of them could no longer be registered
 before them. What it would have shown was not worked out.
 
@@ -78,8 +79,10 @@ alone, and is a matter for the list before it is registered.
    for any reason.** The combination goes last, so that a fault in a member shows
    before it. The order cannot change its value.
 
-"Enough values" is read here as the harness's own rule: a month with at least 20
-names that have a value, and two different values among them.
+"Enough values" means at least 20 names with a value in at least half of the
+window's months, in both indexes (project decision, 24 Dec 2026). Until then it was
+read here as the harness's own rule: one month with at least 20 names that have a
+value, and two different values among them.
 
 | If | Then |
 |---|---|
@@ -151,3 +154,27 @@ combination, a bar of its own, or leaving it out of the FDR count.
 | 2 | What a blank counts for | Nothing either way, with half of the entries as the floor |
 | 3 | Entries registered after the first batch | Left out, with no second combination |
 | 4 | A member that cannot be run | Settled before any result: taken out by a dated line before the first run, and never after it. A fault found later is ruled on, and the combination waits |
+
+## As built, 24 Dec 2026
+
+| Part | Where |
+|---|---|
+| The average, one shared function, and the definition's words | `research/lab/features/combination.py` |
+| "Enough values", shown for each member and the combination, one index a run | `research/lab/enough_values.py` |
+| The registry check | `combination_problems` in `research/lab/registry.py` |
+| How a workstream writes and runs it | The `evaluate-factor` skill, "The combination entry" |
+
+**Two rules were added on the go to build**: what "enough values" means (above), and
+that the average is rounded to 12 decimals before it is ranked. Without the second,
+0.1 + 0.2 + 0.3 and 0.3 + 0.2 + 0.1 differ in their last digit, and two names with
+equal totals would be ranked apart.
+
+**What the check does beyond the table above**, each from this design's own words:
+it holds the entry to tier B, to one test, and to a reason for one index only where
+every member has one; it holds the definition to the lab's words; it reads the list
+from the commit each run was made from, so that a member dropped between a run and the
+commit of its files is seen; and it holds the combination's report to the list.
+
+**What it does not do.** It does not ask a workstream for a combination: a file with
+none passes. It does not check that `enough_values` was run, nor that the combination
+ran last: the skill says both, and the order of the commits shows them.

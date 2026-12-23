@@ -1,11 +1,9 @@
 # Research hand-over: what a Phase 2 workstream starts from
 
-Written 22 Dec 2026 by the lead session M2 (the merge of Phase 1), and brought
-up to date on 23 Dec 2026, last from 10:02pm NZ (from the clock), after all 13 of
-WS-06's entries and the approval of two designs; and again on 24 Dec from
-12:13am, with the filed figures built, and that morning, with the owner's two rounds of
-rulings on them built and checked. It is written for a workstream
-session. It replaces the hand-over before it. The standing rules are `research/RULES.md`; the
+Written 24 Dec 2026, from 12:25pm NZ (from the clock), by the lead, once the
+combination entry was built. **It is written for WS-02, quality, the next workstream: its
+own section is the last one**, and the rest holds for any workstream. It replaces the
+hand-over before it. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
 
@@ -20,16 +18,18 @@ protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 > starts with one workstream, WS-06, alone: no second one starts until its
 > first entry has run on both indexes and I have seen it.
 
-**WS-06's first entry has run on both indexes and he has seen it** (23 Dec
-2026): WS06-REV1M, one-month reversal, is "not shown". He has not started a
-second workstream. If you are the session of any other than WS-06, stop and
-ask the owner.
+**WS-06 is closed** (24 Dec 2026). Its 13 price signals each ran once in both
+indexes and none is shown. Its findings report, `research/findings/ws_06.md`, its
+review, `research/reviews/ws_06_review.md`, and all its files are on `main`.
+**"Not shown" is a weak word there.** From each entry's own spread, months and bars,
+at a true IC of 0.03 the five Tier A entries clear theirs 14% to 36% of the time and
+the eight Tier B entries 4% to 16%; at 0.05 it is 35% to 81% and 17% to 69% (the
+review, issue 1; the program's middle figures are in
+`research/reports/02a-what-the-bars-miss.md`).
 
-**All 13 of WS-06's entries have run, each once in both indexes, and none is
-shown** (23 Dec 2026, on its branch, not yet on `main`). Its findings report is
-written there too: `research/findings/ws_06.md` (`9c7581e`). **"Not shown" is a weak word there**: at a true IC of 0.03 an
-entry clears Tier A's bars 23% to 31% of the time, and Tier B's 4% to 7%
-(`research/reports/02a-what-the-bars-miss.md`).
+**WS-02, quality, is next** (project decision, 24 Dec 2026). It starts once branch
+`lead/combination-entry` is on `main`. If you are the session of any other workstream,
+stop and ask the owner.
 
 Phase 1 is one commit on `main`. The commits of Phase 1 that the records name
 by their short hash are on the lead's PC only, under a local tag that is never
@@ -39,11 +39,11 @@ pushed: do not look for them. From Phase 2 on, every commit is on `main`.
 
 1. Your prompt is `research/PROGRAM.md` Section 11.2, with your number and
    name filled in. It lists what you read. Read it in parts, by heading.
-2. Your worktree and branch, from the main folder, once `main` holds Phase 1
-   (WS-06 as the example):
+2. Your worktree and branch, from the main folder, off GitHub's `main`:
 
    ```
-   git worktree add .claude/worktrees/ws-06-price -b research/ws-06-price main
+   git fetch origin
+   git worktree add .claude/worktrees/ws-02-quality -b research/ws-02-quality origin/main --no-track
    ```
 
 3. **The data is in the main folder only.** Your worktree has the manifests
@@ -75,9 +75,8 @@ pushed: do not look for them. From Phase 2 on, every commit is on `main`.
   validation in each index. The lockbox, June 2024 on, is refused.
 - **The literature report** of your area, `research/literature/ws-XX-*.md`,
   and `methods.md`.
-- **The program's count of tests stands at 42**: 41 of WS-00's and WS-06's
-  first. It is 54 once WS-06's branch is merged. Each entry you register adds to
-  it, the failures included.
+- **The program's count of tests stands at 54**: 41 of WS-00's and WS-06's 13.
+  Each entry you register adds to it, the failures included.
 
 **`WS00-H2016` has run: no re-run and no variation of any kind.** The S&P
 400's sector-neutral figure (t -2.06) gets no follow-up. `P1-KNOWN-NULL`, `-2`,
@@ -96,6 +95,9 @@ The order of work is the `evaluate-factor` skill
    "pre-registered". The harness refuses an entry whose tier, sign or seed was
    changed after its first commit. A batch may be registered in one commit and
    its features built in one or a few; the entries are then run one at a time.
+   **In that same commit goes `WSXX-ALL`, the combination of them all**, and before
+   the first entry runs a script shows that each gives enough values (the skill,
+   "The combination entry"; for WS-02 the steps are in its section).
 2. **Build the feature, test first.** It reads only the view it is handed, cut
    off at its day. The skill has one table of everything that is, and is not.
    SIC codes, SPY's closes, company numbers by the day each became public, and
@@ -107,8 +109,9 @@ The order of work is the `evaluate-factor` skill
    The first reading in a process takes about 14 seconds.
 4. **The harness writes the files itself**, into your `results/` folder: a
    record before the first return is read
-   (`<ENTRY-ID>_<index>_record1.json`), then the report
-   (`<ENTRY-ID>_<index>.json` and `.md`).
+   (`<ENTRY-ID>_<index>_record1.json`), then the noise features' t values
+   (`<ENTRY-ID>_<index>_noise1.json`, about 230 KB), then the report
+   (`<ENTRY-ID>_<index>.json` and `.md`). Commit all four.
 5. **A run counts from its record.** One that stops partway has been used:
    commit its record and tell the lead. A second run is refused.
 6. **Record the result in the entry in the report's own words, in quotes**
@@ -146,16 +149,15 @@ and cleared".
 
 **The hook is the check.** It runs in your worktree at each commit and refuses
 the commit on a failure. Since 23 Dec 2026 a commit of nothing but run files,
-recorded results or notes runs a short set, in about half a minute. Any code
+recorded results or notes runs a short set, in about 40 seconds, with your findings
+report's own tests once you have them (`tests/research/ws_XX/test_findings.py`). Any code
 change runs every research test, and so does the commit that holds a hand-over,
-your session's last. The hook says which it ran, and why. Your branch has the
-short set once you have merged `main`. Everything takes three to four minutes:
-185 to 244 seconds at WS-06's commits and 188 to 227 at the lead's, on 23 Dec
-2026. The line is five minutes with one session and seven with two; a time over
-it goes in your log, and you tell the lead. Run nothing of your own beside a
-commit. On 23 Dec 2026 everything read 2,588 passed, 3 skipped, at `789cc53`; at
-`58ca4b5` that day it took 281 seconds. On 24 Dec it read 3,043 passed, 3 skipped, in
-229 seconds, at `6aba6dc`.
+your session's last. "Every" leaves out the closed WS-06's tests where nothing they
+read has changed. The hook says which it ran, and why. Everything takes a little over
+four minutes: 247 to 276 seconds at the five commits of 24 Dec 2026. The line is five minutes
+with one session and seven with two; a time over it goes in your log, and you tell the
+lead. Run nothing of your own beside a commit. At `6a90654` everything read 3,185 passed,
+3 skipped, in 254 seconds.
 
 ## The scans that read your code
 
@@ -185,6 +187,9 @@ If your result leans on one of these, say so in your findings report, under
 
 - A sector is today's label applied to the past (registry WS00-L1). The
   controls are scored on it, and they stand (his word, 14 Dec).
+- **The industry codes' dates.** A SIC code is today's too, applied to the past: no
+  free dated source was found, so how many names changed industry in the window is not
+  known, and ten codes against EDGAR were not checked (project decision, 24 Dec 2026).
 - The incremental row is measured on the names that have all four controls:
   about seven name-months in ten in the S&P 500 (99 of the 101 months), three
   in four in the S&P 400. Each report prints both counts.
@@ -295,8 +300,14 @@ fails when one is registered, and says what to build.
 
 **The hook** is `research/lab/pre-commit.sh`, copied as `git show` gives it to
 the main folder's `.git/hooks/pre-commit`; the one before it is beside it, as
-`pre-commit.before-23-dec-2026`. A change to the file is not in force until it
-is copied again, on the owner's word.
+`pre-commit.before-24-dec-2026`. A change to the file is not in force until it
+is copied again, on the owner's word. The change of 24 Dec 2026, in the comment alone, was
+copied that day at 12:34pm NZ. Which tests are run is `research/lab/hook_set.py`, which the hook
+reads from the branch it runs in. A workstream that closes is added to `CLOSED` there.
+**Where the time goes** (`6a90654`, 795 seconds of work over four workers): 38% is
+`test_lab_harness_registry.py`, 10% `test_lab_registry.py`, 12% WS-06's tests. So leaving
+those out saves about 24 seconds at best; the one run timed without them took 249 seconds,
+against 247 with them, inside the ordinary swing between runs.
 
 **When the lab's code changes**, the baseline is run and compared the same way:
 `research/workstreams/phase_2/baseline_names_rerun.py` and
@@ -304,14 +315,18 @@ is copied again, on the owner's word.
 it passed on 23 Dec 2026. The baseline does not call the harness. For a change to
 `engine/`, the pattern is `baseline_engine_words_rerun.py` and its compare.
 
-**The latest baseline is `filed_24_dec_2_...`**, on today's pin
-(`baseline_below_zero_rerun.py` and its compare). Hold the next one to it.
+**The latest baseline is `combination_24_dec_...`**, on today's pin, at `f114df4`
+(`baseline_combination_rerun.py` and its compare; 30 seconds). Hold the next one to it.
 
 **Merging `main` into a branch, where `main` brings a workstream's reports and the log
 conflicts.** The hook then runs before the merge is a commit, and the registry check
 refuses every report it brings ("has a change git has not committed"). Merge the
 workstream's own last commit first, which does not touch the log, then `main`. The files
-come out the same, and the hook passes on them all (done on 24 Dec 2026).
+come out the same, and the hook passes on them all (done on 24 Dec 2026). Why: the check
+asks `HEAD` whether a report is committed, and until the merge commit exists `HEAD` does not
+have what the merge brings (`LOG.md`, 24 Dec 2026, "THE COMBINATION ENTRY"; what would settle
+it is there, and waits for the owner). **A merge with no conflict runs no test on this PC**: git does
+not call the pre-commit hook for it. GitHub's run on the pull request is its check.
 
 **The pin moved on 23 Dec 2026**, on the owner's word, to `975364f`: only the
 engine's comments changed, and the baseline gave the same figures. A branch made
@@ -356,7 +371,8 @@ Each writes a new result file and never over an old one.
 
 **At a workstream's merge**: before the owner pushes its branch, check that it
 changes nothing outside Section 9's list, `research/lab/` and the lead's
-registry files above all, and that none of its commits or commit messages
+registry files above all, but for its red team's own path
+(`research/reviews/ws_XX_review.md` and `research/reviews/ws_XX/`), and that none of its commits or commit messages
 holds what `RULES.md` keeps out of them. Then add the lead's own part: one
 line in `LOG.md`, and its literature notes moved to `research/literature/`.
 It goes on the workstream's branch as the last commit before its pull request,
@@ -405,32 +421,127 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 ## What comes next
 
 1. **The filed figures are done: built, ruled on twice, checked.** Report 02b
-   (`research/reports/02b-filed-figures.md`). **An entry may use them once branch
-   `lead/filed-figures` is on `main`**: the owner pushes it, opens its pull request and
-   merges it. Nothing on them waits for a ruling. What is left wrong is written down as
-   known limits (above).
+   (`research/reports/02b-filed-figures.md`). They are on `main` and an entry may use
+   them. Nothing on them waits for a ruling. What is left wrong is written down as known
+   limits (above).
    - **If the table is ever made again**: rename the four table files, the record and each
      check's result to the next `_run`, and commit that; then `filed_figures_make.py`, the
      five checks and the baseline. The tables take 1 min 15 s; checks 2, 3 and 4 together
      3 min 30 s; check 1 seven minutes and check 5 six and a half, one after the other,
      for want of memory.
-   - **For the next lead session**: the list on WS-06 at the end of `LOG.md`'s entry "WS-06
-     IS CLOSED" (24 Dec 2026) is not done. It changes this file too.
-2. **WS-06's branch**, `research/ws-06-price` at `cfbb927`: the lead's check that
-   it touches only its own paths, the lead's line in `LOG.md`, then its pull
-   request. Its reports were written before a blank by-sector row gave its
-   reason. They stay as they are.
-3. **Approved on 23 Dec 2026 and not built.** Each is the lead's to build, tests
-   first, and none is started without a go. (WS-01, WS-02 and WS-03 needed the filed
-   figures, and have them once item 1's branch is merged.)
-   - `research/plans/combination-entry-design.md`: one extra entry for each new
-     workstream, the equal-weight combination of its entries. It comes before a
-     new workstream registers anything. Section 6 does not change for it.
-   - The first table of the S&P 400's report says that 63 and 126 trading days
-     have verdicts (WS-06's place 9).
-   - The hook's short set runs a findings report's own tests when the report or
-     its words change. Until then such a commit is made with `RESEARCH_HOOK=all`.
-4. **WS-06's places 8 to 10 are settled**: its readings of 8 and 9 are right, and
-   10 needs no change (`CHANGELOG.md`, 23 Dec 2026, "THE TWO DESIGNS APPROVED").
-5. **Still open for WS-06**: the FDR step across the program, and the lead's check
-   of its findings report.
+2. **WS-06 is closed.** The lead's check of its branch and of its findings report is
+   made, its pull request is merged, and the list it left for the lead is done (24 Dec
+   2026). **The FDR step waits** until the program's entries are all in (project
+   decision, 24 Dec 2026). Its reports were written before a blank by-sector row gave
+   its reason, and before a run saved its noise t values. They stay as they are.
+3. **The combination entry is built** (24 Dec 2026), with the S&P 400 report's first table,
+   the noise t values and the hook's choice of tests. All of it is on branch
+   `lead/combination-entry`: the owner pushes it, opens its pull request and merges it.
+4. **Then WS-02**, by the section below. Its starter prompt is at the end.
+5. **Waiting for the owner's word**: how the registry check reads an unfinished merge.
+
+## WS-02, quality: the next workstream
+
+Branch `research/ws-02-quality`, worktree `.claude/worktrees/ws-02-quality`, folders
+`ws_02`, seeds 2,000,001 to 2,999,999, ids `WS02-...`. Its ideas are in `PROGRAM.md`
+Section 7, "WS-02: Profitability and quality"; its literature report is
+`research/literature/ws-02-quality.md`, 646 lines: search it by heading.
+
+### What it can read
+
+Everything below is ready made and needs no request. The run script asks for
+`settings.lab_tables("filed_figures", "filed_for", "market_caps")`, and a feature reads
+`filed.figures(view, "<item>")` and `filed.market_caps(view)`. The skill has all 40 items.
+
+| Idea | Items | Member months with every input, S&P 500 / S&P 400 |
+|---|---|---|
+| Return on equity | net_income, equity | 97.7% / 96.4% |
+| Accruals | net_income, operating_cash_flow, assets | 93.8% / 92.4% |
+| Gross profit over assets | gross_profit, assets | 53.9% / 54.3%; in 2016 44.9% / 49.2%, in 2024 59.6% / 59.9% |
+| Piotroski's score, this year's inputs alone | net_income, operating_cash_flow, assets, long_term_debt, current_assets, current_liabilities, gross_profit, revenue, a share count | 39.0% / 34.3% |
+| Operating profitability with overheads | gross_profit, overheads | gross_profit alone 53.7% / 54.2%, overheads alone 53.2% / 47.4%; the two together are not counted |
+
+From `workstreams/phase_2/results/filed_check_two_ways.json` (report 02b, Sections 2 and 3). Every one of them is far
+above "enough values" (20 names in half of the months). Coverage is the narrower question:
+a signal on half of the index is a signal about that half, banks and property left out.
+
+**What it cannot read without a request**
+- **More than one year back.** `filed.figures` gives the newest figure and the one a year
+  before. Five years of margins or earnings (quality minus junk, stability, earnings
+  volatility) are not handed over, and an earlier scoring day (`view.at`) reaches back to
+  January 2016 and no further. The lab's table does hold figures made public from April 2009
+  on, so this needs no pull: a request asks the lead to let the helper hand them over.
+- **Prepaid costs, deferred revenue and accrued costs.** They are not among the 40 items,
+  so the cash-based profitability of Ball and others (2016) cannot be built from its own
+  parts. Operating cash flow over assets can, and is another definition.
+- Invested capital has no item of its own: the definition says what it is made of.
+
+### What is already seen
+
+- **The site's profitability factor is gross margin, net margin, return on equity and
+  debt to equity** (`engine/screener.py`, `_score_profitability`). Its result alone has been
+  read in both periods, as figures with no verdict: 2016 to 2021, S&P 500 +0.0061 (t 0.43)
+  and S&P 400 -0.0134 (t -1.05) (`registry/ws-00.yaml`); 2021 to 2026, -0.0023 (t -0.20) and
+  +0.0078 (t 0.72) (report 00, the baseline). So an entry on a margin or on return on equity
+  is close to a row already seen: it goes to the owner before it is registered (`RULES.md`,
+  23 Dec).
+- **That factor is also one of the four controls**, and the controls skip the fourth quarter
+  on about 84% of name-dates. An entry here can look new only because it repairs that. Its
+  findings report says so beside the incremental row.
+
+### The known limits that touch it
+
+All are under "Known limits that stand" above, with their sizes in report 02b.
+
+| Limit | What it asks of an entry |
+|---|---|
+| Gross profit is thinner in 2016 to 2018 | Give coverage by year |
+| Banks and property companies have no gross profit and no current assets, and a bank's revenue is before its interest cost | The definition says what it does with them |
+| Overheads are filed by about half of the companies | A blank is not a zero: a company that files none has costs elsewhere |
+| A figure at another scale: 0.16% of member months at most in any item; share counts 0.13% | An entry on a change in the share count (Piotroski's) registers the size of change it treats as blank |
+| Two bases with no second version: up to 5.6% of the cost_of_revenue figures put together from pieces | Known limit in the findings report |
+| A line that can be below zero keeps a wrong sign (depreciation) | The same |
+| net_income, equity, pretax_income, interest_expense, receivables and research_and_development come from tags that differ in meaning | An entry on the level of receivables or interest_expense gives the share from each tag (`filed.share_by_tag`) |
+| A new holding company's small balance sheet before its merger | Known limit in the findings report |
+
+**Two more from WS-06's review.** A feature built from counts, as Piotroski's is, takes the
+difference of the counts first and divides after: two names with the same count must get the
+same number. And a score from 0 to 9 has many equal values, so the ticker decides who is in
+which fifth: read those rows with that in mind.
+
+### What to expect
+
+- **The papers.** Profitability is the best supported idea, and most earnings-quality
+  signals add little beside it. The Fama-French profitability factor has earned 1.7% a year
+  since 2010 (t 0.89).
+- **The bars.** Quality may be calmer than price signals. At a spread like the existing
+  profitability factor's (0.118), Tier A's bars are cleared 63% of the time at a true IC of
+  0.03 and Tier B's 28% (report 02a). At WS-06's middle spread it is 31% and 7%.
+- **The tiers are not looked up yet.** The literature report does not give Chen and
+  Zimmermann's ratings. They decide the tier, by the exact definition and by the code
+  (`RULES.md`, "How a tier is read off the list").
+
+### The combination's steps, in order
+
+The skill has the template and the words ("The combination entry, WSXX-ALL").
+
+1. Settle the list. Two near copies count twice: look at how alike the entries rank the
+   names, from rankings alone, before anything is registered.
+2. Register every entry and `WS02-ALL` in one commit.
+3. Build every feature, and `research/lab/features/ws_02/combined.py`.
+4. Show enough values, one index a run, and commit each file. The two can run side by side,
+   and take up to about seven minutes: `python -m research.lab.enough_values ws_02 sp500`,
+   then `sp400`.
+5. An entry that does not give enough is taken out by a dated line under `taken_out`, before
+   the first run. Rename both files (`_run1`) and show the rest again.
+6. Run the entries one at a time, each index's files committed before the next.
+7. Run `WS02-ALL` last. After step 6 has begun nobody leaves the list, whatever it shows.
+
+### The starter prompt
+
+> You are the session for WS-02: Profitability and quality. Follow research/RULES.md.
+> Your prompt is research/PROGRAM.md Section 11.2 with 02 for XX. Read
+> research/HANDOFF.md whole, its section on WS-02 above all. First bring the owner a list:
+> each candidate's exact definition, its tier from Chen and Zimmermann's list, its coverage
+> in both indexes, what it does with banks, and which entries are close to a row already
+> seen. Register nothing before the answer.

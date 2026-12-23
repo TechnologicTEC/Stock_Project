@@ -72,6 +72,8 @@ findings report gives both figures. The review is not edited.
    `research/literature/`.** Its path is in `findings.py` (`TEXTS`), once in
    `findings_words.md` and once in `CANDIDATES.md`. Change those, then run the
    script and its tests: until then the tests fail.
+   **Done on 24 Dec 2026**: the note is `research/literature/ws-06-papers-reopened.md`,
+   here and wherever this file and `LOG.md` name its old place.
 4. The review's issue 11: three cells of report 02a are one off in the last digit
    (valuation 16% and 34%, growth 0.143), and "23%" is safer as "23% to 26%".
 5. The `evaluate-factor` skill could say that a feature built from counts takes

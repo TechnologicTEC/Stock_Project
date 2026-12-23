@@ -438,3 +438,40 @@ Zimmermann's Open Source Asset Pricing: `SignalDoc.csv` in their repository.
   is Novy-Marx's (2016).
 - **Where the list's words and its code differ, the code decides.** So a tier
   is checked against the code, not the table alone.
+
+## Added on 24 Dec 2026: the combination entry (project decisions, 23 and 24 Dec 2026)
+
+- **Each new workstream registers one more entry, `WSXX-ALL`, in the same
+  commit as its others and before any of them runs**: the equal-weight average
+  of all their ranks. Tier B, one test, a blank adds nothing. How it is
+  written and run is in the `evaluate-factor` skill; the registry check holds it
+  to its first commit. WS-06 has none, and never gets one.
+- **"Enough values" means at least 20 names with a value in at least half of
+  the window's months, in both indexes.** A script shows it for every member
+  and for the combination before the first entry runs
+  (`research/lab/enough_values.py`). A member that fails is taken out by a dated
+  line before the first run; after it, none is taken out for any reason.
+- **The average is rounded to 12 decimals before it is ranked**, so that equal
+  totals reached by different members share a rank.
+
+## Added on 24 Dec 2026: the hook's two new rules (project decision)
+
+- **"The short set runs a findings report's own tests when the report or its
+  words change."** They are `tests/research/ws_XX/test_findings.py`. They run on
+  a short commit of any of that workstream's files, since the report copies from
+  its notes, its results and its registry entries.
+- **"A closed workstream's tests run only when its own files, the lab, the
+  engine, the shared test files or the requirements change; GitHub still runs
+  everything."** The list of closed workstreams is `CLOSED` in
+  `research/lab/hook_set.py`: the lead adds one there when its findings report is
+  on `main`. A commit that holds a hand-over leaves them out in the same way.
+  `RESEARCH_HOOK=all` and a merge being finished run them too.
+
+## Added on 24 Dec 2026: what WS-06's close left
+
+- **The red team writes `research/reviews/ws_XX_review.md` and, for its scripts
+  and results, `research/reviews/ws_XX/`** (`PROGRAM.md` Section 9). They come on
+  the workstream's branch, and the lead's check before a merge allows them.
+- **A feature built from counts takes the difference of the counts first and
+  divides after.** Two names with the same count must get the same number: divided
+  first, WS06-STEADY's did not (its review, issue 2).

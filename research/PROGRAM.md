@@ -240,7 +240,7 @@ Added on 12 Dec 2026, so that the rules the lab enforces are in the frozen text.
 
 Each workstream runs in its own session, git worktree and branch (`research/ws-XX-name`). It writes only inside the paths listed in Section 9, the one list of them. Shared lab code changes go through the lead.
 
-All workstreams carry equal weight; none is a priority over another. Hypothesis lists below are starting points, not limits. Each workstream should also **brainstorm at least 10 more ideas of its own**, pre-register the best ones, and record why the rest weren't tested. Citations are pointers; verify each before relying on it.
+All workstreams carry equal weight; none is a priority over another. Hypothesis lists below are starting points, not limits. Each workstream should also **brainstorm at least 10 more ideas of its own**, pre-register the best ones, and record why the rest weren't tested. Citations are pointers; verify each before relying on it. Each new workstream after WS-06 also registers one combination entry, `WSXX-ALL`, the equal-weight average of all its entries' ranks, in the same commit as them (project decision, 23 Dec 2026; `research/RULES.md`).
 
 ### WS-00: Baseline autopsy (Phase 0, lead session)
 - Standalone and incremental IC of each of the six current factors, raw and sector-neutral, in U1 and U2 separately.
@@ -429,6 +429,7 @@ Which features to add, drop or change in the screener and bots, with expected ef
   A request is one file, `ws_XX_<what it asks for>.md`, committed on the workstream's branch and named to the owner. It says what is needed and for which registry entry or hypothesis. For data it also says the source, the names and dates, the day each value became public, whether it is free, and the number of calls if that can be counted. For the harness it says what it does now and what it should do.
 
   Nothing else. It may not edit the harness, the protocol, or another workstream's files. `research/RULES.md` and prompt 11.2 point here.
+- **The red team's own path** (project decision, 24 Dec 2026): a review of a workstream is `research/reviews/ws_XX_review.md`, with its scripts and their results in `research/reviews/ws_XX/`. It comes on the workstream's branch, so the lead's check before the merge allows these two and nothing else outside the list above. The workstream's own session writes neither.
 - **Shared data:** raw downloads are cached once under `research/data/raw/<source>/` with a manifest (source, date pulled, query, row count). Workstreams read from the cache. A workstream does not pull data: it writes a request in `research/requests/` and the lead pulls, so the pull rules hold with several workstreams at once (Delta, 20 Dec 2026).
 - **Use subagents inside a session** for independent sub-tasks (for example one subagent per hypothesis family, or one to verify citations), following the `dispatching-parallel-agents` and `subagent-driven-development` skills.
 - **Progress log:** the lead session appends to `research/LOG.md`: date, what was done, what's next, blockers. Keep entries short. A workstream keeps its own `research/workstreams/ws_XX/HANDOFF.md` and `research/workstreams/ws_XX/LOG.md` and writes nothing to `research/LOG.md` (Delta, 12 Dec 2026). The lead's line there, and the literature notes it moves, go on the workstream's branch as the last commit before its pull request, after the lead has checked that the branch touches only its own paths (Delta, 23 Dec 2026).
@@ -636,6 +637,9 @@ the limits are shared by every session.
    value is the one predicted to do better), its tier (A or B) and its noise
    seed, BEFORE computing any result. A batch may be registered in one commit;
    the entries are then run one at a time. Record every variant you try, the failures included.
+   In that same commit register WSXX-ALL, the combination of all of them, and
+   show that every entry gives enough values before the first one runs (the
+   evaluate-factor skill, "The combination entry").
 4. Build features through the lab's feature interface and evaluate them only
    with the harness (use the evaluate-factor skill), on discovery and validation
    months, in both the S&P 500 and the S&P 400.

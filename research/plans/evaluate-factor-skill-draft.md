@@ -101,6 +101,9 @@ disagree, stop and ask the owner.
    reference; the red team reads them all.
    You may register a batch of entries in one commit and build their
    features in one commit or a few. They are then run one at a time.
+   A NEW WORKSTREAM REGISTERS ONE MORE ENTRY, WSXX-ALL, in the same commit
+   as all its others and before any of them runs: the equal-weight average
+   of their ranks. See "The combination entry", below.
    An entry that only checks the harness is the lead's: it is in
    phase-1.yaml to phase-4.yaml, with harness_check: true. Those files have
    no seed range, and the registry check does not open the reports they name.
@@ -137,8 +140,9 @@ disagree, stop and ask the owner.
    commit, compute.
    A commit of nothing but run files, recorded results or notes runs a short
    set of the tests, in about half a minute. Any other runs them all, and so
-   does the one that holds your HANDOFF.md, a session's last. The hook says
-   which it ran, and why.
+   does the one that holds your HANDOFF.md, a session's last. "All" leaves
+   out a closed workstream's tests where nothing they read has changed. The
+   hook says which it ran, and why.
 2. A variant is a new entry. Another window, transform or lag is a variant,
    and so is another universe than the two indexes. One entry covers both
    indexes: the S&P 400 is its second run, not a second entry. Every
@@ -158,7 +162,11 @@ disagree, stop and ask the owner.
    feature that reads only the month's names says ("the month's names",).
    The feature reads only the view it is handed. Asking for anything dated
    after the as-of day raises Lookahead: that is an error to fix, never to
-   catch.
+   catch. The combination has a module of its own, combined.py: see "The
+   combination entry", below.
+   A feature built from counts takes the difference of the counts first and
+   divides after: (ups - downs) / 231, not ups / 231 - downs / 231, which
+   gives two equal names different last digits, and ranks them apart.
 4. Test first, and see the test fail. A test makes its own small panel, with
    a row dated after the as-of day that the feature must not see:
        from datetime import date
@@ -289,6 +297,73 @@ name-dates, and these figures do not. So a value or quality entry can look new
 only because it repairs that flaw. Its findings report says so beside the
 incremental row.
 
+## The combination entry, WSXX-ALL
+
+One for each new workstream (WS-06 has none: its results were seen first): the
+plain average of all its entries' ranks. It is tier B and one test. Several weak
+signals of one idea, averaged, can make a stronger one.
+
+The template of WSXX-ALL, the last entry of the file. The registry check holds
+its definition to these words and `combines` to every other entry of the commit:
+
+       - id: WSXX-ALL
+         name: the equal-weight combination of this workstream's entries
+         combines: [WSXX-SHORT-NAME]
+         hypothesis: what is predicted, and why the entries add up
+         definition: >
+           The plain average of the ranks of every entry named under combines.
+           Each month, inside the index: each entry's values are ranked over
+           the names that have one and put on a scale from -0.5 (lowest) to
+           +0.5 (highest), where equal values share a rank; an entry with fewer
+           than 20 names that month counts as blank for all. A name's value is
+           the sum of its ranks divided by the number of entries, blanks
+           included, so that a blank adds nothing; it is rounded to 12 decimals
+           before it is ranked. A name with a rank in fewer than half of the
+           entries has no value.
+         tier: B
+         reference: none
+         predicted_sign: 1
+         rough_size: the mean rank IC you expect, for example 0.03
+         horizon: 21 trading days
+         test_plan: what is run, and what would count against the hypothesis
+         reason_for_one_index: none
+         noise_seed: 6000199
+         status: pre-registered
+         n_variants_tried: 1
+         result: not run
+
+It gives a reason for one index only where every member has one. Its feature is
+in research/lab/features/ws_XX/combined.py, which writes no signal again:
+
+       FEATURE = combination.of("WSXX-ALL", "ws-XX", [one.FEATURE, two.FEATURE])
+       TABLES = ("filed_figures", "filed_for", "market_caps")
+
+`combination` is research.lab.features.combination, the features are the entries'
+own in the order of `combines`, and TABLES is every lab table any of them reads.
+
+THE ORDER OF WORK. All entries and WSXX-ALL are registered in one commit. All are
+built. Then, before the first entry runs, a script shows for each index that each
+gives enough values: at least 20 names with a value in at least half of the
+window's months, in both indexes. It reads no return. Commit its file each time:
+
+       python -m research.lab.enough_values ws_XX sp500
+
+It writes results/enough_values_sp500.json. An entry that does not give enough is
+taken out of `combines` by a dated line in WSXX-ALL, committed before the first
+run. It stays in the registry with the reason, and still counts as a test. Then
+the two files are renamed (_run1) and the script is run on the list that is left.
+A dated line reads:
+
+       taken_out:
+         WSXX-SHORT-NAME:
+           date: 2026-12-28
+           reason: fewer than 20 names in more than half of the sp400's months
+
+After the first run no member is taken out for any reason: one that is "not
+shown" stays in. Where one is found faulty, or its report is stamped, the case is
+ruled on and the combination waits. The combination is run last. An entry
+registered later is not in it, and there is no second combination.
+
 ## Run
 
 6. Write the run script and commit it. One entry at a time. The run script takes the index.
@@ -333,7 +408,9 @@ incremental row.
    together any other way.
 7. evaluate writes the run's files itself, into
    research/workstreams/ws_XX/results/: its record before any return is
-   read (`<ENTRY-ID>_<index>_record1.json`), then its report
+   read (`<ENTRY-ID>_<index>_record1.json`), then its noise features' t
+   values (`<ENTRY-ID>_<index>_noise1.json`), from which every noise bar can
+   be made again (research.lab.noise_file.bars_again), then its report
    (`<ENTRY-ID>_<index>.json` and `.md`). harness.write refuses a new feature's
    report. Commit each run's files, unchanged, before the next index is
    run: the hook is the check. The harness refuses a working copy that is
@@ -622,3 +699,12 @@ to strike.
 | 10 | A blank by-sector row says why | The same, place 5; `harness._why_blank` |
 | The table | Company numbers by the day each became public, the 40 items, both meanings of the ten that have two, and market caps handed over | Project decisions, 23 Dec 2026: `filed-figures-design.md` and `filed-figures-items.md`; `research/lab/filed_figures.py`. Tests hold the table to it |
 | 6 | The three tables of the filed figures | The same; `research/lab/feature_tables.py` |
+
+## Changed on 24 Dec 2026, and where each change comes from
+
+| Step | Changed | Comes from |
+|---|---|---|
+| 1, 3, and "The combination entry, WSXX-ALL" | One more entry for each new workstream, its template, its module, its order of work | `combination-entry-design.md`, approved 23 Dec 2026, with the two rules added on the go to build; `registry.combination_problems`, `features/combination.py`, `enough_values.py`. Tests hold the template to the check |
+| 3 | A feature built from counts | The review of WS-06, issue 2; the list at the end of `LOG.md`'s entry "WS-06 IS CLOSED" |
+| 1 | What "all" the tests leaves out | The same go, point 4; `hook_set.py` |
+| 7 | A run also writes its noise features' t values | The same go, point 3, on issue 12 of the review of WS-06; `noise_file.py` |

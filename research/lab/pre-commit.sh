@@ -6,7 +6,9 @@
 # WHICH TESTS (the owner, 23 Dec 2026, his ruling 16b on WS-06's places): "A commit that changes only run files, registry
 # results or notes runs a short set in the hook: the registry check, the scans, the clock and the words. Any code change,
 # and the last commit of a session, runs all of it." research/lab/hook_set.py decides, and says all of it in any doubt; a
-# branch that lacks that file runs all of it. RESEARCH_HOOK=all asks for all of it.
+# branch that lacks that file runs all of it. RESEARCH_HOOK=all asks for all of it. Since 24 Dec 2026 it also names a
+# findings report's own tests beside the short set, and hands pytest an --ignore= for each closed workstream whose tests
+# read nothing the commit changes (the owner, that day).
 #
 # This file is the text of the hook. It is copied to the main folder's .git/hooks/pre-commit by hand, on the owner's word.
 # Does nothing on a branch that has no research tests.

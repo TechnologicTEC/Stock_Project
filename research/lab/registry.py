@@ -50,6 +50,9 @@ harness does not turn a feature round, so with a sign of -1 its top fifth, its
 figure over SPY and its turnover would be about the stocks predicted to do
 worst. The lead's files keep the signs they registered.
 
+SINCE 24 DEC 2026: a workstream's combination entry, WSXX-ALL, is held to its
+first commit and to the file's first run (`combination_problems`).
+
 THE LEAD'S FILES are a fixed list (the owner, 20 Dec 2026, his ruling 2g:
 LEADS_FILES): phase-1.yaml to phase-4.yaml and ws-00.yaml. "phase-N.yaml"
 in this file means those four. Any other name is a workstream's.
@@ -730,6 +733,8 @@ def _report_problems(name: str, entry_id: str, entry: dict, status: str, root: P
         held = _tracked_and_unchanged(relative, root)
         if held:
             problems.append(f"{where} {held}")
+        if "combines" in entry and list((report.get("feature") or {}).get("inputs") or []) != entry["combines"]:
+            problems.append(f"{where} was made from other members than the entry's list, or in another order")
         ran = report.get("registered") or {}
         for field, words in (("tier", "tier"), ("predicted_sign", "predicted sign"), ("noise_seed", "noise seed")):
             if ran.get(field) != entry.get(field) or type(ran.get(field)) is not type(entry.get(field)):
@@ -752,6 +757,149 @@ def _report_problems(name: str, entry_id: str, entry: dict, status: str, root: P
     if not with_the_lead:                                    # on a stamp the session stops: the other index has not run (2h)
         problems += [f"{name}: {entry_id}: {status}, and no report for the {index}" for index in RUN_AGAIN_INDEXES if index not in indexes]
     return problems
+
+
+def _words(value) -> str:
+    return " ".join(str(value or "").split())
+
+
+def _entry_at(folder: Path, commit: str, file_name: str, entry_id: str) -> tuple[bool, dict | None, list[str]]:
+    """(whether git has the commit, the entry in the registry file as that commit has it or None, the ids of every entry of
+    the file there)."""
+    known, _ = _git(folder, "cat-file", "-e", f"{commit}^{{commit}}")
+    code, text = _git(folder, "show", f"{commit}:./{file_name}")
+    try:
+        data = yaml.safe_load(text) if code == 0 else None
+    except yaml.YAMLError:
+        data = None
+    found = {str(entry["id"]): entry for _, _, entry in entries(data if isinstance(data, dict) else {}) if isinstance(entry, dict) and entry.get("id")}
+    return known == 0, found.get(entry_id), list(found)
+
+
+def runs_of(path) -> list[tuple[str, str]]:
+    """[(the file's name, the commit the run was made from)] for every run of a workstream's entries that left a record or a
+    report in its results folder, still there or only in git's history (the reflog included), as the harness counts them."""
+    path = Path(path).resolve()
+    root, folder = path.parents[2], path.parent
+    data, _ = _read(path)
+    ids = {str(entry["id"]) for _, _, entry in entries(data or {}) if isinstance(entry, dict) and entry.get("id")}
+    results = f"research/workstreams/{path.stem}/results"
+    of_a_run = re.compile(rf"(.+)_(?:{'|'.join(RUN_AGAIN_INDEXES)})(?:_record\d+|_run\d+)?\.json")
+    texts: dict[str, str] = {}
+    code, shown = _git(root, "log", "--all", "--reflog", "--format=commit %H", "--name-only", "--diff-filter=AR", "--", results)
+    commit = ""
+    for line in (shown if code == 0 else "").splitlines():
+        if line.startswith("commit "):
+            commit = line[len("commit "):]
+        elif (hit := of_a_run.fullmatch(Path(line).name)) and hit.group(1) in ids and Path(line).name not in texts:
+            texts[Path(line).name] = _git(root, "show", f"{commit}:{line}")[1]
+    for one in sorted((root / results).glob("*.json")):
+        if (hit := of_a_run.fullmatch(one.name)) and hit.group(1) in ids:
+            texts[one.name] = one.read_text(encoding="utf-8", errors="replace")
+    out = []
+    for name, text in sorted(texts.items()):
+        try:
+            made = json.loads(text)
+            made_from = made.get("commit") or (made.get("registered") or {}).get("commit")
+        except (ValueError, AttributeError):
+            made_from = None
+        out.append((name, str(made_from or "")))
+    return out
+
+
+def combination_problems(path) -> list[str]:
+    """THE COMBINATION ENTRY, WSXX-ALL (research/plans/combination-entry-design.md, approved 23 Dec 2026; built 24 Dec 2026): what is
+    wrong with a workstream's. [] where nothing is, and for a file that has none.
+
+    AS REGISTERED: there is one, named WSXX-ALL; it is tier B and one test; it has a reason for one index only where every
+    member has one; its definition is the lab's words (research.lab.features.combination.DEFINITION); and `combines` names
+    every other entry of the commit that first added it, all of them registered in that commit. Before that commit is made
+    the file as it is stands for it, so that the hook refuses a bad registration.
+    SINCE THEN: the definition is as it was, and nobody has joined the list. A member leaves it only by a dated line, which
+    stays, as the member's own entry does:
+
+        taken_out:
+          WS02-ACCRUALS:
+            date: 2026-12-28
+            reason: ...
+
+    AND NOT AFTER THE FILE'S FIRST RUN: each run names the commit it was made from (`runs_of`), and the list there is the list
+    now. So a run made before the combination was registered is named too."""
+    from research.lab.features.combination import DEFINITION, ENDS_IN
+
+    path = Path(path).resolve()
+    data, _ = _read(path)
+    name, folder = path.name, path.parent
+    of_file = {str(entry["id"]): entry for _, _, entry in entries(data or {}) if isinstance(entry, dict) and entry.get("id")}
+    own = f"{prefix_of((data or {}).get('workstream') or '')}{ENDS_IN[1:]}"
+    problems = [f"{name}: {entry_id}: a workstream's combination is {own}, and there is one" for entry_id in of_file if entry_id.endswith(ENDS_IN) and entry_id != own]
+    problems += [f"{name}: {entry_id}: only {own} holds combines" for entry_id, entry in of_file.items()
+                 if "combines" in entry and not entry_id.endswith(ENDS_IN)]
+    if own not in of_file:
+        return problems
+    entry, others, who = of_file[own], [entry_id for entry_id in of_file if entry_id != own], f"{name}: {own}"
+
+    listed = entry.get("combines")
+    if not isinstance(listed, list) or not listed:
+        return problems + [f"{who}: combines is not a list of this file's entries"]
+    listed = [str(one) for one in listed]
+    problems += [f"{who}: its list names {one} twice" for one in sorted({one for one in listed if listed.count(one) > 1})]
+    problems += [f"{who}: its list names {one}, which is not another entry of this file" for one in listed if one not in others]
+    if entry.get("tier") != "B":
+        problems.append(f"{who}: its tier is {entry.get('tier')!r}; a combination is tier B")
+    if entry.get("n_variants_tried") != 1:
+        problems.append(f"{who}: its n_variants_tried is {entry.get('n_variants_tried')!r}; a combination is one test, 1")
+    if not _none(entry.get("reason_for_one_index")) and any(_none(of_file[one].get("reason_for_one_index")) for one in listed if one in others):
+        problems.append(f"{who}: it gives a reason for one index, and not every member has one")
+    if _words(entry.get("definition")) != _words(DEFINITION):
+        problems.append(f"{who}: its definition is not the lab's words (research.lab.features.combination.DEFINITION)")
+    taken = entry.get("taken_out") or {}
+    if not isinstance(taken, dict):
+        return problems + [f"{who}: taken_out is not a mapping of entry ids, each with a date and a reason"]
+    for one, line in taken.items():
+        line = line if isinstance(line, dict) else {}
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(line.get("date"))):
+            problems.append(f"{who}: the line that takes out {one} has no date (2026-12-28, say)")
+        if not str(line.get("reason") or "").strip():
+            problems.append(f"{who}: the line that takes out {one} has no reason")
+        if one in listed:
+            problems.append(f"{who}: {one} is taken out and still in the list")
+
+    if _git(folder, "rev-parse", "--show-toplevel")[0] != 0:
+        return problems + [f"{who}: git cannot be asked about {folder.name}, so what the entry first registered cannot be read"]
+    try:
+        commit, first = _as_first_added(own, folder)
+        before, at_first = f"{commit}^", [one for one in _entry_at(folder, commit, name, own)[2] if one != own]
+    except NotRegistered:                                    # not committed yet: the hook asks before the commit is made
+        before, first, at_first = "HEAD", entry, others
+    first_listed = [str(one) for one in first.get("combines") or []] if isinstance(first.get("combines"), list) else []
+    problems += [f"{who}: {one} was registered in an earlier commit; a combination is registered in one commit with every entry it combines"
+                 for one in _entry_at(folder, before, name, own)[2] if one != own]
+    problems += [f"{who}: its list does not name {one}, an entry of the commit that first added it" for one in at_first if one not in first_listed]
+    if _words(first.get("definition")) != _words(entry.get("definition")):
+        problems.append(f"{who}: its definition has changed since the commit that first added it")
+    problems += [f"{who}: {one} has left the list with no dated line under taken_out" for one in first_listed if one not in listed and one not in taken]
+    problems += [f"{who}: {one} joined the list after its first commit; an entry registered later is not in the combination"
+                 for one in listed if one not in first_listed]
+    problems += [f"{who}: it takes out {one}, which was not in it" for one in taken if one not in first_listed]
+    problems += [f"{who}: {one} is no longer in the file; a member taken out keeps its own entry" for one in first_listed if one not in of_file]
+
+    asked: dict[str, tuple] = {}
+    for run, made_from in runs_of(path):
+        if made_from not in asked:
+            asked[made_from] = _entry_at(folder, made_from, name, own) if made_from else (False, None, [])
+        known, then, _ = asked[made_from]
+        if not known:
+            problems.append(f"{who}: git has no commit {made_from[:7] or '(none is named)'}, which {run} was made from, so the list it ran on is not known")
+        elif then is None:
+            problems.append(f"{who}: {run} ran before {own} was registered; a combination is registered before any entry runs")
+        elif set(map(str, then.get("combines") or [])) != set(listed):
+            problems.append(f"{who}: the list has changed since {run} was made; after the file's first run no member is taken out for any reason")
+    return problems
+
+
+def _none(value) -> bool:
+    return _words(value).lower() in ("", "none")
 
 
 def check_file(path) -> list[str]:
@@ -809,6 +957,8 @@ def check_file(path) -> list[str]:
     problems += [f"{name}: {entry_id}: the noise seed is written {written}, with a leading zero, which YAML reads as another number"
                  for entry_id, written in seeds_with_a_leading_zero(path).items()]
     problems.extend(f"{name}: {problem}" for problem in later_counts(data, name)[1])
+    if not lead:
+        problems += combination_problems(path)
     for block, found in data.items():                        # the lead's word: a run again (4.5), a clearance (2h)
         for kind in (kind for kind in THE_LEADS_WORD if str(block).startswith(kind)):
             if name not in LEADS_PHASE_FILES:
