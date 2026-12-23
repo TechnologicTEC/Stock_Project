@@ -186,6 +186,22 @@ as the score, and 0.043 for one as jumpy as momentum. The papers' effects in
 large stocks are mostly smaller. **"Not shown" is the likeliest result for most
 of this list.**
 
+## Corrections (23 Dec 2026, after the red team's review)
+
+Added after the 13 were run. Nothing above is changed. The papers' own words are
+in `literature/ws-06-papers-reopened.md`.
+
+- **MACD (9).** The draft's MACD is the signal line, not divided by price: another
+  quantity than ours. Its t of 1.63 is not about this rule. No paper read tests it.
+- **LOWVOL (2).** Novy-Marx needs size as well as profitability and value to
+  explain the effect, and size is not a control here.
+- **How big an effect could be seen.** The entries' own months give higher figures
+  than the estimate above: `research/findings/ws_06.md`, "Risks to these
+  conclusions".
+- **The details of the definitions** (n - 1 or n, 253 closes, how the RSI and the
+  MACD are started, 231 steps) were fixed by the code of `candidate_shapes.py`, not
+  by the table's one line each.
+
 ## Left off, and why
 
 *From Section 7*

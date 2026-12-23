@@ -2,7 +2,7 @@
 
 ## Bottom line
 
-None of the {{count:entries}} price signals tested is shown to rank the S&P 500's stocks over the next 21 trading days, so none is put forward for promotion or for the watchlist. The largest t on the predicted side is {{count:largest predicted t}} ({{count:largest predicted t's entry}}), where the lower of its two bars is {{count:its lowest bar}}. "Not shown" means that no effect large enough to be seen was found. It is not proof of no effect: on {{count:fewest months}} to {{count:most months}} months a small effect would not be seen. Nothing here supports a change to the screener or to the bots.
+None of the {{count:entries}} price signals tested is shown to rank the S&P 500's stocks over the next 21 trading days, so none is put forward for promotion or for the watchlist. The largest t on the predicted side is {{count:largest predicted t}} ({{count:largest predicted t's entry}}), where the lower of its two bars is {{count:its lowest bar}}. "Not shown" means that no effect large enough to be seen was found. It is not proof of no effect: on {{count:fewest months}} to {{count:most months}} months a signal of the size the papers find would mostly read "not shown" here. If its true rank IC were 0.03, an entry would clear its own tier's bars {{power:chance_at_its_own_tier_if_the_true_ic_is_0.03|all|lowest|share}} to {{power:chance_at_its_own_tier_if_the_true_ic_is_0.03|all|highest|share}} of the time (see "Risks to these conclusions"). Nothing here supports a change to the screener or to the bots.
 
 ## Hypotheses tested
 
@@ -43,7 +43,7 @@ They are shown because a report that left them out would not be complete. With {
 
 The first table of each entry holds the rows that are judged: by both bars, or by their sign, with the mean IC in brackets. The second holds figures with no verdict, which the template asks for. They are not evidence for or against an entry. Returns are in % a hold of 21 trading days unless the row says otherwise. The harness names a three-year block by its calendar years: every entry's last block stops at {{REV1M.sp500:months/last}}, as every row does, whatever year its name ends in. In every definition C is the split-adjusted close.
 
-A reason why an entry may have failed is given only where a paper supports one. Where none does, the entry says so.
+A reason why an entry may have failed is given only where a paper supports one. Where none does, the entry says so. "Not shown" needs no reason of its own here: these tests would miss most real signals of the size the papers find (see "Risks to these conclusions").
 
 {{entry:REV1M}}
 
@@ -51,27 +51,29 @@ A reason why an entry may have failed is given only where a paper supports one. 
 
 {{entry:LOWVOL}}
 
-**Why it may have failed.** The idea is from Baker, Bradley and Wurgler (2011). Novy-Marx (2016) finds that most of the effect is in return for the risk taken, and little of it in plain return. Low less high volatility earns {{words:notes|0.35% a month (t 1.25)}} before the market's part is taken out and {{words:notes|0.80% (t 3.70)}} after. The harness ranks plain returns. Hou, Xue and Zhang (2020), on one month of days where this entry reads a year, find {{paper:Total volatility, last month (Tv)|1}}% a month for high less low (t {{paper:Total volatility, last month (Tv)|2}} in size), which is not significant.
+**Why it may have failed.** The idea is from Baker, Bradley and Wurgler (2011). Novy-Marx (2016), on a year of days as here, finds the effect explained once size, valuation and profitability are all accounted for. Low less high volatility earns {{words:reopened|0.35% a month (t 1.25)}} before the market's part is taken out, which is not significant, and {{words:reopened|0.80% (t 3.70)}} after. The harness ranks plain returns. Hou, Xue and Zhang (2020), on one month of days where this entry reads a year, find {{paper:Total volatility, last month (Tv)|1}}% a month for high less low (t {{paper:Total volatility, last month (Tv)|2}} in size), which is not significant.
 
 {{entry:SEASON}}
+
+**Figures with no verdict that the tables leave out.** The headline's t in the S&P 400 is {{unjudged.SEASON.sp400:by_horizon/21/ic/t|+.2f}} (bars {{unjudged.SEASON.sp400:by_horizon/21/ic/both_bars/students_bar|.2f}} and {{unjudged.SEASON.sp400:by_horizon/21/ic/both_bars/noise_bar|.2f}}); discovery's is {{unjudged.SEASON.sp500:by_horizon/21/by_split/discovery/t|+.2f}} in the S&P 500 and {{unjudged.SEASON.sp400:by_horizon/21/by_split/discovery/t|+.2f}} in the S&P 400; validation's is {{unjudged.SEASON.sp500:by_horizon/21/by_split/validation/t|+.2f}} and {{unjudged.SEASON.sp400:by_horizon/21/by_split/validation/t|+.2f}}; the incremental IC's in the S&P 400 is {{unjudged.SEASON.sp400:by_horizon/21/incremental/ic/t|+.2f}}, the largest in size of {{count:rows of a month}} headline, split and incremental rows in the {{count:reports}} reports. Nothing is concluded from them.
 
 **Why it may have failed.** No paper read supports a reason. The idea is from Heston and Sadka (2008), and Hou, Xue and Zhang (2020) find that it holds with large companies carrying the weight ({{paper:Same month last year (Ra1)|1}}% a month, t {{paper:Same month last year (Ra1)|2}}).
 
 {{entry:HIGH52}}
 
-**Why it may have failed.** The idea is from George and Hwang (2004), who weight every stock equally. Hou, Xue and Zhang (2020) find {{paper:52-week high|1}}% a month (t {{paper:52-week high|2}}) with large companies carrying the weight. Barroso and Wang (2021), a working paper, find price momentum the stronger of the two except among small companies, and that it takes in the 52-week high's effect over the whole of their sample.
+**Why it may have failed.** The idea is from George and Hwang (2004), who weight every stock equally and hold for six months. This entry is judged on a hold of one month, which is not their design. Hou, Xue and Zhang (2020), with large companies carrying the weight, find {{words:reopened|0.13% a month (t 0.38)}} on a hold of one month, which is not significant, and {{words:reopened|0.56% a month (t 2.01)}} on one of six, which is. Barroso and Wang (2021), a working paper, find price momentum the stronger of the two except among small companies. Over the whole of their sample it takes in the 52-week high's effect, but not completely after calm months.
 
 {{entry:REVIND}}
 
 In the S&P 400 the headline is {{REVIND.sp400:the_sp400s_clause/mean|+.5f}}, which four decimals print as zero. Its "yes" is, in effect, zero: it is not support from a second index.
 
-**Why it may have failed.** No paper read supports a reason. Hameed and Mian (2015) and Da, Liu and Schaumburg (2014) both find reversal inside industries among large, liquid stocks. Neither tests this exact definition: the two-digit industry groups are this entry's own choice.
+**Why it may have failed.** No paper read supports a reason. Hameed and Mian (2015), read in abstract, find reversal inside industries among large and liquid stocks too. Da, Liu and Schaumburg (2014), read as the 2011 staff report, find it across stocks they call relatively large and liquid: {{words:reopened|1.20% a month (t 5.87)}} between the extreme tenths. In {{words:reopened|the largest 30% of that sample}} it is smaller, {{words:reopened|0.46% a month (t 3.40)}}. What they stress there is the part left once news about cash flows is taken out, {{words:reopened|0.67% a month (t 4.83)}}, which this entry does not separate. Neither tests this exact definition: the two-digit industry groups are this entry's own choice.
 
 {{entry:INDMOM}}
 
 A whole industry has one value, so the top fifth's edge often falls inside an industry and is then cut by ticker (see "Data"). The rank IC is not affected.
 
-**Why it may have failed.** No paper read supports a reason. The idea is from Moskowitz and Grinblatt (1999), and Hou, Xue and Zhang (2020) find that it holds with large companies carrying the weight ({{paper:Industry momentum, 6 months|1}}% a month, t {{paper:Industry momentum, 6 months|2}}).
+**Why it may have failed.** No paper read supports a reason. The idea is from Moskowitz and Grinblatt (1999), and Hou, Xue and Zhang (2020) find it significant ({{paper:Industry momentum, 6 months|1}}% a month, t {{paper:Industry momentum, 6 months|2}}) in a design that is not this one. Their companies are weighted by size inside an industry only; a portfolio is then the simple average of its industries, and financial firms are left out. This entry weighs an industry's members equally and leaves no industry out for its kind.
 
 {{entry:GOLDEN}}
 
@@ -85,7 +87,7 @@ A whole industry has one value, so the top fifth's edge often falls inside an in
 
 {{entry:MACD}}
 
-**Why it may have failed.** The 2018 draft of Avramov, Kaplanski and Subrahmanyam (2021) has MACD as one of many controls for next month's return across US stocks, and it is not significant there: {{words:notes|t 1.63; in 2001 to 2015, -0.39}}. That fits a signal with little in it at this hold.
+**Why it may have failed.** No paper read tests this rule, so no reason is given.
 
 {{entry:BOLL}}
 
@@ -96,6 +98,8 @@ A whole industry has one value, so the top fifth's edge often falls inside an in
 **Why it may have failed.** The idea is from Ang, Hodrick, Xing and Zhang (2006). Bali and Cakici (2008) find no robust relation between this kind of volatility and returns: it comes and goes with the weights, the breakpoints and the sample. Hou, Xue and Zhang (2020), taking out the market alone as here, find {{paper:Volatility from CAPM residuals, last month (Ivc)|1}}% a month for high less low (t {{paper:Volatility from CAPM residuals, last month (Ivc)|2}} in size), which is not significant.
 
 {{entry:STEADY}}
+
+Some of this entry's figures partly follow rounding. The verdict cannot change for it. Which figures, and by how much, is under "Known limits".
 
 **Why it may have failed.** The idea is drawn from Da, Gurun and Warachka (2014). They find that momentum is stronger where the past return came in many small steps: the steps are tested together with the past return, not by themselves. This entry uses the share of up and down days alone, which their paper does not claim to work.
 
@@ -126,40 +130,47 @@ The share is of every member month, the months lost to history included. The pri
 - **Industry codes** (WS00-L1): {{REVIND.sp500:the_labs_tables/0/limit}}. It touches WS06-REVIND and WS06-INDMOM. In the months each can be measured, WS06-REVIND has a value for {{shapes.sp500:history/REVIND/of_members_in_those_months|share}} of the S&P 500's members and {{shapes.sp400:history/REVIND/of_members_in_those_months|share}} of the S&P 400's, and WS06-INDMOM for {{shapes.sp500:history/INDMOM/of_members_in_those_months|share}} and {{shapes.sp400:history/INDMOM/of_members_in_those_months|share}}.
 - **The market's series.** {{LOWIVOL.sp500:the_labs_tables/0/limit}}. It touches WS06-LOWIVOL and WS06-RESMOM.
 - **No dividends in the signals.** A signal is read from split-adjusted closes. The papers' past returns have dividends in them. The returns predicted here have them too.
-- **Equal values are cut by ticker.** WS06-INDMOM gives a whole industry one value and WS06-STEADY gives many names the same one, so their fifths, top fifth and turnover partly follow the alphabet. The rank IC does not. The table above counts the months; WS06-REV1M's reports were made before that count was added.
+- **Equal values are cut by ticker in WS06-INDMOM.** It gives a whole industry one value, so its fifths, top fifth and turnover partly follow the alphabet. Its rank IC does not: equal values share their average rank. The table above counts the months.
+- **The order of WS06-STEADY partly follows rounding.** By its definition many names share a value. The code takes the share of down days from the share of up days, and a computer can give two such names numbers that differ in about the seventeenth digit. The harness then ranks them apart. The feature is left as it ran. The review measured the effect on closes, with no return read (`research/reviews/ws_06/results/`, `steady_ties_*.json` and `tie_to_reports_*.json`):
+  - The rank differs from the definition's for {{review.steady_ties_sp500:share_of_name_months_whose_rank_differs|share}} of the S&P 500's name-months and {{review.steady_ties_sp400:share_of_name_months_whose_rank_differs|share}} of the S&P 400's.
+  - The most the mean rank IC could differ, whatever the returns were, is {{review.steady_ties_sp500:most_the_mean_rank_ic_could_differ|.3f}} in the S&P 500 and {{review.steady_ties_sp400:most_the_mean_rank_ic_could_differ|.3f}} in the S&P 400. That is a ceiling, not an estimate. It is for the hold of 21 trading days: none was worked out for the longer ones.
+  - The verdict cannot change. The headline is {{STEADY.sp500:by_horizon/21/ic/mean|+.4f}} and would have to be {{review.power_check:each/WS06-STEADY/ws06s_words/mean_ic_at_which_t_is_its_own_tiers_bar|.3f}} to reach its bars. Nor can the S&P 400's "clears both bars at 5%: no": {{STEADY.sp400:by_horizon/21/ic/mean|+.4f}} there, where {{count:what STEADY needs in the S&P 400}} is needed.
+  - The signs could. In size, every row judged by its sign is smaller than the ceiling, but validation in the S&P 400. So the yes or no of each of the others can't be vouched for.
+  - The fifths, the top fifth, the turnover, the cost drag and the known factors' rows are worked out on that order too. The top fifth's turnover differs from the definition's in {{review.tie_to_reports_sp500:each/WS06-STEADY/turnover_months_apart}} of {{review.tie_to_reports_sp500:each/WS06-STEADY/turnover_months/mine}} months in the S&P 500 and {{review.tie_to_reports_sp400:each/WS06-STEADY/turnover_months_apart}} of {{review.tie_to_reports_sp400:each/WS06-STEADY/turnover_months/mine}} in the S&P 400.
+- **Two counts of equal values are the review's** (`tie_to_reports_*.json`). WS06-STEADY's by the definition is on the names with a value; the count as run is on those that also have a return, and without that condition it is {{STEADY.sp500:turnover/ties/top_edge}} and {{STEADY.sp400:turnover/ties/top_edge}}. WS06-REV1M's reports were made before the harness had the count.
 - **Known factors**: {{REV1M.sp500:factor_exposure/source/known_limit}}.
 - By-sector rows are in the harness's reports and are not repeated here.
 - This workstream recorded no data fault of its own.
 
 ### What more data would settle
 
-- More months. They come only with time, and they are what a small effect needs.
+- More months. They come only with time, and they are what an effect of the size the papers find needs.
 - Industry codes with their dates, for the two industry signals. No free source was found.
 - The day each value of the French factors became public, to take out three factors where WS06-RESMOM takes out one.
 
 ### Papers cited
 
-Each was looked up in public indexes on 23 Dec 2026 by its DOI or its title. "Opened" means that the passage used here was read again that day. The figures quoted from papers are copied from `research/literature/ws-06-additions.md`.
+Each was looked up in public indexes on 23 Dec 2026 by its DOI or its title. "Opened" means that the passage used here was read again that day. The figures quoted from papers are copied from `research/literature/ws-06-additions.md` and from `research/workstreams/ws_06/literature/ws-06-papers-reopened.md`, which holds what the papers opened after the review say. What is said of Barroso and Wang (2021) is in the second and in `research/literature/ws-06-price.md`.
 
 | Paper | Record | Read for this report |
 |---|---|---|
 | Ang, Hodrick, Xing and Zhang (2006), The Cross-Section of Volatility and Expected Returns, *Journal of Finance* | 10.1111/j.1540-6261.2006.00836.x, verified | Cited as the source of an idea |
 | Avramov, Kaplanski and Subrahmanyam (2021), Moving average distance as a predictor of equity returns, *Review of Financial Economics* | 10.1002/rfe.1118, verified | The 2018 draft, under an earlier title: opened. The published version was not |
-| Baker, Bradley and Wurgler (2011), Benchmarks as Limits to Arbitrage: Understanding the Low-Volatility Anomaly, *Financial Analysts Journal* | 10.2469/faj.v67.n1.4, verified | Cited as the source of an idea |
+| Baker, Bradley and Wurgler (2011), Benchmarks as Limits to Arbitrage: Understanding the Low-Volatility Anomaly, *Financial Analysts Journal* | 10.2469/faj.v67.n1.4, verified | The author's PDF: its window for volatility, opened |
 | Bali and Cakici (2008), Idiosyncratic Volatility and the Cross Section of Expected Returns, *Journal of Financial and Quantitative Analysis* | 10.1017/s002210900000274x, verified | The abstract: opened |
 | Barroso and Wang (2021), What explains price momentum and 52-week high momentum when they really work? | A working paper with no DOI, in none of the indexes asked; its own [PDF](https://acfr.aut.ac.nz/__data/assets/pdf_file/0005/576995/Haoxu-Wang-paper_NZFM.pdf) agrees | Opened. Not peer-reviewed |
 | Blitz, Huij and Martens (2011), Residual Momentum, *Journal of Empirical Finance* | 10.1016/j.jempfin.2011.01.003, verified | Cited as the source of an idea |
 | Chen and Zimmermann (2022), Open Source Cross-Sectional Asset Pricing, *Critical Finance Review* | 10.1561/104.00000112, verified | Cited for what tier A means |
 | Da, Gurun and Warachka (2014), Frog in the Pan: Continuous Information and Momentum, *Review of Financial Studies* | 10.1093/rfs/hhu003, verified | The abstract: opened |
-| Da, Liu and Schaumburg (2014), A Closer Look at the Short-Term Return Reversal, *Management Science* | 10.1287/mnsc.2013.1766, verified | The New York Fed's staff report, under an earlier title: opened |
-| George and Hwang (2004), The 52-Week High and Momentum Investing, *Journal of Finance* | 10.1111/j.1540-6261.2004.00695.x, verified | Cited as the source of an idea; its equal weights are as Barroso and Wang (2021) describe them |
+| Da, Liu and Schaumburg (2014), A Closer Look at the Short-Term Return Reversal, *Management Science* | 10.1287/mnsc.2013.1766, verified | The New York Fed's 2011 staff report, under an earlier title: opened. The published version was not |
+| George and Hwang (2004), The 52-Week High and Momentum Investing, *Journal of Finance* | 10.1111/j.1540-6261.2004.00695.x, verified | The author's PDF: its weights and its hold, opened |
 | Hameed and Mian (2015), Industries and Stock Return Reversals, *Journal of Financial and Quantitative Analysis* | 10.1017/s0022109014000404, verified | The abstract: opened |
 | Han, Zhou and Zhu (2016), A trend factor: Any economic gains from using information over investment horizons?, *Journal of Financial Economics* | 10.1016/j.jfineco.2016.01.029, verified | Cited for an idea not tested |
 | Heston and Sadka (2008), Seasonality in the Cross-Section of Stock Returns, *Journal of Financial Economics* | 10.1016/j.jfineco.2007.02.003, verified | Cited as the source of an idea |
-| Hou, Xue and Zhang (2020), Replicating Anomalies, *Review of Financial Studies* | 10.1093/rfs/hhy131, verified; one index gives the year it went online, two years before it was printed | The authors' own PDF: the rows on reversal, volatility and the 52-week high opened again |
+| Hou, Xue and Zhang (2020), Replicating Anomalies, *Review of Financial Studies* | 10.1093/rfs/hhy131, verified; one index gives the year it went online, two years before it was printed | The authors' own PDF of October 2018: the rows on reversal, volatility, the 52-week high and industry momentum, and how the last two are built, opened again |
 | Jegadeesh (1990), Evidence of Predictable Behavior of Security Returns, *Journal of Finance* | 10.1111/j.1540-6261.1990.tb05110.x, verified | Cited as the source of an idea |
 | Moskowitz and Grinblatt (1999), Do Industries Explain Momentum?, *Journal of Finance* | 10.1111/0022-1082.00146, verified | Cited as the source of an idea |
-| Novy-Marx (2016), Understanding Defensive Equity | A working paper, NBER w20591, verified; the version read is dated March 2016 | Its table of volatility portfolios: opened |
+| Novy-Marx (2016), Understanding Defensive Equity | A working paper, NBER w20591, verified; the version read is dated March 2016 | Its table of volatility portfolios and its conclusion: opened |
 
 ## Ideas not tested and why
 
@@ -182,18 +193,24 @@ The full list, with the smaller variants, is in `research/workstreams/ws_06/CAND
 
 ## Risks to these conclusions
 
-- **Low power.** This is the main one. The estimate made before any run was that {{words:candidates|a t of 2 then needs a mean IC of about 0.024 for a signal as calm as the score, and 0.043 for one as jumpy as momentum}}. The bars are higher than that t for every tier B entry, and the papers' effects in large companies are mostly smaller. A real but small effect would read "not shown".
+- **Low power.** This is the main one. The review worked these figures out from each entry's own recorded months and bars, taking each month as independent of the next (`research/reviews/ws_06/results/power_check.json`). From the lowest of the {{count:entries}} entries to the highest:
+  - A t of 2 needs a mean rank IC of {{power:mean_ic_at_which_t_is_2|all|lowest|.3f}} ({{power:mean_ic_at_which_t_is_2|all|lowest|entry}}) to {{power:mean_ic_at_which_t_is_2|all|highest|.3f}} ({{power:mean_ic_at_which_t_is_2|all|highest|entry}}). An entry's own bars need {{power:mean_ic_at_which_t_is_its_own_tiers_bar|all|lowest|.3f}} ({{power:mean_ic_at_which_t_is_its_own_tiers_bar|all|lowest|entry}}) to {{power:mean_ic_at_which_t_is_its_own_tiers_bar|all|highest|.3f}} ({{power:mean_ic_at_which_t_is_its_own_tiers_bar|all|highest|entry}}).
+  - An 80% chance of clearing those bars needs a true rank IC of {{power:true_ic_for_an_80%_chance_at_its_own_tier|all|lowest|.3f}} ({{power:true_ic_for_an_80%_chance_at_its_own_tier|all|lowest|entry}}) to {{power:true_ic_for_an_80%_chance_at_its_own_tier|all|highest|.3f}} ({{power:true_ic_for_an_80%_chance_at_its_own_tier|all|highest|entry}}).
+  - With a true rank IC of 0.03 the chance is {{power:chance_at_its_own_tier_if_the_true_ic_is_0.03|A|lowest|share}} to {{power:chance_at_its_own_tier_if_the_true_ic_is_0.03|A|highest|share}} for the five of tier A and {{power:chance_at_its_own_tier_if_the_true_ic_is_0.03|B|lowest|share}} to {{power:chance_at_its_own_tier_if_the_true_ic_is_0.03|B|highest|share}} for the eight of tier B.
+  - With a true rank IC of 0.05 it is {{power:chance_at_its_own_tier_if_the_true_ic_is_0.05|A|lowest|share}} to {{power:chance_at_its_own_tier_if_the_true_ic_is_0.05|A|highest|share}} for the five of tier A and {{power:chance_at_its_own_tier_if_the_true_ic_is_0.05|B|lowest|share}} to {{power:chance_at_its_own_tier_if_the_true_ic_is_0.05|B|highest|share}} for the eight of tier B.
+  - The sizes expected in the registry, written before each entry's run, are {{count:smallest rough size}} to {{count:largest rough size}}. So a real effect of that size, and even one twice as large, would mostly read "not shown".
 - **One stretch of time.** Every entry is measured on the same {{REV1M.sp500:months/n}} months at most. They hold few market regimes, so the results share whatever was unusual about them.
 - **The entries are not {{count:entries}} separate answers.** Several read nearly the same thing. In the S&P 500 the median rank correlation is {{shapes.sp500:alike/REV1M/RSI|+.2f}} between WS06-REV1M and WS06-RSI, {{shapes.sp500:alike/REV1M/REVIND|+.2f}} between WS06-REV1M and WS06-REVIND, and {{shapes.sp500:alike/RSI/BOLL|+.2f}} between WS06-RSI and WS06-BOLL.
-- **The definitions are not always the papers'.** Weights are equal by rank inside an index, dividends are not in the signals, and WS06-REVIND, WS06-LOWVOL, WS06-STEADY and WS06-RESMOM differ from their papers in ways given above. A failure here is a failure of these definitions.
+- **The definitions are not always the papers'.** Weights are equal by rank inside an index, and dividends are not in the signals. WS06-REVIND, WS06-STEADY and WS06-RESMOM differ from their papers in ways given above. WS06-LOWVOL reads a year of days, as Novy-Marx (2016) does; Baker, Bradley and Wurgler (2011), its source, read {{words:reopened|up to 60 months of returns}}, and Hou, Xue and Zhang (2020) one month of days. WS06-INDMOM weighs an industry's members equally, where the papers weigh them by size. WS06-HIGH52 is held for one month, where its paper holds for six. A failure here is a failure of these definitions.
+- **A day passes between the signal and the hold.** A signal is read at the close of a month's last market day, and the hold is entered at the close of the next market day (Section 6.1). Hou, Xue and Zhang (2020) hold from the month's start. For the fast signals, WS06-REV1M, WS06-REVIND, WS06-RSI, WS06-BOLL and WS06-MACD, that day may carry part of a published effect. How much was not measured.
 - **Members before the dated lists.** Until January {{words:price|2021}} there are no dated company lists to check a price series against, so identity rests on the index change log.
-- **Places for a red team.** The {{count:longer rows that clear}} longer-hold rows above; the cut by ticker in WS06-INDMOM and WS06-STEADY; today's industry codes in WS06-REVIND and WS06-INDMOM; and the tier of WS06-LOWVOL, which reads a year of days where the clear predictor in Chen and Zimmermann (2022) reads a month. Its headline would not clear at either tier.
+- **What a red team found.** Its review is `research/reviews/ws_06_review.md`. It wrote the features again from the registry's words and found nothing that changes a verdict. What it asked to be put right in this report is put right above. One of its places stays open: today's industry codes in WS06-REVIND and WS06-INDMOM, since no free source has their dates. The tier of WS06-LOWVOL, which reads a year of days where the clear predictor in Chen and Zimmermann (2022) reads a month, is settled as A (`research/RULES.md`). Its headline would not clear at either tier.
 
 ## Recommendation for production
 
 | Part | Change supported by this evidence | Expected effect | Uncertainty |
 |---|---|---|---|
-| Screener | None: no price signal to add, no weight to change | None | Small effects cannot be ruled out |
+| Screener | None: no price signal to add, no weight to change | None | Effects of the size the papers find cannot be ruled out |
 | Bots | None | None | As above |
 | Golden-cross bot | None: its own rule was not tested | Not known from this work | The whole question is open |
 

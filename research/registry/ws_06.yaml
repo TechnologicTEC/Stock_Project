@@ -34,6 +34,11 @@ questions:
       momentum skips the month this reads, and the two rank the S&P 500's names
       with a median correlation of -0.03
       (research/workstreams/ws_06/results/candidate_shapes_sp500.json).
+    # CORRECTION, 23 Dec 2026 (the review's issue 5). The text above stays as
+    # registered. 2.49% a month is not for ranking on last month's return: it is
+    # Jegadeesh's strategy ranked on regression forecasts, in abnormal returns.
+    # Ranking on last month's return alone gives 1.99% (t 12.55), as Hou, Xue and
+    # Zhang (2020) quote it. Jegadeesh's paper was not opened.
     predicted_sign: 1
     rough_size: 0.01
     horizon: 21 trading days
@@ -69,6 +74,11 @@ questions:
   # and ratings in Chen and Zimmermann's list are from its table SignalDoc.csv,
   # release v2.1.0. HXZ is Hou, Xue and Zhang (2020), value-weighted, NYSE
   # breakpoints, a month's hold.
+  # CORRECTION, 23 Dec 2026 (the review's issue 8). The text above stays as
+  # registered. CANDIDATES.md gives each definition in one line. The details (n - 1
+  # or n, 253 closes, how the RSI and the MACD are started, 231 steps, the
+  # regressions' constant, SPY's total-return closes) were fixed by the script's
+  # code at c2ce773, and first put into words in this file. No value moved.
   - id: WS06-LOWVOL
     name: Low total volatility over a year
     hypothesis: >
@@ -92,6 +102,13 @@ questions:
       adjusting for risk (t 1.25) and 0.80% after (t 3.70), and profitability
       and value explain it, which are both controls here. The published effect
       is mostly about risk, and the harness ranks plain returns: a known limit.
+    # CORRECTION, 23 Dec 2026 (the review's issues 5 and 9). The text above stays
+    # as registered.
+    # - Novy-Marx (2016) needs size as well as profitability and value to explain
+    #   the effect. The four controls here hold no size.
+    # - The year of days is Novy-Marx's (2016) window, and it is what keeps tier A
+    #   (research/RULES.md, "How a tier is read off the list"). Baker, Bradley and
+    #   Wurgler (2011), named in the reference, read up to 60 months of returns.
     predicted_sign: 1
     rough_size: 0.01
     horizon: 21 trading days
@@ -253,6 +270,10 @@ questions:
       S&P 400 -0.0236 (t -1.05) and +0.0141 (t 0.61) (registry ws-00.yaml).
       Novy-Marx and Velikov (2016) find monthly industry momentum loses 0.29% a
       month after costs.
+    # CORRECTION, 23 Dec 2026 (the review's issue 5). The text above stays as
+    # registered. Novy-Marx and Velikov's 0.29% is for ranking industries on the
+    # past month's return, at 90% turnover. This entry ranks on six months and
+    # replaces about 36% of its top fifth a month, so the figure is not about it.
     predicted_sign: 1
     rough_size: 0.015
     horizon: 21 trading days
@@ -358,6 +379,10 @@ questions:
       for next month's return (t 1.63 over 1977 to 2015, -0.39 in 2001 to 2015).
       It follows the last few weeks where WS06-RSI and WS06-BOLL bet against
       them (-0.51 and -0.72), so the three cannot all be right.
+    # CORRECTION, 23 Dec 2026 (the review's issue 3). The text above stays as
+    # registered. The draft's MACD is another quantity: the nine-day average of the
+    # line, which is the signal line, not divided by price (its Appendix A). Its t
+    # of 1.63 says nothing of this rule. No paper read tests this rule.
     predicted_sign: 1
     rough_size: 0.005
     horizon: 21 trading days
@@ -465,6 +490,13 @@ questions:
       is not shown here: S&P 500 -0.0230 (t -0.91) in 2016 to 2021 and +0.0262
       (t 0.94) in 2021 to 2026; S&P 400 -0.0236 (t -1.05) and +0.0141 (t 0.61)
       (registry ws-00.yaml).
+    # CORRECTION, 23 Dec 2026 (the review's issues 2 and 5). The text above and
+    # below stays as registered.
+    # - 4.92% is not momentum's return. It is the gap in momentum's profit between
+    #   stocks that moved in small steps and stocks that moved in large ones.
+    # - Names that share a value by the definition do not always share the number
+    #   the code gives them, so their order partly follows rounding, not ticker
+    #   alone: research/findings/ws_06.md, "Known limits".
     predicted_sign: 1
     rough_size: 0.01
     horizon: 21 trading days

@@ -29,6 +29,15 @@ def _result(entry: str, index: str) -> dict:
     return json.loads((RESULTS / f"WS06-{entry}_{index}.json").read_text(encoding="utf-8"))
 
 
+def _review(name: str) -> dict:
+    """A result file of the red team's review: read, never written."""
+    return json.loads((findings.ROOT / "research" / "reviews" / "ws_06" / "results" / f"{name}.json").read_text(encoding="utf-8"))
+
+
+def _between(start: str, end: str) -> str:
+    return _on_one_line(_text().split(start, 1)[1].split(end, 1)[0])
+
+
 def _cells(line: str) -> list[str]:
     return [cell.strip() for cell in line.strip().strip("|").split("|")]
 
@@ -130,8 +139,14 @@ def test_the_rules_and_the_coverage_of_each_entry(entry):
     rules = _rows(_text().split("### Section 6.4's rules", 1)[1].split("\n### ", 1)[0])[f"WS06-{entry}"]
     cover = _rows(_text().split("### Coverage", 1)[1].split("\n### ", 1)[0])[f"WS06-{entry}"]
     # the count that goes with the fifths' own rows; the one beside the turnover also counts names with no return
-    ties = [f"{r['by_horizon']['21']['ties']['top_edge']} of {r['by_horizon']['21']['ties']['n_dates']}" if "ties" in r["by_horizon"]["21"] else "not in the report"
-            for r in (first, second)]
+    ties = [f"{r['by_horizon']['21']['ties']['top_edge']} of {r['by_horizon']['21']['ties']['n_dates']}" for r in (first, second) if "ties" in r["by_horizon"]["21"]]
+    counted = [_review(f"tie_to_reports_{index}")["each"][f"WS06-{entry}"]["ties"]["mine"] for index in ("sp500", "sp400")]
+    if entry == "REV1M":
+        assert ties == [] and [one["top_edge"] for one in counted] == [0, 0]
+        ties = ["0 of 99 (the review's count)"] * 2
+    if entry == "STEADY":
+        assert [one["top_edge"] for one in counted] == [80, 77] and ties == ["74 of 88", "67 of 88"]
+        ties = ["80 of 88 by the definition; 74 of 88 as run", "77 of 88 by the definition; 67 of 88 as run"]
 
     assert rules[0] == "not shown" and rules[5] == f"{first['fdr_input']['p']:.4f}"
     assert rules[1:4] == [_yes(row["mean"] > 0) for row in (one["by_split"]["discovery"], one["by_split"]["validation"], one["incremental"]["ic"])]
@@ -169,7 +184,129 @@ def test_every_longer_hold_that_clears_both_bars_is_told_and_no_other():
     assert told == found and len(found) == 4
 
 
+# --- what the red team's review asked for (research/reviews/ws_06_review.md) ---------------------------------
+
+def _least_and_most(field: str, tier: str | None = None) -> tuple[tuple[float, str], tuple[float, str]]:
+    each = [(one["ws06s_words"][field], name) for name, one in _review("power_check")["each"].items() if tier in (None, one["tier"])]
+    assert len(each) == {None: 13, "A": 5, "B": 8}[tier]
+    return min(each), max(each)
+
+
+def test_the_risks_give_the_entries_own_power_and_not_the_estimate_made_before():
+    risks = _between("**Low power.**", "**One stretch of time.**")
+    for field in ("mean_ic_at_which_t_is_2", "mean_ic_at_which_t_is_its_own_tiers_bar", "true_ic_for_an_80%_chance_at_its_own_tier"):
+        (low, least), (high, most) = _least_and_most(field)
+        assert f"{low:.3f} ({least}) to {high:.3f} ({most})" in risks, field
+    for true_ic in ("0.03", "0.05"):
+        for tier in "AB":
+            (low, _), (high, _) = _least_and_most(f"chance_at_its_own_tier_if_the_true_ic_is_{true_ic}", tier)
+            assert f"{100 * low:.0f}% to {100 * high:.0f}% for the {'five' if tier == 'A' else 'eight'} of tier {tier}" in risks, (true_ic, tier)
+    assert "power_check.json" in risks
+    assert "as calm as the score" not in _on_one_line(_text())
+
+
+def test_the_bottom_line_says_that_a_real_signal_would_mostly_read_not_shown():
+    bottom = _between("## Bottom line", "## Hypotheses tested")
+    (low, _), (high, _) = _least_and_most("chance_at_its_own_tier_if_the_true_ic_is_0.03")
+    assert high < 0.5 and f"{100 * low:.0f}% to {100 * high:.0f}% of the time" in bottom
+    assert 'a signal of the size the papers find would mostly read "not shown" here' in bottom
+    assert "a small effect would not be seen" not in bottom
+
+
+def test_the_rounding_of_steady_is_a_known_limit_with_its_ceiling():
+    limit = _between("**The order of WS06-STEADY partly follows rounding.**", "**Known factors**")
+    ones = {index: (_result("STEADY", index), _review(f"steady_ties_{index}"), _review(f"tie_to_reports_{index}")["each"]["WS06-STEADY"]) for index in ("sp500", "sp400")}
+    for report, measured, tied in ones.values():
+        assert f"{measured['most_the_mean_rank_ic_could_differ']:.3f}" in limit
+        assert f"{100 * measured['share_of_name_months_whose_rank_differs']:.0f}%" in limit
+        assert f"{tied['turnover_months_apart']} of {tied['turnover_months']['mine']}" in limit
+        assert f"{report['by_horizon']['21']['ic']['mean']:+.4f}" in limit
+    report, measured, _ = ones["sp500"]
+    needs = _review("power_check")["each"]["WS06-STEADY"]["ws06s_words"]["mean_ic_at_which_t_is_its_own_tiers_bar"]
+    assert f"{needs:.3f}" in limit and report["by_horizon"]["21"]["ic"]["mean"] + measured["most_the_mean_rank_ic_could_differ"] < needs
+    second, theirs, _ = ones["sp400"]
+    ic = second["by_horizon"]["21"]["ic"]
+    five = max(ic["both_bars"]["students_bar"], ic["both_bars"]["noise_bar"]) * ic["sd"] / ic["n_dates"] ** 0.5
+    assert f"{five:.3f}" in limit and ic["mean"] + theirs["most_the_mean_rank_ic_could_differ"] < five
+
+
+def test_the_rows_of_steady_that_the_ceiling_covers_are_the_ones_named():
+    """Every row judged by its sign but one: validation in the S&P 400."""
+    outside = []
+    for index in ("sp500", "sp400"):
+        one, ceiling = _result("STEADY", index)["by_horizon"]["21"], _review(f"steady_ties_{index}")["most_the_mean_rank_ic_could_differ"]
+        rows = {"discovery": one["by_split"]["discovery"], "validation": one["by_split"]["validation"], "incremental": one["incremental"]["ic"], "headline": one["ic"]}
+        outside += [(index, name) for name, row in rows.items() if abs(row["mean"]) >= ceiling]
+    assert outside == [("sp400", "validation")]
+    assert "every row judged by its sign is smaller than the ceiling, but validation in the S&P 400" in _on_one_line(_text())
+
+
+def test_the_alphabet_is_said_of_indmom_alone():
+    limits = _between("### Known limits", "### What more data would settle")
+    assert "**Equal values are cut by ticker in WS06-INDMOM.**" in limits
+    assert "WS06-STEADY gives many names the same one" not in limits
+
+
+@pytest.mark.parametrize("entry", ["RSI", "MACD", "BOLL"])
+def test_no_reason_is_given_where_no_paper_read_tests_the_rule(entry):
+    reason = _on_one_line(_part(entry)).split("**Why it may have failed.**", 1)[1].strip()
+    assert reason.startswith("No paper read tests this rule") and "Avramov" not in reason and not re.search(r"\d\.\d", reason)
+
+
+@pytest.mark.parametrize("entry, said", [
+    ("HIGH52", ["0.13% a month (t 0.38)", "0.56% a month (t 2.01)", "hold for six months", "not completely after calm months"]),
+    ("REVIND", ["1.20% a month (t 5.87)", "0.46% a month (t 3.40)", "0.67% a month (t 4.83)", "news about cash flows is taken out"]),
+    ("INDMOM", ["0.68% a month, t 2.86", "the simple average", "financial firms are left out"]),
+    ("LOWVOL", ["0.35% a month (t 1.25)", "0.80% (t 3.70)", "size, valuation and profitability"]),
+])
+def test_the_four_sentences_say_what_their_papers_say(entry, said):
+    text = _on_one_line(_part(entry))
+    assert [words for words in said if words not in text] == []
+
+
+@pytest.mark.parametrize("gone", ["most of the effect is in return for the risk taken", "both find reversal inside industries among large, liquid stocks",
+                                  "find that it holds with large companies carrying the weight (0.68%", "That fits a signal with little in it"])
+def test_the_wider_sentences_are_gone(gone):
+    assert gone not in _on_one_line(_text())
+
+
+def test_the_missing_differences_from_the_papers_are_told():
+    risks = _between("**The definitions are not always the papers'.**", "**Members before the dated lists.**")
+    for words in ("up to 60 months of returns", "WS06-INDMOM weighs an industry's members equally", "WS06-HIGH52 is held for one month",
+                  "**A day passes between the signal and the hold.**", "WS06-REV1M, WS06-REVIND, WS06-RSI, WS06-BOLL and WS06-MACD", "was not measured"):
+        assert words in risks, words
+
+
+def test_seasons_left_out_figures_stand_in_one_line_marked_as_having_no_verdict():
+    line = next(line for line in _part("SEASON").splitlines() if line.startswith("**Figures with no verdict"))
+    first, second = (_result("SEASON", index)["by_horizon"]["21"] for index in ("sp500", "sp400"))
+    for value in (second["ic"]["t"], first["by_split"]["discovery"]["t"], second["by_split"]["discovery"]["t"], first["by_split"]["validation"]["t"],
+                  second["by_split"]["validation"]["t"], second["incremental"]["ic"]["t"]):
+        assert f"{value:+.2f}" in line
+    rows = [abs(row["t"]) for entry in ENTRIES for index in ("sp500", "sp400") for one in [_result(entry, index)["by_horizon"]["21"]]
+            for row in (one["ic"], one["by_split"]["discovery"], one["by_split"]["validation"], one["incremental"]["ic"])]
+    assert max(rows) == abs(second["incremental"]["ic"]["t"]) and f"the largest in size of {len(rows)}" in line
+    assert "Nothing is concluded from them" in line and "revers" not in line.lower()
+
+
+def test_the_corrections_stand_beside_the_registered_text():
+    """Dated comments: what is registered is read as it was, so no entry's words, tier, sign or seed can have moved."""
+    text = (findings.ROOT / "research" / "registry" / "ws_06.yaml").read_text(encoding="utf-8")
+    for entry in ("REV1M", "LOWVOL", "INDMOM", "MACD", "STEADY"):
+        block = text.split(f"  - id: WS06-{entry}\n", 1)[1].split("\n  - id: ", 1)[0]
+        assert re.search(r"^    # CORRECTION, 2[34] Dec 2026 \(the review's issue", block, re.MULTILINE), entry
+    head = text.split("  # THE OTHER 12 OF THE LIST", 1)[1].split("\n  - id: ", 1)[0]
+    assert re.search(r"# CORRECTION, 2[34] Dec 2026 \(the review's issue 8\)", head)
+
+
 # --- the words ---------------------------------------------------------------------------------------------
+
+def test_a_figure_with_no_verdict_may_stand_only_in_a_line_that_says_so():
+    place = "{{unjudged.SEASON.sp400:by_horizon/21/incremental/ic/t|+.2f}}"
+    assert findings.fill(place) == f"{_result('SEASON', 'sp400')['by_horizon']['21']['incremental']['ic']['t']:+.2f}"
+    assert findings.rests_on_no_verdict(f"These have no verdict: {place}.") == []
+    assert findings.rests_on_no_verdict(f"The line before says no verdict.\nThe t is {place}.\nSo does the one after: no verdict.") == ["unjudged.SEASON.sp400:by_horizon/21/incremental/ic/t"]
+
 
 def test_no_figure_in_the_words_is_typed_by_hand():
     assert findings.typed_by_hand(findings.WORDS.read_text(encoding="utf-8")) == []

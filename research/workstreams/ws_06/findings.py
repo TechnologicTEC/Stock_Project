@@ -8,7 +8,11 @@ THE WORDS hold no figure. Where one belongs they hold its place, {{...}}, which 
 
     {{REV1M.sp500:by_horizon/21/ic/mean|+.4f}}   results/WS06-REV1M_sp500.json, that path, printed so
     {{shapes.sp500:alike/RSI/REV1M|+.2f}}        results/candidate_shapes_sp500.json (no return is in it)
+    {{unjudged.SEASON.sp400:<path>|+.2f}}        as the first, for a row with no verdict: only in a line that says "no verdict"
     {{registry.REV1M:definition}}                the entry's field in research/registry/ws_06.yaml
+    {{review.steady_ties_sp500:<path>|.3f}}      a result file of the red team's review, research/reviews/ws_06/results/
+    {{power:<field>|<tier or all>|lowest|.3f}}   the lowest (or highest) of the entries' own figures in the review's
+                                                 power_check.json; printed as "entry", whose it is
     {{paper:<row>|<column>}}                     a cell of the first table of research/literature/ws-06-additions.md
     {{words:<file>|<text>}}                      a text copied from one of TEXTS: an error if the file does not hold it
     {{count:<name>}}                             counted here, over all the reports (COUNTS)
@@ -31,18 +35,22 @@ ROOT = Path(__file__).resolve().parents[3]
 REPORT = ROOT / "research" / "findings" / "ws_06.md"
 WORDS = Path(__file__).with_name("findings_words.md")
 RUNS = "research/workstreams/ws_06/results"                                  # read from, never written to
+REVIEW = "research/reviews/ws_06/results"                                    # the red team's: read from, never written to
 TEXTS = {"notes": "research/literature/ws-06-additions.md", "price": "research/literature/ws-06-price.md",
+         "reopened": "research/workstreams/ws_06/literature/ws-06-papers-reopened.md",
          "candidates": "research/workstreams/ws_06/CANDIDATES.md", "program": "research/PROGRAM.md"}
 INDEXES = {"sp500": "S&P 500", "sp400": "S&P 400"}
 LONGER = ("63", "126")                                                       # the longer holds that get a verdict, on the fixed offset
 FACTORS = ("Mkt-RF", "SMB", "HML", "RMW", "CMA", "Mom")
 PLACE = re.compile(r"\{\{(.+?)\}\}", re.DOTALL)
 
-# The figures that are names, dates or the protocol's own settings, not results: all that the words may hold typed.
+# The figures that are names, dates, the protocol's own settings or what a question supposes ("if the true rank IC were
+# 0.03"), not results: all that the words may hold typed.
 NOT_A_FIGURE = re.compile("|".join((
     r"https?://\S+", r"\b10\.\d{4,}/[^\s|)]+",                               # an address, a DOI
     r"S&P (500|400)", r"WS-?\d\d(-[A-Z0-9]+)?", r"\b(REV1M|HIGH52)\b", r"\bw20591\b", r"`[^`\s]+`",
-    r"\bSections? \d(\.\d)?", r"\b\d{1,2} Dec 2026\b", r"\((19|20)\d\d\)", r"\bMarch 2016\b", r"\b2018 draft\b",
+    r"\bSections? \d(\.\d)?", r"\b\d{1,2} Dec 2026\b", r"\((19|20)\d\d\)", r"\bMarch 2016\b", r"\b2018 draft\b", r"\bOctober 2018\b", r"\b2011 staff report\b",
+    r"\btrue rank IC (were|of) 0\.0[35]\b", r"\b80% chance\b", r"\b[Aa] t of 2\b(?!\.\d)",
     r"\b21 trading days\b", r"\b63 (and|or) 126 trading days\b", r"\bat (5|0\.5)%", r"\b(50|200|14|20)-day\b", r"\b52-[Ww]eek\b", r"\b12-1 month\b",
     r"^#{1,6} ")), re.MULTILINE)
 
@@ -61,6 +69,11 @@ MAY_BE_CITED = re.compile("|".join((
 @lru_cache(maxsize=None)
 def _json(name: str) -> dict:
     return json.loads((ROOT / RUNS / f"{name}.json").read_text(encoding="utf-8"))
+
+
+@lru_cache(maxsize=None)
+def _review(name: str) -> dict:
+    return json.loads((ROOT / REVIEW / f"{name}.json").read_text(encoding="utf-8"))
 
 
 @lru_cache(maxsize=None)
@@ -120,6 +133,14 @@ def _copied(asked: str) -> str:
     return _one_line(text)
 
 
+def _power(asked: str) -> str:
+    """The lowest or the highest of the entries' own figures in the review's power check, over a tier or all of them."""
+    field, tier, which, how = asked.split("|")
+    each = [(at(one, f"ws06s_words/{field}"), name) for name, one in _review("power_check")["each"].items() if tier in ("all", one["tier"])]
+    value, name = {"lowest": min, "highest": max}[which](each)
+    return name if how == "entry" else _printed(value, how)
+
+
 # --- counted over all the reports --------------------------------------------------------------------------
 
 def _all() -> list[tuple[str, str, dict]]:
@@ -151,8 +172,25 @@ def _months() -> list[int]:
     return [_report(entry, "sp500")["by_horizon"]["21"]["ic"]["n_dates"] for entry in _entries()]
 
 
+def _rows_of_a_month() -> list[float]:
+    """The t of every headline, split and incremental row at 21 trading days, in all the reports."""
+    ones = [report["by_horizon"]["21"] for _, _, report in _all()]
+    return [row["t"] for one in ones for row in (one["ic"], one["by_split"]["discovery"], one["by_split"]["validation"], one["incremental"]["ic"])]
+
+
+def _steady_needs_in_the_sp400() -> str:
+    """The mean IC at which STEADY's headline in the S&P 400 would reach the higher of its bars at 5%, at its own spread."""
+    ic = _report("STEADY", "sp400")["by_horizon"]["21"]["ic"]
+    return f"{max(ic['both_bars']['students_bar'], ic['both_bars']['noise_bar']) * ic['mean'] / ic['t']:.3f}"
+
+
 COUNTS = {
     "entries": lambda: len(_entries()),
+    "smallest rough size": lambda: min(entry["rough_size"] for entry in _entries().values()),
+    "largest rough size": lambda: max(entry["rough_size"] for entry in _entries().values()),
+    "rows of a month": lambda: len(_rows_of_a_month()),
+    "largest t of them": lambda: f"{max(_rows_of_a_month(), key=abs):+.2f}",
+    "what STEADY needs in the S&P 400": _steady_needs_in_the_sp400,
     "reports": lambda: len(_all()),
     "stamped": lambda: sum(report["stamp"] is not None for _, _, report in _all()),
     "off the pinned engine": lambda: sum(not report["run"]["on_pinned_engine"] for _, _, report in _all()),
@@ -232,13 +270,23 @@ def _longer_that_clear() -> str:
     return _table(("Entry", "Index", "Hold, trading days", "t", "Dates", "Student's bar at 5%", "Noise bar at 5%", "Side"), rows)
 
 
+def _ties(name: str, index: str) -> str:
+    """Months in which equal values cross the top fifth's edge. The report's count is the one that goes with the fifths; the
+    one beside the turnover also counts names with no return. WS06-REV1M's reports were made before there was a count, and
+    WS06-STEADY's follows rounding: for those two the review's own count is given, and said to be."""
+    held, counted = _report(name, index)["by_horizon"]["21"].get("ties"), _review(f"tie_to_reports_{index}")["each"][f"WS06-{name}"]["ties"]["mine"]
+    by_the_review = f"{counted['top_edge']} of {counted['n_dates']}"
+    if held is None:
+        return f"{by_the_review} (the review's count)"
+    as_run = f"{held['top_edge']} of {held['n_dates']}"
+    return f"{by_the_review} by the definition; {as_run} as run" if name == "STEADY" else as_run
+
+
 def _coverage() -> str:
     rows = []
     for name in _entries():
         first, second = _report(name, "sp500"), _report(name, "sp400")
-        # the count that goes with the fifths; the one beside the turnover also counts names with no return
-        ties = [f"{one['ties']['top_edge']} of {one['ties']['n_dates']}" if "ties" in one else "not in the report"
-                for one in (r["by_horizon"]["21"] for r in (first, second))]
+        ties = [_ties(name, index) for index in INDEXES]
         rows.append((f"WS06-{name}", first["by_horizon"]["21"]["ic"]["n_dates"], len(first["coverage"]["too_few_names"]["months"]),
                      *(f"{r['coverage']['all']['pct']:.1f}%" for r in (first, second)), *ties))
     return _table(("Entry", "Months measured", "Months lost to history", "S&P 500: name-months with a value", "S&P 400: name-months with a value",
@@ -325,10 +373,14 @@ def _place(asked: str) -> str:
         return _of_a_paper(_one_line(rest))
     if kind == "words":
         return _copied(rest)
-    what, _, which = kind.partition(".")
+    if kind == "power":
+        return _power(rest)
+    what, _, which = kind.removeprefix("unjudged.").partition(".")
     path, _, how = rest.partition("|")
     if what == "registry":
         return _printed(at(_entries()[which], path), how)
+    if what == "review":
+        return _printed(at(_review(which), path), how)
     return _printed(at(_json(f"candidate_shapes_{which}") if what == "shapes" else _report(what, which), path), how)
 
 
@@ -343,12 +395,18 @@ def typed_by_hand(text: str) -> list[str]:
 
 
 def rests_on_no_verdict(text: str) -> list[str]:
-    """Every place in the words that points to a row of a report with no verdict."""
+    """Every place in the words that points to a row of a report with no verdict, but one marked "unjudged" in a line that
+    says so: such a line shows the figure and rests nothing on it."""
     out = []
-    for found in PLACE.findall(text):
-        kind, _, rest = found.strip().partition(":")
+    for found in PLACE.finditer(text):
+        kind, _, rest = found.group(1).strip().partition(":")
         path = rest.partition("|")[0]
-        if kind.partition(".")[2] in INDEXES and not kind.startswith("shapes.") and not MAY_BE_CITED.fullmatch(path):
+        if kind.startswith("unjudged."):
+            line = text[text.rfind("\n", 0, found.start()) + 1:].partition("\n")[0]
+            wrong = "no verdict" not in PLACE.sub(" ", line)
+        else:
+            wrong = kind.partition(".")[2] in INDEXES and not kind.startswith("shapes.") and not MAY_BE_CITED.fullmatch(path)
+        if wrong:
             out.append(f"{kind}:{path}")
     return out
 
