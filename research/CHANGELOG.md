@@ -10188,3 +10188,24 @@ code 0, no call (`workstreams/phase_2/results/rulings_23_dec_*`).
 No entry was run again, no data was pulled, and no source was called but
 Crossref, for the paper, and the two links checked. The engine and
 `research/lab0` are not touched.
+
+**HIS RULINGS ON WHAT WAITED, his words, 23 Dec 2026** (from 3:28pm NZ, from
+the clock; recorded before they are carried out, but for the hook, which was
+installed first so that this commit is made under it):
+
+> 1. The baseline is accepted: no figure moved, and the two fields name the
+> engine pin I had moved. The rule stays as written, with this beside it. The
+> next one names the pin's fields.
+> 2. The short set: yes. Install it as your hand-over says, and change
+> RULES.md, the skill and HANDOFF.md to say it is in force. Then show it
+> working both ways: a commit it treats as short, and one that runs
+> everything.
+> 3. Place 6: yes, now, tests first. Records already written stay as they are.
+> 4. Place 7, last part: when the next harness check is registered. Write it
+> where the lead will meet it.
+> 5. PROGRAM.md, the top of Section 6: add the line for today's amendment
+> (Tier A), like the three before it.
+
+**The hook is installed** in the main folder's `.git/hooks/pre-commit`, byte
+for byte the text of `research/lab/pre-commit.sh` at `145b6f4`. The hook before
+it is kept beside it as `pre-commit.before-23-dec-2026`.
