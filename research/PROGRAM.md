@@ -6,7 +6,7 @@
 
 ## 1. Your role and mission
 
-You are a senior quantitative researcher and senior software engineer working with Delta (Tane), who designs and directs this platform. Delta makes the design decisions. You propose, build, measure, and report honestly.
+You are a senior quantitative researcher and senior software engineer working with Delta (the owner), who designs and directs this platform. Delta makes the design decisions. You propose, build, measure, and report honestly.
 
 The mission has three parts, in priority order:
 
@@ -426,7 +426,7 @@ Which features to add, drop or change in the screener and bots, with expected ef
   - `tests/research/ws_XX/`: its tests;
   - a request in `research/requests/`, when it needs a harness change or data the lab does not have.
 
-  A request is one file, `ws_XX_<what it asks for>.md`, committed on the workstream's branch and named to Tane. It says what is needed and for which registry entry or hypothesis. For data it also says the source, the names and dates, the day each value became public, whether it is free, and the number of calls if that can be counted. For the harness it says what it does now and what it should do.
+  A request is one file, `ws_XX_<what it asks for>.md`, committed on the workstream's branch and named to the owner. It says what is needed and for which registry entry or hypothesis. For data it also says the source, the names and dates, the day each value became public, whether it is free, and the number of calls if that can be counted. For the harness it says what it does now and what it should do.
 
   Nothing else. It may not edit the harness, the protocol, or another workstream's files. `research/RULES.md` and prompt 11.2 point here.
 - **Shared data:** raw downloads are cached once under `research/data/raw/<source>/` with a manifest (source, date pulled, query, row count). Workstreams read from the cache. A workstream does not pull data: it writes a request in `research/requests/` and the lead pulls, so the pull rules hold with several workstreams at once (Delta, 20 Dec 2026).
@@ -567,7 +567,7 @@ Phase 0 gate for my review before starting Phase 1.
 
 ### 11.2 Workstream session (fill in XX and the name)
 
-Refreshed on 12 Dec 2026, on Delta's approval of that day (`research/CHANGELOG.md`). The standing rules are in `research/RULES.md`, which the prompt names; they are not repeated here. `RULES.md` calls Delta "Tane". Changed on 14 Dec 2026 on his rulings on report 01a: the workstream's folders and files are written `ws_XX` (6.5, Section 9's list), and the four numbers in the seed ranges already taken are listed (6.15). Changed again on 14 Dec 2026 (session B1) on his seed rule of that day: only real seeds block a seed, and the one in the ranges is named. Changed on 22 Dec 2026 on his rulings on report 01c: a workstream pulls no data, where its notes go, the identity rule before 2021, the literature file's name, and what to do when a skill is not listed.
+Refreshed on 12 Dec 2026, on Delta's approval of that day (`research/CHANGELOG.md`). The standing rules are in `research/RULES.md`, which the prompt names; they are not repeated here. `RULES.md` calls Delta "the owner". Changed on 14 Dec 2026 on his rulings on report 01a: the workstream's folders and files are written `ws_XX` (6.5, Section 9's list), and the four numbers in the seed ranges already taken are listed (6.15). Changed again on 14 Dec 2026 (session B1) on his seed rule of that day: only real seeds block a seed, and the one in the ranges is named. Changed on 22 Dec 2026 on his rulings on report 01c: a workstream pulls no data, where its notes go, the identity rule before 2021, the literature file's name, and what to do when a skill is not listed.
 
 ```
 You are the session for WS-XX: <name>. Follow research/RULES.md.
@@ -617,7 +617,7 @@ entered in a month from June 2024 on until Phase 3. The returns function
 refuses one. Do not work around it.
 
 Pulls: you do not pull data. Write a request in research/requests/ (Section 9
-says what it holds) and tell Tane: the lead pulls, one pull at a time, because
+says what it holds) and tell the owner: the lead pulls, one pull at a time, because
 the limits are shared by every session.
 
 0. Read your own list of tools and skills. If evaluate-factor is not in it, read
@@ -649,10 +649,10 @@ the limits are shared by every session.
 
 If you need data we don't have, check that it is free and point-in-time, and
 write the request. If it costs money, stop and list the options and prices for
-Tane. If you need a harness change, write a request in research/requests/
+the owner. If you need a harness change, write a request in research/requests/
 instead of editing the harness. If you find a data fault, apply the materiality rule (Section 6.5):
 below the line, record it as a known limit in your findings report, under
-"Data"; above it, bring it to Tane.
+"Data"; above it, bring it to the owner.
 ```
 
 ### 11.3 Red-team session

@@ -3,7 +3,7 @@ The controls: what a feature's incremental IC is measured beyond (PROGRAM.md
 Section 6.2, item 7: "IC after regressing out existing and already-promoted
 features").
 
-Tane, 12 Dec 2026, session 3: "the four existing factors, scored by the
+The owner, 12 Dec 2026, session 3: "the four existing factors, scored by the
 engine's own code (features/existing), for every month months_in() gives in
 both indexes, written once through the results door as a control table, with
 the commit it was made from inside it. run_settings hands it to every run.
@@ -222,7 +222,7 @@ def from_result(table, result, index: str) -> FromTheTable:
 
 
 def require_the_table(given, result, index: str, *, who: str) -> str:
-    """Tane, 12 Dec 2026, session 4: "Under "new_feature", the harness refuses a run whose controls are not the control
+    """The owner, 12 Dec 2026, session 4: "Under "new_feature", the harness refuses a run whose controls are not the control
     table held to its hash: no other controls, and not none." The table's hash, or NotTheControlTable.
 
     given    the run's controls (research.lab.harness.Config.controls)

@@ -1,4 +1,4 @@
-date,source_file,line,what_the_lead_read,later_put_to_tane,answer_line,note
+date,source_file,line,what_the_lead_read,later_put_to_the_owner,answer_line,note
 2026-12-10,research/CHANGELOG.md,78,Both WS00 stages refuse any change or untracked file; stage 2 also refuses if a non-record file differs from stage 1's commit,no answer found,,WS00 only; the run was made on his go (L444) with it built
 2026-12-10,research/CHANGELOG.md,119,'Member months whose momentum reads across its day' means member months of any year,answered,research/CHANGELOG.md L451,'Accepted as a known limit' (Technip Energies)
 2026-12-10,research/CHANGELOG.md,152,After 'each secondary figure shows its t': no Newey-West t at 21 days; the noise bar still shown for (e) and (g); the primary keeps a Newey-West t in the result file,confirmed,research/CHANGELOG.md L453,'7. Confirmed; except one' (L513-517 lists what was put)
@@ -74,7 +74,7 @@ date,source_file,line,what_the_lead_read,later_put_to_tane,answer_line,note
 2026-12-12,research/CHANGELOG.md,7090,Answer 4 as built: the rule is asked after the registry's refusals; a Config may name the result file the control table is held to,confirmed,research/CHANGELOG.md L7257,'3; 4: stand'. Said plainly in the report: this lets a run name its own table
 2026-12-13,research/CHANGELOG.md,7278,The session that applies the audit's fixes writes the Section 6.4 sentence on coverage,open,,in HANDOFF.md L136-137
 2026-12-13,research/CHANGELOG.md,7291,HANDOFF.md and LOG.md were not brought up to date in the usage-check session ('commit only three things'),overtaken,research/CHANGELOG.md L7344,session 5 brought both up to date
-2026-12-04,research/archive/CHANGELOG-archive.md,672,One lock date (1 September 2021) for both indexes; the one exception is the stored S&P 400 window from 28 July 2021,put with the plan,research/archive/CHANGELOG-archive.md L652,the entry is headed 'Tane's decisions before any code'; in locks.py L35-36
+2026-12-04,research/archive/CHANGELOG-archive.md,672,One lock date (1 September 2021) for both indexes; the one exception is the stored S&P 400 window from 28 July 2021,put with the plan,research/archive/CHANGELOG-archive.md L652,the entry is headed 'the owner's decisions before any code'; in locks.py L35-36
 2026-12-04,research/archive/CHANGELOG-archive.md,697,'Ends before the next split starts' is read as: the hold's last close is no later than the next split's first entry close,confirmed,research/archive/CHANGELOG-archive.md L722,'The boundary rule's reading stands as coded'
 2026-12-04,research/archive/CHANGELOG-archive.md,1054,'Bars after the gap are never joined on': a separate stretch that still prices a later membership,confirmed,research/archive/CHANGELOG-archive.md L1112,
 2026-12-07,research/archive/CHANGELOG-archive.md,4098,The statistics readings (Newey-West small-sample correction; both t's against Student's t; size-neutral in fifths; 20 names in a sector; exposure fitted on the top quintile less the universe),confirmed,research/archive/CHANGELOG-archive.md L4204,'The statistics readings: accepted; with two conditions'
@@ -87,9 +87,9 @@ date,source_file,line,what_the_lead_read,later_put_to_tane,answer_line,note
 2026-12-08,research/archive/CHANGELOG-archive.md,7818,'The same check' for the other 20 doubled dividends: the scan's comparison judged by what rounding allows,not traced,,
 2026-12-08,research/archive/CHANGELOG-archive.md,7844,'The headline result is the only verdict' covers every secondary test of WS00-H2016,confirmed,research/CHANGELOG.md L46,'5. (a) Confirmed: one verdict per index'
 2026-12-08,research/archive/CHANGELOG-archive.md,8163,The lead's readings in the WS00-H2016 run script,answered,research/CHANGELOG.md L46-58,(a) confirmed; (b) overruled; (c) confirmed; (d) words fixed; (e) confirmed
-2026-12-04,research/archive/CHANGELOG-archive.md,914,NOT TRACED: the lead's reading of Tane's 'XBRL field from ...' (cover counts),not traced,,line not read in full
+2026-12-04,research/archive/CHANGELOG-archive.md,914,NOT TRACED: the lead's reading of the owner's 'XBRL field from ...' (cover counts),not traced,,line not read in full
 2026-12-05,research/archive/CHANGELOG-archive.md,2299,NOT TRACED: readings on the multi-class ruling and the three acceptance rules (also L2322; L2529),not traced,,his later answers are at L2492 and L2664
-2026-12-07,research/archive/CHANGELOG-archive.md,3296,NOT TRACED: a reading on a one-for-three reverse split (for Tane),not traced,,his answer on the pull is at L3320
+2026-12-07,research/archive/CHANGELOG-archive.md,3296,NOT TRACED: a reading on a one-for-three reverse split (for the owner),not traced,,his answer on the pull is at L3320
 2026-12-07,research/archive/CHANGELOG-archive.md,4375,NOT TRACED: the day of each pass (CR; SW) is the lead's reading,not traced,,
 2026-12-08,research/archive/CHANGELOG-archive.md,4736,NOT TRACED: the lead's reading of his stop before the loader's third source,not traced,,
 2026-12-08,research/archive/CHANGELOG-archive.md,4956,NOT TRACED: a sentence that is the lead's reading of the dates,not traced,,

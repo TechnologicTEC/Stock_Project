@@ -5,13 +5,13 @@ by skipping the harness.
 1. THE LOCKBOX (PROGRAM.md Section 6.3). A new feature gets no return entered
    in a lockbox month (June 2024 on, until the Phase 3 freeze). There is no
    lockbox run for a new feature yet: the harness refuses one, and Phase 3's
-   needs a code change first (Tane, 14 Dec 2026, 6.10; registry ws-00.yaml,
+   needs a code change first (the owner, 14 Dec 2026, 6.10; registry ws-00.yaml,
    phase_3_list). The existing score is not restricted: the monthly
    validation has always measured it on those dates.
    For a new feature the freeze is read from the one place Phase 3 records it
-   (FREEZE_RECORD); one passed by hand is refused (Tane, 14 Dec 2026).
+   (FREEZE_RECORD); one passed by hand is refused (the owner, 14 Dec 2026).
 
-2. THE PRE-SEPTEMBER-2021 LOCK (Tane, 4 Dec 2026). Discovery (2016-2021) is
+2. THE PRE-SEPTEMBER-2021 LOCK (the owner, 4 Dec 2026). Discovery (2016-2021) is
    also the period of the one-time test of the existing score, WS00-H2016. So
    nothing gets a return whose holding period starts before 1 September 2021
    until that test has a recorded result. IT HAS ONE SINCE 10 DEC 2026, SO THIS
@@ -23,7 +23,7 @@ by skipping the harness.
 "Recorded" is read from the registry, research/registry/ws-00.yaml: the `result`
 field of WS00-H2016. "not run" means locked. A registry that is missing,
 unreadable or has no such entry also means locked. The registry is the record
-Tane already uses, so there is no second switch that can disagree with it.
+the owner already uses, so there is no second switch that can disagree with it.
 
 The locks stop accidents. They cannot stop someone who names a false purpose;
 the red team checks for that (PROGRAM.md Section 7).
@@ -43,14 +43,14 @@ LOCK_DATE = date(2021, 9, 1)
 SP400_STORED_WINDOW_START = date(2021, 7, 28)
 TEST_ID = "WS00-H2016"
 REGISTRY = Path(__file__).resolve().parents[1] / "registry" / "ws-00.yaml"
-# THE FREEZE IN ONE PLACE (Tane, 14 Dec 2026, his ruling 4.1 and 6.7 on report 01a): "Under "new_feature" any freeze is
+# THE FREEZE IN ONE PLACE (the owner, 14 Dec 2026, his ruling 4.1 and 6.7 on report 01a): "Under "new_feature" any freeze is
 # refused, at the returns door and in the harness, until Phase 3 records one in one place, read as the 2016-2021 lock
 # reads its result." The one place: the entry P3-FREEZE of the lead's Phase 3 file, its field `freeze`, a month such as
 # "2027-03" (registry ws-00.yaml, phase_3_list, the_freeze_in_one_place). Nothing is written there today: the file does
 # not exist, so no freeze is recorded and the lockbox runs on. A file that is missing or unreadable, or an entry that
 # is missing, doubled or holds no month, records no freeze.
 #
-# ONLY FROM A COMMITTED FILE (Tane, 20 Dec 2026, his ruling 2f on report 01c): "the freeze is read only from a file git
+# ONLY FROM A COMMITTED FILE (the owner, 20 Dec 2026, his ruling 2f on report 01c): "the freeze is read only from a file git
 # shows committed and unchanged." Until then a file written and never committed opened the lockbox at the returns door
 # (probe F03). A file git does not show so records no freeze, and the lockbox stays shut.
 FREEZE_RECORD = REGISTRY.parent / "phase-3.yaml"
@@ -62,8 +62,8 @@ PURPOSES = (
     "new_feature",        # any feature a workstream is testing
     "existing_score",     # the four existing factors and their composite
     "reproduce_stored",   # reproducing a stored validation result on its own window
-    "h2016",              # the one run of WS00-H2016, by the lead, after Tane's go
-    "lockbox",            # the Phase 3 lockbox run, by the lead, with Tane's approval
+    "h2016",              # the one run of WS00-H2016, by the lead, after the owner's go
+    "lockbox",            # the Phase 3 lockbox run, by the lead, with the owner's approval
 )
 
 
@@ -118,7 +118,7 @@ _FREEZE_READ: dict[str, tuple] = {}     # {record path: ((its modified time, its
 
 def recorded_freeze() -> str | None:
     """The freeze Phase 3 has recorded in FREEZE_RECORD, a month such as "2027-03", or None where none is recorded.
-    Read only from a file git shows committed and unchanged (Tane, 20 Dec 2026, 2f): any other records none.
+    Read only from a file git shows committed and unchanged (the owner, 20 Dec 2026, 2f): any other records none.
 
     A file whose modified time and size have not changed since git showed it committed is not asked about or parsed again,
     as h2016_recorded does with WS00-H2016's result. One git does not show committed is asked about every time, so that a
@@ -160,10 +160,10 @@ def freeze_for(purpose: str, freeze: str | None) -> str | None:
     recorded = recorded_freeze()
     if freeze is not None and freeze != recorded:
         # The message names neither the file nor the entry, so that it can be pasted into a workstream's log: the scan that
-        # holds the freeze's names out of research/workstreams/ would fail there (Tane, 20 Dec 2026, his ruling 2j).
+        # holds the freeze's names out of research/workstreams/ would fail there (the owner, 20 Dec 2026, his ruling 2j).
         raise Locked(f"a freeze of {freeze!r} was passed for a new feature. Under \"new_feature\" the freeze is read from "
                      "the freeze's recorded place, which "
-                     + ("records none: no freeze is accepted until Phase 3 records one (Tane, 14 Dec 2026). Nothing is handed out."
+                     + ("records none: no freeze is accepted until Phase 3 records one (the owner, 14 Dec 2026). Nothing is handed out."
                         if recorded is None else f"records {recorded!r}. Nothing is handed out."))
     return recorded
 
@@ -183,7 +183,7 @@ def check_entry(entry: date, *, universe: str, purpose: str, registry: Path | No
         if purpose == "h2016":
             if h2016_recorded(registry):
                 raise Locked(f"{TEST_ID} already has a recorded result. It runs once: no re-run and no "
-                             "variation of any kind (Tane, 10 Dec 2026; research/RULES.md).")
+                             "variation of any kind (the owner, 10 Dec 2026; research/RULES.md).")
             return
         if purpose == "reproduce_stored" and universe == "sp400" and entry >= SP400_STORED_WINDOW_START:
             return
@@ -200,4 +200,4 @@ def check_entry(entry: date, *, universe: str, purpose: str, registry: Path | No
     split = calendar.split_of_month(calendar.label_of(entry), freeze=freeze)
     if split == "lockbox" and purpose == "new_feature":
         raise Locked(f"{entry} is in the lockbox. No new feature's result is computed on lockbox dates "
-                     "until Phase 3, and then only in its one run, with Tane's approval.")
+                     "until Phase 3, and then only in its one run, with the owner's approval.")

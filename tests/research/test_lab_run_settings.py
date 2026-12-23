@@ -1,4 +1,4 @@
-"""A run's settings for either index (Tane, 12 Dec 2026: "build the module that makes a run's settings for either
+"""A run's settings for either index (the owner, 12 Dec 2026: "build the module that makes a run's settings for either
 index, tests first, before Phase 2; the evaluate-factor skill uses it."). What the harness takes for one index: the
 months, the members, the loader, the sectors and the market caps, and a Config from them. Made-up tables only."""
 import copy
@@ -161,7 +161,7 @@ def test_a_new_features_config_passes_nothing_the_harness_takes_from_the_registr
     assert config.registry_folder is None and config.settings is got and config.horizons == returns.HORIZONS
 
 
-# --- under "new_feature", exactly what run_settings makes (Tane, 14 Dec 2026, his ruling on 6.2, 4.3, 4.2, 1.3, 6.7) ---
+# --- under "new_feature", exactly what run_settings makes (the owner, 14 Dec 2026, his ruling on 6.2, 4.3, 4.2, 1.3, 6.7) ---
 # "Under "new_feature" a run's Config is exactly what run_settings makes: the protocol's months (months_in()), the four
 # holds, a step of 21, the default minimum of names, and the working copy's own registry folder, control result, SPY
 # closes, factor table, sectors, market caps and loader. Anything else is refused, not stamped."
@@ -197,13 +197,13 @@ def test_only_for_index_makes_the_labs_own_settings(tmp_path, monkeypatch):
     made = run_settings.for_index("sp500")
     assert made.labs_own is True and made.is_the_labs_own()
     assert _read(tmp_path).labs_own is False and not _read(tmp_path).is_the_labs_own()
-    # "the lab's own object; a copy refused" (Tane, 14 Dec 2026), a copy of the whole object too (20 Dec 2026, 2c)
+    # "the lab's own object; a copy refused" (the owner, 14 Dec 2026), a copy of the whole object too (20 Dec 2026, 2c)
     for another in (copy.copy(made), copy.deepcopy(made), dataclasses.replace(made)):
         assert not another.is_the_labs_own()
 
 
 def test_the_settings_carry_a_digest_of_the_membership_table_they_were_read_from(tmp_path):
-    """Tane, 20 Dec 2026, 2c: "The report prints a digest of the membership table it ran on.\""""
+    """The owner, 20 Dec 2026, 2c: "The report prints a digest of the membership table it ran on.\""""
     got = _read(tmp_path)
     path = tmp_path / "membership_monthly_sp500.parquet"
 
@@ -247,7 +247,7 @@ def test_a_name_is_loaded_through_the_price_door_once_and_one_the_door_cannot_lo
 
 
 def test_a_name_with_no_price_file_is_kept_with_that_reason_and_a_config_hands_the_record_on(tmp_path, monkeypatch):
-    """Tane, 14 Dec 2026, 4.6: "Every report lists the names the door refused, with the reasons; under "new_feature"
+    """The owner, 14 Dec 2026, 4.6: "Every report lists the names the door refused, with the reasons; under "new_feature"
     any reason but "no price file" stops the run." The door gives [] for a name with no price file
     (research.lab.prices.stretches_for); that is kept as its reason, beside the errors."""
     got = _read(tmp_path)
@@ -325,7 +325,7 @@ def test_the_labs_own_settings_are_read_from_the_labs_own_tables_and_calendar(tm
     assert got.control_table is None and got.config(got.months_in(), purpose="existing_score").controls == {}   # none named: none handed
 
 
-# --- the controls (Tane, 12 Dec 2026, session 3): "run_settings hands it to every run" ---------------------------------
+# --- the controls (the owner, 12 Dec 2026, session 3): "run_settings hands it to every run" ---------------------------------
 
 def _control_table(tmp_path, index: str = "sp500", labels=LABELS, members=("AAA", "BBB")) -> tuple:
     """A made-up control table for the months and members of `_tables`, written as the lab writes its own, with the
@@ -449,7 +449,7 @@ def test_the_source_for_scoring_the_existing_factors_carries_the_sector_profile_
     assert got.profile_rule.source == {}                                           # the rule the source was made with, for its `source`
 
 
-# --- SPY's closes and the known factors (Tane, 12 Dec 2026, session 3): handed to every run, as the controls are -------
+# --- SPY's closes and the known factors (the owner, 12 Dec 2026, session 3): handed to every run, as the controls are -------
 
 def _spy_files(tmp_path) -> tuple:
     """A made-up fully adjusted series for every day of DAYS, saved as the pull saves it, with the result that names
@@ -483,7 +483,7 @@ def test_the_labs_own_tables_name_spys_closes_and_the_french_files(tmp_path, mon
     got = run_settings.default_tables("sp400")
 
     assert got["spy_file"] == tmp_path / "raw" / "alpaca" / "spy" / "all" / "SPY.json" == spy.file("all")
-    # Tane, 12 Dec 2026, session 4: the pull's own result did not pass and is not written over. A run is handed SPY's
+    # The owner, 12 Dec 2026, session 4: the pull's own result did not pass and is not written over. A run is handed SPY's
     # closes from the NEW result, the check on the series with the ruled dividends taken out.
     assert got["spy_result"] == spy.SERIES_RESULT != spy.RESULT
     assert spy.SERIES_RESULT.name == "spy_series.json" and spy.SERIES_RESULT.parent.name == "results"

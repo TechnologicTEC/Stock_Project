@@ -1,6 +1,6 @@
 """
 Did a live job hit a Finnhub rate limit while research pulled sector profiles
-on 2 Dec 2026? (Tane, 3 Dec 2026.)
+on 2 Dec 2026? (the owner, 3 Dec 2026.)
 
 Research and the live jobs share one Finnhub key (60 calls a minute). On 2 Dec
 research made one paced pull of 254 profile calls (pull_past_members.py).

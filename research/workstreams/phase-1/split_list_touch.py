@@ -1,5 +1,5 @@
 """What each split-list event that is NOT a plain split of the company's
-shares touches (registry phase-1.yaml, P1-C2, what_follows_it (C); Tane, 7
+shares touches (registry phase-1.yaml, P1-C2, what_follows_it (C); the owner, 7
 Dec 2026). A COUNT from dates and levels, for his ruling. NOTHING IS FIXED.
 Written and committed before it is run.
 

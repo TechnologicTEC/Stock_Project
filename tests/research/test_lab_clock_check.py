@@ -1,5 +1,5 @@
 """
-No time is written ahead of the clock (Tane, 8 Dec 2026: "Add a test that
+No time is written ahead of the clock (the owner, 8 Dec 2026: "Add a test that
 fails if any time written today in LOG.md, CHANGELOG.md, HANDOFF.md or the
 registry is later than the clock. Run it before each commit.").
 
@@ -61,7 +61,7 @@ def test_every_way_the_records_write_a_date_and_a_time_is_read():
 def test_a_time_beside_another_days_date_is_not_todays():
     now = _at(10, 0)
 
-    assert _late("Tane's answers of 7 Dec 2026, about 11:20pm NZ, were carried out.", now) == []
+    assert _late("the owner's answers of 7 Dec 2026, about 11:20pm NZ, were carried out.", now) == []
     assert _late('the entries dated 2026-12-07 from "11pm" to the end', now) == []
     assert _late("superseded on 9 Dec 2026 at 11:00am", now) == []                 # not today: not this test's to judge
 

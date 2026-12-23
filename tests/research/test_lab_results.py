@@ -1,5 +1,5 @@
 """
-A result file is never written over (Tane, 5 Dec 2026: "make every result file
+A result file is never written over (the owner, 5 Dec 2026: "make every result file
 refuse to overwrite an existing file (fail instead), with a test, like the
 snapshot job").
 
@@ -65,7 +65,7 @@ def test_a_refused_result_is_a_file_exists_error():
     assert issubclass(results.ResultExistsError, FileExistsError)
 
 
-# --- a table through the same door (Tane, 12 Dec 2026, session 3: the control table is "written once through the
+# --- a table through the same door (the owner, 12 Dec 2026, session 3: the control table is "written once through the
 # results door") ---------------------------------------------------------------------------------------------------
 
 def test_a_new_table_is_written_as_parquet_and_reads_back_the_same(tmp_path):

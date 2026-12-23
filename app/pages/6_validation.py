@@ -51,7 +51,7 @@ with st.expander("ℹ️ What this checks (and its limits)", expanded=False):
     )
 
 # What the research audit found about the stored index result. Shown above it to
-# every viewer until the corrected test replaces it (Tane, 3 Dec 2026).
+# every viewer until the corrected test replaces it (the owner, 3 Dec 2026).
 AUDIT_NOTE = ("A research audit (Dec 2026) found this result overstated by survivorship bias and a market-cap "
               "error. On corrected data the edge is smaller and not statistically significant. A corrected test "
               "is being built.")
@@ -73,7 +73,7 @@ def _index_validation(expanded: bool) -> None:
                 "makes the answer mean something."
             )
         else:
-            # Above the stored result, for every viewer (Tane, 3 Dec 2026).
+            # Above the stored result, for every viewer (the owner, 3 Dec 2026).
             st.warning(AUDIT_NOTE, icon="🔎")
             o = uni["overall"]
             from engine import universe as _universes

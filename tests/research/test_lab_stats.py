@@ -6,7 +6,7 @@ The numbers that decide anything use the platform's own standard: a per-date
 rank IC, the effective number of independent dates, and Student's t at those
 dates less one. Never 1.96.
 
-THE BAR IS THE EXACT STUDENT'S T (Tane, 8 Dec 2026: "The lab's own tests use
+THE BAR IS THE EXACT STUDENT'S T (the owner, 8 Dec 2026: "The lab's own tests use
 the exact Student's t at every degree of freedom. P1-G1 keeps the engine's
 function, since it copies production."). The engine's function
 (engine.screener_validation.t_critical) says of itself that it holds "from df
@@ -100,7 +100,7 @@ def test_the_bar_is_students_t_never_1_96():
 
 
 def test_the_bar_is_the_exact_students_t_at_every_degree_of_freedom():
-    # Tane, 8 Dec 2026. The textbook figures: 12.706 at 1 degree of freedom, 3.182 at 3, 2.042 at 30.
+    # The owner, 8 Dec 2026. The textbook figures: 12.706 at 1 degree of freedom, 3.182 at 3, 2.042 at 30.
     assert stats.students_t_bar(1) == pytest.approx(12.7062, abs=5e-5)
     assert stats.students_t_bar(3) == pytest.approx(3.1824, abs=5e-5)
     assert stats.students_t_bar(30) == pytest.approx(2.0423, abs=5e-5)
@@ -173,7 +173,7 @@ def test_the_lag_is_at_least_the_overlap():
 
 
 def test_the_lag_is_never_under_the_later_dates_whose_hold_overlaps():
-    # Tane, 7 Dec 2026: "The Newey-West lag is at least the overlap of the hold in months (at least 2 at 63
+    # The owner, 7 Dec 2026: "The Newey-West lag is at least the overlap of the hold in months (at least 2 at 63
     # days on monthly dates)." The overlap is counted here one date at a time: a hold entered on day 0 runs
     # to day `hold`; the date k steps later is entered on day k x step, inside that hold while k x step < hold.
     for step in (5, 21, 30, 63):
@@ -185,7 +185,7 @@ def test_the_lag_is_never_under_the_later_dates_whose_hold_overlaps():
 
 # --- the remedy for a hold longer than the step: only dates whose holds do not overlap ---------------
 #
-# Tane, 8 Dec 2026: "At 63 and 126 trading days: only dates whose holds do not overlap. The offset is fixed
+# The owner, 8 Dec 2026: "At 63 and 126 trading days: only dates whose holds do not overlap. The offset is fixed
 # now, before any result: holds that start in the window's first month. The other offsets are shown beside
 # it, with no verdict from them. The bar is the exact Student's t at those dates less one. At 252 trading
 # days: figures only. The mean IC at each offset, no t, no verdict."
@@ -541,7 +541,7 @@ def test_the_alarm_trips_at_a_mean_ic_of_0_10_either_sign_at_any_holding_period(
 
 # --- a share with its interval, and the t that a share are beyond (the measurement of 8 Dec 2026) ---------
 #
-# Tane: "report the share clearing the bar with its 95% interval, and the t that 5% of each kind clears."
+# The owner: "report the share clearing the bar with its 95% interval, and the t that 5% of each kind clears."
 
 def test_the_interval_of_a_share_is_the_exact_binomial_one():
     low, high = stats.binomial_interval(200, 4000)
@@ -607,7 +607,7 @@ def test_with_no_t_or_no_degrees_of_freedom_there_is_no_p():
 
 
 def test_every_quote_the_module_gives_as_programs_words_is_in_program_md():
-    """Tane, 14 Dec 2026, 6.15 of report 01a: "Fix stats.py's quote". It quoted "At least the overlap length" from
+    """The owner, 14 Dec 2026, 6.15 of report 01a: "Fix stats.py's quote". It quoted "At least the overlap length" from
     Section 6.2, whose words changed on 12 Dec 2026 (a3bbc2f). A quote given as PROGRAM.md's must be there, word for word
     (a line's end read as a space)."""
     import re

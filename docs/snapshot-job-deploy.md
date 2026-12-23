@@ -1,6 +1,6 @@
 # Deploy checklist: the snapshot job
 
-**Written:** 3 Dec 2026 (NZ) | **Deployer:** Tane | **Branch:** `snapshot-job` (not merged, not pushed)
+**Written:** 3 Dec 2026 (NZ) | **Deployer:** the owner | **Branch:** `snapshot-job` (not merged, not pushed)
 
 The sixth scheduled job. Twice a week it copies what the platform overwrites or
 deletes into dated files in a private Hugging Face dataset. It only reads the
@@ -8,10 +8,10 @@ database. Code: `engine/snapshot.py`, `scripts/snapshot_data.py`,
 `.github/workflows/snapshot-data.yml`. The monthly second copy:
 `scripts/mirror_snapshots.py` and `scripts/setup_snapshot_copy_task.py`.
 
-**Approved for deploy by Tane on 3 Dec 2026, as built,** including the
+**Approved for deploy by the owner on 3 Dec 2026, as built,** including the
 per-index leaderboard checks and `SNAPSHOT_ALLOW_SMALLER`.
 
-Nothing here is live until Tane does the steps marked **Tane**. Nothing in this
+Nothing here is live until the owner does the steps marked **the owner**. Nothing in this
 list changes the database, the bots, or the site.
 
 ## What goes live
@@ -36,13 +36,13 @@ list changes the database, the bots, or the site.
       results. 8.5 MB in all.
 - [x] **Code review** done; 9 of its 10 findings are fixed. The last is the
       unticked box below.
-- [x] **Decided by Tane (3 Dec): save what passed.** A file that fails a check
+- [x] **Decided by the owner (3 Dec): save what passed.** A file that fails a check
       is not written, and the run still goes red. The files that passed are
       written. The manifest lists every skipped file and why. Headlines are
       picked up from the last headlines file that was saved, so a skipped run
       loses none. The "under half" check compares with the last saved file of
       that kind.
-- [x] **Decided by Tane (10 Dec): headlines are always saved, and judged
+- [x] **Decided by the owner (10 Dec): headlines are always saved, and judged
       against the same weekday.** A refused headlines file was lost once the
       prune deleted its rows, and a Wednesday run was being measured against a
       Sunday's weekly burst. A rate under half of the last same-weekday file's
@@ -55,7 +55,7 @@ list changes the database, the bots, or the site.
       on the real database on 3 Dec: the owner role was refused ("connected as
       postgres, not as copilot_app"), and `copilot_app` passed.
 - [x] **The Hugging Face store has run against the real service** (3 Dec,
-      10:14pm NZ, from Tane's PC). The first run wrote 7 files, read them back
+      10:14pm NZ, from the owner's PC). The first run wrote 7 files, read them back
       and matched. The second said "already taken. Nothing was written." A
       run with the read-only token by mistake was refused by Hugging Face
       (403) and wrote nothing.
@@ -71,14 +71,14 @@ list changes the database, the bots, or the site.
 
 ## Deploy steps, in order
 
-1. [x] **Tane: create the private dataset** (done 3 Dec) on Hugging Face (type: Dataset,
+1. [x] **the owner: create the private dataset** (done 3 Dec) on Hugging Face (type: Dataset,
        visibility: Private).
-2. [x] **Tane: create two fine-grained tokens** (done 3 Dec) on Hugging Face, both limited
+2. [x] **the owner: create two fine-grained tokens** (done 3 Dec) on Hugging Face, both limited
        to that one dataset, neither with any access to the Space.
        - A **write** token. It goes into GitHub only (step 3).
        - A **read-only** token. It goes into `.env` on the PC only, as
          `HF_SNAPSHOT_READ_TOKEN` (see "The monthly second copy").
-3. [x] **Tane: store them in GitHub** (done 3 Dec; step 9 proves the secret holds the write token)**.** The first command asks for the token and
+3. [x] **the owner: store them in GitHub** (done 3 Dec; step 9 proves the secret holds the write token)**.** The first command asks for the token and
        hides it as you type.
 
        ```powershell
@@ -89,7 +89,7 @@ list changes the database, the bots, or the site.
        gh variable set SNAPSHOT_DATASET -R TechnologicTEC/Stock_Project --body "<account>/<dataset-name>"
        ```
 
-4. [x] **Tane: first real run, from this branch, on the PC** (done 3 Dec: 7 files)**.** This is the first
+4. [x] **the owner: first real run, from this branch, on the PC** (done 3 Dec: 7 files)**.** This is the first
        time the Hugging Face store meets the real service. It reads production
        as `copilot_app`, read-only, and writes the first snapshot. Set the two
        values for this window only, then run it.
@@ -121,9 +121,9 @@ list changes the database, the bots, or the site.
        Expect one line: "1 runs, 7 data files. Copied 8, already there and
        checked 0."
 
-7. [ ] **Merged into `main` on 3 Dec (not pushed). Tane: push to GitHub.** From then
+7. [ ] **Merged into `main` on 3 Dec (not pushed). The owner: push to GitHub.** From then
        on GitHub's own schedule can start the job.
-8. [ ] **Tane: add the two timer entries.** Preview first, then apply.
+8. [ ] **the owner: add the two timer entries.** Preview first, then apply.
 
        ```powershell
        python scripts/setup_github_timer.py
@@ -159,7 +159,7 @@ The Space does not need a deploy for this. The job does not run there.
 - [ ] **Thursday 10 Dec:** the second timed run. Its headlines file should hold
       only headlines newer than Monday's.
 - [ ] Add the job to the daily log check, so a failed run is seen.
-- [ ] **Monthly second copy: a scheduled task on Tane's PC, writing to his
+- [ ] **Monthly second copy: a scheduled task on the owner's PC, writing to his
       personal OneDrive** (decided 3 Dec). See the next section.
 - [ ] **Friday 1 Jan 2027, after 10:00am on the PC's clock** (or the next time
       the PC is on and signed in): the task's first timed run. The log should
@@ -168,11 +168,11 @@ The Space does not need a deploy for this. The job does not run there.
 ## The monthly second copy
 
 The same Hugging Face account hosts the site, so once a month the whole dataset
-is copied to a folder on Tane's PC and every file is checked. Decided by Tane
+is copied to a folder on the owner's PC and every file is checked. Decided by the owner
 on 3 Dec:
 
 - The folder is in his **personal** OneDrive: `C:\Users\<user>\OneDrive`,
-  which Windows calls `$env:OneDriveConsumer`. This PC also has a university
+  which Windows calls `$env:OneDriveConsumer`. This PC also has a second
   OneDrive, and `$env:OneDrive` points at that one, so the commands below do
   not use `$env:OneDrive`. OneDrive then keeps a third copy in the cloud.
 - A **Windows scheduled task** runs it, with "run task as soon as possible
@@ -180,7 +180,7 @@ on 3 Dec:
 - The PC reads the dataset with its own read-only token, named
   **`HF_SNAPSHOT_READ_TOKEN`**. The copy script never uses the write token.
 
-### One-time setup (Tane)
+### One-time setup (the owner)
 
 1. [x] Add two lines to `.env` on the PC (it is not in git; done 3 Dec):
        `SNAPSHOT_DATASET=<account>/<dataset-name>` and
@@ -225,7 +225,7 @@ on 3 Dec:
 ### What the task does
 
 - **When:** the first of each month at 10:00am on the PC's clock. If the PC
-  was off or asleep then, it runs the next time the PC is on and Tane is
+  was off or asleep then, it runs the next time the PC is on and the owner is
   signed in.
 - **As whom:** the signed-in user, with no extra rights. It does not run while
   nobody is signed in. No password and no token is stored in the task.

@@ -2,7 +2,7 @@
 The monthly second copy as a Windows scheduled task
 (scripts/setup_snapshot_copy_task.py).
 
-Tane's rules (3 Dec 2026): a scheduled task on the PC, with "run as soon as
+The owner's rules (3 Dec 2026): a scheduled task on the PC, with "run as soon as
 possible after a missed start", writing a log file.
 
 No test here touches the real Task Scheduler. The stand-in for `schtasks`

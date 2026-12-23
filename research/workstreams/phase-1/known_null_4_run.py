@@ -1,4 +1,4 @@
-"""P1-KNOWN-NULL-4's run, ONE INDEX A RUN, once each (registry phase-1.yaml; Tane, 22 Dec 2026, his condition on Gate 1).
+"""P1-KNOWN-NULL-4's run, ONE INDEX A RUN, once each (registry phase-1.yaml; the owner, 22 Dec 2026, his condition on Gate 1).
 Written and committed before it is run. The evaluate-factor skill's steps 5 and 6, to the letter: its lines, nothing passed
 by hand, on the lab's scratch database, with no call. evaluate writes the run's record and its report itself (step 7). A
 check of the harness: whatever its figures say, nothing follows from them.

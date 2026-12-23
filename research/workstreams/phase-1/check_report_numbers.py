@@ -194,7 +194,7 @@ def section_6_the_data() -> None:
     N += 1
     found = json.loads((R / level).read_text(encoding="utf-8"))
     runs_kept = sorted(path.name for path in R.glob("price_door_level_check_run*.json"))
-    # 15 earlier runs kept from 14 Dec 2026: the sixteenth run (Tane's ruling 2.5 on report 01a) is the file above.
+    # 15 earlier runs kept from 14 Dec 2026: the sixteenth run (the owner's ruling 2.5 on report 01a) is the file above.
     if not found["passes"] or found["failed"] or len(runs_kept) != 15:
         FAILS.append((level, "passes", len(runs_kept)))
         print(f"FAIL {level}: passes {found['passes']}, failed {found['failed']}, {len(runs_kept)} earlier runs kept (15 expected)")
@@ -311,7 +311,7 @@ def _figures(found) -> list[dict]:
 
 
 def the_secondary_figures_counted(result: str) -> None:
-    """Added 12 Dec 2026 (Tane: "how many secondary figures the run gave, and how many past the bar chance alone
+    """Added 12 Dec 2026 (the owner: "how many secondary figures the run gave, and how many past the bar chance alone
     would give"). A COUNT of the result file's own entries, and each entry's own level added up (5% over the number
     its bar is shared between): no figure of the run is computed again."""
     global N
@@ -365,10 +365,10 @@ def said_with_the_result(result: str) -> None:
          shown="Most names that failed had left their index, for size, before their shares stopped trading")
     said(WS00, "January 2016 is in the window on a composite of two factors, growth and profitability. It is scored on 31 December 2015, "
                "the day before the first bar, so no name has a valuation or a momentum score that month. By the registered words it "
-               "passes the gates, and it stands as registered (Tane, 10 Dec 2026).",
+               "passes the gates, and it stands as registered (the owner, 10 Dec 2026).",
          shown="January 2016 is in the window on a composite of two factors, growth and profitability. It is scored on 31 December 2015, "
                "the day before the first bar, so no name has a valuation or a momentum score that month. By the registered words it "
-               "passes the gates, and it stands as registered (Tane, 10 Dec 2026).")
+               "passes the gates, and it stands as registered (the owner, 10 Dec 2026).")
     said(WS00, "A pass would have been supporting evidence, not a clean holdout; this is not a pass.",
          shown="A pass would have been supporting evidence, not a clean holdout; this is not a pass.")
     said(ARCHIVE, "A pass is SUPPORTING EVIDENCE. It is not a clean holdout", shown="A pass is SUPPORTING EVIDENCE. It is not a clean holdout")
@@ -442,7 +442,7 @@ def section_11_the_phase_4_list() -> None:
     listed = yaml.safe_load((REPO / WS00).read_text(encoding="utf-8"))["phase_4_list"]
     global N
     N += 1
-    # 16 from 14 Dec 2026: items 14 to 16 added on Tane's rulings on report 01a (8.2, 8.6, 7.6), dated in the report.
+    # 16 from 14 Dec 2026: items 14 to 16 added on the owner's rulings on report 01a (8.2, 8.6, 7.6), dated in the report.
     # 17 from 22 Dec 2026: item 17 added on his ruling on the check before the merge (M1's point 3), dated in the report.
     # 19 from 23 Dec 2026: items 18 and 19 added on his word of that day, dated in the report.
     if len(listed) != 19:
@@ -461,7 +461,7 @@ SECTIONS = [section_1_the_bottom_line, section_3_the_gate_checks, section_4_what
 
 
 def main() -> int:
-    # It reads JSON, CSV and text only, so the network is closed while it runs (Tane, 14 Dec 2026, his word on C1's
+    # It reads JSON, CSV and text only, so the network is closed while it runs (the owner, 14 Dec 2026, his word on C1's
     # reading 4: "bring it in line (with pull.no_network(): around its main)").
     with pull.no_network():
         for section in SECTIONS:

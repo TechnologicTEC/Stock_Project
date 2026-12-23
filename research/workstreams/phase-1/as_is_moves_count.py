@@ -1,6 +1,6 @@
 """WHAT MOVES when the spin-offs whose first close is cited and pulled take the
 engine's factor: a count FROM DAYS ALONE, made before any row of the table of
-fixes is changed. (Tane, 8 Dec 2026: "One rule: wherever a first close is
+fixes is changed. (the owner, 8 Dec 2026: "One rule: wherever a first close is
 cited and pulled, the engine's factor is used. DHR, APD, DOV, FTV (and the
 two within 1%) move to it. Count what moves, and record it under WS00-H2016
 first.") Written and committed before it is run.

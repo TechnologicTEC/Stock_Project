@@ -9,7 +9,7 @@ the two-sided 5% Student's t at eff - 1 degrees of freedom. Never 1.96. For
 overlapping holds the Newey-West t is reported beside it.
 
 THE BAR IS THE EXACT STUDENT'S T, at every number of degrees of freedom
-(Tane, 8 Dec 2026: "The lab's own tests use the exact Student's t at every
+(the owner, 8 Dec 2026: "The lab's own tests use the exact Student's t at every
 degree of freedom. P1-G1 keeps the engine's function, since it copies
 production."). `students_t_bar` is scipy's figure. The engine's own function
 (engine.screener_validation.t_critical) is an expansion that says of itself
@@ -118,7 +118,7 @@ def students_p(t: float | None, df: float | None) -> float | None:
 
 
 def binomial_interval(count: int, n: int, level: float = 0.95) -> tuple[float, float]:
-    """The exact (Clopper-Pearson) interval for a share: `count` of `n` INDEPENDENT tries. (Tane, 8 Dec 2026:
+    """The exact (Clopper-Pearson) interval for a share: `count` of `n` INDEPENDENT tries. (the owner, 8 Dec 2026:
     "report the share clearing the bar with its 95% interval".) It is right only where the tries are
     independent: for noise features on one history of returns that is true GIVEN the history, so the
     interval is for the share that history lets through and for no other."""
@@ -195,7 +195,7 @@ def _month_number(year: int, month: int) -> int:
 
 
 def non_overlapping(ics: dict, *, first_month: str, step: int, horizon: int, alpha: float = 0.05) -> dict | None:
-    """THE REMEDY FOR A HOLD LONGER THAN THE STEP (Tane, 8 Dec 2026, after gate P1-G7 did not pass and its
+    """THE REMEDY FOR A HOLD LONGER THAN THE STEP (the owner, 8 Dec 2026, after gate P1-G7 did not pass and its
     cause was studied on noise: with so few dates neither the platform's t nor the Newey-West t is honest
     when holds overlap). "At 63 and 126 trading days: only dates whose holds do not overlap. The offset is
     fixed now, before any result: holds that start in the window's first month. The other offsets are shown

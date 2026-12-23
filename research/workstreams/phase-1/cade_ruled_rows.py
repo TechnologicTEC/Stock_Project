@@ -1,5 +1,5 @@
 """Adds CADE's 17 days to dividends_of_another_company.csv, from the rows of
-results/cade_by_ruling.json (`rows_for_a_table`). (Tane, 12 Dec 2026: "CADE:
+results/cade_by_ruling.json (`rows_for_a_table`). (the owner, 12 Dec 2026: "CADE:
 rule all 17 days the other company's, by SEC's dated lists: before October
 2021 the ticker CADE was Cadence Bancorporation's, so any dividend listed
 under CADE before then is not the member's. Cite the lists; record first; no
@@ -35,7 +35,7 @@ TABLE = HERE / "dividends_of_another_company.csv"
 EXPECTED = 17
 WHY = ("listed under the symbol while another company (Cadence Bancorporation, 0001614184) used the ticker: SEC's dated lists carry "
        "CADE under that number on 11 copies, 3 January to 1 November 2021, and under the member's (0001299939) from 1 December 2021; "
-       "the own company lists no dividend that day under its earlier ticker BXS. Tane 12 Dec 2026: 'rule all 17 days the other "
+       "the own company lists no dividend that day under its earlier ticker BXS. The owner 12 Dec 2026: 'rule all 17 days the other "
        "company's, by SEC's dated lists' (results/cade_by_ruling.json; {by})")
 
 

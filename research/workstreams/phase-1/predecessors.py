@@ -1,4 +1,4 @@
-"""The SEC company numbers of the PREDECESSOR companies (Tane, 4 Dec 2026;
+"""The SEC company numbers of the PREDECESSOR companies (the owner, 4 Dec 2026;
 HANDOFF step 4; before the coverage gate).
 
 Eleven names on today's lists were, for some of their member months in
@@ -7,7 +7,7 @@ Eleven names on today's lists were, for some of their member months in
 of today's company do not cover those months, so the earlier company's number
 is needed.
 
-The method is the one Tane set for the new names (CHANGELOG.md, 4 Dec 2026):
+The method is the one the owner set for the new names (CHANGELOG.md, 4 Dec 2026):
   - candidates BY NAME, former names included, against SEC's full name list
     (the exact name; then with legal words dropped; then SEC names containing
     it), widening only when a tier finds nothing;

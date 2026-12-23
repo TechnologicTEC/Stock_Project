@@ -1,4 +1,4 @@
-"""Two checks for a wrong share count, measured (Tane, 5 Dec 2026: "measure
+"""Two checks for a wrong share count, measured (the owner, 5 Dec 2026: "measure
 the share-count checks, and bring numbers before changing anything"). NOTHING
 IS CHANGED: no count is dropped, capped or corrected, and the universe table
 is not rebuilt. Written and committed before it is run.
@@ -15,7 +15,7 @@ count's neighbours are always there). A count is in the list once, in the
 order it became the rule's count. Its "rows" are the name-months of the
 universe that use it under the rule as it stands (200 days).
 
-TANE'S TWO CHECKS, each on a count C:
+THE OWNER'S TWO CHECKS, each on a count C:
   P  against the company's PREVIOUS count (the one before it in that list).
   A  against the company's AVERAGE count: the newest basic average count
      (us-gaap WeightedAverageNumberOfSharesOutstandingBasic, any period
@@ -39,7 +39,7 @@ evidence used is a count's two neighbours in the list:
                       it and the count after it agrees with C. A real change
                       (a merger, a large issue, a split the lab does not
                       know) or an error that lasts. NOT JUDGED: listed by
-                      name for Tane.
+                      name for the owner.
   no later count      C is the company's last count: not judged.
 The four known examples are looked up by name and each check's answer on
 them is printed, whatever the neighbours say.

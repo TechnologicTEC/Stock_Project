@@ -4,7 +4,7 @@ The known factors, read from the Kenneth French Data Library's files
 size, value, profitability, investment, momentum from the Kenneth French
 Data Library), so we know whether the 'alpha' is just a known factor").
 
-Tane, 12 Dec 2026, session 3: "A loader, tests first. Every report states
+The owner, 12 Dec 2026, session 3: "A loader, tests first. Every report states
 the download date, since the library revises past values: a known limit."
 
 THE FILES. Two, downloaded once on 7 December 2026 (UTC) by

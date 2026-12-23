@@ -1,5 +1,5 @@
 """The script that holds Alpaca's 41 listed dividends of SPY against the fund's own record
-(research/workstreams/phase-1/spy_record_check.py; Tane, 12 Dec 2026, session 4: "Stop and bring me ... any listed
+(research/workstreams/phase-1/spy_record_check.py; the owner, 12 Dec 2026, session 4: "Stop and bring me ... any listed
 dividend other than March 2016 and June 2018 that differs from the record"). The script is loaded without being run."""
 from __future__ import annotations
 

@@ -1,5 +1,5 @@
 """How many member months would a same-company join recover? A COUNT. NOTHING
-IS BUILT AND NO SERIES IS JOINED. (Tane, 7 Dec 2026: "Howmet: do not join the
+IS BUILT AND NO SERIES IS JOINED. (the owner, 7 Dec 2026: "Howmet: do not join the
 series yet. Measure first, without building: how many member months (returns
 and momentum) would a same-company join recover? Count AA 2016, ARNC/HWM 2020
 and any other case where a member's ticker passed to a company it spun off,

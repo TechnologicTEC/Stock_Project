@@ -1,5 +1,5 @@
 """What carrying NorthWestern Corp's filings on changes, COUNTED OVER EVERY
-MEMBER MONTH OF BOTH INDEXES. (Tane, 8 Dec 2026: "Yes, carry on NWE's earlier
+MEMBER MONTH OF BOTH INDEXES. (the owner, 8 Dec 2026: "Yes, carry on NWE's earlier
 filings, like APA and Bunge, but after WS00-H2016, before Phase 2"; 10 Dec,
 after the result: "(c) NorthWestern Corp's filings carried on".) Written and
 committed before it is run. NO PRICE, NO RETURN, NO SCORE, NO CALL.

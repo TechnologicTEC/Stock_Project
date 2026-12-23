@@ -1,4 +1,4 @@
-"""The check git runs before every push (Tane, 3 Dec 2026).
+"""The check git runs before every push (the owner, 3 Dec 2026).
 
 The repository is public. Before anything is sent, this reads every line the
 push would add, in every commit it would send, and blocks the push when a line

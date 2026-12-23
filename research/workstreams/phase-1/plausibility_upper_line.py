@@ -1,5 +1,5 @@
 """The plausibility check's upper line at $20 trillion instead of $6 trillion
-(Tane, 7 Dec 2026: "Measure the upper line at $20 trillion instead of $6
+(the owner, 7 Dec 2026: "Measure the upper line at $20 trillion instead of $6
 trillion (the largest real market cap is already $5.5 trillion). If it flags
 exactly the same name-months, adopt it and log it. If not, bring me the
 difference."). Written and committed before it is run.

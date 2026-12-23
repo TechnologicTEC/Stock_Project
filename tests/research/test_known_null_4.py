@@ -1,4 +1,4 @@
-"""P1-KNOWN-NULL-4 (Tane, 22 Dec 2026, his condition on Gate 1): its feature, by step 4 of the evaluate-factor skill, and its
+"""P1-KNOWN-NULL-4 (the owner, 22 Dec 2026, his condition on Gate 1): its feature, by step 4 of the evaluate-factor skill, and its
 run script, by steps 5 and 6. Made-up months and names: nothing here reads a price or a return."""
 from __future__ import annotations
 

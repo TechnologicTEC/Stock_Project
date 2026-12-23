@@ -1,5 +1,5 @@
 """Do the classes' cover-page counts add up to the quarter's average count on
-OLDER reports too? (Tane, 5 Dec 2026, about 4:50pm NZ: for the names with
+OLDER reports too? (the owner, 5 Dec 2026, about 4:50pm NZ: for the names with
 more than one class of share "use the quarter's average count, marked ...
 since it matched the class sum for 62 of 73. Check that agreement on a sample
 of older reports too.") A MEASUREMENT. Nothing is changed and the ruling is
@@ -8,7 +8,7 @@ not built by this. The sample rule is written here BEFORE any call.
 THE NAMES. The 73 names ruled "add the classes up" in
 share_class_rulings.csv: the ones whose classes' counts matched their average
 on their newest report. That this is "the group" is the lead's reading and
-is for Tane to confirm. Berkshire and Visa keep their own ratios and are not
+is for the owner to confirm. Berkshire and Visa keep their own ratios and are not
 sampled; the 16 names with no market cap are not sampled.
 
 THE SAMPLE, fixed from lists and filing dates only. No share count is read
@@ -52,7 +52,7 @@ WHAT IS MEASURED for each sampled month:
 A split between the day the cover describes and the average's period is not
 allowed for: it shows as a miss and is listed.
 NO PASS MARK IS SET HERE. Whether the agreement is good enough for the
-ruling is Tane's. Every sampled month is listed with its figures, and a
+ruling is the owner's. Every sampled month is listed with its figures, and a
 month that could not be measured says why (no report, no single data file,
 one count or none on the cover, no quarter's average in age).
 

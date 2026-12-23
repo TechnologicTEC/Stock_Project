@@ -1,11 +1,11 @@
 """
-Three CANDIDATE rules for accepting a new share-count level (Tane, 5 Dec 2026,
+Three CANDIDATE rules for accepting a new share-count level (the owner, 5 Dec 2026,
 about 4:50pm NZ; registry phase_1_decisions, share_count_acceptance). They are
 to be MEASURED. None is adopted, and nothing in the lab uses them.
 
   A  a jump is accepted once the other source agrees with it
   B  a jump is accepted once the company's next count confirms it
-  C  Tane's: a count that jumps beyond 2x or 0.5x of the last accepted count
+  C  the owner's: a count that jumps beyond 2x or 0.5x of the last accepted count
      is pending; until accepted, the last accepted count is used (still within
      200 days); accepted at once if a known split explains it or the other
      source agrees on that date; otherwise accepted when the next filing
@@ -248,7 +248,7 @@ def test_rule_b_accepts_an_error_that_is_repeated_and_then_holds_back_the_right_
     assert log[2]["count"]["value"] == JUL_WRONG["value"]
 
 
-# --- rule C: Tane's ----------------------------------------------------------------------------------------------
+# --- rule C: the owner's ----------------------------------------------------------------------------------------------
 
 def test_rule_c_accepts_a_jump_at_once_when_the_other_source_agrees_on_that_date():
     engine = [_count("2018-12-31", 100_000_000, "2019-01-28"), _count("2019-03-31", 249_000_000, "2019-04-27")]
@@ -292,7 +292,7 @@ def test_rule_c_does_not_take_a_second_jump_as_a_repeat_of_the_first():
     assert (log[-1]["what"], log[-1]["why"]) == ("pending", "far from the last accepted count")
 
 
-# --- Tane's change to rule C (5 Dec 2026, about 6:10pm NZ): a shell company's first real count ----------------------
+# --- the owner's change to rule C (5 Dec 2026, about 6:10pm NZ): a shell company's first real count ----------------------
 #     "After a company-number change, or a shell company's first real count, accept the first count at once."
 #     A walk is one company number's counts, so its first count is the first after a change of number.
 
@@ -350,7 +350,7 @@ def test_with_the_change_a_rule_still_uses_nothing_filed_after_the_day(rule):
         assert rules.state_on(then, day) == rules.state_on(full, day), f"rule {rule} on {day}"
 
 
-# --- Tane, 5 Dec 2026, about 7:25pm NZ: "A zero count is no count: never accepted, never the reference" ----------
+# --- the owner, 5 Dec 2026, about 7:25pm NZ: "A zero count is no count: never accepted, never the reference" ----------
 
 def test_a_zero_count_is_left_out_of_a_companys_counts_and_nothing_else_is():
     zero = _count("2019-04-25", 0, "2019-04-27")

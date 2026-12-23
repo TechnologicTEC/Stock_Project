@@ -7,7 +7,7 @@ description: "Use when a research workstream is about to test a candidate factor
 
 The rules are research/RULES.md and research/PROGRAM.md Section 6. This
 skill is the order of work. It adds no rule. If a step here and those two
-disagree, stop and ask Tane.
+disagree, stop and ask the owner.
 
 ## Before any number
 
@@ -232,7 +232,7 @@ cut off at the as-of day, the day before the month is entered.
     mind.
 11. If the report is stamped "suspect" (a mean rank IC of 0.10 or more,
     either sign), treat it as a bug until explained, and STOP: the second
-    index is not run until Tane rules, and the harness refuses it. Commit
+    index is not run until the owner rules, and the harness refuses it. Commit
     the run's files. The entry reads "suspect: with the lead", with the
     result in step 13's words and that report's path; the registry check
     names the report under any other status. The lead clears it in a
@@ -283,5 +283,5 @@ cut off at the as-of day, the day before the month is entered.
 14. Apply the materiality rule. An item that touches no member month in the
     test window, or moves no member hold by more than 1%, is recorded as a
     known limit, in your findings report under "Data". An item above that
-    line is brought to Tane; nothing is fixed before his word, and a fix is
+    line is brought to the owner; nothing is fixed before his word, and a fix is
     recorded with what it touches before it is made.

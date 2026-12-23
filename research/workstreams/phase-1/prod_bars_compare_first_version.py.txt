@@ -16,7 +16,7 @@ What is reported: the first and last day and the number of bars in each; on
 the days two places share, how many closes are the same to a hundredth of a
 cent; and the days one place has and the other has not.
 
-WHAT IT SETTLES FOR P1-G1 (Tane: "P1-G1 uses exactly that"):
+WHAT IT SETTLES FOR P1-G1 (the owner: "P1-G1 uses exactly that"):
   P1-G1 hands the engine, for a ticker, the scratch database's bars. For Q
   and SKYD that is "exactly what the monthly job gets" if (a) production's
   first stored day is the scratch database's first day, and (b) every close

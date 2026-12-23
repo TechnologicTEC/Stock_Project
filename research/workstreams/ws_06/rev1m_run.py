@@ -1,4 +1,4 @@
-"""WS06-REV1M's run, ONE INDEX A RUN, once each (registry ws_06.yaml; Tane, 23 Dec 2026: "register, commit and run WS06-REV1M
+"""WS06-REV1M's run, ONE INDEX A RUN, once each (registry ws_06.yaml; the owner, 23 Dec 2026: "register, commit and run WS06-REV1M
 only, by the skill to the letter"). Written and committed before it is run. The evaluate-factor skill's steps 5 and 6: its
 lines, nothing passed by hand, on the lab's scratch database, with no call. evaluate writes the run's record and its report
 itself (step 7).

@@ -10,7 +10,7 @@ Figures of history, overlap and turnover are from
 (`candidate_shapes.py`; it reads prices and no return). Figures of papers are
 from `literature/ws-06-additions.md` and `research/literature/ws-06-price.md`.
 
-## Tane's rulings on this list (23 Dec 2026)
+## The owner's rulings on this list (23 Dec 2026)
 
 Added after the list was committed. No definition below was changed.
 
@@ -102,7 +102,7 @@ setting nearest to large caps.
 6. **INDMOM.** Moskowitz and Grinblatt (1999). HXZ 0.68% a month, t 2.86. The
    papers weight an industry's names by size and use 20 to 49 industries.
    *Adds*: it scores the industry, not the stock. **A form of momentum**:
-   +0.35. **Its top fifth can be cut by ticker** (Tane, 23 Dec 2026): a whole
+   +0.35. **Its top fifth can be cut by ticker** (the owner, 23 Dec 2026): a whole
    industry has one value, and the harness orders equal values by name, so an
    industry that straddles the edge of a fifth is split by the alphabet. Its
    quintile, top fifth and turnover rows are read with that in mind.

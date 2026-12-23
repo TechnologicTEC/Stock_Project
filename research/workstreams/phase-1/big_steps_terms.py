@@ -1,7 +1,7 @@
 """(b) The 22 spin-offs of 2021-26: each event's RATE and SYMBOL, cited from
 the saved documents, checked against those documents character for
 character, and written as a terms table for the events that have both.
-(Tane, 10 Dec 2026: "(b) the 22 spin-offs of 2021-26 against the engine's
+(the owner, 10 Dec 2026: "(b) the 22 spin-offs of 2021-26 against the engine's
 factor (dry run with the call count first, for my go)".) Written and
 committed before it is run. No call, no price, no return, no score.
 
@@ -31,7 +31,7 @@ other event is listed in the result with what it lacks. Nothing is guessed
 and nothing is filled in.
 
 NOTHING IS APPLIED TO ANY SERIES. The first closes are another script's
-(big_steps_first_closes.py), after Tane's go.
+(big_steps_first_closes.py), after the owner's go.
 
     RESEARCH_DATA_ROOT=<the data folder> python research/workstreams/phase-1/big_steps_terms.py
 """

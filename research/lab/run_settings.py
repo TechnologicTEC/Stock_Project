@@ -1,5 +1,5 @@
 """
-A run's settings for either index (Tane, 12 Dec 2026: "build the module that
+A run's settings for either index (the owner, 12 Dec 2026: "build the module that
 makes a run's settings for either index, tests first, before Phase 2; the
 evaluate-factor skill uses it."; registry phase-1.yaml,
 decisions_added_12_dec_2026_late_morning).
@@ -29,13 +29,13 @@ WHAT IT GIVES (`for_index(index)` -> `Settings`):
                 price series: its return is missing and counted, and the
                 name is kept with the reason (`not_loaded`)
   load_price_only   the same from the split-adjusted closes, for the
-                price-only figure beside the headline (Tane, 14 Dec 2026,
+                price-only figure beside the headline (the owner, 14 Dec 2026,
                 1.2); its refused names are kept in `not_loaded_price_only`
   source        the lab's own source for a feature that reads prices or
                 filings (research.lab.loader.Lab), with the lab's corrected
                 company numbers; made once
   membership_table   the membership table's file name and SHA-256, which every
-                report prints (Tane, 20 Dec 2026, 2c)
+                report prints (the owner, 20 Dec 2026, 2c)
   lab_tables    the two tables the lab gives a feature that asks for them,
                 each held to its hash: SIC codes and SPY's closes
                 (research.lab.feature_tables; the owner, 23 Dec 2026)
@@ -119,14 +119,14 @@ class Settings:
     _made_as: object = field(default=None, init=False, repr=False)       # which object `for_index` made: a copy is another
 
     def is_the_labs_own(self) -> bool:
-        """Whether this is the very object `for_index` made. A copy of it, deep or not, is not (Tane, 14 Dec 2026: "the
+        """Whether this is the very object `for_index` made. A copy of it, deep or not, is not (the owner, 14 Dec 2026: "the
         lab's own object; a copy refused")."""
         return self.labs_own is True and self._made_as == id(self)
 
     def load_name(self, key: str) -> list:
         """A name's stretches for the returns door (fully adjusted closes), read once. A name the door cannot load has
         no price series: [] here, and the reason under `not_loaded`. A name with no price file (the door's [] answer)
-        is kept there too, with the reason "no price file" (Tane, 14 Dec 2026, 4.6: "Every report lists the names the
+        is kept there too, with the reason "no price file" (the owner, 14 Dec 2026, 4.6: "Every report lists the names the
         door refused, with the reasons; under "new_feature" any reason but "no price file" stops the run")."""
         if key not in self._stretches:
             try:
@@ -141,7 +141,7 @@ class Settings:
 
     def load_price_only(self, key: str) -> list:
         """A name's stretches of SPLIT-ADJUSTED closes, read once: the price-only figure beside the total-return
-        headline (Tane, 14 Dec 2026, his ruling 1.2 on report 01a: "Every report gives a price-only headline beside
+        headline (the owner, 14 Dec 2026, his ruling 1.2 on report 01a: "Every report gives a price-only headline beside
         the total-return one: a figure, no verdict"), read as the WS00-H2016 run read them. A name the door cannot
         load has [] here, and the reason under `not_loaded_price_only`, its own record beside `not_loaded`."""
         if key not in self._price_only:
@@ -203,7 +203,7 @@ class Settings:
                           carried=numbers.read_carried_on(_TABLES / "carried_on.csv"), facts_of=facts_of, **more)
 
     def controls(self) -> dict:
-        """THE FOUR CONTROLS (Tane, 12 Dec 2026, session 3: "run_settings hands it to every run. The incremental row
+        """THE FOUR CONTROLS (the owner, 12 Dec 2026, session 3: "run_settings hands it to every run. The incremental row
         regresses out those four."): the existing score's four factors as features that read the lab's control table
         (research.lab.controls), read once and held to the hash its result file names. {} where the settings name no
         control table (settings read from made-up tables). A table that is named and not there is an error."""
@@ -216,7 +216,7 @@ class Settings:
         return self._controls
 
     def spy_closes(self):
-        """SPY'S TOTAL-RETURN CLOSES by day, for the long-only figure over SPY (PROGRAM.md Section 6.2, item 4; Tane,
+        """SPY'S TOTAL-RETURN CLOSES by day, for the long-only figure over SPY (PROGRAM.md Section 6.2, item 4; the owner,
         12 Dec 2026, session 3: "Total return, as for members"): Alpaca's fully adjusted closes with the dividends ruled
         on 12 Dec 2026 (session 4) taken out, read once from the files the result names by their hashes, and only if
         that result says the check passed (research.lab.spy.from_result; the lab's own result is
@@ -293,11 +293,11 @@ class Settings:
         controls     {name: Feature}: what the incremental IC is measured beyond. None (nothing asked): the lab's four
                      controls, the existing score's factors from the control table (`controls`), under every purpose.
                      UNDER "new_feature" PASS NONE: the harness refuses a run whose controls are not the control table
-                     held to the hash its result names, any other controls and {} alike (Tane, 12 Dec 2026, session
+                     held to the hash its result names, any other controls and {} alike (the owner, 12 Dec 2026, session
                      4). Under the lead's purposes a run may pass controls of its own, or {} for none
         noise_seed   FOR THE LEAD'S PURPOSES ONLY (a run of the existing score): the seed of the run's noise bar; None:
                      no noise bar, and no verdict. Under "new_feature" pass none: the harness takes the seed from the
-                     feature's registry entry and refuses one passed by hand (Tane, 12 Dec 2026)
+                     feature's registry entry and refuses one passed by hand (the owner, 12 Dec 2026)
         tier_b       FOR THE LEAD'S PURPOSES ONLY: True: the run asks for a Tier B verdict too (both bars at 0.5%).
                      Under "new_feature" pass none: Tier B's bar is made in every run
         spy_closes   SPY's total-return closes by day. None (nothing asked): the lab's own (`spy_closes`)
@@ -308,14 +308,14 @@ class Settings:
                      only the panel's tables
         registry_folder   the registry files a new feature's entry is read from; None: the working copy's own
 
-        UNDER "new_feature" THE CONFIG IS EXACTLY WHAT THIS MAKES (Tane, 14 Dec 2026, his ruling on 6.2, 4.3, 4.2, 1.3
+        UNDER "new_feature" THE CONFIG IS EXACTLY WHAT THIS MAKES (the owner, 14 Dec 2026, his ruling on 6.2, 4.3, 4.2, 1.3
         and 6.7 of report 01a): "the protocol's months (months_in()), the four holds, a step of 21, the default minimum
         of names, and the working copy's own registry folder, control result, SPY closes, factor table, sectors, market
         caps and loader. Anything else is refused, not stamped." So under that purpose `months` must be months_in(),
         and only `source` (the lab's own, settings.source(), or none) and `tables` may be passed; anything else passed
         is refused (harness.NotTheLabsSettings). The Config carries these settings (`settings`), and the harness checks
         them against it, and that `for_index` made them. AT THE RUN the harness reads the files again (`for_index`),
-        refuses settings that differ (`differs`), and makes the run on the ones it read (Tane, 20 Dec 2026, 2c)."""
+        refuses settings that differ (`differs`), and makes the run on the ones it read (the owner, 20 Dec 2026, 2c)."""
         mine = {month.label: month for month in self.months}
         strangers = [month.label for month in months if mine.get(month.label) != month]
         if strangers:
@@ -334,7 +334,7 @@ class Settings:
                 by_hand.append("months (the protocol's are months_in(): every discovery and validation month)")
             if by_hand:
                 raise harness.NotTheLabsSettings(
-                    f"under {harness.NEW_FEATURE!r} a run's Config is exactly what run_settings makes (Tane, 14 Dec 2026, 6.2): "
+                    f"under {harness.NEW_FEATURE!r} a run's Config is exactly what run_settings makes (the owner, 14 Dec 2026, 6.2): "
                     f"{'; '.join(by_hand)} passed by hand. Make it with settings.config(settings.months_in(), purpose="
                     f"{harness.NEW_FEATURE!r}), with source=settings.source() for a feature that reads names. Nothing is made.")
         if spy_closes is None:
@@ -425,7 +425,7 @@ def _same(one, other) -> bool:
 
 def differs(given: Settings, fresh: Settings) -> list[str]:
     """[what of `given` is not what `fresh` holds, each "name (what it should be)"]; [] where nothing is. `fresh` is
-    settings just read from the files (Tane, 20 Dec 2026, his ruling 2c on report 01c: "the harness builds the lab's
+    settings just read from the files (the owner, 20 Dec 2026, his ruling 2c on report 01c: "the harness builds the lab's
     settings from the files itself at the run and refuses a Config that differs").
 
     Compared by value: everything `read` puts in a Settings; a method replaced on the object; and what `given` has read
@@ -480,7 +480,7 @@ def default_tables(index: str) -> dict:
 def for_index(index: str) -> Settings:
     """The lab's own settings for one index: its tables, the lab's price files, the calendar ended at the last
     complete month those files cover, and the months ruled to have no return. The only settings marked `labs_own`,
-    which a new feature's run must be made from (Tane, 14 Dec 2026, 6.2)."""
+    which a new feature's run must be made from (the owner, 14 Dec 2026, 6.2)."""
     tables = default_tables(index)
     files = prices.default_files()
     lines = Path(paths.must_exist(tables["market_days"])).read_text(encoding="utf-8").splitlines()

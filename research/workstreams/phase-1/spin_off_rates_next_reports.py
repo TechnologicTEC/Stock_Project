@@ -1,5 +1,5 @@
 """The distribution rate of three spin-offs left "as is", looked for in the
-PARENT'S NEXT QUARTERLY OR ANNUAL REPORT. (Tane, 8 Dec 2026: "Yes to reading
+PARENT'S NEXT QUARTERLY OR ANNUAL REPORT. (the owner, 8 Dec 2026: "Yes to reading
 filings for the 13 with no cited symbol, calls counted first.") It GATHERS
 passages for the lead to read and rules nothing. Written and committed before
 it is run.

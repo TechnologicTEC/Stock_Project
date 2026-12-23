@@ -1,5 +1,5 @@
 """The days on which the fully adjusted series of COR, DOC and CADE take out
-ANOTHER COMPANY'S dividend, by Tane's rulings of 12 Dec 2026, and what
+ANOTHER COMPANY'S dividend, by the owner's rulings of 12 Dec 2026, and what
 taking them out would touch. Written and committed before it is run. NOTHING
 IS FIXED HERE: no table and no series is changed.
 
@@ -55,7 +55,7 @@ THE RULE (research.lab.whose_dividends.rule_day, tested):
   THE ORDER   every day ruled THE OTHER COMPANY'S must be before every day
               ruled THE KEY'S OWN (research.lab.whose_dividends.in_order).
               If not, STOP for that key: no rows for a table.
-A day that is NOT SETTLED is listed for Tane and is not in the table.
+A day that is NOT SETTLED is listed for the owner and is not in the table.
 
 SAID BEFORE THE RUN (the changelog entry named above): for COR, if the rule
 works as he means it, the 22 days ruled the other company's on 11 Dec and
@@ -106,7 +106,7 @@ from research.lab0 import guard  # noqa: E402
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "results" / "other_companys_dividends_by_ruling.json"
 KEYS = ("COR", "DOC", "CADE")
-THE_OTHER_COMPANYS_KEY = {"COR": "COR@2021-12-28"}            # whose own closes the step is held to (Tane, 12 Dec 2026, of COR)
+THE_OTHER_COMPANYS_KEY = {"COR": "COR@2021-12-28"}            # whose own closes the step is held to (the owner, 12 Dec 2026, of COR)
 EXPECTED_MATCH = {"COR": {"reading": whose.CONFIRMED},
                   "DOC": {"reading": whose.BETWEEN, "days": {whose.OWN: 0, whose.SHARED: 0, whose.OTHERS: 17},
                           "own_ex_days": {whose.ONCE: 31, whose.NO_STEP: 0, whose.ANOTHER_SIZE: 2, whose.CANNOT_TELL: 0},
@@ -290,7 +290,7 @@ def main() -> int:
              "member_months_whose_hold_contains_the_day": {
                  index: {hold: one["member_months"] for hold, one in found["by_hold"].items()}
                  for index, found in touched("CADE", [missing_day], {missing_day: 1.0}, members, market).items()},
-             "fixed": False, "why": "a known limit (Tane, 12 Dec 2026): under the existing limit on dividends missing from Alpaca's list"}
+             "fixed": False, "why": "a known limit (the owner, 12 Dec 2026): under the existing limit on dividends missing from Alpaca's list"}
 
     out = {"run": engine_pin.stamp(), "rule": "this script's docstring, committed before the run",
            "what_this_is": "price levels (the adjusted close against the close as traded on the same day, on two days) and a count from days; "

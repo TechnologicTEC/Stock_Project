@@ -1,5 +1,5 @@
 """DOES ANY RETURN CROSS FROM ONE OF LINDE'S TWO PRICE FILES TO THE OTHER OVER
-THE EX-DAY OF ITS DIVIDEND LISTED TWICE? A count from days alone. (Tane, 10
+THE EX-DAY OF ITS DIVIDEND LISTED TWICE? A count from days alone. (the owner, 10
 Dec 2026: "Linde: correct the rule's words to 'in the file that holds the
 ex-day' ... Confirm no return crosses from one of Linde's two price files to
 the other over the ex-day. Run it a fifth time.") Written and committed
@@ -30,7 +30,7 @@ SHOWN BESIDE: the trading days and the calendar days from J0 to E, against
 the longest hold (252 trading days) and the look-back.
 
 "CONFIRMED" means every count is zero. If any is not: STOP, the level check
-is not run again, and it goes to Tane.
+is not run again, and it goes to the owner.
 
 Days only. No price is read and no return. No call: the whole run is inside
 research.lab.pull.no_network().

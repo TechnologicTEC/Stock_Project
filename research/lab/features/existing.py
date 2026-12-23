@@ -124,7 +124,7 @@ _MADE: list[Feature] = []                     # every feature `features` has mad
 
 
 def is_own(feature) -> bool:
-    """Whether this is one of the existing score's own features: one that `features` made, the object itself. (Tane,
+    """Whether this is one of the existing score's own features: one that `features` made, the object itself. (the owner,
     12 Dec 2026: "The other purposes accept only the existing score's own features (features/existing); any other
     feature under another purpose is refused, so no new feature can skip the registry.") A feature that carries an
     existing feature's label, or is put together again from its parts, is not one of them."""

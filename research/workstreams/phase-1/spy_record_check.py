@@ -1,5 +1,5 @@
 """Alpaca's 41 listed dividends of SPY held against the fund's own record.
-Tane, 12 Dec 2026, session 4: "Hold ALL of Alpaca's 41 listed dividends
+The owner, 12 Dec 2026, session 4: "Hold ALL of Alpaca's 41 listed dividends
 against that record, not only the two quarters, and bring me any other that
 differs"; and, with his go: "Stop and bring me ... any listed dividend other
 than March 2016 and June 2018 that differs from the record"; "Do not work
@@ -26,7 +26,7 @@ does not hold is NOT LISTED.
 WHAT LETS THE WORK CARRY ON (`what_follows`): no listed dividend differs; the
 record holds exactly one distribution not listed in March 2016 and exactly
 one in June 2018, and no other; no capital gain stands beside a
-distribution inside the bars. ANYTHING ELSE STOPS IT and is brought to Tane.
+distribution inside the bars. ANYTHING ELSE STOPS IT and is brought to the owner.
 Nothing is taken out by this script.
 
 THE TOTALS, shown beside, with no pass mark. spy_stated_totals.csv holds the

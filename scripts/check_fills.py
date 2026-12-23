@@ -21,7 +21,7 @@ One run breaks that, and it is not a bug in the fill: the pre-market run (an
 four of five morning runs in the week to 24 Sep landed AFTER the New York open
 and filled mid-session. AMD came in 3.16% above the open that way. Measured
 against the open those read as terrible fills; measured against the price when
-the order was actually placed they are fine. Tane's call, 25 Sep: leave both the
+the order was actually placed they are fine. The owner's call, 25 Sep: leave both the
 schedule and this grading as they are, and read a flagged morning fill as a late
 run rather than a routing fault. Check the run's start time before believing it.
 
@@ -74,7 +74,7 @@ OK, WIDE, IMPOSSIBLE, UNGRADED = "ok", "wide", "impossible", "ungraded"
 INTRADAY = "intraday"
 
 # How long after the opening bell a fill can still be called an opening fill.
-# One minute, not five (Tane, 16 Oct 2026). Alpaca's paper simulator has no
+# One minute, not five (the owner, 16 Oct 2026). Alpaca's paper simulator has no
 # opening auction: it fills from live prices after the bell, half of the 38
 # opening fills to date within 2 seconds, but some 3-4.5 minutes later, by
 # which point a busy open had moved the stock 0.6-2.3% (HPE 09:33:13, FSLR

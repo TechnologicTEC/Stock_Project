@@ -1,6 +1,6 @@
 """A dividend Alpaca lists at an amount different from the filing: what the
 series carries on the day, what one dividend of the FILED amount would take
-out, and what putting the filed amount in would touch. (Tane, 12 Dec 2026:
+out, and what putting the filed amount in would touch. (the owner, 12 Dec 2026:
 "MAC: a general rule, recorded first: where Alpaca lists a dividend at an
 amount different from the filing, and the filing is cited, the filed amount
 is used. MAC's 21 April 2020: $0.50.") Written and committed before it is

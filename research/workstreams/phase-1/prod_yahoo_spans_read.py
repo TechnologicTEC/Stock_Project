@@ -1,4 +1,4 @@
-"""The bars production stores under the source "yfinance" (Tane, 8 Dec 2026:
+"""The bars production stores under the source "yfinance" (the owner, 8 Dec 2026:
 "The 1,004 Yahoo bars in production: look, with one read-only statement
 through prod_read, counted first: the four tickers, each one's first day,
 last day and count, never the rows. Say whether they came from the engine's

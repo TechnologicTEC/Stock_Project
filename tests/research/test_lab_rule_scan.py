@@ -1,5 +1,5 @@
 """
-Scans that hold the research code to Tane's rules (Tane, 14 Dec 2026, his
+Scans that hold the research code to the owner's rules (the owner, 14 Dec 2026, his
 rulings on report 01a, carried out in session C1). Each scan reads the SOURCE
 of files; nothing of the project is imported or run. Each is tested here on a
 small made-up tree, and then on the working copy itself.
@@ -104,7 +104,7 @@ def test_no_feature_module_of_the_working_copy_opens_a_file():
 
 
 # --- 2d on report 01c: a feature module never reaches behind its view ---------------------------------------------------------
-# Tane, 20 Dec 2026: "The feature scan names _panel and any view._ in a feature module."
+# The owner, 20 Dec 2026: "The feature scan names _panel and any view._ in a feature module."
 
 @pytest.mark.parametrize("text, says", [
     ("def compute(view, as_of):\n    return view._panel.tables['x']\n", "view._panel"),
@@ -136,7 +136,7 @@ def test_no_feature_module_of_the_working_copy_reaches_behind_its_view():
 
 
 # --- 4.7 and 1.4: the scans cover research/workstreams/** -------------------------------------------------------------------
-# Tane, 14 Dec 2026: "4.7, 1.4: The scans cover research/workstreams/** and catch any write into a results folder, and a
+# The owner, 14 Dec 2026: "4.7, 1.4: The scans cover research/workstreams/** and catch any write into a results folder, and a
 # script with neither the scratch start nor no_network." 1.4 names his two code rules tested on the Phase 1 folder only:
 # "Make every result file refuse to overwrite" and "A dry run makes no network call, with a test".
 
@@ -206,7 +206,7 @@ def test_a_script_with_a_dry_run_that_does_not_start_it_with_no_network_is_named
 
 
 # THE RECORDS AS THEY RAN. Phase 0's scripts (ws-00) were written before the lab and its doors, and a few Phase 1 scripts
-# before these rules; they ran once and are records. They are NOT changed here, as with the price-source scan (Tane, 8 Dec
+# before these rules; they ran once and are records. They are NOT changed here, as with the price-source scan (the owner, 8 Dec
 # 2026: "The 24 Phase 0 scripts: leave them as they ran. Any one run again in Phase 1 gets the import line then"). THE
 # LEAD'S READING, his to change: the same holds for these scans. Each list was copied from the scan's own output on the
 # working copy on 14 Dec 2026 (session C1), and can only shrink: a script that is not in it fails, and so does a name left
@@ -225,7 +225,7 @@ WRITES_INTO_RESULTS_AS_THEY_RAN = _named("phase-1", "ws00_h2016_run") | _named("
     raw_numbers_parts s1_split_test setup_scratch snapshot_sizes splice_effect step4_panel_tests step4_rescored_tests
     survivorship_column_c survivorship_stage2 survivorship_stage34""")
 # 26: 24 of Phase 1 and 2 of Phase 0. check_report_numbers.py was the 27th, run at every session's start: brought in line
-# and off the list (Tane, 14 Dec 2026, his word on C1's reading 4: "yes, bring it in line (with pull.no_network(): around
+# and off the list (the owner, 14 Dec 2026, his word on C1's reading 4: "yes, bring it in line (with pull.no_network(): around
 # its main), tests first; it comes off the list"; tests/research/test_check_report_numbers_no_network.py).
 WITHOUT_A_START_AS_THEY_RAN = _named("phase-1", """
     average_fallback_check build_universe corrections_together_effect count_restated_early
@@ -252,7 +252,7 @@ def test_the_records_lists_hold_what_the_scans_found_on_14_dec():
 
 
 # --- 3.3: a script that asks the engine for bars runs inside no_network ------------------------------------------------------
-# Tane, 14 Dec 2026, 3.3: "Any script that asks the engine for bars runs inside no_network." His answer that day: "A scan for
+# The owner, 14 Dec 2026, 3.3: "Any script that asks the engine for bars runs inside no_network." His answer that day: "A scan for
 # 3.3's rule: yes, in session C with the other scans."
 
 ENGINE = {"engine/__init__.py": "", "engine/price_history.py": "from engine import cache\n", "engine/cache.py": "",
@@ -306,7 +306,7 @@ def test_no_network_on_a_dry_run_alone_is_not_no_network(tmp_path):
 # --- 6.7: what a workstream's own files may not pass by hand -----------------------------------------------------------------
 # Report 01a, 6.7, suggested: a scan over the workstreams' folders that fails on any purpose but "new_feature" and on
 # freeze=, registry_folder=, control_result=, _MADE, is_own or a hand-built harness.Config(; with run= (4.4). Session B2
-# added labs_own, settings=, refused_names=, _RUNS and dataclasses.replace( on a Config. Tane, 14 Dec 2026, C1: "the scans
+# added labs_own, settings=, refused_names=, _RUNS and dataclasses.replace( on a Config. The owner, 14 Dec 2026, C1: "the scans
 # of 6.1, 6.7 (with B2's additions)". A workstream's own files are the folders PROGRAM.md Section 9 gives it that hold code.
 
 @pytest.mark.parametrize("text, says", [
@@ -359,7 +359,7 @@ def test_no_workstreams_file_of_the_working_copy_passes_a_setting_by_hand():
     assert rule_scan.passed_by_hand(REPO) == {}
 
 
-# --- the freeze's one place (Tane, 14 Dec 2026, his word on session B1's first reading) -------------------------------------
+# --- the freeze's one place (the owner, 14 Dec 2026, his word on session B1's first reading) -------------------------------------
 # "a scan fails if any file under research/workstreams/ names phase-3.yaml or P3-FREEZE."
 
 @pytest.mark.parametrize("name, text", [("research/workstreams/ws_06/run.py", "FREEZE = 'research/registry/phase-3.yaml'\n"),

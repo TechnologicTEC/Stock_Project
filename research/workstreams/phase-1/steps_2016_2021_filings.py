@@ -1,5 +1,5 @@
 """What each step of 10% or more with nothing listed IS, read in the company's
-own filings: January 2016 to August 2021. (Tane, 8 Dec 2026: "Yes: read the
+own filings: January 2016 to August 2021. (the owner, 8 Dec 2026: "Yes: read the
 seven steps and AIV in filings before the test, calls counted with the
 function that fetches.") It GATHERS passages for the lead to read. It rules
 nothing and fixes nothing: what each is, is said by hand with the filing's

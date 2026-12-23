@@ -1,13 +1,13 @@
 # Phase 1 report: the Factor Lab
 
 Written 12 Dec 2026 by the lead session, on branch `research/phase-1`, by
-the plan Tane approved that day (`research/plans/phase-1-report-plan.md`).
+the plan the owner approved that day (`research/plans/phase-1-report-plan.md`).
 Every figure here is copied from a result file or the registry, and Section
 12 says how each was checked. Result files are in
 `research/workstreams/phase-1/results/` unless a path is given. Nothing here
 is financial advice.
 
-Changed later on 12 Dec 2026, on Tane's answers after his read: one sentence
+Changed later on 12 Dec 2026, on the owner's answers after his read: one sentence
 of Section 0, a line of Section 1, Section 5 (what the registry fixed to be
 said with the result) and Section 7 (the limits that bear on the test).
 Sections 9 to 11 describe three drafts as waiting for him. He has since
@@ -75,7 +75,7 @@ answered: approved with changes. What became of them is in
    score that works. They start from a tool that is hard to fool, and from
    a null result that was registered before it was run.
 4. **The site should stop calling the score validated.** That is a
-   production change, and it is Tane's. It is on the Phase 4 list. Nothing
+   production change, and it is the owner's. It is on the Phase 4 list. Nothing
    of production was changed or read for this report.
 
 ## 2. What was built
@@ -119,7 +119,7 @@ what it refuses to do.
 | `features/existing`, `loader`, `engine_pin` | The four existing factors and the composite, scored by the engine's own code, with the engine's version pinned | A run on a changed engine or sector rule stops |
 | `harness` | `evaluate(feature, config)`: every metric of `PROGRAM.md` Section 6.2 in one report | A new feature on a lockbox month; a mean rank IC of 0.10 or more is stamped "suspect: treat as a bug until explained" |
 | `stats`, `placebo`, `calibration` | The rank IC, an honest t, the exact Student's bar, the noise bar | "Never 1.96"; a figure with no noise bar gets no verdict |
-| `run_settings` | A run's settings for either index: its months, members, sectors, market caps and loader, and the harness's `Config` from them (built 12 Dec, on Tane's word, so that every workstream runs on the same months and members) | An index the lab does not have; a universe table that does not hold the membership's names |
+| `run_settings` | A run's settings for either index: its months, members, sectors, market caps and loader, and the harness's `Config` from them (built 12 Dec, on the owner's word, so that every workstream runs on the same months and members) | An index the lab does not have; a universe table that does not hold the membership's names |
 
 **The records**
 
@@ -147,14 +147,14 @@ accepted range where it has one. No range was changed after a run.
 | P1-G6 | The lock on 2016-2021 holds until the one-time test has a result | PASSES. 543 of 543 refused; with a result recorded, 56 of 56 allowed. `gate_checks.json` |
 | P1-G7 | Of 400 pure-noise features, about 5% clear the bar (12 to 29 accepted) | **DID NOT PASS.** At 63 trading days plain noise cleared 0 times by the platform's t and sticky noise 40 times by the Newey-West t. It stays failed on the record. Section 4 has its cause and the remedy. `gate_checks.json` |
 | P1-C1 | The lab's returns door gives Phase 0's total returns | PASSES on its third run (4 Dec) and again on 7 Dec. `returns_match_phase0.json` |
-| P1-C2 | For each listed split, does the filed share count move by the factor? | A count for Tane's ruling, with no pass mark: of 197 events, 133 follow and 21 do not. `split_list_count.json` |
-| P1-C3 | The wrapped factors give Phase 0's saved panels | Run 1 PASSES: no value differs. Run 2: 318 and 232 rows differ where 318 and 233 were expected; Tane ruled that 318 and 232 stand. `wrapped_match_phase0.json` |
+| P1-C2 | For each listed split, does the filed share count move by the factor? | A count for the owner's ruling, with no pass mark: of 197 events, 133 follow and 21 do not. `split_list_count.json` |
+| P1-C3 | The wrapped factors give Phase 0's saved panels | Run 1 PASSES: no value differs. Run 2: 318 and 232 rows differ where 318 and 233 were expected; the owner ruled that 318 and 232 stand. `wrapped_match_phase0.json` |
 | P1-G8 | The noise bar, checked on fresh noise at 21, 63 and 126 trading days | PASSES. Fresh features that clear both bars: plain 19, 24 and 18; sticky 15, 21 and 20 (12 to 29 accepted). `p1g8_placebo_bar.json` |
 | P1-C4 | The faster way of scoring noise gives the exact way's figures | PASSES. Largest difference 1.6e-15, on 400 features; 9.5 seconds where the exact way took 233. `p1c4_faster_path.json` |
 | P1-G9 | The noise bars of the split rows and the incremental row, on fresh noise | PASSES. Fresh sticky features that clear both: 26, 16 and 21; plain 14, 14 and 11. `p1g9_row_bars.json` |
 | P1-G10 | Tier B's noise bar at 0.5%, from 20,000 noise features, on fresh noise | PASSES. Of 4,000 fresh features, sticky 17 and plain 8 clear both bars. The Student's bar at 0.5% is 2.8707; the noise bar is 3.2405. `p1g10_tier_b_bar.json` |
 
-*Added 14 Dec 2026, on Tane's rulings on the audit (report 01a, 3.1 to
+*Added 14 Dec 2026, on the owner's rulings on the audit (report 01a, 3.1 to
 3.5):* no gate is run again. Each gate's figures above are the door's at
 the commit it ran on; rulings of 8 to 12 Dec changed the door's tables
 after, and a few counts move by 1 or 2 when a gate's script is run again,
@@ -169,12 +169,12 @@ Four times the way of working found something that the work itself had
 missed. Each is on the record with what it would have cost.
 
 **1. A fresh reader found that a check counted the wrong thing** (10 Dec).
-Before the one-time test ran, Tane had a session that had seen none of the
+Before the one-time test ran, the owner had a session that had seen none of the
 work compare the run script with the registered text, line by line, reading
 no data. It listed 17 points. The largest: the check on momentum counted "no
 momentum score at all", where the registered words meant "no twelve-month
 momentum". By the first reading 2 of 68 months had momentum missing; by the
-second 13 of 68, 19.1%, against a line of "more than 20%". Tane ruled which
+second 13 of 68, 19.1%, against a line of "more than 20%". The owner ruled which
 reading stood before any data was read.
 
 **2. A second fresh reader found a fault that would have cost six hours**
@@ -187,7 +187,7 @@ it: it ran on months where the registry is not read.
 Dec). Stage 2 of the one-time test stopped with an error before it wrote
 any result. It asked for something only stage 1 had set up. The smoke had
 run both stages in one process, so its stage 2 found what its stage 1 had
-left in memory. No figure was seen. The fix was made on Tane's word, stage 1
+left in memory. No figure was seen. The fix was made on the owner's word, stage 1
 was run again and matched the first run value for value (3,041 values, 0
 differences), and only then did stage 2 run.
 
@@ -199,7 +199,7 @@ measurement on the real returns then showed a second fault at 21 trading
 days: of 4,000 sticky noise features, 290 clear the Student's bar, 7.25%
 (6.47% to 8.10%), where 5% is honest. A sticky feature is one number a name
 that hardly changes, which is what a real factor looks like. So the
-Student's bar alone lets too much through. THE REMEDY, Tane's ruling: a
+Student's bar alone lets too much through. THE REMEDY, the owner's ruling: a
 figure must clear BOTH the Student's bar and the noise bar, the |t| that 5%
 of such noise is beyond on the same names, months and returns. Gates P1-G8,
 P1-G9 and P1-G10 check that bar on fresh noise. P1-G7 stays failed on the
@@ -252,7 +252,7 @@ clears a bar in either index: valuation +0.0113 (t 0.55) and +0.0068 (t
 0.37); momentum -0.0230 (t -0.91) and -0.0236 (t -1.05). Entered from
 February 2017, when twelve-month momentum exists: +0.0025 (t 0.14) and
 -0.0119 (t -0.73). The S&P 400's sector-neutral figure is -0.0246 (t
--2.06). It is a secondary figure, it carries no verdict, and by Tane's word
+-2.06). It is a secondary figure, it carries no verdict, and by the owner's word
 it gets no follow-up of any kind on this window.
 
 **How many such figures there were, beside that t of -2.06.** The run gave
@@ -292,7 +292,7 @@ figures, and 1.2 by chance.
   is in the window on a composite of two factors, growth and profitability.
   It is scored on 31 December 2015, the day before the first bar, so no
   name has a valuation or a momentum score that month. By the registered
-  words it passes the gates, and it stands as registered (Tane, 10 Dec
+  words it passes the gates, and it stands as registered (the owner, 10 Dec
   2026)."
 - *What a pass would have been.* Fixed at registration on 3 Dec: "A pass is
   SUPPORTING EVIDENCE. It is not a clean holdout". Said with the result: "A
@@ -330,7 +330,7 @@ as it was ruled on.
 | **Another company's dividends in a series,** where a ticker changed hands | The other company's dividends are put back | `dividends_of_another_company.csv`, 196 days: BNY 122, DOC 33, COR 24, CADE 17 |
 | **A dividend listed at another amount than the filing's** | Where the filing is cited, the filed amount is used | `dividends_at_the_filed_amount.csv`, 1 day: Macerich, 21 April 2020, listed 1.40 and 0.50, filed 0.50 |
 
-**What 12 Dec added,** on Tane's rulings of that day:
+**What 12 Dec added,** on the owner's rulings of that day:
 
 - *Eight spin-off days* got their close and the engine's factor: GE's day of
   25 February 2019 (Wabtec) and seven of 2021-26. Nine Alpaca calls, made at
@@ -346,18 +346,18 @@ as it was ruled on.
 to the closes as traded: an adjusted close against the close as traded on
 the same day, on two days, never a return. It has been run 15 times. Run 9
 failed on one row and run 10 on three; the check's words were corrected on
-Tane's word, not the door. The fifteenth run passes: 26 spin-off rows, 196 days of
+the owner's word, not the door. The fifteenth run passes: 26 spin-off rows, 196 days of
 another company's dividends, 46 doubled dividends and 1 filed amount, with
 no row failed (`price_door_level_check.json`). One row is listed beyond
 rounding, Silgan's of 30 May 2017, a known limit.
 
 *Added 14 Dec 2026:* the level check was run a sixteenth time, inside
-`no_network`, after two tables' rows were repaired on Tane's rulings on
+`no_network`, after two tables' rows were repaired on the owner's rulings on
 report 01a (2.5). It passes with every figure the same as the fifteenth
 run's. `price_door_level_check.json` is now the sixteenth run's file; the
 fifteenth's is `price_door_level_check_run15.json`.
 
-**Data clean-up for Phase 1 stops here** (Tane, 11 Dec). Anything found
+**Data clean-up for Phase 1 stops here** (the owner, 11 Dec). Anything found
 later goes through the materiality rule during Phase 2: an item that touches
 no member month, or moves no member hold by more than 1%, is recorded as a
 known limit; anything above that line is brought to him.
@@ -370,8 +370,8 @@ changelog.
 
 | What | How big | Why it was left |
 |---|---|---|
-| Alpaca's dividend list misses some special dividends, and the adjusted series follows the list | Cracker Barrel 2016 to 2019; Ford in early 2016. Of 10,388 filed dividends or years checked, 249 were flagged (2.4%), and a planted miss is seen only about 6 times in 10 | Tane, 4 Dec: no series is patched from filings. A missing dividend understates a payer's return |
-| Cadence Bank's own dividend of 14 December 2021 is not in the series | 0.20 a share, 0.69% of the close. One S&P 400 hold of 21 days | Tane, 12 Dec: a known limit |
+| Alpaca's dividend list misses some special dividends, and the adjusted series follows the list | Cracker Barrel 2016 to 2019; Ford in early 2016. Of 10,388 filed dividends or years checked, 249 were flagged (2.4%), and a planted miss is seen only about 6 times in 10 | the owner, 4 Dec: no series is patched from filings. A missing dividend understates a payer's return |
+| Cadence Bank's own dividend of 14 December 2021 is not in the series | 0.20 a share, 0.69% of the close. One S&P 400 hold of 21 days | the owner, 12 Dec: a known limit |
 | The rule for a dividend listed at another amount than the filing is used for one day only | Macerich, 21 April 2020 | Data clean-up for Phase 1 stops; no other day was looked for |
 | The lab's LIST of dividend events is matched by symbol | For a renamed company it lacks what was paid under the earlier ticker; for BNY, COR, DOC and CADE it holds another company's rows | Nothing the harness reads uses the list. A dividend feature must not, for these keys |
 | Technip Energies' spin-off of 16 February 2021 is left as Alpaca has it | One S&P 500 hold of 21 days; it cannot be shown to be under 1% | Its first close is in Paris, and no free source gives it |
@@ -387,7 +387,7 @@ changelog.
 (Section 5) is read with these. Each is a line of the result file's own
 list, `said_with_the_result` in `results/ws00_h2016.json`: 22 lines, fixed
 to be said with the result. That list is the full one. These five are the
-ones Tane asked to have here.
+ones the owner asked to have here.
 
 | What | How big |
 |---|---|
@@ -409,7 +409,7 @@ test (`data_check_2016_2021_sort.json`).
   steps where nothing is listed: a company whose ticker changed, in the
   months before the change. The list was asked by today's symbols and holds
   nothing a company paid under an earlier one.
-- **What was above the line** was brought to Tane and fixed on his rulings
+- **What was above the line** was brought to the owner and fixed on his rulings
   of 11 and 12 Dec: two keys that each stood for two companies (Section 6),
   another company's dividends in four series, a dividend carried twice,
   and two days read in a filing (Macerich and GE).
@@ -419,7 +419,7 @@ The result of `WS00-H2016` stands with the data it ran on.
 ## 9. The evaluation protocol, to be frozen
 
 `PROGRAM.md` Section 6 says it is "frozen once Phase 1 ends" and that a
-change needs Tane's written approval. Phase 1 made rulings that the harness
+change needs the owner's written approval. Phase 1 made rulings that the harness
 now enforces and the section does not yet say. The draft that writes them
 in, each with its date and where it is recorded, is
 `research/plans/section-6-frozen-draft.md`. In short:
@@ -438,7 +438,7 @@ in, each with its date and where it is recorded, is
 
 ## 10. For Phase 2
 
-*Added 14 Dec 2026, on Tane's ruling 6.8 on the audit (report 01a): this
+*Added 14 Dec 2026, on the owner's ruling 6.8 on the audit (report 01a): this
 section was written on 12 Dec, before the skill and the prompt were
 saved.* What is saved, and where: the skill is saved at
 `.claude/skills/evaluate-factor/SKILL.md`; the workstream prompt is
@@ -448,7 +448,7 @@ where a workstream writes is `PROGRAM.md` Section 9; Tier B's bar is made
 in every new feature's run, not only when a run asks for it. The skill is
 brought in line with his rulings of 14 Dec in a later session (C).
 
-*The next two bullets were reworded on 22 Dec 2026, on Tane's ruling 4 on
+*The next two bullets were reworded on 22 Dec 2026, on the owner's ruling 4 on
 report 01c: they still called the skill and the prompt drafts.*
 
 - **The `evaluate-factor` skill** is saved at
@@ -462,7 +462,7 @@ report 01c: they still called the skill and the prompt drafts.*
   WS-01 to WS-15 and `methods.md` for every session.
 - **One call gives a run's settings for either index.** The harness takes
   one index's months, members, loader, sectors and market caps. Until 12
-  Dec those were put together in two Phase 1 scripts. On Tane's word they
+  Dec those were put together in two Phase 1 scripts. On the owner's word they
   are now one tested module, `research.lab.run_settings`. On the real tables
   it gives, for the S&P 500, exactly what every gate of Phase 1 ran on
   (`run_settings_check.json`), and for each index 132 months: 70 of
@@ -470,7 +470,7 @@ report 01c: they still called the skill and the prompt drafts.*
 - **What the workstreams start from.** Not a score that works. A tool that
   is hard to fool, and a null result that was registered before it was run.
 
-## 11. The Phase 4 list, and what waits for Tane
+## 11. The Phase 4 list, and what waits for the owner
 
 **The Phase 4 list** (`research/registry/ws-00.yaml`, `phase_4_list`) holds
 13 production items found on the way. None was changed, and production was
@@ -488,11 +488,11 @@ not read from this working copy.
 9. A spin-off that no list holds: momentum reads the day as a fall.
 10. A ticker another company used before (COR, DOC, BNY).
 11. A parent whose prices refresh weekly misses its spin-off adjustment.
-12. **The site should stop calling the score validated** (Tane, 12 Dec).
+12. **The site should stop calling the score validated** (the owner, 12 Dec).
 13. A dividend listed at another amount than the filing (Macerich), and
     the earlier company's dividends in CADE's series.
 
-*Added 14 Dec 2026, on Tane's rulings on the audit (report 01a, 7.6 and
+*Added 14 Dec 2026, on the owner's rulings on the audit (report 01a, 7.6 and
 8.1 to 8.7):* dated additions to items 3, 9, 10 and 11, nothing above them
 edited, and three more items. The list now holds 16:
 
@@ -501,18 +501,18 @@ edited, and three more items. The list now holds 16:
 16. The research folder in the site's image (`research/` in
     `.dockerignore`).
 
-*Added 22 Dec 2026, on Tane's ruling on the check before the merge:* one more
+*Added 22 Dec 2026, on the owner's ruling on the check before the merge:* one more
 item, so the list holds 17:
 
 17. A workflow that runs the tests on every push, on a branch of its own.
 
-*Added 23 Dec 2026, on Tane's word:* item 17 was built on 22 Dec, ahead of
+*Added 23 Dec 2026, on the owner's word:* item 17 was built on 22 Dec, ahead of
 Phase 4. Two more items, so the list holds 19:
 
 18. Remove the fallback for an exchange alpaca-py does not know.
 19. One locked set of package versions for this PC, GitHub and the Space.
 
-**What waits for Tane**
+**What waits for the owner**
 
 1. **The three drafts** in `research/plans/`: Section 6 as it would be
    frozen, prompt 11.2 refreshed, and the `evaluate-factor` skill. None is

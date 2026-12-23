@@ -1,7 +1,7 @@
 """The terms of the 7 spin-offs of 2021-26 that were read further on 11 Dec
 2026, and of GE's day of 25 February 2019: each event's RATE and SYMBOL, each
 sentence held against its saved document character for character, written
-as two terms tables. (Tane, 12 Dec 2026: "The nine Alpaca calls: go. Dry runs
+as two terms tables. (the owner, 12 Dec 2026: "The nine Alpaca calls: go. Dry runs
 with their counts first."; the hand-over of 11 Dec: "a terms table for the
 seven, each sentence checked against its saved document as big_steps_terms.py
 does".) Written and committed before it is run. No call, no price, no
@@ -19,7 +19,7 @@ EVENTS. This script trusts none of it:
   - a rate written as a decimal must be in its own sentence as written; a
     rate in words ("for every two and a half shares") was read by the lead
     against its fraction, and is marked so.
-  - TWO RATES ARE MULTIPLIED only for FLEX and BDX (Tane, 11 Dec 2026: "two
+  - TWO RATES ARE MULTIPLIED only for FLEX and BDX (the owner, 11 Dec 2026: "two
     cited rates may be multiplied where the filing describes them as two
     steps of one distribution; record the arithmetic"). A third sentence,
     the one that describes the two steps as one distribution, must be in a
@@ -41,7 +41,7 @@ GE's DAY, 25 FEBRUARY 2019, IS DIFFERENT IN TWO WAYS, said plainly.
     the lab's universe table carries it under the number 0000943452 in
     February 2019, and SEC's first dated list (3 January 2021, the earliest
     there is) carries WAB under that number with a name that agrees with
-    the filing's. THE LEAD'S READING, for Tane to overrule: that is a source
+    the filing's. THE LEAD'S READING, for the owner to overrule: that is a source
     and not a guess, and the two answers Alpaca gives as of two days must
     be one series besides (his rule of 8 Dec for a day before 2021).
 
@@ -51,7 +51,7 @@ THE TABLES, written only for events that have everything:
   spin_off_terms_seven_trading.csv  a company that already trades (WAB,
                                     BRBR, WBD, NXT, WAT): its close on the
                                     day times the cited shares a parent
-                                    share (Tane, 8 Dec 2026)
+                                    share (the owner, 8 Dec 2026)
 Every other event is listed in the result with what it lacks. Nothing is
 guessed and nothing is filled in. A table is never written over.
 
@@ -87,7 +87,7 @@ COLUMNS_NEW = checked.COLUMNS
 COLUMNS_TRADES = ("key", "day", "company", "symbol", "rate", "rate_is_approximate", "rate_accession", "says_rate", "second_rate",
                   "second_rate_accession", "says_second_rate", "says_one_distribution", "symbol_accession", "says_symbol", "symbol_source",
                   "cik", "name_on_secs_list")
-TWO_STEPS_ALLOWED = ("FLEX", "BDX")            # Tane, 11 Dec 2026, by name
+TWO_STEPS_ALLOWED = ("FLEX", "BDX")            # the owner, 11 Dec 2026, by name
 THE_LABS_OWN_KEY = "the lab's own member key"
 
 
@@ -235,7 +235,7 @@ def main() -> int:
             lacks.append("a rate's figure is not in its own sentence")
         if len(event["rates"]) > 1:
             if event["key"] not in TWO_STEPS_ALLOWED:
-                lacks.append("two rates are multiplied for an event Tane did not name")
+                lacks.append("two rates are multiplied for an event the owner did not name")
             if not one_distribution:
                 lacks.append("no saved sentence describes the two steps as one distribution")
         if event["symbol_says"] is not None:

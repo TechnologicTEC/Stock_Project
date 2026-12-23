@@ -1,5 +1,5 @@
 """What putting BKH's company number and NWE's two into the lab's table
-touches, COUNTED FROM FILINGS ONLY. (Tane, 8 Dec 2026: "put all three into
+touches, COUNTED FROM FILINGS ONLY. (the owner, 8 Dec 2026: "put all three into
 the lab's table, recorded under WS00-H2016 first with what it touches".)
 Written and committed before it is run.
 
@@ -24,7 +24,7 @@ way: as they are (only the successor's own reports), and AS THEY WOULD BE if
 NorthWestern Corp's reports filed on or before 1 October 2023 were carried
 into them. That second figure is NOT how the lab works today: a carried-on
 row is read only for the number a key has today, and NWE has none. It is
-measured so that Tane can rule on it.
+measured so that the owner can rule on it.
 
 FILINGS ONLY. Days on which reports were filed are counted. No price, no
 return and no score is read or computed, for any date. No call of any kind:

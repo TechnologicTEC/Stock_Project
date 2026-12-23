@@ -1,5 +1,5 @@
 """
-Two switched-on bots must never trade one Alpaca account (Tane, 3 Dec 2026).
+Two switched-on bots must never trade one Alpaca account (the owner, 3 Dec 2026).
 
 The SPY harness and golden cross share one paper account by design: the
 harness was the plumbing test, and it was switched off when golden cross took

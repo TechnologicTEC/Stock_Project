@@ -30,7 +30,7 @@ in Supabase Vault. It is never printed, logged or written to a file.
 checking GitHub answered 204, which proves the token, the network call and the
 workflow input all work.
 
-Writes go to the live database: Tane runs --apply / --remove. Preview and
+Writes go to the live database: the owner runs --apply / --remove. Preview and
 --status only read.
 """
 from __future__ import annotations

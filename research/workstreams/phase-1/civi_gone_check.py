@@ -1,4 +1,4 @@
-"""CIVI given the gap rule's ending: does any member month move? (Tane, 8 Dec
+"""CIVI given the gap rule's ending: does any member month move? (the owner, 8 Dec
 2026: "CIVI: give it the gap rule's ending ("gone"), for the same reason as
 EXE. Record it; no member month moves.") Written and committed before it is
 run, with the table's row already changed.
@@ -29,7 +29,7 @@ WHAT IS COUNTED, for the key CIVI:
      scoring day (research.lab.loader.segment_closes), on both tables.
      PASS: the same closes in every member month. Said beside it: how the
      stretch before the segment ends, on each table.
-If any PASS does not hold: STOP, exit 2, and it is brought to Tane.
+If any PASS does not hold: STOP, exit 2, and it is brought to the owner.
 
     RESEARCH_DATA_ROOT=<the data folder> python research/workstreams/phase-1/civi_gone_check.py
 """

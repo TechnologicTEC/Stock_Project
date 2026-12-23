@@ -1,6 +1,6 @@
 # WS-00: the archive of research/registry/ws-00.yaml.
 #
-# Moved here on 11 Dec 2026 as housekeeping (Tane's word): the settled blocks
+# Moved here on 11 Dec 2026 as housekeeping (the owner's word): the settled blocks
 # of the entry WS00-H2016, the one-time 2016-2021 test of the existing score,
 # which has its result. Line for line, in their order: nothing was deleted
 # and no word changed. The entry itself (its name, status, count, result,
@@ -16,16 +16,16 @@ ws00_h2016_settled_blocks:
     registered_on: >
       2026-12-03, at the end of Phase 0. NOTHING has been computed for it: no
       score, no return and no coverage figure for any as-of date before either
-      index's stored window. It is a proposal until Tane approves it. Until the
+      index's stored window. It is a proposal until the owner approves it. Until the
       run, any change to it goes in research/CHANGELOG.md with the reason.
     approved: >
-      2026-12-03, by Tane, with the 90% gate as written and two additions made
+      2026-12-03, by the owner, with the 90% gate as written and two additions made
       at approval: the price-source test that comes first (gate 0) and the
       comparability check with its all-four-factors secondary test. Both were
       written here before anything was computed. Logged in CHANGELOG.md.
     runs: >
       In Phase 1, ONCE, by the lead session, after the Phase 1 harness has
-      reproduced the Phase 0 baseline on 2021-26 (WS00-F1) and Tane has said go.
+      reproduced the Phase 0 baseline on 2021-26 (WS00-F1) and the owner has said go.
     seen_status: >
       MAY HAVE BEEN SEEN. PROGRAM.md Section 4 says the 2016-2021 holdout "has
       been looked at twice". The Step 7b search (git history on all branches,
@@ -33,7 +33,7 @@ ws00_h2016_settled_blocks:
       any evaluation on those dates, and the only first-hand record
       (docs/scoring-experiment-plan.md) says the holdout was never touched. The
       search cannot prove there was none: a run from a notebook, a chat or the
-      Validation page with a custom window leaves nothing behind. Tane's answer
+      Validation page with a custom window leaves nothing behind. The owner's answer
       on 2 Dec 2026 was "not sure: treat as untouched".
       Search record: research/workstreams/ws-00/results/holdout_2016_2021_search.md
     what_a_result_may_be_called: >
@@ -83,14 +83,14 @@ ws00_h2016_settled_blocks:
       day. The first bar date of each name is recorded too. The test passes
       only if every sampled name passes.
       If it fails: STOP. Nothing further is computed for this test. The names
-      and what came back are reported to Tane, who decides. The lead does not
+      and what came back are reported to the owner, who decides. The lead does not
       fall back to a paid source, or to any other source, on its own.
-      RUN on 3 Dec 2026, in Phase 0, on Tane's instruction (CHANGELOG.md):
+      RUN on 3 Dec 2026, in Phase 0, on the owner's instruction (CHANGELOG.md):
       PASSED, 8 of 8. See gate_0_result.
-      EXTENDED the same day (Tane): the 3 earliest removals of 2016-2018 in each
+      EXTENDED the same day (the owner): the 3 earliest removals of 2016-2018 in each
       index, whatever the reason, same read-only rules. 5 of 6 covered; ACE was
-      not. See gate_0_extension. The test does not run until Tane has ruled.
-      RULED the same day (Tane): 5 of 6 accepted, ACE recorded as a change-log
+      not. See gate_0_extension. The test does not run until the owner has ruled.
+      RULED the same day (the owner): 5 of 6 accepted, ACE recorded as a change-log
       quirk, and that sample replaced by names that were members through 2016
       and left in 2017-2018. The replacement PASSED, 6 of 6. See
       gate_0_replacement. Gate 0 stands as passed.
@@ -124,7 +124,7 @@ ws00_h2016_settled_blocks:
       Script and files: research/workstreams/ws-00/delisted_source_test_2016_2020.py;
       results/delisted_sample_2016_2020.json, results/delisted_price_test_2016_2020.json
     gate_0_extension: >
-      3 Dec 2026, on Tane's instruction. Sample fixed on disk before any price
+      3 Dec 2026, on the owner's instruction. Sample fixed on disk before any price
       was asked for: S&P 500 FOSL (5 Jan 2016), ACE (19 Jan 2016), PCP (1 Feb
       2016); S&P 400 TW (5 Jan 2016), ATW and EXR (19 Jan 2016). Judged by the
       identity rule below. Covered: FOSL, PCP, TW, ATW, EXR. NOT COVERED: ACE.
@@ -136,13 +136,13 @@ ws00_h2016_settled_blocks:
       Files: results/delisted_sample_2016_2018_earliest.json,
       results/delisted_price_test_2016_2018_earliest.json
     gate_0_ruling_on_ace: >
-      Tane, 3 Dec 2026. 5 of 6 accepted. ACE is a change-log quirk: ACE was the
+      the owner, 3 Dec 2026. 5 of 6 accepted. ACE is a change-log quirk: ACE was the
       buyer. The old Chubb Corp left in mid-January 2016, before this test's
       first possible date, so it can never enter the test. No call was made
       for CB: that ticker was reused, and the identity rule cannot verify a
       series from before 2021.
     gate_0_replacement: >
-      Tane, 3 Dec 2026: the earliest-leavers sample was a poor choice, because
+      the owner, 3 Dec 2026: the earliest-leavers sample was a poor choice, because
       names that left in January 2016 test almost nothing. Replaced by 3 names
       per index that were members through 2016 and left in 2017-2018, any exit
       reason, same read-only bar-dates rules.
@@ -160,7 +160,7 @@ ws00_h2016_settled_blocks:
       Files: results/delisted_sample_2017_2018_members_through_2016.json,
       results/delisted_price_test_2017_2018_members_through_2016.json
     identity_rule: >
-      3 Dec 2026 (Tane). "Keep the longest answer" is replaced. A price series
+      3 Dec 2026 (the owner). "Keep the longest answer" is replaced. A price series
       is accepted as a company's own only if its traded bars (volume above
       zero) fall on dates when SEC's dated ticker lists carry that company's
       number (research/lab0/identity.py: listed_span, series_verdict). Alpaca's
@@ -176,7 +176,7 @@ ws00_h2016_settled_blocks:
       zero-volume bars never count as trading (past_prices.end_at_last_trade,
       used by identity.own_bars; tests in tests/research). Added 3 Dec 2026.
     comparability_check: >
-      Added at approval, 3 Dec 2026 (Tane). The reason: a company counts as
+      Added at approval, 3 Dec 2026 (the owner). The reason: a company counts as
       scored with a factor missing, so early months can test a different mix of
       factors from the baseline (thin valuation in 2016; no 12-month momentum
       until Alpaca holds a year of prices).
@@ -232,15 +232,15 @@ ws00_h2016_settled_blocks:
       (f) The composite on the names that have all four factors present, same
       dates and returns (added at approval, 3 Dec 2026). It cannot rescue the
       main test, and it cannot lift a "not comparable" label.
-      (g) DELISTING SENSITIVITY (registered 4 Dec 2026 on Tane's word, before
+      (g) DELISTING SENSITIVITY (registered 4 Dec 2026 on the owner's word, before
       anything was computed for this test). The main result keeps Phase 0's
       rule, as registered: a name that stops trading inside the holding period
       gets its return to the last traded price (WS00-U4). The same test is run
       twice more, with a -30% and with a -100% return for bankruptcy and
       failure delistings. Both are reported beside the main result. Neither
       can rescue it.
-      The two details Tane's words left open were written here as the lead's
-      proposed reading before any return was read. CONFIRMED BY TANE ON 4 DEC
+      The two details the owner's words left open were written here as the lead's
+      proposed reading before any return was read. CONFIRMED BY THE OWNER ON 4 DEC
       2026 (about 8:55pm NZ), WITH ONE CHANGE, still before anything was computed
       for this test (CHANGELOG.md). The check stands registered at BOTH -30%
       and -100%, and the takeover exclusion below applies to BOTH:
@@ -271,7 +271,7 @@ ws00_h2016_settled_blocks:
         index before their shares stopped trading.
       - So at 21 trading days the check changes ONE name-month: SCOR, S&P 400,
         February 2017. The S&P 500 runs will equal the main result.
-      - RENAMES ARE EXCLUDED TOO, like takeovers, in both runs (Tane, 4 Dec
+      - RENAMES ARE EXCLUDED TOO, like takeovers, in both runs (the owner, 4 Dec
         2026, about 9:20pm NZ; still before anything was computed for this
         test). A series that ends at a gap does not count as a failure where
         the log's reason for the name's removal says the company was renamed
@@ -304,7 +304,7 @@ ws00_h2016_settled_blocks:
       dated source).
       (5) Survivorship is worse the further back the test goes, so the run is
       only meaningful on true members and the corrected market cap.
-      (6) Identity before 2021 (added 3 Dec 2026, Tane). There are no dated SEC
+      (6) Identity before 2021 (added 3 Dec 2026, the owner). There are no dated SEC
       ticker lists before January 2021. For every as-of date of this test, which
       company a ticker meant rests on the change log alone: a name is asked for
       only as of days when the log says it was a member, and answers asked on
@@ -313,7 +313,7 @@ ws00_h2016_settled_blocks:
       2016-2020 by a company the log does not name would not be seen.
       Any of these can make gate (1) or (2) fail. A test that cannot be run
       honestly is reported as not run, with the reason.
-      (7) Dividends missing from the price series (added 5 Dec 2026, on Tane's
+      (7) Dividends missing from the price series (added 5 Dec 2026, on the owner's
       decision of 4 Dec 2026, before anything was computed for this test;
       CHANGELOG.md). The test is on total return from Alpaca's fully adjusted
       series, and that series follows Alpaca's list of cash dividends, which
@@ -328,7 +328,7 @@ ws00_h2016_settled_blocks:
       and a planted missing dividend is seen about 6 times in 10 (full
       figures: phase_1_decisions, dividends_missing_from_the_price_series).
       No series is patched and the test runs on the adjusted series as
-      registered. Expected direction (Tane's words): missing dividends
+      registered. Expected direction (the owner's words): missing dividends
       understate dividend payers' returns, which leans against the valuation
       factor. That payers tend to score as cheap on valuation is the usual
       pattern and has not been measured in the lab. This limit does not touch
@@ -337,11 +337,11 @@ ws00_h2016_settled_blocks:
       Full-history backtests of the three score bots wait for this test and get
       their own registration in Phase 1.
     added_4_dec_2026: >
-      Added by Tane on 4 Dec 2026, at the start of Phase 1, before anything was
+      Added by the owner on 4 Dec 2026, at the start of Phase 1, before anything was
       computed for this test. Logged in CHANGELOG.md. None of it changes what
       is tested or how the result is read.
       (a) SEQUENCING LOCK. This test runs once, as soon as the Phase 1 harness
-      reproduces the Phase 0 baseline and Tane says go, and BEFORE any
+      reproduces the Phase 0 baseline and the owner says go, and BEFORE any
       workstream or other analysis touches a return dated before September
       2021. The lab enforces it: its one returns function refuses any return
       whose holding period starts before 1 September 2021 while the `result`
@@ -352,18 +352,18 @@ ws00_h2016_settled_blocks:
       2021).
       (b) DIVIDENDS FIRST. The test is registered on total return. Before it
       runs, the lead confirms that dividends are available back to January
-      2016. If they are not: STOP, and bring Tane the options.
+      2016. If they are not: STOP, and bring the owner the options.
       (c) THE S&P 400 ROWS FIRST. The 25 unresolved change-log rows (420 names
       instead of 400, limit 2 below) are resolved before the test, and the 2016
       member counts are reported against gate (1).
       (d) SECTORS. From Phase 1 the lab has one sector source, SEC industry
       codes. This test is registered on the Phase 0 baseline, which used the
-      Finnhub buckets, and names that left before 2021 have none. Tane's lean,
+      Finnhub buckets, and names that left before 2021 have none. The owner's lean,
       NOT YET CONFIRMED: Finnhub where held and SEC codes elsewhere, with the
       fallback share reported. He confirms after seeing how often the two
       sources disagree. The test does not run before he has.
     sector_source_confirmed: >
-      CONFIRMED by Tane on 4 Dec 2026, after the numbers
+      CONFIRMED by the owner on 4 Dec 2026, after the numbers
       (research/workstreams/phase-1/results/sector_sources.json), and before
       anything was computed for this test. The test uses EXACTLY what the Phase
       0 baseline used, so it matches its registration:
@@ -384,7 +384,7 @@ ws00_h2016_settled_blocks:
       fallback, because no Finnhub profile is saved for them and none is asked
       for.
     returns_series_confirmed: >
-      CONFIRMED by Tane on 4 Dec 2026 (about 10pm NZ), before anything was
+      CONFIRMED by the owner on 4 Dec 2026 (about 10pm NZ), before anything was
       computed for this test. The main result uses total returns from Alpaca's
       fully adjusted series, as registered (grid_and_returns; the Phase 0
       baseline's own source). The lab's later way of building total returns,
@@ -411,7 +411,7 @@ ws00_h2016_settled_blocks:
       Three such rows were found for June 2018. The S&P 400 log still has no
       independent check.
       UPDATED the same day, still before anything was computed for this test:
-      on Tane's word both logs were checked against S&P Dow Jones Indices' own
+      on the owner's word both logs were checked against S&P Dow Jones Indices' own
       press releases, December 2015 to August 2021 (300 releases, 825 S&P 500
       and S&P 400 additions and deletions). Three more rows missing from the
       S&P 400 log were found and added with the release as evidence (Inogen
@@ -423,7 +423,7 @@ ws00_h2016_settled_blocks:
       index provider's releases, by company name, for the releases whose
       titles announce a change.
     company_numbers_corrected: >
-      RECORDED ON 5 DEC 2026, BEFORE THE RUN, on Tane's decision of that day.
+      RECORDED ON 5 DEC 2026, BEFORE THE RUN, on the owner's decision of that day.
       Nothing had been computed for this test: no score, no return.
       THE TEST USES THE CORRECTED MAPPING from a name to its SEC company
       number. A wrong company number is a data error, not part of the score's
@@ -454,13 +454,13 @@ ws00_h2016_settled_blocks:
       lab uses today's number alone, whose first reports hold only part of the
       earlier history, so a twelve-month figure can be missing for up to a
       year after the change; whether the earlier company's filings are carried
-      on across the change is open, for Tane; (3) BKH and NWE have no company
+      on across the change is open, for the owner; (3) BKH and NWE have no company
       number in the lab's lists and OZK, CADE, SBNY and FRC no facts file.
       The Phase 0 baseline this test is read beside was made with the
       uncorrected mapping. The effect of the correction on that baseline is
       measured on 2021-26 and reported beside Phase 0's numbers, which are not
       overwritten (results/earlier_numbers_baseline_effect.json).
-      ADDED LATER ON 5 DEC 2026, still before the run, on Tane's ruling on
+      ADDED LATER ON 5 DEC 2026, still before the run, on the owner's ruling on
       point (2): an earlier company's filings are carried across a change of
       number ONLY where the new company's own filing at the change shows a
       holding-company reorganisation (it took over as successor issuer and
@@ -469,12 +469,12 @@ ws00_h2016_settled_blocks:
       successor_filings.py; applied by research.lab.company_numbers
       .filings_for and facts_together, tested). Of the 31 changes of number:
       CARRIED ON, 9: Exxon, APA, Xerox, Steris, L3, Southwest Gas, Bunge,
-      Ashland, PROG Holdings. NOT CARRIED ON, 12. FOR TANE, 10, and NOT
+      Ashland, PROG Holdings. NOT CARRIED ON, 12. FOR THE OWNER, 10, and NOT
       carried on until he rules: the filing shows a successor issuer, but the
       same step also brought in another company (BlackRock, Disney, Cigna,
       WestRock, HF Sinclair, Viper, R1 RCM, QuidelOrtho, Pinnacle Financial,
       Linde). The earlier company's filings are read only up to its last day.
-      THE TEN RULED BY TANE, later on 5 Dec 2026, still before the run: carried
+      THE TEN RULED BY THE OWNER, later on 5 Dec 2026, still before the run: carried
       on only where the new company's filing shows the earlier company as the
       ACCOUNTING ACQUIRER (accounting_acquirer.py; the notice and the first
       two annual or quarterly reports read for each; carried_on.csv cites
@@ -484,13 +484,13 @@ ws00_h2016_settled_blocks:
       acquirer"). NOT SHOWN in the three documents read, 7, NOT carried on:
       BlackRock, Disney, Cigna, HF Sinclair, Viper, R1 RCM, QuidelOrtho. So of
       the 31 changes of number 12 are carried on and 19 are not.
-      THEN, on Tane's word, the first annual report after each of those seven
+      THEN, on the owner's word, the first annual report after each of those seven
       changes was read (accounting_acquirer_annual.py). QuidelOrtho's says
       "with Quidel considered the accounting and legal acquirer" and it is
       now carried on. The other six have no such statement. FINAL, before
       the run: 13 of the 31 changes are carried on and 18 are not.
     split_scaling_fixed: >
-      RECORDED ON 5 DEC 2026, BEFORE THE RUN, on Tane's decision of that day.
+      RECORDED ON 5 DEC 2026, BEFORE THE RUN, on the owner's decision of that day.
       Nothing had been computed for this test: no score, no return.
       THE TEST USES THE FIXED SPLIT SCALING, as a correct implementation of
       its registered definition. What is tested is unchanged: "the market cap
@@ -526,7 +526,7 @@ ws00_h2016_settled_blocks:
       Green, 0.97) "nearer to" is decided by a difference of a few percent in
       the share count and can go either way. The size of that is the 3%.
     split_lists_corrected: >
-      RECORDED ON 7 DEC 2026, BEFORE THE RUN, on Tane's ruling of that day
+      RECORDED ON 7 DEC 2026, BEFORE THE RUN, on the owner's ruling of that day
       (CHANGELOG.md, 2026-12-07). Nothing had been computed for this test: no
       score, no return. These are IMPLEMENTATION FIXES. What is tested is
       unchanged: the registered market cap ("count scaled across a split that
@@ -572,7 +572,7 @@ ws00_h2016_settled_blocks:
       (March 2020), Johnson Controls (September 2016), CIVI (May 2017, its
       later bars a separate stretch), SW (May 2016) and Sirius (September
       2024). STATE ON 7 DEC 2026: ruled; NOT YET BUILT. The first closes
-      need an Alpaca pull whose dry run goes to Tane first. What it touches,
+      need an Alpaca pull whose dry run goes to the owner first. What it touches,
       counted from the calendar before the fix: 144 momentum months that
       look back over a factor under 1, and 8 holding periods of 21 days.
       NOT FIXED, SAID WITH THE RESULT: a share count restated BEFORE a split
@@ -583,7 +583,7 @@ ws00_h2016_settled_blocks:
       The engine's twelve recorded spin-off adjustments (October 2025 to
       October 2026) fall on none of these events: nothing is fixed twice.
       ADDED LATER ON 7 DEC 2026 (6:14pm NZ), still before the run, on
-      Tane's answers of about 6:05pm (CHANGELOG.md). Nothing above is edited.
+      the owner's answers of about 6:05pm (CHANGELOG.md). Nothing above is edited.
       (a) THE FIRST CLOSES ARE PULLED (17 read-only Alpaca calls;
       results/spin_off_first_closes.json; the terms, each rate and symbol
       cited from a filing, in spin_off_terms.csv). A close is used only
@@ -593,7 +593,7 @@ ws00_h2016_settled_blocks:
       0.8230, Aptiv 0.8250, Spirit 0.8934, Trinity 0.7125, EQT 0.5262,
       DuPont (June 2019) 0.7541, RTX 0.5517. For the three events with a
       one-for-three reverse split the rate per share on the day is three
-      times the filing's (Tane); a test checks that both share bases give
+      times the filing's (the owner); a test checks that both share bases give
       one factor. NO FACTOR FOR EMERGENT (August 2016): Alpaca's bars for
       the new company begin seven days before the listed day, so the check
       fails; its false factor is taken out and nothing put in. No member
@@ -626,7 +626,7 @@ ws00_h2016_settled_blocks:
       all Aimco's in 2019, by 3%. Not fixed.
       STILL NOT BUILT on 7 Dec 2026: the price-series door that applies (2).
       ADDED ON THE EVENING OF 7 DEC 2026 (7:08pm NZ, from the clock), still
-      before the run, on Tane's answers of that evening (CHANGELOG.md).
+      before the run, on the owner's answers of that evening (CHANGELOG.md).
       Nothing above is edited. Nothing had been computed for this test: no
       score, and no return dated before 1 September 2021.
       (f) THE PRICE-SERIES DOOR IS BUILT (research.lab.prices.price_changes
@@ -652,13 +652,13 @@ ws00_h2016_settled_blocks:
       Not fixed. One name, one day, about 0.14%. (2) For Hilton (January
       2017) and DuPont (June 2019) the listed factor is, by the lead's
       arithmetic, a third times a spin-off adjustment of Alpaca's own (0.684
-      and 0.706); by Tane's ruling the engine's factor from the first closes
+      and 0.706); by the owner's ruling the engine's factor from the first closes
       is used (0.693 and 0.754). The 23 spin-offs left "as is" keep Alpaca's
       own factor, which has not been compared with the engine's.
-      (g) ARCONIC, APRIL 2020: NO RETURN (Tane: "no return, the same as AA
+      (g) ARCONIC, APRIL 2020: NO RETURN (the owner: "no return, the same as AA
       in November 2016"). In no_return_months.csv with AA's. Two member
       months of this test have no return by ruling.
-      (h) THE SAME-COMPANY JOIN IS COUNTED AND NOT BUILT (Tane: "do not join
+      (h) THE SAME-COMPANY JOIN IS COUNTED AND NOT BUILT (the owner: "do not join
       the series yet"; same_company_join_count.py; results/
       same_company_join_count.json). A member's ticker passed to a company
       it handed out, with one SEC company number for the member on both
@@ -672,11 +672,11 @@ ws00_h2016_settled_blocks:
       because the bars after the day are under a year old (Arconic 12,
       Howmet 12, PROG 8); they count in the momentum-missing check
       (comparability_check, b). A join would give back 30 of the 32. UNLESS
-      TANE RULES A JOIN BEFORE THE RUN, THIS IS A KNOWN LIMIT, SAID WITH THE
+      THE OWNER RULES A JOIN BEFORE THE RUN, THIS IS A KNOWN LIMIT, SAID WITH THE
       RESULT.
       (i) THE FIVE UNCHECKED JUMPS ARE READ IN THE FILINGS (11 SEC calls;
       unchecked_jump_rulings.csv, each row citing a filing and a sentence;
-      Tane: "A split scales the count from its date. A merger or share issue
+      the owner: "A split scales the count from its date. A merger or share issue
       scales nothing, and the count steps up on the deal date."). THREE ARE
       TWO-FOR-ONE SPLITS OF 2015, before the first price bar, so no price
       file's list could hold them: Global Payments (paid 2 November 2015),
@@ -699,26 +699,26 @@ ws00_h2016_settled_blocks:
       count after it; the count steps up only when the next one is filed.
       Envision has no such month. This replaces (d) above: none of the five
       is unchecked now.
-      (j) FIRST FINANCIAL'S KIND IS A KNOWN LIMIT, NOT FIXED (Tane: "not
+      (j) FIRST FINANCIAL'S KIND IS A KNOWN LIMIT, NOT FIXED (the owner: "not
       fixed. Record it under WS00-H2016 as a known limit (3 member months,
       3%)"). A share count restated before a split takes effect is scaled a
       second time: 3 member months of the engine's count, all Aimco's in
       2019, by 3% (results/count_restated_early.json). SAID WITH THE RESULT.
-      (k) AS THEY STAND (Tane): Emergent (August 2016) accepted as listed,
+      (k) AS THEY STAND (the owner): Emergent (August 2016) accepted as listed,
       its false factor taken out and nothing put in; SunPower (November
       2026) pending; SW (May 2016) no scaling and no return across. Dell
       (November 2021) is on the Phase 4 list and nothing is done now.
       ADDED ON 7 DEC 2026, ABOUT 8PM NZ (8:06pm, from the clock), still
-      before the run, on Tane's answers in that session's starter prompt
+      before the run, on the owner's answers in that session's starter prompt
       (CHANGELOG.md, "a fresh session, 8pm"). Nothing above is edited.
       Nothing had been computed for this test: no score, and no return dated
       before 1 September 2021.
-      (l) NO JOIN (Tane: "No join. A known limit, said with the result.").
+      (l) NO JOIN (the owner: "No join. A known limit, said with the result.").
       Point (h) stands as a KNOWN LIMIT, SAID WITH THE RESULT: the three
       passes of this test's months leave 32 member months without
       twelve-month momentum (Arconic 12, Howmet 12, PROG 8), of which a
       same-company join would have given back 30.
-      (m) ONE RULE FOR A PASS (Tane: "One rule: a hold that contains a pass
+      (m) ONE RULE FOR A PASS (the owner: "One rule: a hold that contains a pass
       gets no return, at every horizon, as for AA's and Arconic's months.").
       A pass is the day a member's ticker passed to a company it handed out.
       Until now Alcoa Inc.'s bars under AA ended "gone" at 31 October 2016
@@ -733,7 +733,7 @@ ws00_h2016_settled_blocks:
       10 at 252. With the two months ruled to have no return (point g), 4
       member months of this test have no 21-day return because of a pass:
       AA October and November 2016, ARNC April 2020, PRG November 2020.
-      (n) MOMENTUM AT A CUT (Tane: "as recommended. A cut is a day ruled no
+      (n) MOMENTUM AT A CUT (the owner: "as recommended. A cut is a day ruled no
       return across, or a join that is not one share for one. The 67 member
       months count in the momentum-missing check."). The loader hands the
       engine only a name's bars since its last cut, the rule returns follow.
@@ -772,7 +772,7 @@ ws00_h2016_settled_blocks:
       those 23 it compares Alpaca with itself.
     identity_cuts: >
       RECORDED ON 7 DEC 2026 (about 11:17pm NZ, from the clock), BEFORE THE RUN, on
-      Tane's rulings of that night (CHANGELOG.md, "a fresh session, 9:45pm"
+      the owner's rulings of that night (CHANGELOG.md, "a fresh session, 9:45pm"
       and "11pm"). Nothing above is edited. Nothing had been computed for
       this test: no score, and no return dated before 1 September 2021.
       These are IMPLEMENTATION FIXES to which bars are a key's own; what is
@@ -785,7 +785,7 @@ ws00_h2016_settled_blocks:
       their own filings state, levels only (results/
       identity_levels_check.json, commit 496f632): International Speedway, 18
       filed prices, none missed, 928 of its 955 days covered; Talen, 2 filed
-      closes, none missed. TALEN'S IS A THIN CHECK, accepted as such by Tane:
+      closes, none missed. TALEN'S IS A THIN CHECK, accepted as such by the owner:
       2 of its 234 days. SAID WITH THE RESULT.
       (b) TWO NUMBERS RULED THE SAME SHARES ARE ONE COMPANY for the rule
       (research.lab.identity): the changes ruled carried on, and TKO, HF
@@ -820,13 +820,13 @@ ws00_h2016_settled_blocks:
       cut, +0.0268 (t 1.77) and +0.0207 (t 1.53).
     failures_ruled: >
       RECORDED ON 8 DEC 2026 (11:52am NZ, from the clock), BEFORE THE RUN, on
-      Tane's ruling of that day (CHANGELOG.md, "a fresh session, 11:40am").
+      the owner's ruling of that day (CHANGELOG.md, "a fresh session, 11:40am").
       Nothing above is edited. Nothing had been computed for this test: no
       score, and no return dated before 1 September 2021. NOTHING IN THE
       LAB'S CODE OR TABLES IS CHANGED BY IT.
       (a) EXE STAYS "GONE" (Chesapeake; the keys EXE and CHK hold the same
       bars): gone at its last traded bar before the gap, 26 June 2020, by the
-      gap rule as it stands. Tane: "A failure is not a pass: for a pass
+      gap rule as it stands. The owner: "A failure is not a pass: for a pass
       (Arconic, Alcoa, PROG) the company carries on and no return is right;
       for a failure the old holders lost everything, and the return to the
       last traded close keeps most of the fall." The filing is cited on the
@@ -856,14 +856,14 @@ ws00_h2016_settled_blocks:
       NONE of them is a member month of the key in either index (its member
       months are the S&P 400's, October 2023 to January 2026). So giving CIVI
       the gap rule's ending would move no member month, of this test or of
-      any other. Brought to Tane; his to say.
+      any other. Brought to the owner; his to say.
     failures_ruled_afternoon_of_8_dec: >
       RECORDED ON 8 DEC 2026 (12:42pm NZ, from the clock), BEFORE THE RUN, on
-      Tane's answers of that afternoon (CHANGELOG.md, "a fresh session,
+      the owner's answers of that afternoon (CHANGELOG.md, "a fresh session,
       12:30pm"). Nothing above is edited. Nothing had been computed for this
       test: no score, and no return dated before 1 September 2021.
       (a) THE FAILURE SENSITIVITY CHECK RUNS AT EVERY HOLD AT WHICH THIS TEST
-      REPORTS A FIGURE. Tane: "EXE: yes. The failure sensitivity check runs at
+      REPORTS A FIGURE. The owner: "EXE: yes. The failure sensitivity check runs at
       every hold at which WS00-H2016 reports a figure, 126 and 252 included."
       So secondary test (g), at -30% and at -100%, with the takeover
       exclusion as registered, is run on the main test at 21 trading days AND
@@ -874,7 +874,7 @@ ws00_h2016_settled_blocks:
       result. SAID, NOT COUNTED: what the check reaches at 63, 126 and 252
       trading days has been counted for EXE only; "what the check can reach"
       above was counted at 21 trading days.
-      (b) CIVI GETS THE GAP RULE'S ENDING. Tane: "CIVI: give it the gap rule's
+      (b) CIVI GETS THE GAP RULE'S ENDING. The owner: "CIVI: give it the gap rule's
       ending ("gone"), for the same reason as EXE. Record it; no member month
       moves." This settles failures_ruled (c). The row of the table of fixes
       for 1 May 2017 (research/workstreams/phase-1/split_list_fixes.csv) now
@@ -893,7 +893,7 @@ ws00_h2016_settled_blocks:
       EXE, CIVI's removal does not read as a takeover, so the registered
       exclusion of test (g) does not shut it out; no member hold reaches its
       day, so the check changes none of its name-months.
-      (c) THIS TEST WAITS FOR GATE P1-G7 TO PASS. Tane: "WS00-H2016 waits for
+      (c) THIS TEST WAITS FOR GATE P1-G7 TO PASS. The owner: "WS00-H2016 waits for
       this gate to pass: it runs once, and its secondary tests are at 63, 126
       and 252 days." P1-G7, the calibration, did not pass on 8 Dec
       (registry phase-1.yaml). The test does not run until it has, on a new
@@ -903,11 +903,11 @@ ws00_h2016_settled_blocks:
       decisions_added_8_dec_2026).
     long_holds_and_the_bar_amended_8_dec: >
       RECORDED ON 8 DEC 2026 (2:08pm NZ, from the clock), BEFORE THE RUN, on
-      Tane's answers of that afternoon (CHANGELOG.md, "a fresh session,
+      the owner's answers of that afternoon (CHANGELOG.md, "a fresh session,
       1:50pm"). AN AMENDMENT TO SECONDARY TESTS (e) AND (g) AND TO THE BAR.
       Nothing above is edited. Nothing had been computed for this test: no
       score, and no return dated before 1 September 2021.
-      (a) SECONDARY TEST (e) AT 63 AND 126 TRADING DAYS. Tane: "only dates
+      (a) SECONDARY TEST (e) AT 63 AND 126 TRADING DAYS. The owner: "only dates
       whose holds do not overlap. The offset is fixed now, before any
       result: holds that start in the window's first month. The other
       offsets are shown beside it, with no verdict from them. The bar is the
@@ -924,7 +924,7 @@ ws00_h2016_settled_blocks:
       (e), each hold counts only on dates whose holding period ends before
       the stored window. The platform's t and the Newey-West t on every
       month are still shown, marked "not calibrated", with no verdict.
-      (b) SECONDARY TEST (e) AT 252 TRADING DAYS. Tane: "figures only. The
+      (b) SECONDARY TEST (e) AT 252 TRADING DAYS. The owner: "figures only. The
       mean IC at each offset, no t, no verdict." The composite's mean IC on
       each of the 12 offsets, with its number of dates. No t, no bar and no
       verdict at any offset.
@@ -932,7 +932,7 @@ ws00_h2016_settled_blocks:
       run at every hold by failures_ruled_afternoon_of_8_dec) is reported
       the same way: at 63 and 126 trading days on the fixed offset with the
       other offsets beside it, at 252 trading days as figures only.
-      (d) THE BAR, AT EVERY HOLD. Tane: "The lab's own tests use the exact
+      (d) THE BAR, AT EVERY HOLD. The owner: "The lab's own tests use the exact
       Student's t at every degree of freedom. P1-G1 keeps the engine's
       function, since it copies production." THE LEAD'S READING, for him to
       overrule before the run if it is not what he meant: this test is one
@@ -952,10 +952,10 @@ ws00_h2016_settled_blocks:
       counts inside 12 to 29) had not been made when this was written. This
       test still waits for gate P1-G7 to pass, as registered in
       failures_ruled_afternoon_of_8_dec (c), and the verdict of the fixed
-      offset is given only once that run has passed and Tane has said so.
+      offset is given only once that run has passed and the owner has said so.
     what_the_failure_check_reaches_at_each_hold: >
       COUNTED ON 8 DEC 2026 (2:30pm NZ, from the clock), BEFORE THE RUN, on
-      Tane's word of that afternoon ("count from dates alone, before the
+      the owner's word of that afternoon ("count from dates alone, before the
       run, what the failure check reaches at 63, 126 and 252 days, as at
       21"). Nothing above is edited. From days and the logs' text only
       (research/workstreams/phase-1/failure_check_reach.py, its rule
@@ -994,10 +994,10 @@ ws00_h2016_settled_blocks:
       size, before their shares stopped trading.
     the_bar_confirmed_and_the_report_amended_8_dec: >
       RECORDED ON 8 DEC 2026 (3:50pm NZ, from the clock), BEFORE THE RUN, on
-      Tane's answers of that afternoon (CHANGELOG.md, "a fresh session,
+      the owner's answers of that afternoon (CHANGELOG.md, "a fresh session,
       3:44pm"). Nothing above is edited. Nothing had been computed for this
       test: no score, and no return dated before 1 September 2021.
-      (a) THE BAR IS THE EXACT STUDENT'S t, CONFIRMED. Tane: "Yes: WS00-H2016
+      (a) THE BAR IS THE EXACT STUDENT'S t, CONFIRMED. The owner: "Yes: WS00-H2016
       uses the exact Student's t, with the engine's figure beside each." So
       the lead's reading in long_holds_and_the_bar_amended_8_dec (d) stands
       as written and is no longer open: the two-sided 5% Student's t at the
@@ -1005,7 +1005,7 @@ ws00_h2016_settled_blocks:
       (d), (f) and (g); for secondary test (a) the exact figure at 5% shared
       between the four factors; the engine's figure shown beside each.
       (b) THE PLATFORM'S t AND THE NEWEY-WEST t AT A LONG HOLD LEAVE THE
-      REPORT. Tane: "Take the platform's t and the Newey-West t at long
+      REPORT. The owner: "Take the platform's t and the Newey-West t at long
       holds out of the report; keep them in the result files only." This
       amends the last sentence of long_holds_and_the_bar_amended_8_dec (a)
       ("still shown, marked 'not calibrated', with no verdict"): at 63, 126
@@ -1015,14 +1015,14 @@ ws00_h2016_settled_blocks:
       days is unchanged: the fixed offset, by the remedy; at 252 trading
       days, figures only (registry phase-1.yaml,
       decisions_added_8_dec_2026_late_afternoon).
-      (c) THIS TEST STILL WAITS FOR GATE P1-G7. Tane: "Do not change 12 to
+      (c) THIS TEST STILL WAITS FOR GATE P1-G7. The owner: "Do not change 12 to
       29: P1-G7 stays failed as registered ... I decide what follows after
       the measurement." The measurement (phase-1.yaml,
       measurement_on_the_real_returns_4000_features) is not a gate and does
       not release this test.
     bkh_and_nwe_given_their_company_numbers_8_dec: >
       RECORDED ON 8 DEC 2026 (4:15pm NZ, from the clock), BEFORE THE RUN AND
-      BEFORE THE TABLE WAS CHANGED, on Tane's answer of that afternoon
+      BEFORE THE TABLE WAS CHANGED, on the owner's answer of that afternoon
       (CHANGELOG.md, "a fresh session, 3:44pm"): "BKH: 0001130464. NWE:
       0000073088 to 1 October 2023, 0001993004 from 2 October 2023, provided
       the filing shows a one-for-one share exchange; cite that sentence.
@@ -1053,7 +1053,7 @@ ws00_h2016_settled_blocks:
       immediately prior to the reorganization." And, in the same report:
       "On October 2, 2023, pursuant to an internal merger transaction,
       NorthWestern Energy Group became the successor issuer to NW Corp". THE
-      LEAD'S READING, for Tane to overrule before the run: the words "one
+      LEAD'S READING, for the owner to overrule before the run: the words "one
       for one" are not in that report; every holder keeping the same number
       of shares is one new share for each old share.
       WHAT IT TOUCHES, counted before the change from the lab's membership
@@ -1077,13 +1077,13 @@ ws00_h2016_settled_blocks:
       months of the two indexes none is covered by rows of two companies,
       and no key has rows of more than one company. So the new rule moves
       no month's answer but NWE's October 2023.
-      NOT DONE, listed for Tane: NorthWestern Corp's filings are not carried
+      NOT DONE, listed for the owner: NorthWestern Corp's filings are not carried
       on into the successor's months. A carried-on row (his rule of 5 Dec)
       is read only for the number a key has today, and NWE has none. It
       falls outside this test's window.
     the_placebo_bar_added_8_dec: >
       RECORDED ON 8 DEC 2026 (5:38pm NZ, from the clock), BEFORE THE RUN, on
-      Tane's answers of that evening (CHANGELOG.md, "a fresh session,
+      the owner's answers of that evening (CHANGELOG.md, "a fresh session,
       5:30pm"), with the measurement on the real returns in front of him
       (phase-1.yaml, measurement_on_the_real_returns_4000_features: on the
       2021-24 history 7.25% of sticky noise clears the Student's bar at 21
@@ -1091,7 +1091,7 @@ ws00_h2016_settled_blocks:
       SECONDARY TESTS (e) AND (g). Nothing above is edited. Nothing had been
       computed for this test: no score, no return dated before 1 September
       2021, and no number drawn from the seed below.
-      TANE: "WS00-H2016, amended now, before its run: inside the one run,
+      THE OWNER: "WS00-H2016, amended now, before its run: inside the one run,
       score 4,000 sticky noise features (a seed registered now) on the same
       2016-2021 months. At every hold that gets a verdict, the composite
       must clear BOTH the exact Student's t bar and the t that 5% of that
@@ -1134,7 +1134,7 @@ ws00_h2016_settled_blocks:
       the share of the noise beyond the Student's bar.
       (f) SECONDARY TEST (g), the failure sensitivity runs: the same rule,
       with the noise scored on each run's own returns.
-      (g) NOT SETTLED, LISTED FOR TANE BEFORE HIS GO: the secondary tests
+      (g) NOT SETTLED, LISTED FOR THE OWNER BEFORE HIS GO: the secondary tests
       that are not the composite on every scored member, (a) each factor
       alone, (b) valuation alone, (c) the composite sector-neutral, (d) the
       platform version, (f) the names with all four factors. His words name
@@ -1142,14 +1142,14 @@ ws00_h2016_settled_blocks:
       registered and is labelled "Student's bar only: no noise bar".
       (h) THE RULE IS CHECKED FIRST: gate P1-G8 (phase-1.yaml), on the
       validation months, on the seed 26120808.
-      (i) WHAT RELEASES THIS TEST. Tane: "WS00-H2016 is released only when
+      (i) WHAT RELEASES THIS TEST. The owner: "WS00-H2016 is released only when
       P1-G8 passes, the points below are closed or recorded as known limits,
       and I give my go." This takes the place of "waits for gate P1-G7 to
       pass" in failures_ruled_afternoon_of_8_dec (c),
       long_holds_and_the_bar_amended_8_dec (e) and
       the_bar_confirmed_and_the_report_amended_8_dec (c). P1-G7 stays failed
       on record.
-      (j) THE THREE READINGS ARE CONFIRMED. Tane: "All three readings
+      (j) THE THREE READINGS ARE CONFIRMED. The owner: "All three readings
       confirmed." NorthWestern's sentence is a one-for-one exchange; the
       month of a change of company goes to the earlier company; "the
       distribution day" is the day in the table of fixes. Nothing in
@@ -1158,7 +1158,7 @@ ws00_h2016_settled_blocks:
       this test and before Phase 2.
     spin_offs_take_the_engines_factor_8_dec: >
       RECORDED ON 8 DEC 2026 (6:20pm NZ, from the clock), BEFORE THE RUN AND
-      BEFORE ANY ROW OF THE TABLE OF FIXES WAS CHANGED, on Tane's answers of
+      BEFORE ANY ROW OF THE TABLE OF FIXES WAS CHANGED, on the owner's answers of
       that evening (CHANGELOG.md, "a fresh session, 5:30pm"): "One rule:
       wherever a first close is cited and pulled, the engine's factor is
       used. DHR, APD, DOV, FTV (and the two within 1%) move to it. Count what
@@ -1202,10 +1202,10 @@ ws00_h2016_settled_blocks:
       September 2021 contains any of the days. Three member months do look
       back over one: FTV's, entered September, October and November 2021
       (closes before 9 October 2020 scaled by 1.0292).
-      WHAT DOES NOT MOVE, 9 rows left "as is", each listed for Tane: CUZ 7
+      WHAT DOES NOT MOVE, 9 rows left "as is", each listed for the owner: CUZ 7
       Oct 2016, XRX 3 Jan 2017, AIV 15 Dec 2020 and DELL 2 Nov 2021 (the
       engine's factor is 5.46%, 8.58%, 8.97% and 5.52% from the series' own;
-      Tane on PKY: "a 5.5% gap is too big to take on trust"; the lead's
+      the owner on PKY: "a 5.5% gap is too big to take on trust"; the lead's
       reading is that a gap that reads 5.5% or more is not moved and is
       brought to him); MET 7 Aug 2017, DD and DWDP 2 Apr 2019 (the new
       company has bars more than 10 trading days before its listed day, 15
@@ -1216,7 +1216,7 @@ ws00_h2016_settled_blocks:
       the test reads Alpaca's own adjustment across the day.
     open_points_before_the_go_8_dec: >
       RECORDED ON 8 DEC 2026 (6:39pm NZ, from the clock), BEFORE THE RUN.
-      Tane: "WS00-H2016 is released only when P1-G8 passes, the points below
+      The owner: "WS00-H2016 is released only when P1-G8 passes, the points below
       are closed or recorded as known limits, and I give my go." Nothing
       above is edited. Nothing had been computed for this test: no score,
       and no return dated before 1 September 2021. GATE P1-G8 PASSED on 8
@@ -1241,7 +1241,7 @@ ws00_h2016_settled_blocks:
       November 2020. The others in the window are under 3.4% (Aimco three
       more times, SL Green twice, Federal Realty three times, Seagate). THE
       DIRECTION: it overstates a payer's return, the opposite of limit (7)
-      above. No rule is adopted: a fix is Tane's to choose, and it would be
+      above. No rule is adopted: a fix is the owner's to choose, and it would be
       an implementation fix recorded here before the run.
       (2) NINE SPIN-OFFS STILL READ ALPACA'S OWN ADJUSTMENT
       (spin_offs_take_the_engines_factor_8_dec): CUZ, XRX, AIV and DELL (a
@@ -1275,12 +1275,12 @@ ws00_h2016_settled_blocks:
       which has no price for any name.
     rulings_on_the_open_points_8_dec_night: >
       RECORDED ON 8 DEC 2026 (8:46pm NZ, from the clock), BEFORE THE RUN, on
-      Tane's answers of that night to the points of
+      the owner's answers of that night to the points of
       open_points_before_the_go_8_dec (CHANGELOG.md, "a fresh session,
       8:30pm", his words in full). Nothing above is edited. Nothing had been
       computed for this test: no score, no return dated before 1 September
       2021, and no number drawn from the seed 20162021.
-      (a) THE MAIN RESULT IS THE ONLY VERDICT. Tane: "WS00-H2016's secondary
+      (a) THE MAIN RESULT IS THE ONLY VERDICT. The owner: "WS00-H2016's secondary
       tests: figures and both t's, no verdict. Amend that now, before the
       run. The headline result is the only verdict." AN AMENDMENT to
       secondary_tests, to long_holds_and_the_bar_amended_8_dec (a) and (c)
@@ -1331,7 +1331,7 @@ ws00_h2016_settled_blocks:
       20162021.
     seven_more_spin_offs_take_the_engines_factor_8_dec_night: >
       RECORDED ON 8 DEC 2026 (8:59pm NZ, from the clock), BEFORE THE RUN AND
-      BEFORE ANY ROW OF THE TABLE OF FIXES WAS CHANGED, on Tane's answers of
+      BEFORE ANY ROW OF THE TABLE OF FIXES WAS CHANGED, on the owner's answers of
       that night (rulings_on_the_open_points_8_dec_night, d). Nothing above
       is edited. Nothing had been computed for this test: no score, and no
       return dated before 1 September 2021. AN IMPLEMENTATION FIX to the
@@ -1341,7 +1341,7 @@ ws00_h2016_settled_blocks:
       (Conduent), AIV 15 Dec 2020 (Apartment Income REIT) and DELL 2 Nov 2021
       (VMware), whose terms and closes were cited and checked on 8 Dec and
       which the lead had held back for a gap of 5.5% or more ("not a
-      threshold", Tane); MET 7 Aug 2017 (Brighthouse) and DD and DWDP 2 Apr
+      threshold", the owner); MET 7 Aug 2017 (Brighthouse) and DD and DWDP 2 Apr
       2019 (Dow), by his changed rule for bars before the listed day: the
       saved answers judged again with no call
       (results/spin_off_closes_by_changed_rule.json: Brighthouse has 14 bars
@@ -1375,7 +1375,7 @@ ws00_h2016_settled_blocks:
     dividends_listed_twice_taken_out_once_8_dec_night: >
       RECORDED ON 8 DEC 2026 (9:09pm NZ, from the clock), BEFORE THE RUN AND
       BEFORE ANY SERIES WAS CHANGED (the price door had not been given the
-      table), on Tane's answer of that night: "Fix the doubled dividends
+      table), on the owner's answer of that night: "Fix the doubled dividends
       before the test: where Alpaca's list holds one dividend twice, take it
       out once. Fix the 25 that read as doubled; put the other 20 through
       the same check and list any it cannot settle. Record the fix under
@@ -1446,12 +1446,12 @@ ws00_h2016_settled_blocks:
       (dividends missing from the list understate it).
     rulings_before_stage_1_10_dec: >
       RECORDED ON 10 DEC 2026 (12:54pm NZ, from the clock), BEFORE THE RUN, on
-      Tane's answers of that day to the six open points of the hand-over of
+      the owner's answers of that day to the six open points of the hand-over of
       8 Dec (CHANGELOG.md, "a fresh session, 12:45pm", his words in full).
       Nothing above is edited. Nothing had been computed for this test: no
       score, no return dated before 1 September 2021, and no number drawn
       from the seed 20162021.
-      (a) HIS GO IS FOR STAGE 1 ONLY. Tane: "My go for STAGE 1 only, after
+      (a) HIS GO IS FOR STAGE 1 ONLY. The owner: "My go for STAGE 1 only, after
       everything below is done and committed. STOP with stage 1's result.
       Stage 2 waits for a second go from me." Stage 1 is the checks that
       read no return (gates_checked_before_any_return_is_read 1 to 3 and
@@ -1473,12 +1473,12 @@ ws00_h2016_settled_blocks:
       between stage 1's commit and its own, so that the tag names the code
       both stages ran.
       (c) VAREX AND DT MIDSTREAM TAKE THE ENGINE'S FACTOR, BEFORE THE RUN.
-      Tane: "yes, the 3 calls, before the test, noon to midnight NZ. Your
+      The owner: "yes, the 3 calls, before the test, noon to midnight NZ. Your
       reading confirmed: the engine's factor goes into both series, and the
       step in Alpaca's own adjusted series is taken out. Count what moves,
       record it under WS00-H2016, build, level check." What moves is in its
       own entry below, recorded before any series is changed.
-      (d) TECHNIP ENERGIES. Tane: "if TechnipFMC has member months whose
+      (d) TECHNIP ENERGIES. The owner: "if TechnipFMC has member months whose
       momentum reads across its day, apply the step Alpaca's own adjusted
       series carries to the closes used for momentum; otherwise record it by
       the materiality rule." Counted from days first; what is found and
@@ -1487,25 +1487,25 @@ ws00_h2016_settled_blocks:
       rulings_on_the_open_points_8_dec_night (c) where the count finds such
       a month.
       (e) THE LEVEL CHECK'S RULE FOR A DIVIDEND ROW IS CORRECTED IN ITS
-      WORDS. Tane: "Linde: correct the rule's words to 'in the file that
+      WORDS. The owner: "Linde: correct the rule's words to 'in the file that
       holds the ex-day', recorded as a correction of the check's wording,
       not of the door. Confirm no return crosses from one of Linde's two
       price files to the other over the ex-day. Run it a fifth time." The
       door is not changed. The lead wrote rule 5b wrongly on 8 Dec for a
       name with two price files.
-      (f) THE 13 OPENS. Tane: "nothing more. Record that Alpaca's
+      (f) THE 13 OPENS. The owner: "nothing more. Record that Alpaca's
       convention varies." RECORDED: how Alpaca makes the factor its series
       carries on a spin-off's day varies from event to event (of the 13
       read on 8 Dec, 3 read as made from the new company's open, 7 do not,
       3 cannot be told). Nothing in this test rests on it: wherever terms
       and a close are cited and checked the engine's factor is used.
-      (g) ONE VERDICT AN INDEX, AT 21 TRADING DAYS, CONFIRMED. Tane:
+      (g) ONE VERDICT AN INDEX, AT 21 TRADING DAYS, CONFIRMED. The owner:
       "Confirmed: one verdict per index, at 21 trading days; everything
       else is figures only." So rulings_on_the_open_points_8_dec_night (a)
       stands for (e) at 63 and 126 trading days and for the runs of (g).
       (h) "BOTH t'S", OVERRULED. AN AMENDMENT to
       rulings_on_the_open_points_8_dec_night (a), where the lead read "both
-      t's" as the ordinary t and the Newey-West t. Tane: "Overruled. 'Both
+      t's" as the ordinary t and the Newey-West t. The owner: "Overruled. 'Both
       t's' was my loose wording: each secondary figure shows its t with its
       Student's bar (the fixed-offset t at 63 and 126); no Newey-West or
       platform t at long holds, as ruled before." So every secondary test,
@@ -1531,7 +1531,7 @@ ws00_h2016_settled_blocks:
       (j) THE VERDICT'S WORDS, FIXED BEFORE THE RUN. AN AMENDMENT to
       reading_fixed_in_advance and to the_placebo_bar_added_8_dec (d): the
       three readings there are replaced by his three sentences, word for
-      word. Tane: "Fix the verdict's words now, in the registry, before the
+      word. The owner: "Fix the verdict's words now, in the registry, before the
       run: positive and beyond both bars: 'the composite worked in
       2016-2021 (supporting evidence, not a clean holdout)'; not beyond
       both bars, either sign: 'not shown in 2016-2021'; negative and beyond
@@ -1547,7 +1547,7 @@ ws00_h2016_settled_blocks:
       The two periods are still not pooled.
       (k) A MEMBER IS A COMPANY, CONFIRMED: the six second share classes
       have no row, as in Phase 0.
-      (l) THE LISTED ITEMS. Tane: "Fine as listed. The gates' rows moved by
+      (l) THE LISTED ITEMS. The owner: "Fine as listed. The gates' rows moved by
       the dividend fix fall under the materiality rule." Aimco (twice) and
       Nabors stay fixed; GE and Aaron's stay not fixed; no gate is run
       again on the changed returns (3, 8 and 13 rows of the gates' returns
@@ -1555,7 +1555,7 @@ ws00_h2016_settled_blocks:
     varex_and_dt_midstream_take_the_engines_factor_10_dec: >
       RECORDED ON 10 DEC 2026 (1:09pm NZ, from the clock), BEFORE THE RUN AND
       BEFORE ANY SERIES WAS CHANGED (no table held the two days and the
-      price door had no rule for them), on Tane's answer of that day
+      price door had no rule for them), on the owner's answer of that day
       (rulings_before_stage_1_10_dec, c and d). Nothing above is edited.
       Nothing had been computed for this test: no score, and no return dated
       before 1 September 2021. AN IMPLEMENTATION FIX to the price series the
@@ -1620,7 +1620,7 @@ ws00_h2016_settled_blocks:
       DTE's momentum there with the fall in it. NOT MEASURED: the effect on
       the 2021-26 baseline (one name of about 500 in 12 of 60 months; the
       months would have to be scored again). NOT READ: what production's
-      prices show. On the Phase 4 list (a_spin_off_no_list_holds), for Tane.
+      prices show. On the Phase 4 list (a_spin_off_no_list_holds), for the owner.
       TECHNIP ENERGIES IS NOT CHANGED: A KNOWN LIMIT. Counted by the same
       script: TechnipFMC (the key FTI) has NO member month whose momentum
       looks back over 16 February 2021. Its S&P 500 months end with the one
@@ -1640,13 +1640,13 @@ ws00_h2016_settled_blocks:
       Nothing above is edited. Nothing had been computed for this test: no
       score, no return dated before 1 September 2021, and no number drawn
       from the seed 20162021. STAGE 1 HAS NOT BEEN RUN.
-      (a) THE COMPARISON TANE ASKED FOR (rulings_before_stage_1_10_dec, b)
+      (a) THE COMPARISON THE OWNER ASKED FOR (rulings_before_stage_1_10_dec, b)
       WAS MADE: a subagent that had seen none of this work read this entry
       and the two files (the run script and research/lab/h2016.py, at commit
       ca41717), read no data and ran nothing. Its list, with what was done
       about each point, is in CHANGELOG.md ("the comparison with the
       registered text").
-      (b) THREE POINTS OF IT ARE TANE'S TO RULE BEFORE STAGE 1 READS ITS
+      (b) THREE POINTS OF IT ARE THE OWNER'S TO RULE BEFORE STAGE 1 READS ITS
       DATA, because each decides how stage 1 judges and the registered words
       can be read two ways. STAGE 1 WAITS FOR HIS WORD ON THEM. NONE IS
       CLOSED BY THE LEAD.
@@ -1710,7 +1710,7 @@ ws00_h2016_settled_blocks:
       pairs at 63 trading days share 1 to 3 trading days, 11 of 19 at 126):
       SAID WITH THE RESULT.
       (d) THE LEAD'S READINGS IN THE RUN SCRIPT, on record in CHANGELOG.md
-      since 8 Dec and put to Tane then; written here so that this entry
+      since 8 Dec and put to the owner then; written here so that this entry
       holds them. Each stands unless he overrules it before the run.
       (1) Two stages, a go for each. (2) "An entry price" is the returns
       door's own rule read from bar days: the latest stretch that has
@@ -1747,7 +1747,7 @@ ws00_h2016_settled_blocks:
       figure to a test registered on total return.
     rulings_on_the_three_points_10_dec_evening: >
       RECORDED ON 10 DEC 2026 (5:28pm NZ, from the clock), BEFORE THE RUN AND
-      BEFORE ANY OF IT IS BUILT, on Tane's answers of that evening to the
+      BEFORE ANY OF IT IS BUILT, on the owner's answers of that evening to the
       seven open points of the hand-over of that afternoon (CHANGELOG.md, "an
       evening session", his words in full). Nothing above is edited. Nothing
       had been computed for this test: no score, no return dated before 1
@@ -1755,7 +1755,7 @@ ws00_h2016_settled_blocks:
       NOT BEEN RUN.
       (a) "MOMENTUM MISSING" MEANS NO TWELVE-MONTH MOMENTUM. A CORRECTION of
       the sentence of comparability_check (b); it settles
-      the_leads_readings_and_the_comparison_10_dec (b1). Tane: "(B):
+      the_leads_readings_and_the_comparison_10_dec (b1). The owner: "(B):
       'momentum missing' means no twelve-month momentum (fewer than 253 bars
       handed to the engine). Correct the registry's sentence accordingly. The
       verdict stays exactly as registered." THE SENTENCE, CORRECTED, reads:
@@ -1782,7 +1782,7 @@ ws00_h2016_settled_blocks:
       20% of the scored names have no momentum score at all (the reading the
       code had), which judges nothing; and the number of scored rows with 253
       bars or more and no momentum score, expected to be none.
-      (b) ONE FIGURE ADDED, WRITTEN DOWN NOW. Tane: "Add, written down now,
+      (b) ONE FIGURE ADDED, WRITTEN DOWN NOW. The owner: "Add, written down now,
       one figure only: the primary IC on February 2017 to the window's end
       (the months where every name has a full year), with no verdict."
       SECONDARY TEST (h): the composite exactly as in the primary test (the
@@ -1807,7 +1807,7 @@ ws00_h2016_settled_blocks:
       delisted_source_test_2016_2020.py, BARS_FROM). It is the source's
       limit, not a choice of the pull.
       (d) MONTHS BEFORE THE WINDOW'S FIRST MONTH DO NOT COUNT. It settles
-      (b2). Tane: "months that fail a gate before the window's first month
+      (b2). The owner: "months that fail a gate before the window's first month
       are not in the window and do not count; they are listed. Every month
       from the start onward counts, failures included." So: the window's
       first month is the first month that passes both gates (`dates`); a
@@ -1818,7 +1818,7 @@ ws00_h2016_settled_blocks:
       LEAD'S READING where no month passes: there is no window, and the test
       is "not run: no month passes the gates", as before.
       (e) AN INDEX THAT IS "NOT RELIABLE" SHOWS NO NUMBER. It settles (b3).
-      Tane: "an index that is 'not reliable' prints 'not reliable' and why,
+      The owner: "an index that is 'not reliable' prints 'not reliable' and why,
       not its number; the number is kept in the result file under that
       label." So for such an index the run prints the words "not reliable"
       and why (how many of the window's months fail a gate, and which), and
@@ -1831,23 +1831,23 @@ ws00_h2016_settled_blocks:
       a figure of the test and stays where it is. For "not comparable to the
       baseline" nothing changes: the number is still reported, under that
       label.
-      (f) HIS GO FOR STAGE 1. Tane: "My go for stage 1, once 1 to 3 and 7 are
+      (f) HIS GO FOR STAGE 1. The owner: "My go for stage 1, once 1 to 3 and 7 are
       recorded under WS00-H2016, built test first, smoke-run, tested and
       committed. Tag that commit research/ws00-h2016-run (never pushed), run
       --go gates, commit its result, and STOP. Bring me the gates file's
       figures and the list of months that failed." Stage 2 is NOT run
       without a second go.
-      (g) DT MIDSTREAM'S 12 MONTHS OF 2021-22, AFTER THE TEST. Tane: "After
+      (g) DT MIDSTREAM'S 12 MONTHS OF 2021-22, AFTER THE TEST. The owner: "After
       the test: measure DT Midstream's 12 months against the 2021-26
       baseline, beside Phase 0's numbers. Production waits for Phase 4."
       Nothing of it is measured before this test's result is recorded.
-      (h) TECHNIP ENERGIES, A KNOWN LIMIT. Tane: "Accepted as a known limit;
+      (h) TECHNIP ENERGIES, A KNOWN LIMIT. The owner: "Accepted as a known limit;
       say that its effect cannot be shown to be under 1%." SAID WITH THE
       RESULT: the one S&P 500 member hold at 21 trading days (entered 1
       February 2021; 3, 6 and 12 at the longer holds) reads Alpaca's own
       factor, 0.7003; the engine's factor cannot be made, so the effect on
       those holds CANNOT BE SHOWN TO BE UNDER 1%.
-      (i) THE READINGS PUT TO HIM, CONFIRMED EXCEPT ONE. Tane: "Confirmed,
+      (i) THE READINGS PUT TO HIM, CONFIRMED EXCEPT ONE. The owner: "Confirmed,
       except one: overruled on 'no price-only figure'. My standing decision
       is total return as the main figure, price-only beside it. Add the
       price-only figure beside the composite: a figure, no verdict." The four
@@ -1883,7 +1883,7 @@ ws00_h2016_settled_blocks:
       scoring.
       (b) A SECOND COMPARISON WITH THE REGISTERED TEXT, by a subagent that
       had seen none of the work, read no data and ran no test (the lead's
-      choice; Tane did not ask for it this time). It found NO place where the
+      choice; the owner did not ask for it this time). It found NO place where the
       code judges otherwise than
       rulings_on_the_three_points_10_dec_evening says. What it did find, and
       what was done, is in CHANGELOG.md.
@@ -1909,7 +1909,7 @@ ws00_h2016_settled_blocks:
       "recorded", and stage 2 would be refused. Stage 1's outcome goes in a
       field of its own; `result` stays "not run" until stage 2 is done.
     stage_1_run_10_dec: >
-      STAGE 1 WAS RUN ON 10 DEC 2026, ON TANE'S GO (6:01pm to 6:10pm NZ, from
+      STAGE 1 WAS RUN ON 10 DEC 2026, ON THE OWNER'S GO (6:01pm to 6:10pm NZ, from
       the run's own lines; 9.0 minutes), from commit 1c8cc0b, which the local
       tag research/ws00-h2016-run is on. NO RETURN WAS READ, no IC was
       computed and no number was drawn from the seed 20162021. THIS IS NOT
@@ -1940,7 +1940,7 @@ ws00_h2016_settled_blocks:
       (January and February 2016). Scored rows with 253 bars or more and no
       momentum score: none. Scored rows with fewer and a momentum score (the
       engine's fallback): 5,690 and 4,551.
-      FOUND, SAID PLAINLY, FOR TANE: JANUARY 2016 PASSES THE GATES WITH A
+      FOUND, SAID PLAINLY, FOR THE OWNER: JANUARY 2016 PASSES THE GATES WITH A
       COMPOSITE OF TWO FACTORS. It is scored on 31 December 2015, before the
       first bar, so no name has a price: valuation coverage that month is
       0.0% and momentum 0.0% in both indexes, and the composite is growth and
@@ -1962,29 +1962,29 @@ ws00_h2016_settled_blocks:
       code, 9.1% (S&P 500, 3,085 rows) and 24.9% (S&P 400, 6,533 rows).
     the_second_go_10_dec: >
       RECORDED ON 10 DEC 2026 (6:25pm NZ, from the clock), AFTER STAGE 1 AND
-      BEFORE STAGE 2, on Tane's answer to stage 1's result (CHANGELOG.md, "the
+      BEFORE STAGE 2, on the owner's answer to stage 1's result (CHANGELOG.md, "the
       second go", his words in full). Nothing above is edited. No return
       dated before 1 September 2021 had been read, no IC computed and no
       number drawn from the seed 20162021.
-      (a) HIS SECOND GO. Tane: "My second go: yes, run stage 2 as it stands,
+      (a) HIS SECOND GO. The owner: "My second go: yes, run stage 2 as it stands,
       in the background." It runs from the code of commit 1c8cc0b, which the
       tag is on, on the months and scores stage 1 fixed.
-      (b) JANUARY 2016 STANDS. Tane: "January 2016 (two factors) stands as
+      (b) JANUARY 2016 STANDS. The owner: "January 2016 (two factors) stands as
       registered; say it with the result." SAID WITH THE RESULT, in these
       words: "January 2016 is in the window on a composite of two factors,
       growth and profitability. It is scored on 31 December 2015, the day
       before the first bar, so no name has a valuation or a momentum score
       that month. By the registered words it passes the gates, and it stands
-      as registered (Tane, 10 Dec 2026)." THE LEAD'S READING of "say it with
+      as registered (the owner, 10 Dec 2026)." THE LEAD'S READING of "say it with
       the result": the list the run writes into its result file is in the
       code, and the code may not change between the stages. So the sentence
       is not in that file's list; it is in this entry's `result` and
       wherever the result is reported.
-      (c) THE MOMENTUM CHECK'S NARROW PASS STANDS. Tane: "The momentum
+      (c) THE MOMENTUM CHECK'S NARROW PASS STANDS. The owner: "The momentum
       check's narrow pass stands as registered." 13 of 68 months (19.1%) and
       13 of 66 (19.7%) against "more than 20%": both indexes are comparable
       to the baseline.
-      (d) THE LEAD'S THREE READINGS OF THE EVENING ARE CONFIRMED. Tane: "Your
+      (d) THE LEAD'S THREE READINGS OF THE EVENING ARE CONFIRMED. The owner: "Your
       three readings of the evening are confirmed." They are, in
       rulings_on_the_three_points_10_dec_evening: how "bars handed to the
       engine" is counted (a); secondary tests (h) and (i) are reported as
@@ -1993,12 +1993,12 @@ ws00_h2016_settled_blocks:
       reliable" every figure, the secondary ones included, is kept under the
       label (e).
       (e) IF STAGE 2 STOPS WITH AN ERROR before its result file is written.
-      Tane: "read only the error's type and where it happened, not any
+      The owner: "read only the error's type and where it happened, not any
       values or partial output, and STOP and bring it to me. No figure will
       have been seen, so a fix is allowed, but it means a new commit, stage
       1 again and a new tag, on my word." Nothing is fixed, re-run or
       started again by the lead.
-      (f) AFTER THE RESULT. Tane: "touch nothing in the working copy until
+      (f) AFTER THE RESULT. The owner: "touch nothing in the working copy until
       results/ws00_h2016.json is written; commit the result; put the result
       into the registry exactly as it comes, in the registered words; STOP.
       ... No re-run and no variation of any kind after the result." The
@@ -2006,11 +2006,11 @@ ws00_h2016_settled_blocks:
       both indexes are done) stays unbuilt: "as it stands".
     stage_2_stopped_with_an_error_10_dec: >
       RECORDED ON 10 DEC 2026 (6:42pm NZ, from the clock). STAGE 2 WAS
-      STARTED ON TANE'S SECOND GO (6:27pm, from commit 5b22b54, records only
+      STARTED ON THE OWNER'S SECOND GO (6:27pm, from commit 5b22b54, records only
       after the tag's 1c8cc0b) AND STOPPED WITH AN ERROR BEFORE ITS RESULT
       FILE WAS WRITTEN (between 6:37pm and 6:41pm). THERE IS NO RESULT AND NO
       FIGURE WAS SEEN: the run prints nothing of the test before its file is
-      written, no file was written, and by Tane's word (the_second_go_10_dec,
+      written, no file was written, and by the owner's word (the_second_go_10_dec,
       e) only the error's type and place were read. `result` below stays
       "not run". Nothing was fixed, re-run or started again.
       THE ERROR: an AttributeError in the run script, line 593, in `name`
@@ -2029,7 +2029,7 @@ ws00_h2016_settled_blocks:
       fault is older than this evening's changes (the data check and that
       line are of 8 Dec). The lead's, said plainly: the two stages were
       never walked apart.
-      WHAT A FIX NEEDS, ON TANE'S WORD ONLY (his words: "a fix is allowed,
+      WHAT A FIX NEEDS, ON THE OWNER'S WORD ONLY (his words: "a fix is allowed,
       but it means a new commit, stage 1 again and a new tag, on my word"):
       the fix, test first; the smoke made to hand stage 2 a NEW World, as the
       real run does; stage 1's gates file and scores files of this evening
@@ -2039,12 +2039,12 @@ ws00_h2016_settled_blocks:
       figure counts is his to say.
     the_fix_and_the_conditional_go_10_dec_night: >
       RECORDED ON 10 DEC 2026 (7:09pm NZ, from the clock), BEFORE ANY CODE IS
-      CHANGED, on Tane's answers to the five open points of the hand-over of
+      CHANGED, on the owner's answers to the five open points of the hand-over of
       6:43pm (CHANGELOG.md, "a night session", his words in full). Nothing
       above is edited. THERE IS STILL NO RESULT: `result` below stays "not
       run". This session had read no return dated before 1 September 2021,
       computed no IC and drawn no number from the seed 20162021.
-      (a) HIS WORD ON THE FIX. Tane: "Yes, make the fix, in the order you set
+      (a) HIS WORD ON THE FIX. The owner: "Yes, make the fix, in the order you set
       out, each step recorded under WS00-H2016 before it is done. One change:
       the smoke runs as the real run does, stage 1 as one command and stage 2
       as a SECOND command, reading only the two files stage 1 wrote. Also
@@ -2065,7 +2065,7 @@ ws00_h2016_settled_blocks:
       the scores. The scores are one file an index, so on disk they are
       three files (ws00_h2016_gates.json and two
       ws00_h2016_scores_<index>.parquet).
-      (b) HIS GO FOR STAGE 2, ON A CONDITION. Tane: "Condition, recorded now:
+      (b) HIS GO FOR STAGE 2, ON A CONDITION. The owner: "Condition, recorded now:
       if stage 1's figures equal _run1's exactly and the two-process smoke
       passed, my go stands for stage 2: run it at once, in its own process,
       touching nothing in the working copy until results/ws00_h2016.json is
@@ -2085,14 +2085,14 @@ ws00_h2016_settled_blocks:
       16 and 34 for the S&P 500 and none for the S&P 400; the data check
       compares 8,983 and 7,177 rows; no name the lab could not load). A
       count that differs is a STOP for him, not a pass.
-      (d) THE CRASH PROTOCOL HOLDS. Tane: "The crash protocol of my second go
+      (d) THE CRASH PROTOCOL HOLDS. The owner: "The crash protocol of my second go
       still holds: on an error, read only its type and where it happened,
       and STOP." (the_second_go_10_dec, e.)
-      (e) THE TAG. Tane: "research/ws00-h2016-run stays on 1c8cc0b as the
+      (e) THE TAG. The owner: "research/ws00-h2016-run stays on 1c8cc0b as the
       record of the first attempt; the new commit gets
       research/ws00-h2016-run-2 (never pushed)." The script holds the new
       name; both stages check it.
-      (f) THE STOPPED RUN COUNTS. Tane: "It counts, by the conservative
+      (f) THE STOPPED RUN COUNTS. The owner: "It counts, by the conservative
       reading: the count goes from 39 to 40, recorded in CHANGELOG.md before
       the re-run as 'a run stopped by a fault, no figure seen, counted'."
       n_variants_tried below goes from 0 to 1 with this entry (the program's
@@ -2102,10 +2102,10 @@ ws00_h2016_settled_blocks:
       _run1; it wrote no result. THE LEAD'S READING, for him to overrule:
       when the re-run's result is recorded it is the second run of this
       test, so this entry's count becomes 2 and the program's 41.
-      (g) NOTHING IS WRITTEN UNTIL BOTH INDEXES ARE DONE. Tane: "Leave it".
+      (g) NOTHING IS WRITTEN UNTIL BOTH INDEXES ARE DONE. The owner: "Leave it".
       built_before_stage_1_10_dec_evening (d) stays as it is.
       (h) DT MIDSTREAM'S 12 MONTHS: "After the test, as before."
-      (i) AFTER THE RESULT. Tane: "commit it, put it into the registry
+      (i) AFTER THE RESULT. The owner: "commit it, put it into the registry
       exactly as it comes, in the registered words, and STOP. Bring me: the
       verdict for each index, the mean IC with its t and both bars, the
       secondary figures (h) and (i), and everything the run says with the
@@ -2178,7 +2178,7 @@ ws00_h2016_settled_blocks:
       each index (42,075 and 41,951 rows) the same byte for byte, and each
       of the four the one its gates file names. So every figure of
       stage_1_run_10_dec stands as written there.
-      TANE'S CONDITION IS MET: stage 1's figures equal _run1's exactly, and
+      THE OWNER'S CONDITION IS MET: stage 1's figures equal _run1's exactly, and
       the two-process smoke passed (the_fix_built_10_dec_night, b). By his
       word his go stands for stage 2, which is started at once, in its own
       process, from the commit that holds this entry (records and result
@@ -2189,7 +2189,7 @@ ws00_h2016_settled_blocks:
     stage_2_run_10_dec_night: >
       RECORDED ON 10 DEC 2026 (8:47pm NZ, from the clock), AFTER THE RESULT
       FILE WAS WRITTEN AND COMMITTED AS IT CAME (c23849c). Nothing above is
-      edited. STAGE 2 RAN ON TANE'S CONDITIONAL GO, 7:51pm to 8:45pm NZ, 54.0
+      edited. STAGE 2 RAN ON THE OWNER'S CONDITIONAL GO, 7:51pm to 8:45pm NZ, 54.0
       minutes, as a process of its own, from commit 0f7daa9 (records and
       result files only after 2c34003, which the local tag
       research/ws00-h2016-run-2 is on); no line on its error stream; nothing
@@ -2200,5 +2200,5 @@ ws00_h2016_settled_blocks:
       was stopped by a fault with no figure seen and is counted
       (the_fix_and_the_conditional_go_10_dec_night, f), so n_variants_tried
       is 2 and the program's count 41 (THE LEAD'S READING, recorded before
-      the run for Tane to overrule). By Tane's word there is no re-run and
+      the run for the owner to overrule). By the owner's word there is no re-run and
       no variation of any kind after this result.

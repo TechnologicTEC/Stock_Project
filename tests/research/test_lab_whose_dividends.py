@@ -1,4 +1,4 @@
-"""Whose dividends a series carries: the rule of the match (Tane, 11 Dec 2026: "check the reading first. Ask
+"""Whose dividends a series carries: the rule of the match (the owner, 11 Dec 2026: "check the reading first. Ask
 Alpaca's dividend list under the earlier tickers ... and match the dates"). The rule is in
 research/CHANGELOG.md, 11 Dec 2026, "How it is read", point 2, written before any row of the new list was
 seen. Made-up numbers only."""
@@ -127,7 +127,7 @@ def test_a_row_with_no_step_or_a_step_that_takes_nothing_out_is_an_error(tmp_pat
 
 # --- one day under the key's symbol, ruled -----------------------------------------------------------------
 # The rule of 11 Dec 2026 (other_companys_dividends.py), and the rule of 12 Dec for a key whose other company's
-# own closes are on disk (Tane, of COR: "hold the step to CoreSite's own close"; research/CHANGELOG.md, 12 Dec
+# own closes are on disk (the owner, of COR: "hold the step to CoreSite's own close"; research/CHANGELOG.md, 12 Dec
 # 2026, "a morning session, 10:08am", point 3, written before CoreSite's close was read beside any step).
 
 def test_by_the_rule_of_11_dec_a_day_the_own_company_does_not_list_with_a_step_of_another_size_is_the_other_companys():

@@ -1,5 +1,5 @@
 """
-The placebo bar (Tane, 8 Dec 2026; registry phase-1.yaml,
+The placebo bar (the owner, 8 Dec 2026; registry phase-1.yaml,
 decisions_added_8_dec_2026_evening, and gate P1-G8).
 
 WHY. Gate P1-G7 did not pass, and the measurement on the real returns showed
@@ -44,7 +44,7 @@ from research.lab import calibration, stats
 
 SHARE = 0.05                    # the share of the noise a noise bar lets through
 BLOCKS, BLOCK = 10, 400         # 4,000 sticky noise features, in the calibration's blocks of 400
-# TIER B (Tane, 12 Dec 2026: "Build Tier B's 0.5% bar on about 20,000 noise features with the faster path"; PROGRAM.md
+# TIER B (the owner, 12 Dec 2026: "Build Tier B's 0.5% bar on about 20,000 noise features with the faster path"; PROGRAM.md
 # Section 6.4: "the same, but at the 0.5% two-sided critical value"). Fifty blocks of 400 from the run's seed: the
 # first ten are the 4,000 the 5% bar is made from. Of 20,000, 0.5% is the 100 largest.
 TIER_B_SHARE = 0.005
@@ -95,7 +95,7 @@ def share_at_or_beyond(ts: list, t) -> float | None:
 
 
 def judged(t, students_bar, ts: list, *, share: float = SHARE) -> dict:
-    """One figure held to both bars: what Tane asked to be reported ("both bars, the t, and the share of
+    """One figure held to both bars: what the owner asked to be reported ("both bars, the t, and the share of
     noise beyond it"), and the share of the noise beyond the Student's bar beside it."""
     bar = noise_bar(ts, share)
     return {"t": t, "students_bar": students_bar, "noise_bar": bar["noise_bar"], "noise_bar_interval": bar["interval"],
@@ -217,7 +217,7 @@ def ts_of(days: list, ics, *, step: int, horizon: int, first_month: str | None =
 
 def sticky_row_ts(seed, labels: list, members: dict, table, *, step: int, horizon: int, group_of: dict | None = None, groups=(), controls=(),
                   blocks: int = BLOCKS, block: int = BLOCK, min_names: int = stats.MIN_NAMES, path: str = "exact") -> dict:
-    """THE NOISE FOR THE ROWS SECTION 6.4 JUDGES (Tane, 11 Dec 2026: "the rows that get a noise bar and a verdict
+    """THE NOISE FOR THE ROWS SECTION 6.4 JUDGES (the owner, 11 Dec 2026: "the rows that get a noise bar and a verdict
     are exactly those PROGRAM's Tier A and Tier B rules judge"), from ONE draw of the sticky noise features:
     {"every month": [t], "group:<name>": [t] for each of `groups`, "incremental": [t] where there are controls},
     each in the order drawn. A hold of one step or less only ("on the 1-month horizon").

@@ -1,5 +1,5 @@
 """
-No test can reach a real broker (Tane, 3 Dec 2026).
+No test can reach a real broker (the owner, 3 Dec 2026).
 
 `engine.config` loads the developer's `.env` into the environment at import, and
 on the project's own PC that file holds the paper accounts' real Alpaca keys.

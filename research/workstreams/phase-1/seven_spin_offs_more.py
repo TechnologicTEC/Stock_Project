@@ -1,5 +1,5 @@
 """One more named document for the 7 spin-offs read further: Loyalty
-Ventures' own current report of 8 November 2021. (Tane, 11 Dec 2026: "The 7
+Ventures' own current report of 8 November 2021. (the owner, 11 Dec 2026: "The 7
 spin-offs: read further, at most 30 SEC calls, counted first.") It GATHERS
 passages for the lead to read. It rules nothing. Written and committed
 before it is run.

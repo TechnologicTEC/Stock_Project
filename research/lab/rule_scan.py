@@ -1,5 +1,5 @@
 """
-Scans that hold the research code to Tane's rules (his rulings of 14 Dec
+Scans that hold the research code to the owner's rules (his rulings of 14 Dec
 2026 on report 01a, carried out in session C1). The SOURCE of the files is
 read; nothing of the project is imported or run. Each scan over-counts on
 purpose, as research.lab.script_scan does: a line a run would never reach
@@ -79,7 +79,7 @@ NEW_FEATURE = "new_feature"
 BY_HAND_KEYWORDS = frozenset({"freeze", "registry_folder", "control_result", "run", "settings", "refused_names"})
 PRIVATE_NAMES = frozenset({"_MADE", "is_own", "labs_own", "_made_as", "_RUNS"})
 
-# The freeze's one place (Tane, 14 Dec 2026): no file under research/workstreams/ names it.
+# The freeze's one place (the owner, 14 Dec 2026): no file under research/workstreams/ names it.
 THE_FREEZES_NAMES = ("phase-3.yaml", "P3-FREEZE")
 
 
@@ -211,7 +211,7 @@ def _write_targets(node: ast.Call) -> list[ast.AST]:
 
 def result_writes(root) -> dict[str, list[str]]:
     """{file: each write into a results folder in it} for every .py under research/workstreams/, sub-folders too
-    (Tane, 14 Dec 2026, 4.7 and 1.4). A write is one that does not go through the results door
+    (the owner, 14 Dec 2026, 4.7 and 1.4). A write is one that does not go through the results door
     (research.lab.results.write_new, write_new_table; research.lab.harness.write): a file written, opened for
     writing, copied or moved there, renamed or removed. A path is in a results folder when its expression names a
     results folder in a string, or a name that holds one. {} where there is none."""
@@ -235,7 +235,7 @@ def _calls(tree: ast.AST) -> set[str]:
 def without_a_start(root) -> list[str]:
     """Every script under research/workstreams/ (a file with a run line, sub-folders too) that calls neither the
     scratch start (research.lab0.guard.use_scratch; a pull's start_up or start_up_sec) nor no_network
-    (research.lab.pull.no_network, or no_network_on_a_dry_run) anywhere in it (Tane, 14 Dec 2026, 4.7: "a script
+    (research.lab.pull.no_network, or no_network_on_a_dry_run) anywhere in it (the owner, 14 Dec 2026, 4.7: "a script
     with neither the scratch start nor no_network"). [] where there is none."""
     root = Path(root).resolve()
     out = []
@@ -248,7 +248,7 @@ def without_a_start(root) -> list[str]:
 
 def dry_runs_with_the_network(root) -> list[str]:
     """Every script under research/workstreams/ with a dry run (it names "--dry-run" or "--count-only") that does not
-    call no_network_on_a_dry_run (Tane, 5 Dec 2026: "A dry run makes no network call, with a test"; his ruling 1.4 of
+    call no_network_on_a_dry_run (the owner, 5 Dec 2026: "A dry run makes no network call, with a test"; his ruling 1.4 of
     14 Dec 2026 carries it to every folder). [] where there is none."""
     root = Path(root).resolve()
     out = []
@@ -270,7 +270,7 @@ def _asks_the_cache(path: Path) -> list[str]:
 
 def asks_for_bars_outside_no_network(root) -> dict[str, list[str]]:
     """{script: how it asks the engine for bars} for every script under research/workstreams/ that asks the engine
-    for bars and does not call no_network (Tane, 14 Dec 2026, 3.3: "Any script that asks the engine for bars runs inside
+    for bars and does not call no_network (the owner, 14 Dec 2026, 3.3: "Any script that asks the engine for bars runs inside
     no_network"). no_network_on_a_dry_run alone is not enough: it leaves a real run on the network.
 
     ASKS THE ENGINE FOR BARS, the lead's reading (his to change): the script, or a workstream module it imports (a helper
@@ -304,7 +304,7 @@ def asks_for_bars_outside_no_network(root) -> dict[str, list[str]]:
 
 
 def _workstreams_own_files(root: Path) -> list[Path]:
-    """The .py files of every workstream's own folders that hold code (PROGRAM.md Section 9, Tane's ruling 6.5):
+    """The .py files of every workstream's own folders that hold code (PROGRAM.md Section 9, the owner's ruling 6.5):
     research/workstreams/ws_XX/, research/lab/features/ws_XX/ and tests/research/ws_XX/, sub-folders too."""
     out = []
     for parent in OWN_FOLDERS:
@@ -322,7 +322,7 @@ def _purpose_is_new_feature(value: ast.AST) -> bool:
 
 
 def passed_by_hand(root) -> dict[str, list[str]]:
-    """{file: each setting it passes by hand} for a workstream's own files (Tane, 14 Dec 2026, C1: "the scans of 6.1,
+    """{file: each setting it passes by hand} for a workstream's own files (the owner, 14 Dec 2026, C1: "the scans of 6.1,
     6.7 (with B2's additions)"): a keyword in BY_HAND_KEYWORDS; the lab's private names in PRIVATE_NAMES, as a name, an
     attribute, a keyword or a string; a Config built by hand; dataclasses.replace (on anything: the scan cannot tell a
     Config from another object); and a purpose that is not "new_feature" written out or harness.NEW_FEATURE. {} where
@@ -361,7 +361,7 @@ def passed_by_hand(root) -> dict[str, list[str]]:
 
 def names_the_freeze(root) -> list[str]:
     """Every file under research/workstreams/, of any kind and in any sub-folder, that names phase-3.yaml or P3-FREEZE,
-    in any case (Tane, 14 Dec 2026, his word on session B1's first reading: "a scan fails if any file under
+    in any case (the owner, 14 Dec 2026, his word on session B1's first reading: "a scan fails if any file under
     research/workstreams/ names phase-3.yaml or P3-FREEZE"). The freeze is read from one recorded place, by the lab
     (research.lab.locks). [] where there is none."""
     root = Path(root).resolve()
@@ -378,7 +378,7 @@ def names_the_freeze(root) -> list[str]:
 
 def reaches_behind_the_view(root) -> dict[str, list[str]]:
     """{feature module: each private name it asks of something it was handed} for every .py under research/lab/features/,
-    sub-folders too (Tane, 20 Dec 2026, his ruling 2d on report 01c: "The feature scan names _panel and any view._ in a
+    sub-folders too (the owner, 20 Dec 2026, his ruling 2d on report 01c: "The feature scan names _panel and any view._ in a
     feature module"). Named: `_panel`, as a name, an attribute or a string; a name that starts with one underscore, and
     `__dict__`, asked of anything but `self`, `cls` or something the module imports (a view may go by any name); and
     the same asked by getattr. {} where there is none."""
@@ -409,7 +409,7 @@ def reaches_behind_the_view(root) -> dict[str, list[str]]:
 
 def features_that_open(root) -> dict[str, list[str]]:
     """{feature module: what in it opens a file} for every .py under research/lab/features/, sub-folders too
-    (Tane, 14 Dec 2026, 6.1). {} where none does."""
+    (the owner, 14 Dec 2026, 6.1). {} where none does."""
     root = Path(root).resolve()
     folder = root / FEATURES
     out: dict[str, list[str]] = {}

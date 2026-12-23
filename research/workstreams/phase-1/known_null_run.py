@@ -1,7 +1,7 @@
 """The known-null feature through the harness, ONCE, on both indexes: the
 first run through the evaluate-factor skill (registry phase-1.yaml,
 harness_checks_added_12_dec_2026, P1-KNOWN-NULL; research/CHANGELOG.md, 12
-Dec 2026, session 2). Written and committed before it is run. Tane, 12 Dec
+Dec 2026, session 2). Written and committed before it is run. The owner, 12 Dec
 2026: "The first run through the skill, from a fresh worktree: one registered
 known-null feature (pure noise, registered as a harness check, outside the
 FDR family), on both indexes. It should read "not shown"; by chance it won't
@@ -38,7 +38,7 @@ IT REFUSES an unclean working copy and writes the commit it ran from into its
 summary. It is run from a fresh git worktree. No call of any kind: the whole
 run is inside research.lab.pull.no_network().
 
-WHATEVER IT READS, the report is brought to Tane as it is and the script is
+WHATEVER IT READS, the report is brought to the owner as it is and the script is
 not run again.
 
     RESEARCH_DATA_ROOT=<the data folder> python research/workstreams/phase-1/known_null_run.py

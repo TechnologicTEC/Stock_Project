@@ -1,4 +1,4 @@
-"""Gate 1, run 1: the 2021-26 baseline on the code as it stands before the squash (Tane, 22 Dec 2026: "The 2021-26
+"""Gate 1, run 1: the 2021-26 baseline on the code as it stands before the squash (the owner, 22 Dec 2026: "The 2021-26
 baseline, as the delta check's part 3 ran it, into a new result file"). Written and committed before it is run.
 
 IT IS PART 3'S OWN RUNNER (part3_rerun.py, unchanged), with one thing different: its results are named gate1_<name>,

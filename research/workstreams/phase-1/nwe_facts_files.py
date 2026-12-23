@@ -1,5 +1,5 @@
 """The filings (XBRL company facts) of NWE's two companies, fetched and saved
-once. (Tane, 8 Dec 2026: "NWE: 0000073088 to 1 October 2023, 0001993004 from
+once. (the owner, 8 Dec 2026: "NWE: 0000073088 to 1 October 2023, 0001993004 from
 2 October 2023, provided the filing shows a one-for-one share exchange; cite
 that sentence. Then the 2 SEC calls, and put all three into the lab's table,
 recorded under WS00-H2016 first with what it touches.") Written and committed

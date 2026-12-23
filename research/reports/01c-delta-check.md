@@ -1,7 +1,7 @@
 # Report 01c: the delta check (what changed since the audit)
 
 Started 18 Dec 2026, 6:15pm NZ (from the clock), by the lead session, on
-Tane's prompt: a check of what changed since the audit of Phase 1 (from
+the owner's prompt: a check of what changed since the audit of Phase 1 (from
 `d4178e3` to now), before the merge. **It finds and reports; it fixes
 nothing.** Nothing in the lab, its tests, its tables, its rules, the skill
 or production was changed. Production was not read and no outside source

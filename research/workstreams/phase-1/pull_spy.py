@@ -1,5 +1,5 @@
 """SPY's daily closes from Alpaca, for the long-only figure "over SPY"
-(PROGRAM.md Section 6.2, item 4). Tane, 12 Dec 2026, session 3: "first look
+(PROGRAM.md Section 6.2, item 4). The owner, 12 Dec 2026, session 3: "first look
 whether the store already holds SPY's daily bars for January 2016 to May
 2024. If yes, read them from the store. If not, do a dry run with the count
 and stop for my go. Total return, as for members." Written and committed
@@ -26,7 +26,7 @@ its manifest. A file already saved is never asked for again.
 
     --dry-run   the count: what is saved and what a run would ask. NO KEY IS
                 READ AND NO CALL IS MADE.
-    (nothing)   the pull. ONLY ON TANE'S GO.
+    (nothing)   the pull. ONLY ON THE OWNER'S GO.
 
 Rules (research/lab/pull.py): the scratch database first; the two Alpaca
 market-data keys and nothing else from the main folder's .env; only between
@@ -41,7 +41,7 @@ series makes no step that is not a listed dividend. The market's trading
 days are the dates of the Yahoo file the lab's calendar is made from (its
 dates only). The result holds each file's hash and whether the check passed.
 A run is handed SPY's closes only from the file this result names, and only
-if it passed. If it does not pass, it is brought to Tane and nothing is
+if it passed. If it does not pass, it is brought to the owner and nothing is
 fixed.
 
 NOTHING IS COMPUTED HERE. No return, for any date.

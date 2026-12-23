@@ -1,6 +1,6 @@
-# PROGRAM.md prompt 11.2 (workstream session), refreshed: a DRAFT for Tane
+# PROGRAM.md prompt 11.2 (workstream session), refreshed: a DRAFT for the owner
 
-**APPLIED ON 12 DEC 2026, WITH TANE'S CHANGES.** He approved this draft with
+**APPLIED ON 12 DEC 2026, WITH THE OWNER'S CHANGES.** He approved this draft with
 changes that afternoon (`research/CHANGELOG.md`, 12 Dec 2026, "an afternoon
 session, 3:08pm"). The prompt in `PROGRAM.md` Section 11.2 is now this one
 with his five changes: "For Tier B, both bars at 0.5%"; each workstream's
@@ -64,7 +64,7 @@ function refuses one. Do not work around it.
    your workstream, within the limits in research/data/LIMITS.md. Connectors
    are for exploring and spot-checking; data that feeds a backtest goes
    through the client layer into the cache. A pull needs a dry run with its
-   call count shown to Tane first.
+   call count shown to the owner first.
 1. Read the literature report for your area (above). If a paper you need is
    not in it, find it and write a note on it.
 2. Brainstorm: take the starting hypotheses in Section 7 and add at least 10
@@ -81,10 +81,10 @@ function refuses one. Do not work around it.
 6. Append a short entry to research/LOG.md.
 
 If you need data we don't have, check that it is free and point-in-time. If
-it costs money, stop and list the options and prices for Tane. If you need a
+it costs money, stop and list the options and prices for the owner. If you need a
 harness change, write a request in research/requests/ instead of editing the
 harness. If you find a data fault, apply the materiality rule (Section 6.5):
-below the line, record it as a known limit; above it, bring it to Tane.
+below the line, record it as a known limit; above it, bring it to the owner.
 ```
 
 ## What was dropped from today's prompt, said plainly
@@ -94,7 +94,7 @@ below the line, record it as a known limit; above it, bring it to Tane.
 - The sentence that refuses any return dated before September 2021: the
   lock is lifted.
 - "open a PR for your branch with the GitHub tools": the standing rule is
-  that nothing is pushed without Tane's word. If he wants PRs from
+  that nothing is pushed without the owner's word. If he wants PRs from
   workstream sessions, the line goes back in.
 - The named skills in steps 1, 2 and 5 (exa:search, deep-research,
   superpowers:brainstorming, research-desk:citation-check and others) are

@@ -1,5 +1,5 @@
-"""Which name-dates have no market cap under Tane's share-count rule, by sector
-and by size? (Tane, 5 Dec 2026: "Report the 8% of name-dates with no market
+"""Which name-dates have no market cap under the owner's share-count rule, by sector
+and by size? (the owner, 5 Dec 2026: "Report the 8% of name-dates with no market
 cap by sector and size, and add it to the lab README.")
 
 A name-date has no market cap when it has no share count under the rule: the
@@ -161,7 +161,7 @@ def main() -> int:
                 "the_names_with_the_most": Counter(r["key"] for r in without).most_common(20)}
 
     out = {"run": engine_pin.stamp(),
-           "what_this_is": "where the name-dates with no share count under Tane's rule sit; the corrected company-number "
+           "what_this_is": "where the name-dates with no share count under the owner's rule sit; the corrected company-number "
                            "mapping; no price change, return or score read",
            "measured_on_5_dec_with_the_old_mapping": {"name_dates": 119347, "no_share_count": 119347 - 109628, "pct": 8.1},
            "all": whole(rows), **{index: whole([r for r in rows if r["index"] == index]) for index in cover.INDEXES},

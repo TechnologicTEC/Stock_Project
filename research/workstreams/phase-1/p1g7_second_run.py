@@ -1,5 +1,5 @@
 """Gate P1-G7, the calibration on random features: THE SECOND RUN, with the
-remedy for long holds (Tane, 8 Dec 2026: "Then the second calibration run: a
+remedy for long holds (the owner, 8 Dec 2026: "Then the second calibration run: a
 new seed and the range 12 to 29, written down before any number is drawn, its
 own script, plain and sticky noise at 21, 63 and 126 days. If it does not
 pass, STOP."). Written and committed before it is run.
@@ -39,7 +39,7 @@ leaves the fixed offset's verdict blank until it is switched on, so the tie
 compares figures and checks that the verdict is blank.
 
 PASS: the tie holds and every one of the six counts is inside 12 to 29.
-Otherwise it DOES NOT PASS and the work stops for Tane: no rule, bar, offset
+Otherwise it DOES NOT PASS and the work stops for the owner: no rule, bar, offset
 or range is changed and nothing is drawn again.
 
 SHOWN BESIDE, with no pass mark: the count at each other offset, against the

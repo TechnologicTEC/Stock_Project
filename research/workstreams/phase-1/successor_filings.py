@@ -1,5 +1,5 @@
 """What the NEW company's own filing says happened at each change of SEC
-company number (Tane, 5 Dec 2026: "carry the earlier company's filings across
+company number (the owner, 5 Dec 2026: "carry the earlier company's filings across
 only where the new company's filing at the change shows a holding-company
 reorganisation: it took over as successor issuer and each old share became one
 new share. Never for a merger. Cite the filing for each name it applies to.").
@@ -22,7 +22,7 @@ them and writes each ruling, with the filing it rests on, in carried_on.csv:
                   in that step
   not carried on  anything else (a merger, an exchange ratio other than one
                   for one, a spin-off, no notice of succession)
-  for Tane        successor issuer and one for one, but the same step also
+  for the owner        successor issuer and one for one, but the same step also
                   brought in another company: his words do not settle it
 
 SEC calls: a filing index or older filing list not yet saved, and each

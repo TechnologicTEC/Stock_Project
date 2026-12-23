@@ -1,4 +1,4 @@
-"""What the five unchecked jumps are, read in the companies' own filings (Tane,
+"""What the five unchecked jumps are, read in the companies' own filings (the owner,
 7 Dec 2026: "The five unchecked jumps: read their filings (count the SEC calls
 with the function that fetches, first). A split scales the count from its
 date. A merger or share issue scales nothing, and the count steps up on the
@@ -171,7 +171,7 @@ def main(argv: list[str]) -> int:
     guard.assert_scratch(paths.scratch_db())
     print(f"SEC calls made: {calls} | counted beforehand: {summary} | THE SAME: {as_counted}")
     if not as_counted:
-        print("WENT WRONG: THE CALLS MADE ARE NOT THE CALLS COUNTED. Say so to Tane.")
+        print("WENT WRONG: THE CALLS MADE ARE NOT THE CALLS COUNTED. Say so to the owner.")
     for row in rows:
         for document in row["documents"]:
             print(f"   {row['keys']} {document['form']} {document['filed']} {document['accession']} | {document['plain_words']} | sentences {document['sentences_found']}")

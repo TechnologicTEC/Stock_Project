@@ -1,5 +1,5 @@
 """
-The check that runs before every push (Tane, 3 Dec 2026).
+The check that runs before every push (the owner, 3 Dec 2026).
 
 The repository is public. Before git sends anything, this looks at every line
 the push would add, in every commit it would send, and blocks the push if a
@@ -176,7 +176,7 @@ def test_only_the_commits_being_sent_are_looked_at(repo):
 
 
 # --------------------------------------------------------------------------
-# Every part of every commit (Tane, 22 Dec 2026). Since that day a branch is
+# Every part of every commit (the owner, 22 Dec 2026). Since that day a branch is
 # merged with a merge commit and never squashed, so all of its history becomes
 # public: the messages, who made each commit, and what a merge itself changed.
 # --------------------------------------------------------------------------

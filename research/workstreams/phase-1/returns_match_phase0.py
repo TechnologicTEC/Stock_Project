@@ -26,10 +26,10 @@ THE RULE, written before the comparison was run:
   - Names that are not plain are expected to differ where a ruling, a piece or
     the gap rule changed their bars. They are counted and listed by name with
     the reason; they do not decide the result.
-  - If it does not pass: STOP and bring Tane what differs.
+  - If it does not pass: STOP and bring the owner what differs.
 
 THE FIRST RUN DID NOT PASS (4 Dec 2026, 9:10pm NZ; kept as
-results/returns_match_phase0_run1.json). Tane's rulings on what it found,
+results/returns_match_phase0_run1.json). The owner's rulings on what it found,
 made before this second run and applied here:
   1. The 238 names with no price file were pulled (pull_prices_2016.py
      --later).
@@ -46,7 +46,7 @@ made before this second run and applied here:
 
 THE SECOND RUN DID NOT PASS EITHER (9:38pm NZ; kept as
 results/returns_match_phase0_run2.json): six rows of two low-priced names
-(ONB, MLI) were over the 0.1. THE RULE FOR THIS THIRD RUN is Tane's and is in
+(ONB, MLI) were over the 0.1. THE RULE FOR THIS THIRD RUN is the owner's and is in
 the registry, written before the run: research/registry/phase-1.yaml, P1-C1,
 `rule_for_run_3`. In short: point 2 above is replaced. A name with a confirmed
 dividend between the pulls and a moved base is judged on its SERIES, not its

@@ -1,6 +1,6 @@
 """
 The one door a script's result file is written through. It never writes over
-a file that is already there: it fails instead (Tane, 5 Dec 2026, "like the
+a file that is already there: it fails instead (the owner, 5 Dec 2026, "like the
 snapshot job").
 
 Why. The program's rule is "keep every run's result file". On 5 Dec 2026 a
@@ -46,7 +46,7 @@ def write_new(path, data, *, default=None) -> Path:
 
 def write_new_table(path, frame) -> Path:
     """Write a table (a pandas frame, without its index) as Parquet to a NEW file and give its path back: the same
-    door for a table the lab builds once and every later run reads (Tane, 12 Dec 2026, session 3: the control table
+    door for a table the lab builds once and every later run reads (the owner, 12 Dec 2026, session 3: the control table
     is "written once through the results door").
 
     Raises ResultExistsError, writing nothing, if any file is at `path` already. The file is opened for creation

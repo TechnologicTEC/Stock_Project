@@ -1,8 +1,8 @@
-"""BMS: is the price continuous across the join of its two pieces? (Tane, 4 Dec
+"""BMS: is the price continuous across the join of its two pieces? (the owner, 4 Dec
 2026; HANDOFF step 3.)
 
 THIS IS THE ONE PRICE CHANGE DATED BEFORE SEPTEMBER 2021 THAT MAY BE READ
-OUTSIDE THE 2016-2021 TEST. Tane allowed it as a data check on one name. It is
+OUTSIDE THE 2016-2021 TEST. The owner allowed it as a data check on one name. It is
 not a score-against-return number. The script reads the closes of two days,
 14 and 15 May 2019, for BMS, and nothing else.
 
@@ -11,7 +11,7 @@ close was opened:
   1. the raw close of 15 May 2019 is within 5% of the raw close of 14 May 2019;
   2. the split factor (split-adjusted close / raw close, the same day) is the
      same on the two days, to four decimal places.
-Both must hold. If either fails: STOP and bring Tane the figures.
+Both must hold. If either fails: STOP and bring the owner the figures.
 
     RESEARCH_DATA_ROOT=<the data folder> python research/workstreams/phase-1/bms_join_check.py
 """

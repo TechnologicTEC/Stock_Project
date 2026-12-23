@@ -1,5 +1,5 @@
 """SEC company numbers for the names that were index members before September
-2021 and are new to the lab (plan task 2.8; Tane's rule of 4 Dec 2026).
+2021 and are new to the lab (plan task 2.8; the owner's rule of 4 Dec 2026).
 
 Matched by COMPANY NAME, former names included, against SEC's full company-name
 list. Each candidate is then confirmed with its own filing index: it must have
@@ -42,7 +42,7 @@ TABLE = HERE / "new_members.csv"
 SETTLED = HERE / "settled_names.csv"
 MEMBERSHIP = HERE / "results" / "membership_2016.json"
 REPO_RAW = HERE.parents[1] / "data" / "raw"
-LEFT_OUT = {"ACE": "Tane's ruling of 3 Dec 2026: a change-log quirk; it can never enter the test"}
+LEFT_OUT = {"ACE": "the owner's ruling of 3 Dec 2026: a change-log quirk; it can never enter the test"}
 
 
 def span_of(row: dict) -> tuple[date, date]:
@@ -162,7 +162,7 @@ def main(argv: list[str]) -> int:
                   for r in csv.DictReader(handle) if r["status"] == "ok"]
     rows = [r for r in numbers.set_aside_shared(rows + phase0) if not r.get("phase0")]
 
-    # Names settled by Tane's rules of 4 Dec 2026 (settle_names.py: each with the filing it rests on).
+    # Names settled by the owner's rules of 4 Dec 2026 (settle_names.py: each with the filing it rests on).
     settled = {}
     if SETTLED.is_file():
         with open(SETTLED, encoding="utf-8", newline="") as handle:
@@ -177,7 +177,7 @@ def main(argv: list[str]) -> int:
     tiers = {}
     for r in rows:
         if r["status"] == "matched":
-            how = ("settled by Tane's rules" if r.get("settled_by") else
+            how = ("settled by the owner's rules" if r.get("settled_by") else
                    r["name_match"] + (" + both-ends rule" if r.get("decided_by") else ""))
             tiers[how] = tiers.get(how, 0) + 1
 

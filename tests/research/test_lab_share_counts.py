@@ -1,6 +1,6 @@
 """
 Share counts from a company's SEC filings, as they stood on a day (plan task
-2.10: measure what other filing tags and a maximum age would cover; Tane picks
+2.10: measure what other filing tags and a maximum age would cover; the owner picks
 the rule).
 
 The engine reads one tag, CommonStockSharesOutstanding, however old. Walmart's

@@ -24,7 +24,7 @@ source columns joined:
                 lists, SEC's list of names, S&P's press release, the S&P log)
   lab result    a lab result file (results/....json) or another ruled table
                 (a .csv name)
-  ruling only   a ruling of Tane's (his name and a date) and nothing above
+  ruling only   a ruling of the owner's (his name and a date) and nothing above
   prose only    none of the above
 
 For each table: its rows, the count in each class, and the row numbers (from
@@ -97,7 +97,7 @@ WEB = re.compile(r"https?://|www\.|\b[\w\-]+\.(?:com|org|gov)\b")
 OUTSIDE_RECORD = re.compile(r"State Street|SEC's dated (?:ticker )?lists|SEC's list|press release|S&P's release|S&P 500 log|S&P 400 log|"
                             r"the log's own|the log row|same log row|SEC filing index|annual report", re.I)
 LAB_RESULT = re.compile(r"results/[\w\-]+\.json|\b[\w\-]+\.csv\b")
-RULING = re.compile(r"Tane[^.]{0,40}?\d{1,2} Dec(?:ember)? 2026|\d{1,2} Dec(?:ember)? 2026[^.]{0,40}?Tane|Tane's (?:word|rule|ruling)", re.I)
+RULING = re.compile(r"the owner[^.]{0,40}?\d{1,2} Dec(?:ember)? 2026|\d{1,2} Dec(?:ember)? 2026[^.]{0,40}?The owner|the owner's (?:word|rule|ruling)", re.I)
 
 CLASSES = ("empty", "filing", "saved record", "lab result", "ruling only", "prose only")
 

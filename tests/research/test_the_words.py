@@ -1,5 +1,5 @@
 """
-The words a workstream follows, held to the lab and to each other (Tane, 20
+The words a workstream follows, held to the lab and to each other (the owner, 20
 Dec 2026, his ruling 4 on report 01c, and his word of 22 Dec 2026). Each test
 names the finding of report 01c whose fix it holds. The skill's own words are
 held by test_evaluate_factor_skill.py.
@@ -181,7 +181,15 @@ def test_work_reaches_main_by_pull_request_and_a_merge_commit():
         assert "work reaches `main` by pull request, merged with a merge commit, never squashed" in _words(document), document
     text = _words(RULES)
     assert "One pull request for each finished piece of work" in text
-    assert "Tane does every push, opens every pull request and merges it" in text
+    assert "The owner does every push, opens every pull request and merges it" in text
+
+
+def test_the_rules_and_the_projects_own_file_keep_the_owner_out_of_git():
+    """The owner's word of 23 Dec 2026: no name in a commit, and nothing personal in commits, pull requests or in general."""
+    assert "No commit holds the owner's name, or anything else personal" in _words(RULES)
+    assert "Nothing personal about the owner in git" in _words("CLAUDE.md")
+    for document in (RULES, "CLAUDE.md"):
+        assert "Commits are made as `Technologic`" in _words(document), document
 
 
 def test_no_live_document_still_says_the_old_way():
@@ -201,7 +209,7 @@ def test_the_rules_say_every_commit_becomes_public():
         assert "very commit on a branch becomes public" in text, document
         for thing in ("email", "a path on this PC", "usage figures", "a session id", "anything per account"):
             assert thing in text, f"{document}: {thing}"
-        assert "Removing it in a later commit is not enough: stop and tell Tane before any push" in text, document
+        assert "Removing it in a later commit is not enough: stop and tell the owner before any push" in text, document
 
 
 def test_the_leads_additions_go_on_the_workstreams_branch_as_its_last_commit():

@@ -11,7 +11,7 @@ Whether an idea predicts anything is not in it.
 THE RULE, WRITTEN BEFORE THE RUN (committed before the first run of this script). The list should test the popular
 technicals with as few entries as test them fairly. So where two of GOLDEN, MAD, RSI, MACD and BOLL have a median rank
 correlation of 0.90 or more, either sign, in the S&P 500, one of the two is left off the list: GOLDEN stays before MAD, and
-RSI before BOLL (the ones Tane named first, or named at all). Every other pair is shown and no rule is taken from it.
+RSI before BOLL (the ones the owner named first, or named at all). Every other pair is shown and no rule is taken from it.
 
 THE IDEAS. Each is written so that a HIGHER value is the one predicted to do better, because the harness's top fifth is the
 highest values. C is a split-adjusted close, the newest one no more than 14 days old (the platform's stale-price rule).

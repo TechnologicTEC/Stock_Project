@@ -8,7 +8,7 @@ committed, the made-up feature and its test were written test-first and committe
 and the Config was made with the skill's exact call for the S&P 500 (101 months, 2016-01 to 2024-05,
 purpose "new_feature"). Evaluate was never called. Three commits, none refused by the hook. The words
 failed in one place that stops a script outright (no document says how a workstream script imports the
-lab), and the hook ran past Tane's three minutes at two of the three commits. The rest are unclear or
+lab), and the hook ran past the owner's three minutes at two of the three commits. The rest are unclear or
 stale words that cost time but stop nothing.
 
 Facts of the rehearsal, not findings:
@@ -142,7 +142,7 @@ The sequence:
 5. Commit: `git add` of the two files, then
    `git commit -m "WS-99 rehearsal: the made-up feature WS99-TICKER-RANK and its test (test first, seen to fail)"`.
    Accepted, commit `6c081c4`, 6:20:31pm to 6:25:23pm (292 s by the clock). The hook's last line:
-   **"2206 passed, 3 skipped, 22 warnings in 287.24s (0:04:47)"**. No FAILED or ERROR line. Over Tane's
+   **"2206 passed, 3 skipped, 22 warnings in 287.24s (0:04:47)"**. No FAILED or ERROR line. Over the owner's
    three minutes (5.2).
 
 `research/lab/features/ws_99/ticker_rank.py` as committed:

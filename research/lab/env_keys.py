@@ -1,5 +1,5 @@
 """
-The few settings a research pull needs, and nothing else (Tane, 4 Dec 2026).
+The few settings a research pull needs, and nothing else (the owner, 4 Dec 2026).
 
 A working copy has no .env. The settings a pull needs are in the main folder's
 .env, beside the PRODUCTION database address and every other secret. So this
@@ -8,7 +8,7 @@ other line is parsed, kept or put into the environment. In particular
 DATABASE_URL is never read from it: the scratch database is set first, by
 research.lab0.guard.
 
-Two readers, each for one kind of pull, each allowed by Tane by name:
+Two readers, each for one kind of pull, each allowed by the owner by name:
 
 - the price pull: the two Alpaca market-data keys (never a bot account's);
 - the SEC step: the one line that says who is asking, which SEC requires.

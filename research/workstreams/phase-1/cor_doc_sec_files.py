@@ -1,6 +1,6 @@
 """The SEC files of the two companies that get keys of their own: CoreSite
 Realty Corp (0001490892, the S&P 400's COR to December 2021) and Physicians
-Realty Trust (0001574540, the S&P 400's DOC to March 2024). (Tane, 11 Dec
+Realty Trust (0001574540, the S&P 400's DOC to March 2024). (the owner, 11 Dec
 2026: "Two new keys for CoreSite Realty and Physicians Realty Trust: their
 bars asked of Alpaca 'as of' a date when the ticker was theirs ..., and
 their SEC company numbers and facts. ... Dry run with the call count first,

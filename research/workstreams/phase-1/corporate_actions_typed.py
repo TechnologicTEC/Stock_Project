@@ -1,5 +1,5 @@
 """Alpaca's own typed list of corporate actions, as a HINT for sorting the
-split-list events (Tane, 7 Dec 2026: "Yes, pull Alpaca's typed
+split-list events (the owner, 7 Dec 2026: "Yes, pull Alpaca's typed
 corporate-actions list (about 30 read-only calls, inside the window, dry run
 first) as a hint for sorting. Filings decide every ruling."). Written and
 committed before it is run.

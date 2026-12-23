@@ -1,6 +1,6 @@
 """WHAT the fix of the dividends listed twice TOUCHES: a count from days alone,
 made before the price door is given the table and so before any series is
-changed. (Tane, 8 Dec 2026, that night: "Record the fix under WS00-H2016 with
+changed. (the owner, 8 Dec 2026, that night: "Record the fix under WS00-H2016 with
 what it touches before any series changes".) Written and committed before it
 is run.
 

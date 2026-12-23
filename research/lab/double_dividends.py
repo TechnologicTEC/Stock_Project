@@ -12,7 +12,7 @@ dividend taken out twice gives 1.8031. A scan of the whole list
 than once at one rate; 25 read as carried for every row, none as carried
 once, 19 were too small to tell at 0.3%.
 
-TANE, that night: "Fix the doubled dividends before the test: where Alpaca's
+THE OWNER, that night: "Fix the doubled dividends before the test: where Alpaca's
 list holds one dividend twice, take it out once. Fix the 25 that read as
 doubled; put the other 20 through the same check and list any it cannot
 settle."
@@ -36,7 +36,7 @@ by half a cent (`allowed`, the allowance of the price door's level check). It
 READS AS EVERY ROW when EVERY ROW is inside that allowance of the step and
 ONCE is not; AS ONCE the other way round; anything else CANNOT BE SETTLED.
 
-LISTED ONCE, CARRIED TWICE (Tane, 11 Dec 2026: "every real dividend is taken
+LISTED ONCE, CARRIED TWICE (the owner, 11 Dec 2026: "every real dividend is taken
 out exactly once, whatever doubled it"). DHC's dividends of 26 July and 25
 October 2019 are in the list once and in the series twice (the step is ONCE
 squared; results/dividends_carried_twice.json). Such a row says so in a last
@@ -111,7 +111,7 @@ def read_table(path) -> dict[str, list[dict]]:
     "rows" is how often the LIST holds the dividend; "carried" is how often the SERIES carries it. For the
     rows of 8 Dec 2026 the two are one figure and the table has no `carried` for them: it is read as the
     rows. A row with a `carried` of its own is a dividend the list holds once and the series takes out
-    twice (Tane, 11 Dec 2026: "every real dividend is taken out exactly once, whatever doubled it")."""
+    twice (the owner, 11 Dec 2026: "every real dividend is taken out exactly once, whatever doubled it")."""
     out: dict[str, list[dict]] = {}
     with open(path, encoding="utf-8", newline="") as handle:
         for row in csv.DictReader(handle):

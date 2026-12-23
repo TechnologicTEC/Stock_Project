@@ -1,6 +1,6 @@
 """
 Research code cannot reach Yahoo Finance, or any price source it has not
-named (Tane, 7 Dec 2026).
+named (the owner, 7 Dec 2026).
 
 Why. On 7 Dec 2026 a research script asked the engine for bars without saying
 which source. The engine's rule for that is its no-key fallback, Yahoo
@@ -115,7 +115,7 @@ def test_outside_a_research_run_the_engine_is_left_as_it_is(monkeypatch):
     assert price_source.active() is False                       # this test's own database is not a scratch file
 
 
-# THE GUARD FAILS CLOSED (Tane, 14 Dec 2026, his ruling 4.8 on report 01a: "catch the import error alone"). Until then
+# THE GUARD FAILS CLOSED (the owner, 14 Dec 2026, his ruling 4.8 on report 01a: "catch the import error alone"). Until then
 # `active()` answered "not a research run" on ANY error asking the live engine, so a fault there switched the guard off
 # in silence. Now only a process without the app's database module is "not a research run"; any other error is raised.
 

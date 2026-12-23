@@ -7,7 +7,7 @@ door on 8 Dec 2026, BEFORE the dividends Alpaca's list holds twice were taken
 out once that night. research/RULES.md (7 Dec): "When a ruling changes a
 table, every figure measured on it before is out of date until it is measured
 again." A gate runs once as registered and is NOT run again here: this says
-how much of what they read has changed, for Tane.
+how much of what they read has changed, for the owner.
 
 WHAT IS COUNTED, in the gates' own setting (gate_checks.World: the S&P 500,
 the validation months, the boundary rule of research.lab.calendar.place), at

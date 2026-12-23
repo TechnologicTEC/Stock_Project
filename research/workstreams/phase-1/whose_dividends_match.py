@@ -1,6 +1,6 @@
 """Whose dividends the fully adjusted series of BNY, COR, DOC and CADE carry:
 THE MATCH of Alpaca's list under the earlier tickers against the days the
-sort of 10 Dec found. (Tane, 11 Dec 2026: "BNY, COR, DOC, CADE: check the
+sort of 10 Dec found. (the owner, 11 Dec 2026: "BNY, COR, DOC, CADE: check the
 reading first. Ask Alpaca's dividend list under the earlier tickers (count
 first, my go) and match the dates.") WRITTEN AND COMMITTED BEFORE THE LIST
 UNDER THE EARLIER TICKERS IS PULLED: no row of it had been seen.

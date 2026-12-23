@@ -1,6 +1,6 @@
 """
 An independent check of the change logs: S&P Dow Jones Indices' own press
-releases (Tane, 4 Dec 2026).
+releases (the owner, 4 Dec 2026).
 
 Why: the registered gate counts companies. A row missing from a log, when the
 row both adds and removes a name, leaves the count exactly right. Three such

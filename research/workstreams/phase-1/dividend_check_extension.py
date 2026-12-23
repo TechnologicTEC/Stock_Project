@@ -1,4 +1,4 @@
-"""The dividend check, extended (Tane, 4 Dec 2026). AN EXTENSION, NOT A RULE
+"""The dividend check, extended (the owner, 4 Dec 2026). AN EXTENSION, NOT A RULE
 CHANGE: the registered check (dividend_check_2016.py), its sample, its rule and
 its result stand as they are. This script adds two things beside it.
 
@@ -21,7 +21,7 @@ by their steps together).
 PART B. EVERY NAME, NOT A SAMPLE (the lead's addition, to count how far a
 missing dividend goes). The same two steps, the registered rule and then Part
 A, for every January member of each index in 2016 to 2020. It is a count for
-Tane to decide on. It is not the registered check and does not replace it.
+the owner to decide on. It is not the registered check and does not replace it.
 A missing dividend here is NOT yet a finding: each one is listed with the
 steps in its window and how far a later split magnifies cent rounding, to be
 looked at before it is called missing.
@@ -32,7 +32,7 @@ and 373 of the found matched only by steps added together. That matching
 could HIDE a missing dividend: a period short of its total took the next
 period's own step (Cracker Barrel's 2016 and 2018 fourth quarters).
 
-THE MATCHING FIXED FOR THE SECOND RUN (Tane, 4 Dec 2026: "fix the check's
+THE MATCHING FIXED FOR THE SECOND RUN (the owner, 4 Dec 2026: "fix the check's
 matching so a period can't borrow another period's step", test first; written
 and committed on 5 Dec 2026 BEFORE this run). The routes, their order, the
 windows and the figures above do not change. Two things do, both in
@@ -51,7 +51,7 @@ WHAT THE SECOND RUN MUST SHOW, written before it is made. THE KNOWN CASES
 MUST BE FLAGGED: Cracker Barrel (CBRL, S&P 400) in each of 2016, 2017, 2018
 and 2019, and Ford (F, S&P 500) in 2016. If any of the five is not flagged the
 fix has not worked: the script says so and exits with an error, and the work
-stops for Tane.
+stops for the owner.
 
 PART C. HOW MUCH THE COUNT CAN SEE (the lead's addition, 5 Dec 2026; written
 before the run). The flag count is only worth what the matching can catch, and

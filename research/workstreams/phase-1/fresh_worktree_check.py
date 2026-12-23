@@ -1,4 +1,4 @@
-"""Can a fresh git worktree run the harness on the real tables? (Tane, 12 Dec
+"""Can a fresh git worktree run the harness on the real tables? (the owner, 12 Dec
 2026, his point 3b: "Check that a fresh git worktree can run the harness on
 the real tables: every data path resolves.") Written and committed before it
 is run. A check of the tool: NO RETURN and no score is read or computed. No

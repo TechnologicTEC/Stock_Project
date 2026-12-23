@@ -1,5 +1,5 @@
 """
-The measures of the study of gate P1-G7's cause (Tane, 8 Dec 2026; registry
+The measures of the study of gate P1-G7's cause (the owner, 8 Dec 2026; registry
 phase-1.yaml, decisions_added_8_dec_2026). A STUDY OF THE TOOL ON NOISE. None
 of this is a rule of the lab: research.lab.stats is the rule, and nothing here
 changes it or is read by the harness.

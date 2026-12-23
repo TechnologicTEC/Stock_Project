@@ -227,7 +227,7 @@ def test_the_runner_places_a_buy_the_cash_covers_beyond_the_cushion(recorded):
 
 def test_a_buy_that_would_spend_more_than_half_the_cushion_waits_and_says_why(recorded):
     """$2,600 of cash covers the $2,526.59 — but only by spending $426.59 of the
-    $500 cushion. Buys may dip into half of it (risk.CUSHION_BUYS_MAY_USE, Tane
+    $500 cushion. Buys may dip into half of it (risk.CUSHION_BUYS_MAY_USE, the owner
     3 Nov 2026); the other $250 stays for a sale that opens lower than planned.
     Refused, and the journal names the cushion rather than implying the money
     isn't there."""

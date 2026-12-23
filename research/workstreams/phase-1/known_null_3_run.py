@@ -2,7 +2,7 @@
 indexes, to see the finished report (registry phase-1.yaml,
 harness_checks_added_14_dec_2026_session_c2, P1-KNOWN-NULL-3;
 research/CHANGELOG.md, 14 Dec 2026, session C2). Written and committed before
-it is run. Tane, 14 Dec 2026, for session C2: "the new harness check,
+it is run. The owner, 14 Dec 2026, for session C2: "the new harness check,
 registered, then run once from a fresh worktree on the finished code".
 
 A CHECK OF THE HARNESS, not a test of a signal. It is registered as a harness
@@ -43,10 +43,10 @@ commit into each report). It is run from a fresh git worktree, on the scratch
 database. No call of any kind: the whole run is inside
 research.lab.pull.no_network().
 
-WHATEVER IT READS, the two reports are brought to Tane as they are and the
+WHATEVER IT READS, the two reports are brought to the owner as they are and the
 script is not run again.
 
-CHANGED 14 DEC 2026, SESSION C3, ON TANE'S WORD: "Each index is a run of its
+CHANGED 14 DEC 2026, SESSION C3, ON THE OWNER'S WORD: "Each index is a run of its
 own. The run script takes the index; the session runs it for the S&P 500,
 commits that report (the hook is the check), then runs it for the S&P 400
 and commits that." The script as it ran on 14 Dec at 3:30pm, both indexes in
@@ -88,11 +88,11 @@ PARTS = ("4.4 the commit of a clean working copy", "4.5 its own name, run 1", "1
 
 
 def index_from(argv: list) -> str:
-    """The one index this run is for, from the command line (Tane, 14 Dec 2026: "The run script takes the index").
+    """The one index this run is for, from the command line (the owner, 14 Dec 2026: "The run script takes the index").
     Anything but one known index stops the run before anything is read."""
     if len(argv) != 1 or argv[0] not in run_settings.INDEXES:
         raise SystemExit(f"give one index, one of {', '.join(run_settings.INDEXES)}: each index is a run of its own "
-                         f"(Tane, 14 Dec 2026); given {argv!r}")
+                         f"(the owner, 14 Dec 2026); given {argv!r}")
     return argv[0]
 
 
@@ -181,7 +181,7 @@ def main(index: str) -> int:
     out = {"run": engine_pin.stamp(), "commit": commit, "entry": ENTRY_ID, "index": index,
            "rule": "the registry entry and this script's docstring, both committed before the run",
            "what_this_is": "a check of the harness on one known-null feature: the finished report, part by part, and the ten metrics of Section "
-                           "6.2; a harness check, outside the FDR family; one index a run (Tane, 14 Dec 2026)",
+                           "6.2; a harness check, outside the FDR family; one index a run (the owner, 14 Dec 2026)",
            "indexes": {}}
     began = time.time()
     settings = run_settings.for_index(index)

@@ -1,5 +1,5 @@
 """The fund's own record of SPY's distributions, and Alpaca's list held against it (research/lab/spy_record.py;
-Tane, 12 Dec 2026, session 4: "Hold ALL of Alpaca's 41 listed dividends against that record, not only the two
+the owner, 12 Dec 2026, session 4: "Hold ALL of Alpaca's 41 listed dividends against that record, not only the two
 quarters, and bring me any other that differs", and: "a total may show a quarter is missing, but each amount comes
 from a record that states it"). Made-up workbooks and made-up amounts only."""
 from __future__ import annotations

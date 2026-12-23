@@ -1,17 +1,17 @@
 """KEPT AS RUN, NOT TO BE RUN AGAIN AS IT IS. This was run on 5 Dec 2026 at
 about 6:28pm NZ against the ruling as it then stood (the average at most 200
-days old; Berkshire by its average). Tane's answers of about 7:25pm changed
+days old; Berkshire by its average). The owner's answers of about 7:25pm changed
 the ruling (280 days; Berkshire read from its reports; the average always
 wins) and research.lab.share_classes.count_on with it, so the call below no
 longer fits that function. What the ruling covers now is counted when the
 universe tables are built (results/build_universe.json).
 
 What the ruling for names with more than one class of share would cover,
-counted BEFORE it is put into the market cap (Tane's ruling of 5 Dec 2026;
+counted BEFORE it is put into the market cap (the owner's ruling of 5 Dec 2026;
 research.lab.share_classes). A count of name-months. Nothing is changed.
 Written and committed before it is run.
 
-Two things the ruling's words do not settle, which this counts so that Tane
+Two things the ruling's words do not settle, which this counts so that the owner
 can settle them:
 
 (1) WHERE A NAME OF THE GROUP ALSO HAS AN ORDINARY COUNT. Some of the 73

@@ -1,6 +1,6 @@
 """
 The known-null feature and its run script (registry phase-1.yaml,
-P1-KNOWN-NULL; Tane, 12 Dec 2026: "one registered known-null feature (pure
+P1-KNOWN-NULL; the owner, 12 Dec 2026: "one registered known-null feature (pure
 noise, registered as a harness check, outside the FDR family), on both
 indexes"; "tier A; predicted sign +1; sticky noise").
 
@@ -172,7 +172,7 @@ def test_a_registered_features_run_at_the_labs_four_holds_is_made_written_and_su
         assert got["verdict_at_the_registered_tier"]["reads"] in ("not shown", "clears both bars")
         assert "## Registered, and the verdict at the registered tier" in text
     else:
-        # SINCE SESSION 3 OF 12 DEC 2026 the S&P 400's report gives the S&P 400's clause and no verdict at the tier (Tane).
+        # SINCE SESSION 3 OF 12 DEC 2026 the S&P 400's report gives the S&P 400's clause and no verdict at the tier (the owner).
         # The script ran before that and is not run again; its summary still carries the report's own key, now empty there.
         assert got["verdict_at_the_registered_tier"] is None and "## Registered, and the S&P 400's clause" in text
     assert set(got["fixed_offset_verdicts"]) <= {63, 126} and 63 in got["fixed_offset_verdicts"]

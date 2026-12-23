@@ -490,7 +490,7 @@ def test_portfolio_with_no_sp500_names_says_that_is_why_it_stays_flat():
 
 
 # --------------------------------------------------------------------------
-# The lean is locked off (Tane, 3 Dec 2026). The research audit found the
+# The lean is locked off (the owner, 3 Dec 2026). The research audit found the
 # stored S&P 500 validation overstated by survivorship bias and a market-cap
 # error; on corrected data the edge is not significant. The stored result sat
 # at t 2.05 against a bar of 2.09, so one monthly run could have switched the

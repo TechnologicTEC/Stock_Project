@@ -1,5 +1,5 @@
 """Count S&P Dow Jones Indices' press releases about index changes, 2016-2021
-(asked for by Tane on 4 Dec 2026, before any of them is read).
+(asked for by the owner on 4 Dec 2026, before any of them is read).
 
 Reads only the yearly LISTING pages of press.spglobal.com (titles and dates),
 never a release itself. Each listing page is saved once and not asked for

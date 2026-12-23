@@ -26,7 +26,7 @@ way, with no network: on the answers asked while each company still traded.
 
     python research/workstreams/ws-00/delisted_source_test_2016_2020.py reread
 
-Later the same day Tane replaced "keep the longest answer" with an identity
+Later the same day the owner replaced "keep the longest answer" with an identity
 rule, and extended the test to the 3 earliest leavers of each index (2016-2018,
 any reason):
 
@@ -34,7 +34,7 @@ any reason):
     python research/workstreams/ws-00/delisted_source_test_2016_2020.py sample-earliest 2026-12-02
     python research/workstreams/ws-00/delisted_source_test_2016_2020.py ask-earliest
 
-Tane then replaced the earliest-leavers sample, which tested almost nothing
+The owner then replaced the earliest-leavers sample, which tested almost nothing
 (all six left by 1 Feb 2016), with names that were members through 2016 and
 left in 2017-2018:
 
@@ -229,7 +229,7 @@ def reread() -> int:
     return 0 if not not_covered else 1
 
 
-# --- the identity rule (Tane, 3 Dec 2026): it replaces "keep the longest answer" ---
+# --- the identity rule (the owner, 3 Dec 2026): it replaces "keep the longest answer" ---
 
 EARLIEST_LO, EARLIEST_HI, EARLIEST_N = date(2016, 1, 1), date(2018, 12, 31), 3
 EARLIEST_SAMPLE_FILE = RESULTS / "delisted_sample_2016_2018_earliest.json"
@@ -286,7 +286,7 @@ def reread_by_identity() -> int:
     failed = [f"{r['ticker']}: {r['identity_rule']['why_not']}" for r in out["rows"] if not r["identity_rule"]["covered"]]
     out["summary"]["identity_rule"] = {
         "what": "answers asked 15 and 45 days before the removal must be one series whose dates cover the exit; "
-                "replaces 'keep the longest answer' (Tane, 3 Dec 2026)",
+                "replaces 'keep the longest answer' (the owner, 3 Dec 2026)",
         "covered": sum(1 for r in out["rows"] if r["identity_rule"]["covered"]), "not_covered": failed, "passed": not failed}
     RESULT_FILE.write_text(json.dumps(out, indent=1), encoding="utf-8", newline="\n")
     guard.assert_scratch()
@@ -353,7 +353,7 @@ def ask_earliest() -> int:
     return 0 if not failed else 1
 
 
-# --- the replacement for the earliest-leavers sample (Tane, 3 Dec 2026) -------------
+# --- the replacement for the earliest-leavers sample (the owner, 3 Dec 2026) -------------
 #
 # The six earliest leavers all left by 1 Feb 2016, within a month of Alpaca's
 # first bar, so they tested almost nothing. Replaced by names that were members

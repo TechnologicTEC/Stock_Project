@@ -1,4 +1,4 @@
-"""A dividend Alpaca lists at an amount different from the filing takes the FILED amount (Tane, 12 Dec 2026:
+"""A dividend Alpaca lists at an amount different from the filing takes the FILED amount (the owner, 12 Dec 2026:
 "where Alpaca lists a dividend at an amount different from the filing, and the filing is cited, the filed amount
 is used. MAC's 21 April 2020: $0.50."). The table and its arithmetic. Made-up numbers only."""
 from datetime import date

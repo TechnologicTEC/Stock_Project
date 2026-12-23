@@ -1,11 +1,11 @@
 """WS00-H2016: THE ONE-TIME 2016-2021 TEST OF THE EXISTING SCORE. THE RUN SCRIPT.
 
-IT RUNS ONCE, ON TANE'S GO, AND NOT BEFORE. Written and committed on 8 Dec
+IT RUNS ONCE, ON THE OWNER'S GO, AND NOT BEFORE. Written and committed on 8 Dec
 2026 and NOT RUN. The registration is research/registry/ws-00.yaml,
 WS00-H2016, with every amendment recorded under it before the run; the rules
 are research/lab/h2016.py (tested). Where the registered words leave
 something open, what this script does is THE LEAD'S READING, each recorded
-under WS00-H2016 (the_leads_readings_and_the_comparison_10_dec) for Tane to
+under WS00-H2016 (the_leads_readings_and_the_comparison_10_dec) for the owner to
 overrule before the run.
 
     python research/workstreams/phase-1/ws00_h2016_run.py
@@ -17,7 +17,7 @@ overrule before the run.
         THE SMOKE: THE SAME PATH ON MONTHS ENTERED FROM OCTOBER 2021, which
         are not locked for the existing score, with a throwaway seed (1) and
         six noise features. It is there to find a fault in the script before
-        the one run is made. IT IS TWO COMMANDS, AS THE REAL RUN IS (Tane, 10
+        the one run is made. IT IS TWO COMMANDS, AS THE REAL RUN IS (the owner, 10
         Dec 2026): the first is stage 1 and writes the gates file and the
         scores into the folder; the second is stage 2 in a NEW process, on a
         World made new, and has nothing of the first but those files. Both
@@ -30,22 +30,22 @@ overrule before the run.
         data check: it asked its World for something only stage 1's scoring
         had set, and the smoke's stage 2 had found it left behind in memory.
     python research/workstreams/phase-1/ws00_h2016_run.py --go gates
-        ONLY ON TANE'S GO. Stage 1, the checks that read no return: the
+        ONLY ON THE OWNER'S GO. Stage 1, the checks that read no return: the
         scores, the entry prices, the two gates, the comparability check and
         the coverage tables. Writes results/ws00_h2016_gates.json and the
         scores, and STOPS. (Plan, Step 4: "The no-return checks, then STOP;
-        Tane's go; one run".)
+        the owner's go; one run".)
     python research/workstreams/phase-1/ws00_h2016_run.py --go run
-        ONLY ON TANE'S GO. Stage 2, the returns and every figure, on the
+        ONLY ON THE OWNER'S GO. Stage 2, the returns and every figure, on the
         months and scores stage 1 fixed. Writes results/ws00_h2016.json. A
         result is never written over, and the lab's lock refuses a second
         run once a result is recorded in the registry.
     Set RESEARCH_DATA_ROOT to the data folder. No call is made: every stage
     is inside research.lab.pull.no_network().
-    AN UNCLEAN WORKING COPY IS REFUSED (Tane, 10 Dec 2026): each stage stops
+    AN UNCLEAN WORKING COPY IS REFUSED (the owner, 10 Dec 2026): each stage stops
     if git shows any change or any untracked file, and writes the commit it
     ran from into its result. Stage 1's commit is tagged locally and the tag
-    is never pushed. THE TAG IS research/ws00-h2016-run-2 (Tane, 10 Dec 2026,
+    is never pushed. THE TAG IS research/ws00-h2016-run-2 (the owner, 10 Dec 2026,
     that night): research/ws00-h2016-run stays on the commit of the first
     attempt, whose stage 2 stopped with an error before any result. Stage 2
     also stops if anything but a record or a result file differs between
@@ -78,14 +78,14 @@ THE ORDER, as registered.
       out. THE WINDOW'S FIRST MONTH is the first that passes both gates: a
       month that fails before it is listed, is not in the window and does
       not count; every month from the first onward counts, failures
-      included (Tane, 10 Dec 2026). More than a fifth of the window's months
+      included (the owner, 10 Dec 2026). More than a fifth of the window's months
       out: "not reliable", and then NO NUMBER of that index is shown: the
       words and why are printed and its figures are kept in the result file
-      under that label (Tane, 10 Dec 2026).
+      under that label (the owner, 10 Dec 2026).
     The comparability check: valuation coverage (under 60% fails); momentum
       missing for more than 20% of the scored names in more than 20% of the
       months (fails). MISSING IS "NO TWELVE-MONTH MOMENTUM": fewer than 253
-      bars handed to the engine (Tane, 10 Dec 2026); the count by "no
+      bars handed to the engine (the owner, 10 Dec 2026); the count by "no
       momentum score at all" is shown beside it and judges nothing. A
       failure labels the index's main result "not comparable to the
       baseline".
@@ -98,13 +98,13 @@ THE ORDER, as registered.
       same names, months and returns. The noise is drawn here, inside the
       one run, from the seed [20162021, 500 or 400, block], blocks 0 to 9.
       Reported: both bars, the t, the share of the noise beyond the t and
-      beyond the Student's bar, and the verdict in the three sentences Tane
+      beyond the Student's bar, and the verdict in the three sentences the owner
       fixed in the registry before the run (10 Dec 2026): "the composite
       worked in 2016-2021 (supporting evidence, not a clean holdout)"; "not
       shown in 2016-2021"; "the composite worked the wrong way in
       2016-2021".
     THE SECONDARY TESTS, each FIGURES WITH ITS t AND ITS STUDENT'S BAR, NO
-      VERDICT (Tane, 8 Dec 2026, that night, and 10 Dec: one t a figure, the
+      VERDICT (the owner, 8 Dec 2026, that night, and 10 Dec: one t a figure, the
       ordinary t at 21 trading days and the fixed offset's at 63 and 126; no
       Newey-West or platform t), each bar registered for it shown beside
       its t:
@@ -114,7 +114,7 @@ THE ORDER, as registered.
       returns); (e) 63 and 126 trading days on the fixed offset with the
       other offsets beside it, and 252 trading days as figures only; (f) the
       names with all four factors; (g) the failure sensitivity runs at -30%
-      and -100%, at every hold; and two added by Tane on 10 Dec 2026 before
+      and -100%, at every hold; and two added by the owner on 10 Dec 2026 before
       the run, each a figure with no verdict: (h) the composite on the
       months entered from February 2017, where every name has a full year
       of bars; (i) the composite against PRICE-ONLY returns, beside the
@@ -172,10 +172,10 @@ OUT = HERE / "results" / "ws00_h2016.json"
 OUT_GATES = HERE / "results" / "ws00_h2016_gates.json"
 INDEXES = ("sp500", "sp400")
 PURPOSE = "h2016"
-TAG = "research/ws00-h2016-run-2"                # the local tag on the commit stage 1 is run from; never pushed (Tane, 10 Dec 2026).
+TAG = "research/ws00-h2016-run-2"                # the local tag on the commit stage 1 is run from; never pushed (the owner, 10 Dec 2026).
                                                  # research/ws00-h2016-run stays on the commit of the first attempt (1c8cc0b)
 
-# EVERYTHING STAGE 2 TAKES FROM STAGE 1 (Tane, 10 Dec 2026: "list everything stage 2 takes from stage 1, and show each is in
+# EVERYTHING STAGE 2 TAKES FROM STAGE 1 (the owner, 10 Dec 2026: "list everything stage 2 takes from stage 1, and show each is in
 # those two files"). The two stages are two processes: stage 2 has a World it makes itself, from the data and the tables,
 # and the files below. do_run checks that each named part is there before anything is run, in the smoke as in the real run.
 TAKEN_FROM_STAGE_1 = {
@@ -312,7 +312,7 @@ SAID_WITH_THE_RESULT = (
     "Spin-offs that keep Alpaca's own adjustment: HSIC (an expected rate), TT (no rate) and TechnipFMC (Technip Energies, listed in Paris: no "
     "first close can be pulled; one S&P 500 member hold at 21 trading days, entered 1 February 2021, and 3, 6 and 12 at the longer holds, "
     "read Alpaca's own factor 0.7003; how far that is from the engine's factor is NOT KNOWN, so its effect on those holds CANNOT BE SHOWN TO "
-    "BE UNDER 1%; accepted by Tane as a known limit; no member month's momentum looks back over the day); Altaba's step of 24 September "
+    "BE UNDER 1%; accepted by the owner as a known limit; no member month's momentum looks back over the day); Altaba's step of 24 September "
     "2019 is not explained (rulings_on_the_open_points_8_dec_night, c; varex_and_dt_midstream_take_the_engines_factor_10_dec; "
     "rulings_on_the_three_points_10_dec_evening, h).",
     "'Momentum missing' in the comparability check is no twelve-month momentum: fewer than 253 bars handed to the engine. The months entered "
@@ -556,7 +556,7 @@ def stage_gates(world: World, index: str, *, purpose: str, smoke: bool, started:
                                                     "status": "no sector profile", "month": month.label, "entry": month.entry,
                                                     "universe": index})], ignore_index=True)
         table["member"], table["today"] = table["key"].isin(set(companies)), table["key"].isin(todays)
-        # the bars the engine's momentum reads for the name that day: "momentum missing" is fewer than 253 of them (Tane, 10 Dec 2026)
+        # the bars the engine's momentum reads for the name that day: "momentum missing" is fewer than 253 of them (the owner, 10 Dec 2026)
         table["bars_handed"] = [h2016.bars_handed(handed[key].prices, month.as_of) for key in table["key"]]
         table["entry_price"] = [h2016.has_entry_price(world.load_total(key), month.entry) if key in set(companies) else None for key in table["key"]]
         for key in companies:
@@ -782,12 +782,12 @@ def stage_run(world: World, index: str, gate: dict, scores: pd.DataFrame, *, pur
         at_hold["the_result_it_stands_beside_mean_ic"] = beside.get("mean_ic") if isinstance(beside, dict) else None
         secondary["g_failure_sensitivity"][hold] = at_hold
     # (h) the composite as in the primary test, on the months where every name has a full year of bars: entered from
-    # February 2017 (Tane, 10 Dec 2026: "one figure only ... with no verdict")
+    # February 2017 (the owner, 10 Dec 2026: "one figure only ... with no verdict")
     full_year = main[main["month"] >= h2016.FULL_YEAR_FROM]
     secondary["h_months_entered_from_february_2017"] = {
         **h2016.figures(ics_of(full_year, "score_corrected"), hold=h2016.STEP, first_month=first_month),
         "months_from": h2016.FULL_YEAR_FROM, "rows": int(len(full_year)), "of": int(len(main))}
-    # (i) the composite as in the primary test against PRICE-ONLY returns, beside the primary's figure (Tane, 10 Dec 2026:
+    # (i) the composite as in the primary test against PRICE-ONLY returns, beside the primary's figure (the owner, 10 Dec 2026:
     # "total return as the main figure, price-only beside it ... a figure, no verdict")
     beside_it = joined(returns_of(world, index, months[h2016.STEP], companies, h2016.STEP, purpose=purpose, load_name=world.load_price_only))
     secondary["i_price_only_beside_the_composite"] = {
@@ -813,7 +813,7 @@ def stage_run(world: World, index: str, gate: dict, scores: pd.DataFrame, *, pur
         "the_reading_is_the_only_verdict": True, "noise": {"seed": seed, "blocks": blocks, "features_a_block": block, "features": blocks * block},
         "secondary_tests": secondary, "data_check_returns_from_events": check,
     }
-    # Tane, 10 Dec 2026: an index that is "not reliable" shows no number; its figures are kept in the result under that label
+    # The owner, 10 Dec 2026: an index that is "not reliable" shows no number; its figures are kept in the result under that label
     return made if reliable else h2016.kept_as_not_reliable(made, gate["gates"])
 
 
@@ -851,7 +851,7 @@ def stage_1_lines(index: str, gate: dict) -> list[str]:
 
 
 def stage_2_lines(index: str, made: dict) -> list[str]:
-    """What stage 2 prints for one index. An index that is "not reliable" prints the words and why, and no figure (Tane, 10
+    """What stage 2 prints for one index. An index that is "not reliable" prints the words and why, and no figure (the owner, 10
     Dec 2026); "not comparable to the baseline" still prints its number, under that label."""
     lines, got = [], made.get("primary_test")
     if got:
@@ -893,7 +893,7 @@ def show_plan(world: World) -> None:
     stamp = tables_stamp()
     say(f"\ntables read: {len(stamp)}; " + "; ".join(f"{name} {found['rows']} rows" for name, found in stamp.items() if found["rows"] is not None))
     say(f"the registry says the result is recorded: {locks.h2016_recorded()} | a gates file is there: {OUT_GATES.is_file()} | a result file is there: {OUT.is_file()}")
-    say("To run: --go gates, then --go run, each ONLY ON TANE'S GO.")
+    say("To run: --go gates, then --go run, each ONLY ON THE OWNER'S GO.")
 
 
 def scores_path(index: str) -> Path:
@@ -1005,7 +1005,7 @@ def main() -> int:
         if locks.h2016_recorded():
             say("STOP: the registry already holds a result for WS00-H2016. It runs once.")
             return 2
-        try:                                             # Tane, 10 Dec 2026: an unclean working copy is refused, and the commit is written
+        try:                                             # the owner, 10 Dec 2026: an unclean working copy is refused, and the commit is written
             commit = working_copy.require_clean()
         except working_copy.UncleanWorkingCopy as exc:
             say(f"STOP: {exc}")
@@ -1064,7 +1064,7 @@ def do_gates(world: World, *, run: dict, commit: str | None, tagged: str | None,
         return 0
     for line in lines:
         say(line)
-    say(f"STAGE 1 IS DONE: no return was read. Wrote {out_gates.name} and the scores. STOP for Tane's go on the run. | {out['minutes']} min")
+    say(f"STAGE 1 IS DONE: no return was read. Wrote {out_gates.name} and the scores. STOP for the owner's go on the run. | {out['minutes']} min")
     return 0
 
 
@@ -1101,7 +1101,7 @@ def do_run(world: World, *, run: dict, commit: str | None, tagged: str | None, o
         say("STOP: the result file is already there. The test runs once.")
         return 2
     if not out_gates.is_file() or not all(scores_at(index).is_file() for index in INDEXES):
-        say("STOP: stage 1 has not been run. Run --go gates first, on Tane's go."
+        say("STOP: stage 1 has not been run. Run --go gates first, on the owner's go."
             + (" (The smoke: run --smoke gates with this folder first.)" if SMOKE else ""))
         return 2
     gates_file = json.loads(out_gates.read_text(encoding="utf-8"))

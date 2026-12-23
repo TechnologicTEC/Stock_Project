@@ -1,5 +1,5 @@
 """Decision B: what does the monthly validation job actually get for Q and
-SKYD? (Tane, 7 Dec 2026: "find out, don't assume. What does the monthly job
+SKYD? (the owner, 7 Dec 2026: "find out, don't assume. What does the monthly job
 actually get for Q and SKYD? Read production's stored bars through prod_read;
 if the job asks Alpaca each time, one read-only call per key, counted first.
 P1-G1 uses exactly that. Record which.") Written and committed before it is
@@ -20,7 +20,7 @@ disposed every time):
   CR, SW    the identity rule found another company's bars under each, inside
             2021-26 (Crane's fall of 4 April 2023; WestRock's bars to 5 July
             2024). research/RULES.md: "A failure inside 2021-26 is a
-            production item too: bring it to Tane with what production's
+            production item too: bring it to the owner with what production's
             prices show."
 Four statements. Nothing is written to production and nothing else is read.
 

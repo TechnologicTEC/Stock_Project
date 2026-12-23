@@ -1,4 +1,4 @@
-"""Tane's rule for a wrong share count, measured BEFORE it is adopted (5 Dec
+"""The owner's rule for a wrong share count, measured BEFORE it is adopted (5 Dec
 2026, about 4:20pm NZ): "A flagged count falls back to the last unflagged
 count while it is under 200 days old. Compare against the last unflagged
 count ... but measure that it removes the 20 false flags before adopting it.
@@ -26,8 +26,8 @@ rule's count (share_count_checks.counts_through_time):
       the two sources disagree by more than 2x, and the other is within 2x of
         the last unflagged count      -> the other source is the one to use
       they disagree, and neither is   -> no market cap; the name is listed
-      they AGREE with each other      -> NOT SETTLED by Tane's words: listed
-      there is no other source        -> NOT SETTLED by Tane's words: listed
+      they AGREE with each other      -> NOT SETTLED by the owner's words: listed
+      there is no other source        -> NOT SETTLED by the owner's words: listed
     The last two are counted with the name-months that would be left with no
     market cap if the rule were applied as written, so that he can see it.
 
@@ -83,9 +83,9 @@ def walked(counts: list[dict], sources: dict, events: list) -> list[dict]:
             continue
         other = share_counts.as_of(sources[OTHER[item["source"]]], item["filed"])
         if other is None or abs((item["on"] - other["on"]).days) > MAX_AGE:
-            item["lasting_outcome"] = "only one source: not settled by Tane's words"
+            item["lasting_outcome"] = "only one source: not settled by the owner's words"
         elif not far(against(other, item, events)):
-            item["lasting_outcome"] = "the two sources agree with each other: not settled by Tane's words"
+            item["lasting_outcome"] = "the two sources agree with each other: not settled by the owner's words"
         elif not far(against(other, item["last_unflagged"], events)):
             item["lasting_outcome"] = "the sources disagree; the other one fits the earlier counts: use it"
         else:

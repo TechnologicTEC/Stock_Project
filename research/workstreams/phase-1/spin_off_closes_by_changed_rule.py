@@ -1,5 +1,5 @@
 """The saved answers for Brighthouse and Dow, judged again by the rule for
-bars before the listed day AS TANE CHANGED IT on the night of 8 Dec 2026:
+bars before the listed day AS THE OWNER CHANGED IT on the night of 8 Dec 2026:
 "Bars with no volume never count (the padded-bar rule). The limit for bars
 with volume is 20 trading days. Dow and Brighthouse use the listed day's
 close." (registry phase-1.yaml, decisions_added_8_dec_2026_night.) Written

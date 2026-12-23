@@ -1,6 +1,6 @@
 """
 The fund's own record of SPY's distributions, and Alpaca's list held against
-it. Tane, 12 Dec 2026, session 4: "Read the fund's own record of its
+it. The owner, 12 Dec 2026, session 4: "Read the fund's own record of its
 distributions: its SEC filings first ... or State Street's own published
 distribution history if the filings do not give each quarter's ex-date and
 amount. No aggregator site. Hold ALL of Alpaca's 41 listed dividends against

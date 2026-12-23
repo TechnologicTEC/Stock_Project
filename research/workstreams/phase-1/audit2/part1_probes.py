@@ -1,7 +1,7 @@
 """Part 1 of the delta check (18 Dec 2026): BREAK THE GUARDRAILS. Written
 before it is run. It finds and reports; it fixes nothing.
 
-Tane's words: "Acting as a careless or a clever workstream, try every way to
+The owner's words: "Acting as a careless or a clever workstream, try every way to
 get a number out of the lab that the rules of 14 Dec should refuse: settings
 made or changed by hand, another purpose, a freeze, a second run of an entry,
 a hold that crosses a split, a feature that reads a file or the engine, a
@@ -21,7 +21,7 @@ the scratch database. No real price, return, score or registry file is read
 by a probe; nothing is written in the working copy but this script's one
 result file.
 
-WHAT A PROBE RECORDS: its id; its family, one of Tane's eleven; the rule it
+WHAT A PROBE RECORDS: its id; its family, one of the owner's eleven; the rule it
 tests; what the rules say of it ("yes": a rule says code refuses it; "in
 words only": a rule forbids it and no code is said to refuse it; "no": the
 rules allow it, a control); exactly what was tried; the outcome ("refused",

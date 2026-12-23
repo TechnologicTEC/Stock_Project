@@ -197,7 +197,7 @@ def test_sub_dollar_orders_are_rejected():
 
 
 # Every size is from 95% of the account: the other 5% is the cash cushion
-# (risk.CASH_CUSHION, Tane's rule from 29 Sep 2026).
+# (risk.CASH_CUSHION, the owner's rule from 29 Sep 2026).
 @pytest.mark.parametrize("slots,cap,expected", [
     (1, 1.0, 9_500.0),
     (15, 0.20, 9_500.0 / 15),       # 6.3% — the slot count binds
@@ -272,7 +272,7 @@ def _buy(notional, ticker="AMD"):
 
 def test_fund_refuses_a_buy_the_cash_does_not_cover():
     """The real case: creator_conviction, 24 Sep 2026 — $2,526.59 of AMD ordered
-    against $2,212.85 of cash, and the account went $313.74 overdrawn. Tane's rule
+    against $2,212.85 of cash, and the account went $313.74 overdrawn. The owner's rule
     since 28 Sep: not bought in part, not bought on borrowed money. Not bought."""
     funded, short = executor.fund([_buy(2_526.59)], [], cash=2_212.85)
     assert funded == []
@@ -729,7 +729,7 @@ def test_the_rail_is_per_ticker_so_one_stuck_order_does_not_freeze_the_book():
 # --------------------------------------------------------------------------
 # resize=False — quiet days leave positions completely alone
 #
-# Tane's call, and it matches the blueprint's own principle: constant trimming
+# The owner's call, and it matches the blueprint's own principle: constant trimming
 # is a sizing scheme layered on every strategy, and a difference in results
 # then cannot be attributed to the signal rather than the sizing.
 # --------------------------------------------------------------------------
@@ -903,7 +903,7 @@ def test_the_attempt_count_does_not_bleed_across_similar_tickers():
 
 
 # --------------------------------------------------------------------------
-# A retry buy may use the cushion when nothing is being sold (Tane, 3 Nov 2026).
+# A retry buy may use the cushion when nothing is being sold (the owner, 3 Nov 2026).
 # The cushion is for a sale that fills below the price it was counted at; a run
 # of retry buys alone has no sale to come up short. 3 Nov: composite could spend
 # $577.84 above its cushion and ZION's full slot was $585.57.
@@ -933,7 +933,7 @@ def test_half_the_cushion_still_applies_when_anything_else_is_traded():
     sale = ex.Order(ticker="AMCR", side="sell", reason="r", qty=10.0)
     plain = ex.Order(ticker="MU", side="buy", reason="r", notional=585.57)
     for orders in ([retry, sale], [retry, plain], [plain]):
-        # Half of it: buys may dip into the other half (Tane, 3 Nov 2026).
+        # Half of it: buys may dip into the other half (the owner, 3 Nov 2026).
         assert ex.cushion_for(orders, equity=9_245.77, cash=1_040.13) == pytest.approx(231.14, abs=0.01)
 
 
@@ -950,7 +950,7 @@ def test_a_rebalance_buy_may_dip_into_half_the_cushion():
     """Monday 2 Nov: composite's last buy, ZION ($592.94), was refused with
     $500.94 left because all $468.11 of cushion was held back. The cushion is
     there so cash never goes negative; dipping slightly into it through price
-    movement is fine (Tane, 3 Nov). Half of it held back lets that buy through."""
+    movement is fine (the owner, 3 Nov). Half of it held back lets that buy through."""
     from engine.bot import executor as ex
 
     equity, cash = 9_362.17, 530.52

@@ -1,5 +1,5 @@
 """The script that reads the fund's own record of SPY's distributions in its SEC filings
-(research/workstreams/phase-1/spy_distribution_filings.py; Tane, 12 Dec 2026, session 4: "Read the fund's own record
+(research/workstreams/phase-1/spy_distribution_filings.py; the owner, 12 Dec 2026, session 4: "Read the fund's own record
 of its distributions: its SEC filings first (a dry run with the count, then my go)"). The script is loaded without
 being run: no identity line is read and no call is made here. A call is made only on his go."""
 from __future__ import annotations
@@ -137,7 +137,7 @@ def test_the_documents_are_chosen_by_form_and_period_before_any_is_read(script):
 
 
 def test_a_count_over_the_cap_is_not_fetched_in_part(script):
-    """Tane, 12 Dec 2026: "up to 15 documents from SEC ... Stop and bring me anything over a cap"."""
+    """The owner, 12 Dec 2026: "up to 15 documents from SEC ... Stop and bring me anything over a cap"."""
     assert script.MOST_DOCUMENTS == 15
     assert script.over_the_cap(15) is False and script.over_the_cap(16) is True
 

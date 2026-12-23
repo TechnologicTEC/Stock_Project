@@ -1,5 +1,5 @@
 """DPS: is the July 2018 special dividend in the fully adjusted ("all") price
-series? (Tane, 4 Dec 2026; HANDOFF step 2. If it is not: STOP and bring it to
+series? (the owner, 4 Dec 2026; HANDOFF step 2. If it is not: STOP and bring it to
 him.)
 
 Dr Pepper Snapple is kept whole by its ruling (series_rulings.csv): the same

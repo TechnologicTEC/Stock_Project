@@ -1,5 +1,5 @@
 """
-Tane's rules of 8 Dec 2026 for the close a spin-off's factor is worked out
+The owner's rules of 8 Dec 2026 for the close a spin-off's factor is worked out
 from (registry phase-1.yaml, decisions_added_8_dec_2026_evening). Pure
 functions on saved answers: no call is made here, and no return is computed.
 
@@ -33,7 +33,7 @@ READING: a row whose gap, read to one decimal place of a percent as his
 figure was, is 5.5% or more is not moved to the engine's factor: it stays as
 it is and is brought to him.
 
-CHANGED BY TANE THAT NIGHT (8 Dec 2026; registry phase-1.yaml,
+CHANGED BY THE OWNER THAT NIGHT (8 Dec 2026; registry phase-1.yaml,
 decisions_added_8_dec_2026_night). Nothing above is edited.
   - "Bars with no volume never count (the padded-bar rule). The limit for
     bars with volume is 20 trading days. Dow and Brighthouse use the listed
@@ -54,7 +54,7 @@ from __future__ import annotations
 from bisect import bisect_left
 from datetime import date
 
-EARLY_TRADING_DAYS = 20         # for bars with volume (Tane, 8 Dec 2026, that night; 10 until then)
+EARLY_TRADING_DAYS = 20         # for bars with volume (the owner, 8 Dec 2026, that night; 10 until then)
 NOT_ON_TRUST_PCT = 5.5          # WITHDRAWN that night; it was PKY's 5.46% read to one decimal place of a percent
 HALF_A_CENT = 0.005
 OPEN_WITHIN = 0.01              # the series' factor reads as made from the open when the price it implies is within 1% of it
@@ -120,7 +120,7 @@ def gap(engines_factor: float, list_factor: float) -> float:
 
 
 def taken_on_trust(the_gap: float | None) -> bool:
-    """WITHDRAWN (Tane, 8 Dec 2026, that night: "not a threshold"). It decides nothing. False for a gap that
+    """WITHDRAWN (the owner, 8 Dec 2026, that night: "not a threshold"). It decides nothing. False for a gap that
     reads 5.5% or more to one decimal place of a percent, and where there is no gap to read."""
     return the_gap is not None and round(100.0 * the_gap, 1) < NOT_ON_TRUST_PCT
 
@@ -172,7 +172,7 @@ def a_new_listing(first: list, second: list | None, listed_day, market_days: lis
     """A NEW COMPANY with bars before its listed day: {"passes", "close_on_the_day", "why_not", "early",
     "two_answers", "bar"}. The listed day's close is used when no bar WITH VOLUME of either answer is more
     than 20 trading days before the day, the day's bar traded (volume above zero) in both, and the two
-    answers are one series. A bar with no volume never counts (Tane, 8 Dec 2026, that night): it is counted
+    answers are one series. A bar with no volume never counts (the owner, 8 Dec 2026, that night): it is counted
     under "bars_with_no_volume_before_the_listed_day" and decides nothing.
 
     FROM 2021 (`second` None, `sec_lists` given: research.lab0.identity.cik_at): SEC's dated ticker lists stand

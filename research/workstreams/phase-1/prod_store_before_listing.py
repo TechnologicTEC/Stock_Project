@@ -1,5 +1,5 @@
 """Which tickers of today's index lists does production store bars for from
-before the present company's own bars begin? (Tane, 8 Dec 2026: "Use it to
+before the present company's own bars begin? (the owner, 8 Dec 2026: "Use it to
 list any other ticker whose stored bars begin before its company listed
 (cases like SW), for the Phase 4 list.") Written and committed BEFORE the
 read of production's spans is sent (prod_store_spans_read.py).
@@ -40,7 +40,7 @@ A TICKER IS LISTED when production's first stored day under the source
                                  share for one; a ticker passed to a company
                                  the member handed out). The same ticker and
                                  maybe the same business: LISTED APART, for
-                                 Tane to say whether it is a case like SW;
+                                 the owner to say whether it is a case like SW;
       "not ruled"                the join before F has no ruling;
       "the lab's file begins later"  no cut: the lab's first bar for the key
                                  is F and production stores earlier days.
@@ -53,7 +53,7 @@ stored day 28 July 2020 (results/prod_bars_read.json). CR is NOT listed
 NOT JUDGED, and named: a ticker of the lists that production stores bars for
 and the lab has no price file for.
 
-ALSO COUNTED, for what Tane asked about the monthly job (counts by index, no
+ALSO COUNTED, for what the owner asked about the monthly job (counts by index, no
 ticker named): of each list's tickers, how many production stores bars for;
 how many of those begin on or before the first day the validation's span
 reads plus 4 days (the engine's own tolerance: 15 December 2020 for the S&P
@@ -63,7 +63,7 @@ many begin later for neither reason. And the same split by how long the
 store runs: the count of tickers whose store begins within 30 days of 400
 days before its last stored day (the weekly leaderboard's window).
 
-NOTHING IS ADDED TO THE PHASE 4 LIST BY THIS SCRIPT. The list goes to Tane.
+NOTHING IS ADDED TO THE PHASE 4 LIST BY THIS SCRIPT. The list goes to the owner.
 
     RESEARCH_DATA_ROOT=<the data folder> python research/workstreams/phase-1/prod_store_before_listing.py <the day of the read>
 """
@@ -190,7 +190,7 @@ def main(argv: list[str]) -> int:
               f"{item['production_last_stored_day']} ({item['production_bars']} bars) | own from {item['the_present_companys_first_own_day']} | "
               f"at most {item['market_days_from_the_first_stored_day_to_the_day_before']} bars before | {item['the_labs_words'][:110]}")
     print(f"not judged: {[item['ticker'] for item in not_judged]}")
-    print(f"SW and CR come out as known beforehand: {as_known}" + ("" if as_known else "  -> SAY SO TO TANE: the rule does not see the case it was written for"))
+    print(f"SW and CR come out as known beforehand: {as_known}" + ("" if as_known else "  -> SAY SO TO THE OWNER: the rule does not see the case it was written for"))
     print(f"wrote {OUT.name}")
     return 0 if as_known else 2
 

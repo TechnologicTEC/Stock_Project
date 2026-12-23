@@ -1,5 +1,5 @@
 """The factor each confirmed dividend implies (registry phase-1.yaml, P1-C1,
-rule for run 3; Tane, 4 Dec 2026).
+rule for run 3; the owner, 4 Dec 2026).
 
 For a name with a cash dividend that went ex between Phase 0's price pull and
 the lab's (results/dividends_between_pulls.json), the factor is

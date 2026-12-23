@@ -25,12 +25,12 @@
 
 **No return was read, no data source was called, and nothing is registered.**
 
-**Waiting on Tane**
+**Waiting on the owner**
 - His word on the list, and on WS06-REV1M as the first entry.
 
 ## 2026-12-23 · Part 2: WS06-REV1M, one-month reversal, on both indexes: not shown (11:20am to 11:52am NZ, from the clock)
 
-**Decided by Tane**
+**Decided by the owner**
 - The 13 as `CANDIDATES.md` defines them, all run whatever the first ones show;
   WS06-REV1M first, tier A. His other rulings are at the top of that file.
 
@@ -61,6 +61,6 @@ Apple's split of 31 August 2020 is not read as a fall.
 - One new test first failed on its own made-up data: a ruling with no event in
   the price file. The lab refused it, rightly. The made-up file was mended.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - His reading of both reports, and the lead's rulings on the 18 places in
   `HANDOFF.md`.

@@ -1,6 +1,6 @@
 """
 The sector profile the engine scores a name on, for the lab's own source
-(Tane, 12 Dec 2026, session 3: the control table is "the four existing
+(the owner, 12 Dec 2026, session 3: the control table is "the four existing
 factors, scored by the engine's own code").
 
 WHY IT IS HERE. The engine's scoring curves are by sector, so a name with no

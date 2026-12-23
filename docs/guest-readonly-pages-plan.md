@@ -1,6 +1,6 @@
 # Plan: open the Screener, Validation and Trading Bot pages to the guest demo, read-only
 
-**Written:** 3 Dec 2026 (NZ) | **Asked for by:** Tane, in the review of the
+**Written:** 3 Dec 2026 (NZ) | **Asked for by:** the owner, in the review of the
 research audit (decision 7) | **Branch:** `guest-readonly-pages` (this file
 only) | **Status:** a plan. Nothing is built.
 
@@ -102,7 +102,7 @@ Each is a page test run as the guest identity, in `tests/`.
   per-person tables and none of these). The website connects as the
   least-privilege role with row-level security since 2 Dec, so I will confirm
   it with a read-only query as that role rather than assume it.
-- A local run as a guest, with screenshots of the three pages, shown to Tane.
+- A local run as a guest, with screenshots of the three pages, shown to the owner.
 - The full test suite.
 
 ## Risks
@@ -120,7 +120,7 @@ Each is a page test run as the guest identity, in `tests/`.
   the size of what one guest page load reads before merge.
 - **Rolling back** is one line: take the three keys out of `GUEST_PAGES`.
 
-## Questions for Tane
+## Questions for the owner
 
 1. **Validation: open it now, or after Phase 1?** My recommendation: open the
    Screener and the Trading Bot page now, and open Validation now too, with

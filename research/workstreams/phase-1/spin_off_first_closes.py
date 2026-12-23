@@ -1,5 +1,5 @@
 """The new company's first close for each spin-off whose listed factor is under
-1, and the engine's own spin-off factor from it (Tane's ruling of 7 Dec
+1, and the engine's own spin-off factor from it (the owner's ruling of 7 Dec
 2026, point 3: "remove the false factor and apply the engine's spin-off
 factor from the new company's first close ... Dry run of the Alpaca pull
 first. Where a first close can't be found, option 1 for that event,
@@ -15,7 +15,7 @@ asked as of seven days after the day so that the symbol means the company
 that held it then. 17 symbols, 17 calls: SMTA was always one of the 17, and
 its symbol is cited since 7 Dec from Spirit MTA REIT's own annual report.
 
-THE CHECK ON EACH FIRST CLOSE (Tane, 7 Dec 2026: "Check each first close
+THE CHECK ON EACH FIRST CLOSE (the owner, 7 Dec 2026: "Check each first close
 falls on or just after the distribution date before using it"). Regular
 trading in a new company begins on the listed day, the first day after the
 distribution. So the FIRST BAR of the answer must be the listed day itself;
@@ -33,11 +33,11 @@ raw file, the new company's from the answer. The rate is per share of the
 parent AS IT STANDS ON THE DAY: where a one-for-three reverse split took
 effect with the distribution (RRD, Hilton, DuPont) the filing's rate, which
 is per old share, is three times as much per new share. THAT IS THE LEAD'S
-READING and is for Tane with the numbers.
+READING and is for the owner with the numbers.
 An event with a new company that fails the check is LISTED and gets no
 factor: by his ruling the false factor is then taken out and nothing put in.
 The rate per share on the day for the three mixed events is three times the
-filing's (confirmed by Tane, 7 Dec); tests/research/test_lab_split_lists.py
+filing's (confirmed by the owner, 7 Dec); tests/research/test_lab_split_lists.py
 checks that both orders give one factor.
 
 Closes on one day are read. No price change, no return, no score. Nothing

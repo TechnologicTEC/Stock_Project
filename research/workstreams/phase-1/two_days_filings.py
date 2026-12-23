@@ -1,5 +1,5 @@
 """Two days of 2016-2021 read in the companies' own filings: MAC on 21 April
-2020 and GE on 25 February 2019. (Tane, 11 Dec 2026: "Yes, read both (saved
+2020 and GE on 25 February 2019. (the owner, 11 Dec 2026: "Yes, read both (saved
 documents first, then SEC calls counted). GE's day may be the Wabtec
 transaction: if so, it falls under the rule for a company that already
 trades being handed out.") It GATHERS passages for the lead to read. It

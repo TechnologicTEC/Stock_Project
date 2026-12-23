@@ -1,5 +1,5 @@
 """
-The rules of a research data pull (plan tasks 2.7 and 2.8; Tane, 4 Dec 2026).
+The rules of a research data pull (plan tasks 2.7 and 2.8; the owner, 4 Dec 2026).
 
 - It runs only between noon and midnight New Zealand time, clear of the live
   jobs (the bots at 1:30am and 10:45am NZ, the cache warm-up at 10:30am, the
@@ -139,7 +139,7 @@ def test_the_call_count_is_three_series_plus_one_more_raw_ask_per_extra_as_of_da
     assert pull.call_count(jobs, already_saved={("GAS", "raw")}) == 11       # both raw asks are saved together
 
 
-# --- a dry run makes no network call (Tane, 5 Dec 2026) ---------------------------------------
+# --- a dry run makes no network call (the owner, 5 Dec 2026) ---------------------------------------
 #
 # On 5 Dec 2026 a dry run fetched six filing lists from SEC while it counted the calls a real run
 # would make. A dry run that can reach the network is not a dry run.

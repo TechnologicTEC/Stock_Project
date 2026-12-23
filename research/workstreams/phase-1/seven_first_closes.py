@@ -1,7 +1,7 @@
 """The first closes of the three NEW LISTINGS among the 7 spin-offs read
 further on 11 Dec 2026 (Loyalty Ventures, Constellation Energy, Veralto), the
 engine's factor from each, and its comparison with the step the fully
-adjusted series carries. (Tane, 12 Dec 2026: "The nine Alpaca calls: go. Dry
+adjusted series carries. (the owner, 12 Dec 2026: "The nine Alpaca calls: go. Dry
 runs with their counts first.") Written and committed before it is run. THE
 CALLS ARE COUNTED BY --dry-run AND WRITTEN DOWN BEFORE ANY IS MADE.
 
@@ -25,7 +25,7 @@ an event is asked: 3 CALLS); the check (research.lab.spin_off_rules
 .a_new_listing); the engine's own factor (research.lab.split_lists
 .spin_off_factor: parent's close over parent's close plus rate times the new
 company's close, closes as traded on the day); the series' own step beside
-it; and THE GAP DECIDES NOTHING (Tane, 8 Dec: "Wherever terms and a close
+it; and THE GAP DECIDES NOTHING (the owner, 8 Dec: "Wherever terms and a close
 are cited and checked, the engine's factor is used, whatever the gap").
 
 NOTHING IS APPLIED TO ANY SERIES and no table is changed here. Closes on
@@ -48,7 +48,7 @@ HERE = Path(__file__).resolve().parent
 base.TERMS = HERE / "spin_off_terms_seven_new.csv"
 base.OUT = HERE / "results" / "seven_first_closes.json"
 base.PULL = "phase1_spin_off_closes_seven_new"
-base.WHAT_FOR = ("the first closes of the companies handed out in 3 spin-offs of 2021-26 read further on 11 Dec 2026 (Tane, 12 Dec 2026), by "
+base.WHAT_FOR = ("the first closes of the companies handed out in 3 spin-offs of 2021-26 read further on 11 Dec 2026 (the owner, 12 Dec 2026), by "
                  "research/workstreams/phase-1/seven_first_closes.py")
 base.EXPECTED = (("BFH", "2021-11-08", "LYLT"), ("EXC", "2022-02-02", "CEG"), ("DHR", "2023-10-02", "VLTO"))
 

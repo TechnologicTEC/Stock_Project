@@ -5,7 +5,7 @@ split-adjusted closes with the price-series door applied, its splits for the
 market-cap correction, and its sector profile.
 
 Two things it must never do: hand over a bar, a filing or a split dated after
-the day the month is scored on; and read a price change across a cut (Tane, 7
+the day the month is scored on; and read a price change across a cut (the owner, 7
 Dec 2026: "A cut is a day ruled no return across, or a join that is not one
 share for one").
 """
@@ -258,7 +258,7 @@ def test_a_key_with_no_price_file_is_handed_over_with_no_bars(tmp_path):
     assert got.prices.empty and got.raw_close is None and got.pit["shares"]
 
 
-# --- Phase 0's own inputs, plain and corrected (Tane, 7 Dec 2026) -----------------------------------
+# --- Phase 0's own inputs, plain and corrected (the owner, 7 Dec 2026) -----------------------------------
 
 def _shares(*facts) -> dict:
     return {"facts": {"us-gaap": {"CommonStockSharesOutstanding": {"units": {"shares": [
@@ -321,7 +321,7 @@ def test_nothing_after_the_day_is_handed_over_from_phase_0s_inputs_either():
     assert got.prices.index[-1] == _day("2022-01-07") and got.splits == () and got.raw_close == 40.0
 
 
-# --- what the monthly validation job gets, for gate check P1-G1 (Tane, 8 Dec 2026) -----------------------
+# --- what the monthly validation job gets, for gate check P1-G1 (the owner, 8 Dec 2026) -----------------------
 #
 # "The third source hands over Gate 2b's inputs as they are: that is what the job's own fetch gets by today's
 # ticker. The identity cut belongs to the corrected runs, not to this reproduction." And: "Q and SKYD: no

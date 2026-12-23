@@ -1,6 +1,6 @@
 """Writes dividends_of_another_company.csv from the rows of
 results/other_companys_dividends.json (`rows_for_a_table`): the days on which
-a fully adjusted series takes out another company's dividend. (Tane, 11 Dec
+a fully adjusted series takes out another company's dividend. (the owner, 11 Dec
 2026: "If confirmed, take the other company's dividends out of the adjusted
 series as the doubled dividends were, recorded first, then the level
 check.") Run only AFTER the fix is recorded with what it touches

@@ -1,5 +1,5 @@
 """MAC on 21 April 2020: two named filings read, because the window of
-two_days_filings.py held none. (Tane, 11 Dec 2026: "Yes, read both (saved
+two_days_filings.py held none. (the owner, 11 Dec 2026: "Yes, read both (saved
 documents first, then SEC calls counted)"; his go of that night: "10 reports
 for MAC; stop and bring me anything over".) It GATHERS passages for the lead
 to read. It rules nothing and fixes nothing. Written and committed before it
@@ -11,7 +11,7 @@ window (results/two_days_filings.json). Its saved filing list, read for
 forms and dates only, with no call, shows around the day:
   2020-03-16  8-K   0001193125-20-074958  items 8.01, 9.01   (36 days before)
   2020-05-11  10-Q  0000912242-20-000007  the first periodic report after
-THE LEAD'S READING, for Tane to overrule: his limit is on how many of MAC's
+THE LEAD'S READING, for the owner to overrule: his limit is on how many of MAC's
 reports are fetched (10). These two are chosen from the list before either
 is read; no other is fetched here. 2 SEC CALLS.
 

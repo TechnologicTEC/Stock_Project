@@ -184,7 +184,7 @@ def _due_run(now: datetime, last_decided: datetime | None) -> tuple[datetime, st
 
 
 def _days_live(first_date, now: datetime) -> int | None:
-    """Calendar days since the strategy's first recorded session (Tane, 3 Nov
+    """Calendar days since the strategy's first recorded session (the owner, 3 Nov
     2026: "days live" means days, not the count of trading sessions)."""
     if first_date is None:
         return None

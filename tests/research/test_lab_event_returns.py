@@ -1,6 +1,6 @@
 """
 Total returns built from the closes as traded plus events (plan task 2.17,
-added by Tane on 4 Dec 2026).
+added by the owner on 4 Dec 2026).
 
 Why: a fully adjusted close depends on the day it is asked for. Every later
 dividend rescales it and rounds it to a cent again, so two pulls two days
@@ -152,7 +152,7 @@ def test_dividends_are_read_by_symbol_from_alpacas_saved_list():
 
 
 def test_one_dividend_the_list_holds_twice_is_counted_once_where_it_is_ruled_so():
-    """Tane, 8 Dec 2026: "where Alpaca's list holds one dividend twice, take it out once." Aimco's special
+    """The owner, 8 Dec 2026: "where Alpaca's list holds one dividend twice, take it out once." Aimco's special
     dividend of 3 November 2020 is in the list under two CUSIPs. Two DIFFERENT dividends of one day still add up."""
     rows = [{"symbol": "AIV", "ex_date": "2020-11-03", "rate": 8.2}, {"symbol": "AIV", "ex_date": "2020-11-03", "rate": 8.2},
             {"symbol": "AIV", "ex_date": "2020-08-13", "rate": 0.41}, {"symbol": "AIV", "ex_date": "2020-08-13", "rate": 0.41},

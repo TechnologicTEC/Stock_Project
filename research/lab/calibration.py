@@ -142,7 +142,7 @@ def summaries(drawn: Draw, kind: str, table: pd.DataFrame, *, step: int, horizon
 
 def non_overlapping(drawn: Draw, kind: str, table: pd.DataFrame, *, first_month: str, step: int, horizon: int,
                     min_names: int = stats.MIN_NAMES) -> list[dict]:
-    """THE DIRECT PATH OF THE REMEDY FOR A LONG HOLD (Tane, 8 Dec 2026): for every random feature of one
+    """THE DIRECT PATH OF THE REMEDY FOR A LONG HOLD (the owner, 8 Dec 2026): for every random feature of one
     kind, on a returns table of one holding period, research.lab.stats.non_overlapping of its per-date rank
     ICs: the dates whose holds do not overlap, counted from the window's first month. The harness's own two
     functions and nothing else; the tests hold it to the harness's report, figure for figure. The fixed

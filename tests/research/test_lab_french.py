@@ -1,5 +1,5 @@
 """The known factors (research.lab.french; PROGRAM.md Section 6.2, item 10: "Exposure to standard factors (market,
-size, value, profitability, investment, momentum from the Kenneth French Data Library)"; Tane, 12 Dec 2026, session
+size, value, profitability, investment, momentum from the Kenneth French Data Library)"; the owner, 12 Dec 2026, session
 3: "A loader, tests first. Every report states the download date, since the library revises past values: a known
 limit.").
 

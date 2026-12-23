@@ -1,5 +1,5 @@
 """
-Moving settled records into an archive file (Tane, 11 Dec 2026: "Nothing is
+Moving settled records into an archive file (the owner, 11 Dec 2026: "Nothing is
 deleted"). The functions cut a text into pieces and change no character of
 any piece: what is moved and what is left always join back to the original.
 """

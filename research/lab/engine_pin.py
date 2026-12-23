@@ -1,5 +1,5 @@
 """
-The engine version the lab is built on (Tane, 4 Dec 2026).
+The engine version the lab is built on (the owner, 4 Dec 2026).
 
 The lab scores names with the engine's own functions, so a result means
 nothing without knowing which engine produced it.
@@ -35,7 +35,7 @@ SNAPSHOT = Path(__file__).resolve().parent / "engine_sector_snapshot.json"
 
 # `git rev-parse HEAD:engine` on 22 Dec 2026, the same on `main` (8bd6e64) and on
 # research/phase-1. Last commit touching engine/: 8bd6e64.
-# MOVED ON 22 DEC 2026 ON TANE'S WORD, from 0a0be478 (4 Dec 2026, last commit
+# MOVED ON 22 DEC 2026 ON THE OWNER'S WORD, from 0a0be478 (4 Dec 2026, last commit
 # ebebe0e). Its evidence: the 2021-26 baseline run at 21aac71 on this engine, every
 # figure as on the old one (audit2/results/gate1_compare.json), and a search that the
 # lab reaches none of the code that changed (audit2/results/engine_change_reach_links.json).

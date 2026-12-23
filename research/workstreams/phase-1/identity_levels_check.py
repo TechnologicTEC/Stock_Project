@@ -1,5 +1,5 @@
 """Are International Speedway's and Talen's bars before 2021 the member's own?
-(Tane, 7 Dec 2026: "Before January 2021 the change log governs, as
+(the owner, 7 Dec 2026: "Before January 2021 the change log governs, as
 registered: no cut. For International Speedway and Talen, check that the bars
 in their member months are the member's own, against a filing of the time
 (levels only).") Written and committed before any close of either name is
@@ -29,7 +29,7 @@ price change, no return, no score.
             inside the range of sale prices.) A quarter with no own bar is
             "not covered" and is listed; it is not a pass and not a miss.
 PASS: every row that is covered holds, for both names. A MISS IS A STOP:
-bring Tane the row.
+bring the owner the row.
 
 THE LEAD'S READING, said beforehand:
   - International Speedway's fiscal year ends on 30 November, so its quarters

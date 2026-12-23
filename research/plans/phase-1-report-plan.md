@@ -1,6 +1,6 @@
 # Plan for the Phase 1 report
 
-Written 11 Dec 2026 by the lead session, for Tane's go. This is the PLAN, not
+Written 11 Dec 2026 by the lead session, for the owner's go. This is the PLAN, not
 the report. Nothing in it is new: every figure is copied from a record that is
 already committed, and names it. The report itself is written only after his
 go, and after his answers to the open points in `research/HANDOFF.md`.
@@ -34,12 +34,12 @@ go, and after his answers to the open points in `research/HANDOFF.md`.
    score that works. They start from a tool that is hard to fool, and from a
    null result that was registered before it was run.
 4. **The site should stop calling the score validated** (added 12 Dec 2026,
-   Tane's word). It is a production change, and it is his: it is on the
+   the owner's word). It is a production change, and it is his: it is on the
    Phase 4 list (`ws-00.yaml`, `phase_4_list`,
    `the_site_calls_the_score_validated`). The report says it and changes
    nothing of production.
 
-## Tane's go, with three additions (12 Dec 2026)
+## The owner's go, with three additions (12 Dec 2026)
 
 His words: "The plan: go, with three additions: a plain-language summary at
 the top; a section "What the process caught" (the fresh reviewers' two
@@ -95,7 +95,7 @@ score validated (a production change for me; on the Phase 4 list)."
 
 ### 1. The `evaluate-factor` skill
 
-A project skill made with `skill-creator`, shown to Tane BEFORE it is saved
+A project skill made with `skill-creator`, shown to the owner BEFORE it is saved
 (`PROGRAM.md`, Section 9A.1). It turns the frozen Section 6 into steps a
 workstream session follows the same way every time. Proposed contents:
 
@@ -135,7 +135,7 @@ that the frozen text is the rule the harness enforces:
   recorded; the lockbox stays locked until Phase 3.
 - The materiality rule for data faults found during Phase 2 (10 Dec).
 
-The lead drafts the new text; Tane approves it in writing, as Section 6
+The lead drafts the new text; the owner approves it in writing, as Section 6
 itself requires; a note goes in the changelog.
 
 ### 3. The wave kickoff prompt (Section 11.2), refreshed
@@ -156,9 +156,9 @@ still carries the old lock. The refreshed prompt:
   write the findings in the Section 8 template, a request file for any
   harness change.
 
-## What the lead needs from Tane before writing the report
+## What the lead needs from the owner before writing the report
 
-The open points in `research/HANDOFF.md`, "For Tane, open". In short: the
+The open points in `research/HANDOFF.md`, "For the owner, open". In short: the
 nine Alpaca calls for the closes of GE's day and the seven spin-offs; his
 word on DOC, CADE and COR (another company's dividends), on MAC's dividend,
 on SVC and on the level check's rule for a name with two days; and the

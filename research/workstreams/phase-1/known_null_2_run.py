@@ -2,7 +2,7 @@
 with all ten metrics of PROGRAM.md Section 6.2 filled (registry
 phase-1.yaml, harness_checks_added_12_dec_2026_session_3, P1-KNOWN-NULL-2;
 research/CHANGELOG.md, 12 Dec 2026, session 3). Written and committed before
-it is run. Tane, 12 Dec 2026: "One new registered harness check,
+it is run. The owner, 12 Dec 2026: "One new registered harness check,
 P1-KNOWN-NULL-2: sticky noise, tier A, sign +1, its own id and seeds,
 outside the FDR family. Run once on both indexes from a fresh worktree.
 Bring me its two reports with all ten metrics filled, and the time. If one
@@ -55,7 +55,7 @@ IT REFUSES an unclean working copy and writes the commit it ran from into its
 summary. It is run from a fresh git worktree. No call of any kind: the whole
 run is inside research.lab.pull.no_network().
 
-WHATEVER IT READS, the two reports are brought to Tane as they are and the
+WHATEVER IT READS, the two reports are brought to the owner as they are and the
 script is not run again.
 
     RESEARCH_DATA_ROOT=<the data folder> python research/workstreams/phase-1/known_null_2_run.py

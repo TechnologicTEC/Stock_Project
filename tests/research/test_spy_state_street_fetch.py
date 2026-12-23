@@ -1,5 +1,5 @@
 """The script that downloads State Street's own published history of SPDR distributions
-(research/workstreams/phase-1/spy_state_street_fetch.py; Tane, 12 Dec 2026, session 4: "up to 2 calls for State
+(research/workstreams/phase-1/spy_state_street_fetch.py; the owner, 12 Dec 2026, session 4: "up to 2 calls for State
 Street's own published distribution history. Save that download under research/data/raw/ with a manifest (address,
 time fetched, what it holds). Nothing behind a sign-in."). The script is loaded without being run: no call is made
 here."""

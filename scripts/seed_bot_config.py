@@ -73,7 +73,7 @@ SEED: list[dict] = [
     {
         "strategy": "score_threshold",
         "key_env_prefix": "ALPACA_SCORE_THRESHOLD",
-        # 30 since 27 Oct 2026 (Tane's call), with the exit moved from 65 to 70
+        # 30 since 27 Oct 2026 (the owner's call), with the exit moved from 65 to 70
         # and the S&P 400 merged in from Nov 2026. It went live at 20, simulated
         # rather than guessed: on the S&P 500 at 75/65, demand ran 8-26 over
         # five years of reconstructed history, median 20. Replaying the same
@@ -90,7 +90,7 @@ SEED: list[dict] = [
     {
         "strategy": "creator_conviction",
         "key_env_prefix": "ALPACA_CREATOR_CONVICTION",
-        # 8 since 28 Sep 2026, Tane's call. It went live at 4, because replaying
+        # 8 since 28 Sep 2026, the owner's call. It went live at 4, because replaying
         # the conviction rule over the scanned history at the time never held
         # more than 4 names and 8 would have left the account mostly cash. By
         # 28 Sep six names qualified at once, so 4 slots was turning signals

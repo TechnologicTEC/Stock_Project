@@ -1,6 +1,6 @@
 """
 Does the share count follow a factor in a split list? (registry phase-1.yaml,
-P1-C2; Tane, 7 Dec 2026.)
+P1-C2; the owner, 7 Dec 2026.)
 
 The lab reads a split from the price series. Two events found on 5 Dec 2026
 are not splits of the company's shares: the share count is the same before
@@ -221,7 +221,7 @@ def test_a_jump_that_is_not_split_like_is_not_listed():
     assert split_lists.unexplained_jumps(grew, [], first_bar=FIRST_BAR, last_bar=LAST_BAR) == []
 
 
-# --- the fix: what scales a share count (Tane's ruling of 7 Dec 2026) --------------------------------------
+# --- the fix: what scales a share count (the owner's ruling of 7 Dec 2026) --------------------------------------
 
 def _fix(day, count_scaling, price_series="as is"):
     return {"day": date.fromisoformat(day), "count_scaling": count_scaling, "price_series": price_series, "why": "a test"}
@@ -296,7 +296,7 @@ MIXED = {
 
 @pytest.mark.parametrize("event", sorted(MIXED))
 def test_both_orders_give_one_factor_where_a_reverse_split_came_with_the_distribution(event):
-    # Tane, 7 Dec 2026: "old-share rate against the unsplit close, then the split; new-share rate against
+    # The owner, 7 Dec 2026: "old-share rate against the unsplit close, then the split; new-share rate against
     # the split-adjusted close". One new share stands for three old ones, so a close per old share is a
     # third of the close on the day, and a rate per new share is three times the filing's.
     close_on_the_day, per_old_share, recorded = MIXED[event]
@@ -343,12 +343,12 @@ def test_the_labs_own_fixes_table_reads_and_names_each_event_once():
     fixes = split_lists.read_fixes(prices.default_fixes())
 
     rows = [(key, fix["day"]) for key, found in fixes.items() for fix in found]
-    assert len(rows) == len(set(rows)) == 48           # the 45 of Tane's ruling on the lists, and three splits of 2015 (below)
+    assert len(rows) == len(set(rows)) == 48           # the 45 of the owner's ruling on the lists, and three splits of 2015 (below)
     assert fixes["CYH"][0]["count_scaling"] is None and fixes["SLGN"][0]["count_scaling"] == 2.0
 
 
 def test_three_splits_from_before_the_first_price_bar_scale_a_count_and_change_no_close():
-    # Tane, 7 Dec 2026: "A split scales the count from its date." Global Payments, Edwards and Ross Stores
+    # The owner, 7 Dec 2026: "A split scales the count from its date." Global Payments, Edwards and Ross Stores
     # each split two for one in 2015, before the first bar of any price file (4 January 2016), so no
     # price file's list can hold the event and there is no close before it to change.
     from research.lab import prices
@@ -361,7 +361,7 @@ def test_three_splits_from_before_the_first_price_bar_scale_a_count_and_change_n
         assert split_lists.for_price_series(fixes[key], [], {}) == []
 
 
-# --- the fix: what is done to a price series (Tane's ruling of 7 Dec 2026; the price-series door) ----------
+# --- the fix: what is done to a price series (the owner's ruling of 7 Dec 2026; the price-series door) ----------
 #
 # A listed factor f on day E means the price file holds every close before E divided by f. So multiplying
 # those closes by f takes the listed factor out. What is then put in is the event's own: the engine's
@@ -415,7 +415,7 @@ def test_no_return_across_changes_no_close_and_says_so():
 
 
 def test_gone_changes_no_close_and_is_not_a_day_with_no_return():
-    # Tane, 8 Dec 2026 (CIVI): a failure gets the gap rule's ending. The stretch before the day ends
+    # The owner, 8 Dec 2026 (CIVI): a failure gets the gap rule's ending. The stretch before the day ends
     # "gone", so a hold that contains the day has a return, to the last traded close. No close changes.
     got = split_lists.for_price_series([_price_fix("2017-05-01", "gone", 0.009, why="a reorganisation in bankruptcy")],
                                        [(date(2017, 5, 1), 0.009)], {})
@@ -425,7 +425,7 @@ def test_gone_changes_no_close_and_is_not_a_day_with_no_return():
 
 
 def test_the_labs_own_table_gives_civi_the_gap_rules_ending():
-    # Tane, 8 Dec 2026: "CIVI: give it the gap rule's ending ("gone"), for the same reason as EXE."
+    # The owner, 8 Dec 2026: "CIVI: give it the gap rule's ending ("gone"), for the same reason as EXE."
     from research.lab import prices
 
     fixes = split_lists.read_fixes(prices.default_fixes())
@@ -480,7 +480,7 @@ def test_every_spin_off_row_of_the_labs_table_has_the_engines_factor_in_the_pull
     factors = prices.spin_off_factors(prices.default_spin_off_factors())
 
     wanted = [(key, fix["day"]) for key, found in fixes.items() for fix in found if "spin-off factor" in fix["price_series"]]
-    # 13 on 7 Dec 2026. 28 from 8 Dec (Tane: "wherever a first close is cited and pulled, the engine's factor is
+    # 13 on 7 Dec 2026. 28 from 8 Dec (the owner: "wherever a first close is cited and pulled, the engine's factor is
     # used"): 14 rows moved from "as is" and Emergent's from "remove" (Aptevo's bars begin 8 trading days before
     # its listed day, inside his 10). 35 from that night ("Wherever terms and a close are cited and checked, the
     # engine's factor is used, whatever the gap": CUZ, XRX, AIV and DELL; and MET, DD and DWDP by his changed
@@ -492,7 +492,7 @@ def test_every_spin_off_row_of_the_labs_table_has_the_engines_factor_in_the_pull
     assert factors["DD"][date(2019, 4, 2)] == factors["DWDP"][date(2019, 4, 2)] == pytest.approx(0.6606, abs=5e-5)
 
 
-def test_the_two_spin_offs_still_left_as_is_are_the_known_limits_tane_named():
+def test_the_two_spin_offs_still_left_as_is_are_the_known_limits_the_owner_named():
     """8 Dec 2026, that night. Nine were left that evening; by his answers seven took the engine's factor. The two
     that stay: HSIC ("an expected rate is not a cited rate. As is, listed.") and TT (no rate in any filing read)."""
     from research.lab import prices

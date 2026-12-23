@@ -1,5 +1,5 @@
 """The EARLIER SEC company numbers of names the lab holds under a later
-company's number (Tane, 5 Dec 2026: "The 56 names: approved. Fix their SEC
+company's number (the owner, 5 Dec 2026: "The 56 names: approved. Fix their SEC
 numbers (dry run first, show me the call count, same pacing)"; registry
 phase_1_decisions, company_numbers_of_the_56_names).
 
@@ -13,12 +13,12 @@ WHICH NAMES ARE LOOKED AT. Worked out here from the lists and the saved facts
 files, not typed in: a name-date is "without a report" when the number held
 for it has no annual or quarterly report filed by its as-of day.
   - A name with 5 or more such name-dates is searched for an earlier number.
-  - A name with 4 or fewer is LISTED AND NOT SEARCHED. Told to Tane on 5 Dec:
+  - A name with 4 or fewer is LISTED AND NOT SEARCHED. Told to the owner on 5 Dec:
     35 names, 61 name-dates, mostly a new company in the months before its
     first report (a spin-off has no earlier filer). A real earlier company can
     hide among them for up to four months; each is named in the result.
 
-THE METHOD is the one Tane set on 4 Dec 2026 for the predecessors
+THE METHOD is the one the owner set on 4 Dec 2026 for the predecessors
 (predecessors.py; research/lab/company_numbers.py, annual_reports.py):
   1. CANDIDATES, never guessed:
      (a) from SEC's dated ticker lists (monthly copies from January 2021,
@@ -44,13 +44,13 @@ THE METHOD is the one Tane set on 4 Dec 2026 for the predecessors
 WHAT IS WRITTEN: earlier_numbers.csv, in predecessors.csv's columns. A row
 says: from first_day to last_day the key's company was this number. last_day
 is the day before today's number filed its first annual or quarterly report,
-so the row covers exactly the days the held number has nothing. This is Tane's
+so the row covers exactly the days the held number has nothing. This is the owner's
 rule 2 (old company against successor: the company filing reports under that
 ticker in the membership months), by dates read from the filings.
 NOT DECIDED HERE: after the change the lab uses today's number alone, whose
 first reports hold only part of the earlier history, so a twelve-month sum can
 be missing for up to a year after a change. Whether the earlier company's
-filings are carried on across the change is for Tane.
+filings are carried on across the change is for the owner.
 
 SEC calls, each saved once and never asked for again, through the engine's own
 client (0.11 s between calls, declared identity): a filing index per new

@@ -1,8 +1,8 @@
-"""What the identity cuts change (Tane, 7 Dec 2026: "Measure what the cuts
+"""What the identity cuts change (the owner, 7 Dec 2026: "Measure what the cuts
 change (member months, and the 2021-26 baselines) as their own step, with its
 commit. Do not fold it into P1-C3."). Written and committed before it is run.
 
-SECOND RUN, changed before it is made (Tane, 7 Dec 2026, 11pm: "Aspen: a cut,
+SECOND RUN, changed before it is made (the owner, 7 Dec 2026, 11pm: "Aspen: a cut,
 by rule A ... Measure the cuts again with Aspen included, at its commit").
 The first run's result is kept as results/identity_cuts_effect_run1.json.
 What changed in this script, all of it for Aspen: its cut is not an end or a
@@ -28,7 +28,7 @@ number of each day as the first count took it (identity_rule_count.py), and
 how each day is flagged. Reported as the first count was: the days flagged
 each way, the first and last, and the member months handed a flagged bar.
   SAID BEFOREHAND, what should be left (a count, not a pass mark): Aspen
-  (AZPN: not the same shares, not ruled a cut; with Tane); Realogy (RLGY: its
+  (AZPN: not the same shares, not ruled a cut; with the owner); Realogy (RLGY: its
   number is a subsidiary's; a question about the number); Apollo, Ferguson,
   Marvell and Roivant (APO, FERG, MRVL, ROIV: flagged on days from 2021 that
   his answer did not name); and Q and SKYD (cut already by the lab's pieces:
@@ -509,7 +509,7 @@ def main() -> int:
             print(f"   {index} {name:32s} composite {c['mean_ic']:+.4f} (t {c['t']:.2f}, {c['months']} months, bar {c['t_bar']:.2f}) | "
                   f"momentum {table['momentum']['mean_ic']:+.4f} (t {table['momentum']['t']:.2f}) | name-dates {table['name_dates']}")
     if not as_on_file:
-        print("STOP: the saved or the corrected table is not the one on file. Say so to Tane.")
+        print("STOP: the saved or the corrected table is not the one on file. Say so to the owner.")
         return 2
     print(f"wrote {OUT.name}")
     return 0

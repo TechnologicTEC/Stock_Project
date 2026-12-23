@@ -1,4 +1,4 @@
-"""The control at 21 trading days, on 4,000 noise features of each kind (Tane,
+"""The control at 21 trading days, on 4,000 noise features of each kind (the owner,
 8 Dec 2026: "The 31 of 400: before the second calibration run, one larger run
 on made-up returns at 21 trading days, on its own seed: 4,000 plain and 4,000
 sticky noise features. Accepted: 4.3% to 5.7% clearing the bar, written down
@@ -39,7 +39,7 @@ THE MEASURE. For each feature the ordinary t of its 31 monthly rank ICs
 
 ACCEPTED: 172 to 228 of the 4,000 clear the bar (4.3% to 5.7%), both ends
 included, for plain noise and for sticky noise. Expected 200. Either count
-outside: it DOES NOT PASS, and the work stops for Tane.
+outside: it DOES NOT PASS, and the work stops for the owner.
 
 SHOWN BESIDE, with no pass mark: the count against the engine's bar function;
 the count in each block of 400 (ten of them a kind); the spread of the t over

@@ -1,5 +1,5 @@
 """Fetch S&P Dow Jones Indices' index-change press releases, December 2015 to
-August 2021 (Tane, 4 Dec 2026: read all of them, after one more title search).
+August 2021 (the owner, 4 Dec 2026: read all of them, after one more title search).
 
 The reading list, built from the 1,201 titles in the saved listing pages:
   1. every title that says a company will "Join" an index (290);
@@ -44,7 +44,7 @@ RELEASE = re.compile(r'href="(https://press\.spglobal\.com/((?:19|20)\d\d-\d\d-\
 INDEX_MARKS = ("S-P-500", "MidCap-400", "SmallCap-600")
 BY_HAND = ("Announces-Implementation-of-Teslas-Addition-to-S-P-500",
            "Announces-Changes-to-U-S-Indices-and-Updates-to-U-S-Indices-Methodology")
-# Tane's wording, as it appears in a title's address (words joined by dashes).
+# The owner's wording, as it appears in a title's address (words joined by dashes).
 OTHER_WORDING = {"replace": re.compile(r"(?i)replace"), "added to": re.compile(r"(?i)added-to"),
                  "removed from": re.compile(r"(?i)removed-from"), "Changes to": re.compile(r"(?i)changes-to")}
 

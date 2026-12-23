@@ -1,6 +1,6 @@
 """
 Whose dividends a fully adjusted series carries, where another dividend payer
-used the ticker before (Tane, 11 Dec 2026: "BNY, COR, DOC, CADE: check the
+used the ticker before (the owner, 11 Dec 2026: "BNY, COR, DOC, CADE: check the
 reading first. Ask Alpaca's dividend list under the earlier tickers (count
 first, my go) and match the dates.").
 
@@ -46,7 +46,7 @@ from __future__ import annotations
 
 OWN, SHARED, OTHERS = "the own company's", "a day both companies share", "not the own company's"
 ONCE, NO_STEP, ANOTHER_SIZE, CANNOT_TELL = "once", "no step", "another size", "cannot be told"
-CONFIRMED, WRONG, BETWEEN = "confirmed", "wrong", "between: brought to Tane as it is"
+CONFIRMED, WRONG, BETWEEN = "confirmed", "wrong", "between: brought to the owner as it is"
 SAME_RATE = 1e-9
 
 
@@ -107,7 +107,7 @@ def rule_day(sort: str, at_the_keys_own_close: str, *, at_the_other_companys_clo
                                     THE KEY'S OWN         the step reads ONCE at the key's own close
                                     NOT SETTLED           anything else
                                   Given: THE RULE OF 12 DEC 2026, for a key whose other company's own closes are
-                                  on disk (Tane, of COR: "hold the step to CoreSite's own close"). How the step
+                                  on disk (the owner, of COR: "hold the step to CoreSite's own close"). How the step
                                   reads against one dividend at THE OTHER COMPANY'S own close the day before, or
                                   NO_CLOSE where it has none:
                                     THE OTHER COMPANY'S   the own company lists nothing that day AND the step
@@ -134,7 +134,7 @@ def in_order(the_other_companys: list, the_keys_own: list) -> bool:
 def read_table(path) -> dict[str, list[dict]]:
     """{key: [{"symbol", "day", "rate", "the_series_step", "why"}]}, each key's days oldest first, from THE TABLE
     of the days on which a fully adjusted series takes out ANOTHER COMPANY'S dividend
-    (research/workstreams/phase-1/dividends_of_another_company.csv; Tane, 11 Dec 2026: "If confirmed, take the
+    (research/workstreams/phase-1/dividends_of_another_company.csv; the owner, 11 Dec 2026: "If confirmed, take the
     other company's dividends out of the adjusted series as the doubled dividends were"). One row a key and
     day: key, symbol, ex_day, rate (what the list holds under the symbol that day), the_series_step (what the
     fully adjusted file takes out on the day, which the price door puts back), why.

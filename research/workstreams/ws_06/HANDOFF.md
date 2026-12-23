@@ -6,11 +6,11 @@ session. It replaces the one written at the end of Part 1.
 ## Where it stands
 
 - **The list is approved**: 13 tests, defined in `CANDIDATES.md`, all to be run
-  whatever the first ones show. Tane's rulings are at its top.
+  whatever the first ones show. The owner's rulings are at its top.
 - **WS06-REV1M, one-month reversal, is done: not shown.** One run in each index,
   neither stamped. It is not run again.
 - **Nothing else is registered, and nothing is pushed.** The next entry waits
-  for Tane to see this one, and for the lead's rulings below.
+  for the owner to see this one, and for the lead's rulings below.
 - The program's count of tests goes from 41 to 42 with it.
 
 ## WS06-REV1M's result
@@ -33,13 +33,13 @@ sign both fail. Its top fifth is 79% new each month; the harness puts the cost
 at 1.90% a year in the S&P 500 and 3.77% in the S&P 400.
 
 **REVIND's definition was committed before this was run** (`ff94a20`), so the
-sector-neutral row in these reports changes nothing about it (Tane, 23 Dec).
+sector-neutral row in these reports changes nothing about it (the owner, 23 Dec).
 
 ## What is in the folders
 
 | File | What |
 |---|---|
-| `CANDIDATES.md` | The list, its definitions and Tane's rulings |
+| `CANDIDATES.md` | The list, its definitions and the owner's rulings |
 | `candidate_shapes.py`, `results/candidate_shapes_*.json` | History, overlap and turnover of the ideas. No return |
 | `rev1m_run.py` | WS06-REV1M's run script. Not run again |
 | `results/WS06-REV1M_*` | Its six files |
@@ -50,7 +50,7 @@ sector-neutral row in these reports changes nothing about it (Tane, 23 Dec).
 
 ## What the next session needs first
 
-1. **Tane's word that the next entry may start.**
+1. **The owner's word that the next entry may start.**
 2. **The lead's rulings on the places below.** Entries 5, 6, 11 and 13 (REVIND,
    INDMOM, LOWIVOL, RESMOM) are not built before it is ruled how a feature gets
    SIC codes and SPY's closes.
@@ -65,7 +65,7 @@ sector-neutral row in these reports changes nothing about it (Tane, 23 Dec).
 
 ## Where the prompt, the rules, the skill and the code disagree, are unclear or slow a session down
 
-Fixed nowhere. For the lead, with the eight places already waiting (Tane, 23
+Fixed nowhere. For the lead, with the eight places already waiting (the owner, 23
 Dec 2026).
 
 **Would change how a result reads**
@@ -81,12 +81,12 @@ Dec 2026).
    not warn of it. GOLDEN is a distance for this reason. INDMOM has it too: a
    whole industry has one value, so an industry at the edge of the top fifth is
    cut by ticker, and its quintile, top fifth and turnover rows are read with
-   that in mind (Tane, 23 Dec 2026).
+   that in mind (the owner, 23 Dec 2026).
 3. **The sector-neutral row can show a later entry's answer.** WS06-REV1M's is
    close to what WS06-REVIND asks. Nothing says how an entry close to a row
    already seen is to be registered. Ruled for REVIND; not in general.
 4. **Tier A is "published and replicated", and the replications disagree.**
-   Ruled by Tane on 23 Dec (Chen and Zimmermann's list decides). It is not yet
+   Ruled by the owner on 23 Dec (Chen and Zimmermann's list decides). It is not yet
    in `PROGRAM.md` or the skill.
 5. **Low-risk papers are about return for the risk taken; the harness ranks
    plain returns.** Low volatility could do what its papers say and read "not
@@ -109,7 +109,7 @@ Dec 2026).
 9. The research tests run by hand took 5 minutes 56 seconds with files being
    read beside them. The commit hook's runs of the same tests took 3 minutes 5
    seconds to 4 minutes 4 seconds, all under the five-minute line.
-10. `CLAUDE.md` says commit only when Tane asks; `RULES.md` says commit after
+10. `CLAUDE.md` says commit only when the owner asks; `RULES.md` says commit after
     each step. `RULES.md` was followed, on this branch only.
 11. The Claude app asks for a Claude line at the end of each commit. The
     project forbids it. The project was followed.

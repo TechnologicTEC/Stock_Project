@@ -5,7 +5,7 @@ One calendar for both indexes (registry, phase_1_conventions). A month is named
 by its entry day: "2016-01" is the observation entered at the close of the first
 trading day of January 2016, on information as of the trading day before.
 
-The splits are PROGRAM.md Section 6.3 as Tane confirmed them on 4 Dec 2026:
+The splits are PROGRAM.md Section 6.3 as the owner confirmed them on 4 Dec 2026:
 discovery 2016-01 to 2021-10, validation 2021-11 to 2024-05, lockbox from
 2024-06, growing until the Phase 3 freeze.
 
@@ -119,7 +119,7 @@ def test_a_short_month_just_before_a_boundary_is_dropped_even_at_21_days():
     assert got == {"split": None, "exit": date(2027, 3, 2), "dropped": "crosses into live"}
 
 
-# --- where the calendar ends (Tane, 4 Dec 2026) -------------------------------------------
+# --- where the calendar ends (the owner, 4 Dec 2026) -------------------------------------------
 # "The calendar ends at the last complete month covered by the price files, worked out
 # from the data, not a fixed date." The market's own days ran to 2 Dec 2026 and the price
 # files to 30 Nov, and 1,161 holds ending on 1 or 2 December were called finished.

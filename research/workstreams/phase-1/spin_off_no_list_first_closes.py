@@ -1,5 +1,5 @@
 """The first closes of Varex and DT Midstream, the engine's factor from each,
-and its comparison with the step the fully adjusted series carries. (Tane, 8
+and its comparison with the step the fully adjusted series carries. (the owner, 8
 Dec 2026, that night: "Varex and DT Midstream: cite the symbols and pull first
 closes (calls counted and shown first). Technip Energies: a known limit.")
 Written and committed before it is run. THE CALLS ARE COUNTED BY --dry-run
@@ -27,7 +27,7 @@ spin_off_closes_by_rule.py asked on 8 Dec:
   is saved is not asked again. Each bar is saved with its open.
 
 THE CHECK (research.lab.spin_off_rules.a_new_listing, tested; the rule as
-Tane changed it that night): no bar with volume more than 20 trading days
+the owner changed it that night): no bar with volume more than 20 trading days
 before the listed day; a bar with no volume never counts; the listed day's
 bar traded; before 2021 the two answers one series; from 2021 SEC's dated
 lists carry the company's number, and only it, under the symbol. An event
@@ -40,7 +40,7 @@ as traded on the day, the parent's from the lab's own file.
 SHOWN BESIDE IT: THE SERIES' OWN STEP, measured in the fully adjusted file
 (the adjusted close over the close as traded, the day before against the
 day), and the engine's factor times it, which is 1 where the two agree. THE
-GAP DECIDES NOTHING (Tane, that night: "Wherever terms and a close are cited
+GAP DECIDES NOTHING (the owner, that night: "Wherever terms and a close are cited
 and checked, the engine's factor is used, whatever the gap"). A cash dividend
 of the parent that goes ex on the day would sit inside the step: the saved
 list of cash dividends is read for one and it is said.
@@ -88,7 +88,7 @@ SEC_LISTS_FROM = date(2021, 1, 1)
 EXPECTED = (("VAR", "2017-01-30", "VREX"), ("DTE", "2021-07-01", "DTM"))
 # What the pull's manifest says the bars are for. A name of its own since 11 Dec 2026, when big_steps_first_closes.py began to
 # run this script's main() on its own terms table and pull folder; the words for this script's own two events are as they were.
-WHAT_FOR = ("the first closes of Varex and DT Midstream (Tane, 8 Dec 2026), by "
+WHAT_FOR = ("the first closes of Varex and DT Midstream (the owner, 8 Dec 2026), by "
             "research/workstreams/phase-1/spin_off_no_list_first_closes.py")
 
 

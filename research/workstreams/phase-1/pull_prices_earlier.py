@@ -1,6 +1,6 @@
 """Prices for the months a name was a member under an EARLIER ticker, or where
 the first pull returned another company's bars (plan task 2.8; the list is
-price_requests_earlier.csv, shown to Tane before anything is asked).
+price_requests_earlier.csv, shown to the owner before anything is asked).
 
 Each row asks for one name by the ticker it had then, as of two days on which
 it still traded under that ticker: the raw series on both days (they must be

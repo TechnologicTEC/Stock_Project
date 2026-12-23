@@ -1,4 +1,4 @@
-"""The script that makes the control table (research/workstreams/phase-1/control_table.py; Tane, 12 Dec 2026, session
+"""The script that makes the control table (research/workstreams/phase-1/control_table.py; the owner, 12 Dec 2026, session
 3). It is run once on the real tables, so what it does with a table is tried here first, on made-up rows. The script
 is loaded without being run; nothing here reads a return or a real score."""
 from __future__ import annotations

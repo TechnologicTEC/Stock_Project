@@ -1,4 +1,4 @@
-"""How many name-months does the split-timing fault touch? (Tane, 5 Dec 2026:
+"""How many name-months does the split-timing fault touch? (the owner, 5 Dec 2026:
 "measure how many name-months it affects, in Phase 0's panels and in
 2016-2021. Then fix it, test first.") A COUNT. Nothing is re-scored here and
 no Phase 0 file is changed. Written and committed before it is run.

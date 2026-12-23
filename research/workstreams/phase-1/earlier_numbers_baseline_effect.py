@@ -1,4 +1,4 @@
-"""What the corrected company numbers do to the 2021-26 baseline (Tane, 5 Dec
+"""What the corrected company numbers do to the 2021-26 baseline (the owner, 5 Dec
 2026: "Measure the fix's effect on the 2021-26 baseline and report it beside
 Phase 0's numbers without overwriting them").
 

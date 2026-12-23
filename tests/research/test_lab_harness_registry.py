@@ -1,5 +1,5 @@
 """
-The harness reads the registry (Tane, 12 Dec 2026, his point 3a): "The
+The harness reads the registry (the owner, 12 Dec 2026, his point 3a): "The
 harness reads the feature's registry entry by its id. It refuses an id with
 no entry, an entry not "pre-registered", or a registry file with uncommitted
 changes. It takes the tier, the predicted sign and the noise seed from the
@@ -120,7 +120,7 @@ def _small_noise(monkeypatch):
 @pytest.fixture()
 def folder(tmp_path, monkeypatch):
     """A made-up registry, committed, in a git repository of its own. That repository is also the working copy a new
-    feature's run must find clean (harness.WORKING_COPY; Tane, 14 Dec 2026, his ruling 4.4): git is asked for real."""
+    feature's run must find clean (harness.WORKING_COPY; the owner, 14 Dec 2026, his ruling 4.4): git is asked for real."""
     repo = tmp_path / "repo"
     found = repo / "research" / "registry"
     found.mkdir(parents=True)
@@ -130,11 +130,11 @@ def folder(tmp_path, monkeypatch):
     _git(repo, "add", "-A")
     _git(repo, "commit", "-q", "-m", "the registry")
     monkeypatch.setattr(harness, "WORKING_COPY", repo)
-    # The working copy's own registry, which a new feature's run reads (Tane, 14 Dec 2026, 6.2): no folder is passed by hand.
+    # The working copy's own registry, which a new feature's run reads (the owner, 14 Dec 2026, 6.2): no folder is passed by hand.
     monkeypatch.setattr(registry, "FOLDER", found)
-    # The runs made in this process (Tane, 14 Dec 2026, 4.5: one report per entry): each test starts as a process of its own.
+    # The runs made in this process (the owner, 14 Dec 2026, 4.5: one report per entry): each test starts as a process of its own.
     monkeypatch.setattr(harness, "_RUNS", {})
-    # The lab's files, which the harness reads again itself at the run (Tane, 20 Dec 2026, 2c): what `_lab` last made for
+    # The lab's files, which the harness reads again itself at the run (the owner, 20 Dec 2026, 2c): what `_lab` last made for
     # the index, made once more.
     monkeypatch.setattr(run_settings, "for_index", lambda index: THE_FILES[index]())
     return found
@@ -146,7 +146,7 @@ THE_FILES: dict = {}                             # {index: makes the settings th
 def _table_controls(months, universe: str = "sp500", *, seed: int = 11, no_valuation=(), no_month=()) -> tuple:
     """(the lab's four controls, the result file): read from a made-up control table for these months, written once to
     a folder of its own with the result that names it by its hash, as the lab's own table is (research.lab.controls).
-    Tane, 12 Dec 2026, session 4: under "new_feature" the harness refuses any other controls, and none.
+    The owner, 12 Dec 2026, session 4: under "new_feature" the harness refuses any other controls, and none.
 
     no_valuation   names with no valuation score in any month (the short factor of the lab's own table)
     no_month       month labels in which no name has any of the four (as January and February 2016 are)"""
@@ -181,7 +181,7 @@ _N00 = "the made-up N00's closes"
 
 def _lab(months, universe: str = "sp500", *, controls=_THE_TABLE, spy_closes=_N00, factor_days=None, factor_source=None,
          labs_own: bool = True, refused=()) -> run_settings.Settings:
-    """THE LAB'S OWN SETTINGS on the made-up world, as run_settings.for_index makes them for the real one (Tane, 14 Dec
+    """THE LAB'S OWN SETTINGS on the made-up world, as run_settings.for_index makes them for the real one (the owner, 14 Dec
     2026, 6.2: "Under "new_feature" a run's Config is exactly what run_settings makes: the protocol's months
     (months_in()), the four holds, a step of 21, the default minimum of names, and the working copy's own registry
     folder, control result, SPY closes, factor table, sectors, market caps and loader"). What the real settings read
@@ -195,7 +195,7 @@ def _lab(months, universe: str = "sp500", *, controls=_THE_TABLE, spy_closes=_N0
     refused       names left for the price door to load, through `_door` (each test patches it in)
 
     What is asked for is also what the made-up world's FILES hold from then on (THE_FILES): run_settings.for_index, which
-    the harness asks again at the run (Tane, 20 Dec 2026, 2c), gives the same, as a new object."""
+    the harness asks again at the run (the owner, 20 Dec 2026, 2c), gives the same, as a new object."""
     if controls is _THE_TABLE:
         controls = _table_controls(months, universe)
     spy = CLOSES["N00"] if spy_closes is _N00 else spy_closes
@@ -225,7 +225,7 @@ def _settings(months, universe, controls, spy, factor_days, factor_source, labs_
     settings._made_as = id(settings) if labs_own else None               # as run_settings.for_index marks the ones it makes
     settings._stretches = {key: [{"closes": CLOSES[key], "ends": "end of the bars", "link": None, "piece": "first", "why": ""}] for key in NAMES
                            if key not in refused}
-    # The split-adjusted closes, for the price-only figure (Tane, 14 Dec 2026, 1.2): the made-up world pays no dividend,
+    # The split-adjusted closes, for the price-only figure (the owner, 14 Dec 2026, 1.2): the made-up world pays no dividend,
     # so they are the same walk.
     settings._price_only = {key: [{"closes": CLOSES[key], "ends": "end of the bars", "link": None, "piece": "first", "why": ""}] for key in NAMES
                             if key not in refused}
@@ -249,7 +249,7 @@ def _door(monkeypatch, said: dict) -> None:
 
 
 def _config(months, folder, *, universe: str = "sp500", lab: dict | None = None, **changes) -> harness.Config:
-    """A new feature's run on the made-up world, made as a workstream makes it (Tane, 14 Dec 2026, 6.2): the lab's own
+    """A new feature's run on the made-up world, made as a workstream makes it (the owner, 14 Dec 2026, 6.2): the lab's own
     settings (`_lab`; `lab` changes what they hold), then settings.config(settings.months_in(), purpose="new_feature").
     With nothing asked they hand every run the four controls from a (made-up) control table, with the result that names
     the table by its hash. `changes` are put on that Config afterwards, BY HAND: what the harness refuses.
@@ -329,7 +329,7 @@ def test_tier_b_s_bar_is_made_in_every_run_whatever_the_registered_tier(folder):
 
 
 def test_a_new_features_run_that_passes_a_freeze_is_refused_before_anything_is_computed(folder):
-    # Tane, 14 Dec 2026 (4.1, 6.7): "Under "new_feature" any freeze is refused, at the returns door and in the harness,
+    # The owner, 14 Dec 2026 (4.1, 6.7): "Under "new_feature" any freeze is refused, at the returns door and in the harness,
     # until Phase 3 records one in one place". None is recorded today (research.lab.locks.FREEZE_RECORD).
     asked: list = []
     with pytest.raises(locks.Locked, match="freeze"):
@@ -337,7 +337,7 @@ def test_a_new_features_run_that_passes_a_freeze_is_refused_before_anything_is_c
     assert asked == []
 
 
-# --- a new feature's settings are the lab's own (Tane, 14 Dec 2026, his ruling on 6.2, 4.3, 4.2, 1.3 and 6.7) ------------
+# --- a new feature's settings are the lab's own (the owner, 14 Dec 2026, his ruling on 6.2, 4.3, 4.2, 1.3 and 6.7) ------------
 # "Under "new_feature" a run's Config is exactly what run_settings makes: the protocol's months (months_in()), the four
 # holds, a step of 21, the default minimum of names, and the working copy's own registry folder, control result, SPY
 # closes, factor table, sectors, market caps and loader. Anything else is refused, not stamped. A feature whose data
@@ -384,7 +384,7 @@ BY_HAND_SETTINGS = [
 
 @pytest.mark.parametrize("setting, given", BY_HAND_SETTINGS, ids=[f"{name}-{n}" for n, (name, _) in enumerate(BY_HAND_SETTINGS)])
 def test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed(folder, setting, given):
-    """Each case fails when the rule it names is taken out (Tane, 20 Dec 2026, his ruling 2i on report 01c, finding 2.4).
+    """Each case fails when the rule it names is taken out (the owner, 20 Dec 2026, his ruling 2i on report 01c, finding 2.4).
     So the match is on the setting's own place in the refusal, since the refusal's fixed words hold "months" and
     "settings" whatever is wrong; and other months come with the panel of those months, or the panel's rule refuses first."""
     config = _config(VALIDATION, folder)
@@ -416,7 +416,7 @@ def test_a_config_made_by_run_settings_from_settings_that_are_not_the_labs_own_i
     assert asked == []
 
 
-# --- the settings are read from the files again at the run (Tane, 20 Dec 2026, his ruling 2c on report 01c) ---------------
+# --- the settings are read from the files again at the run (the owner, 20 Dec 2026, his ruling 2c on report 01c) ---------------
 # "The harness builds the lab's settings from the files itself at the run and refuses a Config that differs. The report
 # prints a digest of the membership table it ran on." Each case is a probe of report 01c that got a report (1.2 and 2.1:
 # S30 to S36, N05, N06), or its neighbour among the settings.
@@ -637,7 +637,7 @@ def test_the_labs_table_beside_a_workstreams_own_reaches_the_run(folder, labs_ta
                                   lambda view: view._panel.at(VALIDATION[-1].as_of).table("ret21")],
                          ids=["X11: view._panel.tables", "X13: view._panel.at(a later day)"])
 def test_a_run_whose_feature_reaches_for_the_panel_behind_its_view_stops_with_no_report(folder, read):
-    """Tane, 20 Dec 2026, 2d: "the view holds a copy cut at its day, with no way back to the panel". The probes' table: each
+    """The owner, 20 Dec 2026, 2d: "the view holds a copy cut at its day, with no way back to the panel". The probes' table: each
     month's return over the hold ahead, dated the day the hold ends."""
     ahead = _forward(VALIDATION)
     table = pd.DataFrame([{"date": DAYS[DAYS.index(month.entry) + 21], "month": month.label, "key": key, "ret": ahead[(month.label, key)]}
@@ -690,7 +690,7 @@ def test_a_feature_whose_data_starts_late_runs_on_every_month_and_its_coverage_n
             f"{stats.MIN_NAMES}: 3 ({', '.join(late)}).") in harness.markdown(report)
 
 
-# --- the names the door refused (Tane, 14 Dec 2026, his ruling 4.6 on report 01a) ------------------------------------
+# --- the names the door refused (the owner, 14 Dec 2026, his ruling 4.6 on report 01a) ------------------------------------
 # "Every report lists the names the door refused, with the reasons; under "new_feature" any reason but "no price file"
 # stops the run."
 
@@ -739,7 +739,7 @@ def test_a_run_whose_loader_keeps_no_record_says_so(folder, monkeypatch):
     assert f"Names the price door refused: not known: {harness.NO_RECORD_OF_REFUSED_NAMES}." in harness.markdown(report)
 
 
-# --- a value that is not a number (Tane, 14 Dec 2026, his answer on 4.12 of report 01a) ---------------------------------
+# --- a value that is not a number (the owner, 14 Dec 2026, his answer on 4.12 of report 01a) ---------------------------------
 # "under "new_feature" a value that is not a number, an infinite value or a repeated key is refused." Measured before
 # the change: text became "no value" without a word, an infinite value went into the ranks, a repeated key's values
 # were lost, and true and false were read as 1 and 0.
@@ -776,7 +776,7 @@ def test_a_repeated_key_is_refused(folder):
 
 def test_a_blank_value_is_still_no_value_and_true_and_false_are_still_read_as_one_and_zero(folder):
     """Guards, which passed before the change: a name with no value is left out and counted, as the report says;
-    true and false are numbers to pandas, and the ruling names neither (the lead's reading, put to Tane)."""
+    true and false are numbers to pandas, and the ruling names neither (the lead's reading, put to the owner)."""
     report = harness.evaluate(_feature_with(N07=None, N08=float("nan"), N09=True, N10=False), _config(VALIDATION, folder))
 
     assert report["coverage"]["all"]["with_a_value"] == 8 * len(NAMES) - 2
@@ -792,7 +792,7 @@ def test_under_the_leads_purposes_a_value_that_is_not_a_number_is_still_no_value
     assert report["coverage"]["all"]["with_a_value"] == 8 * len(NAMES) - 1
 
 
-# --- a clean working copy, the commit in the report (Tane, 14 Dec 2026, his ruling 4.4 on report 01a) -----------------
+# --- a clean working copy, the commit in the report (the owner, 14 Dec 2026, his ruling 4.4 on report 01a) -----------------
 # "Under "new_feature": require_clean, the commit in the report and its Markdown, and no run passed by hand."
 
 def test_the_working_copy_a_new_features_run_asks_about_is_the_labs_own():
@@ -829,7 +829,7 @@ def test_a_new_features_run_from_an_unclean_working_copy_is_refused(folder, how)
 
 
 def test_a_run_from_an_unclean_working_copy_is_refused_though_gits_variables_name_a_clean_one(folder, tmp_path, monkeypatch):
-    """W10 of report 01c, through the harness (Tane, 20 Dec 2026, his ruling 2j)."""
+    """W10 of report 01c, through the harness (the owner, 20 Dec 2026, his ruling 2j)."""
     from research.lab import working_copy
 
     other = tmp_path / "other"
@@ -879,7 +879,7 @@ def test_a_feature_predicted_to_be_negative_is_read_by_its_entrys_sign(folder):
 def test_a_whole_report_is_made_under_new_feature(folder):
     report = harness.evaluate(_noise(), _config(VALIDATION, folder))
 
-    assert sorted(report["by_horizon"]) == list(returns.HORIZONS)                  # the four holds (Tane, 14 Dec 2026, 6.2)
+    assert sorted(report["by_horizon"]) == list(returns.HORIZONS)                  # the four holds (the owner, 14 Dec 2026, 6.2)
     part = report["by_horizon"][21]
     assert part["incremental"]["controls"] == ["valuation", "growth", "profitability", "momentum"]      # the lab's four, from the table
     for name in ("ic", "quintiles", "top_quintile", "incremental", "by_split", "by_three_year_block", "by_market_direction", "by_sector",
@@ -891,7 +891,7 @@ def test_a_whole_report_is_made_under_new_feature(folder):
     assert report["by_horizon"][63]["ic"]["non_overlapping"]["both_bars"]["seed"] == 6000001
 
 
-# --- the controls of a new feature's run (Tane, 12 Dec 2026, session 4) ----------------------------------------------
+# --- the controls of a new feature's run (the owner, 12 Dec 2026, session 4) ----------------------------------------------
 # "Under "new_feature", the harness refuses a run whose controls are not the control table held to its hash: no other
 # controls, and not none."
 
@@ -966,7 +966,7 @@ def test_the_report_says_which_table_its_controls_were_read_from(folder):
                                   "table_sha256": config.controls.sha256}
 
 
-# --- what the incremental row is measured on (Tane, 12 Dec 2026, session 4) ------------------------------------------
+# --- what the incremental row is measured on (the owner, 12 Dec 2026, session 4) ------------------------------------------
 # "Each report prints the incremental row's coverage (names and months) beside the headline's." A name that lacks any
 # of the four controls is left out of the incremental row, so it is measured on fewer names than the headline, and on
 # fewer months where a month has no name with all four.
@@ -1076,7 +1076,7 @@ def test_a_new_features_run_without_the_hold_its_tier_is_judged_at_is_refused(fo
 def test_the_lockbox_is_still_refused_for_a_registered_feature(folder):
     """Since 14 Dec 2026 (6.2) a new feature runs on the protocol's months alone, and months_in() never hands out the
     lockbox: a run handed a lockbox month is refused as not the protocol's months, before the locks are asked. The months
-    come with their own panel, so that the months' rule alone refuses (Tane, 20 Dec 2026, 2i). The lock itself is in the
+    come with their own panel, so that the months' rule alone refuses (the owner, 20 Dec 2026, 2i). The lock itself is in the
     test below, in test_lab_locks.py and in test_lab_returns.py."""
     asked = []
     settings = _lab(_months("2024-05", 2))
@@ -1092,7 +1092,7 @@ def test_the_lockbox_is_still_refused_for_a_registered_feature(folder):
 
 
 def test_a_lockbox_month_the_settings_let_through_is_refused_by_the_lock_itself(folder, monkeypatch):
-    """Tane, 20 Dec 2026, his ruling 2i on report 01c: "a test that reaches Locked through the harness". The months' rule is
+    """The owner, 20 Dec 2026, his ruling 2i on report 01c: "a test that reaches Locked through the harness". The months' rule is
     loosened here, as a change made for Phase 3 might loosen it: months_in() hands out the lockbox too. The harness still
     refuses the run, by the lock: no value is computed, and nothing is written."""
     monkeypatch.setattr(run_settings, "SEARCHED", ("discovery", "validation", "lockbox"))
@@ -1181,7 +1181,7 @@ def test_the_sp500s_report_has_no_sp400s_clause(folder):
 
 
 def test_the_sentence_every_report_prints_names_the_7_25_percent_as_the_sp500s_measurement(folder):
-    """Tane, 14 Dec 2026, his answer on 4.11 of report 01a: "the report's sentence names the 7.25% as the S&P 500's
+    """The owner, 14 Dec 2026, his answer on 4.11 of report 01a: "the report's sentence names the 7.25% as the S&P 500's
     measurement." It was measured on the S&P 500 (registry phase-1.yaml, measurement_on_the_real_returns_4000_features:
     "The gate's own setting: the S&P 500") and is printed in either index's report."""
     report = harness.evaluate(_noise(), _config(VALIDATION, folder, universe="sp400"))
@@ -1191,7 +1191,7 @@ def test_the_sentence_every_report_prints_names_the_7_25_percent_as_the_sp500s_m
     assert said in " ".join(harness.markdown(report).split())
 
 
-# --- the S&P 400's clause (Tane, 12 Dec 2026, session 3) ---------------------------------------------------------------
+# --- the S&P 400's clause (the owner, 12 Dec 2026, session 3) ---------------------------------------------------------------
 # "The S&P 400's report gives what Section 6.4 asks of the S&P 400, not the headline's verdict at the tier: for every
 # entry, whether its headline mean IC is on the predicted side (judged by sign); for a Tier B entry, also whether it
 # clears both bars at 5%. Label it as the S&P 400's clause. The headline's verdict at the registered tier is the S&P
@@ -1261,7 +1261,7 @@ def test_the_sp400s_markdown_of_a_tier_b_entry_adds_the_5_percent_bars(folder):
 
 @pytest.mark.parametrize("entry_id, sign, seed, tier", [("WS06-NOVEL", 1, 6000002, "B"), ("WS06-NOISE", 1, 6000001, "A")])
 def test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_check(folder, entry_id, sign, seed, tier):
-    """Tane, 22 Dec 2026: "The registry's check also holds the entry's result to the S&P 400 report's clause words." The words
+    """The owner, 22 Dec 2026: "The registry's check also holds the entry's result to the S&P 400 report's clause words." The words
     are taken from the two written reports, as a session takes them. (Its tier A case was WS06-DOWN, predicted sign -1, until
     23 Dec 2026: the check refuses that sign in a workstream's file since then.)"""
     sp500 = harness.markdown(harness.evaluate(_noise(entry_id, sign=sign), _config(VALIDATION, folder)))
@@ -1312,7 +1312,7 @@ def test_the_sp400s_report_gives_no_fdr_input_because_the_test_is_the_sp500_head
     assert fdr["p"] is None and "S&P 500" in fdr["why"]
 
 
-# --- a headline with no t (Tane, 22 Dec 2026, his word on the crash) ----------------------------------------------------
+# --- a headline with no t (the owner, 22 Dec 2026, his word on the crash) ----------------------------------------------------
 # "a. When a feature's values alone mean no month can give an IC (by the harness's own minimum count of names a month),
 # the run is refused before its record is written, so no run is used. Only the values are counted; no return is read.
 # b. Otherwise a report with no headline t is written whole, Markdown included, and says why. It enters the FDR family
@@ -1346,7 +1346,7 @@ def test_a_feature_with_too_few_values_in_every_month_is_refused_and_no_run_is_u
     assert harness.evaluate(_noise(), _config(VALIDATION, folder, universe=universe))["one_report_per_entry"]["this_run"] == 1
 
 
-# Tane, 22 Dec 2026, on the lead's first reading of that day (a feature with one same value for every name was run): "when no
+# The owner, 22 Dec 2026, on the lead's first reading of that day (a feature with one same value for every name was run): "when no
 # month has at least 20 names with a value and at least two different values among them, the run is refused before its
 # record is written, and no run is used."
 def _values_by_month(values_of) -> interface.Feature:
@@ -1484,7 +1484,7 @@ def test_a_sentence_of_the_written_report_keeps_its_capitals(folder):
         assert lost not in sp500 and lost not in sp400, lost
 
 
-# --- the headline's table, "1 and 2. Mean rank IC" (Tane, 14 Dec 2026, session C3, his item 8 as he restated it) -------
+# --- the headline's table, "1 and 2. Mean rank IC" (the owner, 14 Dec 2026, session C3, his item 8 as he restated it) -------
 # "the S&P 400's 21-day cell gives no verdict; the S&P 500's table shows the noise bar beside the Student's bar at 21
 # trading days, so its "yes" can be read as both bars; a test holds that cell to both bars. JSON fields stay as they are."
 
@@ -1560,7 +1560,7 @@ def test_a_report_made_from_the_registry_is_written_by_evaluate_and_reads_back(f
     assert "NOT SHOWN" in md_path.read_text(encoding="utf-8")
 
 
-# --- the run's record (Tane, 20 Dec 2026, his ruling 2a on report 01c) -------------------------------------------------
+# --- the run's record (the owner, 20 Dec 2026, his ruling 2a on report 01c) -------------------------------------------------
 # "Rank 1 (1.1, 2.5, 4.3): evaluate records the run before any figure is computed, and writes the report itself, to
 # research/workstreams/ws_XX/results/ only. A run that stops partway counts as a run. An entry whose tier, sign or seed
 # differ from the commit that first added it is refused." And: "Each probe of report 01c that got through for a finding
@@ -1747,7 +1747,7 @@ def test_a_report_left_under_its_own_name_is_refused_before_anything_is_computed
     assert asked == []
 
 
-# --- one report per entry, and the lead's word for a run again (Tane, 14 Dec 2026, 4.5 on report 01a) -----------------
+# --- one report per entry, and the lead's word for a run again (the owner, 14 Dec 2026, 4.5 on report 01a) -----------------
 # "One report per entry: the harness refuses a second run of an entry that has one; a run again is on the lead's
 # recorded word only." His answer that day: "a dated block runs_again_<date> in a lead's registry file ... one line per
 # entry and index with my words, the reason and the earlier report's new name, read only from a lead's file that git
@@ -1794,7 +1794,7 @@ def test_an_entry_with_a_report_in_the_working_copy_or_in_git_is_refused(folder,
     assert asked == []
 
 
-# --- each index a run of its own (Tane, 14 Dec 2026, his word on session C2's finding) ---------------------------------
+# --- each index a run of its own (the owner, 14 Dec 2026, his word on session C2's finding) ---------------------------------
 # "Each index is a run of its own. The run script takes the index; the session runs it for the S&P 500, commits that
 # report (the hook is the check), then runs it for the S&P 400 and commits that. The clean working copy rule stays as
 # built. ... Add a test that runs two indexes in one working copy as the skill now says (evaluate, write, commit,
@@ -1831,13 +1831,13 @@ def test_the_old_loop_evaluate_evaluate_is_refused_at_the_second_index(folder):
         harness.evaluate(_noise(asked=asked), _config(VALIDATION, folder, universe="sp400"))
 
     assert asked == []
-    # Since 22 Dec 2026 (Tane) the refusal names the run's three files and says to commit them and never to delete them.
+    # Since 22 Dec 2026 (the owner) the refusal names the run's three files and says to commit them and never to delete them.
     for name in ("WS06-NOISE_sp500.json", "WS06-NOISE_sp500.md", "WS06-NOISE_sp500_record1.json"):
         assert (_RESULTS / name).as_posix() in str(refused.value)
     assert "commit them; never delete, clean, stash or check them out" in str(refused.value)
 
 
-# --- a stamp stops the session (Tane, 20 Dec 2026, his ruling 2h on report 01c) -----------------------------------------
+# --- a stamp stops the session (the owner, 20 Dec 2026, his ruling 2h on report 01c) -----------------------------------------
 # "On a stamp the session stops; the second index is not run until I rule." His ruling is a clears_<date> line in a lead's
 # file: with it the entry goes back to "pre-registered" until its second index has run.
 
@@ -1864,7 +1864,7 @@ def test_the_second_index_is_not_run_after_a_stamp_until_the_lead_clears_it(fold
     assert _git(folder, "status", "--porcelain") == "" and _git(folder, "rev-parse", "HEAD") == before           # no record: no run used
 
     _committed(folder, "research/registry/phase-2.yaml", CLEARS.replace("sp500", first))
-    # The entry goes back to "pre-registered" with words that say one index has run (Tane, 22 Dec 2026; the skill's step 11).
+    # The entry goes back to "pre-registered" with words that say one index has run (the owner, 22 Dec 2026; the skill's step 11).
     entry = "noise_seed: 6000004\n    status: pre-registered\n    n_variants_tried: 0\n    result: "
     assert f"{entry}not run\n" in WS06
     _committed(folder, "research/registry/ws_06.yaml",
@@ -1962,7 +1962,7 @@ def test_a_run_again_whose_earlier_report_is_not_where_the_lead_says_is_refused(
 
 
 def test_the_same_line_in_a_file_named_like_a_leads_allows_nothing(folder):
-    """R13 of report 01c: the word written by the workstream itself, in a phase-9.yaml of its own (Tane, 20 Dec 2026, 2g)."""
+    """R13 of report 01c: the word written by the workstream itself, in a phase-9.yaml of its own (the owner, 20 Dec 2026, 2g)."""
     _ran_once_and_renamed(folder)
     _committed(folder, "research/registry/phase-9.yaml", RUN_AGAIN.replace("phase-2", "phase-9"))
     asked: list = []

@@ -1,5 +1,5 @@
 """
-Moving settled records into an archive file (Tane, 11 Dec 2026: move the
+Moving settled records into an archive file (the owner, 11 Dec 2026: move the
 entries dated before 10 Dec out of LOG.md and CHANGELOG.md, and the settled
 blocks of WS00-H2016 out of ws-00.yaml; "Nothing is deleted").
 

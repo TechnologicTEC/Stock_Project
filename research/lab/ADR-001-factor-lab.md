@@ -1,9 +1,9 @@
 # ADR-001: How the Factor Lab is built
 
 **Status:** Accepted in outline (storage, libraries, sector source and the two
-locks are Tane's decisions of 4 Dec 2026). The share-count rule is still open.
+locks are the owner's decisions of 4 Dec 2026). The share-count rule is still open.
 **Date:** 4 Dec 2026
-**Deciders:** Tane decides. The lead session proposes and builds.
+**Deciders:** the owner decides. The lead session proposes and builds.
 
 ## Context
 
@@ -13,7 +13,7 @@ the program's rules hard to break by accident.
 
 What shapes the design:
 
-- **Free tiers and one PC.** The research data is on Tane's PC only (719 MB
+- **Free tiers and one PC.** The research data is on the owner's PC only (719 MB
   raw, 37 MB of panels, measured 4 Dec). Production is read-only for research.
 - **Small data.** About 900 names a month for 131 months is about 120,000 rows
   per feature. Daily prices for Phase 0's 1,154 names over about 2,750 trading
@@ -67,7 +67,7 @@ its place only if a real query proves slow. That is a later, measured choice.
 | Can a workstream get round it by accident? | No: there is no other way to get a return | Yes: by reading the return table directly | Yes |
 | Cost | Every return goes through one function | Less code | None |
 
-Tane asked for the harness to enforce the pre-September-2021 rule. Putting it
+The owner asked for the harness to enforce the pre-September-2021 rule. Putting it
 one level lower, where returns are handed out, enforces it for the harness and
 for anything else.
 
@@ -82,7 +82,7 @@ for anything else.
 
 It reads the `result` field of `WS00-H2016` in `research/registry/ws-00.yaml`.
 "not run" means locked. A missing or unreadable entry also means locked. The
-registry is the record Tane already uses, so there is no second switch that
+registry is the record the owner already uses, so there is no second switch that
 can disagree with it.
 
 ## Trade-off analysis
@@ -111,13 +111,13 @@ can disagree with it.
 ## Still open
 
 1. **The share-count rule** (which filing tags, and how old a count may be).
-   Coverage is measured first; Tane picks.
-2. **Sectors for the 2016-2021 test.** Tane's lean is Finnhub where held and
+   Coverage is measured first; the owner picks.
+2. **Sectors for the 2016-2021 test.** The owner's lean is Finnhub where held and
    SEC codes elsewhere. He confirms after seeing how often the two disagree.
 
-*Note dated 14 Dec 2026 (Tane's ruling 6.15 on report 01a). This record is
+*Note dated 14 Dec 2026 (the owner's ruling 6.15 on report 01a). This record is
 of 4 Dec and is otherwise left as written. Both items above are settled:*
-*1. The share-count rule was decided by Tane on 5 Dec 2026
+*1. The share-count rule was decided by the owner on 5 Dec 2026
 (`research/registry/ws-00.yaml`, `phase_1_decisions`, `share_count_rule`);
 when a new level is accepted is rule C (`share_count_candidates.py`). 2. The
 sectors for the 2016-2021 test were confirmed by him on 4 Dec 2026, after
@@ -128,7 +128,7 @@ says the boundary rule sits at the returns door; as built it is in the
 harness, and it is put at the door for a new feature in a later session
 (B1 in `research/HANDOFF.md`).*
 
-*Note dated 14 Dec 2026, session B1 (Tane's ruling 6.3 on report 01a).
+*Note dated 14 Dec 2026, session B1 (the owner's ruling 6.3 on report 01a).
 The boundary rule now sits at the returns door for "new_feature":
 `returns.forward_return` refuses, with the reason, a return whose hold
 crosses into the next split (`calendar.crosses_into`, which

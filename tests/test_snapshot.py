@@ -844,7 +844,7 @@ def test_the_second_copy_fails_when_the_dataset_has_lost_a_whole_run(tmp_path):
 
 # --------------------------------------------------------------------------
 # The PC's own read-only token, and the log the scheduled copy writes
-# (Tane, 3 Dec 2026).
+# (the owner, 3 Dec 2026).
 # --------------------------------------------------------------------------
 
 STAMP = "2027-01-01 10:00:07 +1300"

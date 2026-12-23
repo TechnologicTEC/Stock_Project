@@ -2,7 +2,7 @@
 spin_offs_in_no_list.csv, each ruled "spin-off factor", from
 results/seven_first_closes.json (3 new listings) and
 results/seven_closes_on_the_day.json (5 companies that already trade).
-(Tane, 10 Dec 2026, of a spin-off no list holds: "the engine's factor goes
+(the owner, 10 Dec 2026, of a spin-off no list holds: "the engine's factor goes
 into both series, and the step in Alpaca's own adjusted series is taken
 out"; 8 Dec, of a company that already trades: "its close on the
 distribution day times the cited shares per parent share"; 12 Dec: "The nine
@@ -67,7 +67,7 @@ def main() -> int:
             rows.append([event["key"], event["day"], event["symbol"], "spin-off factor", f"{event['the_series']['fully_adjusted_step']:.6f}",
                          f"spin-off ({company}, {event['symbol']}; {rate} of a share a share{approximate}; {kind}); in no list of the price "
                          "files: the split-adjusted file carries no factor on the day and the fully adjusted file carries Alpaca's own step. "
-                         "Tane 10 Dec 2026: the engine's factor goes into both series and the step in Alpaca's own adjusted series is taken "
+                         "the owner 10 Dec 2026: the engine's factor goes into both series and the step in Alpaca's own adjusted series is taken "
                          f"out; 12 Dec 2026: his go for the nine calls. Terms cited in {terms}; {close}"])
     if problems:
         print(f"STOP: {problems}. Nothing written.")

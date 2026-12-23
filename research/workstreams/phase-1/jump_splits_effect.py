@@ -1,6 +1,6 @@
 """What the three splits found among the five unchecked jumps would change, and
 what the two mergers leave as it is. A COUNT, made before any row is added to
-split_list_fixes.csv. (Tane, 7 Dec 2026: "A split scales the count from its
+split_list_fixes.csv. (the owner, 7 Dec 2026: "A split scales the count from its
 date. A merger or share issue scales nothing, and the count steps up on the
 deal date. Then say what it changes, Edwards February 2016 first.")
 

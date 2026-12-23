@@ -2,7 +2,7 @@
 
 Written 3 Dec 2026, 1pm NZ, by the lead session, on branch `research/phase-0`.
 This is the Phase 0 gate. **Phase 1 has not started and does not start until
-Tane has reviewed this.**
+the owner has reviewed this.**
 
 This report quotes results that already exist. It computes nothing new. Each
 number names the script and result file it came from. Where no file holds a
@@ -72,7 +72,7 @@ schedule or data. No order was placed, cancelled or changed.
   (Bars: `factor_tables.py` -> `results/factor_tables.json`, `bars`.)
 - **Windows.** S&P 500: 1 Sep 2021 to 31 Aug 2026. S&P 400: 28 Jul 2021 to
   27 Jul 2026. These are the windows of the two stored results. **No
-  score-versus-return number exists for any earlier date.** Tane confirmed
+  score-versus-return number exists for any earlier date.** The owner confirmed
   this for Phase 0 on 3 Dec. From Phase 1 on, every new measurement uses one
   shared month-end calendar for both indexes; the stored windows are used
   only to reproduce old results.
@@ -150,7 +150,7 @@ What it does to the result (91-day grid, price-only, engine market cap):
 (`survivorship_stage34.py` -> `survivorship_stage34.json`; column C from
 `survivorship_column_c.py` -> `survivorship_column_c.json`.)
 
-**Column C was corrected on 3 Dec (Tane).** Column C is meant to add only the
+**Column C was corrected on 3 Dec (the owner).** Column C is meant to add only the
 dropped members that still trade. Four companies had been counted in it
 because their saved price series ran on to today, though each had left:
 Healthcare Realty, WestRock, IHS Markit and SunPower (Section 3.5). With the
@@ -252,7 +252,7 @@ outside sources on one day.)
 Alpaca then returned bars for all 254 past members. So no paid source is
 needed for the years measured. Section 9 prices the options all the same.
 
-**The same test on 2016-2020 leavers (run 3 Dec 2026, on Tane's instruction).**
+**The same test on 2016-2020 leavers (run 3 Dec 2026, on the owner's instruction).**
 Alpaca only. It checks bar dates and nothing else: no price was read, and no
 return, score or IC was computed on those dates.
 
@@ -292,7 +292,7 @@ What the test also showed:
   The rule written beforehand keeps the longest answer, so it kept those two.
   The table shows the answers asked while each company still traded. All 8
   are covered either way.
-- **Tane then replaced "keep the longest answer" with an identity rule.**
+- **The owner then replaced "keep the longest answer" with an identity rule.**
   It is described below, with the re-check of all 254 past members it led to.
   Under it the 8 names above are still all covered.
 - **What the test does not show.** The six takeovers are all from 2020, and
@@ -302,7 +302,7 @@ What the test also showed:
 (`delisted_source_test_2016_2020.py` -> `delisted_sample_2016_2020.json`,
 `delisted_price_test_2016_2020.json`. 24 Alpaca data calls, read-only.)
 
-**The identity rule, and all 254 past members re-checked (3 Dec, Tane's
+**The identity rule, and all 254 past members re-checked (3 Dec, the owner's
 follow-up).**
 
 The rule: a price series is accepted as a company's own only if its traded
@@ -351,7 +351,7 @@ What this means:
 (`past_members_series_check.py` -> `past_members_series_check.json`. 38 Alpaca
 data calls for the 19 names, asked twice, and 2 calls for the asset list.)
 
-**The source test extended to the earliest leavers (3 Dec, Tane's follow-up).**
+**The source test extended to the earliest leavers (3 Dec, the owner's follow-up).**
 The 3 earliest removals of 2016-2018 in each index, whatever the reason. Each
 was asked only as of days when it was still a member. Bar dates only.
 
@@ -379,13 +379,13 @@ was asked only as of days when it was still a member. Bar dates only.
 (`delisted_source_test_2016_2020.py` -> `delisted_sample_2016_2018_earliest.json`,
 `delisted_price_test_2016_2018_earliest.json`. 7 Alpaca data calls.)
 
-**Tane's ruling on ACE (3 Dec).** 5 of 6 is accepted. ACE is a quirk of the
+**The owner's ruling on ACE (3 Dec).** 5 of 6 is accepted. ACE is a quirk of the
 change log: ACE was the buyer. The old Chubb Corp left in mid-January 2016,
 before the 2016-2021 test's first possible date, so it can never enter that
 test. No call was made for CB: that ticker was reused, and the identity rule
 cannot verify a series from before 2021.
 
-**The sample that replaced it (3 Dec, Tane).** Names that left in January
+**The sample that replaced it (3 Dec, the owner).** Names that left in January
 2016 test almost nothing. The replacement: in each index, 3 names that were
 members through the whole of 2016 and left in 2017-2018, whatever the reason.
 I took the 3 earliest such leavers. 49 of the S&P 500's 52 removals in those
@@ -411,13 +411,13 @@ two years qualify, and 83 of the S&P 400's 103. Same rules: bar dates only.
 `delisted_price_test_2017_2018_members_through_2016.json`. 12 Alpaca data
 calls.)
 
-**A series ends at its last bar with volume (3 Dec, Tane).** This is now a
+**A series ends at its last bar with volume (3 Dec, the owner).** This is now a
 rule in code, with tests: `past_prices.end_at_last_trade`, used by
 `identity.own_bars`. Padded bars with no volume never count as trading. A day
 with no volume inside a series is kept; only the tail is cut. Phase 0's own
 scripts were not changed.
 
-**The effect of the two spliced series, measured (3 Dec, Tane).**
+**The effect of the two spliced series, measured (3 Dec, the owner).**
 
 How: the saved panels were read, not rebuilt. Healthcare Realty was ended on
 20 Jul 2022, the day before the log removes it. WestRock was ended on 5 Jul
@@ -480,7 +480,7 @@ first computed, with the saved series.
 
 (`splice_effect.py` -> `splice_effect.json`. No network.)
 
-### 3.6 Faults found in production data (read-only; fixed by Tane's side session)
+### 3.6 Faults found in production data (read-only; fixed by the owner's side session)
 
 Seven names had wrong or incomplete cached price rows in production.
 
@@ -675,7 +675,7 @@ of its name-dates use a filing that most likely arrived after the purchase.
 The monthly grid buys a day later and is clear of it.
 (`step4_panel_tests.json`, L1.)
 
-### 4.9 The flipped signs on Tane's own holdings
+### 4.9 The flipped signs on the owner's own holdings
 
 In 2,000 random sets of 10 S&P 500 stocks, at least one of the four factors
 shows the opposite sign to the whole index in 81.5% of sets, and three or more
@@ -736,11 +736,11 @@ Measured 3 Dec 2026, 8:32am NZ. Nothing was deleted or changed.
 `feature_usage_paper_orders.py` -> `feature_usage_paper_orders.json`;
 `gh_runs_summary.json`.)
 
-**Since the audit:** Tane approved the page-view counter. It is live (commit
+**Since the audit:** the owner approved the page-view counter. It is live (commit
 `8e2ae4a` on `main`, not on this branch). The MEASURE-FIRST rows that wait on
 it should be re-read in mid-January 2027.
 
-**Decided 3 Dec (decision 7).** Tane approved the labels, with one row added
+**Decided 3 Dec (decision 7).** The owner approved the labels, with one row added
 and three changes. Approved is not removed: nothing was deleted or changed in
 production by this decision, and the removals are Phase 6 work.
 
@@ -760,7 +760,7 @@ production by this decision, and the removals are Phase 6 work.
   code.
 - **Row 10 (the track-record note): it will say plainly that there is no
   current result.** A separate small production change, made now on its own
-  branch and shown to Tane before merge. Where its result should come from
+  branch and shown to the owner before merge. Where its result should come from
   is still decided in Phase 1.
 - **A "demo value" column is added to the audit table:** how much a row helps
   a person who is shown the site understand the project. High 7, Medium 7,
@@ -771,7 +771,7 @@ production by this decision, and the removals are Phase 6 work.
   - The guest demo can open five pages (Dashboard, Holdings, Health,
     Backtest, Assistant). The Screener, Validation and Trading Bot pages,
     all graded High, are closed to it. Reported, not a proposal.
-  - **That was measured on the morning of 3 Dec.** The same evening Tane had
+  - **That was measured on the morning of 3 Dec.** The same evening the owner had
     those three pages opened to the guest demo, read-only (Section 15), so
     the guest demo now opens eight pages. The grades and the "closed" notes
     in the audit table are left as measured.
@@ -807,7 +807,7 @@ SPY returned -3.41% with dividends over the same sessions.
   fills; median 2.0). Filled inside the first minute: 7.2. Filled later: 32.0.
 - **The bot page's SPY line** starts a day late and leaves out dividends. The
   effect is up to 0.7 points on a bot's gap to SPY. No bot's standing changes.
-  **Decided 3 Dec (decision 10):** a note goes under the chart now, in Tane's
+  **Decided 3 Dec (decision 10):** a note goes under the chart now, in the owner's
   wording, and the line itself is fixed in Phase 5. The note: "This SPY line
   is price-only and starts at the 1 Sep close. On a total-return basis from
   the 31 Aug close, SPY returned -3.41% over the same period, against -2.98%
@@ -825,11 +825,11 @@ order is placed. Recorded:
    own new paper account.
 3. The bot page should say the position came from the launch-day test. That
    is a production wording change, on the Phase 6 list for separate approval.
-4. A guard in code, added by Tane: the harness cannot be switched on while
+4. A guard in code, added by the owner: the harness cannot be switched on while
    its keys are shared with an active bot. A small production change on its
    own branch, shown to him before merge (Section 15).
 
-**Dividends, checked 3 Dec at Tane's request.** Alpaca does credit dividends
+**Dividends, checked 3 Dec at the owner's request.** Alpaca does credit dividends
 to the paper accounts, but it did not credit SPY's.
 
 | Account | Dividend payments | Paid |
@@ -847,7 +847,7 @@ to the paper accounts, but it did not credit SPY's.
   days after the payable date.
 - So a stock bot's equity already includes the dividends it was paid, and the
   SPY account's does not include SPY's.
-- **One rule, decided by Tane on 3 Dec.** Every account is measured on total
+- **One rule, decided by the owner on 3 Dec.** Every account is measured on total
   return. Any dividend an account was owed and not paid is added back in the
   measurement, not in the account.
   - Before Phase 5, the dividends owed to the three stock-holding bots are
@@ -951,10 +951,10 @@ Design only. Nothing is built or scheduled.
 
 (`snapshot_sizes.py` -> `snapshot_sizes.json`.)
 
-**Decided by Tane on 3 Dec 2026: build it, as advised on all five points.**
+**Decided by the owner on 3 Dec 2026: build it, as advised on all five points.**
 A private Hugging Face dataset, headlines with their web addresses, the raw
 numbers kept, twice a week. It is built outside the research branch, with
-tests first, a code review and a deploy checklist, and shown to Tane before
+tests first, a code review and a deploy checklist, and shown to the owner before
 it goes live. His additions:
 
 1. Each snapshot also saves today's index member lists, each name's six
@@ -987,7 +987,7 @@ profiles for 1,052. It is on this PC only and is not in git.
 The full entry is `WS00-H2016` in `research/registry/ws-00.yaml`. **Nothing has
 been computed for it.**
 
-**Approved by Tane on 3 Dec 2026,** with the 90% gate as written and two
+**Approved by the owner on 3 Dec 2026,** with the 90% gate as written and two
 additions. They are marked "added at approval" below, and logged in
 `research/archive/CHANGELOG-archive.md`.
 
@@ -996,7 +996,7 @@ PROGRAM.md says the 2016-2021 holdout "has been looked at twice". The search
 found no trace of any evaluation on those dates in the git history, the
 experiment log, the stored results or the scripts. The only first-hand record
 says the holdout was never touched. But the search cannot prove there was
-none. Tane's answer was "not sure: treat as untouched".
+none. The owner's answer was "not sure: treat as untouched".
 ([`holdout_2016_2021_search.md`](../workstreams/ws-00/results/holdout_2016_2021_search.md).)
 
 So the test is registered like this:
@@ -1015,13 +1015,13 @@ So the test is registered like this:
   rule as before: in each index, the 3 most recent takeovers and the 3 most
   recent failures or distressed removals in those five years. Every sampled
   name must return its own daily bars to its last trading day. If one does
-  not, the work stops and goes back to Tane. No paid source, and no other
+  not, the work stops and goes back to the owner. No paid source, and no other
   source, is used without his say.
-  **Run on 3 Dec 2026, in Phase 0, on Tane's instruction: passed, 8 of 8**
+  **Run on 3 Dec 2026, in Phase 0, on the owner's instruction: passed, 8 of 8**
   (Section 3.5). Bar dates only.
   **Extended the same day to the 3 earliest leavers of each index: 5 of 6.**
   ACE did not pass (Section 3.5).
-  **Tane's ruling:** 5 of 6 accepted; ACE is a change-log quirk and can never
+  **The owner's ruling:** 5 of 6 accepted; ACE is a change-log quirk and can never
   enter this test. That sample was replaced by names that were members
   through 2016 and left in 2017-2018: **6 of 6 covered** (Section 3.5).
 - **Gates, checked before any return is read:** the membership count within 5
@@ -1051,7 +1051,7 @@ So the test is registered like this:
   Negative is evidence against, reported with the same weight. The two periods
   are not pooled to claim significance.
 - **Run once,** in Phase 1, after the Phase 1 harness reproduces the Phase 0
-  baseline and Tane says go.
+  baseline and the owner says go.
 
 **Limits known now, any of which can stop it being run honestly:**
 
@@ -1115,7 +1115,7 @@ the S&P 400 lacks.
 | Option | Verdict |
 |---|---|
 | Financial Datasets | **Out** on 1: its page says 3+ years of price history |
-| Sharadar | **Cannot be scored** on 2. On coverage it looks the strongest. Tane would have to look at the price himself |
+| Sharadar | **Cannot be scored** on 2. On coverage it looks the strongest. The owner would have to look at the price himself |
 | Massive | **Out for now** on 3: not stated where read. At $199 a month for enough history it is also the dearest |
 | Stay free (Alpaca), EODHD, Tiingo, FMP | Scored below. Tiingo and FMP pass 3 only weakly and are scored low for it |
 
@@ -1173,12 +1173,12 @@ keeps the platform's rule.
 repeat the registered 10-name source test on members that left in 2016-2020,
 using Alpaca. It is free and read-only. If it fails, one month of EODHD at
 $19.99 is the cheapest fix whose own page states the coverage. Its page says
-there is no commitment past one month. That would be Tane's call at the time.
+there is no commitment past one month. That would be the owner's call at the time.
 
-The recommendation is mine. The decision is Tane's.
+The recommendation is mine. The decision is the owner's.
 
-**Decided by Tane on 3 Dec 2026: stay free.** The first step above was run
-the same day and passed. If a later price gap appears, it goes back to Tane
+**Decided by the owner on 3 Dec 2026: stay free.** The first step above was run
+the same day and passed. If a later price gap appears, it goes back to the owner
 before any paid source is used.
 
 ## 10. Corrections to PROGRAM.md
@@ -1208,11 +1208,11 @@ matters for
 safety, because `scripts/check_fills.py` creates tables on whatever it is
 pointed at.
 
-## 11. Decisions waiting on Tane
+## 11. Decisions waiting on the owner
 
 1. **This report and the cleanup list** (the Phase 0 gate). Phase 1 waits.
-   **Parked by Tane on 3 Dec** until the other ten are answered.
-   **Accepted by Tane on 3 Dec,** with five items to finish first. All five
+   **Parked by the owner on 3 Dec** until the other ten are answered.
+   **Accepted by the owner on 3 Dec,** with five items to finish first. All five
    are done (Section 14).
 2. **The `WS00-H2016` pre-registration** (Section 8). In particular the 90%
    coverage gate and the rule that no observation overlaps the stored windows.
@@ -1266,13 +1266,13 @@ pointed at.
    The historical analyst and news-tone inputs stay CUT, but removal waits
    until WS-05 and WS-10 have reported. The track-record note is changed now
    to say plainly that there is no current result, on its own branch, shown
-   to Tane before merge. A "demo value" column is added to the audit table.
+   to the owner before merge. A "demo value" column is added to the audit table.
 8. **Golden cross sharing the harness's account.** A bot matter. Nothing was
    changed.
    **Decided 3 Dec:** leave the account as it is; no order. Golden cross's
    live result is not counted until its first own trade; the harness stays
    off and WS-15's SPY benchmark bot gets its own account; the bot page's
-   wording goes on the Phase 6 list. Tane added a guard in code (the harness
+   wording goes on the Phase 6 list. The owner added a guard in code (the harness
    cannot be switched on while its keys are shared with an active bot) and a
    dividend check. Alpaca credits stock dividends to the bots but did not
    credit SPY's (end of Section 6.1; lists in Section 15).
@@ -1441,7 +1441,7 @@ Stated here, not fixed quietly.
 - Per-account usage figures are not in this report or its evidence file
   (decision 11). The labels were decided with them; they can be re-read in
   the local archive.
-- Still in the audit, flagged to Tane: the manual paper account's order count
+- Still in the audit, flagged to the owner: the manual paper account's order count
   and dates, the number of tickers whose earnings were opened, and the number
   of tickers on the home page's earnings list. They are traces of use, not
   counts of what anyone holds.
@@ -1475,7 +1475,7 @@ Stated here, not fixed quietly.
 
 ## 14. What happens next
 
-**Phase 0 is accepted (Tane, 3 Dec 2026).** The gate had five items. Each is
+**Phase 0 is accepted (the owner, 3 Dec 2026).** The gate had five items. Each is
 done:
 
 1. **The ten result files without scripts:** six now rebuild from stored
@@ -1499,33 +1499,33 @@ Phase 1 starts in a fresh session. It begins with the plan items in Section
 
 ## 15. Lists carried forward from the review
 
-Added 3 Dec as Tane answered the decisions. Nothing on these lists is merged
+Added 3 Dec as the owner answered the decisions. Nothing on these lists is merged
 or live unless it says so.
 
 **Production changes ahead of Phase 6, in merge order.** Each is on its own
-branch, cut from `main`, and is shown to Tane before merge. He merges and
+branch, cut from `main`, and is shown to the owner before merge. He merges and
 deploys. On 3 Dec all seven were merged in this order in a throwaway working
 copy: no conflict, and the whole suite passed on the result (1,863 passed, 12
 skipped).
 
 | Order | Change | From | Branch | State on 3 Dec |
 |---|---|---|---|---|
-| 1 | The snapshot job | Decision 6 | `snapshot-job` (`bd91a86`) | Approved for deploy. Tane's deploy steps are in its checklist. Wanted live by Thursday 10 Dec NZ |
+| 1 | The snapshot job | Decision 6 | `snapshot-job` (`bd91a86`) | Approved for deploy. The owner's deploy steps are in its checklist. Wanted live by Thursday 10 Dec NZ |
 | 2 | Tests: no test can reach a real broker; the price-history test no longer needs Alpaca keys | Found in the guard's review | `test-broker-keys` (`bd80282`) | Built. Tests only |
-| 3 | The Screener says plainly when a ticker has no current track record | Decision 7 | `track-record-note` (`c7d91e6`) | Built. Tane checks it in a local run |
-| 4 | Two switched-on bots can never trade one Alpaca account; the bot page warns when two clash | Decision 8 | `harness-guard` (`4b577fd`) | Built and reviewed: 8 findings, 7 fixed, the race left as it is on Tane's call |
+| 3 | The Screener says plainly when a ticker has no current track record | Decision 7 | `track-record-note` (`c7d91e6`) | Built. The owner checks it in a local run |
+| 4 | Two switched-on bots can never trade one Alpaca account; the bot page warns when two clash | Decision 8 | `harness-guard` (`4b577fd`) | Built and reviewed: 8 findings, 7 fixed, the race left as it is on the owner's call |
 | 5 | The projection's lean is locked off until the monthly validation uses the corrected method | Decision 7 follow-up | `lean-lock` (`3fd5556`) | Built. **Must be merged and deployed to the website before the next monthly validation: 1 Jan 2027, 5:00pm NZ** |
-| 6 | A note under the bot page's chart saying what the SPY line leaves out | Decision 10 | `spy-line-note` (`2d7a048`) | Built. Tane: keep "(Both figures are to 1 Dec 2026.)" |
-| 7 | The Screener, Validation and Trading Bot pages open to the guest demo, read-only | Decision 7 | `guest-readonly-pages` (`7147906`) | Built. The page cache is kept apart by viewer. Screenshots shown to Tane |
+| 6 | A note under the bot page's chart saying what the SPY line leaves out | Decision 10 | `spy-line-note` (`2d7a048`) | Built. The owner: keep "(Both figures are to 1 Dec 2026.)" |
+| 7 | The Screener, Validation and Trading Bot pages open to the guest demo, read-only | Decision 7 | `guest-readonly-pages` (`7147906`) | Built. The page cache is kept apart by viewer. Screenshots shown to the owner |
 
 Why this order: the snapshot job has a date; the test change makes every
 later merge's test run safe; the next four are small and independent; the
 guest pages touch the most files and go last.
 
-**Changed by Tane with the acceptance (3 Dec).** An eighth branch,
+**Changed by the owner with the acceptance (3 Dec).** An eighth branch,
 `pre-push-hook`, carries the push check to `main`. The lead merges into
 `main`, running the whole suite after each merge and stopping if anything
-fails, and pushes nothing. Tane does every push to GitHub and to the
+fails, and pushes nothing. The owner does every push to GitHub and to the
 website. The validation page's audit line shows to every viewer, and the
 remaining usage traces stay.
 
@@ -1541,7 +1541,7 @@ each merge.
 | 5 | `pre-push-hook` | 1,787 passed, 10 skipped |
 | 5b | `pre-push-hook` again, for a fix to its installer found once it was on `main` | 1,789 passed, 10 skipped |
 
-**The last three, merged on 3 Dec on Tane's word, not pushed.** He had done
+**The last three, merged on 3 Dec on the owner's word, not pushed.** He had done
 the snapshot job's deploy steps 1 to 6 and checked `track-record-note` in a
 local run. The whole suite passed after each merge.
 
@@ -1552,16 +1552,16 @@ local run. The whole suite passed after each merge.
 | 8 | `guest-readonly-pages` | 1,901 passed, 12 skipped |
 | 9 | `docs-after-merges` (the test count in `CLAUDE.md`; the checklist's done steps) | 1,901 passed, 12 skipped |
 
-- The snapshot job's first real run was Tane's, from his PC, at 10:14pm NZ on
+- The snapshot job's first real run was the owner's, from his PC, at 10:14pm NZ on
   3 Dec: 7 files written, read back and matched, and a second run said
   "already taken". That closes the code review's one open finding (the
   Hugging Face store had never met the real service).
 - The second copy in his personal OneDrive holds the run: 7 of 7 data files
   match the hashes in the run's record.
 - `CLAUDE.md` now gives the suite's size: 1,913 tests on 3 Dec 2026.
-- **Still Tane's:** every push; the two timer entries for the snapshot job;
+- **Still the owner's:** every push; the two timer entries for the snapshot job;
   one manual run on GitHub; the monthly copy's scheduled task.
-- **Done by Tane the same evening:** `main` pushed to GitHub and to the
+- **Done by the owner the same evening:** `main` pushed to GitHub and to the
   website (both at `f371230`); all ten timers in place, two of them the
   snapshot job's; one manual run on GitHub (it said "already taken", so the
   secret's write permission is first proven by the timed run on Monday 7
@@ -1569,7 +1569,7 @@ local run. The whole suite passed after each merge.
 - **`research/phase-0` merged into `main`** on his word, after those pushes:
   2,176 passed, 15 skipped. Phase 1 is cut from `main`.
 
-**Phase 1 plan items** (set by Tane on 3 Dec, with the acceptance).
+**Phase 1 plan items** (set by the owner on 3 Dec, with the acceptance).
 
 1. Market cap is computed from a share count dated at the as-of date. Phase 0
    corrected the split error but still used the engine's share count however
@@ -1585,7 +1585,7 @@ local run. The whole suite passed after each merge.
 **Phase 4 list.**
 
 1. The trailing-twelve-month fix goes in **regardless of what it does to the
-   IC** (Tane, 3 Dec). The engine's "twelve months" skips the fourth quarter
+   IC** (the owner, 3 Dec). The engine's "twelve months" skips the fourth quarter
    on 84.0% of S&P 500 name-dates. Repairing it changes most scores by about
    5 points and does not move the measured IC (Section 4.5). It is a
    correctness fix, not a candidate to be judged by its IC.
@@ -1604,7 +1604,7 @@ local run. The whole suite passed after each merge.
    holds (decision 9).
 3. Golden cross's live result is not counted for or against its rule until
    its first order of its own (decision 8).
-4. The SPY benchmark bot gets its own new Alpaca paper account. Tane creates
+4. The SPY benchmark bot gets its own new Alpaca paper account. The owner creates
    it; the harness's keys are not reused (decision 8).
 5. Every account is measured on total return. A dividend owed and not paid
    is added back in the measurement, not in the account (decision 8). Find
@@ -1620,7 +1620,7 @@ local run. The whole suite passed after each merge.
    not from its own signal. A production wording change; needs its own
    approval.
 
-**The projection's lean, checked 3 Dec at Tane's request.** It is off for
+**The projection's lean, checked 3 Dec at the owner's request.** It is off for
 every viewer today. The lean is decided by one stored result, the S&P 500
 validation, and by nothing about who is looking. That result is IC +0.05, t
 2.05 on 20 independent dates, below the bar of 2.09, so none of the 500 S&P
@@ -1629,7 +1629,7 @@ locked off: a later monthly run above the bar would switch it on for
 everyone. (`lean_check.py` -> `lean_check.json`, on the 3 Dec copy of the
 stored results.)
 
-**Decided by Tane the same day:** lock the lean off in config until the
+**Decided by the owner the same day:** lock the lean off in config until the
 monthly validation uses the corrected method. Built on branch `lean-lock`.
 The lock is lifted in the same change that moves the monthly validation to
 the corrected method, not before.

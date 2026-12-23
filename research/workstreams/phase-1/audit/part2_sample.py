@@ -1,4 +1,4 @@
-"""Which rows of Phase 1's ruled tables does the audit re-read? (Tane, 13 Dec
+"""Which rows of Phase 1's ruled tables does the audit re-read? (the owner, 13 Dec
 2026, the audit's part 2: "Re-read a random sample of about 10% (at least 20
 rows; the seed written and committed first) against the saved filing
 sentence or record.") Written and committed before it is run, and before any

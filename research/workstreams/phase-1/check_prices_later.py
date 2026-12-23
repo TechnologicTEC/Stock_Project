@@ -1,5 +1,5 @@
 """Check the files of the names pulled with --later (the names that joined an
-index only after August 2021; Tane's go of 4 Dec 2026).
+index only after August 2021; the owner's go of 4 Dec 2026).
 
 For each: its bars' first and last day; whether its raw and split closes equal
 the ones Phase 0 saved for the same name on every shared day (the same company

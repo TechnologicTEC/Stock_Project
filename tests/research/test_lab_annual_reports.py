@@ -1,5 +1,5 @@
 """
-Which company's annual report shows the traded ticker (Tane's rules of 4 Dec
+Which company's annual report shows the traded ticker (the owner's rules of 4 Dec
 2026 for names with more than one candidate company).
 
 From 2019 an annual report's cover has a "Trading Symbol(s)" column. Before

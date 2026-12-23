@@ -1,4 +1,4 @@
-"""The eight spin-off days whose closes Tane's go of 12 Dec 2026 covers (GE's
+"""The eight spin-off days whose closes the owner's go of 12 Dec 2026 covers (GE's
 day of 25 February 2019 and the 7 of 2021-26 read further on 11 Dec): WHAT
 EACH DAY TOUCHES, counted from days alone, and the step each of the two
 files carries on the day. Written and committed before it is run. NOTHING

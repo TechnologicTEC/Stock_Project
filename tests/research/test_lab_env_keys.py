@@ -1,5 +1,5 @@
 """
-The price pull's keys (Tane, 4 Dec 2026).
+The price pull's keys (the owner, 4 Dec 2026).
 
 A working copy has no .env. The pull needs Alpaca's market-data keys, which are
 in the main folder's .env beside the PRODUCTION database address and every
@@ -164,7 +164,7 @@ def test_the_pulls_own_start_up_takes_nothing_else_from_the_file(tmp_path):
         assert value not in everything
 
 
-# --- the SEC step's identity (Tane, 4 Dec 2026): that one line and nothing else ---------
+# --- the SEC step's identity (the owner, 4 Dec 2026): that one line and nothing else ---------
 
 def test_only_the_sec_identity_line_is_read(env_file):
     assert env_keys.read_sec_identity(env_file) == "Someone someone@example.com"

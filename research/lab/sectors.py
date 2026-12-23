@@ -1,6 +1,6 @@
 """
 One sector source for every name in the lab: SEC industry codes, mapped once
-(Tane, 4 Dec 2026).
+(the owner, 4 Dec 2026).
 
 `TABLE` turns a company's 4-digit SEC industry code (SIC, from its SEC filing
 index) into one of the engine's own sector buckets (engine.screener
@@ -12,7 +12,7 @@ BEFORE any disagreement with Finnhub was measured. It is not tuned to match
 Finnhub. If a range is ever changed, the change and its reason go in
 research/CHANGELOG.md. One has been: codes 5160-5169 (chemicals, wholesale)
 moved from "Retail / Consumer" to "Industrials / Materials" the same day, on
-Tane's word, as a mapping error fixed before any return was computed.
+the owner's word, as a mapping error fixed before any return was computed.
 
 Limits, stated once:
 - A company has ONE code, and it is today's. There is no dated history of

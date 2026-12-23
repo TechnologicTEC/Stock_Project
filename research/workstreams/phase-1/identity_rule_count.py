@@ -1,5 +1,5 @@
 """What would Phase 0's identity rule change in the lab's loader, across every
-name? A COUNT for Tane, made before the rule is put into the loader of plan
+name? A COUNT for the owner, made before the rule is put into the loader of plan
 task 2.14. NOTHING IS CUT. Written and committed before it is run.
 
 THE RULE (registry ws-00.yaml, WS00-H2016, identity_rule; phase_1_conventions,
@@ -41,7 +41,7 @@ engine's momentum look-back). Split at 1 September 2021.
 
 KNOWN BEFOREHAND (HANDOFF.md, 7 Dec 2026): WestRock (WRK, last own bar 5 July
 2024) and Signature Bank (SBNY, after 10 March 2023). If the count flags
-more than those two, the list goes to Tane before anything is cut.
+more than those two, the list goes to the owner before anything is cut.
 
 NOT IN THIS COUNT: the other parts of Phase 0's rule (a known leaving day; a
 series ends at its last bar with volume). The lab's own bars are traded days

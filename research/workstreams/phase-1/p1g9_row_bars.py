@@ -1,7 +1,7 @@
 """Gate P1-G9: the noise bars of the three new rows, checked on fresh noise.
 Run exactly as registered (research/registry/phase-1.yaml,
 checks_added_11_dec_2026_night; research/CHANGELOG.md, 11 Dec 2026, "(e) THE
-LIST"). Written and committed before it is run. Tane, 11 Dec 2026: "Each row
+LIST"). Written and committed before it is run. The owner, 11 Dec 2026: "Each row
 that gets a verdict gets a calibration check on fresh noise, registered
 before it runs, as P1-G8 was."
 

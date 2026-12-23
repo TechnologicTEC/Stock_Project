@@ -1,5 +1,5 @@
 <!-- Copied into the repo on 2 Dec 2026 from the planning session, unchanged below this line.
-     Approved by Tane on 2 Dec 2026 with the review changes and the two additions it already contains.
+     Approved by the owner on 2 Dec 2026 with the review changes and the two additions it already contains.
      Progress against it is in research/HANDOFF.md and research/LOG.md. -->
 
 # Plan: Phase 0 of the research program (audit and baseline autopsy)
@@ -12,7 +12,7 @@ headline numbers (score IC about +0.05, valuation t about 3.1, mid caps +0.015) 
 be inflated or wrong, and every later phase builds on them.
 
 This plan covers **Phase 0 only**. It ends at the Phase 0 gate with
-`research/reports/00-audit.md` for Tane's review. Phase 1 (the Factor Lab) gets its
+`research/reports/00-audit.md` for the owner's review. Phase 1 (the Factor Lab) gets its
 own design, ADR and written plan after the gate.
 
 Phase 0 changes **no** production code, schema, bot, schedule or production data.
@@ -61,7 +61,7 @@ These go in the audit as findings. They also shape the work below.
 
 ## Decisions
 
-Tane's answers:
+The owner's answers:
 
 - **2016–2021 is treated as untouched.** Phase 0 computes no score-versus-return
   number before the start of the current five-year window. Raw data for earlier
@@ -72,7 +72,7 @@ Tane's answers:
 - **Delisted prices:** test free routes only. Financial Datasets goes in the priced
   options table as untested.
 
-Tane's changes on review (2 Dec 2026):
+The owner's changes on review (2 Dec 2026):
 
 1. **Order.** The split test and the survivorship stages run before the score-bot
    backtests. The score bots are backtested on corrected scores, with the
@@ -85,11 +85,11 @@ Tane's changes on review (2 Dec 2026):
 4. **`lab0` is written so Phase 1 can absorb it,** not rewrite it.
 5. **Commits** go to branch `research/phase-0` after Gate 1, Gate 2 and each
    finished step. No Claude attribution. No push, and nothing to `main`, without
-   Tane.
+   the owner.
 6. **"The validated score has four factors, not six"** goes near the top of the
    report.
 
-One point to confirm on change 2. Tane asked that forward returns "stay
+One point to confirm on change 2. The owner asked that forward returns "stay
 dividend-adjusted". **Today they are not:** the validation uses split-adjusted
 prices with no dividends (`alpaca_client.py:286-295`, `adjustment="split"`;
 `screener_validation.py:80-89`). So the plan is:
@@ -116,7 +116,7 @@ My calls (say if any is wrong):
   committed while the data stays ignored.
 - Tests for research code live in `tests/research/`, so the existing isolation in
   `tests/conftest.py` covers them. Never outside `tests/`.
-- Long pulls run in the background on Tane's PC and can resume.
+- Long pulls run in the background on the owner's PC and can resume.
 - **How `lab0` stays absorbable (change 4):** pure functions with no script logic
   in the modules; everything keyed on SEC CIK; outputs as Parquet (`pyarrow` is
   already installed) in the column layout PROGRAM.md gives for the Phase 1 universe
@@ -222,7 +222,7 @@ Membership is keyed on SEC CIK with rename chains (TCBI to TXCP is not an exit).
    (`per_date_ics`, `cross_sectional_ic`, `t_critical`). Report the IC change and
    the top-quintile return over the equal-weight universe, since returns are hit
    harder than ICs.
-6. Decision matrix for Tane: stay free with a stated bias, or a paid source (Tiingo,
+6. Decision matrix for the owner: stay free with a stated bias, or a paid source (Tiingo,
    EODHD, Sharadar, Polygon, FMP) with price, history and delisting coverage.
 
 ### Step 4. WS-00 baseline autopsy
@@ -262,7 +262,7 @@ production, read-only; cache keys; job history from `gh run list` and
 `cron.job_run_details`), maintenance cost (lines, tests, dependencies, failures),
 value to the core purpose, and KEEP / MERGE / SIMPLIFY / CUT / MEASURE-FIRST.
 Nothing is deleted. Where there is no evidence either way, the answer is
-MEASURE-FIRST with a proposed page-view counter for Tane to approve.
+MEASURE-FIRST with a proposed page-view counter for the owner to approve.
 
 ### Step 6. Bot audit and backtests
 
@@ -300,7 +300,7 @@ What to capture daily or weekly (leaderboard scores and factor values, analyst
 recommendations and targets, headlines and sentiment, short interest), measured row
 sizes, and where to keep it. The database is near 354 MB of 500 MB, so the options
 (new table, Supabase Storage, a private Hugging Face dataset) go in a decision
-matrix. Nothing is built or scheduled without Tane's OK.
+matrix. Nothing is built or scheduled without the owner's OK.
 
 ### Step 7b. Was 2016–2021 ever looked at?
 
@@ -316,8 +316,8 @@ clean holdout, and live forward data remains the decisive test.
 Write `research/reports/00-audit.md`: bottom line first, with "the validated score
 has four factors, not six" in the opening lines, then the five Phase 0
 sections, the PROGRAM.md corrections, the pre-registration for the one-time
-2016–2021 test, and the decisions waiting on Tane. Append to `research/LOG.md`.
-Run `verification-before-completion`. **Stop for Tane's review.**
+2016–2021 test, and the decisions waiting on the owner. Append to `research/LOG.md`.
+Run `verification-before-completion`. **Stop for the owner's review.**
 
 ## Files
 
@@ -361,7 +361,7 @@ Reused by import, not rewritten:
   `tests/research/` and `.gitignore`. `main` is untouched and nothing is pushed.
 - No commit message carries a Claude attribution line.
 
-## Stops (ask Tane first)
+## Stops (ask the owner first)
 
 Any production code, schema, bot, schedule or production-data change; any paid
 sign-up or paid call; any score-versus-return number before the current window;

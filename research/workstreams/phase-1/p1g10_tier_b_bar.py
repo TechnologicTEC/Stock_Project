@@ -1,7 +1,7 @@
 """Gate P1-G10: Tier B's noise bar at 0.5%, checked on fresh noise. Run
 exactly as registered (research/registry/phase-1.yaml,
 checks_added_12_dec_2026; research/CHANGELOG.md, 12 Dec 2026, "a morning
-session, 10:08am", point 6). Written and committed before it is run. Tane,
+session, 10:08am", point 6). Written and committed before it is run. The owner,
 12 Dec 2026: "Build Tier B's 0.5% bar on about 20,000 noise features with
 the faster path, its calibration check registered before it runs."
 

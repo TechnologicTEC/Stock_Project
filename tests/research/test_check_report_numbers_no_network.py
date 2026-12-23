@@ -1,5 +1,5 @@
 """
-The number check runs with the network closed (Tane, 14 Dec 2026, his word on session C1's reading 4:
+The number check runs with the network closed (the owner, 14 Dec 2026, his word on session C1's reading 4:
 "check_report_numbers.py: yes, bring it in line (with pull.no_network(): around its main), tests first; it comes off
 the list."). Every session runs it at its start; it reads JSON, CSV and text only, so it has no business on the network.
 """

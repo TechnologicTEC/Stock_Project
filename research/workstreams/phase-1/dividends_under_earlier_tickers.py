@@ -1,6 +1,6 @@
 """Alpaca's list of cash dividends under the EARLIER tickers of four companies
 whose ticker another dividend payer used before them: BNY, COR, DOC, CADE.
-(Tane, 11 Dec 2026: "BNY, COR, DOC, CADE: check the reading first. Ask
+(the owner, 11 Dec 2026: "BNY, COR, DOC, CADE: check the reading first. Ask
 Alpaca's dividend list under the earlier tickers (count first, my go) and
 match the dates.") Written and committed before it is run. This script only
 ASKS AND SAVES. The match is whose_dividends_match.py, whose rule is

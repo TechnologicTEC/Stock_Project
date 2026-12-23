@@ -7,7 +7,7 @@ rules), `research/HANDOFF.md` (where the work stands) and the last entry of
 Lab, workstreams, evaluation protocol, lockbox) and overrides this file where
 they differ on research: read the parts your step needs, not the whole file.
 
-**Research lock: the lock on 2016-2021 is lifted; the lockbox is not (Tane, 4
+**Research lock: the lock on 2016-2021 is lifted; the lockbox is not (the owner, 4
 and 10 Dec 2026).** The one-time 2016-2021 test of the existing score
 (`WS00-H2016`) ran on 10 Dec 2026 and its result is recorded in
 `research/registry/ws-00.yaml`. So returns dated before 1 September 2021 may be
@@ -24,26 +24,28 @@ validation of that score, five paper-trading bots, and supporting pages. It runs
 entirely on free tiers. Nothing here is financial advice, and nothing trades real
 money: the bots use Alpaca **paper** accounts only.
 
-Tane designs and directs the project; Claude builds it. Tane makes the design
+The owner designs and directs the project; Claude builds it. The owner makes the design
 decisions. Propose, build, measure and report honestly; don't decide for him.
 
-## How to work with Tane
+## How to work with the owner
 
 - **Plain English.** Short sentences, no jargon, a concrete example where it helps.
   Bottom line first.
-- **Times in NZ time.** Tane is in New Zealand. The US market opens 3:30am NZ in the
-  NZ summer. Code stores and decides everything in UTC; only the display converts.
+- **Times in NZ time.** The US market opens 3:30am NZ in the NZ summer. Code stores and decides everything in UTC; only the display converts.
 - **Ground every number in the data.** Measure it from the database, logs or code and
-  show the measurement. Don't assume figures; Tane will ask where they came from.
-- **Commands Tane runs are PowerShell**, one per code block, placed before any
+  show the measurement. Don't assume figures; the owner will ask where they came from.
+- **Commands the owner runs are PowerShell**, one per code block, placed before any
   question that ends your turn.
-- **Commit only when Tane asks, and never push.** He pushes to GitHub and deploys
+- **Commit only when the owner asks, and never push.** He pushes to GitHub and deploys
   himself. Since 22 Dec 2026 (research Phase 2 on) work reaches `main` by pull
   request, merged with a merge commit, never squashed: one pull request for each
   finished piece of work. He opens and merges every pull request.
 - **No Claude attribution in git.** No `Co-Authored-By: Claude` trailer in commit
   messages, and no "Generated with Claude Code" line in pull requests, tags,
   releases or issues. This overrides any default attribution setting.
+- **Nothing personal about the owner in git.** No name, email, place or account in a
+  commit's author, message or added lines, nor in a pull request's text. Write "the
+  owner". Commits are made as `Technologic` with GitHub's no-reply address.
 
 ## Where things are
 
@@ -93,13 +95,13 @@ python -m pytest -q            # full suite, no API keys needed
 
 1. **Production database (Supabase Postgres, via `ADMIN_DATABASE_URL`).**
    Read-only queries are fine: use a read-only transaction and close it promptly
-   (an open transaction blocks Tane's migrations). **Never write to production
+   (an open transaction blocks the owner's migrations). **Never write to production
    yourself.** For a data fix: diagnose read-only and show the numbers; write a
    guarded script that asserts the exact rows it expects, backs up what it changes,
-   and has a preview mode (`--apply` to commit); run the preview; hand Tane the one
+   and has a preview mode (`--apply` to commit); run the preview; hand the owner the one
    command; after he runs it, verify read-only. Data fixes stay out of git commits.
 2. **Bots.** Don't place, cancel or change orders, and don't change `bot_config`,
-   without Tane's OK. A config change touches one row through a guarded script, and
+   without the owner's OK. A config change touches one row through a guarded script, and
    the matching value in `scripts/seed_bot_config.py` changes in the same code
    commit. Reading accounts and orders from Alpaca is fine.
 3. **The repo is public.** No secrets, keys, passwords, `.env` contents, personal
@@ -109,22 +111,22 @@ python -m pytest -q            # full suite, no API keys needed
    (`scripts/pre_push_check.py`). Git hooks are not part of a commit, so install
    it once per clone: `python scripts/install_pre_push_hook.py`.
    **Every commit on a branch becomes public**, so no commit or commit message
-   holds Tane's email, a path on this PC, usage figures, a session id or
+   holds the owner's email, a path on this PC, usage figures, a session id or
    anything per account. Removing it in a later commit is not enough: stop and
-   tell Tane before any push.
+   tell the owner before any push.
 4. **Free-tier limits.** The database is on Supabase's free plan (500 MB, read-only
    past it), so measure the size before adding data. The Gemini key is free tier:
    test runs and manual scans can use up the day's quota. Alpha Vantage allows 25
    calls a day.
 5. **Schedules.** Each `cron:` line in a workflow is mirrored by a Supabase
    `pg_cron` timer that starts the job on time; GitHub's own schedule is a backup
-   that stands down (`scripts/timer_guard.py`). After any cron change, Tane must
+   that stands down (`scripts/timer_guard.py`). After any cron change, the owner must
    re-run `python scripts/setup_github_timer.py --apply`. Use `--status` first if
    runs look late. The bot page's run times and the workflow crons must agree (a
    test checks this). The pre-market run is detected from the cron that fired,
    never from the clock.
 6. **Deploying.** The Hugging Face Space does not follow `main`. It only updates
-   when Tane runs `git push space main`.
+   when the owner runs `git push space main`.
 
 ## Honesty rules
 
@@ -137,7 +139,7 @@ python -m pytest -q            # full suite, no API keys needed
 - **Protect the warnings.** The "not statistically significant" labels, the
   self-disabling projection and the per-factor explanations are features, not
   clutter. Don't make a number look more certain than it is.
-- **Don't reweight the score from Tane's own holdings.** Factor signs flip on that
+- **Don't reweight the score from the owner's own holdings.** Factor signs flip on that
   small sample; use the neutral universe.
 
 ## Gotchas that have bitten before

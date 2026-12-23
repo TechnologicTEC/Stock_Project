@@ -1,4 +1,4 @@
-"""What Tane's plausibility check flags, MEASURED BEFORE IT IS ADOPTED (Tane,
+"""What the owner's plausibility check flags, MEASURED BEFORE IT IS ADOPTED (the owner,
 5 Dec 2026, about 7:25pm NZ: "Add a final plausibility check on every count,
 ordinary or average: if price x count is outside $0.2 billion to $6
 trillion, no market cap that month, and list the name. Measure what it flags
@@ -11,7 +11,7 @@ every name-month has the market cap version 1 gives it before the check. A
 name-month is FLAGGED when that figure is under 200,000,000 or over
 6,000,000,000,000 dollars.
 
-HOW IT IS READ, written before the run (CHANGELOG.md, Tane's seven answers).
+HOW IT IS READ, written before the run (CHANGELOG.md, the owner's seven answers).
 He has ruled the check and set no condition on it, so this is a report to
 him and not a gate, with two things fixed beforehand:
   (a) A TRIPWIRE. If the check flags more than 1% of the name-months that
@@ -31,7 +31,7 @@ him and not a gate, with two things fixed beforehand:
                      company that issued or cancelled more than half its
                      shares between the two months: the list is by name so
                      that it can be read.
-      Both lists go to Tane by name, and the LEVEL list goes in the lab's
+      Both lists go to the owner by name, and the LEVEL list goes in the lab's
       README as a limit of the market cap.
 
 ALSO PRINTED: the flagged name-months by index, by year, by sector, by where

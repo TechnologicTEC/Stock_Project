@@ -10,7 +10,7 @@ build of 5 Dec, 3:45pm, is kept beside it (the tables and its result renamed
 on a share count. This one has every fix together, and its market cap is the
 lab's VERSION 1 (research.lab.market_cap.v1_on_day):
   - the corrected company numbers (number_for) and the fixed split scaling;
-  - a zero count is no count; rule C with Tane's change decides when a new
+  - a zero count is no count; rule C with the owner's change decides when a new
     level of share count is accepted, each KEY walked with its own splits
     and each company number on its own;
   - names with more than one class of share by their ruling
@@ -21,7 +21,7 @@ lab's VERSION 1 (research.lab.market_cap.v1_on_day):
     cap, the unchecked figure kept in market_cap_unchecked.
 
 THE THIRD BUILD (7 Dec 2026; written before it is run). The second build is
-kept beside it ("_build2"). One thing changes, by Tane's ruling of 7 Dec on
+kept beside it ("_build2"). One thing changes, by the owner's ruling of 7 Dec on
 the split lists (registry phase-1.yaml, P1-C2; split_list_rulings.csv and
 split_list_fixes.csv): a share count is scaled by research.lab.prices
 .share_splits, not by everything the price files carry. The 35 spin-offs'
@@ -35,14 +35,14 @@ THE FOURTH BUILD (7 Dec 2026, evening; written before it is run). The third
 build is kept beside it ("_build3"). One thing changes: three two-for-one
 splits of 2015, each read in the company's own filing, are added to the
 table of fixes (Global Payments, Edwards Lifesciences, Ross Stores;
-unchecked_jump_rulings.csv; Tane, 7 Dec 2026: "A split scales the count from
+unchecked_jump_rulings.csv; the owner, 7 Dec 2026: "A split scales the count from
 its date"). Each is before the first price bar, so no price file's list holds
 it. COUNTED BEFORE THE BUILD (results/jump_splits_effect.json): ONE name-month
 of the lab's market cap changes, Edwards in February 2016, from 8.44 to
 16.87 billion dollars. If the build changes anything else, that is said.
 
 THE FIFTH BUILD (11 Dec 2026, night; written before it is run). The fourth
-build is kept beside it ("_build4"). One thing changes, on Tane's word of 11
+build is kept beside it ("_build4"). One thing changes, on the owner's word of 11
 Dec ("Two new keys for CoreSite Realty and Physicians Realty Trust"): the
 S&P 400's member months of those two companies are keyed COR@2021-12-28
 (0001490892) and DOC@2024-03-01 (0001574540), with their own bars and

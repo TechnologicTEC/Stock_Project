@@ -160,7 +160,7 @@ def matched(filed: list[dict], implied_dividends: list[dict], *, days_before: in
     not_in_the_filings  steps that answer no filed dividend (a special
                         dividend, or a company that files under another tag)
 
-    A PERIOD CANNOT BORROW ANOTHER PERIOD'S STEP (Tane, 4 Dec 2026). Two things
+    A PERIOD CANNOT BORROW ANOTHER PERIOD'S STEP (the owner, 4 Dec 2026). Two things
     hold that, and the second is the caller's:
       1. Every period is first given the one step that answers it by itself.
          Only then may a period that has none add steps together, and only

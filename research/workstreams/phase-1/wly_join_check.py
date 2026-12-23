@@ -1,4 +1,4 @@
-"""WLY: is the price continuous across the join of its two pieces? (Tane, 4 Dec
+"""WLY: is the price continuous across the join of its two pieces? (the owner, 4 Dec
 2026: cross it, on the same SEC company number and share class, after a
 price-continuity check at the join, tolerance written down first, as for BMS.)
 
@@ -13,7 +13,7 @@ opened:
   1. the raw close of 1 April 2022 is within 5% of the raw close of 31 March;
   2. the split factor (split-adjusted close / raw close, the same day) is the
      same on the two days, to four decimal places.
-Both must hold. If either fails: STOP and bring Tane the figures.
+Both must hold. If either fails: STOP and bring the owner the figures.
 
     RESEARCH_DATA_ROOT=<the data folder> python research/workstreams/phase-1/wly_join_check.py
 """

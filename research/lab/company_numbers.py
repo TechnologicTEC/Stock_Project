@@ -1,5 +1,5 @@
 """
-SEC company numbers for names that left an index before 2021 (Tane, 4 Dec 2026).
+SEC company numbers for names that left an index before 2021 (the owner, 4 Dec 2026).
 
 SEC has no dated ticker lists before 2021, and the current ticker file is no
 guide to dead companies or reused tickers. So:
@@ -248,10 +248,10 @@ def number_for(key: str, as_of: date, entry: date, today: dict[str, str], earlie
 
 def read_carried_on(path) -> set[tuple[str, str]]:
     """{(key, the earlier company's number)} for the changes of number RULED "carried on" in
-    carried_on.csv. Tane, 5 Dec 2026: an earlier company's filings are carried across a change only
+    carried_on.csv. The owner, 5 Dec 2026: an earlier company's filings are carried across a change only
     where the new company's own filing shows a holding-company reorganisation (it took over as
     successor issuer and each old share became one new share). Never for a merger. Every row cites the
-    filing. A row ruled "for Tane" or "not carried on" carries nothing."""
+    filing. A row ruled "for the owner" or "not carried on" carries nothing."""
     import csv
 
     with open(path, encoding="utf-8", newline="") as handle:
@@ -267,7 +267,7 @@ def filings_for(key: str, as_of: date, entry: date, today: dict[str, str], earli
     `carried` (read_carried_on). A filing the earlier company made after the change is never read: it
     may live on as a subsidiary that still reports. [] for a key with no number.
 
-    A SUCCESSOR THAT IS ITSELF A ROW OF THE EARLIER LIST (Tane, 8 and 10 Dec 2026, for NWE, a key with no
+    A SUCCESSOR THAT IS ITSELF A ROW OF THE EARLIER LIST (the owner, 8 and 10 Dec 2026, for NWE, a key with no
     number today whose two companies are both such rows): in its months the filings of a row that ENDS
     BEFORE ITS OWN FIRST DAY are carried in the same way, where that change is in `carried`. A row whose
     days run into the successor's, and any row after it, carry nothing into it."""

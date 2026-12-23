@@ -23,7 +23,7 @@ What each column rests on:
   adv_dollar   average daily dollar volume: the mean of close x volume over
                the last 21 traded bars up to the price day. THE 21 IS THE
                LEAD'S FIGURE (one month of trading; PROGRAM.md does not give a
-               window) and is for Tane to confirm. None when the price is
+               window) and is for the owner to confirm. None when the price is
                stale.
   market_cap   the lab's market cap, VERSION 1 (research.lab.market_cap
                .v1_on_day; its limits are in research/lab/README.md): the
