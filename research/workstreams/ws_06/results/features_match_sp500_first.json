@@ -1,0 +1,146 @@
+{
+  "index": "sp500",
+  "half": "first",
+  "months": [
+    "2016-01",
+    "2020-03",
+    51
+  ],
+  "largest_allowed": 1e-09,
+  "no_return_read": true,
+  "every_feature_matches": true,
+  "each": {
+    "WS06-LOWVOL": {
+      "rows": 25751,
+      "with_a_value_in_both": 18861,
+      "blank_in_both": 6890,
+      "blank_in_one_only": 0,
+      "first_blank_in_one_only": [],
+      "infinite": 0,
+      "equal_to_the_last_digit": 18861,
+      "largest_difference": 0.0,
+      "matches": true
+    },
+    "WS06-SEASON": {
+      "rows": 25751,
+      "with_a_value_in_both": 18861,
+      "blank_in_both": 6890,
+      "blank_in_one_only": 0,
+      "first_blank_in_one_only": [],
+      "infinite": 0,
+      "equal_to_the_last_digit": 18861,
+      "largest_difference": 0.0,
+      "matches": true
+    },
+    "WS06-HIGH52": {
+      "rows": 25751,
+      "with_a_value_in_both": 18861,
+      "blank_in_both": 6890,
+      "blank_in_one_only": 0,
+      "first_blank_in_one_only": [],
+      "infinite": 0,
+      "equal_to_the_last_digit": 18861,
+      "largest_difference": 0.0,
+      "matches": true
+    },
+    "WS06-REVIND": {
+      "rows": 25751,
+      "with_a_value_in_both": 21220,
+      "blank_in_both": 4531,
+      "blank_in_one_only": 0,
+      "first_blank_in_one_only": [],
+      "infinite": 0,
+      "equal_to_the_last_digit": 21220,
+      "largest_difference": 0.0,
+      "matches": true
+    },
+    "WS06-INDMOM": {
+      "rows": 25751,
+      "with_a_value_in_both": 19010,
+      "blank_in_both": 6741,
+      "blank_in_one_only": 0,
+      "first_blank_in_one_only": [],
+      "infinite": 0,
+      "equal_to_the_last_digit": 19010,
+      "largest_difference": 0.0,
+      "matches": true
+    },
+    "WS06-GOLDEN": {
+      "rows": 25751,
+      "with_a_value_in_both": 20384,
+      "blank_in_both": 5367,
+      "blank_in_one_only": 0,
+      "first_blank_in_one_only": [],
+      "infinite": 0,
+      "equal_to_the_last_digit": 20384,
+      "largest_difference": 0.0,
+      "matches": true
+    },
+    "WS06-RSI": {
+      "rows": 25751,
+      "with_a_value_in_both": 22944,
+      "blank_in_both": 2807,
+      "blank_in_one_only": 0,
+      "first_blank_in_one_only": [],
+      "infinite": 0,
+      "equal_to_the_last_digit": 22944,
+      "largest_difference": 0.0,
+      "matches": true
+    },
+    "WS06-MACD": {
+      "rows": 25751,
+      "with_a_value_in_both": 22944,
+      "blank_in_both": 2807,
+      "blank_in_one_only": 0,
+      "first_blank_in_one_only": [],
+      "infinite": 0,
+      "equal_to_the_last_digit": 22944,
+      "largest_difference": 0.0,
+      "matches": true
+    },
+    "WS06-BOLL": {
+      "rows": 25751,
+      "with_a_value_in_both": 24492,
+      "blank_in_both": 1259,
+      "blank_in_one_only": 0,
+      "first_blank_in_one_only": [],
+      "infinite": 0,
+      "equal_to_the_last_digit": 24492,
+      "largest_difference": 0.0,
+      "matches": true
+    },
+    "WS06-LOWIVOL": {
+      "rows": 25751,
+      "with_a_value_in_both": 24998,
+      "blank_in_both": 753,
+      "blank_in_one_only": 0,
+      "first_blank_in_one_only": [],
+      "infinite": 0,
+      "equal_to_the_last_digit": 24998,
+      "largest_difference": 0.0,
+      "matches": true
+    },
+    "WS06-STEADY": {
+      "rows": 25751,
+      "with_a_value_in_both": 18861,
+      "blank_in_both": 6890,
+      "blank_in_one_only": 0,
+      "first_blank_in_one_only": [],
+      "infinite": 0,
+      "equal_to_the_last_digit": 18861,
+      "largest_difference": 0.0,
+      "matches": true
+    },
+    "WS06-RESMOM": {
+      "rows": 25751,
+      "with_a_value_in_both": 6857,
+      "blank_in_both": 18894,
+      "blank_in_one_only": 0,
+      "first_blank_in_one_only": [],
+      "infinite": 0,
+      "equal_to_the_last_digit": 6857,
+      "largest_difference": 0.0,
+      "matches": true
+    }
+  }
+}
