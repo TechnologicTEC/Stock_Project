@@ -1763,3 +1763,13 @@ written before it.
 
 **Blockers**
 - None.
+
+## 2026-12-23 · Lead · WS-06's FIRST ENTRY: WS06-REV1M, one-month reversal, is "not shown"; Tane has read it and accepts it as that (from 1:46pm NZ, from the clock)
+
+- S&P 500: mean rank IC +0.0152, t 0.85, bars 1.98 and 2.26; the validation
+  sign fails (-0.0001). S&P 400: +0.0052, on the predicted side. Not promoted,
+  and never run again. The program's count of tests goes from 41 to 42. The
+  seven commits (`c2ce773` to `cc3fcd9`) touch only WS-06's own paths, and none
+  holds what `RULES.md` keeps out. Its notes on papers are moved to
+  `research/literature/ws-06-additions.md`; its own files still name the old
+  place. Its own log and hand-over hold the rest.
