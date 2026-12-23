@@ -1,7 +1,8 @@
 # A design: how a feature reads company numbers, by the day each became public
 
 Written 23 Dec 2026. **Approved that night, with two changes: rule 6 for revenue,
-and the known limit on the controls. Nothing is built.** WS-01 (valuation), WS-02
+and the known limit on the controls. The go to build it came later that night, with
+rule 9 added. The item list is settled before the tables are built.** WS-01 (valuation), WS-02
 (quality) and WS-03 (debt) all need it. Coverage figures are from
 `research/workstreams/phase_2/results/filings_coverage.json`; the method is the
 text of `filings_coverage.py`, committed at `789cc53` before it was run. No return
@@ -145,6 +146,10 @@ one's figures, unless that is already ruled "carried on".
    its registered definition says so, and only where the same company's operating
    cash flow is there for the same period.
 8. **Amounts in US dollars only.** Share counts carry `one.splits`, as now.
+9. **A figure made from two others** (project decision, 23 Dec 2026, with the go to
+   build), such as revenue less cost of revenue or assets less equity, uses the
+   same period end and the same length of period for both, or is blank. It is
+   dated by the later of the two.
 
 **One helper** in `research.lab.features` reads them for a feature: the newest
 figure of an item for every name on the view's day, and the one a year before.
@@ -161,9 +166,9 @@ repairs that flaw. **Every findings report on such an entry says so beside its
 incremental row.** The flaw in the site's score is item 2 of the Phase 4 list
 (`registry/ws-00.yaml`, `trailing_twelve_months`).
 
-**For the build to settle: two items in one figure.** Where revenue is a full
-year that stands in, a cost of revenue taken from it (rule 6 with choice 3) has to
-be of the same year. No rule above says so yet.
+**Two items in one figure**: left open when the design was approved, settled by
+rule 9. Where revenue is a full year that stands in, a cost of revenue taken from
+it (rule 6 with choice 3) is of the same year.
 
 **Its size**, from a rough count on 60 of the 1,326 sets of filings: about 1.4
 million rows, and 0.16 seconds to cut at a month.
