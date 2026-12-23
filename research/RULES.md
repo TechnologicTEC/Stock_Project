@@ -453,3 +453,16 @@ Zimmermann's Open Source Asset Pricing: `SignalDoc.csv` in their repository.
   line before the first run; after it, none is taken out for any reason.
 - **The average is rounded to 12 decimals before it is ranked**, so that equal
   totals reached by different members share a rank.
+
+## Added on 24 Dec 2026: the hook's two new rules (project decision)
+
+- **"The short set runs a findings report's own tests when the report or its
+  words change."** They are `tests/research/ws_XX/test_findings.py`. They run on
+  a short commit of any of that workstream's files, since the report copies from
+  its notes, its results and its registry entries.
+- **"A closed workstream's tests run only when its own files, the lab, the
+  engine, the shared test files or the requirements change; GitHub still runs
+  everything."** The list of closed workstreams is `CLOSED` in
+  `research/lab/hook_set.py`: the lead adds one there when its findings report is
+  on `main`. A commit that holds a hand-over leaves them out in the same way.
+  `RESEARCH_HOOK=all` and a merge being finished run them too.

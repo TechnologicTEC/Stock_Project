@@ -140,8 +140,9 @@ disagree, stop and ask the owner.
    commit, compute.
    A commit of nothing but run files, recorded results or notes runs a short
    set of the tests, in about half a minute. Any other runs them all, and so
-   does the one that holds your HANDOFF.md, a session's last. The hook says
-   which it ran, and why.
+   does the one that holds your HANDOFF.md, a session's last. "All" leaves
+   out a closed workstream's tests where nothing they read has changed. The
+   hook says which it ran, and why.
 2. A variant is a new entry. Another window, transform or lag is a variant,
    and so is another universe than the two indexes. One entry covers both
    indexes: the S&P 400 is its second run, not a second entry. Every
@@ -701,4 +702,5 @@ to strike.
 | Step | Changed | Comes from |
 |---|---|---|
 | 1, 3, and "The combination entry, WSXX-ALL" | One more entry for each new workstream, its template, its module, its order of work | `combination-entry-design.md`, approved 23 Dec 2026, with the two rules added on the go to build; `registry.combination_problems`, `features/combination.py`, `enough_values.py`. Tests hold the template to the check |
+| 1 | What "all" the tests leaves out | The same go, point 4; `hook_set.py` |
 | 7 | A run also writes its noise features' t values | The same go, point 3, on issue 12 of the review of WS-06; `noise_file.py` |

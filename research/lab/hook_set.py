@@ -18,12 +18,35 @@ Everything else is "any code change": the lab, the features, the tests, every
 script and table, the lead's registry files, and the documents a session works
 by (RULES.md, PROGRAM.md, the skill).
 
-THE LAST COMMIT OF A SESSION is the one that holds a hand-over (any
-HANDOFF.md): a session writes it once, at its end. It runs everything. So does
-any commit made with RESEARCH_HOOK=all.
+A FINDINGS REPORT'S OWN TESTS, tests/research/ws_XX/test_findings.py, run with
+the short set where the commit touches a file of that workstream (the owner, 24
+Dec 2026: "The short set runs a findings report's own tests when the report or
+its words change"). Any file of it, and not the report and findings_words.md
+alone: the report copies its words from the workstream's notes on papers and its
+figures from its results and its registry entries, so any of them can break it.
 
-IN ANY DOUBT, EVERYTHING: nothing staged, a first commit, a merge being
-finished, a file git cannot show, an error of any kind.
+THE LAST COMMIT OF A SESSION is the one that holds a hand-over (any
+HANDOFF.md): a session writes it once, at its end. It runs everything.
+
+A CLOSED WORKSTREAM'S TESTS (`CLOSED`: its tests/research/ws_XX/) are left out of
+"everything" unless the commit touches what they can read (the owner, 24 Dec 2026:
+they "run only when its own files, the lab, the engine, the shared test files or
+the requirements change"):
+  its own files    any path that names the workstream (`workstream_of`)
+  the lab          research/lab/ and research/lab0/, less another workstream's
+                   features
+  the engine       engine/, and db/, which the engine stands on
+  shared tests     tests/conftest.py and tests/research/, less another
+                   workstream's folder; pytest.ini
+  requirements     the three files
+  the protocol     research/PROGRAM.md, which a findings report quotes
+GitHub runs them all on every pull request. A workstream joins CLOSED when its
+findings report is on `main` and every entry has its result; a test holds it to
+that.
+
+IN ANY DOUBT, EVERYTHING, a closed workstream's tests too: RESEARCH_HOOK=all,
+nothing staged, a first commit, a merge being finished, a file git cannot show,
+an error of any kind.
 
 The hook runs this file by its path, before it clears git's own variables
 (with `git commit -a` or a path, the files of the commit are in the index
@@ -46,6 +69,40 @@ REGISTRY_FILE = re.compile(r"research/registry/ws_\d{2}\.yaml")
 NOTE = re.compile(r"research/(workstreams/ws_\d{2}/(?!results/).+|literature/.+|requests/.+|findings/.+|LOG|CHANGELOG)\.md")
 HAND_OVER = "HANDOFF.md"
 RESULT_FIELDS = ("status", "result", "report_path")
+# The workstreams that are closed: their tests are left out where a commit touches nothing they can read.
+CLOSED = ("ws_06",)
+# A path of one workstream's own, wherever PROGRAM.md Section 9 lets it, its red team or the lead write for it.
+OF_A_WORKSTREAM = re.compile(r"(?:research/(?:lab/features|workstreams|registry|findings|reviews|requests|literature)|tests/research)/ws[_-](\d{2})(?!\d)")
+READ_BY_ALL = ("research/lab/", "research/lab0/", "engine/", "db/", "tests/research/", "research/__init__.py", "tests/__init__.py", "tests/conftest.py",
+               "pytest.ini", "requirements.txt", "requirements-dev.txt", "research/requirements.txt", "research/PROGRAM.md")
+
+
+def workstream_of(path: str) -> str | None:
+    """The workstream whose own file this is ("ws_06"); None for any other file."""
+    found = OF_A_WORKSTREAM.match(path)
+    return f"ws_{found.group(1)}" if found else None
+
+
+def can_be_read_by(folder: str, path: str) -> bool:
+    """Whether a workstream's tests can read this file: its own, or one that every workstream's tests stand on."""
+    whose = workstream_of(path)
+    return whose == folder if whose else path.startswith(READ_BY_ALL)
+
+
+def findings_tests(changes: list, there) -> list[str]:
+    """The findings report's own tests of every workstream a commit touches a file of, where it has them."""
+    touched = sorted({whose for _, path in changes if (whose := workstream_of(path))})
+    return [path for path in (f"{ALL}/{whose}/test_findings.py" for whose in touched) if there(path)]
+
+
+def picked(changes: list, before, after, there) -> tuple[str | None, list[str]]:
+    """(why every research test is run, or None for the short set; what pytest is handed). `changes`, `before` and `after` are
+    `why_all`'s; there: path -> whether the working copy has the file."""
+    why = why_all(changes, before, after)
+    if why is None:
+        return None, [*SHORT, *findings_tests(changes, there)]
+    left_out = [folder for folder in CLOSED if changes and not any(can_be_read_by(folder, path) for _, path in changes)]
+    return why, [ALL, *(f"--ignore={ALL}/{folder}" for folder in left_out)]
 
 
 def _without_results(text: str):
@@ -103,26 +160,32 @@ def _shown(where: str):
     return text
 
 
-def _asked_of_git() -> str | None:
-    """`why_all` for the commit being made in the current folder's repository."""
+def _asked_of_git() -> tuple[str | None, list[str]]:
+    """`picked` for the commit being made in the current folder's repository."""
     if os.environ.get("RESEARCH_HOOK", "").strip().lower() == "all":
-        return "RESEARCH_HOOK=all"
+        return "RESEARCH_HOOK=all", [ALL]
     if subprocess.run(["git", "rev-parse", "-q", "--verify", "HEAD"], capture_output=True).returncode != 0:
-        return "no commit yet to compare with"
+        return "no commit yet to compare with", [ALL]
     if subprocess.run(["git", "rev-parse", "-q", "--verify", "MERGE_HEAD"], capture_output=True).returncode == 0:
-        return "a merge is being finished"
+        return "a merge is being finished", [ALL]
     parts = _git("diff", "--cached", "--name-status", "--no-renames", "-z", "HEAD").split("\0")[:-1]
-    return why_all(list(zip(parts[::2], parts[1::2])), _shown("HEAD"), _shown(""))
+    top = _git("rev-parse", "--show-toplevel").strip()
+    return picked(list(zip(parts[::2], parts[1::2])), _shown("HEAD"), _shown(""), lambda path: os.path.isfile(os.path.join(top, path)))
 
 
 def main() -> int:
-    """Prints the paths for pytest, and on the error stream why."""
+    """Prints what pytest is handed, and on the error stream why."""
     try:
-        why = _asked_of_git()
+        why, handed = _asked_of_git()
     except Exception as exc:  # noqa: BLE001 - in any doubt, everything is run
-        why = f"the commit could not be judged ({type(exc).__name__})"
-    print("the short set: only run files, registry results or notes" if why is None else f"every research test: {why}", file=sys.stderr)
-    print(" ".join(SHORT) if why is None else ALL)
+        why, handed = f"the commit could not be judged ({type(exc).__name__})", [ALL]
+    if why is None:
+        said = "the short set: only run files, registry results or notes" + "".join(f"; with {one}" for one in handed if one not in SHORT)
+    else:
+        left_out = [one.rsplit("/", 1)[-1] for one in handed if one != ALL]
+        said = f"every research test{', less the closed ' + ' and '.join(left_out) if left_out else ''}: {why}"
+    print(said, file=sys.stderr)
+    print(" ".join(handed))
     return 0
 
 

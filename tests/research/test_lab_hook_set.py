@@ -132,3 +132,139 @@ def test_run_by_the_hook_it_prints_the_tests_for_what_is_staged(tmp_path):
 
 def test_outside_a_repository_it_says_all_of_it(tmp_path):
     assert _says(tmp_path, GIT_CEILING_DIRECTORIES=str(tmp_path.parent)) == "tests/research"
+
+
+# --- a findings report's own tests, and a closed workstream's (the owner, 24 Dec 2026) ----------------------------------------
+
+FINDINGS = "tests/research/ws_06/test_findings.py"
+
+
+def _picked(changes, before=None, after=None, there=lambda path: True) -> str:
+    return " ".join(hook_set.picked(changes, lambda path: before, lambda path: after, there)[1])
+
+
+@pytest.mark.parametrize("path", ["research/findings/ws_06.md", "research/workstreams/ws_06/findings_words.md",
+                                  "research/literature/ws-06-additions.md", "research/workstreams/ws_06/CANDIDATES.md"])
+def test_a_findings_report_its_words_and_the_notes_it_copies_from_run_its_own_tests_with_the_short_set(path):
+    assert _picked([("M", path)]) == " ".join((*hook_set.SHORT, FINDINGS))
+
+
+def test_a_result_recorded_and_a_run_files_commit_run_them_too():
+    assert _picked([("M", "research/registry/ws_06.yaml")], ENTRY, RECORDED).endswith(FINDINGS)
+    assert _picked([("A", f"{RESULTS}.json")]).endswith(FINDINGS)
+
+
+def test_the_short_set_alone_where_no_workstream_with_a_findings_test_is_touched():
+    assert _picked([("M", "research/LOG.md"), ("M", "research/CHANGELOG.md")]) == " ".join(hook_set.SHORT)
+    assert _picked([("M", "research/findings/ws_02.md")], there=lambda path: path == FINDINGS) == " ".join(hook_set.SHORT)
+    assert _picked([("M", "research/literature/methods.md")]) == " ".join(hook_set.SHORT)
+
+
+def test_the_findings_tests_of_two_workstreams_are_each_named_once():
+    got = _picked([("M", "research/findings/ws_06.md"), ("M", "research/workstreams/ws_06/LOG.md"), ("M", "research/findings/ws_02.md")])
+    assert got == " ".join((*hook_set.SHORT, "tests/research/ws_02/test_findings.py", FINDINGS))
+
+
+WITHOUT_06 = "tests/research --ignore=tests/research/ws_06"
+
+
+@pytest.mark.parametrize("path", [
+    "research/lab/features/ws_02/accruals.py", "research/workstreams/ws_02/run_entry.py", "tests/research/ws_02/test_accruals.py",
+    "research/registry/ws_02.yaml", "research/workstreams/ws_02/HANDOFF.md",
+    "research/RULES.md", "research/HANDOFF.md", ".claude/skills/evaluate-factor/SKILL.md", "research/workstreams/phase_2/a_script.py",
+    "app/main.py", "tests/test_screener.py", "README.md", "research/registry/phase-1.yaml"])
+def test_a_closed_workstreams_tests_are_left_out_where_the_commit_touches_nothing_they_read(path):
+    assert _picked([("M", path)]) == WITHOUT_06
+
+
+@pytest.mark.parametrize("path", [
+    # its own files
+    "research/lab/features/ws_06/parts.py", "research/workstreams/ws_06/findings.py", "tests/research/ws_06/made_up.py",
+    "research/registry/ws_06.yaml", "research/reviews/ws_06/power_check.py", "research/workstreams/ws_06/HANDOFF.md",
+    # the lab
+    "research/lab/stats.py", "research/lab/features/interface.py", "research/lab/features/phase_1/known_null_4.py", "research/lab0/splits.py",
+    "research/lab/engine_sector_snapshot.json", "research/__init__.py",
+    # the engine, and what it stands on
+    "engine/screener.py", "engine/data/sp500.txt", "db/models.py",
+    # the shared test files
+    "tests/conftest.py", "tests/__init__.py", "tests/research/test_lab_prices.py", "pytest.ini",
+    # the requirements
+    "requirements.txt", "requirements-dev.txt", "research/requirements.txt",
+    # what its findings report quotes
+    "research/PROGRAM.md"])
+def test_a_closed_workstreams_tests_run_where_the_commit_touches_what_they_read(path):
+    assert _picked([("M", path)]) == "tests/research"
+    assert _picked([("D", path), ("M", "README.md")]) == "tests/research"                 # deleted, and beside another file
+
+
+def test_no_import_of_a_closed_workstreams_tests_reaches_a_file_the_hook_would_not_see():
+    """The list above held to the code: every module of the project that WS-06's tests, scripts and features import, as deep as it
+    goes, is a file whose change runs those tests."""
+    import ast
+
+    def imported(path: Path) -> set[Path]:
+        names = set()
+        for node in ast.walk(ast.parse(path.read_text(encoding="utf-8"))):
+            if isinstance(node, ast.Import):
+                names |= {alias.name for alias in node.names}
+            elif isinstance(node, ast.ImportFrom) and node.module and not node.level:
+                names |= {node.module} | {f"{node.module}.{alias.name}" for alias in node.names}
+        out = set()
+        for name in names:
+            parts = name.split(".")
+            for n in range(1, len(parts) + 1):                                         # a package's own __init__ is run too
+                at = REPO.joinpath(*parts[:n])
+                out |= {one for one in (at.with_suffix(".py"), at / "__init__.py") if one.is_file()}
+        return out
+
+    for folder in hook_set.CLOSED:
+        left, seen = list((REPO / "tests" / "research" / folder).glob("*.py")), set()
+        while left:
+            path = left.pop()
+            if path not in seen:
+                seen.add(path)
+                left += imported(path)
+        reached = sorted(path.relative_to(REPO).as_posix() for path in seen)
+        assert len(reached) > 40 and any(one.startswith("engine/") for one in reached)
+        assert [one for one in reached if not hook_set.can_be_read_by(folder, one)] == []
+
+
+def test_a_closed_workstream_has_its_findings_report_and_no_entry_left_to_run():
+    from research.lab import registry
+
+    assert hook_set.CLOSED == ("ws_06",)
+    for folder in hook_set.CLOSED:
+        assert (REPO / "research" / "findings" / f"{folder}.md").is_file() and (REPO / "tests" / "research" / folder).is_dir()
+        data, _ = registry._read(REPO / "research" / "registry" / f"{folder}.yaml")
+        assert all(registry._status(entry) not in ("pre-registered", "suspect") for _, _, entry in registry.entries(data))
+
+
+def test_in_any_doubt_a_closed_workstreams_tests_run_too():
+    assert _picked([]) == "tests/research"
+
+
+def test_asked_of_real_git_a_closed_workstreams_tests_are_left_out_unless_everything_is_asked_for(tmp_path):
+    _git(tmp_path, "init", "-q")
+    _write(tmp_path, "README.md", "one\n")
+    _git(tmp_path, "commit", "-q", "-m", "a commit")
+    _write(tmp_path, "research/lab/features/ws_02/x.py", "x = 1\n")
+
+    assert _says(tmp_path) == WITHOUT_06
+    assert _says(tmp_path, RESEARCH_HOOK="all") == "tests/research"
+    _write(tmp_path, "engine/x.py", "x = 1\n")
+    assert _says(tmp_path) == "tests/research"
+
+
+def test_a_merge_being_finished_runs_everything(tmp_path):
+    _git(tmp_path, "init", "-q")
+    _write(tmp_path, "README.md", "one\n")
+    _git(tmp_path, "commit", "-q", "-m", "a commit")
+    _git(tmp_path, "checkout", "-q", "-b", "other")
+    _write(tmp_path, "research/LOG.md", "theirs\n")
+    _git(tmp_path, "commit", "-q", "-m", "theirs")
+    _git(tmp_path, "checkout", "-q", "-")
+    _write(tmp_path, "research/CHANGELOG.md", "ours\n")
+    _git(tmp_path, "commit", "-q", "-m", "ours")
+    _git(tmp_path, "merge", "-q", "--no-commit", "--no-ff", "other")
+
+    assert _says(tmp_path) == "tests/research"

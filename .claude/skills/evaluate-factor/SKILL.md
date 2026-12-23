@@ -78,8 +78,9 @@ disagree, stop and ask the owner.
    commit, compute.
    A commit of nothing but run files, recorded results or notes runs a short
    set of the tests, in about half a minute. Any other runs them all, and so
-   does the one that holds your HANDOFF.md, a session's last. The hook says
-   which it ran, and why.
+   does the one that holds your HANDOFF.md, a session's last. "All" leaves
+   out a closed workstream's tests where nothing they read has changed. The
+   hook says which it ran, and why.
 2. A variant is a new entry. Another window, transform or lag is a variant,
    and so is another universe than the two indexes. One entry covers both
    indexes: the S&P 400 is its second run, not a second entry. Every
