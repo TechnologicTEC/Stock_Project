@@ -1,0 +1,106 @@
+{
+  "what": "whom the SIC codes leave out of WS06-REVIND and WS06-INDMOM; no price and no return read",
+  "no_return_read": true,
+  "sp500": {
+    "index": "sp500",
+    "months": [
+      "2016-01",
+      "2024-05",
+      101
+    ],
+    "table": {
+      "name": "sic_codes",
+      "file": "universe_sp500.parquet",
+      "sha256": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb",
+      "rows": 66400,
+      "member_months_with_no_code": 147
+    },
+    "all": {
+      "member months": 50953,
+      "with a code": 50806,
+      "in a group of 5 or more": 44581,
+      "pct_with_a_code": 99.7,
+      "pct_in_a_group_of_5_or_more": 87.5
+    },
+    "names_of_todays_index": {
+      "member months": 50953,
+      "with a code": 50806,
+      "in a group of 5 or more": 44581,
+      "pct_with_a_code": 99.7,
+      "pct_in_a_group_of_5_or_more": 87.5
+    },
+    "past_names": {
+      "member months": 0,
+      "with a code": 0,
+      "in a group of 5 or more": 0,
+      "pct_with_a_code": null,
+      "pct_in_a_group_of_5_or_more": null
+    },
+    "two_digit_groups_of_5_or_more_a_month": {
+      "middle": 28.0,
+      "fewest": 26,
+      "most": 30
+    },
+    "share_of_members_covered_a_month": {
+      "middle": 0.8732673267326733,
+      "lowest": 0.8551587301587301,
+      "highest": 0.9007936507936508
+    },
+    "share_of_the_covered_in_the_three_largest_groups": {
+      "middle": 0.29398663697104677,
+      "lowest": 0.2708803611738149,
+      "highest": 0.30648769574944074
+    }
+  },
+  "sp400": {
+    "index": "sp400",
+    "months": [
+      "2016-01",
+      "2024-05",
+      101
+    ],
+    "table": {
+      "name": "sic_codes",
+      "file": "universe_sp400.parquet",
+      "sha256": "7b325239236baf2b846866965ba8a4c188e8641016ac762832440342f0853b34",
+      "rows": 52546,
+      "member_months_with_no_code": 254
+    },
+    "all": {
+      "member months": 40400,
+      "with a code": 40198,
+      "in a group of 5 or more": 32954,
+      "pct_with_a_code": 99.5,
+      "pct_in_a_group_of_5_or_more": 81.6
+    },
+    "names_of_todays_index": {
+      "member months": 40127,
+      "with a code": 39925,
+      "in a group of 5 or more": 32681,
+      "pct_with_a_code": 99.5,
+      "pct_in_a_group_of_5_or_more": 81.4
+    },
+    "past_names": {
+      "member months": 273,
+      "with a code": 273,
+      "in a group of 5 or more": 273,
+      "pct_with_a_code": 100.0,
+      "pct_in_a_group_of_5_or_more": 100.0
+    },
+    "two_digit_groups_of_5_or_more_a_month": {
+      "middle": 23.0,
+      "fewest": 21,
+      "most": 26
+    },
+    "share_of_members_covered_a_month": {
+      "middle": 0.8125,
+      "lowest": 0.785,
+      "highest": 0.85
+    },
+    "share_of_the_covered_in_the_three_largest_groups": {
+      "middle": 0.3008849557522124,
+      "lowest": 0.2618296529968454,
+      "highest": 0.327217125382263
+    }
+  }
+}

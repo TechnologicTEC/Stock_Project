@@ -1,0 +1,20 @@
+{
+  "what_it_is": "the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it (the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")",
+  "entry": "WS06-SEASON",
+  "index": "sp400",
+  "run": 1,
+  "commit": "d23b6f6dcebe28839342428cbda5cdf784c6617d",
+  "registered": {
+    "id": "WS06-SEASON",
+    "file": "ws_06.yaml",
+    "block": "questions",
+    "status": "pre-registered",
+    "tier": "A",
+    "predicted_sign": 1,
+    "noise_seed": 6000103,
+    "harness_check": false,
+    "commit": "d23b6f6dcebe28839342428cbda5cdf784c6617d"
+  },
+  "report": "research/workstreams/ws_06/results/WS06-SEASON_sp400.json",
+  "started_utc": "2026-12-23T05:41:29+00:00"
+}

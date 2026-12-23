@@ -8,7 +8,8 @@ is said to be one.
 Figures of history, overlap and turnover are from
 `results/candidate_shapes_sp500.json` and `candidate_shapes_sp400.json`
 (`candidate_shapes.py`; it reads prices and no return). Figures of papers are
-from `literature/ws-06-additions.md` and `research/literature/ws-06-price.md`.
+from `research/literature/ws-06-additions.md` and
+`research/literature/ws-06-price.md`.
 
 ## The owner's rulings on this list (23 Dec 2026)
 
@@ -67,6 +68,44 @@ indexes. "New" is the share of the top fifth replaced each month in the S&P 500.
 SIC codes are the ones in the lab's universe table: today's code applied to the
 past (known limit WS00-L1). The groups of 5 or more cover 87% of the S&P 500's
 name-months and 81 to 82% of the S&P 400's.
+
+## The tier check (23 Dec 2026)
+
+Added after the list was committed, before any of these entries was registered.
+No definition is changed, and the tier column above is as first written.
+
+**Settled that day, a project decision:** tier A is LOWVOL, SEASON, HIGH52 and
+INDMOM. Tier B is REVIND, LOWIVOL, GOLDEN, RSI, MACD, BOLL, STEADY and RESMOM.
+All 12 are registered together. No paper read gives a reason why a tier B entry
+would work in one index only, so each says "none".
+
+Checked against `SignalDoc.csv` of Chen and Zimmermann's own repository
+(github.com/OpenSourceAP/CrossSection), release v2.1.0, 331 signals; SHA-256
+begins `0ceb11020c2138c2`. Its column "Predictability in OP" holds the rating:
+`1_clear`, `2_likely`, `4_not` or `indirect`. The ratings below are the same in
+every release that has the signal, from v1.2.0 (March 2022) on.
+
+| # | Entry | Its name there | Rating | How ours differs | Tier proposed |
+|---|---|---|---|---|---|
+| 2 | LOWVOL | RealizedVol, "Realized (Total) Volatility" | clear | one year of days, theirs one month | A |
+| 3 | SEASON | MomSeasonShort, "Return seasonality last year" | clear | none but dividends | A |
+| 4 | HIGH52 | High52, "52 week high" | likely | none that matters | A |
+| 5 | REVIND | not there | none | STreversal is the plain kind; no signal is a reversal against the industry | **B** |
+| 6 | INDMOM | IndMom, "Industry Momentum" | clear | equal weights inside the index, theirs by size | A |
+| 11 | LOWIVOL | IdioVolCAPM, "Idiosyncratic risk (CAPM)" | **indirect** | none that matters: it is our definition | **B** |
+
+- **LOWVOL.** The first look at the 2021 paper did not see it. The name entered
+  the list later, by v1.3.0 (August 2023), in place of IdioRisk. Its written
+  definition there still speaks of CAPM residuals; the code
+  (`ZZ0_RealizedVol_IdioVol3F_ReturnSkew3F.py`) takes the plain standard
+  deviation of the daily returns.
+- **LOWIVOL.** The clear ones are IdioVol3F (three factors, one month) and
+  IdioVolAHT (the market alone, one year). Ours is the market alone over one
+  month, which the list has under its own name and does not call a predictor.
+  RESMOM is tier B for the same change, SPY in place of three factors.
+- **Hou, Xue and Zhang disagree** on LOWVOL (Tv, one month: t 1.18), HIGH52 (t
+  0.38) and LOWIVOL (Ivc, t 1.52). They agree on SEASON (t 3.43) and INDMOM (t
+  2.86). REVIND is not among the rows read.
 
 ## References, prior evidence and why each might add something
 
@@ -146,6 +185,22 @@ On 99 months a t of 2 then needs a mean IC of about 0.024 for a signal as calm
 as the score, and 0.043 for one as jumpy as momentum. The papers' effects in
 large stocks are mostly smaller. **"Not shown" is the likeliest result for most
 of this list.**
+
+## Corrections (23 Dec 2026, after the red team's review)
+
+Added after the 13 were run. Nothing above is changed. The papers' own words are
+in `research/literature/ws-06-papers-reopened.md`.
+
+- **MACD (9).** The draft's MACD is the signal line, not divided by price: another
+  quantity than ours. Its t of 1.63 is not about this rule. No paper read tests it.
+- **LOWVOL (2).** Novy-Marx needs size as well as profitability and value to
+  explain the effect, and size is not a control here.
+- **How big an effect could be seen.** The entries' own months give higher figures
+  than the estimate above: `research/findings/ws_06.md`, "Risks to these
+  conclusions".
+- **The details of the definitions** (n - 1 or n, 253 closes, how the RSI and the
+  MACD are started, 231 steps) were fixed by the code of `candidate_shapes.py`, not
+  by the table's one line each.
 
 ## Left off, and why
 

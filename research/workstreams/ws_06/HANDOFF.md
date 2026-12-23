@@ -1,165 +1,110 @@
 # WS-06 hand-over: price-based signals
 
-Written 23 Dec 2026, from 11:52am NZ (from the clock), at the end of the first
-session. It replaces the one written at the end of Part 1.
+Written 23 Dec 2026, from 11:37pm NZ (from the clock), after the red team's
+issues were put right (`6f596ec`). It replaces the one before it.
 
 ## Where it stands
 
-- **The list is approved**: 13 tests, defined in `CANDIDATES.md`, all to be run
-  whatever the first ones show. The owner's rulings are at its top.
-- **WS06-REV1M, one-month reversal, is done: not shown.** One run in each index,
-  neither stamped. It is not run again.
-- **Nothing else is registered, and nothing is pushed.** The next entry waits
-  for the owner to see this one, and for the lead's rulings below.
-- The program's count of tests goes from 41 to 42 with it.
+- **All 13 entries are done, each once in both indexes, and every one is "not
+  shown".** None of the 26 reports is stamped. None is run again.
+- **The red team's review found nothing that changes a verdict**
+  (`research/reviews/ws_06_review.md`; 0 high, 4 medium, 8 low). Its issues 1 to
+  10 are put right, or stated, in this workstream's own files. Issues 11 and 12
+  ask nothing of this workstream.
+- **The findings report, `research/findings/ws_06.md`, now says how little these
+  tests could see**: at a true rank IC of 0.03 an entry clears its own bars 4% to
+  36% of the time. So "not shown" is weak evidence against an idea.
+- None is put forward for promotion or for the watchlist, and the report supports
+  no change to the screener or the bots.
+- GitHub's `main` was merged into the branch (`9e130bf`), with no conflict.
+- No entry was run, no return was read, and no feature, result file or part of the
+  review was changed. Nothing is pushed.
 
-## WS06-REV1M's result
+## What was put right, issue by issue
 
-From `results/WS06-REV1M_sp500.md` and `WS06-REV1M_sp400.md` (and the `.json`
-beside each). 99 months in each index: January and February 2016 have no month
-to look back on.
-
-| What Section 6.4 asks | It reads |
+| Issue | Where |
 |---|---|
-| The S&P 500's headline clears both bars at 5% | **Not shown**: mean rank IC +0.0152, t 0.85; Student's bar 1.98, noise bar 2.26 |
-| The predicted sign in discovery | yes (+0.0222) |
-| The predicted sign in validation | **no** (-0.0001) |
-| The incremental IC in the predicted direction | yes (+0.0077) |
-| The S&P 400 does not reverse | on the predicted side: yes (+0.0052) |
-| The FDR step's input | p 0.4652; the step is the lead's |
+| 1, power | "Risks" has the entries' own figures from the review's `power_check.json`; the bottom line and the production table say it too |
+| 2, WS06-STEADY's rounding | A known limit, with its ceiling and what it touches; the alphabet is said of WS06-INDMOM alone; the counts of months with ties are given by the definition and as run |
+| 3, WS06-MACD | The reason is gone: no paper read tests this rule |
+| 4, four sentences | The papers opened, then each sentence reworded. No claim had to be taken out for want of a paper |
+| 5, 8 and 9 | Dated comments in the registry, beside the entries. The file reads the same as before to the program |
+| 6 | The missing differences from the papers, and the day between the signal and the hold, in "Risks" |
+| 7 | WS06-REV1M's 0 of 99 months with ties, named as the review's count |
+| 10 | One line under WS06-SEASON, marked as having no verdict |
 
-So it does not meet the rules for promotion: the headline and the validation
-sign both fail. Its top fifth is 79% new each month; the harness puts the cost
-at 1.90% a year in the S&P 500 and 3.77% in the S&P 400.
+`CANDIDATES.md` has a dated section of corrections too. No definition changed.
 
-**REVIND's definition was committed before this was run** (`ff94a20`), so the
-sector-neutral row in these reports changes nothing about it (the owner, 23 Dec).
+**One row of the review does not match its paper.** Issue 4 says that Da, Liu and
+Schaumburg show, among the largest and most liquid stocks, only what is left after
+news about cash flows. Table 3 of the 2011 staff report has the reversal inside
+an industry there as well: 0.46% a month (t 3.40) among the largest 30%. The
+findings report gives both figures. The review is not edited.
+
+## How the report is made
+
+- `python -m research.workstreams.ws_06.findings` writes it. It reads committed
+  files only and runs nothing again.
+- **To change a word, change `findings_words.md` and run the script.** The report
+  itself is not edited by hand: a test compares the two to the letter.
+- The words hold no figure. Each place names the exact path of its figure in its
+  file. The script writes nothing if a figure is typed by hand, or if a sentence
+  points to a row that has no verdict. A row with no verdict may stand in a line
+  that says so ("unjudged" places; WS06-SEASON has the one).
+- It reads the review's result files too, and
+  `literature/ws-06-papers-reopened.md` for the papers opened after the review.
+- `tests/research/ws_06/test_findings.py`, 126 tests, reads the report's tables
+  back and holds each cell to its result file by paths of its own.
+- **A commit of the words and the report alone gets the hook's short set, which
+  does not hold these tests.** After such an edit they are run by hand.
+
+## For the lead: things outside this workstream's paths
+
+1. `research/literature/ws-06-additions.md`, line 48: the draft's MACD is the
+   signal line, not divided by price (its Appendix A). The note reads as if it
+   were the rule tested here.
+2. `research/literature/ws-06-price.md`, line 189: -1.99% (t -12.55) is
+   Jegadeesh's (1990) own figure as Hou, Xue and Zhang quote it. Their own run of
+   that design gives -2.57% (t -9.22). Line 163: Novy-Marx and Velikov's industry
+   momentum ranks on one month. Section 4 lacks Hou, Xue and Zhang's six-month
+   hold of the 52-week high, 0.56% a month (t 2.01).
+3. **The new note, `literature/ws-06-papers-reopened.md`, is the lead's to move to
+   `research/literature/`.** Its path is in `findings.py` (`TEXTS`), once in
+   `findings_words.md` and once in `CANDIDATES.md`. Change those, then run the
+   script and its tests: until then the tests fail.
+4. The review's issue 11: three cells of report 02a are one off in the last digit
+   (valuation 16% and 34%, growth 0.143), and "23%" is safer as "23% to 26%".
+5. The `evaluate-factor` skill could say that a feature built from counts takes
+   the difference of the counts first, and divides after (issue 2).
+6. The review's files are in `research/reviews/`, which is on no workstream's list
+   of paths. The branch holds them.
+7. The review left one check undone, a sample of the data against a second source:
+   ten industry codes against EDGAR is ten calls, and needs the owner's go.
+
+The ten unclear places of the last hand-over are settled on `main`.
 
 ## What is in the folders
 
 | File | What |
 |---|---|
-| `CANDIDATES.md` | The list, its definitions and the owner's rulings |
+| `research/findings/ws_06.md` | The findings report |
+| `findings.py`, `findings_words.md` | What writes it, and its words |
+| `literature/ws-06-papers-reopened.md` | What the papers opened after the review say |
+| `CANDIDATES.md` | The list, its definitions, the decisions on it, the tier check and the corrections |
 | `candidate_shapes.py`, `results/candidate_shapes_*.json` | History, overlap and turnover of the ideas. No return |
-| `rev1m_run.py` | WS06-REV1M's run script. Not run again |
-| `results/WS06-REV1M_*` | Its six files |
-| `literature/ws-06-additions.md` | Papers beyond the literature report |
-| `research/lab/features/ws_06/rev1m.py` | The feature |
-| `tests/research/ws_06/` | 24 tests |
-| `research/registry/ws_06.yaml` | The entry, with its result |
+| `features_match.py`, `results/features_match_*.json` | The 12 features beside the list's own script. No return |
+| `rev1m_run.py`, `run_entry.py` | The run scripts. Not run again |
+| `results/WS06-*` | Six files an entry |
+| `research/lab/features/ws_06/` | One file a feature; `parts.py` is what several share |
+| `tests/research/ws_06/` | The tests; `made_up.py` makes their closes |
+| `research/registry/ws_06.yaml` | The 13 entries, with their results and the dated corrections |
+| `research/reviews/ws_06_review.md`, `research/reviews/ws_06/` | The red team's, not this workstream's |
 
-## What the next session needs first
+## What comes next
 
-1. **The owner's word that the next entry may start.**
-2. **The lead's rulings on the places below.** Entries 5, 6, 11 and 13 (REVIND,
-   INDMOM, LOWIVOL, RESMOM) are not built before it is ruled how a feature gets
-   SIC codes and SPY's closes.
-3. **The tier of every other entry called A**, checked against Chen and
-   Zimmermann's list, with its name there quoted. One that is not on it is tier
-   B. A first look at the 2021 paper, not a finished check: the 52-week high
-   (High52, likely), return seasonality last year (MomSeasonShort, clear),
-   idiosyncratic risk (IdioVol3F, clear), industry momentum (IndMom, clear).
-   **Not seen there: total volatility (LOWVOL) and reversal inside an industry
-   (REVIND).** Those two may become tier B. Its table comes out of the PDF with
-   rows out of line, so read the page itself.
-
-## Where the prompt, the rules, the skill and the code disagree, are unclear or slow a session down
-
-Fixed nowhere. For the lead, with the eight places already waiting (the owner, 23
-Dec 2026).
-
-**Would change how a result reads**
-
-1. **A feature with a minus sign is judged on its wrong end.** The skill and
-   the registry allow a predicted sign of -1. The harness does not turn a
-   feature round, so its top fifth, the figure over SPY and the turnover would
-   be about the stocks predicted to do worst. The skill does not say to write
-   a feature so that higher is better. This workstream does.
-2. **Ties are broken by ticker.** The quintiles order equal values by name
-   (`research/lab/stats.py`, `_groups_on`). For a yes-or-no feature, such as a
-   golden cross, the top fifth is then the end of the alphabet. The skill does
-   not warn of it. GOLDEN is a distance for this reason. INDMOM has it too: a
-   whole industry has one value, so an industry at the edge of the top fifth is
-   cut by ticker, and its quintile, top fifth and turnover rows are read with
-   that in mind (the owner, 23 Dec 2026).
-3. **The sector-neutral row can show a later entry's answer.** WS06-REV1M's is
-   close to what WS06-REVIND asks. Nothing says how an entry close to a row
-   already seen is to be registered. Ruled for REVIND; not in general.
-4. **Tier A is "published and replicated", and the replications disagree.**
-   Ruled by the owner on 23 Dec (Chen and Zimmermann's list decides). It is not yet
-   in `PROGRAM.md` or the skill.
-5. **Low-risk papers are about return for the risk taken; the harness ranks
-   plain returns.** Low volatility could do what its papers say and read "not
-   shown".
-
-**What a feature may read is not written down in one place**
-
-6. A feature is handed split-adjusted closes only: no dividends, volume, or
-   opening, high and low prices. The skill and the prompt do not say so. Volume
-   is in the raw files and does not reach a feature.
-7. The lab's source hands a feature no sector and no SIC code (the profile is
-   blank). A feature that needs one has to be passed the lab's own universe
-   table as a panel table. The rules speak of tables as "new data", so whether
-   this needs a request is unclear. The same for SPY's closes.
-8. The French factors have no "day it became public", which every table's date
-   must be. A feature cannot use them honestly until that is ruled.
-
-**Small things**
-
-9. The research tests run by hand took 5 minutes 56 seconds with files being
-   read beside them. The commit hook's runs of the same tests took 3 minutes 5
-   seconds to 4 minutes 4 seconds, all under the five-minute line.
-10. `CLAUDE.md` says commit only when the owner asks; `RULES.md` says commit after
-    each step. `RULES.md` was followed, on this branch only.
-11. The Claude app asks for a Claude line at the end of each commit. The
-    project forbids it. The project was followed.
-12. `research/requests/` does not exist yet. The first request makes it.
-13. One link in the literature report is dead (Moskowitz and Grinblatt, the
-    Wharton copy), and it says no paper bears on moving averages for ranking
-    stocks. One does (`literature/ws-06-additions.md`).
-14. The page reader cannot read a PDF. It saves the file, and the text has to
-    be taken out with `pdftotext`. That cost one round of five subagents.
-
-**Seen while the first entry was run**
-
-15. The lead's hand-over says a run takes under five minutes in each index.
-    These took about 6 and a half (S&P 500) and 5 and a half (S&P 400).
-16. One entry takes five commits by the skill (entry, feature, each index,
-    result), each with the hook's three to four minutes. With the runs that is
-    about half an hour an entry, so about six hours for the other 12.
-17. The skill's template has no field for the definition or the prior evidence.
-    `PROGRAM.md` Section 5 asks for the second. Both were added to the entry,
-    and the check accepts them.
-18. The table of dates whose holds do not overlap names January 2016 as the
-    fixed offset's first month. This feature has no value there: its first such
-    date is April 2016 at 63 days and July 2016 at 126. The count of dates beside it is right.
-
-## A starter prompt for the next session
-
-```
-You are the session for WS-06: price-based signals. Follow research/RULES.md.
-Work only in the worktree .claude/worktrees/ws-06-price, on its branch, with
-RESEARCH_DATA_ROOT set to the main folder's research/data.
-
-Read research/RULES.md, research/HANDOFF.md, then
-research/workstreams/ws_06/HANDOFF.md, the last entry of its LOG.md and
-CANDIDATES.md. Read the parts of research/PROGRAM.md that prompt 11.2 lists.
-If main has moved, merge main into the branch first: the lead's rulings on the
-places in HANDOFF.md reach you that way.
-
-WS06-REV1M is done (not shown) and is never run again.
-
-FIRST, before any entry is registered: check the tier of every other entry that
-CANDIDATES.md calls A against Chen and Zimmermann's list, quoting its name
-there. One that is not on it is tier B. Where Hou, Xue and Zhang disagree, say
-so in the prior evidence. Bring me the table, and which entries the lead's
-rulings now allow. Then STOP and wait for my word.
-
-THEN, on my word, the next entry or entries I name, one at a time, each by the
-evaluate-factor skill to the letter: register and commit, feature and tests
-first, the S&P 500, commit, the S&P 400, commit, the result recorded. No
-definition changes. If a run stops, a report is stamped, or a rule can't be
-followed as written, stop and bring it to me.
-
-At the end bring HANDOFF.md and LOG.md up to date and stop. No push.
-```
+- The lead's check of the branch, its line in `research/LOG.md`, the note's move,
+  and the pull request.
+- The FDR step across the program. Each S&P 500 report holds its input,
+  `fdr_input/p`: the smallest of the 13 is 0.2807 (SEASON, on the wrong side).
+- No further WS-06 entry is registered or proposed. Any new one, or a changed
+  definition, is a new idea and a decision of its own.
