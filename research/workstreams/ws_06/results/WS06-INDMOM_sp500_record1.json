@@ -1,0 +1,20 @@
+{
+  "what_it_is": "the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it (the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")",
+  "entry": "WS06-INDMOM",
+  "index": "sp500",
+  "run": 1,
+  "commit": "c4993728fb777c690e36912f9d042bd4787bbcd9",
+  "registered": {
+    "id": "WS06-INDMOM",
+    "file": "ws_06.yaml",
+    "block": "questions",
+    "status": "pre-registered",
+    "tier": "A",
+    "predicted_sign": 1,
+    "noise_seed": 6000106,
+    "harness_check": false,
+    "commit": "c4993728fb777c690e36912f9d042bd4787bbcd9"
+  },
+  "report": "research/workstreams/ws_06/results/WS06-INDMOM_sp500.json",
+  "started_utc": "2026-12-23T06:11:58+00:00"
+}
