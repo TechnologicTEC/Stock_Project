@@ -88,7 +88,8 @@ from up to 60 months of returns, 24 or more.
 
 ## Avramov, Kaplanski and Subrahmanyam (2021)
 
-Read: the 2018 draft (UCLA's copy), Appendix A. It defines MACD as the nine-day
+Read: Appendix A of the 2018 draft (UCLA's copy), as a search service gives it.
+The review opened the draft itself and says the same. It defines MACD as the nine-day
 exponential average of the difference between the 26-day and the 12-day
 exponential averages of price. That is the signal line, not divided by price.
 WS06-MACD is the line less its signal line, over price. So the draft's t of 1.63

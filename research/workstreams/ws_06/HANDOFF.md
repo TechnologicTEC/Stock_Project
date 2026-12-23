@@ -1,29 +1,45 @@
 # WS-06 hand-over: price-based signals
 
-Written 23 Dec 2026, from 9:31pm NZ (from the clock), after the findings report
-was committed (`9c7581e`). It replaces the one before it.
+Written 23 Dec 2026, from 11:37pm NZ (from the clock), after the red team's
+issues were put right (`6f596ec`). It replaces the one before it.
 
 ## Where it stands
 
-- **The findings report is written: `research/findings/ws_06.md`**, in Section
-  8's template. It holds the table of all 13 entries, which is no longer repeated
-  here.
 - **All 13 entries are done, each once in both indexes, and every one is "not
   shown".** None of the 26 reports is stamped. None is run again.
-- **None is put forward for promotion or for the watchlist**, and the report
-  supports no change to the screener or the bots.
-- The program's count of tests goes from 42 to 54.
-- Nothing is pushed.
+- **The red team's review found nothing that changes a verdict**
+  (`research/reviews/ws_06_review.md`; 0 high, 4 medium, 8 low). Its issues 1 to
+  10 are put right, or stated, in this workstream's own files. Issues 11 and 12
+  ask nothing of this workstream.
+- **The findings report, `research/findings/ws_06.md`, now says how little these
+  tests could see**: at a true rank IC of 0.03 an entry clears its own bars 4% to
+  36% of the time. So "not shown" is weak evidence against an idea.
+- None is put forward for promotion or for the watchlist, and the report supports
+  no change to the screener or the bots.
+- GitHub's `main` was merged into the branch (`9e130bf`), with no conflict.
+- No entry was run, no return was read, and no feature, result file or part of the
+  review was changed. Nothing is pushed.
 
-## What the hand-over before this one left out
+## What was put right, issue by issue
 
-It said that every entry is "not shown", which is true of the headlines at 21
-trading days. It did not say that **4 of the 52 judged rows at 63 and 126 trading
-days clear both bars at 5%**: SEASON in the S&P 500 at 126 (t -2.23) and in the
-S&P 400 at 63 (t -2.73), MACD in the S&P 400 at 63 (t -2.11), all three on the
-wrong side, and REVIND in the S&P 400 at 126 (t +2.59), on the predicted side.
-They are no part of a tier's rule. The report shows all four and concludes
-nothing from them. Nothing is proposed because of them.
+| Issue | Where |
+|---|---|
+| 1, power | "Risks" has the entries' own figures from the review's `power_check.json`; the bottom line and the production table say it too |
+| 2, WS06-STEADY's rounding | A known limit, with its ceiling and what it touches; the alphabet is said of WS06-INDMOM alone; the counts of months with ties are given by the definition and as run |
+| 3, WS06-MACD | The reason is gone: no paper read tests this rule |
+| 4, four sentences | The papers opened, then each sentence reworded. No claim had to be taken out for want of a paper |
+| 5, 8 and 9 | Dated comments in the registry, beside the entries. The file reads the same as before to the program |
+| 6 | The missing differences from the papers, and the day between the signal and the hold, in "Risks" |
+| 7 | WS06-REV1M's 0 of 99 months with ties, named as the review's count |
+| 10 | One line under WS06-SEASON, marked as having no verdict |
+
+`CANDIDATES.md` has a dated section of corrections too. No definition changed.
+
+**One row of the review does not match its paper.** Issue 4 says that Da, Liu and
+Schaumburg show, among the largest and most liquid stocks, only what is left after
+news about cash flows. Table 3 of the 2011 staff report has the reversal inside
+an industry there as well: 0.46% a month (t 3.40) among the largest 30%. The
+findings report gives both figures. The review is not edited.
 
 ## How the report is made
 
@@ -33,24 +49,39 @@ nothing from them. Nothing is proposed because of them.
   itself is not edited by hand: a test compares the two to the letter.
 - The words hold no figure. Each place names the exact path of its figure in its
   file. The script writes nothing if a figure is typed by hand, or if a sentence
-  points to a row that has no verdict. An error, not a blank, where a file does
-  not hold what is asked.
-- `tests/research/ws_06/test_findings.py`, 106 tests, reads the report's tables
+  points to a row that has no verdict. A row with no verdict may stand in a line
+  that says so ("unjudged" places; WS06-SEASON has the one).
+- It reads the review's result files too, and
+  `literature/ws-06-papers-reopened.md` for the papers opened after the review.
+- `tests/research/ws_06/test_findings.py`, 126 tests, reads the report's tables
   back and holds each cell to its result file by paths of its own.
-- Figures quoted from papers are copied from
-  `research/literature/ws-06-additions.md`. If a row there is renamed, the script
-  stops and says so.
 - **A commit of the words and the report alone gets the hook's short set, which
-  does not hold these tests.** They run with any code change, with a hand-over
-  and on GitHub. After such an edit they are run by hand.
+  does not hold these tests.** After such an edit they are run by hand.
 
-## The references
+## For the lead: things outside this workstream's paths
 
-All 17 papers in the report were looked up on 23 Dec 2026 (`citation-check`). 16
-are verified by an index, and one, Barroso and Wang (2021), is a working paper no
-index has: its own PDF was opened and agrees. The report's table says for each
-what was read. For a paper cited only as the source of an idea, no more than its
-record was checked.
+1. `research/literature/ws-06-additions.md`, line 48: the draft's MACD is the
+   signal line, not divided by price (its Appendix A). The note reads as if it
+   were the rule tested here.
+2. `research/literature/ws-06-price.md`, line 189: -1.99% (t -12.55) is
+   Jegadeesh's (1990) own figure as Hou, Xue and Zhang quote it. Their own run of
+   that design gives -2.57% (t -9.22). Line 163: Novy-Marx and Velikov's industry
+   momentum ranks on one month. Section 4 lacks Hou, Xue and Zhang's six-month
+   hold of the 52-week high, 0.56% a month (t 2.01).
+3. **The new note, `literature/ws-06-papers-reopened.md`, is the lead's to move to
+   `research/literature/`.** Its path is in `findings.py` (`TEXTS`), once in
+   `findings_words.md` and once in `CANDIDATES.md`. Change those, then run the
+   script and its tests: until then the tests fail.
+4. The review's issue 11: three cells of report 02a are one off in the last digit
+   (valuation 16% and 34%, growth 0.143), and "23%" is safer as "23% to 26%".
+5. The `evaluate-factor` skill could say that a feature built from counts takes
+   the difference of the counts first, and divides after (issue 2).
+6. The review's files are in `research/reviews/`, which is on no workstream's list
+   of paths. The branch holds them.
+7. The review left one check undone, a sample of the data against a second source:
+   ten industry codes against EDGAR is ten calls, and needs the owner's go.
+
+The ten unclear places of the last hand-over are settled on `main`.
 
 ## What is in the folders
 
@@ -58,61 +89,22 @@ record was checked.
 |---|---|
 | `research/findings/ws_06.md` | The findings report |
 | `findings.py`, `findings_words.md` | What writes it, and its words |
-| `CANDIDATES.md` | The list, its definitions, the decisions on it and the tier check |
+| `literature/ws-06-papers-reopened.md` | What the papers opened after the review say |
+| `CANDIDATES.md` | The list, its definitions, the decisions on it, the tier check and the corrections |
 | `candidate_shapes.py`, `results/candidate_shapes_*.json` | History, overlap and turnover of the ideas. No return |
 | `features_match.py`, `results/features_match_*.json` | The 12 features beside the list's own script. No return |
 | `rev1m_run.py`, `run_entry.py` | The run scripts. Not run again |
 | `results/WS06-*` | Six files an entry |
-| `research/literature/ws-06-additions.md` | Papers beyond the literature report |
 | `research/lab/features/ws_06/` | One file a feature; `parts.py` is what several share |
 | `tests/research/ws_06/` | The tests; `made_up.py` makes their closes |
-| `research/registry/ws_06.yaml` | The 13 entries, with their results |
-
-## Places where the rules, the skill or the code are unclear
-
-1 to 7 are from the last hand-over; 8 to 10 are new.
-
-1. **The tier rule does not cover a definition that is on Chen and Zimmermann's
-   list and rated neither clear nor likely, beside a close relative that is
-   clear.** LOWIVOL was one (theirs: IdioVolCAPM, "indirect"; IdioVol3F, clear).
-   Settled as tier B for this entry only. The skill does not say it.
-2. **How far a window may differ and the idea still be theirs is not written.**
-   LOWVOL reads a year where their RealizedVol reads a month, and is tier A.
-3. **Their table can disagree with their code.** RealizedVol's written definition
-   speaks of residuals; its code takes the plain standard deviation. Who checks a
-   tier has to open the code.
-4. **`research/literature/ws-06-additions.md` is out of date on one point**: its
-   part on Chen and Zimmermann rests on the 2021 paper, which has not got the name
-   RealizedVol. The file is now outside this workstream's paths.
-5. **By-sector rows can be blank with no reason given.** For INDMOM a sector that
-   is one industry has one value, so it has no ranking. The run prints a numpy
-   warning ("invalid value encountered in divide") and the report leaves the row
-   blank. The headline is not touched.
-6. **The S&P 400's clause is a sign and nothing more.** REVIND reads "on the
-   predicted side: yes" on a mean IC of 0.00005. The findings report says that it
-   is, in effect, zero.
-7. **How a decision is to be worded.** `RULES.md` asks a new line to say "the
-   owner". This workstream's records say "a project decision" and give no starter
-   prompt, only what comes next, as decided for it on 23 Dec 2026.
-8. **Section 8 asks for figures that Section 6.4 says may not be cited**
-   (price-only, sector-neutral, fifths, blocks and more). Read here as: they are
-   in the tables, marked "no verdict", and no sentence rests on one.
-9. **In the S&P 400's reports the longer holds read two ways.** The first table
-   says "no verdict" for every row; the table of both bars says "yes" or "no" at
-   63 and 126 trading days. Read here as judged, by Section 6.4 ("The verdicts at
-   63 and 126 trading days stay").
-10. **Two counts of equal values in one report can differ.** For STEADY in the
-    S&P 400 the fifths' own count is 67 of 88 months and the one beside the
-    turnover is 68, because that one also counts names with no return. The report
-    uses the first. And a three-year block takes its name from an entry's first
-    year with a value, so "2023-2025" is a block that ends in May 2024.
+| `research/registry/ws_06.yaml` | The 13 entries, with their results and the dated corrections |
+| `research/reviews/ws_06_review.md`, `research/reviews/ws_06/` | The red team's, not this workstream's |
 
 ## What comes next
 
-- The lead's check of the branch, and the FDR step across the program. Each S&P
-  500 report holds its input, `fdr_input/p`: the smallest of the 13 is 0.2807
-  (SEASON, on the wrong side).
-- The red team's reading of the report. Its "Risks to these conclusions" names
-  the places to look at hard.
+- The lead's check of the branch, its line in `research/LOG.md`, the note's move,
+  and the pull request.
+- The FDR step across the program. Each S&P 500 report holds its input,
+  `fdr_input/p`: the smallest of the 13 is 0.2807 (SEASON, on the wrong side).
 - No further WS-06 entry is registered or proposed. Any new one, or a changed
   definition, is a new idea and a decision of its own.

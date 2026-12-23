@@ -153,3 +153,39 @@ Apple's split of 31 August 2020 is not read as a fall.
 **Open**
 - The lead's check of the branch, the FDR step, and the three new places in
   `HANDOFF.md` (8 to 10).
+
+## 2026-12-23 · Part 6: the red team's issues put right (11:23pm to 11:37pm NZ, from git and the clock)
+
+**Done**
+- `9e130bf` GitHub's `main` merged into the branch, with no conflict.
+- `6f596ec` the review's issues 1 to 10, through the words file and the script:
+  the entries' own power in place of the estimate made before the runs,
+  WS06-STEADY's rounding as a known limit, the reason for WS06-MACD taken out,
+  four sentences reworded to their papers, the missing differences, and one line
+  of figures with no verdict under WS06-SEASON. Dated corrections beside the
+  entries in the registry, as comments: read by the program, the file is the same
+  as before. The hook: 2,846 passed, 3 skipped, in 4 minutes 7 seconds.
+- The tests came first: 20 of the report's 126 failed before the words were
+  changed.
+- The hand-over and this entry: the commit that holds this line.
+
+**Found**
+- Six papers were opened and searched for the passages used, a seventh was read in
+  abstract, and the passages of two more were read as a search service gives them. What each says is in `literature/ws-06-papers-reopened.md`.
+- **One row of the review does not match its paper.** Da, Liu and Schaumburg's
+  Table 3 has the reversal inside an industry among the largest 30% of their
+  stocks, 0.46% a month (t 3.40), and not only what is left after news about cash
+  flows. The report gives both. The review is not edited.
+- A line of the literature report gives Jegadeesh's own figure as Hou, Xue and
+  Zhang's. It is on the hand-over's list for the lead.
+
+**No entry was run, no return was read, and no feature, result file or part of
+the review was changed.**
+
+**Went wrong**
+- One command held a shell here-string, by reflex. The guard refused it and nothing
+  ran.
+
+**Open**
+- The lead's check of the branch, the FDR step, and the hand-over's list for the
+  lead.
