@@ -216,8 +216,94 @@ def test_step_1_asks_for_the_fields_the_red_team_reads_and_the_check_does_not():
 
     step, entry = _step(1), yaml.safe_load(_template())["questions"][0]
     assert {"rough_size", "horizon", "test_plan", "reason_for_one_index"} <= set(entry)
-    assert "does not ask for these four; the red team reads them" in step and "keeps the hyphen" in step
+    # until 23 Dec 2026: "does not ask for these four", as if it asked for the reference, and it does not
+    assert "The registry check asks for none of these, nor for the definition or the reference; the red team reads them all" in step
+    assert "keeps the hyphen" in step
     assert registry.prefix_of("ws-06") == "WS06-" and registry.prefix_of("ws_06") == ""
+
+
+# --- his rulings of 23 Dec 2026 on WS-06's 18 places, and the older places that were only words ---------------------------
+
+def test_step_1_says_the_predicted_sign_is_always_1_and_what_tier_a_means():
+    """Rulings 1 and 4."""
+    from research.lab import registry
+
+    step = _step(1)
+    assert registry.WORKSTREAMS_SIGN == 1 and "THE PREDICTED SIGN IS ALWAYS +1" in step and "(+1 or -1)" not in _saved_text()
+    assert "write every feature so that a higher value is the one predicted to do better" in step
+    assert "a clear or likely predictor in Chen and Zimmermann's Open Source Asset Pricing" in step
+
+
+def test_the_template_has_the_definition_and_the_prior_evidence():
+    """Ruling 17."""
+    import yaml
+
+    entry = yaml.safe_load(_template())["questions"][0]
+    assert {"definition", "prior_evidence"} <= set(entry) and entry["predicted_sign"] == 1
+
+
+def test_steps_1_and_6_say_that_a_batch_is_registered_together_and_run_one_at_a_time():
+    """Ruling 16a."""
+    assert "register a batch of entries in one commit" in _step(1) and "one at a time" in _step(1)
+    assert "One entry at a time" in _step(6)
+
+
+def test_step_2_says_when_an_entry_close_to_a_row_already_seen_is_allowed():
+    """Ruling 3."""
+    step = _step(2)
+    assert "allowed only if its definition was committed before that row was seen" in step and "Otherwise it goes to the owner" in step
+
+
+def _handed() -> str:
+    return _saved_text().split("## What a feature is handed, and what it is not\n", 1)[1].split("\n## ", 1)[0]
+
+
+def test_one_table_says_everything_a_feature_is_handed_and_what_it_is_not():
+    """Rulings 6, 7 and 8. Held to the code: every part of a name the loader hands over, every name of the view, and the two
+    ready-made tables are in it."""
+    import dataclasses
+
+    from research.lab import feature_tables, loader
+    from research.lab.features import interface
+
+    table = _handed()
+    for part in dataclasses.fields(loader.Handed):
+        assert f".{part.name}" in table, part.name
+    view = {name for name in dir(interface.View) if not name.startswith("_")} | {"as_of", "universe", "month"}
+    for name in view:
+        assert f"view.{name}" in table, name
+    for name in feature_tables.NAMES:
+        assert f'view.table("{name}")' in table, name
+    assert "WS00-L1" in table and "dividends are in it" in table
+    not_handed = [row for row in table.splitlines() if row.startswith("|") and row.split("|")[2].strip() == "no"]
+    for word in ("volume", "Dividends", "sector", "Market cap", "French factors", "return"):
+        assert any(word in row for row in not_handed), word
+
+
+def test_the_filed_figures_the_table_names_are_the_ones_the_engine_gives():
+    from engine.data_sources import edgar_fundamentals
+
+    row = next(row for row in _handed().splitlines() if ".pit" in row)
+    given = edgar_fundamentals.pit_series_from_facts({"facts": {}})
+    assert given and all(name in row for name in given), sorted(given)
+
+
+def test_step_6_says_how_the_labs_own_tables_are_asked_for():
+    step = _step(6)
+    assert 'settings.lab_tables("sic_codes", "spy_closes")' in step and "need no request" in step
+
+
+def test_the_older_places_that_were_only_words_say_what_the_code_does():
+    """Places 1, 2, 4, 5 and 7 of the eight of 22 Dec 2026 (CHANGELOG.md, "RUN 2")."""
+    assert "RESEARCH_DATA_ROOT" in _step(5) and "DataMissingError" in _step(5)
+    assert "research/lab/features/ws_XX/" in _step(3) and "No code compares" in _step(3)
+    assert '"NOT SHOWN"' in _step(8) and "small letters" in _step(8)
+    assert "harness_check: true" in _step(1) and "the lead's" in _step(1)
+
+
+def test_step_10_says_what_the_count_of_equal_values_is_for():
+    """Ruling 2."""
+    assert "equal values cross the edge of a fifth" in _step(10) and "ticker" in _step(10)
 
 
 def test_step_2_says_one_entry_covers_both_indexes():
