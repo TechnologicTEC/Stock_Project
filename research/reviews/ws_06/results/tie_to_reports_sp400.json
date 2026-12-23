@@ -1,0 +1,418 @@
+{
+  "index": "sp400",
+  "months": [
+    "2016-01",
+    "2024-05",
+    101
+  ],
+  "within": 1e-12,
+  "no_return_read": true,
+  "every_report_is_tied": false,
+  "each": {
+    "WS06-REV1M": {
+      "months_in_the_report": 101,
+      "months_whose_counts_differ": 0,
+      "first_of_them": [],
+      "name_months_with_a_value": {
+        "mine": 39572,
+        "the_reports": 39572
+      },
+      "turnover_months": {
+        "mine": 98,
+        "the_reports": 98,
+        "in_one_only": []
+      },
+      "turnover_months_apart": 0,
+      "first_of_those": [],
+      "largest_turnover_gap": 0.0,
+      "ties": {
+        "mine": {
+          "n_dates": 99,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "the_reports": null,
+        "same": null
+      },
+      "is_tied": true
+    },
+    "WS06-LOWVOL": {
+      "months_in_the_report": 101,
+      "months_whose_counts_differ": 0,
+      "first_of_them": [],
+      "name_months_with_a_value": {
+        "mine": 34871,
+        "the_reports": 34871
+      },
+      "turnover_months": {
+        "mine": 87,
+        "the_reports": 87,
+        "in_one_only": []
+      },
+      "turnover_months_apart": 0,
+      "first_of_those": [],
+      "largest_turnover_gap": 0.0,
+      "ties": {
+        "mine": {
+          "n_dates": 88,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "the_reports": {
+          "n_dates": 88,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "same": true
+      },
+      "is_tied": true
+    },
+    "WS06-SEASON": {
+      "months_in_the_report": 101,
+      "months_whose_counts_differ": 0,
+      "first_of_them": [],
+      "name_months_with_a_value": {
+        "mine": 34871,
+        "the_reports": 34871
+      },
+      "turnover_months": {
+        "mine": 87,
+        "the_reports": 87,
+        "in_one_only": []
+      },
+      "turnover_months_apart": 0,
+      "first_of_those": [],
+      "largest_turnover_gap": 0.0,
+      "ties": {
+        "mine": {
+          "n_dates": 88,
+          "any_edge": 1,
+          "top_edge": 0
+        },
+        "the_reports": {
+          "n_dates": 88,
+          "any_edge": 1,
+          "top_edge": 0
+        },
+        "same": true
+      },
+      "is_tied": true
+    },
+    "WS06-HIGH52": {
+      "months_in_the_report": 101,
+      "months_whose_counts_differ": 0,
+      "first_of_them": [],
+      "name_months_with_a_value": {
+        "mine": 34871,
+        "the_reports": 34871
+      },
+      "turnover_months": {
+        "mine": 87,
+        "the_reports": 87,
+        "in_one_only": []
+      },
+      "turnover_months_apart": 0,
+      "first_of_those": [],
+      "largest_turnover_gap": 0.0,
+      "ties": {
+        "mine": {
+          "n_dates": 88,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "the_reports": {
+          "n_dates": 88,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "same": true
+      },
+      "is_tied": true
+    },
+    "WS06-REVIND": {
+      "months_in_the_report": 101,
+      "months_whose_counts_differ": 0,
+      "first_of_them": [],
+      "name_months_with_a_value": {
+        "mine": 32240,
+        "the_reports": 32240
+      },
+      "turnover_months": {
+        "mine": 98,
+        "the_reports": 98,
+        "in_one_only": []
+      },
+      "turnover_months_apart": 0,
+      "first_of_those": [],
+      "largest_turnover_gap": 0.0,
+      "ties": {
+        "mine": {
+          "n_dates": 99,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "the_reports": {
+          "n_dates": 99,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "same": true
+      },
+      "is_tied": true
+    },
+    "WS06-INDMOM": {
+      "months_in_the_report": 101,
+      "months_whose_counts_differ": 0,
+      "first_of_them": [],
+      "name_months_with_a_value": {
+        "mine": 30382,
+        "the_reports": 30382
+      },
+      "turnover_months": {
+        "mine": 93,
+        "the_reports": 93,
+        "in_one_only": []
+      },
+      "turnover_months_apart": 0,
+      "first_of_those": [],
+      "largest_turnover_gap": 0.0,
+      "ties": {
+        "mine": {
+          "n_dates": 94,
+          "any_edge": 94,
+          "top_edge": 91
+        },
+        "the_reports": {
+          "n_dates": 94,
+          "any_edge": 94,
+          "top_edge": 91
+        },
+        "same": true
+      },
+      "is_tied": true
+    },
+    "WS06-GOLDEN": {
+      "months_in_the_report": 101,
+      "months_whose_counts_differ": 0,
+      "first_of_them": [],
+      "name_months_with_a_value": {
+        "mine": 36141,
+        "the_reports": 36141
+      },
+      "turnover_months": {
+        "mine": 90,
+        "the_reports": 90,
+        "in_one_only": []
+      },
+      "turnover_months_apart": 0,
+      "first_of_those": [],
+      "largest_turnover_gap": 0.0,
+      "ties": {
+        "mine": {
+          "n_dates": 91,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "the_reports": {
+          "n_dates": 91,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "same": true
+      },
+      "is_tied": true
+    },
+    "WS06-RSI": {
+      "months_in_the_report": 101,
+      "months_whose_counts_differ": 0,
+      "first_of_them": [],
+      "name_months_with_a_value": {
+        "mine": 38277,
+        "the_reports": 38277
+      },
+      "turnover_months": {
+        "mine": 95,
+        "the_reports": 95,
+        "in_one_only": []
+      },
+      "turnover_months_apart": 0,
+      "first_of_those": [],
+      "largest_turnover_gap": 0.0,
+      "ties": {
+        "mine": {
+          "n_dates": 96,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "the_reports": {
+          "n_dates": 96,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "same": true
+      },
+      "is_tied": true
+    },
+    "WS06-MACD": {
+      "months_in_the_report": 101,
+      "months_whose_counts_differ": 0,
+      "first_of_them": [],
+      "name_months_with_a_value": {
+        "mine": 38277,
+        "the_reports": 38277
+      },
+      "turnover_months": {
+        "mine": 95,
+        "the_reports": 95,
+        "in_one_only": []
+      },
+      "turnover_months_apart": 0,
+      "first_of_those": [],
+      "largest_turnover_gap": 0.0,
+      "ties": {
+        "mine": {
+          "n_dates": 96,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "the_reports": {
+          "n_dates": 96,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "same": true
+      },
+      "is_tied": true
+    },
+    "WS06-BOLL": {
+      "months_in_the_report": 101,
+      "months_whose_counts_differ": 0,
+      "first_of_them": [],
+      "name_months_with_a_value": {
+        "mine": 39585,
+        "the_reports": 39585
+      },
+      "turnover_months": {
+        "mine": 98,
+        "the_reports": 98,
+        "in_one_only": []
+      },
+      "turnover_months_apart": 0,
+      "first_of_those": [],
+      "largest_turnover_gap": 0.0,
+      "ties": {
+        "mine": {
+          "n_dates": 99,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "the_reports": {
+          "n_dates": 99,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "same": true
+      },
+      "is_tied": true
+    },
+    "WS06-LOWIVOL": {
+      "months_in_the_report": 101,
+      "months_whose_counts_differ": 0,
+      "first_of_them": [],
+      "name_months_with_a_value": {
+        "mine": 39993,
+        "the_reports": 39993
+      },
+      "turnover_months": {
+        "mine": 99,
+        "the_reports": 99,
+        "in_one_only": []
+      },
+      "turnover_months_apart": 0,
+      "first_of_those": [],
+      "largest_turnover_gap": 0.0,
+      "ties": {
+        "mine": {
+          "n_dates": 100,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "the_reports": {
+          "n_dates": 100,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "same": true
+      },
+      "is_tied": true
+    },
+    "WS06-STEADY": {
+      "months_in_the_report": 101,
+      "months_whose_counts_differ": 0,
+      "first_of_them": [],
+      "name_months_with_a_value": {
+        "mine": 34871,
+        "the_reports": 34871
+      },
+      "turnover_months": {
+        "mine": 87,
+        "the_reports": 87,
+        "in_one_only": []
+      },
+      "turnover_months_apart": 39,
+      "first_of_those": [
+        "2017-03-01",
+        "2017-04-03",
+        "2017-07-03",
+        "2017-09-01",
+        "2017-11-01"
+      ],
+      "largest_turnover_gap": 0.025316455696202556,
+      "ties": {
+        "mine": {
+          "n_dates": 88,
+          "any_edge": 88,
+          "top_edge": 77
+        },
+        "the_reports": {
+          "n_dates": 88,
+          "any_edge": 88,
+          "top_edge": 68
+        },
+        "same": false
+      },
+      "is_tied": false
+    },
+    "WS06-RESMOM": {
+      "months_in_the_report": 101,
+      "months_whose_counts_differ": 0,
+      "first_of_them": [],
+      "name_months_with_a_value": {
+        "mine": 24685,
+        "the_reports": 24685
+      },
+      "turnover_months": {
+        "mine": 63,
+        "the_reports": 63,
+        "in_one_only": []
+      },
+      "turnover_months_apart": 0,
+      "first_of_those": [],
+      "largest_turnover_gap": 0.0,
+      "ties": {
+        "mine": {
+          "n_dates": 64,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "the_reports": {
+          "n_dates": 64,
+          "any_edge": 0,
+          "top_edge": 0
+        },
+        "same": true
+      },
+      "is_tied": true
+    }
+  }
+}

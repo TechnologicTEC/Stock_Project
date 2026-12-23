@@ -1,0 +1,1534 @@
+{
+  "index": "sp500",
+  "months_with_a_value": 88,
+  "no_return_read": true,
+  "name_months": 43724,
+  "largest_difference_in_value": 8.326672684688674e-17,
+  "different_values_a_month": {
+    "mine": {
+      "middle": 73.0,
+      "lowest": 56.0,
+      "highest": 87.0
+    },
+    "theirs": {
+      "middle": 115.0,
+      "lowest": 86.0,
+      "highest": 146.0
+    }
+  },
+  "share_of_name_months_sharing_a_value": {
+    "mine": 0.9755969261732687,
+    "theirs": 0.9304043545878694
+  },
+  "share_of_name_months_whose_rank_differs": 0.7409203183606258,
+  "largest_move_in_rank": 12.5,
+  "correlation_of_the_two_ranks": {
+    "middle": 0.9998639178517694,
+    "lowest": 0.9997755703776585,
+    "highest": 0.9999219667706785
+  },
+  "most_the_rank_ic_could_differ_a_month": {
+    "middle": 0.01649732002975377,
+    "lowest": 0.012492656188460412,
+    "highest": 0.02118629851302403
+  },
+  "most_the_mean_rank_ic_could_differ": 0.016642433552558164,
+  "by_month": [
+    {
+      "month": "2017-02",
+      "names": 495,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 72,
+        "theirs": 131
+      },
+      "names_sharing_a_value": {
+        "mine": 480,
+        "theirs": 454
+      },
+      "names_whose_rank_differs": 444,
+      "largest_move_in_rank": 9.5,
+      "correlation_of_the_two_ranks": 0.9998149752319927,
+      "most_the_rank_ic_could_differ": 0.019236671645963214
+    },
+    {
+      "month": "2017-03",
+      "names": 495,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 73,
+        "theirs": 128
+      },
+      "names_sharing_a_value": {
+        "mine": 481,
+        "theirs": 463
+      },
+      "names_whose_rank_differs": 416,
+      "largest_move_in_rank": 10.5,
+      "correlation_of_the_two_ranks": 0.9998189349804134,
+      "most_the_rank_ic_could_differ": 0.019029714637197815
+    },
+    {
+      "month": "2017-04",
+      "names": 495,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 75,
+        "theirs": 129
+      },
+      "names_sharing_a_value": {
+        "mine": 476,
+        "theirs": 452
+      },
+      "names_whose_rank_differs": 395,
+      "largest_move_in_rank": 8.0,
+      "correlation_of_the_two_ranks": 0.9998283115224893,
+      "most_the_rank_ic_could_differ": 0.018530433211919294
+    },
+    {
+      "month": "2017-05",
+      "names": 495,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 68,
+        "theirs": 126
+      },
+      "names_sharing_a_value": {
+        "mine": 488,
+        "theirs": 466
+      },
+      "names_whose_rank_differs": 456,
+      "largest_move_in_rank": 7.0,
+      "correlation_of_the_two_ranks": 0.999823098639927,
+      "most_the_rank_ic_could_differ": 0.018809644338635353
+    },
+    {
+      "month": "2017-06",
+      "names": 495,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 77,
+        "theirs": 136
+      },
+      "names_sharing_a_value": {
+        "mine": 478,
+        "theirs": 449
+      },
+      "names_whose_rank_differs": 431,
+      "largest_move_in_rank": 7.5,
+      "correlation_of_the_two_ranks": 0.9998361877602858,
+      "most_the_rank_ic_could_differ": 0.018100399979789305
+    },
+    {
+      "month": "2017-07",
+      "names": 494,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 80,
+        "theirs": 146
+      },
+      "names_sharing_a_value": {
+        "mine": 483,
+        "theirs": 446
+      },
+      "names_whose_rank_differs": 400,
+      "largest_move_in_rank": 9.0,
+      "correlation_of_the_two_ranks": 0.9998568473714209,
+      "most_the_rank_ic_could_differ": 0.016920557235452556
+    },
+    {
+      "month": "2017-08",
+      "names": 495,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 79,
+        "theirs": 135
+      },
+      "names_sharing_a_value": {
+        "mine": 478,
+        "theirs": 456
+      },
+      "names_whose_rank_differs": 401,
+      "largest_move_in_rank": 6.5,
+      "correlation_of_the_two_ranks": 0.9998675371733148,
+      "most_the_rank_ic_could_differ": 0.016276536897339072
+    },
+    {
+      "month": "2017-09",
+      "names": 494,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 80,
+        "theirs": 138
+      },
+      "names_sharing_a_value": {
+        "mine": 477,
+        "theirs": 449
+      },
+      "names_whose_rank_differs": 420,
+      "largest_move_in_rank": 8.0,
+      "correlation_of_the_two_ranks": 0.9998559511238949,
+      "most_the_rank_ic_could_differ": 0.01697344255624563
+    },
+    {
+      "month": "2017-10",
+      "names": 494,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 80,
+        "theirs": 144
+      },
+      "names_sharing_a_value": {
+        "mine": 479,
+        "theirs": 449
+      },
+      "names_whose_rank_differs": 395,
+      "largest_move_in_rank": 8.0,
+      "correlation_of_the_two_ranks": 0.9998732045362789,
+      "most_the_rank_ic_could_differ": 0.015924538531528906
+    },
+    {
+      "month": "2017-11",
+      "names": 494,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 77,
+        "theirs": 138
+      },
+      "names_sharing_a_value": {
+        "mine": 481,
+        "theirs": 450
+      },
+      "names_whose_rank_differs": 398,
+      "largest_move_in_rank": 9.5,
+      "correlation_of_the_two_ranks": 0.9998787220827939,
+      "most_the_rank_ic_could_differ": 0.015574204134148497
+    },
+    {
+      "month": "2017-12",
+      "names": 495,
+      "largest_difference_in_value": 8.326672684688674e-17,
+      "different_values": {
+        "mine": 81,
+        "theirs": 143
+      },
+      "names_sharing_a_value": {
+        "mine": 484,
+        "theirs": 451
+      },
+      "names_whose_rank_differs": 402,
+      "largest_move_in_rank": 7.0,
+      "correlation_of_the_two_ranks": 0.9998943322876968,
+      "most_the_rank_ic_could_differ": 0.014537380252524724
+    },
+    {
+      "month": "2018-01",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 87,
+        "theirs": 143
+      },
+      "names_sharing_a_value": {
+        "mine": 473,
+        "theirs": 450
+      },
+      "names_whose_rank_differs": 411,
+      "largest_move_in_rank": 8.0,
+      "correlation_of_the_two_ranks": 0.9998884545432565,
+      "most_the_rank_ic_could_differ": 0.014936228221577398
+    },
+    {
+      "month": "2018-02",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 81,
+        "theirs": 141
+      },
+      "names_sharing_a_value": {
+        "mine": 483,
+        "theirs": 451
+      },
+      "names_whose_rank_differs": 395,
+      "largest_move_in_rank": 7.5,
+      "correlation_of_the_two_ranks": 0.9998761334433733,
+      "most_the_rank_ic_could_differ": 0.01573953980436923
+    },
+    {
+      "month": "2018-03",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 80,
+        "theirs": 143
+      },
+      "names_sharing_a_value": {
+        "mine": 485,
+        "theirs": 459
+      },
+      "names_whose_rank_differs": 404,
+      "largest_move_in_rank": 7.0,
+      "correlation_of_the_two_ranks": 0.9998652658058651,
+      "most_the_rank_ic_could_differ": 0.016415492324928914
+    },
+    {
+      "month": "2018-04",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 80,
+        "theirs": 146
+      },
+      "names_sharing_a_value": {
+        "mine": 483,
+        "theirs": 446
+      },
+      "names_whose_rank_differs": 406,
+      "largest_move_in_rank": 6.5,
+      "correlation_of_the_two_ranks": 0.9998771433996484,
+      "most_the_rank_ic_could_differ": 0.015675241647362653
+    },
+    {
+      "month": "2018-05",
+      "names": 497,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 74,
+        "theirs": 137
+      },
+      "names_sharing_a_value": {
+        "mine": 487,
+        "theirs": 459
+      },
+      "names_whose_rank_differs": 418,
+      "largest_move_in_rank": 7.5,
+      "correlation_of_the_two_ranks": 0.9998823082263782,
+      "most_the_rank_ic_could_differ": 0.015342214548216505
+    },
+    {
+      "month": "2018-06",
+      "names": 497,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 73,
+        "theirs": 127
+      },
+      "names_sharing_a_value": {
+        "mine": 484,
+        "theirs": 462
+      },
+      "names_whose_rank_differs": 398,
+      "largest_move_in_rank": 8.5,
+      "correlation_of_the_two_ranks": 0.9998369341457696,
+      "most_the_rank_ic_could_differ": 0.018059117045438652
+    },
+    {
+      "month": "2018-07",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 82,
+        "theirs": 133
+      },
+      "names_sharing_a_value": {
+        "mine": 473,
+        "theirs": 456
+      },
+      "names_whose_rank_differs": 401,
+      "largest_move_in_rank": 7.0,
+      "correlation_of_the_two_ranks": 0.9998510238560379,
+      "most_the_rank_ic_could_differ": 0.017261294503144477
+    },
+    {
+      "month": "2018-08",
+      "names": 498,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 73,
+        "theirs": 127
+      },
+      "names_sharing_a_value": {
+        "mine": 489,
+        "theirs": 471
+      },
+      "names_whose_rank_differs": 425,
+      "largest_move_in_rank": 9.0,
+      "correlation_of_the_two_ranks": 0.999860043836695,
+      "most_the_rank_ic_could_differ": 0.01673058058197487
+    },
+    {
+      "month": "2018-09",
+      "names": 498,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 74,
+        "theirs": 123
+      },
+      "names_sharing_a_value": {
+        "mine": 481,
+        "theirs": 455
+      },
+      "names_whose_rank_differs": 402,
+      "largest_move_in_rank": 9.5,
+      "correlation_of_the_two_ranks": 0.9998316864270518,
+      "most_the_rank_ic_could_differ": 0.018347401611575408
+    },
+    {
+      "month": "2018-10",
+      "names": 499,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 70,
+        "theirs": 121
+      },
+      "names_sharing_a_value": {
+        "mine": 493,
+        "theirs": 464
+      },
+      "names_whose_rank_differs": 422,
+      "largest_move_in_rank": 8.5,
+      "correlation_of_the_two_ranks": 0.9998237598875777,
+      "most_the_rank_ic_could_differ": 0.018774456712370848
+    },
+    {
+      "month": "2018-11",
+      "names": 499,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 71,
+        "theirs": 117
+      },
+      "names_sharing_a_value": {
+        "mine": 489,
+        "theirs": 464
+      },
+      "names_whose_rank_differs": 355,
+      "largest_move_in_rank": 11.5,
+      "correlation_of_the_two_ranks": 0.9998381469664932,
+      "most_the_rank_ic_could_differ": 0.01799183334220268
+    },
+    {
+      "month": "2018-12",
+      "names": 499,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 66,
+        "theirs": 108
+      },
+      "names_sharing_a_value": {
+        "mine": 486,
+        "theirs": 465
+      },
+      "names_whose_rank_differs": 389,
+      "largest_move_in_rank": 8.5,
+      "correlation_of_the_two_ranks": 0.9997918165224761,
+      "most_the_rank_ic_could_differ": 0.02040507179717522
+    },
+    {
+      "month": "2019-01",
+      "names": 499,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 63,
+        "theirs": 112
+      },
+      "names_sharing_a_value": {
+        "mine": 494,
+        "theirs": 465
+      },
+      "names_whose_rank_differs": 402,
+      "largest_move_in_rank": 8.0,
+      "correlation_of_the_two_ranks": 0.999844852322718,
+      "most_the_rank_ic_could_differ": 0.01761520237079182
+    },
+    {
+      "month": "2019-02",
+      "names": 499,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 65,
+        "theirs": 113
+      },
+      "names_sharing_a_value": {
+        "mine": 491,
+        "theirs": 466
+      },
+      "names_whose_rank_differs": 408,
+      "largest_move_in_rank": 8.5,
+      "correlation_of_the_two_ranks": 0.9998428091986228,
+      "most_the_rank_ic_could_differ": 0.01773080942186318
+    },
+    {
+      "month": "2019-03",
+      "names": 499,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 67,
+        "theirs": 112
+      },
+      "names_sharing_a_value": {
+        "mine": 487,
+        "theirs": 467
+      },
+      "names_whose_rank_differs": 365,
+      "largest_move_in_rank": 7.5,
+      "correlation_of_the_two_ranks": 0.9998779202013387,
+      "most_the_rank_ic_could_differ": 0.01562560710252891
+    },
+    {
+      "month": "2019-04",
+      "names": 498,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 68,
+        "theirs": 115
+      },
+      "names_sharing_a_value": {
+        "mine": 486,
+        "theirs": 471
+      },
+      "names_whose_rank_differs": 404,
+      "largest_move_in_rank": 7.0,
+      "correlation_of_the_two_ranks": 0.9998775603242557,
+      "most_the_rank_ic_could_differ": 0.015648621392590694
+    },
+    {
+      "month": "2019-05",
+      "names": 497,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 72,
+        "theirs": 128
+      },
+      "names_sharing_a_value": {
+        "mine": 489,
+        "theirs": 458
+      },
+      "names_whose_rank_differs": 408,
+      "largest_move_in_rank": 9.0,
+      "correlation_of_the_two_ranks": 0.9998491011850092,
+      "most_the_rank_ic_could_differ": 0.017372323678239016
+    },
+    {
+      "month": "2019-06",
+      "names": 497,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 70,
+        "theirs": 121
+      },
+      "names_sharing_a_value": {
+        "mine": 485,
+        "theirs": 465
+      },
+      "names_whose_rank_differs": 404,
+      "largest_move_in_rank": 6.5,
+      "correlation_of_the_two_ranks": 0.9998601333810314,
+      "most_the_rank_ic_could_differ": 0.01672522758999632
+    },
+    {
+      "month": "2019-07",
+      "names": 496,
+      "largest_difference_in_value": 8.326672684688674e-17,
+      "different_values": {
+        "mine": 75,
+        "theirs": 125
+      },
+      "names_sharing_a_value": {
+        "mine": 484,
+        "theirs": 460
+      },
+      "names_whose_rank_differs": 372,
+      "largest_move_in_rank": 7.5,
+      "correlation_of_the_two_ranks": 0.999883581633509,
+      "most_the_rank_ic_could_differ": 0.015258988596300295
+    },
+    {
+      "month": "2019-08",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 73,
+        "theirs": 121
+      },
+      "names_sharing_a_value": {
+        "mine": 484,
+        "theirs": 459
+      },
+      "names_whose_rank_differs": 365,
+      "largest_move_in_rank": 7.5,
+      "correlation_of_the_two_ranks": 0.9998956515247991,
+      "most_the_rank_ic_could_differ": 0.01444634730310126
+    },
+    {
+      "month": "2019-09",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 73,
+        "theirs": 131
+      },
+      "names_sharing_a_value": {
+        "mine": 486,
+        "theirs": 453
+      },
+      "names_whose_rank_differs": 408,
+      "largest_move_in_rank": 7.0,
+      "correlation_of_the_two_ranks": 0.9998891124547908,
+      "most_the_rank_ic_could_differ": 0.014892115041803804
+    },
+    {
+      "month": "2019-10",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 79,
+        "theirs": 139
+      },
+      "names_sharing_a_value": {
+        "mine": 482,
+        "theirs": 444
+      },
+      "names_whose_rank_differs": 393,
+      "largest_move_in_rank": 7.0,
+      "correlation_of_the_two_ranks": 0.9998984355606305,
+      "most_the_rank_ic_could_differ": 0.014252328888254276
+    },
+    {
+      "month": "2019-11",
+      "names": 496,
+      "largest_difference_in_value": 8.326672684688674e-17,
+      "different_values": {
+        "mine": 73,
+        "theirs": 126
+      },
+      "names_sharing_a_value": {
+        "mine": 486,
+        "theirs": 461
+      },
+      "names_whose_rank_differs": 376,
+      "largest_move_in_rank": 9.0,
+      "correlation_of_the_two_ranks": 0.999879545665884,
+      "most_the_rank_ic_could_differ": 0.015521232819335241
+    },
+    {
+      "month": "2019-12",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 73,
+        "theirs": 124
+      },
+      "names_sharing_a_value": {
+        "mine": 482,
+        "theirs": 456
+      },
+      "names_whose_rank_differs": 376,
+      "largest_move_in_rank": 8.0,
+      "correlation_of_the_two_ranks": 0.9998653991687536,
+      "most_the_rank_ic_could_differ": 0.016407366104673218
+    },
+    {
+      "month": "2020-01",
+      "names": 496,
+      "largest_difference_in_value": 8.326672684688674e-17,
+      "different_values": {
+        "mine": 71,
+        "theirs": 121
+      },
+      "names_sharing_a_value": {
+        "mine": 484,
+        "theirs": 458
+      },
+      "names_whose_rank_differs": 411,
+      "largest_move_in_rank": 8.5,
+      "correlation_of_the_two_ranks": 0.9998663778326443,
+      "most_the_rank_ic_could_differ": 0.016347609449438458
+    },
+    {
+      "month": "2020-02",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 71,
+        "theirs": 125
+      },
+      "names_sharing_a_value": {
+        "mine": 486,
+        "theirs": 458
+      },
+      "names_whose_rank_differs": 398,
+      "largest_move_in_rank": 8.5,
+      "correlation_of_the_two_ranks": 0.9998714932264061,
+      "most_the_rank_ic_could_differ": 0.01603164206149101
+    },
+    {
+      "month": "2020-03",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 75,
+        "theirs": 130
+      },
+      "names_sharing_a_value": {
+        "mine": 485,
+        "theirs": 458
+      },
+      "names_whose_rank_differs": 391,
+      "largest_move_in_rank": 7.5,
+      "correlation_of_the_two_ranks": 0.9998716218969387,
+      "most_the_rank_ic_could_differ": 0.016023614015653387
+    },
+    {
+      "month": "2020-04",
+      "names": 496,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 77,
+        "theirs": 132
+      },
+      "names_sharing_a_value": {
+        "mine": 485,
+        "theirs": 453
+      },
+      "names_whose_rank_differs": 370,
+      "largest_move_in_rank": 7.5,
+      "correlation_of_the_two_ranks": 0.9998437318650624,
+      "most_the_rank_ic_could_differ": 0.017678695366889017
+    },
+    {
+      "month": "2020-05",
+      "names": 494,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 74,
+        "theirs": 120
+      },
+      "names_sharing_a_value": {
+        "mine": 479,
+        "theirs": 455
+      },
+      "names_whose_rank_differs": 354,
+      "largest_move_in_rank": 8.0,
+      "correlation_of_the_two_ranks": 0.9998523284229709,
+      "most_the_rank_ic_could_differ": 0.017185550734795035
+    },
+    {
+      "month": "2020-06",
+      "names": 494,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 64,
+        "theirs": 109
+      },
+      "names_sharing_a_value": {
+        "mine": 485,
+        "theirs": 463
+      },
+      "names_whose_rank_differs": 404,
+      "largest_move_in_rank": 12.0,
+      "correlation_of_the_two_ranks": 0.9998337846150854,
+      "most_the_rank_ic_could_differ": 0.018232684109289545
+    },
+    {
+      "month": "2020-07",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 68,
+        "theirs": 116
+      },
+      "names_sharing_a_value": {
+        "mine": 487,
+        "theirs": 463
+      },
+      "names_whose_rank_differs": 385,
+      "largest_move_in_rank": 8.5,
+      "correlation_of_the_two_ranks": 0.9998354567558027,
+      "most_the_rank_ic_could_differ": 0.01814074112032615
+    },
+    {
+      "month": "2020-08",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 65,
+        "theirs": 106
+      },
+      "names_sharing_a_value": {
+        "mine": 487,
+        "theirs": 463
+      },
+      "names_whose_rank_differs": 358,
+      "largest_move_in_rank": 10.5,
+      "correlation_of_the_two_ranks": 0.9998356968623591,
+      "most_the_rank_ic_could_differ": 0.018127500524944468
+    },
+    {
+      "month": "2020-09",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 67,
+        "theirs": 107
+      },
+      "names_sharing_a_value": {
+        "mine": 488,
+        "theirs": 467
+      },
+      "names_whose_rank_differs": 373,
+      "largest_move_in_rank": 8.0,
+      "correlation_of_the_two_ranks": 0.9998778616397054,
+      "most_the_rank_ic_could_differ": 0.015629354452095668
+    },
+    {
+      "month": "2020-10",
+      "names": 496,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 66,
+        "theirs": 104
+      },
+      "names_sharing_a_value": {
+        "mine": 491,
+        "theirs": 476
+      },
+      "names_whose_rank_differs": 373,
+      "largest_move_in_rank": 8.0,
+      "correlation_of_the_two_ranks": 0.9998647795579665,
+      "most_the_rank_ic_could_differ": 0.016445086927925456
+    },
+    {
+      "month": "2020-11",
+      "names": 495,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 71,
+        "theirs": 112
+      },
+      "names_sharing_a_value": {
+        "mine": 487,
+        "theirs": 466
+      },
+      "names_whose_rank_differs": 315,
+      "largest_move_in_rank": 8.0,
+      "correlation_of_the_two_ranks": 0.999875266334407,
+      "most_the_rank_ic_could_differ": 0.015794534851837683
+    },
+    {
+      "month": "2020-12",
+      "names": 495,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 71,
+        "theirs": 115
+      },
+      "names_sharing_a_value": {
+        "mine": 487,
+        "theirs": 460
+      },
+      "names_whose_rank_differs": 361,
+      "largest_move_in_rank": 7.5,
+      "correlation_of_the_two_ranks": 0.9998778688384964,
+      "most_the_rank_ic_could_differ": 0.01562889385104484
+    },
+    {
+      "month": "2021-01",
+      "names": 495,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 74,
+        "theirs": 116
+      },
+      "names_sharing_a_value": {
+        "mine": 481,
+        "theirs": 455
+      },
+      "names_whose_rank_differs": 331,
+      "largest_move_in_rank": 10.0,
+      "correlation_of_the_two_ranks": 0.9999091649304536,
+      "most_the_rank_ic_could_differ": 0.013478506560182067
+    },
+    {
+      "month": "2021-02",
+      "names": 495,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 75,
+        "theirs": 111
+      },
+      "names_sharing_a_value": {
+        "mine": 480,
+        "theirs": 456
+      },
+      "names_whose_rank_differs": 346,
+      "largest_move_in_rank": 9.5,
+      "correlation_of_the_two_ranks": 0.9998954957877533,
+      "most_the_rank_ic_could_differ": 0.014457123659063407
+    },
+    {
+      "month": "2021-03",
+      "names": 495,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 70,
+        "theirs": 104
+      },
+      "names_sharing_a_value": {
+        "mine": 487,
+        "theirs": 470
+      },
+      "names_whose_rank_differs": 320,
+      "largest_move_in_rank": 7.5,
+      "correlation_of_the_two_ranks": 0.9999081951559209,
+      "most_the_rank_ic_could_differ": 0.013550265243094915
+    },
+    {
+      "month": "2021-04",
+      "names": 497,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 69,
+        "theirs": 105
+      },
+      "names_sharing_a_value": {
+        "mine": 483,
+        "theirs": 464
+      },
+      "names_whose_rank_differs": 355,
+      "largest_move_in_rank": 11.5,
+      "correlation_of_the_two_ranks": 0.9998693474555072,
+      "most_the_rank_ic_could_differ": 0.016164933930755708
+    },
+    {
+      "month": "2021-05",
+      "names": 500,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 70,
+        "theirs": 106
+      },
+      "names_sharing_a_value": {
+        "mine": 486,
+        "theirs": 467
+      },
+      "names_whose_rank_differs": 362,
+      "largest_move_in_rank": 11.0,
+      "correlation_of_the_two_ranks": 0.9998268119652931,
+      "most_the_rank_ic_could_differ": 0.018611181300868293
+    },
+    {
+      "month": "2021-06",
+      "names": 500,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 71,
+        "theirs": 110
+      },
+      "names_sharing_a_value": {
+        "mine": 482,
+        "theirs": 461
+      },
+      "names_whose_rank_differs": 362,
+      "largest_move_in_rank": 11.5,
+      "correlation_of_the_two_ranks": 0.9998608552171632,
+      "most_the_rank_ic_could_differ": 0.01668201323802561
+    },
+    {
+      "month": "2021-07",
+      "names": 499,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 65,
+        "theirs": 102
+      },
+      "names_sharing_a_value": {
+        "mine": 490,
+        "theirs": 473
+      },
+      "names_whose_rank_differs": 313,
+      "largest_move_in_rank": 11.5,
+      "correlation_of_the_two_ranks": 0.9998517193337927,
+      "most_the_rank_ic_could_differ": 0.01722095619919592
+    },
+    {
+      "month": "2021-08",
+      "names": 499,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 69,
+        "theirs": 111
+      },
+      "names_sharing_a_value": {
+        "mine": 486,
+        "theirs": 461
+      },
+      "names_whose_rank_differs": 370,
+      "largest_move_in_rank": 12.0,
+      "correlation_of_the_two_ranks": 0.9997904242106184,
+      "most_the_rank_ic_could_differ": 0.02047319170923933
+    },
+    {
+      "month": "2021-09",
+      "names": 498,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 69,
+        "theirs": 105
+      },
+      "names_sharing_a_value": {
+        "mine": 489,
+        "theirs": 472
+      },
+      "names_whose_rank_differs": 343,
+      "largest_move_in_rank": 12.5,
+      "correlation_of_the_two_ranks": 0.9998033410682791,
+      "most_the_rank_ic_could_differ": 0.019832243025988707
+    },
+    {
+      "month": "2021-10",
+      "names": 498,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 73,
+        "theirs": 112
+      },
+      "names_sharing_a_value": {
+        "mine": 485,
+        "theirs": 467
+      },
+      "names_whose_rank_differs": 341,
+      "largest_move_in_rank": 10.5,
+      "correlation_of_the_two_ranks": 0.9998470125509898,
+      "most_the_rank_ic_could_differ": 0.017492138177487376
+    },
+    {
+      "month": "2021-11",
+      "names": 498,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 71,
+        "theirs": 107
+      },
+      "names_sharing_a_value": {
+        "mine": 487,
+        "theirs": 464
+      },
+      "names_whose_rank_differs": 337,
+      "largest_move_in_rank": 11.5,
+      "correlation_of_the_two_ranks": 0.9998334531379982,
+      "most_the_rank_ic_could_differ": 0.018250855432104706
+    },
+    {
+      "month": "2021-12",
+      "names": 498,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 76,
+        "theirs": 122
+      },
+      "names_sharing_a_value": {
+        "mine": 485,
+        "theirs": 457
+      },
+      "names_whose_rank_differs": 386,
+      "largest_move_in_rank": 8.0,
+      "correlation_of_the_two_ranks": 0.999876987455876,
+      "most_the_rank_ic_could_differ": 0.015685186905099093
+    },
+    {
+      "month": "2022-01",
+      "names": 498,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 79,
+        "theirs": 118
+      },
+      "names_sharing_a_value": {
+        "mine": 483,
+        "theirs": 467
+      },
+      "names_whose_rank_differs": 349,
+      "largest_move_in_rank": 9.5,
+      "correlation_of_the_two_ranks": 0.999881928879295,
+      "most_the_rank_ic_could_differ": 0.015366920361936834
+    },
+    {
+      "month": "2022-02",
+      "names": 498,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 77,
+        "theirs": 116
+      },
+      "names_sharing_a_value": {
+        "mine": 479,
+        "theirs": 460
+      },
+      "names_whose_rank_differs": 337,
+      "largest_move_in_rank": 10.5,
+      "correlation_of_the_two_ranks": 0.9998808746189964,
+      "most_the_rank_ic_could_differ": 0.015435373724245211
+    },
+    {
+      "month": "2022-03",
+      "names": 497,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 76,
+        "theirs": 113
+      },
+      "names_sharing_a_value": {
+        "mine": 488,
+        "theirs": 467
+      },
+      "names_whose_rank_differs": 333,
+      "largest_move_in_rank": 10.0,
+      "correlation_of_the_two_ranks": 0.9998560983874715,
+      "most_the_rank_ic_could_differ": 0.016964764220497128
+    },
+    {
+      "month": "2022-04",
+      "names": 497,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 76,
+        "theirs": 111
+      },
+      "names_sharing_a_value": {
+        "mine": 481,
+        "theirs": 460
+      },
+      "names_whose_rank_differs": 336,
+      "largest_move_in_rank": 8.0,
+      "correlation_of_the_two_ranks": 0.9998464676875601,
+      "most_the_rank_ic_could_differ": 0.017523259539244607
+    },
+    {
+      "month": "2022-05",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 75,
+        "theirs": 113
+      },
+      "names_sharing_a_value": {
+        "mine": 481,
+        "theirs": 464
+      },
+      "names_whose_rank_differs": 364,
+      "largest_move_in_rank": 10.5,
+      "correlation_of_the_two_ranks": 0.9998511340834337,
+      "most_the_rank_ic_could_differ": 0.017254907508663462
+    },
+    {
+      "month": "2022-06",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 75,
+        "theirs": 109
+      },
+      "names_sharing_a_value": {
+        "mine": 481,
+        "theirs": 460
+      },
+      "names_whose_rank_differs": 314,
+      "largest_move_in_rank": 9.0,
+      "correlation_of_the_two_ranks": 0.9998765771853123,
+      "most_the_rank_ic_could_differ": 0.015711321694096288
+    },
+    {
+      "month": "2022-07",
+      "names": 497,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 74,
+        "theirs": 108
+      },
+      "names_sharing_a_value": {
+        "mine": 486,
+        "theirs": 469
+      },
+      "names_whose_rank_differs": 334,
+      "largest_move_in_rank": 9.0,
+      "correlation_of_the_two_ranks": 0.9998656317370597,
+      "most_the_rank_ic_could_differ": 0.01639318534881687
+    },
+    {
+      "month": "2022-08",
+      "names": 497,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 72,
+        "theirs": 107
+      },
+      "names_sharing_a_value": {
+        "mine": 483,
+        "theirs": 464
+      },
+      "names_whose_rank_differs": 357,
+      "largest_move_in_rank": 9.0,
+      "correlation_of_the_two_ranks": 0.9998121514337233,
+      "most_the_rank_ic_could_differ": 0.019382908258398078
+    },
+    {
+      "month": "2022-09",
+      "names": 498,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 70,
+        "theirs": 104
+      },
+      "names_sharing_a_value": {
+        "mine": 488,
+        "theirs": 470
+      },
+      "names_whose_rank_differs": 333,
+      "largest_move_in_rank": 9.0,
+      "correlation_of_the_two_ranks": 0.9998436447093764,
+      "most_the_rank_ic_could_differ": 0.017683624663718304
+    },
+    {
+      "month": "2022-10",
+      "names": 498,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 74,
+        "theirs": 113
+      },
+      "names_sharing_a_value": {
+        "mine": 486,
+        "theirs": 463
+      },
+      "names_whose_rank_differs": 348,
+      "largest_move_in_rank": 9.5,
+      "correlation_of_the_two_ranks": 0.9998761397998056,
+      "most_the_rank_ic_could_differ": 0.01573913594797327
+    },
+    {
+      "month": "2022-11",
+      "names": 498,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 73,
+        "theirs": 101
+      },
+      "names_sharing_a_value": {
+        "mine": 485,
+        "theirs": 473
+      },
+      "names_whose_rank_differs": 280,
+      "largest_move_in_rank": 9.5,
+      "correlation_of_the_two_ranks": 0.9998841995818384,
+      "most_the_rank_ic_could_differ": 0.015218437381125284
+    },
+    {
+      "month": "2022-12",
+      "names": 498,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 75,
+        "theirs": 107
+      },
+      "names_sharing_a_value": {
+        "mine": 484,
+        "theirs": 465
+      },
+      "names_whose_rank_differs": 300,
+      "largest_move_in_rank": 8.5,
+      "correlation_of_the_two_ranks": 0.9998922293350299,
+      "most_the_rank_ic_could_differ": 0.01468132589176751
+    },
+    {
+      "month": "2023-01",
+      "names": 498,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 74,
+        "theirs": 107
+      },
+      "names_sharing_a_value": {
+        "mine": 483,
+        "theirs": 463
+      },
+      "names_whose_rank_differs": 318,
+      "largest_move_in_rank": 8.5,
+      "correlation_of_the_two_ranks": 0.9999219667706785,
+      "most_the_rank_ic_could_differ": 0.012492656188460412
+    },
+    {
+      "month": "2023-02",
+      "names": 497,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 68,
+        "theirs": 99
+      },
+      "names_sharing_a_value": {
+        "mine": 485,
+        "theirs": 470
+      },
+      "names_whose_rank_differs": 301,
+      "largest_move_in_rank": 9.0,
+      "correlation_of_the_two_ranks": 0.9999182195847275,
+      "most_the_rank_ic_could_differ": 0.01278909029388051
+    },
+    {
+      "month": "2023-03",
+      "names": 498,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 62,
+        "theirs": 93
+      },
+      "names_sharing_a_value": {
+        "mine": 487,
+        "theirs": 474
+      },
+      "names_whose_rank_differs": 347,
+      "largest_move_in_rank": 8.5,
+      "correlation_of_the_two_ranks": 0.9998806700235376,
+      "most_the_rank_ic_could_differ": 0.015448623010634752
+    },
+    {
+      "month": "2023-04",
+      "names": 498,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 56,
+        "theirs": 88
+      },
+      "names_sharing_a_value": {
+        "mine": 492,
+        "theirs": 477
+      },
+      "names_whose_rank_differs": 372,
+      "largest_move_in_rank": 10.0,
+      "correlation_of_the_two_ranks": 0.9998319056482019,
+      "most_the_rank_ic_could_differ": 0.01833544936990082
+    },
+    {
+      "month": "2023-05",
+      "names": 499,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 56,
+        "theirs": 86
+      },
+      "names_sharing_a_value": {
+        "mine": 490,
+        "theirs": 474
+      },
+      "names_whose_rank_differs": 360,
+      "largest_move_in_rank": 11.5,
+      "correlation_of_the_two_ranks": 0.9998209850084341,
+      "most_the_rank_ic_could_differ": 0.01892168024071424
+    },
+    {
+      "month": "2023-06",
+      "names": 499,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 60,
+        "theirs": 88
+      },
+      "names_sharing_a_value": {
+        "mine": 492,
+        "theirs": 481
+      },
+      "names_whose_rank_differs": 344,
+      "largest_move_in_rank": 11.5,
+      "correlation_of_the_two_ranks": 0.9997755703776585,
+      "most_the_rank_ic_could_differ": 0.02118629851302403
+    },
+    {
+      "month": "2023-07",
+      "names": 499,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 64,
+        "theirs": 98
+      },
+      "names_sharing_a_value": {
+        "mine": 486,
+        "theirs": 469
+      },
+      "names_whose_rank_differs": 374,
+      "largest_move_in_rank": 11.5,
+      "correlation_of_the_two_ranks": 0.999814282975887,
+      "most_the_rank_ic_could_differ": 0.01927262432119526
+    },
+    {
+      "month": "2023-08",
+      "names": 499,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 67,
+        "theirs": 101
+      },
+      "names_sharing_a_value": {
+        "mine": 484,
+        "theirs": 469
+      },
+      "names_whose_rank_differs": 335,
+      "largest_move_in_rank": 10.0,
+      "correlation_of_the_two_ranks": 0.9998385757666199,
+      "most_the_rank_ic_could_differ": 0.01796798449354065
+    },
+    {
+      "month": "2023-09",
+      "names": 498,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 61,
+        "theirs": 91
+      },
+      "names_sharing_a_value": {
+        "mine": 490,
+        "theirs": 478
+      },
+      "names_whose_rank_differs": 317,
+      "largest_move_in_rank": 10.0,
+      "correlation_of_the_two_ranks": 0.9998552167538197,
+      "most_the_rank_ic_could_differ": 0.01701665338309975
+    },
+    {
+      "month": "2023-10",
+      "names": 498,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 62,
+        "theirs": 96
+      },
+      "names_sharing_a_value": {
+        "mine": 491,
+        "theirs": 474
+      },
+      "names_whose_rank_differs": 333,
+      "largest_move_in_rank": 9.5,
+      "correlation_of_the_two_ranks": 0.9998630561455725,
+      "most_the_rank_ic_could_differ": 0.016549553131582087
+    },
+    {
+      "month": "2023-11",
+      "names": 497,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 68,
+        "theirs": 101
+      },
+      "names_sharing_a_value": {
+        "mine": 488,
+        "theirs": 475
+      },
+      "names_whose_rank_differs": 330,
+      "largest_move_in_rank": 10.5,
+      "correlation_of_the_two_ranks": 0.9998486355301048,
+      "most_the_rank_ic_could_differ": 0.017399107442346892
+    },
+    {
+      "month": "2023-12",
+      "names": 497,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 70,
+        "theirs": 107
+      },
+      "names_sharing_a_value": {
+        "mine": 483,
+        "theirs": 463
+      },
+      "names_whose_rank_differs": 341,
+      "largest_move_in_rank": 7.5,
+      "correlation_of_the_two_ranks": 0.9998705079791493,
+      "most_the_rank_ic_could_differ": 0.016092981131578036
+    },
+    {
+      "month": "2024-01",
+      "names": 498,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 77,
+        "theirs": 115
+      },
+      "names_sharing_a_value": {
+        "mine": 480,
+        "theirs": 460
+      },
+      "names_whose_rank_differs": 308,
+      "largest_move_in_rank": 8.0,
+      "correlation_of_the_two_ranks": 0.9998850123566606,
+      "most_the_rank_ic_could_differ": 0.015164936092143125
+    },
+    {
+      "month": "2024-02",
+      "names": 498,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 71,
+        "theirs": 109
+      },
+      "names_sharing_a_value": {
+        "mine": 492,
+        "theirs": 472
+      },
+      "names_whose_rank_differs": 325,
+      "largest_move_in_rank": 10.5,
+      "correlation_of_the_two_ranks": 0.9998585208530436,
+      "most_the_rank_ic_could_differ": 0.01682136421081188
+    },
+    {
+      "month": "2024-03",
+      "names": 498,
+      "largest_difference_in_value": 6.938893903907228e-17,
+      "different_values": {
+        "mine": 74,
+        "theirs": 119
+      },
+      "names_sharing_a_value": {
+        "mine": 491,
+        "theirs": 463
+      },
+      "names_whose_rank_differs": 352,
+      "largest_move_in_rank": 7.0,
+      "correlation_of_the_two_ranks": 0.9999063263613508,
+      "most_the_rank_ic_could_differ": 0.013687486157012574
+    },
+    {
+      "month": "2024-04",
+      "names": 498,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 80,
+        "theirs": 121
+      },
+      "names_sharing_a_value": {
+        "mine": 480,
+        "theirs": 456
+      },
+      "names_whose_rank_differs": 322,
+      "largest_move_in_rank": 9.0,
+      "correlation_of_the_two_ranks": 0.9999015135886442,
+      "most_the_rank_ic_could_differ": 0.014034700663412206
+    },
+    {
+      "month": "2024-05",
+      "names": 496,
+      "largest_difference_in_value": 7.632783294297951e-17,
+      "different_values": {
+        "mine": 79,
+        "theirs": 121
+      },
+      "names_sharing_a_value": {
+        "mine": 479,
+        "theirs": 462
+      },
+      "names_whose_rank_differs": 308,
+      "largest_move_in_rank": 7.5,
+      "correlation_of_the_two_ranks": 0.9999055356906914,
+      "most_the_rank_ic_could_differ": 0.013745130723903288
+    }
+  ]
+}
