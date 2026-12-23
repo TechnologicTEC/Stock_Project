@@ -90,6 +90,12 @@ def test_section_6_says_what_the_lab_does_now():
     assert "A headline with no t has a p of 1 and is never left out" in text
 
 
+def test_section_6_4_says_what_tier_a_means_in_his_words():
+    """His ruling 4 of 23 Dec 2026 on WS-06's places, on his written approval: Section 6 is frozen, and nothing else of it moved."""
+    assert ("Tier A means the idea is a clear or likely predictor in Chen and Zimmermann's Open Source Asset Pricing (Delta, 23 Dec 2026)."
+            in _part("### 6.4 ", "### 6.5 "))
+
+
 def test_a_workstream_is_told_to_request_data_and_never_to_pull_it():
     """4.1, 4.2, 5.9, 5.10 and 4.20: Section 9 and prompt 11.2 say it as the rules do."""
     section, prompt = _part("## 9. ", "## 9A. "), _part("### 11.2 ", "### 11.3 ")

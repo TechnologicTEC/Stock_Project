@@ -10058,3 +10058,68 @@ the database's kind and file. 2.1 changed only how an address is printed.
   SQLAlchemy reads that as a letter and would open another file. It fails
   loudly and safely, and no folder of the project is named so.
   `research/lab0` is not changed.
+
+## 2026-12-23 (WS-06's 18 PLACES, from 2:10pm: his rulings; what each one changed)
+
+Branch `lead/ws06-rulings`, from GitHub's `main` (`36276fb`, pull request 4,
+WS-06's first). The places are in `workstreams/ws_06/HANDOFF.md`, by number.
+**His rulings, his words:**
+
+> 1. A workstream writes every feature so that a higher value is the one
+> predicted to do better. In a workstream's file the registry check refuses
+> any predicted sign but +1.
+> 2. Ties: change no figure. The report says in how many months equal values
+> cross the edge of a fifth.
+> 3. An entry close to a row already seen is allowed only if its definition
+> was committed before that row was seen. Otherwise it comes to me.
+> 4. Written approval for Section 6.4: "Tier A means the idea is a clear or
+> likely predictor in Chen and Zimmermann's Open Source Asset Pricing (Delta,
+> 23 Dec 2026)." Add it there, with a line in CHANGELOG.md.
+> 5. Low-risk features are judged on plain returns. A known limit, stated in
+> the findings report.
+> 6. One table in the skill of everything a feature is handed, and what it is
+> not.
+> 7. The lab gives features two ready-made tables, each held to its hash: SIC
+> codes, and SPY's closes. They need no request. The SIC table carries limit
+> WS00-L1 into the report. For SPY use the series that WS-06's
+> candidate_shapes.py used, and tell me whether it has dividends in it. If
+> this needs more than a new table, bring me the design first.
+> 8. No French factors in features.
+> 9, 15. Correct the times. 10, 11. RULES.md wins in research sessions, and
+> says so. 12. Make research/requests/ with a short README. 13. Correct the
+> literature report. 14. One line on pdftotext. 17. Add the definition and the
+> prior evidence to the template. 18. The table names the first month that has
+> a value.
+> 16. Speed. (a) A workstream may register a batch in one commit, build the
+> features in one or a few, then run them one at a time. (b) A commit that
+> changes only run files, registry results or notes runs a short set in the
+> hook: the registry check, the scans, the clock and the words. Any code
+> change, and the last commit of a session, runs all of it. Show me the set
+> and its time before you install it.
+
+And of the eight older places: "fix those that are only words. List any that
+need code or Section 6, with your suggestion, and wait."
+
+**SECTION 6.4 OF `PROGRAM.md` CHANGED, on his written approval (ruling 4):**
+one sentence, his, at the end of the Tier A line. Nothing else of Section 6
+is changed.
+
+**In the lab's code**
+- 1: `registry.check_file` names any predicted sign but the whole number 1 in
+  a workstream's file. The lead's files keep theirs. The harness's own door
+  (`registered`) still takes -1: the hook's check comes before it. One old
+  test registered a workstream's entry with -1; its case is now a +1 entry.
+- 2: `stats.ties_at_the_edges`, a count beside the fifths at each hold and
+  beside the turnover. No figure is worked out differently.
+- 18: each offset of the table of dates whose holds do not overlap says the
+  first month that has a value. The offsets do not move.
+- 7: `research/lab/feature_tables.py`. No new way in was needed: both are
+  panel tables, read through `view.table`, asked for by name
+  (`settings.lab_tables`). The harness makes them again from the files at the
+  run and refuses another table under either name. The universe tables' hashes
+  were in no committed file; they are now
+  (`workstreams/phase_2/results/feature_tables.json`), with their counts equal
+  to those of 12 Dec. **SPY's series has dividends in it**: it is the
+  total-return one (`Settings.spy_closes()`), and a feature's own closes have
+  none. On the real files both tables equal what `candidate_shapes.py` used,
+  value for value, in both indexes.
