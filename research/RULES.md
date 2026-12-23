@@ -20,6 +20,14 @@ and `research/PROGRAM.md` differ, ask. Moved here from the starter prompts on
   Tane's email, a path on this PC, usage figures, a session id or anything per
   account. Removing it in a later commit is not enough: stop and tell Tane
   before any push.
+- **No commit holds the owner's name, or anything else personal** (the owner,
+  23 Dec 2026): not its author, not its message, and not a line it adds. The
+  same goes for a pull request's title and description. Commits are made as
+  `Technologic`, with GitHub's no-reply address, set for this repository on
+  this PC: do not change it. A new line says "the owner", as in "(the owner,
+  23 Dec 2026)", and a starter prompt or a request says it too. Lines that
+  were on `main` before that day stay as they are unless the owner says
+  otherwise.
 - Do not switch the main folder's branch.
 - Phases 0 and 1 came before this rule: each was squashed into one commit on
   `main`. Their full branches are tagged locally, `research/phase-0-archive`

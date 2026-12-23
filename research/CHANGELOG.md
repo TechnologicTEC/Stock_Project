@@ -10225,3 +10225,19 @@ it is kept beside it as `pre-commit.before-23-dec-2026`.
   registered, and its words say what to build before it is run. It is in
   `RULES.md` and `HANDOFF.md` too.
 - 5: the line is at the top of Section 6.
+
+**THIS BRANCH'S COMMITS WERE REMADE** on 23 Dec 2026, from 4:07pm NZ, before
+the merge, on the owner's word: "Do not use my name in any commits. Just in
+general don't use any personal information about me". The rule is in `RULES.md`,
+"Where the work happens".
+- Changed: the author and committer of the 13 commits, their messages, and the
+  name in the lines they add. 78 lines differ between the old last commit and
+  the new, each by the name or by a commit's hash alone; the dates are kept.
+- The records above name the new hashes. **Two of the baseline's result files
+  still name `8f6ff50`**, the commit it was run from
+  (`rulings_23_dec_runlog_*.json` and `rulings_23_dec_compare.json`), and so
+  does the `repo_commit` of the third: they are results. It is `8e06265` now, and
+  the two differ in the name alone.
+- Two result files hold a script's own words, and lost the name there. No
+  figure in any result file is touched.
+- The hook was copied again, since its text held the name.
