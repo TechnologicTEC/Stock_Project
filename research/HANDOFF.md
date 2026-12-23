@@ -1,8 +1,9 @@
 # Research hand-over: what a Phase 2 workstream starts from
 
-Written 22 Dec 2026, from 6:22pm NZ (from the clock), by the lead session M2
-(the merge of Phase 1). It is written for a workstream session. It replaces
-the hand-over before it. The standing rules are `research/RULES.md`; the
+Written 22 Dec 2026 by the lead session M2 (the merge of Phase 1), and brought
+up to date on 23 Dec 2026, from 3:12pm NZ (from the clock), after WS-06's first
+entry and the owner's rulings on its 18 places. It is written for a workstream
+session. It replaces the hand-over before it. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
 
@@ -17,12 +18,14 @@ protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 > starts with one workstream, WS-06, alone: no second one starts until its
 > first entry has run on both indexes and I have seen it.
 
-**So only WS-06 runs now.** If you are the session of any other workstream,
-stop and ask Tane.
+**WS-06's first entry has run on both indexes and he has seen it** (23 Dec
+2026): WS06-REV1M, one-month reversal, is "not shown". He has not started a
+second workstream. If you are the session of any other than WS-06, stop and
+ask the owner.
 
-If you read this on `main`, Phase 1 is merged. It is one commit there. The
-commits that the records name by their short hash are on the lead's PC only,
-under a local tag that is never pushed: do not look for them.
+Phase 1 is one commit on `main`. The commits of Phase 1 that the records name
+by their short hash are on the lead's PC only, under a local tag that is never
+pushed: do not look for them. From Phase 2 on, every commit is on `main`.
 
 ## Where you start
 
@@ -49,8 +52,8 @@ under a local tag that is never pushed: do not look for them.
    has checked it, Tane pushes the branch, opens its pull request and merges
    it with a merge commit. Every commit on your branch becomes public that
    way (`RULES.md`, "Where the work happens", says what none may hold).
-6. WS-06 runs alone until its first entry has run on both indexes and Tane has
-   seen it. After that, at most two workstream sessions run at once.
+6. At most two workstream sessions run at once, and each starts on the owner's
+   word.
 
 ## What you start from
 
@@ -64,8 +67,8 @@ under a local tag that is never pushed: do not look for them.
   validation in each index. The lockbox, June 2024 on, is refused.
 - **The literature report** of your area, `research/literature/ws-XX-*.md`,
   and `methods.md`.
-- **The program's count of tests stands at 41**, all WS-00's. Each entry you
-  register adds to it, the failures included.
+- **The program's count of tests stands at 42**: 41 of WS-00's and WS-06's
+  first. Each entry you register adds to it, the failures included.
 
 **`WS00-H2016` has run: no re-run and no variation of any kind.** The S&P
 400's sector-neutral figure (t -2.06) gets no follow-up. `P1-KNOWN-NULL`, `-2`,
@@ -79,12 +82,16 @@ The order of work is the `evaluate-factor` skill
 (`.claude/skills/evaluate-factor/SKILL.md`). In short:
 
 1. **Register and commit** the entry in `research/registry/ws_XX.yaml`:
-   predicted sign, tier, noise seed in your range, status "pre-registered".
-   The harness refuses an entry whose tier, sign or seed was changed after its
-   first commit.
+   definition, prior evidence, predicted sign (always +1: a higher value is
+   the one predicted to do better), tier, noise seed in your range, status
+   "pre-registered". The harness refuses an entry whose tier, sign or seed was
+   changed after its first commit. A batch may be registered in one commit and
+   its features built in one or a few; the entries are then run one at a time.
 2. **Build the feature, test first.** It reads only the view it is handed, cut
-   off at its day. New data comes in as a table with a "date" column, the day
-   it became public, read through `view.table`.
+   off at its day. The skill has one table of everything that is, and is not.
+   SIC codes and SPY's closes are ready made and need no request. Other new
+   data comes in as a table with a "date" column, the day it became public,
+   read through `view.table`.
 3. **Run the S&P 500, commit its files, then run the S&P 400, commit its
    files.** The run's settings come from
    `research.lab.run_settings.for_index(index)` and are handed on unchanged.
@@ -98,32 +105,17 @@ The order of work is the `evaluate-factor` skill
 6. **Record the result in the entry in the report's own words, in quotes**
    (the S&P 400's clause holds a colon).
 
-**A worked example**: `P1-KNOWN-NULL-4`, run on 22 Dec 2026 on the merged code,
-by the skill to the letter (noise; a harness check; not shown, t -0.79; nothing
-follows from its figures). Its entry is in `registry/phase-1.yaml`
-(`harness_checks_added_22_dec_2026`), its feature in
-`research/lab/features/phase_1/`, its run script
-`research/workstreams/phase-1/known_null_4_run.py`, its test
-`tests/research/test_known_null_4.py`, and its six files in
-`research/workstreams/phase-1/results/`. Yours go in the `ws_XX` folders. A run
-took under five minutes in each index. **Where the skill's words and the code
-part**, seen while it was run (Tane rules on all eight places of
-`CHANGELOG.md`, 22 Dec, "RUN 2", together, once WS-06's first entry is done:
-his word, 23 Dec):
+**A worked example**: WS06-REV1M, run on 23 Dec 2026 by the skill to the letter.
+Its entry is in `registry/ws_06.yaml`, its feature
+`research/lab/features/ws_06/rev1m.py`, its run script
+`research/workstreams/ws_06/rev1m_run.py`, its test
+`tests/research/ws_06/test_rev1m.py`, and its six files in
+`research/workstreams/ws_06/results/`. Its runs took about 6 and a half minutes
+in the S&P 500 and 5 and a half in the S&P 400.
 
-- The skill does not say to set `RESEARCH_DATA_ROOT`; `RULES.md` does. Without
-  it a run in a worktree stops at once with `DataMissingError`.
-- The skill does not say where the feature's file goes: it is
-  `research/lab/features/ws_XX/` (Section 9).
-- The skill says a Tier A entry gives its reference, and that the Label's
-  workstream is written as the registry file writes it. No code checks either.
-  Write them right: the red team reads them.
-- The skill quotes the verdict and the clause in small letters; the report's
-  Markdown prints them in capitals ("NOT SHOWN", "YES"). Record them in small
-  letters, as step 13 does. The check reads them either way.
-- The skill says the record is written before any return is read; the record
-  says of itself "before any figure is computed". The first is what the code
-  does: the feature's values are made before the record.
+**One place where words and code part**: a run's record says of itself that it
+is written "before any figure is computed". It is written before any return is
+read; the feature's values are made before it. It waits for the owner's word.
 
 What stops you, and what to do:
 
@@ -145,14 +137,16 @@ pull request, and you merge `main` into your branch. After a stamp is cleared th
 and cleared".
 
 **Data you do not have**: you do not pull. Write a request in
-`research/requests/` (Section 9 says what it holds) and tell Tane.
+`research/requests/` (its README says how) and tell the owner.
 
 **The hook is the check.** It runs every research test at each commit, in
-your worktree, and refuses the commit on a failure. It takes about four
-minutes: 176 to 257 seconds at M2's commits, with nothing else running. The
-line is five minutes with one session and seven with two; a time over it goes
-in your log, and you tell the lead. Run nothing of your own beside a commit.
-On 22 Dec 2026 it read 2,420 passed, 3 skipped.
+your worktree, and refuses the commit on a failure. It takes three to four
+minutes: 185 to 244 seconds at WS-06's commits and 188 to 227 at the lead's, on
+23 Dec 2026. The line is five minutes with one session and seven with two; a
+time over it goes in your log, and you tell the lead. Run nothing of your own
+beside a commit. On 23 Dec 2026 it read 2,542 passed, 3 skipped. A short set for
+commits that hold only run files, registry results or notes is built and not
+installed: it waits for the owner's word.
 
 ## The scans that read your code
 
@@ -266,6 +260,22 @@ trick is a known limit; the red team and the lockbox hold against that")
 
 ## For the lead
 
+**What waits for the owner** (23 Dec 2026; `CHANGELOG.md`, "WS-06's 18 PLACES")
+- **The baseline after the lab's changes.** No figure moved. The rule as written
+  does not pass: it did not name the two fields of the engine pin, which he had
+  moved since Gate 1's run.
+- **The hook's short set.** On his yes: copy `research/lab/pre-commit.sh`, as
+  `git show` gives it, to the main folder's `.git/hooks/pre-commit`; then
+  `RULES.md`, the skill's step 1 and this note say that it is in force. A
+  branch without `research/lab/hook_set.py` still runs every test.
+- **Two older places that need code**: the words of a run's record, and whether
+  the registry check opens the reports of a harness check.
+
+**When the lab's code changes**, the baseline is run and compared the same way:
+`research/workstreams/phase_2/baseline_rulings_rerun.py` and
+`baseline_rulings_compare.py` are the pattern. A rule for it names the pin's
+fields. The baseline does not call the harness.
+
 **A run again** (his choice A, 14 Dec) and **a stamp cleared** (22 Dec) are
 blocks in a lead's file. `phase-2.yaml` does not exist yet: make it
 with the first of them, on a branch of the lead's own. It reaches `main` by
@@ -347,3 +357,32 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
   so it can fail on a package's new version when nothing here changed (item 19
   is the remedy). This PC's packages are older and are not upgraded without
   Tane's word. The hook on this PC is still the check at each commit.
+
+## A starter prompt for the next session, WS-06's
+
+```
+You are the session for WS-06: price-based signals. Follow research/RULES.md.
+Work only in the worktree .claude/worktrees/ws-06-price, on its branch, with
+RESEARCH_DATA_ROOT set to the main folder's research/data.
+
+First merge main into the branch: the owner's rulings on your 18 places are there
+(research/RULES.md, "Added on 23 Dec 2026", and the evaluate-factor skill).
+Then read research/RULES.md, research/HANDOFF.md, your own HANDOFF.md, the last
+entry of your LOG.md and CANDIDATES.md. Your notes on papers are now
+research/literature/ws-06-additions.md: put that right in your own files.
+
+WS06-REV1M is done (not shown) and is never run again. SIC codes and SPY's
+closes are ready made, so entries 5, 6, 11 and 13 can be built.
+
+FIRST, before any entry is registered: check the tier of every other entry that
+CANDIDATES.md calls A against Chen and Zimmermann's list, quoting its name
+there. One that is not on it is tier B. Bring me the table. Then STOP and wait
+for my word on which entries to register as a batch.
+
+THEN, on my word: register them in one commit, build their features tests
+first, and run them one at a time by the skill, each run's files committed
+before the next. No definition changes. If a run stops, a report is stamped, or
+a rule can't be followed as written, stop and bring it to me.
+
+At the end bring HANDOFF.md and LOG.md up to date and stop. No push.
+```

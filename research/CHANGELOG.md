@@ -10123,3 +10123,68 @@ is changed.
   total-return one (`Settings.spy_closes()`), and a feature's own closes have
   none. On the real files both tables equal what `candidate_shapes.py` used,
   value for value, in both indexes.
+
+**In the words**
+- 1, 2, 3, 4, 6, 7, 8, 16a and 17 are in the `evaluate-factor` skill, and in
+  the approved text it is held to; the table at the end of
+  `plans/evaluate-factor-skill-draft.md` traces each. The table of what a
+  feature is handed is held to the code by a test. It corrects WS-06's place
+  6: a feature is also handed the newest close as traded, the splits and the
+  filed figures.
+- 1, 3, 5, 7, 8, 10, 11, 14 and 16a are in `RULES.md`, "Added on 23 Dec 2026".
+  5 is also in the findings template (`PROGRAM.md` Section 8).
+- 12: `research/requests/README.md`. 13: `literature/ws-06-price.md`; the new
+  paper's record was checked at Crossref, and the dead link gives a 404.
+- 9 and 15, the times, in `HANDOFF.md`, as WS-06 and the lead measured them:
+  the hook 185 to 244 seconds at WS-06's commits and 188 to 227 at the lead's
+  on 23 Dec; a run about 6 and a half minutes in the S&P 500 and 5 and a half
+  in the S&P 400 (WS06-REV1M).
+
+**16b, THE HOOK'S SHORT SET: BUILT AND MEASURED, NOT INSTALLED.** It waits for
+his word. `research/lab/hook_set.py` picks the tests, and
+`research/lab/pre-commit.sh` is the hook's text.
+- The set: `test_lab_registry.py`, `test_lab_rule_scan.py`,
+  `test_lab_script_scan.py`, `test_lab_clock_check.py`, `test_the_words.py`
+  and `test_evaluate_factor_skill.py`. 284 tests: 31.4, 34.8 and 34.1 seconds
+  in three runs, where all of it took 188 to 227 that day.
+- It runs only where every file is a run file added to a `ws_XX` results
+  folder, a `ws_XX.yaml` in which entries' status, result and report path
+  alone differ, or a note. In any doubt, all of it. The last commit of a
+  session is read as the one that holds a hand-over.
+- Tried in a throwaway clone: a note went through in 33 seconds, and a time
+  ahead of the clock was refused. Of WS-06's seven commits, the two that hold
+  a run's files would have run the short set.
+
+**THE EIGHT OLDER PLACES (22 Dec, "RUN 2").** Fixed, being only words: 1, 2,
+3, 4, 5, 8, and 7's first two parts. **Two need code and wait for his word:**
+- **6.** The run's record says it is written "before any figure is computed".
+  The feature's values are made before it. The lead's suggestion: the text in
+  `harness.py` reads "before any return is read". Records already written stay.
+- **7, the third part.** The registry's check opens no report of a lead's
+  file, so a harness check's result is held to its reports by hand. The lead's
+  suggestion: open them for an entry marked `harness_check: true` and for no
+  other, when the next harness check is registered, and not before.
+
+None needs Section 6.
+
+**THE BASELINE: NO FIGURE MOVED. BY THE RULE AS THE LEAD WROTE IT, IT DOES NOT
+PASS.** Run once from a fresh worktree at `8e06265`, 3:11pm NZ, 34.8 s, exit
+code 0, no call (`workstreams/phase_2/results/rulings_23_dec_*`).
+- Against Gate 1's run of 22 Dec: 2,905 values, 2,902 equal. The commit stamp
+  differs, as it may, and so do `run/pinned_engine_tree` (`0a0be4787d8b` to
+  `a438fc0a9aac`) and `run/on_pinned_engine` (false to true).
+- Against the saved file: 2,905 values, 2,901 equal. The commit stamp, the two
+  engine fields he accepted on 22 Dec, and `run/pinned_engine_tree`.
+- **Why.** The pin was moved on his word on 22 Dec, after Gate 1's run, so both
+  earlier files name the old one. The lead's rule did not name the pin's
+  fields, and should have. It is not changed after the run.
+- Nothing else differs. S&P 500 +0.0275, t 1.81, 60 months; S&P 400 +0.0203, t
+  1.49, 59 months. The run's own check: 231 rows, 2,079 values, none differs.
+- This baseline does not call the harness, so the harness was compared too, on
+  the tests' made-up world, by a throwaway script: one report from the code of
+  `36276fb` and one from this branch's. 2,979 values, none changed and none
+  gone; what was added is the ties, the first months and the lab's tables.
+
+No entry was run again, no data was pulled, and no source was called but
+Crossref, for the paper, and the two links checked. The engine and
+`research/lab0` are not touched.

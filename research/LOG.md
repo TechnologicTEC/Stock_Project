@@ -1773,3 +1773,39 @@ written before it.
   holds what `RULES.md` keeps out. Its notes on papers are moved to
   `research/literature/ws-06-additions.md`; its own files still name the old
   place. Its own log and hand-over hold the rest.
+
+## 2026-12-23 · Lead · WS-06's 18 PLACES: The owner's rulings carried out; the hook's short set is built and waits for his word; the baseline's figures did not move, and by the rule as written it does not pass: his to rule on (from 2:10pm NZ, from the clock)
+
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-23, "WS-06's 18 PLACES", his
+words): the 18 rulings, with written approval for one sentence in Section 6.4.
+
+**Done** (branch `lead/ws06-rulings`; commit)
+- `33f0162` in a workstream's file the predicted sign is +1.
+- `693dde0` the report counts the months in which equal values cross the edge
+  of a fifth.
+- `ed9616f` the table of dates names the first month that has a value.
+- `78c65cb` two ready-made tables for features: SIC codes, and SPY's closes.
+- `fba38e6` Section 6.4: what Tier A means.
+- `233cb8e` the skill. `df70841` the rules, the requests folder, the findings
+  template, the literature report.
+- `1084049` the hook's short set, not installed.
+- `8e06265` the baseline's rule and runner, before the run.
+- The commit that holds this line: its results, the hand-over.
+
+**Numbers**
+- The baseline: 2,905 values. Against Gate 1's run, all equal but the commit
+  stamp and the two fields that name the engine pin, moved on his word since.
+- The short set: 284 tests, 31.4 to 34.8 seconds.
+
+**Went wrong**
+- The first commit was refused: an old test registered a sign of -1.
+- The baseline's rule did not name the pin's fields.
+
+**Waiting on the owner**
+- Does the baseline stand, with the pin's fields as he moved them?
+- The hook's short set: install it or not.
+- The two older places that need code.
+- His push, the pull request and its merge. Then WS-06's next session.
+
+**Blockers**
+- None for WS-06 once this is merged.
