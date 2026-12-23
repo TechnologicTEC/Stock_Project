@@ -160,3 +160,49 @@ where a dropped tag's loss falls mainly in 2016 to 2018.
 **5. The ten kept as they are** have both their meanings in the skill's table. **An
 entry that uses the level of interest_expense, short_term_investments or receivables
 gives the share of its values that came from each tag.**
+
+## 6. The lines that can never be below zero (the owner, 24 Dec 2026; the list committed before anything is built)
+
+The ruling: a figure below zero is blank in a line that cannot be below zero, as for two
+bases. "Only lines that can never be below zero are on it. Revenue, income, tax, cash flow,
+equity and retained earnings are not. A figure made from a blanked one is blank too." The
+list is settled on what each line means. The cases on file (`filed_slips.json`) were read
+only to test a meaning that was in doubt.
+
+**On it: 23 items**
+
+| Items | Why it cannot be below zero |
+|---|---|
+| capital_spending, dividends_paid, buybacks, debt_repaid | Each is money paid out, given as an amount |
+| shares_sold, debt_raised | Each is money received, given as an amount |
+| assets, current_assets, cash, short_term_investments, receivables, inventory, plant, goodwill | A thing owned is worth nothing at the least |
+| liabilities, current_liabilities, payables, short_term_borrowings, long_term_debt, long_term_debt_total | An amount owed. Issue costs are taken off what was borrowed, and are less than it |
+| preferred_stock | The par or stated value of shares in issue |
+| shares_engine_tag, shares_cover_page | A number of shares |
+
+**Not on it: 17 items**
+
+| Items | Why |
+|---|---|
+| revenue, gross_profit, operating_income, pretax_income, net_income, income_tax, operating_cash_flow, equity, retained_earnings | Named by the owner, or a profit |
+| cost_of_revenue, overheads, research_and_development, interest_expense | A cost can be a credit for a time, when a provision is put back, and interest is sometimes given net |
+| depreciation | One of its tags is net of accretion. Banks and insurers give it below zero and mean it (FNB, UBSI, W. R. Berkley) |
+| debt_due_in_a_year, current_debt_all | The next year's share of issue costs is taken off even where no debt falls due, so a small amount below zero can be right (Brocade, minus 0.2 million) |
+| minority_interest | Minority holders can owe their share of losses |
+
+**How it is read**
+- It holds for a figure as filed, one put together from pieces and one made from two
+  others. "Made from a blanked one" takes in the pieces: twelve months put together from a
+  year or a part of a year that is itself below zero, in a line on the list, are blank
+  whatever they add up to.
+- The value first made public decides. A later filing that puts it right does not undo the
+  blank, as no later filing undoes any figure.
+- Nothing fills the blank, and it is never read as zero. No line on the list is revenue, so
+  nothing stands in.
+- What is left below zero wrongly in a line not on the list is a known limit.
+
+**What is brought to the owner from the round that follows, said before it is run.** A check
+that fails; or a wrong figure above the materiality line of `RULES.md` (8 Dec 2026), which
+is read from prices, and a filed figure moves no price. So that the line can be crossed at
+all, a kind of wrong figure that touches more than 1% of an index's member months in any one
+item is brought too. The rest is written down as a known limit.
