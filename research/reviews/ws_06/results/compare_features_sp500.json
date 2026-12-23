@@ -1,0 +1,1401 @@
+{
+  "index": "sp500",
+  "months": [
+    "2016-01",
+    "2024-05",
+    101
+  ],
+  "tolerance": 1e-09,
+  "no_return_read": true,
+  "every_entry_agrees": true,
+  "each": {
+    "WS06-REV1M": {
+      "months": 99,
+      "first_month_mine": "2016-03",
+      "first_month_theirs": "2016-03",
+      "months_that_agree": 99,
+      "name_months": {
+        "mine": 49475,
+        "theirs": 49475,
+        "both": 49475,
+        "only_mine": 0,
+        "only_theirs": 0,
+        "first_only_mine": [],
+        "first_only_theirs": []
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "equal_to_the_last_digit": 49475,
+      "largest_difference": 0.0,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": true
+    },
+    "WS06-LOWVOL": {
+      "months": 88,
+      "first_month_mine": "2017-02",
+      "first_month_theirs": "2017-02",
+      "months_that_agree": 88,
+      "name_months": {
+        "mine": 43724,
+        "theirs": 43724,
+        "both": 43724,
+        "only_mine": 0,
+        "only_theirs": 0,
+        "first_only_mine": [],
+        "first_only_theirs": []
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "equal_to_the_last_digit": 15540,
+      "largest_difference": 1.3877787807814457e-17,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": true
+    },
+    "WS06-SEASON": {
+      "months": 88,
+      "first_month_mine": "2017-02",
+      "first_month_theirs": "2017-02",
+      "months_that_agree": 88,
+      "name_months": {
+        "mine": 43724,
+        "theirs": 43724,
+        "both": 43724,
+        "only_mine": 0,
+        "only_theirs": 0,
+        "first_only_mine": [],
+        "first_only_theirs": []
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "equal_to_the_last_digit": 43724,
+      "largest_difference": 0.0,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": true
+    },
+    "WS06-HIGH52": {
+      "months": 88,
+      "first_month_mine": "2017-02",
+      "first_month_theirs": "2017-02",
+      "months_that_agree": 88,
+      "name_months": {
+        "mine": 43724,
+        "theirs": 43724,
+        "both": 43724,
+        "only_mine": 0,
+        "only_theirs": 0,
+        "first_only_mine": [],
+        "first_only_theirs": []
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "equal_to_the_last_digit": 43724,
+      "largest_difference": 0.0,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": true
+    },
+    "WS06-REVIND": {
+      "months": 99,
+      "first_month_mine": "2016-03",
+      "first_month_theirs": "2016-03",
+      "months_that_agree": 99,
+      "name_months": {
+        "mine": 43422,
+        "theirs": 43422,
+        "both": 43422,
+        "only_mine": 0,
+        "only_theirs": 0,
+        "first_only_mine": [],
+        "first_only_theirs": []
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "equal_to_the_last_digit": 38223,
+      "largest_difference": 5.551115123125783e-17,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": true
+    },
+    "WS06-INDMOM": {
+      "months": 94,
+      "first_month_mine": "2016-08",
+      "first_month_theirs": "2016-08",
+      "months_that_agree": 94,
+      "name_months": {
+        "mine": 41160,
+        "theirs": 41160,
+        "both": 41160,
+        "only_mine": 0,
+        "only_theirs": 0,
+        "first_only_mine": [],
+        "first_only_theirs": []
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "equal_to_the_last_digit": 31303,
+      "largest_difference": 1.1102230246251565e-16,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": true
+    },
+    "WS06-GOLDEN": {
+      "months": 91,
+      "first_month_mine": "2016-11",
+      "first_month_theirs": "2016-11",
+      "months_that_agree": 91,
+      "name_months": {
+        "mine": 45283,
+        "theirs": 45283,
+        "both": 45283,
+        "only_mine": 0,
+        "only_theirs": 0,
+        "first_only_mine": [],
+        "first_only_theirs": []
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "equal_to_the_last_digit": 45283,
+      "largest_difference": 0.0,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": true
+    },
+    "WS06-RSI": {
+      "months": 96,
+      "first_month_mine": "2016-06",
+      "first_month_theirs": "2016-06",
+      "months_that_agree": 96,
+      "name_months": {
+        "mine": 47896,
+        "theirs": 47896,
+        "both": 47896,
+        "only_mine": 0,
+        "only_theirs": 0,
+        "first_only_mine": [],
+        "first_only_theirs": []
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "equal_to_the_last_digit": 47896,
+      "largest_difference": 0.0,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": true
+    },
+    "WS06-MACD": {
+      "months": 96,
+      "first_month_mine": "2016-06",
+      "first_month_theirs": "2016-06",
+      "months_that_agree": 96,
+      "name_months": {
+        "mine": 47896,
+        "theirs": 47896,
+        "both": 47896,
+        "only_mine": 0,
+        "only_theirs": 0,
+        "first_only_mine": [],
+        "first_only_theirs": []
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "equal_to_the_last_digit": 47896,
+      "largest_difference": 0.0,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": true
+    },
+    "WS06-BOLL": {
+      "months": 99,
+      "first_month_mine": "2016-03",
+      "first_month_theirs": "2016-03",
+      "months_that_agree": 99,
+      "name_months": {
+        "mine": 49487,
+        "theirs": 49487,
+        "both": 49487,
+        "only_mine": 0,
+        "only_theirs": 0,
+        "first_only_mine": [],
+        "first_only_theirs": []
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "equal_to_the_last_digit": 49487,
+      "largest_difference": 0.0,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": true
+    },
+    "WS06-LOWIVOL": {
+      "months": 100,
+      "first_month_mine": "2016-02",
+      "first_month_theirs": "2016-02",
+      "months_that_agree": 100,
+      "name_months": {
+        "mine": 49998,
+        "theirs": 49998,
+        "both": 49998,
+        "only_mine": 0,
+        "only_theirs": 0,
+        "first_only_mine": [],
+        "first_only_theirs": []
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "equal_to_the_last_digit": 34874,
+      "largest_difference": 2.7755575615628914e-17,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": true
+    },
+    "WS06-STEADY": {
+      "months": 88,
+      "first_month_mine": "2017-02",
+      "first_month_theirs": "2017-02",
+      "months_that_agree": 88,
+      "name_months": {
+        "mine": 43724,
+        "theirs": 43724,
+        "both": 43724,
+        "only_mine": 0,
+        "only_theirs": 0,
+        "first_only_mine": [],
+        "first_only_theirs": []
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "equal_to_the_last_digit": 5451,
+      "largest_difference": 8.326672684688674e-17,
+      "lowest_rank_correlation": 0.9997755703776585,
+      "agrees": true
+    },
+    "WS06-RESMOM": {
+      "months": 64,
+      "first_month_mine": "2019-02",
+      "first_month_theirs": "2019-02",
+      "months_that_agree": 64,
+      "name_months": {
+        "mine": 31424,
+        "theirs": 31424,
+        "both": 31424,
+        "only_mine": 0,
+        "only_theirs": 0,
+        "first_only_mine": [],
+        "first_only_theirs": []
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "equal_to_the_last_digit": 2366,
+      "largest_difference": 2.842170943040401e-14,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": true
+    }
+  },
+  "the_as_of_day": {
+    "months": 101,
+    "every_as_of_is_the_market_day_before_entry": true,
+    "every_as_of_is_in_the_month_before": true,
+    "months_with_a_close_after_the_as_of_day": 0,
+    "by_month": [
+      {
+        "month": "2016-01",
+        "as_of": "2015-12-31",
+        "entry": "2016-01-04",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": null,
+        "a_close_after_the_as_of_day": false,
+        "names": 504
+      },
+      {
+        "month": "2016-02",
+        "as_of": "2016-01-29",
+        "entry": "2016-02-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2016-01-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 504
+      },
+      {
+        "month": "2016-03",
+        "as_of": "2016-02-29",
+        "entry": "2016-03-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2016-02-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 504
+      },
+      {
+        "month": "2016-04",
+        "as_of": "2016-03-31",
+        "entry": "2016-04-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2016-03-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 504
+      },
+      {
+        "month": "2016-05",
+        "as_of": "2016-04-29",
+        "entry": "2016-05-02",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2016-04-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2016-06",
+        "as_of": "2016-05-31",
+        "entry": "2016-06-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2016-05-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2016-07",
+        "as_of": "2016-06-30",
+        "entry": "2016-07-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2016-06-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2016-08",
+        "as_of": "2016-07-29",
+        "entry": "2016-08-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2016-07-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2016-09",
+        "as_of": "2016-08-31",
+        "entry": "2016-09-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2016-08-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2016-10",
+        "as_of": "2016-09-30",
+        "entry": "2016-10-03",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2016-09-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2016-11",
+        "as_of": "2016-10-31",
+        "entry": "2016-11-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2016-10-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2016-12",
+        "as_of": "2016-11-30",
+        "entry": "2016-12-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2016-11-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2017-01",
+        "as_of": "2016-12-30",
+        "entry": "2017-01-03",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2016-12-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2017-02",
+        "as_of": "2017-01-31",
+        "entry": "2017-02-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2017-01-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2017-03",
+        "as_of": "2017-02-28",
+        "entry": "2017-03-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2017-02-28",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2017-04",
+        "as_of": "2017-03-31",
+        "entry": "2017-04-03",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2017-03-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2017-05",
+        "as_of": "2017-04-28",
+        "entry": "2017-05-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2017-04-28",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2017-06",
+        "as_of": "2017-05-31",
+        "entry": "2017-06-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2017-05-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2017-07",
+        "as_of": "2017-06-30",
+        "entry": "2017-07-03",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2017-06-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2017-08",
+        "as_of": "2017-07-31",
+        "entry": "2017-08-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2017-07-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2017-09",
+        "as_of": "2017-08-31",
+        "entry": "2017-09-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2017-08-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2017-10",
+        "as_of": "2017-09-29",
+        "entry": "2017-10-02",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2017-09-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2017-11",
+        "as_of": "2017-10-31",
+        "entry": "2017-11-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2017-10-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2017-12",
+        "as_of": "2017-11-30",
+        "entry": "2017-12-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2017-11-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2018-01",
+        "as_of": "2017-12-29",
+        "entry": "2018-01-02",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2017-12-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2018-02",
+        "as_of": "2018-01-31",
+        "entry": "2018-02-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2018-01-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2018-03",
+        "as_of": "2018-02-28",
+        "entry": "2018-03-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2018-02-28",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2018-04",
+        "as_of": "2018-03-29",
+        "entry": "2018-04-02",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2018-03-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2018-05",
+        "as_of": "2018-04-30",
+        "entry": "2018-05-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2018-04-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2018-06",
+        "as_of": "2018-05-31",
+        "entry": "2018-06-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2018-05-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2018-07",
+        "as_of": "2018-06-29",
+        "entry": "2018-07-02",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2018-06-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2018-08",
+        "as_of": "2018-07-31",
+        "entry": "2018-08-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2018-07-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2018-09",
+        "as_of": "2018-08-31",
+        "entry": "2018-09-04",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2018-08-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2018-10",
+        "as_of": "2018-09-28",
+        "entry": "2018-10-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2018-09-28",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2018-11",
+        "as_of": "2018-10-31",
+        "entry": "2018-11-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2018-10-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2018-12",
+        "as_of": "2018-11-30",
+        "entry": "2018-12-03",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2018-11-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2019-01",
+        "as_of": "2018-12-31",
+        "entry": "2019-01-02",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2018-12-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2019-02",
+        "as_of": "2019-01-31",
+        "entry": "2019-02-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2019-01-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2019-03",
+        "as_of": "2019-02-28",
+        "entry": "2019-03-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2019-02-28",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2019-04",
+        "as_of": "2019-03-29",
+        "entry": "2019-04-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2019-03-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2019-05",
+        "as_of": "2019-04-30",
+        "entry": "2019-05-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2019-04-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2019-06",
+        "as_of": "2019-05-31",
+        "entry": "2019-06-03",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2019-05-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2019-07",
+        "as_of": "2019-06-28",
+        "entry": "2019-07-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2019-06-28",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2019-08",
+        "as_of": "2019-07-31",
+        "entry": "2019-08-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2019-07-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2019-09",
+        "as_of": "2019-08-30",
+        "entry": "2019-09-03",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2019-08-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2019-10",
+        "as_of": "2019-09-30",
+        "entry": "2019-10-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2019-09-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2019-11",
+        "as_of": "2019-10-31",
+        "entry": "2019-11-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2019-10-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2019-12",
+        "as_of": "2019-11-29",
+        "entry": "2019-12-02",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2019-11-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2020-01",
+        "as_of": "2019-12-31",
+        "entry": "2020-01-02",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2019-12-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2020-02",
+        "as_of": "2020-01-31",
+        "entry": "2020-02-03",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2020-01-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2020-03",
+        "as_of": "2020-02-28",
+        "entry": "2020-03-02",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2020-02-28",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2020-04",
+        "as_of": "2020-03-31",
+        "entry": "2020-04-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2020-03-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2020-05",
+        "as_of": "2020-04-30",
+        "entry": "2020-05-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2020-04-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2020-06",
+        "as_of": "2020-05-29",
+        "entry": "2020-06-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2020-05-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2020-07",
+        "as_of": "2020-06-30",
+        "entry": "2020-07-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2020-06-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2020-08",
+        "as_of": "2020-07-31",
+        "entry": "2020-08-03",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2020-07-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2020-09",
+        "as_of": "2020-08-31",
+        "entry": "2020-09-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2020-08-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2020-10",
+        "as_of": "2020-09-30",
+        "entry": "2020-10-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2020-09-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2020-11",
+        "as_of": "2020-10-30",
+        "entry": "2020-11-02",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2020-10-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2020-12",
+        "as_of": "2020-11-30",
+        "entry": "2020-12-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2020-11-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2021-01",
+        "as_of": "2020-12-31",
+        "entry": "2021-01-04",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2020-12-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2021-02",
+        "as_of": "2021-01-29",
+        "entry": "2021-02-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2021-01-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2021-03",
+        "as_of": "2021-02-26",
+        "entry": "2021-03-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2021-02-26",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2021-04",
+        "as_of": "2021-03-31",
+        "entry": "2021-04-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2021-03-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2021-05",
+        "as_of": "2021-04-30",
+        "entry": "2021-05-03",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2021-04-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2021-06",
+        "as_of": "2021-05-28",
+        "entry": "2021-06-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2021-05-28",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2021-07",
+        "as_of": "2021-06-30",
+        "entry": "2021-07-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2021-06-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2021-08",
+        "as_of": "2021-07-30",
+        "entry": "2021-08-02",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2021-07-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2021-09",
+        "as_of": "2021-08-31",
+        "entry": "2021-09-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2021-08-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2021-10",
+        "as_of": "2021-09-30",
+        "entry": "2021-10-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2021-09-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2021-11",
+        "as_of": "2021-10-29",
+        "entry": "2021-11-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2021-10-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2021-12",
+        "as_of": "2021-11-30",
+        "entry": "2021-12-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2021-11-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2022-01",
+        "as_of": "2021-12-31",
+        "entry": "2022-01-03",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2021-12-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2022-02",
+        "as_of": "2022-01-31",
+        "entry": "2022-02-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2022-01-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2022-03",
+        "as_of": "2022-02-28",
+        "entry": "2022-03-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2022-02-28",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2022-04",
+        "as_of": "2022-03-31",
+        "entry": "2022-04-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2022-03-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 505
+      },
+      {
+        "month": "2022-05",
+        "as_of": "2022-04-29",
+        "entry": "2022-05-02",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2022-04-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 504
+      },
+      {
+        "month": "2022-06",
+        "as_of": "2022-05-31",
+        "entry": "2022-06-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2022-05-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 504
+      },
+      {
+        "month": "2022-07",
+        "as_of": "2022-06-30",
+        "entry": "2022-07-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2022-06-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2022-08",
+        "as_of": "2022-07-29",
+        "entry": "2022-08-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2022-07-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2022-09",
+        "as_of": "2022-08-31",
+        "entry": "2022-09-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2022-08-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2022-10",
+        "as_of": "2022-09-30",
+        "entry": "2022-10-03",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2022-09-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2022-11",
+        "as_of": "2022-10-31",
+        "entry": "2022-11-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2022-10-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2022-12",
+        "as_of": "2022-11-30",
+        "entry": "2022-12-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2022-11-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2023-01",
+        "as_of": "2022-12-30",
+        "entry": "2023-01-03",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2022-12-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2023-02",
+        "as_of": "2023-01-31",
+        "entry": "2023-02-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2023-01-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2023-03",
+        "as_of": "2023-02-28",
+        "entry": "2023-03-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2023-02-28",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2023-04",
+        "as_of": "2023-03-31",
+        "entry": "2023-04-03",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2023-03-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2023-05",
+        "as_of": "2023-04-28",
+        "entry": "2023-05-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2023-04-28",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2023-06",
+        "as_of": "2023-05-31",
+        "entry": "2023-06-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2023-05-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2023-07",
+        "as_of": "2023-06-30",
+        "entry": "2023-07-03",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2023-06-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2023-08",
+        "as_of": "2023-07-31",
+        "entry": "2023-08-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2023-07-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2023-09",
+        "as_of": "2023-08-31",
+        "entry": "2023-09-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2023-08-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2023-10",
+        "as_of": "2023-09-29",
+        "entry": "2023-10-02",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2023-09-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2023-11",
+        "as_of": "2023-10-31",
+        "entry": "2023-11-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2023-10-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2023-12",
+        "as_of": "2023-11-30",
+        "entry": "2023-12-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2023-11-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2024-01",
+        "as_of": "2023-12-29",
+        "entry": "2024-01-02",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2023-12-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2024-02",
+        "as_of": "2024-01-31",
+        "entry": "2024-02-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2024-01-31",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2024-03",
+        "as_of": "2024-02-29",
+        "entry": "2024-03-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2024-02-29",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2024-04",
+        "as_of": "2024-03-28",
+        "entry": "2024-04-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2024-03-28",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      },
+      {
+        "month": "2024-05",
+        "as_of": "2024-04-30",
+        "entry": "2024-05-01",
+        "as_of_is_the_market_day_before_entry": true,
+        "as_of_is_in_the_month_before": true,
+        "newest_close_handed": "2024-04-30",
+        "a_close_after_the_as_of_day": false,
+        "names": 503
+      }
+    ]
+  },
+  "seasons_month": {
+    "against": {
+      "as registered": {
+        "months": 88,
+        "months_that_agree": 88,
+        "mean_rank_correlation_with_the_workstreams": 1.0,
+        "lowest": 0.9999999999999998,
+        "highest": 1.0
+      },
+      "shifted +1 (one month earlier)": {
+        "months": 88,
+        "months_that_agree": 0,
+        "mean_rank_correlation_with_the_workstreams": -0.027137012576349498,
+        "lowest": -0.43978527105611,
+        "highest": 0.36564581428758003
+      },
+      "shifted -1 (one month later)": {
+        "months": 89,
+        "months_that_agree": 0,
+        "mean_rank_correlation_with_the_workstreams": -0.026082544641749094,
+        "lowest": -0.44018373385372744,
+        "highest": 0.3647802961045746
+      }
+    },
+    "example": {
+      "month": "2020-06",
+      "as_of": "2020-05-29",
+      "entry": "2020-06-01",
+      "names": [
+        {
+          "key": "A",
+          "mine": 0.11364653243847878,
+          "theirs": 0.11364653243847878,
+          "11 months before": {
+            "day": "2019-06-28",
+            "close": 74.67
+          },
+          "12 months before": {
+            "day": "2019-05-31",
+            "close": 67.05
+          }
+        },
+        {
+          "key": "AAL",
+          "mine": 0.1975762027175909,
+          "theirs": 0.1975762027175909,
+          "11 months before": {
+            "day": "2019-06-28",
+            "close": 32.61
+          },
+          "12 months before": {
+            "day": "2019-05-31",
+            "close": 27.23
+          }
+        },
+        {
+          "key": "AAP",
+          "mine": -0.005548387096774299,
+          "theirs": -0.005548387096774299,
+          "11 months before": {
+            "day": "2019-06-28",
+            "close": 154.14
+          },
+          "12 months before": {
+            "day": "2019-05-31",
+            "close": 155.0
+          }
+        },
+        {
+          "key": "AAPL",
+          "mine": 0.13045464930317552,
+          "theirs": 0.13045464930317552,
+          "11 months before": {
+            "day": "2019-06-28",
+            "close": 49.48
+          },
+          "12 months before": {
+            "day": "2019-05-31",
+            "close": 43.77
+          }
+        },
+        {
+          "key": "ABBV",
+          "mine": -0.05201407899882671,
+          "theirs": -0.05201407899882671,
+          "11 months before": {
+            "day": "2019-06-28",
+            "close": 72.72
+          },
+          "12 months before": {
+            "day": "2019-05-31",
+            "close": 76.71
+          }
+        }
+      ]
+    }
+  }
+}

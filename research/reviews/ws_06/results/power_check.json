@@ -1,0 +1,3779 @@
+{
+  "what": "report 02a's figures worked out another way from the recorded months and bars; the method and the rule are this script's own text",
+  "no_return_read": true,
+  "the_reports_result_read_at": "039086e",
+  "seed": 6062026,
+  "draws": {
+    "normal": 200000,
+    "recorded_months": 20000
+  },
+  "the_main_table_comes_back": true,
+  "the_main_table": [
+    {
+      "true_ic": 0.01,
+      "column": "A formula",
+      "the_report_prints": [
+        5.0,
+        3.6,
+        6.4
+      ],
+      "this_script": [
+        5.0,
+        3.6,
+        6.4
+      ],
+      "comes_back": true
+    },
+    {
+      "true_ic": 0.01,
+      "column": "A recorded",
+      "the_report_prints": [
+        1.7,
+        0.3,
+        8.5
+      ],
+      "this_script": [
+        1.6,
+        0.3,
+        9.1
+      ],
+      "comes_back": true
+    },
+    {
+      "true_ic": 0.01,
+      "column": "B formula",
+      "the_report_prints": [
+        0.5,
+        0.4,
+        0.8
+      ],
+      "this_script": [
+        0.5,
+        0.4,
+        0.8
+      ],
+      "comes_back": true
+    },
+    {
+      "true_ic": 0.01,
+      "column": "B recorded",
+      "the_report_prints": [
+        0.1,
+        0.0,
+        1.7
+      ],
+      "this_script": [
+        0.1,
+        0.0,
+        1.8
+      ],
+      "comes_back": true
+    },
+    {
+      "true_ic": 0.02,
+      "column": "A formula",
+      "the_report_prints": [
+        14.0,
+        7.4,
+        21.9
+      ],
+      "this_script": [
+        14.0,
+        7.4,
+        21.9
+      ],
+      "comes_back": true
+    },
+    {
+      "true_ic": 0.02,
+      "column": "A recorded",
+      "the_report_prints": [
+        8.7,
+        1.9,
+        18.7
+      ],
+      "this_script": [
+        8.1,
+        1.9,
+        19.1
+      ],
+      "comes_back": true
+    },
+    {
+      "true_ic": 0.02,
+      "column": "B formula",
+      "the_report_prints": [
+        2.0,
+        1.0,
+        4.3
+      ],
+      "this_script": [
+        2.0,
+        1.0,
+        4.3
+      ],
+      "comes_back": true
+    },
+    {
+      "true_ic": 0.02,
+      "column": "B recorded",
+      "the_report_prints": [
+        0.8,
+        0.1,
+        4.4
+      ],
+      "this_script": [
+        0.8,
+        0.0,
+        4.9
+      ],
+      "comes_back": true
+    },
+    {
+      "true_ic": 0.03,
+      "column": "A formula",
+      "the_report_prints": [
+        30.8,
+        13.8,
+        48.7
+      ],
+      "this_script": [
+        30.8,
+        13.8,
+        48.7
+      ],
+      "comes_back": true
+    },
+    {
+      "true_ic": 0.03,
+      "column": "A recorded",
+      "the_report_prints": [
+        22.9,
+        7.9,
+        48.7
+      ],
+      "this_script": [
+        23.6,
+        7.7,
+        48.9
+      ],
+      "comes_back": true
+    },
+    {
+      "true_ic": 0.03,
+      "column": "B formula",
+      "the_report_prints": [
+        6.9,
+        2.4,
+        16.3
+      ],
+      "this_script": [
+        6.9,
+        2.4,
+        16.3
+      ],
+      "comes_back": true
+    },
+    {
+      "true_ic": 0.03,
+      "column": "B recorded",
+      "the_report_prints": [
+        3.6,
+        0.3,
+        11.0
+      ],
+      "this_script": [
+        3.4,
+        0.3,
+        11.2
+      ],
+      "comes_back": true
+    },
+    {
+      "true_ic": 0.05,
+      "column": "A formula",
+      "the_report_prints": [
+        73.9,
+        35.0,
+        92.8
+      ],
+      "this_script": [
+        73.9,
+        35.0,
+        92.8
+      ],
+      "comes_back": true
+    },
+    {
+      "true_ic": 0.05,
+      "column": "A recorded",
+      "the_report_prints": [
+        74.4,
+        36.5,
+        98.0
+      ],
+      "this_script": [
+        74.8,
+        36.8,
+        98.0
+      ],
+      "comes_back": true
+    },
+    {
+      "true_ic": 0.05,
+      "column": "B formula",
+      "the_report_prints": [
+        36.6,
+        10.1,
+        68.7
+      ],
+      "this_script": [
+        36.6,
+        10.1,
+        68.7
+      ],
+      "comes_back": true
+    },
+    {
+      "true_ic": 0.05,
+      "column": "B recorded",
+      "the_report_prints": [
+        30.6,
+        7.7,
+        75.5
+      ],
+      "this_script": [
+        31.0,
+        7.4,
+        75.0
+      ],
+      "comes_back": true
+    }
+  ],
+  "largest_gap_from_the_reports_own_figure_by_formula_any_entry": 1.532107773982716e-14,
+  "what_an_entry_needs": [
+    {
+      "what": "50% A",
+      "the_report_prints": [
+        0.039,
+        0.03,
+        0.061
+      ],
+      "this_script": [
+        0.039,
+        0.03,
+        0.061
+      ],
+      "comes_back": true
+    },
+    {
+      "what": "80% A",
+      "the_report_prints": [
+        0.054,
+        0.042,
+        0.085
+      ],
+      "this_script": [
+        0.054,
+        0.042,
+        0.085
+      ],
+      "comes_back": true
+    },
+    {
+      "what": "50% B",
+      "the_report_prints": [
+        0.056,
+        0.043,
+        0.087
+      ],
+      "this_script": [
+        0.056,
+        0.043,
+        0.087
+      ],
+      "comes_back": true
+    },
+    {
+      "what": "80% B",
+      "the_report_prints": [
+        0.071,
+        0.055,
+        0.111
+      ],
+      "this_script": [
+        0.071,
+        0.055,
+        0.111
+      ],
+      "comes_back": true
+    }
+  ],
+  "a_calmer_signal": {
+    "bars_used": {
+      "A": 2.227320688890665,
+      "B": 3.1817171897918732
+    },
+    "median_bars_of_the_13": {
+      "A": 2.227320688890665,
+      "B": 3.1817171897918732
+    },
+    "each": {
+      "composite": {
+        "this_script": [
+          0.125,
+          27,
+          58,
+          23,
+          0.038,
+          0.05
+        ],
+        "the_report_prints": [
+          0.125,
+          27,
+          58,
+          23,
+          0.038,
+          0.05
+        ],
+        "comes_back": true
+      },
+      "valuation": {
+        "this_script": [
+          0.169,
+          15,
+          33,
+          9,
+          0.052,
+          0.068
+        ],
+        "the_report_prints": [
+          0.169,
+          16,
+          34,
+          9,
+          0.052,
+          0.068
+        ],
+        "comes_back": false
+      },
+      "growth": {
+        "this_script": [
+          0.142,
+          21,
+          46,
+          15,
+          0.044,
+          0.057
+        ],
+        "the_report_prints": [
+          0.143,
+          21,
+          46,
+          15,
+          0.044,
+          0.057
+        ],
+        "comes_back": false
+      },
+      "profitability": {
+        "this_script": [
+          0.118,
+          31,
+          63,
+          28,
+          0.036,
+          0.047
+        ],
+        "the_report_prints": [
+          0.118,
+          31,
+          63,
+          28,
+          0.036,
+          0.047
+        ],
+        "comes_back": true
+      },
+      "momentum": {
+        "this_script": [
+          0.205,
+          11,
+          23,
+          5,
+          0.063,
+          0.082
+        ],
+        "the_report_prints": [
+          0.205,
+          11,
+          23,
+          5,
+          0.063,
+          0.082
+        ],
+        "comes_back": true
+      }
+    }
+  },
+  "spread_of_the_13": {
+    "middle": 0.17133848324780612,
+    "lowest": 0.1317277992502531,
+    "highest": 0.26253559247789093
+  },
+  "entries_whose_months_correlate_below_zero_with_the_month_before": 8,
+  "correlation_of_the_two_indexes_months": {
+    "middle": 0.8371655282951185,
+    "lowest": 0.7251283305504818,
+    "highest": 0.929251788888698
+  },
+  "over_the_13": {
+    "0.0": {
+      "A formula": {
+        "middle": 0.01425341473606898,
+        "lowest": 0.011661957231464168,
+        "highest": 0.02307692198003737
+      },
+      "B formula": {
+        "middle": 0.0009892508525630526,
+        "lowest": 0.0007077610299660659,
+        "highest": 0.002500000000000003
+      },
+      "A drawn normal": {
+        "middle": 0.013905,
+        "lowest": 0.01146,
+        "highest": 0.023505
+      },
+      "B drawn normal": {
+        "middle": 0.000995,
+        "lowest": 0.000615,
+        "highest": 0.00252
+      },
+      "A recorded, one month at a time": {
+        "middle": 0.01455,
+        "lowest": 0.0104,
+        "highest": 0.02085
+      },
+      "B recorded, one month at a time": {
+        "middle": 0.0009,
+        "lowest": 0.00035,
+        "highest": 0.0023
+      },
+      "A recorded, circular blocks of 3": {
+        "middle": 0.00945,
+        "lowest": 0.00275,
+        "highest": 0.0247
+      },
+      "B recorded, circular blocks of 3": {
+        "middle": 0.00045,
+        "lowest": 0.0,
+        "highest": 0.00195
+      },
+      "A recorded, circular blocks of 6": {
+        "middle": 0.00435,
+        "lowest": 0.0002,
+        "highest": 0.03675
+      },
+      "B recorded, circular blocks of 6": {
+        "middle": 0.00015,
+        "lowest": 0.0,
+        "highest": 0.0053
+      },
+      "A recorded, circular blocks of 12": {
+        "middle": 0.0037,
+        "lowest": 0.0,
+        "highest": 0.02275
+      },
+      "B recorded, circular blocks of 12": {
+        "middle": 0.0001,
+        "lowest": 0.0,
+        "highest": 0.00255
+      },
+      "A recorded, stationary, 6 on average": {
+        "middle": 0.0041,
+        "lowest": 0.00035,
+        "highest": 0.0268
+      },
+      "B recorded, stationary, 6 on average": {
+        "middle": 0.00015,
+        "lowest": 0.0,
+        "highest": 0.00275
+      },
+      "A and a lone FDR discovery": {
+        "middle": 0.0009259259259258956,
+        "lowest": 0.0009259259259258728,
+        "highest": 0.0009259259259259062
+      },
+      "bar_A": {
+        "middle": 0.0139,
+        "lowest": 0.012,
+        "highest": 0.0231
+      },
+      "rule_A": {
+        "middle": 0.0133,
+        "lowest": 0.01155,
+        "highest": 0.02245
+      },
+      "bar_B": {
+        "middle": 0.0009,
+        "lowest": 0.0004,
+        "highest": 0.00225
+      },
+      "rule_B": {
+        "middle": 0.0008,
+        "lowest": 0.00035,
+        "highest": 0.0018
+      }
+    },
+    "0.01": {
+      "A formula": {
+        "middle": 0.0502169916926261,
+        "lowest": 0.03621079450636898,
+        "highest": 0.06392837908723066
+      },
+      "B formula": {
+        "middle": 0.004819720149859963,
+        "lowest": 0.0038335786899647843,
+        "highest": 0.008163026956559594
+      },
+      "A drawn normal": {
+        "middle": 0.05124,
+        "lowest": 0.036085,
+        "highest": 0.063695
+      },
+      "B drawn normal": {
+        "middle": 0.00489,
+        "lowest": 0.00402,
+        "highest": 0.00799
+      },
+      "A recorded, one month at a time": {
+        "middle": 0.0528,
+        "lowest": 0.037,
+        "highest": 0.0614
+      },
+      "B recorded, one month at a time": {
+        "middle": 0.0058,
+        "lowest": 0.0045,
+        "highest": 0.0096
+      },
+      "A recorded, circular blocks of 3": {
+        "middle": 0.03265,
+        "lowest": 0.01435,
+        "highest": 0.07415
+      },
+      "B recorded, circular blocks of 3": {
+        "middle": 0.00245,
+        "lowest": 0.0006,
+        "highest": 0.01065
+      },
+      "A recorded, circular blocks of 6": {
+        "middle": 0.01635,
+        "lowest": 0.0029,
+        "highest": 0.09075
+      },
+      "B recorded, circular blocks of 6": {
+        "middle": 0.0006,
+        "lowest": 5e-05,
+        "highest": 0.01795
+      },
+      "A recorded, circular blocks of 12": {
+        "middle": 0.0242,
+        "lowest": 0.0005,
+        "highest": 0.06515
+      },
+      "B recorded, circular blocks of 12": {
+        "middle": 0.00115,
+        "lowest": 0.0,
+        "highest": 0.0082
+      },
+      "A recorded, stationary, 6 on average": {
+        "middle": 0.02575,
+        "lowest": 0.00405,
+        "highest": 0.0731
+      },
+      "B recorded, stationary, 6 on average": {
+        "middle": 0.00125,
+        "lowest": 0.0,
+        "highest": 0.01025
+      },
+      "A and a lone FDR discovery": {
+        "middle": 0.0053989387510387675,
+        "lowest": 0.002842038880917176,
+        "highest": 0.008748570415438747
+      },
+      "bar_A": {
+        "middle": 0.05085,
+        "lowest": 0.036,
+        "highest": 0.06325
+      },
+      "rule_A": {
+        "middle": 0.0491,
+        "lowest": 0.03495,
+        "highest": 0.06125
+      },
+      "bar_B": {
+        "middle": 0.00455,
+        "lowest": 0.0039,
+        "highest": 0.00825
+      },
+      "rule_B": {
+        "middle": 0.0044,
+        "lowest": 0.00355,
+        "highest": 0.00725
+      }
+    },
+    "0.02": {
+      "A formula": {
+        "middle": 0.14031078171903272,
+        "lowest": 0.07438835031677188,
+        "highest": 0.21852440721641925
+      },
+      "B formula": {
+        "middle": 0.020236337551731313,
+        "lowest": 0.010217043302306586,
+        "highest": 0.04275155628450233
+      },
+      "A drawn normal": {
+        "middle": 0.141115,
+        "lowest": 0.074465,
+        "highest": 0.21834
+      },
+      "B drawn normal": {
+        "middle": 0.01998,
+        "lowest": 0.0104,
+        "highest": 0.04258
+      },
+      "A recorded, one month at a time": {
+        "middle": 0.14395,
+        "lowest": 0.0825,
+        "highest": 0.2146
+      },
+      "B recorded, one month at a time": {
+        "middle": 0.02285,
+        "lowest": 0.0138,
+        "highest": 0.0428
+      },
+      "A recorded, circular blocks of 3": {
+        "middle": 0.1028,
+        "lowest": 0.0477,
+        "highest": 0.18925
+      },
+      "B recorded, circular blocks of 3": {
+        "middle": 0.0124,
+        "lowest": 0.0036,
+        "highest": 0.04195
+      },
+      "A recorded, circular blocks of 6": {
+        "middle": 0.0814,
+        "lowest": 0.01935,
+        "highest": 0.19125
+      },
+      "B recorded, circular blocks of 6": {
+        "middle": 0.00755,
+        "lowest": 0.00015,
+        "highest": 0.0485
+      },
+      "A recorded, circular blocks of 12": {
+        "middle": 0.09135,
+        "lowest": 0.0129,
+        "highest": 0.1661
+      },
+      "B recorded, circular blocks of 12": {
+        "middle": 0.0107,
+        "lowest": 5e-05,
+        "highest": 0.02835
+      },
+      "A recorded, stationary, 6 on average": {
+        "middle": 0.08895,
+        "lowest": 0.02245,
+        "highest": 0.16825
+      },
+      "B recorded, stationary, 6 on average": {
+        "middle": 0.0097,
+        "lowest": 0.00075,
+        "highest": 0.03355
+      },
+      "A and a lone FDR discovery": {
+        "middle": 0.023548783541203867,
+        "lowest": 0.007803811765209354,
+        "highest": 0.05057450713794392
+      },
+      "bar_A": {
+        "middle": 0.14055,
+        "lowest": 0.07095,
+        "highest": 0.2171
+      },
+      "rule_A": {
+        "middle": 0.1356,
+        "lowest": 0.06905,
+        "highest": 0.21015
+      },
+      "bar_B": {
+        "middle": 0.0204,
+        "lowest": 0.00865,
+        "highest": 0.04275
+      },
+      "rule_B": {
+        "middle": 0.01905,
+        "lowest": 0.0086,
+        "highest": 0.0418
+      }
+    },
+    "0.03": {
+      "A formula": {
+        "middle": 0.30760717092661405,
+        "lowest": 0.13757335241105398,
+        "highest": 0.4873072427269659
+      },
+      "B formula": {
+        "middle": 0.06941490932597813,
+        "lowest": 0.024407060294903568,
+        "highest": 0.16257869515389198
+      },
+      "A drawn normal": {
+        "middle": 0.307395,
+        "lowest": 0.138105,
+        "highest": 0.48683
+      },
+      "B drawn normal": {
+        "middle": 0.068855,
+        "lowest": 0.025135,
+        "highest": 0.16265
+      },
+      "A recorded, one month at a time": {
+        "middle": 0.31005,
+        "lowest": 0.1473,
+        "highest": 0.4948
+      },
+      "B recorded, one month at a time": {
+        "middle": 0.0746,
+        "lowest": 0.0302,
+        "highest": 0.1564
+      },
+      "A recorded, circular blocks of 3": {
+        "middle": 0.2585,
+        "lowest": 0.1258,
+        "highest": 0.48265
+      },
+      "B recorded, circular blocks of 3": {
+        "middle": 0.04225,
+        "lowest": 0.01445,
+        "highest": 0.13195
+      },
+      "A recorded, circular blocks of 6": {
+        "middle": 0.23585,
+        "lowest": 0.07675,
+        "highest": 0.4886
+      },
+      "B recorded, circular blocks of 6": {
+        "middle": 0.03415,
+        "lowest": 0.0029,
+        "highest": 0.11235
+      },
+      "A recorded, circular blocks of 12": {
+        "middle": 0.2514,
+        "lowest": 0.06645,
+        "highest": 0.48415
+      },
+      "B recorded, circular blocks of 12": {
+        "middle": 0.03115,
+        "lowest": 0.0017,
+        "highest": 0.11325
+      },
+      "A recorded, stationary, 6 on average": {
+        "middle": 0.25035,
+        "lowest": 0.08455,
+        "highest": 0.4922
+      },
+      "B recorded, stationary, 6 on average": {
+        "middle": 0.03855,
+        "lowest": 0.0045,
+        "highest": 0.11875
+      },
+      "A and a lone FDR discovery": {
+        "middle": 0.07754738047040352,
+        "lowest": 0.01920286105266998,
+        "highest": 0.18335066488293128
+      },
+      "bar_A": {
+        "middle": 0.3109,
+        "lowest": 0.1433,
+        "highest": 0.48475
+      },
+      "rule_A": {
+        "middle": 0.30085,
+        "lowest": 0.139,
+        "highest": 0.47265
+      },
+      "bar_B": {
+        "middle": 0.0713,
+        "lowest": 0.0259,
+        "highest": 0.1647
+      },
+      "rule_B": {
+        "middle": 0.0674,
+        "lowest": 0.02575,
+        "highest": 0.1628
+      }
+    },
+    "0.05": {
+      "A formula": {
+        "middle": 0.7393410041128278,
+        "lowest": 0.34968545294805836,
+        "highest": 0.927681410058889
+      },
+      "B formula": {
+        "middle": 0.365809097188758,
+        "lowest": 0.10129893903242398,
+        "highest": 0.6868764702611909
+      },
+      "A drawn normal": {
+        "middle": 0.73997,
+        "lowest": 0.35146,
+        "highest": 0.92735
+      },
+      "B drawn normal": {
+        "middle": 0.365385,
+        "lowest": 0.101425,
+        "highest": 0.688235
+      },
+      "A recorded, one month at a time": {
+        "middle": 0.7424,
+        "lowest": 0.35585,
+        "highest": 0.93695
+      },
+      "B recorded, one month at a time": {
+        "middle": 0.3759,
+        "lowest": 0.1136,
+        "highest": 0.702
+      },
+      "A recorded, circular blocks of 3": {
+        "middle": 0.7425,
+        "lowest": 0.3651,
+        "highest": 0.9653
+      },
+      "B recorded, circular blocks of 3": {
+        "middle": 0.3278,
+        "lowest": 0.1131,
+        "highest": 0.73175
+      },
+      "A recorded, circular blocks of 6": {
+        "middle": 0.74775,
+        "lowest": 0.36795,
+        "highest": 0.9801
+      },
+      "B recorded, circular blocks of 6": {
+        "middle": 0.30965,
+        "lowest": 0.0737,
+        "highest": 0.75045
+      },
+      "A recorded, circular blocks of 12": {
+        "middle": 0.7434,
+        "lowest": 0.3838,
+        "highest": 0.97115
+      },
+      "B recorded, circular blocks of 12": {
+        "middle": 0.33095,
+        "lowest": 0.067,
+        "highest": 0.72585
+      },
+      "A recorded, stationary, 6 on average": {
+        "middle": 0.741,
+        "lowest": 0.3739,
+        "highest": 0.9686
+      },
+      "B recorded, stationary, 6 on average": {
+        "middle": 0.3199,
+        "lowest": 0.08525,
+        "highest": 0.7301
+      },
+      "A and a lone FDR discovery": {
+        "middle": 0.3841006424254244,
+        "lowest": 0.08445910414285931,
+        "highest": 0.7157216748420084
+      },
+      "bar_A": {
+        "middle": 0.7357,
+        "lowest": 0.34935,
+        "highest": 0.9268
+      },
+      "rule_A": {
+        "middle": 0.72315,
+        "lowest": 0.3415,
+        "highest": 0.9181
+      },
+      "bar_B": {
+        "middle": 0.36525,
+        "lowest": 0.09965,
+        "highest": 0.6886
+      },
+      "rule_B": {
+        "middle": 0.36235,
+        "lowest": 0.09915,
+        "highest": 0.6862
+      }
+    }
+  },
+  "each": {
+    "WS06-REV1M": {
+      "months": 99,
+      "sd": 0.17757922704747586,
+      "bar_A": 2.2647789082886676,
+      "bar_B": 3.2341854078521424,
+      "tier": "A",
+      "month_to_month_corr": -0.15542428002129213,
+      "formula": {
+        "0.0": {
+          "A": 0.012864291092257873,
+          "B": 0.0008316288489938796,
+          "A and a lone FDR discovery": 0.0009259259259258956
+        },
+        "0.01": {
+          "A": 0.046766797441774366,
+          "B": 0.004685852976886081,
+          "A and a lone FDR discovery": 0.005138699004646742
+        },
+        "0.02": {
+          "A": 0.1305412035912096,
+          "B": 0.02009072402863593,
+          "A and a lone FDR discovery": 0.02170367353620724
+        },
+        "0.03": {
+          "A": 0.28411600219042216,
+          "B": 0.06607846892046769,
+          "A and a lone FDR discovery": 0.07034000523519193
+        },
+        "0.05": {
+          "A": 0.703886611918876,
+          "B": 0.3396430006634993,
+          "A and a lone FDR discovery": 0.35179120241678763
+        }
+      },
+      "drawn_normal": {
+        "0.0": {
+          "A": 0.01297,
+          "B": 0.00078
+        },
+        "0.01": {
+          "A": 0.046365,
+          "B": 0.00452
+        },
+        "0.02": {
+          "A": 0.130065,
+          "B": 0.01967
+        },
+        "0.03": {
+          "A": 0.283915,
+          "B": 0.06606
+        },
+        "0.05": {
+          "A": 0.70374,
+          "B": 0.338805
+        }
+      },
+      "recorded_months": {
+        "one month at a time": {
+          "0.0": {
+            "A": 0.01185,
+            "B": 0.00075
+          },
+          "0.01": {
+            "A": 0.0476,
+            "B": 0.0046
+          },
+          "0.02": {
+            "A": 0.1312,
+            "B": 0.01855
+          },
+          "0.03": {
+            "A": 0.28585,
+            "B": 0.067
+          },
+          "0.05": {
+            "A": 0.7109,
+            "B": 0.34055
+          }
+        },
+        "circular blocks of 3": {
+          "0.0": {
+            "A": 0.0043,
+            "B": 0.00015
+          },
+          "0.01": {
+            "A": 0.02335,
+            "B": 0.00105
+          },
+          "0.02": {
+            "A": 0.09045,
+            "B": 0.0085
+          },
+          "0.03": {
+            "A": 0.25175,
+            "B": 0.0382
+          },
+          "0.05": {
+            "A": 0.7425,
+            "B": 0.31845
+          }
+        },
+        "circular blocks of 6": {
+          "0.0": {
+            "A": 0.0022,
+            "B": 5e-05
+          },
+          "0.01": {
+            "A": 0.0154,
+            "B": 0.0006
+          },
+          "0.02": {
+            "A": 0.07435,
+            "B": 0.005
+          },
+          "0.03": {
+            "A": 0.23585,
+            "B": 0.0298
+          },
+          "0.05": {
+            "A": 0.7552,
+            "B": 0.30965
+          }
+        },
+        "circular blocks of 12": {
+          "0.0": {
+            "A": 0.00385,
+            "B": 0.0
+          },
+          "0.01": {
+            "A": 0.0242,
+            "B": 0.00115
+          },
+          "0.02": {
+            "A": 0.09385,
+            "B": 0.01095
+          },
+          "0.03": {
+            "A": 0.2573,
+            "B": 0.04395
+          },
+          "0.05": {
+            "A": 0.7434,
+            "B": 0.33095
+          }
+        },
+        "stationary, 6 on average": {
+          "0.0": {
+            "A": 0.0041,
+            "B": 0.00015
+          },
+          "0.01": {
+            "A": 0.02225,
+            "B": 0.00125
+          },
+          "0.02": {
+            "A": 0.08895,
+            "B": 0.009
+          },
+          "0.03": {
+            "A": 0.25035,
+            "B": 0.0392
+          },
+          "0.05": {
+            "A": 0.74045,
+            "B": 0.3199
+          }
+        }
+      },
+      "with_the_rest_of_the_rule": {
+        "0.0": {
+          "bar_A": 0.01245,
+          "rule_A": 0.0121,
+          "bar_B": 0.0011,
+          "rule_B": 0.00095,
+          "corr": 0.8118871000513224
+        },
+        "0.01": {
+          "bar_A": 0.04645,
+          "rule_A": 0.0445,
+          "bar_B": 0.0047,
+          "rule_B": 0.0042,
+          "corr": 0.8118871000513224
+        },
+        "0.02": {
+          "bar_A": 0.12875,
+          "rule_A": 0.124,
+          "bar_B": 0.0182,
+          "rule_B": 0.0171,
+          "corr": 0.8118871000513224
+        },
+        "0.03": {
+          "bar_A": 0.28685,
+          "rule_A": 0.2784,
+          "bar_B": 0.065,
+          "rule_B": 0.0642,
+          "corr": 0.8118871000513224
+        },
+        "0.05": {
+          "bar_A": 0.7015,
+          "rule_A": 0.6889,
+          "bar_B": 0.3351,
+          "rule_B": 0.33365,
+          "corr": 0.8118871000513224
+        }
+      },
+      "ic_needed": {
+        "50% A": 0.04031651962736377,
+        "50% B": 0.05757219566048069,
+        "80% A": 0.05553265530083616,
+        "80% B": 0.07298929605361135
+      },
+      "ws06s_words": {
+        "mean_ic_at_which_t_is_2": 0.035694767677442944,
+        "mean_ic_at_which_t_is_its_own_tiers_bar": 0.04042037848606843,
+        "true_ic_for_a_50%_chance_at_its_own_tier": 0.04031651962736377,
+        "true_ic_for_an_80%_chance_at_its_own_tier": 0.05553265530083616,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.03": 0.28411600219042216,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.05": 0.703886611918876
+      }
+    },
+    "WS06-LOWVOL": {
+      "months": 88,
+      "sd": 0.26253559247789093,
+      "bar_A": 2.184311528451702,
+      "bar_B": 3.1042867497782733,
+      "tier": "A",
+      "month_to_month_corr": 0.02487867672544216,
+      "formula": {
+        "0.0": {
+          "A": 0.01581461108144328,
+          "B": 0.0012868937490239866,
+          "A and a lone FDR discovery": 0.0009259259259258926
+        },
+        "0.01": {
+          "A": 0.03621079450636898,
+          "B": 0.0038335786899647843,
+          "A and a lone FDR discovery": 0.002842038880917176
+        },
+        "0.02": {
+          "A": 0.07438835031677188,
+          "B": 0.010217043302306586,
+          "A and a lone FDR discovery": 0.007803811765209354
+        },
+        "0.03": {
+          "A": 0.13757335241105398,
+          "B": 0.024407060294903568,
+          "A and a lone FDR discovery": 0.01920286105266998
+        },
+        "0.05": {
+          "A": 0.34968545294805836,
+          "B": 0.10129893903242398,
+          "A and a lone FDR discovery": 0.08445910414285931
+        }
+      },
+      "drawn_normal": {
+        "0.0": {
+          "A": 0.01592,
+          "B": 0.00122
+        },
+        "0.01": {
+          "A": 0.036085,
+          "B": 0.00402
+        },
+        "0.02": {
+          "A": 0.074465,
+          "B": 0.0104
+        },
+        "0.03": {
+          "A": 0.138105,
+          "B": 0.025135
+        },
+        "0.05": {
+          "A": 0.35146,
+          "B": 0.101425
+        }
+      },
+      "recorded_months": {
+        "one month at a time": {
+          "0.0": {
+            "A": 0.019,
+            "B": 0.00195
+          },
+          "0.01": {
+            "A": 0.0409,
+            "B": 0.00495
+          },
+          "0.02": {
+            "A": 0.0825,
+            "B": 0.0138
+          },
+          "0.03": {
+            "A": 0.1473,
+            "B": 0.0302
+          },
+          "0.05": {
+            "A": 0.35585,
+            "B": 0.1136
+          }
+        },
+        "circular blocks of 3": {
+          "0.0": {
+            "A": 0.0157,
+            "B": 0.0011
+          },
+          "0.01": {
+            "A": 0.03735,
+            "B": 0.0044
+          },
+          "0.02": {
+            "A": 0.0773,
+            "B": 0.0121
+          },
+          "0.03": {
+            "A": 0.147,
+            "B": 0.02755
+          },
+          "0.05": {
+            "A": 0.3651,
+            "B": 0.1131
+          }
+        },
+        "circular blocks of 6": {
+          "0.0": {
+            "A": 0.0117,
+            "B": 0.0007
+          },
+          "0.01": {
+            "A": 0.03005,
+            "B": 0.00285
+          },
+          "0.02": {
+            "A": 0.06985,
+            "B": 0.00905
+          },
+          "0.03": {
+            "A": 0.13845,
+            "B": 0.0239
+          },
+          "0.05": {
+            "A": 0.36795,
+            "B": 0.10915
+          }
+        },
+        "circular blocks of 12": {
+          "0.0": {
+            "A": 0.0137,
+            "B": 0.0006
+          },
+          "0.01": {
+            "A": 0.0394,
+            "B": 0.0032
+          },
+          "0.02": {
+            "A": 0.08595,
+            "B": 0.0107
+          },
+          "0.03": {
+            "A": 0.1625,
+            "B": 0.03055
+          },
+          "0.05": {
+            "A": 0.3838,
+            "B": 0.12935
+          }
+        },
+        "stationary, 6 on average": {
+          "0.0": {
+            "A": 0.01275,
+            "B": 0.00065
+          },
+          "0.01": {
+            "A": 0.0339,
+            "B": 0.0024
+          },
+          "0.02": {
+            "A": 0.07745,
+            "B": 0.0097
+          },
+          "0.03": {
+            "A": 0.1452,
+            "B": 0.0255
+          },
+          "0.05": {
+            "A": 0.3739,
+            "B": 0.1161
+          }
+        }
+      },
+      "with_the_rest_of_the_rule": {
+        "0.0": {
+          "bar_A": 0.01545,
+          "rule_A": 0.0148,
+          "bar_B": 0.0015,
+          "rule_B": 0.0014,
+          "corr": 0.929251788888698
+        },
+        "0.01": {
+          "bar_A": 0.0389,
+          "rule_A": 0.03775,
+          "bar_B": 0.0045,
+          "rule_B": 0.0044,
+          "corr": 0.929251788888698
+        },
+        "0.02": {
+          "bar_A": 0.07095,
+          "rule_A": 0.06905,
+          "bar_B": 0.00865,
+          "rule_B": 0.0086,
+          "corr": 0.929251788888698
+        },
+        "0.03": {
+          "bar_A": 0.1433,
+          "rule_A": 0.139,
+          "bar_B": 0.0259,
+          "rule_B": 0.02575,
+          "corr": 0.929251788888698
+        },
+        "0.05": {
+          "bar_A": 0.34935,
+          "rule_A": 0.3415,
+          "bar_B": 0.09965,
+          "rule_B": 0.09915,
+          "corr": 0.929251788888698
+        }
+      },
+      "ic_needed": {
+        "50% A": 0.06095401522105487,
+        "50% B": 0.08662410862621821,
+        "80% A": 0.08482889325111274,
+        "80% B": 0.11082276859523285
+      },
+      "ws06s_words": {
+        "mean_ic_at_which_t_is_2": 0.05597277638513096,
+        "mean_ic_at_which_t_is_its_own_tiers_bar": 0.061130990368745364,
+        "true_ic_for_a_50%_chance_at_its_own_tier": 0.06095401522105487,
+        "true_ic_for_an_80%_chance_at_its_own_tier": 0.08482889325111274,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.03": 0.13757335241105398,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.05": 0.34968545294805836
+      }
+    },
+    "WS06-SEASON": {
+      "months": 88,
+      "sd": 0.15060037101536997,
+      "bar_A": 2.227320688890665,
+      "bar_B": 3.0977327183578867,
+      "tier": "A",
+      "month_to_month_corr": 0.04709140226079568,
+      "formula": {
+        "0.0": {
+          "A": 0.01425341473606898,
+          "B": 0.0013127647569784425,
+          "A and a lone FDR discovery": 0.0009259259259258926
+        },
+        "0.01": {
+          "A": 0.057526870461193036,
+          "B": 0.008163026956559594,
+          "A and a lone FDR discovery": 0.006084955288387498
+        },
+        "0.02": {
+          "A": 0.1681349231784054,
+          "B": 0.03634969078878572,
+          "A and a lone FDR discovery": 0.02862064747643262
+        },
+        "0.03": {
+          "A": 0.36418723593274027,
+          "B": 0.11741778088713074,
+          "A and a lone FDR discovery": 0.09750981643457748
+        },
+        "0.05": {
+          "A": 0.8108748889081573,
+          "B": 0.5100157559120789,
+          "A and a lone FDR discovery": 0.4661078451070494
+        }
+      },
+      "drawn_normal": {
+        "0.0": {
+          "A": 0.013715,
+          "B": 0.001145
+        },
+        "0.01": {
+          "A": 0.05754,
+          "B": 0.00799
+        },
+        "0.02": {
+          "A": 0.16807,
+          "B": 0.03633
+        },
+        "0.03": {
+          "A": 0.36485,
+          "B": 0.117375
+        },
+        "0.05": {
+          "A": 0.811175,
+          "B": 0.50966
+        }
+      },
+      "recorded_months": {
+        "one month at a time": {
+          "0.0": {
+            "A": 0.01645,
+            "B": 0.0017
+          },
+          "0.01": {
+            "A": 0.0614,
+            "B": 0.0096
+          },
+          "0.02": {
+            "A": 0.17735,
+            "B": 0.0428
+          },
+          "0.03": {
+            "A": 0.37415,
+            "B": 0.13035
+          },
+          "0.05": {
+            "A": 0.80515,
+            "B": 0.5176
+          }
+        },
+        "circular blocks of 3": {
+          "0.0": {
+            "A": 0.0157,
+            "B": 0.00155
+          },
+          "0.01": {
+            "A": 0.0632,
+            "B": 0.01045
+          },
+          "0.02": {
+            "A": 0.18055,
+            "B": 0.04195
+          },
+          "0.03": {
+            "A": 0.37805,
+            "B": 0.13195
+          },
+          "0.05": {
+            "A": 0.81425,
+            "B": 0.518
+          }
+        },
+        "circular blocks of 6": {
+          "0.0": {
+            "A": 0.01025,
+            "B": 0.0011
+          },
+          "0.01": {
+            "A": 0.05135,
+            "B": 0.00635
+          },
+          "0.02": {
+            "A": 0.1564,
+            "B": 0.03315
+          },
+          "0.03": {
+            "A": 0.35915,
+            "B": 0.1105
+          },
+          "0.05": {
+            "A": 0.82635,
+            "B": 0.5089
+          }
+        },
+        "circular blocks of 12": {
+          "0.0": {
+            "A": 0.0069,
+            "B": 0.00095
+          },
+          "0.01": {
+            "A": 0.0374,
+            "B": 0.00415
+          },
+          "0.02": {
+            "A": 0.13575,
+            "B": 0.02145
+          },
+          "0.03": {
+            "A": 0.343,
+            "B": 0.08915
+          },
+          "0.05": {
+            "A": 0.85145,
+            "B": 0.50735
+          }
+        },
+        "stationary, 6 on average": {
+          "0.0": {
+            "A": 0.0094,
+            "B": 0.00085
+          },
+          "0.01": {
+            "A": 0.04585,
+            "B": 0.0056
+          },
+          "0.02": {
+            "A": 0.1538,
+            "B": 0.0293
+          },
+          "0.03": {
+            "A": 0.35595,
+            "B": 0.10335
+          },
+          "0.05": {
+            "A": 0.8361,
+            "B": 0.51545
+          }
+        }
+      },
+      "with_the_rest_of_the_rule": {
+        "0.0": {
+          "bar_A": 0.0141,
+          "rule_A": 0.0138,
+          "bar_B": 0.0016,
+          "rule_B": 0.001,
+          "corr": 0.8210346111821368
+        },
+        "0.01": {
+          "bar_A": 0.0552,
+          "rule_A": 0.0535,
+          "bar_B": 0.00825,
+          "rule_B": 0.00725,
+          "corr": 0.8210346111821368
+        },
+        "0.02": {
+          "bar_A": 0.16565,
+          "rule_A": 0.1615,
+          "bar_B": 0.03785,
+          "rule_B": 0.0364,
+          "corr": 0.8210346111821368
+        },
+        "0.03": {
+          "bar_A": 0.3598,
+          "rule_A": 0.35205,
+          "bar_B": 0.11805,
+          "rule_B": 0.11635,
+          "corr": 0.8210346111821368
+        },
+        "0.05": {
+          "bar_A": 0.81165,
+          "rule_A": 0.80095,
+          "bar_B": 0.5113,
+          "rule_B": 0.50925,
+          "corr": 0.8210346111821368
+        }
+      },
+      "ic_needed": {
+        "50% A": 0.03565397144306164,
+        "50% B": 0.04958597190854593,
+        "80% A": 0.04935678971514685,
+        "80% B": 0.06346569798746089
+      },
+      "ws06s_words": {
+        "mean_ic_at_which_t_is_2": 0.032108106983897586,
+        "mean_ic_at_which_t_is_its_own_tiers_bar": 0.03575752548317498,
+        "true_ic_for_a_50%_chance_at_its_own_tier": 0.03565397144306164,
+        "true_ic_for_an_80%_chance_at_its_own_tier": 0.04935678971514685,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.03": 0.36418723593274027,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.05": 0.8108748889081573
+      }
+    },
+    "WS06-HIGH52": {
+      "months": 88,
+      "sd": 0.2426878612834573,
+      "bar_A": 2.188773780392517,
+      "bar_B": 3.0736446543588687,
+      "tier": "A",
+      "month_to_month_corr": -0.10373260381855669,
+      "formula": {
+        "0.0": {
+          "A": 0.015645975759261594,
+          "B": 0.00141206099824952,
+          "A and a lone FDR discovery": 0.0009259259259258926
+        },
+        "0.01": {
+          "A": 0.03820415971124931,
+          "B": 0.004534189247565875,
+          "A and a lone FDR discovery": 0.0030996557877158437
+        },
+        "0.02": {
+          "A": 0.08218700604694448,
+          "B": 0.012783941958061078,
+          "A and a lone FDR discovery": 0.009109730283273214
+        },
+        "0.03": {
+          "A": 0.1564586822051658,
+          "B": 0.031726611687972,
+          "A and a lone FDR discovery": 0.023558111439357928
+        },
+        "0.05": {
+          "A": 0.4026915518037871,
+          "B": 0.13507710571004125,
+          "A and a lone FDR discovery": 0.10866685233235501
+        }
+      },
+      "drawn_normal": {
+        "0.0": {
+          "A": 0.01578,
+          "B": 0.001345
+        },
+        "0.01": {
+          "A": 0.038095,
+          "B": 0.004295
+        },
+        "0.02": {
+          "A": 0.08334,
+          "B": 0.01277
+        },
+        "0.03": {
+          "A": 0.15602,
+          "B": 0.03138
+        },
+        "0.05": {
+          "A": 0.39969,
+          "B": 0.13473
+        }
+      },
+      "recorded_months": {
+        "one month at a time": {
+          "0.0": {
+            "A": 0.01855,
+            "B": 0.00195
+          },
+          "0.01": {
+            "A": 0.0436,
+            "B": 0.00615
+          },
+          "0.02": {
+            "A": 0.09045,
+            "B": 0.0165
+          },
+          "0.03": {
+            "A": 0.1631,
+            "B": 0.0389
+          },
+          "0.05": {
+            "A": 0.4079,
+            "B": 0.1454
+          }
+        },
+        "circular blocks of 3": {
+          "0.0": {
+            "A": 0.007,
+            "B": 0.00045
+          },
+          "0.01": {
+            "A": 0.0222,
+            "B": 0.0018
+          },
+          "0.02": {
+            "A": 0.0589,
+            "B": 0.00635
+          },
+          "0.03": {
+            "A": 0.129,
+            "B": 0.01925
+          },
+          "0.05": {
+            "A": 0.39965,
+            "B": 0.11385
+          }
+        },
+        "circular blocks of 6": {
+          "0.0": {
+            "A": 0.0022,
+            "B": 0.0001
+          },
+          "0.01": {
+            "A": 0.0108,
+            "B": 0.00025
+          },
+          "0.02": {
+            "A": 0.03775,
+            "B": 0.00215
+          },
+          "0.03": {
+            "A": 0.10405,
+            "B": 0.00935
+          },
+          "0.05": {
+            "A": 0.4016,
+            "B": 0.08925
+          }
+        },
+        "circular blocks of 12": {
+          "0.0": {
+            "A": 0.0019,
+            "B": 0.0001
+          },
+          "0.01": {
+            "A": 0.009,
+            "B": 0.0004
+          },
+          "0.02": {
+            "A": 0.0358,
+            "B": 0.00185
+          },
+          "0.03": {
+            "A": 0.1009,
+            "B": 0.00815
+          },
+          "0.05": {
+            "A": 0.39175,
+            "B": 0.0891
+          }
+        },
+        "stationary, 6 on average": {
+          "0.0": {
+            "A": 0.00235,
+            "B": 5e-05
+          },
+          "0.01": {
+            "A": 0.0106,
+            "B": 0.0006
+          },
+          "0.02": {
+            "A": 0.0402,
+            "B": 0.00255
+          },
+          "0.03": {
+            "A": 0.10775,
+            "B": 0.01
+          },
+          "0.05": {
+            "A": 0.38585,
+            "B": 0.09345
+          }
+        }
+      },
+      "with_the_rest_of_the_rule": {
+        "0.0": {
+          "bar_A": 0.01455,
+          "rule_A": 0.01385,
+          "bar_B": 0.00135,
+          "rule_B": 0.0013,
+          "corr": 0.9253910551176192
+        },
+        "0.01": {
+          "bar_A": 0.0376,
+          "rule_A": 0.0364,
+          "bar_B": 0.004,
+          "rule_B": 0.0039,
+          "corr": 0.9253910551176192
+        },
+        "0.02": {
+          "bar_A": 0.0825,
+          "rule_A": 0.08015,
+          "bar_B": 0.01315,
+          "rule_B": 0.013,
+          "corr": 0.9253910551176192
+        },
+        "0.03": {
+          "bar_A": 0.15555,
+          "rule_A": 0.15095,
+          "bar_B": 0.0302,
+          "rule_B": 0.03,
+          "corr": 0.9253910551176192
+        },
+        "0.05": {
+          "bar_A": 0.40595,
+          "rule_A": 0.3973,
+          "bar_B": 0.1356,
+          "rule_B": 0.13495,
+          "corr": 0.9253910551176192
+        }
+      },
+      "ic_needed": {
+        "50% A": 0.056460983491107494,
+        "50% B": 0.07928497222653969,
+        "80% A": 0.07853212430205678,
+        "80% B": 0.10164262869266148
+      },
+      "ws06s_words": {
+        "mean_ic_at_which_t_is_2": 0.05174122587644411,
+        "mean_ic_at_which_t_is_its_own_tiers_bar": 0.05662491928186384,
+        "true_ic_for_a_50%_chance_at_its_own_tier": 0.056460983491107494,
+        "true_ic_for_an_80%_chance_at_its_own_tier": 0.07853212430205678,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.03": 0.1564586822051658,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.05": 0.4026915518037871
+      }
+    },
+    "WS06-REVIND": {
+      "months": 99,
+      "sd": 0.1317277992502531,
+      "bar_A": 2.3041784640717657,
+      "bar_B": 3.284951103887815,
+      "tier": "B",
+      "month_to_month_corr": -0.13388240791144915,
+      "formula": {
+        "0.0": {
+          "A": 0.011661957231464168,
+          "B": 0.0007077610299660659,
+          "A and a lone FDR discovery": 0.0009259259259258956
+        },
+        "0.01": {
+          "A": 0.06392837908723066,
+          "B": 0.007035179462986219,
+          "A and a lone FDR discovery": 0.008748570415438747
+        },
+        "0.02": {
+          "A": 0.21852440721641925,
+          "B": 0.04275155628450233,
+          "A and a lone FDR discovery": 0.05057450713794392
+        },
+        "0.03": {
+          "A": 0.4873072427269659,
+          "B": 0.16257869515389198,
+          "A and a lone FDR discovery": 0.18335066488293128
+        },
+        "0.05": {
+          "A": 0.927681410058889,
+          "B": 0.6868764702611909,
+          "A and a lone FDR discovery": 0.7157216748420084
+        }
+      },
+      "drawn_normal": {
+        "0.0": {
+          "A": 0.01146,
+          "B": 0.00074
+        },
+        "0.01": {
+          "A": 0.063695,
+          "B": 0.007025
+        },
+        "0.02": {
+          "A": 0.21834,
+          "B": 0.04258
+        },
+        "0.03": {
+          "A": 0.48683,
+          "B": 0.16265
+        },
+        "0.05": {
+          "A": 0.92735,
+          "B": 0.688235
+        }
+      },
+      "recorded_months": {
+        "one month at a time": {
+          "0.0": {
+            "A": 0.0104,
+            "B": 0.00035
+          },
+          "0.01": {
+            "A": 0.06075,
+            "B": 0.00605
+          },
+          "0.02": {
+            "A": 0.2146,
+            "B": 0.0401
+          },
+          "0.03": {
+            "A": 0.4948,
+            "B": 0.1564
+          },
+          "0.05": {
+            "A": 0.93695,
+            "B": 0.702
+          }
+        },
+        "circular blocks of 3": {
+          "0.0": {
+            "A": 0.00275,
+            "B": 0.00015
+          },
+          "0.01": {
+            "A": 0.02885,
+            "B": 0.0014
+          },
+          "0.02": {
+            "A": 0.16765,
+            "B": 0.01755
+          },
+          "0.03": {
+            "A": 0.48265,
+            "B": 0.11415
+          },
+          "0.05": {
+            "A": 0.9653,
+            "B": 0.73175
+          }
+        },
+        "circular blocks of 6": {
+          "0.0": {
+            "A": 0.00055,
+            "B": 0.0
+          },
+          "0.01": {
+            "A": 0.01525,
+            "B": 0.00025
+          },
+          "0.02": {
+            "A": 0.13845,
+            "B": 0.0093
+          },
+          "0.03": {
+            "A": 0.4886,
+            "B": 0.08935
+          },
+          "0.05": {
+            "A": 0.9801,
+            "B": 0.75045
+          }
+        },
+        "circular blocks of 12": {
+          "0.0": {
+            "A": 0.001,
+            "B": 0.0
+          },
+          "0.01": {
+            "A": 0.021,
+            "B": 0.0009
+          },
+          "0.02": {
+            "A": 0.1583,
+            "B": 0.0148
+          },
+          "0.03": {
+            "A": 0.48415,
+            "B": 0.11325
+          },
+          "0.05": {
+            "A": 0.97115,
+            "B": 0.72585
+          }
+        },
+        "stationary, 6 on average": {
+          "0.0": {
+            "A": 0.00115,
+            "B": 0.0
+          },
+          "0.01": {
+            "A": 0.02575,
+            "B": 0.00075
+          },
+          "0.02": {
+            "A": 0.16815,
+            "B": 0.01625
+          },
+          "0.03": {
+            "A": 0.4922,
+            "B": 0.11875
+          },
+          "0.05": {
+            "A": 0.9686,
+            "B": 0.7301
+          }
+        }
+      },
+      "with_the_rest_of_the_rule": {
+        "0.0": {
+          "bar_A": 0.012,
+          "rule_A": 0.01155,
+          "bar_B": 0.0009,
+          "rule_B": 0.0007,
+          "corr": 0.7927191752213548
+        },
+        "0.01": {
+          "bar_A": 0.06325,
+          "rule_A": 0.06125,
+          "bar_B": 0.0077,
+          "rule_B": 0.00725,
+          "corr": 0.7927191752213548
+        },
+        "0.02": {
+          "bar_A": 0.2171,
+          "rule_A": 0.21015,
+          "bar_B": 0.04275,
+          "rule_B": 0.0418,
+          "corr": 0.7927191752213548
+        },
+        "0.03": {
+          "bar_A": 0.48475,
+          "rule_A": 0.47265,
+          "bar_B": 0.1647,
+          "rule_B": 0.1628,
+          "corr": 0.7927191752213548
+        },
+        "0.05": {
+          "bar_A": 0.9268,
+          "rule_A": 0.9181,
+          "bar_B": 0.6886,
+          "rule_B": 0.6862,
+          "corr": 0.7927191752213548
+        }
+      },
+      "ic_needed": {
+        "50% A": 0.030426940614267872,
+        "50% B": 0.043377198473104096,
+        "80% A": 0.04171929098860908,
+        "80% B": 0.05482276223876759
+      },
+      "ws06s_words": {
+        "mean_ic_at_which_t_is_2": 0.02647828391347569,
+        "mean_ic_at_which_t_is_its_own_tiers_bar": 0.04348993398531347,
+        "true_ic_for_a_50%_chance_at_its_own_tier": 0.043377198473104096,
+        "true_ic_for_an_80%_chance_at_its_own_tier": 0.05482276223876759,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.03": 0.16257869515389198,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.05": 0.6868764702611909
+      }
+    },
+    "WS06-INDMOM": {
+      "months": 94,
+      "sd": 0.16754232324768883,
+      "bar_A": 2.2495193800728637,
+      "bar_B": 3.247173000671901,
+      "tier": "A",
+      "month_to_month_corr": -0.19393743530359608,
+      "formula": {
+        "0.0": {
+          "A": 0.01341932410646324,
+          "B": 0.0008108358282223669,
+          "A and a lone FDR discovery": 0.0009259259259259062
+        },
+        "0.01": {
+          "A": 0.0502169916926261,
+          "B": 0.004819720149859963,
+          "A and a lone FDR discovery": 0.0053989387510387675
+        },
+        "0.02": {
+          "A": 0.1419308752116496,
+          "B": 0.021427506676344424,
+          "A and a lone FDR discovery": 0.023548783541203867
+        },
+        "0.03": {
+          "A": 0.3083086592688304,
+          "B": 0.07189315767582989,
+          "A and a lone FDR discovery": 0.07754738047040352
+        },
+        "0.05": {
+          "A": 0.7393410041128278,
+          "B": 0.368602924313214,
+          "A and a lone FDR discovery": 0.3841006424254244
+        }
+      },
+      "drawn_normal": {
+        "0.0": {
+          "A": 0.013355,
+          "B": 0.000845
+        },
+        "0.01": {
+          "A": 0.05124,
+          "B": 0.00489
+        },
+        "0.02": {
+          "A": 0.141115,
+          "B": 0.021095
+        },
+        "0.03": {
+          "A": 0.307875,
+          "B": 0.071645
+        },
+        "0.05": {
+          "A": 0.73997,
+          "B": 0.3687
+        }
+      },
+      "recorded_months": {
+        "one month at a time": {
+          "0.0": {
+            "A": 0.01365,
+            "B": 0.00075
+          },
+          "0.01": {
+            "A": 0.0528,
+            "B": 0.00485
+          },
+          "0.02": {
+            "A": 0.14395,
+            "B": 0.02285
+          },
+          "0.03": {
+            "A": 0.31005,
+            "B": 0.0746
+          },
+          "0.05": {
+            "A": 0.7444,
+            "B": 0.3759
+          }
+        },
+        "circular blocks of 3": {
+          "0.0": {
+            "A": 0.003,
+            "B": 0.0
+          },
+          "0.01": {
+            "A": 0.0186,
+            "B": 0.0006
+          },
+          "0.02": {
+            "A": 0.08745,
+            "B": 0.00615
+          },
+          "0.03": {
+            "A": 0.2585,
+            "B": 0.03245
+          },
+          "0.05": {
+            "A": 0.7888,
+            "B": 0.3278
+          }
+        },
+        "circular blocks of 6": {
+          "0.0": {
+            "A": 0.00045,
+            "B": 0.0
+          },
+          "0.01": {
+            "A": 0.00765,
+            "B": 0.0001
+          },
+          "0.02": {
+            "A": 0.05805,
+            "B": 0.00105
+          },
+          "0.03": {
+            "A": 0.22765,
+            "B": 0.01455
+          },
+          "0.05": {
+            "A": 0.83135,
+            "B": 0.3055
+          }
+        },
+        "circular blocks of 12": {
+          "0.0": {
+            "A": 5e-05,
+            "B": 0.0
+          },
+          "0.01": {
+            "A": 0.0015,
+            "B": 5e-05
+          },
+          "0.02": {
+            "A": 0.02805,
+            "B": 5e-05
+          },
+          "0.03": {
+            "A": 0.17965,
+            "B": 0.0037
+          },
+          "0.05": {
+            "A": 0.88175,
+            "B": 0.26365
+          }
+        },
+        "stationary, 6 on average": {
+          "0.0": {
+            "A": 0.00035,
+            "B": 0.0
+          },
+          "0.01": {
+            "A": 0.00625,
+            "B": 0.0
+          },
+          "0.02": {
+            "A": 0.049,
+            "B": 0.0008
+          },
+          "0.03": {
+            "A": 0.2183,
+            "B": 0.01165
+          },
+          "0.05": {
+            "A": 0.84275,
+            "B": 0.2952
+          }
+        }
+      },
+      "with_the_rest_of_the_rule": {
+        "0.0": {
+          "bar_A": 0.01335,
+          "rule_A": 0.0127,
+          "bar_B": 0.0009,
+          "rule_B": 0.0007,
+          "corr": 0.7251283305504818
+        },
+        "0.01": {
+          "bar_A": 0.05085,
+          "rule_A": 0.0491,
+          "bar_B": 0.00435,
+          "rule_B": 0.00355,
+          "corr": 0.7251283305504818
+        },
+        "0.02": {
+          "bar_A": 0.14055,
+          "rule_A": 0.1356,
+          "bar_B": 0.02085,
+          "rule_B": 0.01905,
+          "corr": 0.7251283305504818
+        },
+        "0.03": {
+          "bar_A": 0.3143,
+          "rule_A": 0.30505,
+          "bar_B": 0.0713,
+          "rule_B": 0.0674,
+          "corr": 0.7251283305504818
+        },
+        "0.05": {
+          "bar_A": 0.7357,
+          "rule_A": 0.72315,
+          "bar_B": 0.36575,
+          "rule_B": 0.36235,
+          "corr": 0.7251283305504818
+        }
+      },
+      "ic_needed": {
+        "50% A": 0.03876792408160805,
+        "50% B": 0.05595998677132709,
+        "80% A": 0.053508343974408484,
+        "80% B": 0.07091115305617196
+      },
+      "ws06s_words": {
+        "mean_ic_at_which_t_is_2": 0.03456134236904496,
+        "mean_ic_at_which_t_is_its_own_tiers_bar": 0.038873204730250015,
+        "true_ic_for_a_50%_chance_at_its_own_tier": 0.03876792408160805,
+        "true_ic_for_an_80%_chance_at_its_own_tier": 0.053508343974408484,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.03": 0.3083086592688304,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.05": 0.7393410041128278
+      }
+    },
+    "WS06-GOLDEN": {
+      "months": 91,
+      "sd": 0.21913870817411704,
+      "bar_A": 2.246663274443588,
+      "bar_B": 3.156923875562292,
+      "tier": "B",
+      "month_to_month_corr": -0.14891960907480412,
+      "formula": {
+        "0.0": {
+          "A": 0.013553747163740734,
+          "B": 0.0010848752329281656,
+          "A and a lone FDR discovery": 0.0009259259259258924
+        },
+        "0.01": {
+          "A": 0.03749553908583853,
+          "B": 0.004123064525850848,
+          "A and a lone FDR discovery": 0.00358094021747224
+        },
+        "0.02": {
+          "A": 0.0883329634096007,
+          "B": 0.013286201240020928,
+          "A and a lone FDR discovery": 0.011741534703093135
+        },
+        "0.03": {
+          "A": 0.17834618498813992,
+          "B": 0.03642923071189552,
+          "A and a lone FDR discovery": 0.0327522015176252
+        },
+        "0.05": {
+          "A": 0.4749087504543283,
+          "B": 0.1721187197860885,
+          "A and a lone FDR discovery": 0.15996456601751755
+        }
+      },
+      "drawn_normal": {
+        "0.0": {
+          "A": 0.013905,
+          "B": 0.0012
+        },
+        "0.01": {
+          "A": 0.03715,
+          "B": 0.004225
+        },
+        "0.02": {
+          "A": 0.0875,
+          "B": 0.013355
+        },
+        "0.03": {
+          "A": 0.176935,
+          "B": 0.03657
+        },
+        "0.05": {
+          "A": 0.476185,
+          "B": 0.17141
+        }
+      },
+      "recorded_months": {
+        "one month at a time": {
+          "0.0": {
+            "A": 0.01455,
+            "B": 0.00155
+          },
+          "0.01": {
+            "A": 0.037,
+            "B": 0.0045
+          },
+          "0.02": {
+            "A": 0.09135,
+            "B": 0.01385
+          },
+          "0.03": {
+            "A": 0.18065,
+            "B": 0.0363
+          },
+          "0.05": {
+            "A": 0.47745,
+            "B": 0.1756
+          }
+        },
+        "circular blocks of 3": {
+          "0.0": {
+            "A": 0.00295,
+            "B": 0.0001
+          },
+          "0.01": {
+            "A": 0.01435,
+            "B": 0.00075
+          },
+          "0.02": {
+            "A": 0.0477,
+            "B": 0.0036
+          },
+          "0.03": {
+            "A": 0.1258,
+            "B": 0.01445
+          },
+          "0.05": {
+            "A": 0.4762,
+            "B": 0.1221
+          }
+        },
+        "circular blocks of 6": {
+          "0.0": {
+            "A": 0.0002,
+            "B": 0.0
+          },
+          "0.01": {
+            "A": 0.0029,
+            "B": 5e-05
+          },
+          "0.02": {
+            "A": 0.01935,
+            "B": 0.00015
+          },
+          "0.03": {
+            "A": 0.07675,
+            "B": 0.0029
+          },
+          "0.05": {
+            "A": 0.46045,
+            "B": 0.0737
+          }
+        },
+        "circular blocks of 12": {
+          "0.0": {
+            "A": 0.00015,
+            "B": 0.0
+          },
+          "0.01": {
+            "A": 0.00145,
+            "B": 0.0
+          },
+          "0.02": {
+            "A": 0.0129,
+            "B": 0.00015
+          },
+          "0.03": {
+            "A": 0.06645,
+            "B": 0.0017
+          },
+          "0.05": {
+            "A": 0.45845,
+            "B": 0.067
+          }
+        },
+        "stationary, 6 on average": {
+          "0.0": {
+            "A": 0.00075,
+            "B": 0.0
+          },
+          "0.01": {
+            "A": 0.00405,
+            "B": 0.00025
+          },
+          "0.02": {
+            "A": 0.02245,
+            "B": 0.00075
+          },
+          "0.03": {
+            "A": 0.08455,
+            "B": 0.0045
+          },
+          "0.05": {
+            "A": 0.45655,
+            "B": 0.08525
+          }
+        }
+      },
+      "with_the_rest_of_the_rule": {
+        "0.0": {
+          "bar_A": 0.0149,
+          "rule_A": 0.0146,
+          "bar_B": 0.00135,
+          "rule_B": 0.00135,
+          "corr": 0.9006855773926409
+        },
+        "0.01": {
+          "bar_A": 0.036,
+          "rule_A": 0.03495,
+          "bar_B": 0.0045,
+          "rule_B": 0.0044,
+          "corr": 0.9006855773926409
+        },
+        "0.02": {
+          "bar_A": 0.09015,
+          "rule_A": 0.0877,
+          "bar_B": 0.0148,
+          "rule_B": 0.0145,
+          "corr": 0.9006855773926409
+        },
+        "0.03": {
+          "bar_A": 0.18025,
+          "rule_A": 0.17465,
+          "bar_B": 0.03725,
+          "rule_B": 0.03685,
+          "corr": 0.9006855773926409
+        },
+        "0.05": {
+          "bar_A": 0.47805,
+          "rule_A": 0.4685,
+          "bar_B": 0.1753,
+          "rule_B": 0.17425,
+          "corr": 0.9006855773926409
+        }
+      },
+      "ic_needed": {
+        "50% A": 0.051465833117421124,
+        "50% B": 0.07231609098716182,
+        "80% A": 0.07106891759613126,
+        "80% B": 0.09217886486445422
+      },
+      "ws06s_words": {
+        "mean_ic_at_which_t_is_2": 0.045943956983551276,
+        "mean_ic_at_which_t_is_its_own_tiers_bar": 0.07252078736958997,
+        "true_ic_for_a_50%_chance_at_its_own_tier": 0.07231609098716182,
+        "true_ic_for_an_80%_chance_at_its_own_tier": 0.09217886486445422,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.03": 0.03642923071189552,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.05": 0.1721187197860885
+      }
+    },
+    "WS06-RSI": {
+      "months": 96,
+      "sd": 0.1627953293683243,
+      "bar_A": 2.2105714852526344,
+      "bar_B": 3.1817171897918732,
+      "tier": "B",
+      "month_to_month_corr": -0.12646165023475622,
+      "formula": {
+        "0.0": {
+          "A": 0.014732920854154072,
+          "B": 0.0009892508525630526,
+          "A and a lone FDR discovery": 0.0009259259259258959
+        },
+        "0.01": {
+          "A": 0.056732837872852486,
+          "B": 0.006096473624283689,
+          "A and a lone FDR discovery": 0.0057639949805898295
+        },
+        "0.02": {
+          "A": 0.16146646706520598,
+          "B": 0.027449460864985897,
+          "A and a lone FDR discovery": 0.026212617167069973
+        },
+        "0.03": {
+          "A": 0.34674422566799,
+          "B": 0.09127650636943829,
+          "A and a lone FDR discovery": 0.08801587893405147
+        },
+        "0.05": {
+          "A": 0.7865242840789293,
+          "B": 0.4365427136318086,
+          "A and a lone FDR discovery": 0.4284727274790061
+        }
+      },
+      "drawn_normal": {
+        "0.0": {
+          "A": 0.014645,
+          "B": 0.000995
+        },
+        "0.01": {
+          "A": 0.05561,
+          "B": 0.0059
+        },
+        "0.02": {
+          "A": 0.16119,
+          "B": 0.027335
+        },
+        "0.03": {
+          "A": 0.346955,
+          "B": 0.091635
+        },
+        "0.05": {
+          "A": 0.787845,
+          "B": 0.43605
+        }
+      },
+      "recorded_months": {
+        "one month at a time": {
+          "0.0": {
+            "A": 0.01425,
+            "B": 0.00075
+          },
+          "0.01": {
+            "A": 0.05725,
+            "B": 0.00605
+          },
+          "0.02": {
+            "A": 0.16025,
+            "B": 0.02595
+          },
+          "0.03": {
+            "A": 0.3421,
+            "B": 0.0919
+          },
+          "0.05": {
+            "A": 0.78845,
+            "B": 0.43495
+          }
+        },
+        "circular blocks of 3": {
+          "0.0": {
+            "A": 0.0059,
+            "B": 0.0002
+          },
+          "0.01": {
+            "A": 0.03265,
+            "B": 0.00245
+          },
+          "0.02": {
+            "A": 0.1259,
+            "B": 0.01355
+          },
+          "0.03": {
+            "A": 0.32685,
+            "B": 0.0626
+          },
+          "0.05": {
+            "A": 0.82525,
+            "B": 0.4324
+          }
+        },
+        "circular blocks of 6": {
+          "0.0": {
+            "A": 0.00085,
+            "B": 0.0
+          },
+          "0.01": {
+            "A": 0.01205,
+            "B": 0.00025
+          },
+          "0.02": {
+            "A": 0.0814,
+            "B": 0.0045
+          },
+          "0.03": {
+            "A": 0.29435,
+            "B": 0.03625
+          },
+          "0.05": {
+            "A": 0.86915,
+            "B": 0.42225
+          }
+        },
+        "circular blocks of 12": {
+          "0.0": {
+            "A": 0.0,
+            "B": 0.0
+          },
+          "0.01": {
+            "A": 0.0005,
+            "B": 0.0
+          },
+          "0.02": {
+            "A": 0.03275,
+            "B": 0.0001
+          },
+          "0.03": {
+            "A": 0.2514,
+            "B": 0.00715
+          },
+          "0.05": {
+            "A": 0.91215,
+            "B": 0.4113
+          }
+        },
+        "stationary, 6 on average": {
+          "0.0": {
+            "A": 0.0004,
+            "B": 0.0
+          },
+          "0.01": {
+            "A": 0.00935,
+            "B": 0.00015
+          },
+          "0.02": {
+            "A": 0.0713,
+            "B": 0.00225
+          },
+          "0.03": {
+            "A": 0.28125,
+            "B": 0.0281
+          },
+          "0.05": {
+            "A": 0.8741,
+            "B": 0.4116
+          }
+        }
+      },
+      "with_the_rest_of_the_rule": {
+        "0.0": {
+          "bar_A": 0.01355,
+          "rule_A": 0.013,
+          "bar_B": 0.0005,
+          "rule_B": 0.0004,
+          "corr": 0.801246009917933
+        },
+        "0.01": {
+          "bar_A": 0.0571,
+          "rule_A": 0.0548,
+          "bar_B": 0.00615,
+          "rule_B": 0.0056,
+          "corr": 0.801246009917933
+        },
+        "0.02": {
+          "bar_A": 0.16085,
+          "rule_A": 0.15525,
+          "bar_B": 0.02615,
+          "rule_B": 0.0252,
+          "corr": 0.801246009917933
+        },
+        "0.03": {
+          "bar_A": 0.35125,
+          "rule_A": 0.3407,
+          "bar_B": 0.09285,
+          "rule_B": 0.09165,
+          "corr": 0.801246009917933
+        },
+        "0.05": {
+          "bar_A": 0.7875,
+          "rule_A": 0.77305,
+          "bar_B": 0.43725,
+          "rule_B": 0.4349,
+          "corr": 0.801246009917933
+        }
+      },
+      "ic_needed": {
+        "50% A": 0.03663181398739338,
+        "50% B": 0.052723673544189956,
+        "80% A": 0.05079433020278029,
+        "80% B": 0.06707580662537309
+      },
+      "ws06s_words": {
+        "mean_ic_at_which_t_is_2": 0.03323045745505996,
+        "mean_ic_at_which_t_is_its_own_tiers_bar": 0.052864958854705886,
+        "true_ic_for_a_50%_chance_at_its_own_tier": 0.052723673544189956,
+        "true_ic_for_an_80%_chance_at_its_own_tier": 0.06707580662537309,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.03": 0.09127650636943829,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.05": 0.4365427136318086
+      }
+    },
+    "WS06-MACD": {
+      "months": 96,
+      "sd": 0.16474088189949246,
+      "bar_A": 2.2207636993606017,
+      "bar_B": 3.2308964727862244,
+      "tier": "B",
+      "month_to_month_corr": 0.15143517698056663,
+      "formula": {
+        "0.0": {
+          "A": 0.014371747126228596,
+          "B": 0.0008480158306218748,
+          "A and a lone FDR discovery": 0.0009259259259258959
+        },
+        "0.01": {
+          "A": 0.05483472256627733,
+          "B": 0.005244248275614971,
+          "A and a lone FDR discovery": 0.00565129580489271
+        },
+        "0.02": {
+          "A": 0.15567144369402425,
+          "B": 0.023861911752188845,
+          "A and a lone FDR discovery": 0.025381336348639375
+        },
+        "0.03": {
+          "A": 0.3353565449639867,
+          "B": 0.0806905589547639,
+          "A and a lone FDR discovery": 0.08474348061441299
+        },
+        "0.05": {
+          "A": 0.7731337654239908,
+          "B": 0.4043992120680134,
+          "A and a lone FDR discovery": 0.41492854521056977
+        }
+      },
+      "drawn_normal": {
+        "0.0": {
+          "A": 0.014265,
+          "B": 0.000755
+        },
+        "0.01": {
+          "A": 0.05438,
+          "B": 0.005465
+        },
+        "0.02": {
+          "A": 0.15659,
+          "B": 0.0235
+        },
+        "0.03": {
+          "A": 0.335015,
+          "B": 0.080155
+        },
+        "0.05": {
+          "A": 0.77317,
+          "B": 0.4038
+        }
+      },
+      "recorded_months": {
+        "one month at a time": {
+          "0.0": {
+            "A": 0.01455,
+            "B": 0.00095
+          },
+          "0.01": {
+            "A": 0.0543,
+            "B": 0.0058
+          },
+          "0.02": {
+            "A": 0.1547,
+            "B": 0.0247
+          },
+          "0.03": {
+            "A": 0.33635,
+            "B": 0.07995
+          },
+          "0.05": {
+            "A": 0.7797,
+            "B": 0.41045
+          }
+        },
+        "circular blocks of 3": {
+          "0.0": {
+            "A": 0.0247,
+            "B": 0.00195
+          },
+          "0.01": {
+            "A": 0.07415,
+            "B": 0.01065
+          },
+          "0.02": {
+            "A": 0.17885,
+            "B": 0.03535
+          },
+          "0.03": {
+            "A": 0.3501,
+            "B": 0.10115
+          },
+          "0.05": {
+            "A": 0.75965,
+            "B": 0.4152
+          }
+        },
+        "circular blocks of 6": {
+          "0.0": {
+            "A": 0.03675,
+            "B": 0.0053
+          },
+          "0.01": {
+            "A": 0.09075,
+            "B": 0.01795
+          },
+          "0.02": {
+            "A": 0.19125,
+            "B": 0.0485
+          },
+          "0.03": {
+            "A": 0.34595,
+            "B": 0.11235
+          },
+          "0.05": {
+            "A": 0.7402,
+            "B": 0.4085
+          }
+        },
+        "circular blocks of 12": {
+          "0.0": {
+            "A": 0.02275,
+            "B": 0.00255
+          },
+          "0.01": {
+            "A": 0.06515,
+            "B": 0.0082
+          },
+          "0.02": {
+            "A": 0.15505,
+            "B": 0.02835
+          },
+          "0.03": {
+            "A": 0.3152,
+            "B": 0.08145
+          },
+          "0.05": {
+            "A": 0.7629,
+            "B": 0.37155
+          }
+        },
+        "stationary, 6 on average": {
+          "0.0": {
+            "A": 0.0268,
+            "B": 0.00275
+          },
+          "0.01": {
+            "A": 0.0731,
+            "B": 0.01025
+          },
+          "0.02": {
+            "A": 0.16825,
+            "B": 0.03355
+          },
+          "0.03": {
+            "A": 0.33375,
+            "B": 0.09155
+          },
+          "0.05": {
+            "A": 0.75125,
+            "B": 0.39415
+          }
+        }
+      },
+      "with_the_rest_of_the_rule": {
+        "0.0": {
+          "bar_A": 0.0153,
+          "rule_A": 0.0149,
+          "bar_B": 0.0008,
+          "rule_B": 0.0006,
+          "corr": 0.8371655282951185
+        },
+        "0.01": {
+          "bar_A": 0.05335,
+          "rule_A": 0.0513,
+          "bar_B": 0.00455,
+          "rule_B": 0.00445,
+          "corr": 0.8371655282951185
+        },
+        "0.02": {
+          "bar_A": 0.1569,
+          "rule_A": 0.15175,
+          "bar_B": 0.0234,
+          "rule_B": 0.02315,
+          "corr": 0.8371655282951185
+        },
+        "0.03": {
+          "bar_A": 0.33075,
+          "rule_A": 0.32185,
+          "bar_B": 0.0781,
+          "rule_B": 0.0774,
+          "corr": 0.8371655282951185
+        },
+        "0.05": {
+          "bar_A": 0.77325,
+          "rule_A": 0.75955,
+          "bar_B": 0.4043,
+          "rule_B": 0.40225,
+          "corr": 0.8371655282951185
+        }
+      },
+      "ic_needed": {
+        "50% A": 0.037240505780908886,
+        "50% B": 0.05417837858418427,
+        "80% A": 0.05157394115996201,
+        "80% B": 0.06871351857948546
+      },
+      "ws06s_words": {
+        "mean_ic_at_which_t_is_2": 0.033627591702488475,
+        "mean_ic_at_which_t_is_its_own_tiers_bar": 0.054323633709932664,
+        "true_ic_for_a_50%_chance_at_its_own_tier": 0.05417837858418427,
+        "true_ic_for_an_80%_chance_at_its_own_tier": 0.06871351857948546,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.03": 0.0806905589547639,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.05": 0.4043992120680134
+      }
+    },
+    "WS06-BOLL": {
+      "months": 99,
+      "sd": 0.1466093984095461,
+      "bar_A": 2.2571311998823695,
+      "bar_B": 3.267725727240503,
+      "tier": "B",
+      "month_to_month_corr": 0.023566133728089113,
+      "formula": {
+        "0.0": {
+          "A": 0.013109897418149781,
+          "B": 0.0007477133664552757,
+          "A and a lone FDR discovery": 0.0009259259259258956
+        },
+        "0.01": {
+          "A": 0.060237412532513024,
+          "B": 0.005966887580918651,
+          "A and a lone FDR discovery": 0.007125247321988079
+        },
+        "0.02": {
+          "A": 0.1887073463086407,
+          "B": 0.031959359765134775,
+          "A and a lone FDR discovery": 0.03681777242065272
+        },
+        "0.03": {
+          "A": 0.4158197962142401,
+          "B": 0.11672496590880393,
+          "A and a lone FDR discovery": 0.12987713170193627
+        },
+        "0.05": {
+          "A": 0.8702159140363845,
+          "B": 0.5519414808253984,
+          "A and a lone FDR discovery": 0.5778823087136504
+        }
+      },
+      "drawn_normal": {
+        "0.0": {
+          "A": 0.013125,
+          "B": 0.000615
+        },
+        "0.01": {
+          "A": 0.06081,
+          "B": 0.005765
+        },
+        "0.02": {
+          "A": 0.18896,
+          "B": 0.03171
+        },
+        "0.03": {
+          "A": 0.41692,
+          "B": 0.116195
+        },
+        "0.05": {
+          "A": 0.87085,
+          "B": 0.55233
+        }
+      },
+      "recorded_months": {
+        "one month at a time": {
+          "0.0": {
+            "A": 0.0118,
+            "B": 0.0007
+          },
+          "0.01": {
+            "A": 0.06025,
+            "B": 0.0057
+          },
+          "0.02": {
+            "A": 0.1917,
+            "B": 0.0325
+          },
+          "0.03": {
+            "A": 0.41685,
+            "B": 0.1192
+          },
+          "0.05": {
+            "A": 0.87305,
+            "B": 0.55255
+          }
+        },
+        "circular blocks of 3": {
+          "0.0": {
+            "A": 0.01555,
+            "B": 0.0009
+          },
+          "0.01": {
+            "A": 0.0639,
+            "B": 0.007
+          },
+          "0.02": {
+            "A": 0.18925,
+            "B": 0.03485
+          },
+          "0.03": {
+            "A": 0.41315,
+            "B": 0.11595
+          },
+          "0.05": {
+            "A": 0.87435,
+            "B": 0.552
+          }
+        },
+        "circular blocks of 6": {
+          "0.0": {
+            "A": 0.0118,
+            "B": 0.00125
+          },
+          "0.01": {
+            "A": 0.05445,
+            "B": 0.00595
+          },
+          "0.02": {
+            "A": 0.17635,
+            "B": 0.02875
+          },
+          "0.03": {
+            "A": 0.40835,
+            "B": 0.1043
+          },
+          "0.05": {
+            "A": 0.8864,
+            "B": 0.55535
+          }
+        },
+        "circular blocks of 12": {
+          "0.0": {
+            "A": 0.0037,
+            "B": 0.00015
+          },
+          "0.01": {
+            "A": 0.0256,
+            "B": 0.0014
+          },
+          "0.02": {
+            "A": 0.1328,
+            "B": 0.0116
+          },
+          "0.03": {
+            "A": 0.389,
+            "B": 0.0676
+          },
+          "0.05": {
+            "A": 0.9264,
+            "B": 0.56515
+          }
+        },
+        "stationary, 6 on average": {
+          "0.0": {
+            "A": 0.00755,
+            "B": 0.00045
+          },
+          "0.01": {
+            "A": 0.04305,
+            "B": 0.0032
+          },
+          "0.02": {
+            "A": 0.1569,
+            "B": 0.02105
+          },
+          "0.03": {
+            "A": 0.39255,
+            "B": 0.08995
+          },
+          "0.05": {
+            "A": 0.89925,
+            "B": 0.5473
+          }
+        }
+      },
+      "with_the_rest_of_the_rule": {
+        "0.0": {
+          "bar_A": 0.01255,
+          "rule_A": 0.01185,
+          "bar_B": 0.0004,
+          "rule_B": 0.00035,
+          "corr": 0.7706718129848837
+        },
+        "0.01": {
+          "bar_A": 0.06095,
+          "rule_A": 0.05825,
+          "bar_B": 0.0057,
+          "rule_B": 0.00515,
+          "corr": 0.7706718129848837
+        },
+        "0.02": {
+          "bar_A": 0.1937,
+          "rule_A": 0.1865,
+          "bar_B": 0.03335,
+          "rule_B": 0.03245,
+          "corr": 0.7706718129848837
+        },
+        "0.03": {
+          "bar_A": 0.41295,
+          "rule_A": 0.40125,
+          "bar_B": 0.11475,
+          "rule_B": 0.11385,
+          "corr": 0.7706718129848837
+        },
+        "0.05": {
+          "bar_A": 0.8688,
+          "rule_A": 0.8563,
+          "bar_B": 0.5492,
+          "rule_B": 0.54655,
+          "corr": 0.7706718129848837
+        }
+      },
+      "ic_needed": {
+        "50% A": 0.033172922860378866,
+        "50% B": 0.04802448929436524,
+        "80% A": 0.04573428108892043,
+        "80% B": 0.06075959404689457
+      },
+      "ws06s_words": {
+        "mean_ic_at_which_t_is_2": 0.029469597894799523,
+        "mean_ic_at_which_t_is_its_own_tiers_bar": 0.04814928160613448,
+        "true_ic_for_a_50%_chance_at_its_own_tier": 0.04802448929436524,
+        "true_ic_for_an_80%_chance_at_its_own_tier": 0.06075959404689457,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.03": 0.11672496590880393,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.05": 0.5519414808253984
+      }
+    },
+    "WS06-LOWIVOL": {
+      "months": 100,
+      "sd": 0.17133848324780612,
+      "bar_A": 2.265773170281246,
+      "bar_B": 3.2787333414288424,
+      "tier": "B",
+      "month_to_month_corr": 0.10666423020576031,
+      "formula": {
+        "0.0": {
+          "A": 0.012821410243199539,
+          "B": 0.0007197281303865998,
+          "A and a lone FDR discovery": 0.0009259259259258728
+        },
+        "0.01": {
+          "A": 0.048938363091441145,
+          "B": 0.004426084677798776,
+          "A and a lone FDR discovery": 0.005488215129163308
+        },
+        "0.02": {
+          "A": 0.14031078171903272,
+          "B": 0.020236337551731313,
+          "A and a lone FDR discovery": 0.02419295558706695
+        },
+        "0.03": {
+          "A": 0.30760717092661405,
+          "B": 0.06941490932597813,
+          "A and a lone FDR discovery": 0.08007572073021978
+        },
+        "0.05": {
+          "A": 0.7420957762433251,
+          "B": 0.365809097188758,
+          "A and a lone FDR discovery": 0.3951148137470448
+        }
+      },
+      "drawn_normal": {
+        "0.0": {
+          "A": 0.01294,
+          "B": 0.000635
+        },
+        "0.01": {
+          "A": 0.047845,
+          "B": 0.004315
+        },
+        "0.02": {
+          "A": 0.14248,
+          "B": 0.01998
+        },
+        "0.03": {
+          "A": 0.307395,
+          "B": 0.068855
+        },
+        "0.05": {
+          "A": 0.74132,
+          "B": 0.365385
+        }
+      },
+      "recorded_months": {
+        "one month at a time": {
+          "0.0": {
+            "A": 0.01665,
+            "B": 0.0009
+          },
+          "0.01": {
+            "A": 0.0574,
+            "B": 0.006
+          },
+          "0.02": {
+            "A": 0.1531,
+            "B": 0.02705
+          },
+          "0.03": {
+            "A": 0.3208,
+            "B": 0.08375
+          },
+          "0.05": {
+            "A": 0.7424,
+            "B": 0.3819
+          }
+        },
+        "circular blocks of 3": {
+          "0.0": {
+            "A": 0.0158,
+            "B": 0.00105
+          },
+          "0.01": {
+            "A": 0.0585,
+            "B": 0.00665
+          },
+          "0.02": {
+            "A": 0.16425,
+            "B": 0.02845
+          },
+          "0.03": {
+            "A": 0.34175,
+            "B": 0.09105
+          },
+          "0.05": {
+            "A": 0.73665,
+            "B": 0.4042
+          }
+        },
+        "circular blocks of 6": {
+          "0.0": {
+            "A": 0.01285,
+            "B": 0.0007
+          },
+          "0.01": {
+            "A": 0.0564,
+            "B": 0.0046
+          },
+          "0.02": {
+            "A": 0.16095,
+            "B": 0.02675
+          },
+          "0.03": {
+            "A": 0.33885,
+            "B": 0.09085
+          },
+          "0.05": {
+            "A": 0.74775,
+            "B": 0.40235
+          }
+        },
+        "circular blocks of 12": {
+          "0.0": {
+            "A": 0.0108,
+            "B": 0.00045
+          },
+          "0.01": {
+            "A": 0.0558,
+            "B": 0.0043
+          },
+          "0.02": {
+            "A": 0.1661,
+            "B": 0.02605
+          },
+          "0.03": {
+            "A": 0.3467,
+            "B": 0.09825
+          },
+          "0.05": {
+            "A": 0.739,
+            "B": 0.4128
+          }
+        },
+        "stationary, 6 on average": {
+          "0.0": {
+            "A": 0.0103,
+            "B": 0.00065
+          },
+          "0.01": {
+            "A": 0.05345,
+            "B": 0.0033
+          },
+          "0.02": {
+            "A": 0.1623,
+            "B": 0.0253
+          },
+          "0.03": {
+            "A": 0.3381,
+            "B": 0.0903
+          },
+          "0.05": {
+            "A": 0.741,
+            "B": 0.4048
+          }
+        }
+      },
+      "with_the_rest_of_the_rule": {
+        "0.0": {
+          "bar_A": 0.01265,
+          "rule_A": 0.012,
+          "bar_B": 0.0008,
+          "rule_B": 0.00075,
+          "corr": 0.8484557433213589
+        },
+        "0.01": {
+          "bar_A": 0.0483,
+          "rule_A": 0.0467,
+          "bar_B": 0.00445,
+          "rule_B": 0.00425,
+          "corr": 0.8484557433213589
+        },
+        "0.02": {
+          "bar_A": 0.1436,
+          "rule_A": 0.13895,
+          "bar_B": 0.0204,
+          "rule_B": 0.01985,
+          "corr": 0.8484557433213589
+        },
+        "0.03": {
+          "bar_A": 0.3109,
+          "rule_A": 0.30085,
+          "bar_B": 0.07265,
+          "rule_B": 0.07155,
+          "corr": 0.8484557433213589
+        },
+        "0.05": {
+          "bar_A": 0.742,
+          "rule_A": 0.727,
+          "bar_B": 0.36525,
+          "rule_B": 0.3627,
+          "corr": 0.8484557433213589
+        }
+      },
+      "ic_needed": {
+        "50% A": 0.038722677292972595,
+        "50% B": 0.056033197397004395,
+        "80% A": 0.05332875273999487,
+        "80% B": 0.07084045803415537
+      },
+      "ws06s_words": {
+        "mean_ic_at_which_t_is_2": 0.034267696649561225,
+        "mean_ic_at_which_t_is_its_own_tiers_bar": 0.056177319769442915,
+        "true_ic_for_a_50%_chance_at_its_own_tier": 0.056033197397004395,
+        "true_ic_for_an_80%_chance_at_its_own_tier": 0.07084045803415537,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.03": 0.06941490932597813,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.05": 0.365809097188758
+      }
+    },
+    "WS06-STEADY": {
+      "months": 88,
+      "sd": 0.19059451102929814,
+      "bar_A": 2.212768734706537,
+      "bar_B": 3.1691388334309227,
+      "tier": "B",
+      "month_to_month_corr": -0.06026847675717187,
+      "formula": {
+        "0.0": {
+          "A": 0.01476582339480625,
+          "B": 0.0010552665104890037,
+          "A and a lone FDR discovery": 0.0009259259259258926
+        },
+        "0.01": {
+          "A": 0.04543909864619541,
+          "B": 0.004727152830872818,
+          "A and a lone FDR discovery": 0.004215583753459517
+        },
+        "0.02": {
+          "A": 0.11404804701042796,
+          "B": 0.017163836091300105,
+          "A and a lone FDR discovery": 0.015555349257649887
+        },
+        "0.03": {
+          "A": 0.23582429895712145,
+          "B": 0.05078355629961926,
+          "A and a lone FDR discovery": 0.046762668179768874
+        },
+        "0.05": {
+          "A": 0.5991225421787729,
+          "B": 0.24833791337509403,
+          "A and a lone FDR discovery": 0.23570525633109396
+        }
+      },
+      "drawn_normal": {
+        "0.0": {
+          "A": 0.01475,
+          "B": 0.00109
+        },
+        "0.01": {
+          "A": 0.04543,
+          "B": 0.004445
+        },
+        "0.02": {
+          "A": 0.114175,
+          "B": 0.01721
+        },
+        "0.03": {
+          "A": 0.23711,
+          "B": 0.050575
+        },
+        "0.05": {
+          "A": 0.59861,
+          "B": 0.249125
+        }
+      },
+      "recorded_months": {
+        "one month at a time": {
+          "0.0": {
+            "A": 0.01485,
+            "B": 0.0008
+          },
+          "0.01": {
+            "A": 0.0464,
+            "B": 0.00495
+          },
+          "0.02": {
+            "A": 0.1171,
+            "B": 0.01765
+          },
+          "0.03": {
+            "A": 0.2421,
+            "B": 0.0536
+          },
+          "0.05": {
+            "A": 0.60345,
+            "B": 0.2569
+          }
+        },
+        "circular blocks of 3": {
+          "0.0": {
+            "A": 0.00975,
+            "B": 0.0005
+          },
+          "0.01": {
+            "A": 0.03605,
+            "B": 0.0032
+          },
+          "0.02": {
+            "A": 0.1028,
+            "B": 0.0124
+          },
+          "0.03": {
+            "A": 0.2286,
+            "B": 0.04225
+          },
+          "0.05": {
+            "A": 0.60845,
+            "B": 0.2454
+          }
+        },
+        "circular blocks of 6": {
+          "0.0": {
+            "A": 0.0054,
+            "B": 0.0002
+          },
+          "0.01": {
+            "A": 0.02725,
+            "B": 0.00165
+          },
+          "0.02": {
+            "A": 0.096,
+            "B": 0.00755
+          },
+          "0.03": {
+            "A": 0.22805,
+            "B": 0.03415
+          },
+          "0.05": {
+            "A": 0.6222,
+            "B": 0.24495
+          }
+        },
+        "circular blocks of 12": {
+          "0.0": {
+            "A": 0.0057,
+            "B": 0.00025
+          },
+          "0.01": {
+            "A": 0.0257,
+            "B": 0.00165
+          },
+          "0.02": {
+            "A": 0.09135,
+            "B": 0.00805
+          },
+          "0.03": {
+            "A": 0.2185,
+            "B": 0.03115
+          },
+          "0.05": {
+            "A": 0.618,
+            "B": 0.23445
+          }
+        },
+        "stationary, 6 on average": {
+          "0.0": {
+            "A": 0.0075,
+            "B": 0.00015
+          },
+          "0.01": {
+            "A": 0.03185,
+            "B": 0.0018
+          },
+          "0.02": {
+            "A": 0.1003,
+            "B": 0.0104
+          },
+          "0.03": {
+            "A": 0.2299,
+            "B": 0.03855
+          },
+          "0.05": {
+            "A": 0.6223,
+            "B": 0.24445
+          }
+        }
+      },
+      "with_the_rest_of_the_rule": {
+        "0.0": {
+          "bar_A": 0.0139,
+          "rule_A": 0.0133,
+          "bar_B": 0.0009,
+          "rule_B": 0.0008,
+          "corr": 0.8710584791583164
+        },
+        "0.01": {
+          "bar_A": 0.0451,
+          "rule_A": 0.04365,
+          "bar_B": 0.0039,
+          "rule_B": 0.0036,
+          "corr": 0.8710584791583164
+        },
+        "0.02": {
+          "bar_A": 0.1142,
+          "rule_A": 0.1115,
+          "bar_B": 0.0171,
+          "rule_B": 0.0167,
+          "corr": 0.8710584791583164
+        },
+        "0.03": {
+          "bar_A": 0.2362,
+          "rule_A": 0.2307,
+          "bar_B": 0.0515,
+          "rule_B": 0.051,
+          "corr": 0.8710584791583164
+        },
+        "0.05": {
+          "bar_A": 0.5967,
+          "rule_A": 0.5858,
+          "bar_B": 0.247,
+          "rule_B": 0.24565,
+          "corr": 0.8710584791583164
+        }
+      },
+      "ic_needed": {
+        "50% A": 0.04482762001687961,
+        "50% B": 0.06420066625258704,
+        "80% A": 0.06216628469745431,
+        "80% B": 0.08178784300647648
+      },
+      "ws06s_words": {
+        "mean_ic_at_which_t_is_2": 0.04063488628489366,
+        "mean_ic_at_which_t_is_its_own_tiers_bar": 0.06438879805875304,
+        "true_ic_for_a_50%_chance_at_its_own_tier": 0.06420066625258704,
+        "true_ic_for_an_80%_chance_at_its_own_tier": 0.08178784300647648,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.03": 0.05078355629961926,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.05": 0.24833791337509403
+      }
+    },
+    "WS06-RESMOM": {
+      "months": 64,
+      "sd": 0.20567860338683214,
+      "bar_A": 2.0341302757665014,
+      "bar_B": 2.9092622163834303,
+      "tier": "B",
+      "month_to_month_corr": -0.14613111757610237,
+      "formula": {
+        "0.0": {
+          "A": 0.02307692198003737,
+          "B": 0.002500000000000003,
+          "A and a lone FDR discovery": 0.0009259259259259057
+        },
+        "0.01": {
+          "A": 0.053576830964908576,
+          "B": 0.007549304355093259,
+          "A and a lone FDR discovery": 0.003084624197092418
+        },
+        "0.02": {
+          "A": 0.10967087930736463,
+          "B": 0.02003417764323904,
+          "A and a lone FDR discovery": 0.00903043577267236
+        },
+        "0.03": {
+          "A": 0.19892540130684225,
+          "B": 0.04685451050304673,
+          "A and a lone FDR discovery": 0.023285652389046622
+        },
+        "0.05": {
+          "A": 0.4681539403869638,
+          "B": 0.178118082967304,
+          "A and a lone FDR discovery": 0.10710550898084
+        }
+      },
+      "drawn_normal": {
+        "0.0": {
+          "A": 0.023505,
+          "B": 0.00252
+        },
+        "0.01": {
+          "A": 0.05319,
+          "B": 0.00756
+        },
+        "0.02": {
+          "A": 0.110265,
+          "B": 0.01947
+        },
+        "0.03": {
+          "A": 0.198605,
+          "B": 0.04603
+        },
+        "0.05": {
+          "A": 0.46872,
+          "B": 0.177135
+        }
+      },
+      "recorded_months": {
+        "one month at a time": {
+          "0.0": {
+            "A": 0.02085,
+            "B": 0.0023
+          },
+          "0.01": {
+            "A": 0.05135,
+            "B": 0.00695
+          },
+          "0.02": {
+            "A": 0.1058,
+            "B": 0.0177
+          },
+          "0.03": {
+            "A": 0.18865,
+            "B": 0.04285
+          },
+          "0.05": {
+            "A": 0.46215,
+            "B": 0.1691
+          }
+        },
+        "circular blocks of 3": {
+          "0.0": {
+            "A": 0.00945,
+            "B": 0.00025
+          },
+          "0.01": {
+            "A": 0.02955,
+            "B": 0.00205
+          },
+          "0.02": {
+            "A": 0.07575,
+            "B": 0.00795
+          },
+          "0.03": {
+            "A": 0.1625,
+            "B": 0.0245
+          },
+          "0.05": {
+            "A": 0.4684,
+            "B": 0.1397
+          }
+        },
+        "circular blocks of 6": {
+          "0.0": {
+            "A": 0.00435,
+            "B": 0.00015
+          },
+          "0.01": {
+            "A": 0.01635,
+            "B": 0.0006
+          },
+          "0.02": {
+            "A": 0.05285,
+            "B": 0.0037
+          },
+          "0.03": {
+            "A": 0.12975,
+            "B": 0.01355
+          },
+          "0.05": {
+            "A": 0.4624,
+            "B": 0.10835
+          }
+        },
+        "circular blocks of 12": {
+          "0.0": {
+            "A": 0.0029,
+            "B": 5e-05
+          },
+          "0.01": {
+            "A": 0.01415,
+            "B": 0.00035
+          },
+          "0.02": {
+            "A": 0.0474,
+            "B": 0.00185
+          },
+          "0.03": {
+            "A": 0.1252,
+            "B": 0.009
+          },
+          "0.05": {
+            "A": 0.45815,
+            "B": 0.09745
+          }
+        },
+        "stationary, 6 on average": {
+          "0.0": {
+            "A": 0.0041,
+            "B": 0.0002
+          },
+          "0.01": {
+            "A": 0.01615,
+            "B": 0.00075
+          },
+          "0.02": {
+            "A": 0.052,
+            "B": 0.00295
+          },
+          "0.03": {
+            "A": 0.13265,
+            "B": 0.01235
+          },
+          "0.05": {
+            "A": 0.4583,
+            "B": 0.10765
+          }
+        }
+      },
+      "with_the_rest_of_the_rule": {
+        "0.0": {
+          "bar_A": 0.0231,
+          "rule_A": 0.02245,
+          "bar_B": 0.00225,
+          "rule_B": 0.0018,
+          "corr": 0.8440655225552782
+        },
+        "0.01": {
+          "bar_A": 0.05395,
+          "rule_A": 0.0531,
+          "bar_B": 0.0074,
+          "rule_B": 0.0069,
+          "corr": 0.8440655225552782
+        },
+        "0.02": {
+          "bar_A": 0.1114,
+          "rule_A": 0.1092,
+          "bar_B": 0.0193,
+          "rule_B": 0.01805,
+          "corr": 0.8440655225552782
+        },
+        "0.03": {
+          "bar_A": 0.2021,
+          "rule_A": 0.19925,
+          "bar_B": 0.04855,
+          "rule_B": 0.0477,
+          "corr": 0.8440655225552782
+        },
+        "0.05": {
+          "bar_A": 0.47445,
+          "rule_A": 0.469,
+          "bar_B": 0.18015,
+          "rule_B": 0.1795,
+          "corr": 0.8440655225552782
+        }
+      },
+      "ic_needed": {
+        "50% A": 0.05208781740026745,
+        "50% B": 0.07449415759185773,
+        "80% A": 0.07407833062556764,
+        "80% B": 0.09684864505389494
+      },
+      "ws06s_words": {
+        "mean_ic_at_which_t_is_2": 0.051419650846708034,
+        "mean_ic_at_which_t_is_its_own_tiers_bar": 0.07479662369397798,
+        "true_ic_for_a_50%_chance_at_its_own_tier": 0.07449415759185773,
+        "true_ic_for_an_80%_chance_at_its_own_tier": 0.09684864505389494,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.03": 0.04685451050304673,
+        "chance_at_its_own_tier_if_the_true_ic_is_0.05": 0.178118082967304
+      }
+    }
+  }
+}
