@@ -2,7 +2,8 @@
 
 Written 22 Dec 2026 by the lead session M2 (the merge of Phase 1), and brought
 up to date on 23 Dec 2026, last from 10:02pm NZ (from the clock), after all 13 of
-WS-06's entries and the approval of two designs. It is written for a workstream
+WS-06's entries and the approval of two designs; "What comes next" again from
+10:44pm, with the item list of the filed figures. It is written for a workstream
 session. It replaces the hand-over before it. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
@@ -376,17 +377,23 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 
 ## What comes next
 
-1. **This branch**, `lead/ws06-places-and-designs`: its pull request and merge.
+1. **The filed-figures build, on branch `lead/filed-figures`, waits for the owner's
+   answer on the item list**: `research/plans/filed-figures-items.md`, Section 4,
+   four points. Rule 9 is in the design. No table, helper or check of the tables is
+   built. After the answer: the new lists' coverage counted again, the method and
+   the pass rule of each check committed before its data is read, then the three
+   tables and the helper, tests first, then the checks. The sample held to the
+   filings includes banks, fiscal years that don't end in December, a company that
+   changed its year end, a ticker that changed company, and a restated figure.
+   Every difference the rules don't explain goes to the owner, and no rule is
+   changed to make a check pass. Then the skill's table, this note and the log.
 2. **WS-06's branch**, `research/ws-06-price` at `cfbb927`: the lead's check that
    it touches only its own paths, the lead's line in `LOG.md`, then its pull
    request. Its reports were written before a blank by-sector row gave its
    reason. They stay as they are.
 3. **Approved on 23 Dec 2026 and not built.** Each is the lead's to build, tests
-   first, and none is started without a go:
-   - `research/plans/filed-figures-design.md`: how a feature reads company
-     numbers by the day each became public. WS-01, WS-02 and WS-03 cannot start
-     without it. No pull is needed. One point is left for the build: revenue and
-     cost of revenue of the same year.
+   first, and none is started without a go. (The filed figures have theirs: item 1.
+   WS-01, WS-02 and WS-03 cannot start without them.)
    - `research/plans/combination-entry-design.md`: one extra entry for each new
      workstream, the equal-weight combination of its entries. It comes before a
      new workstream registers anything. Section 6 does not change for it.

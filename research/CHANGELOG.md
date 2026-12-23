@@ -10377,3 +10377,19 @@ member taken out stays in the registry and still counts as a test.
 
 **The Phase 4 list** holds the skipped quarter as item 2,
 `trailing_twelve_months`, since 3 Dec 2026. It still holds 19 items.
+
+## 2026-12-23 (THE FILED FIGURES, from 10:26pm: the go to build, rule 9, and the item list; no table built)
+
+**Project decisions**
+- The filed-figures design is to be built as approved: the three tables, the helper
+  and the checks it lists. Nothing else on the list is built with it.
+- Rule 9, added: "a figure made from two others, such as revenue less cost of revenue
+  or assets less equity, uses the same period end and the same length of period for
+  both, or is blank. It is dated by the later of the two."
+- The item list is settled by the owner before the tables are built in full.
+
+**Measured for that list**, each method committed before its count: whether the tags
+of an item agree (`filed_items_tags.py`, `d5d9dd6`), and what the changes suggested
+would do (`filed_items_proposals.py`, `b82e6da`). The figures, and the four points
+that wait, are in `research/plans/filed-figures-items.md`. The approved lists of tags
+stand until the owner answers.

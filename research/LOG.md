@@ -1925,3 +1925,38 @@ his words): the five points.
 
 **Blockers**
 - None.
+
+## 2026-12-23 · Lead · THE FILED FIGURES, THE ITEM LIST: rule 9 added; whether an item's tags agree, measured; 12 of the 37 items suggested for a change. No table is built. STOPPED for the owner's answer (from 10:26pm NZ, from the clock)
+
+**Project decisions** (`CHANGELOG.md`, 2026-12-23, "THE FILED FIGURES")
+- The go to build the design. Rule 9: a figure made from two others is of one
+  period, or is blank, and is dated by the later.
+
+**Done** (branch `lead/filed-figures`)
+- `d5d9dd6` rule 9 in the design, and the method of the first count, before it ran.
+  The hook: 2,603 passed, 3 skipped, 4 min 34 s.
+- `b82e6da` the first result, and the method of the second, before it ran. The hook:
+  2,613 passed, 3 skipped, 3 min 38 s.
+- The commit that holds this line: the second result, the list
+  (`plans/filed-figures-items.md`), the hand-over.
+
+**Numbers** (`filed_items_tags.json`, `filed_items_proposals.json`)
+- 15 items have one tag. In all 22 with more, the tags differ by the flag set before
+  looking, so the flag sorted nothing. The definitions did.
+- Revenue with the total first is off by over 1% in 10.9% of the periods that can be
+  checked, against 19.1% on the list as it stands.
+
+**Failed, by rules set before looking**
+- Debt due in a year as maturing debt plus short-term borrowings: 51.8% off. Not put
+  forward.
+- Keeping `SalesRevenueGoodsNet` (19.2% off, 11 companies) and `CostOfGoodsSold`
+  (14.8% off): both are suggested for dropping.
+
+**Not done**
+- The three tables, the helper, the checks and the skill's table: after the answer.
+
+**Waiting on the owner**
+- Four points: Section 4 of the item list.
+
+**Blockers**
+- None.
