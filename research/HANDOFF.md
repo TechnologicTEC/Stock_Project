@@ -3,8 +3,8 @@
 Written 22 Dec 2026 by the lead session M2 (the merge of Phase 1), and brought
 up to date on 23 Dec 2026, last from 10:02pm NZ (from the clock), after all 13 of
 WS-06's entries and the approval of two designs; and again on 24 Dec from
-12:13am, with the filed figures built, and that morning, with the owner's rulings on them
-built and what is still wrong found. It is written for a workstream
+12:13am, with the filed figures built, and that morning, with the owner's two rounds of
+rulings on them built and checked. It is written for a workstream
 session. It replaces the hand-over before it. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
@@ -99,8 +99,7 @@ The order of work is the `evaluate-factor` skill
 2. **Build the feature, test first.** It reads only the view it is handed, cut
    off at its day. The skill has one table of everything that is, and is not.
    SIC codes, SPY's closes, company numbers by the day each became public, and
-   market caps are ready made and need no request (the company numbers wait for the
-   ruling in "What comes next", item 1). Other new data comes in as a table with a "date" column, the day it became public,
+   market caps are ready made and need no request. Other new data comes in as a table with a "date" column, the day it became public,
    read through `view.table`.
 3. **Run the S&P 500, commit its files, then run the S&P 400, commit its
    files.** The run's settings come from
@@ -155,8 +154,8 @@ short set once you have merged `main`. Everything takes three to four minutes:
 2026. The line is five minutes with one session and seven with two; a time over
 it goes in your log, and you tell the lead. Run nothing of your own beside a
 commit. On 23 Dec 2026 everything read 2,588 passed, 3 skipped, at `789cc53`; at
-`58ca4b5` that day it took 281 seconds. On 24 Dec it read 3,021 passed, 3 skipped, in
-241 seconds, at `ea0196e`.
+`58ca4b5` that day it took 281 seconds. On 24 Dec it read 3,043 passed, 3 skipped, in
+229 seconds, at `6aba6dc`.
 
 ## The scans that read your code
 
@@ -222,9 +221,17 @@ If your result leans on one of these, say so in your findings report, under
   known limit, settled only if it ever touches a member month.
 - Visa's ruling cell in `share_class_rulings.csv` keeps its old words, with a
   dated note that the code uses the company's own as-converted total.
-- **The filed figures** (the owner, 24 Dec 2026; sizes in report 02b, Section 5):
+- **The filed figures** (the owner, 24 Dec 2026; sizes in report 02b, Sections 5 and 6):
+  - a report can give a figure a thousand or a million times too large or too small, and
+    nothing blanks it: 0.16% of member months at most in any item, where it can be shown.
+    An entry that uses a change in the filed share count says in its registered definition
+    what size of change it treats as blank. The lab's market caps are not touched;
+  - a new holding company's own small balance sheet is handed over until its first report
+    after a merger (WestRock, Amcor, Linde);
+  - a wrong sign stays in a line that can be below zero (debt due in a year, depreciation);
   - twelve months put together from pieces are held to a second version of their earlier
-    part, and often there is none: for up to 3.6% of member months (debt_raised, S&P 500);
+    part, and often there is none: for up to 3.5% of member months (debt_raised, S&P 500).
+    Nor is the year held to its own parts;
   - transition reports (10-KT, 10-QT) are not read: 0.1% of member months or less;
   - gross profit is thinner in 2016 to 2018. An entry that uses it gives its coverage by
     year;
@@ -297,8 +304,8 @@ is copied again, on the owner's word.
 it passed on 23 Dec 2026. The baseline does not call the harness. For a change to
 `engine/`, the pattern is `baseline_engine_words_rerun.py` and its compare.
 
-**The latest baseline is `filed_24_dec_...`**, on today's pin
-(`baseline_points_rerun.py` and its compare). Hold the next one to it.
+**The latest baseline is `filed_24_dec_2_...`**, on today's pin
+(`baseline_below_zero_rerun.py` and its compare). Hold the next one to it.
 
 **Merging `main` into a branch, where `main` brings a workstream's reports and the log
 conflicts.** The hook then runs before the merge is a commit, and the registry check
@@ -397,29 +404,25 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 
 ## What comes next
 
-1. **The filed figures: the five points are ruled on, built and checked, and some
-   figures are still wrong with no rule for them. That waits for the owner**:
-   `research/reports/02b-filed-figures.md`, Section 6. **No entry is to use the tables
-   before the answer.** The branch is `lead/filed-figures`, with `main` as of WS-06's
-   merge in it, and it is not to be pushed before then. What is asked:
-   - A, a figure below zero in a line that cannot be: blank it, as suggested, or leave it
-     as a known limit;
-   - B, figures a thousand or a million times off, and C, a new holding company's own
-     balance sheet before its merger: known limits, as suggested, or a rule.
-   **If A is approved**, it changes `research/lab/filed_figures.py` and check 1's second
-   way, tests first. Then rename the four table files and the record, and the results of
-   checks 1 to 5, to `_run2`, and commit that; run `filed_figures_make.py`, the five
-   checks and the baseline again. The next baseline is held to `filed_24_dec_...`.
-   Whatever is ruled a known limit goes in the list above and in the skill.
-   **Times**: the tables 1 min 15 s; checks 2, 3 and 4 together 3 min; check 1 nine
-   minutes and check 5 eight, one after the other, since each needs 3 GB of memory.
+1. **The filed figures are done: built, ruled on twice, checked.** Report 02b
+   (`research/reports/02b-filed-figures.md`). **An entry may use them once branch
+   `lead/filed-figures` is on `main`**: the owner pushes it, opens its pull request and
+   merges it. Nothing on them waits for a ruling. What is left wrong is written down as
+   known limits (above).
+   - **If the table is ever made again**: rename the four table files, the record and each
+     check's result to the next `_run`, and commit that; then `filed_figures_make.py`, the
+     five checks and the baseline. The tables take 1 min 15 s; checks 2, 3 and 4 together
+     3 min 30 s; check 1 seven minutes and check 5 six and a half, one after the other,
+     for want of memory.
+   - **For the next lead session**: the list on WS-06 at the end of `LOG.md`'s entry "WS-06
+     IS CLOSED" (24 Dec 2026) is not done. It changes this file too.
 2. **WS-06's branch**, `research/ws-06-price` at `cfbb927`: the lead's check that
    it touches only its own paths, the lead's line in `LOG.md`, then its pull
    request. Its reports were written before a blank by-sector row gave its
    reason. They stay as they are.
 3. **Approved on 23 Dec 2026 and not built.** Each is the lead's to build, tests
-   first, and none is started without a go. (WS-01, WS-02 and WS-03 cannot start
-   without the filed figures: item 1.)
+   first, and none is started without a go. (WS-01, WS-02 and WS-03 needed the filed
+   figures, and have them once item 1's branch is merged.)
    - `research/plans/combination-entry-design.md`: one extra entry for each new
      workstream, the equal-weight combination of its entries. It comes before a
      new workstream registers anything. Section 6 does not change for it.

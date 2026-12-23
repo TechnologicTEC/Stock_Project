@@ -10451,3 +10451,29 @@ public is kept. Before, a later filing could take its place.
 
 **Found**: slips in the filings that no rule covers, report 02b, Section 6, with their size and
 what is suggested. No rule was made for them.
+
+## 2026-12-24 (THE LAST ROUND on the filed figures: a figure below zero; the known limits)
+
+**Project decisions**: "A is approved as a rule. B and C are known limits. Your three readings
+of point 1 stand. In addition:
+1. Before A is built, commit the list of items it covers. Only lines that can never be below
+   zero are on it. Revenue, income, tax, cash flow, equity and retained earnings are not. A
+   figure made from a blanked one is blank too.
+2. For B, an entry that uses a change in the filed share count says in its registered
+   definition what size of change it treats as blank. Put that in the skill.
+3. Give the share of member months B touches, by item, in report 02b."
+
+And: "This is the last round. Bring me only a check that fails, or a wrong figure above the
+materiality line. Anything smaller is a known limit, written down without asking."
+
+A is a figure below zero, B a figure at another scale, C a new holding company's own balance
+sheet before its merger.
+
+**Settled by the lead, for the owner to strike** (`plans/filed-figures-items.md`, Section 6,
+`2e6cdc4`): the 23 lines; depreciation, debt due in a year and all current debt left off,
+since each can rightly be below zero; "made from a blanked one" takes in the pieces of a twelve
+months; and, since a filed figure moves no price, a kind of wrong figure is brought to the
+owner where it touches more than 1% of an index's member months in any one item. None does.
+
+**Built.** `NEVER_BELOW_ZERO` in `research/lab/filed_figures.py`, the skill's "Below zero" and
+"Another scale", and the tables made again. The files before them are kept as `_run2`.

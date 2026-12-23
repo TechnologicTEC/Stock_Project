@@ -4,9 +4,9 @@ Written 23 Dec 2026. **Approved that night, with two changes: rule 6 for revenue
 and the known limit on the controls. The go to build it came later that night, with
 rule 9 added. The items and their tags are `filed-figures-items.md`, approved the same
 night: 40 items, not the 37 below. BUILT AND CHECKED that night. The five points these
-rules did not settle were ruled on on 24 Dec 2026 and are rules 10 to 12 below, with
-rule 7 made stricter; the tables were made again that morning. The results, and what is
-still wrong and waits for the owner, are `research/reports/02b-filed-figures.md`.** WS-01 (valuation), WS-02 (quality) and WS-03
+rules did not settle were ruled on on 24 Dec 2026, and then what the checks still found:
+rules 10 to 13 below, with rule 7 made stricter. The tables were made again after each
+round. The results and the known limits are `research/reports/02b-filed-figures.md`.** WS-01 (valuation), WS-02 (quality) and WS-03
 (debt) all need it. Coverage figures are from
 `research/workstreams/phase_2/results/filings_coverage.json`; the method is the
 text of `filings_coverage.py`, committed at `789cc53` before it was run. No return
@@ -169,6 +169,12 @@ one's figures, unless that is already ruled "carried on".
    thinner years 2016 to 2018 are known limits** (the same day). An entry that uses
    gross profit gives its coverage by year, and one that uses revenue says what it
    does with banks, whose revenue is before their interest cost.
+13. **A figure below zero is blank in a line that can never be** (the owner, later that
+   day), as for two bases. The 23 lines are `filed-figures-items.md`, Section 6. A figure
+   put together or made from one that is below zero is blank too. A figure at another
+   scale, and a new holding company's own balance sheet before its merger, are known
+   limits; an entry that uses a change in the filed share count says in its registered
+   definition what size of change it treats as blank.
 
 **One helper** in `research.lab.features` reads them for a feature: the newest
 figure of an item for every name on the view's day, and the one a year before.

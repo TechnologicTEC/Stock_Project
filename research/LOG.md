@@ -2093,3 +2093,42 @@ his words): the five points.
 
 **Blockers**
 - WS-01, WS-02 and WS-03 wait for that answer.
+
+## 2026-12-24 · Lead · THE FILED FIGURES ARE DONE: a figure below zero is blank in the 23 lines that can never be; the tables made a third time; every check and the baseline pass; what is left wrong is written down as known limits (first commit 10:01am, written from 10:32am NZ, from the clock)
+
+**Project decisions** (`CHANGELOG.md`, 2026-12-24, "THE LAST ROUND")
+- A is a rule, for lines that can never be below zero. B and C are known limits. The lead's
+  three readings of point 1 stand. This is the last round.
+
+**Done** (branch `lead/filed-figures`)
+- `2e6cdc4` the list of the 23 lines, how the ruling is read, and what would be brought to the
+  owner, before anything was built. 3,023 passed, 3 skipped, 2 min 51 s.
+- `6aba6dc` the rule, tests first; the skill's words; the checks' texts and the baseline's
+  rule; the earlier files kept as `_run2` and `_run1`. 3,043 passed, 3 skipped, 3 min 49 s.
+- The commit that holds this line: the new tables' record, the results, report 02b, the
+  design, the hand-over.
+
+**Numbers** (`reports/02b-filed-figures.md` names each file)
+- Checks 1, 2 and 4 pass, check 3 gives what it gave, the baseline passes its rule.
+- The rule blanks 1,114 and 690 figures. shares_sold loses most: 1.21% and 1.00% of member
+  months, more than the 0.81% and 0.66% measured before the ruling, because a figure made from
+  a piece below zero is blank too.
+- A figure at another scale touches at most 0.16% of member months in any item.
+
+**Written down without asking**, each under 1% of member months
+- A wrong sign in a line that can be below zero: the New York Times's debt due in a year,
+  minus 254 million, is one of the ten strangest.
+- Hill-Rom's balance sheet, in millions as if in dollars.
+
+**Failed, or not as it should be**
+- Nothing failed.
+
+**Not done**
+- The list "For the next lead session" in the entry "WS-06 IS CLOSED", above, is left as it
+  is and still waits.
+
+**Waiting on the owner**
+- The push of this branch, its pull request and its merge.
+
+**Blockers**
+- None.
