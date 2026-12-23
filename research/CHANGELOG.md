@@ -10477,3 +10477,50 @@ owner where it touches more than 1% of an index's member months in any one item.
 
 **Built.** `NEVER_BELOW_ZERO` in `research/lab/filed_figures.py`, the skill's "Below zero" and
 "Another scale", and the tables made again. The files before them are kept as `_run2`.
+
+## 2026-12-24 (THE COMBINATION ENTRY and four small builds before WS-02)
+
+**Project decisions**, on the go to build:
+- "'Enough values' means at least 20 names with a value in at least half of the window's
+  months, in both indexes; a script shows it for every member before the first entry runs."
+- "The average is rounded to 12 decimals before it is ranked, with a test that equal totals
+  reached by different members share a rank."
+- Each run saves its noise features' t values, in the smallest form from which a noise bar can
+  be computed again.
+- "The short set runs a findings report's own tests when the report or its words change. A
+  closed workstream's tests run only when its own files, the lab, the engine, the shared test
+  files or the requirements change; GitHub still runs everything."
+- Section 6 does not change. WS-02, quality, is the next workstream.
+
+**What changed in the lab**
+
+| What | Where | Why |
+|---|---|---|
+| The combination entry | `features/combination.py`, `enough_values.py`, `registry.combination_problems`; the skill, `RULES.md`, `PROGRAM.md` Section 7 and prompt 11.2 | `plans/combination-entry-design.md`, approved 23 Dec |
+| The S&P 400 report's first table says that 63 and 126 trading days have a verdict, and where | `harness.py` | WS-06's place 9 |
+| A run writes `<ENTRY-ID>_<index>_noise<N>.json`: 40,000 t values as whole ten-thousandths | `noise_file.py`, `harness.py` | Issue 12 of WS-06's review |
+| The hook's choice of tests | `hook_set.py`, the comment in `pre-commit.sh` | The go, point 4 |
+
+**The smallest form**, measured on 40,000 drawn values: whole ten-thousandths as text 229 KB,
+101 KB inside git; four decimals as text 300 and 110; numbers of four bytes 160 and 148, which
+nobody can read and the check before a push cannot see into. A bar comes back to four decimals.
+
+**Settled by the lead, for the owner to strike**
+- The check also holds the combination to tier B, to one test, to a reason for one index only
+  where every member has one, and to the lab's words for its definition: each is the design's.
+- It reads the list from the commit each run was made from, so a member dropped between a run
+  and the commit of its files is seen.
+- A findings report's tests run on any file of its workstream in a short commit, not on the
+  report and its words alone: the report copies from the notes, the results and the registry.
+- "The engine" takes in `db/`, which it stands on; "the shared test files" is `tests/conftest.py`
+  and all of `tests/research/` but another workstream's folder; and `PROGRAM.md` is added, since
+  WS-06's report quotes it. A test follows every import of WS-06's tests and holds the list to it.
+- `RESEARCH_HOOK=all`, a merge being finished and any doubt still run everything, the closed
+  workstream's tests too.
+
+**Corrected**, from the list at the end of `LOG.md`'s entry "WS-06 IS CLOSED": the hand-over
+(WS-06 closed, 54 tests, each entry's own power, the industry codes' dates, the FDR step); the
+red team's path in `RULES.md` and `PROGRAM.md` Section 9; a feature built from counts, in the
+skill and `RULES.md`; report 02a (growth's spread 0.142, valuation 15% and 33%, "23% to 26%",
+and the order of the months, which the review tested); the moved note's place, in WS-06's own
+hand-over and log.

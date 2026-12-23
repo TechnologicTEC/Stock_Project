@@ -2132,3 +2132,68 @@ his words): the five points.
 
 **Blockers**
 - None.
+
+## 2026-12-24 · Lead · THE COMBINATION ENTRY is built, with four smaller things, before WS-02 starts; the hook's text waits for the owner's word (first commit 11:42am, written from 12:26pm NZ, from the clock)
+
+**Project decisions** (`CHANGELOG.md`, 2026-12-24, "THE COMBINATION ENTRY")
+- The go for all five steps, with two rules added to the design: what "enough values" means,
+  and rounding to 12 decimals before ranking. WS-02, quality, is next.
+
+**Done** (branch `lead/combination-entry`, tests first in each)
+- `df93391` the combination entry, its registry check, the script for enough values, the skill
+  and the rules. 3,122 passed, 3 skipped, 4 min 21 s.
+- `5544fb4` the S&P 400 report's first table. 3,124 passed, 3 skipped, 4 min 28 s.
+- `eaf7d29` the noise t values saved. 3,134 passed, 3 skipped, 4 min 36 s.
+- `f114df4` the hook's choice of tests; the baseline's script and rule. 3,182 passed, 3
+  skipped, 4 min 7 s.
+- `6a90654` what WS-06's close left. 3,185 passed, 3 skipped, 4 min 14 s.
+- The commit that holds this line: the baseline's results, the hand-over for WS-02, this entry.
+
+**Numbers**
+- **The baseline** at `f114df4`, the last commit that changed the lab: 2,905 values, 2,904
+  equal, the commit's name the other. The rule passes
+  (`phase_2/results/combination_24_dec_compare.json`).
+- **The hook's time.** The short set: 42 s before (297 tests) and 42 s with the findings
+  report's tests (423). Everything: 247 s at `f114df4`; less the closed WS-06's 282 tests,
+  249 s on the same commit. **So leaving them out saves nothing that can be seen**: everything
+  took 247 to 276 s over the day's five commits. By the work done it is 24 s at best (97 of 795
+  seconds, over four workers; `6a90654`). `test_lab_harness_registry.py` is 38% of the work.
+- **The script for enough values** takes up to seven minutes an index with both run side by
+  side, nearly all of it the lab's loader reading each name's prices and filings once.
+- The program's count of tests is 54.
+
+**Failed, or not as it should be**
+- `eaf7d29`'s first try was refused by the hook: `test_known_null_2_run.py`'s
+  `test_the_stopwatch_times_the_harness_larger_steps_and_changes_no_figure` moves a run's files
+  aside by name and did not know the new one. The test was put right; the refusal it met is right.
+- One new test passed on the empty stub, since it held two empty answers together. It was given
+  a figure to hold. The three tests of the noise file's form came with their module, and were
+  each seen to fail with the form changed.
+
+**Why the hook refused a merge partway through** (looked at, nothing changed)
+- The registry check asks that each report a tested entry names has no change git has not
+  committed, and it asks `HEAD`. When a merge stops at a conflict, the reports `main` brings are
+  staged and `HEAD` is still the branch's own last commit, so each of them reads as uncommitted.
+  The commit that would settle it is the one the hook then refuses. Made again in a small
+  repository of its own: the same files are refused before the merge commit and pass after it.
+- What would settle it: while a merge is unfinished, a report staged exactly as the other
+  branch's last commit has it counts as committed there. One changed on the way is still refused.
+- A merge with no conflict runs no test on this PC at all: git does not call the pre-commit hook
+  for it (tried). GitHub's run on the pull request is its only check.
+
+**Not done**
+- No entry was run, no return of a new feature was read, no data was pulled. Section 6 is as it was.
+- `.git/hooks/pre-commit` is not touched. The choice of tests is in `hook_set.py`, which the hook
+  already reads from the branch it runs in; only the hook's comment changed. So nothing rests on
+  the new choice before the owner's word: this branch's last two commits were made with
+  `RESEARCH_HOOK=all`.
+- Nothing checks that `enough_values` was run or that the combination ran last: the skill says
+  both, and the order of the commits shows them.
+
+**Waiting on the owner**
+- The hook's text and its choice of tests.
+- Whether the registry check is to read an unfinished merge as above.
+- The push of this branch, its pull request and its merge. WS-02 starts from `main` after it.
+
+**Blockers**
+- None.
