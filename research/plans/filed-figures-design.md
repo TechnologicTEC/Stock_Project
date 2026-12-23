@@ -1,6 +1,7 @@
 # A design: how a feature reads company numbers, by the day each became public
 
-Written 23 Dec 2026. **A proposal. Nothing is built.** WS-01 (valuation), WS-02
+Written 23 Dec 2026. **Approved that night, with two changes: rule 6 for revenue,
+and the known limit on the controls. Nothing is built.** WS-01 (valuation), WS-02
 (quality) and WS-03 (debt) all need it. Coverage figures are from
 `research/workstreams/phase_2/results/filings_coverage.json`; the method is the
 text of `filings_coverage.py`, committed at `789cc53` before it was run. No return
@@ -116,7 +117,7 @@ through `settings.lab_tables(...)`. None needs a request.
 
 | Table | A row is | Columns |
 |---|---|---|
-| `filed_figures` | one figure, on the day it became known | date, filings, item, tag, period_end, kind (balance or twelve months), value |
+| `filed_figures` | one figure, on the day it became known | date, filings, item, tag, period_end, kind (balance, twelve months, or a full year as filed), value |
 | `filed_for` | one member month | date (its as-of day), key, filings |
 | `market_caps` | one member month | date (its as-of day), key, market_cap |
 
@@ -135,10 +136,15 @@ one's figures, unless that is already ruled "carried on".
    in the row.
 4. **A change over a year uses the same tag at both ends**, or is blank.
 5. **Too old is blank.** 200 days by default, and a feature may ask for less.
-6. **A blank stays blank.** A feature may read "no buyback line" as zero only if
+   Rule 6 is the one exception.
+6. **Revenue falls back to the last full year.** Wherever twelve months of revenue
+   that ended in the last 200 days can't be made, the last full year as filed is
+   used, up to 400 days old, and the row is marked. It holds in every year and for
+   any cause, not for 2018 and 2019 alone. It is for revenue and no other item.
+7. **A blank stays blank.** A feature may read "no buyback line" as zero only if
    its registered definition says so, and only where the same company's operating
    cash flow is there for the same period.
-7. **Amounts in US dollars only.** Share counts carry `one.splits`, as now.
+8. **Amounts in US dollars only.** Share counts carry `one.splits`, as now.
 
 **One helper** in `research.lab.features` reads them for a feature: the newest
 figure of an item for every name on the view's day, and the one a year before.
@@ -146,8 +152,18 @@ Features of one month share the work. No feature handles tags, days or quarters
 itself, so the three workstreams cannot each do it their own way.
 
 **What does not change.** `one.pit`, the engine, the four controls and the
-baseline. So the incremental row still measures a new feature against the score's
-own valuation and profitability, skipped quarter included.
+baseline.
+
+**A known limit that follows: the controls keep the skipped quarter.** The
+incremental row measures a new feature against the score's own factors, as the
+engine makes them. So a value or quality entry can look new only because it
+repairs that flaw. **Every findings report on such an entry says so beside its
+incremental row.** The flaw in the site's score is item 2 of the Phase 4 list
+(`registry/ws-00.yaml`, `trailing_twelve_months`).
+
+**For the build to settle: two items in one figure.** Where revenue is a full
+year that stands in, a cost of revenue taken from it (rule 6 with choice 3) has to
+be of the same year. No rule above says so yet.
 
 **Its size**, from a rough count on 60 of the 1,326 sets of filings: about 1.4
 million rows, and 0.16 seconds to cut at a month.
@@ -158,7 +174,8 @@ million rows, and 0.16 seconds to cut at a month.
   already on disk.
 - The items it shares with `one.pit`, value by value, with every difference
   explained by a rule above.
-- Coverage printed again from the finished table: it must match this page.
+- Coverage printed again from the finished table: it must match this page, but for
+  revenue, which rule 6 raises.
 
 ## What is not in it
 
@@ -169,12 +186,14 @@ million rows, and 0.16 seconds to cut at a month.
   in a usable form.
 - Restated history as a data vendor gives it.
 
-## Choices that are open
+## The choices, decided 23 Dec 2026
 
-| # | Choice | Proposed | Why, and what the other costs |
+1, 3, 4 and 5 as proposed; 2 made a rule for every year.
+
+| # | Choice | Decided | Why, and what the other costs |
 |---|---|---|---|
 | 1 | The value as first filed, or as last corrected by that day | As first filed | It is the rule in force. In a rough count on 60 companies, of the figures given again later, 9% of cash flows, 6% of revenues and 3% of net incomes had moved by more than 1% |
-| 2 | Revenue in 2018 and 2019 | Fall back to the last full year, up to 400 days old, and mark it | Coverage in 2018 goes from 84% to 90% in the S&P 500 and from 76% to 82% in the S&P 400. Joining the two tags would fill more, on a rule nobody has checked |
+| 2 | Revenue where twelve months can't be made | Rule 6: the last full year, up to 400 days old, marked, in any year | Coverage goes at most from 91.6% to 95.0% in the S&P 500 and from 85.8% to 89.4% in the S&P 400 (in 2018 from 84% to 90%, and from 76% to 82%). At most, because the count at 400 days also took twelve months that end at a quarter. The finished table gives the true figure. Joining two tags was not chosen: nobody has checked a rule for it |
 | 3 | Gross profit | Its own tag, or revenue less cost of revenue | With assets, 58% and 57%, against 36% and 42% for the tag alone |
 | 4 | Banks and property companies | Left blank where the line does not exist | Each entry says so in its definition. A rule of their own would be a feature of its own |
 | 5 | Hand over the market cap | Yes, the lab's own | Every value signal needs one. If each workstream makes its own, there would be three |

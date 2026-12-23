@@ -10348,3 +10348,32 @@ million dollars, is the year, plus the half, less the half before.
 **Two designs, neither built**: `plans/filed-figures-design.md` and
 `plans/combination-entry-design.md`. The sizes and the rate of later corrections
 in the first are a rough count on 60 companies, and are marked so.
+
+## 2026-12-23 (THE TWO DESIGNS APPROVED, from 10:02pm: the choices, and WS-06's places 8 to 10; nothing built)
+
+**Project decisions.** Each choice stands as its design proposed it, except:
+
+| Design | Decision | Written in |
+|---|---|---|
+| Filed figures, choice 2 | A rule and not a pair of years: wherever twelve months of revenue can't be made, the last full year is used, up to 400 days old, and the row is marked | Rule 6 |
+| Filed figures, a known limit | The four controls keep the skipped quarter, so a value or quality entry can look new only because it repairs that flaw. Every such findings report says so beside its incremental row | "What does not change"; the hand-over's known limits |
+| Combination, choice 4 | All members and the combination are built, and shown to give enough values in both indexes, before the first entry runs. A member that fails there is taken out by a dated line, and the divisor falls with it. After the first run none is taken out for any reason. A member found faulty later is a ruling, and the combination waits | "The order of work" |
+
+**WS-06's three new places** (its hand-over at `cfbb927`)
+
+| # | Decision |
+|---|---|
+| 8. Section 8 asks for figures that Section 6.4 says may not be cited | WS-06's reading is right: they are in the tables, marked "no verdict", and no sentence rests on one |
+| 9. The longer holds read two ways in the S&P 400's reports | WS-06's reading is right: 63 and 126 trading days are judged. The first table of the S&P 400's report is to say that they have verdicts. Built later |
+| 10. Two counts of equal values can differ | No change |
+
+**The hook's short set** is to run a findings report's own tests when the report
+or its words change. Built later. Until then such a commit runs none of them,
+unless it is made with `RESEARCH_HOOK=all`.
+
+**Two readings of the lead's, marked in the combination design**: "enough values"
+is the harness's own rule (a month with 20 names and two different values), and a
+member taken out stays in the registry and still counts as a test.
+
+**The Phase 4 list** holds the skipped quarter as item 2,
+`trailing_twelve_months`, since 3 Dec 2026. It still holds 19 items.

@@ -1,6 +1,7 @@
 # A design: one extra entry for each new workstream, the equal-weight combination of its entries
 
-Written 23 Dec 2026. **A proposal. Nothing is built.** WS-06 gets none: its 13
+Written 23 Dec 2026. **Approved that night, with one change: which members are in
+is settled before the first entry runs. Nothing is built.** WS-06 gets none: its 13
 results have been seen, so a combination of them could no longer be registered
 before them. What it would have shown was not worked out.
 
@@ -40,7 +41,7 @@ measurement of any entry here.
 | Field | What it says |
 |---|---|
 | id | `WSXX-ALL` |
-| combines | the ids of every other entry in the file |
+| combines | the ids of every other entry in the file, less any taken out by a dated line before the first run |
 | definition | below, the same words in every workstream |
 | tier | B |
 | predicted_sign | 1, as every entry's is |
@@ -55,24 +56,36 @@ measurement of any entry here.
    list, blanks included. So a blank adds nothing: the middle of the scale.
 3. A name with a rank in fewer than half of the entries has no value.
 
-**Equal weight, whatever is seen.** No weight, no member and no sign moves after
-the commit. Two near copies count twice. That is known beforehand, from rankings
+"The list" is the list as it stands when the first entry runs. Where a member was
+taken out before that, the divisor falls with it, and so does the half.
+
+**Equal weight, whatever is seen.** No weight and no sign moves after the commit,
+and no member after the first run. Two near copies count twice. That is known beforehand, from rankings
 alone, and is a matter for the list before it is registered.
 
 ## The order of work
 
 1. The list is settled. All its entries and `WSXX-ALL` are registered in one
    commit.
-2. The features are built. The combination calls its members' own functions on
-   the same view, so no signal is written twice and the harness needs no change.
-3. The entries are run one at a time. **The combination goes last**, so that a
-   fault in a member shows before it. The order cannot change its value.
+2. **Every member and the combination are built, and shown to give enough values
+   in both indexes, before the first entry runs.** No return is read for it. The
+   combination calls its members' own functions on the same view, so no signal is
+   written twice and the harness needs no change.
+3. **A member that fails there is taken out of the combination by a dated line**,
+   committed before the first run. The divisor falls with it. Its own entry stays
+   in the registry with the reason, and still counts.
+4. The entries are run one at a time. **After the first run no member is taken out
+   for any reason.** The combination goes last, so that a fault in a member shows
+   before it. The order cannot change its value.
+
+"Enough values" is read here as the harness's own rule: a month with at least 20
+names that have a value, and two different values among them.
 
 | If | Then |
 |---|---|
 | A member is "not shown" | It stays in. That is the point |
-| A member cannot be built, or is refused for too few values | The combination cannot be made as registered. It is not run, and the case is ruled on |
-| A member is stamped "suspect" | The combination waits until the stamp is cleared |
+| A member cannot be built, or gives too few values, before the first run | It is taken out by a dated line |
+| A member is found faulty after the first run, or stamped "suspect" | It is not taken out. The case is ruled on, and the combination waits |
 | An entry is registered later | It is not in the combination, and there is no second one |
 
 ## The points asked about
@@ -91,7 +104,7 @@ floor.**
 |---|---|---|
 | Only names with every entry | Cleanest | Coverage falls to the worst overlap: the inputs of Piotroski's score alone are all there for 46% and 40% of member months |
 | The average of the ranks a name has | Uses everything | A name with 4 of 8 ranks has an average that swings about 1.4 times as far, so the top fifth fills with names little is known about |
-| **A blank adds nothing (proposed)** | A name needs broad support to reach the top fifth | Banks sit nearer the middle where a signal has no meaning for them. The report's coverage says how many names have a value |
+| **A blank adds nothing (chosen)** | A name needs broad support to reach the top fifth | Banks sit nearer the middle where a signal has no meaning for them. The report's coverage says how many names have a value |
 
 This is part of the combination's own definition. No member's blank is filled in.
 
@@ -118,7 +131,7 @@ indexes, one run in each: each is what 6.4 already says.
 It would have to change, with written approval, for any of these: tier A for a
 combination, a bar of its own, or leaving it out of the FDR count.
 
-**What would change elsewhere, once approved**
+**What changes elsewhere when it is built**
 
 | Where | What |
 |---|---|
@@ -126,13 +139,15 @@ combination, a bar of its own, or leaving it out of the FDR count.
 | The `evaluate-factor` skill, and its approved text | Steps 1 and 3, and the `combines` field in the template |
 | `PROGRAM.md` Section 7 and prompt 11.2 | One line each. Neither is frozen |
 | `research/lab/features/` | One shared function that averages ranks, so every workstream's is the same, with its tests |
-| The registry check | For an id that ends in `-ALL`: `combines` names every entry of its first commit, all were registered in that commit, none had run, and the list and definition have not changed since. **Today only an entry's tier, sign and seed are held to its first commit**, so without this a member could be dropped unseen |
+| The registry check | For an id that ends in `-ALL`: `combines` names every entry of its first commit, all were registered in that commit, none had run, and the definition has not changed since. A member leaves the list only by a dated line committed before the file's first run. **Today only an entry's tier, sign and seed are held to its first commit**, so without this a member could be dropped unseen |
 
-## Choices that are open
+## The choices, decided 23 Dec 2026
 
-| # | Choice | Proposed |
+1, 2 and 3 as proposed; 4 changed.
+
+| # | Choice | Decided |
 |---|---|---|
 | 1 | Tier A where every member is tier A | No. It needs a change to Section 6, and a mix chosen here is not a published signal |
 | 2 | What a blank counts for | Nothing either way, with half of the entries as the floor |
 | 3 | Entries registered after the first batch | Left out, with no second combination |
-| 4 | A member that cannot be run | The combination is not run until it is ruled on |
+| 4 | A member that cannot be run | Settled before any result: taken out by a dated line before the first run, and never after it. A fault found later is ruled on, and the combination waits |

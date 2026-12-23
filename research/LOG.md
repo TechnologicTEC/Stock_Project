@@ -1894,3 +1894,34 @@ his words): the five points.
 
 **Blockers**
 - None.
+
+## 2026-12-23 · Lead · THE TWO DESIGNS are approved, with three changes; WS-06's places 8 to 10 are settled; nothing is built (from 10:02pm NZ, from the clock)
+
+**Project decisions** (`CHANGELOG.md`, 2026-12-23, "THE TWO DESIGNS APPROVED")
+- Filed figures: approved. Revenue falls back to the last full year in any year,
+  not in 2018 and 2019 alone. The controls keep the skipped quarter: a known
+  limit that every findings report on a value or quality entry states.
+- Combination entry: approved. Its members are settled before the first entry
+  runs, and none is taken out after.
+- WS-06's place 8: its reading is right. 9: its reading is right, and the S&P
+  400's first table is to say so. 10: no change.
+- The short hook is to run a findings report's own tests when the report or its
+  words change.
+
+**Done** (branch `lead/ws06-places-and-designs`)
+- The commit that holds this line: the decisions in both designs, this log, the
+  changelog and the hand-over.
+
+**Found**
+- The skipped quarter in the site's own score is on the Phase 4 list already:
+  item 2, `trailing_twelve_months`. Nothing was added.
+- The design gave the fallback's coverage as a figure. It is an upper limit, and
+  now says so.
+
+**To build later**: the two designs, place 9's words, the hook's change.
+
+**Waiting on the owner**
+- The push of this branch, its pull request and its merge.
+
+**Blockers**
+- None.

@@ -1,8 +1,8 @@
 # Research hand-over: what a Phase 2 workstream starts from
 
 Written 22 Dec 2026 by the lead session M2 (the merge of Phase 1), and brought
-up to date on 23 Dec 2026, last from 9:44pm NZ (from the clock), after all 13 of
-WS-06's entries and its seven new places. It is written for a workstream
+up to date on 23 Dec 2026, last from 10:02pm NZ (from the clock), after all 13 of
+WS-06's entries and the approval of two designs. It is written for a workstream
 session. It replaces the hand-over before it. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
@@ -185,6 +185,10 @@ If your result leans on one of these, say so in your findings report, under
 - The incremental row is measured on the names that have all four controls:
   about seven name-months in ten in the S&P 500 (99 of the 101 months), three
   in four in the S&P 400. Each report prints both counts.
+- **The four controls keep the skipped quarter.** The engine's "twelve months"
+  misses the fourth quarter on about 84% of name-dates. So a value or quality
+  entry can look new only because it repairs that flaw. Every findings report on
+  one says so beside its incremental row, as well as under "Data".
 - Six S&P 500 names have no price file: GOOG, NWS, FOX, DISCK, UA and ACE. A
   report lists them as refused for "no price file".
 - Before January 2021 the check that a ticker's prices are one company's is
@@ -377,15 +381,20 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
    it touches only its own paths, the lead's line in `LOG.md`, then its pull
    request. Its reports were written before a blank by-sector row gave its
    reason. They stay as they are.
-3. **Two designs wait for a decision, and neither is built.** Each ends with a
-   table of the choices that are open:
+3. **Approved on 23 Dec 2026 and not built.** Each is the lead's to build, tests
+   first, and none is started without a go:
    - `research/plans/filed-figures-design.md`: how a feature reads company
      numbers by the day each became public. WS-01, WS-02 and WS-03 cannot start
-     without it, or something like it. No pull is needed.
+     without it. No pull is needed. One point is left for the build: revenue and
+     cost of revenue of the same year.
    - `research/plans/combination-entry-design.md`: one extra entry for each new
-     workstream, the equal-weight combination of its entries. It has to be
-     settled before a new workstream registers anything. Section 6 does not
-     change for it.
-4. **Still open for WS-06**: the FDR step across the program. The findings report
-   was written beside this work and has not been checked by the lead. With it
-   came three more unclear places, 8 to 10 in WS-06's own hand-over: not settled.
+     workstream, the equal-weight combination of its entries. It comes before a
+     new workstream registers anything. Section 6 does not change for it.
+   - The first table of the S&P 400's report says that 63 and 126 trading days
+     have verdicts (WS-06's place 9).
+   - The hook's short set runs a findings report's own tests when the report or
+     its words change. Until then such a commit is made with `RESEARCH_HOOK=all`.
+4. **WS-06's places 8 to 10 are settled**: its readings of 8 and 9 are right, and
+   10 needs no change (`CHANGELOG.md`, 23 Dec 2026, "THE TWO DESIGNS APPROVED").
+5. **Still open for WS-06**: the FDR step across the program, and the lead's check
+   of its findings report.
