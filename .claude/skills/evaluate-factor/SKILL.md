@@ -138,7 +138,9 @@ cut off at the as-of day, the day before the month is entered.
 | Closes | yes | `one.prices["close"]`: split-adjusted, with no dividends, from 4 January 2016 and only since the name's last cut |
 | The newest close as traded | yes | `one.raw_close` |
 | Splits | yes | `one.splits`: (first day on the new basis, factor) |
-| Filed figures | yes | `one.pit`, as first filed, by the day filed: revenue, gross_profit, net_income, eps_diluted, equity, assets, liabilities, long_term_debt, shares. `{}` where the lab has no filings |
+| Company numbers, by the day each became public | if asked for (step 6) | `filed.figures(view, "net_income")`, from `research.lab.features import filed`: a row a name, with value, before (a year earlier, under the same tag), tag, period_end and stands_in. 40 items, below. It reads `view.table("filed_figures")` and `view.table("filed_for")`; do not read them yourself. **Use this for a new entry** |
+| Market caps | if asked for (step 6) | `filed.market_caps(view)`, from `view.table("market_caps")`: the lab's own. January 2016 has none |
+| The engine's filed figures | yes | `one.pit`, as first filed, by the day filed: revenue, gross_profit, net_income, eps_diluted, equity, assets, liabilities, long_term_debt, shares. `{}` where the lab has no filings. Single quarters, most often with no fourth: four of them added up are not a year |
 | Which company it is | yes | `one.cik`, `one.key`, `one.ticker`, `one.as_of`, `one.notes` |
 | An earlier scoring day | yes | `view.at(day)`, or `view.name(key, on=day)`. A later one raises Lookahead |
 | A costly step shared by features | yes | `view.remember(tag, build)`, kept for the one day |
@@ -148,9 +150,57 @@ cut off at the as-of day, the day before the month is entered.
 | Open, high, low and volume | no | They are in the raw files: a request |
 | Dividends | no | A request |
 | A sector | no | `one.profile` is blank. The harness makes the sector-neutral row itself |
-| Market cap | no | The harness makes the size-neutral row itself |
 | The French factors | no | Not in features (the owner, 23 Dec 2026): no day is known on which each value became public. The report's Section 10 measures exposure to them |
 | A return, a control's value, another feature's value | no | The harness holds them |
+
+### The 40 items of `filed.figures(view, item)`
+
+Twelve months, in dollars: revenue, cost_of_revenue, gross_profit,
+operating_income, pretax_income, income_tax, net_income, interest_expense,
+overheads, research_and_development, depreciation, operating_cash_flow,
+capital_spending, dividends_paid, buybacks, shares_sold, debt_raised,
+debt_repaid. Balances, in dollars: assets, liabilities, equity, cash,
+short_term_investments, current_assets, current_liabilities, receivables,
+inventory, payables, plant, goodwill, retained_earnings, long_term_debt (due
+after a year), debt_due_in_a_year (long-term debt falling due),
+short_term_borrowings (short from the start), current_debt_all (both of those),
+long_term_debt_total, minority_interest, preferred_stock. Share counts, on the
+day's basis: shares_engine_tag, shares_cover_page. Their tags in order are
+research.lab.filed_figures.ITEMS.
+
+**A blank is not a zero.** A figure is blank when its period ended over 200 days
+before the as-of day; ask for less with max_age. A blank "no buyback line" may be
+read as zero only if the registered definition says so, and only where the same
+company's operating_cash_flow is there for the same period_end. To take one item
+from another, use only names whose two period_end are the same day. Revenue alone
+falls back to the last full year, up to 400 days old, marked stands_in.
+Banks and property companies have no gross profit and no current assets: the
+definition says what the entry does with them.
+
+Ten items come from tags that do not all mean the same. The first with a figure
+in date is used, and the row's tag says which:
+
+| Item | Its tags in order, and what each means |
+|---|---|
+| net_income | `NetIncomeLoss`: the parent's. `ProfitLoss`: the whole group's, minority holders' share in it. `NetIncomeLossAvailableToCommonStockholdersBasic`: after preferred dividends |
+| equity | `StockholdersEquity`: the parent's. `StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest`: the whole group's, minority holders' share in it |
+| pretax_income | `IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest`: with the profit from part-owned companies. `IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments`: without it |
+| interest_expense | `InterestExpense`: all interest. `InterestExpenseDebt`: on debt alone. `InterestAndDebtExpense`: with other costs of debt. `InterestExpenseNonoperating`: outside operations |
+| research_and_development | `ResearchAndDevelopmentExpense`: all of it. `ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost`: without research bought with another company |
+| operating_cash_flow | `NetCashProvidedByUsedInOperatingActivities`: all of it. `NetCashProvidedByUsedInOperatingActivitiesContinuingOperations`: without businesses being sold or closed |
+| capital_spending | `PaymentsToAcquirePropertyPlantAndEquipment`: on plant and equipment. `PaymentsToAcquireProductiveAssets`: with software and other intangibles |
+| dividends_paid | `PaymentsOfDividendsCommonStock`: to common holders. `PaymentsOfDividends`: to preferred and minority holders too |
+| short_term_investments | `ShortTermInvestments`: all of them. `MarketableSecuritiesCurrent`: securities alone. `AvailableForSaleSecuritiesDebtSecuritiesCurrent`: one class of debt security |
+| receivables | `AccountsReceivableNetCurrent`: owed by customers. `ReceivablesNetCurrent`: with loans and all else owed |
+
+An entry that uses the level of interest_expense, short_term_investments or
+receivables gives, in its findings report, the share of its values that came from each tag
+(filed.share_by_tag, on the tag columns of its months).
+
+The score's four controls still skip the fourth quarter on about 84% of
+name-dates, and these figures do not. So a value or quality entry can look new
+only because it repairs that flaw. Its findings report says so beside the
+incremental row.
 
 ## Run
 
@@ -166,10 +216,12 @@ cut off at the as-of day, the day before the month is entered.
    became public, passed as settings.config(..., tables={name: table}) and
    read in the feature only through view.table(name). A feature module
    never opens a file: a scan fails one that does.
-   The lab's own two tables need no request. Ask for the ones the feature
-   reads, and no other: tables=settings.lab_tables("sic_codes", "spy_closes").
+   The lab's own tables need no request. Ask for the ones the feature
+   reads, and no other: tables=settings.lab_tables("sic_codes", "spy_closes"),
+   or for company numbers all three of
+   settings.lab_tables("filed_figures", "filed_for", "market_caps").
    Each is held to its hash, the report names it with its known limit, and
-   any other table under either name is refused.
+   any other table under one of these names is refused.
    Pass no seed, no tier and no tier_b by hand, and nothing else: under
    "new_feature" the Config is exactly what these lines make, and anything
    passed by hand is refused. The harness reads the feature's registry

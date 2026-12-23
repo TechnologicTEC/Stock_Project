@@ -276,8 +276,33 @@ def test_one_table_says_everything_a_feature_is_handed_and_what_it_is_not():
         assert f'view.table("{name}")' in table, name
     assert "WS00-L1" in table and "dividends are in it" in table
     not_handed = [row for row in table.splitlines() if row.startswith("|") and row.split("|")[2].strip() == "no"]
-    for word in ("volume", "Dividends", "sector", "Market cap", "French factors", "return"):
+    for word in ("volume", "Dividends", "sector", "French factors", "return"):
         assert any(word in row for row in not_handed), word
+    assert not any("Market cap" in row for row in not_handed)               # the lab's own are handed over since 23 Dec 2026
+
+
+def test_the_table_names_every_item_of_the_filed_figures_and_both_meanings_of_the_ten_that_have_two():
+    """The owner, 23 Dec 2026: "The ten kept as they are: write both meanings in the skill's table." Held to the code."""
+    from research.lab import filed_figures
+
+    table = _handed()
+    assert f"{len(filed_figures.ITEMS)} items" in table and "`filed.figures(view, " in table and "`filed.market_caps(view)`" in table
+    for item in filed_figures.ITEMS:
+        assert item in table, item
+    assert len(filed_figures.MEANINGS) == 10
+    for item, meanings in filed_figures.MEANINGS.items():
+        row = next(row for row in table.splitlines() if row.startswith(f"| {item} |"))
+        for tag, meaning in meanings.items():
+            assert f"`{tag}`: {meaning}" in row, (item, tag)
+
+
+def test_the_skill_says_when_a_report_gives_each_tags_share_and_that_the_controls_skip_a_quarter():
+    from research.lab import filed_figures
+
+    table = _handed()
+    said = next(part for part in table.split("\n\n") if "share of its values that came from each tag" in part)
+    assert all(item in said for item in filed_figures.SAY_THE_TAGS) and "filed.share_by_tag" in said
+    assert "a blank is not a zero" in table.lower() and "four controls" in table and "fourth quarter" in table
 
 
 def test_the_filed_figures_the_table_names_are_the_ones_the_engine_gives():
@@ -291,6 +316,7 @@ def test_the_filed_figures_the_table_names_are_the_ones_the_engine_gives():
 def test_step_6_says_how_the_labs_own_tables_are_asked_for():
     step = _step(6)
     assert 'settings.lab_tables("sic_codes", "spy_closes")' in step and "need no request" in step
+    assert 'settings.lab_tables("filed_figures", "filed_for", "market_caps")' in step
 
 
 def test_the_older_places_that_were_only_words_say_what_the_code_does():

@@ -111,9 +111,77 @@ def test_a_view_cuts_both_tables_at_its_day(tmp_path):
     assert list(view.table("sic_codes")["key"]) == ["AAA"] and list(view.table("spy_closes")["close"]) == [400.0, 401.5]
 
 
-def test_the_names_of_the_two_tables_and_where_their_record_is_kept():
-    assert feature_tables.NAMES == ("sic_codes", "spy_closes")
+def test_the_names_of_the_tables_and_where_their_records_are_kept():
+    assert feature_tables.NAMES == ("sic_codes", "spy_closes", "filed_figures", "filed_for", "market_caps")
     assert feature_tables.RESULT.name == "feature_tables.json" and feature_tables.RESULT.parent.name == "results"
+    assert feature_tables.FILED_RESULT.name == "filed_figures.json" and feature_tables.FILED_RESULT.parent == feature_tables.RESULT.parent
+
+
+# --- the filed figures (research/plans/filed-figures-design.md, approved 23 Dec 2026) ---------------------------
+
+def _filed(tmp_path, name, rows, **changes):
+    """A made-up file of one of the two filed tables, and the record that names it."""
+    path = tmp_path / f"{name}_sp500.parquet"
+    pd.DataFrame(rows).to_parquet(path)
+    result = tmp_path / f"{name}.json"
+    named = {"file": path.name, "sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "rows": len(rows), **changes}
+    result.write_text(json.dumps({name: {"sp500": named}}), encoding="utf-8")
+    return path, result
+
+
+FIGURE = {"date": date(2021, 11, 1), "filings": "1", "item": "assets", "tag": "Assets", "period_end": date(2021, 9, 30), "kind": "balance", "value": 5.0}
+WHOSE = [{"date": date(2021, 12, 31), "key": "AAA", "filings": "1"}, {"date": date(2022, 1, 31), "key": "AAA", "filings": "2"}]
+
+
+def test_the_filed_figures_are_the_file_the_record_names_and_carry_the_limit_on_the_controls(tmp_path):
+    path, result = _filed(tmp_path, "filed_figures", [FIGURE])
+
+    got = feature_tables.filed_figures(path, result, "sp500")
+
+    assert got.frame.to_dict("records") == [FIGURE]
+    assert (got.about["name"], got.about["file"], got.about["rows"]) == ("filed_figures", path.name, 1) and len(got.about["sha256"]) == 64
+    assert "four controls" in got.about["limit"] and "quarter" in got.about["limit"]
+
+
+def test_whose_filings_stand_for_a_name_is_a_row_a_member_month(tmp_path):
+    path, result = _filed(tmp_path, "filed_for", WHOSE)
+
+    assert feature_tables.filed_for(path, result, "sp500", AS_OF).frame.to_dict("records") == WHOSE
+
+
+@pytest.mark.parametrize("name, rows", [("filed_figures", [FIGURE]), ("filed_for", WHOSE)])
+def test_a_filed_table_that_is_not_the_one_its_record_names_is_refused(tmp_path, name, rows):
+    path, result = _filed(tmp_path, name, rows)
+    read = feature_tables.filed_figures if name == "filed_figures" else lambda *one: feature_tables.filed_for(*one, AS_OF)
+    assert len(read(path, result, "sp500").frame) == len(rows)                      # the control
+    pd.DataFrame(rows + rows[:1]).to_parquet(path)                                  # the file changed after its hash was recorded
+
+    with pytest.raises(feature_tables.NotTheLabsTable, match="is not the file its record names"):
+        read(path, result, "sp500")
+    with pytest.raises(feature_tables.NotTheLabsTable, match=f"names no table of {name} for the sp400"):
+        read(path, result, "sp400")
+
+
+def test_a_day_the_index_is_not_scored_on_is_an_error_not_a_row_left_out(tmp_path):
+    path, result = _filed(tmp_path, "filed_for", [{"date": date(2021, 12, 30), "key": "AAA", "filings": "1"}])
+
+    with pytest.raises(feature_tables.NotTheLabsTable, match="2021-12-30"):
+        feature_tables.filed_for(path, result, "sp500", AS_OF)
+
+
+def test_the_market_caps_are_the_universe_tables_held_to_the_same_record_as_the_sic_codes(tmp_path):
+    path = tmp_path / "universe_sp500.parquet"
+    pd.DataFrame([("2022-01", "AAA", "3826", 7.0), ("2022-01", "BBB", None, None), ("2022-02", "AAA", "3826", 8.0)],
+                 columns=["month", "ticker", "sic", "market_cap"]).to_parquet(path)
+    result = _record(tmp_path, path)
+
+    got = feature_tables.market_caps(path, result, "sp500", AS_OF)
+
+    assert got.frame.to_dict("records") == [{"date": date(2021, 12, 31), "key": "AAA", "market_cap": 7.0}, {"date": date(2022, 1, 31), "key": "AAA", "market_cap": 8.0}]
+    assert got.about["member_months_with_no_market_cap"] == 1 and "first bar" in got.about["limit"]
+    pd.DataFrame([("2022-01", "AAA", "3826", 9.0)], columns=["month", "ticker", "sic", "market_cap"]).to_parquet(path)
+    with pytest.raises(feature_tables.NotTheLabsTable, match="is not the file its record names"):
+        feature_tables.market_caps(path, result, "sp500", AS_OF)
 
 
 def test_the_committed_record_names_both_indexes_files_by_their_hashes():
