@@ -300,9 +300,9 @@ fails when one is registered, and says what to build.
 
 **The hook** is `research/lab/pre-commit.sh`, copied as `git show` gives it to
 the main folder's `.git/hooks/pre-commit`; the one before it is beside it, as
-`pre-commit.before-23-dec-2026`. A change to the file is not in force until it
-is copied again, on the owner's word. **The change of 24 Dec 2026 is not copied yet**: it is
-in the comment alone. Which tests are run is `research/lab/hook_set.py`, which the hook
+`pre-commit.before-24-dec-2026`. A change to the file is not in force until it
+is copied again, on the owner's word. The change of 24 Dec 2026, in the comment alone, was
+copied that day at 12:34pm NZ. Which tests are run is `research/lab/hook_set.py`, which the hook
 reads from the branch it runs in. A workstream that closes is added to `CLOSED` there.
 **Where the time goes** (`6a90654`, 795 seconds of work over four workers): 38% is
 `test_lab_harness_registry.py`, 10% `test_lab_registry.py`, 12% WS-06's tests. So leaving
@@ -438,8 +438,7 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
    the noise t values and the hook's choice of tests. All of it is on branch
    `lead/combination-entry`: the owner pushes it, opens its pull request and merges it.
 4. **Then WS-02**, by the section below. Its starter prompt is at the end.
-5. **Waiting for the owner's word**: the hook's text, and how the registry check reads an
-   unfinished merge.
+5. **Waiting for the owner's word**: how the registry check reads an unfinished merge.
 
 ## WS-02, quality: the next workstream
 

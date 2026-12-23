@@ -2197,3 +2197,8 @@ his words): the five points.
 
 **Blockers**
 - None.
+
+**Added at 12:34pm NZ, from the clock.** On the owner's word the hook's text was copied into
+place, the same as `e6fa714` has it. The one before it is kept beside it, as
+`pre-commit.before-24-dec-2026`. The commit that holds this line is the first through it, by its
+own choice of tests.
