@@ -15,6 +15,9 @@ Every value is compared exactly, leaf by leaf. The rule passes only if it passes
     (from this working copy's top) RESEARCH_DATA_ROOT=<the data folder>
         python research/workstreams/phase_2/baseline_rulings_compare.py
 """
+# BESIDE THE RULE, NOT PART OF IT (added after the run). It did not pass as written: run/pinned_engine_tree and
+# run/on_pinned_engine differ. The owner, 23 Dec 2026: "The baseline is accepted: no figure moved, and the two fields name the
+# engine pin I had moved. The rule stays as written, with this beside it. The next one names the pin's fields."
 from __future__ import annotations
 
 import sys

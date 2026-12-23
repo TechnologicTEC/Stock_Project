@@ -701,6 +701,26 @@ def test_a_suspect_entry_stopped_at_its_stamp_needs_no_report_for_the_index_it_d
     assert "WS06-MOM: suspect, and no report for the sp400" in _named(_file(unstamped, SUSPECT.replace(f"      - {SP400}\n", "")))
 
 
+HARNESS_CHECKS_BEFORE_THE_CHECK_OPENED_REPORTS = {"P1-KNOWN-NULL", "P1-KNOWN-NULL-2", "P1-KNOWN-NULL-3", "P1-KNOWN-NULL-4"}
+
+
+def test_a_new_harness_check_waits_until_the_check_opens_its_reports():
+    """FOR THE LEAD, met when the next harness check is registered (the owner, 23 Dec 2026, on place 7 of the eight of 22 Dec: "when
+    the next harness check is registered. Write it where the lead will meet it.").
+
+    IF THIS FAILS you have registered a harness check. Before it is run, build this in research.lab.registry.check_file, tests
+    first: an entry of a lead's file marked `harness_check: true` has its reports opened and held to it, as a workstream's
+    entry has (`_report_problems`), and no other entry of a lead's file. The four named here were registered before it and
+    held to their reports by hand. Then this test goes, and the skill's step 1 and RULES.md no longer say that the check
+    does not open them."""
+    marked = set()
+    for path in sorted(registry.FOLDER.glob("*.yaml")):
+        data, _ = registry._read(path)
+        marked |= {str(entry["id"]) for _, _, entry in registry.entries(data or {}) if isinstance(entry, dict) and entry.get("harness_check") is True}
+
+    assert marked == HARNESS_CHECKS_BEFORE_THE_CHECK_OPENED_REPORTS, "a harness check was registered: read this test's own words"
+
+
 def test_the_programs_own_registry_has_no_problem_and_its_count_is_known():
     folder = Path(__file__).resolve().parents[2] / "research" / "registry"
 

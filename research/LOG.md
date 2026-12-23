@@ -1809,3 +1809,22 @@ words): the 18 rulings, with written approval for one sentence in Section 6.4.
 
 **Blockers**
 - None for WS-06 once this is merged.
+
+## 2026-12-23 · Lead · WHAT WAITED: The owner accepts the baseline; the hook's short set is in force and shown both ways; a run's record says what the code does (from 3:28pm NZ, from the clock)
+
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-23, "HIS RULINGS ON WHAT WAITED",
+his words): the five points.
+
+**Done** (branch `lead/ws06-rulings`; commit)
+- `9b05176` his rulings. A note alone: the short set, 284 passed, 40 seconds.
+- `52f6c1d` the words of a run's record. Code: everything, 2,543 passed, 3
+  skipped, 3 minutes 28 seconds.
+- The commit that holds this line: the short set in the rules, the skill and
+  the hand-over; the line at the top of Section 6; the test that stops the lead
+  at the next harness check.
+
+**Waiting on the owner**
+- His push, the pull request and its merge. Then WS-06's next session.
+
+**Blockers**
+- None.

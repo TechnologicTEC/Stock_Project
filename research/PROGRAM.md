@@ -132,6 +132,8 @@ Changes to this section after Phase 1 need Delta's written approval and a note i
 
 **Amended again with Delta's rulings of 20 and 22 Dec 2026 on the delta check (report 01c), on his written approval** (`research/CHANGELOG.md`, 22 Dec 2026, "THE WORDS").
 
+**Amended again with Delta's ruling of 23 Dec 2026 on what Tier A means (6.4), on his written approval** (`research/CHANGELOG.md`, 23 Dec 2026, "WS-06's 18 PLACES").
+
 ### 6.1 Setup
 
 - **Rebalance:** monthly, on the first trading day, using information available at the prior close.

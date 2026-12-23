@@ -113,10 +113,6 @@ Its entry is in `registry/ws_06.yaml`, its feature
 `research/workstreams/ws_06/results/`. Its runs took about 6 and a half minutes
 in the S&P 500 and 5 and a half in the S&P 400.
 
-**One place where words and code part**: a run's record says of itself that it
-is written "before any figure is computed". It is written before any return is
-read; the feature's values are made before it. It waits for the owner's word.
-
 What stops you, and what to do:
 
 | What the harness says | What it means |
@@ -139,14 +135,16 @@ and cleared".
 **Data you do not have**: you do not pull. Write a request in
 `research/requests/` (its README says how) and tell the owner.
 
-**The hook is the check.** It runs every research test at each commit, in
-your worktree, and refuses the commit on a failure. It takes three to four
-minutes: 185 to 244 seconds at WS-06's commits and 188 to 227 at the lead's, on
-23 Dec 2026. The line is five minutes with one session and seven with two; a
-time over it goes in your log, and you tell the lead. Run nothing of your own
-beside a commit. On 23 Dec 2026 it read 2,542 passed, 3 skipped. A short set for
-commits that hold only run files, registry results or notes is built and not
-installed: it waits for the owner's word.
+**The hook is the check.** It runs in your worktree at each commit and refuses
+the commit on a failure. Since 23 Dec 2026 a commit of nothing but run files,
+recorded results or notes runs a short set, in about half a minute. Any code
+change runs every research test, and so does the commit that holds a hand-over,
+your session's last. The hook says which it ran, and why. Your branch has the
+short set once you have merged `main`. Everything takes three to four minutes:
+185 to 244 seconds at WS-06's commits and 188 to 227 at the lead's, on 23 Dec
+2026. The line is five minutes with one session and seven with two; a time over
+it goes in your log, and you tell the lead. Run nothing of your own beside a
+commit. On 23 Dec 2026 everything read 2,543 passed, 3 skipped.
 
 ## The scans that read your code
 
@@ -260,21 +258,19 @@ trick is a known limit; the red team and the lockbox hold against that")
 
 ## For the lead
 
-**What waits for the owner** (23 Dec 2026; `CHANGELOG.md`, "WS-06's 18 PLACES")
-- **The baseline after the lab's changes.** No figure moved. The rule as written
-  does not pass: it did not name the two fields of the engine pin, which he had
-  moved since Gate 1's run.
-- **The hook's short set.** On his yes: copy `research/lab/pre-commit.sh`, as
-  `git show` gives it, to the main folder's `.git/hooks/pre-commit`; then
-  `RULES.md`, the skill's step 1 and this note say that it is in force. A
-  branch without `research/lab/hook_set.py` still runs every test.
-- **Two older places that need code**: the words of a run's record, and whether
-  the registry check opens the reports of a harness check.
+**Before the next harness check is run**, the registry check is made to open its
+reports (the owner, 23 Dec 2026). A test in `tests/research/test_lab_registry.py`
+fails when one is registered, and says what to build.
+
+**The hook** is `research/lab/pre-commit.sh`, copied as `git show` gives it to
+the main folder's `.git/hooks/pre-commit`; the one before it is beside it, as
+`pre-commit.before-23-dec-2026`. A change to the file is not in force until it
+is copied again, on the owner's word.
 
 **When the lab's code changes**, the baseline is run and compared the same way:
 `research/workstreams/phase_2/baseline_rulings_rerun.py` and
-`baseline_rulings_compare.py` are the pattern. A rule for it names the pin's
-fields. The baseline does not call the harness.
+`baseline_rulings_compare.py` are the pattern, and that of 23 Dec is accepted. The
+next rule names the pin's fields. The baseline does not call the harness.
 
 **A run again** (his choice A, 14 Dec) and **a stamp cleared** (22 Dec) are
 blocks in a lead's file. `phase-2.yaml` does not exist yet: make it

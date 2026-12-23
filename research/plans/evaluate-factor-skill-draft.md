@@ -124,6 +124,10 @@ disagree, stop and ask Tane.
    line, and neither is "it finished". If the commit is refused, show the
    lines that start FAILED with the last line, and stop. Only after the
    commit, compute.
+   A commit of nothing but run files, recorded results or notes runs a short
+   set of the tests, in about half a minute. Any other runs them all, and so
+   does the one that holds your HANDOFF.md, a session's last. The hook says
+   which it ran, and why.
 2. A variant is a new entry. Another window, transform or lag is a variant,
    and so is another universe than the two indexes. One entry covers both
    indexes: the S&P 400 is its second run, not a second entry. Every
@@ -517,6 +521,7 @@ to strike.
 | 1 | The check asks for none of the fields named, the reference included | Old 3 |
 | 1, 6 | A batch registered together, run one at a time | Ruling 16a |
 | 1 | A harness check is the lead's | Old 7 |
+| 1 | The hook's short set | Ruling 16b, and his word that afternoon: "change RULES.md, the skill and HANDOFF.md to say it is in force" |
 | 2 | An entry close to a row already seen | Ruling 3 |
 | 3 | Where the feature's file goes; no code compares the workstreams | Old 2 and 4 |
 | 5 | `RESEARCH_DATA_ROOT` | Old 1 |

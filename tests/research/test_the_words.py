@@ -137,6 +137,25 @@ def test_the_literature_report_on_prices_is_corrected():
     assert "ws-06-additions.md" in text
 
 
+def test_the_top_of_section_6_names_the_amendment_of_23_dec():
+    """His word of 23 Dec 2026: "add the line for today's amendment (Tier A), like the three before it"."""
+    top = _part("## 6. ", "### 6.1 ")
+
+    assert top.count("**Amended") == 4 and "Delta's ruling of 23 Dec 2026 on what Tier A means" in top
+    assert top.index("22 Dec 2026, \"THE WORDS\"") < top.index("ruling of 23 Dec 2026")
+
+
+def test_the_documents_say_the_hooks_short_set_is_in_force():
+    """His word of 23 Dec 2026: "The short set: yes. Install it ... and change RULES.md, the skill and HANDOFF.md to say it is in
+    force." The line each gives is the set's own (research.lab.hook_set)."""
+    for document in (RULES, SKILL, "research/HANDOFF.md"):
+        text = _words(document)
+        assert "short set" in text and "not installed" not in text, document
+        assert "run files, recorded results or notes" in text, document
+        assert "the commit that holds a hand-over" in text or "the one that holds your HANDOFF.md" in text, document
+    assert "The hook's short set is in force" in _words(RULES) and "research/lab/hook_set.py" in _words(RULES)
+
+
 def test_nothing_still_promises_charts():
     """The eighth of the older places: he dropped them for Phase 1 on 14 Dec 2026."""
     assert "with charts" not in _words(PROGRAM)

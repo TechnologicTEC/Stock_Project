@@ -91,8 +91,8 @@ and `research/PROGRAM.md` differ, ask. Moved here from the starter prompts on
 - Write and change files with the file tools only: no shell here-documents
   for file edits.
 - **The hook is the check** (Tane, 12 Dec 2026, session 3). The pre-commit
-  hook runs the research tests and refuses a commit on any failure or
-  error. Never bypass it (no `--no-verify`). No second run by hand just
+  hook runs the research tests (which of them: "Added on 23 Dec 2026") and
+  refuses a commit on any failure or error. Never bypass it (no `--no-verify`). No second run by hand just
   before a commit. When any run fails, show the FAILED lines with the last
   line before running anything again; the hook prints them last. The hook
   is in the main folder's `.git/hooks`, on this PC only: it runs for every
@@ -390,6 +390,22 @@ every session, the workstreams' above all.
 - **"A workstream may register a batch in one commit, build the features in
   one or a few, then run them one at a time."** Each run's files are still
   committed before the next run.
+- **The hook's short set is in force** (his word that afternoon). A commit of
+  nothing but run files, recorded results or notes runs the registry check,
+  the scans, the clock and the words: about half a minute. **Any code change
+  runs every research test, and so does the commit that holds a hand-over**,
+  which is a session's last: a session does not end on any other.
+  `research/lab/hook_set.py` decides, says why on the screen, and runs
+  everything in any doubt. `RESEARCH_HOOK=all` asks for everything. The hook's
+  text is `research/lab/pre-commit.sh`; a branch without the first file runs
+  everything.
+- **A baseline's rule names the pin's fields** (`run/pinned_engine_tree`,
+  `run/on_pinned_engine`) where the pin has moved since the file it is held
+  to. The baseline of 23 Dec is accepted as it stands (his word).
+- **For the lead, before the next harness check is run**: the registry check
+  is made to open its reports and hold the entry to them, as it does for a
+  workstream's. A test fails when one is registered, and says what to build
+  (`tests/research/test_lab_registry.py`).
 - **A PDF**: the page reader saves the file and cannot read it. Take the text
   out with `pdftotext` (it comes with Git, in Git Bash), and read the page
   itself where a table's rows come out of line.

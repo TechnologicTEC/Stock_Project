@@ -10209,3 +10209,19 @@ installed first so that this commit is made under it):
 **The hook is installed** in the main folder's `.git/hooks/pre-commit`, byte
 for byte the text of `research/lab/pre-commit.sh` at `145b6f4`. The hook before
 it is kept beside it as `pre-commit.before-23-dec-2026`.
+
+**Carried out**
+- 1: his words are beside the rule in `baseline_rulings_compare.py`, whose rule
+  is not changed; that the next one names the pin's fields is in `RULES.md`.
+- 2: in force, and said so in `RULES.md`, the skill's step 1 (with its approved
+  text) and `HANDOFF.md`. **Both ways:** `9b05176`, this file alone, ran the
+  short set (284 passed, 40.07 s); `52f6c1d`, code, ran everything (2,543
+  passed, 3 skipped, 208.43 s).
+- 3: `52f6c1d`. The record reads "written by the harness before any return is
+  read; the feature's values are made before it". A test watches the order. No
+  record already written is touched. It is a text of the harness, which the
+  baseline does not call, so the baseline was not run again.
+- 4: a test in `test_lab_registry.py` fails when a fifth harness check is
+  registered, and its words say what to build before it is run. It is in
+  `RULES.md` and `HANDOFF.md` too.
+- 5: the line is at the top of Section 6.
