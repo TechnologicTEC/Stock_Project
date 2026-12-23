@@ -346,6 +346,57 @@ def test_the_older_places_that_were_only_words_say_what_the_code_does():
     assert "harness_check: true" in _step(1) and "the lead's" in _step(1)
 
 
+# --- the combination entry (research/plans/combination-entry-design.md; built 24 Dec 2026) --------------------------------------
+
+def _combination_part() -> str:
+    return _saved_text().split("## The combination entry, WSXX-ALL\n", 1)[1].split("\n## ", 1)[0]
+
+
+def test_the_combinations_template_beside_the_first_template_passes_the_registrys_check(tmp_path):
+    """The two templates as they stand, registered in one commit; and the check bites on them: without `combines` it does not pass."""
+    from research.lab import registry
+    from research.lab.features import combination
+    from tests.research.test_lab_registered import _git
+
+    entry = _indented_after("The template of WSXX-ALL")
+    folder = tmp_path / "research" / "registry"
+    folder.mkdir(parents=True)
+    _git(tmp_path, "init", "-q")
+    path = folder / "ws_06.yaml"
+    both = _template().rstrip("\n") + "\n" + "".join(f"  {line}\n" for line in entry.splitlines())
+    path.write_text(both.replace("XX", "06"), encoding="utf-8")
+
+    assert registry.check_file(path) == []
+    made = registry._read(path)[0]["questions"]
+    assert [one["id"] for one in made] == ["WS06-SHORT-NAME", "WS06-ALL"] and made[1]["combines"] == ["WS06-SHORT-NAME"]
+    assert " ".join(made[1]["definition"].split()) == " ".join(combination.DEFINITION.split())
+    assert set(made[0]) <= {*made[1], "prior_evidence"} and made[0]["noise_seed"] != made[1]["noise_seed"]
+
+    path.write_text(both.replace("XX", "06").replace("combines", "members"), encoding="utf-8")
+    assert any("combines" in one for one in registry.check_file(path))
+
+
+def test_the_combinations_dated_line_is_read_as_one(tmp_path):
+    import yaml
+
+    line = yaml.safe_load(_indented_after("A dated line reads"))["taken_out"]
+    assert list(line) == ["WSXX-SHORT-NAME"] and set(line["WSXX-SHORT-NAME"]) == {"date", "reason"}
+    assert str(line["WSXX-SHORT-NAME"]["date"]) == "2026-12-28"
+
+
+def test_the_combinations_module_and_script_are_as_the_skill_writes_them():
+    from research.lab import enough_values
+    from research.lab.features import combination
+
+    text = " ".join(_combination_part().split())
+    assert callable(combination.of) and callable(enough_values.main)
+    assert 'combination.of("WSXX-ALL", "ws-XX", [' in text and "TABLES = " in text and "research/lab/features/ws_XX/combined.py" in text
+    assert "python -m research.lab.enough_values ws_XX sp500" in text and enough_values.file_name("sp500") in text
+    assert "at least 20 names with a value in at least half of the window's months, in both indexes" in text
+    assert "before the first entry runs" in text and "no member is taken out for any reason" in text and "The combination is run last" in text
+    assert "WSXX-ALL" in _step(1) and "in the same commit" in _step(1) and "combined.py" in _step(3)
+
+
 def test_step_10_says_what_the_count_of_equal_values_is_for():
     """Ruling 2."""
     assert "equal values cross the edge of a fifth" in _step(10) and "ticker" in _step(10)

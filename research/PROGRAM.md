@@ -240,7 +240,7 @@ Added on 12 Dec 2026, so that the rules the lab enforces are in the frozen text.
 
 Each workstream runs in its own session, git worktree and branch (`research/ws-XX-name`). It writes only inside the paths listed in Section 9, the one list of them. Shared lab code changes go through the lead.
 
-All workstreams carry equal weight; none is a priority over another. Hypothesis lists below are starting points, not limits. Each workstream should also **brainstorm at least 10 more ideas of its own**, pre-register the best ones, and record why the rest weren't tested. Citations are pointers; verify each before relying on it.
+All workstreams carry equal weight; none is a priority over another. Hypothesis lists below are starting points, not limits. Each workstream should also **brainstorm at least 10 more ideas of its own**, pre-register the best ones, and record why the rest weren't tested. Citations are pointers; verify each before relying on it. Each new workstream after WS-06 also registers one combination entry, `WSXX-ALL`, the equal-weight average of all its entries' ranks, in the same commit as them (project decision, 23 Dec 2026; `research/RULES.md`).
 
 ### WS-00: Baseline autopsy (Phase 0, lead session)
 - Standalone and incremental IC of each of the six current factors, raw and sector-neutral, in U1 and U2 separately.
@@ -636,6 +636,9 @@ the limits are shared by every session.
    value is the one predicted to do better), its tier (A or B) and its noise
    seed, BEFORE computing any result. A batch may be registered in one commit;
    the entries are then run one at a time. Record every variant you try, the failures included.
+   In that same commit register WSXX-ALL, the combination of all of them, and
+   show that every entry gives enough values before the first one runs (the
+   evaluate-factor skill, "The combination entry").
 4. Build features through the lab's feature interface and evaluate them only
    with the harness (use the evaluate-factor skill), on discovery and validation
    months, in both the S&P 500 and the S&P 400.

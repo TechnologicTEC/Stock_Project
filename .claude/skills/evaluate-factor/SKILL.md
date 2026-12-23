@@ -39,6 +39,9 @@ disagree, stop and ask the owner.
    reference; the red team reads them all.
    You may register a batch of entries in one commit and build their
    features in one commit or a few. They are then run one at a time.
+   A NEW WORKSTREAM REGISTERS ONE MORE ENTRY, WSXX-ALL, in the same commit
+   as all its others and before any of them runs: the equal-weight average
+   of their ranks. See "The combination entry", below.
    An entry that only checks the harness is the lead's: it is in
    phase-1.yaml to phase-4.yaml, with harness_check: true. Those files have
    no seed range, and the registry check does not open the reports they name.
@@ -96,7 +99,8 @@ disagree, stop and ask the owner.
    feature that reads only the month's names says ("the month's names",).
    The feature reads only the view it is handed. Asking for anything dated
    after the as-of day raises Lookahead: that is an error to fix, never to
-   catch.
+   catch. The combination has a module of its own, combined.py: see "The
+   combination entry", below.
 4. Test first, and see the test fail. A test makes its own small panel, with
    a row dated after the as-of day that the feature must not see:
        from datetime import date
@@ -226,6 +230,73 @@ The score's four controls still skip the fourth quarter on about 84% of
 name-dates, and these figures do not. So a value or quality entry can look new
 only because it repairs that flaw. Its findings report says so beside the
 incremental row.
+
+## The combination entry, WSXX-ALL
+
+One for each new workstream (WS-06 has none: its results were seen first): the
+plain average of all its entries' ranks. It is tier B and one test. Several weak
+signals of one idea, averaged, can make a stronger one.
+
+The template of WSXX-ALL, the last entry of the file. The registry check holds
+its definition to these words and `combines` to every other entry of the commit:
+
+       - id: WSXX-ALL
+         name: the equal-weight combination of this workstream's entries
+         combines: [WSXX-SHORT-NAME]
+         hypothesis: what is predicted, and why the entries add up
+         definition: >
+           The plain average of the ranks of every entry named under combines.
+           Each month, inside the index: each entry's values are ranked over
+           the names that have one and put on a scale from -0.5 (lowest) to
+           +0.5 (highest), where equal values share a rank; an entry with fewer
+           than 20 names that month counts as blank for all. A name's value is
+           the sum of its ranks divided by the number of entries, blanks
+           included, so that a blank adds nothing; it is rounded to 12 decimals
+           before it is ranked. A name with a rank in fewer than half of the
+           entries has no value.
+         tier: B
+         reference: none
+         predicted_sign: 1
+         rough_size: the mean rank IC you expect, for example 0.03
+         horizon: 21 trading days
+         test_plan: what is run, and what would count against the hypothesis
+         reason_for_one_index: none
+         noise_seed: 6000199
+         status: pre-registered
+         n_variants_tried: 1
+         result: not run
+
+It gives a reason for one index only where every member has one. Its feature is
+in research/lab/features/ws_XX/combined.py, which writes no signal again:
+
+       FEATURE = combination.of("WSXX-ALL", "ws-XX", [one.FEATURE, two.FEATURE])
+       TABLES = ("filed_figures", "filed_for", "market_caps")
+
+`combination` is research.lab.features.combination, the features are the entries'
+own in the order of `combines`, and TABLES is every lab table any of them reads.
+
+THE ORDER OF WORK. All entries and WSXX-ALL are registered in one commit. All are
+built. Then, before the first entry runs, a script shows for each index that each
+gives enough values: at least 20 names with a value in at least half of the
+window's months, in both indexes. It reads no return. Commit its file each time:
+
+       python -m research.lab.enough_values ws_XX sp500
+
+It writes results/enough_values_sp500.json. An entry that does not give enough is
+taken out of `combines` by a dated line in WSXX-ALL, committed before the first
+run. It stays in the registry with the reason, and still counts as a test. Then
+the two files are renamed (_run1) and the script is run on the list that is left.
+A dated line reads:
+
+       taken_out:
+         WSXX-SHORT-NAME:
+           date: 2026-12-28
+           reason: fewer than 20 names in more than half of the sp400's months
+
+After the first run no member is taken out for any reason: one that is "not
+shown" stays in. Where one is found faulty, or its report is stamped, the case is
+ruled on and the combination waits. The combination is run last. An entry
+registered later is not in it, and there is no second combination.
 
 ## Run
 
