@@ -3,7 +3,7 @@ The harness (plan task 2.15; PROGRAM.md Section 5): `evaluate(feature,
 config)` puts one feature through every metric of Section 6.2 and gives one
 report. `write` saves it as JSON and Markdown, never over an earlier report.
 A NEW feature's report is not saved by `write`: `evaluate` records the run
-before any figure is computed and writes the report itself, into
+before any return is read and writes the report itself, into
 research/workstreams/<its registry file's name>/results/ (Tane, 20 Dec 2026,
 his ruling 2a on report 01c; see "ONE REPORT PER ENTRY" below).
 
@@ -56,8 +56,7 @@ a price-only figure beside the total-return headline, read through the same
 door from the split-adjusted closes: a figure, no verdict (Tane, 14 Dec 2026,
 1.2).
 
-NOT BUILT: charts. PROGRAM.md Section 5 asks for a report "with charts"; this
-one is tables only.
+NO CHARTS: reports are tables (the owner, 14 Dec 2026).
 """
 from __future__ import annotations
 
@@ -75,7 +74,7 @@ from typing import Callable
 import numpy as np
 import pandas as pd
 
-from research.lab import calendar, locks, placebo, registry, results, returns, stats, working_copy
+from research.lab import calendar, feature_tables, locks, placebo, registry, results, returns, stats, working_copy
 from research.lab import controls as control_table      # under this name: `evaluate` has a local called controls
 from research.lab.features import existing
 from research.lab.features.interface import Feature, Panel
@@ -451,7 +450,8 @@ _DEFAULTS = {field.name: field.default for field in dataclasses.fields(Config)}
 # value (the months, which must be months_in(); the control result), and the module's own where the settings hold none
 # (the four holds in order, the step of 21, the minimum of names, no registry folder and no lock file passed). The panel
 # must be the settings'
-# members for those months, with no source or the lab's own. Its tables are the feature's own data (Section 6.1). The
+# members for those months, with no source or the lab's own. Its tables are the feature's own data (Section 6.1), but for the
+# lab's two (research.lab.feature_tables), which must be the lab's own, value for value (the owner, 23 Dec 2026). The
 # noise settings are the registry entry's (BY_HAND), the freeze the recorded one, and the stamp the run's own. Each of
 # Config's settings is in exactly one of those lists; a test holds it so.
 THE_LABS_OWN = ("settings", "panel", "months", "trading_days", "load_name", "horizons", "step", "min_names", "sectors", "market_caps",
@@ -523,9 +523,26 @@ def _read_from_the_files(config: "Config") -> tuple["Config", list[str]]:
     wrong = run_settings.differs(config.settings, fresh)
     if wrong:
         return config, wrong
+    tables = dict(config.panel.tables)
+    for name in (name for name in feature_tables.NAMES if name in tables):       # the lab's two, made again here (the owner, 23 Dec 2026)
+        ours = fresh.lab_table(name).frame
+        if not tables[name].equals(ours):
+            wrong.append(f"the table {name} (not the lab's own: pass settings.lab_tables({name!r}), or give a table of your own another name)")
+        tables[name] = ours
+    if wrong:
+        return config, wrong
     source = None if config.panel.source is None else fresh.source()
-    made = fresh.config(fresh.months_in(), purpose=NEW_FEATURE, source=source, tables=dict(config.panel.tables))
+    made = fresh.config(fresh.months_in(), purpose=NEW_FEATURE, source=source, tables=tables)
     return dataclasses.replace(made, freeze=config.freeze), []
+
+
+def _labs_tables(config: "Config") -> list[dict]:
+    """What the report says of each of the lab's two tables a new feature's run was handed (the owner, 23 Dec 2026: "each held to
+    its hash ... The SIC table carries limit WS00-L1 into the report"): its name, file, hash, rows and known limit. []
+    where it was handed neither, and for a run of the existing score."""
+    if config.purpose != NEW_FEATURE:
+        return []
+    return [dict(config.settings.lab_table(name).about) for name in feature_tables.NAMES if name in config.panel.tables]
 
 
 def _refuse_the_settings(name: str, wrong: list[str]) -> None:
@@ -884,8 +901,10 @@ def _fdr_input(report: dict, entry: dict, config: Config, tier_b_ts: list | None
 # history, the reflog included (a commit taken back with `git reset` is still found). `write` refuses a new feature's
 # report: it is written once, by the run, to its one place.
 _RUNS: dict = {}                                 # {(entry id, index): the runs made of it in this process}
-RECORD_WHAT = ("the record of a new feature's run, written by the harness before any figure is computed (Tane, 20 Dec 2026, his ruling "
-               "2a on report 01c: \"evaluate records the run before any figure is computed ... A run that stops partway counts as a run.\")")
+# Its words since 23 Dec 2026 (the owner, on place 6 of the eight of 22 Dec): until then a record said "before any figure is
+# computed", and the feature's values are made before it. Records already written stay as they are.
+RECORD_WHAT = ("the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it "
+               "(the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")")
 WRITTEN_BY_EVALUATE = ("evaluate writes a new feature's report itself, once, to its entry's results folder (Tane, 20 Dec 2026, his ruling 2a "
                        "on report 01c: \"to research/workstreams/ws_XX/results/ only\")")
 
@@ -984,7 +1003,7 @@ def _refuse_after_a_stamp(entry_id: str, universe: str, config: Config) -> None:
 
 
 def _record_the_run(runs: dict, entry: dict, universe: str, commit: str) -> None:
-    """THE RUN'S RECORD, before any figure is computed (Tane, 20 Dec 2026, 2a): written through the results door, never
+    """THE RUN'S RECORD, before any return is read (the owner, 20 Dec 2026, 2a): written through the results door, never
     over a file. NotRegistered, writing nothing, where a record is already at its place (another run of the entry in
     this index started first)."""
     from datetime import datetime, timezone
@@ -1091,6 +1110,7 @@ def evaluate(feature: Feature, config: Config) -> dict:
               "missing_values": "a name with no value is left out of every figure and counted under coverage; nothing is filled in",
               "run": config.run, "working_copy": copy, "by_horizon": {}}
     report["membership_table"] = _membership_table(config)
+    report["the_labs_tables"] = _labs_tables(config)
     from_the_table = isinstance(config.controls, control_table.FromTheTable)
     report["controls"] = {"names": list(config.controls), "from_the_labs_control_table": from_the_table,
                           "table_sha256": config.controls.sha256 if from_the_table else None}
@@ -1151,6 +1171,7 @@ def evaluate(feature: Feature, config: Config) -> dict:
             "ic": _summary(ics, config, horizon, noise_ts, headline=True),
             "quintiles": stats.quintiles(part, min_names=config.min_names),
             "top_quintile": top,
+            "ties": stats.ties_at_the_edges(part, min_names=config.min_names),       # equal values at the edge of a fifth (the owner, 23 Dec 2026)
             "incremental": incremental,
             "by_split": stats.by_group(ics, split_of, step=config.step, horizon=horizon),
             "by_three_year_block": stats.by_group(ics, stats.three_year_blocks(list(ics)), step=config.step, horizon=horizon),
@@ -1200,6 +1221,7 @@ def evaluate(feature: Feature, config: Config) -> dict:
                                         "why": TIER_B_WHY if config.tier_b else None}}
     report["ic_decay"] = {horizon: report["by_horizon"][horizon]["ic"]["mean"] for horizon in config.horizons}
     report["turnover"] = stats.turnover(table, step=config.step, cost_bps_per_side=costs[0], min_names=config.min_names)
+    report["turnover"]["ties"] = stats.ties_at_the_edges(table, with_a_return=False, min_names=config.min_names)
     report["turnover"]["beside"] = [
         {"cost_bps_per_side": other, "cost_drag_pct_a_year": stats.cost_drag(report["turnover"]["mean"], other, step=config.step)}
         for other in costs[1:]]
@@ -1308,7 +1330,7 @@ def _apart_lines(report: dict, holds: list) -> list[str]:
     lines = ["", "### Dates whose holds do not overlap", "",
              f"{_sentence(NON_OVERLAPPING_WHY)}. The fixed offset is 0: the window's first month, {first}. Such dates are not quite "
              "apart: a quarter is not always 63 trading days, so two neighbouring holds can share a day or two.", "",
-             "| Holding period | Offset | Its first month | Dates | Mean IC | t | Bar (exact Student's t) | Clears the bar |",
+             "| Holding period | Offset | First month with a value | Dates | Mean IC | t | Bar (exact Student's t) | Clears the bar |",
              "|---|---|---|---|---|---|---|---|"]
     for hold, block in blocks.items():
         for one in block["by_offset"]:
@@ -1323,7 +1345,7 @@ def _apart_lines(report: dict, holds: list) -> list[str]:
                 verdict = NOT_CALIBRATED
             else:
                 verdict = "yes" if one["significant"] else "no"
-            lines.append(f"| {hold} | {one['offset']}{' (fixed)' if fixed else ''} | {one['first_month']} | {one['n_dates']} | "
+            lines.append(f"| {hold} | {one['offset']}{' (fixed)' if fixed else ''} | {one['first_month_with_a_value'] or '-'} | {one['n_dates']} | "
                          f"{_n(one['mean'], signed=True)} | {_n(one['t'], 2)} | {_n(one['t_bar'], 2)} | {verdict} |")
     return lines
 
@@ -1463,6 +1485,20 @@ def _membership_line(report: dict) -> list[str]:
     return [f"Membership table: {said}; the run is on {got['member_months']} member months in {got['months']} months."]
 
 
+def _ties_lines(report: dict) -> list[str]:
+    """In how many months equal values cross the edge of a fifth, at each hold (the owner, 23 Dec 2026: "Ties: change no figure.
+    The report says in how many months equal values cross the edge of a fifth."). Nothing for a report made before it."""
+    held = {horizon: got["ties"] for horizon, got in report["by_horizon"].items() if got.get("ties")}
+    if not held:
+        return []
+    said = "; ".join(f"at {horizon} trading days {ties['any_edge']} of {ties['n_dates']} (the top fifth's edge: {ties['top_edge']})"
+                     for horizon, ties in held.items())
+    why = (" In those months the names of one value are put in order by ticker, so the ticker decides which of them are in which fifth: "
+           "read the fifths and the top fifth's rows with that in mind. The rank IC gives equal values one rank and is not touched."
+           if any(ties["any_edge"] for ties in held.values()) else "")
+    return ["", f"Months in which equal values cross the edge of a fifth: {said}.{why}"]
+
+
 def markdown(report: dict) -> str:
     """The report as Markdown: for a run made from a registry entry, the entry and the verdict at the registered tier;
     then one section a metric, in Section 6.2's order."""
@@ -1475,7 +1511,9 @@ def markdown(report: dict) -> str:
               f"Expected sign: {label['expected_sign']}. Reference: {label['literature_ref'] or 'none'}.",
               f"Months {report['months']['first']} to {report['months']['last']} ({report['months']['n']}). Purpose: {report['purpose']}.",
               f"The standard: {report['standard']}. {_sentence(report['missing_values'])}."]
-    lines += _run_line(report) + _membership_line(report) + [""]
+    lines += _run_line(report) + _membership_line(report)
+    lines += [f"The lab's table {table['name']} was handed to the feature: {table['file']}, SHA-256 {table['sha256']}. A known limit: "
+              f"{table['limit']}." for table in report.get("the_labs_tables") or []] + [""]
     lines += _registered_lines(report)
     runs = report.get("one_report_per_entry")
     if runs:                                     # one report per entry; a run again on the lead's recorded word (4.5)
@@ -1508,6 +1546,7 @@ def markdown(report: dict) -> str:
         groups = q["excess_by_group"] or [None] * 5
         order = "-" if q["rises_group_by_group"] is None else "rising" if q["rises_group_by_group"] else "falling" if q["falls_group_by_group"] else "no"
         lines.append(f"| {horizon} | " + " | ".join(_n(g, 2, True) for g in groups) + f" | {_n(q['top_minus_bottom'], 2, True)} | {order} |")
+    lines += _ties_lines(report)
     lines += ["", "## 4. Long-only top quintile", "", "| Holding period | Over the equal-weighted universe | Over SPY | Dates | Dates with SPY |", "|---|---|---|---|---|"]
     for horizon, got in report["by_horizon"].items():
         top = got["top_quintile"]
@@ -1520,6 +1559,8 @@ def markdown(report: dict) -> str:
               f"{_n(turn['cost_drag_pct_a_year'], 2)}% a year"
               + "".join(f" (at {other['cost_bps_per_side']:g} basis points a side: {_n(other['cost_drag_pct_a_year'], 2)}% a year)"
                         for other in turn.get("beside", [])) + ".", ""]
+    if turn.get("ties"):
+        lines += [f"Months in which equal values cross the edge of the top fifth: {turn['ties']['top_edge']} of {turn['ties']['n_dates']}.", ""]
     lines += ["## 7. Incremental value", ""]
     for horizon, got in report["by_horizon"].items():
         inc = got["incremental"]

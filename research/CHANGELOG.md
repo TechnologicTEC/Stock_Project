@@ -10058,3 +10058,186 @@ the database's kind and file. 2.1 changed only how an address is printed.
   SQLAlchemy reads that as a letter and would open another file. It fails
   loudly and safely, and no folder of the project is named so.
   `research/lab0` is not changed.
+
+## 2026-12-23 (WS-06's 18 PLACES, from 2:10pm: his rulings; what each one changed)
+
+Branch `lead/ws06-rulings`, from GitHub's `main` (`36276fb`, pull request 4,
+WS-06's first). The places are in `workstreams/ws_06/HANDOFF.md`, by number.
+**His rulings, his words:**
+
+> 1. A workstream writes every feature so that a higher value is the one
+> predicted to do better. In a workstream's file the registry check refuses
+> any predicted sign but +1.
+> 2. Ties: change no figure. The report says in how many months equal values
+> cross the edge of a fifth.
+> 3. An entry close to a row already seen is allowed only if its definition
+> was committed before that row was seen. Otherwise it comes to me.
+> 4. Written approval for Section 6.4: "Tier A means the idea is a clear or
+> likely predictor in Chen and Zimmermann's Open Source Asset Pricing (Delta,
+> 23 Dec 2026)." Add it there, with a line in CHANGELOG.md.
+> 5. Low-risk features are judged on plain returns. A known limit, stated in
+> the findings report.
+> 6. One table in the skill of everything a feature is handed, and what it is
+> not.
+> 7. The lab gives features two ready-made tables, each held to its hash: SIC
+> codes, and SPY's closes. They need no request. The SIC table carries limit
+> WS00-L1 into the report. For SPY use the series that WS-06's
+> candidate_shapes.py used, and tell me whether it has dividends in it. If
+> this needs more than a new table, bring me the design first.
+> 8. No French factors in features.
+> 9, 15. Correct the times. 10, 11. RULES.md wins in research sessions, and
+> says so. 12. Make research/requests/ with a short README. 13. Correct the
+> literature report. 14. One line on pdftotext. 17. Add the definition and the
+> prior evidence to the template. 18. The table names the first month that has
+> a value.
+> 16. Speed. (a) A workstream may register a batch in one commit, build the
+> features in one or a few, then run them one at a time. (b) A commit that
+> changes only run files, registry results or notes runs a short set in the
+> hook: the registry check, the scans, the clock and the words. Any code
+> change, and the last commit of a session, runs all of it. Show me the set
+> and its time before you install it.
+
+And of the eight older places: "fix those that are only words. List any that
+need code or Section 6, with your suggestion, and wait."
+
+**SECTION 6.4 OF `PROGRAM.md` CHANGED, on his written approval (ruling 4):**
+one sentence, his, at the end of the Tier A line. Nothing else of Section 6
+is changed.
+
+**In the lab's code**
+- 1: `registry.check_file` names any predicted sign but the whole number 1 in
+  a workstream's file. The lead's files keep theirs. The harness's own door
+  (`registered`) still takes -1: the hook's check comes before it. One old
+  test registered a workstream's entry with -1; its case is now a +1 entry.
+- 2: `stats.ties_at_the_edges`, a count beside the fifths at each hold and
+  beside the turnover. No figure is worked out differently.
+- 18: each offset of the table of dates whose holds do not overlap says the
+  first month that has a value. The offsets do not move.
+- 7: `research/lab/feature_tables.py`. No new way in was needed: both are
+  panel tables, read through `view.table`, asked for by name
+  (`settings.lab_tables`). The harness makes them again from the files at the
+  run and refuses another table under either name. The universe tables' hashes
+  were in no committed file; they are now
+  (`workstreams/phase_2/results/feature_tables.json`), with their counts equal
+  to those of 12 Dec. **SPY's series has dividends in it**: it is the
+  total-return one (`Settings.spy_closes()`), and a feature's own closes have
+  none. On the real files both tables equal what `candidate_shapes.py` used,
+  value for value, in both indexes.
+
+**In the words**
+- 1, 2, 3, 4, 6, 7, 8, 16a and 17 are in the `evaluate-factor` skill, and in
+  the approved text it is held to; the table at the end of
+  `plans/evaluate-factor-skill-draft.md` traces each. The table of what a
+  feature is handed is held to the code by a test. It corrects WS-06's place
+  6: a feature is also handed the newest close as traded, the splits and the
+  filed figures.
+- 1, 3, 5, 7, 8, 10, 11, 14 and 16a are in `RULES.md`, "Added on 23 Dec 2026".
+  5 is also in the findings template (`PROGRAM.md` Section 8).
+- 12: `research/requests/README.md`. 13: `literature/ws-06-price.md`; the new
+  paper's record was checked at Crossref, and the dead link gives a 404.
+- 9 and 15, the times, in `HANDOFF.md`, as WS-06 and the lead measured them:
+  the hook 185 to 244 seconds at WS-06's commits and 188 to 227 at the lead's
+  on 23 Dec; a run about 6 and a half minutes in the S&P 500 and 5 and a half
+  in the S&P 400 (WS06-REV1M).
+
+**16b, THE HOOK'S SHORT SET: BUILT AND MEASURED, NOT INSTALLED.** It waits for
+his word. `research/lab/hook_set.py` picks the tests, and
+`research/lab/pre-commit.sh` is the hook's text.
+- The set: `test_lab_registry.py`, `test_lab_rule_scan.py`,
+  `test_lab_script_scan.py`, `test_lab_clock_check.py`, `test_the_words.py`
+  and `test_evaluate_factor_skill.py`. 284 tests: 31.4, 34.8 and 34.1 seconds
+  in three runs, where all of it took 188 to 227 that day.
+- It runs only where every file is a run file added to a `ws_XX` results
+  folder, a `ws_XX.yaml` in which entries' status, result and report path
+  alone differ, or a note. In any doubt, all of it. The last commit of a
+  session is read as the one that holds a hand-over.
+- Tried in a throwaway clone: a note went through in 33 seconds, and a time
+  ahead of the clock was refused. Of WS-06's seven commits, the two that hold
+  a run's files would have run the short set.
+
+**THE EIGHT OLDER PLACES (22 Dec, "RUN 2").** Fixed, being only words: 1, 2,
+3, 4, 5, 8, and 7's first two parts. **Two need code and wait for his word:**
+- **6.** The run's record says it is written "before any figure is computed".
+  The feature's values are made before it. The lead's suggestion: the text in
+  `harness.py` reads "before any return is read". Records already written stay.
+- **7, the third part.** The registry's check opens no report of a lead's
+  file, so a harness check's result is held to its reports by hand. The lead's
+  suggestion: open them for an entry marked `harness_check: true` and for no
+  other, when the next harness check is registered, and not before.
+
+None needs Section 6.
+
+**THE BASELINE: NO FIGURE MOVED. BY THE RULE AS THE LEAD WROTE IT, IT DOES NOT
+PASS.** Run once from a fresh worktree at `8e06265`, 3:11pm NZ, 34.8 s, exit
+code 0, no call (`workstreams/phase_2/results/rulings_23_dec_*`).
+- Against Gate 1's run of 22 Dec: 2,905 values, 2,902 equal. The commit stamp
+  differs, as it may, and so do `run/pinned_engine_tree` (`0a0be4787d8b` to
+  `a438fc0a9aac`) and `run/on_pinned_engine` (false to true).
+- Against the saved file: 2,905 values, 2,901 equal. The commit stamp, the two
+  engine fields he accepted on 22 Dec, and `run/pinned_engine_tree`.
+- **Why.** The pin was moved on his word on 22 Dec, after Gate 1's run, so both
+  earlier files name the old one. The lead's rule did not name the pin's
+  fields, and should have. It is not changed after the run.
+- Nothing else differs. S&P 500 +0.0275, t 1.81, 60 months; S&P 400 +0.0203, t
+  1.49, 59 months. The run's own check: 231 rows, 2,079 values, none differs.
+- This baseline does not call the harness, so the harness was compared too, on
+  the tests' made-up world, by a throwaway script: one report from the code of
+  `36276fb` and one from this branch's. 2,979 values, none changed and none
+  gone; what was added is the ties, the first months and the lab's tables.
+
+No entry was run again, no data was pulled, and no source was called but
+Crossref, for the paper, and the two links checked. The engine and
+`research/lab0` are not touched.
+
+**HIS RULINGS ON WHAT WAITED, his words, 23 Dec 2026** (from 3:28pm NZ, from
+the clock; recorded before they are carried out, but for the hook, which was
+installed first so that this commit is made under it):
+
+> 1. The baseline is accepted: no figure moved, and the two fields name the
+> engine pin I had moved. The rule stays as written, with this beside it. The
+> next one names the pin's fields.
+> 2. The short set: yes. Install it as your hand-over says, and change
+> RULES.md, the skill and HANDOFF.md to say it is in force. Then show it
+> working both ways: a commit it treats as short, and one that runs
+> everything.
+> 3. Place 6: yes, now, tests first. Records already written stay as they are.
+> 4. Place 7, last part: when the next harness check is registered. Write it
+> where the lead will meet it.
+> 5. PROGRAM.md, the top of Section 6: add the line for today's amendment
+> (Tier A), like the three before it.
+
+**The hook is installed** in the main folder's `.git/hooks/pre-commit`, byte
+for byte the text of `research/lab/pre-commit.sh` at `145b6f4`. The hook before
+it is kept beside it as `pre-commit.before-23-dec-2026`.
+
+**Carried out**
+- 1: his words are beside the rule in `baseline_rulings_compare.py`, whose rule
+  is not changed; that the next one names the pin's fields is in `RULES.md`.
+- 2: in force, and said so in `RULES.md`, the skill's step 1 (with its approved
+  text) and `HANDOFF.md`. **Both ways:** `9b05176`, this file alone, ran the
+  short set (284 passed, 40.07 s); `52f6c1d`, code, ran everything (2,543
+  passed, 3 skipped, 208.43 s).
+- 3: `52f6c1d`. The record reads "written by the harness before any return is
+  read; the feature's values are made before it". A test watches the order. No
+  record already written is touched. It is a text of the harness, which the
+  baseline does not call, so the baseline was not run again.
+- 4: a test in `test_lab_registry.py` fails when a fifth harness check is
+  registered, and its words say what to build before it is run. It is in
+  `RULES.md` and `HANDOFF.md` too.
+- 5: the line is at the top of Section 6.
+
+**THIS BRANCH'S COMMITS WERE REMADE** on 23 Dec 2026, from 4:07pm NZ, before
+the merge, on the owner's word: "Do not use my name in any commits. Just in
+general don't use any personal information about me". The rule is in `RULES.md`,
+"Where the work happens".
+- Changed: the author and committer of the 13 commits, their messages, and the
+  name in the lines they add. 78 lines differ between the old last commit and
+  the new, each by the name or by a commit's hash alone; the dates are kept.
+- The records above name the new hashes. **Two of the baseline's result files
+  still name `8f6ff50`**, the commit it was run from
+  (`rulings_23_dec_runlog_*.json` and `rulings_23_dec_compare.json`), and so
+  does the `repo_commit` of the third: they are results. It is `8e06265` now, and
+  the two differ in the name alone.
+- Two result files hold a script's own words, and lost the name there. No
+  figure in any result file is touched.
+- The hook was copied again, since its text held the name.

@@ -43,6 +43,13 @@ SINCE 22 DEC 2026 (Tane): a stamped report nobody has cleared is named under
 every status but "suspect: with the lead", "pre-registered" included where the
 entry names the report.
 
+SINCE 23 DEC 2026 (the owner, his ruling 1 on WS-06's places): "A workstream writes
+every feature so that a higher value is the one predicted to do better. In a
+workstream's file the registry check refuses any predicted sign but +1." The
+harness does not turn a feature round, so with a sign of -1 its top fifth, its
+figure over SPY and its turnover would be about the stocks predicted to do
+worst. The lead's files keep the signs they registered.
+
 THE LEAD'S FILES are a fixed list (Tane, 20 Dec 2026, his ruling 2g:
 LEADS_FILES): phase-1.yaml to phase-4.yaml and ws-00.yaml. "phase-N.yaml"
 in this file means those four. Any other name is a workstream's.
@@ -164,6 +171,7 @@ class NotRegistered(RuntimeError):
 
 TIERS = ("A", "B")                                                 # PROGRAM.md Section 6.4
 SIGNS = (1, -1)
+WORKSTREAMS_SIGN = 1                                               # the only one a workstream's file may hold (the owner, 23 Dec 2026)
 PRE_REGISTERED = "pre-registered"
 HARNESS_CHECK = "harness_check"                                    # the field that marks an entry as a check of the harness
 # THE LEAD'S FILES ARE A FIXED LIST (Tane, 20 Dec 2026, his ruling 2g on report 01c): "I change my word of 14 Dec. The
@@ -775,6 +783,9 @@ def check_file(path) -> list[str]:
             problems.append(f"{name}: {entry_id}: no name")
         if entry.get(HARNESS_CHECK) and name not in LEADS_PHASE_FILES:
             problems.append(f"{name}: {entry_id}: a harness check, and only the lead's files (phase-1.yaml to phase-4.yaml) may hold one")
+        if not lead and "predicted_sign" in entry and not (_whole(entry["predicted_sign"]) and entry["predicted_sign"] == WORKSTREAMS_SIGN):
+            problems.append(f"{name}: {entry_id}: the predicted sign is {entry['predicted_sign']!r}; a workstream's is {WORKSTREAMS_SIGN:+d}: it "
+                            "writes every feature so that a higher value is the one predicted to do better (the owner, 23 Dec 2026)")
         status = _status(entry)
         if status is None or (status == RUN and not _tool_block(block, name)):
             problems.append(f"{name}: {entry_id}: the status {str(entry.get('status') or '')[:60]!r} does not start with one of "

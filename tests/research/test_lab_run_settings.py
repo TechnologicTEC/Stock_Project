@@ -516,6 +516,55 @@ def test_a_config_hands_spys_closes_and_the_known_factors_with_nothing_asked(tmp
     assert got.spy_closes() is got.spy_closes() and got.factors() is got.factors()             # each is read once
 
 
+# --- the two tables the lab gives a feature (the owner, 23 Dec 2026, his ruling 7 on WS-06's places) ---------------------------
+
+def _with_the_labs_tables(tmp_path):
+    membership, universe = _tables(tmp_path)
+    facts = pd.read_parquet(universe)
+    facts["sic"] = ["3826" if key == "AAA" else None for key in facts["ticker"]]
+    facts.to_parquet(universe)
+    spy_file, spy_result = _spy_files(tmp_path)
+    record = tmp_path / "feature_tables.json"
+    record.write_text(json.dumps({"sic_codes": {"sp500": {"file": universe.name, "sha256": hashlib.sha256(universe.read_bytes()).hexdigest()}}}),
+                      encoding="utf-8")
+    return run_settings.read("sp500", membership=membership, universe=universe, trading_days=DAYS, files=None, spy_file=spy_file,
+                             spy_result=spy_result, feature_tables_result=record)
+
+
+def test_the_settings_hand_the_two_ready_made_tables_by_name(tmp_path):
+    got = _with_the_labs_tables(tmp_path)
+
+    tables = got.lab_tables("sic_codes", "spy_closes")
+
+    assert list(tables) == ["sic_codes", "spy_closes"]
+    assert tables["sic_codes"].to_dict("records") == [{"date": GRID[label].as_of, "key": "AAA", "sic": "3826"} for label in LABELS]
+    assert list(tables["spy_closes"]["date"]) == DAYS and list(tables["spy_closes"]["close"]) == list(got.spy_closes())
+    assert got.lab_tables("sic_codes")["sic_codes"] is tables["sic_codes"]                       # each is made once
+    config = got.config(got.months_in(), purpose="new_feature", tables=got.lab_tables("sic_codes"))
+    assert list(config.panel.tables) == ["sic_codes"]                                            # only what was asked for
+
+
+@pytest.mark.parametrize("asked", [(), ("volume",), ("sic_codes", "french")])
+def test_a_table_the_lab_does_not_give_and_no_name_at_all_are_refused(tmp_path, asked):
+    with pytest.raises(ValueError, match="sic_codes, spy_closes"):
+        _with_the_labs_tables(tmp_path).lab_tables(*asked)
+
+
+def test_settings_that_name_no_file_for_a_table_say_so(tmp_path):
+    with pytest.raises(ValueError, match="name no"):
+        _read(tmp_path).lab_tables("sic_codes")
+    with pytest.raises(ValueError, match="name no"):
+        _read(tmp_path).lab_tables("spy_closes")
+
+
+def test_the_labs_own_tables_name_the_record_of_the_sic_codes(tmp_path, monkeypatch):
+    from research.lab import feature_tables
+
+    monkeypatch.setenv("RESEARCH_DATA_ROOT", str(tmp_path))
+
+    assert run_settings.default_tables("sp400")["feature_tables_result"] == feature_tables.RESULT
+
+
 def test_a_run_may_still_pass_spy_closes_and_factors_of_its_own(tmp_path):
     got = _with_everything(tmp_path)
     closes, factors, source = pd.Series([1.0], index=[DAYS[0]]), {DAYS[0]: {"Mkt-RF": 0.1}}, {"downloaded_utc": "2026-01-01T00:00:00+00:00"}

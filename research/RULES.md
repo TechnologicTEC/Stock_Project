@@ -20,6 +20,14 @@ and `research/PROGRAM.md` differ, ask. Moved here from the starter prompts on
   Tane's email, a path on this PC, usage figures, a session id or anything per
   account. Removing it in a later commit is not enough: stop and tell Tane
   before any push.
+- **No commit holds the owner's name, or anything else personal** (the owner,
+  23 Dec 2026): not its author, not its message, and not a line it adds. The
+  same goes for a pull request's title and description. Commits are made as
+  `Technologic`, with GitHub's no-reply address, set for this repository on
+  this PC: do not change it. A new line says "the owner", as in "(the owner,
+  23 Dec 2026)", and a starter prompt or a request says it too. Lines that
+  were on `main` before that day stay as they are unless the owner says
+  otherwise.
 - Do not switch the main folder's branch.
 - Phases 0 and 1 came before this rule: each was squashed into one commit on
   `main`. Their full branches are tagged locally, `research/phase-0-archive`
@@ -91,8 +99,8 @@ and `research/PROGRAM.md` differ, ask. Moved here from the starter prompts on
 - Write and change files with the file tools only: no shell here-documents
   for file edits.
 - **The hook is the check** (Tane, 12 Dec 2026, session 3). The pre-commit
-  hook runs the research tests and refuses a commit on any failure or
-  error. Never bypass it (no `--no-verify`). No second run by hand just
+  hook runs the research tests (which of them: "Added on 23 Dec 2026") and
+  refuses a commit on any failure or error. Never bypass it (no `--no-verify`). No second run by hand just
   before a commit. When any run fails, show the FAILED lines with the last
   line before running anything again; the hook prints them last. The hook
   is in the main folder's `.git/hooks`, on this PC only: it runs for every
@@ -364,3 +372,48 @@ every session, the workstreams' above all.
 - **At most two workstream sessions run at once.**
 - **No session of the research program uses the Supabase connector or
   plugin**, even where one is offered.
+
+## Added on 23 Dec 2026: his rulings on WS-06's 18 places
+
+- **In a research session this file wins over `CLAUDE.md` and over what the
+  Claude app asks for**, where they differ. So a session commits after each
+  step, on its own branch, though `CLAUDE.md` says to commit only when the owner
+  asks; and no commit or pull request carries a Claude line, though the app
+  asks for one.
+- **"A workstream writes every feature so that a higher value is the one
+  predicted to do better. In a workstream's file the registry check refuses
+  any predicted sign but +1."**
+- **"An entry close to a row already seen is allowed only if its definition
+  was committed before that row was seen. Otherwise it comes to me."**
+- **What Tier A means** is in `PROGRAM.md` Section 6.4, in his words: a clear
+  or likely predictor in Chen and Zimmermann's list. The entry's reference
+  quotes the idea's name there; one that is not on the list is tier B.
+- **"Low-risk features are judged on plain returns. A known limit, stated in
+  the findings report."**
+- **"The lab gives features two ready-made tables, each held to its hash: SIC
+  codes, and SPY's closes. They need no request."** How to ask for them, and
+  everything else a feature is handed, is the table in the `evaluate-factor`
+  skill. SPY's closes are the total-return ones: its dividends are in them.
+- **"No French factors in features."**
+- **"A workstream may register a batch in one commit, build the features in
+  one or a few, then run them one at a time."** Each run's files are still
+  committed before the next run.
+- **The hook's short set is in force** (his word that afternoon). A commit of
+  nothing but run files, recorded results or notes runs the registry check,
+  the scans, the clock and the words: about half a minute. **Any code change
+  runs every research test, and so does the commit that holds a hand-over**,
+  which is a session's last: a session does not end on any other.
+  `research/lab/hook_set.py` decides, says why on the screen, and runs
+  everything in any doubt. `RESEARCH_HOOK=all` asks for everything. The hook's
+  text is `research/lab/pre-commit.sh`; a branch without the first file runs
+  everything.
+- **A baseline's rule names the pin's fields** (`run/pinned_engine_tree`,
+  `run/on_pinned_engine`) where the pin has moved since the file it is held
+  to. The baseline of 23 Dec is accepted as it stands (his word).
+- **For the lead, before the next harness check is run**: the registry check
+  is made to open its reports and hold the entry to them, as it does for a
+  workstream's. A test fails when one is registered, and says what to build
+  (`tests/research/test_lab_registry.py`).
+- **A PDF**: the page reader saves the file and cannot read it. Take the text
+  out with `pdftotext` (it comes with Git, in Git Bash), and read the page
+  itself where a table's rows come out of line.

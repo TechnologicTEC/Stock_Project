@@ -12,15 +12,31 @@ disagree, stop and ask Tane.
 ## Before any number
 
 1. REGISTER FIRST. In research/registry/ws_XX.yaml write the hypothesis, its
-   id, its PREDICTED SIGN (+1 or -1), its tier (A: published and replicated,
-   with the reference; B: our own idea), and its noise seed, a number in
-   WS-XX's range (XX,000,001 to XX,999,999) that no entry has used. Status
-   "pre-registered", result "not run", n_variants_tried 1. Write the seed
-   with no leading zero (WS-06 writes 6000101, as the template does): one
-   that starts with a zero is refused. Write too the rough size and the
-   horizon you predict, the test plan, and for a tier B entry you do not
-   expect to work in both indexes, the reason. The registry check does not
-   ask for these four; the red team reads them.
+   id, its definition (exactly what is computed), its PREDICTED SIGN, its
+   tier, and its noise seed, a number in WS-XX's range (XX,000,001 to
+   XX,999,999) that no entry has used. Status "pre-registered", result "not
+   run", n_variants_tried 1. Write the seed with no leading zero (WS-06
+   writes 6000101, as the template does): one that starts with a zero is
+   refused.
+   THE PREDICTED SIGN IS ALWAYS +1: write every feature so that a higher
+   value is the one predicted to do better. A minus sign, where one is
+   needed, goes in the definition. The harness does not turn a feature
+   round: its top fifth, its figure over SPY and its turnover are always
+   about the highest values. The registry check refuses any other sign in a
+   workstream's file.
+   THE TIER. Tier A means the idea is a clear or likely predictor in Chen
+   and Zimmermann's Open Source Asset Pricing: the reference quotes its name
+   there. An idea that is not on it is tier B.
+   Write too the prior evidence (where Hou, Xue and Zhang (2020) disagree,
+   say so), the rough size and the horizon you predict, the test plan, and
+   for a tier B entry you do not expect to work in both indexes, the reason.
+   The registry check asks for none of these, nor for the definition or the
+   reference; the red team reads them all.
+   You may register a batch of entries in one commit and build their
+   features in one commit or a few. They are then run one at a time.
+   An entry that only checks the harness is the lead's: it is in
+   phase-1.yaml to phase-4.yaml, with harness_check: true. Those files have
+   no seed range, and the registry check does not open the reports they name.
    The template, research/registry/ws_XX.yaml (its workstream keeps the
    hyphen, though the file's name has an underscore):
        workstream: ws-XX
@@ -30,8 +46,10 @@ disagree, stop and ask Tane.
          - id: WSXX-SHORT-NAME
            name: the feature, in a few words
            hypothesis: what is predicted, and why
+           definition: exactly what is computed, so that a higher value is the one predicted to do better
            tier: A
-           reference: for tier A the published, replicated paper; for tier B none
+           reference: for tier A the paper, and the idea's name in Chen and Zimmermann's list; for tier B none
+           prior_evidence: what the papers found, for and against, and in large stocks where they say
            predicted_sign: 1
            rough_size: the mean rank IC you expect, for example 0.02
            horizon: 21 trading days
@@ -50,17 +68,26 @@ disagree, stop and ask Tane.
    line, and neither is "it finished". If the commit is refused, show the
    lines that start FAILED with the last line, and stop. Only after the
    commit, compute.
+   A commit of nothing but run files, recorded results or notes runs a short
+   set of the tests, in about half a minute. Any other runs them all, and so
+   does the one that holds your HANDOFF.md, a session's last. The hook says
+   which it ran, and why.
 2. A variant is a new entry. Another window, transform or lag is a variant,
    and so is another universe than the two indexes. One entry covers both
    indexes: the S&P 400 is its second run, not a second entry. Every
    variant is registered and counted, the failures included.
+   An entry close to a row already seen (REVIND after a report's
+   sector-neutral row, say) is allowed only if its definition was committed
+   before that row was seen. Otherwise it goes to the owner.
 
 ## Build
 
-3. Write the feature as research.lab.features.interface.Feature with its
+3. Write the feature, in research/lab/features/ws_XX/, as
+   research.lab.features.interface.Feature with its
    Label (id, workstream, inputs, lag_rule, expected_sign, literature_ref).
    The Label's id and sign are the entry's, and its workstream is written as
-   the registry file writes it (ws-06). Its inputs are never empty: a
+   the registry file writes it (ws-06). No code compares the two
+   workstreams: write it right, the report prints it. Its inputs are never empty: a
    feature that reads only the month's names says ("the month's names",).
    The feature reads only the view it is handed. Asking for anything dated
    after the as-of day raises Lookahead: that is an error to fix, never to
@@ -83,7 +110,10 @@ disagree, stop and ask Tane.
    that should make no call, and any script that asks the engine for bars,
    also runs inside research.lab.pull.no_network(). Run a script from the
    worktree's top as a module, python -m research.workstreams.ws_XX.<script>:
-   run by its path, it cannot import the lab. A workstream pulls no data: it
+   run by its path, it cannot import the lab. In every shell that runs one,
+   set RESEARCH_DATA_ROOT to the main folder's research/data: a worktree
+   holds no data, and without it the run stops with DataMissingError. A
+   workstream pulls no data: it
    writes a request in research/requests/ and the lead pulls. A result is
    written only through research.lab.results.write_new; a new feature's
    report is written by evaluate itself (step 7). No file under
@@ -92,9 +122,34 @@ disagree, stop and ask Tane.
    start nor no_network, asks for bars outside no_network, writes a result
    another way or names the freeze.
 
+## What a feature is handed, and what it is not
+
+`one = view.name(key)` is one name as the loader hands it over. Everything is
+cut off at the as-of day, the day before the month is entered.
+
+| What | Handed | How, and what to know |
+|---|---|---|
+| The month and its names | yes | `view.keys()`, `view.month`, `view.as_of`, `view.universe` |
+| Closes | yes | `one.prices["close"]`: split-adjusted, with no dividends, from 4 January 2016 and only since the name's last cut |
+| The newest close as traded | yes | `one.raw_close` |
+| Splits | yes | `one.splits`: (first day on the new basis, factor) |
+| Filed figures | yes | `one.pit`, as first filed, by the day filed: revenue, gross_profit, net_income, eps_diluted, equity, assets, liabilities, long_term_debt, shares. `{}` where the lab has no filings |
+| Which company it is | yes | `one.cik`, `one.key`, `one.ticker`, `one.as_of`, `one.notes` |
+| An earlier scoring day | yes | `view.at(day)`, or `view.name(key, on=day)`. A later one raises Lookahead |
+| A costly step shared by features | yes | `view.remember(tag, build)`, kept for the one day |
+| SIC codes | if asked for (step 6) | `view.table("sic_codes")`: date, key, sic; read the rows dated `view.as_of`. Today's code applied to the past: limit WS00-L1, printed in the report. A name with no code has no row |
+| SPY's closes | if asked for (step 6) | `view.table("spy_closes")`: date, close. Total-return closes: dividends are in it, and a name's own closes have none. Read its changes, never its level: later dividends move an old level. The first month has no row |
+| Data of your own | after a request | `view.table(name)`: a panel table with the day each row became public |
+| Open, high, low and volume | no | They are in the raw files: a request |
+| Dividends | no | A request |
+| A sector | no | `one.profile` is blank. The harness makes the sector-neutral row itself |
+| Market cap | no | The harness makes the size-neutral row itself |
+| The French factors | no | Not in features (the owner, 23 Dec 2026): no day is known on which each value became public. The report's Section 10 measures exposure to them |
+| A return, a control's value, another feature's value | no | The harness holds them |
+
 ## Run
 
-6. Write the run script and commit it. The run script takes the index.
+6. Write the run script and commit it. One entry at a time. The run script takes the index.
    Each index is a run of its own: run it for the S&P 500 ("sp500"), commit
    that run's files (step 7), then run it for the S&P 400 ("sp400") and
    commit that run's. In each run:
@@ -106,6 +161,10 @@ disagree, stop and ask Tane.
    became public, passed as settings.config(..., tables={name: table}) and
    read in the feature only through view.table(name). A feature module
    never opens a file: a scan fails one that does.
+   The lab's own two tables need no request. Ask for the ones the feature
+   reads, and no other: tables=settings.lab_tables("sic_codes", "spy_closes").
+   Each is held to its hash, the report names it with its known limit, and
+   any other table under either name is refused.
    Pass no seed, no tier and no tier_b by hand, and nothing else: under
    "new_feature" the Config is exactly what these lines make, and anything
    passed by hand is refused. The harness reads the feature's registry
@@ -153,7 +212,9 @@ disagree, stop and ask Tane.
    bar. Tier A: both bars at 5%. Tier B: both bars at 0.5%. The report's
    first section gives it in one line, "The verdict at the registered
    tier": "not shown", or "clears both bars". The S&P 400's report opens
-   with "the S&P 400's clause" and gives no verdict at the tier.
+   with "the S&P 400's clause" and gives no verdict at the tier. The
+   Markdown prints these words in capitals ("NOT SHOWN", "YES"); record them
+   in small letters, as step 13 does.
 9. THE SIGN ROWS: by split, discovery and validation, "the predicted sign:
    yes or no"; the incremental IC, "in the predicted direction: yes or no".
    Their noise bars are shown beside them and no verdict is taken from
@@ -165,7 +226,10 @@ disagree, stop and ask Tane.
     against a feature, in a findings report or anywhere else. The verdict
     is the harness's: you do not give one. The price-only figure beside
     the headline (returns from the split-adjusted closes) is a figure with
-    no verdict.
+    no verdict. The report says in how many months equal values cross the
+    edge of a fifth: in those the ticker decides which of them are in which
+    fifth, so read the quintile, top fifth and turnover rows with that in
+    mind.
 11. If the report is stamped "suspect" (a mean rank IC of 0.10 or more,
     either sign), treat it as a bug until explained, and STOP: the second
     index is not run until Tane rules, and the harness refuses it. Commit

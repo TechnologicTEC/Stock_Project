@@ -6,7 +6,7 @@ As of 3 December 2026. Prepared for an explainable stock-scoring model of US lar
 
 ## About this version
 
-All 54 works cited in the original research report exist. One of them, arXiv 2206.15365, had the wrong authors. This version adds one source the original lacked (Guo, Kassa & Ferguson 2014).
+All 54 works cited in the original research report exist. One of them, arXiv 2206.15365, had the wrong authors. This version adds one source the original lacked (Guo, Kassa & Ferguson 2014), and on 23 December 2026 another (Avramov, Kaplanski & Subrahmanyam 2021, Section 8), which changed the line on moving averages for ranking stocks; one dead link came off that day.
 
 Two rounds of checking were done:
 
@@ -431,7 +431,13 @@ $$S_{i,t}=\mathbf{1}\left[MA^{50}_{i,t}>MA^{200}_{i,t}\right],\qquad MA^{L}_{i,t
 
 Copyable LaTeX: `S_{i,t}=\mathbf{1}\left[MA^{50}_{i,t}>MA^{200}_{i,t}\right],\qquad MA^{L}_{i,t}=\frac{1}{L}\sum_{j=0}^{L-1}P_{i,t-j}`
 
-**Other technical papers** (none concerns cross-sectional large-cap selection):
+**Avramov, Kaplanski & Subrahmanyam (2021, *Review of Financial Economics* 39(2):127–145)** (added 23 Dec 2026; found by WS-06):
+
+- They rank US stocks by the distance between a 21-day and a 200-day moving average, June 1977 to October 2015, and find that it predicts next month's return, beyond momentum too.
+- Read in the October 2018 draft only. No result for large stocks alone was found in the parts searched, so it bears on US stocks in general and not on large caps.
+- Its figures are in `ws-06-additions.md`, beside this file.
+
+**Other technical papers** (none ranks large caps against each other):
 
 - Lo, Mamaysky & Wang (2000, *JF* 55(4):1705–1765): several chart patterns "provide incremental information" for US stocks from 1962–1996, especially Nasdaq stocks.
 - Neely, Rapach, Tu & Zhou (2014, *Management Science* 60(7):1772–1791): technical indicators help forecast the aggregate equity risk premium.
@@ -522,7 +528,7 @@ Build the composite on two price pillars, momentum and low risk. Add a 52-week-h
 | 7 | BAB (Frazzini-Pedersen construction) | Mixed: value-weighted five-factor alpha insignificant | Weak | Mixed | Daily returns, market returns |
 | 8 | IVOL / MAX as a negative screen | Weak: fails value-weighted replication; reverses after controlling for MAX | Weak | Weak | Daily returns plus Ken French daily factors (factors free; clean stock data paid) |
 | 9 | 1-month short-term reversal (raw, monthly) | Weak for a long-only monthly model | No after costs (residual weekly versions survive) | No after costs | Monthly returns (free or paid) |
-| 10 | Moving-average crossovers / golden cross | Weak: fails data-snooping and cost controls on the DJIA and S&P 500; 200-day timing edge insignificant (Han, Yang & Zhou) | No credible evidence | No credible evidence | Daily prices |
+| 10 | Moving-average crossovers / golden cross | Weak: fails data-snooping and cost controls on the DJIA and S&P 500; 200-day timing edge insignificant (Han, Yang & Zhou). For ranking US stocks in general, one paper finds a 21/200-day distance predicts (Avramov, Kaplanski & Subrahmanyam 2021) | None found for large caps alone | None found for mid caps alone | Daily prices |
 | 11 | RSI, MACD, Bollinger bands | None found | None found | None found | Daily prices |
 
 **How the signals interact in a long-only monthly composite:**
@@ -548,6 +554,7 @@ Build the composite on two price pillars, momentum and low risk. Add a 52-week-h
 | Reference | Record | Notes |
 | --- | --- | --- |
 | Asness, Frazzini, Israel & Moskowitz (2014), "Fact, Fiction, and Momentum Investing", *JPM* | [AQR PDF](https://www.aqr.com/-/media/AQR/Documents/Journal-Articles/JPM-Fact-Fiction-and-Momentum-Investing.pdf?sc_lang=en) | "almost equally as strong among large caps" confirmed |
+| Avramov, Kaplanski & Subrahmanyam (2021), "Moving average distance as a predictor of equity returns", *Review of Financial Economics* 39(2):127–145 | [DOI](https://doi.org/10.1002/rfe.1118) | Added 23 Dec 2026; the record checked at Crossref; the 2018 draft read, not the published version |
 | Baker, Bradley & Wurgler (2011), *FAJ* 67(1) | [Author PDF](https://pages.stern.nyu.edu/~jwurgler/papers/faj-benchmarks.pdf) | Wealth figures confirmed |
 | Bajgrowicz & Scaillet (2012), *JFE* 106(3):473–491 | [EconPapers](https://econpapers.repec.org/article/eeejfinec/v_3a106_3ay_3a2012_3ai_3a3_3ap_3a473-491.htm) | |
 | Bali & Cakici (2008), *JFQA* 43(1) | [DOI](https://doi.org/10.1017/s002210900000274x) | |
@@ -589,7 +596,7 @@ Build the composite on two price pillars, momentum and low risk. Add a 52-week-h
 | Lo, Mamaysky & Wang (2000), *JF* 55(4):1705–1765 | [Wiley](https://onlinelibrary.wiley.com/doi/abs/10.1111/0022-1082.00265) | |
 | McLean & Pontiff (2016), *JF* 71(1):5–32 | [Wiley](https://onlinelibrary.wiley.com/doi/10.1111/jofi.12365) | |
 | Moreira & Muir (2017), *JF* 72(4):1611–1644 | [Wiley](https://onlinelibrary.wiley.com/doi/full/10.1111/jofi.12513) | |
-| Moskowitz & Grinblatt (1999), *JF* 54(4) | [Wiley](https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.00146) · [PDF](http://www-stat.wharton.upenn.edu/~steele/Courses/956/Resource/Momentum/MoskowitzGrinblatt99.pdf) | |
+| Moskowitz & Grinblatt (1999), *JF* 54(4) | [Wiley](https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.00146) | The Wharton copy of the PDF is gone (404 on 23 Dec 2026) |
 | Neely, Rapach, Tu & Zhou (2014), *Management Science* 60(7):1772–1791 | [INFORMS](https://pubsonline.informs.org/doi/10.1287/mnsc.2013.1838) | |
 | Novy-Marx & Velikov (2016), *RFS* 29(1):104–147; NBER w20721 | [OUP](https://academic.oup.com/rfs/article-abstract/29/1/104/1844518) · [NBER](https://www.nber.org/system/files/working_papers/w20721/w20721.pdf) | Tables 3 and 8 confirmed |
 | Novy-Marx & Velikov (2022), *JFE* 143(1):80–106 | [EconPapers](https://econpapers.repec.org/RePEc:eee:jfinec:v:143:y:2022:i:1:p:80-106) · [WP](https://mysimon.rochester.edu/novy-marx/research/BABAB.pdf) | |

@@ -555,6 +555,84 @@ def test_a_new_features_own_tables_reach_the_run(folder):
     assert report["coverage"]["all"]["with_a_value"] == len(NAMES) * len(VALIDATION)
 
 
+# --- the two tables the lab gives a feature (the owner, 23 Dec 2026, his ruling 7 on WS-06's places) ---------------------------
+# "The lab gives features two ready-made tables, each held to its hash: SIC codes, and SPY's closes. They need no request. The
+# SIC table carries limit WS00-L1 into the report."
+
+def _give_the_labs_tables(settings) -> run_settings.Settings:
+    """The two tables as the settings would have made them from the made-up world's files, put where they keep them."""
+    from research.lab import feature_tables
+
+    sic = pd.DataFrame([{"date": month.as_of, "key": key, "sic": "3826" if i % 2 else "6021"} for month in VALIDATION for i, key in enumerate(NAMES)])
+    spy = pd.DataFrame({"date": list(CLOSES["N00"].index), "close": list(CLOSES["N00"])})
+    settings._lab_tables = {
+        "sic_codes": feature_tables.LabTable(sic, {"name": "sic_codes", "file": "universe_made_up.parquet", "sha256": "cd" * 32, "rows": len(sic),
+                                                   "member_months_with_no_code": 0, "limit": feature_tables.SIC_LIMIT}),
+        "spy_closes": feature_tables.LabTable(spy, {"name": "spy_closes", "file": "SPY.json", "sha256": "ef" * 32, "rows": len(spy),
+                                                    "limit": feature_tables.SPY_LIMIT})}
+    return settings
+
+
+@pytest.fixture()
+def labs_tables(monkeypatch):
+    """The settings for_index makes hold the two tables, those the harness makes again at the run too."""
+    monkeypatch.setattr(run_settings, "for_index", lambda index: _give_the_labs_tables(THE_FILES[index]()))
+
+
+def _by_industry(view, as_of):
+    rows = view.table("sic_codes")
+    codes = rows[rows["date"] == as_of].set_index("key")["sic"]
+    return pd.Series({key: float(codes[key] == "3826") + i / 100 for i, key in enumerate(view.keys())})
+
+
+def test_a_run_handed_the_labs_sic_codes_says_so_with_the_hash_and_limit_ws00_l1(folder, labs_tables):
+    settings = _give_the_labs_tables(_lab(VALIDATION))
+    config = settings.config(settings.months_in(), purpose="new_feature", tables=settings.lab_tables("sic_codes"))
+
+    report = harness.evaluate(interface.Feature(_label("WS06-NOISE"), _by_industry), config)
+
+    assert [table["name"] for table in report["the_labs_tables"]] == ["sic_codes"]
+    assert report["the_labs_tables"][0]["sha256"] == "cd" * 32 and "WS00-L1" in report["the_labs_tables"][0]["limit"]
+    text = harness.markdown(report)
+    assert f"The lab's table sic_codes was handed to the feature: universe_made_up.parquet, SHA-256 {'cd' * 32}." in text
+    assert "A known limit" in text and "WS00-L1" in text and "spy_closes" not in text
+
+
+def test_a_run_handed_neither_table_says_nothing_of_them(folder, labs_tables):
+    report = harness.evaluate(_noise(), _config(VALIDATION, folder))
+
+    assert report["the_labs_tables"] == [] and "WS00-L1" not in harness.markdown(report) and "The lab's table" not in harness.markdown(report)
+
+
+@pytest.mark.parametrize("name, column", [("sic_codes", "sic"), ("spy_closes", "close")])
+def test_a_table_under_the_labs_name_that_is_not_the_labs_is_refused_and_no_run_is_used(folder, labs_tables, name, column):
+    settings = _give_the_labs_tables(_lab(VALIDATION))
+    changed = settings.lab_tables(name)[name].copy()
+    changed.loc[0, column] = changed.loc[1, column] if name == "sic_codes" else 1.0
+    config = settings.config(settings.months_in(), purpose="new_feature", tables={name: changed})
+
+    with pytest.raises(harness.NotTheLabsSettings, match=rf"the table {name} \(not the lab's own"):
+        harness.evaluate(_noise(), config)
+
+    assert not (Path(harness.WORKING_COPY) / "research" / "workstreams").exists()
+
+
+def test_the_labs_table_beside_a_workstreams_own_reaches_the_run(folder, labs_tables):
+    mine = pd.DataFrame({"date": [VALIDATION[0].as_of] * len(NAMES), "key": NAMES, "value": [float(i) for i in range(len(NAMES))]})
+    settings = _give_the_labs_tables(_lab(VALIDATION))
+    config = settings.config(settings.months_in(), purpose="new_feature", tables={**settings.lab_tables("spy_closes"), "mine": mine})
+    seen = []
+
+    def compute(view, as_of):
+        seen.append(view.table("spy_closes")["date"].max())
+        return view.table("mine").set_index("key")["value"]
+
+    report = harness.evaluate(interface.Feature(_label("WS06-NOISE"), compute), config)
+
+    assert [table["name"] for table in report["the_labs_tables"]] == ["spy_closes"]
+    assert all(day <= month.as_of for day, month in zip(seen, VALIDATION)) and "dividends are in it" in harness.markdown(report)
+
+
 @pytest.mark.parametrize("read", [lambda view: view._panel.tables["ret21"],
                                   lambda view: view._panel.at(VALIDATION[-1].as_of).table("ret21")],
                          ids=["X11: view._panel.tables", "X13: view._panel.at(a later day)"])
@@ -1181,10 +1259,11 @@ def test_the_sp400s_markdown_of_a_tier_b_entry_adds_the_5_percent_bars(folder):
     assert "(Tier B, both bars at 0.5%)" not in section                    # that verdict is the S&P 500's alone
 
 
-@pytest.mark.parametrize("entry_id, sign, seed, tier", [("WS06-NOVEL", 1, 6000002, "B"), ("WS06-DOWN", -1, 6000003, "A")])
+@pytest.mark.parametrize("entry_id, sign, seed, tier", [("WS06-NOVEL", 1, 6000002, "B"), ("WS06-NOISE", 1, 6000001, "A")])
 def test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_check(folder, entry_id, sign, seed, tier):
     """Tane, 22 Dec 2026: "The registry's check also holds the entry's result to the S&P 400 report's clause words." The words
-    are taken from the two written reports, as a session takes them."""
+    are taken from the two written reports, as a session takes them. (Its tier A case was WS06-DOWN, predicted sign -1, until
+    23 Dec 2026: the check refuses that sign in a workstream's file since then.)"""
     sp500 = harness.markdown(harness.evaluate(_noise(entry_id, sign=sign), _config(VALIDATION, folder)))
     _commit_all(folder)
     sp400 = harness.markdown(harness.evaluate(_noise(entry_id, sign=sign), _config(VALIDATION, folder, universe="sp400")))
@@ -1520,6 +1599,31 @@ def test_evaluate_writes_the_record_and_the_report_into_the_entrys_results_folde
     assert (record["entry"], record["index"], record["run"]) == ("WS06-NOISE", "sp500", 1)
     assert record["commit"] == report["working_copy"]["commit"] == _git(folder.parents[1], "rev-parse", "HEAD")
     assert record["registered"] == report["registered"]
+
+
+def test_the_record_says_when_it_was_written_as_the_code_does_it(folder, monkeypatch):
+    """The owner, 23 Dec 2026, on place 6 of the eight of 22 Dec (CHANGELOG.md, "RUN 2"). The record said of itself "before any
+    figure is computed", and the feature's values are made before it: what comes after it is the first return."""
+    asked, values_made, returns_read = [], [], []
+    write, read = harness.results.write_new, returns.for_members
+
+    def seen(path, data, **more):
+        if str(path).endswith("_record1.json"):
+            values_made.append(len(asked)), returns_read.append(False)
+        return write(path, data, **more)
+
+    def after(*args, **kwargs):
+        returns_read.append(True)
+        return read(*args, **kwargs)
+
+    monkeypatch.setattr(harness.results, "write_new", seen)
+    monkeypatch.setattr(returns, "for_members", after)
+    harness.evaluate(_noise(asked=asked), _config(VALIDATION, folder))
+
+    assert values_made == [len(VALIDATION)] and returns_read[0] is False and True in returns_read
+    said = json.loads((folder.parents[1] / _RESULTS / "WS06-NOISE_sp500_record1.json").read_text(encoding="utf-8"))["what_it_is"]
+    assert "before any return is read" in said and "the feature's values are made before it" in said
+    assert "before any figure is computed" not in said and "A run that stops partway counts as a run" in said
 
 
 def test_a_leads_entry_is_written_into_its_own_files_folder(folder):

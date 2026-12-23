@@ -302,6 +302,24 @@ def test_an_offset_with_one_date_or_none_has_a_mean_or_nothing_and_no_t():
     assert two["n_dates"] == 2 and two["t_bar"] == pytest.approx(12.7062, abs=5e-5)
 
 
+def test_each_offset_names_the_first_month_that_has_a_value_and_the_offsets_do_not_move():
+    """The owner, 23 Dec 2026, his ruling 18 on WS-06's places: "The table names the first month that has a value." WS06-REV1M's
+    table named January 2016, and the feature has no value there: its first such date is April 2016."""
+    ics = {date(2022, month, 1): 0.01 * month for month in (3, 4, 5, 6, 7)}                     # January and February have none
+
+    got = stats.non_overlapping(ics, first_month="2022-01", step=21, horizon=63)
+
+    assert [one["first_month_with_a_value"] for one in got["by_offset"]] == ["2022-04", "2022-05", "2022-03"]
+    assert [one["first_month"] for one in got["by_offset"]] == ["2022-01", "2022-02", "2022-03"]
+    assert [one["n_dates"] for one in got["by_offset"]] == [2, 1, 2] and got["fixed_offset"] == 0
+
+
+def test_an_offset_with_no_value_in_any_month_names_none():
+    got = stats.non_overlapping({date(2022, 1, 3): 0.01}, first_month="2022-01", step=21, horizon=63)
+
+    assert [one["first_month_with_a_value"] for one in got["by_offset"]] == ["2022-01", None, None]
+
+
 # --- 3 and 4. quintiles, monotonicity, top minus bottom, the long-only top quintile -----------------
 
 def _ten(day, returns=None) -> list:
@@ -338,6 +356,47 @@ def test_a_date_spy_has_no_return_for_is_counted_not_guessed():
     got = stats.top_quintile(_frame(_ten(D1) + _ten(D2)), spy={D1: 5.0}, min_names=10)
 
     assert got["over_spy"] == pytest.approx(4.5) and got["dates_with_spy"] == 1 and got["n_dates"] == 2
+
+
+# --- equal values at the edge of a fifth (the owner, 23 Dec 2026, his ruling 2 on WS-06's places) ------------
+# "Ties: change no figure. The report says in how many months equal values cross the edge of a fifth." The fifths put equal
+# values in order by ticker, so where equal values lie on both sides of an edge the ticker decides who is in which fifth.
+
+def _valued(day, values, returns=None) -> list:
+    return [(day, f"n{i:02d}", value, ret) for i, (value, ret) in enumerate(zip(values, returns or [1.0] * len(values)), start=1)]
+
+
+def test_the_months_in_which_equal_values_cross_an_edge_are_counted_worked_by_hand():
+    # Ten names, five pairs. D1: no two alike. D2: n02 and n03 alike, across the first edge. D3: n08 and n09 alike, across
+    # the top fifth's. D4: n01 and n02 alike, inside the first pair: no edge is crossed.
+    frame = _frame(_valued(D1, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) + _valued(D2, [1, 2, 2, 4, 5, 6, 7, 8, 9, 10])
+                   + _valued(D3, [1, 2, 3, 4, 5, 6, 7, 8, 8, 10]) + _valued(D4, [1, 1, 3, 4, 5, 6, 7, 8, 9, 10]))
+
+    assert stats.ties_at_the_edges(frame, min_names=10) == {"n_dates": 4, "any_edge": 2, "top_edge": 1}
+
+
+def test_a_yes_or_no_feature_crosses_an_edge_every_month_and_two_edges_crossed_are_one_month():
+    frame = _frame(_valued(D1, [0, 0, 0, 0, 0, 1, 1, 1, 1, 1]) + _valued(D2, [0, 0, 0, 0, 0, 0, 0, 0, 1, 1]))
+
+    assert stats.ties_at_the_edges(frame, min_names=10) == {"n_dates": 2, "any_edge": 2, "top_edge": 1}      # D2's top pair is whole
+
+
+def test_ties_are_counted_on_the_names_the_fifths_are_made_of():
+    # The name that ties across the top edge has no return: the quintiles leave it out, the turnover does not.
+    frame = _frame(_valued(D1, [1, 2, 3, 4, 5, 6, 7, 8, 9, 9, 11], [1.0] * 8 + [None, 1.0, 1.0]))
+
+    assert stats.ties_at_the_edges(frame, min_names=10) == {"n_dates": 1, "any_edge": 0, "top_edge": 0}
+    # eleven names: 2, 2, 2, 2 and 3; the top three are n09 (9), n10 (9) and n11: the edge is between 8 and 9
+    assert stats.ties_at_the_edges(frame, min_names=10, with_a_return=False) == {"n_dates": 1, "any_edge": 0, "top_edge": 0}
+    wider = _frame(_valued(D1, [1, 2, 3, 4, 5, 6, 7, 9, 9, 10, 11], [1.0] * 7 + [None, 1.0, 1.0, 1.0]))
+    assert stats.ties_at_the_edges(wider, min_names=10)["top_edge"] == 0
+    assert stats.ties_at_the_edges(wider.drop(columns="ret"), min_names=10, with_a_return=False)["top_edge"] == 1
+
+
+def test_a_month_with_too_few_names_has_no_fifths_and_no_ties():
+    frame = _frame(_valued(D1, [1, 1, 1, 1]))
+
+    assert stats.ties_at_the_edges(frame, min_names=10) == {"n_dates": 0, "any_edge": 0, "top_edge": 0}
 
 
 # --- 6. turnover and what it costs --------------------------------------------------------------------

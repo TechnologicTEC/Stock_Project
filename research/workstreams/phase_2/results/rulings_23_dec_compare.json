@@ -1,0 +1,303 @@
+{
+  "rule": "The baseline of baseline_rulings_rerun.py held against the two earlier files, value by value. WRITTEN AND COMMITTED BEFORE\nTHE NEW FILE EXISTS; the rule is not changed after it does.\n\nTHE RULE is Gate 1's (the owner, 22 Dec 2026: \"compared value by value with the saved one. Only the commit stamp, and fields the\ncode has added since, may differ. Name each one.\"), by its own judge() (phase-1/audit2/gate1_baseline_compare.py):\n\n  against Gate 1's run of 22 Dec (audit2/results/gate1_...)   the same engine, so the rule as it stands: only run/repo_commit\n                                                              and added fields may differ\n  against the saved file (phase-1/results/...)                 the same, and the three fields that name the engine's version,\n                                                              which the owner accepted on 22 Dec (\"they name the engine's version,\n                                                              and no result moved\"): KNOWN_BEFORE there\n\nEvery value is compared exactly, leaf by leaf. The rule passes only if it passes against both.\n\n    (from this working copy's top) RESEARCH_DATA_ROOT=<the data folder>\n        python research/workstreams/phase_2/baseline_rulings_compare.py\n",
+  "ran_at_commit": "8f6ff505f954ddf969a1d6594432d57ea3ab051e",
+  "exit_code": 0,
+  "seconds": 34.8,
+  "passes": {
+    "gate_1s_run_of_22_dec": false,
+    "the_saved_file": false
+  },
+  "against": {
+    "gate_1s_run_of_22_dec": {
+      "leaves": 2905,
+      "equal": 2902,
+      "the_commit_stamp": [
+        {
+          "path": "run/repo_commit",
+          "first": "21aac7126b29de6319fe12065a2e7a2e3a61ce2f",
+          "second": "8f6ff505f954ddf969a1d6594432d57ea3ab051e",
+          "equal": false
+        }
+      ],
+      "added_since": [],
+      "differ": [
+        {
+          "path": "run/pinned_engine_tree",
+          "first": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+          "second": "a438fc0a9aac45e84c2abdec7e36359a815edd1b"
+        },
+        {
+          "path": "run/on_pinned_engine",
+          "first": false,
+          "second": true
+        }
+      ],
+      "differ_known_before_the_run": [
+        "run/on_pinned_engine"
+      ],
+      "differ_not_known_before_the_run": [
+        "run/pinned_engine_tree"
+      ],
+      "the_rule_passes": false
+    },
+    "the_saved_file": {
+      "leaves": 2905,
+      "equal": 2901,
+      "the_commit_stamp": [
+        {
+          "path": "run/repo_commit",
+          "first": "99b62a7f34ce44e4f3ea55f0b49a42e820206e1b",
+          "second": "8f6ff505f954ddf969a1d6594432d57ea3ab051e",
+          "equal": false
+        }
+      ],
+      "added_since": [],
+      "differ": [
+        {
+          "path": "run/engine_tree",
+          "first": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+          "second": "a438fc0a9aac45e84c2abdec7e36359a815edd1b"
+        },
+        {
+          "path": "run/engine_last_commit",
+          "first": "ebebe0e10b10b1e87205d3960bfed678cdbfeacb",
+          "second": "8bd6e648736a882b97487d3d419b3fd2a266c48d"
+        },
+        {
+          "path": "run/pinned_engine_tree",
+          "first": "0a0be4787d8bfca0218bdbbf8e3616acff99ba0f",
+          "second": "a438fc0a9aac45e84c2abdec7e36359a815edd1b"
+        }
+      ],
+      "differ_known_before_the_run": [
+        "run/engine_tree",
+        "run/engine_last_commit"
+      ],
+      "differ_not_known_before_the_run": [
+        "run/pinned_engine_tree"
+      ],
+      "the_rule_passes": false
+    }
+  },
+  "headline_figures": {
+    "gate_1s_run_of_22_dec": {
+      "rows_part_1_name_dates": 231,
+      "rows_part_1_each": 231,
+      "the_check_values_that_differ_from_the_saved_panel": 0,
+      "the_two_the_audit_quoted_with_the_returns_too": {
+        "sp500": {
+          "mean_ic": 0.0275,
+          "t": 1.81,
+          "months": 60
+        },
+        "sp400": {
+          "mean_ic": 0.0203,
+          "t": 1.49,
+          "months": 59
+        }
+      },
+      "composite_every_table": {
+        "sp500": {
+          "saved_panel": {
+            "mean_ic": 0.0274,
+            "t": 1.8,
+            "months": 60
+          },
+          "with_dt_midstreams_rows_re_scored": {
+            "mean_ic": 0.0274,
+            "t": 1.81,
+            "months": 60
+          },
+          "with_every_spin_off_days_rows_re_scored_too": {
+            "mean_ic": 0.0275,
+            "t": 1.81,
+            "months": 60
+          },
+          "with_the_returns_too": {
+            "mean_ic": 0.0275,
+            "t": 1.81,
+            "months": 60
+          }
+        },
+        "sp400": {
+          "saved_panel": {
+            "mean_ic": 0.02,
+            "t": 1.47,
+            "months": 59
+          },
+          "with_dt_midstreams_rows_re_scored": {
+            "mean_ic": 0.02,
+            "t": 1.47,
+            "months": 59
+          },
+          "with_every_spin_off_days_rows_re_scored_too": {
+            "mean_ic": 0.0202,
+            "t": 1.49,
+            "months": 59
+          },
+          "with_the_returns_too": {
+            "mean_ic": 0.0203,
+            "t": 1.49,
+            "months": 59
+          },
+          "with_the_rows_under_cor_and_doc_left_out_too": {
+            "mean_ic": 0.02,
+            "t": 1.48,
+            "months": 59
+          },
+          "with_a_past_members_rows_that_were_not_re_scored_left_out_too": {
+            "mean_ic": 0.0199,
+            "t": 1.47,
+            "months": 59
+          }
+        }
+      }
+    },
+    "the_saved_file": {
+      "rows_part_1_name_dates": 231,
+      "rows_part_1_each": 231,
+      "the_check_values_that_differ_from_the_saved_panel": 0,
+      "the_two_the_audit_quoted_with_the_returns_too": {
+        "sp500": {
+          "mean_ic": 0.0275,
+          "t": 1.81,
+          "months": 60
+        },
+        "sp400": {
+          "mean_ic": 0.0203,
+          "t": 1.49,
+          "months": 59
+        }
+      },
+      "composite_every_table": {
+        "sp500": {
+          "saved_panel": {
+            "mean_ic": 0.0274,
+            "t": 1.8,
+            "months": 60
+          },
+          "with_dt_midstreams_rows_re_scored": {
+            "mean_ic": 0.0274,
+            "t": 1.81,
+            "months": 60
+          },
+          "with_every_spin_off_days_rows_re_scored_too": {
+            "mean_ic": 0.0275,
+            "t": 1.81,
+            "months": 60
+          },
+          "with_the_returns_too": {
+            "mean_ic": 0.0275,
+            "t": 1.81,
+            "months": 60
+          }
+        },
+        "sp400": {
+          "saved_panel": {
+            "mean_ic": 0.02,
+            "t": 1.47,
+            "months": 59
+          },
+          "with_dt_midstreams_rows_re_scored": {
+            "mean_ic": 0.02,
+            "t": 1.47,
+            "months": 59
+          },
+          "with_every_spin_off_days_rows_re_scored_too": {
+            "mean_ic": 0.0202,
+            "t": 1.49,
+            "months": 59
+          },
+          "with_the_returns_too": {
+            "mean_ic": 0.0203,
+            "t": 1.49,
+            "months": 59
+          },
+          "with_the_rows_under_cor_and_doc_left_out_too": {
+            "mean_ic": 0.02,
+            "t": 1.48,
+            "months": 59
+          },
+          "with_a_past_members_rows_that_were_not_re_scored_left_out_too": {
+            "mean_ic": 0.0199,
+            "t": 1.47,
+            "months": 59
+          }
+        }
+      }
+    },
+    "new": {
+      "rows_part_1_name_dates": 231,
+      "rows_part_1_each": 231,
+      "the_check_values_that_differ_from_the_saved_panel": 0,
+      "the_two_the_audit_quoted_with_the_returns_too": {
+        "sp500": {
+          "mean_ic": 0.0275,
+          "t": 1.81,
+          "months": 60
+        },
+        "sp400": {
+          "mean_ic": 0.0203,
+          "t": 1.49,
+          "months": 59
+        }
+      },
+      "composite_every_table": {
+        "sp500": {
+          "saved_panel": {
+            "mean_ic": 0.0274,
+            "t": 1.8,
+            "months": 60
+          },
+          "with_dt_midstreams_rows_re_scored": {
+            "mean_ic": 0.0274,
+            "t": 1.81,
+            "months": 60
+          },
+          "with_every_spin_off_days_rows_re_scored_too": {
+            "mean_ic": 0.0275,
+            "t": 1.81,
+            "months": 60
+          },
+          "with_the_returns_too": {
+            "mean_ic": 0.0275,
+            "t": 1.81,
+            "months": 60
+          }
+        },
+        "sp400": {
+          "saved_panel": {
+            "mean_ic": 0.02,
+            "t": 1.47,
+            "months": 59
+          },
+          "with_dt_midstreams_rows_re_scored": {
+            "mean_ic": 0.02,
+            "t": 1.47,
+            "months": 59
+          },
+          "with_every_spin_off_days_rows_re_scored_too": {
+            "mean_ic": 0.0202,
+            "t": 1.49,
+            "months": 59
+          },
+          "with_the_returns_too": {
+            "mean_ic": 0.0203,
+            "t": 1.49,
+            "months": 59
+          },
+          "with_the_rows_under_cor_and_doc_left_out_too": {
+            "mean_ic": 0.02,
+            "t": 1.48,
+            "months": 59
+          },
+          "with_a_past_members_rows_that_were_not_re_scored_left_out_too": {
+            "mean_ic": 0.0199,
+            "t": 1.47,
+            "months": 59
+          }
+        }
+      }
+    }
+  }
+}

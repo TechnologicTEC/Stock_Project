@@ -114,8 +114,8 @@ Build under `research/lab/`. It is the one shared tool every workstream uses.
 - **Prices and returns:** daily adjusted prices, including delisted names and their final return. Forward excess returns at 21, 63, 126 and 252 trading days, relative to (a) the equal-weighted universe and (b) the stock's sector.
 - **Fundamentals:** reuse the existing SEC XBRL point-in-time pipeline, keyed by acceptance timestamp.
 - **Feature interface:** each feature is a pure function `compute(panel, as_of) -> Series[cik -> value]` with metadata: `id`, `workstream`, `inputs`, `lag_rule`, `expected_sign`, `literature_ref`. These live in a shared package that production will import in Phase 4.
-- **Evaluation harness:** `evaluate(feature_id, config) -> report` that produces every metric in Section 6.2 as a standard Markdown and JSON report with charts. It refuses to evaluate new features on lockbox dates, under every purpose: Phase 3's one lockbox run needs a code change first, and Delta's approval (registry `ws-00.yaml`, `phase_3_list`). It reuses (or replaces, with Delta's approval) the monthly validation's statistics so both agree.
-- **Registry:** `research/registry/<workstream>.yaml` (one file per workstream to avoid merge conflicts; the lead compiles them). Each entry: `id`, `hypothesis`, `predicted_sign`, `horizon`, `universe`, `prior_evidence`, `status` (pre-registered / tested / exploratory / promoted / rejected / watchlist), `n_variants_tried`, `result_summary`, `report_path`.
+- **Evaluation harness:** `evaluate(feature_id, config) -> report` that produces every metric in Section 6.2 as a standard Markdown and JSON report. Reports are tables; no charts (Delta, 14 Dec 2026). It refuses to evaluate new features on lockbox dates, under every purpose: Phase 3's one lockbox run needs a code change first, and Delta's approval (registry `ws-00.yaml`, `phase_3_list`). It reuses (or replaces, with Delta's approval) the monthly validation's statistics so both agree.
+- **Registry:** `research/registry/<workstream>.yaml` (one file per workstream to avoid merge conflicts; the lead compiles them). Each entry: `id`, `hypothesis`, `definition`, `predicted_sign`, `horizon`, `universe`, `prior_evidence`, `status` (pre-registered / tested / exploratory / promoted / rejected / watchlist), `n_variants_tried`, `result_summary`, `report_path`.
 - **Gate checks:** reproduce the monthly validation's numbers (IC about +0.05, t about 2.05 on S&P 500; +0.015, t about 0.72 on S&P 400) within noise, then show both on the survivorship-corrected universes. Write tests for the harness itself, including a planted-lookahead test (a feature built from future returns must trip an alarm) and a calibration test (of 400 random features, about 5% should clear the bar). The tolerances, the alarm's threshold and the calibration's accepted range were fixed on 4 Dec 2026, before any of it ran: `research/registry/phase-1.yaml`.
 
 **Price data with delisted stocks is the hardest free-tier gap.** yfinance generally lacks delisted tickers. Alpha Vantage `LISTING_STATUS` (state=delisted) already gives the list of delisted symbols with delisting dates in one call; what's missing is their price history. First test the connected sources (Financial Datasets `get_stock_prices`, FMP, Alpha Vantage) on a sample of delisted former S&P 500 and S&P 400 members, then look for other free routes (public historical-constituent lists, SEC filings for merger terms and final prices). If none is good enough, list paid options (for example Tiingo, EODHD, Nasdaq Data Link / Sharadar, Polygon/Massive, Financial Modeling Prep) with cost, history and delisting coverage, and let Delta decide. If we stay without delisted prices, measure and state the likely bias.
@@ -131,6 +131,8 @@ Changes to this section after Phase 1 need Delta's written approval and a note i
 **Amended again with Delta's rulings of 14 Dec 2026 on the audit of Phase 1 (report 01a), on his written approval** (`research/CHANGELOG.md`, 14 Dec 2026, session C3; his written approval of 14 Dec 2026). Each line added names the ruling it comes from.
 
 **Amended again with Delta's rulings of 20 and 22 Dec 2026 on the delta check (report 01c), on his written approval** (`research/CHANGELOG.md`, 22 Dec 2026, "THE WORDS").
+
+**Amended again with Delta's ruling of 23 Dec 2026 on what Tier A means (6.4), on his written approval** (`research/CHANGELOG.md`, 23 Dec 2026, "WS-06's 18 PLACES").
 
 ### 6.1 Setup
 
@@ -189,7 +191,7 @@ The lockbox is short, so its power is low. A candidate doesn't need to be signif
 
 Two tiers, because prior evidence matters. All t-statistics are judged against Student's t at the effective degrees of freedom, as in principle 8.
 
-- **Tier A, literature-backed** (published and replicated, for example in the Open Source Asset Pricing dataset): promote if it has the predicted sign in discovery and validation, clears the 5% two-sided critical value at its effective degrees of freedom on the 1-month horizon over discovery+validation, has positive incremental IC, does not reverse in U2, and survives Benjamini-Hochberg FDR at 10% across all tests in the program.
+- **Tier A, literature-backed** (published and replicated, for example in the Open Source Asset Pricing dataset): promote if it has the predicted sign in discovery and validation, clears the 5% two-sided critical value at its effective degrees of freedom on the 1-month horizon over discovery+validation, has positive incremental IC, does not reverse in U2, and survives Benjamini-Hochberg FDR at 10% across all tests in the program. Tier A means the idea is a clear or likely predictor in Chen and Zimmermann's Open Source Asset Pricing (Delta, 23 Dec 2026).
 - **Tier B, novel** (our own idea, alternative data, LLM-derived): the same, but at the 0.5% two-sided critical value (in the spirit of Harvey, Liu & Zhu, 2016, who argue for about t ≥ 3.0 for new factors), and it must work in both U1 and U2 or have a pre-registered reason why not.
 - Everything else is **rejected** or **watchlist** (promising, not proven; keep collecting live data).
 - For any backtested strategy Sharpe ratio, also report the Deflated Sharpe Ratio (Bailey & López de Prado, 2014) using the number of strategies tried, and the Sharpe standard error the bots page already shows.
@@ -399,7 +401,7 @@ Per factor: definition, data source, lag rule, and from the harness's report in 
 Per factor: same metrics, plus a short note on why we think it failed.
 
 ## Data
-Sources used, history, coverage, free or paid, gaps, and what more data would settle the open questions. The workstream's known limits: each data fault below the materiality line (Section 6.5), with what it touches.
+Sources used, history, coverage, free or paid, gaps, and what more data would settle the open questions. The workstream's known limits: each data fault below the materiality line (Section 6.5), with what it touches. Low-risk features (low volatility and its like) are judged on plain returns, not on return for the risk taken, which is what their papers are mostly about: a known limit, stated here by a report that has one (Delta, 23 Dec 2026). So is the limit printed with either of the lab's ready-made tables (WS00-L1 for SIC codes), for a feature that reads one.
 
 ## Ideas not tested and why
 
@@ -630,8 +632,10 @@ the limits are shared by every session.
 2. Brainstorm: take the starting hypotheses in Section 7 and add at least 10 of
    your own.
 3. Register the ones worth testing in research/registry/ws_XX.yaml, each with
-   its predicted sign, its tier (A or B) and its noise seed, BEFORE computing
-   any result. Record every variant you try, the failures included.
+   its definition, its prior evidence, its predicted sign (always +1: a higher
+   value is the one predicted to do better), its tier (A or B) and its noise
+   seed, BEFORE computing any result. A batch may be registered in one commit;
+   the entries are then run one at a time. Record every variant you try, the failures included.
 4. Build features through the lab's feature interface and evaluate them only
    with the harness (use the evaluate-factor skill), on discovery and validation
    months, in both the S&P 500 and the S&P 400.

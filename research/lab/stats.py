@@ -208,7 +208,8 @@ def non_overlapping(ics: dict, *, first_month: str, step: int, horizon: int, alp
 
     A hold of k steps (horizon / step, rounded up) is measured on every k-th CALENDAR month. Offset 0 is the
     window's first month and every k-th after it: THE FIXED OFFSET. A month with no IC is not replaced by
-    its neighbour.
+    its neighbour. Each offset says the month it opens on ("first_month") and the first of its months that has
+    an IC ("first_month_with_a_value"; None where none has), which is later for a feature whose data starts late.
 
     Where a t is given (T_GIVEN_AT: the two holds the second calibration run tests), each offset has the
     ordinary t, mean / (sd / root of its dates). ONLY THE FIXED OFFSET has a bar, the exact Student's t at
@@ -236,7 +237,9 @@ def non_overlapping(ics: dict, *, first_month: str, step: int, horizon: int, alp
         values = [part[day] for day in sorted(part)]
         n = len(values)
         opens = first + offset
-        one = {"offset": offset, "first_month": f"{opens // 12:04d}-{opens % 12 + 1:02d}", "n_dates": n, "dates": sorted(part),
+        held = min(part) if part else None       # the first month that has a value (the owner, 23 Dec 2026); it moves no offset
+        one = {"offset": offset, "first_month": f"{opens // 12:04d}-{opens % 12 + 1:02d}",
+               "first_month_with_a_value": f"{held.year:04d}-{held.month:02d}" if held else None, "n_dates": n, "dates": sorted(part),
                "mean": sum(values) / n if n else None, "sd": None, "t": None, "t_bar": None, "significant": None}
         if t_given and n >= 2:
             sd = math.sqrt(sum((v - one["mean"]) ** 2 for v in values) / (n - 1))
@@ -310,6 +313,28 @@ def top_quintile(frame: pd.DataFrame, *, spy: dict | None = None, groups: int = 
     return {"n_dates": len(over_universe), "over_universe": float(np.mean(over_universe)) if over_universe else None,
             "over_spy": float(np.mean(over_spy)) if over_spy else None, "dates_with_spy": len(over_spy),
             "over_universe_by_date": top_series}
+
+
+def ties_at_the_edges(frame: pd.DataFrame, *, with_a_return: bool = True, groups: int = GROUPS, min_names: int = MIN_NAMES) -> dict:
+    """In how many months equal values cross the edge of a value group (the owner, 23 Dec 2026: "Ties: change no figure. The
+    report says in how many months equal values cross the edge of a fifth."): the last value of one group is the first of
+    the next, so the ticker decided which of the names of that value is in which group (`_groups_on`).
+
+    {"n_dates": the months that have groups, "any_edge": those where it happens at one edge or more, "top_edge": those
+    where it happens at the edge of the top group}. Counted on the names the groups are made of: those with a value and
+    a return (the quintiles, the top quintile), or, with_a_return=False, those with a value (the turnover)."""
+    if with_a_return:
+        kept = _usable(frame)
+    else:
+        kept = frame.assign(value=pd.to_numeric(frame["value"], errors="coerce")).dropna(subset=["value"])
+    n_dates = any_edge = top_edge = 0
+    for _, rows in kept.groupby("date", sort=True):
+        if len(rows) < max(min_names, groups):
+            continue
+        parts = _groups_on(rows, groups)
+        crossed = [bool(low["value"].iloc[-1] == high["value"].iloc[0]) for low, high in zip(parts, parts[1:])]
+        n_dates, any_edge, top_edge = n_dates + 1, any_edge + any(crossed), top_edge + crossed[-1]
+    return {"n_dates": n_dates, "any_edge": any_edge, "top_edge": top_edge}
 
 
 # --- 6. turnover and its cost -----------------------------------------------------------------------------

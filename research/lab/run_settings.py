@@ -36,6 +36,9 @@ WHAT IT GIVES (`for_index(index)` -> `Settings`):
                 company numbers; made once
   membership_table   the membership table's file name and SHA-256, which every
                 report prints (Tane, 20 Dec 2026, 2c)
+  lab_tables    the two tables the lab gives a feature that asks for them,
+                each held to its hash: SIC codes and SPY's closes
+                (research.lab.feature_tables; the owner, 23 Dec 2026)
   months_in     the months of the splits asked for. With nothing asked:
                 discovery and validation. The lockbox only when asked by
                 name; the harness and the returns door still refuse a new
@@ -109,6 +112,9 @@ class Settings:
     _controls: object = field(default=None, repr=False)
     _spy: object = field(default=None, repr=False)
     _factors: object = field(default=None, repr=False)
+    universe_file: object = None                 # the universe table's file: the SIC codes a feature may be handed (research.lab.feature_tables)
+    feature_tables_result: object = None         # the record that names that file by its hash; None: no SIC codes are handed
+    _lab_tables: dict = field(default_factory=dict, repr=False)
     membership_table: object = None              # {"file", "sha256"}: the membership table these were read from (2c)
     _made_as: object = field(default=None, init=False, repr=False)       # which object `for_index` made: a copy is another
 
@@ -236,6 +242,36 @@ class Settings:
             self._factors = french.read(self.french_folder, self.french_manifest)
         return self._factors
 
+    def lab_table(self, name: str):
+        """ONE OF THE TWO TABLES THE LAB GIVES A FEATURE (research.lab.feature_tables.LabTable: the frame, and what a
+        report says of it), made once and held to its hash (the owner, 23 Dec 2026, his ruling 7 on WS-06's places)."""
+        from research.lab import feature_tables
+
+        if name not in feature_tables.NAMES:
+            raise ValueError(f"the lab gives a feature the tables {', '.join(feature_tables.NAMES)}, not {name!r}")
+        if name not in self._lab_tables:
+            if name == feature_tables.SIC_CODES:
+                if self.universe_file is None or self.feature_tables_result is None:
+                    raise ValueError(f"these settings name no file and record for {name}")
+                made = feature_tables.sic_codes(self.universe_file, self.feature_tables_result, self.index,
+                                                {month.label: month.as_of for month in self.months})
+            else:
+                closes = self.spy_closes()
+                if closes is None:
+                    raise ValueError(f"these settings name no file for {name}")
+                made = feature_tables.spy_closes(closes, self.spy_result)
+            self._lab_tables[name] = made
+        return self._lab_tables[name]
+
+    def lab_tables(self, *names: str) -> dict:
+        """{name: frame} of the tables asked for, for `config(..., tables=...)`: "sic_codes" and "spy_closes". Ask for the
+        ones the feature reads and no other: the report names each one it was handed, with its known limit."""
+        from research.lab import feature_tables
+
+        if not names:
+            raise ValueError(f"name the tables the feature reads: {', '.join(feature_tables.NAMES)}")
+        return {name: self.lab_table(name).frame for name in names}
+
     def months_in(self, *splits: str) -> list:
         """The index's months in the splits asked for, oldest first. With none asked: discovery and validation."""
         wanted = splits or SEARCHED
@@ -315,7 +351,8 @@ class Settings:
 
 
 def read(index: str, *, membership, universe, trading_days: list, files, no_return=frozenset(), control_table=None,
-         control_result=None, spy_file=None, spy_result=None, french_folder=None, french_manifest=None) -> Settings:
+         control_result=None, spy_file=None, spy_result=None, french_folder=None, french_manifest=None,
+         feature_tables_result=None) -> Settings:
     """One index's settings from its two tables and the market's days.
 
     membership     the lab's monthly membership table: month, as_of, entry, universe, key
@@ -329,7 +366,9 @@ def read(index: str, *, membership, universe, trading_days: list, files, no_retu
     spy_file, spy_result   SPY's fully adjusted closes and the pull's result that names the file (research.lab.spy);
                    None: no closes of SPY are handed
     french_folder, french_manifest   the two Kenneth French files and their manifest (research.lab.french); None:
-                   no factors are handed"""
+                   no factors are handed
+    feature_tables_result   the record that names the universe table by its hash, for the SIC codes a feature may be
+                   handed (research.lab.feature_tables); None: none are. Not read here: `lab_table` reads it"""
     _known(index)
     body = Path(membership).read_bytes()         # read once: the digest is of the bytes the members come from
     table = pd.read_parquet(io.BytesIO(body))
@@ -362,13 +401,13 @@ def read(index: str, *, membership, universe, trading_days: list, files, no_retu
     return Settings(index=index, days=list(trading_days), months=[found[label] for label in sorted(found)], members=members, sectors=sectors,
                     market_caps=market_caps, no_return=frozenset(no_return), files=files, control_table=control_table,
                     control_result=control_result, spy_file=spy_file, spy_result=spy_result, french_folder=french_folder,
-                    french_manifest=french_manifest,
+                    french_manifest=french_manifest, universe_file=universe, feature_tables_result=feature_tables_result,
                     membership_table={"file": Path(membership).name, "sha256": hashlib.sha256(body).hexdigest()})
 
 
 # What two Settings are compared by: everything `read` puts in them.
 _READ_FROM_THE_FILES = ("index", "days", "months", "members", "sectors", "market_caps", "no_return", "files", "control_table", "control_result",
-                        "spy_file", "spy_result", "french_folder", "french_manifest", "membership_table")
+                        "spy_file", "spy_result", "french_folder", "french_manifest", "universe_file", "feature_tables_result", "membership_table")
 
 
 def _same(one, other) -> bool:
@@ -426,7 +465,7 @@ def default_tables(index: str) -> dict:
     """Where the lab keeps what `for_index` reads: the index's two tables, the file the market's trading days are
     read from (its dates only; no price of it is read), the control table with the result file that names it, SPY's
     fully adjusted closes with the pull's result, and the two Kenneth French files with their manifest."""
-    from research.lab import controls, french, spy
+    from research.lab import controls, feature_tables, french, spy
 
     _known(index)
     return {"membership": paths.panels("phase1", f"membership_monthly_{index}.parquet"),
@@ -434,7 +473,8 @@ def default_tables(index: str) -> dict:
             "market_days": paths.raw("yfinance", "SPY", "SPY.jsonl"),
             "control_table": controls.table_path(), "control_result": controls.RESULT,
             "spy_file": spy.file("all"), "spy_result": spy.SERIES_RESULT,       # the check on the series as handed over, not the pull's own
-            "french_folder": french.folder(), "french_manifest": french.MANIFEST}
+            "french_folder": french.folder(), "french_manifest": french.MANIFEST,
+            "feature_tables_result": feature_tables.RESULT}
 
 
 def for_index(index: str) -> Settings:
@@ -449,6 +489,7 @@ def for_index(index: str) -> Settings:
     settings = read(index, membership=paths.must_exist(tables["membership"]), universe=paths.must_exist(tables["universe"]), trading_days=days,
                     files=files, no_return=frozenset(prices.default_no_return_months()), control_table=tables.get("control_table"),
                     control_result=tables.get("control_result"), spy_file=tables.get("spy_file"), spy_result=tables.get("spy_result"),
-                    french_folder=tables.get("french_folder"), french_manifest=tables.get("french_manifest"))
+                    french_folder=tables.get("french_folder"), french_manifest=tables.get("french_manifest"),
+                    feature_tables_result=tables.get("feature_tables_result"))
     settings.labs_own, settings._made_as = True, id(settings)
     return settings
