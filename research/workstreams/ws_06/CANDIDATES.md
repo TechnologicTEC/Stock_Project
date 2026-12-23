@@ -189,7 +189,7 @@ of this list.**
 ## Corrections (23 Dec 2026, after the red team's review)
 
 Added after the 13 were run. Nothing above is changed. The papers' own words are
-in `literature/ws-06-papers-reopened.md`.
+in `research/literature/ws-06-papers-reopened.md`.
 
 - **MACD (9).** The draft's MACD is the signal line, not divided by price: another
   quantity than ours. Its t of 1.63 is not about this rule. No paper read tests it.

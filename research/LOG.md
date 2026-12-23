@@ -2001,3 +2001,46 @@ his words): the five points.
 
 **Blockers**
 - WS-01, WS-02 and WS-03 wait for those rulings.
+
+## 2026-12-24 · Lead · WS-06 IS CLOSED: 13 price signals, none shown; the branch and its report checked, the notes on papers put right (written from 12:08am NZ, from the clock)
+
+- **The result.** All 13 entries ran once in each index, and every one is "not
+  shown". None is promoted or put on the watchlist. It is weak evidence against
+  an idea: at a true rank IC of 0.03 an entry clears its own bars 4% to 36% of
+  the time (`research/findings/ws_06.md`). The program's count of tests goes from
+  42 to 54.
+- **The branch.** Its 48 commits, `31a9634` to `356a299`, were each read. They
+  touch WS-06's own paths, and `research/reviews/` for the red team's files alone.
+  None holds what `RULES.md` keeps out. Its one merge brought in `main` as it stood.
+- **The report.** Its script gives it back to the letter, its 126 tests pass, and
+  ten figures were held to the result files by hand: all ten agree.
+- **The notes on papers.** `ws-06-papers-reopened.md` is moved to
+  `research/literature/`, with its path changed in the three files that use it.
+  Four places are put right: the draft's MACD in `ws-06-additions.md`; and in
+  `ws-06-price.md` whose figure -1.99% is, the one month that industry momentum
+  ranks on, and the longer holds of the 52-week high. The figures of Hou, Xue and
+  Zhang (2020) were read again in the authors' PDF.
+- **Project decisions.** Ten industry codes against EDGAR are not checked: the
+  codes' dates stay a known limit. The FDR step waits until the program's entries
+  are all in.
+- No entry was run, no return was read, and no feature, result file or part of the
+  review was changed.
+
+**For the next lead session** (left as they are here)
+- `research/HANDOFF.md`: WS-06 closed and its findings report on `main`; the count
+  of tests, 54; the merge check and the FDR step under "What comes next"; the
+  codes' dates under "Known limits"; the power figures, now each entry's own.
+- `research/RULES.md` and `PROGRAM.md` Section 9: `research/reviews/` as the red
+  team's path, for `ws_XX_review.md` and its folder `ws_XX/`.
+- The `evaluate-factor` skill: a feature built from counts takes the difference of
+  the counts first and divides after (the review's issue 2).
+- Report 02a (the review's issue 11): valuation 15% and 33%, not 16% and 34%;
+  growth 0.142, not 0.143; "23%" by the recorded months is safer as "23% to 26%".
+  Its guess about the order of the months is supported by the review.
+- WS-06's own hand-over and log still name the moved note's old place.
+
+**Waiting on the owner**
+- The push of this branch, its pull request and its merge.
+
+**Blockers**
+- None.

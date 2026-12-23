@@ -6,7 +6,7 @@ As of 3 December 2026. Prepared for an explainable stock-scoring model of US lar
 
 ## About this version
 
-All 54 works cited in the original research report exist. One of them, arXiv 2206.15365, had the wrong authors. This version adds one source the original lacked (Guo, Kassa & Ferguson 2014), and on 23 December 2026 another (Avramov, Kaplanski & Subrahmanyam 2021, Section 8), which changed the line on moving averages for ranking stocks; one dead link came off that day.
+All 54 works cited in the original research report exist. One of them, arXiv 2206.15365, had the wrong authors. This version adds one source the original lacked (Guo, Kassa & Ferguson 2014), and on 23 December 2026 another (Avramov, Kaplanski & Subrahmanyam 2021, Section 8), which changed the line on moving averages for ranking stocks; one dead link came off that day. On 24 December 2026 three places were put right: whose figure −1.99% is (Section 3), the one month that Novy-Marx & Velikov's industry momentum ranks on (Section 2b), and Hou, Xue & Zhang's longer holds of the 52-week high, which were missing (Section 4).
 
 Two rounds of checking were done:
 
@@ -160,7 +160,7 @@ Copyable LaTeX: `RMOM_{i,t}=\frac{\sum_{k=2}^{12}\hat{\varepsilon}_{i,t-k}}{\hat
 **Conflicting evidence:**
 
 - George & Hwang (2004) find the 52-week high "dominates and improves upon" both individual and industry past returns.
-- Novy-Marx & Velikov's monthly industry momentum earns 0.93% a month gross. It turns over 90.13% and costs 1.22% a month, netting −0.29% (t = −1.20).
+- Novy-Marx & Velikov's industry momentum ranks 49 industries on the past month's return alone, not on six months'. It earns 0.93% a month gross. It turns over 90.13% and costs 1.22% a month, netting −0.29% (t = −1.20).
 - With a 10%/50% buy/hold spread, turnover falls to 57.36% and net return is −0.02% (t = −0.09) (Table 8, Panel B).
 
 **Implication:** avoid the 1-month version. A 6–12-month industry component is defensible inside momentum, but it is largely the same bet.
@@ -186,7 +186,7 @@ Copyable LaTeX: `STR_{i,t}=-\,r_{i,t-1}`
 **Effect size:**
 
 - Jegadeesh (1990), 1934–1987: the extreme-decile difference in abnormal returns is 2.49% a month. Those deciles are formed from regression-based return forecasts.
-- Hou, Xue & Zhang: the prior-month sort earns −1.99% a month (t = −12.55) in Jegadeesh's equal-weighted design, but only −0.27% (t = −1.4) with NYSE value weights.
+- Hou, Xue & Zhang: the prior-month sort earns −0.27% a month (t = −1.4) with NYSE breakpoints and value weights. They quote −1.99% (t = −12.55) as Jegadeesh's (1990) own figure, with NYSE-Amex-NASDAQ breakpoints and equal weights. Their own run of that design gives −2.57% (t = −9.22).
 - Da, Liu & Schaumburg (1982–2009, larger, analyst-covered stocks):
     - The standard strategy earns 0.67% a month (t = 2.53), with an insignificant three-factor alpha of 0.33%.
     - The within-industry residual strategy has a three-factor alpha of 1.34% a month (t = 9.28), "four times" the standard strategy's.
@@ -230,6 +230,11 @@ Copyable LaTeX: `NH_{i,t}=\frac{P_{i,t}}{\max_{d\in[t-252,\,t]}P_{i,d}}`
     - With value weights over January 1927–December 2019, the 52-week high does worse than price momentum, and "except for small caps, price momentum is a stronger anomaly than 52-week high".
     - Unconditionally, "price momentum, in fact, fully subsumes 52-week high momentum". Conditionally, the 52-week high is not subsumed after calm periods.
     - Both strategies earn no premium after bear markets or high volatility.
+- Hou, Xue & Zhang (2020), Table 3, high less low decile with NYSE breakpoints and value weights, by the length of the hold:
+    - one month, 0.13% a month (t = 0.38);
+    - six months, George & Hwang's own hold, 0.56% a month (t = 2.01);
+    - twelve months, 0.45% a month (t = 1.88).
+    - So with value weights the six-month hold passes 1.96 and the one-month hold is not significant.
 - Liu, Liu & Ma (2011, *JIMF* 30(1):180–204) find profits in 18 of 20 international markets, significant in 10. They are "no longer significant in most markets once transaction costs are taken into account".
 
 **Use alongside momentum:**
