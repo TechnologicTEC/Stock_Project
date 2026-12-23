@@ -1,0 +1,20 @@
+{
+  "what_it_is": "the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it (the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")",
+  "entry": "WS06-BOLL",
+  "index": "sp400",
+  "run": 1,
+  "commit": "3d03f7fa209b40e3b78ced0be1f517e8d2b83cd7",
+  "registered": {
+    "id": "WS06-BOLL",
+    "file": "ws_06.yaml",
+    "block": "questions",
+    "status": "pre-registered",
+    "tier": "B",
+    "predicted_sign": 1,
+    "noise_seed": 6000110,
+    "harness_check": false,
+    "commit": "3d03f7fa209b40e3b78ced0be1f517e8d2b83cd7"
+  },
+  "report": "research/workstreams/ws_06/results/WS06-BOLL_sp400.json",
+  "started_utc": "2026-12-23T07:07:57+00:00"
+}
