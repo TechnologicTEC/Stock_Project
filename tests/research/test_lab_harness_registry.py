@@ -1601,6 +1601,31 @@ def test_evaluate_writes_the_record_and_the_report_into_the_entrys_results_folde
     assert record["registered"] == report["registered"]
 
 
+def test_the_record_says_when_it_was_written_as_the_code_does_it(folder, monkeypatch):
+    """The owner, 23 Dec 2026, on place 6 of the eight of 22 Dec (CHANGELOG.md, "RUN 2"). The record said of itself "before any
+    figure is computed", and the feature's values are made before it: what comes after it is the first return."""
+    asked, values_made, returns_read = [], [], []
+    write, read = harness.results.write_new, returns.for_members
+
+    def seen(path, data, **more):
+        if str(path).endswith("_record1.json"):
+            values_made.append(len(asked)), returns_read.append(False)
+        return write(path, data, **more)
+
+    def after(*args, **kwargs):
+        returns_read.append(True)
+        return read(*args, **kwargs)
+
+    monkeypatch.setattr(harness.results, "write_new", seen)
+    monkeypatch.setattr(returns, "for_members", after)
+    harness.evaluate(_noise(asked=asked), _config(VALIDATION, folder))
+
+    assert values_made == [len(VALIDATION)] and returns_read[0] is False and True in returns_read
+    said = json.loads((folder.parents[1] / _RESULTS / "WS06-NOISE_sp500_record1.json").read_text(encoding="utf-8"))["what_it_is"]
+    assert "before any return is read" in said and "the feature's values are made before it" in said
+    assert "before any figure is computed" not in said and "A run that stops partway counts as a run" in said
+
+
 def test_a_leads_entry_is_written_into_its_own_files_folder(folder):
     harness.evaluate(_noise("P1-NULL"), _config(VALIDATION, folder))
 

@@ -3,7 +3,7 @@ The harness (plan task 2.15; PROGRAM.md Section 5): `evaluate(feature,
 config)` puts one feature through every metric of Section 6.2 and gives one
 report. `write` saves it as JSON and Markdown, never over an earlier report.
 A NEW feature's report is not saved by `write`: `evaluate` records the run
-before any figure is computed and writes the report itself, into
+before any return is read and writes the report itself, into
 research/workstreams/<its registry file's name>/results/ (Tane, 20 Dec 2026,
 his ruling 2a on report 01c; see "ONE REPORT PER ENTRY" below).
 
@@ -901,8 +901,10 @@ def _fdr_input(report: dict, entry: dict, config: Config, tier_b_ts: list | None
 # history, the reflog included (a commit taken back with `git reset` is still found). `write` refuses a new feature's
 # report: it is written once, by the run, to its one place.
 _RUNS: dict = {}                                 # {(entry id, index): the runs made of it in this process}
-RECORD_WHAT = ("the record of a new feature's run, written by the harness before any figure is computed (Tane, 20 Dec 2026, his ruling "
-               "2a on report 01c: \"evaluate records the run before any figure is computed ... A run that stops partway counts as a run.\")")
+# Its words since 23 Dec 2026 (the owner, on place 6 of the eight of 22 Dec): until then a record said "before any figure is
+# computed", and the feature's values are made before it. Records already written stay as they are.
+RECORD_WHAT = ("the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it "
+               "(the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")")
 WRITTEN_BY_EVALUATE = ("evaluate writes a new feature's report itself, once, to its entry's results folder (Tane, 20 Dec 2026, his ruling 2a "
                        "on report 01c: \"to research/workstreams/ws_XX/results/ only\")")
 
@@ -1001,7 +1003,7 @@ def _refuse_after_a_stamp(entry_id: str, universe: str, config: Config) -> None:
 
 
 def _record_the_run(runs: dict, entry: dict, universe: str, commit: str) -> None:
-    """THE RUN'S RECORD, before any figure is computed (Tane, 20 Dec 2026, 2a): written through the results door, never
+    """THE RUN'S RECORD, before any return is read (the owner, 20 Dec 2026, 2a): written through the results door, never
     over a file. NotRegistered, writing nothing, where a record is already at its place (another run of the entry in
     this index started first)."""
     from datetime import datetime, timezone
