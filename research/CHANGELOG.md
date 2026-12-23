@@ -10274,3 +10274,23 @@ throwaway one, run on 383 files; the rest by hand.
   pin), `research/lab0` (2), and the key `what_is_brought_to_...` of
   `phase-1.yaml`, which `PROGRAM.md` Section 6 names.
 - The commits already on `main` keep their author and their messages.
+
+**THE OWNER'S WORD ON WHAT WAS LEFT, 23 Dec 2026: "Yes, change them".** Asked,
+and answered with that yes: "the one-time change to the results files, editing
+`research/lab0`, moving the engine pin if the baseline's figures match, and
+renaming the key in Section 6". So, once, and for the name alone, the rule that
+a result file is never written over is set aside. It stands for everything else.
+
+**The rules, written before a file is changed**
+- `workstreams/phase_2/results_words_compare.py`: every changed file under a
+  results folder, the manifests, the engine and `research/lab0`, parsed before
+  and after. Every figure equal and of the same type; every text equal but for
+  one word that reads "the owner", the same word throughout.
+- `workstreams/phase_2/baseline_engine_words_compare.py`: the baseline on the
+  changed engine. Every value equal but the commit stamp and the three fields
+  that say which engine it is. The pin moves only if both pass.
+
+**Left, whatever they hold**: the four ruling tables and
+`phase-1/results/spin_off_closes_by_rule.json`, whose hashes the 2016-2021 test
+recorded as what it ran on; `spy_series_rulings.csv`, which the lab holds to its
+hash; and WS-06's six run files, which the registry's check refuses if changed.
