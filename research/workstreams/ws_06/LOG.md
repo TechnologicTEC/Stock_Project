@@ -1,0 +1,66 @@
+# WS-06 log
+
+## 2026-12-23 · Part 1: the list of proposed tests (10:51am to 11:09am NZ, from the clock)
+
+**Checked first**
+- The worktree was made from `main` at `6ca46dd`, the same commit as GitHub's,
+  and was clean.
+- `python -m pytest tests/research -q -n 4`: 2,426 passed, 3 skipped, in 5
+  minutes 56 seconds.
+- The lab reads its data: 50,953 member months in the S&P 500 and 40,400 in
+  the S&P 400, over 101 months. Six S&P 500 names have no price file, the six
+  the lead's hand-over names.
+
+**Done**
+- `c2ce773` the script that measures what each idea needs and how alike the
+  ideas are, with its rule for leaving one off, before it was run. The hook:
+  2,439 passed, 3 skipped, 3 minutes 24 seconds.
+- Its run on both indexes, the list, the notes on papers, the hand-over: the
+  commit that holds this line.
+
+**Found**
+- The golden cross and the 21/200-day distance rank the stocks 0.95 alike in
+  the S&P 500: the second is left off, by the rule. RSI and the Bollinger band
+  are 0.88 alike, under the rule's 0.90: both stay.
+
+**No return was read, no data source was called, and nothing is registered.**
+
+**Waiting on Tane**
+- His word on the list, and on WS06-REV1M as the first entry.
+
+## 2026-12-23 · Part 2: WS06-REV1M, one-month reversal, on both indexes: not shown (11:20am to 11:52am NZ, from the clock)
+
+**Decided by Tane**
+- The 13 as `CANDIDATES.md` defines them, all run whatever the first ones show;
+  WS06-REV1M first, tier A. His other rulings are at the top of that file.
+
+**Done**, by the `evaluate-factor` skill, each committed before the next
+- `ba74e11` the entry, before any result. The hook: 2,439 passed, 3 skipped.
+- `be77f46` the feature, its 11 tests (his three cases among them: a split
+  inside the month, a newest close that is too old, a name that joined the
+  index that month) and its run script. The tests failed on an empty stub
+  first. 2,450 passed, 3 skipped.
+- `2a5f91f` the S&P 500's run, from `be77f46`: about 6 and a half minutes.
+- `f551a0c` the S&P 400's run, from `2a5f91f`: about 5 and a half minutes.
+- The commit that holds this line: the result in the entry, the hand-over.
+
+**The result, in the reports' words**
+- S&P 500: "not shown". Mean rank IC +0.0152, t 0.85, 99 months; bars 1.98 and
+  2.26. The predicted sign: discovery yes, validation no. The incremental IC in
+  the predicted direction: yes.
+- S&P 400: "on the predicted side: yes". Mean rank IC +0.0052.
+- Neither is stamped. Both ran on the pinned engine, from a clean copy.
+- It does not meet Section 6.4's rules for promotion.
+
+**Checked before the run, on closes only**: on four S&P 500 months the feature
+gives exactly what the definition the list was committed with gives (500 values
+in March 2016 and in September 2020; none in January and February 2016), and
+Apple's split of 31 August 2020 is not read as a fall.
+
+**Went wrong**
+- One new test first failed on its own made-up data: a ruling with no event in
+  the price file. The lab refused it, rightly. The made-up file was mended.
+
+**Waiting on Tane**
+- His reading of both reports, and the lead's rulings on the 18 places in
+  `HANDOFF.md`.
