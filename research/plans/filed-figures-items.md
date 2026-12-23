@@ -1,7 +1,9 @@
 # The 37 items, their tags in order, and where the tags mean different things
 
-Written 23 Dec 2026, for the build of `filed-figures-design.md`. **It waits for the
-owner's answer. No table is built.** Figures are from two result files in
+Written 23 Dec 2026, for the build of `filed-figures-design.md`. **All 12 changes and
+all four points of Section 4 were approved that night as suggested, with the
+additions in Section 5: 40 items in all.** Sections 1 to 4 stand as they were put.
+Figures are from two result files in
 `research/workstreams/phase_2/results/`: `filed_items_tags.json` (method committed at
 `d5d9dd6`) and `filed_items_proposals.json` (method committed at `b82e6da`). No return
 was read and no call was made.
@@ -123,3 +125,36 @@ Supplies, S&P 500 then S&P 400.
 coverage to its own page, but for revenue. That page was counted on today's lists. So
 for each item that changes, the coverage expected is counted again on its new list,
 by the script that made the page, before the table is read.
+
+## 5. Approved, with five additions (project decisions, 23 Dec 2026)
+
+**1. Three more items**, so that no debt is lost and each has one meaning. A blank in
+any of them is not a zero.
+
+| Item | Tags in order | Meaning |
+|---|---|---|
+| short_term_borrowings | `ShortTermBorrowings` | Borrowing that was short from the start |
+| current_debt_all | `DebtCurrent` | All debt due within a year, the two kinds together |
+| long_term_debt_total | `LongTermDebt`, or else made from two parts of the same day | All long-term debt, the part due within a year in it |
+
+The two parts come from one pair of tags: `LongTermDebtNoncurrent` and
+`LongTermDebtCurrent`, both without leases, or `LongTermDebtAndCapitalLeaseObligations`
+and `LongTermDebtAndCapitalLeaseObligationsCurrent`, both with. Never one of each. The
+made total is held to `LongTermDebt` as filed by a pass rule committed before the
+count (`filed_debt_total.py`). If it fails, the item is its own tag alone.
+
+**2. The order for revenue.** A current twelve months from any of its tags comes
+before a full year that stands in. The stand-in is used only when no tag gives a
+current figure.
+
+**3. An older period from an earlier tag.** How often the first tag in date gives an
+older period than a later tag has is counted, by item and year. Nothing is changed for
+it. An item where it is more than 1% of member months is brought to the owner.
+
+**4. The finished coverage**, by year and index, is shown beside the old page, with
+the well-known signals counted again, gross profit over assets above all. It says
+where a dropped tag's loss falls mainly in 2016 to 2018.
+
+**5. The ten kept as they are** have both their meanings in the skill's table. **An
+entry that uses the level of interest_expense, short_term_investments or receivables
+gives the share of its values that came from each tag.**

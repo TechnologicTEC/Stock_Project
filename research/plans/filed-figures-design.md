@@ -2,8 +2,9 @@
 
 Written 23 Dec 2026. **Approved that night, with two changes: rule 6 for revenue,
 and the known limit on the controls. The go to build it came later that night, with
-rule 9 added. The item list is settled before the tables are built.** WS-01 (valuation), WS-02
-(quality) and WS-03 (debt) all need it. Coverage figures are from
+rule 9 added. The items and their tags are `filed-figures-items.md`, approved the same
+night: 40 items, not the 37 below.** WS-01 (valuation), WS-02 (quality) and WS-03
+(debt) all need it. Coverage figures are from
 `research/workstreams/phase_2/results/filings_coverage.json`; the method is the
 text of `filings_coverage.py`, committed at `789cc53` before it was run. No return
 was read and no call was made.
@@ -141,7 +142,9 @@ one's figures, unless that is already ruled "carried on".
 6. **Revenue falls back to the last full year.** Wherever twelve months of revenue
    that ended in the last 200 days can't be made, the last full year as filed is
    used, up to 400 days old, and the row is marked. It holds in every year and for
-   any cause, not for 2018 and 2019 alone. It is for revenue and no other item.
+   any cause, not for 2018 and 2019 alone. It is for revenue and no other item. A
+   current twelve months from any of its tags comes first: the stand-in is used
+   only when no tag gives one (project decision, 23 Dec 2026).
 7. **A blank stays blank.** A feature may read "no buyback line" as zero only if
    its registered definition says so, and only where the same company's operating
    cash flow is there for the same period.
