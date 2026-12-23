@@ -1960,3 +1960,44 @@ his words): the five points.
 
 **Blockers**
 - None.
+
+## 2026-12-24 · Lead · THE FILED FIGURES ARE BUILT: 40 items, three tables, the helper; they follow the approved rules in all 3,654,120 figures read twice; five points the rules don't settle, two of them wrong figures. STOPPED for the owner's rulings (23 Dec 11:21pm to 24 Dec 12:14am NZ, from the clock)
+
+**Project decisions** (`CHANGELOG.md`, 2026-12-24)
+- The 12 changes and the four points approved as suggested, with five additions.
+
+**Done** (branch `lead/filed-figures`)
+- `2d3ba6c` the approvals, and the test of the made debt total before it ran. The
+  hook: 2,620 passed, 3 skipped, 3 min 22 s.
+- `ffed252` the items, the table maker, the helper, the lab's three new tables, the
+  skill's table; and the method and pass rule of each check, before any table was
+  made. 2,702 passed, 3 skipped, 3 min 33 s.
+- `19bdeb2` the tables' record, the results, and the method that measures what they
+  left open. 2,705 passed, 3 skipped, 4 min 8 s.
+- The commit that holds this line: that measure, `reports/02b-filed-figures.md`, the
+  design, the hand-over.
+
+**Numbers** (`reports/02b-filed-figures.md` names each file)
+- Gross profit over assets is covered in 55.0% and 55.5% of member months, against 58.3%
+  and 57.3% on the old page. The loss is all in 2016 to 2018.
+
+**Failed, or not as it should be**
+- All long-term debt made from its two parts: 15.5% off, against a line of 10%. The
+  item is its own tag alone.
+- The baseline's compare: every score figure is equal, and its rule does not pass. The
+  lead's rule named a baseline from before the pin moved. The rule is not changed.
+- Check 2's code put two negative revenues down to rule 2. They were found by reading
+  its largest ones, and are point 1.
+- The tests of the three check scripts were written after the scripts. Each was then
+  seen to fail with its function blanked.
+- The hook took 5 min 1 s at `20b7645` on 23 Dec, one second over the line.
+
+**Not done**
+- Nothing is changed for the five points.
+
+**Waiting on the owner**
+- The five points: Section 5 of the report. No entry is to use the tables before the
+  first three are ruled on.
+
+**Blockers**
+- WS-01, WS-02 and WS-03 wait for those rulings.

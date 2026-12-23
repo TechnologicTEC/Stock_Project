@@ -2,8 +2,8 @@
 
 Written 22 Dec 2026 by the lead session M2 (the merge of Phase 1), and brought
 up to date on 23 Dec 2026, last from 10:02pm NZ (from the clock), after all 13 of
-WS-06's entries and the approval of two designs; "What comes next" again from
-10:44pm, with the item list of the filed figures. It is written for a workstream
+WS-06's entries and the approval of two designs; and again on 24 Dec from
+12:13am, with the filed figures built. It is written for a workstream
 session. It replaces the hand-over before it. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
@@ -97,8 +97,9 @@ The order of work is the `evaluate-factor` skill
    its features built in one or a few; the entries are then run one at a time.
 2. **Build the feature, test first.** It reads only the view it is handed, cut
    off at its day. The skill has one table of everything that is, and is not.
-   SIC codes and SPY's closes are ready made and need no request. Other new
-   data comes in as a table with a "date" column, the day it became public,
+   SIC codes, SPY's closes, company numbers by the day each became public, and
+   market caps are ready made and need no request (the company numbers wait for the
+   rulings in "What comes next", item 1). Other new data comes in as a table with a "date" column, the day it became public,
    read through `view.table`.
 3. **Run the S&P 500, commit its files, then run the S&P 400, commit its
    files.** The run's settings come from
@@ -377,23 +378,28 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 
 ## What comes next
 
-1. **The filed-figures build, on branch `lead/filed-figures`, waits for the owner's
-   answer on the item list**: `research/plans/filed-figures-items.md`, Section 4,
-   four points. Rule 9 is in the design. No table, helper or check of the tables is
-   built. After the answer: the new lists' coverage counted again, the method and
-   the pass rule of each check committed before its data is read, then the three
-   tables and the helper, tests first, then the checks. The sample held to the
-   filings includes banks, fiscal years that don't end in December, a company that
-   changed its year end, a ticker that changed company, and a restated figure.
-   Every difference the rules don't explain goes to the owner, and no rule is
-   changed to make a check pass. Then the skill's table, this note and the log.
+1. **The filed figures are built and checked, on branch `lead/filed-figures`, and five
+   points wait for the owner**: `research/reports/02b-filed-figures.md`, Section 5.
+   **No entry is to use them before the first three are ruled on**: twelve months that
+   mix two bases, a period not yet over, and a bank's revenue. After his answer:
+   - points 1, 2 and 4 change `research/lab/filed_figures.py`, tests first. The two
+     files under `panels/phase2` and the record `results/filed_figures.json` are never
+     written over: rename each (`_run1`) and commit that, then run
+     `filed_figures_make.py` and the three checks again;
+   - point 3 is words in the skill and in `plans/evaluate-factor-skill-draft.md`,
+     which a test holds to be the same;
+   - the baseline's compare did not pass its rule. The rule named a baseline from
+     before the pin moved. The next one is held to `filed_23_dec_...`, which ran on
+     today's pin.
+   Checks 1 and `filed_open_points.py` take five and eight minutes: run them in the
+   background.
 2. **WS-06's branch**, `research/ws-06-price` at `cfbb927`: the lead's check that
    it touches only its own paths, the lead's line in `LOG.md`, then its pull
    request. Its reports were written before a blank by-sector row gave its
    reason. They stay as they are.
 3. **Approved on 23 Dec 2026 and not built.** Each is the lead's to build, tests
-   first, and none is started without a go. (The filed figures have theirs: item 1.
-   WS-01, WS-02 and WS-03 cannot start without them.)
+   first, and none is started without a go. (WS-01, WS-02 and WS-03 cannot start
+   without the filed figures: item 1.)
    - `research/plans/combination-entry-design.md`: one extra entry for each new
      workstream, the equal-weight combination of its entries. It comes before a
      new workstream registers anything. Section 6 does not change for it.

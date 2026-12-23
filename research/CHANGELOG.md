@@ -10393,3 +10393,27 @@ of an item agree (`filed_items_tags.py`, `d5d9dd6`), and what the changes sugges
 would do (`filed_items_proposals.py`, `b82e6da`). The figures, and the four points
 that wait, are in `research/plans/filed-figures-items.md`. The approved lists of tags
 stand until the owner answers.
+
+## 2026-12-24 (THE FILED FIGURES BUILT, from 23 Dec 11:21pm: the answers on the item list; what was built; what the checks found)
+
+**Project decisions**, on the item list: "All 12 changes and all four points are approved
+as suggested, with these additions":
+1. Three more items, `short_term_borrowings`, `current_debt_all` and
+   `long_term_debt_total`. The last is made from its two parts, both without leases or
+   both with, if that passes a rule committed first: "If it fails, the item is its own
+   tag alone, and you tell me." It failed (`filed_debt_total.json`).
+2. "A current twelve months from any of its tags comes before a full year that stands
+   in. The fallback is used only when no tag gives a current figure."
+3. An older period from the first tag is counted and nothing is changed for it.
+4. The finished coverage is shown by year beside the old page.
+5. "An entry that uses the level of interest_expense, short_term_investments or
+   receivables gives the share of its values that came from each tag."
+
+**Built.** `research/lab/filed_figures.py` (the items and the arithmetic),
+`research/lab/features/filed.py` (the helper), three names more in
+`research/lab/feature_tables.py`, and the files under `panels/phase2`, held to
+`results/filed_figures.json`. The skill's row "Market cap: no" is gone: the lab's own are
+now handed over. `one.pit`, the engine, the controls and the baseline did not change.
+
+**Found**: five points no rule settles, `research/reports/02b-filed-figures.md`, Section 5.
+No rule was changed for any of them.

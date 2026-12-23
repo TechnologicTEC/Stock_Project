@@ -141,7 +141,9 @@ The two parts come from one pair of tags: `LongTermDebtNoncurrent` and
 `LongTermDebtCurrent`, both without leases, or `LongTermDebtAndCapitalLeaseObligations`
 and `LongTermDebtAndCapitalLeaseObligationsCurrent`, both with. Never one of each. The
 made total is held to `LongTermDebt` as filed by a pass rule committed before the
-count (`filed_debt_total.py`). If it fails, the item is its own tag alone.
+count (`filed_debt_total.py`). If it fails, the item is its own tag alone. **It failed**
+that night: off by over 1% in 15.5% of periods, against a line of 10%. So the item is
+`LongTermDebt` alone.
 
 **2. The order for revenue.** A current twelve months from any of its tags comes
 before a full year that stands in. The stand-in is used only when no tag gives a

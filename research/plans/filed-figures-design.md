@@ -3,7 +3,8 @@
 Written 23 Dec 2026. **Approved that night, with two changes: rule 6 for revenue,
 and the known limit on the controls. The go to build it came later that night, with
 rule 9 added. The items and their tags are `filed-figures-items.md`, approved the same
-night: 40 items, not the 37 below.** WS-01 (valuation), WS-02 (quality) and WS-03
+night: 40 items, not the 37 below. BUILT AND CHECKED that night: the results, and five
+points these rules don't settle, are `research/reports/02b-filed-figures.md`.** WS-01 (valuation), WS-02 (quality) and WS-03
 (debt) all need it. Coverage figures are from
 `research/workstreams/phase_2/results/filings_coverage.json`; the method is the
 text of `filings_coverage.py`, committed at `789cc53` before it was run. No return
@@ -173,8 +174,10 @@ incremental row.** The flaw in the site's score is item 2 of the Phase 4 list
 rule 9. Where revenue is a full year that stands in, a cost of revenue taken from
 it (rule 6 with choice 3) is of the same year.
 
-**Its size**, from a rough count on 60 of the 1,326 sets of filings: about 1.4
-million rows, and 0.16 seconds to cut at a month.
+**Its size**: 1.38 million rows for the S&P 500 and 1.48 million for the S&P 400
+(`results/filed_figures.json`), a file for each index. The rows are
+`research/lab/filed_figures.py`, the helper `research/lab/features/filed.py`, and the
+tables are handed over by `research/lab/feature_tables.py`.
 
 **How it would be checked**, each rule committed before its data is read
 - Tests first: a figure filed the day after is not seen; a control beside each.

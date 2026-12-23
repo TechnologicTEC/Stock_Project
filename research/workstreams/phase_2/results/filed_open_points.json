@@ -1,0 +1,297 @@
+{
+  "what": "what the checks left open, measured; the method is the script's own text",
+  "no_return_read": true,
+  "member_months": {
+    "sp500": 50953,
+    "sp400": 40400
+  },
+  "1_two_bases": {
+    "revenue": {
+      "sp500": {
+        "off_by_over_1_percent": 3.5,
+        "blank_if_over_10_percent": 1.87,
+        "below_zero_member_months": 2
+      },
+      "sp400": {
+        "off_by_over_1_percent": 3.04,
+        "blank_if_over_10_percent": 1.94,
+        "below_zero_member_months": 12
+      }
+    },
+    "cost_of_revenue": {
+      "sp500": {
+        "off_by_over_1_percent": 1.91,
+        "blank_if_over_10_percent": 1.11,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 1.95,
+        "blank_if_over_10_percent": 1.3,
+        "below_zero_member_months": 0
+      }
+    },
+    "gross_profit": {
+      "sp500": {
+        "off_by_over_1_percent": 2.37,
+        "blank_if_over_10_percent": 1.28,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 2.64,
+        "blank_if_over_10_percent": 1.42,
+        "below_zero_member_months": 0
+      }
+    },
+    "operating_income": {
+      "sp500": {
+        "off_by_over_1_percent": 5.33,
+        "blank_if_over_10_percent": 1.81,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 5.36,
+        "blank_if_over_10_percent": 2.52,
+        "below_zero_member_months": 0
+      }
+    },
+    "pretax_income": {
+      "sp500": {
+        "off_by_over_1_percent": 4.34,
+        "blank_if_over_10_percent": 2.2,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 3.86,
+        "blank_if_over_10_percent": 2.34,
+        "below_zero_member_months": 0
+      }
+    },
+    "income_tax": {
+      "sp500": {
+        "off_by_over_1_percent": 5.48,
+        "blank_if_over_10_percent": 3.23,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 4.74,
+        "blank_if_over_10_percent": 2.97,
+        "below_zero_member_months": 0
+      }
+    },
+    "net_income": {
+      "sp500": {
+        "off_by_over_1_percent": 2.46,
+        "blank_if_over_10_percent": 0.76,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 2.18,
+        "blank_if_over_10_percent": 0.86,
+        "below_zero_member_months": 0
+      }
+    },
+    "interest_expense": {
+      "sp500": {
+        "off_by_over_1_percent": 1.95,
+        "blank_if_over_10_percent": 0.67,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 1.86,
+        "blank_if_over_10_percent": 0.73,
+        "below_zero_member_months": 0
+      }
+    },
+    "overheads": {
+      "sp500": {
+        "off_by_over_1_percent": 4.03,
+        "blank_if_over_10_percent": 1.43,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 3.73,
+        "blank_if_over_10_percent": 1.55,
+        "below_zero_member_months": 0
+      }
+    },
+    "research_and_development": {
+      "sp500": {
+        "off_by_over_1_percent": 1.4,
+        "blank_if_over_10_percent": 0.64,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 1.06,
+        "blank_if_over_10_percent": 0.52,
+        "below_zero_member_months": 0
+      }
+    },
+    "depreciation": {
+      "sp500": {
+        "off_by_over_1_percent": 2.15,
+        "blank_if_over_10_percent": 1.07,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 2.05,
+        "blank_if_over_10_percent": 1.18,
+        "below_zero_member_months": 0
+      }
+    },
+    "operating_cash_flow": {
+      "sp500": {
+        "off_by_over_1_percent": 5.72,
+        "blank_if_over_10_percent": 1.81,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 4.82,
+        "blank_if_over_10_percent": 1.74,
+        "below_zero_member_months": 0
+      }
+    },
+    "capital_spending": {
+      "sp500": {
+        "off_by_over_1_percent": 1.93,
+        "blank_if_over_10_percent": 1.02,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 1.81,
+        "blank_if_over_10_percent": 1.04,
+        "below_zero_member_months": 0
+      }
+    },
+    "dividends_paid": {
+      "sp500": {
+        "off_by_over_1_percent": 0.26,
+        "blank_if_over_10_percent": 0.15,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 0.3,
+        "blank_if_over_10_percent": 0.19,
+        "below_zero_member_months": 0
+      }
+    },
+    "buybacks": {
+      "sp500": {
+        "off_by_over_1_percent": 0.65,
+        "blank_if_over_10_percent": 0.3,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 0.67,
+        "blank_if_over_10_percent": 0.32,
+        "below_zero_member_months": 0
+      }
+    },
+    "shares_sold": {
+      "sp500": {
+        "off_by_over_1_percent": 0.28,
+        "blank_if_over_10_percent": 0.2,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 0.31,
+        "blank_if_over_10_percent": 0.25,
+        "below_zero_member_months": 0
+      }
+    },
+    "debt_raised": {
+      "sp500": {
+        "off_by_over_1_percent": 0.35,
+        "blank_if_over_10_percent": 0.22,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 0.26,
+        "blank_if_over_10_percent": 0.21,
+        "below_zero_member_months": 0
+      }
+    },
+    "debt_repaid": {
+      "sp500": {
+        "off_by_over_1_percent": 0.64,
+        "blank_if_over_10_percent": 0.47,
+        "below_zero_member_months": 0
+      },
+      "sp400": {
+        "off_by_over_1_percent": 0.52,
+        "blank_if_over_10_percent": 0.34,
+        "below_zero_member_months": 0
+      }
+    }
+  },
+  "1_examples": {
+    "revenue below zero sp500": {
+      "MHK": [
+        "2014-12-31",
+        -116348000.0
+      ]
+    },
+    "revenue below zero sp400": {
+      "MKSI": [
+        "2019-03-31",
+        -551736331000.0
+      ],
+      "CNX": [
+        "2022-03-31",
+        -629379000.0
+      ],
+      "VVV": [
+        "2023-06-30",
+        -411400000.0
+      ]
+    }
+  },
+  "2_a_period_not_yet_over": {
+    "sets_of_filings_with_one": 67,
+    "member_months_handed_one": {
+      "sp500": 19,
+      "sp400": 47
+    },
+    "names_handed_one": [
+      "ACM",
+      "BEAV",
+      "CACI",
+      "CTLT",
+      "FL",
+      "HRC",
+      "KEY",
+      "NARI",
+      "PEN",
+      "ROP",
+      "WSM"
+    ],
+    "figures_handed_that_change": 183,
+    "figures_that_go_blank": 21,
+    "figures_there_for_the_first_time": 0
+  },
+  "3_a_banks_revenue": {
+    "sp500": {
+      "bank_member_months": 2529,
+      "with_a_revenue": 1656,
+      "from_the_tag_Revenues": 1260,
+      "median_interest_over_revenue_percent": 12.2,
+      "of": 1644
+    },
+    "sp400": {
+      "bank_member_months": 3149,
+      "with_a_revenue": 1005,
+      "from_the_tag_Revenues": 574,
+      "median_interest_over_revenue_percent": 26.6,
+      "of": 993
+    }
+  },
+  "4_debt_over_assets": {
+    "sp500": {
+      "as counted": 75.8,
+      "with long_term_debt_total too": 86.9
+    },
+    "sp400": {
+      "as counted": 62.8,
+      "with long_term_debt_total too": 77.1
+    }
+  }
+}
