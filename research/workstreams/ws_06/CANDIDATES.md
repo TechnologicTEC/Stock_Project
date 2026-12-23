@@ -8,7 +8,8 @@ is said to be one.
 Figures of history, overlap and turnover are from
 `results/candidate_shapes_sp500.json` and `candidate_shapes_sp400.json`
 (`candidate_shapes.py`; it reads prices and no return). Figures of papers are
-from `literature/ws-06-additions.md` and `research/literature/ws-06-price.md`.
+from `research/literature/ws-06-additions.md` and
+`research/literature/ws-06-price.md`.
 
 ## The owner's rulings on this list (23 Dec 2026)
 
@@ -67,6 +68,39 @@ indexes. "New" is the share of the top fifth replaced each month in the S&P 500.
 SIC codes are the ones in the lab's universe table: today's code applied to the
 past (known limit WS00-L1). The groups of 5 or more cover 87% of the S&P 500's
 name-months and 81 to 82% of the S&P 400's.
+
+## The tier check (23 Dec 2026): what it found, for the owner to rule on
+
+Added after the list was committed, before any of these entries was registered.
+No definition is changed, and the tier column above is as first written.
+
+Checked against `SignalDoc.csv` of Chen and Zimmermann's own repository
+(github.com/OpenSourceAP/CrossSection), release v2.1.0, 331 signals; SHA-256
+begins `0ceb11020c2138c2`. Its column "Predictability in OP" holds the rating:
+`1_clear`, `2_likely`, `4_not` or `indirect`. The ratings below are the same in
+every release that has the signal, from v1.2.0 (March 2022) on.
+
+| # | Entry | Its name there | Rating | How ours differs | Tier proposed |
+|---|---|---|---|---|---|
+| 2 | LOWVOL | RealizedVol, "Realized (Total) Volatility" | clear | one year of days, theirs one month | A |
+| 3 | SEASON | MomSeasonShort, "Return seasonality last year" | clear | none but dividends | A |
+| 4 | HIGH52 | High52, "52 week high" | likely | none that matters | A |
+| 5 | REVIND | not there | none | STreversal is the plain kind; no signal is a reversal against the industry | **B** |
+| 6 | INDMOM | IndMom, "Industry Momentum" | clear | equal weights inside the index, theirs by size | A |
+| 11 | LOWIVOL | IdioVolCAPM, "Idiosyncratic risk (CAPM)" | **indirect** | none that matters: it is our definition | **B** |
+
+- **LOWVOL.** The first look at the 2021 paper did not see it. The name entered
+  the list later, by v1.3.0 (August 2023), in place of IdioRisk. Its written
+  definition there still speaks of CAPM residuals; the code
+  (`ZZ0_RealizedVol_IdioVol3F_ReturnSkew3F.py`) takes the plain standard
+  deviation of the daily returns.
+- **LOWIVOL.** The clear ones are IdioVol3F (three factors, one month) and
+  IdioVolAHT (the market alone, one year). Ours is the market alone over one
+  month, which the list has under its own name and does not call a predictor.
+  RESMOM is tier B for the same change, SPY in place of three factors.
+- **Hou, Xue and Zhang disagree** on LOWVOL (Tv, one month: t 1.18), HIGH52 (t
+  0.38) and LOWIVOL (Ivc, t 1.52). They agree on SEASON (t 3.43) and INDMOM (t
+  2.86). REVIND is not among the rows read.
 
 ## References, prior evidence and why each might add something
 

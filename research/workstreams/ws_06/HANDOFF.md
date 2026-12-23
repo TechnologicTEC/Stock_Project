@@ -43,7 +43,7 @@ sector-neutral row in these reports changes nothing about it (the owner, 23 Dec)
 | `candidate_shapes.py`, `results/candidate_shapes_*.json` | History, overlap and turnover of the ideas. No return |
 | `rev1m_run.py` | WS06-REV1M's run script. Not run again |
 | `results/WS06-REV1M_*` | Its six files |
-| `literature/ws-06-additions.md` | Papers beyond the literature report |
+| `research/literature/ws-06-additions.md` | Papers beyond the literature report (moved there by the lead) |
 | `research/lab/features/ws_06/rev1m.py` | The feature |
 | `tests/research/ws_06/` | 24 tests |
 | `research/registry/ws_06.yaml` | The entry, with its result |
@@ -51,17 +51,14 @@ sector-neutral row in these reports changes nothing about it (the owner, 23 Dec)
 ## What the next session needs first
 
 1. **The owner's word that the next entry may start.**
-2. **The lead's rulings on the places below.** Entries 5, 6, 11 and 13 (REVIND,
-   INDMOM, LOWIVOL, RESMOM) are not built before it is ruled how a feature gets
-   SIC codes and SPY's closes.
-3. **The tier of every other entry called A**, checked against Chen and
-   Zimmermann's list, with its name there quoted. One that is not on it is tier
-   B. A first look at the 2021 paper, not a finished check: the 52-week high
-   (High52, likely), return seasonality last year (MomSeasonShort, clear),
-   idiosyncratic risk (IdioVol3F, clear), industry momentum (IndMom, clear).
-   **Not seen there: total volatility (LOWVOL) and reversal inside an industry
-   (REVIND).** Those two may become tier B. Its table comes out of the PDF with
-   rows out of line, so read the page itself.
+2. ~~The lead's rulings on the places below.~~ Given on 23 Dec 2026
+   (`research/RULES.md`, "Added on 23 Dec 2026"). SIC codes and SPY's closes
+   are ready made, so entries 5, 6, 11 and 13 can be built.
+3. **His ruling on the tiers.** The check is made: `CANDIDATES.md`, "The tier
+   check". It proposes A for LOWVOL, SEASON, HIGH52 and INDMOM, and B for REVIND
+   (not on the list) and LOWIVOL (on it as IdioVolCAPM, rated neither clear nor
+   likely). The first look written here before was wrong on LOWVOL: it is there,
+   as RealizedVol.
 
 ## Where the prompt, the rules, the skill and the code disagree, are unclear or slow a session down
 
@@ -116,7 +113,7 @@ Dec 2026).
 12. `research/requests/` does not exist yet. The first request makes it.
 13. One link in the literature report is dead (Moskowitz and Grinblatt, the
     Wharton copy), and it says no paper bears on moving averages for ranking
-    stocks. One does (`literature/ws-06-additions.md`).
+    stocks. One does (`research/literature/ws-06-additions.md`).
 14. The page reader cannot read a PDF. It saves the file, and the text has to
     be taken out with `pdftotext`. That cost one round of five subagents.
 

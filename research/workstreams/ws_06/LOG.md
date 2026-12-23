@@ -64,3 +64,26 @@ Apple's split of 31 August 2020 is not read as a fall.
 **Waiting on the owner**
 - His reading of both reports, and the lead's rulings on the 18 places in
   `HANDOFF.md`.
+
+## 2026-12-23 · Part 3: the tiers checked against Chen and Zimmermann's list (written 5:52pm NZ, from the clock)
+
+**Done**
+- `main` merged into the branch, a fast-forward to `0c3a9e2`: the rulings on the
+  18 places are in it.
+- The paths to the notes on papers put right in `CANDIDATES.md` and
+  `HANDOFF.md`: `research/literature/ws-06-additions.md`.
+- The six entries still called tier A checked against the list's own table,
+  release v2.1.0: `CANDIDATES.md`, "The tier check". The table was read from its
+  public page and not saved.
+
+**Found**
+- LOWVOL, SEASON, HIGH52 and INDMOM are on it as clear or likely. REVIND is not
+  on it. LOWIVOL is on it under its own name, IdioVolCAPM, rated "indirect".
+- The first look was wrong on LOWVOL: the 2021 paper has not got the name
+  RealizedVol, the table has.
+
+**Nothing is registered, built or run. No return was read.**
+
+**Waiting on the owner**
+- His ruling on the tiers of REVIND and LOWIVOL, and which entries are
+  registered as a batch.
