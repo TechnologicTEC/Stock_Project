@@ -1828,3 +1828,24 @@ his words): the five points.
 
 **Blockers**
 - None.
+
+## 2026-12-23 · Lead · THE NAME: the files on main no longer hold the owner's name but where it is evidence or locked; nothing else of the code changed; the baseline passes its rule (to 4:54pm NZ, from the clock)
+
+**Decided by the owner**: prepare the clean-up of the files on `main`.
+
+**Done** (branch `lead/name-cleanup`; commit)
+- `1c0934d` the name taken out, 384 files; the baseline's rule before its run.
+- The commit that holds this line: the baseline's results, the records.
+
+**Numbers**
+- 329 `.py` files changed their words. Parsed, none differs in more than the
+  name.
+- The baseline: 2,905 values, 2,904 equal, the last the commit stamp.
+- Left: 705 times in 93 files, 626 of them in the results folders.
+
+**Waiting on the owner**
+- His push, the pull request and its merge. Then WS-06's next session.
+- The name in `engine/`, `research/lab0` and one key that Section 6 names.
+
+**Blockers**
+- None.

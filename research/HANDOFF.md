@@ -268,9 +268,15 @@ the main folder's `.git/hooks/pre-commit`; the one before it is beside it, as
 is copied again, on the owner's word.
 
 **When the lab's code changes**, the baseline is run and compared the same way:
-`research/workstreams/phase_2/baseline_rulings_rerun.py` and
-`baseline_rulings_compare.py` are the pattern, and that of 23 Dec is accepted. The
-next rule names the pin's fields. The baseline does not call the harness.
+`research/workstreams/phase_2/baseline_names_rerun.py` and
+`baseline_names_compare.py` are the pattern: its rule names the pin's fields, and
+it passed on 23 Dec 2026. The baseline does not call the harness.
+
+**The owner's name** is still in `engine/` (17 times), `research/lab0` (twice) and
+the key of `phase-1.yaml` that Section 6 names. Each waits for the owner's word:
+the first moves the pin, the second is not edited without it, and the third
+changes Section 6. The results folders, the pull manifests and five ruling tables
+keep it as evidence (`RULES.md`, "Where the work happens").
 
 **A run again** (his choice A, 14 Dec) and **a stamp cleared** (22 Dec) are
 blocks in a lead's file. `phase-2.yaml` does not exist yet: make it

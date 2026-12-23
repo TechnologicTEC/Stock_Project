@@ -10241,3 +10241,36 @@ general don't use any personal information about me". The rule is in `RULES.md`,
 - Two result files hold a script's own words, and lost the name there. No
   figure in any result file is touched.
 - The hook was copied again, since its text held the name.
+
+## 2026-12-23 (THE NAME, to 4:54pm: the files on main no longer hold the owner's name but where it is evidence or locked)
+
+Branch `lead/name-cleanup`, from `main` after pull request 5 (`e7fa9fa`), on the
+owner's word: prepare the clean-up. "the owner" stands in the name's place.
+
+**Changed, by the name alone**: the documents, the comments and tests, the
+website's comments, the lab, Phase 1's and WS-06's scripts and tables, the
+registry, and the archives. An archive and a settled registry entry are not
+reworded as a rule; this is the one time, and no other word of them moved but
+two in the archives (which cloud folder was meant). The script that did it was a
+throwaway one, run on 383 files; the rest by hand.
+- Also gone: the lines that said where the owner lives, in `CLAUDE.md`,
+  `README.md` and a test, and what a second cloud folder belongs to. Times are
+  still shown and written in NZ time.
+- One test asked a hashed table for the name; it asks for the ruling's date.
+
+**Checked**
+- Every changed `.py` file, parsed before and after: none of the 329 differs in
+  more than the name.
+- The whole suite; report 01's number check, 239 checks, 0 failed.
+- The baseline, from a fresh worktree at `1c0934d`, 24.5 s, no call. Its rule,
+  committed first, names the pin's fields. **It passes**: 2,905 values, 2,904
+  equal, the last the commit stamp (`names_23_dec_compare.json`).
+
+**Left as it was**, 705 times in 93 files
+- As evidence: the results folders (626, 70 files), the pull manifests (6), and
+  five ruling tables whose hash a result records (54). The registry's check
+  refuses a changed report of a workstream.
+- Locked, for the owner's word: `engine/` (17, 10 files; it would move the lab's
+  pin), `research/lab0` (2), and the key `what_is_brought_to_...` of
+  `phase-1.yaml`, which `PROGRAM.md` Section 6 names.
+- The commits already on `main` keep their author and their messages.
