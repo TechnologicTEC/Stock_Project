@@ -137,6 +137,26 @@ def test_the_literature_report_on_prices_is_corrected():
     assert "ws-06-additions.md" in text
 
 
+def test_the_rules_and_the_skill_say_how_a_tier_is_read_off_the_list():
+    """Project decisions of 23 Dec 2026 on WS-06's seven new places, 1 to 3. Section 6.4 is frozen and is not changed."""
+    for document in (RULES, SKILL):
+        text = _words(document)
+        assert "The list's rating of the exact definition decides the tier" in text, document
+        assert "keeps the tier only if a paper uses that window, and the entry cites it" in text, document
+        assert "Where the list's words and its code differ, the code decides" in text, document
+
+
+def test_a_hand_over_may_end_with_what_comes_next():
+    """The seventh place, 23 Dec 2026."""
+    assert "or with what comes next in place of the prompt" in _words(RULES)
+
+
+def test_the_notes_on_papers_have_the_volatility_signals_as_the_list_rates_them():
+    """The fourth place, 23 Dec 2026: the note rested on the 2021 paper, which has not got the name RealizedVol."""
+    text = _words("research/literature/ws-06-additions.md")
+    assert "RealizedVol" in text and "IdioVolCAPM" in text and "`indirect`" in text and "0ceb11020c2138c2" in text
+
+
 def test_the_top_of_section_6_names_the_amendment_of_23_dec():
     """His word of 23 Dec 2026: "add the line for today's amendment (Tier A), like the three before it"."""
     top = _part("## 6. ", "### 6.1 ")

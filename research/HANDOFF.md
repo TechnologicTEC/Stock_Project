@@ -1,8 +1,8 @@
 # Research hand-over: what a Phase 2 workstream starts from
 
 Written 22 Dec 2026 by the lead session M2 (the merge of Phase 1), and brought
-up to date on 23 Dec 2026, from 3:12pm NZ (from the clock), after WS-06's first
-entry and the owner's rulings on its 18 places. It is written for a workstream
+up to date on 23 Dec 2026, last from 10:02pm NZ (from the clock), after all 13 of
+WS-06's entries and the approval of two designs. It is written for a workstream
 session. It replaces the hand-over before it. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
@@ -22,6 +22,12 @@ protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 2026): WS06-REV1M, one-month reversal, is "not shown". He has not started a
 second workstream. If you are the session of any other than WS-06, stop and
 ask the owner.
+
+**All 13 of WS-06's entries have run, each once in both indexes, and none is
+shown** (23 Dec 2026, on its branch, not yet on `main`). Its findings report is
+written there too: `research/findings/ws_06.md` (`9c7581e`). **"Not shown" is a weak word there**: at a true IC of 0.03 an
+entry clears Tier A's bars 23% to 31% of the time, and Tier B's 4% to 7%
+(`research/reports/02a-what-the-bars-miss.md`).
 
 Phase 1 is one commit on `main`. The commits of Phase 1 that the records name
 by their short hash are on the lead's PC only, under a local tag that is never
@@ -68,7 +74,8 @@ pushed: do not look for them. From Phase 2 on, every commit is on `main`.
 - **The literature report** of your area, `research/literature/ws-XX-*.md`,
   and `methods.md`.
 - **The program's count of tests stands at 42**: 41 of WS-00's and WS-06's
-  first. Each entry you register adds to it, the failures included.
+  first. It is 54 once WS-06's branch is merged. Each entry you register adds to
+  it, the failures included.
 
 **`WS00-H2016` has run: no re-run and no variation of any kind.** The S&P
 400's sector-neutral figure (t -2.06) gets no follow-up. `P1-KNOWN-NULL`, `-2`,
@@ -144,7 +151,8 @@ short set once you have merged `main`. Everything takes three to four minutes:
 185 to 244 seconds at WS-06's commits and 188 to 227 at the lead's, on 23 Dec
 2026. The line is five minutes with one session and seven with two; a time over
 it goes in your log, and you tell the lead. Run nothing of your own beside a
-commit. On 23 Dec 2026 everything read 2,543 passed, 3 skipped.
+commit. On 23 Dec 2026 everything read 2,588 passed, 3 skipped, at `789cc53`; at
+`58ca4b5` that day it took 281 seconds.
 
 ## The scans that read your code
 
@@ -177,6 +185,10 @@ If your result leans on one of these, say so in your findings report, under
 - The incremental row is measured on the names that have all four controls:
   about seven name-months in ten in the S&P 500 (99 of the 101 months), three
   in four in the S&P 400. Each report prints both counts.
+- **The four controls keep the skipped quarter.** The engine's "twelve months"
+  misses the fourth quarter on about 84% of name-dates. So a value or quality
+  entry can look new only because it repairs that flaw. Every findings report on
+  one says so beside its incremental row, as well as under "Data".
 - Six S&P 500 names have no price file: GOOG, NWS, FOX, DISCK, UA and ACE. A
   report lists them as refused for "no price file".
 - Before January 2021 the check that a ticker's prices are one company's is
@@ -362,31 +374,27 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
   is the remedy). This PC's packages are older and are not upgraded without
   the owner's word. The hook on this PC is still the check at each commit.
 
-## A starter prompt for the next session, WS-06's
+## What comes next
 
-```
-You are the session for WS-06: price-based signals. Follow research/RULES.md.
-Work only in the worktree .claude/worktrees/ws-06-price, on its branch, with
-RESEARCH_DATA_ROOT set to the main folder's research/data.
-
-First merge main into the branch: the owner's rulings on your 18 places are there
-(research/RULES.md, "Added on 23 Dec 2026", and the evaluate-factor skill).
-Then read research/RULES.md, research/HANDOFF.md, your own HANDOFF.md, the last
-entry of your LOG.md and CANDIDATES.md. Your notes on papers are now
-research/literature/ws-06-additions.md: put that right in your own files.
-
-WS06-REV1M is done (not shown) and is never run again. SIC codes and SPY's
-closes are ready made, so entries 5, 6, 11 and 13 can be built.
-
-FIRST, before any entry is registered: check the tier of every other entry that
-CANDIDATES.md calls A against Chen and Zimmermann's list, quoting its name
-there. One that is not on it is tier B. Bring me the table. Then STOP and wait
-for my word on which entries to register as a batch.
-
-THEN, on my word: register them in one commit, build their features tests
-first, and run them one at a time by the skill, each run's files committed
-before the next. No definition changes. If a run stops, a report is stamped, or
-a rule can't be followed as written, stop and bring it to me.
-
-At the end bring HANDOFF.md and LOG.md up to date and stop. No push.
-```
+1. **This branch**, `lead/ws06-places-and-designs`: its pull request and merge.
+2. **WS-06's branch**, `research/ws-06-price` at `cfbb927`: the lead's check that
+   it touches only its own paths, the lead's line in `LOG.md`, then its pull
+   request. Its reports were written before a blank by-sector row gave its
+   reason. They stay as they are.
+3. **Approved on 23 Dec 2026 and not built.** Each is the lead's to build, tests
+   first, and none is started without a go:
+   - `research/plans/filed-figures-design.md`: how a feature reads company
+     numbers by the day each became public. WS-01, WS-02 and WS-03 cannot start
+     without it. No pull is needed. One point is left for the build: revenue and
+     cost of revenue of the same year.
+   - `research/plans/combination-entry-design.md`: one extra entry for each new
+     workstream, the equal-weight combination of its entries. It comes before a
+     new workstream registers anything. Section 6 does not change for it.
+   - The first table of the S&P 400's report says that 63 and 126 trading days
+     have verdicts (WS-06's place 9).
+   - The hook's short set runs a findings report's own tests when the report or
+     its words change. Until then such a commit is made with `RESEARCH_HOOK=all`.
+4. **WS-06's places 8 to 10 are settled**: its readings of 8 and 9 are right, and
+   10 needs no change (`CHANGELOG.md`, 23 Dec 2026, "THE TWO DESIGNS APPROVED").
+5. **Still open for WS-06**: the FDR step across the program, and the lead's check
+   of its findings report.

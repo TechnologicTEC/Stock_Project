@@ -27,6 +27,11 @@ disagree, stop and ask the owner.
    THE TIER. Tier A means the idea is a clear or likely predictor in Chen
    and Zimmermann's Open Source Asset Pricing: the reference quotes its name
    there. An idea that is not on it is tier B.
+   The list's rating of the exact definition decides the tier: one rated
+   neither clear nor likely is tier B, whatever a close relative is rated.
+   Another window than the list's keeps the tier only if a paper uses that
+   window, and the entry cites it. Where the list's words and its code
+   differ, the code decides: open the code.
    Write too the prior evidence (where Hou, Xue and Zhang (2020) disagree,
    say so), the rough size and the horizon you predict, the test plan, and
    for a tier B entry you do not expect to work in both indexes, the reason.
@@ -229,7 +234,8 @@ cut off at the as-of day, the day before the month is entered.
     no verdict. The report says in how many months equal values cross the
     edge of a fifth: in those the ticker decides which of them are in which
     fifth, so read the quintile, top fifth and turnover rows with that in
-    mind.
+    mind. A by-sector row with no rank IC is blank, and a line under its
+    table says why.
 11. If the report is stamped "suspect" (a mean rank IC of 0.10 or more,
     either sign), treat it as a bug until explained, and STOP: the second
     index is not run until the owner rules, and the harness refuses it. Commit

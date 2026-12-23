@@ -1857,3 +1857,71 @@ his words): the five points.
 
 **Blockers**
 - None.
+
+## 2026-12-23 · Lead · WS-06's SEVEN NEW PLACES settled; what the bars would miss, measured; two designs, neither built (9:16pm to 9:44pm NZ, from the clock)
+
+**Project decisions** (`CHANGELOG.md`, 2026-12-23, "WS-06's SEVEN NEW PLACES")
+- How a tier is read off the list; a hand-over may end with what comes next.
+
+**Done** (branch `lead/ws06-places-and-designs`; commit)
+- `58ca4b5` the seven places. The one change of code: a report says why a
+  by-sector row is blank. The hook: 2,566 passed, 3 skipped, 4 min 41 s.
+- `789cc53` two measurements with their methods, before either was run. The
+  hook: 2,588 passed, 3 skipped, 3 min 33 s.
+- The commit that holds this line: both results,
+  `reports/02a-what-the-bars-miss.md`, `plans/filed-figures-design.md`,
+  `plans/combination-entry-design.md`, the hand-over.
+
+**Numbers**
+- At a true IC of 0.03 an entry clears Tier A's bars 31% of the time by formula
+  and 23% by the recorded months; Tier B's, 7% and 4%. No bar is changed.
+- SEC's facts are on disk for all but 0.3% (S&P 500) and 0.7% (S&P 400) of member
+  months. A feature is handed nine items of them.
+
+**Went wrong**
+- Two rows of the skill's draft file were added by a shell append, and the
+  skill's two passages by a small script, where `RULES.md` asks for the file
+  tools. The text was read afterwards and is right.
+- One command measured the size of the whole data folder and was stopped.
+
+**Not done**
+- WS-06's branch was read and not touched. No feature was run, no return was
+  read, no source was called but Chen and Zimmermann's public table and code.
+
+**Waiting on the owner**
+- The choices at the end of each design.
+- The push of this branch, its pull request and its merge.
+
+**Blockers**
+- None.
+
+## 2026-12-23 · Lead · THE TWO DESIGNS are approved, with three changes; WS-06's places 8 to 10 are settled; nothing is built (from 10:02pm NZ, from the clock)
+
+**Project decisions** (`CHANGELOG.md`, 2026-12-23, "THE TWO DESIGNS APPROVED")
+- Filed figures: approved. Revenue falls back to the last full year in any year,
+  not in 2018 and 2019 alone. The controls keep the skipped quarter: a known
+  limit that every findings report on a value or quality entry states.
+- Combination entry: approved. Its members are settled before the first entry
+  runs, and none is taken out after.
+- WS-06's place 8: its reading is right. 9: its reading is right, and the S&P
+  400's first table is to say so. 10: no change.
+- The short hook is to run a findings report's own tests when the report or its
+  words change.
+
+**Done** (branch `lead/ws06-places-and-designs`)
+- The commit that holds this line: the decisions in both designs, this log, the
+  changelog and the hand-over.
+
+**Found**
+- The skipped quarter in the site's own score is on the Phase 4 list already:
+  item 2, `trailing_twelve_months`. Nothing was added.
+- The design gave the fallback's coverage as a figure. It is an upper limit, and
+  now says so.
+
+**To build later**: the two designs, place 9's words, the hook's change.
+
+**Waiting on the owner**
+- The push of this branch, its pull request and its merge.
+
+**Blockers**
+- None.
