@@ -139,6 +139,35 @@ def test_a_bad_entry_is_named(tmp_path, change, said):
     assert any(said in problem for problem in problems), problems
 
 
+# --- a higher value is the one predicted to do better (the owner, 23 Dec 2026, his ruling 1 on WS-06's places) --------------------
+# "A workstream writes every feature so that a higher value is the one predicted to do better. In a workstream's file the
+# registry check refuses any predicted sign but +1." The harness does not turn a feature round: with a sign of -1 its top
+# fifth, its figure over SPY and its turnover would be about the stocks predicted to do worst.
+
+@pytest.mark.parametrize("sign", ["-1", "0", "2", "'+1'", "true", "1.0", "none (measurement only)", "null"])
+def test_a_workstreams_entry_with_any_predicted_sign_but_1_is_named(tmp_path, sign):
+    entry = f"  - id: WS06-LOW\n    name: low volatility\n    predicted_sign: {sign}\n    status: pre-registered\n    result: not run\n"
+
+    problems = registry.check_file(_file(tmp_path, GOOD + entry))
+
+    assert len(problems) == 1 and "WS06-LOW: the predicted sign is" in problems[0], problems
+    assert "a higher value is the one predicted to do better" in problems[0]
+
+
+@pytest.mark.parametrize("sign", ["1", "+1"])
+def test_a_workstreams_entry_with_the_predicted_sign_1_passes(tmp_path, sign):
+    entry = f"  - id: WS06-LOW\n    name: low volatility\n    predicted_sign: {sign}\n    status: pre-registered\n    result: not run\n"
+
+    assert registry.check_file(_file(tmp_path, GOOD + entry)) == []
+
+
+def test_the_leads_files_keep_the_signs_they_registered(tmp_path):
+    """WS00's entries were registered before this rule, some with "none (measurement only)"."""
+    lead = LEADS + "  - id: P1-DOWN\n    name: a question of the lead's\n    predicted_sign: -1\n    status: pre-registered\n    result: not run\n"
+
+    assert registry.check_file(_file(tmp_path, lead, "phase-1.yaml")) == []
+
+
 def test_an_entry_with_no_id_is_named_by_its_place(tmp_path):
     problems = registry.check_file(_file(tmp_path, GOOD.replace("  - id: WS06-REV\n", "  - note: no id here\n")))
 

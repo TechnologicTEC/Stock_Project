@@ -1181,10 +1181,11 @@ def test_the_sp400s_markdown_of_a_tier_b_entry_adds_the_5_percent_bars(folder):
     assert "(Tier B, both bars at 0.5%)" not in section                    # that verdict is the S&P 500's alone
 
 
-@pytest.mark.parametrize("entry_id, sign, seed, tier", [("WS06-NOVEL", 1, 6000002, "B"), ("WS06-DOWN", -1, 6000003, "A")])
+@pytest.mark.parametrize("entry_id, sign, seed, tier", [("WS06-NOVEL", 1, 6000002, "B"), ("WS06-NOISE", 1, 6000001, "A")])
 def test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_check(folder, entry_id, sign, seed, tier):
     """Tane, 22 Dec 2026: "The registry's check also holds the entry's result to the S&P 400 report's clause words." The words
-    are taken from the two written reports, as a session takes them."""
+    are taken from the two written reports, as a session takes them. (Its tier A case was WS06-DOWN, predicted sign -1, until
+    23 Dec 2026: the check refuses that sign in a workstream's file since then.)"""
     sp500 = harness.markdown(harness.evaluate(_noise(entry_id, sign=sign), _config(VALIDATION, folder)))
     _commit_all(folder)
     sp400 = harness.markdown(harness.evaluate(_noise(entry_id, sign=sign), _config(VALIDATION, folder, universe="sp400")))
