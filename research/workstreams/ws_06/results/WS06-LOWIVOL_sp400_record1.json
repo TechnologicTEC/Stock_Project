@@ -1,0 +1,20 @@
+{
+  "what_it_is": "the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it (the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")",
+  "entry": "WS06-LOWIVOL",
+  "index": "sp400",
+  "run": 1,
+  "commit": "a89227772511b7770e2ad6580069da4f29b0d720",
+  "registered": {
+    "id": "WS06-LOWIVOL",
+    "file": "ws_06.yaml",
+    "block": "questions",
+    "status": "pre-registered",
+    "tier": "B",
+    "predicted_sign": 1,
+    "noise_seed": 6000111,
+    "harness_check": false,
+    "commit": "a89227772511b7770e2ad6580069da4f29b0d720"
+  },
+  "report": "research/workstreams/ws_06/results/WS06-LOWIVOL_sp400.json",
+  "started_utc": "2026-12-23T07:21:53+00:00"
+}
