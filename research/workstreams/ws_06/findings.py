@@ -37,7 +37,7 @@ WORDS = Path(__file__).with_name("findings_words.md")
 RUNS = "research/workstreams/ws_06/results"                                  # read from, never written to
 REVIEW = "research/reviews/ws_06/results"                                    # the red team's: read from, never written to
 TEXTS = {"notes": "research/literature/ws-06-additions.md", "price": "research/literature/ws-06-price.md",
-         "reopened": "research/workstreams/ws_06/literature/ws-06-papers-reopened.md",
+         "reopened": "research/literature/ws-06-papers-reopened.md",
          "candidates": "research/workstreams/ws_06/CANDIDATES.md", "program": "research/PROGRAM.md"}
 INDEXES = {"sp500": "S&P 500", "sp400": "S&P 400"}
 LONGER = ("63", "126")                                                       # the longer holds that get a verdict, on the fixed offset

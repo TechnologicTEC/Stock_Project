@@ -46,7 +46,11 @@ UCLA copy), under an earlier title. The published version was not opened.
   highest (t 3.62). With controls, t 5.80; in 2001 to 2015, t 2.80, where
   momentum, the 52-week high and the trend factor have t 0.70, -1.26 and 0.45.
 - MACD, as a control for next month's return: t 1.63; in 2001 to 2015, -0.39
-  (Appendix B).
+  (Appendix B). The draft's MACD is the signal line, the nine-day average of the
+  difference between the 26-day and 12-day averages, not divided by price (its
+  Appendix A). WS06-MACD is the line less its signal line, over price. So these
+  t's are about another quantity, and say nothing of the rule tested here
+  (corrected 24 Dec 2026; `ws-06-papers-reopened.md`).
 - No result for large stocks alone was found in the parts searched.
 
 **This changes a line of the literature report**, which says no paper found
