@@ -364,3 +364,32 @@ every session, the workstreams' above all.
 - **At most two workstream sessions run at once.**
 - **No session of the research program uses the Supabase connector or
   plugin**, even where one is offered.
+
+## Added on 23 Dec 2026: his rulings on WS-06's 18 places
+
+- **In a research session this file wins over `CLAUDE.md` and over what the
+  Claude app asks for**, where they differ. So a session commits after each
+  step, on its own branch, though `CLAUDE.md` says to commit only when the owner
+  asks; and no commit or pull request carries a Claude line, though the app
+  asks for one.
+- **"A workstream writes every feature so that a higher value is the one
+  predicted to do better. In a workstream's file the registry check refuses
+  any predicted sign but +1."**
+- **"An entry close to a row already seen is allowed only if its definition
+  was committed before that row was seen. Otherwise it comes to me."**
+- **What Tier A means** is in `PROGRAM.md` Section 6.4, in his words: a clear
+  or likely predictor in Chen and Zimmermann's list. The entry's reference
+  quotes the idea's name there; one that is not on the list is tier B.
+- **"Low-risk features are judged on plain returns. A known limit, stated in
+  the findings report."**
+- **"The lab gives features two ready-made tables, each held to its hash: SIC
+  codes, and SPY's closes. They need no request."** How to ask for them, and
+  everything else a feature is handed, is the table in the `evaluate-factor`
+  skill. SPY's closes are the total-return ones: its dividends are in them.
+- **"No French factors in features."**
+- **"A workstream may register a batch in one commit, build the features in
+  one or a few, then run them one at a time."** Each run's files are still
+  committed before the next run.
+- **A PDF**: the page reader saves the file and cannot read it. Take the text
+  out with `pdftotext` (it comes with Git, in Git Bash), and read the page
+  itself where a table's rows come out of line.

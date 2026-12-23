@@ -96,6 +96,52 @@ def test_section_6_4_says_what_tier_a_means_in_his_words():
             in _part("### 6.4 ", "### 6.5 "))
 
 
+# --- his rulings of 23 Dec 2026 on WS-06's 18 places ---------------------------------------------------------------------
+
+def test_the_rules_hold_his_rulings_of_23_dec():
+    """Rulings 1, 3, 5, 7, 8, 10, 11, 14 and 16a."""
+    text = _words(RULES)
+
+    assert "A workstream writes every feature so that a higher value is the one predicted to do better" in text
+    assert "allowed only if its definition was committed before that row was seen. Otherwise it comes to me" in text
+    assert "Low-risk features are judged on plain returns. A known limit, stated in the findings report" in text
+    assert "No French factors in features" in text and "They need no request" in text
+    assert "In a research session this file wins over `CLAUDE.md` and over what the Claude app asks for" in text
+    assert "`pdftotext`" in text
+    assert "A workstream may register a batch in one commit, build the features in one or a few, then run them one at a time" in text
+
+
+def test_the_findings_template_states_the_limit_on_low_risk_features():
+    assert "Low-risk features" in _part("## Data", "## Ideas not tested") and "plain returns" in _part("## Data", "## Ideas not tested")
+
+
+def test_the_requests_folder_has_a_short_readme_that_agrees_with_section_9():
+    """Ruling 12. And ruling 7: what needs no request."""
+    readme = _words("research/requests/README.md")
+
+    assert "`ws_XX_<what it asks for>.md`" in readme and "`ws_XX_<what it asks for>.md`" in _part("## 9. ", "## 9A. ")
+    for asked in ("the source", "the names and dates", "the day each value became public", "free", "number of calls"):
+        assert asked in readme, asked
+        assert asked in _part("## 9. ", "## 9A. "), asked
+    assert "sic_codes" in readme and "spy_closes" in readme and "need no request" in readme
+    assert len((REPO / "research/requests/README.md").read_text(encoding="utf-8").splitlines()) <= 40
+
+
+def test_the_literature_report_on_prices_is_corrected():
+    """Ruling 13: the dead link, and the paper on moving averages that ranks stocks."""
+    text = _words("research/literature/ws-06-price.md")
+
+    assert "www-stat.wharton.upenn.edu" not in text
+    assert "10.1002/rfe.1118" in text and "Avramov, Kaplanski & Subrahmanyam (2021" in text
+    assert "(none concerns cross-sectional large-cap selection)" not in text
+    assert "ws-06-additions.md" in text
+
+
+def test_nothing_still_promises_charts():
+    """The eighth of the older places: he dropped them for Phase 1 on 14 Dec 2026."""
+    assert "with charts" not in _words(PROGRAM)
+
+
 def test_a_workstream_is_told_to_request_data_and_never_to_pull_it():
     """4.1, 4.2, 5.9, 5.10 and 4.20: Section 9 and prompt 11.2 say it as the rules do."""
     section, prompt = _part("## 9. ", "## 9A. "), _part("### 11.2 ", "### 11.3 ")

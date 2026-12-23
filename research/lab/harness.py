@@ -56,8 +56,7 @@ a price-only figure beside the total-return headline, read through the same
 door from the split-adjusted closes: a figure, no verdict (Tane, 14 Dec 2026,
 1.2).
 
-NOT BUILT: charts. PROGRAM.md Section 5 asks for a report "with charts"; this
-one is tables only.
+NO CHARTS: reports are tables (the owner, 14 Dec 2026).
 """
 from __future__ import annotations
 
