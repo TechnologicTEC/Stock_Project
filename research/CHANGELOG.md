@@ -10311,3 +10311,40 @@ hash; and WS-06's six run files, which the registry's check refuses if changed.
   registry's key reads `what_is_brought_to_the_owner`, as `phase-1.yaml` has it
   now. No rule of Section 6 is changed.
 - The name is left 61 times in 12 files.
+
+## 2026-12-23 (WS-06's SEVEN NEW PLACES, from 9:16pm: what was decided on each; two measurements; two designs)
+
+The places are listed in WS-06's hand-over, on its branch at `ded65e2`.
+
+| # | Project decision | Carried out |
+|---|---|---|
+| 1 | The list's rating of the exact definition decides the tier | `RULES.md`, "How a tier is read off the list"; the skill, step 1 |
+| 2 | Another window keeps the tier only if a paper uses that window, cited in the entry | The same. WS06-LOWVOL passes: its entry cites Novy-Marx (2016), one year of days |
+| 3 | Where the list's words and its code differ, the code decides | The same |
+| 4 | The notes are corrected | `literature/ws-06-additions.md`. The table was read again: release v2.1.0, 331 signals, the same hash as WS-06's. The code takes the plain deviation for RealizedVol |
+| 5 | A report gives the reason a by-sector row is blank | `harness._why_blank`, four tests: too few names, or one value for all, each with its count of months |
+| 6 | No change | The S&P 400's clause stays a sign |
+| 7 | A hand-over may end with what comes next in place of a starter prompt | `RULES.md`, "How to report" |
+
+- **Section 6 is not changed.** Places 1 to 3 say how its Tier A line is read.
+- **The baseline was not run again.** The change is in the harness's report, which
+  the baseline does not call, as for `52f6c1d`. No figure of a report changes,
+  and no report already written is touched.
+- Most blank by-sector rows in WS-06's reports are sectors with too few names; a
+  few of INDMOM's are sectors that are one industry.
+
+**What the bars would miss** (`reports/02a-what-the-bars-miss.md`;
+`phase_2/bars_power.py`, `results/bars_power.json`). Read: the 13 entries'
+recorded months and bars at `ded65e2`, and the spreads recorded in
+`phase-1/results/ws00_h2016.json`. The check of independent months moved a middle
+figure by 7.9 points, over the 5 written down before the run, so both figures are
+given. Nothing was changed for it.
+
+**What the filed figures cover** (`phase_2/filings_coverage.py`,
+`results/filings_coverage.json`): 91,353 member months, 37 items, no pass mark.
+Checked by hand on Apple: twelve months of revenue to 1 April 2023, 385,095
+million dollars, is the year, plus the half, less the half before.
+
+**Two designs, neither built**: `plans/filed-figures-design.md` and
+`plans/combination-entry-design.md`. The sizes and the rate of later corrections
+in the first are a rough count on 60 companies, and are marked so.
