@@ -189,3 +189,8 @@ the review was changed.**
 **Open**
 - The lead's check of the branch, the FDR step, and the hand-over's list for the
   lead.
+
+**Added by the lead, 24 Dec 2026.** The check and the list are done. The FDR step
+waits until the program's entries are all in. The note
+`literature/ws-06-papers-reopened.md`, named above by its old place, is
+`research/literature/ws-06-papers-reopened.md`.

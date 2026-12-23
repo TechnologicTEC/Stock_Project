@@ -102,6 +102,9 @@ disagree, stop and ask the owner.
    after the as-of day raises Lookahead: that is an error to fix, never to
    catch. The combination has a module of its own, combined.py: see "The
    combination entry", below.
+   A feature built from counts takes the difference of the counts first and
+   divides after: (ups - downs) / 231, not ups / 231 - downs / 231, which
+   gives two equal names different last digits, and ranks them apart.
 4. Test first, and see the test fail. A test makes its own small panel, with
    a row dated after the as-of day that the feature must not see:
        from datetime import date

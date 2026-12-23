@@ -5,11 +5,17 @@
 was run. Every figure is in `research/workstreams/phase_2/results/bars_power.json`.
 Recorded figures alone were read, and no new return. **No bar is changed.**
 
+Corrected on 24 Dec 2026 after the review of WS-06, which made the figures again
+another way (`research/reviews/ws_06_review.md`, issue 11 and part 6): three cells of
+the last table that were one off in the last digit, the range beside "23%", and what is
+known of why the two columns differ. The main table came back.
+
 ## Bottom line
 
 - **A real signal of the size the papers find would mostly be missed.** At a
   true IC of 0.03, Tier A's bars are cleared 31% of the time if months are
-  independent, and 23% by the recorded months themselves. Tier B's: 7% and 4%.
+  independent, and 23% to 26% by the recorded months themselves, as the length of
+  the block of months goes (the table below uses blocks of six). Tier B's: 7% and 4%.
 - At 0.02 it is 14% and 9% for Tier A, 2% and 1% for Tier B.
 - At 0.05 Tier A's bars catch about three in four, Tier B's about one in three.
 - So "not shown" on one entry says little about a true IC of 0.03 or less. It
@@ -34,7 +40,9 @@ Tier B.
 **Why two columns.** The method said that if the check moved a middle figure by
 more than 5 points, both are given. It did, by up to 7.9 points (0.03, Tier A).
 In 8 of the 13 entries a good month is followed a little more often by a bad
-one, which is one likely reason. It was not tested.
+one, which is one likely reason. The review of WS-06 tested it and supports it:
+months drawn one at a time, which drops their order, give back the formula's figure
+(31.0% against 30.8% at 0.03, Tier A).
 
 **The control.** With a true IC of 0, Tier A's bars are cleared on the predicted
 side 1.4% of the time by formula and 0.4% by the recorded months.
@@ -79,8 +87,8 @@ whether they predict is settled elsewhere.
 |---|---|---|---|---|---|
 | profitability | 0.118 | 31% | 63% | 28% | 0.036 / 0.047 |
 | the composite | 0.125 | 27% | 58% | 23% | 0.038 / 0.050 |
-| growth | 0.143 | 21% | 46% | 15% | 0.044 / 0.057 |
-| valuation | 0.169 | 16% | 34% | 9% | 0.052 / 0.068 |
+| growth | 0.142 | 21% | 46% | 15% | 0.044 / 0.057 |
+| valuation | 0.169 | 15% | 33% | 9% | 0.052 / 0.068 |
 | momentum | 0.205 | 11% | 23% | 5% | 0.063 / 0.082 |
 
 So features from company filings may be seen about twice as often as WS-06's at

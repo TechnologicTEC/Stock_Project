@@ -20,16 +20,14 @@ protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 > starts with one workstream, WS-06, alone: no second one starts until its
 > first entry has run on both indexes and I have seen it.
 
-**WS-06's first entry has run on both indexes and he has seen it** (23 Dec
-2026): WS06-REV1M, one-month reversal, is "not shown". He has not started a
-second workstream. If you are the session of any other than WS-06, stop and
-ask the owner.
-
-**All 13 of WS-06's entries have run, each once in both indexes, and none is
-shown** (23 Dec 2026, on its branch, not yet on `main`). Its findings report is
-written there too: `research/findings/ws_06.md` (`9c7581e`). **"Not shown" is a weak word there**: at a true IC of 0.03 an
-entry clears Tier A's bars 23% to 31% of the time, and Tier B's 4% to 7%
-(`research/reports/02a-what-the-bars-miss.md`).
+**WS-06 is closed** (24 Dec 2026). Its 13 price signals each ran once in both
+indexes and none is shown. Its findings report, `research/findings/ws_06.md`, its
+review, `research/reviews/ws_06_review.md`, and all its files are on `main`.
+**"Not shown" is a weak word there.** From each entry's own spread, months and bars,
+at a true IC of 0.03 the five Tier A entries clear theirs 14% to 36% of the time and
+the eight Tier B entries 4% to 16%; at 0.05 it is 35% to 81% and 17% to 69% (the
+review, issue 1; the program's middle figures are in
+`research/reports/02a-what-the-bars-miss.md`).
 
 Phase 1 is one commit on `main`. The commits of Phase 1 that the records name
 by their short hash are on the lead's PC only, under a local tag that is never
@@ -75,9 +73,8 @@ pushed: do not look for them. From Phase 2 on, every commit is on `main`.
   validation in each index. The lockbox, June 2024 on, is refused.
 - **The literature report** of your area, `research/literature/ws-XX-*.md`,
   and `methods.md`.
-- **The program's count of tests stands at 42**: 41 of WS-00's and WS-06's
-  first. It is 54 once WS-06's branch is merged. Each entry you register adds to
-  it, the failures included.
+- **The program's count of tests stands at 54**: 41 of WS-00's and WS-06's 13.
+  Each entry you register adds to it, the failures included.
 
 **`WS00-H2016` has run: no re-run and no variation of any kind.** The S&P
 400's sector-neutral figure (t -2.06) gets no follow-up. `P1-KNOWN-NULL`, `-2`,
@@ -185,6 +182,9 @@ If your result leans on one of these, say so in your findings report, under
 
 - A sector is today's label applied to the past (registry WS00-L1). The
   controls are scored on it, and they stand (his word, 14 Dec).
+- **The industry codes' dates.** A SIC code is today's too, applied to the past: no
+  free dated source was found, so how many names changed industry in the window is not
+  known, and ten codes against EDGAR were not checked (project decision, 24 Dec 2026).
 - The incremental row is measured on the names that have all four controls:
   about seven name-months in ten in the S&P 500 (99 of the 101 months), three
   in four in the S&P 400. Each report prints both counts.
@@ -356,7 +356,8 @@ Each writes a new result file and never over an old one.
 
 **At a workstream's merge**: before the owner pushes its branch, check that it
 changes nothing outside Section 9's list, `research/lab/` and the lead's
-registry files above all, and that none of its commits or commit messages
+registry files above all, but for its red team's own path
+(`research/reviews/ws_XX_review.md` and `research/reviews/ws_XX/`), and that none of its commits or commit messages
 holds what `RULES.md` keeps out of them. Then add the lead's own part: one
 line in `LOG.md`, and its literature notes moved to `research/literature/`.
 It goes on the workstream's branch as the last commit before its pull request,
@@ -405,32 +406,16 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 ## What comes next
 
 1. **The filed figures are done: built, ruled on twice, checked.** Report 02b
-   (`research/reports/02b-filed-figures.md`). **An entry may use them once branch
-   `lead/filed-figures` is on `main`**: the owner pushes it, opens its pull request and
-   merges it. Nothing on them waits for a ruling. What is left wrong is written down as
-   known limits (above).
+   (`research/reports/02b-filed-figures.md`). They are on `main` and an entry may use
+   them. Nothing on them waits for a ruling. What is left wrong is written down as known
+   limits (above).
    - **If the table is ever made again**: rename the four table files, the record and each
      check's result to the next `_run`, and commit that; then `filed_figures_make.py`, the
      five checks and the baseline. The tables take 1 min 15 s; checks 2, 3 and 4 together
      3 min 30 s; check 1 seven minutes and check 5 six and a half, one after the other,
      for want of memory.
-   - **For the next lead session**: the list on WS-06 at the end of `LOG.md`'s entry "WS-06
-     IS CLOSED" (24 Dec 2026) is not done. It changes this file too.
-2. **WS-06's branch**, `research/ws-06-price` at `cfbb927`: the lead's check that
-   it touches only its own paths, the lead's line in `LOG.md`, then its pull
-   request. Its reports were written before a blank by-sector row gave its
-   reason. They stay as they are.
-3. **Approved on 23 Dec 2026 and not built.** Each is the lead's to build, tests
-   first, and none is started without a go. (WS-01, WS-02 and WS-03 needed the filed
-   figures, and have them once item 1's branch is merged.)
-   - `research/plans/combination-entry-design.md`: one extra entry for each new
-     workstream, the equal-weight combination of its entries. It comes before a
-     new workstream registers anything. Section 6 does not change for it.
-   - The first table of the S&P 400's report says that 63 and 126 trading days
-     have verdicts (WS-06's place 9).
-   - The hook's short set runs a findings report's own tests when the report or
-     its words change. Until then such a commit is made with `RESEARCH_HOOK=all`.
-4. **WS-06's places 8 to 10 are settled**: its readings of 8 and 9 are right, and
-   10 needs no change (`CHANGELOG.md`, 23 Dec 2026, "THE TWO DESIGNS APPROVED").
-5. **Still open for WS-06**: the FDR step across the program, and the lead's check
-   of its findings report.
+2. **WS-06 is closed.** The lead's check of its branch and of its findings report is
+   made, its pull request is merged, and the list it left for the lead is done (24 Dec
+   2026). **The FDR step waits** until the program's entries are all in (project
+   decision, 24 Dec 2026). Its reports were written before a blank by-sector row gave
+   its reason, and before a run saved its noise t values. They stay as they are.

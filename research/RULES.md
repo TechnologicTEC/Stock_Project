@@ -466,3 +466,12 @@ Zimmermann's Open Source Asset Pricing: `SignalDoc.csv` in their repository.
   `research/lab/hook_set.py`: the lead adds one there when its findings report is
   on `main`. A commit that holds a hand-over leaves them out in the same way.
   `RESEARCH_HOOK=all` and a merge being finished run them too.
+
+## Added on 24 Dec 2026: what WS-06's close left
+
+- **The red team writes `research/reviews/ws_XX_review.md` and, for its scripts
+  and results, `research/reviews/ws_XX/`** (`PROGRAM.md` Section 9). They come on
+  the workstream's branch, and the lead's check before a merge allows them.
+- **A feature built from counts takes the difference of the counts first and
+  divides after.** Two names with the same count must get the same number: divided
+  first, WS06-STEADY's did not (its review, issue 2).

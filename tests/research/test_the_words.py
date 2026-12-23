@@ -263,3 +263,31 @@ def test_the_limits_file_says_the_rules_set_the_limits():
     top = _words(LIMITS)[:900]
 
     assert "`research/RULES.md` sets the limits" in top and "at most 100 calls a minute" in top
+
+
+# --- what WS-06's close left for the lead (LOG.md, 24 Dec 2026, "WS-06 IS CLOSED") ---------------------------------------------
+
+def test_section_9_and_the_rules_give_the_red_team_its_own_path():
+    for text in (_part("## 9. ", "## 9A. "), _words(RULES)):
+        assert "`research/reviews/ws_XX_review.md`" in text and "`research/reviews/ws_XX/`" in text
+
+
+def test_the_skill_says_that_counts_are_taken_apart_before_they_are_divided():
+    """The review's issue 2: WS06-STEADY gave two names with the same count different numbers."""
+    assert 120 / 231 - 100 / 231 != 121 / 231 - 101 / 231 and (120 - 100) / 231 == (121 - 101) / 231
+    text = _words(SKILL)
+    assert "takes the difference of the counts first and divides after" in text and "(ups - downs) / 231" in text
+
+
+def test_report_02a_prints_its_result_files_figures_for_a_calmer_signal():
+    """The review's issue 11: three cells were one off in the last digit."""
+    import json
+
+    text = (REPO / "research/reports/02a-what-the-bars-miss.md").read_text(encoding="utf-8")
+    held = json.loads((REPO / "research/workstreams/phase_2/results/bars_power.json").read_text(encoding="utf-8"))
+    for name in ("growth", "valuation", "profitability", "momentum"):
+        cells = [cell.strip() for cell in next(line for line in text.splitlines() if line.startswith(f"| {name} |")).strip("|").split("|")]
+        got = held["existing_score_spreads_at_101_months"]["each"][name]
+        chance = [f"{100 * got['formula'][ic][bar]:.0f}%" for ic, bar in (("0.02", "bar_A"), ("0.03", "bar_A"), ("0.03", "bar_B"))]
+        assert cells[1:5] == [f"{got['sd']:.3f}", *chance], name
+    assert "23% to 26%" in text and "It was not tested." not in text

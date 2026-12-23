@@ -164,6 +164,9 @@ disagree, stop and ask the owner.
    after the as-of day raises Lookahead: that is an error to fix, never to
    catch. The combination has a module of its own, combined.py: see "The
    combination entry", below.
+   A feature built from counts takes the difference of the counts first and
+   divides after: (ups - downs) / 231, not ups / 231 - downs / 231, which
+   gives two equal names different last digits, and ranks them apart.
 4. Test first, and see the test fail. A test makes its own small panel, with
    a row dated after the as-of day that the feature must not see:
        from datetime import date
@@ -702,5 +705,6 @@ to strike.
 | Step | Changed | Comes from |
 |---|---|---|
 | 1, 3, and "The combination entry, WSXX-ALL" | One more entry for each new workstream, its template, its module, its order of work | `combination-entry-design.md`, approved 23 Dec 2026, with the two rules added on the go to build; `registry.combination_problems`, `features/combination.py`, `enough_values.py`. Tests hold the template to the check |
+| 3 | A feature built from counts | The review of WS-06, issue 2; the list at the end of `LOG.md`'s entry "WS-06 IS CLOSED" |
 | 1 | What "all" the tests leaves out | The same go, point 4; `hook_set.py` |
 | 7 | A run also writes its noise features' t values | The same go, point 3, on issue 12 of the review of WS-06; `noise_file.py` |
