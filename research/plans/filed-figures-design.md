@@ -1,8 +1,13 @@
 # A design: how a feature reads company numbers, by the day each became public
 
 Written 23 Dec 2026. **Approved that night, with two changes: rule 6 for revenue,
-and the known limit on the controls. Nothing is built.** WS-01 (valuation), WS-02
-(quality) and WS-03 (debt) all need it. Coverage figures are from
+and the known limit on the controls. The go to build it came later that night, with
+rule 9 added. The items and their tags are `filed-figures-items.md`, approved the same
+night: 40 items, not the 37 below. BUILT AND CHECKED that night. The five points these
+rules did not settle were ruled on on 24 Dec 2026, and then what the checks still found:
+rules 10 to 13 below, with rule 7 made stricter. The tables were made again after each
+round. The results and the known limits are `research/reports/02b-filed-figures.md`.** WS-01 (valuation), WS-02 (quality) and WS-03
+(debt) all need it. Coverage figures are from
 `research/workstreams/phase_2/results/filings_coverage.json`; the method is the
 text of `filings_coverage.py`, committed at `789cc53` before it was run. No return
 was read and no call was made.
@@ -140,11 +145,36 @@ one's figures, unless that is already ruled "carried on".
 6. **Revenue falls back to the last full year.** Wherever twelve months of revenue
    that ended in the last 200 days can't be made, the last full year as filed is
    used, up to 400 days old, and the row is marked. It holds in every year and for
-   any cause, not for 2018 and 2019 alone. It is for revenue and no other item.
+   any cause, not for 2018 and 2019 alone. It is for revenue and no other item. A
+   current twelve months from any of its tags comes first: the stand-in is used
+   only when no tag gives one (project decision, 23 Dec 2026).
 7. **A blank stays blank.** A feature may read "no buyback line" as zero only if
    its registered definition says so, and only where the same company's operating
-   cash flow is there for the same period.
+   cash flow is there for the same period. **And only a blank without the mark**
+   (the owner, 24 Dec 2026): the table marks each item and period for which a figure
+   other than zero was filed, under any tag the item has or had, from the day it was
+   public. The helper's column `may_be_zero` holds all but the definition.
 8. **Amounts in US dollars only.** Share counts carry `one.splits`, as now.
+9. **A figure made from two others** (project decision, 23 Dec 2026, with the go to
+   build), such as revenue less cost of revenue or assets less equity, uses the
+   same period end and the same length of period for both, or is blank. It is
+   dated by the later of the two.
+10. **Two bases are blank** (the owner, 24 Dec 2026). Twelve months are blank where
+   the part of the year before had been filed again at a value over 10% from the
+   first. Only versions public by the day the figure is dated are compared: a later
+   filing never blanks an earlier day. No later tag fills the blank, and no older
+   period. Revenue alone may then use its last full year, from the same tag.
+11. **A period that ends after the day it became public is not read** (the same day).
+12. **Transition reports, a missing second version for rule 10, and gross profit's
+   thinner years 2016 to 2018 are known limits** (the same day). An entry that uses
+   gross profit gives its coverage by year, and one that uses revenue says what it
+   does with banks, whose revenue is before their interest cost.
+13. **A figure below zero is blank in a line that can never be** (the owner, later that
+   day), as for two bases. The 23 lines are `filed-figures-items.md`, Section 6. A figure
+   put together or made from one that is below zero is blank too. A figure at another
+   scale, and a new holding company's own balance sheet before its merger, are known
+   limits; an entry that uses a change in the filed share count says in its registered
+   definition what size of change it treats as blank.
 
 **One helper** in `research.lab.features` reads them for a feature: the newest
 figure of an item for every name on the view's day, and the one a year before.
@@ -161,12 +191,15 @@ repairs that flaw. **Every findings report on such an entry says so beside its
 incremental row.** The flaw in the site's score is item 2 of the Phase 4 list
 (`registry/ws-00.yaml`, `trailing_twelve_months`).
 
-**For the build to settle: two items in one figure.** Where revenue is a full
-year that stands in, a cost of revenue taken from it (rule 6 with choice 3) has to
-be of the same year. No rule above says so yet.
+**Two items in one figure**: left open when the design was approved, settled by
+rule 9. Where revenue is a full year that stands in, a cost of revenue taken from
+it (rule 6 with choice 3) is of the same year.
 
-**Its size**, from a rough count on 60 of the 1,326 sets of filings: about 1.4
-million rows, and 0.16 seconds to cut at a month.
+**Its size**: 2.62 million rows for the S&P 500 and 2.82 million for the S&P 400
+(`results/filed_figures.json`), a file for each index. Not quite half are the marks
+of rule 7. The rows are
+`research/lab/filed_figures.py`, the helper `research/lab/features/filed.py`, and the
+tables are handed over by `research/lab/feature_tables.py`.
 
 **How it would be checked**, each rule committed before its data is read
 - Tests first: a figure filed the day after is not seen; a control beside each.
@@ -176,6 +209,9 @@ million rows, and 0.16 seconds to cut at a month.
   explained by a rule above.
 - Coverage printed again from the finished table: it must match this page, but for
   revenue, which rule 6 raises.
+- Two more since 24 Dec 2026: on a sample of days the figures are built again from only
+  the filings public by then; and the most extreme values over assets are listed, and the
+  ten strangest read.
 
 ## What is not in it
 

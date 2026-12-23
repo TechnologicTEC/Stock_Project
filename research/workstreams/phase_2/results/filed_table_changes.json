@@ -1,0 +1,125 @@
+{
+  "what": "what changed between the two tables, and three counts for the report; the method is the script's own text",
+  "the_method": "\nWHAT CHANGED BETWEEN THE TABLE OF FILED FIGURES OF 23 DEC 2026 AND THE ONE OF 24 DEC, and three counts the report needs. It decides nothing and\nchanges nothing. NO RETURN IS READ, NO CALL IS MADE.\n\n  the rows        each figure (filings, item, tag, period, as a full year or not) of the two tables, the marks left out: the same; blank for\n                  two bases; gone, there for the first time, or with another value or day. Those last three are put down to a period\n                  not yet over where the company has such a fact under a tag of the figure, and else to the other change made that day:\n                  of several ways to put twelve months together the one first made public is kept, where before a year or a part given\n                  again later with its days a little off could take its place\n  every version   ruling 1 is read as every version public by the day, held to the first. How many blanks turn on that: those where the\n                  newest version alone is within 10% of the first\n  market caps     the lab's own market cap of each case of a share count that filed_slips.py shows to be wrong, in the months of the\n                  index the company was in while it was handed: how many are over ten trillion dollars or under ten million, which would say\n                  that the slip reached them\n  a narrow rule   filed_slips.py's jumps for the share counts and for assets, liabilities and equity alone, in member months\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_table_changes\n",
+  "no_return_read": true,
+  "rows": {
+    "sp500": {
+      "the same": 1366652,
+      "blank for two bases": 9171,
+      "another value or day: the way first made public": 3442,
+      "gone: a period not yet over": 46,
+      "another value or day: a period not yet over": 70
+    },
+    "sp400": {
+      "the same": 1468488,
+      "blank for two bases": 10934,
+      "gone: a period not yet over": 52,
+      "another value or day: the way first made public": 3427,
+      "another value or day: a period not yet over": 155,
+      "there for the first time: the way first made public": 1
+    }
+  },
+  "blanks_by_tag": 16815,
+  "of_them_by_a_version_that_is_not_the_newest": 247,
+  "market_caps_beside_a_wrong_share_count": 301,
+  "market_caps_out_of_all_reason": [],
+  "highest": 114612446221.98001,
+  "lowest": 1016577498.3000001,
+  "a_narrow_rule": {
+    "a jump that is shown": {
+      "shares_engine_tag": {
+        "sp500": 25,
+        "sp400": 21,
+        "companies": 12
+      },
+      "shares_cover_page": {
+        "sp500": 20,
+        "sp400": 12,
+        "companies": 12
+      },
+      "assets": {
+        "sp500": 4,
+        "sp400": 0,
+        "companies": 1
+      },
+      "liabilities": {
+        "sp500": 2,
+        "sp400": 0,
+        "companies": 1
+      },
+      "equity": {
+        "sp500": 10,
+        "sp400": 0,
+        "companies": 3
+      }
+    },
+    "a jump that is not": {
+      "shares_engine_tag": {
+        "sp500": 66,
+        "sp400": 52,
+        "companies": 27
+      },
+      "shares_cover_page": {
+        "sp500": 49,
+        "sp400": 28,
+        "companies": 24
+      },
+      "assets": {
+        "sp500": 9,
+        "sp400": 9,
+        "companies": 7
+      },
+      "liabilities": {
+        "sp500": 2,
+        "sp400": 1,
+        "companies": 2
+      },
+      "equity": {
+        "sp500": 28,
+        "sp400": 9,
+        "companies": 13
+      }
+    },
+    "shown and no jump": {
+      "shares_engine_tag": {
+        "sp500": 40,
+        "sp400": 30,
+        "companies": 18
+      },
+      "shares_cover_page": {
+        "sp500": 0,
+        "sp400": 0,
+        "companies": 0
+      },
+      "assets": {
+        "sp500": 4,
+        "sp400": 0,
+        "companies": 1
+      },
+      "liabilities": {
+        "sp500": 0,
+        "sp400": 0,
+        "companies": 0
+      },
+      "equity": {
+        "sp500": 7,
+        "sp400": 2,
+        "companies": 3
+      }
+    }
+  },
+  "a_narrow_rule_in_all": {
+    "a jump that is shown": {
+      "sp500": 61,
+      "sp400": 33
+    },
+    "a jump that is not": {
+      "sp500": 154,
+      "sp400": 99
+    },
+    "shown and no jump": {
+      "sp500": 51,
+      "sp400": 32
+    }
+  }
+}

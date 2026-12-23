@@ -10377,3 +10377,103 @@ member taken out stays in the registry and still counts as a test.
 
 **The Phase 4 list** holds the skipped quarter as item 2,
 `trailing_twelve_months`, since 3 Dec 2026. It still holds 19 items.
+
+## 2026-12-23 (THE FILED FIGURES, from 10:26pm: the go to build, rule 9, and the item list; no table built)
+
+**Project decisions**
+- The filed-figures design is to be built as approved: the three tables, the helper
+  and the checks it lists. Nothing else on the list is built with it.
+- Rule 9, added: "a figure made from two others, such as revenue less cost of revenue
+  or assets less equity, uses the same period end and the same length of period for
+  both, or is blank. It is dated by the later of the two."
+- The item list is settled by the owner before the tables are built in full.
+
+**Measured for that list**, each method committed before its count: whether the tags
+of an item agree (`filed_items_tags.py`, `d5d9dd6`), and what the changes suggested
+would do (`filed_items_proposals.py`, `b82e6da`). The figures, and the four points
+that wait, are in `research/plans/filed-figures-items.md`. The approved lists of tags
+stand until the owner answers.
+
+## 2026-12-24 (THE FILED FIGURES BUILT, from 23 Dec 11:21pm: the answers on the item list; what was built; what the checks found)
+
+**Project decisions**, on the item list: "All 12 changes and all four points are approved
+as suggested, with these additions":
+1. Three more items, `short_term_borrowings`, `current_debt_all` and
+   `long_term_debt_total`. The last is made from its two parts, both without leases or
+   both with, if that passes a rule committed first: "If it fails, the item is its own
+   tag alone, and you tell me." It failed (`filed_debt_total.json`).
+2. "A current twelve months from any of its tags comes before a full year that stands
+   in. The fallback is used only when no tag gives a current figure."
+3. An older period from the first tag is counted and nothing is changed for it.
+4. The finished coverage is shown by year beside the old page.
+5. "An entry that uses the level of interest_expense, short_term_investments or
+   receivables gives the share of its values that came from each tag."
+
+**Built.** `research/lab/filed_figures.py` (the items and the arithmetic),
+`research/lab/features/filed.py` (the helper), three names more in
+`research/lab/feature_tables.py`, and the files under `panels/phase2`, held to
+`results/filed_figures.json`. The skill's row "Market cap: no" is gone: the lab's own are
+now handed over. `one.pit`, the engine, the controls and the baseline did not change.
+
+**Found**: five points no rule settles, `research/reports/02b-filed-figures.md`, Section 5.
+No rule was changed for any of them.
+
+## 2026-12-24 (THE FIVE POINTS on the filed figures: ruled on, built, checked; six wrong figures no rule covers)
+
+**Project decisions**: "All five points of report 02b, Section 5, are approved as
+suggested, with these additions":
+1. "Two bases. Only versions public by the day the figure is dated are compared: a later
+   filing never blanks an earlier day. Where the figure is blanked, no later tag fills it.
+   Revenue alone may use its last full year, from the same tag. Count how often there is no
+   second version to compare, by item, and state it as a known limit."
+2. "A period that ends after the day it became public is not read."
+3. "Words only: the meaning of a bank's revenue goes in the skill. An entry that uses
+   revenue says what it does with banks."
+4. "The mark on a blank also uses only what was public by that day. A feature may read as
+   zero only a blank without the mark, and only where its registered definition says so."
+5. "Transition reports are a known limit."
+
+And: "The dropped goods-only cost tag stays dropped. Gross profit's thinner years, 2016 to
+2018, are a known limit: an entry that uses it gives its coverage by year." Two checks were
+added, no lookahead and what is still extreme.
+
+**Built.** `research/lab/filed_figures.py` (`two bases` rows, the marks, `DROPPED`), the
+helper's column `may_be_zero`, the skill's words, and the tables made again. The files of 23
+Dec are kept as `_run1`.
+
+**Read by the lead, for the owner to strike**: "versions" are all those public by the day,
+not the newest alone (247 of 16,815 blanks turn on it); a blanked figure is not filled by an
+older period of its own tag either; and gross profit does not follow a blanked revenue to
+its last full year.
+
+**Put right with them**: of several ways to put twelve months together, the one first made
+public is kept. Before, a later filing could take its place.
+
+**Found**: slips in the filings that no rule covers, report 02b, Section 6, with their size and
+what is suggested. No rule was made for them.
+
+## 2026-12-24 (THE LAST ROUND on the filed figures: a figure below zero; the known limits)
+
+**Project decisions**: "A is approved as a rule. B and C are known limits. Your three readings
+of point 1 stand. In addition:
+1. Before A is built, commit the list of items it covers. Only lines that can never be below
+   zero are on it. Revenue, income, tax, cash flow, equity and retained earnings are not. A
+   figure made from a blanked one is blank too.
+2. For B, an entry that uses a change in the filed share count says in its registered
+   definition what size of change it treats as blank. Put that in the skill.
+3. Give the share of member months B touches, by item, in report 02b."
+
+And: "This is the last round. Bring me only a check that fails, or a wrong figure above the
+materiality line. Anything smaller is a known limit, written down without asking."
+
+A is a figure below zero, B a figure at another scale, C a new holding company's own balance
+sheet before its merger.
+
+**Settled by the lead, for the owner to strike** (`plans/filed-figures-items.md`, Section 6,
+`2e6cdc4`): the 23 lines; depreciation, debt due in a year and all current debt left off,
+since each can rightly be below zero; "made from a blanked one" takes in the pieces of a twelve
+months; and, since a filed figure moves no price, a kind of wrong figure is brought to the
+owner where it touches more than 1% of an index's member months in any one item. None does.
+
+**Built.** `NEVER_BELOW_ZERO` in `research/lab/filed_figures.py`, the skill's "Below zero" and
+"Another scale", and the tables made again. The files before them are kept as `_run2`.

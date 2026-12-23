@@ -563,6 +563,34 @@ def test_the_labs_own_tables_name_the_record_of_the_sic_codes(tmp_path, monkeypa
     monkeypatch.setenv("RESEARCH_DATA_ROOT", str(tmp_path))
 
     assert run_settings.default_tables("sp400")["feature_tables_result"] == feature_tables.RESULT
+    assert run_settings.default_tables("sp400")["filed_result"] == feature_tables.FILED_RESULT
+    assert run_settings.default_tables("sp400")["filed_folder"] == tmp_path / "panels" / "phase2"
+
+
+def test_the_settings_hand_the_filed_figures_by_name(tmp_path):
+    """The three tables of 23 Dec 2026: two from the filed folder, and the market caps from the universe table."""
+    from datetime import date as day
+
+    got = _with_the_labs_tables(tmp_path)
+    folder, record = tmp_path / "phase2", tmp_path / "filed_figures.json"
+    folder.mkdir()
+    rows = {"filed_figures": [{"date": day(2021, 11, 1), "filings": "1", "item": "assets", "tag": "Assets", "period_end": day(2021, 9, 30),
+                               "kind": "balance", "value": 5.0}],
+            "filed_for": [{"date": GRID[label].as_of, "key": "AAA", "filings": "1"} for label in LABELS]}
+    named = {}
+    for name, found in rows.items():
+        path = folder / f"{name}_sp500.parquet"
+        pd.DataFrame(found).to_parquet(path)
+        named[name] = {"sp500": {"file": path.name, "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}}
+    record.write_text(json.dumps(named), encoding="utf-8")
+    with pytest.raises(ValueError, match="name no"):
+        got.lab_tables("filed_figures")                                                          # settings that name no such folder
+    got = dataclasses.replace(got, filed_folder=folder, filed_result=record)
+
+    tables = got.lab_tables("filed_figures", "filed_for", "market_caps")
+
+    assert {name: tables[name].to_dict("records") for name in rows} == rows
+    assert list(tables["market_caps"].columns) == ["date", "key", "market_cap"]
 
 
 def test_a_run_may_still_pass_spy_closes_and_factors_of_its_own(tmp_path):

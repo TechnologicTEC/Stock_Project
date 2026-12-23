@@ -276,8 +276,52 @@ def test_one_table_says_everything_a_feature_is_handed_and_what_it_is_not():
         assert f'view.table("{name}")' in table, name
     assert "WS00-L1" in table and "dividends are in it" in table
     not_handed = [row for row in table.splitlines() if row.startswith("|") and row.split("|")[2].strip() == "no"]
-    for word in ("volume", "Dividends", "sector", "Market cap", "French factors", "return"):
+    for word in ("volume", "Dividends", "sector", "French factors", "return"):
         assert any(word in row for row in not_handed), word
+    assert not any("Market cap" in row for row in not_handed)               # the lab's own are handed over since 23 Dec 2026
+
+
+def test_the_table_names_every_item_of_the_filed_figures_and_both_meanings_of_the_ten_that_have_two():
+    """The owner, 23 Dec 2026: "The ten kept as they are: write both meanings in the skill's table." Held to the code."""
+    from research.lab import filed_figures
+
+    table = _handed()
+    assert f"{len(filed_figures.ITEMS)} items" in table and "`filed.figures(view, " in table and "`filed.market_caps(view)`" in table
+    for item in filed_figures.ITEMS:
+        assert item in table, item
+    assert len(filed_figures.MEANINGS) == 10
+    for item, meanings in filed_figures.MEANINGS.items():
+        row = next(row for row in table.splitlines() if row.startswith(f"| {item} |"))
+        for tag, meaning in meanings.items():
+            assert f"`{tag}`: {meaning}" in row, (item, tag)
+
+
+def test_the_skill_says_when_a_report_gives_each_tags_share_and_that_the_controls_skip_a_quarter():
+    from research.lab import filed_figures
+
+    table = _handed()
+    said = next(part for part in table.split("\n\n") if "share of its values that came from each tag" in part)
+    assert all(item in said for item in filed_figures.SAY_THE_TAGS) and "filed.share_by_tag" in said
+    assert "a blank is not a zero" in table.lower() and "four controls" in table and "fourth quarter" in table
+
+
+def test_the_skill_says_what_the_rulings_on_the_filed_figures_ask_of_an_entry():
+    """The owner, 24 Dec 2026, on report 02b, Section 5: points 1, 3 and 4, and gross profit's thinner years."""
+    from research.lab.features import filed
+
+    paragraphs = [" ".join(part.split()) for part in _handed().split("\n\n")]
+    bank = next(part for part in paragraphs if "bank's revenue" in part.lower())
+    assert "before its interest cost" in bank and "says what it does with banks" in bank
+    zero = next(part for part in paragraphs if part.startswith("**A blank is not a zero.**"))
+    assert "may_be_zero" in filed.COLUMNS and "may_be_zero is True" in zero and "only if the registered definition says so" in zero
+    bases = next(part for part in paragraphs if part.startswith("**Two bases.**"))
+    assert "over 10%" in bases and "no later tag" in bases and "Revenue alone" in bases
+    gross = next(part for part in paragraphs if "gross_profit gives its coverage by year" in part)
+    assert "2016 to 2018" in gross
+    below = next(part for part in paragraphs if part.startswith("**Below zero.**"))
+    assert "research.lab.filed_figures.NEVER_BELOW_ZERO" in below and "revenue, income, tax" in below
+    scale = next(part for part in paragraphs if part.startswith("**Another scale.**"))
+    assert "a change in the filed share count says in its registered definition what size of change it treats as blank" in scale and "filed.market_caps" in scale
 
 
 def test_the_filed_figures_the_table_names_are_the_ones_the_engine_gives():
@@ -291,6 +335,7 @@ def test_the_filed_figures_the_table_names_are_the_ones_the_engine_gives():
 def test_step_6_says_how_the_labs_own_tables_are_asked_for():
     step = _step(6)
     assert 'settings.lab_tables("sic_codes", "spy_closes")' in step and "need no request" in step
+    assert 'settings.lab_tables("filed_figures", "filed_for", "market_caps")' in step
 
 
 def test_the_older_places_that_were_only_words_say_what_the_code_does():

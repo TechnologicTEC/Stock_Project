@@ -1926,6 +1926,82 @@ his words): the five points.
 **Blockers**
 - None.
 
+## 2026-12-23 · Lead · THE FILED FIGURES, THE ITEM LIST: rule 9 added; whether an item's tags agree, measured; 12 of the 37 items suggested for a change. No table is built. STOPPED for the owner's answer (from 10:26pm NZ, from the clock)
+
+**Project decisions** (`CHANGELOG.md`, 2026-12-23, "THE FILED FIGURES")
+- The go to build the design. Rule 9: a figure made from two others is of one
+  period, or is blank, and is dated by the later.
+
+**Done** (branch `lead/filed-figures`)
+- `d5d9dd6` rule 9 in the design, and the method of the first count, before it ran.
+  The hook: 2,603 passed, 3 skipped, 4 min 34 s.
+- `b82e6da` the first result, and the method of the second, before it ran. The hook:
+  2,613 passed, 3 skipped, 3 min 38 s.
+- The commit that holds this line: the second result, the list
+  (`plans/filed-figures-items.md`), the hand-over.
+
+**Numbers** (`filed_items_tags.json`, `filed_items_proposals.json`)
+- 15 items have one tag. In all 22 with more, the tags differ by the flag set before
+  looking, so the flag sorted nothing. The definitions did.
+- Revenue with the total first is off by over 1% in 10.9% of the periods that can be
+  checked, against 19.1% on the list as it stands.
+
+**Failed, by rules set before looking**
+- Debt due in a year as maturing debt plus short-term borrowings: 51.8% off. Not put
+  forward.
+- Keeping `SalesRevenueGoodsNet` (19.2% off, 11 companies) and `CostOfGoodsSold`
+  (14.8% off): both are suggested for dropping.
+
+**Not done**
+- The three tables, the helper, the checks and the skill's table: after the answer.
+
+**Waiting on the owner**
+- Four points: Section 4 of the item list.
+
+**Blockers**
+- None.
+
+## 2026-12-24 · Lead · THE FILED FIGURES ARE BUILT: 40 items, three tables, the helper; they follow the approved rules in all 3,654,120 figures read twice; five points the rules don't settle, two of them wrong figures. STOPPED for the owner's rulings (23 Dec 11:21pm to 24 Dec 12:14am NZ, from the clock)
+
+**Project decisions** (`CHANGELOG.md`, 2026-12-24)
+- The 12 changes and the four points approved as suggested, with five additions.
+
+**Done** (branch `lead/filed-figures`)
+- `2d3ba6c` the approvals, and the test of the made debt total before it ran. The
+  hook: 2,620 passed, 3 skipped, 3 min 22 s.
+- `ffed252` the items, the table maker, the helper, the lab's three new tables, the
+  skill's table; and the method and pass rule of each check, before any table was
+  made. 2,702 passed, 3 skipped, 3 min 33 s.
+- `19bdeb2` the tables' record, the results, and the method that measures what they
+  left open. 2,705 passed, 3 skipped, 4 min 8 s.
+- The commit that holds this line: that measure, `reports/02b-filed-figures.md`, the
+  design, the hand-over.
+
+**Numbers** (`reports/02b-filed-figures.md` names each file)
+- Gross profit over assets is covered in 55.0% and 55.5% of member months, against 58.3%
+  and 57.3% on the old page. The loss is all in 2016 to 2018.
+
+**Failed, or not as it should be**
+- All long-term debt made from its two parts: 15.5% off, against a line of 10%. The
+  item is its own tag alone.
+- The baseline's compare: every score figure is equal, and its rule does not pass. The
+  lead's rule named a baseline from before the pin moved. The rule is not changed.
+- Check 2's code put two negative revenues down to rule 2. They were found by reading
+  its largest ones, and are point 1.
+- The tests of the three check scripts were written after the scripts. Each was then
+  seen to fail with its function blanked.
+- The hook took 5 min 1 s at `20b7645` on 23 Dec, one second over the line.
+
+**Not done**
+- Nothing is changed for the five points.
+
+**Waiting on the owner**
+- The five points: Section 5 of the report. No entry is to use the tables before the
+  first three are ruled on.
+
+**Blockers**
+- WS-01, WS-02 and WS-03 wait for those rulings.
+
 ## 2026-12-24 · Lead · WS-06 IS CLOSED: 13 price signals, none shown; the branch and its report checked, the notes on papers put right (written from 12:08am NZ, from the clock)
 
 - **The result.** All 13 entries ran once in each index, and every one is "not
@@ -1962,6 +2038,94 @@ his words): the five points.
   growth 0.142, not 0.143; "23%" by the recorded months is safer as "23% to 26%".
   Its guess about the order of the months is supported by the review.
 - WS-06's own hand-over and log still name the moved note's old place.
+
+**Waiting on the owner**
+- The push of this branch, its pull request and its merge.
+
+**Blockers**
+- None.
+
+## 2026-12-24 · Lead · THE FIVE POINTS on the filed figures are ruled on, built and checked, and the tables made again; six of the ten strangest figures left are wrong and no rule covers them. STOPPED for the owner's answer (first commit 8:48am, written from 9:46am NZ, from the clock)
+
+**Project decisions** (`CHANGELOG.md`, 2026-12-24, "THE FIVE POINTS")
+- All five as suggested, with additions; the goods-only cost tag stays dropped; gross
+  profit's thinner years are a known limit.
+
+**Done** (branch `lead/filed-figures`)
+- `1dbdf0a`, `0dc136f` GitHub's `main` merged, WS-06 in it; both log entries kept. The first
+  try at the merge was refused by the hook on one test: the registry check finds a
+  workstream's reports uncommitted while a merge is unfinished. It was made in two steps
+  instead, to the same files, and the hook passed on them: 2,963 passed, 3 skipped, 3 min
+  51 s. No check was changed.
+- `4a8d3d7` the rulings, tests first; the three checks brought up to them; the two new
+  checks and the baseline's rule, before any table was made. 3,013 passed, 3 skipped, 3 min
+  44 s.
+- `8e0360a` the record and the results of the first table kept as `_run1`. 3,013 passed, 3
+  skipped, 3 min 40 s.
+- `ea0196e` the new tables' record, the results, and the method that measures the slips,
+  before it ran. 3,021 passed, 3 skipped, 4 min.
+- The commit that holds this line: that measure, what changed between the two tables,
+  report 02b, the design, the hand-over.
+
+**Numbers** (`reports/02b-filed-figures.md` names each file)
+- Checks 1, 2 and 4 pass, check 3 gives what it gave, and the baseline passes its rule.
+- Of the ten strangest figures over assets, six are slips in the filings. Below zero in a
+  line that cannot be: 894 and 644 figures. At another scale, shown by another filing or
+  the next period: 657 and 448 at least.
+
+**Failed, or not as it should be**
+- Check 5: a figure is wrong and no rule covers it. The work stopped there, as asked.
+- The first table had a small lookahead: a year given again later with its days a little
+  off could take the earlier figure's place. Found by a new test, and put right under the
+  rule that the first made public is kept. 6,870 of 2.86 million figures changed.
+- The tests of the two new checks and of the last two measures passed at their first run,
+  since each was written with its script. Each was then seen to fail with its function
+  blanked. One part of the first measure made no test fail, and was given one.
+- Checks 1 and 5 take nine and eight minutes.
+
+**Not done**
+- No rule was made or changed for the slips. The branch is not ready to push.
+- The list "For the next lead session" in the entry above, on WS-06, is left as it is and
+  still waits.
+
+**Waiting on the owner**
+- Section 6 of the report: A, B and C.
+
+**Blockers**
+- WS-01, WS-02 and WS-03 wait for that answer.
+
+## 2026-12-24 · Lead · THE FILED FIGURES ARE DONE: a figure below zero is blank in the 23 lines that can never be; the tables made a third time; every check and the baseline pass; what is left wrong is written down as known limits (first commit 10:01am, written from 10:32am NZ, from the clock)
+
+**Project decisions** (`CHANGELOG.md`, 2026-12-24, "THE LAST ROUND")
+- A is a rule, for lines that can never be below zero. B and C are known limits. The lead's
+  three readings of point 1 stand. This is the last round.
+
+**Done** (branch `lead/filed-figures`)
+- `2e6cdc4` the list of the 23 lines, how the ruling is read, and what would be brought to the
+  owner, before anything was built. 3,023 passed, 3 skipped, 2 min 51 s.
+- `6aba6dc` the rule, tests first; the skill's words; the checks' texts and the baseline's
+  rule; the earlier files kept as `_run2` and `_run1`. 3,043 passed, 3 skipped, 3 min 49 s.
+- The commit that holds this line: the new tables' record, the results, report 02b, the
+  design, the hand-over.
+
+**Numbers** (`reports/02b-filed-figures.md` names each file)
+- Checks 1, 2 and 4 pass, check 3 gives what it gave, the baseline passes its rule.
+- The rule blanks 1,114 and 690 figures. shares_sold loses most: 1.21% and 1.00% of member
+  months, more than the 0.81% and 0.66% measured before the ruling, because a figure made from
+  a piece below zero is blank too.
+- A figure at another scale touches at most 0.16% of member months in any item.
+
+**Written down without asking**, each under 1% of member months
+- A wrong sign in a line that can be below zero: the New York Times's debt due in a year,
+  minus 254 million, is one of the ten strangest.
+- Hill-Rom's balance sheet, in millions as if in dollars.
+
+**Failed, or not as it should be**
+- Nothing failed.
+
+**Not done**
+- The list "For the next lead session" in the entry "WS-06 IS CLOSED", above, is left as it
+  is and still waits.
 
 **Waiting on the owner**
 - The push of this branch, its pull request and its merge.

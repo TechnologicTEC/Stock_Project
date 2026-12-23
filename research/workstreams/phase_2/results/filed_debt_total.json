@@ -1,0 +1,48 @@
+{
+  "what": "long-term debt made from its two parts, held to LongTermDebt as filed; the method is the script's own text",
+  "no_return_read": true,
+  "the_rule": {
+    "most_off_by_over_1_percent": 10.0,
+    "fewest_companies": 20
+  },
+  "passes": false,
+  "held_to_the_filed_total": {
+    "as used": {
+      "companies": 691,
+      "periods": 10228,
+      "off_by_over_1_percent": 15.5,
+      "off_by_over_10_percent": 4.8,
+      "other_is_larger": 9.0,
+      "other_is_smaller": 6.5,
+      "companies_mostly_off": 131
+    },
+    "LongTermDebtNoncurrent plus LongTermDebtCurrent": {
+      "companies": 590,
+      "periods": 8849,
+      "off_by_over_1_percent": 12.0,
+      "off_by_over_10_percent": 3.8,
+      "other_is_larger": 5.9,
+      "other_is_smaller": 6.1,
+      "companies_mostly_off": 84
+    },
+    "LongTermDebtAndCapitalLeaseObligations plus LongTermDebtAndCapitalLeaseObligationsCurrent": {
+      "companies": 224,
+      "periods": 1986,
+      "off_by_over_1_percent": 37.0,
+      "off_by_over_10_percent": 9.7,
+      "other_is_larger": 27.9,
+      "other_is_smaller": 9.1,
+      "companies_mostly_off": 84
+    }
+  },
+  "covered_at_200_days": {
+    "own": {
+      "sp500": 46.2,
+      "sp400": 44.2
+    },
+    "with the made": {
+      "sp500": 69.2,
+      "sp400": 63.9
+    }
+  }
+}
