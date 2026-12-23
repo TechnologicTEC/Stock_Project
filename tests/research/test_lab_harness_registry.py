@@ -1536,11 +1536,39 @@ def test_the_sp400s_headline_table_gives_no_verdict_and_its_json_stays_as_it_is(
     text = harness.markdown(report)
     rows = _headline_rows(text)
 
-    assert {row["Clears the bar"] for row in rows.values()} == {"no verdict"}
+    assert rows["21 trading days"]["Clears the bar"] == rows["252 trading days"]["Clears the bar"] == "no verdict"
     got = report["by_horizon"][21]["ic"]
     assert rows["21 trading days"]["Noise bar"] == f"{got['both_bars']['noise_bar']:.2f}"
     assert got["significant"] is got["both_bars"]["clears_both"]                              # the JSON is not changed
-    assert "In the S&P 400's report this table gives no verdict" in text
+    assert "In the S&P 400's report this table gives no verdict at 21 trading days" in text
+
+
+def test_the_sp400s_first_table_says_which_longer_holds_have_a_verdict_and_where_it_is(folder):
+    """WS-06's place 9 (settled 23 Dec 2026): 63 and 126 trading days are judged, in the table "Both bars" further down, and the
+    first table read as if nothing in the report were."""
+    config = _config(VALIDATION, folder, universe="sp400")
+    report = harness.evaluate(_noise(), config)
+    text = harness.markdown(report)
+    rows, both = _headline_rows(text), text.split("### Both bars", 1)[1].split("\n### ", 1)[0]
+
+    judged = [hold for hold in (63, 126, 252) if (report["by_horizon"][hold]["ic"].get("non_overlapping") or {}).get("both_bars")]
+    assert judged == [63, 126]
+    assert [rows[f"{hold} trading days"]["Clears the bar"] for hold in judged] == ["a verdict, below"] * 2
+    assert "63 and 126 trading days have a verdict, by both bars on the fixed offset: it is in the table \"Both bars\", below" in text
+    for hold in judged:                                              # and it is there, "yes" or "no"
+        row = next(line for line in both.splitlines() if line.startswith(f"| {hold} | the fixed offset"))
+        assert row.rsplit("|", 2)[1].strip() == ("yes" if report["by_horizon"][hold]["ic"]["non_overlapping"]["both_bars"]["clears_both"] else "no")
+
+    bare = copy.deepcopy(report)                                     # the control: a report with no verdict at them says nothing of one
+    for hold in judged:
+        bare["by_horizon"][hold]["ic"]["non_overlapping"].pop("both_bars")
+    assert "a verdict, below" not in harness.markdown(bare) and "have a verdict, by both bars" not in harness.markdown(bare)
+
+
+def test_the_sp500s_first_table_is_as_it_was(folder):
+    text = harness.markdown(harness.evaluate(_noise(), _config(VALIDATION, folder)))
+
+    assert _headline_rows(text)["63 trading days"]["Clears the bar"] == "no verdict" and "a verdict, below" not in text
 
 
 def test_the_markdown_of_a_tier_b_entry_names_half_a_percent(folder):

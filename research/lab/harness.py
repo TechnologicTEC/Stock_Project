@@ -1345,8 +1345,18 @@ _IC_HEAD = ("| | Mean IC | t | Newey-West t | Dates | Independent dates | Bar (S
 # Student's bar, so that "yes" can be read as both bars.
 _HEADLINE_HEAD = ("| | Mean IC | t | Newey-West t | Dates | Independent dates | Bar (Student's t) | Noise bar | Share positive | IC-IR a year "
                   "| Clears the bar |\n|---|---|---|---|---|---|---|---|---|---|---|")
-SP400_HEADLINE_NO_VERDICT = ("In the S&P 400's report this table gives no verdict: the verdict at the registered tier is the S&P 500's "
-                             "alone (PROGRAM.md Section 6.4), and the S&P 400's clause is above")
+SP400_HEADLINE_NO_VERDICT = ("In the S&P 400's report this table gives no verdict at {step} trading days: the verdict at the registered tier is the "
+                             "S&P 500's alone (PROGRAM.md Section 6.4), and the S&P 400's clause is above")
+# WS-06's place 9 (project decision, 23 Dec 2026; built 24 Dec 2026): the longer holds are judged in either index, and the S&P 400's
+# first table says so. Until then it read as if nothing in that report were.
+SP400_VERDICT_BELOW = "a verdict, below"
+SP400_LONGER_HOLDS = ("{holds} trading days have a verdict, by both bars on the fixed offset: it is in the table \"Both bars\", below, and is not "
+                      "part of a tier's rule")
+
+
+def _longer_holds_judged(report: dict) -> list:
+    """The holds longer than the step that this report gives a verdict at: those whose fixed offset is held to both bars."""
+    return [hold for hold, got in report["by_horizon"].items() if (got["ic"].get("non_overlapping") or {}).get("both_bars")]
 
 
 def _apart_lines(report: dict, holds: list) -> list[str]:
@@ -1554,10 +1564,13 @@ def markdown(report: dict) -> str:
         lines += [said + ".", ""]
     sp400s = report.get("the_sp400s_clause") is not None       # a registry run in the S&P 400: no verdict at the tier
     lines += ["## 1 and 2. Mean rank IC", "", _HEADLINE_HEAD]
+    judged = _longer_holds_judged(report) if sp400s else []
     for horizon, got in report["by_horizon"].items():
-        lines.append(_ic_row(f"{horizon} trading days", got["ic"], noise_column=True, no_verdict=sp400s))
+        row = _ic_row(f"{horizon} trading days", got["ic"], noise_column=True, no_verdict=sp400s)
+        lines.append(row.removesuffix(f" {NO_VERDICT} |") + f" {SP400_VERDICT_BELOW} |" if horizon in judged else row)
     if sp400s:
-        lines += ["", f"{SP400_HEADLINE_NO_VERDICT}."]
+        lines += ["", f"{SP400_HEADLINE_NO_VERDICT.format(step=report['the_sp400s_clause']['hold'])}."
+                      + (f" {SP400_LONGER_HOLDS.format(holds=' and '.join(map(str, judged)))}." if judged else "")]
     lines += _price_only_lines(report.get("price_only_headline"))
     held_back =(report.get("calibration") or {}).get("not_calibrated_holds") or []
     if held_back:
