@@ -1,0 +1,20 @@
+{
+  "what_it_is": "the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it (the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")",
+  "entry": "WS06-HIGH52",
+  "index": "sp400",
+  "run": 1,
+  "commit": "c4407ca0eb0e2ae8a1c8368789c8f2c58cba1514",
+  "registered": {
+    "id": "WS06-HIGH52",
+    "file": "ws_06.yaml",
+    "block": "questions",
+    "status": "pre-registered",
+    "tier": "A",
+    "predicted_sign": 1,
+    "noise_seed": 6000104,
+    "harness_check": false,
+    "commit": "c4407ca0eb0e2ae8a1c8368789c8f2c58cba1514"
+  },
+  "report": "research/workstreams/ws_06/results/WS06-HIGH52_sp400.json",
+  "started_utc": "2026-12-23T05:53:32+00:00"
+}
