@@ -50,6 +50,7 @@ Why it is built the way it is: `ADR-001-factor-lab.md`.
 | `harness.py` | The harness: `evaluate(feature, config)` puts one feature through every metric of `PROGRAM.md` Section 6.2 and gives one report; `write` saves it as JSON and Markdown, never over an earlier one |
 | `registry.py` | The registry check: each registry file's shape, the noise seed's rules, and the program's count of tests |
 | `run_settings.py` | A run's settings for either index: its months, members, loader, sectors and market caps |
+| `feature_tables.py` | The two tables the lab gives a feature ready made, each held to its hash: SIC codes, and SPY's closes |
 | `controls.py` | The four controls a feature's incremental IC is measured beyond, read from the control table held to its hash |
 | `stats.py` | The statistics of Section 6.2 |
 | `placebo.py` | The noise bar: the \|t\| that a share of noise features are beyond, on the same names, months and returns |

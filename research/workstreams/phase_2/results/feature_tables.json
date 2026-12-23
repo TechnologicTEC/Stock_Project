@@ -1,0 +1,43 @@
+{
+  "what_it_is": "The record that holds the lab's SIC codes to a file (the owner, 23 Dec 2026, his ruling 7 on WS-06's places: \"The lab gives\nfeatures two ready-made tables, each held to its hash: SIC codes, and SPY's closes\"). Run once, by the lead.\n\nWHY IT IS NEEDED. SPY's closes are already held to the hashes of phase-1/results/spy_series.json. The SIC codes are a column\nof the lab's two universe tables, and no committed file named those by a hash.\n\nTHE CHECK. The files are taken as the ones the lab's settings were checked on (12 Dec 2026,\nphase-1/results/run_settings_check.json) if they hold as many rows with a sector and with a market cap as that result\ncounted, in both indexes. If a count differs nothing is written. (The lead had looked at the sector counts and the two hashes by\nhand before writing this, and the counts agreed: it is a record with a guard, not a blind test.) It also counts what a feature\nwill be handed: the member months with a code and without one.\n\nIt reads no price and no return, and makes no call.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.feature_tables_record\n",
+  "sic_codes": {
+    "sp500": {
+      "file": "universe_sp500.parquet",
+      "sha256": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb",
+      "rows": 66547,
+      "rows_with_a_code": 66400,
+      "in_the_months_a_feature_is_measured_on": {
+        "rows": 50953,
+        "with_no_code": 147
+      },
+      "counts_now": {
+        "universe_rows_with_a_sector": 66400,
+        "universe_rows_with_a_market_cap": 64268
+      },
+      "counts_of_12_dec_2026": {
+        "universe_rows_with_a_sector": 66400,
+        "universe_rows_with_a_market_cap": 64268
+      },
+      "the_counts_are_the_same": true
+    },
+    "sp400": {
+      "file": "universe_sp400.parquet",
+      "sha256": "7b325239236baf2b846866965ba8a4c188e8641016ac762832440342f0853b34",
+      "rows": 52800,
+      "rows_with_a_code": 52546,
+      "in_the_months_a_feature_is_measured_on": {
+        "rows": 40400,
+        "with_no_code": 202
+      },
+      "counts_now": {
+        "universe_rows_with_a_sector": 52546,
+        "universe_rows_with_a_market_cap": 50921
+      },
+      "counts_of_12_dec_2026": {
+        "universe_rows_with_a_sector": 52546,
+        "universe_rows_with_a_market_cap": 50921
+      },
+      "the_counts_are_the_same": true
+    }
+  }
+}

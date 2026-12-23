@@ -75,7 +75,7 @@ from typing import Callable
 import numpy as np
 import pandas as pd
 
-from research.lab import calendar, locks, placebo, registry, results, returns, stats, working_copy
+from research.lab import calendar, feature_tables, locks, placebo, registry, results, returns, stats, working_copy
 from research.lab import controls as control_table      # under this name: `evaluate` has a local called controls
 from research.lab.features import existing
 from research.lab.features.interface import Feature, Panel
@@ -451,7 +451,8 @@ _DEFAULTS = {field.name: field.default for field in dataclasses.fields(Config)}
 # value (the months, which must be months_in(); the control result), and the module's own where the settings hold none
 # (the four holds in order, the step of 21, the minimum of names, no registry folder and no lock file passed). The panel
 # must be the settings'
-# members for those months, with no source or the lab's own. Its tables are the feature's own data (Section 6.1). The
+# members for those months, with no source or the lab's own. Its tables are the feature's own data (Section 6.1), but for the
+# lab's two (research.lab.feature_tables), which must be the lab's own, value for value (the owner, 23 Dec 2026). The
 # noise settings are the registry entry's (BY_HAND), the freeze the recorded one, and the stamp the run's own. Each of
 # Config's settings is in exactly one of those lists; a test holds it so.
 THE_LABS_OWN = ("settings", "panel", "months", "trading_days", "load_name", "horizons", "step", "min_names", "sectors", "market_caps",
@@ -523,9 +524,26 @@ def _read_from_the_files(config: "Config") -> tuple["Config", list[str]]:
     wrong = run_settings.differs(config.settings, fresh)
     if wrong:
         return config, wrong
+    tables = dict(config.panel.tables)
+    for name in (name for name in feature_tables.NAMES if name in tables):       # the lab's two, made again here (the owner, 23 Dec 2026)
+        ours = fresh.lab_table(name).frame
+        if not tables[name].equals(ours):
+            wrong.append(f"the table {name} (not the lab's own: pass settings.lab_tables({name!r}), or give a table of your own another name)")
+        tables[name] = ours
+    if wrong:
+        return config, wrong
     source = None if config.panel.source is None else fresh.source()
-    made = fresh.config(fresh.months_in(), purpose=NEW_FEATURE, source=source, tables=dict(config.panel.tables))
+    made = fresh.config(fresh.months_in(), purpose=NEW_FEATURE, source=source, tables=tables)
     return dataclasses.replace(made, freeze=config.freeze), []
+
+
+def _labs_tables(config: "Config") -> list[dict]:
+    """What the report says of each of the lab's two tables a new feature's run was handed (the owner, 23 Dec 2026: "each held to
+    its hash ... The SIC table carries limit WS00-L1 into the report"): its name, file, hash, rows and known limit. []
+    where it was handed neither, and for a run of the existing score."""
+    if config.purpose != NEW_FEATURE:
+        return []
+    return [dict(config.settings.lab_table(name).about) for name in feature_tables.NAMES if name in config.panel.tables]
 
 
 def _refuse_the_settings(name: str, wrong: list[str]) -> None:
@@ -1091,6 +1109,7 @@ def evaluate(feature: Feature, config: Config) -> dict:
               "missing_values": "a name with no value is left out of every figure and counted under coverage; nothing is filled in",
               "run": config.run, "working_copy": copy, "by_horizon": {}}
     report["membership_table"] = _membership_table(config)
+    report["the_labs_tables"] = _labs_tables(config)
     from_the_table = isinstance(config.controls, control_table.FromTheTable)
     report["controls"] = {"names": list(config.controls), "from_the_labs_control_table": from_the_table,
                           "table_sha256": config.controls.sha256 if from_the_table else None}
@@ -1491,7 +1510,9 @@ def markdown(report: dict) -> str:
               f"Expected sign: {label['expected_sign']}. Reference: {label['literature_ref'] or 'none'}.",
               f"Months {report['months']['first']} to {report['months']['last']} ({report['months']['n']}). Purpose: {report['purpose']}.",
               f"The standard: {report['standard']}. {_sentence(report['missing_values'])}."]
-    lines += _run_line(report) + _membership_line(report) + [""]
+    lines += _run_line(report) + _membership_line(report)
+    lines += [f"The lab's table {table['name']} was handed to the feature: {table['file']}, SHA-256 {table['sha256']}. A known limit: "
+              f"{table['limit']}." for table in report.get("the_labs_tables") or []] + [""]
     lines += _registered_lines(report)
     runs = report.get("one_report_per_entry")
     if runs:                                     # one report per entry; a run again on the lead's recorded word (4.5)
