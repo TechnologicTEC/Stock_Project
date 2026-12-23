@@ -1151,6 +1151,7 @@ def evaluate(feature: Feature, config: Config) -> dict:
             "ic": _summary(ics, config, horizon, noise_ts, headline=True),
             "quintiles": stats.quintiles(part, min_names=config.min_names),
             "top_quintile": top,
+            "ties": stats.ties_at_the_edges(part, min_names=config.min_names),       # equal values at the edge of a fifth (the owner, 23 Dec 2026)
             "incremental": incremental,
             "by_split": stats.by_group(ics, split_of, step=config.step, horizon=horizon),
             "by_three_year_block": stats.by_group(ics, stats.three_year_blocks(list(ics)), step=config.step, horizon=horizon),
@@ -1200,6 +1201,7 @@ def evaluate(feature: Feature, config: Config) -> dict:
                                         "why": TIER_B_WHY if config.tier_b else None}}
     report["ic_decay"] = {horizon: report["by_horizon"][horizon]["ic"]["mean"] for horizon in config.horizons}
     report["turnover"] = stats.turnover(table, step=config.step, cost_bps_per_side=costs[0], min_names=config.min_names)
+    report["turnover"]["ties"] = stats.ties_at_the_edges(table, with_a_return=False, min_names=config.min_names)
     report["turnover"]["beside"] = [
         {"cost_bps_per_side": other, "cost_drag_pct_a_year": stats.cost_drag(report["turnover"]["mean"], other, step=config.step)}
         for other in costs[1:]]
@@ -1463,6 +1465,20 @@ def _membership_line(report: dict) -> list[str]:
     return [f"Membership table: {said}; the run is on {got['member_months']} member months in {got['months']} months."]
 
 
+def _ties_lines(report: dict) -> list[str]:
+    """In how many months equal values cross the edge of a fifth, at each hold (the owner, 23 Dec 2026: "Ties: change no figure.
+    The report says in how many months equal values cross the edge of a fifth."). Nothing for a report made before it."""
+    held = {horizon: got["ties"] for horizon, got in report["by_horizon"].items() if got.get("ties")}
+    if not held:
+        return []
+    said = "; ".join(f"at {horizon} trading days {ties['any_edge']} of {ties['n_dates']} (the top fifth's edge: {ties['top_edge']})"
+                     for horizon, ties in held.items())
+    why = (" In those months the names of one value are put in order by ticker, so the ticker decides which of them are in which fifth: "
+           "read the fifths and the top fifth's rows with that in mind. The rank IC gives equal values one rank and is not touched."
+           if any(ties["any_edge"] for ties in held.values()) else "")
+    return ["", f"Months in which equal values cross the edge of a fifth: {said}.{why}"]
+
+
 def markdown(report: dict) -> str:
     """The report as Markdown: for a run made from a registry entry, the entry and the verdict at the registered tier;
     then one section a metric, in Section 6.2's order."""
@@ -1508,6 +1524,7 @@ def markdown(report: dict) -> str:
         groups = q["excess_by_group"] or [None] * 5
         order = "-" if q["rises_group_by_group"] is None else "rising" if q["rises_group_by_group"] else "falling" if q["falls_group_by_group"] else "no"
         lines.append(f"| {horizon} | " + " | ".join(_n(g, 2, True) for g in groups) + f" | {_n(q['top_minus_bottom'], 2, True)} | {order} |")
+    lines += _ties_lines(report)
     lines += ["", "## 4. Long-only top quintile", "", "| Holding period | Over the equal-weighted universe | Over SPY | Dates | Dates with SPY |", "|---|---|---|---|---|"]
     for horizon, got in report["by_horizon"].items():
         top = got["top_quintile"]
@@ -1520,6 +1537,8 @@ def markdown(report: dict) -> str:
               f"{_n(turn['cost_drag_pct_a_year'], 2)}% a year"
               + "".join(f" (at {other['cost_bps_per_side']:g} basis points a side: {_n(other['cost_drag_pct_a_year'], 2)}% a year)"
                         for other in turn.get("beside", [])) + ".", ""]
+    if turn.get("ties"):
+        lines += [f"Months in which equal values cross the edge of the top fifth: {turn['ties']['top_edge']} of {turn['ties']['n_dates']}.", ""]
     lines += ["## 7. Incremental value", ""]
     for horizon, got in report["by_horizon"].items():
         inc = got["incremental"]

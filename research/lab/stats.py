@@ -312,6 +312,28 @@ def top_quintile(frame: pd.DataFrame, *, spy: dict | None = None, groups: int = 
             "over_universe_by_date": top_series}
 
 
+def ties_at_the_edges(frame: pd.DataFrame, *, with_a_return: bool = True, groups: int = GROUPS, min_names: int = MIN_NAMES) -> dict:
+    """In how many months equal values cross the edge of a value group (the owner, 23 Dec 2026: "Ties: change no figure. The
+    report says in how many months equal values cross the edge of a fifth."): the last value of one group is the first of
+    the next, so the ticker decided which of the names of that value is in which group (`_groups_on`).
+
+    {"n_dates": the months that have groups, "any_edge": those where it happens at one edge or more, "top_edge": those
+    where it happens at the edge of the top group}. Counted on the names the groups are made of: those with a value and
+    a return (the quintiles, the top quintile), or, with_a_return=False, those with a value (the turnover)."""
+    if with_a_return:
+        kept = _usable(frame)
+    else:
+        kept = frame.assign(value=pd.to_numeric(frame["value"], errors="coerce")).dropna(subset=["value"])
+    n_dates = any_edge = top_edge = 0
+    for _, rows in kept.groupby("date", sort=True):
+        if len(rows) < max(min_names, groups):
+            continue
+        parts = _groups_on(rows, groups)
+        crossed = [bool(low["value"].iloc[-1] == high["value"].iloc[0]) for low, high in zip(parts, parts[1:])]
+        n_dates, any_edge, top_edge = n_dates + 1, any_edge + any(crossed), top_edge + crossed[-1]
+    return {"n_dates": n_dates, "any_edge": any_edge, "top_edge": top_edge}
+
+
 # --- 6. turnover and its cost -----------------------------------------------------------------------------
 
 def turnover(frame: pd.DataFrame, *, step: int, cost_bps_per_side: float, groups: int = GROUPS, min_names: int = MIN_NAMES) -> dict:

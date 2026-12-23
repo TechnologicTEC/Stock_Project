@@ -335,6 +335,41 @@ def test_a_report_with_the_remedy_in_it_can_be_written(tmp_path):
     assert saved["by_horizon"]["63"]["ic"]["non_overlapping"]["by_offset"][0]["dates"][0] == str(VALIDATION[0].entry)
 
 
+# --- equal values at the edge of a fifth (the owner, 23 Dec 2026, his ruling 2 on WS-06's places) ------------------
+# "Ties: change no figure. The report says in how many months equal values cross the edge of a fifth."
+
+def _yes_or_no() -> interface.Feature:
+    """1 for the first half of the names, 0 for the rest: only the ticker parts the names of one value."""
+    return interface.Feature(_label("YES-OR-NO"), lambda view, as_of: pd.Series(
+        [float(i < len(NAMES) // 2) for i in range(len(NAMES))], index=NAMES))
+
+
+def test_the_report_says_in_how_many_months_equal_values_cross_the_edge_of_a_fifth():
+    report = harness.evaluate(_yes_or_no(), _config(VALIDATION))
+    months, long = len(VALIDATION), report["by_horizon"][63]["quintiles"]["n_dates"]
+
+    assert report["by_horizon"][21]["ties"] == {"n_dates": months, "any_edge": months, "top_edge": months}
+    assert report["by_horizon"][63]["ties"] == {"n_dates": long, "any_edge": long, "top_edge": long}
+    assert report["turnover"]["ties"] == {"n_dates": months, "any_edge": months, "top_edge": months}
+    text = harness.markdown(report)
+    fifths, turned = text.split("## 3. Quintile")[1].split("\n## 4")[0], text.split("## 6. Turnover")[1].split("\n## 7")[0]
+    assert (f"Months in which equal values cross the edge of a fifth: at 21 trading days {months} of {months} (the top fifth's edge: {months}); "
+            f"at 63 trading days {long} of {long} (the top fifth's edge: {long}).") in fifths
+    assert "in order by ticker" in fifths
+    assert f"Months in which equal values cross the edge of the top fifth: {months} of {months}." in turned
+
+
+def test_a_feature_with_no_two_values_alike_reads_nought_and_no_figure_moves():
+    report = harness.evaluate(_noise(), _config(VALIDATION))
+    months = len(VALIDATION)
+
+    assert report["by_horizon"][21]["ties"] == {"n_dates": months, "any_edge": 0, "top_edge": 0}
+    text = harness.markdown(report)
+    assert f"at 21 trading days 0 of {months} (the top fifth's edge: 0)" in text
+    assert "in order by ticker" not in text                                          # nothing was decided by the ticker
+    assert f"Months in which equal values cross the edge of the top fifth: 0 of {months}." in text
+
+
 # --- both bars: the Student's bar and the noise bar (Tane, 8 Dec 2026; gate P1-G8) ---------------------------
 #
 # "At every hold that gets a verdict, the composite must clear BOTH the exact Student's t bar and the t that 5%
