@@ -9,7 +9,7 @@
     "on_pinned_engine": true,
     "sector_classification": "unchanged"
   },
-  "what_this_is": "where the name-dates with no share count under Tane's rule sit; the corrected company-number mapping; no price change, return or score read",
+  "what_this_is": "where the name-dates with no share count under the owner's rule sit; the corrected company-number mapping; no price change, return or score read",
   "measured_on_5_dec_with_the_old_mapping": {
     "name_dates": 119347,
     "no_share_count": 9719,

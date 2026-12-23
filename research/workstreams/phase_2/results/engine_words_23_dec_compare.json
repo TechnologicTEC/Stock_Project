@@ -1,0 +1,104 @@
+{
+  "rule": "The baseline of baseline_engine_words_rerun.py held against the one before it, value by value. WRITTEN AND COMMITTED BEFORE\nTHE ENGINE IS CHANGED; the rule is not changed after.\n\nTHE RULE. Against results/names_23_dec_fixes_to_12_dec_baseline_effect.json, every value is equal, exactly, but for FOUR\nFIELDS, and each of the four MUST differ, since the engine's files changed and the pin has not moved yet:\n  run/repo_commit           the commit stamp\n  run/engine_tree           the engine's version\n  run/engine_last_commit    the last commit that touched it\n  run/on_pinned_engine      true before, false now\nrun/pinned_engine_tree must be EQUAL. A path in one file only is a difference.\n\nIf it passes, and results_words_compare.py shows that no code of the engine moved, the pin moves to the new engine_tree, on the\nowner's word of 23 Dec 2026.\n\n    (from this working copy's top) RESEARCH_DATA_ROOT=<the data folder>\n        python research/workstreams/phase_2/baseline_engine_words_compare.py\n",
+  "ran_at_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+  "exit_code": 0,
+  "seconds": 23.5,
+  "leaves": 2905,
+  "equal": 2901,
+  "stamp": [
+    {
+      "path": "run/repo_commit",
+      "first": "1c0934de31ed9eaffaa45bce31431bb963e38d2d",
+      "second": "953466bf01e51ddd3f0a4495f7ab970500645372",
+      "equal": false
+    }
+  ],
+  "differ": {
+    "run/engine_tree": [
+      "a438fc0a9aac45e84c2abdec7e36359a815edd1b",
+      "975364f597707249bfc24e90b3e765cb16a8a561"
+    ],
+    "run/engine_last_commit": [
+      "8bd6e648736a882b97487d3d419b3fd2a266c48d",
+      "953466bf01e51ddd3f0a4495f7ab970500645372"
+    ],
+    "run/on_pinned_engine": [
+      true,
+      false
+    ]
+  },
+  "the_rule_passes": true,
+  "headline_figures": {
+    "rows_part_1_name_dates": 231,
+    "rows_part_1_each": 231,
+    "the_check_values_that_differ_from_the_saved_panel": 0,
+    "the_two_the_audit_quoted_with_the_returns_too": {
+      "sp500": {
+        "mean_ic": 0.0275,
+        "t": 1.81,
+        "months": 60
+      },
+      "sp400": {
+        "mean_ic": 0.0203,
+        "t": 1.49,
+        "months": 59
+      }
+    },
+    "composite_every_table": {
+      "sp500": {
+        "saved_panel": {
+          "mean_ic": 0.0274,
+          "t": 1.8,
+          "months": 60
+        },
+        "with_dt_midstreams_rows_re_scored": {
+          "mean_ic": 0.0274,
+          "t": 1.81,
+          "months": 60
+        },
+        "with_every_spin_off_days_rows_re_scored_too": {
+          "mean_ic": 0.0275,
+          "t": 1.81,
+          "months": 60
+        },
+        "with_the_returns_too": {
+          "mean_ic": 0.0275,
+          "t": 1.81,
+          "months": 60
+        }
+      },
+      "sp400": {
+        "saved_panel": {
+          "mean_ic": 0.02,
+          "t": 1.47,
+          "months": 59
+        },
+        "with_dt_midstreams_rows_re_scored": {
+          "mean_ic": 0.02,
+          "t": 1.47,
+          "months": 59
+        },
+        "with_every_spin_off_days_rows_re_scored_too": {
+          "mean_ic": 0.0202,
+          "t": 1.49,
+          "months": 59
+        },
+        "with_the_returns_too": {
+          "mean_ic": 0.0203,
+          "t": 1.49,
+          "months": 59
+        },
+        "with_the_rows_under_cor_and_doc_left_out_too": {
+          "mean_ic": 0.02,
+          "t": 1.48,
+          "months": 59
+        },
+        "with_a_past_members_rows_that_were_not_re_scored_left_out_too": {
+          "mean_ic": 0.0199,
+          "t": 1.47,
+          "months": 59
+        }
+      }
+    }
+  }
+}

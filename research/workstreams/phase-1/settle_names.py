@@ -1,4 +1,4 @@
-"""Apply Tane's rules of 4 Dec 2026 to the names with no single SEC company
+"""Apply the owner's rules of 4 Dec 2026 to the names with no single SEC company
 number, from the evidence settle_names_evidence.py gathered, and write
 settled_names.csv.
 
@@ -15,7 +15,7 @@ How they are applied here:
     (research.lab.annual_reports.companies_stating), that is the company.
   - READ. Where two candidates' reports state it, the lead read the passages
     and wrote down which rule decides and why (READINGS below, each with the
-    filing it rests on). These are for Tane to check, and are few.
+    filing it rests on). These are for the owner to check, and are few.
 
 Nothing is fetched. No price, score or return is read.
 

@@ -7,7 +7,7 @@ Create Date: 2026-10-16 00:00:00.000000
 ZipTrader closes most videos with "our sponsored segment on <company>, ticker
 symbol <X>", and extraction recorded those stocks as ordinary — usually
 bullish — mentions: 40 of 54 videos had one by Oct 2026, VNRX sponsored three
-times. Tane, 16 Oct: sponsored segments don't count toward the creator queue.
+times. The owner, 16 Oct: sponsored segments don't count toward the creator queue.
 
 NOT NULL with a false default, so every existing row reads "not sponsored"
 until the backfill marks the ones that are. No RLS change (the table's shared

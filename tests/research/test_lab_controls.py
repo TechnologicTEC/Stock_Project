@@ -1,4 +1,4 @@
-"""The controls (PROGRAM.md Section 6.2, item 7; Tane, 12 Dec 2026, session 3): "the four existing factors, scored by
+"""The controls (PROGRAM.md Section 6.2, item 7; the owner, 12 Dec 2026, session 3): "the four existing factors, scored by
 the engine's own code (features/existing), for every month months_in() gives in both indexes, written once through
 the results door as a control table, with the commit it was made from inside it. run_settings hands it to every run.
 The incremental row regresses out those four."

@@ -23,7 +23,7 @@ rows entered on 2 August 2021 are left out and not asked.
   PASS: every row is the same.
 
 Keys with no such ruling take the same path through the code either way and
-are counted, not asked. If any row differs: STOP and bring Tane what differs.
+are counted, not asked. If any row differs: STOP and bring the owner what differs.
 
     RESEARCH_DATA_ROOT=<the data folder> python research/workstreams/phase-1/door_leaves_2021_returns.py
 """

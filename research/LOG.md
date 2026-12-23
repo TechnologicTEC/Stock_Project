@@ -6,9 +6,9 @@ Short entries: date, workstream, what was done, what's next, blockers.
 housekeeping, word for word; nothing was deleted). To read the latest entry, search for
 the last `## ` heading: do not read this file whole.
 
-## 2026-12-10 · Lead · Tane's six answers carried out as far as the comparison: the verdict's words, the clean-working-copy rule, the 3 calls (Varex and DT Midstream on the engine's factor), Technip counted, Linde confirmed, the level check's fifth and sixth runs pass; the fresh comparison finds 17 points, three of them his to rule. STAGE 1 NOT RUN. STOPPED (12:45pm to 1:50pm NZ, from the clock and the commit times)
+## 2026-12-10 · Lead · the owner's six answers carried out as far as the comparison: the verdict's words, the clean-working-copy rule, the 3 calls (Varex and DT Midstream on the engine's factor), Technip counted, Linde confirmed, the level check's fifth and sixth runs pass; the fresh comparison finds 17 points, three of them his to rule. STAGE 1 NOT RUN. STOPPED (12:45pm to 1:50pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-10, "a fresh session", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-10, "a fresh session", his words)
 - His go for STAGE 1 only, after everything else is done and committed;
   stage 2 on a second go, in the background.
 - Before stage 1: a subagent that has not seen the work compares the run
@@ -55,7 +55,7 @@ the last `## ` heading: do not read this file whole.
 - The level check: fifth run 42 rows and 43 of 43 dividend rows; sixth run
   the same and 3 rows of spin-offs in no list. None failed.
 - The comparison: 17 points. 8 fixed, 5 recorded as readings, 1 an
-  observation, 3 for Tane.
+  observation, 3 for the owner.
 - From the calendar: bars on the score day 0 and 19 for the months entered
   January and February 2016; 39 to 252 for March 2016 to January 2017; 272
   for February 2017. "No twelve-month momentum": 13 of 68 and 13 of 66
@@ -82,22 +82,22 @@ the last `## ` heading: do not read this file whole.
 
 **NOT done, and why**
 - `WS00-H2016` stage 1: not run. Three points of the comparison decide how
-  it judges and are Tane's to rule first.
+  it judges and are the owner's to rule first.
 - The tag `research/ws00-h2016-run`: not made. It goes on the commit stage 1
   runs from.
 - The effect of DT Midstream's fix on the 2021-26 baseline: not measured.
   Production's prices: not read.
 
-**Waiting on Tane**
-- The points of `HANDOFF.md`, "For Tane, open"; the first three before
+**Waiting on the owner**
+- The points of `HANDOFF.md`, "For the owner, open"; the first three before
   stage 1.
 
 **Blockers**
 - Stage 1 waits for his three rulings and his go.
 
-## 2026-12-10 · Lead · Tane's seven answers carried out: the rulings recorded then built; a second fresh comparison (no mismatch; the lock's six hours of parsing fixed); the tag made; STAGE 1 RUN on his go: no month fails a gate, both comparability checks pass. STOPPED for his second go (5:23pm to 6:12pm NZ, from the clock and the commit times)
+## 2026-12-10 · Lead · the owner's seven answers carried out: the rulings recorded then built; a second fresh comparison (no mismatch; the lock's six hours of parsing fixed); the tag made; STAGE 1 RUN on his go: no month fails a gate, both comparability checks pass. STOPPED for his second go (5:23pm to 6:12pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-10, "an evening session", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-10, "an evening session", his words)
 - "Momentum missing" is no twelve-month momentum: fewer than 253 bars handed
   to the engine. The verdict unchanged. One figure added with no verdict: the
   primary IC on the months entered from February 2017.
@@ -153,21 +153,21 @@ the last `## ` heading: do not read this file whole.
   months where the registry is not read). Found by the second comparison.
 
 **NOT done, and why**
-- Stage 2: not run. It waits for Tane's second go.
+- Stage 2: not run. It waits for the owner's second go.
 - Stage 2 still writes nothing until both indexes are done (the comparison's
-  point 8a). Not built; put to Tane.
+  point 8a). Not built; put to the owner.
 - DT Midstream's 12 months against the 2021-26 baseline: after the test, by
   his word.
 
-**Waiting on Tane**
-- His second go, and the points of `HANDOFF.md`, "For Tane, open".
+**Waiting on the owner**
+- His second go, and the points of `HANDOFF.md`, "For the owner, open".
 
 **Blockers**
 - Stage 2 waits for his second go.
 
-## 2026-12-10 · Lead · Tane's second go: recorded, stage 2 started, and STOPPED WITH AN ERROR before its result file. No result, no figure seen, nothing fixed. STOPPED for him (6:25pm to 6:43pm NZ, from the clock and the commit times)
+## 2026-12-10 · Lead · the owner's second go: recorded, stage 2 started, and STOPPED WITH AN ERROR before its result file. No result, no figure seen, nothing fixed. STOPPED for him (6:25pm to 6:43pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-10, "the second go", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-10, "the second go", his words)
 - His second go: stage 2 as it stands, in the background.
 - January 2016 on two factors stands as registered, said with the result.
   The momentum check's narrow pass stands. The lead's three readings of the
@@ -204,18 +204,18 @@ the last `## ` heading: do not read this file whole.
 
 **NOT done, and why**
 - `WS00-H2016` has no result. Stage 2 did not finish.
-- No fix, no re-run: they wait for Tane's word.
+- No fix, no re-run: they wait for the owner's word.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - His word on the fix, stage 1 again and a new tag (`HANDOFF.md`, "For
-  Tane, open").
+  the owner, open").
 
 **Blockers**
 - Everything of `WS00-H2016` waits for that word.
 
-## 2026-12-10 · Lead · Tane's five answers carried out: the fix, the smoke in two commands, stage 1 again (the same as the first), stage 2 on his condition: WS00-H2016 HAS ITS RESULT, "not shown in 2016-2021" for both indexes. STOPPED for him (7:01pm to 8:50pm NZ, from the clock and the commit times)
+## 2026-12-10 · Lead · the owner's five answers carried out: the fix, the smoke in two commands, stage 1 again (the same as the first), stage 2 on his condition: WS00-H2016 HAS ITS RESULT, "not shown in 2016-2021" for both indexes. STOPPED for him (7:01pm to 8:50pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-10, "a night session", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-10, "a night session", his words)
 - The fix, in the order set out, each step recorded first. His change: the
   smoke runs as the real run does, two commands, the second reading only
   the files stage 1 wrote; everything stage 2 takes from stage 1 listed and
@@ -276,15 +276,15 @@ the last `## ` heading: do not read this file whole.
 - The data check's differences are not looked into: STOP after the result.
 - Nothing that waited for the result is started: his word first.
 
-**Waiting on Tane**
-- `HANDOFF.md`, "For Tane, open".
+**Waiting on the owner**
+- `HANDOFF.md`, "For the owner, open".
 
 **Blockers**
 - None for the test. Everything after it waits for his word.
 
-## 2026-12-10 · Lead · Tane's four answers after the result: the count is 41; the data check's differences sorted (most are the dividend LIST; COR and DOC are two companies each; four series carry another company's dividends); NorthWestern's filings carried on; the biotech fix listed. (b), (d), (e) not started. STOPPED for him (9:11pm to 9:47pm NZ, from the clock and the commit times)
+## 2026-12-10 · Lead · the owner's four answers after the result: the count is 41; the data check's differences sorted (most are the dividend LIST; COR and DOC are two companies each; four series carry another company's dividends); NorthWestern's filings carried on; the biotech fix listed. (b), (d), (e) not started. STOPPED for him (9:11pm to 9:47pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-10, "a late session, 9:11pm", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-10, "a late session, 9:11pm", his words)
 - The count is 41: `WS00-H2016` counts 2.
 - Recorded first: nothing found changes `WS00-H2016`'s result; it stands as
   recorded, with the data it ran on. The data check's differences are data
@@ -341,15 +341,15 @@ the last `## ` heading: do not read this file whole.
 - No fix of anything (a) found: each needs a pull, a ruling or both.
 - The plan for the Phase 1 report: after (b), (d) and (e).
 
-**Waiting on Tane**
-- `HANDOFF.md`, "For Tane, open": seven points.
+**Waiting on the owner**
+- `HANDOFF.md`, "For the owner, open": seven points.
 
 **Blockers**
 - None. Everything above the line waits for his word.
 
-## 2026-12-11 · Lead · Housekeeping (the archives); Tane's six answers recorded; four dry runs counted; DHC's doubled dividends fixed and the level check passes; the 22 spin-offs cited (15 of them) and counted; (e) timed and put to him. STOPPED for his go on the pulls (7:10pm to 7:51pm NZ, from the clock and the commit times)
+## 2026-12-11 · Lead · Housekeeping (the archives); the owner's six answers recorded; four dry runs counted; DHC's doubled dividends fixed and the level check passes; the 22 spin-offs cited (15 of them) and counted; (e) timed and put to him. STOPPED for his go on the pulls (7:10pm to 7:51pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-11, his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-11, his words)
 - Housekeeping first: the older records into archives, nothing deleted;
   four rules on how much is read.
 - COR and DOC get keys of their own. BNY, COR, DOC, CADE: the reading is
@@ -398,15 +398,15 @@ the last `## ` heading: do not read this file whole.
 - (e): timed, not built: its design is his.
 - The plan for the Phase 1 report: after (b), (d) and (e).
 
-**Waiting on Tane**
-- `HANDOFF.md`, "For Tane, open".
+**Waiting on the owner**
+- `HANDOFF.md`, "For the owner, open".
 
 **Blockers**
 - None.
 
-## 2026-12-11 · Lead · The archives get a folder; Tane's six answers carried out to the STOP: the calls made (Alpaca 24, SEC 26); BNY's 122 days of another company's dividends fixed; CoreSite and Physicians Realty get keys of their own; MAC and GE cited; SVC fixed by his ruling; 15 spin-offs take the engine's factor and the other 7 are all cited; (d) measured: nothing crosses the bar; (e) built: P1-C4 and P1-G9 pass. The plan for the Phase 1 report written. STOPPED for him (8:13pm to 9:47pm NZ, from the clock and the commit times)
+## 2026-12-11 · Lead · The archives get a folder; the owner's six answers carried out to the STOP: the calls made (Alpaca 24, SEC 26); BNY's 122 days of another company's dividends fixed; CoreSite and Physicians Realty get keys of their own; MAC and GE cited; SVC fixed by his ruling; 15 spin-offs take the engine's factor and the other 7 are all cited; (d) measured: nothing crosses the bar; (e) built: P1-C4 and P1-G9 pass. The plan for the Phase 1 report written. STOPPED for him (8:13pm to 9:47pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-11, "night session", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-11, "night session", his words)
 - The archives into `research/archive/`; a new `HANDOFF.md` replaces the
   old one; the branch is tagged locally before the squash.
 - His go for the calls, with two limits. SVC by his ruling if "once" fits
@@ -473,15 +473,15 @@ the last `## ` heading: do not read this file whole.
   needs his ruling.
 - The Phase 1 report: the plan is written; the report waits for his go.
 
-**Waiting on Tane**
-- `HANDOFF.md`, "For Tane, open".
+**Waiting on the owner**
+- `HANDOFF.md`, "For the owner, open".
 
 **Blockers**
 - None.
 
-## 2026-12-12 · Lead · Tane's seven answers and then five more carried out: the nine Alpaca calls made at noon and the eight spin-off days fixed; COR, DOC and CADE's dividends of another company put back; MAC's dividend at its filed amount; the level check's words corrected and its fifteenth run passes; sign rows judged by sign; gate P1-G10 passes and the Tier B verdict is on; the run-settings module built; the baseline measured again (nothing crosses the bar); P1-G2's waiting half passes; THE PHASE 1 REPORT WRITTEN. A pre-commit hook added. STOPPED for him (10:08am to 12:21pm NZ, from the clock and the commit times)
+## 2026-12-12 · Lead · the owner's seven answers and then five more carried out: the nine Alpaca calls made at noon and the eight spin-off days fixed; COR, DOC and CADE's dividends of another company put back; MAC's dividend at its filed amount; the level check's words corrected and its fifteenth run passes; sign rows judged by sign; gate P1-G10 passes and the Tier B verdict is on; the run-settings module built; the baseline measured again (nothing crosses the bar); P1-G2's waiting half passes; THE PHASE 1 REPORT WRITTEN. A pre-commit hook added. STOPPED for him (10:08am to 12:21pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-12, "a morning session, 10:08am" and "morning session, 11:33am", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-12, "a morning session, 10:08am" and "morning session, 11:33am", his words)
 - The nine calls: go. DOC confirmed by his ruling; CADE's days taken out,
   its missing dividend a known limit. COR's step held to CoreSite's own
   close. A general rule: where the list and a cited filing differ on a
@@ -551,15 +551,15 @@ the last `## ` heading: do not read this file whole.
   separately; none is applied.
 - At the merge: the lock's words in `CLAUDE.md`, and the archive tag. His.
 
-**Waiting on Tane**
-- `HANDOFF.md`, "For Tane, open".
+**Waiting on the owner**
+- `HANDOFF.md`, "For the owner, open".
 
 **Blockers**
 - None.
 
-## 2026-12-12 · Lead · Tane's answers to the report and the three drafts carried out: the report changed on his four points (239 number checks, 0 failed); PROGRAM.md Section 6 edited on his written approval, NOT frozen; prompt 11.2 replaced; four lines added to RULES.md; the skill's text changed in its draft, not saved. Session 2 written into the hand-over. No code of the lab changed. STOPPED for him (3:08pm to 3:36pm NZ, from the clock and the commit times)
+## 2026-12-12 · Lead · the owner's answers to the report and the three drafts carried out: the report changed on his four points (239 number checks, 0 failed); PROGRAM.md Section 6 edited on his written approval, NOT frozen; prompt 11.2 replaced; four lines added to RULES.md; the skill's text changed in its draft, not saved. Session 2 written into the hand-over. No code of the lab changed. STOPPED for him (3:08pm to 3:36pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-12, "an afternoon session, 3:08pm", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-12, "an afternoon session, 3:08pm", his words)
 - The report: four changes, then its number check again.
 - The three drafts: approved with changes. His answer is his written
   approval for the Section 6 edits. Section 6 is frozen at Gate 1, after
@@ -616,8 +616,8 @@ the last `## ` heading: do not read this file whole.
 - The red team's prompt (11.3) and `CLAUDE.md` on `main` keep the lock's
   old words until the merge.
 
-**Waiting on Tane**
-- `HANDOFF.md`, "For Tane, open": ten points, the first being whether
+**Waiting on the owner**
+- `HANDOFF.md`, "For the owner, open": ten points, the first being whether
   session 2 is the next session.
 
 **Blockers**
@@ -625,7 +625,7 @@ the last `## ` heading: do not read this file whole.
 
 ## 2026-12-12 · Lead · SESSION 2 carried out, (a) to (e): the harness reads the registry; the hook runs every research test; a fresh worktree resolves every data path; the skill is saved; THE KNOWN-NULL FEATURE RAN ONCE AND READS "NOT SHOWN" IN BOTH INDEXES. STOPPED for him: the usage check and the audit are his to start (3:53pm to 5:28pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-12, "SESSION 2, 4:00pm", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-12, "SESSION 2, 4:00pm", his words)
 - Session 2 is this session. The six things in Section 6 stand; the
   dropped words of 6.3's lock bullet are quoted in full in the note of the
   edit. One sentence added to Section 6.4 on his written approval. "Say
@@ -695,8 +695,8 @@ the last `## ` heading: do not read this file whole.
 - Section 6 is not frozen: that is at Gate 1, after the audit.
 - Nothing was added to the skill for the three empty metrics.
 
-**Waiting on Tane**
-- `HANDOFF.md`, "For Tane, open": ten points. The one that bears on Phase
+**Waiting on the owner**
+- `HANDOFF.md`, "For the owner, open": ten points. The one that bears on Phase
   2: the skill's call hands the harness no SPY closes, no controls and no
   factor table, so three of Section 6.2's ten metrics are empty in a
   report made by it.
@@ -706,7 +706,7 @@ the last `## ` heading: do not read this file whole.
 
 ## 2026-12-12 · Lead · SESSION 3 as far as the SPY pull: his answers carried out (the S&P 400's clause; Section 6.4; the hook is the check); (a) THE CONTROL TABLE IS MADE (91,353 member months); (b) SPY IS NOT IN THE STORE: THE DRY RUN COUNTS 4 ALPACA CALLS; (c) the Kenneth French loader; (d) P1-KNOWN-NULL-2 registered and its run script committed, NOT RUN. STOPPED for his go on the 4 calls (7:26pm to 8:26pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-12, "SESSION 3, 7:32pm", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-12, "SESSION 3, 7:32pm", his words)
 - The report of the first known-null run is accepted; it is not run again.
 - The S&P 400's report gives the S&P 400's clause, not a verdict at the
   tier. The verdict at the registered tier is the S&P 500's alone.
@@ -777,17 +777,17 @@ the last `## ` heading: do not read this file whole.
   controls or none: not ruled.
 - Section 6 is not frozen: that is at Gate 1, after the audit.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - His go for the 4 calls. Then: the pull and its check; a fresh worktree;
   the run of P1-KNOWN-NULL-2, once; its two reports and the time.
-- `HANDOFF.md`, "For Tane, open".
+- `HANDOFF.md`, "For the owner, open".
 
 **Blockers**
 - The SPY pull, for (d).
 
 ## 2026-12-12 · Lead · SESSION 3, after his go: THE 4 ALPACA CALLS FOR SPY MADE; SPY'S SERIES DOES NOT PASS ITS CHECK (one dividend of 41 off by 2.6 cents; and no dividend at all in March 2016 or June 2018, found by reading, not by the check). Nothing fixed. P1-KNOWN-NULL-2 NOT RUN. STOPPED for him (8:35pm to 8:41pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-12, "session 3, 8:35pm", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-12, "session 3, 8:35pm", his words)
 - If all is clean: go for the 4 Alpaca calls for SPY, as the dry run
   counted them; then the check, the commit, a fresh worktree, the run
   once, the result in the entry, the two reports and the time.
@@ -822,15 +822,15 @@ the last `## ` heading: do not read this file whole.
   check does not pass. No fresh worktree was made.
 - Nothing about SPY's series is fixed or ruled: his.
 
-**Waiting on Tane**
-- Three rulings on SPY's series (`HANDOFF.md`, "For Tane, open", point 1).
+**Waiting on the owner**
+- Three rulings on SPY's series (`HANDOFF.md`, "For the owner, open", point 1).
 
 **Blockers**
 - SPY's series, for (d).
 
 ## 2026-12-12 · Lead · SESSION 4: his rulings on SPY's series carried out (the fund's own record read; all 41 listed dividends agree with it; the two missing quarters taken out by a ruled table; 20 March 2026 a known limit; four ex-dates a year); answers 4, 2 and 8 built; P1-KNOWN-NULL-2 RAN ONCE: THE S&P 500 "NOT SHOWN", THE S&P 400's CLAUSE "ON THE PREDICTED SIDE: NO", ALL TEN METRICS FILLED IN BOTH, 428.0 SECONDS. STOPPED for him: the usage check and the audit are his to start (8:56pm to 10:27pm NZ, with a stop from 9:13pm to 9:30pm for his go; from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-12, "SESSION 4, 9:04pm" and "session 4, 9:30pm", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-12, "SESSION 4, 9:04pm" and "session 4, 9:30pm", his words)
 - SPY, March 2016 and June 2018: cite and fix from the fund's own record
   (SEC filings first, else State Street's own history; no aggregator);
   hold all 41 listed dividends against it; take the two out by a ruled
@@ -908,15 +908,15 @@ the last `## ` heading: do not read this file whole.
   is varied.
 - The usage check and the audit: his to start.
 
-**Waiting on Tane**
-- `HANDOFF.md`, "For Tane, open".
+**Waiting on the owner**
+- `HANDOFF.md`, "For the owner, open".
 
 **Blockers**
 - None for the work that is done. What comes next is his to start.
 
 ## 2026-12-13 · Lead · THE USAGE CHECK: measured, built nothing; report 01b, ten proposed fixes, none adopted. STOPPED for him (3:15pm to 3:44pm NZ, from the clock and the commit times). Written by session 5, on his word; the usage check itself changed no record but its own three
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-13, "THE USAGE CHECK, 3:25pm", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-13, "THE USAGE CHECK, 3:25pm", his words)
 - His answers to the ten open points of 12 Dec: the three things in the
   reports and the 5.62 are closed as he reads them; the sentence for
   Section 6.4 is written after the audit, before the freeze; point 6 goes
@@ -933,12 +933,12 @@ the last `## ` heading: do not read this file whole.
 - Research tests 1,928 passed, 3 skipped, 157.88 seconds in the timing
   run. pytest-xdist was not installed.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - Section 10 of the report: answered in session 5.
 
 ## 2026-12-13 · Lead · SESSION 5: his answers to report 01b put into practice: the session rules in RULES.md; pytest-xdist and a parallel hook (64.28 seconds at its first commit); plugins and connectors switched off for this project where a project file can; the hand-over rewritten to stand on its own. STOPPED: the audit is his to start (5:00pm to 5:27pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-13, "SESSION 5, 5:00pm", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-13, "SESSION 5, 5:00pm", his words)
 - Adopt 1 (in smaller sessions), 2, 3, 4, 5, 6 and 8; skip 7.
 - Report 01b stays off `main`: removed before the squash, kept in the
   archive tag. `usage_check.py` merges.
@@ -970,7 +970,7 @@ the last `## ` heading: do not read this file whole.
 - Answer 7: skipped, his word.
 - The `/mcp` switches: his.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - The audit, his to start.
 
 **Blockers**
@@ -978,7 +978,7 @@ the last `## ` heading: do not read this file whole.
 
 ## 2026-12-13 · Lead · THE AUDIT of Phase 1: eight parts, one subagent each, each hand-back checked by the lead; report 01a; 66 findings; nothing fixed. STOPPED for his rulings (5:55pm to 7:39pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-13, "THE AUDIT", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-13, "THE AUDIT", his words)
 - The audit finds and reports; it fixes nothing. One subagent a part,
   models as he set them. Fix nothing until he rules.
 - The plugin switches of 13 Dec mostly did not take in the desktop app:
@@ -1026,7 +1026,7 @@ the last `## ` heading: do not read this file whole.
 - The changelogs were searched and read in parts, not whole; no test was
   changed to prove it can fail.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - His rulings on the findings of report 01a, the first seven first.
 
 **Blockers**
@@ -1034,13 +1034,13 @@ the last `## ` heading: do not read this file whole.
 
 ## 2026-12-14 · Lead · SESSION A: his rulings on report 01a recorded; the records and documents brought in line with them; the hook on four workers; the level check's sixteenth run passes. No lab code. STOPPED: session B1 is next (9:07am to 9:55am NZ, from the clock and the commit times)
 
-**A note on an archived hash** (Tane's ruling 5.1 on report 01a)
+**A note on an archived hash** (the owner's ruling 5.1 on report 01a)
 - `b7d9b14`, cited in `archive/LOG-archive.md` (5 Dec 2026, "the 21 earlier
   numbers"), is `b0843f0` on the branch: the same message and time (5 Dec
   2026, 3:02pm NZ). The commit was rewritten and the archive kept the old
   hash, which is in no branch or tag. The archive is not reworded.
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-14, "SESSION A", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-14, "SESSION A", his words)
 - His rulings on all of report 01a's ranked findings but 3.6, 4.8 to 4.12
   and parts of 6.15. Session A: records and words, no lab code, one commit
   a step. The lab code is sessions B1, B2, C, one at a time.
@@ -1079,7 +1079,7 @@ the last `## ` heading: do not read this file whole.
 - No lab code: his word for session A. `stats.py`'s quote is in session C.
 - The README's and the lab code's lock lines: on his merge list.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - His go for session B1. His word on what is listed as his to say in the
   hand-over (a scan for 3.3's rule; the pointers to report 01b; the
   findings with no ruling).
@@ -1089,7 +1089,7 @@ the last `## ` heading: do not read this file whole.
 
 ## 2026-12-14 · Lead · SESSION B1: the freeze refused for a new feature, the boundary rule at the door, the seed rule changed and the seed range, a clean working copy with the commit in the report, the price-source guard closed. Lab code, tests first. STOPPED: session B2 is next (10:05am to 10:39am NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-14, "SESSION B1", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-14, "SESSION B1", his words)
 - His answers to the hand-over's "Open, carried": a scan for 3.3's rule in
   C; report 01b's pointers at the merge; 4.8 in B1, 4.12 and 4.10 in B2,
   4.9, 4.11 and the rest of 6.15 in C (or the merge for `CLAUDE.md`); Tier
@@ -1131,7 +1131,7 @@ the last `## ` heading: do not read this file whole.
   session C's to bring in line.
 - Section 6 is not touched: session C.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - His go for session B2. His word on the lead's readings (the freeze's
   place and name; 20,261,202 no longer blocks; a file named otherwise
   than `ws_XX.yaml` is refused).
@@ -1141,7 +1141,7 @@ the last `## ` heading: do not read this file whole.
 
 ## 2026-12-14 · Lead · SESSION B2: a new feature's Config exactly what run_settings makes, the names the door refused, a value that is not a number, the report test, one report per entry with the lead's word for a run again (his choice A). Lab code, tests first. STOPPED: session C is next (10:53am to 11:52am NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-14, "SESSION B2", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-14, "SESSION B2", his words)
 - B1's three readings stand (the freeze's one place; 20,261,202 no longer
   blocks, and session C's harness check does not use it; a registry file
   named `ws_XX.yaml`, `phase-N.yaml` or `ws-00.yaml` and no other). A scan
@@ -1182,7 +1182,7 @@ the last `## ` heading: do not read this file whole.
   say.
 - The skill, the scans and Section 6: session C.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - His word on B2's readings (`HANDOFF.md`), and his go for session C.
 
 **Blockers**
@@ -1190,7 +1190,7 @@ the last `## ` heading: do not read this file whole.
 
 ## 2026-12-14 · Lead · SESSION C1: the price-only headline, new data through view.table, the scans of 6.1, 4.7, 3.3 and 6.7 and the freeze's file, the skill, 4.11 and stats.py's quote. Lab code, tests first. STOPPED: session C2 is next (12:04pm to 12:58pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-14, "SESSION C1", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-14, "SESSION C1", his words)
 - B2's four readings stand. The guard against an allowance not from
   `main`: "not now. The merge check in RULES.md covers it."
 - Session C split: C1 the code and the skill; C2 the 31 rulings, the rest
@@ -1230,7 +1230,7 @@ the last `## ` heading: do not read this file whole.
 - The 31 rulings, the rest of 6.15, the harness check and Section 6's
   draft: session C2.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - His word on C1's readings (`HANDOFF.md`), and his go for session C2.
 
 **Blockers**
@@ -1238,7 +1238,7 @@ the last `## ` heading: do not read this file whole.
 
 ## 2026-12-14 · Lead · SESSION C2: the number check in line; the rest of 6.15; P1-KNOWN-NULL-3 registered and run once: THE S&P 500 REPORT HOLDS EVERY PART, AND THE RUN STOPPED WITH AN ERROR BEFORE THE S&P 400 (the clean working copy against the skill's loop); the 31 rulings checked; Section 6's draft. STOPPED for his written approval (3:02pm to 3:52pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-14, "SESSION C2", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-14, "SESSION C2", his words)
 - C1's six readings stand; `check_report_numbers.py` brought in line, tests
   first, off the list.
 
@@ -1278,7 +1278,7 @@ the last `## ` heading: do not read this file whole.
 - `CLAUDE.md` line 3: left for the merge, as his ruling allowed.
 - Section 6 is not saved or frozen: his written approval first.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - His rulings on items 1 to 7 of `HANDOFF.md`, "His to rule on", the
   finding first; his written approval of Section 6's draft.
 
@@ -1288,7 +1288,7 @@ the last `## ` heading: do not read this file whole.
 
 ## 2026-12-14 · Lead · SESSION C3: his word on C2 recorded; SECTION 6 SAVED; the skill runs each index on its own; item 8 measured first (its premise did not hold) and built on his second word; PROGRAM.md 352 and Visa's cell; P1-KNOWN-NULL-3'S S&P 400 RUN ONCE AND THE ENTRY RECORDED FROM BOTH REPORTS. STOPPED (4:25pm to 5:31pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-14, "SESSION C3", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-14, "SESSION C3", his words)
 - His eight items on C2 and the template's seed; on item 8, after the
   lead's measurement, his word A.
 
@@ -1326,7 +1326,7 @@ the last `## ` heading: do not read this file whole.
 - Section 6 does not carry the ruling on the second index: the draft he
   approved did not hold it. His to say.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - His word on items 1 to 5 of `HANDOFF.md`, "His to rule on"; what Phase 1
   has left before Gate 1 and the merge.
 
@@ -1335,7 +1335,7 @@ the last `## ` heading: do not read this file whole.
 
 ## 2026-12-18 · Lead · THE DELTA CHECK of what changed since the audit (d4178e3 to now): five parts, one subagent each, each hand-back checked by the lead; report 01c; 57 findings; THE BASELINE REPRODUCES AND NOTHING REGRESSED; THE RULES OF 14 DEC HOLD AT THE FRONT DOOR AND FOUR SIDE DOORS ARE OPEN; nothing fixed. STOPPED for his rulings (5:54pm to 11:15pm NZ, with a stop for the usage limit from after 7:47pm to 11:01pm; from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-18, "THE DELTA CHECK", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-18, "THE DELTA CHECK", his words)
 - His word on session C3's five readings: all stand. Section 6 does not
   carry "each index a run of its own"; it stays in the skill.
 - What the session is for: the check, five parts; it fixes nothing.
@@ -1377,7 +1377,7 @@ the last `## ` heading: do not read this file whole.
 - Nothing fixed: his rule for this session.
 - No new feature run on real data: every probe is on a made-up world.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - His rulings on report 01c: ranks 1 to 4 and 5.1 first; the hook's line;
   the rest as fixes or known limits. What Phase 1 has left before Gate 1
   and the merge.
@@ -1387,7 +1387,7 @@ the last `## ` heading: do not read this file whole.
 
 ## 2026-12-20 · Lead · THE RUN'S RECORD: his rulings on report 01c recorded; 2a and 2b built, tests first: EVALUATE RECORDS THE RUN AND WRITES THE REPORT ITSELF; A CHANGED TIER, SIGN OR SEED IS REFUSED; THE REGISTRY'S CHECK HOLDS AN ENTRY TO ITS REPORTS. STOPPED (9:40pm to 10:18pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-20, "THE RUN'S RECORD", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-20, "THE RUN'S RECORD", his words)
 - His rulings 1 to 8 on report 01c. Rulings 5 and 6 came with blanks
   unfilled (the hook's time on a quiet PC and its line; the connector's
   state): recorded as given, his to fill.
@@ -1428,7 +1428,7 @@ the last `## ` heading: do not read this file whole.
 - The skill's steps 7 and 13 now differ from the code: the words are a
   session of their own (his ruling 4).
 
-**Waiting on Tane**
+**Waiting on the owner**
 - The blanks of rulings 5 and 6. The lead's eight readings in the
   changelog entry. Whether the known limits listed in the hand-over stand.
 
@@ -1438,7 +1438,7 @@ the last `## ` heading: do not read this file whole.
 
 ## 2026-12-22 · Lead · THE SETTINGS, THE VIEW, THE DOOR AND THE TESTS: 2c, 2d, 2e and 2i built, tests first: THE HARNESS READS THE LAB'S SETTINGS FROM THE FILES AT THE RUN; A VIEW HOLDS NOTHING OF THE PANEL; A HOLD BELOW 1 IS REFUSED; THE THREE TESTS CAN FAIL. STOPPED (9:10am to 9:57am NZ, from the clock)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-22, his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-22, his words)
 - The hook's line is four minutes. The Supabase connector is disconnected.
   The lead's eight readings of 20 Dec stand, and the four known limits of 2a
   and 2b.
@@ -1477,7 +1477,7 @@ the last `## ` heading: do not read this file whole.
 - The crash on an S&P 500 report with no headline t (`harness.py` 1337):
   found, not ruled on.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - The hook's time: whether `--dist worksteal` goes into the hook.
 - The crash above. The lead's five readings in the changelog entry.
 
@@ -1486,7 +1486,7 @@ the last `## ` heading: do not read this file whole.
 
 ## 2026-12-22 · Lead · THE CRASH, THE FREEZE, THE LEAD'S FILES AND THE STAMP: the crash on a report with no headline t fixed; 2f, 2g, 2h, 2j and his two things of the morning built, tests first. ALL OF HIS RULING 2 IS BUILT; THE WORDS ARE LEFT. STOPPED (from 12:22pm NZ, from the clock)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-22, the entry from 12:22pm, his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-22, the entry from 12:22pm, his words)
 - The hook is not ruled yet: measure it, change nothing for it.
 - The crash: refused before the record where the values alone mean no month can
   give an IC; otherwise the report is written whole, says why, and enters the
@@ -1523,7 +1523,7 @@ the last `## ` heading: do not read this file whole.
 - A stamped report under "promoted", "rejected", "watchlist" or "exploratory"
   is not named by the check: found, not ruled on.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - The hook's time. The point just above. The lead's nine readings in the
   changelog entry.
 
@@ -1532,7 +1532,7 @@ the last `## ` heading: do not read this file whole.
 
 ## 2026-12-22 · Lead · THE WORDS: two fixes (a stamped report nobody cleared; a feature with no two different values), then the words of his ruling 4 on report 01c: RULES.md, LIMITS.md, THE SKILL AND SECTION 6 SAVED ON HIS WRITTEN APPROVAL. PHASE 1 HAS ONLY THE MERGE LEFT. STOPPED (from 1:54pm NZ, from the clock)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-22, "THE WORDS", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-22, "THE WORDS", his words)
 - The two fixes; a variant and the two indexes; the template's new fields; one
   wording of the materiality rule; the clock rule by hand for a workstream.
 - Section 6 as shown, ten rows; the skill with three corrections.
@@ -1564,7 +1564,7 @@ the last `## ` heading: do not read this file whole.
 - The delta check's part 1 probes refuse their own controls since 2c: their
   made-up world must answer `run_settings.for_index` before they are run again.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - His word to start the merge session.
 
 **Blockers**
@@ -1572,7 +1572,7 @@ the last `## ` heading: do not read this file whole.
 
 ## 2026-12-22 · Lead · M1, THE CHECK BEFORE THE MERGE: the probes run again, 13 of 13 controls through and 35 of 35 refused for their own reason: THE MERGE IS NOT STOPPED. A push to main starts nothing. Six points wait for his rulings. STOPPED (from 4:55pm NZ, from the clock)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-22, "M1", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-22, "M1", his words)
 - V13 is expected refused, on his ruling of 22 Dec; 13 controls and 35 to be
   refused. It is the only one that moves.
 
@@ -1598,7 +1598,7 @@ the last `## ` heading: do not read this file whole.
 - The first run in the clone counted for nothing: the lead's shim that hides
   packages was wrong. Made right and run again.
 
-**Waiting on Tane** (`HANDOFF.md`, "What M1 found, for his rulings")
+**Waiting on the owner** (`HANDOFF.md`, "What M1 found, for his rulings")
 - A third made-up address the pre-push check refuses; `main` merged into the
   branch after the archive tag; what "the CI run" is, since no CI runs tests;
   `openpyxl` and `scipy` in `research/requirements.txt`; two files of the main
@@ -1610,7 +1610,7 @@ the last `## ` heading: do not read this file whole.
 
 ## 2026-12-22 · Lead · M2, THE MERGE: his rulings on M1's six points; the archive tag; main merged into the branch and the whole suite passes; the merge list carried out; the hand-over for Phase 2; the engine pin moved; P1-KNOWN-NULL-4 run once; GATE 1 PASSED; Section 6 frozen (from 5:44pm NZ, from the clock)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-22, "M2", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-22, "M2", his words)
 - M1's six suggestions, with additions to points 2, 3, 5 and 6. The hand-over
   for Phase 2 is written for a workstream session. No push to the Space for
   this merge.
@@ -1652,7 +1652,7 @@ the last `## ` heading: do not read this file whole.
 - One untrue sentence on what the lab uses of `engine/spinoffs.py`, written
   without a search. Corrected in the changelog.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - His go for the squash, and then his push. WS-06 is his to start after it.
 - The eight places where the skill's words and the code part (`CHANGELOG.md`,
   "RUN 2").
@@ -1666,7 +1666,7 @@ the last `## ` heading: do not read this file whole.
 GitHub's `main` at 8:21pm NZ (git's record of the push). The entry above was
 written before it.
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-22, "PULL REQUESTS", his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-22, "PULL REQUESTS", his words)
 - One pull request for each finished piece of work, merged with a merge
   commit, never squashed. He pushes, opens and merges. Section 6 not touched.
 - Every commit on a branch becomes public, and what none may hold.
@@ -1686,7 +1686,7 @@ written before it.
   Windows, with the newest versions the requirements files allow: 4,357
   passed, 15 skipped, 4 failed. Linux itself has not been tried.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - Two of the four will fail on GitHub too: `test_alpaca_py_really_rejects_the_texas_exchange`
   (alpaca-py 0.45 has learned the exchange) and
   `test_per_date_ics_rank_names_against_each_other_on_each_date` (an exact
@@ -1702,7 +1702,7 @@ written before it.
 
 ## 2026-12-23 · Lead · PULL REQUESTS: the four failing tests fixed, a commit for each cause; the suite passes on the newest packages, 0 failed; two items for Phase 4 (from 8:46am NZ, from the clock)
 
-**Decided by Tane** (`CHANGELOG.md`, 2026-12-23, his words)
+**Decided by the owner** (`CHANGELOG.md`, 2026-12-23, his words)
 - The skill's words in steps 7 and 11 stand. The lead's additions at a
   workstream's merge go on its branch, as the last commit before its pull
   request, after the check.
@@ -1722,7 +1722,7 @@ written before it.
   versions the requirements files allow: 4,371 passed, 15 skipped, 0 failed.
 - Report 01's number check: 239 checks, 0 failed.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - His push, the pull request and its merge. Linux is first tried there.
 
 **Blockers**
@@ -1734,7 +1734,7 @@ written before it.
 4,373 passed, 15 skipped. The run on `main` that followed, of the same code:
 4,373 passed, 15 skipped, 2 errors.
 
-**Decided by Tane**
+**Decided by the owner**
 - The fix and the line in `RULES.md`, on one branch. The Phase 0 script is a
   record: not renamed, not edited.
 - The eight places where the skill and the code differ wait until WS-06's
@@ -1758,13 +1758,13 @@ written before it.
 - The lead's checks of the workflow all named `tests/`, and the workflow does
   not: the command it runs was never tried as written before it was pushed.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - His push, the pull request and its merge. Then WS-06, his to start.
 
 **Blockers**
 - None.
 
-## 2026-12-23 · Lead · WS-06's FIRST ENTRY: WS06-REV1M, one-month reversal, is "not shown"; Tane has read it and accepts it as that (from 1:46pm NZ, from the clock)
+## 2026-12-23 · Lead · WS-06's FIRST ENTRY: WS06-REV1M, one-month reversal, is "not shown"; the owner has read it and accepts it as that (from 1:46pm NZ, from the clock)
 
 - S&P 500: mean rank IC +0.0152, t 0.85, bars 1.98 and 2.26; the validation
   sign fails (-0.0001). S&P 400: +0.0052, on the predicted side. Not promoted,
@@ -1822,6 +1822,35 @@ his words): the five points.
 - The commit that holds this line: the short set in the rules, the skill and
   the hand-over; the line at the top of Section 6; the test that stops the lead
   at the next harness check.
+
+**Waiting on the owner**
+- His push, the pull request and its merge. Then WS-06's next session.
+
+**Blockers**
+- None.
+
+## 2026-12-23 · Lead · THE NAME: the files on main no longer hold the owner's name but where it is evidence or locked; nothing else of the code changed; the baseline passes its rule (to 4:54pm NZ, from the clock)
+
+**Decided by the owner**: prepare the clean-up of the files on `main`.
+
+**Done** (branch `lead/name-cleanup`; commit)
+- `1c0934d` the name taken out, 384 files; the baseline's rule before its run.
+- The commit that holds this line: the baseline's results, the records.
+
+**Numbers**
+- 329 `.py` files changed their words. Parsed, none differs in more than the
+  name.
+- The baseline: 2,905 values, 2,904 equal, the last the commit stamp.
+- Left: 705 times in 93 files, 626 of them in the results folders.
+
+**Then, on the owner's word ("Yes, change them")** (to 5:19pm NZ, from the clock)
+- `9e3c853` the approval and the two rules, before a file was changed.
+- `953466b` the name taken out of the results, the manifests, the engine's
+  comments, `research/lab0` and the key that Section 6 names: 86 files.
+- Both rules pass: 328,878 values and lines equal, and the baseline's figures.
+- The commit that holds this line: the engine pin moved to `975364f`, the
+  results of both checks, the records.
+- Left: 61 times in 12 files, where a hash or the registry's check holds them.
 
 **Waiting on the owner**
 - His push, the pull request and its merge. Then WS-06's next session.

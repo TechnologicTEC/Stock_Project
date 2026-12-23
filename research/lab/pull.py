@@ -1,5 +1,5 @@
 """
-The rules of a research data pull (Tane, 4 Dec 2026).
+The rules of a research data pull (the owner, 4 Dec 2026).
 
 - START-UP. The scratch database first, then the two Alpaca market-data keys
   from the main folder's .env and nothing else from it (research.lab.env_keys).
@@ -45,7 +45,7 @@ def no_network():
     library makes it: the three ways Python opens one (looking a name up, socket.create_connection,
     a socket's own connect) are replaced, and put back afterwards.
 
-    Why (Tane, 5 Dec 2026): a dry run is there to count the calls a real run would make. One fetched
+    Why (the owner, 5 Dec 2026): a dry run is there to count the calls a real run would make. One fetched
     six filing lists from SEC while it counted. A dry run that can reach the network is not one."""
     import socket
 

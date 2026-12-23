@@ -23,7 +23,7 @@
     "UA"
   ],
   "left_out": {
-    "ACE": "Tane's ruling of 3 Dec 2026 (registry WS00-H2016, gate_0_ruling_on_ace): a change-log quirk. The log removes ticker ACE under the name Chubb, but ACE was the buyer. The company that left (the old Chubb Corp) did so in mid-January 2016 and can never enter the test."
+    "ACE": "the owner's ruling of 3 Dec 2026 (registry WS00-H2016, gate_0_ruling_on_ace): a change-log quirk. The log removes ticker ACE under the name Chubb, but ACE was the buyer. The company that left (the old Chubb Corp) did so in mid-January 2016 and can never enter the test."
   },
   "calls_made": 4,
   "minutes": 0.1,

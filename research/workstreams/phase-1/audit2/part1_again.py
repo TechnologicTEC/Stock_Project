@@ -1,7 +1,7 @@
 """The delta check's part 1, run again before the merge of Phase 1 (22 Dec
 2026). It finds and reports; it fixes nothing.
 
-Tane's words: "Every probe of a finding I ruled fixed must now be refused; one
+The owner's words: "Every probe of a finding I ruled fixed must now be refused; one
 that still gets through stops the merge", and "Every control must get through;
 if one does not, stop and tell me." The rule in full, with every probe that
 decides and the words its refusal must hold, is in part1_again_ported.py,

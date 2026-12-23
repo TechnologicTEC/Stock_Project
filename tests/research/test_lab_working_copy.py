@@ -1,6 +1,6 @@
 """
 A run that must be traceable to one commit refuses an unclean working copy
-(Tane, 10 Dec 2026, of the WS00-H2016 run: "The script refuses to run with an
+(the owner, 10 Dec 2026, of the WS00-H2016 run: "The script refuses to run with an
 unclean working copy, and writes the commit hash into its result.").
 
 Each test makes a small git repository of its own. Nothing here reads the
@@ -66,7 +66,7 @@ def test_an_untracked_file_is_refused_too(tmp_path):
         working_copy.require_clean(repo)
 
 
-# A RUN'S OWN FILES (Tane, 22 Dec 2026): "When a run's own files are what make the working copy unclean, the refusal says
+# A RUN'S OWN FILES (the owner, 22 Dec 2026): "When a run's own files are what make the working copy unclean, the refusal says
 # so, and says to commit them and never to delete, clean, stash or check them out."
 
 RESULTS = "research/workstreams/ws_06/results"
@@ -136,7 +136,7 @@ def test_a_staged_change_is_refused(tmp_path):
 
 def test_the_working_copy_is_asked_about_whatever_the_callers_environment_says(tmp_path, monkeypatch):
     """W10 of report 01c: GIT_DIR and GIT_WORK_TREE pointed at another, clean repository, and an unclean working copy read as
-    clean, with the other's commit. "the clean check uses the registry's git environment" (Tane, 20 Dec 2026, 2j)."""
+    clean, with the other's commit. "the clean check uses the registry's git environment" (the owner, 20 Dec 2026, 2j)."""
     repo = _repo(tmp_path, {"run.py": "print(1)\n"})
     commit = _git(repo, "rev-parse", "HEAD")
     (tmp_path / "elsewhere").mkdir()

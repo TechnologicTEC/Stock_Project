@@ -1,6 +1,6 @@
 """
 A run that must be traceable to one commit refuses an unclean working copy
-(Tane, 10 Dec 2026, of the WS00-H2016 run: "The script refuses to run with an
+(the owner, 10 Dec 2026, of the WS00-H2016 run: "The script refuses to run with an
 unclean working copy, and writes the commit hash into its result. Tag that
 commit locally (research/ws00-h2016-run); the tag is never pushed.").
 
@@ -38,7 +38,7 @@ class UncleanWorkingCopy(RuntimeError):
 
 def _git(repo, *args: str) -> str:
     """What git prints, asked about `repo` in the registry's git environment: without git's own variables that name
-    another repository (Tane, 20 Dec 2026, his ruling 2j on report 01c: "the clean check uses the registry's git
+    another repository (the owner, 20 Dec 2026, his ruling 2j on report 01c: "the clean check uses the registry's git
     environment"). Until then GIT_DIR pointed at a clean repository made an unclean working copy read as clean."""
     try:
         done = subprocess.run(["git", *args], cwd=repo or REPO, capture_output=True, text=True, check=True, env=registry.git_env())
@@ -53,7 +53,7 @@ def changes(repo=None) -> list[str]:
     return [line for line in _git(repo, "status", "--porcelain").splitlines() if line.strip()]
 
 
-# A RUN'S OWN FILES (Tane, 22 Dec 2026, finishing his ruling 2a on report 01c): "When a run's own files are what make the
+# A RUN'S OWN FILES (the owner, 22 Dec 2026, finishing his ruling 2a on report 01c): "When a run's own files are what make the
 # working copy unclean, the refusal says so, and says to commit them and never to delete, clean, stash or check them out."
 # They are what research.lab.harness writes for a new feature's run: its record, and its report as .json and .md. A record
 # counts as a run whether or not it is kept, so taking it away gains nothing and loses the run's only trace.
@@ -81,7 +81,7 @@ def require_clean(repo=None) -> str:
         runs = a_runs_new_files(repo)
         what_to_do = "" if not runs else (
             f" {len(runs)} file(s) here were written by a run of the harness: {', '.join(runs)}. They are that run's record and report: commit "
-            "them; never delete, clean, stash or check them out (Tane, 22 Dec 2026). The run counts whether or not they are kept.")
+            "them; never delete, clean, stash or check them out (the owner, 22 Dec 2026). The run counts whether or not they are kept.")
         raise UncleanWorkingCopy(f"the working copy is not clean ({len(found)} line(s) of git status): {shown}. Commit first; nothing is run."
                                  + what_to_do)
     return _git(repo, "rev-parse", "HEAD").strip()

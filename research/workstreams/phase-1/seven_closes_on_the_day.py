@@ -2,7 +2,7 @@
 handed out in a spin-off no list holds (Wabtec on GE's day of 25 February
 2019; BellRing, Warner Bros. Discovery, Nextracker and Waters among the 7
 read further on 11 Dec 2026), the engine's factor from each, and its
-comparison with the step the fully adjusted series carries. (Tane, 12 Dec
+comparison with the step the fully adjusted series carries. (the owner, 12 Dec
 2026: "The nine Alpaca calls: go. Dry runs with their counts first.")
 Written and committed before it is run. THE CALLS ARE COUNTED BY --dry-run
 AND WRITTEN DOWN BEFORE ANY IS MADE.
@@ -17,7 +17,7 @@ named below, STOP.
   FLEX  3 January 2024    Nextracker (NXT), 1 x 0.174185
   BDX   10 February 2026  Waters (WAT), 1 x 0.135343148384084
 
-THE RULE (Tane, 8 Dec 2026, of a company that already trades and is handed
+THE RULE (the owner, 8 Dec 2026, of a company that already trades and is handed
 out): "its close on the distribution day times the cited shares per parent
 share."
 
@@ -46,7 +46,7 @@ traded on the day, the parent's from the lab's own file.
 
 SHOWN BESIDE IT, as spin_off_no_list_first_closes.py shows it: THE SERIES'
 OWN STEP, measured in the fully adjusted file, and the engine's factor times
-it, which is 1 where the two agree. THE GAP DECIDES NOTHING (Tane, 8 Dec:
+it, which is 1 where the two agree. THE GAP DECIDES NOTHING (the owner, 8 Dec:
 "Wherever terms and a close are cited and checked, the engine's factor is
 used, whatever the gap"). A cash dividend of the parent that goes ex on the
 day would sit inside the step: the saved list is read for one and it is
@@ -89,7 +89,7 @@ BEFORE, FIRST_AFTER, SECOND_AFTER = base.BEFORE, base.FIRST_AFTER, base.SECOND_A
 SEC_LISTS_FROM = base.SEC_LISTS_FROM
 EXPECTED = (("GE", "2019-02-25", "WAB"), ("POST", "2022-03-11", "BRBR"), ("T", "2022-04-11", "WBD"), ("FLEX", "2024-01-03", "NXT"),
             ("BDX", "2026-02-10", "WAT"))
-WHAT_FOR = ("the close on the day of five companies that already traded and were handed out in a spin-off no list holds (Tane, 8 and 12 Dec "
+WHAT_FOR = ("the close on the day of five companies that already traded and were handed out in a spin-off no list holds (the owner, 8 and 12 Dec "
             "2026), by research/workstreams/phase-1/seven_closes_on_the_day.py")
 
 

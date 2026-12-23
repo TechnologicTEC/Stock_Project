@@ -1,6 +1,6 @@
 """A dividend that Alpaca's list holds TWICE on one ex-day: does the fully
 adjusted series carry it once or twice? A SCAN OF PRICE LEVELS, found while
-reading AIV's day of 3 November 2020 (Tane, 8 Dec 2026: "read the seven steps
+reading AIV's day of 3 November 2020 (the owner, 8 Dec 2026: "read the seven steps
 and AIV in filings before the test"). Written and committed before it is run.
 
 WHAT WAS SEEN BEFORE THIS WAS WRITTEN (8 Dec 2026, from the saved list and

@@ -1,5 +1,5 @@
 """How often the lab's sector source (SEC industry codes) and the platform's
-(Finnhub) disagree (plan tasks 2.4 and 2.5; asked for by Tane on 4 Dec 2026).
+(Finnhub) disagree (plan tasks 2.4 and 2.5; asked for by the owner on 4 Dec 2026).
 
 Names compared: today's S&P 500 and S&P 400 lists, and the 254 past members of
 2021-26 that Phase 0 identified. Those are all the names for which a Finnhub

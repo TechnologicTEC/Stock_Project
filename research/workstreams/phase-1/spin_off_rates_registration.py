@@ -1,5 +1,5 @@
 """The distribution rate of TT's and HSIC's spin-offs, looked for in THE
-COMPLETION 8-K AND THE REGISTRATION FILING. (Tane, 8 Dec 2026: "TT and HSIC:
+COMPLETION 8-K AND THE REGISTRATION FILING. (the owner, 8 Dec 2026: "TT and HSIC:
 read the completion 8-K and the registration filing, calls counted first. If
 there is still no rate, leave them as they are, listed.") It GATHERS passages
 for the lead to read and rules nothing. Written and committed before it is

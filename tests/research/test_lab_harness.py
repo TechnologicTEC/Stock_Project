@@ -8,7 +8,7 @@ month entered before 1 September 2021 while the one-time test has no result
 mean rank IC of 0.10 or more (P1-G3), stamped "suspect: treat as a bug until
 explained".
 
-SINCE 12 DEC 2026 (Tane's point 3a) a new feature runs from its registry
+SINCE 12 DEC 2026 (the owner's point 3a) a new feature runs from its registry
 entry: under purpose "new_feature" the harness takes the noise seed and the
 tier from the entry and refuses a seed, a Tier B switch or a size of noise
 passed by hand. This file describes the report's figures with settings a run
@@ -122,7 +122,7 @@ def _every_feature_of_this_file_stands_for_one_of_the_existing_scores_own(monkey
 
 
 def test_both_bars_are_switched_on_since_gate_p1_g8_passed():
-    """Tane, 8 Dec 2026: "Once P1-G8 passes, both bars become the harness's rule for every verdict." The switch
+    """The owner, 8 Dec 2026: "Once P1-G8 passes, both bars become the harness's rule for every verdict." The switch
     is tied to the registry: it is on, and the gate's entry reads PASSES."""
     from pathlib import Path
 
@@ -167,7 +167,7 @@ def test_the_ic_in_the_report_is_the_rank_ic_of_the_features_values_and_the_door
     assert list(report["by_horizon"][21]["ic"]["by_date"].values()) == pytest.approx(by_hand)
 
 
-# --- a hold longer than the step is not calibrated (Tane, 8 Dec 2026) ----------------------------------------
+# --- a hold longer than the step is not calibrated (the owner, 8 Dec 2026) ----------------------------------------
 #
 # Gate P1-G7 did not pass at 63 trading days. "Until it is settled, any figure at a hold longer than 21
 # trading days is reported with both t's, marked "not calibrated", with no verdict."
@@ -201,7 +201,7 @@ def test_a_hold_of_one_step_keeps_its_verdict():
         assert one["significant"] in (True, False) and one["significant_newey_west"] in (True, False)
 
 
-# THE TWO OVERLAPPING t's LEAVE THE WRITTEN REPORT (Tane, 8 Dec 2026, later: "Take the platform's t and the
+# THE TWO OVERLAPPING t's LEAVE THE WRITTEN REPORT (the owner, 8 Dec 2026, later: "Take the platform's t and the
 # Newey-West t at long holds out of the report; keep them in the result files only."). The bar they were held
 # to goes with them. The result file is not changed.
 
@@ -247,12 +247,12 @@ def test_the_result_file_keeps_both_ts_and_their_bar_at_a_long_hold(tmp_path):
     assert "are left out of this report" in md_path.read_text(encoding="utf-8")
 
 
-# --- the remedy at a long hold: only dates whose holds do not overlap (Tane, 8 Dec 2026) ---------------------
+# --- the remedy at a long hold: only dates whose holds do not overlap (the owner, 8 Dec 2026) ---------------------
 #
 # "At 63 and 126 trading days: only dates whose holds do not overlap. The offset is fixed now, before any
 # result: holds that start in the window's first month. The other offsets are shown beside it, with no verdict
 # from them. ... At 252 trading days: figures only." The verdict stays blank until the second calibration run
-# has passed and Tane has said so.
+# has passed and the owner has said so.
 
 def test_a_long_holds_figures_carry_the_dates_whose_holds_do_not_overlap_from_the_windows_first_month():
     report = harness.evaluate(_noise(), _config(VALIDATION, controls={"other": _noise(9)}))
@@ -384,7 +384,7 @@ def test_a_feature_with_no_two_values_alike_reads_nought_and_no_figure_moves():
     assert f"Months in which equal values cross the edge of the top fifth: 0 of {months}." in text
 
 
-# --- both bars: the Student's bar and the noise bar (Tane, 8 Dec 2026; gate P1-G8) ---------------------------
+# --- both bars: the Student's bar and the noise bar (the owner, 8 Dec 2026; gate P1-G8) ---------------------------
 #
 # "At every hold that gets a verdict, the composite must clear BOTH the exact Student's t bar and the t that 5%
 # of that noise clears ... Once P1-G8 passes, both bars become the harness's rule for every verdict." The lead's
@@ -588,7 +588,7 @@ def test_noise_does_not_trip_the_alarm():
 # purpose, is in test_lab_locks.py.
 
 def test_a_made_up_feature_under_new_feature_is_refused_for_want_of_the_labs_own_settings(tmp_path):
-    """What this file's own Configs meet under "new_feature": built by hand, so no run (Tane, 14 Dec 2026, 6.2: "Under
+    """What this file's own Configs meet under "new_feature": built by hand, so no run (the owner, 14 Dec 2026, 6.2: "Under
     "new_feature" a run's Config is exactly what run_settings makes"). Until that day they met the registry first."""
     asked = []
     feature = interface.Feature(_label(), lambda view, as_of: asked.append(as_of) or pd.Series(0.0, index=view.keys()))
@@ -678,7 +678,7 @@ def test_exposure_is_fitted_on_the_factors_compounded_over_each_hold():
 
 
 def test_a_factor_table_given_with_no_download_date_is_refused_before_anything_is_computed():
-    """Tane, 12 Dec 2026, session 3: "Every report states the download date, since the library revises past values: a
+    """The owner, 12 Dec 2026, session 3: "Every report states the download date, since the library revises past values: a
     known limit." So a run that hands the harness factors and no date for them is not made."""
     factor_days = {day: {"Mkt-RF": 0.1} for day in DAYS}
     asked = []
@@ -721,7 +721,7 @@ def test_a_report_made_with_no_factor_table_says_so_and_names_no_download():
     assert "downloaded" not in harness.markdown(report).split("## 10. Known factors")[1]
 
 
-# --- the rows Section 6.4 judges (Tane, 11 Dec 2026) -----------------------------------------------------------------
+# --- the rows Section 6.4 judges (the owner, 11 Dec 2026) -----------------------------------------------------------------
 # "the rows that get a noise bar and a verdict are exactly those PROGRAM's Tier A and Tier B rules judge; every other
 # row is figures, no verdict." At the hold of one step: by split, discovery and validation ("has the predicted sign
 # in discovery and validation"), and the incremental IC ("has positive incremental IC"). Each gets its own noise bar,
@@ -759,7 +759,7 @@ def _rows_on(monkeypatch) -> None:
     monkeypatch.setattr(harness, "ROW_BARS_ON", True)
 
 
-# OVERRULED ON 12 DEC 2026 (Tane: "Overruled on the split rows and the incremental row: where Section 6.4 judges a row
+# OVERRULED ON 12 DEC 2026 (the owner: "Overruled on the split rows and the incremental row: where Section 6.4 judges a row
 # by its sign, it is judged by its sign; the noise bar is shown beside it, no verdict from it. Where the section asks
 # for a bar, both bars."). The three rows keep their own noise bar, as figures beside them; what is judged is the sign.
 
@@ -836,7 +836,7 @@ def test_a_split_row_of_a_feature_with_no_predicted_sign_has_no_sign_to_hold(mon
 
 
 def test_the_incremental_row_reads_in_the_predicted_direction(monkeypatch):
-    """Tane, 12 Dec 2026, later that morning: "Incremental row: 'in the predicted direction'." The harness does not
+    """The owner, 12 Dec 2026, later that morning: "Incremental row: 'in the predicted direction'." The harness does not
     orient a feature, so for one predicted to be negative "has positive incremental IC" is a mean incremental IC
     BELOW zero. The same values, predicted the other way, read the other way; with no predicted sign there is no
     direction to hold."""
@@ -943,7 +943,7 @@ def test_switched_on_the_markdown_shows_the_rows_bars_beside_the_headlines(monke
     assert "clears both bars" not in incremental and "no verdict is taken from" in incremental
 
 
-# --- Tier B's bar at 0.5% (Tane, 12 Dec 2026; registry phase-1.yaml, decisions_added_12_dec_2026, and gate P1-G10) ----
+# --- Tier B's bar at 0.5% (the owner, 12 Dec 2026; registry phase-1.yaml, decisions_added_12_dec_2026, and gate P1-G10) ----
 # "Build Tier B's 0.5% bar on about 20,000 noise features with the faster path, its calibration check registered before
 # it runs. ... Where the section asks for a bar, both bars." PROGRAM.md Section 6.4, Tier B: "the same, but at the 0.5%
 # two-sided critical value". A setting of the run (Config.tier_b), for the headline at the hold of one step; behind a
@@ -1037,7 +1037,7 @@ def test_asked_for_tier_b_the_markdown_shows_both_bars_at_half_a_percent(monkeyp
     assert "P1-G10" in section and "Section 6.4" in section
 
 
-# --- costs (Tane, 7 Dec 2026; registry phase-1.yaml, decisions_added_7_dec_2026, costs) -------------------------------
+# --- costs (the owner, 7 Dec 2026; registry phase-1.yaml, decisions_added_7_dec_2026, costs) -------------------------------
 
 def _on(universe: str, months, **changes) -> harness.Config:
     panel = interface.Panel(_Source(), months, {month.label: NAMES for month in months}, universe=universe)
@@ -1088,7 +1088,7 @@ def test_a_report_is_written_as_json_and_markdown_and_never_over_an_earlier_one(
                     "Known factors"):
         assert heading in text, heading
     assert "1.96" not in text
-    # Tane, 14 Dec 2026, his answer on 4.10: "the report test checks the first JSON is unchanged." A later report, which
+    # The owner, 14 Dec 2026, his answer on 4.10: "the report test checks the first JSON is unchanged." A later report, which
     # would show if it were written over the first, is refused, and both files are as they were, byte for byte; and so
     # where the JSON alone is there.
     first_json, first_md = json_path.read_bytes(), md_path.read_bytes()

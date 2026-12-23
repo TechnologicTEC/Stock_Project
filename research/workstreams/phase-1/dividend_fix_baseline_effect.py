@@ -1,5 +1,5 @@
 """What the fix of the dividends listed twice does to the 2021-26 baseline, and
-what DELL's move to the engine's factor does to it. (Tane, 8 Dec 2026, that
+what DELL's move to the engine's factor does to it. (the owner, 8 Dec 2026, that
 night: "then run the level check again and measure the 2021-26 baseline
 beside Phase 0's numbers"; and "Measure DELL's effect on the 2021-26
 baseline.") Written and committed before it is run.

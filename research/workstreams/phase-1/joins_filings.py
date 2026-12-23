@@ -1,8 +1,8 @@
 """What each company's own filings say happened at a join between two price
-files (Tane, 4 Dec 2026; registry phase_1_decisions, joins_between_two_files).
+files (the owner, 4 Dec 2026; registry phase_1_decisions, joins_between_two_files).
 
 A name's bars can come from two price files: an earlier ticker, then today's
-(price_pieces.csv). Tane's rule: a return crosses the join only where it is
+(price_pieces.csv). The owner's rule: a return crosses the join only where it is
 shown to be the same shares. One way to show it is the company's own filing
 saying one share became one share with nothing handed out to shareholders at
 the join. Every other join gives no return.

@@ -1,7 +1,7 @@
 # Hand-over archive (superseded; kept for its detail)
 
 **Everything below is superseded.** It is `research/HANDOFF.md` as it stood
-on 7 Dec 2026, moved here whole on Tane's word that day so that `HANDOFF.md`
+on 7 Dec 2026, moved here whole on the owner's word that day so that `HANDOFF.md`
 holds only the current state and one starter prompt. Its starter prompts
 must not be used. Where it and `HANDOFF.md`, `CHANGELOG.md` or the registry
 disagree, they win. The rules its prompts repeat are now `research/RULES.md`.
@@ -12,7 +12,7 @@ Not copied here. It is `research/HANDOFF.md` as committed at `de033db`:
 
     git show de033db:research/HANDOFF.md
 
-It stopped with seven points for Tane after the sort of the data check's
+It stopped with seven points for the owner after the sort of the data check's
 differences. Six were answered on 11 Dec 2026 (`CHANGELOG.md`, 2026-12-11,
 "an evening session, 7:10pm"): COR and DOC get keys of their own; the four
 series are checked against Alpaca's list under the earlier tickers; every
@@ -27,7 +27,7 @@ Not copied here. It is `research/HANDOFF.md` as committed at `41f1729`:
     git show 41f1729:research/HANDOFF.md
 
 It stopped with the result of `WS00-H2016` recorded ("not shown in
-2016-2021" for both indexes) and four points for Tane, all answered that
+2016-2021" for both indexes) and four points for the owner, all answered that
 night (`CHANGELOG.md`, 2026-12-10, "a late session, 9:11pm"): the count is
 41; the data check's differences were sorted; the lock's words changed in
 `RULES.md`; the order of what waited was given. Its starter prompt must not
@@ -40,7 +40,7 @@ Not copied here. It is `research/HANDOFF.md` as committed at `15b4056`:
     git show 15b4056:research/HANDOFF.md
 
 It stopped with stage 2 of `WS00-H2016` stopped by an error and five points
-for Tane, all answered that night (`CHANGELOG.md`, 2026-12-10, "a night
+for the owner, all answered that night (`CHANGELOG.md`, 2026-12-10, "a night
 session"). The fix was made, stage 1 run again and stage 2 run to its end:
 the test has its result. Its starter prompt must not be used.
 
@@ -50,7 +50,7 @@ Not copied here. It is `research/HANDOFF.md` as committed at `1184743`:
 
     git show 1184743:research/HANDOFF.md
 
-It stopped with stage 1 of `WS00-H2016` run and five points for Tane, all
+It stopped with stage 1 of `WS00-H2016` run and five points for the owner, all
 answered that evening with his second go (`CHANGELOG.md`, 2026-12-10, "the
 second go"). Stage 2 then stopped with an error. Its starter prompt must not
 be used.
@@ -61,7 +61,7 @@ Not copied here. It is `research/HANDOFF.md` as committed at `42f24fd`:
 
     git show 42f24fd:research/HANDOFF.md
 
-It stopped before stage 1 of `WS00-H2016` with three points for Tane to rule
+It stopped before stage 1 of `WS00-H2016` with three points for the owner to rule
 and four more open, all answered that evening (`CHANGELOG.md`, 2026-12-10,
 "an evening session"). Its starter prompt must not be used.
 
@@ -72,7 +72,7 @@ Not copied here. It is `research/HANDOFF.md` as committed at `e6bf925`:
     git show e6bf925:research/HANDOFF.md
 
 It stopped with the `WS00-H2016` run script written and not run, and put six
-open points to Tane, all answered on 10 Dec (`CHANGELOG.md`, 2026-12-10, "a
+open points to the owner, all answered on 10 Dec (`CHANGELOG.md`, 2026-12-10, "a
 fresh session"). Its starter prompt must not be used.
 
 # The hand-over of 8 Dec 2026, 6:44pm NZ (superseded the same night at 9:46pm; kept by reference)
@@ -82,7 +82,7 @@ Not copied here. It is `research/HANDOFF.md` as committed at `c694bdf`:
     git show c694bdf:research/HANDOFF.md
 
 It stopped with gate P1-G8 passed, both bars switched on, and ten open
-points put to Tane, all answered that night (`CHANGELOG.md`, 2026-12-08, "a
+points put to the owner, all answered that night (`CHANGELOG.md`, 2026-12-08, "a
 fresh session, 8:30pm"). Its starter prompt must not be used.
 
 # The hand-over of 8 Dec 2026, 4:42pm NZ (superseded the same evening at 6:44pm; kept by reference)
@@ -93,7 +93,7 @@ Not copied here. It is `research/HANDOFF.md` as committed at `7630a9b`:
 
 It stopped with the measurement on the real returns (sticky noise at 21
 trading days clears the Student's bar 7.25% of the time) and put eleven open
-points to Tane, all answered that evening (`CHANGELOG.md`, 2026-12-08, "a
+points to the owner, all answered that evening (`CHANGELOG.md`, 2026-12-08, "a
 fresh session, 5:30pm"). Its starter prompt must not be used.
 
 # The hand-over of 8 Dec 2026, 2:45pm NZ (superseded the same afternoon at 4:42pm; kept by reference)
@@ -103,7 +103,7 @@ Not copied here. It is `research/HANDOFF.md` as committed at `a63dc24`:
     git show a63dc24:research/HANDOFF.md
 
 It stopped with the second calibration run (sticky noise at 21 trading days,
-37 of 400) and put eight open points to Tane, all answered that afternoon
+37 of 400) and put eight open points to the owner, all answered that afternoon
 (`CHANGELOG.md`, 2026-12-08, "a fresh session, 3:44pm"). Its starter prompt
 must not be used.
 
@@ -114,7 +114,7 @@ Not copied here. It is `research/HANDOFF.md` as committed at `58c1e84`:
     git show 58c1e84:research/HANDOFF.md
 
 It stopped with the counts of the study of P1-G7's cause and put five open
-points to Tane, all answered that afternoon (`CHANGELOG.md`, 2026-12-08, "a
+points to the owner, all answered that afternoon (`CHANGELOG.md`, 2026-12-08, "a
 fresh session, 1:50pm"). Its starter prompt must not be used.
 
 # The hand-over of 8 Dec 2026, 12:21pm NZ (superseded the same afternoon; kept by reference)
@@ -124,7 +124,7 @@ Not copied here. It is `research/HANDOFF.md` as committed at `2e9292f`:
     git show 2e9292f:research/HANDOFF.md
 
 It stopped with the gate results (six pass; P1-G7, the calibration, does
-not) and put three open points to Tane, all answered that afternoon
+not) and put three open points to the owner, all answered that afternoon
 (`CHANGELOG.md`, 2026-12-08, "a fresh session, 12:30pm"). Its starter prompt
 must not be used.
 
@@ -134,7 +134,7 @@ Not copied here. It is `research/HANDOFF.md` as committed at `0678088`:
 
     git show 0678088:research/HANDOFF.md
 
-It stopped before the gate checks and put three open points to Tane, all
+It stopped before the gate checks and put three open points to the owner, all
 answered that day (`CHANGELOG.md`, 2026-12-08, "a fresh session, 11:40am").
 Its starter prompt must not be used.
 
@@ -145,7 +145,7 @@ Not copied here. It is `research/HANDOFF.md` as committed at `e8fda0b`:
     git show e8fda0b:research/HANDOFF.md
 
 It stopped before the loader's third source was built and put four open
-points to Tane, all answered that morning (`CHANGELOG.md`, 2026-12-08,
+points to the owner, all answered that morning (`CHANGELOG.md`, 2026-12-08,
 "11am"). Its starter prompt must not be used.
 
 # The hand-over of 8 Dec 2026, 10:32am NZ (superseded the same morning at 10:56am; kept by reference)
@@ -155,7 +155,7 @@ Not copied here. It is `research/HANDOFF.md` as committed at `7549dbe`:
     git show 7549dbe:research/HANDOFF.md
 
 It stopped on the one row (IHS Markit's, not Aspen's) and put four open
-points to Tane, all answered that morning (`CHANGELOG.md`, 2026-12-08,
+points to the owner, all answered that morning (`CHANGELOG.md`, 2026-12-08,
 "10:40am"). Its starter prompt must not be used.
 
 # The hand-over of 7 Dec 2026, 11:20pm NZ (superseded on 8 Dec 2026 at 10:32am; kept by reference)
@@ -164,7 +164,7 @@ Not copied here. It is `research/HANDOFF.md` as committed at `fa093ad`:
 
     git show fa093ad:research/HANDOFF.md
 
-Its four open points were answered by Tane on the morning of 8 Dec
+Its four open points were answered by the owner on the morning of 8 Dec
 (`CHANGELOG.md`, 2026-12-08, "a fresh session, 10am"). Its starter prompt
 must not be used.
 
@@ -175,14 +175,14 @@ Not copied here. They are `research/HANDOFF.md` as committed at `08dde8d`:
     git show 08dde8d:research/HANDOFF.md
 
 The 8:55pm hand-over stopped on the failed run 2 of `P1-C3` and put six open
-points to Tane, all answered at 9:45pm. The 10:25pm block above it was
+points to the owner, all answered at 9:45pm. The 10:25pm block above it was
 written when a usage limit cut the next session off; two things it said
 rested on a spoiled comparison and were withdrawn (`CHANGELOG.md`, the entry
 "9:45pm session, second half"). Their starter prompt must not be used.
 
 # The hand-over of 7 Dec 2026, 7:18pm NZ (superseded at 8:55pm the same evening; moved here without its starter prompt)
 
-Its starter prompt must not be used. Tane gave his go on its build plan, his
+Its starter prompt must not be used. The owner gave his go on its build plan, his
 four decisions and his answers to its seven open points that evening
 (`CHANGELOG.md`, 2026-12-07, "a fresh session, 8pm").
 
@@ -195,18 +195,18 @@ Phase 1 is on branch `research/phase-1`, in the working copy
 `.claude/worktrees/research-phase-1`. Not merged, not pushed. Nothing is
 running and nothing is uncommitted. Nothing waits on a pull.
 
-**STOPPED for Tane: his go on the build plan below, and its four decisions.**
+**STOPPED for the owner: his go on the build plan below, and its four decisions.**
 
 ## Where it stood (7:18pm)
 
 **The rulings on the split lists are built on both sides: what scales a share
 count, and what is done to a price series. The door is checked on every real
-event. Tane's eight answers of this evening are carried out and recorded
+event. The owner's eight answers of this evening are carried out and recorded
 under `WS00-H2016`. Tasks 2.14 to 2.17 and the gate checks are NOT started.**
 
 | Thing | State |
 |---|---|
-| The table of fixes (`split_list_fixes.csv`) | **48 rows**: the 45 of Tane's ruling and three two-for-one splits of 2015 (Global Payments, Edwards, Ross Stores) |
+| The table of fixes (`split_list_fixes.csv`) | **48 rows**: the 45 of the owner's ruling and three two-for-one splits of 2015 (Global Payments, Edwards, Ross Stores) |
 | What scales a share count (`prices.share_splits`) | Built. Phase 0's fixed correction and the lab's market cap read it |
 | The price-series door (`prices.price_changes`, `fixed_closes`; `split_lists.for_price_series`) | **Built**, tests first. `stretches_for` applies it to the fully adjusted closes |
 | The door on real events (`results/price_door_level_check.json`) | **21 of 21 changed rows hold**, within what rounding to a cent allows. Levels only |
@@ -223,7 +223,7 @@ under `WS00-H2016`. Tasks 2.14 to 2.17 and the gate checks are NOT started.**
 Research tests: 931 passed, 3 skipped. The whole suite: 2,844 passed, 15
 skipped, none failed (7:14pm NZ).
 
-## The build plan for the Step 3 tools (put to Tane at 7:18pm; his go came at 8pm with one change)
+## The build plan for the Step 3 tools (put to the owner at 7:18pm; his go came at 8pm with one change)
 
 Everything test first, each test seen to fail. `lab0` is not edited. No new
 pull except the one named in decision D. Each numbered step ends in a commit
@@ -241,7 +241,7 @@ and a check that can fail.
    on days SEC's dated lists carry its number). First a count of what the
    rule changes across every name. Known beforehand: WestRock (last own bar 5
    July 2024) and SBNY (after 10 March 2023). If it flags more than those
-   two, the list comes to Tane before anything is cut.
+   two, the list comes to the owner before anything is cut.
 2. **The feature interface and the four factors wrapped** (the rest of
    2.14). `compute(panel, as_of)` with its label. A feature that asks for a
    row after its as-of date gets an error (P1-G4). The four factors call the
@@ -260,7 +260,7 @@ and a check that can fail.
 6. **The gate checks P1-G1 to P1-G7, exactly as registered. STOP with the
    results, pass or fail.** `WS00-H2016` is not started.
 
-**Four decisions the plan needed from Tane** (all four answered at 8pm).
+**Four decisions the plan needed from the owner** (all four answered at 8pm).
 
 - **A. Momentum at a cut.** The lead's recommendation: the loader hands the
   engine only a name's bars SINCE ITS LAST CUT (a join that is not one share
@@ -288,7 +288,7 @@ and a check that can fail.
   Until he says go the report prints "not computed" for that metric. SPY for
   metric 4 is already on disk.
 
-## For Tane, open at 7:18pm (all seven answered at 8pm)
+## For the owner, open at 7:18pm (all seven answered at 8pm)
 
 1. **The same-company join: the count he asked for.** In 2016 to August 2021
    three passes (Alcoa to Arconic, 1 November 2016; Arconic to Howmet, 1
@@ -354,7 +354,7 @@ and a check that can fail.
 # The hand-over of 7 Dec 2026, 6:14pm NZ (superseded the same evening; moved here without its starter prompt)
 
 Its starter prompt must not be used. Its eight open points were answered by
-Tane that evening (`CHANGELOG.md`, 2026-12-07, the evening entries).
+the owner that evening (`CHANGELOG.md`, 2026-12-07, the evening entries).
 
 **Research hand-over: where Phase 1 stands**
 
@@ -371,7 +371,7 @@ running and nothing is uncommitted. Nothing waits on a pull.
 
 ## Where it stood (6:14pm)
 
-**The split lists are counted, read in the filings, ruled by Tane and
+**The split lists are counted, read in the filings, ruled by the owner and
 recorded under `WS00-H2016`. The share-count half of the fix is built. The
 price-series half is ruled, its inputs are pulled, and it is NOT BUILT.**
 
@@ -418,7 +418,7 @@ skipped, none failed (6:17pm NZ, at the hand-over).
    again (rename its result first): returns from September 2021 must not
    move.
 2. **Complete the record under `WS00-H2016`** with what was built.
-3. **A short build plan to Tane, then STOP for his go:** task 2.14 (the
+3. **A short build plan to the owner, then STOP for his go:** task 2.14 (the
    feature interface; the four factors wrapped so they equal `lab0/rebuild`
    point for point; a feature that asks for a row after its as-of date gets
    an error; the loader uses `company_numbers.filings_for` and
@@ -430,7 +430,7 @@ skipped, none failed (6:17pm NZ, at the hand-over).
 4. **After his go:** build them, run P1-G1 to P1-G7 exactly as registered,
    STOP with the results. Do not start `WS00-H2016`.
 
-## For Tane, open at 6:14pm (all eight answered that evening)
+## For the owner, open at 6:14pm (all eight answered that evening)
 
 1. **Arconic's last member month (April 2020)** is entered on 1 April 2020,
    the day the ticker ARNC passed to the company handed out. Its bars from
@@ -475,12 +475,12 @@ skipped, none failed (6:17pm NZ, at the hand-over).
   companies' bars. Their manifests are in git.
 
 (Its starter prompt is left out here on purpose: it is the one this evening's
-session was started with, and Tane's answers to it are in `CHANGELOG.md`.)
+session was started with, and the owner's answers to it are in `CHANGELOG.md`.)
 
 # Phase 0 hand-over
 
 First written 3 Dec 2026 (12:30pm NZ) for the session that wrote the report.
-**Updated the evening of 3 Dec 2026 (NZ), part-way through Tane's review of
+**Updated the evening of 3 Dec 2026 (NZ), part-way through the owner's review of
 that report, and again on 4 Dec 2026 at 11:15pm NZ and on 5 Dec 2026 at
 4:55pm and 6:35pm NZ, in Phase 1.** The first
 section below, "Phase 1: where it stands", is the current state. Everything
@@ -492,7 +492,7 @@ The full record is `research/LOG.md`, `research/CHANGELOG.md` and
 
 ## Phase 1: where it stands (5 Dec 2026, 8:00pm NZ, handed to a fresh session)
 
-> **UPDATE, 7 Dec 2026, 5:16pm NZ (a session in progress, STOPPED for Tane).**
+> **UPDATE, 7 Dec 2026, 5:16pm NZ (a session in progress, STOPPED for the owner).**
 > The split lists are counted, read in the filings and RULED, and NOT FIXED
 > (`registry/phase-1.yaml`, `P1-C2`; `split_list_rulings.csv`;
 > `CHANGELOG.md`, the entries dated 2026-12-07). Of 197 events, 86 were read:
@@ -500,8 +500,8 @@ The full record is `research/LOG.md`, `research/CHANGELOG.md` and
 > carries a spin-off, 5 are of other kinds, 3 are not settled. Silgan's
 > two-for-one of May 2017 is missing from the lists and from the price
 > series. All 45 non-splits are a step in the adjusted price files too.
-> **Waiting on Tane: his ruling** on what is taken out of the lists, on the
-> price series (returns and momentum), and on the items marked FOR TANE in
+> **Waiting on the owner: his ruling** on what is taken out of the lists, on the
+> price series (returns and momentum), and on the items marked FOR THE OWNER in
 > the rulings table. The plausibility check's upper line is now $20 trillion
 > (the same 53 name-months). Still to do after his ruling: the fix, test
 > first; the corrections measured together; the short build plan; then, on
@@ -515,7 +515,7 @@ this one wins. Phase 1 is on branch `research/phase-1`, in the working copy
 running and nothing is uncommitted.
 
 **The universe tables are rebuilt and the lab's market cap is version 1.**
-The session stopped there, as Tane asked. **Next is the Step 3 gate checks,
+The session stopped there, as the owner asked. **Next is the Step 3 gate checks,
 in a fresh session.**
 
 ### What is done
@@ -530,7 +530,7 @@ in a fresh session.**
 Research tests: 849 passed, 3 skipped. The whole suite: 2,762 passed, 15
 skipped, none failed (8:01pm NZ, at the hand-over).
 
-### Market cap version 1, in short (Tane's rulings of 5 Dec; README has it in full)
+### Market cap version 1, in short (the owner's rulings of 5 Dec; README has it in full)
 
 1. The newer of the cover-page count and the engine's tag, at most 200 days
    old. A zero count is no count.
@@ -560,13 +560,13 @@ of the name-months that have a price. The check takes out 53 name-months:
    and `facts_together` get used), 2.15 (stats and harness), 2.16, 2.17, and
    Phase 0's identity rule in the lab's loader (WestRock, SBNY). STOP with
    the gate results, pass or fail.
-2. Then Step 4, the 2016-2021 test: the no-return checks, STOP, Tane's go.
+2. Then Step 4, the 2016-2021 test: the no-return checks, STOP, the owner's go.
 
 **Neither the gates nor that test uses market cap version 1.** P1-G1 uses
 the engine's market cap, P1-G2 Phase 0's saved panels, and `WS00-H2016` is
 registered on Phase 0's market cap with the fixed split scaling.
 
-### For Tane, open (nothing here blocks the gate checks)
+### For the owner, open (nothing here blocks the gate checks)
 
 - **The split lists hold events that are not splits of the company's
   shares. FOUND 5 Dec, NOT FIXED, NOT COUNTED.** Community Health's list has
@@ -616,7 +616,7 @@ registered on Phase 0's market cap with the fixed split scaling.
 - **Times were written ahead of the clock** and corrected from `git log`.
 - **A check written by the lead failed on a labelling quirk** (a company
   whose usual cover count is zero) and stopped the build for an hour. It was
-  right to stop: Tane's answer (a zero count is no count) fixed the cause.
+  right to stop: the owner's answer (a zero count is no count) fixed the cause.
 - **The labels used to score a rule are not findings.** They called
   Arconic's right counts wrong, and that led to the split-list fault above.
 - **A dry run undercounted** because filing lists were not saved. Fetch the
@@ -639,7 +639,7 @@ folder's branch, do not make a second Phase 1 branch, and do not push.
 
 Read these first, in this order, in that working copy:
 1. research/HANDOFF.md: the whole first section, "Phase 1: where it stands"
-2. research/CHANGELOG.md: the entries dated 2026-12-05 from "Tane's seven
+2. research/CHANGELOG.md: the entries dated 2026-12-05 from "the owner's seven
    answers of about 7:25pm NZ" to the end
 3. research/LOG.md: the last two entries
 4. research/plans/phase-1-plan.md: Step 3 in the plan's text (the gate
@@ -724,12 +724,12 @@ Rules that hold:
   from the clock or from git log (not guessed ahead of it).
 ```
 
-## Phase 1, where it stood at 6:35pm on 5 Dec (STOPPED for Tane then; kept for detail; the section above wins)
+## Phase 1, where it stood at 6:35pm on 5 Dec (STOPPED for the owner then; kept for detail; the section above wins)
 
-Its "Waiting on Tane" was answered at about 7:25pm (`CHANGELOG.md`) and its
+Its "Waiting on the owner" was answered at about 7:25pm (`CHANGELOG.md`) and its
 "What to do next" is carried out. Its starter prompt is SUPERSEDED.
 
-**The work is STOPPED for Tane.** He asked for rule C to be built and the
+**The work is STOPPED for the owner.** He asked for rule C to be built and the
 universe tables rebuilt. Rule C was measured first, as he said, and one of
 the four conditions written before that run did not hold. So nothing is
 built, the universe tables are NOT rebuilt, and the market cap is NOT yet
@@ -748,10 +748,10 @@ built, the universe tables are NOT rebuilt, and the market cap is NOT yet
 Research tests: 823 passed, 3 skipped. The whole suite at 6:33pm NZ: 2,736
 passed, 15 skipped, none failed.
 
-### Waiting on Tane (his answers decide what is built)
+### Waiting on the owner (his answers decide what is built)
 
 **A. Rule C with his change: build it as measured, or not?**
-(`CHANGELOG.md`, "rule C with Tane's change"; `results/
+(`CHANGELOG.md`, "rule C with the owner's change"; `results/
 share_count_rule_c_change.json`.)
 - His own condition holds: no spike gets through (0 of 22), Garmin twice,
   Gallagher and TXNM are held, and the change lets nothing new through.
@@ -800,7 +800,7 @@ share_count_rule_c_change.json`.)
    two old tables (in the main folder's `research/data/panels/phase1/`) and
    `results/build_universe.json` first, and commit the rename.
 4. **Call the market cap "v1" and write its limits in `research/lab/
-   README.md`.** Known limits to record (Tane): **Hexcel** (a count a
+   README.md`.** Known limits to record (the owner): **Hexcel** (a count a
    million times too large on two filings of 2024, repeated, with no second
    source to contradict it: 4 name-months) and **Dow** (the old Dow Chemical
    filed 100 shares as a subsidiary: 1 name-month). Also: a count wrong by
@@ -809,7 +809,7 @@ share_count_rule_c_change.json`.)
    the lab knows a split by key and a company's counts can run across
    several keys (Arconic); the multi-class limits under B.
 5. **Bring this file up to date and STOP.** The Step 3 gate checks (P1-G1 to
-   P1-G7) start in a FRESH session (Tane). They need 2.14 to 2.17 and Phase
+   P1-G7) start in a FRESH session (the owner). They need 2.14 to 2.17 and Phase
    0's identity rule in the lab's loader, none of which is built.
 
 ### Decided on 5 Dec after 4:55pm, and where each is written
@@ -818,7 +818,7 @@ share_count_rule_c_change.json`.)
   (`results/share_count_acceptance.json`; registry `share_count_acceptance`).
   On 110,450 name-months, 102 on a wrong count today: A leaves 2,190 with no
   count; B lets all 6 lasting errors through; C lets 2 of 6 through.
-- **Tane chose rule C with one change** (his words: `CHANGELOG.md`, "Tane's
+- **The owner chose rule C with one change** (his words: `CHANGELOG.md`, "the owner's
   answer of about 6:10pm NZ"): the last accepted count is from the same SEC
   company number; after a change of number, or a shell company's first real
   count, the first count is accepted at once.
@@ -827,7 +827,7 @@ share_count_rule_c_change.json`.)
 - **Visa is read** (`visa_as_converted.csv`): 41 of 45 reports. Four annual
   reports of 2015 to 2018 have no such fact and are not filled in.
 - **The research tests are run, and their result read, before every
-  commit** (Tane; a commit went in with a failing test at 5:29pm).
+  commit** (the owner; a commit went in with a failing test at 5:29pm).
 - **The gate checks start in a fresh session,** not the one that rebuilds
   the tables.
 
@@ -835,7 +835,7 @@ share_count_rule_c_change.json`.)
 
 | Module | What it is |
 |---|---|
-| `share_count_candidates.py` | The three acceptance rules as walks by filing day; `walk(..., "C", shell_under=100_000)` is the one Tane chose. Labels for scoring |
+| `share_count_candidates.py` | The three acceptance rules as walks by filing day; `walk(..., "C", shell_under=100_000)` is the one the owner chose. Labels for scoring |
 | `share_classes.py` | The multi-class ruling: the quarter's average for the 73, Berkshire x 1,500, Visa's own total |
 | `xbrl_instance.py` | Reads a filing's own data file: class counts, and a company's own fact by name |
 
@@ -887,9 +887,9 @@ Then check, and tell me in a few lines what you found: git status is clean,
 python -m pytest tests/research -q passes (823 passed, 3 skipped on 5 Dec),
 and the whole suite passes (2,736 passed at 6:33pm on 5 Dec).
 
-My answers to the questions under "Waiting on Tane" in HANDOFF.md:
+My answers to the questions under "Waiting on the owner" in HANDOFF.md:
 
-  [Tane's answers go here: A, rule C with the change; B, the multi-class
+  [the owner's answers go here: A, rule C with the change; B, the multi-class
   ruling.]
 
 Then carry out "What to do next, in order" from HANDOFF.md, with a commit
@@ -960,7 +960,7 @@ earlier on 5 Dec still holds.
   no count (24 real changes never accepted); rule B lets all 6 lasting
   errors through; rule C lets 2 of 6 through (Hexcel, Dow; 5 name-months)
   and holds Garmin.
-- **Tane chose rule C with one change (about 6:10pm NZ; his words in
+- **The owner chose rule C with one change (about 6:10pm NZ; his words in
   `CHANGELOG.md`):** the last accepted count must be from the same SEC
   company number; after a change of number, or a shell company's first real
   count, the first count is accepted at once. Measure that no known error
@@ -978,7 +978,7 @@ earlier on 5 Dec still holds.
   limits in the README; this file brought fully up to date; STOP. **The Step
   3 gate checks start in a fresh session, not this one.**
 - **The research tests are run, and their result read, before every
-  commit** (Tane; a commit went in with a failing test at 5:29pm).
+  commit** (the owner; a commit went in with a failing test at 5:29pm).
 - Whole suite at 6:11pm NZ: 2,714 passed, 15 skipped. Research tests: 801
   passed, 3 skipped.
 
@@ -987,7 +987,7 @@ earlier on 5 Dec still holds.
 | Plan task | State |
 |---|---|
 | 2.1 to 2.9, 2.13 | Done (membership, prices, returns, the dividend check and its limit) |
-| 2.10 share counts | Done. Tane's rule: the newer of the cover-page count and the engine's tag, at most 200 days old, source on every row. No general fallback (the average was within 2% on 87.51%; he asked for 90%) |
+| 2.10 share counts | Done. The owner's rule: the newer of the cover-page count and the engine's tag, at most 200 days old, source on every row. No general fallback (the average was within 2% on 87.51%; he asked for 90%) |
 | 2.11 market cap | Built (`research/lab/market_cap.py`), with the split scaling fixed. NOT final: nothing yet checks for a wrong count, and names with more than one class of share have no count |
 | 2.12 universe table | Built (`research/lab/universe.py`, `build_universe.py`; tables in `research/data/panels/phase1/`). **To be rebuilt** once the share-count rule is settled. The `market_cap` column must not be used yet |
 | 2.14 to 2.17, the identity rule in the loader, Step 3 gate checks, the 2016-2021 test | Not started |
@@ -995,7 +995,7 @@ earlier on 5 Dec still holds.
 Research tests: 739 passed, 3 skipped. The whole suite: 2,652 passed, 15
 skipped, none failed.
 
-### What to do next, in order (Tane's answer of 5 Dec, about 4:50pm NZ)
+### What to do next, in order (the owner's answer of 5 Dec, about 4:50pm NZ)
 
 His words are in `CHANGELOG.md`, last entry. **NONE of it is carried out.**
 Commit after each step. Nothing about share counts is changed until he has
@@ -1005,7 +1005,7 @@ chosen a rule from the numbers.
    him the numbers. Adopt none.**
    - Rule A: a jump is accepted once the other source agrees with it.
    - Rule B: a jump is accepted once the company's next count confirms it.
-   - Rule C (Tane's): a count that jumps beyond 2x or 0.5x of the last
+   - Rule C (the owner's): a count that jumps beyond 2x or 0.5x of the last
      ACCEPTED count is PENDING. Until it is accepted, the last accepted count
      is used (still within 200 days). It is accepted at once if a known split
      explains it, or the other source agrees on that date. Otherwise it is
@@ -1032,7 +1032,7 @@ chosen a rule from the numbers.
    - Start from `share_count_checks.py` and `share_count_fallback_check.py`
      (`counts_through_time`, `against`, `far`) and their result files.
 2. **Names with more than one class of share. The per-class pull is NOT
-   made** (Tane). Instead, as a separate ruling for this group: **use the
+   made** (the owner). Instead, as a separate ruling for this group: **use the
    quarter's average count, marked**, because it matched the class sum on
    the newest report for 62 of 73 names within 2%.
    - **Check that agreement on a sample of older reports too.** Write the
@@ -1042,7 +1042,7 @@ chosen a rule from the numbers.
    - Berkshire and Visa keep their cited ratios (`share_class_rulings.csv`).
      **Visa: use the company's own as-converted total** (it includes the
      preferred).
-   - **The lead's reading, to confirm with Tane before building:** the group
+   - **The lead's reading, to confirm with the owner before building:** the group
      is the 73 names whose class sum matched their average; the other 16
      (sum does not match, or no average) still get no market cap. And two
      things his words do not settle: Berkshire's average count is in class A
@@ -1128,7 +1128,7 @@ chosen a rule from the numbers.
 
 ### Things that bit on 5 Dec (the short list; more in the running notes)
 
-- **A rule was put to Tane before it was measured, and it was wrong.**
+- **A rule was put to the owner before it was measured, and it was wrong.**
   "Compare with the last unflagged count" would have taken the market cap
   from Apple. Measure a suggestion before making it.
 - **A table that showed what the WIDEST rule left was used to choose a
@@ -1251,8 +1251,8 @@ Rules that hold:
 
 ## Phase 1, the running notes of 5 Dec (kept for detail; the section above wins)
 
-These were written through the day as each of Tane's answers was carried
-out. Their "waiting on Tane" lists are superseded by the section above.
+These were written through the day as each of the owner's answers was carried
+out. Their "waiting on the owner" lists are superseded by the section above.
 
 ### What is done
 
@@ -1261,15 +1261,15 @@ out. Their "waiting on Tane" lists are superseded by the section above.
 | 2.1 to 2.7 | Done |
 | 2.8 prices | Done. 1,416 names have prices from 4 Jan 2016 (three pulls: 1,178, then 24 earlier tickers, then 238 that joined an index after Aug 2021). Every name is one series built from its pieces, rulings and the gap rule |
 | 2.13 returns | Done. The match against Phase 0's returns passed on its third run (registry `phase-1.yaml`, `P1-C1`) |
-| 2.9 dividends | Done 5 Dec. Tane's answer carried out: matching fixed, counts re-run, the limit in the registry and `LIMITS.md` (below) |
-| 2.10 share counts | Done 5 Dec. Measured; Tane picked the rule (below) |
+| 2.9 dividends | Done 5 Dec. The owner's answer carried out: matching fixed, counts re-run, the limit in the registry and `LIMITS.md` (below) |
+| 2.10 share counts | Done 5 Dec. Measured; the owner picked the rule (below) |
 | 2.11 market cap | Done 5 Dec. `research/lab/market_cap.py` on his rule, beside Phase 0's version. Not yet applied to every name-date: that is the universe table, 2.12 |
 | 2.12, 2.14 to 2.17, gate checks, the 2016-2021 test | Not started |
 
 Research tests: 642 passed, 3 skipped. Price coverage at the entry day, 68
 months before September 2021: S&P 500 98.8% to 99.2%, S&P 400 100%.
 
-### Tane's answers of 5 Dec, 2:45pm NZ, carried out
+### The owner's answers of 5 Dec, 2:45pm NZ, carried out
 
 1. **The share-count rule** (registry `phase_1_decisions`, `share_count_rule`,
    with his words). The newer of the cover-page count and the engine's tag,
@@ -1300,11 +1300,11 @@ months before September 2021: S&P 500 98.8% to 99.2%, S&P 400 100%.
 4. **The weekend test** is fixed on branch `fix/weekend-price-test` (off
    `main`, commit `37e6d3b`, working copy `.claude/worktrees/weekend-price-test`):
    a fixed Wednesday and a held clock, and a second test for the other side
-   of the rule. One test file. NOT MERGED: Tane looks first.
+   of the rule. One test file. NOT MERGED: the owner looks first.
 
-### Tane's answers of 5 Dec, about 3:15pm NZ, carried out
+### The owner's answers of 5 Dec, about 3:15pm NZ, carried out
 
-- **The weekend test is merged into `main`** (`269699d`). Not pushed: Tane
+- **The weekend test is merged into `main`** (`269699d`). Not pushed: the owner
   pushes. Its working copy is removed.
 - **A result file is never written over** (`research/lab/results.write_new`;
   all 30 scripts with a result go through it; a test scans every script). To
@@ -1322,7 +1322,7 @@ months before September 2021: S&P 500 98.8% to 99.2%, S&P 400 100%.
 - **Filings carried across a change of number only where the new company's
   filing shows a holding-company reorganisation** (`carried_on.csv`, each
   ruling with its filing; `company_numbers.filings_for`, `facts_together`).
-  9 carried on, 12 not, 10 for Tane. Not yet used by a loader (task 2.14).
+  9 carried on, 12 not, 10 for the owner. Not yet used by a loader (task 2.14).
 
 ### Task 2.12, the universe table: built, not finished (5 Dec, 3:45pm NZ)
 
@@ -1335,10 +1335,10 @@ months before September 2021: S&P 500 98.8% to 99.2%, S&P 400 100%.
   thousand or more and nothing checks for it** (Garmin 208 billion shares in
   2016, Packaging Corp 90 billion in 2023, Public Storage 173, NetApp a tenth
   of its usual). **The `market_cap` column must not be used for size or
-  valuation until Tane rules how they are dealt with.** Nothing was dropped
+  valuation until the owner rules how they are dealt with.** Nothing was dropped
   or corrected.
 
-### Tane's answers of 5 Dec, about 3:50pm NZ: measured, nothing changed
+### The owner's answers of 5 Dec, about 3:50pm NZ: measured, nothing changed
 
 - **The weekend-test fix is on this branch** (`abd0644`); the whole suite
   passes with no failure.
@@ -1370,7 +1370,7 @@ months before September 2021: S&P 500 98.8% to 99.2%, S&P 400 100%.
   lists, with each class's count, are in `CHANGELOG.md`. Tested on each
   name's newest report only; using it for the whole history needs a new pull.
 
-### Tane's answers of 5 Dec, about 4:20pm NZ, carried out (4:32pm)
+### The owner's answers of 5 Dec, about 4:20pm NZ, carried out (4:32pm)
 
 - **The seven succession cases, read in their first annual report:**
   QuidelOrtho names Quidel "the accounting and legal acquirer" and is now
@@ -1405,7 +1405,7 @@ months before September 2021: S&P 500 98.8% to 99.2%, S&P 400 100%.
   rebuilt when the share-count rule is settled (rename the old tables and
   result first: the build refuses to write over them).
 
-### Waiting on Tane (5 Dec 2026, 4:32pm NZ)
+### Waiting on the owner (5 Dec 2026, 4:32pm NZ)
 
 0. **How a new share-count level gets accepted.** Without that, no check can
    be adopted: the previous-count check cannot tell a real change from a
@@ -1419,7 +1419,7 @@ months before September 2021: S&P 500 98.8% to 99.2%, S&P 400 100%.
    first annual report: they stay not carried on unless he says otherwise.
 1b. **Ten changes of number (now ruled; kept for the record) where the new company is the successor issuer but
    the same step also brought in another company** (`carried_on.csv`, ruling
-   "for Tane"): BlackRock, Disney, Cigna, WestRock, HF Sinclair, Viper, R1
+   "for the owner"): BlackRock, Disney, Cigna, WestRock, HF Sinclair, Viper, R1
    RCM, QuidelOrtho, Pinnacle Financial, Linde. Is a holding company formed
    to buy another company "a merger"? Not carried on until he rules.
 2. **Broadcom** is not carried on only because the one-for-one sentence was
@@ -1496,7 +1496,7 @@ after each step. If a check fails, stop and bring him what failed.**
    matched against the pay day, not the ex-date.
 5. **Task 2.10, share counts.** Measure what other filing tags and a maximum
    age would cover (plan task list; registry `phase_1_plan_items`,
-   `market_cap_share_count`). Then STOP: Tane picks the rule.
+   `market_cap_share_count`). Then STOP: the owner picks the rule.
 
 The 2016-2021 test keeps the fully adjusted series, as registered. No series
 is patched.
@@ -1506,7 +1506,7 @@ is patched.
 - **The pre-September-2021 lock holds.** No return dated before 1 Sep 2021 is
   computed or read until `WS00-H2016` has a recorded result. The lab's one
   returns function refuses it (`research/lab/returns.py`, `locks.py`). Two
-  price checks across a join were allowed by Tane, each with its tolerance
+  price checks across a join were allowed by the owner, each with its tolerance
   logged first: Bemis (2019) and Wiley (2022).
 - **One series per name** (`research/lab/series.py`, `prices.py`). A name's
   bars are stretches. A gap of more than 30 days ends a stretch and the name
@@ -1554,7 +1554,7 @@ is patched.
   (`results/scan_series.json`). Not checked one by one.
 - **Names held under a later company's SEC number: counted on 5 Dec, not
   fixed.** 56 names, 1,008 name-dates with no filings at all (item 2 of
-  "Waiting on Tane" above). It will show as missing filings in the coverage
+  "Waiting on the owner" above). It will show as missing filings in the coverage
   gate. BKH and NWE have no company number at all in the lab's lists (255
   name-dates), and OZK, CADE, SBNY and FRC have no facts file (393).
 - **The dividend check's flag sorting is unreliable** (`looks_like` in
@@ -1562,7 +1562,7 @@ is patched.
   2016. Do not quote its categories as findings.
 - **The dividend count misses about 4 lone missing dividends in 10** inside
   2016 to 2020 (the planted fault). Closing that needs a rule about when each
-  company usually goes ex: a new rule with new figures. Not built; Tane asked
+  company usually goes ex: a new rule with new figures. Not built; the owner asked
   for the count.
 - **Companies with more than one class of share** mostly have no usable
   count in SEC's facts files (Visa, Berkshire Hathaway, Constellation Brands,
@@ -1573,7 +1573,7 @@ is patched.
 
 ### Things that bit on 4 Dec
 
-- **No shell here-documents for file edits. Tane's rule.** If one seems
+- **No shell here-documents for file edits. The owner's rule.** If one seems
   needed, stop and ask. Use the file tools. For a look at data, write a
   small script into the scratchpad with the file tool and run it.
 - **Look for an earlier measurement before calling something "found".** The
@@ -1700,9 +1700,9 @@ prompt further down this section is superseded. Phase 1 is on branch
 `research/phase-1`, in the working copy `.claude/worktrees/research-phase-1`.
 Not merged, not pushed.
 
-- **The plan and its task list:** `research/plans/phase-1-plan.md`. Tane
+- **The plan and its task list:** `research/plans/phase-1-plan.md`. The owner
   approved it on 4 Dec. The task list at its end says what is done.
-- **Tane's decisions so far:** `research/CHANGELOG.md`, 4 Dec 2026, and
+- **The owner's decisions so far:** `research/CHANGELOG.md`, 4 Dec 2026, and
   `phase_1_decisions` in `research/registry/ws-00.yaml`.
 - **The lab's gate checks and their tolerances,** fixed before any code:
   `research/registry/phase-1.yaml`.
@@ -1715,11 +1715,11 @@ Not merged, not pushed.
   tasks 2.1 to 2.7 are done and 2.8 is part done. Membership is exact back to
   January 2016 and checked against S&P's own press releases. Prices from 4
   January 2016 are saved for 1,178 names. All 262 names new to the lab have
-  one SEC company number and their filings (23 of them settled by Tane's
+  one SEC company number and their filings (23 of them settled by the owner's
   three rules, `settled_names.csv`). Seven price series are ruled on
   (`series_rulings.csv`). Nothing is running and nothing is uncommitted.
 - **Update, 4 Dec, 8:50pm NZ (a second session the same evening).** Steps
-  1 to 4 of Tane's answer are done and the first half of step 5: the 24 are
+  1 to 4 of the owner's answer are done and the first half of step 5: the 24 are
   pulled and checked, DPS and BMS pass, the eleven predecessor companies have
   SEC numbers and filings, and the gap rule and "one series per name" are in
   `research/lab/series.py`. Price coverage at the entry day is now 99.0% to
@@ -1732,7 +1732,7 @@ Not merged, not pushed.
   gives NO return across a join whose link is "not ruled" (13 of them). An
   adjusted price LEVEL must never be compared between two files; chain
   returns.
-- **The branch is squashed at merge, as Phase 0 was** (Tane, 4 Dec). Run the
+- **The branch is squashed at merge, as Phase 0 was** (the owner, 4 Dec). Run the
   push check by hand before telling him it is ready; one early commit holds a
   made-up database address that the check blocks.
 - **Pull rules are code:** `research/lab/pull.py` and `env_keys.py`. A price
@@ -1752,12 +1752,12 @@ Not merged, not pushed.
   the main folder's `research/data`. Every result file carries the engine
   stamp.
 - **The lock is on `main`'s `CLAUDE.md` too:** branch `claude-md-h2016-rule`
-  was merged on Tane's word on 4 Dec (`c3461ad`), not pushed.
+  was merged on the owner's word on 4 Dec (`c3461ad`), not pushed.
 - A working copy's scratch database is its own empty file. The 221 MB scratch
   database and the raw data are in the main folder only; the lab reads them
   through one path setting, `RESEARCH_DATA_ROOT` (`research/lab/paths.py`).
 
-### What to do next, in order (Tane's answer of 4 Dec, evening)
+### What to do next, in order (the owner's answer of 4 Dec, evening)
 
 His words are in `research/CHANGELOG.md`, last entry. **Commit after each
 step.** Stop and bring him anything that fails; do not work round it.
@@ -1815,7 +1815,7 @@ series changed; `CHANGELOG.md`, last entry):**
   together can borrow the next period's step and hide a miss (4 of the
   registered check's 212, 373 of the 10,216); and the sorting of flags by
   amount is unreliable.
-- **Options put to Tane, none taken:** (1) keep the adjusted series for the
+- **Options put to the owner, none taken:** (1) keep the adjusted series for the
   2016-2021 test as registered and state the limit; (2) count it properly
   first by reading the declarations for the flagged periods; (3) a list of
   missing dividends, each with its filing, applied on top of the series,
@@ -1825,11 +1825,11 @@ series changed; `CHANGELOG.md`, last entry):**
   (`research/data/raw/alpaca/corporate_actions/`) is what task 2.17 needs.
 - WLY is crossed (price check passed); JHG has no return.
 
-**What comes next, in order, once Tane has ruled on that:**
-1. (Done 4 Dec.) The 12 joins: five crossed, six not, WLY still for Tane
+**What comes next, in order, once the owner has ruled on that:**
+1. (Done 4 Dec.) The 12 joins: five crossed, six not, WLY still for the owner
    (`price_pieces.csv`; `CHANGELOG.md`).
 2. Task 2.9: stopped, see above.
-3. Task 2.10: share counts. Measure, then STOP: Tane picks the rule.
+3. Task 2.10: share counts. Measure, then STOP: the owner picks the rule.
 4. Task 2.17: total returns from raw closes plus dividend and split events.
    For `WS00-H2016` they are a data check only; its main result stays on the
    adjusted series (registry `returns_series_confirmed`).
@@ -1860,7 +1860,7 @@ series changed; `CHANGELOG.md`, last entry):**
 - An Alpaca trap: the corporate-actions `start` and `end` are matched against
   the pay day, not the ex-date.
 
-**For the record, the second run (9:38pm NZ), after Tane's first rulings**
+**For the record, the second run (9:38pm NZ), after the owner's first rulings**
 (`CHANGELOG.md`; `LOG.md`):
 - The 238 names are pulled (1,416 names have files from January 2016). The
   calendar ends where the files' last complete month ends
@@ -1871,7 +1871,7 @@ series changed; `CHANGELOG.md`, last entry):**
   two names (ONB, MLI) are over the 0.1 allowed at the longer holds** (largest
   0.1663). Both have a confirmed dividend (ex 4 Dec) and a moved base; ONB is
   a 12-dollar share and a cent is a larger part of it.
-- **Waiting on Tane:** what makes two re-based series "the same". The lead's
+- **Waiting on the owner:** what makes two re-based series "the same". The lead's
   suggestion, not applied: check the series, not the returns (every shared
   day's adjusted close equals one constant times Phase 0's, to a cent).
 - New task 2.17 (total returns from raw closes plus events) is on the plan
@@ -1883,13 +1883,13 @@ series changed; `CHANGELOG.md`, last entry):**
 **The first run, for the record (9:10pm NZ), did not pass by the rule written
 before it ran**
 (`returns_match_phase0.py`, `results/returns_match_phase0.json`). Three things,
-brought to Tane; nothing was changed to make it pass:
+brought to the owner; nothing was changed to make it pass:
 1. **238 names in Phase 0's panel have no price file in the lab** (61 in the
    S&P 500, 189 in the S&P 400). They joined an index after August 2021, and
    the Phase 1 pull's list was the members before September 2021. They are
    1,420 of 30,001 true-member rows (S&P 500) and 4,884 of 23,600 (S&P 400).
    Until they are pulled the lab cannot price 2021-26 in full, so the gate
-   checks cannot run. Needs Tane's go for a pull (about 750 calls; do the dry
+   checks cannot run. Needs the owner's go for a pull (about 750 calls; do the dry
    run for the real count).
 2. **Four plain names differ by more than the 0.01 percentage points
    allowed** (J, QCOM, HRB, CRI; the largest difference is 0.0825). On every
@@ -1907,7 +1907,7 @@ key that was two companies (Q, SKYD) gives the earlier company's return on
 "today's list" rows; that matters for reproducing the platform's own number
 (gate check P1-G1), which uses today's list on every date.
 
-**Tane ruled on all four questions at about 8:55pm NZ on 4 Dec** (`CHANGELOG.md`, last
+**The owner ruled on all four questions at about 8:55pm NZ on 4 Dec** (`CHANGELOG.md`, last
 entry; registry `WS00-H2016` test (g), and `phase_1_decisions`): the
 sensitivity check is confirmed at -30% and -100% with the takeover exclusion;
 a join is crossed only where shown to be the same shares; the gap rule's
@@ -1921,13 +1921,13 @@ reading stands; FOXA and DWDP are cut, AA has no return for November 2016
   joined and cite the filing; otherwise leave it, and the name-month is
   missing and counted. `dps_special_dividend.py` shows how one filing is
   fetched and read.
-- **One open point for Tane, which cannot change the 21-day check:** the log
+- **One open point for the owner, which cannot change the 21-day check:** the log
   calls DOW's removal a rename, so the takeover exclusion as worded does not
   cover it (registry, end of test (g)).
 - **Say this when the test is reported:** at 21 trading days the sensitivity
   check can change one name-month (SCOR, S&P 400, February 2017).
 
-**Tane's rule on method (4 Dec, 8:55pm NZ): no shell here-documents for file
+**The owner's rule on method (4 Dec, 8:55pm NZ): no shell here-documents for file
 edits. If one seems needed, stop and ask.** For a look at data, write a small
 script with the file tool into the scratchpad and run it.
 
@@ -1943,10 +1943,10 @@ script with the file tool into the scratchpad and run it.
 2. **DPS:** check that the July 2018 special dividend is in the fully
    adjusted ("all") series. Take the dividend's amount and date from the
    company's own filing, not from memory. If it is not in the series, stop
-   and bring it to Tane.
+   and bring it to the owner.
 3. **BMS:** state a tolerance, write it in `LOG.md`, and only then compare
    the closes of 14 and 15 May 2019 across the join. This one check is
-   allowed by Tane; it is the only price change before September 2021 that
+   allowed by the owner; it is the only price change before September 2021 that
    may be looked at outside the test.
 4. **The predecessor companies.** Ten rows of the list say DIFFERENT under
    "company number in those years" (SKYD, VTRS, LIN, JHG, FTI, AA, ASH, SNDK,
@@ -1964,8 +1964,8 @@ script with the file tool into the scratchpad and run it.
    the two locks.
 6. **Then the plan's remaining tasks,** `research/plans/phase-1-plan.md`:
    2.9 (dividends back to January 2016; stop if missing), 2.10 (the
-   share-count rule; Tane picks), 2.11 to 2.16, the gate checks, and the
-   2016-2021 test. Before that test runs, Tane confirms the two open details
+   share-count rule; the owner picks), 2.11 to 2.16, the gate checks, and the
+   2016-2021 test. Before that test runs, the owner confirms the two open details
    of the delisting sensitivity check (registry `WS00-H2016`, secondary test
    (g)).
 
@@ -2092,31 +2092,31 @@ Rules that hold:
 - If a check fails, stop and bring me what failed before anything else.
 ```
 
-## Read this first: Tane's review, in progress
+## Read this first: the owner's review, in progress
 
 **Phase 0 is finished and accepted (3 Dec 2026).** The report is
 `research/reports/00-audit.md`. All 11 decisions in its Section 11 are
 answered, and the five gate items in its Section 14 are done. **Phase 1
 starts in a fresh session:** begin with the plan items in the report's
 Section 15, `research/PROGRAM.md` Section 6.3 (the time splits wait for
-Tane's confirmation), and the one-time 2016-2021 test (report, Section 8).
+the owner's confirmation), and the one-time 2016-2021 test (report, Section 8).
 
 ### Branches (nothing is pushed)
 
 | Branch | At | What |
 |---|---|---|
 | `research/phase-0` | merged into `main` on 3 Dec | The research work and the report. It was squashed for publication first. **The full history is the local tag `research/phase-0-archive`, which is never pushed** |
-| `main` | holds everything, research included | **The main folder is on `main` and stays there.** Tane does every push |
+| `main` | holds everything, research included | **The main folder is on `main` and stays there.** The owner does every push |
 
 **Everything is on `main` (3 Dec 2026).** The eight production branches
 (`test-broker-keys`, `harness-guard`, `lean-lock`, `spy-line-note`,
 `pre-push-hook`, `snapshot-job`, `track-record-note`,
-`guest-readonly-pages`) were merged and Tane pushed them to GitHub and to
+`guest-readonly-pages`) were merged and the owner pushed them to GitHub and to
 the website. `research/phase-0` was merged after that, on his word. The suite
 passed after every merge: 2,176 passed, 15 skipped at the end (2,191 tests).
 
 **Live since 3 Dec:** the snapshot job (first real run 10:14pm NZ; timers in
-place; first timed run Monday 7 Dec, 4:30am NZ), the monthly copy to Tane's
+place; first timed run Monday 7 Dec, 4:30am NZ), the monthly copy to the owner's
 personal OneDrive (a Windows scheduled task), the lean lock, the guest
 pages, the track-record wording, the SPY note and the bot guard.
 
@@ -2124,7 +2124,7 @@ pages, the track-record wording, the SPY note and the bot guard.
 the GitHub secret holds the write token (a same-day manual run wrote
 nothing); the snapshot job is not yet in the daily log check.
 
-**Working copies.** Tane uses the main folder for his own local runs. Do not
+**Working copies.** The owner uses the main folder for his own local runs. Do not
 switch its branch. Do branch work in a working copy under
 `.claude/worktrees/` (ignored by git). A working copy has no `.env`, so
 anything run there falls back to an empty local database: run things that
@@ -2136,12 +2136,12 @@ needs it, so run that from the main folder.
 
 | # | Decision | State |
 |---|---|---|
-| 1 | Accept the report and the cleanup list (the Phase 0 gate) | **Accepted by Tane on 3 Dec.** The five gate items are done (report, Section 14). Phase 1 starts in a fresh session |
+| 1 | Accept the report and the cleanup list (the Phase 0 gate) | **Accepted by the owner on 3 Dec.** The five gate items are done (report, Section 14). Phase 1 starts in a fresh session |
 | 2 | The `WS00-H2016` pre-registration | Approved, 90% gate as written, plus a comparability check and an Alpaca source test that comes first |
 | 3 | Paid delisted data | Stay free. The source test ran: 8 of 8 covered |
 | 4 | Each index on its own stored window | Confirmed for Phase 0. From Phase 1 on, one shared month-end calendar. Led to the identity rule, the 254-name re-check, the ACE ruling, a replacement sample (6 of 6), the measured splice effect, the padding rule and a new limit in the pre-registration |
 | 5 | Finnhub | The one pull is accepted; "ask first" stays, with a call count, a pace no faster than 30 a minute and a window away from the live jobs. No live job ran during the pull. Survivorship column C was corrected |
-| 6 | The snapshot job | Build it. Built on `snapshot-job`. Tane ruled "save what passed", then **approved it for deploy as built (3 Dec)**. The PC's read-only token is `HF_SNAPSHOT_READ_TOKEN`; the monthly copy is a Windows scheduled task writing to his personal OneDrive. **Waiting on Tane's deploy steps** |
+| 6 | The snapshot job | Build it. Built on `snapshot-job`. The owner ruled "save what passed", then **approved it for deploy as built (3 Dec)**. The PC's read-only token is `HF_SNAPSHOT_READ_TOKEN`; the monthly copy is a Windows scheduled task writing to his personal OneDrive. **Waiting on the owner's deploy steps** |
 | 7 | The 37 feature labels | Approved 3 Dec, with row 38 added (MEASURE-FIRST) and three changes: row 11 stays CUT but removal waits for WS-05 and WS-10; the track-record note is changed now, on its own branch; a demo-value column is added. Report Section 5 |
 | 8 | Golden cross shares the harness's Alpaca account | Leave the account as it is (3 Dec); three points recorded; a guard in code on branch `harness-guard`; dividends checked: Alpaca credits stock dividends to the bots but did not credit SPY's $24.79. Report, end of Section 6.1 |
 | 9 | Top 15 is outside its backtest's range | Left running (3 Dec). Six possible reasons recorded; the universe question is checked first when Phase 5 starts; a live bug before 29 Nov cannot be ruled out. First job of Phase 5. Report, end of Section 6.3 |
@@ -2150,7 +2150,7 @@ needs it, so run that from the main folder.
 
 After 11, go back to decision 1.
 
-### How Tane runs this review
+### How the owner runs this review
 
 - One decision at a time. Present it in plain English with the measured
   numbers and a recommendation, then end on one question.
@@ -2202,7 +2202,7 @@ python research/workstreams/ws-00/check_report_numbers.py
 
 ### The snapshot job (decision 6)
 
-- **Approved for deploy by Tane on 3 Dec, as built,** including the per-index
+- **Approved for deploy by the owner on 3 Dec, as built,** including the per-index
   leaderboard checks and `SNAPSHOT_ALLOW_SMALLER`.
 - Code: `engine/snapshot.py`, `scripts/snapshot_data.py`,
   `scripts/mirror_snapshots.py`, `scripts/setup_snapshot_copy_task.py`,
@@ -2211,13 +2211,13 @@ python research/workstreams/ws-00/check_report_numbers.py
 - Tests on that branch: 1,791 passed, 12 skipped (the 12 need a scratch
   Postgres).
 - The second copy reads the dataset with `HF_SNAPSHOT_READ_TOKEN`, never the
-  write token. It goes to Tane's **personal** OneDrive
-  (`$env:OneDriveConsumer`); on this PC `$env:OneDrive` is the university
+  write token. It goes to the owner's **personal** OneDrive
+  (`$env:OneDriveConsumer`); on this PC `$env:OneDrive` is the other
   one. A Windows scheduled task runs it on the first of each month, catches
   up after a missed start, and writes a log file.
 - Checked on the real database: the job runs as `copilot_app` in a read-only
   transaction, and the owner role is refused before anything is read.
-- **Waiting on Tane:** create the private Hugging Face dataset and its two
+- **Waiting on the owner:** create the private Hugging Face dataset and its two
   tokens (write for GitHub, read-only for the PC), set the GitHub secret
   `HF_SNAPSHOT_TOKEN` and variable `SNAPSHOT_DATASET`, do the first real run
   from the PC, set up the scheduled task, merge, then re-run
@@ -2239,9 +2239,9 @@ python research/workstreams/ws-00/check_report_numbers.py
 - The Screener's track-record note: every stored result expired by 22 Nov,
   and the page then prints "Not validated yet". The fix (say plainly there is
   no current result, and why) is built on branch `track-record-note` and
-  waits for Tane to look at it before merge. Where the result should come
+  waits for the owner to look at it before merge. Where the result should come
   from is a Phase 1 decision.
-- **Dividends: one rule (Tane, 3 Dec).** Every account is measured on total
+- **Dividends: one rule (the owner, 3 Dec).** Every account is measured on total
   return; a dividend owed and not paid is added back in the measurement, not
   the account. **Before Phase 5:** check owed against paid for the three
   stock-holding bots. Not done yet.
@@ -2249,13 +2249,13 @@ python research/workstreams/ws-00/check_report_numbers.py
   The stored S&P 500 result is t 2.05 against a bar of 2.09 (20 independent
   dates). The lean does not look at who is viewing. A later monthly run
   above the bar would switch it on for everyone, on a number the audit found
-  overstated. Flagged to Tane; no change made. (`lean_check.json`.)
+  overstated. Flagged to the owner; no change made. (`lean_check.json`.)
 - **A test on `main` needs Alpaca keys in the environment:**
   `tests/test_price_history.py::test_a_raw_choice_is_remembered_and_handed_back`
-  fails in a working copy with no `.env`. Not touched. Flagged to Tane.
+  fails in a working copy with no `.env`. Not touched. Flagged to the owner.
 - **The test set-up does not clear broker keys.** On this PC a bot-runner
   test that got past the rails would reach the real paper broker. The
-  guard's runner tests carry a tripwire for that. Flagged to Tane.
+  guard's runner tests carry a tripwire for that. Flagged to the owner.
 - Feature audit row 38 (the raw-numbers table's history block) needs two
   checks before anything changes: how much space the table would hand back,
   and that nothing outside the repo reads it.
@@ -2281,7 +2281,7 @@ python research/workstreams/ws-00/check_report_numbers.py
 
 ---
 
-*The earlier note follows. Its "Where things stand", "Waiting on Tane", "What
+*The earlier note follows. Its "Where things stand", "Waiting on the owner", "What
 Step 8 must still produce" and "Starter prompt" sections are superseded by the
 section above.*
 
@@ -2310,7 +2310,7 @@ passed, 3 skipped (the 3 need `TEST_POSTGRES_URL`).
 
 All `results/` paths are under `research/workstreams/ws-00/`.
 
-**After the report: stop for Tane's review. Phase 1 must not start.**
+**After the report: stop for the owner's review. Phase 1 must not start.**
 
 ## What Phase 0 found
 
@@ -2320,7 +2320,7 @@ report must take every number from its result file, not from this list.
 ### The score (Steps 2 to 4)
 
 1. **The validated score has four factors, not six.** Sentiment and analyst are
-   off in the monthly job. This goes in the report's opening lines (Tane's
+   off in the monthly job. This goes in the report's opening lines (the owner's
    change 6).
 2. **Survivorship is real in both indexes.** Today's lists are applied to every
    past date. Membership was rebuilt by date (exactly 500 and 400 companies on
@@ -2422,11 +2422,11 @@ report must take every number from its result file, not from this list.
 
 ## The page-view counter (not part of the research branch)
 
-Tane approved it after Step 5. It is production code, so it was built on its
+The owner approved it after Step 5. It is production code, so it was built on its
 own branch from `main`, not on `research/phase-0`.
 
 - Commit `8e2ae4a` ("Count page views by day, page and role"). Merged to `main`
-  and pushed to GitHub on 3 Dec at Tane's request. Tane applied migration
+  and pushed to GitHub on 3 Dec at the owner's request. The owner applied migration
   `b1f4e6a2c9d0` and deployed the Space.
 - **Live and verified on 3 Dec, 12:30pm NZ.** The Space runs `8e2ae4a`. A guest
   visit to the home page produced one row in `page_views` (`main`, `guest`, 1).
@@ -2439,7 +2439,7 @@ own branch from `main`, not on `research/phase-0`.
 - `research/phase-0` was cut before that commit, so `engine/page_views.py` does
   not exist on this branch. Read `page_views` through `prod_read.py`.
 
-## Tane's decisions that are not in the plan file
+## The owner's decisions that are not in the plan file
 
 - **2016-2021:** "Not sure: treat as untouched." No score-versus-return number
   before each index's stored window. The search (Step 7b) found no trace of an
@@ -2458,10 +2458,10 @@ own branch from `main`, not on `research/phase-0`.
 - **Share counts and splits:** scale the count by the ratio where a split falls
   between the share count's date and the as-of date; flag and count.
 - **Page-view counter:** approved 3 Dec; built, deployed, verified.
-- **Pushing:** Tane asked for `main` to be pushed once, for the counter. That
+- **Pushing:** the owner asked for `main` to be pushed once, for the counter. That
   does not extend to the research branch. `research/phase-0` is not pushed.
 
-## Waiting on Tane
+## Waiting on the owner
 
 The report should list these as the decisions waiting on him.
 
@@ -2492,7 +2492,7 @@ The report should list these as the decisions waiting on him.
   machine, not SQLite.
 - Production is read-only, through `research/lab0/prod_read.py` only. Never
   write to it. No production code, schema, bot, schedule or production-data
-  change without asking Tane first.
+  change without asking the owner first.
 - Alpaca: reading accounts and orders is fine. Never place, cancel or change an
   order, and never touch `bot_config`.
 - Pre-register in the registry before computing. Count every variant. A change
@@ -2506,7 +2506,7 @@ The report should list these as the decisions waiting on him.
 - Alpha Vantage: at most 8 calls a day, each written in `LOG.md` before it is
   spent. 4 were used on 2 Dec 2026; none on 3 Dec.
 - Plain English, bottom line first, numbers grounded in data, NZ time.
-- Stop and report after each step, and wait for Tane's go-ahead.
+- Stop and report after each step, and wait for the owner's go-ahead.
 - Skills (PROGRAM.md Section 9A): `research-desk:decision-matrix` for the
   delisted-data options, `superpowers:systematic-debugging` for any failure or
   any number that looks too good, `superpowers:verification-before-completion`
@@ -2531,7 +2531,7 @@ The report is `research/reports/00-audit.md`. The folder exists and is empty.
 4. **The pre-registration of the one-time 2016-2021 test,** written as "may have
    been seen", and the `WS00-H2016` registry entry. It runs in Phase 1, once.
    Nothing is computed for it now.
-5. **The decisions waiting on Tane** (list above).
+5. **The decisions waiting on the owner** (list above).
 6. **The priced options for paid data** (plan Step 3, stage 6). Not written yet.
    Alpaca's free data covered every delisted name, so no paid source is needed;
    the report says that and still lists the options (Tiingo, EODHD, Sharadar,
@@ -2542,7 +2542,7 @@ The report is `research/reports/00-audit.md`. The folder exists and is empty.
 7. **The known gaps** (below), stated, not fixed quietly.
 8. **Every number names the script and result file it came from.**
 9. Append to `research/LOG.md`. Run `superpowers:verification-before-completion`.
-   Commit. **Stop for Tane.**
+   Commit. **Stop for the owner.**
 
 The report quotes results; it computes nothing new. If a number is needed that
 no result file holds, say so rather than produce it in the report.
@@ -2557,7 +2557,7 @@ From Steps 2 to 4:
 - First Republic, Signature Bank and Cadence Bank have no SEC filings, so they
   are in no IC.
 - S2, S3, T1 and the filled-sector test were run on the monthly grid only.
-- H1's sector-matched repeat was not done (it needs Tane's holdings).
+- H1's sector-matched repeat was not done (it needs the owner's holdings).
 - Whether sector labels changed over time was not measured (no free source).
 - The corrected market cap still uses the engine's share count, however old.
 
@@ -2587,7 +2587,7 @@ trigger and its data-transfer allowance, delisted coverage at Tiingo and EODHD.
 ## What is on disk, and what is not in git
 
 `research/data/` is git-ignored except `LIMITS.md` and each folder's
-`MANIFEST.json`. The data exists only on Tane's PC. Do not re-download it.
+`MANIFEST.json`. The data exists only on the owner's PC. Do not re-download it.
 
 - `research/data/raw/prod_snapshot/2026-12-02/`: the production copy (20 files).
 - `research/data/raw/prod_snapshot/2026-12-03-bots/`: a fresher copy of the
@@ -2655,7 +2655,7 @@ Written so Phase 1 can absorb it. Pure functions, each with tests.
   parallel workers stay under the 200-a-minute limit.
 - The Internet Archive refuses connections when asked quickly; 8 seconds apart
   works.
-- Follow-ups from the 2 Dec price-cache fix belong to Tane or a side session,
+- Follow-ups from the 2 Dec price-cache fix belong to the owner or a side session,
   not to Phase 0: the warm-cache log after 10:30am NZ on 3 Dec, DD's momentum
   at the 6 Dec screen, the Alpaca unadjusted-bars lead on 6 Dec.
 

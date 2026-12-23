@@ -1,5 +1,5 @@
 """Is the quarter's average count within 2% of a real count on at least 90% of
-the name-dates where both exist? (Tane's share-count rule, 5 Dec 2026: the
+the name-dates where both exist? (the owner's share-count rule, 5 Dec 2026: the
 average is a marked fallback ONLY IF it is. Registry phase_1_decisions,
 share_count_rule, where every term below was written before this was run.)
 

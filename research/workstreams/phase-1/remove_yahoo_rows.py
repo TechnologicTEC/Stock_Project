@@ -1,5 +1,5 @@
 """Take the Yahoo Finance rows of 7 Dec 2026 out of the SCRATCH database
-(Tane, 7 Dec 2026: "remove them from the scratch database. Delete only the
+(the owner, 7 Dec 2026: "remove them from the scratch database. Delete only the
 rows that run wrote (source "yfinance", keys Q, SKYD, CR and SW, by write
 time). Count before and after; the difference must be 7,203."). Written and
 committed before it is run.
@@ -82,7 +82,7 @@ def main(argv: list[str]) -> int:
         copy = paths.raw("removed", "yahoo_rows_2026-12-07.json")
         copy.parent.mkdir(parents=True, exist_ok=True)
         with open(copy, "x", encoding="utf-8", newline="\n") as handle:                # never over an earlier copy
-            json.dump({"why": "written by prod_bars_compare.py on 7 Dec 2026 with no price source named; removed on Tane's word",
+            json.dump({"why": "written by prod_bars_compare.py on 7 Dec 2026 with no price source named; removed on the owner's word",
                        "where": WHERE, "columns": columns, "rows": rows}, handle)
         con.execute("begin")
         deleted = con.execute(f"delete from price_cache where {WHERE}").rowcount
@@ -98,7 +98,7 @@ def main(argv: list[str]) -> int:
         con.execute("commit")
     finally:
         con.close()
-    results.write_new(OUT, {"what_this_is": "the Yahoo Finance rows of 7 Dec 2026 taken out of the scratch database, on Tane's word",
+    results.write_new(OUT, {"what_this_is": "the Yahoo Finance rows of 7 Dec 2026 taken out of the scratch database, on the owner's word",
                             "rule": "this script's docstring, committed before the run", "where": WHERE,
                             "before": before, "after": after, "deleted": deleted, "the_difference": before["all_rows"] - after["all_rows"],
                             "expected": TOTAL, "a_copy_was_kept_as": "raw/removed/yahoo_rows_2026-12-07.json"})

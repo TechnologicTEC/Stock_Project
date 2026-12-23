@@ -1,5 +1,5 @@
 """Do Gate 2b's inputs hold bars from before production's first stored day
-for Q, SKYD and CR, and what does the reproduction give both ways? (Tane, 8
+for Q, SKYD and CR, and what does the reproduction give both ways? (the owner, 8
 Dec 2026: "P1-G1 runs on the inputs Phase 0's Gate 2b used, since they
 reproduced the stored validation. Check whether those inputs hold bars for Q
 and SKYD before 3 November and 7 August 2025, and for CR before 22 September
@@ -71,7 +71,7 @@ changed.
 
 THIS IS NOT P1-G1. P1-G1 is run once, as registered, through the lab, after
 the loader's third source is built. These are Gate 2b's own figures and one
-changed name, for Tane's ruling on what that source hands over.
+changed name, for the owner's ruling on what that source hands over.
 
     RESEARCH_DATA_ROOT=<the data folder> python research/workstreams/phase-1/p1g1_inputs_both_ways.py
 """

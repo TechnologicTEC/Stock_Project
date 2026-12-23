@@ -1,6 +1,6 @@
 """
 Total returns built from the closes as traded plus events (plan task 2.17,
-added by Tane on 4 Dec 2026).
+added by the owner on 4 Dec 2026).
 
 A fully adjusted close depends on the day it is asked for: every later
 dividend rescales it and rounds it to a cent again. The closes as traded and
@@ -21,7 +21,7 @@ the day of
 The return is the stake times the exit close over the entry close, less one.
 An event on the entry day itself belongs to the holder before it.
 
-WHOSE SPIN-OFF FACTOR (Tane, 7 Dec 2026, decision C). The engine's factor
+WHOSE SPIN-OFF FACTOR (the owner, 7 Dec 2026, decision C). The engine's factor
 where the new company's first close was pulled (13 events on 7 Dec; 35 rows
 of the table of fixes and two spin-offs in no list since 10 Dec 2026). For a
 spin-off left "as is" (23 on 7 Dec; HSIC, TT and TechnipFMC since 10 Dec),
@@ -91,7 +91,7 @@ def spin_off_factors(fixes: list[dict], *, engine: dict, no_list=()) -> dict:
     across" is a cut, not a factor.
 
     no_list   the key's rows of the table of spin-offs that no list holds (research.lab.prices.read_no_list;
-              Tane, 10 Dec 2026). "spin-off factor": the engine's factor, which must be there. "as is": one
+              the owner, 10 Dec 2026). "spin-off factor": the engine's factor, which must be there. "as is": one
               over the step the fully adjusted file carries on the day, Alpaca's own adjustment."""
     factors, own = [], []
     for fix in sorted(fixes, key=lambda fix: fix["day"]):
@@ -119,7 +119,7 @@ def dividends_by_symbol(rows: list[dict], *, counted_once=frozenset()) -> dict[s
     """{symbol: [(ex-day, cash a share)]}, oldest first, from the rows of Alpaca's saved list of cash
     dividends. Two dividends of one symbol with one ex-day are added up.
 
-    counted_once   {(symbol, ex-day)} ruled ONE dividend that the list holds more than once (Tane, 8 Dec 2026:
+    counted_once   {(symbol, ex-day)} ruled ONE dividend that the list holds more than once (the owner, 8 Dec 2026:
                    "where Alpaca's list holds one dividend twice, take it out once";
                    research.lab.double_dividends.counted_once). Its rows must all hold one rate, and that
                    rate is counted once. Rows that hold different rates are not one dividend: an error."""

@@ -1,4 +1,4 @@
-"""The control table, made ONCE (Tane, 12 Dec 2026, session 3: "the four
+"""The control table, made ONCE (the owner, 12 Dec 2026, session 3: "the four
 existing factors, scored by the engine's own code (features/existing), for
 every month months_in() gives in both indexes, written once through the
 results door as a control table, with the commit it was made from inside it.
@@ -25,7 +25,7 @@ IT REFUSES an unclean working copy and writes the commit it ran from into
 every row of the table and into its result.
 
 WHAT MUST HOLD, written before the run. If either fails, the table is NOT
-written, the result says what failed, and it is brought to Tane.
+written, the result says what failed, and it is brought to the owner.
   a. EVERY MEMBER MONTH HAS ONE ROW: for each index, the table's rows are
      exactly the (month, key) pairs of settings.members for those months.
   b. THE SECTOR PROFILE RULE IS THE ONE WS00-H2016 WAS SCORED WITH. The rule

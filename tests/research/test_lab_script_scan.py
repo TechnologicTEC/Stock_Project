@@ -1,6 +1,6 @@
 """
 No research script reaches the engine's price code without the lab's
-price-source guard (Tane, 8 Dec 2026: "The guard's limit: close it with a
+price-source guard (the owner, 8 Dec 2026: "The guard's limit: close it with a
 test, not a lab0 edit. A test that scans the research scripts and fails if
 one imports the engine's price code (anything that can fetch) without the
 lab's price-source guard.").
@@ -127,10 +127,10 @@ def test_the_price_code_the_scan_looks_for_is_what_the_guard_guards():
 # --- the program's own scripts --------------------------------------------------------------------------
 
 # Phase 0's scripts were written before the lab existed and are on `main`, where there is no research.lab
-# to import. They are NOT changed here (Tane: "not a lab0 edit"; Phase 0's record is kept as it ran). They
+# to import. They are NOT changed here (the owner: "not a lab0 edit"; Phase 0's record is kept as it ran). They
 # are outside the guard, said plainly, and listed so that the list can only shrink: a script that is not
 # in it fails the test, and so does a name left in it that no longer belongs. All 24 are Phase 0's.
-# Tane, 8 Dec 2026: "The 24 Phase 0 scripts: leave them as they ran. Any one run again in Phase 1 gets the
+# The owner, 8 Dec 2026: "The 24 Phase 0 scripts: leave them as they ran. Any one run again in Phase 1 gets the
 # import line then." So before one of these is run again: add `import research.lab` to it and take it off.
 PHASE_0_OUTSIDE_THE_GUARD = {f"research/workstreams/ws-00/{name}.py" for name in (
     "bot_decision_check", "bot_path_check", "bt_creator", "bt_golden_cross", "bt_score_bots", "build_return_panel",

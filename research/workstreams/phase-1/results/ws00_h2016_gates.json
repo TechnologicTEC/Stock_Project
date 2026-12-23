@@ -1270,7 +1270,7 @@
         "scored_name_dates": 33959,
         "valuation_coverage": 0.7158632468565034,
         "valuation_passes": true,
-        "momentum_missing_means": "no twelve-month momentum: fewer than 253 bars handed to the engine (Tane, 10 Dec 2026). A name the engine scored on its six-month fallback has a momentum score and still counts as missing",
+        "momentum_missing_means": "no twelve-month momentum: fewer than 253 bars handed to the engine (the owner, 10 Dec 2026). A name the engine scored on its six-month fallback has a momentum score and still counts as missing",
         "momentum_missing_by_month": {
           "2016-01": 1.0,
           "2016-02": 1.0,
@@ -1361,7 +1361,7 @@
         "passes": true,
         "label": null,
         "beside_it_no_momentum_score_at_all": {
-          "what_this_is": "the same count where 'missing' is no momentum score at all, the reading the code had before Tane's ruling of 10 Dec 2026; shown, it judges nothing",
+          "what_this_is": "the same count where 'missing' is no momentum score at all, the reading the code had before the owner's ruling of 10 Dec 2026; shown, it judges nothing",
           "by_month": {
             "2016-01": 1.0,
             "2016-02": 1.0,
@@ -3212,7 +3212,7 @@
         "scored_name_dates": 26189,
         "valuation_coverage": 0.7545152544961625,
         "valuation_passes": true,
-        "momentum_missing_means": "no twelve-month momentum: fewer than 253 bars handed to the engine (Tane, 10 Dec 2026). A name the engine scored on its six-month fallback has a momentum score and still counts as missing",
+        "momentum_missing_means": "no twelve-month momentum: fewer than 253 bars handed to the engine (the owner, 10 Dec 2026). A name the engine scored on its six-month fallback has a momentum score and still counts as missing",
         "momentum_missing_by_month": {
           "2016-01": 1.0,
           "2016-02": 1.0,
@@ -3301,7 +3301,7 @@
         "passes": true,
         "label": null,
         "beside_it_no_momentum_score_at_all": {
-          "what_this_is": "the same count where 'missing' is no momentum score at all, the reading the code had before Tane's ruling of 10 Dec 2026; shown, it judges nothing",
+          "what_this_is": "the same count where 'missing' is no momentum score at all, the reading the code had before the owner's ruling of 10 Dec 2026; shown, it judges nothing",
           "by_month": {
             "2016-01": 1.0,
             "2016-02": 1.0,

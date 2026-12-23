@@ -1,7 +1,7 @@
 # Report 01a: the audit of Phase 1
 
 Started 13 Dec 2026, 6:09pm NZ (from the clock), by the lead session, on
-Tane's prompt: the audit of Phase 1, before the merge and Gate 1. **It finds
+the owner's prompt: the audit of Phase 1, before the merge and Gate 1. **It finds
 and reports; it fixes nothing.** Nothing in the lab, its tests, its tables,
 its rules or production was changed. Production was not read and no outside
 source was called. Nothing below is acted on until he rules.
@@ -110,7 +110,7 @@ same commit went through on the second try (1,928 passed, 3 skipped, 77.24
 s; commit `44a9216`). It is finding H1 under "The hook", below.
 
 **The plugin switches of 13 Dec mostly did not take in the desktop app**
-(Tane, from this session's list of skills and servers): of the 13 plugins
+(the owner, from this session's list of skills and servers): of the 13 plugins
 set false in the main folder's `.claude/settings.local.json`, only
 career-compass, github and browser-use are gone. Ten were still offered:
 exa, website-design, career-desk, writing-skills, writing-quality,
@@ -224,7 +224,7 @@ read is listed under "Not checked".
 - **1.1 (high). The returns door reads Alpaca's fully adjusted closes; his
   decision of 4 Dec says the lab builds total returns from raw closes plus
   events.** His decision, checked by the lead: `registry/ws-00.yaml`
-  1489-1498, "DECIDED BY TANE ON 4 DEC 2026 ... The lab builds total
+  1489-1498, "DECIDED BY THE OWNER ON 4 DEC 2026 ... The lab builds total
   returns from raw closes plus dividend and split events, which do not
   change between pulls. Fully adjusted series stay only for reproducing
   Phase 0. ... Plan task 2.17. NOT YET BUILT." What was built, checked by
@@ -494,7 +494,7 @@ source cited"). The matching is in `audit/results/part2_reread_find.json`.
   run after.
 - **2.6 (low, open). One split ruling is not settled and cites nothing.**
   `split_list_rulings.csv` row 63, SunPower, 18 November 2026, list factor
-  0.0286, kind "not settled", marked "FOR TANE" (checked by the lead). It
+  0.0286, kind "not settled", marked "FOR THE OWNER" (checked by the lead). It
   has no row in `split_list_fixes.csv`, so the series takes the list's
   factor as it is. The day is inside the lockbox.
 - **2.7 (low). The level check's script does not run inside

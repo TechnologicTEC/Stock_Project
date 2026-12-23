@@ -1,5 +1,5 @@
 """What the failure sensitivity check of WS00-H2016 reaches at each hold: 21,
-63, 126 and 252 trading days. (Tane, 8 Dec 2026: "Yes: count from dates alone,
+63, 126 and 252 trading days. (the owner, 8 Dec 2026: "Yes: count from dates alone,
 before the run, what the failure check reaches at 63, 126 and 252 days, as at
 21.") Written and committed before it is run.
 
@@ -40,7 +40,7 @@ A MEMBER MONTH IS REACHED when both hold:
        as "failed or delisted" (research.lab0.membership.exit_kind); or
    (b) AT A GAP: the stretch the hold ends on ends "gone" under the
        bankruptcy-gap rule (a gap of more than 30 days with no traded bar) or
-       is ruled "gone" in the table of fixes (CIVI, by Tane's word of 8 Dec),
+       is ruled "gone" in the table of fixes (CIVI, by the owner's word of 8 Dec),
        AND no removal of the key reads as a takeover or a merger, AND none
        says the company was renamed ("renamed" or "changed its name").
    THE LEAD'S READING, said: "the log's reason for the name's removal" is

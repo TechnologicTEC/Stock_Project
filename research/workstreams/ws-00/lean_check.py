@@ -1,4 +1,4 @@
-"""Is the projection's lean off for every viewer? (Tane's review, 3 Dec 2026)
+"""Is the projection's lean off for every viewer? (the owner's review, 3 Dec 2026)
 
 The lean is decided by engine.projections.outlook_evidence. It reads one stored
 result, the S&P 500 validation, and nothing about who is looking. So it is off

@@ -4,30 +4,30 @@ config)` puts one feature through every metric of Section 6.2 and gives one
 report. `write` saves it as JSON and Markdown, never over an earlier report.
 A NEW feature's report is not saved by `write`: `evaluate` records the run
 before any return is read and writes the report itself, into
-research/workstreams/<its registry file's name>/results/ (Tane, 20 Dec 2026,
+research/workstreams/<its registry file's name>/results/ (the owner, 20 Dec 2026,
 his ruling 2a on report 01c; see "ONE REPORT PER ENTRY" below).
 
 WHAT IT REFUSES, before a single value is computed:
   - a NEW feature (purpose "new_feature") that does not run from its registry
-    entry (Tane, 12 Dec 2026): an id with no entry, an entry not
+    entry (the owner, 12 Dec 2026): an id with no entry, an entry not
     "pre-registered", a registry file with uncommitted changes, a noise seed
     another entry uses, a Label whose sign is not the entry's, or a noise
     seed, a Tier B switch or a size of noise passed by hand
     (research.lab.registry.registered; `_from_the_registry` below); and a
-    run's stamp passed by hand, or a working copy that is not clean (Tane,
+    run's stamp passed by hand, or a working copy that is not clean (the owner,
     14 Dec 2026, 4.4: its report and Markdown name the commit);
   - under any other purpose, any feature but the existing score's own
     (research.lab.features.existing), so no new feature skips the registry;
   - a NEW feature on a lockbox month (June 2024 on; registry phase-1.yaml,
     P1-G5), under every purpose: Phase 3's one lockbox run needs a code
-    change here first (Tane, 14 Dec 2026, 6.10); and a new feature's run
+    change here first (the owner, 14 Dec 2026, 6.10); and a new feature's run
     that passes a freeze other than the one Phase 3 records (none today:
-    research.lab.locks.freeze_for; Tane, 14 Dec 2026);
+    research.lab.locks.freeze_for; the owner, 14 Dec 2026);
   - any month entered before 1 September 2021 while the one-time 2016-2021
     test has no recorded result (P1-G6).
 And, once a NEW feature's values are made and before its run is recorded or a
 return is read: a feature with too few values in every month for any rank IC,
-or with one same value for every name (Tane, 22 Dec 2026). No run is used.
+or with one same value for every name (the owner, 22 Dec 2026). No run is used.
 The last two of the list are research.lab.locks, asked for every month first. The returns
 door asks again when a return is handed out.
 
@@ -45,7 +45,7 @@ WHAT IT FLAGS: a mean rank IC of 0.10 or more, either sign, at any holding
 period. The report is stamped "suspect: treat as a bug until explained" and
 says it cannot be recorded as tested until the lead clears it (P1-G3).
 
-THE BOUNDARY RULE (Tane, 4 Dec 2026): a month counts at a holding period only
+THE BOUNDARY RULE (the owner, 4 Dec 2026): a month counts at a holding period only
 if its whole hold ends before the next split starts (research.lab.calendar
 .place). A month that does not is dropped, counted with the reason, and not
 moved.
@@ -53,7 +53,7 @@ moved.
 Returns come through the lab's one door (research.lab.returns.for_members):
 total returns, the delisting rule, no return across a cut. Every report gives
 a price-only figure beside the total-return headline, read through the same
-door from the split-adjusted closes: a figure, no verdict (Tane, 14 Dec 2026,
+door from the split-adjusted closes: a figure, no verdict (the owner, 14 Dec 2026,
 1.2).
 
 NO CHARTS: reports are tables (the owner, 14 Dec 2026).
@@ -79,21 +79,21 @@ from research.lab import controls as control_table      # under this name: `eval
 from research.lab.features import existing
 from research.lab.features.interface import Feature, Panel
 
-# What a trade costs a side, in basis points, by index (Tane, 7 Dec 2026: "10 basis points a side for the
+# What a trade costs a side, in basis points, by index (the owner, 7 Dec 2026: "10 basis points a side for the
 # S&P 500, 20 for the S&P 400, with 10 shown beside it"; registry phase-1.yaml, decisions_added_7_dec_2026,
 # costs, registered before any cost-adjusted figure was seen). The first figure is the index's own; any
 # after it are shown beside it. It is not a setting of one run: an index that is not here is refused.
 COST_BPS_PER_SIDE = {"sp500": (10.0,), "sp400": (20.0, 10.0)}
 
 
-# A HOLD LONGER THAN THE STEP IS NOT CALIBRATED (Tane, 8 Dec 2026; registry phase-1.yaml,
+# A HOLD LONGER THAN THE STEP IS NOT CALIBRATED (the owner, 8 Dec 2026; registry phase-1.yaml,
 # decisions_added_8_dec_2026). Gate P1-G7 did not pass at 63 trading days: of 400 random features the
 # platform's t let through 0 and 9 and the Newey-West t 20 and 40, where 12 to 29 is honest. "Until it is
 # settled, any figure at a hold longer than 21 trading days is reported with both t's, marked "not
 # calibrated", with no verdict." So such a figure keeps its two t's and its bar, and its two verdicts are
-# blank. This comes off only when P1-G7 has passed on a second run, on Tane's word.
+# blank. This comes off only when P1-G7 has passed on a second run, on the owner's word.
 #
-# THE TWO OVERLAPPING t's LEAVE THE WRITTEN REPORT (Tane, 8 Dec 2026, later that day; registry phase-1.yaml,
+# THE TWO OVERLAPPING t's LEAVE THE WRITTEN REPORT (the owner, 8 Dec 2026, later that day; registry phase-1.yaml,
 # decisions_added_8_dec_2026_late_afternoon): "Take the platform's t and the Newey-West t at long holds out of
 # the report; keep them in the result files only." So the report as a dict, and the JSON written from it, are
 # as above. The Markdown (`markdown`) shows neither t at such a hold, nor the bar they were held to, and
@@ -108,7 +108,7 @@ LEFT_OUT_WHY = ("neither is calibrated at a hold longer than the step (gate P1-G
                 "file beside this report, with the bar they were held to, marked \"not calibrated\"; no verdict is taken from them")
 
 
-# THE REMEDY AT A LONG HOLD (Tane, 8 Dec 2026, after the study of P1-G7's cause; registry phase-1.yaml,
+# THE REMEDY AT A LONG HOLD (the owner, 8 Dec 2026, after the study of P1-G7's cause; registry phase-1.yaml,
 # remedy_for_holds_longer_than_the_step). "At 63 and 126 trading days: only dates whose holds do not overlap.
 # The offset is fixed now, before any result: holds that start in the window's first month. The other offsets
 # are shown beside it, with no verdict from them. The bar is the exact Student's t at those dates less one. At
@@ -116,10 +116,10 @@ LEFT_OUT_WHY = ("neither is calibrated at a hold longer than the step (gate P1-G
 # .non_overlapping.) THE WINDOW'S FIRST MONTH is the first month the run is given. The platform's t and the
 # Newey-West t at a long hold stay as above in the result file: kept, "not calibrated", no verdict.
 #
-# THE FIXED OFFSET'S VERDICT. "It comes off only when P1-G7 has passed on a second run, on Tane's word." While
+# THE FIXED OFFSET'S VERDICT. "It comes off only when P1-G7 has passed on a second run, on the owner's word." While
 # this is False the report shows the fixed offset's mean IC, t and bar and leaves its verdict blank, marked "not
 # calibrated". P1-G7's second run did not pass (at 21 trading days; its four counts at 63 and 126 were inside).
-# SWITCHED ON 8 DEC 2026 WITH BOTH BARS (below), when gate P1-G8 passed at 63 and 126 trading days too. Tane:
+# SWITCHED ON 8 DEC 2026 WITH BOTH BARS (below), when gate P1-G8 passed at 63 and 126 trading days too. The owner:
 # "Once P1-G8 passes, both bars become the harness's rule for every verdict"; the lead's reading, registered
 # before the gate ran, is that the fixed offset's verdict is one of them, and it is by both bars.
 NON_OVERLAPPING_VERDICT_ON = True
@@ -129,7 +129,7 @@ NON_OVERLAPPING_WHY = ("at a hold longer than the step a figure is judged only o
                        "126 trading days there are figures only")
 
 
-# BOTH BARS (Tane, 8 Dec 2026; registry phase-1.yaml, decisions_added_8_dec_2026_evening, and gate P1-G8). The
+# BOTH BARS (the owner, 8 Dec 2026; registry phase-1.yaml, decisions_added_8_dec_2026_evening, and gate P1-G8). The
 # measurement on the real returns: 7.25% of sticky noise clears the Student's bar at 21 trading days on the
 # 2021-24 history, where 5% is honest. "At every hold that gets a verdict, the composite must clear BOTH the
 # exact Student's t bar and the t that 5% of that noise clears (same sidedness as the ordinary bar). Report both
@@ -156,7 +156,7 @@ BOTH_BARS_WHY = ("a figure clears the bar only if its |t| is above the exact Stu
 NO_NOISE_BAR = placebo.NO_NOISE_BAR
 
 
-# THE ROWS SECTION 6.4 JUDGES (Tane, 11 Dec 2026; registry phase-1.yaml, decisions_added_11_dec_2026_night, and gate
+# THE ROWS SECTION 6.4 JUDGES (the owner, 11 Dec 2026; registry phase-1.yaml, decisions_added_11_dec_2026_night, and gate
 # P1-G9; research/CHANGELOG.md of that night, "(e) THE LIST"). "the rows that get a noise bar and a verdict are exactly
 # those PROGRAM's Tier A and Tier B rules judge; every other row is figures, no verdict." At the hold of one step
 # ("on the 1-month horizon"), besides the headline: BY SPLIT, DISCOVERY AND VALIDATION ("has the predicted sign in
@@ -166,7 +166,7 @@ NO_NOISE_BAR = placebo.NO_NOISE_BAR
 # the sector-neutral and size-neutral figures, the rows by sector, by block and by market direction, and every row at
 # a longer hold stay figures with no verdict.
 #
-# THE LEAD'S READING, listed for Tane with it: the headline's verdicts at 63 and 126 trading days (his rulings of 8
+# THE LEAD'S READING, listed for the owner with it: the headline's verdicts at 63 and 126 trading days (his rulings of 8
 # Dec) are not taken away by this; Tier B's 0.5% bar is not built; a judged row keeps its mean IC and sign beside
 # its verdict, and what promotion asks of it is Section 6.4's.
 #
@@ -176,11 +176,11 @@ NO_NOISE_BAR = placebo.NO_NOISE_BAR
 # that clear both bars, sticky 26, 16 and 21 and plain 14, 14 and 11 on the discovery, validation and incremental rows;
 # results/p1g9_row_bars.json).
 #
-# OVERRULED ON 12 DEC 2026 (Tane; registry phase-1.yaml, decisions_added_12_dec_2026): "Overruled on the split rows and
+# OVERRULED ON 12 DEC 2026 (the owner; registry phase-1.yaml, decisions_added_12_dec_2026): "Overruled on the split rows and
 # the incremental row: where Section 6.4 judges a row by its sign, it is judged by its sign; the noise bar is shown
 # beside it, no verdict from it. Where the section asks for a bar, both bars." So these three rows are JUDGED BY THEIR
 # SIGN: "has the predicted sign in discovery and validation" (the sign the feature's registration predicts; a feature
-# with none has no sign to hold) and "has positive incremental IC", which reads IN THE PREDICTED DIRECTION (Tane, later
+# with none has no sign to hold) and "has positive incremental IC", which reads IN THE PREDICTED DIRECTION (the owner, later
 # on 12 Dec 2026: "Incremental row: 'in the predicted direction'"; it replaces the lead's reading of that morning, "to
 # the letter, above zero"). THE HARNESS DOES NOT ORIENT A FEATURE: no figure is multiplied by its predicted sign, so
 # for a feature predicted to be negative the row holds when its mean incremental IC is below zero. With no predicted
@@ -199,7 +199,7 @@ JUDGED_BY_ITS_SIGN = "judged by its sign"
 THE_PREDICTED_SIGN, IN_THE_PREDICTED_DIRECTION = "the predicted sign", "in the predicted direction"
 NO_VERDICT_FROM_THE_BARS = "no verdict from it: judged by its sign"
 
-# TIER B's BAR AT 0.5% (Tane, 12 Dec 2026; registry phase-1.yaml, decisions_added_12_dec_2026, and gate P1-G10). "Build
+# TIER B's BAR AT 0.5% (the owner, 12 Dec 2026; registry phase-1.yaml, decisions_added_12_dec_2026, and gate P1-G10). "Build
 # Tier B's 0.5% bar on about 20,000 noise features with the faster path, its calibration check registered before it
 # runs. ... Where the section asks for a bar, both bars." PROGRAM.md Section 6.4, Tier B: "the same, but at the 0.5%
 # two-sided critical value". THE LEAD'S READING: it is for the row Tier B asks a bar of, the headline rank IC at the
@@ -220,7 +220,7 @@ TIER_B_WHY = ("PROGRAM.md Section 6.4, Tier B: the headline at the hold of one s
               "same names, months and returns (gate P1-G10)")
 
 
-# HOW THE NOISE IS SCORED (Tane, 11 Dec 2026: "Build a faster path and prove it gives the same results as the exact path
+# HOW THE NOISE IS SCORED (the owner, 11 Dec 2026: "Build a faster path and prove it gives the same results as the exact path
 # on a check registered before it runs; then use it."). "exact": the harness's own functions, one feature at a time.
 # "fast": every feature of a block at once (research.lab.placebo.ics_of). The faster path is used only once gate check
 # P1-C4 has passed.
@@ -231,7 +231,7 @@ TIER_B_WHY = ("PROGRAM.md Section 6.4, Tier B: the headline at the hold of one s
 NOISE_PATH = "fast"
 
 
-# THE HARNESS READS THE REGISTRY (Tane, 12 Dec 2026, his point 3a and his answers in session 2; registry phase-1.yaml,
+# THE HARNESS READS THE REGISTRY (the owner, 12 Dec 2026, his point 3a and his answers in session 2; registry phase-1.yaml,
 # decisions_added_12_dec_2026_session_2; PROGRAM.md Section 6.4, "What an entry registers before its run"). "The harness
 # reads the feature's registry entry by its id. It refuses an id with no entry, an entry not "pre-registered", or a
 # registry file with uncommitted changes. It takes the tier, the predicted sign and the noise seed from the entry, and
@@ -244,7 +244,7 @@ NOISE_PATH = "fast"
 # only the existing score's own features (features/existing); any other feature under another purpose is refused, so no
 # new feature can skip the registry." A run of the existing score keeps its settings from the run, as before.
 #
-# THE VERDICT AT THE REGISTERED TIER (the lead's reading, put to Tane in the hand-over of 12 Dec and not overruled): the
+# THE VERDICT AT THE REGISTERED TIER (the lead's reading, put to the owner in the hand-over of 12 Dec and not overruled): the
 # headline rank IC at the hold of one step on every month, held to both bars at 5% for Tier A and at 0.5% for Tier B, for
 # the index of the report. "not shown" where it does not clear both (his words); "clears both bars" where it does (the
 # lead's). PROMOTION IS SECTION 6.4's: it judges the headline in the S&P 500, and asks other things of the S&P 400, which
@@ -254,7 +254,7 @@ NOISE_PATH = "fast"
 # input, with no verdict taken from it"): Section 6.4, "One test per registered entry, its S&P 500 headline ... An entry's
 # p is the larger of its Student's p and the share of the 20,000 noise features at or beyond its |t|." So it is in the
 # S&P 500's report only. For an entry registered as a harness check the report says it is outside the family.
-# A CLEAN WORKING COPY (Tane, 14 Dec 2026, his ruling 4.4 on report 01a): "Under "new_feature": require_clean, the commit
+# A CLEAN WORKING COPY (the owner, 14 Dec 2026, his ruling 4.4 on report 01a): "Under "new_feature": require_clean, the commit
 # in the report and its Markdown, and no run passed by hand." The working copy asked is the lab's own; the stamp
 # (research.lab.engine_pin.stamp) is taken in the run, never handed in.
 WORKING_COPY = working_copy.REPO
@@ -266,7 +266,7 @@ JUDGED_IN_THE_SP500 = "sp500"                                         # PROGRAM.
 FDR_INPUT = ("the FDR step's input (PROGRAM.md Section 6.4): the larger of the headline's two-sided Student's p at its effective dates "
              "less one and the share of the Tier B noise features at or beyond its |t|; no verdict is taken from it")
 ASKED_OF_THE_SP500 = ("the headline is judged in the S&P 500 (PROGRAM.md Section 6.4): this is the figure the tier's bar is asked of")
-# THE S&P 400's CLAUSE (Tane, 12 Dec 2026, session 3; it overrules the lead's reading above for that index). "The S&P 400's
+# THE S&P 400's CLAUSE (the owner, 12 Dec 2026, session 3; it overrules the lead's reading above for that index). "The S&P 400's
 # report gives what Section 6.4 asks of the S&P 400, not the headline's verdict at the tier: for every entry, whether its
 # headline mean IC is on the predicted side (judged by sign); for a Tier B entry, also whether it clears both bars at 5%.
 # Label it as the S&P 400's clause. The headline's verdict at the registered tier is the S&P 500's alone." So the S&P 400's
@@ -321,10 +321,10 @@ class Config:
     factor_days    {day: {factor: that day's return in percent}} (the Kenneth French library), or None
     factor_source  what the report says of the factor files (research.lab.french.Table.source): the library, each
                    file's time of download, the known limit. A factor table given WITHOUT its download date is
-                   refused: every report states it, since the library revises past values (Tane, 12 Dec 2026)
+                   refused: every report states it, since the library revises past values (the owner, 12 Dec 2026)
     controls      {name: Feature}: what the feature's incremental IC is measured beyond. UNDER PURPOSE "new_feature"
                    they must be the lab's four, read from the control table held to its hash
-                   (research.lab.controls.from_result): any other controls, and none, are refused (Tane, 12 Dec 2026,
+                   (research.lab.controls.from_result): any other controls, and none, are refused (the owner, 12 Dec 2026,
                    session 4)
     control_result  the result file that names the lab's control table by its hash; None: the working copy's own
                    (research.lab.controls.RESULT). A new feature's controls are held to it
@@ -341,12 +341,12 @@ class Config:
                    (research/registry)
     settings       the run_settings.Settings the Config was made from (run_settings sets it)
     load_price_only  load_price_only(key) -> the name's split-adjusted stretches, for the price-only figure beside the
-                   headline (Tane, 14 Dec 2026, 1.2); None: the report says the figure is not computed
+                   headline (the owner, 14 Dec 2026, 1.2); None: the report says the figure is not computed
 
     UNDER PURPOSE "new_feature" noise_seed, tier_b, noise_blocks, noise_block and tier_b_blocks are NOT the run's to
     give: any of them passed by hand is refused. The seed is the registry entry's, Tier B's bar is made in every run,
     and the noise is the module's own size. And every other setting is the lab's own, exactly as run_settings makes
-    it from settings run_settings.for_index made (Tane, 14 Dec 2026, 6.2; THE_LABS_OWN): anything else is refused."""
+    it from settings run_settings.for_index made (the owner, 14 Dec 2026, 6.2; THE_LABS_OWN): anything else is refused."""
     panel: Panel
     months: list
     trading_days: list
@@ -377,19 +377,19 @@ class Config:
     load_price_only: Callable | None = None  # load_price_only(key) -> the name's split-adjusted stretches, for the price-only figure (1.2)
 
 
-# A PRICE-ONLY HEADLINE BESIDE THE TOTAL-RETURN ONE (Tane, 14 Dec 2026, his ruling 1.2 on report 01a): "Every report
+# A PRICE-ONLY HEADLINE BESIDE THE TOTAL-RETURN ONE (the owner, 14 Dec 2026, his ruling 1.2 on report 01a): "Every report
 # gives a price-only headline beside the total-return one: a figure, no verdict. One line in Section 6.2." His standing
 # decision of 10 Dec 2026: "total return as the main figure, price-only beside it". The figure is the headline's rank IC at
 # the hold of one step, on the months that count there and the same names and values, with each return read from the
 # split-adjusted closes (the loader's `load_price_only`, as the WS00-H2016 run read them). No bar and no verdict.
 PRICE_ONLY_WHAT = ("the headline rank IC at the hold of one step, on the same months, names and values, with each return read "
                    "from the split-adjusted closes (no dividends): a figure beside the total-return headline, with no bar and no "
-                   "verdict (Tane, 14 Dec 2026, his ruling 1.2)")
+                   "verdict (the owner, 14 Dec 2026, his ruling 1.2)")
 NO_PRICE_ONLY_LOADER = "the run's Config hands no price-only loader (a Config built by hand)"
 NO_HOLD_OF_ONE_STEP = "the run has no hold of one step"
 
 
-# THE NAMES THE DOOR REFUSED (Tane, 14 Dec 2026, his ruling 4.6 on report 01a): "Every report lists the names the door
+# THE NAMES THE DOOR REFUSED (the owner, 14 Dec 2026, his ruling 4.6 on report 01a): "Every report lists the names the door
 # refused, with the reasons; under "new_feature" any reason but "no price file" stops the run." The record is the
 # loader's own (run_settings.Settings.not_loaded, handed on as `refused_names`): a name with no price file, and a name the
 # door raised an error for (a ruling that no longer matches its file, traded days missing, a file that cannot be read).
@@ -404,14 +404,14 @@ class NamesRefused(ValueError):
 
 
 class ValuesRefused(ValueError):
-    """A new feature's values with one that is not a number, an infinite one, or a repeated key (Tane, 14 Dec 2026, his
+    """A new feature's values with one that is not a number, an infinite one, or a repeated key (the owner, 14 Dec 2026, his
     answer on 4.12: "under "new_feature" a value that is not a number, an infinite value or a repeated key is
     refused"). The run stops at the month where it is found; no report is made."""
 
 
 class TooFewValues(ValueError):
     """A new feature whose values alone mean no month can give a rank IC: in every month, fewer names with a value than the
-    harness's minimum, or one same value for all of them (Tane, 22 Dec 2026). Refused before the run's record is written,
+    harness's minimum, or one same value for all of them (the owner, 22 Dec 2026). Refused before the run's record is written,
     so no run is used, and before any return is read."""
 
 
@@ -437,7 +437,7 @@ def _refused_values(values: pd.Series) -> list[str]:
 
 _DEFAULTS = {field.name: field.default for field in dataclasses.fields(Config)}
 
-# A NEW FEATURE'S SETTINGS ARE THE LAB'S OWN (Tane, 14 Dec 2026, his ruling on 6.2, 4.3, 4.2, 1.3 and 6.7 of report 01a):
+# A NEW FEATURE'S SETTINGS ARE THE LAB'S OWN (the owner, 14 Dec 2026, his ruling on 6.2, 4.3, 4.2, 1.3 and 6.7 of report 01a):
 # "Under "new_feature" a run's Config is exactly what run_settings makes: the protocol's months (months_in()), the four
 # holds, a step of 21, the default minimum of names, and the working copy's own registry folder, control result, SPY
 # closes, factor table, sectors, market caps and loader. Anything else is refused, not stamped. A feature whose data
@@ -460,7 +460,7 @@ THE_LABS_OWN = ("settings", "panel", "months", "trading_days", "load_name", "hor
 
 
 class NotTheLabsSettings(RuntimeError):
-    """A new feature's run whose Config is not exactly what run_settings makes from the lab's own settings (Tane, 14 Dec
+    """A new feature's run whose Config is not exactly what run_settings makes from the lab's own settings (the owner, 14 Dec
     2026, 6.2). Nothing was computed."""
 
 
@@ -509,7 +509,7 @@ def _not_the_labs_own(config: "Config") -> list[str]:
     return wrong
 
 
-# THE SETTINGS ARE READ FROM THE FILES AGAIN AT THE RUN (Tane, 20 Dec 2026, his ruling 2c on report 01c): "the harness
+# THE SETTINGS ARE READ FROM THE FILES AGAIN AT THE RUN (the owner, 20 Dec 2026, his ruling 2c on report 01c): "the harness
 # builds the lab's settings from the files itself at the run and refuses a Config that differs. The report prints a digest
 # of the membership table it ran on." The list above holds a Config to the settings it was made from; this holds those
 # settings to the files, by value (research.lab.run_settings.differs), since a Settings can be changed in place. And the
@@ -548,7 +548,7 @@ def _labs_tables(config: "Config") -> list[dict]:
 def _refuse_the_settings(name: str, wrong: list[str]) -> None:
     if wrong:
         raise NotTheLabsSettings(f"{name}: under {NEW_FEATURE!r} a run's Config is exactly what run_settings makes from the lab's own "
-                                 f"settings (Tane, 14 Dec 2026, 6.2). Not the lab's own: {'; '.join(wrong)}. Make it with "
+                                 f"settings (the owner, 14 Dec 2026, 6.2). Not the lab's own: {'; '.join(wrong)}. Make it with "
                                  f"settings = run_settings.for_index(index) and settings.config(settings.months_in(), purpose="
                                  f"{NEW_FEATURE!r}). Nothing is run.")
 
@@ -570,7 +570,7 @@ def _spy_return(closes, entry: date, exit_day: date) -> float | None:
 
 
 def _price_only_headline(part: pd.DataFrame | None, config: Config) -> dict:
-    """The price-only figure beside the headline (Tane, 14 Dec 2026, 1.2): the rank IC at the hold of one step on the
+    """The price-only figure beside the headline (the owner, 14 Dec 2026, 1.2): the rank IC at the hold of one step on the
     rows that count there (`part`, the headline's, with the feature's values), each return read again through the
     returns door from the split-adjusted closes. A figure: no bar, no verdict.
 
@@ -660,7 +660,7 @@ def _row_noise(table: pd.DataFrame, part: pd.DataFrame, config: Config, horizon:
 
 
 def _by_its_sign(found: dict, noise_ts: list, config: Config, *, asks: str, predicted_sign) -> None:
-    """One row Section 6.4 judges by its sign (Tane, 12 Dec 2026): what is judged is the sign of its mean IC. Its
+    """One row Section 6.4 judges by its sign (the owner, 12 Dec 2026): what is judged is the sign of its mean IC. Its
     Student's bar, its own noise bar from `noise_ts` and the shares of the noise beyond them go beside it as figures
     ("bars_beside"), and no verdict is taken from them: the row's two verdicts by a bar stay blank.
 
@@ -753,7 +753,7 @@ def _from_the_registry(feature: Feature, config: Config) -> tuple[Config, dict |
         raise ValueError(f"unknown purpose {config.purpose!r}; the lab knows {', '.join(locks.PURPOSES)}")
     name = feature.label.id
     if config.purpose == NEW_FEATURE:
-        # THE FREEZE (Tane, 14 Dec 2026, 4.1 and 6.7 on report 01a): "Under "new_feature" any freeze is refused, at the
+        # THE FREEZE (the owner, 14 Dec 2026, 4.1 and 6.7 on report 01a): "Under "new_feature" any freeze is refused, at the
         # returns door and in the harness, until Phase 3 records one in one place". The run is made with the recorded one.
         config = dataclasses.replace(config, freeze=locks.freeze_for(NEW_FEATURE, config.freeze))
     if config.purpose != NEW_FEATURE:
@@ -769,18 +769,18 @@ def _from_the_registry(feature: Feature, config: Config) -> tuple[Config, dict |
                                      "Tier B's bar is made in every run, and the noise is the lab's own size. Nothing is run.")
     if config.run is not None:
         raise registry.NotRegistered(f"{name}: the run's stamp (run) passed by hand. A new feature's run takes its own stamp "
-                                     "(research.lab.engine_pin.stamp) and its commit from a clean working copy (Tane, 14 Dec 2026). Nothing is run.")
+                                     "(research.lab.engine_pin.stamp) and its commit from a clean working copy (the owner, 14 Dec 2026). Nothing is run.")
     if config.step not in config.horizons:
         raise registry.NotRegistered(f"{name}: the run has no hold of {config.step} trading days, where a feature's tier is judged "
                                      f"(its holds: {', '.join(map(str, config.horizons))}). Nothing is run.")
-    _refuse_the_settings(name, _not_the_labs_own(config))        # exactly what run_settings makes (Tane, 14 Dec 2026, 6.2)
+    _refuse_the_settings(name, _not_the_labs_own(config))        # exactly what run_settings makes (the owner, 14 Dec 2026, 6.2)
     entry = registry.registered(name, config.registry_folder)
     if feature.label.expected_sign != entry["predicted_sign"]:
         raise registry.NotRegistered(f"{name}: the Label's expected sign is {feature.label.expected_sign!r} and the registry entry's "
                                      f"predicted sign is {entry['predicted_sign']:+d}. They must be the same. Nothing is run.")
-    config, wrong = _read_from_the_files(config)                 # and what the files hold, read at the run (Tane, 20 Dec 2026, 2c)
+    config, wrong = _read_from_the_files(config)                 # and what the files hold, read at the run (the owner, 20 Dec 2026, 2c)
     _refuse_the_settings(name, wrong)
-    # THE CONTROLS (Tane, 12 Dec 2026, session 4; PROGRAM.md Section 6.4): "Under "new_feature", the harness refuses a
+    # THE CONTROLS (the owner, 12 Dec 2026, session 4; PROGRAM.md Section 6.4): "Under "new_feature", the harness refuses a
     # run whose controls are not the control table held to its hash: no other controls, and not none."
     control_table.require_the_table(config.controls, config.control_result, config.panel.universe, who=name)
     made = dataclasses.replace(config, noise_seed=entry["noise_seed"], tier_b=True, noise_blocks=placebo.BLOCKS, noise_block=placebo.BLOCK,
@@ -790,7 +790,7 @@ def _from_the_registry(feature: Feature, config: Config) -> tuple[Config, dict |
 
 def _verdict_at_the_registered_tier(report: dict, entry: dict, config: Config) -> dict | None:
     """The headline at the hold of one step, held to both bars at the registered tier's level: 5% for Tier A (the
-    figures the report has under "both_bars"), 0.5% for Tier B (under "tier_b"). THE S&P 500's ALONE (Tane, 12 Dec
+    figures the report has under "both_bars"), 0.5% for Tier B (under "tier_b"). THE S&P 500's ALONE (the owner, 12 Dec
     2026, session 3): None in any other index's report, which gives the S&P 400's clause instead."""
     if report["universe"] != JUDGED_IN_THE_SP500:
         return None
@@ -822,17 +822,17 @@ def _sp400s_clause(report: dict, entry: dict, config: Config) -> dict | None:
     return out
 
 
-# A HEADLINE WITH NO t (Tane, 22 Dec 2026, his word on the crash): "a. When a feature's values alone mean no month can give
+# A HEADLINE WITH NO t (the owner, 22 Dec 2026, his word on the crash): "a. When a feature's values alone mean no month can give
 # an IC (by the harness's own minimum count of names a month), the run is refused before its record is written, so no run
 # is used. Only the values are counted; no return is read. b. Otherwise a report with no headline t is written whole,
 # Markdown included, and says why. It enters the FDR family with a p of 1, never left out. The same is checked for the S&P
 # 400's report." Until then such an S&P 500 report stopped while its Markdown was written, after the run had been counted.
-A_P_OF_1 = "The entry enters the FDR family with a p of 1, never left out (Tane, 22 Dec 2026)"
+A_P_OF_1 = "The entry enters the FDR family with a p of 1, never left out (the owner, 22 Dec 2026)"
 
 
 def _refuse_too_few_values(name: str, table: pd.DataFrame, config: Config) -> None:
     """TooFewValues where no month of the run has as many names with a value as a rank IC needs and two different values
-    among them (Tane, 22 Dec 2026: "when no month has at least 20 names with a value and at least two different values
+    among them (the owner, 22 Dec 2026: "when no month has at least 20 names with a value and at least two different values
     among them, the run is refused before its record is written, and no run is used"). A blank is no value. `table` holds
     the feature's values and no return."""
     by_month = table.groupby("month")["value"]
@@ -844,7 +844,7 @@ def _refuse_too_few_values(name: str, table: pd.DataFrame, config: Config) -> No
            f"in each month with that many ({int((names >= config.min_names).sum())}) every name has the same value")
     raise TooFewValues(f"{name}: no month can give a rank IC: one needs {config.min_names} names with a value and at least two different "
                        f"values among them, and {why}, over the run's {len(config.months)} months. No record is written, so no run is "
-                       "used, and no return was read (Tane, 22 Dec 2026). Nothing is run.")
+                       "used, and no return was read (the owner, 22 Dec 2026). Nothing is run.")
 
 
 def _no_headline_t(ic: dict, config: Config) -> str | None:
@@ -880,7 +880,7 @@ def _fdr_input(report: dict, entry: dict, config: Config, tier_b_ts: list | None
     return {**out, "p": max(students, share), **figures}
 
 
-# ONE REPORT PER ENTRY (Tane, 14 Dec 2026, his ruling 4.5 on report 01a): "One report per entry: the harness refuses a
+# ONE REPORT PER ENTRY (the owner, 14 Dec 2026, his ruling 4.5 on report 01a): "One report per entry: the harness refuses a
 # second run of an entry that has one; a run again is on the lead's recorded word only." His answer that day on how the
 # word is read: "a dated block runs_again_<date> in a lead's registry file ... one line per entry and index with my
 # words, the reason and the earlier report's new name, read only from a lead's file that git shows committed"
@@ -890,7 +890,7 @@ def _fdr_input(report: dict, entry: dict, config: Config, tier_b_ts: list | None
 # for a run the harness made earlier in this process. Each line of the lead's word allows one more run, and the earlier
 # report must be where the line says, under its new name.
 #
-# THE RUN'S RECORD (Tane, 20 Dec 2026, his ruling 2a on report 01c): "evaluate records the run before any figure is
+# THE RUN'S RECORD (the owner, 20 Dec 2026, his ruling 2a on report 01c): "evaluate records the run before any figure is
 # computed, and writes the report itself, to research/workstreams/ws_XX/results/ only. A run that stops partway counts as
 # a run." The folder is the one named by the entry's registry file: ws_06.yaml writes into
 # research/workstreams/ws_06/results/ (and a lead's phase-1.yaml into research/workstreams/phase-1/results/). Once every
@@ -905,7 +905,7 @@ _RUNS: dict = {}                                 # {(entry id, index): the runs 
 # computed", and the feature's values are made before it. Records already written stay as they are.
 RECORD_WHAT = ("the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it "
                "(the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")")
-WRITTEN_BY_EVALUATE = ("evaluate writes a new feature's report itself, once, to its entry's results folder (Tane, 20 Dec 2026, his ruling 2a "
+WRITTEN_BY_EVALUATE = ("evaluate writes a new feature's report itself, once, to its entry's results folder (the owner, 20 Dec 2026, his ruling 2a "
                        "on report 01c: \"to research/workstreams/ws_XX/results/ only\")")
 
 
@@ -959,8 +959,8 @@ def _one_report_per_entry(entry_id: str, universe: str, config: Config, entry: d
     if count > len(lines):
         where = ", ".join(earlier["files"]) or "made earlier in this process"
         raise registry.NotRegistered(f"{entry_id}: it has had {count} run(s) in the {universe} already ({where}), and the lead's recorded "
-                                     f"word allows {len(lines)} run again(s). Tane, 14 Dec 2026, 4.5: one report per entry; a run again "
-                                     "is on the lead's recorded word only, a runs_again_<date> line in a lead's registry file. Tane, 20 Dec "
+                                     f"word allows {len(lines)} run again(s). The owner, 14 Dec 2026, 4.5: one report per entry; a run again "
+                                     "is on the lead's recorded word only, a runs_again_<date> line in a lead's registry file. The owner, 20 Dec "
                                      "2026, 2a: a run that stops partway counts as a run. Nothing is run.")
     got = {"name": report_name(entry_id, universe), "earlier_reports": count, "runs_again_recorded": lines, "this_run": count + 1}
     if entry is not None:
@@ -975,7 +975,7 @@ def _one_report_per_entry(entry_id: str, universe: str, config: Config, entry: d
     return got
 
 
-# ON A STAMP THE SESSION STOPS (Tane, 20 Dec 2026, his ruling 2h on report 01c): "On a stamp the session stops; the second
+# ON A STAMP THE SESSION STOPS (the owner, 20 Dec 2026, his ruling 2h on report 01c): "On a stamp the session stops; the second
 # index is not run until I rule." So a run is refused while the entry's report in the OTHER index is stamped and no
 # clears_<date> line of a lead's file names it (research.lab.registry.clears). The report asked is the entry's latest there:
 # the one under its own name, or the highest _runN where it has been renamed.
@@ -998,7 +998,7 @@ def _refuse_after_a_stamp(entry_id: str, universe: str, config: Config) -> None:
                                          "is not known. Nothing is run.") from None
         if stamped and not registry.is_cleared(entry_id, other, relative, config.registry_folder):
             raise registry.NotRegistered(f"{entry_id}: its report {relative} is stamped \"{stats.ALARM_STAMP}\", and the lead has not cleared "
-                                         f"it. On a stamp the session stops: the {universe} is not run until Tane rules (Tane, 20 Dec 2026, 2h), "
+                                         f"it. On a stamp the session stops: the {universe} is not run until the owner rules (the owner, 20 Dec 2026, 2h), "
                                          "in a clears_<date> line of a lead's registry file that names that report. Nothing is run.")
 
 
@@ -1033,7 +1033,7 @@ NO_MEMBERSHIP_TABLE = "the run's Config was built by hand, from no settings that
 
 
 def _membership_table(config: Config) -> dict:
-    """The digest of the membership table the run is on (Tane, 20 Dec 2026, 2c): its file and SHA-256 as the run's
+    """The digest of the membership table the run is on (the owner, 20 Dec 2026, 2c): its file and SHA-256 as the run's
     settings read it, with the months and member months of the run."""
     named = getattr(config.settings, "membership_table", None)
     members = [config.panel.members.get(month.label, []) for month in config.months]
@@ -1049,7 +1049,7 @@ def evaluate(feature: Feature, config: Config) -> dict:
     runs = _one_report_per_entry(entry["id"], universe, config, entry) if entry else None    # one report per entry (4.5)
     if entry:
         _refuse_after_a_stamp(entry["id"], universe, config)                                 # the other index's stamp (20 Dec 2026, 2h)
-    # A new feature runs from a clean working copy, and its report names the commit (Tane, 14 Dec 2026, 4.4): an
+    # A new feature runs from a clean working copy, and its report names the commit (the owner, 14 Dec 2026, 4.4): an
     # UncleanWorkingCopy error, naming what git shows, before anything is computed.
     copy = {"commit": working_copy.require_clean(WORKING_COPY), "clean": True} if config.purpose == NEW_FEATURE else None
     if config.tier_b:                         # a Tier B verdict that cannot be given is refused, not left out in silence
@@ -1070,7 +1070,7 @@ def evaluate(feature: Feature, config: Config) -> dict:
         if stopping:
             shown = "; ".join(f"{key}: {reason}" for key, reason in list(stopping.items())[:10])
             raise NamesRefused(f"{feature.label.id}: the price door refused {len(stopping)} name(s) of the run's months for a reason other "
-                               f"than {NO_PRICE_FILE!r} (Tane, 14 Dec 2026, 4.6: {STOPS_A_NEW_FEATURES_RUN}): {shown}"
+                               f"than {NO_PRICE_FILE!r} (the owner, 14 Dec 2026, 4.6: {STOPS_A_NEW_FEATURES_RUN}): {shown}"
                                + (f"; and {len(stopping) - 10} more" if len(stopping) > 10 else "") + ". Nothing is run.")
 
     rows = []
@@ -1081,7 +1081,7 @@ def evaluate(feature: Feature, config: Config) -> dict:
             wrong = _refused_values(values)
             if wrong:
                 raise ValuesRefused(f"{feature.label.id}: under {NEW_FEATURE!r} a value that is not a number, an infinite value or a "
-                                    f"repeated key is refused (Tane, 14 Dec 2026, 4.12). In the month {month.label}: "
+                                    f"repeated key is refused (the owner, 14 Dec 2026, 4.12). In the month {month.label}: "
                                     + "; ".join(wrong[:10]) + (f"; and {len(wrong) - 10} more" if len(wrong) > 10 else "")
                                     + ". Nothing is reported.")
         controls = {name: control.values(view) for name, control in config.controls.items()}
@@ -1094,7 +1094,7 @@ def evaluate(feature: Feature, config: Config) -> dict:
             rows.append(row)
     table = pd.DataFrame(rows)
     table["value"] = pd.to_numeric(table["value"], errors="coerce")
-    if runs:                                     # the run's record, before the first return is read (Tane, 20 Dec 2026, 2a)
+    if runs:                                     # the run's record, before the first return is read (the owner, 20 Dec 2026, 2a)
         _refuse_too_few_values(feature.label.id, table, config)              # no run is used where no month can give an IC (22 Dec 2026)
         _record_the_run(runs, entry, universe, copy["commit"])
     control_columns = [f"control:{name}" for name in config.controls]
@@ -1151,7 +1151,7 @@ def evaluate(feature: Feature, config: Config) -> dict:
             exits = {month_of[label].entry: placed[label]["exit"] for label in counted}
         else:
             top.pop("over_universe_by_date")
-        # WHAT THE INCREMENTAL ROW IS MEASURED ON, beside the headline's (Tane, 12 Dec 2026, session 4: "Each report prints
+        # WHAT THE INCREMENTAL ROW IS MEASURED ON, beside the headline's (the owner, 12 Dec 2026, session 4: "Each report prints
         # the incremental row's coverage (names and months) beside the headline's"). A name that lacks any control is
         # left out of the row, so it has fewer names than the headline, and fewer months where no name has them all.
         incremental = {"controls": list(config.controls), "ic": None, "measured_on": None,
@@ -1227,11 +1227,11 @@ def evaluate(feature: Feature, config: Config) -> dict:
         for other in costs[1:]]
     report["coverage"] = stats.coverage(table)
     # "A feature whose data starts late still runs on every month; months with too few names drop out and its coverage
-    # says so" (Tane, 14 Dec 2026, 6.2).
+    # says so" (the owner, 14 Dec 2026, 6.2).
     with_a_value = table.groupby("month", sort=True)["value"].count()
     report["coverage"]["too_few_names"] = {"min_names": config.min_names,
                                            "months": [label for label in sorted(month_of) if with_a_value.get(label, 0) < config.min_names]}
-    report["names_the_door_refused"] = _refused_names(config)          # every report (Tane, 14 Dec 2026, 4.6)
+    report["names_the_door_refused"] = _refused_names(config)          # every report (the owner, 14 Dec 2026, 4.6)
     factors = None
     if config.factor_days is not None:
         held = {entry: exit_day for entry, exit_day in exits.items() if exit_day is not None}
@@ -1257,7 +1257,7 @@ def evaluate(feature: Feature, config: Config) -> dict:
     report["one_report_per_entry"] = runs
     if runs:                                     # the run is made: this process counts it (4.5)
         _RUNS[(entry["id"], universe)] = runs["this_run"]
-        # The report, written by the run itself to its one place (Tane, 20 Dec 2026, 2a).
+        # The report, written by the run itself to its one place (the owner, 20 Dec 2026, 2a).
         _save(report, Path(WORKING_COPY) / results_folder(entry), runs["name"])
     return report
 
@@ -1288,7 +1288,7 @@ def _ic_row(name: str, got: dict, *, noise_column: bool = False, no_verdict: boo
     they were held to are left out, and there is no verdict: they stay in the result file.
 
     noise_column   the headline's table (_HEADLINE_HEAD): the noise bar beside the Student's bar, so that its verdict,
-                   which is by both bars, can be read as both (Tane, 14 Dec 2026, session C3, item 8); "-" for a row
+                   which is by both bars, can be read as both (the owner, 14 Dec 2026, session C3, item 8); "-" for a row
                    with no noise bar
     no_verdict     the S&P 400's headline table: no verdict in the last column (his item 8: "the S&P 400's 21-day cell
                    gives no verdict"). The result file is not changed."""
@@ -1311,7 +1311,7 @@ def _ic_row(name: str, got: dict, *, noise_column: bool = False, no_verdict: boo
 
 _IC_HEAD = ("| | Mean IC | t | Newey-West t | Dates | Independent dates | Bar (Student's t) | Share positive | IC-IR a year | Clears the bar |\n"
             "|---|---|---|---|---|---|---|---|---|---|")
-# The headline's table, "1 and 2. Mean rank IC" (Tane, 14 Dec 2026, session C3, item 8): the noise bar beside the
+# The headline's table, "1 and 2. Mean rank IC" (the owner, 14 Dec 2026, session C3, item 8): the noise bar beside the
 # Student's bar, so that "yes" can be read as both bars.
 _HEADLINE_HEAD = ("| | Mean IC | t | Newey-West t | Dates | Independent dates | Bar (Student's t) | Noise bar | Share positive | IC-IR a year "
                   "| Clears the bar |\n|---|---|---|---|---|---|---|---|---|---|---|")
@@ -1422,7 +1422,7 @@ def _registered_lines(report: dict) -> list[str]:
                  f"{_n(verdict['noise_bar'], 2)}, from {verdict['noise_features_with_a_t']} sticky noise features.",
                  "", f"{_sentence(verdict['in_this_index']['section_6_4'])}. Promotion is that section's: this verdict is one of the things it asks."]
     else:                                        # the S&P 400's report: its clause, and no verdict at the tier
-        # The words the registry's check holds the entry's result to (Tane, 22 Dec 2026): "no figure" where there is no mean.
+        # The words the registry's check holds the entry's result to (the owner, 22 Dec 2026): "no figure" where there is no mean.
         reads = " ".join(f"{_sentence(asked)}: {answer.upper()}." for asked, answer in registry.clause_words(clause))
         lines = ["## Registered, and the S&P 400's clause", "", registered, "",
                  f"**{_sentence(clause['label'])} (PROGRAM.md Section 6.4). {reads}** The headline mean rank IC at {clause['hold']} trading days "
@@ -1446,7 +1446,7 @@ def _registered_lines(report: dict) -> list[str]:
 
 
 def _price_only_lines(got: dict | None) -> list[str]:
-    """The price-only figure beside the headline's table (Tane, 14 Dec 2026, 1.2): a figure, no verdict."""
+    """The price-only figure beside the headline's table (the owner, 14 Dec 2026, 1.2): a figure, no verdict."""
     if not got:
         return []
     if not got["computed"]:
@@ -1462,7 +1462,7 @@ def _price_only_lines(got: dict | None) -> list[str]:
 
 
 def _run_line(report: dict) -> list[str]:
-    """Where the run was made from: the commit of a clean working copy (a new feature's run, Tane's ruling 4.4) and the
+    """Where the run was made from: the commit of a clean working copy (a new feature's run, the owner's ruling 4.4) and the
     engine's stamp (research.lab.engine_pin.stamp). Nothing for a stamp handed in that is not one."""
     copy, run = report.get("working_copy"), report.get("run") or {}
     parts = []
@@ -1477,7 +1477,7 @@ def _run_line(report: dict) -> list[str]:
 
 
 def _membership_line(report: dict) -> list[str]:
-    """The digest of the membership table the run is on (Tane, 20 Dec 2026, 2c). Nothing for a report made before it."""
+    """The digest of the membership table the run is on (the owner, 20 Dec 2026, 2c). Nothing for a report made before it."""
     got = report.get("membership_table")
     if not got:
         return []
@@ -1581,7 +1581,7 @@ def markdown(report: dict) -> str:
             lines.append(f"{horizon} trading days, beyond {', '.join(inc['controls'])}: mean IC {_n(inc['ic']['mean'], signed=True)} "
                          f"(t {_n(inc['ic']['t'], 2)}, Newey-West t {_n(inc['ic']['t_newey_west'], 2)}, bar {_n(inc['ic']['t_bar'], 2)}, "
                          f"{inc['ic']['n_dates']} dates).{judged}")
-        if inc["ic"] is not None and inc.get("measured_on"):       # its months and names, beside the headline's (Tane, 12 Dec 2026, session 4)
+        if inc["ic"] is not None and inc.get("measured_on"):       # its months and names, beside the headline's (the owner, 12 Dec 2026, session 4)
             lines.append(f"Measured on {_measured_on_words(inc['measured_on'])}; the headline on "
                          f"{_measured_on_words(inc['the_headline_is_measured_on'])}. {_sentence(inc['left_out'])}.")
     lines += ["", "## 8. Stability", ""]
@@ -1620,7 +1620,7 @@ def markdown(report: dict) -> str:
     else:
         lines += [f"Not computed: {exposure.get('why')}.", ""]
     source = exposure.get("source")
-    if source:                                   # every report states the download date (Tane, 12 Dec 2026): the library revises past values
+    if source:                                   # every report states the download date (the owner, 12 Dec 2026): the library revises past values
         vintage = f", made from the CRSP database of {source['crsp_vintage']}" if source.get("crsp_vintage") else ""
         lines += [f"The factors are {source.get('library', 'the factor library')}'s daily files, downloaded "
                   f"{source.get('downloaded_nz') or source['downloaded_utc']} ({source['downloaded_utc']}){vintage}. "
@@ -1645,7 +1645,7 @@ def _plain(value):
 
 def write(report: dict, folder, name: str | None = None) -> tuple[Path, Path]:
     """Save the report as <folder>/<name>.json and <name>.md. Neither is written over an earlier one. A new feature's
-    report is refused, whatever its folder or name: `evaluate` has written it already, to its one place (Tane, 20 Dec
+    report is refused, whatever its folder or name: `evaluate` has written it already, to its one place (the owner, 20 Dec
     2026, his ruling 2a on report 01c)."""
     if report.get("purpose") == NEW_FEATURE:
         raise ValueError(f"{WRITTEN_BY_EVALUATE}. `write` writes none. Nothing is written.")

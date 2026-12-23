@@ -1,5 +1,5 @@
 """Which S&P 500 member row do the cuts change in the second measurement and
-not in the first, and why? (Tane, 8 Dec 2026: "The one row: explain it before
+not in the first, and why? (the owner, 8 Dec 2026: "The one row: explain it before
 step 1. List the row in the second run's set that is not in the first, and
 say why. If it is Aspen's May 2022 hold, say so. If not, stop and bring it to
 me.") Written and committed before it is run.
@@ -64,7 +64,7 @@ from the measurement's own code.
 THE ANSWER TO HIS QUESTION. "The row" is every S&P 500 true member's row in
 SECOND and not in FIRST. It is "Aspen's May 2022 hold" only if there is
 exactly one and it is AZPN scored on 29 April 2022 (entered 2 May 2022).
-Anything else: the script says STOP, and the row and its why go to Tane
+Anything else: the script says STOP, and the row and its why go to the owner
 before the loader's third source is started.
 
 THE LOCK. As the measurement: the S&P 400 panel's month entered on 2 August
@@ -331,7 +331,7 @@ def main() -> int:
                 print(f"   AZPN only in the second: {len(aspen)} rows, scored {aspen[0]} to {aspen[-1]}")
     print(f"\nTHE ROW (S&P 500, a true member's, in the second and not the first): "
           f"{[(row['key'], row['scored_on']) for row in the_rows]}")
-    print(f"IT IS ASPEN'S MAY 2022 HOLD: {aspens}" + ("" if aspens else "  -> STOP: bring the row and its why to Tane before the loader's third source."))
+    print(f"IT IS ASPEN'S MAY 2022 HOLD: {aspens}" + ("" if aspens else "  -> STOP: bring the row and its why to the owner before the loader's third source."))
     print(f"wrote {OUT.name}")
     return 0 if aspens else 2
 

@@ -1,5 +1,5 @@
 """The script that checks SPY's series as a run is handed it and writes the new result
-(research/workstreams/phase-1/spy_series_check.py; Tane, 12 Dec 2026, session 4: "Any new result goes in a new file:
+(research/workstreams/phase-1/spy_series_check.py; the owner, 12 Dec 2026, session 4: "Any new result goes in a new file:
 pull_spy.json is not written over"). The script is loaded without being run."""
 from __future__ import annotations
 
@@ -39,13 +39,14 @@ def test_the_table_in_git_takes_two_dividends_out_and_names_one_known_limit():
 
     assert [(row["ex_date"], row["ruling"]) for row in rows] == [(date(2016, 3, 18), spy.TAKE_OUT), (date(2018, 6, 15), spy.TAKE_OUT),
                                                                  (date(2026, 3, 20), spy.KNOWN_LIMIT)]
-    assert all("State Street" in row["cites"] and "sha256" in row["cites"] and "Tane, 12 Dec 2026" in row["cites"] for row in rows[:2])
-    assert "Tane, 12 Dec 2026" in rows[2]["cites"] and "known limit" in rows[2]["cites"]
+    # The table is held to its hash, so who ruled is written there as it was on that day: the ruling's date is what is asked for.
+    assert all("State Street" in row["cites"] and "sha256" in row["cites"] and ", 12 Dec 2026" in row["cites"] for row in rows[:2])
+    assert ", 12 Dec 2026" in rows[2]["cites"] and "known limit" in rows[2]["cites"]
 
 
 def _rulings() -> list[dict]:
     return [{"ex_date": date(2016, 3, 18), "amount": 1.049604, "ruling": spy.TAKE_OUT, "the_series_step": None, "cites": "the record"},
-            {"ex_date": date(2026, 3, 20), "amount": 1.796999, "ruling": spy.KNOWN_LIMIT, "the_series_step": 1.00277, "cites": "Tane"}]
+            {"ex_date": date(2026, 3, 20), "amount": 1.796999, "ruling": spy.KNOWN_LIMIT, "the_series_step": 1.00277, "cites": "the owner"}]
 
 
 def _record() -> list[dict]:

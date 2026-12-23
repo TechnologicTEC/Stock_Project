@@ -1,4 +1,4 @@
-"""Berkshire Hathaway's share count from each of its reports (Tane, 5 Dec
+"""Berkshire Hathaway's share count from each of its reports (the owner, 5 Dec
 2026, about 7:25pm NZ: "Berkshire: read its ~45 reports as for Visa, cite
 them"). Written before any call.
 
@@ -8,7 +8,7 @@ for it, because both are filed by class. Each report's own data file holds
 the cover-page count of each class.
 
 THE COUNT, in class B shares because the key BRK-B is priced on the class B
-share: class A x 1,500 + class B. That is Tane's ruling of 5 Dec, 4:20pm,
+share: class A x 1,500 + class B. That is the owner's ruling of 5 Dec, 4:20pm,
 and the ratio is the one already cited in share_class_rulings.csv from the
 report filed 9 November 2026 ("Each share of Class A common stock is
 convertible, at the option of the holder, into 1,500 shares of Class B

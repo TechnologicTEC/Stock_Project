@@ -1,13 +1,13 @@
 """The days on which a fully adjusted series takes out ANOTHER COMPANY'S
 dividend, for the keys whose reading the match confirmed, and what taking
-them out would touch. (Tane, 11 Dec 2026: "If confirmed, take the other
+them out would touch. (the owner, 11 Dec 2026: "If confirmed, take the other
 company's dividends out of the adjusted series as the doubled dividends
 were, recorded first, then the level check.") Written and committed before
 it is run. NOTHING IS FIXED HERE: no table and no series is changed.
 
 THE KEYS are those results/whose_dividends_match.json reads CONFIRMED. They
 must be BNY and COR (the result as it came on 11 Dec: DOC and CADE read
-"between" and are Tane's): else STOP.
+"between" and are the owner's): else STOP.
 
 SEEN BEFORE THIS WAS WRITTEN: the match's result. For the keys' days of
 2016 to 2021 (68 and 20) the series' steps, measured on 10 Dec; how many
@@ -32,7 +32,7 @@ THE RULE, written before any step from September 2021 on is measured:
                         dividend of the company whose series this is (after
                         the ticker became its own)
   NOT SETTLED           anything else (no step; too small to tell; a day
-                        both companies share): listed for Tane, not in the
+                        both companies share): listed for the owner, not in the
                         table
   THE ORDER             a ticker changes hands once: every day read THE
                         OTHER COMPANY'S must be before every day read THE
@@ -40,7 +40,7 @@ THE RULE, written before any step from September 2021 on is measured:
 A day that is not one of the key's own traded days, or has no own bar before
 it, is counted and not read.
 
-THE FIX, if Tane's ruling is carried out (not here): the fully adjusted
+THE FIX, if the owner's ruling is carried out (not here): the fully adjusted
 closes before such a day are multiplied by THE STEP THE SERIES CARRIES ON
 THE DAY, which puts back what was taken out. The split-adjusted closes carry
 no dividend and are not touched.

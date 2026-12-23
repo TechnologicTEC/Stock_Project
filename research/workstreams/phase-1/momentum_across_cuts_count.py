@@ -1,5 +1,5 @@
 """How many member months lose their twelve-month momentum if a look-back may
-not cross a cut in a name's bars? A COUNT for Tane, made before the loader of
+not cross a cut in a name's bars? A COUNT for the owner, made before the loader of
 plan task 2.14 is designed. NOTHING IS BUILT.
 
 DATES ONLY: the days of each name's own traded bars and how each stretch

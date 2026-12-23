@@ -1,14 +1,14 @@
 # Research log: archive
 
 The entries of `research/LOG.md` dated before 10 Dec 2026, moved here on 11 Dec 2026 as
-housekeeping (Tane's word). Word for word and in their order: nothing was deleted and
+housekeeping (the owner's word). Word for word and in their order: nothing was deleted and
 nothing reworded. The entries from 10 Dec 2026 on are in `research/LOG.md`. `LOG-archive.md` is a
 record of what was written then: it is not added to.
 
 ## 2026-12-02 · Lead · Phase 0, Step 0 (setup)
 
 **Done**
-- Read `research/PROGRAM.md`. Phase 0 plan approved by Tane with changes
+- Read `research/PROGRAM.md`. Phase 0 plan approved by the owner with changes
   (order of work, market-cap correction, membership tolerance, `lab0` reusable by
   Phase 1, commits to `research/phase-0`, four-factor finding at the top).
 - Branch `research/phase-0` created from `main`.
@@ -143,7 +143,7 @@ scores is large (SNDK momentum 0 stored, 100 fresh, on 9 Nov and 9 Dec 2025).
   test and the total-return comparison).
 
 **Blockers**
-- None. The production price rows above are Tane's call.
+- None. The production price rows above are the owner's call.
 
 ## 2026-12-02 · Lead · Alpha Vantage call log
 
@@ -659,7 +659,7 @@ the four factors as a family) (`results/factor_tables.json`)
 ## 2026-12-02 · Lead · Hand-over
 
 - `research/HANDOFF.md` written for the session that takes Step 5: what is done,
-  what was found, Tane's decisions that are not in the plan, what is waiting on
+  what was found, the owner's decisions that are not in the plan, what is waiting on
   him, the rules, what is on disk, and what each remaining step needs.
 - The approved plan copied into the repo unchanged: `research/plans/phase-0-plan.md`.
 - No result changed. Next: Step 5 (feature usage audit).
@@ -689,7 +689,7 @@ the four factors as a family) (`results/factor_tables.json`)
   (newest 25 Jul 2026) and GDELT news tone (0 rows, never run in production).
 - No trace possible: Health, News page, cross-signal summary, Backtesting,
   Assistant, on-demand screens, bot page views. A page-view counter is
-  proposed in the audit for Tane to approve. Not built.
+  proposed in the audit for the owner to approve. Not built.
 - Sentiment and analyst factors: 25% of the weight, not validated. Headlines
   take 61.1 MB (17% of the database). `transformers` is imported only for
   FinBERT.
@@ -714,11 +714,11 @@ the four factors as a family) (`results/factor_tables.json`)
   against 362.9: no growth.
 
 **Next**
-- Wait for Tane's go-ahead. Then Step 6 (bot audit and backtests), Step 7
+- Wait for the owner's go-ahead. Then Step 6 (bot audit and backtests), Step 7
   (snapshot job proposal), Step 8 (the report).
 
 **Blockers**
-- None. Waiting on Tane: the page-view counter (yes or no), and the two
+- None. Waiting on the owner: the page-view counter (yes or no), and the two
   questions already open (S&P 400 window, Finnhub).
 
 ## 2026-12-03 · Lead · Phase 0, Step 6, part A (live bot audit)
@@ -733,7 +733,7 @@ the four factors as a family) (`results/factor_tables.json`)
 - `research/lab0/bot_audit.py` (fill cost, market hours, turnover, volatility);
   20 tests. `bot_live_audit.py` -> `results/bot_live_audit.json`.
 - Separate from research, on its own branch from `main`
-  (`feature/page-view-counter`, commit `8e2ae4a`): the page-view counter Tane
+  (`feature/page-view-counter`, commit `8e2ae4a`): the page-view counter the owner
   approved. Not merged, not pushed. Its migration must be applied before the
   code reaches `main` or the Space.
 
@@ -850,23 +850,23 @@ the four factors as a family) (`results/factor_tables.json`)
   6 of 15 on 2 Dec.
 
 **Next**
-- Wait for Tane's go-ahead. Then Step 7 (snapshot job proposal) and Step 8
+- Wait for the owner's go-ahead. Then Step 7 (snapshot job proposal) and Step 8
   (the report).
 
 **Blockers**
-- None. Waiting on Tane: applying the page-view counter's migration and
+- None. Waiting on the owner: applying the page-view counter's migration and
   merging its branch; the S&P 400 window; Finnhub.
 
 ## 2026-12-03 · Lead · Page-view counter merged; Phase 0, Step 7 (snapshot proposal)
 
 **Page-view counter (outside the research branch)**
-- Tane applied migration `b1f4e6a2c9d0`. Checked read-only: revision at head,
+- The owner applied migration `b1f4e6a2c9d0`. Checked read-only: revision at head,
   row-level security on, the shared policy for the app's role, and all four
   privileges. No connection left open.
-- `main` fast-forwarded to `8e2ae4a` and pushed to GitHub at Tane's request.
+- `main` fast-forwarded to `8e2ae4a` and pushed to GitHub at the owner's request.
   Full suite on `main`: 1,713 passed, 10 skipped.
 - The Space was still on `c6893a8` when checked (3 Dec, 12:21pm NZ), so
-  `page_views` had 0 rows. Deploying the Space is Tane's.
+  `page_views` had 0 rows. Deploying the Space is the owner's.
 
 **Step 7: done (design only; nothing built or scheduled)**
 - `snapshot_sizes.py` -> `results/snapshot_sizes.json`; the proposal is
@@ -892,27 +892,27 @@ the four factors as a family) (`results/factor_tables.json`)
   knowledge, not re-checked), so it scores 4 and totals 81, not 86.
 
 **Next**
-- Step 8, the report, after Tane's go-ahead.
+- Step 8, the report, after the owner's go-ahead.
 
 **Blockers**
-- None. Waiting on Tane: deploying the Space; the five answers the snapshot
+- None. Waiting on the owner: deploying the Space; the five answers the snapshot
   proposal asks for; the S&P 400 window; Finnhub.
 
 ## 2026-12-03 · Lead · Page-view counter verified live; hand-over for Step 8
 
 **Done**
-- Tane deployed the Space. Checked at 12:30pm NZ: the Space runs `8e2ae4a`.
+- The owner deployed the Space. Checked at 12:30pm NZ: the Space runs `8e2ae4a`.
 - Counter verified end to end: one guest visit to the home page (the lead
   session's own test) produced one row in `page_views`: `main`, `guest`, 1,
   dated 2 Dec (the UTC date). Read through `prod_read.py`; no connection left
   open.
 - `research/HANDOFF.md` rewritten for the session that writes the report: what
   each step found, where each result file is, what Step 8 still has to
-  produce, the decisions waiting on Tane, the known gaps, and a starter prompt.
+  produce, the decisions waiting on the owner, the known gaps, and a starter prompt.
 
 **Next**
 - Step 8, the report `research/reports/00-audit.md`, in a fresh session. Then
-  stop for Tane's review. Phase 1 does not start before that.
+  stop for the owner's review. Phase 1 does not start before that.
 
 **Blockers**
 - None.
@@ -964,12 +964,12 @@ the four factors as a family) (`results/factor_tables.json`)
 - Alpha Vantage: none. Finnhub: none. Alpaca: none. Production: not read.
 
 **Next**
-- Stop. Tane reviews the report. Phase 1 does not start before that.
+- Stop. The owner reviews the report. Phase 1 does not start before that.
 
 **Blockers**
-- None. The report's Section 11 lists the decisions waiting on Tane.
+- None. The report's Section 11 lists the decisions waiting on the owner.
 
-## 2026-12-03 · Lead · Review of the audit report: Tane's decisions
+## 2026-12-03 · Lead · Review of the audit report: the owner's decisions
 
 Section 11 of the report lists 11 decisions. They are taken one at a time.
 Nothing is computed, and Phase 1 has not started.
@@ -982,8 +982,8 @@ Nothing is computed, and Phase 1 has not started.
    "not comparable to the baseline"), with the composite on all-four-factor
    names as a secondary test. And an Alpaca source test on 2016-2020 leavers
    that runs before anything is computed; if it fails, stop and go back to
-   Tane. Registry, report Section 8 and CHANGELOG.md updated.
-3. **Paid delisted data:** stay free. Tane also had the Alpaca source test on
+   the owner. Registry, report Section 8 and CHANGELOG.md updated.
+3. **Paid delisted data:** stay free. The owner also had the Alpaca source test on
    2016-2020 leavers run now, in Phase 0, bar dates only.
 
 **The source test** (`delisted_source_test_2016_2020.py` ->
@@ -1011,7 +1011,7 @@ Nothing is computed, and Phase 1 has not started.
   Vantage: none. Finnhub: none. Production: not read.
 4. **Windows:** confirmed for Phase 0. From Phase 1 on, one shared month-end
    calendar for both indexes; stored windows only to reproduce old results.
-   WS00-H2016 stays as registered. Tane added two follow-ups on the source
+   WS00-H2016 stays as registered. The owner added two follow-ups on the source
    test, both done the same day.
 
 **Follow-up 1: the identity rule, and all 254 past members re-checked**
@@ -1050,11 +1050,11 @@ Nothing is computed, and Phase 1 has not started.
   new numbers were read back from the result files: 463 checks, 0 failed.
 
 **Blockers**
-- ACE. The 2016-2021 test does not run until Tane has ruled on it.
+- ACE. The 2016-2021 test does not run until the owner has ruled on it.
 
 ## 2026-12-03 · Lead · Review, decision 4 continued: ACE ruled, sample replaced, splices measured
 
-**Tane's ruling**
+**The owner's ruling**
 - 5 of 6 accepted. ACE is a change-log quirk: ACE was the buyer, and the old
   Chubb Corp left in mid-January 2016, before the 2016-2021 test's first
   possible date. No call for CB.
@@ -1113,7 +1113,7 @@ Nothing is computed, and Phase 1 has not started.
 
 ## 2026-12-03 · Lead · Review, decision 5 (Finnhub); survivorship column C corrected
 
-**Decision 5 (Tane)**
+**Decision 5 (the owner)**
 - The one Finnhub pull is accepted. "Ask first" stays. A future request must
   give the call count, a pace no faster than 30 a minute, and a time window
   away from the live jobs' scheduled runs. `research/data/LIMITS.md` updated.
@@ -1165,12 +1165,12 @@ Nothing is computed, and Phase 1 has not started.
 
 ## 2026-12-03 · Lead · Review, decision 6 (the snapshot job); a by-hand copy
 
-**Decision 6 (Tane)**
+**Decision 6 (the owner)**
 - Build it: private Hugging Face dataset, headlines with web addresses, raw
   numbers kept, twice a week. Four additions (member lists, factor scores,
   code version and as-of time; a token for the one dataset; fail loudly and
   read back; a monthly second copy). Built outside this branch, tests first,
-  code review, deploy checklist, shown to Tane before it goes live.
+  code review, deploy checklist, shown to the owner before it goes live.
 
 **By-hand copy** (`snapshot_prod.py --weekly` ->
 `research/data/raw/prod_snapshot/2026-12-03/`, data files not in git)
@@ -1216,7 +1216,7 @@ Nothing is computed, and Phase 1 has not started.
   headlines with web addresses, the current values the score read, validation
   results. A manifest is written last.
 - Sunday and Wednesday 15:30 UTC (Monday and Thursday 4:30am NZ).
-- Tane's four additions are in: member lists, factor scores and the score's
+- The owner's four additions are in: member lists, factor scores and the score's
   code version and as-of time; its own token and the least-privilege database
   role; fail loudly and read back; a script for the monthly second copy.
 - One change to an existing job: a leaderboard saved by a job now records the
@@ -1239,7 +1239,7 @@ Nothing is computed, and Phase 1 has not started.
 - 22 of 1,052 names have no analyst recommendation rows stored (BKH, EQR and
   SPY among them). The job now counts and names what it leaves out.
 
-**Open, for Tane**
+**Open, for the owner**
 - Should one empty file stop everything being saved? As built, yes. A week
   with no new headlines would then also lose that week's leaderboards.
 - The Hugging Face store has not run against the real service. The checklist
@@ -1252,18 +1252,18 @@ Nothing is computed, and Phase 1 has not started.
   No write. No Alpaca, Alpha Vantage or Finnhub call.
 
 **Next**
-- Tane reviews it. It does not go live without him.
+- The owner reviews it. It does not go live without him.
 
-## 2026-12-03 · Lead · The snapshot job: Tane's ruling, built in (still not live)
+## 2026-12-03 · Lead · The snapshot job: the owner's ruling, built in (still not live)
 
-**Ruling (Tane)**
+**Ruling (the owner)**
 - Save what passed: the run still goes red, but files that pass are written.
   The manifest records every skipped file and the reason. The headlines
   watermark only moves when a headlines file is saved. The "under half" check
   compares with the last saved file of that kind.
 - At startup, assert the least-privilege role and a read-only transaction;
   stop if either is not true.
-- The monthly second copy goes to a folder on Tane's PC inside OneDrive.
+- The monthly second copy goes to a folder on the owner's PC inside OneDrive.
 
 **Done, on branch `snapshot-job`** (third commit, `7f2252b`; not merged, not pushed)
 - A failed file is skipped with its reason and the rest is written. The
@@ -1290,7 +1290,7 @@ Nothing is computed, and Phase 1 has not started.
 - One more trial run (about 25 MB, read-only, least-privilege role) and one
   refused owner connection that read no table. No write.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - The checklist's steps (dataset, tokens, GitHub secret and variable, first
   real run, merge, timer). Whether the monthly copy is run by hand or as a
   scheduled task.
@@ -1300,7 +1300,7 @@ Nothing is computed, and Phase 1 has not started.
 **State**
 - Decisions 2 to 6 are answered and recorded. Decision 1 is parked until the
   rest are answered.
-- **Decision 7 (the 37 feature labels) is presented and waiting for Tane's
+- **Decision 7 (the 37 feature labels) is presented and waiting for the owner's
   answer.** Recommended: approve the labels as listed, and add row 38: the
   raw-numbers table's history block (51.9 MB of the database, read by no code
   found), as MEASURE-FIRST.
@@ -1308,7 +1308,7 @@ Nothing is computed, and Phase 1 has not started.
 
 **Done for the hand-over**
 - `research/HANDOFF.md` has a new first section with the state of every
-  decision, how Tane runs the review, the rules made during it and where each
+  decision, how the owner runs the review, the rules made during it and where each
   is written, the snapshot job's state, and a starter prompt.
 - The number check is now in the repo:
   `research/workstreams/ws-00/check_report_numbers.py` (498 checks, 0 failed).
@@ -1316,8 +1316,8 @@ Nothing is computed, and Phase 1 has not started.
   true when they were written.
 
 **Next**
-- Tane's answer on decision 7, then decisions 8 to 11, then decision 1.
-- The snapshot job waits on Tane's deploy steps. If it is not live by
+- The owner's answer on decision 7, then decisions 8 to 11, then decision 1.
+- The snapshot job waits on the owner's deploy steps. If it is not live by
   Thursday 10 Dec NZ, take another by-hand copy before the 12 and 13 Dec
   overwrite.
 
@@ -1326,7 +1326,7 @@ Nothing is computed, and Phase 1 has not started.
 
 ## 2026-12-03 · Lead · Review, decision 7 (the feature labels)
 
-**Decided by Tane**
+**Decided by the owner**
 - The labels are approved, with row 38 added as MEASURE-FIRST.
 - Row 11 (historical analyst and news-tone inputs): CUT, but removal waits
   until WS-05 and WS-10 have reported.
@@ -1380,7 +1380,7 @@ Nothing is computed, and Phase 1 has not started.
 
 ## 2026-12-03 · Lead · After decision 7: the snapshot checklist and the track-record note
 
-**Decided by Tane**
+**Decided by the owner**
 - The snapshot job is approved for deploy as built, including the per-index
   leaderboard checks and `SNAPSHOT_ALLOW_SMALLER`.
 - The PC's read-only token is named `HF_SNAPSHOT_READ_TOKEN`, distinct from
@@ -1397,7 +1397,7 @@ Nothing is computed, and Phase 1 has not started.
   back and compare), `--status`, `--remove`. First of each month at 10:00 on
   the PC's clock; catches up after a missed start; runs as the signed-in
   user with no extra rights; holds no secret; a failed run is tried again an
-  hour later, up to three times (my addition, flagged to Tane).
+  hour later, up to three times (my addition, flagged to the owner).
 - `docs/snapshot-job-deploy.md` has the setup steps.
 - Tests on that branch: 1,791 passed, 12 skipped (19 new).
 
@@ -1409,7 +1409,7 @@ Nothing is computed, and Phase 1 has not started.
 - Tests on that branch: 1,718 passed, 10 skipped (5 new, 1 changed).
 
 **Measured**
-- This PC has two OneDrive folders. `$env:OneDrive` is the university one;
+- This PC has two OneDrive folders. `$env:OneDrive` is the other one;
   `$env:OneDriveConsumer` is the personal one. The checklist uses the second.
 - The task setup's preview was run for real (it changes nothing). It names
   this PC's Python, this repo folder, and the copy and log paths in the
@@ -1418,7 +1418,7 @@ Nothing is computed, and Phase 1 has not started.
   blank one on Windows. Fixed before the commit.
 
 **Not done, and said so in the checklist**
-- No real task has been created: that would change Tane's PC. `--apply`
+- No real task has been created: that would change the owner's PC. `--apply`
   reads the task back and fails if Windows did not keep what was asked.
 - The note's change was not looked at in a browser. A local run of the app
   reads production and would call Finnhub. The page tests render the page.
@@ -1431,7 +1431,7 @@ Nothing is computed, and Phase 1 has not started.
 
 ## 2026-12-03 · Lead · Review, decision 8 (golden cross and the harness's account)
 
-**Decided by Tane**
+**Decided by the owner**
 - Leave the account as it is, with the three points recorded (the live result
   is not counted until the first own trade; the harness stays off and the SPY
   benchmark bot gets its own account; the bot page's wording on the Phase 6
@@ -1466,7 +1466,7 @@ Nothing is computed, and Phase 1 has not started.
   retired harness off, as production holds it.
 
 **Done on `guest-readonly-pages`** (`863e2e1`, cut from `main`)
-- `docs/guest-readonly-pages-plan.md` only. Four questions for Tane in it.
+- `docs/guest-readonly-pages-plan.md` only. Four questions for the owner in it.
 
 **Done here**
 - Report: the end of Section 6.1, Section 11 item 8, Sections 12 and 13, and
@@ -1476,7 +1476,7 @@ Nothing is computed, and Phase 1 has not started.
 - `dividend_credit_check.py` -> `dividend_credit_check.json`.
 
 **Not as asked, and why**
-- Tane's instruction on dividends was conditional: "if not, record that every
+- The owner's instruction on dividends was conditional: "if not, record that every
   comparison must use SPY without dividends, or add dividends back". The
   answer is mixed, so I recorded a rule with two halves and marked it as mine
   for him to confirm.
@@ -1489,7 +1489,7 @@ Nothing is computed, and Phase 1 has not started.
 
 ## 2026-12-03 · Lead · Review, decision 9 (Top 15), and answers on dividends, the guard and guest pages
 
-**Decided by Tane**
+**Decided by the owner**
 - Decision 9: leave Top 15 running. Record the four reasons, plus (5) the
   live bot and the backtest may use different universes, checked first as
   soon as Phase 5 starts, and (6) a live bug before 29 Nov cannot be ruled
@@ -1517,7 +1517,7 @@ Nothing is computed, and Phase 1 has not started.
 - Bot audit: the decision and the six reasons.
 
 **Not done yet**
-- Owed against paid for the three stock bots. Tane set it for before Phase 5.
+- Owed against paid for the three stock bots. The owner set it for before Phase 5.
   It is on the list in Section 15.
 
 **Next**
@@ -1535,7 +1535,7 @@ Nothing is computed, and Phase 1 has not started.
   a key name no longer slips past; the rail uses the strategy it was asked
   about; the seed checks its whole list before writing; the runner tests use
   a tripwire instead of stand-ins.
-- Left for Tane: a warning on the bot page when two bots clash; the
+- Left for the owner: a warning on the bot page when two bots clash; the
   check-then-write race (documented; the runner's rail is the backstop).
 - Tests in a working copy with no `.env`: 1,736 passed, 10 skipped, 1 failed.
   The failure is a price-history test on `main` that passes only with Alpaca
@@ -1544,7 +1544,7 @@ Nothing is computed, and Phase 1 has not started.
   runner test that got past the rails would reach the real paper broker.
 
 **The guest pages (`guest-readonly-pages`, now `2e72109`)**
-- Built with tests first, on Tane's four answers. A guest reads the stored
+- Built with tests first, on the owner's four answers. A guest reads the stored
   leaderboards with their six factor scores, the stored index validation
   under his audit line, and the bot page. Run, save and watchlist controls
   are hidden. His banner and "Research project, not investment advice" are
@@ -1580,7 +1580,7 @@ Nothing is computed, and Phase 1 has not started.
 
 ## 2026-12-03 · Lead · Review, decision 10, and four more production branches
 
-**Decided by Tane**
+**Decided by the owner**
 - Decision 10: a note under the chart now, in his wording, on its own small
   branch; the line itself is fixed in Phase 5.
 - Lock the projection's lean off in config until the monthly validation uses
@@ -1627,7 +1627,7 @@ Nothing is computed, and Phase 1 has not started.
 
 ## 2026-12-03 · Lead · Review, decision 11 (nothing per account is published); the review ends
 
-**Decided by Tane**
+**Decided by the owner**
 - Take them out, all of them: remove the friend's line; replace his own usage
   figures with aggregates only ("4 accounts, 1 active user"), in the evidence
   file too.
@@ -1658,7 +1658,7 @@ Nothing is computed, and Phase 1 has not started.
   history. Those two now read "see local archive".
 - Number check: 525 checks, 0 failed.
 
-**Left in, and flagged to Tane**
+**Left in, and flagged to the owner**
 - The manual paper account's order count and dates; the number of tickers
   whose earnings were opened; the number of tickers on the home page's
   earnings list. Section 4.9 of the report speaks of "ten holdings", a round
@@ -1673,7 +1673,7 @@ Nothing is computed, and Phase 1 has not started.
 
 ## 2026-12-03 · Lead · Decision 1: Phase 0 accepted; the gate items
 
-**Decided by Tane**
+**Decided by the owner**
 - Decision 1: accepted. The gate passes once five items are done (below).
 - Keep "(Both figures are to 1 Dec 2026.)"; the validation audit line shows
   to everyone; the remaining usage traces stay.
@@ -1705,7 +1705,7 @@ Nothing is computed, and Phase 1 has not started.
   merge, and `snapshot-job` already rewrites that line, so a third edit of
   the same line would only collide. It is set once the merges are done.
 - The split dates in PROGRAM.md are the rule's arithmetic, marked as waiting
-  for Tane's confirmation, because where a lockbox starts is his decision.
+  for the owner's confirmation, because where a lockbox starts is his decision.
 
 **Blockers**
 - None.
@@ -1713,7 +1713,7 @@ Nothing is computed, and Phase 1 has not started.
 ## 2026-12-03 · Lead · Merges into `main`; Phase 0 closing note
 
 **Done**
-- Merged into `main` in Tane's order, the whole suite after each, nothing
+- Merged into `main` in the owner's order, the whole suite after each, nothing
   pushed: `test-broker-keys` (1,717 passed), `harness-guard` (1,744),
   `lean-lock` (1,749), `spy-line-note` (1,751), `pre-push-hook` (1,787), then
   `pre-push-hook` once more for an installer fix (1,789). 10 skipped each
@@ -1723,7 +1723,7 @@ Nothing is computed, and Phase 1 has not started.
 - The three branches still waiting were tried on a throwaway copy of the new
   `main`: no conflict.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - The snapshot job's deploy steps 1 to 6, and his local check of
   `track-record-note`. Then, on his word: merge `snapshot-job`,
   `track-record-note` and `guest-readonly-pages`, same rules.
@@ -1746,7 +1746,7 @@ a lab that reproduces the engine's numbers exactly, a membership history and
 a price-identity rule, a pre-registered one-time test on 2016-2021 that has
 not been looked at, a snapshot job so that scores and headlines are no longer
 thrown away each week, a registry in which every test and every failure is
-kept, and a list of what is still not known. Tane accepted the report on 3
+kept, and a list of what is still not known. The owner accepted the report on 3
 Dec 2026 after going through its eleven decisions one at a time. Phase 1
 starts in a fresh session.
 
@@ -1756,7 +1756,7 @@ starts in a fresh session.
 ## 2026-12-03 · Lead · The last three merges
 
 **Done**
-- Tane did the snapshot job's deploy steps 1 to 6 and checked
+- The owner did the snapshot job's deploy steps 1 to 6 and checked
   `track-record-note` in a local run (the expired case showed "last
   single-stock check was run on 6 Jul 2026"). On his word, merged into
   `main`, the whole suite after each, nothing pushed: `snapshot-job` (1,867
@@ -1781,7 +1781,7 @@ starts in a fresh session.
   read-only token had been pasted. Nothing was written. The write token then
   worked.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - `git push origin main`; then the timer entries
   (`setup_github_timer.py --apply`); then one manual run of the snapshot
   workflow, which proves the GitHub secret holds the write token only if it
@@ -1795,7 +1795,7 @@ starts in a fresh session.
 
 ## 2026-12-03 · Lead · Everything pushed; the research branch merged into `main`
 
-**Done by Tane**
+**Done by the owner**
 - Pushed `main` to GitHub and to the website. Added the snapshot job's timer
   entries, ran the workflow once by hand, and created the monthly copy's
   scheduled task.
@@ -1812,7 +1812,7 @@ starts in a fresh session.
 - Nothing uncommitted in the main folder or any working copy.
 
 **Done**
-- On Tane's word, merged `research/phase-0` into `main`: no conflict; 2,176
+- On the owner's word, merged `research/phase-0` into `main`: no conflict; 2,176
   passed, 15 skipped. Nothing pushed.
 - The hand-over's starter prompt rewritten for Phase 1, cut from `main`.
 
@@ -1829,7 +1829,7 @@ starts in a fresh session.
 - After `research/phase-0` was merged into `main`, the number check failed on
   "the guest demo opens five pages". The audit's figure was right when
   measured. The code on `main` now opens eight, because the guest pages
-  change had been merged the same evening. Stopped and brought it to Tane.
+  change had been merged the same evening. Stopped and brought it to the owner.
 
 **Done, on his word**
 - A dated note in the feature audit and in the report's Section 5.
@@ -1841,7 +1841,7 @@ starts in a fresh session.
 
 ## 2026-12-04 · Lead · Phase 1, Step 1: decisions and paperwork
 
-**Decided by Tane** (all in `CHANGELOG.md`, same date)
+**Decided by the owner** (all in `CHANGELOG.md`, same date)
 - Time splits as written. The lockbox grows until the Phase 3 freeze. A
   return that crosses a split boundary is dropped.
 - The pre-September-2021 lock: `WS00-H2016` runs before anything touches a
@@ -1882,7 +1882,7 @@ starts in a fresh session.
 - Step 2, in the task list's order. The first three tasks need no data and no
   decision: the path setting, the calendar and splits, the two locks.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - A look at branch `claude-md-h2016-rule` before it is merged into `main`.
 
 **Blockers**
@@ -1890,7 +1890,7 @@ starts in a fresh session.
 
 ## 2026-12-04 · Lead · The lock is on `main`'s `CLAUDE.md`
 
-**Done, on Tane's word ("Merge it")**
+**Done, on the owner's word ("Merge it")**
 - Before the merge: `main` had not moved (`49d6c4f`), and the whole suite
   passed on the branch's tree, in its own working copy: 2,187 passed, 15
   skipped.
@@ -1898,7 +1898,7 @@ starts in a fresh session.
   `c3461ad`. One file changed, `CLAUDE.md`, 11 lines added. The merged tree is
   the tree that was tested. The main folder stayed on `main` with nothing
   uncommitted.
-- Not pushed. `main` is 2 commits ahead of GitHub. Tane does every push.
+- Not pushed. `main` is 2 commits ahead of GitHub. The owner does every push.
 
 **Next**
 - Step 2, from task 2.1.
@@ -1944,22 +1944,22 @@ starts in a fresh session.
   "biotechnology" and the technology bucket is checked first. 20 of the 1,154
   names carry that Finnhub word (ABBV, AMGN, BIIB, GILD, MRNA among them), so
   the live score reads their valuation on the technology curves. Reported to
-  Tane. For the Phase 4 or Phase 6 list, on his word.
+  the owner. For the Phase 4 or Phase 6 list, on his word.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - Which sector source the 2016-2021 test uses, now that the numbers are in.
 - Whether the boundary rule's reading stands.
 - Whether codes 5160-5169 move to "Industrials / Materials".
 
 **Not committed.** Everything since `e476d37` is uncommitted in the working
-copy until Tane decides or asks.
+copy until the owner decides or asks.
 
 **Blockers**
 - None.
 
-## 2026-12-04 · Lead · Tane's sector decisions; the engine pin
+## 2026-12-04 · Lead · the owner's sector decisions; the engine pin
 
-**Decided by Tane** (`CHANGELOG.md`, same date)
+**Decided by the owner** (`CHANGELOG.md`, same date)
 - The 2016-2021 test uses the Phase 0 baseline's sectors exactly: Finnhub
   where held, Phase 0's own fallback elsewhere, the biotech quirk included.
 - The boundary rule's reading stands.
@@ -1980,7 +1980,7 @@ copy until Tane decides or asks.
 - Registry: `sector_source_confirmed` under `WS00-H2016`; `phase_1_decisions`
   (`boundary_rule_reading`, `sector_table_fix`, `engine_pin`); `phase_4_list`
   (`biotech_sector_bucket`).
-- Committed on Tane's word (`f1b6da4`, results `636b603`). After the table
+- Committed on the owner's word (`f1b6da4`, results `636b603`). After the table
   fix the sector comparison reads: same bucket 817, different 96; Phase 0's
   fallback and the table agree on 37 of the 44.
 
@@ -2009,7 +2009,7 @@ copy until Tane decides or asks.
 - Saved prices cover 10 Nov 2020 to 30 Nov 2026 for 1,154 names (84 MB for
   the three close series). Nothing is saved for 2016 to November 2020.
 
-**Waiting on Tane (the stop before any pull)**
+**Waiting on the owner (the stop before any pull)**
 - The price and filing pull: the counts, the pace and the time window.
 - How company numbers are found for the 262 new names.
 - Whether the S&P 400 log gets an independent check against S&P's press
@@ -2023,7 +2023,7 @@ copy.
 
 ## 2026-12-04 · Lead · The pulls (task 2.8 begins)
 
-**Decided by Tane** (`CHANGELOG.md`, "the pulls")
+**Decided by the owner** (`CHANGELOG.md`, "the pulls")
 - All three approved, with conditions: the key test; company numbers by name
   against SEC's full name list; the press-release count before any reading.
 - The membership work was committed first, on his word (`ba9586b`, `22641f9`).
@@ -2051,7 +2051,7 @@ copy.
   series on both as-of days.
 - Full run started 3:36pm NZ, in the window.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - SEC requires a declared User-Agent. The project's is the `EDGAR_USER_AGENT`
   line in the main folder's `.env`. His rule lets the pull read only the two
   Alpaca lines, so no SEC call has been made. He decides whether that one
@@ -2064,7 +2064,7 @@ copy.
 
 ## 2026-12-04 · Lead · The pulls done; company numbers; the release check
 
-**Decided by Tane** (`CHANGELOG.md`, "the SEC step and the press releases")
+**Decided by the owner** (`CHANGELOG.md`, "the SEC step and the press releases")
 - The SEC step may read the `EDGAR_USER_AGENT` line and nothing else.
 - Read all 290 releases, plus the two named, plus any title with other
   membership wording.
@@ -2132,12 +2132,12 @@ were wrong on first run where the code was right.
   history, in commit `5dea474`, and the check reads every commit that is
   pushed. Nothing real was ever in them. Before a push the branch needs
   either squashing at the merge, as Phase 0 was, or its last commits
-  rewriting. Tane's call. Nothing has been pushed.
+  rewriting. The owner's call. Nothing has been pushed.
 - Re-running a pull script rewrites its manifest's "pulled at" time even when
   nothing new is fetched. The committed manifests carry the first times. To
   fix in the scripts.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - The 23 names with no single company number: how each is settled.
 - The 21 names that need an earlier ticker: go-ahead to find them from SEC's
   records and pull them (about 60 to 90 Alpaca calls).
@@ -2147,7 +2147,7 @@ were wrong on first run where the code was right.
 
 ## 2026-12-04 · Lead · The 23 names, the seven series, the earlier tickers
 
-**Decided by Tane** (`CHANGELOG.md`)
+**Decided by the owner** (`CHANGELOG.md`)
 - Three rules for the 23 names; the eight hard ones settled with the same
   evidence and shown to him. Seven series resolved with reasons. The earlier
   tickers found and listed before they are pulled. Squash at merge. A commit
@@ -2182,10 +2182,10 @@ belong to companies that turned out not to be candidates.
 
 **Went wrong**
 - The first name search sent Aimco to the wrong company and the both-ends
-  rule took it. Tane's ticker evidence caught it.
+  rule took it. The owner's ticker evidence caught it.
 - Two tests had the expected answer wrong on first run; the code was right.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - A look at `price_requests_earlier.csv` before the 94 calls are made.
 - A rule for the nine bankruptcy gaps.
 - Whether the one-day price check across the BMS join may be made.
@@ -2195,10 +2195,10 @@ belong to companies that turned out not to be candidates.
 
 ## 2026-12-04 · Lead · Hand-over to a fresh session (8:15pm NZ)
 
-**Why:** the session's context had grown too large. Tane moved the work to a
+**Why:** the session's context had grown too large. The owner moved the work to a
 new session. Nothing was in flight: no pull running, nothing uncommitted.
 
-**Tane's answer, recorded and not yet carried out** (`CHANGELOG.md`, last
+**The owner's answer, recorded and not yet carried out** (`CHANGELOG.md`, last
 entry; registry `phase_1_decisions` and `WS00-H2016` secondary test (g))
 - Pull the 24. A rule for bankruptcy gaps. The main test keeps the
   last-traded-price rule. A -30% and -100% sensitivity check, registered now.
@@ -2214,7 +2214,7 @@ entry; registry `phase_1_decisions` and `WS00-H2016` secondary test (g))
 
 ## 2026-12-04 · Lead · The BMS join: the tolerance, written before the two closes are read
 
-Tane allowed one price check across the join of Bemis's two pieces (14 and 15
+The owner allowed one price check across the join of Bemis's two pieces (14 and 15
 May 2019). It is the only price change dated before September 2021 that may be
 looked at outside the 2016-2021 test. The rule for reading it is fixed here,
 and committed, before either close or either adjustment factor is opened.
@@ -2242,13 +2242,13 @@ and committed, before either close or either adjustment factor is opened.
 - The figure is not taken from Bemis's own past moves. Those are returns dated
   before September 2021 and are locked.
 
-**If it fails:** stop and bring Tane the two closes and the two factors.
+**If it fails:** stop and bring the owner the two closes and the two factors.
 
 **What is not read:** no other day's close, and nothing for any other name.
 The 13 other joins between two files (`price_pieces.csv`, link "not ruled")
 are not checked on price. That would need a locked return for each.
 
-## 2026-12-04 · Lead · Tane's answer carried out, steps 1 to 5 (8:20pm to 8:50pm NZ)
+## 2026-12-04 · Lead · the owner's answer carried out, steps 1 to 5 (8:20pm to 8:50pm NZ)
 
 **Start-up check:** `git status` clean, branch at `f6f95eb`, research tests
 498 passed and 3 skipped.
@@ -2305,7 +2305,7 @@ are not checked on price. That would need a locked return for each.
   first written before the check script had measured them. The script then
   measured them and they agreed. Said because the order was wrong.
 
-**Waiting on Tane**
+**Waiting on the owner**
 1. The two open details of the delisting sensitivity check (registry
    `WS00-H2016`, secondary test (g)): which names count as a failure, and how
    the -30% is applied.
@@ -2322,7 +2322,7 @@ are not checked on price. That would need a locked return for each.
 **Next**
 - The rest of task 2.13 (`research/HANDOFF.md` lists the three parts); then
   2.9 (dividends back to January 2016; stop if missing) and 2.10 (share
-  counts; Tane picks).
+  counts; the owner picks).
 
 **Blockers**
 - None for the build. Items 1 and 2 above must be settled before the
@@ -2332,9 +2332,9 @@ are not checked on price. That would need a locked return for each.
 and in the hand-over ("about 10pm") were a guess. The commits say steps 1 to
 5 ran from 8:20pm to 8:50pm NZ. Fixed in both files.
 
-## 2026-12-04 · Lead · Tane's four rulings; task 2.13; the match against Phase 0 does not pass (8:55pm to 9:10pm NZ)
+## 2026-12-04 · Lead · the owner's four rulings; task 2.13; the match against Phase 0 does not pass (8:55pm to 9:10pm NZ)
 
-**Decided by Tane** (`CHANGELOG.md`, "Tane's four rulings")
+**Decided by the owner** (`CHANGELOG.md`, "the owner's four rulings")
 - All four recommendations accepted. The sensitivity check is confirmed at
   -30% and -100% with the takeover exclusion on both. No more shell
   here-documents for file edits. Commit, then task 2.13.
@@ -2345,7 +2345,7 @@ and in the hand-over ("about 10pm") were a guess. The commits say steps 1 to
   removed, `no_return_months.csv` (AA, November 2016). Joins not ruled: 12.
 - Measured from lists and bar dates before it was written into the registry:
   at 21 trading days the sensitivity check can change one name-month (SCOR,
-  S&P 400, February 2017). A correction to what the lead had told Tane is in
+  S&P 400, February 2017). A correction to what the lead had told the owner is in
   `CHANGELOG.md`: the log calls DOW's removal a rename, not a takeover.
 - `0798d81` task 2.13, parts (a) and (b): `research/lab/prices.py`,
   `returns.for_members`, `returns.with_excess`. 19 more tests, each seen to
@@ -2383,7 +2383,7 @@ and in the hand-over ("about 10pm") were a guess. The commits say steps 1 to
   checked it against the names the lab needs for 2021-26 until this match.
 - The calendar's end was not tied to the price files' last day.
 
-**Waiting on Tane**
+**Waiting on the owner**
 1. A go for pulling the 238 names from January 2016 (dry run first for the
    call count; about 750 calls by the lead's arithmetic, not yet measured).
 2. What counts as "the same" for a series re-based between pulls.
@@ -2398,9 +2398,9 @@ and in the hand-over ("about 10pm") were a guess. The commits say steps 1 to
 **Blockers**
 - The match. Nothing else in task 2.13 is open.
 
-## 2026-12-04 · Lead · Tane's rulings on the match; the 238 pulled; the second run does not pass (9:20pm to 9:45pm NZ)
+## 2026-12-04 · Lead · the owner's rulings on the match; the 238 pulled; the second run does not pass (9:20pm to 9:45pm NZ)
 
-**Decided by Tane** (`CHANGELOG.md`, "the match against Phase 0")
+**Decided by the owner** (`CHANGELOG.md`, "the match against Phase 0")
 - Pull the 238. The wider tolerance only where Alpaca confirms a dividend
   between the pulls. A new task: total returns from raw closes plus events.
   The calendar ends at the last complete month the files cover, from the
@@ -2435,10 +2435,10 @@ and in the hand-over ("about 10pm") were a guess. The commits say steps 1 to
 - A scratch script asked the door for a return entered on 2 August 2021. The
   lock refused it; nothing was computed. The script had taken the first row
   of a table without checking its date.
-- The lead's 0.1 figure, put to Tane as a recommendation, was not worked out
+- The lead's 0.1 figure, put to the owner as a recommendation, was not worked out
   from prices. A cent on a 12-dollar share is 0.08%.
 
-**Waiting on Tane**
+**Waiting on the owner**
 1. What makes two re-based series "the same". The lead's suggestion, not
    applied: for a name with a confirmed dividend, check the series itself
    and not the returns: every shared day's adjusted close equals one constant
@@ -2451,7 +2451,7 @@ and in the hand-over ("about 10pm") were a guess. The commits say steps 1 to
 
 ## 2026-12-04 · Lead · The match passes on its third run; HR ruled (10pm to 10:15pm NZ)
 
-**Decided by Tane** (`CHANGELOG.md`, last entry)
+**Decided by the owner** (`CHANGELOG.md`, last entry)
 - The series check, with his two conditions, registered before the run. The
   2016-2021 test's main result stays on the adjusted series; raw-plus-events
   is a data check only. HR ruled like PAY.
@@ -2481,12 +2481,12 @@ and in the hand-over ("about 10pm") were a guess. The commits say steps 1 to
   holds). Not changed in Phase 0's files.
 
 **Went wrong**
-- The lead described the HR pair to Tane with the two keys the wrong way
+- The lead described the HR pair to the owner with the two keys the wrong way
   round. The ruling is on the right one.
 
 **Next**
 - Task 2.13 is done. Then: the filings for the 12 joins not ruled; 2.9
-  (dividends back to January 2016; stop if missing); 2.10 (share counts; Tane
+  (dividends back to January 2016; stop if missing); 2.10 (share counts; the owner
   picks); 2.17.
 
 **Blockers**
@@ -2494,7 +2494,7 @@ and in the hand-over ("about 10pm") were a guess. The commits say steps 1 to
 
 ## 2026-12-04 · Lead · The HR link; the 12 joins; task 2.9 stops on one missing dividend (10:15pm to 10:35pm NZ)
 
-**Decided by Tane**
+**Decided by the owner**
 - Go on to the 12 joins. Check whether the HR fault is Phase 0's own
   measured splice; link it if so. Then tasks 2.9 and 2.10, stopping at the
   share-count rule.
@@ -2506,7 +2506,7 @@ and in the hand-over ("about 10pm") were a guess. The commits say steps 1 to
   measured effect: S&P 400 baseline composite +0.0226 (t 1.66) to +0.0228
   (t 1.67).
 - `b1447a6`, `6521142` the 12 joins: 47 SEC calls (4 older filing lists, 43
-  filings), no error. Five crossed, six not, one (WLY) still for Tane.
+  filings), no error. Five crossed, six not, one (WLY) still for the owner.
   Research tests 581 passed.
 - `a41f1e2`, `616cae6` task 2.9's code and its rule, committed before any
   price file was opened for it. `c6dc049` the first run kept and the two
@@ -2521,12 +2521,12 @@ and in the hand-over ("about 10pm") were a guess. The commits say steps 1 to
 - STOPPED, as the plan says. Task 2.10 was not started.
 
 **Went wrong**
-- The lead told Tane the HR fault was newly found and unmeasured. It was
-  Phase 0's own, measured the day before. Tane caught it.
+- The lead told the owner the HR fault was newly found and unmeasured. It was
+  Phase 0's own, measured the day before. The owner caught it.
 - Two faults in the dividend matching and its script, found only by the first
   run on real data (13 and 1 false "missing").
 
-**Waiting on Tane**
+**Waiting on the owner**
 1. The missing dividend, and what it seems to show: where two dividends go
    ex on one day the adjusted series carries one of them.
 2. WLY's join.
@@ -2537,7 +2537,7 @@ and in the hand-over ("about 10pm") were a guess. The commits say steps 1 to
 
 ## 2026-12-04 · Lead · The WLY join: the tolerance, written before the two closes are read (10:40pm NZ)
 
-Tane ruled: cross WLY's join (JW.A to WLY, 31 March to 1 April 2022) on the
+The owner ruled: cross WLY's join (JW.A to WLY, 31 March to 1 April 2022) on the
 same SEC company number and the same share class, AFTER a price-continuity
 check at the join, with the tolerance written down first, as for Bemis. JHG
 stays with no return, as the one-for-one rule says.
@@ -2559,12 +2559,12 @@ figures as for Bemis)
 2. The split factor is the same on the two days, to four decimal places.
 
 **If it passes:** the link becomes "checked on price" in `price_pieces.csv`,
-with the evidence. **If it fails:** stop and bring Tane the two closes and the
+with the evidence. **If it fails:** stop and bring the owner the two closes and the
 two factors; the join stays not ruled.
 
 ## 2026-12-04 · Lead · WLY; the same-day search; the dividend check extended (10:40pm to 10:55pm NZ)
 
-**Decided by Tane** (`CHANGELOG.md`, last entry)
+**Decided by the owner** (`CHANGELOG.md`, last entry)
 - Same-day dividend search, dry run first. Extend the dividend check to the
   other common tags, as an extension. Counts and options before anything is
   corrected; no series patched. WLY crossed after a price check. JHG: no
@@ -2599,14 +2599,14 @@ two factors; the join stays not ruled.
 - The lead's reading of Cracker Barrel ("two dividends on one day, the series
   keeps one") was a guess from amounts and was wrong about where the fault
   is. Alpaca's list has one dividend where the filings give two.
-- The search Tane approved could not count the fault for that reason. 43
+- The search the owner approved could not count the fault for that reason. 43
   calls bought a clear "no" to the guess and a list of every dividend Alpaca
   holds, which task 2.17 will need.
 - The matching rule the lead added before the first run (several steps
   together) can hide a missing dividend. It is in the registered check too.
 - The lead's sorting of the flags by amount is not reliable and says so.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - What to do about dividends that are in the filings and not in Alpaca's list
   (options in the hand-over). Nothing is corrected until he says.
 
@@ -2615,10 +2615,10 @@ two factors; the join stays not ruled.
 
 ## 2026-12-04 · Lead · Hand-over to a fresh session (11:15pm NZ)
 
-**Why:** the session's context was at 85%. Tane moved the work to a new
+**Why:** the session's context was at 85%. The owner moved the work to a new
 session. Nothing was in flight: no pull running, nothing uncommitted.
 
-**Tane's answer on the missing dividends, recorded and not yet carried out**
+**The owner's answer on the missing dividends, recorded and not yet carried out**
 (`CHANGELOG.md`, last entry; registry `phase_1_decisions`,
 `dividends_missing_from_the_price_series`)
 - The 2016-2021 test keeps the adjusted series. Fix the check's matching so a
@@ -2647,7 +2647,7 @@ session. Nothing was in flight: no pull running, nothing uncommitted.
 **Start-up check:** `git status` clean, branch at `386cb20`, research tests
 602 passed and 3 skipped.
 
-**Decided by Tane** (4 Dec, 11:10pm NZ; `CHANGELOG.md`)
+**Decided by the owner** (4 Dec, 11:10pm NZ; `CHANGELOG.md`)
 - Keep the adjusted series for the 2016-2021 test. Fix the matching so a
   period cannot borrow another period's step, test first. Re-run the counts.
   Record the limit. Add it to `LIMITS.md`. Then task 2.10, stopping at the
@@ -2686,9 +2686,9 @@ session. Nothing was in flight: no pull running, nothing uncommitted.
 - The planted fault shows the count misses about 4 lone missing dividends in
   10 inside 2016 to 2020. The lead did not try to close that further: it
   would need a rule about when each company usually goes ex, which is a new
-  rule with new figures, and Tane asked for the count, not a second design.
+  rule with new figures, and the owner asked for the count, not a second design.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - Nothing for this step. The failing weekend test is listed for him.
 
 **Next**
@@ -2737,7 +2737,7 @@ only, no price, no return, no score)
 - Two times in the entry above were first written as guesses and then read
   from the files and corrected.
 
-**Waiting on Tane**
+**Waiting on the owner**
 1. The share-count rule: which sources, in what order, and the maximum age.
 2. Whether to find the earlier company numbers for the 21 names that matter
    (SEC calls, dry run first), and whether before the gate checks.
@@ -2751,9 +2751,9 @@ only, no price, no return, no score)
 **Blockers**
 - Task 2.11 waits on the rule.
 
-## 2026-12-05 · Lead · Tane's three answers carried out (2:45pm to 3:10pm NZ)
+## 2026-12-05 · Lead · the owner's three answers carried out (2:45pm to 3:10pm NZ)
 
-**Decided by Tane** (`CHANGELOG.md`, "Tane's three answers")
+**Decided by the owner** (`CHANGELOG.md`, "the owner's three answers")
 - The share-count rule, with a condition on the average fallback. The 56
   names: fix the SEC numbers, record the corrected mapping for the 2016-2021
   test, measure the effect on the baseline. The weekend test: its own small
@@ -2794,10 +2794,10 @@ only, no price, no return, no score)
 - A commit message said "at most 97 calls" before the dry run had printed
   99. Amended before anything else was built on it.
 - The lead's table of 5 Dec called a year-or-quarter average "the quarter's
-  average". Tane's condition was read on his word, quarters only, and both
+  average". The owner's condition was read on his word, quarters only, and both
   readings are in the result.
 
-**Waiting on Tane**
+**Waiting on the owner**
 1. The weekend test's branch: look, then merge or not.
 2. Whether an earlier company's filings are carried on across a change of
    number (a twelve-month figure can be missing for up to a year after one).
@@ -2812,9 +2812,9 @@ only, no price, no return, no score)
 **Blockers**
 - None.
 
-## 2026-12-05 · Lead · Tane's next answers carried out (3:15pm to 3:35pm NZ)
+## 2026-12-05 · Lead · the owner's next answers carried out (3:15pm to 3:35pm NZ)
 
-**Decided by Tane** (`CHANGELOG.md`, "Tane's answers of about 3:15pm NZ")
+**Decided by the owner** (`CHANGELOG.md`, "the owner's answers of about 3:15pm NZ")
 - Merge the weekend test. No fallback; report the gap by sector and size in
   a lab README. The S&P 400 baseline on 59 months until August 2021 unlocks.
   Result files refuse to overwrite. Filings carried across a change of number
@@ -2834,7 +2834,7 @@ only, no price, no return, no score)
   name-dates (7.5%); 213 names. Telecom / Media 46.8%, Retail / Consumer
   12.4%, Utilities 0.5%. Largest third 5.8%, middle 4.7%, smallest 7.3%;
   2,033 name-dates cannot be sized.
-- Changes of number read: 31. Carried on 9, not 12, for Tane 10.
+- Changes of number read: 31. Carried on 9, not 12, for the owner 10.
 - SEC calls: 59 (53 filings, 6 older filing lists). No Alpaca call.
 
 **Went wrong**
@@ -2848,8 +2848,8 @@ only, no price, no return, no score)
   rule left. Without the fallback the gap holds Meta, Mastercard, Comcast and
   Ford too. The lead should have shown the names for the rule as chosen.
 
-**Waiting on Tane**
-1. The ten changes of number marked "for Tane".
+**Waiting on the owner**
+1. The ten changes of number marked "for the owner".
 2. Whether the share-count gap in very large two-class companies changes his
    mind about the rule (it is his own condition that put the fallback out).
 
@@ -2885,7 +2885,7 @@ only, no price, no return, no score)
   two sources agree, and "off by more than half on 0.6%" was in it. The lead
   did not follow that 0.6% up before the rule was chosen.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - What to do with a count far from the company's own other counts. Dollar
   volume over 21 traded bars. No market cap where the price is stale.
 
@@ -2897,9 +2897,9 @@ only, no price, no return, no score)
 **Blockers**
 - The market cap column, on the wrong counts.
 
-## 2026-12-05 · Lead · Tane's answers of 3:50pm: the fix brought across, dry runs, the ten cases, the share-count measurements (3:45pm to 4:10pm NZ, from the clock)
+## 2026-12-05 · Lead · the owner's answers of 3:50pm: the fix brought across, dry runs, the ten cases, the share-count measurements (3:45pm to 4:10pm NZ, from the clock)
 
-**Decided by Tane** (`CHANGELOG.md`, "Tane's answers of about 3:50pm NZ")
+**Decided by the owner** (`CHANGELOG.md`, "the owner's answers of about 3:50pm NZ")
 - Bring the weekend fix across. Measure the share-count checks; change
   nothing. The ten succession cases by the accounting acquirer. A dry run
   makes no call, with a test. The two universe choices accepted.
@@ -2942,7 +2942,7 @@ only, no price, no return, no score)
   when it is a split-timing matter. Said in the changelog; the 23 is
   therefore 22 wrong counts and one of those.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - The share-count rule's next step: which check; what happens to a flagged
   count; whether to add up the common classes (a new pull); the 18 names
   whose classes do not add up or cannot be tested; the split-timing fault.
@@ -2954,9 +2954,9 @@ only, no price, no return, no score)
 **Blockers**
 - The market cap column, on the rule.
 
-## 2026-12-05 · Lead · Tane's answers of 4:20pm: the seven cases, share classes, the fallback rule, the split fix (4:12pm to 4:32pm NZ, from the clock)
+## 2026-12-05 · Lead · the owner's answers of 4:20pm: the seven cases, share classes, the fallback rule, the split fix (4:12pm to 4:32pm NZ, from the clock)
 
-**Decided by Tane** (`CHANGELOG.md`, "Tane's answers of about 4:20pm NZ")
+**Decided by the owner** (`CHANGELOG.md`, "the owner's answers of about 4:20pm NZ")
 - A flagged count falls back to the last unflagged count, if measuring shows
   it removes the 20 false flags. The split-timing fault: count, fix, record,
   report. Share classes: cost the pull; add up only where the sum matches;
@@ -2985,13 +2985,13 @@ only, no price, no return, no score)
 
 **Went wrong**
 - The lead's own suggestion (compare with the last unflagged count) was
-  wrong, and it was put to Tane without being measured. Measured, it fails.
+  wrong, and it was put to the owner without being measured. Measured, it fails.
 - The pattern for "accounting acquirer" missed "accounting and legal
   acquirer". Caught by a plain word count made as a check.
-- The fix's code was written before the count Tane asked for first. No
+- The fix's code was written before the count the owner asked for first. No
   number changed in between; said in the changelog.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - How a new share-count level gets accepted. The per-class pull. Visa's
   preferred. The six succession cases stay not carried on.
 
@@ -3003,10 +3003,10 @@ only, no price, no return, no score)
 
 ## 2026-12-05 · Lead · Hand-over to a fresh session (4:55pm NZ)
 
-**Why:** the session had grown too long. Tane moved the work to a new one.
+**Why:** the session had grown too long. The owner moved the work to a new one.
 Nothing was in flight: no pull running, nothing uncommitted.
 
-**Tane's answer of about 4:50pm, recorded and not yet carried out**
+**The owner's answer of about 4:50pm, recorded and not yet carried out**
 (`CHANGELOG.md`, last entry; registry `share_count_acceptance`,
 `share_classes`)
 - Measure three rules for accepting a new share-count level (the other
@@ -3021,7 +3021,7 @@ Nothing was in flight: no pull running, nothing uncommitted.
 **The session in numbers** (5 Dec, about 2pm to 4:55pm NZ)
 - 47 commits on `research/phase-1` since `386cb20`, this one counted (from
   `git rev-list`); one merge on `main`
-  (`269699d`, the weekend test; Tane pushes).
+  (`269699d`, the weekend test; the owner pushes).
 - Research tests: 602 passed at the start, 739 at the end (3 skipped
   throughout). The whole suite: 2,652 passed, none failed.
 - SEC calls: 310 (126 for the earlier company numbers; 59, 20 and 4 for the
@@ -3035,7 +3035,7 @@ Nothing was in flight: no pull running, nothing uncommitted.
   starter prompt is the one to use.
 
 **Blockers**
-- None for the measuring. The market cap column waits on Tane's choice.
+- None for the measuring. The market cap column waits on the owner's choice.
 
 ## 2026-12-05 · Lead · A new session: the three acceptance rules measured; the older-report sample prepared (5:05pm to 6:15pm NZ, from the clock)
 
@@ -3078,7 +3078,7 @@ Nothing was in flight: no pull running, nothing uncommitted.
   looked unexplained. Said with the numbers; the build walks each key with
   its own splits.
 
-**Decided by Tane, about 6:10pm NZ** (`CHANGELOG.md`, his words)
+**Decided by the owner, about 6:10pm NZ** (`CHANGELOG.md`, his words)
 - Rule C, with one change: the last accepted count must be from the same SEC
   company number; after a change of number, or a shell's first real count,
   the first count is accepted at once. Measure that no known error gets
@@ -3095,7 +3095,7 @@ Nothing was in flight: no pull running, nothing uncommitted.
 **Blockers**
 - None.
 
-## 2026-12-05 · Lead · Tane's answer of 6:10pm: rule C measured with his change and STOPPED; the multi-class reads (6:11pm to 6:35pm NZ, from the clock and the commit times)
+## 2026-12-05 · Lead · the owner's answer of 6:10pm: rule C measured with his change and STOPPED; the multi-class reads (6:11pm to 6:35pm NZ, from the clock and the commit times)
 
 **Done, one commit each**
 - `7dd8e21` housekeeping: whole suite 2,714 passed; changelog, log,
@@ -3129,17 +3129,17 @@ Nothing was in flight: no pull running, nothing uncommitted.
   universe tables are not rebuilt and the market cap is not marked v1. One
   condition written before the measurement failed, so the build stopped.
 
-**Waiting on Tane**
-- `research/HANDOFF.md`, "Waiting on Tane": A (rule C: build as measured;
+**Waiting on the owner**
+- `research/HANDOFF.md`, "Waiting on the owner": A (rule C: build as measured;
   zero counts; a shell's own count) and B (Berkshire; EchoStar; the May gap;
   average always or only where there is no ordinary count).
 
 **Blockers**
 - His answers.
 
-## 2026-12-05 · Lead · Tane's seven answers carried out: market cap version 1, the universe tables rebuilt; hand-over (7:26pm to 8:00pm NZ, from the clock and the commit times)
+## 2026-12-05 · Lead · the owner's seven answers carried out: market cap version 1, the universe tables rebuilt; hand-over (7:26pm to 8:00pm NZ, from the clock and the commit times)
 
-**Decided by Tane, about 7:25pm NZ** (`CHANGELOG.md`, his words)
+**Decided by the owner, about 7:25pm NZ** (`CHANGELOG.md`, his words)
 - Build rule C as measured. A zero count is no count. A plausibility check
   on every count ($0.2 billion to $6 trillion), measured before it is
   adopted. Berkshire read from its reports. EchoStar by that check, no
@@ -3175,7 +3175,7 @@ Nothing was in flight: no pull running, nothing uncommitted.
 - The lab's split lists hold events that are not splits of the company's
   shares (Community Health, 0.25 on 2 May 2016; Arconic, 0.25 on 1 April
   2020). Not counted, not fixed. Phase 0's market-cap correction reads the
-  same lists: for Tane before the 2016-2021 test.
+  same lists: for the owner before the 2016-2021 test.
 - The largest real market cap in the table (5.50 trillion) is 8% under the
   check's upper line.
 
@@ -3193,7 +3193,7 @@ Nothing was in flight: no pull running, nothing uncommitted.
 
 ## 2026-12-07 · Lead · The split lists: counted, read in the filings, ruled, half fixed; the corrections together; hand-over (4:05pm to 5:57pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, his words, four times)
+**Decided by the owner** (`CHANGELOG.md`, his words, four times)
 - 4:25pm: the plan for the split lists approved; thresholds accepted;
   Alpaca's typed list as a hint; the opposite fault counted; 2021-26
   failures are production items too.
@@ -3242,19 +3242,19 @@ Nothing was in flight: no pull running, nothing uncommitted.
 
 **NOT done, and why**
 - The price-series fix: it needs the new companies' first closes, an Alpaca
-  pull of 17 calls whose dry run is with Tane.
+  pull of 17 calls whose dry run is with the owner.
 - Tasks 2.14 to 2.17, the gate checks: they come after it, on his go.
 
-**Waiting on Tane**
-- `research/HANDOFF.md`, "STOPPED for Tane": the go for the pull, SMTA, the
+**Waiting on the owner**
+- `research/HANDOFF.md`, "STOPPED for the owner": the go for the pull, SMTA, the
   rate at a reverse split, Sirius, Arconic.
 
 **Blockers**
 - His answer.
 
-## 2026-12-07 · Lead · Tane's answers on the pull carried out; hand-over to a fresh session (6:08pm to 6:17pm NZ, from the clock and the commit times)
+## 2026-12-07 · Lead · the owner's answers on the pull carried out; hand-over to a fresh session (6:08pm to 6:17pm NZ, from the clock and the commit times)
 
-**Decided by Tane, about 6:05pm NZ** (`CHANGELOG.md`, his words)
+**Decided by the owner, about 6:05pm NZ** (`CHANGELOG.md`, his words)
 - Go for the pull; each first close checked against the distribution day.
   SMTA only if a filing of its own states the symbol. The rate per new
   share is three times the filing's; a test of both orders. Sirius by the
@@ -3288,18 +3288,18 @@ Nothing was in flight: no pull running, nothing uncommitted.
 
 **NOT done, and why**
 - The price-series door, tasks 2.14 to 2.17, the gate checks: the next
-  session's, by Tane's word.
+  session's, by the owner's word.
 
 **Next**
 - `research/HANDOFF.md`, "What to do next, in order", with its starter
   prompt.
 
 **Blockers**
-- None. Eight open points are listed for Tane; none blocks the next step.
+- None. Eight open points are listed for the owner; none blocks the next step.
 
-## 2026-12-07 · Lead · A fresh session: Tane's eight answers carried out; the price-series door built and checked; the build plan put to him (6:35pm to 7:16pm NZ, from the clock and the commit times)
+## 2026-12-07 · Lead · A fresh session: the owner's eight answers carried out; the price-series door built and checked; the build plan put to him (6:35pm to 7:16pm NZ, from the clock and the commit times)
 
-**Decided by Tane, in the session's starter prompt** (`CHANGELOG.md`, his words)
+**Decided by the owner, in the session's starter prompt** (`CHANGELOG.md`, his words)
 - Arconic's April 2020: no return, as AA in November 2016.
 - Howmet: no join yet; count first what a same-company join would recover.
 - Emergent accepted as listed. SunPower and SW as they stand. Dell: nothing
@@ -3367,21 +3367,21 @@ Nothing was in flight: no pull running, nothing uncommitted.
 
 **NOT done, and why**
 - Tasks 2.14 to 2.17, the identity rule in the loader, the gate checks: they
-  wait for Tane's go on the build plan, as the hand-over said.
+  wait for the owner's go on the build plan, as the hand-over said.
 - The price-series door is not yet applied to the split-adjusted closes the
   engine reads for momentum: that is the loader of task 2.14.
 - No join of Alcoa, Arconic, Howmet or PROG: he asked for the count first.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - `research/HANDOFF.md`: the go for the build plan, its four decisions, and
   seven open points.
 
 **Blockers**
 - His go.
 
-## 2026-12-07 · Lead · Tane's go carried out as far as a failed check: the loader, the interface, the statistics, the harness, the registry check and the returns from events built; the point-for-point check fails by one row (8:02pm to 8:55pm NZ, from the clock and the commit times)
+## 2026-12-07 · Lead · the owner's go carried out as far as a failed check: the loader, the interface, the statistics, the harness, the registry check and the returns from events built; the point-for-point check fails by one row (8:02pm to 8:55pm NZ, from the clock and the commit times)
 
-**Decided by Tane, in the session's starter prompt** (`CHANGELOG.md`, his words)
+**Decided by the owner, in the session's starter prompt** (`CHANGELOG.md`, his words)
 - The build plan: go, with one change. Step 2's check on Phase 0's own
   inputs; the corrected inputs a second, named run that must differ on
   exactly the 318 and 233 rows already measured.
@@ -3433,7 +3433,7 @@ Nothing was in flight: no pull running, nothing uncommitted.
   source was written before its tests; a time was written two minutes ahead
   of the clock in the hand-over and corrected before the commit.
 - The app's safety check on file writes failed for a stretch; the session
-  stopped twice and went on when Tane said "try again".
+  stopped twice and went on when the owner said "try again".
 
 **NOT done, and why**
 - The gate checks P1-G1 to P1-G7: a check failed first. STOPPED.
@@ -3445,19 +3445,19 @@ Nothing was in flight: no pull running, nothing uncommitted.
   goes to him first.
 - Charts in the harness's report.
 
-**Waiting on Tane**
-- `research/HANDOFF.md`, "For Tane, open": six points, the first being
+**Waiting on the owner**
+- `research/HANDOFF.md`, "For the owner, open": six points, the first being
   whether 318 and 232 stand.
 
 **Blockers**
 - His ruling on the failed check.
 
-## 2026-12-07 · Lead · Tane's six answers carried out as far as decision B; 4 uncounted fetches from Yahoo Finance; cut off by a usage limit (9:46pm to 10:25pm NZ, from the clock and the commit times)
+## 2026-12-07 · Lead · the owner's six answers carried out as far as decision B; 4 uncounted fetches from Yahoo Finance; cut off by a usage limit (9:46pm to 10:25pm NZ, from the clock and the commit times)
 
 Written at 11:00pm NZ, after the cut-off, from `git log` and the result
-files (Tane's instruction), not from memory.
+files (the owner's instruction), not from memory.
 
-**Decided by Tane, in the session's starter prompt** (`CHANGELOG.md`, his words)
+**Decided by the owner, in the session's starter prompt** (`CHANGELOG.md`, his words)
 - 318 and 232 stand, once confirmed row by row. A figure carried into a
   check names its result file and commit.
 - The identity rule: CR and SW cut; the same-shares changes not cut; TKO by
@@ -3524,7 +3524,7 @@ files (Tane's instruction), not from memory.
 - The cuts under `WS00-H2016`; CR and SW on the Phase 4 list.
 - The three registry counts: not proposed.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - Aspen (not the same shares); Realogy; four names not named; SW's cut day;
   the Yahoo rows.
 
@@ -3533,7 +3533,7 @@ files (Tane's instruction), not from memory.
 
 ## 2026-12-07 · Lead · After the cut-off: the Yahoo rows removed, a guard, Aspen cut, the cuts measured again, CR and SW in production's store; hand-over (10:59pm to 11:20pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, "11pm", his words)
+**Decided by the owner** (`CHANGELOG.md`, "11pm", his words)
 - Write the two entries from git; remove the Yahoo rows (the difference must
   be 7,203); a test that research code cannot reach an unnamed price source.
 - Aspen is a cut, by rule A. Realogy and the four names: left. SW's day
@@ -3577,18 +3577,18 @@ files (Tane's instruction), not from memory.
 **NOT done, and why**
 - The loader's third source, the French files, BKH and NWE, the data check
   of the returns from events, WRK's Ingevity day, the gate script, the
-  gates: the context was long; stopped at a clean commit as Tane allowed.
+  gates: the context was long; stopped at a clean commit as the owner allowed.
 - The three registry counts: proposed in the report, not entered.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - The three counts. The four marker rows in the scratch database.
 
 **Blockers**
 - None.
 
-## 2026-12-08 · Lead · Tane's four answers carried out; the one row is IHS Markit's, not Aspen's: STOPPED before the loader's third source (10:14am to 10:32am NZ, from the clock and the commit times)
+## 2026-12-08 · Lead · the owner's four answers carried out; the one row is IHS Markit's, not Aspen's: STOPPED before the loader's third source (10:14am to 10:32am NZ, from the clock and the commit times)
 
-**Decided by Tane, in the session's starter prompt** (`CHANGELOG.md`, his words)
+**Decided by the owner, in the session's starter prompt** (`CHANGELOG.md`, his words)
 - The registry counts: WS00-BT 18, WS00-U0 0, WS00-U4 0 (total 39).
 - The four marker rows: remove them, count before and after, keep a copy.
 - The one row: explain it before step 1; if it is not Aspen's May 2022
@@ -3650,7 +3650,7 @@ files (Tane's instruction), not from memory.
   of the returns from events, WRK's Ingevity day, the gate script, the
   gates: behind the stop on the one row, by his word.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - The one row (IHS Markit's, not Aspen's): his word to go on.
 - "CR as stored": read as production's store (304 bars from 22 September
   2025), where Phase 0's reproduction used 1,520.
@@ -3662,9 +3662,9 @@ files (Tane's instruction), not from memory.
 **Blockers**
 - None but the stop.
 
-## 2026-12-08 · Lead · Tane's answers on the stop: the clock test; Gate 2b's inputs and its figures both ways; the read of production's spans; STOPPED again before building (10:40am to 10:56am NZ, from the clock and the commit times)
+## 2026-12-08 · Lead · the owner's answers on the stop: the clock test; Gate 2b's inputs and its figures both ways; the read of production's spans; STOPPED again before building (10:40am to 10:56am NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, "10:40am", his words)
+**Decided by the owner** (`CHANGELOG.md`, "10:40am", his words)
 - The second cuts measurement stands (47 and 13; 44 and 24).
 - "CR as stored" is not today's production store. P1-G1 runs on Gate 2b's
   inputs. Read how the job gets its bars; check the inputs for Q, SKYD and
@@ -3718,7 +3718,7 @@ files (Tane's instruction), not from memory.
 - The loader's third source and everything after it: he asked for the
   figures before building.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - What the third source hands over for CR (the lead's reading: Gate 2b's
   inputs as they are, no trim), and whether any trim stays in the code.
 - EXE for the Phase 4 list.
@@ -3726,9 +3726,9 @@ files (Tane's instruction), not from memory.
 **Blockers**
 - None but the stop.
 
-## 2026-12-08 · Lead · Tane's go: EXE, the Yahoo rows, the loader's third source, the returns from events, WRK's Ingevity day; hand-over before the gates (11:05am to 11:33am NZ, from the clock and the commit times)
+## 2026-12-08 · Lead · the owner's go: EXE, the Yahoo rows, the loader's third source, the returns from events, WRK's Ingevity day; hand-over before the gates (11:05am to 11:33am NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, "11am", his words)
+**Decided by the owner** (`CHANGELOG.md`, "11am", his words)
 - CR: no trim. Q and SKYD: no trim, a test only. The third source hands
   over Gate 2b's inputs as they are.
 - EXE on the Phase 4 list as a bankruptcy; in the lab no return across the
@@ -3770,21 +3770,21 @@ files (Tane's instruction), not from memory.
 **Went wrong**
 - The lead first read "apply the CIVI rule" as a change to the gap rule's
   code and wrote that down; corrected, before anything was changed, on
-  reading that the gap rule is Tane's own ruling of 4 Dec.
+  reading that the gap rule is the owner's own ruling of 4 Dec.
 - A `cd` to the main folder outside brackets moved the session there for
   one command.
 - An unmeasured figure was written into a Phase 4 entry and taken out
   before the commit.
 
 **NOT done, and why**
-- The French files' download: put to Tane with the two addresses.
+- The French files' download: put to the owner with the two addresses.
 - BKH and NWE: the candidates are read from the saved lists; the counted
   look-up is not made. It is needed before `WS00-H2016`, not by the gates.
 - The 403 differences of the returns from events: listed, not investigated.
 - The gate script and P1-G1 to P1-G7: they start in a fresh session (the
   plan; this session is long).
 
-**Waiting on Tane**
+**Waiting on the owner**
 - The download of the two French files.
 - EXE: "gone" or no return, on 10 member months at the two long horizons.
 - Whether the 403 differences are investigated before the gates.
@@ -3792,9 +3792,9 @@ files (Tane's instruction), not from memory.
 **Blockers**
 - None.
 
-## 2026-12-08 · Lead · Tane's three answers; the French files; EXE and CIVI; the gate checks: six pass, the calibration does not. STOPPED (11:40am to 12:21pm NZ, from the clock and the commit times)
+## 2026-12-08 · Lead · the owner's three answers; the French files; EXE and CIVI; the gate checks: six pass, the calibration does not. STOPPED (11:40am to 12:21pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, "a fresh session, 11:40am", his words)
+**Decided by the owner** (`CHANGELOG.md`, "a fresh session, 11:40am", his words)
 - The two French files: download both, once, the dry run's count first.
 - EXE stays "gone" by the gap rule as it stands; no code change. It counts
   in `WS00-H2016`'s failure sensitivity check. CIVI is also a failure:
@@ -3854,10 +3854,10 @@ files (Tane's instruction), not from memory.
 - The sorting of the 403 differences; the BKH and NWE look-up; the dry run
   for the 23 spin-offs: all come after the gates, and a gate has failed.
 - No cause of P1-G7's result was looked for after it was seen: the
-  registered rule is to stop and bring it to Tane first.
+  registered rule is to stop and bring it to the owner first.
 - `WS00-H2016`: not started.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - P1-G7: what is done about the calibration at 63 trading days.
 - Whether the failure sensitivity check is also run at 126 and 252 trading
   days (where EXE's 10 member months are); it is registered on the main
@@ -3869,9 +3869,9 @@ files (Tane's instruction), not from memory.
 - P1-G7 does not pass. By the registered rule no later step runs until it
   is explained.
 
-## 2026-12-08 · Lead · Tane's answers on P1-G7, EXE and CIVI; the study of the calibration's cause on made-up noise. STOPPED with the counts (12:30pm to 1:01pm NZ, from the clock and the commit times)
+## 2026-12-08 · Lead · the owner's answers on P1-G7, EXE and CIVI; the study of the calibration's cause on made-up noise. STOPPED with the counts (12:30pm to 1:01pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, "a fresh session, 12:30pm", his words)
+**Decided by the owner** (`CHANGELOG.md`, "a fresh session, 12:30pm", his words)
 - P1-G7: look for the cause on made-up noise, from a seed of its own, at 63,
   126 and 252 trading days, five measures and the IC autocorrelation.
   Change no rule. Bring the counts and STOP; he chooses the remedy.
@@ -3938,7 +3938,7 @@ files (Tane's instruction), not from memory.
   days, for names other than EXE: not counted.
 - `WS00-H2016`: not started.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - The remedy for long holds, with the counts in hand.
 - The control's 31 of 400 at 21 trading days (sticky noise, made-up
   returns): chance, or something to look into before `WS00-H2016`'s main
@@ -3949,9 +3949,9 @@ files (Tane's instruction), not from memory.
 **Blockers**
 - P1-G7 does not pass. `WS00-H2016` waits for it.
 
-## 2026-12-08 · Lead · Tane's five answers: the exact bar, the remedy, the control passes, the second calibration run does not; the failure check's reach; the 403 sorted; BKH and NWE; the spin-offs' dry run. STOPPED (1:53pm to 2:45pm NZ, from the clock and the commit times)
+## 2026-12-08 · Lead · the owner's five answers: the exact bar, the remedy, the control passes, the second calibration run does not; the failure check's reach; the 403 sorted; BKH and NWE; the spin-offs' dry run. STOPPED (1:53pm to 2:45pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, "a fresh session, 1:50pm", his words)
+**Decided by the owner** (`CHANGELOG.md`, "a fresh session, 1:50pm", his words)
 - The remedy for long holds: at 63 and 126 trading days only dates whose
   holds do not overlap, from the window's first month, against the exact
   Student's t; other offsets beside it with no verdict; at 252 days the mean
@@ -4023,7 +4023,7 @@ files (Tane's instruction), not from memory.
 - No cause looked for in the 403 differences: he asked for the sorting.
 - `WS00-H2016`: not started.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - What is done about sticky noise at 21 trading days on the real returns.
 - His word to switch the remedy's verdict on, when the gate has passed.
 - Whether `WS00-H2016`'s bars become the exact ones, as read.
@@ -4034,9 +4034,9 @@ files (Tane's instruction), not from memory.
 **Blockers**
 - P1-G7 has not passed. `WS00-H2016` waits for it.
 
-## 2026-12-08 · Lead · Tane's eight answers: the measurement on the real returns (sticky noise at 21 days is 7.25%); the report change; BKH and NWE in the table; the first closes; the 13 symbols; the 22 steps are spin-offs; the 2016-2021 scan. STOPPED (3:44pm to 4:36pm NZ, from the clock and the commit times)
+## 2026-12-08 · Lead · the owner's eight answers: the measurement on the real returns (sticky noise at 21 days is 7.25%); the report change; BKH and NWE in the table; the first closes; the 13 symbols; the 22 steps are spin-offs; the 2016-2021 scan. STOPPED (3:44pm to 4:36pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, "a fresh session, 3:44pm", his words)
+**Decided by the owner** (`CHANGELOG.md`, "a fresh session, 3:44pm", his words)
 - The 4,000-feature run on the real returns is a measurement, not a gate: no
   pass range; the share with its 95% interval and the t that 5% clear.
 - P1-G7 stays failed as registered; 12 to 29 is not changed.
@@ -4112,7 +4112,7 @@ files (Tane's instruction), not from memory.
 - The 22 spin-offs of 2021-26 are not added to any list.
 - `WS00-H2016`: not started.
 
-**Waiting on Tane**
+**Waiting on the owner**
 - What follows the measurement: sticky noise at 21 days is 7.25% here.
 - The lead's readings: NWE's sentence as one for one; the rule for the
   month of a change of company; whether NWE's earlier filings carry on.
@@ -4125,9 +4125,9 @@ files (Tane's instruction), not from memory.
 **Blockers**
 - P1-G7 has not passed. `WS00-H2016` waits for it.
 
-## 2026-12-08 · Lead · Tane's eleven answers: gate P1-G8, the placebo bar, PASSES and both bars are switched on; 15 spin-off rows take the engine's factor; the seven steps read; a dividend Alpaca's list holds twice is taken out of the series twice. STOPPED for his rulings (5:30pm to 6:46pm NZ, from the clock and the commit times)
+## 2026-12-08 · Lead · the owner's eleven answers: gate P1-G8, the placebo bar, PASSES and both bars are switched on; 15 spin-off rows take the engine's factor; the seven steps read; a dividend Alpaca's list holds twice is taken out of the series twice. STOPPED for his rulings (5:30pm to 6:46pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, "a fresh session, 5:30pm", his words)
+**Decided by the owner** (`CHANGELOG.md`, "a fresh session, 5:30pm", his words)
 - A placebo bar: `WS00-H2016` scores 4,000 sticky noise features inside its
   one run, and the composite must clear both the exact Student's bar and
   the t that 5% of that noise clears. Checked first in a new gate, P1-G8.
@@ -4220,16 +4220,16 @@ files (Tane's instruction), not from memory.
   asked for.
 - `WS00-H2016`: not started; its run script is not written.
 
-**Waiting on Tane**
-- The ten points of `HANDOFF.md`, "For Tane, open"; the first is the
+**Waiting on the owner**
+- The ten points of `HANDOFF.md`, "For the owner, open"; the first is the
   dividends carried twice.
 
 **Blockers**
 - `WS00-H2016` waits for his rulings on the open points and for his go.
 
-## 2026-12-08 · Lead · Tane's ten answers carried out: the 13 opens (not confirmed), seven more spin-off rows on the engine's factor, the dividends listed twice fixed (43 of 45), the baseline unchanged; the level check fails on one dividend row; the WS00-H2016 run script written and NOT run. STOPPED for his go (8:30pm to 9:46pm NZ, from the clock and the commit times)
+## 2026-12-08 · Lead · the owner's ten answers carried out: the 13 opens (not confirmed), seven more spin-off rows on the engine's factor, the dividends listed twice fixed (43 of 45), the baseline unchanged; the level check fails on one dividend row; the WS00-H2016 run script written and NOT run. STOPPED for his go (8:30pm to 9:46pm NZ, from the clock and the commit times)
 
-**Decided by Tane** (`CHANGELOG.md`, "a fresh session, 8:30pm", his words)
+**Decided by the owner** (`CHANGELOG.md`, "a fresh session, 8:30pm", his words)
 - A standing rule: an item that touches no member month in the test window,
   or moves no member hold by more than 1%, is a known limit without asking.
 - Fix the doubled dividends before the test; the 25, and the other 20
@@ -4311,8 +4311,8 @@ files (Tane's instruction), not from memory.
 - The level check is not run a fifth time: its rule is his to correct.
 - No gate is run again on the changed returns.
 
-**Waiting on Tane**
-- The points of `HANDOFF.md`, "For Tane, open"; the first is his go.
+**Waiting on the owner**
+- The points of `HANDOFF.md`, "For the owner, open"; the first is his go.
 
 **Blockers**
 - `WS00-H2016` waits for his go.

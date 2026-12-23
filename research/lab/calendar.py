@@ -7,14 +7,14 @@ close of the first trading day of January 2016, on information as of the
 trading day before. This is Phase 0's monthly grid (lab0.returns.month_starts)
 with a name on each month.
 
-The splits are PROGRAM.md Section 6.3, confirmed by Tane on 4 Dec 2026:
+The splits are PROGRAM.md Section 6.3, confirmed by the owner on 4 Dec 2026:
 
     discovery    2016-01 to 2021-10
     validation   2021-11 to 2024-05
     lockbox      2024-06 on, growing until the Phase 3 freeze
     live         from the freeze month on (there is no freeze yet)
 
-The boundary rule (Tane, same day): a month counts in a split only if its whole
+The boundary rule (the owner, same day): a month counts in a split only if its whole
 holding period ends before the next split starts. A return that starts in one
 split and finishes in the next is dropped, not moved.
 
@@ -107,7 +107,7 @@ def place(month: Month, n_trading_days: int, trading_days: list[date], *, freeze
 def crosses_into(label: str, exit_day: date, trading_days: list[date], *, freeze: str | None = None) -> str | None:
     """The split a hold entered in the month `label` and ending at the close of `exit_day` crosses into, or None where
     it ends no later than the next split's first entry close (the boundary rule). Used by `place` and by the returns
-    door (research.lab.returns.forward_return, for "new_feature": Tane, 14 Dec 2026, his ruling 6.3 on report 01a)."""
+    door (research.lab.returns.forward_return, for "new_feature": the owner, 14 Dec 2026, his ruling 6.3 on report 01a)."""
     split = split_of_month(label, freeze=freeze)
     following = _NEXT.get(split) or (("live", freeze) if split == "lockbox" and freeze else None)
     if following:
@@ -120,7 +120,7 @@ def crosses_into(label: str, exit_day: date, trading_days: list[date], *, freeze
 
 def covered(trading_days: list[date], *, last_price_day: date) -> list[date]:
     """The market's trading days up to the end of the last COMPLETE month the
-    price files cover (Tane, 4 Dec 2026). `last_price_day` is the latest day
+    price files cover (the owner, 4 Dec 2026). `last_price_day` is the latest day
     any price file has a bar for, read from the files
     (research.lab.prices.last_price_day), never a fixed date.
 

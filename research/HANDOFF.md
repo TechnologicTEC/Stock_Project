@@ -49,7 +49,7 @@ pushed: do not look for them. From Phase 2 on, every commit is on `main`.
    `research/registry/ws_XX.yaml`, `research/findings/ws_XX.md`,
    `tests/research/ws_XX/`, and a request in `research/requests/`. Write
    nowhere else. Do not push: when a piece of work is finished and the lead
-   has checked it, Tane pushes the branch, opens its pull request and merges
+   has checked it, the owner pushes the branch, opens its pull request and merges
    it with a merge commit. Every commit on your branch becomes public that
    way (`RULES.md`, "Where the work happens", says what none may hold).
 6. At most two workstream sessions run at once, and each starts on the owner's
@@ -124,7 +124,7 @@ What stops you, and what to do:
 | `Lookahead` | The feature asked for something dated after its day. An error to fix, never to catch |
 | A name refused for any reason but "no price file" | The run stops. Bring it to the lead |
 | `Locked` | The lockbox, or a freeze passed by hand. Do not work around it |
-| A report stamped "suspect" (a mean IC of 0.10 or more) | Treat it as a bug. Commit the files, write "suspect: with the lead", and STOP. The other index is not run until Tane rules |
+| A report stamped "suspect" (a mean IC of 0.10 or more) | Treat it as a bug. Commit the files, write "suspect: with the lead", and STOP. The other index is not run until the owner rules |
 
 **How the lead's word reaches you** (a run again, a stamp cleared): the lead
 writes a dated line in `phase-1.yaml` to `phase-4.yaml`, it reaches `main` by
@@ -268,14 +268,22 @@ the main folder's `.git/hooks/pre-commit`; the one before it is beside it, as
 is copied again, on the owner's word.
 
 **When the lab's code changes**, the baseline is run and compared the same way:
-`research/workstreams/phase_2/baseline_rulings_rerun.py` and
-`baseline_rulings_compare.py` are the pattern, and that of 23 Dec is accepted. The
-next rule names the pin's fields. The baseline does not call the harness.
+`research/workstreams/phase_2/baseline_names_rerun.py` and
+`baseline_names_compare.py` are the pattern: its rule names the pin's fields, and
+it passed on 23 Dec 2026. The baseline does not call the harness. For a change to
+`engine/`, the pattern is `baseline_engine_words_rerun.py` and its compare.
+
+**The pin moved on 23 Dec 2026**, on the owner's word, to `975364f`: only the
+engine's comments changed, and the baseline gave the same figures. A branch made
+before it is off the pin until it merges `main`; its reports would say so.
+
+**The owner's name** stays in 12 files, 61 times, and no more is to be taken out
+(`RULES.md`, "Where the work happens", says which and why).
 
 **A run again** (his choice A, 14 Dec) and **a stamp cleared** (22 Dec) are
 blocks in a lead's file. `phase-2.yaml` does not exist yet: make it
 with the first of them, on a branch of the lead's own. It reaches `main` by
-pull request, which is Tane's to merge.
+pull request, which is the owner's to merge.
 
 ```
 runs_again_20_dec_2026:
@@ -299,14 +307,14 @@ stopped partway, the line names its record.
 **When a change to `engine/` reaches `main`** (his word, 22 Dec 2026): the lab
 is then off its pinned engine, and every report would say so. The lead runs
 the 2021-26 baseline and compares it with the saved one, value by value, and
-the pin (`research/lab/engine_pin.py`) moves only on Tane's word. No
+the pin (`research/lab/engine_pin.py`) moves only on the owner's word. No
 workstream moves it. The pattern is of 22 Dec, in
 `research/workstreams/phase-1/audit2/`: `gate1_baseline_rerun.py` (from a
 fresh worktree), `gate1_baseline_compare.py`, and `engine_change_reach.py` with
 `engine_change_reach_links.py`, which say whether the lab reaches what changed.
 Each writes a new result file and never over an old one.
 
-**At a workstream's merge**: before Tane pushes its branch, check that it
+**At a workstream's merge**: before the owner pushes its branch, check that it
 changes nothing outside Section 9's list, `research/lab/` and the lead's
 registry files above all, and that none of its commits or commit messages
 holds what `RULES.md` keeps out of them. Then add the lead's own part: one
@@ -352,7 +360,7 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
   built early). It installs the newest versions the requirements files allow,
   so it can fail on a package's new version when nothing here changed (item 19
   is the remedy). This PC's packages are older and are not upgraded without
-  Tane's word. The hook on this PC is still the check at each commit.
+  the owner's word. The hook on this PC is still the check at each commit.
 
 ## A starter prompt for the next session, WS-06's
 

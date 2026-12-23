@@ -1,5 +1,5 @@
 """Does the price-series door put each event's adjusted closes where the closes
-as traded say they belong? (Tane, 7 Dec 2026: "Test each kind of fix on one
+as traded say they belong? (the owner, 7 Dec 2026: "Test each kind of fix on one
 real event, against the as-traded closes: after the fix, the adjusted close
 the day before must equal the as-traded close times the right factor. Before
 September 2021, compare levels only, no returns.")
@@ -44,7 +44,7 @@ own traded day before E:
      scales the closes before E in that file too and is not in the last term,
      so a row can differ there for an honest reason. Any row that differs
      beyond rounding is LISTED with the factor it implies and brought to
-     Tane. It does not pass in silence, and it is not explained away here.
+     the owner. It does not pass in silence, and it is not explained away here.
 
   3. A "NO RETURN ACROSS" ROW. No close is changed, in either file; and the
      name's stretches (research.lab.prices.stretches_for) hold one that ends
@@ -72,13 +72,13 @@ own traded day before E:
      on is a failure.
 
 RUN AGAIN ON 8 DEC 2026 after 15 spin-off rows took the engine's factor
-(Tane: "wherever a first close is cited and pulled, the engine's factor is
+(the owner: "wherever a first close is cited and pulled, the engine's factor is
 used"): 35 of the 48 rows now change a series (first written here as 36;
 counted by the run: 35). The first run's result is
 results/price_door_level_check_run1.json.
 
 RUN A THIRD TIME ON THE NIGHT OF 8 DEC 2026, after seven more rows took the
-engine's factor (CUZ, XRX, MET, DD, DWDP, AIV and DELL; Tane: "Wherever terms
+engine's factor (CUZ, XRX, MET, DD, DWDP, AIV and DELL; the owner: "Wherever terms
 and a close are cited and checked, the engine's factor is used, whatever the
 gap", and his changed rule for bars before the listed day). The rule is
 unchanged: they are "spin-off factor" rows, held to 1. The second run's
@@ -87,7 +87,7 @@ result is results/price_door_level_check_run2.json. DELL's day, 2 November
 every row.
 
   5. A DIVIDEND ALPACA'S LIST HOLDS TWICE (ADDED ON THE NIGHT OF 8 DEC 2026,
-     before the check is run on such a row; Tane: "where Alpaca's list holds
+     before the check is run on such a row; the owner: "where Alpaca's list holds
      one dividend twice, take it out once ... then run the level check
      again"). For every row of dividends_listed_twice.csv ruled "take out
      once", on its ex-day E with B the name's last own traded day before it,
@@ -99,7 +99,7 @@ every row.
           ex-day of the name after that close in that file (a name can have
           several), and nothing else; the closes of an EARLIER FILE of the
           name are the same with and without.
-          (THE WORDS OF b WERE CORRECTED ON 10 DEC 2026, on Tane's word:
+          (THE WORDS OF b WERE CORRECTED ON 10 DEC 2026, on the owner's word:
           "correct the rule's words to 'in the file that holds the ex-day',
           recorded as a correction of the check's wording, not of the
           door." As the lead wrote it on 8 Dec it read "every fully
@@ -115,7 +115,7 @@ every row.
           as traded on B over that close less the rate), within what
           rounding each of the four closes to half a cent allows
           (research.lab.double_dividends.allowed), and no wider;
-          (THE WORDS OF c WERE CORRECTED ON 12 DEC 2026, on Tane's word:
+          (THE WORDS OF c WERE CORRECTED ON 12 DEC 2026, on the owner's word:
           "rule 5c holds a row fixed by my ruling to the fit recorded with
           that ruling. SVC's row stays. ... record both as corrections of
           the check's words, not of the door." A ROW FIXED BY HIS RULING
@@ -145,7 +145,7 @@ reads crosses from one of Linde's two files to the other over the ex-day
 results/price_door_level_check_run4.json.
 
   6. A SPIN-OFF THAT NO LIST HOLDS (ADDED ON 10 DEC 2026, before the check is
-     run on such a row; Tane, of Varex and DT Midstream: "the engine's factor
+     run on such a row; the owner, of Varex and DT Midstream: "the engine's factor
      goes into both series, and the step in Alpaca's own adjusted series is
      taken out. Count what moves, record it under WS00-H2016, build, level
      check."). For every row of spin_offs_in_no_list.csv ruled "spin-off
@@ -173,7 +173,7 @@ results/price_door_level_check_run4.json.
      kind of closes.
      A row that fails any part is a failure. The sixth run. The fifth run's
      result is results/price_door_level_check_run5.json.
-     (THE WORDS OF a, b AND c WERE CORRECTED ON 12 DEC 2026, on Tane's
+     (THE WORDS OF a, b AND c WERE CORRECTED ON 12 DEC 2026, on the owner's
      word: "Correct the level check's wording, as with Linde: rule 6 for a
      name with more than one day ... record both as corrections of the
      check's words, not of the door." As written on 10 Dec they are for a
@@ -200,7 +200,7 @@ results/price_door_level_check_run4.json.
      was. THE DOOR IS NOT CHANGED.)
 
   7. ANOTHER COMPANY'S DIVIDEND IN THE SERIES (ADDED ON 11 DEC 2026, before
-     the check is run on such a row; Tane: "If confirmed, take the other
+     the check is run on such a row; the owner: "If confirmed, take the other
      company's dividends out of the adjusted series as the doubled dividends
      were, recorded first, then the level check."). For every row of
      dividends_of_another_company.csv, on its day E with B the name's last
@@ -231,7 +231,7 @@ results/price_door_level_check_run9.json and the tenth (15 spin-offs added;
 it failed on SVC's row and GE's two) is _run10.json.
 
   8. A DIVIDEND LISTED AT AN AMOUNT DIFFERENT FROM THE FILING (ADDED ON 12
-     DEC 2026, before the check is run on such a row; Tane: "where Alpaca
+     DEC 2026, before the check is run on such a row; the owner: "where Alpaca
      lists a dividend at an amount different from the filing, and the filing
      is cited, the filed amount is used. MAC's 21 April 2020: $0.50."). For
      every row of dividends_at_the_filed_amount.csv, on its ex-day E with B
@@ -269,7 +269,7 @@ THREE days in that table, which rule 6 in its corrected words covers. No
 word of the rule is changed for it. The fourteenth run's result is
 results/price_door_level_check_run14.json.
 
-RUN A SIXTEENTH TIME ON 14 DEC 2026, on Tane's rulings on report 01a (2.5:
+RUN A SIXTEENTH TIME ON 14 DEC 2026, on the owner's rulings on report 01a (2.5:
 "Repair the rows and the heading, then run the level check again, inside
 no_network, into a new result file"; 2.7: "The level check's script runs
 inside no_network from now on"). Two tables were repaired first: the 45
@@ -283,7 +283,7 @@ research.lab.pull.no_network(). The fifteenth run's result is
 results/price_door_level_check_run15.json.
 
 PASS: 1, 3, 5, 6, 7 and 8 hold for every row. Rows listed under 2 and 4 are
-shown with the result. If anything under 1 or 3 fails: STOP and bring Tane
+shown with the result. If anything under 1 or 3 fails: STOP and bring the owner
 what failed.
 
 SEEN BEFORE THIS RULE WAS WRITTEN (CHANGELOG.md, 7 Dec 2026): Community
@@ -316,7 +316,7 @@ from research.lab import engine_pin, prices, pull, results, split_lists  # noqa:
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "results" / "price_door_level_check.json"
 HALF_A_CENT = 0.005
-# Rule 5c, as corrected on 12 Dec 2026: a row fixed BY TANE'S RULING and not by the rule is held to the fit recorded
+# Rule 5c, as corrected on 12 Dec 2026: a row fixed BY THE OWNER'S RULING and not by the rule is held to the fit recorded
 # with that ruling. (key, ex-day): the gap from ONCE in percent, to four decimal places, and where it was recorded.
 FIXED_BY_HIS_RULING = {
     ("SVC", "2019-07-26"): {"fit_pct": 0.0554,
@@ -404,7 +404,7 @@ def dividends_listed_twice(files) -> tuple[list[dict], list[dict]]:
                 if by_ruling is None:
                     row["c_the_step_after_the_fix_is_once_within_rounding"] = bool(abs(after / the_once - 1.0) <= allowed)
                 else:                                    # rule 5c as corrected on 12 Dec 2026: held to the fit recorded with his ruling
-                    row.update({"fixed_by_tanes_ruling": by_ruling,
+                    row.update({"fixed_by_the_owners_ruling": by_ruling,
                                 "c_the_step_after_the_fix_is_within_the_fit_recorded_with_his_ruling": bool(
                                     round(100.0 * abs(after / the_once - 1.0), 4) <= by_ruling["fit_pct"])})
                 wrong = [name for name in row if name[:2] in ("a_", "b_", "c_", "d_") and not row[name]]
@@ -756,7 +756,7 @@ def main() -> int:
             print(f"{row['key']:5s} {row['day']} a dividend at the filed amount | FAILED: {row['failed']}")
     print(f"dividends at the filed amount: {len(filed_rows)} rows, {len(filed_failed)} failed")
     print(f"\nby kind: {by_kind}")
-    print(f"fully adjusted rows that differ beyond rounding (listed for Tane): {listed_full}")
+    print(f"fully adjusted rows that differ beyond rounding (listed for the owner): {listed_full}")
     print(f"failed: {out['failed']}")
     print(f"THE DOOR PUTS EVERY ROW WHERE THE CLOSES AS TRADED SAY: {out['passes']}")
     print(f"wrote {OUT}")
@@ -764,5 +764,5 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    with pull.no_network():                              # this script makes no call (Tane, 14 Dec 2026, ruling 2.7)
+    with pull.no_network():                              # this script makes no call (the owner, 14 Dec 2026, ruling 2.7)
         raise SystemExit(main())

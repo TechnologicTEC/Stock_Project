@@ -1,5 +1,5 @@
 """Does research.lab.run_settings give, on the lab's real tables, what the
-gate checks ran on? (Tane, 12 Dec 2026: "build the module that makes a run's
+gate checks ran on? (the owner, 12 Dec 2026: "build the module that makes a run's
 settings for either index, tests first, before Phase 2".) Written and
 committed before it is run. A check of the tool: no return, no score, no
 price read beyond the dates the calendar is ended by. No call.

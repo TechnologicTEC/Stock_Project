@@ -1,5 +1,5 @@
 """Does the adjusted series' own spin-off factor use the NEW COMPANY'S OPEN?
-(Tane, 8 Dec 2026, that night: "Yes, the 13 calls for the opens (noon to
+(the owner, 8 Dec 2026, that night: "Yes, the 13 calls for the opens (noon to
 midnight NZ), to confirm that the series' factor uses the new company's open.
 If they show otherwise, bring it to me.") Written and committed before it is
 run. Registered first: research/registry/phase-1.yaml,
@@ -42,7 +42,7 @@ THE RULE (research.lab.spin_off_rules.reads_as_the_open, tested). THE LINE is
                       and nearer the open than the day's close
   NOT THE OPEN        otherwise
 THE 13 CONFIRM IT when at least one reads THE OPEN and none reads NOT THE
-OPEN. Any that reads NOT THE OPEN is brought to Tane with its figures. Those
+OPEN. Any that reads NOT THE OPEN is brought to the owner with its figures. Those
 too small or too close to tell say nothing either way and are counted.
 
 SEEN BEFORE THIS RULE WAS WRITTEN (CHANGELOG.md, 8 Dec 2026, "the 13 closes
@@ -200,7 +200,7 @@ def main() -> int:
                    for path in sorted(folder.glob("*.json")) if path.name != manifest.MANIFEST]
         recorded = manifest.record(folder, pulled_at=datetime.now(timezone.utc),
                                    source="Alpaca daily bars as traded, read only, for the opens of 13 new companies on their listed days "
-                                          "(Tane, 8 Dec 2026), by research/workstreams/phase-1/spin_off_opens.py",
+                                          "(the owner, 8 Dec 2026), by research/workstreams/phase-1/spin_off_opens.py",
                                    entries=entries)
         if home.resolve() != folder.resolve():
             os.replace(recorded, home / manifest.MANIFEST)
@@ -240,7 +240,7 @@ def main() -> int:
     results.write_new(OUT, {"run": engine_pin.stamp(), "rule": "this script's docstring, committed before the run",
                             "what_this_is": "price levels on two days; nothing is applied to a series and no row of the table is changed",
                             "calls_made_this_run": made, "events": len(out_rows), "reads": tally,
-                            "the_13_confirm_that_the_series_factor_uses_the_open": confirmed, "brought_to_tane": not_the_open,
+                            "the_13_confirm_that_the_series_factor_uses_the_open": confirmed, "brought_to_the_owner": not_the_open,
                             "each": out_rows, "beside_seen_before_the_rule_was_written": beside}, default=str)
     guard.assert_scratch(paths.scratch_db())
     print(f"calls made this run: {made}")
@@ -253,7 +253,7 @@ def main() -> int:
               f"{row['the_implied_price']:.2f} | open {row['the_companys_open_on_the_day']} ({100 * row['off_the_open']:.2f}% off) | close "
               f"{row['the_companys_close_on_the_day']} ({100 * row['off_the_close']:.2f}% off) | line {100 * row['line']:.2f}% | "
               f"{row['reads'].upper()}{mark}")
-    print(f"the 13 read: {tally} | THE 13 CONFIRM THAT THE SERIES' FACTOR USES THE OPEN: {confirmed} | brought to Tane: {not_the_open}")
+    print(f"the 13 read: {tally} | THE 13 CONFIRM THAT THE SERIES' FACTOR USES THE OPEN: {confirmed} | brought to the owner: {not_the_open}")
     print(f"wrote {OUT.name}")
     return 0
 

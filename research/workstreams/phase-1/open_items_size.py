@@ -1,5 +1,5 @@
 """How many member months does each item still open since 5 Dec touch? A list
-for Tane to rule by size. NOTHING IS CLOSED OR CHANGED HERE. (Tane, 7 Dec
+for the owner to rule by size. NOTHING IS CLOSED OR CHANGED HERE. (the owner, 7 Dec
 2026: "The items open since 5 Dec: list each with the number of member months
 it touches in 2016 to August 2021 (no returns), so I can rule by size. Each is
 closed or recorded as a known limit before WS00-H2016 runs.")
@@ -12,7 +12,7 @@ return, no score. Written and committed before it is run.
 (68 months). The months from then on are counted beside it, because the same
 items sit under the 2021-26 baseline.
 
-THE ITEMS (research/HANDOFF.md of 7 Dec 2026, "For Tane, open", point 8), and
+THE ITEMS (research/HANDOFF.md of 7 Dec 2026, "For the owner, open", point 8), and
 WHAT "TOUCHES" MEANS FOR EACH, fixed here:
 
   1. SIX SUCCESSION CASES NOT CARRIED ON (BlackRock, Disney, Cigna, HF
@@ -102,7 +102,7 @@ def main() -> int:
     def months_of(key: str, keep=lambda row: True) -> list[tuple[str, date]]:
         return [(f"{row.month} {row.universe}", row.entry_day) for row in members[members["key"] == key].itertuples() if keep(row)]
 
-    out = {"run": engine_pin.stamp(), "what_this_is": "a list for Tane to rule by size; lists and dates only; nothing is closed or changed",
+    out = {"run": engine_pin.stamp(), "what_this_is": "a list for the owner to rule by size; lists and dates only; nothing is closed or changed",
            "rule": "this script's docstring, committed before the run", "items": {}}
 
     # 1 and 2: changes of company number that are not carried on

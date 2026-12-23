@@ -1,6 +1,6 @@
 """
 The identity rule as the lab applies it (registry ws-00.yaml, WS00-H2016,
-identity_rule; Tane's rulings of 7 Dec 2026 on the 30 names its count flagged).
+identity_rule; the owner's rulings of 7 Dec 2026 on the 30 names its count flagged).
 
 A bar is a company's own only on days SEC's dated ticker lists carry that
 company's number. Two things the count of 7 Dec did not know, by his word:
@@ -105,7 +105,7 @@ def test_the_pairs_are_the_changes_ruled_carried_on_and_the_ones_a_filing_shows_
     assert sorted(got) == [(OLD, NEW), ("0000000005", "0000000006")]         # the "not carried on" row is in neither
 
 
-def test_the_labs_own_rulings_cut_the_names_tane_ruled_and_leave_the_ones_he_did_not():
+def test_the_labs_own_rulings_cut_the_names_the_owner_ruled_and_leave_the_ones_he_did_not():
     import csv
 
     from research.lab import prices
@@ -130,7 +130,7 @@ def test_the_labs_own_rulings_cut_the_names_tane_ruled_and_leave_the_ones_he_did
 
 
 def test_aspen_is_cut_where_its_shares_became_cash_and_part_of_a_new_share():
-    # Tane, 7 Dec 2026: "Aspen: a cut, by rule A. I listed it as same shares in error; the filing ($87.69 in
+    # The owner, 7 Dec 2026: "Aspen: a cut, by rule A. I listed it as same shares in error; the filing ($87.69 in
     # cash and 0.42 of a share) settles it." Both sides of the day are the key's own bars, so it is two
     # piece rows on its one file, met by a link that is not one share for one.
     import csv
@@ -146,7 +146,7 @@ def test_aspen_is_cut_where_its_shares_became_cash_and_part_of_a_new_share():
     assert "0001897982" not in identity.one_company(identity.read_pairs(identity.default_carried_on(), identity.default_same_shares()))
 
 
-def test_the_labs_own_lists_hold_the_names_tane_ruled_the_same_shares():
+def test_the_labs_own_lists_hold_the_names_the_owner_ruled_the_same_shares():
     pairs = identity.read_pairs(identity.default_carried_on(), identity.default_same_shares())
     together = identity.one_company(pairs)
 

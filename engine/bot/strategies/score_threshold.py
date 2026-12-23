@@ -8,7 +8,7 @@ cutoff lets the book size move with the market, where a rank cutoff cannot.
 **The band between entry and exit sets the book size.** A name enters at 75 and
 stays until it decays below 70, so the book holds everything that once crossed
 75 and hasn't yet faded out of the band. It went live at 75/65 with 20 slots;
-**since 27 Oct 2026 it is 75/70 with 30 slots** (Tane's call, made with the
+**since 27 Oct 2026 it is 75/70 with 30 slots** (the owner's call, made with the
 S&P 400 about to join the ranking).
 
 The evidence for the move, replayed over the cached walk-forward rebuilds
@@ -54,7 +54,7 @@ days, and that is exactly the quiet-day churn the `resize` flag exists to stop.
 The consequence, stated plainly: a long-running winner can grow well past its
 original share of the account, and nothing here caps that.
 
-**The one exception: a one-off trim, 1-14 Nov 2026** (Tane's call, 27 Oct). The
+**The one exception: a one-off trim, 1-14 Nov 2026** (the owner's call, 27 Oct). The
 ten names held when slots went from 20 to 30 were bought at 1/20 of the account
 (~$470-570) and new ones at 1/30 (~$311). Kept at their old size they leave room
 for only ~24 of the 30 slots: 10 x $490 + 20 x $311 is ~$11,100 of stock against

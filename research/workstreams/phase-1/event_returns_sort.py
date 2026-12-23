@@ -1,5 +1,5 @@
 """The 403 differences between the returns from events and the fully adjusted
-series, SORTED INTO KINDS. NOTHING IS FIXED. (Tane, 8 Dec 2026: "Sort them
+series, SORTED INTO KINDS. NOTHING IS FIXED. (the owner, 8 Dec 2026: "Sort them
 into kinds, do not fix them: each of the 47 names off by a point or more, and
 the 37 small ones by kind with a few examples"; and that afternoon: "Step 3:
 yes, while the gate is open: the sorting ...".) Written and committed before

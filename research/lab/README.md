@@ -1,7 +1,7 @@
 # The Factor Lab
 
 Started 5 Dec 2026, part-way through Phase 1, and brought up to date on 14
-Dec 2026 (Tane's ruling 6.15 on report 01a; until then this paragraph said
+Dec 2026 (the owner's ruling 6.15 on report 01a; until then this paragraph said
 the page "will be completed at the end of Phase 1"). What Phase 1 built is in
 its report, `research/reports/01-factor-lab.md`; `research/HANDOFF.md` says
 where things stand. This page is what a workstream needs to know before it
@@ -35,7 +35,7 @@ Why it is built the way it is: `ADR-001-factor-lab.md`.
 | `company_numbers.py` | A name's SEC company number, and which company it was in a given month |
 | `sectors.py` | SEC industry code to sector: the lab's one sector source |
 | `series.py`, `prices.py` | One price series a name, built from its pieces, rulings and the gap rule |
-| `split_lists.py`, and `prices.share_splits`, `prices.price_changes` | The rulings on the split lists (Tane, 7 Dec 2026): what scales a share count, and what is done to a name's adjusted closes. Two doors, one table (`split_list_fixes.csv`) |
+| `split_lists.py`, and `prices.share_splits`, `prices.price_changes` | The rulings on the split lists (the owner, 7 Dec 2026): what scales a share count, and what is done to a name's adjusted closes. Two doors, one table (`split_list_fixes.csv`) |
 | `returns.py` | The one door for forward returns |
 | `dividends.py` | Are the dividends in a company's filings in its price series? A check, not a fix |
 | `share_counts.py` | The share counts in a company's filings, as they stood on a day |
@@ -58,7 +58,7 @@ Why it is built the way it is: `ADR-001-factor-lab.md`.
 | `french.py` | The known factors, from the Kenneth French Data Library's files |
 | `features/` | The feature interface (`interface.py`) and the existing score's own features (`existing.py`) |
 
-*The nine rows above were added on 14 Dec 2026 (Tane's ruling 6.15 on report
+*The nine rows above were added on 14 Dec 2026 (the owner's ruling 6.15 on report
 01a): the table had stopped before the harness was built.*
 
 ## The universe table
@@ -92,7 +92,7 @@ The month of January 2016 has no price for any name: it is dated 31 December
 2015 and the first bar is 4 January 2016. Six second share classes are never
 priced (GOOG, NWS, FOX, DISCK, UA, TFCF).
 
-## Market cap, version 1 (Tane, 5 Dec 2026)
+## Market cap, version 1 (the owner, 5 Dec 2026)
 
 Market cap is a share count, scaled for any split since it was made, times
 the close as traded. Version 1 is how the count is chosen. Each part was
@@ -123,13 +123,13 @@ measured before it was adopted; the measurements are in
 4. **The plausibility check.** A market cap under $0.2 billion or over $20
    trillion is no market cap that month. The unchecked figure stays in
    `market_cap_unchecked` and the row says why. (The upper line was $6
-   trillion on 5 Dec and is $20 trillion since 7 Dec 2026, Tane's ruling:
+   trillion on 5 Dec and is $20 trillion since 7 Dec 2026, the owner's ruling:
    measured first, it flags exactly the same 53 name-months,
    `results/plausibility_upper_line.json`. The tables built on 5 Dec keep
    the old wording of the reason on those rows; no value differs.)
 
 There is no general fallback to the average: it was within 2% of a real
-count on 87.51% of name-dates, against the 90% Tane asked for.
+count on 87.51% of name-dates, against the 90% the owner asked for.
 
 ### How much it covers
 

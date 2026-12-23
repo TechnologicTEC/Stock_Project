@@ -1,4 +1,4 @@
-"""Write down the engine's sector classification as the lab found it (Tane, 4 Dec 2026).
+"""Write down the engine's sector classification as the lab found it (the owner, 4 Dec 2026).
 
 Collects every Finnhub industry word in the saved profiles (today's names in the
 production copy, and the past members' one pull) and records the bucket the

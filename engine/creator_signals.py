@@ -318,7 +318,7 @@ def mention_leaderboard(days: int = LEADERBOARD_DAYS,
                    CreatorVideo.title, CreatorVideo.url)
             .join(CreatorVideo, CreatorVideo.video_id == VideoMention.video_id)
             # A paid segment is an advert, not the creator coming back to a
-            # stock — Tane, 16 Oct 2026. See engine/sponsorship.
+            # stock — the owner, 16 Oct 2026. See engine/sponsorship.
             .where(VideoMention.sponsored.is_(False))
         ).all()
 

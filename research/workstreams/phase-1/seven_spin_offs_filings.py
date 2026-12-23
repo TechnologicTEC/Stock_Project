@@ -1,6 +1,6 @@
 """The 7 spin-offs of 2021-26 with no cited terms, READ FURTHER: the reports
 of the company that was handed out (or whose shares the holders ended with),
-filed around each day. (Tane, 11 Dec 2026: "The 7 spin-offs: read further, at
+filed around each day. (the owner, 11 Dec 2026: "The 7 spin-offs: read further, at
 most 30 SEC calls, counted first. For FLEX and BDX, two cited rates may be
 multiplied where the filing describes them as two steps of one distribution;
 record the arithmetic.") It GATHERS passages for the lead to read. It rules

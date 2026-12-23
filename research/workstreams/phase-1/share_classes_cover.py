@@ -1,6 +1,6 @@
 """The names with no share count: how many have more than one class of share,
 and does adding up the classes' cover-page counts give a usable count?
-(Tane, 5 Dec 2026: "measure how many of the names with no count have more
+(the owner, 5 Dec 2026: "measure how many of the names with no count have more
 than one share class, and test summing the per-class cover-page counts. List
 classes with a conversion ratio (e.g. Berkshire, Visa) for me; don't guess
 ratios.") A MEASUREMENT. Nothing is changed. Written before it is run.

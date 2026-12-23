@@ -1,5 +1,5 @@
 """
-A file downloaded once and never again silently (Tane, 7 Dec 2026, on the
+A file downloaded once and never again silently (the owner, 7 Dec 2026, on the
 Kenneth French factor files: "Keep the file with its download date and hash in
 a manifest; never download it again silently", and: "both, one manifest, each
 file with its own date and hash").

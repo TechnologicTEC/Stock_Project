@@ -1,4 +1,4 @@
-"""The second known-null feature and its run script (registry phase-1.yaml, P1-KNOWN-NULL-2; Tane, 12 Dec 2026,
+"""The second known-null feature and its run script (registry phase-1.yaml, P1-KNOWN-NULL-2; the owner, 12 Dec 2026,
 session 3: "One new registered harness check, P1-KNOWN-NULL-2: sticky noise, tier A, sign +1, its own id and seeds,
 outside the FDR family. Run once on both indexes from a fresh worktree. Bring me its two reports with all ten
 metrics filled, and the time. If one evaluation on both indexes takes over 15 minutes, say where the time goes.").

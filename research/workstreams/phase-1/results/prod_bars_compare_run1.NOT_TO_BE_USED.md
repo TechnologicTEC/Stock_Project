@@ -1,6 +1,6 @@
 # `prod_bars_compare_run1.json` is NOT TO BE USED
 
-Marked on 7 Dec 2026 on Tane's word.
+Marked on 7 Dec 2026 on the owner's word.
 
 The run that wrote it (commit `066bf82`, 10:17pm NZ on 7 Dec 2026) asked the
 engine for bars without naming a price source. The engine fell back to Yahoo

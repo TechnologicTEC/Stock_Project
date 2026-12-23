@@ -1,5 +1,5 @@
 """
-A price-only headline beside the total-return one (Tane, 14 Dec 2026, his
+A price-only headline beside the total-return one (the owner, 14 Dec 2026, his
 ruling 1.2 on report 01a): "Every report gives a price-only headline beside
 the total-return one: a figure, no verdict. One line in Section 6.2."
 
@@ -33,7 +33,7 @@ def _stretch(closes) -> list:
 
 def _with_price_only(settings: run_settings.Settings, refused=()) -> run_settings.Settings:
     """What the real settings read once from the split-adjusted files, put where they keep it; and in the made-up
-    world's files, which the harness reads again at the run (Tane, 20 Dec 2026, 2c)."""
+    world's files, which the harness reads again at the run (the owner, 20 Dec 2026, 2c)."""
     def put(made: run_settings.Settings) -> run_settings.Settings:
         made._price_only = {key: _stretch(PRICE_ONLY[key]) for key in NAMES if key not in refused}
         return made

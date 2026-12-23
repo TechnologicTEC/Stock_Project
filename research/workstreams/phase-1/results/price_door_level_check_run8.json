@@ -3230,7 +3230,7 @@
       "key": "AIV",
       "day": "2020-12-15",
       "kind": "spin-off factor",
-      "why": "spin-off (Apartment Income REIT); as is until the night of 8 Dec 2026 (Tane: wherever terms and a close are cited and ch",
+      "why": "spin-off (Apartment Income REIT); as is until the night of 8 Dec 2026 (the owner: wherever terms and a close are cited and ch",
       "file": "first",
       "the_day_before": "2020-12-14",
       "as_traded": {
@@ -3274,7 +3274,7 @@
       "key": "APD",
       "day": "2016-10-03",
       "kind": "spin-off factor",
-      "why": "spin-off (Versum); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)",
+      "why": "spin-off (Versum); as is until 8 Dec 2026 (the owner: wherever a first close is cited and pulled the engine's factor is used)",
       "file": "first",
       "the_day_before": "2016-09-30",
       "as_traded": {
@@ -3392,7 +3392,7 @@
       "stretches": {
         "one_ends_on_the_day_before_with_no_return_across": true,
         "one_ends_on_the_day_before_as_gone": null,
-        "its_reason": "ruled on the split lists, 2020-04-01: spin-off (Arconic Corporation); the parent trades on as HWM under another key and no filing read states the new company's symbol; the bars under this key from the day are not shown to be the parent's. No member month is touched. FOR TANE",
+        "its_reason": "ruled on the split lists, 2020-04-01: spin-off (Arconic Corporation); the parent trades on as HWM under another key and no filing read states the new company's symbol; the bars under this key from the day are not shown to be the parent's. No member month is touched. FOR THE OWNER",
         "one_starts_on_the_day": true,
         "stretches_of_the_name": 2
       }
@@ -3401,7 +3401,7 @@
       "key": "CAG",
       "day": "2016-11-10",
       "kind": "spin-off factor",
-      "why": "spin-off (Lamb Weston); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is ",
+      "why": "spin-off (Lamb Weston); as is until 8 Dec 2026 (the owner: wherever a first close is cited and pulled the engine's factor is ",
       "file": "first",
       "the_day_before": "2016-11-09",
       "as_traded": {
@@ -3445,7 +3445,7 @@
       "key": "CIVI",
       "day": "2017-05-01",
       "kind": "gone",
-      "why": "a reorganisation in bankruptcy: a failure and gone at the last traded close before the day as at a bankruptcy gap (Tane ",
+      "why": "a reorganisation in bankruptcy: a failure and gone at the last traded close before the day as at a bankruptcy gap (the owner ",
       "file": "first",
       "the_day_before": "2017-04-28",
       "as_traded": {
@@ -3475,7 +3475,7 @@
       "stretches": {
         "one_ends_on_the_day_before_with_no_return_across": null,
         "one_ends_on_the_day_before_as_gone": true,
-        "its_reason": "ruled on the split lists, 2017-05-01: a reorganisation in bankruptcy: a failure and gone at the last traded close before the day as at a bankruptcy gap (Tane 8 Dec 2026); the later bars are a separate stretch",
+        "its_reason": "ruled on the split lists, 2017-05-01: a reorganisation in bankruptcy: a failure and gone at the last traded close before the day as at a bankruptcy gap (the owner 8 Dec 2026); the later bars are a separate stretch",
         "one_starts_on_the_day": true,
         "stretches_of_the_name": 2
       }
@@ -3572,7 +3572,7 @@
       "key": "CUZ",
       "day": "2016-10-07",
       "kind": "spin-off factor",
-      "why": "spin-off (New Parkway); as is until the night of 8 Dec 2026 (Tane: wherever terms and a close are cited and checked the ",
+      "why": "spin-off (New Parkway); as is until the night of 8 Dec 2026 (the owner: wherever terms and a close are cited and checked the ",
       "file": "first",
       "the_day_before": "2016-10-06",
       "as_traded": {
@@ -3660,7 +3660,7 @@
       "key": "DD",
       "day": "2019-04-02",
       "kind": "spin-off factor",
-      "why": "spin-off (Dow); as is until the night of 8 Dec 2026 (Tane: bars with no volume never count; Dow uses the listed day's cl",
+      "why": "spin-off (Dow); as is until the night of 8 Dec 2026 (the owner: bars with no volume never count; Dow uses the listed day's cl",
       "file": "first",
       "the_day_before": "2019-04-01",
       "as_traded": {
@@ -3748,7 +3748,7 @@
       "key": "DELL",
       "day": "2021-11-02",
       "kind": "spin-off factor",
-      "why": "spin-off (VMware); as is until the night of 8 Dec 2026 (Tane: wherever terms and a close are cited and checked the engin",
+      "why": "spin-off (VMware); as is until the night of 8 Dec 2026 (the owner: wherever terms and a close are cited and checked the engin",
       "file": "first",
       "the_day_before": "2021-11-01",
       "as_traded": {
@@ -3792,7 +3792,7 @@
       "key": "DHR",
       "day": "2016-07-05",
       "kind": "spin-off factor",
-      "why": "spin-off (Fortive); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used",
+      "why": "spin-off (Fortive); as is until 8 Dec 2026 (the owner: wherever a first close is cited and pulled the engine's factor is used",
       "file": "first",
       "the_day_before": "2016-07-01",
       "as_traded": {
@@ -3836,7 +3836,7 @@
       "key": "DOC",
       "day": "2016-11-01",
       "kind": "spin-off factor",
-      "why": "spin-off (Quality Care Properties); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine'",
+      "why": "spin-off (Quality Care Properties); as is until 8 Dec 2026 (the owner: wherever a first close is cited and pulled the engine'",
       "file": "first",
       "the_day_before": "2016-10-31",
       "as_traded": {
@@ -3880,7 +3880,7 @@
       "key": "DOV",
       "day": "2018-05-09",
       "kind": "spin-off factor",
-      "why": "spin-off (Apergy); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used)",
+      "why": "spin-off (Apergy); as is until 8 Dec 2026 (the owner: wherever a first close is cited and pulled the engine's factor is used)",
       "file": "first",
       "the_day_before": "2018-05-08",
       "as_traded": {
@@ -3924,7 +3924,7 @@
       "key": "DWDP",
       "day": "2019-04-02",
       "kind": "spin-off factor",
-      "why": "spin-off (Dow); the same event as DD's under a second key; as is until the night of 8 Dec 2026 (Tane: bars with no volum",
+      "why": "spin-off (Dow); the same event as DD's under a second key; as is until the night of 8 Dec 2026 (the owner: bars with no volum",
       "file": "first",
       "the_day_before": "2019-04-01",
       "as_traded": {
@@ -3968,7 +3968,7 @@
       "key": "DXC",
       "day": "2018-06-01",
       "kind": "spin-off factor",
-      "why": "spin-off (Perspecta); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is us",
+      "why": "spin-off (Perspecta); as is until 8 Dec 2026 (the owner: wherever a first close is cited and pulled the engine's factor is us",
       "file": "first",
       "the_day_before": "2018-05-31",
       "as_traded": {
@@ -4100,7 +4100,7 @@
       "key": "FMC",
       "day": "2019-03-04",
       "kind": "spin-off factor",
-      "why": "spin-off (Livent); as is until 8 Dec 2026 (Tane: a company that already trades is handed out: Livent's close on the day ",
+      "why": "spin-off (Livent); as is until 8 Dec 2026 (the owner: a company that already trades is handed out: Livent's close on the day ",
       "file": "first",
       "the_day_before": "2019-03-01",
       "as_traded": {
@@ -4188,7 +4188,7 @@
       "key": "FTV",
       "day": "2020-10-09",
       "kind": "spin-off factor",
-      "why": "spin-off (Vontier); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used",
+      "why": "spin-off (Vontier); as is until 8 Dec 2026 (the owner: wherever a first close is cited and pulled the engine's factor is used",
       "file": "first",
       "the_day_before": "2020-10-08",
       "as_traded": {
@@ -4276,7 +4276,7 @@
       "key": "HON",
       "day": "2018-10-01",
       "kind": "spin-off factor",
-      "why": "spin-off (Garrett Motion); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor ",
+      "why": "spin-off (Garrett Motion); as is until 8 Dec 2026 (the owner: wherever a first close is cited and pulled the engine's factor ",
       "file": "first",
       "the_day_before": "2018-09-28",
       "as_traded": {
@@ -4320,7 +4320,7 @@
       "key": "HON",
       "day": "2018-10-29",
       "kind": "spin-off factor",
-      "why": "spin-off (Resideo); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is used",
+      "why": "spin-off (Resideo); as is until 8 Dec 2026 (the owner: wherever a first close is cited and pulled the engine's factor is used",
       "file": "first",
       "the_day_before": "2018-10-26",
       "as_traded": {
@@ -4364,7 +4364,7 @@
       "key": "HPE",
       "day": "2017-04-03",
       "kind": "spin-off factor",
-      "why": "spin-off (the enterprise services business); as is until 8 Dec 2026 (Tane: a company that already trades is handed out: ",
+      "why": "spin-off (the enterprise services business); as is until 8 Dec 2026 (the owner: a company that already trades is handed out: ",
       "file": "first",
       "the_day_before": "2017-03-31",
       "as_traded": {
@@ -4408,7 +4408,7 @@
       "key": "HPE",
       "day": "2017-09-01",
       "kind": "spin-off factor",
-      "why": "spin-off (the software business); as is until 8 Dec 2026 (Tane: a company that already trades is handed out: Micro Focus",
+      "why": "spin-off (the software business); as is until 8 Dec 2026 (the owner: a company that already trades is handed out: Micro Focus",
       "file": "first",
       "the_day_before": "2017-08-31",
       "as_traded": {
@@ -4530,7 +4530,7 @@
       "key": "MET",
       "day": "2017-08-07",
       "kind": "spin-off factor",
-      "why": "spin-off (Brighthouse); as is until the night of 8 Dec 2026 (Tane: the limit for bars with volume is 20 trading days; Br",
+      "why": "spin-off (Brighthouse); as is until the night of 8 Dec 2026 (the owner: the limit for bars with volume is 20 trading days; Br",
       "file": "first",
       "the_day_before": "2017-08-04",
       "as_traded": {
@@ -4845,7 +4845,7 @@
       "key": "VFC",
       "day": "2019-05-23",
       "kind": "spin-off factor",
-      "why": "spin-off (Kontoor Brands); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor ",
+      "why": "spin-off (Kontoor Brands); as is until 8 Dec 2026 (the owner: wherever a first close is cited and pulled the engine's factor ",
       "file": "first",
       "the_day_before": "2019-05-22",
       "as_traded": {
@@ -4889,7 +4889,7 @@
       "key": "VNO",
       "day": "2017-07-18",
       "kind": "spin-off factor",
-      "why": "spin-off (JBG SMITH); as is until 8 Dec 2026 (Tane: wherever a first close is cited and pulled the engine's factor is us",
+      "why": "spin-off (JBG SMITH); as is until 8 Dec 2026 (the owner: wherever a first close is cited and pulled the engine's factor is us",
       "file": "first",
       "the_day_before": "2017-07-17",
       "as_traded": {
@@ -4977,7 +4977,7 @@
       "key": "XRX",
       "day": "2017-01-03",
       "kind": "spin-off factor",
-      "why": "spin-off (Conduent); as is until the night of 8 Dec 2026 (Tane: wherever terms and a close are cited and checked the eng",
+      "why": "spin-off (Conduent); as is until the night of 8 Dec 2026 (the owner: wherever terms and a close are cited and checked the eng",
       "file": "first",
       "the_day_before": "2016-12-30",
       "as_traded": {

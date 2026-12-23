@@ -1,5 +1,5 @@
 """
-No time is written ahead of the clock (Tane, 8 Dec 2026: "Add a test that
+No time is written ahead of the clock (the owner, 8 Dec 2026: "Add a test that
 fails if any time written today in LOG.md, CHANGELOG.md, HANDOFF.md or the
 registry is later than the clock. Run it before each commit.").
 

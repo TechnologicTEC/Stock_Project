@@ -64,7 +64,7 @@ def _config(**changes) -> harness.Config:
 
 @pytest.fixture(autouse=True)
 def _a_gates_feature_stands_for_one_of_the_existing_scores_own(monkeypatch):
-    """SINCE 12 DEC 2026 (Tane's point 3a) the harness runs a new feature only from its registry entry, with the
+    """SINCE 12 DEC 2026 (the owner's point 3a) the harness runs a new feature only from its registry entry, with the
     entry's sign and seed. The gates' features (random numbers with no predicted sign, the planted lookahead) have no
     such entry: the gates ran before the rule, and their scripts stay as records. The three tests here that hold the
     direct path to the harness's own report make the harness's run under "existing_score", and this lets a gate's
@@ -194,7 +194,7 @@ def test_the_direct_path_gives_the_harnesss_own_mean_ic_t_and_newey_west_t():
                 assert (through["significant"], through["significant_newey_west"], through["verdict"]) == (None, None, "no verdict: no noise bar")
                 assert direct["significant"] == (abs(direct["t"]) > direct["t_bar"]) and direct["significant_newey_west"] in (True, False)
             else:
-                # Tane, 8 Dec 2026: a hold longer than the step is not calibrated, so the harness's REPORT gives
+                # The owner, 8 Dec 2026: a hold longer than the step is not calibrated, so the harness's REPORT gives
                 # no verdict there. The direct path keeps the raw comparison: the calibration counts it.
                 assert (through["significant"], through["significant_newey_west"], through["calibration"]) == (None, None, "not calibrated")
                 assert direct["significant"] in (True, False) and direct["significant_newey_west"] in (True, False)
@@ -202,7 +202,7 @@ def test_the_direct_path_gives_the_harnesss_own_mean_ic_t_and_newey_west_t():
 
 
 def test_the_direct_path_of_the_remedy_gives_the_harnesss_own_figures_at_a_long_hold():
-    # The second calibration run counts the remedy for a long hold (Tane, 8 Dec 2026): the dates whose holds do
+    # The second calibration run counts the remedy for a long hold (the owner, 8 Dec 2026): the dates whose holds do
     # not overlap, from the window's first month. It reads the raw verdict; the harness's report keeps it blank.
     drawn = calibration.draw(5, 3, LABELS, MEMBERS)
 

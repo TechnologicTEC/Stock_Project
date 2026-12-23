@@ -1,4 +1,4 @@
-"""Which names had a cash dividend go ex between the price pulls? (Tane, 4 Dec
+"""Which names had a cash dividend go ex between the price pulls? (the owner, 4 Dec
 2026, after the match against Phase 0 found four names off by up to 0.08
 percentage points.)
 
@@ -10,7 +10,7 @@ run; later the same day for the names added since). A name with an ex-date in
 between sits on a different base in the two pulls, and its returns can differ
 in the second decimal for no other reason.
 
-Tane's rule: the wider tolerance in the match (0.1 percentage points) is
+The owner's rule: the wider tolerance in the match (0.1 percentage points) is
 allowed ONLY for a name where Alpaca's own corporate actions show such a
 dividend. This script asks Alpaca for the cash dividends with an ex-date from
 1 to 4 December 2026 for every symbol the lab has a price file for, saves the

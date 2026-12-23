@@ -365,13 +365,13 @@
           "asked": 30,
           "refused": 30,
           "not_refused": [],
-          "the_refusal": "2024-06-03 is in the lockbox. No new feature's result is computed on lockbox dates until Phase 3, and then only in lockbox mode with Tane's approval."
+          "the_refusal": "2024-06-03 is in the lockbox. No new feature's result is computed on lockbox dates until Phase 3, and then only in lockbox mode with the owner's approval."
         },
         "sp400": {
           "asked": 30,
           "refused": 30,
           "not_refused": [],
-          "the_refusal": "2024-06-03 is in the lockbox. No new feature's result is computed on lockbox dates until Phase 3, and then only in lockbox mode with Tane's approval."
+          "the_refusal": "2024-06-03 is in the lockbox. No new feature's result is computed on lockbox dates until Phase 3, and then only in lockbox mode with the owner's approval."
         }
       },
       "ii_the_harness": {
@@ -380,7 +380,7 @@
           "2024-06"
         ],
         "refused": true,
-        "what_it_said": "2024-06-03 is in the lockbox. No new feature's result is computed on lockbox dates until Phase 3, and then only in lockbox mode with Tane's approval.",
+        "what_it_said": "2024-06-03 is in the lockbox. No new feature's result is computed on lockbox dates until Phase 3, and then only in lockbox mode with the owner's approval.",
         "times_the_feature_was_called": 0
       },
       "said_beside_it": {

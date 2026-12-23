@@ -1,5 +1,5 @@
 """The seven succession cases not shown: the FIRST ANNUAL REPORT after each
-change, read for its accounting-acquirer statement (Tane, 5 Dec 2026: "read
+change, read for its accounting-acquirer statement (the owner, 5 Dec 2026: "read
 the first annual report after each change for its accounting-acquirer
 statement and carry on where it names the earlier company. Cite each.").
 

@@ -1,5 +1,5 @@
 """What each split-list event is, read in the company's own filings (registry
-phase-1.yaml, P1-C2, what_follows_it (B); Tane, 7 Dec 2026). It GATHERS
+phase-1.yaml, P1-C2, what_follows_it (B); the owner, 7 Dec 2026). It GATHERS
 passages for the lead to read. It rules nothing: every ruling is written by
 hand into split_list_rulings.csv with the filing's number and the sentence.
 Written and committed before it is run.
@@ -62,7 +62,7 @@ SAYS = re.compile(
     r"|spin-?off|spun off|distribut|separation|for every|pro rata|stock dividend|special dividend|exchange ratio|"
     r"converted into|right to receive|shares? outstanding", re.IGNORECASE)
 MOST_SENTENCES = 14
-# ADDED 7 DEC 2026, about 5pm NZ, on Tane's word, before any filing was read ("Add Silgan (the 2017 doubling
+# ADDED 7 DEC 2026, about 5pm NZ, on the owner's word, before any filing was read ("Add Silgan (the 2017 doubling
 # of its share count) to the filing read"). Not an event of the lists: a jump of the opposite fault, its
 # share count 55.1 million on 28 April 2017 and 110.3 million on 31 July 2017 with no listed event. Its
 # window runs from 30 days before the earlier count's day to 10 days after the later one's.

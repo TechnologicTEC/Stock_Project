@@ -1,5 +1,5 @@
 """(b) The 22 spin-offs of 2021-26: WHAT EACH DAY TOUCHES, counted from days
-alone, and the step each of the two files carries on the day. For Tane's
+alone, and the step each of the two files carries on the day. For the owner's
 materiality rule: it says which of the 22 reach a member month, in which
 split, before any call is made for them. Written and committed before it is
 run. NOTHING IS FIXED: no table and no series is changed.

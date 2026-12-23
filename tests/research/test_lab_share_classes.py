@@ -1,5 +1,5 @@
 """
-The share count of a name with more than one class of share (Tane, 5 Dec
+The share count of a name with more than one class of share (the owner, 5 Dec
 2026; registry phase_1_decisions, share_classes).
 
 SEC's company-facts files hold no cover-page count for most such companies,
@@ -82,7 +82,7 @@ def test_a_name_of_the_group_gets_the_newest_quarters_average_public_on_the_day_
 
 
 def test_an_average_is_used_up_to_280_days_old_to_cover_the_gap_after_an_annual_report():
-    # Tane, 5 Dec 2026, about 7:25pm NZ: an annual report gives no fourth-quarter average.
+    # The owner, 5 Dec 2026, about 7:25pm NZ: an annual report gives no fourth-quarter average.
     assert share_classes.AVERAGE_MAX_AGE_DAYS == 280
     assert share_classes.count_on("ABNB", date(2024, 4, 18), rulings=RULINGS, companyfacts=QUARTERS, from_reports={}, splits=[])["age_days"] == 201
     assert share_classes.count_on("ABNB", date(2024, 7, 6), rulings=RULINGS, companyfacts=QUARTERS, from_reports={}, splits=[])["age_days"] == 280
@@ -97,7 +97,7 @@ def test_an_average_is_scaled_for_a_split_since_its_period():
 
 
 def test_berkshire_gets_the_count_read_from_its_newest_report_public_on_the_day_at_most_200_days_old(tmp_path):
-    # Tane, 5 Dec 2026, about 7:25pm NZ: read from each report, as Visa's is. Its average covered 4 of 132 months.
+    # The owner, 5 Dec 2026, about 7:25pm NZ: read from each report, as Visa's is. Its average covered 4 of 132 months.
     path = tmp_path / "berkshire_class_b_terms.csv"
     path.write_text("key,cik,describes,filed,class_a,class_b,class_b_terms,report,evidence\n"
                     "BRK-B,0001067983,2026-10-28,2026-11-09,480476,1403805594,2124519594,r,e\n", encoding="utf-8")

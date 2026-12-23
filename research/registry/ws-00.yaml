@@ -18,7 +18,7 @@ conventions:
     The pinned five-year window of the stored S&P 500 validation result
     (its window_start to window_end). NO score-versus-return number is computed
     for any as-of date before window_start. 2016-2021 is treated as untouched
-    (Tane, 2 Dec 2026).
+    (the owner, 2 Dec 2026).
   grids:
     R: >
       Reproduction grid. As the monthly job: as-of dates every 30 calendar days
@@ -355,7 +355,7 @@ questions:
       Not corrected here: the split look-ahead in market cap (WS00-S1), which
       bears on valuation. These numbers are the as-engine market cap.
     column_c_corrected_3_dec_2026: >
-      Tane, 3 Dec 2026. Set C is "B plus past members that still trade". Four
+      the owner, 3 Dec 2026. Set C is "B plus past members that still trade". Four
       past members had been counted as still trading because their saved price
       series ran on, though each had left: HR@2022-07-21 and WRK (the series
       carries on as the company that absorbed it), INFO and SPWR (a later
@@ -688,7 +688,7 @@ questions:
     report_path: research/workstreams/ws-00/results/factor_tables.json
 
   - id: WS00-H1
-    name: Why factor signs flipped on Tane's own holdings
+    name: Why factor signs flipped on the owner's own holdings
     method: >
       No reweighting and no new fit on the holdings. Draw 2,000 random sets of N
       names from the neutral universe (N = the number of holdings in the earlier
@@ -814,7 +814,7 @@ questions:
       The tech-debt skill's score is reported beside each non-KEEP row:
       (Impact + Risk) x (6 - Effort), each 1 to 5. These are judgements, shown as
       such; only the evidence columns are measurements.
-    status: tested (audit run once; labels approved by Tane on 3 Dec 2026 with changes, see decided_3_dec_2026; nothing deleted)
+    status: tested (audit run once; labels approved by the owner on 3 Dec 2026 with changes, see decided_3_dec_2026; nothing deleted)
     n_variants_tried: 1
     result: >
       3 Dec 2026. 37 rows: KEEP 16, MEASURE-FIRST 10, SIMPLIFY 5, CUT 3, MERGE 3.
@@ -825,7 +825,7 @@ questions:
       analyst and news-tone inputs (newest row 25 Jul 2026; news tone never run
       in production). No trace possible for seven features (Health, News page,
       cross-signal summary, Backtesting, Assistant, on-demand screens, bot page
-      views): MEASURE-FIRST, with a page-view counter proposed to Tane.
+      views): MEASURE-FIRST, with a page-view counter proposed to the owner.
       Sentiment and analyst factors: 25% of the score's weight, not validated;
       the headline table is 61.1 MB (17% of the database). Found on the way:
       the Screener's per-ticker track-record note expired on 22 Nov 2026 (its
@@ -838,12 +838,12 @@ questions:
       paper account other than the one the .env keys open.
     report_path: research/workstreams/ws-00/results/feature_usage_audit.md
     demo_value_rule: >
-      Added 3 Dec 2026 on Tane's instruction (decision 7 of the review). Unlike
+      Added 3 Dec 2026 on the owner's instruction (decision 7 of the review). Unlike
       the label rules above, it was written AFTER the usage figures were known,
       so it is not blind to them. "Demo value" is how much a row helps a person
       who is shown the site understand what the project is: a visitor on the
-      guest demo, or someone Tane walks through it signed in. It is a
-      judgement, not a measurement, and Tane can change any grade. One fact
+      guest demo, or someone the owner walks through it signed in. It is a
+      judgement, not a measurement, and the owner can change any grade. One fact
       beside it is measured from the code: whether the guest demo can open the
       page (GUEST_PAGES in engine/auth.py: main, portfolio, health, backtest,
       chat).
@@ -860,7 +860,7 @@ questions:
       beside the view counts. With one active user, a low count alone does not
       show a page has no purpose.
     decided_3_dec_2026: >
-      Tane approved the labels (decision 7 of the review), with one row added
+      the owner approved the labels (decision 7 of the review), with one row added
       and three changes.
       (1) Row 38 added, MEASURE-FIRST: the history block inside the raw-numbers
       table (fundamentals_cache). The table is 51.9 MB on disk, 14% of the
@@ -874,7 +874,7 @@ questions:
       the code.
       (3) Row 10 (the Screener's track-record note): make it say plainly that
       there is no current result. A separate small production change, now, on
-      its own branch, shown to Tane before merge. Where its result should come
+      its own branch, shown to the owner before merge. Where its result should come
       from is still decided in Phase 1.
       (4) A "demo value" column added to the audit table under the rule above:
       High 7, Medium 7, Low 9, None 15.
@@ -1041,9 +1041,9 @@ questions:
       earlier order.
     report_path: research/workstreams/ws-00/results/bot_audit.md
     decided_3_dec_2026: >
-      Decision 8 of Tane's review. Golden cross and the SPY harness share one
+      Decision 8 of the owner's review. Golden cross and the SPY harness share one
       Alpaca paper account by design; the harness has been off since 1 Sep
-      2026. Tane: leave the account as it is. No order is placed.
+      2026. The owner: leave the account as it is. No order is placed.
       (1) Golden cross's live result is not counted for or against its rule
       until it places its first order of its own.
       (2) The harness stays off. The SPY benchmark bot planned for WS-15 gets
@@ -1052,7 +1052,7 @@ questions:
       A production wording change: on the Phase 6 list, for separate approval.
       (4) A guard in code: the harness cannot be switched on while its keys
       are shared with an active bot. A small production change on its own
-      branch (harness-guard), shown to Tane before merge.
+      branch (harness-guard), shown to the owner before merge.
       (5) Dividends were checked the same day: see dividend_check_3_dec_2026.
     decided_3_dec_2026_decision_9: >
       Top 15 is left running. Six possible reasons for its place outside the
@@ -1076,7 +1076,7 @@ pre_registered_for_phase_1:
   - id: WS00-H2016
     name: The one-time 2016-2021 test of the existing score
     settled_blocks_moved_11_dec_2026: >
-      MOVED ON 11 DEC 2026 AS HOUSEKEEPING (Tane's word). NOTHING WAS DELETED AND
+      MOVED ON 11 DEC 2026 AS HOUSEKEEPING (the owner's word). NOTHING WAS DELETED AND
       NO WORD CHANGED. Every other block of this entry, from `registered_on`
       to `stage_2_run_10_dec_night` (the registration, the rulings and the
       records of both stages), is in research/registry/ws-00-archive.yaml
@@ -1086,7 +1086,7 @@ pre_registered_for_phase_1:
       path, and `corrections_list_of_the_result_file` (the 18 rows of
       results/ws00_h2016.json, `corrections`, copied as they are: each
       names the block its correction is recorded under).
-    status: tested on 10 Dec 2026 (pre-registered and approved by Tane on 3 Dec 2026)
+    status: tested on 10 Dec 2026 (pre-registered and approved by the owner on 3 Dec 2026)
     n_variants_tried: 2
     result: >
       RUN ON 10 DEC 2026 (stage 1 from commit 2c34003, stage 2 from 0f7daa9;
@@ -1111,7 +1111,7 @@ pre_registered_for_phase_1:
       window on a composite of two factors, growth and profitability. It is
       scored on 31 December 2015, the day before the first bar, so no name
       has a valuation or a momentum score that month. By the registered
-      words it passes the gates, and it stands as registered (Tane, 10 Dec
+      words it passes the gates, and it stands as registered (the owner, 10 Dec
       2026)." And the 22 lines of `said_with_the_result` in the result file.
       A pass would have been supporting evidence, not a clean holdout; this
       is not a pass.
@@ -1306,78 +1306,78 @@ pre_registered_for_phase_1:
         tables: []
     report_path: research/reports/00-audit.md (Section 8)
 
-# Added 3 Dec 2026 at Tane's review of the Phase 0 report. Not an edit to
+# Added 3 Dec 2026 at the owner's review of the Phase 0 report. Not an edit to
 # anything above: these bind Phase 1 and later.
 phase_1_conventions:
   calendar: >
     From Phase 1 on, every new measurement uses ONE shared month-end calendar
     for both indexes. The two stored windows (S&P 500 from 1 Sep 2021, S&P 400
     from 28 Jul 2021) are used only to reproduce old results. Phase 0 ran each
-    index on its own stored window, which Tane confirmed was right for Phase 0
+    index on its own stored window, which the owner confirmed was right for Phase 0
     because reproducing the stored numbers needs it. WS00-H2016 stays as
-    registered. (Tane, 3 Dec 2026.)
+    registered. (the owner, 3 Dec 2026.)
   price_series_identity: >
     A price series is used only if it passes the identity rule recorded under
     WS00-H2016 (identity_rule). The length of an answer is never the reason to
-    keep it. (Tane, 3 Dec 2026.)
+    keep it. (the owner, 3 Dec 2026.)
 
-# Added 3 Dec 2026 with Tane's acceptance of Phase 0 (decision 1).
+# Added 3 Dec 2026 with the owner's acceptance of Phase 0 (decision 1).
 phase_1_plan_items:
   market_cap_share_count: >
     Market cap is computed from a share count dated at the as-of date. Phase 0
     corrected the split error but kept the engine's share count however old
     (over 400 days old on 13.3% and 14.7% of name-dates; none at all for 19% of
-    names). (Tane, 3 Dec 2026.)
+    names). (the owner, 3 Dec 2026.)
   time_splits: >
     research/PROGRAM.md Section 6.3 was rewritten from the filing-depth
     findings: usable history from January 2016; discovery to October 2021,
     validation November 2021 to May 2024, lockbox from June 2024, by the
-    proportional rule. Tane confirms or changes the dates before the protocol
+    proportional rule. The owner confirms or changes the dates before the protocol
     is frozen.
-# Added 4 Dec 2026, at the start of Phase 1. Tane's decisions before any code.
+# Added 4 Dec 2026, at the start of Phase 1. The owner's decisions before any code.
 # The lab's own gate checks and their tolerances are in registry/phase-1.yaml.
 phase_1_decisions:
   time_splits_confirmed: >
     As written in PROGRAM.md Section 6.3: discovery January 2016 to October
     2021 (70 months), validation November 2021 to May 2024 (31), lockbox from
-    June 2024 (30 on 3 Dec 2026). (Tane, 4 Dec 2026.)
+    June 2024 (30 on 3 Dec 2026). (the owner, 4 Dec 2026.)
   lockbox_end: >
     The lockbox grows with each finished month until the Phase 3 freeze.
-    Months after the freeze are live-forward data. (Tane, 4 Dec 2026.)
+    Months after the freeze are live-forward data. (the owner, 4 Dec 2026.)
   boundary_rule: >
     A month counts in a split only if its whole holding period ends before the
     next split starts. A return that starts in one split and finishes in the
-    next is dropped, not moved. (Tane, 4 Dec 2026.)
+    next is dropped, not moved. (the owner, 4 Dec 2026.)
   pre_september_2021_lock: >
     No workstream and no other analysis computes or reads a return dated before
     1 September 2021 until WS00-H2016's result is recorded. Enforced by the
     lab's returns function. Full wording under WS00-H2016, added_4_dec_2026 (a).
     Also written into CLAUDE.md, PROGRAM.md Section 6.3, prompt 11.2 and the
-    red team's checklist (Section 7 and prompt 11.3). (Tane, 4 Dec 2026.)
+    red team's checklist (Section 7 and prompt 11.3). (the owner, 4 Dec 2026.)
   sector_source: >
     One sector source for every name in the lab: SEC industry codes, mapped
     once. The Finnhub buckets are kept only to reproduce platform numbers. The
-    lab reports how often the two disagree. (Tane, 4 Dec 2026.)
+    lab reports how often the two disagree. (the owner, 4 Dec 2026.)
   storage_and_libraries: >
     Parquet files read with pandas and pyarrow. statsmodels and matplotlib in a
     research-only requirements file (research/requirements.txt), so the
-    website's install does not change. (Tane, 4 Dec 2026.)
+    website's install does not change. (the owner, 4 Dec 2026.)
   boundary_rule_reading: >
     "Ends before the next split starts" is read as: the holding period's last
     close is no later than the next split's first entry close
     (research/lab/calendar.py). Counted on the real calendar it drops nothing at
-    21 trading days. Kept by Tane on 4 Dec 2026.
+    21 trading days. Kept by the owner on 4 Dec 2026.
   sector_table_fix: >
     SEC codes 5160-5169 (chemicals, wholesale) moved from "Retail / Consumer"
-    to "Industrials / Materials" on 4 Dec 2026: a mapping error, fixed on Tane's
+    to "Industrials / Materials" on 4 Dec 2026: a mapping error, fixed on the owner's
     word before any return was computed. One of 1,154 names holds such a code.
   engine_pin: >
     The lab is pinned to one engine version (research/lab/engine_pin.py,
     PINNED_ENGINE_TREE). Every lab run records the repo commit and the engine
     folder's git tree in its result file. A check fails if the engine's sector
-    classification changes while the lab depends on it. (Tane, 4 Dec 2026.)
+    classification changes while the lab depends on it. (the owner, 4 Dec 2026.)
   company_number_rules: >
-    For a name with more than one candidate SEC company number (Tane, 4 Dec
+    For a name with more than one candidate SEC company number (the owner, 4 Dec
     2026): (1) parent against subsidiary: the company that issued the listed
     shares, whose annual report cover shows the traded ticker; (2) old company
     against successor: the company filing reports under that ticker during the
@@ -1387,21 +1387,21 @@ phase_1_decisions:
   bankruptcy_gaps: >
     No return is carried across a gap of more than 30 days in a name's traded
     bars. The name is gone at its last bar before the gap. Bars after the gap
-    are never joined on. (Tane, 4 Dec 2026.) Found by the gap scan of 4 Dec:
+    are never joined on. (the owner, 4 Dec 2026.) Found by the gap scan of 4 Dec:
     CHK and EXE, CRC, DO, GPOR, MNK, NE, OAS, SPN (and VAL, already ruled on).
     In code since 4 Dec 2026 (research/lab/series.py: stretches,
     own_stretches), and applied in the price coverage check. The lab's returns
     function (task 2.13) must use the same stretches.
-    THE READING, CONFIRMED BY TANE ON 4 DEC 2026 (about 8:55pm NZ): the bars
+    THE READING, CONFIRMED BY THE OWNER ON 4 DEC 2026 (about 8:55pm NZ): the bars
     after a gap are a separate stretch of the name's life. No return runs from
     one stretch into the next; but the later stretch still prices a later
     membership (today's EXE, VAL, NE, CRC and TLN are members after their
     gaps, and Phase 0's 2021-26 numbers used those bars).
   joins_between_two_files: >
-    DECIDED BY TANE ON 4 DEC 2026 (about 8:55pm NZ). Where a name's bars come
+    DECIDED BY THE OWNER ON 4 DEC 2026 (about 8:55pm NZ). Where a name's bars come
     from two price files (an earlier ticker, then today's), a return crosses
     the join only where the join is shown to be the same shares: the two files
-    hold the same bars on shared days; or a price check Tane allowed (BMS); or
+    hold the same bars on shared days; or a price check the owner allowed (BMS); or
     the company's own filing shows one share for one with nothing handed out
     to shareholders at the join. Every other join gives NO return: the
     name-month is missing, and counted, with the reason. Each of the 13 joins
@@ -1412,7 +1412,7 @@ phase_1_decisions:
   healthcare_realty_splice: >
     4 Dec 2026. The lab's ruling on HR@2022-07-21 (its series ends on 20 July
     2022; research/workstreams/phase-1/series_rulings.csv) is the SAME splice
-    Phase 0 measured on 3 Dec 2026 at decision 4 of Tane's review
+    Phase 0 measured on 3 Dec 2026 at decision 4 of the owner's review
     (research/workstreams/ws-00/splice_effect.py, results/splice_effect.json;
     CHANGELOG.md, "Measuring the two splices"): the same key, the same last
     own bar. Its measured effect stands and was not measured again: S&P 400
@@ -1425,7 +1425,7 @@ phase_1_decisions:
     identity rule in the lab's loader (phase_1_conventions,
     price_series_identity).
   dividends_missing_from_the_price_series: >
-    DECIDED BY TANE ON 4 DEC 2026 (about 11:10pm NZ). Carried out on 5 Dec
+    DECIDED BY THE OWNER ON 4 DEC 2026 (about 11:10pm NZ). Carried out on 5 Dec
     2026 (below).
     What was found (CHANGELOG.md, 4 Dec): Alpaca's list of cash dividends
     lacks some dividends that the companies' own filings declare, and its
@@ -1478,16 +1478,16 @@ phase_1_decisions:
     So the count does not give a miss rate. It gives three things: the 5 known
     cases, each confirmed flagged; a flag rate of 2.4% of filed dividends,
     most of it not read; and a measured blind spot. It cannot be made tighter
-    without reading declarations, and Tane ruled on 4 Dec 2026 that they are
+    without reading declarations, and the owner ruled on 4 Dec 2026 that they are
     not read beyond the known cases.
-    THE EXPECTED DIRECTION (Tane's words, 4 Dec 2026): missing dividends
+    THE EXPECTED DIRECTION (the owner's words, 4 Dec 2026): missing dividends
     understate dividend payers' returns, which leans against the valuation
     factor. The first half is arithmetic. The second half rests on dividend
     payers tending to score as cheap on valuation, which is the usual pattern
     and has NOT been measured in the lab. Until it is, the direction is
     expected, not shown.
   total_returns_from_events: >
-    DECIDED BY TANE ON 4 DEC 2026 (about 9:20pm NZ). The lab builds total
+    DECIDED BY THE OWNER ON 4 DEC 2026 (about 9:20pm NZ). The lab builds total
     returns from raw closes plus dividend and split events, which do not
     change between pulls. Fully adjusted series stay only for reproducing
     Phase 0. Why: Phase 0's adjusted closes (pulled 2 Dec 2026) and the lab's
@@ -1496,12 +1496,12 @@ phase_1_decisions:
     from the two pulls differs in the second decimal (J, QCOM, HRB, CRI: an
     ex-date of 3 Dec 2026, confirmed from Alpaca's corporate actions). Plan
     task 2.17. NOT YET BUILT.
-    WS00-H2016 (Tane, 4 Dec 2026, about 10pm NZ): its main result uses the
+    WS00-H2016 (the owner, 4 Dec 2026, about 10pm NZ): its main result uses the
     fully adjusted series, AS REGISTERED. Once task 2.17 exists, the
     raw-plus-events returns are a DATA CHECK that the two agree on those
     dates. They are not a second test and give no second result. Any
     disagreement is investigated as a data problem.
-    ADDED 14 DEC 2026, nothing above edited (Tane's ruling 1.1 on report
+    ADDED 14 DEC 2026, nothing above edited (the owner's ruling 1.1 on report
     01a, research/reports/01a-phase-1-audit.md): "The returns door stays on
     the fully adjusted closes with the ruled fixes; the events stay the
     check. A dated registry line under the decision of 4 Dec says so;
@@ -1514,13 +1514,13 @@ phase_1_decisions:
     events are the check that the two agree. The Phase 3 item is in
     phase_3_list, the_returns_door_and_a_new_pull, at the end of this file.
   calendar_end: >
-    DECIDED BY TANE ON 4 DEC 2026 (about 9:20pm NZ). The lab's trading
+    DECIDED BY THE OWNER ON 4 DEC 2026 (about 9:20pm NZ). The lab's trading
     calendar ends at the last complete month covered by the price files,
     worked out from the files, not from a fixed date. Why: the calendar ran to
     2 Dec 2026 and the price files to 30 Nov, so 1,161 holds ending on 1 or 2
     December were called finished.
   series_rulings_4_dec_late: >
-    DECIDED BY TANE ON 4 DEC 2026 (about 8:55pm NZ), each on the lead's listed
+    DECIDED BY THE OWNER ON 4 DEC 2026 (about 8:55pm NZ), each on the lead's listed
     evidence (CHANGELOG.md):
     (1) FOXA and DWDP: the bars in their files before their own first day are
     a predecessor's (Twenty-First Century Fox before 19 March 2019; Dow
@@ -1537,11 +1537,11 @@ phase_1_decisions:
     Where a price series is not plainly one company's own, a ruling says which
     bars are, with its reason and evidence
     (research/workstreams/phase-1/series_rulings.csv). Reasons, not defaults
-    (Tane, 4 Dec 2026).
+    (the owner, 4 Dec 2026).
   squash_at_merge: >
-    research/phase-1 is squashed at merge, as Phase 0 was. (Tane, 4 Dec 2026.)
+    research/phase-1 is squashed at merge, as Phase 0 was. (the owner, 4 Dec 2026.)
   share_count_rule: >
-    DECIDED BY TANE ON 5 DEC 2026 (about 2:45pm NZ), on the measurement of task
+    DECIDED BY THE OWNER ON 5 DEC 2026 (about 2:45pm NZ), on the measurement of task
     2.10 (research/workstreams/phase-1/results/share_counts_cover.json). His
     words: "the newer of the cover-page count and the engine's tag, at most
     200 days old, plus the quarter's average count as a marked fallback, only
@@ -1566,7 +1566,7 @@ phase_1_decisions:
       membership tables, 2016-01 to 2026-12, on which both exist. One figure
       for the two indexes together decides; each index is reported beside it.
     - 90% or more: the fallback is in the rule. Under 90%: the rule has NO
-      fallback, the lab's market cap has no fallback rows, and Tane is told.
+      fallback, the lab's market cap has no fallback rows, and the owner is told.
     KNOWN BEFORE IT IS MEASURED, and said so: task 2.10 measured a wider
     average (the shortest period ending on the day, a year's average where no
     quarter's is filed) against each count on its own. Within 2% on 86.6% of
@@ -1584,7 +1584,7 @@ phase_1_decisions:
     workstream to report "with and without". The wider average, beside it:
     85.54%.
   share_classes: >
-    DECIDED BY TANE ON 5 DEC 2026 (about 4:20pm NZ), on the measurement of the
+    DECIDED BY THE OWNER ON 5 DEC 2026 (about 4:20pm NZ), on the measurement of the
     names with no share count (results/share_classes_cover.json: 91 of the 106
     names read give a cover-page count for more than one class of share).
     Name by name in research/workstreams/phase-1/share_class_rulings.csv:
@@ -1604,9 +1604,9 @@ phase_1_decisions:
     class, so the per-class counts of every report from 2016 are needed. That
     pull is COSTED, not made (CHANGELOG.md, 5 Dec): about 2,540 reports for
     the 75 names. Until it is made these names have no market cap, as now.
-    OPEN FOR TANE: whether Visa's count includes its preferred stock as
+    OPEN FOR THE OWNER: whether Visa's count includes its preferred stock as
     converted (its own total does: about 10 million of 1,880 million).
-    CHANGED BY TANE ON 5 DEC 2026 (about 4:50pm NZ). NOT YET CARRIED OUT.
+    CHANGED BY THE OWNER ON 5 DEC 2026 (about 4:50pm NZ). NOT YET CARRIED OUT.
     The per-class pull is NOT made. For the names identified as having more
     than one class, the QUARTER'S AVERAGE count is used, MARKED, as a
     separate ruling for this group, because it matched the class sum on the
@@ -1619,7 +1619,7 @@ phase_1_decisions:
     the 73 names whose class sum matched their average, and the other 16
     still get no market cap; Berkshire's average count is in class A shares;
     Visa has no average count in SEC's facts file.
-    CONFIRMED BY TANE ON 5 DEC 2026 (about 6:10pm NZ): the group is the 73
+    CONFIRMED BY THE OWNER ON 5 DEC 2026 (about 6:10pm NZ): the group is the 73
     names; Berkshire's average is multiplied by 1,500; Visa's as-converted
     total is read from each of its reports.
     CARRIED OUT THAT EVENING, NOT YET IN THE MARKET CAP
@@ -1636,10 +1636,10 @@ phase_1_decisions:
       count, 220 of them each May (an annual report gives no fourth-quarter
       average). BERKSHIRE ON 4 OF 132: SEC's facts file leaves out its
       averages, which are filed by class.
-    WITH TANE: Berkshire; EchoStar; the May gap; and whether the average is
+    WITH THE OWNER: Berkshire; EchoStar; the May gap; and whether the average is
     used on every month of a group name or only where it has no ordinary
     count (166 name-months have both).
-    RULED BY TANE ON 5 DEC 2026 (about 7:25pm NZ) AND BUILT
+    RULED BY THE OWNER ON 5 DEC 2026 (about 7:25pm NZ) AND BUILT
     (research.lab.share_classes): "Berkshire: read its ~45 reports as for
     Visa, cite them. EchoStar: covered by the check; no guessed scaling.
     Multi-class group: allow the average up to 280 days old, to cover the
@@ -1654,7 +1654,7 @@ phase_1_decisions:
     - Where a name of the 73 has both an average and an ordinary count (177
       name-months at 280 days) they differ by more than 2% on 118.
   share_count_acceptance: >
-    ASKED FOR BY TANE ON 5 DEC 2026 (about 4:50pm NZ). A MEASUREMENT, NOT YET
+    ASKED FOR BY THE OWNER ON 5 DEC 2026 (about 4:50pm NZ). A MEASUREMENT, NOT YET
     MADE. NO RULE IS ADOPTED until he has chosen one from its numbers.
     Why: nothing checks for a wrong share count (Garmin's cover gives 208
     billion shares in 2016), and the two checks measured on 5 Dec cannot be
@@ -1667,7 +1667,7 @@ phase_1_decisions:
     The three rules to measure:
     (A) a jump is accepted once the other source agrees with it;
     (B) a jump is accepted once the company's next count confirms it;
-    (C) Tane's, point in time: a count that jumps beyond 2x or 0.5x of the
+    (C) the owner's, point in time: a count that jumps beyond 2x or 0.5x of the
     last accepted count is pending; until accepted, the last accepted count
     is used (still within 200 days); it is accepted at once if a known split
     explains it, or the other source agrees on that date; otherwise it is
@@ -1678,7 +1678,7 @@ phase_1_decisions:
     long real changes wait. NO RULE MAY USE INFORMATION FROM AFTER THE AS-OF
     DATE. How a lasting error and a real change are told apart for the
     scoring is to be written down and committed before the run.
-    Then (Tane): once a rule is chosen, the universe tables are rebuilt with
+    Then (the owner): once a rule is chosen, the universe tables are rebuilt with
     both of 5 Dec's fixes together, the lab's market cap is called "v1" with
     its limits in research/lab/README.md, and the work goes on to the Step 3
     gate checks.
@@ -1704,7 +1704,7 @@ phase_1_decisions:
     none never; 46 name-months with no count and 126 on the last accepted
     count instead.
     A real change is labelled by its neighbours, not read in a filing.
-    CHOSEN BY TANE ON 5 DEC 2026 (about 6:10pm NZ): RULE C, WITH ONE CHANGE.
+    CHOSEN BY THE OWNER ON 5 DEC 2026 (about 6:10pm NZ): RULE C, WITH ONE CHANGE.
     His words: "the 'last accepted count' must be from the same SEC company
     number. After a company-number change, or a shell company's first real
     count, accept the first count at once. Measure that this lets none of
@@ -1721,17 +1721,17 @@ phase_1_decisions:
     before the run does NOT hold: a count accepted after a count of ZERO
     (the key BHI, April 2022; used by no name-month) carries the label of a
     lasting error. By the rule written beforehand the build is stopped and
-    it is with Tane, with two things his words do not settle: whether a
+    it is with the owner, with two things his words do not settle: whether a
     count of zero is a shell's count, and whether a shell's own count (55
     name-months under 100,000 shares) should give a market cap.
-    RULED BY TANE ON 5 DEC 2026 (about 7:25pm NZ) AND BUILT: "Build rule C
+    RULED BY THE OWNER ON 5 DEC 2026 (about 7:25pm NZ) AND BUILT: "Build rule C
     as measured. A zero count is no count: never accepted, never the
     reference for the next count." With zero counts left out the measurement
     was made again (the second run of share_count_rule_c_change.py; the
     first kept as _run1) and ALL FOUR CONDITIONS HOLD. The rule is in the
     lab's market cap, version 1 (market_cap_v1 below).
   market_cap_v1: >
-    THE LAB'S MARKET CAP, VERSION 1 (Tane, 5 Dec 2026, evening;
+    THE LAB'S MARKET CAP, VERSION 1 (the owner, 5 Dec 2026, evening;
     research.lab.market_cap.v1_on_day, tests first; its limits are in
     research/lab/README.md). The share count: (1) the newer of the
     cover-page count and the engine's tag, at most 200 days old
@@ -1756,14 +1756,14 @@ phase_1_decisions:
     market cap on 3.7% of rows, against 8.3%.
     THE 2016-2021 TEST DOES NOT USE IT: WS00-H2016 is registered on Phase
     0's market cap, with the fixed split scaling.
-    FOUND WHILE CHECKING THE TABLES, NOT FIXED, FOR TANE BEFORE WS00-H2016
+    FOUND WHILE CHECKING THE TABLES, NOT FIXED, FOR THE OWNER BEFORE WS00-H2016
     RUNS: the split lists (read from the price series) hold events that are
     not splits of the company's shares. Community Health's has a factor of
     0.25 on 2 May 2016 with no change in its share count and no fourfold
     change in its close. How many there are is not counted. Phase 0's
     market-cap correction reads the same lists.
     ADDED 7 DEC 2026. Nothing above is edited.
-    (a) THE UPPER LINE IS 20 TRILLION DOLLARS, NOT 6 (Tane, 7 Dec 2026:
+    (a) THE UPPER LINE IS 20 TRILLION DOLLARS, NOT 6 (the owner, 7 Dec 2026:
     "Measure the upper line at $20 trillion instead of $6 trillion (the
     largest real market cap is already $5.5 trillion). If it flags exactly
     the same name-months, adopt it and log it. If not, bring me the
@@ -1779,7 +1779,7 @@ phase_1_decisions:
     results/split_list_count.json): of 197 events the share count does not
     follow 21, and 86 go on to the filings. Not fixed.
   company_numbers_of_the_56_names: >
-    DECIDED BY TANE ON 5 DEC 2026 (about 2:45pm NZ). The names the lab holds
+    DECIDED BY THE OWNER ON 5 DEC 2026 (about 2:45pm NZ). The names the lab holds
     under a company number that starts filing after their membership
     (CHANGELOG.md, 5 Dec; 56 names, 1,008 name-dates with no filings at all)
     are fixed: their earlier SEC numbers are found, dry run first with the
@@ -1790,7 +1790,7 @@ phase_1_decisions:
     overwritten.
 phase_4_list:
   biotech_sector_bucket: >
-    PRODUCTION FIX, NOT TO BE MADE UNTIL WS00-H2016's RESULT IS RECORDED (Tane,
+    PRODUCTION FIX, NOT TO BE MADE UNTIL WS00-H2016's RESULT IS RECORDED (the owner,
     4 Dec 2026). engine.screener.classify_sector_bucket files every Finnhub
     "Biotechnology" company under "Technology / Software": the keyword
     "technology" sits inside "biotechnology" and that bucket is checked first.
@@ -1803,9 +1803,9 @@ phase_4_list:
   trailing_twelve_months: >
     The trailing-twelve-month fix goes in regardless of what it does to the IC.
     It is a correctness fix: the engine's "twelve months" skips the fourth
-    quarter on 84.0% of S&P 500 name-dates. (Tane, 3 Dec 2026.)
+    quarter on 84.0% of S&P 500 name-dates. (the owner, 3 Dec 2026.)
   market_cap_before_a_spin_off: >
-    ADDED 7 DEC 2026 (Tane). The engine's market cap is a split-adjusted
+    ADDED 7 DEC 2026 (the owner). The engine's market cap is a split-adjusted
     close times a share count, so it is wrong before a spin-off as well as
     before a split: Alpaca's split-adjusted series scales the closes before
     many spin-offs too (35 of the 197 events in the lab's lists are
@@ -1814,9 +1814,9 @@ phase_4_list:
     adjusted close is about half the close as traded (55.75 against 109.99
     on 29 October 2021), so the market cap is about half the true one. The
     audit's split error (report Section 4.2) said "the same happens before a
-    spin-off"; this is the count. A production fix is Tane's to decide, on
+    spin-off"; this is the count. A production fix is the owner's to decide, on
     its own branch.
-    ADDED 14 DEC 2026, nothing above edited (Tane's ruling on report 01a,
+    ADDED 14 DEC 2026, nothing above edited (the owner's ruling on report 01a,
     8.3): Dell's 2 November 2021 is also on this list for the factor across
     the day, not only for the market cap before it. The two figures for the
     day's factor, 0.4789 and 0.5069, differ by 5.52%, so it was not taken on
@@ -1825,7 +1825,7 @@ phase_4_list:
     Dell is left as it is. TO CHECK IN PRODUCTION: what the stored prices
     show for Dell across that day, inside the validation window.
   another_companys_bars_under_sw: >
-    ADDED 7 DEC 2026 (Tane: "CR and SW: cut, as the rule says. Add both to
+    ADDED 7 DEC 2026 (the owner: "CR and SW: cut, as the rule says. Add both to
     the Phase 4 list", then, the same night: "Add to the Phase 4 list only
     what that read shows"). WHAT THE READ SHOWS
     (research/workstreams/phase-1/results/prod_bars_read.json, four
@@ -1841,14 +1841,14 @@ phase_4_list:
     validation, which scores today's list on every date, scores "SW" on
     WestRock's history before July 2024 and reads the step between those
     two closes as a price change of one share. The lab cuts the key at 8
-    July 2024 (series_rulings.csv). A production fix is Tane's to decide,
+    July 2024 (series_rulings.csv). A production fix is the owner's to decide,
     on its own branch.
     CR IS NOT ADDED: production's store holds 304 bars under CR, all from
     22 September 2025, so the read shows no bar of another company there.
     NOT SHOWN BY THE READ, either way: what the monthly job fetches from
     Alpaca for the days its store lacks.
   a_bankruptcy_read_as_a_return_under_exe: >
-    ADDED 8 DEC 2026 (Tane: "EXE: yes, add it to the Phase 4 list, as a
+    ADDED 8 DEC 2026 (the owner: "EXE: yes, add it to the Phase 4 list, as a
     bankruptcy, not padding across the same shares: Chesapeake's old shares
     were cancelled and new ones issued in February 2021. In production's
     store it reads 11.85 to 44.99 as a return."). THE FILING: Chesapeake
@@ -1877,9 +1877,9 @@ phase_4_list:
     2021 and its momentum looks back by bars). The lab does not read across it: the
     gap rule ends the earlier bars at 26 June 2020 and the later bars are a
     separate stretch (results/exe_gap_check.json). A production fix is
-    Tane's to decide, on its own branch.
+    the owner's to decide, on its own branch.
   yahoo_fallback_and_its_rows: >
-    ADDED 8 DEC 2026 (Tane: "Say whether they came from the engine's
+    ADDED 8 DEC 2026 (the owner: "Say whether they came from the engine's
     fallback. If so, it goes on the Phase 4 list with the fallback itself.").
     THE FALLBACK: engine.price_history.canonical_source() chooses the price
     source itself. With no PRICE_HISTORY_SOURCE set and no Alpaca market-data
@@ -1906,9 +1906,9 @@ phase_4_list:
     prices with the app's Alpaca pair, so the website no longer reaches the
     fallback; the fallback itself is still in the code. A production fix
     (the rows, and whether the engine may ever choose Yahoo unasked) is
-    Tane's to decide, on its own branch.
+    the owner's to decide, on its own branch.
   the_bar_function_below_5_degrees_of_freedom: >
-    ADDED 8 DEC 2026 (Tane: "The lab's own tests use the exact Student's t at
+    ADDED 8 DEC 2026 (the owner: "The lab's own tests use the exact Student's t at
     every degree of freedom. P1-G1 keeps the engine's function, since it
     copies production. Add the engine's function to the Phase 4 list.").
     THE FUNCTION: engine.screener_validation.t_critical, the bar every
@@ -1931,10 +1931,10 @@ phase_4_list:
     custom window on the Validation page, a small universe) had under 5.
     The lab does not use the function for its own tests from 8 Dec 2026
     (research.lab.stats.students_t_bar); gate check P1-G1 still does, since
-    it copies production. A production fix is Tane's to decide, on its own
+    it copies production. A production fix is the owner's to decide, on its own
     branch.
   a_dividend_alpacas_list_holds_twice: >
-    ADDED 8 DEC 2026 (9:16pm NZ, from the clock; Tane: "Add it to the Phase 4
+    ADDED 8 DEC 2026 (9:16pm NZ, from the clock; the owner: "Add it to the Phase 4
     list as a check of production."). A CHECK TO BE MADE OF PRODUCTION, not
     a fault shown there. Alpaca's fully adjusted series takes a dividend out
     once for every row its list of cash dividends holds for it. Where the
@@ -1956,7 +1956,7 @@ phase_4_list:
     production's stored prices show on these days (production is not read
     from the working copy). The monthly validation's own return is
     price-only (engine.screener_validation.forward_return_pct), so it reads
-    no dividend at all. A production fix is Tane's to decide, on its own
+    no dividend at all. A production fix is the owner's to decide, on its own
     branch.
   a_spin_off_no_list_holds: >
     ADDED 10 DEC 2026, on the rule of 7 Dec ("a failure inside 2021-26 is a
@@ -1980,9 +1980,9 @@ phase_4_list:
     2026 (split_lists_corrected), so none of them is DTE's day. TO CHECK IN
     PRODUCTION: how
     many spin-offs inside the validation window the stored split-adjusted
-    bars carry no factor for. A production fix is Tane's to decide, on its
+    bars carry no factor for. A production fix is the owner's to decide, on its
     own branch.
-    ADDED 14 DEC 2026, nothing above edited (Tane's ruling on report 01a,
+    ADDED 14 DEC 2026, nothing above edited (the owner's ruling on report 01a,
     8.1): DTE IS NOT THE ONLY ONE. After this item was written the lab
     found 22 spin-off days inside 2021-26 on which the split-adjusted file
     carries no step (15 of them in the terms table, 7 not), touching 235
@@ -1993,7 +1993,7 @@ phase_4_list:
     The lab's series fixes all 22 (spin_offs_in_no_list.csv). TO CHECK IN
     PRODUCTION: these 22 days, as for DTE's above.
   a_ticker_another_company_used_before_cor_doc_bny: >
-    ADDED 11 DEC 2026 ON TANE'S WORD ("Add COR, DOC and BNY to the Phase 4
+    ADDED 11 DEC 2026 ON THE OWNER'S WORD ("Add COR, DOC and BNY to the Phase 4
     list as checks of production"). CHECKS OF PRODUCTION, nothing changed
     and production not read (it is not read from the working copy).
     (1) COR and DOC each stand for two companies in the lab's months: the
@@ -2005,7 +2005,7 @@ phase_4_list:
     S&P 400 validation holds rows under COR or DOC for those months, and
     whose bars and filings they read.
     (2) THE LEAD'S READING OF 10 DEC, NOT YET CHECKED against Alpaca's list
-    under the earlier tickers (Tane, 11 Dec: "check the reading first"): the
+    under the earlier tickers (the owner, 11 Dec: "check the reading first"): the
     fully adjusted series Alpaca gives for BNY, COR and DOC takes out the
     dividends of the company that used the ticker before (a BlackRock
     municipal trust to January 2026; CoreSite to 2022; Physicians Realty to
@@ -2013,8 +2013,8 @@ phase_4_list:
     that reads a fully adjusted close or a total return for these three
     tickers. Production's monthly validation is price-only and reads
     split-adjusted closes, which carry no dividend. A production fix is
-    Tane's to decide, on its own branch.
-    ADDED 14 DEC 2026, nothing above edited (Tane's ruling on report 01a,
+    the owner's to decide, on its own branch.
+    ADDED 14 DEC 2026, nothing above edited (the owner's ruling on report 01a,
     8.4): (2) IS CONFIRMED. It was checked on the night of 11 Dec 2026
     against Alpaca's list under the earlier tickers: CONFIRMED for BNY and
     COR by the rule of the match (results/whose_dividends_match.json);
@@ -2023,14 +2023,14 @@ phase_4_list:
     Dec (research/CHANGELOG.md, 11 and 12 Dec 2026). The check of
     production in (2) stands, for BNY, COR, DOC and CADE.
   a_parent_refreshed_weekly_misses_its_spin_off_adjustment: >
-    ADDED 11 DEC 2026 ON TANE'S WORD, his line: "a parent whose prices
+    ADDED 11 DEC 2026 ON THE OWNER'S WORD, his line: "a parent whose prices
     refresh only weekly misses its spin-off adjustment until it is forced
     (IP and SMDS, Dec 2026)." A CHECK OF PRODUCTION, nothing changed and
     production not read (it is not read from the working copy). A production
-    fix is Tane's to decide, on its own branch.
-    ADDED 14 DEC 2026, nothing above edited (Tane's ruling on report 01a,
+    fix is the owner's to decide, on its own branch.
+    ADDED 14 DEC 2026, nothing above edited (the owner's ruling on report 01a,
     8.5): a production fix on the same companies was made on main during
-    Phase 1, off this branch, by Tane: bb47fb9 (10 Dec 2026, 11:14pm NZ,
+    Phase 1, off this branch, by the owner: bb47fb9 (10 Dec 2026, 11:14pm NZ,
     "Spin-offs: the ex-date close lookup no longer asks Alpaca for the last
     15 minutes"; engine/data_sources/alpaca_client.py). Its message: for an
     ex-date under a week old the lookup's window ended in the future and
@@ -2038,7 +2038,7 @@ phase_4_list:
     every spin-off adjustment that night. What it leaves of this item (the
     weekly refresh) is not measured here.
   the_site_calls_the_score_validated: >
-    ADDED 12 DEC 2026 ON TANE'S WORD, with his go for the Phase 1 report: "in
+    ADDED 12 DEC 2026 ON THE OWNER'S WORD, with his go for the Phase 1 report: "in
     the bottom line, that the site should stop calling the score validated
     (a production change for me; on the Phase 4 list)." WHY: the composite
     score is not shown to predict returns, in 2016-2021 (WS00-H2016: both
@@ -2048,7 +2048,7 @@ phase_4_list:
     read for this line (production is not read from the working copy). Which
     pages and words is for Phase 4 to list from the site itself.
   a_dividend_listed_at_another_amount_than_the_filing_mac: >
-    ADDED 12 DEC 2026, with Tane's rule of that day ("where Alpaca lists a
+    ADDED 12 DEC 2026, with the owner's rule of that day ("where Alpaca lists a
     dividend at an amount different from the filing, and the filing is
     cited, the filed amount is used"). A CHECK OF PRODUCTION, nothing changed
     and production not read. Macerich, 21 April 2020: Alpaca's list holds
@@ -2061,14 +2061,14 @@ phase_4_list:
     Also for that check: CADE's fully adjusted series carries the dividends
     of the company that used the ticker before October 2021 (17 days of
     2018 to 2021; not fixed in the lab, the order rule stopped it and it is
-    his to rule), as BNY's, COR's and DOC's do. A production fix is Tane's
+    his to rule), as BNY's, COR's and DOC's do. A production fix is the owner's
     to decide, on its own branch.
     ADDED LATER ON 12 DEC 2026, nothing above edited: he ruled all 17 days
     the other company's, on SEC's dated lists, and they are fixed in the
     lab (dividends_of_another_company.csv; results/cade_by_ruling.json).
     The check of production stands as written.
   the_platforms_t_at_a_hold_longer_than_its_step: >
-    ADDED 14 DEC 2026 ON TANE'S WORD, ITEM 14 ("8.2 and 8.6 become items 14
+    ADDED 14 DEC 2026 ON THE OWNER'S WORD, ITEM 14 ("8.2 and 8.6 become items 14
     and 15"; report 01a, 8.2). The platform's own t was measured as not
     calibrated at a hold longer than its step: in gate P1-G7, at 63 trading
     days, it let through 0 plain and 9 sticky of 400 noise features, where
@@ -2077,19 +2077,19 @@ phase_4_list:
     labels from this t, and its monthly validation holds 91 days every 30.
     Item 7 above is a separate fault (the bar below 5 degrees of freedom).
     NOT MEASURED: production's own hold of 91 days. The lab uses its own
-    bars, so no Phase 2 figure rests on this t. A production fix is Tane's
+    bars, so no Phase 2 figure rests on this t. A production fix is the owner's
     to decide, on its own branch.
   a_price_fetch_that_fails_says_nothing: >
-    ADDED 14 DEC 2026 ON TANE'S WORD, ITEM 15 (report 01a, 8.6). The
+    ADDED 14 DEC 2026 ON THE OWNER'S WORD, ITEM 15 (report 01a, 8.6). The
     engine's ensure_cached, which the monthly validation job calls: "A
     fetch that fails gives nothing and raises nothing" (the lead's reading
     of the engine's code, archive/CHANGELOG-archive.md, 8 Dec 2026,
     10:40am; never called a fault in the record before). That is against
     CLAUDE.md's rule "Fail loudly or report coverage". TO CHECK IN
     PRODUCTION: whether the job says how many names a fetch left without
-    bars. A production fix is Tane's to decide, on its own branch.
+    bars. A production fix is the owner's to decide, on its own branch.
   the_research_folder_in_the_sites_image: >
-    ADDED 14 DEC 2026 ON TANE'S WORD, ITEM 16 ("7.6: research/ in
+    ADDED 14 DEC 2026 ON THE OWNER'S WORD, ITEM 16 ("7.6: research/ in
     .dockerignore goes on the Phase 4 list"; report 01a, 7.6). The
     Dockerfile copies the whole repository (COPY . /app) and .dockerignore
     does not name research/, so the site's image will carry the research
@@ -2097,10 +2097,10 @@ phase_4_list:
     audit's measurement at 6fa4d7f). A production change, his, on its own
     branch.
   a_workflow_that_runs_the_tests_on_every_push: >
-    ADDED 22 DEC 2026 ON TANE'S WORD, ITEM 17: "A workflow that runs the
+    ADDED 22 DEC 2026 ON THE OWNER'S WORD, ITEM 17: "A workflow that runs the
     tests on every push goes on the Phase 4 list, as its own branch." Found
     by the check before the merge (M1): none of the six workflows starts on a
-    push and none runs pytest, so nothing but the hook on Tane's PC runs the
+    push and none runs pytest, so nothing but the hook on the owner's PC runs the
     tests. At the Phase 1 merge a fresh clone stood in for it. What it would
     need, from that clone: requirements.txt, requirements-dev.txt,
     research/requirements.txt, and youtube_transcript_api, which only the
@@ -2109,7 +2109,7 @@ phase_4_list:
     .github/workflows/tests.yml, on every pull request and on a push to main.
     Nothing of this item is left for Phase 4.
   the_fallback_for_an_exchange_alpaca_py_does_not_know: >
-    ADDED 23 DEC 2026 ON TANE'S WORD, ITEM 18: "Removing the workaround goes on
+    ADDED 23 DEC 2026 ON THE OWNER'S WORD, ITEM 18: "Removing the workaround goes on
     the Phase 4 list." engine/data_sources/alpaca_client.py, all_positions,
     reads the positions raw when alpaca-py refuses one. It was made for TXSE
     (3 Nov 2026). alpaca-py 0.45.0 has learned TXSE, and the five jobs that
@@ -2120,7 +2120,7 @@ phase_4_list:
     would stop a bot's run as TXSE did. A change to engine/ takes the lab off
     its pinned engine.
   one_locked_set_of_package_versions: >
-    ADDED 23 DEC 2026 ON TANE'S WORD, ITEM 19: "one locked set of package
+    ADDED 23 DEC 2026 ON THE OWNER'S WORD, ITEM 19: "one locked set of package
     versions for this PC, GitHub and the Space, moved only after the baseline
     is compared." The requirements files give the lowest version of most
     packages and not one set, so each place holds what was newest on the day
@@ -2131,20 +2131,20 @@ not_a_result:
   sp400_91_day_total_return_t_2_12: >
     The S&P 400 91-day total-return composite, +0.0400 (t 2.12), is one of
     about 40 cells measured on the same five years. It does not count as a
-    result and is not to be quoted as evidence. (Tane, 3 Dec 2026.)
+    result and is not to be quoted as evidence. (the owner, 3 Dec 2026.)
 
-# Added 3 Dec 2026 at Tane's review (decision 8). These bind Phase 5 (WS-15).
+# Added 3 Dec 2026 at the owner's review (decision 8). These bind Phase 5 (WS-15).
 phase_5_conventions:
   golden_cross_live_result: >
     Golden cross's live result is not counted for or against its rule until it
     places its first order of its own. Until then its account is the launch-day
-    SPY buy. (Tane, 3 Dec 2026.)
+    SPY buy. (the owner, 3 Dec 2026.)
   spy_benchmark_account: >
     The SPY benchmark bot gets its own new Alpaca paper account. The harness's
-    keys are golden cross's and are not reused. The harness stays off. (Tane,
+    keys are golden cross's and are not reused. The harness stays off. (the owner,
     3 Dec 2026.)
   dividends_in_bot_versus_spy: >
-    ONE RULE (Tane, 3 Dec 2026). Every account is measured on total return.
+    ONE RULE (the owner, 3 Dec 2026). Every account is measured on total return.
     Any dividend an account was owed and not paid is added back in the
     MEASUREMENT, never in the account. Before Phase 5 starts, the dividends
     owed to the three stock-holding bots (top 15, Strong Buy, top decile) are
@@ -2155,7 +2155,7 @@ phase_5_conventions:
     Measured 3 Dec 2026: Alpaca credited 25 stock dividends ($37.92) to three
     bots and did not credit SPY's $24.79 to the account that holds SPY.
   top_15_outside_its_range: >
-    Decision 9 (Tane, 3 Dec 2026). Top 15 is left running: no Stop, no order.
+    Decision 9 (the owner, 3 Dec 2026). Top 15 is left running: no Stop, no order.
     Its live result sits at the 1% point of its backtest's range (2% against
     the corrected-score backtest). The investigation is the FIRST job of
     Phase 5. Six possible reasons are written down here before any is tested:
@@ -2169,16 +2169,16 @@ phase_5_conventions:
   what_paused_means: >
     The tournament rules written in Phase 5 must say what "paused" does with
     the positions a bot holds. Today's Stop button stops trading and does not
-    sell, so a stopped bot's record is neither its strategy nor cash. (Tane,
+    sell, so a stopped bot's record is neither its strategy nor cash. (the owner,
     3 Dec 2026.)
 
-# Added 8 Dec 2026, 10:22am NZ (from the clock), on Tane's word. Nothing above
+# Added 8 Dec 2026, 10:22am NZ (from the clock), on the owner's word. Nothing above
 # is edited. Three entries above were tested in Phase 0 and carry no number in
 # `n_variants_tried` (WS00-BT's is a sentence; WS00-U0 and WS00-U4 have none),
-# so the registry check could not add them to the program's test count. Tane,
+# so the registry check could not add them to the program's test count. The owner,
 # 7 Dec 2026: "The three entries: do not edit them. Add one new dated registry
 # entry that gives each a count with its reason; the registry check reads it.
-# Propose the three numbers to me first." The lead proposed 36, 0 and 0. Tane,
+# Propose the three numbers to me first." The lead proposed 36, 0 and 0. The owner,
 # 8 Dec 2026: "The registry counts: WS00-BT 18, WS00-U0 0, WS00-U4 0 (total
 # 39)." The check (research.lab.registry) reads this block: the program's
 # count goes from 21 to 39.
@@ -2186,7 +2186,7 @@ counts_added_8_dec_2026:
   WS00-BT:
     n_variants_tried: 18
     reason: >
-      Tane, 8 Dec 2026: "A cost level tests one strategy's sensitivity, not a
+      the owner, 8 Dec 2026: "A cost level tests one strategy's sensitivity, not a
       separate try, and Phase 0's Deflated Sharpe counted the 16 runs once
       each." The entry's own text reads "16 score-bot runs (each at 2 cost
       levels), 1 golden cross (3 cost levels), 1 creator": 16 + 1 + 1 = 18
@@ -2197,23 +2197,23 @@ counts_added_8_dec_2026:
     reason: >
       A count check of the rebuilt membership against a tolerance written
       beforehand. No return, no IC and no signal was tested by it. (Proposed
-      by the lead on 7 Dec 2026; accepted by Tane on 8 Dec 2026.)
+      by the lead on 7 Dec 2026; accepted by the owner on 8 Dec 2026.)
   WS00-U4:
     n_variants_tried: 0
     reason: >
       A test of price sources, and a delisting rule fixed in advance. It
       tested no signal. The delisted names entered the ICs in WS00-U1 (stages
       C and D), and that entry carries its own count, 4. (Proposed by the
-      lead on 7 Dec 2026; accepted by Tane on 8 Dec 2026.)
+      lead on 7 Dec 2026; accepted by the owner on 8 Dec 2026.)
 
-# Added 10 Dec 2026, 9:16pm NZ (from the clock), on Tane's answers after the
+# Added 10 Dec 2026, 9:16pm NZ (from the clock), on the owner's answers after the
 # result of WS00-H2016 (research/CHANGELOG.md, "a late session, 9:11pm", his
 # words in full). Nothing above is edited: WS00-H2016's entry has its result
 # and is not touched. Written BEFORE anything of the run's data check was
 # read.
 after_the_result_of_ws00_h2016_10_dec_2026:
   the_result_stands_whatever_the_data_check_shows: >
-    Tane: "Record first, before reading anything: nothing found changes
+    the owner: "Record first, before reading anything: nothing found changes
     WS00-H2016's result; it stands as recorded, with the data it ran on."
     Both indexes: "not shown in 2016-2021". The differences its data check
     found (656 of 33,917 holds of the S&P 500 and 481 of 26,283 of the S&P
@@ -2225,17 +2225,17 @@ after_the_result_of_ws00_h2016_10_dec_2026:
     file: the hash of each table, the corrections, the engine's tree and the
     commits of both stages (results/ws00_h2016.json).
   the_count_confirmed: >
-    Tane: "Confirm 41. My '39 to 40' covered the stopped run only; the
+    the owner: "Confirm 41. My '39 to 40' covered the stopped run only; the
     finished run is a look of its own, so WS00-H2016 counts 2 and the
     program 41." The lead's reading of the night
     (the_fix_and_the_conditional_go_10_dec_night, f) is no longer open.
   no_follow_up_on_the_sp400_sector_neutral_figure: >
-    Tane: "the S&P 400's sector-neutral figure (t -2.06) gets no follow-up of
+    the owner: "the S&P 400's sector-neutral figure (t -2.06) gets no follow-up of
     any kind on this window." Secondary test (c) stays a secondary figure
     with no verdict. No cut of it, no second figure and no test of it is
     made on 2016-2021.
   the_lock_lifted: >
-    Tane: "On this branch now: RULES.md says the 2016-2021 lock lifted on 10
+    the owner: "On this branch now: RULES.md says the 2016-2021 lock lifted on 10
     Dec 2026 with WS00-H2016's result recorded, and that the lockbox (from
     June 2024) stays locked until Phase 3. CLAUDE.md on main changes at the
     merge, not before." phase_1_decisions, pre_september_2021_lock above is
@@ -2243,20 +2243,20 @@ after_the_result_of_ws00_h2016_10_dec_2026:
     returns entered before 1 September 2021 for the existing score and for
     new features alike. The lockbox is unchanged.
   the_data_checks_differences_sorted: >
-    Tane: "sort the differences into kinds, reading only, GEN first. Apply
+    the owner: "sort the differences into kinds, reading only, GEN first. Apply
     the materiality rule; fixes above the line go into the lab's tables for
     Phase 2, each recorded before it is made." How it is read, and what is
     found, are in research/CHANGELOG.md and in registry/phase-1.yaml: they
     are the lab's data, not this test's result.
 
-# Added 14 Dec 2026, 9:36am NZ (from the clock), on Tane's rulings on the
+# Added 14 Dec 2026, 9:36am NZ (from the clock), on the owner's rulings on the
 # audit of Phase 1 (research/reports/01a-phase-1-audit.md; research/
 # CHANGELOG.md, 2026-12-14, "SESSION A, 9:07am"). Nothing above is edited.
 # What must be done before or for the one lockbox run of Phase 3. Items are
 # added here, dated; none is removed or reworded.
 phase_3_list:
   the_returns_door_and_a_new_pull: >
-    Tane, 14 Dec 2026 (1.1): "Recorded for Phase 3: a new pull re-bases
+    the owner, 14 Dec 2026 (1.1): "Recorded for Phase 3: a new pull re-bases
     every adjusted close, so before the lockbox run either the door moves to
     events or every ruled table is checked again on the new pull." The door
     reads Alpaca's fully adjusted closes as pulled on 4 Dec 2026, with the
@@ -2265,7 +2265,7 @@ phase_3_list:
     every adjusted close, and each ruled table holds steps measured on the
     pull of 4 Dec.
   the_lockbox_run_needs_a_code_change: >
-    Tane, 14 Dec 2026 (6.10): "Recorded for Phase 3: the lockbox run needs a
+    the owner, 14 Dec 2026 (6.10): "Recorded for Phase 3: the lockbox run needs a
     code change first." As built, the harness refuses any feature but the
     existing score's own under every purpose but "new_feature", "lockbox"
     included (research/lab/harness.py; tests/research/
@@ -2273,13 +2273,13 @@ phase_3_list:
     month (research/lab/controls.py), though four places describe a lockbox
     mode for a new feature (report 01a, 6.10).
   the_freeze_in_one_place: >
-    Tane, 14 Dec 2026 (4.1, 6.7): "Under "new_feature" any freeze is
+    the owner, 14 Dec 2026 (4.1, 6.7): "Under "new_feature" any freeze is
     refused, at the returns door and in the harness, until Phase 3 records
     one in one place, read as the 2016-2021 lock reads its result." Phase 3
     records the freeze in that one place, and the code reads it from there.
     The refusal is built in session B1.
   tier_b_reason_read_at_promotion: >
-    Added 14 Dec 2026, session B1. Tane, 14 Dec 2026 (report 01a, 6.15):
+    Added 14 Dec 2026, session B1. The owner, 14 Dec 2026 (report 01a, 6.15):
     "Tier B's registered reason is read at promotion: on the Phase 3 list."
     No code reads a Tier B entry's reason, registered before its run, for
     the S&P 400 (PROGRAM.md Section 6.4); it is read when an entry is put

@@ -2,8 +2,8 @@
 The two locks (plan task 2.3; registry phase-1.yaml, P1-G5 and P1-G6).
 
 1. The lockbox. A new feature gets no return entered from June 2024 on, unless
-   the lead runs in lockbox mode with Tane's approval (PROGRAM.md Section 6.3).
-2. The pre-September-2021 lock (Tane, 4 Dec 2026). Nothing gets a return whose
+   the lead runs in lockbox mode with the owner's approval (PROGRAM.md Section 6.3).
+2. The pre-September-2021 lock (the owner, 4 Dec 2026). Nothing gets a return whose
    holding period starts before 1 September 2021 until the one-time 2016-2021
    test, WS00-H2016, has a recorded result. That test's own run is the only
    thing let through. A registry that cannot be read means locked.
@@ -137,13 +137,13 @@ def test_the_existing_score_and_lockbox_mode_are_let_into_the_lockbox(tmp_path):
     locks.check_entry(IN_LOCKBOX, universe="sp500", purpose="lockbox", registry=registry)
 
 
-# THE FREEZE (Tane, 14 Dec 2026, his ruling 4.1 and 6.7 on report 01a): "Under "new_feature" any freeze is refused, at
+# THE FREEZE (the owner, 14 Dec 2026, his ruling 4.1 and 6.7 on report 01a): "Under "new_feature" any freeze is refused, at
 # the returns door and in the harness, until Phase 3 records one in one place, read as the 2016-2021 lock reads its
 # result." Until that day this test asserted the opening as designed for Phase 3: a freeze passed by hand made a lockbox
 # month "live" for a new feature. It was changed first, and seen to fail.
 
 #
-# READ ONLY FROM A COMMITTED FILE (Tane, 20 Dec 2026, his ruling 2f on report 01c): "the freeze is read only from a file git
+# READ ONLY FROM A COMMITTED FILE (the owner, 20 Dec 2026, his ruling 2f on report 01c): "the freeze is read only from a file git
 # shows committed and unchanged." So the made-up record is committed in a git repository of the test's own.
 
 def _freeze_record(tmp_path: Path, freeze: str | None, *, entry_id: str = "P3-FREEZE", commit: bool = True) -> Path:
@@ -268,7 +268,7 @@ def test_the_one_place_phase_3_records_the_freeze_holds_none_today():
 @pytest.mark.parametrize("recorded", [None, "2027-03"])
 def test_the_refusal_of_a_freeze_can_be_pasted_into_a_workstreams_log(tmp_path, monkeypatch, recorded):
     """1.14 of report 01c: the message named the freeze's file and entry, and a workstream that pasted it into its own log
-    failed the freeze scan. "the freeze's message says "the freeze's recorded place"" (Tane, 20 Dec 2026, his ruling 2j)."""
+    failed the freeze scan. "the freeze's message says "the freeze's recorded place"" (the owner, 20 Dec 2026, his ruling 2j)."""
     from research.lab import rule_scan
 
     monkeypatch.setattr(locks, "FREEZE_RECORD", _freeze_record(tmp_path, recorded))

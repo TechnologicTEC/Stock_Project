@@ -4,7 +4,7 @@ series twice (found 8 Dec 2026 on Aimco's special dividend of 3 November 2020:
 one dividend of 8.20 by its filing, two rows in the list, and a step in the
 series of one dividend's squared).
 
-Tane, 8 Dec 2026, that night: "where Alpaca's list holds one dividend twice,
+The owner, 8 Dec 2026, that night: "where Alpaca's list holds one dividend twice,
 take it out once. Fix the 25 that read as doubled; put the other 20 through
 the same check and list any it cannot settle."
 """
@@ -74,7 +74,7 @@ def test_the_table_is_read_by_key_and_only_a_row_ruled_fixed_changes_a_series(tm
 
 
 def test_a_row_may_say_how_often_the_series_carries_the_dividend_where_that_is_not_the_rows_listed(tmp_path):
-    """Tane, 11 Dec 2026: "every real dividend is taken out exactly once, whatever doubled it." DHC's
+    """The owner, 11 Dec 2026: "every real dividend is taken out exactly once, whatever doubled it." DHC's
     dividend of 26 July 2019 is in the list once and in the series twice."""
     path = tmp_path / "dividends_listed_twice.csv"
     path.write_text("key,symbol,ex_day,rate,rows,the_series_step,reads,fix,why,carried\n"

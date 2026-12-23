@@ -1,5 +1,5 @@
 """THE STEP SCAN OF JANUARY 2016 TO AUGUST 2021. PRICE LEVELS ONLY: NO RETURN.
-(Tane, 8 Dec 2026: "Also run the same step scan on January 2016 to August
+(the owner, 8 Dec 2026: "Also run the same step scan on January 2016 to August
 2021, price levels only (the adjusted close against the as-traded close, no
 return): list every step of 10% or more with nothing in the lists.") Written
 and committed before it is run.

@@ -10,7 +10,7 @@ describes 31 January 2012.
 
 These are the neutral building blocks for measuring what else the filings
 hold. NO RULE IS CHOSEN HERE: which tags, in what order and with what maximum
-age is Tane's decision, made on the measurement
+age is the owner's decision, made on the measurement
 (research/workstreams/phase-1/share_counts_cover.py). The market cap built on
 his rule is task 2.11.
 

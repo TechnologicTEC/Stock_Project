@@ -9,7 +9,7 @@
     "on_pinned_engine": true,
     "sector_classification": "unchanged"
   },
-  "what_this_is": "rule C with Tane's change, measured before it is built; nothing is changed",
+  "what_this_is": "rule C with the owner's change, measured before it is built; nothing is changed",
   "shell_under_shares": 100000,
   "name_months_with_a_count_today": 110450,
   "what_must_hold": {

@@ -1,4 +1,4 @@
-"""First Financial's kind, counted (Tane, 7 Dec 2026: "First Financial's
+"""First Financial's kind, counted (the owner, 7 Dec 2026: "First Financial's
 kind: count it before WS00-H2016"). A COUNT; nothing is fixed. Written and
 committed before it is run.
 

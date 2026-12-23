@@ -1,5 +1,5 @@
 """Does the share count follow each factor in the split lists? (registry
-phase-1.yaml, P1-C2; Tane, 7 Dec 2026.) A COUNT for him to rule on. NOTHING
+phase-1.yaml, P1-C2; the owner, 7 Dec 2026.) A COUNT for him to rule on. NOTHING
 IS FIXED HERE and no table is written. Written and committed before it is
 run.
 
@@ -25,7 +25,7 @@ WHAT IT DOES, by the rule fixed in the registry before any count was read
   4. THE SELF-CHECK, fixed beforehand: Community Health (CYH, 2 May 2016) and
      Arconic (ARNC, 1 April 2020) must both come out DOES NOT FOLLOW. If
      either does not, the script says so and STOPS WITHOUT A RESULT.
-  5. THE OPPOSITE FAULT (Tane's addition): share counts that jump by a
+  5. THE OPPOSITE FAULT (the owner's addition): share counts that jump by a
      split-like ratio (2, 3, 4, 5, 10 or their inverses) with no listed event
      within 200 days. Every company number a key had in a member month, each
      source on its own, only jumps whose later count describes a day from the

@@ -1,6 +1,6 @@
 """Gate P1-G2, the half that waited for the lock: the S&P 400's Phase 0
 baseline on all 60 months. Run exactly as registered
-(research/registry/phase-1.yaml, P1-G2, the addition of 5 Dec 2026, Tane's):
+(research/registry/phase-1.yaml, P1-G2, the addition of 5 Dec 2026, the owner's):
 "After WS00-H2016's result is recorded, the 60-month figure, +0.0226 (t
 1.66), is reproduced as written above, and both are reported." Written and
 committed before it is run.

@@ -1,4 +1,4 @@
-"""SPY's series as a run is handed it, after Tane's rulings of 12 Dec 2026, session 4 (research.lab.spy):
+"""SPY's series as a run is handed it, after the owner's rulings of 12 Dec 2026, session 4 (research.lab.spy):
 "take the two out by a ruled table that cites the record, as members' days are"; "20 March 2026: a known limit, named
 in the result"; "The check: add that every full calendar year from 2016 to 2025 has four ex-dates, one in each of
 March, June, September and December. Any new result goes in a new file: pull_spy.json is not written over."
@@ -55,20 +55,20 @@ def _step(raw: dict, adjusted: dict, ex) -> float:
 def test_the_table_of_rulings_is_read_with_the_record_each_row_cites(tmp_path):
     path = tmp_path / "rulings.csv"
     path.write_text(HEAD + '2016-03-18,1.049604,take out once,,"State Street\'s file, row for 03/18/2016"\n'
-                           '2026-03-20,1.796999,known limit,1.0027699567673485,"Tane, 12 Dec 2026"\n', encoding="utf-8")
+                           '2026-03-20,1.796999,known limit,1.0027699567673485,"the owner, 12 Dec 2026"\n', encoding="utf-8")
 
     assert spy.read_rulings(path) == [
         {"ex_date": date(2016, 3, 18), "amount": 1.049604, "ruling": spy.TAKE_OUT, "the_series_step": None,
          "cites": "State Street's file, row for 03/18/2016"},
         {"ex_date": date(2026, 3, 20), "amount": 1.796999, "ruling": spy.KNOWN_LIMIT, "the_series_step": 1.0027699567673485,
-         "cites": "Tane, 12 Dec 2026"}]
+         "cites": "the owner, 12 Dec 2026"}]
 
 
 @pytest.mark.parametrize("row, says", [
     ("2016-03-18,1.0,patch it,,the record\n", "not one this reader knows"),
     ("2016-03-18,1.0,take out once,,\n", "cites nothing"),
     ("2016-03-18,1.0,take out once,,the record\n2016-03-18,1.0,take out once,,the record\n", "twice"),
-    ("2026-03-20,1.0,known limit,,Tane\n", "the step that was measured"),
+    ("2026-03-20,1.0,known limit,,the owner\n", "the step that was measured"),
     ("2016-03-18,1.0,take out once,1.005,the record\n", "has no step"),
     ("2016-03-18,0,take out once,,the record\n", "above zero"),
 ])
@@ -171,7 +171,7 @@ def test_a_day_ruled_a_known_limit_is_named_in_the_result_and_held_to_what_was_m
     measured = _step(raw, came, JUNE)
 
     not_ruled = _handed(raw, came, listed, [])
-    ruled = _handed(raw, came, listed, [_ruling(JUNE, spy.KNOWN_LIMIT, step=measured, cites="Tane: a known limit")])
+    ruled = _handed(raw, came, listed, [_ruling(JUNE, spy.KNOWN_LIMIT, step=measured, cites="the owner: a known limit")])
     another_gap = _handed(raw, came, listed, [_ruling(JUNE, spy.KNOWN_LIMIT, step=measured * 1.0002)])
 
     assert not_ruled["passes"] is False and [row["ex_date"] for row in not_ruled["c_every_listed_dividend_is_taken_out_once"]["not_once"]] == ["2016-06-17"]
@@ -179,7 +179,7 @@ def test_a_day_ruled_a_known_limit_is_named_in_the_result_and_held_to_what_was_m
     assert ruled["passes"] is True and part["passes"] is True and part["not_once"] == []
     assert len(part["known_limits"]) == 1
     named = part["known_limits"][0]
-    assert (named["ex_date"], named["listed"], named["ruling"]) == ("2016-06-17", RATE, "Tane: a known limit")
+    assert (named["ex_date"], named["listed"], named["ruling"]) == ("2016-06-17", RATE, "the owner: a known limit")
     assert named["the_series_takes_out"] == pytest.approx(1.05, abs=0.02) and named["gap_in_dollars"] == pytest.approx(0.05, abs=0.02)
     assert named["gap_as_a_share_of_the_price"] == pytest.approx(0.05 / 200, rel=0.5) and named["the_step"] == measured
     assert another_gap["passes"] is False                                         # the same day with another gap is not the ruled one

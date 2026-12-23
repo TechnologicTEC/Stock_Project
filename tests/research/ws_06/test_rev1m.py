@@ -64,7 +64,7 @@ def test_only_the_two_month_ends_are_read(tmp_path):
     assert _june(_panel(tmp_path, {"AAA": _bars(wild)}, june=["AAA"])).to_dict() == pytest.approx({"AAA": -0.10})
 
 
-# --- the three cases Tane asked for, 23 Dec 2026 -------------------------------------------------------
+# --- the three cases the owner asked for, 23 Dec 2026 -------------------------------------------------------
 
 def test_a_split_inside_the_month_is_not_a_fall(tmp_path):
     # Four for one on 16 May: 400 as traded at the end of April is 100 on today's shares, and it ends May at 110.

@@ -1,4 +1,4 @@
-"""Gate P1-G8: THE PLACEBO BAR, CHECKED ON FRESH NOISE (Tane, 8 Dec 2026: "Check
+"""Gate P1-G8: THE PLACEBO BAR, CHECKED ON FRESH NOISE (the owner, 8 Dec 2026: "Check
 it first in a new gate, P1-G8, registered before any number is drawn, with a
 new seed, on the validation months: the noise bar from 4,000 sticky features,
 then 400 fresh sticky and 400 fresh plain features against both bars.

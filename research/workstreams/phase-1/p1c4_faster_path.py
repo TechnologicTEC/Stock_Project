@@ -1,7 +1,7 @@
 """Gate check P1-C4: the faster path gives the exact path's figures. Run
 exactly as registered (research/registry/phase-1.yaml,
 checks_added_11_dec_2026_night; research/CHANGELOG.md, 11 Dec 2026, "(e) THE
-LIST"). Written and committed before it is run. Tane, 11 Dec 2026: "Build a
+LIST"). Written and committed before it is run. The owner, 11 Dec 2026: "Build a
 faster path and prove it gives the same results as the exact path on a check
 registered before it runs; then use it."
 

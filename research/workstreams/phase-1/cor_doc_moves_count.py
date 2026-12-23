@@ -1,5 +1,5 @@
 """WHAT MOVES when CoreSite Realty and Physicians Realty Trust get keys of
-their own (Tane, 11 Dec 2026: "Two new keys for CoreSite Realty and
+their own (the owner, 11 Dec 2026: "Two new keys for CoreSite Realty and
 Physicians Realty Trust ... Record before any change; count what moves.").
 Written and committed BEFORE the membership and the universe table are built
 again. It only compares tables: the ones kept from before the change with

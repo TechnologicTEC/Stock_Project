@@ -1,5 +1,5 @@
 """SPY's series as a run is handed it, checked, and the result written to a
-NEW file. Tane, 12 Dec 2026, session 4: "take the two out by a ruled table
+NEW file. The owner, 12 Dec 2026, session 4: "take the two out by a ruled table
 that cites the record, as members' days are"; "20 March 2026: a known limit,
 named in the result"; "The check: add that every full calendar year from 2016
 to 2025 has four ex-dates, one in each of March, June, September and

@@ -1,5 +1,5 @@
 """
-What two spliced price series did to the Phase 0 ICs (Tane, 3 Dec 2026).
+What two spliced price series did to the Phase 0 ICs (the owner, 3 Dec 2026).
 
 The identity re-check (past_members_series_check.py) found two past members
 whose saved bars run on, after the company left, as the company that absorbed

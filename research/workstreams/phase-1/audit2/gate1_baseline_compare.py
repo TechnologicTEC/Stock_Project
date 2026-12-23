@@ -1,7 +1,7 @@
 """Gate 1, run 1: the new baseline file held against the saved one, value by value. WRITTEN AND COMMITTED BEFORE THE NEW
 FILE EXISTS; the rule is not changed after it does.
 
-THE RULE, his words (Tane, 22 Dec 2026): "compared value by value with the saved one. Only the commit stamp, and fields
+THE RULE, his words (the owner, 22 Dec 2026): "compared value by value with the saved one. Only the commit stamp, and fields
 the code has added since, may differ. Name each one."
 
   the commit stamp        run/repo_commit, and nothing else: part 3's own STAMP (part3_compare.py)

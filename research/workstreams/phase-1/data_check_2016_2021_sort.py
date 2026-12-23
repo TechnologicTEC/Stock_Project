@@ -1,5 +1,5 @@
 """The differences the data check of WS00-H2016 found, SORTED INTO KINDS.
-READING ONLY. NOTHING IS FIXED. (Tane, 10 Dec 2026, after the result: "look
+READING ONLY. NOTHING IS FIXED. (the owner, 10 Dec 2026, after the result: "look
 into them, as data quality for Phase 2 (its discovery months are 2016 to
 October 2021), not to revisit the test. Record first, before reading
 anything: nothing found changes WS00-H2016's result; it stands as recorded,
@@ -49,7 +49,7 @@ is the set of what its days read, leaving "agree" out; a hold with no such
 day is "NO ONE DAY: the gap is spread over the hold".
 
 WHAT IS WRITTEN BESIDE EACH DAY THAT DOES NOT AGREE, for the materiality rule
-(Tane, 8 Dec 2026; the size is read from price levels, never from a return):
+(the owner, 8 Dec 2026; the size is read from price levels, never from a return):
 how far the two steps are apart, in percent of the listed step
 (100 * |series step / listed step - 1|), and how many differing member holds
 contain the day. Which of the two is right is NOT said here: that needs a

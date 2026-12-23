@@ -234,7 +234,7 @@ def test_a_quarter_with_no_dividend_needs_no_step():
     assert got == {"matched": [], "missing": [], "too_small_to_judge": [], "not_in_the_filings": []}
 
 
-# --- a period cannot borrow another period's step (Tane, 4 Dec 2026) ------------------------------
+# --- a period cannot borrow another period's step (the owner, 4 Dec 2026) ------------------------------
 
 def test_a_quarter_cannot_take_the_next_quarters_step_to_make_up_its_total():
     # The fault that hid Cracker Barrel's 2016 and 2018 fourth quarters. The filings give 4.40 for the

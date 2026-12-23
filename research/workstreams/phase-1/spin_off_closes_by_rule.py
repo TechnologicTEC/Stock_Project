@@ -1,4 +1,4 @@
-"""The closes Tane's two rules of 8 Dec 2026 need, the engine's factor from
+"""The closes the owner's two rules of 8 Dec 2026 need, the engine's factor from
 each, and its comparison with the series' own. Written and committed before
 it is run. Registered first: research/registry/phase-1.yaml,
 decisions_added_8_dec_2026_evening (bars_before_the_listed_day,
@@ -15,7 +15,7 @@ That applies to PKY, BHF, DOW and Emergent's Aptevo."
   EBS   1 August 2016    Aptevo (APVO), 1 for 2
   HSIC  8 February 2019  Covetrus (CVET), "approximately 0.4": a new listing
         whose rate is an expectation to one figure (read 8 Dec). Its close
-        is asked so that Tane has the figure. Its row is NOT moved by this.
+        is asked so that the owner has the figure. Its row is NOT moved by this.
 
 RULE 7, A COMPANY THAT ALREADY TRADES IS HANDED OUT. "its close on the
 distribution day times the cited shares per parent share."
@@ -59,7 +59,7 @@ traded on the day, the parent's from the lab's own file.
 THE COMPARISON, as registered on 8 Dec (how_a_spin_offs_factor_is_compared):
 the engine's factor times the table's listed factor is 1 where the two
 agree. THE GAP is its distance from 1. A GAP THAT READS 5.5% OR MORE to one
-decimal place is NOT TAKEN ON TRUST (Tane on PKY: "a 5.5% gap is too big to
+decimal place is NOT TAKEN ON TRUST (the owner on PKY: "a 5.5% gap is too big to
 take on trust"; the lead's reading, written before any of these closes was
 read): that row is not moved and is brought to him. Emergent's listed factor
 (0.5) was ruled a false one on 7 Dec, so there is no series' own factor to
@@ -222,7 +222,7 @@ def main() -> int:
                     "query": "StockBarsRequest(adjustment=raw, 30 days before the day to 7 or 14 days after, asof the later day)"}
                    for path in sorted(folder.glob("*.json")) if path.name != manifest.MANIFEST]
         recorded = manifest.record(folder, pulled_at=datetime.now(timezone.utc),
-                                   source="Alpaca daily bars as traded, read only, for the closes Tane's rules of 8 Dec 2026 need (a second answer "
+                                   source="Alpaca daily bars as traded, read only, for the closes the owner's rules of 8 Dec 2026 need (a second answer "
                                           "for a new company with bars before its listed day; the bar of a company that already traded), by "
                                           "research/workstreams/phase-1/spin_off_closes_by_rule.py",
                                    entries=entries)

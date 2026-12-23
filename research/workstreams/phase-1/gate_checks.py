@@ -26,7 +26,7 @@ FOR ALL SEVEN
 - A pass is the registered `pass_if` and nothing else. What is "said beside"
   a gate has no pass mark.
 
-P1-G1, the stored monthly validation. On Gate 2b's inputs as they are (Tane,
+P1-G1, the stored monthly validation. On Gate 2b's inputs as they are (the owner,
 8 Dec 2026): research.lab.loader.Platform over the bars the scratch store
 holds under "alpaca" (loader.stored_bars, which cannot fetch) for each index's
 span, 260 days before its stored window to 91 days after it and never past
@@ -143,7 +143,7 @@ the boundary rule, on the monthly step of 21.
   pass.
   BOTH t's ARE JUDGED AGAINST STUDENT'S t at the effective number of
   independent dates less one (the dates at 21 days; the dates times 21 / 63
-  at 63 days), two-sided 5% (Tane, 7 Dec 2026, statistics_readings_accepted).
+  at 63 days), two-sided 5% (the owner, 7 Dec 2026, statistics_readings_accepted).
   The Newey-West lag is 0 at 21 days, where it is the platform's t, and 2 at
   63.
   "Four counts in all. At 63 days each count is given for the platform's t
@@ -151,7 +151,7 @@ the boundary rule, on the monthly step of 21.
   days by the platform's t, and plain and sticky at 63 days by each t.
   PASS, as registered: every one of the six is inside 12 to 29. Written in
   the registry beforehand: at 63 days the plain features may land under 12.
-  If one does, the gate does not pass by its rule and it is brought to Tane
+  If one does, the gate does not pass by its rule and it is brought to the owner
   with that note. The seed is not changed and nothing is drawn again.
 
     RESEARCH_DATA_ROOT=<the data folder> python research/workstreams/phase-1/gate_checks.py
@@ -378,7 +378,7 @@ def g1(today: date) -> dict:
         frame = pd.DataFrame(rows)
         points = frame[(frame["status"] == rebuild.SCORED) & frame["ret"].notna()]
         ics = stats.ic_by_date(points.rename(columns={"score": "value"}))
-        # bar="engine" was added on 8 Dec 2026, after this script ran (Tane: "P1-G1 keeps the engine's function, since it
+        # bar="engine" was added on 8 Dec 2026, after this script ran (the owner: "P1-G1 keeps the engine's function, since it
         # copies production"): the lab's own bar became the exact Student's t that day, and this keeps what P1-G1 ran with.
         summary = stats.summarise(ics, step=STEP_DAYS, horizon=HORIZON_DAYS, bar="engine")
         gap ={"mean_ic": summary["mean"] - STORED[index]["mean_ic"], "t": summary["t"] - STORED[index]["t"]}

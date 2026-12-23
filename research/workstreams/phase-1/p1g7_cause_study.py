@@ -1,4 +1,4 @@
-"""The cause of gate P1-G7's result, looked for on made-up noise (Tane, 8 Dec
+"""The cause of gate P1-G7's result, looked for on made-up noise (the owner, 8 Dec
 2026: "look for the cause on made-up noise. Use its own seed ... Change no
 rule. ... Bring me the counts and STOP. I choose the remedy"). Written and
 committed before it is run.

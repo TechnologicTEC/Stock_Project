@@ -1,5 +1,5 @@
 """Noise on the REAL returns, 4,000 features of each kind: A MEASUREMENT, NOT A
-GATE (Tane, 8 Dec 2026: "Yes, as a measurement, not a gate: 4,000 sticky and
+GATE (the owner, 8 Dec 2026: "Yes, as a measurement, not a gate: 4,000 sticky and
 4,000 plain noise features on a new seed, on the real returns, at 21 trading
 days (and at 63 and 126 with the remedy). No pass range. Written down first:
 report the share clearing the bar with its 95% interval, and the t that 5% of

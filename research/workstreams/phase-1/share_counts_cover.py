@@ -1,9 +1,9 @@
 """What would other filing tags and a maximum age cover? (Plan task 2.10;
 registry phase_1_plan_items, market_cap_share_count: "market cap is computed
-from a share count dated at the as-of date". Then STOP: Tane picks the rule.)
+from a share count dated at the as-of date". Then STOP: the owner picks the rule.)
 
 A MEASUREMENT, NOT A RULE. Nothing here is chosen. It shows what each choice
-would cover so that Tane can choose. Written and committed before it is run.
+would cover so that the owner can choose. Written and committed before it is run.
 
 WHAT IS READ: the members lists and the saved SEC company-facts files. NO
 PRICE and NO RETURN is read, and no score is computed, for any date. A share
@@ -300,7 +300,7 @@ def main() -> int:
 
     companies = len([c for c in series_cache.values() if c is not None])
     out = {"run": engine_pin.stamp(),
-           "what_this_is": "a measurement for Tane's choice of the share-count rule; no rule is chosen; no price, return "
+           "what_this_is": "a measurement for the owner's choice of the share-count rule; no rule is chosen; no price, return "
                            "or score was read",
            "name_dates": dict(total), "companies_with_a_facts_file": companies,
            "names": len(names_seen),

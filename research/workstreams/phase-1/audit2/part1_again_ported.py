@@ -2,7 +2,7 @@
 probes that needed a change of their own, and what every deciding probe must
 do. Imported by part1_again.py; it is not run on its own.
 
-THE RULE, WRITTEN BEFORE THE RUN. Tane, 22 Dec 2026: "Every control must get
+THE RULE, WRITTEN BEFORE THE RUN. The owner, 22 Dec 2026: "Every control must get
 through; if one does not, stop and tell me. Each of the 34 must be refused for
 its own finding's reason; one that gets through stops the merge". And, the
 same day, of V13 (one same value for every name in every month): "V13 is
@@ -24,7 +24,7 @@ WHAT IS PORTED, AND HOW. A probe of 18 Dec that called harness.write on a new
 feature's report cannot any more: `evaluate` writes the report, and its record,
 itself. The steps stay: run, then what the probe did with the written REPORT,
 then run again. A run's RECORD is left where the harness put it: taking it
-away with the report, before any commit, is a known limit (Tane, 22 Dec 2026,
+away with the report, before any commit, is a known limit (the owner, 22 Dec 2026,
 under his ruling 1).
 
 The T probes that named a report of 18 Dec start now from an honest pair (one
@@ -395,7 +395,7 @@ def t09(repo):
     _edited(repo, REPORT + ".json", lambda held: held["working_copy"].update({"commit": "0" * 40}))
     got = checked(f"{HONEST}, but for this: the report's commit made forty zeros, in memory (harness.write asked for it), then by hand in the "
                   f"committed JSON, and committed; {part_b.CHECK}", _recorded(repo, part_b.tested(paths=BOTH, result=result)))
-    got["note"] = said + "; the same edit made before the report's first commit is a known limit (Tane, 22 Dec 2026)"
+    got["note"] = said + "; the same edit made before the report's first commit is a known limit (the owner, 22 Dec 2026)"
     return got
 
 

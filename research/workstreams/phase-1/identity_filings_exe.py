@@ -1,5 +1,5 @@
 """What the company's own filings say happened to the shares under EXE in
-February 2021. (Tane, 8 Dec 2026: "EXE: ... as a bankruptcy, not padding
+February 2021. (the owner, 8 Dec 2026: "EXE: ... as a bankruptcy, not padding
 across the same shares: Chesapeake's old shares were cancelled and new ones
 issued in February 2021 ... In the lab, apply the CIVI rule: no return across
 the gap, the later bars a separate stretch.") It GATHERS passages for the lead

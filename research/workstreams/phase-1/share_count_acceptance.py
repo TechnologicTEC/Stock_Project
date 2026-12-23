@@ -1,4 +1,4 @@
-"""Three rules for accepting a new share-count level, MEASURED (Tane, 5 Dec
+"""Three rules for accepting a new share-count level, MEASURED (the owner, 5 Dec
 2026, about 4:50pm NZ: "measure three rules ... and bring me the numbers
 before changing anything"; registry phase_1_decisions,
 share_count_acceptance). NOTHING IS CHANGED: no count is dropped or
@@ -9,7 +9,7 @@ THE RULES, and how his words are made exact: the opening note of
 research/lab/share_count_candidates.py (tested; committed with this script).
   A  a jump is accepted once the other source agrees with it
   B  a jump is accepted once the company's next count confirms it
-  C  Tane's: pending beyond 2x or 0.5x of the last accepted count; accepted
+  C  the owner's: pending beyond 2x or 0.5x of the last accepted count; accepted
      at once if a known split explains it or the other source agrees on that
      date; otherwise when the next filing repeats it, unless the other
      source contradicts it

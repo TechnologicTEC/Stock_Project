@@ -85,7 +85,7 @@ def test_the_snapshot_is_given_only_the_database_role_and_its_own_token():
 
 
 def test_a_hand_run_can_accept_a_smaller_count_without_a_token_on_the_pc():
-    """The "Run workflow" button takes `allow_smaller` (Tane, 10 Dec 2026) and the
+    """The "Run workflow" button takes `allow_smaller` (the owner, 10 Dec 2026) and the
     job reads it as SNAPSHOT_ALLOW_SMALLER. Optional and blank by default, so the
     timer's runs and the schedule's pass nothing."""
     text = SNAPSHOT.read_text(encoding="utf-8")
@@ -106,7 +106,7 @@ def test_the_snapshot_installs_only_what_it_imports():
 
 
 # --------------------------------------------------------------------------
-# The test run (.github/workflows/tests.yml; Tane, 22 Dec 2026): the whole
+# The test run (.github/workflows/tests.yml; the owner, 22 Dec 2026): the whole
 # suite on every pull request and on a push to main. It runs whatever code a
 # pull request holds, so it is given nothing: no secret, and a read-only token.
 # --------------------------------------------------------------------------

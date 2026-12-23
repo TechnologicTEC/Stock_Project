@@ -1,5 +1,5 @@
 """
-The placebo bar (Tane, 8 Dec 2026; registry phase-1.yaml,
+The placebo bar (the owner, 8 Dec 2026; registry phase-1.yaml,
 decisions_added_8_dec_2026_evening and gate P1-G8).
 
 On the 2021-24 history 7.25% of sticky noise features clear the Student's
@@ -157,7 +157,7 @@ def test_a_hold_that_gets_no_verdict_has_no_noise_bar_to_make():
         placebo.sticky_ts(77, LABELS, MEMBERS, _table(), first_month="2023-01", step=21, horizon=252, blocks=1, block=2)
 
 
-# --- the faster path (Tane, 11 Dec 2026: "Build a faster path and prove it gives the same results as the exact path") ---
+# --- the faster path (the owner, 11 Dec 2026: "Build a faster path and prove it gives the same results as the exact path") ---
 # The exact path is the harness's own functions, one feature at a time. The faster path ranks every feature of a
 # block at once. These tests hold the one to the other on made-up numbers; gate check P1-C4 does it on the real ones.
 

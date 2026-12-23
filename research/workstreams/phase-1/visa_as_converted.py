@@ -1,4 +1,4 @@
-"""Visa's own as-converted share total, read from each of its reports (Tane,
+"""Visa's own as-converted share total, read from each of its reports (the owner,
 5 Dec 2026: "Visa: use the company's own as-converted total", and at about
 6:10pm NZ: "read Visa's as-converted totals from its ~44 reports"). Written
 before any call.

@@ -1,5 +1,5 @@
 """
-SEC company numbers for names that left an index before 2021 (Tane, 4 Dec 2026).
+SEC company numbers for names that left an index before 2021 (the owner, 4 Dec 2026).
 
 SEC has no dated ticker lists before 2021, and the current ticker file is no
 guide to dead companies or reused tickers. So a name is matched by COMPANY NAME,
@@ -261,7 +261,7 @@ def test_a_company_number_given_to_two_names_is_set_aside_for_both():
 # --- which company a key was on a day (5 Dec 2026) ---------------------------------------------
 #
 # Exxon's number today (0002115436, a new holding company) first reported on 3 August 2026. Before
-# that the company under XOM was 0000034088. A wrong company number is a data error (Tane).
+# that the company under XOM was 0000034088. A wrong company number is a data error (the owner).
 
 EXXON_TODAY, EXXON_BEFORE = "0002115436", "0000034088"
 TODAY = {"XOM": EXXON_TODAY, "AAPL": "0000320193"}
@@ -311,7 +311,7 @@ def test_two_rows_that_name_different_companies_for_one_day_are_an_error_not_a_c
 
 # --- a key with TWO companies in the lists, one after the other (NWE, 8 Dec 2026) -------------------
 #
-# Tane: "NWE: 0000073088 to 1 October 2023, 0001993004 from 2 October 2023". October 2023 is scored on
+# The owner: "NWE: 0000073088 to 1 October 2023, 0001993004 from 2 October 2023". October 2023 is scored on
 # Friday 29 September and entered on Monday 2 October, the successor's first day, so both rows cover
 # it. What was public on the score day is the earlier company's (the rule the Exxon test above holds),
 # so of two rows that cover a month the one whose own days hold the SCORE day is the company.
@@ -364,10 +364,10 @@ def test_the_earlier_companies_are_read_from_several_lists_together(tmp_path):
     assert got["XOM"][0]["cik"] == "0000034088" and got["SKYD"][0]["last_day"] == "2021-08-31"
 
 
-# --- whose filings stand for a key in a month (Tane, 5 Dec 2026) -------------------------------
+# --- whose filings stand for a key in a month (the owner, 5 Dec 2026) -------------------------------
 #
 # After a change of number the new company's first reports hold only part of the earlier history.
-# Tane: carry the earlier company's filings across ONLY where the new company's filing shows a
+# The owner: carry the earlier company's filings across ONLY where the new company's filing shows a
 # holding-company reorganisation (successor issuer, one share for one). Never for a merger.
 
 CARRIED = {("XOM", EXXON_BEFORE)}
@@ -397,7 +397,7 @@ def test_a_key_with_no_earlier_company_has_todays_filings_and_an_unknown_key_non
     assert numbers.filings_for("ZZZZ", date(2020, 1, 31), date(2020, 2, 3), TODAY, EARLIER, CARRIED) == []
 
 
-# NorthWestern (Tane, 8 and 10 Dec 2026: "carry on NWE's earlier filings, like APA and Bunge"). The key has NO number today:
+# NorthWestern (the owner, 8 and 10 Dec 2026: "carry on NWE's earlier filings, like APA and Bunge"). The key has NO number today:
 # both its companies are rows of the list of earlier companies, one after the other. The successor's months carry the
 # earlier company's filings, up to that company's last day, when that change is ruled "carried on".
 
@@ -437,7 +437,7 @@ def test_only_the_rows_ruled_carried_on_are_read_as_carried(tmp_path):
     path = tmp_path / "carried_on.csv"
     path.write_text("key,earlier_cik,new_cik,ruling,form,filed,accession,what_the_new_companys_filing_shows\n"
                     "XOM,0000034088,0002115436,carried on,8-K12B,2026-07-01,a,x\n"
-                    "DIS,0001001039,0001744489,for Tane,8-K12B,2019-03-20,b,x\n"
+                    "DIS,0001001039,0001744489,for the owner,8-K12B,2019-03-20,b,x\n"
                     "DD,0000030554,0001666700,not carried on,8-K12B,2017-09-01,c,x\n", encoding="utf-8")
 
     assert numbers.read_carried_on(path) == {("XOM", "0000034088")}

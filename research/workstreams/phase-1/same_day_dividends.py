@@ -1,5 +1,5 @@
 """Where two cash dividends of one share have the same ex-date, does the fully
-adjusted series carry both? (Tane, 4 Dec 2026, after the dividend check found
+adjusted series carry both? (the owner, 4 Dec 2026, after the dividend check found
 Cracker Barrel's July 2017 dividends in the series as one step of 1.21 where
 its filings give 4.70.)
 

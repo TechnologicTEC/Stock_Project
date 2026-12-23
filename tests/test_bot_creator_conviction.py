@@ -204,7 +204,7 @@ def test_the_clock_inputs_come_from_the_journal_and_the_mention_tables():
 
 
 # --------------------------------------------------------------------------
-# The clock — Tane's rule, 28 Sep 2026
+# The clock — the owner's rule, 28 Sep 2026
 # --------------------------------------------------------------------------
 
 def test_a_new_position_starts_with_thirty_days():
@@ -238,7 +238,7 @@ def test_an_unknown_stance_adds_nothing():
     assert c.days_left(TODAY) == 5
 
 
-def test_tanes_example_five_then_fifteen_then_twenty_five_then_capped_at_thirty():
+def test_the_owners_example_five_then_fifteen_then_twenty_five_then_capped_at_thirty():
     """'If it has 5 days left but is mentioned then it now has 15 days left. And
     if its mentioned again it will be 25 days. This is up to the maximum of 30.'"""
     bought = _at(25)                                    # 5 days left today
@@ -459,7 +459,7 @@ def test_the_names_this_rule_actually_picks_all_clear_the_liquidity_floors():
 # --------------------------------------------------------------------------
 
 def test_the_newest_mention_is_bought_first_over_a_stronger_older_case():
-    """Tane's call: the latest mention, not the biggest tally."""
+    """The owner's call: the latest mention, not the biggest tally."""
     board = [_entry("STRONG", bullish=9, days_ago=10), _entry("NEWER", bullish=3, days_ago=1)]
     assert _tickers(cc.build(_ctx(board, slots=1))) == ["NEWER"]
 
@@ -603,7 +603,7 @@ def test_prepare_holdings_reads_the_clock_without_pricing_the_queue():
 
 
 # --------------------------------------------------------------------------
-# The one-off trim, from 27 Oct 2026 (Tane's call). Four names bought at 1/4 of
+# The one-off trim, from 27 Oct 2026 (the owner's call). Four names bought at 1/4 of
 # the account before slots went to eight sat at ~$2,000-2,800 each with cash at
 # -$314, so every qualifying name was refused for cash on every run. Each
 # position bought before the window is cut to the 1/8 size once.

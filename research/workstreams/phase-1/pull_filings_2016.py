@@ -1,5 +1,5 @@
 """SEC filings (XBRL company facts) for the new names whose company number was
-matched (plan task 2.8; approved by Tane on 4 Dec 2026).
+matched (plan task 2.8; approved by the owner on 4 Dec 2026).
 
 One file per company, saved once under
 research/data/raw/edgar_phase1/companyfacts/ and never asked for again, through

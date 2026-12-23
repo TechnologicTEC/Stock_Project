@@ -1,4 +1,4 @@
-"""Tane's ruling on names with more than one class of share (5 Dec 2026),
+"""The owner's ruling on names with more than one class of share (5 Dec 2026),
 written out name by name as share_class_rulings.csv from the measurement
 (results/share_classes_cover.json):
 
@@ -44,7 +44,7 @@ BY_HAND = {
           "Its quarterly report filed 2026-07-29 (0001403161-26-000104), Note 11, 'As-converted class A common stock', gives the "
           "'Conversion Rate Into Class A Common Stock' at 30 June 2026: class B-1 1.5445, class B-2 1.5014, class B-3 1.4953, "
           "class C 4.0000. THE RATES CHANGE: the same table gives 1.5549 for class B-1 at 30 September 2025. So each report's own "
-          "rates must be used, never one rate for all dates. FOR TANE: the company's own as-converted total (1,880 million) also "
+          "rates must be used, never one rate for all dates. FOR THE OWNER: the company's own as-converted total (1,880 million) also "
           "counts three series of preferred stock (about 10 million as converted, at rates of 100.0000, 0.5830 and 0.7140); the "
           "common classes alone come to about 1,870 million. Whether the preferred is in the count is not decided here."),
 }

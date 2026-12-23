@@ -25,12 +25,12 @@ it is the only first-hand record: both candidate changes failed on the 2021–20
 development years, so neither went on to the holdout.
 
 A possible reading: "looked at twice" counts the two pre-registered changes that
-were *planned* to be tested there. Only Tane can say.
+were *planned* to be tested there. Only the owner can say.
 
 ## What this means for the Phase 1 pre-registration
 
 The status is **not seen, as far as any record shows, but not provable**. Per
-Tane's instruction of 2 Dec 2026, the one-time 2016–2021 test will be registered
+the owner's instruction of 2 Dec 2026, the one-time 2016–2021 test will be registered
 as "may have been seen": a pass counts as supporting evidence, not a clean
 holdout, and live forward data stays the decisive test.
 

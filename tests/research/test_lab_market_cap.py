@@ -1,6 +1,6 @@
 """
 The lab's market cap on a day (plan task 2.11; registry phase_1_decisions,
-share_count_rule: Tane's rule of 5 Dec 2026).
+share_count_rule: the owner's rule of 5 Dec 2026).
 
 The share count is the newer of the cover-page count and the engine's tag, no
 more than 200 days old, with its source on every row. No fallback: the
@@ -93,7 +93,7 @@ def test_no_close_on_the_day_gives_no_market_cap_and_says_why():
 
 
 def test_there_is_no_fallback_to_an_average():
-    # Tane's condition (within 2% of a real count on 90% of name-dates) was not met: 87.51%.
+    # The owner's condition (within 2% of a real count on 90% of name-dates) was not met: 87.51%.
     assert market_cap.SOURCES == ("cover page", "engine tag")
     assert market_cap.MAX_AGE_DAYS == 200
 

@@ -1,4 +1,4 @@
-# PROGRAM.md Section 6, its final text: a DRAFT for Tane
+# PROGRAM.md Section 6, its final text: a DRAFT for the owner
 
 Written 14 Dec 2026 by the lead session, session C2. THIS IS A DRAFT.
 `PROGRAM.md` is not changed, and Section 6 is not frozen. Section 6 says
@@ -6,7 +6,7 @@ changes to it "need Delta's written approval and a note in
 `research/CHANGELOG.md`". His words for session C2: "Section 6's final text
 written as a draft in research/plans/ and NOT saved into PROGRAM.md".
 
-**APPROVED AS WRITTEN AND SAVED** (Tane, 14 Dec 2026, session C3, his
+**APPROVED AS WRITTEN AND SAVED** (the owner, 14 Dec 2026, session C3, his
 words: "Section 6's draft (research/plans/section-6-final-draft.md):
 approved as written, with the five places in the lead's words kept. This
 is my written approval, 14 Dec 2026. Save it into PROGRAM.md in one commit

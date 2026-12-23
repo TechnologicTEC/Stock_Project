@@ -1,5 +1,5 @@
 """
-An independent check of the change logs: S&P's own press releases (Tane, 4 Dec
+An independent check of the change logs: S&P's own press releases (the owner, 4 Dec
 2026). The count gate cannot see a row missing from a log when the row both
 adds and removes a name, so each release's summary table is read and compared
 with the logs, name by name.

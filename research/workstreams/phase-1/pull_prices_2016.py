@@ -1,5 +1,5 @@
 """Daily closes from 4 January 2016 for every name that was an index member
-before September 2021 (plan tasks 2.7 and 2.8; approved by Tane on 4 Dec 2026).
+before September 2021 (plan tasks 2.7 and 2.8; approved by the owner on 4 Dec 2026).
 
 Three series per name, one file each, under research/data/raw/alpaca/phase1_2016/:
   raw/    as traded: close and volume (volume tells a traded bar from a padded one)
@@ -31,7 +31,7 @@ import sys
 sys.path.insert(0, ".")
 
 DRY_RUN = "--dry-run" in sys.argv
-# --later: the names that joined an index only after August 2021 (approved by Tane on 4 Dec 2026, after the
+# --later: the names that joined an index only after August 2021 (approved by the owner on 4 Dec 2026, after the
 # match against Phase 0 found the lab had no price file for them). Same span, same three series, same folder.
 LATER = "--later" in sys.argv
 ONLY = next((int(arg.split("=", 1)[1]) for arg in sys.argv if arg.startswith("--only=")), None)   # a first few names, to check the files
@@ -60,7 +60,7 @@ REPO_RAW = HERE.parents[1] / "data" / "raw"               # where this working c
 LO, HI = pull.FIRST_BAR, date(2026, 11, 30)               # Phase 0's saved series end on 30 Nov 2026
 # Left out on purpose, each by name.
 LEAVE_OUT = {
-    "ACE": "Tane's ruling of 3 Dec 2026 (registry WS00-H2016, gate_0_ruling_on_ace): a change-log quirk. "
+    "ACE": "the owner's ruling of 3 Dec 2026 (registry WS00-H2016, gate_0_ruling_on_ace): a change-log quirk. "
            "The log removes ticker ACE under the name Chubb, but ACE was the buyer. The company that left "
            "(the old Chubb Corp) did so in mid-January 2016 and can never enter the test.",
 }

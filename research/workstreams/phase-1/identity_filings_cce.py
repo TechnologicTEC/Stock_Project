@@ -1,5 +1,5 @@
 """The day Coca-Cola Enterprises' shares stopped trading, from its own filing.
-One more read for the identity rule (Tane, 7 Dec 2026: "The names after they
+One more read for the identity rule (the owner, 7 Dec 2026: "The names after they
 left the index: cut as the rule says"). It GATHERS passages for the lead to
 read and rules nothing. Written and committed before it is run.
 

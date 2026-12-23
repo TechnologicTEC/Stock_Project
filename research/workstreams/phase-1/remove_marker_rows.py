@@ -1,5 +1,5 @@
 """Take the four marker rows of the Yahoo Finance run of 7 Dec 2026 out of the
-SCRATCH database (Tane, 8 Dec 2026: "The four marker rows: remove them. Count
+SCRATCH database (the owner, 8 Dec 2026: "The four marker rows: remove them. Count
 before and after (4) and keep a copy, as for the price rows."). Written and
 committed before it is run.
 
@@ -96,7 +96,7 @@ def main(argv: list[str]) -> int:
         copy.parent.mkdir(parents=True, exist_ok=True)
         with open(copy, "x", encoding="utf-8", newline="\n") as handle:                # never over an earlier copy
             json.dump({"why": "the engine's notes of the four fetches from Yahoo Finance that prod_bars_compare.py made on 7 Dec 2026 "
-                              "with no price source named; removed on Tane's word of 8 Dec 2026",
+                              "with no price source named; removed on the owner's word of 8 Dec 2026",
                        "where": WHERE, "columns": columns, "rows": rows}, handle, default=str)
         con.execute("begin")
         deleted = con.execute(f"delete from api_cache where {WHERE}").rowcount
@@ -112,7 +112,7 @@ def main(argv: list[str]) -> int:
     finally:
         con.close()
     results.write_new(OUT, {"what_this_is": "the four marker rows of the Yahoo Finance run of 7 Dec 2026 taken out of the scratch "
-                                            "database's cache table, on Tane's word of 8 Dec 2026",
+                                            "database's cache table, on the owner's word of 8 Dec 2026",
                             "rule": "this script's docstring, committed before the run", "where": WHERE,
                             "before": before, "after": after, "deleted": deleted,
                             "the_difference": before["cache_rows"] - after["cache_rows"], "expected": TOTAL,

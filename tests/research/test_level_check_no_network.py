@@ -1,4 +1,4 @@
-"""The price door's level check runs inside pull.no_network() (Tane's ruling 2.7 on report 01a, 14 Dec 2026:
+"""The price door's level check runs inside pull.no_network() (the owner's ruling 2.7 on report 01a, 14 Dec 2026:
 "The level check's script runs inside no_network from now on"). It reads saved files only and makes no call;
 this makes that true instead of assumed (RULES.md, 7 Dec 2026). The script is read, not run."""
 from __future__ import annotations

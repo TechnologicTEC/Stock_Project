@@ -1,5 +1,5 @@
 """
-The evaluate-factor skill as saved (Tane, 12 Dec 2026, his point 3c: "Save
+The evaluate-factor skill as saved (the owner, 12 Dec 2026, his point 3c: "Save
 the skill with skill-creator, as Section 9A.1 says").
 
 The text he approved is kept in research/plans/evaluate-factor-skill-draft.md.
@@ -112,7 +112,7 @@ def test_the_template_entry_passes_the_registrys_check_is_counted_once_and_its_s
     assert "XX" in template and "n_variants_tried: 1" in template
     folder = tmp_path / "research" / "registry"
     folder.mkdir(parents=True)
-    path = folder / "ws_06.yaml"                                  # the template's seed is WS-06's (Tane, 14 Dec 2026, session C3)
+    path = folder / "ws_06.yaml"                                  # the template's seed is WS-06's (the owner, 14 Dec 2026, session C3)
     path.write_text(template.replace("XX", "06"), encoding="utf-8")
 
     assert registry.check_file(path) == []
@@ -153,7 +153,7 @@ def test_step_6_says_how_new_data_comes_in_and_what_the_harness_checks_since_14_
 
 def test_step_7_says_evaluate_writes_the_runs_files_and_a_run_again_is_the_leads_word():
     """Since 20 Dec 2026 (2a) evaluate writes them and `write` refuses a new feature's report. The names are the harness's
-    own, in backticks (Tane, 22 Dec 2026)."""
+    own, in backticks (the owner, 22 Dec 2026)."""
     from research.lab import harness, registry
 
     step = _step(7)
@@ -182,7 +182,7 @@ def test_step_11_and_step_13_give_the_registrys_statuses_and_the_report_path():
 
 
 # --- session C3 (14 Dec 2026): each index a run of its own; the template's seed ----------------------------------------------
-# Tane, 14 Dec 2026, his word on session C2's finding: "Each index is a run of its own. The run script takes the index;
+# The owner, 14 Dec 2026, his word on session C2's finding: "Each index is a run of its own. The run script takes the index;
 # the session runs it for the S&P 500, commits that report (the hook is the check), then runs it for the S&P 400 and
 # commits that. The clean working copy rule stays as built. The entry's result is recorded only when both reports are
 # committed. Change the skill's steps 6, 7 and 13 to say so". The two runs themselves are in test_lab_harness_registry.py.
@@ -312,7 +312,7 @@ def test_step_2_says_one_entry_covers_both_indexes():
 
 
 def test_step_4s_example_runs_exactly_as_it_stands_and_fails_for_a_feature_that_sees_a_later_row():
-    """5.5. Nothing is handed to it but the feature under test: its imports are its own (Tane, 22 Dec 2026)."""
+    """5.5. Nothing is handed to it but the feature under test: its imports are its own (the owner, 22 Dec 2026)."""
     import pandas as pd
     import pytest
 
@@ -344,14 +344,14 @@ def test_step_6_says_when_a_features_values_are_refused():
 
 
 def test_step_11s_words_for_a_cleared_entry_say_one_index_has_run_and_the_check_accepts_them(tmp_path):
-    """4.8 and 4.9, and Tane, 22 Dec 2026: after a clearance the result does not read a bare "not run"."""
+    """4.8 and 4.9, and the owner, 22 Dec 2026: after a clearance the result does not read a bare "not run"."""
     import re
 
     from research.lab import registry
     from tests.research.test_lab_registry import BACK_TO_PRE_REGISTERED, _with_the_leads
 
     step = _step(11)
-    assert "STOP: the second index is not run until Tane rules" in step and registry.CLEARS in step
+    assert "STOP: the second index is not run until the owner rules" in step and registry.CLEARS in step
     words = re.search(r'the result "(not run in the sp400; [^"]+)"', step).group(1)
     assert "the sp500 run, stamped and cleared" in words
     assert "result: not run in the S&P 400" in BACK_TO_PRE_REGISTERED
@@ -382,7 +382,7 @@ def test_step_14_gives_the_materiality_rule_in_the_rules_words():
 
 
 def test_the_templates_seed_is_a_real_one_with_no_leading_zero():
-    """Tane, 14 Dec 2026, session C3: "the skill's template shows a real seed with no leading zero (noise_seed: 6000101,
+    """The owner, 14 Dec 2026, session C3: "the skill's template shows a real seed with no leading zero (noise_seed: 6000101,
     for WS-06) in place of XX000101"."""
     template = _template()
 
@@ -390,7 +390,7 @@ def test_the_templates_seed_is_a_real_one_with_no_leading_zero():
 
 
 def test_step_8_says_the_sp400s_report_opens_with_its_clause_and_gives_no_verdict_at_the_tier():
-    """Tane, 12 Dec 2026, session 4: "The skill's step 8: add that the S&P 400's report opens with "the S&P 400's
+    """The owner, 12 Dec 2026, session 4: "The skill's step 8: add that the S&P 400's report opens with "the S&P 400's
     clause" and gives no verdict at the tier. On my word." The label is the harness's own."""
     from research.lab import harness
 

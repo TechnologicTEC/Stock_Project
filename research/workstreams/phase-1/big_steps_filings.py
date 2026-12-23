@@ -1,5 +1,5 @@
 """What each step of 10% or more with nothing listed IS, read in the company's
-own filings: 2021-26. (Tane, 8 Dec 2026: "Before WS00-H2016: read each of the
+own filings: 2021-26. (the owner, 8 Dec 2026: "Before WS00-H2016: read each of the
 25 steps of 10% or more with nothing listed in a filing and say what each
 is.") It GATHERS passages for the lead to read. It rules nothing and fixes
 nothing: what each is, is said by hand with the filing's number and the

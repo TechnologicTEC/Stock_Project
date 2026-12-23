@@ -1,5 +1,5 @@
 """
-Tane's rules of 8 Dec 2026 for the close a spin-off's factor is worked out
+The owner's rules of 8 Dec 2026 for the close a spin-off's factor is worked out
 from (registry phase-1.yaml, decisions_added_8_dec_2026_evening).
 
 BARS BEFORE THE LISTED DAY: "Bars up to 10 trading days before the listed day
@@ -36,7 +36,7 @@ def _days(first: str, last: str) -> list[date]:
 # --- bars before the listed day ---------------------------------------------------------------------------------
 
 def test_bars_up_to_twenty_trading_days_before_the_listed_day_are_trading_before_issue():
-    """Tane, 8 Dec 2026, that night: "The limit for bars with volume is 20 trading days." (10 until then.)"""
+    """The owner, 8 Dec 2026, that night: "The limit for bars with volume is 20 trading days." (10 until then.)"""
     days = _days("2019-03-26", "2019-04-09")                               # five trading days before 2 April, as DOW's answer has
 
     got = rules.early_bars(days, LISTED, MARKET)
@@ -124,7 +124,7 @@ def test_a_gap_of_five_and_a_half_percent_or_more_is_not_taken_on_trust(the_gap,
     assert rules.taken_on_trust(the_gap) is trusted
 
 
-# --- does the series' own factor use the new company's open? (Tane, 8 Dec 2026, that night) --------------------------------
+# --- does the series' own factor use the new company's open? (the owner, 8 Dec 2026, that night) --------------------------------
 
 def test_the_price_the_series_factor_implies_is_what_it_takes_off_the_parents_close_the_day_before_for_one_new_share():
     # a parent at 100 the day before; the series multiplies the closes before the day by 0.9; 0.4 of a new share a parent share
@@ -179,7 +179,7 @@ def test_a_new_listings_close_on_the_listed_day_is_used_when_its_early_bars_are_
 
 
 def test_a_bar_with_no_volume_never_counts_however_far_before_the_listed_day():
-    """Tane, 8 Dec 2026, that night: "Bars with no volume never count (the padded-bar rule)." Dow's answer holds a
+    """The owner, 8 Dec 2026, that night: "Bars with no volume never count (the padded-bar rule)." Dow's answer holds a
     bar on every one of the 21 trading days before its listed day, none with volume."""
     first = _rows(_days("2019-03-26", "2019-04-09"))
     padded = _rows(_days("2019-03-01", "2019-04-01"), volume=0.0) + _rows(_days("2019-04-02", "2019-04-16"))

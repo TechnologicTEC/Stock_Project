@@ -50,7 +50,7 @@ def compared(one: dict, other: dict) -> dict:
 def on_another_base(later: dict, earlier: dict, *, expected_factor: float, factor_tolerance: float = 0.0005,
                     close_tolerance: float = 0.015) -> dict:
     """Are two pulls of one name's fully adjusted closes the same series on two
-    bases? (Registry phase-1.yaml, P1-C1; Tane, 4 Dec 2026.)
+    bases? (Registry phase-1.yaml, P1-C1; the owner, 4 Dec 2026.)
 
     A fully adjusted close depends on the day it is asked for: once a dividend
     has gone ex, every earlier close is scaled by one factor and rounded to
@@ -102,7 +102,7 @@ def files_sharing_bars(files: dict[str, dict], *, at_least: int) -> list[dict]:
 
 def stretches(days: list[date], *, longer_than_days: int) -> list[list[date]]:
     """A series' traded days cut wherever more than `longer_than_days` calendar
-    days pass with no bar. The bankruptcy-gap rule (Tane, 4 Dec 2026; registry
+    days pass with no bar. The bankruptcy-gap rule (the owner, 4 Dec 2026; registry
     phase_1_decisions, bankruptcy_gaps): no return is carried across such a
     gap, the name is gone at its last bar before it, and the bars after it are
     never joined on. So each stretch stands alone."""
@@ -161,7 +161,7 @@ def pieces_for(key: str, *, piece_rows: list[dict], ruling: dict | None, load) -
     return out
 
 
-# Links shown to be the same shares: a return may cross them (Tane, 4 Dec 2026; registry
+# Links shown to be the same shares: a return may cross them (the owner, 4 Dec 2026; registry
 # phase_1_decisions, joins_between_two_files). "shown by a filing": the company's own filing says one
 # share became one share with nothing handed out to shareholders at the join.
 JOINED = ("exact", "checked on price", "shown by a filing")
@@ -225,7 +225,7 @@ def own_stretches(pieces: list[dict], *, gap_days: int) -> list[dict]:
                 ends, why = "no return across", ("the company's filing shows the join is not one share for one, or "
                                                  "that something was handed out at it")
             elif link == PASSED_ON:
-                # Tane, 7 Dec 2026: one rule for a pass. The member did not stop trading, so it is not "gone"
+                # The owner, 7 Dec 2026: one rule for a pass. The member did not stop trading, so it is not "gone"
                 # and a hold that contains the day is not cut short at the last bar: it has no return.
                 ends, why = "no return across", ("the ticker passed to a company the member handed out; the bars that "
                                                  "follow are that company's and the member trades on under another key")

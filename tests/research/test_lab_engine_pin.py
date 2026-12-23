@@ -1,5 +1,5 @@
 """
-The engine version the lab is built on (Tane, 4 Dec 2026).
+The engine version the lab is built on (the owner, 4 Dec 2026).
 
 The lab scores names with the engine's own functions. Two things follow:
 

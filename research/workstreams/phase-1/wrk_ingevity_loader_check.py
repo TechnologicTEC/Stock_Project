@@ -1,4 +1,4 @@
-"""WRK's Ingevity day (16 May 2016) through the loader (Tane, 7 Dec 2026:
+"""WRK's Ingevity day (16 May 2016) through the loader (the owner, 7 Dec 2026:
 "Confirm the WRK key's own series treats Ingevity's spin-off (16 May 2016)
 the same way as the other spin-offs."). Written and committed before it is
 run.
@@ -34,7 +34,7 @@ before, and E = 16 May 2016:
      the other spin-offs" with a factor: the door's level check found every
      one of them treated so);
   5. nothing dated after the day asked for is handed over.
-PASS: all five, on both days. ANYTHING ELSE: STOP, and bring Tane the row.
+PASS: all five, on both days. ANYTHING ELSE: STOP, and bring the owner the row.
 
     RESEARCH_DATA_ROOT=<the data folder> python research/workstreams/phase-1/wrk_ingevity_loader_check.py
 """

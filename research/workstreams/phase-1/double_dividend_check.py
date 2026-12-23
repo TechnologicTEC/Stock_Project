@@ -1,5 +1,5 @@
 """THE CHECK of every dividend Alpaca's list holds more than once, by what
-rounding allows, and THE TABLE of what is fixed. (Tane, 8 Dec 2026, that
+rounding allows, and THE TABLE of what is fixed. (the owner, 8 Dec 2026, that
 night: "where Alpaca's list holds one dividend twice, take it out once. Fix
 the 25 that read as doubled; put the other 20 through the same check and list
 any it cannot settle.") Written and committed before it is run. Registered

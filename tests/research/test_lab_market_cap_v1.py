@@ -1,5 +1,5 @@
 """
-The lab's market cap, version 1 (Tane, 5 Dec 2026; registry
+The lab's market cap, version 1 (the owner, 5 Dec 2026; registry
 phase_1_decisions: share_count_rule, share_count_acceptance, share_classes).
 
 The share count on a day:
@@ -120,7 +120,7 @@ def test_a_name_ruled_no_market_cap_has_none():
 # --- the plausibility check -----------------------------------------------------------------------------------
 
 def test_a_market_cap_outside_the_range_is_no_market_cap_and_the_unchecked_figure_is_kept():
-    # The upper line is 20 trillion dollars since 7 Dec 2026 (Tane): at 6 trillion it sat 8% above the
+    # The upper line is 20 trillion dollars since 7 Dec 2026 (the owner): at 6 trillion it sat 8% above the
     # largest real market cap, and at 20 trillion it flags exactly the same name-months
     # (results/plausibility_upper_line.json).
     assert market_cap.PLAUSIBLE == (200_000_000.0, 20_000_000_000_000.0)

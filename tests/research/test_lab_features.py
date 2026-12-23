@@ -172,7 +172,7 @@ def test_a_table_is_handed_over_only_up_to_the_day():
         view.table("nothing")
 
 
-# --- new data comes in as a table dated by the day it became public (Tane, 14 Dec 2026, his ruling 6.1 on report 01a) ---
+# --- new data comes in as a table dated by the day it became public (the owner, 14 Dec 2026, his ruling 6.1 on report 01a) ---
 # "New data comes in as a panel table with a "date" column, the day it became public, and a feature reads it only through
 # view.table." Measured before the change: a date that is not a plain day (a pandas Timestamp, a datetime, a blank, text)
 # made view.table raise a TypeError only when a feature first read the table. The panel now refuses such a table when it
@@ -209,7 +209,7 @@ def test_an_empty_table_with_a_date_column_is_taken():
     assert len(panel.at(date(2025, 4, 30)).table("surprises")) == 0
 
 
-# Tane, 20 Dec 2026, his ruling 2d on report 01c: "the view holds a copy cut at its day, with no way back to the panel."
+# The owner, 20 Dec 2026, his ruling 2d on report 01c: "the view holds a copy cut at its day, with no way back to the panel."
 
 def _held(thing, seen=None) -> list:
     """Everything reachable from a view: its attributes, the items of its dicts, lists and tuples, and what its functions
@@ -360,7 +360,7 @@ def test_the_four_factors_and_the_composite_are_features_that_give_the_engines_s
 
 
 def test_the_existing_scores_own_features_are_told_by_the_feature_itself_not_by_its_name():
-    """Tane, 12 Dec 2026: "The other purposes accept only the existing score's own features (features/existing); any
+    """The owner, 12 Dec 2026: "The other purposes accept only the existing score's own features (features/existing); any
     other feature under another purpose is refused, so no new feature can skip the registry." A feature that only
     carries an existing feature's label is not one of them."""
     import pandas as pd
@@ -398,7 +398,7 @@ def test_the_five_features_score_a_month_once_between_them(no_fetching, monkeypa
 
 
 def test_the_bars_counted_for_a_name_are_the_rows_the_engines_momentum_is_handed(no_fetching, monkeypatch):  # noqa: F811
-    """WS00-H2016, "momentum missing" (Tane, 10 Dec 2026: "fewer than 253 bars handed to the engine"). h2016.bars_handed must
+    """WS00-H2016, "momentum missing" (the owner, 10 Dec 2026: "fewer than 253 bars handed to the engine"). h2016.bars_handed must
     count exactly the rows the engine's own momentum function receives through the wrapped scoring. Measured on the engine's
     own call, which still runs; not believed."""
     from engine import screener

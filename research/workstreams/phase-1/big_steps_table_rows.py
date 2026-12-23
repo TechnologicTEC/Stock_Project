@@ -1,5 +1,5 @@
 """(b) Adds the 15 spin-offs of 2021-26 to spin_offs_in_no_list.csv, each
-ruled "spin-off factor", from results/big_steps_first_closes.json. (Tane, 10
+ruled "spin-off factor", from results/big_steps_first_closes.json. (the owner, 10
 Dec 2026, of a spin-off no list holds: "the engine's factor goes into both
 series, and the step in Alpaca's own adjusted series is taken out"; 11 Dec:
 "(b): carry on as ordered".) Run only AFTER the fix is recorded with what it
@@ -61,7 +61,7 @@ def main() -> int:
             terms = "one share a share" if rate == "1" else f"{rate} of a share a share"
             writer.writerow([event["key"], event["day"], event["symbol"], "spin-off factor", f"{event['the_series']['fully_adjusted_step']:.6f}",
                              f"spin-off ({event['new_company']}, {event['symbol']}; {terms}); in no list of the price files: the split-adjusted "
-                             "file carries no factor on the day and the fully adjusted file carries Alpaca's own step. Tane 10 Dec 2026: the "
+                             "file carries no factor on the day and the fully adjusted file carries Alpaca's own step. The owner 10 Dec 2026: the "
                              "engine's factor goes into both series and the step in Alpaca's own adjusted series is taken out; 11 Dec 2026: (b) "
                              "carried on as ordered. Terms and symbol cited in spin_off_terms_big_steps.csv; first close pulled on 11 Dec 2026 "
                              "(results/big_steps_first_closes.json)"])

@@ -61,7 +61,7 @@ closing the Supabase auto-API, a least-privilege `NOBYPASSRLS` role
 holds the app itself to the signed-in user (see *Accounts* below), and a
 Fernet-encrypted per-user API-key vault.
 
-**Times are shown in NZ time** (the owner is in New Zealand): the top bar, the
+**Times are shown in NZ time**: the top bar, the
 bot page's runs and journal, headline and order times, and the market-open
 message (`engine/time_utils.nz_time`). Everything is still stored and decided in
 UTC — the display is the only thing converted.

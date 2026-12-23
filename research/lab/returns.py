@@ -15,7 +15,7 @@ to its last traded close (registry WS00-U4).
 What is new here is that a name's bars are STRETCHES
 (research.lab.series.own_stretches), not one frame:
 
-- A return is measured inside one stretch. The bankruptcy-gap rule (Tane, 4
+- A return is measured inside one stretch. The bankruptcy-gap rule (the owner, 4
   Dec 2026; registry phase_1_decisions, bankruptcy_gaps): a name is gone at
   its last bar before a gap of more than 30 days, and the bars after the gap
   are never joined on. They price only an entry that comes after them.
@@ -52,7 +52,7 @@ def link_across(link: str, *, last_day: date, first_day: date, earlier_file_adju
                         share, so the earlier file holds `first_day` too: the
                         move is read inside that one file, on one adjusted base
     "checked on price"  no shared day; the join was checked on price with
-                        Tane's leave (Bemis): the raw close of the first day
+                        the owner's leave (Bemis): the raw close of the first day
                         over the raw close of the last
     "shown by a filing" no shared day; the company's own filing shows one
                         share became one share with nothing handed out, so
@@ -126,7 +126,7 @@ def with_excess(frame, *, min_group: int = 5):
 
 
 def _refuse_a_hold_below_1(n_trading_days: int) -> None:
-    """Tane, 20 Dec 2026, his ruling 2e on report 01c: "the returns door refuses a hold below 1". A hold that ran back
+    """The owner, 20 Dec 2026, his ruling 2e on report 01c: "the returns door refuses a hold below 1". A hold that ran back
     past a name's first bar was given the move to its LAST bar, years ahead of the entry day (finding 2.2)."""
     if n_trading_days < 1:
         raise ValueError(f"a hold of {n_trading_days} trading days: a forward return needs a hold of 1 or more. Nothing is handed out.")
@@ -152,8 +152,8 @@ def forward_return(name, entry_day: date, n_trading_days: int, trading_days: lis
 
     Raises research.lab.locks.Locked when the locks refuse the entry day, and
     for "new_feature" when the hold crosses into the next split (the boundary
-    rule, PROGRAM.md Section 6.3: Tane, 14 Dec 2026, his ruling 6.3 on report
-    01a). Raises ValueError for a hold below 1 (Tane, 20 Dec 2026, his ruling
+    rule, PROGRAM.md Section 6.3: the owner, 14 Dec 2026, his ruling 6.3 on report
+    01a). Raises ValueError for a hold below 1 (the owner, 20 Dec 2026, his ruling
     2e on report 01c). None of these reads a price."""
     _refuse_a_hold_below_1(n_trading_days)
     locks.check_entry(entry_day, universe=universe, purpose=purpose, registry=registry, freeze=freeze)

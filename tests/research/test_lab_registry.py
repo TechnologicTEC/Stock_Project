@@ -15,11 +15,11 @@ import pytest
 from research.lab import registry
 from tests.research.test_lab_registered import _git
 
-# A WORKSTREAM'S FILE. Since 14 Dec 2026 (Tane, 4.5 and 6.9 on report 01a) the check opens the report a tested entry of a
+# A WORKSTREAM'S FILE. Since 14 Dec 2026 (the owner, 4.5 and 6.9 on report 01a) the check opens the report a tested entry of a
 # workstream's file names, and a block named like the lead's gates is counted there: the gate this file held until then
 # is in the lead's file below.
 #
-# SINCE 20 DEC 2026 (Tane, his ruling 2b on report 01c): "the registry's check holds a "tested" entry to its reports:
+# SINCE 20 DEC 2026 (the owner, his ruling 2b on report 01c): "the registry's check holds a "tested" entry to its reports:
 # both indexes; tier, sign, seed and verdict as the reports have them; each report tracked and unchanged since its
 # commit. Every status after "pre-registered" needs its reports." So the tested entry here carries its tier, sign and
 # seed, a result that reads the S&P 500 report's verdict, and both reports, committed in a git working copy of its own.
@@ -206,7 +206,7 @@ def test_the_test_count_adds_up_across_files_and_says_what_it_left_out(tmp_path)
     assert not any(entry == "WS06-REV" for entry, _ in got["not_counted"])      # pre-registered, 0 tried: counted, as nought
 
 
-# --- a count given by a later, dated entry (Tane, 7 Dec 2026: "do not edit them. Add one new dated registry
+# --- a count given by a later, dated entry (the owner, 7 Dec 2026: "do not edit them. Add one new dated registry
 # --- entry that gives each a count with its reason; the registry check reads it") ---------------------------
 
 TEXT_COUNT = GOOD.replace("n_variants_tried: 3", "n_variants_tried: 16 runs, each at 2 cost levels")
@@ -268,7 +268,7 @@ def test_two_later_entries_for_one_entry_are_a_problem(tmp_path):
     assert registry.test_count([path])["total"] == 0
 
 
-# --- Tane, 14 Dec 2026, his ruling 4.5 and 6.9 on report 01a ---------------------------------------------------------
+# --- the owner, 14 Dec 2026, his ruling 4.5 and 6.9 on report 01a ---------------------------------------------------------
 # "One report per entry: the harness refuses a second run of an entry that has one; a run again is on the lead's
 # recorded word only. A status for a stamped run ("suspect: with the lead"), accepted by the check and refused by the
 # harness. The registry check opens the report a tested entry names. Block names left out of the count: in the lead's
@@ -372,7 +372,7 @@ def test_the_leads_files_name_their_reports_in_words_and_are_not_opened(tmp_path
 
 def test_a_tested_entry_in_a_file_named_like_a_leads_has_its_reports_opened(tmp_path):
     """T13 of report 01c: a tested entry that reads "clears both bars", its report named in words, in the workstream's own
-    phase-9.yaml. The lead's files are a fixed list since 20 Dec 2026 (Tane, his ruling 2g): that name is not on it."""
+    phase-9.yaml. The lead's files are a fixed list since 20 Dec 2026 (the owner, his ruling 2g): that name is not on it."""
     named = "\n".join(registry.check_file(_file(tmp_path, LEADS.replace("phase-1", "phase-9").replace("P1-", "P9-").replace(
         "    result: +0.02\n", "    result: clears both bars\n"), "phase-9.yaml")))
 
@@ -380,7 +380,7 @@ def test_a_tested_entry_in_a_file_named_like_a_leads_has_its_reports_opened(tmp_
     assert "P9-MOM: tested, and no report for the sp500" in named
 
 
-# --- the entry held to its reports (Tane, 20 Dec 2026, his ruling 2b on report 01c) ----------------------------------
+# --- the entry held to its reports (the owner, 20 Dec 2026, his ruling 2b on report 01c) ----------------------------------
 # "Rank 4 (1.6, 2.6): the registry's check holds a "tested" entry to its reports: both indexes; tier, sign, seed and
 # verdict as the reports have them; each report tracked and unchanged since its commit. Every status after
 # "pre-registered" needs its reports." Each probe of report 01c that got through for 1.6 is a test here (T05, T06, T08,
@@ -492,7 +492,7 @@ def test_an_entry_whose_result_is_not_its_sp500_reports_verdict_is_named(tmp_pat
     assert f"WS06-MOM: its report {SP500} {said}" in _named(path)
 
 
-# --- and to the S&P 400's clause (Tane, 22 Dec 2026) ------------------------------------------------------------------
+# --- and to the S&P 400's clause (the owner, 22 Dec 2026) ------------------------------------------------------------------
 # "a. The registry's check also holds the entry's result to the S&P 400 report's clause words." The words are PROGRAM.md
 # Section 9's and the report's own: "on the predicted side: yes" or "no"; for a Tier B entry also "clears both bars at 5%:
 # yes" or "no"; "no figure" where the report has none. Those last words hold the S&P 500's "clears both bars" inside them,
@@ -587,7 +587,7 @@ def test_a_bad_run_again_line_is_named(tmp_path, change, said):
     assert any(said in problem for problem in problems), problems
 
 
-# --- the lead's word that clears a stamped report (Tane, 20 Dec 2026, his ruling 2h on report 01c) ---------------------
+# --- the lead's word that clears a stamped report (the owner, 20 Dec 2026, his ruling 2h on report 01c) ---------------------
 # "4.8 and 4.9: a suspect report is cleared by a clears_<date> block in a lead's file, read by the check as runs_again is.
 # On a stamp the session stops; the second index is not run until I rule." The second sentence is held by the harness
 # (test_lab_harness_registry.py). Here: the check. A line names his words, the reason and the report it clears.
@@ -668,7 +668,7 @@ def test_a_bad_clearance_is_named_and_clears_nothing(tmp_path, change, said):
     assert f"WS06-MOM: its report {SP500} is stamped" in _named(path)
 
 
-# Tane, 22 Dec 2026: "A stamped report nobody has cleared: the check names it under every status but "suspect: with the
+# The owner, 22 Dec 2026: "A stamped report nobody has cleared: the check names it under every status but "suspect: with the
 # lead"." Until then it was named under "tested" alone.
 EVERY_OTHER_STATUS = ["tested (monthly grid)", "exploratory", "promoted", "rejected (22 Dec 2026)", "watchlist", "'suspect: explained by the session'"]
 BACK_TO_PRE_REGISTERED = GOOD.replace("status: tested (monthly grid)", "status: pre-registered").replace(
@@ -728,7 +728,7 @@ def test_the_programs_own_registry_has_no_problem_and_its_count_is_known():
 
     assert got["problems"] == []
     assert got["files"] >= 2 and got["entries"] >= 32
-    # 21 on 7 Dec 2026, all of them Phase 0's. 39 from 8 Dec 2026, by Tane's three counts (ws-00.yaml,
+    # 21 on 7 Dec 2026, all of them Phase 0's. 39 from 8 Dec 2026, by the owner's three counts (ws-00.yaml,
     # counts_added_8_dec_2026): the bot backtests 18, the membership tolerance 0, the delisting rule 0.
     assert got["test_count"]["total"] >= 39
     later = {entry: count for entry, count, _ in got["test_count"]["counted_by_a_later_entry"]}

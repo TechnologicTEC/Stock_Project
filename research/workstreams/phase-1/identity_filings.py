@@ -1,5 +1,5 @@
 """What the companies' own filings say about the names the identity rule
-flags (Tane, 7 Dec 2026: "CR and SW: cut, as the rule says ... TKO: rule A.
+flags (the owner, 7 Dec 2026: "CR and SW: cut, as the rule says ... TKO: rule A.
 If the filing shows one TKO share per WWE share, not a cut; cite it ... For
 International Speedway and Talen, check that the bars in their member months
 are the member's own, against a filing of the time (levels only) ... The
@@ -216,7 +216,7 @@ def main(argv: list[str]) -> int:
     guard.assert_scratch(paths.scratch_db())
     print(f"SEC calls made: {calls} | counted beforehand: {summary} | THE SAME: {as_counted}")
     if not as_counted:
-        print("WENT WRONG: THE CALLS MADE ARE NOT THE CALLS COUNTED. Say so to Tane.")
+        print("WENT WRONG: THE CALLS MADE ARE NOT THE CALLS COUNTED. Say so to the owner.")
     for row in rows:
         for document in row["documents"]:
             print(f"   {row['key']:5s} {document['form']:8s} {document['filed']} {document['accession']} | chars {document['chars']} | "

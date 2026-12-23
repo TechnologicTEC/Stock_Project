@@ -1,4 +1,4 @@
-"""THE DRY RUN for the first closes of the 23 spin-offs left "as is" (Tane, 7
+"""THE DRY RUN for the first closes of the 23 spin-offs left "as is" (the owner, 7
 Dec 2026: "compare the 23 left as is with the engine's factor. That needs
 their first closes: a dry run with the call count, then my go"; 8 Dec: "the
 dry run only. STOP for my go on the Alpaca pull."). Written and committed

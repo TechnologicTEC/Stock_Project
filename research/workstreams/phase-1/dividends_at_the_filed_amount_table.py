@@ -1,6 +1,6 @@
 """Writes dividends_at_the_filed_amount.csv from the rows of
 results/dividends_at_the_filed_amount_check.json (`row_for_a_table`): the
-dividends Alpaca lists at an amount different from the filing. (Tane, 12 Dec
+dividends Alpaca lists at an amount different from the filing. (the owner, 12 Dec
 2026: "where Alpaca lists a dividend at an amount different from the filing,
 and the filing is cited, the filed amount is used. MAC's 21 April 2020:
 $0.50.") Run only AFTER the fix is recorded with what it touches
@@ -33,7 +33,7 @@ HERE = Path(__file__).resolve().parent
 RESULT = HERE / "results" / "dividends_at_the_filed_amount_check.json"
 TABLE = HERE / "dividends_at_the_filed_amount.csv"
 WHY = ("Alpaca's list holds another amount that day than the company's own filing gives, and the series takes out what the list "
-       "holds. Tane 12 Dec 2026: 'where Alpaca lists a dividend at an amount different from the filing, and the filing is cited, "
+       "holds. The owner 12 Dec 2026: 'where Alpaca lists a dividend at an amount different from the filing, and the filing is cited, "
        "the filed amount is used' (results/dividends_at_the_filed_amount_check.json)")
 
 

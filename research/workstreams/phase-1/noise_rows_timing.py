@@ -1,6 +1,6 @@
 """(e) Noise bars for the harness's other rows: WHAT THEY WOULD COST by the
 harness's own functions, timed on MADE-UP NUMBERS before anything is built.
-(Tane, 10 Dec 2026: "(e) noise bars for the harness's other rows (Phase 2
+(the owner, 10 Dec 2026: "(e) noise bars for the harness's other rows (Phase 2
 needs them)"; RULES.md: measure a suggestion before it is put to him.)
 Written and committed before it is run. A TIMING, NOT A RESULT: no file of
 the lab's data is read, no price, no return, no score. Nothing is built.

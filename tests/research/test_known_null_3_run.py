@@ -1,6 +1,6 @@
 """The new harness check of session C2, P1-KNOWN-NULL-3: a third known-null feature through the FINISHED harness, once,
 on both indexes, to see the finished report (registry phase-1.yaml, harness_checks_added_14_dec_2026_session_c2).
-Tane's words, 14 Dec 2026, for session C2: "the new harness check, registered, then run once from a fresh worktree on
+The owner's words, 14 Dec 2026, for session C2: "the new harness check, registered, then run once from a fresh worktree on
 the finished code".
 
 What must hold: the entry is a harness check with seeds of its own, written nowhere else in the registry files and
@@ -114,7 +114,7 @@ def test_the_run_is_the_skills_steps_6_and_7_and_passes_nothing_by_hand(script):
     assert str(_entry()["noise_seed"]) not in text and str(_entry()["feature_seed"]) not in text    # the seeds are the entry's
 
 
-# --- each index a run of its own (Tane, 14 Dec 2026, session C3: "The run script takes the index; the session runs it
+# --- each index a run of its own (the owner, 14 Dec 2026, session C3: "The run script takes the index; the session runs it
 # for the S&P 500, commits that report (the hook is the check), then runs it for the S&P 400 and commits that.") ----------
 
 def test_the_run_script_takes_one_index_and_runs_no_loop_over_both(script):

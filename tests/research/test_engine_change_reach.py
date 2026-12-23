@@ -1,5 +1,5 @@
 """The search that says whether the lab reaches changed engine code (research/workstreams/phase-1/audit2/engine_change_reach_links.py;
-Tane, 22 Dec 2026). "Not reached" proves nothing unless a planted link is found: these plant one of each kind. Made-up code only."""
+the owner, 22 Dec 2026). "Not reached" proves nothing unless a planted link is found: these plant one of each kind. Made-up code only."""
 from __future__ import annotations
 
 import ast

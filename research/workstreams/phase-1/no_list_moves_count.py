@@ -1,6 +1,6 @@
 """WHAT MOVES when Varex's and DT Midstream's days take the engine's factor,
 and WHETHER TECHNIPFMC HAS MEMBER MONTHS WHOSE MOMENTUM READS ACROSS ITS DAY:
-a count FROM DAYS ALONE, made before any series is changed. (Tane, 10 Dec
+a count FROM DAYS ALONE, made before any series is changed. (the owner, 10 Dec
 2026: "Varex and DT Midstream: yes, the 3 calls, before the test ... the
 engine's factor goes into both series, and the step in Alpaca's own adjusted
 series is taken out. Count what moves, record it under WS00-H2016, build,
@@ -20,7 +20,7 @@ step, Alpaca's own adjustment.
 The engine's factor of VAR and DTE is read from
 results/spin_off_no_list_first_closes.json (the pull of 10 Dec). An event
 with no factor there (its close did not pass its check) STOPS this script:
-nothing is applied for it and it is brought to Tane.
+nothing is applied for it and it is brought to the owner.
 
 WHAT WOULD BE DONE TO A SERIES, for the closes BEFORE the day:
   VAR, DTE  the split-adjusted closes (momentum, the price in the market
@@ -35,7 +35,7 @@ research.lab.prices.series_step. The split-adjusted file must carry no step
 on the day (1 to within 5e-5), or STOP: the day would be in a list after all.
 A cash dividend of the parent with that ex-day would sit inside the fully
 adjusted step: the saved list of cash dividends is read for one and it is
-said. With one, nothing can be taken out as "the step": brought to Tane.
+said. With one, nothing can be taken out as "the step": brought to the owner.
 
 WHAT IS COUNTED, for each day and in all, members only, by the calendar (the
 rule and the functions of as_is_moves_count.py, 8 Dec):
@@ -100,7 +100,7 @@ def main() -> int:
     pulled = {(event["key"], event["day"]): event for event in json.loads(paths.must_exist(CLOSES).read_text(encoding="utf-8"))["each"]}
     no_factor = [(key, day) for key, day, _, kind in DAYS if kind == ENGINE and (pulled.get((key, day)) or {}).get("the_engines_spin_off_factor") is None]
     if no_factor:
-        print(f"STOP: no engine's factor in {CLOSES.name} for {no_factor}. Nothing is counted; nothing is applied for it. For Tane.")
+        print(f"STOP: no engine's factor in {CLOSES.name} for {no_factor}. Nothing is counted; nothing is applied for it. For the owner.")
         return 2
 
     files = prices.default_files()
@@ -181,7 +181,7 @@ def main() -> int:
         print(f"        momentum months, by entry day: {row['momentum_months']}")
     print(f"TECHNIPFMC: member months whose momentum looks back over 16 February 2021: {technip_months}")
     if stops:
-        print(f"STOPS, FOR TANE: {stops}")
+        print(f"STOPS, FOR THE OWNER: {stops}")
     print(f"wrote {OUT.name}")
     return 2 if stops else 0
 

@@ -11,7 +11,7 @@ which kind of split made it differ from 1:
 - a split AFTER the as-of date (the engine's close was rewritten by a future
   event: look-ahead);
 - a split BETWEEN the share count's date and the as-of date (the count was
-  stale on the day; flagged, per Tane's rule).
+  stale on the day; flagged, per the owner's rule).
 """
 from __future__ import annotations
 

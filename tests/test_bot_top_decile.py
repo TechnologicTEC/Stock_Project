@@ -499,7 +499,7 @@ def test_why_held_between_rebalances_names_next_month():
 
 
 # --------------------------------------------------------------------------
-# The merged S&P 500 + S&P 400 ranking (~900 names, from 1 Nov 2026). Tane's
+# The merged S&P 500 + S&P 400 ranking (~900 names, from 1 Nov 2026). The owner's
 # call: the book stays at 50 names — the top ~5.5% rather than a true decile.
 # The spread then compares what is BOUGHT with the same number from the bottom,
 # so "Top (bought)" stays true and the two baskets stay the same size.
@@ -520,7 +520,7 @@ def test_on_a_merged_ranking_the_snapshot_records_the_book_against_an_equal_bott
 
 # --------------------------------------------------------------------------
 # A slot the month's rebalance couldn't pay for is filled on a later run
-# (Tane, 3 Nov 2026; see the composite tests for the case that prompted it).
+# (the owner, 3 Nov 2026; see the composite tests for the case that prompted it).
 # --------------------------------------------------------------------------
 
 def _refused(day, ticker):

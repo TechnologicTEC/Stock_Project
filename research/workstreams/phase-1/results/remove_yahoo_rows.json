@@ -1,5 +1,5 @@
 {
-  "what_this_is": "the Yahoo Finance rows of 7 Dec 2026 taken out of the scratch database, on Tane's word",
+  "what_this_is": "the Yahoo Finance rows of 7 Dec 2026 taken out of the scratch database, on the owner's word",
   "rule": "this script's docstring, committed before the run",
   "where": "source = 'yfinance' and ticker in ('Q', 'SKYD', 'CR', 'SW') and fetched_at >= '2026-12-07 09:17:00' and fetched_at < '2026-12-07 09:17:15'",
   "before": {

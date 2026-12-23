@@ -1,5 +1,5 @@
 """
-Survivorship column C, with four dead companies taken out of it (Tane, 3 Dec 2026).
+Survivorship column C, with four dead companies taken out of it (the owner, 3 Dec 2026).
 
 Column C of the survivorship table is "today's members that were members then,
 plus past members that still trade". Phase 0 called a past member "still

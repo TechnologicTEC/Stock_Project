@@ -193,7 +193,7 @@ def test_page_renders_the_comparison_and_a_strategy_tab():
 
 
 # --------------------------------------------------------------------------
-# What the SPY line is, said under the chart (Tane, 3 Dec 2026). The research
+# What the SPY line is, said under the chart (the owner, 3 Dec 2026). The research
 # audit found the line starts a day after the money arrived and leaves out
 # dividends. The line itself is fixed in Phase 5; until then the page says so.
 # --------------------------------------------------------------------------
@@ -253,7 +253,7 @@ def test_sharpe_is_blank_on_a_short_run_but_return_still_shows():
 def test_banner_quantifies_the_error_bar_instead_of_just_warning():
     at = _run(curve=_curve(n=34))
     body = _body(at)
-    # The day is a calendar day (Tane, 3 Nov 2026); the error bar still rests on
+    # The day is a calendar day (the owner, 3 Nov 2026); the error bar still rests on
     # the sessions, and the banner says how many.
     assert re.search(r"Day \d+</b> \(34 trading sessions\)", body)
     assert "±" in body and "trading days" in body
@@ -1137,7 +1137,7 @@ def test_a_run_github_has_not_started_yet_is_named_as_due():
 
 
 def test_days_live_counts_calendar_days():
-    """Tane, 3 Nov 2026: days live are days. 1 Sep to 3 Nov is 63, not the 44
+    """The owner, 3 Nov 2026: days live are days. 1 Sep to 3 Nov is 63, not the 44
     trading sessions the page showed."""
     from datetime import date
     days = _schedule_helpers()["_days_live"]
@@ -1155,7 +1155,7 @@ def test_how_it_works_states_the_cash_cushion_and_counts_trading_strategies():
     assert "equity × 95% × min(1/30, 20%)" in text
     assert "all 1 trading strategies" in text or "all 1 trading" in text
     assert "cash for the whole position" in text
-    assert "dip into up to 50% of that" in text                # Tane, 3 Nov 2026
+    assert "dip into up to 50% of that" in text                # the owner, 3 Nov 2026
     assert "retries, on later runs that month" in text
 
 
@@ -1203,7 +1203,7 @@ def test_equity_says_which_close_it_is_from():
 
 
 def test_times_on_the_page_are_in_nz_time():
-    """The owner is in New Zealand; the page read every time in UTC."""
+    """The page read every time in UTC."""
     at = _run()
     body = _body(at)
     assert not re.search(r"\d UTC", body)                       # no "21:45 UTC" left anywhere

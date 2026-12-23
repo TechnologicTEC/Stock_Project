@@ -1,6 +1,6 @@
 """EXE and CIVI as failures: what the change log says of EXE's removals, and
 how many of CIVI's member months would move from "no return" to "gone".
-(Tane, 8 Dec 2026: "EXE: 'gone', the gap rule as it stands; no code change.
+(the owner, 8 Dec 2026: "EXE: 'gone', the gap rule as it stands; no code change.
 A failure is not a pass ... EXE counts in WS00-H2016's failure sensitivity
 check (-30% and -100%). CIVI is also a failure: if its holds get no return
 today, say how many would move to 'gone' and bring it to me; do not change it

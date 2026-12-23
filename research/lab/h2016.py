@@ -1,7 +1,7 @@
 """
 The rules of the one-time 2016-2021 test of the existing score (registry
 ws-00.yaml, WS00-H2016), as functions. The run itself is
-research/workstreams/phase-1/ws00_h2016_run.py: it runs once, on Tane's go.
+research/workstreams/phase-1/ws00_h2016_run.py: it runs once, on the owner's go.
 
 Every rule here is the registration's, with the place it comes from:
 
@@ -17,7 +17,7 @@ Every rule here is the registration's, with the place it comes from:
                   first month is the first that passes; a month that fails
                   before it is listed and does not count; with more than a
                   fifth of the window's months out the index is "not
-                  reliable" and shows no number (Tane, 10 Dec 2026;
+                  reliable" and shows no number (the owner, 10 Dec 2026;
                   rulings_on_the_three_points_10_dec_evening, d and e).
                   `gates`, `why_not_reliable`, `kept_as_not_reliable`.
   COMPARABILITY   comparability_check: valuation coverage under 60%, or
@@ -30,7 +30,7 @@ Every rule here is the registration's, with the place it comes from:
                   rulings_on_the_open_points_8_dec_night (a): the composite at
                   21 trading days, one an index, held to BOTH bars (the exact
                   Student's t and the noise bar) and read in the three
-                  sentences Tane fixed before the run
+                  sentences the owner fixed before the run
                   (rulings_before_stage_1_10_dec, j). `primary`, `reading`.
   FIGURES ONLY    every secondary test (rulings_before_stage_1_10_dec, g and
                   h): the mean IC and its dates and ONE t with its Student's
@@ -71,7 +71,7 @@ SCORED = "scored"               # research.lab0.rebuild.SCORED
 FACTOR_COLUMNS = {"valuation": "f_valuation_corrected", "growth": "f_growth", "profitability": "f_profitability", "momentum": "f_momentum"}
 NOT_COMPARABLE = "not comparable to the baseline"
 NOT_RELIABLE = "not reliable"
-# The verdict's words (Tane, 10 Dec 2026, fixed in the registry before the run; a test holds them to its text).
+# The verdict's words (the owner, 10 Dec 2026, fixed in the registry before the run; a test holds them to its text).
 WORKED = "the composite worked in 2016-2021 (supporting evidence, not a clean holdout)"
 NOT_SHOWN = "not shown in 2016-2021"
 WRONG_WAY = "the composite worked the wrong way in 2016-2021"
@@ -81,11 +81,11 @@ REGISTRY = Path(__file__).resolve().parents[1] / "registry" / "ws-00.yaml"
 _NTH = {3: "3rd", 6: "6th"}
 
 
-# Tane, 10 Dec 2026 (registry, rulings_on_the_three_points_10_dec_evening, a): "'momentum missing' means no twelve-month
+# The owner, 10 Dec 2026 (registry, rulings_on_the_three_points_10_dec_evening, a): "'momentum missing' means no twelve-month
 # momentum (fewer than 253 bars handed to the engine)". The engine's own line: engine.screener.MOMENTUM_12_1_LOOKBACK_DAYS + 1.
 # A test holds this number to the engine's constant and to the engine's own function.
 TWELVE_MONTH_BARS = 253
-MOMENTUM_MISSING_MEANS = ("no twelve-month momentum: fewer than 253 bars handed to the engine (Tane, 10 Dec 2026). A name the engine scored "
+MOMENTUM_MISSING_MEANS = ("no twelve-month momentum: fewer than 253 bars handed to the engine (the owner, 10 Dec 2026). A name the engine scored "
                           "on its six-month fallback has a momentum score and still counts as missing")
 # The same ruling, (b): one figure added, with no verdict, on "February 2017 to the window's end (the months where every name
 # has a full year)". The label of the first such month entered.
@@ -182,7 +182,7 @@ def gates(membership_by_month: dict, coverage_by_month: dict) -> dict:
     """The months that pass both gates, in calendar order; the window's first month (the first that passes, `dates`: "The
     start is fixed by the gates"); the months that fail a gate BEFORE it, which are listed, are not in the window and do not
     count; the months that fail a gate from the first month onward, which do; and whether the index is reliable: no more than
-    a fifth of the window's months fail (Tane, 10 Dec 2026: "months that fail a gate before the window's first month are not
+    a fifth of the window's months fail (the owner, 10 Dec 2026: "months that fail a gate before the window's first month are not
     in the window and do not count; they are listed. Every month from the start onward counts, failures included.").
 
     months                 every month handed in (the months that count by the calendar)
@@ -217,7 +217,7 @@ def why_not_reliable(found: dict) -> str | None:
 
 
 def kept_as_not_reliable(made: dict, found: dict, *, figures: tuple = ("primary_test", "secondary_tests")) -> dict:
-    """An index's result as it is written when the index is "not reliable" (Tane, 10 Dec 2026: "an index that is 'not
+    """An index's result as it is written when the index is "not reliable" (the owner, 10 Dec 2026: "an index that is 'not
     reliable' prints 'not reliable' and why, not its number; the number is kept in the result file under that label"). Every
     figure of the index, the secondary ones included, is moved under one key that carries the label; where the figures were
     there is None; the reading and the label are "not reliable", with why. What is not a figure of the test (the months, the
@@ -246,7 +246,7 @@ def comparability(scores: pd.DataFrame) -> dict:
     (a) valuation coverage, measured as WS00-M1 measured it: the share of those rows with a valuation
         score. Under 60% fails.
     (b) momentum: missing for more than 20% of a month's scored names in more than 20% of the months fails.
-        MISSING IS "NO TWELVE-MONTH MOMENTUM": fewer than 253 bars handed to the engine (Tane, 10 Dec 2026; the column
+        MISSING IS "NO TWELVE-MONTH MOMENTUM": fewer than 253 bars handed to the engine (the owner, 10 Dec 2026; the column
         `bars_handed`, from `bars_handed` above). A name the engine scored on its six-month fallback counts as missing.
 
     Shown beside it, judging nothing: the same count by "no momentum score at all" (the reading the code had before his
@@ -274,7 +274,7 @@ def comparability(scores: pd.DataFrame) -> dict:
             "share_of_months": share_over, "momentum_passes": bool(momentum_passes), "passes": passes,
             "label": None if passes else NOT_COMPARABLE,
             "beside_it_no_momentum_score_at_all": {
-                "what_this_is": "the same count where 'missing' is no momentum score at all, the reading the code had before Tane's "
+                "what_this_is": "the same count where 'missing' is no momentum score at all, the reading the code had before the owner's "
                                 "ruling of 10 Dec 2026; shown, it judges nothing",
                 "by_month": at_all, "months_over_a_fifth": at_all_over, "share_of_months": at_all_share},
             "scored_rows_with_a_full_year_of_bars_and_no_momentum_score": int((~no_year & no_score).sum()),
@@ -344,7 +344,7 @@ def _engines_bar(dates: int | float | None, shared_between: int = 1):
 
 def primary(ics: dict, noise_ts: list) -> dict:
     """THE PRIMARY TEST of one index: the composite's mean IC and its t at 21 trading days on the months
-    that pass the gates, held to BOTH bars. What Tane asked to be reported is all here: both bars, the t,
+    that pass the gates, held to BOTH bars. What the owner asked to be reported is all here: both bars, the t,
     and the share of the noise beyond it."""
     found = stats.summarise(ics, step=STEP, horizon=STEP)
     both = placebo.judged(found["t"], found["t_bar_exact"], noise_ts)
@@ -358,7 +358,7 @@ def primary(ics: dict, noise_ts: list) -> dict:
 
 
 def reading(mean_ic, *, clears_both: bool, comparable: bool, reliable: bool) -> str:
-    """THE VERDICT, in the words Tane fixed in the registry before the run (10 Dec 2026;
+    """THE VERDICT, in the words the owner fixed in the registry before the run (10 Dec 2026;
     rulings_before_stage_1_10_dec, j): positive and beyond both bars, WORKED; not beyond both bars, either
     sign, NOT_SHOWN; negative and beyond both bars, WRONG_WAY. "Not reliable" and "not comparable to the
     baseline", registered on 3 Dec, take the place of any of the three."""
@@ -384,7 +384,7 @@ def _noise_shown(t, students_bar, noise_ts) -> dict:
 
 
 def figures(ics: dict, *, hold: int, first_month: str, noise_ts: list | None = None, shared_between: int = 1) -> dict:
-    """A SECONDARY TEST'S FIGURES, with no verdict (Tane, 8 Dec 2026, that night; and 10 Dec: "each
+    """A SECONDARY TEST'S FIGURES, with no verdict (the owner, 8 Dec 2026, that night; and 10 Dec: "each
     secondary figure shows its t with its Student's bar (the fixed-offset t at 63 and 126); no Newey-West
     or platform t at long holds, as ruled before"). ONE t a figure. Each bar registered for it is shown
     beside its t; nothing is said to clear or not to clear one.
@@ -394,7 +394,7 @@ def figures(ics: dict, *, hold: int, first_month: str, noise_ts: list | None = N
     hold 63, 126    the FIXED OFFSET's mean IC and ordinary t (the window's first month and every 3rd or
                     6th month after it), its exact Student's bar shown, the other offsets beside it. The
                     two overlapping t's on every month are kept under "on_every_month_not_calibrated"
-                    FOR THE RESULT FILE ONLY, marked "not calibrated" (Tane, 8 Dec: "out of the report;
+                    FOR THE RESULT FILE ONLY, marked "not calibrated" (the owner, 8 Dec: "out of the report;
                     keep them in the result files only"): they are in no line a report shows.
     any other hold  figures only: the mean IC at each offset
     noise_ts        the t of every noise feature at this hold, where a noise bar is shown for the figure"""
@@ -447,12 +447,12 @@ def asked(args) -> dict:
     """What the run script is asked to do, from its arguments and nothing else:
 
       {"mode": "plan"}                                no argument: the plan, which reads no price, score or return
-      {"mode": "go", "stage": "gates" | "run"}        --go gates, --go run: a stage of the test itself, on Tane's go
+      {"mode": "go", "stage": "gates" | "run"}        --go gates, --go run: a stage of the test itself, on the owner's go
       {"mode": "smoke", "stage": ..., "folder": ...}  --smoke gates --folder F, --smoke run --folder F: ONE command of the smoke
       {"mode": "stop", "why": ...}                    anything else. Nothing is run.
 
     The smoke is two commands that share a folder and nothing else, as the two stages of the real run share two kinds of
-    file and nothing else (Tane, 10 Dec 2026). Its stage follows the word --smoke, and --smoke is never read together with
+    file and nothing else (the owner, 10 Dec 2026). Its stage follows the word --smoke, and --smoke is never read together with
     --go, so no slip in the smoke's words can start a stage of the test."""
     args = [str(arg) for arg in args]
     if not args:

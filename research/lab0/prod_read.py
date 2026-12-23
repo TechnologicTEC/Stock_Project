@@ -4,7 +4,7 @@ The read-only production reader.
 Phase 0 reads a few small things from the production database: stored results,
 bot tables, sizes. This is the only door to it from research code, and it is
 built so that it cannot write and cannot hold a transaction open (an open
-transaction blocks Tane's migrations):
+transaction blocks the owner's migrations):
 
 - it connects with ADMIN_DATABASE_URL only, read straight from `.env` without
   loading the rest of the file into the process (that would set DATABASE_URL

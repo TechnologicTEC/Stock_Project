@@ -1,6 +1,6 @@
 """The spin-offs left "as is" whose new company's first bar is BEFORE the listed
 day: what the saved answers hold, and what the listed day's close would give.
-NOT THE REGISTERED CHECK: a measurement for Tane's ruling. Written and
+NOT THE REGISTERED CHECK: a measurement for the owner's ruling. Written and
 committed before it is run. NO CALL: it reads the answers saved by
 spin_off_as_is_first_closes.py on 8 Dec 2026.
 
@@ -10,7 +10,7 @@ listed day; a first bar on any other day gives no factor. For three events
 April 2019 under DD and DWDP) the answer's first bar is earlier, so the
 registered comparison gives them NO FACTOR (results/
 spin_off_as_is_first_closes.json). The rules say a suggestion is measured
-before it is put to Tane. This measures the one thing a ruling would turn on.
+before it is put to the owner. This measures the one thing a ruling would turn on.
 
 WHAT IS SHOWN for each such event, nothing more:
   - every bar of the answer: its day, close as traded and volume;
@@ -85,7 +85,7 @@ def main() -> int:
             print(f"      NOT THE REGISTERED CHECK: the day's close {would['close_on_the_day']} would give the engine's factor {factor:.4f}; "
                   f"times the list factor {product:.4f}")
     results.write_new(OUT, {"run": engine_pin.stamp(), "rule": "this script's docstring, committed before the run",
-                            "what_this_is": "a measurement for Tane's ruling, not the registered check; no call; nothing is applied to a series",
+                            "what_this_is": "a measurement for the owner's ruling, not the registered check; no call; nothing is applied to a series",
                             "events_with_no_factor_by_the_registered_check": sorted(f"{key} {day}" for key, day in no_factor), "each": out}, default=str)
     guard.assert_scratch(paths.scratch_db())
     print(f"wrote {OUT.name}")

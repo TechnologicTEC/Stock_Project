@@ -1,5 +1,5 @@
 """The SEC company numbers of BKH and NWE, the two keys the lab holds no number
-for. (Tane, 7 Dec 2026: "BKH and NWE: find each one's earlier SEC company
+for. (the owner, 7 Dec 2026: "BKH and NWE: find each one's earlier SEC company
 number (count the calls first)"; 8 Dec: "Step 3: yes, while the gate is open:
 the sorting, the look-up (calls counted first) and the dry run only.")
 Written and committed before it is run.
@@ -8,7 +8,7 @@ WHY THEY HAVE NONE. Neither ticker is on SEC's list of today (the copy of 2
 December 2026), so the lab's key-to-number table has no row for them, and
 every member month of theirs has no filings (CHANGELOG.md, 5 and 7 Dec).
 
-THE METHOD is the one Tane set on 4 Dec 2026 (predecessors.py,
+THE METHOD is the one the owner set on 4 Dec 2026 (predecessors.py,
 earlier_numbers.py; research/lab/company_numbers.py, annual_reports.py):
   1. CANDIDATES, never guessed: every company number the ticker pointed to on
      any saved copy of SEC's dated ticker lists (monthly from January 2021,
@@ -47,7 +47,7 @@ predecessors.csv's columns. THE TABLE IS A PROPOSAL: NOTHING IN THE LAB READS
 IT. Putting a company number under a key changes the inputs of WS00-H2016
 (RULES.md: "A fix to the inputs of WS00-H2016 is an implementation fix,
 recorded under it before the run, with what it touches counted first"), so it
-is brought to Tane with the member months it touches, counted here.
+is brought to the owner with the member months it touches, counted here.
 
     RESEARCH_DATA_ROOT=<data> RESEARCH_ENV_FILE=<main .env> python research/workstreams/phase-1/bkh_nwe_numbers.py [--count-only | --lists-only]
 """

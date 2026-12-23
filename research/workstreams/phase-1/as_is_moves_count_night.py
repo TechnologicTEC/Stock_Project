@@ -1,5 +1,5 @@
 """WHAT MOVES when seven more spin-off rows take the engine's factor: a count
-FROM DAYS ALONE, made before any row of the table of fixes is changed. (Tane,
+FROM DAYS ALONE, made before any row of the table of fixes is changed. (the owner,
 8 Dec 2026, that night: "Move CUZ, XRX, AIV, DELL and PKY to the engine's
 factor ... Wherever terms and a close are cited and checked, the engine's
 factor is used, whatever the gap"; and "Dow and Brighthouse use the listed

@@ -1,11 +1,11 @@
-"""Rule C with Tane's change, MEASURED BEFORE IT IS BUILT (Tane, 5 Dec 2026,
+"""Rule C with the owner's change, MEASURED BEFORE IT IS BUILT (the owner, 5 Dec 2026,
 about 6:10pm NZ: "Rule C, with one change: the 'last accepted count' must be
 from the same SEC company number. After a company-number change, or a shell
 company's first real count, accept the first count at once. Measure that
 this lets none of the known errors through, then build it.") NOTHING IS
 CHANGED BY THIS SCRIPT. Written and committed before it is run.
 
-THE CHANGE, MADE EXACT. The lead's reading, for Tane to see with the numbers:
+THE CHANGE, MADE EXACT. The lead's reading, for the owner to see with the numbers:
   the same company   A walk is the counts of ONE SEC company number (one
   number             facts file). Nothing is carried across a change of
                      number, so the last accepted count is always the same
@@ -40,17 +40,17 @@ change:
       Arthur J. Gallagher's, TXNM Energy's) is used by a name-month;
   (3) the name-months on a WRONG count (a spike or a lasting error by the
       labels) are no more, name by name, than under rule C without the
-      change. Those are Hexcel's and Dow's, which Tane has ruled known
+      change. Those are Hexcel's and Dow's, which the owner has ruled known
       limits;
   (4) no count accepted "because the last accepted count was a shell
       company's" is labelled WRONG.
-If any of the four fails: STOP, nothing is built, and it goes to Tane.
+If any of the four fails: STOP, nothing is built, and it goes to the owner.
 
 ALSO PRINTED: every count accepted after a shell's, by name; the name-months
 that change between the two versions; the real changes still waiting; the
 name-months left with no count.
 
-THE SECOND RUN (5 Dec 2026, after Tane's answers of about 7:25pm NZ; the
+THE SECOND RUN (5 Dec 2026, after the owner's answers of about 7:25pm NZ; the
 first is kept as results/share_count_rule_c_change_run1.json). One thing
 changes, and it is his ruling: "A zero count is no count: never accepted,
 never the reference for the next count." Every count of zero is left out of
@@ -230,7 +230,7 @@ def main() -> int:
             and all(r["name_months_using_a_count_of_it"][CHANGED] == 0 for r in held_runs),
             "3_no_more_name_months_on_a_wrong_count_than_rule_c_name_by_name": all(n <= wrong[PLAIN][key] for key, n in wrong[CHANGED].items()),
             "4_no_count_accepted_after_a_shell_is_wrong": all(a["that_count_is"] != "WRONG" for a in after_a_shell)}
-    out = {"run": engine_pin.stamp(), "what_this_is": "rule C with Tane's change, measured before it is built; nothing is changed",
+    out = {"run": engine_pin.stamp(), "what_this_is": "rule C with the owner's change, measured before it is built; nothing is changed",
            "shell_under_shares": SHELL_UNDER, "name_months_with_a_count_today": name_months,
            "what_must_hold": must, "all_four_hold": all(must.values()),
            "every_name_month": {version: table(outcome[version]) for version in VERSIONS},

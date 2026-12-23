@@ -19,7 +19,7 @@ and the status and the result must agree: "tested" with a result that reads
 "not run" is a problem, and so is "pre-registered" with a result that does
 not. A tested entry needs a report path.
 
-SINCE 14 DEC 2026 (Tane, 4.5 and 6.9 on report 01a): a stamped run's entry
+SINCE 14 DEC 2026 (the owner, 4.5 and 6.9 on report 01a): a stamped run's entry
 reads "suspect: with the lead" (a result and a report, as for "tested"); the
 harness refuses it. In a workstream's file (any but phase-N.yaml and
 ws-00.yaml) the check opens each report a tested or suspect entry names:
@@ -29,7 +29,7 @@ a gate is left out of the count in the lead's files only. The lead's word for
 a run again is a runs_again_<date> block in phase-N.yaml (`runs_again`); the
 check names one anywhere else, and any line that lacks a part.
 
-SINCE 20 DEC 2026 (Tane, his ruling 2b on report 01c): "the registry's
+SINCE 20 DEC 2026 (the owner, his ruling 2b on report 01c): "the registry's
 check holds a "tested" entry to its reports: both indexes; tier, sign, seed
 and verdict as the reports have them; each report tracked and unchanged
 since its commit. Every status after "pre-registered" needs its reports."
@@ -39,7 +39,7 @@ each report is opened and held to the entry (`_report_problems`), git asked
 in the registry's own git environment. The lead's files still name theirs in
 words and are not opened.
 
-SINCE 22 DEC 2026 (Tane): a stamped report nobody has cleared is named under
+SINCE 22 DEC 2026 (the owner): a stamped report nobody has cleared is named under
 every status but "suspect: with the lead", "pre-registered" included where the
 entry names the report.
 
@@ -50,7 +50,7 @@ harness does not turn a feature round, so with a sign of -1 its top fifth, its
 figure over SPY and its turnover would be about the stocks predicted to do
 worst. The lead's files keep the signs they registered.
 
-THE LEAD'S FILES are a fixed list (Tane, 20 Dec 2026, his ruling 2g:
+THE LEAD'S FILES are a fixed list (the owner, 20 Dec 2026, his ruling 2g:
 LEADS_FILES): phase-1.yaml to phase-4.yaml and ws-00.yaml. "phase-N.yaml"
 in this file means those four. Any other name is a workstream's.
 
@@ -59,7 +59,7 @@ gate or a check of the tool (in the lead's files). What is left out is named
 with the reason, for a person to add up: an entry whose count is text, and a
 tested entry with no count at all.
 
-A COUNT GIVEN LATER (Tane, 7 Dec 2026: "The three entries: do not edit them.
+A COUNT GIVEN LATER (the owner, 7 Dec 2026: "The three entries: do not edit them.
 Add one new dated registry entry that gives each a count with its reason; the
 registry check reads it."). An entry's own fields are not edited after its
 result is known. So a count it lacks is given by a later block of the same
@@ -76,12 +76,12 @@ not a gate or a check of the tool, be a whole number, and give its reason;
 and one entry is given a count by one later block only. Anything else is a
 problem, named, and that count is not added.
 
-WHAT THE HARNESS TAKES FROM AN ENTRY (Tane, 12 Dec 2026, his point 3a):
+WHAT THE HARNESS TAKES FROM AN ENTRY (the owner, 12 Dec 2026, his point 3a):
 `registered(feature_id, folder)` gives a new feature's tier, predicted sign
 and noise seed from its entry, and refuses, with NotRegistered, everything
 its docstring lists: no entry, not "pre-registered", a registry file with
 uncommitted changes, a noise seed that another entry's seed field or a
-gate's recorded seed holds (Tane, 14 Dec 2026; until then, a number written
+gate's recorded seed holds (the owner, 14 Dec 2026; until then, a number written
 anywhere in the registry files). git is asked about the file; nothing is
 changed.
 
@@ -101,18 +101,18 @@ from pathlib import Path
 import yaml
 
 STATUSES = ("pre-registered", "tested", "exploratory", "promoted", "rejected", "watchlist", "suspect")
-# A STAMPED RUN (Tane, 14 Dec 2026, his ruling 6.9 on report 01a): "A status for a stamped run ("suspect: with the
+# A STAMPED RUN (the owner, 14 Dec 2026, his ruling 6.9 on report 01a): "A status for a stamped run ("suspect: with the
 # lead"), accepted by the check and refused by the harness." An entry whose report the alarm stamped reads "suspect: with
 # the lead" until the lead clears it; the check asks of it what it asks of a tested entry (a result, a report).
 SUSPECT = "suspect"
 SUSPECT_STATUS = "suspect: with the lead"
-# EVERY STATUS AFTER "PRE-REGISTERED" NEEDS ITS REPORTS (Tane, 20 Dec 2026, his ruling 2b on report 01c). A check of the
+# EVERY STATUS AFTER "PRE-REGISTERED" NEEDS ITS REPORTS (the owner, 20 Dec 2026, his ruling 2b on report 01c). A check of the
 # lead's that "run"s is not among them: it is not a run of the harness.
 AFTER_PRE_REGISTERED = ("tested", "exploratory", "promoted", "rejected", "watchlist", SUSPECT)
 # The S&P 500 report's verdict at the registered tier, in the harness's words (research.lab.harness: CLEARS_BOTH,
 # NOT_SHOWN; a test holds them the same). The entry's result reads the one its report gives, and not the other (2b).
 VERDICTS = ("clears both bars", "not shown")
-# The S&P 400's clause in words (Tane, 22 Dec 2026: "The registry's check also holds the entry's result to the S&P 400
+# The S&P 400's clause in words (the owner, 22 Dec 2026: "The registry's check also holds the entry's result to the S&P 400
 # report's clause words."): "on the predicted side: yes" or "no", and for a Tier B entry "clears both bars at 5%: yes" or
 # "no"; "no figure" where the report has no mean. The harness writes them in its Markdown from here (`clause_words`). They
 # hold a colon, so a result that reads them is written in quotes in the YAML.
@@ -121,10 +121,10 @@ CLAUSE_ANSWERS = {True: "yes", False: "no", None: "no figure"}
 _CLAUSE_ANSWER = r":\s*(no figure|yes|no)\b"
 # checks of the tool, not tests of a signal. The third block holds P1-C4 and P1-G9, registered on the night of 11 Dec 2026;
 # the fourth holds P1-G10 (Tier B's noise bar), registered on 12 Dec 2026. Left out of the count IN THE LEAD'S FILES
-# ONLY (Tane, 14 Dec 2026, 4.5: "Block names left out of the count: in the lead's files only"): in a workstream's file a
+# ONLY (the owner, 14 Dec 2026, 4.5: "Block names left out of the count: in the lead's files only"): in a workstream's file a
 # block of the same name is counted like any other.
 TOOL_BLOCKS = ("gates", "checks_added_after_registration", "checks_added_11_dec_2026_night", "checks_added_12_dec_2026")
-# THE LEAD'S WORD FOR A RUN AGAIN (Tane, 14 Dec 2026, 4.5, and his answer that day): "a dated block runs_again_<date> in
+# THE LEAD'S WORD FOR A RUN AGAIN (the owner, 14 Dec 2026, 4.5, and his answer that day): "a dated block runs_again_<date> in
 # a lead's registry file ... one line per entry and index with my words, the reason and the earlier report's new name,
 # read only from a lead's file that git shows committed." A line:
 #
@@ -140,7 +140,7 @@ TOOL_BLOCKS = ("gates", "checks_added_after_registration", "checks_added_11_dec_
 RUNS_AGAIN = "runs_again"
 RUN_AGAIN_INDEXES = ("sp500", "sp400")
 RUN_AGAIN_FIELDS = ("his_words", "reason", "earlier_report")
-# THE LEAD'S WORD THAT CLEARS A STAMPED REPORT (Tane, 20 Dec 2026, his ruling 2h on report 01c): "a suspect report is cleared
+# THE LEAD'S WORD THAT CLEARS A STAMPED REPORT (the owner, 20 Dec 2026, his ruling 2h on report 01c): "a suspect report is cleared
 # by a clears_<date> block in a lead's file, read by the check as runs_again is. On a stamp the session stops; the second
 # index is not run until I rule." A line:
 #
@@ -174,12 +174,12 @@ SIGNS = (1, -1)
 WORKSTREAMS_SIGN = 1                                               # the only one a workstream's file may hold (the owner, 23 Dec 2026)
 PRE_REGISTERED = "pre-registered"
 HARNESS_CHECK = "harness_check"                                    # the field that marks an entry as a check of the harness
-# THE LEAD'S FILES ARE A FIXED LIST (Tane, 20 Dec 2026, his ruling 2g on report 01c): "I change my word of 14 Dec. The
+# THE LEAD'S FILES ARE A FIXED LIST (the owner, 20 Dec 2026, his ruling 2g on report 01c): "I change my word of 14 Dec. The
 # lead's files are a fixed list in the code: phase-1.yaml to phase-4.yaml and ws-00.yaml. No other name is read as the
 # lead's." Until then any phase-N.yaml was, and a workstream's own phase-9.yaml gave a run again, a harness check's mark and
 # a tested entry nobody opened. The first four hold the lead's word (a run again) and a harness check; ws-00.yaml does not.
 LEADS_PHASE_FILES = ("phase-1.yaml", "phase-2.yaml", "phase-3.yaml", "phase-4.yaml")
-# THE SEED RANGE (Tane, 14 Dec 2026, his ruling 6.15 on report 01a): "The harness refuses a seed outside the workstream's
+# THE SEED RANGE (the owner, 14 Dec 2026, his ruling 6.15 on report 01a): "The harness refuses a seed outside the workstream's
 # range (the file's name gives it)." A workstream's file is ws_XX.yaml (PROGRAM.md Section 9) and WS-XX takes its seeds
 # from XX,000,001 to XX,999,999 (prompt 11.2). The lead's files, phase-N.yaml and ws-00.yaml, keep their seeds as
 # registered. A file whose name is none of these gives no range, and its entries are refused.
@@ -290,7 +290,7 @@ def _own_text(value) -> str:
 
 
 def _held_elsewhere(seed: int, entry: dict, paths: list[Path]) -> list[str]:
-    """THE SEED RULE (Tane, 14 Dec 2026): "a noise seed is refused if another entry's seed field, or a gate's recorded
+    """THE SEED RULE (the owner, 14 Dec 2026): "a noise seed is refused if another entry's seed field, or a gate's recorded
     seed, holds the same number. Numbers in words, comments, hashes and results no longer block a seed."
 
     Where another entry's seed field, or a block's (a gate's recorded seed), holds the number: ["phase-1.yaml: P1-G8,
@@ -305,7 +305,7 @@ def _held_elsewhere(seed: int, entry: dict, paths: list[Path]) -> list[str]:
 
 
 def registered(feature_id: str, folder=None) -> dict:
-    """WHAT THE HARNESS TAKES FROM A FEATURE'S REGISTRY ENTRY (Tane, 12 Dec 2026: "The harness reads the feature's
+    """WHAT THE HARNESS TAKES FROM A FEATURE'S REGISTRY ENTRY (the owner, 12 Dec 2026: "The harness reads the feature's
     registry entry by its id. It refuses an id with no entry, an entry not "pre-registered", or a registry file with
     uncommitted changes. It takes the tier, the predicted sign and the noise seed from the entry"):
 
@@ -318,16 +318,16 @@ def registered(feature_id: str, folder=None) -> dict:
         cannot be asked about the folder: none of these is read as "clean";
       - its tier is not A or B, its predicted sign is not +1 or -1, or its noise seed is not a whole number above zero
         (PROGRAM.md Section 6.4: "What an entry registers before its run"), or its noise seed is written with a leading
-        zero, which YAML reads as another number (Tane, 20 Dec 2026, his ruling 2j);
+        zero, which YAML reads as another number (the owner, 20 Dec 2026, his ruling 2j);
       - its noise seed is outside its workstream's range, which the file's name gives, or the file's name gives no
-        range (Tane, 14 Dec 2026; `seed_range`). The lead's files keep their seeds as registered;
-      - it is marked a harness check anywhere but in one of the lead's files, phase-N.yaml (Tane, 12 Dec 2026: "A
+        range (the owner, 14 Dec 2026; `seed_range`). The lead's files keep their seeds as registered;
+      - it is marked a harness check anywhere but in one of the lead's files, phase-N.yaml (the owner, 12 Dec 2026: "A
         harness check is marked in a field of its own, in the lead's files only");
       - its noise seed is held by another entry's seed field, or a gate's recorded seed, in the registry files of the
-        folder (Tane, 14 Dec 2026: "a noise seed is refused if another entry's seed field, or a gate's recorded seed,
+        folder (the owner, 14 Dec 2026: "a noise seed is refused if another entry's seed field, or a gate's recorded seed,
         holds the same number. Numbers in words, comments, hashes and results no longer block a seed." Until then
         any number written anywhere in the files blocked one). See `_held_elsewhere`;
-      - its tier, predicted sign or noise seed differ from the commit that first added it (Tane, 20 Dec 2026, his
+      - its tier, predicted sign or noise seed differ from the commit that first added it (the owner, 20 Dec 2026, his
         ruling 2a on report 01c: "An entry whose tier, sign or seed differ from the commit that first added it is
         refused"), in whichever registry file that commit held it. See `_as_first_added`.
 
@@ -347,7 +347,7 @@ def registered(feature_id: str, folder=None) -> dict:
     status = str(entry.get("status") or "").strip()
     if status.lower().startswith(SUSPECT):
         raise NotRegistered(f"{feature_id}: its status is {status[:60]!r}: its report was stamped, and it is with the lead until the "
-                            f"lead clears it (Tane, 14 Dec 2026, 6.9: \"{SUSPECT_STATUS}\", refused by the harness). Once a clears_<date> line "
+                            f"lead clears it (the owner, 14 Dec 2026, 6.9: \"{SUSPECT_STATUS}\", refused by the harness). Once a clears_<date> line "
                             f"of a lead's file clears it, the entry reads \"{PRE_REGISTERED}\" again until its second index has run. Nothing is run.")
     if not status.lower().startswith(PRE_REGISTERED):
         raise NotRegistered(f"{feature_id}: its status is {status[:60]!r}, not \"{PRE_REGISTERED}\". The harness runs an entry before "
@@ -377,12 +377,12 @@ def registered(feature_id: str, folder=None) -> dict:
     written = seeds_with_a_leading_zero(path).get(str(entry["id"]))
     if written is not None:
         raise NotRegistered(f"{feature_id}: its noise seed is written {written}, with a leading zero, which YAML reads as {seed:,}. Write the "
-                            "seed with no leading zero (Tane, 20 Dec 2026, 2j). Nothing is run.")
+                            "seed with no leading zero (the owner, 20 Dec 2026, 2j). Nothing is run.")
     allowed = seed_range(path.name)
     own = "" if allowed is None else f"WS{WORKSTREAMS_FILE.fullmatch(path.name).group(1)}-"
     if not str(entry["id"]).startswith(own):                 # a file renamed to another workstream's takes no range of it (D12)
         raise NotRegistered(f"{feature_id}: its id does not start with {own}, and it is in {path.name}. An entry is in its own "
-                            "workstream's file, whose name gives its seed range (Tane, 20 Dec 2026, 2g). Nothing is run.")
+                            "workstream's file, whose name gives its seed range (the owner, 20 Dec 2026, 2g). Nothing is run.")
     if allowed is not None and not allowed[0] <= seed <= allowed[1]:
         raise NotRegistered(f"{feature_id}: its noise seed {seed:,} is outside {path.name}'s range, {allowed[0]:,} to {allowed[1]:,} "
                             "(prompt 11.2: WS-XX takes its seeds from XX,000,001 to XX,999,999). Nothing is run.")
@@ -401,7 +401,7 @@ def registered(feature_id: str, folder=None) -> dict:
         if then.get(field) != entry.get(field) or type(then.get(field)) is not type(entry.get(field)):
             raise NotRegistered(f"{feature_id}: its {said} is {entry.get(field)!r}, and the commit that first added it ({first[:7]}) gave "
                                 f"{then.get(field)!r}. An entry whose tier, sign or seed differ from the commit that first added it is "
-                                "refused (Tane, 20 Dec 2026, his ruling 2a on report 01c). Nothing is run.")
+                                "refused (the owner, 20 Dec 2026, his ruling 2a on report 01c). Nothing is run.")
     return {"id": str(entry["id"]), "file": path.name, "block": str(block), "status": status, "tier": tier, "predicted_sign": sign,
             "noise_seed": seed, "harness_check": check, "commit": commit.strip()}
 
@@ -478,7 +478,7 @@ def _leads_word(kind: str, feature_id: str, index: str, folder) -> list[dict]:
 
 
 def clears(feature_id: str, index: str, folder=None) -> list[dict]:
-    """THE LEAD'S WORD THAT CLEARS A STAMPED REPORT of one entry in one index (Tane, 20 Dec 2026, his ruling 2h): every
+    """THE LEAD'S WORD THAT CLEARS A STAMPED REPORT of one entry in one index (the owner, 20 Dec 2026, his ruling 2h): every
     line of a clears_<date> block in the lead's files that names this entry and index:
     [{"file", "block", "his_words", "reason", "report"}]. A line clears the one report it names. [] where none does.
     Read, and refused with NotRegistered, exactly as `runs_again` is."""
@@ -491,7 +491,7 @@ def is_cleared(feature_id: str, index: str, report: str, folder=None) -> bool:
 
 
 def runs_again(feature_id: str, index: str, folder=None) -> list[dict]:
-    """THE LEAD'S WORD FOR A RUN AGAIN of one entry in one index (Tane, 14 Dec 2026, 4.5): every line of a
+    """THE LEAD'S WORD FOR A RUN AGAIN of one entry in one index (the owner, 14 Dec 2026, 4.5): every line of a
     runs_again_<date> block in the lead's files (phase-N.yaml) that names this entry and index, file by file and block
     by block as written:
     [{"file", "block", "his_words", "reason", "earlier_report"}]. Each line allows one more run. [] where none does.
@@ -525,7 +525,7 @@ def _read(path) -> tuple[dict | None, str | None]:
 
 def seeds_with_a_leading_zero(path) -> dict[str, str]:
     """{entry id: its noise seed as the file writes it} for every entry whose seed is a number written with a leading zero
-    (Tane, 20 Dec 2026, his ruling 2j: "a seed with a leading zero refused (1.12)"). YAML reads 0571600000 as the octal
+    (the owner, 20 Dec 2026, his ruling 2j: "a seed with a leading zero refused (1.12)"). YAML reads 0571600000 as the octal
     number 99,024,896, so the file's own text is asked, not the number read from it."""
     try:
         top = yaml.compose(Path(path).read_text(encoding="utf-8"), Loader=yaml.SafeLoader)
@@ -616,7 +616,7 @@ def _report_paths(entry: dict) -> list[str]:
 
 
 def _tracked_and_unchanged(relative: str, root: Path) -> str | None:
-    """What is wrong with a report as git holds it (Tane, 20 Dec 2026, 2b: "each report tracked and unchanged since its
+    """What is wrong with a report as git holds it (the owner, 20 Dec 2026, 2b: "each report tracked and unchanged since its
     commit"), asked in the registry's git environment (`_git`): None where git tracks it, the working copy holds no
     change to it, and its content is the content of the commit that added it."""
     code, _ = _git(root, "ls-files", "--error-unmatch", "--", relative)
@@ -661,7 +661,7 @@ def _clause_problems(where: str, report: dict, said: str) -> list[str]:
 
 
 def _stamp_problems(where: str, entry_id: str, entry: dict, report: dict, relative: str, folder: Path) -> list[str]:
-    """A STAMPED REPORT NOBODY HAS CLEARED (Tane, 22 Dec 2026: "the check names it under every status but "suspect: with
+    """A STAMPED REPORT NOBODY HAS CLEARED (the owner, 22 Dec 2026: "the check names it under every status but "suspect: with
     the lead""): what is wrong with an entry that names this report under the status it reads. [] where the report is not
     stamped, where the entry is with the lead, or where the lead's word clears it (`clears`, read from `folder`)."""
     if report.get("may_be_recorded_as_tested") is not False or str(entry.get("status") or "").strip().lower().startswith(SUSPECT_STATUS):
@@ -691,19 +691,19 @@ def _stamped_and_pre_registered(name: str, entry_id: str, entry: dict, root: Pat
 
 
 def _report_problems(name: str, entry_id: str, entry: dict, status: str, root: Path) -> list[str]:
-    """THE CHECK OPENS THE REPORT A TESTED ENTRY NAMES (Tane, 14 Dec 2026, 4.5), in a workstream's file: each report is
+    """THE CHECK OPENS THE REPORT A TESTED ENTRY NAMES (the owner, 14 Dec 2026, 4.5), in a workstream's file: each report is
     there, is JSON, was made for this entry; and a report the alarm stamped is not recorded as tested (6.9: its status
     is "suspect: with the lead" until the lead clears it). Paths are from the root of the working copy the file is in.
 
-    AND HOLDS THE ENTRY TO ITS REPORTS (Tane, 20 Dec 2026, his ruling 2b on report 01c: "both indexes; tier, sign, seed
+    AND HOLDS THE ENTRY TO ITS REPORTS (the owner, 20 Dec 2026, his ruling 2b on report 01c: "both indexes; tier, sign, seed
     and verdict as the reports have them; each report tracked and unchanged since its commit"), for every status after
     "pre-registered": a report git does not track, or that has changed since the commit that added it; a tier,
     predicted sign or noise seed other than the one the report ran on; an S&P 500 report whose verdict at the registered
     tier ("not shown" or "clears both bars") the entry's result does not read, or whose other verdict the result reads
-    too; and no report, among those that can be read and were made for the entry, for either index. And (Tane, 22 Dec
+    too; and no report, among those that can be read and were made for the entry, for either index. And (the owner, 22 Dec
     2026) an S&P 400 report whose clause the entry's result does not read in its words (`clause_words`), or reads otherwise too.
 
-    A STAMPED REPORT is named under every status but "suspect: with the lead" until the lead's word clears it (Tane, 20 Dec
+    A STAMPED REPORT is named under every status but "suspect: with the lead" until the lead's word clears it (the owner, 20 Dec
     2026, 2h, and 22 Dec 2026; `_stamp_problems`). A suspect entry with a stamped report needs none for the index it has not run."""
     problems, indexes, with_the_lead = [], set(), False
     folder = root / "research" / "registry"

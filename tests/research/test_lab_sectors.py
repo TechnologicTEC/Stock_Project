@@ -1,6 +1,6 @@
 """
 One sector source for every name in the lab: SEC industry codes, mapped once
-(Tane, 4 Dec 2026; plan task 2.4).
+(the owner, 4 Dec 2026; plan task 2.4).
 
 The table turns a company's 4-digit SEC industry code (SIC) into one of the
 engine's own sector buckets, so the lab's sectors can be compared with the

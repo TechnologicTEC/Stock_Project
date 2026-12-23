@@ -1,5 +1,5 @@
 """
-What the harness takes from a feature's registry entry (Tane, 12 Dec 2026,
+What the harness takes from a feature's registry entry (the owner, 12 Dec 2026,
 his point 3a: "The harness reads the feature's registry entry by its id. It
 refuses an id with no entry, an entry not "pre-registered", or a registry
 file with uncommitted changes. It takes the tier, the predicted sign and the
@@ -216,7 +216,7 @@ def test_an_entry_without_a_tier_a_sign_of_one_or_a_whole_noise_seed_is_refused(
         registry.registered("WS06-MOM", folder)
 
 
-# --- what it registered first (Tane, 20 Dec 2026, his ruling 2a on report 01c) ------------------------------------------
+# --- what it registered first (the owner, 20 Dec 2026, his ruling 2a on report 01c) ------------------------------------------
 # "An entry whose tier, sign or seed differ from the commit that first added it is refused." The commit that first added
 # it is the first in git's history whose registry files hold an entry with its id. Probe R17 of report 01c: an entry
 # run, read, its tier and sign changed and committed, and run again.
@@ -284,7 +284,7 @@ def test_a_noise_seed_that_an_entry_of_another_file_has_is_refused(tmp_path):
         registry.registered("WS06-REV", folder)
 
 
-# THE SEED RULE, CHANGED (Tane, 14 Dec 2026): "a noise seed is refused if another entry's seed field, or a gate's
+# THE SEED RULE, CHANGED (the owner, 14 Dec 2026): "a noise seed is refused if another entry's seed field, or a gate's
 # recorded seed, holds the same number. Numbers in words, comments, hashes and results no longer block a seed." A seed
 # field is a field named `seed` or ending in `_seed` (noise_seed, feature_seed), in an entry or in a block of its own,
 # as the gates' seeds are recorded. Until that day any number written anywhere in the registry files blocked a seed.
@@ -352,7 +352,7 @@ def test_an_entry_may_write_its_own_seed_in_its_own_words(tmp_path):
     assert registry.registered("WS06-MOM", folder)["noise_seed"] == 6000001
 
 
-# --- the seed range (Tane, 14 Dec 2026, his ruling 6.15 on report 01a) ----------------------------------------------
+# --- the seed range (the owner, 14 Dec 2026, his ruling 6.15 on report 01a) ----------------------------------------------
 # "The harness refuses a seed outside the workstream's range (the file's name gives it)." Prompt 11.2: WS-XX takes its
 # seeds from XX,000,001 to XX,999,999; a workstream's file is research/registry/ws_XX.yaml (PROGRAM.md Section 9). The
 # lead's files (phase-N.yaml) and ws-00.yaml keep their seeds as registered.
@@ -369,7 +369,7 @@ def test_a_seed_outside_the_workstreams_range_is_refused(tmp_path, seed, inside)
             registry.registered("WS06-MOM", folder)
 
 
-# "a seed with a leading zero refused (1.12)" (Tane, 20 Dec 2026, his ruling 2j on report 01c). YAML reads one as an octal
+# "a seed with a leading zero refused (1.12)" (the owner, 20 Dec 2026, his ruling 2j on report 01c). YAML reads one as an octal
 # number: 0571600000 was accepted as 99,024,896 (probe D10).
 
 @pytest.mark.parametrize("name, prefix, written, read", [
@@ -412,7 +412,7 @@ def test_the_leads_files_keep_their_seeds_as_registered(tmp_path):
     assert registry.registered("WS00-X", folder)["noise_seed"] == 20990001
 
 
-# --- the lead's files are a fixed list (Tane, 20 Dec 2026, his ruling 2g on report 01c) ------------------------------
+# --- the lead's files are a fixed list (the owner, 20 Dec 2026, his ruling 2g on report 01c) ------------------------------
 # "I change my word of 14 Dec. The lead's files are a fixed list in the code: phase-1.yaml to phase-4.yaml and ws-00.yaml.
 # No other name is read as the lead's." Until then any phase-N.yaml was read as the lead's. The probes that got through
 # for finding 1.7: D13 and D12 are here, R13 in test_lab_harness_registry.py, T13 in test_lab_registry.py.
@@ -518,7 +518,7 @@ def test_the_registry_check_names_a_noise_seed_two_entries_share(tmp_path):
     assert any("6000001" in problem and "WS06-MOM" in problem and "WS06-REV" in problem for problem in got["problems"])
 
 
-# --- a stamped run, and the lead's word for a run again (Tane, 14 Dec 2026, 4.5 and 6.9 on report 01a) ---------------
+# --- a stamped run, and the lead's word for a run again (the owner, 14 Dec 2026, 4.5 and 6.9 on report 01a) ---------------
 # "A status for a stamped run ("suspect: with the lead"), accepted by the check and refused by the harness." "A run
 # again is on the lead's recorded word only": "a dated block runs_again_<date> in a lead's registry file ... one line per
 # entry and index with my words, the reason and the earlier report's new name, read only from a lead's file that git

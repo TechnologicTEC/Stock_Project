@@ -30,7 +30,7 @@ A row beyond that is a DIFFERENCE. Differences are counted by whether the
 hold holds an event (a dividend, a split, a spin-off) and listed by name with
 the largest. Nothing is corrected.
 
-SAID BESIDE THE RESULT (Tane, decision C): for the 23 spin-offs left "as is"
+SAID BESIDE THE RESULT (the owner, decision C): for the 23 spin-offs left "as is"
 the factor is Alpaca's own, so on those days this compares Alpaca with
 itself. And a dividend is matched by symbol: a ticker that passed to another
 company carries the other company's dividends.

@@ -1,4 +1,4 @@
-"""The usage check: where the tokens of the lead sessions went (Tane, 13 Dec 2026).
+"""The usage check: where the tokens of the lead sessions went (the owner, 13 Dec 2026).
 
 It measures; it changes nothing. It reads Claude Code's session transcripts (one JSONL file a session) from a folder
 named on the command line, and for each session it says how many tokens went on:
@@ -9,16 +9,16 @@ named on the command line, and for each session it says how many tokens went on:
   - command output, by kind: the hook (a command that runs `git commit`), pytest, git, gh, scripts, python -c,
     reading files through the shell, and the rest. A command is given the first kind it matches, in that order, so
     a command that does two things is booked whole under one;
-  - subagent reports and background notifications, which reach the model as "queued commands" beside Tane's own;
+  - subagent reports and background notifications, which reach the model as "queued commands" beside the owner's own;
   - result JSON files read (a file under a `results` folder ending .json, by the Read tool or named in a command);
-  - what the model wrote: edits and writes by file, commands, text to Tane, thinking;
+  - what the model wrote: edits and writes by file, commands, text to the owner, thinking;
 
 and how full its context was when it ended.
 
 HOW A TOKEN IS MEASURED. Every model call in a transcript carries the API's own count of what it read
 (`input_tokens + cache_creation_input_tokens + cache_read_input_tokens`: the context of that call) and of what it
 wrote (`output_tokens`, with `thinking_tokens` among them). Between two calls the context grows by what the earlier
-call wrote and by what came in after it: tool results, Tane's messages, attachments. So the growth between two calls,
+call wrote and by what came in after it: tool results, the owner's messages, attachments. So the growth between two calls,
 less the earlier call's output, is the measured size of what came in, and it is split over the pieces that came in by
 their share of characters. The output is split the same way over what the call wrote, with its thinking tokens given
 to thinking. The first call's context holds what the transcript does not (the system prompt and the tool list): its
@@ -81,7 +81,7 @@ SHELL_READ = re.compile(r"(^|[\s;|&(])(cat|head|tail|sed\s+-n|Get-Content|gc|Sel
 # `git commit` as a command (git's own options may come between), never `^{commit}` or `--abbrev-commit`
 GIT_COMMIT = re.compile(r"(^|[\s;|&(])git(\s+-[Cc]\s+\S+|\s+--\S+)*\s+commit\b")
 PYTHON_C = re.compile(r"\bpython[0-9.]*(\.exe)?((\s+-[IuBEsS]+)|(\s+-X\s+\S+))*\s+-c\b")
-# what came in as a "queued command" that Tane did not type: a subagent's hand-back, or a background task's notice
+# what came in as a "queued command" that the owner did not type: a subagent's hand-back, or a background task's notice
 HAND_BACK = re.compile(r"Subagent hand-back|<agent-message\b")
 NOTIFICATION = re.compile(r"<task-notification>")
 HOOK_LINE = re.compile(r"[\d,]+ (passed|failed)[^\n]*? in (?P<s>[\d.]+)s\b")       # pytest's last line, as the hook prints it
@@ -283,7 +283,7 @@ def read_session(path: Path) -> dict:
                     if btype == "thinking":
                         pieces.append(Piece("model: thinking", "thinking", len(block.get("thinking") or ""), index + 1, "out"))
                     elif btype == "text":
-                        pieces.append(Piece("model: text to Tane", "text", len(block.get("text") or ""), index + 1, "out"))
+                        pieces.append(Piece("model: text to the owner", "text", len(block.get("text") or ""), index + 1, "out"))
                     elif btype == "tool_use":
                         name = block.get("name") or "?"
                         given = block.get("input") if isinstance(block.get("input"), dict) else {}
@@ -330,7 +330,7 @@ def read_session(path: Path) -> dict:
                         elif not starter_prompt_seen:
                             cat, starter_prompt_seen = "starter prompt", True
                         else:
-                            cat = "Tane's messages"
+                            cat = "the owner's messages"
                         pieces.append(Piece(cat, cat, len(text), step(), "in", starter=(cat == "starter prompt")))
                 continue
 
@@ -347,7 +347,7 @@ def read_session(path: Path) -> dict:
                     elif NOTIFICATION.search(text):
                         pieces.append(Piece("background notifications", "notification", len(text), step(), "in"))
                     else:
-                        pieces.append(Piece("Tane's messages", "typed while the model worked", len(text), step(), "in"))
+                        pieces.append(Piece("the owner's messages", "typed while the model worked", len(text), step(), "in"))
                     continue
                 pieces.append(Piece("attachments (reminders, hook output, listings)", attachment.get("type") or "?",
                                     len(text), step(), "in"))

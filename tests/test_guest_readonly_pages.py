@@ -1,6 +1,6 @@
 """
 The Screener, Validation and Trading Bot pages, opened read-only by the guest
-demo (Tane, 3 Dec 2026; plan in docs/guest-readonly-pages-plan.md).
+demo (the owner, 3 Dec 2026; plan in docs/guest-readonly-pages-plan.md).
 
 A guest sees what a scheduled job already stored and nothing else: no control
 that runs a screen or a validation, no control that writes, and no call to any
@@ -391,7 +391,7 @@ def test_an_owners_leaderboard_stays_folded_as_before():
 
 
 # --------------------------------------------------------------------------
-# The page cache is kept apart by who is looking (Tane, 3 Dec 2026). A guest on
+# The page cache is kept apart by who is looking (the owner, 3 Dec 2026). A guest on
 # a read-only page computes its results without fetching, so they can be
 # thinner than an owner's. Neither may be handed to the other.
 # --------------------------------------------------------------------------

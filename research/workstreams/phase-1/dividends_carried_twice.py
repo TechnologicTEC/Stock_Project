@@ -1,6 +1,6 @@
 """A dividend the saved list holds ONCE and the fully adjusted series takes out
 TWICE, across a change of ticker: measured from price levels, and what a fix
-would touch counted from days. (Tane, 11 Dec 2026: "every real dividend is
+would touch counted from days. (the owner, 11 Dec 2026: "every real dividend is
 taken out exactly once, whatever doubled it. By the materiality rule.")
 Written and committed before it is run. NOTHING IS FIXED HERE: no table and
 no series is changed by this script.
@@ -25,14 +25,14 @@ FOR EACH, by the words of research.lab.double_dividends:
   - TOO HIGH BY: ONCE less one, in percent: what the series' return across
     the day is too high by if the dividend is in it twice.
 
-THE RULE, written before any of it is measured (the materiality rule Tane
+THE RULE, written before any of it is measured (the materiality rule the owner
 confirmed on 11 Dec 2026):
   TAKE OUT ONCE     it reads TWICE, it is too high by MORE THAN 1%, and a
                     member hold of 21 trading days entered in the discovery
                     months (January 2016 to October 2021) contains the day
   NONE: UNDER THE LINE   it reads TWICE and one of the other two is not so:
                     a known limit, recorded
-  NOT SETTLED       anything else: listed for Tane, nothing fixed
+  NOT SETTLED       anything else: listed for the owner, nothing fixed
 
 WHAT A FIX WOULD TOUCH, members only, by the calendar (the rule of
 double_dividend_touch_fixed.py): the member months whose hold of 21, 63, 126

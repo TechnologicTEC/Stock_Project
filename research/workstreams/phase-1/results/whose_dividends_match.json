@@ -14,8 +14,8 @@
   "readings": {
     "BNY": "confirmed",
     "COR": "confirmed",
-    "DOC": "between: brought to Tane as it is",
-    "CADE": "between: brought to Tane as it is"
+    "DOC": "between: brought to the owner as it is",
+    "CADE": "between: brought to the owner as it is"
   },
   "each": [
     {
@@ -1454,7 +1454,7 @@
         "PEAK"
       ],
       "rows_under_the_earlier_tickers": 35,
-      "reading": "between: brought to Tane as it is",
+      "reading": "between: brought to the owner as it is",
       "a_no_day_is_the_own_companys": true,
       "b_the_own_ex_days_step_once": false,
       "days": {
@@ -1976,7 +1976,7 @@
         "BXS"
       ],
       "rows_under_the_earlier_tickers": 24,
-      "reading": "between: brought to Tane as it is",
+      "reading": "between: brought to the owner as it is",
       "a_no_day_is_the_own_companys": true,
       "b_the_own_ex_days_step_once": false,
       "days": {

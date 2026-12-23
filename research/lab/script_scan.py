@@ -1,6 +1,6 @@
 """
 Which research scripts can reach the engine's price code without the lab's
-price-source guard? (Tane, 8 Dec 2026: "A test that scans the research
+price-source guard? (the owner, 8 Dec 2026: "A test that scans the research
 scripts and fails if one imports the engine's price code (anything that can
 fetch) without the lab's price-source guard.")
 

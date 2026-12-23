@@ -158,7 +158,7 @@ def cushion_for(orders: list[Order], *, equity: float, cash: float) -> float:
     into, `risk.CUSHION_BUYS_MAY_USE`): it is there for a sale that fills below
     the price it was counted at, leaving a same-run buy short. A run
     whose orders are ONLY retry buys (`Order.refill`) has no sale to come up
-    short, so it may use the cushion — Tane, 3 Nov 2026, after composite could
+    short, so it may use the cushion — the owner, 3 Nov 2026, after composite could
     spend $577.84 above its cushion and ZION's full slot was $585.57. The buy is
     still whole and still has to fit in the cash itself (`fund`), so the account
     never goes negative.
@@ -190,7 +190,7 @@ def fund(orders: list[Order], positions: list[Position], *,
     ended the day $313.74 overdrawn. Nothing bounced: Alpaca grants these paper
     accounts 4x buying power, so an overdraft just shows up as negative cash.
 
-    The rule, Tane's, for all five strategies: **a stock is bought only when the
+    The rule, the owner's, for all five strategies: **a stock is bought only when the
     cash for the whole position is there.** Nothing is bought in part, nothing is
     borrowed, and the account never goes negative. A buy that doesn't fit is
     refused and journalled; it is retried on a later run, when a sale has freed

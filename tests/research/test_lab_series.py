@@ -1,5 +1,5 @@
 """
-Rulings on a price series (Tane, 4 Dec 2026: "resolve, with reasons, not
+Rulings on a price series (the owner, 4 Dec 2026: "resolve, with reasons, not
 defaults"). A series that came back for a ticker is not always one company's:
 a ticker can pass to another company, and a company's history can come back
 in two pieces. Each ruling says, for one name, which bars are its own and why.
@@ -104,7 +104,7 @@ def test_pairs_of_files_holding_the_same_bars_are_found_among_many():
     assert got == [{"one": "DD", "other": "DOW", "same": 5, "first_same": "2016-01-04", "last_same": "2016-01-08"}]
 
 
-# --- the bankruptcy-gap rule and one series from pieces (Tane, 4 Dec 2026) ---
+# --- the bankruptcy-gap rule and one series from pieces (the owner, 4 Dec 2026) ---
 # "No return across a gap over 30 days, and the name is gone at its last bar before the
 # gap; post-gap bars are never joined on." A name's bars are therefore a list of
 # STRETCHES. A return is only ever measured inside one stretch, or across a join that
@@ -176,7 +176,7 @@ def test_a_join_checked_on_price_counts_as_joined():
 
 
 def test_a_join_the_companys_own_filing_shows_to_be_one_share_for_one_counts_as_joined():
-    # Tane, 4 Dec 2026: a return crosses a join where the company's filing shows one share became one
+    # The owner, 4 Dec 2026: a return crosses a join where the company's filing shows one share became one
     # share with nothing handed out (Praxair into Linde plc).
     earlier = _piece("earlier", ["2018-10-29", "2018-10-30"], link="shown by a filing")
     first = _piece("first", ["2018-10-31"])
@@ -207,7 +207,7 @@ def test_another_companys_bars_under_the_same_name_are_never_joined_on():
 
 
 def test_a_ticker_passed_to_a_company_the_member_handed_out_gives_no_return_across_and_the_member_is_not_gone():
-    # Tane, 7 Dec 2026: "a hold that contains a pass gets no return, at every horizon, as for AA's and
+    # The owner, 7 Dec 2026: "a hold that contains a pass gets no return, at every horizon, as for AA's and
     # Arconic's months". Alcoa Inc. traded under AA to 31 October 2016. From 1 November the bars under AA are
     # the new Alcoa Corporation's, and the member traded on as ARNC: it did not stop trading, so its stretch
     # must not end "gone" (a hold would then be cut short at the last bar, the rule for a delisted name).
@@ -265,7 +265,7 @@ def test_a_piece_with_no_own_bar_is_refused():
         series.own_stretches([_piece("earlier", ["2020-11-16"], not_after=date(2020, 1, 1))], gap_days=30)
 
 
-# --- one series on two bases (registry phase-1.yaml, P1-C1; Tane, 4 Dec 2026) ---
+# --- one series on two bases (registry phase-1.yaml, P1-C1; the owner, 4 Dec 2026) ---
 # A fully adjusted close depends on the day it is asked for: once a dividend has gone ex,
 # every earlier close is scaled by one factor and rounded to cents again. Two pulls of one
 # name are the same series when (a) the constant between them is the factor the confirmed

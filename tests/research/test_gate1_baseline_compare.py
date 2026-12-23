@@ -1,4 +1,4 @@
-"""Gate 1's comparison of the 2021-26 baseline (research/workstreams/phase-1/audit2/gate1_baseline_compare.py): Tane, 22 Dec
+"""Gate 1's comparison of the 2021-26 baseline (research/workstreams/phase-1/audit2/gate1_baseline_compare.py): the owner, 22 Dec
 2026: "Only the commit stamp, and fields the code has added since, may differ. Name each one." Made-up files only."""
 from __future__ import annotations
 

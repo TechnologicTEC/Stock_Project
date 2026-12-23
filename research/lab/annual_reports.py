@@ -1,5 +1,5 @@
 """
-Which company's annual report shows the traded ticker (Tane's rules of 4 Dec
+Which company's annual report shows the traded ticker (the owner's rules of 4 Dec
 2026 for names with more than one candidate company).
 
 - Parent against subsidiary: the company that issued the listed shares, whose

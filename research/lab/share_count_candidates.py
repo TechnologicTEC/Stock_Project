@@ -1,9 +1,9 @@
 """
 THREE CANDIDATE RULES for accepting a new share-count level, written to be
-MEASURED (Tane, 5 Dec 2026, about 4:50pm NZ; registry phase_1_decisions,
+MEASURED (the owner, 5 Dec 2026, about 4:50pm NZ; registry phase_1_decisions,
 share_count_acceptance).
 
-SINCE THE EVENING OF 5 DEC 2026: TANE CHOSE RULE C, with his change (after a
+SINCE THE EVENING OF 5 DEC 2026: THE OWNER CHOSE RULE C, with his change (after a
 shell company's count the first real count is accepted at once: shell_under)
 and with a zero count being no count (without_zero_counts). That is what the
 lab's market cap, version 1, uses (research.lab.market_cap.accepted_counts
@@ -12,7 +12,7 @@ it. What follows is the note as it was written before the measurement.
 
 NONE IS ADOPTED (as written before the measurement). Nothing in the lab uses
 this module: research.lab.market_cap is as it was, and the universe table is
-not touched. The rule Tane chooses goes into the lab's market cap test
+not touched. The rule the owner chooses goes into the lab's market cap test
 first; the others stay here only as what was measured.
 
 Why they are needed. The share-count rule takes a count as filed, and a few
@@ -22,7 +22,7 @@ change from an error that lasts, and a check against the last unflagged count
 never recovers from a real change. What both lack is a way for a new level to
 be ACCEPTED.
 
-THE THREE RULES, in Tane's words:
+THE THREE RULES, in the owner's words:
   A  a jump is accepted once the other source agrees with it
   B  a jump is accepted once the company's next count confirms it
   C  a count that jumps beyond 2x or 0.5x of the last accepted count is
@@ -38,7 +38,7 @@ answer on a day does not change when later filings are added.
 
 WHAT HIS WORDS LEAVE TO BE MADE EXACT. The lead's reading, the same for all
 three rules so that they differ only in how a jump gets accepted. Each is
-listed for Tane with the numbers:
+listed for the owner with the numbers:
   the counts      the counts the share-count rule would use, in the order
                   each became the rule's count: on every day a count is
                   filed, the newer of the cover-page count and the engine's
@@ -136,7 +136,7 @@ def _over(top: float, bottom: float) -> float:
 
 
 def without_zero_counts(sources: dict) -> dict:
-    """The sources with every count of zero left out, as if it had not been filed (Tane, 5 Dec 2026,
+    """The sources with every count of zero left out, as if it had not been filed (the owner, 5 Dec 2026,
     about 7:25pm NZ: "A zero count is no count: never accepted, never the reference for the next
     count"). With them gone a zero is never the newest count, never accepted and never compared
     against; the count before it stays in use while it is in age. What is handed in is not changed."""
@@ -186,7 +186,7 @@ def walk(sources: dict, splits: list[tuple[date, float]], rule: str, *, shell_un
                   number. So the last accepted count is always the same company's, and the first count
                   after a change of number is that walk's first count, taken as it is.
     splits        the name's splits, [(first day on the new basis, factor)]
-    shell_under   Tane's change to rule C (5 Dec 2026, about 6:10pm NZ): "after ... a shell company's
+    shell_under   the owner's change to rule C (5 Dec 2026, about 6:10pm NZ): "after ... a shell company's
                   first real count, accept the first count at once". Where the last accepted count is
                   under this many shares it is a shell company's (a new holding company before it
                   holds anything files 100 or 1,000), and the next count that is far from it is

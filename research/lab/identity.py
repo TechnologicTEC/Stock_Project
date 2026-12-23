@@ -1,13 +1,13 @@
 """
 The identity rule as the lab applies it.
 
-THE RULE (registry ws-00.yaml, WS00-H2016, identity_rule; Tane, 3 Dec 2026): a
+THE RULE (registry ws-00.yaml, WS00-H2016, identity_rule; the owner, 3 Dec 2026): a
 price series is a company's own only on days when SEC's dated ticker lists
 carry that company's number. The lists are copies of SEC's ticker file saved
 at the time (research.lab0.identity.load_history, listed_span); the first is
 dated 3 January 2021.
 
-WHAT TANE RULED ON 7 DEC 2026, after the rule's count flagged 30 names:
+WHAT THE OWNER RULED ON 7 DEC 2026, after the rule's count flagged 30 names:
   - "Before January 2021 the change log governs, as registered: no cut." A day
     before the first dated list is never flagged here. No list exists for it.
   - "A change of company number with the same shares ... not a cut. Teach the

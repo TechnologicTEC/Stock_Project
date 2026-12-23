@@ -1,4 +1,4 @@
-"""Spirit MTA REIT's trading symbol, read in its OWN filings (Tane, 7 Dec
+"""Spirit MTA REIT's trading symbol, read in its OWN filings (the owner, 7 Dec
 2026: "SMTA: cite the symbol first. Read Spirit MTA REIT's own 10-K or Form
 10 for its trading symbol."). It gathers the sentences; the lead reads them.
 Written and committed before it is run.

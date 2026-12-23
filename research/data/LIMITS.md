@@ -4,7 +4,7 @@
 sources"): Alpaca, for one, at most 100 calls a minute, between noon and
 midnight NZ. This file says what each provider allows and what Phase 0 did. A
 workstream does not pull data: it writes a request in `research/requests/` and
-the lead pulls. (Added 22 Dec 2026, on Tane's rulings on report 01c.)
+the lead pulls. (Added 22 Dec 2026, on the owner's rulings on report 01c.)
 
 Checked 2 Dec 2026 (UTC). Every limit below comes from one of three places, and
 the table says which:
@@ -79,7 +79,7 @@ or confirmed before any of these is recommended.
    sector profiles for past index members, at most 270 calls, 1.5 seconds apart
    (40 a minute), saved to disk and never repeated. Sectors for today's names
    come from the copied profiles.
-   **Tane, 3 Dec 2026:** that one pull is accepted. The rule stays "ask
+   **The owner, 3 Dec 2026:** that one pull is accepted. The rule stays "ask
    first". A request to call Finnhub must state:
    - the number of calls;
    - the pace, no faster than 30 a minute (half the limit);
@@ -120,7 +120,7 @@ Limits of what a provider holds, not of how fast it may be asked. Each is
 measured; the files are in `research/workstreams/phase-1/results/`.
 
 - **Alpaca's dividend list misses some special dividends. WS-07 must build
-  dividend features from SEC filings, not from Alpaca** (Tane, 4 Dec 2026).
+  dividend features from SEC filings, not from Alpaca** (the owner, 4 Dec 2026).
   Alpaca's fully adjusted prices follow its own list, so a dividend the list
   lacks is missing from total returns too.
   - Known cases: Cracker Barrel, where the filings give a regular and a
@@ -133,10 +133,10 @@ measured; the files are in `research/workstreams/phase-1/results/`.
     ticker changed, and is neither in the list under CADE nor in the
     series, which carries no step that day. It is 0.69% of the close the
     day before (29.17). One S&P 400 member hold of 21 trading days contains
-    it, a validation month. A known limit, not fixed (Tane, 12 Dec 2026;
+    it, a validation month. A known limit, not fixed (the owner, 12 Dec 2026;
     `other_companys_dividends_by_ruling.json`).
   - Where Alpaca lists a dividend at an amount DIFFERENT from a cited
-    filing, the filed amount is used (Tane, 12 Dec 2026): a table of such
+    filing, the filed amount is used (the owner, 12 Dec 2026): a table of such
     days, `dividends_at_the_filed_amount.csv`, read by the price door. It
     holds one day, Macerich's of 21 April 2020 (listed 1.40 and 0.50, filed
     0.50). No other day was looked for under the rule. Cracker Barrel's and

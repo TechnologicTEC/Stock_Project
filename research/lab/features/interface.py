@@ -65,7 +65,7 @@ class Feature:
         return got
 
 
-_TABLE_RULE = ('"New data comes in as a panel table with a "date" column, the day it became public" (Tane, 14 Dec 2026, 6.1); '
+_TABLE_RULE = ('"New data comes in as a panel table with a "date" column, the day it became public" (the owner, 14 Dec 2026, 6.1); '
                "each date a plain day (datetime.date)")
 
 
@@ -95,7 +95,7 @@ class Panel:
     tables    {name: a frame with a "date" column}: anything else a feature reads, each row dated by
               the day it became public. A view hands over only the rows dated on or before its day.
 
-    NEW DATA COMES IN THIS WAY ONLY (Tane, 14 Dec 2026, his ruling 6.1 on report 01a): "New data comes in
+    NEW DATA COMES IN THIS WAY ONLY (the owner, 14 Dec 2026, his ruling 6.1 on report 01a): "New data comes in
     as a panel table with a "date" column, the day it became public, and a feature reads it only through
     view.table. A feature module never opens a file; a scan test fails one that does"
     (research.lab.rule_scan.features_that_open). A table that is not a frame, has no "date" column, or
@@ -147,7 +147,7 @@ def _names_door(source, months: dict, loaded: dict):
 
 
 class View:
-    """A panel as of one scoring day. Nothing later comes out of it, and NOTHING LATER IS IN IT (Tane, 20 Dec 2026, his
+    """A panel as of one scoring day. Nothing later comes out of it, and NOTHING LATER IS IN IT (the owner, 20 Dec 2026, his
     ruling 2d on report 01c: "the view holds a copy cut at its day, with no way back to the panel"): the months up to its
     day with their members, a copy of each table's rows dated up to its day, and a door that hands over a name on one of
     those months' days. Until that day it held the panel, and a feature could read past its day through it. A feature

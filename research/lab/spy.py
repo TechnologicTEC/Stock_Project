@@ -1,6 +1,6 @@
 """
 SPY's total-return closes, for the long-only figure "over SPY" (PROGRAM.md
-Section 6.2, item 4). Tane, 12 Dec 2026, session 3: "Total return, as for
+Section 6.2, item 4). The owner, 12 Dec 2026, session 3: "Total return, as for
 members."
 
 WHERE THEY COME FROM. Members' total returns are made from Alpaca's fully
@@ -12,7 +12,7 @@ Yahoo is never a price source: the Yahoo file of SPY the lab holds is read
 for the market's trading DAYS only.
 
 THE CHECK (`check`), on price LEVELS only, before a run is handed a close.
-Every real dividend is taken out of a member's series exactly once (Tane,
+Every real dividend is taken out of a member's series exactly once (the owner,
 11 Dec 2026); SPY's series is held to the same.
   a. every one of the market's trading days in the span has a bar, and no
      bar falls on another day;
@@ -33,7 +33,7 @@ Alpaca's list and its series hold no dividend of SPY in March 2016 or in
 June 2018. THE CHECK'S FAULT: (c) and (d) hold the series to the vendor's own
 list, so a dividend neither holds passes both.
 
-TANE'S RULINGS, 12 Dec 2026, session 4.
+THE OWNER'S RULINGS, 12 Dec 2026, session 4.
   March 2016 and June 2018: "(ii), cite and fix. Read the fund's own record
   of its distributions ... Hold ALL of Alpaca's 41 listed dividends against
   that record ... Then take the two out by a ruled table that cites the
@@ -59,7 +59,7 @@ it cites. A row that cites nothing is an error.
                   dividend takes out, as a member's fix uses it. A day the
                   series already steps on is refused: never a second time.
   known limit     a listed dividend the series takes out at another amount,
-                  ruled by Tane to stand. Nothing is changed. The row holds
+                  ruled by the owner to stand. Nothing is changed. The row holds
                   the step that was measured; the day is named in the result
                   with its figures, and only that step is the ruled one.
 
@@ -104,7 +104,7 @@ RULINGS = _PHASE_1 / "spy_series_rulings.csv"                  # the table of ru
 HALF_A_CENT = double_dividends.HALF_A_CENT
 NOT_ONCE, NO_BAR = "not once", "no bar on its ex-date"
 TAKE_OUT, KNOWN_LIMIT = "take out once", "known limit"
-FULL_YEARS = range(2016, 2026)                                 # Tane: "every full calendar year from 2016 to 2025"
+FULL_YEARS = range(2016, 2026)                                 # the owner: "every full calendar year from 2016 to 2025"
 QUARTER_MONTHS = [3, 6, 9, 12]
 PARTS = ("a_every_trading_day_has_a_bar", "b_never_split", "c_every_listed_dividend_is_taken_out_once",
          "d_no_step_without_a_listed_dividend", "e_four_ex_dates_in_every_full_year")

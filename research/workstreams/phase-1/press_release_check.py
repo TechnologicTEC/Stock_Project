@@ -1,5 +1,5 @@
 """Check both change logs against S&P's own press releases, 2016 to August 2021
-(Tane, 4 Dec 2026).
+(the owner, 4 Dec 2026).
 
 Reads the saved releases (press_release_fetch.py), takes each one's summary
 table, and compares every S&P 500 and S&P 400 addition and deletion with the

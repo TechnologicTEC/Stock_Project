@@ -1,5 +1,5 @@
 """The trading symbols of the companies handed out in the 13 spin-offs left "as
-is" that have no cited symbol, READ IN THE COMPANY'S OWN FILINGS (Tane, 8 Dec
+is" that have no cited symbol, READ IN THE COMPANY'S OWN FILINGS (the owner, 8 Dec
 2026: "Yes to reading filings for the 13 with no cited symbol, calls counted
 first."). It GATHERS passages for the lead to read. It rules nothing: a
 symbol goes into spin_off_terms_as_is.csv by hand, with the filing's number
@@ -8,7 +8,7 @@ and the sentence. Written and committed before it is run.
 THE 13 EVENTS are the ones results/spin_off_as_is_dry_run.json lists with no
 cited symbol in the saved filings. For three of them (HPE's two, TT's) the
 business was merged the same day into a company that already traded, and the
-company read is that ACQUIRER (Tane's rule of 8 Dec, registry phase-1.yaml,
+company read is that ACQUIRER (the owner's rule of 8 Dec, registry phase-1.yaml,
 merged_the_same_day_into_a_company_that_already_traded).
 
 THE COMPANY, never guessed: spin_off_symbol_companies.csv gives, for each

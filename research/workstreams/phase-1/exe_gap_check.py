@@ -1,4 +1,4 @@
-"""Does the lab read a return or a momentum across EXE's gap? (Tane, 8 Dec
+"""Does the lab read a return or a momentum across EXE's gap? (the owner, 8 Dec
 2026: "In the lab, apply the CIVI rule: no return across the gap, the later
 bars a separate stretch. Confirm the lab's own series reads no return or
 momentum across it (prices only).") Written and committed before it is run.
@@ -40,7 +40,7 @@ WHAT IS SHOWN, for each key:
      Counted beside it: how many of those holds are a member month of the
      key, by index and horizon, each listed.
 
-WHAT IS NOT SETTLED, AND IS SAID WITH THE RESULT. The lab's gap rule (Tane,
+WHAT IS NOT SETTLED, AND IS SAID WITH THE RESULT. The lab's gap rule (the owner,
 4 Dec 2026) ends the first stretch "gone": a hold that reaches the gap gets
 the return TO ITS LAST TRADED CLOSE, the registered rule for a delisted name
 (WS00-U4). CIVI's row ends "no return across": such a hold gets NO return.

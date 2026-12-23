@@ -1,4 +1,4 @@
-"""Housekeeping, 11 Dec 2026 (Tane's word): the settled records move into
+"""Housekeeping, 11 Dec 2026 (the owner's word): the settled records move into
 archive files so that the live files are short to read. NOTHING IS DELETED
 AND NO WORD IS CHANGED. No price, no return, no score, no call.
 
@@ -10,7 +10,7 @@ WHAT MOVES.
                          as research/LOG-archive.md and
                          research/CHANGELOG-archive.md, and moved into
                          research/archive/ with git mv later on 11 Dec 2026,
-                         on Tane's word, with research/HANDOFF-archive.md.
+                         on the owner's word, with research/HANDOFF-archive.md.
                          The paths here are where they are now.)
   research/registry/ws-00.yaml
                          the settled blocks of the entry WS00-H2016 (every
@@ -93,7 +93,7 @@ def record_pieces(live_name: str, archive_name: str, title: str, text: str) -> d
                f"the last `## ` heading: do not read this file whole.{nl}{nl}")
     archive_header = (f"# {title}: archive{nl}{nl}"
                       f"The entries of `{live_name}` dated before 10 Dec 2026, moved here on 11 Dec 2026 as{nl}"
-                      f"housekeeping (Tane's word). Word for word and in their order: nothing was deleted and{nl}"
+                      f"housekeeping (the owner's word). Word for word and in their order: nothing was deleted and{nl}"
                       f"nothing reworded. The entries from 10 Dec 2026 on are in `{live_name}`. `{short}` is a{nl}"
                       f"record of what was written then: it is not added to.{nl}{nl}")
     return {"live": header + pointer + kept, "archive": archive_header + moved, "header": header, "moved": moved, "kept": kept,
@@ -111,7 +111,7 @@ def registry_pieces(text: str, corrections: list) -> dict:
     nl = ending_of(text)
     left, taken = archive.take_blocks(text, ENTRY, KEEP)
     pointer = (f"    {POINTER_KEY}: >{nl}"
-               f"      MOVED ON 11 DEC 2026 AS HOUSEKEEPING (Tane's word). NOTHING WAS DELETED AND{nl}"
+               f"      MOVED ON 11 DEC 2026 AS HOUSEKEEPING (the owner's word). NOTHING WAS DELETED AND{nl}"
                f"      NO WORD CHANGED. Every other block of this entry, from `registered_on`{nl}"
                f"      to `stage_2_run_10_dec_night` (the registration, the rulings and the{nl}"
                f"      records of both stages), is in research/registry/ws-00-archive.yaml{nl}"
@@ -125,7 +125,7 @@ def registry_pieces(text: str, corrections: list) -> dict:
     live = archive.insert_before_block(live, ENTRY, "report_path", corrections_text(corrections, nl))
     header = (f"# WS-00: the archive of research/registry/ws-00.yaml.{nl}"
               f"#{nl}"
-              f"# Moved here on 11 Dec 2026 as housekeeping (Tane's word): the settled blocks{nl}"
+              f"# Moved here on 11 Dec 2026 as housekeeping (the owner's word): the settled blocks{nl}"
               f"# of the entry WS00-H2016, the one-time 2016-2021 test of the existing score,{nl}"
               f"# which has its result. Line for line, in their order: nothing was deleted{nl}"
               f"# and no word changed. The entry itself (its name, status, count, result,{nl}"

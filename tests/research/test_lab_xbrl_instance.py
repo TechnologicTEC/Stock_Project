@@ -7,7 +7,7 @@ share only, so a company with several classes has no cover-page count there.
 The per-class counts are in each report's own data file. Reports from about
 mid-2019 carry them inside the report's page; older ones only in this file.
 Used to check, on a sample of older reports, that the classes' counts still
-add up to the quarter's average (Tane, 5 Dec 2026).
+add up to the quarter's average (the owner, 5 Dec 2026).
 
 The fixtures are written from the format as the lead knows it. They are
 checked against a real filing by the script's one-report trial before any

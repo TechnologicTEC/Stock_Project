@@ -4,7 +4,7 @@ run again.
 
 WHY. Stage 1 was run on 10 Dec 2026 from commit 1c8cc0b. Stage 2 then stopped
 with an error before any result (a fault in the run script, not in a figure),
-so by Tane's word the fix meant a new commit and stage 1 again. Tane, that
+so by the owner's word the fix meant a new commit and stage 1 again. The owner, that
 night: "if stage 1's figures equal _run1's exactly and the two-process smoke
 passed, my go stands for stage 2 ... If anything differs, STOP and bring it
 to me."
@@ -30,7 +30,7 @@ exactly", recorded before stage 1 was run again).
      the same BYTE FOR BYTE. A scores file whose bytes differ is a
      difference, whatever its cells hold.
 "THE SAME" means no difference under 1 and every hash of 3 as expected.
-Anything else: STOP. Stage 2 is not started, and it goes to Tane.
+Anything else: STOP. Stage 2 is not started, and it goes to the owner.
 
 No cell of a scores file is read: the files are hashed. No price and no
 return is read. No call: the whole run is inside
@@ -108,7 +108,7 @@ def main() -> int:
               f"| the second likewise: {one['the_second_file_is_the_one_its_gates_file_names']} | the same byte for byte: "
               f"{one['the_two_files_are_the_same_byte_for_byte']}")
     print("STAGE 1'S SECOND RESULT IS THE SAME AS ITS FIRST." if the_same else
-          "STAGE 1'S SECOND RESULT IS NOT THE SAME AS ITS FIRST: STOP. Stage 2 is not started; this goes to Tane.")
+          "STAGE 1'S SECOND RESULT IS NOT THE SAME AS ITS FIRST: STOP. Stage 2 is not started; this goes to the owner.")
     print(f"wrote {OUT.name}")
     return 0 if the_same else 2
 

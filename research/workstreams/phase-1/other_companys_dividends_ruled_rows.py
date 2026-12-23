@@ -1,7 +1,7 @@
 """Adds COR's 24 days and DOC's 33 days to dividends_of_another_company.csv,
 from the rows of results/other_companys_dividends_by_ruling.json
 (`rows_for_a_table`): the days on which a fully adjusted series takes out
-another company's dividend. (Tane, 12 Dec 2026: "COR: yes, hold the step to
+another company's dividend. (the owner, 12 Dec 2026: "COR: yes, hold the step to
 CoreSite's own close. Record it first."; "DOC: confirmed; fix it (one
 dividend counted once).") Run only AFTER the fix is recorded with what it
 touches (research/CHANGELOG.md, 12 Dec 2026, "THE FIX OF COR's 24 DAYS AND
@@ -37,10 +37,10 @@ TABLE = HERE / "dividends_of_another_company.csv"
 EXPECTED = {"COR": 24, "DOC": 33, "CADE": 0}
 WHY = {
     "COR": ("listed under the symbol while another company (CoreSite Realty) used the ticker; the own company lists no dividend that day "
-            "under its earlier ticker, and the step is one dividend at CoreSite's own close the day before. Tane 12 Dec 2026: 'hold the "
+            "under its earlier ticker, and the step is one dividend at CoreSite's own close the day before. The owner 12 Dec 2026: 'hold the "
             "step to CoreSite's own close' (results/whose_dividends_match.json: confirmed; results/other_companys_dividends_by_ruling.json)"),
     "DOC": ("listed under the symbol while another company (Physicians Realty Trust) used the ticker; the own company lists no dividend "
-            "that day under its earlier tickers, and the step is not one dividend at the key's own close. Confirmed BY Tane's ruling of 12 "
+            "that day under its earlier tickers, and the step is not one dividend at the key's own close. Confirmed BY the owner's ruling of 12 "
             "Dec 2026, not by the rule of the match, which read DOC 'between' (results/other_companys_dividends_by_ruling.json)"),
 }
 

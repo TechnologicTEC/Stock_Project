@@ -1,6 +1,6 @@
 """
 A dividend Alpaca lists at an amount different from the filing takes the
-FILED amount (Tane, 12 Dec 2026; registry phase-1.yaml,
+FILED amount (the owner, 12 Dec 2026; registry phase-1.yaml,
 decisions_added_12_dec_2026).
 
 HIS RULE. "where Alpaca lists a dividend at an amount different from the

@@ -172,13 +172,13 @@ def test_no_price_file_at_all_is_an_error_not_an_empty_calendar(tmp_path):
 
 def test_name_months_ruled_to_have_no_return_are_read_as_a_set(tmp_path):
     path = tmp_path / "no_return_months.csv"
-    path.write_text('key,index,month,ruled_by,reason\nAA,sp500,2016-11,"Tane, 4 Dec 2026","the member traded as ARNC"\n',
+    path.write_text('key,index,month,ruled_by,reason\nAA,sp500,2016-11,"the owner, 4 Dec 2026","the member traded as ARNC"\n',
                     encoding="utf-8")
 
     assert prices.no_return_months(path) == {("AA", "sp500", "2016-11")}
 
 
-def test_the_labs_own_list_holds_the_two_months_tane_ruled():
+def test_the_labs_own_list_holds_the_two_months_the_owner_ruled():
     # Both are a member's month entered on the day its ticker passed to the company it handed out:
     # Alcoa Inc. in November 2016 (ruled 4 Dec 2026) and Arconic Inc. in April 2020 (ruled 7 Dec 2026).
     assert prices.default_no_return_months() == {("AA", "sp500", "2016-11"), ("ARNC", "sp500", "2020-04")}
@@ -243,7 +243,7 @@ def test_a_name_whose_split_adjusted_file_is_missing_is_an_error_not_no_splits(t
 # --- the price-series door: the rulings on the split lists applied to the adjusted closes ------
 #
 # A listed factor f on day E means the file holds every close before E divided by f (Community Health:
-# 0.25, so four times the close as traded). Tane's ruling of 7 Dec 2026 says what is done about each.
+# 0.25, so four times the close as traded). The owner's ruling of 7 Dec 2026 says what is done about each.
 
 def _three_files(folder: Path, key: str, bars) -> None:
     """bars: [(day, close as traded, split-adjusted close, fully adjusted close)], every day traded."""
@@ -261,7 +261,7 @@ def test_the_engines_factors_are_read_by_key_and_day_and_an_event_with_none_is_l
     assert prices.spin_off_factors(files.spin_off_factors) == {"CYH": {_day("2016-05-02"): 0.828}}
 
 
-# The engine's factors come from more than one pull since 8 Dec 2026 (Tane: "wherever a first close is cited and
+# The engine's factors come from more than one pull since 8 Dec 2026 (the owner: "wherever a first close is cited and
 # pulled, the engine's factor is used"): the first closes of 7 Dec, those of the spin-offs left as is, and the
 # closes his two rules of 8 Dec needed.
 
@@ -329,7 +329,7 @@ def test_a_spin_off_listed_as_a_split_is_put_right_in_the_adjusted_closes(tmp_pa
     assert len(got) == 1 and got[0]["ends"] == "end of the bars"
     assert list(got[0]["closes"]) == pytest.approx([76.0 * 0.25 * 0.8] * 5 + [14.25] * 5)
     # and after the fix the adjusted close of the day before is the close as traded x the right factor x
-    # every later event (0.95): the check Tane asked for, on made-up bars
+    # every later event (0.95): the check the owner asked for, on made-up bars
     assert got[0]["closes"][_day("2016-04-29")] == pytest.approx(20.0 * 0.8 * 0.95)
 
 
@@ -358,7 +358,7 @@ def test_no_return_across_cuts_the_stretch_at_the_day_and_changes_no_close(tmp_p
 
 
 def test_gone_cuts_the_stretch_at_the_day_and_ends_it_as_the_gap_rule_does(tmp_path):
-    # Tane, 8 Dec 2026 (CIVI, a reorganisation in bankruptcy): "give it the gap rule's ending ("gone")".
+    # The owner, 8 Dec 2026 (CIVI, a reorganisation in bankruptcy): "give it the gap rule's ending ("gone")".
     # No day is without a bar, so the gap rule cannot see it: the table says where the old shares end.
     _three_files(tmp_path / "first", "CIVI", [(d, 30.0, 34.0, 34.0) for d in BEFORE_MAY] + [(d, 31.0, 31.0, 31.0) for d in FROM_MAY])
     files = _files(tmp_path, fixes="CIVI,2016-05-02,0.8824,none,gone,a reorganisation in bankruptcy\n")
@@ -384,7 +384,7 @@ def test_a_ruling_on_a_day_that_is_not_one_of_the_names_own_bars_is_an_error(tmp
 
 # Smurfit Westrock (SW): its file holds WestRock's bars before 8 July 2024, and the table of fixes has a
 # row for WestRock's spin-off of 16 May 2016 under the key. Once a ruling says the bars before July 2024
-# are not SW's own (Tane, 7 Dec 2026: "CR and SW: cut, as the rule says"), that row is about bars that
+# are not SW's own (the owner, 7 Dec 2026: "CR and SW: cut, as the rule says"), that row is about bars that
 # are not the key's. It is passed over; it is not an error and it changes nothing.
 
 def _sw(folder: Path) -> None:
@@ -430,7 +430,7 @@ def test_a_split_ruled_missing_before_the_first_bar_still_scales_a_count_under_a
 
 
 # Aspen Technology (AZPN): ONE price file, and in the middle of it the old shares became cash and 0.42 of a
-# new share (17 May 2022). Tane, 7 Dec 2026: "a cut, by rule A". Both sides are the key's own bars, so the
+# new share (17 May 2022). The owner, 7 Dec 2026: "a cut, by rule A". Both sides are the key's own bars, so the
 # cut is two piece rows on the one file, met by a link that is not one share for one.
 
 AZPN_PIECES = ('AZPN,first,,2022-05-16,the old shares,successor company,not one for one,"a filing"\n'
@@ -536,7 +536,7 @@ def test_what_scales_a_share_count_is_read_from_the_same_table_of_fixes(tmp_path
     assert prices.share_splits("CYH", dataclasses.replace(plain, fixes=table)) == []
 
 
-# --- a dividend Alpaca's list holds twice (Tane, 8 Dec 2026, that night) ---------------------------------------
+# --- a dividend Alpaca's list holds twice (the owner, 8 Dec 2026, that night) ---------------------------------------
 #
 # --- the step a file carries on a day (a level: two series on the same day, on two days) -------------------
 
@@ -566,7 +566,7 @@ def test_a_day_that_is_not_the_names_own_or_has_no_own_bar_before_it_has_no_step
 
 # --- a spin-off that is in NO list: the split-adjusted file carries no factor, the fully adjusted file Alpaca's own ---
 #
-# Tane, 10 Dec 2026, of Varex and DT Midstream: "the engine's factor goes into both series, and the step in
+# The owner, 10 Dec 2026, of Varex and DT Midstream: "the engine's factor goes into both series, and the step in
 # Alpaca's own adjusted series is taken out."
 
 NO_LIST_HEAD = "key,day,new_symbol,price_series,the_series_step,why\n"
@@ -672,11 +672,11 @@ def test_the_labs_own_files_name_the_table_of_spin_offs_in_no_list():
     assert files.no_list.name == "spin_offs_in_no_list.csv"
     rows = {(key, row["day"].isoformat()): row for key, found in prices.read_no_list(files.no_list).items() for row in found}
     # The 15 spin-offs of 2021-26 whose terms and first close are cited and pulled were added on the night of 11 Dec 2026
-    # (Tane: "(b): carry on as ordered"), after the fix was recorded with what it touches (commit b0e32be).
+    # (the owner: "(b): carry on as ordered"), after the fix was recorded with what it touches (commit b0e32be).
     the_15 = [("EHC", "2022-07-01"), ("XPO", "2022-11-01"), ("GE", "2023-01-04"), ("LH", "2023-07-03"), ("BWA", "2023-07-05"),
               ("ARMK", "2023-10-02"), ("WOR", "2023-12-01"), ("MMM", "2024-04-01"), ("GE", "2024-04-02"), ("J", "2024-09-30"),
               ("WDC", "2025-02-24"), ("FTV", "2025-06-30"), ("FDX", "2026-06-01"), ("MIDD", "2026-07-07"), ("CTVA", "2026-10-01")]
-    # The eight days whose closes were pulled on 12 Dec 2026 (Tane: "The nine Alpaca calls: go"): GE's day of 2019 (Wabtec)
+    # The eight days whose closes were pulled on 12 Dec 2026 (the owner: "The nine Alpaca calls: go"): GE's day of 2019 (Wabtec)
     # and the 7 of 2021-26 read further on 11 Dec, after the fix was recorded with what it touches (commit ab8eda8).
     the_8 = [("GE", "2019-02-25"), ("BFH", "2021-11-08"), ("EXC", "2022-02-02"), ("POST", "2022-03-11"), ("T", "2022-04-11"),
              ("DHR", "2023-10-02"), ("FLEX", "2024-01-03"), ("BDX", "2026-02-10")]
@@ -730,7 +730,7 @@ def test_a_dividend_listed_twice_is_taken_out_of_the_fully_adjusted_closes_once(
 
 
 def test_a_dividend_listed_once_and_carried_twice_is_taken_out_once(tmp_path):
-    """Tane, 11 Dec 2026: "every real dividend is taken out exactly once, whatever doubled it." The list holds
+    """The owner, 11 Dec 2026: "every real dividend is taken out exactly once, whatever doubled it." The list holds
     it once (rows 1); the series took it out twice (carried 2): one repeat comes out."""
     import dataclasses
 
@@ -781,7 +781,7 @@ def test_a_ruled_ex_day_that_is_not_one_of_the_names_own_traded_days_is_an_error
 
 def test_the_labs_own_files_name_the_table_of_dividends_listed_twice():
     """Switched on at 9:10pm on 8 Dec 2026, after the fix was recorded under WS00-H2016 with what it touches
-    (commit 4f06a00). Tane: "Record the fix under WS00-H2016 with what it touches before any series changes"."""
+    (commit 4f06a00). The owner: "Record the fix under WS00-H2016 with what it touches before any series changes"."""
     from research.lab import double_dividends
 
     table = prices.default_files().dividends_twice
@@ -789,18 +789,18 @@ def test_the_labs_own_files_name_the_table_of_dividends_listed_twice():
     assert table.name == "dividends_listed_twice.csv"
     rows = [row for found in double_dividends.read_table(table).values() for row in found]
     # 45 rows and 43 fixes on 8 Dec 2026. 47 and 45 from 11 Dec 2026: DHC's two dividends of 2019, each in the list once
-    # and in the series twice (Tane: "every real dividend is taken out exactly once, whatever doubled it").
-    # 48 and 46 from the night of 11 Dec 2026: SVC's dividend of 26 July 2019, fixed BY TANE'S RULING and not by the rule
+    # and in the series twice (the owner: "every real dividend is taken out exactly once, whatever doubled it").
+    # 48 and 46 from the night of 11 Dec 2026: SVC's dividend of 26 July 2019, fixed BY THE OWNER'S RULING and not by the rule
     # of 11 Dec, which reads it "not settled" ("If once fits clearly worse, fix it by my ruling (not by the rule)").
     assert len(rows) == 48 and sum(row["fix"] for row in rows) == 46
     assert sorted((row["symbol"], row["day"].isoformat()) for row in rows if not row["fix"]) == [("AAN", "2020-09-16"), ("GE", "2021-06-25")]
     assert sorted((row["symbol"], row["day"].isoformat(), row["rows"], row["carried"]) for row in rows if row["carried"] != row["rows"]) == [
         ("DHC", "2019-07-26", 1, 2), ("DHC", "2019-10-25", 1, 2), ("SVC", "2019-07-26", 1, 2)]
     svc = next(row for row in rows if row["symbol"] == "SVC")
-    assert svc["reads"] == "not settled" and svc["fix"] and "Tane's ruling" in svc["why"]
+    assert svc["reads"] == "not settled" and svc["fix"] and "the owner's ruling" in svc["why"]
 
 
-# "take the other company's dividends out of the adjusted series as the doubled dividends were" (Tane, 11 Dec 2026).
+# "take the other company's dividends out of the adjusted series as the doubled dividends were" (the owner, 11 Dec 2026).
 # The fully adjusted file Alpaca gives for a symbol takes out the dividends recorded under that symbol, whoever paid
 # them. On such a day the company whose series this is paid nothing. The door multiplies the closes BEFORE the day by
 # the step the file carries on it, which puts back what was taken out. Only the fully adjusted closes.
@@ -874,7 +874,7 @@ def test_the_labs_own_files_name_the_table_of_another_companys_dividends():
     """Switched on 11 Dec 2026, after the fix of BNY's 122 days was recorded with what it touches (commit d3ce1c4).
     COR was stopped by the order rule then, and DOC and CADE read "between".
 
-    12 Dec 2026, on Tane's rulings ("COR: yes, hold the step to CoreSite's own close"; "DOC: confirmed; fix it"),
+    12 Dec 2026, on the owner's rulings ("COR: yes, hold the step to CoreSite's own close"; "DOC: confirmed; fix it"),
     after the fix was recorded with what it touches (commit 223639a): COR's 24 days and DOC's 33. CADE was stopped
     by the order rule that morning.
 
@@ -893,7 +893,7 @@ def test_the_labs_own_files_name_the_table_of_another_companys_dividends():
     assert rows["DOC"][0]["day"].isoformat() == "2016-01-13" and rows["DOC"][-1]["day"].isoformat() == "2024-01-02"
 
 
-# --- a dividend listed at an amount different from the filing (Tane, 12 Dec 2026) -----------------------------
+# --- a dividend listed at an amount different from the filing (the owner, 12 Dec 2026) -----------------------------
 # "where Alpaca lists a dividend at an amount different from the filing, and the filing is cited, the filed amount
 # is used." The door multiplies the fully adjusted closes BEFORE the ex-day by the step the file carries on the day
 # over ONE dividend of the filed amount at the name's own close the day before: what Alpaca took out is put back and

@@ -1,7 +1,7 @@
 """WHAT the dividends the adjusted series carries twice TOUCH: a count from
 days alone. (results/double_dividend_rows.json, 8 Dec 2026: of 45 symbol-days
 on which Alpaca's list holds one dividend twice, 25 read as carried for every
-row, 19 are too small to tell and none reads as carried once.) For Tane's
+row, 19 are too small to tell and none reads as carried once.) For the owner's
 ruling. NOTHING IS FIXED. Written and committed before it is run.
 
 FOR EACH symbol-day that reads "every row" or "too small to tell", members

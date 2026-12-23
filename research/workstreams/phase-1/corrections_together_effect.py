@@ -1,4 +1,4 @@
-"""Every registered correction TOGETHER on the 2021-26 baseline (Tane, 7 Dec
+"""Every registered correction TOGETHER on the 2021-26 baseline (the owner, 7 Dec
 2026: "measure every registered correction together (corrected company
 numbers, fixed split scaling, the split-list fix) on the 2021-26 baseline,
 and report beside Phase 0's numbers without overwriting them. WS00-H2016

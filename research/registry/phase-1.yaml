@@ -2,7 +2,7 @@
 #
 # Written 4 Dec 2026, BEFORE any lab code existed and before any of these
 # checks was run. Every tolerance, threshold and accepted range below was fixed
-# on that day with Tane. Nothing below may be edited after its result is known,
+# on that day with the owner. Nothing below may be edited after its result is known,
 # except the fields `status`, `result` and `report_path`. A change of method
 # after the fact goes in research/CHANGELOG.md.
 #
@@ -27,7 +27,7 @@ conventions:
     For overlapping holding periods the Newey-West t (lag at least the overlap
     length, PROGRAM.md Section 6.2) is reported beside it.
   on_fail: >
-    For every check here: STOP. Bring Tane what failed before anything else.
+    For every check here: STOP. Bring the owner what failed before anything else.
     systematic-debugging; no later step runs until the difference is explained.
 
 gates:
@@ -44,7 +44,7 @@ gates:
     result: >
       PASSED (research/workstreams/phase-1/gate_checks.py, its readings
       committed before the run at 9a46033; on the pinned engine; no call). On
-      Gate 2b's inputs as they are (Tane, 8 Dec 2026), through the lab's
+      Gate 2b's inputs as they are (the owner, 8 Dec 2026), through the lab's
       loader (loader.Platform), scoring and statistics.
       S&P 500: mean IC +0.049865, t 2.0519, on 61 dates and 30,027 points.
       Stored +0.050, t 2.05: difference -0.000135 and +0.0019 (0.005 and 0.30
@@ -71,7 +71,7 @@ gates:
       S&P 500: +0.0274 (t 1.80). S&P 400: +0.0226 (t 1.66).
     pass_if: the same figures to the report's rounding (IC to 4 decimal places, t to 2)
     added_5_dec_2026: >
-      Added by Tane on 5 Dec 2026, BEFORE this gate check is run. Nothing above
+      Added by the owner on 5 Dec 2026, BEFORE this gate check is run. Nothing above
       is edited.
       THE S&P 400 FIGURE IS REPRODUCED ON 59 MONTHS until WS00-H2016 unlocks
       August 2021. Phase 0's S&P 400 panel holds 60 months, and the first is
@@ -226,7 +226,7 @@ gates:
       every name every month) and STICKY (one random value per name, held all
       period, which is closer to a real factor). Each way is run at two
       holding periods: 21 trading days, and 63 trading days sampled monthly
-      (added by Tane, because overlapping returns are where a t-statistic is
+      (added by the owner, because overlapping returns are where a t-statistic is
       most likely to be off). Four counts in all. At 63 days each count is
       given for the platform's t and for the Newey-West t.
     seed: >
@@ -245,7 +245,7 @@ gates:
       than it needs to be for them. The STICKY features are the real test of
       the correction.
     pass_if: every count is inside 12 to 29
-    status: tested (8 Dec 2026, 12:05pm to 12:15pm NZ, with the other six gates); DID NOT PASS. STOPPED for Tane
+    status: tested (8 Dec 2026, 12:05pm to 12:15pm NZ, with the other six gates); DID NOT PASS. STOPPED for the owner
     result: >
       DID NOT PASS (the same run and result file). One draw from the seed
       20261204: 400 features, 31 validation months, 544 names. The seed was
@@ -277,10 +277,10 @@ gates:
       ON EVERY READING OF "FOUR COUNTS" the gate fails: the sticky features
       at 63 trading days are outside the range by the platform's t (9) and
       by the Newey-West t (40).
-      NOT RULED: what is done about it is Tane's to say. No rule was changed.
+      NOT RULED: what is done about it is the owner's to say. No rule was changed.
     report_path: research/workstreams/phase-1/results/gate_checks.json
 
-# Added 4 Dec 2026, about 10:10pm NZ, on Tane's word, BEFORE the third run of the
+# Added 4 Dec 2026, about 10:10pm NZ, on the owner's word, BEFORE the third run of the
 # check below. Nothing above is edited. This check was not among the gates fixed
 # on the morning of 4 Dec: it is the plan's own test of task 2.13 ("matches
 # lab0/returns on Phase 0's dates"). Its first two runs did not pass, and its
@@ -302,14 +302,14 @@ checks_added_after_registration:
       on must be within 0.01 percentage points on every row. DID NOT PASS: 238
       names had no price file, four names differed by up to 0.0825, and the
       calendar ran two days past the price files.
-      RUN 2 (9:38pm NZ; results/returns_match_phase0_run2.json), after Tane's
+      RUN 2 (9:38pm NZ; results/returns_match_phase0_run2.json), after the owner's
       rulings: the 238 pulled, the calendar ended by the files, and 0.1
       percentage points allowed for a name with a dividend Alpaca confirms
       between the pulls. DID NOT PASS: the S&P 500 passed at all four holds;
       the S&P 400 passed at 21 days and had six rows of two names (ONB, MLI)
       over 0.1 at the longer holds.
     rule_for_run_3: >
-      Tane, 4 Dec 2026, about 10pm NZ. Written here before the run.
+      the owner, 4 Dec 2026, about 10pm NZ. Written here before the run.
       (1) A PLAIN name (no row in series_rulings.csv or price_pieces.csv, one
       stretch) whose two pulls sit on one base: every pair of returns within
       0.01 percentage points, and a return on one side wherever there is one on
@@ -335,7 +335,7 @@ checks_added_after_registration:
       PASS: (1), (2) and (3) hold for every name and every hold, in both
       indexes.
     the_leads_reading_inside_the_rule: >
-      Three things Tane's words leave to be made exact. Written before the run:
+      Three things the owner's words leave to be made exact. Written before the run:
       - "The constant" of a name is the sum of the lab's adjusted closes over
         the shared days divided by the sum of Phase 0's over the same days.
         One number a name; rounding to cents averages out of it.
@@ -346,7 +346,7 @@ checks_added_after_registration:
         P is from Alpaca's raw daily bars for 1 to 3 December 2026, asked once
         and saved (the price files stop on 30 November).
       - "Every shared day" is every day that is in both files, traded or not.
-    on_fail: STOP. Bring Tane what failed before anything else.
+    on_fail: STOP. Bring the owner what failed before anything else.
     status: run 3 made on 4 Dec 2026, 10:12pm NZ, by the rule above
     result: >
       PASSED on its third run (results/returns_match_phase0.json; runs 1 and 2
@@ -378,7 +378,7 @@ checks_added_after_registration:
       door changes with the door and without it (door_leaves_2021_returns.py,
       its rule committed first): 812 rows, four holds, none differs.
 
-# Added 7 Dec 2026, about 4:30pm NZ, on Tane's approval of the plan for the
+# Added 7 Dec 2026, about 4:30pm NZ, on the owner's approval of the plan for the
 # split lists (research/CHANGELOG.md, 2026-12-07), BEFORE the count below is
 # run. Nothing above is edited. This is a count for him to rule on, not a gate:
 # it has no pass mark. Its rule is fixed here so that the sorting cannot be
@@ -449,7 +449,7 @@ checks_added_after_registration:
       either does not, the script says so and stops without a result: the
       rule does not see the cases it was written for.
     the_opposite_fault: >
-      Added by Tane with his approval: "count the opposite fault in Step A:
+      Added by the owner with his approval: "count the opposite fault in Step A:
       share counts that jump by a split-like ratio (2, 3, 4, 5, 10, or their
       inverses) with no listed event within 200 days. Share counts only. List
       them; no fix."
@@ -477,19 +477,19 @@ checks_added_after_registration:
       set (3 for 2, 20 for 1) are not looked for.
     thresholds: >
       The 200 days, the 20% and the 0.8 to 1.25 band were the lead's figures
-      and were ACCEPTED by Tane on 7 Dec 2026, with every one of the 54
+      and were ACCEPTED by the owner on 7 Dec 2026, with every one of the 54
       fewer-shares events read in the filings regardless.
     what_follows_it: >
       (B) Each listed event is told apart in the company's own filings
       (split, spin-off, special distribution, ticker handed on, data error,
       not settled), every ruling citing a filing. Alpaca's typed
-      corporate-actions list is pulled as a HINT for the sorting (Tane, 7 Dec
+      corporate-actions list is pulled as a HINT for the sorting (the owner, 7 Dec
       2026); the filings decide every ruling. (C) What each non-split touches
       is counted from dates and levels. (D) A fix is built only after his
       ruling. A failure inside 2021-26 is brought to him as a production item
       too; a production fix is his to decide, on its own branch.
-    on_fail: The self-check failing is a STOP. Bring Tane what failed.
-    status: run on 7 Dec 2026, 4:31pm to 4:48pm NZ; a count for Tane's ruling, with no pass mark
+    on_fail: The self-check failing is a STOP. Bring the owner what failed.
+    status: run on 7 Dec 2026, 4:31pm to 4:48pm NZ; a count for the owner's ruling, with no pass mark
     result: >
       WRITTEN HERE LATE, on the evening of 7 Dec 2026: this field was left at
       "not run" when the count was made. The figures are those of that run
@@ -502,7 +502,7 @@ checks_added_after_registration:
       200 days; at the lead's 10%, 111 jumps in 69 companies, 53 of a member
       at the time.
       WHAT FOLLOWED IT (ws-00.yaml, WS00-H2016, split_lists_corrected): the 86
-      and Silgan read in the filings and ruled by Tane; a table of fixes; one
+      and Silgan read in the filings and ruled by the owner; a table of fixes; one
       door for what scales a share count and one for the price series. Of
       the 53 member-time jumps Silgan alone was a split missing from the
       price files; the five that no price file covers were read in the
@@ -511,14 +511,14 @@ checks_added_after_registration:
 
 # Added 7 Dec 2026, about 8:50pm NZ, AFTER this check was run. Nothing above is
 # edited. Its rule was not written here first: it was written in the script
-# and committed before the run (ee09477, 8:34pm NZ), on Tane's change to the
+# and committed before the run (ee09477, 8:34pm NZ), on the owner's change to the
 # build plan of that evening (research/CHANGELOG.md, "a fresh session, 8pm").
 # It is entered here so that its result cannot be missed.
   - id: P1-C3
     name: The wrapped factors give Phase 0's saved panels, point for point
     check: >
       The plan's own test of task 2.14 ("wrapped factors equal lab0/rebuild
-      point for point"), with Tane's change of 7 Dec 2026: "Step 2's
+      point for point"), with the owner's change of 7 Dec 2026: "Step 2's
       point-for-point check runs on Phase 0's own inputs (its split lists and
       fixes), as the corrections-together check did. The corrected inputs are
       a second, named run; its differences must be exactly the 318 and 233
@@ -533,8 +533,8 @@ checks_added_after_registration:
       of the S&P 400 panel differ from the saved panel, the tally by name is
       the one measured, and the baselines on the replaced panels are the ones
       measured.
-    on_fail: STOP. Bring Tane what failed.
-    status: run on 7 Dec 2026, 8:35pm to 8:45pm NZ; run 1 passes; run 2 did not pass by its rule (232 rows where 233 were named), and by Tane's ruling of that evening 318 and 232 STAND, confirmed row by row
+    on_fail: STOP. Bring the owner what failed.
+    status: run on 7 Dec 2026, 8:35pm to 8:45pm NZ; run 1 passes; run 2 did not pass by its rule (232 rows where 233 were named), and by the owner's ruling of that evening 318 and 232 STAND, confirmed row by row
     result: >
       RUN 1 PASSES: 62,304 rows (32,845 and 29,459; 584 dropped by the lock),
       no value differs, no saved row unscored.
@@ -552,9 +552,9 @@ checks_added_after_registration:
       results/corrections_together_effect_run1.json): 318 and 232 rows, 524
       pairs, the same tally by name as run 2 here, the same baselines.
       NOT RULED: whether 318 and 232 stand in the place of 318 and 233 is
-      Tane's to say. The rule was not changed and the gate checks were not
+      the owner's to say. The rule was not changed and the gate checks were not
       started.
-      RULED BY TANE on 7 Dec 2026 (the session of 9:45pm NZ; CHANGELOG.md):
+      RULED BY THE OWNER on 7 Dec 2026 (the session of 9:45pm NZ; CHANGELOG.md):
       "yes, 318 and 232 stand. The 233 was stale; it was mine. First confirm
       the 232 rows are exactly the earlier 233 less Sirius's row of 30
       September 2024, and nothing else differs." CONFIRMED ROW BY ROW at
@@ -571,7 +571,7 @@ checks_added_after_registration:
       in its place by his ruling.
     report_path: research/workstreams/phase-1/results/wrapped_match_phase0.json
 
-# Added 8 Dec 2026, 5:38pm NZ (from the clock), on Tane's answer of that
+# Added 8 Dec 2026, 5:38pm NZ (from the clock), on the owner's answer of that
 # evening (research/CHANGELOG.md, "a fresh session, 5:30pm"), with the
 # measurement on the real returns in front of him. No entry above is edited.
 # REGISTERED BEFORE ANY NUMBER WAS DRAWN from the seed 26120808: no IC, t or
@@ -586,7 +586,7 @@ checks_added_after_registration:
       Gate P1-G7 did not pass, and the measurement on the real returns
       showed why at 21 trading days: 7.25% of 4,000 sticky noise features
       clear the Student's bar on this history (6.47% to 8.10%), where 5% is
-      honest. Tane, 8 Dec 2026: "What follows the measurement: a placebo
+      honest. The owner, 8 Dec 2026: "What follows the measurement: a placebo
       bar. ... Check it first in a new gate, P1-G8, registered before any
       number is drawn, with a new seed, on the validation months: the noise
       bar from 4,000 sticky features, then 400 fresh sticky and 400 fresh
@@ -630,7 +630,7 @@ checks_added_after_registration:
       At each of the three holds: of the 400 fresh STICKY features, 12 to 29
       clear both bars; of the 400 fresh PLAIN features, at most 29 do.
     the_leads_reading: >
-      Tane's sentence names two counts and no hold. It is read at each of
+      the owner's sentence names two counts and no hold. It is read at each of
       the three holds that get a verdict, because the rule it checks is "at
       every hold that gets a verdict", because it becomes the harness's rule
       "for every verdict", and because the second calibration run of P1-G7
@@ -655,7 +655,7 @@ checks_added_after_registration:
       2.27.
     pass_if: at each of the three holds the sticky count is inside 12 to 29 and the plain count is at most 29
     on_fail: >
-      STOP. Bring Tane the counts. No rule, bar, offset or range is changed
+      STOP. Bring the owner the counts. No rule, bar, offset or range is changed
       and nothing is drawn again. WS00-H2016 is not released.
     status: tested (run once on 8 Dec 2026, 5:49pm to 5:57pm NZ, from the clock, at commit d6117ae); PASSES
     result: >
@@ -700,14 +700,14 @@ checks_added_after_registration:
       deviations low.
     report_path: research/workstreams/phase-1/results/p1g8_placebo_bar.json
 
-# Added 7 Dec 2026, 9:52pm NZ (from the clock), on Tane's answers of that
+# Added 7 Dec 2026, 9:52pm NZ (from the clock), on the owner's answers of that
 # evening (research/CHANGELOG.md, "a fresh session, 9:45pm"). Nothing above is
 # edited. REGISTERED BEFORE the harness was changed and BEFORE ANY
 # COST-ADJUSTED FIGURE WAS SEEN: on this day the harness had run only in its
 # tests, on made-up numbers, and no report on real data existed.
 decisions_added_7_dec_2026:
   costs: >
-    Tane: "Costs: 10 basis points a side for the S&P 500, 20 for the S&P 400,
+    the owner: "Costs: 10 basis points a side for the S&P 500, 20 for the S&P 400,
     with 10 shown beside it. Register this before any cost-adjusted figure is
     seen." A report on the S&P 500 gives its cost-adjusted figures at 10 basis
     points a side. A report on the S&P 400 gives them at 20, and gives the
@@ -717,7 +717,7 @@ decisions_added_7_dec_2026:
     (PROGRAM.md Section 6.2: "start at 10 bps per side for S&P 500 names,
     higher for mid caps".)
   newey_west_lag: >
-    Tane: "The Newey-West lag is at least the overlap of the hold in months
+    the owner: "The Newey-West lag is at least the overlap of the hold in months
     (at least 2 at 63 days on monthly dates); show the rule and a test." THE
     RULE (research.lab.stats.newey_west_lag): the hold in trading days divided
     by the step between dates, rounded up, less one. That is the number of
@@ -729,7 +729,7 @@ decisions_added_7_dec_2026:
     overlap counted one date at a time, for every hold from 1 to 300 trading
     days at steps of 5, 21, 30 and 63).
   statistics_readings_accepted: >
-    Tane, the same answer: "The statistics readings: accepted, with two
+    the owner, the same answer: "The statistics readings: accepted, with two
     conditions" (the two above). The readings, each said in the code
     (research.lab.stats): the Newey-West t carries the small-sample correction
     n / (n - 1), so that at lag 0 it is the ordinary t; both t's are judged
@@ -738,13 +738,13 @@ decisions_added_7_dec_2026:
     platform's 20 names; exposure to known factors is fitted on the top
     quintile's return less the universe's.
 
-# Added 8 Dec 2026, 12:45pm NZ (from the clock), on Tane's answers of that
+# Added 8 Dec 2026, 12:45pm NZ (from the clock), on the owner's answers of that
 # afternoon (research/CHANGELOG.md, "a fresh session, 12:30pm"), after gate
 # P1-G7 did not pass. Nothing above is edited. REGISTERED BEFORE the study of
 # the cause was built or run: no IC, t or count from its seed had been seen.
 decisions_added_8_dec_2026:
   not_calibrated_until_p1_g7_passes: >
-    Tane: "Until it is settled, any figure at a hold longer than 21 trading
+    the owner: "Until it is settled, any figure at a hold longer than 21 trading
     days is reported with both t's, marked "not calibrated", with no verdict."
     THE RULE: on the monthly grid a figure at a hold longer than the step (63,
     126 and 252 trading days) carries the platform's t and the Newey-West t,
@@ -757,15 +757,15 @@ decisions_added_8_dec_2026:
     tests/research/test_lab_harness.py): the two verdicts are blank and the
     Markdown says "not calibrated" in their place. research.lab.stats is not
     changed. It comes off only when P1-G7 has passed on a second run, on
-    Tane's word. Reports written before this (the planted feature's, P1-G3)
+    the owner's word. Reports written before this (the planted feature's, P1-G3)
     stay as they are. NOT TOUCHED: the platform's own monthly validation (91
     days every 30) is production's, and is not the lab's to relabel.
   ws00_h2016_waits_for_p1_g7: >
-    Tane: "WS00-H2016 waits for this gate to pass: it runs once, and its
+    the owner: "WS00-H2016 waits for this gate to pass: it runs once, and its
     secondary tests are at 63, 126 and 252 days." Recorded under WS00-H2016
     too (ws-00.yaml, failures_ruled_afternoon_of_8_dec, c).
   the_cause_of_p1_g7_is_looked_for_on_made_up_noise: >
-    Tane: "P1-G7: yes, look for the cause on made-up noise. Use its own seed,
+    the owner: "P1-G7: yes, look for the cause on made-up noise. Use its own seed,
     not 20261204 and not the seed of any later rerun. Change no rule. ...
     Bring me the counts and STOP. I choose the remedy; the new seed and range
     are registered before the second calibration run." A STUDY, NOT A GATE: it
@@ -827,7 +827,7 @@ study_of_the_cause_of_p1_g7:
     about 1.02, not the 1.14 measured.
   report_path: research/workstreams/phase-1/results/p1g7_cause_study.json
 
-# Added 8 Dec 2026, 2:08pm NZ (from the clock), on Tane's answers of that
+# Added 8 Dec 2026, 2:08pm NZ (from the clock), on the owner's answers of that
 # afternoon (research/CHANGELOG.md, "a fresh session, 1:50pm"), with the
 # study's counts in front of him. Nothing above is edited. REGISTERED BEFORE
 # either run below was made: no IC, t or count from the seed 40002112 or the
@@ -835,7 +835,7 @@ study_of_the_cause_of_p1_g7:
 # P1-G7's own text above is not edited.
 decisions_added_8_dec_2026_afternoon:
   the_bar_is_the_exact_students_t: >
-    Tane: "The lab's own tests use the exact Student's t at every degree of
+    the owner: "The lab's own tests use the exact Student's t at every degree of
     freedom. P1-G1 keeps the engine's function, since it copies production.
     Add the engine's function to the Phase 4 list." THE RULE
     (research.lab.stats.students_t_bar): the two-sided 5% Student's t from
@@ -847,7 +847,7 @@ decisions_added_8_dec_2026_afternoon:
     function is on the Phase 4 list (ws-00.yaml, phase_4_list,
     the_bar_function_below_5_degrees_of_freedom) with what was measured.
   remedy_for_holds_longer_than_the_step: >
-    Tane: "At 63 and 126 trading days: only dates whose holds do not overlap.
+    the owner: "At 63 and 126 trading days: only dates whose holds do not overlap.
     The offset is fixed now, before any result: holds that start in the
     window's first month. The other offsets are shown beside it, with no
     verdict from them. The bar is the exact Student's t at those dates less
@@ -872,7 +872,7 @@ decisions_added_8_dec_2026_afternoon:
     calibrated", no verdict; neither passed, and this remedy does not
     calibrate them. NOT SWITCHED ON: the report leaves the fixed offset's
     verdict blank, marked "not calibrated", until the second calibration run
-    below has passed AND Tane has said so (research.lab.harness
+    below has passed AND the owner has said so (research.lab.harness
     .NON_OVERLAPPING_VERDICT_ON). SAID WITH IT, measured in the study: such
     dates are not quite apart; 12 of the 26 neighbouring pairs at 63 trading
     days share 1 to 3 trading days, 11 of 19 at 126. Recorded under
@@ -887,7 +887,7 @@ control_at_21_trading_days_larger_run:
   why: >
     The study's control gave 31 of 400 for sticky noise on made-up returns at
     21 trading days, outside 12 to 29 (the other five control counts are 18,
-    22, 23, 26 and 28). WS00-H2016's main test is at that hold. Tane: "before
+    22, 23, 26 and 28). WS00-H2016's main test is at that hold. The owner: "before
     the second calibration run, one larger run on made-up returns at 21
     trading days, on its own seed: 4,000 plain and 4,000 sticky noise
     features. Accepted: 4.3% to 5.7% clearing the bar, written down before
@@ -927,7 +927,7 @@ control_at_21_trading_days_larger_run:
     days alone (23% at a true 5.45%). Plain noise has no such overlap.
   pass_if: both counts are inside 172 to 228
   on_fail: >
-    STOP. Bring Tane the counts. The second calibration run is not made.
+    STOP. Bring the owner the counts. The second calibration run is not made.
   status: run once on 8 Dec 2026, 2:11pm to 2:17pm NZ (from the commit time and the clock), at commit 31302e1; PASSES
   result: >
     PASSES. One draw from the seed 40002112, 4,000 features of each kind in
@@ -955,7 +955,7 @@ control_at_21_trading_days_larger_run:
 second_calibration_run_of_p1_g7:
   name: Calibration on random features, the second run, with the remedy for long holds
   why: >
-    P1-G7 did not pass on 8 Dec 2026. Tane chose the remedy above and then:
+    P1-G7 did not pass on 8 Dec 2026. The owner chose the remedy above and then:
     "the second calibration run: a new seed and the range 12 to 29, written
     down before any number is drawn, its own script, plain and sticky noise
     at 21, 63 and 126 days. If it does not pass, STOP."
@@ -995,13 +995,13 @@ second_calibration_run_of_p1_g7:
     independent: all 800 features share one history of real returns. In the
     study (seed 63126252) the fixed offset's counts on the real returns were
     26 (plain) and 10 (sticky) at 63 trading days and 27 and 23 at 126: one
-    of those four is outside. Tane chose the remedy and the range with those
+    of those four is outside. The owner chose the remedy and the range with those
     counts in front of him.
   pass_if: the tie holds and every one of the six counts is inside 12 to 29
   on_fail: >
-    STOP. Bring Tane the counts. No rule, bar, offset or range is changed
+    STOP. Bring the owner the counts. No rule, bar, offset or range is changed
     and nothing is drawn again.
-  status: run once on 8 Dec 2026, 2:21pm to 2:23pm NZ (from the commit time and the clock), at commit 6b8b028; DID NOT PASS. STOPPED for Tane
+  status: run once on 8 Dec 2026, 2:21pm to 2:23pm NZ (from the commit time and the clock), at commit 6b8b028; DID NOT PASS. STOPPED for the owner
   result: >
     DID NOT PASS. One draw from the seed 8122026: 400 features, 31
     validation months, 544 names, 2.7 minutes, no call. The seed was not
@@ -1037,25 +1037,25 @@ second_calibration_run_of_p1_g7:
     the real returns is made on ONE history of returns, which all the
     features share; on made-up returns each feature has its own. NOT TESTED:
     why sticky noise clears the bar more often on the real returns.
-    NOT RULED: what is done about it is Tane's to say. No rule, bar, offset
+    NOT RULED: what is done about it is the owner's to say. No rule, bar, offset
     or range was changed. The remedy's verdict is not switched on.
   report_path: research/workstreams/phase-1/results/p1g7_second_run.json
 
-# Added 8 Dec 2026, 3:50pm NZ (from the clock), on Tane's answers of that
+# Added 8 Dec 2026, 3:50pm NZ (from the clock), on the owner's answers of that
 # afternoon (research/CHANGELOG.md, "a fresh session, 3:44pm"), with the
 # second run's counts in front of him. Nothing above is edited. REGISTERED
 # BEFORE the measurement below was made: no IC, t or count from the seed
 # 21004000 had been seen.
 decisions_added_8_dec_2026_late_afternoon:
   p1_g7_stays_failed_as_registered: >
-    Tane: "Do not change 12 to 29: P1-G7 stays failed as registered. Your
+    the owner: "Do not change 12 to 29: P1-G7 stays failed as registered. Your
     point about the shared history is right; I decide what follows after the
     measurement." Nothing of P1-G7, of its second run or of the range is
     edited. The remedy's verdict stays switched off
     (research.lab.harness.NON_OVERLAPPING_VERDICT_ON is False). WS00-H2016
     still waits.
   the_two_overlapping_ts_leave_the_written_report: >
-    Tane: "Take the platform's t and the Newey-West t at long holds out of
+    the owner: "Take the platform's t and the Newey-West t at long holds out of
     the report; keep them in the result files only." THE RULE
     (research.lab.harness.markdown; tests in
     tests/research/test_lab_harness.py): in the harness's WRITTEN report, at
@@ -1072,7 +1072,7 @@ decisions_added_8_dec_2026_late_afternoon:
     verdict. This amends not_calibrated_until_p1_g7_passes above ("reported
     with both t's") for the written report only.
   merged_the_same_day_into_a_company_that_already_traded: >
-    Tane: "For the three merged the same day into a company that already
+    the owner: "For the three merged the same day into a company that already
     traded (HPE's two, TT's): the value handed out is the acquirer's close on
     the distribution day times the cited acquirer shares per parent share;
     the identity rule applies to the acquirer's bar. Write that rule down
@@ -1093,11 +1093,11 @@ decisions_added_8_dec_2026_late_afternoon:
     parent trades without the business, on which the engine's factor is
     worked out and the adjusted series steps. If a filing shows the
     distribution on an earlier trading day than that, both closes are shown
-    and it is brought to Tane. NOT COVERED by this rule, and listed for him
+    and it is brought to the owner. NOT COVERED by this rule, and listed for him
     if the filings show one: an event where the company handed out already
     traded before the day without being merged into another.
   how_a_spin_offs_factor_is_compared: >
-    Tane: "Yes to the 9 Alpaca calls, noon to midnight NZ, then the
+    the owner: "Yes to the 9 Alpaca calls, noon to midnight NZ, then the
     comparison; bring any that differ by more than 1%." WRITTEN BEFORE ANY
     CLOSE WAS READ: for each spin-off left "as is" the engine's own factor,
     parent's close / (parent's close + rate x new company's close) on the
@@ -1118,7 +1118,7 @@ measurement_on_the_real_returns_4000_features:
     The second calibration run gave 37 of 400 for sticky noise at 21 trading
     days on the real returns; three seeds of 400 give 23, 28 and 37 (7.3%),
     and the control on made-up returns 5.55% of 4,000. WS00-H2016's main
-    test is at that hold. Tane: "Yes, as a measurement, not a gate: 4,000
+    test is at that hold. The owner: "Yes, as a measurement, not a gate: 4,000
     sticky and 4,000 plain noise features on a new seed, on the real returns,
     at 21 trading days (and at 63 and 126 with the remedy). No pass range.
     Written down first: report the share clearing the bar with its 95%
@@ -1155,7 +1155,7 @@ measurement_on_the_real_returns_4000_features:
   no_pass_range: >
     None. Nothing is accepted or refused by this run, no verdict is switched
     on by it, and no rule, bar, offset or range is changed. What follows it
-    is Tane's to say.
+    is the owner's to say.
   written_before_the_run: >
     WHAT THE INTERVAL IS. Every feature is measured on the one history of
     returns there is. Given that history the 4,000 features of a kind are
@@ -1169,8 +1169,8 @@ measurement_on_the_real_returns_4000_features:
     and 0.8 at 7%, so the run can tell 5.5% from 7% on this history.
   on_the_figures: >
     STOP with the figures: nothing more is drawn or changed toward the
-    calibration, and they are brought to Tane.
-  status: run once on 8 Dec 2026, 3:57pm to 4:10pm NZ (from the result file's time and its minutes), at commit ea3b92d; MEASURED, no pass range and no verdict. STOPPED for Tane
+    calibration, and they are brought to the owner.
+  status: run once on 8 Dec 2026, 3:57pm to 4:10pm NZ (from the result file's time and its minutes), at commit ea3b92d; MEASURED, no pass range and no verdict. STOPPED for the owner
   result: >
     MEASURED. One draw from the seed 21004000, 4,000 features of each kind in
     ten blocks of 400, 544 names, 12.9 minutes, no call. The returns tables
@@ -1206,7 +1206,7 @@ measurement_on_the_real_returns_4000_features:
     stays failed as registered and the remedy's verdict is not switched on.
   report_path: research/workstreams/phase-1/results/p1g7_real_returns_4000.json
 
-# Added 8 Dec 2026, 5:38pm NZ (from the clock), on Tane's answers of that
+# Added 8 Dec 2026, 5:38pm NZ (from the clock), on the owner's answers of that
 # evening (research/CHANGELOG.md, "a fresh session, 5:30pm"), with the
 # measurement's figures in front of him. Nothing above is edited (gate P1-G8
 # is entered in checks_added_after_registration). REGISTERED BEFORE any
@@ -1214,7 +1214,7 @@ measurement_on_the_real_returns_4000_features:
 # any close these rules need was read.
 decisions_added_8_dec_2026_evening:
   the_placebo_bar: >
-    Tane: "What follows the measurement: a placebo bar. ... At every hold
+    the owner: "What follows the measurement: a placebo bar. ... At every hold
     that gets a verdict, the composite must clear BOTH the exact Student's t
     bar and the t that 5% of that noise clears (same sidedness as the
     ordinary bar). Report both bars, the t, and the share of noise beyond
@@ -1228,7 +1228,7 @@ decisions_added_8_dec_2026_evening:
     126 trading days (the remedy: the ordinary t on the fixed offset). At
     252 trading days there are figures only.
   p1_g7_stays_failed_on_record: >
-    Tane: "P1-G7 stays failed on record, with its cause and this remedy for
+    the owner: "P1-G7 stays failed on record, with its cause and this remedy for
     the Phase 1 report." Nothing of P1-G7, its second run or the
     measurement is edited. The Phase 1 report gives the failure, its cause
     as far as it was found (study_of_the_cause_of_p1_g7; the measurement on
@@ -1237,7 +1237,7 @@ decisions_added_8_dec_2026_evening:
     two remedies (dates whose holds do not overlap at a long hold; the
     placebo bar).
   both_bars_become_the_harnesss_rule: >
-    Tane: "Once P1-G8 passes, both bars become the harness's rule for every
+    the owner: "Once P1-G8 passes, both bars become the harness's rule for every
     verdict." BUILT TEST FIRST BEHIND A SWITCH THAT IS OFF
     (research.lab.harness.BOTH_BARS_ON), before the gate is run; switched on
     only if P1-G8 passes. THE LEAD'S READING, for him to overrule:
@@ -1254,25 +1254,25 @@ decisions_added_8_dec_2026_evening:
     incremental figure) is on other dates, names or values and has no noise
     bar: it keeps its t and its Student's bar and reads "no verdict: no
     noise bar". Whether noise bars are built for those rows is listed for
-    Tane.
+    the owner.
     (d) The noise seed is given by whoever runs the harness, from a
     registration. With none there is no noise bar and no verdict.
     (e) The platform's t and the Newey-West t at a long hold stay out of
     the written report, in the result file, with no verdict.
   what_releases_ws00_h2016: >
-    Tane: "WS00-H2016 is released only when P1-G8 passes, the points below
+    the owner: "WS00-H2016 is released only when P1-G8 passes, the points below
     are closed or recorded as known limits, and I give my go." This takes
     the place of ws00_h2016_waits_for_p1_g7 above. Recorded under WS00-H2016
     (ws-00.yaml, the_placebo_bar_added_8_dec).
   the_three_readings_confirmed: >
-    Tane: "All three readings confirmed." (1) NorthWestern's sentence
+    the owner: "All three readings confirmed." (1) NorthWestern's sentence
     ("maintaining the same number of shares") is a one-for-one exchange. (2)
     The month of a change of company goes to the earlier company
     (research.lab.company_numbers.number_for). (3) "The distribution day" is
     the day in the table of fixes, the first day the parent trades without
     the business.
   wherever_a_first_close_is_cited_and_pulled: >
-    Tane: "One rule: wherever a first close is cited and pulled, the
+    the owner: "One rule: wherever a first close is cited and pulled, the
     engine's factor is used. DHR, APD, DOV, FTV (and the two within 1%)
     move to it. Count what moves, and record it under WS00-H2016 first." THE
     RULE: a spin-off of the table of fixes (split_list_fixes.csv) whose
@@ -1285,7 +1285,7 @@ decisions_added_8_dec_2026_evening:
     still shown. What moves is counted from days alone and recorded under
     WS00-H2016 before any row is changed.
   bars_before_the_listed_day: >
-    Tane: "Bars up to 10 trading days before the listed day are taken as
+    the owner: "Bars up to 10 trading days before the listed day are taken as
     trading in the shares before issue and ignored. The listed day's close
     is used if it passes the identity rule. That applies to PKY, BHF, DOW
     and Emergent's Aptevo. Before using PKY, check Cousins' terms and close:
@@ -1301,7 +1301,7 @@ decisions_added_8_dec_2026_evening:
     longer window so that this can be seen. PKY's close is not used until
     Cousins' terms and close have been checked in its filings.
   a_company_that_already_trades_is_handed_out: >
-    Tane: "DELL and FMC: the same rule as the merged three. A company that
+    the owner: "DELL and FMC: the same rule as the merged three. A company that
     already trades is handed out: its close on the distribution day times
     the cited shares per parent share. Write it down as one general rule."
     THE GENERAL RULE, written before any such close was read; it takes the
@@ -1319,10 +1319,10 @@ decisions_added_8_dec_2026_evening:
     2021 the answers asked as of two days it traded must be one series. The
     distribution day is the day in the table of fixes. It covers HPE on 3
     April 2017 (DXC) and on 1 September 2017 (Micro Focus; "NYSE:MFGP"
-    counts as a cited symbol, Tane), TT on 2 March 2020 (Ingersoll Rand),
+    counts as a cited symbol, the owner), TT on 2 March 2020 (Ingersoll Rand),
     DELL on 2 November 2021 (VMware) and FMC on 4 March 2019 (Livent).
   after_ws00_h2016_and_before_phase_2: >
-    Tane: "Yes, carry on NWE's earlier filings, like APA and Bunge, but
+    the owner: "Yes, carry on NWE's earlier filings, like APA and Bunge, but
     after WS00-H2016, before Phase 2." And: "Leave the lists. After
     WS00-H2016 and before Phase 2, compare the 22 with the engine's factor."
     Neither is done before the test: NorthWestern Corp's filings are not
@@ -1330,19 +1330,19 @@ decisions_added_8_dec_2026_evening:
     carried-on row is read only for the number a key has today), and the 22
     spin-offs of 2021-26 stay out of the lab's lists of events.
   the_calls_a_rule_needs: >
-    Tane: "Yes to the 7 Alpaca calls (noon to midnight NZ). Yes to HPE's
+    the owner: "Yes to the 7 Alpaca calls (noon to midnight NZ). Yes to HPE's
     two: dry run with the call count first". THE LEAD'S READING of every
     other close the rules above need (the second answers of the identity
     rule; DELL's and FMC's companies): he gave the rule, so the calls it
     needs are counted by a dry run, the count is written in the changelog,
     and they are then made, read only, inside the window.
 
-# Added 8 Dec 2026, 8:46pm NZ (from the clock), on Tane's answers of that
+# Added 8 Dec 2026, 8:46pm NZ (from the clock), on the owner's answers of that
 # night (research/CHANGELOG.md, "a fresh session, 8:30pm", his words in
 # full). Nothing above is edited. Written before any of it was carried out.
 decisions_added_8_dec_2026_night:
-  what_is_brought_to_tane: >
-    Tane: "A standing rule from now on: an item that touches no member month
+  what_is_brought_to_the_owner: >
+    the owner: "A standing rule from now on: an item that touches no member month
     in the test window, or moves no member hold by more than 1%, is recorded
     as a known limit without asking me. Bring me only what is above that
     line." In research/RULES.md. THE LEAD'S READING: an item is brought to
@@ -1350,17 +1350,17 @@ decisions_added_8_dec_2026_night:
     moves a member hold by more than 1%; the size is read from price levels
     (the figure a fix would multiply the closes by), never from a return.
   the_gates_reading_confirmed: >
-    Tane: "Confirmed: six counts, and the fixed offset's verdict at 63 and
+    the owner: "Confirmed: six counts, and the fixed offset's verdict at 63 and
     126 days." P1-G8's the_leads_reading and
     both_bars_become_the_harnesss_rule (a) are no longer open.
   noise_bars_for_the_harnesss_other_rows: >
-    Tane: "Noise bars for the harness's other rows: before Phase 2's first
+    the owner: "Noise bars for the harness's other rows: before Phase 2's first
     wave, not now." Until then every row but the headline IC reads "no
     verdict: no noise bar" (both_bars_become_the_harnesss_rule, c). In
     WS00-H2016 the main result is the only verdict (ws-00.yaml,
     rulings_on_the_open_points_8_dec_night).
   the_engines_factor_whatever_the_gap: >
-    Tane: "Move CUZ, XRX, AIV, DELL and PKY to the engine's factor. My
+    the owner: "Move CUZ, XRX, AIV, DELL and PKY to the engine's factor. My
     '5.5%' was a reason to check PKY's terms and close, not a threshold;
     they are checked. Wherever terms and a close are cited and checked, the
     engine's factor is used, whatever the gap." This takes the place of the
@@ -1369,7 +1369,7 @@ decisions_added_8_dec_2026_night:
     taken on trust"), which is withdrawn: the gap is still shown and
     decides nothing.
   bars_before_the_listed_day_as_changed: >
-    Tane: "Bars with no volume never count (the padded-bar rule). The limit
+    the owner: "Bars with no volume never count (the padded-bar rule). The limit
     for bars with volume is 20 trading days. Dow and Brighthouse use the
     listed day's close." THE RULE NOW (research.lab.spin_off_rules): in the
     answers for a new company, a bar with no volume is not a bar; a bar
@@ -1380,9 +1380,9 @@ decisions_added_8_dec_2026_night:
     are judged again by it with no call. SAID WITH IT: Dow's saved answer
     reaches back 21 trading days from its listed day.
   an_expected_rate_is_not_a_cited_rate: >
-    Tane: "Covetrus: an expected rate is not a cited rate. As is, listed."
+    the owner: "Covetrus: an expected rate is not a cited rate. As is, listed."
   a_dividend_listed_twice_is_taken_out_once: >
-    Tane: "Fix the doubled dividends before the test: where Alpaca's list
+    the owner: "Fix the doubled dividends before the test: where Alpaca's list
     holds one dividend twice, take it out once. Fix the 25 that read as
     doubled; put the other 20 through the same check and list any it cannot
     settle." THE RULE: where the list of cash dividends holds one dividend
@@ -1398,7 +1398,7 @@ decisions_added_8_dec_2026_night:
     way round, and otherwise CANNOT BE SETTLED and is listed. It is recorded
     under WS00-H2016 with what it touches before any series is changed.
   a_pull_needs_its_count_shown: >
-    Tane: "(a) Accepted this time. A pull still needs its count shown to me
+    the owner: "(a) Accepted this time. A pull still needs its count shown to me
     and my go, unless my ruling names the count." In research/RULES.md. It
     takes the place of the_calls_a_rule_needs above. The 13 calls for the
     opens are named in his ruling ("Yes, the 13 calls for the opens (noon to
@@ -1406,12 +1406,12 @@ decisions_added_8_dec_2026_night:
     open. If they show otherwise, bring it to me."). The first closes of
     Varex and DT Midstream are not: "calls counted and shown first".
 
-# Added 10 Dec 2026 (12:55pm NZ, from the clock), on Tane's answers in that
+# Added 10 Dec 2026 (12:55pm NZ, from the clock), on the owner's answers in that
 # session's starter prompt (CHANGELOG.md, "a fresh session, 12:45pm"). Not an
 # edit to anything above.
 decisions_added_10_dec_2026:
   a_run_refuses_an_unclean_working_copy: >
-    Tane: "The script refuses to run with an unclean working copy, and
+    the owner: "The script refuses to run with an unclean working copy, and
     writes the commit hash into its result. Tag that commit locally
     (research/ws00-h2016-run); the tag is never pushed." Said of the
     WS00-H2016 run script. THE LEAD'S READING: a stage refuses to start if
@@ -1419,7 +1419,7 @@ decisions_added_10_dec_2026:
     function of the lab before stage 1 is run. In research/RULES.md: the
     tag is never pushed.
   a_spin_off_in_no_list_takes_the_engines_factor: >
-    Tane: "Varex and DT Midstream: yes, the 3 calls, before the test, noon
+    the owner: "Varex and DT Midstream: yes, the 3 calls, before the test, noon
     to midnight NZ. Your reading confirmed: the engine's factor goes into
     both series, and the step in Alpaca's own adjusted series is taken
     out." THE RULE for a spin-off's day that no list of the lab's holds
@@ -1431,7 +1431,7 @@ decisions_added_10_dec_2026:
     no factor in the split-adjusted file, or the run stops. Recorded under
     WS00-H2016 with what it touches before any series is changed.
   momentum_reads_technip_energies_as_alpacas_series_does: >
-    Tane: "Technip Energies: if TechnipFMC has member months whose momentum
+    the owner: "Technip Energies: if TechnipFMC has member months whose momentum
     reads across its day, apply the step Alpaca's own adjusted series
     carries to the closes used for momentum; otherwise record it by the
     materiality rule." Where the count finds such a month: the
@@ -1440,45 +1440,45 @@ decisions_added_10_dec_2026:
     are not touched. No engine's factor: the new company is listed in
     Paris and no first close is pulled.
   the_level_checks_rule_5b_corrected_in_its_words: >
-    Tane: "Linde: correct the rule's words to 'in the file that holds the
+    the owner: "Linde: correct the rule's words to 'in the file that holds the
     ex-day', recorded as a correction of the check's wording, not of the
     door." The lead's rule 5b of price_door_level_check.py said "every
     fully adjusted close before the ex-day"; the door, by its design since
     7 Dec, changes only the file that holds the day. The words now say so.
   alpacas_convention_on_a_spin_offs_day_varies: >
-    Tane: "The 13 opens: nothing more. Record that Alpaca's convention
+    the owner: "The 13 opens: nothing more. Record that Alpaca's convention
     varies." Of the 13 opens pulled on 8 Dec, 3 read as the price the
     series' own factor was made from, 7 do not and 3 cannot be told
     (results/spin_off_opens.json). Nothing in the lab rests on how Alpaca
     makes that factor.
   what_a_secondary_figure_of_ws00_h2016_shows: >
-    Tane: "'Both t's' was my loose wording: each secondary figure shows its
+    the owner: "'Both t's' was my loose wording: each secondary figure shows its
     t with its Student's bar (the fixed-offset t at 63 and 126); no
     Newey-West or platform t at long holds, as ruled before." And: "one
     verdict per index, at 21 trading days; everything else is figures
     only." Under WS00-H2016, rulings_before_stage_1_10_dec (g) and (h).
   the_verdicts_words_of_ws00_h2016: >
-    Tane, before the run: positive and beyond both bars, "the composite
+    the owner, before the run: positive and beyond both bars, "the composite
     worked in 2016-2021 (supporting evidence, not a clean holdout)"; not
     beyond both bars, either sign, "not shown in 2016-2021"; negative and
     beyond both bars, "the composite worked the wrong way in 2016-2021".
     Under WS00-H2016, rulings_before_stage_1_10_dec (j).
   the_gates_rows_the_dividend_fix_moved: >
-    Tane: "The gates' rows moved by the dividend fix fall under the
+    the owner: "The gates' rows moved by the dividend fix fall under the
     materiality rule." 3 of 15,607 rows at 21 trading days, 8 of 14,601 at
     63 and 13 of 12,589 at 126, each by under 0.8%
     (results/gate_returns_touched_by_the_dividend_fix.json). No gate is
     run again.
 
 # Added 10 Dec 2026, 9:37pm NZ (from the clock), after the result of
-# WS00-H2016, on Tane's answers of that night (research/CHANGELOG.md, "a late
+# WS00-H2016, on the owner's answers of that night (research/CHANGELOG.md, "a late
 # session, 9:11pm", his words in full). Nothing above is edited. These are
 # the lab's data for Phase 2; WS00-H2016's result stands as recorded, with
 # the data it ran on (registry ws-00.yaml,
 # after_the_result_of_ws00_h2016_10_dec_2026).
 decisions_added_10_dec_2026_late:
   the_materiality_rule_for_phase_2: >
-    Tane: "look into them, as data quality for Phase 2 (its discovery months
+    the owner: "look into them, as data quality for Phase 2 (its discovery months
     are 2016 to October 2021), not to revisit the test ... Apply the
     materiality rule; fixes above the line go into the lab's tables for
     Phase 2, each recorded before it is made." THE LEAD'S READING, for him
@@ -1504,7 +1504,7 @@ decisions_added_10_dec_2026_late:
     would be wrong for every such name (research/data/LIMITS.md: dividend
     features come from SEC filings).
   found_above_the_line_and_not_fixed: >
-    FOR TANE, 10 Dec 2026. Each is what saved files show; none is ruled and
+    FOR THE OWNER, 10 Dec 2026. Each is what saved files show; none is ruled and
     none is fixed (research/CHANGELOG.md, "(a) THE DATA CHECK'S DIFFERENCES
     OF 2016-2021 SORTED INTO KINDS", with every figure and its result file).
     (1) ONE KEY, TWO COMPANIES. The S&P 400's member months under the key
@@ -1537,19 +1537,19 @@ decisions_added_10_dec_2026_late:
     apart. One company, its own series. XEC's March 2020 is in WS00-H2016's
     window of both indexes.
 
-# Added 11 Dec 2026 (an evening session). Tane's answers to the six open
+# Added 11 Dec 2026 (an evening session). The owner's answers to the six open
 # points of the hand-over, recorded before any of them is carried out
 # (research/CHANGELOG.md, 2026-12-11, "an evening session, 7:10pm", his
 # words and the lead's reading of each).
 decisions_added_11_dec_2026:
   the_two_readings_of_10_dec_confirmed: >
-    Tane: "Both readings confirmed." The materiality rule for Phase 2 (an
+    the owner: "Both readings confirmed." The materiality rule for Phase 2 (an
     item is above the line if it touches a member month entered January 2016
     to October 2021 and moves a member hold of a series the lab hands out by
     more than 1%, read from price levels), and "stopping where a pull needs
     my go" (that item waits; later items that need nothing of it go on).
   cor_and_doc_get_keys_of_their_own: >
-    Tane: "COR and DOC: fix them for Phase 2. Two new keys for CoreSite
+    the owner: "COR and DOC: fix them for Phase 2. Two new keys for CoreSite
     Realty and Physicians Realty Trust: their bars asked of Alpaca 'as of' a
     date when the ticker was theirs (as lab0's past_prices does), and their
     SEC company numbers and facts. Identity rule on each. Dry run with the
@@ -1559,7 +1559,7 @@ decisions_added_11_dec_2026:
     HR@2022-07-21 and COHR@2022-07-05 are; the keys COR and DOC stay
     Cencora's and Healthpeak's.
   another_companys_dividends_checked_first: >
-    Tane: "BNY, COR, DOC, CADE: check the reading first. Ask Alpaca's
+    the owner: "BNY, COR, DOC, CADE: check the reading first. Ask Alpaca's
     dividend list under the earlier tickers (count first, my go) and match
     the dates. If confirmed, take the other company's dividends out of the
     adjusted series as the doubled dividends were, recorded first, then the
@@ -1567,16 +1567,16 @@ decisions_added_11_dec_2026:
     production." The rule of the match is in the changelog entry, written
     before any row of the new list is seen.
   every_real_dividend_is_taken_out_exactly_once: >
-    Tane: "every real dividend is taken out exactly once, whatever doubled
+    the owner: "every real dividend is taken out exactly once, whatever doubled
     it. By the materiality rule." It widens his rule of 8 Dec (a dividend
     Alpaca's list holds twice) to a dividend the list holds once and the
     series takes out twice across a change of ticker (DHC, SVC).
   mac_and_ge_are_read: >
-    Tane: "read both (saved documents first, then SEC calls counted). GE's
+    the owner: "read both (saved documents first, then SEC calls counted). GE's
     day may be the Wabtec transaction: if so, it falls under the rule for a
     company that already trades being handed out."
   the_order_and_where_clean_up_stops: >
-    Tane: "the housekeeping, the fixes above, then (b), (d), (e), then STOP
+    the owner: "the housekeeping, the fixes above, then (b), (d), (e), then STOP
     with the plan for the Phase 1 report. After these, data clean-up for
     Phase 1 stops: anything found later goes through the materiality rule
     during Phase 2. The plan for the report must include the evaluate-factor
@@ -1585,41 +1585,41 @@ decisions_added_11_dec_2026:
     the identity rule, and read the literature reports in
     research/literature/ by name."
 
-# Added 11 Dec 2026, 8:23pm NZ (from the clock), on Tane's answers of that
-# night (research/CHANGELOG.md, "night session: Tane's answers to the six
+# Added 11 Dec 2026, 8:23pm NZ (from the clock), on the owner's answers of that
+# night (research/CHANGELOG.md, "night session: the owner's answers to the six
 # open points"). Nothing above is edited. Recorded before any of it is
 # carried out.
 decisions_added_11_dec_2026_night:
   the_archives_have_a_folder_and_a_hand_over_replaces_the_old_one: >
-    Tane: "Move LOG-archive.md, CHANGELOG-archive.md and HANDOFF-archive.md
+    the owner: "Move LOG-archive.md, CHANGELOG-archive.md and HANDOFF-archive.md
     into a new folder, research/archive/, with git mv. ... From now on, a
     new HANDOFF.md replaces the old one; do not copy the old one into the
     archive. Git keeps every version. ... before the branch is squashed at
     merge, it is tagged locally research/phase-1-archive (never pushed), as
     Phase 0 was." In RULES.md.
   the_go_for_the_calls: >
-    Tane: "The calls: go, with your two limits (8 older filing lists for the
+    the owner: "The calls: go, with your two limits (8 older filing lists for the
     two companies; 10 reports for MAC; stop and bring me anything over)."
     THE LEAD'S READING: it covers the counts the hand-over of 7:55pm showed
     him (8 bars, 4 SEC files and at most 8 older lists, the dividend list,
     GE's 7 reports, MAC's list and at most 10 reports, (b)'s 15 first
     closes) and no other call.
   svc_by_his_ruling_if_once_fits_clearly_worse: >
-    Tane: "SVC: first show how well 'taken out once' fits beside 'taken out
+    the owner: "SVC: first show how well 'taken out once' fits beside 'taken out
     twice'. If once fits clearly worse, fix it by my ruling (not by the
     rule), recorded first with what it touches." The rule of 11 Dec read it
     "not settled" and is not changed.
   the_seven_spin_offs_are_read_further: >
-    Tane: "The 7 spin-offs: read further, at most 30 SEC calls, counted
+    the owner: "The 7 spin-offs: read further, at most 30 SEC calls, counted
     first. For FLEX and BDX, two cited rates may be multiplied where the
     filing describes them as two steps of one distribution; record the
     arithmetic. Any still without a cited rate: apply the step Alpaca's own
     fully adjusted series carries on that day to the split-adjusted closes
     momentum reads; record it as a known limit."
   b_goes_on_as_ordered: >
-    Tane: "(b): carry on as ordered."
+    the owner: "(b): carry on as ordered."
   the_rows_with_a_verdict_are_the_rows_the_tiers_judge: >
-    Tane: "(e): the rows that get a noise bar and a verdict are exactly
+    the owner: "(e): the rows that get a noise bar and a verdict are exactly
     those PROGRAM's Tier A and Tier B rules judge; every other row is
     figures, no verdict. List those rows with the rule each serves, before
     building. Build a faster path and prove it gives the same results as
@@ -1627,13 +1627,13 @@ decisions_added_11_dec_2026_night:
     row that gets a verdict gets a calibration check on fresh noise,
     registered before it runs, as P1-G8 was."
   the_corrections_list_stays: >
-    Tane: "Your reading was right: the corrections list stays in the live
+    the owner: "Your reading was right: the corrections list stays in the live
     registry; the blocks stay archived."
 
 # Added 11 Dec 2026, 9:25pm NZ (from the clock; first written here as 9:26pm, a
 # minute ahead of it, and corrected). Nothing above is edited.
 # REGISTERED BEFORE the faster path is written and BEFORE any noise feature of
-# these two seeds is drawn. Tane, 11 Dec 2026: "Build a faster path and prove
+# these two seeds is drawn. The owner, 11 Dec 2026: "Build a faster path and prove
 # it gives the same results as the exact path on a check registered before it
 # runs; then use it. Each row that gets a verdict gets a calibration check on
 # fresh noise, registered before it runs, as P1-G8 was." The rows are in
@@ -1689,7 +1689,7 @@ checks_added_11_dec_2026_night:
       One draw. The seed is not changed to make the check pass.
     pass_if: (a) to (e) hold for every one of the 400 features and every one of the six rows
     on_fail: >
-      STOP. Bring Tane what differs. The faster path is not used and no
+      STOP. Bring the owner what differs. The faster path is not used and no
       tolerance is changed.
     status: tested (run once on 11 Dec 2026, between 9:33pm and 9:38pm NZ by the commit times on either side, at commit 7eed241); PASSES
     result: >
@@ -1717,7 +1717,7 @@ checks_added_11_dec_2026_night:
   - id: P1-G9
     name: The noise bars of the three new rows, checked on fresh noise
     why: >
-      Tane, 11 Dec 2026: "the rows that get a noise bar and a verdict are
+      the owner, 11 Dec 2026: "the rows that get a noise bar and a verdict are
       exactly those PROGRAM's Tier A and Tier B rules judge ... Each row that
       gets a verdict gets a calibration check on fresh noise, registered
       before it runs, as P1-G8 was." Three rows get a noise bar that had
@@ -1777,7 +1777,7 @@ checks_added_11_dec_2026_night:
       independent, since every feature shares one history of returns.
     pass_if: for each of the three rows the sticky count is inside 12 to 29 and the plain count is at most 29
     on_fail: >
-      STOP. Bring Tane the counts. No rule, bar or range is changed and
+      STOP. Bring the owner the counts. No rule, bar or range is changed and
       nothing is drawn again. The three rows keep "no verdict: no noise
       bar": their verdicts are switched on only if this gate passes.
     status: tested (run once on 11 Dec 2026, between 9:42pm and 9:44pm NZ by the commit times on either side, at commit 405353c); PASSES
@@ -1823,61 +1823,61 @@ checks_added_11_dec_2026_night:
     report_path: research/workstreams/phase-1/results/p1g9_row_bars.json
 
 # Added 12 Dec 2026, 10:14am NZ (from the clock). Nothing above is edited.
-# Tane's answers to the seven open points of the hand-over of 11 Dec, in his
+# The owner's answers to the seven open points of the hand-over of 11 Dec, in his
 # words. How each is read, and what the lead marked as his own reading, is in
 # research/CHANGELOG.md, 2026-12-12, "a morning session, 10:08am". Recorded
 # before any of it is carried out.
 decisions_added_12_dec_2026:
   the_go_for_the_nine_calls: >
-    Tane: "The nine Alpaca calls: go. Dry runs with their counts first."
+    the owner: "The nine Alpaca calls: go. Dry runs with their counts first."
     THE LEAD'S READING: his ruling names the count. The calls are made if the
     dry runs count the nine the hand-over showed him (2 for Wabtec's close on
     GE's day of 25 February 2019; one each for LYLT, CEG, VLTO, BRBR, WBD,
     NXT and WAT), between noon and midnight NZ. Any other count is brought
     to him and nothing of that script is asked.
   doc_is_confirmed_by_his_ruling: >
-    Tane: "DOC: confirmed; fix it (one dividend counted once)." The rule of
+    the owner: "DOC: confirmed; fix it (one dividend counted once)." The rule of
     the match read DOC "between" and is not changed. The two own ex-days of
     2 August and 1 November 2019 are one dividend of 0.37 that Alpaca's list
     holds under both HCP and PEAK.
   cades_days_are_taken_out_and_its_own_missing_dividend_is_a_known_limit: >
-    Tane: "CADE: take the other company's 11 days out as for BNY; its own
+    the owner: "CADE: take the other company's 11 days out as for BNY; its own
     missing dividend of 14 Dec 2021 is a known limit, under the existing
     limit on dividends missing from Alpaca's list."
   cors_step_is_held_to_coresites_own_close: >
-    Tane: "COR: yes, hold the step to CoreSite's own close. Record it
+    the owner: "COR: yes, hold the step to CoreSite's own close. Record it
     first." The rule is in the changelog entry named above, written before
     CoreSite's close was read beside any step.
   where_the_list_and_a_cited_filing_differ_the_filed_amount_is_used: >
-    Tane: "MAC: a general rule, recorded first: where Alpaca lists a
+    the owner: "MAC: a general rule, recorded first: where Alpaca lists a
     dividend at an amount different from the filing, and the filing is
     cited, the filed amount is used. MAC's 21 April 2020: $0.50."
   the_level_checks_words_are_corrected: >
-    Tane: "Correct the level check's wording, as with Linde: rule 6 for a
+    the owner: "Correct the level check's wording, as with Linde: rule 6 for a
     name with more than one day; rule 5c holds a row fixed by my ruling to
     the fit recorded with that ruling. SVC's row stays. Run it again; record
     both as corrections of the check's words, not of the door."
   e_the_long_hold_verdicts_stay_tier_b_is_built_and_a_sign_row_is_judged_by_its_sign: >
-    Tane: "(e): the 63- and 126-day verdicts stay. Build Tier B's 0.5% bar
+    the owner: "(e): the 63- and 126-day verdicts stay. Build Tier B's 0.5% bar
     on about 20,000 noise features with the faster path, its calibration
     check registered before it runs. Overruled on the split rows and the
     incremental row: where Section 6.4 judges a row by its sign, it is
     judged by its sign; the noise bar is shown beside it, no verdict from
     it. Where the section asks for a bar, both bars."
   the_plan_for_the_phase_1_report_has_his_go_with_three_additions: >
-    Tane: "The plan: go, with three additions: a plain-language summary at
+    the owner: "The plan: go, with three additions: a plain-language summary at
     the top; a section "What the process caught" (the fresh reviewers' two
     finds, the single-process smoke, P1-G7 and the noise bar) with the
     practices Phase 2 keeps; and in the bottom line, that the site should
     stop calling the score validated (a production change for me; on the
     Phase 4 list)."
   a_pre_commit_hook_is_proposed_first: >
-    Tane: "propose a git pre-commit hook that runs only the clock test and
+    the owner: "propose a git pre-commit hook that runs only the clock test and
     blocks the commit if it fails. Show it to me before adding it."
 
 # Added 12 Dec 2026, 10:57am NZ (from the clock). Nothing above is edited.
 # REGISTERED BEFORE the Tier B bar's code is written and BEFORE any noise
-# feature of this seed is drawn. Tane, 12 Dec 2026: "Build Tier B's 0.5% bar
+# feature of this seed is drawn. The owner, 12 Dec 2026: "Build Tier B's 0.5% bar
 # on about 20,000 noise features with the faster path, its calibration check
 # registered before it runs."
 checks_added_12_dec_2026:
@@ -1890,7 +1890,7 @@ checks_added_12_dec_2026:
       is beyond. Of the 4,000 noise features the 5% bar is made from, 0.5%
       is the 20 largest: too thin to rest a bar on (the lead's point of 11
       Dec). Of 20,000 it is the 100 largest. THE LEAD'S READING, recorded
-      with Tane's answers: the bar is for the row Tier B asks a bar of, the
+      with the owner's answers: the bar is for the row Tier B asks a bar of, the
       headline rank IC at the hold of one step.
     check: >
       THE FASTER PATH makes every t here (gate check P1-C4 passed on 11 Dec
@@ -1947,7 +1947,7 @@ checks_added_12_dec_2026:
       above 2.87 and will be the bar that does the work.
     pass_if: the sticky count is inside 12 to 29 and the plain count is at most 29
     on_fail: >
-      STOP. Bring Tane the counts. No rule, bar or range is changed and
+      STOP. Bring the owner the counts. No rule, bar or range is changed and
       nothing is drawn again. The harness gives no Tier B verdict: it is
       switched on only if this gate passes.
     status: tested (run once on 12 Dec 2026, started at 11:03am and finished at 11:06am NZ by the clock, at commit 522426b); PASSES
@@ -1992,15 +1992,15 @@ checks_added_12_dec_2026:
     report_path: research/workstreams/phase-1/results/p1g10_tier_b_bar.json
 
 # Added 12 Dec 2026, 11:34am NZ (from the clock). Nothing above is edited.
-# Tane's answers to the five points put to him at 11:23am, in his words. How
+# The owner's answers to the five points put to him at 11:23am, in his words. How
 # each is read is in research/CHANGELOG.md, 2026-12-12, "morning session,
 # 11:33am". Recorded before any of it is carried out.
 decisions_added_12_dec_2026_late_morning:
   the_pre_commit_hook_is_added: >
-    Tane: "Yes, add the pre-commit hook." As shown to him: one test (the
+    the owner: "Yes, add the pre-commit hook." As shown to him: one test (the
     clock's), in the repository's own hooks folder; not part of a commit.
   cades_17_days_are_the_other_companys_by_secs_dated_lists: >
-    Tane: "CADE: rule all 17 days the other company's, by SEC's dated lists:
+    the owner: "CADE: rule all 17 days the other company's, by SEC's dated lists:
     before October 2021 the ticker CADE was Cadence Bancorporation's, so any
     dividend listed under CADE before then is not the member's. Cite the
     lists; record first; no pull." The lists carry CADE under 0001614184
@@ -2008,29 +2008,29 @@ decisions_added_12_dec_2026_late_morning:
     under the member's number 0001299939 from 1 December 2021. The rule of
     11 Dec is not changed.
   wabtecs_chain_is_accepted: >
-    Tane: "Wabtec: accepted. The filing names the company; SEC's dated list
+    the owner: "Wabtec: accepted. The filing names the company; SEC's dated list
     ties WAB to that company number. Record that chain."
   the_incremental_row_reads_in_the_predicted_direction: >
-    Tane: "Incremental row: "in the predicted direction". If the harness
+    the owner: "Incremental row: "in the predicted direction". If the harness
     already orients every feature so the predicted direction is positive,
     say so; the two readings are then the same." It does not orient a
     feature: the row is changed. This replaces the lead's reading of that
     morning (above zero, to the letter).
   the_module_that_makes_a_runs_settings_is_built_before_phase_2: >
-    Tane: "Yes: build the module that makes a run's settings for either
+    the owner: "Yes: build the module that makes a run's settings for either
     index, tests first, before Phase 2; the evaluate-factor skill uses it."
   the_three_drafts_are_not_applied: >
-    Tane: "The three drafts: I will read them and answer separately. Do not
+    the owner: "The three drafts: I will read them and answer separately. Do not
     apply any of them."
 
 # Added 12 Dec 2026, 4:21pm NZ (from the clock). Nothing above is edited.
-# Tane's rulings on the harness and the registry, in his words: his point 3a
+# The owner's rulings on the harness and the registry, in his words: his point 3a
 # of that afternoon and his answers in session 2. How each is read, and what
 # the lead marked as his own reading, is in research/CHANGELOG.md,
 # 2026-12-12, "SESSION 2, 4:00pm". Recorded there before any of it was built.
 decisions_added_12_dec_2026_session_2:
   the_harness_reads_the_registry: >
-    Tane (his point 3a): "The harness reads the feature's registry entry by
+    the owner (his point 3a): "The harness reads the feature's registry entry by
     its id. It refuses an id with no entry, an entry not "pre-registered",
     or a registry file with uncommitted changes. It takes the tier, the
     predicted sign and the noise seed from the entry, and refuses if the
@@ -2038,35 +2038,35 @@ decisions_added_12_dec_2026_session_2:
     features); the report gives the verdict at the registered tier."
     (research.lab.registry.registered; research.lab.harness.)
   a_noise_seed_is_used_once: >
-    Tane: "3a refuses a noise seed that any other entry in the working
+    the owner: "3a refuses a noise seed that any other entry in the working
     copy's registry files uses." THE LEAD'S READING: the gates' seeds are in
     the registry as words, so a noise seed is refused when the number is
     written anywhere else in the registry files as they are on disk:
     another entry's field, any other words, or a comment.
   where_the_rule_holds_and_what_the_other_purposes_accept: >
-    Tane: "the registry rule holds for purpose "new_feature": yes. The other
+    the owner: "the registry rule holds for purpose "new_feature": yes. The other
     purposes accept only the existing score's own features
     (features/existing); any other feature under another purpose is refused,
     so no new feature can skip the registry." THE LEAD'S READING: one of the
     existing score's own is a feature research.lab.features.existing made,
     the object itself, not one that carries its name.
   the_gate_scripts_stay_as_records: >
-    Tane: "The gate scripts: stay as records, refused if run again. The
+    the owner: "The gate scripts: stay as records, refused if run again. The
     audit will re-run them from the commit before 3a; that is mine to set
     up." Four calls of gate_checks.py and one of p1g7_second_run.py are now
     refused by the harness. Neither script is changed.
   a_harness_check_is_marked_in_a_field_of_its_own: >
-    Tane: "A harness check is marked in a field of its own, in the lead's
+    the owner: "A harness check is marked in a field of its own, in the lead's
     files only: yes." The field is harness_check; the lead's files are
     phase-N.yaml. Such an entry is outside the FDR family (PROGRAM.md
     Section 6.4) and is left out of the count of tests.
   the_report_prints_the_fdr_steps_p: >
-    Tane: "The report prints the FDR step's p: yes, the larger of the two
+    the owner: "The report prints the FDR step's p: yes, the larger of the two
     p's, labelled as the FDR step's input, with no verdict taken from it."
     THE LEAD'S READING: in the S&P 500's report only, since Section 6.4
     makes the step's test the entry's S&P 500 headline.
   the_known_null_feature: >
-    Tane: "For 3d, the known-null feature: tier A; predicted sign +1; sticky
+    the owner: "For 3d, the known-null feature: tier A; predicted sign +1; sticky
     noise." And of its run (his point 3d): "one registered known-null
     feature (pure noise, registered as a harness check, outside the FDR
     family), on both indexes. It should read "not shown"; by chance it won't
@@ -2075,7 +2075,7 @@ decisions_added_12_dec_2026_session_2:
 # Added 12 Dec 2026, 4:51pm NZ (from the clock). Nothing above is edited.
 # REGISTERED BEFORE the feature is drawn, before its run script is written,
 # and before any return is read for it. The first run through the
-# evaluate-factor skill (Tane's point 3d, in decisions_added_12_dec_2026_
+# evaluate-factor skill (the owner's point 3d, in decisions_added_12_dec_2026_
 # session_2 above). A check of the harness, not a test of a signal: it is
 # outside the FDR family and the count of tests. Neither seed below is
 # written in any other file of the repository on this day.
@@ -2088,7 +2088,7 @@ harness_checks_added_12_dec_2026:
     noise_seed: 26121231
     feature_seed: 26121232
     why: >
-      Tane, 12 Dec 2026: "The first run through the skill, from a fresh
+      the owner, 12 Dec 2026: "The first run through the skill, from a fresh
       worktree: one registered known-null feature (pure noise, registered
       as a harness check, outside the FDR family), on both indexes. It
       should read "not shown"; by chance it won't 1 time in 20. Either way,
@@ -2147,7 +2147,7 @@ harness_checks_added_12_dec_2026:
       runs from the entry, on both indexes, from a fresh worktree, and that
       the report says what it is asked to say.
     whatever_it_reads: >
-      The report is brought to Tane as it is. It is NOT run again, and
+      The report is brought to the owner as it is. It is NOT run again, and
       nothing is varied: not the seed, the months, the holds or the
       index. If the run stops with an error before a report is written,
       that is brought to him too, and nothing is fixed or run before his
@@ -2190,20 +2190,20 @@ harness_checks_added_12_dec_2026:
     report_path: research/workstreams/phase-1/results/known_null_run.json (the summary); known_null_sp500.json and .md; known_null_sp400.json and .md
 
 # Added 12 Dec 2026, 8:15pm NZ (from the clock), in session 3. Nothing above
-# is edited. Tane's rulings of that session, in his words, with what the lead
+# is edited. The owner's rulings of that session, in his words, with what the lead
 # built from each (research/CHANGELOG.md, 12 Dec 2026, "SESSION 3, 7:32pm" on).
 decisions_added_12_dec_2026_session_3:
-  decided_by: Tane
+  decided_by: the owner
   decided_on: 2026-12-12
   the_sp400s_clause: >
-    Tane: "The S&P 400's report gives what Section 6.4 asks of the S&P 400,
+    the owner: "The S&P 400's report gives what Section 6.4 asks of the S&P 400,
     not the headline's verdict at the tier: for every entry, whether its
     headline mean IC is on the predicted side (judged by sign); for a Tier B
     entry, also whether it clears both bars at 5%. Label it as the S&P 400's
     clause. The headline's verdict at the registered tier is the S&P 500's
     alone." The lead's other four readings of session 2's (a) stand.
   section_6_says_what_the_code_does: >
-    Tane: "What the code does that Section 6 does not say: write it into
+    the owner: "What the code does that Section 6 does not say: write it into
     Section 6 on my written approval, with a changelog note: the other
     purposes accept only the existing score's own features; a harness check
     is a field of the entry, in the lead's files only; a noise seed is
@@ -2211,13 +2211,13 @@ decisions_added_12_dec_2026_session_3:
     file must be clean; no noise size by hand; and the S&P 400's clause as
     in answer 3." Written into Section 6.4 that evening.
   the_hook_is_the_check: >
-    Tane: "The hook is the check. Change RULES.md: the pre-commit hook runs
+    the owner: "The hook is the check. Change RULES.md: the pre-commit hook runs
     the research tests and refuses a commit on any failure or error; never
     bypass it (no --no-verify); no second run by hand just before a commit.
     When any run fails, show the FAILED lines with the last line before
     running anything again. Make the hook print the FAILED lines."
   the_controls: >
-    Tane: "Controls (Section 6.2 item 7): the four existing factors, scored
+    the owner: "Controls (Section 6.2 item 7): the four existing factors, scored
     by the engine's own code (features/existing), for every month
     months_in() gives in both indexes, written once through the results door
     as a control table, with the commit it was made from inside it.
@@ -2230,7 +2230,7 @@ decisions_added_12_dec_2026_session_3:
     on 12 Dec 2026 from commit 5518bb8: 91,353 member months
     (results/control_table.json).
   spy: >
-    Tane: "SPY (item 4): first look whether the store already holds SPY's
+    the owner: "SPY (item 4): first look whether the store already holds SPY's
     daily bars for January 2016 to May 2024. If yes, read them from the
     store. If not, do a dry run with the count and stop for my go. Total
     return, as for members." The store does not hold them. The dry run
@@ -2238,7 +2238,7 @@ decisions_added_12_dec_2026_session_3:
     held to the members' rule, every listed dividend taken out exactly once,
     before a run is handed a close (research.lab.spy.check).
   the_known_factors: >
-    Tane: "Known factors (item 10): the Kenneth French files in the main
+    the owner: "Known factors (item 10): the Kenneth French files in the main
     folder's research/data/raw/french/. Tell me which files and their
     download date before any code. A loader, tests first. Every report
     states the download date, since the library revises past values: a
@@ -2247,7 +2247,7 @@ decisions_added_12_dec_2026_session_3:
     all six; a factor table with no download date is refused; a hold the
     table does not cover is refused.
   a_second_known_null_feature: >
-    Tane: "One new registered harness check, P1-KNOWN-NULL-2: sticky noise,
+    the owner: "One new registered harness check, P1-KNOWN-NULL-2: sticky noise,
     tier A, sign +1, its own id and seeds, outside the FDR family. Run once
     on both indexes from a fresh worktree. Bring me its two reports with all
     ten metrics filled, and the time. If one evaluation on both indexes
@@ -2267,7 +2267,7 @@ harness_checks_added_12_dec_2026_session_3:
     noise_seed: 26121233
     feature_seed: 26121234
     why: >
-      Tane, 12 Dec 2026, session 3: "One new registered harness check,
+      the owner, 12 Dec 2026, session 3: "One new registered harness check,
       P1-KNOWN-NULL-2: sticky noise, tier A, sign +1, its own id and seeds,
       outside the FDR family. Run once on both indexes from a fresh
       worktree. Bring me its two reports with all ten metrics filled, and
@@ -2307,7 +2307,7 @@ harness_checks_added_12_dec_2026_session_3:
       commit written into the result; no call (inside
       research.lab.pull.no_network()). Script:
       research/workstreams/phase-1/known_null_2_run.py, committed before the
-      run. IT WAITS FOR THE SPY PULL, which waits for Tane's go: until then
+      run. IT WAITS FOR THE SPY PULL, which waits for the owner's go: until then
       the lab's own settings refuse to make a Config. ONE RUN. The seconds
       each index takes are written down, and the seconds inside the
       harness's larger steps, so that where the time goes can be said.
@@ -2332,7 +2332,7 @@ harness_checks_added_12_dec_2026_session_3:
       the skill's call now has all ten metrics, on both indexes, from a
       fresh worktree, and how long that takes.
     whatever_it_reads: >
-      The two reports are brought to Tane as they are, with the time. It is
+      The two reports are brought to the owner as they are, with the time. It is
       NOT run again, and nothing is varied: not the seed, the months, the
       holds, the controls or the index. If a metric is empty, that is said
       and brought to him. If the run stops with an error before a report is
@@ -2406,14 +2406,14 @@ harness_checks_added_12_dec_2026_session_3:
 
 # Added 12 Dec 2026, 10:25pm NZ (from the clock), in session 4. Nothing above
 # is edited but the status, result and report path of P1-KNOWN-NULL-2, after
-# its one run. Tane's rulings of that session, in his words, with what the
+# its one run. The owner's rulings of that session, in his words, with what the
 # lead built from each (research/CHANGELOG.md, 12 Dec 2026, "SESSION 4,
 # 9:04pm" on).
 decisions_added_12_dec_2026_session_4:
-  decided_by: Tane
+  decided_by: the owner
   decided_on: 2026-12-12
   spy_march_2016_and_june_2018: >
-    Tane: "(ii), cite and fix. Read the fund's own record of its
+    the owner: "(ii), cite and fix. Read the fund's own record of its
     distributions: its SEC filings first (a dry run with the count, then my
     go), or State Street's own published distribution history if the filings
     do not give each quarter's ex-date and amount. No aggregator site. Hold
@@ -2435,44 +2435,44 @@ decisions_added_12_dec_2026_session_4:
     research/workstreams/phase-1/spy_series_rulings.csv
     (results/spy_record_check.json; results/spy_series.json).
   spy_20_march_2026: >
-    Tane: "a known limit, named in the result. Its size (0.004%) is far
+    the owner: "a known limit, named in the result. Its size (0.004%) is far
     below the line, including for the lockbox in Phase 3." It is a row of
     the table of rulings, held to the step the pull measured, and named in
     results/spy_series.json with its figures.
   spy_the_check: >
-    Tane: "add that every full calendar year from 2016 to 2025 has four
+    the owner: "add that every full calendar year from 2016 to 2025 has four
     ex-dates, one in each of March, June, September and December. Any new
     result goes in a new file: pull_spy.json is not written over." Part (e)
     of research.lab.spy.check_handed; the new result is
     results/spy_series.json, which passes all five parts; a run is handed
     SPY's closes from it alone.
   the_harness_refuses_other_controls_and_none: >
-    Tane: "Under "new_feature", the harness refuses a run whose controls are
+    the owner: "Under "new_feature", the harness refuses a run whose controls are
     not the control table held to its hash: no other controls, and not none.
     Tests first. Section 6.4 says so, on my written approval."
     research.lab.controls.require_the_table; one sentence in Section 6.4.
   the_incremental_rows_coverage: >
-    Tane: "Each report prints the incremental row's coverage (names and
+    the owner: "Each report prints the incremental row's coverage (names and
     months) beside the headline's." Every report holds, at each hold, the
     months and the name-months the incremental row and the headline are
     measured on, and its written form prints both.
   the_skills_step_8: >
-    Tane: "The skill's step 8: add that the S&P 400's report opens with "the
+    the owner: "The skill's step 8: add that the S&P 400's report opens with "the
     S&P 400's clause" and gives no verdict at the tier. On my word."
   the_hook_and_two_minutes: >
-    Tane: "Noted. If the hook goes over two minutes, bring it to me."
+    the owner: "Noted. If the hook goes over two minutes, bring it to me."
 
 # Added 14 Dec 2026, 9:34am NZ (from the clock), in session A. Nothing above
-# is edited. Tane's rulings on the audit of Phase 1 (research/reports/
+# is edited. The owner's rulings on the audit of Phase 1 (research/reports/
 # 01a-phase-1-audit.md), in his words, with what the lead recorded from each
 # (research/CHANGELOG.md, 2026-12-14, "SESSION A, 9:07am"). NO GATE IS RUN
 # AGAIN. The figures below that are not his words are the audit's, from
 # research/workstreams/phase-1/audit/results/, read again by the lead.
 decisions_added_14_dec_2026:
-  decided_by: Tane
+  decided_by: the owner
   decided_on: 2026-12-14
   the_gates_since_they_ran: >
-    Tane: "3.1 to 3.5: No gate is run again. One dated registry line a gate:
+    the owner: "3.1 to 3.5: No gate is run again. One dated registry line a gate:
     its figures are the door's at its commit, with the rows moved since
     (3.2's counts); P1-C1 would not pass on today's door, by design of the
     fixes of 8 to 12 Dec; P1-G6 and P1-G7's tie are bound to the state of
@@ -2555,7 +2555,7 @@ decisions_added_14_dec_2026:
     self-check still holds.
   p1_c3: >
     Not run again (the audit's choice: its script can write into the
-    scratch database). Tane: "3.3: Record the 808 rows in the scratch
+    scratch database). The owner: "3.3: Record the 808 rows in the scratch
     database and their night. Leave them: the lab's door does not read them.
     Any script that asks the engine for bars runs inside no_network." THE
     808 ROWS: the scratch database's cache table holds 806 rows
@@ -2574,32 +2574,32 @@ decisions_added_14_dec_2026:
     Its figures are the door's at 7eed241. Run again at 00f73d9: PASSES, 16
     parts of 16; the 400-feature bar 2.1278 to 2.1190.
   sunpower_18_november_2026: >
-    Tane: "2.6: SunPower is a known limit, settled only if it ever touches a
+    the owner: "2.6: SunPower is a known limit, settled only if it ever touches a
     member month." split_list_rulings.csv row 63 (SunPower, 18 November
     2026, list factor 0.0286, "not settled") stays as it is; it has no row
     in split_list_fixes.csv, so the series takes the list's factor. The day
     is inside the lockbox; it touches no member month today (report 01a,
     2.6; part 8's "Clean").
   the_31_rulings_and_the_readings: >
-    Tane: "The 26 readings never put to me, and the 15 in the archive, stand
+    the owner: "The 26 readings never put to me, and the 15 in the archive, stand
     as built and checked. GE's 11 months: the Wabtec day; no action. The 31
     rulings not checked in code: a subagent checks them in session C."
   the_controls_on_the_sector_profile_rule: >
-    Tane: "The controls scored on the WS00-H2016 sector profile rule stand:
+    the owner: "The controls scored on the WS00-H2016 sector profile rule stand:
     they are the existing score's own factors, as the platform scores
     them."
   charts: >
-    Tane: "1.6: Charts are dropped for Phase 1; reports are tables."
+    the owner: "1.6: Charts are dropped for Phase 1; reports are tables."
 
 # Added 14 Dec 2026, 4:32pm NZ (from the clock), in session C3: his word on
 # session C2's findings and readings (research/CHANGELOG.md, 2026-12-14,
 # "SESSION C3", in full). What changes P1-KNOWN-NULL-3's entry is written
 # under the entry itself, in a later step.
 decisions_added_14_dec_2026_session_c3:
-  decided_by: Tane
+  decided_by: the owner
   decided_on: 2026-12-14
   a_gate_script_run_again: >
-    Tane: "Row 160: as it is. Gates are never run again; record it as a
+    the owner: "Row 160: as it is. Gates are never run again; record it as a
     known limit: a gate script run again stops partway and can write no
     record." A KNOWN LIMIT: no code refuses a gate script as a whole. Run
     again, gate_checks.py would have its hand-built run= refused under
@@ -2609,10 +2609,10 @@ decisions_added_14_dec_2026_session_c3:
     the same. No new record can be written (audit/part1_rulings_c2.csv, row
     160).
   the_leads_readings_in_c2: >
-    Tane: "The lead's readings in C2: stand, except the entry's status, as
+    the owner: "The lead's readings in C2: stand, except the entry's status, as
     in 1."
   the_fresh_worktrees: >
-    Tane: "The fresh worktrees: I remove them."
+    the owner: "The fresh worktrees: I remove them."
 
 # Added 14 Dec 2026, 3:22pm NZ (from the clock), in session C2. REGISTERED
 # BEFORE the feature is drawn, before its run script is written and before
@@ -2631,7 +2631,7 @@ harness_checks_added_14_dec_2026_session_c2:
     feature_seed: 214121502
     n_variants_tried: 1
     why: >
-      Tane, 14 Dec 2026, for session C2: "the new harness check, registered,
+      the owner, 14 Dec 2026, for session C2: "the new harness check, registered,
       then run once from a fresh worktree on the finished code". His word of
       14 Dec on its seed: "Session C's harness check does not use it" (Phase
       0's bootstrap seed). What it is for, from the hand-over of session C1:
@@ -2684,7 +2684,7 @@ harness_checks_added_14_dec_2026_session_c2:
       "suspect" stamp. WHAT IS NOT A PASS MARK: none of the figures is a bar
       the run must meet. What it checks is the report, part by part.
     whatever_it_reads: >
-      The two reports are brought to Tane as they are. It is NOT run again,
+      The two reports are brought to the owner as they are. It is NOT run again,
       and nothing is varied: not the seeds, the months, the holds, the
       controls or the index. If a part or a metric is missing, that is said
       and brought to him. If the run stops with an error before a report is
@@ -2732,7 +2732,7 @@ harness_checks_added_14_dec_2026_session_c2:
       - research/workstreams/phase-1/results/P1-KNOWN-NULL-3_sp500.json
       - research/workstreams/phase-1/results/P1-KNOWN-NULL-3_sp400.json
     returned_to_pre_registered_14_dec_2026: >
-      Tane, 14 Dec 2026, session C3: "P1-KNOWN-NULL-3: on my word its entry
+      the owner, 14 Dec 2026, session C3: "P1-KNOWN-NULL-3: on my word its entry
       returns to status "pre-registered", result "not run", with a dated line
       saying its S&P 500 report is committed (282a0c1) and why the S&P 400
       has none. Then its S&P 400 runs once, from a fresh worktree, by the new
@@ -2761,7 +2761,7 @@ harness_checks_added_14_dec_2026_session_c2:
       write the first report into the working copy the harness then
       requires clean for the second (4.4). No S&P 400 report and no summary
       file (results/known_null_3_run.json) were written. Nothing fixed and
-      nothing run again: with Tane.
+      nothing run again: with the owner.
       THE S&P 500 (its report's own figures): "clears both bars" at the
       registered tier (Tier A, the headline at 21 trading days held to both
       bars at 5%): mean rank IC +0.0116, t 2.80 on 101 months; Student's bar
@@ -2789,7 +2789,7 @@ harness_checks_added_14_dec_2026_session_c2:
     first_run_14_dec_2026_its_report: research/workstreams/phase-1/results/P1-KNOWN-NULL-3_sp500.json (and .md); no S&P 400 report
 
 # Added 22 Dec 2026, from 6:55pm NZ (from the clock), by the lead session M2, on
-# Tane's condition on Gate 1 (research/CHANGELOG.md, 2026-12-22, "GATE 1: HIS
+# The owner's condition on Gate 1 (research/CHANGELOG.md, 2026-12-22, "GATE 1: HIS
 # CONDITION"). REGISTERED BEFORE the feature and its run script are written and
 # before any return is read for it. Written in the evaluate-factor skill's
 # template, with the two fields a harness check adds. Neither seed is written in
@@ -2803,12 +2803,12 @@ harness_checks_added_22_dec_2026:
       checked is the lab: that the evaluate-factor skill can be followed to the
       letter from the entry to the recorded result, on the code that is merged.
     tier: A
-    reference: "none: noise has no paper. Tier A because Tane asked for P1-KNOWN-NULL-3's tier"
+    reference: "none: noise has no paper. Tier A because the owner asked for P1-KNOWN-NULL-3's tier"
     predicted_sign: 1
     rough_size: 0
     horizon: 21 trading days
     test_plan: >
-      Tane, 22 Dec 2026: "Follow the evaluate-factor skill to the letter on both
+      the owner, 22 Dec 2026: "Follow the evaluate-factor skill to the letter on both
       indexes, from the entry to the recorded result. Note every place where the
       words and the code disagree. Whatever its figures say, nothing follows from
       them. It is run once." The S&P 500, its files committed, then the S&P 400,
@@ -2831,7 +2831,7 @@ harness_checks_added_22_dec_2026:
 # GATE 1. Recorded 22 Dec 2026, from 7:20pm NZ (from the clock), by the lead
 # session M2, once both runs of his condition were made and committed.
 gate_1:
-  decided_by: Tane
+  decided_by: the owner
   decided_on: 2026-12-22
   reads: PASSES
   his_words: >
@@ -2849,7 +2849,7 @@ gate_1:
   how_it_was_met: >
     (1) THE 2021-26 BASELINE at 21aac71: 2,901 of 2,905 values equal, the
     commit stamp apart; no figure moved. Three fields that name the engine's
-    version differ, since main changed two engine files. Tane: "The three
+    version differ, since main changed two engine files. The owner: "The three
     engine fields are accepted: they name the engine's version, and no result
     moved. The baseline condition of Gate 1 is met."
     (research/workstreams/phase-1/audit2/results/gate1_compare.json.) The

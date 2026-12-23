@@ -1,4 +1,4 @@
-"""Are the 232 rows exactly the earlier 233 less Sirius's row? (Tane, 7 Dec
+"""Are the 232 rows exactly the earlier 233 less Sirius's row? (the owner, 7 Dec
 2026, on the failed run 2 of P1-C3: "yes, 318 and 232 stand. The 233 was
 stale; it was mine. First confirm the 232 rows are exactly the earlier 233
 less Sirius's row of 30 September 2024, and nothing else differs.") Written
@@ -39,7 +39,7 @@ ALL OF THESE MUST HOLD:
       missing from EARLIER.
   (d) On every row that changes both ways, all nine values are the same
       EARLIER and NOW.
-PASS: all four. ANYTHING ELSE: STOP, and bring Tane what differs.
+PASS: all four. ANYTHING ELSE: STOP, and bring the owner what differs.
 
 Also written to the result, because a later check may need the rows and not
 only their count: every changed row (index, name, the day it is scored on),

@@ -7,7 +7,7 @@ For a name that trades throughout it is Phase 0's number
 - THE LOCKS come first. Nothing is read or computed for an entry day the locks
   refuse (research.lab.locks).
 - A name's bars are STRETCHES (research.lab.series.own_stretches). A return is
-  measured inside one stretch. The bankruptcy-gap rule (Tane, 4 Dec 2026): a
+  measured inside one stretch. The bankruptcy-gap rule (the owner, 4 Dec 2026): a
   name is gone at its last bar before a gap, and the bars after the gap are
   never joined on; they price only a later entry.
 - A join between two price files is crossed only where it has been shown to be
@@ -88,7 +88,7 @@ def test_a_name_gone_at_a_gap_returns_to_its_last_bar_before_it_and_never_to_a_l
 
 
 def test_a_stretch_ruled_gone_with_no_day_missing_ends_the_hold_at_its_last_close(tmp_path):
-    # Tane, 8 Dec 2026 (CIVI): a reorganisation in bankruptcy where the new shares trade the next day.
+    # The owner, 8 Dec 2026 (CIVI): a reorganisation in bankruptcy where the new shares trade the next day.
     # The table of fixes ends the old shares' stretch "gone" on 15 February; the bars from 16 February
     # are the new shares', at a tenth of the price, and are never joined on.
     before = [d for d in DAYS if d <= date(2023, 2, 15)]
@@ -223,7 +223,7 @@ def test_a_new_feature_gets_no_return_in_the_lockbox(tmp_path):
 
 @pytest.mark.parametrize("entry", [date(2024, 7, 1), date(2023, 2, 1)])
 def test_a_new_feature_that_passes_a_freeze_gets_no_return_at_the_door(tmp_path, entry):
-    # Tane, 14 Dec 2026 (4.1, 6.7): under "new_feature" any freeze is refused at the returns door until Phase 3 records
+    # The owner, 14 Dec 2026 (4.1, 6.7): under "new_feature" any freeze is refused at the returns door until Phase 3 records
     # one (research.lab.locks.FREEZE_RECORD, which holds none today). Before then a freeze of "2024-06" made July 2024
     # "live" and the door handed its return out.
     with pytest.raises(locks.Locked, match="freeze"):
@@ -235,7 +235,7 @@ def test_a_new_feature_that_passes_a_freeze_gets_no_return_at_the_door(tmp_path,
                             registry=_registry(tmp_path, "recorded 2026-12-10"), freeze="2024-06")
 
 
-# THE BOUNDARY RULE AT THE DOOR (Tane, 14 Dec 2026, his ruling 6.3 on report 01a): "The boundary rule sits at the
+# THE BOUNDARY RULE AT THE DOOR (the owner, 14 Dec 2026, his ruling 6.3 on report 01a): "The boundary rule sits at the
 # returns door for "new_feature": a return whose hold crosses into the next split is refused, with the reason." Before,
 # the door asked the locks about the entry day only, and handed a new feature the audit's case below.
 LONGER = list(pd.bdate_range("2021-01-04", "2025-12-31").date)
@@ -305,7 +305,7 @@ def test_a_refused_return_reads_no_price(tmp_path):
                                purpose="new_feature", registry=_registry(tmp_path))
 
 
-# --- a hold below 1 is refused (Tane, 20 Dec 2026, his ruling 2e on report 01c, finding 2.2) -------------------------
+# --- a hold below 1 is refused (the owner, 20 Dec 2026, his ruling 2e on report 01c, finding 2.2) -------------------------
 
 TEN_YEARS = list(pd.bdate_range("2015-01-02", "2025-12-31").date)
 BACK_TO_2015 = TEN_YEARS.index(date(2015, 6, 1)) - TEN_YEARS.index(date(2023, 6, 1))

@@ -1,5 +1,5 @@
 """
-The share count of a name with more than one class of share (Tane, 5 Dec
+The share count of a name with more than one class of share (the owner, 5 Dec
 2026; registry phase_1_decisions, share_classes).
 
 Why. A company with several classes reports a cover-page count for each
@@ -31,7 +31,7 @@ only, every count carrying its source:
                   its reports (research/workstreams/phase-1/
                   visa_as_converted.csv): the newest one public on the day,
                   no more than 200 days old. It counts the preferred stock
-                  as converted (Tane).
+                  as converted (the owner).
   the other 16    with more than one class: no market cap.
 
 The general fallback to the average stays rejected (87.51% against his 90%).
@@ -46,7 +46,7 @@ from datetime import date
 from research.lab import market_cap, share_counts
 
 QUARTER_DAYS = (75, 100)
-AVERAGE_MAX_AGE_DAYS = 280                    # Tane, 5 Dec 2026: an annual report gives no fourth-quarter average
+AVERAGE_MAX_AGE_DAYS = 280                    # the owner, 5 Dec 2026: an annual report gives no fourth-quarter average
 CLASS_B_FOR_ONE_CLASS_A = 1500
 AVERAGE = "quarter's average (more than one class of share)"
 BERKSHIRE = "its reports' cover counts: class A x 1,500 + class B"
@@ -99,7 +99,7 @@ def class_b_terms(cover_counts: list[dict]) -> dict | None:
 
 def quarters_average(companyfacts: dict) -> list[dict]:
     """The company's quarter's averages, oldest first: [{"on", "filed", "value", "days"}]. An average of
-    zero is no average and is left out (Tane, 5 Dec 2026: "A zero count is no count")."""
+    zero is no average and is left out (the owner, 5 Dec 2026: "A zero count is no count")."""
     series = share_counts.average_series(companyfacts, "us-gaap", "WeightedAverageNumberOfSharesOutstandingBasic")
     return [average for average in series if QUARTER_DAYS[0] <= average["days"] <= QUARTER_DAYS[1] and average["value"] > 0]
 

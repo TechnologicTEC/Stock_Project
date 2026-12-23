@@ -7,7 +7,7 @@ written down. Each entry: date, what changed, why, who approved.
 housekeeping, word for word; nothing was deleted). To read the latest entry, search for
 the last `## ` heading: do not read this file whole.
 
-## 2026-12-10 (a fresh session, 12:45pm: Tane's answers to the six open points and HIS GO FOR STAGE 1 ONLY; recorded, with the lead's reading, before any of it is carried out)
+## 2026-12-10 (a fresh session, 12:45pm: the owner's answers to the six open points and HIS GO FOR STAGE 1 ONLY; recorded, with the lead's reading, before any of it is carried out)
 
 12:53pm NZ, from the clock. On arrival: the working copy clean at `e6bf925`;
 research tests 1,411 passed, 3 skipped (12:49pm); the whole suite 3,324
@@ -19,7 +19,7 @@ file, no result file, the registry "not run". No call of any kind so far, no
 score and no return dated before 1 September 2021, and no number drawn from
 the seed 20162021.
 
-**Tane's answers, in the session's starter prompt. His words:**
+**The owner's answers, in the session's starter prompt. His words:**
 
 > 1. My go for STAGE 1 only, after everything below is done and committed.
 >    STOP with stage 1's result. Stage 2 waits for a second go from me.
@@ -238,12 +238,12 @@ file.
     2022: the years already measured.** No hold from September 2021 contains
     either day. NOT MEASURED: the effect on the 2021-26 baseline. NOT READ:
     production's prices. On the Phase 4 list (`a_spin_off_no_list_holds`).
-    FOR TANE.
+    FOR THE OWNER.
 - **TECHNIP ENERGIES: NO MEMBER MONTH'S MOMENTUM LOOKS BACK OVER ITS DAY.**
   TechnipFMC (the key FTI) is an S&P 500 member to the month entered 1
   February 2021 (scored before 16 February) and an S&P 400 member only from
   October 2025. So by his word nothing is applied: a known limit by the
-  materiality rule. SAID WITH IT, FOR TANE: one S&P 500 member hold at 21
+  materiality rule. SAID WITH IT, FOR THE OWNER: one S&P 500 member hold at 21
   trading days (entered 1 February 2021; 3, 6 and 12 at the longer holds)
   contains the day and reads Alpaca's own factor, 0.7003. How far that is
   from the engine's factor is NOT KNOWN: no first close can be pulled for a
@@ -324,13 +324,13 @@ and no return dated before 1 September 2021; no number drawn from the seed
   named before anything was run again). The test's fault, not the door's:
   split into two tests.
 
-## 2026-12-10 (12:45pm session: THE COMPARISON WITH THE REGISTERED TEXT, by a fresh subagent: 17 points. Two contradict the registered words; THREE ARE TANE'S TO RULE BEFORE STAGE 1 READS ITS DATA. STAGE 1 IS NOT RUN. STOPPED for him)
+## 2026-12-10 (12:45pm session: THE COMPARISON WITH THE REGISTERED TEXT, by a fresh subagent: 17 points. Two contradict the registered words; THREE ARE THE OWNER'S TO RULE BEFORE STAGE 1 READS ITS DATA. STAGE 1 IS NOT RUN. STOPPED for him)
 
 1:40pm NZ, from the clock. Calls in this part: NONE. No score, no IC, no t
 and no return dated before 1 September 2021; no number drawn from the seed
 20162021. **`WS00-H2016` IS NOT STARTED: stage 1 has not been run.**
 
-**What was asked.** Tane: "Use a subagent that has not seen this work to
+**What was asked.** The owner: "Use a subagent that has not seen this work to
 compare ws00_h2016_run.py and research/lab/h2016.py with WS00-H2016's
 registered text, line by line, reading no data. Bring me every mismatch it
 lists, and what you did about each." It was given the two files at `ca41717`
@@ -351,11 +351,11 @@ changes no rule.
 
 | # | The point | What was done |
 |---|---|---|
-| 1 | **The momentum half of the comparability check counts "no momentum score at all", not "no twelve-month momentum".** The engine scores momentum from 20 bars up: with under a year of bars it uses its six-month fallback. So the 67 member months the registry says "COUNT AS MOMENTUM MISSING" mostly would not, and of the 13 months entered January 2016 to January 2017 only two would. | **FOR TANE (b1). Not changed.** Checked in the engine's code: true. Counted from the calendar alone (below). |
+| 1 | **The momentum half of the comparability check counts "no momentum score at all", not "no twelve-month momentum".** The engine scores momentum from 20 bars up: with under a year of bars it uses its six-month fallback. So the 67 member months the registry says "COUNT AS MOMENTUM MISSING" mostly would not, and of the 13 months entered January 2016 to January 2017 only two would. | **FOR THE OWNER (b1). Not changed.** Checked in the engine's code: true. Counted from the calendar alone (below). |
 | 2 | **A ruling that does not find its step does not stop the run.** The run script kept such a name as "could not be loaded" and went on; the registry says "or the run stops". | **FIXED.** Before anything else every name with a row in a table of rulings (the fixes, the dividends listed twice, the spin-offs in no list) is loaded in both kinds of closes with the error not caught: the run stops. The plan mode does not do this; the smoke and both stages do. |
-| 3 | **"Not reliable" replaces the verdict's sentence but the number is still computed, printed and written**, where the registry says "reported as 'not reliable', not as a result". | **FOR TANE (b3). Not changed.** Stage 2 only. |
+| 3 | **"Not reliable" replaces the verdict's sentence but the number is still computed, printed and written**, where the registry says "reported as 'not reliable', not as a result". | **FOR THE OWNER (b3). Not changed.** Stage 2 only. |
 | 4 | **Nine things the registry says are "said with the result" were not in the script's list.** | **FIXED: all added** (the SL Green limit; the direction of the doubled dividends; "the check moved little" is not "failures do not matter"; the data check compares Alpaca with itself on the spin-offs left as they are, and now counts those holds; Hilton's and DuPont's factors; Broadcom and the counts; the four member months with no return because of a pass; "leans against the valuation factor"; Technip's longer holds and NOT KNOWN; the fixed offset's dates "not quite apart", which phase-1.yaml said was recorded under WS00-H2016 and was not: it is now). |
-| 5 | **Months that fail a gate before the window's first month count towards "more than 20% fail".** `dates` says the start is fixed by the gates. | **FOR TANE (b2). Not changed.** |
+| 5 | **Months that fail a gate before the window's first month count towards "more than 20% fail".** `dates` says the start is fixed by the gates. | **FOR THE OWNER (b2). Not changed.** |
 | 6 | **Secondary test (d) is built from the lab's corrected inputs**, not what the monthly job would have printed, and on passing months only. | The lead's reading (7) of 8 Dec, put to him then. **Now recorded in the registry** and said plainly with the result. Not changed. |
 | 7 | **The data check's pass rule is not registered** (rounding plus 0.01 of a point). | The lead's reading (10) of 8 Dec. **Recorded in the registry and written into the result.** The three special dividends the lab's lists lack are said with the result. |
 | 8a | Stage 2 reads the scores file with no check that it is the one stage 1 wrote. | **FIXED:** stage 1 writes its hash, stage 2 stops if it differs. |
@@ -367,8 +367,8 @@ changes no rule.
 | 11 | The words "no result: ..." are not the registry's ("reported as not run, with the reason"). | **FIXED:** "not run: ...". |
 | 12 | The noise is drawn for member companies, not for every member key; the share of noise is of the features that have a t. | Recorded as a reading (3). Not changed. |
 | 13 | "Coverage per sector" covered only rows that already had a score. | **FIXED** (test first): every member row of a sector, scored or not, beside the old table. |
-| 14 | "Gone" is no bar in the last five trading days; WS00-U4 says "more than 5". An entry price within 10 days is not in this entry. | Recorded as readings (9) and (2). The door is not changed before the run: it was held to Phase 0's returns. It never changes a return. FOR TANE if he wants it otherwise. |
-| 15 | The convention "price-only beside" the main figure: the run gives none for the composite. | Recorded as a reading (12). Not changed. FOR TANE if he wants the figure. |
+| 14 | "Gone" is no bar in the last five trading days; WS00-U4 says "more than 5". An entry price within 10 days is not in this entry. | Recorded as readings (9) and (2). The door is not changed before the run: it was held to Phase 0's returns. It never changes a return. FOR THE OWNER if he wants it otherwise. |
+| 15 | The convention "price-only beside" the main figure: the run gives none for the composite. | Recorded as a reading (12). Not changed. FOR THE OWNER if he wants the figure. |
 | 16 | Wording: "67 member months" under "no same-company join" (32 are the passes', 35 the cuts'); three stale notes in the lab's code. | **FIXED** (the said line; the notes in `event_returns.py` and `loader.py`). The note in `placebo.py` is left: the result is the same. |
 | 17 | An observation, not a mismatch: stage 1 loads every member's stretches, which works out a join's link (a ratio of two closes), and momentum is a trailing price change. Neither is a forward return. | None needed. |
 
@@ -415,7 +415,7 @@ entry. Research tests 1,436 passed, 3 skipped (1:47pm); the whole suite
 3,349 passed, 15 skipped, none failed (1:50pm). Each read from the line, and
 written here after the runs.
 
-## 2026-12-10 (an evening session, 5:23pm: Tane's answers to the seven open points and HIS GO FOR STAGE 1; recorded, with the lead's reading, before any of it is built)
+## 2026-12-10 (an evening session, 5:23pm: the owner's answers to the seven open points and HIS GO FOR STAGE 1; recorded, with the lead's reading, before any of it is built)
 
 5:29pm NZ, from the clock. On arrival: the working copy clean at `42f24fd`;
 research tests 1,436 passed, 3 skipped (5:24pm); the whole suite 3,349
@@ -428,7 +428,7 @@ the registry "not run"; the tag `research/ws00-h2016-run` not made. No call
 of any kind so far, no score and no return dated before 1 September 2021,
 and no number drawn from the seed 20162021.
 
-**Tane's answers, in the session's starter prompt. His words:**
+**The owner's answers, in the session's starter prompt. His words:**
 
 > 1. (B): "momentum missing" means no twelve-month momentum (fewer than 253
 >    bars handed to the engine). Correct the registry's sentence accordingly.
@@ -577,7 +577,7 @@ and no return dated before 1 September 2021; no number drawn from the seed
   | 5 | With no month passing, stage 1's file said "not reliable" where stage 2 says "not run: no month passes the gates". | **FIXED:** stage 1's file uses stage 2's words. |
   | 6 | "Not reliable" prints no figure and keeps them under the label. HOLDS. | None needed. |
   | 7 | For such an index the share of scored rows on the sector fallback is still printed. | Left: a coverage figure of stage 1, not a figure of the test. The line now says "no figure of the test". In the registry. |
-  | 8a | Stage 2 writes nothing until both indexes are done: a fault in the second loses the first's figures. | **NOT BUILT.** Nothing is printed before the file is written, so no figure would have been seen. FOR TANE, below. |
+  | 8a | Stage 2 writes nothing until both indexes are done: a fault in the second loses the first's figures. | **NOT BUILT.** Nothing is printed before the file is written, so no figure would have been seen. FOR THE OWNER, below. |
   | 8b | Stage 1 wrote the first index's scores before the second was made: a fault would leave a file that refuses the next run. | **FIXED:** both indexes are made, and the result checked to be writable, before any file is written. |
   | 8c | **The lock parses the whole registry for every return.** | **MEASURED: 0.064 s a parse**, on about 350,000 returns of stage 2: some six hours. **FIXED** (test first, seen to fail: 50 parses where 1 was wanted): the registry is parsed again only when its modified time or size has changed; a changed or missing file is read at once. 350,000 checks now take 7.6 s. The smoke could not have shown it: it runs on months where the registry is not read. |
   | 9 | The smoke would stop on an index that came back not reliable. | **FIXED** (the smoke only). |
@@ -600,7 +600,7 @@ and no return dated before 1 September 2021; no number drawn from the seed
   February 2017), and the lock's reading of the registry.
 - **Went wrong, said plainly.** The lead typed an empty shell here-document
   once, by reflex; the hook refused it and nothing ran.
-- **FOR TANE, before stage 2:** point 8a. Stage 2's code cannot change after
+- **FOR THE OWNER, before stage 2:** point 8a. Stage 2's code cannot change after
   stage 1 (the tag names the code both stages run), so if he wants each
   index's figures written as soon as they are made, stage 1 would have to
   be made again from a new commit. The lead's lean: leave it; a fault shows
@@ -610,7 +610,7 @@ and no return dated before 1 September 2021; no number drawn from the seed
   Each read from the line and written here after the runs. The commit that
   holds this entry is the one stage 1 runs from and the tag goes on.
 
-## 2026-12-10 (evening session: STAGE 1 OF WS00-H2016 RUN ON TANE'S GO. No return read. NO MONTH FAILS A GATE in either index; both comparability checks pass, the momentum half by under one month. STOPPED for his second go)
+## 2026-12-10 (evening session: STAGE 1 OF WS00-H2016 RUN ON THE OWNER'S GO. No return read. NO MONTH FAILS A GATE in either index; both comparability checks pass, the momentum half by under one month. STOPPED for his second go)
 
 6:11pm NZ, from the clock. Calls in this part: NONE. No IC, no t and no
 return dated before 1 September 2021; no number drawn from the seed
@@ -650,7 +650,7 @@ return dated before 1 September 2021; no number drawn from the seed
   The 13 months are those entered January 2016 to January 2017: 100% of
   the names. From February 2017 the largest month is 1.2% and 2.0%. It is
   the count made from the calendar in the afternoon, since no month failed.
-- **FOUND, FOR TANE: January 2016 passes the gates with a composite of two
+- **FOUND, FOR THE OWNER: January 2016 passes the gates with a composite of two
   factors.** It is scored on 31 December 2015, before the first bar. No
   name has a price, so valuation and momentum coverage that month are 0.0%
   in both indexes and the composite is growth and profitability only (497
@@ -673,7 +673,7 @@ return dated before 1 September 2021; no number drawn from the seed
   background and nothing in the working copy is touched until
   `results/ws00_h2016.json` is written. NOT MEASURED: how long it takes.
 
-## 2026-12-10 (evening session: THE SECOND GO. Tane's answer to stage 1's result, recorded before stage 2 starts)
+## 2026-12-10 (evening session: THE SECOND GO. The owner's answer to stage 1's result, recorded before stage 2 starts)
 
 6:26pm NZ, from the clock. On his answer: the working copy clean at
 `1184743`; the tag on `1c8cc0b`; no code and no table differs from it; the
@@ -721,7 +721,7 @@ stage 2 starts.
   on 31 months took 8.3 minutes in gate P1-G8, and stage 2 draws them on up
   to 68 months, at three holds and again for the failure runs.
 
-## 2026-12-10 (evening session: STAGE 2 STARTED ON THE SECOND GO AND STOPPED WITH AN ERROR BEFORE ITS RESULT FILE. NO RESULT, NO FIGURE SEEN. Nothing fixed, nothing run again. STOPPED for Tane)
+## 2026-12-10 (evening session: STAGE 2 STARTED ON THE SECOND GO AND STOPPED WITH AN ERROR BEFORE ITS RESULT FILE. NO RESULT, NO FIGURE SEEN. Nothing fixed, nothing run again. STOPPED for the owner)
 
 6:43pm NZ, from the clock. Calls: NONE. **`WS00-H2016` has no result.** The
 registry's `result` still says "not run".
@@ -765,7 +765,7 @@ registry's `result` still says "not run".
   is in the registry (`stage_2_stopped_with_an_error_10_dec`) and in
   `HANDOFF.md`.
 
-## 2026-12-10 (a night session, 7:01pm: Tane's answers to the five open points: HIS WORD ON THE FIX, a second tag, THE STOPPED RUN COUNTS (39 to 40), and his go for stage 2 ON A CONDITION; recorded, with the lead's reading, before any code is changed)
+## 2026-12-10 (a night session, 7:01pm: the owner's answers to the five open points: HIS WORD ON THE FIX, a second tag, THE STOPPED RUN COUNTS (39 to 40), and his go for stage 2 ON A CONDITION; recorded, with the lead's reading, before any code is changed)
 
 7:09pm NZ, from the clock. On arrival: the working copy clean at `15b4056`;
 the tag `research/ws00-h2016-run` on `1c8cc0b`; no `results/ws00_h2016.json`;
@@ -776,7 +776,7 @@ own count of tests on arrival: 39. No call. No code changed, nothing run but
 the tests. No return dated before 1 September 2021 read by this session, no
 IC, no number drawn from the seed 20162021.
 
-**Tane's answers, in the session's starter prompt. His words:**
+**The owner's answers, in the session's starter prompt. His words:**
 
 > 1. Yes, make the fix, in the order you set out, each step recorded under
 >    WS00-H2016 before it is done. One change: the smoke runs as the real run
@@ -1063,7 +1063,7 @@ copied from a run's output. The record of his answers was committed first
   runs. The commit that holds this entry is the ONE commit of the fix: the
   tag `research/ws00-h2016-run-2` goes on it and stage 1 runs from it.
 
-## 2026-12-10 (night session: STAGE 1 RUN AGAIN from the fix's commit: ITS RESULT IS THE SAME AS THE FIRST, every value and both scores files byte for byte. TANE'S CONDITION IS MET, so by his word stage 2 is started at once. THE RE-RUN, written here before it is made)
+## 2026-12-10 (night session: STAGE 1 RUN AGAIN from the fix's commit: ITS RESULT IS THE SAME AS THE FIRST, every value and both scores files byte for byte. THE OWNER'S CONDITION IS MET, so by his word stage 2 is started at once. THE RE-RUN, written here before it is made)
 
 7:49pm NZ, from the clock. Calls: NONE. No return dated before 1 September
 2021 read, no IC, no number drawn from the seed 20162021. Every figure is
@@ -1105,7 +1105,7 @@ copied from a run's output or its result file.
   long it takes. A guide from the clock only: the first attempt reached the
   S&P 500's data check in under 15 minutes.
 
-## 2026-12-10 (night session: THE RESULT OF WS00-H2016. Both indexes: "not shown in 2016-2021". Committed as it came and put into the registry in the registered words. STOPPED for Tane)
+## 2026-12-10 (night session: THE RESULT OF WS00-H2016. Both indexes: "not shown in 2016-2021". Committed as it came and put into the registry in the registered words. STOPPED for the owner)
 
 8:50pm NZ, from the clock. Calls: NONE. Every figure is copied from
 `results/ws00_h2016.json` or the run's own lines.
@@ -1174,7 +1174,7 @@ copied from a run's output or its result file.
   February 2020, FTI February 2021). S&P 400: 26,283 compared, 25,802 the
   same, **481 that differ, in 37 names** (419 with no event in the hold);
   115 not compared. The largest difference of a name: 48.20 points (the key
-  GEN) and 5.81 points (VAL). NOT LOOKED INTO, FOR TANE: which differences
+  GEN) and 5.81 points (VAL). NOT LOOKED INTO, FOR THE OWNER: which differences
   are those said with the result (the three special dividends the lab's
   list lacks, the spin-offs left as they are) and which are not.
 - **Into the registry, as it comes** (`WS00-H2016`: `stage_2_run_10_dec_night`
@@ -1188,7 +1188,7 @@ copied from a run's output or its result file.
   (`test_the_repos_own_registry_says_the_test_has_run`).
 - **The count.** `n_variants_tried` of `WS00-H2016` is 2 and the program's
   count 41, by the lead's reading recorded before the run: the stopped run
-  (counted, his word: 39 to 40) and this one. FOR TANE to confirm or
+  (counted, his word: 39 to 40) and this one. FOR THE OWNER to confirm or
   overrule.
 - **Went wrong, said plainly.** (1) The commit of the result file
   (`c23849c`) carried the research tests' count in its message before the
@@ -1210,7 +1210,7 @@ copied from a run's output or its result file.
   bars for the harness's other rows, the biotech sector fix, the Phase 1
   report.
 
-## 2026-12-10 (a late session, 9:11pm: Tane's answers to the four open points after the result: THE COUNT IS 41; the data check's differences are looked into AS DATA QUALITY FOR PHASE 2, the result standing as recorded; the lock's words in RULES.md; the order of what waited. Recorded, with the lead's reading, before anything is read)
+## 2026-12-10 (a late session, 9:11pm: the owner's answers to the four open points after the result: THE COUNT IS 41; the data check's differences are looked into AS DATA QUALITY FOR PHASE 2, the result standing as recorded; the lock's words in RULES.md; the order of what waited. Recorded, with the lead's reading, before anything is read)
 
 9:16pm NZ, from the clock. On arrival (first reading of the clock 9:11pm):
 the working copy clean at `41f1729`; the tag `research/ws00-h2016-run-2` on
@@ -1224,7 +1224,7 @@ script was called. Of the result file this session had read, before this
 record, the names of its parts and the 22 lines said with the result; NO
 figure of the data check and none of its names.
 
-**Tane's answers, in the session's starter prompt. His words:**
+**The owner's answers, in the session's starter prompt. His words:**
 
 > 1. Confirm 41. My "39 to 40" covered the stopped run only; the finished run
 >    is a look of its own, so WS00-H2016 counts 2 and the program 41.
@@ -1339,7 +1339,7 @@ marked THE LEAD'S is for him to overrule.
   ON THIS WINDOW.** No cut, no second figure, no test of it on 2016-2021. It
   stays what the registry says: a secondary figure with no verdict.
 
-## 2026-12-10 (late session: (a) THE DATA CHECK'S DIFFERENCES OF 2016-2021 SORTED INTO KINDS, reading only. Most are the lab's LIST of dividends, not the series. FOUND, ABOVE THE LINE, FOR TANE: two keys that each stand for two companies (COR, DOC); four keys whose adjusted series carries another company's dividends (BNY, COR, DOC, CADE); a dividend the series carries twice (DHC, SVC); two days to read in a filing (MAC, GE). NOTHING IS FIXED)
+## 2026-12-10 (late session: (a) THE DATA CHECK'S DIFFERENCES OF 2016-2021 SORTED INTO KINDS, reading only. Most are the lab's LIST of dividends, not the series. FOUND, ABOVE THE LINE, FOR THE OWNER: two keys that each stand for two companies (COR, DOC); four keys whose adjusted series carries another company's dividends (BNY, COR, DOC, CADE); a dividend the series carries twice (DHC, SVC); two days to read in a filing (MAC, GE). NOTHING IS FIXED)
 
 9:36pm NZ, from the clock. Calls: NONE. No IC, no t and no score was
 computed; no return was joined to a score. Returns of 2016-2021 were read
@@ -1405,7 +1405,7 @@ was run.
     are matched by each other's logged ticker; the two companies and their
     series were ruled on 4 and 5 Dec). The series is the key's own. The list
     only.
-- **ABOVE THE LINE, FOR TANE. Each is what the files show; none is fixed.**
+- **ABOVE THE LINE, FOR THE OWNER. Each is what the files show; none is fixed.**
   The lead's reading of the materiality rule for Phase 2 is in the entry
   above.
   - **1. ONE KEY, TWO COMPANIES: COR AND DOC.** Seen in the sort (both keys
@@ -1497,7 +1497,7 @@ was run.
     where the listed dividend gives 1.83%) and 25 October 2019 (3.11%, 1.53%);
     SVC on 26 July 2019 (4.51%, 2.20%). Three S&P 400 member holds, each off
     by more than 1%. AVNT on 11 June 2020 is the same shape and under the
-    line (1.57% against 0.74%; 0.48). Tane's rule of 8 Dec ("where Alpaca's
+    line (1.57% against 0.74%; 0.48). The owner's rule of 8 Dec ("where Alpaca's
     list holds one dividend twice, take it out once") was built for two rows
     under one symbol; here the saved list holds the dividend once under the
     key's symbol and the series takes it out twice. Whether his rule covers
@@ -1613,7 +1613,7 @@ was run.
   run:** every member month of both indexes whose answer from `filings_for`
   differs with and without the new row. If any is not NWE's, STOP.
 
-## 2026-12-10 (late session: (c) built and counted: 38 member months change, all NorthWestern's. (f) THE BIOTECH FIX: what it would touch, nothing changed. (b), (d) and (e) NOT STARTED, and why. STOPPED for Tane)
+## 2026-12-10 (late session: (c) built and counted: 38 member months change, all NorthWestern's. (f) THE BIOTECH FIX: what it would touch, nothing changed. (b), (d) and (e) NOT STARTED, and why. STOPPED for the owner)
 
 9:46pm NZ, from the clock. Calls: NONE in the whole session. Every figure is
 copied from a run's output or its result file.
@@ -1690,12 +1690,12 @@ copied from a run's output or its result file.
   March 2024). A measurement against the 2021-26 baseline made tonight
   would be made on those series, and would be made again after his word on
   them. (e) is code and needs none of it; it was not reached.
-- **STOPPED for Tane**, before the plan for the Phase 1 report: (b), (d) and
+- **STOPPED for the owner**, before the plan for the Phase 1 report: (b), (d) and
   (e) are not done, and what (a) found is his to rule first. What the
   report must say is recorded: the two tests together mean that the
   composite is not shown to predict returns in 2016-2021 or in 2021-26.
 
-## 2026-12-11 (HOUSEKEEPING, on Tane's word, as its own step and commit: the records dated before 10 Dec moved into archive files, the settled blocks of WS00-H2016 moved into an archive of the registry; four rules on how much is read. NOTHING DELETED, NO WORD CHANGED)
+## 2026-12-11 (HOUSEKEEPING, on the owner's word, as its own step and commit: the records dated before 10 Dec moved into archive files, the settled blocks of WS00-H2016 moved into an archive of the registry; four rules on how much is read. NOTHING DELETED, NO WORD CHANGED)
 
 7:21pm NZ, from the clock. No call. No price, no return, no score.
 
@@ -1769,14 +1769,14 @@ not read by the clock test (it reads `LOG.md`, `CHANGELOG.md`, the two
 hand-over files and every file of the registry, so `ws-00-archive.yaml` is
 read): no time is written in an archive's header.
 
-## 2026-12-11 (an evening session, 7:10pm: Tane's answers to the six open points of the hand-over: COR and DOC get keys of their own; the four series are checked against Alpaca's list under the earlier tickers; EVERY REAL DIVIDEND IS TAKEN OUT EXACTLY ONCE; MAC and GE are read; the order; then DATA CLEAN-UP FOR PHASE 1 STOPS. Recorded, with the lead's reading, before any of it is carried out)
+## 2026-12-11 (an evening session, 7:10pm: the owner's answers to the six open points of the hand-over: COR and DOC get keys of their own; the four series are checked against Alpaca's list under the earlier tickers; EVERY REAL DIVIDEND IS TAKEN OUT EXACTLY ONCE; MAC and GE are read; the order; then DATA CLEAN-UP FOR PHASE 1 STOPS. Recorded, with the lead's reading, before any of it is carried out)
 
 7:25pm NZ, from the clock. The housekeeping is done and committed
 (`77783cf`). No call so far. `WS00-H2016` has run: no re-run, no variation,
 neither stage of its run script is called. Its result stands as recorded,
 with the data it ran on, whatever is fixed below.
 
-**Tane's answers, in the session's starter prompt. His words:**
+**The owner's answers, in the session's starter prompt. His words:**
 
 > 1. COR and DOC: fix them for Phase 2. Two new keys for CoreSite Realty and
 >    Physicians Realty Trust: their bars asked of Alpaca "as of" a date when the
@@ -1902,7 +1902,7 @@ marked THE LEAD'S is for him to overrule.
   and "stopping where a pull needs my go" (that item waits; later items
   that need nothing of it go on).
 
-## 2026-12-11 (evening session: THE DRY RUNS OF POINTS 1, 2 AND 4. Four counts for Tane; NO CALL MADE and no key read. Nothing is pulled before his go)
+## 2026-12-11 (evening session: THE DRY RUNS OF POINTS 1, 2 AND 4. Four counts for the owner; NO CALL MADE and no key read. Nothing is pulled before his go)
 
 7:30pm NZ, from the clock. Every figure is a dry run's own output. Each dry
 run ran with the network shut (`pull.no_network_on_a_dry_run`).
@@ -1968,7 +1968,7 @@ not settled, listed for him, nothing fixed.
 - **SVC, said plainly.** Its step is 2.26% off one dividend and 0.0554% off
   one dividend taken out twice; four closes each half a cent off allow
   0.0518%. It misses the allowance by 0.0036 of a percentage point. The rule
-  was written first and is not changed to let it through. FOR TANE: fix it
+  was written first and is not changed to let it through. FOR THE OWNER: fix it
   by his word (as he did on 8 Dec for the rows the scan read as doubled
   that rounding could not settle), or leave it a known limit. It moves one
   S&P 400 member hold of 21 trading days (July 2019) by 2.20%.
@@ -2024,7 +2024,7 @@ not settled, listed for him, nothing fixed.
   nothing changed, production not read.
 - **Not done under point 3:** SVC (26 July 2019), his to rule.
 
-## 2026-12-11 (evening session: (b) THE 22 SPIN-OFFS OF 2021-26. 15 have a rate and a symbol cited from a saved filing; their first closes are 15 calls, NOT MADE, for Tane's go. 7 lack a sentence or are a company that already trades. On ALL 22 days the closes momentum reads carry no step: 235 member months look back over one, none of them a discovery month)
+## 2026-12-11 (evening session: (b) THE 22 SPIN-OFFS OF 2021-26. 15 have a rate and a symbol cited from a saved filing; their first closes are 15 calls, NOT MADE, for the owner's go. 7 lack a sentence or are a company that already trades. On ALL 22 days the closes momentum reads carry no step: 235 member months look back over one, none of them a discovery month)
 
 7:46pm NZ, from the clock. No call. Every figure is a script's own output;
 each script was committed before it was run (`4fe36b8`, `12a7b22`).
@@ -2090,11 +2090,11 @@ each script was committed before it was run (`4fe36b8`, `12a7b22`).
   (CTVA: 85%). The 7 not in the table: BFH and POST 12 and 13 months of
   the S&P 400, EXC, T and DHR 13 each of the S&P 500, FLEX 3 (S&P 400),
   BDX 10 (S&P 500).
-- **For Tane:** his go for the 15 calls; and for the 7, whether they are
+- **For the owner:** his go for the 15 calls; and for the 7, whether they are
   read further (calls, count to come) or recorded as known limits with the
   months above.
 
-## 2026-12-11 (evening session: (e) THE NOISE BARS FOR THE HARNESS'S OTHER ROWS: timed on made-up numbers and PUT TO TANE AS A DESIGN CHOICE, NOT BUILT. (d) NOT STARTED: it waits for the fixes. STOPPED for his go on the pulls)
+## 2026-12-11 (evening session: (e) THE NOISE BARS FOR THE HARNESS'S OTHER ROWS: timed on made-up numbers and PUT TO THE OWNER AS A DESIGN CHOICE, NOT BUILT. (d) NOT STARTED: it waits for the fixes. STOPPED for his go on the pulls)
 
 7:51pm NZ, from the clock. No call in the whole session.
 
@@ -2138,13 +2138,13 @@ each script was committed before it was run (`4fe36b8`, `12a7b22`).
   company's dividends in BNY, COR and DOC to 2026, if confirmed; 15 or
   more spin-off days of 2022 to 2026 in the closes momentum reads). A
   figure measured tonight would be measured again after them.
-- **STOPPED for Tane.** What waits for his go: the pulls of points 1, 2
+- **STOPPED for the owner.** What waits for his go: the pulls of points 1, 2
   and 4 and (b)'s 15 first closes. What waits for his word: SVC; the 7
   spin-offs with no cited terms; the design of (e). Then, in his order:
   the fixes built and counted, (d), (e), and the plan for the Phase 1
   report.
 
-## 2026-12-11 (a night session, 8:13pm. HOUSEKEEPING, on Tane's word, as its own step and commit: the three archive files moved into research/archive/ with git mv; every reference updated; a new HANDOFF.md replaces the old one from now on; the branch is tagged locally before it is squashed. NO WORD OF AN ARCHIVE CHANGED)
+## 2026-12-11 (a night session, 8:13pm. HOUSEKEEPING, on the owner's word, as its own step and commit: the three archive files moved into research/archive/ with git mv; every reference updated; a new HANDOFF.md replaces the old one from now on; the branch is tagged locally before it is squashed. NO WORD OF AN ARCHIVE CHANGED)
 
 8:20pm NZ, from the clock. No call. No price, no return, no score.
 
@@ -2222,14 +2222,14 @@ project, holding links to this working copy's `engine`,
 `research/data`, with git pointed at this working copy. The links were
 removed afterwards (the links only). Nothing was written.
 
-## 2026-12-11 (night session: Tane's answers to the six open points of the hand-over: HIS GO FOR THE CALLS with the two limits; SVC by his ruling if "once" fits clearly worse; the 7 spin-offs read further, at most 30 SEC calls; (b) as ordered; (e) THE ROWS WITH A VERDICT ARE THE ROWS TIER A AND TIER B JUDGE, a faster path proved equal first, a calibration check for each; the corrections list stays. Recorded, with the lead's reading, before any of it is carried out)
+## 2026-12-11 (night session: the owner's answers to the six open points of the hand-over: HIS GO FOR THE CALLS with the two limits; SVC by his ruling if "once" fits clearly worse; the 7 spin-offs read further, at most 30 SEC calls; (b) as ordered; (e) THE ROWS WITH A VERDICT ARE THE ROWS TIER A AND TIER B JUDGE, a faster path proved equal first, a calibration check for each; the corrections list stays. Recorded, with the lead's reading, before any of it is carried out)
 
 8:23pm NZ, from the clock. The housekeeping is done and committed
 (`ff41cfe`). No call so far. `WS00-H2016` has run: no re-run, no variation,
 neither stage of its run script is called. Its result stands as recorded,
 with the data it ran on, whatever is fixed below.
 
-**Tane's answers, in the session's starter prompt. His words:**
+**The owner's answers, in the session's starter prompt. His words:**
 
 > 1. The calls: go, with your two limits (8 older filing lists for the two
 >    companies; 10 reports for MAC; stop and bring me anything over).
@@ -2390,7 +2390,7 @@ list was pulled; the result is committed as it came, `3f138e3`).
   later CUSIP (05971J102), six weeks after the merger. The series carries
   no step that day: a real dividend of the own company that the series
   does NOT take out. It is not in the list under CADE either.
-- **FOR TANE:** DOC and CADE are not fixed. Does he rule DOC confirmed
+- **FOR THE OWNER:** DOC and CADE are not fixed. Does he rule DOC confirmed
   (the two days are one dividend listed under two tickers)? And CADE: the
   reading holds for its 11 days, and one own dividend is missing from the
   series.
@@ -2513,7 +2513,7 @@ score.
   filing's dividend, and the series is too high across the day by about
   28.8% (1.39957 over 1.086806). One S&P 400 member hold of 21 trading
   days, a discovery month. NOT FIXED: no rule of his covers a dividend
-  listed at a wrong rate. FOR TANE: take the day's step down to one
+  listed at a wrong rate. FOR THE OWNER: take the day's step down to one
   dividend of 0.50 (the whole distribution, cash and stock), or another
   ruling?
 
@@ -2531,7 +2531,7 @@ before his answer).
   allows, over by 0.0036 of a percentage point. THE LEAD'S READING: that
   is "clearly worse". The rule of 11 Dec read the day "not settled" and
   still does; no word of it is changed.
-- **THE FIX OF SVC's DAY BY TANE'S RULING, recorded before it is made.**
+- **THE FIX OF SVC's DAY BY THE OWNER'S RULING, recorded before it is made.**
   His words: "If once fits clearly worse, fix it by my ruling (not by the
   rule), recorded first with what it touches."
   - *What changes.* One row is added to `dividends_listed_twice.csv`: SVC,
@@ -2569,7 +2569,7 @@ files: no return, no score.
   It is the figure written before the run. Every other row holds:
   dividends listed twice 46 rows, 1 failed; another company's dividends
   122 rows, 0 failed; spin-offs in no list 3 rows, 0 failed. THE CHECK IS
-  NOT CHANGED AND THE ROW IS NOT TAKEN BACK. FOR TANE: his ruling fixed a
+  NOT CHANGED AND THE ROW IS NOT TAKEN BACK. FOR THE OWNER: his ruling fixed a
   row that the check's rule 5c cannot pass. Either rule 5c says that a row
   fixed by his ruling is shown with its gap and not held to rounding (a
   change of the check's words, on his word), or SVC's row comes out again
@@ -2844,7 +2844,7 @@ name was written down before anything was run again, and it now names six.
   0.795883. So the door does what two rows ask. It is the case of Linde's
   two files and rule 5b (10 Dec), where he had the check's words
   corrected and not the door.
-- **THE CHECK IS NOT CHANGED.** FOR TANE: rule 6 needs words for a name
+- **THE CHECK IS NOT CHANGED.** FOR THE OWNER: rule 6 needs words for a name
   with more than one day in the table (each close times the factors of
   every day of the name after it), on his word, as rule 5b was corrected;
   and SVC's row needs his word too. Until then the level check reads
@@ -2944,12 +2944,12 @@ in each case, and each is one switch to turn the other way.**
    only. Read to the letter, "every other row is figures, no verdict" takes
    those two verdicts away. THE LEAD DOES NOT TAKE THEM AWAY on an
    inference: (e) is about the rows that had no bar, and nothing is taken
-   from a row he gave a verdict. FOR TANE: do the 63- and 126-day verdicts
+   from a row he gave a verdict. FOR THE OWNER: do the 63- and 126-day verdicts
    stay?
 2. **Tier B's 0.5% bar.** Both of the harness's bars are at 5%. A Tier B
    verdict needs the Student's bar at 0.5% and, by the both-bars rule, the
    |t| that 0.5% of the noise is beyond; of 4,000 noise features that is
-   the 20 largest, a thin thing to rest a bar on. NOT BUILT. FOR TANE: more
+   the 20 largest, a thin thing to rest a bar on. NOT BUILT. FOR THE OWNER: more
    noise features for a Tier B run, or another rule for its noise bar?
 3. **A sign, or a bar?** The words that bring the two split rows and the
    incremental row onto the list judge a SIGN ("has the predicted sign",
@@ -2997,7 +2997,7 @@ registered before it runs (P1-G9).
   first read. From here the tests are run in a command of their own and
   the line is read before the commit.
 
-## 2026-12-11 (night session: (e) BUILT. GATE CHECK P1-C4 PASSES: the faster path gives the exact path's figures, and is in use. GATE P1-G9 PASSES: the three new rows' noise bars let through what they should; THEIR VERDICTS ARE SWITCHED ON. The plan for the Phase 1 report is written. STOPPED for Tane)
+## 2026-12-11 (night session: (e) BUILT. GATE CHECK P1-C4 PASSES: the faster path gives the exact path's figures, and is in use. GATE P1-G9 PASSES: the three new rows' noise bars let through what they should; THEIR VERDICTS ARE SWITCHED ON. The plan for the Phase 1 report is written. STOPPED for the owner)
 
 9:46pm NZ, from the clock. No call. Noise features on real returns: a check
 of the tool, no signal tested. Each check was registered before its script
@@ -3070,10 +3070,10 @@ it came and alone.
   in 2021-26), its sections, the `evaluate-factor` skill, freezing
   `PROGRAM.md` Section 6, and the kickoff prompt 11.2 refreshed. THE
   REPORT IS NOT WRITTEN: it waits for his go.
-- **STOPPED for Tane,** where the hand-over's order says STOP. What waits
-  for him is in `research/HANDOFF.md`, "For Tane, open".
+- **STOPPED for the owner,** where the hand-over's order says STOP. What waits
+  for him is in `research/HANDOFF.md`, "For the owner, open".
 
-## 2026-12-12 (a morning session, 10:08am: Tane's answers to the seven open points of the hand-over: HIS GO FOR THE NINE CALLS; DOC CONFIRMED BY HIS RULING and CADE's days taken out; COR's steps held to CoreSite's own close; A GENERAL RULE, WHERE THE LIST AND A CITED FILING DIFFER ON A DIVIDEND'S AMOUNT THE FILED AMOUNT IS USED; the level check's words corrected; (e): Tier B's bar is built, and A ROW SECTION 6.4 JUDGES BY ITS SIGN IS JUDGED BY ITS SIGN; his go for the report, with three additions. Recorded, with the lead's reading, before any of it is carried out)
+## 2026-12-12 (a morning session, 10:08am: the owner's answers to the seven open points of the hand-over: HIS GO FOR THE NINE CALLS; DOC CONFIRMED BY HIS RULING and CADE's days taken out; COR's steps held to CoreSite's own close; A GENERAL RULE, WHERE THE LIST AND A CITED FILING DIFFER ON A DIVIDEND'S AMOUNT THE FILED AMOUNT IS USED; the level check's words corrected; (e): Tier B's bar is built, and A ROW SECTION 6.4 JUDGES BY ITS SIGN IS JUDGED BY ITS SIGN; his go for the report, with three additions. Recorded, with the lead's reading, before any of it is carried out)
 
 10:13am NZ, from the clock. No call so far. `WS00-H2016` has run: no re-run,
 no variation, neither stage of its run script is called. Its result stands
@@ -3085,7 +3085,7 @@ On arrival (first reading of the clock 10:08am): the working copy clean at
 skipped; the whole suite 3,474 passed, 15 skipped, none failed: both read
 from the line, and both the counts of 11 Dec in the hand-over.
 
-**Tane's answers, in the session's starter prompt. His words:**
+**The owner's answers, in the session's starter prompt. His words:**
 
 > 1. The nine Alpaca calls: go. Dry runs with their counts first.
 > 2. DOC: confirmed; fix it (one dividend counted once). CADE: take the other
@@ -3312,7 +3312,7 @@ shares a distinctive word with the name the filing gives.
 | FLEX, 3 Jan 2024 | Nextracker (NXT, 0001852131) | 1 x 0.174185 = 0.174185 | already trades | the same |
 | BDX, 10 Feb 2026 | Waters (WAT, 0001000697) | 1 x 0.135343148384084 | already trades | the same |
 
-- **FOR TANE, said plainly: NO SAVED SENTENCE GIVES WABTEC'S SYMBOL.** GE's
+- **FOR THE OWNER, said plainly: NO SAVED SENTENCE GIVES WABTEC'S SYMBOL.** GE's
   two reports name "Westinghouse Air Brake Technologies Corporation
   ("Wabtec")" and never its ticker. The symbol asked is the lab's own member
   key WAB: the lab's universe table carries it under 0000943452 in February
@@ -3390,7 +3390,7 @@ of 2023.
   SAID WITH IT, not a ruling: the other company here (Cadence
   Bancorporation before the merger) was never a member of either index, so
   ITS OWN CLOSES ARE NOT ON DISK and COR's remedy would need a pull he has
-  not counted. FOR TANE: (i) rule the two days the other company's by his
+  not counted. FOR THE OWNER: (i) rule the two days the other company's by his
   ruling (17 rows; the own company lists nothing on them, and they are the
   first two of one quarterly run of 0.125, 0.125, 0.15, 0.15, 0.175 ...);
   or (ii) fix the fifteen and leave the two as a known limit; or (iii) a
@@ -3643,7 +3643,7 @@ the line, then commit"; "a figure goes into a file only after the run that
 produces it"). From `8dc69c2` on the tests are run alone and the line is
 read before the commit is typed.
 
-## 2026-12-12 (morning session, 11:33am: Tane's answers to the five points put to him at 11:23am: THE PRE-COMMIT HOOK IS ADDED; CADE's 17 DAYS ARE THE OTHER COMPANY'S, by SEC's dated lists; Wabtec's chain accepted; the incremental row reads "in the predicted direction"; THE MODULE THAT MAKES A RUN'S SETTINGS IS BUILT before Phase 2; the three drafts are not applied. Recorded, with the lead's reading, before any of it is carried out)
+## 2026-12-12 (morning session, 11:33am: the owner's answers to the five points put to him at 11:23am: THE PRE-COMMIT HOOK IS ADDED; CADE's 17 DAYS ARE THE OTHER COMPANY'S, by SEC's dated lists; Wabtec's chain accepted; the incremental row reads "in the predicted direction"; THE MODULE THAT MAKES A RUN'S SETTINGS IS BUILT before Phase 2; the three drafts are not applied. Recorded, with the lead's reading, before any of it is carried out)
 
 11:34am NZ, from the clock. No call so far today. What was put to him at
 11:23am: the state of the work (points 2 to 6 carried out, the nine calls
@@ -3960,7 +3960,7 @@ September 2021 only. No call.
     them. As on 11 Dec, the S&P 400's rows of CoreSite and Physicians
     Realty are left out here, not re-scored as the right companies.
 
-## 2026-12-12 (afternoon: GATE P1-G2's HALF THAT WAITED FOR THE LOCK IS RUN AND PASSES; THE PHASE 1 REPORT IS WRITTEN, with its number check. Three drafts wait for Tane. STOPPED for him)
+## 2026-12-12 (afternoon: GATE P1-G2's HALF THAT WAITED FOR THE LOCK IS RUN AND PASSES; THE PHASE 1 REPORT IS WRITTEN, with its number check. Three drafts wait for the owner. STOPPED for him)
 
 12:21pm NZ, from the clock. No call.
 
@@ -4004,9 +4004,9 @@ September 2021 only. No call.
   in the log was then held to `git log`: all are commits of this branch.
 - **Calls this session:** Alpaca 9, each on his go and as counted. SEC
   none. Production not read.
-- **STOPPED for Tane.** What waits for him is in `research/HANDOFF.md`.
+- **STOPPED for the owner.** What waits for him is in `research/HANDOFF.md`.
 
-## 2026-12-12 (an afternoon session, 3:08pm: Tane's answers to the five open points of the hand-over: FOUR CHANGES TO THE REPORT; THE THREE DRAFTS APPROVED WITH CHANGES, and this is HIS WRITTEN APPROVAL FOR THE SECTION 6 EDITS; session 2 written into the hand-over; the lead's four readings stand; the merge not yet. Recorded, with the lead's reading, before any of it is carried out)
+## 2026-12-12 (an afternoon session, 3:08pm: the owner's answers to the five open points of the hand-over: FOUR CHANGES TO THE REPORT; THE THREE DRAFTS APPROVED WITH CHANGES, and this is HIS WRITTEN APPROVAL FOR THE SECTION 6 EDITS; session 2 written into the hand-over; the lead's four readings stand; the merge not yet. Recorded, with the lead's reading, before any of it is carried out)
 
 3:16pm NZ, from the clock. No call. Nothing computed: counts of what a
 committed result file holds, and words.
@@ -4019,10 +4019,10 @@ number check 184 checks, 0 failed. Each read from its line, and each the
 count of this morning in the hand-over. `WS00-H2016` has run: no re-run, no
 variation, neither stage of its run script is called or imported.
 
-**Tane's answers, in the session's starter prompt. His words:**
+**The owner's answers, in the session's starter prompt. His words:**
 
 ```
-My answers to HANDOFF.md, "For Tane, open":
+My answers to HANDOFF.md, "For the owner, open":
 
 1. The report: changes, then run its number check again:
      a. Section 5: add what the registry fixed to be said with the result:
@@ -4300,7 +4300,7 @@ again. Tried before it was relied on: each new check was shown the leaf it
 reads, and a wrong figure and a wrong sentence were each seen to fail.
 **239 checks, 0 failed**, read from the line.
 
-## 2026-12-12 (afternoon session: PROGRAM.md SECTION 6 EDITED ON TANE'S WRITTEN APPROVAL of this afternoon. NOT FROZEN: it is frozen at Gate 1, after the audit has checked it. 6.3's lockbox count differed from the lab's and is rewritten; every figure of the new text held to its source; SIX THINGS ADDED OR DROPPED THAT HE DID NOT LIST, each said here)
+## 2026-12-12 (afternoon session: PROGRAM.md SECTION 6 EDITED ON THE OWNER'S WRITTEN APPROVAL of this afternoon. NOT FROZEN: it is frozen at Gate 1, after the audit has checked it. 6.3's lockbox count differed from the lab's and is rewritten; every figure of the new text held to its source; SIX THINGS ADDED OR DROPPED THAT HE DID NOT LIST, each said here)
 
 3:24pm NZ, from the clock. No call. Words and figures copied from result
 files, the registry and the lab's code. No code changed.
@@ -4345,8 +4345,8 @@ it is applied).
   rule "from Phase 2 on"; a rule written down before the data it judges; and
   the suspect stamp.
 - *One name:* every line added says Delta, as `PROGRAM.md` does. Section 6
-  holds the word "Tane" nowhere (counted after the edit). One registry key
-  it cites is named `what_is_brought_to_tane`: that is the key's name.
+  holds the word "the owner" nowhere (counted after the edit). One registry key
+  it cites is named `what_is_brought_to_the_owner`: that is the key's name.
 
 **6.3: TODAY'S TEXT BESIDE WHAT `run_settings.py` USES.** The text as it
 stood before the edit:
@@ -4394,7 +4394,7 @@ tables is in `results/run_settings_check.json` (12 Dec).
 | The lock lifted on 10 Dec 2026 | 6.3 | registry `ws-00.yaml`, the status of `WS00-H2016`; `RULES.md` |
 | 0.10 | 6.5 | `research/lab/stats.py`, `ALARM_AT`; registry `phase-1.yaml`, P1-G3 |
 | 15 and 45 days; January 2021 | 6.5 | `research/lab/pull.py`; `research/lab/identity.py` (the first dated list is of 3 January 2021) |
-| 1% | 6.5 | registry `phase-1.yaml`, `what_is_brought_to_tane` |
+| 1% | 6.5 | registry `phase-1.yaml`, `what_is_brought_to_the_owner` |
 | The dates of his rulings (3, 7, 8, 10, 11, 12 Dec) | throughout | the registry blocks each line names |
 
 **ADDED OR DROPPED, AND NOT ON HIS LIST. Each is his to strike before the
@@ -4427,7 +4427,7 @@ freeze.**
    lifted they describe nothing that still refuses. The lab's code keeps
    the exception as it was.
 
-   **ADDED TO THIS NOTE ON 12 DEC 2026, IN SESSION 2, ON TANE'S WORD** ("the
+   **ADDED TO THIS NOTE ON 12 DEC 2026, IN SESSION 2, ON THE OWNER'S WORD** ("the
    changelog note of the Section 6 edit must quote the dropped words of
    6.3's lock bullet in full ... If it does not, add them there; they stay
    out of Section 6"). The note above said what was dropped and did not
@@ -4515,7 +4515,7 @@ not to use it. Nothing was changed for it: the gate's record stands.
 | Commit after each step | "How code is written and committed", third bullet | no, but see below |
 | No attribution | the same bullet | no |
 | No push | "Where the work happens", first bullet | WORDED FOR PHASE 1's BRANCH ONLY |
-| The materiality rule | "Added on 8 Dec 2026" ("What is brought to Tane") and the last bullet of "Added on 11 Dec 2026" | no |
+| The materiality rule | "Added on 8 Dec 2026" ("What is brought to the owner") and the last bullet of "Added on 11 Dec 2026" | no |
 
 **Added to `RULES.md`**, in a new last section, "Added on 12 Dec 2026: what
 a workstream session needs that was missing":
@@ -4532,7 +4532,7 @@ a workstream session needs that was missing":
    and did not say the tests are run alone. The skill's step 1 traces to
    it.
 4. *One person, two names:* `PROGRAM.md` says Delta and `RULES.md` says
-   Tane, and a new session reads both.
+   the owner, and a new session reads both.
 
 NOT added to `RULES.md`, because he put them in the prompt: the seed
 ranges, one session pulling at a time, and the branch starting from `main`.
@@ -4585,7 +4585,7 @@ it:**
 If he wants any of the four kept, its rule goes into Section 6 before the
 freeze.
 
-## 2026-12-12 (afternoon session: THE WHOLE SUITE PASSES; SESSION 2 WRITTEN INTO THE HAND-OVER, with what the lead found for it by reading the code and six questions for him. Nothing of session 2 is built. STOPPED for Tane)
+## 2026-12-12 (afternoon session: THE WHOLE SUITE PASSES; SESSION 2 WRITTEN INTO THE HAND-OVER, with what the lead found for it by reading the code and six questions for him. Nothing of session 2 is built. STOPPED for the owner)
 
 3:36pm NZ, from the clock. No call.
 
@@ -4624,9 +4624,9 @@ freeze.
   passed on the text as it was a minute before. The rule is the tests
   before EVERY commit, after the last edit.
 - **Calls this session:** none. Production not read.
-- **STOPPED for Tane.** What waits for him is in `research/HANDOFF.md`.
+- **STOPPED for the owner.** What waits for him is in `research/HANDOFF.md`.
 
-## 2026-12-12 (SESSION 2, 4:00pm: Tane's answers to the ten open points of the hand-over, and his go for session 2 with a fifth piece, (e). Recorded, with the lead's reading, before any of it is carried out)
+## 2026-12-12 (SESSION 2, 4:00pm: the owner's answers to the ten open points of the hand-over, and his go for session 2 with a fifth piece, (e). Recorded, with the lead's reading, before any of it is carried out)
 
 4:00pm NZ, from the clock. No call. Nothing computed.
 
@@ -4639,10 +4639,10 @@ whole suite 3,540 passed, 15 skipped, none failed; the report's number check
 afternoon in the hand-over. `WS00-H2016` has run: no re-run, no variation,
 neither stage of its run script is called or imported.
 
-**Tane's answers, in the session's starter prompt. His words:**
+**The owner's answers, in the session's starter prompt. His words:**
 
 ```
-This is session 2. My answers to HANDOFF.md, "For Tane, open":
+This is session 2. My answers to HANDOFF.md, "For the owner, open":
 
   1. Session 2 as the next session: yes. This is it.
   2. The six things in Section 6 I did not list: stand. For the last: the
@@ -4784,7 +4784,7 @@ marked THE LEAD'S is for him to overrule.
   tests first; (e) the time and the hook; (b) the fresh worktree; (c) the
   skill; (d) the entry, then the run, once.
 
-## 2026-12-12 (session 2: THE WORDS. ONE SENTENCE ADDED TO PROGRAM.md SECTION 6.4 ON TANE'S WRITTEN APPROVAL of this session, and this entry is the note the section asks for; the dropped words of 6.3's lock bullet quoted in full in the note of the edit of 3:24pm; "with a line saying why it is run again" in RULES.md; the skill's steps 7 and 10 in its draft)
+## 2026-12-12 (session 2: THE WORDS. ONE SENTENCE ADDED TO PROGRAM.md SECTION 6.4 ON THE OWNER'S WRITTEN APPROVAL of this session, and this entry is the note the section asks for; the dropped words of 6.3's lock bullet quoted in full in the note of the edit of 3:24pm; "with a line saying why it is run again" in RULES.md; the skill's steps 7 and 10 in its draft)
 
 4:02pm NZ, from the clock. No call. Words only. No code changed.
 
@@ -4913,7 +4913,7 @@ line.
   a seed and a Tier B switch by hand. It now builds it under
   "existing_score".
 
-**NOT DONE, and for Tane.**
+**NOT DONE, and for the owner.**
 
 - **The gate scripts are not changed.** `gate_checks.py` (four calls) and
   `p1g7_second_run.py` (one) would now be refused: neither was run to see
@@ -4938,7 +4938,7 @@ line.
 
 4:26pm NZ, from the clock. No call.
 
-**The time.** Tane: "time the research tests in a command of their own. If
+**The time.** The owner: "time the research tests in a command of their own. If
 they take under two minutes, change the pre-commit hook in the main folder
 to run all of them, not only the clock test, and refuse the commit on any
 failure or error. Over two minutes, change nothing. Bring me the time
@@ -4986,7 +4986,7 @@ it. The main folder was not touched: still on `main` at `8bd6e64`.
 
 4:33pm NZ, from the clock. No call. No return is read.
 
-Tane, his point 3b: "Check that a fresh git worktree can run the harness on
+The owner, his point 3b: "Check that a fresh git worktree can run the harness on
 the real tables: every data path resolves."
 
 **The script:** `research/workstreams/phase-1/fresh_worktree_check.py`. The
@@ -5023,7 +5023,7 @@ rule is its docstring. In short:
   pulls), so the folder exists, and the question is whether the lab then
   reads "no data" or says what is missing.
 - Shown with no pass mark: the names with no price file, and the seconds.
-- If either run does not pass: stop, and bring Tane what failed.
+- If either run does not pass: stop, and bring the owner what failed.
 
 ## 2026-12-12 (session 2: (b) THE FRESH WORKTREE CHECK PASSES, both runs. With the data folder set every path resolves for both indexes and the price door refuses no name; with nothing set the lab is refused loudly. Then (c), recorded before it is made: the skill is saved with skill-creator, with three sentences added to the text he approved, each from a ruling of his)
 
@@ -5071,7 +5071,7 @@ exists.
   missing when it does not.** The first run that reads a return from a
   fresh worktree is (d)'s.
 
-**(c), before it is made.** Tane, his point 3c: "Save the skill with
+**(c), before it is made.** The owner, his point 3c: "Save the skill with
 skill-creator, as Section 9A.1 says." Section 9A.1: "Turn Section 6 into a
 project skill, `evaluate-factor`, so every workstream runs the same
 evaluation in the same way. Proposed to Delta before saving." It was
@@ -5140,7 +5140,7 @@ commit).
 
 4:51pm NZ, from the clock. No call. Nothing drawn, nothing computed.
 
-Tane, his point 3d: "The first run through the skill, from a fresh
+The owner, his point 3d: "The first run through the skill, from a fresh
 worktree: one registered known-null feature (pure noise, registered as a
 harness check, outside the FDR family), on both indexes. It should read
 "not shown"; by chance it won't 1 time in 20. Either way, bring me the
@@ -5225,7 +5225,7 @@ there because the script runs once on the real returns: a fault in what it
 does with a report would otherwise be found only after the first report
 was written.
 
-**SEEN WHILE WRITING IT, for Tane.** The skill's call
+**SEEN WHILE WRITING IT, for the owner.** The skill's call
 (`settings.config(months, purpose="new_feature", source=...)`) gives the
 harness no SPY closes and no table of the Kenneth French factors, as well
 as no controls. So a report made by the skill's step 6 will hold, of
@@ -5296,7 +5296,7 @@ a calibration, and no rate is read from it. The mean rank IC of the S&P
 verdict, and a number held for eight years by each name will line up with
 long holds by chance more easily than with short ones.
 
-**FOUND BY THE RUN, for Tane.**
+**FOUND BY THE RUN, for the owner.**
 
 1. *Three of Section 6.2's ten metrics are empty in a report made by the
    skill's step 6,* as expected from the code: "Over SPY" is blank (item
@@ -5347,7 +5347,7 @@ it.
 - SAID PLAINLY: the older four have been in every Markdown report the
   harness wrote since 8 Dec. None of them was noticed until today.
 
-## 2026-12-12 (session 2: THE WHOLE SUITE PASSES; SESSION 2 IS DONE, (a) to (e); the hand-over is replaced and the two fresh worktrees are taken away. STOPPED for Tane: the usage check and the audit are his to start)
+## 2026-12-12 (session 2: THE WHOLE SUITE PASSES; SESSION 2 IS DONE, (a) to (e); the hand-over is replaced and the two fresh worktrees are taken away. STOPPED for the owner: the usage check and the audit are his to start)
 
 5:28pm NZ, from the clock. No call.
 
@@ -5379,9 +5379,9 @@ it.
 - **The main folder:** still on `main` at `8bd6e64`. The one thing changed
   there is `.git/hooks/pre-commit`, on his word.
 - **Calls this session:** none. Production not read.
-- **STOPPED for Tane.** What waits for him is in `research/HANDOFF.md`.
+- **STOPPED for the owner.** What waits for him is in `research/HANDOFF.md`.
 
-## 2026-12-12 (SESSION 3, 7:32pm: Tane's answers to the ten open points of the hand-over, and his go for session 3: the three empty metrics built before Phase 2, (a) the controls, (b) SPY, (c) the known factors, then (d) one new harness check with all ten metrics filled. Recorded, with the lead's reading, before any of it is carried out)
+## 2026-12-12 (SESSION 3, 7:32pm: the owner's answers to the ten open points of the hand-over, and his go for session 3: the three empty metrics built before Phase 2, (a) the controls, (b) SPY, (c) the known factors, then (d) one new harness check with all ten metrics filled. Recorded, with the lead's reading, before any of it is carried out)
 
 7:32pm NZ, from the clock. No call. Nothing computed.
 
@@ -5395,10 +5395,10 @@ hand-over. `WS00-H2016` has run: no re-run, no variation, neither stage of
 its run script is called or imported. `P1-KNOWN-NULL` has run: it is not run
 again.
 
-**Tane's answers, in the session's starter prompt. His words:**
+**The owner's answers, in the session's starter prompt. His words:**
 
 ```
-My answers to HANDOFF.md, "For Tane, open":
+My answers to HANDOFF.md, "For the owner, open":
   1. The report of (d): accepted. P1-KNOWN-NULL is not run again.
   2. The three empty metrics: built in this session, below, before Phase 2.
   3. The five readings built in (a): stand, except one. The S&P 400's report
@@ -5592,7 +5592,7 @@ marked THE LEAD'S is for him to overrule.
 7:40pm NZ, from the clock. No call. No return read: every test runs on
 made-up closes.
 
-Tane: "The S&P 400's report gives what Section 6.4 asks of the S&P 400, not
+The owner: "The S&P 400's report gives what Section 6.4 asks of the S&P 400, not
 the headline's verdict at the tier: for every entry, whether its headline
 mean IC is on the predicted side (judged by sign); for a Tier B entry, also
 whether it clears both bars at 5%. Label it as the S&P 400's clause. The
@@ -5634,11 +5634,11 @@ changed: it is the record of a run that is not made again. If it were run
 now it would stop after the S&P 400's report is written, at the line that
 prints a verdict; the harness refuses its entry before that.
 
-**For Tane, found here.** The skill's step 8 names the first section of
+**For the owner, found here.** The skill's step 8 names the first section of
 the S&P 500's report and is still true. Nothing in the skill says that the
 S&P 400's report opens with the clause. Its text is his; it is not changed.
 
-## 2026-12-12 (session 3: ANSWER 4. PROGRAM.md SECTION 6.4 EDITED ON TANE'S WRITTEN APPROVAL of this session, and this entry is the note the section asks for: what the harness refuses, and the S&P 400's clause. Two bullets added and four words changed. NOT FROZEN)
+## 2026-12-12 (session 3: ANSWER 4. PROGRAM.md SECTION 6.4 EDITED ON THE OWNER'S WRITTEN APPROVAL of this session, and this entry is the note the section asks for: what the harness refuses, and the S&P 400's clause. Two bullets added and four words changed. NOT FROZEN)
 
 7:42pm NZ, from the clock. No call. Words only.
 
@@ -5775,7 +5775,7 @@ a column of every row; a second share class has a row and no score; the
 controls handed under every purpose, with a run free to pass its own or
 none.
 
-**NOT BUILT, for Tane.** The harness does not refuse a new feature's run
+**NOT BUILT, for the owner.** The harness does not refuse a new feature's run
 that passes no controls or other controls. It says in the report which
 controls a run had.
 
@@ -5866,11 +5866,11 @@ it stood, which already held the uncommitted files of (b) and (c) and their
 tests; the commit itself holds the result file, this record and Section
 6.4's bullet only.
 
-## 2026-12-12 (session 3: (b) SPY. THE STORE DOES NOT HOLD IT, SO: THE DRY RUN COUNTS 4 ALPACA CALLS, and the pull WAITS FOR TANE'S GO. Built before any bar of SPY is read, tests first: the reader, the check that every listed dividend is taken out exactly once, and the pull script. NO KEY READ, NO CALL MADE)
+## 2026-12-12 (session 3: (b) SPY. THE STORE DOES NOT HOLD IT, SO: THE DRY RUN COUNTS 4 ALPACA CALLS, and the pull WAITS FOR THE OWNER'S GO. Built before any bar of SPY is read, tests first: the reader, the check that every listed dividend is taken out exactly once, and the pull script. NO KEY READ, NO CALL MADE)
 
 8:08pm NZ, from the clock. No call. No key read. No price of SPY read.
 
-Tane: "first look whether the store already holds SPY's daily bars for
+The owner: "first look whether the store already holds SPY's daily bars for
 January 2016 to May 2024. If yes, read them from the store. If not, do a
 dry run with the count and stop for my go. Total return, as for members."
 
@@ -5968,12 +5968,12 @@ $env:RESEARCH_DATA_ROOT = "<the main folder>\research\data"; $env:RESEARCH_ENV_F
 The lead runs it on his go; the line is here so that he can see what is
 run.
 
-## 2026-12-12 (session 3: (c) THE KNOWN FACTORS. The two Kenneth French files and their download date told to Tane before any code; then the loader, tests first. Every report states the download date and the known limit; a factor table with no download date is refused; a hold the table does not fully cover is refused)
+## 2026-12-12 (session 3: (c) THE KNOWN FACTORS. The two Kenneth French files and their download date told to the owner before any code; then the loader, tests first. Every report states the download date and the known limit; a factor table with no download date is refused; a hold the table does not fully cover is refused)
 
 8:11pm NZ, from the clock. No call. The two files were read, their values
 too: the lock on dates before September 2021 is lifted on this branch.
 
-Tane: "the Kenneth French files in the main folder's
+The owner: "the Kenneth French files in the main folder's
 research/data/raw/french/. Tell me which files and their download date
 before any code. A loader, tests first. Every report states the download
 date, since the library revises past values: a known limit."
@@ -6084,11 +6084,11 @@ table does not cover is refused, not shortened.
   The hook's line at each of the first two was the whole working copy's,
   which already held the later files.
 
-## 2026-12-12 (session 3: (d), THE SKILL'S STEP 1: P1-KNOWN-NULL-2 IS REGISTERED, as a harness check, before it is drawn, before its run script is written, before SPY is pulled and before any return is read for it. Tane's rulings of this session are in the registry in his words)
+## 2026-12-12 (session 3: (d), THE SKILL'S STEP 1: P1-KNOWN-NULL-2 IS REGISTERED, as a harness check, before it is drawn, before its run script is written, before SPY is pulled and before any return is read for it. The owner's rulings of this session are in the registry in his words)
 
 8:16pm NZ, from the clock. No call. Nothing drawn, nothing computed.
 
-Tane: "One new registered harness check, P1-KNOWN-NULL-2: sticky noise,
+The owner: "One new registered harness check, P1-KNOWN-NULL-2: sticky noise,
 tier A, sign +1, its own id and seeds, outside the FDR family. Run once on
 both indexes from a fresh worktree. Bring me its two reports with all ten
 metrics filled, and the time. If one evaluation on both indexes takes over
@@ -6121,7 +6121,7 @@ metrics filled, and the time. If one evaluation on both indexes takes over
   refuses the entry while its file is uncommitted: "phase-1.yaml has
   uncommitted changes".
 
-## 2026-12-12 (session 3: (d), THE SKILL'S STEPS 3, 4 AND 6: the second known-null feature and its run script, tests first, committed BEFORE the run. THE RUN IS NOT MADE: it waits for the SPY pull, which waits for Tane's go. Nothing is drawn on the real names and no return is read)
+## 2026-12-12 (session 3: (d), THE SKILL'S STEPS 3, 4 AND 6: the second known-null feature and its run script, tests first, committed BEFORE the run. THE RUN IS NOT MADE: it waits for the SPY pull, which waits for the owner's go. Nothing is drawn on the real names and no return is read)
 
 8:21pm NZ, from the clock. No call. Made-up closes only.
 
@@ -6181,7 +6181,7 @@ this script cannot make a report with the SPY column blank. On his go: the
 pull (4 calls), its check, its result committed; a fresh worktree at that
 commit; this script, once.
 
-## 2026-12-12 (session 3: THE WHOLE SUITE PASSES; SESSION 3 IS DONE AS FAR AS THE SPY PULL; the hand-over is replaced. STOPPED for Tane: his go for the 4 Alpaca calls. P1-KNOWN-NULL-2 has not run)
+## 2026-12-12 (session 3: THE WHOLE SUITE PASSES; SESSION 3 IS DONE AS FAR AS THE SPY PULL; the hand-over is replaced. STOPPED for the owner: his go for the 4 Alpaca calls. P1-KNOWN-NULL-2 has not run)
 
 8:27pm NZ, from the clock. No call.
 
@@ -6209,10 +6209,10 @@ commit; this script, once.
   new file, `panels/phase1/control_table.parquet`. No fresh worktree was
   made this session.
 - **Calls this session:** none. No key was read. Production not read.
-- **STOPPED for Tane.** The pull is 4 Alpaca calls, read only, inside the
+- **STOPPED for the owner.** The pull is 4 Alpaca calls, read only, inside the
   window until midnight NZ. `P1-KNOWN-NULL-2` runs once after it.
 
-## 2026-12-12 (session 3, 8:35pm: TANE'S GO FOR THE 4 ALPACA CALLS FOR SPY, as the dry run counted them, and for the one run of P1-KNOWN-NULL-2. Recorded before a call is made)
+## 2026-12-12 (session 3, 8:35pm: THE OWNER'S GO FOR THE 4 ALPACA CALLS FOR SPY, as the dry run counted them, and for the one run of P1-KNOWN-NULL-2. Recorded before a call is made)
 
 8:35pm NZ, from the clock. No call yet.
 
@@ -6255,7 +6255,7 @@ file. Nothing from before the pause is uncommitted or unfinished.
 - **The result** is recorded in the entry's status, result and report
   path, as the reports give it (the skill's step 13).
 
-## 2026-12-12 (session 3: THE 4 CALLS MADE ON HIS GO, as counted. SPY'S SERIES DOES NOT PASS ITS CHECK: one dividend of 41, of 20 March 2026, is off by 2.6 cents where 2.0 are allowed. AND FOUND WHILE READING IT, not by the check: Alpaca's list and its adjusted series hold NO dividend of SPY in March 2016 or in June 2018. NOTHING IS FIXED. NO RUN IS HANDED SPY'S CLOSES. P1-KNOWN-NULL-2 IS NOT RUN. STOPPED for Tane)
+## 2026-12-12 (session 3: THE 4 CALLS MADE ON HIS GO, as counted. SPY'S SERIES DOES NOT PASS ITS CHECK: one dividend of 41, of 20 March 2026, is off by 2.6 cents where 2.0 are allowed. AND FOUND WHILE READING IT, not by the check: Alpaca's list and its adjusted series hold NO dividend of SPY in March 2016 or in June 2018. NOTHING IS FIXED. NO RUN IS HANDED SPY'S CLOSES. P1-KNOWN-NULL-2 IS NOT RUN. STOPPED for the owner)
 
 8:38pm NZ, from the clock. Calls: 4 Alpaca, read only, as the dry run
 counted. Price LEVELS only were read: no return was computed.
@@ -6337,7 +6337,7 @@ make the check pass, the day is not ruled, no closes are handed to a run,
 and `known_null_2_run.py` has not been started: no fresh worktree was
 made. The pull's result and its manifests are committed as they came.
 
-**FOR TANE, each his to rule.**
+**FOR THE OWNER, each his to rule.**
 
 1. **20 March 2026.** By size and by reach it is under his line for a
    known limit (0.004% of the price; no hold a new feature may be measured
@@ -6358,7 +6358,7 @@ made. The pull's result and its manifests are committed as they came.
    count the list cannot fake: four dividends in every full year, or the
    fund's own record.
 
-## 2026-12-12 (session 3: the hand-over and the log brought up to date after the pull. STOPPED for Tane's rulings on SPY's series)
+## 2026-12-12 (session 3: the hand-over and the log brought up to date after the pull. STOPPED for the owner's rulings on SPY's series)
 
 8:41pm NZ, from the clock. No call after the 4 of 8:37pm.
 
@@ -6377,7 +6377,7 @@ made. The pull's result and its manifests are committed as they came.
   control_table.parquet` and `raw/alpaca/spy/` (four files and four
   manifests).
 
-## 2026-12-12 (SESSION 4, 9:04pm: Tane's answers to the twelve open points of the hand-over, with his three rulings on SPY's series. Recorded, with the lead's reading, before any of it is carried out)
+## 2026-12-12 (SESSION 4, 9:04pm: the owner's answers to the twelve open points of the hand-over, with his three rulings on SPY's series. Recorded, with the lead's reading, before any of it is carried out)
 
 9:04pm NZ, from the clock. No call. Nothing computed.
 
@@ -6392,10 +6392,10 @@ its run script is called or imported. `P1-KNOWN-NULL` has run: it is not
 run again. SPY has been pulled: it is not pulled again, and
 `results/pull_spy.json` is not written over.
 
-**Tane's answers, in the session's starter prompt. His words:**
+**The owner's answers, in the session's starter prompt. His words:**
 
 ```
-My answers to HANDOFF.md, "For Tane, open":
+My answers to HANDOFF.md, "For the owner, open":
   1. SPY's series:
      - March 2016 and June 2018: (ii), cite and fix. Read the fund's own
        record of its distributions: its SEC filings first (a dry run with
@@ -6523,7 +6523,7 @@ marked THE LEAD'S is for him to overrule.
   first; the record read and the 41 held against it; the table; the new
   result; a fresh worktree; `known_null_2_run.py` once.
 
-## 2026-12-12 (session 4: SPY, THE FUND'S OWN RECORD, STAGE 1. THE DRY RUN COUNTS 1 SEC CALL: the trust's filing index, which is not saved. The older lists it names and the documents cannot be counted until it is saved. NO CALL MADE: it waits for Tane's go)
+## 2026-12-12 (session 4: SPY, THE FUND'S OWN RECORD, STAGE 1. THE DRY RUN COUNTS 1 SEC CALL: the trust's filing index, which is not saved. The older lists it names and the documents cannot be counted until it is saved. NO CALL MADE: it waits for the owner's go)
 
 9:11pm NZ, from the clock. No call. No price read. Nothing computed.
 
@@ -6581,7 +6581,7 @@ when the ex-dividend dates fall. If that is all the filings give, they do
 not give each quarter's amount, and the record is State Street's own
 distribution history. The filings are read first, as he ruled.
 
-## 2026-12-12 (session 4, 9:30pm: TANE'S GO FOR THE CAPPED SET: the index, up to 5 older lists and up to 15 documents from SEC, and up to 2 calls for State Street's own distribution history if the filings do not give each quarter. Recorded before a call is made)
+## 2026-12-12 (session 4, 9:30pm: THE OWNER'S GO FOR THE CAPPED SET: the index, up to 5 older lists and up to 15 documents from SEC, and up to 2 calls for State Street's own distribution history if the filings do not give each quarter. Recorded before a call is made)
 
 9:30pm NZ, from the clock. No call yet. The working copy clean at
 `ca79676`.
@@ -6748,7 +6748,7 @@ history. No amount is worked out from a total. The totals are held against
 Alpaca's list, year by year, by the script that holds the 41 against the
 record, to see whether a quarter is missing and for nothing else.
 
-**ONE THING SEEN IN THE TOTALS, NOT EXPLAINED, FOR TANE.** The half-yearly
+**ONE THING SEEN IN THE TOTALS, NOT EXPLAINED, FOR THE OWNER.** The half-yearly
 report to 31 March 2026 gives 5.62 a unit for six months, where the yearly
 report for the whole year to 30 September 2026 gives 7.58. Two quarters of
 a year whose four come to 7.58 would be nearer 3.8. The half-yearly report
@@ -6898,7 +6898,7 @@ of the stated total agrees.
 - The list is also short of December 2015 in the year to September 2016:
   that ex-date (18 December 2015 in the record) is before the first bar,
   so no hold spans it and it is not a row "inside the bars".
-- **ONE FIGURE DOES NOT FIT, FOR TANE: the half-yearly report to 31 March
+- **ONE FIGURE DOES NOT FIT, FOR THE OWNER: the half-yearly report to 31 March
   2026 states 5.62 a unit** (0001193125-26-247066, "Less Distributions
   from: Net investment income (5.62)"), where the record and the list both
   hold two distributions in that half, 1.993368 and 1.796999, that come to
@@ -7015,7 +7015,7 @@ hook's line at `5507709`: 1,914 passed, 3 skipped in 107.03s.
   fields are right ("listed" 43, "added_by_ruling" 2). A printed line only;
   not changed, since the script has run.
 
-**ANSWER 4. THE HARNESS REFUSES OTHER CONTROLS, AND NONE.** Tane: "Under
+**ANSWER 4. THE HARNESS REFUSES OTHER CONTROLS, AND NONE.** The owner: "Under
 "new_feature", the harness refuses a run whose controls are not the control
 table held to its hash: no other controls, and not none. Tests first.
 Section 6.4 says so, on my written approval."
@@ -7047,7 +7047,7 @@ its hash: no other controls, and not none (Delta, 12 Dec 2026, later that
 night; added on his written approval)." His words, with the date the
 lead's. Section 6 is still NOT frozen.
 
-**ANSWER 2. WHAT THE INCREMENTAL ROW IS MEASURED ON.** Tane: "Each report
+**ANSWER 2. WHAT THE INCREMENTAL ROW IS MEASURED ON.** The owner: "Each report
 prints the incremental row's coverage (names and months) beside the
 headline's." At every hold the report holds, for the incremental row and
 for the headline: the months that have an IC, the name-months in them with
@@ -7093,7 +7093,7 @@ first; a Config may name the result file the table is held to (the tests
 do; the lab's settings name the committed one); "names" is name-months,
 with the average a month beside it.
 
-## 2026-12-12 (session 4: P1-KNOWN-NULL-2 RAN ONCE, from a fresh worktree, on both indexes: THE S&P 500 READS "NOT SHOWN"; THE S&P 400's CLAUSE READS "ON THE PREDICTED SIDE: NO"; ALL TEN METRICS ARE FILLED IN BOTH REPORTS; 428.0 seconds for both. The result is in the entry. Not run again. STOPPED for Tane: the usage check and the audit are his to start)
+## 2026-12-12 (session 4: P1-KNOWN-NULL-2 RAN ONCE, from a fresh worktree, on both indexes: THE S&P 500 READS "NOT SHOWN"; THE S&P 400's CLAUSE READS "ON THE PREDICTED SIDE: NO"; ALL TEN METRICS ARE FILLED IN BOTH REPORTS; 428.0 seconds for both. The result is in the entry. Not run again. STOPPED for the owner: the usage check and the audit are his to start)
 
 10:26pm NZ, from the clock. No call. The run read the real total returns of
 January 2016 to May 2024 through the lab's one door, as a registered run of
@@ -7211,7 +7211,7 @@ tests; it has 30 (29 on arrival, 1 added, 1 changed).
 session's entry. The hand-over holds one starter prompt, with a place for
 what the next session is for, which is his.
 
-## 2026-12-12 (session 4: THE HOOK WENT OVER TANE'S TWO MINUTES AT THE LAST COMMIT: 131.17 seconds. Brought to him; nothing changed. The hand-over's line on it is corrected)
+## 2026-12-12 (session 4: THE HOOK WENT OVER THE OWNER'S TWO MINUTES AT THE LAST COMMIT: 131.17 seconds. Brought to him; nothing changed. The hand-over's line on it is corrected)
 
 10:31pm NZ, from the clock. No call. Nothing computed.
 
@@ -7227,7 +7227,7 @@ what the next session is for, which is his.
   `2c34003`, `research/ws00-h2016-run` on `1c8cc0b`. The working copy is
   clean after this commit.
 
-## 2026-12-13 (THE USAGE CHECK, 3:25pm: Tane's answers to the ten open points of the hand-over, recorded with the lead's reading. The session measures; it builds nothing)
+## 2026-12-13 (THE USAGE CHECK, 3:25pm: the owner's answers to the ten open points of the hand-over, recorded with the lead's reading. The session measures; it builds nothing)
 
 3:25pm NZ, from the clock. No call. Nothing of the lab computed or changed.
 
@@ -7245,10 +7245,10 @@ three tests of `tests/test_workflows.py` at lines 115, 123 and 131 skip with
 `P1-KNOWN-NULL-2` are not run; SPY is not pulled; State Street's file is not
 downloaded.
 
-**Tane's answers, in the session's starter prompt. His words:**
+**The owner's answers, in the session's starter prompt. His words:**
 
 ```
-My answers to HANDOFF.md, "For Tane, open":
+My answers to HANDOFF.md, "For the owner, open":
   1. Not followed up, rightly. All three are what sticky noise does: about
      one bar in twenty clears by chance; a fixed top quintile has real style
      tilts by chance; a fixed ranking against stocks that drift for years
@@ -7465,7 +7465,7 @@ off."
 - The audit's scripts sit in a sub-folder, which the results-door test
   does not scan (finding 4.7 applies to the audit's own files too).
 
-## 2026-12-14 (SESSION A, 9:07am: Tane's rulings on report 01a, recorded in his words before any of them is carried out. Records and words only; no lab code)
+## 2026-12-14 (SESSION A, 9:07am: the owner's rulings on report 01a, recorded in his words before any of them is carried out. Records and words only; no lab code)
 
 9:07am NZ, from the clock (the first clock read of the session). No call to
 any outside source. Production not read.
@@ -8723,7 +8723,7 @@ Words only.
   no "corrected" note, so this line carries none).
 - Visa's ruling cell in `share_class_rulings.csv` (row 97, key V): the old
   words stay, and a note is added at the cell's end: "NOTE ADDED 14 Dec 2026
-  (Tane's word, session C3): the code uses the company's own as-converted
+  (the owner's word, session C3): the code uses the company's own as-converted
   total, read from each of its reports (research/lab/share_classes.py,
   VISA; visa_as_converted.csv), not the sum these words give". The reader
   (`share_classes.read_rulings`) matches a ruling by its opening words: read
@@ -10016,7 +10016,7 @@ Branch `lead/pull-requests`, from GitHub's `main` (`948d1f5`). **His words:**
   1's bullet (its archive tags are kept, as history); the workstream's "nothing
   of it goes to `main`: the lead merges"; how the lead's word reaches a
   workstream, which was a commit on `main` and is now a pull request too.
-- `PROGRAM.md`: Section 9 (the lead checks every branch, Tane merges) and 9A
+- `PROGRAM.md`: Section 9 (the lead checks every branch, the owner merges) and 9A
   (the GitHub tools stay off: he opens and merges himself). Section 6 names
   neither `main` nor a merge, and is not touched.
 - `HANDOFF.md`, `CLAUDE.md`, and two sentences of the `evaluate-factor` skill
@@ -10241,3 +10241,73 @@ general don't use any personal information about me". The rule is in `RULES.md`,
 - Two result files hold a script's own words, and lost the name there. No
   figure in any result file is touched.
 - The hook was copied again, since its text held the name.
+
+## 2026-12-23 (THE NAME, to 4:54pm: the files on main no longer hold the owner's name but where it is evidence or locked)
+
+Branch `lead/name-cleanup`, from `main` after pull request 5 (`e7fa9fa`), on the
+owner's word: prepare the clean-up. "the owner" stands in the name's place.
+
+**Changed, by the name alone**: the documents, the comments and tests, the
+website's comments, the lab, Phase 1's and WS-06's scripts and tables, the
+registry, and the archives. An archive and a settled registry entry are not
+reworded as a rule; this is the one time, and no other word of them moved but
+two in the archives (which cloud folder was meant). The script that did it was a
+throwaway one, run on 383 files; the rest by hand.
+- Also gone: the lines that said where the owner lives, in `CLAUDE.md`,
+  `README.md` and a test, and what a second cloud folder belongs to. Times are
+  still shown and written in NZ time.
+- One test asked a hashed table for the name; it asks for the ruling's date.
+
+**Checked**
+- Every changed `.py` file, parsed before and after: none of the 329 differs in
+  more than the name.
+- The whole suite; report 01's number check, 239 checks, 0 failed.
+- The baseline, from a fresh worktree at `1c0934d`, 24.5 s, no call. Its rule,
+  committed first, names the pin's fields. **It passes**: 2,905 values, 2,904
+  equal, the last the commit stamp (`names_23_dec_compare.json`).
+
+**Left as it was**, 705 times in 93 files
+- As evidence: the results folders (626, 70 files), the pull manifests (6), and
+  five ruling tables whose hash a result records (54). The registry's check
+  refuses a changed report of a workstream.
+- Locked, for the owner's word: `engine/` (17, 10 files; it would move the lab's
+  pin), `research/lab0` (2), and the key `what_is_brought_to_...` of
+  `phase-1.yaml`, which `PROGRAM.md` Section 6 names.
+- The commits already on `main` keep their author and their messages.
+
+**THE OWNER'S WORD ON WHAT WAS LEFT, 23 Dec 2026: "Yes, change them".** Asked,
+and answered with that yes: "the one-time change to the results files, editing
+`research/lab0`, moving the engine pin if the baseline's figures match, and
+renaming the key in Section 6". So, once, and for the name alone, the rule that
+a result file is never written over is set aside. It stands for everything else.
+
+**The rules, written before a file is changed**
+- `workstreams/phase_2/results_words_compare.py`: every changed file under a
+  results folder, the manifests, the engine and `research/lab0`, parsed before
+  and after. Every figure equal and of the same type; every text equal but for
+  one word that reads "the owner", the same word throughout.
+- `workstreams/phase_2/baseline_engine_words_compare.py`: the baseline on the
+  changed engine. Every value equal but the commit stamp and the three fields
+  that say which engine it is. The pin moves only if both pass.
+
+**Left, whatever they hold**: the four ruling tables and
+`phase-1/results/spin_off_closes_by_rule.json`, whose hashes the 2016-2021 test
+recorded as what it ran on; `spy_series_rulings.csv`, which the lab holds to its
+hash; and WS-06's six run files, which the registry's check refuses if changed.
+
+**DONE, AND BOTH RULES PASS** (`953466b`; 86 files, 649 lines)
+- `names_23_dec_results_compare.json`: 82 files held to themselves before the
+  change. 328,878 values and lines equal, 654 changed by the name alone, none
+  that differs, one word swapped throughout.
+- `engine_words_23_dec_compare.json`: the baseline from a fresh worktree at
+  `953466b`, 5:18pm NZ, 23.5 s, no call. 2,905 values, 2,901 equal; the four that
+  differ are the four the rule names. S&P 500 +0.0275, t 1.81; S&P 400 +0.0203, t
+  1.49.
+- **THE ENGINE PIN MOVED on the owner's word**, from `a438fc0a9aac` to
+  `975364f59770` (`research/lab/engine_pin.py`). What changed in `engine/` between
+  the two: comments in ten files, and no code, so there is no changed function
+  for the lab to reach. Records that name the old pin stay as they are.
+- **Section 6 of `PROGRAM.md`, on the owner's written approval**: in 6.5 the
+  registry's key reads `what_is_brought_to_the_owner`, as `phase-1.yaml` has it
+  now. No rule of Section 6 is changed.
+- The name is left 61 times in 12 files.

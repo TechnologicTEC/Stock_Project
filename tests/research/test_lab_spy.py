@@ -1,5 +1,5 @@
 """SPY's total-return closes (research.lab.spy; PROGRAM.md Section 6.2, item 4: the long-only top quintile "over
-SPY"; Tane, 12 Dec 2026, session 3: "Total return, as for members").
+SPY"; the owner, 12 Dec 2026, session 3: "Total return, as for members").
 
 Members' total returns are made from Alpaca's fully adjusted closes, checked so that every real dividend is taken
 out of the series exactly once. SPY's are the same series, held to the same check before a run is handed them.

@@ -1,6 +1,6 @@
 """
 Does the share count follow a factor in a split list? (registry phase-1.yaml,
-P1-C2; Tane, 7 Dec 2026.)
+P1-C2; the owner, 7 Dec 2026.)
 
 Why. The lab reads a split from the price series: the close as traded against
 the split-adjusted close (research.lab.prices.own_splits). Two events found by
@@ -27,7 +27,7 @@ event is. That is read in the company's own filings afterwards.
   DOES NOT FOLLOW  it is within 20% of 1 and not nearer the factor
   NEITHER          anything else
 
-The 200 days, the 20% and the band are figures Tane accepted on 7 Dec 2026.
+The 200 days, the 20% and the band are figures the owner accepted on 7 Dec 2026.
 
 THE OPPOSITE FAULT (his addition): a share count that jumps by a split-like
 ratio (2, 3, 4, 5, 10 or their inverses) with no listed event within 200
@@ -56,7 +56,7 @@ DISAGREE = "the sources disagree"
 HIS_RATIOS = (2.0, 3.0, 4.0, 5.0, 10.0)
 SPLIT_LIKE = HIS_RATIOS + tuple(1.0 / ratio for ratio in HIS_RATIOS)
 BANDS = ((0.05, "within 5%"), (0.10, "5 to 10%"), (0.20, "10 to 20%"))
-SPLIT_LIKE_WITHIN = 0.10                      # the lead's figure for the list put to Tane
+SPLIT_LIKE_WITHIN = 0.10                      # the lead's figure for the list put to the owner
 _ROUNDING = 1e-9
 
 
@@ -70,7 +70,7 @@ def _ratio(text: str) -> float:
 
 def read_fixes(path) -> dict[str, list[dict]]:
     """{key: [{"day", "count_scaling", "price_series", "list_factor", "why"}]} from the table of fixes
-    (research/workstreams/phase-1/split_list_fixes.csv; Tane's ruling of 7 Dec 2026, every row resting on
+    (research/workstreams/phase-1/split_list_fixes.csv; the owner's ruling of 7 Dec 2026, every row resting on
     a row of split_list_rulings.csv, which cites the filing).
 
     list_factor     the factor the price files carry on the day, to four places, or None for a split the
@@ -107,7 +107,7 @@ def spin_off_factor(parent_close: float, handed_out: list[tuple[float, float]]) 
         parent's close / (parent's close + the sum of rate x new company's close)
 
     handed_out   [(rate, the new company's close on the day)], the rate in new shares for ONE share of
-                 the parent. THE RATE AND THE PARENT'S CLOSE MUST BE ON ONE SHARE BASIS (Tane, 7 Dec
+                 the parent. THE RATE AND THE PARENT'S CLOSE MUST BE ON ONE SHARE BASIS (the owner, 7 Dec
                  2026): where a reverse split took effect with the distribution, either the filing's
                  rate per old share with the close per old share, or the rate per new share with the
                  close as traded on the day. Both give the same factor.
@@ -144,7 +144,7 @@ LIST_FACTOR_WITHIN = 0.0001                   # the table of fixes gives a liste
 
 
 def for_price_series(fixes: list[dict], listed: list[tuple[date, float]], spin_off_factors: dict[date, float]) -> list[dict]:
-    """A key's rulings as they change its ADJUSTED CLOSES (Tane, 7 Dec 2026):
+    """A key's rulings as they change its ADJUSTED CLOSES (the owner, 7 Dec 2026):
     [{"day", "multiplier", "no_return_across", "kind", "why"}], oldest first. Rows left "as is" are not in it.
 
     A listed factor f on day E means the price file holds every close before E divided by f. `multiplier`
@@ -157,7 +157,7 @@ def for_price_series(fixes: list[dict], listed: list[tuple[date, float]], spin_o
                                    day ends there and no return may cross it
       "gone"                       1: no close changes; the stretch before the day ends there as it ends at
                                    a bankruptcy gap, so a hold that contains the day runs to the last
-                                   traded close before it (Tane, 8 Dec 2026: a failure where the new
+                                   traded close before it (the owner, 8 Dec 2026: a failure where the new
                                    shares trade the next day, so the gap rule cannot see it)
 
     fixes              the key's rows of the table (read_fixes), each with its "list_factor"
@@ -262,7 +262,7 @@ def of_event(verdicts: dict[str, str]) -> str:
 
 def goes_to_the_filings(event_verdict: str, factor: float) -> bool:
     """Whether an event is read in the company's filings: every one whose verdict is not FOLLOWS, and
-    every one with a factor under 1 whatever its verdict (Tane, 7 Dec 2026)."""
+    every one with a factor under 1 whatever its verdict (the owner, 7 Dec 2026)."""
     return event_verdict != FOLLOWS or factor < 1.0
 
 

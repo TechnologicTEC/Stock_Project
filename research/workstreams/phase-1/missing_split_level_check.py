@@ -1,4 +1,4 @@
-"""Silgan's level check on the member-time jumps of the opposite fault (Tane,
+"""Silgan's level check on the member-time jumps of the opposite fault (the owner,
 7 Dec 2026: "the same level check on the 53 member-time jumps (as-traded
 close falls by the jump's ratio while the adjusted close falls too); list
 any that look like missing splits. Levels only."). A LIST; nothing is fixed.
@@ -15,7 +15,7 @@ count's: a DAY LOOKS LIKE A MISSING SPLIT when the close as traded on it is
 within 20% of 1/R times the close as traded on the bar before, AND the
 split-adjusted close shows the same step (within 20% of 1/R too). A real
 split that the series knew of would leave the adjusted close level. (The 20%
-is the figure Tane accepted for the count; here it is the lead's use of it.)
+is the figure the owner accepted for the count; here it is the lead's use of it.)
 
 Also said for each jump: whether the key's price files cover the window at
 all (a split of late 2015 is before the first bar).

@@ -1,7 +1,7 @@
 """
 The rules of the one-time 2016-2021 test of the existing score (registry
 ws-00.yaml, WS00-H2016), as functions on small made-up tables. Nothing here
-reads a real price, score or return: the test itself runs once, on Tane's go.
+reads a real price, score or return: the test itself runs once, on the owner's go.
 """
 from __future__ import annotations
 
@@ -101,7 +101,7 @@ def test_the_coverage_gate_needs_ninety_percent_of_the_companies_with_a_score_an
 
 
 def test_months_that_fail_a_gate_before_the_windows_first_month_are_listed_and_do_not_count():
-    """Tane, 10 Dec 2026: "months that fail a gate before the window's first month are not in the window and do not count;
+    """The owner, 10 Dec 2026: "months that fail a gate before the window's first month are not in the window and do not count;
     they are listed. Every month from the start onward counts, failures included." """
     membership = {f"2016-{m:02d}": {"passes": m != 2} for m in range(1, 13)}
     coverage = {label: {"passes": label not in ("2016-01", "2016-05", "2016-06")} for label in membership}
@@ -151,7 +151,7 @@ def test_valuation_coverage_under_sixty_percent_fails_the_comparability_check():
 
 
 def test_momentum_missing_is_no_twelve_month_momentum_fewer_than_253_bars_handed_to_the_engine():
-    """Tane, 10 Dec 2026: "'momentum missing' means no twelve-month momentum (fewer than 253 bars handed to the engine)".
+    """The owner, 10 Dec 2026: "'momentum missing' means no twelve-month momentum (fewer than 253 bars handed to the engine)".
     A name the engine scored on its six-month fallback HAS a momentum score and still counts as missing."""
     def month(label, short):
         # the first `short` names have 252 bars and a momentum score all the same (the engine's fallback); the rest have 253
@@ -219,7 +219,7 @@ def test_twelve_month_momentum_starts_at_the_engines_own_253_bars():
 def _registered_text() -> str:
     """The registry file and its archive, one after the other. The settled blocks of WS00-H2016 (its
     registration and every ruling) were moved, line for line, into ws-00-archive.yaml on 11 Dec 2026
-    (Tane's housekeeping); the entry's result stays in ws-00.yaml."""
+    (the owner's housekeeping); the entry's result stays in ws-00.yaml."""
     archive = h2016.REGISTRY.with_name("ws-00-archive.yaml")
     return h2016.REGISTRY.read_text(encoding="utf-8") + archive.read_text(encoding="utf-8")
 
@@ -270,7 +270,7 @@ def _ics(values, first=(2016, 2)) -> dict:
     return out
 
 
-def test_the_primary_result_is_held_to_both_bars_and_carries_what_tane_asked_to_be_reported():
+def test_the_primary_result_is_held_to_both_bars_and_carries_what_the_owner_asked_to_be_reported():
     ics = _ics([0.05, 0.03, 0.06, 0.04, 0.05, 0.02, 0.06, 0.05, 0.04, 0.03])
     noise = [0.5, -1.0, 2.0, -2.5, 3.0] * 20
 
@@ -283,8 +283,8 @@ def test_the_primary_result_is_held_to_both_bars_and_carries_what_tane_asked_to_
     assert got["t_newey_west"] is not None
 
 
-def test_the_verdict_is_one_of_the_three_sentences_tane_fixed_before_the_run():
-    """Tane, 10 Dec 2026, before the run (registry, rulings_before_stage_1_10_dec, j)."""
+def test_the_verdict_is_one_of_the_three_sentences_the_owner_fixed_before_the_run():
+    """The owner, 10 Dec 2026, before the run (registry, rulings_before_stage_1_10_dec, j)."""
     worked = "the composite worked in 2016-2021 (supporting evidence, not a clean holdout)"
     not_shown = "not shown in 2016-2021"
     wrong_way = "the composite worked the wrong way in 2016-2021"
@@ -299,7 +299,7 @@ def test_the_verdict_is_one_of_the_three_sentences_tane_fixed_before_the_run():
 
 
 def test_an_index_that_is_not_reliable_shows_no_number_and_keeps_its_figures_under_the_label():
-    """Tane, 10 Dec 2026: "an index that is 'not reliable' prints 'not reliable' and why, not its number; the number is kept
+    """The owner, 10 Dec 2026: "an index that is 'not reliable' prints 'not reliable' and why, not its number; the number is kept
     in the result file under that label." """
     made = {"months": {21: {"months": 10}}, "primary_test": {"mean_ic": 0.03, "t": 2.5}, "label": None, "reading": h2016.NOT_RELIABLE,
             "secondary_tests": {"b_valuation_alone": {"mean_ic": 0.02}}, "data_check_returns_from_events": {"compared": 7}}
@@ -346,7 +346,7 @@ def test_the_verdicts_words_in_the_code_are_the_ones_in_the_registry():
 
 
 def test_a_secondary_test_is_figures_with_its_t_and_its_students_bar_shown_and_no_verdict():
-    """Tane, 10 Dec 2026: "each secondary figure shows its t with its Student's bar". One t: no Newey-West t."""
+    """The owner, 10 Dec 2026: "each secondary figure shows its t with its Student's bar". One t: no Newey-West t."""
     ics = _ics([0.05, 0.03, 0.06, 0.04, 0.05, 0.02, 0.06, 0.05, 0.04, 0.03])
 
     got = h2016.figures(ics, hold=21, first_month="2016-02")

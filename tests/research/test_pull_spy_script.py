@@ -1,4 +1,4 @@
-"""The script that pulls SPY's closes (research/workstreams/phase-1/pull_spy.py; Tane, 12 Dec 2026, session 3: "do a
+"""The script that pulls SPY's closes (research/workstreams/phase-1/pull_spy.py; the owner, 12 Dec 2026, session 3: "do a
 dry run with the count and stop for my go"). The script is loaded without being run: no key is read and no call is
 made here. A pull is made only on his go."""
 from __future__ import annotations

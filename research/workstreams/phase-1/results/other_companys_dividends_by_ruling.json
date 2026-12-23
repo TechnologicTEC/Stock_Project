@@ -2846,6 +2846,6 @@
       }
     },
     "fixed": false,
-    "why": "a known limit (Tane, 12 Dec 2026): under the existing limit on dividends missing from Alpaca's list"
+    "why": "a known limit (the owner, 12 Dec 2026): under the existing limit on dividends missing from Alpaca's list"
   }
 }

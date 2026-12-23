@@ -296,7 +296,7 @@ def test_a_name_in_the_hold_band_is_kept_not_sold():
 
 
 def test_the_exit_line_is_70():
-    """Moved from 65 to 70 on 27 Oct 2026 (Tane's call). A held name at 68 used
+    """Moved from 65 to 70 on 27 Oct 2026 (the owner's call). A held name at 68 used
     to sit in the hold band; now, once the minimum hold has passed, it is sold."""
     assert thr.EXIT_SCORE == 70.0
     rows = [{"rank": 1, "ticker": "AAA", "score": 68.0, "name": "", "factor_scores": {}}]
@@ -418,7 +418,7 @@ def test_a_decayed_name_with_only_a_dry_run_buy_is_still_sold():
 
 
 # --------------------------------------------------------------------------
-# Quiet days must not resize anything (Tane's call, 2026-09-01).
+# Quiet days must not resize anything (the owner's call, 2026-09-01).
 # --------------------------------------------------------------------------
 
 def test_composite_holds_without_resizing_between_rebalances():
@@ -658,7 +658,7 @@ def test_a_payload_labelled_as_another_universe_is_refused():
 
 # --------------------------------------------------------------------------
 # From the November 2026 rebalance the three screener bots trade the S&P 500
-# and S&P 400 rankings MERGED by score (Tane, 27 Oct 2026). Scores are absolute,
+# and S&P 400 rankings MERGED by score (the owner, 27 Oct 2026). Scores are absolute,
 # so one list sorted by score is honest. If the S&P 400 ranking is missing,
 # stale or mislabelled, they trade the S&P 500 alone and journal that they did.
 # --------------------------------------------------------------------------
@@ -846,7 +846,7 @@ def test_a_merged_rebalance_sells_a_mid_cap_that_fell_out_as_before():
 # A slot the month's rebalance couldn't pay for is filled on a later run.
 # 2 Nov 2026: composite's last buy (ZION) came up $92 short — every slot sized
 # at 95% / 15 — and with 14 of 15 held the monthly gate left that slot in cash
-# until December. Tane, 3 Nov: fill it on a later run, from this month's list.
+# until December. The owner, 3 Nov: fill it on a later run, from this month's list.
 # --------------------------------------------------------------------------
 
 def _refused(day, ticker, notional=633.33):

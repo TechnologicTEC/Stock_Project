@@ -1,6 +1,6 @@
 """The new company's first close for each spin-off left "as is" that has cited
 terms, the engine's own spin-off factor from it, and THE COMPARISON with the
-factor the adjusted series carries. (Tane, 7 Dec 2026: "compare the 23 left
+factor the adjusted series carries. (the owner, 7 Dec 2026: "compare the 23 left
 as is with the engine's factor. That needs their first closes: a dry run with
 the call count, then my go"; 8 Dec: "Yes to the 9 Alpaca calls, noon to
 midnight NZ, then the comparison; bring any that differ by more than 1%.")
@@ -18,7 +18,7 @@ BEFORE the listed day to seven days after it, asked as of seven days after
 the day so that the symbol means the company that held it then. A symbol
 whose answer is saved is not asked again.
 
-THE CHECK ON EACH FIRST CLOSE (Tane, 7 Dec 2026): the FIRST BAR of the answer
+THE CHECK ON EACH FIRST CLOSE (the owner, 7 Dec 2026): the FIRST BAR of the answer
 must be the listed day itself; then that day's close is used. A first bar on
 any other day gives NO factor, and the event is listed with that day.
 
@@ -32,7 +32,7 @@ how_a_spin_offs_factor_is_compared). For each event:
                         multiplies the closes before the day by
 They DIFFER BY MORE THAN 1% when the engine's factor times the list factor is
 under 0.99 or over 1.01. Every event is shown; those that differ are brought
-to Tane. NOTHING IS APPLIED TO ANY SERIES and no ruling is made here.
+to the owner. NOTHING IS APPLIED TO ANY SERIES and no ruling is made here.
 
 Closes on one day are read. No price change, no return, no score.
 

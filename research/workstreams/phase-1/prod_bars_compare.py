@@ -1,4 +1,4 @@
-"""What do production's stored bars show for CR and SW? (Tane, 7 Dec 2026,
+"""What do production's stored bars show for CR and SW? (the owner, 7 Dec 2026,
 11pm: "For CR and SW, run the comparison again reading production's stored
 rows through prod_read only, with no engine price call at all. Add to the
 Phase 4 list only what that read shows.") Written and committed before it is

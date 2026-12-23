@@ -63,7 +63,7 @@ MIN_RETURN_POINTS = 30                 # below this the drift/vol estimate is to
 TILT_PER_POINT = 0.0028                # annual lean per score point away from 50
 VALIDATION_IC_TTL_SECONDS = 120 * 24 * 60 * 60   # a remembered IC stays usable ~4 months
 
-# THE LEAN IS LOCKED OFF (Tane, 3 Dec 2026). While this is True, outlook_evidence
+# THE LEAN IS LOCKED OFF (the owner, 3 Dec 2026). While this is True, outlook_evidence
 # gives every ticker a confidence of 0, whatever validation result is stored, so
 # no projection leans for any viewer.
 #

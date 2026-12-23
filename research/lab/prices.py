@@ -16,7 +16,7 @@ research.lab.series (pieces_for, own_stretches) and the link across a join is
 research.lab.returns.link_across.
 
 A third list changes the adjusted closes themselves: split_list_fixes.csv, the
-rulings on the split lists (Tane, 7 Dec 2026). A price file carries a factor
+rulings on the split lists (the owner, 7 Dec 2026). A price file carries a factor
 on the day of some spin-offs and mergers as if the shares had been split, and
 lacks a real split now and then. `price_changes` is the one door for what is
 done about each; `stretches_for` applies it.
@@ -72,54 +72,54 @@ def default_files() -> Files:
 
 
 def default_dividends_filed() -> Path:
-    """The table of dividends Alpaca lists at an amount different from the filing (Tane, 12 Dec 2026: "the filed
+    """The table of dividends Alpaca lists at an amount different from the filing (the owner, 12 Dec 2026: "the filed
     amount is used"). The door was given it only after the fix of MAC's day was recorded with what it touches
     (commit 3670ae2)."""
     return _LISTS / "dividends_at_the_filed_amount.csv"
 
 
 def default_dividends_of_others() -> Path:
-    """The table of the days on which a fully adjusted series takes out another company's dividend (Tane, 11 Dec
+    """The table of the days on which a fully adjusted series takes out another company's dividend (the owner, 11 Dec
     2026). The door was given it only after the fix of BNY's days was recorded with what it touches (commit
     d3ce1c4)."""
     return _LISTS / "dividends_of_another_company.csv"
 
 
 def default_no_list() -> Path:
-    """The table of spin-offs that no list of the price files holds (Tane, 10 Dec 2026). The door was given it
+    """The table of spin-offs that no list of the price files holds (the owner, 10 Dec 2026). The door was given it
     only after the fix was recorded under WS00-H2016 with what it touches (commit d51c921)."""
     return _LISTS / "spin_offs_in_no_list.csv"
 
 
 def default_dividends_twice() -> Path:
-    """The table of dividends Alpaca's list holds more than once (Tane, 8 Dec 2026, that night). The door was
+    """The table of dividends Alpaca's list holds more than once (the owner, 8 Dec 2026, that night). The door was
     given it only after the fix was recorded under WS00-H2016 with what it touches (commit 4f06a00)."""
     return _LISTS / "dividends_listed_twice.csv"
 
 
 def default_fixes() -> Path:
-    """The table of rulings on the split lists (Tane, 7 Dec 2026)."""
+    """The table of rulings on the split lists (the owner, 7 Dec 2026)."""
     return _LISTS / "split_list_fixes.csv"
 
 
 def default_spin_off_factors() -> tuple[Path, ...]:
     """The results of the three pulls of the closes a spin-off's factor is worked out from: the new
     companies' first closes (7 Dec 2026), those of the spin-offs left "as is" (8 Dec), and the closes
-    Tane's two rules of 8 Dec needed (a new company with bars before its listed day; a company that
+    the owner's two rules of 8 Dec needed (a new company with bars before its listed day; a company that
     already traded). "Wherever a first close is cited and pulled, the engine's factor is used." A factor
     is APPLIED only where a row of the table of fixes asks for it: the files also hold the factors of rows
     left "as is" (an expected rate).
 
     The fourth file (that night): the saved answers for Brighthouse and Dow judged again, with no call, by
-    the rule for bars before the listed day as Tane changed it (no volume never counts; 20 trading days).
+    the rule for bars before the listed day as the owner changed it (no volume never counts; 20 trading days).
 
     The fifth (10 Dec 2026): the first closes of Varex and DT Midstream, two spin-offs that no list holds.
     Their factors are applied by no_list_changes, where a row of the table of such days asks for one.
 
     The sixth (11 Dec 2026, night): the first closes of the companies handed out in 15 spin-offs of 2021-26
-    that no list holds (Tane: "(b): carry on as ordered"). Applied by no_list_changes, as the fifth's.
+    that no list holds (the owner: "(b): carry on as ordered"). Applied by no_list_changes, as the fifth's.
 
-    The seventh and eighth (12 Dec 2026; Tane: "The nine Alpaca calls: go"): the first closes of 3 more new listings
+    The seventh and eighth (12 Dec 2026; the owner: "The nine Alpaca calls: go"): the first closes of 3 more new listings
     (Loyalty Ventures, Constellation Energy, Veralto), and the closes on the day of 5 companies that already traded
     and were handed out (Wabtec on GE's day of 25 February 2019; BellRing, Warner Bros. Discovery, Nextracker and
     Waters). Applied by no_list_changes."""
@@ -149,7 +149,7 @@ def spin_off_factors(path) -> dict[str, dict[date, float]]:
 
 
 def price_changes(key: str, files: Files) -> list[dict]:
-    """THE PRICE-SERIES DOOR (Tane's ruling of 7 Dec 2026). What the rulings on the split lists do to one
+    """THE PRICE-SERIES DOOR (the owner's ruling of 7 Dec 2026). What the rulings on the split lists do to one
     name's ADJUSTED closes: [{"day", "multiplier", "no_return_across", "kind", "why"}], oldest first, as
     research.lab.split_lists.for_price_series gives it. [] for a name with no ruling that changes its
     series. `multiplier` is for the closes BEFORE the day (fixed_closes); `no_return_across` means the
@@ -179,7 +179,7 @@ def _twice(path: Path) -> dict:
 
 
 def dividend_changes(key: str, files: Files) -> list[dict]:
-    """A DIVIDEND ALPACA'S LIST HOLDS TWICE IS TAKEN OUT ONCE (Tane, 8 Dec 2026, that night;
+    """A DIVIDEND ALPACA'S LIST HOLDS TWICE IS TAKEN OUT ONCE (the owner, 8 Dec 2026, that night;
     research.lab.double_dividends). What the table of such dividends does to one name's FULLY ADJUSTED
     closes: [{"day", "multiplier", "rows", "rate", "why"}], oldest first, for the rows ruled "take out once".
     `multiplier` is for the closes BEFORE the ex-day (fixed_closes): one dividend's figure for each repeat,
@@ -218,7 +218,7 @@ def dividend_changes(key: str, files: Files) -> list[dict]:
         if row["the_series_step"] is None or abs(held / row["the_series_step"] - 1.0) > STEP_WITHIN:
             raise ValueError(f"{key} {day}: the ruling was made on a step of {row['the_series_step']}; the fully adjusted file holds {held:.6f}")
         # `carried`: how often the SERIES carries the dividend. The rows the list holds, but for a dividend listed once and
-        # carried twice (Tane, 11 Dec 2026: "every real dividend is taken out exactly once, whatever doubled it").
+        # carried twice (the owner, 11 Dec 2026: "every real dividend is taken out exactly once, whatever doubled it").
         out.append({"day": day, "multiplier": double_dividends.multiplier(raw[before], row["rate"], rows=row["carried"]), "rows": row["rows"],
                     "rate": row["rate"], "why": row["why"]})
     return out
@@ -232,7 +232,7 @@ def _others(path: Path) -> dict:
 
 
 def others_dividend_changes(key: str, files: Files) -> list[dict]:
-    """ANOTHER COMPANY'S DIVIDEND IS PUT BACK (Tane, 11 Dec 2026: "take the other company's dividends out of the
+    """ANOTHER COMPANY'S DIVIDEND IS PUT BACK (the owner, 11 Dec 2026: "take the other company's dividends out of the
     adjusted series as the doubled dividends were"; research.lab.whose_dividends). The fully adjusted file
     Alpaca gives for a symbol takes out the dividends recorded under that symbol, whoever paid them; on a day of
     the table the company whose series this is paid nothing. What the table does to one name's FULLY ADJUSTED
@@ -272,7 +272,7 @@ def _filed(path: Path) -> dict:
 
 
 def filed_amount_changes(key: str, files: Files) -> list[dict]:
-    """A DIVIDEND LISTED AT AN AMOUNT DIFFERENT FROM THE FILING TAKES THE FILED AMOUNT (Tane, 12 Dec 2026: "where
+    """A DIVIDEND LISTED AT AN AMOUNT DIFFERENT FROM THE FILING TAKES THE FILED AMOUNT (the owner, 12 Dec 2026: "where
     Alpaca lists a dividend at an amount different from the filing, and the filing is cited, the filed amount is
     used"; research.lab.filed_dividends). What the table of such dividends does to one name's FULLY ADJUSTED closes:
     [{"day", "multiplier", "listed_rate", "filed_rate", "why"}], oldest first. `multiplier` is for the closes
@@ -319,7 +319,7 @@ NO_LIST_KINDS = ("spin-off factor", "as is")
 
 def read_no_list(path) -> dict[str, list[dict]]:
     """{key: [{"day", "new_symbol", "price_series", "the_series_step", "why"}]} from the table of spin-offs that
-    no list of the price files holds (research/workstreams/phase-1/spin_offs_in_no_list.csv; Tane, 10 Dec 2026).
+    no list of the price files holds (research/workstreams/phase-1/spin_offs_in_no_list.csv; the owner, 10 Dec 2026).
 
     price_series      "spin-off factor": the engine's factor goes in (no_list_changes). "as is": nothing is
                       changed; the row is there so that the day is known as a spin-off's (a known limit).
@@ -343,7 +343,7 @@ def _no_list(path: Path) -> dict:
 
 
 def no_list_changes(key: str, files: Files, *, adjusted: str) -> list[dict]:
-    """A SPIN-OFF THAT NO LIST HOLDS TAKES THE ENGINE'S FACTOR IN BOTH SERIES (Tane, 10 Dec 2026, of Varex and
+    """A SPIN-OFF THAT NO LIST HOLDS TAKES THE ENGINE'S FACTOR IN BOTH SERIES (the owner, 10 Dec 2026, of Varex and
     DT Midstream: "the engine's factor goes into both series, and the step in Alpaca's own adjusted series is
     taken out"). On such a day the split-adjusted file carries NO factor and the fully adjusted file carries a
     step, Alpaca's own adjustment. What the table of such days does to one name's closes:
@@ -409,7 +409,7 @@ def _cut(stretch: dict, change: dict) -> list[dict]:
     """One stretch cut at the day of a ruling that ends it there: the bars before the day end as the ruling
     says, with its reason, and the bars from it are a stretch of their own that ends as the whole did.
     "no return across": no return may cross the day. "gone": the name is gone at its last bar before the
-    day, as at a bankruptcy gap (Tane, 8 Dec 2026)."""
+    day, as at a bankruptcy gap (the owner, 8 Dec 2026)."""
     day = change["day"]
     earlier = [d for d in stretch["days"] if d < day]
     if not earlier:

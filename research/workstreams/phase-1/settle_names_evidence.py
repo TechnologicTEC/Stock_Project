@@ -1,4 +1,4 @@
-"""Evidence for the names with no single SEC company number (Tane's rules of
+"""Evidence for the names with no single SEC company number (the owner's rules of
 4 Dec 2026): which candidate company's own annual report, filed in the name's
 membership years, shows the traded ticker.
 

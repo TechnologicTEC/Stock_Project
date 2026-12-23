@@ -1,5 +1,5 @@
 """
-The measures of the study of gate P1-G7's cause (Tane, 8 Dec 2026): the
+The measures of the study of gate P1-G7's cause (the owner, 8 Dec 2026): the
 long-run t with Bartlett and with equal weights, the longer lags, the IC
 autocorrelation, the dates whose holds do not overlap, the made-up returns,
 and the counts made of them.

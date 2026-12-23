@@ -21,7 +21,7 @@ TWO RULES THAT ARE IN THE CODE, NOT ONLY ON PAPER
    reach forward by reading what it was handed. `check_nothing_after` is the
    check, and every source runs it on what it hands over.
 
-2. NO PRICE CHANGE IS READ ACROSS A CUT (Tane, 7 Dec 2026: "A cut is a day
+2. NO PRICE CHANGE IS READ ACROSS A CUT (the owner, 7 Dec 2026: "A cut is a day
    ruled no return across, or a join that is not one share for one"). The
    engine's momentum is a price change over a year. So the engine is handed
    only the SEGMENT that holds the name's latest own bar on or before the
@@ -40,14 +40,14 @@ compared between two files.
 THE SOURCES. `Lab` reads the lab's own files and is what the one-time
 2016-2021 test and every later measurement use. `Phase0` hands over Phase 0's
 own inputs, so that the wrapped factors can be checked point for point
-against Phase 0's saved panels (Tane, 7 Dec 2026), plain or with the three
+against Phase 0's saved panels (the owner, 7 Dec 2026), plain or with the three
 corrections recorded under WS00-H2016. `Platform` hands over what the monthly
 validation job gets, for gate check P1-G1.
 
 PHASE 0's IDENTITY RULE (a series is a company's own only on days SEC's dated
 lists carry its number) is not applied here as a rule. It was counted first,
 as the plan said (results/identity_rule_count.json: 30 keys flagged), and
-Tane ruled name by name on the night of 7 Dec 2026: the cuts are rows of
+the owner ruled name by name on the night of 7 Dec 2026: the cuts are rows of
 series_rulings.csv and price_pieces.csv, which the price door reads (registry
 ws-00.yaml, WS00-H2016, identity_cuts).
 
@@ -217,7 +217,7 @@ class Lab:
 
 
 class Phase0:
-    """PHASE 0'S OWN INPUTS, for the point-for-point check against its saved panels (Tane, 7 Dec 2026:
+    """PHASE 0'S OWN INPUTS, for the point-for-point check against its saved panels (the owner, 7 Dec 2026:
     "Step 2's point-for-point check runs on Phase 0's own inputs (its split lists and fixes)... The
     corrected inputs are a second, named run").
 
@@ -264,7 +264,7 @@ class Phase0:
 
 # --- what the monthly validation job gets (gate check P1-G1) ------------------------------------------
 
-# Tane, 8 Dec 2026: "Q and SKYD: no trim, test only. The test fails if the inputs ever hold a bar before 3
+# The owner, 8 Dec 2026: "Q and SKYD: no trim, test only. The test fails if the inputs ever hold a bar before 3
 # November 2025 (Q) or 7 August 2025 (SKYD)." Those are the first days production stores for the two
 # (results/prod_bars_read.json) and Alpaca had nothing older when the job asked. Gate 2b's inputs begin on
 # the same days (results/p1g1_inputs_both_ways.json). An earlier bar would mean the inputs are no longer
@@ -291,7 +291,7 @@ def stored_bars(ticker: str, lo: date, hi: date) -> pd.DataFrame:
 
 
 class Platform:
-    """WHAT THE MONTHLY VALIDATION JOB GETS, for gate check P1-G1 and for nothing else (Tane, 8 Dec 2026:
+    """WHAT THE MONTHLY VALIDATION JOB GETS, for gate check P1-G1 and for nothing else (the owner, 8 Dec 2026:
     "The third source hands over Gate 2b's inputs as they are: that is what the job's own fetch gets by
     today's ticker. The identity cut belongs to the corrected runs, not to this reproduction.").
 
@@ -327,7 +327,7 @@ class Platform:
                 raise InputsChanged(
                     f"{ticker}: the stored inputs hold a bar dated {min(frame.index)}, before {floor}, the first day production "
                     "stores for it and the first day of the inputs the stored validation was reproduced on. The inputs have "
-                    "changed. Nothing is trimmed and nothing is scored: bring it to Tane.")
+                    "changed. Nothing is trimmed and nothing is scored: bring it to the owner.")
             self._bars[ticker] = frame
         return self._bars[ticker]
 

@@ -1,5 +1,5 @@
 """The fund's own record of SPY's distributions, looked for in its SEC
-filings. Tane, 12 Dec 2026, session 4, on March 2016 and June 2018 (Alpaca's
+filings. The owner, 12 Dec 2026, session 4, on March 2016 and June 2018 (Alpaca's
 list and its adjusted series hold no dividend of SPY in either quarter):
 "Read the fund's own record of its distributions: its SEC filings first (a
 dry run with the count, then my go), or State Street's own published
@@ -29,7 +29,7 @@ supplements (497), 10 notices 24F-2NT, 8 N-CEN, 30 portfolio reports, 3
 NSAR-U.
 
 THE RULE FOR THE DOCUMENTS (`documents`), written 12 Dec 2026 before any is
-read. Tane's cap that day: "up to 15 documents from SEC". FIFTEEN:
+read. The owner's cap that day: "up to 15 documents from SEC". FIFTEEN:
   the year     every yearly report to holders for a year ended 30 September
                2016 to 2026 (11). Between them the eleven years hold every
                quarter from December 2015 to September 2026: if a yearly
@@ -47,7 +47,7 @@ WHAT IS GATHERED from each (`gathered`): how often each plain word occurs
 passages around the words that would state a distribution (an ex-dividend
 date, a record date, distributions a unit, "less distributions",
 "distributions to unitholders", dividends payable). A yearly total is read
-only to see whether a quarter is missing (Tane: "Do not work out a quarter's
+only to see whether a quarter is missing (the owner: "Do not work out a quarter's
 amount from a yearly total: a total may show a quarter is missing, but each
 amount comes from a record that states it").
 
@@ -56,7 +56,7 @@ amount comes from a record that states it").
     --read         read the documents the dry run counted
 
 It GATHERS. It rules nothing and fixes nothing: what the record says is read
-by the lead and put to Tane.
+by the lead and put to the owner.
 
 SEC: 0.11 s apart (the engine's own throttle), one script at a time. Filings
 only. No price, no return, no score.
@@ -82,7 +82,7 @@ SINCE = "2016-01-01"                 # the bars start on 4 January 2016
 OUT = HERE / "results" / "spy_filing_index.json"                  # what fetching the index found
 OUT_OLDER = HERE / "results" / "spy_filing_lists_older.json"      # what fetching the older lists found
 OUT_READ = HERE / "results" / "spy_distribution_filings.json"     # what the documents say
-MOST_DOCUMENTS = 15                  # Tane's cap, 12 Dec 2026
+MOST_DOCUMENTS = 15                  # the owner's cap, 12 Dec 2026
 YEAR, HALF, PROSPECTUS = "the year", "the half", "the words"
 REPORT, YEARLY_PROSPECTUS = "N-30D", "485BPOS"
 YEARS = range(2016, 2027)            # years ended 30 September 2016 to 2026

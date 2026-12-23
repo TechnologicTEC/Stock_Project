@@ -1,6 +1,6 @@
 """(d) What DT Midstream's 12 months do to the 2021-26 baseline, beside Phase
 0's numbers; and, with it, what the other fixes of 11 Dec 2026 that reach
-2021-26 do. (Tane, 10 Dec 2026: "(d) DT Midstream's 12 months against the
+2021-26 do. (the owner, 10 Dec 2026: "(d) DT Midstream's 12 months against the
 2021-26 baseline, beside Phase 0's numbers".) Written and committed before it
 is run. NOTHING IS WRITTEN BACK to a Phase 0 file; the figures are reported
 BESIDE Phase 0's and not in their place.

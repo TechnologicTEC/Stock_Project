@@ -34,7 +34,7 @@ WHAT IS NOT JUDGED, and is counted and named instead:
     the series shows for such a name are counted, so a payer hidden here is
     seen.
 THE RESULT: any filed dividend that is judged and not found is MISSING. If
-there is one: STOP and bring Tane the list.
+there is one: STOP and bring the owner the list.
 
 THE FIRST RUN (4 Dec 2026; kept as results/dividend_check_2016_run1.json)
 reported 16 missing of 212. Fourteen were two faults in the lead's own code,
@@ -55,7 +55,7 @@ It then turned out that the matching could HIDE a missing dividend: a quarter
 short of its total took the next quarter's own step (Cracker Barrel's 2016 and
 2018 fourth quarters; 4 of the 212 were matched only by steps added together).
 
-THE MATCHING FIXED FOR THE THIRD RUN (Tane, 4 Dec 2026: "fix the check's
+THE MATCHING FIXED FOR THE THIRD RUN (the owner, 4 Dec 2026: "fix the check's
 matching so a period can't borrow another period's step", test first; written
 and committed on 5 Dec 2026 BEFORE this run). The sample, the window and the
 figures above do not change. Two things do, both in research.lab.dividends:

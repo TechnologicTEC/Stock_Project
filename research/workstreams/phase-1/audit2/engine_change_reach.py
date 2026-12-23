@@ -1,4 +1,4 @@
-"""Does the lab reach what changed in engine/ between two engine versions? (Tane, 22 Dec 2026, before the pin moves: "every
+"""Does the lab reach what changed in engine/ between two engine versions? (the owner, 22 Dec 2026, before the pin moves: "every
 file under engine/ that differs ..., and for each changed function, a search showing that nothing in research/lab calls
 it, directly or through another engine function.")
 

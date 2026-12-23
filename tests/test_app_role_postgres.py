@@ -160,7 +160,7 @@ def test_jobs_report_which_role_they_connected_as(as_app):
 
 
 # --------------------------------------------------------------------------
-# scripts/check_app_role.py — the read-only check Tane runs on production.
+# scripts/check_app_role.py — the read-only check the owner runs on production.
 # --------------------------------------------------------------------------
 
 @pytest.fixture

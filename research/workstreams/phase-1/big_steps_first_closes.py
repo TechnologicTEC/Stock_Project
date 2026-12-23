@@ -1,6 +1,6 @@
 """(b) The first closes of the companies handed out in 15 of the 22 spin-offs
 of 2021-26, the engine's factor from each, and its comparison with the step
-the fully adjusted series carries. (Tane, 10 Dec 2026: "(b) the 22 spin-offs
+the fully adjusted series carries. (the owner, 10 Dec 2026: "(b) the 22 spin-offs
 of 2021-26 against the engine's factor (dry run with the call count first,
 for my go)".) Written and committed before it is run. THE CALLS ARE COUNTED
 BY --dry-run AND SHOWN TO HIM; NONE IS MADE BEFORE HIS GO.
@@ -22,7 +22,7 @@ stand in the second answer's place and ONE answer an event is asked); the
 check (research.lab.spin_off_rules.a_new_listing); the engine's own factor
 (research.lab.split_lists.spin_off_factor: parent's close over parent's
 close plus rate times the new company's close, closes as traded on the
-day); the series' own step beside it; and THE GAP DECIDES NOTHING (Tane, 8
+day); the series' own step beside it; and THE GAP DECIDES NOTHING (the owner, 8
 Dec: "Wherever terms and a close are cited and checked, the engine's factor
 is used, whatever the gap").
 
@@ -46,7 +46,7 @@ HERE = Path(__file__).resolve().parent
 base.TERMS = HERE / "spin_off_terms_big_steps.csv"
 base.OUT = HERE / "results" / "big_steps_first_closes.json"
 base.PULL = "phase1_spin_off_closes_big_steps"
-base.WHAT_FOR = ("the first closes of the companies handed out in 15 spin-offs of 2021-26 (Tane, 10 and 11 Dec 2026), by "
+base.WHAT_FOR = ("the first closes of the companies handed out in 15 spin-offs of 2021-26 (the owner, 10 and 11 Dec 2026), by "
                  "research/workstreams/phase-1/big_steps_first_closes.py")
 base.EXPECTED = (("EHC", "2022-07-01", "EHAB"), ("XPO", "2022-11-01", "RXO"), ("GE", "2023-01-04", "GEHC"), ("LH", "2023-07-03", "FTRE"),
                  ("BWA", "2023-07-05", "PHIN"), ("ARMK", "2023-10-02", "VSTS"), ("WOR", "2023-12-01", "WS"), ("MMM", "2024-04-01", "SOLV"),

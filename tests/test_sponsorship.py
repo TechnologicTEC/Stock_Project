@@ -1,7 +1,7 @@
 """
 engine/sponsorship.py and the rule it serves: a stock presented in a paid
 ("sponsored") segment is kept and labelled, but never counted as the creator's
-view (Tane, 16 Oct 2026). ZipTrader closes most videos with one — VNRX was
+view (the owner, 16 Oct 2026). ZipTrader closes most videos with one — VNRX was
 sponsored three times in six weeks, and counted as three bullish mentions.
 
 The model is always stubbed; the database is conftest's in-memory SQLite.

@@ -1,5 +1,5 @@
 """State Street's own published history of SPDR distributions, downloaded
-once. Tane, 12 Dec 2026, session 4: "if the filings do not give each
+once. The owner, 12 Dec 2026, session 4: "if the filings do not give each
 quarter's ex-date and amount, up to 2 calls for State Street's own published
 distribution history. Save that download under research/data/raw/ with a
 manifest (address, time fetched, what it holds). Nothing behind a sign-in."
@@ -62,7 +62,7 @@ from research.lab import downloads, paths, pull, results  # noqa: E402
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "results" / "spy_state_street_fetch.json"
 HOME = HERE.parents[1] / "data" / "raw" / "statestreet"          # the working copy's copy of the manifest
-MOST_CALLS = 2                       # Tane's cap, 12 Dec 2026
+MOST_CALLS = 2                       # the owner's cap, 12 Dec 2026
 CLIENT = "factor-lab-research/1.0"
 OWN_SITES = ("ssga.com", "statestreet.com")
 PAGE = {"name": "etf-dividend-distributions.html",

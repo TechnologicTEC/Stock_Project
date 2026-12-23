@@ -3,7 +3,7 @@ The lab's market cap on a day, from a share count dated near the day (plan
 task 2.11; registry phase_1_plan_items, market_cap_share_count, and
 phase_1_decisions, share_count_rule).
 
-TANE'S RULE (5 Dec 2026): the share count is the newer of the cover-page count
+THE OWNER'S RULE (5 Dec 2026): the share count is the newer of the cover-page count
 and the engine's tag, no more than 200 days old, and its source is recorded on
 every row. He allowed the quarter's average count as a marked fallback only if
 it was within 2% of a real count on at least 90% of name-dates. Measured:
@@ -103,12 +103,12 @@ def phase0_correction_fixed(shares_series: list[dict], as_of: date, events: list
             "share_filed": date.fromisoformat(fact["filed"]), "split_already_in_the_count": scaling["already_in_the_count"]}
 
 
-# --- version 1 (Tane, 5 Dec 2026, evening) ----------------------------------------------------------------------
+# --- version 1 (the owner, 5 Dec 2026, evening) ----------------------------------------------------------------------
 VERSION = "v1"
-ACCEPTANCE_RULE = "C"                         # research.lab.share_count_candidates: measured against A and B, chosen by Tane
+ACCEPTANCE_RULE = "C"                         # research.lab.share_count_candidates: measured against A and B, chosen by the owner
 SHELL_UNDER = 100_000                         # shares: under this the last accepted count is a shell company's
 # Dollars: his plausibility check, each line itself plausible. The upper line was 6 trillion on 5 Dec 2026 and
-# is 20 trillion since 7 Dec 2026 (Tane): the largest real market cap was already 5.5 trillion, and at 20
+# is 20 trillion since 7 Dec 2026 (the owner): the largest real market cap was already 5.5 trillion, and at 20
 # trillion the check flags exactly the same 53 name-months (results/plausibility_upper_line.json).
 PLAUSIBLE = (200_000_000.0, 20_000_000_000_000.0)
 IMPLAUSIBLE = "price x count is outside $0.2 billion to $20 trillion"

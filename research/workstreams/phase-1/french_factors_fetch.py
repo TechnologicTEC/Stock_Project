@@ -1,4 +1,4 @@
-"""The two Kenneth French factor files, downloaded once (Tane, 7 Dec 2026,
+"""The two Kenneth French factor files, downloaded once (the owner, 7 Dec 2026,
 decision D: "go. Dry run with the count first. Keep the file with its download
 date and hash in a manifest; never download it again silently"; and, the same
 night: "both, one manifest, each file with its own date and hash"). Written

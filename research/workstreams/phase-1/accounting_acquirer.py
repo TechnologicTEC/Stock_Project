@@ -1,9 +1,9 @@
 """Who was the accounting acquirer at each of the ten changes of number that
-were left for Tane? (Tane, 5 Dec 2026: "carry the earlier company's filings
+were left for the owner? (the owner, 5 Dec 2026: "carry the earlier company's filings
 across only if the new company's filing shows the earlier company as the
 accounting acquirer. Cite the filing for each, Linde included.")
 
-The ten (carried_on.csv, ruling "for Tane"): the new company is the successor
+The ten (carried_on.csv, ruling "for the owner"): the new company is the successor
 issuer, and the same step also brought in another company. Whose history the
 new company's accounts continue is what "accounting acquirer" says: the
 acquirer's books carry on and the other company is added from the day of the
@@ -21,7 +21,7 @@ ruling, with the filing it rests on, in carried_on.csv:
   not carried on  it says another company is, or says it was accounted for as
                   something else
   not shown       no filing read says who the accounting acquirer is: not
-                  carried on, and listed for Tane as not shown
+                  carried on, and listed for the owner as not shown
 
 SEC calls: at most two reports for each name, each saved once under
 research/data/raw/edgar_phase1/filings_read/, 0.11 s apart. A dry run makes
@@ -69,7 +69,7 @@ def said(text: str) -> dict:
 
 def main(argv: list[str]) -> int:
     count_only = "--count-only" in argv
-    ten = [row for row in cover.rows_of(HERE / "carried_on.csv") if row["ruling"] == "for Tane"]
+    ten = [row for row in cover.rows_of(HERE / "carried_on.csv") if row["ruling"] == "for the owner"]
     calls = {"filing_indexes": 0, "older_filing_lists": 0, "filings": 0}
     to_read = not_saved = 0
     rows = []

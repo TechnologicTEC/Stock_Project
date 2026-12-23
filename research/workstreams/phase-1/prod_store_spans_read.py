@@ -1,4 +1,4 @@
-"""The span of the bars production stores for every ticker (Tane, 8 Dec 2026:
+"""The span of the bars production stores for every ticker (the owner, 8 Dec 2026:
 "Yes, send the one read-only statement through prod_read: each ticker's
 first day, last day and count, never the whole table. It is not P1-G1's
 source. Use it to list any other ticker whose stored bars begin before its

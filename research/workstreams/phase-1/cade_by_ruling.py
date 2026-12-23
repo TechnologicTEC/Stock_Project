@@ -1,5 +1,5 @@
 """CADE: the 17 days on which its fully adjusted series takes out the dividend
-of the company that used the ticker before, BY TANE'S RULING of 12 Dec 2026
+of the company that used the ticker before, BY THE OWNER'S RULING of 12 Dec 2026
 on SEC's dated lists, and what taking them out would touch. Written and
 committed before it is run. NOTHING IS FIXED HERE: no table and no series is
 changed. No pull.

@@ -1,4 +1,4 @@
-"""What the fixed split scaling does to the 2021-26 baseline (Tane, 5 Dec
+"""What the fixed split scaling does to the 2021-26 baseline (the owner, 5 Dec
 2026: "Report the effect on Phase 0's numbers beside them, without
 overwriting."). Written and committed before it is run.
 

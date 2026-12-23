@@ -1,6 +1,6 @@
 """Do the wrapped factors give Phase 0's saved panels, point for point? (Plan
 task 2.14: "wrapped factors equal lab0/rebuild point for point"; the build
-plan's step 2, with Tane's change of 7 Dec 2026: "Step 2's point-for-point
+plan's step 2, with the owner's change of 7 Dec 2026: "Step 2's point-for-point
 check runs on Phase 0's own inputs (its split lists and fixes), as the
 corrections-together check did. The corrected inputs are a second, named
 run; its differences must be exactly the 318 and 233 rows already

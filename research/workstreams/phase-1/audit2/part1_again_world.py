@@ -2,7 +2,7 @@
 made-up world of 18 Dec brought up to date. A helper of part1_again.py; it is
 not run on its own. part1_world.py, a record, is not changed.
 
-WHY. Since Tane's ruling 2c the harness asks run_settings.for_index for the
+WHY. Since the owner's ruling 2c the harness asks run_settings.for_index for the
 lab's settings itself, at the run, and refuses settings that differ. The world
 of 18 Dec did not answer it, so every run of a new feature in it was refused
 for its settings, whatever the probe was about.
