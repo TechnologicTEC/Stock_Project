@@ -38,6 +38,13 @@ THE PASS RULE. Every figure of A that is printed on the copy is the table's, in 
 and E are as said. A figure whose statement lies beyond the 2.5 MB kept of the report is not judged and is listed. Whatever is read by
 eye is recorded with its line. A figure the filing gives otherwise is a failure, brought to the owner, and no rule is changed for it.
 
+RUN AGAIN on 24 Dec 2026, on the table made after the owner's rulings on report 02b, Section 5: the same sample, method and rule. Three
+things are said here before that table was made. A bank's `Revenues` is before its interest cost: that is what the tag means and what
+the skill says, by his ruling (point 3), so TCF Financial's is not a difference again. A twelve months of B that the table has blank
+for two bases has no value to compare: it is listed with the two versions of its earlier part, and it is a failure if they are not
+over 10% apart. And B's day is held as before: a day before the last of the copies on disk was filed is looked up in SEC's facts by eye.
+The run of 23 Dec is results/filed_check_filings_run1.json.
+
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_check_filings
 """
 from __future__ import annotations
@@ -74,6 +81,25 @@ WORDS = {
 NUMBER = re.compile(r"\(?\$? ?\(?(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)\)?")
 SCALES = (1.0, 1e3, 1e6)
 PIECES = {"0001403161": "Visa", "0001067983": "Berkshire Hathaway"}
+
+
+def as_set(rows: list[dict]) -> set:
+    """A table's rows, whatever their order, each blank equal to another (two NaNs are not)."""
+    return {tuple("blank" if row[name] != row[name] else row[name] for name in filed.COLUMNS if name != "filings") for row in rows}
+
+
+def the_blanked(cik: str, facts: dict, accepted: dict, table: list[dict]) -> list[dict]:
+    """Every twelve months of B's three items that the table has blank for two bases, with each version of a part of the year before
+    that was public by its day."""
+    out = []
+    for row in table:
+        if row["item"] in ("revenue", "net_income", "operating_cash_flow") and row["kind"] == filed.BLANKED:
+            given = filed._versions(filed._over_when_filed(filed._rows_of(facts, row["tag"], "USD"), accepted), accepted)
+            parts = {f"{start} to {end}": [(day, value) for day, value, _ in found if day <= row["date"]] for (start, end), found in given.items()
+                     if 355 <= (row["period_end"] - end).days <= 373 and 75 <= (end - start).days <= 290}
+            out.append({"company": PIECES[cik], "item": row["item"], "tag": row["tag"], "period_end": row["period_end"], "dated": row["date"], "versions": parts,
+                        "over_10_percent_apart": any(filed._far_apart(found[0][1], value) for found in parts.values() if found for _, value in found)})
+    return out
 
 
 def numbers_after(text: str, words: str, *, most: int = 4, within: int = 160) -> list[dict]:
@@ -173,7 +199,7 @@ def the_restated(facts_of, tables, disk: dict) -> list[dict]:
                         by_period[row["end"]].setdefault(row["accn"], (row["filed"], float(row["val"])))
                 for end, gave in sorted(by_period.items()):
                     ordered = sorted((day, value, accn) for accn, (day, value) in gave.items())
-                    row = next((one for one in tables(cik) if one["item"] == item and one["tag"] == tag and one["period_end"].isoformat() == end and one["kind"] != filed.TWELVE), None)
+                    row = next((one for one in tables(cik) if one["item"] == item and one["tag"] == tag and one["period_end"].isoformat() == end and one["kind"] in (filed.YEAR, filed.BALANCE)), None)
                     if len(ordered) > 1 and row and row["date"].isoformat() == ordered[0][0] and abs(ordered[1][1] - ordered[0][1]) > 0.01 * max(abs(ordered[0][1]), abs(ordered[1][1])):
                         found = found or {"cik": cik, "item": item, "tag": tag, "period_end": end, "first": ordered[0], "later": ordered[1], "table": row["value"]}
         if found:
@@ -240,7 +266,7 @@ def main() -> None:
         for index in make.INDEXES:
             frame = frames[index]["filed_figures"]
             mine = frame[(frame["filings"] == cik).to_numpy()]
-            if len(mine) and {tuple(row) for row in mine.drop(columns="filings").itertuples(index=False)} != {tuple(row[name] for name in filed.COLUMNS if name != "filings") for row in tables(cik)}:
+            if len(mine) and as_set(mine.drop(columns="filings").to_dict("records")) != as_set(filed.table_rows(facts_of(cik), held[cik][1])):
                 not_in_the_table.append((index, cik))
 
     part_b = []
@@ -264,7 +290,7 @@ def main() -> None:
     part_c = {}
     for cik, change in (("0000096223", date(2018, 11, 30)), ("0000079958", date(2016, 1, 3))):
         rows = [row for row in tables(cik) if row["item"] == "net_income" and row["tag"] == "NetIncomeLoss" and -400 <= (row["period_end"] - change).days <= 730]
-        part_c[cik] = [{"period_end": row["period_end"].isoformat(), "kind": row["kind"], "value": row["value"], "dated": row["date"].isoformat()} for row in rows]
+        part_c[cik] = [{"period_end": row["period_end"].isoformat(), "kind": row["kind"], "value": None if row["kind"] == filed.BLANKED else row["value"], "dated": row["date"].isoformat()} for row in rows]
 
     part_d = []
     companies = set(NAMED["a ticker that changed company"])
@@ -286,10 +312,11 @@ def main() -> None:
             case[f"{which}_report"] = read_a_report(by_accn[accn], [{"item": case["item"], "tag": case["tag"], "value": value, "dated": day}])[0]
 
     where = Counter(one["where"] for report in part_a for one in report["figures"])
-    result = {"what": "a sample of figures held to the filings themselves; the method, the sample and the pass rule are the script's own text", "no_return_read": True, "seed": SEED,
+    result = {"what": "a sample of figures held to the filings themselves; the method, the sample and the pass rule are the script's own text", "the_method": __doc__, "no_return_read": True, "seed": SEED,
               "not_the_same_rows_as_the_table_on_disk": not_in_the_table, "a_annual_reports": part_a, "a_where": dict(where), "b_twelve_months": part_b,
-              "b_equal": sum(one["equal"] for one in part_b), "c_changed_year_end": part_c, "d_ticker_that_changed_company": part_d, "e_restated": part_e}
-    print(results.write_new(RESULT, result, default=str).name, len(part_a), "reports", dict(where), "| twelve months", result["b_equal"], "of", len(part_b), "equal | rows not the table's", not_in_the_table)
+              "b_equal": sum(one["equal"] for one in part_b), "b_values_equal": sum(abs(one["table"] - one["filings"]) < 0.5 for one in part_b),
+              "b_blank_for_two_bases": [one for cik in PIECES for one in the_blanked(cik, *held[cik], tables(cik))], "c_changed_year_end": part_c, "d_ticker_that_changed_company": part_d, "e_restated": part_e}
+    print(results.write_new(RESULT, result, default=str).name, len(part_a), "reports", dict(where), "| twelve months", result["b_equal"], "of", len(part_b), "equal,", result["b_values_equal"], "in value,", len(result["b_blank_for_two_bases"]), "blank | rows not the table's", not_in_the_table)
 
 
 if __name__ == "__main__":

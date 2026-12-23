@@ -18,7 +18,13 @@ EVERY DIFFERENCE IS PUT DOWN TO A RULE BY CODE, or is unexplained:
                first filed: a quarter was restated or reclassified before the year was filed
   none there   flows alone: the table has no twelve months to that day. Rule 2 makes them from a year and parts of years under one
                tag, never from four quarters. Counted and listed, not failed
+AND TWO MORE since the owner's rulings of 24 Dec 2026 on report 02b, Section 5, written here before the new table was made:
+  two bases    flows alone: the table's twelve months to that day are blank, their pieces being on two bases. Never "the same"
+  a period not over   the engine's value, or one of its four quarters, is of a period that ends after the day it was filed. The engine
+               reads such a fact and the table does not
 THE PASS RULE: nothing is unexplained. The rule 2 ones are counted by size, and the ten largest are printed to be read.
+
+The run of 23 Dec, on the table before those rulings, is results/filed_check_engine_run1.json.
 
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_check_engine
 """
@@ -58,8 +64,10 @@ def the_tables_row(rows: list[dict], item: str, end: date, kinds: set) -> dict |
     """The row for one period end under the first tag on the item's list that has one, then its made figures."""
     there = {}
     for row in rows:
-        if row["period_end"] == end and row["kind"] in kinds and (row["tag"] not in there or row["date"] < there[row["tag"]]["date"]):
-            there[row["tag"]] = row
+        if row["period_end"] == end and row["kind"] in kinds:
+            place = (row["kind"] == filed.BLANKED, row["date"])                                      # a blanked one only where the tag has no other
+            if row["tag"] not in there or place < (there[row["tag"]]["kind"] == filed.BLANKED, there[row["tag"]]["date"]):
+                there[row["tag"]] = row
     return next((there[tag] for tag in filed.ITEMS[item].tags + filed.ITEMS[item].made if tag in there), None)
 
 
@@ -67,10 +75,12 @@ def in_other_money(gave: set) -> bool:
     return bool(gave) and all(taxonomy != "us-gaap" or unit not in ("USD", "shares") for taxonomy, _, unit in gave)
 
 
-def judge_balance(row: dict | None, value: float, day: date, gave: set, accepted_late: bool) -> str:
-    """What a balance's comparison comes to."""
+def judge_balance(row: dict | None, value: float, day: date, gave: set, accepted_late: bool, end: date | None = None) -> str:
+    """What a balance's comparison comes to. `end`: the last day of the engine's period."""
     if row is not None and row["value"] == value and row["date"] == day:
         return "the same"
+    if end is not None and end > day:
+        return "a period not over"
     if in_other_money(gave):
         return "rule 8"
     if row is None:
@@ -80,12 +90,17 @@ def judge_balance(row: dict | None, value: float, day: date, gave: set, accepted
     return "rule 1" if row["value"] == value and row["date"] > day and accepted_late else "unexplained"
 
 
-def judge_flow(row: dict | None, total: float, gave: list[set]) -> str:
-    """What four quarters against twelve months come to. `gave`: the tags that gave each quarter."""
+def judge_flow(row: dict | None, total: float, gave: list[set], early: bool = False) -> str:
+    """What four quarters against twelve months come to. `gave`: the tags that gave each quarter. `early`: one of the quarters ends
+    after the day it was filed."""
     if row is None:
         return "the table has none"
+    if row.get("kind") == filed.BLANKED:
+        return "two bases"
     if abs(row["value"] - total) <= SAME * max(abs(total), abs(row["value"])):
         return "the same"
+    if early:
+        return "a period not over"
     if any(in_other_money(one) for one in gave):
         return "rule 8"
     if any(row["tag"] not in {tag for _, tag, _ in one} for one in gave):
@@ -111,7 +126,7 @@ def one_set(parts: tuple) -> list[tuple]:
             if end < SINCE or day > FILED_BY:
                 continue
             row, gave = the_tables_row(ours[item], item, end, {filed.BALANCE}), tags_that_gave(facts, metric, one["end"], float(one["value"]), one["filed"])
-            verdict = judge_balance(row, float(one["value"]), day, gave, late)
+            verdict = judge_balance(row, float(one["value"]), day, gave, late, end)
             if row is None and verdict == "unexplained" and not {tag for _, tag, _ in gave} & set(filed.ITEMS[item].tags):
                 verdict = "item list"                                       # a tag that was dropped, with nothing to make the figure from
             out.append((item, verdict, name, one["end"], float(one["value"]), row and row["value"], row and row["tag"], sorted(tag for _, tag, _ in gave)))
@@ -129,8 +144,9 @@ def one_set(parts: tuple) -> list[tuple]:
                 continue
             total = sum(float(one["value"]) for one in four)
             gave = [tags_that_gave(facts, item, one["end"], float(one["value"]), one["filed"]) for one in four]
-            row = the_tables_row(ours[item], item, end, {filed.TWELVE, filed.YEAR})
-            out.append((item, judge_flow(row, total, gave), name, end.isoformat(), total, row and row["value"], row and row["tag"], sorted({tag for one in gave for _, tag, _ in one})))
+            row = the_tables_row(ours[item], item, end, {filed.TWELVE, filed.YEAR, filed.BLANKED})
+            early = any(one["end"] > one["filed"] for one in four)
+            out.append((item, judge_flow(row, total, gave, early), name, end.isoformat(), total, row and row["value"], row and row["tag"], sorted({tag for one in gave for _, tag, _ in one})))
     return out
 
 
@@ -150,7 +166,7 @@ def main() -> None:
             for key in settings.members[month.label]:
                 sets.add(tuple(numbers.filings_for(key, month.as_of, month.entry, source.today, source.earlier, source.carried)))
     asked = sorted((parts for parts in sets if parts), key=filed.name_of)
-    with ProcessPoolExecutor(cover.WORKERS, initializer=cover.start_worker) as pool:
+    with ProcessPoolExecutor(make.WORKERS, initializer=cover.start_worker) as pool:
         rows = [row for found in pool.map(one_set, asked, chunksize=8) for row in found]
     count = defaultdict(Counter)
     for row in rows:
@@ -159,7 +175,7 @@ def main() -> None:
     unexplained = [dict(zip(names, row)) for row in rows if row[1] == "unexplained"]
     apart = sorted((row for row in rows if row[1] == "rule 2"), key=lambda row: -abs(row[4] - row[5]) / max(abs(row[4]), abs(row[5])))
     sizes = Counter(next(word for line, word in ((0.02, "1% to 2%"), (0.10, "2% to 10%"), (9e9, "over 10%")) if abs(row[4] - row[5]) / max(abs(row[4]), abs(row[5])) <= line) for row in apart)
-    result = {"what": "the items shared with one.pit, value by value; the method is the script's own text", "no_return_read": True, "sets_of_filings": len(asked),
+    result = {"what": "the items shared with one.pit, value by value; the method is the script's own text", "the_method": __doc__, "no_return_read": True, "sets_of_filings": len(asked),
               "compared": len(rows), "passes": not unexplained, "by_item": {item: dict(found) for item, found in count.items()}, "unexplained": unexplained[:400],
               "rule_2_by_size": dict(sizes), "rule_2_largest": [dict(zip(names, row)) for row in apart[:10]],
               "flows_the_table_lacks": [dict(zip(names, row)) for row in rows if row[1] == "the table has none"][:100]}

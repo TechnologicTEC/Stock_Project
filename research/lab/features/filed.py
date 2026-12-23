@@ -16,6 +16,7 @@ THE COLUMNS OF `figures`
   period_end          the last day of its period, and before_period_end the other's
   known_on            the day it became public
   stands_in           True where no current revenue can be made and the last full year is used in its place
+  may_be_zero         True for a blank that a feature may read as zero, if its registered definition says so (below)
 
 WHAT IT FOLLOWS. The first tag with a figure in date is used (rule 3), and a figure made from two others only where no tag has one,
 at the newest period that both have (rule 9). A figure whose period ended more than 200 days before is blank, and a feature may
@@ -23,8 +24,14 @@ ask for less. ONE EXCEPTION: where no tag gives a current revenue, the last full
 (rule 6), and gross profit may then take the cost of revenue of that same year. A name's filings are those of the company it was
 that month. Everything comes through `view.table`, so nothing filed after the view's day is in it.
 
-A BLANK IS NOT A ZERO (rule 7). To take one item from another in a feature of your own, use only the names whose two `period_end`
-are the same day.
+TWO BASES (the owner, 24 Dec 2026). Twelve months whose pieces are on two bases are blank, and nothing else fills them: no later tag
+and no older period. Revenue alone may then use its last full year, from the same tag (`stands_in`); gross profit does not follow it.
+
+A BLANK IS NOT A ZERO (rule 7). A feature may read one as zero only where `may_be_zero` is True, and only if its registered
+definition says so. It is True where the same company's operating cash flow is there and, by the view's day, no figure other than
+zero had been filed for the line, under any tag it has or had, for a period that ended in the twelve months of that cash flow.
+The zero is then for that cash flow's own `period_end`. To take one item from another in a feature of your own, use only the names
+whose two `period_end` are the same day.
 """
 from __future__ import annotations
 
@@ -34,10 +41,11 @@ import numpy as np
 import pandas as pd
 
 from research.lab import filed_figures
-from research.lab.filed_figures import ITEMS, YEAR
+from research.lab.filed_figures import BLANKED, ITEMS, MARK, YEAR
 
 MAX_AGE, STAND_IN_AGE = 200, 400
-COLUMNS = ("value", "before", "tag", "period_end", "before_period_end", "known_on", "stands_in")
+CASH_FLOW, A_YEAR_OF_DAYS = "operating_cash_flow", 365
+COLUMNS = ("value", "before", "tag", "period_end", "before_period_end", "known_on", "stands_in", "may_be_zero")
 A_YEAR, NEAR_A_YEAR = 364, 9                              # days between two periods a year apart, and how far off they may be
 
 
@@ -71,16 +79,17 @@ def _whose(view) -> dict:
     return dict(zip(today["key"].astype(str), today["filings"].astype(str)))
 
 
-def _by_item(view) -> dict:
-    """{item: its rows of the names of the month}, each with its age in days and its place in the item's order."""
-    def build() -> dict:
+def _by_item(view) -> tuple[dict, dict]:
+    """({item: the figures of the names of the month}, {item: their marks}), each row with its age in days."""
+    def build() -> tuple[dict, dict]:
         table = view.table("filed_figures")
         table = table[table["filings"].isin(set(_whose(view).values())).to_numpy()]
         table = pd.DataFrame({"known": np.array(table["date"], dtype="datetime64[D]"), "end": np.array(table["period_end"], dtype="datetime64[D]"),
                               **{name: table[name].astype(object).to_numpy() for name in ("filings", "item", "tag", "kind")},
                               "value": table["value"].to_numpy(dtype=float)})
         table["age"] = (np.datetime64(view.as_of, "D") - table["end"].to_numpy().astype("datetime64[D]")).astype(int)
-        return {item: rows.reset_index(drop=True) for item, rows in table.groupby("item", sort=False)}
+        marked = (table["kind"] == MARK).to_numpy()
+        return tuple({item: rows.reset_index(drop=True) for item, rows in some.groupby("item", sort=False)} for some in (table[~marked], table[marked]))
 
     return view.remember("filed figures by item", build)
 
@@ -90,32 +99,58 @@ def _placed(rows: pd.DataFrame, item: str) -> pd.DataFrame:
     spec = ITEMS[item]
     group = {tag: k for k, tag in enumerate(spec.tags)} | {tag: len(spec.tags) for tag in spec.made}
     rank = {tag: 0 for tag in spec.tags} | {tag: k for k, tag in enumerate(spec.made)}
-    return rows.assign(group=rows["tag"].map(group), rank=rows["tag"].map(rank), made_up=(rows["kind"] != YEAR).astype(int), newness=-rows["age"])
+    return rows.assign(group=rows["tag"].map(group), rank=rows["tag"].map(rank), made_up=(rows["kind"] != YEAR).astype(int), newness=-rows["age"],
+                       blanked=(rows["kind"] == BLANKED).astype(int))
 
 
 def _first(rows: pd.DataFrame) -> pd.DataFrame:
-    """One row for each set of filings: the first tag that has one, at its newest period, as first made public."""
-    order = rows.sort_values(["filings", "group", "newness", "rank", "known", "made_up"], ascending=[True, True, False, True, True, True], kind="mergesort")
+    """One row for each set of filings: the first tag that has one, at its newest period, as first made public. A row blanked for
+    two bases takes its tag's place like any other, unless the same tag has a figure for the same period."""
+    order = rows.sort_values(["filings", "group", "newness", "rank", "blanked", "known", "made_up"], ascending=[True, True, False, True, True, True, True], kind="mergesort")
     return order.drop_duplicates("filings")
 
 
 def _figures(view, item: str, max_age: int) -> pd.DataFrame:
-    by_item, whose = _by_item(view), _whose(view)
-    if item not in by_item:
-        return pd.DataFrame({name: pd.Series(False if name == "stands_in" else None, index=view.keys(), dtype=bool if name == "stands_in" else object)
-                             for name in COLUMNS}).astype({"value": float, "before": float})
-    rows = _placed(by_item[item], item)
+    figures_, marks = _by_item(view)
+    whose = _whose(view)
+    if item not in figures_:
+        nothing = pd.DataFrame({name: pd.Series(None, index=view.keys(), dtype=object) for name in COLUMNS})
+        nothing = nothing.assign(stands_in=False, may_be_zero=False).astype({"value": float, "before": float})
+        return nothing.assign(may_be_zero=_may_be_zero(view, item, nothing, marks.get(item), set(), max_age))
+    rows = _placed(figures_[item], item)
     chosen = _first(rows[rows["age"] <= max_age]).assign(stands_in=False)
+    blanked = chosen[chosen["blanked"] == 1]
+    chosen = chosen[chosen["blanked"] == 0]
     if item in ("revenue", "gross_profit"):
         has_current = set(rows.loc[rows["age"] <= MAX_AGE, "filings"])
-        older = rows[(rows["kind"] == YEAR) & (rows["age"] <= STAND_IN_AGE) & ~rows["filings"].isin(has_current)]
+        years = rows[(rows["kind"] == YEAR) & (rows["age"] <= STAND_IN_AGE)]
+        older = years[~years["filings"].isin(has_current)]
         if item == "gross_profit":
-            older = _of_the_year_that_stands_in(older, by_item.get("revenue"))
+            older = _of_the_year_that_stands_in(older, figures_.get("revenue"))
+        else:                                                               # a blanked revenue: its last full year, from the same tag
+            older = pd.concat([older, years.merge(blanked[["filings", "tag"]], on=["filings", "tag"])])
         chosen = pd.concat([chosen, _first(older).assign(stands_in=True)])
     chosen = _with_the_year_before(chosen, rows)
-    if ITEMS[item].unit == "shares":
-        return _on_the_days_basis(view, chosen, rows, whose)
-    return _laid_out(view, chosen, whose)
+    out = _on_the_days_basis(view, chosen, rows, whose) if ITEMS[item].unit == "shares" else _laid_out(view, chosen, whose)
+    return out.assign(may_be_zero=_may_be_zero(view, item, out, marks.get(item), set(blanked["filings"]), max_age))
+
+
+def _may_be_zero(view, item: str, out: pd.DataFrame, marks: pd.DataFrame | None, blanked: set, max_age: int) -> list[bool]:
+    """Rule 7 and the marks: a blank, not one blanked for two bases, of a company whose operating cash flow is there, and for which no
+    figure other than zero was public on the day for a period that ended in the twelve months of that cash flow."""
+    if item == CASH_FLOW:
+        return [False] * len(out)
+    whose, cash = _whose(view), figures(view, CASH_FLOW, max_age=max_age)
+    ends = {} if marks is None else {of: rows.to_numpy().astype("datetime64[D]") for of, rows in marks.groupby("filings", sort=False)["end"]}
+    said = []
+    for key in out.index:
+        of, until = whose.get(key), cash.at[key, "period_end"]
+        if of is None or pd.isna(until) or of in blanked or pd.notna(out.at[key, "value"]):
+            said.append(False)
+            continue
+        before = (np.datetime64(until, "D") - ends.get(of, np.array([], dtype="datetime64[D]"))).astype(int)
+        said.append(not ((before >= 0) & (before < A_YEAR_OF_DAYS)).any())
+    return said
 
 
 def _of_the_year_that_stands_in(made: pd.DataFrame, revenue: pd.DataFrame | None) -> pd.DataFrame:
@@ -131,10 +166,11 @@ def _of_the_year_that_stands_in(made: pd.DataFrame, revenue: pd.DataFrame | None
 
 def _with_the_year_before(chosen: pd.DataFrame, rows: pd.DataFrame) -> pd.DataFrame:
     """Rule 4: the same tag's figure for the period that ended a year before, nearest to 365 days."""
-    pairs = chosen[["filings", "tag", "end"]].merge(rows[["filings", "tag", "end", "value", "known", "made_up"]], on=["filings", "tag"], suffixes=("", "_before"))
+    pairs = chosen[["filings", "tag", "end"]].merge(rows[["filings", "tag", "end", "value", "known", "made_up", "blanked"]], on=["filings", "tag"], suffixes=("", "_before"))
     apart = (pairs["end"] - pairs["end_before"]).dt.days
     pairs = pairs.assign(off=(apart - 365).abs())[(apart - A_YEAR).abs() <= NEAR_A_YEAR]
-    pairs = pairs.sort_values(["filings", "off", "known", "made_up"], kind="mergesort").drop_duplicates("filings")
+    pairs = pairs.sort_values(["filings", "off", "blanked", "known", "made_up"], kind="mergesort").drop_duplicates("filings")
+    pairs = pairs[pairs["blanked"] == 0]                                                               # blanked then: blank, and no other period for it
     return chosen.merge(pairs[["filings", "value", "end_before"]].rename(columns={"value": "before"}), on="filings", how="left")
 
 
@@ -150,7 +186,7 @@ def _laid_out(view, chosen: pd.DataFrame, whose: dict) -> pd.DataFrame:
     for name, column in (("period_end", "end"), ("before_period_end", "end_before"), ("known_on", "known")):
         out[name] = pd.Series([_day(when) for when in got[column]], index=out.index, dtype=object)
     out["stands_in"] = [flag is True or flag is np.True_ for flag in got["stands_in"].astype(object)]
-    return out[list(COLUMNS)]
+    return out
 
 
 def _on_the_days_basis(view, chosen: pd.DataFrame, rows: pd.DataFrame, whose: dict) -> pd.DataFrame:

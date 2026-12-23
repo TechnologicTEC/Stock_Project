@@ -94,12 +94,71 @@ def test_an_older_period_from_the_first_tag_is_seen():
 
 
 def test_a_blank_whose_line_was_filed_under_a_dropped_tag_is_seen():
-    options = facts(ProceedsFromStockOptionsExercised=flow([("2021-01-01", "2021-12-31", 3.0, "2022-02-20")]))
-    nothing = facts(ProceedsFromStockOptionsExercised=flow([("2021-01-01", "2021-12-31", 0.0, "2022-02-20")]))
+    options = two_ways.not_zero(facts(ProceedsFromStockOptionsExercised=flow([("2021-01-01", "2021-12-31", 3.0, "2022-02-20")])))
+    nothing = two_ways.not_zero(facts(ProceedsFromStockOptionsExercised=flow([("2021-01-01", "2021-12-31", 0.0, "2022-02-20")])))
 
     assert two_ways.filed_but_blank(options, "shares_sold", D("2022-05-31"), D("2021-12-31"))
     assert not two_ways.filed_but_blank(nothing, "shares_sold", D("2022-05-31"), D("2021-12-31"))
     assert not two_ways.filed_but_blank(options, "shares_sold", D("2022-05-31"), D("2020-12-31"))
+    assert not two_ways.filed_but_blank(options, "shares_sold", D("2022-02-19"), D("2021-12-31"))                  # not public yet
+
+
+# --- check 1 on the rulings of 24 Dec 2026 --------------------------------------------------------------
+
+def three(again=None, again_on="2022-05-01"):
+    """TWO_YEARS, with the first quarter of 2021 given again at another value."""
+    return flow(TWO_YEARS + ([("2021-01-01", "2021-03-31", again, again_on)] if again is not None else []))
+
+
+def test_the_second_way_blanks_two_bases_by_the_figures_own_day_and_without_the_rulings_it_does_not():
+    when = D("2022-05-31")
+    far, late, near = (facts(NetIncomeLoss=three(*again), ProfitLoss=flow(TWO_YEARS)) for again in ((5.0,), (5.0, "2022-05-02"), (18.0,)))
+
+    assert two_ways.second_way(two_ways.second_reading(far), "net_income", when) is None
+    assert two_ways.is_blanked(two_ways.second_reading(far), "net_income", when)
+    for other in (late, near):
+        assert two_ways.second_way(two_ways.second_reading(other), "net_income", when)[:3] == ("NetIncomeLoss", D("2022-03-31"), 106.0)
+    assert two_ways.second_way(two_ways.second_reading(far, points=False), "net_income", when)[2] == 106.0
+
+
+def test_the_second_way_lets_a_blanked_revenue_alone_have_its_last_year():
+    cost = flow([(start, end, val / 2, day) for start, end, val, day in TWO_YEARS])
+    reading = two_ways.second_reading(facts(Revenues=three(5.0), SalesRevenueNet=flow(TWO_YEARS), CostOfRevenue=cost))
+
+    assert two_ways.second_way(reading, "revenue", D("2022-05-31")) == ("Revenues", D("2021-12-31"), 100.0, True)
+    assert two_ways.second_way(reading, "gross_profit", D("2022-05-31")) is None
+
+
+def test_the_second_way_reads_no_period_that_was_not_over():
+    rows = facts(Assets=[balance("2021-09-30", 1.0, "2021-08-09"), balance("2021-09-30", 2.0, "2021-11-05")])
+
+    assert two_ways.second_way(two_ways.second_reading(rows), "assets", D("2021-12-31"))[2] == 2.0
+    assert two_ways.second_way(two_ways.second_reading(rows, points=False), "assets", D("2021-12-31"))[2] == 1.0
+
+
+def test_the_second_way_says_where_there_was_no_second_version():
+    when = D("2022-05-31")
+
+    assert two_ways.no_second_version(two_ways.second_reading(facts(NetIncomeLoss=three())), "net_income", when)
+    assert not two_ways.no_second_version(two_ways.second_reading(facts(NetIncomeLoss=three(20.0))), "net_income", when)
+    assert not two_ways.no_second_version(two_ways.second_reading(facts(NetIncomeLoss=flow(TWO_YEARS[:2]))), "net_income", when)      # a year as filed
+
+
+def test_the_second_way_says_which_blank_may_be_a_zero():
+    cash, line = "NetCashProvidedByUsedInOperatingActivities", "PaymentsForRepurchaseOfCommonStock"
+    said = []
+    for lines in ({cash: flow(TWO_YEARS)}, {line: three(5.0), cash: flow(TWO_YEARS)}, {line: flow(TWO_YEARS[1:2]), cash: flow(TWO_YEARS)}, {}):
+        found = facts(**lines)
+        said.append(two_ways.may_be_zero(two_ways.second_reading(found), two_ways.not_zero(found), "buybacks", D("2022-05-31")))
+
+    assert said == [True, False, False, False]
+
+
+def test_the_maker_counts_by_item_what_was_put_together_blanked_and_had_no_second_version():
+    counted = [make.by_item(filed.figures_of(facts(NetIncomeLoss=rows), {}))["net_income"] for rows in (three(), three(20.0), three(5.0))]
+
+    assert counted == [{"put together": 1, "no second version": 1, "blank for two bases": 0}, {"put together": 1, "no second version": 0, "blank for two bases": 0},
+                       {"put together": 1, "no second version": 0, "blank for two bases": 1}]
 
 
 # --- check 2: one.pit ---------------------------------------------------------------------------------
@@ -130,6 +189,27 @@ def test_four_quarters_that_do_not_add_up_are_put_down_to_the_tag_or_to_the_quar
     assert engine.judge_flow(None, 110.0, [own] * 4) == "the table has none"
 
 
+def test_a_blanked_flow_and_a_period_not_over_are_put_down_to_the_rulings_that_made_them():
+    own, row = {("us-gaap", "NetIncomeLoss", "USD")}, {"tag": "NetIncomeLoss", "value": 100.0}
+    blanked = {"tag": "NetIncomeLoss", "value": float("nan"), "kind": filed.BLANKED}
+
+    assert engine.judge_flow(blanked, 110.0, [own] * 4) == "two bases"
+    assert engine.judge_flow(row, 110.0, [own] * 4, early=True) == "a period not over" and engine.judge_flow(row, 100.0, [own] * 4, early=True) == "the same"
+    assert engine.judge_balance(ROW, 6.0, D("2021-09-29"), GAVE, False, end=D("2021-09-30")) == "a period not over"
+    assert engine.judge_balance(ROW, 6.0, D("2021-09-30"), GAVE, False, end=D("2021-09-30")) == "unexplained"
+
+
+def test_the_tables_row_for_a_day_is_the_blanked_one_unless_the_tag_has_a_year_there():
+    end = D("2022-03-31")
+    blanked = {"item": "net_income", "tag": "NetIncomeLoss", "period_end": end, "kind": filed.BLANKED, "date": D("2022-05-01"), "value": float("nan")}
+    later_tag = {**blanked, "tag": "ProfitLoss", "kind": filed.TWELVE, "value": 5.0}
+    whole = {**blanked, "kind": filed.YEAR, "value": 7.0, "date": D("2022-05-20")}
+    kinds = {filed.TWELVE, filed.YEAR, filed.BLANKED}
+
+    assert engine.the_tables_row([later_tag, blanked], "net_income", end, kinds) is blanked
+    assert engine.the_tables_row([later_tag, blanked, whole], "net_income", end, kinds) is whole
+
+
 # --- check 3: the filings -----------------------------------------------------------------------------
 
 TEXT = "Total assets $ 1,234.5 $ 1,100.0 Total liabilities 900.0 The Company held total assets of 12 billion. Net income (loss) $ (56.1) 40.2"
@@ -149,6 +229,21 @@ def test_a_figure_is_found_only_as_printed_and_only_beside_its_own_words(value, 
 
 def test_a_loss_printed_in_brackets_is_found():
     assert filings.where_printed(-56.1e6, filings.numbers_after(TEXT, filings.WORDS["net_income"]), 1e6)[0] == "printed first"
+
+
+def test_two_sets_of_rows_are_the_same_with_their_blanks_and_differ_by_one_value():
+    row = {"date": D("2022-05-01"), "item": "net_income", "tag": "NetIncomeLoss", "period_end": D("2022-03-31"), "kind": filed.BLANKED, "value": float("nan")}
+
+    assert filings.as_set([row]) == filings.as_set([{**row, "value": float("nan")}])
+    assert filings.as_set([row]) != filings.as_set([{**row, "value": 5.0}])
+
+
+def test_a_blank_of_the_sample_is_listed_with_the_versions_public_by_its_day():
+    cik = next(iter(filings.PIECES))
+    listed = [filings.the_blanked(cik, facts(NetIncomeLoss=rows), {}, filed.figures_of(facts(NetIncomeLoss=rows), {})) for rows in (three(5.0) + three(1.0, "2022-06-01")[-1:], three(20.0))]
+
+    assert listed[1] == [] and len(listed[0]) == 1 and listed[0][0]["over_10_percent_apart"]
+    assert listed[0][0]["versions"] == {"2021-01-01 to 2021-03-31": [(D("2021-05-01"), 20.0), (D("2022-05-01"), 5.0)]}
 
 
 def test_every_item_of_the_sample_has_its_words_and_every_company_a_group():

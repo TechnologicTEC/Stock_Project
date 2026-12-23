@@ -305,6 +305,21 @@ def test_the_skill_says_when_a_report_gives_each_tags_share_and_that_the_control
     assert "a blank is not a zero" in table.lower() and "four controls" in table and "fourth quarter" in table
 
 
+def test_the_skill_says_what_the_rulings_on_the_filed_figures_ask_of_an_entry():
+    """The owner, 24 Dec 2026, on report 02b, Section 5: points 1, 3 and 4, and gross profit's thinner years."""
+    from research.lab.features import filed
+
+    paragraphs = [" ".join(part.split()) for part in _handed().split("\n\n")]
+    bank = next(part for part in paragraphs if "bank's revenue" in part.lower())
+    assert "before its interest cost" in bank and "says what it does with banks" in bank
+    zero = next(part for part in paragraphs if part.startswith("**A blank is not a zero.**"))
+    assert "may_be_zero" in filed.COLUMNS and "may_be_zero is True" in zero and "only if the registered definition says so" in zero
+    bases = next(part for part in paragraphs if part.startswith("**Two bases.**"))
+    assert "over 10%" in bases and "no later tag" in bases and "Revenue alone" in bases
+    gross = next(part for part in paragraphs if "gross_profit gives its coverage by year" in part)
+    assert "2016 to 2018" in gross
+
+
 def test_the_filed_figures_the_table_names_are_the_ones_the_engine_gives():
     from engine.data_sources import edgar_fundamentals
 

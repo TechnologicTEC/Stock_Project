@@ -138,7 +138,7 @@ cut off at the as-of day, the day before the month is entered.
 | Closes | yes | `one.prices["close"]`: split-adjusted, with no dividends, from 4 January 2016 and only since the name's last cut |
 | The newest close as traded | yes | `one.raw_close` |
 | Splits | yes | `one.splits`: (first day on the new basis, factor) |
-| Company numbers, by the day each became public | if asked for (step 6) | `filed.figures(view, "net_income")`, from `research.lab.features import filed`: a row a name, with value, before (a year earlier, under the same tag), tag, period_end and stands_in. 40 items, below. It reads `view.table("filed_figures")` and `view.table("filed_for")`; do not read them yourself. **Use this for a new entry** |
+| Company numbers, by the day each became public | if asked for (step 6) | `filed.figures(view, "net_income")`, from `research.lab.features import filed`: a row a name, with value, before (a year earlier, under the same tag), tag, period_end, stands_in and may_be_zero. 40 items, below. It reads `view.table("filed_figures")` and `view.table("filed_for")`; do not read them yourself. **Use this for a new entry** |
 | Market caps | if asked for (step 6) | `filed.market_caps(view)`, from `view.table("market_caps")`: the lab's own. January 2016 has none |
 | The engine's filed figures | yes | `one.pit`, as first filed, by the day filed: revenue, gross_profit, net_income, eps_diluted, equity, assets, liabilities, long_term_debt, shares. `{}` where the lab has no filings. Single quarters, most often with no fourth: four of them added up are not a year |
 | Which company it is | yes | `one.cik`, `one.key`, `one.ticker`, `one.as_of`, `one.notes` |
@@ -170,12 +170,27 @@ research.lab.filed_figures.ITEMS.
 
 **A blank is not a zero.** A figure is blank when its period ended over 200 days
 before the as-of day; ask for less with max_age. A blank "no buyback line" may be
-read as zero only if the registered definition says so, and only where the same
-company's operating_cash_flow is there for the same period_end. To take one item
-from another, use only names whose two period_end are the same day. Revenue alone
-falls back to the last full year, up to 400 days old, marked stands_in.
-Banks and property companies have no gross profit and no current assets: the
-definition says what the entry does with them.
+read as zero only if the registered definition says so, and only where
+may_be_zero is True: the company's operating_cash_flow is there, and by that day
+nothing but zero had been filed for the line in its twelve months. The zero is for
+that cash flow's period_end. To take one item from another, use only names whose
+two period_end are the same day. Revenue alone falls back to the last full year,
+up to 400 days old, marked stands_in. Banks and property companies have no gross
+profit and no current assets: the definition says what the entry does with them.
+
+**Two bases.** Twelve months are the year, plus the year to date, less the same
+part of the year before. Where that earlier part had been filed again, by the
+figure's day, at a value over 10% from the first, the figure is blank: no later tag
+and no older period fills it. Revenue alone may then use its last full year, from
+the same tag. Where the earlier part was not filed again there is nothing to
+compare, and a wrong figure can stand: a known limit.
+
+**A bank's revenue is before its interest cost.** Most come from the tag
+`Revenues`, which is larger than the "total revenue" the bank prints and moves
+with interest rates. An entry that uses revenue says what it does with banks.
+
+An entry that uses gross_profit gives its coverage by year: it is thinner in 2016
+to 2018.
 
 Ten items come from tags that do not all mean the same. The first with a figure
 in date is used, and the row's tag says which:

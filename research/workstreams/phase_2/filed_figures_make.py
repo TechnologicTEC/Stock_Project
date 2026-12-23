@@ -3,7 +3,7 @@ MAKES THE LAB'S TABLE OF FILED FIGURES, once, for both indexes (research/plans/f
 RETURN IS READ, NO CALL IS MADE. It writes, through the results door, so nothing is ever written over:
 
   panels/phase2/filed_figures_<index>.parquet   every figure of every set of filings that stands for a member (research.lab
-                                                .filed_figures.figures_of), dated the day it became public
+                                                .filed_figures.table_rows), dated the day it became public, and the marks
   panels/phase2/filed_for_<index>.parquet       whose filings stand for each member in each month of the membership table, the
                                                 months after May 2024 too: they are inputs, and the lockbox is on returns
   results/filed_figures.json                    the record that names the four files by their hashes, which the lab's settings
@@ -14,9 +14,13 @@ Market caps need no file: they are read from the universe table, held already by
 COUNTED IN THE RECORD, each one a thing the rules settle without saying so. None stops the run:
   - reports with an acceptance time, and how many were accepted after the day they are dated as filed;
   - periods for which two different values became public on the same day: the first in SEC's order is kept;
-  - figures whose period ends after the day they became public: a mistake in the filing;
+  - facts whose period ends after the day they became public, a mistake in the filing: not read (the owner, 24 Dec 2026);
   - member months with no company number, or whose companies have no facts file;
-  - facts from transition reports (10-KT, 10-QT), which are not among the forms read.
+  - facts from transition reports (10-KT, 10-QT), which are not among the forms read: a known limit (his word that day);
+  - by item, the twelve months put together from three pieces, how many of them are blank for two bases, and for how many the part of
+    the year before had not been given again by the figure's day, so that there was nothing to compare (a known limit).
+
+MADE AGAIN on 24 Dec 2026, after his rulings on report 02b, Section 5. The files and the record of 23 Dec are kept as `_run1`.
 
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_figures_make
 """
@@ -31,6 +35,7 @@ from research.lab import filed_figures as filed
 from research.workstreams.phase_2 import filings_coverage as cover
 
 INDEXES = ("sp500", "sp400")
+WORKERS = 8                                                # each reads one set of filings at a time, in about 0.1 GB
 
 
 def accepted_days(cik: str) -> dict:
@@ -86,15 +91,27 @@ def one_set(parts: tuple) -> tuple[list[tuple], dict]:
             rows = filed._rows_of(facts, tag, item.unit)
             reports.update({row["accn"]: date.fromisoformat(row["filed"]) for row in rows})
             counts["periods with two values on one day"] += two_values_on_one_day(rows, accepted, flow=item.flow)
+            counts["facts whose period ends after they became public, not read"] += len(rows) - len(filed._over_when_filed(rows, accepted))
             taxonomy, name = tag.split(":") if ":" in tag else ("us-gaap", tag)
             every = facts["facts"].get(taxonomy, {}).get(name, {}).get("units", {}).get(item.unit, [])
             counts["facts from transition reports, not read"] += sum((row.get("form") or "").split("/")[0] in ("10-KT", "10-QT") for row in every)
     counts["reports"] = len(reports)
     counts["reports with an acceptance time"] = sum(number in accepted for number in reports)
     counts["reports accepted after their filing day"] = sum(accepted[number] > day for number, day in reports.items() if number in accepted)
-    rows = filed.figures_of(facts, accepted)
-    counts["figures whose period ends after they became public"] = sum(row["period_end"] > row["date"] for row in rows)
-    return [tuple(row[name] for name in filed.COLUMNS if name != "filings") for row in rows], dict(counts)
+    counts["by item"] = by_item(filed.figures_of(facts, accepted))
+    return [tuple(row[name] for name in filed.COLUMNS if name != "filings") for row in filed.table_rows(facts, accepted)], dict(counts)
+
+
+def by_item(rows: list[dict]) -> dict:
+    """{item: how many twelve months were put together from three pieces, how many of them had no second version of the part of the year
+    before to compare, and how many are blank for two bases}."""
+    out = {name: {"put together": 0, "no second version": 0, "blank for two bases": 0} for name, item in filed.ITEMS.items() if item.flow}
+    for row in rows:
+        if row["kind"] in (filed.TWELVE, filed.BLANKED):
+            out[row["item"]]["put together"] += 1
+            out[row["item"]]["no second version"] += row["second_version"] is False
+            out[row["item"]]["blank for two bases"] += row["kind"] == filed.BLANKED
+    return out
 
 
 def main() -> None:
@@ -119,13 +136,13 @@ def main() -> None:
                     sets[index].add(parts)
         whose[index], member_months[index] = [(day, key, filed.name_of(parts)) for day, key, parts in rows if parts], rows
     asked = sorted(sets["sp500"] | sets["sp400"], key=filed.name_of)
-    with ProcessPoolExecutor(cover.WORKERS, initializer=cover.start_worker) as pool:
+    with ProcessPoolExecutor(WORKERS, initializer=cover.start_worker) as pool:
         found = dict(zip(asked, pool.map(one_set, asked, chunksize=8)))
 
     folder, record = paths.panels("phase2"), {feature_tables.FILED_FIGURES: {}, feature_tables.FILED_FOR: {}}
     kinds = {name: pd.CategoricalDtype(sorted(values)) for name, values in (
-        ("item", filed.ITEMS), ("kind", (filed.BALANCE, filed.TWELVE, filed.YEAR)),
-        ("tag", {tag for item in filed.ITEMS.values() for tag in item.tags + item.made}))}
+        ("item", filed.ITEMS), ("kind", (filed.BALANCE, filed.TWELVE, filed.YEAR, filed.BLANKED, filed.MARK)),
+        ("tag", {tag for item in filed.ITEMS.values() for tag in item.tags + item.made} | {tag for tags in filed.DROPPED.values() for tag in tags}))}
     counts = {}
     for index in INDEXES:
         mine = sorted(sets[index], key=filed.name_of)
@@ -138,15 +155,19 @@ def main() -> None:
             path = results.write_new_table(folder / f"{name}_{index}.parquet", table)
             record[name][index] = {"file": path.name, "sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "rows": len(table)}
         total: Counter = Counter()
+        items = {name: Counter() for name, item in filed.ITEMS.items() if item.flow}
         for parts in mine:
-            total.update(found[parts][1])
+            total.update({what: n for what, n in found[parts][1].items() if what != "by item"})
+            for name, n in found[parts][1].get("by item", {}).items():
+                items[name].update(n)
         no_facts = {parts for parts in mine if "no facts file" in found[parts][1]}
         counts[index] = {"sets of filings": len(mine), "member months": len(member_months[index]),
                          "member months with no company number": sum(not parts for _, _, parts in member_months[index]),
-                         "member months with no facts file": sum(parts in no_facts for _, _, parts in member_months[index]), **dict(sorted(total.items()))}
+                         "member months with no facts file": sum(parts in no_facts for _, _, parts in member_months[index]), **dict(sorted(total.items())),
+                         "rows by kind": {str(kind): int(n) for kind, n in frame["kind"].value_counts().items()}, "by item": {name: dict(n) for name, n in items.items()}}
     print(results.write_new(feature_tables.FILED_RESULT, {"what_it_is": __doc__, "no_return_read": True, **record, "counts": counts}).name)
     for index in INDEXES:
-        print(index, {name: record[name][index]["rows"] for name in record}, counts[index])
+        print(index, {name: record[name][index]["rows"] for name in record}, {what: n for what, n in counts[index].items() if what != "by item"})
 
 
 if __name__ == "__main__":
