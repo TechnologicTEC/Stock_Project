@@ -342,7 +342,9 @@ registered later is not in it, and there is no second combination.
    together any other way.
 7. evaluate writes the run's files itself, into
    research/workstreams/ws_XX/results/: its record before any return is
-   read (`<ENTRY-ID>_<index>_record1.json`), then its report
+   read (`<ENTRY-ID>_<index>_record1.json`), then its noise features' t
+   values (`<ENTRY-ID>_<index>_noise1.json`), from which every noise bar can
+   be made again (research.lab.noise_file.bars_again), then its report
    (`<ENTRY-ID>_<index>.json` and `.md`). harness.write refuses a new feature's
    report. Commit each run's files, unchanged, before the next index is
    run: the hook is the check. The harness refuses a working copy that is

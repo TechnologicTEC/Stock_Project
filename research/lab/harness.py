@@ -74,7 +74,7 @@ from typing import Callable
 import numpy as np
 import pandas as pd
 
-from research.lab import calendar, feature_tables, locks, placebo, registry, results, returns, stats, working_copy
+from research.lab import calendar, feature_tables, locks, noise_file, placebo, registry, results, returns, stats, working_copy
 from research.lab import controls as control_table      # under this name: `evaluate` has a local called controls
 from research.lab.features import existing
 from research.lab.features.interface import Feature, Panel
@@ -992,11 +992,14 @@ def _one_report_per_entry(entry_id: str, universe: str, config: Config, entry: d
     got = {"name": report_name(entry_id, universe), "earlier_reports": count, "runs_again_recorded": lines, "this_run": count + 1}
     if entry is not None:
         folder = results_folder(entry)
-        for end in (".json", ".md"):
-            taken = Path(WORKING_COPY) / folder / f"{got['name']}{end}"
+        noise = f"{got['name']}_noise{got['this_run']}.json"
+        for name in (f"{got['name']}.json", f"{got['name']}.md", noise):
+            taken = Path(WORKING_COPY) / folder / name
             if taken.exists():
                 raise registry.NotRegistered(f"{entry_id}: {(folder / taken.name).as_posix()} is already there, where this run's report goes. "
-                                             "Rename the earlier report (_run1, _run2, ...) and commit it first. Nothing is run.")
+                                             "Rename the earlier report (_run1, _run2, ...) and commit it first. Nothing is run."
+                                             if name != noise else f"{entry_id}: {(folder / name).as_posix()} is already there, where this run's "
+                                             "noise t values go, and no run wrote it. Nothing is run.")
         got["report"] = (folder / f"{got['name']}.json").as_posix()
         got["record"] = (folder / f"{got['name']}_record{got['this_run']}.json").as_posix()
     return got
@@ -1042,6 +1045,32 @@ def _record_the_run(runs: dict, entry: dict, universe: str, commit: str) -> None
     except results.ResultExistsError:
         raise registry.NotRegistered(f"{entry['id']}: {runs['record']} is already there: another run of this entry in the {universe} "
                                      "started first. Nothing more is computed.") from None
+
+
+# THE NOISE'S t VALUES (the owner, 24 Dec 2026: "Each run saves its noise features' t values, so that a noise bar can be computed
+# again. Choose the smallest form that does it."). A new feature's run writes them to <ENTRY-ID>_<index>_noise<N>.json for its run N,
+# just before its report, which names the file with a digest of the values (research.lab.noise_file: the form, and the bars made
+# again). A run of the existing score has no results folder of its own and saves none.
+SPLIT_ROWS = {f"group:{name}": f"by split: {name}" for name in JUDGED_SPLITS}
+
+
+def _noise_kept(horizon: int, step: int, noise_ts: list | None, row_noise: dict | None, tier_b_ts: list | None) -> dict:
+    """{the row, by its hold and its name: its noise features' t values} for one hold; {} where it has no noise bar. At the hold of
+    one step the headline's are Tier B's, which start with the 5% bar's own."""
+    if horizon > step:
+        return {} if noise_ts is None else {f"{horizon}, the fixed offset": noise_ts}
+    rows = {name: ts for name, ts in (row_noise or {}).items() if name != placebo.EVERY_MONTH}
+    headline = tier_b_ts if tier_b_ts is not None else noise_ts
+    return {**({} if headline is None else {f"{horizon}, {placebo.EVERY_MONTH}": headline}),
+            **{f"{horizon}, {SPLIT_ROWS.get(name, name)}": ts for name, ts in rows.items()}}
+
+
+def _save_the_noise(runs: dict, entry: dict, universe: str, config: Config, kept: dict) -> dict:
+    """Writes the run's noise t values, never over a file, and gives what the report says of them."""
+    saved = noise_file.content(entry["id"], universe, runs["this_run"], config.noise_seed, kept, first=config.noise_blocks * config.noise_block)
+    file = Path(runs["report"]).parent / f"{runs['name']}_noise{runs['this_run']}.json"
+    results.write_new(Path(WORKING_COPY) / file, saved)
+    return {"file": file.as_posix(), "sha256_of_the_values": noise_file.digest(saved["t_in_ten_thousandths"])}
 
 
 def _refused_names(config: Config) -> dict:
@@ -1150,6 +1179,7 @@ def evaluate(feature: Feature, config: Config) -> dict:
     top_series: dict = {}
     judged_rows: list[str] = []
     tier_b_ts: list | None = None
+    noise_kept: dict = {}                        # {row: its noise features' t values}, saved beside a new feature's report (24 Dec 2026)
     at_one_step = None                           # the headline's rows, for the price-only figure beside it (1.2)
     for horizon in config.horizons:
         placed = {label: calendar.place(month, horizon, config.trading_days, freeze=config.freeze) for label, month in month_of.items()}
@@ -1215,6 +1245,7 @@ def evaluate(feature: Feature, config: Config) -> dict:
         made = _tier_b(report["by_horizon"][horizon]["ic"], table, part, config, horizon)
         if horizon == config.step:
             tier_b_ts = made
+        noise_kept.update(_noise_kept(horizon, config.step, noise_ts, row_noise, made))
         if row_noise is not None:               # the rows Section 6.4 judges by their sign, each with its own noise bar beside it
             here = report["by_horizon"][horizon]
             predicted = feature.label.expected_sign
@@ -1287,6 +1318,7 @@ def evaluate(feature: Feature, config: Config) -> dict:
     report["one_report_per_entry"] = runs
     if runs:                                     # the run is made: this process counts it (4.5)
         _RUNS[(entry["id"], universe)] = runs["this_run"]
+        report["noise_t_values"] = _save_the_noise(runs, entry, universe, config, noise_kept)
         # The report, written by the run itself to its one place (the owner, 20 Dec 2026, 2a).
         _save(report, Path(WORKING_COPY) / results_folder(entry), runs["name"])
     return report
@@ -1423,6 +1455,9 @@ def _both_bars_lines(report: dict) -> list[str]:
                     lines.append(_both_bars_row(hold, row, found["bars_beside"], verdict=NO_VERDICT_FROM_THE_BARS))
                 elif found and found.get("both_bars"):
                     lines.append(_both_bars_row(hold, row, found["both_bars"]))
+    saved = report.get("noise_t_values")
+    if saved:
+        lines += ["", f"The noise features' t values are in {saved['file']}: every noise bar here can be made from them again."]
     if told.get("rows_with_a_noise_bar"):
         lines += ["", f"{_sentence(ROW_BARS_WHY)}. The rows are those the promotion rules of PROGRAM.md Section 6.4 name; a row's mean IC and "
                       "what its sign reads are in its own table, and what promotion asks of it is that section's."]

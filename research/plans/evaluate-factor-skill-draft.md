@@ -404,7 +404,9 @@ registered later is not in it, and there is no second combination.
    together any other way.
 7. evaluate writes the run's files itself, into
    research/workstreams/ws_XX/results/: its record before any return is
-   read (`<ENTRY-ID>_<index>_record1.json`), then its report
+   read (`<ENTRY-ID>_<index>_record1.json`), then its noise features' t
+   values (`<ENTRY-ID>_<index>_noise1.json`), from which every noise bar can
+   be made again (research.lab.noise_file.bars_again), then its report
    (`<ENTRY-ID>_<index>.json` and `.md`). harness.write refuses a new feature's
    report. Commit each run's files, unchanged, before the next index is
    run: the hook is the check. The harness refuses a working copy that is
@@ -699,3 +701,4 @@ to strike.
 | Step | Changed | Comes from |
 |---|---|---|
 | 1, 3, and "The combination entry, WSXX-ALL" | One more entry for each new workstream, its template, its module, its order of work | `combination-entry-design.md`, approved 23 Dec 2026, with the two rules added on the go to build; `registry.combination_problems`, `features/combination.py`, `enough_values.py`. Tests hold the template to the check |
+| 7 | A run also writes its noise features' t values | The same go, point 3, on issue 12 of the review of WS-06; `noise_file.py` |

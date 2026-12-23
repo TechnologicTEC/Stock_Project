@@ -190,9 +190,9 @@ def test_the_stopwatch_times_the_harness_larger_steps_and_changes_no_figure(scri
     plain = _full(folder)
     before = (returns.for_members, placebo.sticky_row_ts, placebo.sticky_ts, placebo.ics_of, stats.residual)
     harness._RUNS.clear()           # the two runs stand for two processes: one report per entry (4.5) would refuse the second
-    # ... and so would the first run's record and report (2a): they are moved aside and committed, as a run again is made
+    # ... and so would the first run's record, report and noise t values (2a): they are moved aside and committed
     repo = folder.parents[1]
-    for path in written_by_evaluate(plain, folder) + (repo / plain["one_report_per_entry"]["record"],):
+    for path in written_by_evaluate(plain, folder) + (repo / plain["one_report_per_entry"]["record"], repo / plain["noise_t_values"]["file"]):
         path.rename(path.with_name(path.name.replace("_sp500", "_sp500_put_aside")))
     _commit_all(folder)
 

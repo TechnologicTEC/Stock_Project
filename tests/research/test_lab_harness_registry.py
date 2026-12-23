@@ -1620,7 +1620,8 @@ def test_evaluate_writes_the_record_and_the_report_into_the_entrys_results_folde
     report = harness.evaluate(_noise(), _config(VALIDATION, folder))
 
     results = folder.parents[1] / _RESULTS
-    assert sorted(path.name for path in results.iterdir()) == ["WS06-NOISE_sp500.json", "WS06-NOISE_sp500.md", "WS06-NOISE_sp500_record1.json"]
+    assert sorted(path.name for path in results.iterdir()) == ["WS06-NOISE_sp500.json", "WS06-NOISE_sp500.md", "WS06-NOISE_sp500_noise1.json",
+                                                              "WS06-NOISE_sp500_record1.json"]
     assert report["one_report_per_entry"]["report"] == (_RESULTS / "WS06-NOISE_sp500.json").as_posix()
     assert report["one_report_per_entry"]["record"] == (_RESULTS / "WS06-NOISE_sp500_record1.json").as_posix()
     record = json.loads((results / "WS06-NOISE_sp500_record1.json").read_text(encoding="utf-8"))
@@ -1658,7 +1659,8 @@ def test_a_leads_entry_is_written_into_its_own_files_folder(folder):
     harness.evaluate(_noise("P1-NULL"), _config(VALIDATION, folder))
 
     results = folder.parents[1] / "research" / "workstreams" / "phase-1" / "results"
-    assert sorted(path.name for path in results.iterdir()) == ["P1-NULL_sp500.json", "P1-NULL_sp500.md", "P1-NULL_sp500_record1.json"]
+    assert sorted(path.name for path in results.iterdir()) == ["P1-NULL_sp500.json", "P1-NULL_sp500.md", "P1-NULL_sp500_noise1.json",
+                                                              "P1-NULL_sp500_record1.json"]
 
 
 def test_the_record_is_written_before_any_return_is_read_and_a_run_that_stops_partway_counts(folder, monkeypatch):
@@ -1840,8 +1842,8 @@ def test_two_indexes_in_one_working_copy_as_the_skill_now_says_evaluate_commit_e
 
     assert second["universe"] == "sp400" and second["one_report_per_entry"]["this_run"] == 1
     assert second["working_copy"]["commit"] == _git(repo, "rev-parse", "HEAD~1") != first["working_copy"]["commit"]
-    assert sorted(path.name for path in results.iterdir()) == ["WS06-NOISE_sp400.json", "WS06-NOISE_sp400.md", "WS06-NOISE_sp400_record1.json",
-                                                              "WS06-NOISE_sp500.json", "WS06-NOISE_sp500.md", "WS06-NOISE_sp500_record1.json"]
+    assert sorted(path.name for path in results.iterdir()) == [
+        f"WS06-NOISE_{index}{end}" for index in ("sp400", "sp500") for end in (".json", ".md", "_noise1.json", "_record1.json")]
     assert _git(repo, "status", "--porcelain") == ""
 
 

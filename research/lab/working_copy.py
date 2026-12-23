@@ -55,9 +55,10 @@ def changes(repo=None) -> list[str]:
 
 # A RUN'S OWN FILES (the owner, 22 Dec 2026, finishing his ruling 2a on report 01c): "When a run's own files are what make the
 # working copy unclean, the refusal says so, and says to commit them and never to delete, clean, stash or check them out."
-# They are what research.lab.harness writes for a new feature's run: its record, and its report as .json and .md. A record
+# They are what research.lab.harness writes for a new feature's run: its record, its report as .json and .md, and since 24 Dec
+# 2026 its noise features' t values (research.lab.noise_file). A record
 # counts as a run whether or not it is kept, so taking it away gains nothing and loses the run's only trace.
-_A_RUNS_FILE = re.compile(r"research/workstreams/[^/]+/results/(?:WS|P)\d+-[^/]+_(?:sp500|sp400)(?:_record\d+|_run\d+)?\.(?:json|md)")
+_A_RUNS_FILE = re.compile(r"research/workstreams/[^/]+/results/(?:WS|P)\d+-[^/]+_(?:sp500|sp400)(?:_record\d+|_noise\d+|_run\d+)?\.(?:json|md)")
 
 
 def a_runs_new_files(repo=None) -> list[str]:
