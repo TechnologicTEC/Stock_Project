@@ -24,8 +24,8 @@ second workstream. If you are the session of any other than WS-06, stop and
 ask the owner.
 
 **All 13 of WS-06's entries have run, each once in both indexes, and none is
-shown** (23 Dec 2026, on its branch at `ded65e2`, not yet on `main`). No findings
-report is written. **"Not shown" is a weak word there**: at a true IC of 0.03 an
+shown** (23 Dec 2026, on its branch, not yet on `main`). Its findings report is
+written there too: `research/findings/ws_06.md` (`9c7581e`). **"Not shown" is a weak word there**: at a true IC of 0.03 an
 entry clears Tier A's bars 23% to 31% of the time, and Tier B's 4% to 7%
 (`research/reports/02a-what-the-bars-miss.md`).
 
@@ -373,7 +373,7 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 ## What comes next
 
 1. **This branch**, `lead/ws06-places-and-designs`: its pull request and merge.
-2. **WS-06's branch**, `research/ws-06-price` at `ded65e2`: the lead's check that
+2. **WS-06's branch**, `research/ws-06-price` at `cfbb927`: the lead's check that
    it touches only its own paths, the lead's line in `LOG.md`, then its pull
    request. Its reports were written before a blank by-sector row gave its
    reason. They stay as they are.
@@ -386,5 +386,6 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
      workstream, the equal-weight combination of its entries. It has to be
      settled before a new workstream registers anything. Section 6 does not
      change for it.
-4. **Still open for WS-06**: whether and when its findings report is written, and
-   the FDR step across the program.
+4. **Still open for WS-06**: the FDR step across the program. The findings report
+   was written beside this work and has not been checked by the lead. With it
+   came three more unclear places, 8 to 10 in WS-06's own hand-over: not settled.
