@@ -217,6 +217,17 @@ def test_the_coverage_and_the_hold_to_part_2(tmp_path):
         cc.hold_to_part_2(before, "sp500", tmp_path)
 
 
+def test_the_hold_rounds_as_part_2_did(tmp_path):
+    """1,083 of 2,000 is 54.15 exactly: numpy, which part 2 used, gives 54.2 and Python 54.1. The S&P 400's DGPA in 2024 is that very case."""
+    has = [1.0] * 1083 + [float("nan")] * 917
+    frame = pd.DataFrame({**{name: has for name in cc.fm.NAMES}, "key": [f"K{i}" for i in range(2000)], "month": "2024-01", "financial": False})
+    listed = {"coverage": {name.removeprefix("WS02-"): {f"{share}_by_year": {"2024": 54.2} for share in ("of_all_members", "of_those_not_financial")} for name in cc.fm.SEVEN}}
+    match = {"each": {name: {"with_a_value_in_both": 1083} for name in cc.fm.NAMES}}
+    for name, body in (("features_match_sp400_run1", match), ("candidate_values_sp400", listed), ("names_with_four_sp400_run1", cc.fm.names_with_four(frame))):
+        (tmp_path / f"{name}.json").write_text(json.dumps(body), encoding="utf-8")
+    assert all(cc.hold_to_part_2(frame, "sp400", tmp_path).values())
+
+
 # --- the ten ----------------------------------------------------------------------------------------------------------------
 
 def rows_for(entry: str, n: int, line: str = "long_term_debt") -> list[dict]:
