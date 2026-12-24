@@ -141,9 +141,12 @@ questions:
       short_term_investments that came from each tag.
     reason_for_one_index: none
     noise_seed: 2000002
-    status: pre-registered
+    status: tested (25 Dec 2026)
     n_variants_tried: 1
-    result: not run
+    result: "not shown (t 1.83); the S&P 400, on the predicted side: yes"
+    report_path:
+      - research/workstreams/ws_02/results/WS02-NOA_sp500.json
+      - research/workstreams/ws_02/results/WS02-NOA_sp400.json
 
   - id: WS02-INVCH
     name: Low growth of inventory
