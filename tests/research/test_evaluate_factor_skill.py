@@ -339,7 +339,9 @@ def test_the_skill_gives_the_tags_of_every_item_that_has_more_than_one():
 
 
 @pytest.mark.parametrize("starts, holds", [
-    ("**What `may_be_zero` means.**", ("nothing but zero was filed under this item's tags", "It does not mean that the company has none", "an interest cost above zero", "none of the five")),
+    ("**A blank is not a zero.**", ("nothing but zero had been filed for the line, under any tag on the lab's lists", "for a balance, up to 374 days back")),
+    ("**What `may_be_zero` means.**", ("nothing but zero was filed under this item's tags or any other tag for the same line (research.lab.filed_other_tags)", "up to 374 days back",
+                                       "It does not mean that the company has none", "The lists are not complete", "an interest cost above zero", "none of the five")),
     ("**The year before**", ("first filed", "a later version is never used", "over 10%", "less often than the figure", "gives the coverage of `before`", "a merger", "at a quarter's end")),
     ("**As first filed.**", ("the value first made public", "never used")),
     ("**An item is what the company tagged, not a definition.**", ("mortgage notes", "made from two lines", "gross_profit", "liabilities", "long_term_debt")),

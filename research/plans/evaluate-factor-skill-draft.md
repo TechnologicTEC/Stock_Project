@@ -241,15 +241,15 @@ research.lab.filed_figures.ITEMS.
 **A blank is not a zero.** A figure is blank when its period ended over 200 days
 before the as-of day; ask for less with max_age. A blank "no buyback line" may be
 read as zero only if the registered definition says so, and only where
-may_be_zero is True: the company's operating_cash_flow is there, and by that day
-nothing but zero had been filed for the line in its twelve months. The zero is for
+may_be_zero is True: the company's operating_cash_flow is there, and by that day nothing but zero had been filed for the
+line, under any tag on the lab's lists, in its twelve months (for a balance, up to 374 days back). The zero is for
 that cash flow's period_end. Revenue alone falls back to the last full year,
 up to 400 days old, marked stands_in. Banks and property companies have no gross
 profit and no current assets: the definition says what the entry does with them.
 
-**What `may_be_zero` means.** That nothing but zero was filed under this item's tags. It
-does not mean that the company has none: it may have filed the line under a tag outside
-the list. So it is given only for the 16 items of which a company can truly have none, and
+**What `may_be_zero` means.** That nothing but zero was filed under this item's tags or any other tag for the same line
+(research.lab.filed_other_tags), a balance being looked for up to 374 days back. It does not mean that the company has none.
+The lists are not complete: it may have filed the line under a tag outside them. So it is given only for the 16 items of which a company can truly have none, and
 is False for every other: buybacks, dividends_paid, shares_sold, debt_raised, debt_repaid;
 long_term_debt, debt_due_in_a_year, short_term_borrowings, current_debt_all,
 long_term_debt_total; short_term_investments, minority_interest, preferred_stock,
@@ -760,3 +760,4 @@ to strike.
 | 1 | What "all" the tests leaves out | The same go, point 4; `hook_set.py` |
 | 7 | A run also writes its noise features' t values | The same go, point 3, on issue 12 of the review of WS-06; `noise_file.py` |
 | The table's 40 items | What `may_be_zero` means and its 16 items, the year before, as first filed, the tags of the other nine items and the figures made from two lines, the forms read, whose filings, dividing, a figure blanked by a ruling | The red team's review of the filed figures, Section 5, points 1 to 8, and the decisions on it that day; `filed-figures-design.md`, rules 14 to 16 |
+| "A blank is not a zero", "What `may_be_zero` means" | Any other tag for the same line, a balance up to 374 days back, the lists not complete | The check of WS-02 before its first run, issues 1 and 2, and the decisions on it that day; the same design, rules 17 and 19 |

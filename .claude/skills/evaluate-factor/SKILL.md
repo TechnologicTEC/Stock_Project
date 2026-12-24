@@ -179,15 +179,15 @@ research.lab.filed_figures.ITEMS.
 **A blank is not a zero.** A figure is blank when its period ended over 200 days
 before the as-of day; ask for less with max_age. A blank "no buyback line" may be
 read as zero only if the registered definition says so, and only where
-may_be_zero is True: the company's operating_cash_flow is there, and by that day
-nothing but zero had been filed for the line in its twelve months. The zero is for
+may_be_zero is True: the company's operating_cash_flow is there, and by that day nothing but zero had been filed for the
+line, under any tag on the lab's lists, in its twelve months (for a balance, up to 374 days back). The zero is for
 that cash flow's period_end. Revenue alone falls back to the last full year,
 up to 400 days old, marked stands_in. Banks and property companies have no gross
 profit and no current assets: the definition says what the entry does with them.
 
-**What `may_be_zero` means.** That nothing but zero was filed under this item's tags. It
-does not mean that the company has none: it may have filed the line under a tag outside
-the list. So it is given only for the 16 items of which a company can truly have none, and
+**What `may_be_zero` means.** That nothing but zero was filed under this item's tags or any other tag for the same line
+(research.lab.filed_other_tags), a balance being looked for up to 374 days back. It does not mean that the company has none.
+The lists are not complete: it may have filed the line under a tag outside them. So it is given only for the 16 items of which a company can truly have none, and
 is False for every other: buybacks, dividends_paid, shares_sold, debt_raised, debt_repaid;
 long_term_debt, debt_due_in_a_year, short_term_borrowings, current_debt_all,
 long_term_debt_total; short_term_investments, minority_interest, preferred_stock,

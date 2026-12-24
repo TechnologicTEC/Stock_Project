@@ -4,7 +4,7 @@ blanks (filed_decisions_count.py), on made-up facts and rows. No data file is re
 """
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, timedelta
 
 import pandas as pd
 import pytest
@@ -50,21 +50,34 @@ def test_a_day_the_lab_knew_a_figure_before_it_was_public_is_counted(monkeypatch
 
 # --- the count ----------------------------------------------------------------------------------------------------
 
+UNTIL = D("2023-03-31")                                                          # the last day of the operating cash flow
+OF = {"A": "0000000001", "JCI": "0000000002"}
+
+
 def rows(**changes):
     base = [("A", "assets", 9.0, 4.0, False), ("A", "gross_profit", None, None, True), ("A", "long_term_debt", None, None, True), ("A", "goodwill", None, None, True),
-            ("JCI", "assets", 7.0, 3.0, False), ("JCI", "goodwill", None, None, True)]
-    out = [dict(zip(("key", "item", "value", "before", "may_be_zero"), row), date=DAY) for row in base]
+            ("A", "buybacks", None, None, True), ("A", "operating_cash_flow", 5.0, 5.0, False), ("JCI", "assets", 7.0, 3.0, False), ("JCI", "goodwill", None, None, True)]
+    out = [dict(zip(("key", "item", "value", "before", "may_be_zero"), row), date=DAY, filings=OF[row[0]], period_end=UNTIL if row[2] else None) for row in base]
     for row in out:
         row.update(changes.get(f"{row['key']}_{row['item']}", {}))
     return pd.DataFrame(out).astype({"value": float, "before": float})
 
 
+def table(*marks):
+    """The table's rows of marks: (item, days before the cash flow's last day, the day it was public, and `interest` for an interest cost above zero)."""
+    out = [{"date": D(known), "filings": OF["A"], "item": item, "period_end": UNTIL - timedelta(days=back), "kind": "filed, above zero" if item == "interest_expense" else "filed, not zero"}
+           for item, back, known in marks]
+    return pd.DataFrame(out, columns=["date", "filings", "item", "period_end", "kind"])
+
+
+PUBLIC = "2023-05-01"
+INTEREST = ("interest_expense", 0, PUBLIC)
 NOW = dict(A_assets={"before": None}, A_gross_profit={"may_be_zero": False}, A_long_term_debt={"may_be_zero": False}, JCI_assets={"value": None, "before": None},
            JCI_goodwill={"may_be_zero": False})
 
 
 def test_each_loss_is_put_down_to_its_own_decision():
-    got = count.losses(rows(), rows(**NOW), RULINGS)
+    got = count.losses(rows(), rows(**NOW), RULINGS, table(INTEREST))
 
     assert {(row["item"], row["decision"], row["what"]): row["lost"] for row in got["lost"]} == {
         ("assets", "15, the year before filed again", "the figure a year before"): 1, ("gross_profit", "14, not an item that may be zero", "may be zero"): 1,
@@ -73,20 +86,52 @@ def test_each_loss_is_put_down_to_its_own_decision():
     assert got["not put down to a decision"] == 0 and next(row for row in got["lost"] if row["decision"].startswith("15"))["of"] == 2
 
 
+INTEREST_COST, OTHER_TAG, LAST_YEAR = "14, an interest cost beside no debt", "17, another tag for the same line", "19, last year's balance"
+
+
+@pytest.mark.parametrize("item, marks, told", [
+    ("goodwill", [("goodwill", 0, PUBLIC)], {OTHER_TAG}), ("goodwill", [("goodwill", 364, PUBLIC)], {OTHER_TAG}),
+    ("goodwill", [("goodwill", 365, PUBLIC)], {LAST_YEAR}), ("goodwill", [("goodwill", 374, PUBLIC)], {LAST_YEAR}), ("goodwill", [("goodwill", 375, PUBLIC)], set()),
+    ("goodwill", [("goodwill", -1, PUBLIC)], set()), ("goodwill", [("goodwill", 0, "2023-06-01")], set()), ("goodwill", [("inventory", 0, PUBLIC)], set()), ("goodwill", [INTEREST], set()),
+    ("goodwill", [("goodwill", 0, PUBLIC), ("goodwill", 365, PUBLIC)], {OTHER_TAG, LAST_YEAR}),
+    ("buybacks", [("buybacks", 364, PUBLIC)], {OTHER_TAG}), ("buybacks", [("buybacks", 365, PUBLIC)], set()),
+    ("long_term_debt", [INTEREST], {INTEREST_COST}), ("long_term_debt", [("interest_expense", 365, PUBLIC)], set()), ("long_term_debt", [("interest_expense", 0, "2023-06-01")], set()),
+    ("long_term_debt", [INTEREST, ("long_term_debt", 0, PUBLIC), ("long_term_debt", 370, PUBLIC)], {INTEREST_COST, OTHER_TAG, LAST_YEAR})])
+def test_a_flag_lost_by_a_listed_item_is_put_down_to_every_rule_that_holds_it_back_and_counted_once_in_all(item, marks, told):
+    now = rows(**{f"A_{item}": {"may_be_zero": False}})
+    got = count.losses(rows(), now, {}, table(*marks))
+
+    assert {row["decision"]: (row["item"], row["what"], row["lost"], row["of"]) for row in got["lost"]} == {one: (item, "may be zero", 1, 2 if item == "goodwill" else 1) for one in told}
+    assert got["zeros held back"] == [{"item": item, "held back": 1, "of": 2 if item == "goodwill" else 1, "still may be zero": 1 if item == "goodwill" else 0}]
+    assert got["not put down to a decision"] == (0 if told else 1)
+
+
+def test_an_interest_cost_takes_no_flag_where_one_of_the_debt_items_is_there():
+    there = {"value": 2.0, "may_be_zero": False}
+    more = [frame.assign(item=frame["item"].replace({"gross_profit": "debt_due_in_a_year"})) for frame in (rows(A_gross_profit=there), rows(A_gross_profit=there, A_long_term_debt={"may_be_zero": False}))]
+
+    got = count.losses(*more, {}, table(INTEREST))
+    assert got["lost"] == [] and got["not put down to a decision"] == 1
+
+
 @pytest.mark.parametrize("change", [{"A_assets": {"value": 9.5}}, {"A_assets": {"before": 5.0}}, {"A_assets": {"value": None, "before": None}}, {"A_goodwill": {"value": 1.0}},
                                     {"A_goodwill": {"may_be_zero": False}}, {"A_assets": {"may_be_zero": True}}])
 def test_a_change_that_no_decision_makes_is_counted_and_not_hidden(change):
-    """A goodwill that lost its flag: the item is on the list and is no debt."""
-    assert count.losses(rows(), rows(**{**NOW, **{key: {**NOW.get(key, {}), **value} for key, value in change.items()}}), RULINGS)["not put down to a decision"] == 1
+    """A goodwill that lost its flag with no mark of its own: nothing tells why."""
+    now = rows(**{**NOW, **{key: {**NOW.get(key, {}), **value} for key, value in change.items()}})
+    assert count.losses(rows(), now, RULINGS, table(INTEREST))["not put down to a decision"] == 1
 
 
-def test_what_loses_over_5_percent_is_brought_but_not_an_item_taken_off_the_list():
-    lost = [{"item": "a", "decision": "15, x", "what": "the figure a year before", "lost": 6, "of": 100}, {"item": "b", "decision": "15, x", "what": "the figure a year before", "lost": 5, "of": 100},
-            {"item": "c", "decision": count.OFF_THE_LIST, "what": "may be zero", "lost": 100, "of": 100}, {"item": "d", "decision": count.BESIDE_INTEREST, "what": "may be zero", "lost": 9, "of": 100}]
+def test_only_figures_and_years_before_are_brought_an_items_losses_to_every_decision_together():
+    before, again, another = "the figure a year before", "15, x", "16, x"
+    lost = [{"item": "a", "decision": again, "what": before, "lost": 6, "of": 100}, {"item": "b", "decision": again, "what": before, "lost": 5, "of": 100},
+            {"item": "c", "decision": count.OFF_THE_LIST, "what": "may be zero", "lost": 100, "of": 100}, {"item": "d", "decision": count.BESIDE_INTEREST, "what": "may be zero", "lost": 9, "of": 100},
+            {"item": "e", "decision": again, "what": before, "lost": 3, "of": 100}, {"item": "e", "decision": another, "what": before, "lost": 3, "of": 100},
+            {"item": "f", "decision": again, "what": before, "lost": 3, "of": 100}, {"item": "f", "decision": another, "what": "the figure", "lost": 3, "of": 100}]
 
-    assert [row["item"] for row in count.over_the_line(lost)] == ["a", "d"]
+    assert count.over_the_line(lost) == [{"item": "a", "what": before, "lost": 6, "of": 100}, {"item": "e", "what": before, "lost": 6, "of": 100}]
 
 
 def test_two_sides_with_other_rows_are_an_error():
     with pytest.raises(ValueError, match="the same member months"):
-        count.losses(rows(), rows().iloc[1:], RULINGS)
+        count.losses(rows(), rows().iloc[1:], RULINGS, table())
