@@ -128,9 +128,17 @@ through `settings.lab_tables(...)`. None needs a request.
 
 `filings` names the set of filings that stand for a name that month. It is there
 because a ticker can change company: a later company is never handed an earlier
-one's figures, unless that is already ruled "carried on".
+one's figures, unless that is already ruled "carried on". Between a change that was not
+ruled carried on and the later company's first report, the earlier company still stands
+for the name, so its figures are handed: late, never early (8 and 9 member months; the
+red team's review, 24 Dec 2026). Rule 16 has the months the lists got wrong.
 
-**The rules in it**
+**Which forms are read**: 10-K, 10-Q, 20-F, 40-F and their amendments. No proxy
+statement, no 8-K and no transition report (rule 12). So a new company has nothing until
+its first quarterly or annual report.
+
+**The rules in it**, with the words brought to what is built (the red team's review found
+five places where the words left a choice; the code stands and was not changed for them)
 1. **The day.** A figure is dated the later of its filing day and its acceptance
    day in New York. With no acceptance time, the filing day.
 2. **Twelve months** are a year as filed; or the year, plus the year to date, less
@@ -139,7 +147,10 @@ one's figures, unless that is already ruled "carried on".
 3. **One tag at a time.** Each item has a short ordered list of tags. The first
    with a figure in date is used, two are never mixed in a figure, and the tag is
    in the row.
-4. **A change over a year uses the same tag at both ends**, or is blank.
+4. **A change over a year uses the same tag at both ends**, or is blank. The year before is
+   the period that ended 364 days before, within nine days; of two, the one nearest to 365.
+   It is the figure first filed for that period, and rule 15 blanks it where it was filed
+   again far from that.
 5. **Too old is blank.** 200 days by default, and a feature may ask for less.
    Rule 6 is the one exception.
 6. **Revenue falls back to the last full year.** Wherever twelve months of revenue
@@ -150,10 +161,13 @@ one's figures, unless that is already ruled "carried on".
    only when no tag gives one (project decision, 23 Dec 2026).
 7. **A blank stays blank.** A feature may read "no buyback line" as zero only if
    its registered definition says so, and only where the same company's operating
-   cash flow is there for the same period. **And only a blank without the mark**
+   cash flow is there. **And only a blank without the mark**
    (the owner, 24 Dec 2026): the table marks each item and period for which a figure
    other than zero was filed, under any tag the item has or had, from the day it was
-   public. The helper's column `may_be_zero` holds all but the definition.
+   public. A blank has the mark where a marked period ended in the 365 days up to the last
+   day of that cash flow, and not on that last day alone: a company that tags its debt in
+   its annual report only is not read as having none at a quarter end. The helper's column
+   `may_be_zero` holds all but the definition. Rule 14 says for which items it is given.
 8. **Amounts in US dollars only.** Share counts carry `one.splits`, as now.
 9. **A figure made from two others** (project decision, 23 Dec 2026, with the go to
    build), such as revenue less cost of revenue or assets less equity, uses the
@@ -161,7 +175,11 @@ one's figures, unless that is already ruled "carried on".
    dated by the later of the two.
 10. **Two bases are blank** (the owner, 24 Dec 2026). Twelve months are blank where
    the part of the year before had been filed again at a value over 10% from the
-   first. Only versions public by the day the figure is dated are compared: a later
+   first. **The 10% is of the larger of the two values**, so a second version up to 11.1%
+   above the first is let stand (the owner, 24 Dec 2026: the code stands, the words are
+   corrected). A period is its exact first and last day: a part given again with its days a
+   little off is not a second version. Only versions public by the day the figure is dated
+   are compared: a later
    filing never blanks an earlier day. No later tag fills the blank, and no older
    period. Revenue alone may then use its last full year, from the same tag.
 11. **A period that ends after the day it became public is not read** (the same day).
@@ -175,6 +193,38 @@ one's figures, unless that is already ruled "carried on".
    scale, and a new holding company's own balance sheet before its merger, are known
    limits; an entry that uses a change in the filed share count says in its registered
    definition what size of change it treats as blank.
+
+**Three more, project decisions of 24 Dec 2026 on the red team's review**
+(`research/reviews/filed_figures_review.md`). They were written here and committed before
+they were built and before what they change was counted.
+
+14. **`may_be_zero` is given only for the items where a company can truly have none**: 16 of
+   the 40, listed in `filed-figures-items.md`, Section 7. For every other item it is False.
+   **And where all five debt items are blank but an interest cost above zero was filed in the
+   same twelve months, none of the five may be zero.** The twelve months are rule 7's: the 365
+   days up to the last day of the operating cash flow. The interest cost is any figure above
+   zero filed under a tag of `interest_expense` for a period that ended in them and public by
+   the day, whether or not twelve months can be made of it.
+15. **The figure a year before is blank where that period was filed again, by the view's day,
+   at a value over 10% from the first**, measured as rule 10 measures it: of the larger of the
+   two, every version public by the day against the first. It holds for balances and for
+   twelve months. A later filing never blanks an earlier day; once blank, it stays blank.
+   Nothing fills it, and the figure itself is not touched. How it is read:
+   - a balance, or a year as filed: its own later versions, of the exact same period;
+   - twelve months put together from three pieces, or a figure made from two others: on each
+     day a piece was filed again, the sum is made again from the newest version of every piece
+     and held to the sum first made;
+   - share counts are not covered: the ruling names balances and twelve months, and a count
+     filed again at another value is most often a split, which the lab puts in itself. How
+     many it would blank is counted.
+16. **Six names in 18 member months**, where the lists of earlier companies gave another
+   company or a later one too early, are ruled one by one in
+   `research/workstreams/phase_2/filed_for_rulings.csv`, each with its filing. SKYD and ARRS
+   get their own company's filings where they are on disk (ARRS's facts are not, so its one
+   month is blank). JCI, CB, KNX and AVGO are blank in the months listed: they have no row in
+   `filed_for`. JCI's market cap is blank there too. The rows are for these three tables
+   alone: the universe table, `one.pit` and the four controls keep the company they had, a
+   known limit. No pull was made.
 
 **One helper** in `research.lab.features` reads them for a feature: the newest
 figure of an item for every name on the view's day, and the one a year before.

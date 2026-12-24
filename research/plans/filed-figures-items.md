@@ -206,3 +206,28 @@ that fails; or a wrong figure above the materiality line of `RULES.md` (8 Dec 20
 is read from prices, and a filed figure moves no price. So that the line can be crossed at
 all, a kind of wrong figure that touches more than 1% of an index's member months in any one
 item is brought too. The rest is written down as a known limit.
+
+## 7. The items whose blank may be a zero (the owner, 24 Dec 2026; the list committed before it is built)
+
+The ruling, on issue 4 of the red team's review: `may_be_zero` "is given only for items where
+a company can truly have none". For every other item it is False.
+
+**On it: 16 items**
+
+| Items | What a company can truly have none of |
+|---|---|
+| buybacks, dividends_paid, shares_sold, debt_raised, debt_repaid | It did not do it that year |
+| long_term_debt, debt_due_in_a_year, short_term_borrowings, current_debt_all, long_term_debt_total | "The debt items": it owes nothing of that kind |
+| short_term_investments, minority_interest, preferred_stock, goodwill, inventory, research_and_development | It holds, issued or spends none |
+
+**The five debt items together.** Where all five are blank but an interest cost above zero was
+filed in the same twelve months, none of the five may be zero: the company has debt, under tags
+outside the lists. A debt item that is blank beside another that is there is judged by its own
+marks, as before.
+
+**What is brought to the owner from the round that follows, said before it is run.** Any item
+that loses over 5% of its member months to one of the decisions, any check that fails, and
+nothing smaller. An item taken off this list loses the flag by the decision itself: its count
+is given, and it is not brought as a loss. "Its member months" are, in each index and in the
+test window, those in which the item had what is lost: the figure, the figure a year before, or
+the flag. That is the stricter of the two ways to read it.
