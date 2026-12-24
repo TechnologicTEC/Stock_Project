@@ -279,6 +279,14 @@ def test_the_skill_says_that_counts_are_taken_apart_before_they_are_divided():
     assert "takes the difference of the counts first and divides after" in text and "(ups - downs) / 231" in text
 
 
+def test_the_rules_keep_a_yearly_definitions_rating_and_say_whose_noa_and_invch_are():
+    """Project decisions of 24 Dec 2026, from WS-02's hand-over, the first word for word."""
+    text = _words(RULES)
+    assert ("A yearly definition read on the last twelve months, by the day they became public, keeps the list's rating: the formula and the span are the same, and only how "
+            "soon it is read differs. A version on one quarter's flow is another definition. Each entry says this.") in text
+    assert "NOA and INVCH are WS-02's and not WS-07's" in text
+
+
 def test_report_02a_prints_its_result_files_figures_for_a_calmer_signal():
     """The review's issue 11: three cells were one off in the last digit."""
     import json

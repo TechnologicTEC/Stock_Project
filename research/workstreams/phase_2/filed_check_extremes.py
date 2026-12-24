@@ -34,6 +34,10 @@ its merger, are known limits. The same method and choice. What is brought to him
 (filed-figures-items.md, Section 6): a kind of wrong figure that touches more than 1% of an index's member months in any one item. The
 rest is a known limit.
 
+RUN A THIRD TIME that day, after the decisions on the red team's review: the same method and choice. The run before is _run2. A year before
+that was filed again far from the first is blank now, so WestRock's and Amcor's assets of a few dollars a year before may leave the ten, and
+others take their place. Each new one is read as above.
+
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_check_extremes
 """
 from __future__ import annotations
@@ -142,7 +146,6 @@ def pages_on_disk(accns: set) -> list[str]:
 def main() -> None:
     from concurrent.futures import ProcessPoolExecutor
 
-    from research.lab import company_numbers as numbers
     from research.lab import paths, results, run_settings
     from research.lab0 import guard
 
@@ -154,7 +157,7 @@ def main() -> None:
         thirds += [(index, frozenset(month.label for month in months[k::3])) for k in range(3)]
         for month in months:
             for key in settings.members[month.label]:
-                parts = tuple(numbers.filings_for(key, month.as_of, month.entry, source.today, source.earlier, source.carried))
+                parts = make.parts_for(key, month, source)
                 parts_of[filed.name_of(parts)] = parts
     with ProcessPoolExecutor(len(thirds), initializer=cover.start_worker) as pool:
         every = pd.concat(pool.map(handed, thirds), ignore_index=True)

@@ -1,0 +1,1734 @@
+{
+  "what_it_is": "\nCOUNTS FOR THE REVIEW'S LAST PART: what the skill's words leave a workstream to find out for itself. Counting only: no\nrule passes or fails here, no return is read, no call is made. What is counted was written down and committed before it\nwas counted. It reads the lab's side as compare_reader.py kept it (`lab_handed_<index>.parquet`: what the lab's helper\nhands a feature, a row a member month and item), in the months of the test window (as-of days to 30 April 2024).\n\nCOUNTED, by index\n  1 the year before      for each item WS-02 reads: the share (%) of member months with a figure, and with a figure AND the\n                         figure a year before, all years and by year. A feature on a change over a year has the second\n  2 the tag              for each of those items: the share (%) of its figures that came from each tag (a made figure\n                         counts under \"made\"), all years\n  3 may_be_zero          for each of those items: member months where it is True. Then three places where reading the\n                         blank as zero looks unsafe, each a count of member months and of names:\n       debt              all five debt items blank and every one `may_be_zero`, while the same name has an interest\n                         expense handed that is over 0.5% of its assets handed\n       inventory         inventory blank and `may_be_zero`, while cost of revenue is handed and current assets are\n                         handed (a company that sells goods or services and files a classified balance sheet)\n       gross profit      gross_profit blank and `may_be_zero` (a bank's or a property company's blank is not a zero\n                         gross profit)\n  4 two period ends      for each pair a quality entry is likely to divide (net_income, operating_cash_flow and\n                         gross_profit over assets; net_income over equity; current_assets over current_liabilities):\n                         member months with both figures, and the share whose two period ends are not the same day\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.filed_figures.words_evidence\n",
+  "no_return_read": true,
+  "indexes": {
+    "sp500": {
+      "member_months": 50953,
+      "the_year_before": {
+        "gross_profit": {
+          "a figure": 53.7,
+          "and the year before": 51.1,
+          "by year": {
+            "2016": [
+              44.6,
+              42.5
+            ],
+            "2017": [
+              45.2,
+              42.9
+            ],
+            "2018": [
+              45.4,
+              43.7
+            ],
+            "2019": [
+              55.6,
+              49.1
+            ],
+            "2020": [
+              59.4,
+              56.0
+            ],
+            "2021": [
+              59.3,
+              57.1
+            ],
+            "2022": [
+              58.6,
+              56.8
+            ],
+            "2023": [
+              58.9,
+              57.5
+            ],
+            "2024": [
+              59.6,
+              59.0
+            ]
+          }
+        },
+        "assets": {
+          "a figure": 99.5,
+          "and the year before": 98.8,
+          "by year": {
+            "2016": [
+              99.5,
+              98.2
+            ],
+            "2017": [
+              99.4,
+              98.4
+            ],
+            "2018": [
+              99.3,
+              98.5
+            ],
+            "2019": [
+              99.3,
+              98.3
+            ],
+            "2020": [
+              99.5,
+              98.8
+            ],
+            "2021": [
+              99.6,
+              99.4
+            ],
+            "2022": [
+              99.4,
+              99.3
+            ],
+            "2023": [
+              99.8,
+              99.5
+            ],
+            "2024": [
+              100.0,
+              99.6
+            ]
+          }
+        },
+        "equity": {
+          "a figure": 99.5,
+          "and the year before": 98.4,
+          "by year": {
+            "2016": [
+              99.4,
+              97.3
+            ],
+            "2017": [
+              99.3,
+              97.8
+            ],
+            "2018": [
+              99.2,
+              98.0
+            ],
+            "2019": [
+              99.3,
+              98.0
+            ],
+            "2020": [
+              99.5,
+              98.4
+            ],
+            "2021": [
+              99.6,
+              99.2
+            ],
+            "2022": [
+              99.4,
+              99.3
+            ],
+            "2023": [
+              99.8,
+              99.2
+            ],
+            "2024": [
+              100.0,
+              99.2
+            ]
+          }
+        },
+        "net_income": {
+          "a figure": 97.7,
+          "and the year before": 96.4,
+          "by year": {
+            "2016": [
+              97.4,
+              96.0
+            ],
+            "2017": [
+              96.9,
+              95.0
+            ],
+            "2018": [
+              96.6,
+              94.5
+            ],
+            "2019": [
+              96.9,
+              94.6
+            ],
+            "2020": [
+              98.2,
+              96.4
+            ],
+            "2021": [
+              98.5,
+              98.0
+            ],
+            "2022": [
+              98.4,
+              97.6
+            ],
+            "2023": [
+              98.6,
+              98.1
+            ],
+            "2024": [
+              98.7,
+              98.4
+            ]
+          }
+        },
+        "operating_cash_flow": {
+          "a figure": 94.9,
+          "and the year before": 91.0,
+          "by year": {
+            "2016": [
+              93.6,
+              89.4
+            ],
+            "2017": [
+              90.7,
+              85.9
+            ],
+            "2018": [
+              89.5,
+              80.5
+            ],
+            "2019": [
+              92.9,
+              85.3
+            ],
+            "2020": [
+              96.8,
+              92.6
+            ],
+            "2021": [
+              97.7,
+              96.4
+            ],
+            "2022": [
+              98.2,
+              97.1
+            ],
+            "2023": [
+              98.2,
+              97.7
+            ],
+            "2024": [
+              98.7,
+              98.6
+            ]
+          }
+        },
+        "inventory": {
+          "a figure": 58.7,
+          "and the year before": 58.0,
+          "by year": {
+            "2016": [
+              58.9,
+              57.8
+            ],
+            "2017": [
+              58.0,
+              57.1
+            ],
+            "2018": [
+              57.5,
+              56.7
+            ],
+            "2019": [
+              58.4,
+              57.5
+            ],
+            "2020": [
+              59.1,
+              58.4
+            ],
+            "2021": [
+              59.4,
+              58.9
+            ],
+            "2022": [
+              58.9,
+              58.4
+            ],
+            "2023": [
+              59.2,
+              58.6
+            ],
+            "2024": [
+              59.3,
+              58.5
+            ]
+          }
+        },
+        "cash": {
+          "a figure": 96.8,
+          "and the year before": 96.4,
+          "by year": {
+            "2016": [
+              93.7,
+              93.6
+            ],
+            "2017": [
+              93.5,
+              93.1
+            ],
+            "2018": [
+              95.1,
+              94.8
+            ],
+            "2019": [
+              96.8,
+              96.3
+            ],
+            "2020": [
+              98.2,
+              97.7
+            ],
+            "2021": [
+              98.6,
+              98.1
+            ],
+            "2022": [
+              98.5,
+              97.9
+            ],
+            "2023": [
+              99.2,
+              98.5
+            ],
+            "2024": [
+              99.5,
+              98.9
+            ]
+          }
+        },
+        "short_term_investments": {
+          "a figure": 29.5,
+          "and the year before": 27.3,
+          "by year": {
+            "2016": [
+              27.4,
+              25.4
+            ],
+            "2017": [
+              27.4,
+              25.6
+            ],
+            "2018": [
+              28.4,
+              26.0
+            ],
+            "2019": [
+              31.2,
+              27.6
+            ],
+            "2020": [
+              29.6,
+              27.5
+            ],
+            "2021": [
+              30.1,
+              27.7
+            ],
+            "2022": [
+              30.6,
+              28.3
+            ],
+            "2023": [
+              30.8,
+              28.9
+            ],
+            "2024": [
+              30.6,
+              29.7
+            ]
+          }
+        },
+        "current_assets": {
+          "a figure": 82.6,
+          "and the year before": 82.0,
+          "by year": {
+            "2016": [
+              82.7,
+              81.1
+            ],
+            "2017": [
+              81.9,
+              81.0
+            ],
+            "2018": [
+              81.5,
+              80.8
+            ],
+            "2019": [
+              81.9,
+              81.2
+            ],
+            "2020": [
+              82.3,
+              81.7
+            ],
+            "2021": [
+              83.1,
+              82.8
+            ],
+            "2022": [
+              83.2,
+              83.0
+            ],
+            "2023": [
+              83.6,
+              83.3
+            ],
+            "2024": [
+              83.9,
+              83.6
+            ]
+          }
+        },
+        "current_liabilities": {
+          "a figure": 82.6,
+          "and the year before": 81.9,
+          "by year": {
+            "2016": [
+              82.6,
+              81.1
+            ],
+            "2017": [
+              81.8,
+              80.9
+            ],
+            "2018": [
+              81.5,
+              80.7
+            ],
+            "2019": [
+              81.9,
+              81.2
+            ],
+            "2020": [
+              82.3,
+              81.6
+            ],
+            "2021": [
+              83.1,
+              82.7
+            ],
+            "2022": [
+              83.2,
+              83.0
+            ],
+            "2023": [
+              83.6,
+              83.3
+            ],
+            "2024": [
+              83.9,
+              83.6
+            ]
+          }
+        },
+        "depreciation": {
+          "a figure": 78.5,
+          "and the year before": 76.3,
+          "by year": {
+            "2016": [
+              75.9,
+              72.4
+            ],
+            "2017": [
+              76.6,
+              74.3
+            ],
+            "2018": [
+              78.5,
+              75.3
+            ],
+            "2019": [
+              79.2,
+              77.3
+            ],
+            "2020": [
+              79.7,
+              78.0
+            ],
+            "2021": [
+              79.1,
+              77.0
+            ],
+            "2022": [
+              78.8,
+              77.1
+            ],
+            "2023": [
+              78.9,
+              77.6
+            ],
+            "2024": [
+              81.1,
+              80.5
+            ]
+          }
+        },
+        "minority_interest": {
+          "a figure": 52.2,
+          "and the year before": 50.4,
+          "by year": {
+            "2016": [
+              53.6,
+              51.5
+            ],
+            "2017": [
+              52.6,
+              50.9
+            ],
+            "2018": [
+              52.1,
+              50.1
+            ],
+            "2019": [
+              50.3,
+              48.3
+            ],
+            "2020": [
+              51.7,
+              48.9
+            ],
+            "2021": [
+              52.3,
+              50.7
+            ],
+            "2022": [
+              52.3,
+              50.9
+            ],
+            "2023": [
+              52.5,
+              50.9
+            ],
+            "2024": [
+              53.1,
+              52.0
+            ]
+          }
+        },
+        "long_term_debt": {
+          "a figure": 75.2,
+          "and the year before": 72.4,
+          "by year": {
+            "2016": [
+              76.0,
+              71.9
+            ],
+            "2017": [
+              75.4,
+              72.8
+            ],
+            "2018": [
+              75.1,
+              72.3
+            ],
+            "2019": [
+              74.5,
+              72.0
+            ],
+            "2020": [
+              75.3,
+              71.4
+            ],
+            "2021": [
+              75.2,
+              72.3
+            ],
+            "2022": [
+              74.9,
+              72.4
+            ],
+            "2023": [
+              75.3,
+              73.2
+            ],
+            "2024": [
+              75.5,
+              74.0
+            ]
+          }
+        },
+        "debt_due_in_a_year": {
+          "a figure": 52.2,
+          "and the year before": 47.4,
+          "by year": {
+            "2016": [
+              52.1,
+              46.4
+            ],
+            "2017": [
+              51.6,
+              46.3
+            ],
+            "2018": [
+              51.7,
+              46.1
+            ],
+            "2019": [
+              49.8,
+              45.4
+            ],
+            "2020": [
+              51.5,
+              45.6
+            ],
+            "2021": [
+              53.1,
+              48.0
+            ],
+            "2022": [
+              54.1,
+              50.0
+            ],
+            "2023": [
+              53.3,
+              50.1
+            ],
+            "2024": [
+              54.1,
+              51.5
+            ]
+          }
+        },
+        "short_term_borrowings": {
+          "a figure": 26.7,
+          "and the year before": 24.1,
+          "by year": {
+            "2016": [
+              27.7,
+              24.8
+            ],
+            "2017": [
+              26.2,
+              24.0
+            ],
+            "2018": [
+              26.5,
+              24.0
+            ],
+            "2019": [
+              26.2,
+              23.7
+            ],
+            "2020": [
+              27.4,
+              23.5
+            ],
+            "2021": [
+              26.5,
+              24.3
+            ],
+            "2022": [
+              26.3,
+              23.9
+            ],
+            "2023": [
+              26.6,
+              24.2
+            ],
+            "2024": [
+              26.4,
+              25.4
+            ]
+          }
+        },
+        "current_debt_all": {
+          "a figure": 23.0,
+          "and the year before": 21.4,
+          "by year": {
+            "2016": [
+              24.5,
+              22.4
+            ],
+            "2017": [
+              25.0,
+              22.5
+            ],
+            "2018": [
+              24.9,
+              22.7
+            ],
+            "2019": [
+              24.2,
+              22.7
+            ],
+            "2020": [
+              23.0,
+              21.3
+            ],
+            "2021": [
+              21.2,
+              20.0
+            ],
+            "2022": [
+              21.0,
+              19.6
+            ],
+            "2023": [
+              21.4,
+              20.2
+            ],
+            "2024": [
+              21.3,
+              20.8
+            ]
+          }
+        },
+        "long_term_debt_total": {
+          "a figure": 46.2,
+          "and the year before": 42.0,
+          "by year": {
+            "2016": [
+              45.4,
+              39.2
+            ],
+            "2017": [
+              45.2,
+              40.2
+            ],
+            "2018": [
+              45.3,
+              41.4
+            ],
+            "2019": [
+              44.8,
+              40.7
+            ],
+            "2020": [
+              46.3,
+              41.2
+            ],
+            "2021": [
+              47.3,
+              42.8
+            ],
+            "2022": [
+              46.7,
+              43.9
+            ],
+            "2023": [
+              47.0,
+              44.6
+            ],
+            "2024": [
+              49.2,
+              47.2
+            ]
+          }
+        }
+      },
+      "the_tag": {
+        "gross_profit": {
+          "GrossProfit": 64.8,
+          "made: Revenues less CostOfGoodsAndServicesSold": 11.8,
+          "made: RevenueFromContractWithCustomerExcludingAssessedTax less CostOfGoodsAndServicesSold": 8.2,
+          "made: Revenues less CostOfRevenue": 7.8,
+          "made: RevenueFromContractWithCustomerExcludingAssessedTax less CostOfRevenue": 2.7,
+          "made: SalesRevenueNet less CostOfGoodsAndServicesSold": 2.5,
+          "made: SalesRevenueNet less CostOfRevenue": 1.0,
+          "made: RevenueFromContractWithCustomerIncludingAssessedTax less CostOfGoodsAndServicesSold": 0.7,
+          "made: RevenueFromContractWithCustomerIncludingAssessedTax less CostOfRevenue": 0.5
+        },
+        "assets": {
+          "Assets": 100.0
+        },
+        "equity": {
+          "StockholdersEquity": 92.5,
+          "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": 7.5
+        },
+        "net_income": {
+          "NetIncomeLoss": 87.7,
+          "ProfitLoss": 10.5,
+          "NetIncomeLossAvailableToCommonStockholdersBasic": 1.7
+        },
+        "operating_cash_flow": {
+          "NetCashProvidedByUsedInOperatingActivities": 88.5,
+          "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations": 11.5
+        },
+        "inventory": {
+          "InventoryNet": 100.0
+        },
+        "cash": {
+          "CashAndCashEquivalentsAtCarryingValue": 92.6,
+          "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": 7.4
+        },
+        "short_term_investments": {
+          "ShortTermInvestments": 59.3,
+          "MarketableSecuritiesCurrent": 27.3,
+          "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 13.4
+        },
+        "current_assets": {
+          "AssetsCurrent": 100.0
+        },
+        "current_liabilities": {
+          "LiabilitiesCurrent": 100.0
+        },
+        "depreciation": {
+          "DepreciationDepletionAndAmortization": 65.4,
+          "DepreciationAndAmortization": 24.5,
+          "DepreciationAmortizationAndAccretionNet": 10.1
+        },
+        "minority_interest": {
+          "MinorityInterest": 100.0
+        },
+        "long_term_debt": {
+          "LongTermDebtNoncurrent": 69.0,
+          "LongTermDebtAndCapitalLeaseObligations": 30.3,
+          "made: LongTermDebt less LongTermDebtCurrent": 0.7
+        },
+        "debt_due_in_a_year": {
+          "LongTermDebtCurrent": 71.5,
+          "LongTermDebtAndCapitalLeaseObligationsCurrent": 28.5
+        },
+        "short_term_borrowings": {
+          "ShortTermBorrowings": 100.0
+        },
+        "current_debt_all": {
+          "DebtCurrent": 100.0
+        },
+        "long_term_debt_total": {
+          "LongTermDebt": 100.0
+        }
+      },
+      "may_be_zero": {
+        "gross_profit": 19979,
+        "assets": 0,
+        "equity": 0,
+        "net_income": 0,
+        "operating_cash_flow": 0,
+        "inventory": 19351,
+        "cash": 749,
+        "short_term_investments": 33111,
+        "current_assets": 8204,
+        "current_liabilities": 8204,
+        "depreciation": 1271,
+        "minority_interest": 22738,
+        "long_term_debt": 5495,
+        "debt_due_in_a_year": 11735,
+        "short_term_borrowings": 34433,
+        "current_debt_all": 35880,
+        "long_term_debt_total": 19760,
+        "unsafe": {
+          "debt: all five blank and may be zero": {
+            "member months": 4689,
+            "names": 98
+          },
+          "debt: of them, with an interest expense handed": {
+            "member months": 2526,
+            "names": 69
+          },
+          "debt: of them, interest expense over 0.5% of assets": {
+            "member months": 1353,
+            "names": 46
+          },
+          "inventory: blank and may be zero": {
+            "member months": 19351,
+            "names": 272
+          },
+          "inventory: of them, with cost of revenue and current assets handed": {
+            "member months": 4730,
+            "names": 97
+          },
+          "gross profit: blank and may be zero": {
+            "member months": 19979,
+            "names": 332
+          }
+        }
+      },
+      "two_period_ends": {
+        "net_income over assets": {
+          "member months with both": 49782,
+          "two period ends": 314,
+          "share": 0.6
+        },
+        "operating_cash_flow over assets": {
+          "member months with both": 48349,
+          "two period ends": 613,
+          "share": 1.3
+        },
+        "gross_profit over assets": {
+          "member months with both": 27345,
+          "two period ends": 930,
+          "share": 3.4
+        },
+        "net_income over equity": {
+          "member months with both": 49761,
+          "two period ends": 531,
+          "share": 1.1
+        },
+        "current_assets over current_liabilities": {
+          "member months with both": 42078,
+          "two period ends": 9,
+          "share": 0.0
+        }
+      }
+    },
+    "sp400": {
+      "member_months": 40400,
+      "the_year_before": {
+        "gross_profit": {
+          "a figure": 54.2,
+          "and the year before": 51.9,
+          "by year": {
+            "2016": [
+              49.4,
+              48.0
+            ],
+            "2017": [
+              49.7,
+              47.8
+            ],
+            "2018": [
+              48.7,
+              47.9
+            ],
+            "2019": [
+              53.5,
+              49.0
+            ],
+            "2020": [
+              55.7,
+              52.8
+            ],
+            "2021": [
+              56.8,
+              54.1
+            ],
+            "2022": [
+              58.2,
+              56.2
+            ],
+            "2023": [
+              59.0,
+              56.4
+            ],
+            "2024": [
+              59.9,
+              58.3
+            ]
+          }
+        },
+        "assets": {
+          "a figure": 98.7,
+          "and the year before": 97.9,
+          "by year": {
+            "2016": [
+              97.8,
+              96.1
+            ],
+            "2017": [
+              98.1,
+              96.9
+            ],
+            "2018": [
+              98.5,
+              97.6
+            ],
+            "2019": [
+              98.5,
+              97.8
+            ],
+            "2020": [
+              98.9,
+              98.9
+            ],
+            "2021": [
+              99.0,
+              98.4
+            ],
+            "2022": [
+              99.4,
+              98.1
+            ],
+            "2023": [
+              99.4,
+              98.8
+            ],
+            "2024": [
+              99.5,
+              99.2
+            ]
+          }
+        },
+        "equity": {
+          "a figure": 98.8,
+          "and the year before": 97.7,
+          "by year": {
+            "2016": [
+              98.0,
+              95.0
+            ],
+            "2017": [
+              98.3,
+              96.8
+            ],
+            "2018": [
+              98.5,
+              97.4
+            ],
+            "2019": [
+              98.5,
+              97.8
+            ],
+            "2020": [
+              98.9,
+              98.4
+            ],
+            "2021": [
+              99.1,
+              98.4
+            ],
+            "2022": [
+              99.4,
+              98.3
+            ],
+            "2023": [
+              99.4,
+              98.7
+            ],
+            "2024": [
+              99.5,
+              99.2
+            ]
+          }
+        },
+        "net_income": {
+          "a figure": 96.4,
+          "and the year before": 94.5,
+          "by year": {
+            "2016": [
+              94.9,
+              92.8
+            ],
+            "2017": [
+              95.1,
+              93.0
+            ],
+            "2018": [
+              95.3,
+              92.6
+            ],
+            "2019": [
+              96.6,
+              93.8
+            ],
+            "2020": [
+              97.9,
+              96.2
+            ],
+            "2021": [
+              97.2,
+              95.7
+            ],
+            "2022": [
+              97.2,
+              95.8
+            ],
+            "2023": [
+              96.6,
+              95.1
+            ],
+            "2024": [
+              98.0,
+              96.3
+            ]
+          }
+        },
+        "operating_cash_flow": {
+          "a figure": 93.7,
+          "and the year before": 89.6,
+          "by year": {
+            "2016": [
+              92.0,
+              88.4
+            ],
+            "2017": [
+              89.1,
+              85.6
+            ],
+            "2018": [
+              87.4,
+              77.8
+            ],
+            "2019": [
+              91.7,
+              83.0
+            ],
+            "2020": [
+              97.4,
+              92.7
+            ],
+            "2021": [
+              97.3,
+              96.2
+            ],
+            "2022": [
+              96.4,
+              95.2
+            ],
+            "2023": [
+              96.7,
+              94.9
+            ],
+            "2024": [
+              97.6,
+              96.5
+            ]
+          }
+        },
+        "inventory": {
+          "a figure": 54.2,
+          "and the year before": 53.5,
+          "by year": {
+            "2016": [
+              54.9,
+              54.0
+            ],
+            "2017": [
+              54.7,
+              53.8
+            ],
+            "2018": [
+              54.5,
+              53.6
+            ],
+            "2019": [
+              53.7,
+              53.0
+            ],
+            "2020": [
+              52.5,
+              52.3
+            ],
+            "2021": [
+              52.7,
+              52.4
+            ],
+            "2022": [
+              54.9,
+              54.3
+            ],
+            "2023": [
+              55.3,
+              54.7
+            ],
+            "2024": [
+              54.5,
+              54.0
+            ]
+          }
+        },
+        "cash": {
+          "a figure": 96.2,
+          "and the year before": 95.3,
+          "by year": {
+            "2016": [
+              94.2,
+              93.8
+            ],
+            "2017": [
+              94.8,
+              94.6
+            ],
+            "2018": [
+              95.2,
+              94.8
+            ],
+            "2019": [
+              95.4,
+              94.9
+            ],
+            "2020": [
+              96.2,
+              95.7
+            ],
+            "2021": [
+              96.8,
+              95.4
+            ],
+            "2022": [
+              97.4,
+              95.4
+            ],
+            "2023": [
+              98.3,
+              96.8
+            ],
+            "2024": [
+              98.8,
+              97.8
+            ]
+          }
+        },
+        "short_term_investments": {
+          "a figure": 17.4,
+          "and the year before": 15.6,
+          "by year": {
+            "2016": [
+              17.1,
+              15.2
+            ],
+            "2017": [
+              16.5,
+              14.8
+            ],
+            "2018": [
+              16.8,
+              14.7
+            ],
+            "2019": [
+              18.6,
+              16.0
+            ],
+            "2020": [
+              17.9,
+              17.1
+            ],
+            "2021": [
+              17.5,
+              15.5
+            ],
+            "2022": [
+              17.1,
+              15.2
+            ],
+            "2023": [
+              17.2,
+              15.6
+            ],
+            "2024": [
+              17.8,
+              16.4
+            ]
+          }
+        },
+        "current_assets": {
+          "a figure": 76.1,
+          "and the year before": 75.4,
+          "by year": {
+            "2016": [
+              76.5,
+              75.1
+            ],
+            "2017": [
+              76.2,
+              75.3
+            ],
+            "2018": [
+              76.5,
+              75.5
+            ],
+            "2019": [
+              76.2,
+              75.4
+            ],
+            "2020": [
+              75.0,
+              75.0
+            ],
+            "2021": [
+              74.7,
+              74.2
+            ],
+            "2022": [
+              76.0,
+              74.9
+            ],
+            "2023": [
+              77.6,
+              76.8
+            ],
+            "2024": [
+              77.4,
+              77.1
+            ]
+          }
+        },
+        "current_liabilities": {
+          "a figure": 76.1,
+          "and the year before": 75.4,
+          "by year": {
+            "2016": [
+              76.5,
+              75.1
+            ],
+            "2017": [
+              76.2,
+              75.3
+            ],
+            "2018": [
+              76.5,
+              75.5
+            ],
+            "2019": [
+              76.2,
+              75.4
+            ],
+            "2020": [
+              75.0,
+              75.0
+            ],
+            "2021": [
+              74.7,
+              74.2
+            ],
+            "2022": [
+              76.0,
+              75.0
+            ],
+            "2023": [
+              77.6,
+              76.8
+            ],
+            "2024": [
+              77.4,
+              77.1
+            ]
+          }
+        },
+        "depreciation": {
+          "a figure": 80.6,
+          "and the year before": 78.2,
+          "by year": {
+            "2016": [
+              79.7,
+              76.8
+            ],
+            "2017": [
+              82.0,
+              78.6
+            ],
+            "2018": [
+              81.5,
+              78.8
+            ],
+            "2019": [
+              81.3,
+              78.9
+            ],
+            "2020": [
+              81.7,
+              78.4
+            ],
+            "2021": [
+              80.9,
+              79.3
+            ],
+            "2022": [
+              79.0,
+              78.0
+            ],
+            "2023": [
+              79.2,
+              77.0
+            ],
+            "2024": [
+              79.8,
+              78.6
+            ]
+          }
+        },
+        "minority_interest": {
+          "a figure": 38.3,
+          "and the year before": 36.6,
+          "by year": {
+            "2016": [
+              38.1,
+              35.0
+            ],
+            "2017": [
+              38.4,
+              36.0
+            ],
+            "2018": [
+              38.3,
+              36.3
+            ],
+            "2019": [
+              39.3,
+              37.5
+            ],
+            "2020": [
+              39.1,
+              37.3
+            ],
+            "2021": [
+              36.6,
+              35.6
+            ],
+            "2022": [
+              37.4,
+              36.2
+            ],
+            "2023": [
+              39.1,
+              38.3
+            ],
+            "2024": [
+              39.1,
+              38.5
+            ]
+          }
+        },
+        "long_term_debt": {
+          "a figure": 62.1,
+          "and the year before": 59.2,
+          "by year": {
+            "2016": [
+              63.8,
+              59.3
+            ],
+            "2017": [
+              64.3,
+              61.2
+            ],
+            "2018": [
+              63.3,
+              60.9
+            ],
+            "2019": [
+              62.4,
+              59.3
+            ],
+            "2020": [
+              59.7,
+              56.5
+            ],
+            "2021": [
+              58.3,
+              55.8
+            ],
+            "2022": [
+              60.9,
+              58.3
+            ],
+            "2023": [
+              63.4,
+              61.1
+            ],
+            "2024": [
+              62.6,
+              61.6
+            ]
+          }
+        },
+        "debt_due_in_a_year": {
+          "a figure": 45.5,
+          "and the year before": 41.4,
+          "by year": {
+            "2016": [
+              46.1,
+              39.9
+            ],
+            "2017": [
+              46.0,
+              42.0
+            ],
+            "2018": [
+              45.3,
+              41.5
+            ],
+            "2019": [
+              45.3,
+              40.8
+            ],
+            "2020": [
+              44.5,
+              40.3
+            ],
+            "2021": [
+              43.3,
+              40.3
+            ],
+            "2022": [
+              45.1,
+              41.0
+            ],
+            "2023": [
+              47.5,
+              43.5
+            ],
+            "2024": [
+              47.8,
+              45.8
+            ]
+          }
+        },
+        "short_term_borrowings": {
+          "a figure": 16.0,
+          "and the year before": 14.3,
+          "by year": {
+            "2016": [
+              14.7,
+              12.6
+            ],
+            "2017": [
+              14.9,
+              13.4
+            ],
+            "2018": [
+              16.0,
+              14.2
+            ],
+            "2019": [
+              16.4,
+              14.7
+            ],
+            "2020": [
+              16.9,
+              15.1
+            ],
+            "2021": [
+              14.9,
+              13.6
+            ],
+            "2022": [
+              15.4,
+              14.1
+            ],
+            "2023": [
+              17.7,
+              15.3
+            ],
+            "2024": [
+              18.2,
+              16.4
+            ]
+          }
+        },
+        "current_debt_all": {
+          "a figure": 11.5,
+          "and the year before": 10.7,
+          "by year": {
+            "2016": [
+              13.7,
+              12.8
+            ],
+            "2017": [
+              12.8,
+              12.1
+            ],
+            "2018": [
+              13.0,
+              11.8
+            ],
+            "2019": [
+              11.9,
+              11.1
+            ],
+            "2020": [
+              9.5,
+              8.8
+            ],
+            "2021": [
+              9.4,
+              8.3
+            ],
+            "2022": [
+              10.9,
+              10.1
+            ],
+            "2023": [
+              11.0,
+              10.2
+            ],
+            "2024": [
+              11.8,
+              11.6
+            ]
+          }
+        },
+        "long_term_debt_total": {
+          "a figure": 44.2,
+          "and the year before": 40.5,
+          "by year": {
+            "2016": [
+              44.5,
+              38.5
+            ],
+            "2017": [
+              43.9,
+              41.0
+            ],
+            "2018": [
+              42.3,
+              39.0
+            ],
+            "2019": [
+              43.1,
+              39.6
+            ],
+            "2020": [
+              45.0,
+              41.1
+            ],
+            "2021": [
+              44.1,
+              40.3
+            ],
+            "2022": [
+              44.6,
+              40.8
+            ],
+            "2023": [
+              45.0,
+              42.1
+            ],
+            "2024": [
+              46.0,
+              43.7
+            ]
+          }
+        }
+      },
+      "the_tag": {
+        "gross_profit": {
+          "GrossProfit": 75.2,
+          "made: Revenues less CostOfGoodsAndServicesSold": 7.5,
+          "made: RevenueFromContractWithCustomerExcludingAssessedTax less CostOfGoodsAndServicesSold": 6.8,
+          "made: Revenues less CostOfRevenue": 3.1,
+          "made: SalesRevenueNet less CostOfGoodsAndServicesSold": 2.6,
+          "made: RevenueFromContractWithCustomerExcludingAssessedTax less CostOfRevenue": 2.1,
+          "made: RevenueFromContractWithCustomerIncludingAssessedTax less CostOfGoodsAndServicesSold": 1.4,
+          "made: SalesRevenueNet less CostOfRevenue": 1.3,
+          "made: RevenueFromContractWithCustomerIncludingAssessedTax less CostOfRevenue": 0.1
+        },
+        "assets": {
+          "Assets": 100.0
+        },
+        "equity": {
+          "StockholdersEquity": 94.2,
+          "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": 5.8
+        },
+        "net_income": {
+          "NetIncomeLoss": 88.6,
+          "ProfitLoss": 9.2,
+          "NetIncomeLossAvailableToCommonStockholdersBasic": 2.2
+        },
+        "operating_cash_flow": {
+          "NetCashProvidedByUsedInOperatingActivities": 87.4,
+          "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations": 12.6
+        },
+        "inventory": {
+          "InventoryNet": 100.0
+        },
+        "cash": {
+          "CashAndCashEquivalentsAtCarryingValue": 93.5,
+          "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": 6.5
+        },
+        "short_term_investments": {
+          "ShortTermInvestments": 63.9,
+          "MarketableSecuritiesCurrent": 18.7,
+          "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 17.4
+        },
+        "current_assets": {
+          "AssetsCurrent": 100.0
+        },
+        "current_liabilities": {
+          "LiabilitiesCurrent": 100.0
+        },
+        "depreciation": {
+          "DepreciationDepletionAndAmortization": 69.3,
+          "DepreciationAndAmortization": 23.0,
+          "DepreciationAmortizationAndAccretionNet": 7.7
+        },
+        "minority_interest": {
+          "MinorityInterest": 100.0
+        },
+        "long_term_debt": {
+          "LongTermDebtNoncurrent": 73.9,
+          "LongTermDebtAndCapitalLeaseObligations": 25.3,
+          "made: LongTermDebt less LongTermDebtCurrent": 0.8
+        },
+        "debt_due_in_a_year": {
+          "LongTermDebtCurrent": 73.9,
+          "LongTermDebtAndCapitalLeaseObligationsCurrent": 26.1
+        },
+        "short_term_borrowings": {
+          "ShortTermBorrowings": 100.0
+        },
+        "current_debt_all": {
+          "DebtCurrent": 100.0
+        },
+        "long_term_debt_total": {
+          "LongTermDebt": 100.0
+        }
+      },
+      "may_be_zero": {
+        "gross_profit": 15332,
+        "assets": 22,
+        "equity": 0,
+        "net_income": 0,
+        "operating_cash_flow": 0,
+        "inventory": 16818,
+        "cash": 433,
+        "short_term_investments": 30640,
+        "current_assets": 8694,
+        "current_liabilities": 8694,
+        "depreciation": 1120,
+        "minority_interest": 22860,
+        "long_term_debt": 7774,
+        "debt_due_in_a_year": 14926,
+        "short_term_borrowings": 31103,
+        "current_debt_all": 33048,
+        "long_term_debt_total": 17219,
+        "unsafe": {
+          "debt: all five blank and may be zero": {
+            "member months": 6965,
+            "names": 187
+          },
+          "debt: of them, with an interest expense handed": {
+            "member months": 4315,
+            "names": 126
+          },
+          "debt: of them, interest expense over 0.5% of assets": {
+            "member months": 2113,
+            "names": 74
+          },
+          "inventory: blank and may be zero": {
+            "member months": 16818,
+            "names": 359
+          },
+          "inventory: of them, with cost of revenue and current assets handed": {
+            "member months": 3535,
+            "names": 94
+          },
+          "gross profit: blank and may be zero": {
+            "member months": 15332,
+            "names": 364
+          }
+        }
+      },
+      "two_period_ends": {
+        "net_income over assets": {
+          "member months with both": 38934,
+          "two period ends": 322,
+          "share": 0.8
+        },
+        "operating_cash_flow over assets": {
+          "member months with both": 37833,
+          "two period ends": 511,
+          "share": 1.4
+        },
+        "gross_profit over assets": {
+          "member months with both": 21851,
+          "two period ends": 502,
+          "share": 2.3
+        },
+        "net_income over equity": {
+          "member months with both": 38958,
+          "two period ends": 483,
+          "share": 1.2
+        },
+        "current_assets over current_liabilities": {
+          "member months with both": 30763,
+          "two period ends": 0,
+          "share": 0.0
+        }
+      }
+    }
+  }
+}

@@ -27,6 +27,8 @@ AND TWO MORE since the owner's rulings of 24 Dec 2026 on report 02b, Section 5, 
 THE PASS RULE: nothing is unexplained. The rule 2 ones are counted by size, and the ten largest are printed to be read.
 
 The run of 23 Dec, on the table before those rulings, is results/filed_check_engine_run1.json, and the one before the last of them _run2.
+RUN A FOURTH TIME that day, after the decisions on the red team's review: the same rule. No figure changed for them, so what it gives should be
+what _run3 gave, less the sets of filings that stand for no member any more.
 
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_check_engine
 """
@@ -158,7 +160,6 @@ def one_set(parts: tuple) -> list[tuple]:
 def main() -> None:
     from concurrent.futures import ProcessPoolExecutor
 
-    from research.lab import company_numbers as numbers
     from research.lab import paths, results, run_settings
     from research.lab0 import guard
 
@@ -169,7 +170,7 @@ def main() -> None:
         source = settings.source()
         for month in settings.months_in():
             for key in settings.members[month.label]:
-                sets.add(tuple(numbers.filings_for(key, month.as_of, month.entry, source.today, source.earlier, source.carried)))
+                sets.add(make.parts_for(key, month, source))
     asked = sorted((parts for parts in sets if parts), key=filed.name_of)
     with ProcessPoolExecutor(make.WORKERS, initializer=cover.start_worker) as pool:
         rows = [row for found in pool.map(one_set, asked, chunksize=8) for row in found]

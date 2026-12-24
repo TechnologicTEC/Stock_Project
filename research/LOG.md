@@ -2202,3 +2202,153 @@ his words): the five points.
 place, the same as `e6fa714` has it. The one before it is kept beside it, as
 `pre-commit.before-24-dec-2026`. The commit that holds this line is the first through it, by its
 own choice of tests.
+
+## 2026-12-24 · Lead · THE DECISIONS ON THE FILED FIGURES' REVIEW, and four additions from WS-02's check, are built; NO TABLE IS MADE AGAIN YET. Stopped partway on the owner's word (first commit 5:20pm, written from 7:09pm NZ, from the clock)
+
+**Project decisions**, word for word in `HANDOFF.md`, "The filed figures: the work in hand"
+- The seven points on the red team's review, and the four additions on the check of WS-02 before
+  its first run. The lead's three readings stand. The yes to rename and remake the tables is given.
+
+**Done** (branch `lead/filed-figures-review`, tests first in each)
+- `4a158e6` the rules in words, before anything was built: rules 14 to 16, the 16 items, the six
+  names ruled month by month; the design's words brought to what is built. 2,973 passed, 3 skipped,
+  4 min 50 s.
+- `9011abb` those rules built; check 6; the year before in check 1; the red team's reader with the
+  new rules; the count of what each decision takes; the baseline's script and rule; the skill's
+  eight points; two rules from WS-02's hand-over. 3,512 passed, 3 skipped, 4 min 38 s.
+- `d19d446` check 6's control. 3,230 passed, 3 skipped, 4 min 53 s.
+- `71e5b5c` rules 17 to 19 in words, the search by plain words and the test of one tag. 3,527
+  passed, 3 skipped, 5 min 11 s.
+- The commit that holds this line: the lists of other tags, settled by meaning; the additions in
+  the lab, in check 1 and in the second reader; the results of the search and of the tag's test;
+  the hand-over; this entry.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- Check 6 on today's tables does not pass, as its control asks: all 18 ruled member months are told,
+  nothing it lists was unread, and the plant of another company is seen in 8 of 8 names
+  (`filed_check_right_company_run1.json`). In the review the same plant was seen in none.
+- `AvailableForSaleSecuritiesCurrent` fails its test: over 1% from `MarketableSecuritiesCurrent` in
+  95 of 205 cases, over 33 companies (`filed_investments_tag.json`).
+- The search read 1,327 companies' facts (`filed_zero_tags_search.json`).
+
+**Failed, or not as it should be**
+- The hook took 5 min 11 s at `71e5b5c`, over the line of five minutes with one session. To be
+  brought to the owner.
+- One test passed on the empty stub, since it looped over an empty list. It was seen to fail with
+  the rule taken out.
+- The first list of items was written as 14 and holds 16. Put right before its commit.
+- In check 6's own table of other names, STE's plant is not seen. Counted, and in its result.
+
+**Not done**
+- No table is renamed or made again, no check but the control is run, no baseline is run. No entry
+  was run, no return was read, no data was pulled.
+- `filed_decisions_count.py` and two paragraphs of the skill wait for the additions' words. Report
+  02b is not touched. `HANDOFF.md` has the list, the order and what each check should show.
+
+**Waiting on the owner**
+- Nothing. The next lead session goes on from the hand-over.
+
+**Blockers**
+- WS-02's first run waits for the new tables on `main`.
+
+## 2026-12-24 · Lead · THE FILED FIGURES ARE MADE A FOURTH TIME; checks 2, 3 and 4 as expected; CHECK 6 DOES NOT PASS, on one case. STOPPED for the owner's answer (first commit 7:23pm, written from 7:39pm NZ, from the clock)
+
+**Done** (branch `lead/filed-figures-review`)
+- The hand-over held against git first: it agreed.
+- `4aa7e50` the count of what each decision takes, with rules 17 and 19, and the skill's two
+  paragraphs, tests first. 3,667 passed, 3 skipped, 4 min 16 s.
+- `4df5ab2` the old records renamed; the four old tables are `_run3` in the data folder. 3,385 passed,
+  3 skipped, 3 min 49 s.
+- The tables made again, and checks 2, 3, 4 and 6 run once each.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- `filed_figures.json`: 2,801,368 and 3,024,506 rows. Balances, twelve months, full years, two bases and
+  below zero are each the count they were. Marks 1,361,262 and 1,472,867.
+- `filed_check_engine.json`: passes, 224,034 compared, none unexplained, every count as in `_run3`.
+- `filed_check_filings.json`: every count as in `_run3`.
+- `filed_check_no_lookahead.json`: passes, 20,205,293 rows, 0 differ, 8,043 of 8,043 planted rows seen.
+
+**Failed, or not as it should be**
+- `filed_check_right_company.json` does not pass, on its first rule: 1 case unread, of 22,703. All 18
+  ruled member months are as ruled, and the plant is seen in 8 of 8 names. The case is ARRS, S&P 400,
+  2015-12-31, handed ARRIS Group (`0001141107`), as ruled. The index's name for ARRS when it was added is
+  "ARRIS Group", the same; its name when it was removed is "Arris International", which differs. The
+  check lets such a difference through only where the same name and company were read in another month.
+  ARRS has its own company in this one month alone, so there is no other.
+
+**Not done**
+- Checks 1 and 5, the baseline, the second reader's comparison, the count, and the words. No entry was run, no
+  return was read, no data was pulled.
+
+**Waiting on the owner**
+- What is done with that one case.
+
+## 2026-12-24 · Lead · CHECK 6 PASSES, with its one case recorded as read; CHECK 1 DOES NOT PASS, on one company's figure. STOPPED for the owner's answer (first commit 7:50pm, written from 8:04pm NZ, from the clock)
+
+**Project decision**
+- On check 6: "Record it as read. I add this one case with its filing, rerun check 6, then carry on in
+  order".
+
+**Done** (branch `lead/filed-figures-review`)
+- `950fd58` ARRS on 2015-12-31 recorded as read (`phase_2/filed_right_company_read.csv`), tests first; it
+  opens no other month. The run that did not pass is `_run2`. 3,671 passed, 3 skipped, 3 min 46 s.
+- Check 6 again, and check 1 once, alone.
+- Report 02b: the review's issues 6, 7, 8, 11 and 12 in words.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- `filed_check_right_company.json`: passes, 0 unread, 18 of 18 as ruled, the plant seen in 8 of 8.
+
+**Failed, or not as it should be**
+- `filed_check_two_ways.json` does not pass: 3 unexplained of 3,654,120, and nothing off the page. All three are
+  Papa John's (PZZA, S&P 400), operating income a year before, on the as-of days of May, June and July 2020. The
+  lab hands 8.572 million; the second way has a blank by rule 15.
+- Why: its first quarter of 2018 was filed twice on 2019-05-07, at 27.317 million (10-K/A, accepted
+  first, 0001558370-19-004247) and 28.139 million (10-Q, 20 minutes later, 0001558370-19-004276). On
+  2019-08-06 the full year was filed again. With the later of the two the sum is 8.923 million, under 10%
+  from the first; with the earlier, 9.745 million, over it. The lab takes the later. Check 1's second way
+  tries each, and so does the text of the second reader, so check 7 is expected to part there too.
+- Counted over all 1,436 sets of filings: this is the only figure on which the choice turns.
+
+**Not done**
+- Check 5, the baseline, the second reader's comparison, the count, and the rest of the words. No entry was run, no
+  return was read, no data was pulled.
+
+**Waiting on the owner**
+- What is done with that one figure.
+
+## 2026-12-24 · Lead · THE FILED FIGURES ARE DONE A SECOND TIME: every check and the baseline pass on the tables made again; two cases read one by one; no item loses over 5% (first commit 8:14pm, written from 8:53pm NZ, from the clock)
+
+**Project decision** (word for word in `HANDOFF.md`, "While the tables were made and checked")
+- Papa John's figure is recorded as read for checks 1 and 7. Rule 15 says which of two filings on one day
+  is the newest: the one SEC accepted later. Four conditions under which a case like it need not stop the work.
+
+**Done** (branch `lead/filed-figures-review`)
+- `763f2f4` the rule's words; the case, with both its values and its filings
+  (`phase_2/filed_differences_read.csv`, `filed_cases_read.py`), tests first. 3,695 passed, 3 skipped, 3 min 24 s.
+- `cc5144c` checks 1 and 5 and the baseline. 3,413 passed, 3 skipped, 3 min 38 s.
+- The commit that holds this line: check 7, the count, report 02b with a test that holds its tables to the
+  result files, the design, the hand-over, the changelog.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- `filed_check_two_ways.json`: passes, 3,654,120 compared, 3 read one by one, none unexplained, nothing off the page.
+- `filed_check_extremes.json`: the same ten strangest as before, each right as filed or a known limit.
+- `review_24_dec_compare.json`: the rule passes, 2,904 of 2,905 equal, the commit's name the other.
+- `filed_second_compare.json`: passes, 4,773,880 cells. All of the S&P 500 agree; 3 of the S&P 400 differ, the three
+  read. Every figure both sides hand over has the same day.
+- `filed_decisions_count.json`: nothing not put down to a decision. The most a figure or a year before loses
+  is 2.24% (income tax's year before, S&P 500). Zeros held back, by item, are in report 02b, Section 7. The merger
+  cases still stand in 47 of 57 member months.
+
+**Failed, or not as it should be**
+- On the very day a piece is filed twice the lab tries both values, which the new sentence of rule 15
+  does not. It dates three figures of Stericycle 9 August 2016 and not 12 August. No month is scored between, so no
+  member month is touched: a known limit (`RULES.md`, 8 Dec 2026), in the design and in report 02b.
+- About thirty shares printed in report 02b and the hand-over had moved by 0.1 or 0.2, by the 18 member
+  months ruled. Found by a test written for it.
+- STE's plant is still not seen by check 6: counted there, as before.
+
+**Not done**
+- No entry was run, no new return was read, no data was pulled.
+
+**Next**
+- The pull request. Then WS-02's five steps, in `HANDOFF.md`.

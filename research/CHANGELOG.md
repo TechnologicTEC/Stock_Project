@@ -10524,3 +10524,41 @@ red team's path in `RULES.md` and `PROGRAM.md` Section 9; a feature built from c
 skill and `RULES.md`; report 02a (growth's spread 0.142, valuation 15% and 33%, "23% to 26%",
 and the order of the months, which the review tested); the moved note's place, in WS-06's own
 hand-over and log.
+
+## 2026-12-24 (THE FILED FIGURES after their review and WS-02's check: rules 14 to 19, not yet in a table)
+
+**Project decisions**: word for word in `HANDOFF.md`, "The filed figures: the work in hand". When
+a new hand-over replaces that one, they are moved here.
+
+**What changed in the lab**, none of it in a table yet
+
+| What | Where | Why |
+|---|---|---|
+| `may_be_zero` for 16 items alone, and for no debt item beside an interest cost | `filed_figures.py`, `features/filed.py` | Issue 4 of the review; rule 14 |
+| The year before is blank where its period was filed again over 10% from the first | The same | Issue 3; rule 15 |
+| Six names ruled in 18 member months; JCI's market cap blank there | `phase_2/filed_for_rulings.csv`, `company_numbers.py`, `feature_tables.py` | Issue 1; rule 16 |
+| Another tag for the same line leaves the mark | `filed_other_tags.py` | Issue 1 of WS-02's check; rule 17 |
+| `AvailableForSaleSecuritiesCurrent` is no tag of the item | `phase_2/filed_investments_tag.py` | It failed its test; rule 18 |
+| A balance's mark looks back 374 days | `features/filed.py` | Issue 2 of WS-02's check; rule 19 |
+| Check 6, whose filings; check 1 compares the year before | `phase_2/filed_check_right_company.py`, `filed_check_two_ways.py` | Issues 2 and 8 |
+
+**Settled by the lead, for the owner to strike**
+- To the check's lists of tags were added other names the same search found that say the same line,
+  and eight more totals of debt. They stand apart from the check's own in `filed_other_tags.py`.
+- Dividends to minority holders of a subsidiary are not the company's own: those tags are left off.
+
+## 2026-12-24 (THE FILED FIGURES made a fourth time, with rules 14 to 19 in the tables; two cases read one by one)
+
+**Project decisions** that evening, word for word in `HANDOFF.md`, "While the tables were made and checked".
+The tags added to the check's own lists stand.
+
+| What changed | Where | Why |
+|---|---|---|
+| Rule 15: of two filings on one day, the one SEC accepted later is the newest | `filed-figures-design.md` | The words did not say, and two readings parted on it. The tables did not change for it |
+| One case let through in check 6, by its list, name, month and company; it opens no other month | `phase_2/filed_right_company_read.csv` | ARRS has its own company in one month alone, so no other had been read |
+| One figure let through in checks 1 and 7, with both its values held | `phase_2/filed_differences_read.csv`, `filed_cases_read.py` | Papa John's operating income a year before, May to July 2020 |
+| The count puts a zero held back down to every rule that holds it back, and brings none for its size; an item's losses to every decision are added together before the 5% | `phase_2/filed_decisions_count.py` | The additions on WS-02's check; set before the count was run |
+| Report 02b's tables are held to the result files | `tests/research/test_report_02b.py` | `RULES.md`, 14 Dec 2026, 5.3 |
+
+**The runs that did not pass are kept**: `filed_check_right_company_run2.json` and
+`filed_check_two_ways_run4.json`. No check's rule was loosened and neither reading was changed.

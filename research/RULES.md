@@ -438,6 +438,14 @@ Zimmermann's Open Source Asset Pricing: `SignalDoc.csv` in their repository.
   is Novy-Marx's (2016).
 - **Where the list's words and its code differ, the code decides.** So a tier
   is checked against the code, not the table alone.
+- **"A yearly definition read on the last twelve months, by the day they became
+  public, keeps the list's rating: the formula and the span are the same, and
+  only how soon it is read differs. A version on one quarter's flow is another
+  definition. Each entry says this."** (Project decision, 24 Dec 2026, from
+  WS-02's hand-over.)
+- **NOA and INVCH are WS-02's and not WS-07's** (project decision, 24 Dec 2026):
+  net operating assets, and the change in inventory. WS-07 leaves both off its
+  list.
 
 ## Added on 24 Dec 2026: the combination entry (project decisions, 23 and 24 Dec 2026)
 
@@ -466,6 +474,16 @@ Zimmermann's Open Source Asset Pricing: `SignalDoc.csv` in their repository.
   `research/lab/hook_set.py`: the lead adds one there when its findings report is
   on `main`. A commit that holds a hand-over leaves them out in the same way.
   `RESEARCH_HOOK=all` and a merge being finished run them too.
+
+## Added on 24 Dec 2026: the filed figures, after their review (project decisions)
+
+- **The tables of filed figures have six standing checks**, and a table made again
+  passes them all before it is used: `filed_check_two_ways`, `_engine`,
+  `_filings`, `_no_lookahead`, `_extremes` and, since the review, `_right_company`
+  in `research/workstreams/phase_2/`. The last holds whose filings a name is
+  handed to sources the lab's lists were not made from; the first five cannot see it.
+- **A change to the lists of earlier companies, or to
+  `filed_for_rulings.csv`, is a change to these tables.**
 
 ## Added on 24 Dec 2026: what WS-06's close left
 
