@@ -48,6 +48,22 @@ def test_a_day_the_lab_knew_a_figure_before_it_was_public_is_counted(monkeypatch
     assert beside.own_side(("0000000001", {DAY: 1}, lab(9.0, 4.0)))[2] == {"the lab's day earlier": 1}
 
 
+@pytest.mark.parametrize("kind, there, here, what, lab_has, reader_has", [
+    ("a year before there, blank here", (9.0, 4.0, False), (9.0, None, False), "the year before", 4.0, None), ("a figure: two apart", (9.0, 4.0, False), (8.0, 4.0, False), "the figure", 9.0, 8.0),
+    ("not there, may be zero here", (None, None, False), (None, None, True), "may be zero", False, True)])
+def test_a_difference_is_asked_for_by_its_own_two_values(kind, there, here, what, lab_has, reader_has):
+    """What a case that was read (filed_cases_read.py) is held to. The kind is the red team's word for the first of the three that differs."""
+    assert beside.compare.kind_of(there, here) == kind
+    row = {"filings": "0000000001", "day": DAY, "item": "assets", "kind": kind, "lab": there, "reader": [*here, "Assets"]}
+    assert beside.asked_of("sp400", row) == dict(index="sp400", filings="0000000001", day=DAY, item="assets", what=what, lab=lab_has, other=reader_has)
+
+
+def test_a_case_read_for_a_year_before_covers_no_row_whose_flag_differs_too():
+    row = {"filings": "0000000001", "day": DAY, "item": "assets", "kind": "a year before there, blank here", "lab": (9.0, 4.0, True), "reader": [9.0, None, False]}
+
+    assert beside.asked_of("sp400", row)["what"] == "more than one"
+
+
 # --- the count ----------------------------------------------------------------------------------------------------
 
 UNTIL = D("2023-03-31")                                                          # the last day of the operating cash flow

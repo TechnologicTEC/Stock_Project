@@ -27,7 +27,8 @@ where there is none, whether the blank may be read as zero. Share counts are com
 
 THE PASS RULE. The two agree in every member month, but for one difference that a rule explains and code can tell: RULE 1, where
 the company has a report that SEC accepted after its filing day, and the two agree once the second way waits for the acceptance
-day. Every other difference counts as unexplained until it has been read. One kind is marked "may be rule 9": the second way does
+day. Every other difference counts as unexplained until it has been read. ONE FIGURE HAS BEEN, and is let through on the owner's word (24 Dec 2026), with
+both its values held: filed_differences_read.csv, by filed_cases_read.py. The run that listed it did not pass, and is kept as _run4. One kind is marked "may be rule 9": the second way does
 not know the first days of its twelve months, so it makes a figure from two halves that begin over 5 days apart and the table does
 not. AND THE PAGE: for each item whose tags did not change, the share
 of member months the table covers by its own tags is the design's, to the one decimal it prints, in each index and in all years
@@ -66,6 +67,7 @@ from pathlib import Path
 
 from research.lab import filed_figures as filed
 from research.lab.filed_other_tags import OTHER_TAGS
+from research.workstreams.phase_2 import filed_cases_read as read
 from research.workstreams.phase_2 import filed_figures_make as make
 from research.workstreams.phase_2 import filings_coverage as cover
 
@@ -439,6 +441,13 @@ def differences(mine: dict, zeros: set, other: dict) -> list[tuple]:
     return out
 
 
+def asked_of(index: str, parts: tuple, day: date, name: str, what: str, mine: dict, zeros: set, other: dict) -> dict:
+    """What filed_cases_read.case_of is asked of one of differences' answers: both sides' own value."""
+    a, b = mine.get(name), other["plain"][name]
+    lab, second = {read.FIGURE: (a and a[2], b and b[2]), read.BEFORE: (a and a[4], other["before"].get(name)), read.ZERO: (name in zeros, name in other["may be zero"])}[what]
+    return {"index": index, "filings": filed.name_of(parts), "day": day, "item": name, "what": what, "lab": lab, "other": second}
+
+
 def main() -> None:
     from concurrent.futures import ProcessPoolExecutor
 
@@ -509,7 +518,8 @@ def main() -> None:
                 row |= {"handed": a, "second way": b, "second way's year before": other["before"].get(name)}
                 if filed.ITEMS[name].flow and b and b[0] in filed.ITEMS[name].made and (a is None or a[0] in filed.ITEMS[name].made):
                     row["may be"] = "rule 9"
-            unexplained.append(row)
+            unexplained.append({**row, "asked": asked_of(index, parts, day, name, what, mine, zeros, other)})
+    unexplained, let_through = read.split(unexplained, read.read())
 
     page = json.loads(PAGE.read_text(encoding="utf-8"))
     years = sorted({year for _, year in total})
@@ -533,7 +543,7 @@ def main() -> None:
     result = {"what": "every figure a feature would be handed, read a second way; the method is the script's own text", "the_method": __doc__, "no_return_read": True,
               "member_months": {f"{index} {year}": n for (index, year), n in sorted(total.items())}, "compared": len(rows) * len(filed.ITEMS),
               "passes": not unexplained and not not_the_page, "explained": {" | ".join(what): n for what, n in sorted(explained.items())},
-              "unexplained": len(unexplained), "unexplained_rows": unexplained[:400],
+              "read_one_by_one": let_through, "unexplained": len(unexplained), "unexplained_rows": unexplained[:400],
               "items_whose_tags_did_not_change": unchanged, "off_the_page": off_the_page, "off_the_page_and_not_by_rule_1": not_the_page,
               "put_back_member_months": {name: {index: count[("put back", name, index, "all")] for index in make.INDEXES} for name in unchanged},
               "covered": table("covered", [*filed.ITEMS, "market_cap"]), "by_its_own_tags": table("own tag", filed.ITEMS), "stands_in": table("stands in", ("revenue", "gross_profit")),
@@ -547,7 +557,7 @@ def main() -> None:
               "member_months_by_item": {word: {name: {index: count[(word, name, index, "all")] for index in make.INDEXES} for name in filed.ITEMS}
                                 for word in ("covered", "with a year before", "year before filed again", "share count filed again", "may be zero")}}
     print(results.write_new(RESULT, result, default=str).name, "PASSES" if result["passes"] else "DOES NOT PASS")
-    print(result["compared"], "compared; explained", result["explained"], "; unexplained", len(unexplained), "; off the page", len(off_the_page), len(not_the_page))
+    print(result["compared"], "compared; explained", result["explained"], "; read one by one", len(let_through), "; unexplained", len(unexplained), "; off the page", len(off_the_page), len(not_the_page))
 
 
 if __name__ == "__main__":

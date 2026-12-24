@@ -11,7 +11,9 @@ THE RULE is the red team's: two cells AGREE when both have a figure or both are 
 figure a year before, and `may_be_zero` is the same.
 IT PASSES where, with the reader's five open choices set the lab's way ("all five", the red team's switches) and the two causes that the review read put in
 (filed_second_reader, `read_causes`), NOT ONE CELL DIFFERS, no month without a set of filings has a figure, and no figure is dated by the lab before
-the day this reader gives it. A difference is read and brought to the owner; nothing is changed to make it agree.
+the day this reader gives it. A difference is read and brought to the owner; nothing is changed to make it agree. ONE FIGURE WAS READ BEFORE THIS WAS FIRST RUN,
+and is let through on the owner's word (24 Dec 2026), with both its values held: filed_differences_read.csv, by filed_cases_read.py. A case more is
+added there by itself, under the owner's four conditions of that day.
 COUNTED beside it, deciding nothing: the reading as the red team committed it, with the same rules added.
 
 WHOSE FILINGS a month is handed is taken from the lab's table: check 6 is for that.
@@ -29,6 +31,7 @@ from pathlib import Path
 
 from research.reviews.filed_figures import compare_reader as compare
 from research.reviews.filed_figures import own_reader as R
+from research.workstreams.phase_2 import filed_cases_read as read
 from research.workstreams.phase_2 import filed_second_reader as second
 
 RESULT = Path(__file__).resolve().parent / "results" / "filed_second_compare.json"
@@ -69,6 +72,17 @@ def own_side(job: tuple) -> tuple[Counter, list, Counter]:
     return counts, differ, known
 
 
+def asked_of(index: str, row: dict) -> dict:
+    """What filed_cases_read.case_of is asked of a row that differs. Where more than one of the three differs, no case covers it."""
+    def close(one, other) -> bool:
+        return one is other if one is None or other is None else compare.close(one, other)
+
+    there, here = row["lab"], row["reader"]
+    apart = [k for k in range(3) if (bool(there[k]) != bool(here[k]) if k == 2 else not close(there[k], here[k]))]
+    what, k = ((read.FIGURE, read.BEFORE, read.ZERO)[apart[0]], apart[0]) if len(apart) == 1 else ("more than one", 0)
+    return {"index": index, "filings": row["filings"], "day": row["day"], "item": row["item"], "what": what, "lab": there[k], "other": here[k]}
+
+
 def main() -> None:
     from concurrent.futures import ProcessPoolExecutor
 
@@ -101,6 +115,7 @@ def main() -> None:
                 counts.update(tally)
                 differ += rows
                 known.update(how)
+        differ, let_through = read.split([{**row, "asked": asked_of(index, row)} for row in differ], read.read())
         something = int((no_set["value"].notna() | no_set["before"].notna() | no_set["may_be_zero"]).sum())
         kinds = {word: Counter() for word in SWITCHES}
         for (word, _, _, kind), n in counts.items():
@@ -110,10 +125,10 @@ def main() -> None:
             "cells_with_no_set_that_hold_something": something, "by reading": {word: dict(found.most_common()) for word, found in kinds.items()},
             "all five, by item and kind": {f"{item} | {kind}": sum(n for (word, one, _, what), n in counts.items() if (word, one, what) == ("all five", item, kind))
                                            for item, kind in sorted({(row["item"], row["kind"]) for row in differ})},
-            "the_day_known": dict(known), "rows_to_read": differ[:TO_READ],
+            "the_day_known": dict(known), "read_one_by_one": let_through, "unread": len(differ), "rows_to_read": differ[:TO_READ],
             "passes": not differ and not something and not known["the lab's day earlier"]}
         print(index, out["indexes"][index]["cells"], "cells;", {word: sum(n for kind, n in found.items() if kind != compare.AGREE) for word, found in kinds.items()}, "differ;",
-              dict(known), "; with no set and something", something, flush=True)
+              "read one by one", len(let_through), "; unread", len(differ), dict(known), "; with no set and something", something, flush=True)
     out["passes"] = all(one["passes"] for one in out["indexes"].values())
     print(results.write_new(RESULT, out, default=str).name, "PASSES" if out["passes"] else "DOES NOT PASS")
 

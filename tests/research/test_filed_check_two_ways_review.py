@@ -120,6 +120,15 @@ def test_a_difference_in_the_year_before_is_seen_like_any_other(handed, zeros, o
     assert two_ways.differences({"assets": handed, "market_cap": True}, zeros, other) == expected
 
 
+@pytest.mark.parametrize("what, lab, second", [("the figure", 9.0, None), ("the year before", 4.0, 3.0), ("may be zero", True, False)])
+def test_a_difference_is_asked_for_by_its_own_two_values(what, lab, second):
+    """What a case that was read (filed_cases_read.py) is held to."""
+    mine, other = {"assets": ("Assets", WHEN, 9.0, False, 4.0)}, {"plain": {"assets": None}, "before": {"assets": 3.0}, "may be zero": []}
+
+    assert two_ways.asked_of("sp400", (("0000000001", None),), WHEN, "assets", what, mine, {"assets"}, other) == dict(
+        index="sp400", filings="0000000001", day=WHEN, item="assets", what=what, lab=lab, other=second)
+
+
 def test_what_one_set_of_filings_gives_for_a_day(monkeypatch):
     lines = facts(Assets=[NOW, THEN, balance(8.0, "2022-03-31", "2023-05-20")], CommonStockSharesOutstanding=[NOW, THEN, balance(8.0, "2022-03-31", "2023-05-01")],
                   **{OCF: A_YEAR})

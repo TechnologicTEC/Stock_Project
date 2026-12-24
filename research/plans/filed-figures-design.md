@@ -213,7 +213,11 @@ they were built and before what they change was counted.
    - a balance, or a year as filed: its own later versions, of the exact same period;
    - twelve months put together from three pieces, or a figure made from two others: on each
      day a piece was filed again, the sum is made again from the newest version of every piece
-     and held to the sum first made;
+     and held to the sum first made. **Of two filings on one day, the one SEC accepted later is
+     the newest** (the owner, 24 Dec 2026, on the one figure where it matters, Papa John's
+     operating income to March 2019). On the very day a piece is filed twice the code still tries
+     both values, which dates three figures of Stericycle 9 August 2016 and not 12 August; no
+     month is scored between the two days;
    - share counts are not covered: the ruling names balances and twelve months, and a count
      filed again at another value is most often a split, which the lab puts in itself. How
      many it would blank is counted.
