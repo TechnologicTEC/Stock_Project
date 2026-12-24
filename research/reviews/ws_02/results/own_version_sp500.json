@@ -1,0 +1,67 @@
+{
+  "index": "sp500",
+  "months": [
+    "2016-01",
+    "2024-05",
+    101
+  ],
+  "member_months": 50953,
+  "no_return_read": true,
+  "files": {
+    "filed_figures_sp500.parquet": "4145f446c209bebe6dc5e0a577e40308ec1015523c4a7867ff80ef126e89b1f0",
+    "filed_for_sp500.parquet": "d0481b017d4beb6de96f524e9b9cad27bffd1136005924e5962e4a8a20680cb3",
+    "membership_monthly_sp500.parquet": "ce1b48fe9a4d7c7bc93e998e4996bdfa8938cb9227f1fa1b97a30e949a549e49",
+    "universe_sp500.parquet": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb"
+  },
+  "each": {
+    "WS02-GPA": {
+      "name_months_with_a_value": 24975,
+      "months_with_20_names": 101,
+      "fewest_names_in_a_month": 186,
+      "most_names_in_a_month": 288
+    },
+    "WS02-NOA": {
+      "name_months_with_a_value": 35647,
+      "months_with_20_names": 101,
+      "fewest_names_in_a_month": 307,
+      "most_names_in_a_month": 382
+    },
+    "WS02-INVCH": {
+      "name_months_with_a_value": 28966,
+      "months_with_20_names": 101,
+      "fewest_names_in_a_month": 276,
+      "most_names_in_a_month": 299
+    },
+    "WS02-PACC": {
+      "name_months_with_a_value": 37649,
+      "months_with_20_names": 101,
+      "fewest_names_in_a_month": 316,
+      "most_names_in_a_month": 404
+    },
+    "WS02-ACCR": {
+      "name_months_with_a_value": 22952,
+      "months_with_20_names": 101,
+      "fewest_names_in_a_month": 177,
+      "most_names_in_a_month": 292
+    },
+    "WS02-CFOA": {
+      "name_months_with_a_value": 38370,
+      "months_with_20_names": 101,
+      "fewest_names_in_a_month": 332,
+      "most_names_in_a_month": 405
+    },
+    "WS02-DGPA": {
+      "name_months_with_a_value": 23794,
+      "months_with_20_names": 101,
+      "fewest_names_in_a_month": 176,
+      "most_names_in_a_month": 286
+    },
+    "WS02-ALL": {
+      "name_months_with_a_value": 35134,
+      "months_with_20_names": 101,
+      "fewest_names_in_a_month": 283,
+      "most_names_in_a_month": 389
+    }
+  },
+  "sha256_of_every_value": "3ca548b30e88b41d5265c56ea318d70a77ed29270637481f617f9b68ee58279e"
+}
