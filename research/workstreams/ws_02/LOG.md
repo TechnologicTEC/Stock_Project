@@ -113,3 +113,45 @@ three papers. No data was pulled.
 
 **Decided** (the owner, that night, before any result; written from 11:31pm NZ, from the clock): "Accept both. WS02-ACCR stays, the lab's tag rule stays; WS02-GPA is next to
 run". WS02-GPA was not run in this session, which was told to run no entry: it is the next session's.
+
+## 2026-12-25 · Part 4: the runs (8:31am to 11:31am NZ, from the clock)
+
+**Asked** (the owner, before the first run): all eight entries run in the list's order, `WS02-ALL` last, each index's files committed and each result recorded before the next; nothing
+beside a run; no result changes anything that follows. The branch was clean at `3ba38e5`.
+
+**Done.** Each run began from a clean working copy, and the hook accepted each of the 24 commits on its short set: 312 passed, read on 23 of them (below).
+
+| Entry | S&P 500: its files, its run | S&P 400: its files, its run | The result in the registry |
+|---|---|---|---|
+| WS02-GPA | `3472343`, 509 s | `12588b6`, 508 s | `fb49602` |
+| WS02-NOA | `6589fd1`, 635 s | `ea8bb0a`, 498 s | `2545366` |
+| WS02-INVCH | `b114b08`, 583 s | `220af9d`, 459 s | `b7b6cc0` |
+| WS02-PACC | `8bf6180`, 705 s | `faa5d11`, 483 s | `224ab6d` |
+| WS02-ACCR | `64bd0c7`, 532 s | `61ddcaf`, 451 s | `83d9d09` |
+| WS02-CFOA | `cf90a18`, 680 s | `9ea2974`, 444 s | `2bee084` |
+| WS02-DGPA | `29e8629`, 538 s | `b04bad3`, 449 s | `e59d8da` |
+| WS02-ALL | `04e2418`, 593 s | `d638591`, 483 s | `898ade2` |
+
+**Checked, on every one of the 16 reports** before its files were committed: every part is there at all four holds; it is on the pinned engine; the four tables are named with their
+hashes, each the hash of the file on disk; the noise t values are saved, their digest is the report's, and the noise bars at 21 days made again from them are the report's;
+the coverage is the hand-over's to the name-month, for the window and for every year. None is stamped.
+
+**Found.** At 21 trading days, on 101 months. The mean IC, the t, the bars, the verdict and the FDR input are the S&P 500's.
+
+| Entry | Tier, bars at | Mean IC | t | Student's bar | Noise bar | Verdict | The S&P 400's clause | Predicted sign, S&P 500: discovery / validation | Predicted sign, S&P 400: discovery / validation | Incremental IC, S&P 500 / S&P 400 | FDR input |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| WS02-GPA | A, 5% | -0.0020 | -0.14 | 1.98 | 2.31 | not shown | on the predicted side: no | yes (+0.0063) / no (-0.0207) | no (-0.0129) / yes (+0.0021) | -0.0148 (no) / -0.0058 (no) | 0.9079 |
+| WS02-NOA | A, 5% | +0.0142 | 1.83 | 1.98 | 2.25 | not shown | on the predicted side: yes | yes (+0.0195) / yes (+0.0023) | yes (+0.0124) / no (-0.0151) | +0.0040 (yes) / +0.0043 (yes) | 0.1009 |
+| WS02-INVCH | A, 5% | +0.0017 | 0.15 | 1.98 | 2.34 | not shown | on the predicted side: yes | no (-0.0046) / yes (+0.0158) | yes (+0.0034) / yes (+0.0083) | -0.0018 (no) / +0.0068 (yes) | 0.9021 |
+| WS02-PACC | A, 5% | -0.0045 | -0.42 | 1.98 | 2.24 | not shown | on the predicted side: no | no (-0.0073) / yes (+0.0018) | yes (+0.0066) / no (-0.0251) | -0.0070 (no) / -0.0051 (no) | 0.7251 |
+| WS02-ACCR | A, 5% | -0.0150 | -1.43 | 1.98 | 2.04 | not shown | on the predicted side: no | no (-0.0206) / no (-0.0024) | no (-0.0079) / yes (+0.0007) | -0.0181 (no) / -0.0174 (no) | 0.1781 |
+| WS02-CFOA | B, 0.5% | +0.0178 | 1.44 | 2.87 | 3.26 | not shown | on the predicted side: yes, clears both bars at 5%: no | yes (+0.0217) / yes (+0.0091) | yes (+0.0033) / yes (+0.0208) | +0.0127 (yes) / +0.0124 (yes) | 0.2167 |
+| WS02-DGPA | B, 0.5% | -0.0136 | -1.23 | 2.87 | 3.28 | not shown | on the predicted side: no, clears both bars at 5%: yes | no (-0.0179) / no (-0.0040) | no (-0.0309) / no (-0.0053) | -0.0212 (no) / -0.0210 (no) | 0.3064 |
+| WS02-ALL | B, 0.5% | +0.0041 | 0.51 | 2.87 | 3.25 | not shown | on the predicted side: no, clears both bars at 5%: no | yes (+0.0047) / yes (+0.0028) | no (-0.0081) / no (-0.0027) | -0.0096 (no) / -0.0097 (no) | 0.6640 |
+
+**Not as it should be**
+- The PC's screen was off for parts of the morning, the longest from 8:41am to 10:10am, and it went into standby five times. Windows records no sleep in any of them, and no run was interrupted.
+- At `12588b6` the hook's pass line was cut from the screen by the session's own filter. The commit was accepted; the line was not read.
+- One command with a stray here-document sign was typed and was refused before it ran.
+
+**Not done.** The findings report, as asked. No entry was changed, added, dropped, reordered or run again, no idea was proposed, no data was pulled, nothing is pushed.
