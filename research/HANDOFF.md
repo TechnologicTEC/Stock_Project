@@ -10,11 +10,12 @@ protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 
 ## The filed figures: the work in hand
 
-**Since this was written: the tables ARE renamed and remade, and the work is stopped at check 6, which
-does not pass.** "Left to build" is done (`4aa7e50`), the renames are `4df5ab2`, and steps 1 to 3 of the
-remake have run. Checks 2, 3 and 4 came out as the table below says. Check 6 has one case nobody had read:
-ARRS on 2015-12-31, the one month ruled to its own company, ARRIS Group (`0001141107`). It waits for the
-owner's answer; nothing was changed to make it pass. Steps 4 to 8 and the words have not been started. The last
+**Since this was written: the tables ARE renamed and remade, and the work is stopped at check 1, which
+does not pass.** "Left to build" is done (`4aa7e50`), the renames are `4df5ab2`, and steps 1 to 4 of the
+remake have run. Checks 2, 3 and 4 came out as the table below says. Check 6 passes, with one case recorded as read
+on the owner's word (`950fd58`). Check 1 has 3 of 3,654,120 unexplained, all one figure: Papa John's (PZZA)
+operating income a year before, May to July 2020. It waits for the owner's answer; nothing was changed to make
+it pass. Steps 5 to 8 have not been started, and of the words only a part of report 02b. The last
 entry of `LOG.md` has the figures. What follows is as it stood before.
 
 **In one line, before that**: every rule was written and committed, the lab's side built, and no table

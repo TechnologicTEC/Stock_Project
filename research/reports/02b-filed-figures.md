@@ -41,8 +41,21 @@ a year again, later, with its days a little off. The first table could then take
 filing's version and lose the earlier figure: a small lookahead. Now the first made
 public is kept, as the design says. 6,870 of 2.86 million figures changed for it
 (`filed_table_changes.json`). Check 1 could not see it on 23 Dec, because its second way
-chose the pieces as the table did. Both now keep the first made public, and check 4 would
-see such a fault by itself.
+chose the pieces as the table did. Both now keep the first made public. This page said until
+the red team's review that check 4 would see such a fault by itself. It is not shown to: the
+review planted it in 12 sets of filings whose rows it changes, and neither check saw it. It
+moved nothing a feature is handed in the window there (its issue 12).
+
+**What the checks do not show** (the review, issues 7 and 8)
+- **Check 1 is one reading typed twice.** Its second way has the table's own tolerances, order of
+  choice, 10% measure, forms and acceptance days. It shows that the two agree, not that the
+  reading is what the words say. The second reader of Section 7, written from the words alone, is
+  that test.
+- **No check covers the acceptance day.** A maker that dated every figure by its filing day would
+  pass them all. One unit test holds the function, and the review, which read the acceptance times
+  itself, found the same day for every figure. It costs nothing today.
+- **Checks 1 and 4 take whose filings a name has from the same lists as the table**, so a wrong
+  company agrees with itself. That is what check 6 is for.
 
 ## 2. Coverage beside the old page
 
@@ -131,6 +144,11 @@ S&P 500 alone depreciation in 2016 and 2017 (1.2% and 1.1%), cash in 2020, 2022 
 **1. Two bases.** Twelve months are the year, plus the year to date, less the same part of
 the year before. Where that earlier part had been filed again at a value over 10% from the
 first, the figure is blank.
+- The 10% is of the larger of the two values, so a second version up to 11.1% above the first
+  is let stand (the review, issue 6; the code stands, and the words were put right). By the
+  narrower words 201 and 177 more cells would be blank.
+- A period is its exact first and last day. A part given again with its days a little off is not
+  a second version.
 - Only versions public by the day the figure is dated are compared, so a later filing never
   blanks an earlier day. Every one public by then is compared, not the newest alone: 247 of
   16,815 blanks turn on that (`filed_table_changes.json`).
@@ -286,7 +304,13 @@ it. The share (%) of member months it touches, with their number:
 
 **2. A new holding company's own balance sheet, before its merger** (WestRock, Amcor, Linde): a
 known limit (the same day). Among assets, a jump of a hundred times that no later filing shows
-to be wrong stands in 9 member months of each index: 7 companies, Hill-Rom among them.
+to be wrong stands in 9 member months of each index: 7 companies, Hill-Rom among them. The
+review counted it another way, by the months between a merger and the new company's first real
+report: 15 in the S&P 500 (FTI, Linde, SW, SKYD) and 1 in the S&P 400 (ARRS, since ruled).
+
+**An old company's figures after a change** (the review, issue 11). Where a change of company was
+not ruled carried on, the earlier company's figures stand until the new one first reports: 8 and
+9 member months. Late, never early.
 
 **3. Below zero in a line that is not on the list** (written down without asking: under 1% of
 member months). As filed: debt_due_in_a_year 16 and 29 member months, current_debt_all 0 and 13,

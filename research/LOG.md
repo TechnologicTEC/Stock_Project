@@ -2282,3 +2282,36 @@ own choice of tests.
 
 **Waiting on the owner**
 - What is done with that one case.
+
+## 2026-12-24 · Lead · CHECK 6 PASSES, with its one case recorded as read; CHECK 1 DOES NOT PASS, on one company's figure. STOPPED for the owner's answer (first commit 7:50pm, written from 8:04pm NZ, from the clock)
+
+**Project decision**
+- On check 6: "Record it as read. I add this one case with its filing, rerun check 6, then carry on in
+  order".
+
+**Done** (branch `lead/filed-figures-review`)
+- `950fd58` ARRS on 2015-12-31 recorded as read (`phase_2/filed_right_company_read.csv`), tests first; it
+  opens no other month. The run that did not pass is `_run2`. 3,671 passed, 3 skipped, 3 min 46 s.
+- Check 6 again, and check 1 once, alone.
+- Report 02b: the review's issues 6, 7, 8, 11 and 12 in words.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- `filed_check_right_company.json`: passes, 0 unread, 18 of 18 as ruled, the plant seen in 8 of 8.
+
+**Failed, or not as it should be**
+- `filed_check_two_ways.json` does not pass: 3 unexplained of 3,654,120, and nothing off the page. All three are
+  Papa John's (PZZA, S&P 400), operating income a year before, on the as-of days of May, June and July 2020. The
+  lab hands 8.572 million; the second way has a blank by rule 15.
+- Why: its first quarter of 2018 was filed twice on 2019-05-07, at 27.317 million (10-K/A, accepted
+  first, 0001558370-19-004247) and 28.139 million (10-Q, 20 minutes later, 0001558370-19-004276). On
+  2019-08-06 the full year was filed again. With the later of the two the sum is 8.923 million, under 10%
+  from the first; with the earlier, 9.745 million, over it. The lab takes the later. Check 1's second way
+  tries each, and so does the text of the second reader, so check 7 is expected to part there too.
+- Counted over all 1,436 sets of filings: this is the only figure on which the choice turns.
+
+**Not done**
+- Check 5, the baseline, the second reader's comparison, the count, and the rest of the words. No entry was run, no
+  return was read, no data was pulled.
+
+**Waiting on the owner**
+- What is done with that one figure.
