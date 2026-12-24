@@ -1,0 +1,420 @@
+# WS-02, quality and profitability: its registry entries. The list they come from, with every
+# definition fixed before any result, is research/workstreams/ws_02/CANDIDATES.md (first
+# committed at f5d0cbf; the decisions on it, of 24 Dec 2026, at 65f80f0). All eight are
+# registered in one commit, before any feature is built or run.
+#
+# RULES THAT HOLD FOR ALL SEVEN, and are part of each definition. They are those of
+# CANDIDATES.md and of candidate_values.py (fb2b1c0), which measured the list.
+#   THE FIGURES are the lab's filed figures (research.lab.features.filed), by the day each
+#   became public, up to the as-of day. An item's name is the lab's. A flow is twelve months.
+#   A balance sheet figure is the newest. No period ended over 200 days before the as-of day.
+#   ONE DAY FOR ALL. Every figure in one value has the period end of `assets`. A figure for
+#   another day counts as blank.
+#   "BEFORE" is the same tag's figure a year earlier, as the lab hands it over.
+#   A BLANK STAYS BLANK, and a value that needs it is blank. It is read as zero only in the
+#   lines a definition names, and only where the lab says it may be (may_be_zero) and the
+#   operating cash flow it says so by has the period end of `assets`. Its figure a year before
+#   is then zero too.
+#   DIVIDING. What a value is divided by must be above zero, or the value is blank. (WS02-PACC
+#   divides by a size, and says what it does at nil.)
+#   FINANCIAL COMPANIES have no value: SIC codes 6000 to 6999, banks, insurers and property.
+#   The code is today's, applied to the past (limit WS00-L1). A name with no code is kept.
+#   A higher value is the one predicted to do better.
+#
+# HOW FRESH THE FIGURES ARE (project decision, 24 Dec 2026): "A yearly definition read on the
+# last twelve months, by the day they became public, keeps the list's rating: the formula and
+# the span are the same, and only how soon it is read differs. A version on one quarter's flow
+# is another definition."
+#
+# THE LIST is Chen and Zimmermann's Open Source Asset Pricing, release v2.1.0, its table
+# SignalDoc.csv held to its code (research/workstreams/ws_02/literature/ws-02-additions.md).
+# HXZ is Hou, Xue and Zhang (2020): top less bottom tenth, % a month, value-weighted, NYSE
+# breakpoints, held a year, financial companies left out.
+# COVERAGE is of the member months that are not financial companies, S&P 500 then S&P 400
+# (results/candidate_values_sp500.json and _sp400.json). So are the rank correlations: the
+# median over the months.
+workstream: ws-02
+registered_on: 2026-12-24
+registered_by: the WS-02 session of 24 Dec 2026
+questions:
+  - id: WS02-GPA
+    name: Gross profit over assets
+    hypothesis: >
+      The companies of an index that earn the most gross profit on their assets do
+      better over the next 21 trading days than those that earn the least. The
+      reason given in the papers is that gross profit is the profit line least
+      touched by accounting choices, and that prices are slow to pay for it.
+    definition: >
+      gross_profit / assets. No blank is read as zero: a company with no gross
+      profit has no value. With the rules for all seven, above.
+    tier: A
+    reference: >
+      Novy-Marx (2013), The Other Side of Value: The Gross Profitability Premium,
+      Journal of Financial Economics 108(1). In Chen and Zimmermann's Open Source
+      Asset Pricing it is the clear predictor GP, "gross profits / total assets".
+      Their code is this formula, with financial companies dropped. The list reads
+      the last full year, at least six months old. This is the yearly definition
+      read on the last twelve months, by the day they became public: the formula
+      and the span are the same, and only how soon it is read differs, so it keeps
+      the rating (project decision, 24 Dec 2026). A version on one quarter's flow
+      is another definition.
+    prior_evidence: >
+      For: HXZ 0.37% a month, t 2.63. Novy-Marx, in the Russell 1000, 1963 to
+      2013: a three-factor alpha of 4.99% a year, t 4.60. Against: the plain
+      spread there is 1.95% a year, t 1.49, and plain returns are what the harness
+      ranks. HXZ find that over assets a year earlier it falls to 0.16% a month, t
+      1.04, so part of it is the investment effect.
+      CLOSE TO A FACTOR ALREADY SEEN, and allowed by a project decision of 24 Dec
+      2026, made before any result. Its median rank correlation with the site's
+      profitability factor is 0.48 in the S&P 500 and 0.49 in the S&P 400. That
+      factor was "not shown" in both periods: 2016 to 2021 +0.0061 (t 0.43) and
+      -0.0134 (t -1.05) (ws-00.yaml), 2021 to 2026 -0.0023 (t -0.20) and +0.0078
+      (t 0.72) (research/reports/00-audit.md, Section 4.3). Those four are figures
+      with no verdict of their own, and are not evidence for or against this entry.
+      Coverage 61.2% and 66.7%, thinner early: 52.2%, 53.8% and 51.5% in 2016 to
+      2018 in the S&P 500, and 63.3%, 63.7% and 60.2% in the S&P 400.
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run of the harness in the S&P 500, its files committed, then one in the
+      S&P 400, its files committed, on the 101 months of discovery and validation.
+      What would count against it: the S&P 500's headline does not clear both bars
+      at 5%; the mean IC is on the wrong side in discovery or in validation; the
+      incremental IC is on the wrong side; the S&P 400's headline is on the wrong
+      side. "Not shown" is the likeliest result: at the profitability factor's
+      spread a true IC of 0.02 clears the bars 31% of the time and 0.03 63%
+      (research/reports/02a-what-the-bars-miss.md), and 0.01 is expected.
+    reason_for_one_index: none
+    noise_seed: 2000001
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+
+  - id: WS02-NOA
+    name: Low net operating assets
+    hypothesis: >
+      The companies of an index with the smallest net operating assets for their
+      size do better over the next 21 trading days than those with the largest.
+      Net operating assets add up all past profit that never became cash. The
+      reason given is that a swollen balance sheet warns that earnings will not
+      last, and that investors are slow to see it.
+    definition: >
+      -(long_term_debt + minority_interest + equity - cash -
+      short_term_investments) / assets before. Where long_term_debt is blank and
+      may not be read as zero, long_term_debt_total is used. Where the equity is
+      already the whole group's (its tag counts the minority holders' share),
+      minority_interest is not added. A blank may be read as zero in
+      long_term_debt, minority_interest and short_term_investments. With the rules
+      for all seven, above.
+    tier: A
+    reference: >
+      Hirshleifer, Hou, Teoh and Zhang (2004), Do Investors Overvalue Firms with
+      Bloated Balance Sheets?, Journal of Accounting and Economics 38. In Chen and
+      Zimmermann's Open Source Asset Pricing it is the clear predictor NOA, "Net
+      Operating Assets". Their code counts long-term debt only, as here. It also
+      takes in deferred charges, which the lab's items do not have: here they are
+      left out, and the tier is kept with the difference said (project decision, 24
+      Dec 2026). The list reads the last full year, at least six months old. This
+      is the yearly definition read on the newest balance sheet and the one a year
+      before, by the day they became public: the formula and the span are the same,
+      and only how soon it is read differs, so it keeps the rating (project
+      decision, 24 Dec 2026). A version on one quarter's flow is another
+      definition.
+    prior_evidence: >
+      For: HXZ 0.44% a month, t 3.25, the low end over the high. HXZ file it under
+      investment. It is registered here and not in WS-07, since its own paper is
+      about earnings that will not last (project decision, 24 Dec 2026). No figure
+      for large stocks alone was found. Coverage 86.7% and 84.5%.
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400, on the 101 months of
+      discovery and validation. Against it: the S&P 500's headline does not clear
+      both bars at 5%; the mean IC is on the wrong side in discovery or in
+      validation; the incremental IC is on the wrong side; the S&P 400's headline
+      is on the wrong side. The findings report gives the share of
+      short_term_investments that came from each tag.
+    reason_for_one_index: none
+    noise_seed: 2000002
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+
+  - id: WS02-INVCH
+    name: Low growth of inventory
+    hypothesis: >
+      The companies of an index whose inventory grew least for their size over the
+      last year do better over the next 21 trading days than those whose inventory
+      grew most. The reason given is that goods piling up mean slower sales, or
+      costs pushed into stock, and that investors are slow to see it.
+    definition: >
+      -(inventory - inventory before) / average of assets and assets before. No
+      blank is read as zero: a company with no inventory line has no value. With
+      the rules for all seven, above.
+    tier: A
+    reference: >
+      Thomas and Zhang (2002), Inventory Changes and Future Returns, Review of
+      Accounting Studies 7. In Chen and Zimmermann's Open Source Asset Pricing it
+      is the clear predictor ChInv, "Inventory Growth". Their code is this formula.
+      The list reads the last full year, at least six months old. This is the
+      yearly definition read on the newest balance sheet and the one a year before,
+      by the day they became public: the formula and the span are the same, and
+      only how soon it is read differs, so it keeps the rating (project decision,
+      24 Dec 2026). A version on one quarter's flow is another definition.
+    prior_evidence: >
+      For: HXZ 0.44% a month, t 3.33, the low end over the high: the strongest of
+      the seven there. HXZ file it under investment. It is registered here and not
+      in WS-07, since its own paper is about earnings that will not last (project
+      decision, 24 Dec 2026). No figure for large stocks alone was found. A company
+      with no inventory line has no value in HXZ either. Coverage 70.7% and 69.4%.
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400, on the 101 months of
+      discovery and validation. Against it: the S&P 500's headline does not clear
+      both bars at 5%; the mean IC is on the wrong side in discovery or in
+      validation; the incremental IC is on the wrong side; the S&P 400's headline
+      is on the wrong side.
+    reason_for_one_index: none
+    noise_seed: 2000003
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+
+  - id: WS02-PACC
+    name: Low percent operating accruals
+    hypothesis: >
+      The companies of an index whose profit is best backed by cash, for the size
+      of that profit, do better over the next 21 trading days than those whose
+      profit is least backed by it. The reason given is that profit not backed by
+      cash fades, and that investors are slow to see it.
+    definition: >
+      -(net_income - operating_cash_flow) / |net_income|. Where net income is nil
+      it is divided by 0.01. No blank is read as zero. With the rules for all
+      seven, above.
+    tier: A
+    reference: >
+      Hafzalla, Lundholm and Van Winkle (2011), Percent Accruals, The Accounting
+      Review 86(1). In Chen and Zimmermann's Open Source Asset Pricing it is the
+      clear predictor PctAcc, "Percent Operating Accruals". Their code is this
+      formula, 0.01 included, on income before extraordinary items, where the lab
+      has net income. The list reads the last full year, at least six months old.
+      This is the yearly definition read on the last twelve months, by the day they
+      became public: the formula and the span are the same, and only how soon it is
+      read differs, so it keeps the rating (project decision, 24 Dec 2026). A
+      version on one quarter's flow is another definition.
+    prior_evidence: >
+      For: HXZ 0.39% a month, t 2.89, the low end over the high. No figure for
+      large stocks alone was found.
+      IT LEANS AGAINST A FACTOR ALREADY SEEN, and is allowed by a project decision
+      of 24 Dec 2026, made before any result. Its median rank correlation with the
+      site's profitability factor is -0.53 in the S&P 500 and -0.54 in the S&P 400:
+      its high values are, more often than not, that factor's low ones. That is in
+      its make-up: low profit beside the cash flow gives it a high value. That
+      factor was "not shown" in both periods: 2016 to 2021 +0.0061 (t 0.43) and
+      -0.0134 (t -1.05) (ws-00.yaml), 2021 to 2026 -0.0023 (t -0.20) and +0.0078
+      (t 0.72) (research/reports/00-audit.md, Section 4.3). Those four are figures
+      with no verdict of their own, and are not evidence for or against this entry.
+      Coverage 91.9% and 90.3%.
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400, on the 101 months of
+      discovery and validation. Against it: the S&P 500's headline does not clear
+      both bars at 5%; the mean IC is on the wrong side in discovery or in
+      validation; the incremental IC is on the wrong side; the S&P 400's headline
+      is on the wrong side.
+    reason_for_one_index: none
+    noise_seed: 2000004
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+
+  - id: WS02-ACCR
+    name: Low balance sheet accruals
+    hypothesis: >
+      The companies of an index whose working capital grew least for their size over
+      the last year, less depreciation, do better over the next 21 trading days
+      than those whose working capital grew most. The reason given is that the part
+      of profit that is not cash lasts less long, and that investors treat the two
+      parts alike.
+    definition: >
+      -((change in current_assets) - (change in cash + short_term_investments) -
+      (change in current_liabilities) + (change in the debt in them) -
+      depreciation) / average of assets and assets before. A change is the figure
+      less the one before. The debt in them is current_debt_all, or
+      debt_due_in_a_year + short_term_borrowings where current_debt_all has not
+      both years. A blank may be read as zero in short_term_investments,
+      debt_due_in_a_year and short_term_borrowings. With the rules for all seven,
+      above.
+    tier: A
+    reference: >
+      Sloan (1996), Do Stock Prices Fully Reflect Information in Accruals and Cash
+      Flows about Future Earnings?, The Accounting Review 71(3). In Chen and
+      Zimmermann's Open Source Asset Pricing it is the clear predictor Accruals,
+      "Accruals". Their code also takes in taxes payable, and reads a missing one
+      as zero. The lab's items do not have it: here it is left out for every
+      company, and the tier is kept with the difference said (project decision, 24
+      Dec 2026). The list reads the last full year, at least six months old. This
+      is the yearly definition read on the last twelve months and the two balance
+      sheets a year apart, by the day they became public: the formula and the span
+      are the same, and only how soon it is read differs, so it keeps the rating
+      (project decision, 24 Dec 2026). A version on one quarter's flow is another
+      definition.
+    prior_evidence: >
+      For: HXZ 0.27% a month, t 2.19, the low end over the high, on the version
+      from the cash flow statement. Against: said to have faded since the
+      mid-2000s (Green, Hand and Soliman 2011). In the Russell 1000 the plain
+      spread is 1.27% a year, t 1.18. A merger moves it. Coverage 55.5% and 57.9%,
+      the lowest of the seven: 50.9% in the S&P 500 in 2016.
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400, on the 101 months of
+      discovery and validation. Against it: the S&P 500's headline does not clear
+      both bars at 5%; the mean IC is on the wrong side in discovery or in
+      validation; the incremental IC is on the wrong side; the S&P 400's headline
+      is on the wrong side.
+    reason_for_one_index: none
+    noise_seed: 2000005
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+
+  - id: WS02-CFOA
+    name: Operating cash flow over assets
+    hypothesis: >
+      The companies of an index that take in the most operating cash on their
+      assets do better over the next 21 trading days than those that take in the
+      least. The reason given in the papers is that the cash part of profit is what
+      predicts, and this is the widest measure of it.
+    definition: >
+      operating_cash_flow / assets. No blank is read as zero. With the rules for
+      all seven, above.
+    tier: B
+    reference: >
+      None in Chen and Zimmermann's Open Source Asset Pricing: it is not on the
+      list under any name, so there is no rating to keep. It is a part of quality
+      minus junk (Asness, Frazzini and Pedersen 2019, Review of Accounting Studies
+      24). It is a yearly definition read on the last twelve months, by the day
+      they became public: the formula and the span are the yearly ones, and only
+      how soon it is read differs (project decision, 24 Dec 2026). A version on one
+      quarter's flow is another definition.
+    prior_evidence: >
+      For: Ball, Gerakos, Linnainmaa and Nikolaev (2016) find that the cash part of
+      profit predicts. Theirs is before interest and tax, and this is after both:
+      it is another measure, and their record is not this one's. No published figure
+      for this one alone was found.
+      CLOSE TO A FACTOR ALREADY SEEN, and allowed by a project decision of 24 Dec
+      2026, made before any result. Its median rank correlation with the site's
+      profitability factor is 0.55 in the S&P 500 and 0.49 in the S&P 400. That
+      factor was "not shown" in both periods: 2016 to 2021 +0.0061 (t 0.43) and
+      -0.0134 (t -1.05) (ws-00.yaml), 2021 to 2026 -0.0023 (t -0.20) and +0.0078
+      (t 0.72) (research/reports/00-audit.md, Section 4.3). Those four are figures
+      with no verdict of their own, and are not evidence for or against this entry.
+      It ranks 0.68 and 0.57 like WS02-GPA. Coverage 93.6% and 92.3%.
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400, on the 101 months of
+      discovery and validation. Against it: the S&P 500's headline does not clear
+      both bars at 0.5%; the S&P 400's does not clear both at 5%; the mean IC is on
+      the wrong side in discovery or in validation; the incremental IC is on the
+      wrong side.
+    reason_for_one_index: none
+    noise_seed: 2000006
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+
+  - id: WS02-DGPA
+    name: A year's rise in gross profit over assets
+    hypothesis: >
+      The companies of an index whose gross profit on their assets rose most over
+      the last year do better over the next 21 trading days than those whose fell
+      most. The reason given is that a company getting more profitable is priced as
+      if it had stayed the same.
+    definition: >
+      gross_profit / assets - gross_profit before / assets before. No blank is read
+      as zero. With the rules for all seven, above.
+    tier: B
+    reference: >
+      None in Chen and Zimmermann's Open Source Asset Pricing: it is not on the
+      list under any name, so there is no rating to keep. It is near Akbas, Jiang
+      and Koch (2017), The Accounting Review 92(5), who take the slope of quarterly
+      gross profitability over eight quarters: one year's change is our reading of
+      it. It is a yearly definition read on the last twelve months and the twelve
+      before, by the day they became public: the formula and the span are the
+      yearly ones, and only how soon it is read differs (project decision, 24 Dec
+      2026). A version on one quarter's flow is another definition.
+    prior_evidence: >
+      For: Akbas and others, 0.83% a month between the extreme tenths, 1977 to
+      2012, on their own measure (from summaries: the paper was not opened).
+      Against: they find it stronger among small stocks. It ranks 0.38 and 0.32
+      like the growth control. Coverage 58.3% and 64.1%, thinner early: 49.8%,
+      51.1% and 49.6% in 2016 to 2018 in the S&P 500, and 61.4%, 61.2% and 59.2% in
+      the S&P 400.
+    predicted_sign: 1
+    rough_size: 0.01
+    horizon: 21 trading days
+    test_plan: >
+      One run in the S&P 500, then one in the S&P 400, on the 101 months of
+      discovery and validation. Against it: the S&P 500's headline does not clear
+      both bars at 0.5%; the S&P 400's does not clear both at 5%; the mean IC is on
+      the wrong side in discovery or in validation; the incremental IC is on the
+      wrong side.
+    reason_for_one_index: none
+    noise_seed: 2000007
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
+
+  - id: WS02-ALL
+    name: the equal-weight combination of this workstream's entries
+    combines: [WS02-GPA, WS02-NOA, WS02-INVCH, WS02-PACC, WS02-ACCR, WS02-CFOA, WS02-DGPA]
+    hypothesis: >
+      The companies of an index that rank high on average over the seven entries do
+      better over the next 21 trading days than those that rank low. Each entry is
+      a noisy measure of the same thing, how good and how lasting a company's
+      profit is, and they rank the stocks unlike each other: the average pair 0.13
+      alike in the S&P 500 and 0.14 in the S&P 400. So the noise of one should
+      partly cancel that of another, if the entries are real.
+    definition: >
+      The plain average of the ranks of every entry named under combines.
+      Each month, inside the index: each entry's values are ranked over
+      the names that have one and put on a scale from -0.5 (lowest) to
+      +0.5 (highest), where equal values share a rank; an entry with fewer
+      than 20 names that month counts as blank for all. A name's value is
+      the sum of its ranks divided by the number of entries, blanks
+      included, so that a blank adds nothing; it is rounded to 12 decimals
+      before it is ranked. A name with a rank in fewer than half of the
+      entries has no value.
+    tier: B
+    reference: none
+    prior_evidence: >
+      None of its own. By the design's formula seven entries this unlike make an
+      average 1.98 and 1.94 times as strong as one of them, if every one is real
+      and equally strong: arithmetic, and not a forecast. Against: WS02-PACC leans
+      against WS02-GPA and WS02-CFOA (-0.22 and -0.11 in the S&P 500), so part of
+      what they say cancels. A name needs four of the seven, so financial companies
+      have no value, and a name with few filed lines has none either.
+    predicted_sign: 1
+    rough_size: 0.02
+    horizon: 21 trading days
+    test_plan: >
+      Run last, after both runs of all seven, one run in the S&P 500 and then one
+      in the S&P 400, on the 101 months of discovery and validation. Against it:
+      the S&P 500's headline does not clear both bars at 0.5%; the S&P 400's does
+      not clear both at 5%; the mean IC is on the wrong side in discovery or in
+      validation; the incremental IC is on the wrong side.
+    reason_for_one_index: none
+    noise_seed: 2000008
+    status: pre-registered
+    n_variants_tried: 1
+    result: not run
