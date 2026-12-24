@@ -11,6 +11,7 @@ import pandas as pd
 import pytest
 
 from research.lab import filed_figures as filed
+from research.lab.filed_other_tags import OTHER_TAGS
 from research.workstreams.phase_2 import filed_check_two_ways as two_ways
 from research.workstreams.phase_2 import filed_figures_make as make
 
@@ -24,7 +25,7 @@ def fact(start, end, val, day, accn=None):
 
 
 def facts(**tags):
-    return {"facts": {"us-gaap": {tag: {"units": {"shares" if "Shares" in tag else "USD": rows}} for tag, rows in tags.items()}}}
+    return {"facts": {"us-gaap": {tag: {"units": {"shares" if "SharesOutstanding" in tag else "USD": rows}} for tag, rows in tags.items()}}}
 
 
 def balance(val, end, day):
@@ -146,6 +147,34 @@ def test_the_second_way_gives_no_debt_item_a_zero_beside_an_interest_cost(val, d
 
     assert [zero(item, **paid) for item in two_ways.THE_DEBT] == [expected] * 5 and zero("buybacks", **paid)
     assert zero("current_debt_all", LongTermDebtNoncurrent=[balance(5.0, "2023-03-31", "2023-05-01")], **paid)
+
+
+@pytest.mark.parametrize("item", sorted(OTHER_TAGS))
+def test_the_second_way_sees_every_other_tag_of_a_line(item):
+    start = "2022-10-01" if filed.ITEMS[item].flow else None
+
+    said = [[zero(item, **{tag: [fact(start, "2022-12-31", val, "2023-02-20")]}) for val in (5.0, 0.0)] for tag in OTHER_TAGS[item]]
+    assert said == [[False, True]] * len(OTHER_TAGS[item])
+
+
+@pytest.mark.parametrize("end, day, balances, flows", [("2022-03-31", "2023-05-01", False, True), ("2022-03-22", "2023-05-01", False, True), ("2022-03-21", "2023-05-01", True, True),
+                                                       ("2022-04-01", "2023-05-01", False, False), ("2022-12-31", "2023-06-01", True, True)])
+def test_the_second_way_looks_back_374_days_for_a_balance_and_365_for_a_line_of_twelve_months(end, day, balances, flows):
+    assert zero("short_term_borrowings", CommercialPaper=[balance(5.0, end, day)]) is balances
+    assert zero("buybacks", StockRepurchasedDuringPeriodValue=[fact("2022-01-01", end, 5.0, day)]) is flows
+
+
+@pytest.mark.parametrize("item, first, second", [("minority_interest", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest", "StockholdersEquity"),
+                                                 ("short_term_investments", "CashCashEquivalentsAndShortTermInvestments", "CashAndCashEquivalentsAtCarryingValue"),
+                                                 ("short_term_investments", "CashCashEquivalentsAndShortTermInvestments", "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents")])
+def test_the_second_way_makes_the_marks_of_two_figures(item, first, second):
+    end, day = "2023-03-31", "2023-05-01"
+    below = item == "short_term_investments"
+
+    assert not zero(item, **{first: [balance(6.0, end, day)], second: [balance(5.0, end, day)]})
+    assert zero(item, **{first: [balance(5.0, end, day)], second: [balance(5.0, end, day)]}) and zero(item, **{first: [balance(6.0, end, day)]})
+    assert zero(item, **{first: [balance(4.0, end, day)], second: [balance(5.0, end, day)]}) is below
+    assert zero(item, **{first: [balance(6.0, end, day)], second: [balance(5.0, end, "2023-06-01")]})                              # not public yet
 
 
 # --- the maker ------------------------------------------------------------------------------------------------------

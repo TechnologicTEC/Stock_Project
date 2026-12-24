@@ -2202,3 +2202,51 @@ his words): the five points.
 place, the same as `e6fa714` has it. The one before it is kept beside it, as
 `pre-commit.before-24-dec-2026`. The commit that holds this line is the first through it, by its
 own choice of tests.
+
+## 2026-12-24 · Lead · THE DECISIONS ON THE FILED FIGURES' REVIEW, and four additions from WS-02's check, are built; NO TABLE IS MADE AGAIN YET. Stopped partway on the owner's word (first commit 5:20pm, written from 7:09pm NZ, from the clock)
+
+**Project decisions**, word for word in `HANDOFF.md`, "The filed figures: the work in hand"
+- The seven points on the red team's review, and the four additions on the check of WS-02 before
+  its first run. The lead's three readings stand. The yes to rename and remake the tables is given.
+
+**Done** (branch `lead/filed-figures-review`, tests first in each)
+- `4a158e6` the rules in words, before anything was built: rules 14 to 16, the 16 items, the six
+  names ruled month by month; the design's words brought to what is built. 2,973 passed, 3 skipped,
+  4 min 50 s.
+- `9011abb` those rules built; check 6; the year before in check 1; the red team's reader with the
+  new rules; the count of what each decision takes; the baseline's script and rule; the skill's
+  eight points; two rules from WS-02's hand-over. 3,512 passed, 3 skipped, 4 min 38 s.
+- `d19d446` check 6's control. 3,230 passed, 3 skipped, 4 min 53 s.
+- `71e5b5c` rules 17 to 19 in words, the search by plain words and the test of one tag. 3,527
+  passed, 3 skipped, 5 min 11 s.
+- The commit that holds this line: the lists of other tags, settled by meaning; the additions in
+  the lab, in check 1 and in the second reader; the results of the search and of the tag's test;
+  the hand-over; this entry.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- Check 6 on today's tables does not pass, as its control asks: all 18 ruled member months are told,
+  nothing it lists was unread, and the plant of another company is seen in 8 of 8 names
+  (`filed_check_right_company_run1.json`). In the review the same plant was seen in none.
+- `AvailableForSaleSecuritiesCurrent` fails its test: over 1% from `MarketableSecuritiesCurrent` in
+  95 of 205 cases, over 33 companies (`filed_investments_tag.json`).
+- The search read 1,327 companies' facts (`filed_zero_tags_search.json`).
+
+**Failed, or not as it should be**
+- The hook took 5 min 11 s at `71e5b5c`, over the line of five minutes with one session. To be
+  brought to the owner.
+- One test passed on the empty stub, since it looped over an empty list. It was seen to fail with
+  the rule taken out.
+- The first list of items was written as 14 and holds 16. Put right before its commit.
+- In check 6's own table of other names, STE's plant is not seen. Counted, and in its result.
+
+**Not done**
+- No table is renamed or made again, no check but the control is run, no baseline is run. No entry
+  was run, no return was read, no data was pulled.
+- `filed_decisions_count.py` and two paragraphs of the skill wait for the additions' words. Report
+  02b is not touched. `HANDOFF.md` has the list, the order and what each check should show.
+
+**Waiting on the owner**
+- Nothing. The next lead session goes on from the hand-over.
+
+**Blockers**
+- WS-02's first run waits for the new tables on `main`.

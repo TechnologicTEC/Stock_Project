@@ -35,11 +35,12 @@ over 10% from the first (of the larger of the two). Nothing fills it. It holds f
 counts, whose second value is most often a split's. Where nothing was filed again, a change over a year can still span two businesses:
 a balance at a quarter's end is seldom given again.
 
-A BLANK IS NOT A ZERO (rules 7 and 14). A feature may read one as zero only where `may_be_zero` is True, and only if its registered
+A BLANK IS NOT A ZERO (rules 7, 14, 17 and 19). A feature may read one as zero only where `may_be_zero` is True, and only if its registered
 definition says so. It is given only for the 16 items of which a company can truly have none (filed_figures.MAY_BE_ZERO). It is True
 where the same company's operating cash flow is there and, by the view's day, no figure other than zero had been filed for the line,
-under any tag it has or had, for a period that ended in the twelve months of that cash flow. And where all five debt items are blank
-but an interest cost above zero had been filed for such a period, it is False for all five.
+under any tag it has or had or any other tag for the same line (research.lab.filed_other_tags), for a period that ended in the twelve
+months of that cash flow; for a balance, on a day up to 374 days before the cash flow's last, so that last year's balance is seen. And
+where all five debt items are blank but an interest cost above zero had been filed in the twelve months, it is False for all five.
 The zero is then for that cash flow's own `period_end`. To take one item from another in a feature of your own, or to divide one by
 another, use only the names whose two `period_end` are the same day.
 """
@@ -55,6 +56,7 @@ from research.lab.filed_figures import ABOVE, AGAIN, AGAIN_YEAR, BELOW, BLANKED,
 
 MAX_AGE, STAND_IN_AGE = 200, 400
 CASH_FLOW, A_YEAR_OF_DAYS = "operating_cash_flow", 365
+LAST_YEARS_BALANCE = 375                                  # a balance's mark is seen from the cash flow's last day to 374 days before it (rule 19)
 COLUMNS = ("value", "before", "tag", "period_end", "before_period_end", "known_on", "stands_in", "may_be_zero")
 A_YEAR, NEAR_A_YEAR = 364, 9                              # days between two periods a year apart, and how far off they may be
 
@@ -165,6 +167,7 @@ def _may_be_zero(view, item: str, out: pd.DataFrame, blanked: set, max_age: int)
     _, marks, _, interest = _by_item(view)
     whose, cash = _whose(view), _read(view, CASH_FLOW, max_age)[0]
     marked, paid = _ends(marks.get(item)), _ends(interest) if item in DEBT else {}
+    back = A_YEAR_OF_DAYS if ITEMS[item].flow else LAST_YEARS_BALANCE
     no_debt = pd.concat([_read(view, one, max_age)[0]["value"].isna() for one in DEBT], axis=1).all(axis=1) if item in DEBT else None
     said = []
     for key in out.index:
@@ -172,7 +175,7 @@ def _may_be_zero(view, item: str, out: pd.DataFrame, blanked: set, max_age: int)
         if of is None or pd.isna(until) or of in blanked or pd.notna(out.at[key, "value"]):
             said.append(False)
             continue
-        said.append(not _in_the_twelve_months(marked.get(of), until) and not (item in DEBT and no_debt[key] and _in_the_twelve_months(paid.get(of), until)))
+        said.append(not _ended_in(marked.get(of), until, back) and not (item in DEBT and no_debt[key] and _ended_in(paid.get(of), until, A_YEAR_OF_DAYS)))
     return said
 
 
@@ -181,12 +184,12 @@ def _ends(rows: pd.DataFrame | None) -> dict:
     return {} if rows is None else {of: some.to_numpy().astype("datetime64[D]") for of, some in rows.groupby("filings", sort=False)["end"]}
 
 
-def _in_the_twelve_months(ends, until: date) -> bool:
-    """Whether one of the periods ended in the 365 days up to `until`."""
+def _ended_in(ends, until: date, days: int) -> bool:
+    """Whether one of the periods ended in that many days up to `until`, which is the first of them."""
     if ends is None:
         return False
     before = (np.datetime64(until, "D") - ends).astype(int)
-    return bool(((before >= 0) & (before < A_YEAR_OF_DAYS)).any())
+    return bool(((before >= 0) & (before < days)).any())
 
 
 def _of_the_year_that_stands_in(made: pd.DataFrame, revenue: pd.DataFrame | None) -> pd.DataFrame:

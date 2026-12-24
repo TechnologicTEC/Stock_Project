@@ -1,7 +1,7 @@
 """
-The second reader of the filed figures with rules 14 and 15 in it (research/workstreams/phase_2/filed_second_reader.py),
-held to the words it was written from: research/plans/filed-figures-design.md, rules 14 and 15, and
-filed-figures-items.md, Section 7. Every company here is made up. Nothing is read from disk.
+The second reader of the filed figures with rules 14, 15 and 17 to 19 in it (research/workstreams/phase_2/filed_second_reader.py),
+held to the words it was written from: research/plans/filed-figures-design.md, those rules, and
+filed-figures-items.md, Sections 7 and 8. Every company here is made up. Nothing is read from disk.
 """
 from __future__ import annotations
 
@@ -11,6 +11,7 @@ from datetime import date, timedelta
 
 import pytest
 
+from research.lab.filed_other_tags import OF_TWO_FIGURES, OTHER_TAGS
 from research.reviews.filed_figures import own_reader as R
 from research.workstreams.phase_2 import filed_second_reader as S
 
@@ -133,16 +134,136 @@ def test_where_one_debt_item_is_there_the_others_are_judged_by_their_own_marks()
     tags = cash_flow(InterestExpense=[a_year(5)], LongTermDebtNoncurrent=[row("2018-12-31", 700, "2019-02-20")])
     marked = dict(tags, ShortTermBorrowings=[row("2018-12-30", 9, "2019-02-20"), row("2018-12-31", 0, "2019-02-20")])
 
-    assert may_be_zero(company(tags)) == SIXTEEN - {"long_term_debt"}
-    # short-term borrowings are there, at zero: the debt due in a year had that tag, and its mark holds over twelve months
-    assert may_be_zero(company(marked, R.THE_LABS)) == SIXTEEN - {"long_term_debt", "short_term_borrowings", "debt_due_in_a_year"}
+    long = {"long_term_debt", "long_term_debt_total"}                                             # the one is there, and is another tag of the other
+    assert may_be_zero(company(tags)) == SIXTEEN - long
+    # short-term borrowings are there, at zero: 9 the day before is a mark for the two lines that have or had that tag
+    assert may_be_zero(company(marked, R.THE_LABS)) == SIXTEEN - long - {"short_term_borrowings", "debt_due_in_a_year", "current_debt_all"}
 
 
 def test_a_debt_figure_blanked_by_a_ruling_counts_as_blank():
     below = {"LongTermDebtNoncurrent": [row("2018-12-31", -5, "2019-02-20")]}
 
     assert may_be_zero(company(cash_flow(**below, InterestExpense=[a_year(5)]))) == SIXTEEN - FIVE
-    assert may_be_zero(company(cash_flow(**below))) == SIXTEEN - {"long_term_debt"}
+    assert may_be_zero(company(cash_flow(**below))) == SIXTEEN - {"long_term_debt", "long_term_debt_total"}
+
+
+# --- rule 17: another tag for the same line ------------------------------------------------------------------
+
+PAIRS = [(item, tag) for item, tags in OTHER_TAGS.items() for tag in tags]
+
+
+def test_the_lists_are_of_the_sixteen_items():
+    assert set(OTHER_TAGS) == SIXTEEN and set(OF_TWO_FIGURES) == {"minority_interest", "short_term_investments"} and len(PAIRS) > 350
+
+
+@BOTH
+@pytest.mark.parametrize("start", [None, "2018-01-01"])
+def test_a_figure_other_than_zero_under_any_other_tag_of_the_line_leaves_the_mark_and_gives_no_figure(choices, start):
+    for item, tag in PAIRS:
+        got = {value: company(cash_flow(**{tag: [row("2018-12-31", value, "2019-02-20", start=start)]}), choices).handed(D("2019-03-31"))[item]
+               for value in (7, -7, 0)}
+        assert [got[value].may_be_zero for value in (7, -7, 0)] == [False, False, True], (item, tag)
+        assert all(one.value is None and one.year_before is None for one in got.values()), (item, tag)
+
+
+def test_another_tags_mark_is_for_its_own_lines_alone():
+    assert may_be_zero(company(cash_flow(GoodwillGross=[row("2018-12-31", 7, "2019-02-20")]))) == SIXTEEN - {"goodwill"}
+    assert may_be_zero(company(cash_flow(ProceedsFromRepaymentsOfDebt=[a_year(7)]))) == SIXTEEN - {"debt_raised", "debt_repaid"}
+    assert may_be_zero(company(cash_flow(MarketableSecurities=[row("2018-12-31", 7, "2019-02-20")]))) == SIXTEEN      # on no list
+
+
+def test_another_tags_mark_holds_from_the_first_day_it_was_public():
+    rows = [row("2018-12-31", 0, "2019-02-20"), row("2018-12-31", 7, "2019-03-10"), row("2018-12-31", 9, "2019-03-20"), row("2018-12-31", 0, "2019-03-25")]
+    one = company(cash_flow(InventoryGross=rows))
+
+    assert may_be_zero(one, "2019-03-09") == SIXTEEN
+    assert may_be_zero(one, "2019-03-10") == may_be_zero(one, "2019-03-31") == SIXTEEN - {"inventory"}
+
+
+def test_the_other_tags_are_read_by_the_readers_own_rules():
+    def left(form="10-Q", filed="2019-02-20", accn="a-1", unit="USD", until=None, choices=R.COMMITTED, day="2019-03-31"):
+        other = facts({"InventoryGross": [row("2018-12-31", 7, filed, form=form, accn=accn)]}, unit=unit)
+        one = S.RuledCompany([(facts(cash_flow()), None), (other, until)], {"late": "2019-03-15T15:00:00.000Z"}, choices)
+        return "inventory" not in may_be_zero(one, day)
+
+    assert left() and left(form="10-K/A") and left(form="8-K")
+    assert not left(form="10-KT") and not left(form="8-K", choices=R.Choices(forms="periodic")) and left(choices=R.Choices(forms="periodic"))
+    assert not left(filed="2018-12-30") and left(filed="2018-12-31") and not left(unit="EUR")     # a period that ends after its day; not in dollars
+    assert not left(accn="late", day="2019-03-14") and left(accn="late", day="2019-03-15")        # the acceptance day
+    assert not left(until=D("2019-02-19")) and left(until=D("2019-02-20"))                        # a joined set reads up to its day
+
+
+# --- rule 17: the two marks made from two figures ------------------------------------------------------------
+
+def on_a_day(*values, end="2018-12-31"):
+    return [row(end, value, day) for value, day in values]
+
+
+@BOTH
+@pytest.mark.parametrize("group, parent, marked", [(130, 100, True), (90, 100, True), (100, 100, False)])
+def test_the_groups_equity_apart_from_the_parents_is_a_mark_for_minority_interest(choices, group, parent, marked):
+    one = company(cash_flow(**{GROUP: on_a_day((group, "2019-02-20")), "StockholdersEquity": on_a_day((parent, "2019-02-20"))}), choices)
+
+    assert may_be_zero(one) == SIXTEEN - ({"minority_interest"} if marked else set())
+    assert one.handed(D("2019-03-31"))["minority_interest"].value is None
+
+
+TOGETHER, CASH, RESTRICTED = "CashCashEquivalentsAndShortTermInvestments", "CashAndCashEquivalentsAtCarryingValue", "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+
+
+@BOTH
+@pytest.mark.parametrize("cash, restricted, marked", [(80, None, True), (90, None, False), (95, None, False), (None, 80, True), (None, 95, False),
+                                                      (90, 80, True), (80, 95, True), (90, 95, False), (None, None, False)])
+def test_cash_with_investments_above_cash_is_a_mark_for_short_term_investments(choices, cash, restricted, marked):
+    tags = {tag: on_a_day((value, "2019-02-20")) for tag, value in ((TOGETHER, 90), (CASH, cash), (RESTRICTED, restricted)) if value is not None}
+
+    assert may_be_zero(company(cash_flow(**tags), choices)) == SIXTEEN - ({"short_term_investments"} if marked else set())
+
+
+def test_a_mark_of_two_figures_is_of_one_day_as_first_filed_and_dated_the_later():
+    later = company(cash_flow(**{GROUP: on_a_day((130, "2019-02-20")), "StockholdersEquity": on_a_day((100, "2019-03-15"))}))
+    two_days = company(cash_flow(**{GROUP: on_a_day((130, "2019-02-20")), "StockholdersEquity": on_a_day((100, "2019-02-20"), end="2018-12-30")}))
+    changed = company(cash_flow(**{GROUP: on_a_day((100, "2019-02-20"), (130, "2019-03-01")), "StockholdersEquity": on_a_day((100, "2019-02-20"))}))
+    put_right = company(cash_flow(**{GROUP: on_a_day((130, "2019-02-20"), (100, "2019-03-01")), "StockholdersEquity": on_a_day((100, "2019-02-20"))}))
+
+    assert may_be_zero(later, "2019-03-14") == SIXTEEN and may_be_zero(later, "2019-03-15") == SIXTEEN - {"minority_interest"}
+    assert may_be_zero(two_days) == may_be_zero(changed) == SIXTEEN
+    assert may_be_zero(put_right) == SIXTEEN - {"minority_interest"}
+
+
+# --- rule 18: the tag that failed its test --------------------------------------------------------------------
+
+@BOTH
+def test_nothing_is_read_from_the_tag_of_investments_that_failed_its_test(choices):
+    failed = company(cash_flow(AvailableForSaleSecuritiesCurrent=on_a_day((7, "2019-02-20"))), choices).handed(D("2019-03-31"))["short_term_investments"]
+    own = company(cash_flow(MarketableSecuritiesCurrent=on_a_day((7, "2019-02-20"))), choices).handed(D("2019-03-31"))["short_term_investments"]
+
+    assert (failed.value, failed.may_be_zero) == (None, False)
+    assert own.value == 7
+
+
+# --- rule 19: how far back a mark counts ----------------------------------------------------------------------
+
+@BOTH
+@pytest.mark.parametrize("tag", ["Goodwill", "GoodwillGross"])
+@pytest.mark.parametrize("end, counts", [("2017-12-21", False), ("2017-12-22", True), ("2017-12-31", True), ("2018-12-31", True), ("2019-01-01", False)])
+def test_a_balances_mark_counts_to_374_days_before_the_cash_flows_last_day(choices, tag, end, counts):
+    rows = [row(end, 7, "2019-02-20")] if end != "2018-12-31" or tag != "Goodwill" else [row(end, -7, "2019-02-20")]      # below zero: blank, and a mark
+    one = company(cash_flow(**{tag: rows}), choices)
+
+    if end == "2019-01-01" and tag == "Goodwill":
+        assert one.handed(D("2019-03-31"))["goodwill"].value == 7                                 # a figure in date is no blank
+    else:
+        assert may_be_zero(one) == (SIXTEEN - {"goodwill"} if counts else SIXTEEN)
+
+
+@pytest.mark.parametrize("tag", ["PaymentsForRepurchaseOfEquity", "StockRepurchasedDuringPeriodValue"])
+@pytest.mark.parametrize("end, twelve, at_the_end", [("2017-12-31", False, False), ("2018-01-01", True, False), ("2018-12-31", True, True), ("2019-01-01", False, False)])
+def test_a_line_of_twelve_months_keeps_the_readers_window(tag, end, twelve, at_the_end):
+    tags = cash_flow(**{tag: [row(end, 7, "2019-02-20", start="2017-10-01")]})
+
+    assert may_be_zero(company(tags, R.THE_LABS)) == (SIXTEEN - {"buybacks"} if twelve else SIXTEEN)
+    assert may_be_zero(company(tags)) == (SIXTEEN - {"buybacks"} if at_the_end else SIXTEEN)
 
 
 # --- rule 15: a balance, or a year as filed ------------------------------------------------------------------
@@ -367,10 +488,22 @@ def test_but_for_the_new_rules_it_hands_what_the_reader_it_stands_on_hands(choic
 @BOTH
 def test_rows_that_were_read_already_give_the_same(choices):
     tags = many(1)
-    one = S.RuledCompany(None, None, choices, R.read_rows([(facts(tags), None)]))
+    one = S.RuledCompany(None, None, choices, S.read_all_rows([(facts(tags), None)]))
 
     assert one.handed(D("2018-10-31")) == company(tags, choices).handed(D("2018-10-31"))
     assert one.why_blank_before("cost_of_revenue", D("2018-10-31")) == "filed again"
+
+
+def test_rows_read_without_the_other_tags_are_an_error():
+    sources = [(facts(cash_flow(GoodwillGross=[row("2018-12-31", 7, "2019-02-20")], Goodwill=[row("2016-12-31", 7, "2017-02-20")])), None)]
+    without, whole = R.read_rows(sources), S.read_all_rows(sources)
+
+    assert {tag: rows for tag, rows in whole.items() if tag in R.TAGS_READ} == without and "GoodwillGross" in whole
+    assert may_be_zero(S.RuledCompany(None, None, rows=whole)) == SIXTEEN - {"goodwill"}
+    with pytest.raises(ValueError, match="read_all_rows"):
+        S.RuledCompany(None, None, rows=without)
+    with pytest.raises(ValueError, match="read_all_rows"):
+        S.RuledCompany(None, None, rows={tag: rows for tag, rows in whole.items() if tag != "InventoryGross"})
 
 
 @BOTH

@@ -16,7 +16,9 @@ import pandas as pd
 import pytest
 
 from research.lab import calendar, company_numbers, feature_tables, filed_figures
+from research.lab import filed_other_tags as tags
 from research.lab.features import filed, interface
+from research.lab.filed_other_tags import OTHER_TAGS
 from research.workstreams.phase_2 import filed_figures_make as make
 
 D = date.fromisoformat
@@ -30,7 +32,7 @@ def fact(start, end, val, filed_on, accn=None):
 
 
 def facts(**tags):
-    return {"facts": {"us-gaap": {tag: {"units": {"shares" if "Shares" in tag else "USD": rows}} for tag, rows in tags.items()}}}
+    return {"facts": {"us-gaap": {tag: {"units": {"shares" if "SharesOutstanding" in tag else "USD": rows}} for tag, rows in tags.items()}}}
 
 
 def balance(val, end="2023-03-31", day="2023-05-01"):
@@ -69,7 +71,7 @@ def before(item, **lines):
 # --- rule 14: for which items a blank may be a zero ---------------------------------------------------------
 
 def test_the_list_of_items_is_the_one_committed_before_it_was_built():
-    text = (REPO / "research" / "plans" / "filed-figures-items.md").read_text(encoding="utf-8").split("## 7. The items whose blank may be a zero", 1)[1]
+    text = (REPO / "research" / "plans" / "filed-figures-items.md").read_text(encoding="utf-8").split("## 7. The items whose blank may be a zero", 1)[1].split("## 8. ", 1)[0]
     listed = set(re.findall(r"[a-z]+(?:_[a-z]+)*", " ".join(row.split("|")[1] for row in text.splitlines() if row.startswith("| ") and "Items" not in row)))
 
     assert filed_figures.MAY_BE_ZERO == listed and len(listed) == 16 and listed <= set(filed_figures.ITEMS)
@@ -80,6 +82,14 @@ def test_the_list_of_items_is_the_one_committed_before_it_was_built():
 def test_a_blank_may_be_zero_for_the_items_on_the_list_alone(item):
     """The company files an operating cash flow and nothing else at all."""
     assert zero(item, **{OCF: NOW}) is (item in filed_figures.MAY_BE_ZERO)
+
+
+def test_every_word_the_maker_writes_is_one_the_table_can_hold():
+    """A mark's tag outside the maker's own list would be refused there (filed_figures_make.typed), after two minutes' work."""
+    lines = {tag: one(item, 5.0) for item, tag in EVERY_TAG} | {GROUP: [balance(105.0)], "StockholdersEquity": [balance(100.0)], BOTH: [balance(60.0)], CASH: [balance(50.0)]}
+    rows = pd.DataFrame(filed_figures.table_rows(facts(**lines), {}))
+
+    assert len(make.typed(rows)) == len(rows) and {"minority_interest", "short_term_investments"} <= set(rows.loc[rows["tag"].isin([one[0] for one in tags.OF_TWO_FIGURES.values()]), "item"])
 
 
 def quarter(val, end="2022-09-30", day="2022-11-01", start="2022-07-01"):
@@ -120,6 +130,89 @@ def test_a_debt_item_blanked_by_a_ruling_counts_as_blank_beside_the_interest_cos
     below, there = ({OCF: NOW, INTEREST: quarter(3.0), "LongTermDebtNoncurrent": [balance(val)]} for val in (-50.0, 50.0))
 
     assert not zero("current_debt_all", **below) and zero("current_debt_all", **there)
+
+
+# --- rules 17 to 19: another tag for the same line, and last year's balance -----------------------------------
+
+EVERY_TAG = [(item, tag) for item, tags in OTHER_TAGS.items() for tag in tags]
+
+
+def one(item, val, end="2022-12-31", day="2023-02-20"):
+    """One figure of the item's kind, for a period that ended in the cash flow's twelve months."""
+    return [fact("2022-10-01" if filed_figures.ITEMS[item].flow else None, end, val, day)]
+
+
+def test_the_lists_are_for_the_16_items_and_hold_the_checks_own_whole():
+    """The counts are the ones written in filed-figures-items.md, Section 8, before anything was counted."""
+    text = (REPO / "research" / "plans" / "filed-figures-items.md").read_text(encoding="utf-8").split("## 8. ", 1)[1]
+    said = {row.split("|")[1].strip(): int(re.match(r"\d+", row.split("|")[2].strip())[0]) for row in text.splitlines() if row.startswith("| ") and "Items" not in row and "| Tags |" not in row}
+
+    assert said == {item: len(tags) for item, tags in OTHER_TAGS.items()} and set(OTHER_TAGS) == filed_figures.MAY_BE_ZERO
+    for item, own in (("short_term_investments", tags.CHECKS_INVESTMENTS), ("minority_interest", tags.CHECKS_MINORITY), ("long_term_debt", tags.CHECKS_LONG_DEBT + tags.CHECKS_ALL_DEBT),
+                      ("debt_due_in_a_year", tags.CHECKS_CURRENT_DEBT), ("short_term_borrowings", tags.CHECKS_CURRENT_DEBT)):
+        assert OTHER_TAGS[item][:len(own)] == own
+    for item, names in OTHER_TAGS.items():
+        assert len(set(names)) == len(names) and not set(names) & set(filed_figures.ITEMS[item].tags + filed_figures.DROPPED.get(item, ())), item
+
+
+@pytest.mark.parametrize("item", list(OTHER_TAGS))
+def test_a_figure_under_any_other_tag_holds_the_zero_back_and_gives_no_figure(item):
+    """A company for each tag of the item, and beside it one that filed a zero under the same tag."""
+    got = filed.figures(view({f"{tag} {val}": {OCF: NOW, tag: one(item, val)} for tag in OTHER_TAGS[item] for val in (5.0, 0.0)}), item)
+
+    assert list(got["may_be_zero"]) == [False, True] * len(OTHER_TAGS[item]) and got["value"].isna().all() and got["tag"].isna().all()
+
+
+def test_another_tag_counts_from_the_day_it_is_public_and_a_strange_one_never():
+    after, on = ({OCF: NOW, "LongTermNotesPayable": one("long_term_debt", 5.0, day=day)} for day in ("2023-06-01", "2023-05-31"))
+
+    assert zero("long_term_debt", **after) and not zero("long_term_debt", **on)
+    assert zero("long_term_debt", **{OCF: NOW, "NotesReceivableNet": one("long_term_debt", 5.0)})
+    assert zero("goodwill", **on)                                                                                          # another item's tag
+
+
+GROUP, BOTH = "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest", "CashCashEquivalentsAndShortTermInvestments"
+CASH = "CashAndCashEquivalentsAtCarryingValue"
+
+
+@pytest.mark.parametrize("group, parent, expected", [(105.0, 100.0, False), (95.0, 100.0, False), (100.0, 100.0, True), (105.0, None, True)])
+def test_the_groups_equity_apart_from_the_parents_is_a_minority_interest(group, parent, expected):
+    assert zero("minority_interest", **{OCF: NOW, GROUP: [balance(group)], **({"StockholdersEquity": [balance(parent)]} if parent else {})}) is expected
+
+
+@pytest.mark.parametrize("both, cash, expected", [(60.0, 50.0, False), (50.0, 50.0, True), (40.0, 50.0, True), (60.0, None, True)])
+def test_cash_with_investments_above_cash_is_an_investment(both, cash, expected):
+    lines = {OCF: NOW, BOTH: [balance(both)]}
+
+    assert zero("short_term_investments", **lines, **({CASH: [balance(cash)]} if cash else {})) is expected
+    restricted = "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+    assert zero("short_term_investments", **lines, **({restricted: [balance(cash)]} if cash else {})) is expected
+
+
+def test_a_mark_of_two_figures_waits_for_the_later_and_takes_them_of_one_day():
+    parent = {OCF: NOW, "StockholdersEquity": [balance(100.0)]}
+
+    assert not zero("minority_interest", **parent, **{GROUP: [balance(105.0, day="2023-05-31")]})
+    assert zero("minority_interest", **parent, **{GROUP: [balance(105.0, day="2023-06-01")]})
+    assert zero("minority_interest", **parent, **{GROUP: [balance(105.0, "2022-12-31", "2023-02-20")]})
+
+
+@pytest.mark.parametrize("end, expected", [("2022-03-31", False), ("2022-03-22", False), ("2022-03-21", True), ("2023-03-31", False), ("2023-04-01", True)])
+def test_a_balances_mark_looks_back_374_days(end, expected):
+    """From 31 March 2023: last year's own day is 365 days before, 22 March 374."""
+    rows = [balance(5.0, end, "2023-05-01")]
+
+    assert zero("short_term_borrowings", **{OCF: NOW, "CommercialPaper": rows}) is expected
+    assert zero("goodwill", **{OCF: NOW, "GoodwillGross": rows}) is expected
+    if end < "2022-11-01":                                                                                                  # its own tag, too old to be a figure
+        assert zero("goodwill", **{OCF: NOW, "Goodwill": rows}) is expected
+
+
+def test_a_line_of_twelve_months_and_the_interest_cost_keep_their_365_days():
+    a_year_ago, the_day_after = ([fact("2022-01-01", end, 3.0, "2022-05-01")] for end in ("2022-03-31", "2022-04-01"))
+
+    assert zero("buybacks", **{OCF: NOW, "TreasuryStockValueAcquiredCostMethod": a_year_ago}) and zero("long_term_debt", **{OCF: NOW, INTEREST: a_year_ago})
+    assert not zero("buybacks", **{OCF: NOW, "TreasuryStockValueAcquiredCostMethod": the_day_after}) and not zero("long_term_debt", **{OCF: NOW, INTEREST: the_day_after})
 
 
 # --- rule 15: the year before, filed again -------------------------------------------------------------------

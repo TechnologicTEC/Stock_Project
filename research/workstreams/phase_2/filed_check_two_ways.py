@@ -5,8 +5,9 @@ and the pass rule are this text, committed before the table is made. NO RETURN I
 RUN AGAIN after the owner's rulings of 24 Dec 2026 on report 02b, Section 5, and this text was brought up to them before the new table was
 made. The run of 23 Dec is results/filed_check_two_ways_run1.json. RUN A THIRD TIME that day, after his ruling on a figure below zero
 (filed-figures-items.md, Section 6), with this text brought up to it in the same way; the run before it is _run2. RUN A FOURTH TIME that
-day, after the decisions on the red team's review (filed-figures-design.md, rules 14 to 16): the year before is compared too, which it never
-was, and rules 14 and 15 are held in this file's own code. The run before is _run3.
+day, after the decisions on the red team's review and on the check of WS-02 (filed-figures-design.md, rules 14 to 19): the year before is
+compared too, which it never was, and rules 14, 15, 17 and 19 are held in this file's own code. The names of the other tags are the rule
+itself and are the lab's one list (research.lab.filed_other_tags). The run before is _run3.
 
 WHAT IT SHOWS AND WHAT IT CANNOT. The second way was written by the same hand as the table and has its tolerances, order of choice, 10% measure
 and forms. So "none different" shows that two typings of one reading agree. It does not show that the reading is the words': the red team's
@@ -64,6 +65,7 @@ from datetime import date
 from pathlib import Path
 
 from research.lab import filed_figures as filed
+from research.lab.filed_other_tags import OTHER_TAGS
 from research.workstreams.phase_2 import filed_figures_make as make
 from research.workstreams.phase_2 import filings_coverage as cover
 
@@ -294,25 +296,36 @@ def older_than_a_later_tag(reading: dict, name: str, day: date) -> bool:
 
 
 def not_zero(facts: dict, accepted: dict | None = None) -> dict:
-    """{item: {period end: the first day a figure other than zero was public for it}}, under any tag of its old list or of its new one; and
-    the same for an interest cost above zero (PAID)."""
+    """{item: {period end: the first day a figure other than zero was public for it}}, under any tag of its old list, of its new one or of the
+    other tags of the line (rule 17), and from the group's equity beside the parent's and cash with investments beside cash; and the same
+    for an interest cost above zero (PAID)."""
     out: dict = {PAID: {}}
     for name, item in filed.ITEMS.items():
         out[name] = {}
-        for tag in dict.fromkeys(OLD.get(name, ()) + item.tags):
+        for tag in dict.fromkeys(OLD.get(name, ()) + item.tags + OTHER_TAGS.get(name, ())):
             for row in _facts_in(facts, tag, item.unit, accepted=accepted):
                 if row["val"]:
                     end, day = cover._day(row["end"]), cover._day(row["filed"])
                     out[name][end] = min(day, out[name].get(end, day))
                     if name == "interest_expense" and row["val"] > 0:
                         out[PAID][end] = min(day, out[PAID].get(end, day))
+    group, parent = ("StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest", "StockholdersEquity")
+    for name, one, other, holds in (("minority_interest", group, parent, lambda a, b: a != b),
+                                    ("short_term_investments", "CashCashEquivalentsAndShortTermInvestments", "CashAndCashEquivalentsAtCarryingValue", lambda a, b: a > b),
+                                    ("short_term_investments", "CashCashEquivalentsAndShortTermInvestments", "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents", lambda a, b: a > b)):
+        a, b = ({end: (day, value) for day, end, value in every_balance(_facts_in(facts, tag, "USD", accepted=accepted))} for tag in (one, other))
+        for end in set(a) & set(b):
+            if holds(a[end][1], b[end][1]):
+                day = max(a[end][0], b[end][0])
+                out[name][end] = min(day, out[name].get(end, day))
     return out
 
 
 def filed_but_blank(known: dict, name: str, day: date, cash_end: date) -> bool:
-    """Whether a figure other than zero was public by the day for the line, for a period that ended in the twelve months to `cash_end`.
-    known: not_zero's answer."""
-    return any(public <= day and 0 <= (cash_end - end).days < 365 for end, public in known[name].items())
+    """Whether a figure other than zero was public by the day for the line, for a period that ended in the twelve months to `cash_end`, or
+    for a balance on a day up to 374 days before it. known: not_zero's answer."""
+    most = 364 if name == PAID or filed.ITEMS[name].flow else 374
+    return any(public <= day and 0 <= (cash_end - end).days <= most for end, public in known[name].items())
 
 
 def may_be_zero(reading: dict, known: dict, name: str, day: date) -> bool:

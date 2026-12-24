@@ -1,5 +1,5 @@
 """
-THE RED TEAM'S READER, WITH RULES 14 AND 15 ADDED, BESIDE WHAT THE LAB HANDS A FEATURE: every item, both indexes, every month. The method and the pass
+THE RED TEAM'S READER, WITH RULES 14, 15, 17 AND 19 ADDED, BESIDE WHAT THE LAB HANDS A FEATURE: every item, both indexes, every month. The method and the pass
 rule are this text, committed before the table is made again and before anything is compared. NO RETURN IS READ, NO CALL IS MADE.
 
 THE READER is filed_second_reader.RuledCompany, which stands on the red team's own_reader.py. Its author worked from the words of the design alone and
@@ -12,7 +12,7 @@ figure a year before, and `may_be_zero` is the same.
 IT PASSES where, with the reader's five open choices set the lab's way ("all five", the red team's switches) and the two causes that the review read put in
 (filed_second_reader, `read_causes`), NOT ONE CELL DIFFERS, no month without a set of filings has a figure, and no figure is dated by the lab before
 the day this reader gives it. A difference is read and brought to the owner; nothing is changed to make it agree.
-COUNTED beside it, deciding nothing: the reading as the red team committed it, with rules 14 and 15 added.
+COUNTED beside it, deciding nothing: the reading as the red team committed it, with the same rules added.
 
 WHOSE FILINGS a month is handed is taken from the lab's table: check 6 is for that.
 
@@ -49,7 +49,7 @@ def own_side(job: tuple) -> tuple[Counter, list, Counter]:
         if (facts := compare.facts_of(cik)) is not None:
             sources.append((facts, until))
             acceptance.update(compare.acceptance_of(cik))
-    rows = R.read_rows(sources, acceptance)
+    rows = second.read_all_rows(sources, acceptance)
     companies = {word: second.RuledCompany(None, None, choices, rows=rows, read_causes=causes) for word, (choices, causes) in SWITCHES.items()}
     counts, differ, known = Counter(), [], Counter()
     for day in sorted(days):

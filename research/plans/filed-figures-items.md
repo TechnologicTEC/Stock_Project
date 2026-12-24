@@ -254,3 +254,43 @@ company bought, sold or part-owned; a pledge, a limit or an amount not yet used;
 one plan or one event given in a note.
 A name that does not say which is left off and written down. Tags that fewer than five
 companies filed are not read: a known limit, which the interest-cost rule partly covers.
+
+**The lists, settled that evening after the search and before anything was counted**, are
+`research/lab/filed_other_tags.py`: names and nothing else. The search looked at 1,327
+companies (`results/filed_zero_tags_search.json`).
+
+| Item | Tags | What they are |
+|---|---|---|
+| short_term_investments | 18, and one mark of two figures | The check's 12; six more whose names say current investments |
+| minority_interest | 16, and one mark of two figures | The check's 4; the parts by kind of holder, and redeemable shares at their redemption value |
+| long_term_debt | 44 | The check's 13 that say long-term and its 12 totals of debt; 11 more that say long-term, eight more totals |
+| debt_due_in_a_year | 22 | The check's 13; nine more that say current or short-term |
+| short_term_borrowings | 23 | The same, and `DebtCurrent`, the total of the two kinds |
+| current_debt_all | 25 | The same as for debt due in a year, with the two kinds' own tags |
+| long_term_debt_total | 56 | Those of long_term_debt, its own two tags, and what falls due of it |
+| buybacks | 6 | Shares bought back, by the equity statement and net of shares sold |
+| dividends_paid | 18 | Ordinary and preferred, cash dividends declared, a partnership's distributions |
+| shares_sold | 23 | New shares, an offering, options and staff plans, preferred stock, own shares sold again |
+| debt_raised | 42 | By kind of debt, and 14 lines of raised less repaid |
+| debt_repaid | 42 | The same |
+| preferred_stock | 6 | With what was paid above par, and at its liquidation or redemption amount |
+| goodwill | 4 | Before write-downs, with other intangibles, by segment |
+| inventory | 50 | Its parts, by method, by trade, before reserves |
+| research_and_development | 3 | Software; research bought and written off |
+
+**Left off, by meaning.** To the check's five items nothing was added but names that say the
+line itself, or debt totals like its own: totals of securities that do not say current
+(`MarketableSecurities`, `AvailableForSaleSecurities`) stay off, as the check left them.
+Restricted cash and investments: not free to use. Dividends to minority holders: not the company's own
+shareholders. Shares given to staff, for a purchase or a conversion: not sold for cash. Warrants. Goodwill and
+inventory of a company bought or being sold. Reserves against inventory. `ExtinguishmentOfDebtAmount`: one
+event, often without cash.
+**Left off because the name does not say which**: `PaymentsForRepurchaseOfOtherEquity`,
+`PaymentsOfDistributionsToAffiliates`, `StockIssuedDuringPeriodValueTreasuryStockReissued`, the
+`TemporaryEquity` lines that do not name their holder, `OtherBorrowings`, `BorrowedFunds`,
+`LineOfCreditFacilityAmountOutstanding`, advances from Federal Home Loan Banks with no term, and
+securities sold under agreements to buy them back.
+
+**The test of `AvailableForSaleSecuritiesCurrent` (rule 18): it fails.** It is over 1% from
+`MarketableSecuritiesCurrent` in 95 of 205 cases (46.3%), over 33 companies, against a line of 10%
+(`results/filed_investments_tag.json`). So it is no tag of the item and leaves the mark alone.

@@ -25,7 +25,8 @@ MADE A THIRD TIME that day, after his ruling on a figure below zero (filed-figur
 and the figures blank for it are counted by item too.
 MADE A FOURTH TIME that day, after the decisions on the red team's review (filed-figures-design.md, rules 14 to 16): those before it are
 `_run3`. Three kinds of row are new, counted under "rows by kind": "filed again" and "full year filed again", dated the day a figure's
-period was filed again far from it, and "filed, above zero", an interest cost. The figures and marks of a set of filings are as they were.
+period was filed again far from it, and "filed, above zero", an interest cost. The marks are more: the other tags of a line leave one too
+(rule 17). The figures of a set of filings are as they were.
 The member months of the six names ruled one by one (filed_for_rulings.csv) are counted by name and ruling.
 
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_figures_make
@@ -151,7 +152,8 @@ def typed(frame):
     import pandas as pd
 
     words = {"item": set(filed.ITEMS), "kind": set(filed.KINDS),
-             "tag": {tag for item in filed.ITEMS.values() for tag in item.tags + item.made} | {tag for tags in filed.DROPPED.values() for tag in tags}}
+             "tag": {tag for item in filed.ITEMS.values() for tag in item.tags + item.made} | {one[0] for one in filed.OF_TWO_FIGURES.values()}
+             | {tag for lists in (filed.DROPPED, filed.OTHER_TAGS) for tags in lists.values() for tag in tags}}
     for name, known in words.items():
         if strange := sorted(set(frame[name]) - known, key=str):
             raise ValueError(f"the column {name!r} holds {strange[0]!r}, which is none of the lab's. Nothing is made.")

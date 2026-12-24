@@ -1,0 +1,23 @@
+{
+  "what_it_is": "\nMAY AvailableForSaleSecuritiesCurrent BE READ AS A FIGURE OF short_term_investments? (filed-figures-design.md, rule 18; the owner, 24 Dec 2026.) NO RETURN IS READ, NO\nCALL IS MADE. This text is committed before the count.\n\nTHE TEST, in the owner's words: \"where it and MarketableSecuritiesCurrent are filed for the same day, they differ by over 1% in no more than 10% of cases, over at least 30\ncompanies\". As it is taken here: every company whose filings stand for a member of either index in the test window; each day for which it filed both, in a\nquarterly or annual report or an amendment, from 1 January 2015 to 31 May 2024; each value as first filed; the difference over the larger of the two in size, as\nevery comparison of two tags was measured on 23 Dec 2026 (filed_items_tags.py). A day on which both are zero is a case like any other, and is counted apart.\n\nTHE PASS RULE. No more than 10% of the cases differ by over 1%, exactly and not as rounded, and at least 30 companies have a case. If it passes, the tag is the\nLAST of the item's tags. If it fails, or the companies are too few, it only leaves the mark (rule 17). It is judged once.\n\nCOUNTED BESIDE IT, deciding nothing: how many differ by over 10%, which of the two is larger, and the companies mostly apart.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_investments_tag\n",
+  "no_return_read": true,
+  "the_rule": {
+    "most_apart": 0.1,
+    "fewest_companies": 30
+  },
+  "companies": 33,
+  "cases": 205,
+  "over_1_percent_apart": 95,
+  "share": 0.4634146341463415,
+  "passes": false,
+  "both_zero": 3,
+  "beside_it": {
+    "companies": 33,
+    "periods": 205,
+    "off_by_over_1_percent": 46.3,
+    "off_by_over_10_percent": 38.5,
+    "other_is_larger": 3.9,
+    "other_is_smaller": 42.4,
+    "companies_mostly_off": 8
+  }
+}

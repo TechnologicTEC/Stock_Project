@@ -36,12 +36,16 @@ THE DECISIONS OF 24 DEC 2026 ON THE RED TEAM'S REVIEW (the design, rules 14 and 
                      The helper blanks the figure a year before by it. The figure's own row is not changed
   filed, above zero  a period for which an interest cost above zero was filed, from the first day it was: beside one, a company whose
                      five debt items are all blank is not read as having no debt
+  the marks, wider   (rule 17, that evening, on the check of WS-02) a figure other than zero under another tag for the same line leaves the
+                     mark too, and gives no figure: research.lab.filed_other_tags
 """
 from __future__ import annotations
 
 from dataclasses import dataclass
 from datetime import date, timedelta
 from itertools import product
+
+from research.lab.filed_other_tags import OF_TWO_FIGURES, OTHER_TAGS
 
 FORMS = {"10-K", "10-Q", "20-F", "40-F"}                   # and their amendments
 COLUMNS = ("date", "filings", "item", "tag", "period_end", "kind", "value")
@@ -377,18 +381,36 @@ def again_of(figures: list[dict]) -> list[dict]:
 
 def marks_of(facts: dict, accepted: dict) -> list[dict]:
     """One row for each item and period end for which a figure other than zero was filed, under any tag the item has or had, dated the
-    first day one was public. `tag` is the one that was. And the same for each interest cost above zero (ABOVE)."""
+    first day one was public. `tag` is the one that was. The other tags of the line count too (filed_other_tags.OTHER_TAGS), and two marks made
+    from two figures of one day (OF_TWO_FIGURES). And the same for each interest cost above zero (ABOVE)."""
     out = []
     for name, item in ITEMS.items():
         for kind, counts in ((MARK, lambda value: value != 0), (ABOVE, lambda value: value > 0))[:2 if name == INTEREST else 1]:
             first: dict[date, tuple] = {}
-            for tag in item.tags + DROPPED.get(name, ()):
+            for tag in item.tags + DROPPED.get(name, ()) + OTHER_TAGS.get(name, ()):
                 for row in _over_when_filed([row for row in _rows_of(facts, tag, item.unit) if counts(float(row["val"]))], accepted):
                     end, day = date.fromisoformat(row["end"]), known_on(row, accepted)
                     if end not in first or day < first[end][0]:
                         first[end] = (day, tag)
+            for end, day in _of_two_figures(facts, accepted, name):
+                if end not in first or day < first[end][0]:
+                    first[end] = (day, OF_TWO_FIGURES[name][0])
             out += [{"date": day, "item": name, "tag": tag, "period_end": end, "kind": kind, "value": NAN} for end, (day, tag) in sorted(first.items())]
     return out
+
+
+def _of_two_figures(facts: dict, accepted: dict, name: str) -> list[tuple]:
+    """[(the day the two figures are of, the day the later was public)] where they stand as OF_TWO_FIGURES says, each as first filed."""
+    if name not in OF_TWO_FIGURES:
+        return []
+
+    def balances(tag: str) -> dict:
+        return {end: found for (_, end), found in _first_known(_over_when_filed(_rows_of(facts, tag, "USD"), accepted), accepted, flow=False).items()}
+
+    _, tag, others, how = OF_TWO_FIGURES[name]
+    whole = balances(tag)
+    return [(end, max(day, whole[end][0])) for other in others for end, (day, value) in balances(other).items()
+            if end in whole and (whole[end][1] > value if how == "above" else whole[end][1] != value)]
 
 
 def table_rows(facts: dict, accepted: dict) -> list[dict]:

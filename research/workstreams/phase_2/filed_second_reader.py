@@ -1,16 +1,19 @@
 """
-The second reader of the filed figures, with rules 14 and 15 added.
+The second reader of the filed figures, with rules 14, 15 and 17 to 19 added.
 
 WHAT IT IS. The red team's own reader (research/reviews/filed_figures/own_reader.py) is a
 record and is not edited. This file stands on it: `RuledCompany` is its `Company`, asked in
-the same way, and it hands the same thing, with the two new rules put on top.
+the same way, and it hands the same thing, with the new rules put on top. A caller who read
+the files already hands over the rows of `read_all_rows`, not of the reader's `read_rows`:
+that one leaves out the tags of rule 17, and rows without them are refused.
 
-WRITTEN BLIND. It was written from the words of rules 14 to 16 in
-research/plans/filed-figures-design.md and of filed-figures-items.md, Sections 6 and 7,
+WRITTEN BLIND. It was written from the words of rules 14 to 19 in
+research/plans/filed-figures-design.md and of filed-figures-items.md, Sections 6 to 8,
 without opening the lab's code or tests for them. So a figure that agrees here agrees with
-the words as a second reader took them. Rule 16 (six names whose months had another
-company) is about which filings stand for a name, not about how filings are read: the caller
-hands over the right filings, and nothing here is changed for it.
+the words as a second reader took them. The one thing shared is the lists of names in
+research/lab/filed_other_tags.py: they are the rule itself. Rule 16 (six names whose months
+had another company) is about which filings stand for a name, not about how filings are
+read: the caller hands over the right filings, and nothing here is changed for it.
 
 WHAT IT ADDS
   rule 14       `may_be_zero` is given for 16 items only (MAY_BE_NONE). Where all five debt
@@ -19,6 +22,13 @@ WHAT IT ADDS
   rule 15       the figure a year before is blank where its period was filed again, by the
                 day, at a value over 10% from the first. `why_blank_before` says where this
                 rule is the cause. The figure itself is never touched
+  rule 17       a figure other than zero under another tag for the same line (OTHER_TAGS) is a
+                mark, so the blank may not be zero; so are the two marks made from two figures
+                of one day (OF_TWO_FIGURES). No figure comes from either
+  rule 18       AvailableForSaleSecuritiesCurrent failed its test, so no figure is read from it
+                and the item's tags are as they were. It leaves the mark, as rule 17 has it
+  rule 19       a balance's mark counts from 374 days before the cash flow's last day to that
+                day, both in. A line of twelve months and the interest cost keep their 365 days
   two causes    what the review found behind the last differences of its comparison
                 (`read_causes`, on by default): no year before is given beside a blank
                 figure, and a fact with no start day is a mark for a flow item too. With
@@ -46,6 +56,14 @@ HOW THE WORDS WERE TAKEN, where they left a choice
                        the 365 days up to the cash flow's last day: that day is in, the day 365
                        days before it is not. The switch `zero` does not move this
   share counts         the items shares_engine_tag and shares_cover_page are not covered
+  another tag's mark   any fact other than zero, below zero too, with or without a start day, for
+                       a balance as for a line of twelve months, whatever `read_causes` says. A
+                       zero filed later does not take the mark away
+  two figures          facts with no start day alone, of the exact same day, each at the value first
+                       made public for it: a later version neither makes the mark nor undoes it.
+                       Any difference at all is a difference
+  the 374 days         hold for every mark of a balance, its own tags' too, whatever the switch
+                       `zero` says. For a line of twelve months that switch is as it was
 
 The reader keeps no record of the pieces a figure was put together from. They are found
 again here, by its own way of choosing them, and must give the figure's day and value: if
@@ -53,11 +71,12 @@ they do not, it is an error.
 """
 from __future__ import annotations
 
-from bisect import bisect_right
+from bisect import bisect_left, bisect_right
 from dataclasses import replace
 from datetime import date, timedelta
 from itertools import product
 
+from research.lab.filed_other_tags import OF_TWO_FIGURES, OTHER_TAGS
 from research.reviews.filed_figures import own_reader
 from research.reviews.filed_figures.own_reader import A_YEAR, COMMITTED, DAYS_OFF, FULL_YEAR, ITEMS, TWELVE_MONTHS, Choices, Figure, Handed
 
@@ -66,6 +85,9 @@ DEBT_ITEMS = ("long_term_debt", "debt_due_in_a_year", "short_term_borrowings", "
 MAY_BE_NONE = frozenset(DEBT_ITEMS + ("buybacks", "dividends_paid", "shares_sold", "debt_raised", "debt_repaid", "short_term_investments",
                                       "minority_interest", "preferred_stock", "goodwill", "inventory", "research_and_development"))
 NOT_COVERED = frozenset({"shares_engine_tag", "shares_cover_page"})
+BALANCE_DAYS = 374                                          # rule 19: how far back a balance's mark counts
+NEW_TAGS = tuple(sorted(({tag for tags in OTHER_TAGS.values() for tag in tags} | {tag for _, one, others, _ in OF_TWO_FIGURES.values() for tag in (one, *others)})
+                        - set(own_reader.TAGS_READ)))       # rule 17's tags that the reader does not read
 _LESS = " less "
 
 
@@ -96,18 +118,51 @@ def _first_day_far(known: date, sides: list[list[list[tuple]]]) -> date | None:
     return None
 
 
+def read_all_rows(sources, acceptance=None) -> dict[str, list[tuple]]:
+    """own_reader.read_rows' answer as it is, and the tags of rule 17 it does not read (NEW_TAGS), read by its rules. Every
+    one of these has a key, with an empty list where nothing was filed: that is how rows without them are told."""
+    acceptance = acceptance or {}
+    rows = own_reader.read_rows(sources, acceptance)
+    rows.update({tag: [] for tag in NEW_TAGS})
+    for facts, until in sources:
+        filed = (facts.get("facts") or {}).get("us-gaap") or {}
+        for tag in NEW_TAGS:
+            for row in filed.get(tag, {}).get("units", {}).get("USD", ()):
+                if row.get("form") in own_reader.NOT_READ_FORMS or row.get("val") is None:
+                    continue
+                day = own_reader.public_day(date.fromisoformat(row["filed"]), acceptance.get(row.get("accn")))
+                end = date.fromisoformat(row["end"])
+                if end > day or (until is not None and day > until):
+                    continue
+                start = date.fromisoformat(row["start"]) if row.get("start") else None
+                rows[tag].append((start, end, row["val"], day, (row.get("form") or "").split("/")[0] in own_reader.PERIODIC_FORMS))
+    for tag in NEW_TAGS:
+        rows[tag].sort(key=lambda row: row[3])
+    return rows
+
+
 class RuledCompany(own_reader.Company):
-    """The reader's company with rules 14 and 15. `read_causes`: the two causes the review read are put in."""
+    """The reader's company with rules 14, 15 and 17 to 19. `rows`: read_all_rows' answer, where the files were read already.
+    `read_causes`: the two causes the review read are put in."""
 
     def __init__(self, sources, acceptance=None, choices: Choices = COMMITTED, rows=None, *, read_causes: bool = True):
-        rows = own_reader.read_rows(sources, acceptance) if rows is None else rows
-        super().__init__(sources, acceptance, choices, rows)
+        rows = read_all_rows(sources, acceptance) if rows is None else rows
+        missing = [tag for tag in NEW_TAGS if tag not in rows]
+        if missing:
+            raise ValueError(f"the rows lack {len(missing)} of the {len(NEW_TAGS)} tags of rule 17 (the first is {missing[0]}): read them with read_all_rows")
+        super().__init__(sources, acceptance, choices, {tag: listed for tag, listed in rows.items() if tag in own_reader.TAGS_READ})
         self.read_causes = read_causes
         self._rows = {tag: [row for row in listed if row[4]] for tag, listed in rows.items()} if choices.forms == "periodic" else rows
         if read_causes:
             for item in ITEMS.values():
                 if item.flow:
-                    self._mark_days_too(item)
+                    self._mark(item.name, ((end, day) for tag in item.tags + item.had for start, end, value, day, *_ in self._rows.get(tag, ())
+                                           if start is None and value != 0))
+        for name, tags in OTHER_TAGS.items():
+            self._mark(name, ((end, day) for tag in tags for _, end, value, day, *_ in self._rows.get(tag, ()) if value != 0))
+        for name, (_, tag, others, how) in OF_TWO_FIGURES.items():
+            for other in others:
+                self._mark(name, self._of_two(tag, other, how))
         interest: dict[date, date] = {}
         for tag in ITEMS["interest_expense"].tags + ITEMS["interest_expense"].had:
             for _, end, value, day, *_ in self._rows.get(tag, ()):
@@ -119,19 +174,43 @@ class RuledCompany(own_reader.Company):
         self._far: dict[tuple, date | None] = {}
         self._why: tuple[date | None, dict[str, str]] = (None, {})
 
-    def _mark_days_too(self, item) -> None:
-        """The second cause: a fact other than zero with no start day is a mark for a flow item."""
-        marks = self.marks[item.name]
-        for tag in item.tags + item.had:
-            for start, end, value, day, *_ in self._rows.get(tag, ()):
-                if start is None and value != 0 and (end not in marks or day < marks[end]):
-                    marks[end] = day
-        self.mark_ends[item.name] = sorted(marks)
+    # --- the marks: when a blank may not be zero -----------------------------------------------------------------
+
+    def _mark(self, name: str, found) -> None:
+        """Add marks to an item's: (period end, the day it was public). The earliest day for a period end is kept."""
+        marks = self.marks[name]
+        for end, day in found:
+            if end not in marks or day < marks[end]:
+                marks[end] = day
+        self.mark_ends[name] = sorted(marks)
+
+    def _of_two(self, tag: str, other: str, how: str):
+        """Rule 17's marks of two figures: the days on which the first tag's value and the other's stand `how` ("apart" or
+        "above"), each as first made public for that day; dated the later of the two."""
+        if how not in ("apart", "above"):
+            raise ValueError(f"no such way for two figures to stand: {how}")
+        first, second = {}, {}
+        for one, into in ((tag, first), (other, second)):
+            for start, end, value, day, *_ in self._rows.get(one, ()):
+                if start is None:
+                    into.setdefault(end, (day, value))
+        for end in first.keys() & second.keys():
+            (day, value), (other_day, other_value) = first[end], second[end]
+            if value > other_value if how == "above" else value != other_value:
+                yield end, max(day, other_day)
+
+    def _marked(self, name: str, end: date, asof: date) -> bool:
+        """Rule 19: for a balance, a mark counts from 374 days before the cash flow's last day to that day, both in. A line of
+        twelve months keeps the reader's own window."""
+        if ITEMS[name].flow:
+            return super()._marked(name, end, asof)
+        marks, ends = self.marks[name], self.mark_ends[name]
+        return any(marks[one] <= asof for one in ends[bisect_left(ends, end - timedelta(days=BALANCE_DAYS)):bisect_right(ends, end)])
 
     # --- what a feature is handed ------------------------------------------------------------------------------
 
     def handed(self, asof: date) -> dict[str, Handed]:
-        """What a feature is handed for every item on one day, by the rules to 15."""
+        """What a feature is handed for every item on one day, by the rules to 19."""
         out = super().handed(asof)
         why: dict[str, str] = {}
         for name, got in out.items():
