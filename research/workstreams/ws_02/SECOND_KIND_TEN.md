@@ -45,3 +45,7 @@ part of debt. Was the zero right?
 The two entries lose their values to different things. **A total of debt is a fair reason to hold back a zero in long-term debt.** A
 total, or another part, that **equals the other line's own figure for the same day** is not a reason to hold back a zero: it is that other line
 again. How many of the lost values are of that kind is counted in `second_kind_equal.py`, written after this reading and before its count.
+
+**Counted** (`results/second_kind_equal.json`), S&P 500 / S&P 400: of WS02-ACCR's 883 / 918 values whose lost lines are all debt and rest on the second kind alone,
+295 / 233 rest only on a figure that is the other line's again. With them back the entry would cover 42.9% / 43.9% of the companies that are not financial, in place of
+42.2% / 43.1%. For WS02-NOA it is 0 of 225 and 22 of 327. So the ten showed more of this kind than there is: four of five drawn, and about three in ten counted.

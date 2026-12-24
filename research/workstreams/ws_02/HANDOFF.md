@@ -1,93 +1,122 @@
 # WS-02 hand-over: quality and profitability
 
-Written 24 Dec 2026, from 3:40pm NZ (from the clock), at the end of part 2.
+Written 24 Dec 2026, from 11:15pm NZ (from the clock), at the end of part 3.
 
 ## Where it stands
 
-- **The seven entries and `WS02-ALL` are registered** in one commit (`8d8262a`, `research/registry/ws_02.yaml`),
-  before any feature was built. The program's count of tests is 62.
-- **All eight features are built** (`045564b`, `research/lab/features/ws_02/`), tests first.
-- **Every value is the list's own, to the last digit**, in both indexes.
-- **Every entry and the combination give enough values** in both indexes: 20 names in 101 of 101 months.
-- **Nothing has been through the harness and no return was read.** Nothing is pushed.
-- **It stops here.** Another session checks the lab's tables and these features before the first run.
+- **Nothing has been through the harness and no return was read.** Nothing is pushed. The program's count of tests is 62.
+- **The seven entries and `WS02-ALL` are registered** (`8d8262a`), built (`045564b`) and checked by a second session
+  (`research/reviews/ws_02/pre_run_check.md`). No registered word, no feature and no lab file was changed in part 3.
+- **`main` is merged** (`d46821f`), with the tables of filed figures made again on 24 Dec 2026 (rules 14 to 19).
+- **On the new tables** every value is still the list's own to the last digit, every entry and the combination have 20 names in 101 of 101 months,
+  and where the checker's own version has a value too the two are equal.
+- **The run script is written and tested** (`run_entry.py`). It has not been run and the harness was not called with it.
+- **It stops here, for a word on two proposals** (below) before the first entry runs.
 
-## The figures
+## The coverage, before and after the new tables
 
-Results are in `results/`. S&P 500 / S&P 400.
+S&P 500 / S&P 400, from `results/coverage_change_*.json`. The share is of the member months that are not financial companies: 40,972 / 30,591 of
+50,953 / 40,400. The side before gives part 2's figures again, or the script stops.
 
-| | Names with a value, all months | Names in the middle month |
+| | Name-months before | After | Share before, % | Share after, % | Names in the middle month, after |
+|---|---|---|---|---|---|
+| WS02-GPA | 25,071 / 20,400 | 25,062 / 20,400 | 61.2 / 66.7 | 61.2 / 66.7 | 264 / 202 |
+| **WS02-NOA** | 35,519 / 25,849 | 30,472 / 21,731 | 86.7 / 84.5 | **74.4 / 71.0** | 302 / 216 |
+| WS02-INVCH | 28,965 / 21,240 | 28,681 / 21,052 | 70.7 / 69.4 | 70.0 / 68.8 | 285 / 208 |
+| WS02-PACC | 37,649 / 27,629 | 37,640 / 27,627 | 91.9 / 90.3 | 91.9 / 90.3 | 386 / 277 |
+| **WS02-ACCR** | 22,735 / 17,721 | 17,283 / 13,200 | 55.5 / 57.9 | **42.2 / 43.1** | 169 / 129 |
+| WS02-CFOA | 38,370 / 28,242 | 38,361 / 28,240 | 93.6 / 92.3 | 93.6 / 92.3 | 392 / 283 |
+| WS02-DGPA | 23,891 / 19,600 | 23,597 / 19,360 | 58.3 / 64.1 | 57.6 / 63.3 | 241 / 191 |
+| WS02-ALL | 35,096 / 25,945 | 33,328 / 24,639 | 85.7 / 84.8 | 81.3 / 80.5 | 339 / 246 |
+
+By year, after (before), % of the companies that are not financial. The other five move by 1.2 points at most in any year.
+
+| Year | WS02-NOA, S&P 500 | S&P 400 | WS02-ACCR, S&P 500 | S&P 400 | WS02-ALL (four of the seven), S&P 500 | S&P 400 |
+|---|---|---|---|---|---|---|
+| 2016 | 69.0 (84.4) | 66.3 (82.6) | 33.7 (50.9) | 40.1 (56.1) | 73.9 (80.3) | 77.7 (82.6) |
+| 2017 | 68.3 (83.3) | 65.0 (79.6) | 36.3 (52.0) | 40.5 (56.3) | 73.6 (79.0) | 74.0 (78.5) |
+| 2018 | 68.2 (80.9) | 62.8 (77.5) | 39.0 (53.6) | 38.7 (53.6) | 73.4 (78.1) | 70.7 (76.1) |
+| 2019 | 71.6 (84.1) | 68.6 (83.1) | 41.7 (55.1) | 42.7 (57.5) | 79.4 (83.5) | 77.6 (81.7) |
+| 2020 | 76.5 (88.0) | 74.6 (88.0) | 42.8 (56.1) | 44.7 (60.5) | 85.8 (88.9) | 84.7 (88.6) |
+| 2021 | 78.4 (89.1) | 74.5 (86.7) | 43.6 (54.9) | 42.5 (57.9) | 86.4 (89.5) | 85.0 (88.7) |
+| 2022 | 78.9 (89.6) | 76.2 (87.6) | 46.8 (57.1) | 45.2 (59.0) | 86.8 (90.9) | 85.8 (89.7) |
+| 2023 | 81.0 (91.5) | 77.4 (88.2) | 48.7 (59.7) | 46.9 (59.7) | 88.0 (91.7) | 86.5 (90.0) |
+| 2024, five months | 81.3 (92.5) | 77.6 (90.8) | 53.6 (66.2) | 52.1 (64.7) | 89.2 (93.4) | 86.0 (90.7) |
+
+**Names with four of the seven**: 330.0 / 244.0 a month (347.5 / 256.9 before), 267 / 198 in the thinnest month (282 / 214). All seven are
+there for 18.1% / 21.1% of the names that are not financial (25.0% / 29.2%).
+
+## What took the lost values
+
+WS02-NOA lost 5,047 / 4,118 and WS02-ACCR 5,452 / 4,521. **None was gained and none is left without a rule.** One value can have lost two lines. Each
+line held back counts once, under the first rule in the table that is so (`coverage_change.py` has the method).
+
+| Entry and line | Values | A tag that names the line | Last year's balance | Interest cost | A total or another part alone | A year before filed again; whose filings |
+|---|---|---|---|---|---|---|
+| NOA, long_term_debt | 2,078 / 2,464 | 1,019 / 1,280 | 35 / 68 | 784 / 784 | 231 / 330 | 0; 9 / 2 |
+| NOA, short_term_investments | 2,185 / 1,085 | 1,853 / 903 | 169 / 101 | | 154 / 79 | 0; 9 / 2 |
+| NOA, minority_interest | 1,110 / 853 | 645 / 335 | 71 / 57 | | 385 / 459 | 0; 9 / 2 |
+| ACCR, short_term_borrowings | 4,151 / 3,782 | 1,781 / 1,196 | 107 / 89 | 968 / 1,290 | 1,271 / 1,205 | 24 / 0; 0 / 2 |
+| ACCR, debt_due_in_a_year | 1,779 / 2,125 | 612 / 505 | 157 / 114 | 693 / 1,043 | 262 / 396 | 55 / 65; 0 / 2 |
+| ACCR, short_term_investments | 1,285 / 803 | 1,067 / 676 | 114 / 70 | | 75 / 52 | 20 / 3; 9 / 2 |
+
+The other lines (assets, cash, current assets, current liabilities, the one line of current debt) lost a year before filed again: 21 / 20 times in NOA and 381 / 223 in ACCR.
+
+**How many values rest on the second kind of tag alone** (every line they lost does):
+
+| | Of all lines | Of debt lines only: a total of debt, or a tag for another part of debt |
 |---|---|---|
-| WS02-GPA | 25,071 / 20,400 | 264 / 202 |
-| WS02-NOA | 35,519 / 25,849 | 357 / 259 |
-| WS02-INVCH | 28,965 / 21,240 | 287 / 210 |
-| WS02-PACC | 37,649 / 27,629 | 386 / 277 |
-| WS02-ACCR | 22,735 / 17,721 | 217 / 174 |
-| WS02-CFOA | 38,370 / 28,242 | 393 / 283 |
-| WS02-DGPA | 23,891 / 19,600 | 248 / 194 |
-| WS02-ALL | 35,096 / 25,945 | 357 / 261 |
+| WS02-NOA | 728 / 865 | 225 / 327 (4.5% / 7.9% of those lost) |
+| WS02-ACCR | 949 / 962 | 883 / 918 (16.2% / 20.3% of those lost) |
 
-Of 50,953 and 40,400 member months (`features_match_*.json`, `enough_values_*.json`). The middle month's names are those of
-`candidate_values_*.json` for each of the seven.
+- The rest of WS02-NOA's are mostly minority holders' shares that can be sold back to the company, which stand outside equity (352 / 459 values). None of them was read.
+- **Ten of the debt ones were read** (`SECOND_KIND_TEN.md`), five of each entry, by a rule committed before the draw. NOA: one zero was right, four are not settled, and in three of
+  those the last year-end shows debt due later. ACCR: four were right, one is not settled.
+- In the four of ACCR the figure that held the zero back was the other line's own, to the dollar. **That is so for 295 / 233 of its values**; with them back
+  it would cover 42.9% / 43.9%.
 
-**How many names have four of the seven**, which is what `WS02-ALL` needs (`names_with_four_*.json`):
+## Proposed. Nothing is adopted
 
-| Year | Names a month | The fewest in a month | % of those not financial | % of all members |
-|---|---|---|---|---|
-| 2016 | 328.8 / 250.4 | 308 / 239 | 80.3 / 82.6 | 65.2 / 62.6 |
-| 2017 | 318.8 / 238.2 | 282 / 223 | 79.0 / 78.5 | 63.1 / 59.6 |
-| 2018 | 312.5 / 229.2 | 294 / 214 | 78.1 / 76.1 | 61.9 / 57.3 |
-| 2019 | 336.0 / 245.4 | 299 / 218 | 83.5 / 81.7 | 66.5 / 61.4 |
-| 2020 | 361.2 / 264.3 | 346 / 252 | 88.9 / 88.6 | 71.5 / 66.1 |
-| 2021 | 366.7 / 264.5 | 356 / 258 | 89.5 / 88.7 | 72.6 / 66.1 |
-| 2022 | 369.3 / 273.8 | 358 / 267 | 90.9 / 89.7 | 73.3 / 68.4 |
-| 2023 | 372.8 / 279.8 | 360 / 272 | 91.7 / 90.0 | 74.1 / 70.0 |
-| 2024, five months | 380.4 / 279.2 | 374 / 271 | 93.4 / 90.7 | 75.6 / 69.8 |
-| The window | 347.5 / 256.9 | 282 / 214 | 85.7 / 84.8 | 68.9 / 64.2 |
+1. **WS02-ACCR stays and runs as registered, with its coverage said.** It now covers less than half of the companies that are not financial, which was the list's own limit for
+   proposing an idea (`CANDIDATES.md`; OPA was left out at 47.0%). For: the rule for leaving the combination is "enough values", which it passes with 20 names in every month; what it lost
+   were zeros that nobody could vouch for; no result has been seen. Against: by the limit it would not be proposed today, and it speaks of about four companies in ten. If it is to
+   go, it goes by a dated line under `taken_out` before the first run, and still counts as a test.
+2. **The lab's rule on other tags stays as it is.** It takes some good values from WS02-ACCR, but the part that can be shown to be good is under a point of coverage. It would cost a change to
+   the lab, the tables made again and all their checks. For WS02-NOA's debt the rule looks right.
 
-All seven are there for 25.0% and 29.2% of the names that are not financial.
+## What comes next, once there is a word
+
+1. If ACCR leaves: the dated line, the `enough_values` files renamed (`_run1` is taken: use `_run2`), and `enough_values` run again on the list that is left.
+2. Run one entry at a time in the list's order, the S&P 500 before the S&P 400, each run's files committed before the next. `WS02-ALL` last:
+
+   ```
+   python -m research.workstreams.ws_02.run_entry WS02-GPA sp500
+   ```
+
+3. The findings report owes what `FINDINGS_OWES.md` lists.
+
+## Results on the new tables
+
+| What | Result |
+|---|---|
+| `features_match_*.json` | Every value of all eight matches; equal inputs give equal values |
+| `enough_values_*.json` | 20 names in 101 of 101 months for all eight, both indexes |
+| The check's `compare_*.json` | Every value both versions have is equal. The checker's version, written before rules 14, 15 and 19, has 2,810 / 2,863 values that the workstream's has not, and lacks 200 / 114 that it has |
+| The check's `what_is_read_*.json` | Its three rules hold. A cause on every difference. A line read as nil with a figure a year before in the table: none (283 / 219 before) |
+| The check's `zero_readings_*.json` | None left under the tags it looks for, but CTLT, March to May 2024: that figure was filed for a day not yet over, and the zero is right |
 
 ## For the lead
 
-1. **A rule for `RULES.md`** (project decision, 24 Dec 2026), for "How a tier is read off the list". In its own words:
-   "A yearly definition read on the last twelve months, by the day they became public, keeps the list's rating: the
-   formula and the span are the same, and only how soon it is read differs. A version on one quarter's flow is another
-   definition. Each entry says this."
-2. **NOA and INVCH are WS-02's and not WS-07's** (project decision, 24 Dec 2026): net operating assets, and the change in
-   inventory. WS-07 is to be told before it draws up its list.
-3. The hook's time at `045564b` was 299 seconds, under the line of five minutes by a second, with one session
-   working. It ran 3,128 tests, 185 of them new.
+1. The hook took 334 s and 306 s at the two tries at the merge, over the line of five minutes, with one session working: a merge runs WS-06's tests too. The other full runs took 231 to 262 s.
+2. **A result file in `research/reviews/ws_XX/results/` makes the hook run everything**: `research/lab/hook_set.py` counts only a workstream's own `results/` as run files.
+3. One test of the check's described the lab before rule 19 and was put right in the merge commit (`tests/research/ws_02/test_review_what_is_read.py`).
+4. The registry's coverage figures are of the tables before. They are part of registered text and stay; the findings report gives the new ones.
 
-## What the checking session may want to know
-
-- **What the match does not show.** Both sides read the lab's helper (`research/lab/features/filed.py`), so a mistake in it, or in the
-  table, would be in both. Written apart: everything after it.
-- **Equal inputs, equal values.** The tests hold it to the last digit: for two equal companies, for one 3, 7 or 11 times the size with
-  the same proportions, for the same total made of other parts, and for a place in the combination. On the lab's own data it was held for
-  names of one company in the S&P 500 (386 cases, a case being one company in one month; GOOG and GOOGL among them). **The S&P 400 has no such pair, so there it shows nothing.**
-- **ACCR has fewer values than its text might suggest.** The lab never lets a blank for long-term debt falling due be zero where the company files
-  short-term borrowings (`research/lab/filed_figures.py`, line 149). The value is then blank, as the entry says.
-- "Before" is the lab's: the same tag, within nine days of a year. The figures a year before are not held to one another's day.
-- The entries say that the profitability factor was "not shown" in both periods, as decided. The registry records its results as figures with no verdict,
-  so each entry says that too, and that they are not evidence for or against it.
-- The features read `filed_figures`, `filed_for` and `sic_codes`. `market_caps` is asked for too and none reads it: the lab asks for the three
-  company tables together.
-
-## What comes after the check
-
-1. Write and commit the run script (`research/workstreams/ws_06/run_entry.py` is the pattern), with the tables of `combined.TABLES`.
-2. Run one entry at a time in the list's order, the S&P 500 before the S&P 400, each run's files committed before the next. `WS02-ALL` last.
-3. If a feature is changed by the check, `features_match` and `enough_values` are run again on the new commit: rename the earlier files (`_run1`) first.
-4. The findings report owes: coverage by year (GPA, DGPA), the share of `short_term_investments` from each tag (NOA), and beside each incremental row
-   that the controls skip the fourth quarter and these figures do not.
-
-`features_match` takes 2 min 17 s and 2 min 6 s, one index after the other. `enough_values` takes 7 min 48 s with both side by side, and leaves
-about 3 GB of this PC's memory free: run nothing beside it.
+**Times and memory.** `features_match` 2 min an index, one at a time. `enough_values` 8 min, both side by side. `coverage_change` 3 min an index. The check's scripts 6 to 9 min each, three side by side.
 
 ## Starter prompt for the next session
 
-> You check WS-02 before its first run. Follow research/RULES.md. Read research/HANDOFF.md with its section for WS-02, and
-> research/workstreams/ws_02/HANDOFF.md, CANDIDATES.md and the last entry of LOG.md. Check the lab's tables the features read
-> (filed_figures, filed_for, sic_codes) and the eight features on branch research/ws-02-quality against
-> research/registry/ws_02.yaml. Write your own version of each definition from the registry's words, before you read the features' code, and
-> compare it name by name in both indexes. Run nothing through the harness, read no return, change no feature. Report what you find. No push.
+> You are the session for WS-02: quality and profitability, part 4. Follow research/RULES.md. Work in .claude/worktrees/ws-02-quality, on its branch, with RESEARCH_DATA_ROOT set to the
+> main folder's research/data. Read RULES.md, WS-02's section of research/HANDOFF.md, and research/workstreams/ws_02/HANDOFF.md with the last entry of LOG.md. My word on its two
+> proposals: [...]. Then run WS02-GPA in the S&P 500 with run_entry.py, commit its files, and the same in the S&P 400. Record the result in the registry in the report's own words.
+> Bring me the two reports before the next entry. No push.

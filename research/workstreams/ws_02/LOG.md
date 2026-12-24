@@ -66,3 +66,47 @@ three papers. No data was pulled.
 
 **Waiting**
 - The check of the tables and the features by another session, before the first run.
+
+## 2026-12-24 · Part 3: the new tables, and what they took (from 9:36pm NZ, from the clock)
+
+**Done**
+- `d46821f` `main` merged, with the tables of filed figures made again. 3,977 passed, 3 skipped, 5 min 6 s.
+- `0083d37` the earlier results renamed (`_run1`); `run_entry.py` and its tests, after WS-06's. 3,722 passed, 4 min 13 s.
+- `394be96` `features_match` in the S&P 500. The short set: 312 passed, 35 s.
+- `75d33ea` how the coverage and the lost values are counted, the two kinds of tag, the seed and the rule for the ten, before any was run; the S&P 400's
+  `features_match`; the fourth coverage figure in `CANDIDATES.md` (the check, issue 7). 3,736 passed, 3 min 55 s.
+- `7e8a235` one line of the script's needs put right (below); the checker's own version again. 3,737 passed, 4 min 22 s.
+- `5d69d12` the count in the S&P 500 and the check's comparison there. 3,737 passed, 4 min.
+- `fb4932a` one rounding put right (below); the comparison in the S&P 400. 3,738 passed, 4 min 5 s.
+- `e21ce1d` `enough_values`, both indexes. The short set: 312 passed, 44 s.
+- `6300608` the count in the S&P 400; the ten, read; `FINDINGS_OWES.md` (issues 3, 4 and 5); the check's other scripts; `second_kind_equal.py` before its run. 3,742 passed, 3 min 51 s.
+- The commit that holds this line: that count, the hand-over and this entry.
+
+**Found** (S&P 500 / S&P 400)
+- Every value is still the list's own, and 20 names have a value in every month for all eight.
+- WS02-NOA covers 74.4% / 71.0% of the companies that are not financial, from 86.7% / 84.5%. WS02-ACCR 42.2% / 43.1%, from 55.5% / 57.9%: under half now. WS02-ALL 81.3% / 80.5%, from 85.7% / 84.8%.
+  The other five lost at most 1.3% of their values.
+- Every lost value is put down to a line and a rule. Of WS02-NOA's 5,047 / 4,118, a total of debt or a tag for another part of debt alone took 225 / 327; of WS02-ACCR's 5,452 / 4,521, 883 / 918.
+- Of ten of those read against SEC's facts, five zeros were right (one of NOA, four of ACCR) and five are not settled. In three of those, all of NOA, the last year-end shows debt due later.
+- 295 / 233 of WS02-ACCR's rest on a figure that is only the other line's again. With them back it would cover 42.9% / 43.9%.
+- The check's issue 2 is gone: no line is read as nil any more where the table has a figure a year before.
+
+**Not as it should be**
+- The first try at the merge was refused on `test_a_line_read_as_zero_is_counted_and_so_is_a_year_before_that_was_not_zero` (1 failed, 3,975 passed, 3 skipped, 5 min 34 s): it described the lab before rule
+  19. It is two tests now, one of them a control with the older rule.
+- `coverage_change.py` stopped twice before it counted anything, each time on a hold of its own. In the S&P 500 its needs left out that what is divided by must be above nil (BKR, six
+  months of 2018). In the S&P 400 it rounded 54.15% down where part 2 had rounded it up. Each was put right with a test first; no method, list or seed was changed.
+- The two scripts of the count, and the run script, were written before their tests. Each test was then seen to fail on emptied functions, but for two that hold a list and the script's own text.
+- The hook took 334 s and 306 s at the two tries at the merge, over its line of five minutes, with one session working. A merge runs WS-06's tests too.
+- One command with a here-string was typed and was refused before it ran.
+- For four of the ten the reading gives figures of other days, looked up by hand after the draw. They are marked in `SECOND_KIND_TEN.md`.
+- One blank line was put at the end of this file by a shell command and not by the file tools. It is taken out.
+
+**Not done**
+- The minority holders' shares that rest on the second kind alone (352 / 459 values of WS02-NOA) were counted and none was read.
+- What the changed values do to how alike the entries rank the names was not measured again.
+
+**Nothing went through the harness, no return was read, no data was pulled, nothing is pushed.** No registered word, no feature and no lab file was changed.
+
+**Waiting on the owner**
+- Does WS02-ACCR stay, at under half of the companies? And does the lab's rule on other tags stay as it is? The hand-over proposes yes to both.
