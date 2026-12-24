@@ -378,6 +378,54 @@ def test_amounts_are_read_in_us_dollars_only_and_share_counts_in_shares():
     assert shares.handed(D("2019-05-31"))["shares_cover_page"].value == 1000
 
 
+# --- the switches: each moves one choice to the lab's, and the reading above is the default ------------------
+
+def switched(tags, **choices):
+    return R.Company([(facts(tags), None)], {}, R.Choices(**choices))
+
+
+def test_the_switch_of_forms_leaves_out_what_no_annual_or_quarterly_report_gave():
+    tags = {"Assets": [row("2019-03-31", 500, "2019-04-10", form="8-K")]}
+
+    assert company(tags).handed(D("2019-04-30"))["assets"].value == 500
+    assert switched(tags, forms="periodic").handed(D("2019-04-30"))["assets"].value is None
+
+
+def test_the_switch_of_the_tenth_measures_it_on_the_larger_of_the_two_versions():
+    tags = a_flow("NetIncomeLoss", before=100, again=111)             # 11 away: over a tenth of 100, not of 111
+
+    assert company(tags).handed(D("2019-05-01"))["net_income"].value is None
+    assert switched(tags, tenth_of="larger").handed(D("2019-05-01"))["net_income"].value == 1000 + 300 - 100
+
+
+def test_the_switch_of_the_year_before_counts_days_and_not_the_date():
+    tags = {"Assets": [row("2018-03-23", 450, "2018-05-01"), row("2019-03-31", 500, "2019-05-01")]}      # 373 days apart
+
+    assert company(tags).handed(D("2019-05-31"))["assets"].year_before is None
+    assert switched(tags, before="days").handed(D("2019-05-31"))["assets"].year_before == 450
+
+
+def test_the_switch_of_the_zero_looks_at_the_twelve_months_and_not_the_period_end_alone():
+    tags = dict(CASH_FLOW)
+    tags["PaymentsForRepurchaseOfCommonStock"] = [row("2018-06-30", 12, "2018-08-01", start="2018-01-01")]
+
+    assert company(tags).handed(D("2019-03-31"))["buybacks"].may_be_zero is True
+    assert switched(tags, zero="twelve months").handed(D("2019-03-31"))["buybacks"].may_be_zero is False
+
+
+def test_the_switch_of_the_pieces_keeps_a_year_given_again_with_other_days_as_a_period_of_its_own():
+    tags = {"NetIncomeLoss": [row("2018-12-31", 1000, "2019-02-20", start="2018-01-01", form="10-K", accn="k-18"),
+                              row("2018-12-29", 990, "2020-02-20", start="2017-12-31", form="10-K", accn="k-19"),
+                              row("2019-12-28", 1200, "2020-02-20", start="2018-12-30", form="10-K", accn="k-19")]}
+
+    assert company(tags).handed(D("2020-03-31"))["net_income"].year_before == 1000          # as first made public
+    assert switched(tags, pieces="lab", before="days").handed(D("2020-03-31"))["net_income"].year_before == 990
+
+
+def test_all_five_switches_together_are_the_labs_choices():
+    assert R.THE_LABS == R.Choices("periodic", "lab", "larger", "days", "twelve months") and R.COMMITTED == R.Choices()
+
+
 def test_there_are_forty_items_and_twenty_three_lines_that_can_never_be_below_zero():
     assert len(R.ITEMS) == 40
     assert sum(1 for item in R.ITEMS.values() if item.never_below_zero) == 23

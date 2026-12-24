@@ -106,6 +106,29 @@ changed to agree: the review reports it. Nothing in the lab is changed.
 A kind of difference that the table causes is an ISSUE where it touches more than 1%
 of an index's member months in any one item (the line of filed-figures-items.md,
 Section 6); below that it is listed as a limit, with its count.
+
+THE SWITCHES (`Choices`), added AFTER the lab's code was opened and BEFORE any figure
+was compared. The reading above is the default and is not changed by them (COMMITTED).
+Each switch moves ONE of this file's choices to the lab's, as read from
+research/lab/filed_figures.py and research/lab/features/filed.py, so that the
+comparison can say how many differences each choice explains; THE_LABS moves all five.
+  forms        "all" (any form but a transition report) | "periodic" (10-K, 10-Q,
+               20-F, 40-F and their amendments, the lab's FORMS)
+  pieces       "own" (above) | "lab": a period is its exact start and end; a year is
+               350 to 380 days from start to end and a part 75 to 290; the year ends
+               the day before the part starts within 5 days, the earlier part starts
+               with the year within 5 days and ends 364 days before the part within
+               9; every way to put three pieces together is made and, for a period
+               end, the first made public is kept; a second version is one with the
+               same exact start and end
+  tenth_of     "first" (over 10% of the first version) | "larger" (over 10% of the
+               larger of the two)
+  before       "date" (the same date a year earlier, within 7 days) | "days" (364
+               days before, within 9; the nearest to 365)
+  zero         "period end" (a figure other than zero for a period ending on the cash
+               flow's period end) | "twelve months" (for a period ending in the 365
+               days up to it: the skill's "in its twelve months")
+What is left different with all five moved is read case by case.
 """
 from __future__ import annotations
 
@@ -120,6 +143,20 @@ DAYS_OFF = 7
 A_TENTH = 0.10
 A_YEAR = (350, 380)
 NOT_READ_FORMS = frozenset({"10-KT", "10-QT", "10-KT/A", "10-QT/A"})
+PERIODIC_FORMS = frozenset({"10-K", "10-Q", "20-F", "40-F"})
+
+
+@dataclass(frozen=True)
+class Choices:
+    forms: str = "all"
+    pieces: str = "own"
+    tenth_of: str = "first"
+    before: str = "date"
+    zero: str = "period end"
+
+
+COMMITTED = Choices()
+THE_LABS = Choices("periodic", "lab", "larger", "days", "twelve months")
 
 BALANCE, FULL_YEAR, TWELVE_MONTHS, TWO_BASES, BELOW_ZERO = "balance", "full year", "twelve months", "two bases", "below zero"
 BLANK_KINDS = (TWO_BASES, BELOW_ZERO)
@@ -283,17 +320,62 @@ def _nearest(candidates, distance):
 
 def _balance_figures(rows, listed: bool) -> list[Figure]:
     first: dict[date, tuple] = {}
-    for start, end, value, day in rows:
+    for start, end, value, day, *_ in rows:
         if start is None and end not in first:
             first[end] = (day, value)
     return [Figure(day, end, BELOW_ZERO if listed and value < 0 else BALANCE, None if listed and value < 0 else value)
             for end, (day, value) in first.items()]
 
 
-def _flow_figures(rows, listed: bool) -> list[Figure]:
+def _flow_figures_lab(rows, listed: bool, larger: bool) -> list[Figure]:
+    """The switch pieces="lab": the lab's way of choosing and joining the three pieces, as read from its code."""
+    first: dict[tuple, tuple] = {}
+    versions: dict[tuple, list] = {}
+    for start, end, value, day, *_ in rows:                       # by the day made public, the file's order within a day
+        if start is None:
+            continue
+        first.setdefault((start, end), (day, value))
+        versions.setdefault((start, end), []).append((day, value))
+    years, parts = [], []
+    for (start, end), (day, value) in first.items():
+        days = (end - start).days
+        if 350 <= days <= 380:
+            years.append((start, end, day, value))
+        elif 75 <= days <= 290:
+            parts.append((start, end, day, value))
+    ready = [(day, end, True, FULL_YEAR, value) for start, end, day, value in sorted(years, key=lambda y: (abs((y[1] - y[0]).days - 364), y[0]))]
+    put = []
+    for a, b, day, value in parts:
+        for y_start, y_end, y_day, y_value in years:
+            if abs((a - y_end).days - 1) > 5:
+                continue
+            for p_start, p_end, p_day, p_value in parts:
+                if abs((p_start - y_start).days) <= 5 and abs((b - p_end).days - 364) <= 9:
+                    known = max(day, y_day, p_day)
+                    total = y_value + value - p_value
+                    if any(seen <= known and _over_a_tenth(p_value, again, larger) for seen, again in versions[(p_start, p_end)][1:]):
+                        kind = TWO_BASES
+                    elif listed and (min(y_value, value, p_value) < 0 or total < 0):
+                        kind = BELOW_ZERO
+                    else:
+                        kind = TWELVE_MONTHS
+                    order = (abs((b - p_end).days - 365), abs((a - y_end).days - 1), p_start, a, y_start)
+                    put.append((order, (known, b, False, kind, total if kind == TWELVE_MONTHS else None)))
+    once: dict[tuple, tuple] = {}
+    for one in sorted(ready + [one for _, one in sorted(put, key=lambda one: one[0])], key=lambda one: one[0]):
+        once.setdefault((one[1], one[2]), one)
+    out = []
+    for day, end, is_year, kind, value in once.values():
+        if is_year and listed and value < 0:
+            kind, value = BELOW_ZERO, None
+        out.append(Figure(day, end, kind, value))
+    return out
+
+
+def _flow_figures(rows, listed: bool, larger: bool = False) -> list[Figure]:
     periods: list[_Period] = []
     by_end: dict[int, list[_Period]] = {}
-    for start, end, value, day in rows:
+    for start, end, value, day, *_ in rows:
         if start is None:
             continue
         same = None
@@ -336,26 +418,29 @@ def _flow_figures(rows, listed: bool) -> list[Figure]:
         kind = TWELVE_MONTHS
         if listed and (min(year.value, part.value, earlier.value) < 0 or value < 0):
             kind = BELOW_ZERO
-        elif any(seen <= day and _over_a_tenth(earlier.value, again) for seen, again in earlier.versions[1:]):
+        elif any(seen <= day and _over_a_tenth(earlier.value, again, larger) for seen, again in earlier.versions[1:]):
             kind = TWO_BASES
         figures.append(Figure(day, part.end, kind, value if kind == TWELVE_MONTHS else None))
     return figures
 
 
-def _over_a_tenth(first, again) -> bool:
+def _over_a_tenth(first, again, larger: bool = False) -> bool:
+    if larger:
+        return abs(first - again) > A_TENTH * max(abs(first), abs(again)) * (1 + 1e-12)
     return again != first if first == 0 else abs(again - first) > A_TENTH * abs(first)
 
 
 class _Series:
     """One tag's figures, for looking up by the day they were known."""
 
-    def __init__(self, figures: list[Figure]):
+    def __init__(self, figures: list[Figure], labs_order: bool = False):
+        self.labs_order = labs_order
         self.rows = sorted(figures, key=lambda f: (f.day, f.end, f.kind != FULL_YEAR))
         self.days = [f.day for f in self.rows]
         self.newest_so_far: list[Figure] = []
         best = None
         for row in self.rows:
-            if best is None or row.end > best.end or (row.end == best.end and row.kind == FULL_YEAR and best.kind != FULL_YEAR):
+            if best is None or row.end > best.end or (row.end == best.end and self._comes_before(row, best)):
                 best = row
             self.newest_so_far.append(best)
         self.by_end: dict[date, list[Figure]] = {}
@@ -373,12 +458,32 @@ class _Series:
                 best = row
         return best
 
+    def _comes_before(self, one: Figure, other: Figure) -> bool:
+        """Of two figures for one period end: a year as filed first. With the lab's order: one with a value first, then the
+        first made public, then a year as filed."""
+        if self.labs_order:
+            return (one.value is None, one.day, one.kind != FULL_YEAR) < (other.value is None, other.day, other.kind != FULL_YEAR)
+        return one.kind == FULL_YEAR and other.kind != FULL_YEAR
+
     def at(self, end: date, asof: date) -> Figure | None:
         """The figure for this period end known by the day: a year as filed first, or else the first known."""
-        known = [row for row in self.by_end.get(end, ()) if row.day <= asof]
-        if not known:
-            return None
-        return next((row for row in known if row.kind == FULL_YEAR), known[0])
+        best = None
+        for row in self.by_end.get(end, ()):
+            if row.day <= asof and (best is None or self._comes_before(row, best)):
+                best = row
+        return best
+
+    def near_days(self, end: date, asof: date) -> Figure | None:
+        """The switch before="days": the figure whose period ended 364 days before `end`, within 9; the nearest to 365."""
+        best, best_key = None, None
+        low, high = end - timedelta(days=373), end - timedelta(days=355)
+        for other in self.ends[bisect_left(self.ends, low):bisect_right(self.ends, high)]:
+            for row in self.by_end[other]:
+                if row.day <= asof:
+                    key = (abs((end - other).days - 365), row.value is None, row.day, row.kind != FULL_YEAR)
+                    if best_key is None or key < best_key:
+                        best, best_key = row, key
+        return best
 
     def near(self, end: date, asof: date) -> Figure | None:
         """The figure whose period ended within a few days of `end`, known by the day; the nearest."""
@@ -396,48 +501,80 @@ class _Series:
 _NONE = _Series([])
 
 
+def read_rows(sources, acceptance=None) -> dict[str, list[tuple]]:
+    """{tag: [(start or None, end, value, the day made public, is it from an annual or quarterly form)]}, oldest day first
+    and in the file's order within a day: every row that is read, of every tag that is read."""
+    acceptance = acceptance or {}
+    rows: dict[str, list[tuple]] = {}
+    for facts, until in sources:
+        for tag in TAGS_READ:
+            taxonomy, name = ("dei", tag.split(":", 1)[1]) if ":" in tag else ("us-gaap", tag)
+            unit = "shares" if tag in SHARE_TAGS else "USD"
+            listed = ((facts.get("facts") or {}).get(taxonomy) or {}).get(name, {}).get("units", {}).get(unit, ())
+            for row in listed:
+                if row.get("form") in NOT_READ_FORMS or row.get("val") is None:
+                    continue
+                day = public_day(date.fromisoformat(row["filed"]), acceptance.get(row.get("accn")))
+                end = date.fromisoformat(row["end"])
+                if end > day or (until is not None and day > until):
+                    continue
+                start = date.fromisoformat(row["start"]) if row.get("start") else None
+                rows.setdefault(tag, []).append((start, end, row["val"], day, (row.get("form") or "").split("/")[0] in PERIODIC_FORMS))
+    for listed in rows.values():
+        listed.sort(key=lambda r: r[3])
+    return rows
+
+
 class Company:
     """One set of filings: `sources` is a list of (a companyfacts file as read, the last day its filings are
-    read to, or None for all of them). `acceptance` gives a report's acceptance time by its accession number."""
+    read to, or None for all of them). `acceptance` gives a report's acceptance time by its accession number.
+    `rows`: read_rows' answer, where the files were read already; `choices`: the switches, COMMITTED by default."""
 
-    def __init__(self, sources, acceptance=None):
-        acceptance = acceptance or {}
-        rows: dict[str, list[tuple]] = {}
-        for facts, until in sources:
-            for tag in TAGS_READ:
-                taxonomy, name = ("dei", tag.split(":", 1)[1]) if ":" in tag else ("us-gaap", tag)
-                unit = "shares" if tag in SHARE_TAGS else "USD"
-                listed = ((facts.get("facts") or {}).get(taxonomy) or {}).get(name, {}).get("units", {}).get(unit, ())
-                for row in listed:
-                    if row.get("form") in NOT_READ_FORMS or row.get("val") is None:
-                        continue
-                    day = public_day(date.fromisoformat(row["filed"]), acceptance.get(row.get("accn")))
-                    end = date.fromisoformat(row["end"])
-                    if end > day or (until is not None and day > until):
-                        continue
-                    start = date.fromisoformat(row["start"]) if row.get("start") else None
-                    rows.setdefault(tag, []).append((start, end, row["val"], day))
+    def __init__(self, sources, acceptance=None, choices: Choices = COMMITTED, rows=None):
+        self.choices = choices
+        rows = read_rows(sources, acceptance) if rows is None else rows
+        if choices.forms == "periodic":
+            rows = {tag: [row for row in listed if row[4]] for tag, listed in rows.items()}
+        larger, labs = choices.tenth_of == "larger", choices.pieces == "lab"
         self.series: dict[str, _Series] = {}
         self.marks: dict[str, dict[date, date]] = {}
+        self.mark_ends: dict[str, list[date]] = {}
         for tag, listed in rows.items():
-            listed.sort(key=lambda r: r[3])                      # by the day made public; the file's order within a day
             flow, never_below_zero = TAGS_READ[tag]
-            self.series[tag] = _Series(_flow_figures(listed, never_below_zero) if flow else _balance_figures(listed, never_below_zero))
+            if not flow:
+                made = _balance_figures(listed, never_below_zero)
+            else:
+                made = _flow_figures_lab(listed, never_below_zero, larger) if labs else _flow_figures(listed, never_below_zero, larger)
+            self.series[tag] = _Series(made, labs_order=labs)
         for item in ITEMS.values():
             marks: dict[date, date] = {}
             for tag in item.tags + item.had:
-                for start, end, value, day in rows.get(tag, ()):
+                for start, end, value, day, *_ in rows.get(tag, ()):
                     if value != 0 and (start is None) != item.flow and (end not in marks or day < marks[end]):
                         marks[end] = day
             self.marks[item.name] = marks
+            self.mark_ends[item.name] = sorted(marks)
 
     # --- one item on one day ---------------------------------------------------------------------------------
 
     def _of(self, tag: str) -> _Series:
         return self.series.get(tag, _NONE)
 
+    def _before(self, tag: str, end: date, asof: date) -> Figure | None:
+        if self.choices.before == "days":
+            return self._of(tag).near_days(end, asof)
+        return self._of(tag).near(a_year_earlier(end), asof)
+
+    def _marked(self, name: str, end: date, asof: date) -> bool:
+        """Was a figure other than zero public by the day for this line and the cash flow's period (the switch `zero`)."""
+        marks = self.marks[name]
+        if self.choices.zero == "period end":
+            return end in marks and marks[end] <= asof
+        ends = self.mark_ends[name]
+        return any(marks[one] <= asof for one in ends[bisect_right(ends, end - timedelta(days=365)):bisect_right(ends, end)])
+
     def _from(self, tag: str, row: Figure, asof: date, stands_in: str | None = None) -> Handed:
-        before = self._of(tag).near(a_year_earlier(row.end), asof)
+        before = self._before(tag, row.end, asof)
         return Handed(row.value, tag, row.end, row.kind, row.day, before.value if before is not None else None, False, stands_in)
 
     def _own(self, item: Item, asof: date) -> Handed | None:
@@ -491,12 +628,20 @@ class Company:
         if got is None:
             return None
         first_tag, second_tag, kind, value, day = got
-        before = None
-        earlier_first = self._of(first_tag).near(a_year_earlier(end), asof)
-        if earlier_first is not None:
-            earlier = self._made_at(item, earlier_first.end, asof, pair=(first_tag, second_tag))
-            before = earlier[3] if earlier is not None else None
-        return Handed(value, f"{first_tag} less {second_tag}", end, kind, day, before, False, None)
+        return Handed(value, f"{first_tag} less {second_tag}", end, kind, day, self._made_before(item, (first_tag, second_tag), end, asof), False, None)
+
+    def _made_before(self, item: Item, pair: tuple, end: date, asof: date) -> float | None:
+        """The made figure of the same two tags for the period a year before: the nearest period end that has one."""
+        if self.choices.before == "days":
+            low, high, off = end - timedelta(days=373), end - timedelta(days=355), lambda other: abs((end - other).days - 365)
+        else:
+            target = a_year_earlier(end)
+            low, high, off = target - timedelta(days=DAYS_OFF), target + timedelta(days=DAYS_OFF), lambda other: abs((other - target).days)
+        for other in sorted(self._of(pair[0]).ends_between(low, high), key=off):
+            earlier = self._made_at(item, other, asof, pair=pair)
+            if earlier is not None:
+                return earlier[3]
+        return None
 
     def _revenue(self, item: Item, asof: date) -> Handed:
         far = asof - timedelta(days=STAND_IN_DAYS)
@@ -530,8 +675,6 @@ class Company:
         cash_flow = out["operating_cash_flow"]
         if cash_flow.value is not None:
             for name, got in out.items():
-                if got.value is None and got.kind is None:
-                    marked = self.marks[name].get(cash_flow.period_end)
-                    if marked is None or marked > asof:
-                        out[name] = Handed(may_be_zero=True)
+                if got.value is None and got.kind is None and not self._marked(name, cash_flow.period_end, asof):
+                    out[name] = Handed(may_be_zero=True)
         return out
