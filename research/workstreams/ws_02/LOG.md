@@ -1,6 +1,6 @@
 # WS-02 log
 
-## 2026-12-24 · Part 1: the list of candidates (12:54pm to 1:31pm NZ, from the clock)
+## 2026-12-24 · Part 1: the list of candidates (12:54pm to 1:34pm NZ, from the clock)
 
 **Done**
 - `fb2b1c0` the script that measures each idea from values only, with its limits written before its first run, and
@@ -8,7 +8,8 @@
 - `248b1cc` the script put right (below). 2,943 passed, 3 skipped, 3 min 51 s.
 - `699f5a7` the S&P 500 measured. The short set: 300 passed, 42 s.
 - `1e67168` the S&P 400 measured, what the limits leave, the facts on disk. The short set: 300 passed, 28 s.
-- The commit that holds this line: `CANDIDATES.md`, the note on papers, the hand-over.
+- `f5d0cbf` `CANDIDATES.md`, the note on papers, the hand-over. 2,943 passed, 3 skipped, 3 min 51 s.
+- The commit that holds this line: two times put right. The log and the hand-over gave 1:31pm, a minute ahead of the clock.
 
 **Found**
 - 19 ideas measured, nine pass the limits, seven are proposed: GPA, NOA, INVCH, PACC, ACCR (tier A), CFOA and

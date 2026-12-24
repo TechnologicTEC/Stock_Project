@@ -1,6 +1,6 @@
 # WS-02 hand-over: quality and profitability
 
-Written 24 Dec 2026, from 1:31pm NZ (from the clock), at the end of part 1.
+Written 24 Dec 2026, from 1:30pm NZ (from the clock), at the end of part 1.
 
 ## Where it stands
 
