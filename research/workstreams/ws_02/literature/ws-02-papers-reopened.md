@@ -60,8 +60,33 @@ Read: the abstract, on the publisher's page, and the opening of the November 201
 - The abstract says nothing of large companies against small ones, and nothing of one year's change taken alone. What
   `ws-02-additions.md` says on small stocks is from summaries and is not used as a reason.
 
+## Lim, Sotes-Paladino, Wang and Yao (2024), The value of growth
+
+Read: the authors' draft of 26 September 2023 (eprints.lancs.ac.uk/id/eprint/209602), the abstract and the introduction. Its tables
+were not opened. Published in the Journal of Banking and Finance.
+
+- Growth in profitability predicts returns, and "the effect should diminish with firm scale". They find both.
+- Between strong and weak growth, raw returns and those adjusted for risk "decrease monotonically with firm size". Inside every
+  group by size they are positive and significant.
+
+## Oyeniyi (2018), The (Gross Profitability) Trend is Your Friend
+
+Read: as a search service gives them, the tables for the US of S&P Global Market Intelligence's report of June 2018. An industry report,
+not a paper. January 1988 to February 2018, fifths, ranked inside each sector, financial companies left out.
+
+- Gross profit of one quarter over assets, less the same a year before. The rank correlation with the next month's return is
+  0.011 in the Russell 1000 and 0.019 in the Russell 2000, both marked significant at 1%.
+- WS02-DGPA takes twelve months and not one quarter, and does not rank inside sectors.
+
+## Asness, Frazzini and Pedersen (2019), Quality minus junk
+
+Read: the published PDF's definitions of its profitability measures.
+
+- Cash flow over assets there is net income plus depreciation, less the change in working capital and **less capital
+  spending**. WS02-CFOA is operating cash flow, with no capital spending taken off. So it is near that part of quality
+  minus junk and not the same. The registry says "a part of quality minus junk". The tier, B, does not rest on it.
+
 ## Not opened again
 
 Ball and others (2016) and Hafzalla and others (2011) were opened on 24 Dec 2026 (`ws-02-additions.md`). Sloan (1996),
-Thomas and Zhang (2002), Hirshleifer and others (2004), Novy-Marx (2013), Asness and others (2019) and Chen and
-Zimmermann (2022) are cited as the source of an idea, a definition or a tier, not for a reason.
+Thomas and Zhang (2002), Hirshleifer and others (2004), Novy-Marx (2013) and Chen and Zimmermann (2022) are cited as the source of an idea, a definition or a tier, not for a reason.
