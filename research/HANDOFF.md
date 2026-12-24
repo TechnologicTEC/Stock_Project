@@ -10,8 +10,15 @@ protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 
 ## The filed figures: the work in hand
 
-**In one line**: every rule is written and committed, the lab's side is built, and **no table has
-been renamed or remade**. The tables on disk are still those of 24 Dec 2026, 10:13am.
+**Since this was written: the tables ARE renamed and remade, and the work is stopped at check 6, which
+does not pass.** "Left to build" is done (`4aa7e50`), the renames are `4df5ab2`, and steps 1 to 3 of the
+remake have run. Checks 2, 3 and 4 came out as the table below says. Check 6 has one case nobody had read:
+ARRS on 2015-12-31, the one month ruled to its own company, ARRIS Group (`0001141107`). It waits for the
+owner's answer; nothing was changed to make it pass. Steps 4 to 8 and the words have not been started. The last
+entry of `LOG.md` has the figures. What follows is as it stood before.
+
+**In one line, before that**: every rule was written and committed, the lab's side built, and no table
+renamed or remade.
 
 **The words on this branch are ahead of the tables.** The skill, `RULES.md` and the helper's text say
 what the tables will do once they are made again. On today's tables the helper of this branch blanks no

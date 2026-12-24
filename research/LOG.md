@@ -2250,3 +2250,35 @@ own choice of tests.
 
 **Blockers**
 - WS-02's first run waits for the new tables on `main`.
+
+## 2026-12-24 · Lead · THE FILED FIGURES ARE MADE A FOURTH TIME; checks 2, 3 and 4 as expected; CHECK 6 DOES NOT PASS, on one case. STOPPED for the owner's answer (first commit 7:23pm, written from 7:39pm NZ, from the clock)
+
+**Done** (branch `lead/filed-figures-review`)
+- The hand-over held against git first: it agreed.
+- `4aa7e50` the count of what each decision takes, with rules 17 and 19, and the skill's two
+  paragraphs, tests first. 3,667 passed, 3 skipped, 4 min 16 s.
+- `4df5ab2` the old records renamed; the four old tables are `_run3` in the data folder. 3,385 passed,
+  3 skipped, 3 min 49 s.
+- The tables made again, and checks 2, 3, 4 and 6 run once each.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- `filed_figures.json`: 2,801,368 and 3,024,506 rows. Balances, twelve months, full years, two bases and
+  below zero are each the count they were. Marks 1,361,262 and 1,472,867.
+- `filed_check_engine.json`: passes, 224,034 compared, none unexplained, every count as in `_run3`.
+- `filed_check_filings.json`: every count as in `_run3`.
+- `filed_check_no_lookahead.json`: passes, 20,205,293 rows, 0 differ, 8,043 of 8,043 planted rows seen.
+
+**Failed, or not as it should be**
+- `filed_check_right_company.json` does not pass, on its first rule: 1 case unread, of 22,703. All 18
+  ruled member months are as ruled, and the plant is seen in 8 of 8 names. The case is ARRS, S&P 400,
+  2015-12-31, handed ARRIS Group (`0001141107`), as ruled. The index's name for ARRS when it was added is
+  "ARRIS Group", the same; its name when it was removed is "Arris International", which differs. The
+  check lets such a difference through only where the same name and company were read in another month.
+  ARRS has its own company in this one month alone, so there is no other.
+
+**Not done**
+- Checks 1 and 5, the baseline, the second reader's comparison, the count, and the words. No entry was run, no
+  return was read, no data was pulled.
+
+**Waiting on the owner**
+- What is done with that one case.

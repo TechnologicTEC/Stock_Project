@@ -1,0 +1,572 @@
+{
+  "what_it_is": "\nMAKES THE LAB'S TABLE OF FILED FIGURES, once, for both indexes (research/plans/filed-figures-design.md, approved 23 Dec 2026). NO\nRETURN IS READ, NO CALL IS MADE. It writes, through the results door, so nothing is ever written over:\n\n  panels/phase2/filed_figures_<index>.parquet   every figure of every set of filings that stands for a member (research.lab\n                                                .filed_figures.table_rows), dated the day it became public, and the marks\n  panels/phase2/filed_for_<index>.parquet       whose filings stand for each member in each month of the membership table, the\n                                                months after May 2024 too: they are inputs, and the lockbox is on returns\n  results/filed_figures.json                    the record that names the four files by their hashes, which the lab's settings\n                                                hold them to (research.lab.feature_tables), and the counts below\n\nMarket caps need no file: they are read from the universe table, held already by results/feature_tables.json.\n\nCOUNTED IN THE RECORD, each one a thing the rules settle without saying so. None stops the run:\n  - reports with an acceptance time, and how many were accepted after the day they are dated as filed;\n  - periods for which two different values became public on the same day: the first in SEC's order is kept;\n  - facts whose period ends after the day they became public, a mistake in the filing: not read (the owner, 24 Dec 2026);\n  - member months with no company number, or whose companies have no facts file;\n  - facts from transition reports (10-KT, 10-QT), which are not among the forms read: a known limit (his word that day);\n  - by item, the twelve months put together from three pieces, how many of them are blank for two bases, and for how many the part of\n    the year before had not been given again by the figure's day, so that there was nothing to compare (a known limit).\n\nMADE AGAIN on 24 Dec 2026, after his rulings on report 02b, Section 5. The files and the record of 23 Dec are kept as `_run1`.\nMADE A THIRD TIME that day, after his ruling on a figure below zero (filed-figures-items.md, Section 6): those before it are `_run2`,\nand the figures blank for it are counted by item too.\nMADE A FOURTH TIME that day, after the decisions on the red team's review (filed-figures-design.md, rules 14 to 16): those before it are\n`_run3`. Three kinds of row are new, counted under \"rows by kind\": \"filed again\" and \"full year filed again\", dated the day a figure's\nperiod was filed again far from it, and \"filed, above zero\", an interest cost. The marks are more: the other tags of a line leave one too\n(rule 17). The figures of a set of filings are as they were.\nThe member months of the six names ruled one by one (filed_for_rulings.csv) are counted by name and ruling.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_figures_make\n",
+  "no_return_read": true,
+  "filed_figures": {
+    "sp500": {
+      "file": "filed_figures_sp500.parquet",
+      "sha256": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff",
+      "rows": 2801368
+    },
+    "sp400": {
+      "file": "filed_figures_sp400.parquet",
+      "sha256": "0c6cffe53e74e2d0d07bc436d273c1cd47be4b5294bb3ef89868c3ced5c27e7a",
+      "rows": 3024506
+    }
+  },
+  "filed_for": {
+    "sp500": {
+      "file": "filed_for_sp500.parquet",
+      "sha256": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f",
+      "rows": 66458
+    },
+    "sp400": {
+      "file": "filed_for_sp400.parquet",
+      "sha256": "ad1c1de4d881c8096330808431cb100f857b48347768566489561b0fad1993ea",
+      "rows": 52798
+    }
+  },
+  "counts": {
+    "sp500": {
+      "sets of filings": 726,
+      "member months": 66547,
+      "member months with no company number, or ruled blank": 89,
+      "member months ruled one by one": {
+        "AVGO, blank": 2,
+        "CB, blank": 1,
+        "JCI, blank": 9,
+        "SKYD, own company": 3
+      },
+      "member months with no facts file": 67,
+      "facts from transition reports, not read": 1789,
+      "facts whose period ends after they became public, not read": 116,
+      "no facts file": 2,
+      "periods with two values on one day": 5,
+      "reports": 42705,
+      "reports accepted after their filing day": 8,
+      "reports with an acceptance time": 29731,
+      "rows by kind": {
+        "filed, not zero": 1361262,
+        "balance": 761702,
+        "twelve months": 423622,
+        "full year": 183522,
+        "filed, above zero": 36174,
+        "filed again": 18733,
+        "two bases": 9171,
+        "full year filed again": 5864,
+        "below zero": 1318
+      },
+      "by item": {
+        "revenue": {
+          "put together": 32173,
+          "no second version": 4104,
+          "blank for two bases": 831,
+          "blank below zero": 0
+        },
+        "cost_of_revenue": {
+          "put together": 14750,
+          "no second version": 1686,
+          "blank for two bases": 402,
+          "blank below zero": 0
+        },
+        "gross_profit": {
+          "put together": 28676,
+          "no second version": 3629,
+          "blank for two bases": 812,
+          "blank below zero": 0
+        },
+        "operating_income": {
+          "put together": 24451,
+          "no second version": 1953,
+          "blank for two bases": 713,
+          "blank below zero": 0
+        },
+        "pretax_income": {
+          "put together": 29103,
+          "no second version": 3563,
+          "blank for two bases": 927,
+          "blank below zero": 0
+        },
+        "income_tax": {
+          "put together": 31038,
+          "no second version": 2397,
+          "blank for two bases": 1286,
+          "blank below zero": 0
+        },
+        "net_income": {
+          "put together": 57207,
+          "no second version": 6089,
+          "blank for two bases": 623,
+          "blank below zero": 0
+        },
+        "interest_expense": {
+          "put together": 25305,
+          "no second version": 3309,
+          "blank for two bases": 385,
+          "blank below zero": 0
+        },
+        "overheads": {
+          "put together": 17326,
+          "no second version": 1347,
+          "blank for two bases": 546,
+          "blank below zero": 0
+        },
+        "research_and_development": {
+          "put together": 8925,
+          "no second version": 784,
+          "blank for two bases": 207,
+          "blank below zero": 0
+        },
+        "depreciation": {
+          "put together": 26694,
+          "no second version": 2783,
+          "blank for two bases": 573,
+          "blank below zero": 0
+        },
+        "operating_cash_flow": {
+          "put together": 32951,
+          "no second version": 4451,
+          "blank for two bases": 745,
+          "blank below zero": 0
+        },
+        "capital_spending": {
+          "put together": 27649,
+          "no second version": 2433,
+          "blank for two bases": 513,
+          "blank below zero": 131
+        },
+        "dividends_paid": {
+          "put together": 21908,
+          "no second version": 2087,
+          "blank for two bases": 101,
+          "blank below zero": 149
+        },
+        "buybacks": {
+          "put together": 21056,
+          "no second version": 2717,
+          "blank for two bases": 153,
+          "blank below zero": 143
+        },
+        "shares_sold": {
+          "put together": 8019,
+          "no second version": 1341,
+          "blank for two bases": 76,
+          "blank below zero": 444
+        },
+        "debt_raised": {
+          "put together": 12348,
+          "no second version": 2736,
+          "blank for two bases": 83,
+          "blank below zero": 216
+        },
+        "debt_repaid": {
+          "put together": 14236,
+          "no second version": 2443,
+          "blank for two bases": 195,
+          "blank below zero": 160
+        },
+        "assets": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "liabilities": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 13
+        },
+        "equity": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "cash": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "short_term_investments": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "current_assets": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 1
+        },
+        "current_liabilities": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 2
+        },
+        "receivables": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "inventory": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "payables": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 2
+        },
+        "plant": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "goodwill": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 1
+        },
+        "retained_earnings": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "long_term_debt": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 33
+        },
+        "debt_due_in_a_year": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "minority_interest": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "preferred_stock": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "shares_engine_tag": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 1
+        },
+        "shares_cover_page": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "short_term_borrowings": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 3
+        },
+        "current_debt_all": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "long_term_debt_total": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 19
+        }
+      }
+    },
+    "sp400": {
+      "sets of filings": 899,
+      "member months": 52800,
+      "member months with no company number, or ruled blank": 2,
+      "member months ruled one by one": {
+        "ARRS, own company": 1,
+        "KNX, blank": 2
+      },
+      "member months with no facts file": 327,
+      "facts from transition reports, not read": 2584,
+      "facts whose period ends after they became public, not read": 177,
+      "no facts file": 4,
+      "periods with two values on one day": 7,
+      "reports": 48121,
+      "reports accepted after their filing day": 9,
+      "reports with an acceptance time": 39603,
+      "rows by kind": {
+        "filed, not zero": 1472867,
+        "balance": 817151,
+        "twelve months": 452820,
+        "full year": 200891,
+        "filed, above zero": 39662,
+        "filed again": 22173,
+        "two bases": 10934,
+        "full year filed again": 6799,
+        "below zero": 1209
+      },
+      "by item": {
+        "revenue": {
+          "put together": 33989,
+          "no second version": 4721,
+          "blank for two bases": 862,
+          "blank below zero": 0
+        },
+        "cost_of_revenue": {
+          "put together": 16709,
+          "no second version": 2134,
+          "blank for two bases": 451,
+          "blank below zero": 0
+        },
+        "gross_profit": {
+          "put together": 34064,
+          "no second version": 4588,
+          "blank for two bases": 976,
+          "blank below zero": 0
+        },
+        "operating_income": {
+          "put together": 28053,
+          "no second version": 2441,
+          "blank for two bases": 1132,
+          "blank below zero": 0
+        },
+        "pretax_income": {
+          "put together": 32701,
+          "no second version": 4359,
+          "blank for two bases": 1180,
+          "blank below zero": 0
+        },
+        "income_tax": {
+          "put together": 34091,
+          "no second version": 2977,
+          "blank for two bases": 1435,
+          "blank below zero": 0
+        },
+        "net_income": {
+          "put together": 62460,
+          "no second version": 7160,
+          "blank for two bases": 909,
+          "blank below zero": 0
+        },
+        "interest_expense": {
+          "put together": 27240,
+          "no second version": 3757,
+          "blank for two bases": 422,
+          "blank below zero": 0
+        },
+        "overheads": {
+          "put together": 17490,
+          "no second version": 1542,
+          "blank for two bases": 615,
+          "blank below zero": 0
+        },
+        "research_and_development": {
+          "put together": 9675,
+          "no second version": 932,
+          "blank for two bases": 243,
+          "blank below zero": 0
+        },
+        "depreciation": {
+          "put together": 31989,
+          "no second version": 3395,
+          "blank for two bases": 687,
+          "blank below zero": 0
+        },
+        "operating_cash_flow": {
+          "put together": 36433,
+          "no second version": 5350,
+          "blank for two bases": 855,
+          "blank below zero": 0
+        },
+        "capital_spending": {
+          "put together": 30062,
+          "no second version": 2993,
+          "blank for two bases": 541,
+          "blank below zero": 111
+        },
+        "dividends_paid": {
+          "put together": 19477,
+          "no second version": 1958,
+          "blank for two bases": 79,
+          "blank below zero": 75
+        },
+        "buybacks": {
+          "put together": 19658,
+          "no second version": 3045,
+          "blank for two bases": 147,
+          "blank below zero": 99
+        },
+        "shares_sold": {
+          "put together": 8453,
+          "no second version": 1504,
+          "blank for two bases": 87,
+          "blank below zero": 525
+        },
+        "debt_raised": {
+          "put together": 9034,
+          "no second version": 2194,
+          "blank for two bases": 97,
+          "blank below zero": 167
+        },
+        "debt_repaid": {
+          "put together": 13138,
+          "no second version": 2250,
+          "blank for two bases": 216,
+          "blank below zero": 139
+        },
+        "assets": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "liabilities": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 12
+        },
+        "equity": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "cash": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "short_term_investments": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 6
+        },
+        "current_assets": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 1
+        },
+        "current_liabilities": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "receivables": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "inventory": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "payables": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "plant": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "goodwill": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "retained_earnings": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "long_term_debt": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 56
+        },
+        "debt_due_in_a_year": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "minority_interest": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "preferred_stock": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 2
+        },
+        "shares_engine_tag": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "shares_cover_page": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 1
+        },
+        "short_term_borrowings": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "current_debt_all": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 0
+        },
+        "long_term_debt_total": {
+          "put together": 0,
+          "no second version": 0,
+          "blank for two bases": 0,
+          "blank below zero": 15
+        }
+      }
+    }
+  }
+}
