@@ -1,0 +1,20 @@
+{
+  "what_it_is": "the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it (the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")",
+  "entry": "WS02-ALL",
+  "index": "sp500",
+  "run": 1,
+  "commit": "e59d8dadef3bf8b45dd50bd4f1a67d42a7ea0d3d",
+  "registered": {
+    "id": "WS02-ALL",
+    "file": "ws_02.yaml",
+    "block": "questions",
+    "status": "pre-registered",
+    "tier": "B",
+    "predicted_sign": 1,
+    "noise_seed": 2000008,
+    "harness_check": false,
+    "commit": "e59d8dadef3bf8b45dd50bd4f1a67d42a7ea0d3d"
+  },
+  "report": "research/workstreams/ws_02/results/WS02-ALL_sp500.json",
+  "started_utc": "2026-12-24T22:19:06+00:00"
+}
