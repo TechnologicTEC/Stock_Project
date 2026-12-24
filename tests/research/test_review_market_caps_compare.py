@@ -89,3 +89,38 @@ def test_the_largest_jumps_at_most_two_for_one_key():
     found = [{"index": "sp500", "size": size, "now": {"ticker": key, "date": date(2020, 1, at)}}
              for at, (key, size) in enumerate([("A", 9.0), ("A", 8.0), ("A", 7.0), ("B", 6.0), ("C", 5.0)], start=1)]
     assert [(jump["now"]["ticker"], jump["size"]) for jump in S.largest(found, 4, 2)] == [("A", 9.0), ("A", 8.0), ("B", 6.0), ("C", 5.0)]
+
+
+# --- what is handed over, and the months with none -------------------------------------------------------------------
+
+def _universe():
+    day, first = date(2020, 1, 31), date(2015, 12, 31)
+    rows = [(day, "2020-02", "A", "Energy", 1e9, None), (day, "2020-02", "B", "Energy", 2e9, None), (day, "2020-02", "C", None, None, "no count"),
+            (date(2025, 1, 31), "2025-02", "A", "Energy", None, "too old"), (first, "2016-01", "A", "Energy", None, "no close on the day")]
+    return pd.DataFrame(rows, columns=["date", "month", "ticker", "sector", "market_cap", "no_market_cap_why"])
+
+
+def test_the_table_handed_over_is_held_to_the_universe_table():
+    from research.reviews.market_caps import handed as H
+
+    universe = _universe()[["date", "ticker", "market_cap"]]
+    table = pd.DataFrame({"date": [date(2020, 1, 31)], "key": ["A"], "market_cap": [1e9]})
+    got = H.held(universe, table)
+    assert (got["member_months"], got["with_one_in_the_universe_table"], got["handed"], got["handed_and_the_same_number"]) == (5, 2, 1, 1)
+    assert got["in_the_universe_table_and_not_handed"] == [{"date": "2020-01-31", "key": "B", "market_cap": 2e9}]
+    wrong = pd.DataFrame({"date": [date(2020, 1, 31)] * 3, "key": ["A", "C", "Z"], "market_cap": [1.5e9, 3e9, 4e9]})
+    got = H.held(universe, wrong)
+    assert (got["handed_at_another_number"], got["handed_where_the_universe_table_has_none"], got["handed_for_no_member_month"]) == (1, 2, 1)
+
+
+def test_the_months_with_none_are_counted_by_reason_and_the_first_month_apart():
+    from research.reviews.market_caps import handed as H
+
+    got = H.none_counted(_universe(), {(date(2020, 1, 31), "A")})
+    assert got["every month"]["member_months"] == 4 and got["every month"]["with_none"] == 3
+    assert got["every month"]["why"] == {H.BLANK_BY_RULING: 1, "no count": 1, "too old": 1}
+    assert got["in the test window"]["with_none"] == 2 and got["in the test window"]["why"] == {H.BLANK_BY_RULING: 1, "no count": 1}
+    assert got["every month"]["by_sector"]["sector not known"] == {"member_months": 1, "with_none": 1, "share_pct": 100.0}
+    assert got["every month"]["the_names_with_none_in_every_month"] == {"B": 1, "C": 1}
+    assert got["every month"]["names_with_none_in_some_months"] == 1
+    assert got["the first month, scored on 31 December 2015"] == {"member_months": 1, "with_none": 1}
