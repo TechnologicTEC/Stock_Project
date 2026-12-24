@@ -28,11 +28,20 @@ THE OWNER'S RULINGS OF 24 DEC 2026 (research/reports/02b-filed-figures.md, Secti
   the marks          a row of kind "filed, not zero" for each item and period, on the first day that a figure other than zero was
                      public for the line under any tag of its list, the dropped ones too (DROPPED). A blank may be read as zero
                      only without one (research.lab.features.filed, `may_be_zero`)
+
+THE DECISIONS OF 24 DEC 2026 ON THE RED TEAM'S REVIEW (the design, rules 14 and 15), as rows that carry no value either
+  filed again        "filed again", or "full year filed again" for a year as filed: a figure's period was filed again at a value over 10%
+                     (FAR) from the first, dated the first day that was public. A figure put together from pieces, or made from two
+                     others, is made again from the newest version of every piece on each day one was filed again, and held to itself.
+                     The helper blanks the figure a year before by it. The figure's own row is not changed
+  filed, above zero  a period for which an interest cost above zero was filed, from the first day it was: beside one, a company whose
+                     five debt items are all blank is not read as having no debt
 """
 from __future__ import annotations
 
 from dataclasses import dataclass
 from datetime import date, timedelta
+from itertools import product
 
 FORMS = {"10-K", "10-Q", "20-F", "40-F"}                   # and their amendments
 COLUMNS = ("date", "filings", "item", "tag", "period_end", "kind", "value")
@@ -45,6 +54,14 @@ NEVER_BELOW_ZERO = frozenset((
     "assets", "current_assets", "cash", "short_term_investments", "receivables", "inventory", "plant", "goodwill",
     "liabilities", "current_liabilities", "payables", "short_term_borrowings", "long_term_debt", "long_term_debt_total",
     "preferred_stock", "shares_engine_tag", "shares_cover_page"))
+AGAIN, AGAIN_YEAR, ABOVE = "filed again", "full year filed again", "filed, above zero"                    # and three more, since the review
+KINDS = (BALANCE, TWELVE, YEAR, BLANKED, BELOW, MARK, AGAIN, AGAIN_YEAR, ABOVE)
+# The lines that a company can truly have none of, so that a blank may be a zero: research/plans/filed-figures-items.md, Section 7, committed
+# before this was built. A test holds the two to be the same. DEBT: "the debt items", judged together beside an interest cost.
+DEBT = ("long_term_debt", "debt_due_in_a_year", "short_term_borrowings", "current_debt_all", "long_term_debt_total")
+MAY_BE_ZERO = frozenset((*DEBT, "buybacks", "dividends_paid", "shares_sold", "debt_raised", "debt_repaid", "short_term_investments", "minority_interest",
+                         "preferred_stock", "goodwill", "inventory", "research_and_development"))
+INTEREST = "interest_expense"
 SAME_LENGTH = 5                                            # days apart that two twelve months to one day may begin
 FAR = 0.10                                                 # two versions of one part of a year further apart than this are on two bases
 NAN = float("nan")
@@ -169,6 +186,21 @@ MEANINGS: dict[str, dict[str, str]] = {
                                "AvailableForSaleSecuritiesDebtSecuritiesCurrent": "one class of debt security"},
     "receivables": {"AccountsReceivableNetCurrent": "owed by customers", "ReceivablesNetCurrent": "with loans and all else owed"},
 }
+# The other nine items with more than one tag (the red team's review, issue 5). What each means is filed-figures-items.md's, Sections 1 and 5.
+OTHER_MEANINGS: dict[str, dict[str, str]] = {
+    "revenue": {_REVENUE[0]: "the total", _REVENUE[1]: "from customers' contracts alone, so no rent, insurance or interest", _REVENUE[2]: "the same, with sales taxes in it",
+                _REVENUE[3]: "sales, the tag in use before 2018"},
+    "cost_of_revenue": {_COST[0]: "all of it", _COST[1]: "of goods and services sold"},
+    "depreciation": {"DepreciationDepletionAndAmortization": "with depletion and amortization", "DepreciationAmortizationAndAccretionNet": "net of accretion",
+                     "DepreciationAndAmortization": "without depletion"},
+    "shares_sold": {"ProceedsFromIssuanceOfCommonStock": "common stock", "ProceedsFromIssuanceOrSaleOfEquity": "any equity, preferred stock too"},
+    "debt_raised": {"ProceedsFromIssuanceOfLongTermDebt": "long-term debt", "ProceedsFromIssuanceOfDebt": "short-term debt too",
+                    "ProceedsFromDebtNetOfIssuanceCosts": "less what it cost to raise"},
+    "debt_repaid": {"RepaymentsOfLongTermDebt": "long-term debt", "RepaymentsOfDebt": "short-term debt too"},
+    "cash": {"CashAndCashEquivalentsAtCarryingValue": "cash", "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": "with restricted cash in it"},
+    "long_term_debt": {"LongTermDebtNoncurrent": "without leases", "LongTermDebtAndCapitalLeaseObligations": "with finance leases in it"},
+    "debt_due_in_a_year": {"LongTermDebtCurrent": "without leases", "LongTermDebtAndCapitalLeaseObligationsCurrent": "with finance leases in it"},
+}
 SAY_THE_TAGS = ("interest_expense", "short_term_investments", "receivables")      # an entry on the level of one gives each tag's share
 
 
@@ -194,12 +226,14 @@ def _over_when_filed(rows: list[dict], accepted: dict) -> list[dict]:
     return [row for row in rows if date.fromisoformat(row["end"]) <= known_on(row, accepted)]
 
 
-def _versions(rows: list[dict], accepted: dict) -> dict:
-    """{(start, end): [(the day it became public, value, the filing)]}: each time a part of a year was filed, the first public first."""
+def _versions(rows: list[dict], accepted: dict, *, flow: bool = True) -> dict:
+    """{(start, end): [(the day it became public, value, the filing)]}: each time a part of a year was filed, the first public first. A
+    balance has no start."""
     out: dict[tuple, list] = {}
     for row in rows:
-        if row.get("start"):
-            out.setdefault((date.fromisoformat(row["start"]), date.fromisoformat(row["end"])), []).append((known_on(row, accepted), float(row["val"]), row.get("accn")))
+        if not flow or row.get("start"):
+            period = (date.fromisoformat(row["start"]) if flow else None, date.fromisoformat(row["end"]))
+            out.setdefault(period, []).append((known_on(row, accepted), float(row["val"]), row.get("accn")))
     return {period: sorted(found, key=lambda one: one[0]) for period, found in out.items()}
 
 
@@ -223,15 +257,32 @@ def _first_known(rows: list[dict], accepted: dict, *, flow: bool) -> dict:
 
 def _blank_below(rows: list[tuple]) -> list[tuple]:
     """The rows of a line that can never be below zero, each that is with no value."""
-    return [(*one[:3], BELOW, NAN, one[5]) if one[4] < 0 else one for one in rows]
+    return [(*one[:3], BELOW, NAN, *one[5:]) if one[4] < 0 else one for one in rows]
+
+
+def _filed_again(known: date, value: float, pieces: tuple) -> date | None:
+    """Rule 15: the first day that the figure, made again from the newest version of each of its pieces, is over 10% from the value first
+    made; None where it never is. pieces: ((sign, _versions' list), ...). Looked at on every day from `known` on that a piece was
+    filed; where a piece was filed twice that day, each is tried."""
+    first = tuple(given[0][1] for _, given in pieces)
+    for day in sorted({one[0] for _, given in pieces for one in given if one[0] >= known}):
+        newest = []
+        for _, given in pieces:
+            public = [one for one in given if one[0] <= day]
+            newest.append({one[1] for one in public if one[0] == day} or {public[-1][1]})
+        for values in product(*newest):
+            if values != first and _far_apart(value, sum(sign * one for (sign, _), one in zip(pieces, values))):
+                return day
+    return None
 
 
 def _twelve_months(first: dict, versions: dict, never_below: bool = False) -> list[tuple]:
-    """[(the day known, start, end, kind, value, was there a second version)]: rule 2, from _first_known's and _versions' answers.
+    """[(the day known, start, end, kind, value, was there a second version, its pieces)]: rule 2, from _first_known's and _versions'
+    answers. The pieces are _filed_again's.
 
     Every way to put the three pieces together is made, and _once keeps the one first made public: a year or a part given again years
     later with its days a little off never takes the place of one that was already there. Between two of one day, the pieces nearest
-    to a year apart. The last field is None for a year as filed. never_below: a line that can never be below zero, so that a piece of it
+    to a year apart. The last field but one is None for a year as filed. never_below: a line that can never be below zero, so that a piece of it
     that is makes the twelve months blank."""
     years, parts = [], []
     for (start, end), (day, value) in first.items():
@@ -240,7 +291,7 @@ def _twelve_months(first: dict, versions: dict, never_below: bool = False) -> li
             years.append((start, end, day, value))
         elif 75 <= days <= 290:
             parts.append((start, end, day, value))
-    ready = [(day, start, end, YEAR, value, None) for start, end, day, value in sorted(years, key=lambda one: (abs((one[1] - one[0]).days - 364), one[0]))]
+    ready = [(day, start, end, YEAR, value, None, ((1, versions[(start, end)]),)) for start, end, day, value in sorted(years, key=lambda one: (abs((one[1] - one[0]).days - 364), one[0]))]
     put = []
     for a, b, day, value in parts:
         for y_start, y_end, y_day, y_value in years:
@@ -252,7 +303,8 @@ def _twelve_months(first: dict, versions: dict, never_below: bool = False) -> li
                     again, two_bases = _second_versions(versions[(p_start, p_end)], known)
                     kind, total = (BLANKED, NAN) if two_bases else (BELOW, NAN) if never_below and min(y_value, value, p_value) < 0 else (TWELVE, y_value + value - p_value)
                     order = (abs((b - p_end).days - 365), abs((a - y_end).days - 1), p_start, a, y_start)
-                    put.append((order, (known, p_end + timedelta(days=1), b, kind, total, again)))
+                    made_of = ((1, versions[(y_start, y_end)]), (1, versions[(a, b)]), (-1, versions[(p_start, p_end)]))
+                    put.append((order, (known, p_end + timedelta(days=1), b, kind, total, again, made_of)))
     return _once(ready + [one for _, one in sorted(put, key=lambda one: one[0])])
 
 
@@ -283,13 +335,15 @@ def _made(first: list[tuple], second: list[tuple], sign: int) -> list[tuple]:
             if a[1] is None or abs((a[1] - b[1]).days) <= SAME_LENGTH:
                 kind = next((blank for blank in (BLANKED, BELOW) if blank in (a[3], b[3])), a[3] if a[3] == b[3] else TWELVE)
                 compared = [one[5] for one in (a, b) if one[5] is not None]
-                ready.append((max(a[0], b[0]), a[1], a[2], kind, a[4] + sign * b[4], all(compared) if compared else None))
+                ready.append((max(a[0], b[0]), a[1], a[2], kind, a[4] + sign * b[4], all(compared) if compared else None,
+                              a[6] + tuple((sign * its, given) for its, given in b[6])))
     return _once(ready)
 
 
 def figures_of(facts: dict, accepted: dict) -> list[dict]:
     """Every figure of one set of filings (SEC's company facts, several companies' put together by facts_together): the table's
-    rows but for `filings`, and `second_version`: whether the part of the year before had been given again (None: nothing to give)."""
+    rows but for `filings`, and two things more. `second_version`: whether the part of the year before had been given again (None: nothing
+    to give). `filed_again`: the first day its own period was filed again far from it (_filed_again), or None."""
     kept: dict[tuple, list[tuple]] = {}
     never = {tag for name in NEVER_BELOW_ZERO for tag in ITEMS[name].tags}               # by the item whose own tag it is, wherever it is read
 
@@ -297,8 +351,9 @@ def figures_of(facts: dict, accepted: dict) -> list[dict]:
         if (tag, item.flow) not in kept:
             rows = _over_when_filed(_rows_of(facts, tag, item.unit), accepted)
             first = _first_known(rows, accepted, flow=item.flow)
-            got = _twelve_months(first, _versions(rows, accepted), tag in never) if item.flow else [
-                (day, None, end, BALANCE, value, None) for (_, end), (day, value) in sorted(first.items(), key=lambda one: one[0][1])]
+            versions = _versions(rows, accepted, flow=item.flow)
+            got = _twelve_months(first, versions, tag in never) if item.flow else [
+                (day, None, end, BALANCE, value, None, ((1, versions[(None, end)]),)) for (_, end), (day, value) in sorted(first.items(), key=lambda one: one[0][1])]
             kept[(tag, item.flow)] = _blank_below(got) if tag in never else got
         return kept[(tag, item.flow)]
 
@@ -308,26 +363,35 @@ def figures_of(facts: dict, accepted: dict) -> list[dict]:
         if item.parts:
             made = [(label, _made(read(a, item), read(b, item), item.parts.sign)) for label, a, b in item.parts.labels()]
             found += [(label, _blank_below(rows)) for label, rows in made] if name in NEVER_BELOW_ZERO else made
-        out += [{"date": day, "item": name, "tag": tag, "period_end": end, "kind": kind, "value": value, "second_version": again}
-                for tag, rows in found for day, _, end, kind, value, again in rows]
+        out += [{"date": day, "item": name, "tag": tag, "period_end": end, "kind": kind, "value": value, "second_version": again,
+                 "filed_again": None if kind in (BLANKED, BELOW) else _filed_again(day, value, pieces)}
+                for tag, rows in found for day, _, end, kind, value, again, pieces in rows]
     return out
+
+
+def again_of(figures: list[dict]) -> list[dict]:
+    """One row for each figure of figures_of whose period was filed again far from it, dated that day."""
+    return [{"date": row["filed_again"], "item": row["item"], "tag": row["tag"], "period_end": row["period_end"],
+             "kind": AGAIN_YEAR if row["kind"] == YEAR else AGAIN, "value": NAN} for row in figures if row["filed_again"] is not None]
 
 
 def marks_of(facts: dict, accepted: dict) -> list[dict]:
     """One row for each item and period end for which a figure other than zero was filed, under any tag the item has or had, dated the
-    first day one was public. `tag` is the one that was."""
+    first day one was public. `tag` is the one that was. And the same for each interest cost above zero (ABOVE)."""
     out = []
     for name, item in ITEMS.items():
-        first: dict[date, tuple] = {}
-        for tag in item.tags + DROPPED.get(name, ()):
-            for row in _over_when_filed([row for row in _rows_of(facts, tag, item.unit) if float(row["val"])], accepted):
-                end, day = date.fromisoformat(row["end"]), known_on(row, accepted)
-                if end not in first or day < first[end][0]:
-                    first[end] = (day, tag)
-        out += [{"date": day, "item": name, "tag": tag, "period_end": end, "kind": MARK, "value": NAN} for end, (day, tag) in sorted(first.items())]
+        for kind, counts in ((MARK, lambda value: value != 0), (ABOVE, lambda value: value > 0))[:2 if name == INTEREST else 1]:
+            first: dict[date, tuple] = {}
+            for tag in item.tags + DROPPED.get(name, ()):
+                for row in _over_when_filed([row for row in _rows_of(facts, tag, item.unit) if counts(float(row["val"]))], accepted):
+                    end, day = date.fromisoformat(row["end"]), known_on(row, accepted)
+                    if end not in first or day < first[end][0]:
+                        first[end] = (day, tag)
+            out += [{"date": day, "item": name, "tag": tag, "period_end": end, "kind": kind, "value": NAN} for end, (day, tag) in sorted(first.items())]
     return out
 
 
 def table_rows(facts: dict, accepted: dict) -> list[dict]:
-    """What the table holds of one set of filings: its figures, then its marks."""
-    return figures_of(facts, accepted) + marks_of(facts, accepted)
+    """What the table holds of one set of filings: its figures, the days on which one was filed again far from it, then the marks."""
+    figures = figures_of(facts, accepted)
+    return figures + again_of(figures) + marks_of(facts, accepted)

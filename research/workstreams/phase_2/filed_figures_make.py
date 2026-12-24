@@ -23,6 +23,10 @@ COUNTED IN THE RECORD, each one a thing the rules settle without saying so. None
 MADE AGAIN on 24 Dec 2026, after his rulings on report 02b, Section 5. The files and the record of 23 Dec are kept as `_run1`.
 MADE A THIRD TIME that day, after his ruling on a figure below zero (filed-figures-items.md, Section 6): those before it are `_run2`,
 and the figures blank for it are counted by item too.
+MADE A FOURTH TIME that day, after the decisions on the red team's review (filed-figures-design.md, rules 14 to 16): those before it are
+`_run3`. Three kinds of row are new, counted under "rows by kind": "filed again" and "full year filed again", dated the day a figure's
+period was filed again far from it, and "filed, above zero", an interest cost. The figures and marks of a set of filings are as they were.
+The member months of the six names ruled one by one (filed_for_rulings.csv) are counted by name and ruling.
 
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_figures_make
 """
@@ -31,6 +35,7 @@ from __future__ import annotations
 import hashlib
 from collections import Counter, defaultdict
 from datetime import date
+from functools import lru_cache
 from pathlib import Path
 
 from research.lab import filed_figures as filed
@@ -38,6 +43,28 @@ from research.workstreams.phase_2 import filings_coverage as cover
 
 INDEXES = ("sp500", "sp400")
 WORKERS = 8                                                # each reads one set of filings at a time, in about 0.1 GB
+
+
+@lru_cache(maxsize=1)
+def rulings() -> dict:
+    from research.lab import company_numbers, feature_tables
+
+    return company_numbers.read_filed_for_rulings(feature_tables.FILED_FOR_RULINGS)
+
+
+def listed_for(key: str, month, source) -> tuple:
+    """Whose filings stand for a name in a month by the lists of earlier companies alone, as the loader and the controls have it."""
+    from research.lab import company_numbers as numbers
+
+    return tuple(numbers.filings_for(key, month.as_of, month.entry, source.today, source.earlier, source.carried))
+
+
+def parts_for(key: str, month, source) -> tuple:
+    """Whose filings stand for a name in a month of these tables: by the lists, and then by the rulings over them. Every check asks this
+    and not the lists. Whether the answer is the right company is check 6's question (filed_check_right_company.py)."""
+    from research.lab import company_numbers as numbers
+
+    return tuple(numbers.as_ruled(key, month.as_of, listed_for(key, month, source), rulings()))
 
 
 def accepted_days(cik: str) -> dict:
@@ -118,6 +145,19 @@ def by_item(rows: list[dict]) -> dict:
     return out
 
 
+def typed(frame):
+    """The table with its three columns of words as categories. A word that is not one of the lab's own is an error: as a category it would
+    be a blank, and nothing would say so."""
+    import pandas as pd
+
+    words = {"item": set(filed.ITEMS), "kind": set(filed.KINDS),
+             "tag": {tag for item in filed.ITEMS.values() for tag in item.tags + item.made} | {tag for tags in filed.DROPPED.values() for tag in tags}}
+    for name, known in words.items():
+        if strange := sorted(set(frame[name]) - known, key=str):
+            raise ValueError(f"the column {name!r} holds {strange[0]!r}, which is none of the lab's. Nothing is made.")
+    return frame.astype({name: pd.CategoricalDtype(sorted(known)) for name, known in words.items()})
+
+
 def main() -> None:
     from concurrent.futures import ProcessPoolExecutor
 
@@ -128,14 +168,17 @@ def main() -> None:
     from research.lab0 import guard
 
     guard.use_scratch(paths.scratch_db())
+    ruled: dict[str, Counter] = defaultdict(Counter)
     whose, member_months, sets = {}, {}, defaultdict(set)
     for index in INDEXES:
         settings = run_settings.for_index(index)
         source, rows = settings.source(), []
         for month in settings.months:
             for key in settings.members[month.label]:
-                parts = tuple(numbers.filings_for(key, month.as_of, month.entry, source.today, source.earlier, source.carried))
+                parts = parts_for(key, month, source)
                 rows.append((month.as_of, key, parts))
+                if ruling := numbers.ruling_on(key, month.as_of, rulings()):
+                    ruled[index][f"{key}, {ruling['ruling']}"] += 1
                 if parts:
                     sets[index].add(parts)
         whose[index], member_months[index] = [(day, key, filed.name_of(parts)) for day, key, parts in rows if parts], rows
@@ -144,16 +187,13 @@ def main() -> None:
         found = dict(zip(asked, pool.map(one_set, asked, chunksize=8)))
 
     folder, record = paths.panels("phase2"), {feature_tables.FILED_FIGURES: {}, feature_tables.FILED_FOR: {}}
-    kinds = {name: pd.CategoricalDtype(sorted(values)) for name, values in (
-        ("item", filed.ITEMS), ("kind", (filed.BALANCE, filed.TWELVE, filed.YEAR, filed.BLANKED, filed.BELOW, filed.MARK)),
-        ("tag", {tag for item in filed.ITEMS.values() for tag in item.tags + item.made} | {tag for tags in filed.DROPPED.values() for tag in tags}))}
     counts = {}
     for index in INDEXES:
         mine = sorted(sets[index], key=filed.name_of)
         names = [name for name in filed.COLUMNS if name != "filings"]
         frame = pd.DataFrame([row for parts in mine for row in found[parts][0]], columns=names)
         frame.insert(1, "filings", pd.Categorical([filed.name_of(parts) for parts in mine for _ in found[parts][0]], categories=[filed.name_of(parts) for parts in mine]))
-        frame = frame.astype(kinds)
+        frame = typed(frame)
         tables = {feature_tables.FILED_FIGURES: frame, feature_tables.FILED_FOR: pd.DataFrame(whose[index], columns=["date", "key", "filings"])}
         for name, table in tables.items():
             path = results.write_new_table(folder / f"{name}_{index}.parquet", table)
@@ -166,7 +206,8 @@ def main() -> None:
                 items[name].update(n)
         no_facts = {parts for parts in mine if "no facts file" in found[parts][1]}
         counts[index] = {"sets of filings": len(mine), "member months": len(member_months[index]),
-                         "member months with no company number": sum(not parts for _, _, parts in member_months[index]),
+                         "member months with no company number, or ruled blank": sum(not parts for _, _, parts in member_months[index]),
+                         "member months ruled one by one": dict(sorted(ruled[index].items())),
                          "member months with no facts file": sum(parts in no_facts for _, _, parts in member_months[index]), **dict(sorted(total.items())),
                          "rows by kind": {str(kind): int(n) for kind, n in frame["kind"].value_counts().items()}, "by item": {name: dict(n) for name, n in items.items()}}
     print(results.write_new(feature_tables.FILED_RESULT, {"what_it_is": __doc__, "no_return_read": True, **record, "counts": counts}).name)

@@ -10,8 +10,10 @@ lab must be there.
 from __future__ import annotations
 
 import importlib
+import re
 from pathlib import Path
 
+import pytest
 import yaml
 
 REPO = Path(__file__).resolve().parents[2]
@@ -322,6 +324,41 @@ def test_the_skill_says_what_the_rulings_on_the_filed_figures_ask_of_an_entry():
     assert "research.lab.filed_figures.NEVER_BELOW_ZERO" in below and "revenue, income, tax" in below
     scale = next(part for part in paragraphs if part.startswith("**Another scale.**"))
     assert "a change in the filed share count says in its registered definition what size of change it treats as blank" in scale and "filed.market_caps" in scale
+
+
+def test_the_skill_gives_the_tags_of_every_item_that_has_more_than_one():
+    """The owner, 24 Dec 2026, on issue 5 of the red team's review: "the tags of every item with more than one, not ten of them"."""
+    from research.lab import filed_figures
+
+    every = {**filed_figures.MEANINGS, **filed_figures.OTHER_MEANINGS}
+    assert set(every) == {name for name, item in filed_figures.ITEMS.items() if len(item.tags) > 1} and not set(filed_figures.MEANINGS) & set(filed_figures.OTHER_MEANINGS)
+    for item, meanings in filed_figures.OTHER_MEANINGS.items():
+        assert tuple(meanings) == filed_figures.ITEMS[item].tags, item
+        row = next(row for row in _handed().splitlines() if row.startswith(f"| {item} |"))
+        assert all(f"`{tag}`: {meaning}" in row for tag, meaning in meanings.items()), item
+
+
+@pytest.mark.parametrize("starts, holds", [
+    ("**What `may_be_zero` means.**", ("nothing but zero was filed under this item's tags", "It does not mean that the company has none", "an interest cost above zero", "none of the five")),
+    ("**The year before**", ("first filed", "a later version is never used", "over 10%", "less often than the figure", "gives the coverage of `before`", "a merger", "at a quarter's end")),
+    ("**As first filed.**", ("the value first made public", "never used")),
+    ("**An item is what the company tagged, not a definition.**", ("mortgage notes", "made from two lines", "gross_profit", "liabilities", "long_term_debt")),
+    ("**Which forms are read.**", ("10-K, 10-Q, 20-F and 40-F", "first quarterly or annual report")),
+    ("**Whose filings a name is handed.**", ("the company it was that month", "JCI, CB, KNX and AVGO", "late, never early", "DISCK")),
+    ("**Two items together.**", ("to divide one by another", "the same day")),
+    ("**A figure blanked by a ruling**", ("no tag and no period_end", "a line that was never filed"))])
+def test_the_skill_says_the_eight_things_the_red_team_found_it_left_out(starts, holds):
+    """The review of the filed figures, Section 5, points 1 to 8 (the owner, 24 Dec 2026: "All eight points of Section 5 go in the skill")."""
+    paragraph = next(part for part in (" ".join(part.split()) for part in _handed().split("\n\n")) if part.startswith(starts))
+
+    assert [words for words in holds if words not in paragraph] == []
+
+
+def test_the_skill_lists_the_items_whose_blank_may_be_a_zero():
+    from research.lab import filed_figures
+
+    paragraph = next(part for part in _handed().split("\n\n") if part.startswith("**What `may_be_zero` means.**"))
+    assert {item for item in filed_figures.ITEMS if re.search(rf"\b{item}\b", paragraph)} == filed_figures.MAY_BE_ZERO
 
 
 def test_the_filed_figures_the_table_names_are_the_ones_the_engine_gives():
