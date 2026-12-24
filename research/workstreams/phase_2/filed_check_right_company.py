@@ -17,7 +17,10 @@ notice, one release, one company under two names. THE PASS RULE, all three:
   2 as ruled           each of the 18 member months ruled one by one holds what was ruled: no row, or its own company's filings
   3 the plant          the red team's plant is made again: a name's rows are taken out of the lists of earlier companies, so that every month is handed
                        the company the ticker means today. For each of its eight names the screen must list a case that was never read
-A failure is brought to the owner. A new case is read against its filings first; it is added to no list here.
+A failure is brought to the owner. A new case is read against its filings first, and is let through on his word alone, one case at a time, by
+filed_right_company_read.csv: its list, name, month and company, with the filing. It opens no other month.
+ONE IS THERE (24 Dec 2026): ARRS on 2015-12-31, handed ARRIS Group as ruled. The index's name when it left is the later company's, as SKYD's is; but
+ARRS has its own company in that one month, so no other had been read. The run that listed it did not pass, and is kept as _run2.
 
 COUNTED, deciding nothing: the plant in every other name with a row in the lists, and which of those are not seen; and what the check says of the table
 as the lists alone would make it, before rule 16, which must not pass by 2.
@@ -32,6 +35,7 @@ both ends and no gap in its reports, passes.
 """
 from __future__ import annotations
 
+import csv
 import json
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -42,6 +46,7 @@ from research.reviews.filed_figures import right_company as red
 RESULT = Path(__file__).resolve().parent / "results" / "filed_check_right_company.json"
 READ_THEN = Path(red.__file__).resolve().parent / "results" / "right_company.json"
 PLANTED_THEN = READ_THEN.with_name("plant_lookahead.json")
+READ_SINCE = Path(__file__).resolve().parent / "filed_right_company_read.csv"
 WHAT = ("later_too_early", "earlier_too_long", "in_between")
 AGREES = {"SEC's ticker list: agrees, other ticker", "name: agrees_by_another_name_of_the_company", "name: agrees_only_within"}
 
@@ -97,8 +102,18 @@ def _ruling(rulings: dict, key: str, day: str) -> dict | None:
     return next((row for row in rulings.get(key, ()) if row["first_as_of"] <= day <= row["last_as_of"]), None)
 
 
-def unread(cases: set, read: set, rulings: dict, calendar: list[str]) -> list[tuple]:
-    """The cases that were not read and that no ruling asks for."""
+def read_since(path: Path) -> set[tuple]:
+    """The cases of filed_right_company_read.csv: each read against its filing since 24 Dec 2026 and let through on the owner's word."""
+    with open(path, encoding="utf-8", newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    for row in rows:
+        if not all((row[name] or "").strip() for name in ("case", "index", "key", "as_of", "filings", "form", "filed", "accession", "evidence")):
+            raise ValueError(f"{row['key']}: a case read since names its filing, and says why it is right")
+    return {(row["case"], row["index"], row["key"], row["as_of"], row["filings"]) for row in rows}
+
+
+def unread(cases: set, read: set, rulings: dict, calendar: list[str], since: set = frozenset()) -> list[tuple]:
+    """The cases that were not read and that no ruling asks for. since: read_since's, each let through as it stands; it opens no other month."""
     read_elsewhere = {(*case[:3], case[4]) for case in read if len(case) == 5 and not case[0].startswith(("change", "press"))}
     counted = {case[:4]: case[4] for case in read if case[0].startswith("change: ")}
 
@@ -117,7 +132,7 @@ def unread(cases: set, read: set, rulings: dict, calendar: list[str]) -> list[tu
             return ruling is not None and case[0] == "no row"
         return case[4] == ruling["cik"] and (case[0] in AGREES or (*case[:3], case[4]) in read_elsewhere)
 
-    return sorted((case for case in cases - read if not asked_for(case)), key=str)
+    return sorted((case for case in cases - read - since if not asked_for(case)), key=str)
 
 
 def not_as_ruled(table: dict, universe: dict, rulings: dict) -> tuple[int, list[tuple]]:
@@ -156,7 +171,8 @@ def main() -> None:
     rulings, record = make.rulings(), json.loads(READ_THEN.read_text(encoding="utf-8"))
     read = cases_of(record, calendar)
     now = cases_of(screen(table, universe, beside), calendar)
-    new, (ruled, wrong) = unread(now, read, rulings, calendar), not_as_ruled(table, universe, rulings)
+    since = read_since(READ_SINCE)
+    new, (ruled, wrong) = unread(now, read, rulings, calendar, since), not_as_ruled(table, universe, rulings)
 
     then = {(job["index"], job["key"]) for job in json.loads(PLANTED_THEN.read_text(encoding="utf-8"))["jobs"] if job["plant"] == "another company"}
     plants, by_lists = [], {}
@@ -169,7 +185,7 @@ def main() -> None:
             one, moved = planted(key, index, settings, source)
             if moved:
                 alone = {index: {where: number for where, number in universe[index].items() if where[1] == key}}
-                told = unread(cases_of(screen(one, alone, beside), calendar), read, rulings, calendar)
+                told = unread(cases_of(screen(one, alone, beside), calendar), read, rulings, calendar, since)
                 plants.append({"index": index, "key": key, "one of the red team's eight": (index, key) in then, "member months handed another set": moved,
                                "seen": bool(told), "by": dict(Counter(case[0] for case in told))})
     theirs = [one for one in plants if one["one of the red team's eight"]]
@@ -177,7 +193,7 @@ def main() -> None:
     before = not_as_ruled(by_lists, universe, rulings)[1]
     result = {"what": "whose filings each month hands over, held to sources the lab's lists were not made from", "the_method": __doc__, "no_return_read": True, "passes": good,
               "cases_today": dict(sorted(Counter(case[0] for case in now).items())), "cases_read_on_24_dec": dict(sorted(Counter(case[0] for case in read).items())),
-              "read_then_and_gone": len(read - now), "unread": len(new), "the_unread": new[:300], "member_months_ruled_one_by_one": ruled, "not_as_ruled": wrong,
+              "read_then_and_gone": len(read - now), "read_since_and_let_through": sorted(now & since, key=str), "unread": len(new), "the_unread": new[:300], "member_months_ruled_one_by_one": ruled, "not_as_ruled": wrong,
               "the_red_teams_plants": theirs, "their_plants_seen": sum(one["seen"] for one in theirs), "every_other_name": [one for one in plants if one not in theirs],
               "other_names_planted_and_not_seen": [f"{one['index']} {one['key']}" for one in plants if one not in theirs and not one["seen"]],
               "the_table_as_the_lists_alone_make_it": {"not as ruled": len(before), "by name": dict(Counter(key for _, key, _, _ in before))}}

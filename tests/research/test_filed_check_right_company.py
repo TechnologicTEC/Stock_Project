@@ -81,6 +81,45 @@ def test_a_ruled_company_is_let_through_where_the_sources_agree_with_it_and_not_
     assert right.unread(cases(table(X="OOSSNN")), read, ruled(C), DAYS)
 
 
+HEAD = "case,index,key,as_of,filings,form,filed,accession,evidence\n"
+
+
+def test_a_case_read_since_is_let_through_for_its_own_name_month_and_company_and_no_other():
+    """X's name in the last month is Zenith, and it is handed Oldco in the last two."""
+    got = right.unread(cases(table(X="OOOOOO")), READ, NO_RULING, DAYS)
+    one = next(case for case in got if case[0] == "name: differs" and case[3] == DAYS[5])
+
+    left = right.unread(cases(table(X="OOOOOO")), READ, NO_RULING, DAYS, since={one})
+    assert set(got) - set(left) == {one} and any(case[0] == "name: differs" and case[3] == DAYS[4] for case in left)
+    assert one in right.unread(cases(table(X="OOOOOO")), READ, NO_RULING, DAYS, since={(*one[:4], C), (*one[:3], DAYS[4], one[4])})
+
+
+def test_a_case_read_since_opens_no_other_month_that_is_ruled_to_the_same_company():
+    """Read on 24 Dec, a name that differs lets the same company through in another ruled month. One read since does not."""
+    ruled = {"X": [{"key": "X", "first_as_of": DAYS[4], "last_as_of": DAYS[5], "ruling": "own company", "cik": OLD}]}
+    differs = [case for case in cases(table(X="OOOOOO")) if case[0] == "name: differs" and case[4] == OLD]
+    read, one = READ - set(differs), next(case for case in differs if case[3] == DAYS[5])
+
+    left = right.unread(cases(table(X="OOOOOO")), read, ruled, DAYS, since={one})
+    assert one not in left and [case for case in left if case[0] == "name: differs" and case[3] == DAYS[4]]
+
+
+def test_a_case_read_since_names_its_filing(tmp_path):
+    path = tmp_path / "read.csv"
+    path.write_text(HEAD + f"name: differs,sp500,X,{DAYS[5]},{OLD},8-K12B,2021-02-05,0000000001-21-000001,Why it is right.\n", encoding="utf-8")
+    assert right.read_since(path) == {("name: differs", "sp500", "X", DAYS[5], OLD)}
+
+    for blank in ("8-K12B", "2021-02-05", "0000000001-21-000001", "Why it is right."):
+        path.write_text(HEAD + f"name: differs,sp500,X,{DAYS[5]},{OLD},8-K12B,2021-02-05,0000000001-21-000001,Why it is right.\n".replace(blank, ""), encoding="utf-8")
+        with pytest.raises(ValueError, match="names its filing"):
+            right.read_since(path)
+
+
+def test_the_one_case_read_since_is_the_one_the_owner_ruled_on():
+    """24 Dec 2026: "Record it as read. I add this one case with its filing". Another is his to rule on too."""
+    assert right.read_since(right.READ_SINCE) == {("name: differs", "sp400", "ARRS", "2015-12-31", "0001141107")}
+
+
 def test_every_ruled_month_is_held_to_its_ruling():
     rulings = {"X": [{"key": "X", "first_as_of": DAYS[0], "last_as_of": DAYS[1], "ruling": "blank", "cik": ""}],
                "S": [{"key": "S", "first_as_of": DAYS[5], "last_as_of": DAYS[5], "ruling": "own company", "cik": C}]}
