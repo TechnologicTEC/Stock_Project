@@ -326,6 +326,19 @@ So the eight questions are settled:
 | 7. The limits set in part 1 | They stand |
 | 8. INVGAP and RECGAP | Left out: decision 3 |
 
+## Put right after the check, 24 Dec 2026
+
+Written from 10:02pm NZ (from the clock), before any result. The text above stays as it was.
+
+**Four coverage figures were known when the limits were set, and not three** (the check before the first run,
+`research/reviews/ws_02/pre_run_check.md`, issue 7). "The limits, and what they left" names three. The fourth is overheads as a line,
+53.2% and 47.4% of all member months (report 02b). The script committed with the limits names all four (`candidate_values.py`, "What was known
+when the limits were set"; `fb2b1c0`). It is the line by which both forms of operating profit, OPA and OPBE, fail the limit of half of the
+companies. The limits were still committed before any result, and the decision that they stand (question 7) is not changed by this.
+
+**The coverage given above is of the tables of filed figures before the decisions of 24 Dec 2026.** The tables were made again that evening.
+The new coverage is in `results/coverage_change_sp500.json` and `coverage_change_sp400.json`.
+
 ## Where the figures are from
 
 `results/candidate_values_sp500.json`, `candidate_values_sp400.json` and `candidate_picks.json` (`candidate_values.py`);
