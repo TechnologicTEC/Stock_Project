@@ -126,7 +126,8 @@ def with_the_rule_of_before(view):
 def lines_of(view) -> pd.DataFrame:
     """A row a name: each line's state (as parts.py reads it), whether it has both years, and whether the item has a value of any day."""
     cash = parts._ends_with_the_assets(view, parts.CASH_FLOW)
-    out = {"day": filed.figures(view, parts.DAY)["period_end"], "whole_group": parts.tag(view, "equity") == WHOLE_GROUP}
+    out = {"day": filed.figures(view, parts.DAY)["period_end"], "whole_group": parts.tag(view, "equity") == WHOLE_GROUP,
+           "assets before above nil": parts.pair(view, parts.DAY)[1] > 0, "average assets above nil": parts.average_assets(view) > 0}
     for item in LINES:
         got, same = filed.figures(view, item), parts._ends_with_the_assets(view, item)
         nil = got["may_be_zero"].astype(bool) & cash if item in ZERO_LINES else pd.Series(False, index=got.index)
@@ -147,7 +148,8 @@ def one_month(view, side: str) -> pd.DataFrame:
 # --- what an entry needs ---------------------------------------------------------------------------------------------------
 
 def unmet(entry: str, row: dict) -> list[str]:
-    """The lines an entry needs and a name lacks, from its definition in registry/ws_02.yaml. row: one name of lines_of."""
+    """The lines an entry needs and a name lacks, from its definition in registry/ws_02.yaml. row: one name of lines_of. What an entry divides by must be above
+    nil. (The first run, of 24 Dec 2026, stopped on that before it counted anything: BKR filed assets of exactly nil for a year before.)"""
     def there(item: str) -> bool:
         return row[f"{item} state"] in (FIGURE, NIL)
 
@@ -155,11 +157,12 @@ def unmet(entry: str, row: dict) -> list[str]:
         return bool(row[f"{item} both"])
 
     if entry == NOA:
-        lacks = [] if both("assets") else ["assets"]
+        lacks = [] if both("assets") and row["assets before above nil"] else ["assets"]
         lacks += [item for item in ("equity", "cash", "short_term_investments") if not there(item)]
         lacks += [] if there("long_term_debt") or there("long_term_debt_total") else ["long_term_debt"]
         return lacks + ([] if row["whole_group"] or there("minority_interest") else ["minority_interest"])
-    lacks = [item for item in ("assets", "current_assets", "current_liabilities", "cash", "short_term_investments") if not both(item)]
+    lacks = [item for item in ("assets", "current_assets", "current_liabilities", "cash", "short_term_investments")
+             if not both(item) or (item == "assets" and not row["average assets above nil"])]
     lacks += [] if there("depreciation") else ["depreciation"]
     return lacks if both("current_debt_all") else lacks + [item for item in ("debt_due_in_a_year", "short_term_borrowings") if not both(item)]
 

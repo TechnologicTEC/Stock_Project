@@ -91,6 +91,17 @@ def test_the_needs_written_out_say_what_the_features_say_on_both_sides(sides):
         cc.hold_the_needs(after, "after")
 
 
+def test_a_new_holding_company_with_no_assets_a_year_before_has_no_value_to_lose():
+    """BKR in 2018: total assets a year before were filed, as exactly nil. The entry divides by them, so it has no value on either side."""
+    made = {"PLAIN": company(), "SHELL": company(assets=(2000.0, 0.0)), "NOTHING": company(assets=(0.0, 0.0))}
+    for which in cc.SIDES:
+        frame = side(made, which)
+        cc.hold_the_needs(frame, which)
+        rows = {row_["key"]: row_ for row_ in frame.to_dict("records")}
+        assert cc.unmet(cc.NOA, rows["SHELL"]) == ["assets"] and cc.unmet(cc.ACCR, rows["SHELL"]) == []                      # the average of the two is above nil
+        assert cc.unmet(cc.NOA, rows["NOTHING"]) == cc.unmet(cc.ACCR, rows["NOTHING"]) == ["assets"] and cc.unmet(cc.NOA, rows["PLAIN"]) == []
+
+
 def test_before_a_blank_was_zero_by_the_labs_older_rule_and_now_it_is_not(sides):
     _, before, after = (one.set_index("key") if isinstance(one, pd.DataFrame) else one for one in sides)
     for name in ("NAMED", "SECOND", "PAYS"):
@@ -156,7 +167,8 @@ def test_a_line_is_counted_under_the_first_rule_that_holds_it():
 
 
 def test_other_rules_and_one_line_of_debt_that_lost_its_year_before():
-    row_ = {f"{item} {what}": value for item in cc.LINES for what, value in (("state", cc.FIGURE), ("both", True), ("there", True))} | {"filings": "A", "day": D("2021-12-31"), "whole_group": False}
+    row_ = {f"{item} {what}": value for item in cc.LINES for what, value in (("state", cc.FIGURE), ("both", True), ("there", True))} | {
+        "filings": "A", "day": D("2021-12-31"), "whole_group": False, "assets before above nil": True, "average assets above nil": True}
     lost = row_ | {"current_debt_all both": False, "debt_due_in_a_year state": cc.NONE, "debt_due_in_a_year both": False}
     assert cc.lines_lost(cc.ACCR, row_, lost) == ["current_debt_all"] and cc.rule_of("current_debt_all", row_, lost) == cc.YEAR_BEFORE
     assert cc.lines_lost(cc.NOA, row_, lost) == []
