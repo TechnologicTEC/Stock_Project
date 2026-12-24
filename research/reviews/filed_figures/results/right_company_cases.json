@@ -1,0 +1,690 @@
+{
+  "what_it_is": "\nTHE CASES OF THE RIGHT-COMPANY SCREEN THAT WERE READ AS FAULTS, put on record: what the lab hands for the name on the\nday, whose filings those are, and what SEC called that company on that day. Counting and copying only: NO RETURN IS READ,\nNO CALL IS MADE. The cases come from reading the lists of results/right_company.json (right_company_notes.md); this script\njudges nothing and adds none. It was committed before it was run.\n\nFOR EACH CASE (an index, a key, the as-of days named): the set of filings `filed_for` gives, SEC's name for its first\ncompany on that day (the former name whose days hold it, else today's), and what the lab's helper hands for assets,\nnet_income and revenue: the figure, the figure a year before, the tag and the period end (from `lab_handed_<index>.parquet`,\nas compare_reader.py kept it). And for each key, every set `filed_for` gives it with its first and last as-of day and its\nnumber of months.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.filed_figures.right_company_cases\n",
+  "no_return_read": true,
+  "cases": [
+    {
+      "index": "sp500",
+      "key": "JCI",
+      "read as": "another company's filings: Tyco's, before the merger of 2 September 2016",
+      "the key's sets": [
+        {
+          "set": "0000833444",
+          "first": "2015-12-31",
+          "last": "2026-11-30",
+          "months": 132
+        }
+      ],
+      "on the days": [
+        {
+          "day": "2016-03-31",
+          "set": "0000833444",
+          "what SEC called its first company that day": "TYCO INTERNATIONAL plc",
+          "handed": {
+            "revenue": {
+              "figure": 9799000000.0,
+              "a year before": 10172000000.0,
+              "tag": "Revenues",
+              "period_end": "2015-12-25"
+            },
+            "net_income": {
+              "figure": 465000000.0,
+              "a year before": 1730000000.0,
+              "tag": "NetIncomeLoss",
+              "period_end": "2015-12-25"
+            },
+            "assets": {
+              "figure": 11431000000.0,
+              "a year before": 11198000000.0,
+              "tag": "Assets",
+              "period_end": "2015-12-25"
+            }
+          }
+        },
+        {
+          "day": "2016-08-31",
+          "set": "0000833444",
+          "what SEC called its first company that day": "TYCO INTERNATIONAL plc",
+          "handed": {
+            "revenue": {
+              "figure": 9661000000.0,
+              "a year before": 10101000000.0,
+              "tag": "Revenues",
+              "period_end": "2016-06-24"
+            },
+            "net_income": {
+              "figure": 527000000.0,
+              "a year before": 396000000.0,
+              "tag": "NetIncomeLoss",
+              "period_end": "2016-06-24"
+            },
+            "assets": {
+              "figure": 11614000000.0,
+              "a year before": 11720000000.0,
+              "tag": "Assets",
+              "period_end": "2016-06-24"
+            }
+          }
+        },
+        {
+          "day": "2017-02-28",
+          "set": "0000833444",
+          "what SEC called its first company that day": "Johnson Controls International plc",
+          "handed": {
+            "revenue": {
+              "figure": 40064000000.0,
+              "a year before": null,
+              "tag": "SalesRevenueNet",
+              "period_end": "2016-12-31"
+            },
+            "net_income": {
+              "figure": -989000000.0,
+              "a year before": 1851000000.0,
+              "tag": "NetIncomeLoss",
+              "period_end": "2016-12-31"
+            },
+            "assets": {
+              "figure": 48788000000.0,
+              "a year before": 11431000000.0,
+              "tag": "Assets",
+              "period_end": "2016-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "key": "TYC",
+      "read as": "the same set as JCI in the same months",
+      "the key's sets": [
+        {
+          "set": "0000833444",
+          "first": "2015-12-31",
+          "last": "2016-08-31",
+          "months": 9
+        }
+      ],
+      "on the days": [
+        {
+          "day": "2016-03-31",
+          "set": "0000833444",
+          "what SEC called its first company that day": "TYCO INTERNATIONAL plc",
+          "handed": {
+            "revenue": {
+              "figure": 9799000000.0,
+              "a year before": 10172000000.0,
+              "tag": "Revenues",
+              "period_end": "2015-12-25"
+            },
+            "net_income": {
+              "figure": 465000000.0,
+              "a year before": 1730000000.0,
+              "tag": "NetIncomeLoss",
+              "period_end": "2015-12-25"
+            },
+            "assets": {
+              "figure": 11431000000.0,
+              "a year before": 11198000000.0,
+              "tag": "Assets",
+              "period_end": "2015-12-25"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "key": "CB",
+      "read as": "another company's filings: ACE's, before it bought Chubb in January 2016",
+      "the key's sets": [
+        {
+          "set": "0000896159",
+          "first": "2015-12-31",
+          "last": "2026-11-30",
+          "months": 132
+        }
+      ],
+      "on the days": [
+        {
+          "day": "2015-12-31",
+          "set": "0000896159",
+          "what SEC called its first company that day": "ACE LTD",
+          "handed": {
+            "revenue": {
+              "figure": 19045000000.0,
+              "a year before": 19508000000.0,
+              "tag": "Revenues",
+              "period_end": "2015-09-30"
+            },
+            "net_income": {
+              "figure": 2706000000.0,
+              "a year before": 3296000000.0,
+              "tag": "NetIncomeLoss",
+              "period_end": "2015-09-30"
+            },
+            "assets": {
+              "figure": 97760000000.0,
+              "a year before": 97557000000.0,
+              "tag": "Assets",
+              "period_end": "2015-09-30"
+            }
+          }
+        },
+        {
+          "day": "2016-01-29",
+          "set": "0000896159",
+          "what SEC called its first company that day": "Chubb Ltd",
+          "handed": {
+            "revenue": {
+              "figure": 19045000000.0,
+              "a year before": 19508000000.0,
+              "tag": "Revenues",
+              "period_end": "2015-09-30"
+            },
+            "net_income": {
+              "figure": 2706000000.0,
+              "a year before": 3296000000.0,
+              "tag": "NetIncomeLoss",
+              "period_end": "2015-09-30"
+            },
+            "assets": {
+              "figure": 97760000000.0,
+              "a year before": 97557000000.0,
+              "tag": "Assets",
+              "period_end": "2015-09-30"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "key": "KNX",
+      "read as": "another company's filings: Swift's, before the merger of September 2017",
+      "the key's sets": [
+        {
+          "set": "0001492691",
+          "first": "2017-07-31",
+          "last": "2026-11-30",
+          "months": 113
+        }
+      ],
+      "on the days": [
+        {
+          "day": "2017-07-31",
+          "set": "0001492691",
+          "what SEC called its first company that day": "SWIFT TRANSPORTATION Co",
+          "handed": {
+            "revenue": {
+              "figure": 4008729000.0,
+              "a year before": 4134451000.0,
+              "tag": "Revenues",
+              "period_end": "2017-06-30"
+            },
+            "net_income": {
+              "figure": 105970000.0,
+              "a year before": 183584000.0,
+              "tag": "NetIncomeLoss",
+              "period_end": "2017-06-30"
+            },
+            "assets": {
+              "figure": 2590688000.0,
+              "a year before": 2772866000.0,
+              "tag": "Assets",
+              "period_end": "2017-06-30"
+            }
+          }
+        },
+        {
+          "day": "2017-08-31",
+          "set": "0001492691",
+          "what SEC called its first company that day": "Knight-Swift Transportation Holdings Inc.",
+          "handed": {
+            "revenue": {
+              "figure": 4008729000.0,
+              "a year before": 4134451000.0,
+              "tag": "Revenues",
+              "period_end": "2017-06-30"
+            },
+            "net_income": {
+              "figure": 105970000.0,
+              "a year before": 183584000.0,
+              "tag": "NetIncomeLoss",
+              "period_end": "2017-06-30"
+            },
+            "assets": {
+              "figure": 2590688000.0,
+              "a year before": 2772866000.0,
+              "tag": "Assets",
+              "period_end": "2017-06-30"
+            }
+          }
+        },
+        {
+          "day": "2017-11-30",
+          "set": "0001492691",
+          "what SEC called its first company that day": "Knight-Swift Transportation Holdings Inc.",
+          "handed": {
+            "revenue": {
+              "figure": 4031517000.0,
+              "a year before": 4229322000.0,
+              "tag": "Revenues",
+              "period_end": "2016-12-31"
+            },
+            "net_income": {
+              "figure": null,
+              "a year before": null,
+              "tag": NaN,
+              "period_end": "None"
+            },
+            "assets": {
+              "figure": 7547808000.0,
+              "a year before": 2754224000.0,
+              "tag": "Assets",
+              "period_end": "2017-09-30"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "key": "SKYD",
+      "read as": "the later company, before the merger of August 2025",
+      "the key's sets": [
+        {
+          "set": "0000813828",
+          "first": "2015-12-31",
+          "last": "2025-04-30",
+          "months": 113
+        },
+        {
+          "set": "0002041610",
+          "first": "2025-05-30",
+          "last": "2026-11-30",
+          "months": 19
+        }
+      ],
+      "on the days": [
+        {
+          "day": "2025-04-30",
+          "set": "0000813828",
+          "what SEC called its first company that day": "Paramount Global",
+          "handed": {
+            "revenue": {
+              "figure": 29213000000.0,
+              "a year before": 29652000000.0,
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "period_end": "2024-12-31"
+            },
+            "net_income": {
+              "figure": -6190000000.0,
+              "a year before": -608000000.0,
+              "tag": "NetIncomeLoss",
+              "period_end": "2024-12-31"
+            },
+            "assets": {
+              "figure": 46172000000.0,
+              "a year before": 53543000000.0,
+              "tag": "Assets",
+              "period_end": "2024-12-31"
+            }
+          }
+        },
+        {
+          "day": "2025-05-30",
+          "set": "0002041610",
+          "what SEC called its first company that day": "New Pluto Global, Inc.",
+          "handed": {
+            "revenue": {
+              "figure": null,
+              "a year before": null,
+              "tag": NaN,
+              "period_end": "None"
+            },
+            "net_income": {
+              "figure": null,
+              "a year before": null,
+              "tag": NaN,
+              "period_end": "None"
+            },
+            "assets": {
+              "figure": 0.0,
+              "a year before": null,
+              "tag": "Assets",
+              "period_end": "2025-03-31"
+            }
+          }
+        },
+        {
+          "day": "2025-07-31",
+          "set": "0002041610",
+          "what SEC called its first company that day": "New Pluto Global, Inc.",
+          "handed": {
+            "revenue": {
+              "figure": null,
+              "a year before": null,
+              "tag": NaN,
+              "period_end": "None"
+            },
+            "net_income": {
+              "figure": null,
+              "a year before": null,
+              "tag": NaN,
+              "period_end": "None"
+            },
+            "assets": {
+              "figure": 0.0,
+              "a year before": null,
+              "tag": "Assets",
+              "period_end": "2025-03-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "index": "sp400",
+      "key": "ARRS",
+      "read as": "the later company, before it began",
+      "the key's sets": [
+        {
+          "set": "0001645494",
+          "first": "2015-12-31",
+          "last": "2019-03-29",
+          "months": 40
+        }
+      ],
+      "on the days": [
+        {
+          "day": "2015-12-31",
+          "set": "0001645494",
+          "what SEC called its first company that day": "ARRIS International plc",
+          "handed": {
+            "revenue": {
+              "figure": null,
+              "a year before": null,
+              "tag": NaN,
+              "period_end": "None"
+            },
+            "net_income": {
+              "figure": null,
+              "a year before": null,
+              "tag": NaN,
+              "period_end": "None"
+            },
+            "assets": {
+              "figure": 13211000.0,
+              "a year before": null,
+              "tag": "Assets",
+              "period_end": "2015-09-30"
+            }
+          }
+        },
+        {
+          "day": "2016-03-31",
+          "set": "0001645494",
+          "what SEC called its first company that day": "ARRIS International plc",
+          "handed": {
+            "revenue": {
+              "figure": 4798332000.0,
+              "a year before": 5322921000.0,
+              "tag": "Revenues",
+              "period_end": "2015-12-31"
+            },
+            "net_income": {
+              "figure": 92181000.0,
+              "a year before": 327211000.0,
+              "tag": "NetIncomeLoss",
+              "period_end": "2015-12-31"
+            },
+            "assets": {
+              "figure": 4523516000.0,
+              "a year before": 4341042000.0,
+              "tag": "Assets",
+              "period_end": "2015-12-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "key": "AVGO",
+      "read as": "the later company, before it began",
+      "the key's sets": [
+        {
+          "set": "0001649338",
+          "first": "2015-12-31",
+          "last": "2018-05-31",
+          "months": 30
+        },
+        {
+          "set": "0001730168",
+          "first": "2018-06-29",
+          "last": "2026-11-30",
+          "months": 102
+        }
+      ],
+      "on the days": [
+        {
+          "day": "2015-12-31",
+          "set": "0001649338",
+          "what SEC called its first company that day": "Broadcom Pte. Ltd.",
+          "handed": {
+            "revenue": {
+              "figure": null,
+              "a year before": null,
+              "tag": NaN,
+              "period_end": "None"
+            },
+            "net_income": {
+              "figure": null,
+              "a year before": null,
+              "tag": NaN,
+              "period_end": "None"
+            },
+            "assets": {
+              "figure": null,
+              "a year before": null,
+              "tag": NaN,
+              "period_end": "None"
+            }
+          }
+        },
+        {
+          "day": "2016-01-29",
+          "set": "0001649338",
+          "what SEC called its first company that day": "Broadcom Ltd",
+          "handed": {
+            "revenue": {
+              "figure": null,
+              "a year before": null,
+              "tag": NaN,
+              "period_end": "None"
+            },
+            "net_income": {
+              "figure": null,
+              "a year before": null,
+              "tag": NaN,
+              "period_end": "None"
+            },
+            "assets": {
+              "figure": null,
+              "a year before": null,
+              "tag": NaN,
+              "period_end": "None"
+            }
+          }
+        },
+        {
+          "day": "2016-03-31",
+          "set": "0001649338",
+          "what SEC called its first company that day": "Broadcom Ltd",
+          "handed": {
+            "revenue": {
+              "figure": null,
+              "a year before": null,
+              "tag": NaN,
+              "period_end": "None"
+            },
+            "net_income": {
+              "figure": null,
+              "a year before": null,
+              "tag": NaN,
+              "period_end": "None"
+            },
+            "assets": {
+              "figure": 10777000000.0,
+              "a year before": null,
+              "tag": "Assets",
+              "period_end": "2016-01-31"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "key": "FTI",
+      "read as": "a new holding company's own figures",
+      "the key's sets": [
+        {
+          "set": "0001135152",
+          "first": "2015-12-31",
+          "last": "2016-12-30",
+          "months": 13
+        },
+        {
+          "set": "0001681459",
+          "first": "2017-01-31",
+          "last": "2021-01-29",
+          "months": 49
+        }
+      ],
+      "on the days": [
+        {
+          "day": "2017-03-31",
+          "set": "0001681459",
+          "what SEC called its first company that day": "TechnipFMC plc",
+          "handed": {
+            "revenue": {
+              "figure": 0.0,
+              "a year before": null,
+              "tag": "Revenues",
+              "period_end": "2016-12-31"
+            },
+            "net_income": {
+              "figure": -11900.0,
+              "a year before": null,
+              "tag": "NetIncomeLoss",
+              "period_end": "2016-12-31"
+            },
+            "assets": {
+              "figure": 74100.0,
+              "a year before": 74100.0,
+              "tag": "Assets",
+              "period_end": "2016-12-31"
+            }
+          }
+        },
+        {
+          "day": "2017-12-29",
+          "set": "0001681459",
+          "what SEC called its first company that day": "TechnipFMC plc",
+          "handed": {
+            "revenue": {
+              "figure": 0.0,
+              "a year before": null,
+              "tag": "Revenues",
+              "period_end": "2016-12-31"
+            },
+            "net_income": {
+              "figure": -259911900.0,
+              "a year before": null,
+              "tag": "NetIncomeLoss",
+              "period_end": "2017-09-30"
+            },
+            "assets": {
+              "figure": 29628200000.0,
+              "a year before": null,
+              "tag": "Assets",
+              "period_end": "2017-09-30"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "index": "sp500",
+      "key": "LIN",
+      "read as": "a new holding company's own figures",
+      "the key's sets": [
+        {
+          "set": "0000884905",
+          "first": "2015-12-31",
+          "last": "2018-09-28",
+          "months": 34
+        },
+        {
+          "set": "0001707925+0000884905 to 2018-10-30",
+          "first": "2018-10-31",
+          "last": "2026-11-30",
+          "months": 98
+        }
+      ],
+      "on the days": [
+        {
+          "day": "2018-11-30",
+          "set": "0001707925+0000884905 to 2018-10-30",
+          "what SEC called its first company that day": "LINDE PLC",
+          "handed": {
+            "revenue": {
+              "figure": 11935000000.0,
+              "a year before": 10922000000.0,
+              "tag": "SalesRevenueNet",
+              "period_end": "2018-06-30"
+            },
+            "net_income": {
+              "figure": 23602961.0,
+              "a year before": 1620000000.0,
+              "tag": "NetIncomeLoss",
+              "period_end": "2018-09-30"
+            },
+            "assets": {
+              "figure": 8929551.0,
+              "a year before": 20375000000.0,
+              "tag": "Assets",
+              "period_end": "2018-09-30"
+            }
+          }
+        },
+        {
+          "day": "2019-02-28",
+          "set": "0001707925+0000884905 to 2018-10-30",
+          "what SEC called its first company that day": "LINDE PLC",
+          "handed": {
+            "revenue": {
+              "figure": null,
+              "a year before": null,
+              "tag": NaN,
+              "period_end": "None"
+            },
+            "net_income": {
+              "figure": 23602961.0,
+              "a year before": 1620000000.0,
+              "tag": "NetIncomeLoss",
+              "period_end": "2018-09-30"
+            },
+            "assets": {
+              "figure": 8929551.0,
+              "a year before": 20375000000.0,
+              "tag": "Assets",
+              "period_end": "2018-09-30"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
