@@ -4,6 +4,8 @@ Written 24 Dec 2026, from 1:29pm NZ (from the clock). **Nothing here is register
 built, nothing has been through the harness and no return was read.** The definitions are fixed by
 this file's first commit: a later change to one is a new idea and is said to be one.
 
+*Added later that day: the list is ruled on. See "Decisions, 24 Dec 2026", near the end.*
+
 ## Bottom line
 
 - **Seven ideas are proposed, and `WS02-ALL`.** Five are tier A and two tier B. The program's
@@ -294,6 +296,35 @@ Each has a proposed answer.
 6. **Financial companies left out of all seven, and so of `WS02-ALL`.** *Proposed: yes.*
 7. **The limits were set in this session.** Is half of the companies the right least coverage? It removes both forms of operating profit. *Proposed: it stands.*
 8. **INVGAP and RECGAP passed and are left out by choice.** *Proposed: left out.*
+
+## Decisions, 24 Dec 2026 (project decisions, made before any result)
+
+Written from 3:06pm NZ (from the clock). Everything above this heading stays as it was first committed (`f5d0cbf`), but for
+one line that points here. **No definition is reworded.**
+
+**The seven and `WS02-ALL` are approved, with the proposed answers to all eight questions**, and three
+decisions, in their own words:
+
+1. "Question 1. A yearly definition read on the last twelve months, by the day they became public, keeps the list's rating: the
+   formula and the span are the same, and only how soon it is read differs. A version on one quarter's flow is another
+   definition. Each entry says this."
+2. "PACC, GPA and CFOA are allowed. Each entry gives its correlation with the seen factor, and that the factor was "not shown" in both periods.
+   PACC's says that it leans against that factor."
+3. "Cash-based operating profit is not waited for. INVGAP and RECGAP stay out. None of the three is registered later because of a
+   result."
+
+So the eight questions are settled:
+
+| Question | Settled as |
+|---|---|
+| 1. Fresher data and tier A | Tier A is kept: decision 1 |
+| 2. GPA, PACC, CFOA | Allowed: decision 2 |
+| 3. ACCR with no taxes payable, NOA with no deferred charges | Tier A for both, with the difference said in the entry |
+| 4. Cash-based operating profit | Not waited for: decision 3 |
+| 5. NOA and INVCH | WS-02's, and not WS-07's. The lead tells WS-07 |
+| 6. Financial companies | Left out of all seven, and so of `WS02-ALL` |
+| 7. The limits set in part 1 | They stand |
+| 8. INVGAP and RECGAP | Left out: decision 3 |
 
 ## Where the figures are from
 
