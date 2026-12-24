@@ -2,6 +2,7 @@
 the limits. No data file and no return is read here."""
 from __future__ import annotations
 
+import json
 from datetime import date
 from types import SimpleNamespace
 
@@ -122,8 +123,10 @@ def test_the_trimmed_table_gives_the_same_values():
     view = _view({"A": _facts()})
     whole = view.table("filed_figures")
     old = whole.assign(period_end=D("2012-12-31"), date=D("2013-02-20"))
-    cut = cv.trimmed(pd.concat([old, whole], ignore_index=True), AS_OF)
+    late = whole.assign(date=D("2022-06-01"))
+    cut = cv.trimmed(pd.concat([old, whole, late], ignore_index=True), AS_OF, AS_OF)
 
+    assert (cut["date"] <= AS_OF).all()
     assert set(cut.loc[cut["period_end"] == D("2012-12-31"), "item"]) <= set(cv.SHARES)
     assert len(cut[cut["period_end"] > D("2020-01-01")]) == whole["item"].isin(cv.ITEMS).sum()
 
@@ -144,6 +147,13 @@ def test_coverage_is_of_those_that_are_not_financial():
     assert got["of_those_not_financial_by_year"] == {"2016": 50.0, "2017": 50.0} and all(got["meets"].values())
     assert cv.covered(_frame(0.45), "X", 3)["meets"] == {"enough values": True, "half of the rest": False, "a third in every year": True}
     assert not cv.covered(_frame(0.2), "X", 3)["meets"]["enough values"]
+
+
+def test_what_is_measured_can_be_written_down():
+    frame = _frame(1.0, ("2016-01", "2016-02"))
+    frame = frame.assign(**{name: frame["X"] for name in [*cv.ORDER, *cv.SEEN, *cv.CONTROLS]})
+
+    assert json.loads(json.dumps(cv.measure(frame, ["2016-01", "2016-02"])))["alike"]["GPA"]["momentum"] == 1.0
 
 
 def test_two_that_rank_alike_and_a_month_with_too_few():

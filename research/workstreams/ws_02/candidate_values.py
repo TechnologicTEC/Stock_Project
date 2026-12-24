@@ -65,8 +65,8 @@ THE PARTS ALREADY SEEN, to compare with and not candidates: GROSSM gross profit 
 FINANCIAL COMPANIES (SIC codes 6000 to 6999: banks, insurers, property) have no value in any idea. The papers behind the list leave them out. The code
 is today's, applied to the past (WS00-L1). A name with no code is kept.
 
-HOW IT IS MADE QUICK. A worker is handed only the rows its months can use: the items above, for periods that ended up to 800 days before its first month (a
-share count at any age). In the first month of each worker the values are made again from the whole tables, and the run stops if one differs.
+HOW IT IS MADE QUICK. A worker is handed only the rows its months can use: the items above, public by its last month, for periods that ended up to 800 days
+before its first (a share count at any age). In the first month of each worker the values are made again from the whole tables, and the run stops if one differs.
 
     (from the working copy's top, one index a run) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.ws_02.candidate_values sp500
 """
@@ -239,8 +239,8 @@ def covered(frame: pd.DataFrame, name: str, months: int) -> dict:
     return {"of_all_members": _pct(frame[name].notna().sum(), len(frame)), "of_those_not_financial": of_rest, "of_those_not_financial_by_year": by_year,
             "of_all_members_by_year": {y: _pct(rows[name].notna().sum(), len(rows)) for y, rows in frame.groupby(year)},
             "months_with_20_names": enough, "names_in_the_middle_month": int(names.median()),
-            "meets": {"enough values": 2 * enough >= months, "half of the rest": rest[name].notna().mean() >= OF_THE_REST,
-                      "a third in every year": all(rows[name].notna().mean() >= IN_A_YEAR for _, rows in rest.groupby(rest["month"].str[:4]))}}
+            "meets": {"enough values": 2 * enough >= months, "half of the rest": bool(rest[name].notna().mean() >= OF_THE_REST),
+                      "a third in every year": all(bool(rows[name].notna().mean() >= IN_A_YEAR) for _, rows in rest.groupby(rest["month"].str[:4]))}}
 
 
 def alike(frame: pd.DataFrame, names: list) -> dict:
@@ -311,38 +311,34 @@ def _start() -> None:
 class _Splits:
     """A source that hands over a name's splits up to the day and nothing else: all that a share count needs."""
 
-    def __init__(self, files):
-        self.files, self._of = files, {}
+    def __init__(self, of: dict):
+        self._of = of
 
     def name(self, key, as_of, entry):
-        from research.lab import prices
-
-        if key not in self._of:
-            self._of[key] = prices.share_splits(key, self.files)
         return SimpleNamespace(splits=tuple((day, float(factor)) for day, factor in self._of[key] if day <= as_of))
 
 
-def trimmed(table: pd.DataFrame, first_day) -> pd.DataFrame:
-    """The rows of the filed figures that a month from `first_day` on can use."""
+def trimmed(table: pd.DataFrame, first_day, last_day) -> pd.DataFrame:
+    """The rows of the filed figures that a month from `first_day` to `last_day` can use."""
     oldest = np.datetime64(first_day, "D") - np.timedelta64(OLDEST, "D")
-    ends = np.array(table["period_end"], dtype="datetime64[D]")
-    return table[(table["item"].isin(ITEMS) & ((ends >= oldest) | table["item"].isin(SHARES))).to_numpy()]
+    ends, known = (np.array(table[name], dtype="datetime64[D]") for name in ("period_end", "date"))
+    return table[(table["item"].isin(ITEMS) & (known <= np.datetime64(last_day, "D")) & ((ends >= oldest) | table["item"].isin(SHARES))).to_numpy()]
 
 
 def some_months(job: tuple) -> pd.DataFrame:
     """The rows of a run of months of one index. The first month is made from the whole tables too."""
     from research.lab import run_settings
 
-    index, labels = job
+    index, labels, splits = job
     lab = run_settings.for_index(index)
     months = [month for month in lab.months_in() if month.label in set(labels)]
-    whole, controls, source = lab.lab_tables(*TABLES), lab.controls(), _Splits(lab.files)
-    cut = {**whole, "filed_figures": trimmed(whole["filed_figures"], months[0].as_of)}
+    whole, controls, source = lab.lab_tables(*TABLES), lab.controls(), _Splits(splits)
+    again = one_month(lab.panel(months[:1], source=source, tables=whole).at(months[0].as_of), controls)
+    cut = {**whole, "filed_figures": trimmed(whole["filed_figures"], months[0].as_of, months[-1].as_of)}
     panel, parts = lab.panel(months, source=source, tables=cut), []
     for month in months:
         parts.append(one_month(panel.at(month.as_of), controls))
         panel.forget(month.as_of)
-    again = one_month(lab.panel(months[:1], source=source, tables=whole).at(months[0].as_of), controls)
     pd.testing.assert_frame_equal(parts[0], again)
     return pd.concat(parts, ignore_index=True)
 
@@ -350,14 +346,16 @@ def some_months(job: tuple) -> pd.DataFrame:
 def main(index: str) -> None:
     from concurrent.futures import ProcessPoolExecutor
 
-    from research.lab import run_settings, working_copy
+    from research.lab import prices, run_settings, working_copy
     from research.lab.results import write_new
 
     _start()
     commit = working_copy.require_clean()
-    labels = [month.label for month in run_settings.for_index(index).months_in()]
+    lab = run_settings.for_index(index)
+    labels = [month.label for month in lab.months_in()]
+    splits = {key: prices.share_splits(key, lab.files) for key in sorted({key for label in labels for key in lab.members[label]})}
     size = -(-len(labels) // WORKERS)
-    jobs = [(index, labels[at:at + size]) for at in range(0, len(labels), size)]
+    jobs = [(index, labels[at:at + size], splits) for at in range(0, len(labels), size)]
     with ProcessPoolExecutor(WORKERS, initializer=_start) as pool:
         frame = pd.concat(list(pool.map(some_months, jobs)), ignore_index=True)
     got = {"what_it_is": "the ideas of WS-02 measured from values only; no return is read", "index": index, "commit": commit,
