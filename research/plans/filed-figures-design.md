@@ -226,6 +226,30 @@ they were built and before what they change was counted.
    alone: the universe table, `one.pit` and the four controls keep the company they had, a
    known limit. No pull was made.
 
+**And three more that evening, on the check of WS-02 before its first run** (its report is
+`research/reviews/ws_02/pre_run_check.md` on WS-02's branch, issues 1 and 2). Written and
+committed before anything was searched or counted.
+
+17. **A figure other than zero filed under another tag for the same line leaves the mark**, so
+   the blank may not be zero. It gives no figure: the item stays blank. It holds for the 16
+   items of rule 14. The tags are in `filed-figures-items.md`, Section 8: the check's own
+   lists for the five items it looked at, totals of debt included, and for the other eleven a
+   search of SEC's facts by plain words with each tag settled by its meaning. Two marks are
+   made from two figures of one day, as the check made them: the whole group's equity and the
+   parent's, where they differ, for `minority_interest`; and cash with short-term investments
+   where it is above cash, for `short_term_investments`. Each is dated the day the later of
+   the two was public, as first filed. The interest-cost rule of rule 14 stays, since no list of
+   tags is complete.
+18. **`AvailableForSaleSecuritiesCurrent` may be read as a figure of `short_term_investments`,
+   as its last tag, if it passes a test**: where it and `MarketableSecuritiesCurrent` are filed
+   for the same day, they differ by over 1% in no more than 10% of cases, over at least 30
+   companies (`filed_investments_tag.py`). If it fails, or there are too few, it only leaves
+   the mark.
+19. **For a balance the mark looks back 374 days**, not 365: a figure other than zero for a day
+   up to 374 days before the last day of the operating cash flow counts, so that last year's
+   balance is seen, and a 52-week year and a calendar year are treated alike. A line of twelve
+   months keeps its 365 days, and so does the interest cost.
+
 **One helper** in `research.lab.features` reads them for a feature: the newest
 figure of an item for every name on the view's day, and the one a year before.
 Features of one month share the work. No feature handles tags, days or quarters

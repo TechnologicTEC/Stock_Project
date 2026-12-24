@@ -230,4 +230,27 @@ that loses over 5% of its member months to one of the decisions, any check that 
 nothing smaller. An item taken off this list loses the flag by the decision itself: its count
 is given, and it is not brought as a loss. "Its member months" are, in each index and in the
 test window, those in which the item had what is lost: the figure, the figure a year before, or
-the flag. That is the stricter of the two ways to read it.
+the flag. That is the stricter of the two ways to read it. **Since that evening the line is for
+figures alone** (the owner, 24 Dec 2026): for zeros held back the count is given by item and
+index, and nothing is brought for its size.
+
+## 8. The other tags that leave the mark (the owner, 24 Dec 2026, rule 17)
+
+**How a tag is settled, written before the search.** The search (`filed_zero_tags_search.py`)
+lists every us-gaap tag in dollars whose name holds an item's plain words and that at least
+five of the companies filed with a figure other than zero, in a quarterly or annual report,
+in alphabetical order. A tag is then settled by what its name means and by nothing else. It
+is on an item's list where a company with a figure other than zero under it cannot safely be
+read as having none of the line:
+- the same line under another name, or before something is taken off it;
+- a part of the line;
+- a total that may hold the line, as the check of WS-02 took totals of debt;
+- for money paid or raised, the same act as the equity statement gives it: cash dividends
+  declared, shares bought back, shares sold.
+
+It is not on the list where the name is of another thing: what others owe the company; a
+fair value, a maturity table, a rate, a gain or a tax; the change in a balance; a figure of a
+company bought, sold or part-owned; a pledge, a limit or an amount not yet used; an amount of
+one plan or one event given in a note.
+A name that does not say which is left off and written down. Tags that fewer than five
+companies filed are not read: a known limit, which the interest-cost rule partly covers.
