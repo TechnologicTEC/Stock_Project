@@ -1,0 +1,174 @@
+{
+  "what_it_is": "\nTHE RED TEAM'S READER, WITH RULES 14, 15, 17 AND 19 ADDED, BESIDE WHAT THE LAB HANDS A FEATURE: every item, both indexes, every month. The method and the pass\nrule are this text, committed before the table is made again and before anything is compared. NO RETURN IS READ, NO CALL IS MADE.\n\nTHE READER is filed_second_reader.RuledCompany, which stands on the red team's own_reader.py. Its author worked from the words of the design alone and\nhad not opened the lab's code for these rules. It reads SEC's facts and acceptance times from the raw files. THE LAB'S SIDE is a feature's own way in,\nas compare_reader.py asks for it (its functions are used, and its files are not changed): the 40 items in every month the index has, December 2015 to November\n2026, share counts as filed.\n\nTHE RULE is the red team's: two cells AGREE when both have a figure or both are blank, the figures are within 1e-9 x max(1, |figure|), the same holds for the\nfigure a year before, and `may_be_zero` is the same.\nIT PASSES where, with the reader's five open choices set the lab's way (\"all five\", the red team's switches) and the two causes that the review read put in\n(filed_second_reader, `read_causes`), NOT ONE CELL DIFFERS, no month without a set of filings has a figure, and no figure is dated by the lab before\nthe day this reader gives it. A difference is read and brought to the owner; nothing is changed to make it agree. ONE FIGURE WAS READ BEFORE THIS WAS FIRST RUN,\nand is let through on the owner's word (24 Dec 2026), with both its values held: filed_differences_read.csv, by filed_cases_read.py. A case more is\nadded there by itself, under the owner's four conditions of that day.\nCOUNTED beside it, deciding nothing: the reading as the red team committed it, with the same rules added.\n\nWHOSE FILINGS a month is handed is taken from the lab's table: check 6 is for that.\n\nWhat a feature is handed is kept in the working copy's own research/data/reviews/filed_ruled/ (git-ignored) as `lab_handed_<index>.parquet`:\nfiled_decisions_count.py sets it beside what was handed before the decisions.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_second_compare\n",
+  "no_return_read": true,
+  "commit": "cc5144cbbd9976b5b815fded939bdd137d2429e7",
+  "working_copy_clean": true,
+  "tables": {
+    "filed_figures": {
+      "sp500": {
+        "file": "filed_figures_sp500.parquet",
+        "sha256": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff",
+        "rows": 2801368
+      },
+      "sp400": {
+        "file": "filed_figures_sp400.parquet",
+        "sha256": "0c6cffe53e74e2d0d07bc436d273c1cd47be4b5294bb3ef89868c3ced5c27e7a",
+        "rows": 3024506
+      }
+    },
+    "filed_for": {
+      "sp500": {
+        "file": "filed_for_sp500.parquet",
+        "sha256": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f",
+        "rows": 66458
+      },
+      "sp400": {
+        "file": "filed_for_sp400.parquet",
+        "sha256": "ad1c1de4d881c8096330808431cb100f857b48347768566489561b0fad1993ea",
+        "rows": 52798
+      }
+    }
+  },
+  "indexes": {
+    "sp500": {
+      "member_months": 66547,
+      "cells": 2661880,
+      "sets_of_filings": 726,
+      "member_months_with_no_set": 89,
+      "cells_with_no_set_that_hold_something": 0,
+      "by reading": {
+        "all five": {
+          "agree": 2658320
+        },
+        "as committed": {
+          "agree": 2633269,
+          "not there, may be zero here": 18371,
+          "blank there, a year before here": 3294,
+          "a year before there, blank here": 2250,
+          "may be zero there, not here": 347,
+          "a figure there, blank here": 339,
+          "blank there, a figure here": 282,
+          "a figure: two apart": 91,
+          "a year before: two apart": 77
+        }
+      },
+      "all five, by item and kind": {},
+      "the_day_known": {
+        "the same day": 1831458
+      },
+      "read_one_by_one": [],
+      "unread": 0,
+      "rows_to_read": [],
+      "passes": true
+    },
+    "sp400": {
+      "member_months": 52800,
+      "cells": 2112000,
+      "sets_of_filings": 899,
+      "member_months_with_no_set": 2,
+      "cells_with_no_set_that_hold_something": 0,
+      "by reading": {
+        "all five": {
+          "agree": 2111917,
+          "a year before there, blank here": 3
+        },
+        "as committed": {
+          "agree": 2089643,
+          "not there, may be zero here": 16804,
+          "blank there, a year before here": 2605,
+          "a year before there, blank here": 1921,
+          "a figure: two apart": 227,
+          "blank there, a figure here": 205,
+          "a figure there, blank here": 201,
+          "may be zero there, not here": 181,
+          "a year before: two apart": 133
+        }
+      },
+      "all five, by item and kind": {},
+      "the_day_known": {
+        "the same day": 1366397
+      },
+      "read_one_by_one": [
+        {
+          "filings": "0000901491",
+          "day": "2020-05-29",
+          "item": "operating_income",
+          "kind": "a year before there, blank here",
+          "names": 1,
+          "lab": [
+            34498000.0,
+            8572000.0,
+            false,
+            "OperatingIncomeLoss",
+            "2020-03-29",
+            "2020-05-06"
+          ],
+          "reader": [
+            34498000,
+            null,
+            false,
+            "OperatingIncomeLoss",
+            "2020-03-29",
+            "2020-05-06"
+          ],
+          "why the reader has no year before": "filed again",
+          "read": "The first quarter of 2018 was filed twice on 2019-05-07: 27.317 million in a 10-K/A (0001558370-19-004247, accepted 20:07:35 UTC) and 28.139 million in the 10-Q (0001558370-19-004276, accepted 20:27:20 UTC). The one accepted later is the newest (rule 15). With it the twelve months to 2019-03-31, made again when the full year was filed again on 2019-08-06 (0001558370-19-007267), are 8.923 million, 3.9% from the 8.572 million first made, so the year before stands. The other reading tries the earlier value too, 9.745 million, 12.0% away, and has a blank."
+        },
+        {
+          "filings": "0000901491",
+          "day": "2020-06-30",
+          "item": "operating_income",
+          "kind": "a year before there, blank here",
+          "names": 1,
+          "lab": [
+            34498000.0,
+            8572000.0,
+            false,
+            "OperatingIncomeLoss",
+            "2020-03-29",
+            "2020-05-06"
+          ],
+          "reader": [
+            34498000,
+            null,
+            false,
+            "OperatingIncomeLoss",
+            "2020-03-29",
+            "2020-05-06"
+          ],
+          "why the reader has no year before": "filed again",
+          "read": "The first quarter of 2018 was filed twice on 2019-05-07: 27.317 million in a 10-K/A (0001558370-19-004247, accepted 20:07:35 UTC) and 28.139 million in the 10-Q (0001558370-19-004276, accepted 20:27:20 UTC). The one accepted later is the newest (rule 15). With it the twelve months to 2019-03-31, made again when the full year was filed again on 2019-08-06 (0001558370-19-007267), are 8.923 million, 3.9% from the 8.572 million first made, so the year before stands. The other reading tries the earlier value too, 9.745 million, 12.0% away, and has a blank."
+        },
+        {
+          "filings": "0000901491",
+          "day": "2020-07-31",
+          "item": "operating_income",
+          "kind": "a year before there, blank here",
+          "names": 1,
+          "lab": [
+            34498000.0,
+            8572000.0,
+            false,
+            "OperatingIncomeLoss",
+            "2020-03-29",
+            "2020-05-06"
+          ],
+          "reader": [
+            34498000,
+            null,
+            false,
+            "OperatingIncomeLoss",
+            "2020-03-29",
+            "2020-05-06"
+          ],
+          "why the reader has no year before": "filed again",
+          "read": "The first quarter of 2018 was filed twice on 2019-05-07: 27.317 million in a 10-K/A (0001558370-19-004247, accepted 20:07:35 UTC) and 28.139 million in the 10-Q (0001558370-19-004276, accepted 20:27:20 UTC). The one accepted later is the newest (rule 15). With it the twelve months to 2019-03-31, made again when the full year was filed again on 2019-08-06 (0001558370-19-007267), are 8.923 million, 3.9% from the 8.572 million first made, so the year before stands. The other reading tries the earlier value too, 9.745 million, 12.0% away, and has a blank."
+        }
+      ],
+      "unread": 0,
+      "rows_to_read": [],
+      "passes": true
+    }
+  },
+  "passes": true
+}

@@ -10546,3 +10546,19 @@ a new hand-over replaces that one, they are moved here.
 - To the check's lists of tags were added other names the same search found that say the same line,
   and eight more totals of debt. They stand apart from the check's own in `filed_other_tags.py`.
 - Dividends to minority holders of a subsidiary are not the company's own: those tags are left off.
+
+## 2026-12-24 (THE FILED FIGURES made a fourth time, with rules 14 to 19 in the tables; two cases read one by one)
+
+**Project decisions** that evening, word for word in `HANDOFF.md`, "While the tables were made and checked".
+The tags added to the check's own lists stand.
+
+| What changed | Where | Why |
+|---|---|---|
+| Rule 15: of two filings on one day, the one SEC accepted later is the newest | `filed-figures-design.md` | The words did not say, and two readings parted on it. The tables did not change for it |
+| One case let through in check 6, by its list, name, month and company; it opens no other month | `phase_2/filed_right_company_read.csv` | ARRS has its own company in one month alone, so no other had been read |
+| One figure let through in checks 1 and 7, with both its values held | `phase_2/filed_differences_read.csv`, `filed_cases_read.py` | Papa John's operating income a year before, May to July 2020 |
+| The count puts a zero held back down to every rule that holds it back, and brings none for its size; an item's losses to every decision are added together before the 5% | `phase_2/filed_decisions_count.py` | The additions on WS-02's check; set before the count was run |
+| Report 02b's tables are held to the result files | `tests/research/test_report_02b.py` | `RULES.md`, 14 Dec 2026, 5.3 |
+
+**The runs that did not pass are kept**: `filed_check_right_company_run2.json` and
+`filed_check_two_ways_run4.json`. No check's rule was loosened and neither reading was changed.

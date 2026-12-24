@@ -5,8 +5,9 @@ and the known limit on the controls. The go to build it came later that night, w
 rule 9 added. The items and their tags are `filed-figures-items.md`, approved the same
 night: 40 items, not the 37 below. BUILT AND CHECKED that night. The five points these
 rules did not settle were ruled on on 24 Dec 2026, and then what the checks still found:
-rules 10 to 13 below, with rule 7 made stricter. The tables were made again after each
-round. The results and the known limits are `research/reports/02b-filed-figures.md`.** WS-01 (valuation), WS-02 (quality) and WS-03
+rules 10 to 13 below, with rule 7 made stricter. Rules 14 to 19 came that evening, from the red
+team's review and the check of WS-02. The tables were made again after each
+round, the fourth time that evening. The results and the known limits are `research/reports/02b-filed-figures.md`.** WS-01 (valuation), WS-02 (quality) and WS-03
 (debt) all need it. Coverage figures are from
 `research/workstreams/phase_2/results/filings_coverage.json`; the method is the
 text of `filings_coverage.py`, committed at `789cc53` before it was run. No return
@@ -273,9 +274,11 @@ incremental row.** The flaw in the site's score is item 2 of the Phase 4 list
 rule 9. Where revenue is a full year that stands in, a cost of revenue taken from
 it (rule 6 with choice 3) is of the same year.
 
-**Its size**: 2.62 million rows for the S&P 500 and 2.82 million for the S&P 400
+**Its size**: 2.80 million rows for the S&P 500 and 3.02 million for the S&P 400
 (`results/filed_figures.json`), a file for each index. Not quite half are the marks
-of rule 7. The rows are
+of rules 7 and 17. The figures themselves are the rows they were before rules 14 to 19; what is
+new is marks, the days a figure was filed again, and interest costs above zero, none of which
+carries a value. The rows are
 `research/lab/filed_figures.py`, the helper `research/lab/features/filed.py`, and the
 tables are handed over by `research/lab/feature_tables.py`.
 
@@ -290,6 +293,14 @@ tables are handed over by `research/lab/feature_tables.py`.
 - Two more since 24 Dec 2026: on a sample of days the figures are built again from only
   the filings public by then; and the most extreme values over assets are listed, and the
   ten strangest read.
+- Two more since the red team's review that day: whose filings each month hands over, held to
+  sources the lab's lists were not made from (check 6); and the red team's reader with rules
+  14, 15, 17 and 19, written from these words by somebody who had not opened the lab's code,
+  beside every cell a feature is handed (check 7).
+- **A case that two readings part on is read and brought to the owner.** It is let through on
+  his word, one by one, by a file that names its filing and holds what was read
+  (`filed_right_company_read.csv` for check 6, `filed_differences_read.csv` for checks 1 and 7).
+  No check is loosened for it. Two are there, over 4 member months.
 
 ## What is not in it
 

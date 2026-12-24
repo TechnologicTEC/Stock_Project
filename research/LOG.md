@@ -2315,3 +2315,40 @@ own choice of tests.
 
 **Waiting on the owner**
 - What is done with that one figure.
+
+## 2026-12-24 · Lead · THE FILED FIGURES ARE DONE A SECOND TIME: every check and the baseline pass on the tables made again; two cases read one by one; no item loses over 5% (first commit 8:14pm, written from 8:53pm NZ, from the clock)
+
+**Project decision** (word for word in `HANDOFF.md`, "While the tables were made and checked")
+- Papa John's figure is recorded as read for checks 1 and 7. Rule 15 says which of two filings on one day
+  is the newest: the one SEC accepted later. Four conditions under which a case like it need not stop the work.
+
+**Done** (branch `lead/filed-figures-review`)
+- `763f2f4` the rule's words; the case, with both its values and its filings
+  (`phase_2/filed_differences_read.csv`, `filed_cases_read.py`), tests first. 3,695 passed, 3 skipped, 3 min 24 s.
+- `cc5144c` checks 1 and 5 and the baseline. 3,413 passed, 3 skipped, 3 min 38 s.
+- The commit that holds this line: check 7, the count, report 02b with a test that holds its tables to the
+  result files, the design, the hand-over, the changelog.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- `filed_check_two_ways.json`: passes, 3,654,120 compared, 3 read one by one, none unexplained, nothing off the page.
+- `filed_check_extremes.json`: the same ten strangest as before, each right as filed or a known limit.
+- `review_24_dec_compare.json`: the rule passes, 2,904 of 2,905 equal, the commit's name the other.
+- `filed_second_compare.json`: passes, 4,773,880 cells. All of the S&P 500 agree; 3 of the S&P 400 differ, the three
+  read. Every figure both sides hand over has the same day.
+- `filed_decisions_count.json`: nothing not put down to a decision. The most a figure or a year before loses
+  is 2.24% (income tax's year before, S&P 500). Zeros held back, by item, are in report 02b, Section 7. The merger
+  cases still stand in 47 of 57 member months.
+
+**Failed, or not as it should be**
+- On the very day a piece is filed twice the lab tries both values, which the new sentence of rule 15
+  does not. It dates three figures of Stericycle 9 August 2016 and not 12 August. No month is scored between, so no
+  member month is touched: a known limit (`RULES.md`, 8 Dec 2026), in the design and in report 02b.
+- About thirty shares printed in report 02b and the hand-over had moved by 0.1 or 0.2, by the 18 member
+  months ruled. Found by a test written for it.
+- STE's plant is still not seen by check 6: counted there, as before.
+
+**Not done**
+- No entry was run, no new return was read, no data was pulled.
+
+**Next**
+- The pull request. Then WS-02's five steps, in `HANDOFF.md`.
