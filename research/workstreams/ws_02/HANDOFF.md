@@ -1,6 +1,6 @@
 # WS-02 hand-over: quality and profitability
 
-Written 24 Dec 2026, from 11:15pm NZ (from the clock), at the end of part 3.
+Written 24 Dec 2026, from 11:15pm NZ (from the clock), at the end of part 3. The decisions were added from 11:31pm.
 
 ## Where it stands
 
@@ -11,7 +11,7 @@ Written 24 Dec 2026, from 11:15pm NZ (from the clock), at the end of part 3.
 - **On the new tables** every value is still the list's own to the last digit, every entry and the combination have 20 names in 101 of 101 months,
   and where the checker's own version has a value too the two are equal.
 - **The run script is written and tested** (`run_entry.py`). It has not been run and the harness was not called with it.
-- **It stops here, for a word on two proposals** (below) before the first entry runs.
+- **Both proposals are accepted** (below). **WS02-GPA is the first entry to run**, in the next session.
 
 ## The coverage, before and after the new tables
 
@@ -75,24 +75,29 @@ The other lines (assets, cash, current assets, current liabilities, the one line
 - In the four of ACCR the figure that held the zero back was the other line's own, to the dollar. **That is so for 295 / 233 of its values**; with them back
   it would cover 42.9% / 43.9%.
 
-## Proposed. Nothing is adopted
+## Decided (the owner, 24 Dec 2026, before any result)
+
+> Accept both
+> WS02-ACCR stays, the lab's tag rule stays; WS02-GPA is next to run
+
+The two, as they were proposed:
 
 1. **WS02-ACCR stays and runs as registered, with its coverage said.** It now covers less than half of the companies that are not financial, which was the list's own limit for
    proposing an idea (`CANDIDATES.md`; OPA was left out at 47.0%). For: the rule for leaving the combination is "enough values", which it passes with 20 names in every month; what it lost
-   were zeros that nobody could vouch for; no result has been seen. Against: by the limit it would not be proposed today, and it speaks of about four companies in ten. If it is to
-   go, it goes by a dated line under `taken_out` before the first run, and still counts as a test.
+   were zeros that nobody could vouch for; no result has been seen. Against: by the limit it would not be proposed today, and it speaks of about four companies in ten. Once
+   the first entry has run it is not taken out for any reason.
 2. **The lab's rule on other tags stays as it is.** It takes some good values from WS02-ACCR, but the part that can be shown to be good is under a point of coverage. It would cost a change to
    the lab, the tables made again and all their checks. For WS02-NOA's debt the rule looks right.
 
-## What comes next, once there is a word
+## What comes next
 
-1. If ACCR leaves: the dated line, the `enough_values` files renamed (`_run1` is taken: use `_run2`), and `enough_values` run again on the list that is left.
-2. Run one entry at a time in the list's order, the S&P 500 before the S&P 400, each run's files committed before the next. `WS02-ALL` last:
+1. Run one entry at a time in the list's order, the S&P 500 before the S&P 400, each run's files committed before the next. `WS02-ALL` last. The first:
 
    ```
    python -m research.workstreams.ws_02.run_entry WS02-GPA sp500
    ```
 
+2. A report stamped "suspect" stops the session: its files are committed and the other index is not run.
 3. The findings report owes what `FINDINGS_OWES.md` lists.
 
 ## Results on the new tables
@@ -117,6 +122,6 @@ The other lines (assets, cash, current assets, current liabilities, the one line
 ## Starter prompt for the next session
 
 > You are the session for WS-02: quality and profitability, part 4. Follow research/RULES.md. Work in .claude/worktrees/ws-02-quality, on its branch, with RESEARCH_DATA_ROOT set to the
-> main folder's research/data. Read RULES.md, WS-02's section of research/HANDOFF.md, and research/workstreams/ws_02/HANDOFF.md with the last entry of LOG.md. My word on its two
-> proposals: [...]. Then run WS02-GPA in the S&P 500 with run_entry.py, commit its files, and the same in the S&P 400. Record the result in the registry in the report's own words.
-> Bring me the two reports before the next entry. No push.
+> main folder's research/data. Read RULES.md, WS-02's section of research/HANDOFF.md, and research/workstreams/ws_02/HANDOFF.md with the last entry of LOG.md. Both
+> of its proposals are accepted. Run WS02-GPA in the S&P 500 with run_entry.py, commit its files, and then the same in the S&P 400. If a report is stamped, commit its files and stop.
+> Record the result in the registry in the report's own words. Bring me the two reports before the next entry. No push.

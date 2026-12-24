@@ -110,3 +110,6 @@ three papers. No data was pulled.
 
 **Waiting on the owner**
 - Does WS02-ACCR stay, at under half of the companies? And does the lab's rule on other tags stay as it is? The hand-over proposes yes to both.
+
+**Decided** (the owner, that night, before any result; written from 11:31pm NZ, from the clock): "Accept both. WS02-ACCR stays, the lab's tag rule stays; WS02-GPA is next to
+run". WS02-GPA was not run in this session, which was told to run no entry: it is the next session's.
