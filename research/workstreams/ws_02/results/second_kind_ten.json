@@ -1,0 +1,389 @@
+{
+  "what_it_is": "ten lost values that rest on the second kind of tag alone, beside SEC's facts",
+  "seed": 2000900,
+  "no_return_read": true,
+  "rows": [
+    {
+      "index": "sp400",
+      "entry": "WS02-NOA",
+      "month": "2020-07",
+      "key": "TOL",
+      "filings": "0000794170",
+      "day": "2020-04-30",
+      "as_of": "2020-06-30",
+      "lines": {
+        "long_term_debt": [
+          "LineOfCredit",
+          "LoansPayable",
+          "SecuredDebt",
+          "SeniorNotes"
+        ]
+      },
+      "company": "Toll Brothers, Inc.",
+      "on_the_day": {
+        "Assets": 10810811000.0,
+        "Liabilities": 6197089000.0,
+        "LineOfCredit": 1240626000.0,
+        "LineOfCreditFacilityMaximumBorrowingCapacity": 1689850000.0,
+        "LoansPayable": 1556572000.0,
+        "MortgageLoansOnRealEstateCommercialAndConsumerNet": 141007000.0,
+        "OtherLoansPayable": 309390000.0,
+        "SeniorNotes": 2660815000.0,
+        "WarehouseAgreementBorrowings": 106018000.0
+      },
+      "day_a_year_before": "2019-04-30",
+      "a_year_before": {
+        "Assets": 10276729000.0,
+        "Liabilities": 5290489000.0,
+        "LineOfCredit": 1248835000.0,
+        "LineOfCreditFacilityMaximumBorrowingCapacity": 1572224000.0,
+        "LoansPayable": 1027408000.0,
+        "MortgageLoansOnRealEstateCommercialAndConsumerNet": 124940000.0,
+        "OtherLoansPayable": 230305000.0,
+        "SeniorNotes": 2512404000.0,
+        "WarehouseAgreementBorrowings": 110012000.0
+      },
+      "payments_due": {}
+    },
+    {
+      "index": "sp500",
+      "entry": "WS02-NOA",
+      "month": "2017-03",
+      "key": "DHI",
+      "filings": "0000882184",
+      "day": "2016-12-31",
+      "as_of": "2017-02-28",
+      "lines": {
+        "long_term_debt": [
+          "NotesPayable"
+        ]
+      },
+      "company": "D.R. Horton, Inc.",
+      "on_the_day": {
+        "Assets": 11712100000.0,
+        "Liabilities": 4730300000.0,
+        "NotesPayable": 3217600000.0,
+        "SpecialAssessmentBondNoncurrent": 1000000000.0
+      },
+      "day_a_year_before": "2015-12-31",
+      "a_year_before": {
+        "Assets": 11179500000.0,
+        "Liabilities": 5119000000.0,
+        "NotesPayable": 3734300000.0,
+        "SpecialAssessmentBondNoncurrent": 1000000000.0
+      },
+      "payments_due": {}
+    },
+    {
+      "index": "sp500",
+      "entry": "WS02-NOA",
+      "month": "2022-05",
+      "key": "GM",
+      "filings": "0001467858",
+      "day": "2022-03-31",
+      "as_of": "2022-04-29",
+      "lines": {
+        "long_term_debt": [
+          "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities"
+        ]
+      },
+      "company": "GENERAL MOTORS COMPANY",
+      "on_the_day": {
+        "Assets": 251492000000.0,
+        "AvailableForSaleSecuritiesDebtMaturitiesAfterOneThroughFiveYearsFairValue": 4831000000.0,
+        "AvailableForSaleSecuritiesDebtMaturitiesWithinOneYearFairValue": 10681000000.0,
+        "AvailableForSaleSecuritiesDebtSecurities": 15512000000.0,
+        "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 9907000000.0,
+        "Liabilities": 184429000000.0,
+        "LiabilitiesCurrent": 79555000000.0,
+        "LiabilitiesNoncurrent": 104873000000.0
+      },
+      "day_a_year_before": "2021-03-31",
+      "a_year_before": {
+        "Assets": 238411000000.0,
+        "AvailableForSaleSecuritiesDebtMaturitiesAfterOneThroughFiveYearsFairValue": 2789000000.0,
+        "AvailableForSaleSecuritiesDebtMaturitiesWithinOneYearFairValue": 13568000000.0,
+        "AvailableForSaleSecuritiesDebtSecurities": 16357000000.0,
+        "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 7771000000.0,
+        "Liabilities": 183968000000.0,
+        "LiabilitiesCurrent": 76323000000.0,
+        "LiabilitiesNoncurrent": 107645000000.0
+      },
+      "payments_due": {}
+    },
+    {
+      "index": "sp400",
+      "entry": "WS02-NOA",
+      "month": "2022-09",
+      "key": "MEDP",
+      "filings": "0001668397",
+      "day": "2022-06-30",
+      "as_of": "2022-08-31",
+      "lines": {
+        "long_term_debt": [
+          "LineOfCredit"
+        ]
+      },
+      "company": "Medpace Holdings, Inc.",
+      "on_the_day": {
+        "Assets": 1315453000.0,
+        "Liabilities": 1032201000.0,
+        "LiabilitiesCurrent": 878959000.0,
+        "LineOfCredit": 249700000.0,
+        "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths": 249700000.0,
+        "ShortTermBorrowings": 249700000.0
+      },
+      "day_a_year_before": "2021-06-30",
+      "a_year_before": {
+        "Assets": 1469708000.0,
+        "Liabilities": 617826000.0,
+        "LiabilitiesCurrent": 472607000.0
+      },
+      "payments_due": {
+        "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths": 249700000.0
+      }
+    },
+    {
+      "index": "sp400",
+      "entry": "WS02-NOA",
+      "month": "2018-09",
+      "key": "HCSG",
+      "filings": "0000731012",
+      "day": "2018-06-30",
+      "as_of": "2018-08-31",
+      "lines": {
+        "long_term_debt": [
+          "LineOfCredit"
+        ]
+      },
+      "company": "HEALTHCARE SERVICES GROUP, INC.",
+      "on_the_day": {
+        "AccountsAndNotesReceivableNet": 381051000.0,
+        "AccountsNotesAndLoansReceivableNetCurrent": 343665000.0,
+        "Assets": 670878000.0,
+        "AvailableForSaleDebtSecuritiesAccumulatedGrossUnrealizedGainBeforeTax": 347000.0,
+        "AvailableForSaleDebtSecuritiesAccumulatedGrossUnrealizedLossBeforeTax": 692000.0,
+        "AvailableForSaleDebtSecuritiesAmortizedCostBasis": 75273000.0,
+        "AvailableForSaleSecuritiesDebtMaturitiesAfterFiveThroughTenYearsFairValue": 18737000.0,
+        "AvailableForSaleSecuritiesDebtMaturitiesAfterOneThroughFiveYearsFairValue": 19067000.0,
+        "AvailableForSaleSecuritiesDebtMaturitiesAfterTenYearsFairValue": 35712000.0,
+        "AvailableForSaleSecuritiesDebtMaturitiesWithinOneYearFairValue": 1412000.0,
+        "AvailableForSaleSecuritiesDebtSecurities": 74928000.0,
+        "LiabilitiesCurrent": 164394000.0,
+        "LineOfCredit": 40505000.0,
+        "LineOfCreditFacilityMaximumBorrowingCapacity": 300000000.0,
+        "LineOfCreditFacilityRemainingBorrowingCapacity": 193600000.0,
+        "NotesAndLoansReceivableNetNoncurrent": 37386000.0,
+        "NotesReceivableNet": 59400000.0
+      },
+      "day_a_year_before": "2017-06-30",
+      "a_year_before": {
+        "AccountsNotesAndLoansReceivableNetCurrent": 338368000.0,
+        "Assets": 615746000.0,
+        "AvailableForSaleDebtSecuritiesAccumulatedGrossUnrealizedGainBeforeTax": 1258000.0,
+        "AvailableForSaleDebtSecuritiesAccumulatedGrossUnrealizedLossBeforeTax": 86000.0,
+        "AvailableForSaleDebtSecuritiesAmortizedCostBasis": 68910000.0,
+        "AvailableForSaleSecuritiesDebtMaturitiesAfterFiveThroughTenYearsFairValue": 22980000.0,
+        "AvailableForSaleSecuritiesDebtMaturitiesAfterOneThroughFiveYearsFairValue": 18260000.0,
+        "AvailableForSaleSecuritiesDebtMaturitiesAfterTenYearsFairValue": 27882000.0,
+        "AvailableForSaleSecuritiesDebtMaturitiesWithinOneYearFairValue": 960000.0,
+        "AvailableForSaleSecuritiesDebtSecurities": 70082000.0,
+        "LiabilitiesCurrent": 146935000.0,
+        "LineOfCredit": 16182000.0,
+        "LineOfCreditFacilityMaximumBorrowingCapacity": 200000000.0,
+        "LineOfCreditFacilityRemainingBorrowingCapacity": 129300000.0,
+        "NotesAndLoansReceivableNetNoncurrent": 7526000.0
+      },
+      "payments_due": {}
+    },
+    {
+      "index": "sp400",
+      "entry": "WS02-ACCR",
+      "month": "2022-02",
+      "key": "RH",
+      "filings": "0001528849",
+      "day": "2021-10-30",
+      "as_of": "2022-01-31",
+      "lines": {
+        "short_term_borrowings": [
+          "NotesAndLoansPayableCurrent",
+          "NotesPayableCurrent"
+        ]
+      },
+      "company": "RH",
+      "on_the_day": {
+        "Assets": 5420025000.0,
+        "DebtInstrumentCarryingAmount": 2020569000.0,
+        "Liabilities": 4398650000.0,
+        "LiabilitiesCurrent": 1096310000.0,
+        "LongTermDebtCurrent": 18878000.0,
+        "LongTermLineOfCredit": 1997768000.0,
+        "LongTermNotesAndLoans": 1957366000.0,
+        "NotesAndLoansPayableCurrent": 20000000.0,
+        "NotesAndLoansReceivableNetCurrent": 16119000.0
+      },
+      "day_a_year_before": "2020-10-31",
+      "a_year_before": {
+        "Assets": 2679250000.0,
+        "DebtInstrumentCarryingAmount": 43058000.0,
+        "Liabilities": 2382381000.0,
+        "LiabilitiesCurrent": 882585000.0,
+        "LiabilitiesOtherThanLongtermDebtNoncurrent": 27558000.0,
+        "LongTermDebtCurrent": 22489000.0,
+        "LongTermLineOfCredit": 42852000.0,
+        "NotesAndLoansReceivableNetCurrent": 22499000.0,
+        "NotesAndLoansReceivableNetNoncurrent": 5500000.0,
+        "NotesPayableCurrent": 53000000.0
+      },
+      "payments_due": {}
+    },
+    {
+      "index": "sp500",
+      "entry": "WS02-ACCR",
+      "month": "2019-11",
+      "key": "CHRW",
+      "filings": "0001043277",
+      "day": "2019-06-30",
+      "as_of": "2019-10-31",
+      "lines": {
+        "short_term_borrowings": [
+          "DebtCurrent"
+        ]
+      },
+      "company": "C.H. Robinson Worldwide, Inc.",
+      "on_the_day": {
+        "Assets": 4684109000.0,
+        "Liabilities": 3024798000.0,
+        "LiabilitiesCurrent": 1496340000.0,
+        "LongTermDebt": 1253849000.0,
+        "LongTermDebtCurrent": 0.0,
+        "LongTermDebtFairValue": 527700000.0,
+        "LongTermDebtNoncurrent": 1253849000.0
+      },
+      "day_a_year_before": "2018-06-30",
+      "a_year_before": {
+        "Assets": 4453284000.0,
+        "DebtCurrent": 66000000.0,
+        "Liabilities": 2935125000.0,
+        "LiabilitiesCurrent": 1524727000.0,
+        "LongTermDebt": 1407054000.0,
+        "LongTermDebtCurrent": 66000000.0,
+        "LongTermDebtFairValue": 491800000.0,
+        "LongTermDebtNoncurrent": 1341054000.0
+      },
+      "payments_due": {}
+    },
+    {
+      "index": "sp400",
+      "entry": "WS02-ACCR",
+      "month": "2023-04",
+      "key": "GME",
+      "filings": "0001326380",
+      "day": "2023-01-28",
+      "as_of": "2023-03-31",
+      "lines": {
+        "short_term_borrowings": [
+          "DebtCurrent"
+        ]
+      },
+      "company": "GameStop Corp.",
+      "on_the_day": {
+        "Assets": 3113400000.0,
+        "Liabilities": 1791100000.0,
+        "LiabilitiesCurrent": 1339100000.0,
+        "LongTermDebt": 39500000.0,
+        "LongTermDebtCurrent": 10800000.0,
+        "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths": 10800000.0,
+        "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour": 6900000.0,
+        "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree": 10900000.0,
+        "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo": 10900000.0,
+        "LongTermNotesPayable": 28700000.0
+      },
+      "day_a_year_before": "2022-01-29",
+      "a_year_before": {
+        "Assets": 3499300000.0,
+        "DebtCurrent": 4100000.0,
+        "Liabilities": 1896800000.0,
+        "LiabilitiesCurrent": 1354700000.0,
+        "LinesOfCreditCurrent": 0.0,
+        "LongTermDebt": 44600000.0,
+        "LongTermDebtCurrent": 4100000.0,
+        "LongTermDebtNoncurrent": 40500000.0,
+        "LongTermNotesPayable": 40500000.0
+      },
+      "payments_due": {
+        "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths": 10800000.0,
+        "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour": 6900000.0,
+        "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree": 10900000.0,
+        "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo": 10900000.0
+      }
+    },
+    {
+      "index": "sp400",
+      "entry": "WS02-ACCR",
+      "month": "2022-03",
+      "key": "WOR",
+      "filings": "0000108516",
+      "day": "2021-11-30",
+      "as_of": "2022-02-28",
+      "lines": {
+        "short_term_borrowings": [
+          "DebtCurrent"
+        ]
+      },
+      "company": "WORTHINGTON ENTERPRISES, INC",
+      "on_the_day": {
+        "Assets": 3517632000.0,
+        "Liabilities": 1884541000.0,
+        "LiabilitiesCurrent": 820158000.0,
+        "LongTermDebtCurrent": 280000.0,
+        "LongTermDebtNoncurrent": 701892000.0
+      },
+      "day_a_year_before": "2020-11-30",
+      "a_year_before": {
+        "Assets": 3027385000.0,
+        "Liabilities": 1596914000.0,
+        "LiabilitiesCurrent": 557174000.0,
+        "LongTermDebtCurrent": 160000.0,
+        "LongTermDebtNoncurrent": 707340000.0
+      },
+      "payments_due": {}
+    },
+    {
+      "index": "sp400",
+      "entry": "WS02-ACCR",
+      "month": "2023-12",
+      "key": "GTLS",
+      "filings": "0000892553",
+      "day": "2023-09-30",
+      "as_of": "2023-11-30",
+      "lines": {
+        "short_term_borrowings": [
+          "ConvertibleNotesPayableCurrent"
+        ]
+      },
+      "company": "CHART INDUSTRIES, INC.",
+      "on_the_day": {
+        "Assets": 9020200000.0,
+        "DebtInstrumentUnamortizedDiscount": 27700000.0,
+        "DebtLongtermAndShorttermCombinedAmount": 4077000000.0,
+        "Liabilities": 6262700000.0,
+        "LiabilitiesCurrent": 1802800000.0,
+        "LongTermDebtCurrent": 277100000.0,
+        "LongTermDebtNoncurrent": 3799900000.0,
+        "UnamortizedDebtIssuanceExpense": 34000000.0
+      },
+      "day_a_year_before": "2022-09-30",
+      "a_year_before": {
+        "Assets": 3069200000.0,
+        "ConvertibleNotesPayableCurrent": 256700000.0,
+        "DebtLongtermAndShorttermCombinedAmount": 837500000.0,
+        "Liabilities": 1443300000.0,
+        "LiabilitiesCurrent": 754900000.0,
+        "LongTermDebtCurrent": 256700000.0,
+        "LongTermDebtNoncurrent": 580800000.0
+      },
+      "payments_due": {}
+    }
+  ]
+}
