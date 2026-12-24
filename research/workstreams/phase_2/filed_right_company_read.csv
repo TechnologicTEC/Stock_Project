@@ -1,0 +1,2 @@
+case,index,key,as_of,filings,form,filed,accession,evidence
+name: differs,sp400,ARRS,2015-12-31,0001141107,8-K12B,2016-01-04,0001193125-16-419999,"The index's name for ARRS when it was added is 'ARRIS Group', the company handed (ARRIS Group Inc). Its name when it was removed is 'Arris International', the company after the merger, whose successor notice is of 2016-01-04: after this as-of day. The month is ruled to ARRIS Group in filed_for_rulings.csv, and it is the only one that is, so no other month was read with it."

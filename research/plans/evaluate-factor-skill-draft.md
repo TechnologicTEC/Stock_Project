@@ -241,12 +241,43 @@ research.lab.filed_figures.ITEMS.
 **A blank is not a zero.** A figure is blank when its period ended over 200 days
 before the as-of day; ask for less with max_age. A blank "no buyback line" may be
 read as zero only if the registered definition says so, and only where
-may_be_zero is True: the company's operating_cash_flow is there, and by that day
-nothing but zero had been filed for the line in its twelve months. The zero is for
-that cash flow's period_end. To take one item from another, use only names whose
-two period_end are the same day. Revenue alone falls back to the last full year,
+may_be_zero is True: the company's operating_cash_flow is there, and by that day nothing but zero had been filed for the
+line, under any tag on the lab's lists, in its twelve months (for a balance, up to 374 days back). The zero is for
+that cash flow's period_end. Revenue alone falls back to the last full year,
 up to 400 days old, marked stands_in. Banks and property companies have no gross
 profit and no current assets: the definition says what the entry does with them.
+
+**What `may_be_zero` means.** That nothing but zero was filed under this item's tags or any other tag for the same line
+(research.lab.filed_other_tags), a balance being looked for up to 374 days back. It does not mean that the company has none.
+The lists are not complete: it may have filed the line under a tag outside them. So it is given only for the 16 items of which a company can truly have none, and
+is False for every other: buybacks, dividends_paid, shares_sold, debt_raised, debt_repaid;
+long_term_debt, debt_due_in_a_year, short_term_borrowings, current_debt_all,
+long_term_debt_total; short_term_investments, minority_interest, preferred_stock,
+goodwill, inventory, research_and_development. Where all five debt items are blank but an
+interest cost above zero was filed in the same twelve months, none of the five may be zero.
+
+**The year before**, the column `before`, is the figure first filed for that period; a later version is never used.
+Where the period had been filed again, by the as-of day, at a value over 10% from the first, it is blank. It can still
+be another business's: after a merger in which the other side counts as the buyer, a balance at a quarter's end is
+seldom filed again. It is there less often than the figure, so an entry on a change over a year gives the coverage of
+`before`, by year. Share counts are not blanked so: a second value is most often a split's, which the lab puts in itself.
+
+**As first filed.** Every figure is the value first made public for its period; a later correction is never used.
+
+**Which forms are read.** 10-K, 10-Q, 20-F and 40-F, with their amendments. So a new company has nothing until its
+first quarterly or annual report.
+
+**Whose filings a name is handed.** Those of the company it was that month, by the lab's lists. JCI, CB, KNX and AVGO
+are blank in 14 member months of 2015 to 2017, where the lists had another company and its own is not on disk; ARRS has
+nothing in its first month. After a change of company not ruled carried on, the earlier one's figures stand until the
+new one reports: late, never early. A new holding company hands over its own small balance sheet until its first report
+after the merger. DISCK has no filings and no price file.
+
+**Two items together.** To take one item from another, or to divide one by another, use only names whose two
+period_end are the same day. gross_profit and assets differ in 3.4% and 2.3% of the member months that have both.
+
+**A figure blanked by a ruling** (two bases, below zero) comes with no tag and no period_end, like a line that was
+never filed. For the 16 items, may_be_zero is False for the first; for the others nothing in the row tells them apart.
 
 **Two bases.** Twelve months are the year, plus the year to date, less the same
 part of the year before. Where that earlier part had been filed again, by the
@@ -287,6 +318,26 @@ in date is used, and the row's tag says which:
 | dividends_paid | `PaymentsOfDividendsCommonStock`: to common holders. `PaymentsOfDividends`: to preferred and minority holders too |
 | short_term_investments | `ShortTermInvestments`: all of them. `MarketableSecuritiesCurrent`: securities alone. `AvailableForSaleSecuritiesDebtSecuritiesCurrent`: one class of debt security |
 | receivables | `AccountsReceivableNetCurrent`: owed by customers. `ReceivablesNetCurrent`: with loans and all else owed |
+
+Nine more have more than one tag, nearer in meaning, and the figures can still be apart:
+
+| Item | Its tags in order, and what each means |
+|---|---|
+| revenue | `Revenues`: the total. `RevenueFromContractWithCustomerExcludingAssessedTax`: from customers' contracts alone, so no rent, insurance or interest. `RevenueFromContractWithCustomerIncludingAssessedTax`: the same, with sales taxes in it. `SalesRevenueNet`: sales, the tag in use before 2018 |
+| cost_of_revenue | `CostOfRevenue`: all of it. `CostOfGoodsAndServicesSold`: of goods and services sold |
+| depreciation | `DepreciationDepletionAndAmortization`: with depletion and amortization. `DepreciationAmortizationAndAccretionNet`: net of accretion. `DepreciationAndAmortization`: without depletion |
+| shares_sold | `ProceedsFromIssuanceOfCommonStock`: common stock. `ProceedsFromIssuanceOrSaleOfEquity`: any equity, preferred stock too |
+| debt_raised | `ProceedsFromIssuanceOfLongTermDebt`: long-term debt. `ProceedsFromIssuanceOfDebt`: short-term debt too. `ProceedsFromDebtNetOfIssuanceCosts`: less what it cost to raise |
+| debt_repaid | `RepaymentsOfLongTermDebt`: long-term debt. `RepaymentsOfDebt`: short-term debt too |
+| cash | `CashAndCashEquivalentsAtCarryingValue`: cash. `CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents`: with restricted cash in it |
+| long_term_debt | `LongTermDebtNoncurrent`: without leases. `LongTermDebtAndCapitalLeaseObligations`: with finance leases in it |
+| debt_due_in_a_year | `LongTermDebtCurrent`: without leases. `LongTermDebtAndCapitalLeaseObligationsCurrent`: with finance leases in it |
+
+**An item is what the company tagged, not a definition.** One company's long_term_debt_total
+in 2017 is its mortgage notes, 40% of its debt; one's gross_profit is its homebuilding alone.
+And three items can be made from two lines where no tag has them, and the row's tag then
+names both: gross_profit (revenue less cost of revenue), liabilities (assets less equity)
+and long_term_debt (all of it less the part due in a year).
 
 An entry that uses the level of interest_expense, short_term_investments or
 receivables gives, in its findings report, the share of its values that came from each tag
@@ -708,3 +759,5 @@ to strike.
 | 3 | A feature built from counts | The review of WS-06, issue 2; the list at the end of `LOG.md`'s entry "WS-06 IS CLOSED" |
 | 1 | What "all" the tests leaves out | The same go, point 4; `hook_set.py` |
 | 7 | A run also writes its noise features' t values | The same go, point 3, on issue 12 of the review of WS-06; `noise_file.py` |
+| The table's 40 items | What `may_be_zero` means and its 16 items, the year before, as first filed, the tags of the other nine items and the figures made from two lines, the forms read, whose filings, dividing, a figure blanked by a ruling | The red team's review of the filed figures, Section 5, points 1 to 8, and the decisions on it that day; `filed-figures-design.md`, rules 14 to 16 |
+| "A blank is not a zero", "What `may_be_zero` means" | Any other tag for the same line, a balance up to 374 days back, the lists not complete | The check of WS-02 before its first run, issues 1 and 2, and the decisions on it that day; the same design, rules 17 and 19 |

@@ -1,11 +1,161 @@
-# Research hand-over: what a Phase 2 workstream starts from
+# Research hand-over: the filed figures are done, and what a workstream starts from
 
-Written 24 Dec 2026, from 12:25pm NZ (from the clock), by the lead, once the
-combination entry was built. **It is written for WS-02, quality, the next workstream: its
-own section is the last one**, and the rest holds for any workstream. It replaces the
-hand-over before it. The standing rules are `research/RULES.md`; the
+Brought up to date 24 Dec 2026, from 8:51pm NZ (from the clock), by the lead, on branch
+`lead/filed-figures-review`. **The filed figures are made again and checked; what is left is their pull
+request, and then WS-02.** The next section says what was decided and what came out. After it comes what
+holds for any workstream, and last the
+section on WS-02, quality. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
+
+## The filed figures: what was decided and what came out
+
+**In one line**: rules 14 to 19 are in the tables of 24 Dec 2026, 7:32pm NZ; every check and the baseline
+pass; no item loses over 5% of its figures or of its years before; the branch waits for its pull request.
+
+**The tables and the code go together.** The files in the data folder are the new ones, and a branch
+that has not merged this one holds the old record: the lab refuses it the tables by their hash. The
+old files are beside them as `_run3`.
+
+Where things are: worktree `.claude/worktrees/filed-figures-review`. The review is
+`research/reviews/filed_figures_review.md`, and its files are not edited. The rules in words are
+`research/plans/filed-figures-design.md`, rules 14 to 19, and `filed-figures-items.md`, Sections 7 and 8.
+The results, by item, are `research/reports/02b-filed-figures.md`, Section 7.
+
+### The decisions, word for word
+
+**On the review of the filed figures** (the owner, 24 Dec 2026):
+
+> Work in the existing worktree of branch lead/filed-figures-review; its session is finished. Leave
+> WS-02's branch alone. Write neutrally, with no names. No data is pulled, no entry is run and no new
+> return is read. The review's own files are not edited.
+>
+> Decisions on the review. Tests first, each seen to fail, with a control beside it. Commit each rule
+> before its data is read.
+>
+> 1. Issue 4. may_be_zero is given only for items where a company can truly have none: buybacks,
+>    dividends_paid, shares_sold, debt_raised, debt_repaid, the debt items, short_term_investments,
+>    minority_interest, preferred_stock, goodwill, inventory and research_and_development. For every other
+>    item it is False. And where all the debt items are blank but an interest cost above zero was filed in
+>    the same twelve months, none of them may be zero.
+> 2. Issue 3. The figure a year before is blank where that period was filed again, by the view's day, at a
+>    value over 10% from the first, measured as rule 10 measures it. It holds for balances and for twelve
+>    months. A later filing never blanks an earlier day.
+> 3. Issue 1. SKYD and ARRS get their own company's filings where they are on disk. JCI, CB, KNX and AVGO
+>    are blank in the months listed, and JCI's market cap is blank there in market_caps too. The universe
+>    table and the controls are not changed: a known limit. No pull is made.
+> 4. Issue 2: right_company becomes one of the tables' standing checks, and the plant of another company
+>    must now be caught. Issue 8: check 1 compares the figure a year before. Issue 6: the code stands, and
+>    the words are corrected. Issue 10: DISCK is a known limit, since it has no price file. Issues 5, 7, 9,
+>    11 and 12: the words, as the review asks. All eight points of Section 5 go in the skill.
+> 5. Before you rename or remake any table, STOP and ask me whether the check of WS-02 has finished. It
+>    reads the same files.
+> 6. Then remake the tables, run every check and the baseline, and the review's own reader with these rules
+>    added in a new file. Give, by item, how many member months each decision blanks. Bring me any item that
+>    loses over 5% of its member months, any check that fails, and nothing smaller.
+> 7. For the records: add to RULES.md the rule WS-02's hand-over gives word for word on yearly definitions,
+>    and that NOA and INVCH are WS-02's and not WS-07's.
+>
+> Update report 02b, the design, the skill, the hand-over and the log. The hand-over says what WS-02 does
+> next: merge main, run features_match, names_with_four and enough_values again with the earlier files
+> renamed, and change no registered word. Commit, then give me the push command and the pull request's title
+> and description. Stop.
+
+**The four additions, on the check of WS-02** (the owner, later that day):
+
+> Not A yet: there is more to build before the tables are remade. Commit the control's result first.
+>
+> The check of WS-02 has finished. Its report is research/reviews/ws_02/pre_run_check.md on branch
+> research/ws-02-quality at 37e7b80, with zero_readings.py beside it. Read them with git show, and leave that
+> branch as it is. No session is reading the tables.
+>
+> Your three readings stand. The merger cases the year-before rule can't catch are a known limit: give their
+> count and name the ones known.
+>
+> Four additions, on the same terms: tests first, and each rule or list committed before its data is counted.
+>
+> 1. Its issue 1, by its second way. A figure other than zero filed under another tag for the same line leaves
+>    the mark, so the blank may not be zero. Use the check's lists of tags, totals of debt included. Do the
+>    same for every other item on the list of items that may be zero, so that the tables are remade once:
+>    search SEC's facts by plain words, settle each tag by its meaning, and commit the lists.
+> 2. AvailableForSaleSecuritiesCurrent may be read as a figure of short_term_investments, as its last tag, if
+>    it passes a test: where it and MarketableSecuritiesCurrent are filed for the same day, they differ by over
+>    1% in no more than 10% of cases, over at least 30 companies. If it fails, or there are too few, it only
+>    leaves the mark.
+> 3. Its issue 2. For a balance, the mark also counts a figure other than zero for a day up to 374 days before,
+>    so that last year's balance is seen. A 52-week year and a calendar year are then treated alike.
+> 4. The interest-cost rule already decided stays, since no list of tags is complete.
+>
+> The rule that brings me an item losing over 5% of its member months is about figures. For zeros held back,
+> give the count by item and index, and bring me nothing for its size alone. In the hand-over, WS-02's next steps
+> also include running the check's own comparison again on the new tables.
+>
+> Once these are built and committed, you have my yes: rename the old files, remake the tables, and finish as you
+> were told. You need not ask again.
+
+**The lead's three readings, which stand**:
+
+1. **Twelve months added up from three filings.** On each day a piece is filed again, the total is added up again
+   from the newest filing of every piece and held to the total first made. One piece moving over 10% is not
+   enough by itself. A figure made from two others is held in the same way.
+2. **Share counts are left out of the year-before rule.** The decision names balances and twelve months, and a
+   count filed again is most often a split, which the lab puts in itself. How many it would have blanked is counted
+   (check 1, `share count filed again`).
+3. **ARRS is blank for its one month.** Its own company's filing list is on disk and its facts file is not.
+
+**While the tables were made and checked** (the owner, that evening):
+
+- The tags added to the check's own lists stand. The hook's 311 seconds is noted, and nothing is done about it now.
+- On check 6's one case, ARRS: "Record it as read. I add this one case with its filing, rerun check 6, then carry on in
+  order".
+- On check 1's one figure, Papa John's:
+
+> A: record the Papa John's figure as read for checks 1 and 7, test first, run check 1 again and carry on. Write the point
+> into rule 15: of two filings on one day, the one SEC accepted later is the newest.
+>
+> For the checks still to come, you need not stop for a case like this if all of these hold:
+> - the lab does what the written rule says, or the words leave a gap and the lab's reading is the natural one;
+> - the filing that shows it is on disk and is named;
+> - it is a single figure or a single name, not a kind of case that comes back;
+> - all such cases together touch no more than 10 member months.
+>
+> Record each one by itself, never by loosening a check, and list them all in your final message.
+>
+> Stop and bring it to me for anything else: a wrong figure in the tables, anything known too early, the same cause in more
+> than one company, or an item that loses over 5%.
+
+### What came out
+
+All in `research/workstreams/phase_2/results/`. The commits: `4a158e6` to `9bc2092` the rules and their build; `4aa7e50` the
+count and the skill's words; `4df5ab2` the renames; `dfa9591` the tables; `950fd58` and `763f2f4` the two cases read; `cc5144c`
+checks 1 and 5 and the baseline; and the commit that holds this hand-over, with check 7, the count and the words.
+
+| Check | Result | File |
+|---|---|---|
+| 1, a second way | Passes: 3,654,120 compared, 3 read one by one, none unexplained | `filed_check_two_ways.json` |
+| 2, `one.pit` | Passes: 224,034 compared, none unexplained | `filed_check_engine.json` |
+| 3, the filings | The same as each time before | `filed_check_filings.json` |
+| 4, no lookahead | Passes: 20,205,293 rows, none different | `filed_check_no_lookahead.json` |
+| 5, the extremes | The same ten as before, each right as filed or a known limit | `filed_check_extremes.json` |
+| 6, whose filings | Passes: 0 unread, 18 of 18 as ruled, the plant seen in 8 of 8 | `filed_check_right_company.json` |
+| 7, the second reader | Passes: 4,773,880 cells, 3 differ, all read one by one | `filed_second_compare.json` |
+| The baseline | Passes its rule: 2,904 of 2,905 equal | `review_24_dec_compare.json` |
+| What each decision takes | The most is 2.24%, income tax's year before in the S&P 500; nothing not put down to a decision | `filed_decisions_count.json` |
+
+**Read one by one and let through: two cases, 4 member months.** ARRS on 31 Dec 2015 (check 6) and Papa John's operating income a
+year before, May to July 2020 (checks 1 and 7). Report 02b, Section 7, has each with its filing.
+
+### If the tables are ever made again
+
+- Rename the files first, and commit the renames; every script refuses to write over one. Checks 2, 3 and 4 run side by side
+  (3 min 40 s); 6 takes 1 min 45 s; 1, 5 and 7 each run alone, with nothing beside them (7, 6 and 12 minutes: this PC has 15 GB).
+  The baseline runs from a fresh worktree at the commit, as its own text says.
+- **The second reader's author must stay blind.** Its worth is that whoever writes it has not opened the lab's code for the rules.
+  Extend it with a helper told so, and tell it which files are barred: `filed_figures.py`, `features/filed.py`, `feature_tables.py`,
+  the scripts of `phase_2/`, the lab's tests of them and the skill. `filed_other_tags.py` holds names alone and may be read.
+- **This worktree holds data that git does not.** `research/data/reviews/filed_figures/` and `filed_ruled/` are what the helper handed
+  on the old tables and on the new ones. The count can only be made again with both. Do not remove or clean the worktree without the
+  owner's word.
 
 **GATE 1 PASSED on 22 Dec 2026.** His words (registry `phase-1.yaml`,
 `gate_1`):
@@ -27,9 +177,9 @@ the eight Tier B entries 4% to 16%; at 0.05 it is 35% to 81% and 17% to 69% (the
 review, issue 1; the program's middle figures are in
 `research/reports/02a-what-the-bars-miss.md`).
 
-**WS-02, quality, is next** (project decision, 24 Dec 2026). It starts once branch
-`lead/combination-entry` is on `main`. If you are the session of any other workstream,
-stop and ask the owner.
+**WS-02, quality, is next** (project decision, 24 Dec 2026). It is registered, built and
+checked, and waits for the new tables of filed figures to reach `main`. If you are the session of any
+other workstream, stop and ask the owner.
 
 Phase 1 is one commit on `main`. The commits of Phase 1 that the records name
 by their short hash are on the lead's PC only, under a local tag that is never
@@ -226,7 +376,16 @@ If your result leans on one of these, say so in your findings report, under
   known limit, settled only if it ever touches a member month.
 - Visa's ruling cell in `share_class_rulings.csv` keeps its old words, with a
   dated note that the code uses the company's own as-converted total.
-- **The filed figures** (the owner, 24 Dec 2026; sizes in report 02b, Sections 5 and 6):
+- **The filed figures** (the owner, 24 Dec 2026; sizes in report 02b, Sections 5, 6 and 7):
+  - a figure a year before can be another business's after a merger in which the other side counts as the
+    buyer. For the five names known (JCI, KNX, CHFC, HR, COLB) it still stands in 47 of 57 member months;
+    CBS and Viacom in 2020 is a milder form. An entry on a change over a year gives the coverage of `before`;
+  - `may_be_zero` rests on lists of tags that are not complete: a line filed under a tag outside them can
+    still be read as zero. Tags that fewer than five companies filed were not read;
+  - JCI, CB, KNX, AVGO and ARRS are blank in 15 member months of 2015 to 2017, where the right company's
+    facts are not on disk. The universe table and the controls keep the company they had there;
+  - DISCK has no filings and no price file;
+  - an item is what the company tagged, not a definition;
   - a report can give a figure a thousand or a million times too large or too small, and
     nothing blanks it: 0.16% of member months at most in any item, where it can be shown.
     An entry that uses a change in the filed share count says in its registered definition
@@ -315,8 +474,8 @@ against 247 with them, inside the ordinary swing between runs.
 it passed on 23 Dec 2026. The baseline does not call the harness. For a change to
 `engine/`, the pattern is `baseline_engine_words_rerun.py` and its compare.
 
-**The latest baseline is `combination_24_dec_...`**, on today's pin, at `f114df4`
-(`baseline_combination_rerun.py` and its compare; 30 seconds). Hold the next one to it.
+**The latest baseline is `review_24_dec_...`**, on today's pin, at `763f2f4`
+(`baseline_review_rerun.py` and its compare; 30 seconds). Hold the next one to it.
 
 **Merging `main` into a branch, where `main` brings a workstream's reports and the log
 conflicts.** The hook then runs before the merge is a commit, and the registry check
@@ -420,27 +579,42 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 
 ## What comes next
 
-1. **The filed figures are done: built, ruled on twice, checked.** Report 02b
-   (`research/reports/02b-filed-figures.md`). They are on `main` and an entry may use
-   them. Nothing on them waits for a ruling. What is left wrong is written down as known
-   limits (above).
-   - **If the table is ever made again**: rename the four table files, the record and each
-     check's result to the next `_run`, and commit that; then `filed_figures_make.py`, the
-     five checks and the baseline. The tables take 1 min 15 s; checks 2, 3 and 4 together
-     3 min 30 s; check 1 seven minutes and check 5 six and a half, one after the other,
-     for want of memory.
+1. **The filed figures are made again** and wait for their pull request, from branch
+   `lead/filed-figures-review`. The record on `main` until then is of the tables before.
+   **No entry runs on those.**
 2. **WS-06 is closed.** The lead's check of its branch and of its findings report is
    made, its pull request is merged, and the list it left for the lead is done (24 Dec
    2026). **The FDR step waits** until the program's entries are all in (project
    decision, 24 Dec 2026). Its reports were written before a blank by-sector row gave
    its reason, and before a run saved its noise t values. They stay as they are.
 3. **The combination entry is built** (24 Dec 2026), with the S&P 400 report's first table,
-   the noise t values and the hook's choice of tests. All of it is on branch
-   `lead/combination-entry`: the owner pushes it, opens its pull request and merges it.
-4. **Then WS-02**, by the section below. Its starter prompt is at the end.
+   the noise t values and the hook's choice of tests. All of it is on `main`.
+4. **Then WS-02's steps**, in its section below, once the new tables are on `main`.
 5. **Waiting for the owner's word**: how the registry check reads an unfinished merge.
 
 ## WS-02, quality: the next workstream
+
+**Where it stands** (24 Dec 2026, branch `research/ws-02-quality` at `37e7b80`; its own hand-over is
+`research/workstreams/ws_02/HANDOFF.md` there). Seven entries and `WS02-ALL` are registered in one commit and
+built, and nothing has been through the harness. The program's count of tests is then 62. A second session checked
+them before the first run: `research/reviews/ws_02/pre_run_check.md`. It found the features to be what the registry says, and one
+fault that matters in the lab's `may_be_zero`, which the new tables put right.
+
+**What it does next**, once the branch with the new tables is on `main`:
+1. Merge `main` into its branch.
+2. Rename the earlier result files (`_run1`) of `features_match`, `names_with_four` and `enough_values`, both indexes,
+   commit that, and run the three again.
+3. Run the check's own comparison again on the new tables (`research/reviews/ws_02/compare.py`, both indexes, its earlier results
+   renamed), and `zero_readings.py`, which should find next to nothing left under the tags it looks for.
+4. **Change no registered word.** The registry reads a zero "only where the lab says it may be", so the new tables change values
+   and not definitions. A value that had a zero held back is blank.
+5. Give the new coverage to the owner, WS02-NOA's and WS02-ACCR's above all, before the first entry runs.
+
+**What it will find changed**, in the S&P 500 and S&P 400 (report 02b, Section 7): of the blanks it could read as zero,
+long_term_debt lost 72% and 75%, short_term_borrowings 53% and 41%, minority_interest 11% and 8%, short_term_investments 10%
+and 7%, preferred_stock 5% and 2%. Figures lost next to nothing.
+
+The rest of this section is what WS-02 started from. Its shares are of the new tables.
 
 Branch `research/ws-02-quality`, worktree `.claude/worktrees/ws-02-quality`, folders
 `ws_02`, seeds 2,000,001 to 2,999,999, ids `WS02-...`. Its ideas are in `PROGRAM.md`
@@ -455,9 +629,9 @@ Everything below is ready made and needs no request. The run script asks for
 
 | Idea | Items | Member months with every input, S&P 500 / S&P 400 |
 |---|---|---|
-| Return on equity | net_income, equity | 97.7% / 96.4% |
+| Return on equity | net_income, equity | 97.6% / 96.4% |
 | Accruals | net_income, operating_cash_flow, assets | 93.8% / 92.4% |
-| Gross profit over assets | gross_profit, assets | 53.9% / 54.3%; in 2016 44.9% / 49.2%, in 2024 59.6% / 59.9% |
+| Gross profit over assets | gross_profit, assets | 53.9% / 54.3%; in 2016 44.7% / 49.2%, in 2024 59.6% / 59.9% |
 | Piotroski's score, this year's inputs alone | net_income, operating_cash_flow, assets, long_term_debt, current_assets, current_liabilities, gross_profit, revenue, a share count | 39.0% / 34.3% |
 | Operating profitability with overheads | gross_profit, overheads | gross_profit alone 53.7% / 54.2%, overheads alone 53.2% / 47.4%; the two together are not counted |
 
@@ -537,11 +711,10 @@ The skill has the template and the words ("The combination entry, WSXX-ALL").
 6. Run the entries one at a time, each index's files committed before the next.
 7. Run `WS02-ALL` last. After step 6 has begun nobody leaves the list, whatever it shows.
 
-### The starter prompt
+Steps 1 to 4 are done; step 4 is done again on the new tables ("Where it stands", above).
 
-> You are the session for WS-02: Profitability and quality. Follow research/RULES.md.
-> Your prompt is research/PROGRAM.md Section 11.2 with 02 for XX. Read
-> research/HANDOFF.md whole, its section on WS-02 above all. First bring the owner a list:
-> each candidate's exact definition, its tier from Chen and Zimmermann's list, its coverage
-> in both indexes, what it does with banks, and which entries are close to a row already
-> seen. Register nothing before the answer.
+### WS-02's starter prompt, for when the new tables are on `main`
+
+> You are the session for WS-02: Profitability and quality. Follow research/RULES.md. Read research/HANDOFF.md, its section on
+> WS-02 above all, and research/workstreams/ws_02/HANDOFF.md with the last entry of its LOG.md. Do the five steps under "What it
+> does next" and bring me the new coverage. Run no entry before my answer. No push.

@@ -1,103 +1,103 @@
 {
   "what": "the figures built from the filings public by each day of a sample, held to the finished table",
-  "the_method": "\nCHECK 4 OF THE FILED FIGURES: NO LOOKAHEAD (the owner, 24 Dec 2026): \"on a sample of days, build the figures from only the filings\npublic by then. They equal the finished table's.\" The method and the pass rule are this text, committed before the new table is made. NO\nRETURN IS READ, NO CALL IS MADE.\n\nTHE SAMPLE. In each index one scoring day from each of the nine years 2016 to 2024, drawn by SEED from the 101 months, the two indexes\napart; and on each of those days EVERY set of filings that stands for a member that month.\n\nBUILT AGAIN. A company's facts are cut, before anything is made of them, to those of filings public by the day: the later of the filing\nday and SEC's acceptance day in New York, worked out here and not by the table's code. The lab's maker is run on what is left\n(research.lab.filed_figures.table_rows), so nothing filed later can have reached it.\n\nCOMPARED.\n  rows      what was built is held to the finished table's rows for those filings dated on or before the day: the same rows, in the same\n            order, every field of every one, the blanks and the marks too. What a feature is handed is worked out from those rows and\n            no others (view.table cuts the table at the day)\n  handed    to show that, on the first day drawn in each index the 40 items are read through the lab's own view twice, from the finished\n            table and from the one built again: every column of every name is the same\nA CONTROL FOR EACH: wherever the finished table holds a row dated after the day, the comparison is made once more with one such row dated on\nthe day, as a table that looked ahead would have it. It must be seen every time.\n\nTHE PASS RULE: no row differs, no figure handed differs, every control is seen, and on every day some filings were left out (or the check\ntested nothing). A failure is brought to the owner; neither the rule nor the sample is changed for it.\n\nRUN AGAIN that day on the table made after his ruling on a figure below zero: the same rule and the same sample. The run before is _run1.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_check_no_lookahead\n",
+  "the_method": "\nCHECK 4 OF THE FILED FIGURES: NO LOOKAHEAD (the owner, 24 Dec 2026): \"on a sample of days, build the figures from only the filings\npublic by then. They equal the finished table's.\" The method and the pass rule are this text, committed before the new table is made. NO\nRETURN IS READ, NO CALL IS MADE.\n\nTHE SAMPLE. In each index one scoring day from each of the nine years 2016 to 2024, drawn by SEED from the 101 months, the two indexes\napart; and on each of those days EVERY set of filings that stands for a member that month.\n\nBUILT AGAIN. A company's facts are cut, before anything is made of them, to those of filings public by the day: the later of the filing\nday and SEC's acceptance day in New York, worked out here and not by the table's code. The lab's maker is run on what is left\n(research.lab.filed_figures.table_rows), so nothing filed later can have reached it.\n\nCOMPARED.\n  rows      what was built is held to the finished table's rows for those filings dated on or before the day: the same rows, in the same\n            order, every field of every one, the blanks and the marks too. What a feature is handed is worked out from those rows and\n            no others (view.table cuts the table at the day)\n  handed    to show that, on the first day drawn in each index the 40 items are read through the lab's own view twice, from the finished\n            table and from the one built again: every column of every name is the same\nA CONTROL FOR EACH: wherever the finished table holds a row dated after the day, the comparison is made once more with one such row dated on\nthe day, as a table that looked ahead would have it. It must be seen every time.\n\nTHE PASS RULE: no row differs, no figure handed differs, every control is seen, and on every day some filings were left out (or the check\ntested nothing). A failure is brought to the owner; neither the rule nor the sample is changed for it.\n\nRUN AGAIN that day on the table made after his ruling on a figure below zero: the same rule and the same sample. The run before is _run1.\nRUN A THIRD TIME after the decisions on the red team's review: the same rule and sample. The days on which a figure's period was filed again,\nand the interest costs, are rows like any other, so they are held too: one dated before its later filing was public would be seen here. The run\nbefore is _run2.\nWHAT IT CANNOT SEE, as the review showed: whose filings a month is handed (check 6), and a maker that leaves out SEC's acceptance days, unless a\nday drawn falls between a report's filing and its acceptance. None does. A unit test holds that.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_check_no_lookahead\n",
   "no_return_read": true,
   "seed": 24122026,
   "passes": true,
   "days": {
     "sp500 2016-03-31": {
       "sets of filings": 499,
-      "rows built": 779384,
+      "rows built": 837651,
       "filings left out": 35110
     },
     "sp500 2017-03-31": {
       "sets of filings": 500,
-      "rows built": 890705,
+      "rows built": 957226,
       "filings left out": 33882
     },
     "sp500 2017-12-29": {
       "sets of filings": 500,
-      "rows built": 964460,
+      "rows built": 1035894,
       "filings left out": 32624
     },
     "sp500 2019-01-31": {
       "sets of filings": 499,
-      "rows built": 1079462,
+      "rows built": 1158256,
       "filings left out": 30959
     },
     "sp500 2020-10-30": {
       "sets of filings": 499,
-      "rows built": 1285880,
+      "rows built": 1377928,
       "filings left out": 27407
     },
     "sp500 2021-04-30": {
       "sets of filings": 499,
-      "rows built": 1347522,
+      "rows built": 1443180,
       "filings left out": 26510
     },
     "sp500 2022-08-31": {
       "sets of filings": 498,
-      "rows built": 1500364,
+      "rows built": 1605254,
       "filings left out": 23883
     },
     "sp500 2023-07-31": {
       "sets of filings": 500,
-      "rows built": 1609725,
+      "rows built": 1720968,
       "filings left out": 22272
     },
     "sp500 2024-03-28": {
       "sets of filings": 500,
-      "rows built": 1683191,
+      "rows built": 1799455,
       "filings left out": 20958
     },
     "sp400 2016-01-29": {
       "sets of filings": 397,
-      "rows built": 506007,
+      "rows built": 543780,
       "filings left out": 14297
     },
     "sp400 2017-06-30": {
       "sets of filings": 397,
-      "rows built": 623733,
+      "rows built": 670513,
       "filings left out": 13018
     },
     "sp400 2018-07-31": {
       "sets of filings": 397,
-      "rows built": 706338,
+      "rows built": 759026,
       "filings left out": 11946
     },
     "sp400 2019-07-31": {
       "sets of filings": 397,
-      "rows built": 792008,
+      "rows built": 851463,
       "filings left out": 10988
     },
     "sp400 2020-01-31": {
       "sets of filings": 397,
-      "rows built": 830314,
+      "rows built": 892406,
       "filings left out": 10925
     },
     "sp400 2021-05-28": {
       "sets of filings": 397,
-      "rows built": 937579,
+      "rows built": 1007522,
       "filings left out": 8764
     },
     "sp400 2022-11-30": {
       "sets of filings": 398,
-      "rows built": 1050882,
+      "rows built": 1128627,
       "filings left out": 6780
     },
     "sp400 2023-08-31": {
       "sets of filings": 398,
-      "rows built": 1114958,
+      "rows built": 1196427,
       "filings left out": 5683
     },
     "sp400 2024-02-29": {
       "sets of filings": 398,
-      "rows built": 1136865,
+      "rows built": 1219717,
       "filings left out": 4991
     }
   },
   "sets_and_days_compared": 8070,
-  "rows_compared": 18839377,
+  "rows_compared": 20205293,
   "sets_and_days_that_differ": 0,
   "rows_that_differ": 0,
   "the_differing": [],

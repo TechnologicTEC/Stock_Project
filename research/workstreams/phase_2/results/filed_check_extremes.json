@@ -1,8 +1,8 @@
 {
   "what": "the most extreme figures handed, over assets; the ten strangest with what stands behind each",
-  "the_method": "\nCHECK 5 OF THE FILED FIGURES: WHAT IS STILL EXTREME (the owner, 24 Dec 2026): \"list, by item, the largest and smallest values over\nassets, and read the ten strangest against their filings.\" The method and the rule are this text, committed before the new table is made. NO\nRETURN IS READ, NO CALL IS MADE.\n\nTHE VALUES. Every figure a feature is handed by default in the member months of January 2016 to May 2024, both indexes, through the\nlab's own view (share counts as filed, before splits), OVER THE ASSETS HANDED FOR THE SAME NAME THAT DAY, where those are above zero.\nAssets themselves are taken over the assets of a year before (`before`). A share count over dollars has no meaning as a size; it is\nlisted all the same, since a count a thousand times too large stands out there too.\n\nTHE LIST. By item, the MANY largest and the MANY smallest, each company (set of filings) once, at its most extreme month.\n\nTHE TEN STRANGEST, chosen by this and not by eye. For each item, over its member months in both indexes, m is the median and lo and hi\nthe 1st and 99th percentiles. A figure's strangeness is how far it lies beyond hi, in units of hi - m, or below lo, in units of m - lo\n(in units of hi - lo where one of those is zero). The ten with the most, in order; a company once, at its strangest figure, and an item\ntwice at most, so that one heavy-tailed item or one company with wrong assets does not fill the list. The assets a figure is over are\nread with it, since either can be the odd one.\n\nREAD. For each of the ten: every filing's own data for that line and each period the figure was made of, and for the assets, as SEC holds\nit (value, period, filing, form, day), with the day it became public; and the filing's printed page where it is on disk. Nothing is\nfetched: a page that is not on disk is said not to have been read. Each is then called, with the line that shows it:\n  right        the filing gives that value for that line and that period, and what stands around it fits: another filing, or another\n               line of the same one\n  wrong        a filing shows that the value was mistyped, at another scale, for another period or on another basis\n  not settled  what is on disk cannot say\n\nWHAT FOLLOWS. A wrong figure that a rule or a known limit already covers is counted under it. A WRONG FIGURE THAT NO RULE COVERS IS BROUGHT TO\nTHE OWNER, and the work stops there: no rule is made or changed for it here. It is a reading, not a proof: ten figures of over a\nmillion say what kind of fault is left, and not how many.\n\nRUN AGAIN on 24 Dec 2026, the last round, after his rulings on what the first run found (results/filed_check_extremes_run1.json): a\nfigure below zero in a line that can never be is blank; a figure at another scale, and a new holding company's own balance sheet before\nits merger, are known limits. The same method and choice. What is brought to him from this run was written down before it\n(filed-figures-items.md, Section 6): a kind of wrong figure that touches more than 1% of an index's member months in any one item. The\nrest is a known limit.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_check_extremes\n",
+  "the_method": "\nCHECK 5 OF THE FILED FIGURES: WHAT IS STILL EXTREME (the owner, 24 Dec 2026): \"list, by item, the largest and smallest values over\nassets, and read the ten strangest against their filings.\" The method and the rule are this text, committed before the new table is made. NO\nRETURN IS READ, NO CALL IS MADE.\n\nTHE VALUES. Every figure a feature is handed by default in the member months of January 2016 to May 2024, both indexes, through the\nlab's own view (share counts as filed, before splits), OVER THE ASSETS HANDED FOR THE SAME NAME THAT DAY, where those are above zero.\nAssets themselves are taken over the assets of a year before (`before`). A share count over dollars has no meaning as a size; it is\nlisted all the same, since a count a thousand times too large stands out there too.\n\nTHE LIST. By item, the MANY largest and the MANY smallest, each company (set of filings) once, at its most extreme month.\n\nTHE TEN STRANGEST, chosen by this and not by eye. For each item, over its member months in both indexes, m is the median and lo and hi\nthe 1st and 99th percentiles. A figure's strangeness is how far it lies beyond hi, in units of hi - m, or below lo, in units of m - lo\n(in units of hi - lo where one of those is zero). The ten with the most, in order; a company once, at its strangest figure, and an item\ntwice at most, so that one heavy-tailed item or one company with wrong assets does not fill the list. The assets a figure is over are\nread with it, since either can be the odd one.\n\nREAD. For each of the ten: every filing's own data for that line and each period the figure was made of, and for the assets, as SEC holds\nit (value, period, filing, form, day), with the day it became public; and the filing's printed page where it is on disk. Nothing is\nfetched: a page that is not on disk is said not to have been read. Each is then called, with the line that shows it:\n  right        the filing gives that value for that line and that period, and what stands around it fits: another filing, or another\n               line of the same one\n  wrong        a filing shows that the value was mistyped, at another scale, for another period or on another basis\n  not settled  what is on disk cannot say\n\nWHAT FOLLOWS. A wrong figure that a rule or a known limit already covers is counted under it. A WRONG FIGURE THAT NO RULE COVERS IS BROUGHT TO\nTHE OWNER, and the work stops there: no rule is made or changed for it here. It is a reading, not a proof: ten figures of over a\nmillion say what kind of fault is left, and not how many.\n\nRUN AGAIN on 24 Dec 2026, the last round, after his rulings on what the first run found (results/filed_check_extremes_run1.json): a\nfigure below zero in a line that can never be is blank; a figure at another scale, and a new holding company's own balance sheet before\nits merger, are known limits. The same method and choice. What is brought to him from this run was written down before it\n(filed-figures-items.md, Section 6): a kind of wrong figure that touches more than 1% of an index's member months in any one item. The\nrest is a known limit.\n\nRUN A THIRD TIME that day, after the decisions on the red team's review: the same method and choice. The run before is _run2. A year before\nthat was filed again far from the first is blank now, so WestRock's and Amcor's assets of a few dollars a year before may leave the ten, and\nothers take their place. Each new one is read as above.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_check_extremes\n",
   "no_return_read": true,
-  "figures": 2453092,
+  "figures": 2452643,
   "ten_strangest": [
     {
       "month": "2016-09",
@@ -17,10 +17,10 @@
       "ratio": 2344640000.0,
       "stands_in": false,
       "index": "sp500",
-      "strangeness": 1734958659.6,
-      "1st percentile": 0.720760664011932,
-      "median": 1.0463501996084767,
-      "99th percentile": 2.397759920349483,
+      "strangeness": 1744855228.4,
+      "1st percentile": 0.7238981555424099,
+      "median": 1.0463483877689221,
+      "99th percentile": 2.3900931062290756,
       "company": "Smurfit Westrock plc",
       "filings_data": {
         "Assets": [
@@ -62,10 +62,10 @@
       "ratio": 126315384.61538461,
       "stands_in": false,
       "index": "sp500",
-      "strangeness": 93469345.6,
-      "1st percentile": 0.720760664011932,
-      "median": 1.0463501996084767,
-      "99th percentile": 2.397759920349483,
+      "strangeness": 94002514.4,
+      "1st percentile": 0.7238981555424099,
+      "median": 1.0463483877689221,
+      "99th percentile": 2.3900931062290756,
       "company": "Amcor plc",
       "filings_data": {
         "Assets": [
@@ -107,10 +107,10 @@
       "ratio": 37166.690004200755,
       "stands_in": false,
       "index": "sp400",
-      "strangeness": 500500.3,
+      "strangeness": 500844.3,
       "1st percentile": 0.0006373199375595279,
-      "median": 0.030724594554381788,
-      "99th percentile": 0.10498345993629013,
+      "median": 0.030725372188786824,
+      "99th percentile": 0.10493323122566378,
       "company": "HILL-ROM HOLDINGS, INC.",
       "filings_data": {
         "DepreciationDepletionAndAmortization": [
@@ -196,10 +196,10 @@
       "ratio": 35180.743002300616,
       "stands_in": false,
       "index": "sp500",
-      "strangeness": 323045.9,
-      "1st percentile": 0.0008134345706504756,
-      "median": 0.015805912446072188,
-      "99th percentile": 0.12470874619652242,
+      "strangeness": 323013.9,
+      "1st percentile": 0.0008134377046011618,
+      "median": 0.015803980036658956,
+      "99th percentile": 0.12471759987747086,
       "company": "YUM! BRANDS, INC.",
       "filings_data": {
         "dei:EntityCommonStockSharesOutstanding": [
@@ -243,10 +243,10 @@
       "ratio": 9100.424735440212,
       "stands_in": false,
       "index": "sp500",
-      "strangeness": 83563.5,
-      "1st percentile": 0.0008134345706504756,
-      "median": 0.015805912446072188,
-      "99th percentile": 0.12470874619652242,
+      "strangeness": 83555.2,
+      "1st percentile": 0.0008134377046011618,
+      "median": 0.015803980036658956,
+      "99th percentile": 0.12471759987747086,
       "company": "ARTHUR J. GALLAGHER & CO.",
       "filings_data": {
         "dei:EntityCommonStockSharesOutstanding": [
@@ -332,9 +332,9 @@
       "ratio": 7907.497023665489,
       "stands_in": false,
       "index": "sp500",
-      "strangeness": 65334.6,
+      "strangeness": 65334.8,
       "1st percentile": 0.0007831894627144683,
-      "median": 0.016902720982246797,
+      "median": 0.016903105884542007,
       "99th percentile": 0.13793137810204964,
       "company": "PG&E CORP",
       "filings_data": {
@@ -400,9 +400,9 @@
       "ratio": 1488.7646646511118,
       "stands_in": false,
       "index": "sp500",
-      "strangeness": 2275.6,
+      "strangeness": 2275.5,
       "1st percentile": 0.13071512358399423,
-      "median": 0.6347672624836513,
+      "median": 0.6347311985898942,
       "99th percentile": 1.2884373089355223,
       "company": "Linde plc",
       "filings_data": {
@@ -468,9 +468,9 @@
       "ratio": 460.338239895793,
       "stands_in": false,
       "index": "sp400",
-      "strangeness": 695.0,
-      "1st percentile": 0.004262851674554764,
-      "median": 0.2810408503777582,
+      "strangeness": 695.1,
+      "1st percentile": 0.004247214439940751,
+      "median": 0.2811281938335261,
       "99th percentile": 0.9420473502126637,
       "company": "ANTERO MIDSTREAM CORPORATION",
       "filings_data": {
@@ -678,8 +678,8 @@
       "index": "sp500",
       "strangeness": 19.6,
       "1st percentile": 0.0006373199375595279,
-      "median": 0.030724594554381788,
-      "99th percentile": 0.10498345993629013,
+      "median": 0.030725372188786824,
+      "99th percentile": 0.10493323122566378,
       "company": "APACHE CORP",
       "filings_data": {
         "DepreciationDepletionAndAmortization": [
@@ -874,8 +874,8 @@
       "index": "sp400",
       "strangeness": 12.7,
       "1st percentile": 0.0,
-      "median": 0.009122086976077363,
-      "99th percentile": 0.13199260429691304,
+      "median": 0.00912218747225959,
+      "99th percentile": 0.131995740030589,
       "company": "THE NEW YORK TIMES COMPANY",
       "filings_data": {
         "LongTermDebtAndCapitalLeaseObligationsCurrent": [
@@ -3686,20 +3686,6 @@
           "index": "sp500"
         },
         {
-          "month": "2018-05",
-          "key": "FTI",
-          "filings": "0001681459",
-          "item": "assets",
-          "tag": "Assets",
-          "period_end": "2017-12-31",
-          "known_on": "2018-04-02",
-          "value": 28263700000.0,
-          "over": 74100.0,
-          "ratio": 381426.45074224024,
-          "stands_in": false,
-          "index": "sp500"
-        },
-        {
           "month": "2016-12",
           "key": "LIVN",
           "filings": "0001639691",
@@ -3712,6 +3698,20 @@
           "ratio": 32854.73684210526,
           "stands_in": false,
           "index": "sp400"
+        },
+        {
+          "month": "2019-12",
+          "key": "LIN",
+          "filings": "0001707925+0000884905 to 2018-10-30",
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2019-09-30",
+          "known_on": "2019-11-12",
+          "value": 84394000000.0,
+          "over": 8929551.0,
+          "ratio": 9451.09110189303,
+          "stands_in": false,
+          "index": "sp500"
         }
       ],
       "smallest": [
@@ -3728,20 +3728,6 @@
           "ratio": 1.070219006229796e-06,
           "stands_in": false,
           "index": "sp400"
-        },
-        {
-          "month": "2018-12",
-          "key": "LIN",
-          "filings": "0001707925+0000884905 to 2018-10-30",
-          "item": "assets",
-          "tag": "Assets",
-          "period_end": "2018-09-30",
-          "known_on": "2018-11-09",
-          "value": 8929551.0,
-          "over": 20375000000.0,
-          "ratio": 0.0004382601717791411,
-          "stands_in": false,
-          "index": "sp500"
         },
         {
           "month": "2016-07",
@@ -3782,6 +3768,20 @@
           "value": 18842000000.0,
           "over": 55952000000.0,
           "ratio": 0.3367529310837861,
+          "stands_in": false,
+          "index": "sp500"
+        },
+        {
+          "month": "2021-03",
+          "key": "GEN",
+          "filings": "0000849399",
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2021-01-01",
+          "known_on": "2021-02-05",
+          "value": 6357000000.0,
+          "over": 18547000000.0,
+          "ratio": 0.3427508491939397,
           "stands_in": false,
           "index": "sp500"
         }
@@ -3862,7 +3862,7 @@
       ],
       "smallest": [
         {
-          "month": "2016-01",
+          "month": "2016-02",
           "key": "ARRS",
           "filings": "0001645494",
           "item": "liabilities",
@@ -3936,7 +3936,7 @@
     "equity": {
       "largest": [
         {
-          "month": "2016-01",
+          "month": "2016-02",
           "key": "ARRS",
           "filings": "0001645494",
           "item": "equity",
@@ -4155,20 +4155,6 @@
       "smallest": [
         {
           "month": "2016-01",
-          "key": "ARRS",
-          "filings": "0001645494",
-          "item": "cash",
-          "tag": "CashAndCashEquivalentsAtCarryingValue",
-          "period_end": "2015-09-30",
-          "known_on": "2015-11-16",
-          "value": 0.0,
-          "over": 13211000.0,
-          "ratio": 0.0,
-          "stands_in": false,
-          "index": "sp400"
-        },
-        {
-          "month": "2016-01",
           "key": "STR",
           "filings": "0000751652",
           "item": "cash",
@@ -4177,6 +4163,20 @@
           "known_on": "2015-11-05",
           "value": 0.0,
           "over": 4187400000.0,
+          "ratio": 0.0,
+          "stands_in": false,
+          "index": "sp400"
+        },
+        {
+          "month": "2016-02",
+          "key": "ARRS",
+          "filings": "0001645494",
+          "item": "cash",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "period_end": "2015-09-30",
+          "known_on": "2015-11-16",
+          "value": 0.0,
+          "over": 13211000.0,
           "ratio": 0.0,
           "stands_in": false,
           "index": "sp400"
@@ -4446,7 +4446,7 @@
       ],
       "smallest": [
         {
-          "month": "2016-01",
+          "month": "2016-02",
           "key": "ARRS",
           "filings": "0001645494",
           "item": "current_assets",
@@ -4592,7 +4592,7 @@
       ],
       "smallest": [
         {
-          "month": "2016-01",
+          "month": "2016-02",
           "key": "ARRS",
           "filings": "0001645494",
           "item": "current_liabilities",

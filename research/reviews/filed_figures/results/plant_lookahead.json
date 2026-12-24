@@ -1,0 +1,1688 @@
+{
+  "what_it_is": "\nFIVE WAYS A FIGURE COULD BE KNOWN TOO EARLY, each planted, and whether the lab's two checks of the filed figures see it.\nNO RETURN IS READ, NO ENTRY IS RUN, NO CALL IS MADE. Nothing of the lab is changed on disk: a fault is put into the\nlab's code in this process only, for the length of one job, and taken out again.\n\nWHY THE FAULT GOES INTO THE MAKER AND NOT INTO THE TABLE. The table file is held to its hash, so any row changed after\nthe table is recorded is refused: that says nothing about a fault in how the table is MADE, whose hash would be recorded\nlike any other. So each plant is a maker (or a list, or a helper) with one fault, and the lab's checks are run as they\nwould be run on a table made that way:\n  check 4 (filed_check_no_lookahead.compare)  the figures built from only the filings public by a day, held to the\n             table's rows dated up to it, on the check's own days (its seed), for a set that stands for a member then\n  check 1 (filed_check_two_ways)              what the helper hands, held to the check's second reading of SEC's facts,\n             in every month of the test window the set stands for the name, by the check's own test (`alike`, and its\n             rule 1)\nA plant is SEEN by check 4 where any of its days differs, and by check 1 where any item of any month is left unexplained.\n\nTHE FIVE PLANTS\n  acceptance      rule 1 is not kept: a figure is dated its filing day, whenever SEC accepted the report. On EVERY set\n                  with a report accepted after its filing day.\n  amended         a period's value is the one made public LAST (an amendment, or a later report giving it again), under\n                  the day of the first.\n  given again     of the ways to put twelve months together for a period end, the one made public LAST is kept (a year\n                  given again later, with its days a little off), under the day of the first. The fault report 02b says\n                  the first table had.\n  another company one key's row is taken out of the lists of earlier companies, so every month of the key is handed the\n                  filings of the company the ticker means today. The checks take their sets of filings from the same\n                  lists, as the table does.\n  the year before the helper reads the figure a year before from the whole table and not from the view's cut of it, so\n                  it can hand one that was not yet public. On the check's first day in each index (the one day check 4\n                  reads through the helper) and on DAYS more drawn by SEED.\nFor \"amended\" and \"given again\": SETS sets of filings an index, drawn by SEED from those that stand for a member on one\nof check 4's days. For \"another company\": KEYS keys an index, drawn by SEED from the keys with a row in the lists.\n\nCOUNTED for each job: whether the fault changes the set's rows at all; the names x months x items of the test window in\nwhich the helper then hands another figure, year before or `may_be_zero` than from the real table (what the fault would\ncost); check 4's days and how many differ; check 1's months x items and how many are left unexplained, and how many it\nputs down to its rule 1. A check that is not built to see a plant is said so in the review, not here.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.filed_figures.plant_lookahead\n",
+  "no_return_read": true,
+  "seed": 24122026,
+  "late_reports": {
+    "sp500": {
+      "sets": 8,
+      "the reports": [
+        {
+          "set": "0001546640",
+          "key": "ADT",
+          "as-of days in a gap": [],
+          "filed and accepted": [
+            [
+              "2016-06-14",
+              "2016-06-15"
+            ]
+          ]
+        },
+        {
+          "set": "0001075531",
+          "key": "BKNG",
+          "as-of days in a gap": [],
+          "filed and accepted": [
+            [
+              "2015-05-07",
+              "2015-12-16"
+            ]
+          ]
+        },
+        {
+          "set": "0000723125",
+          "key": "MU",
+          "as-of days in a gap": [],
+          "filed and accepted": [
+            [
+              "2020-06-29",
+              "2020-06-30"
+            ]
+          ]
+        },
+        {
+          "set": "0000912615",
+          "key": "URBN",
+          "as-of days in a gap": [],
+          "filed and accepted": [
+            [
+              "2020-06-29",
+              "2020-06-30"
+            ]
+          ]
+        },
+        {
+          "set": "0001014473",
+          "key": "VRSN",
+          "as-of days in a gap": [],
+          "filed and accepted": [
+            [
+              "2019-10-24",
+              "2019-10-25"
+            ]
+          ]
+        },
+        {
+          "set": "0001144215",
+          "key": "AYI",
+          "as-of days in a gap": [],
+          "filed and accepted": [
+            [
+              "2020-06-29",
+              "2020-06-30"
+            ]
+          ]
+        },
+        {
+          "set": "0001100682",
+          "key": "CRL",
+          "as-of days in a gap": [
+            "2020-10-30"
+          ],
+          "filed and accepted": [
+            [
+              "2020-10-29",
+              "2020-11-09"
+            ]
+          ]
+        },
+        {
+          "set": "0000898293",
+          "key": "JBL",
+          "as-of days in a gap": [],
+          "filed and accepted": [
+            [
+              "2020-06-29",
+              "2020-06-30"
+            ]
+          ]
+        }
+      ]
+    },
+    "sp400": {
+      "sets": 9,
+      "the reports": [
+        {
+          "set": "0001144215",
+          "key": "AYI",
+          "as-of days in a gap": [],
+          "filed and accepted": [
+            [
+              "2020-06-29",
+              "2020-06-30"
+            ]
+          ]
+        },
+        {
+          "set": "0001100682",
+          "key": "CRL",
+          "as-of days in a gap": [
+            "2020-10-30"
+          ],
+          "filed and accepted": [
+            [
+              "2020-10-29",
+              "2020-11-09"
+            ]
+          ]
+        },
+        {
+          "set": "0001046257",
+          "key": "INGR",
+          "as-of days in a gap": [],
+          "filed and accepted": [
+            [
+              "2023-05-08",
+              "2023-05-16"
+            ]
+          ]
+        },
+        {
+          "set": "0000898293",
+          "key": "JBL",
+          "as-of days in a gap": [],
+          "filed and accepted": [
+            [
+              "2020-06-29",
+              "2020-06-30"
+            ]
+          ]
+        },
+        {
+          "set": "0000065011",
+          "key": "MDP",
+          "as-of days in a gap": [],
+          "filed and accepted": [
+            [
+              "2012-01-24",
+              "2012-01-27"
+            ]
+          ]
+        },
+        {
+          "set": "0000912615",
+          "key": "URBN",
+          "as-of days in a gap": [],
+          "filed and accepted": [
+            [
+              "2020-06-29",
+              "2020-06-30"
+            ]
+          ]
+        },
+        {
+          "set": "0000833640",
+          "key": "POWI",
+          "as-of days in a gap": [],
+          "filed and accepted": [
+            [
+              "2020-07-30",
+              "2020-07-31"
+            ]
+          ]
+        },
+        {
+          "set": "0000812011",
+          "key": "MTN",
+          "as-of days in a gap": [],
+          "filed and accepted": [
+            [
+              "2015-09-28",
+              "2015-09-29"
+            ]
+          ]
+        },
+        {
+          "set": "0001507079",
+          "key": "FND",
+          "as-of days in a gap": [],
+          "filed and accepted": [
+            [
+              "2020-07-30",
+              "2020-07-31"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "in_short": {
+    "acceptance": {
+      "jobs": 17,
+      "jobs in which the helper hands something else": 0,
+      "seen by check 4 on its own days": 0,
+      "seen by check 4 on a day in a gap": 0,
+      "seen by check 1": 0
+    },
+    "amended": {
+      "jobs": 12,
+      "jobs in which the helper hands something else": 11,
+      "seen by check 4 on its own days": 10,
+      "seen by check 4 on a day in a gap": 0,
+      "seen by check 1": 10
+    },
+    "given again": {
+      "jobs": 12,
+      "jobs in which the helper hands something else": 0,
+      "seen by check 4 on its own days": 0,
+      "seen by check 4 on a day in a gap": 0,
+      "seen by check 1": 0
+    },
+    "another company": {
+      "jobs": 8,
+      "jobs in which the helper hands something else": 7,
+      "seen by check 4 on its own days": 0,
+      "seen by check 4 on a day in a gap": 0,
+      "seen by check 1": 0
+    },
+    "the year before": {
+      "jobs": 12,
+      "days on which a figure was handed too early": 7,
+      "of them, the day check 4 reads through the helper": 2
+    }
+  },
+  "jobs": [
+    {
+      "plant": "acceptance",
+      "index": "sp500",
+      "set": "0001546640",
+      "key": "ADT",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 200,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 1,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 1,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 200
+      }
+    },
+    {
+      "plant": "acceptance",
+      "index": "sp500",
+      "set": "0001075531",
+      "key": "BKNG",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 4040,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 9,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 9,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 4040
+      }
+    },
+    {
+      "plant": "acceptance",
+      "index": "sp500",
+      "set": "0000723125",
+      "key": "MU",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 4040,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 9,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 9,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 4040
+      }
+    },
+    {
+      "plant": "acceptance",
+      "index": "sp500",
+      "set": "0000912615",
+      "key": "URBN",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 600,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 1,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 1,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 600
+      }
+    },
+    {
+      "plant": "acceptance",
+      "index": "sp500",
+      "set": "0001014473",
+      "key": "VRSN",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 4040,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 9,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 9,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 4040
+      }
+    },
+    {
+      "plant": "acceptance",
+      "index": "sp500",
+      "set": "0001144215",
+      "key": "AYI",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 1000,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 2,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 2,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 1000
+      }
+    },
+    {
+      "plant": "acceptance",
+      "index": "sp500",
+      "set": "0001100682",
+      "key": "CRL",
+      "the fault changes its rows": false,
+      "cost": {
+        "names x months x items compared": 1440,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 3,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 3,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 1440
+      }
+    },
+    {
+      "plant": "acceptance",
+      "index": "sp500",
+      "set": "0000898293",
+      "key": "JBL",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 200,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 1,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 1,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 200
+      }
+    },
+    {
+      "plant": "amended",
+      "index": "sp500",
+      "set": "0000743988",
+      "key": "XLNX",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 2960,
+        "handed another figure, year before or zero": 360,
+        "the first": [
+          "2015-12-31 operating_cash_flow: (773663000.0, 739765000.0, False) -> (803780000.0, 739765000.0, False)",
+          "2016-01-29 cash: (898264000.0, 1431023000.0, False) -> (839546000.0, 1431023000.0, False)",
+          "2016-01-29 operating_cash_flow: (773207000.0, 814116000.0, False) -> (805195000.0, 814116000.0, False)"
+        ]
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 6,
+        "days that differ": 4,
+        "the days": [
+          "2016-03-31",
+          "2017-03-31",
+          "2017-12-29",
+          "2019-01-31"
+        ],
+        "its own days": 6,
+        "its own days that differ": 4
+      },
+      "check 1": {
+        "months x items": 2960,
+        "left unexplained": 224
+      }
+    },
+    {
+      "plant": "amended",
+      "index": "sp500",
+      "set": "0000874716",
+      "key": "IDXX",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 3520,
+        "handed another figure, year before or zero": 47,
+        "the first": [
+          "2017-01-31 operating_cash_flow: (308352000.0, 169771000.0, False) -> (317522000.0, 169771000.0, False)",
+          "2017-02-28 long_term_debt_total: (593664000.0, 597085000.0, False) -> (593700000.0, 597100000.0, False)",
+          "2017-02-28 operating_cash_flow: (334571000.0, 216364000.0, False) -> (338943000.0, 221802000.0, False)"
+        ]
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 8,
+        "days that differ": 6,
+        "the days": [
+          "2017-03-31",
+          "2017-12-29",
+          "2019-01-31",
+          "2020-10-30",
+          "2021-04-30",
+          "2024-03-28"
+        ],
+        "its own days": 8,
+        "its own days that differ": 6
+      },
+      "check 1": {
+        "months x items": 3520,
+        "left unexplained": 37
+      }
+    },
+    {
+      "plant": "amended",
+      "index": "sp500",
+      "set": "0001103982",
+      "key": "MDLZ",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 4040,
+        "handed another figure, year before or zero": 256,
+        "the first": [
+          "2015-12-31 interest_expense: (657000000.0, -1218000000.0, False) -> (657000000.0, 816000000.0, False)",
+          "2015-12-31 net_income: (8496000000.0, 3391000000.0, False) -> (8496000000.0, 3450000000.0, False)",
+          "2016-01-29 interest_expense: (657000000.0, -1218000000.0, False) -> (657000000.0, 816000000.0, False)"
+        ]
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 9,
+        "days that differ": 4,
+        "the days": [
+          "2017-03-31",
+          "2017-12-29",
+          "2019-01-31",
+          "2020-10-30"
+        ],
+        "its own days": 9,
+        "its own days that differ": 4
+      },
+      "check 1": {
+        "months x items": 4040,
+        "left unexplained": 169
+      }
+    },
+    {
+      "plant": "amended",
+      "index": "sp500",
+      "set": "0000352541",
+      "key": "LNT",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 3760,
+        "handed another figure, year before or zero": 665,
+        "the first": [
+          "2017-02-28 equity: (3862000000.0, 3724100000.0, False) -> (4062000000.0, 3724100000.0, False)",
+          "2017-02-28 operating_cash_flow: (859600000.0, 871200000.0, False) -> (392800000.0, 871200000.0, False)",
+          "2017-02-28 operating_income: (537000000.0, 577000000.0, False) -> (554100000.0, 577000000.0, False)"
+        ]
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 8,
+        "days that differ": 5,
+        "the days": [
+          "2017-03-31",
+          "2017-12-29",
+          "2019-01-31",
+          "2020-10-30",
+          "2021-04-30"
+        ],
+        "its own days": 8,
+        "its own days that differ": 5
+      },
+      "check 1": {
+        "months x items": 3760,
+        "left unexplained": 428
+      }
+    },
+    {
+      "plant": "amended",
+      "index": "sp500",
+      "set": "0000783325",
+      "key": "WEC",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 4040,
+        "handed another figure, year before or zero": 189,
+        "the first": [
+          "2015-12-31 capital_spending: (988200000.0, 702700000.0, False) -> (1040000000.0, 740500000.0, False)",
+          "2015-12-31 depreciation: (486100000.0, 404300000.0, False) -> (478800000.0, 346200000.0, False)",
+          "2015-12-31 interest_expense: (285400000.0, 243500000.0, False) -> (283000000.0, 242300000.0, False)"
+        ]
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 9,
+        "days that differ": 4,
+        "the days": [
+          "2016-03-31",
+          "2017-03-31",
+          "2017-12-29",
+          "2019-01-31"
+        ],
+        "its own days": 9,
+        "its own days that differ": 4
+      },
+      "check 1": {
+        "months x items": 4040,
+        "left unexplained": 90
+      }
+    },
+    {
+      "plant": "amended",
+      "index": "sp500",
+      "set": "0001389170",
+      "key": "TRGP",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 760,
+        "handed another figure, year before or zero": 8,
+        "the first": [
+          "2022-10-31 cost_of_revenue: (17435700000.0, 8606800000.0, False) -> (17435700000.0, 8649600000.0, False)",
+          "2022-10-31 gross_profit: (3480300000.0, 3129800000.0, False) -> (3480300000.0, 3087000000.0, False)",
+          "2022-11-30 cost_of_revenue: (18127500000.0, 10918100000.0, False) -> (18127500000.0, 10941200000.0, False)"
+        ]
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 2,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 2,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 760
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp500",
+      "set": "0000743988",
+      "key": "XLNX",
+      "the fault changes its rows": false,
+      "cost": {
+        "names x months x items compared": 2960,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 6,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 6,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 2960
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp500",
+      "set": "0000874716",
+      "key": "IDXX",
+      "the fault changes its rows": false,
+      "cost": {
+        "names x months x items compared": 3520,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 8,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 8,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 3520
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp500",
+      "set": "0001103982",
+      "key": "MDLZ",
+      "the fault changes its rows": false,
+      "cost": {
+        "names x months x items compared": 4040,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 9,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 9,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 4040
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp500",
+      "set": "0000352541",
+      "key": "LNT",
+      "the fault changes its rows": false,
+      "cost": {
+        "names x months x items compared": 3760,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 8,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 8,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 3760
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp500",
+      "set": "0000783325",
+      "key": "WEC",
+      "the fault changes its rows": false,
+      "cost": {
+        "names x months x items compared": 4040,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 9,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 9,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 4040
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp500",
+      "set": "0001389170",
+      "key": "TRGP",
+      "the fault changes its rows": false,
+      "cost": {
+        "names x months x items compared": 760,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 2,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 2,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 760
+      }
+    },
+    {
+      "plant": "acceptance",
+      "index": "sp400",
+      "set": "0001144215",
+      "key": "AYI",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 3040,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 8,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 8,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 3040
+      }
+    },
+    {
+      "plant": "acceptance",
+      "index": "sp400",
+      "set": "0001100682",
+      "key": "CRL",
+      "the fault changes its rows": false,
+      "cost": {
+        "names x months x items compared": 2600,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 1,
+      "check 4": {
+        "days": 6,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 5,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 2600
+      }
+    },
+    {
+      "plant": "acceptance",
+      "index": "sp400",
+      "set": "0001046257",
+      "key": "INGR",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 4040,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 9,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 9,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 4040
+      }
+    },
+    {
+      "plant": "acceptance",
+      "index": "sp400",
+      "set": "0000898293",
+      "key": "JBL",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 3840,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 8,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 8,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 3840
+      }
+    },
+    {
+      "plant": "acceptance",
+      "index": "sp400",
+      "set": "0000065011",
+      "key": "MDP",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 2080,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 5,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 5,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 2080
+      }
+    },
+    {
+      "plant": "acceptance",
+      "index": "sp400",
+      "set": "0000912615",
+      "key": "URBN",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 2520,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 5,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 5,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 2520
+      }
+    },
+    {
+      "plant": "acceptance",
+      "index": "sp400",
+      "set": "0000833640",
+      "key": "POWI",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 1160,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 3,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 3,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 1160
+      }
+    },
+    {
+      "plant": "acceptance",
+      "index": "sp400",
+      "set": "0000812011",
+      "key": "MTN",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 320,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 1,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 1,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 320
+      }
+    },
+    {
+      "plant": "acceptance",
+      "index": "sp400",
+      "set": "0001507079",
+      "key": "FND",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 280,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 1,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 1,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 280
+      }
+    },
+    {
+      "plant": "amended",
+      "index": "sp400",
+      "set": "0000723612",
+      "key": "CAR",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 3680,
+        "handed another figure, year before or zero": 58,
+        "the first": [
+          "2016-09-30 buybacks: (453000000.0, 265000000.0, False) -> (505000000.0, 265000000.0, False)",
+          "2016-09-30 operating_cash_flow: (2627000000.0, 2595000000.0, False) -> (2679000000.0, 2595000000.0, False)",
+          "2016-10-31 buybacks: (453000000.0, 265000000.0, False) -> (505000000.0, 265000000.0, False)"
+        ]
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 8,
+        "days that differ": 1,
+        "the days": [
+          "2017-06-30"
+        ],
+        "its own days": 8,
+        "its own days that differ": 1
+      },
+      "check 1": {
+        "months x items": 3680,
+        "left unexplained": 34
+      }
+    },
+    {
+      "plant": "amended",
+      "index": "sp400",
+      "set": "0000717605",
+      "key": "HXL",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 1880,
+        "handed another figure, year before or zero": 17,
+        "the first": [
+          "2020-06-30 dividends_paid: (55700000.0, 49900000.0, False) -> (5700000.0, 49900000.0, False)",
+          "2020-07-31 dividends_paid: (42900000.0, 51500000.0, False) -> (None, None, False)",
+          "2020-08-31 dividends_paid: (42900000.0, 51500000.0, False) -> (None, None, False)"
+        ]
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 4,
+        "days that differ": 2,
+        "the days": [
+          "2021-05-28",
+          "2022-11-30"
+        ],
+        "its own days": 4,
+        "its own days that differ": 2
+      },
+      "check 1": {
+        "months x items": 1880,
+        "left unexplained": 12
+      }
+    },
+    {
+      "plant": "amended",
+      "index": "sp400",
+      "set": "0001434729",
+      "key": "HSNI",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 1000,
+        "handed another figure, year before or zero": 98,
+        "the first": [
+          "2015-12-31 assets: (1351875000.0, 1328679000.0, False) -> (1320429000.0, 1328679000.0, False)",
+          "2015-12-31 current_assets: (863203000.0, 863158000.0, False) -> (839097000.0, 863158000.0, False)",
+          "2015-12-31 liabilities: (1247986000.0, 780548000.0, False) -> (1216540000.0, 780548000.0, False)"
+        ]
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 2,
+        "days that differ": 2,
+        "the days": [
+          "2016-01-29",
+          "2017-06-30"
+        ],
+        "its own days": 2,
+        "its own days that differ": 2
+      },
+      "check 1": {
+        "months x items": 1000,
+        "left unexplained": 41
+      }
+    },
+    {
+      "plant": "amended",
+      "index": "sp400",
+      "set": "0001594109",
+      "key": "GRUB",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 880,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 2,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 2,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 880
+      }
+    },
+    {
+      "plant": "amended",
+      "index": "sp400",
+      "set": "0001591517",
+      "key": "TIME",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 720,
+        "handed another figure, year before or zero": 27,
+        "the first": [
+          "2015-12-31 net_income: (-753000000.0, 8000000.0, False) -> (-752560000.0, 8000000.0, False)",
+          "2016-01-29 net_income: (-753000000.0, 8000000.0, False) -> (-752560000.0, 8000000.0, False)",
+          "2016-02-29 assets: (4884000000.0, 5900000000.0, False) -> (4884000000.0, 5896000000.0, False)"
+        ]
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 1,
+        "days that differ": 1,
+        "the days": [
+          "2016-01-29"
+        ],
+        "its own days": 1,
+        "its own days that differ": 1
+      },
+      "check 1": {
+        "months x items": 720,
+        "left unexplained": 12
+      }
+    },
+    {
+      "plant": "amended",
+      "index": "sp400",
+      "set": "0001295947",
+      "key": "PBH",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 2280,
+        "handed another figure, year before or zero": 103,
+        "the first": [
+          "2016-04-29 gross_profit: (459030000.0, 376193000.0, False) -> (459030000.0, 374990000.0, False)",
+          "2016-04-29 revenue: (788438000.0, 668833000.0, False) -> (788438000.0, 667630000.0, False)",
+          "2016-05-31 assets: (2948791000.0, 2669405000.0, False) -> (2948791000.0, 2641967000.0, False)"
+        ]
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 4,
+        "days that differ": 4,
+        "the days": [
+          "2017-06-30",
+          "2018-07-31",
+          "2019-07-31",
+          "2020-01-31"
+        ],
+        "its own days": 4,
+        "its own days that differ": 4
+      },
+      "check 1": {
+        "months x items": 2280,
+        "left unexplained": 68
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp400",
+      "set": "0000723612",
+      "key": "CAR",
+      "the fault changes its rows": false,
+      "cost": {
+        "names x months x items compared": 3680,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 8,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 8,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 3680
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp400",
+      "set": "0000717605",
+      "key": "HXL",
+      "the fault changes its rows": false,
+      "cost": {
+        "names x months x items compared": 1880,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 4,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 4,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 1880
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp400",
+      "set": "0001434729",
+      "key": "HSNI",
+      "the fault changes its rows": false,
+      "cost": {
+        "names x months x items compared": 1000,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 2,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 2,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 1000
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp400",
+      "set": "0001594109",
+      "key": "GRUB",
+      "the fault changes its rows": false,
+      "cost": {
+        "names x months x items compared": 880,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 2,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 2,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 880
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp400",
+      "set": "0001591517",
+      "key": "TIME",
+      "the fault changes its rows": false,
+      "cost": {
+        "names x months x items compared": 720,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 1,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 1,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 720
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp400",
+      "set": "0001295947",
+      "key": "PBH",
+      "the fault changes its rows": false,
+      "cost": {
+        "names x months x items compared": 2280,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 4,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 4,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 2280
+      }
+    },
+    {
+      "plant": "another company",
+      "index": "sp500",
+      "key": "DOW",
+      "member months handed another set": 22,
+      "of them in the test window": 22,
+      "first and last": [
+        "2015-12-31",
+        "2019-04-30"
+      ],
+      "cost": {
+        "names x months x items compared": 880,
+        "handed another figure, year before or zero": 838,
+        "the first": [
+          "2015-12-31 assets: (69884000000.0, 69573000000.0, False) -> (None, None, False)",
+          "2015-12-31 buybacks: (1593000000.0, 3273000000.0, False) -> (None, None, False)",
+          "2015-12-31 capital_spending: (3923000000.0, 3350000000.0, False) -> (None, None, False)"
+        ]
+      },
+      "checks": [
+        {
+          "set": "0001751788",
+          "check 4": {
+            "days": 2,
+            "days that differ": 0,
+            "the days": [],
+            "its own days": 2,
+            "its own days that differ": 0
+          },
+          "check 1": {
+            "months x items": 880
+          }
+        }
+      ]
+    },
+    {
+      "plant": "another company",
+      "index": "sp500",
+      "key": "WRK",
+      "member months handed another set": 103,
+      "of them in the test window": 101,
+      "first and last": [
+        "2015-12-31",
+        "2024-06-28"
+      ],
+      "cost": {
+        "names x months x items compared": 4040,
+        "handed another figure, year before or zero": 1606,
+        "the first": [
+          "2015-12-31 assets: (25356800000.0, 11039700000.0, False) -> (None, None, False)",
+          "2015-12-31 buybacks: (None, None, True) -> (None, None, False)",
+          "2015-12-31 capital_spending: (585500000.0, 534200000.0, False) -> (None, None, False)"
+        ]
+      },
+      "checks": [
+        {
+          "set": "0001732845",
+          "check 4": {
+            "days": 9,
+            "days that differ": 0,
+            "the days": [],
+            "its own days": 9,
+            "its own days that differ": 0
+          },
+          "check 1": {
+            "months x items": 4040
+          }
+        }
+      ]
+    },
+    {
+      "plant": "another company",
+      "index": "sp500",
+      "key": "Q",
+      "member months handed another set": 3,
+      "of them in the test window": 3,
+      "first and last": [
+        "2017-08-31",
+        "2017-10-31"
+      ],
+      "cost": {
+        "names x months x items compared": 120,
+        "handed another figure, year before or zero": 107,
+        "the first": [
+          "2017-08-31 assets: (21782000000.0, 3962798000.0, False) -> (None, None, False)",
+          "2017-08-31 buybacks: (2693363000.0, 362647000.0, False) -> (None, None, False)",
+          "2017-08-31 capital_spending: (284627000.0, 103840000.0, False) -> (None, None, False)"
+        ]
+      },
+      "checks": [
+        {
+          "set": "0002058873",
+          "check 4": {
+            "days": 0,
+            "days that differ": 0,
+            "the days": [],
+            "its own days": 0,
+            "its own days that differ": 0
+          },
+          "check 1": {
+            "months x items": 120
+          }
+        }
+      ]
+    },
+    {
+      "plant": "another company",
+      "index": "sp500",
+      "key": "XOM",
+      "member months handed another set": 132,
+      "of them in the test window": 101,
+      "first and last": [
+        "2015-12-31",
+        "2026-11-30"
+      ],
+      "cost": {
+        "names x months x items compared": 4040,
+        "handed another figure, year before or zero": 3774,
+        "the first": [
+          "2015-12-31 assets: (340662000000.0, 352764000000.0, False) -> (None, None, False)",
+          "2015-12-31 buybacks: (6603000000.0, 13167000000.0, False) -> (None, None, False)",
+          "2015-12-31 capital_spending: (29238000000.0, 32494000000.0, False) -> (None, None, False)"
+        ]
+      },
+      "checks": [
+        {
+          "set": "0002115436",
+          "check 4": {
+            "days": 9,
+            "days that differ": 0,
+            "the days": [],
+            "its own days": 9,
+            "its own days that differ": 0
+          },
+          "check 1": {
+            "months x items": 4040
+          }
+        }
+      ]
+    },
+    {
+      "plant": "another company",
+      "index": "sp400",
+      "key": "VNOM",
+      "member months handed another set": 14,
+      "of them in the test window": 0,
+      "first and last": [
+        "2024-09-30",
+        "2025-10-31"
+      ],
+      "cost": {
+        "names x months x items compared": 0,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "checks": [
+        {
+          "set": "0002074176",
+          "check 4": {
+            "days": 0,
+            "days that differ": 0,
+            "the days": [],
+            "its own days": 0,
+            "its own days that differ": 0
+          },
+          "check 1": {}
+        }
+      ]
+    },
+    {
+      "plant": "another company",
+      "index": "sp400",
+      "key": "DINO",
+      "member months handed another set": 41,
+      "of them in the test window": 41,
+      "first and last": [
+        "2015-12-31",
+        "2022-04-29"
+      ],
+      "cost": {
+        "names x months x items compared": 1640,
+        "handed another figure, year before or zero": 1493,
+        "the first": [
+          "2015-12-31 assets: (9071637000.0, 10181770000.0, False) -> (None, None, False)",
+          "2015-12-31 buybacks: (507463000.0, 173226000.0, False) -> (None, None, False)",
+          "2015-12-31 capital_spending: (594137000.0, 425657000.0, False) -> (None, None, False)"
+        ]
+      },
+      "checks": [
+        {
+          "set": "0001915657",
+          "check 4": {
+            "days": 2,
+            "days that differ": 0,
+            "the days": [],
+            "its own days": 2,
+            "its own days that differ": 0
+          },
+          "check 1": {
+            "months x items": 1640
+          }
+        }
+      ]
+    },
+    {
+      "plant": "another company",
+      "index": "sp400",
+      "key": "PRG",
+      "member months handed another set": 76,
+      "of them in the test window": 76,
+      "first and last": [
+        "2015-12-31",
+        "2022-03-31"
+      ],
+      "cost": {
+        "names x months x items compared": 3040,
+        "handed another figure, year before or zero": 2305,
+        "the first": [
+          "2015-12-31 assets: (2335674000.0, 2287928000.0, False) -> (None, None, False)",
+          "2015-12-31 buybacks: (None, None, True) -> (None, None, False)",
+          "2015-12-31 capital_spending: (47762000.0, 52374000.0, False) -> (None, None, False)"
+        ]
+      },
+      "checks": [
+        {
+          "set": "0001808834",
+          "check 4": {
+            "days": 6,
+            "days that differ": 0,
+            "the days": [],
+            "its own days": 6,
+            "its own days that differ": 0
+          },
+          "check 1": {
+            "months x items": 3040
+          }
+        }
+      ]
+    },
+    {
+      "plant": "another company",
+      "index": "sp400",
+      "key": "JHG",
+      "member months handed another set": 17,
+      "of them in the test window": 17,
+      "first and last": [
+        "2015-12-31",
+        "2017-04-28"
+      ],
+      "cost": {
+        "names x months x items compared": 680,
+        "handed another figure, year before or zero": 612,
+        "the first": [
+          "2015-12-31 assets: (2857700000.0, 2692000000.0, False) -> (None, None, False)",
+          "2015-12-31 buybacks: (85700000.0, 73400000.0, False) -> (None, None, False)",
+          "2015-12-31 capital_spending: (11600000.0, 10100000.0, False) -> (None, None, False)"
+        ]
+      },
+      "checks": [
+        {
+          "set": "0001274173",
+          "check 4": {
+            "days": 1,
+            "days that differ": 0,
+            "the days": [],
+            "its own days": 1,
+            "its own days that differ": 0
+          },
+          "check 1": {
+            "months x items": 680
+          }
+        }
+      ]
+    },
+    {
+      "plant": "the year before",
+      "index": "sp500",
+      "day": "2016-03-31",
+      "the one day check 4 reads through the helper": true,
+      "names x items": 20160,
+      "handed a year before that was not public": 1,
+      "the first": [
+        "EXR shares_sold: nan -> 0.0"
+      ]
+    },
+    {
+      "plant": "the year before",
+      "index": "sp500",
+      "day": "2016-09-30",
+      "the one day check 4 reads through the helper": false,
+      "names x items": 20200,
+      "handed a year before that was not public": 0,
+      "the first": []
+    },
+    {
+      "plant": "the year before",
+      "index": "sp500",
+      "day": "2018-11-30",
+      "the one day check 4 reads through the helper": false,
+      "names x items": 20200,
+      "handed a year before that was not public": 0,
+      "the first": []
+    },
+    {
+      "plant": "the year before",
+      "index": "sp500",
+      "day": "2020-02-28",
+      "the one day check 4 reads through the helper": false,
+      "names x items": 20200,
+      "handed a year before that was not public": 5,
+      "the first": [
+        "IRM revenue: nan -> 4225761000.0",
+        "DVA dividends_paid: nan -> 0.0",
+        "HIG buybacks: nan -> 0.0",
+        "NEM debt_repaid: nan -> 0.0"
+      ]
+    },
+    {
+      "plant": "the year before",
+      "index": "sp500",
+      "day": "2020-08-31",
+      "the one day check 4 reads through the helper": false,
+      "names x items": 20200,
+      "handed a year before that was not public": 1,
+      "the first": [
+        "HIG buybacks: nan -> 27000000.0"
+      ]
+    },
+    {
+      "plant": "the year before",
+      "index": "sp500",
+      "day": "2023-07-31",
+      "the one day check 4 reads through the helper": false,
+      "names x items": 20120,
+      "handed a year before that was not public": 0,
+      "the first": []
+    },
+    {
+      "plant": "the year before",
+      "index": "sp400",
+      "day": "2016-01-29",
+      "the one day check 4 reads through the helper": true,
+      "names x items": 16000,
+      "handed a year before that was not public": 2,
+      "the first": [
+        "MMS interest_expense: nan -> 0.0",
+        "VMI buybacks: nan -> 316296000.0"
+      ]
+    },
+    {
+      "plant": "the year before",
+      "index": "sp400",
+      "day": "2016-08-31",
+      "the one day check 4 reads through the helper": false,
+      "names x items": 16000,
+      "handed a year before that was not public": 0,
+      "the first": []
+    },
+    {
+      "plant": "the year before",
+      "index": "sp400",
+      "day": "2019-01-31",
+      "the one day check 4 reads through the helper": false,
+      "names x items": 16000,
+      "handed a year before that was not public": 0,
+      "the first": []
+    },
+    {
+      "plant": "the year before",
+      "index": "sp400",
+      "day": "2020-01-31",
+      "the one day check 4 reads through the helper": false,
+      "names x items": 16000,
+      "handed a year before that was not public": 1,
+      "the first": [
+        "FLR preferred_stock: nan -> 0.0"
+      ]
+    },
+    {
+      "plant": "the year before",
+      "index": "sp400",
+      "day": "2023-09-29",
+      "the one day check 4 reads through the helper": false,
+      "names x items": 16000,
+      "handed a year before that was not public": 2,
+      "the first": [
+        "AZPN revenue: nan -> 482311000.0",
+        "AZPN buybacks: nan -> 0.0"
+      ]
+    },
+    {
+      "plant": "the year before",
+      "index": "sp400",
+      "day": "2023-12-29",
+      "the one day check 4 reads through the helper": false,
+      "names x items": 16000,
+      "handed a year before that was not public": 3,
+      "the first": [
+        "AZPN revenue: nan -> 656115000.0",
+        "HXL dividends_paid: nan -> 25300000.0",
+        "AZTA buybacks: nan -> 0.0"
+      ]
+    }
+  ]
+}

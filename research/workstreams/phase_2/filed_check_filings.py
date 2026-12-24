@@ -44,7 +44,8 @@ the skill says, by his ruling (point 3), so TCF Financial's is not a difference 
 for two bases has no value to compare: it is listed with the two versions of its earlier part, and it is a failure if they are not
 over 10% apart. And B's day is held as before: a day before the last of the copies on disk was filed is looked up in SEC's facts by eye.
 The run of 23 Dec is results/filed_check_filings_run1.json. A third run, after his ruling on a figure below zero, has nothing new in its
-rule: none of B's three items is on that list. The one before it is _run2.
+rule: none of B's three items is on that list. The one before it is _run2. A fourth, after the decisions on the red team's review, has nothing new in it
+either: no figure changed. The one before it is _run3.
 
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_check_filings
 """

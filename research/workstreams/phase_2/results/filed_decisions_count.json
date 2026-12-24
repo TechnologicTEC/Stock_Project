@@ -1,0 +1,5649 @@
+{
+  "what_it_is": "\nWHAT EACH DECISION OF 24 DEC 2026 TAKES AWAY, by item, in member months: those on the red team's review and those on the check of WS-02\n(filed-figures-design.md, rules 14 to 17 and 19). Counting only: NO RETURN IS READ, NO CALL IS MADE. This text is committed before the count.\n\nTWO SIDES of the same member months and items: what the lab's helper handed a feature before the decisions, as the red team kept it (compare_reader.py,\n`lab_handed_<index>.parquet`, made from the tables its result names by their hashes: held here to the record kept as filed_figures_run3.json), and what it hands\non the table made again (filed_second_compare.py's file of the same name).\n\nCOUNTED by index, item, decision and what is lost (the figure, the figure a year before, or `may_be_zero`), in the test window (as-of days to 30 April\n2024) and in every month, beside how many member months had it before:\n  16  a member month ruled one by one (filed_for_rulings.csv): whatever is lost there\n  15  any other: a year before that was there and is blank, the figure itself being the same\n  14  any other: a flag that was True and is False, for an item off the list\nand for an item on the list, a flag that was True and is False is put down to every rule that by itself holds it back, looked for in the table made again,\nin the rows of the same filings public by the day, back from the last day of the operating cash flow:\n  17  a mark of the item's within 365 days: one of the item's own tags or dropped ones would have held the flag back before, so another tag left it\n  19  a balance: a mark of the item's 365 to 374 days before. Which tag left it is not asked, so one that rules 17 and 19 made together is counted here\n  14  a debt item: all five blank, and an interest cost above zero within 365 days\nSo one flag can be counted under two or three of them, and they do not add up. ZEROS HELD BACK counts each flag once, by item, whatever took it.\nAnything else that changed is NOT PUT DOWN TO A DECISION, and there should be none. JCI's market caps are counted from the lab's table.\n\nBROUGHT TO THE OWNER, as written before the count (filed-figures-items.md, Sections 7 and 8): an item that loses over 5% of the member months of the test\nwindow in which it had the figure, or the figure a year before, to all the decisions together, in either index. A zero held back is counted and never\nbrought for its size.\n\nALSO: the five names whose year before the review found to be another business's (its issue 3: total assets, in the months its notes list): in how\nmany of those months rule 15 blanks it, and in how many it still stands. A balance at a quarter's end is seldom filed again, so some will stand.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_decisions_count\n",
+  "no_return_read": true,
+  "indexes": {
+    "sp500": {
+      "every month": {
+        "lost": [
+          {
+            "item": "short_term_borrowings",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 4561,
+            "of": 45563
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 4440,
+            "of": 47659
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 4349,
+            "of": 15609
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 3962,
+            "of": 26282
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 3893,
+            "of": 7579
+          },
+          {
+            "item": "gross_profit",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 26058,
+            "of": 26059
+          },
+          {
+            "item": "cost_of_revenue",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 25005,
+            "of": 25006
+          },
+          {
+            "item": "shares_engine_tag",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 20528,
+            "of": 20537
+          },
+          {
+            "item": "payables",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 15180,
+            "of": 15181
+          },
+          {
+            "item": "receivables",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 15133,
+            "of": 15134
+          },
+          {
+            "item": "operating_income",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 13905,
+            "of": 13906
+          },
+          {
+            "item": "overheads",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 13273,
+            "of": 13273
+          },
+          {
+            "item": "current_assets",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 10663,
+            "of": 10664
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 10663,
+            "of": 10664
+          },
+          {
+            "item": "interest_expense",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 10035,
+            "of": 10035
+          },
+          {
+            "item": "plant",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 8259,
+            "of": 8260
+          },
+          {
+            "item": "capital_spending",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 7695,
+            "of": 7696
+          },
+          {
+            "item": "shares_cover_page",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 5090,
+            "of": 5090
+          },
+          {
+            "item": "pretax_income",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 3346,
+            "of": 3347
+          },
+          {
+            "item": "retained_earnings",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 1914,
+            "of": 1914
+          },
+          {
+            "item": "revenue",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 1849,
+            "of": 1849
+          },
+          {
+            "item": "depreciation",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 1619,
+            "of": 1620
+          },
+          {
+            "item": "income_tax",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 834,
+            "of": 834
+          },
+          {
+            "item": "cash",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 815,
+            "of": 815
+          },
+          {
+            "item": "liabilities",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 10,
+            "of": 10
+          },
+          {
+            "item": "income_tax",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 1239,
+            "of": 60686
+          },
+          {
+            "item": "revenue",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 1137,
+            "of": 59336
+          },
+          {
+            "item": "pretax_income",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 795,
+            "of": 56574
+          },
+          {
+            "item": "operating_income",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 671,
+            "of": 48320
+          },
+          {
+            "item": "cash",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 561,
+            "of": 64412
+          },
+          {
+            "item": "overheads",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 442,
+            "of": 34210
+          },
+          {
+            "item": "receivables",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 429,
+            "of": 49166
+          },
+          {
+            "item": "depreciation",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 424,
+            "of": 50883
+          },
+          {
+            "item": "operating_cash_flow",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 401,
+            "of": 61426
+          },
+          {
+            "item": "gross_profit",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 398,
+            "of": 34736
+          },
+          {
+            "item": "payables",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 390,
+            "of": 43875
+          },
+          {
+            "item": "plant",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 379,
+            "of": 54941
+          },
+          {
+            "item": "goodwill",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 329,
+            "of": 56585
+          },
+          {
+            "item": "inventory",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 301,
+            "of": 38463
+          },
+          {
+            "item": "interest_expense",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 294,
+            "of": 49005
+          },
+          {
+            "item": "capital_spending",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 283,
+            "of": 54612
+          },
+          {
+            "item": "net_income",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 283,
+            "of": 64292
+          },
+          {
+            "item": "cost_of_revenue",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 277,
+            "of": 30676
+          },
+          {
+            "item": "research_and_development",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 273,
+            "of": 20865
+          },
+          {
+            "item": "debt_raised",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 211,
+            "of": 31122
+          },
+          {
+            "item": "equity",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 209,
+            "of": 65601
+          },
+          {
+            "item": "debt_repaid",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 196,
+            "of": 31921
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 180,
+            "of": 31986
+          },
+          {
+            "item": "retained_earnings",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 176,
+            "of": 63071
+          },
+          {
+            "item": "current_assets",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 163,
+            "of": 54736
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 131,
+            "of": 54712
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 130,
+            "of": 28086
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 124,
+            "of": 48136
+          },
+          {
+            "item": "liabilities",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 103,
+            "of": 65376
+          },
+          {
+            "item": "buybacks",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 99,
+            "of": 47858
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 92,
+            "of": 15879
+          },
+          {
+            "item": "shares_sold",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 61,
+            "of": 16242
+          },
+          {
+            "item": "assets",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 52,
+            "of": 65821
+          },
+          {
+            "item": "minority_interest",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 50,
+            "of": 33550
+          },
+          {
+            "item": "short_term_investments",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 47,
+            "of": 18278
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 41,
+            "of": 14024
+          },
+          {
+            "item": "preferred_stock",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 23,
+            "of": 26096
+          },
+          {
+            "item": "dividends_paid",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 15,
+            "of": 48970
+          },
+          {
+            "item": "preferred_stock",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 10,
+            "of": 37286
+          },
+          {
+            "item": "short_term_investments",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 10,
+            "of": 43487
+          },
+          {
+            "item": "shares_engine_tag",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 9,
+            "of": 20537
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 9,
+            "of": 45563
+          },
+          {
+            "item": "capital_spending",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 7696
+          },
+          {
+            "item": "cost_of_revenue",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 25006
+          },
+          {
+            "item": "current_assets",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 10664
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 47659
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 10664
+          },
+          {
+            "item": "depreciation",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 1620
+          },
+          {
+            "item": "gross_profit",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 26059
+          },
+          {
+            "item": "inventory",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 25600
+          },
+          {
+            "item": "minority_interest",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 30009
+          },
+          {
+            "item": "operating_income",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 13906
+          },
+          {
+            "item": "payables",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 15181
+          },
+          {
+            "item": "plant",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 8260
+          },
+          {
+            "item": "pretax_income",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 3347
+          },
+          {
+            "item": "receivables",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 15134
+          },
+          {
+            "item": "research_and_development",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 37500
+          },
+          {
+            "item": "shares_cover_page",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 13,
+            "of": 60983
+          },
+          {
+            "item": "assets",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 66225
+          },
+          {
+            "item": "buybacks",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 49564
+          },
+          {
+            "item": "cash",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 64775
+          },
+          {
+            "item": "debt_raised",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 33500
+          },
+          {
+            "item": "debt_repaid",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 33818
+          },
+          {
+            "item": "dividends_paid",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 49764
+          },
+          {
+            "item": "equity",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 66206
+          },
+          {
+            "item": "income_tax",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 62831
+          },
+          {
+            "item": "liabilities",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 66202
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 30547
+          },
+          {
+            "item": "net_income",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 65175
+          },
+          {
+            "item": "operating_cash_flow",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 63540
+          },
+          {
+            "item": "retained_earnings",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 63560
+          },
+          {
+            "item": "revenue",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 61836
+          },
+          {
+            "item": "capital_spending",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 55702
+          },
+          {
+            "item": "cost_of_revenue",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 32307
+          },
+          {
+            "item": "current_assets",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 55135
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 15002
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 55122
+          },
+          {
+            "item": "depreciation",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 52496
+          },
+          {
+            "item": "goodwill",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 57492
+          },
+          {
+            "item": "gross_profit",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 36344
+          },
+          {
+            "item": "interest_expense",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 50921
+          },
+          {
+            "item": "inventory",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 38956
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 49865
+          },
+          {
+            "item": "minority_interest",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 34680
+          },
+          {
+            "item": "operating_income",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 49607
+          },
+          {
+            "item": "overheads",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 35448
+          },
+          {
+            "item": "payables",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 44284
+          },
+          {
+            "item": "plant",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 55526
+          },
+          {
+            "item": "pretax_income",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 59361
+          },
+          {
+            "item": "receivables",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 49997
+          },
+          {
+            "item": "research_and_development",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 4,
+            "of": 21448
+          },
+          {
+            "item": "shares_engine_tag",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 4,
+            "of": 39810
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 1,
+            "of": 17421
+          },
+          {
+            "item": "assets",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 65821
+          },
+          {
+            "item": "buybacks",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 47858
+          },
+          {
+            "item": "cash",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 64412
+          },
+          {
+            "item": "debt_raised",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 31122
+          },
+          {
+            "item": "dividends_paid",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 48970
+          },
+          {
+            "item": "equity",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 65601
+          },
+          {
+            "item": "income_tax",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 60686
+          },
+          {
+            "item": "liabilities",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 65376
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 28086
+          },
+          {
+            "item": "net_income",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 64292
+          },
+          {
+            "item": "retained_earnings",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 63071
+          },
+          {
+            "item": "revenue",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 59336
+          },
+          {
+            "item": "shares_cover_page",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 58005
+          },
+          {
+            "item": "cost_of_revenue",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 30676
+          },
+          {
+            "item": "current_assets",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 54736
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 14024
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 54712
+          },
+          {
+            "item": "goodwill",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 56585
+          },
+          {
+            "item": "gross_profit",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 34736
+          },
+          {
+            "item": "interest_expense",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 49005
+          },
+          {
+            "item": "inventory",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 38463
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 48136
+          },
+          {
+            "item": "minority_interest",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 33550
+          },
+          {
+            "item": "operating_income",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 48320
+          },
+          {
+            "item": "overheads",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 34210
+          },
+          {
+            "item": "payables",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 43875
+          },
+          {
+            "item": "plant",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 54941
+          },
+          {
+            "item": "pretax_income",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 56574
+          },
+          {
+            "item": "receivables",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 49166
+          },
+          {
+            "item": "operating_cash_flow",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 7,
+            "of": 61426
+          },
+          {
+            "item": "capital_spending",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 6,
+            "of": 54612
+          },
+          {
+            "item": "depreciation",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 6,
+            "of": 50883
+          },
+          {
+            "item": "research_and_development",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 4,
+            "of": 20865
+          },
+          {
+            "item": "debt_repaid",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 1,
+            "of": 31921
+          },
+          {
+            "item": "shares_engine_tag",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 1,
+            "of": 39014
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 1,
+            "of": 15879
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 34729,
+            "of": 47659
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 23167,
+            "of": 26282
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 19739,
+            "of": 45563
+          },
+          {
+            "item": "debt_repaid",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 18329,
+            "of": 23261
+          },
+          {
+            "item": "debt_raised",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 14744,
+            "of": 21483
+          },
+          {
+            "item": "shares_sold",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 13485,
+            "of": 24511
+          },
+          {
+            "item": "inventory",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 4648,
+            "of": 25600
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 4353,
+            "of": 7579
+          },
+          {
+            "item": "short_term_investments",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 3781,
+            "of": 43487
+          },
+          {
+            "item": "dividends_paid",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 3062,
+            "of": 13995
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 3027,
+            "of": 15609
+          },
+          {
+            "item": "minority_interest",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 2974,
+            "of": 30009
+          },
+          {
+            "item": "buybacks",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 1799,
+            "of": 12380
+          },
+          {
+            "item": "preferred_stock",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 1678,
+            "of": 37286
+          },
+          {
+            "item": "research_and_development",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 696,
+            "of": 37500
+          },
+          {
+            "item": "goodwill",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 344,
+            "of": 6782
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 26185,
+            "of": 47659
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 19242,
+            "of": 26282
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 14175,
+            "of": 45563
+          },
+          {
+            "item": "inventory",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 3977,
+            "of": 25600
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 3942,
+            "of": 7579
+          },
+          {
+            "item": "short_term_investments",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 3158,
+            "of": 43487
+          },
+          {
+            "item": "minority_interest",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 2768,
+            "of": 30009
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 2279,
+            "of": 15609
+          },
+          {
+            "item": "preferred_stock",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 1472,
+            "of": 37286
+          },
+          {
+            "item": "goodwill",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 358,
+            "of": 6782
+          }
+        ],
+        "zeros held back": [
+          {
+            "item": "buybacks",
+            "held back": 1799,
+            "of": 12380,
+            "still may be zero": 10581
+          },
+          {
+            "item": "capital_spending",
+            "held back": 7696,
+            "of": 7696,
+            "still may be zero": 0
+          },
+          {
+            "item": "cash",
+            "held back": 815,
+            "of": 815,
+            "still may be zero": 0
+          },
+          {
+            "item": "cost_of_revenue",
+            "held back": 25006,
+            "of": 25006,
+            "still may be zero": 0
+          },
+          {
+            "item": "current_assets",
+            "held back": 10664,
+            "of": 10664,
+            "still may be zero": 0
+          },
+          {
+            "item": "current_debt_all",
+            "held back": 38474,
+            "of": 47659,
+            "still may be zero": 9185
+          },
+          {
+            "item": "current_liabilities",
+            "held back": 10664,
+            "of": 10664,
+            "still may be zero": 0
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "held back": 6641,
+            "of": 15609,
+            "still may be zero": 8968
+          },
+          {
+            "item": "debt_raised",
+            "held back": 14744,
+            "of": 21483,
+            "still may be zero": 6739
+          },
+          {
+            "item": "debt_repaid",
+            "held back": 18329,
+            "of": 23261,
+            "still may be zero": 4932
+          },
+          {
+            "item": "depreciation",
+            "held back": 1620,
+            "of": 1620,
+            "still may be zero": 0
+          },
+          {
+            "item": "dividends_paid",
+            "held back": 3062,
+            "of": 13995,
+            "still may be zero": 10933
+          },
+          {
+            "item": "goodwill",
+            "held back": 403,
+            "of": 6782,
+            "still may be zero": 6379
+          },
+          {
+            "item": "gross_profit",
+            "held back": 26059,
+            "of": 26059,
+            "still may be zero": 0
+          },
+          {
+            "item": "income_tax",
+            "held back": 834,
+            "of": 834,
+            "still may be zero": 0
+          },
+          {
+            "item": "interest_expense",
+            "held back": 10035,
+            "of": 10035,
+            "still may be zero": 0
+          },
+          {
+            "item": "inventory",
+            "held back": 4723,
+            "of": 25600,
+            "still may be zero": 20877
+          },
+          {
+            "item": "liabilities",
+            "held back": 10,
+            "of": 10,
+            "still may be zero": 0
+          },
+          {
+            "item": "long_term_debt",
+            "held back": 5357,
+            "of": 7579,
+            "still may be zero": 2222
+          },
+          {
+            "item": "long_term_debt_total",
+            "held back": 24126,
+            "of": 26282,
+            "still may be zero": 2156
+          },
+          {
+            "item": "minority_interest",
+            "held back": 3169,
+            "of": 30009,
+            "still may be zero": 26840
+          },
+          {
+            "item": "operating_income",
+            "held back": 13906,
+            "of": 13906,
+            "still may be zero": 0
+          },
+          {
+            "item": "overheads",
+            "held back": 13273,
+            "of": 13273,
+            "still may be zero": 0
+          },
+          {
+            "item": "payables",
+            "held back": 15181,
+            "of": 15181,
+            "still may be zero": 0
+          },
+          {
+            "item": "plant",
+            "held back": 8260,
+            "of": 8260,
+            "still may be zero": 0
+          },
+          {
+            "item": "preferred_stock",
+            "held back": 1775,
+            "of": 37286,
+            "still may be zero": 35511
+          },
+          {
+            "item": "pretax_income",
+            "held back": 3347,
+            "of": 3347,
+            "still may be zero": 0
+          },
+          {
+            "item": "receivables",
+            "held back": 15134,
+            "of": 15134,
+            "still may be zero": 0
+          },
+          {
+            "item": "research_and_development",
+            "held back": 697,
+            "of": 37500,
+            "still may be zero": 36803
+          },
+          {
+            "item": "retained_earnings",
+            "held back": 1914,
+            "of": 1914,
+            "still may be zero": 0
+          },
+          {
+            "item": "revenue",
+            "held back": 1849,
+            "of": 1849,
+            "still may be zero": 0
+          },
+          {
+            "item": "shares_cover_page",
+            "held back": 5090,
+            "of": 5090,
+            "still may be zero": 0
+          },
+          {
+            "item": "shares_engine_tag",
+            "held back": 20537,
+            "of": 20537,
+            "still may be zero": 0
+          },
+          {
+            "item": "shares_sold",
+            "held back": 13485,
+            "of": 24511,
+            "still may be zero": 11026
+          },
+          {
+            "item": "short_term_borrowings",
+            "held back": 23491,
+            "of": 45563,
+            "still may be zero": 22072
+          },
+          {
+            "item": "short_term_investments",
+            "held back": 4111,
+            "of": 43487,
+            "still may be zero": 39376
+          }
+        ],
+        "not put down to a decision": 0,
+        "the first of them": []
+      },
+      "the test window": {
+        "lost": [
+          {
+            "item": "short_term_borrowings",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 3542,
+            "of": 34433
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 3442,
+            "of": 35880
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 3366,
+            "of": 11735
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 3058,
+            "of": 19760
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 2997,
+            "of": 5495
+          },
+          {
+            "item": "gross_profit",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 19978,
+            "of": 19979
+          },
+          {
+            "item": "cost_of_revenue",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 18949,
+            "of": 18950
+          },
+          {
+            "item": "shares_engine_tag",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 15925,
+            "of": 15934
+          },
+          {
+            "item": "receivables",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 11385,
+            "of": 11386
+          },
+          {
+            "item": "payables",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 11376,
+            "of": 11377
+          },
+          {
+            "item": "operating_income",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 10535,
+            "of": 10536
+          },
+          {
+            "item": "overheads",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 10197,
+            "of": 10197
+          },
+          {
+            "item": "current_assets",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 8203,
+            "of": 8204
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 8203,
+            "of": 8204
+          },
+          {
+            "item": "interest_expense",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 6962,
+            "of": 6962
+          },
+          {
+            "item": "capital_spending",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 5592,
+            "of": 5593
+          },
+          {
+            "item": "plant",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 5104,
+            "of": 5105
+          },
+          {
+            "item": "shares_cover_page",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 3762,
+            "of": 3762
+          },
+          {
+            "item": "pretax_income",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 2593,
+            "of": 2594
+          },
+          {
+            "item": "revenue",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 1614,
+            "of": 1614
+          },
+          {
+            "item": "retained_earnings",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 1474,
+            "of": 1474
+          },
+          {
+            "item": "depreciation",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 1270,
+            "of": 1271
+          },
+          {
+            "item": "cash",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 749,
+            "of": 749
+          },
+          {
+            "item": "income_tax",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 640,
+            "of": 640
+          },
+          {
+            "item": "liabilities",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 10,
+            "of": 10
+          },
+          {
+            "item": "income_tax",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 1037,
+            "of": 46202
+          },
+          {
+            "item": "revenue",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 853,
+            "of": 44598
+          },
+          {
+            "item": "pretax_income",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 672,
+            "of": 42775
+          },
+          {
+            "item": "operating_income",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 568,
+            "of": 36813
+          },
+          {
+            "item": "cash",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 478,
+            "of": 49107
+          },
+          {
+            "item": "receivables",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 373,
+            "of": 37652
+          },
+          {
+            "item": "operating_cash_flow",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 370,
+            "of": 46376
+          },
+          {
+            "item": "overheads",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 342,
+            "of": 26165
+          },
+          {
+            "item": "payables",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 326,
+            "of": 33690
+          },
+          {
+            "item": "plant",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 321,
+            "of": 43548
+          },
+          {
+            "item": "depreciation",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 320,
+            "of": 38895
+          },
+          {
+            "item": "gross_profit",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 320,
+            "of": 26040
+          },
+          {
+            "item": "goodwill",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 284,
+            "of": 43222
+          },
+          {
+            "item": "inventory",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 255,
+            "of": 29528
+          },
+          {
+            "item": "research_and_development",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 233,
+            "of": 15556
+          },
+          {
+            "item": "net_income",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 231,
+            "of": 49109
+          },
+          {
+            "item": "capital_spending",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 225,
+            "of": 41980
+          },
+          {
+            "item": "interest_expense",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 222,
+            "of": 39219
+          },
+          {
+            "item": "cost_of_revenue",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 215,
+            "of": 22224
+          },
+          {
+            "item": "equity",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 189,
+            "of": 50155
+          },
+          {
+            "item": "debt_raised",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 188,
+            "of": 24108
+          },
+          {
+            "item": "debt_repaid",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 180,
+            "of": 24536
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 174,
+            "of": 24176
+          },
+          {
+            "item": "retained_earnings",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 154,
+            "of": 48232
+          },
+          {
+            "item": "current_assets",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 152,
+            "of": 41758
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 118,
+            "of": 36879
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 109,
+            "of": 41734
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 109,
+            "of": 21405
+          },
+          {
+            "item": "liabilities",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 90,
+            "of": 49979
+          },
+          {
+            "item": "buybacks",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 83,
+            "of": 36479
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 77,
+            "of": 12287
+          },
+          {
+            "item": "shares_sold",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 56,
+            "of": 12987
+          },
+          {
+            "item": "short_term_investments",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 47,
+            "of": 13886
+          },
+          {
+            "item": "minority_interest",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 41,
+            "of": 25666
+          },
+          {
+            "item": "assets",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 39,
+            "of": 50367
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 39,
+            "of": 10903
+          },
+          {
+            "item": "preferred_stock",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 23,
+            "of": 19861
+          },
+          {
+            "item": "dividends_paid",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 15,
+            "of": 37727
+          },
+          {
+            "item": "preferred_stock",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 10,
+            "of": 28362
+          },
+          {
+            "item": "short_term_investments",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 10,
+            "of": 33111
+          },
+          {
+            "item": "shares_engine_tag",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 9,
+            "of": 15934
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 9,
+            "of": 34433
+          },
+          {
+            "item": "capital_spending",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 5593
+          },
+          {
+            "item": "cost_of_revenue",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 18950
+          },
+          {
+            "item": "current_assets",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 8204
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 35880
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 8204
+          },
+          {
+            "item": "depreciation",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 1271
+          },
+          {
+            "item": "gross_profit",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 19979
+          },
+          {
+            "item": "inventory",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 19351
+          },
+          {
+            "item": "minority_interest",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 22738
+          },
+          {
+            "item": "operating_income",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 10536
+          },
+          {
+            "item": "payables",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 11377
+          },
+          {
+            "item": "plant",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 5105
+          },
+          {
+            "item": "pretax_income",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 2594
+          },
+          {
+            "item": "receivables",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 11386
+          },
+          {
+            "item": "research_and_development",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 1,
+            "of": 28871
+          },
+          {
+            "item": "assets",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 50698
+          },
+          {
+            "item": "buybacks",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 37813
+          },
+          {
+            "item": "cash",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 49339
+          },
+          {
+            "item": "debt_raised",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 26001
+          },
+          {
+            "item": "debt_repaid",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 26090
+          },
+          {
+            "item": "dividends_paid",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 38355
+          },
+          {
+            "item": "equity",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 50679
+          },
+          {
+            "item": "income_tax",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 47971
+          },
+          {
+            "item": "liabilities",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 50675
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 23515
+          },
+          {
+            "item": "net_income",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 49793
+          },
+          {
+            "item": "operating_cash_flow",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 48349
+          },
+          {
+            "item": "retained_earnings",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 48630
+          },
+          {
+            "item": "revenue",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 46685
+          },
+          {
+            "item": "shares_cover_page",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 10,
+            "of": 46815
+          },
+          {
+            "item": "capital_spending",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 42858
+          },
+          {
+            "item": "cost_of_revenue",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 23615
+          },
+          {
+            "item": "current_assets",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 42091
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 11743
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 42078
+          },
+          {
+            "item": "depreciation",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 39983
+          },
+          {
+            "item": "goodwill",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 43969
+          },
+          {
+            "item": "gross_profit",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 27354
+          },
+          {
+            "item": "interest_expense",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 40183
+          },
+          {
+            "item": "inventory",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 29921
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 38330
+          },
+          {
+            "item": "minority_interest",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 26604
+          },
+          {
+            "item": "operating_income",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 37895
+          },
+          {
+            "item": "overheads",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 27114
+          },
+          {
+            "item": "payables",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 33989
+          },
+          {
+            "item": "plant",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 43975
+          },
+          {
+            "item": "pretax_income",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 45226
+          },
+          {
+            "item": "receivables",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 9,
+            "of": 38353
+          },
+          {
+            "item": "research_and_development",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 4,
+            "of": 16000
+          },
+          {
+            "item": "shares_engine_tag",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 1,
+            "of": 30181
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 1,
+            "of": 13583
+          },
+          {
+            "item": "assets",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 50367
+          },
+          {
+            "item": "buybacks",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 36479
+          },
+          {
+            "item": "cash",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 49107
+          },
+          {
+            "item": "debt_raised",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 24108
+          },
+          {
+            "item": "dividends_paid",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 37727
+          },
+          {
+            "item": "equity",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 50155
+          },
+          {
+            "item": "income_tax",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 46202
+          },
+          {
+            "item": "liabilities",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 49979
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 21405
+          },
+          {
+            "item": "net_income",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 49109
+          },
+          {
+            "item": "retained_earnings",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 48232
+          },
+          {
+            "item": "revenue",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 44598
+          },
+          {
+            "item": "shares_cover_page",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 44382
+          },
+          {
+            "item": "cost_of_revenue",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 22224
+          },
+          {
+            "item": "current_assets",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 41758
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 10903
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 41734
+          },
+          {
+            "item": "goodwill",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 43222
+          },
+          {
+            "item": "gross_profit",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 26040
+          },
+          {
+            "item": "interest_expense",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 39219
+          },
+          {
+            "item": "inventory",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 29528
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 36879
+          },
+          {
+            "item": "minority_interest",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 25666
+          },
+          {
+            "item": "operating_income",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 36813
+          },
+          {
+            "item": "overheads",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 26165
+          },
+          {
+            "item": "payables",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 33690
+          },
+          {
+            "item": "plant",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 43548
+          },
+          {
+            "item": "pretax_income",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 42775
+          },
+          {
+            "item": "receivables",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 9,
+            "of": 37652
+          },
+          {
+            "item": "operating_cash_flow",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 7,
+            "of": 46376
+          },
+          {
+            "item": "capital_spending",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 6,
+            "of": 41980
+          },
+          {
+            "item": "depreciation",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 6,
+            "of": 38895
+          },
+          {
+            "item": "research_and_development",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 4,
+            "of": 15556
+          },
+          {
+            "item": "debt_repaid",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 1,
+            "of": 24536
+          },
+          {
+            "item": "shares_engine_tag",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 1,
+            "of": 29523
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 1,
+            "of": 12287
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 26141,
+            "of": 35880
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 17619,
+            "of": 19760
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 15210,
+            "of": 34433
+          },
+          {
+            "item": "debt_repaid",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 14054,
+            "of": 17418
+          },
+          {
+            "item": "debt_raised",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 11167,
+            "of": 15841
+          },
+          {
+            "item": "shares_sold",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 10199,
+            "of": 17772
+          },
+          {
+            "item": "inventory",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 3555,
+            "of": 19351
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 3287,
+            "of": 5495
+          },
+          {
+            "item": "short_term_investments",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 3082,
+            "of": 33111
+          },
+          {
+            "item": "dividends_paid",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 2287,
+            "of": 10407
+          },
+          {
+            "item": "minority_interest",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 2253,
+            "of": 22738
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 2205,
+            "of": 11735
+          },
+          {
+            "item": "buybacks",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 1418,
+            "of": 9499
+          },
+          {
+            "item": "preferred_stock",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 1264,
+            "of": 28362
+          },
+          {
+            "item": "research_and_development",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 545,
+            "of": 28871
+          },
+          {
+            "item": "goodwill",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 290,
+            "of": 5202
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 19702,
+            "of": 35880
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 14602,
+            "of": 19760
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 10950,
+            "of": 34433
+          },
+          {
+            "item": "inventory",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 3021,
+            "of": 19351
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 2975,
+            "of": 5495
+          },
+          {
+            "item": "short_term_investments",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 2543,
+            "of": 33111
+          },
+          {
+            "item": "minority_interest",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 2086,
+            "of": 22738
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 1702,
+            "of": 11735
+          },
+          {
+            "item": "preferred_stock",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 1094,
+            "of": 28362
+          },
+          {
+            "item": "goodwill",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 299,
+            "of": 5202
+          }
+        ],
+        "zeros held back": [
+          {
+            "item": "buybacks",
+            "held back": 1418,
+            "of": 9499,
+            "still may be zero": 8081
+          },
+          {
+            "item": "capital_spending",
+            "held back": 5593,
+            "of": 5593,
+            "still may be zero": 0
+          },
+          {
+            "item": "cash",
+            "held back": 749,
+            "of": 749,
+            "still may be zero": 0
+          },
+          {
+            "item": "cost_of_revenue",
+            "held back": 18950,
+            "of": 18950,
+            "still may be zero": 0
+          },
+          {
+            "item": "current_assets",
+            "held back": 8204,
+            "of": 8204,
+            "still may be zero": 0
+          },
+          {
+            "item": "current_debt_all",
+            "held back": 29091,
+            "of": 35880,
+            "still may be zero": 6789
+          },
+          {
+            "item": "current_liabilities",
+            "held back": 8204,
+            "of": 8204,
+            "still may be zero": 0
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "held back": 5068,
+            "of": 11735,
+            "still may be zero": 6667
+          },
+          {
+            "item": "debt_raised",
+            "held back": 11167,
+            "of": 15841,
+            "still may be zero": 4674
+          },
+          {
+            "item": "debt_repaid",
+            "held back": 14054,
+            "of": 17418,
+            "still may be zero": 3364
+          },
+          {
+            "item": "depreciation",
+            "held back": 1271,
+            "of": 1271,
+            "still may be zero": 0
+          },
+          {
+            "item": "dividends_paid",
+            "held back": 2287,
+            "of": 10407,
+            "still may be zero": 8120
+          },
+          {
+            "item": "goodwill",
+            "held back": 344,
+            "of": 5202,
+            "still may be zero": 4858
+          },
+          {
+            "item": "gross_profit",
+            "held back": 19979,
+            "of": 19979,
+            "still may be zero": 0
+          },
+          {
+            "item": "income_tax",
+            "held back": 640,
+            "of": 640,
+            "still may be zero": 0
+          },
+          {
+            "item": "interest_expense",
+            "held back": 6962,
+            "of": 6962,
+            "still may be zero": 0
+          },
+          {
+            "item": "inventory",
+            "held back": 3615,
+            "of": 19351,
+            "still may be zero": 15736
+          },
+          {
+            "item": "liabilities",
+            "held back": 10,
+            "of": 10,
+            "still may be zero": 0
+          },
+          {
+            "item": "long_term_debt",
+            "held back": 3945,
+            "of": 5495,
+            "still may be zero": 1550
+          },
+          {
+            "item": "long_term_debt_total",
+            "held back": 18264,
+            "of": 19760,
+            "still may be zero": 1496
+          },
+          {
+            "item": "minority_interest",
+            "held back": 2414,
+            "of": 22738,
+            "still may be zero": 20324
+          },
+          {
+            "item": "operating_income",
+            "held back": 10536,
+            "of": 10536,
+            "still may be zero": 0
+          },
+          {
+            "item": "overheads",
+            "held back": 10197,
+            "of": 10197,
+            "still may be zero": 0
+          },
+          {
+            "item": "payables",
+            "held back": 11377,
+            "of": 11377,
+            "still may be zero": 0
+          },
+          {
+            "item": "plant",
+            "held back": 5105,
+            "of": 5105,
+            "still may be zero": 0
+          },
+          {
+            "item": "preferred_stock",
+            "held back": 1342,
+            "of": 28362,
+            "still may be zero": 27020
+          },
+          {
+            "item": "pretax_income",
+            "held back": 2594,
+            "of": 2594,
+            "still may be zero": 0
+          },
+          {
+            "item": "receivables",
+            "held back": 11386,
+            "of": 11386,
+            "still may be zero": 0
+          },
+          {
+            "item": "research_and_development",
+            "held back": 546,
+            "of": 28871,
+            "still may be zero": 28325
+          },
+          {
+            "item": "retained_earnings",
+            "held back": 1474,
+            "of": 1474,
+            "still may be zero": 0
+          },
+          {
+            "item": "revenue",
+            "held back": 1614,
+            "of": 1614,
+            "still may be zero": 0
+          },
+          {
+            "item": "shares_cover_page",
+            "held back": 3762,
+            "of": 3762,
+            "still may be zero": 0
+          },
+          {
+            "item": "shares_engine_tag",
+            "held back": 15934,
+            "of": 15934,
+            "still may be zero": 0
+          },
+          {
+            "item": "shares_sold",
+            "held back": 10199,
+            "of": 17772,
+            "still may be zero": 7573
+          },
+          {
+            "item": "short_term_borrowings",
+            "held back": 18210,
+            "of": 34433,
+            "still may be zero": 16223
+          },
+          {
+            "item": "short_term_investments",
+            "held back": 3329,
+            "of": 33111,
+            "still may be zero": 29782
+          }
+        ],
+        "not put down to a decision": 0,
+        "the first of them": []
+      },
+      "member months": {
+        "every month": 66547,
+        "the test window": 50953
+      },
+      "market caps blank by a ruling": 8,
+      "another business's assets a year before": {
+        "JCI": {
+          "months": 9,
+          "blank now": 0,
+          "still handed": 9
+        }
+      }
+    },
+    "sp400": {
+      "every month": {
+        "lost": [
+          {
+            "item": "current_debt_all",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 6691,
+            "of": 43737
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 6622,
+            "of": 41143
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 6448,
+            "of": 19958
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 6096,
+            "of": 22925
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 5947,
+            "of": 10659
+          },
+          {
+            "item": "cost_of_revenue",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 20711,
+            "of": 20713
+          },
+          {
+            "item": "gross_profit",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 20091,
+            "of": 20093
+          },
+          {
+            "item": "receivables",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 14395,
+            "of": 14395
+          },
+          {
+            "item": "shares_engine_tag",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 14246,
+            "of": 14248
+          },
+          {
+            "item": "payables",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 13953,
+            "of": 13953
+          },
+          {
+            "item": "operating_income",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 11464,
+            "of": 11464
+          },
+          {
+            "item": "current_assets",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 11391,
+            "of": 11391
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 11391,
+            "of": 11391
+          },
+          {
+            "item": "overheads",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 10936,
+            "of": 10938
+          },
+          {
+            "item": "interest_expense",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 9364,
+            "of": 9364
+          },
+          {
+            "item": "plant",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 7592,
+            "of": 7592
+          },
+          {
+            "item": "capital_spending",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 7346,
+            "of": 7346
+          },
+          {
+            "item": "revenue",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 3621,
+            "of": 3621
+          },
+          {
+            "item": "shares_cover_page",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 3283,
+            "of": 3285
+          },
+          {
+            "item": "pretax_income",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 2946,
+            "of": 2946
+          },
+          {
+            "item": "retained_earnings",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 2160,
+            "of": 2160
+          },
+          {
+            "item": "depreciation",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 1565,
+            "of": 1565
+          },
+          {
+            "item": "income_tax",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 1267,
+            "of": 1267
+          },
+          {
+            "item": "cash",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 464,
+            "of": 464
+          },
+          {
+            "item": "assets",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 27,
+            "of": 27
+          },
+          {
+            "item": "liabilities",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 5,
+            "of": 5
+          },
+          {
+            "item": "revenue",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 731,
+            "of": 44357
+          },
+          {
+            "item": "income_tax",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 711,
+            "of": 47377
+          },
+          {
+            "item": "operating_income",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 575,
+            "of": 37037
+          },
+          {
+            "item": "pretax_income",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 555,
+            "of": 43761
+          },
+          {
+            "item": "depreciation",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 440,
+            "of": 41201
+          },
+          {
+            "item": "cash",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 367,
+            "of": 50655
+          },
+          {
+            "item": "net_income",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 325,
+            "of": 50117
+          },
+          {
+            "item": "receivables",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 323,
+            "of": 35978
+          },
+          {
+            "item": "capital_spending",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 318,
+            "of": 41626
+          },
+          {
+            "item": "gross_profit",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 277,
+            "of": 28141
+          },
+          {
+            "item": "overheads",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 275,
+            "of": 24280
+          },
+          {
+            "item": "plant",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 271,
+            "of": 42958
+          },
+          {
+            "item": "goodwill",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 259,
+            "of": 42183
+          },
+          {
+            "item": "operating_cash_flow",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 252,
+            "of": 48163
+          },
+          {
+            "item": "payables",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 250,
+            "of": 33890
+          },
+          {
+            "item": "cost_of_revenue",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 211,
+            "of": 23751
+          },
+          {
+            "item": "inventory",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 206,
+            "of": 28346
+          },
+          {
+            "item": "interest_expense",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 201,
+            "of": 36721
+          },
+          {
+            "item": "buybacks",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 200,
+            "of": 31913
+          },
+          {
+            "item": "research_and_development",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 196,
+            "of": 13992
+          },
+          {
+            "item": "debt_repaid",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 177,
+            "of": 19627
+          },
+          {
+            "item": "equity",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 176,
+            "of": 51724
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 174,
+            "of": 21949
+          },
+          {
+            "item": "retained_earnings",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 142,
+            "of": 48780
+          },
+          {
+            "item": "debt_raised",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 138,
+            "of": 15425
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 133,
+            "of": 21458
+          },
+          {
+            "item": "current_assets",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 105,
+            "of": 40009
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 76,
+            "of": 7639
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 75,
+            "of": 31240
+          },
+          {
+            "item": "dividends_paid",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 62,
+            "of": 31771
+          },
+          {
+            "item": "liabilities",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 59,
+            "of": 51458
+          },
+          {
+            "item": "assets",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 53,
+            "of": 51812
+          },
+          {
+            "item": "shares_sold",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 51,
+            "of": 11171
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 50,
+            "of": 40012
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 47,
+            "of": 5597
+          },
+          {
+            "item": "minority_interest",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 30,
+            "of": 19492
+          },
+          {
+            "item": "short_term_investments",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 17,
+            "of": 8456
+          },
+          {
+            "item": "preferred_stock",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 18857
+          },
+          {
+            "item": "cost_of_revenue",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 20713
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 43737
+          },
+          {
+            "item": "debt_raised",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 26277
+          },
+          {
+            "item": "debt_repaid",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 23617
+          },
+          {
+            "item": "dividends_paid",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 17233
+          },
+          {
+            "item": "gross_profit",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 20093
+          },
+          {
+            "item": "inventory",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 22260
+          },
+          {
+            "item": "overheads",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 10938
+          },
+          {
+            "item": "preferred_stock",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 30637
+          },
+          {
+            "item": "research_and_development",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 32556
+          },
+          {
+            "item": "shares_cover_page",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 3285
+          },
+          {
+            "item": "shares_engine_tag",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 14248
+          },
+          {
+            "item": "shares_sold",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 20108
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 41143
+          },
+          {
+            "item": "short_term_investments",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 40312
+          },
+          {
+            "item": "assets",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 3,
+            "of": 52213
+          },
+          {
+            "item": "cash",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 3,
+            "of": 51125
+          },
+          {
+            "item": "current_assets",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 3,
+            "of": 40375
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 3,
+            "of": 40375
+          },
+          {
+            "item": "equity",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 3,
+            "of": 52251
+          },
+          {
+            "item": "liabilities",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 3,
+            "of": 52235
+          },
+          {
+            "item": "retained_earnings",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 3,
+            "of": 49294
+          },
+          {
+            "item": "buybacks",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 34094
+          },
+          {
+            "item": "capital_spending",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 42659
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 24032
+          },
+          {
+            "item": "depreciation",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 42530
+          },
+          {
+            "item": "goodwill",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 42974
+          },
+          {
+            "item": "income_tax",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 49110
+          },
+          {
+            "item": "interest_expense",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 38273
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 32615
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 23345
+          },
+          {
+            "item": "minority_interest",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 20365
+          },
+          {
+            "item": "net_income",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 51177
+          },
+          {
+            "item": "operating_cash_flow",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 50030
+          },
+          {
+            "item": "operating_income",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 38408
+          },
+          {
+            "item": "payables",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 34349
+          },
+          {
+            "item": "plant",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 43428
+          },
+          {
+            "item": "pretax_income",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 46082
+          },
+          {
+            "item": "receivables",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 36705
+          },
+          {
+            "item": "revenue",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 46238
+          },
+          {
+            "item": "shares_cover_page",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 1,
+            "of": 48880
+          },
+          {
+            "item": "assets",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 51812
+          },
+          {
+            "item": "buybacks",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 31913
+          },
+          {
+            "item": "capital_spending",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 41626
+          },
+          {
+            "item": "cash",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 50655
+          },
+          {
+            "item": "current_assets",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 40009
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 40012
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 21949
+          },
+          {
+            "item": "depreciation",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 41201
+          },
+          {
+            "item": "equity",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 51724
+          },
+          {
+            "item": "goodwill",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 42183
+          },
+          {
+            "item": "income_tax",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 47377
+          },
+          {
+            "item": "interest_expense",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 36721
+          },
+          {
+            "item": "liabilities",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 51458
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 31240
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 21458
+          },
+          {
+            "item": "minority_interest",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 19492
+          },
+          {
+            "item": "net_income",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 50117
+          },
+          {
+            "item": "operating_cash_flow",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 48163
+          },
+          {
+            "item": "operating_income",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 37037
+          },
+          {
+            "item": "payables",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 33890
+          },
+          {
+            "item": "plant",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 42958
+          },
+          {
+            "item": "pretax_income",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 43761
+          },
+          {
+            "item": "receivables",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 35978
+          },
+          {
+            "item": "retained_earnings",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 48780
+          },
+          {
+            "item": "revenue",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 44357
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 26223,
+            "of": 43737
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 18685,
+            "of": 22925
+          },
+          {
+            "item": "debt_raised",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 17748,
+            "of": 26277
+          },
+          {
+            "item": "debt_repaid",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 17700,
+            "of": 23617
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 10817,
+            "of": 41143
+          },
+          {
+            "item": "shares_sold",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 10069,
+            "of": 20108
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 6144,
+            "of": 10659
+          },
+          {
+            "item": "inventory",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 3370,
+            "of": 22260
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 2966,
+            "of": 19958
+          },
+          {
+            "item": "short_term_investments",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 2771,
+            "of": 40312
+          },
+          {
+            "item": "dividends_paid",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 2766,
+            "of": 17233
+          },
+          {
+            "item": "buybacks",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 2377,
+            "of": 13164
+          },
+          {
+            "item": "minority_interest",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 2184,
+            "of": 30152
+          },
+          {
+            "item": "preferred_stock",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 727,
+            "of": 30637
+          },
+          {
+            "item": "goodwill",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 617,
+            "of": 7799
+          },
+          {
+            "item": "research_and_development",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 361,
+            "of": 32556
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 19360,
+            "of": 43737
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 15058,
+            "of": 22925
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 7105,
+            "of": 41143
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 5328,
+            "of": 10659
+          },
+          {
+            "item": "inventory",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 2670,
+            "of": 22260
+          },
+          {
+            "item": "short_term_investments",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 2220,
+            "of": 40312
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 2110,
+            "of": 19958
+          },
+          {
+            "item": "minority_interest",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 1889,
+            "of": 30152
+          },
+          {
+            "item": "preferred_stock",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 646,
+            "of": 30637
+          },
+          {
+            "item": "goodwill",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 635,
+            "of": 7799
+          }
+        ],
+        "zeros held back": [
+          {
+            "item": "assets",
+            "held back": 27,
+            "of": 27,
+            "still may be zero": 0
+          },
+          {
+            "item": "buybacks",
+            "held back": 2377,
+            "of": 13164,
+            "still may be zero": 10787
+          },
+          {
+            "item": "capital_spending",
+            "held back": 7346,
+            "of": 7346,
+            "still may be zero": 0
+          },
+          {
+            "item": "cash",
+            "held back": 464,
+            "of": 464,
+            "still may be zero": 0
+          },
+          {
+            "item": "cost_of_revenue",
+            "held back": 20713,
+            "of": 20713,
+            "still may be zero": 0
+          },
+          {
+            "item": "current_assets",
+            "held back": 11391,
+            "of": 11391,
+            "still may be zero": 0
+          },
+          {
+            "item": "current_debt_all",
+            "held back": 31589,
+            "of": 43737,
+            "still may be zero": 12148
+          },
+          {
+            "item": "current_liabilities",
+            "held back": 11391,
+            "of": 11391,
+            "still may be zero": 0
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "held back": 8222,
+            "of": 19958,
+            "still may be zero": 11736
+          },
+          {
+            "item": "debt_raised",
+            "held back": 17750,
+            "of": 26277,
+            "still may be zero": 8527
+          },
+          {
+            "item": "debt_repaid",
+            "held back": 17702,
+            "of": 23617,
+            "still may be zero": 5915
+          },
+          {
+            "item": "depreciation",
+            "held back": 1565,
+            "of": 1565,
+            "still may be zero": 0
+          },
+          {
+            "item": "dividends_paid",
+            "held back": 2768,
+            "of": 17233,
+            "still may be zero": 14465
+          },
+          {
+            "item": "goodwill",
+            "held back": 699,
+            "of": 7799,
+            "still may be zero": 7100
+          },
+          {
+            "item": "gross_profit",
+            "held back": 20093,
+            "of": 20093,
+            "still may be zero": 0
+          },
+          {
+            "item": "income_tax",
+            "held back": 1267,
+            "of": 1267,
+            "still may be zero": 0
+          },
+          {
+            "item": "interest_expense",
+            "held back": 9364,
+            "of": 9364,
+            "still may be zero": 0
+          },
+          {
+            "item": "inventory",
+            "held back": 3413,
+            "of": 22260,
+            "still may be zero": 18847
+          },
+          {
+            "item": "liabilities",
+            "held back": 5,
+            "of": 5,
+            "still may be zero": 0
+          },
+          {
+            "item": "long_term_debt",
+            "held back": 7697,
+            "of": 10659,
+            "still may be zero": 2962
+          },
+          {
+            "item": "long_term_debt_total",
+            "held back": 20107,
+            "of": 22925,
+            "still may be zero": 2818
+          },
+          {
+            "item": "minority_interest",
+            "held back": 2382,
+            "of": 30152,
+            "still may be zero": 27770
+          },
+          {
+            "item": "operating_income",
+            "held back": 11464,
+            "of": 11464,
+            "still may be zero": 0
+          },
+          {
+            "item": "overheads",
+            "held back": 10938,
+            "of": 10938,
+            "still may be zero": 0
+          },
+          {
+            "item": "payables",
+            "held back": 13953,
+            "of": 13953,
+            "still may be zero": 0
+          },
+          {
+            "item": "plant",
+            "held back": 7592,
+            "of": 7592,
+            "still may be zero": 0
+          },
+          {
+            "item": "preferred_stock",
+            "held back": 773,
+            "of": 30637,
+            "still may be zero": 29864
+          },
+          {
+            "item": "pretax_income",
+            "held back": 2946,
+            "of": 2946,
+            "still may be zero": 0
+          },
+          {
+            "item": "receivables",
+            "held back": 14395,
+            "of": 14395,
+            "still may be zero": 0
+          },
+          {
+            "item": "research_and_development",
+            "held back": 363,
+            "of": 32556,
+            "still may be zero": 32193
+          },
+          {
+            "item": "retained_earnings",
+            "held back": 2160,
+            "of": 2160,
+            "still may be zero": 0
+          },
+          {
+            "item": "revenue",
+            "held back": 3621,
+            "of": 3621,
+            "still may be zero": 0
+          },
+          {
+            "item": "shares_cover_page",
+            "held back": 3285,
+            "of": 3285,
+            "still may be zero": 0
+          },
+          {
+            "item": "shares_engine_tag",
+            "held back": 14248,
+            "of": 14248,
+            "still may be zero": 0
+          },
+          {
+            "item": "shares_sold",
+            "held back": 10071,
+            "of": 20108,
+            "still may be zero": 10037
+          },
+          {
+            "item": "short_term_borrowings",
+            "held back": 16208,
+            "of": 41143,
+            "still may be zero": 24935
+          },
+          {
+            "item": "short_term_investments",
+            "held back": 2948,
+            "of": 40312,
+            "still may be zero": 37364
+          }
+        ],
+        "not put down to a decision": 0,
+        "the first of them": []
+      },
+      "the test window": {
+        "lost": [
+          {
+            "item": "current_debt_all",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 5247,
+            "of": 33048
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 5204,
+            "of": 31103
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 5086,
+            "of": 14926
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 4771,
+            "of": 17219
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "14, an interest cost beside no debt",
+            "what": "may be zero",
+            "lost": 4666,
+            "of": 7774
+          },
+          {
+            "item": "cost_of_revenue",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 15719,
+            "of": 15721
+          },
+          {
+            "item": "gross_profit",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 15330,
+            "of": 15332
+          },
+          {
+            "item": "receivables",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 10853,
+            "of": 10853
+          },
+          {
+            "item": "shares_engine_tag",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 10644,
+            "of": 10646
+          },
+          {
+            "item": "payables",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 10577,
+            "of": 10577
+          },
+          {
+            "item": "current_assets",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 8694,
+            "of": 8694
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 8694,
+            "of": 8694
+          },
+          {
+            "item": "operating_income",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 8528,
+            "of": 8528
+          },
+          {
+            "item": "overheads",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 8353,
+            "of": 8355
+          },
+          {
+            "item": "interest_expense",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 6194,
+            "of": 6194
+          },
+          {
+            "item": "capital_spending",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 5300,
+            "of": 5300
+          },
+          {
+            "item": "plant",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 5156,
+            "of": 5156
+          },
+          {
+            "item": "revenue",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 2967,
+            "of": 2967
+          },
+          {
+            "item": "shares_cover_page",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 2179,
+            "of": 2181
+          },
+          {
+            "item": "pretax_income",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 2071,
+            "of": 2071
+          },
+          {
+            "item": "retained_earnings",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 1699,
+            "of": 1699
+          },
+          {
+            "item": "depreciation",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 1120,
+            "of": 1120
+          },
+          {
+            "item": "income_tax",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 937,
+            "of": 937
+          },
+          {
+            "item": "cash",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 433,
+            "of": 433
+          },
+          {
+            "item": "assets",
+            "decision": "14, not an item that may be zero",
+            "what": "may be zero",
+            "lost": 22,
+            "of": 22
+          },
+          {
+            "item": "revenue",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 652,
+            "of": 33019
+          },
+          {
+            "item": "income_tax",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 622,
+            "of": 35866
+          },
+          {
+            "item": "operating_income",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 483,
+            "of": 28087
+          },
+          {
+            "item": "pretax_income",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 462,
+            "of": 32962
+          },
+          {
+            "item": "depreciation",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 362,
+            "of": 31608
+          },
+          {
+            "item": "cash",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 322,
+            "of": 38503
+          },
+          {
+            "item": "receivables",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 299,
+            "of": 27468
+          },
+          {
+            "item": "net_income",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 277,
+            "of": 38162
+          },
+          {
+            "item": "capital_spending",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 268,
+            "of": 31923
+          },
+          {
+            "item": "overheads",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 255,
+            "of": 18366
+          },
+          {
+            "item": "gross_profit",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 251,
+            "of": 20956
+          },
+          {
+            "item": "plant",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 223,
+            "of": 33475
+          },
+          {
+            "item": "goodwill",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 221,
+            "of": 32179
+          },
+          {
+            "item": "operating_cash_flow",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 216,
+            "of": 36186
+          },
+          {
+            "item": "payables",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 214,
+            "of": 25679
+          },
+          {
+            "item": "cost_of_revenue",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 185,
+            "of": 16923
+          },
+          {
+            "item": "inventory",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 179,
+            "of": 21628
+          },
+          {
+            "item": "buybacks",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 171,
+            "of": 23737
+          },
+          {
+            "item": "interest_expense",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 167,
+            "of": 29739
+          },
+          {
+            "item": "research_and_development",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 164,
+            "of": 10431
+          },
+          {
+            "item": "equity",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 163,
+            "of": 39460
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 156,
+            "of": 16728
+          },
+          {
+            "item": "debt_repaid",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 150,
+            "of": 15407
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 121,
+            "of": 16350
+          },
+          {
+            "item": "retained_earnings",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 120,
+            "of": 37134
+          },
+          {
+            "item": "debt_raised",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 104,
+            "of": 11931
+          },
+          {
+            "item": "current_assets",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 102,
+            "of": 30445
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 66,
+            "of": 23906
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 56,
+            "of": 5758
+          },
+          {
+            "item": "liabilities",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 50,
+            "of": 39245
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 47,
+            "of": 30448
+          },
+          {
+            "item": "dividends_paid",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 47,
+            "of": 24343
+          },
+          {
+            "item": "assets",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 39,
+            "of": 39543
+          },
+          {
+            "item": "shares_sold",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 33,
+            "of": 8815
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 29,
+            "of": 4317
+          },
+          {
+            "item": "minority_interest",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 27,
+            "of": 14795
+          },
+          {
+            "item": "short_term_investments",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 11,
+            "of": 6283
+          },
+          {
+            "item": "preferred_stock",
+            "decision": "15, the year before filed again",
+            "what": "the figure a year before",
+            "lost": 10,
+            "of": 13860
+          },
+          {
+            "item": "cost_of_revenue",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 15721
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 33048
+          },
+          {
+            "item": "debt_raised",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 19463
+          },
+          {
+            "item": "debt_repaid",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 17373
+          },
+          {
+            "item": "dividends_paid",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 12755
+          },
+          {
+            "item": "gross_profit",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 15332
+          },
+          {
+            "item": "inventory",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 16818
+          },
+          {
+            "item": "overheads",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 8355
+          },
+          {
+            "item": "preferred_stock",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 23570
+          },
+          {
+            "item": "research_and_development",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 24842
+          },
+          {
+            "item": "shares_cover_page",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 2181
+          },
+          {
+            "item": "shares_engine_tag",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 10646
+          },
+          {
+            "item": "shares_sold",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 14385
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 31103
+          },
+          {
+            "item": "short_term_investments",
+            "decision": "16, another company's months",
+            "what": "may be zero",
+            "lost": 2,
+            "of": 30640
+          },
+          {
+            "item": "assets",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 3,
+            "of": 39893
+          },
+          {
+            "item": "cash",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 3,
+            "of": 38861
+          },
+          {
+            "item": "current_assets",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 3,
+            "of": 30763
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 3,
+            "of": 30763
+          },
+          {
+            "item": "equity",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 3,
+            "of": 39920
+          },
+          {
+            "item": "liabilities",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 3,
+            "of": 39915
+          },
+          {
+            "item": "retained_earnings",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 3,
+            "of": 37575
+          },
+          {
+            "item": "buybacks",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 25511
+          },
+          {
+            "item": "capital_spending",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 32763
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 18379
+          },
+          {
+            "item": "depreciation",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 32571
+          },
+          {
+            "item": "goodwill",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 32853
+          },
+          {
+            "item": "income_tax",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 37309
+          },
+          {
+            "item": "interest_expense",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 30560
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 25071
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 17838
+          },
+          {
+            "item": "minority_interest",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 15490
+          },
+          {
+            "item": "net_income",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 38958
+          },
+          {
+            "item": "operating_cash_flow",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 37856
+          },
+          {
+            "item": "operating_income",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 29237
+          },
+          {
+            "item": "payables",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 26068
+          },
+          {
+            "item": "plant",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 33872
+          },
+          {
+            "item": "pretax_income",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 34963
+          },
+          {
+            "item": "receivables",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 28086
+          },
+          {
+            "item": "revenue",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 2,
+            "of": 34597
+          },
+          {
+            "item": "shares_cover_page",
+            "decision": "16, another company's months",
+            "what": "the figure",
+            "lost": 1,
+            "of": 37703
+          },
+          {
+            "item": "assets",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 39543
+          },
+          {
+            "item": "buybacks",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 23737
+          },
+          {
+            "item": "capital_spending",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 31923
+          },
+          {
+            "item": "cash",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 38503
+          },
+          {
+            "item": "current_assets",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 30445
+          },
+          {
+            "item": "current_liabilities",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 30448
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 16728
+          },
+          {
+            "item": "depreciation",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 31608
+          },
+          {
+            "item": "equity",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 39460
+          },
+          {
+            "item": "goodwill",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 32179
+          },
+          {
+            "item": "income_tax",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 35866
+          },
+          {
+            "item": "interest_expense",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 29739
+          },
+          {
+            "item": "liabilities",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 39245
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 23906
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 16350
+          },
+          {
+            "item": "minority_interest",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 14795
+          },
+          {
+            "item": "net_income",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 38162
+          },
+          {
+            "item": "operating_cash_flow",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 36186
+          },
+          {
+            "item": "operating_income",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 28087
+          },
+          {
+            "item": "payables",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 25679
+          },
+          {
+            "item": "plant",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 33475
+          },
+          {
+            "item": "pretax_income",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 32962
+          },
+          {
+            "item": "receivables",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 27468
+          },
+          {
+            "item": "retained_earnings",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 37134
+          },
+          {
+            "item": "revenue",
+            "decision": "16, another company's months",
+            "what": "the figure a year before",
+            "lost": 2,
+            "of": 33019
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 20014,
+            "of": 33048
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 14396,
+            "of": 17219
+          },
+          {
+            "item": "debt_raised",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 13831,
+            "of": 19463
+          },
+          {
+            "item": "debt_repaid",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 13422,
+            "of": 17373
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 8447,
+            "of": 31103
+          },
+          {
+            "item": "shares_sold",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 7726,
+            "of": 14385
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 4778,
+            "of": 7774
+          },
+          {
+            "item": "inventory",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 2694,
+            "of": 16818
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 2225,
+            "of": 14926
+          },
+          {
+            "item": "dividends_paid",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 2122,
+            "of": 12755
+          },
+          {
+            "item": "short_term_investments",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 2028,
+            "of": 30640
+          },
+          {
+            "item": "buybacks",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 1815,
+            "of": 10378
+          },
+          {
+            "item": "minority_interest",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 1698,
+            "of": 22860
+          },
+          {
+            "item": "preferred_stock",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 510,
+            "of": 23570
+          },
+          {
+            "item": "goodwill",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 457,
+            "of": 5943
+          },
+          {
+            "item": "research_and_development",
+            "decision": "17, another tag for the same line",
+            "what": "may be zero",
+            "lost": 354,
+            "of": 24842
+          },
+          {
+            "item": "current_debt_all",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 14912,
+            "of": 33048
+          },
+          {
+            "item": "long_term_debt_total",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 11581,
+            "of": 17219
+          },
+          {
+            "item": "short_term_borrowings",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 5659,
+            "of": 31103
+          },
+          {
+            "item": "long_term_debt",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 4105,
+            "of": 7774
+          },
+          {
+            "item": "inventory",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 2149,
+            "of": 16818
+          },
+          {
+            "item": "short_term_investments",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 1639,
+            "of": 30640
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 1597,
+            "of": 14926
+          },
+          {
+            "item": "minority_interest",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 1468,
+            "of": 22860
+          },
+          {
+            "item": "goodwill",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 472,
+            "of": 5943
+          },
+          {
+            "item": "preferred_stock",
+            "decision": "19, last year's balance",
+            "what": "may be zero",
+            "lost": 452,
+            "of": 23570
+          }
+        ],
+        "zeros held back": [
+          {
+            "item": "assets",
+            "held back": 22,
+            "of": 22,
+            "still may be zero": 0
+          },
+          {
+            "item": "buybacks",
+            "held back": 1815,
+            "of": 10378,
+            "still may be zero": 8563
+          },
+          {
+            "item": "capital_spending",
+            "held back": 5300,
+            "of": 5300,
+            "still may be zero": 0
+          },
+          {
+            "item": "cash",
+            "held back": 433,
+            "of": 433,
+            "still may be zero": 0
+          },
+          {
+            "item": "cost_of_revenue",
+            "held back": 15721,
+            "of": 15721,
+            "still may be zero": 0
+          },
+          {
+            "item": "current_assets",
+            "held back": 8694,
+            "of": 8694,
+            "still may be zero": 0
+          },
+          {
+            "item": "current_debt_all",
+            "held back": 24313,
+            "of": 33048,
+            "still may be zero": 8735
+          },
+          {
+            "item": "current_liabilities",
+            "held back": 8694,
+            "of": 8694,
+            "still may be zero": 0
+          },
+          {
+            "item": "debt_due_in_a_year",
+            "held back": 6443,
+            "of": 14926,
+            "still may be zero": 8483
+          },
+          {
+            "item": "debt_raised",
+            "held back": 13833,
+            "of": 19463,
+            "still may be zero": 5630
+          },
+          {
+            "item": "debt_repaid",
+            "held back": 13424,
+            "of": 17373,
+            "still may be zero": 3949
+          },
+          {
+            "item": "depreciation",
+            "held back": 1120,
+            "of": 1120,
+            "still may be zero": 0
+          },
+          {
+            "item": "dividends_paid",
+            "held back": 2124,
+            "of": 12755,
+            "still may be zero": 10631
+          },
+          {
+            "item": "goodwill",
+            "held back": 514,
+            "of": 5943,
+            "still may be zero": 5429
+          },
+          {
+            "item": "gross_profit",
+            "held back": 15332,
+            "of": 15332,
+            "still may be zero": 0
+          },
+          {
+            "item": "income_tax",
+            "held back": 937,
+            "of": 937,
+            "still may be zero": 0
+          },
+          {
+            "item": "interest_expense",
+            "held back": 6194,
+            "of": 6194,
+            "still may be zero": 0
+          },
+          {
+            "item": "inventory",
+            "held back": 2723,
+            "of": 16818,
+            "still may be zero": 14095
+          },
+          {
+            "item": "long_term_debt",
+            "held back": 5830,
+            "of": 7774,
+            "still may be zero": 1944
+          },
+          {
+            "item": "long_term_debt_total",
+            "held back": 15356,
+            "of": 17219,
+            "still may be zero": 1863
+          },
+          {
+            "item": "minority_interest",
+            "held back": 1862,
+            "of": 22860,
+            "still may be zero": 20998
+          },
+          {
+            "item": "operating_income",
+            "held back": 8528,
+            "of": 8528,
+            "still may be zero": 0
+          },
+          {
+            "item": "overheads",
+            "held back": 8355,
+            "of": 8355,
+            "still may be zero": 0
+          },
+          {
+            "item": "payables",
+            "held back": 10577,
+            "of": 10577,
+            "still may be zero": 0
+          },
+          {
+            "item": "plant",
+            "held back": 5156,
+            "of": 5156,
+            "still may be zero": 0
+          },
+          {
+            "item": "preferred_stock",
+            "held back": 553,
+            "of": 23570,
+            "still may be zero": 23017
+          },
+          {
+            "item": "pretax_income",
+            "held back": 2071,
+            "of": 2071,
+            "still may be zero": 0
+          },
+          {
+            "item": "receivables",
+            "held back": 10853,
+            "of": 10853,
+            "still may be zero": 0
+          },
+          {
+            "item": "research_and_development",
+            "held back": 356,
+            "of": 24842,
+            "still may be zero": 24486
+          },
+          {
+            "item": "retained_earnings",
+            "held back": 1699,
+            "of": 1699,
+            "still may be zero": 0
+          },
+          {
+            "item": "revenue",
+            "held back": 2967,
+            "of": 2967,
+            "still may be zero": 0
+          },
+          {
+            "item": "shares_cover_page",
+            "held back": 2181,
+            "of": 2181,
+            "still may be zero": 0
+          },
+          {
+            "item": "shares_engine_tag",
+            "held back": 10646,
+            "of": 10646,
+            "still may be zero": 0
+          },
+          {
+            "item": "shares_sold",
+            "held back": 7728,
+            "of": 14385,
+            "still may be zero": 6657
+          },
+          {
+            "item": "short_term_borrowings",
+            "held back": 12771,
+            "of": 31103,
+            "still may be zero": 18332
+          },
+          {
+            "item": "short_term_investments",
+            "held back": 2180,
+            "of": 30640,
+            "still may be zero": 28460
+          }
+        ],
+        "not put down to a decision": 0,
+        "the first of them": []
+      },
+      "member months": {
+        "every month": 52800,
+        "the test window": 40400
+      },
+      "market caps blank by a ruling": 0,
+      "another business's assets a year before": {
+        "KNX": {
+          "months": 12,
+          "blank now": 2,
+          "still handed": 10
+        },
+        "CHFC": {
+          "months": 12,
+          "blank now": 3,
+          "still handed": 9
+        },
+        "HR": {
+          "months": 12,
+          "blank now": 2,
+          "still handed": 10
+        },
+        "COLB": {
+          "months": 12,
+          "blank now": 3,
+          "still handed": 9
+        }
+      }
+    }
+  },
+  "brought_to_the_owner": []
+}

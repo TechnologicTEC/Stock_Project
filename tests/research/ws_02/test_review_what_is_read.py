@@ -6,6 +6,7 @@ from datetime import date
 
 import pandas as pd
 
+from research.lab.features import filed
 from research.reviews.ws_02 import compare, differences, what_is_read
 from research.reviews.ws_02 import own_version as own
 from tests.research.ws_02 import made_up
@@ -50,10 +51,24 @@ def test_a_plain_company_has_all_seven_and_breaks_no_rule():
     assert all(not found["differences"] for found in got["the_differences"].values())
 
 
-def test_a_line_read_as_zero_is_counted_and_so_is_a_year_before_that_was_not_zero():
+def never_and_had() -> dict:
     never = made_up.company(without=("short_term_investments",))
     had_some = made_up.company(short_term_investments=(None, 40.0))                   # 40 a year before, and no line this year
-    got = read({"NEVER": never, "HAD": had_some})
+    return {"NEVER": never, "HAD": had_some}
+
+
+def test_a_line_with_a_figure_a_year_before_is_not_read_as_zero():
+    """Since the ruling of 24 Dec 2026 a balance's mark reaches back to last year's: HAD is blank, and its zero is not a wrong one."""
+    got = read(never_and_had())
+    assert got["values"]["WS02-NOA"] == got["values"]["WS02-ACCR"] == 1
+    assert got["read_as_zero"]["WS02-NOA"]["short_term_investments"] == got["read_as_zero"]["WS02-ACCR"]["short_term_investments"] == 1
+    assert got["the_year_before_was_not_zero"]["short_term_investments"]["a_figure_other_than_zero_a_year_before"] == 0
+
+
+def test_a_line_read_as_zero_is_counted_and_so_is_a_year_before_that_was_not_zero(monkeypatch):
+    """The control: with the mark as it was when the check was made, the look still finds what it was written to find."""
+    monkeypatch.setattr(filed, "LAST_YEARS_BALANCE", filed.A_YEAR_OF_DAYS)
+    got = read(never_and_had())
     assert got["read_as_zero"]["WS02-NOA"]["short_term_investments"] == 2
     assert got["read_as_zero"]["WS02-ACCR"]["short_term_investments"] == 2
     found = got["the_year_before_was_not_zero"]["short_term_investments"]

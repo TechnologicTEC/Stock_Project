@@ -291,6 +291,33 @@ def filings_for(key: str, as_of: date, entry: date, today: dict[str, str], earli
     return out
 
 
+def read_filed_for_rulings(path) -> dict[str, list[dict]]:
+    """{key: its rows} from filed_for_rulings.csv (the owner, 24 Dec 2026, on issue 1 of the red team's review of the filed figures): the
+    months, by the days they are scored on, for which the lists of earlier companies gave a name another company or a later one too
+    early. "blank": the name has no filings that month. "own company": those of `cik`. `market_cap` "blank": the lab's own is not handed
+    over either. FOR THE TABLES OF FILED FIGURES ALONE: the loader, the universe table and the controls do not read it."""
+    import csv
+
+    out: dict[str, list[dict]] = {}
+    with open(path, encoding="utf-8", newline="") as handle:
+        for row in csv.DictReader(handle):
+            if (row["ruling"], bool(row["cik"])) not in (("blank", False), ("own company", True)):
+                raise ValueError(f"{row['key']}: a ruling is \"blank\" with no company number, or \"own company\" with one")
+            out.setdefault(row["key"], []).append(row)
+    return out
+
+
+def ruling_on(key: str, as_of: date, rulings: dict[str, list[dict]]) -> dict | None:
+    """The row of read_filed_for_rulings that covers the month scored on `as_of`, or None."""
+    return next((row for row in rulings.get(key, ()) if row["first_as_of"] <= as_of.isoformat() <= row["last_as_of"]), None)
+
+
+def as_ruled(key: str, as_of: date, parts: list, rulings: dict[str, list[dict]]) -> list:
+    """filings_for's answer for the month, or what was ruled in its place."""
+    row = ruling_on(key, as_of, rulings)
+    return parts if row is None else [] if row["ruling"] == "blank" else [(row["cik"], None)]
+
+
 def facts_together(parts: list[tuple[dict, date | None]]) -> dict:
     """One SEC company-facts dict from several companies' (filings_for's answer, each number's facts
     read): every fact of each, less the facts a company filed after its last day to read. The first

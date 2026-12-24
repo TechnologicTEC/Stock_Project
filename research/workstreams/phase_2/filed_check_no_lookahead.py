@@ -23,6 +23,11 @@ THE PASS RULE: no row differs, no figure handed differs, every control is seen, 
 tested nothing). A failure is brought to the owner; neither the rule nor the sample is changed for it.
 
 RUN AGAIN that day on the table made after his ruling on a figure below zero: the same rule and the same sample. The run before is _run1.
+RUN A THIRD TIME after the decisions on the red team's review: the same rule and sample. The days on which a figure's period was filed again,
+and the interest costs, are rows like any other, so they are held too: one dated before its later filing was public would be seen here. The run
+before is _run2.
+WHAT IT CANNOT SEE, as the review showed: whose filings a month is handed (check 6), and a maker that leaves out SEC's acceptance days, unless a
+day drawn falls between a report's filing and its acceptance. None does. A unit test holds that.
 
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_check_no_lookahead
 """
@@ -117,7 +122,6 @@ def handed_differ(index: str, label: str, built: dict) -> tuple[int, int]:
 def main() -> None:
     from concurrent.futures import ProcessPoolExecutor
 
-    from research.lab import company_numbers as numbers
     from research.lab import paths, results, run_settings
     from research.lab0 import guard
 
@@ -130,7 +134,7 @@ def main() -> None:
         days_of[index], asked = {label: months[label].as_of for label in labels}, defaultdict(set)
         for label in labels:
             for key in settings.members[label]:
-                parts = tuple(numbers.filings_for(key, months[label].as_of, months[label].entry, source.today, source.earlier, source.carried))
+                parts = make.parts_for(key, months[label], source)
                 if parts:
                     asked[parts].add(months[label].as_of)
         frame = settings.lab_tables("filed_figures")["filed_figures"]

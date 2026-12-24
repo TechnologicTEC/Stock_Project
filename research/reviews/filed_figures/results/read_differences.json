@@ -1,0 +1,57 @@
+{
+  "what_it_is": "\nWHAT IS LEFT OF THE COMPARISON WITH ALL FIVE SWITCHES MOVED, counted so that the review can name its cause. It reads the\nrows compare_reader.py kept (`compared_<index>.parquet`), the lab's table of filed figures and SEC's facts. Counting only:\nNO RETURN IS READ, NO CALL IS MADE, and nothing is compared anew. Written after the comparison's result\n(results/compare_reader.json) and after its left-over rows were read; what is counted was committed before it was counted.\n\nCOUNTED, by index, in member months x items\n  1 a blank figure    of the rows left as \"blank there, a year before here\": those where the figure itself is blank on both\n                      sides. The lab's helper hands no year before, no tag and no period end beside a blank figure; own_reader\n                      still gives the year before of the period that was blanked. Nothing can be read from it either way\n  2 the zero          the rows left as \"not there, may be zero here\", and of them those where the lab's table has a mark\n                      (\"filed, not zero\") for the item, dated on or before the day, for a period ending in the 365 days up to\n                      the lab's cash flow's period end, AND every fact other than zero that SEC holds for the item's tags and\n                      those period ends, made public by the day, has no start day. own_reader counts a mark for a flow only\n                      from a fact with a start day; the lab's maker counts any fact of the tag\n  3 the tag           where both sides hand the same figure as committed: the rows whose tag differs, by item and the two tags\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.filed_figures.read_differences\n",
+  "no_return_read": true,
+  "indexes": {
+    "sp500": {
+      "left_with_all_five_moved": 11475,
+      "a_blank_figure": {
+        "left as a year before here alone": 11355,
+        "of them, the figure blank on both sides": 11355
+      },
+      "the_zero": {
+        "left": 120,
+        "sets of filings": 13,
+        "of them, the lab's table has the mark": 120,
+        "of them, every such fact has no start day": 120,
+        "by item": {
+          "debt_raised": 67,
+          "debt_repaid": 24,
+          "dividends_paid": 6,
+          "shares_sold": 23
+        }
+      },
+      "the_tag": {
+        "rows": 16,
+        "by item and tags": {
+          "net_income: the lab's ProfitLoss, here NetIncomeLoss": 13,
+          "revenue: the lab's RevenueFromContractWithCustomerExcludingAssessedTax, here Revenues": 3
+        }
+      }
+    },
+    "sp400": {
+      "left_with_all_five_moved": 9121,
+      "a_blank_figure": {
+        "left as a year before here alone": 9015,
+        "of them, the figure blank on both sides": 9015
+      },
+      "the_zero": {
+        "left": 106,
+        "sets of filings": 11,
+        "of them, the lab's table has the mark": 106,
+        "of them, every such fact has no start day": 106,
+        "by item": {
+          "debt_raised": 23,
+          "debt_repaid": 27,
+          "dividends_paid": 35,
+          "shares_sold": 21
+        }
+      },
+      "the_tag": {
+        "rows": 10,
+        "by item and tags": {
+          "net_income: the lab's ProfitLoss, here NetIncomeLoss": 10
+        }
+      }
+    }
+  }
+}

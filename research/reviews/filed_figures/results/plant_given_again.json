@@ -1,0 +1,319 @@
+{
+  "what_it_is": "\nTHE PLANT \"GIVEN AGAIN\", A SECOND DRAW. NO RETURN IS READ, NO ENTRY IS RUN, NO CALL IS MADE. Nothing of the lab is changed\non disk.\n\nWHY. In plant_lookahead.py's draw (results/plant_lookahead.json) the fault \"given again\" changed no row in any of its 12\nsets, so neither check was tested by it: of the ways to put twelve months together for a period end, those 12 sets have\nonly one, or all of theirs were made public on one day. This script looks for the sets the fault does change, and draws\nfrom them. Its rule was committed before it was run.\n\nWHAT IT DOES. The fault is plant_lookahead's own (`fault(\"given again\")`: for a period end, the way made public LAST is\nkept, under the day of the first). Every set of filings that stands for a member of an index in any month is made with\nthe fault and held to the table's rows: the sets whose rows change are counted, with the number of rows. From those that\nalso stand for a member on one of check 4's own days, SETS an index are drawn by SEED, and for each the two checks are run\nas plant_lookahead.a_maker runs them (check 4 on its own days for the set, check 1 in every month of the test window the\nset stands for the name), with what the fault would cost in figures handed.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.filed_figures.plant_given_again\n",
+  "no_return_read": true,
+  "seed": 24122026,
+  "indexes": {
+    "sp500": {
+      "sets of filings": 726,
+      "sets whose rows the fault changes": 111,
+      "rows changed in them": 4656,
+      "of those sets, on one of check 4's days": 109,
+      "drawn": [
+        "0000707549",
+        "0000717423",
+        "0001126328",
+        "0001260221",
+        "0001339947",
+        "0000100517"
+      ]
+    },
+    "sp400": {
+      "sets of filings": 898,
+      "sets whose rows the fault changes": 109,
+      "rows changed in them": 4096,
+      "of those sets, on one of check 4's days": 106,
+      "drawn": [
+        "0000043920",
+        "0001042810",
+        "0000764065",
+        "0000891014",
+        "0001032033",
+        "0001025996"
+      ]
+    }
+  },
+  "jobs": [
+    {
+      "plant": "given again",
+      "index": "sp500",
+      "set": "0000707549",
+      "key": "LRCX",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 4040,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 9,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 9,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 4040
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp500",
+      "set": "0000717423",
+      "key": "MUR",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 760,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 2,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 2,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 760
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp500",
+      "set": "0001126328",
+      "key": "PFG",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 4040,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 9,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 9,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 4040
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp500",
+      "set": "0001260221",
+      "key": "TDG",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 3800,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 8,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 8,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 3800
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp500",
+      "set": "0001339947",
+      "key": "VIAB",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 1920,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 4,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 4,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 1920
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp500",
+      "set": "0000100517",
+      "key": "UAL",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 4040,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 9,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 9,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 4040
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp400",
+      "set": "0000043920",
+      "key": "GEF",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 4040,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 9,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 9,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 4040
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp400",
+      "set": "0001042810",
+      "key": "EQY",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 600,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 1,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 1,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 600
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp400",
+      "set": "0000764065",
+      "key": "CLF",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 1520,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 4,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 4,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 1520
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp400",
+      "set": "0000891014",
+      "key": "MTX",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 3240,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 6,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 6,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 3240
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp400",
+      "set": "0001032033",
+      "key": "SLM",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 4040,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 9,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 9,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 4040
+      }
+    },
+    {
+      "plant": "given again",
+      "index": "sp400",
+      "set": "0001025996",
+      "key": "KRC",
+      "the fault changes its rows": true,
+      "cost": {
+        "names x months x items compared": 4040,
+        "handed another figure, year before or zero": 0,
+        "the first": []
+      },
+      "as-of days in a gap that the key stands on": 0,
+      "check 4": {
+        "days": 9,
+        "days that differ": 0,
+        "the days": [],
+        "its own days": 9,
+        "its own days that differ": 0
+      },
+      "check 1": {
+        "months x items": 4040
+      }
+    }
+  ],
+  "in_short": {
+    "jobs": 12,
+    "jobs in which the helper hands something else": 0,
+    "seen by check 4 on its own days": 0,
+    "seen by check 1": 0
+  }
+}

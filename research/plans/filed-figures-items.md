@@ -206,3 +206,91 @@ that fails; or a wrong figure above the materiality line of `RULES.md` (8 Dec 20
 is read from prices, and a filed figure moves no price. So that the line can be crossed at
 all, a kind of wrong figure that touches more than 1% of an index's member months in any one
 item is brought too. The rest is written down as a known limit.
+
+## 7. The items whose blank may be a zero (the owner, 24 Dec 2026; the list committed before it is built)
+
+The ruling, on issue 4 of the red team's review: `may_be_zero` "is given only for items where
+a company can truly have none". For every other item it is False.
+
+**On it: 16 items**
+
+| Items | What a company can truly have none of |
+|---|---|
+| buybacks, dividends_paid, shares_sold, debt_raised, debt_repaid | It did not do it that year |
+| long_term_debt, debt_due_in_a_year, short_term_borrowings, current_debt_all, long_term_debt_total | "The debt items": it owes nothing of that kind |
+| short_term_investments, minority_interest, preferred_stock, goodwill, inventory, research_and_development | It holds, issued or spends none |
+
+**The five debt items together.** Where all five are blank but an interest cost above zero was
+filed in the same twelve months, none of the five may be zero: the company has debt, under tags
+outside the lists. A debt item that is blank beside another that is there is judged by its own
+marks, as before.
+
+**What is brought to the owner from the round that follows, said before it is run.** Any item
+that loses over 5% of its member months to one of the decisions, any check that fails, and
+nothing smaller. An item taken off this list loses the flag by the decision itself: its count
+is given, and it is not brought as a loss. "Its member months" are, in each index and in the
+test window, those in which the item had what is lost: the figure, the figure a year before, or
+the flag. That is the stricter of the two ways to read it. **Since that evening the line is for
+figures alone** (the owner, 24 Dec 2026): for zeros held back the count is given by item and
+index, and nothing is brought for its size.
+
+## 8. The other tags that leave the mark (the owner, 24 Dec 2026, rule 17)
+
+**How a tag is settled, written before the search.** The search (`filed_zero_tags_search.py`)
+lists every us-gaap tag in dollars whose name holds an item's plain words and that at least
+five of the companies filed with a figure other than zero, in a quarterly or annual report,
+in alphabetical order. A tag is then settled by what its name means and by nothing else. It
+is on an item's list where a company with a figure other than zero under it cannot safely be
+read as having none of the line:
+- the same line under another name, or before something is taken off it;
+- a part of the line;
+- a total that may hold the line, as the check of WS-02 took totals of debt;
+- for money paid or raised, the same act as the equity statement gives it: cash dividends
+  declared, shares bought back, shares sold.
+
+It is not on the list where the name is of another thing: what others owe the company; a
+fair value, a maturity table, a rate, a gain or a tax; the change in a balance; a figure of a
+company bought, sold or part-owned; a pledge, a limit or an amount not yet used; an amount of
+one plan or one event given in a note.
+A name that does not say which is left off and written down. Tags that fewer than five
+companies filed are not read: a known limit, which the interest-cost rule partly covers.
+
+**The lists, settled that evening after the search and before anything was counted**, are
+`research/lab/filed_other_tags.py`: names and nothing else. The search looked at 1,327
+companies (`results/filed_zero_tags_search.json`).
+
+| Item | Tags | What they are |
+|---|---|---|
+| short_term_investments | 18, and one mark of two figures | The check's 12; six more whose names say current investments |
+| minority_interest | 16, and one mark of two figures | The check's 4; the parts by kind of holder, and redeemable shares at their redemption value |
+| long_term_debt | 44 | The check's 13 that say long-term and its 12 totals of debt; 11 more that say long-term, eight more totals |
+| debt_due_in_a_year | 22 | The check's 13; nine more that say current or short-term |
+| short_term_borrowings | 23 | The same, and `DebtCurrent`, the total of the two kinds |
+| current_debt_all | 25 | The same as for debt due in a year, with the two kinds' own tags |
+| long_term_debt_total | 56 | Those of long_term_debt, its own two tags, and what falls due of it |
+| buybacks | 6 | Shares bought back, by the equity statement and net of shares sold |
+| dividends_paid | 18 | Ordinary and preferred, cash dividends declared, a partnership's distributions |
+| shares_sold | 23 | New shares, an offering, options and staff plans, preferred stock, own shares sold again |
+| debt_raised | 42 | By kind of debt, and 14 lines of raised less repaid |
+| debt_repaid | 42 | The same |
+| preferred_stock | 6 | With what was paid above par, and at its liquidation or redemption amount |
+| goodwill | 4 | Before write-downs, with other intangibles, by segment |
+| inventory | 50 | Its parts, by method, by trade, before reserves |
+| research_and_development | 3 | Software; research bought and written off |
+
+**Left off, by meaning.** To the check's five items nothing was added but names that say the
+line itself, or debt totals like its own: totals of securities that do not say current
+(`MarketableSecurities`, `AvailableForSaleSecurities`) stay off, as the check left them.
+Restricted cash and investments: not free to use. Dividends to minority holders: not the company's own
+shareholders. Shares given to staff, for a purchase or a conversion: not sold for cash. Warrants. Goodwill and
+inventory of a company bought or being sold. Reserves against inventory. `ExtinguishmentOfDebtAmount`: one
+event, often without cash.
+**Left off because the name does not say which**: `PaymentsForRepurchaseOfOtherEquity`,
+`PaymentsOfDistributionsToAffiliates`, `StockIssuedDuringPeriodValueTreasuryStockReissued`, the
+`TemporaryEquity` lines that do not name their holder, `OtherBorrowings`, `BorrowedFunds`,
+`LineOfCreditFacilityAmountOutstanding`, advances from Federal Home Loan Banks with no term, and
+securities sold under agreements to buy them back.
+
+**The test of `AvailableForSaleSecuritiesCurrent` (rule 18): it fails.** It is over 1% from
+`MarketableSecuritiesCurrent` in 95 of 205 cases (46.3%), over 33 companies, against a line of 10%
+(`results/filed_investments_tag.json`). So it is no tag of the item and leaves the mark alone.

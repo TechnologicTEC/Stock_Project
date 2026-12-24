@@ -1,0 +1,509 @@
+{
+  "what": "whose filings each month hands over, held to sources the lab's lists were not made from",
+  "the_method": "\nCHECK 6 OF THE FILED FIGURES: WHOSE FILINGS EACH MONTH HANDS OVER. A standing check since 24 Dec 2026 (the owner, on issue 2 of the red team's review):\nchecks 1 and 4 take a name's filings from the same lists as the table, so a list with a wrong company agrees with itself, and one planted in\neight names was seen in none. The method and the pass rule are this text, committed before it is run. NO RETURN IS READ, NO CALL IS MADE.\n\nTHE SCREEN is the red team's own (research/reviews/filed_figures/right_company.py, imported and not changed). It sets `filed_for` beside what the lab\ndid not make: SEC's 58 dated ticker lists from January 2021, SEC's names for each company with their days, the index change logs, S&P's press releases,\nand the days of each company's reports. It LISTS what does not agree; most of what it lists is right, and somebody has to read it.\n\nWHAT MAKES IT A CHECK. Every row it listed on 24 Dec was read (right_company_notes.md) and is on record (results/right_company.json). So what it lists\ntoday is held to that record, one case at a time: one name on one day with one set of filings, on one list; or one change of company, one successor\nnotice, one release, one company under two names. THE PASS RULE, all three:\n  1 nothing unread     every case today was read then, or is what a ruling asks for (filed_for_rulings.csv): no row in a month ruled blank; and in a\n                       month ruled to a name's own company, that company, where the source agrees with it by another ticker or name. A source that\n                       DIFFERS from a ruled company is let through only where the same list was read, for the same name and the same company, in\n                       another month (SKYD's index name is today's, in every month before the merger too)\n  2 as ruled           each of the 18 member months ruled one by one holds what was ruled: no row, or its own company's filings\n  3 the plant          the red team's plant is made again: a name's rows are taken out of the lists of earlier companies, so that every month is handed\n                       the company the ticker means today. For each of its eight names the screen must list a case that was never read\nA failure is brought to the owner. A new case is read against its filings first, and is let through on his word alone, one case at a time, by\nfiled_right_company_read.csv: its list, name, month and company, with the filing. It opens no other month.\nONE IS THERE (24 Dec 2026): ARRS on 2015-12-31, handed ARRIS Group as ruled. The index's name when it left is the later company's, as SKYD's is; but\nARRS has its own company in that one month, so no other had been read. The run that listed it did not pass, and is kept as _run2.\n\nCOUNTED, deciding nothing: the plant in every other name with a row in the lists, and which of those are not seen; and what the check says of the table\nas the lists alone would make it, before rule 16, which must not pass by 2.\n\nRUN TWICE. First on the table as it stands before it is made again, as a control: that must NOT pass, by 2, with all 18 member months told, and it must\npass by 1 and 3. Its result is then kept as _run1. Then on the table made again, which is held to the rule.\n\nWHAT IT CANNOT SEE is the screen's own limit: before 2021 there is no dated ticker list, so a wrong company in the middle of a stay, with right names at\nboth ends and no gap in its reports, passes.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.filed_check_right_company\n",
+  "no_return_read": true,
+  "passes": true,
+  "cases_today": {
+    "SEC's ticker list: agrees, other ticker": 555,
+    "SEC's ticker list: differs": 178,
+    "SEC's ticker list: not in the list": 711,
+    "back with another company": 4,
+    "change of company": 33,
+    "change: earlier_too_long": 7,
+    "change: in_between": 14,
+    "change: later_too_early": 2,
+    "joined set": 14,
+    "name: agrees_by_another_name_of_the_company": 5324,
+    "name: agrees_only_within": 10964,
+    "name: differs": 4133,
+    "name: no_name_to_check": 133,
+    "no row": 91,
+    "one company under two names": 5,
+    "press release: another name": 13,
+    "press release: differs": 7,
+    "reports: no report yet": 443,
+    "reports: old report": 43,
+    "successor notice": 29
+  },
+  "cases_read_on_24_dec": {
+    "SEC's ticker list: agrees, other ticker": 552,
+    "SEC's ticker list: differs": 181,
+    "SEC's ticker list: not in the list": 711,
+    "back with another company": 4,
+    "change of company": 32,
+    "change: earlier_too_long": 5,
+    "change: in_between": 14,
+    "change: later_too_early": 2,
+    "joined set": 14,
+    "name: agrees_by_another_name_of_the_company": 5338,
+    "name: agrees_only_within": 10965,
+    "name: differs": 4132,
+    "name: no_name_to_check": 133,
+    "no row": 77,
+    "one company under two names": 6,
+    "press release: another name": 15,
+    "press release: differs": 8,
+    "reports: no report yet": 445,
+    "reports: old report": 43,
+    "successor notice": 32
+  },
+  "read_then_and_gone": 30,
+  "read_since_and_let_through": [
+    [
+      "name: differs",
+      "sp400",
+      "ARRS",
+      "2015-12-31",
+      "0001141107"
+    ]
+  ],
+  "unread": 0,
+  "the_unread": [],
+  "member_months_ruled_one_by_one": 18,
+  "not_as_ruled": [],
+  "the_red_teams_plants": [
+    {
+      "index": "sp500",
+      "key": "DOW",
+      "one of the red team's eight": true,
+      "member months handed another set": 22,
+      "seen": true,
+      "by": {
+        "name: agrees_by_another_name_of_the_company": 21,
+        "press release: another name": 1,
+        "reports: no report yet": 22
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "Q",
+      "one of the red team's eight": true,
+      "member months handed another set": 3,
+      "seen": true,
+      "by": {
+        "name: differs": 3,
+        "press release: differs": 1,
+        "reports: no report yet": 3
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "WRK",
+      "one of the red team's eight": true,
+      "member months handed another set": 103,
+      "seen": true,
+      "by": {
+        "name: agrees_by_another_name_of_the_company": 32,
+        "press release: another name": 1,
+        "reports: no report yet": 35,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "XOM",
+      "one of the red team's eight": true,
+      "member months handed another set": 132,
+      "seen": true,
+      "by": {
+        "SEC's ticker list: differs": 66,
+        "name: agrees_only_within": 132,
+        "reports: no report yet": 128,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp400",
+      "key": "DINO",
+      "one of the red team's eight": true,
+      "member months handed another set": 41,
+      "seen": true,
+      "by": {
+        "SEC's ticker list: differs": 10,
+        "name: differs": 41,
+        "press release: differs": 1,
+        "reports: no report yet": 41,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp400",
+      "key": "JHG",
+      "one of the red team's eight": true,
+      "member months handed another set": 17,
+      "seen": true,
+      "by": {
+        "name: agrees_by_another_name_of_the_company": 17,
+        "reports: no report yet": 17
+      }
+    },
+    {
+      "index": "sp400",
+      "key": "PRG",
+      "one of the red team's eight": true,
+      "member months handed another set": 76,
+      "seen": true,
+      "by": {
+        "name: agrees_by_another_name_of_the_company": 59,
+        "press release: another name": 1,
+        "reports: no report yet": 58,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp400",
+      "key": "VNOM",
+      "one of the red team's eight": true,
+      "member months handed another set": 14,
+      "seen": true,
+      "by": {
+        "SEC's ticker list: differs": 14,
+        "name: agrees_by_another_name_of_the_company": 10,
+        "reports: no report yet": 14,
+        "successor notice": 1
+      }
+    }
+  ],
+  "their_plants_seen": 8,
+  "every_other_name": [
+    {
+      "index": "sp500",
+      "key": "AA",
+      "one of the red team's eight": false,
+      "member months handed another set": 11,
+      "seen": true,
+      "by": {
+        "name: agrees_only_within": 11,
+        "reports: no report yet": 11
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "APA",
+      "one of the red team's eight": false,
+      "member months handed another set": 132,
+      "seen": true,
+      "by": {
+        "SEC's ticker list: differs": 3,
+        "reports: no report yet": 65,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "AVGO",
+      "one of the red team's eight": false,
+      "member months handed another set": 30,
+      "seen": true,
+      "by": {
+        "name: differs": 30,
+        "press release: differs": 1,
+        "reports: no report yet": 30,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "BG",
+      "one of the red team's eight": false,
+      "member months handed another set": 45,
+      "seen": true,
+      "by": {
+        "SEC's ticker list: differs": 9,
+        "reports: no report yet": 11,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "BLK",
+      "one of the red team's eight": false,
+      "member months handed another set": 107,
+      "seen": true,
+      "by": {
+        "SEC's ticker list: differs": 46,
+        "name: agrees_only_within": 106,
+        "reports: no report yet": 107,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "CI",
+      "one of the red team's eight": false,
+      "member months handed another set": 38,
+      "seen": true,
+      "by": {
+        "name: agrees_by_another_name_of_the_company": 36,
+        "reports: no report yet": 38,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "DD",
+      "one of the red team's eight": false,
+      "member months handed another set": 21,
+      "seen": true,
+      "by": {
+        "name: agrees_by_another_name_of_the_company": 21,
+        "press release: differs": 1,
+        "reports: no report yet": 21,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "DINO",
+      "one of the red team's eight": false,
+      "member months handed another set": 36,
+      "seen": true,
+      "by": {
+        "SEC's ticker list: differs": 5,
+        "name: differs": 36,
+        "reports: no report yet": 36
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "DIS",
+      "one of the red team's eight": false,
+      "member months handed another set": 41,
+      "seen": true,
+      "by": {
+        "name: agrees_by_another_name_of_the_company": 30,
+        "reports: no report yet": 41,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "FTI",
+      "one of the red team's eight": false,
+      "member months handed another set": 13,
+      "seen": true,
+      "by": {
+        "name: differs": 13,
+        "reports: no report yet": 13
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "LIN",
+      "one of the red team's eight": false,
+      "member months handed another set": 132,
+      "seen": true,
+      "by": {
+        "name: agrees_by_another_name_of_the_company": 19,
+        "reports: no report yet": 22,
+        "reports: old report": 1
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "LLL",
+      "one of the red team's eight": false,
+      "member months handed another set": 43,
+      "seen": true,
+      "by": {
+        "name: agrees_by_another_name_of_the_company": 12,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "SKYD",
+      "one of the red team's eight": false,
+      "member months handed another set": 113,
+      "seen": true,
+      "by": {
+        "SEC's ticker list: differs": 52,
+        "name: agrees_by_another_name_of_the_company": 113,
+        "press release: differs": 1,
+        "reports: no report yet": 113
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "SNDK",
+      "one of the red team's eight": false,
+      "member months handed another set": 5,
+      "seen": true,
+      "by": {
+        "reports: no report yet": 5
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "STE",
+      "one of the red team's eight": false,
+      "member months handed another set": 84,
+      "seen": false,
+      "by": {}
+    },
+    {
+      "index": "sp500",
+      "key": "VTRS",
+      "one of the red team's eight": false,
+      "member months handed another set": 59,
+      "seen": true,
+      "by": {
+        "name: agrees_by_another_name_of_the_company": 59,
+        "reports: no report yet": 53
+      }
+    },
+    {
+      "index": "sp500",
+      "key": "XRX",
+      "one of the red team's eight": false,
+      "member months handed another set": 63,
+      "seen": true,
+      "by": {
+        "name: agrees_only_within": 63,
+        "reports: no report yet": 44,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp400",
+      "key": "ASH",
+      "one of the red team's eight": false,
+      "member months handed another set": 132,
+      "seen": true,
+      "by": {
+        "name: agrees_only_within": 132,
+        "reports: no report yet": 11
+      }
+    },
+    {
+      "index": "sp400",
+      "key": "AZPN",
+      "one of the red team's eight": false,
+      "member months handed another set": 12,
+      "seen": true,
+      "by": {
+        "SEC's ticker list: differs": 12,
+        "name: agrees_by_another_name_of_the_company": 12,
+        "reports: no report yet": 12,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp400",
+      "key": "BKH",
+      "one of the red team's eight": false,
+      "member months handed another set": 132,
+      "seen": true,
+      "by": {
+        "no row": 132
+      }
+    },
+    {
+      "index": "sp400",
+      "key": "NWE",
+      "one of the red team's eight": false,
+      "member months handed another set": 123,
+      "seen": true,
+      "by": {
+        "no row": 123
+      }
+    },
+    {
+      "index": "sp400",
+      "key": "PNFP",
+      "one of the red team's eight": false,
+      "member months handed another set": 114,
+      "seen": true,
+      "by": {
+        "SEC's ticker list: differs": 62,
+        "name: agrees_by_another_name_of_the_company": 103,
+        "reports: no report yet": 105,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp400",
+      "key": "QDEL",
+      "one of the red team's eight": false,
+      "member months handed another set": 49,
+      "seen": true,
+      "by": {
+        "SEC's ticker list: differs": 19,
+        "name: agrees_by_another_name_of_the_company": 22,
+        "reports: no report yet": 26,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp400",
+      "key": "RCM",
+      "one of the red team's eight": false,
+      "member months handed another set": 15,
+      "seen": true,
+      "by": {
+        "SEC's ticker list: differs": 15,
+        "name: agrees_by_another_name_of_the_company": 11,
+        "reports: no report yet": 15,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp400",
+      "key": "STE",
+      "one of the red team's eight": false,
+      "member months handed another set": 48,
+      "seen": true,
+      "by": {
+        "reports: no report yet": 41
+      }
+    },
+    {
+      "index": "sp400",
+      "key": "SWX",
+      "one of the red team's eight": false,
+      "member months handed another set": 126,
+      "seen": true,
+      "by": {
+        "name: agrees_only_within": 126,
+        "reports: no report yet": 8,
+        "successor notice": 1
+      }
+    },
+    {
+      "index": "sp400",
+      "key": "TKO",
+      "one of the red team's eight": false,
+      "member months handed another set": 63,
+      "seen": true,
+      "by": {
+        "SEC's ticker list: differs": 29,
+        "name: differs": 63,
+        "reports: no report yet": 63
+      }
+    },
+    {
+      "index": "sp400",
+      "key": "XRX",
+      "one of the red team's eight": false,
+      "member months handed another set": 30,
+      "seen": true,
+      "by": {
+        "name: agrees_only_within": 30
+      }
+    }
+  ],
+  "other_names_planted_and_not_seen": [
+    "sp500 STE"
+  ],
+  "the_table_as_the_lists_alone_make_it": {
+    "not as ruled": 18,
+    "by name": {
+      "AVGO": 2,
+      "CB": 1,
+      "JCI": 9,
+      "SKYD": 3,
+      "ARRS": 1,
+      "KNX": 2
+    }
+  }
+}
