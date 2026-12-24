@@ -436,6 +436,9 @@ questions:
       validation; the incremental IC is on the wrong side.
     reason_for_one_index: none
     noise_seed: 2000008
-    status: pre-registered
+    status: tested (25 Dec 2026)
     n_variants_tried: 1
-    result: not run
+    result: "not shown (t 0.51); the S&P 400, on the predicted side: no, clears both bars at 5%: no"
+    report_path:
+      - research/workstreams/ws_02/results/WS02-ALL_sp500.json
+      - research/workstreams/ws_02/results/WS02-ALL_sp400.json
