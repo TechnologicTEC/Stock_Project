@@ -2467,3 +2467,33 @@ own choice of tests.
 
 **Blockers**
 - Part B's rule for issue 1 waits for its ruling.
+
+## 2026-12-25 · Lead · THE MARKET CAPS, PART B: the rulings are in the lab and the new table is made, and it is NOT IN USE. STOPPED: two of its four checks do not pass, and one cell moved outside ruling B (first commit 9:45pm, written from 11:02pm NZ, from the clock)
+
+**Done** (branch `lead/market-caps-review`)
+- `a9a705e` the four rulings A to D, and ruling 5 in `RULES.md` before any price was changed. `ad60717` the SEC calls as a script, counted by the function that fetches.
+- `63a22db` ruling 7's second run, the 775 calls, and the deal rule on the full lists.
+- `16bd64e` part B's rules in the lab, with Carnival's and Under Armour's rows, each citing its filing.
+- `3717279` the sixth build, the row-by-row comparison and the four checks. `5436987` WS-02 in `CLOSED`.
+- The commit that holds this line: their results, ruling 6 on the Phase 4 list, and the records.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- The bound for Under Armour alone: no figure moved.
+- The deal rule on the full lists: 575 of 88,046 member months of the test window (0.65%), 42 of the 44 caught. Pinnacle's two are the known limit.
+- The sixth build: 952 of 119,347 rows changed, each put down to one ruling: a deal 634, Carnival 124, a count that waits 80, transition reports 49, dated ahead 34, amendments 22, Under Armour 9.
+  720 months lose their market cap and 6 gain one.
+- Under Armour's 32 holds all match the right returns; the 12 across 8 Apr 2016 have none.
+
+**Failed, or not as it should be**
+- The check beside the quarter's average: 23 names not read before. The check of whose filings: 329 member months not read before. Neither is this table's doing.
+- Under Armour's `adv_dollar` on 30 Dec 2016 moved, outside the 8 days of ruling B: it averages 21 days and reaches back before 7 Dec.
+- The table was made before its script was committed: the hook had refused the commit and the build was already queued. It was not made again; the rebuild from the
+  commit gives every row. The hook refused three commits in all, each over a test that held an older rule or list.
+- The build took 8 minutes. The rebuild, in small groups of names, takes 69 seconds.
+- One new script was first put together with a shell command and not the file tools.
+
+**Not done**
+- The table in use and its hash; issues 9 to 11, 13 and 14; report 02c; the baseline; the pull request. No entry and no gate was run.
+
+**Waiting on the owner**
+- The three rulings at the top of `HANDOFF.md`.

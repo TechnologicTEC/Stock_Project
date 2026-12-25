@@ -10601,3 +10601,24 @@ the check read the merge the same wrong way for both.
 - The bound takes every candidate day of 15% or more as wrong, real moves among them, so that no name is judged by eye.
 
 **Found and not ruled**: DWDP on 3 June 2019 and ten candidates (report 02c, Section 2).
+
+## 2026-12-25 (THE MARKET CAPS, PART B: the rules in the lab, one price put right, a new table not yet in use)
+
+**The rulings** are word for word in `HANDOFF.md`.
+
+| What changed | Where | Why |
+|---|---|---|
+| No market cap while a newer count waits | `research/lab/market_cap.py` | Issue 2 |
+| None on a count from before a deal completed within 24 months of an S-4 | `research/lab/deals.py`, `market_cap.py` | Ruling 1 |
+| An amendment's value from the day it is filed; 10-KT and 10-QT read; no count dated after its filing day | `research/lab/share_counts.py` | Issues 3, 4 and 5 |
+| A class ruling may carry a day (`from_day`); Carnival by the average to 7 May 2026 | `research/lab/share_classes.py`, `phase-1/share_class_rulings.csv` | Rulings D and 3 |
+| UAA: class A's closes from 8 Apr to 6 Dec 2016. The only price changed | `phase-1/price_pieces.csv` | Ruling 2 |
+| Johnson Controls has no market cap through 31 Oct 2016; a feature is handed a count's source and age | `research/lab/feature_tables.py`, `phase_2/market_cap_blank.csv`, `features/filed.py` | Issue 12 and part B |
+| Four standing checks, run when the table is made | `phase_2/market_caps_checks.py` | Issue 8 |
+| WS-02 is closed for the hook; what else its tests import runs them too | `research/lab/hook_set.py` | Part B |
+
+**Readings settled by the lead, for the owner to strike**
+- The three rules on how a count is read hold for a quarter's average as well as for an ordinary count.
+- The engine is not changed: its own function is handed the share counts with the three rules already put to them.
+- A blanked row keeps its count, its source and the unchecked figure; `market_cap` alone is empty, with the reason beside it.
+- A row is put down to the last ruling that changed it. None was changed by two.

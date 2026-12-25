@@ -246,7 +246,8 @@ def test_the_phase_4_list_and_the_hand_over_count_the_same():
     import yaml
 
     items = yaml.safe_load((REPO / "research/registry/ws-00.yaml").read_text(encoding="utf-8"))["phase_4_list"]
-    assert list(items)[-2:] == ["the_fallback_for_an_exchange_alpaca_py_does_not_know", "one_locked_set_of_package_versions"]
+    assert list(items)[-3:] == ["the_fallback_for_an_exchange_alpaca_py_does_not_know", "one_locked_set_of_package_versions",
+                                "hand_outs_the_price_series_miss"]                    # the third on 25 Dec 2026, ruling 6 on the market caps
     assert f"Phase 4 holds {len(items)} items" in _words("research/HANDOFF.md")
     assert f"so the list holds {len(items)}" in _words("research/reports/01-factor-lab.md")
 

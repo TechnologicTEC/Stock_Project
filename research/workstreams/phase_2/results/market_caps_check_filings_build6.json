@@ -1,0 +1,1461 @@
+{
+  "what_it_is": "\nTHE FOUR STANDING CHECKS OF THE LAB'S MARKET CAPS (the owner, 25 Dec 2026, on issue 8 of the review: \"They run when the table is made, not in the hook\"). The rules are\nthis text, committed before the first run. A table made again passes all four before it is used. NO RETURN IS READ, NO CALL IS MADE. Each is a run of its\nown with a result of its own, so the four can run beside each other.\n\n  rebuild    the table is what today's code and files give: the build's own function makes every row again, and no row differs in any column\n  average    an ordinary count beside the quarter's average the same company filed (at most 280 days old, on one share basis). A name whose count is outside 0.8 to\n             1.25 times it in SIX MEMBER MONTHS or more is read by a person. The review did that on 25 Dec 2026 for the names in its measures.json, part 5.\n             PASSES where every such name today is one of those. It sees one class counted for several, and a count off by a quarter; a count newer than the\n             average after a deal lands here too, and so does an average filed in thousands\n  close      the close beside another pull of the same day (raw/alpaca/raw_and_split, Phase 0's, from 10 Nov 2020). PASSES where no close is more than 0.1%\n             off. A name or a day with nothing beside it is counted, not passed\n  filings    whose company number each row has, held to what the lab's lists were not made from, by the sixth check of the filed figures\n             (filed_check_right_company, its screen and its record of what was read) put to this table's numbers. The member months a ruling already\n             gives another company in the filed figures (filed_for_rulings.csv) are left out and counted. PASSES where every case that says who a company IS\n             (the ticker lists, the names, the press releases, today's numbers) was read before; the other lists speak of gaps between reports, which this\n             table does not carry filings across, and are counted alone\nA failure is brought to the owner.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.market_caps_checks rebuild|average|close|filings [<ending>]\nwhere the ending names a table not in use yet (build6); with none, the table in use\n",
+  "run": {
+    "repo_commit": "37172790c51800b4267aee11102b64f24436cc85",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "check": "filings",
+  "table": "universe_<index>_build6.parquet",
+  "passes": false,
+  "found": {
+    "member_months": {
+      "sp500": 66455,
+      "sp400": 52797
+    },
+    "left_out_as_ruled": 18,
+    "cases_today": {
+      "name: differs": 4129,
+      "name: agrees_only_within": 10964,
+      "name: agrees_by_another_name_of_the_company": 5324,
+      "SEC's ticker list: not in the list": 711,
+      "SEC's ticker list: agrees, other ticker": 552,
+      "reports: no report yet": 445,
+      "SEC's ticker list: differs": 178,
+      "successor notice": 33,
+      "press release: another name": 13,
+      "change of company": 32,
+      "name: no_name_to_check": 133,
+      "one company under two names": 5,
+      "back with another company": 5,
+      "press release: differs": 7,
+      "change: in_between": 14,
+      "change: earlier_too_long": 5,
+      "reports: old report": 44,
+      "change: later_too_early": 2
+    },
+    "not_read_before": {
+      "SEC's ticker list: differs": 1,
+      "back with another company": 1,
+      "change of company": 14,
+      "change: earlier_too_long": 4,
+      "change: in_between": 7,
+      "change: later_too_early": 1,
+      "name: agrees_by_another_name_of_the_company": 1,
+      "name: agrees_only_within": 325,
+      "name: no_name_to_check": 1,
+      "press release: another name": 1,
+      "reports: no report yet": 2,
+      "reports: old report": 1,
+      "successor notice": 4
+    },
+    "of_them_who_a_company_is": [
+      [
+        "SEC's ticker list: differs",
+        "sp400",
+        "NWE",
+        "2023-10-31",
+        "0001993004"
+      ],
+      [
+        "name: agrees_by_another_name_of_the_company",
+        "sp400",
+        "PRG",
+        "2020-10-30",
+        "0001808834"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2016-09-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2016-10-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2016-11-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2016-12-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2017-01-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2017-02-28",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2017-03-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2017-04-28",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2017-05-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2017-06-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2017-07-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2017-08-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2017-09-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2017-10-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2017-11-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2017-12-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2018-01-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2018-02-28",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2018-03-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2018-04-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2018-05-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2018-06-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2018-07-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2018-08-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2018-09-28",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2018-10-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2018-11-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2018-12-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2019-01-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2019-02-28",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2019-03-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2019-04-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2019-05-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2019-06-28",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2019-07-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2019-08-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2019-09-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2019-10-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2019-11-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2019-12-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2020-01-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2020-02-28",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2020-03-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2020-04-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2020-05-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2020-06-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2020-07-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2020-08-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2020-09-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2020-10-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2020-11-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2020-12-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2021-01-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2021-02-26",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2021-03-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2021-04-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2021-05-28",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2021-06-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2021-07-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2021-08-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2021-09-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2021-10-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2021-11-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2021-12-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2022-01-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2022-02-28",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2022-03-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2022-04-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2022-05-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2022-06-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2022-07-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2022-08-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2022-09-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2022-10-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2022-11-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2022-12-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2023-01-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2023-02-28",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2023-03-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2023-04-28",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2023-05-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2023-06-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2023-07-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2023-08-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2023-09-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2023-10-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2023-11-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2023-12-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2024-01-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2024-02-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2024-03-28",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2024-04-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2024-05-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2024-06-28",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2024-07-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2024-08-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2024-09-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2024-10-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2024-11-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2024-12-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2025-01-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2025-02-28",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2025-03-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2025-04-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2025-05-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2025-06-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2025-07-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2025-08-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2025-09-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2025-10-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2025-11-28",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2025-12-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2026-01-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2026-02-27",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2026-03-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2026-04-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2026-05-29",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2026-06-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2026-07-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2026-08-31",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2026-09-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2026-10-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "ASH",
+        "2026-11-30",
+        "0001674862"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2023-10-31",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2023-11-30",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2023-12-29",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2024-01-31",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2024-02-29",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2024-03-28",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2024-04-30",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2024-05-31",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2024-06-28",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2024-07-31",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2024-08-30",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2024-09-30",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2024-10-31",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2024-11-29",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2024-12-31",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2025-01-31",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2025-02-28",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2025-03-31",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2025-04-30",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2025-05-30",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2025-06-30",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2025-07-31",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2025-08-29",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2025-09-30",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2025-10-31",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2025-11-28",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2025-12-31",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2026-01-30",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2026-02-27",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2026-03-31",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2026-04-30",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2026-05-29",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2026-06-30",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2026-07-31",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2026-08-31",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2026-09-30",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "NWE",
+        "2026-10-30",
+        "0001993004"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2017-05-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2017-06-30",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2017-07-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2017-08-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2017-09-29",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2017-10-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2017-11-30",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2017-12-29",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2018-01-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2018-02-28",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2018-03-29",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2018-04-30",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2018-05-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2018-06-29",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2018-07-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2018-08-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2018-09-28",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2018-10-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2018-11-30",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2018-12-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2019-01-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2019-02-28",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2019-03-29",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2019-04-30",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2019-05-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2019-06-28",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2019-07-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2019-08-30",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2019-09-30",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2019-10-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2019-11-29",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2019-12-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2020-01-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2020-02-28",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2020-03-31",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2020-04-30",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2020-05-29",
+        "0001692115"
+      ],
+      [
+        "name: agrees_only_within",
+        "sp400",
+        "SWX",
+        "2020-06-30",
+        "0001692115"
+      ]
+    ],
+    "how_many": 329
+  }
+}

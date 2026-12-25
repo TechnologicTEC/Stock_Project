@@ -149,8 +149,7 @@ def filings(ending: str) -> tuple[bool, dict]:
                 numbers[index][(as_of.isoformat(), key)] = cik
     beside = sixth.sources()
     beside.calendar = calendar = sorted({day for rows in numbers.values() for day, _ in rows})
-    handed = {index: {place: {cik} for place, cik in rows.items()} for index, rows in numbers.items()}
-    lists = sixth.screen(handed, numbers, beside)
+    lists = sixth.screen(numbers, numbers, beside)                         # each row's own company number is all the filings it is handed
     read, since = sixth.cases_of(json.loads(sixth.READ_THEN.read_text(encoding="utf-8")), calendar), sixth.read_since(sixth.READ_SINCE)
     now = sixth.cases_of(lists, calendar)
     new = sixth.unread(now, read, rulings, calendar, since)
