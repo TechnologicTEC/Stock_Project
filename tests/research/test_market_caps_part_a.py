@@ -131,6 +131,24 @@ def test_a_crossing_needs_twenty_days_on_each_side():
     assert back.change_places(one, two) is None
 
 
+def test_a_worker_stays_off_the_network_after_it_has_started():
+    """The block on the network is lifted when Python throws its holder away, so a worker has to keep hold of it."""
+    import subprocess
+    import sys
+    from pathlib import Path
+
+    code = ("import gc, socket\n"
+            "from research.workstreams.phase_2 import market_caps_returns as back\n"
+            "back._stay_offline()\n"
+            "gc.collect()\n"
+            "try:\n"
+            "    socket.create_connection(('127.0.0.1', 9), timeout=0.2)\n"
+            "except Exception as exc:\n"
+            "    print(type(exc).__name__)\n")
+    got = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, cwd=Path(__file__).resolve().parents[2])
+    assert got.stdout.strip().splitlines()[-1:] == ["DryRunCallError"], got.stderr[-500:]
+
+
 # --- the bound on a mean IC --------------------------------------------------------------------------------------
 
 def _rho(x, y):

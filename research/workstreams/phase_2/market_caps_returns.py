@@ -39,6 +39,9 @@ price series read them. None is entered after May 2024. No IC is made.
    already. One call a filing. Under Armour: its 8-Ks of 1 Nov to 31 Dec 2016 and the first 10-K after. Carnival: every 10-K and 10-Q whose cover
    count is in use in a member month, and the 8-K of 7 May 2026 (item 2.01).
 
+STARTED TWICE. The first start was stopped after ten minutes with nothing printed and nothing written: it read a name's split list from disk again for
+every member month. Since then the companies' files are read once, by four workers. No rule above changed.
+
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.market_caps_returns
 """
 from __future__ import annotations
@@ -46,6 +49,7 @@ from __future__ import annotations
 import json
 import re
 from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
 from datetime import date
 from pathlib import Path
 from statistics import median
@@ -62,6 +66,7 @@ DIFFERENT = 0.05
 BIG_STEP = 1.4
 SPLIT_SIZES = (1.5, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 10.0, 15.0, 20.0, 25.0, 30.0, 40.0, 50.0)
 SPLIT_WITHIN = 0.01
+WORKERS = 4
 SIDE_DAYS, SIDE_SHARE, SIDE_GAP = 20, 0.95, 0.02
 AVERAGES = ("WeightedAverageNumberOfSharesOutstandingBasic", "WeightedAverageNumberOfDilutedSharesOutstanding")
 DIVIDEND_LISTS = ("cash_dividends_2016-01-01_to_2026-11-30.json", "cash_dividends_earlier_tickers_2016-01-01_to_2026-11-30.json")
@@ -126,6 +131,54 @@ def change_places(one: dict, two: dict) -> dict | None:
     if median(gaps[:at]) < SIDE_GAP or median(gaps[at:]) < SIDE_GAP:
         return None
     return {"day": days[at], "before": at, "after": len(days) - at, "gap_before": round(median(gaps[:at]), 4), "gap_after": round(median(gaps[at:]), 4)}
+
+
+_HELD: list = []                         # the block on the network lasts as long as its holder is kept
+
+
+def _stay_offline() -> None:
+    from research.lab import pull
+
+    _HELD.append(pull.no_network())
+    _HELD[-1].__enter__()
+
+
+def _offline() -> None:
+    """A worker is a process of its own: it refuses the network and opens the scratch database, as its parent does."""
+    from research.lab import paths
+    from research.lab0 import guard
+
+    _stay_offline()
+    guard.use_scratch(paths.scratch_db())
+
+
+def company_facts(cik: str) -> dict | None:
+    """One company's share counts, averages and restated averages from its facts file, or None where none is held."""
+    from research.lab import market_cap, paths, share_classes
+    from research.lab import share_count_candidates as rules
+    from research.lab0 import edgar_raw
+
+    whole = next((edgar_raw.read_json(path) for path in (paths.raw(folder, "companyfacts") / f"CIK{cik}.json.gz" for folder in ("edgar", "edgar_phase1")) if path.is_file()), None)
+    if whole is None:
+        return None
+    averages = [{"tag": tag, **{word: fact[word] for word in ("start", "end", "filed", "val")}} for tag in AVERAGES
+                for fact in ((whole.get("facts") or {}).get("us-gaap", {}).get(tag, {}).get("units", {}) or {}).get("shares", [])
+                if fact.get("start") and fact.get("end") and fact.get("filed") and fact.get("val")]
+    return {"sources": rules.without_zero_counts(market_cap.counts_from(whole)), "restated": restated(averages), "averages": share_classes.quarters_average(whole)}
+
+
+def price_facts(key: str) -> dict:
+    """One key's stretches, closes as traded and splits; "none" says why where it has no series."""
+    from research.lab import prices
+
+    files = prices.default_files()
+    try:
+        stretches = prices.stretches_for(key, files)
+    except (ValueError, FileNotFoundError) as exc:
+        return {"none": str(exc)[:80], "splits": []}
+    if not stretches:
+        return {"none": "no price file", "splits": []}
+    return {"none": None, "stretches": stretches, "raw": {day: close for day, close, _ in prices.own_bars(key, files)}, "splits": prices.share_splits(key, files)}
 
 
 def main() -> None:
@@ -248,31 +301,18 @@ def main() -> None:
         for row in rows[index]:
             if row["cik"]:
                 ciks_of.setdefault(row["ticker"], {}).setdefault(row["cik"], []).append(row["date"])
-    facts_of: dict = {}
-
-    def facts(cik: str) -> dict | None:
-        if cik not in facts_of:
-            whole = next((edgar_raw.read_json(path) for path in (paths.raw(folder, "companyfacts") / f"CIK{cik}.json.gz" for folder in ("edgar", "edgar_phase1")) if path.is_file()), None)
-            if whole is None:
-                facts_of[cik] = None
-            else:
-                averages = [{"tag": tag, **{word: fact[word] for word in ("start", "end", "filed", "val")}} for tag in AVERAGES
-                            for fact in ((whole.get("facts") or {}).get("us-gaap", {}).get(tag, {}).get("units", {}) or {}).get("shares", [])
-                            if fact.get("start") and fact.get("end") and fact.get("filed") and fact.get("val")]
-                facts_of[cik] = {"sources": rules.without_zero_counts(market_cap.counts_from(whole)), "restated": restated(averages), "averages": share_classes.quarters_average(whole)}
-        return facts_of[cik]
+    keys, ciks = sorted(ciks_of), sorted({cik for one in ciks_of.values() for cik in one} | {"0000815097"})
+    with ProcessPoolExecutor(WORKERS, initializer=_offline) as pool:
+        facts_of = dict(zip(ciks, pool.map(company_facts, ciks, chunksize=10)))
+        price_of = dict(zip(keys, pool.map(price_facts, keys, chunksize=10)))
+    facts = facts_of.get
 
     steps, no_series = [], []
-    for key in sorted(ciks_of):
-        try:
-            stretches = prices.stretches_for(key, files)
-        except (ValueError, FileNotFoundError) as exc:
-            no_series.append(f"{key}: {str(exc)[:80]}")
+    for key in keys:
+        if price_of[key]["none"] is not None:
+            no_series.append(f"{key}: {price_of[key]['none']}")
             continue
-        if not stretches:
-            no_series.append(f"{key}: no price file")
-            continue
-        raw = {day: close for day, close, _ in prices.own_bars(key, files)}
+        stretches, raw = price_of[key]["stretches"], price_of[key]["raw"]
         for at, stretch in enumerate(stretches):
             closes = stretch["closes"]
             pairs = list(zip(closes.index, closes.index[1:], [float(b) / float(a) if a else 1.0 for a, b in zip(closes, closes.iloc[1:])]))
@@ -305,7 +345,7 @@ def main() -> None:
             key, cik, as_of = row["ticker"], row["cik"], row["date"]
             if row["market_cap"] is None or facts(cik) is None:
                 continue
-            splits = prices.share_splits(key, files)
+            splits = price_of[key]["splits"]
             if row["share_count_source"] in market_cap.SOURCES:
                 if (cik, key) not in walks:
                     walks[(cik, key)] = market_cap.accepted_counts(facts(cik)["sources"], splits)
