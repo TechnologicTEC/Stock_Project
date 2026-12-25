@@ -47,13 +47,20 @@ BESIDE THEM: how many of the same months the ruling on issue 2 (no market cap wh
 COUNTED over every member month with a market cap, less Johnson Controls' eight already ruled blank, for each index, and for the test window apart
 (as-of days to 30 April 2024); by year and by sector for the share left blank.
 
-    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.market_caps_deals
+MEASURED AGAIN ON THE FULL LISTS (ruling 1, 25 Dec 2026), once the pages that were not on disk are fetched (market_caps_filings.py), still on the table of 11 Dec
+2026: as=<name> gives the new result a name of its own. No rule above is changed; the two indexes now run in a process each. RULING 1'S LIMITS, for rule (b)
+with 24 months ("b, two years"): it comes back to the owner if it blanks over 1% of the member months in the test window, or catches fewer than 39 of the 44
+(with the ruling on issue 2 or without is given for both; the 39 of report 02c is the rule by itself).
+
+    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.market_caps_deals [as=<name>]
 """
 from __future__ import annotations
 
 import json
 import math
+import sys
 from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -72,6 +79,16 @@ RULES = {"a": "a", "b": "b", "a, amendments too": "a_amended", "a, by the report
          "b, two years": "b_two_years"}
 JUMPS_EXPECTED = {"sp500": (85, 73), "sp400": (85, 74)}
 _EDGE = 1e-9
+
+
+def result_path(words: list[str], default: Path) -> Path:
+    """Where the result goes: the script's own name, or the one given as as=<name>. A second measurement never takes the first one's file."""
+    if not words:
+        return default
+    name = words[0].removeprefix("as=")
+    if len(words) > 1 or not words[0].startswith("as=") or not name.replace("_", "").isalnum():
+        raise SystemExit("the one word this script knows is as=<a name of letters, figures and _>")
+    return default.with_name(f"{name}.json")
 
 
 def is_deal(form, items, *, amendments: bool = False) -> bool:
@@ -195,12 +212,23 @@ def table_rows(index: str) -> list[dict]:
     return rows
 
 
-def main() -> None:
-    from research.lab import engine_pin, market_cap, paths, prices, results, share_classes
-    from research.lab import share_count_candidates as rules
-    from research.lab0 import edgar_raw, guard
+def _offline() -> None:
+    from research.workstreams.phase_2 import market_caps_returns
 
-    guard.use_scratch(paths.scratch_db())
+    market_caps_returns._offline()
+
+
+def by_hand_months() -> dict[tuple, dict]:
+    return {(one["index"], one["key"], date.fromisoformat(day)): one for one in json.loads(JUMPS_BY_HAND.read_text(encoding="utf-8"))
+            for day in one["as_of_days_at_the_wrong_level"]}
+
+
+def of_the_indexes(indexes: tuple[str, ...]) -> tuple[dict, dict]:
+    """(each index's part of the result, the months found wrong by hand as measured). One index a process, so that the whole takes about a minute."""
+    from research.lab import market_cap, paths, prices, share_classes
+    from research.lab import share_count_candidates as rules
+    from research.lab0 import edgar_raw
+
     files = prices.default_files()
     lists = FilingLists()
     rulings = share_classes.read_rulings(TABLES / "share_class_rulings.csv")
@@ -230,11 +258,10 @@ def main() -> None:
     def on_basis(count: dict, series: list, key: str, day: date) -> float:
         return count["value"] * market_cap.split_scaling(count, market_cap.count_before(count, series), splits(key), day)["factor"]
 
-    by_hand = {(one["index"], one["key"], date.fromisoformat(day)): one for one in json.loads(JUMPS_BY_HAND.read_text(encoding="utf-8"))
-               for day in one["as_of_days_at_the_wrong_level"]}
-    out = {"what_it_is": __doc__, "run": engine_pin.stamp(), "indexes": {}}
+    by_hand = by_hand_months()
+    out: dict = {"indexes": {}}
     measured: dict[tuple, dict] = {}
-    for index in INDEXES:
+    for index in indexes:
         rows = table_rows(index)
         with_cap = [row for row in rows if row["market_cap"] is not None]
         of_key: dict[str, list] = {}
@@ -339,12 +366,27 @@ def main() -> None:
         for label in parts:
             for word in ("a", "b"):
                 print(index, label, word, json.dumps(out["indexes"][index]["rules"][label][word]), flush=True)
+    return out["indexes"], {month: measured[month] for month in by_hand if month[0] in indexes}
+
+
+def main() -> None:
+    from research.lab import engine_pin, paths, results
+    from research.lab0 import guard
+
+    result = result_path(sys.argv[1:], RESULT)
+    guard.use_scratch(paths.scratch_db())
+    by_hand, measured = by_hand_months(), {}
+    out: dict = {"what_it_is": __doc__, "run": engine_pin.stamp(), "indexes": {}}
+    with ProcessPoolExecutor(len(INDEXES), initializer=_offline) as pool:
+        for part, hand in pool.map(of_the_indexes, [(index,) for index in INDEXES]):
+            out["indexes"].update(part)
+            measured.update(hand)
     out["the_44_one_by_one"] = [{"index": index, "key": key, "as_of": day, "in_window": day <= WINDOW_END, "verdict_by_hand": one["verdict"],
                                  **{name: measured[(index, key, day)][name] for name in ("a", "b", "b_two_years", "waits", "hole", "shown_old")},
                                  "count_of": measured[(index, key, day)]["counted_on"],
                                  "last_deal": measured[(index, key, day)]["last_deal"]} for (index, key, day), one in sorted(by_hand.items())]
     guard.assert_scratch(paths.scratch_db())
-    print(results.write_new(RESULT, out, default=str).name)
+    print(results.write_new(result, out, default=str).name)
 
 
 if __name__ == "__main__":

@@ -43,7 +43,10 @@ they read is the existing score's. They are listed for the report, not bounded.
 RUN A SECOND TIME, FOR UNDER ARMOUR ALONE (added after the first run, which stands): the word UAA leaves the days out and changes nothing else. It is what
 the owner's question named, and its result is a file of its own, market_caps_ic_bound_uaa.json.
 
-    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.market_caps_ic_bound [UAA]
+AND ONCE MORE FROM THE COMMIT (ruling 7, 25 Dec 2026): the run for Under Armour alone was made before this script's last change was committed. as=<name> gives
+the new result a name of its own; nothing else is changed by it.
+
+    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.market_caps_ic_bound [UAA] [as=<name>]
 """
 from __future__ import annotations
 
@@ -123,6 +126,14 @@ def days_taken_as_wrong(more: dict) -> list[tuple[str, date]]:
     return sorted(found)
 
 
+def asked(words: list[str]) -> tuple[bool, Path]:
+    """(whether it is Under Armour alone, where the result goes)."""
+    from research.workstreams.phase_2.market_caps_deals import result_path
+
+    alone = words[:1] == [ARMOUR]
+    return alone, result_path(words[1:] if alone else words, RESULT.with_name("market_caps_ic_bound_uaa.json") if alone else RESULT)
+
+
 def main() -> None:
     import pandas as pd
 
@@ -132,9 +143,7 @@ def main() -> None:
 
     guard.use_scratch(paths.scratch_db())
     armour = json.loads(RETURNS.read_text(encoding="utf-8"))["1_under_armour"]["holds"]
-    alone = sys.argv[1:] == [ARMOUR]
-    if sys.argv[1:] and not alone:
-        raise SystemExit(f"the one word this script knows is {ARMOUR}")
+    alone, result = asked(sys.argv[1:])
     wrong_days = [] if alone else days_taken_as_wrong(json.loads(MORE.read_text(encoding="utf-8")))
     out: dict = {"what_it_is": __doc__, "run": engine_pin.stamp(), "days_taken_as_wrong": wrong_days, "indexes": {}}
     for index in INDEXES:
@@ -254,7 +263,7 @@ def main() -> None:
                   f"(moves {head['the_noise_bar_moves_by_at_most']:.3f}) | could change: {head['the_verdict_could_change']}", flush=True)
         print(index, json.dumps(summary), flush=True)
     guard.assert_scratch(paths.scratch_db())
-    print(results.write_new(RESULT.with_name("market_caps_ic_bound_uaa.json") if alone else RESULT, out, default=str).name)
+    print(results.write_new(result, out, default=str).name)
 
 
 if __name__ == "__main__":
