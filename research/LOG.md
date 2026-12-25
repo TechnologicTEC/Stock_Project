@@ -2352,3 +2352,84 @@ own choice of tests.
 
 **Next**
 - The pull request. Then WS-02's five steps, in `HANDOFF.md`.
+
+## 2026-12-25 · Lead · WS-02 IS CLOSED: seven quality signals and their combination, none shown; the branch, the review's ten issues and the registry checked (written from 5:34pm NZ, from the clock)
+
+- **The result.** All eight entries ran once in each index, and every one is "not shown". None is promoted, and
+  none is put on the watchlist now. The program's count of tests goes from 54 to 62
+  (`research/findings/ws_02.md`; the figures are in `HANDOFF.md`, "WS-02, quality: closed").
+- **The branch.** GitHub's `main` was already in it, so the merge brought nothing. Its 65 commits, `fb2b1c0` to
+  `8ffe1b5`, change 182 files. 138 are on Section 9's list, and 44 are the red team's (`research/reviews/ws_02_review.md` and
+  `research/reviews/ws_02/`), which Section 9 allows. There is no other.
+- **The review's ten issues.** Issues 1 to 8 are resolved where part 6 of WS-02's log says. The report's tables copied
+  from the review were held to it by a script: 16 of 16 rows of intervals and 8 of 8 rows of coverage are the same. Issue 9
+  is on the lead's open list, and issue 10 stands as a limit.
+- **Nothing recorded was changed.** Held to its first commit (`8d8262a`), the registry differs in the status, the result and
+  the report path of each entry, and in the dated note beside WS02-DGPA, which is a comment. No run file and no file of
+  the review was changed after its commit; 16 were renamed to `_run1`, each to the letter.
+- **The notes on papers.** `ws-02-additions.md` and `ws-02-papers-reopened.md` are moved to `research/literature/`, with their paths in
+  `findings.py`, `findings_words.md`, the report's test and `CANDIDATES.md`. The report was made again: one line of it
+  changed, by that path alone, and its 212 tests pass.
+- **What `RULES.md` keeps out.** Every commit's author, message and added lines were searched (294,890 lines): nothing found, with
+  a planted line of each of 13 kinds seen by the search. The check that git runs before a push passes too.
+- No entry was run and none registered, no return was read, no data was pulled, and `research/lab/hook_set.py` was not touched.
+
+**Left as it is**
+- A comment at the head of `registry/ws_02.yaml` names the notes' old folder. It is among the registry's words, which
+  are not changed.
+
+**On the lead's open list** (`HANDOFF.md`, "For the lead")
+- The watchlist's one written rule, for every entry, due before the end of the program.
+- WS02-DGPA's "yes" read together with its side.
+- The hashes of the lab's tables written into the results made from them.
+- WS-02 in `CLOSED`, in `hook_set.py`, once it is on `main`.
+
+**Waiting on the owner**
+- The push of this branch, its pull request and its merge.
+
+**Blockers**
+- None.
+
+## 2026-12-25 · Lead · THE COMMIT HOOK IS FASTER: about 287 seconds before, 207 after, with no test taken out; the registry check reads an unfinished merge; a red team's result files get the short set (first commit 5:12pm, written from 7:32pm NZ, from the clock)
+
+**Done** (branch `lead/faster-hook`)
+- `1e7e6ae` the time measured before anything was changed, by file and by test, with what else ran (`phase_2/hook_times.py`).
+- `26ae3f1` the slowest files share what they set up; the two repairs, tests first (12 of the new tests seen to fail, the
+  controls beside them passing); the faults to plant and their rule, before they were run.
+- `7ca1e8d` the planted faults and the times after.
+- `8192cfd` GitHub's `main`, WS-02 in it. No file conflicted. It was held open before its commit, so the hook ran in an
+  unfinished merge: the old check found 16 problems there, one for each of WS-02's reports, and the new one none.
+- `ffde464` the baseline's rule, and the run timed with WS-02's tests in it.
+- The commit that holds this line: the baseline's result, the hand-over, this entry, the changelog.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- **The whole run**, turn about with no other test run on the PC: 277.5 and 295.7 s before (`hook_times_before_2.json`, `_3`),
+  217.9 and 195.6 s after (`hook_times_after_2.json`, `_3`): 28% less on the two pairs together. The first measure was 308.5 s
+  (`_before_1`). The tests go from 3,712 to 3,759: 47 more, and none fewer.
+- With WS-02's 552 tests in it: 227.2 s for 4,311 (`hook_times_after_ws_02.json`).
+- **By file**, seconds of work, the last pair: `test_lab_harness_registry.py` 315 to 189; WS-06's `test_the_twelve.py` 85 to 18;
+  `test_known_null_3_run.py` 41 to 3; `_2_run.py` 23 to 14; `test_lab_noise_file.py` 20 to 11; `test_lab_registered.py` 45 to 35.
+  `test_lab_registry.py` (103 to 102) and `test_lab_registry_combination.py` (40 to 43) did not fall: they hold 12 new tests, and
+  their time is git's.
+- **Planted faults** (`hook_faults_1.json`, `_2.json`): 79, all caught. 65 were planted in both copies, and of the tests both
+  have the same ones fail before and after; 14 are the repairs' and the sharing's own. With none planted no test fails. Each of the 43 changed
+  tests of the largest file fails by a fault of its own kind in both.
+- **The baseline** at `ffde464`: the rule passes, 2,904 of 2,905 values equal, the commit's name the other (`faster_hook_compare.json`).
+
+**Failed, or not as it should be**
+- In the first round five changed tests had failed by one fault alone, the one that stops every run. The second round was
+  added for them.
+- An unfinished merge also let a bad combination entry through: the check took it for one not committed yet. Found while the tests
+  were written, and put right with the rest.
+- Times taken with both copies running at once showed one file slower that is not. They were thrown away.
+
+**Not done**
+- **No run was timed with two sessions working**, which is when it took 6 to 14 minutes.
+- WS-02's own tests, 131 s of work, were not looked at, and WS-02 is not in `CLOSED`.
+- No package was added, no entry was run, no new feature's return was read, no data was pulled. The hook's own text is not changed.
+
+**Waiting on the owner**
+- The push of this branch, its pull request and its merge.
+
+**Blockers**
+- None.

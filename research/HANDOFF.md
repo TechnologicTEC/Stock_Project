@@ -1,17 +1,19 @@
-# Research hand-over: the filed figures are done, and what a workstream starts from
+# Research hand-over: WS-02 is closed, and what a workstream starts from
 
-Brought up to date 24 Dec 2026, from 8:51pm NZ (from the clock), by the lead, on branch
-`lead/filed-figures-review`. **The filed figures are made again and checked; what is left is their pull
-request, and then WS-02.** The next section says what was decided and what came out. After it comes what
-holds for any workstream, and last the
-section on WS-02, quality. The standing rules are `research/RULES.md`; the
+Brought up to date 25 Dec 2026, from 7:32pm NZ (from the clock), by the lead, on branch
+`lead/faster-hook`. **WS-02, quality, is closed and on `main`: all eight entries not shown.** What it leaves for the
+lead is under "The lead's open list". **The commit hook is faster**, the registry check reads an unfinished merge, and
+a red team's result files get the short set: "For the lead", "The hook" and "An unfinished merge". That
+branch waits for its pull request. The next section, on the filed
+figures, is as it was on 24 Dec 2026. After it comes what holds for any workstream, and last the
+section on WS-02. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
 
 ## The filed figures: what was decided and what came out
 
 **In one line**: rules 14 to 19 are in the tables of 24 Dec 2026, 7:32pm NZ; every check and the baseline
-pass; no item loses over 5% of its figures or of its years before; the branch waits for its pull request.
+pass; no item loses over 5% of its figures or of its years before; the branch is on `main` since 24 Dec 2026.
 
 **The tables and the code go together.** The files in the data folder are the new ones, and a branch
 that has not merged this one holds the old record: the lab refuses it the tables by their hash. The
@@ -177,9 +179,9 @@ the eight Tier B entries 4% to 16%; at 0.05 it is 35% to 81% and 17% to 69% (the
 review, issue 1; the program's middle figures are in
 `research/reports/02a-what-the-bars-miss.md`).
 
-**WS-02, quality, is next** (project decision, 24 Dec 2026). It is registered, built and
-checked, and waits for the new tables of filed figures to reach `main`. If you are the session of any
-other workstream, stop and ask the owner.
+**WS-02, quality, is closed** (25 Dec 2026). Its seven signals and their combination each ran
+once in both indexes, and none is shown. Its section is the last one here. **No next workstream
+is named yet**: each starts on the owner's word.
 
 Phase 1 is one commit on `main`. The commits of Phase 1 that the records name
 by their short hash are on the lead's PC only, under a local tag that is never
@@ -193,7 +195,7 @@ pushed: do not look for them. From Phase 2 on, every commit is on `main`.
 
    ```
    git fetch origin
-   git worktree add .claude/worktrees/ws-02-quality -b research/ws-02-quality origin/main --no-track
+   git worktree add .claude/worktrees/ws-XX-<name> -b research/ws-XX-<name> origin/main --no-track
    ```
 
 3. **The data is in the main folder only.** Your worktree has the manifests
@@ -225,8 +227,8 @@ pushed: do not look for them. From Phase 2 on, every commit is on `main`.
   validation in each index. The lockbox, June 2024 on, is refused.
 - **The literature report** of your area, `research/literature/ws-XX-*.md`,
   and `methods.md`.
-- **The program's count of tests stands at 54**: 41 of WS-00's and WS-06's 13.
-  Each entry you register adds to it, the failures included.
+- **The program's count of tests stands at 62**: 41 of WS-00's, WS-06's 13 and
+  WS-02's 8. Each entry you register adds to it, the failures included.
 
 **`WS00-H2016` has run: no re-run and no variation of any kind.** The S&P
 400's sector-neutral figure (t -2.06) gets no follow-up. `P1-KNOWN-NULL`, `-2`,
@@ -247,7 +249,7 @@ The order of work is the `evaluate-factor` skill
    its features built in one or a few; the entries are then run one at a time.
    **In that same commit goes `WSXX-ALL`, the combination of them all**, and before
    the first entry runs a script shows that each gives enough values (the skill,
-   "The combination entry"; for WS-02 the steps are in its section).
+   "The combination entry"; the steps in order are in WS-02's section, below).
 2. **Build the feature, test first.** It reads only the view it is handed, cut
    off at its day. The skill has one table of everything that is, and is not.
    SIC codes, SPY's closes, company numbers by the day each became public, and
@@ -300,14 +302,17 @@ and cleared".
 **The hook is the check.** It runs in your worktree at each commit and refuses
 the commit on a failure. Since 23 Dec 2026 a commit of nothing but run files,
 recorded results or notes runs a short set, in about 40 seconds, with your findings
-report's own tests once you have them (`tests/research/ws_XX/test_findings.py`). Any code
+report's own tests once you have them (`tests/research/ws_XX/test_findings.py`). **Since 25 Dec
+2026 a red team's result files are run files too**: a `.json` or `.md` added to
+`research/reviews/ws_XX/results/`. Any code there runs everything, and so does a result file that is
+changed, renamed or deleted, in either folder. Any code
 change runs every research test, and so does the commit that holds a hand-over,
 your session's last. "Every" leaves out the closed WS-06's tests where nothing they
-read has changed. The hook says which it ran, and why. Everything takes a little over
-four minutes: 247 to 276 seconds at the five commits of 24 Dec 2026. The line is five minutes
+read has changed. The hook says which it ran, and why. Everything takes three and a half to a little over
+four minutes since 25 Dec 2026, WS-02's tests in it and one session working: 211 seconds at `8192cfd`, 225 when it
+was timed, 250 at `81a9721`, each 4,308 passed, 3 skipped. The line is five minutes
 with one session and seven with two; a time over it goes in your log, and you tell the
-lead. Run nothing of your own beside a commit. At `6a90654` everything read 3,185 passed,
-3 skipped, in 254 seconds.
+lead. Run nothing of your own beside a commit.
 
 ## The scans that read your code
 
@@ -453,6 +458,24 @@ trick is a known limit; the red team and the lockbox hold against that")
 
 ## For the lead
 
+### The lead's open list
+
+Left by WS-02's close (25 Dec 2026). None of them holds up its pull request.
+
+1. **The watchlist's one written rule**, put to every entry of every workstream. It is not
+   written. It is due before the end of the program, and nothing is put on the watchlist before it.
+2. **WS02-DGPA's "yes" is read together with its side.** In the S&P 400 its report says
+   `clears_both_at_5_percent: true`, and that is on the side that was not predicted (mean rank IC
+   -0.0230, t -2.32). The field is the size of the t alone. Whatever reads the reports, for the FDR step
+   or for Phase 3, reads `on_the_predicted_side` with it. A dated note beside the entry says so.
+3. **The hashes of the lab's tables, written into each result made from them.** The tables are
+   not in git, so a result that names only its commit does not say which tables it was made on (the
+   review of WS-02, issue 9: `features_match_*.json` and `enough_values_*.json`).
+4. **WS-02 joins `CLOSED` in `research/lab/hook_set.py`** once its findings report is on `main`. Until
+   then its tests run at every commit that changes code.
+
+### Standing notes
+
 **Before the next harness check is run**, the registry check is made to open its
 reports (the owner, 23 Dec 2026). A test in `tests/research/test_lab_registry.py`
 fails when one is registered, and says what to build.
@@ -463,10 +486,30 @@ the main folder's `.git/hooks/pre-commit`; the one before it is beside it, as
 is copied again, on the owner's word. The change of 24 Dec 2026, in the comment alone, was
 copied that day at 12:34pm NZ. Which tests are run is `research/lab/hook_set.py`, which the hook
 reads from the branch it runs in. A workstream that closes is added to `CLOSED` there.
-**Where the time goes** (`6a90654`, 795 seconds of work over four workers): 38% is
-`test_lab_harness_registry.py`, 10% `test_lab_registry.py`, 12% WS-06's tests. So leaving
-those out saves about 24 seconds at best; the one run timed without them took 249 seconds,
-against 247 with them, inside the ordinary swing between runs.
+
+**Its time, before and after 25 Dec 2026** (`phase_2/results/hook_times_*.json`; no other test run was on the PC):
+
+| Run | Tests | Seconds | Seconds of work, over four workers |
+|---|---|---|---|
+| Before, three runs | 3,712 | 308.5, 277.5, 295.7 | 1,051, 1,009, 896 |
+| After, two runs, turn about with the last two | 3,759 | 217.9, 195.6 | 725, 648 |
+| After, with WS-02's tests in it, one run | 4,311 | 227.2 | 774 |
+
+- **Nothing was measured with two sessions working.** The work is 28% less, so those runs should fall in step, and nobody has seen it.
+- **The PC's own speed moves the times.** Under a long load its processor slowed from over twice its base speed to about 80% of it,
+  and files nobody had changed took up to 70% longer (read off the screen that day, in no result file). Compare two commits turn about, never one now and one an hour ago.
+- **Where the time goes now** (774 seconds of work): 25% `test_lab_harness_registry.py`, 17% WS-02's tests, 13%
+  `test_lab_registry.py`, 5% `test_lab_registry_combination.py`, 3% WS-06's.
+- **What is left is mostly git.** The registry check asks git four questions for each report. One test, the check of the program's
+  own registry, takes 16 seconds with 42 reports, is in the short set too, and grows with every workstream. If the time comes back,
+  asking git once for a file's reports is the place to start.
+- To time it again: `python -m research.workstreams.phase_2.hook_times <name>`, with nothing beside it.
+
+**How the tests share what they set up** (25 Dec 2026). A made-up run that many tests read is made once in a process
+(`_the_run`, `test_lab_harness_registry.py`), a small repository once (`tests/research/kept.py`), a made-up name of WS-06's once
+(`ws_06/made_up.py`). Each test gets a copy of its own. **A test that changes the lab, or the registry first, makes its own run
+with `harness.evaluate`**; `_the_run` refuses it. That the tests still catch what they are for was shown with 79 planted faults
+(`phase_2/hook_faults.py`, `results/hook_faults_1.json` and `_2.json`).
 
 **When the lab's code changes**, the baseline is run and compared the same way:
 `research/workstreams/phase_2/baseline_names_rerun.py` and
@@ -474,18 +517,22 @@ against 247 with them, inside the ordinary swing between runs.
 it passed on 23 Dec 2026. The baseline does not call the harness. For a change to
 `engine/`, the pattern is `baseline_engine_words_rerun.py` and its compare.
 
-**The latest baseline is `review_24_dec_...`**, on today's pin, at `763f2f4`
-(`baseline_review_rerun.py` and its compare; 30 seconds). Hold the next one to it.
+**The latest baseline is `faster_hook_...`**, on today's pin, at `ffde464`
+(`baseline_faster_hook_rerun.py` and its compare; 45 seconds). Hold the next one to it.
 
-**Merging `main` into a branch, where `main` brings a workstream's reports and the log
-conflicts.** The hook then runs before the merge is a commit, and the registry check
-refuses every report it brings ("has a change git has not committed"). Merge the
-workstream's own last commit first, which does not touch the log, then `main`. The files
-come out the same, and the hook passes on them all (done on 24 Dec 2026). Why: the check
-asks `HEAD` whether a report is committed, and until the merge commit exists `HEAD` does not
-have what the merge brings (`LOG.md`, 24 Dec 2026, "THE COMBINATION ENTRY"; what would settle
-it is there, and waits for the owner). **A merge with no conflict runs no test on this PC**: git does
-not call the pre-commit hook for it. GitHub's run on the pull request is its check.
+**An unfinished merge** (the owner, 25 Dec 2026: "the registry check must not read an unfinished merge as a finished one").
+Merge `main` in one step, whatever conflicts: the way round of 24 Dec 2026, in two steps, is not needed any more. When a merge stops at
+a conflict the hook runs before the merge is a commit, and `HEAD` has nothing of what the merge brings. So where `HEAD` does not
+hold a thing, the check now asks the commit being merged in:
+- a report counts as committed where it is staged, and on disk, exactly as that commit has it. One changed on the way, staged or
+  not, is refused, and so is one the other branch changed after it was added;
+- a combination entry is held to its first commit there. Until then a bad one a merge brought was let through without a word;
+- a lead's clearance a merge brings is read, by the check alone. A run still refuses it, and still needs a clean working copy.
+
+Met for real that day: with WS-02 being merged in, the old check found 16 problems, one for each of its reports, and the new one
+none. **A merge with no conflict runs no test on this PC**: git does
+not call the pre-commit hook for it. GitHub's run on the pull request is its check. `git merge --no-commit --no-ff`
+and then `git commit` runs the hook on it.
 
 **The pin moved on 23 Dec 2026**, on the owner's word, to `975364f`: only the
 engine's comments changed, and the baseline gave the same figures. A branch made
@@ -579,9 +626,9 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 
 ## What comes next
 
-1. **The filed figures are made again** and wait for their pull request, from branch
-   `lead/filed-figures-review`. The record on `main` until then is of the tables before.
-   **No entry runs on those.**
+1. **The faster hook's pull request**, from branch `lead/faster-hook`. The owner pushes, opens and merges it.
+   WS-02's is merged (25 Dec 2026). Then the four points of "The lead's open list", above; WS-02 in `CLOSED` is one of
+   them, left to a later session on the owner's word.
 2. **WS-06 is closed.** The lead's check of its branch and of its findings report is
    made, its pull request is merged, and the list it left for the lead is done (24 Dec
    2026). **The FDR step waits** until the program's entries are all in (project
@@ -589,39 +636,42 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
    its reason, and before a run saved its noise t values. They stay as they are.
 3. **The combination entry is built** (24 Dec 2026), with the S&P 400 report's first table,
    the noise t values and the hook's choice of tests. All of it is on `main`.
-4. **Then WS-02's steps**, in its section below, once the new tables are on `main`.
-5. **Waiting for the owner's word**: how the registry check reads an unfinished merge.
+4. **Waiting for the owner's word**: which workstream is next.
 
-## WS-02, quality: the next workstream
+## WS-02, quality: closed
 
-**Where it stands** (24 Dec 2026, branch `research/ws-02-quality` at `37e7b80`; its own hand-over is
-`research/workstreams/ws_02/HANDOFF.md` there). Seven entries and `WS02-ALL` are registered in one commit and
-built, and nothing has been through the harness. The program's count of tests is then 62. A second session checked
-them before the first run: `research/reviews/ws_02/pre_run_check.md`. It found the features to be what the registry says, and one
-fault that matters in the lab's `may_be_zero`, which the new tables put right.
+**All eight entries are not shown** (25 Dec 2026). Seven signals and their combination, `WS02-ALL`, each ran once in
+each index, on the tables of filed figures of 24 Dec 2026. None is promoted and none is on the watchlist. **They bring the
+program's count of tests to 62.** The FDR step waits for the whole program.
 
-**What it does next**, once the branch with the new tables is on `main`:
-1. Merge `main` into its branch.
-2. Rename the earlier result files (`_run1`) of `features_match`, `names_with_four` and `enough_values`, both indexes,
-   commit that, and run the three again.
-3. Run the check's own comparison again on the new tables (`research/reviews/ws_02/compare.py`, both indexes, its earlier results
-   renamed), and `zero_readings.py`, which should find next to nothing left under the tags it looks for.
-4. **Change no registered word.** The registry reads a zero "only where the lab says it may be", so the new tables change values
-   and not definitions. A value that had a zero held back is blank.
-5. Give the new coverage to the owner, WS02-NOA's and WS02-ACCR's above all, before the first entry runs.
+| Entry | S&P 500: mean rank IC, 21 trading days (t) | S&P 400: mean rank IC |
+|---|---|---|
+| WS02-GPA, gross profit over assets | -0.0020 (-0.14) | -0.0083 |
+| WS02-NOA, low net operating assets | +0.0142 (+1.83) | +0.0040 |
+| WS02-INVCH, low growth of inventory | +0.0017 (+0.15) | +0.0049 |
+| WS02-PACC, low percent operating accruals | -0.0045 (-0.42) | -0.0031 |
+| WS02-ACCR, low balance sheet accruals | -0.0150 (-1.43) | -0.0053 |
+| WS02-CFOA, operating cash flow over assets | +0.0178 (+1.44) | +0.0087 |
+| WS02-DGPA, a year's rise in gross profit over assets | -0.0136 (-1.23) | -0.0230 |
+| WS02-ALL, the combination | +0.0041 (+0.51) | -0.0064 |
 
-**What it will find changed**, in the S&P 500 and S&P 400 (report 02b, Section 7): of the blanks it could read as zero,
-long_term_debt lost 72% and 75%, short_term_borrowings 53% and 41%, minority_interest 11% and 8%, short_term_investments 10%
-and 7%, preferred_stock 5% and 2%. Figures lost next to nothing.
+- **"Not shown" is not "no effect".** Each entry by itself at 95%, in the S&P 500: a true rank IC of 0.05 is
+  outside what the months are consistent with for all eight, and 0.03 for six; the size expected before the runs is
+  inside for five and at the edge for three. With all eight read at once it is inside for all.
+- **WS02-NOA is the nearest**: it meets every rule judged by a sign and fails the bars (1.98 and 2.25).
+- **WS02-DGPA's "yes" in the S&P 400 counts against it**: see "The lead's open list", point 2.
 
-The rest of this section is what WS-02 started from. Its shares are of the new tables.
+Where things are: the report, `research/findings/ws_02.md`; the review, `research/reviews/ws_02_review.md`, whose ten
+issues are each settled where `research/workstreams/ws_02/LOG.md`, part 6, says; the notes on papers,
+`research/literature/ws-02-quality.md`, `ws-02-additions.md` and `ws-02-papers-reopened.md`; its own hand-over,
+`research/workstreams/ws_02/HANDOFF.md`. **One comment still names the notes' old folder**, at the head of
+`registry/ws_02.yaml`: the registry's words are not changed. Read `research/literature/` there.
 
-Branch `research/ws-02-quality`, worktree `.claude/worktrees/ws-02-quality`, folders
-`ws_02`, seeds 2,000,001 to 2,999,999, ids `WS02-...`. Its ideas are in `PROGRAM.md`
-Section 7, "WS-02: Profitability and quality"; its literature report is
-`research/literature/ws-02-quality.md`, 646 lines: search it by heading.
+**No entry is run again, and none is registered because of these results.**
 
-### What it can read
+The rest of this section is what WS-02 started from. It is kept for the next workstream that reads the filed figures.
+
+### What a workstream can read of the filed figures
 
 Everything below is ready made and needs no request. The run script asks for
 `settings.lab_tables("filed_figures", "filed_for", "market_caps")`, and a feature reads
@@ -652,6 +702,8 @@ a signal on half of the index is a signal about that half, banks and property le
 
 ### What is already seen
 
+- **WS-02's eight rows**, above. An entry close to one of them goes to the owner before it is
+  registered (`RULES.md`, 23 Dec).
 - **The site's profitability factor is gross margin, net margin, return on equity and
   debt to equity** (`engine/screener.py`, `_score_profitability`). Its result alone has been
   read in both periods, as figures with no verdict: 2016 to 2021, S&P 500 +0.0061 (t 0.43)
@@ -683,38 +735,20 @@ difference of the counts first and divides after: two names with the same count 
 same number. And a score from 0 to 9 has many equal values, so the ticker decides who is in
 which fifth: read those rows with that in mind.
 
-### What to expect
-
-- **The papers.** Profitability is the best supported idea, and most earnings-quality
-  signals add little beside it. The Fama-French profitability factor has earned 1.7% a year
-  since 2010 (t 0.89).
-- **The bars.** Quality may be calmer than price signals. At a spread like the existing
-  profitability factor's (0.118), Tier A's bars are cleared 63% of the time at a true IC of
-  0.03 and Tier B's 28% (report 02a). At WS-06's middle spread it is 31% and 7%.
-- **The tiers are not looked up yet.** The literature report does not give Chen and
-  Zimmermann's ratings. They decide the tier, by the exact definition and by the code
-  (`RULES.md`, "How a tier is read off the list").
-
 ### The combination's steps, in order
 
 The skill has the template and the words ("The combination entry, WSXX-ALL").
 
 1. Settle the list. Two near copies count twice: look at how alike the entries rank the
    names, from rankings alone, before anything is registered.
-2. Register every entry and `WS02-ALL` in one commit.
-3. Build every feature, and `research/lab/features/ws_02/combined.py`.
+2. Register every entry and `WSXX-ALL` in one commit.
+3. Build every feature, and `research/lab/features/ws_XX/combined.py`.
 4. Show enough values, one index a run, and commit each file. The two can run side by side,
-   and take up to about seven minutes: `python -m research.lab.enough_values ws_02 sp500`,
+   and take up to about seven minutes: `python -m research.lab.enough_values ws_XX sp500`,
    then `sp400`.
 5. An entry that does not give enough is taken out by a dated line under `taken_out`, before
    the first run. Rename both files (`_run1`) and show the rest again.
 6. Run the entries one at a time, each index's files committed before the next.
-7. Run `WS02-ALL` last. After step 6 has begun nobody leaves the list, whatever it shows.
+7. Run `WSXX-ALL` last. After step 6 has begun nobody leaves the list, whatever it shows.
 
-Steps 1 to 4 are done; step 4 is done again on the new tables ("Where it stands", above).
-
-### WS-02's starter prompt, for when the new tables are on `main`
-
-> You are the session for WS-02: Profitability and quality. Follow research/RULES.md. Read research/HANDOFF.md, its section on
-> WS-02 above all, and research/workstreams/ws_02/HANDOFF.md with the last entry of its LOG.md. Do the five steps under "What it
-> does next" and bring me the new coverage. Run no entry before my answer. No push.
+WS-02 took all seven. Its files are the worked example of the combination.

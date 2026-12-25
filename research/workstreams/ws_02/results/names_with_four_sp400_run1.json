@@ -1,0 +1,204 @@
+{
+  "what_it_is": "how many names have a value in four or more of WS-02's seven",
+  "index": "sp400",
+  "commit": "6c9a374835dd0d1b0f059af2f3af855aa7a82751",
+  "months": [
+    "2016-01",
+    "2024-05",
+    101
+  ],
+  "member_months": 40400,
+  "no_return_read": true,
+  "window": {
+    "months": 101,
+    "members_a_month": 400.0,
+    "not_financial_a_month": 302.9,
+    "with_four_a_month": 256.9,
+    "fewest_in_a_month": 214,
+    "with_four_pct_of_all_members": 64.2,
+    "with_four_pct_of_those_not_financial": 84.8,
+    "how_many_of_the_seven_pct_of_those_not_financial": {
+      "0": 2.9,
+      "1": 1.5,
+      "2": 2.5,
+      "3": 8.3,
+      "4": 13.5,
+      "5": 17.2,
+      "6": 24.9,
+      "7": 29.2
+    }
+  },
+  "by_year": {
+    "2016": {
+      "months": 12,
+      "members_a_month": 400.0,
+      "not_financial_a_month": 303.2,
+      "with_four_a_month": 250.4,
+      "fewest_in_a_month": 239,
+      "with_four_pct_of_all_members": 62.6,
+      "with_four_pct_of_those_not_financial": 82.6,
+      "how_many_of_the_seven_pct_of_those_not_financial": {
+        "0": 4.3,
+        "1": 1.1,
+        "2": 3.2,
+        "3": 8.7,
+        "4": 14.1,
+        "5": 16.5,
+        "6": 24.8,
+        "7": 27.2
+      }
+    },
+    "2017": {
+      "months": 12,
+      "members_a_month": 400.0,
+      "not_financial_a_month": 303.3,
+      "with_four_a_month": 238.2,
+      "fewest_in_a_month": 223,
+      "with_four_pct_of_all_members": 59.6,
+      "with_four_pct_of_those_not_financial": 78.5,
+      "how_many_of_the_seven_pct_of_those_not_financial": {
+        "0": 4.2,
+        "1": 2.5,
+        "2": 3.5,
+        "3": 11.2,
+        "4": 14.2,
+        "5": 14.9,
+        "6": 20.5,
+        "7": 28.9
+      }
+    },
+    "2018": {
+      "months": 12,
+      "members_a_month": 400.0,
+      "not_financial_a_month": 301.3,
+      "with_four_a_month": 229.2,
+      "fewest_in_a_month": 214,
+      "with_four_pct_of_all_members": 57.3,
+      "with_four_pct_of_those_not_financial": 76.1,
+      "how_many_of_the_seven_pct_of_those_not_financial": {
+        "0": 4.3,
+        "1": 3.4,
+        "2": 3.5,
+        "3": 12.8,
+        "4": 14.9,
+        "5": 15.2,
+        "6": 20.8,
+        "7": 25.1
+      }
+    },
+    "2019": {
+      "months": 12,
+      "members_a_month": 400.0,
+      "not_financial_a_month": 300.5,
+      "with_four_a_month": 245.4,
+      "fewest_in_a_month": 218,
+      "with_four_pct_of_all_members": 61.4,
+      "with_four_pct_of_those_not_financial": 81.7,
+      "how_many_of_the_seven_pct_of_those_not_financial": {
+        "0": 2.9,
+        "1": 1.6,
+        "2": 3.2,
+        "3": 10.6,
+        "4": 15.0,
+        "5": 17.4,
+        "6": 21.8,
+        "7": 27.4
+      }
+    },
+    "2020": {
+      "months": 12,
+      "members_a_month": 400.0,
+      "not_financial_a_month": 298.4,
+      "with_four_a_month": 264.3,
+      "fewest_in_a_month": 252,
+      "with_four_pct_of_all_members": 66.1,
+      "with_four_pct_of_those_not_financial": 88.6,
+      "how_many_of_the_seven_pct_of_those_not_financial": {
+        "0": 1.1,
+        "1": 0.9,
+        "2": 2.6,
+        "3": 6.8,
+        "4": 13.6,
+        "5": 17.1,
+        "6": 27.2,
+        "7": 30.7
+      }
+    },
+    "2021": {
+      "months": 12,
+      "members_a_month": 400.0,
+      "not_financial_a_month": 298.1,
+      "with_four_a_month": 264.5,
+      "fewest_in_a_month": 258,
+      "with_four_pct_of_all_members": 66.1,
+      "with_four_pct_of_those_not_financial": 88.7,
+      "how_many_of_the_seven_pct_of_those_not_financial": {
+        "0": 2.0,
+        "1": 1.0,
+        "2": 2.3,
+        "3": 6.0,
+        "4": 12.5,
+        "5": 19.1,
+        "6": 28.4,
+        "7": 28.8
+      }
+    },
+    "2022": {
+      "months": 12,
+      "members_a_month": 400.0,
+      "not_financial_a_month": 305.2,
+      "with_four_a_month": 273.8,
+      "fewest_in_a_month": 267,
+      "with_four_pct_of_all_members": 68.4,
+      "with_four_pct_of_those_not_financial": 89.7,
+      "how_many_of_the_seven_pct_of_those_not_financial": {
+        "0": 2.4,
+        "1": 1.1,
+        "2": 1.4,
+        "3": 5.4,
+        "4": 12.3,
+        "5": 18.8,
+        "6": 27.7,
+        "7": 30.9
+      }
+    },
+    "2023": {
+      "months": 12,
+      "members_a_month": 400.0,
+      "not_financial_a_month": 310.8,
+      "with_four_a_month": 279.8,
+      "fewest_in_a_month": 272,
+      "with_four_pct_of_all_members": 70.0,
+      "with_four_pct_of_those_not_financial": 90.0,
+      "how_many_of_the_seven_pct_of_those_not_financial": {
+        "0": 2.3,
+        "1": 0.6,
+        "2": 1.4,
+        "3": 5.7,
+        "4": 12.4,
+        "5": 18.5,
+        "6": 27.7,
+        "7": 31.5
+      }
+    },
+    "2024": {
+      "months": 5,
+      "members_a_month": 400.0,
+      "not_financial_a_month": 307.8,
+      "with_four_a_month": 279.2,
+      "fewest_in_a_month": 271,
+      "with_four_pct_of_all_members": 69.8,
+      "with_four_pct_of_those_not_financial": 90.7,
+      "how_many_of_the_seven_pct_of_those_not_financial": {
+        "0": 1.4,
+        "1": 0.4,
+        "2": 0.9,
+        "3": 6.6,
+        "4": 12.1,
+        "5": 17.2,
+        "6": 25.8,
+        "7": 35.6
+      }
+    }
+  }
+}

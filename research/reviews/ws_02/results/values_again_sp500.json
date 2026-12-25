@@ -1,0 +1,1505 @@
+{
+  "what_it_is": "the features' values made again on today's tables: their monthly coverage and top fifth held to the reports, and who has no value by size and industry; the method, the rule and the words are this script's own text",
+  "index": "sp500",
+  "commit": "14e3ea7eb40d6825158f3a16a6f8d288604b8f80",
+  "no_return_read": true,
+  "months": 101,
+  "member_months": 50953,
+  "member_months_financial": 9981,
+  "financial_with_a_value_in_any_entry": 0,
+  "member_months_with_no_code": 147,
+  "member_months_with_no_market_cap": 1916,
+  "the_tables_today": {
+    "filed_figures": {
+      "file": "filed_figures_sp500.parquet",
+      "sha256": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff"
+    },
+    "filed_for": {
+      "file": "filed_for_sp500.parquet",
+      "sha256": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f"
+    },
+    "market_caps": {
+      "file": "universe_sp500.parquet",
+      "sha256": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb"
+    },
+    "sic_codes": {
+      "file": "universe_sp500.parquet",
+      "sha256": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb"
+    }
+  },
+  "every_report_was_made_on_these_values": true,
+  "held_to_the_reports": {
+    "WS02-GPA": {
+      "the_reports_commit": "3ba38e517bdc2cf6509858be9554dc2046dfcfd0",
+      "tables": {
+        "named_in_the_report": {
+          "sic_codes": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb",
+          "filed_figures": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff",
+          "filed_for": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f",
+          "market_caps": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb"
+        },
+        "apart": []
+      },
+      "coverage": {
+        "months": 101,
+        "months_apart": [],
+        "name_months": 50953,
+        "with_a_value": 25062,
+        "the_reports": [
+          50953,
+          25062
+        ],
+        "sectors": 11,
+        "sectors_apart": []
+      },
+      "top_fifth": {
+        "months_with_a_figure": 100,
+        "the_reports_months": 100,
+        "months_apart": [],
+        "largest_difference": 0.0,
+        "mean": 0.05098788090000661,
+        "the_reports_mean": 0.05098788090000661,
+        "months_with_equal_values_at_its_edge": 1,
+        "the_reports_months_with_equal_values_at_its_edge": 1
+      },
+      "made_on_these_values": true
+    },
+    "WS02-NOA": {
+      "the_reports_commit": "fb4960267c76e141e69651946df0848027e3470d",
+      "tables": {
+        "named_in_the_report": {
+          "sic_codes": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb",
+          "filed_figures": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff",
+          "filed_for": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f",
+          "market_caps": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb"
+        },
+        "apart": []
+      },
+      "coverage": {
+        "months": 101,
+        "months_apart": [],
+        "name_months": 50953,
+        "with_a_value": 30472,
+        "the_reports": [
+          50953,
+          30472
+        ],
+        "sectors": 11,
+        "sectors_apart": []
+      },
+      "top_fifth": {
+        "months_with_a_figure": 100,
+        "the_reports_months": 100,
+        "months_apart": [],
+        "largest_difference": 0.0,
+        "mean": 0.0755658318509038,
+        "the_reports_mean": 0.0755658318509038,
+        "months_with_equal_values_at_its_edge": 0,
+        "the_reports_months_with_equal_values_at_its_edge": 0
+      },
+      "made_on_these_values": true
+    },
+    "WS02-INVCH": {
+      "the_reports_commit": "2545366afa2898f3860f9250f02ef60af31b3f03",
+      "tables": {
+        "named_in_the_report": {
+          "sic_codes": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb",
+          "filed_figures": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff",
+          "filed_for": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f",
+          "market_caps": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb"
+        },
+        "apart": []
+      },
+      "coverage": {
+        "months": 101,
+        "months_apart": [],
+        "name_months": 50953,
+        "with_a_value": 28681,
+        "the_reports": [
+          50953,
+          28681
+        ],
+        "sectors": 11,
+        "sectors_apart": []
+      },
+      "top_fifth": {
+        "months_with_a_figure": 100,
+        "the_reports_months": 100,
+        "months_apart": [],
+        "largest_difference": 0.0,
+        "mean": 0.14445836873811435,
+        "the_reports_mean": 0.14445836873811435,
+        "months_with_equal_values_at_its_edge": 2,
+        "the_reports_months_with_equal_values_at_its_edge": 2
+      },
+      "made_on_these_values": true
+    },
+    "WS02-PACC": {
+      "the_reports_commit": "b7b6cc0f4f5b0f9e1e1efda9bd7eaa40fb19cd3c",
+      "tables": {
+        "named_in_the_report": {
+          "sic_codes": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb",
+          "filed_figures": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff",
+          "filed_for": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f",
+          "market_caps": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb"
+        },
+        "apart": []
+      },
+      "coverage": {
+        "months": 101,
+        "months_apart": [],
+        "name_months": 50953,
+        "with_a_value": 37640,
+        "the_reports": [
+          50953,
+          37640
+        ],
+        "sectors": 11,
+        "sectors_apart": []
+      },
+      "top_fifth": {
+        "months_with_a_figure": 100,
+        "the_reports_months": 100,
+        "months_apart": [],
+        "largest_difference": 0.0,
+        "mean": 0.10336620547035492,
+        "the_reports_mean": 0.10336620547035492,
+        "months_with_equal_values_at_its_edge": 0,
+        "the_reports_months_with_equal_values_at_its_edge": 0
+      },
+      "made_on_these_values": true
+    },
+    "WS02-ACCR": {
+      "the_reports_commit": "224ab6d5014acaa236cea5e56a81cccff915f750",
+      "tables": {
+        "named_in_the_report": {
+          "sic_codes": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb",
+          "filed_figures": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff",
+          "filed_for": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f",
+          "market_caps": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb"
+        },
+        "apart": []
+      },
+      "coverage": {
+        "months": 101,
+        "months_apart": [],
+        "name_months": 50953,
+        "with_a_value": 17283,
+        "the_reports": [
+          50953,
+          17283
+        ],
+        "sectors": 11,
+        "sectors_apart": []
+      },
+      "top_fifth": {
+        "months_with_a_figure": 100,
+        "the_reports_months": 100,
+        "months_apart": [],
+        "largest_difference": 0.0,
+        "mean": 0.16860809686621867,
+        "the_reports_mean": 0.16860809686621867,
+        "months_with_equal_values_at_its_edge": 0,
+        "the_reports_months_with_equal_values_at_its_edge": 0
+      },
+      "made_on_these_values": true
+    },
+    "WS02-CFOA": {
+      "the_reports_commit": "83d9d09153caa7ae9ae95ad7c55334e5720e0baa",
+      "tables": {
+        "named_in_the_report": {
+          "sic_codes": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb",
+          "filed_figures": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff",
+          "filed_for": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f",
+          "market_caps": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb"
+        },
+        "apart": []
+      },
+      "coverage": {
+        "months": 101,
+        "months_apart": [],
+        "name_months": 50953,
+        "with_a_value": 38361,
+        "the_reports": [
+          50953,
+          38361
+        ],
+        "sectors": 11,
+        "sectors_apart": []
+      },
+      "top_fifth": {
+        "months_with_a_figure": 100,
+        "the_reports_months": 100,
+        "months_apart": [],
+        "largest_difference": 0.0,
+        "mean": 0.05906331917352655,
+        "the_reports_mean": 0.05906331917352655,
+        "months_with_equal_values_at_its_edge": 0,
+        "the_reports_months_with_equal_values_at_its_edge": 0
+      },
+      "made_on_these_values": true
+    },
+    "WS02-DGPA": {
+      "the_reports_commit": "2bee084950d6a73f80c1413a2784aafbe1a1122e",
+      "tables": {
+        "named_in_the_report": {
+          "sic_codes": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb",
+          "filed_figures": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff",
+          "filed_for": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f",
+          "market_caps": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb"
+        },
+        "apart": []
+      },
+      "coverage": {
+        "months": 101,
+        "months_apart": [],
+        "name_months": 50953,
+        "with_a_value": 23597,
+        "the_reports": [
+          50953,
+          23597
+        ],
+        "sectors": 11,
+        "sectors_apart": []
+      },
+      "top_fifth": {
+        "months_with_a_figure": 100,
+        "the_reports_months": 100,
+        "months_apart": [],
+        "largest_difference": 0.0,
+        "mean": 0.1516285284401078,
+        "the_reports_mean": 0.1516285284401078,
+        "months_with_equal_values_at_its_edge": 0,
+        "the_reports_months_with_equal_values_at_its_edge": 0
+      },
+      "made_on_these_values": true
+    },
+    "WS02-ALL": {
+      "the_reports_commit": "e59d8dadef3bf8b45dd50bd4f1a67d42a7ea0d3d",
+      "tables": {
+        "named_in_the_report": {
+          "sic_codes": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb",
+          "filed_figures": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff",
+          "filed_for": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f",
+          "market_caps": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb"
+        },
+        "apart": []
+      },
+      "coverage": {
+        "months": 101,
+        "months_apart": [],
+        "name_months": 50953,
+        "with_a_value": 33328,
+        "the_reports": [
+          50953,
+          33328
+        ],
+        "sectors": 11,
+        "sectors_apart": []
+      },
+      "top_fifth": {
+        "months_with_a_figure": 100,
+        "the_reports_months": 100,
+        "months_apart": [],
+        "largest_difference": 0.0,
+        "mean": 0.12678157225234232,
+        "the_reports_mean": 0.12678157225234232,
+        "months_with_equal_values_at_its_edge": 2,
+        "the_reports_months_with_equal_values_at_its_edge": 2
+      },
+      "made_on_these_values": true
+    }
+  },
+  "who_has_no_value": {
+    "WS02-GPA": {
+      "member_months_not_financial": 40972,
+      "with_a_value": 25062,
+      "pct": 61.2,
+      "by_size": {
+        "member_months_with_a_market_cap": 39272,
+        "share_with_a_value_by_fifth_smallest_first": {
+          "1": 65.7,
+          "2": 65.6,
+          "3": 60.5,
+          "4": 56.1,
+          "5": 60.9
+        },
+        "largest_fifth_less_smallest_points": -4.8,
+        "median_market_cap_with_a_value": 23155487309.535,
+        "median_market_cap_with_no_value": 24647361431.684998,
+        "mean_place_by_size_with_a_value": 0.487,
+        "mean_place_by_size_with_no_value": 0.521
+      },
+      "by_sector": {
+        "Biotech / Pharma": {
+          "member_months": 2683,
+          "share_of_the_member_months_pct": 6.5,
+          "with_a_value": 1711,
+          "pct": 63.8
+        },
+        "Energy": {
+          "member_months": 2698,
+          "share_of_the_member_months_pct": 6.6,
+          "with_a_value": 582,
+          "pct": 21.6
+        },
+        "General": {
+          "member_months": 2309,
+          "share_of_the_member_months_pct": 5.6,
+          "with_a_value": 1324,
+          "pct": 57.3
+        },
+        "Healthcare Services": {
+          "member_months": 2727,
+          "share_of_the_member_months_pct": 6.7,
+          "with_a_value": 2184,
+          "pct": 80.1
+        },
+        "Industrials / Materials": {
+          "member_months": 10102,
+          "share_of_the_member_months_pct": 24.7,
+          "with_a_value": 5809,
+          "pct": 57.5
+        },
+        "Retail / Consumer": {
+          "member_months": 8684,
+          "share_of_the_member_months_pct": 21.2,
+          "with_a_value": 6806,
+          "pct": 78.4
+        },
+        "Technology / Software": {
+          "member_months": 6925,
+          "share_of_the_member_months_pct": 16.9,
+          "with_a_value": 5556,
+          "pct": 80.2
+        },
+        "Telecom / Media": {
+          "member_months": 1695,
+          "share_of_the_member_months_pct": 4.1,
+          "with_a_value": 497,
+          "pct": 29.3
+        },
+        "Utilities": {
+          "member_months": 3002,
+          "share_of_the_member_months_pct": 7.3,
+          "with_a_value": 593,
+          "pct": 19.8
+        },
+        "no sector": {
+          "member_months": 147,
+          "share_of_the_member_months_pct": 0.4,
+          "with_a_value": 0,
+          "pct": 0.0
+        }
+      },
+      "by_division": {
+        "building": {
+          "member_months": 603,
+          "share_of_the_member_months_pct": 1.5,
+          "with_a_value": 228,
+          "pct": 37.8
+        },
+        "farming, forestry, fishing": {
+          "member_months": 59,
+          "share_of_the_member_months_pct": 0.1,
+          "with_a_value": 48,
+          "pct": 81.4
+        },
+        "making things": {
+          "member_months": 20228,
+          "share_of_the_member_months_pct": 49.4,
+          "with_a_value": 15327,
+          "pct": 75.8
+        },
+        "mining, oil and gas": {
+          "member_months": 1861,
+          "share_of_the_member_months_pct": 4.5,
+          "with_a_value": 380,
+          "pct": 20.4
+        },
+        "no code": {
+          "member_months": 147,
+          "share_of_the_member_months_pct": 0.4,
+          "with_a_value": 0,
+          "pct": 0.0
+        },
+        "retail": {
+          "member_months": 3518,
+          "share_of_the_member_months_pct": 8.6,
+          "with_a_value": 2812,
+          "pct": 79.9
+        },
+        "services": {
+          "member_months": 6960,
+          "share_of_the_member_months_pct": 17.0,
+          "with_a_value": 3872,
+          "pct": 55.6
+        },
+        "transport, communications, utilities": {
+          "member_months": 6569,
+          "share_of_the_member_months_pct": 16.0,
+          "with_a_value": 1391,
+          "pct": 21.2
+        },
+        "wholesale": {
+          "member_months": 1027,
+          "share_of_the_member_months_pct": 2.5,
+          "with_a_value": 1004,
+          "pct": 97.8
+        }
+      },
+      "the_ranking": {
+        "share_of_the_spread_between_sectors_median_month": 0.212,
+        "rank_correlation_with_market_cap_median_month": 0.123
+      },
+      "words": {
+        "of_another_size": false,
+        "of_other_industries": true,
+        "sectors_far_from_the_entrys_share": {
+          "Energy": 21.6,
+          "Telecom / Media": 29.3,
+          "Utilities": 19.8
+        }
+      }
+    },
+    "WS02-NOA": {
+      "member_months_not_financial": 40972,
+      "with_a_value": 30472,
+      "pct": 74.4,
+      "by_size": {
+        "member_months_with_a_market_cap": 39272,
+        "share_with_a_value_by_fifth_smallest_first": {
+          "1": 77.5,
+          "2": 76.0,
+          "3": 74.7,
+          "4": 72.1,
+          "5": 74.2
+        },
+        "largest_fifth_less_smallest_points": -3.3,
+        "median_market_cap_with_a_value": 23075634699.204998,
+        "median_market_cap_with_no_value": 24832610145.440002,
+        "mean_place_by_size_with_a_value": 0.494,
+        "mean_place_by_size_with_no_value": 0.518
+      },
+      "by_sector": {
+        "Biotech / Pharma": {
+          "member_months": 2683,
+          "share_of_the_member_months_pct": 6.5,
+          "with_a_value": 1985,
+          "pct": 74.0
+        },
+        "Energy": {
+          "member_months": 2698,
+          "share_of_the_member_months_pct": 6.6,
+          "with_a_value": 2064,
+          "pct": 76.5
+        },
+        "General": {
+          "member_months": 2309,
+          "share_of_the_member_months_pct": 5.6,
+          "with_a_value": 1571,
+          "pct": 68.0
+        },
+        "Healthcare Services": {
+          "member_months": 2727,
+          "share_of_the_member_months_pct": 6.7,
+          "with_a_value": 1923,
+          "pct": 70.5
+        },
+        "Industrials / Materials": {
+          "member_months": 10102,
+          "share_of_the_member_months_pct": 24.7,
+          "with_a_value": 7588,
+          "pct": 75.1
+        },
+        "Retail / Consumer": {
+          "member_months": 8684,
+          "share_of_the_member_months_pct": 21.2,
+          "with_a_value": 6967,
+          "pct": 80.2
+        },
+        "Technology / Software": {
+          "member_months": 6925,
+          "share_of_the_member_months_pct": 16.9,
+          "with_a_value": 4687,
+          "pct": 67.7
+        },
+        "Telecom / Media": {
+          "member_months": 1695,
+          "share_of_the_member_months_pct": 4.1,
+          "with_a_value": 1402,
+          "pct": 82.7
+        },
+        "Utilities": {
+          "member_months": 3002,
+          "share_of_the_member_months_pct": 7.3,
+          "with_a_value": 2285,
+          "pct": 76.1
+        },
+        "no sector": {
+          "member_months": 147,
+          "share_of_the_member_months_pct": 0.4,
+          "with_a_value": 0,
+          "pct": 0.0
+        }
+      },
+      "by_division": {
+        "building": {
+          "member_months": 603,
+          "share_of_the_member_months_pct": 1.5,
+          "with_a_value": 281,
+          "pct": 46.6
+        },
+        "farming, forestry, fishing": {
+          "member_months": 59,
+          "share_of_the_member_months_pct": 0.1,
+          "with_a_value": 57,
+          "pct": 96.6
+        },
+        "making things": {
+          "member_months": 20228,
+          "share_of_the_member_months_pct": 49.4,
+          "with_a_value": 15402,
+          "pct": 76.1
+        },
+        "mining, oil and gas": {
+          "member_months": 1861,
+          "share_of_the_member_months_pct": 4.5,
+          "with_a_value": 1405,
+          "pct": 75.5
+        },
+        "no code": {
+          "member_months": 147,
+          "share_of_the_member_months_pct": 0.4,
+          "with_a_value": 0,
+          "pct": 0.0
+        },
+        "retail": {
+          "member_months": 3518,
+          "share_of_the_member_months_pct": 8.6,
+          "with_a_value": 2952,
+          "pct": 83.9
+        },
+        "services": {
+          "member_months": 6960,
+          "share_of_the_member_months_pct": 17.0,
+          "with_a_value": 4471,
+          "pct": 64.2
+        },
+        "transport, communications, utilities": {
+          "member_months": 6569,
+          "share_of_the_member_months_pct": 16.0,
+          "with_a_value": 5195,
+          "pct": 79.1
+        },
+        "wholesale": {
+          "member_months": 1027,
+          "share_of_the_member_months_pct": 2.5,
+          "with_a_value": 709,
+          "pct": 69.0
+        }
+      },
+      "the_ranking": {
+        "share_of_the_spread_between_sectors_median_month": 0.093,
+        "rank_correlation_with_market_cap_median_month": 0.114
+      },
+      "words": {
+        "of_another_size": false,
+        "of_other_industries": false,
+        "sectors_far_from_the_entrys_share": {}
+      }
+    },
+    "WS02-INVCH": {
+      "member_months_not_financial": 40972,
+      "with_a_value": 28681,
+      "pct": 70.0,
+      "by_size": {
+        "member_months_with_a_market_cap": 39272,
+        "share_with_a_value_by_fifth_smallest_first": {
+          "1": 72.9,
+          "2": 70.9,
+          "3": 64.7,
+          "4": 70.2,
+          "5": 71.1
+        },
+        "largest_fifth_less_smallest_points": -1.8,
+        "median_market_cap_with_a_value": 22593429040.25,
+        "median_market_cap_with_no_value": 26401660081.535,
+        "mean_place_by_size_with_a_value": 0.498,
+        "mean_place_by_size_with_no_value": 0.506
+      },
+      "by_sector": {
+        "Biotech / Pharma": {
+          "member_months": 2683,
+          "share_of_the_member_months_pct": 6.5,
+          "with_a_value": 2529,
+          "pct": 94.3
+        },
+        "Energy": {
+          "member_months": 2698,
+          "share_of_the_member_months_pct": 6.6,
+          "with_a_value": 2087,
+          "pct": 77.4
+        },
+        "General": {
+          "member_months": 2309,
+          "share_of_the_member_months_pct": 5.6,
+          "with_a_value": 310,
+          "pct": 13.4
+        },
+        "Healthcare Services": {
+          "member_months": 2727,
+          "share_of_the_member_months_pct": 6.7,
+          "with_a_value": 2567,
+          "pct": 94.1
+        },
+        "Industrials / Materials": {
+          "member_months": 10102,
+          "share_of_the_member_months_pct": 24.7,
+          "with_a_value": 7161,
+          "pct": 70.9
+        },
+        "Retail / Consumer": {
+          "member_months": 8684,
+          "share_of_the_member_months_pct": 21.2,
+          "with_a_value": 7357,
+          "pct": 84.7
+        },
+        "Technology / Software": {
+          "member_months": 6925,
+          "share_of_the_member_months_pct": 16.9,
+          "with_a_value": 4733,
+          "pct": 68.3
+        },
+        "Telecom / Media": {
+          "member_months": 1695,
+          "share_of_the_member_months_pct": 4.1,
+          "with_a_value": 801,
+          "pct": 47.3
+        },
+        "Utilities": {
+          "member_months": 3002,
+          "share_of_the_member_months_pct": 7.3,
+          "with_a_value": 1136,
+          "pct": 37.8
+        },
+        "no sector": {
+          "member_months": 147,
+          "share_of_the_member_months_pct": 0.4,
+          "with_a_value": 0,
+          "pct": 0.0
+        }
+      },
+      "by_division": {
+        "building": {
+          "member_months": 603,
+          "share_of_the_member_months_pct": 1.5,
+          "with_a_value": 101,
+          "pct": 16.7
+        },
+        "farming, forestry, fishing": {
+          "member_months": 59,
+          "share_of_the_member_months_pct": 0.1,
+          "with_a_value": 51,
+          "pct": 86.4
+        },
+        "making things": {
+          "member_months": 20228,
+          "share_of_the_member_months_pct": 49.4,
+          "with_a_value": 18941,
+          "pct": 93.6
+        },
+        "mining, oil and gas": {
+          "member_months": 1861,
+          "share_of_the_member_months_pct": 4.5,
+          "with_a_value": 1187,
+          "pct": 63.8
+        },
+        "no code": {
+          "member_months": 147,
+          "share_of_the_member_months_pct": 0.4,
+          "with_a_value": 0,
+          "pct": 0.0
+        },
+        "retail": {
+          "member_months": 3518,
+          "share_of_the_member_months_pct": 8.6,
+          "with_a_value": 2915,
+          "pct": 82.9
+        },
+        "services": {
+          "member_months": 6960,
+          "share_of_the_member_months_pct": 17.0,
+          "with_a_value": 2094,
+          "pct": 30.1
+        },
+        "transport, communications, utilities": {
+          "member_months": 6569,
+          "share_of_the_member_months_pct": 16.0,
+          "with_a_value": 2475,
+          "pct": 37.7
+        },
+        "wholesale": {
+          "member_months": 1027,
+          "share_of_the_member_months_pct": 2.5,
+          "with_a_value": 917,
+          "pct": 89.3
+        }
+      },
+      "the_ranking": {
+        "share_of_the_spread_between_sectors_median_month": 0.099,
+        "rank_correlation_with_market_cap_median_month": -0.01
+      },
+      "words": {
+        "of_another_size": false,
+        "of_other_industries": true,
+        "sectors_far_from_the_entrys_share": {
+          "Biotech / Pharma": 94.3,
+          "General": 13.4,
+          "Healthcare Services": 94.1,
+          "Telecom / Media": 47.3,
+          "Utilities": 37.8
+        }
+      }
+    },
+    "WS02-PACC": {
+      "member_months_not_financial": 40972,
+      "with_a_value": 37640,
+      "pct": 91.9,
+      "by_size": {
+        "member_months_with_a_market_cap": 39272,
+        "share_with_a_value_by_fifth_smallest_first": {
+          "1": 93.6,
+          "2": 92.6,
+          "3": 90.2,
+          "4": 92.1,
+          "5": 93.0
+        },
+        "largest_fifth_less_smallest_points": -0.6,
+        "median_market_cap_with_a_value": 23231622086.6025,
+        "median_market_cap_with_no_value": 24005159779.145,
+        "mean_place_by_size_with_a_value": 0.499,
+        "mean_place_by_size_with_no_value": 0.506
+      },
+      "by_sector": {
+        "Biotech / Pharma": {
+          "member_months": 2683,
+          "share_of_the_member_months_pct": 6.5,
+          "with_a_value": 2354,
+          "pct": 87.7
+        },
+        "Energy": {
+          "member_months": 2698,
+          "share_of_the_member_months_pct": 6.6,
+          "with_a_value": 2449,
+          "pct": 90.8
+        },
+        "General": {
+          "member_months": 2309,
+          "share_of_the_member_months_pct": 5.6,
+          "with_a_value": 2175,
+          "pct": 94.2
+        },
+        "Healthcare Services": {
+          "member_months": 2727,
+          "share_of_the_member_months_pct": 6.7,
+          "with_a_value": 2558,
+          "pct": 93.8
+        },
+        "Industrials / Materials": {
+          "member_months": 10102,
+          "share_of_the_member_months_pct": 24.7,
+          "with_a_value": 9212,
+          "pct": 91.2
+        },
+        "Retail / Consumer": {
+          "member_months": 8684,
+          "share_of_the_member_months_pct": 21.2,
+          "with_a_value": 8049,
+          "pct": 92.7
+        },
+        "Technology / Software": {
+          "member_months": 6925,
+          "share_of_the_member_months_pct": 16.9,
+          "with_a_value": 6455,
+          "pct": 93.2
+        },
+        "Telecom / Media": {
+          "member_months": 1695,
+          "share_of_the_member_months_pct": 4.1,
+          "with_a_value": 1574,
+          "pct": 92.9
+        },
+        "Utilities": {
+          "member_months": 3002,
+          "share_of_the_member_months_pct": 7.3,
+          "with_a_value": 2796,
+          "pct": 93.1
+        },
+        "no sector": {
+          "member_months": 147,
+          "share_of_the_member_months_pct": 0.4,
+          "with_a_value": 18,
+          "pct": 12.2
+        }
+      },
+      "by_division": {
+        "building": {
+          "member_months": 603,
+          "share_of_the_member_months_pct": 1.5,
+          "with_a_value": 572,
+          "pct": 94.9
+        },
+        "farming, forestry, fishing": {
+          "member_months": 59,
+          "share_of_the_member_months_pct": 0.1,
+          "with_a_value": 48,
+          "pct": 81.4
+        },
+        "making things": {
+          "member_months": 20228,
+          "share_of_the_member_months_pct": 49.4,
+          "with_a_value": 18427,
+          "pct": 91.1
+        },
+        "mining, oil and gas": {
+          "member_months": 1861,
+          "share_of_the_member_months_pct": 4.5,
+          "with_a_value": 1659,
+          "pct": 89.1
+        },
+        "no code": {
+          "member_months": 147,
+          "share_of_the_member_months_pct": 0.4,
+          "with_a_value": 18,
+          "pct": 12.2
+        },
+        "retail": {
+          "member_months": 3518,
+          "share_of_the_member_months_pct": 8.6,
+          "with_a_value": 3319,
+          "pct": 94.3
+        },
+        "services": {
+          "member_months": 6960,
+          "share_of_the_member_months_pct": 17.0,
+          "with_a_value": 6523,
+          "pct": 93.7
+        },
+        "transport, communications, utilities": {
+          "member_months": 6569,
+          "share_of_the_member_months_pct": 16.0,
+          "with_a_value": 6133,
+          "pct": 93.4
+        },
+        "wholesale": {
+          "member_months": 1027,
+          "share_of_the_member_months_pct": 2.5,
+          "with_a_value": 941,
+          "pct": 91.6
+        }
+      },
+      "the_ranking": {
+        "share_of_the_spread_between_sectors_median_month": 0.121,
+        "rank_correlation_with_market_cap_median_month": -0.116
+      },
+      "words": {
+        "of_another_size": false,
+        "of_other_industries": false,
+        "sectors_far_from_the_entrys_share": {}
+      }
+    },
+    "WS02-ACCR": {
+      "member_months_not_financial": 40972,
+      "with_a_value": 17283,
+      "pct": 42.2,
+      "by_size": {
+        "member_months_with_a_market_cap": 39272,
+        "share_with_a_value_by_fifth_smallest_first": {
+          "1": 43.4,
+          "2": 43.6,
+          "3": 42.4,
+          "4": 44.3,
+          "5": 36.7
+        },
+        "largest_fifth_less_smallest_points": -6.7,
+        "median_market_cap_with_a_value": 22340417078.81,
+        "median_market_cap_with_no_value": 24661566669.9375,
+        "mean_place_by_size_with_a_value": 0.486,
+        "mean_place_by_size_with_no_value": 0.51
+      },
+      "by_sector": {
+        "Biotech / Pharma": {
+          "member_months": 2683,
+          "share_of_the_member_months_pct": 6.5,
+          "with_a_value": 764,
+          "pct": 28.5
+        },
+        "Energy": {
+          "member_months": 2698,
+          "share_of_the_member_months_pct": 6.6,
+          "with_a_value": 1458,
+          "pct": 54.0
+        },
+        "General": {
+          "member_months": 2309,
+          "share_of_the_member_months_pct": 5.6,
+          "with_a_value": 995,
+          "pct": 43.1
+        },
+        "Healthcare Services": {
+          "member_months": 2727,
+          "share_of_the_member_months_pct": 6.7,
+          "with_a_value": 922,
+          "pct": 33.8
+        },
+        "Industrials / Materials": {
+          "member_months": 10102,
+          "share_of_the_member_months_pct": 24.7,
+          "with_a_value": 4191,
+          "pct": 41.5
+        },
+        "Retail / Consumer": {
+          "member_months": 8684,
+          "share_of_the_member_months_pct": 21.2,
+          "with_a_value": 4063,
+          "pct": 46.8
+        },
+        "Technology / Software": {
+          "member_months": 6925,
+          "share_of_the_member_months_pct": 16.9,
+          "with_a_value": 2447,
+          "pct": 35.3
+        },
+        "Telecom / Media": {
+          "member_months": 1695,
+          "share_of_the_member_months_pct": 4.1,
+          "with_a_value": 976,
+          "pct": 57.6
+        },
+        "Utilities": {
+          "member_months": 3002,
+          "share_of_the_member_months_pct": 7.3,
+          "with_a_value": 1467,
+          "pct": 48.9
+        },
+        "no sector": {
+          "member_months": 147,
+          "share_of_the_member_months_pct": 0.4,
+          "with_a_value": 0,
+          "pct": 0.0
+        }
+      },
+      "by_division": {
+        "building": {
+          "member_months": 603,
+          "share_of_the_member_months_pct": 1.5,
+          "with_a_value": 6,
+          "pct": 1.0
+        },
+        "farming, forestry, fishing": {
+          "member_months": 59,
+          "share_of_the_member_months_pct": 0.1,
+          "with_a_value": 9,
+          "pct": 15.3
+        },
+        "making things": {
+          "member_months": 20228,
+          "share_of_the_member_months_pct": 49.4,
+          "with_a_value": 7997,
+          "pct": 39.5
+        },
+        "mining, oil and gas": {
+          "member_months": 1861,
+          "share_of_the_member_months_pct": 4.5,
+          "with_a_value": 954,
+          "pct": 51.3
+        },
+        "no code": {
+          "member_months": 147,
+          "share_of_the_member_months_pct": 0.4,
+          "with_a_value": 0,
+          "pct": 0.0
+        },
+        "retail": {
+          "member_months": 3518,
+          "share_of_the_member_months_pct": 8.6,
+          "with_a_value": 1595,
+          "pct": 45.3
+        },
+        "services": {
+          "member_months": 6960,
+          "share_of_the_member_months_pct": 17.0,
+          "with_a_value": 2909,
+          "pct": 41.8
+        },
+        "transport, communications, utilities": {
+          "member_months": 6569,
+          "share_of_the_member_months_pct": 16.0,
+          "with_a_value": 3394,
+          "pct": 51.7
+        },
+        "wholesale": {
+          "member_months": 1027,
+          "share_of_the_member_months_pct": 2.5,
+          "with_a_value": 419,
+          "pct": 40.8
+        }
+      },
+      "the_ranking": {
+        "share_of_the_spread_between_sectors_median_month": 0.102,
+        "rank_correlation_with_market_cap_median_month": 0.078
+      },
+      "words": {
+        "of_another_size": false,
+        "of_other_industries": false,
+        "sectors_far_from_the_entrys_share": {}
+      }
+    },
+    "WS02-CFOA": {
+      "member_months_not_financial": 40972,
+      "with_a_value": 38361,
+      "pct": 93.6,
+      "by_size": {
+        "member_months_with_a_market_cap": 39272,
+        "share_with_a_value_by_fifth_smallest_first": {
+          "1": 95.2,
+          "2": 94.4,
+          "3": 92.6,
+          "4": 93.8,
+          "5": 94.6
+        },
+        "largest_fifth_less_smallest_points": -0.6,
+        "median_market_cap_with_a_value": 23232764779.805,
+        "median_market_cap_with_no_value": 25893334882.2075,
+        "mean_place_by_size_with_a_value": 0.499,
+        "mean_place_by_size_with_no_value": 0.508
+      },
+      "by_sector": {
+        "Biotech / Pharma": {
+          "member_months": 2683,
+          "share_of_the_member_months_pct": 6.5,
+          "with_a_value": 2495,
+          "pct": 93.0
+        },
+        "Energy": {
+          "member_months": 2698,
+          "share_of_the_member_months_pct": 6.6,
+          "with_a_value": 2534,
+          "pct": 93.9
+        },
+        "General": {
+          "member_months": 2309,
+          "share_of_the_member_months_pct": 5.6,
+          "with_a_value": 2208,
+          "pct": 95.6
+        },
+        "Healthcare Services": {
+          "member_months": 2727,
+          "share_of_the_member_months_pct": 6.7,
+          "with_a_value": 2593,
+          "pct": 95.1
+        },
+        "Industrials / Materials": {
+          "member_months": 10102,
+          "share_of_the_member_months_pct": 24.7,
+          "with_a_value": 9355,
+          "pct": 92.6
+        },
+        "Retail / Consumer": {
+          "member_months": 8684,
+          "share_of_the_member_months_pct": 21.2,
+          "with_a_value": 8175,
+          "pct": 94.1
+        },
+        "Technology / Software": {
+          "member_months": 6925,
+          "share_of_the_member_months_pct": 16.9,
+          "with_a_value": 6521,
+          "pct": 94.2
+        },
+        "Telecom / Media": {
+          "member_months": 1695,
+          "share_of_the_member_months_pct": 4.1,
+          "with_a_value": 1600,
+          "pct": 94.4
+        },
+        "Utilities": {
+          "member_months": 3002,
+          "share_of_the_member_months_pct": 7.3,
+          "with_a_value": 2862,
+          "pct": 95.3
+        },
+        "no sector": {
+          "member_months": 147,
+          "share_of_the_member_months_pct": 0.4,
+          "with_a_value": 18,
+          "pct": 12.2
+        }
+      },
+      "by_division": {
+        "building": {
+          "member_months": 603,
+          "share_of_the_member_months_pct": 1.5,
+          "with_a_value": 575,
+          "pct": 95.4
+        },
+        "farming, forestry, fishing": {
+          "member_months": 59,
+          "share_of_the_member_months_pct": 0.1,
+          "with_a_value": 51,
+          "pct": 86.4
+        },
+        "making things": {
+          "member_months": 20228,
+          "share_of_the_member_months_pct": 49.4,
+          "with_a_value": 18772,
+          "pct": 92.8
+        },
+        "mining, oil and gas": {
+          "member_months": 1861,
+          "share_of_the_member_months_pct": 4.5,
+          "with_a_value": 1734,
+          "pct": 93.2
+        },
+        "no code": {
+          "member_months": 147,
+          "share_of_the_member_months_pct": 0.4,
+          "with_a_value": 18,
+          "pct": 12.2
+        },
+        "retail": {
+          "member_months": 3518,
+          "share_of_the_member_months_pct": 8.6,
+          "with_a_value": 3372,
+          "pct": 95.8
+        },
+        "services": {
+          "member_months": 6960,
+          "share_of_the_member_months_pct": 17.0,
+          "with_a_value": 6633,
+          "pct": 95.3
+        },
+        "transport, communications, utilities": {
+          "member_months": 6569,
+          "share_of_the_member_months_pct": 16.0,
+          "with_a_value": 6236,
+          "pct": 94.9
+        },
+        "wholesale": {
+          "member_months": 1027,
+          "share_of_the_member_months_pct": 2.5,
+          "with_a_value": 970,
+          "pct": 94.4
+        }
+      },
+      "the_ranking": {
+        "share_of_the_spread_between_sectors_median_month": 0.205,
+        "rank_correlation_with_market_cap_median_month": 0.177
+      },
+      "words": {
+        "of_another_size": false,
+        "of_other_industries": false,
+        "sectors_far_from_the_entrys_share": {}
+      }
+    },
+    "WS02-DGPA": {
+      "member_months_not_financial": 40972,
+      "with_a_value": 23597,
+      "pct": 57.6,
+      "by_size": {
+        "member_months_with_a_market_cap": 39272,
+        "share_with_a_value_by_fifth_smallest_first": {
+          "1": 61.4,
+          "2": 62.0,
+          "3": 57.4,
+          "4": 52.3,
+          "5": 57.7
+        },
+        "largest_fifth_less_smallest_points": -3.7,
+        "median_market_cap_with_a_value": 23133271257.43,
+        "median_market_cap_with_no_value": 24627524007.067497,
+        "mean_place_by_size_with_a_value": 0.488,
+        "mean_place_by_size_with_no_value": 0.517
+      },
+      "by_sector": {
+        "Biotech / Pharma": {
+          "member_months": 2683,
+          "share_of_the_member_months_pct": 6.5,
+          "with_a_value": 1536,
+          "pct": 57.2
+        },
+        "Energy": {
+          "member_months": 2698,
+          "share_of_the_member_months_pct": 6.6,
+          "with_a_value": 501,
+          "pct": 18.6
+        },
+        "General": {
+          "member_months": 2309,
+          "share_of_the_member_months_pct": 5.6,
+          "with_a_value": 1236,
+          "pct": 53.5
+        },
+        "Healthcare Services": {
+          "member_months": 2727,
+          "share_of_the_member_months_pct": 6.7,
+          "with_a_value": 2081,
+          "pct": 76.3
+        },
+        "Industrials / Materials": {
+          "member_months": 10102,
+          "share_of_the_member_months_pct": 24.7,
+          "with_a_value": 5362,
+          "pct": 53.1
+        },
+        "Retail / Consumer": {
+          "member_months": 8684,
+          "share_of_the_member_months_pct": 21.2,
+          "with_a_value": 6612,
+          "pct": 76.1
+        },
+        "Technology / Software": {
+          "member_months": 6925,
+          "share_of_the_member_months_pct": 16.9,
+          "with_a_value": 5288,
+          "pct": 76.4
+        },
+        "Telecom / Media": {
+          "member_months": 1695,
+          "share_of_the_member_months_pct": 4.1,
+          "with_a_value": 465,
+          "pct": 27.4
+        },
+        "Utilities": {
+          "member_months": 3002,
+          "share_of_the_member_months_pct": 7.3,
+          "with_a_value": 516,
+          "pct": 17.2
+        },
+        "no sector": {
+          "member_months": 147,
+          "share_of_the_member_months_pct": 0.4,
+          "with_a_value": 0,
+          "pct": 0.0
+        }
+      },
+      "by_division": {
+        "building": {
+          "member_months": 603,
+          "share_of_the_member_months_pct": 1.5,
+          "with_a_value": 216,
+          "pct": 35.8
+        },
+        "farming, forestry, fishing": {
+          "member_months": 59,
+          "share_of_the_member_months_pct": 0.1,
+          "with_a_value": 45,
+          "pct": 76.3
+        },
+        "making things": {
+          "member_months": 20228,
+          "share_of_the_member_months_pct": 49.4,
+          "with_a_value": 14365,
+          "pct": 71.0
+        },
+        "mining, oil and gas": {
+          "member_months": 1861,
+          "share_of_the_member_months_pct": 4.5,
+          "with_a_value": 350,
+          "pct": 18.8
+        },
+        "no code": {
+          "member_months": 147,
+          "share_of_the_member_months_pct": 0.4,
+          "with_a_value": 0,
+          "pct": 0.0
+        },
+        "retail": {
+          "member_months": 3518,
+          "share_of_the_member_months_pct": 8.6,
+          "with_a_value": 2735,
+          "pct": 77.7
+        },
+        "services": {
+          "member_months": 6960,
+          "share_of_the_member_months_pct": 17.0,
+          "with_a_value": 3638,
+          "pct": 52.3
+        },
+        "transport, communications, utilities": {
+          "member_months": 6569,
+          "share_of_the_member_months_pct": 16.0,
+          "with_a_value": 1279,
+          "pct": 19.5
+        },
+        "wholesale": {
+          "member_months": 1027,
+          "share_of_the_member_months_pct": 2.5,
+          "with_a_value": 969,
+          "pct": 94.4
+        }
+      },
+      "the_ranking": {
+        "share_of_the_spread_between_sectors_median_month": 0.063,
+        "rank_correlation_with_market_cap_median_month": 0.07
+      },
+      "words": {
+        "of_another_size": false,
+        "of_other_industries": true,
+        "sectors_far_from_the_entrys_share": {
+          "Energy": 18.6,
+          "Telecom / Media": 27.4,
+          "Utilities": 17.2
+        }
+      }
+    },
+    "WS02-ALL": {
+      "member_months_not_financial": 40972,
+      "with_a_value": 33328,
+      "pct": 81.3,
+      "by_size": {
+        "member_months_with_a_market_cap": 39272,
+        "share_with_a_value_by_fifth_smallest_first": {
+          "1": 83.2,
+          "2": 83.8,
+          "3": 79.6,
+          "4": 78.7,
+          "5": 82.8
+        },
+        "largest_fifth_less_smallest_points": -0.4,
+        "median_market_cap_with_a_value": 23147944321.010002,
+        "median_market_cap_with_no_value": 27823499427.8675,
+        "mean_place_by_size_with_a_value": 0.497,
+        "mean_place_by_size_with_no_value": 0.513
+      },
+      "by_sector": {
+        "Biotech / Pharma": {
+          "member_months": 2683,
+          "share_of_the_member_months_pct": 6.5,
+          "with_a_value": 2265,
+          "pct": 84.4
+        },
+        "Energy": {
+          "member_months": 2698,
+          "share_of_the_member_months_pct": 6.6,
+          "with_a_value": 2063,
+          "pct": 76.5
+        },
+        "General": {
+          "member_months": 2309,
+          "share_of_the_member_months_pct": 5.6,
+          "with_a_value": 1631,
+          "pct": 70.6
+        },
+        "Healthcare Services": {
+          "member_months": 2727,
+          "share_of_the_member_months_pct": 6.7,
+          "with_a_value": 2446,
+          "pct": 89.7
+        },
+        "Industrials / Materials": {
+          "member_months": 10102,
+          "share_of_the_member_months_pct": 24.7,
+          "with_a_value": 7749,
+          "pct": 76.7
+        },
+        "Retail / Consumer": {
+          "member_months": 8684,
+          "share_of_the_member_months_pct": 21.2,
+          "with_a_value": 7779,
+          "pct": 89.6
+        },
+        "Technology / Software": {
+          "member_months": 6925,
+          "share_of_the_member_months_pct": 16.9,
+          "with_a_value": 5964,
+          "pct": 86.1
+        },
+        "Telecom / Media": {
+          "member_months": 1695,
+          "share_of_the_member_months_pct": 4.1,
+          "with_a_value": 1459,
+          "pct": 86.1
+        },
+        "Utilities": {
+          "member_months": 3002,
+          "share_of_the_member_months_pct": 7.3,
+          "with_a_value": 1972,
+          "pct": 65.7
+        },
+        "no sector": {
+          "member_months": 147,
+          "share_of_the_member_months_pct": 0.4,
+          "with_a_value": 0,
+          "pct": 0.0
+        }
+      },
+      "by_division": {
+        "building": {
+          "member_months": 603,
+          "share_of_the_member_months_pct": 1.5,
+          "with_a_value": 214,
+          "pct": 35.5
+        },
+        "farming, forestry, fishing": {
+          "member_months": 59,
+          "share_of_the_member_months_pct": 0.1,
+          "with_a_value": 48,
+          "pct": 81.4
+        },
+        "making things": {
+          "member_months": 20228,
+          "share_of_the_member_months_pct": 49.4,
+          "with_a_value": 17851,
+          "pct": 88.2
+        },
+        "mining, oil and gas": {
+          "member_months": 1861,
+          "share_of_the_member_months_pct": 4.5,
+          "with_a_value": 1270,
+          "pct": 68.2
+        },
+        "no code": {
+          "member_months": 147,
+          "share_of_the_member_months_pct": 0.4,
+          "with_a_value": 0,
+          "pct": 0.0
+        },
+        "retail": {
+          "member_months": 3518,
+          "share_of_the_member_months_pct": 8.6,
+          "with_a_value": 3273,
+          "pct": 93.0
+        },
+        "services": {
+          "member_months": 6960,
+          "share_of_the_member_months_pct": 17.0,
+          "with_a_value": 5137,
+          "pct": 73.8
+        },
+        "transport, communications, utilities": {
+          "member_months": 6569,
+          "share_of_the_member_months_pct": 16.0,
+          "with_a_value": 4586,
+          "pct": 69.8
+        },
+        "wholesale": {
+          "member_months": 1027,
+          "share_of_the_member_months_pct": 2.5,
+          "with_a_value": 949,
+          "pct": 92.4
+        }
+      },
+      "the_ranking": {
+        "share_of_the_spread_between_sectors_median_month": 0.106,
+        "rank_correlation_with_market_cap_median_month": 0.102
+      },
+      "words": {
+        "of_another_size": false,
+        "of_other_industries": false,
+        "sectors_far_from_the_entrys_share": {}
+      }
+    }
+  }
+}

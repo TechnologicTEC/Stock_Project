@@ -1,0 +1,84 @@
+{
+  "what_it_is": "how many names have a value in each month, for each member of the combination and for itself; no return is read",
+  "combination": "WS02-ALL",
+  "index": "sp500",
+  "commit": "fb4932a0fae3b37b6bdfcb6f103459ff5d97285a",
+  "lab_tables": [
+    "filed_figures",
+    "filed_for",
+    "market_caps",
+    "sic_codes"
+  ],
+  "own_tables": [],
+  "rule": "at least 20 names with a value in at least half of the window's months, in both indexes (the owner, 24 Dec 2026)",
+  "months": 101,
+  "first": "2016-01",
+  "last": "2024-05",
+  "entries": {
+    "WS02-GPA": {
+      "months_with_20_names": 101,
+      "enough": true,
+      "first_month": "2016-01",
+      "last_month": "2024-05",
+      "names_in_the_middle_month": 264,
+      "months_with_20_names_and_two_values": 101
+    },
+    "WS02-NOA": {
+      "months_with_20_names": 101,
+      "enough": true,
+      "first_month": "2016-01",
+      "last_month": "2024-05",
+      "names_in_the_middle_month": 302,
+      "months_with_20_names_and_two_values": 101
+    },
+    "WS02-INVCH": {
+      "months_with_20_names": 101,
+      "enough": true,
+      "first_month": "2016-01",
+      "last_month": "2024-05",
+      "names_in_the_middle_month": 285,
+      "months_with_20_names_and_two_values": 101
+    },
+    "WS02-PACC": {
+      "months_with_20_names": 101,
+      "enough": true,
+      "first_month": "2016-01",
+      "last_month": "2024-05",
+      "names_in_the_middle_month": 386,
+      "months_with_20_names_and_two_values": 101
+    },
+    "WS02-ACCR": {
+      "months_with_20_names": 101,
+      "enough": true,
+      "first_month": "2016-01",
+      "last_month": "2024-05",
+      "names_in_the_middle_month": 169,
+      "months_with_20_names_and_two_values": 101
+    },
+    "WS02-CFOA": {
+      "months_with_20_names": 101,
+      "enough": true,
+      "first_month": "2016-01",
+      "last_month": "2024-05",
+      "names_in_the_middle_month": 392,
+      "months_with_20_names_and_two_values": 101
+    },
+    "WS02-DGPA": {
+      "months_with_20_names": 101,
+      "enough": true,
+      "first_month": "2016-01",
+      "last_month": "2024-05",
+      "names_in_the_middle_month": 241,
+      "months_with_20_names_and_two_values": 101
+    },
+    "WS02-ALL": {
+      "months_with_20_names": 101,
+      "enough": true,
+      "first_month": "2016-01",
+      "last_month": "2024-05",
+      "names_in_the_middle_month": 339,
+      "months_with_20_names_and_two_values": 101
+    }
+  },
+  "not_enough": []
+}

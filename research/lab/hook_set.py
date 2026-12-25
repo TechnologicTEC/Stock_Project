@@ -6,8 +6,10 @@ registry check, the scans, the clock and the words. Any code change, and the
 last commit of a session, runs all of it."
 
 THE SHORT SET (`SHORT`) runs only where every file of the commit is one of:
-  a run file       a .json or .md ADDED to research/workstreams/ws_XX/results/.
-                   One that is changed, renamed or deleted runs everything
+  a run file       a .json or .md ADDED to research/workstreams/ws_XX/results/,
+                   or to a red team's research/reviews/ws_XX/results/ (the
+                   owner, 25 Dec 2026). One that is changed, renamed or
+                   deleted runs everything, and so does any code there
   a registry       research/registry/ws_XX.yaml, changed, where only entries'
   result           status, result and report_path differ. A new entry, or any
                    other field, runs everything
@@ -64,7 +66,7 @@ import sys
 ALL = "tests/research"
 SHORT = ("tests/research/test_lab_registry.py", "tests/research/test_lab_rule_scan.py", "tests/research/test_lab_script_scan.py",
          "tests/research/test_lab_clock_check.py", "tests/research/test_the_words.py", "tests/research/test_evaluate_factor_skill.py")
-RUN_FILE = re.compile(r"research/workstreams/ws_\d{2}/results/[^/]+\.(json|md)")
+RUN_FILE = re.compile(r"research/(workstreams|reviews)/ws_\d{2}/results/[^/]+\.(json|md)")
 REGISTRY_FILE = re.compile(r"research/registry/ws_\d{2}\.yaml")
 NOTE = re.compile(r"research/(workstreams/ws_\d{2}/(?!results/).+|literature/.+|requests/.+|findings/.+|LOG|CHANGELOG)\.md")
 HAND_OVER = "HANDOFF.md"

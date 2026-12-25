@@ -1,0 +1,190 @@
+{
+  "index": "sp500",
+  "months": [
+    "2016-01",
+    "2024-05",
+    101
+  ],
+  "no_return_read": true,
+  "values": {
+    "WS02-NOA": 30472,
+    "WS02-ACCR": 17283
+  },
+  "companies_whose_facts_could_not_be_opened": [],
+  "lines": {
+    "WS02-NOA": {
+      "short_term_investments": {
+        "name_months_read_as_zero": 20423,
+        "of_a_company_whose_facts_were_opened": 20423,
+        "with_a_figure_other_than_zero_under_another_tag": 0,
+        "companies": 0,
+        "by_tag": {},
+        "the_largest_beside_assets": {
+          "middle": null,
+          "over_0.01": 0,
+          "over_0.05": 0,
+          "over_0.1": 0
+        },
+        "first": [],
+        "other_tags_the_plain_words_find": {
+          "RestrictedCashAndInvestmentsCurrent": 371,
+          "DebtSecuritiesAvailableForSaleAccruedInterestAfterAllowanceForCreditLossCurrent": 27,
+          "RestrictedInvestmentsCurrent": 3,
+          "MarketableSecuritiesFixedMaturitiesCurrent": 3
+        }
+      },
+      "long_term_debt": {
+        "name_months_read_as_zero": 1149,
+        "of_a_company_whose_facts_were_opened": 1149,
+        "with_a_figure_other_than_zero_under_another_tag": 0,
+        "companies": 0,
+        "by_tag": {},
+        "the_largest_beside_assets": {
+          "middle": null,
+          "over_0.01": 0,
+          "over_0.05": 0,
+          "over_0.1": 0
+        },
+        "first": [],
+        "other_tags_the_plain_words_find": {
+          "AvailableForSaleSecuritiesDebtSecuritiesNoncurrent": 164,
+          "LiabilitiesOtherThanLongtermDebtNoncurrent": 100,
+          "LongTermAccountsNotesAndLoansReceivableNetNoncurrent": 16,
+          "NotesAndLoansReceivableGrossNoncurrent": 4,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths": 2,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFive": 2,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour": 2,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree": 2,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo": 2
+        },
+        "with_only_a_total_of_debt_that_may_hold_a_part_due_within_a_year": {
+          "with_a_figure_other_than_zero_under_another_tag": 0,
+          "companies": 0,
+          "by_tag": {},
+          "the_largest_beside_assets": {
+            "middle": null,
+            "over_0.01": 0,
+            "over_0.05": 0,
+            "over_0.1": 0
+          },
+          "first": []
+        }
+      },
+      "minority_interest": {
+        "name_months_read_as_zero": 11943,
+        "of_a_company_whose_facts_were_opened": 11943,
+        "with_a_figure_other_than_zero_under_another_tag": 3,
+        "companies": 1,
+        "by_tag": {
+          "the whole group's equity less the parent's": 3
+        },
+        "the_largest_beside_assets": {
+          "middle": 0.10172206647977573,
+          "over_0.01": 3,
+          "over_0.05": 3,
+          "over_0.1": 3
+        },
+        "first": [
+          {
+            "month": "2024-03",
+            "key": "CTLT",
+            "assets": 9988000000.0,
+            "the whole group's equity less the parent's": 1016000000.0
+          },
+          {
+            "month": "2024-04",
+            "key": "CTLT",
+            "assets": 9988000000.0,
+            "the whole group's equity less the parent's": 1016000000.0
+          },
+          {
+            "month": "2024-05",
+            "key": "CTLT",
+            "assets": 9988000000.0,
+            "the whole group's equity less the parent's": 1016000000.0
+          }
+        ],
+        "other_tags_the_plain_words_find": {
+          "TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests": 35,
+          "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterestAdjustedBalance1": 22,
+          "RedeemableNoncontrollingInterestEquityFairValue": 14
+        }
+      }
+    },
+    "WS02-ACCR": {
+      "short_term_investments": {
+        "name_months_read_as_zero": 12027,
+        "of_a_company_whose_facts_were_opened": 12027,
+        "with_a_figure_other_than_zero_under_another_tag": 0,
+        "companies": 0,
+        "by_tag": {},
+        "the_largest_beside_assets": {
+          "middle": null,
+          "over_0.01": 0,
+          "over_0.05": 0,
+          "over_0.1": 0
+        },
+        "first": [],
+        "other_tags_the_plain_words_find": {
+          "RestrictedCashAndInvestmentsCurrent": 249,
+          "DebtSecuritiesAvailableForSaleAccruedInterestAfterAllowanceForCreditLossCurrent": 5
+        }
+      },
+      "debt_due_in_a_year": {
+        "name_months_read_as_zero": 2278,
+        "of_a_company_whose_facts_were_opened": 2278,
+        "with_a_figure_other_than_zero_under_another_tag": 0,
+        "companies": 0,
+        "by_tag": {},
+        "the_largest_beside_assets": {
+          "middle": null,
+          "over_0.01": 0,
+          "over_0.05": 0,
+          "over_0.1": 0
+        },
+        "first": [],
+        "other_tags_the_plain_words_find": {
+          "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 284,
+          "NotesAndLoansReceivableNetCurrent": 73,
+          "AllowanceForNotesAndLoansReceivableCurrent": 64,
+          "AccountsNotesAndLoansReceivableNetCurrent": 32,
+          "ContractWithCustomerReceivableAfterAllowanceForCreditLossCurrent": 22,
+          "NotesAndLoansReceivableGrossCurrent": 19,
+          "DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent": 15,
+          "DebtSecuritiesHeldToMaturityFairValueCurrent": 4
+        }
+      },
+      "short_term_borrowings": {
+        "name_months_read_as_zero": 7620,
+        "of_a_company_whose_facts_were_opened": 7620,
+        "with_a_figure_other_than_zero_under_another_tag": 0,
+        "companies": 0,
+        "by_tag": {},
+        "the_largest_beside_assets": {
+          "middle": null,
+          "over_0.01": 0,
+          "over_0.05": 0,
+          "over_0.1": 0
+        },
+        "first": [],
+        "other_tags_the_plain_words_find": {
+          "LongTermDebtCurrent": 3637,
+          "LongTermDebtAndCapitalLeaseObligationsCurrent": 1465,
+          "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 609,
+          "NotesAndLoansReceivableNetCurrent": 115,
+          "AccountsNotesAndLoansReceivableNetCurrent": 108,
+          "AllowanceForNotesAndLoansReceivableCurrent": 67,
+          "DeferredRevenueAndCreditsCurrent": 56,
+          "ContractWithCustomerReceivableAfterAllowanceForCreditLossCurrent": 27,
+          "DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent": 22,
+          "OtherDeferredCreditsCurrent": 21,
+          "NotesAndLoansReceivableGrossCurrent": 19,
+          "NotesReceivableRelatedPartiesCurrent": 12,
+          "DebtSecuritiesAvailableForSaleAmortizedCostCurrent": 6,
+          "DebtSecuritiesHeldToMaturityFairValueCurrent": 4,
+          "DeferredRentCreditCurrent": 3
+        }
+      }
+    }
+  }
+}

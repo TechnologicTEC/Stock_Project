@@ -1,0 +1,1041 @@
+{
+  "what_it_is": "Faults planted in the lab, to show that the test files made faster on 25 Dec 2026 still catch what they were written to catch.",
+  "commit": "26ae3f102e52e305d1cd220b39b342274a6dc384",
+  "not_committed": [],
+  "faults": 74,
+  "passes": true,
+  "fail_with_no_fault_planted": [],
+  "changed_tests_of_the_largest_file": 43,
+  "changed_and_failed_by_no_fault": {
+    "before": [],
+    "after": []
+  },
+  "each": {
+    "the noise is made from another seed than the entry's": {
+      "passes": true,
+      "fail_before": 4,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_registered_feature_runs_on_its_entrys_noise_seed",
+        "test_lab_harness_registry::test_a_whole_report_is_made_under_new_feature",
+        "test_lab_harness_registry::test_the_fdr_steps_input_is_the_larger_of_the_students_p_and_the_noises_share",
+        "test_lab_harness_registry::test_tier_b_s_bar_is_made_in_every_run_whatever_the_registered_tier"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "Tier B's Student's bar is the 5% one": {
+      "passes": true,
+      "fail_before": 2,
+      "fail_after": [
+        "test_lab_harness_registry::test_tier_b_s_bar_is_made_in_every_run_whatever_the_registered_tier",
+        "test_lab_harness_registry::test_tier_b_s_verdict_is_the_headline_by_both_bars_at_half_a_percent"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the report counts one month too few": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_new_features_run_is_made_on_the_protocols_months_and_the_four_holds"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the member months are the months": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_harness_registry::test_every_report_prints_a_digest_of_the_membership_table_it_ran_on"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the report names another commit": {
+      "passes": true,
+      "fail_before": 13,
+      "fail_after": [
+        "test_known_null_3_run::test_a_finished_report_holds_every_part[sp400]",
+        "test_known_null_3_run::test_a_finished_report_holds_every_part[sp500]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[1.2 the price-only figure beside the headline]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[4.5 its own name, run 1]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[4.6 the names the price door refused]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[6.2 the four controls from the lab's control table]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[6.2 the months with too few names]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[6.4 the incremental row's coverage beside the headline's]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[Tier B's bar, made in the run]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[the engine's stamp]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[the verdict at the registered tier, or the S&P 400's clause]",
+        "test_lab_harness_registry::test_a_new_features_report_and_its_markdown_carry_the_commit_and_the_stamp",
+        "test_lab_harness_registry::test_evaluate_writes_the_record_and_the_report_into_the_entrys_results_folder"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a row of the report is left out": {
+      "passes": true,
+      "fail_before": 49,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_clearance_of_another_report_does_not_let_the_second_index_run",
+        "test_lab_harness_registry::test_a_harness_check_is_outside_the_fdr_family_and_the_report_says_so",
+        "test_lab_harness_registry::test_a_headline_beyond_both_bars_reads_clears_both_bars[WS06-PLANTED-A]",
+        "test_lab_harness_registry::test_a_headline_beyond_both_bars_reads_clears_both_bars[WS06-PLANTED-B-B]",
+        "test_lab_harness_registry::test_a_leads_entry_is_written_into_its_own_files_folder",
+        "test_lab_harness_registry::test_a_new_features_report_and_its_markdown_carry_the_commit_and_the_stamp",
+        "test_lab_harness_registry::test_a_new_features_run_is_made_on_the_protocols_months_and_the_four_holds",
+        "test_lab_harness_registry::test_a_registered_feature_runs_on_its_entrys_noise_seed",
+        "test_lab_harness_registry::test_a_report_made_from_the_registry_is_written_by_evaluate_and_reads_back",
+        "test_lab_harness_registry::test_a_report_with_a_headline_t_says_nothing_of_one_missing",
+        "test_lab_harness_registry::test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_check[WS06-NOISE-1-6000001-A]",
+        "test_lab_harness_registry::test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_check[WS06-NOVEL-1-6000002-B]",
+        "test_lab_harness_registry::test_a_run_whose_commit_was_taken_back_still_counts",
+        "test_lab_harness_registry::test_a_run_whose_report_was_deleted_before_any_commit_still_counts",
+        "test_lab_harness_registry::test_a_second_run_in_a_new_process_is_refused_by_the_record_on_disk",
+        "test_lab_harness_registry::test_a_second_run_of_an_entry_in_one_index_is_refused_in_the_same_process",
+        "test_lab_harness_registry::test_a_sentence_of_the_written_report_keeps_its_capitals",
+        "test_lab_harness_registry::test_a_stamped_report_renamed_for_a_run_again_still_stops_the_second_index",
+        "test_lab_harness_registry::test_a_tier_a_entrys_clause_is_whether_the_headline_mean_ic_is_on_the_predicted_side",
+        "test_lab_harness_registry::test_a_tier_b_entrys_clause_also_says_whether_the_headline_clears_both_bars_at_5_percent",
+        "test_lab_harness_registry::test_a_whole_report_is_made_under_new_feature",
+        "test_lab_harness_registry::test_evaluate_writes_the_record_and_the_report_into_the_entrys_results_folder",
+        "test_lab_harness_registry::test_every_report_prints_a_digest_of_the_membership_table_it_ran_on",
+        "test_lab_harness_registry::test_in_the_sp500_the_verdict_says_the_headline_is_judged_there",
+        "test_lab_harness_registry::test_the_fdr_steps_input_is_the_larger_of_the_students_p_and_the_noises_share",
+        "test_lab_harness_registry::test_the_first_run_of_an_entry_says_so",
+        "test_lab_harness_registry::test_the_markdown_gives_the_entry_the_verdict_and_the_fdr_input_before_the_figures",
+        "test_lab_harness_registry::test_the_markdown_of_a_tier_b_entry_names_half_a_percent",
+        "test_lab_harness_registry::test_the_old_loop_evaluate_evaluate_is_refused_at_the_second_index",
+        "test_lab_harness_registry::test_the_report_says_which_table_its_controls_were_read_from",
+        "test_lab_harness_registry::test_the_second_index_is_not_run_after_a_stamp_until_the_lead_clears_it[sp400-sp500]",
+        "test_lab_harness_registry::test_the_second_index_is_not_run_after_a_stamp_until_the_lead_clears_it[sp500-sp400]",
+        "test_lab_harness_registry::test_the_sentence_every_report_prints_names_the_7_25_percent_as_the_sp500s_measurement",
+        "test_lab_harness_registry::test_the_sp400s_first_table_says_which_longer_holds_have_a_verdict_and_where_it_is",
+        "test_lab_harness_registry::test_the_sp400s_headline_table_gives_no_verdict_and_its_json_stays_as_it_is",
+        "test_lab_harness_registry::test_the_sp400s_markdown_gives_the_clause_under_its_label_and_no_verdict_at_the_tier",
+        "test_lab_harness_registry::test_the_sp400s_markdown_of_a_tier_b_entry_adds_the_5_percent_bars",
+        "test_lab_harness_registry::test_the_sp400s_report_gives_no_fdr_input_because_the_test_is_the_sp500_headline",
+        "test_lab_harness_registry::test_the_sp400s_report_gives_no_verdict_at_the_registered_tier",
+        "test_lab_harness_registry::test_the_sp500s_first_table_is_as_it_was",
+        "test_lab_harness_registry::test_the_sp500s_headline_table_shows_the_noise_bar_beside_the_students_bar_at_21_trading_days",
+        "test_lab_harness_registry::test_the_sp500s_report_has_no_sp400s_clause",
+        "test_lab_harness_registry::test_tier_a_s_verdict_is_the_headline_by_both_bars_at_5_percent",
+        "test_lab_harness_registry::test_tier_b_s_bar_is_made_in_every_run_whatever_the_registered_tier",
+        "test_lab_harness_registry::test_tier_b_s_verdict_is_the_headline_by_both_bars_at_half_a_percent",
+        "test_lab_harness_registry::test_write_refuses_a_new_features_report_wherever_it_is_sent[another name (R15)]",
+        "test_lab_harness_registry::test_write_refuses_a_new_features_report_wherever_it_is_sent[none]",
+        "test_lab_harness_registry::test_write_refuses_a_new_features_report_wherever_it_is_sent[the commit (T09)]",
+        "test_lab_harness_registry::test_write_refuses_a_new_features_report_wherever_it_is_sent[the verdict (T07)]"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the report does not say which control table": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_harness_registry::test_the_report_says_which_table_its_controls_were_read_from"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "Tier A is judged by Tier B's bars, and the other way round": {
+      "passes": true,
+      "fail_before": 2,
+      "fail_after": [
+        "test_lab_harness_registry::test_tier_a_s_verdict_is_the_headline_by_both_bars_at_5_percent",
+        "test_lab_harness_registry::test_tier_b_s_verdict_is_the_headline_by_both_bars_at_half_a_percent"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "every verdict reads clears both bars": {
+      "passes": true,
+      "fail_before": 4,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_report_made_from_the_registry_is_written_by_evaluate_and_reads_back",
+        "test_lab_harness_registry::test_the_markdown_gives_the_entry_the_verdict_and_the_fdr_input_before_the_figures",
+        "test_lab_harness_registry::test_tier_a_s_verdict_is_the_headline_by_both_bars_at_5_percent",
+        "test_lab_harness_registry::test_tier_b_s_verdict_is_the_headline_by_both_bars_at_half_a_percent"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "no verdict reads clears both bars": {
+      "passes": true,
+      "fail_before": 3,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_headline_beyond_both_bars_reads_clears_both_bars[WS06-PLANTED-A]",
+        "test_lab_harness_registry::test_a_headline_beyond_both_bars_reads_clears_both_bars[WS06-PLANTED-B-B]",
+        "test_lab_harness_registry::test_the_markdown_of_a_tier_b_entry_names_half_a_percent"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the S&P 400's report gives a verdict too": {
+      "passes": true,
+      "fail_before": 7,
+      "fail_after": [
+        "test_known_null_2_run::test_the_summary_gives_the_sp500_its_verdict_and_the_sp400_its_clause",
+        "test_lab_harness_registry::test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_check[WS06-NOISE-1-6000001-A]",
+        "test_lab_harness_registry::test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_check[WS06-NOVEL-1-6000002-B]",
+        "test_lab_harness_registry::test_a_sentence_of_the_written_report_keeps_its_capitals",
+        "test_lab_harness_registry::test_the_sp400s_markdown_gives_the_clause_under_its_label_and_no_verdict_at_the_tier",
+        "test_lab_harness_registry::test_the_sp400s_markdown_of_a_tier_b_entry_adds_the_5_percent_bars",
+        "test_lab_harness_registry::test_the_sp400s_report_gives_no_verdict_at_the_registered_tier"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the S&P 500's report gives a clause too": {
+      "passes": true,
+      "fail_before": 4,
+      "fail_after": [
+        "test_known_null_2_run::test_the_summary_gives_the_sp500_its_verdict_and_the_sp400_its_clause",
+        "test_lab_harness_registry::test_the_sp500s_first_table_is_as_it_was",
+        "test_lab_harness_registry::test_the_sp500s_headline_table_shows_the_noise_bar_beside_the_students_bar_at_21_trading_days",
+        "test_lab_harness_registry::test_the_sp500s_report_has_no_sp400s_clause"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the predicted side is the other side": {
+      "passes": true,
+      "fail_before": 3,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_tier_a_entrys_clause_is_whether_the_headline_mean_ic_is_on_the_predicted_side",
+        "test_lab_harness_registry::test_a_tier_b_entrys_clause_also_says_whether_the_headline_clears_both_bars_at_5_percent",
+        "test_lab_harness_registry::test_the_sp400s_markdown_of_a_tier_b_entry_adds_the_5_percent_bars"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the clause's 5% answer is turned round": {
+      "passes": true,
+      "fail_before": 2,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_tier_b_entrys_clause_also_says_whether_the_headline_clears_both_bars_at_5_percent",
+        "test_lab_harness_registry::test_the_sp400s_markdown_of_a_tier_b_entry_adds_the_5_percent_bars"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the FDR step gets the smaller p": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_harness_registry::test_the_fdr_steps_input_is_the_larger_of_the_students_p_and_the_noises_share"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a harness check is inside the FDR family": {
+      "passes": true,
+      "fail_before": 2,
+      "fail_after": [
+        "test_known_null_run::test_the_summary_of_a_report_holds_its_verdict_and_can_be_written_as_json",
+        "test_lab_harness_registry::test_a_harness_check_is_outside_the_fdr_family_and_the_report_says_so"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the S&P 400's report gives the FDR step a p": {
+      "passes": true,
+      "fail_before": 2,
+      "fail_after": [
+        "test_lab_harness_registry::test_the_sp400s_markdown_gives_the_clause_under_its_label_and_no_verdict_at_the_tier",
+        "test_lab_harness_registry::test_the_sp400s_report_gives_no_fdr_input_because_the_test_is_the_sp500_headline"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a headline with a t is said to have none": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_report_with_a_headline_t_says_nothing_of_one_missing"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a sentence loses its capitals": {
+      "passes": true,
+      "fail_before": 5,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_check[WS06-NOISE-1-6000001-A]",
+        "test_lab_harness_registry::test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_check[WS06-NOVEL-1-6000002-B]",
+        "test_lab_harness_registry::test_a_sentence_of_the_written_report_keeps_its_capitals",
+        "test_lab_harness_registry::test_the_sentence_every_report_prints_names_the_7_25_percent_as_the_sp500s_measurement",
+        "test_lab_harness_registry::test_the_sp400s_markdown_gives_the_clause_under_its_label_and_no_verdict_at_the_tier"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the 7.25% is printed as another figure": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_harness_registry::test_the_sentence_every_report_prints_names_the_7_25_percent_as_the_sp500s_measurement"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the first table does not say where a longer hold's verdict is": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_harness_registry::test_the_sp400s_first_table_says_which_longer_holds_have_a_verdict_and_where_it_is"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the written verdict does not name its level": {
+      "passes": true,
+      "fail_before": 2,
+      "fail_after": [
+        "test_lab_harness_registry::test_the_markdown_gives_the_entry_the_verdict_and_the_fdr_input_before_the_figures",
+        "test_lab_harness_registry::test_the_markdown_of_a_tier_b_entry_names_half_a_percent"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the report's stamp of the engine is empty": {
+      "passes": true,
+      "fail_before": 14,
+      "fail_after": [
+        "test_known_null_3_run::test_a_finished_report_holds_every_part[sp400]",
+        "test_known_null_3_run::test_a_finished_report_holds_every_part[sp500]",
+        "test_known_null_3_run::test_a_markdown_that_lacks_the_price_only_line_or_the_commit_is_named",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[1.2 the price-only figure beside the headline]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[4.4 the commit of a clean working copy]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[4.5 its own name, run 1]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[4.6 the names the price door refused]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[6.2 the four controls from the lab's control table]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[6.2 the months with too few names]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[6.4 the incremental row's coverage beside the headline's]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[Tier B's bar, made in the run]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[the verdict at the registered tier, or the S&P 400's clause]",
+        "test_known_null_3_run::test_another_commit_than_the_runs_is_named",
+        "test_lab_harness_registry::test_a_new_features_report_and_its_markdown_carry_the_commit_and_the_stamp"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a stamped report may be recorded as tested": {
+      "passes": true,
+      "fail_before": 4,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_clearance_of_another_report_does_not_let_the_second_index_run",
+        "test_lab_harness_registry::test_a_stamped_report_renamed_for_a_run_again_still_stops_the_second_index",
+        "test_lab_harness_registry::test_the_second_index_is_not_run_after_a_stamp_until_the_lead_clears_it[sp400-sp500]",
+        "test_lab_harness_registry::test_the_second_index_is_not_run_after_a_stamp_until_the_lead_clears_it[sp500-sp400]"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the price-only figure is not computed": {
+      "passes": true,
+      "fail_before": 23,
+      "fail_after": [
+        "test_known_null_2_run::test_a_report_made_without_one_of_the_three_says_which_metric_is_empty[None-7. incremental value]",
+        "test_known_null_2_run::test_a_report_made_without_one_of_the_three_says_which_metric_is_empty[without1-10. exposure to the known factors]",
+        "test_known_null_2_run::test_a_report_made_without_one_of_the_three_says_which_metric_is_empty[without2-4. long-only top quintile, over the universe and over SPY]",
+        "test_known_null_2_run::test_a_report_with_controls_spy_and_factors_has_all_ten_metrics",
+        "test_known_null_2_run::test_the_stopwatch_times_the_harness_larger_steps_and_changes_no_figure",
+        "test_known_null_2_run::test_the_summary_gives_the_sp500_its_verdict_and_the_sp400_its_clause",
+        "test_known_null_3_run::test_a_finished_report_holds_every_part[sp400]",
+        "test_known_null_3_run::test_a_finished_report_holds_every_part[sp500]",
+        "test_known_null_3_run::test_a_markdown_that_lacks_the_price_only_line_or_the_commit_is_named",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[1.2 the price-only figure beside the headline]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[4.4 the commit of a clean working copy]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[4.5 its own name, run 1]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[4.6 the names the price door refused]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[6.2 the four controls from the lab's control table]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[6.2 the months with too few names]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[6.4 the incremental row's coverage beside the headline's]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[Tier B's bar, made in the run]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[the engine's stamp]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[the verdict at the registered tier, or the S&P 400's clause]",
+        "test_known_null_3_run::test_another_commit_than_the_runs_is_named",
+        "test_known_null_run::test_a_registered_features_run_at_the_labs_four_holds_is_made_written_and_summarised[sp400]",
+        "test_known_null_run::test_a_registered_features_run_at_the_labs_four_holds_is_made_written_and_summarised[sp500]",
+        "test_known_null_run::test_the_summary_of_a_report_holds_its_verdict_and_can_be_written_as_json"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the factor table is not used": {
+      "passes": true,
+      "fail_before": 4,
+      "fail_after": [
+        "test_known_null_2_run::test_a_report_made_without_one_of_the_three_says_which_metric_is_empty[None-7. incremental value]",
+        "test_known_null_2_run::test_a_report_made_without_one_of_the_three_says_which_metric_is_empty[without2-4. long-only top quintile, over the universe and over SPY]",
+        "test_known_null_2_run::test_a_report_with_controls_spy_and_factors_has_all_ten_metrics",
+        "test_known_null_2_run::test_the_summary_gives_the_sp500_its_verdict_and_the_sp400_its_clause"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "every run is written into WS-06's folder": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_leads_entry_is_written_into_its_own_files_folder"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "evaluate writes no report": {
+      "passes": true,
+      "fail_before": 29,
+      "fail_after": [
+        "test_known_null_2_run::test_the_stopwatch_times_the_harness_larger_steps_and_changes_no_figure",
+        "test_known_null_3_run::test_a_finished_report_holds_every_part[sp400]",
+        "test_known_null_3_run::test_a_finished_report_holds_every_part[sp500]",
+        "test_known_null_3_run::test_a_markdown_that_lacks_the_price_only_line_or_the_commit_is_named",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[1.2 the price-only figure beside the headline]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[4.4 the commit of a clean working copy]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[4.5 its own name, run 1]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[4.6 the names the price door refused]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[6.2 the four controls from the lab's control table]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[6.2 the months with too few names]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[6.4 the incremental row's coverage beside the headline's]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[Tier B's bar, made in the run]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[the engine's stamp]",
+        "test_known_null_3_run::test_a_report_that_lacks_a_part_says_which[the verdict at the registered tier, or the S&P 400's clause]",
+        "test_known_null_3_run::test_another_commit_than_the_runs_is_named",
+        "test_known_null_run::test_a_registered_features_run_at_the_labs_four_holds_is_made_written_and_summarised[sp400]",
+        "test_known_null_run::test_a_registered_features_run_at_the_labs_four_holds_is_made_written_and_summarised[sp500]",
+        "test_lab_harness_registry::test_a_clearance_of_another_report_does_not_let_the_second_index_run",
+        "test_lab_harness_registry::test_a_leads_entry_is_written_into_its_own_files_folder",
+        "test_lab_harness_registry::test_a_report_made_from_the_registry_is_written_by_evaluate_and_reads_back",
+        "test_lab_harness_registry::test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_check[WS06-NOISE-1-6000001-A]",
+        "test_lab_harness_registry::test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_check[WS06-NOVEL-1-6000002-B]",
+        "test_lab_harness_registry::test_a_run_whose_report_was_deleted_before_any_commit_still_counts",
+        "test_lab_harness_registry::test_a_stamped_report_renamed_for_a_run_again_still_stops_the_second_index",
+        "test_lab_harness_registry::test_evaluate_writes_the_record_and_the_report_into_the_entrys_results_folder",
+        "test_lab_harness_registry::test_the_old_loop_evaluate_evaluate_is_refused_at_the_second_index",
+        "test_lab_harness_registry::test_the_second_index_is_not_run_after_a_stamp_until_the_lead_clears_it[sp400-sp500]",
+        "test_lab_harness_registry::test_the_second_index_is_not_run_after_a_stamp_until_the_lead_clears_it[sp500-sp400]",
+        "test_lab_noise_file::test_the_file_is_the_runs_own_and_no_run_of_its_own"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "write takes a new feature's report": {
+      "passes": true,
+      "fail_before": 4,
+      "fail_after": [
+        "test_lab_harness_registry::test_write_refuses_a_new_features_report_wherever_it_is_sent[another name (R15)]",
+        "test_lab_harness_registry::test_write_refuses_a_new_features_report_wherever_it_is_sent[none]",
+        "test_lab_harness_registry::test_write_refuses_a_new_features_report_wherever_it_is_sent[the commit (T09)]",
+        "test_lab_harness_registry::test_write_refuses_a_new_features_report_wherever_it_is_sent[the verdict (T07)]"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a run's record does not count as a run": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_run_whose_report_was_deleted_before_any_commit_still_counts"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a commit taken back is not looked for": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_run_whose_commit_was_taken_back_still_counts"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a run may start from an unclean working copy": {
+      "passes": true,
+      "fail_before": 4,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_new_features_run_from_an_unclean_working_copy_is_refused[changed]",
+        "test_lab_harness_registry::test_a_new_features_run_from_an_unclean_working_copy_is_refused[staged]",
+        "test_lab_harness_registry::test_a_new_features_run_from_an_unclean_working_copy_is_refused[untracked]",
+        "test_lab_harness_registry::test_the_old_loop_evaluate_evaluate_is_refused_at_the_second_index"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a stamp does not stop the other index": {
+      "passes": true,
+      "fail_before": 4,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_clearance_of_another_report_does_not_let_the_second_index_run",
+        "test_lab_harness_registry::test_a_stamped_report_renamed_for_a_run_again_still_stops_the_second_index",
+        "test_lab_harness_registry::test_the_second_index_is_not_run_after_a_stamp_until_the_lead_clears_it[sp400-sp500]",
+        "test_lab_harness_registry::test_the_second_index_is_not_run_after_a_stamp_until_the_lead_clears_it[sp500-sp400]"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "any clearance clears any report": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_clearance_of_another_report_does_not_let_the_second_index_run"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a stamped report renamed is not looked at": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_stamped_report_renamed_for_a_run_again_still_stops_the_second_index"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a row of the noise is not saved": {
+      "passes": true,
+      "fail_before": 4,
+      "fail_after": [
+        "test_lab_noise_file::test_a_tier_b_entry_that_clears_saves_the_same_rows",
+        "test_lab_noise_file::test_every_noise_bar_of_a_report_is_made_again_from_the_file_beside_it[sp400]",
+        "test_lab_noise_file::test_every_noise_bar_of_a_report_is_made_again_from_the_file_beside_it[sp500]",
+        "test_lab_noise_file::test_the_share_the_fdr_step_reads_is_made_again_too"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the noise file's digest is not of its values": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_noise_file::test_the_report_names_the_file_with_a_digest_that_a_changed_value_breaks"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a run may start where a noise file is already": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_noise_file::test_a_file_already_at_its_place_is_refused_before_the_run"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the controls are not held to the table": {
+      "passes": true,
+      "fail_before": 6,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_new_features_run_whose_labs_settings_name_no_control_table_is_refused",
+        "test_lab_harness_registry::test_controls_of_the_other_index_are_refused",
+        "test_lab_harness_registry::test_controls_read_from_another_table_than_the_one_the_result_names_are_refused",
+        "test_lab_harness_registry::test_the_labs_four_copied_into_a_plain_dict_are_not_the_table_held_to_its_hash",
+        "test_lab_harness_registry::test_the_labs_four_with_one_added_or_one_taken_out_are_refused",
+        "test_lab_harness_registry::test_with_no_result_named_the_table_is_held_to_the_labs_own_committed_result"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the settings are not held to the files": {
+      "passes": true,
+      "fail_before": 16,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_name_the_door_refused_cannot_be_hidden_from_the_run[N05: an empty series put in by hand]",
+        "test_lab_harness_registry::test_a_name_the_door_refused_cannot_be_hidden_from_the_run[N06: a record that keeps nothing]",
+        "test_lab_harness_registry::test_a_source_that_is_not_the_labs_own_put_where_the_settings_keep_theirs_is_refused",
+        "test_lab_harness_registry::test_the_labs_own_settings_changed_in_place_before_the_config_is_made_are_refused[S30: the first months dropped]",
+        "test_lab_harness_registry::test_the_labs_own_settings_changed_in_place_before_the_config_is_made_are_refused[S31: 15 of the 40 names dropped from every month]",
+        "test_lab_harness_registry::test_the_labs_own_settings_changed_in_place_before_the_config_is_made_are_refused[S32's neighbour: its price-only closes]",
+        "test_lab_harness_registry::test_the_labs_own_settings_changed_in_place_before_the_config_is_made_are_refused[S32: a name's prices put in by hand]",
+        "test_lab_harness_registry::test_the_labs_own_settings_changed_in_place_before_the_config_is_made_are_refused[S33: names ruled no return by hand]",
+        "test_lab_harness_registry::test_the_labs_own_settings_changed_in_place_before_the_config_is_made_are_refused[S34's neighbour: the loader replaced on the object]",
+        "test_lab_harness_registry::test_the_labs_own_settings_changed_in_place_before_the_config_is_made_are_refused[S34: months_in replaced on the object]",
+        "test_lab_harness_registry::test_the_labs_own_settings_changed_in_place_before_the_config_is_made_are_refused[a digest written by hand]",
+        "test_lab_harness_registry::test_the_labs_own_settings_changed_in_place_before_the_config_is_made_are_refused[another name's closes for SPY's]",
+        "test_lab_harness_registry::test_the_labs_own_settings_changed_in_place_before_the_config_is_made_are_refused[controls of another table]",
+        "test_lab_harness_registry::test_the_labs_own_settings_changed_in_place_before_the_config_is_made_are_refused[one market cap changed]",
+        "test_lab_harness_registry::test_the_labs_own_settings_changed_in_place_before_the_config_is_made_are_refused[the sectors emptied]",
+        "test_lab_harness_registry::test_the_labs_own_settings_changed_in_place_before_the_config_is_made_are_refused[the trading days cut]"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "settings changed by hand are let through": {
+      "passes": true,
+      "fail_before": 22,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[control_result-15]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[controls-14]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[factor_days-12]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[factor_source-13]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[horizons-2]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[horizons-3]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[load_name-7]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[market_caps-9]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[min_names-5]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[months-0]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[months-1]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[no_return-10]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[panel-18]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[refused_names-19]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[registry-17]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[registry_folder-16]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[sectors-8]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[settings-20]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[settings-21]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[spy_closes-11]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[step-4]",
+        "test_lab_harness_registry::test_a_setting_that_is_not_the_labs_own_is_refused_before_anything_is_computed[trading_days-6]"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a feature with too few values is run": {
+      "passes": true,
+      "fail_before": 6,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_feature_with_too_few_values_in_every_month_is_refused_and_no_run_is_used[0-sp400]",
+        "test_lab_harness_registry::test_a_feature_with_too_few_values_in_every_month_is_refused_and_no_run_is_used[0-sp500]",
+        "test_lab_harness_registry::test_a_feature_with_too_few_values_in_every_month_is_refused_and_no_run_is_used[19-sp400]",
+        "test_lab_harness_registry::test_a_feature_with_too_few_values_in_every_month_is_refused_and_no_run_is_used[19-sp500]",
+        "test_lab_harness_registry::test_a_feature_with_too_few_values_in_every_month_is_refused_and_no_run_is_used[5-sp400]",
+        "test_lab_harness_registry::test_a_feature_with_too_few_values_in_every_month_is_refused_and_no_run_is_used[5-sp500]"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a report git does not track is let through": {
+      "passes": true,
+      "fail_before": 2,
+      "fail_after": [
+        "test_lab_registry::test_a_report_never_committed_is_named",
+        "test_lab_registry::test_a_report_outside_the_working_copy_is_named"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a report with a change not committed is let through": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_registry::test_a_change_staged_and_put_back_on_disk_alone_is_refused",
+        "test_lab_registry::test_a_clearance_an_unfinished_merge_brings_is_read_by_the_check_and_by_nothing_else",
+        "test_lab_registry::test_a_report_changed_while_the_merge_is_unfinished_is_refused[on disk alone]",
+        "test_lab_registry::test_a_report_changed_while_the_merge_is_unfinished_is_refused[staged]",
+        "test_lab_registry::test_a_report_of_ones_own_that_the_other_branch_does_not_have_is_refused",
+        "test_lab_registry::test_a_report_the_other_branch_changed_after_it_was_added_is_still_named",
+        "test_lab_registry::test_a_stamped_report_edited_by_hand_and_not_committed_is_named",
+        "test_lab_registry::test_the_reports_an_unfinished_merge_brings_are_read_as_the_other_branch_committed_them",
+        "test_lab_registry::test_the_same_files_staged_with_no_merge_under_way_are_refused"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a report changed since it was added is let through": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_registry::test_a_report_changed_after_the_commit_that_added_it_is_named",
+        "test_lab_registry::test_a_report_the_other_branch_changed_after_it_was_added_is_still_named"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the entry's words are not held to the S&P 500 report's verdict": {
+      "passes": true,
+      "fail_before": 3,
+      "fail_after": [
+        "test_lab_registry::test_an_entry_whose_result_is_not_its_sp500_reports_verdict_is_named[no verdict]",
+        "test_lab_registry::test_an_entry_whose_result_is_not_its_sp500_reports_verdict_is_named[the other verdict]",
+        "test_lab_registry::test_the_clauses_clears_both_bars_is_not_read_as_the_sp500s_verdict"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the entry's words are not held to the S&P 400 report's clause": {
+      "passes": true,
+      "fail_before": 10,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_check[WS06-NOISE-1-6000001-A]",
+        "test_lab_harness_registry::test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_check[WS06-NOVEL-1-6000002-B]",
+        "test_lab_registry::test_a_result_that_does_not_read_the_sp400s_clause_is_named[both sides]",
+        "test_lab_registry::test_a_result_that_does_not_read_the_sp400s_clause_is_named[no clause]",
+        "test_lab_registry::test_a_result_that_does_not_read_the_sp400s_clause_is_named[no figure for no]",
+        "test_lab_registry::test_a_result_that_does_not_read_the_sp400s_clause_is_named[no figure]",
+        "test_lab_registry::test_a_result_that_does_not_read_the_sp400s_clause_is_named[the other side]",
+        "test_lab_registry::test_a_result_that_does_not_read_the_sp400s_clause_is_named[tier B, none]",
+        "test_lab_registry::test_a_result_that_does_not_read_the_sp400s_clause_is_named[tier B, the other]",
+        "test_lab_registry::test_an_sp400_report_with_no_clause_is_named"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a stamped report nobody cleared is let through": {
+      "passes": true,
+      "fail_before": 19,
+      "fail_after": [
+        "test_lab_registry::test_a_bad_clearance_is_named_and_clears_nothing[his words]",
+        "test_lab_registry::test_a_bad_clearance_is_named_and_clears_nothing[index]",
+        "test_lab_registry::test_a_bad_clearance_is_named_and_clears_nothing[reason]",
+        "test_lab_registry::test_a_bad_clearance_is_named_and_clears_nothing[report]",
+        "test_lab_registry::test_a_clearance_an_unfinished_merge_brings_is_read_by_the_check_and_by_nothing_else",
+        "test_lab_registry::test_a_clearance_in_a_file_git_does_not_show_committed_clears_nothing_and_is_named",
+        "test_lab_registry::test_a_stamped_report_cannot_be_recorded_as_tested",
+        "test_lab_registry::test_a_stamped_report_nobody_cleared_is_named_under_every_status_but_with_the_lead['suspect: explained by the session']",
+        "test_lab_registry::test_a_stamped_report_nobody_cleared_is_named_under_every_status_but_with_the_lead[exploratory]",
+        "test_lab_registry::test_a_stamped_report_nobody_cleared_is_named_under_every_status_but_with_the_lead[promoted]",
+        "test_lab_registry::test_a_stamped_report_nobody_cleared_is_named_under_every_status_but_with_the_lead[rejected (22 Dec 2026)]",
+        "test_lab_registry::test_a_stamped_report_nobody_cleared_is_named_under_every_status_but_with_the_lead[tested (monthly grid)]",
+        "test_lab_registry::test_a_stamped_report_nobody_cleared_is_named_under_every_status_but_with_the_lead[watchlist]",
+        "test_lab_registry::test_a_stamped_report_nobody_cleared_is_named_under_pre_registered_too",
+        "test_lab_registry::test_a_stamped_report_the_leads_word_does_not_clear_is_still_named[a file named like a lead's]",
+        "test_lab_registry::test_a_stamped_report_the_leads_word_does_not_clear_is_still_named[a workstream's file]",
+        "test_lab_registry::test_a_stamped_report_the_leads_word_does_not_clear_is_still_named[another entry]",
+        "test_lab_registry::test_a_stamped_report_the_leads_word_does_not_clear_is_still_named[another report]",
+        "test_lab_registry::test_a_stamped_report_the_leads_word_does_not_clear_is_still_named[no word]",
+        "test_lab_registry::test_a_stamped_report_the_leads_word_does_not_clear_is_still_named[the other index]"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "an index with no report is let through": {
+      "passes": true,
+      "fail_before": 4,
+      "fail_after": [
+        "test_lab_registry::test_a_file_written_by_hand_that_holds_only_the_entrys_id_is_named",
+        "test_lab_registry::test_a_suspect_entry_stopped_at_its_stamp_needs_no_report_for_the_index_it_did_not_run",
+        "test_lab_registry::test_a_tested_entry_in_a_file_named_like_a_leads_has_its_reports_opened",
+        "test_lab_registry::test_an_entry_recorded_on_one_index_alone_is_named"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a tier, sign or seed changed since the entry was added is let through": {
+      "passes": true,
+      "fail_before": 4,
+      "fail_after": [
+        "test_lab_registered::test_an_entry_moved_to_another_file_is_held_to_the_commit_that_first_added_it",
+        "test_lab_registered::test_an_entry_whose_tier_sign_or_seed_differ_from_the_commit_that_first_added_it_is_refused[    tier: A\\n    predicted_sign: -1\\n    noise_seed: 6000001-its predicted sign is -1.*first added it.*1]",
+        "test_lab_registered::test_an_entry_whose_tier_sign_or_seed_differ_from_the_commit_that_first_added_it_is_refused[    tier: A\\n    predicted_sign: 1\\n    noise_seed: 6000009-its noise seed is 6000009.*first added it.*6000001]",
+        "test_lab_registered::test_an_entry_whose_tier_sign_or_seed_differ_from_the_commit_that_first_added_it_is_refused[    tier: B\\n    predicted_sign: 1\\n    noise_seed: 6000001-its tier is 'B'.*first added it.*'A']"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a seed another entry holds is let through": {
+      "passes": true,
+      "fail_before": 5,
+      "fail_after": [
+        "test_lab_registered::test_a_gates_recorded_seed_is_refused_commas_or_not",
+        "test_lab_registered::test_a_noise_seed_that_an_entry_of_another_file_has_is_refused",
+        "test_lab_registered::test_a_noise_seed_that_another_entry_of_the_file_has_is_refused",
+        "test_lab_registered::test_a_seed_recorded_in_a_block_of_its_own_is_refused",
+        "test_lab_registered::test_another_entrys_feature_seed_is_refused"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "an entry in a file with an uncommitted change is let through": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_registered::test_a_registry_file_with_an_uncommitted_change_is_refused_until_it_is_committed"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the lead's word is read from a file not committed": {
+      "passes": true,
+      "fail_before": 3,
+      "fail_after": [
+        "test_lab_registered::test_the_leads_word_in_a_file_git_does_not_know_is_refused",
+        "test_lab_registered::test_the_leads_word_in_a_file_with_an_uncommitted_change_is_refused",
+        "test_lab_registry::test_a_clearance_an_unfinished_merge_brings_is_read_by_the_check_and_by_nothing_else",
+        "test_lab_registry::test_a_clearance_in_a_file_git_does_not_show_committed_clears_nothing_and_is_named"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a member may join the combination later": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_registry_combination::test_an_entry_registered_later_is_left_out_of_the_combination"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a member may leave the combination after a run": {
+      "passes": true,
+      "fail_before": 4,
+      "fail_after": [
+        "test_lab_registry_combination::test_a_member_taken_out_after_the_first_run_is_named_whether_or_not_the_runs_record_is_committed[False]",
+        "test_lab_registry_combination::test_a_member_taken_out_after_the_first_run_is_named_whether_or_not_the_runs_record_is_committed[True]",
+        "test_lab_registry_combination::test_a_member_taken_out_between_a_run_and_its_records_commit_is_named",
+        "test_lab_registry_combination::test_a_record_taken_out_of_the_folder_is_still_found_in_gits_history"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a member may leave with no dated line": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_registry_combination::test_a_member_that_leaves_any_other_way_is_named[data0-WS02-THREE has left the list with no dated line]",
+        "test_lab_registry_combination::test_what_is_wrong_on_the_branch_being_merged_in_is_named_before_the_merge_is_a_commit[first1-now1-WS02-THREE has left the list with no dated line]"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the loader hands over closes after the scoring day": {
+      "passes": true,
+      "fail_before": 30,
+      "fail_after": [
+        "test_the_twelve::test_a_close_changed_after_the_scoring_day_changes_nothing[BOLL]",
+        "test_the_twelve::test_a_close_changed_after_the_scoring_day_changes_nothing[GOLDEN]",
+        "test_the_twelve::test_a_close_changed_after_the_scoring_day_changes_nothing[HIGH52]",
+        "test_the_twelve::test_a_close_changed_after_the_scoring_day_changes_nothing[LOWIVOL]",
+        "test_the_twelve::test_a_close_changed_after_the_scoring_day_changes_nothing[LOWVOL]",
+        "test_the_twelve::test_a_close_changed_after_the_scoring_day_changes_nothing[MACD]",
+        "test_the_twelve::test_a_close_changed_after_the_scoring_day_changes_nothing[REVIND]",
+        "test_the_twelve::test_a_close_changed_after_the_scoring_day_changes_nothing[RSI]",
+        "test_the_twelve::test_a_close_changed_after_the_scoring_day_changes_nothing[STEADY]",
+        "test_the_twelve::test_boll_is_highest_far_below_the_average_and_blank_with_no_width",
+        "test_the_twelve::test_golden_is_above_zero_when_the_short_average_is_above_the_long",
+        "test_the_twelve::test_high52_is_the_close_over_the_highest_of_252",
+        "test_the_twelve::test_it_is_the_definition_the_list_was_committed_with[BOLL]",
+        "test_the_twelve::test_it_is_the_definition_the_list_was_committed_with[GOLDEN]",
+        "test_the_twelve::test_it_is_the_definition_the_list_was_committed_with[HIGH52]",
+        "test_the_twelve::test_it_is_the_definition_the_list_was_committed_with[LOWIVOL]",
+        "test_the_twelve::test_it_is_the_definition_the_list_was_committed_with[LOWVOL]",
+        "test_the_twelve::test_it_is_the_definition_the_list_was_committed_with[MACD]",
+        "test_the_twelve::test_it_is_the_definition_the_list_was_committed_with[REVIND]",
+        "test_the_twelve::test_it_is_the_definition_the_list_was_committed_with[RSI]",
+        "test_the_twelve::test_it_is_the_definition_the_list_was_committed_with[STEADY]",
+        "test_the_twelve::test_one_close_too_few_gives_no_value[BOLL-20]",
+        "test_the_twelve::test_one_close_too_few_gives_no_value[GOLDEN-200]",
+        "test_the_twelve::test_one_close_too_few_gives_no_value[HIGH52-253]",
+        "test_the_twelve::test_one_close_too_few_gives_no_value[LOWVOL-253]",
+        "test_the_twelve::test_one_close_too_few_gives_no_value[MACD-100]",
+        "test_the_twelve::test_one_close_too_few_gives_no_value[RSI-100]",
+        "test_the_twelve::test_one_close_too_few_gives_no_value[STEADY-253]",
+        "test_the_twelve::test_revind_is_the_months_fall_against_the_industrys",
+        "test_the_twelve::test_steady_is_up_days_less_down_days_and_leaves_the_latest_month_out"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a close a month old is new enough": {
+      "passes": true,
+      "fail_before": 10,
+      "fail_after": [
+        "test_the_twelve::test_a_newest_close_15_days_old_gives_no_value_and_14_days_does[BOLL]",
+        "test_the_twelve::test_a_newest_close_15_days_old_gives_no_value_and_14_days_does[GOLDEN]",
+        "test_the_twelve::test_a_newest_close_15_days_old_gives_no_value_and_14_days_does[HIGH52]",
+        "test_the_twelve::test_a_newest_close_15_days_old_gives_no_value_and_14_days_does[INDMOM]",
+        "test_the_twelve::test_a_newest_close_15_days_old_gives_no_value_and_14_days_does[LOWVOL]",
+        "test_the_twelve::test_a_newest_close_15_days_old_gives_no_value_and_14_days_does[MACD]",
+        "test_the_twelve::test_a_newest_close_15_days_old_gives_no_value_and_14_days_does[RESMOM]",
+        "test_the_twelve::test_a_newest_close_15_days_old_gives_no_value_and_14_days_does[RSI]",
+        "test_the_twelve::test_a_newest_close_15_days_old_gives_no_value_and_14_days_does[SEASON]",
+        "test_the_twelve::test_a_newest_close_15_days_old_gives_no_value_and_14_days_does[STEADY]"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the same month is read a month late": {
+      "passes": true,
+      "fail_before": 3,
+      "fail_after": [
+        "test_the_twelve::test_it_is_the_definition_the_list_was_committed_with[SEASON]",
+        "test_the_twelve::test_season_is_the_same_month_a_year_before",
+        "test_the_twelve::test_season_needs_the_month_end_before_the_month_it_reads"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a feature needs one close fewer than its definition": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_the_twelve::test_one_close_too_few_gives_no_value[BOLL-20]"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "an unfinished merge takes any file the other branch has": {
+      "passes": true,
+      "fail_after": [
+        "test_lab_registry::test_a_change_staged_and_put_back_on_disk_alone_is_refused",
+        "test_lab_registry::test_a_clearance_an_unfinished_merge_brings_is_read_by_the_check_and_by_nothing_else",
+        "test_lab_registry::test_a_report_changed_while_the_merge_is_unfinished_is_refused[on disk alone]",
+        "test_lab_registry::test_a_report_changed_while_the_merge_is_unfinished_is_refused[staged]"
+      ]
+    },
+    "an unfinished merge does not look at the file on disk": {
+      "passes": true,
+      "fail_after": [
+        "test_lab_registry::test_a_report_changed_while_the_merge_is_unfinished_is_refused[on disk alone]"
+      ]
+    },
+    "an unfinished merge does not look at what is staged": {
+      "passes": true,
+      "fail_after": [
+        "test_lab_registry::test_a_clearance_an_unfinished_merge_brings_is_read_by_the_check_and_by_nothing_else",
+        "test_lab_registry::test_a_report_changed_while_the_merge_is_unfinished_is_refused[staged]"
+      ]
+    },
+    "an unfinished merge is not seen": {
+      "passes": true,
+      "fail_after": [
+        "test_lab_registry::test_a_clearance_an_unfinished_merge_brings_is_read_by_the_check_and_by_nothing_else",
+        "test_lab_registry::test_a_report_changed_while_the_merge_is_unfinished_is_refused[on disk alone]",
+        "test_lab_registry::test_a_report_changed_while_the_merge_is_unfinished_is_refused[staged]",
+        "test_lab_registry::test_a_report_of_ones_own_that_the_other_branch_does_not_have_is_refused",
+        "test_lab_registry::test_a_report_the_other_branch_changed_after_it_was_added_is_still_named",
+        "test_lab_registry::test_the_reports_an_unfinished_merge_brings_are_read_as_the_other_branch_committed_them",
+        "test_lab_registry_combination::test_a_member_taken_out_on_the_branch_being_merged_in_is_no_problem",
+        "test_lab_registry_combination::test_what_is_wrong_on_the_branch_being_merged_in_is_named_before_the_merge_is_a_commit[first0-now0-definition has changed since the commit that first added it]",
+        "test_lab_registry_combination::test_what_is_wrong_on_the_branch_being_merged_in_is_named_before_the_merge_is_a_commit[first1-now1-WS02-THREE has left the list with no dated line]",
+        "test_lab_registry_combination::test_what_is_wrong_on_the_branch_being_merged_in_is_named_before_the_merge_is_a_commit[first2-now2-WS02-ONE was registered in an earlier commit]"
+      ]
+    },
+    "what a merge brings is held to this branch's history": {
+      "passes": true,
+      "fail_after": [
+        "test_lab_registry::test_a_clearance_an_unfinished_merge_brings_is_read_by_the_check_and_by_nothing_else",
+        "test_lab_registry::test_a_report_changed_while_the_merge_is_unfinished_is_refused[on disk alone]",
+        "test_lab_registry::test_a_report_changed_while_the_merge_is_unfinished_is_refused[staged]",
+        "test_lab_registry::test_a_report_of_ones_own_that_the_other_branch_does_not_have_is_refused",
+        "test_lab_registry::test_a_report_the_other_branch_changed_after_it_was_added_is_still_named",
+        "test_lab_registry::test_the_reports_an_unfinished_merge_brings_are_read_as_the_other_branch_committed_them"
+      ]
+    },
+    "a run may read the lead's word in the middle of a merge": {
+      "passes": true,
+      "fail_after": [
+        "test_lab_registry::test_a_clearance_an_unfinished_merge_brings_is_read_by_the_check_and_by_nothing_else"
+      ]
+    },
+    "a combination a merge brings is not held to its first commit": {
+      "passes": true,
+      "fail_after": [
+        "test_lab_registry_combination::test_a_member_taken_out_on_the_branch_being_merged_in_is_no_problem",
+        "test_lab_registry_combination::test_what_is_wrong_on_the_branch_being_merged_in_is_named_before_the_merge_is_a_commit[first0-now0-definition has changed since the commit that first added it]",
+        "test_lab_registry_combination::test_what_is_wrong_on_the_branch_being_merged_in_is_named_before_the_merge_is_a_commit[first1-now1-WS02-THREE has left the list with no dated line]",
+        "test_lab_registry_combination::test_what_is_wrong_on_the_branch_being_merged_in_is_named_before_the_merge_is_a_commit[first2-now2-WS02-ONE was registered in an earlier commit]"
+      ]
+    },
+    "a red team's result files run everything": {
+      "passes": true,
+      "fail_after": [
+        "test_lab_hook_set::test_a_result_recorded_and_a_run_files_commit_run_them_too",
+        "test_lab_hook_set::test_run_files_and_notes_run_the_short_set[changes4]"
+      ]
+    },
+    "a red team's code runs the short set": {
+      "passes": true,
+      "fail_after": [
+        "test_lab_hook_set::test_anything_else_runs_all_of_it[changes3]",
+        "test_lab_hook_set::test_anything_else_runs_all_of_it[changes9]"
+      ]
+    },
+    "a result file changed runs the short set": {
+      "passes": true,
+      "fail_after": [
+        "test_lab_hook_set::test_anything_else_runs_all_of_it[changes11]",
+        "test_lab_hook_set::test_anything_else_runs_all_of_it[changes12]",
+        "test_lab_hook_set::test_anything_else_runs_all_of_it[changes4]",
+        "test_lab_hook_set::test_anything_else_runs_all_of_it[changes5]"
+      ]
+    },
+    "the kept run itself is handed out, and no copy": {
+      "passes": true,
+      "fail_after": [
+        "test_lab_harness_registry::test_nothing_a_test_does_to_the_kept_run_is_seen_by_the_next",
+        "test_lab_harness_registry::test_the_first_run_of_an_entry_says_so",
+        "test_lab_harness_registry::test_the_kept_run_is_what_evaluate_gives_and_leaves_behind"
+      ]
+    },
+    "the kept run is not counted as one": {
+      "passes": true,
+      "fail_after": [
+        "test_lab_harness_registry::test_nothing_a_test_does_to_the_kept_run_is_seen_by_the_next",
+        "test_lab_harness_registry::test_the_kept_run_is_what_evaluate_gives_and_leaves_behind"
+      ]
+    },
+    "a test that changed the lab is given the kept run": {
+      "passes": true,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_test_that_replaced_something_of_the_lab_or_committed_something_is_not_given_the_kept_run"
+      ]
+    },
+    "a made-up name itself is handed out, and no copy": {
+      "passes": true,
+      "fail_after": [
+        "test_kept::test_a_made_up_name_handed_to_one_test_is_not_the_one_handed_to_the_next"
+      ]
+    }
+  }
+}

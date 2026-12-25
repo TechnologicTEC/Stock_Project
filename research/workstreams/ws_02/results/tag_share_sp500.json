@@ -1,0 +1,24 @@
+{
+  "what_it_is": "the share of short_term_investments that came from each tag, over the values of WS02-NOA",
+  "index": "sp500",
+  "commit": "f1d72e49229725ab8204601659f46954cf44a4e0",
+  "months": [
+    "2016-01",
+    "2024-05",
+    101
+  ],
+  "no_return_read": true,
+  "values": 30472,
+  "read_as_a_figure": 10049,
+  "read_as_zero": 20423,
+  "share_of_the_figures_by_tag": {
+    "ShortTermInvestments": 59.1,
+    "MarketableSecuritiesCurrent": 27.7,
+    "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 13.2
+  },
+  "figures_by_tag": {
+    "ShortTermInvestments": 5939,
+    "MarketableSecuritiesCurrent": 2781,
+    "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 1329
+  }
+}

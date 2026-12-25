@@ -1,0 +1,68 @@
+{
+  "what_it_is": "what the committed limits leave of the list; the owner rules on it",
+  "kept": [
+    "INVCH",
+    "NOA",
+    "PACC",
+    "GPA",
+    "ACCR",
+    "CFOA",
+    "DGPA",
+    "INVGAP",
+    "RECGAP"
+  ],
+  "left_off": {
+    "OPA": "too little coverage: half of the rest (sp500), half of the rest (sp400)",
+    "OPBE": "too little coverage: half of the rest (sp500), half of the rest (sp400)",
+    "CBPART": "too little coverage: half of the rest (sp500), half of the rest (sp400)",
+    "DATO": "too like DGPA 0.855",
+    "CFACC": "too like PACC 0.786",
+    "FSCORE": "too little coverage: half of the rest (sp500), a third in every year (sp500), half of the rest (sp400), a third in every year (sp400)",
+    "OVHGAP": "too little coverage: half of the rest (sp400)",
+    "FCFA": "too like CFOA 0.88",
+    "ROIC": "too like CFOA 0.81",
+    "ROA": "too like the site's profitability factor: 0.769"
+  },
+  "close_relatives": {
+    "PACC": {
+      "profitability": 0.542,
+      "NETM": 0.555,
+      "ROE": 0.59
+    },
+    "GPA": {
+      "ROE": 0.505
+    },
+    "OPA": {
+      "profitability": 0.617,
+      "GROSSM": 0.509,
+      "NETM": 0.633,
+      "ROE": 0.607
+    },
+    "OPBE": {
+      "ROE": 0.768
+    },
+    "CBPART": {
+      "profitability": 0.534,
+      "NETM": 0.554,
+      "ROE": 0.564
+    },
+    "CFOA": {
+      "profitability": 0.548,
+      "ROE": 0.6
+    },
+    "FCFA": {
+      "profitability": 0.543,
+      "ROE": 0.573
+    },
+    "ROIC": {
+      "profitability": 0.696,
+      "NETM": 0.655,
+      "ROE": 0.812
+    },
+    "ROA": {
+      "profitability": 0.769,
+      "NETM": 0.733,
+      "ROE": 0.861
+    }
+  }
+}

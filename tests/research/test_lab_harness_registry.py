@@ -23,9 +23,12 @@ test the wiring. Made-up closes; nothing here reads a real return.
 """
 from __future__ import annotations
 
+import atexit
 import copy
 import dataclasses
 import json
+import shutil
+import tempfile
 import types
 from pathlib import Path
 
@@ -33,10 +36,11 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from research.lab import harness, locks, placebo, registry, returns, run_settings, stats
+from research.lab import engine_pin, harness, locks, placebo, registry, returns, run_settings, stats
 from research.lab.features import existing, interface
 from tests.research.test_lab_harness import DAYS, NAMES, SECTORS, CLOSES, VALIDATION, _forward, _months, _returns_table, _Source
-from tests.research.test_lab_registered import _git
+from tests.research.kept import Folder
+from tests.research.test_lab_registered import _git, _repo
 
 WS06 = """
 workstream: ws-06
@@ -109,38 +113,122 @@ harness_checks:
 """
 
 
+def _made_small(patch) -> None:
+    """The module's 4,000 and 20,000 noise features made 10 and 20 for the tests: two blocks of five, and four."""
+    patch.setattr(placebo, "BLOCKS", 2)
+    patch.setattr(placebo, "BLOCK", 5)
+    patch.setattr(placebo, "TIER_B_BLOCKS", 4)
+
+
 @pytest.fixture(autouse=True)
 def _small_noise(monkeypatch):
-    """The module's 4,000 and 20,000 noise features made 10 and 20 for the tests: two blocks of five, and four."""
-    monkeypatch.setattr(placebo, "BLOCKS", 2)
-    monkeypatch.setattr(placebo, "BLOCK", 5)
-    monkeypatch.setattr(placebo, "TIER_B_BLOCKS", 4)
+    _made_small(monkeypatch)
+
+
+def _its_own_process(patch, found: Path) -> Path:
+    """The harness set to run from the repository that holds this registry folder, as in a process that has made no run."""
+    patch.setattr(harness, "WORKING_COPY", found.parents[1])
+    # The working copy's own registry, which a new feature's run reads (the owner, 14 Dec 2026, 6.2): no folder is passed by hand.
+    patch.setattr(registry, "FOLDER", found)
+    # The runs made in this process (the owner, 14 Dec 2026, 4.5: one report per entry): each test starts as a process of its own.
+    patch.setattr(harness, "_RUNS", {})
+    # The lab's files, which the harness reads again itself at the run (the owner, 20 Dec 2026, 2c): what `_lab` last made for
+    # the index, made once more.
+    patch.setattr(run_settings, "for_index", lambda index: THE_FILES[index]())
+    # What every report says of the engine: the real stamp of the real working copy, asked for once in a process.
+    patch.setattr(engine_pin, "stamp", _the_stamp)
+    return found
+
+
+_REAL_STAMP = engine_pin.stamp
+_KEPT_STAMP: list = []
+
+
+def _the_stamp() -> dict:
+    """engine_pin.stamp()'s own answer. It asks git five questions about this project's engine and lab, whose answers no test
+    here can change, and holds every industry to the engine's sectors: a third of a run's time (25 Dec 2026)."""
+    if not _KEPT_STAMP:
+        _KEPT_STAMP.append(_REAL_STAMP())
+    return dict(_KEPT_STAMP[0])
+
+
+THE_REGISTRY = {"ws_06.yaml": WS06, "phase-1.yaml": PHASE}
 
 
 @pytest.fixture()
 def folder(tmp_path, monkeypatch):
     """A made-up registry, committed, in a git repository of its own. That repository is also the working copy a new
-    feature's run must find clean (harness.WORKING_COPY; the owner, 14 Dec 2026, his ruling 4.4): git is asked for real."""
-    repo = tmp_path / "repo"
-    found = repo / "research" / "registry"
-    found.mkdir(parents=True)
-    _git(repo, "init", "-q")
-    (found / "ws_06.yaml").write_text(WS06, encoding="utf-8")
-    (found / "phase-1.yaml").write_text(PHASE, encoding="utf-8")
-    _git(repo, "add", "-A")
-    _git(repo, "commit", "-q", "-m", "the registry")
-    monkeypatch.setattr(harness, "WORKING_COPY", repo)
-    # The working copy's own registry, which a new feature's run reads (the owner, 14 Dec 2026, 6.2): no folder is passed by hand.
-    monkeypatch.setattr(registry, "FOLDER", found)
-    # The runs made in this process (the owner, 14 Dec 2026, 4.5: one report per entry): each test starts as a process of its own.
-    monkeypatch.setattr(harness, "_RUNS", {})
-    # The lab's files, which the harness reads again itself at the run (the owner, 20 Dec 2026, 2c): what `_lab` last made for
-    # the index, made once more.
-    monkeypatch.setattr(run_settings, "for_index", lambda index: THE_FILES[index]())
-    return found
+    feature's run must find clean (harness.WORKING_COPY; the owner, 14 Dec 2026, his ruling 4.4): git is asked for real.
+    The repository's files are the test's own, and its one commit is the same for every test of a process (`_repo`)."""
+    return _its_own_process(monkeypatch, _repo(tmp_path, THE_REGISTRY))
+
+
+# --- a run made once and read by many tests (25 Dec 2026, the faster hook) ----------------------------------------------------
+# Some forty tests read the report of the same run: a feature of made-up noise, or one built from the next month's return,
+# from its entry, in one index, on the registry as first committed. That run is made ONCE IN A PROCESS, by the harness as it
+# ships, in a repository like `folder`, and `_the_run` gives each test a copy of its report, with the run's files in the
+# test's own repository and the run counted, as evaluate leaves them. A test that changes anything the run stands on makes its
+# own run (harness.evaluate), and `_the_run` refuses it: a lab module with something replaced in it, or another commit.
+
+_KEPT_RUNS: dict = {}                            # {(entry id, index, what else): the run}
+_REPLACED_FOR_EVERY_RUN = {("engine_pin", "stamp"), ("harness", "WORKING_COPY"), ("harness", "_RUNS"), ("registry", "FOLDER"), ("run_settings", "for_index"),
+                           ("placebo", "BLOCKS"), ("placebo", "BLOCK"), ("placebo", "TIER_B_BLOCKS")}
+
+
+def _held_by_the_lab() -> dict:
+    """{(module, name): what it holds} of the lab's modules a run goes through, less what every run here replaces."""
+    from research.lab import calendar, controls, noise_file, prices, results, working_copy
+
+    return {(module.__name__.rsplit(".", 1)[-1], name): value
+            for module in (calendar, controls, engine_pin, existing, harness, interface, locks, noise_file, placebo, prices, registry, results, returns,
+                           run_settings, stats, working_copy)
+            for name, value in vars(module).items()
+            if not name.startswith("__") and (module.__name__.rsplit(".", 1)[-1], name) not in _REPLACED_FOR_EVERY_RUN}
+
+
+_AS_IT_SHIPS = _held_by_the_lab()
+
+
+@dataclasses.dataclass(frozen=True)
+class _Kept:
+    """A run as evaluate left it. `report` is never handed out: a copy of it is."""
+    commit: str
+    report: dict
+    files: Folder
+    counted: dict
+
+
+def _head(repo: Path) -> str:
+    """The commit a repository of the tests stands on, read from git's own file."""
+    return (repo / ".git" / (repo / ".git" / "HEAD").read_text(encoding="utf-8").split("ref: ")[1].strip()).read_text(encoding="utf-8").strip()
+
+
+def _the_run(folder: Path, entry_id: str = "WS06-NOISE", universe: str = "sp500", *, lab: dict | None = None, kept_as: str = "") -> dict:
+    """What harness.evaluate(_noise(entry_id), _config(VALIDATION, folder, universe=universe)) gives and leaves behind, on
+    `folder` as the fixture made it; _planted(entry_id) for the entries named so.
+
+    lab, kept_as   what the lab's settings hold (`_lab`), and the name that run is kept under"""
+    held = _held_by_the_lab()
+    replaced = sorted(".".join(name) for name in held if held[name] is not _AS_IT_SHIPS.get(name, held[name]))
+    assert not replaced, f"this test has replaced {', '.join(replaced)}: it makes its own run, with harness.evaluate"
+    assert (lab is None) is (kept_as == ""), "a run on other settings is kept under a name of its own"
+    of = (entry_id, universe, kept_as)
+    if of not in _KEPT_RUNS:
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as made, pytest.MonkeyPatch.context() as patch:
+            own = _its_own_process(patch, _repo(Path(made), THE_REGISTRY))
+            _made_small(patch)
+            feature = _planted(entry_id) if "PLANTED" in entry_id else _noise(entry_id)
+            report = harness.evaluate(feature, _config(VALIDATION, own, universe=universe, lab=lab))
+            _KEPT_RUNS[of] = _Kept(_head(own.parents[1]), report, Folder.read(own.parents[1] / "research" / "workstreams"), dict(harness._RUNS))
+    kept, repo = _KEPT_RUNS[of], folder.parents[1]
+    assert _head(repo) == kept.commit, "the registry has another commit than the kept run was made from: make a run of its own"
+    kept.files.write(repo / "research" / "workstreams")
+    harness._RUNS.update(kept.counted)
+    return copy.deepcopy(kept.report)
 
 
 THE_FILES: dict = {}                             # {index: makes the settings the made-up world's files give, a new object each time}
+_KEPT_TABLES: dict = {}                          # {what a made-up control table is of: its two files}
 
 
 def _table_controls(months, universe: str = "sp500", *, seed: int = 11, no_valuation=(), no_month=()) -> tuple:
@@ -150,16 +238,23 @@ def _table_controls(months, universe: str = "sp500", *, seed: int = 11, no_valua
 
     no_valuation   names with no valuation score in any month (the short factor of the lab's own table)
     no_month       month labels in which no name has any of the four (as January and February 2016 are)"""
-    import atexit
-    import json
-    import shutil
-    import tempfile
-    from pathlib import Path
-
     from research.lab import controls
 
     made = Path(tempfile.mkdtemp(prefix="made-up-controls-"))
     atexit.register(shutil.rmtree, made, ignore_errors=True)
+    of = (tuple(months), universe, seed, tuple(no_valuation), tuple(no_month))
+    if of not in _KEPT_TABLES:
+        with tempfile.TemporaryDirectory() as once:
+            _write_a_control_table(Path(once), *of)
+            _KEPT_TABLES[of] = Folder.read(once)
+    _KEPT_TABLES[of].write(made)                 # files of its own for each that asks
+    result = made / "control_table.json"
+    return controls.from_result(made / "control_table.parquet", result, universe), result
+
+
+def _write_a_control_table(made: Path, months, universe: str, seed: int, no_valuation, no_month) -> None:
+    from research.lab import controls
+
     rng = np.random.default_rng(seed)
     rows = [{"universe": universe, "month": month.label, "date": month.as_of, "key": key, "ticker": key, "status": "scored",
              "sector_bucket": SECTORS[key], "profile_source": "made up", **{name: float(rng.normal()) for name in controls.FACTORS},
@@ -170,9 +265,7 @@ def _table_controls(months, universe: str = "sp500", *, seed: int = 11, no_valua
         if row["month"] in no_month:
             row.update({name: float("nan") for name in controls.FACTORS})
     written = controls.write(controls.with_commit([pd.DataFrame(rows)[list(controls.COLUMNS)]], "abc123"), made / "control_table.parquet")
-    result = made / "control_table.json"
-    result.write_text(json.dumps({"table": written}), encoding="utf-8")
-    return controls.from_result(made / "control_table.parquet", result, universe), result
+    (made / "control_table.json").write_text(json.dumps({"table": written}), encoding="utf-8")
 
 
 _THE_TABLE = "a made-up control table for the months"
@@ -299,6 +392,68 @@ def _noise_ts(seed: int, blocks: int) -> list:
                              horizon=21, blocks=blocks, block=5, path=harness.NOISE_PATH)
 
 
+# --- the run many tests read (25 Dec 2026, the faster hook) --------------------------------------------------------------------
+
+def _left_behind(folder: Path) -> dict:
+    """{path: its bytes} of what a run left in the repository."""
+    top = folder.parents[1] / "research" / "workstreams"
+    return {path.relative_to(top).as_posix(): path.read_bytes() for path in top.rglob("*") if path.is_file()}
+
+
+def test_the_kept_run_is_what_evaluate_gives_and_leaves_behind(folder, tmp_path, monkeypatch):
+    made = harness.evaluate(_noise(), _config(VALIDATION, folder))
+    files, counted = _left_behind(folder), dict(harness._RUNS)
+
+    another = _its_own_process(monkeypatch, _repo(tmp_path / "another", THE_REGISTRY))
+    kept = _the_run(another)
+
+    assert harness._plain(kept) == harness._plain(made) and harness.markdown(kept) == harness.markdown(made)
+    assert harness._RUNS == counted == {("WS06-NOISE", "sp500"): 1}
+    written = _left_behind(another)
+    record = next(name for name in files if name.endswith("_record1.json"))
+    assert set(written) == set(files) and len(files) == 4 and {name: held for name, held in written.items() if name != record} == {
+        name: held for name, held in files.items() if name != record}
+    one, other = json.loads(written[record]), json.loads(files[record])                    # the record says when it was written
+    assert {name for name in one if one[name] != other[name]} <= {"started_utc"} and set(one) == set(other)
+
+
+def test_nothing_a_test_does_to_the_kept_run_is_seen_by_the_next(folder, tmp_path, monkeypatch):
+    first = _the_run(folder)
+    whole, files, head = harness._plain(copy.deepcopy(first)), _left_behind(folder), _head(folder.parents[1])
+    first["by_horizon"][21]["ic"]["mean"] = 99.0
+    first["registered"].clear()
+    del first["coverage"]
+    (folder.parents[1] / _RESULTS / "WS06-NOISE_sp500.json").write_text("{}", encoding="utf-8")
+    (folder / "ws_06.yaml").write_text("changed", encoding="utf-8")
+    _commit_all(folder)
+    harness._RUNS.clear()
+
+    another = _its_own_process(monkeypatch, _repo(tmp_path / "another", THE_REGISTRY))
+    assert (another / "ws_06.yaml").read_text(encoding="utf-8") == WS06 and _head(another.parents[1]) == head != _head(folder.parents[1])
+    assert harness._plain(_the_run(another)) == whole and _left_behind(another) == files
+    assert harness._RUNS == {("WS06-NOISE", "sp500"): 1}
+
+
+def test_a_test_that_replaced_something_of_the_lab_or_committed_something_is_not_given_the_kept_run(folder, monkeypatch):
+    with monkeypatch.context() as patch:
+        patch.setattr(returns, "for_members", lambda *args, **more: None)
+        with pytest.raises(AssertionError, match="replaced returns.for_members"):
+            _the_run(folder)
+    _committed(folder, "research/registry/phase-2.yaml", RUN_AGAIN)
+
+    with pytest.raises(AssertionError, match="another commit"):
+        _the_run(folder)
+
+
+def test_each_made_up_control_table_is_in_files_of_its_own():
+    (one, first), (two, second) = _table_controls(VALIDATION), _table_controls(VALIDATION)
+    assert first != second and one.sha256 == two.sha256 and one is not two and one["momentum"] is not two["momentum"]
+    first.write_text("{}", encoding="utf-8")
+
+    assert _table_controls(VALIDATION)[0].sha256 == one.sha256 and json.loads(second.read_text(encoding="utf-8")) != {}
+    assert _table_controls(VALIDATION, seed=12)[0].sha256 != one.sha256
+
+
 # --- what the harness takes from the entry ---------------------------------------------------------------------------
 
 def test_the_module_ships_with_every_bar_a_new_features_run_needs_switched_on():
@@ -306,7 +461,7 @@ def test_the_module_ships_with_every_bar_a_new_features_run_needs_switched_on():
 
 
 def test_a_registered_feature_runs_on_its_entrys_noise_seed(folder):
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder))
+    report = _the_run(folder)
 
     assert report["registered"] == {"id": "WS06-NOISE", "file": "ws_06.yaml", "block": "questions", "status": "pre-registered", "tier": "A",
                                     "predicted_sign": 1, "noise_seed": 6000001, "harness_check": False, "commit": _git(folder, "rev-parse", "HEAD")}
@@ -318,8 +473,7 @@ def test_a_registered_feature_runs_on_its_entrys_noise_seed(folder):
 
 def test_tier_b_s_bar_is_made_in_every_run_whatever_the_registered_tier(folder):
     for entry_id, seed in (("WS06-NOISE", 6000001), ("WS06-NOVEL", 6000002)):
-        report = harness.evaluate(_noise(entry_id), _config(VALIDATION, folder))
-        _commit_all(folder)                                  # each run's files committed before the next (2a)
+        report = _the_run(folder, entry_id)
 
         ic = report["by_horizon"][21]["ic"]
         students = stats.students_t_bar(ic["n_dates_eff"] - 1, alpha=0.005)
@@ -344,9 +498,9 @@ def test_a_new_features_run_that_passes_a_freeze_is_refused_before_anything_is_c
 # starts late still runs on every month; months with too few names drop out and its coverage says so."
 
 def test_a_new_features_run_is_made_on_the_protocols_months_and_the_four_holds(folder):
-    config = _config(VALIDATION, folder)
+    config = _config(VALIDATION, folder)                     # what the run is made on
 
-    report = harness.evaluate(_noise(), config)
+    report = _the_run(folder)
 
     assert config.months == VALIDATION and config.horizons == returns.HORIZONS == (21, 63, 126, 252)
     assert report["months"]["n"] == len(VALIDATION) and sorted(report["by_horizon"]) == [21, 63, 126, 252]
@@ -656,7 +810,7 @@ def test_a_run_whose_feature_reaches_for_the_panel_behind_its_view_stops_with_no
 
 
 def test_every_report_prints_a_digest_of_the_membership_table_it_ran_on(folder):
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder))
+    report = _the_run(folder)
 
     assert report["membership_table"] == {**THE_MEMBERSHIP_TABLE, "months": len(VALIDATION), "member_months": len(NAMES) * len(VALIDATION)}
     assert (f"Membership table: {THE_MEMBERSHIP_TABLE['file']}, SHA-256 {THE_MEMBERSHIP_TABLE['sha256']}; the run is on "
@@ -849,7 +1003,7 @@ def test_a_run_from_an_unclean_working_copy_is_refused_though_gits_variables_nam
 
 def test_a_new_features_report_and_its_markdown_carry_the_commit_and_the_stamp(folder):
     repo = folder.parents[1]
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder))
+    report = _the_run(folder)
 
     commit = _git(repo, "rev-parse", "HEAD")
     assert report["working_copy"] == {"commit": commit, "clean": True}
@@ -877,7 +1031,7 @@ def test_a_feature_predicted_to_be_negative_is_read_by_its_entrys_sign(folder):
 
 
 def test_a_whole_report_is_made_under_new_feature(folder):
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder))
+    report = _the_run(folder)
 
     assert sorted(report["by_horizon"]) == list(returns.HORIZONS)                  # the four holds (the owner, 14 Dec 2026, 6.2)
     part = report["by_horizon"][21]
@@ -958,9 +1112,9 @@ def test_with_no_result_named_the_table_is_held_to_the_labs_own_committed_result
 
 
 def test_the_report_says_which_table_its_controls_were_read_from(folder):
-    config = _config(VALIDATION, folder)
+    config = _config(VALIDATION, folder)                     # the same made-up table: the same hash
 
-    report = harness.evaluate(_noise(), config)
+    report = _the_run(folder)
 
     assert report["controls"] == {"names": ["valuation", "growth", "profitability", "momentum"], "from_the_labs_control_table": True,
                                   "table_sha256": config.controls.sha256}
@@ -1140,7 +1294,7 @@ def test_the_words_of_the_verdict():
 
 
 def test_tier_a_s_verdict_is_the_headline_by_both_bars_at_5_percent(folder):
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder))
+    report = _the_run(folder)
 
     both = report["by_horizon"][21]["ic"]["both_bars"]
     verdict = report["verdict_at_the_registered_tier"]
@@ -1150,7 +1304,7 @@ def test_tier_a_s_verdict_is_the_headline_by_both_bars_at_5_percent(folder):
 
 
 def test_tier_b_s_verdict_is_the_headline_by_both_bars_at_half_a_percent(folder):
-    report = harness.evaluate(_noise("WS06-NOVEL"), _config(VALIDATION, folder))
+    report = _the_run(folder, "WS06-NOVEL")
 
     tier_b = report["by_horizon"][21]["ic"]["tier_b"]
     verdict = report["verdict_at_the_registered_tier"]
@@ -1162,7 +1316,7 @@ def test_tier_b_s_verdict_is_the_headline_by_both_bars_at_half_a_percent(folder)
 
 @pytest.mark.parametrize("entry_id, tier", [("WS06-PLANTED", "A"), ("WS06-PLANTED-B", "B")])
 def test_a_headline_beyond_both_bars_reads_clears_both_bars(folder, entry_id, tier):
-    report = harness.evaluate(_planted(entry_id), _config(VALIDATION, folder))
+    report = _the_run(folder, entry_id)
 
     verdict = report["verdict_at_the_registered_tier"]
     assert verdict["tier"] == tier and abs(verdict["t"]) > verdict["students_bar"] and abs(verdict["t"]) > verdict["noise_bar"]
@@ -1171,20 +1325,20 @@ def test_a_headline_beyond_both_bars_reads_clears_both_bars(folder, entry_id, ti
 
 
 def test_in_the_sp500_the_verdict_says_the_headline_is_judged_there(folder):
-    here = harness.evaluate(_noise(), _config(VALIDATION, folder))["verdict_at_the_registered_tier"]["in_this_index"]
+    here = _the_run(folder)["verdict_at_the_registered_tier"]["in_this_index"]
 
     assert here["index"] == "sp500" and "judged in the S&P 500" in here["section_6_4"]
 
 
 def test_the_sp500s_report_has_no_sp400s_clause(folder):
-    assert harness.evaluate(_noise(), _config(VALIDATION, folder))["the_sp400s_clause"] is None
+    assert _the_run(folder)["the_sp400s_clause"] is None
 
 
 def test_the_sentence_every_report_prints_names_the_7_25_percent_as_the_sp500s_measurement(folder):
     """The owner, 14 Dec 2026, his answer on 4.11 of report 01a: "the report's sentence names the 7.25% as the S&P 500's
     measurement." It was measured on the S&P 500 (registry phase-1.yaml, measurement_on_the_real_returns_4000_features:
     "The gate's own setting: the S&P 500") and is printed in either index's report."""
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder, universe="sp400"))
+    report = _the_run(folder, universe="sp400")
 
     said = "the S&P 500's measurement, on its 2021-24 history: 7.25% of sticky noise clears the Student's bar alone at 21 trading days"
     assert said in harness.BOTH_BARS_WHY
@@ -1199,15 +1353,14 @@ def test_the_sentence_every_report_prints_names_the_7_25_percent_as_the_sp500s_m
 
 def test_the_sp400s_report_gives_no_verdict_at_the_registered_tier(folder):
     for entry_id in ("WS06-NOISE", "WS06-NOVEL"):
-        report = harness.evaluate(_noise(entry_id), _config(VALIDATION, folder, universe="sp400"))
-        _commit_all(folder)                                  # each run's files committed before the next (2a)
+        report = _the_run(folder, entry_id, "sp400")
 
         assert report["verdict_at_the_registered_tier"] is None
         assert report["registered"]["id"] == entry_id                      # it is still a run made from its entry
 
 
 def test_a_tier_a_entrys_clause_is_whether_the_headline_mean_ic_is_on_the_predicted_side(folder):
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder, universe="sp400"))
+    report = _the_run(folder, universe="sp400")
 
     ic = report["by_horizon"][21]["ic"]
     clause = report["the_sp400s_clause"]
@@ -1226,9 +1379,8 @@ def test_a_feature_predicted_to_be_negative_is_on_the_predicted_side_when_its_me
 
 
 def test_a_tier_b_entrys_clause_also_says_whether_the_headline_clears_both_bars_at_5_percent(folder):
-    for entry_id, feature, clears in (("WS06-NOVEL", _noise("WS06-NOVEL"), False), ("WS06-PLANTED-B", _planted("WS06-PLANTED-B"), True)):
-        report = harness.evaluate(feature, _config(VALIDATION, folder, universe="sp400"))
-        _commit_all(folder)                                  # each run's files committed before the next (2a)
+    for entry_id, clears in (("WS06-NOVEL", False), ("WS06-PLANTED-B", True)):          # noise, and the next month's return
+        report = _the_run(folder, entry_id, "sp400")
 
         ic = report["by_horizon"][21]["ic"]
         clause = report["the_sp400s_clause"]
@@ -1238,7 +1390,7 @@ def test_a_tier_b_entrys_clause_also_says_whether_the_headline_clears_both_bars_
 
 
 def test_the_sp400s_markdown_gives_the_clause_under_its_label_and_no_verdict_at_the_tier(folder):
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder, universe="sp400"))
+    report = _the_run(folder, universe="sp400")
 
     text = harness.markdown(report)
 
@@ -1252,7 +1404,7 @@ def test_the_sp400s_markdown_gives_the_clause_under_its_label_and_no_verdict_at_
 
 
 def test_the_sp400s_markdown_of_a_tier_b_entry_adds_the_5_percent_bars(folder):
-    text = harness.markdown(harness.evaluate(_planted("WS06-PLANTED-B"), _config(VALIDATION, folder, universe="sp400")))
+    text = harness.markdown(_the_run(folder, "WS06-PLANTED-B", "sp400"))
 
     section = text.split("## Registered, and the S&P 400's clause")[1].split("\n## ")[0]
     assert "On the predicted side: YES. Clears both bars at 5%: YES.**" in section
@@ -1264,9 +1416,8 @@ def test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_chec
     """The owner, 22 Dec 2026: "The registry's check also holds the entry's result to the S&P 400 report's clause words." The words
     are taken from the two written reports, as a session takes them. (Its tier A case was WS06-DOWN, predicted sign -1, until
     23 Dec 2026: the check refuses that sign in a workstream's file since then.)"""
-    sp500 = harness.markdown(harness.evaluate(_noise(entry_id, sign=sign), _config(VALIDATION, folder)))
-    _commit_all(folder)
-    sp400 = harness.markdown(harness.evaluate(_noise(entry_id, sign=sign), _config(VALIDATION, folder, universe="sp400")))
+    assert f"- id: {entry_id}\n" in WS06 and f"predicted_sign: {sign}\n    noise_seed: {seed}\n" in WS06
+    sp500, sp400 = (harness.markdown(_the_run(folder, entry_id, universe)) for universe in ("sp500", "sp400"))
     _commit_all(folder)
     verdict = sp500.split("**The verdict at the registered tier (")[1].split("): ")[1].split(".**")[0]
     clause = sp400.split("**The S&P 400's clause (PROGRAM.md Section 6.4). ")[1].split(".**")[0]
@@ -1286,7 +1437,7 @@ def test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_chec
 # --- the FDR step's input ---------------------------------------------------------------------------------------------
 
 def test_the_fdr_steps_input_is_the_larger_of_the_students_p_and_the_noises_share(folder):
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder))
+    report = _the_run(folder)
 
     ic = report["by_horizon"][21]["ic"]
     students = stats.students_p(ic["t"], ic["n_dates_eff"] - 1)
@@ -1299,7 +1450,7 @@ def test_the_fdr_steps_input_is_the_larger_of_the_students_p_and_the_noises_shar
 
 
 def test_a_harness_check_is_outside_the_fdr_family_and_the_report_says_so(folder):
-    report = harness.evaluate(_noise("P1-NULL"), _config(VALIDATION, folder))
+    report = _the_run(folder, "P1-NULL")
 
     assert report["registered"]["harness_check"] is True and report["registered"]["file"] == "phase-1.yaml"
     assert report["fdr_input"]["outside_the_family"] is True and report["fdr_input"]["p"] is not None
@@ -1307,7 +1458,7 @@ def test_a_harness_check_is_outside_the_fdr_family_and_the_report_says_so(folder
 
 
 def test_the_sp400s_report_gives_no_fdr_input_because_the_test_is_the_sp500_headline(folder):
-    fdr = harness.evaluate(_noise(), _config(VALIDATION, folder, universe="sp400"))["fdr_input"]
+    fdr = _the_run(folder, universe="sp400")["fdr_input"]
 
     assert fdr["p"] is None and "S&P 500" in fdr["why"]
 
@@ -1445,7 +1596,7 @@ def test_a_harness_check_with_no_headline_t_is_still_outside_the_family_and_its_
 
 
 def test_a_report_with_a_headline_t_says_nothing_of_one_missing(folder):
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder))
+    report = _the_run(folder)
 
     assert report["no_headline_t"] is None and "The headline has no t" not in harness.markdown(report)
 
@@ -1453,7 +1604,7 @@ def test_a_report_with_a_headline_t_says_nothing_of_one_missing(folder):
 # --- the written report -----------------------------------------------------------------------------------------------
 
 def test_the_markdown_gives_the_entry_the_verdict_and_the_fdr_input_before_the_figures(folder):
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder))
+    report = _the_run(folder)
 
     text = harness.markdown(report)
 
@@ -1470,9 +1621,8 @@ def test_the_markdown_gives_the_entry_the_verdict_and_the_fdr_input_before_the_f
 def test_a_sentence_of_the_written_report_keeps_its_capitals(folder):
     """Found in the known-null run of 12 Dec 2026: the first section read "The headline rank ic" and "the s&p 500
     (program.md section 6.4)". A sentence is started with a capital; the rest of it is left as it is written."""
-    sp500 = harness.markdown(harness.evaluate(_noise(), _config(VALIDATION, folder)))
-    _commit_all(folder)                                      # the S&P 500's files committed before the S&P 400's run (2a)
-    sp400 = harness.markdown(harness.evaluate(_noise(), _config(VALIDATION, folder, universe="sp400")))
+    sp500 = harness.markdown(_the_run(folder))
+    sp400 = harness.markdown(_the_run(folder, universe="sp400"))
 
     assert "The headline rank IC at 21 trading days, on every month, held to both bars at 5%" in sp500
     assert "The headline is judged in the S&P 500 (PROGRAM.md Section 6.4)" in sp500
@@ -1499,7 +1649,7 @@ def _headline_rows(text: str) -> dict:
 
 
 def test_the_sp500s_headline_table_shows_the_noise_bar_beside_the_students_bar_at_21_trading_days(folder):
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder))
+    report = _the_run(folder)
     rows = _headline_rows(harness.markdown(report))
 
     got = report["by_horizon"][21]["ic"]
@@ -1532,7 +1682,7 @@ def test_the_sp500s_headline_cell_is_held_to_both_bars_not_the_students_bar_alon
 
 
 def test_the_sp400s_headline_table_gives_no_verdict_and_its_json_stays_as_it_is(folder):
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder, universe="sp400"))
+    report = _the_run(folder, universe="sp400")
     text = harness.markdown(report)
     rows = _headline_rows(text)
 
@@ -1546,8 +1696,7 @@ def test_the_sp400s_headline_table_gives_no_verdict_and_its_json_stays_as_it_is(
 def test_the_sp400s_first_table_says_which_longer_holds_have_a_verdict_and_where_it_is(folder):
     """WS-06's place 9 (settled 23 Dec 2026): 63 and 126 trading days are judged, in the table "Both bars" further down, and the
     first table read as if nothing in the report were."""
-    config = _config(VALIDATION, folder, universe="sp400")
-    report = harness.evaluate(_noise(), config)
+    report = _the_run(folder, universe="sp400")
     text = harness.markdown(report)
     rows, both = _headline_rows(text), text.split("### Both bars", 1)[1].split("\n### ", 1)[0]
 
@@ -1566,19 +1715,19 @@ def test_the_sp400s_first_table_says_which_longer_holds_have_a_verdict_and_where
 
 
 def test_the_sp500s_first_table_is_as_it_was(folder):
-    text = harness.markdown(harness.evaluate(_noise(), _config(VALIDATION, folder)))
+    text = harness.markdown(_the_run(folder))
 
     assert _headline_rows(text)["63 trading days"]["Clears the bar"] == "no verdict" and "a verdict, below" not in text
 
 
 def test_the_markdown_of_a_tier_b_entry_names_half_a_percent(folder):
-    text = harness.markdown(harness.evaluate(_planted("WS06-PLANTED-B"), _config(VALIDATION, folder)))
+    text = harness.markdown(_the_run(folder, "WS06-PLANTED-B"))
 
     assert "**The verdict at the registered tier (Tier B, both bars at 0.5%): CLEARS BOTH BARS.**" in text
 
 
 def test_a_report_made_from_the_registry_is_written_by_evaluate_and_reads_back(folder):
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder))
+    report = _the_run(folder)
 
     results = folder.parents[1] / "research" / "workstreams" / "ws_06" / "results"     # the harness names a new feature's report (4.5)
     json_path, md_path = results / "WS06-NOISE_sp500.json", results / "WS06-NOISE_sp500.md"
@@ -1617,7 +1766,7 @@ def _a_new_process(monkeypatch) -> None:
 
 
 def test_evaluate_writes_the_record_and_the_report_into_the_entrys_results_folder(folder):
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder))
+    report = _the_run(folder)
 
     results = folder.parents[1] / _RESULTS
     assert sorted(path.name for path in results.iterdir()) == ["WS06-NOISE_sp500.json", "WS06-NOISE_sp500.md", "WS06-NOISE_sp500_noise1.json",
@@ -1656,7 +1805,7 @@ def test_the_record_says_when_it_was_written_as_the_code_does_it(folder, monkeyp
 
 
 def test_a_leads_entry_is_written_into_its_own_files_folder(folder):
-    harness.evaluate(_noise("P1-NULL"), _config(VALIDATION, folder))
+    _the_run(folder, "P1-NULL")
 
     results = folder.parents[1] / "research" / "workstreams" / "phase-1" / "results"
     assert sorted(path.name for path in results.iterdir()) == ["P1-NULL_sp500.json", "P1-NULL_sp500.md", "P1-NULL_sp500_noise1.json",
@@ -1685,7 +1834,7 @@ def test_the_record_is_written_before_any_return_is_read_and_a_run_that_stops_pa
 def test_write_refuses_a_new_features_report_wherever_it_is_sent(folder, tmp_path, change):
     """R04, R15, T07 and T09: a new feature's report written by hand, to another folder, under another name, or changed in
     memory first. evaluate has written it already; `write` writes none."""
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder))
+    report = _the_run(folder)
     name = None
     if change == "another name (R15)":
         report["one_report_per_entry"]["name"] = name = "my_notes"
@@ -1702,7 +1851,7 @@ def test_write_refuses_a_new_features_report_wherever_it_is_sent(folder, tmp_pat
 
 def test_a_second_run_in_a_new_process_is_refused_by_the_record_on_disk(folder, monkeypatch):
     """R03 and R16: the first run's files are there and not committed."""
-    harness.evaluate(_noise(), _config(VALIDATION, folder))
+    _the_run(folder)
     _a_new_process(monkeypatch)
     asked: list = []
 
@@ -1713,7 +1862,7 @@ def test_a_second_run_in_a_new_process_is_refused_by_the_record_on_disk(folder, 
 
 def test_a_run_whose_report_was_deleted_before_any_commit_still_counts(folder, monkeypatch):
     """R05: the report's two files deleted before any commit; the record stays."""
-    harness.evaluate(_noise(), _config(VALIDATION, folder))
+    _the_run(folder)
     results = folder.parents[1] / _RESULTS
     (results / "WS06-NOISE_sp500.json").unlink()
     (results / "WS06-NOISE_sp500.md").unlink()
@@ -1725,7 +1874,7 @@ def test_a_run_whose_report_was_deleted_before_any_commit_still_counts(folder, m
 
 def test_a_run_whose_commit_was_taken_back_still_counts(folder, monkeypatch):
     """R07: the run's files committed, then the commit taken back (git reset --hard HEAD~1): git's reflog still has it."""
-    harness.evaluate(_noise(), _config(VALIDATION, folder))
+    _the_run(folder)
     _commit_all(folder)
     _git(folder.parents[1], "reset", "-q", "--hard", "HEAD~1")
     assert not (folder.parents[1] / _RESULTS).exists()
@@ -1786,7 +1935,7 @@ def test_a_report_left_under_its_own_name_is_refused_before_anything_is_computed
 # harness made one earlier in the same process.
 
 def test_a_second_run_of_an_entry_in_one_index_is_refused_in_the_same_process(folder):
-    harness.evaluate(_noise(), _config(VALIDATION, folder))
+    _the_run(folder)
     _commit_all(folder)
     asked: list = []
 
@@ -1852,7 +2001,7 @@ def test_the_old_loop_evaluate_evaluate_is_refused_at_the_second_index(folder):
     not committed, leaves it unclean for the second index."""
     from research.lab import working_copy
 
-    harness.evaluate(_noise(), _config(VALIDATION, folder))
+    _the_run(folder)
     asked: list = []
 
     # git names a folder it holds nothing of by the folder alone ("?? research/workstreams/"); the run of 14 Dec, whose
@@ -1884,7 +2033,7 @@ clears_20_dec_2026:
 
 @pytest.mark.parametrize("first, second", [("sp500", "sp400"), ("sp400", "sp500")])
 def test_the_second_index_is_not_run_after_a_stamp_until_the_lead_clears_it(folder, first, second):
-    stamped = harness.evaluate(_planted("WS06-PLANTED"), _config(VALIDATION, folder, universe=first))
+    stamped = _the_run(folder, "WS06-PLANTED", first)
     _commit_all(folder)
     assert stamped["stamp"] and stamped["may_be_recorded_as_tested"] is False
     before = _git(folder, "rev-parse", "HEAD")
@@ -1904,7 +2053,7 @@ def test_the_second_index_is_not_run_after_a_stamp_until_the_lead_clears_it(fold
 
 
 def test_a_clearance_of_another_report_does_not_let_the_second_index_run(folder):
-    harness.evaluate(_planted("WS06-PLANTED"), _config(VALIDATION, folder))
+    _the_run(folder, "WS06-PLANTED")
     _commit_all(folder)
     _committed(folder, "research/registry/phase-2.yaml", CLEARS.replace("PLANTED_sp500.json", "PLANTED_sp500_run1.json"))
 
@@ -1914,7 +2063,7 @@ def test_a_clearance_of_another_report_does_not_let_the_second_index_run(folder)
 
 def test_a_stamped_report_renamed_for_a_run_again_still_stops_the_second_index(folder):
     repo = folder.parents[1]
-    harness.evaluate(_planted("WS06-PLANTED"), _config(VALIDATION, folder))
+    _the_run(folder, "WS06-PLANTED")
     _commit_all(folder)
     _git(repo, "mv", (_RESULTS / "WS06-PLANTED_sp500.json").as_posix(), (_RESULTS / "WS06-PLANTED_sp500_run1.json").as_posix())
     _git(repo, "commit", "-q", "-m", "renamed")
@@ -1963,7 +2112,7 @@ def test_a_run_again_on_the_leads_recorded_word_is_made_and_the_report_says_so(f
 
 
 def test_the_first_run_of_an_entry_says_so(folder):
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder))
+    report = _the_run(folder)
 
     assert report["one_report_per_entry"] == {"name": "WS06-NOISE_sp500", "earlier_reports": 0, "runs_again_recorded": [], "this_run": 1,
                                               "report": (_RESULTS / "WS06-NOISE_sp500.json").as_posix(),

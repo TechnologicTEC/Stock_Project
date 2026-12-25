@@ -1,0 +1,282 @@
+{
+  "what_it_is": "the order of WS-02's work, read from git and the run files; each rule is this script's own text",
+  "commit": "14e3ea7eb40d6825158f3a16a6f8d288604b8f80",
+  "no_return_read": true,
+  "every_rule_holds": false,
+  "rules": {
+    "1 registered before built": {
+      "holds": true,
+      "what_does_not": [],
+      "registered": "8d8262a",
+      "registered_at": "2026-12-24T15:09:49+13:00",
+      "entries": [
+        "WS02-GPA",
+        "WS02-NOA",
+        "WS02-INVCH",
+        "WS02-PACC",
+        "WS02-ACCR",
+        "WS02-CFOA",
+        "WS02-DGPA",
+        "WS02-ALL"
+      ],
+      "first_feature_commit": "045564b",
+      "first_feature_commit_at": "2026-12-24T15:19:56+13:00"
+    },
+    "2 nothing registered changes": {
+      "holds": true,
+      "what_does_not": [],
+      "versions": 9
+    },
+    "3 built before a run": {
+      "holds": true,
+      "what_does_not": [],
+      "last_change_to_the_features": "045564b",
+      "last_change_to_the_features_at": "2026-12-24T15:19:56+13:00",
+      "last_change_to_features_lab_or_engine": "d46821f",
+      "last_change_at": "2026-12-24T21:44:03+13:00",
+      "first_record_at": "2026-12-24T19:37:07+00:00"
+    },
+    "4 the tables, before a result": {
+      "holds": false,
+      "what_does_not": [
+        "research/workstreams/ws_02/results/features_match_sp500.json: does not hold the hash of filed_figures, filed_for, sic_codes",
+        "research/workstreams/ws_02/results/features_match_sp400.json: does not hold the hash of filed_figures, filed_for, sic_codes"
+      ],
+      "the_merge_that_brought_them": "d46821f",
+      "the_merge_at": "2026-12-24T21:44:03+13:00",
+      "the_earliest_commit_of_a_run_file_at": "2026-12-25T08:39:53+13:00",
+      "tables": {
+        "sp500": {
+          "named_by_every_report": {
+            "sic_codes": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb",
+            "filed_figures": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff",
+            "filed_for": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f",
+            "market_caps": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb",
+            "membership": "ce1b48fe9a4d7c7bc93e998e4996bdfa8938cb9227f1fa1b97a30e949a549e49",
+            "controls": "ba8a24fbb85fc8225c019dab9fac46dd9ee75b585ff1acdb51c87c0623012b59"
+          },
+          "written_down_before_the_first_run": {
+            "research/workstreams/ws_02/results/features_match_sp500.json": {
+              "commit": "394be96",
+              "at": "2026-12-24T21:58:21+13:00",
+              "tables_missing": [
+                "filed_figures",
+                "filed_for",
+                "sic_codes"
+              ]
+            },
+            "research/reviews/ws_02/results/compare_sp500.json": {
+              "commit": "5d69d12",
+              "at": "2026-12-24T22:25:05+13:00",
+              "tables_missing": []
+            }
+          }
+        },
+        "sp400": {
+          "named_by_every_report": {
+            "sic_codes": "7b325239236baf2b846866965ba8a4c188e8641016ac762832440342f0853b34",
+            "filed_figures": "0c6cffe53e74e2d0d07bc436d273c1cd47be4b5294bb3ef89868c3ced5c27e7a",
+            "filed_for": "ad1c1de4d881c8096330808431cb100f857b48347768566489561b0fad1993ea",
+            "market_caps": "7b325239236baf2b846866965ba8a4c188e8641016ac762832440342f0853b34",
+            "membership": "1f62bbc887dbadd11e951d5b0f9fb68ad55b3369c8eeb78a1796f3994ac319b2",
+            "controls": "ba8a24fbb85fc8225c019dab9fac46dd9ee75b585ff1acdb51c87c0623012b59"
+          },
+          "written_down_before_the_first_run": {
+            "research/workstreams/ws_02/results/features_match_sp400.json": {
+              "commit": "75d33ea",
+              "at": "2026-12-24T22:01:54+13:00",
+              "tables_missing": [
+                "filed_figures",
+                "filed_for",
+                "sic_codes"
+              ]
+            },
+            "research/reviews/ws_02/results/compare_sp400.json": {
+              "commit": "fb4932a",
+              "at": "2026-12-24T22:38:48+13:00",
+              "tables_missing": []
+            }
+          }
+        }
+      }
+    },
+    "5 one run each": {
+      "holds": true,
+      "what_does_not": [],
+      "runs": 16
+    },
+    "6 run in order": {
+      "holds": true,
+      "what_does_not": [],
+      "order": [
+        {
+          "run": "WS02-GPA_sp500",
+          "started_utc": "2026-12-24T19:37:07+00:00",
+          "ran_from": "3ba38e5",
+          "committed": "3472343",
+          "committed_at": "2026-12-25T08:39:53+13:00"
+        },
+        {
+          "run": "WS02-GPA_sp400",
+          "started_utc": "2026-12-24T19:46:40+00:00",
+          "ran_from": "3472343",
+          "committed": "12588b6",
+          "committed_at": "2026-12-25T08:49:33+13:00"
+        },
+        {
+          "run": "WS02-NOA_sp500",
+          "started_utc": "2026-12-24T20:01:08+00:00",
+          "ran_from": "fb49602",
+          "committed": "6589fd1",
+          "committed_at": "2026-12-25T09:04:41+13:00"
+        },
+        {
+          "run": "WS02-NOA_sp400",
+          "started_utc": "2026-12-24T20:12:13+00:00",
+          "ran_from": "6589fd1",
+          "committed": "ea8bb0a",
+          "committed_at": "2026-12-25T09:14:53+13:00"
+        },
+        {
+          "run": "WS02-INVCH_sp500",
+          "started_utc": "2026-12-24T20:24:50+00:00",
+          "ran_from": "2545366",
+          "committed": "b114b08",
+          "committed_at": "2026-12-25T09:28:03+13:00"
+        },
+        {
+          "run": "WS02-INVCH_sp400",
+          "started_utc": "2026-12-24T20:35:27+00:00",
+          "ran_from": "b114b08",
+          "committed": "220af9d",
+          "committed_at": "2026-12-25T09:38:00+13:00"
+        },
+        {
+          "run": "WS02-PACC_sp500",
+          "started_utc": "2026-12-24T20:47:41+00:00",
+          "ran_from": "b7b6cc0",
+          "committed": "8bf6180",
+          "committed_at": "2026-12-25T09:53:03+13:00"
+        },
+        {
+          "run": "WS02-PACC_sp400",
+          "started_utc": "2026-12-24T21:00:22+00:00",
+          "ran_from": "8bf6180",
+          "committed": "faa5d11",
+          "committed_at": "2026-12-25T10:03:21+13:00"
+        },
+        {
+          "run": "WS02-ACCR_sp500",
+          "started_utc": "2026-12-24T21:13:06+00:00",
+          "ran_from": "224ab6d",
+          "committed": "64bd0c7",
+          "committed_at": "2026-12-25T10:15:23+13:00"
+        },
+        {
+          "run": "WS02-ACCR_sp400",
+          "started_utc": "2026-12-24T21:21:32+00:00",
+          "ran_from": "64bd0c7",
+          "committed": "61ddcaf",
+          "committed_at": "2026-12-25T10:23:53+13:00"
+        },
+        {
+          "run": "WS02-CFOA_sp500",
+          "started_utc": "2026-12-24T21:34:51+00:00",
+          "ran_from": "83d9d09",
+          "committed": "cf90a18",
+          "committed_at": "2026-12-25T10:39:36+13:00"
+        },
+        {
+          "run": "WS02-CFOA_sp400",
+          "started_utc": "2026-12-24T21:46:16+00:00",
+          "ran_from": "cf90a18",
+          "committed": "9ea2974",
+          "committed_at": "2026-12-25T10:48:44+13:00"
+        },
+        {
+          "run": "WS02-DGPA_sp500",
+          "started_utc": "2026-12-24T21:56:16+00:00",
+          "ran_from": "2bee084",
+          "committed": "29e8629",
+          "committed_at": "2026-12-25T10:59:21+13:00"
+        },
+        {
+          "run": "WS02-DGPA_sp400",
+          "started_utc": "2026-12-24T22:06:44+00:00",
+          "ran_from": "29e8629",
+          "committed": "b04bad3",
+          "committed_at": "2026-12-25T11:09:12+13:00"
+        },
+        {
+          "run": "WS02-ALL_sp500",
+          "started_utc": "2026-12-24T22:19:06+00:00",
+          "ran_from": "e59d8da",
+          "committed": "04e2418",
+          "committed_at": "2026-12-25T11:22:21+13:00"
+        },
+        {
+          "run": "WS02-ALL_sp400",
+          "started_utc": "2026-12-24T22:28:24+00:00"
+        }
+      ]
+    },
+    "7 nothing changes after a result": {
+      "holds": true,
+      "what_does_not": [],
+      "the_first_run_was_made_from": "3ba38e5",
+      "files_changed_since_by_place_and_kind": {
+        "research/findings/ws_02.md": {
+          "A": 1
+        },
+        "research/registry/ws_02.yaml": {
+          "M": 1
+        },
+        "research/reviews/ws_02": {
+          "A": 4
+        },
+        "research/workstreams/ws_02/": {
+          "M": 3,
+          "A": 5
+        },
+        "research/workstreams/ws_02/results/": {
+          "A": 67
+        },
+        "tests/research/ws_02/": {
+          "A": 3
+        }
+      },
+      "changed_and_not_added_in_the_workstreams_folder": [
+        "research/workstreams/ws_02/FINDINGS_OWES.md",
+        "research/workstreams/ws_02/HANDOFF.md",
+        "research/workstreams/ws_02/LOG.md"
+      ]
+    },
+    "8 the months": {
+      "holds": true,
+      "what_does_not": []
+    },
+    "9 what was fixed after the results were known": {
+      "holds": true,
+      "what_does_not": [],
+      "the_last_run_file_at": "2026-12-25T11:31:11+13:00",
+      "scripts": {
+        "research/workstreams/ws_02/power.py": {
+          "committed": "37d267c",
+          "at": "2026-12-25T11:57:36+13:00",
+          "its_result": "c6c3bc2",
+          "its_result_at": "2026-12-25T12:04:15+13:00",
+          "after_the_last_run_file": true,
+          "later_commits_of_the_script": 0
+        },
+        "research/workstreams/ws_02/tag_share.py": {
+          "committed": "f1d72e4",
+          "at": "2026-12-25T12:05:15+13:00",
+          "its_result": "64d5d8b",
+          "its_result_at": "2026-12-25T12:22:04+13:00",
+          "after_the_last_run_file": true,
+          "later_commits_of_the_script": 0
+        }
+      }
+    }
+  }
+}

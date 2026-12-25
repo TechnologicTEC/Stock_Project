@@ -1,0 +1,161 @@
+{
+  "index": "sp500",
+  "months": [
+    "2016-01",
+    "2024-05",
+    101
+  ],
+  "no_return_read": true,
+  "names_with_no_code": {
+    "ACE": {
+      "member_months": 1,
+      "months_with_filings_named": 0,
+      "rows_of_figures_in_the_table": 0,
+      "name_months_with_a_value": 0
+    },
+    "DISCK": {
+      "member_months": 76,
+      "months_with_filings_named": 0,
+      "rows_of_figures_in_the_table": 0,
+      "name_months_with_a_value": 0
+    },
+    "FRC": {
+      "member_months": 52,
+      "months_with_filings_named": 52,
+      "rows_of_figures_in_the_table": 0,
+      "name_months_with_a_value": 0
+    },
+    "YHOO": {
+      "member_months": 18,
+      "months_with_filings_named": 18,
+      "rows_of_figures_in_the_table": 1069,
+      "name_months_with_a_value": 18
+    }
+  },
+  "very_large_values": {
+    "WS02-NOA": {
+      "over": 5.0,
+      "name_months": 18,
+      "names": {
+        "AMCR": {
+          "months": [
+            "2020-06",
+            "2020-08",
+            3
+          ],
+          "lowest": -80567692.3076923,
+          "highest": -80567692.3076923,
+          "assets_it_was_divided_by": [
+            130.0
+          ]
+        },
+        "AMD": {
+          "months": [
+            "2022-06",
+            "2022-08",
+            3
+          ],
+          "lowest": -5.004080820145317,
+          "highest": -5.004080820145317,
+          "assets_it_was_divided_by": [
+            10047000000.0
+          ]
+        },
+        "CHTR": {
+          "months": [
+            "2016-10",
+            "2016-11",
+            2
+          ],
+          "lowest": -6.386569663375483,
+          "highest": -6.386569663375483,
+          "assets_it_was_divided_by": [
+            17319000000.0
+          ]
+        },
+        "FTI": {
+          "months": [
+            "2018-05",
+            "2018-05",
+            1
+          ],
+          "lowest": -141024.2914979757,
+          "highest": -141024.2914979757,
+          "assets_it_was_divided_by": [
+            74100.0
+          ]
+        },
+        "INCY": {
+          "months": [
+            "2019-03",
+            "2019-04",
+            2
+          ],
+          "lowest": -8.504211359248009,
+          "highest": -8.504211359248009,
+          "assets_it_was_divided_by": [
+            2302582000.0
+          ]
+        },
+        "LIN": {
+          "months": [
+            "2019-12",
+            "2020-03",
+            4
+          ],
+          "lowest": -6690.257998414478,
+          "highest": -6690.257998414478,
+          "assets_it_was_divided_by": [
+            8929551.0
+          ]
+        },
+        "WRK": {
+          "months": [
+            "2016-09",
+            "2016-11",
+            3
+          ],
+          "lowest": -1527800000.0,
+          "highest": -1527800000.0,
+          "assets_it_was_divided_by": [
+            10.0
+          ]
+        }
+      }
+    },
+    "WS02-GPA": {
+      "over": 3.0,
+      "name_months": 0,
+      "names": {}
+    },
+    "WS02-CFOA": {
+      "over": 2.0,
+      "name_months": 0,
+      "names": {}
+    },
+    "WS02-DGPA": {
+      "over": 2.0,
+      "name_months": 0,
+      "names": {}
+    }
+  },
+  "two_balance_sheets": {
+    "name_months_with_assets_a_year_before": 40524,
+    "with_two_balance_sheets_of_different_values": 71,
+    "apart_by_over_1_percent": 36,
+    "apart_by_over_5_percent": 16,
+    "the_middle_one_apart_by": 0.01532988465064676
+  },
+  "exactly_nil": {
+    "values": {
+      "WS02-GPA": 4,
+      "WS02-NOA": 0,
+      "WS02-INVCH": 68,
+      "WS02-PACC": 9,
+      "WS02-ACCR": 2,
+      "WS02-CFOA": 0,
+      "WS02-DGPA": 0
+    },
+    "name_months_with_a_net_income_of_nil": {}
+  }
+}
