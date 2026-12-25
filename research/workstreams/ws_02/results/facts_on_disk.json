@@ -1,0 +1,956 @@
+{
+  "what_it_is": "whether SEC's facts on disk hold what the ideas outside today's tables need; no return is read",
+  "commit": "699f5a75ffde2b6741d09be1a09259c2ea0d4213",
+  "tags": {
+    "prepaid costs": [
+      "PrepaidExpenseCurrent",
+      "PrepaidExpenseAndOtherAssetsCurrent"
+    ],
+    "deferred revenue, within a year": [
+      "ContractWithCustomerLiabilityCurrent",
+      "DeferredRevenueCurrent"
+    ],
+    "deferred revenue, after a year": [
+      "ContractWithCustomerLiabilityNoncurrent",
+      "DeferredRevenueNoncurrent"
+    ],
+    "accrued costs": [
+      "AccruedLiabilitiesCurrent",
+      "OtherAccruedLiabilitiesCurrent"
+    ],
+    "payables and accrued costs in one": [
+      "AccountsPayableAndAccruedLiabilitiesCurrent"
+    ],
+    "taxes payable": [
+      "AccruedIncomeTaxesCurrent",
+      "TaxesPayableCurrent"
+    ],
+    "gross plant": [
+      "PropertyPlantAndEquipmentGross"
+    ],
+    "intangibles": [
+      "IntangibleAssetsNetExcludingGoodwill",
+      "FiniteLivedIntangibleAssetsNet"
+    ],
+    "other current assets": [
+      "OtherAssetsCurrent"
+    ],
+    "other current liabilities": [
+      "OtherLiabilitiesCurrent"
+    ],
+    "other liabilities after a year": [
+      "OtherLiabilitiesNoncurrent"
+    ],
+    "change in receivables, cash flow statement": [
+      "IncreaseDecreaseInAccountsReceivable",
+      "IncreaseDecreaseInReceivables",
+      "IncreaseDecreaseInAccountsAndOtherReceivables"
+    ],
+    "change in inventory, cash flow statement": [
+      "IncreaseDecreaseInInventories"
+    ],
+    "change in payables, cash flow statement": [
+      "IncreaseDecreaseInAccountsPayable",
+      "IncreaseDecreaseInAccountsPayableAndAccruedLiabilities",
+      "IncreaseDecreaseInAccountsPayableTrade"
+    ],
+    "change in accrued costs, cash flow statement": [
+      "IncreaseDecreaseInAccruedLiabilities",
+      "IncreaseDecreaseInOtherAccruedLiabilities"
+    ],
+    "change in deferred revenue, cash flow statement": [
+      "IncreaseDecreaseInContractWithCustomerLiability",
+      "IncreaseDecreaseInDeferredRevenue"
+    ],
+    "deferred tax expense": [
+      "DeferredIncomeTaxExpenseBenefit",
+      "DeferredIncomeTaxesAndTaxCredits"
+    ],
+    "investing cash flow": [
+      "NetCashProvidedByUsedInInvestingActivities",
+      "NetCashProvidedByUsedInInvestingActivitiesContinuingOperations"
+    ],
+    "financing cash flow": [
+      "NetCashProvidedByUsedInFinancingActivities",
+      "NetCashProvidedByUsedInFinancingActivitiesContinuingOperations"
+    ]
+  },
+  "sp500": {
+    "member_months_not_financial": 40972,
+    "lines": {
+      "prepaid costs": {
+        "now": 55.3,
+        "and_a_year_before": 53.5,
+        "now_by_year": {
+          "2016": 53.0,
+          "2017": 53.1,
+          "2018": 54.3,
+          "2019": 54.7,
+          "2020": 55.6,
+          "2021": 55.9,
+          "2022": 57.2,
+          "2023": 57.3,
+          "2024": 58.6
+        }
+      },
+      "deferred revenue, within a year": {
+        "now": 42.7,
+        "and_a_year_before": 37.5,
+        "now_by_year": {
+          "2016": 27.5,
+          "2017": 27.9,
+          "2018": 36.0,
+          "2019": 44.9,
+          "2020": 47.9,
+          "2021": 50.3,
+          "2022": 50.9,
+          "2023": 51.3,
+          "2024": 53.6
+        }
+      },
+      "deferred revenue, after a year": {
+        "now": 23.7,
+        "and_a_year_before": 20.6,
+        "now_by_year": {
+          "2016": 14.3,
+          "2017": 14.2,
+          "2018": 18.6,
+          "2019": 25.0,
+          "2020": 26.3,
+          "2021": 28.5,
+          "2022": 29.3,
+          "2023": 30.1,
+          "2024": 31.3
+        }
+      },
+      "accrued costs": {
+        "now": 61.4,
+        "and_a_year_before": 60.1,
+        "now_by_year": {
+          "2016": 60.1,
+          "2017": 60.6,
+          "2018": 61.0,
+          "2019": 60.9,
+          "2020": 61.2,
+          "2021": 61.7,
+          "2022": 61.7,
+          "2023": 62.4,
+          "2024": 64.4
+        }
+      },
+      "payables and accrued costs in one": {
+        "now": 12.2,
+        "and_a_year_before": 11.9,
+        "now_by_year": {
+          "2016": 11.6,
+          "2017": 12.6,
+          "2018": 12.9,
+          "2019": 13.4,
+          "2020": 12.8,
+          "2021": 11.5,
+          "2022": 11.6,
+          "2023": 11.6,
+          "2024": 12.0
+        }
+      },
+      "taxes payable": {
+        "now": 55.9,
+        "and_a_year_before": 52.7,
+        "now_by_year": {
+          "2016": 55.6,
+          "2017": 54.8,
+          "2018": 55.6,
+          "2019": 55.4,
+          "2020": 55.5,
+          "2021": 55.7,
+          "2022": 55.6,
+          "2023": 56.9,
+          "2024": 60.7
+        }
+      },
+      "gross plant": {
+        "now": 58.0,
+        "and_a_year_before": 57.0,
+        "now_by_year": {
+          "2016": 62.4,
+          "2017": 61.8,
+          "2018": 61.5,
+          "2019": 61.9,
+          "2020": 59.1,
+          "2021": 54.5,
+          "2022": 52.3,
+          "2023": 51.1,
+          "2024": 56.7
+        }
+      },
+      "intangibles": {
+        "now": 76.8,
+        "and_a_year_before": 74.4,
+        "now_by_year": {
+          "2016": 74.5,
+          "2017": 75.0,
+          "2018": 76.3,
+          "2019": 77.0,
+          "2020": 78.0,
+          "2021": 77.6,
+          "2022": 77.4,
+          "2023": 78.0,
+          "2024": 78.7
+        }
+      },
+      "other current assets": {
+        "now": 56.9,
+        "and_a_year_before": 55.4,
+        "now_by_year": {
+          "2016": 57.8,
+          "2017": 57.4,
+          "2018": 57.2,
+          "2019": 56.7,
+          "2020": 55.3,
+          "2021": 56.0,
+          "2022": 56.5,
+          "2023": 57.7,
+          "2024": 58.3
+        }
+      },
+      "other current liabilities": {
+        "now": 43.8,
+        "and_a_year_before": 42.8,
+        "now_by_year": {
+          "2016": 45.4,
+          "2017": 43.8,
+          "2018": 43.5,
+          "2019": 43.4,
+          "2020": 43.0,
+          "2021": 43.0,
+          "2022": 43.6,
+          "2023": 44.2,
+          "2024": 44.1
+        }
+      },
+      "other liabilities after a year": {
+        "now": 88.0,
+        "and_a_year_before": 86.8,
+        "now_by_year": {
+          "2016": 88.6,
+          "2017": 88.1,
+          "2018": 88.5,
+          "2019": 87.2,
+          "2020": 87.2,
+          "2021": 87.0,
+          "2022": 87.9,
+          "2023": 88.9,
+          "2024": 89.7
+        }
+      },
+      "change in receivables, cash flow statement": {
+        "now": 80.0,
+        "and_a_year_before": null,
+        "now_by_year": {
+          "2016": 78.6,
+          "2017": 79.0,
+          "2018": 79.5,
+          "2019": 79.3,
+          "2020": 80.5,
+          "2021": 80.1,
+          "2022": 81.0,
+          "2023": 80.7,
+          "2024": 82.8
+        }
+      },
+      "change in inventory, cash flow statement": {
+        "now": 65.7,
+        "and_a_year_before": null,
+        "now_by_year": {
+          "2016": 66.1,
+          "2017": 64.5,
+          "2018": 64.5,
+          "2019": 65.6,
+          "2020": 66.2,
+          "2021": 66.1,
+          "2022": 65.6,
+          "2023": 65.9,
+          "2024": 68.3
+        }
+      },
+      "change in payables, cash flow statement": {
+        "now": 82.6,
+        "and_a_year_before": null,
+        "now_by_year": {
+          "2016": 81.6,
+          "2017": 80.7,
+          "2018": 81.8,
+          "2019": 82.7,
+          "2020": 82.4,
+          "2021": 82.6,
+          "2022": 83.1,
+          "2023": 84.0,
+          "2024": 86.6
+        }
+      },
+      "change in accrued costs, cash flow statement": {
+        "now": 22.0,
+        "and_a_year_before": null,
+        "now_by_year": {
+          "2016": 21.4,
+          "2017": 20.3,
+          "2018": 21.4,
+          "2019": 22.0,
+          "2020": 22.8,
+          "2021": 23.2,
+          "2022": 22.4,
+          "2023": 22.1,
+          "2024": 23.4
+        }
+      },
+      "change in deferred revenue, cash flow statement": {
+        "now": 22.1,
+        "and_a_year_before": null,
+        "now_by_year": {
+          "2016": 15.5,
+          "2017": 15.7,
+          "2018": 14.8,
+          "2019": 18.7,
+          "2020": 23.7,
+          "2021": 27.7,
+          "2022": 29.0,
+          "2023": 28.5,
+          "2024": 29.4
+        }
+      },
+      "deferred tax expense": {
+        "now": 79.1,
+        "and_a_year_before": null,
+        "now_by_year": {
+          "2016": 79.0,
+          "2017": 78.4,
+          "2018": 78.8,
+          "2019": 78.2,
+          "2020": 79.1,
+          "2021": 79.2,
+          "2022": 79.7,
+          "2023": 79.1,
+          "2024": 82.8
+        }
+      },
+      "investing cash flow": {
+        "now": 95.6,
+        "and_a_year_before": null,
+        "now_by_year": {
+          "2016": 95.0,
+          "2017": 94.6,
+          "2018": 91.0,
+          "2019": 92.4,
+          "2020": 96.5,
+          "2021": 97.8,
+          "2022": 98.2,
+          "2023": 98.0,
+          "2024": 98.5
+        }
+      },
+      "financing cash flow": {
+        "now": 95.5,
+        "and_a_year_before": null,
+        "now_by_year": {
+          "2016": 94.3,
+          "2017": 92.0,
+          "2018": 91.4,
+          "2019": 93.8,
+          "2020": 96.7,
+          "2021": 97.9,
+          "2022": 98.1,
+          "2023": 98.1,
+          "2024": 98.6
+        }
+      }
+    },
+    "depth": {
+      "net_income": {
+        "now": 98.0,
+        "same_tag": {
+          "1": 96.5,
+          "2": 94.8,
+          "3": 92.2,
+          "4": 89.7,
+          "5": 87.0
+        },
+        "any_tag": {
+          "1": 97.1,
+          "2": 96.3,
+          "3": 94.9,
+          "4": 93.4,
+          "5": 91.8
+        },
+        "all_five_years_any_tag": 88.8
+      },
+      "revenue": {
+        "now": 89.0,
+        "same_tag": {
+          "1": 84.6,
+          "2": 76.9,
+          "3": 66.8,
+          "4": 57.3,
+          "5": 47.8
+        },
+        "any_tag": {
+          "1": 86.3,
+          "2": 84.3,
+          "3": 81.4,
+          "4": 78.9,
+          "5": 76.0
+        },
+        "all_five_years_any_tag": 69.0
+      },
+      "gross_profit": {
+        "now": 63.3,
+        "same_tag": {
+          "1": 60.7,
+          "2": 58.7,
+          "3": 55.8,
+          "4": 53.4,
+          "5": 51.0
+        },
+        "any_tag": {
+          "1": 60.9,
+          "2": 59.0,
+          "3": 56.4,
+          "4": 54.2,
+          "5": 52.0
+        },
+        "all_five_years_any_tag": 48.1
+      },
+      "overheads": {
+        "now": 62.9,
+        "same_tag": {
+          "1": 60.7,
+          "2": 59.8,
+          "3": 58.5,
+          "4": 57.2,
+          "5": 55.9
+        },
+        "any_tag": {
+          "1": 60.7,
+          "2": 59.8,
+          "3": 58.5,
+          "4": 57.2,
+          "5": 55.9
+        },
+        "all_five_years_any_tag": 50.0
+      },
+      "inventory": {
+        "now": 72.1,
+        "same_tag": {
+          "1": 71.2,
+          "2": 70.1,
+          "3": 68.8,
+          "4": 67.5,
+          "5": 65.9
+        },
+        "any_tag": {
+          "1": 71.2,
+          "2": 70.1,
+          "3": 68.8,
+          "4": 67.5,
+          "5": 65.9
+        },
+        "all_five_years_any_tag": 65.7
+      },
+      "assets": {
+        "now": 99.6,
+        "same_tag": {
+          "1": 98.9,
+          "2": 97.9,
+          "3": 96.7,
+          "4": 95.4,
+          "5": 93.7
+        },
+        "any_tag": {
+          "1": 98.9,
+          "2": 97.9,
+          "3": 96.7,
+          "4": 95.4,
+          "5": 93.7
+        },
+        "all_five_years_any_tag": 93.7
+      }
+    },
+    "cash_based_profitability": {
+      "gross_profit_and_overheads": 48.7,
+      "balance_sheet_of_those_how_many_of_the_six_changes": {
+        "0": 0.7,
+        "1": 1.5,
+        "2": 5.8,
+        "3": 18.4,
+        "4": 33.2,
+        "5": 29.9,
+        "6": 10.4
+      },
+      "of_those_each_change": {
+        "receivables": 88.1,
+        "inventory": 87.5,
+        "payables": 80.2,
+        "prepaid costs": 57.1,
+        "deferred revenue, within a year": 35.6,
+        "accrued costs": 64.8
+      },
+      "cash_flow_version": 37.6,
+      "cash_flow_version_by_year": {
+        "2016": 31.5,
+        "2017": 32.7,
+        "2018": 31.9,
+        "2019": 37.7,
+        "2020": 41.7,
+        "2021": 41.3,
+        "2022": 40.8,
+        "2023": 40.9,
+        "2024": 42.5
+      },
+      "of_those_each_cash_flow_line": {
+        "change in receivables, cash flow statement": 82.0,
+        "change in inventory, cash flow statement": 77.8,
+        "change in payables, cash flow statement": 85.9,
+        "change in accrued costs, cash flow statement": 22.2,
+        "change in deferred revenue, cash flow statement": 16.6
+      }
+    }
+  },
+  "sp400": {
+    "member_months_not_financial": 30591,
+    "lines": {
+      "prepaid costs": {
+        "now": 68.0,
+        "and_a_year_before": 65.6,
+        "now_by_year": {
+          "2016": 63.6,
+          "2017": 65.1,
+          "2018": 66.0,
+          "2019": 67.1,
+          "2020": 68.7,
+          "2021": 69.6,
+          "2022": 70.3,
+          "2023": 72.0,
+          "2024": 72.4
+        }
+      },
+      "deferred revenue, within a year": {
+        "now": 42.5,
+        "and_a_year_before": 37.0,
+        "now_by_year": {
+          "2016": 30.1,
+          "2017": 30.8,
+          "2018": 36.1,
+          "2019": 45.8,
+          "2020": 48.4,
+          "2021": 48.1,
+          "2022": 48.2,
+          "2023": 49.5,
+          "2024": 50.2
+        }
+      },
+      "deferred revenue, after a year": {
+        "now": 22.3,
+        "and_a_year_before": 19.0,
+        "now_by_year": {
+          "2016": 15.5,
+          "2017": 16.5,
+          "2018": 21.1,
+          "2019": 25.2,
+          "2020": 23.8,
+          "2021": 24.5,
+          "2022": 24.3,
+          "2023": 26.0,
+          "2024": 26.2
+        }
+      },
+      "accrued costs": {
+        "now": 67.2,
+        "and_a_year_before": 65.4,
+        "now_by_year": {
+          "2016": 65.2,
+          "2017": 66.2,
+          "2018": 66.0,
+          "2019": 67.4,
+          "2020": 67.7,
+          "2021": 67.5,
+          "2022": 67.9,
+          "2023": 68.8,
+          "2024": 69.7
+        }
+      },
+      "payables and accrued costs in one": {
+        "now": 10.1,
+        "and_a_year_before": 9.8,
+        "now_by_year": {
+          "2016": 13.6,
+          "2017": 12.8,
+          "2018": 11.7,
+          "2019": 9.8,
+          "2020": 9.0,
+          "2021": 8.6,
+          "2022": 7.9,
+          "2023": 8.2,
+          "2024": 8.1
+        }
+      },
+      "taxes payable": {
+        "now": 50.1,
+        "and_a_year_before": 45.7,
+        "now_by_year": {
+          "2016": 52.6,
+          "2017": 53.7,
+          "2018": 52.4,
+          "2019": 49.9,
+          "2020": 48.0,
+          "2021": 48.7,
+          "2022": 47.5,
+          "2023": 48.3,
+          "2024": 48.9
+        }
+      },
+      "gross plant": {
+        "now": 55.8,
+        "and_a_year_before": 54.4,
+        "now_by_year": {
+          "2016": 61.5,
+          "2017": 60.9,
+          "2018": 58.5,
+          "2019": 58.5,
+          "2020": 55.6,
+          "2021": 52.2,
+          "2022": 50.3,
+          "2023": 49.8,
+          "2024": 54.8
+        }
+      },
+      "intangibles": {
+        "now": 78.1,
+        "and_a_year_before": 75.1,
+        "now_by_year": {
+          "2016": 76.3,
+          "2017": 73.8,
+          "2018": 74.6,
+          "2019": 78.1,
+          "2020": 81.4,
+          "2021": 81.2,
+          "2022": 79.6,
+          "2023": 79.0,
+          "2024": 79.9
+        }
+      },
+      "other current assets": {
+        "now": 46.0,
+        "and_a_year_before": 44.6,
+        "now_by_year": {
+          "2016": 47.7,
+          "2017": 46.5,
+          "2018": 48.9,
+          "2019": 49.3,
+          "2020": 46.2,
+          "2021": 44.5,
+          "2022": 43.6,
+          "2023": 43.1,
+          "2024": 42.4
+        }
+      },
+      "other current liabilities": {
+        "now": 34.4,
+        "and_a_year_before": 33.3,
+        "now_by_year": {
+          "2016": 33.0,
+          "2017": 31.9,
+          "2018": 33.8,
+          "2019": 35.6,
+          "2020": 34.8,
+          "2021": 33.8,
+          "2022": 35.4,
+          "2023": 35.8,
+          "2024": 37.8
+        }
+      },
+      "other liabilities after a year": {
+        "now": 88.4,
+        "and_a_year_before": 86.3,
+        "now_by_year": {
+          "2016": 87.2,
+          "2017": 87.5,
+          "2018": 87.8,
+          "2019": 88.7,
+          "2020": 88.5,
+          "2021": 89.0,
+          "2022": 89.2,
+          "2023": 88.9,
+          "2024": 89.4
+        }
+      },
+      "change in receivables, cash flow statement": {
+        "now": 80.0,
+        "and_a_year_before": null,
+        "now_by_year": {
+          "2016": 79.8,
+          "2017": 80.5,
+          "2018": 79.3,
+          "2019": 78.3,
+          "2020": 78.8,
+          "2021": 80.0,
+          "2022": 79.7,
+          "2023": 81.3,
+          "2024": 84.3
+        }
+      },
+      "change in inventory, cash flow statement": {
+        "now": 64.3,
+        "and_a_year_before": null,
+        "now_by_year": {
+          "2016": 63.9,
+          "2017": 64.0,
+          "2018": 64.5,
+          "2019": 63.1,
+          "2020": 62.9,
+          "2021": 64.9,
+          "2022": 65.4,
+          "2023": 65.4,
+          "2024": 66.1
+        }
+      },
+      "change in payables, cash flow statement": {
+        "now": 81.5,
+        "and_a_year_before": null,
+        "now_by_year": {
+          "2016": 79.9,
+          "2017": 80.1,
+          "2018": 79.7,
+          "2019": 80.1,
+          "2020": 81.3,
+          "2021": 83.5,
+          "2022": 82.3,
+          "2023": 82.9,
+          "2024": 86.6
+        }
+      },
+      "change in accrued costs, cash flow statement": {
+        "now": 27.8,
+        "and_a_year_before": null,
+        "now_by_year": {
+          "2016": 29.4,
+          "2017": 30.9,
+          "2018": 29.5,
+          "2019": 27.6,
+          "2020": 26.4,
+          "2021": 26.2,
+          "2022": 26.1,
+          "2023": 26.6,
+          "2024": 27.2
+        }
+      },
+      "change in deferred revenue, cash flow statement": {
+        "now": 21.0,
+        "and_a_year_before": null,
+        "now_by_year": {
+          "2016": 19.3,
+          "2017": 19.3,
+          "2018": 17.1,
+          "2019": 16.5,
+          "2020": 22.8,
+          "2021": 24.4,
+          "2022": 23.6,
+          "2023": 23.7,
+          "2024": 23.8
+        }
+      },
+      "deferred tax expense": {
+        "now": 79.1,
+        "and_a_year_before": null,
+        "now_by_year": {
+          "2016": 76.7,
+          "2017": 76.1,
+          "2018": 76.9,
+          "2019": 78.5,
+          "2020": 81.6,
+          "2021": 81.5,
+          "2022": 79.3,
+          "2023": 79.7,
+          "2024": 84.9
+        }
+      },
+      "investing cash flow": {
+        "now": 94.9,
+        "and_a_year_before": null,
+        "now_by_year": {
+          "2016": 94.1,
+          "2017": 93.0,
+          "2018": 89.4,
+          "2019": 92.1,
+          "2020": 97.8,
+          "2021": 97.3,
+          "2022": 96.3,
+          "2023": 97.4,
+          "2024": 98.2
+        }
+      },
+      "financing cash flow": {
+        "now": 94.8,
+        "and_a_year_before": null,
+        "now_by_year": {
+          "2016": 93.6,
+          "2017": 90.9,
+          "2018": 90.2,
+          "2019": 93.3,
+          "2020": 97.2,
+          "2021": 97.6,
+          "2022": 96.8,
+          "2023": 97.6,
+          "2024": 98.3
+        }
+      }
+    },
+    "depth": {
+      "net_income": {
+        "now": 97.2,
+        "same_tag": {
+          "1": 95.1,
+          "2": 92.7,
+          "3": 89.7,
+          "4": 86.5,
+          "5": 83.2
+        },
+        "any_tag": {
+          "1": 95.8,
+          "2": 94.6,
+          "3": 92.9,
+          "4": 90.8,
+          "5": 88.6
+        },
+        "all_five_years_any_tag": 85.4
+      },
+      "revenue": {
+        "now": 85.1,
+        "same_tag": {
+          "1": 80.9,
+          "2": 72.9,
+          "3": 61.9,
+          "4": 51.7,
+          "5": 42.3
+        },
+        "any_tag": {
+          "1": 82.2,
+          "2": 79.5,
+          "3": 75.5,
+          "4": 71.5,
+          "5": 67.8
+        },
+        "all_five_years_any_tag": 62.5
+      },
+      "gross_profit": {
+        "now": 68.4,
+        "same_tag": {
+          "1": 66.0,
+          "2": 64.1,
+          "3": 61.2,
+          "4": 58.1,
+          "5": 55.4
+        },
+        "any_tag": {
+          "1": 66.4,
+          "2": 64.7,
+          "3": 62.1,
+          "4": 59.2,
+          "5": 56.6
+        },
+        "all_five_years_any_tag": 52.9
+      },
+      "overheads": {
+        "now": 60.9,
+        "same_tag": {
+          "1": 58.3,
+          "2": 56.9,
+          "3": 55.3,
+          "4": 53.4,
+          "5": 51.7
+        },
+        "any_tag": {
+          "1": 58.3,
+          "2": 56.9,
+          "3": 55.3,
+          "4": 53.4,
+          "5": 51.7
+        },
+        "all_five_years_any_tag": 46.3
+      },
+      "inventory": {
+        "now": 70.5,
+        "same_tag": {
+          "1": 69.7,
+          "2": 68.4,
+          "3": 67.0,
+          "4": 65.5,
+          "5": 63.6
+        },
+        "any_tag": {
+          "1": 69.7,
+          "2": 68.4,
+          "3": 67.0,
+          "4": 65.5,
+          "5": 63.6
+        },
+        "all_five_years_any_tag": 63.5
+      },
+      "assets": {
+        "now": 99.0,
+        "same_tag": {
+          "1": 98.1,
+          "2": 96.5,
+          "3": 94.6,
+          "4": 92.5,
+          "5": 90.3
+        },
+        "any_tag": {
+          "1": 98.1,
+          "2": 96.5,
+          "3": 94.6,
+          "4": 92.5,
+          "5": 90.3
+        },
+        "all_five_years_any_tag": 90.1
+      }
+    },
+    "cash_based_profitability": {
+      "gross_profit_and_overheads": 48.5,
+      "balance_sheet_of_those_how_many_of_the_six_changes": {
+        "0": 1.2,
+        "1": 1.1,
+        "2": 4.3,
+        "3": 11.2,
+        "4": 32.9,
+        "5": 36.2,
+        "6": 13.2
+      },
+      "of_those_each_change": {
+        "receivables": 89.2,
+        "inventory": 84.5,
+        "payables": 86.3,
+        "prepaid costs": 68.7,
+        "deferred revenue, within a year": 34.3,
+        "accrued costs": 71.4
+      },
+      "cash_flow_version": 37.8,
+      "cash_flow_version_by_year": {
+        "2016": 34.4,
+        "2017": 34.9,
+        "2018": 35.0,
+        "2019": 36.8,
+        "2020": 38.3,
+        "2021": 40.0,
+        "2022": 40.2,
+        "2023": 40.2,
+        "2024": 43.4
+      },
+      "of_those_each_cash_flow_line": {
+        "change in receivables, cash flow statement": 84.3,
+        "change in inventory, cash flow statement": 79.1,
+        "change in payables, cash flow statement": 86.3,
+        "change in accrued costs, cash flow statement": 32.6,
+        "change in deferred revenue, cash flow statement": 14.4
+      }
+    }
+  }
+}

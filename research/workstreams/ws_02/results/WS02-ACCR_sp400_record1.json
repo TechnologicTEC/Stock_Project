@@ -1,0 +1,20 @@
+{
+  "what_it_is": "the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it (the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")",
+  "entry": "WS02-ACCR",
+  "index": "sp400",
+  "run": 1,
+  "commit": "64bd0c70c510a80408ed5a59b7e99401526cbcc2",
+  "registered": {
+    "id": "WS02-ACCR",
+    "file": "ws_02.yaml",
+    "block": "questions",
+    "status": "pre-registered",
+    "tier": "A",
+    "predicted_sign": 1,
+    "noise_seed": 2000005,
+    "harness_check": false,
+    "commit": "64bd0c70c510a80408ed5a59b7e99401526cbcc2"
+  },
+  "report": "research/workstreams/ws_02/results/WS02-ACCR_sp400.json",
+  "started_utc": "2026-12-24T21:21:32+00:00"
+}

@@ -1,0 +1,813 @@
+{
+  "no_return_read": true,
+  "tolerance": 1e-09,
+  "cases": [
+    {
+      "index": "sp500",
+      "month": "2018-05",
+      "key": "WMT",
+      "entry": "WS02-INVCH",
+      "scoring_day": "2018-04-30",
+      "filings": "0000104169",
+      "rows": {
+        "stock": {
+          "item": "inventory",
+          "tag": "InventoryNet",
+          "period_end": "2018-01-31",
+          "kind": "balance",
+          "public": "2018-03-30",
+          "value": 43783000000.0,
+          "days_before_the_scoring_day": 89,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "stock_before": {
+          "item": "inventory",
+          "tag": "InventoryNet",
+          "period_end": "2017-01-31",
+          "kind": "balance",
+          "public": "2017-03-31",
+          "value": 43046000000.0,
+          "days_before_the_scoring_day": 454,
+          "no_later_period_of_the_tag": null,
+          "held": true
+        },
+        "assets": {
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2018-01-31",
+          "kind": "balance",
+          "public": "2018-03-30",
+          "value": 204522000000.0,
+          "days_before_the_scoring_day": 89,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "assets_before": {
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2017-01-31",
+          "kind": "balance",
+          "public": "2017-03-31",
+          "value": 198825000000.0,
+          "days_before_the_scoring_day": 454,
+          "no_later_period_of_the_tag": null,
+          "held": true
+        }
+      },
+      "read_as_zero": [],
+      "no_row_at_all": [],
+      "the_sum": "-(stock - stock_before) / ((assets + assets_before) / 2)",
+      "by_hand": -0.003654421627035778,
+      "every_row_is_as_held": true,
+      "the_workstreams": -0.003654421627035778,
+      "agrees": true
+    },
+    {
+      "index": "sp500",
+      "month": "2019-09",
+      "key": "MSFT",
+      "entry": "WS02-PACC",
+      "scoring_day": "2019-08-30",
+      "filings": "0000789019",
+      "rows": {
+        "income": {
+          "item": "net_income",
+          "tag": "NetIncomeLoss",
+          "period_end": "2019-06-30",
+          "kind": "full year",
+          "public": "2019-08-01",
+          "value": 39240000000.0,
+          "days_before_the_scoring_day": 61,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "cash_flow": {
+          "item": "operating_cash_flow",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "period_end": "2019-06-30",
+          "kind": "full year",
+          "public": "2019-08-01",
+          "value": 52185000000.0,
+          "days_before_the_scoring_day": 61,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "assets": {
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2019-06-30",
+          "kind": "balance",
+          "public": "2019-08-01",
+          "value": 286556000000.0,
+          "days_before_the_scoring_day": 61,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        }
+      },
+      "read_as_zero": [],
+      "no_row_at_all": [],
+      "the_sum": "-(income - cash_flow) / |income|",
+      "by_hand": 0.32989296636085624,
+      "every_row_is_as_held": true,
+      "the_workstreams": 0.32989296636085624,
+      "agrees": true
+    },
+    {
+      "index": "sp500",
+      "month": "2020-06",
+      "key": "HWM",
+      "entry": "WS02-INVCH",
+      "scoring_day": "2020-05-29",
+      "filings": "0000004281",
+      "rows": {
+        "stock": {
+          "item": "inventory",
+          "tag": "InventoryNet",
+          "period_end": "2020-03-31",
+          "kind": "balance",
+          "public": "2020-05-07",
+          "value": 2512000000.0,
+          "days_before_the_scoring_day": 59,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "stock_before": {
+          "item": "inventory",
+          "tag": "InventoryNet",
+          "period_end": "2019-03-31",
+          "kind": "balance",
+          "public": "2019-05-01",
+          "value": 2612000000.0,
+          "days_before_the_scoring_day": 425,
+          "no_later_period_of_the_tag": null,
+          "held": true
+        },
+        "assets": {
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2020-03-31",
+          "kind": "balance",
+          "public": "2020-05-07",
+          "value": 18465000000.0,
+          "days_before_the_scoring_day": 59,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "assets_before": {
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2019-03-31",
+          "kind": "balance",
+          "public": "2019-05-01",
+          "value": 18361000000.0,
+          "days_before_the_scoring_day": 425,
+          "no_later_period_of_the_tag": null,
+          "held": true
+        }
+      },
+      "read_as_zero": [],
+      "no_row_at_all": [],
+      "the_sum": "-(stock - stock_before) / ((assets + assets_before) / 2)",
+      "by_hand": 0.005430945527616358,
+      "every_row_is_as_held": true,
+      "the_workstreams": 0.005430945527616358,
+      "agrees": true
+    },
+    {
+      "index": "sp500",
+      "month": "2020-06",
+      "key": "HWM",
+      "entry": "WS02-CFOA",
+      "scoring_day": "2020-05-29",
+      "filings": "0000004281",
+      "rows": {
+        "cash_flow": {
+          "item": "operating_cash_flow",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "period_end": "2020-03-31",
+          "kind": "twelve months",
+          "public": "2020-05-07",
+          "value": 373000000.0,
+          "days_before_the_scoring_day": 59,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "assets": {
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2020-03-31",
+          "kind": "balance",
+          "public": "2020-05-07",
+          "value": 18465000000.0,
+          "days_before_the_scoring_day": 59,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        }
+      },
+      "read_as_zero": [],
+      "no_row_at_all": [],
+      "the_sum": "cash_flow / assets",
+      "by_hand": 0.020200379095586245,
+      "every_row_is_as_held": true,
+      "the_workstreams": 0.020200379095586245,
+      "agrees": true
+    },
+    {
+      "index": "sp500",
+      "month": "2020-06",
+      "key": "HD",
+      "entry": "WS02-NOA",
+      "scoring_day": "2020-05-29",
+      "filings": "0000354950",
+      "rows": {
+        "debt": {
+          "item": "long_term_debt",
+          "tag": "LongTermDebtAndCapitalLeaseObligations",
+          "period_end": "2020-05-03",
+          "kind": "balance",
+          "public": "2020-05-27",
+          "value": 31622000000.0,
+          "days_before_the_scoring_day": 26,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "equity": {
+          "item": "equity",
+          "tag": "StockholdersEquity",
+          "period_end": "2020-05-03",
+          "kind": "balance",
+          "public": "2020-05-27",
+          "value": -3490000000.0,
+          "days_before_the_scoring_day": 26,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "cash": {
+          "item": "cash",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "period_end": "2020-05-03",
+          "kind": "balance",
+          "public": "2020-05-27",
+          "value": 8696000000.0,
+          "days_before_the_scoring_day": 26,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "assets": {
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2020-05-03",
+          "kind": "balance",
+          "public": "2020-05-27",
+          "value": 58737000000.0,
+          "days_before_the_scoring_day": 26,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "assets_before": {
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2019-05-05",
+          "kind": "balance",
+          "public": "2019-05-29",
+          "value": 51515000000.0,
+          "days_before_the_scoring_day": 390,
+          "no_later_period_of_the_tag": null,
+          "held": true
+        },
+        "cash_flow": {
+          "item": "operating_cash_flow",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "period_end": "2020-05-03",
+          "kind": "twelve months",
+          "public": "2020-05-27",
+          "value": 14885000000.0,
+          "days_before_the_scoring_day": 26,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        }
+      },
+      "read_as_zero": [
+        {
+          "item": "minority_interest",
+          "rows_of_a_period_in_date": 0,
+          "marks_in_the_twelve_months": 0,
+          "newest_figure_of_any_day": null,
+          "held": true
+        },
+        {
+          "item": "short_term_investments",
+          "rows_of_a_period_in_date": 0,
+          "marks_in_the_twelve_months": 0,
+          "newest_figure_of_any_day": null,
+          "held": true
+        }
+      ],
+      "no_row_at_all": [],
+      "the_sum": "-(debt + 0 + equity - cash - 0) / assets_before",
+      "by_hand": -0.3772881684946132,
+      "every_row_is_as_held": true,
+      "the_workstreams": -0.3772881684946132,
+      "agrees": true
+    },
+    {
+      "index": "sp500",
+      "month": "2020-06",
+      "key": "ORLY",
+      "entry": "WS02-ACCR",
+      "scoring_day": "2020-05-29",
+      "filings": "0000898173",
+      "rows": {
+        "current": {
+          "item": "current_assets",
+          "tag": "AssetsCurrent",
+          "period_end": "2020-03-31",
+          "kind": "balance",
+          "public": "2020-05-08",
+          "value": 4201800000.0,
+          "days_before_the_scoring_day": 59,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "current_before": {
+          "item": "current_assets",
+          "tag": "AssetsCurrent",
+          "period_end": "2019-03-31",
+          "kind": "balance",
+          "public": "2019-05-06",
+          "value": 3649646000.0,
+          "days_before_the_scoring_day": 425,
+          "no_later_period_of_the_tag": null,
+          "held": true
+        },
+        "cash": {
+          "item": "cash",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "period_end": "2020-03-31",
+          "kind": "balance",
+          "public": "2020-05-08",
+          "value": 287067000.0,
+          "days_before_the_scoring_day": 59,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "cash_before": {
+          "item": "cash",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "period_end": "2019-03-31",
+          "kind": "balance",
+          "public": "2019-05-06",
+          "value": 56717000.0,
+          "days_before_the_scoring_day": 425,
+          "no_later_period_of_the_tag": null,
+          "held": true
+        },
+        "owed": {
+          "item": "current_liabilities",
+          "tag": "LiabilitiesCurrent",
+          "period_end": "2020-03-31",
+          "kind": "balance",
+          "public": "2020-05-08",
+          "value": 4624932000.0,
+          "days_before_the_scoring_day": 59,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "owed_before": {
+          "item": "current_liabilities",
+          "tag": "LiabilitiesCurrent",
+          "period_end": "2019-03-31",
+          "kind": "balance",
+          "public": "2019-05-06",
+          "value": 4326332000.0,
+          "days_before_the_scoring_day": 425,
+          "no_later_period_of_the_tag": null,
+          "held": true
+        },
+        "wear": {
+          "item": "depreciation",
+          "tag": "DepreciationDepletionAndAmortization",
+          "period_end": "2020-03-31",
+          "kind": "twelve months",
+          "public": "2020-05-08",
+          "value": 280874000.0,
+          "days_before_the_scoring_day": 59,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "assets": {
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2020-03-31",
+          "kind": "balance",
+          "public": "2020-05-08",
+          "value": 11108862000.0,
+          "days_before_the_scoring_day": 59,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "assets_before": {
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2019-03-31",
+          "kind": "balance",
+          "public": "2019-05-06",
+          "value": 10061562000.0,
+          "days_before_the_scoring_day": 425,
+          "no_later_period_of_the_tag": null,
+          "held": true
+        },
+        "cash_flow": {
+          "item": "operating_cash_flow",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "period_end": "2020-03-31",
+          "kind": "twelve months",
+          "public": "2020-05-08",
+          "value": 1726950000.0,
+          "days_before_the_scoring_day": 59,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        }
+      },
+      "read_as_zero": [
+        {
+          "item": "short_term_investments",
+          "rows_of_a_period_in_date": 0,
+          "marks_in_the_twelve_months": 0,
+          "newest_figure_of_any_day": null,
+          "held": true
+        },
+        {
+          "item": "debt_due_in_a_year",
+          "rows_of_a_period_in_date": 0,
+          "marks_in_the_twelve_months": 0,
+          "newest_figure_of_any_day": "2014-12-31",
+          "held": true
+        },
+        {
+          "item": "short_term_borrowings",
+          "rows_of_a_period_in_date": 0,
+          "marks_in_the_twelve_months": 0,
+          "newest_figure_of_any_day": null,
+          "held": true
+        }
+      ],
+      "no_row_at_all": [
+        {
+          "item": "current_debt_all",
+          "rows_public_by_the_day": 0
+        }
+      ],
+      "the_sum": "-((current - current_before) - ((cash - cash_before) + 0) - (owed - owed_before) + 0 - wear) / ((assets + assets_before) / 2)",
+      "by_hand": 0.02434245058105591,
+      "every_row_is_as_held": true,
+      "the_workstreams": 0.02434245058105591,
+      "agrees": true
+    },
+    {
+      "index": "sp500",
+      "month": "2021-03",
+      "key": "AAPL",
+      "entry": "WS02-CFOA",
+      "scoring_day": "2021-02-26",
+      "filings": "0000320193",
+      "rows": {
+        "cash_flow": {
+          "item": "operating_cash_flow",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "period_end": "2020-12-26",
+          "kind": "twelve months",
+          "public": "2021-01-28",
+          "value": 88921000000.0,
+          "days_before_the_scoring_day": 62,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "assets": {
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2020-12-26",
+          "kind": "balance",
+          "public": "2021-01-28",
+          "value": 354054000000.0,
+          "days_before_the_scoring_day": 62,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        }
+      },
+      "read_as_zero": [],
+      "no_row_at_all": [],
+      "the_sum": "cash_flow / assets",
+      "by_hand": 0.2511509543741915,
+      "every_row_is_as_held": true,
+      "the_workstreams": 0.2511509543741915,
+      "agrees": true
+    },
+    {
+      "index": "sp500",
+      "month": "2022-04",
+      "key": "KO",
+      "entry": "WS02-GPA",
+      "scoring_day": "2022-03-31",
+      "filings": "0000021344",
+      "rows": {
+        "gross": {
+          "item": "gross_profit",
+          "tag": "GrossProfit",
+          "period_end": "2021-12-31",
+          "kind": "full year",
+          "public": "2022-02-22",
+          "value": 23298000000.0,
+          "days_before_the_scoring_day": 90,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "assets": {
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2021-12-31",
+          "kind": "balance",
+          "public": "2022-02-22",
+          "value": 94354000000.0,
+          "days_before_the_scoring_day": 90,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        }
+      },
+      "read_as_zero": [],
+      "no_row_at_all": [],
+      "the_sum": "gross / assets",
+      "by_hand": 0.24692116921381183,
+      "every_row_is_as_held": true,
+      "the_workstreams": 0.24692116921381183,
+      "agrees": true
+    },
+    {
+      "index": "sp500",
+      "month": "2022-04",
+      "key": "KO",
+      "entry": "WS02-DGPA",
+      "scoring_day": "2022-03-31",
+      "filings": "0000021344",
+      "rows": {
+        "gross": {
+          "item": "gross_profit",
+          "tag": "GrossProfit",
+          "period_end": "2021-12-31",
+          "kind": "full year",
+          "public": "2022-02-22",
+          "value": 23298000000.0,
+          "days_before_the_scoring_day": 90,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "assets": {
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2021-12-31",
+          "kind": "balance",
+          "public": "2022-02-22",
+          "value": 94354000000.0,
+          "days_before_the_scoring_day": 90,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "gross_before": {
+          "item": "gross_profit",
+          "tag": "GrossProfit",
+          "period_end": "2020-12-31",
+          "kind": "full year",
+          "public": "2021-02-25",
+          "value": 19581000000.0,
+          "days_before_the_scoring_day": 455,
+          "no_later_period_of_the_tag": null,
+          "held": true
+        },
+        "assets_before": {
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2020-12-31",
+          "kind": "balance",
+          "public": "2021-02-25",
+          "value": 87296000000.0,
+          "days_before_the_scoring_day": 455,
+          "no_later_period_of_the_tag": null,
+          "held": true
+        }
+      },
+      "read_as_zero": [],
+      "no_row_at_all": [],
+      "the_sum": "gross / assets - gross_before / assets_before",
+      "by_hand": 0.022615359096509774,
+      "every_row_is_as_held": true,
+      "the_workstreams": 0.022615359096509774,
+      "agrees": true
+    },
+    {
+      "index": "sp400",
+      "month": "2018-06",
+      "key": "EHC",
+      "entry": "WS02-NOA",
+      "scoring_day": "2018-05-31",
+      "filings": "0000785161",
+      "rows": {
+        "debt": {
+          "item": "long_term_debt",
+          "tag": "LongTermDebtAndCapitalLeaseObligations",
+          "period_end": "2018-03-31",
+          "kind": "balance",
+          "public": "2018-05-02",
+          "value": 2544400000.0,
+          "days_before_the_scoring_day": 61,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "minority": {
+          "item": "minority_interest",
+          "tag": "MinorityInterest",
+          "period_end": "2018-03-31",
+          "kind": "balance",
+          "public": "2018-05-02",
+          "value": 243800000.0,
+          "days_before_the_scoring_day": 61,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "equity": {
+          "item": "equity",
+          "tag": "StockholdersEquity",
+          "period_end": "2018-03-31",
+          "kind": "balance",
+          "public": "2018-05-02",
+          "value": 1197000000.0,
+          "days_before_the_scoring_day": 61,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "cash": {
+          "item": "cash",
+          "tag": "CashAndCashEquivalentsAtCarryingValue",
+          "period_end": "2018-03-31",
+          "kind": "balance",
+          "public": "2018-05-02",
+          "value": 86400000.0,
+          "days_before_the_scoring_day": 61,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "assets": {
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2018-03-31",
+          "kind": "balance",
+          "public": "2018-05-02",
+          "value": 4939600000.0,
+          "days_before_the_scoring_day": 61,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        },
+        "assets_before": {
+          "item": "assets",
+          "tag": "Assets",
+          "period_end": "2017-03-31",
+          "kind": "balance",
+          "public": "2017-04-28",
+          "value": 4703800000.0,
+          "days_before_the_scoring_day": 426,
+          "no_later_period_of_the_tag": null,
+          "held": true
+        },
+        "cash_flow": {
+          "item": "operating_cash_flow",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "period_end": "2018-03-31",
+          "kind": "twelve months",
+          "public": "2018-05-02",
+          "value": 692700000.0,
+          "days_before_the_scoring_day": 61,
+          "no_later_period_of_the_tag": true,
+          "held": true
+        }
+      },
+      "read_as_zero": [
+        {
+          "item": "short_term_investments",
+          "rows_of_a_period_in_date": 0,
+          "marks_in_the_twelve_months": 0,
+          "newest_figure_of_any_day": null,
+          "held": true
+        }
+      ],
+      "no_row_at_all": [],
+      "the_sum": "-(debt + minority + equity - cash - 0) / assets_before",
+      "by_hand": -0.8288617713338152,
+      "every_row_is_as_held": true,
+      "the_workstreams": -0.8288617713338152,
+      "agrees": true
+    }
+  ],
+  "the_combination": {
+    "index": "sp500",
+    "month": "2020-06",
+    "key": "HWM",
+    "entry": "WS02-ALL",
+    "steps": [
+      {
+        "entry": "WS02-GPA",
+        "value": null,
+        "rank": null,
+        "adds": 0.0
+      },
+      {
+        "entry": "WS02-NOA",
+        "value": -0.4347802407276292,
+        "names_with_a_value": 346,
+        "names_lower": 239,
+        "names_equal": 1,
+        "rank": 240.0,
+        "adds": 0.19275362318840583
+      },
+      {
+        "entry": "WS02-INVCH",
+        "value": 0.005430945527616358,
+        "names_with_a_value": 288,
+        "names_lower": 220,
+        "names_equal": 1,
+        "rank": 221.0,
+        "adds": 0.26655052264808365
+      },
+      {
+        "entry": "WS02-PACC",
+        "value": -0.25100401606425704,
+        "names_with_a_value": 381,
+        "names_lower": 18,
+        "names_equal": 1,
+        "rank": 19.0,
+        "adds": -0.45263157894736844
+      },
+      {
+        "entry": "WS02-ACCR",
+        "value": -0.02487373051648292,
+        "names_with_a_value": 201,
+        "names_lower": 5,
+        "names_equal": 1,
+        "rank": 6.0,
+        "adds": -0.475
+      },
+      {
+        "entry": "WS02-CFOA",
+        "value": 0.020200379095586245,
+        "names_with_a_value": 391,
+        "names_lower": 10,
+        "names_equal": 1,
+        "rank": 11.0,
+        "adds": -0.47435897435897434
+      },
+      {
+        "entry": "WS02-DGPA",
+        "value": null,
+        "rank": null,
+        "adds": 0.0
+      }
+    ],
+    "entries_with_a_rank": 5,
+    "the_sum": "the sum of the seven, over 7, rounded to 12 decimals",
+    "by_hand": -0.134669486781,
+    "the_workstreams": -0.134669486781,
+    "agrees": true
+  },
+  "the_name_with_no_value": {
+    "index": "sp500",
+    "month": "2019-07",
+    "key": "DOW",
+    "scoring_day": "2019-06-28",
+    "filings": "0001751788",
+    "rows_public_by_the_day": 50,
+    "items_with_a_row": [
+      "assets",
+      "cash",
+      "current_assets",
+      "current_liabilities",
+      "debt_due_in_a_year",
+      "equity",
+      "goodwill",
+      "inventory",
+      "liabilities",
+      "long_term_debt",
+      "long_term_debt_total",
+      "minority_interest",
+      "plant",
+      "receivables",
+      "retained_earnings",
+      "shares_cover_page",
+      "short_term_borrowings",
+      "short_term_investments"
+    ],
+    "rows_of_twelve_months_or_a_year": 0,
+    "entries_with_a_value_in_the_workstreams": [],
+    "agrees": true
+  },
+  "values_by_hand": 11,
+  "all_agree": true
+}

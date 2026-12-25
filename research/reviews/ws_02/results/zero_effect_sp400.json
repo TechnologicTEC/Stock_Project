@@ -1,0 +1,132 @@
+{
+  "index": "sp400",
+  "months": [
+    "2016-01",
+    "2024-05",
+    101
+  ],
+  "no_return_read": true,
+  "what_it_is": "the size of an error, not a definition",
+  "each": {
+    "WS02-NOA": {
+      "values": 25849,
+      "values_that_move": 2343,
+      "by_over_0.01": 1856,
+      "by_over_0.05": 1307,
+      "by_over_0.1": 1080,
+      "by_over_0.25": 593,
+      "rank_correlation_with_the_registered": {
+        "middle_month": 0.9649400554897472,
+        "lowest_month": 0.9235680096145211,
+        "mean": 0.9642621717339942
+      },
+      "share_of_the_top_fifth_not_in_the_moved_ones": 0.07037860682597884,
+      "share_of_the_bottom_fifth_not_in_the_moved_ones": 0.03766143629563059
+    },
+    "WS02-NOA with_the_totals": {
+      "values": 25849,
+      "values_that_move": 2653,
+      "by_over_0.01": 2169,
+      "by_over_0.05": 1552,
+      "by_over_0.1": 1264,
+      "by_over_0.25": 705,
+      "rank_correlation_with_the_registered": {
+        "middle_month": 0.9565489982281586,
+        "lowest_month": 0.8970401398097034,
+        "mean": 0.9533074027141059
+      },
+      "share_of_the_top_fifth_not_in_the_moved_ones": 0.09059611533378241,
+      "share_of_the_bottom_fifth_not_in_the_moved_ones": 0.04697586054815385
+    },
+    "WS02-NOA debt alone": {
+      "values": 25849,
+      "values_that_move": 1418,
+      "by_over_0.01": 1366,
+      "by_over_0.05": 1184,
+      "by_over_0.1": 978,
+      "by_over_0.25": 566,
+      "rank_correlation_with_the_registered": {
+        "middle_month": 0.9668295641814252,
+        "lowest_month": 0.903791136138774,
+        "mean": 0.9645064662839132
+      },
+      "share_of_the_top_fifth_not_in_the_moved_ones": 0.08798886757412334,
+      "share_of_the_bottom_fifth_not_in_the_moved_ones": 0.040176751991611734
+    },
+    "WS02-NOA investments alone": {
+      "values": 25849,
+      "values_that_move": 778,
+      "by_over_0.01": 540,
+      "by_over_0.05": 286,
+      "by_over_0.1": 220,
+      "by_over_0.25": 86,
+      "rank_correlation_with_the_registered": {
+        "middle_month": 0.9948978774035646,
+        "lowest_month": 0.9773365661151164,
+        "mean": 0.993426686917786
+      },
+      "share_of_the_top_fifth_not_in_the_moved_ones": 0.019141521075116907,
+      "share_of_the_bottom_fifth_not_in_the_moved_ones": 0.01729212011048896
+    },
+    "WS02-NOA minority alone": {
+      "values": 25849,
+      "values_that_move": 616,
+      "by_over_0.01": 345,
+      "by_over_0.05": 134,
+      "by_over_0.1": 128,
+      "by_over_0.25": 71,
+      "rank_correlation_with_the_registered": {
+        "middle_month": 0.9951869925283984,
+        "lowest_month": 0.9808197681486148,
+        "mean": 0.9947357960522865
+      },
+      "share_of_the_top_fifth_not_in_the_moved_ones": 0.0038086274811035426,
+      "share_of_the_bottom_fifth_not_in_the_moved_ones": 0.008776915669609708
+    },
+    "WS02-ACCR": {
+      "values": 17721,
+      "values_that_move": 2422,
+      "by_over_0.01": 1071,
+      "by_over_0.05": 381,
+      "by_over_0.1": 168,
+      "by_over_0.25": 17,
+      "rank_correlation_with_the_registered": {
+        "middle_month": 0.9609512437288684,
+        "lowest_month": 0.9156133459300881,
+        "mean": 0.9581768816701488
+      },
+      "share_of_the_top_fifth_not_in_the_moved_ones": 0.0577652431106283,
+      "share_of_the_bottom_fifth_not_in_the_moved_ones": 0.061030558952002725
+    },
+    "WS02-ACCR investments alone": {
+      "values": 17721,
+      "values_that_move": 655,
+      "by_over_0.01": 324,
+      "by_over_0.05": 106,
+      "by_over_0.1": 61,
+      "by_over_0.25": 5,
+      "rank_correlation_with_the_registered": {
+        "middle_month": 0.9921079645517645,
+        "lowest_month": 0.9621518393241515,
+        "mean": 0.990542074458092
+      },
+      "share_of_the_top_fifth_not_in_the_moved_ones": 0.012635915214385066,
+      "share_of_the_bottom_fifth_not_in_the_moved_ones": 0.016195864702836717
+    },
+    "WS02-ACCR debt alone": {
+      "values": 17721,
+      "values_that_move": 1921,
+      "by_over_0.01": 794,
+      "by_over_0.05": 284,
+      "by_over_0.1": 107,
+      "by_over_0.25": 12,
+      "rank_correlation_with_the_registered": {
+        "middle_month": 0.9700567617076157,
+        "lowest_month": 0.9136876006441225,
+        "mean": 0.9672426921266786
+      },
+      "share_of_the_top_fifth_not_in_the_moved_ones": 0.046576091309200755,
+      "share_of_the_bottom_fifth_not_in_the_moved_ones": 0.05026753373966742
+    }
+  }
+}

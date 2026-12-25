@@ -1,0 +1,102 @@
+{
+  "what_it_is": "lost values held back only by a figure that is the other line's again",
+  "no_return_read": true,
+  "sp500": {
+    "WS02-NOA": {
+      "values_looked_at": 225,
+      "would_come_back": 0,
+      "companies": 0,
+      "by_lines": {},
+      "of_those_not_financial_now": 74.4,
+      "and_with_them_back": 74.4,
+      "the_figures_not_explained_by_tag": {
+        "NotesPayable": 140,
+        "DebtInstrumentCarryingAmount": 28,
+        "DebtAndCapitalLeaseObligations": 28,
+        "LineOfCredit": 27,
+        "SeniorNotes": 27,
+        "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities": 27,
+        "LoansPayable": 12,
+        "SecuredDebt": 9,
+        "DebtLongtermAndShorttermCombinedAmount": 6,
+        "LongTermDebt": 3
+      }
+    },
+    "WS02-ACCR": {
+      "values_looked_at": 883,
+      "would_come_back": 295,
+      "companies": 23,
+      "by_lines": {
+        "short_term_borrowings": 289,
+        "debt_due_in_a_year": 6
+      },
+      "of_those_not_financial_now": 42.2,
+      "and_with_them_back": 42.9,
+      "the_figures_not_explained_by_tag": {
+        "LinesOfCreditCurrent": 405,
+        "SecuredDebtCurrent": 69,
+        "NotesAndLoansPayableCurrent": 66,
+        "NotesPayableCurrent": 60,
+        "DebtCurrent": 57,
+        "NotesPayableToBankCurrent": 33,
+        "ConvertibleNotesPayableCurrent": 28,
+        "OtherLongTermDebtCurrent": 27,
+        "NotesPayableRelatedPartiesClassifiedCurrent": 27,
+        "ConvertibleDebtCurrent": 18,
+        "LoansPayableToBankCurrent": 15,
+        "OtherNotesPayableCurrent": 12,
+        "UnsecuredDebtCurrent": 8
+      }
+    }
+  },
+  "sp400": {
+    "WS02-NOA": {
+      "values_looked_at": 327,
+      "would_come_back": 22,
+      "companies": 2,
+      "by_lines": {
+        "long_term_debt": 22
+      },
+      "of_those_not_financial_now": 71.0,
+      "and_with_them_back": 71.1,
+      "the_figures_not_explained_by_tag": {
+        "LineOfCredit": 164,
+        "SeniorNotes": 99,
+        "LoansPayable": 91,
+        "SecuredDebt": 71,
+        "NotesAndLoansPayable": 67,
+        "NotesPayable": 52,
+        "NonRecourseDebt": 13,
+        "UnsecuredDebt": 8,
+        "LongTermDebt": 6,
+        "DebtInstrumentCarryingAmount": 5,
+        "DebtAndCapitalLeaseObligations": 2
+      }
+    },
+    "WS02-ACCR": {
+      "values_looked_at": 918,
+      "would_come_back": 233,
+      "companies": 23,
+      "by_lines": {
+        "short_term_borrowings": 228,
+        "debt_due_in_a_year": 5
+      },
+      "of_those_not_financial_now": 43.1,
+      "and_with_them_back": 43.9,
+      "the_figures_not_explained_by_tag": {
+        "LinesOfCreditCurrent": 423,
+        "NotesPayableCurrent": 106,
+        "NotesPayableToBankCurrent": 77,
+        "OtherNotesPayableCurrent": 60,
+        "ConvertibleDebtCurrent": 60,
+        "DebtCurrent": 44,
+        "NotesAndLoansPayableCurrent": 40,
+        "LoansPayableCurrent": 32,
+        "UnsecuredDebtCurrent": 30,
+        "SecuredDebtCurrent": 12,
+        "ConvertibleNotesPayableCurrent": 6,
+        "OtherLongTermDebtCurrent": 3
+      }
+    }
+  }
+}

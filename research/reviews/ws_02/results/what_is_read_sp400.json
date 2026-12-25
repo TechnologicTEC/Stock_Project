@@ -1,0 +1,1008 @@
+{
+  "index": "sp400",
+  "months": [
+    "2016-01",
+    "2024-05",
+    101
+  ],
+  "no_return_read": true,
+  "names_that_could_have_a_value_by_year": {
+    "2016": 3639,
+    "2017": 3638,
+    "2018": 3616,
+    "2019": 3606,
+    "2020": 3581,
+    "2021": 3577,
+    "2022": 3663,
+    "2023": 3730,
+    "2024": 1539
+  },
+  "values": {
+    "WS02-CFOA": 28240,
+    "WS02-PACC": 27627,
+    "WS02-NOA": 21731,
+    "WS02-GPA": 20400,
+    "WS02-DGPA": 19360,
+    "WS02-ACCR": 13200,
+    "WS02-INVCH": 21052
+  },
+  "the_day": {
+    "oldest_figure_in_days": 184,
+    "newest_figure_in_days": 26,
+    "figures_public_after_the_scoring_day": 0,
+    "values_by_age_in_days": {
+      "0 to 60": 29944,
+      "61 to 120": 91734,
+      "121 to 200": 29932,
+      "over 200": 0
+    }
+  },
+  "a_year_before": {
+    "days_apart": {
+      "359": 12,
+      "360": 9,
+      "361": 21,
+      "362": 72,
+      "363": 67,
+      "364": 34890,
+      "365": 96843,
+      "366": 30027,
+      "367": 102,
+      "368": 91,
+      "369": 149,
+      "370": 66,
+      "371": 7378
+    },
+    "a_before_of_another_day_than_assets_before": 54
+  },
+  "read_as_zero": {
+    "WS02-NOA": {
+      "long_term_debt": 1472,
+      "minority_interest": 11477,
+      "short_term_investments": 17671
+    },
+    "WS02-ACCR": {
+      "short_term_investments": 10723,
+      "debt_due_in_a_year": 2827,
+      "short_term_borrowings": 8984
+    }
+  },
+  "the_year_before_was_not_zero": {
+    "short_term_investments": {
+      "read_as_zero": 10723,
+      "a_figure_other_than_zero_a_year_before": 0,
+      "over_0.001_of_average_assets": 0,
+      "over_0.01_of_average_assets": 0,
+      "over_0.05_of_average_assets": 0,
+      "first": [],
+      "middle_size_beside_average_assets": null,
+      "largest_size_beside_average_assets": null
+    },
+    "debt_due_in_a_year": {
+      "read_as_zero": 2827,
+      "a_figure_other_than_zero_a_year_before": 0,
+      "over_0.001_of_average_assets": 0,
+      "over_0.01_of_average_assets": 0,
+      "over_0.05_of_average_assets": 0,
+      "first": [],
+      "middle_size_beside_average_assets": null,
+      "largest_size_beside_average_assets": null
+    },
+    "short_term_borrowings": {
+      "read_as_zero": 8984,
+      "a_figure_other_than_zero_a_year_before": 0,
+      "over_0.001_of_average_assets": 0,
+      "over_0.01_of_average_assets": 0,
+      "over_0.05_of_average_assets": 0,
+      "first": [],
+      "middle_size_beside_average_assets": null,
+      "largest_size_beside_average_assets": null
+    }
+  },
+  "how_noa_is_made": {
+    "debt: figure": 19227,
+    "debt: the total": 1032,
+    "debt: zero": 1472,
+    "equity: the parent": 20440,
+    "equity: the whole group": 1291,
+    "minority: figure": 8963,
+    "minority: not added: the equity is the whole group's": 1291,
+    "minority: zero": 11477,
+    "short-term investments: figure": 4060,
+    "short-term investments: zero": 17671
+  },
+  "how_accr_is_made": {
+    "debt due in a year below zero": 3,
+    "debt: its two parts": 10506,
+    "debt: one line": 2694,
+    "debt_due_in_a_year: figure": 7679,
+    "debt_due_in_a_year: zero": 2827,
+    "depreciation below zero": 0,
+    "short_term_borrowings: figure": 1522,
+    "short_term_borrowings: zero": 8984
+  },
+  "pacc": {
+    "net income nil": 3,
+    "over 100 in size": 148
+  },
+  "gross_profits_that_stand_in_in_a_value": 0,
+  "why_no_value": {
+    "WS02-GPA": {
+      "gross_profit: no figure": 9436,
+      "gross_profit: another day": 455,
+      "assets: no figure in date": 298
+    },
+    "WS02-CFOA": {
+      "operating_cash_flow: no figure": 1628,
+      "operating_cash_flow: another day": 423,
+      "assets: no figure in date": 298
+    },
+    "WS02-DGPA": {
+      "gross_profit: no figure": 9205,
+      "gross_profit: no figure a year before": 967,
+      "gross_profit: another day": 440,
+      "assets: no figure a year before": 319,
+      "assets: no figure in date": 298
+    },
+    "WS02-INVCH": {
+      "inventory: no figure": 8565,
+      "assets: no figure a year before": 319,
+      "assets: no figure in date": 298,
+      "inventory: no figure a year before": 264,
+      "inventory: another day": 91
+    },
+    "WS02-PACC": {
+      "operating_cash_flow: no figure": 1276,
+      "net_income: no figure": 748,
+      "operating_cash_flow: another day": 393,
+      "assets: no figure in date": 298,
+      "net_income: another day": 247
+    },
+    "WS02-NOA": {
+      "long-term debt: no figure, no zero and no total": 4048,
+      "short_term_investments: no figure": 2445,
+      "minority_interest: no figure": 923,
+      "assets: no figure in date": 298,
+      "assets: no figure a year before": 271,
+      "cash: no figure": 242,
+      "short_term_investments: another day": 228,
+      "cash: another day": 204,
+      "equity: another day": 140,
+      "minority_interest: another day": 59
+    },
+    "WS02-ACCR": {
+      "depreciation: no figure": 4766,
+      "debt_due_in_a_year: no figure": 3459,
+      "short_term_investments: no figure": 2247,
+      "short_term_borrowings: no figure": 1810,
+      "current_assets: no figure": 974,
+      "debt_due_in_a_year: no figure a year before": 819,
+      "depreciation: another day": 583,
+      "debt_due_in_a_year: another day": 447,
+      "short_term_investments: no figure a year before": 395,
+      "cash: no figure a year before": 324,
+      "assets: no figure a year before": 319,
+      "assets: no figure in date": 298,
+      "short_term_investments: another day": 233,
+      "cash: another day": 233,
+      "cash: no figure": 227,
+      "current_assets: no figure a year before": 114,
+      "short_term_borrowings: no figure a year before": 66,
+      "short_term_borrowings: another day": 52,
+      "current_liabilities: no figure a year before": 21,
+      "current_assets: another day": 2
+    }
+  },
+  "the_differences": {
+    "WS02-GPA": {
+      "differences": {
+        "in the workstream's only": 37
+      },
+      "by_cause": {
+        "in the workstream's only: gross_profit: made": 37
+      },
+      "not_explained": 0,
+      "in_full": {
+        "in the workstream's only: gross_profit: made (the helper's newest made figure; the checker's first in order is of another day)": {
+          "name_months": 37,
+          "first": [
+            "2016-05 MANH",
+            "2016-06 MANH",
+            "2016-06 TDY",
+            "2016-07 MANH"
+          ]
+        }
+      }
+    },
+    "WS02-NOA": {
+      "differences": {
+        "in the checker's only": 920
+      },
+      "by_cause": {
+        "in the checker's only: long_term_debt: the checker reads a zero and the helper does not": 611,
+        "in the checker's only: short_term_investments: the checker reads a zero and the helper does not": 90,
+        "in the checker's only: minority_interest: the checker reads a zero and the helper does not": 61,
+        "in the checker's only: short_term_investments: earlier": 56,
+        "in the checker's only: long_term_debt: mark": 24,
+        "in the checker's only: minority_interest: earlier": 22,
+        "in the checker's only: short_term_investments: mark": 11,
+        "in the checker's only: assets: a year before in the checker only, 365 days earlier": 8,
+        "in the checker's only: long_term_debt: the checker reads a zero and the helper does not + minority_interest: mark": 8,
+        "in the checker's only: minority_interest: mark": 8,
+        "in the checker's only: assets: a year before in the checker only, 366 days earlier": 6,
+        "in the checker's only: long_term_debt: mark + short_term_investments: mark": 4,
+        "in the checker's only: long_term_debt: the checker reads a zero and the helper does not + short_term_investments: the checker reads a zero and the helper does not": 4,
+        "in the checker's only: assets: a year before in the checker only, 371 days earlier": 3,
+        "in the checker's only: long_term_debt: the checker reads a zero and the helper does not + minority_interest: the checker reads a zero and the helper does not": 2,
+        "in the checker's only: long_term_debt: earlier": 2
+      },
+      "not_explained": 0,
+      "in_full": {
+        "in the checker's only: long_term_debt: the checker reads a zero and the helper does not (marks at [])": {
+          "name_months": 611,
+          "first": [
+            "2016-01 ATGE",
+            "2016-01 DRQ",
+            "2016-01 FEIC",
+            "2016-01 ISIL"
+          ]
+        },
+        "in the checker's only: short_term_investments: the checker reads a zero and the helper does not (marks at [])": {
+          "name_months": 90,
+          "first": [
+            "2016-01 TDS",
+            "2016-02 TDS",
+            "2016-08 EGN",
+            "2016-08 LXK"
+          ]
+        },
+        "in the checker's only: minority_interest: the checker reads a zero and the helper does not (marks at [])": {
+          "name_months": 61,
+          "first": [
+            "2016-01 OIS",
+            "2016-01 QEP",
+            "2016-02 OIS",
+            "2016-02 QEP"
+          ]
+        },
+        "in the checker's only: short_term_investments: earlier (no figure for the day; the earlier day's is zero)": {
+          "name_months": 56,
+          "first": [
+            "2016-05 AMD",
+            "2016-05 LXK",
+            "2016-06 AEO",
+            "2016-06 AMD"
+          ]
+        },
+        "in the checker's only: long_term_debt: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end)": {
+          "name_months": 24,
+          "first": [
+            "2016-07 RH",
+            "2016-08 RH",
+            "2016-09 CAKE",
+            "2016-09 RH"
+          ]
+        },
+        "in the checker's only: minority_interest: earlier (no figure for the day; the earlier day's is zero)": {
+          "name_months": 22,
+          "first": [
+            "2016-06 WPX",
+            "2016-07 WPX",
+            "2016-12 CTLT",
+            "2017-01 CTLT"
+          ]
+        },
+        "in the checker's only: short_term_investments: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end)": {
+          "name_months": 10,
+          "first": [
+            "2016-03 GGG",
+            "2016-04 GGG",
+            "2017-03 CAB",
+            "2017-04 CAB"
+          ]
+        },
+        "in the checker's only: assets: a year before in the checker only, 365 days earlier": {
+          "name_months": 8,
+          "first": [
+            "2018-04 KNX",
+            "2018-05 KNX",
+            "2022-05 SNX",
+            "2022-06 SNX"
+          ]
+        },
+        "in the checker's only: long_term_debt: the checker reads a zero and the helper does not (marks at []) + minority_interest: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end)": {
+          "name_months": 8,
+          "first": [
+            "2019-06 MASI",
+            "2019-07 MASI",
+            "2019-08 MASI",
+            "2019-09 MASI"
+          ]
+        },
+        "in the checker's only: minority_interest: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end)": {
+          "name_months": 8,
+          "first": [
+            "2019-08 TDY",
+            "2019-09 TDY",
+            "2019-10 TDY",
+            "2019-12 OSK"
+          ]
+        },
+        "in the checker's only: assets: a year before in the checker only, 366 days earlier": {
+          "name_months": 6,
+          "first": [
+            "2016-06 SKX",
+            "2016-07 SKX",
+            "2016-08 SKX",
+            "2020-06 KAR"
+          ]
+        },
+        "in the checker's only: long_term_debt: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end) + short_term_investments: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end)": {
+          "name_months": 4,
+          "first": [
+            "2017-11 MASI",
+            "2017-12 MASI",
+            "2018-01 MASI",
+            "2018-02 MASI"
+          ]
+        },
+        "in the checker's only: long_term_debt: the checker reads a zero and the helper does not (marks at []) + short_term_investments: the checker reads a zero and the helper does not (marks at [])": {
+          "name_months": 4,
+          "first": [
+            "2022-02 CVLT",
+            "2022-03 CVLT",
+            "2022-04 CVLT",
+            "2022-05 CVLT"
+          ]
+        },
+        "in the checker's only: assets: a year before in the checker only, 371 days earlier": {
+          "name_months": 3,
+          "first": [
+            "2021-06 BDC",
+            "2021-07 BDC",
+            "2021-08 BDC"
+          ]
+        },
+        "in the checker's only: long_term_debt: the checker reads a zero and the helper does not (marks at []) + minority_interest: the checker reads a zero and the helper does not (marks at [])": {
+          "name_months": 2,
+          "first": [
+            "2016-01 ANSS",
+            "2016-02 ANSS"
+          ]
+        },
+        "in the checker's only: long_term_debt: earlier (no figure for the day; the earlier day's is zero)": {
+          "name_months": 2,
+          "first": [
+            "2022-04 WSM",
+            "2022-05 WSM"
+          ]
+        },
+        "in the checker's only: short_term_investments: mark (a figure other than zero for a period that ended 363 to 363 days before the cash flow's end)": {
+          "name_months": 1,
+          "first": [
+            "2019-08 ENOV"
+          ]
+        }
+      }
+    },
+    "WS02-INVCH": {
+      "differences": {
+        "in the checker's only": 188,
+        "in the workstream's only": 8
+      },
+      "by_cause": {
+        "in the checker's only: inventory: a year before in the checker only, 365 days earlier": 118,
+        "in the checker's only: inventory: a year before in the checker only, 364 days earlier": 30,
+        "in the checker's only: inventory: a year before in the checker only, 366 days earlier": 22,
+        "in the workstream's only: inventory: two days": 8,
+        "in the checker's only: inventory: a year before in the checker only, 371 days earlier": 6,
+        "in the checker's only: assets: a year before in the checker only, 365 days earlier": 6,
+        "in the checker's only: assets: a year before in the checker only, 371 days earlier": 3,
+        "in the checker's only: assets: a year before in the checker only, 365 days earlier + inventory: a year before in the checker only, 365 days earlier": 3
+      },
+      "not_explained": 0,
+      "in_full": {
+        "in the checker's only: inventory: a year before in the checker only, 365 days earlier": {
+          "name_months": 118,
+          "first": [
+            "2016-01 BEAV",
+            "2016-02 BEAV",
+            "2016-03 AVP",
+            "2016-03 CGNX"
+          ]
+        },
+        "in the checker's only: inventory: a year before in the checker only, 364 days earlier": {
+          "name_months": 30,
+          "first": [
+            "2017-09 AVT",
+            "2017-10 AVT",
+            "2018-09 SMG",
+            "2018-10 SMG"
+          ]
+        },
+        "in the checker's only: inventory: a year before in the checker only, 366 days earlier": {
+          "name_months": 22,
+          "first": [
+            "2016-11 CMC",
+            "2016-12 CMC",
+            "2017-01 CMC",
+            "2017-03 CNX"
+          ]
+        },
+        "in the workstream's only: inventory: two days (its figure a year before is of another day than assets a year before)": {
+          "name_months": 8,
+          "first": [
+            "2020-06 VSAT",
+            "2020-07 VSAT",
+            "2020-08 VSAT",
+            "2021-01 CIEN"
+          ]
+        },
+        "in the checker's only: inventory: a year before in the checker only, 371 days earlier": {
+          "name_months": 6,
+          "first": [
+            "2016-04 WEN",
+            "2016-05 WEN",
+            "2017-04 ODP",
+            "2017-05 ODP"
+          ]
+        },
+        "in the checker's only: assets: a year before in the checker only, 365 days earlier": {
+          "name_months": 6,
+          "first": [
+            "2022-05 SNX",
+            "2022-06 SNX",
+            "2022-07 SNX",
+            "2024-03 CR"
+          ]
+        },
+        "in the checker's only: assets: a year before in the checker only, 371 days earlier": {
+          "name_months": 3,
+          "first": [
+            "2021-06 BDC",
+            "2021-07 BDC",
+            "2021-08 BDC"
+          ]
+        },
+        "in the checker's only: assets: a year before in the checker only, 365 days earlier + inventory: a year before in the checker only, 365 days earlier": {
+          "name_months": 3,
+          "first": [
+            "2024-03 CXT",
+            "2024-04 CXT",
+            "2024-05 CXT"
+          ]
+        }
+      }
+    },
+    "WS02-PACC": {
+      "differences": {},
+      "by_cause": {},
+      "not_explained": 0,
+      "in_full": {}
+    },
+    "WS02-ACCR": {
+      "differences": {
+        "in the checker's only": 1517,
+        "in the workstream's only": 14
+      },
+      "by_cause": {
+        "in the checker's only: debt_due_in_a_year: the checker reads a zero and the helper does not + short_term_borrowings: the checker reads a zero and the helper does not": 910,
+        "in the checker's only: short_term_borrowings: the checker reads a zero and the helper does not": 81,
+        "in the checker's only: debt_due_in_a_year: the checker reads a zero and the helper does not": 60,
+        "in the checker's only: short_term_investments: the checker reads a zero and the helper does not": 55,
+        "in the checker's only: debt_due_in_a_year: earlier": 53,
+        "in the checker's only: short_term_investments: earlier": 52,
+        "in the checker's only: cash: a year before in the checker only, 365 days earlier": 38,
+        "in the checker's only: debt_due_in_a_year: mark": 23,
+        "in the checker's only: short_term_borrowings: mark": 21,
+        "in the checker's only: current_assets: a year before in the checker only, 365 days earlier": 17,
+        "in the checker's only: short_term_borrowings: earlier": 15,
+        "in the checker's only: debt_due_in_a_year: a year before in the checker only, 364 days earlier": 14,
+        "in the checker's only: current_assets: a year before in the checker only, 364 days earlier": 14,
+        "in the checker's only: debt_due_in_a_year: a year before in the checker only, 365 days earlier": 13,
+        "in the checker's only: debt_due_in_a_year: mark + short_term_borrowings: mark": 13,
+        "in the checker's only: current_assets: a year before in the checker only, 366 days earlier": 11,
+        "in the checker's only: cash: a year before in the checker only, 366 days earlier": 11,
+        "in the checker's only: cash: a year before in the checker only, 365 days earlier + debt_due_in_a_year: a year before in the checker only, 365 days earlier": 11,
+        "in the checker's only: short_term_investments: the checker reads a zero and the helper does not + debt_due_in_a_year: the checker reads a zero and the helper does not + short_term_borrowings: the checker reads a zero and the helper does not": 11,
+        "in the checker's only: short_term_investments: mark": 9,
+        "in the workstream's only: cash: two days": 9,
+        "in the checker's only: current_debt_all: a year before in the checker only, 366 days earlier": 7,
+        "in the checker's only: current_debt_all: a year before in the checker only, 365 days earlier": 7,
+        "in the checker's only: short_term_investments: earlier + debt_due_in_a_year: earlier": 5,
+        "in the checker's only: debt_due_in_a_year: a year before in the checker only, 366 days earlier": 4,
+        "in the checker's only: short_term_investments: mark + debt_due_in_a_year: the checker reads a zero and the helper does not + short_term_borrowings: the checker reads a zero and the helper does not": 4,
+        "in the checker's only: current_debt_all: a year before in the checker only, 365 days earlier + debt_due_in_a_year: a year before in the checker only, 365 days earlier": 3,
+        "in the checker's only: current_assets: a year before in the checker only, 366 days earlier + current_liabilities: a year before in the checker only, 366 days earlier": 3,
+        "in the checker's only: assets: a year before in the checker only, 366 days earlier": 3,
+        "in the checker's only: cash: a year before in the checker only, 366 days earlier + current_debt_all: a year before in the checker only, 366 days earlier": 3,
+        "in the checker's only: current_liabilities: a year before in the checker only, 365 days earlier + cash: a year before in the checker only, 365 days earlier": 3,
+        "in the checker's only: current_liabilities: a year before in the checker only, 364 days earlier + debt_due_in_a_year: the checker reads a zero and the helper does not + short_term_borrowings: the checker reads a zero and the helper does not": 3,
+        "in the checker's only: cash: a year before in the checker only, 365 days earlier + debt_due_in_a_year: the checker reads a zero and the helper does not": 3,
+        "in the checker's only: current_assets: a year before in the checker only, 364 days earlier + current_liabilities: a year before in the checker only, 364 days earlier + cash: a year before in the checker only, 364 days earlier": 3,
+        "in the checker's only: cash: a year before in the checker only, 366 days earlier + debt_due_in_a_year: a year before in the checker only, 366 days earlier": 3,
+        "in the checker's only: cash: a year before in the checker only, 366 days earlier + current_debt_all: a year before in the checker only, 366 days earlier + debt_due_in_a_year: a year before in the checker only, 366 days earlier": 3,
+        "in the checker's only: assets: a year before in the checker only, 371 days earlier": 3,
+        "in the checker's only: current_liabilities: a year before in the checker only, 365 days earlier + debt_due_in_a_year: the checker reads a zero and the helper does not + short_term_borrowings: the checker reads a zero and the helper does not": 3,
+        "in the checker's only: assets: a year before in the checker only, 365 days earlier": 3,
+        "in the workstream's only: current_debt_all: two days + debt_due_in_a_year: two days": 3,
+        "in the checker's only: assets: a year before in the checker only, 365 days earlier + current_assets: a year before in the checker only, 365 days earlier + current_liabilities: a year before in the checker only, 365 days earlier + debt_due_in_a_year: the checker reads a zero and the helper does not": 3,
+        "in the checker's only: debt_due_in_a_year: earlier + short_term_borrowings: the checker reads a zero and the helper does not": 2,
+        "in the checker's only: cash: a year before in the checker only, 371 days earlier": 2,
+        "in the checker's only: assets: a year before in the checker only, 365 days earlier + current_assets: a year before in the checker only, 365 days earlier + current_liabilities: a year before in the checker only, 365 days earlier + cash: a year before in the checker only, 365 days earlier + debt_due_in_a_year: a year before in the checker only, 365 days earlier": 2,
+        "in the checker's only: current_liabilities: a year before in the checker only, 365 days earlier": 2,
+        "in the checker's only: short_term_investments: the checker reads a zero and the helper does not + debt_due_in_a_year: the checker reads a zero and the helper does not + short_term_borrowings: earlier": 2,
+        "in the checker's only: current_assets: a year before in the checker only, 365 days earlier + current_liabilities: a year before in the checker only, 365 days earlier": 2,
+        "in the workstream's only: current_assets: two days + current_liabilities: two days + cash: two days + debt_due_in_a_year: two days": 2,
+        "in the checker's only: debt_due_in_a_year: earlier + short_term_borrowings: earlier": 2,
+        "in the checker's only: short_term_investments: the checker reads a zero and the helper does not + debt_due_in_a_year: the checker reads a zero and the helper does not": 1,
+        "in the checker's only: debt_due_in_a_year: mark + short_term_borrowings: the checker reads a zero and the helper does not": 1
+      },
+      "not_explained": 0,
+      "in_full": {
+        "in the checker's only: debt_due_in_a_year: the checker reads a zero and the helper does not (marks at []) + short_term_borrowings: the checker reads a zero and the helper does not (marks at [])": {
+          "name_months": 910,
+          "first": [
+            "2016-01 ANSS",
+            "2016-01 BIG",
+            "2016-01 DRQ",
+            "2016-01 PLT"
+          ]
+        },
+        "in the checker's only: short_term_borrowings: the checker reads a zero and the helper does not (marks at [])": {
+          "name_months": 81,
+          "first": [
+            "2016-06 THC",
+            "2016-07 THC",
+            "2016-08 ACIW",
+            "2016-08 THC"
+          ]
+        },
+        "in the checker's only: debt_due_in_a_year: the checker reads a zero and the helper does not (marks at [])": {
+          "name_months": 60,
+          "first": [
+            "2016-01 MSCI",
+            "2016-02 MSCI",
+            "2016-06 SFM",
+            "2016-07 SFM"
+          ]
+        },
+        "in the checker's only: short_term_investments: the checker reads a zero and the helper does not (marks at [])": {
+          "name_months": 55,
+          "first": [
+            "2016-01 TDS",
+            "2016-02 TDS",
+            "2016-08 EGN",
+            "2017-03 ATR"
+          ]
+        },
+        "in the checker's only: debt_due_in_a_year: earlier (no figure for the day; the earlier day's is zero)": {
+          "name_months": 53,
+          "first": [
+            "2016-01 CBRL",
+            "2016-02 CBRL",
+            "2016-06 KEX",
+            "2016-07 KEX"
+          ]
+        },
+        "in the checker's only: short_term_investments: earlier (no figure for the day; the earlier day's is zero)": {
+          "name_months": 52,
+          "first": [
+            "2016-05 AMD",
+            "2016-06 AEO",
+            "2016-06 AMD",
+            "2016-06 EGN"
+          ]
+        },
+        "in the checker's only: cash: a year before in the checker only, 365 days earlier": {
+          "name_months": 38,
+          "first": [
+            "2017-06 BKH",
+            "2017-07 BKH",
+            "2017-08 BKH",
+            "2017-12 BKH"
+          ]
+        },
+        "in the checker's only: debt_due_in_a_year: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end)": {
+          "name_months": 23,
+          "first": [
+            "2017-12 BDC",
+            "2018-01 BDC",
+            "2018-02 BDC",
+            "2018-03 SAM"
+          ]
+        },
+        "in the checker's only: short_term_borrowings: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end)": {
+          "name_months": 21,
+          "first": [
+            "2017-04 UNFI",
+            "2017-05 UNFI",
+            "2017-06 UNFI",
+            "2017-12 DDS"
+          ]
+        },
+        "in the checker's only: current_assets: a year before in the checker only, 365 days earlier": {
+          "name_months": 17,
+          "first": [
+            "2016-03 CVG",
+            "2016-03 WOOF",
+            "2016-04 CVG",
+            "2016-04 WOOF"
+          ]
+        },
+        "in the checker's only: short_term_borrowings: earlier (no figure for the day; the earlier day's is zero)": {
+          "name_months": 15,
+          "first": [
+            "2017-06 SWX",
+            "2017-07 SWX",
+            "2017-07 TDC",
+            "2019-06 TDC"
+          ]
+        },
+        "in the checker's only: debt_due_in_a_year: a year before in the checker only, 364 days earlier": {
+          "name_months": 14,
+          "first": [
+            "2016-01 KATE",
+            "2016-02 KATE",
+            "2016-03 KATE",
+            "2016-09 KATE"
+          ]
+        },
+        "in the checker's only: current_assets: a year before in the checker only, 364 days earlier": {
+          "name_months": 14,
+          "first": [
+            "2016-03 DNKN",
+            "2016-04 DNKN",
+            "2016-04 TUP",
+            "2016-05 DNKN"
+          ]
+        },
+        "in the checker's only: debt_due_in_a_year: a year before in the checker only, 365 days earlier": {
+          "name_months": 13,
+          "first": [
+            "2016-03 ZBRA",
+            "2016-04 ZBRA",
+            "2016-05 ZBRA",
+            "2019-03 CNX"
+          ]
+        },
+        "in the checker's only: debt_due_in_a_year: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end) + short_term_borrowings: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end)": {
+          "name_months": 13,
+          "first": [
+            "2016-05 CDNS",
+            "2016-06 CDNS",
+            "2016-07 CDNS",
+            "2017-07 GME"
+          ]
+        },
+        "in the checker's only: current_assets: a year before in the checker only, 366 days earlier": {
+          "name_months": 11,
+          "first": [
+            "2016-12 NFG",
+            "2016-12 SMG",
+            "2017-01 NFG",
+            "2017-01 SMG"
+          ]
+        },
+        "in the checker's only: cash: a year before in the checker only, 366 days earlier": {
+          "name_months": 11,
+          "first": [
+            "2017-03 DST",
+            "2017-04 DST",
+            "2017-05 DST",
+            "2020-06 ACM"
+          ]
+        },
+        "in the checker's only: cash: a year before in the checker only, 365 days earlier + debt_due_in_a_year: a year before in the checker only, 365 days earlier": {
+          "name_months": 11,
+          "first": [
+            "2018-03 CNX",
+            "2018-04 CNX",
+            "2018-05 CNX",
+            "2019-03 EQT"
+          ]
+        },
+        "in the checker's only: short_term_investments: the checker reads a zero and the helper does not (marks at []) + debt_due_in_a_year: the checker reads a zero and the helper does not (marks at []) + short_term_borrowings: the checker reads a zero and the helper does not (marks at [])": {
+          "name_months": 11,
+          "first": [
+            "2021-11 MASI",
+            "2021-12 MASI",
+            "2022-01 MASI",
+            "2022-02 CVLT"
+          ]
+        },
+        "in the workstream's only: cash: two days (its figure a year before is of another day than assets a year before)": {
+          "name_months": 9,
+          "first": [
+            "2022-06 BJ",
+            "2022-07 BJ",
+            "2022-08 BJ",
+            "2022-09 BJ"
+          ]
+        },
+        "in the checker's only: short_term_investments: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end)": {
+          "name_months": 8,
+          "first": [
+            "2017-03 CAB",
+            "2017-04 CAB",
+            "2017-05 CAB",
+            "2017-10 BBBY"
+          ]
+        },
+        "in the checker's only: current_debt_all: a year before in the checker only, 366 days earlier": {
+          "name_months": 7,
+          "first": [
+            "2016-10 PAY",
+            "2016-11 PAY",
+            "2016-12 PAY",
+            "2017-01 PAY"
+          ]
+        },
+        "in the checker's only: current_debt_all: a year before in the checker only, 365 days earlier": {
+          "name_months": 7,
+          "first": [
+            "2020-03 TEX",
+            "2020-04 TEX",
+            "2020-05 TEX",
+            "2022-02 SNX"
+          ]
+        },
+        "in the checker's only: short_term_investments: earlier (no figure for the day; the earlier day's is zero) + debt_due_in_a_year: earlier (no figure for the day; the earlier day's is zero)": {
+          "name_months": 5,
+          "first": [
+            "2016-06 ZBRA",
+            "2016-07 ZBRA",
+            "2023-05 NEU",
+            "2023-06 NEU"
+          ]
+        },
+        "in the checker's only: debt_due_in_a_year: a year before in the checker only, 366 days earlier": {
+          "name_months": 4,
+          "first": [
+            "2016-10 DCI",
+            "2016-11 DCI",
+            "2016-12 DCI",
+            "2021-04 CHX"
+          ]
+        },
+        "in the checker's only: short_term_investments: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end) + debt_due_in_a_year: the checker reads a zero and the helper does not (marks at []) + short_term_borrowings: the checker reads a zero and the helper does not (marks at [])": {
+          "name_months": 4,
+          "first": [
+            "2017-11 MASI",
+            "2017-12 MASI",
+            "2018-01 MASI",
+            "2018-02 MASI"
+          ]
+        },
+        "in the checker's only: current_debt_all: a year before in the checker only, 365 days earlier + debt_due_in_a_year: a year before in the checker only, 365 days earlier": {
+          "name_months": 3,
+          "first": [
+            "2016-03 AVP",
+            "2016-04 AVP",
+            "2016-05 AVP"
+          ]
+        },
+        "in the checker's only: current_assets: a year before in the checker only, 366 days earlier + current_liabilities: a year before in the checker only, 366 days earlier": {
+          "name_months": 3,
+          "first": [
+            "2016-06 RAMP",
+            "2016-07 RAMP",
+            "2016-08 RAMP"
+          ]
+        },
+        "in the checker's only: assets: a year before in the checker only, 366 days earlier": {
+          "name_months": 3,
+          "first": [
+            "2016-06 SKX",
+            "2016-07 SKX",
+            "2016-08 SKX"
+          ]
+        },
+        "in the checker's only: cash: a year before in the checker only, 366 days earlier + current_debt_all: a year before in the checker only, 366 days earlier": {
+          "name_months": 3,
+          "first": [
+            "2017-03 TEX",
+            "2017-04 TEX",
+            "2017-05 TEX"
+          ]
+        },
+        "in the checker's only: current_liabilities: a year before in the checker only, 365 days earlier + cash: a year before in the checker only, 365 days earlier": {
+          "name_months": 3,
+          "first": [
+            "2017-12 SMG",
+            "2018-01 SMG",
+            "2018-02 SMG"
+          ]
+        },
+        "in the checker's only: current_liabilities: a year before in the checker only, 364 days earlier + debt_due_in_a_year: the checker reads a zero and the helper does not (marks at []) + short_term_borrowings: the checker reads a zero and the helper does not (marks at [])": {
+          "name_months": 3,
+          "first": [
+            "2019-03 MASI",
+            "2019-04 MASI",
+            "2019-05 MASI"
+          ]
+        },
+        "in the checker's only: cash: a year before in the checker only, 365 days earlier + debt_due_in_a_year: the checker reads a zero and the helper does not (marks at [])": {
+          "name_months": 3,
+          "first": [
+            "2020-03 MD",
+            "2020-04 MD",
+            "2020-05 MD"
+          ]
+        },
+        "in the checker's only: current_assets: a year before in the checker only, 364 days earlier + current_liabilities: a year before in the checker only, 364 days earlier + cash: a year before in the checker only, 364 days earlier": {
+          "name_months": 3,
+          "first": [
+            "2020-03 PZZA",
+            "2020-04 PZZA",
+            "2020-05 PZZA"
+          ]
+        },
+        "in the checker's only: cash: a year before in the checker only, 366 days earlier + debt_due_in_a_year: a year before in the checker only, 366 days earlier": {
+          "name_months": 3,
+          "first": [
+            "2020-09 HAIN",
+            "2020-10 HAIN",
+            "2020-11 HAIN"
+          ]
+        },
+        "in the checker's only: cash: a year before in the checker only, 366 days earlier + current_debt_all: a year before in the checker only, 366 days earlier + debt_due_in_a_year: a year before in the checker only, 366 days earlier": {
+          "name_months": 3,
+          "first": [
+            "2020-12 ACM",
+            "2021-01 ACM",
+            "2021-02 ACM"
+          ]
+        },
+        "in the checker's only: assets: a year before in the checker only, 371 days earlier": {
+          "name_months": 3,
+          "first": [
+            "2021-06 BDC",
+            "2021-07 BDC",
+            "2021-08 BDC"
+          ]
+        },
+        "in the checker's only: current_liabilities: a year before in the checker only, 365 days earlier + debt_due_in_a_year: the checker reads a zero and the helper does not (marks at []) + short_term_borrowings: the checker reads a zero and the helper does not (marks at [])": {
+          "name_months": 3,
+          "first": [
+            "2021-07 URBN",
+            "2021-08 URBN",
+            "2021-09 URBN"
+          ]
+        },
+        "in the checker's only: assets: a year before in the checker only, 365 days earlier": {
+          "name_months": 3,
+          "first": [
+            "2022-05 SNX",
+            "2022-06 SNX",
+            "2022-07 SNX"
+          ]
+        },
+        "in the workstream's only: current_debt_all: two days (its figure a year before is of another day than assets a year before) + debt_due_in_a_year: two days (its figure a year before is of another day than assets a year before)": {
+          "name_months": 3,
+          "first": [
+            "2023-03 QDEL",
+            "2023-04 QDEL",
+            "2023-05 QDEL"
+          ]
+        }
+      }
+    },
+    "WS02-CFOA": {
+      "differences": {},
+      "by_cause": {},
+      "not_explained": 0,
+      "in_full": {}
+    },
+    "WS02-DGPA": {
+      "differences": {
+        "in the checker's only": 238,
+        "in the workstream's only": 55
+      },
+      "by_cause": {
+        "in the checker's only: gross_profit: a year before in the checker only, 365 days earlier": 139,
+        "in the checker's only: gross_profit: a year before in the checker only, 366 days earlier": 49,
+        "in the checker's only: gross_profit: a year before in the checker only, 364 days earlier": 35,
+        "in the workstream's only: gross_profit: made": 29,
+        "in the workstream's only: gross_profit: two days": 26,
+        "in the checker's only: gross_profit: a year before in the checker only, 371 days earlier": 5,
+        "in the checker's only: assets: a year before in the checker only, 366 days earlier": 3,
+        "in the checker's only: assets: a year before in the checker only, 364 days earlier": 3,
+        "in the checker's only: assets: a year before in the checker only, 365 days earlier": 3,
+        "in the checker's only: assets: a year before in the checker only, 365 days earlier + gross_profit: a year before in the checker only, 365 days earlier": 1
+      },
+      "not_explained": 0,
+      "in_full": {
+        "in the checker's only: gross_profit: a year before in the checker only, 365 days earlier": {
+          "name_months": 139,
+          "first": [
+            "2016-01 EPC",
+            "2016-01 KBR",
+            "2016-02 EPC",
+            "2016-02 KBR"
+          ]
+        },
+        "in the checker's only: gross_profit: a year before in the checker only, 366 days earlier": {
+          "name_months": 49,
+          "first": [
+            "2016-08 DBD",
+            "2016-09 DBD",
+            "2016-10 DBD",
+            "2016-11 DBD"
+          ]
+        },
+        "in the checker's only: gross_profit: a year before in the checker only, 364 days earlier": {
+          "name_months": 35,
+          "first": [
+            "2016-06 CGNX",
+            "2016-07 CGNX",
+            "2016-08 CGNX",
+            "2017-04 CHS"
+          ]
+        },
+        "in the workstream's only: gross_profit: made (the helper's newest made figure; the checker's first in order is of another day)": {
+          "name_months": 29,
+          "first": [
+            "2016-05 MANH",
+            "2016-06 MANH",
+            "2016-06 TDY",
+            "2016-07 MANH"
+          ]
+        },
+        "in the workstream's only: gross_profit: two days (its figure a year before is of another day than assets a year before)": {
+          "name_months": 26,
+          "first": [
+            "2018-09 SYNA",
+            "2018-10 SYNA",
+            "2018-11 SYNA",
+            "2020-07 CIEN"
+          ]
+        },
+        "in the checker's only: gross_profit: a year before in the checker only, 371 days earlier": {
+          "name_months": 5,
+          "first": [
+            "2017-04 ODP",
+            "2017-05 ODP",
+            "2019-09 WOLF",
+            "2019-10 WOLF"
+          ]
+        },
+        "in the checker's only: assets: a year before in the checker only, 366 days earlier": {
+          "name_months": 3,
+          "first": [
+            "2016-06 SKX",
+            "2016-07 SKX",
+            "2016-08 SKX"
+          ]
+        },
+        "in the checker's only: assets: a year before in the checker only, 364 days earlier": {
+          "name_months": 3,
+          "first": [
+            "2020-04 RH",
+            "2020-05 RH",
+            "2020-06 RH"
+          ]
+        },
+        "in the checker's only: assets: a year before in the checker only, 365 days earlier": {
+          "name_months": 3,
+          "first": [
+            "2024-03 CR",
+            "2024-04 CR",
+            "2024-05 CR"
+          ]
+        },
+        "in the checker's only: assets: a year before in the checker only, 365 days earlier + gross_profit: a year before in the checker only, 365 days earlier": {
+          "name_months": 1,
+          "first": [
+            "2024-05 CXT"
+          ]
+        }
+      }
+    }
+  },
+  "the_rules": {
+    "1_no_figure_too_old_too_new_or_public_later": true,
+    "2_no_stand_in_in_a_value": true,
+    "3_every_before_355_to_373_days_earlier": true
+  }
+}
