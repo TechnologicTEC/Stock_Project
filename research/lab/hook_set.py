@@ -72,7 +72,10 @@ NOTE = re.compile(r"research/(workstreams/ws_\d{2}/(?!results/).+|literature/.+|
 HAND_OVER = "HANDOFF.md"
 RESULT_FIELDS = ("status", "result", "report_path")
 # The workstreams that are closed: their tests are left out where a commit touches nothing they can read.
-CLOSED = ("ws_06",)
+CLOSED = ("ws_06", "ws_02")
+# What else a closed workstream's tests import: another workstream (any file of it), or a file. A change there runs its tests as well. A test follows the
+# imports and says what is missing here.
+READS_TOO = {"ws_02": ("ws_06", "research/reviews/__init__.py", "research/workstreams/phase_2/filed_figures_make.py", "research/workstreams/phase_2/filings_coverage.py")}
 # A path of one workstream's own, wherever PROGRAM.md Section 9 lets it, its red team or the lead write for it.
 OF_A_WORKSTREAM = re.compile(r"(?:research/(?:lab/features|workstreams|registry|findings|reviews|requests|literature)|tests/research)/ws[_-](\d{2})(?!\d)")
 READ_BY_ALL = ("research/lab/", "research/lab0/", "engine/", "db/", "tests/research/", "research/__init__.py", "tests/__init__.py", "tests/conftest.py",
@@ -87,8 +90,8 @@ def workstream_of(path: str) -> str | None:
 
 def can_be_read_by(folder: str, path: str) -> bool:
     """Whether a workstream's tests can read this file: its own, or one that every workstream's tests stand on."""
-    whose = workstream_of(path)
-    return whose == folder if whose else path.startswith(READ_BY_ALL)
+    whose, too = workstream_of(path), READS_TOO.get(folder, ())
+    return whose in (folder, *too) if whose else path in too or path.startswith(READ_BY_ALL)
 
 
 def findings_tests(changes: list, there) -> list[str]:
