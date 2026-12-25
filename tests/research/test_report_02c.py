@@ -90,6 +90,59 @@ def test_the_table_of_verdicts_that_are_not_excluded(starts, index, name, end):
     assert row[4].endswith(f"{got[end]:+.2f}") and row[5] == f"{got['students_bar']:.2f}, {got['noise_bar']:.2f}"
 
 
+# --- part B, 26 Dec 2026 -----------------------------------------------------------------------------------------------
+
+@pytest.mark.parametrize("starts, ruling", [("Ruling 1, a deal", "ruling 1: no market cap on a count from before a deal"), ("Issue 2, a count waits", "issue 2: no market cap while a count waits"),
+                                            ("Ruling 3, Carnival", "ruling 3: Carnival by the average to 7 May 2026"), ("Issue 4, transition", "issue 4: transition reports are read"),
+                                            ("Issue 5, dated ahead", "issue 5: a count dated after its filing day is not read"),
+                                            ("Issue 3, amendments", "issue 3: an amendment filed by the day replaces the first value"), ("Ruling 2, Under Armour", "ruling 2: Under Armour's class A closes")])
+def test_the_table_of_changed_rows(starts, ruling):
+    got = _file("market_caps_table_changes_run2")["put_down_to"][ruling]
+    kinds = ("another market cap", "no market cap now", "a market cap where there was none")
+    inside = sum(got.get(f"{kind}, in the test window", 0) for kind in kinds)          # market caps alone: Under Armour's dollar volume of 30 Dec 2016 is told in words
+    assert [int(cell) for cell in _rows(starts)[0][1:]] == [*(got.get(kind, 0) for kind in kinds), inside]
+
+
+def test_the_changed_rows_in_all():
+    found = _file("market_caps_table_changes_run2")
+    assert sum(one["changed"] for one in found["indexes"].values()) == 952 and "952 of 119,347" in REPORT and found["passes"]
+
+
+@pytest.mark.parametrize("name", ["rebuild", "close", "average", "filings"])
+def test_the_four_checks_passed_on_the_table_now_in_use(name):
+    assert _file(f"market_caps_check_{name}_build6_run3")["passes"]
+    from research.workstreams.phase_2 import market_caps_checks as checks
+
+    assert {index: one["sha256"] for index, one in _file("feature_tables")["sic_codes"].items()} == checks.SIXTH_BUILD
+
+
+@pytest.mark.parametrize("starts, label", [("Every month", "every month"), ("In the test window", "in the test window")])
+def test_the_table_of_covers_beside_their_own_balance_sheets(starts, label):
+    got = _file("market_caps_cover_beside")["found"]["member_months"]["every index"][label]
+    want = [got[name] for name in ("on_a_cover_count", "compared", "over_5_percent", "over_10_percent", "over_25_percent")]
+    assert [int(cell.replace(",", "")) for cell in _rows(starts)[0][1:]] == want
+
+
+def test_which_looks_right():
+    from research.workstreams.phase_2 import market_caps_cover_list as cover_list
+
+    rows = cover_list.made()
+    for side, starts in (("cover", "The cover |"), ("balance sheet", "The balance sheet |"), ("cannot say", "Cannot be said yet |")):
+        some = [row for row in rows if row["looks_right"] == side]
+        want = [len({(row["index"], row["key"]) for row in some}), sum(row["months"] for row in some), sum(row["in_the_test_window"] for row in some)]
+        assert [int(cell.replace(",", "")) for cell in _rows(starts)[0][1:]] == want
+
+
+@pytest.mark.parametrize("key", ["GNW", "DLTR", "GRMN", "GME", "RGEN"])
+def test_the_names_that_wait_for_a_ruling(key):
+    from research.workstreams.phase_2 import market_caps_cover_list as cover_list
+
+    some = [row for row in cover_list.made() if row["key"] == key and row["looks_right"] != "cover"]
+    row = next(cells for cells in _rows(key) if len(cells) == 7)
+    assert [int(row[2]), int(row[3])] == [sum(one["months"] for one in some), sum(one["in_the_test_window"] for one in some)]
+    assert f"{some[0]['cover']:,}" in row[4] and all(one["accession"] in row[6] for one in some)
+
+
 def test_the_filings_needed():
     found = _file("market_caps_returns")["5_filings_needed"]
     assert found["under_armour_calls"] == 2 and all(one["accession"] in REPORT for one in found["under_armour"])

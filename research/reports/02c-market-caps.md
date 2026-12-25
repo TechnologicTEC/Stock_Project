@@ -1,4 +1,108 @@
-# The market caps: part A, measured before anything is changed
+# The market caps: what was measured, ruled, done, and is still a limit
+
+Part B, first below, was written on 26 Dec 2026, from 10:03am NZ (from the clock). Part A, after it, is as it was written on 25 Dec, before anything was changed: where the two
+differ, part B holds. Results are in `research/workstreams/phase_2/results/`; a test holds the tables of both to them. The rulings word for word: `research/HANDOFF.md` and
+`research/archive/market-caps-handoff.md`.
+
+# Part B: what was done
+
+## B.0 Bottom line
+
+- **A new universe table, the sixth build, is in use since 26 Dec 2026.** 952 of 119,347 rows changed, each put down to one ruling. 720 months lost a market cap that could not be
+  trusted and 6 gained one.
+- **It passes the four checks a table must now pass, and it is not free of wrong figures.** 76 member months of eight names are known to be wrong or out of date, 36 in the test window. A seventh build puts them
+  right in the returns session.
+- **Three more names look wrong and wait for a ruling**: Genworth, Dollar Tree and Garmin, 33 member months, all in the test window (B.4).
+- **No recorded verdict rests on `market_cap`** (Section 4 of part A). No entry and no gate was run.
+- **The returns are not put right.** That is a session of its own, and no entry runs before it.
+
+## B.1 What was ruled, and what it changed
+
+`market_caps_table_changes_run2.json`. Market cap months, both indexes:
+
+| Put down to | Another figure | Blank now | A figure where there was none | In the test window, all |
+|---|---|---|---|---|
+| Ruling 1, a deal: no market cap on a count from before one completed within 24 months of an S-4 | 0 | 634 | 0 | 556 |
+| Issue 2, a count waits: no market cap until it is accepted | 0 | 80 | 0 | 70 |
+| Ruling 3, Carnival: the quarter's average to 7 May 2026 | 118 | 6 | 0 | 100 |
+| Issue 4, transition reports are read | 43 | 0 | 6 | 49 |
+| Issue 5, dated ahead: a count dated after its filing day is not read | 34 | 0 | 0 | 27 |
+| Issue 3, amendments: used from the day they are filed | 22 | 0 | 0 | 20 |
+| Ruling 2, Under Armour: the class A closes | 8 | 0 | 0 | 8 |
+
+The 952nd row is Under Armour's dollar volume on 30 Dec 2016 (ruling E). Its 32 holds of part A, Section 2, now match the right returns, and the 12 across 8 Apr 2016 have none.
+Johnson Controls is blank through 31 Oct 2016 in what a feature is handed. A feature is also handed where each share count came from and how old it is.
+
+## B.2 The four checks
+
+| Check | Result on the table in use |
+|---|---|
+| The table is made again from the committed code | No row differs |
+| The closes beside another pull | None of 65,406 is over 0.1% off |
+| Whose filings each name has | 329 cases, six names under their own new holding company, all read |
+| The count beside the quarter's average | 460 months flagged: 437 read and right, 23 among the 76 known, none left |
+
+**Permian's 8 months on the cover count are let through, not confirmed in a filing** (ruling N). They are in B.5.
+
+## B.3 The cover count beside the same report's balance sheet (ruling L)
+
+`market_caps_cover_beside.json`. Member months on a cover count, both indexes. Nothing was changed by it.
+
+| | On a cover count | Can be compared | Over 5% apart | Over 10% | Over 25% |
+|---|---|---|---|---|---|
+| Every month | 108,651 | 69,812 | 1,720 | 1,251 | 576 |
+| In the test window | 83,379 | 53,261 | 1,372 | 1,004 | 491 |
+
+- **38,839 months cannot be compared.** In 38,525 the report has no count under the balance sheet's tag, and in 314 only an older day's.
+- **Most of the months over 10% are the balance sheet's tag at fault.** It holds the shares issued, treasury shares in it (Everest, International Paper, Citrix, Occidental), or a count filed in
+  thousands. Others are real: a deal or a sale of shares between the two days.
+- **Every name over 10%, with its months, both counts, and which looks right, is in `research/workstreams/phase_2/market_caps_cover_list.csv`**: 436 reports. A name in both
+  indexes is counted in each.
+
+| Over 10% apart: what looks right | Names | Member months | In the test window |
+|---|---|---|---|
+| The cover | 121 | 1,153 | 942 |
+| The balance sheet | 7 | 93 | 62 |
+| Cannot be said yet | 2 | 5 | 0 |
+
+- **How that was told.** By the report's own issued and treasury shares, the next whole quarter's average, and the next balance sheet, in a method committed before its run. It settled 744 months for
+  the cover. The other 507 were read by hand afterwards, each reading held to its line's figures (`market_caps_cover_read.csv`).
+- **"Looks right" is from the figures filed and not from a filing's text.** It rules nothing.
+- Of the 93 months, 60 are in ruling J already: CPAY 4, GXO 3, JBHT 3 and PCG 50.
+
+## B.4 What waits for a ruling, before the seventh build
+
+| Name | Index | Months | In the test window | The cover, and the balance sheet | What the figures say | Reports |
+|---|---|---|---|---|---|---|
+| GNW (Genworth) | S&P 400 | 3 | 3 | 594,010,907 and 506,000,000 | Aug to Oct 2020, +17%. The cover is the shares issued. The covers before and after are 505 and 506 million | 0001193125-20-210759 |
+| DLTR (Dollar Tree) | S&P 500 | 3 | 3 | 205,759,864 and 234,968,078 | Mar to May 2016, -12%. The covers before and after and the next average are 235 to 236 million | 0000935703-16-000127 |
+| GRMN (Garmin) | S&P 500 | 27 | 27 | 208,077,418, later 198,077,418, and 187.5 to 190.3 million, filed in thousands | 27 months of Jan 2016 to Jun 2019, +4% to +10% once the thousands are out. The cover is the shares issued | 0001615774-15-003047, 0001615774-16-004243, 0001615774-17-000765, 0001615774-17-002050, 0001615774-17-004027, 0001615774-17-006096, 0001615774-18-001344, 0001615774-19-002739, 0001615774-19-006777 |
+| GME (GameStop) | S&P 400 | 3 | 0 | 504,500,990 and 449,100,000 | Sep to Nov 2026, +12%. Nothing later is on disk to tell by | 0001326380-26-000055 |
+| RGEN (Repligen) | S&P 400 | 2 | 0 | 63,923,738 and 56,692,755 | Oct and Nov 2026, +13%. A completed deal was reported between the two days; nothing later is on disk | 0001628280-26-068562 |
+
+- **Garmin is listed only because its balance sheet is filed in thousands.** With that out it is under 10% in all 27 months, which ruling L calls a known limit. 23 of the 27 have a market cap in use. Ten more
+  months to Jan 2020 use a cover of the same 198,077,418 shares and are not listed, being under 10%, so any ruling on it should cover all 33.
+
+## B.5 The filing that would settle Permian's 8 months (ruling N)
+
+| Months | The cover in use | Its report, not on disk |
+|---|---|---|
+| Sep and Oct 2023 | 565,955,410 | 10-Q of 3 Aug 2023, 0001658566-23-000079 |
+| May to Jul 2024 | 769,949,894 | 10-Q of 8 May 2024, 0001658566-24-000053 |
+| Aug to Oct 2024 | 802,536,888 | 10-Q of 7 Aug 2024, 0001658566-24-000080 |
+
+The question for each: does the cover count both classes of share, and the quarter's average class A alone? None of the three has a balance sheet count under the tag, so B.3 cannot tell.
+
+## B.6 What is still a limit
+
+- The 76 months, until the seventh build. Caesars' one month stays as it is by ruling J.
+- A cover under 10% from its balance sheet, and the 38,839 months with nothing to compare.
+- A deal with no S-4 leaves the old count in use (Alcoa, 2024). Pinnacle's two months of 2026 stand on a count from before its deal, whose S-4 was not seen.
+- Issues 9 to 11 of the review: a split's factor is not exact (71 months, by at most 0.017%); a count filed on the as-of day is used even after the close (1,210 months); and a cover can be copied from a
+  year before (Cardinal Health, one quarter).
+- In all, 3,426 of the 117,901 months with a price have no market cap, 2.9% (`market_caps_table_facts.json`). A blank is not a small company.
+
+# Part A: measured before anything is changed
 
 Written on 25 Dec 2026, from 9:15pm NZ (from the clock), on branch `lead/market-caps-review`. It answers the five questions put after the red
 team's review (`research/reviews/market_caps_review.md`). Each method was committed before its result. No table, price, list or rule is
