@@ -33,7 +33,14 @@ Work on this branch in this worktree, with `RESEARCH_DATA_ROOT` set to the main 
 **Results of the last run** (from commit `5cd34e5`): `market_caps_check_<name>_build6_run3.json` and `market_caps_table_changes_run2.json`, which differs from the first run only in Under Armour's cell of 30 Dec 2016, now allowed.
 Beside the average: 460 flagged, 437 let through as read, 23 of the 76 known months, none left. The check lists all 76 under "known to be wrong, for the seventh build" on the sixth build alone, told by its hashes
 (`market_caps_known_wrong.csv`). On any other table each must hold what ruling J names, or it fails; CZR's month stays as it is. If PG&E's filing says otherwise than ruling J expects, that file's rows change by a ruling.
-**One reading, for the owner to strike**: Permian's 8 other flagged months, on the cover, are let through as right. That is shown by the run of its counts and not by a filing's text; each row says so.
+**Permian's 8 other flagged months**, on the cover, are let through on the run of its counts and not on a filing's text. Ruling N, next, keeps them so on this branch. Their three rows in `market_caps_average_read.csv` are marked.
+
+### Ruling N, word for word (the owner, 26 Dec 2026)
+
+> N. Permian's 8 months on the cover count stay let through for this branch, marked "not confirmed in a filing". They go on ruling L's list for the returns session, with the filing that would settle them.
+
+The months are Sep and Oct 2023, May to Jul 2024 and Aug to Oct 2024. What would settle each is the text of the report whose cover is used: 10-Q of 3 Aug 2023 (0001658566-23-000079), of 8 May 2024
+(0001658566-24-000053) and of 7 Aug 2024 (0001658566-24-000080). None of the three texts is on disk: 3 calls at SEC, in the returns session, after a dry run.
 
 ### Rulings I to M, word for word (the owner, 26 Dec 2026). They answer the eight names below by way A
 

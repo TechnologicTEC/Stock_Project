@@ -275,6 +275,13 @@ def test_the_list_of_known_months_is_the_owners_76():
     assert not [one for one in rows for row in read if (one["index"], one["key"]) == (row["index"], row["key"]) and one["first_as_of"] <= row["last_as_of"] and row["first_as_of"] <= one["last_as_of"]]
 
 
+def test_permians_eight_months_on_the_cover_are_marked_as_not_confirmed_in_a_filing():
+    """Ruling N: they stay let through on this branch, and no other month carries the mark."""
+    marked = [row for row in checks.read_rows(checks.AVERAGE_READ, checks.AVERAGE_FIELDS) if "not confirmed in a filing" in row["cause"]]
+    assert [(row["key"], row["first_as_of"], row["months"]) for row in marked] == [("PR", "2023-09-29", "2"), ("PR", "2024-05-31", "3"), ("PR", "2024-08-30", "3")]
+    assert [row["accession"] for row in marked] == ["0001658566-23-000079", "0001658566-24-000053", "0001658566-24-000080"]
+
+
 # --- ruling E, and ruling M ------------------------------------------------------------------------------------------
 
 def test_ruling_e_lets_under_armours_dollar_volume_move_on_30_dec_2016_and_nothing_more():
