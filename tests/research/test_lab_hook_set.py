@@ -43,6 +43,8 @@ def _short(changes, before=None, after=None) -> bool:
     [("M", "research/workstreams/ws_06/LOG.md")],
     [("A", "research/workstreams/ws_06/literature/a-paper.md"), ("M", "research/LOG.md"), ("M", "research/CHANGELOG.md")],
     [("A", "research/requests/ws_06_volume.md"), ("M", "research/findings/ws_06.md"), ("M", "research/literature/ws-06-price.md")],
+    # a red team's result files (the owner, 25 Dec 2026)
+    [("A", "research/reviews/ws_02/results/compare_sp500.json"), ("A", "research/reviews/ws_02/results/compare_sp500.md")],
 ])
 def test_run_files_and_notes_run_the_short_set(changes):
     assert _short(changes)
@@ -56,6 +58,14 @@ def test_run_files_and_notes_run_the_short_set(changes):
     [("M", f"{RESULTS}.json")],                                                       # a report is never changed
     [("D", f"{RESULTS}.json")],
     [("A", "research/workstreams/ws_06/table.csv")],
+    # a red team's code, wherever it is, and a result of its own that is changed or gone
+    [("A", "research/reviews/ws_02/compare.py")], [("M", "research/reviews/ws_02/compare.py")],
+    [("A", "research/reviews/ws_02/results/compare.py")],
+    [("A", "research/reviews/ws_02/results/compare_sp500.json"), ("A", "research/reviews/ws_02/compare.py")],
+    [("M", "research/reviews/ws_02/results/compare_sp500.json")], [("D", "research/reviews/ws_02/results/compare_sp500.json")],
+    [("A", "research/reviews/ws_02/results/table.csv")], [("A", "research/reviews/ws_02/results/deep/x.json")],
+    [("A", "research/reviews/ws_02/claim_ledger.json")],                              # not in the results folder
+    [("A", "research/reviews/filed_figures/results/words.json")],                     # the lead's review, no workstream's
     [("M", "engine/screener.py")], [("M", "requirements.txt")], [("M", "pytest.ini")], [("M", "README.md")],
     [("M", "research/RULES.md")], [("M", "research/PROGRAM.md")], [("M", ".claude/skills/evaluate-factor/SKILL.md")],
     [("M", "research/registry/phase-1.yaml")], [("M", "research/registry/ws-00.yaml")],
@@ -152,6 +162,7 @@ def test_a_findings_report_its_words_and_the_notes_it_copies_from_run_its_own_te
 def test_a_result_recorded_and_a_run_files_commit_run_them_too():
     assert _picked([("M", "research/registry/ws_06.yaml")], ENTRY, RECORDED).endswith(FINDINGS)
     assert _picked([("A", f"{RESULTS}.json")]).endswith(FINDINGS)
+    assert _picked([("A", "research/reviews/ws_06/results/power_check.json")]) == " ".join((*hook_set.SHORT, FINDINGS))    # it quotes them
 
 
 def test_the_short_set_alone_where_no_workstream_with_a_findings_test_is_touched():

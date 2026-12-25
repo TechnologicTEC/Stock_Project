@@ -17,7 +17,7 @@ import yaml
 
 from research.lab import registry
 from research.lab.features import combination
-from tests.research.test_lab_registered import _git
+from tests.research.test_lab_registered import _git, _init
 
 FILE = "ws_02.yaml"
 RESULTS = "research/workstreams/ws_02/results"
@@ -45,7 +45,7 @@ def _put(root: Path, data: dict, *, commit: bool = True) -> Path:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(yaml.safe_dump(data, sort_keys=False), encoding="utf-8")
     if not (root / ".git").exists():
-        _git(root, "init", "-q")
+        _init(root)
     if commit:
         _commit(root)
     return path
@@ -194,6 +194,43 @@ def test_an_entry_registered_later_is_left_out_of_the_combination(tmp_path):
 
     later["questions"][3]["combines"].append("WS02-FOUR")
     assert any("WS02-FOUR joined the list after its first commit" in one for one in registry.check_file(_put(tmp_path, later)))
+
+
+# --- brought by an unfinished merge (the owner, 25 Dec 2026; test_lab_registry.py has the reports') ----------------------------------
+
+def _brought(root: Path, *versions: dict) -> Path:
+    """The registry file as an unfinished merge brings it: the other branch committed these versions of it, one after another."""
+    (root / "README.md").parent.mkdir(parents=True, exist_ok=True)
+    _init(root)
+    (root / "README.md").write_text("one\n", encoding="utf-8")
+    _commit(root)
+    own = _git(root, "symbolic-ref", "--short", "HEAD")
+    _git(root, "checkout", "-q", "-b", "other")
+    for version in versions:
+        path = _put(root, version)
+    _git(root, "checkout", "-q", own)
+    _commit(root)
+    _git(root, "merge", "-q", "--no-commit", "--no-ff", "other")
+    assert (root / ".git" / "MERGE_HEAD").is_file() and path.is_file()
+    return path
+
+
+def test_a_member_taken_out_on_the_branch_being_merged_in_is_no_problem(tmp_path):
+    path = _brought(tmp_path, _good(), _without_three())
+    assert registry.check_file(path) == []
+
+    (tmp_path / ".git" / "MERGE_HEAD").unlink()                  # the control: no merge, so nothing says what was first registered
+    assert any("takes out WS02-THREE, which was not in it" in one for one in registry.check_file(path))
+
+
+@pytest.mark.parametrize("first, now, said", [
+    (_changed(_good(), definition="other words"), _good(), "definition has changed since the commit that first added it"),
+    (_good(), _changed(_good(), combines=["WS02-ONE", "WS02-TWO"]), "WS02-THREE has left the list with no dated line"),
+    (_data(_entry("ONE", 1)), _good(), "WS02-ONE was registered in an earlier commit")])
+def test_what_is_wrong_on_the_branch_being_merged_in_is_named_before_the_merge_is_a_commit(tmp_path, first, now, said):
+    problems = registry.check_file(_brought(tmp_path, first, now))
+
+    assert any(said in one for one in problems), problems
 
 
 # --- the first run ends it -----------------------------------------------------------------------------------------

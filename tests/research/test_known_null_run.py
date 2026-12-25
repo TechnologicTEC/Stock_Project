@@ -116,8 +116,7 @@ def test_the_run_is_the_skills_step_6_and_passes_nothing_the_harness_takes_from_
 # The script is run ONCE on the real returns, so what it does with a report is tried here first, on a report the harness
 # makes under "new_feature" from a made-up registry (the world and the registry of test_lab_harness_registry.py).
 
-from tests.research.test_lab_harness_registry import _config, _noise, _small_noise, folder, written_by_evaluate  # noqa: E402, F401  (the two fixtures)
-from tests.research.test_lab_harness import VALIDATION  # noqa: E402
+from tests.research.test_lab_harness_registry import _config, _noise, _small_noise, _the_run, folder, written_by_evaluate  # noqa: E402, F401  (the two fixtures)
 
 
 class _Settings:
@@ -129,7 +128,7 @@ def test_the_summary_of_a_report_holds_its_verdict_and_can_be_written_as_json(sc
 
     from research.lab import harness
 
-    report = harness.evaluate(_noise("P1-NULL"), _config(VALIDATION, folder))                # the four holds (6.2)
+    report = _the_run(folder, "P1-NULL")                          # the four holds (6.2)
     files = written_by_evaluate(report, folder)                   # since 20 Dec 2026 evaluate writes a new feature's report (2a)
 
     got = script.summary(report, _Settings(), 12.34, files)

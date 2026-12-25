@@ -2,6 +2,7 @@
 the lab's two ready-made tables as it shapes them. No price of the lab's and no return is read."""
 from __future__ import annotations
 
+import copy
 from datetime import date
 
 import numpy as np
@@ -43,11 +44,32 @@ def table_of_spy(closes: pd.Series) -> pd.DataFrame:
     return pd.DataFrame({"date": pd.Series(list(closes.index), dtype="object"), "close": closes.to_numpy(dtype="float64")})
 
 
+class _FromFiles:
+    """The lab's own loader (loader.Lab) on these closes, each name's written as its price files. A name with the same closes is
+    written, read and handed over by the loader ONCE IN A PROCESS, and what it handed over is kept: the twelve features are
+    each tested on the same few made-up markets (25 Dec 2026, the faster hook). Each caller gets a copy of its own, so nothing
+    one test does to a name can be seen by another."""
+    _kept: dict[tuple, loader.Handed] = {}       # {(the name, its closes, the day it is scored on): what the loader handed over}
+
+    def __init__(self, tmp_path, closes: dict):
+        self.closes, self.first = closes, tmp_path / "first"
+        self.first.mkdir(parents=True, exist_ok=True)
+        self.lab = loader.Lab(_files(tmp_path), today={}, earlier={}, carried=set(), facts_of=lambda cik: None, profile_of=lambda key, cik: None)
+
+    def name(self, key, as_of, entry):
+        held = self.closes.get(key)
+        if held is None:                         # a name with no price file: the loader is asked each time
+            return self.lab.name(key, as_of, entry)
+        of = (key, tuple(held.items()), as_of, entry)
+        if of not in self._kept:
+            _three_files(self.first, key, [(day.isoformat(), value, value, value) for day, value in held.items()])
+            self._kept[of] = self.lab.name(key, as_of, entry)
+        return copy.deepcopy(self._kept[of])
+
+
 def view(tmp_path, closes: dict, *, spy: pd.Series | None = None, codes=None, members: list | None = None) -> interface.View:
     """The view of the scoring day over these closes. `codes`: {key: four-digit code}, or a frame as the lab shapes it."""
-    for key, held in closes.items():
-        _three_files(tmp_path / "first", key, [(day.isoformat(), value, value, value) for day, value in held.items()])
-    source = loader.Lab(_files(tmp_path), today={}, earlier={}, carried=set(), facts_of=lambda cik: None, profile_of=lambda key, cik: None)
+    source = _FromFiles(tmp_path, closes)
     tables = {}
     if spy is not None:
         tables["spy_closes"] = table_of_spy(spy)
