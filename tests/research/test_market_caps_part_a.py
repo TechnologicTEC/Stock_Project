@@ -14,6 +14,7 @@ import pytest
 from research.workstreams.phase_2 import market_caps_deals as deals
 from research.workstreams.phase_2 import market_caps_ic_bound as bound
 from research.workstreams.phase_2 import market_caps_returns as back
+from research.workstreams.phase_2 import market_caps_returns_more as more
 
 
 def d(text):
@@ -147,6 +148,39 @@ def test_a_worker_stays_off_the_network_after_it_has_started():
             "    print(type(exc).__name__)\n")
     got = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, cwd=Path(__file__).resolve().parents[2])
     assert got.stdout.strip().splitlines()[-1:] == ["DryRunCallError"], got.stderr[-500:]
+
+
+# --- a step one series carries and another does not ---------------------------------------------------------------
+
+def _series(values):
+    import pandas as pd
+
+    return pd.Series(values, index=[date.fromordinal(d("2019-05-01").toordinal() + n) for n in range(len(values))])
+
+
+def test_the_steps_run_inside_a_stretch_and_across_a_join_a_return_crosses_and_not_across_a_cut():
+    one, two = _series([10.0, 11.0]), _series([1.0, 1.0, 100.0, 50.0])[2:]
+    joined = [{"closes": one, "ends": "joins the next", "link": 1.02}, {"closes": two, "ends": "", "link": None}]
+    cut = [{"closes": one, "ends": "no return across", "link": None}, {"closes": two, "ends": "", "link": None}]
+    assert {day: round(step, 4) for day, (_, step) in more.steps_of(joined).items()} == {d("2019-05-02"): 1.1, d("2019-05-03"): 1.02, d("2019-05-04"): 0.5}
+    assert set(more.steps_of(cut)) == {d("2019-05-02"), d("2019-05-04")}
+
+
+def test_two_keys_with_one_companys_bars_and_the_day_they_differ():
+    days = [date.fromordinal(d("2019-05-01").toordinal() + n) for n in range(30)]
+    raw = {day: 30.0 for day in days}
+    steps = {day: (before, 1.0) for before, day in zip(days, days[1:])}
+    wrong = {**steps, days[20]: (days[19], 2.49)}
+    assert more.same_bars(raw, dict(raw)) == days
+    assert more.same_bars(raw, {day: 31.0 for day in days}) == []
+    assert more.same_bars({day: 30.0 for day in days[:19]}, raw) == []           # 19 days are too few
+    assert [one["day"] for one in more.apart(wrong, steps, days)] == [days[20]]
+    assert more.apart(steps, steps, days) == []
+
+
+@pytest.mark.parametrize("step, middle, big", [(0.70, 1.0, True), (0.95, 1.0, False), (0.86, 0.95, False), (0.85, 0.95, True), (2.49, 1.0, True), (1.08, 1.0, False)])
+def test_a_move_is_measured_against_the_middle_move_of_the_day(step, middle, big):
+    assert more.big_against(step, middle) is big
 
 
 # --- the bound on a mean IC --------------------------------------------------------------------------------------

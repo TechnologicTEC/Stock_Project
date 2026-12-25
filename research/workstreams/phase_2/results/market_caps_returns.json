@@ -1,0 +1,2958 @@
+{
+  "what_it_is": "\nTHE RETURNS BEHIND THREE FINDINGS OF THE MARKET CAP REVIEW, and whether any other name has a split missing in the same way (25 Dec 2026).\nWritten and committed before it is run. NOTHING IS CHANGED: no price, list or table. No call is made and no feature is read.\n\nRETURNS ARE READ HERE, through the lab's own door, for members of the index and for the purpose \"existing_score\", as Phase 1's checks of the\nprice series read them. None is entered after May 2024. No IC is made.\n\n1. UNDER ARMOUR (UAA). What the review found: from 8 Apr to 6 Dec 2016 the lab's file for the key looks like the class C share, and from 7 Dec\n   2016 like class A. The other file on disk (asked as UA) is the other way round.\n   THE RIGHT RETURN, if the key is class A throughout, reads class A's closes: the file asked as UA to 6 Dec 2016 and the lab's own file from\n   7 Dec, one share for one across that night. The cut the lab already has on 8 Apr 2016 (the class C shares were handed out) stays, so a hold\n   over that day has no return either way.\n   TOUCHED is every member hold, of 21, 63, 126 and 252 trading days, that has a day from 8 Apr to 6 Dec 2016 in it. Both returns are given.\n   WHAT THE RIGHT ONE RESTS ON is given with it: how the two files stand on the days they share; the closes either side of the night, read\n   straight and crosswise; the trading symbols in the company's own data files on disk; the lab's list of index changes; Alpaca's typed list. No\n   filing on disk names the change of symbol, so THE RIGHT RETURN IS NOT YET RULED: it is what the prices say.\n2. ARCONIC. Its one-for-three reverse split took effect on 6 Oct 2016 (8-K of 7 Oct 2016, split_list_rulings.csv), under the key AA. Every member\n   hold of AA over that day is set beside a return built from the closes as traded, the filing's 1/3 and the dividends on Alpaca's list\n   (research.lab.event_returns.total_return), which does not read the adjusted series. The key ARNC begins on 1 Nov 2016: does any of its own\n   days come before the split?\n3. CALATLANTIC. Its one-for-five reverse split took effect on 1 Oct 2015. The first day of its own bars, and the first entry of a member month,\n   say whether any hold spans it.\n   A return is called DIFFERENT where the two are over 0.05 percentage points apart (closes are kept to the cent).\n\n4. ANY OTHER NAME, three ways, each over every key of both indexes. Arconic and CalAtlantic must be found by 4b, and Under Armour by 4c, or the\n   way is said not to work.\n   4a. In the price series (a return would be wrong). Every day inside a stretch, or across a join a return crosses, from January 2016 to May 2024,\n       on which the fully adjusted series moves by 1.4 times or more, either way. Each is held to the company's share counts on both sides\n       (research.lab.split_lists.before_and_after and verdict, as Phase 1 did): a count that FOLLOWS the price step is a split the series\n       lacks. The others are real moves, or have no counts and are listed.\n   4b. In the share counts (a market cap would be wrong). A quarter's or a year's average number of shares that a later report files again at a\n       split's ratio (within 1% of 1.5, 2, 3, 4, 5, 6, 7, 8, 10, 15, 20, 25, 30, 40 or 50 to one, either way) shows a split between the two\n       filings. Where the key's own list holds none of that size in that time, a member month is TOUCHED if its count in use was filed on\n       or before the last filing on the old basis and its as-of day is on or after the first on the new.\n   4c. Two files that change places, as Under Armour's do: a key with two price files, or two answers, that share days, where one is the lower of\n       the two before some day and the higher after it, on 95% of at least 20 days on each side, with a median gap of 2% or more on each.\n\n5. THE FILINGS that would settle Under Armour's symbols and Carnival's share count, from SEC's filing lists on disk, with which are on disk\n   already. One call a filing. Under Armour: its 8-Ks of 1 Nov to 31 Dec 2016 and the first 10-K after. Carnival: every 10-K and 10-Q whose cover\n   count is in use in a member month, and the 8-K of 7 May 2026 (item 2.01).\n\nSTARTED TWICE. The first start was stopped after ten minutes with nothing printed and nothing written: it read a name's split list from disk again for\nevery member month. Since then the companies' files are read once, by four workers. No rule above changed.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.market_caps_returns\n",
+  "run": {
+    "repo_commit": "d4c4a68f035a846e217d4a6eac3b5914bd6e07a5",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "1_under_armour": {
+    "member_holds_touched": 44,
+    "by_hold_and_what": {
+      "21": {
+        "no return either way: it holds 8 Apr 2016": 1,
+        "it ends before the change": 7,
+        "it holds the night of 6 to 7 Dec 2016": 1
+      },
+      "63": {
+        "no return either way: it holds 8 Apr 2016": 3,
+        "it ends before the change": 5,
+        "it holds the night of 6 to 7 Dec 2016": 3
+      },
+      "126": {
+        "no return either way: it holds 8 Apr 2016": 4,
+        "it ends before the change": 2,
+        "it holds the night of 6 to 7 Dec 2016": 6
+      },
+      "252": {
+        "no return either way: it holds 8 Apr 2016": 4,
+        "it holds the night of 6 to 7 Dec 2016": 8
+      }
+    },
+    "different": 32,
+    "largest_lab_less_right": {
+      "21": 20.5009,
+      "63": 13.7611,
+      "126": 13.9189,
+      "252": 9.0253
+    },
+    "holds": [
+      {
+        "index": "sp500",
+        "month": "2016-01",
+        "as_of": "2015-12-31",
+        "entry": "2016-01-04",
+        "exit": "2016-07-05",
+        "hold": 126,
+        "lab_pct": null,
+        "right_pct": null,
+        "lab_less_right": null,
+        "what": "no return either way: it holds 8 Apr 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-01",
+        "as_of": "2015-12-31",
+        "entry": "2016-01-04",
+        "exit": "2017-01-03",
+        "hold": 252,
+        "lab_pct": null,
+        "right_pct": null,
+        "lab_less_right": null,
+        "what": "no return either way: it holds 8 Apr 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-02",
+        "as_of": "2016-01-29",
+        "entry": "2016-02-01",
+        "exit": "2016-05-02",
+        "hold": 63,
+        "lab_pct": null,
+        "right_pct": null,
+        "lab_less_right": null,
+        "what": "no return either way: it holds 8 Apr 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-02",
+        "as_of": "2016-01-29",
+        "entry": "2016-02-01",
+        "exit": "2016-08-01",
+        "hold": 126,
+        "lab_pct": null,
+        "right_pct": null,
+        "lab_less_right": null,
+        "what": "no return either way: it holds 8 Apr 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-02",
+        "as_of": "2016-01-29",
+        "entry": "2016-02-01",
+        "exit": "2017-01-31",
+        "hold": 252,
+        "lab_pct": null,
+        "right_pct": null,
+        "lab_less_right": null,
+        "what": "no return either way: it holds 8 Apr 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-03",
+        "as_of": "2016-02-29",
+        "entry": "2016-03-01",
+        "exit": "2016-05-31",
+        "hold": 63,
+        "lab_pct": null,
+        "right_pct": null,
+        "lab_less_right": null,
+        "what": "no return either way: it holds 8 Apr 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-03",
+        "as_of": "2016-02-29",
+        "entry": "2016-03-01",
+        "exit": "2016-08-29",
+        "hold": 126,
+        "lab_pct": null,
+        "right_pct": null,
+        "lab_less_right": null,
+        "what": "no return either way: it holds 8 Apr 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-03",
+        "as_of": "2016-02-29",
+        "entry": "2016-03-01",
+        "exit": "2017-03-01",
+        "hold": 252,
+        "lab_pct": null,
+        "right_pct": null,
+        "lab_less_right": null,
+        "what": "no return either way: it holds 8 Apr 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-04",
+        "as_of": "2016-03-31",
+        "entry": "2016-04-01",
+        "exit": "2016-05-02",
+        "hold": 21,
+        "lab_pct": null,
+        "right_pct": null,
+        "lab_less_right": null,
+        "what": "no return either way: it holds 8 Apr 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-04",
+        "as_of": "2016-03-31",
+        "entry": "2016-04-01",
+        "exit": "2016-06-30",
+        "hold": 63,
+        "lab_pct": null,
+        "right_pct": null,
+        "lab_less_right": null,
+        "what": "no return either way: it holds 8 Apr 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-04",
+        "as_of": "2016-03-31",
+        "entry": "2016-04-01",
+        "exit": "2016-09-29",
+        "hold": 126,
+        "lab_pct": null,
+        "right_pct": null,
+        "lab_less_right": null,
+        "what": "no return either way: it holds 8 Apr 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-04",
+        "as_of": "2016-03-31",
+        "entry": "2016-04-01",
+        "exit": "2017-03-31",
+        "hold": 252,
+        "lab_pct": null,
+        "right_pct": null,
+        "lab_less_right": null,
+        "what": "no return either way: it holds 8 Apr 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-05",
+        "as_of": "2016-04-29",
+        "entry": "2016-05-02",
+        "exit": "2016-06-01",
+        "hold": 21,
+        "lab_pct": -16.26520983362305,
+        "right_pct": -17.12391403749429,
+        "lab_less_right": 0.8587,
+        "what": "it ends before the change"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-05",
+        "as_of": "2016-04-29",
+        "entry": "2016-05-02",
+        "exit": "2016-08-01",
+        "hold": 63,
+        "lab_pct": -11.84504593990564,
+        "right_pct": -9.83081847279379,
+        "lab_less_right": -2.0142,
+        "what": "it ends before the change"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-05",
+        "as_of": "2016-04-29",
+        "entry": "2016-05-02",
+        "exit": "2016-10-28",
+        "hold": 126,
+        "lab_pct": -35.659299726843805,
+        "right_pct": -29.26383173296754,
+        "lab_less_right": -6.3955,
+        "what": "it ends before the change"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-05",
+        "as_of": "2016-04-29",
+        "entry": "2016-05-02",
+        "exit": "2017-05-02",
+        "hold": 252,
+        "lab_pct": -47.727837099577854,
+        "right_pct": -51.87471422039324,
+        "lab_less_right": 4.1469,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-06",
+        "as_of": "2016-05-31",
+        "entry": "2016-06-01",
+        "exit": "2016-06-30",
+        "hold": 21,
+        "lab_pct": 7.947805456702262,
+        "right_pct": 10.70344827586207,
+        "lab_less_right": -2.7556,
+        "what": "it ends before the change"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-06",
+        "as_of": "2016-05-31",
+        "entry": "2016-06-01",
+        "exit": "2016-08-30",
+        "hold": 63,
+        "lab_pct": 10.794780545670225,
+        "right_pct": 14.648275862068981,
+        "lab_less_right": -3.8535,
+        "what": "it ends before the change"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-06",
+        "as_of": "2016-05-31",
+        "entry": "2016-06-01",
+        "exit": "2016-11-29",
+        "hold": 126,
+        "lab_pct": -23.309608540925264,
+        "right_pct": -14.758620689655178,
+        "lab_less_right": -8.551,
+        "what": "it ends before the change"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-06",
+        "as_of": "2016-05-31",
+        "entry": "2016-06-01",
+        "exit": "2017-06-01",
+        "hold": 252,
+        "lab_pct": -41.518386714116254,
+        "right_pct": -45.60000000000001,
+        "lab_less_right": 4.0816,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-07",
+        "as_of": "2016-06-30",
+        "entry": "2016-07-01",
+        "exit": "2016-08-02",
+        "hold": 21,
+        "lab_pct": -6.650380021715529,
+        "right_pct": -6.0845906505070495,
+        "lab_less_right": -0.5658,
+        "what": "it ends before the change"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-07",
+        "as_of": "2016-06-30",
+        "entry": "2016-07-01",
+        "exit": "2016-09-30",
+        "hold": 63,
+        "lab_pct": -8.089033659066247,
+        "right_pct": -4.328468958694042,
+        "lab_less_right": -3.7606,
+        "what": "it ends before the change"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-07",
+        "as_of": "2016-06-30",
+        "entry": "2016-07-01",
+        "exit": "2016-12-30",
+        "hold": 126,
+        "lab_pct": -21.145494028230193,
+        "right_pct": -28.147415285678946,
+        "lab_less_right": 7.0019,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-07",
+        "as_of": "2016-06-30",
+        "entry": "2016-07-01",
+        "exit": "2017-07-03",
+        "hold": 252,
+        "lab_pct": -39.52225841476656,
+        "right_pct": -44.892406628741035,
+        "lab_less_right": 5.3701,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-08",
+        "as_of": "2016-07-29",
+        "entry": "2016-08-01",
+        "exit": "2016-08-30",
+        "hold": 21,
+        "lab_pct": 5.239436619718307,
+        "right_pct": 5.3752535496957465,
+        "lab_less_right": -0.1358,
+        "what": "it ends before the change"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-08",
+        "as_of": "2016-07-29",
+        "entry": "2016-08-01",
+        "exit": "2016-10-28",
+        "hold": 63,
+        "lab_pct": -27.014084507042256,
+        "right_pct": -21.55172413793103,
+        "lab_less_right": -5.4624,
+        "what": "it ends before the change"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-08",
+        "as_of": "2016-07-29",
+        "entry": "2016-08-01",
+        "exit": "2017-01-31",
+        "hold": 126,
+        "lab_pct": -39.464788732394375,
+        "right_pct": -45.512170385395535,
+        "lab_less_right": 6.0474,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-08",
+        "as_of": "2016-07-29",
+        "entry": "2016-08-01",
+        "exit": "2017-08-01",
+        "hold": 252,
+        "lab_pct": -48.45070422535211,
+        "right_pct": -53.60040567951319,
+        "lab_less_right": 5.1497,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-09",
+        "as_of": "2016-08-31",
+        "entry": "2016-09-01",
+        "exit": "2016-10-03",
+        "hold": 21,
+        "lab_pct": -4.621848739495816,
+        "right_pct": -2.8176100628930723,
+        "lab_less_right": -1.8042,
+        "what": "it ends before the change"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-09",
+        "as_of": "2016-08-31",
+        "entry": "2016-09-01",
+        "exit": "2016-12-01",
+        "hold": 63,
+        "lab_pct": -29.41176470588236,
+        "right_pct": -23.345911949685537,
+        "lab_less_right": -6.0659,
+        "what": "it ends before the change"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-09",
+        "as_of": "2016-08-31",
+        "entry": "2016-09-01",
+        "exit": "2017-03-06",
+        "hold": 126,
+        "lab_pct": -43.8375350140056,
+        "right_pct": -49.55974842767294,
+        "lab_less_right": 5.7222,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-09",
+        "as_of": "2016-08-31",
+        "entry": "2016-09-01",
+        "exit": "2017-09-01",
+        "hold": 252,
+        "lab_pct": -54.14565826330533,
+        "right_pct": -58.81761006289308,
+        "lab_less_right": 4.672,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-10",
+        "as_of": "2016-09-30",
+        "entry": "2016-10-03",
+        "exit": "2016-11-01",
+        "hold": 21,
+        "lab_pct": -25.080763582966213,
+        "right_pct": -20.994046078177586,
+        "lab_less_right": -4.0867,
+        "what": "it ends before the change"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-10",
+        "as_of": "2016-09-30",
+        "entry": "2016-10-03",
+        "exit": "2017-01-03",
+        "hold": 63,
+        "lab_pct": -12.276064610866367,
+        "right_pct": -22.67667615842609,
+        "lab_less_right": 10.4006,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-10",
+        "as_of": "2016-09-30",
+        "entry": "2016-10-03",
+        "exit": "2017-04-04",
+        "hold": 126,
+        "lab_pct": -43.28928046989721,
+        "right_pct": -50.01294330830961,
+        "lab_less_right": 6.7237,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-10",
+        "as_of": "2016-09-30",
+        "entry": "2016-10-03",
+        "exit": "2017-10-03",
+        "hold": 252,
+        "lab_pct": -50.92511013215859,
+        "right_pct": -56.74346362930365,
+        "lab_less_right": 5.8184,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-11",
+        "as_of": "2016-10-31",
+        "entry": "2016-11-01",
+        "exit": "2016-12-01",
+        "hold": 21,
+        "lab_pct": -1.215209721677779,
+        "right_pct": -0.163826998689387,
+        "lab_less_right": -1.0514,
+        "what": "it ends before the change"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-11",
+        "as_of": "2016-10-31",
+        "entry": "2016-11-01",
+        "exit": "2017-02-02",
+        "hold": 63,
+        "lab_pct": -19.051352410819298,
+        "right_pct": -32.33944954128442,
+        "lab_less_right": 13.2881,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-11",
+        "as_of": "2016-10-31",
+        "entry": "2016-11-01",
+        "exit": "2017-05-04",
+        "hold": 126,
+        "lab_pct": -19.952959623676993,
+        "right_pct": -33.09305373525557,
+        "lab_less_right": 13.1401,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-11",
+        "as_of": "2016-10-31",
+        "entry": "2016-11-01",
+        "exit": "2017-11-01",
+        "hold": 252,
+        "lab_pct": -52.76362210897687,
+        "right_pct": -60.51769331585846,
+        "lab_less_right": 7.7541,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-12",
+        "as_of": "2016-11-30",
+        "entry": "2016-12-01",
+        "exit": "2017-01-03",
+        "hold": 21,
+        "lab_pct": 18.53174603174603,
+        "right_pct": -1.9691499835904014,
+        "lab_less_right": 20.5009,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-12",
+        "as_of": "2016-11-30",
+        "entry": "2016-12-01",
+        "exit": "2017-03-06",
+        "hold": 63,
+        "lab_pct": -20.43650793650793,
+        "right_pct": -34.197571381686885,
+        "lab_less_right": 13.7611,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-12",
+        "as_of": "2016-11-30",
+        "entry": "2016-12-01",
+        "exit": "2017-06-05",
+        "hold": 126,
+        "lab_pct": -19.523809523809522,
+        "right_pct": -33.442730554643894,
+        "lab_less_right": 13.9189,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      },
+      {
+        "index": "sp500",
+        "month": "2016-12",
+        "as_of": "2016-11-30",
+        "entry": "2016-12-01",
+        "exit": "2017-12-01",
+        "hold": 252,
+        "lab_pct": -47.817460317460316,
+        "right_pct": -56.8427961929767,
+        "lab_less_right": 9.0253,
+        "what": "it holds the night of 6 to 7 Dec 2016"
+      }
+    ],
+    "what_the_right_one_rests_on": {
+      "closes_as_traded": {
+        "the_day_before": "2016-12-06",
+        "the_day": "2016-12-07",
+        "asked_as_UA": [
+          30.94,
+          27.03
+        ],
+        "the_labs_file": [
+          25.41,
+          32.27
+        ]
+      },
+      "step_read_straight": {
+        "asked_as_UA": -0.12637362637362637,
+        "the_labs_file": 0.26997245179063367
+      },
+      "step_read_crosswise": {
+        "the_dearer": 0.042986425339366585,
+        "the_cheaper": 0.06375442739079107
+      },
+      "days_the_labs_file_is_the_lower": {
+        "8 Apr to 6 Dec 2016": [
+          166,
+          169
+        ],
+        "7 Dec 2016 to 31 Dec 2017": [
+          0,
+          268
+        ]
+      },
+      "adjusted_closes_equal_the_closes_as_traded": {
+        "asked_as_UA": true,
+        "the_labs_file": true
+      },
+      "trading_symbols_in_the_companys_data_files": {
+        "0001336917-15-000050_ua-20150930.xml.gz": [
+          "UA"
+        ],
+        "0001336917-16-000077_ua-20160331.xml.gz": [
+          "UA"
+        ],
+        "0001336917-19-000011_ua-20181231_htm.xml.gz": [],
+        "0001336917-19-000037_ua-20190331_htm.xml.gz": [
+          "UA"
+        ],
+        "0001336917-22-000010_ua-20211231_htm.xml.gz": [
+          "UAA",
+          "UA"
+        ],
+        "0001336917-24-000024_ua-20231231_htm.xml.gz": [
+          "UAA",
+          "UA"
+        ]
+      },
+      "the_labs_list_of_index_changes": [
+        "sp500,UA,UAA,2014-05-01,added,\"The S&P 500 log adds UA 'Under Armour' on 2014-05-01, adds UA.C 'Under Armour (Class C)' on 2016-04-08, and on 2022-06-21 removes UA 'Under Armour (Class C)' and UAA 'Under Armour (Class A)'. So the 2014 share is the class A share, which left as UAA. Both tickers are CIK 0001336917 in SEC's lists\"",
+        "sp500,UA-C,UA,2016-04-08,added,\"Same rows: the class C share added on 2016-04-08 as UA.C is the 'Under Armour (Class C)' removed on 2022-06-21 as UA\""
+      ],
+      "alpacas_typed_list": []
+    }
+  },
+  "2_arconic": {
+    "holds_of_AA_over_the_split": [
+      {
+        "index": "sp500",
+        "month": "2016-01",
+        "entry": "2016-01-04",
+        "exit": "2017-01-03",
+        "hold": 252,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-02",
+        "entry": "2016-02-01",
+        "exit": "2017-01-31",
+        "hold": 252,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-03",
+        "entry": "2016-03-01",
+        "exit": "2017-03-01",
+        "hold": 252,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-04",
+        "entry": "2016-04-01",
+        "exit": "2017-03-31",
+        "hold": 252,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-05",
+        "entry": "2016-05-02",
+        "exit": "2016-10-28",
+        "hold": 126,
+        "lab_pct": -13.215288274670712,
+        "from_events_pct": -13.213434487455045,
+        "why_none": null,
+        "lab_less_right": -0.0019
+      },
+      {
+        "index": "sp500",
+        "month": "2016-05",
+        "entry": "2016-05-02",
+        "exit": "2017-05-02",
+        "hold": 252,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-06",
+        "entry": "2016-06-01",
+        "exit": "2016-11-29",
+        "hold": 126,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-06",
+        "entry": "2016-06-01",
+        "exit": "2017-06-01",
+        "hold": 252,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-07",
+        "entry": "2016-07-01",
+        "exit": "2016-12-30",
+        "hold": 126,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-07",
+        "entry": "2016-07-01",
+        "exit": "2017-07-03",
+        "hold": 252,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-08",
+        "entry": "2016-08-01",
+        "exit": "2016-10-28",
+        "hold": 63,
+        "lab_pct": -9.410571396371026,
+        "from_events_pct": -9.415118209925533,
+        "why_none": null,
+        "lab_less_right": 0.0045
+      },
+      {
+        "index": "sp500",
+        "month": "2016-08",
+        "entry": "2016-08-01",
+        "exit": "2017-01-31",
+        "hold": 126,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-08",
+        "entry": "2016-08-01",
+        "exit": "2017-08-01",
+        "hold": 252,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-09",
+        "entry": "2016-09-01",
+        "exit": "2016-12-01",
+        "hold": 63,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-09",
+        "entry": "2016-09-01",
+        "exit": "2017-03-06",
+        "hold": 126,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-09",
+        "entry": "2016-09-01",
+        "exit": "2017-09-01",
+        "hold": 252,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-10",
+        "entry": "2016-10-03",
+        "exit": "2016-11-01",
+        "hold": 21,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-10",
+        "entry": "2016-10-03",
+        "exit": "2017-01-03",
+        "hold": 63,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-10",
+        "entry": "2016-10-03",
+        "exit": "2017-04-04",
+        "hold": 126,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      },
+      {
+        "index": "sp500",
+        "month": "2016-10",
+        "entry": "2016-10-03",
+        "exit": "2017-10-03",
+        "hold": 252,
+        "lab_pct": null,
+        "from_events_pct": null,
+        "why_none": "the hold contains a join that is ruled to carry no return: the ticker passed to a company the member handed out; the bars that follow are that company's and the member trades on under another key",
+        "lab_less_right": null
+      }
+    ],
+    "with_a_return": 2,
+    "different": 0,
+    "dividends_of_AA_in_2016": [
+      [
+        "2016-02-03",
+        0.03
+      ],
+      [
+        "2016-05-04",
+        0.03
+      ],
+      [
+        "2016-08-03",
+        0.03
+      ],
+      [
+        "2016-11-08",
+        0.09
+      ]
+    ],
+    "closes_as_traded_over_the_split": [
+      [
+        "2016-10-04",
+        10.2
+      ],
+      [
+        "2016-10-05",
+        10.4
+      ],
+      [
+        "2016-10-06",
+        31.78
+      ],
+      [
+        "2016-10-07",
+        31.37
+      ]
+    ],
+    "ARNC_first_own_bar": "2016-11-01",
+    "ARNC_first_member_entry": "2016-12-01"
+  },
+  "3_calatlantic": {
+    "split": "2015-10-01",
+    "first_own_bar": "2016-01-04",
+    "first_member_entry": "2016-01-04",
+    "holds_over_the_split": 0
+  },
+  "4a_in_the_price_series": {
+    "steps_of_1.4_times_or_more": 584,
+    "by_what_the_counts_say": {
+      "neither": 33,
+      "does not follow": 484,
+      "no counts": 59,
+      "follows": 3,
+      "the sources disagree": 5
+    },
+    "the_count_follows": [
+      {
+        "key": "ARWR",
+        "day": "2016-11-09",
+        "the_day_before": "2016-11-08",
+        "adjusted_step": 0.6874,
+        "closes_as_traded": [
+          6.11,
+          4.2
+        ],
+        "counts": "follows",
+        "count_ratios": {
+          "cover page": 1.221,
+          "engine tag": 1.2314
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "DWDP",
+        "day": "2019-06-03",
+        "the_day_before": "2019-05-31",
+        "adjusted_step": 2.4931,
+        "closes_as_traded": [
+          30.52,
+          76.1
+        ],
+        "counts": "follows",
+        "count_ratios": {
+          "cover page": 0.3319,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "RH",
+        "day": "2017-09-07",
+        "the_day_before": "2017-09-06",
+        "adjusted_step": 1.4476,
+        "closes_as_traded": [
+          49.42,
+          71.54
+        ],
+        "counts": "follows",
+        "count_ratios": {
+          "cover page": 0.6429,
+          "engine tag": 0.6441
+        },
+        "a_member_within_a_year": true
+      }
+    ],
+    "not_settled_by_the_counts": [
+      {
+        "key": "AAL",
+        "day": "2020-06-04",
+        "the_day_before": "2020-06-03",
+        "adjusted_step": 1.4125,
+        "closes_as_traded": [
+          11.85,
+          16.7381
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 1.2026,
+          "engine tag": 1.2026
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "ABMD",
+        "day": "2022-11-01",
+        "the_day_before": "2022-10-31",
+        "adjusted_step": 1.4988,
+        "closes_as_traded": [
+          252.08,
+          377.82
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "AKRX",
+        "day": "2016-03-22",
+        "the_day_before": "2016-03-21",
+        "adjusted_step": 1.406,
+        "closes_as_traded": [
+          18.72,
+          26.32
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "ARWR",
+        "day": "2016-11-30",
+        "the_day_before": "2016-11-29",
+        "adjusted_step": 0.328,
+        "closes_as_traded": [
+          4.39,
+          1.44
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 1.221,
+          "engine tag": 1.2314
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "ASNA",
+        "day": "2020-02-20",
+        "the_day_before": "2020-02-19",
+        "adjusted_step": 1.4309,
+        "closes_as_traded": [
+          4.27,
+          6.11
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.0501,
+          "engine tag": 0.0504
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "BBBY",
+        "day": "2023-01-05",
+        "the_day_before": "2023-01-04",
+        "adjusted_step": 0.7012,
+        "closes_as_traded": [
+          2.41,
+          1.69
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 9.1965,
+          "engine tag": 3.2233
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "BBBY",
+        "day": "2023-01-11",
+        "the_day_before": "2023-01-10",
+        "adjusted_step": 1.686,
+        "closes_as_traded": [
+          2.07,
+          3.49
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 9.1965,
+          "engine tag": 3.2233
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "BBBY",
+        "day": "2023-01-12",
+        "the_day_before": "2023-01-11",
+        "adjusted_step": 1.5014,
+        "closes_as_traded": [
+          3.49,
+          5.24
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 9.1965,
+          "engine tag": 3.2233
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "BBBY",
+        "day": "2023-01-13",
+        "the_day_before": "2023-01-12",
+        "adjusted_step": 0.6985,
+        "closes_as_traded": [
+          5.24,
+          3.66
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 9.1965,
+          "engine tag": 3.2233
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "BBBY",
+        "day": "2023-02-06",
+        "the_day_before": "2023-02-03",
+        "adjusted_step": 1.9213,
+        "closes_as_traded": [
+          3.05,
+          5.86
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 6.2994,
+          "engine tag": 2.2079
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "BBBY",
+        "day": "2023-02-07",
+        "the_day_before": "2023-02-06",
+        "adjusted_step": 0.5137,
+        "closes_as_traded": [
+          5.86,
+          3.01
+        ],
+        "counts": "the sources disagree",
+        "count_ratios": {
+          "cover page": 6.2994,
+          "engine tag": 2.2079
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "BBBY",
+        "day": "2023-04-20",
+        "the_day_before": "2023-04-19",
+        "adjusted_step": 0.6466,
+        "closes_as_traded": [
+          0.464,
+          0.3
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 6.2994,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "BBBY",
+        "day": "2023-04-24",
+        "the_day_before": "2023-04-21",
+        "adjusted_step": 0.6433,
+        "closes_as_traded": [
+          0.2935,
+          0.1888
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 6.2994,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "BBBY",
+        "day": "2023-04-26",
+        "the_day_before": "2023-04-25",
+        "adjusted_step": 0.562,
+        "closes_as_traded": [
+          0.1993,
+          0.112
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 6.2994,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "BE",
+        "day": "2019-08-13",
+        "the_day_before": "2019-08-12",
+        "adjusted_step": 0.5707,
+        "closes_as_traded": [
+          8.06,
+          4.6
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "BE",
+        "day": "2020-03-19",
+        "the_day_before": "2020-03-18",
+        "adjusted_step": 1.4235,
+        "closes_as_traded": [
+          3.07,
+          4.37
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "BE",
+        "day": "2020-03-24",
+        "the_day_before": "2020-03-23",
+        "adjusted_step": 1.4447,
+        "closes_as_traded": [
+          3.89,
+          5.62
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "CHK",
+        "day": "2020-02-26",
+        "the_day_before": "2020-02-25",
+        "adjusted_step": 0.6952,
+        "closes_as_traded": [
+          0.4439,
+          0.3086
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.005,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "CHK",
+        "day": "2020-03-13",
+        "the_day_before": "2020-03-12",
+        "adjusted_step": 1.9599,
+        "closes_as_traded": [
+          0.1531,
+          0.3
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.005,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "CHK",
+        "day": "2020-03-16",
+        "the_day_before": "2020-03-13",
+        "adjusted_step": 0.6723,
+        "closes_as_traded": [
+          0.3,
+          0.2017
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.005,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "CHK",
+        "day": "2020-04-15",
+        "the_day_before": "2020-04-14",
+        "adjusted_step": 0.624,
+        "closes_as_traded": [
+          0.1312,
+          16.38
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.005,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "CHK",
+        "day": "2020-04-24",
+        "the_day_before": "2020-04-23",
+        "adjusted_step": 1.4523,
+        "closes_as_traded": [
+          27.49,
+          39.94
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.005,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "CHK",
+        "day": "2020-04-27",
+        "the_day_before": "2020-04-24",
+        "adjusted_step": 0.662,
+        "closes_as_traded": [
+          39.94,
+          26.43
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.005,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "CIVI",
+        "day": "2017-04-28",
+        "the_day_before": "2017-04-27",
+        "adjusted_step": 0.6473,
+        "closes_as_traded": [
+          0.7801,
+          0.505
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.4095,
+          "engine tag": 0.4099
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "CVNA",
+        "day": "2020-03-18",
+        "the_day_before": "2020-03-17",
+        "adjusted_step": 0.7099,
+        "closes_as_traded": [
+          40.61,
+          28.83
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "CVNA",
+        "day": "2020-03-24",
+        "the_day_before": "2020-03-23",
+        "adjusted_step": 1.4302,
+        "closes_as_traded": [
+          35.8,
+          51.21
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "CVNA",
+        "day": "2022-08-05",
+        "the_day_before": "2022-08-04",
+        "adjusted_step": 1.4007,
+        "closes_as_traded": [
+          33.54,
+          46.98
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "CVNA",
+        "day": "2022-11-04",
+        "the_day_before": "2022-11-03",
+        "adjusted_step": 0.6105,
+        "closes_as_traded": [
+          14.35,
+          8.76
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "CVNA",
+        "day": "2022-12-07",
+        "the_day_before": "2022-12-06",
+        "adjusted_step": 0.5708,
+        "closes_as_traded": [
+          6.71,
+          3.83
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "CVNA",
+        "day": "2023-01-12",
+        "the_day_before": "2023-01-11",
+        "adjusted_step": 1.46,
+        "closes_as_traded": [
+          5.5,
+          8.03
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "CVNA",
+        "day": "2023-06-08",
+        "the_day_before": "2023-06-07",
+        "adjusted_step": 1.5602,
+        "closes_as_traded": [
+          15.53,
+          24.23
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "CVNA",
+        "day": "2023-07-19",
+        "the_day_before": "2023-07-18",
+        "adjusted_step": 1.402,
+        "closes_as_traded": [
+          39.8,
+          55.8
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "CY",
+        "day": "2020-03-10",
+        "the_day_before": "2020-03-09",
+        "adjusted_step": 1.4885,
+        "closes_as_traded": [
+          15.28,
+          22.75
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "DISH",
+        "day": "2023-11-06",
+        "the_day_before": "2023-11-03",
+        "adjusted_step": 0.6257,
+        "closes_as_traded": [
+          5.49,
+          3.435
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "ECHO",
+        "day": "2023-11-06",
+        "the_day_before": "2023-11-03",
+        "adjusted_step": 0.6872,
+        "closes_as_traded": [
+          15.44,
+          10.61
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "ENOV",
+        "day": "2022-04-05",
+        "the_day_before": "2022-04-04",
+        "adjusted_step": 0.6012,
+        "closes_as_traded": [
+          39.06,
+          70.45
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.3349,
+          "engine tag": 0.3463
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "EV",
+        "day": "2020-10-08",
+        "the_day_before": "2020-10-07",
+        "adjusted_step": 1.4814,
+        "closes_as_traded": [
+          40.94,
+          60.65
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "EXE",
+        "day": "2020-02-26",
+        "the_day_before": "2020-02-25",
+        "adjusted_step": 0.6952,
+        "closes_as_traded": [
+          0.4439,
+          0.3086
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.005,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "EXE",
+        "day": "2020-03-13",
+        "the_day_before": "2020-03-12",
+        "adjusted_step": 1.9599,
+        "closes_as_traded": [
+          0.1531,
+          0.3
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.005,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "EXE",
+        "day": "2020-03-16",
+        "the_day_before": "2020-03-13",
+        "adjusted_step": 0.6723,
+        "closes_as_traded": [
+          0.3,
+          0.2017
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.005,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "EXE",
+        "day": "2020-04-15",
+        "the_day_before": "2020-04-14",
+        "adjusted_step": 0.624,
+        "closes_as_traded": [
+          0.1312,
+          16.38
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.005,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "EXE",
+        "day": "2020-04-24",
+        "the_day_before": "2020-04-23",
+        "adjusted_step": 1.4523,
+        "closes_as_traded": [
+          27.49,
+          39.94
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.005,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "EXE",
+        "day": "2020-04-27",
+        "the_day_before": "2020-04-24",
+        "adjusted_step": 0.662,
+        "closes_as_traded": [
+          39.94,
+          26.43
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.005,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "FRC",
+        "day": "2023-03-13",
+        "the_day_before": "2023-03-10",
+        "adjusted_step": 0.3817,
+        "closes_as_traded": [
+          81.76,
+          31.21
+        ],
+        "counts": "no counts",
+        "count_ratios": {},
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "FRC",
+        "day": "2023-03-17",
+        "the_day_before": "2023-03-16",
+        "adjusted_step": 0.672,
+        "closes_as_traded": [
+          34.27,
+          23.03
+        ],
+        "counts": "no counts",
+        "count_ratios": {},
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "FRC",
+        "day": "2023-03-20",
+        "the_day_before": "2023-03-17",
+        "adjusted_step": 0.5289,
+        "closes_as_traded": [
+          23.03,
+          12.18
+        ],
+        "counts": "no counts",
+        "count_ratios": {},
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "FRC",
+        "day": "2023-04-25",
+        "the_day_before": "2023-04-24",
+        "adjusted_step": 0.5062,
+        "closes_as_traded": [
+          16.0,
+          8.1
+        ],
+        "counts": "no counts",
+        "count_ratios": {},
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "FRC",
+        "day": "2023-04-26",
+        "the_day_before": "2023-04-25",
+        "adjusted_step": 0.7025,
+        "closes_as_traded": [
+          8.1,
+          5.69
+        ],
+        "counts": "no counts",
+        "count_ratios": {},
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "FRC",
+        "day": "2023-04-28",
+        "the_day_before": "2023-04-27",
+        "adjusted_step": 0.567,
+        "closes_as_traded": [
+          6.19,
+          3.51
+        ],
+        "counts": "no counts",
+        "count_ratios": {},
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "GME",
+        "day": "2024-05-13",
+        "the_day_before": "2024-05-10",
+        "adjusted_step": 1.744,
+        "closes_as_traded": [
+          17.46,
+          30.45
+        ],
+        "counts": "the sources disagree",
+        "count_ratios": {
+          "cover page": 1.1482,
+          "engine tag": 1.3952
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "GME",
+        "day": "2024-05-14",
+        "the_day_before": "2024-05-13",
+        "adjusted_step": 1.601,
+        "closes_as_traded": [
+          30.45,
+          48.75
+        ],
+        "counts": "the sources disagree",
+        "count_ratios": {
+          "cover page": 1.1482,
+          "engine tag": 1.3952
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "GME",
+        "day": "2024-05-16",
+        "the_day_before": "2024-05-15",
+        "adjusted_step": 0.6996,
+        "closes_as_traded": [
+          39.55,
+          27.67
+        ],
+        "counts": "the sources disagree",
+        "count_ratios": {
+          "cover page": 1.1482,
+          "engine tag": 1.3952
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "HOOD",
+        "day": "2021-08-04",
+        "the_day_before": "2021-08-03",
+        "adjusted_step": 1.5041,
+        "closes_as_traded": [
+          46.8,
+          70.39
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "LITE",
+        "day": "2018-11-12",
+        "the_day_before": "2018-11-09",
+        "adjusted_step": 0.6702,
+        "closes_as_traded": [
+          55.95,
+          37.5
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 1.2003,
+          "engine tag": 1.2014
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "NBR",
+        "day": "2020-03-09",
+        "the_day_before": "2020-03-06",
+        "adjusted_step": 0.5342,
+        "closes_as_traded": [
+          0.9616,
+          0.5137
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.0199,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "NCLH",
+        "day": "2020-03-24",
+        "the_day_before": "2020-03-23",
+        "adjusted_step": 1.4219,
+        "closes_as_traded": [
+          9.67,
+          13.75
+        ],
+        "counts": "the sources disagree",
+        "count_ratios": {
+          "cover page": 1.2024,
+          "engine tag": 1.0068
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "OKTA",
+        "day": "2022-09-01",
+        "the_day_before": "2022-08-31",
+        "adjusted_step": 0.663,
+        "closes_as_traded": [
+          91.4,
+          60.6
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "PATH",
+        "day": "2024-05-30",
+        "the_day_before": "2024-05-29",
+        "adjusted_step": 0.6596,
+        "closes_as_traded": [
+          18.3,
+          12.07
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "PBF",
+        "day": "2020-03-13",
+        "the_day_before": "2020-03-12",
+        "adjusted_step": 1.4828,
+        "closes_as_traded": [
+          10.79,
+          16.0
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "PBF",
+        "day": "2020-03-16",
+        "the_day_before": "2020-03-13",
+        "adjusted_step": 0.6613,
+        "closes_as_traded": [
+          16.0,
+          10.58
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "PR",
+        "day": "2020-03-09",
+        "the_day_before": "2020-03-06",
+        "adjusted_step": 0.3686,
+        "closes_as_traded": [
+          1.52,
+          0.56
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "PR",
+        "day": "2020-03-17",
+        "the_day_before": "2020-03-16",
+        "adjusted_step": 0.6673,
+        "closes_as_traded": [
+          0.5111,
+          0.341
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "PR",
+        "day": "2020-03-19",
+        "the_day_before": "2020-03-18",
+        "adjusted_step": 1.4813,
+        "closes_as_traded": [
+          0.3016,
+          0.4467
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "RLGY",
+        "day": "2020-03-18",
+        "the_day_before": "2020-03-17",
+        "adjusted_step": 0.6469,
+        "closes_as_traded": [
+          3.54,
+          2.29
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "ROKU",
+        "day": "2017-11-09",
+        "the_day_before": "2017-11-08",
+        "adjusted_step": 1.5494,
+        "closes_as_traded": [
+          18.84,
+          29.19
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "SCOR",
+        "day": "2016-03-07",
+        "the_day_before": "2016-03-04",
+        "adjusted_step": 0.6642,
+        "closes_as_traded": [
+          40.71,
+          27.04
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "SIVB",
+        "day": "2023-03-09",
+        "the_day_before": "2023-03-08",
+        "adjusted_step": 0.3959,
+        "closes_as_traded": [
+          267.83,
+          106.04
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "SKX",
+        "day": "2017-10-20",
+        "the_day_before": "2017-10-19",
+        "adjusted_step": 1.4145,
+        "closes_as_traded": [
+          24.03,
+          33.99
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "SN",
+        "day": "2018-12-06",
+        "the_day_before": "2018-12-04",
+        "adjusted_step": 0.5768,
+        "closes_as_traded": [
+          0.71,
+          0.4095
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "SPWR",
+        "day": "2023-12-18",
+        "the_day_before": "2023-12-15",
+        "adjusted_step": 0.6873,
+        "closes_as_traded": [
+          6.14,
+          4.22
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "SPWR",
+        "day": "2024-05-14",
+        "the_day_before": "2024-05-13",
+        "adjusted_step": 1.5964,
+        "closes_as_traded": [
+          2.75,
+          4.39
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "SPWR",
+        "day": "2024-05-15",
+        "the_day_before": "2024-05-14",
+        "adjusted_step": 0.7084,
+        "closes_as_traded": [
+          4.39,
+          3.11
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "SUNE",
+        "day": "2016-01-07",
+        "the_day_before": "2016-01-06",
+        "adjusted_step": 0.6062,
+        "closes_as_traded": [
+          5.51,
+          3.34
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "SUNE",
+        "day": "2016-02-12",
+        "the_day_before": "2016-02-11",
+        "adjusted_step": 0.6912,
+        "closes_as_traded": [
+          2.04,
+          1.41
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "SUNE",
+        "day": "2016-03-29",
+        "the_day_before": "2016-03-28",
+        "adjusted_step": 0.4524,
+        "closes_as_traded": [
+          1.26,
+          0.57
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "SUNE",
+        "day": "2016-04-04",
+        "the_day_before": "2016-04-01",
+        "adjusted_step": 0.4907,
+        "closes_as_traded": [
+          0.43,
+          0.211
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "SUNE",
+        "day": "2016-04-06",
+        "the_day_before": "2016-04-05",
+        "adjusted_step": 1.4231,
+        "closes_as_traded": [
+          0.26,
+          0.37
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "SUNE",
+        "day": "2016-04-14",
+        "the_day_before": "2016-04-13",
+        "adjusted_step": 1.5809,
+        "closes_as_traded": [
+          0.3701,
+          0.5851
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "SUNE",
+        "day": "2016-04-15",
+        "the_day_before": "2016-04-14",
+        "adjusted_step": 0.6324,
+        "closes_as_traded": [
+          0.5851,
+          0.37
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "TNDM",
+        "day": "2017-10-13",
+        "the_day_before": "2017-10-12",
+        "adjusted_step": 0.6389,
+        "closes_as_traded": [
+          4.68,
+          2.99
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.2015,
+          "engine tag": 0.2015
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "TTD",
+        "day": "2018-05-11",
+        "the_day_before": "2018-05-10",
+        "adjusted_step": 1.4339,
+        "closes_as_traded": [
+          52.73,
+          75.61
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "TUP",
+        "day": "2022-05-04",
+        "the_day_before": "2022-05-03",
+        "adjusted_step": 0.6784,
+        "closes_as_traded": [
+          17.91,
+          12.15
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "TUP",
+        "day": "2022-09-06",
+        "the_day_before": "2022-09-02",
+        "adjusted_step": 0.6679,
+        "closes_as_traded": [
+          11.02,
+          7.36
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "TUP",
+        "day": "2022-11-02",
+        "the_day_before": "2022-11-01",
+        "adjusted_step": 0.5834,
+        "closes_as_traded": [
+          7.73,
+          4.51
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "TUP",
+        "day": "2023-04-10",
+        "the_day_before": "2023-04-06",
+        "adjusted_step": 0.5124,
+        "closes_as_traded": [
+          2.42,
+          1.24
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "TUP",
+        "day": "2023-07-24",
+        "the_day_before": "2023-07-21",
+        "adjusted_step": 1.7556,
+        "closes_as_traded": [
+          0.9,
+          1.58
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "TUP",
+        "day": "2023-07-26",
+        "the_day_before": "2023-07-25",
+        "adjusted_step": 1.4286,
+        "closes_as_traded": [
+          1.33,
+          1.9
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "TUP",
+        "day": "2023-07-27",
+        "the_day_before": "2023-07-26",
+        "adjusted_step": 1.5632,
+        "closes_as_traded": [
+          1.9,
+          2.97
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "TUP",
+        "day": "2023-08-02",
+        "the_day_before": "2023-08-01",
+        "adjusted_step": 0.6822,
+        "closes_as_traded": [
+          5.38,
+          3.67
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "TUP",
+        "day": "2023-10-11",
+        "the_day_before": "2023-10-10",
+        "adjusted_step": 1.5533,
+        "closes_as_traded": [
+          1.5,
+          2.33
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "TWLO",
+        "day": "2022-11-04",
+        "the_day_before": "2022-11-03",
+        "adjusted_step": 0.6539,
+        "closes_as_traded": [
+          65.36,
+          42.74
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "VICR",
+        "day": "2023-07-26",
+        "the_day_before": "2023-07-25",
+        "adjusted_step": 1.5772,
+        "closes_as_traded": [
+          59.41,
+          93.7
+        ],
+        "counts": "no counts",
+        "count_ratios": {
+          "cover page": null,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "WPG",
+        "day": "2021-02-16",
+        "the_day_before": "2021-02-12",
+        "adjusted_step": 0.62,
+        "closes_as_traded": [
+          12.08,
+          7.49
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.1297,
+          "engine tag": 0.1302
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "WPG",
+        "day": "2021-03-04",
+        "the_day_before": "2021-03-03",
+        "adjusted_step": 0.3997,
+        "closes_as_traded": [
+          6.28,
+          2.51
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.1297,
+          "engine tag": 0.1302
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "WPG",
+        "day": "2021-03-09",
+        "the_day_before": "2021-03-08",
+        "adjusted_step": 1.8626,
+        "closes_as_traded": [
+          1.82,
+          3.39
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.1297,
+          "engine tag": 0.1302
+        },
+        "a_member_within_a_year": false
+      },
+      {
+        "key": "WPX",
+        "day": "2020-03-09",
+        "the_day_before": "2020-03-06",
+        "adjusted_step": 0.5415,
+        "closes_as_traded": [
+          6.5,
+          3.52
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 1.3415,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      },
+      {
+        "key": "YUM",
+        "day": "2016-11-01",
+        "the_day_before": "2016-10-31",
+        "adjusted_step": 0.7033,
+        "closes_as_traded": [
+          86.28,
+          60.69
+        ],
+        "counts": "neither",
+        "count_ratios": {
+          "cover page": 0.0,
+          "engine tag": null
+        },
+        "a_member_within_a_year": true
+      }
+    ],
+    "keys_with_no_series": [
+      "FOX: no price file",
+      "GOOG: no price file",
+      "NWS: no price file",
+      "UA: no price file"
+    ]
+  },
+  "4b_in_the_share_counts": {
+    "member_months_checked": 114929,
+    "splits_no_list_of_the_key_holds_and_a_member_month_needs": [
+      {
+        "index": "sp500",
+        "key": "ARNC",
+        "cik": "0000004281",
+        "ratio": 0.3333333333333333,
+        "last_filing_on_the_old_basis": "2016-07-29",
+        "first_on_the_new": "2016-11-09",
+        "figures_filed_again": 14,
+        "the_keys_own_list": [],
+        "member_months_touched": [
+          "2016-11-30",
+          "2016-12-30",
+          "2017-01-31"
+        ]
+      },
+      {
+        "index": "sp400",
+        "key": "CAA",
+        "cik": "0000878560",
+        "ratio": 0.2,
+        "last_filing_on_the_old_basis": "2015-07-31",
+        "first_on_the_new": "2015-11-05",
+        "figures_filed_again": 14,
+        "the_keys_own_list": [],
+        "member_months_touched": [
+          "2016-01-29"
+        ]
+      },
+      {
+        "index": "sp400",
+        "key": "FFIN",
+        "cik": "0000036029",
+        "ratio": 2.0,
+        "last_filing_on_the_old_basis": "2019-02-19",
+        "first_on_the_new": "2019-04-30",
+        "figures_filed_again": 14,
+        "the_keys_own_list": [
+          [
+            "2019-06-04",
+            2.0
+          ]
+        ],
+        "member_months_touched": [
+          "2019-04-30",
+          "2019-05-31",
+          "2019-06-28"
+        ]
+      }
+    ],
+    "the_two_known_are_found": {
+      "ARNC": true,
+      "CAA": true
+    }
+  },
+  "4c_files_that_change_places": {
+    "pairs_compared": 24,
+    "found": [
+      {
+        "key": "UAA",
+        "against": "the earlier ticker's file",
+        "day": "2016-12-07",
+        "before": 169,
+        "after": 2508,
+        "gap_before": 0.0989,
+        "gap_after": 0.1005
+      }
+    ],
+    "under_armour_is_found": true
+  },
+  "5_filings_needed": {
+    "under_armour": [
+      {
+        "filed": "2016-11-28",
+        "form": "8-K",
+        "items": "8.01",
+        "accession": "0001336917-16-000116",
+        "document": "november282016form8-k.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2017-02-23",
+        "form": "10-K",
+        "items": "",
+        "accession": "0001336917-17-000017",
+        "document": "ua-20161231x10k.htm",
+        "on_disk": false
+      }
+    ],
+    "under_armour_calls": 2,
+    "carnival_reports_in_use": [
+      {
+        "filed": "2016-01-29",
+        "form": "10-K",
+        "items": "",
+        "accession": "0000815097-16-000030",
+        "document": "a2015form10-kfrontpart.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2016-03-31",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-16-000035",
+        "document": "q1201610-q.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2016-07-01",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-16-000040",
+        "document": "q2201610-q.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2016-09-30",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-16-000045",
+        "document": "q3201610-q.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2017-01-30",
+        "form": "10-K",
+        "items": "",
+        "accession": "0000815097-17-000001",
+        "document": "a2016form10-kfrontpart.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2017-03-30",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-17-000008",
+        "document": "q1201710-q.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2017-06-30",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-17-000016",
+        "document": "q2201710-q.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2017-09-29",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-17-000023",
+        "document": "q3201710-q.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2018-01-29",
+        "form": "10-K",
+        "items": "",
+        "accession": "0000815097-18-000005",
+        "document": "a2017form10-kfrontpart.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2018-03-22",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-18-000018",
+        "document": "q1201810-q.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2018-06-25",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-18-000026",
+        "document": "q2201810-q.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2018-09-27",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-18-000035",
+        "document": "a3q10-q.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2019-01-28",
+        "form": "10-K",
+        "items": "",
+        "accession": "0000815097-19-000004",
+        "document": "a2018form10-kfrontpart.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2019-04-09",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-19-000011",
+        "document": "a1q201910-q.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2019-06-24",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-19-000019",
+        "document": "a2q201910-q.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2019-09-26",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-19-000034",
+        "document": "a3q201910-q.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2020-01-28",
+        "form": "10-K",
+        "items": "",
+        "accession": "0000815097-20-000003",
+        "document": "a2019form10-kfrontpart.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2020-04-03",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-20-000030",
+        "document": "ccl-20200229.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2020-07-10",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-20-000059",
+        "document": "ccl-20200531.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2020-10-08",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-20-000101",
+        "document": "ccl-20200831.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2021-04-07",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-21-000052",
+        "document": "ccl-20210228.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2021-06-28",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-21-000074",
+        "document": "ccl-20210531.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2021-09-30",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-21-000098",
+        "document": "ccl-20210831.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2022-01-27",
+        "form": "10-K",
+        "items": "",
+        "accession": "0000815097-22-000009",
+        "document": "ccl-20211130.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2022-03-28",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-22-000029",
+        "document": "ccl-20220228.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2022-06-29",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-22-000054",
+        "document": "ccl-20220531.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2022-09-30",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-22-000073",
+        "document": "ccl-20220831.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2023-01-27",
+        "form": "10-K",
+        "items": "",
+        "accession": "0000815097-23-000012",
+        "document": "ccl-20221130.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2023-03-29",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-23-000035",
+        "document": "ccl-20230228.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2023-06-28",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-23-000051",
+        "document": "ccl-20230531.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2023-09-29",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-23-000066",
+        "document": "ccl-20230831.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2024-01-26",
+        "form": "10-K",
+        "items": "",
+        "accession": "0000815097-24-000011",
+        "document": "ccl-20231130.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2024-03-27",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-24-000035",
+        "document": "ccl-20240229.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2024-06-27",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-24-000057",
+        "document": "ccl-20240531.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2024-09-30",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-24-000071",
+        "document": "ccl-20240831.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2025-01-27",
+        "form": "10-K",
+        "items": "",
+        "accession": "0000815097-25-000007",
+        "document": "ccl-20241130.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2025-03-25",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-25-000025",
+        "document": "ccl-20250228.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2025-06-26",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-25-000052",
+        "document": "ccl-20250531.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2025-09-29",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-25-000084",
+        "document": "ccl-20250831.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2026-01-27",
+        "form": "10-K",
+        "items": "",
+        "accession": "0000815097-26-000007",
+        "document": "ccl-20251130.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2026-03-27",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-26-000037",
+        "document": "ccl-20260228.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2026-06-26",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-26-000096",
+        "document": "ccl-20260531.htm",
+        "on_disk": false
+      },
+      {
+        "filed": "2026-09-29",
+        "form": "10-Q",
+        "items": "",
+        "accession": "0000815097-26-000107",
+        "document": "ccl-20260831.htm",
+        "on_disk": false
+      }
+    ],
+    "carnival_calls_for_every_report": 43,
+    "carnival_filing_days_in_use_with_no_report_found": [],
+    "carnival_the_8k_of_7_may_2026": [
+      {
+        "filed": "2026-05-07",
+        "form": "8-K",
+        "items": "1.02,2.01,3.01,3.02,3.03,5.01,5.03,7.01,9.01",
+        "accession": "0001104659-26-057200",
+        "document": "tm2613680d1_8k.htm",
+        "on_disk": false
+      }
+    ]
+  }
+}
