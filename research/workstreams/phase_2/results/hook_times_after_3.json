@@ -1,0 +1,978 @@
+{
+  "what_it_is": "How long the commit hook's whole run takes, by test file and by test, and what else the PC was doing.",
+  "run": "after_3",
+  "commit": "26ae3f102e52e305d1cd220b39b342274a6dc384",
+  "not_committed": [
+    "esearch/workstreams/phase_2/hook_faults.py",
+    "tests/research/test_hook_faults.py",
+    "research/workstreams/phase_2/results/hook_faults_1.json",
+    "research/workstreams/phase_2/results/hook_faults_2.json",
+    "research/workstreams/phase_2/results/hook_times_after_2.json",
+    "research/workstreams/phase_2/results/hook_times_before_2.json",
+    "research/workstreams/phase_2/results/hook_times_before_3.json"
+  ],
+  "started": "2026-12-25T19:12:14+13:00",
+  "seconds": 195.6,
+  "pytests_exit": 0,
+  "pytests_last_line": "3756 passed, 3 skipped, 984 warnings in 193.09s (0:03:13)",
+  "failed": [],
+  "beside_it": {
+    "measured": true,
+    "processor_seconds_of_other_programs": 561.7,
+    "other_pythons_at_the_start_or_the_end": 0
+  },
+  "work_seconds": 647.5,
+  "tests": 3759,
+  "files": [
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "tests": 197,
+      "seconds": 189.1,
+      "pct_of_the_work": 29.2
+    },
+    {
+      "file": "tests/research/test_lab_registry.py",
+      "tests": 114,
+      "seconds": 101.9,
+      "pct_of_the_work": 15.7
+    },
+    {
+      "file": "tests/research/test_lab_registry_combination.py",
+      "tests": 46,
+      "seconds": 42.7,
+      "pct_of_the_work": 6.6
+    },
+    {
+      "file": "tests/research/test_lab_harness.py",
+      "tests": 69,
+      "seconds": 35.1,
+      "pct_of_the_work": 5.4
+    },
+    {
+      "file": "tests/research/test_lab_registered.py",
+      "tests": 77,
+      "seconds": 34.7,
+      "pct_of_the_work": 5.4
+    },
+    {
+      "file": "tests/research/ws_06/test_the_twelve.py",
+      "tests": 121,
+      "seconds": 18.1,
+      "pct_of_the_work": 2.8
+    },
+    {
+      "file": "tests/research/test_lab_rule_scan.py",
+      "tests": 96,
+      "seconds": 16.3,
+      "pct_of_the_work": 2.5
+    },
+    {
+      "file": "tests/research/test_known_null_2_run.py",
+      "tests": 12,
+      "seconds": 13.8,
+      "pct_of_the_work": 2.1
+    },
+    {
+      "file": "tests/research/test_lab_noise_file.py",
+      "tests": 10,
+      "seconds": 11.0,
+      "pct_of_the_work": 1.7
+    },
+    {
+      "file": "tests/research/test_lab_filed_review_rulings.py",
+      "tests": 120,
+      "seconds": 10.6,
+      "pct_of_the_work": 1.6
+    },
+    {
+      "file": "tests/research/test_known_null_run.py",
+      "tests": 9,
+      "seconds": 10.5,
+      "pct_of_the_work": 1.6
+    },
+    {
+      "file": "tests/research/test_lab_price_source.py",
+      "tests": 7,
+      "seconds": 10.4,
+      "pct_of_the_work": 1.6
+    },
+    {
+      "file": "tests/research/test_lab_working_copy.py",
+      "tests": 20,
+      "seconds": 10.1,
+      "pct_of_the_work": 1.6
+    },
+    {
+      "file": "tests/research/test_lab_price_only.py",
+      "tests": 9,
+      "seconds": 8.6,
+      "pct_of_the_work": 1.3
+    },
+    {
+      "file": "tests/research/test_hook_faults.py",
+      "tests": 15,
+      "seconds": 7.5,
+      "pct_of_the_work": 1.2
+    },
+    {
+      "file": "tests/research/test_filed_second_reader.py",
+      "tests": 167,
+      "seconds": 7.1,
+      "pct_of_the_work": 1.1
+    },
+    {
+      "file": "tests/research/test_lab_hook_set.py",
+      "tests": 96,
+      "seconds": 7.0,
+      "pct_of_the_work": 1.1
+    },
+    {
+      "file": "tests/research/test_lab_script_scan.py",
+      "tests": 14,
+      "seconds": 6.6,
+      "pct_of_the_work": 1.0
+    },
+    {
+      "file": "tests/research/test_lab_locks.py",
+      "tests": 36,
+      "seconds": 6.5,
+      "pct_of_the_work": 1.0
+    },
+    {
+      "file": "tests/research/test_lab_calibration.py",
+      "tests": 21,
+      "seconds": 4.6,
+      "pct_of_the_work": 0.7
+    },
+    {
+      "file": "tests/research/test_lab_controls.py",
+      "tests": 18,
+      "seconds": 4.6,
+      "pct_of_the_work": 0.7
+    },
+    {
+      "file": "tests/research/ws_06/test_findings.py",
+      "tests": 126,
+      "seconds": 4.4,
+      "pct_of_the_work": 0.7
+    },
+    {
+      "file": "tests/research/test_lab_enough_values.py",
+      "tests": 11,
+      "seconds": 4.3,
+      "pct_of_the_work": 0.7
+    },
+    {
+      "file": "tests/research/test_lab_results.py",
+      "tests": 189,
+      "seconds": 4.1,
+      "pct_of_the_work": 0.6
+    },
+    {
+      "file": "tests/research/test_lab_placebo.py",
+      "tests": 38,
+      "seconds": 3.6,
+      "pct_of_the_work": 0.6
+    },
+    {
+      "file": "tests/research/test_lab_run_settings.py",
+      "tests": 54,
+      "seconds": 3.4,
+      "pct_of_the_work": 0.5
+    },
+    {
+      "file": "tests/research/test_known_null_3_run.py",
+      "tests": 22,
+      "seconds": 3.2,
+      "pct_of_the_work": 0.5
+    },
+    {
+      "file": "tests/research/test_lab_prices.py",
+      "tests": 72,
+      "seconds": 3.2,
+      "pct_of_the_work": 0.5
+    },
+    {
+      "file": "tests/research/test_lab_env_keys.py",
+      "tests": 14,
+      "seconds": 3.1,
+      "pct_of_the_work": 0.5
+    },
+    {
+      "file": "tests/research/test_evaluate_factor_skill.py",
+      "tests": 51,
+      "seconds": 2.4,
+      "pct_of_the_work": 0.4
+    },
+    {
+      "file": "tests/research/test_guard.py",
+      "tests": 7,
+      "seconds": 2.3,
+      "pct_of_the_work": 0.4
+    },
+    {
+      "file": "tests/research/test_kept.py",
+      "tests": 5,
+      "seconds": 2.3,
+      "pct_of_the_work": 0.3
+    },
+    {
+      "file": "tests/research/test_filed_check_two_ways_review.py",
+      "tests": 57,
+      "seconds": 2.1,
+      "pct_of_the_work": 0.3
+    },
+    {
+      "file": "tests/research/test_lab_filed_points.py",
+      "tests": 31,
+      "seconds": 1.8,
+      "pct_of_the_work": 0.3
+    },
+    {
+      "file": "tests/research/test_lab_returns.py",
+      "tests": 54,
+      "seconds": 1.7,
+      "pct_of_the_work": 0.3
+    },
+    {
+      "file": "tests/research/test_lab_overlap_study.py",
+      "tests": 31,
+      "seconds": 1.6,
+      "pct_of_the_work": 0.3
+    },
+    {
+      "file": "tests/research/test_seed.py",
+      "tests": 6,
+      "seconds": 1.5,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/test_lab_stats.py",
+      "tests": 60,
+      "seconds": 1.5,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/test_lab_features_filed.py",
+      "tests": 24,
+      "seconds": 1.5,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/test_lab_pull.py",
+      "tests": 69,
+      "seconds": 1.5,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/test_filed_second_compare.py",
+      "tests": 35,
+      "seconds": 1.5,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/test_lab_features.py",
+      "tests": 34,
+      "seconds": 1.4,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/test_lab_share_count_candidates.py",
+      "tests": 61,
+      "seconds": 1.3,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/test_lab_sectors.py",
+      "tests": 59,
+      "seconds": 1.3,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/ws_06/test_rev1m.py",
+      "tests": 11,
+      "seconds": 1.2,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/test_lab_h2016.py",
+      "tests": 51,
+      "seconds": 1.2,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/test_lab_split_lists.py",
+      "tests": 52,
+      "seconds": 1.1,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/test_lab_company_numbers.py",
+      "tests": 56,
+      "seconds": 1.1,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/test_the_words.py",
+      "tests": 31,
+      "seconds": 1.0,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/test_filed_figures_checks.py",
+      "tests": 44,
+      "seconds": 1.0,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/test_rebuild.py",
+      "tests": 10,
+      "seconds": 1.0,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/test_lab_loader.py",
+      "tests": 38,
+      "seconds": 1.0,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/test_review_filed_reader.py",
+      "tests": 45,
+      "seconds": 1.0,
+      "pct_of_the_work": 0.2
+    },
+    {
+      "file": "tests/research/test_lab_series.py",
+      "tests": 42,
+      "seconds": 0.9,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_spy_series.py",
+      "tests": 23,
+      "seconds": 0.9,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_spy_record.py",
+      "tests": 15,
+      "seconds": 0.7,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_spin_off_rules.py",
+      "tests": 32,
+      "seconds": 0.7,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_engine_pin.py",
+      "tests": 9,
+      "seconds": 0.6,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_whose_dividends.py",
+      "tests": 24,
+      "seconds": 0.6,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_feature_tables.py",
+      "tests": 15,
+      "seconds": 0.6,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_clock_check.py",
+      "tests": 14,
+      "seconds": 0.6,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_membership.py",
+      "tests": 25,
+      "seconds": 0.6,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_review_right_company.py",
+      "tests": 25,
+      "seconds": 0.5,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_perf.py",
+      "tests": 16,
+      "seconds": 0.5,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_calendar.py",
+      "tests": 22,
+      "seconds": 0.5,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_prod_read.py",
+      "tests": 26,
+      "seconds": 0.5,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_bars_power.py",
+      "tests": 10,
+      "seconds": 0.5,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_dividends.py",
+      "tests": 26,
+      "seconds": 0.5,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_filed_figures.py",
+      "tests": 22,
+      "seconds": 0.5,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_combination.py",
+      "tests": 23,
+      "seconds": 0.5,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_past_prices.py",
+      "tests": 18,
+      "seconds": 0.5,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_filed_cases_read.py",
+      "tests": 17,
+      "seconds": 0.5,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_usage.py",
+      "tests": 20,
+      "seconds": 0.4,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_identity.py",
+      "tests": 17,
+      "seconds": 0.4,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_french.py",
+      "tests": 10,
+      "seconds": 0.4,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_market_cap.py",
+      "tests": 19,
+      "seconds": 0.4,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_spy.py",
+      "tests": 17,
+      "seconds": 0.4,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_filed_below_zero.py",
+      "tests": 12,
+      "seconds": 0.4,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_filed_check_right_company.py",
+      "tests": 17,
+      "seconds": 0.4,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_membership.py",
+      "tests": 17,
+      "seconds": 0.4,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_bot_sim.py",
+      "tests": 19,
+      "seconds": 0.4,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_stats.py",
+      "tests": 16,
+      "seconds": 0.4,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_share_counts.py",
+      "tests": 17,
+      "seconds": 0.4,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/ws_06/test_candidate_shapes.py",
+      "tests": 13,
+      "seconds": 0.4,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_bot_audit.py",
+      "tests": 20,
+      "seconds": 0.4,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_market_cap_v1.py",
+      "tests": 16,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.1
+    },
+    {
+      "file": "tests/research/test_lab_event_returns.py",
+      "tests": 15,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_lab_filed_dividends.py",
+      "tests": 10,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_returns.py",
+      "tests": 13,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_lab_share_classes.py",
+      "tests": 12,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_lab_identity.py",
+      "tests": 13,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_filed_zero_tags.py",
+      "tests": 15,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_lab_universe.py",
+      "tests": 13,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_lab_profiles.py",
+      "tests": 9,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_level_check_no_network.py",
+      "tests": 2,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_manifest.py",
+      "tests": 9,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_filed_items_tags.py",
+      "tests": 15,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_results_words_compare.py",
+      "tests": 12,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_lab_press_releases.py",
+      "tests": 13,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_lab_annual_reports.py",
+      "tests": 12,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_spy_distribution_filings.py",
+      "tests": 11,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/ws_06/test_features_match.py",
+      "tests": 11,
+      "seconds": 0.3,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_load.py",
+      "tests": 5,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_lab_double_dividends.py",
+      "tests": 11,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_fundamentals_fix.py",
+      "tests": 13,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_known_null_4.py",
+      "tests": 4,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_spy_state_street_fetch.py",
+      "tests": 7,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_filings_coverage.py",
+      "tests": 12,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_filed_new_checks.py",
+      "tests": 8,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_splits.py",
+      "tests": 10,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_spy_record_check_script.py",
+      "tests": 10,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_lab_xbrl_instance.py",
+      "tests": 10,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_spy_series_check_script.py",
+      "tests": 9,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_market_cap.py",
+      "tests": 10,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_lab_downloads.py",
+      "tests": 6,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_report_02b.py",
+      "tests": 8,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_filed_items_proposals.py",
+      "tests": 10,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_filed_slips.py",
+      "tests": 9,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_sectors.py",
+      "tests": 8,
+      "seconds": 0.2,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_control_table_script.py",
+      "tests": 5,
+      "seconds": 0.1,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_lab_archive.py",
+      "tests": 7,
+      "seconds": 0.1,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_engine_change_reach.py",
+      "tests": 7,
+      "seconds": 0.1,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_filed_debt_total.py",
+      "tests": 7,
+      "seconds": 0.1,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_pull_spy_script.py",
+      "tests": 5,
+      "seconds": 0.1,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_edgar_raw.py",
+      "tests": 5,
+      "seconds": 0.1,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_hook_times.py",
+      "tests": 6,
+      "seconds": 0.1,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_lab_h2016_run_script.py",
+      "tests": 4,
+      "seconds": 0.1,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_publishable.py",
+      "tests": 5,
+      "seconds": 0.1,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_lab_paths.py",
+      "tests": 5,
+      "seconds": 0.1,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_gate1_baseline_compare.py",
+      "tests": 5,
+      "seconds": 0.1,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_filed_table_changes.py",
+      "tests": 2,
+      "seconds": 0.1,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_check_report_numbers_no_network.py",
+      "tests": 2,
+      "seconds": 0.1,
+      "pct_of_the_work": 0.0
+    },
+    {
+      "file": "tests/research/test_filed_open_points.py",
+      "tests": 3,
+      "seconds": 0.1,
+      "pct_of_the_work": 0.0
+    }
+  ],
+  "slowest_tests": [
+    {
+      "file": "tests/research/test_lab_registry.py",
+      "test": "test_the_programs_own_registry_has_no_problem_and_its_count_is_known",
+      "seconds": 8.0
+    },
+    {
+      "file": "tests/research/test_lab_rule_scan.py",
+      "test": "test_no_script_under_the_workstreams_breaks_the_rule_but_the_records_as_they_ran[asks_for_bars_outside_no_network-as_they_ran3]",
+      "seconds": 7.2
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_the_second_index_is_not_run_after_a_stamp_until_the_lead_clears_it[sp400-sp500]",
+      "seconds": 6.5
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_two_indexes_in_one_working_copy_as_the_skill_now_says_evaluate_commit_evaluate",
+      "seconds": 5.4
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_the_kept_run_is_what_evaluate_gives_and_leaves_behind",
+      "seconds": 4.8
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_the_second_index_is_not_run_after_a_stamp_until_the_lead_clears_it[sp500-sp400]",
+      "seconds": 3.9
+    },
+    {
+      "file": "tests/research/test_lab_price_source.py",
+      "test": "test_a_script_that_names_alpaca_reads_its_stored_bars_and_still_cannot_reach_yahoo",
+      "seconds": 3.6
+    },
+    {
+      "file": "tests/research/test_lab_price_source.py",
+      "test": "test_yahoo_is_not_a_source_a_research_script_may_name",
+      "seconds": 3.4
+    },
+    {
+      "file": "tests/research/test_lab_registry.py",
+      "test": "test_a_clearance_an_unfinished_merge_brings_is_read_by_the_check_and_by_nothing_else",
+      "seconds": 3.3
+    },
+    {
+      "file": "tests/research/test_lab_price_source.py",
+      "test": "test_a_research_script_that_names_no_price_source_is_refused_and_yahoo_is_not_asked",
+      "seconds": 3.3
+    },
+    {
+      "file": "tests/research/test_lab_price_only.py",
+      "test": "test_a_new_features_report_gives_the_price_only_headline_a_figure_with_no_verdict",
+      "seconds": 3.2
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_a_feature_with_no_two_different_values_in_any_month_of_20_names_is_refused_and_no_run_is_used[one value a month, another each month-sp400]",
+      "seconds": 3.2
+    },
+    {
+      "file": "tests/research/test_known_null_run.py",
+      "test": "test_a_registered_features_run_at_the_labs_four_holds_is_made_written_and_summarised[sp500]",
+      "seconds": 3.1
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_a_feature_with_no_two_different_values_in_any_month_of_20_names_is_refused_and_no_run_is_used[a second value that is a blank-sp500]",
+      "seconds": 3.1
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_a_run_again_on_the_leads_recorded_word_is_made_and_the_report_says_so",
+      "seconds": 3.1
+    },
+    {
+      "file": "tests/research/test_lab_rule_scan.py",
+      "test": "test_no_script_under_the_workstreams_breaks_the_rule_but_the_records_as_they_ran[result_writes-as_they_ran0]",
+      "seconds": 3.0
+    },
+    {
+      "file": "tests/research/test_known_null_run.py",
+      "test": "test_a_registered_features_run_at_the_labs_four_holds_is_made_written_and_summarised[sp400]",
+      "seconds": 3.0
+    },
+    {
+      "file": "tests/research/test_lab_noise_file.py",
+      "test": "test_a_file_already_at_its_place_is_refused_before_the_run",
+      "seconds": 3.0
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_a_second_run_of_an_entry_in_one_index_is_refused_in_the_same_process",
+      "seconds": 3.0
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_a_feature_with_too_few_values_in_every_month_is_refused_and_no_run_is_used[19-sp500]",
+      "seconds": 3.0
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_a_feature_with_no_two_different_values_in_any_month_of_20_names_is_refused_and_no_run_is_used[one value a month, another each month-sp500]",
+      "seconds": 3.0
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_a_feature_with_no_two_different_values_in_any_month_of_20_names_is_refused_and_no_run_is_used[a second value that is a blank-sp400]",
+      "seconds": 3.0
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_a_feature_with_no_two_different_values_in_any_month_of_20_names_is_refused_and_no_run_is_used[two values in a month of 19 names alone-sp500]",
+      "seconds": 3.0
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_a_feature_with_no_two_different_values_in_any_month_of_20_names_is_refused_and_no_run_is_used[one value for every name-sp500]",
+      "seconds": 3.0
+    },
+    {
+      "file": "tests/research/test_lab_script_scan.py",
+      "test": "test_no_research_script_reaches_the_engines_price_code_without_the_guard",
+      "seconds": 2.9
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_a_feature_with_no_two_different_values_in_any_month_of_20_names_is_refused_and_no_run_is_used[one value for every name-sp400]",
+      "seconds": 2.9
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_a_feature_with_no_two_different_values_in_any_month_of_20_names_is_refused_and_no_run_is_used[two values in a month of 19 names alone-sp400]",
+      "seconds": 2.9
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_a_feature_with_too_few_values_in_every_month_is_refused_and_no_run_is_used[5-sp400]",
+      "seconds": 2.8
+    },
+    {
+      "file": "tests/research/test_lab_harness_registry.py",
+      "test": "test_a_feature_with_too_few_values_in_every_month_is_refused_and_no_run_is_used[19-sp400]",
+      "seconds": 2.8
+    },
+    {
+      "file": "tests/research/test_lab_script_scan.py",
+      "test": "test_the_production_reader_reaches_no_price_code",
+      "seconds": 2.8
+    }
+  ]
+}

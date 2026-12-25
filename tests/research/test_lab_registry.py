@@ -8,12 +8,15 @@ check that was run cost three hours on 7 Dec 2026.
 from __future__ import annotations
 
 import json
+import subprocess
+import tempfile
 from pathlib import Path
 
 import pytest
 
 from research.lab import registry
-from tests.research.test_lab_registered import _git
+from tests.research.kept import Folder
+from tests.research.test_lab_registered import _git, _init
 
 # A WORKSTREAM'S FILE. Since 14 Dec 2026 (the owner, 4.5 and 6.9 on report 01a) the check opens the report a tested entry of a
 # workstream's file names, and a block named like the lead's gates is counted there: the gate this file held until then
@@ -97,22 +100,39 @@ def _report(root: Path, relative: str, entry_id: str, *, stamped: bool = False, 
 def _commit(root: Path, message: str = "the registry and its reports") -> None:
     """Everything in the made-up working copy committed (a git repository is made the first time)."""
     if not (root / ".git").exists():
-        _git(root, "init", "-q")
+        _init(root)
     _git(root, "add", "-A")
     _git(root, "commit", "-q", "--allow-empty", "-m", message)
 
 
 def _file(tmp_path: Path, text: str, name: str = "ws_06.yaml", *, stamped: bool = False) -> Path:
     """The registry file, where a working copy keeps it (<root>/research/registry/<name>), with the two reports GOOD's
-    tested entry names beside it in that working copy, all committed. stamped: the S&P 500's report is stamped."""
-    folder = tmp_path / "research" / "registry"
-    folder.mkdir(parents=True, exist_ok=True)
-    path = folder / name
-    path.write_text(text, encoding="utf-8")
-    _report(tmp_path, SP500, "WS06-MOM", stamped=stamped)
-    _report(tmp_path, SP400, "WS06-MOM")
-    _commit(tmp_path)
+    tested entry names beside it in that working copy, all committed. stamped: the S&P 500's report is stamped.
+
+    In a folder with nothing in it yet, the same file is committed once in a process, and the repository is written out as
+    new files for each test that asks for it (tests/research/kept.py). Anywhere else it is one commit more, as it stands."""
+    path = tmp_path / "research" / "registry" / name
+    if tmp_path.exists() and any(tmp_path.iterdir()):
+        _write_and_commit(tmp_path, path, text, stamped)
+        return path
+    of = (text, name, stamped)
+    if of not in _KEPT:
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as made:      # git leaves read-only files
+            _write_and_commit(Path(made), Path(made) / "research" / "registry" / name, text, stamped)
+            _KEPT[of] = Folder.read(made)
+    _KEPT[of].write(tmp_path)
     return path
+
+
+_KEPT: dict[tuple, Folder] = {}                  # {(the registry file's text, its name, stamped): the repository git made of it}
+
+
+def _write_and_commit(root: Path, path: Path, text: str, stamped: bool) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8")
+    _report(root, SP500, "WS06-MOM", stamped=stamped)
+    _report(root, SP400, "WS06-MOM")
+    _commit(root)
 
 
 def test_a_well_formed_file_has_no_problem(tmp_path):
@@ -719,6 +739,117 @@ def test_a_new_harness_check_waits_until_the_check_opens_its_reports():
         marked |= {str(entry["id"]) for _, _, entry in registry.entries(data or {}) if isinstance(entry, dict) and entry.get("harness_check") is True}
 
     assert marked == HARNESS_CHECKS_BEFORE_THE_CHECK_OPENED_REPORTS, "a harness check was registered: read this test's own words"
+
+
+# --- an unfinished merge (the owner, 25 Dec 2026) ------------------------------------------------------------------------------
+# "The registry check must not read an unfinished merge as a finished one." Met on 24 Dec 2026: a merge of `main` stopped at a
+# conflict in the log, the hook ran before the merge was a commit, and every report `main` brought read "has a change git has
+# not committed", since only HEAD was asked. While a merge is unfinished the commit being merged in is asked too: a report
+# staged, and on disk, exactly as that commit has it is committed there. One changed on the way is still refused.
+
+def _unfinished_merge(root: Path, theirs, *, ours=lambda root: None) -> None:
+    """`root` with a merge stopped at a conflict in the log, and the log put right: `theirs(root)` is what the other branch
+    committed, `ours(root)` what this one did."""
+    (root / "research").mkdir(parents=True)
+    log = root / "research" / "LOG.md"
+    log.write_text("one\n", encoding="utf-8")
+    _commit(root, "the start")
+    own = _git(root, "symbolic-ref", "--short", "HEAD")
+    _git(root, "checkout", "-q", "-b", "other")
+    theirs(root)
+    log.write_text("one\ntheirs\n", encoding="utf-8")
+    _commit(root, "theirs")
+    _git(root, "checkout", "-q", own)
+    ours(root)
+    log.write_text("one\nours\n", encoding="utf-8")
+    _commit(root, "ours")
+    with pytest.raises(subprocess.CalledProcessError):                                       # git stops at the conflict
+        _git(root, "merge", "-q", "--no-edit", "other")
+    log.write_text("one\nours\ntheirs\n", encoding="utf-8")
+    _git(root, "add", "research/LOG.md")
+    assert (root / ".git" / "MERGE_HEAD").is_file()
+
+
+THE_FILE = Path("research") / "registry" / "ws_06.yaml"
+NOT_COMMITTED = f"WS06-MOM: its report {SP500} has a change git has not committed"
+
+
+def test_the_reports_an_unfinished_merge_brings_are_read_as_the_other_branch_committed_them(tmp_path):
+    _unfinished_merge(tmp_path, lambda root: _file(root, GOOD))
+    assert registry.check_file(tmp_path / THE_FILE) == []
+
+    _git(tmp_path, "commit", "-q", "-m", "the merge")                                        # and the same once it is a commit
+    assert registry.check_file(tmp_path / THE_FILE) == []
+
+
+def test_the_same_files_staged_with_no_merge_under_way_are_refused(tmp_path):
+    """The control: the same index and the same files, and git no longer holds a merge."""
+    _unfinished_merge(tmp_path, lambda root: _file(root, GOOD))
+    (tmp_path / ".git" / "MERGE_HEAD").unlink()
+
+    assert NOT_COMMITTED in _named(tmp_path / THE_FILE)
+
+
+@pytest.mark.parametrize("staged", [False, True], ids=["on disk alone", "staged"])
+def test_a_report_changed_while_the_merge_is_unfinished_is_refused(tmp_path, staged):
+    _unfinished_merge(tmp_path, lambda root: _file(root, GOOD))
+    held = json.loads((tmp_path / SP500).read_text(encoding="utf-8"))
+    (tmp_path / SP500).write_text(json.dumps({**held, "note": "changed on the way"}), encoding="utf-8")
+    if staged:
+        _git(tmp_path, "add", SP500)
+
+    assert registry.check_file(tmp_path / THE_FILE) == [f"ws_06.yaml: {NOT_COMMITTED}"]      # that one, and not the other index's
+
+
+def test_a_change_staged_and_put_back_on_disk_alone_is_refused(tmp_path):
+    """What is staged is what the merge will commit, whatever the file on disk says."""
+    _unfinished_merge(tmp_path, lambda root: _file(root, GOOD))
+    held = (tmp_path / SP500).read_bytes()
+    (tmp_path / SP500).write_bytes(held + b" ")
+    _git(tmp_path, "add", SP500)
+    (tmp_path / SP500).write_bytes(held)
+
+    assert NOT_COMMITTED in _named(tmp_path / THE_FILE)
+
+
+def test_a_report_of_ones_own_that_the_other_branch_does_not_have_is_refused(tmp_path):
+    def without_the_sp500s(root):
+        _file(root, GOOD)
+        _git(root, "rm", "-q", SP500)
+
+    _unfinished_merge(tmp_path, without_the_sp500s)
+    _report(tmp_path, SP500, "WS06-MOM")
+    _git(tmp_path, "add", SP500)
+
+    assert registry.check_file(tmp_path / THE_FILE) == [f"ws_06.yaml: {NOT_COMMITTED}"]
+
+
+def test_a_report_the_other_branch_changed_after_it_was_added_is_still_named(tmp_path):
+    def changed_later(root):
+        _file(root, GOOD.replace("not shown", "clears both bars"))
+        _report(root, SP500, "WS06-MOM", reads="clears both bars")
+
+    _unfinished_merge(tmp_path, changed_later)
+
+    assert f"WS06-MOM: its report {SP500} has been changed since the commit that added it" in _named(tmp_path / THE_FILE)
+
+
+def test_a_clearance_an_unfinished_merge_brings_is_read_by_the_check_and_by_nothing_else(tmp_path):
+    """The lead's word reaches a workstream by a merge of `main` (RULES.md, 22 Dec 2026). The harness's own reading of it is as
+    it was: a run is never made in the middle of a merge."""
+    def theirs(root):
+        _file(root, GOOD, stamped=True)
+        (root / "research" / "registry" / "phase-2.yaml").write_text(PHASE_2, encoding="utf-8")
+
+    _unfinished_merge(tmp_path, theirs)
+    lead = tmp_path / "research" / "registry" / "phase-2.yaml"
+
+    assert registry.check_file(tmp_path / THE_FILE) == []
+    with pytest.raises(registry.NotRegistered, match="phase-2.yaml.*uncommitted changes"):
+        registry.is_cleared("WS06-MOM", "sp500", SP500, lead.parent)
+    lead.write_text(lead.read_text(encoding="utf-8").replace("WS06-MOM's S&P 500 report is cleared.", "It is cleared."), encoding="utf-8")
+    _git(tmp_path, "add", "-A")
+    assert "The lead's word cannot be read" in _named(tmp_path / THE_FILE)                   # changed on the way
 
 
 def test_the_programs_own_registry_has_no_problem_and_its_count_is_known():

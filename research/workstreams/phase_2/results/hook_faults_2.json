@@ -1,0 +1,148 @@
+{
+  "what_it_is": "Faults planted in the lab, to show that the test files made faster on 25 Dec 2026 still catch what they were written to catch.",
+  "commit": "26ae3f102e52e305d1cd220b39b342274a6dc384",
+  "not_committed": [
+    "esearch/workstreams/phase_2/hook_faults.py",
+    "tests/research/test_hook_faults.py",
+    "research/workstreams/phase_2/results/hook_faults_1.json"
+  ],
+  "faults": 5,
+  "passes": true,
+  "fail_with_no_fault_planted": [],
+  "changed_tests_of_the_largest_file": 43,
+  "changed_and_failed_by_no_fault": {
+    "before": [
+      "test_a_registered_feature_runs_on_its_entrys_noise_seed",
+      "test_tier_b_s_bar_is_made_in_every_run_whatever_the_registered_tier",
+      "test_a_new_features_run_is_made_on_the_protocols_months_and_the_four_holds",
+      "test_every_report_prints_a_digest_of_the_membership_table_it_ran_on",
+      "test_a_new_features_report_and_its_markdown_carry_the_commit_and_the_stamp",
+      "test_a_whole_report_is_made_under_new_feature",
+      "test_the_report_says_which_table_its_controls_were_read_from",
+      "test_tier_a_s_verdict_is_the_headline_by_both_bars_at_5_percent",
+      "test_tier_b_s_verdict_is_the_headline_by_both_bars_at_half_a_percent",
+      "test_a_headline_beyond_both_bars_reads_clears_both_bars",
+      "test_the_sp500s_report_has_no_sp400s_clause",
+      "test_the_sentence_every_report_prints_names_the_7_25_percent_as_the_sp500s_measurement",
+      "test_the_sp400s_report_gives_no_verdict_at_the_registered_tier",
+      "test_a_tier_a_entrys_clause_is_whether_the_headline_mean_ic_is_on_the_predicted_side",
+      "test_a_tier_b_entrys_clause_also_says_whether_the_headline_clears_both_bars_at_5_percent",
+      "test_the_sp400s_markdown_gives_the_clause_under_its_label_and_no_verdict_at_the_tier",
+      "test_the_sp400s_markdown_of_a_tier_b_entry_adds_the_5_percent_bars",
+      "test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_check",
+      "test_the_fdr_steps_input_is_the_larger_of_the_students_p_and_the_noises_share",
+      "test_a_harness_check_is_outside_the_fdr_family_and_the_report_says_so",
+      "test_the_sp400s_report_gives_no_fdr_input_because_the_test_is_the_sp500_headline",
+      "test_a_report_with_a_headline_t_says_nothing_of_one_missing",
+      "test_the_markdown_gives_the_entry_the_verdict_and_the_fdr_input_before_the_figures",
+      "test_a_sentence_of_the_written_report_keeps_its_capitals",
+      "test_the_sp500s_headline_table_shows_the_noise_bar_beside_the_students_bar_at_21_trading_days",
+      "test_the_sp400s_first_table_says_which_longer_holds_have_a_verdict_and_where_it_is",
+      "test_the_sp500s_first_table_is_as_it_was",
+      "test_the_markdown_of_a_tier_b_entry_names_half_a_percent",
+      "test_a_report_made_from_the_registry_is_written_by_evaluate_and_reads_back",
+      "test_evaluate_writes_the_record_and_the_report_into_the_entrys_results_folder",
+      "test_a_leads_entry_is_written_into_its_own_files_folder",
+      "test_write_refuses_a_new_features_report_wherever_it_is_sent",
+      "test_a_run_whose_report_was_deleted_before_any_commit_still_counts",
+      "test_a_run_whose_commit_was_taken_back_still_counts",
+      "test_the_old_loop_evaluate_evaluate_is_refused_at_the_second_index",
+      "test_the_second_index_is_not_run_after_a_stamp_until_the_lead_clears_it",
+      "test_a_clearance_of_another_report_does_not_let_the_second_index_run",
+      "test_a_stamped_report_renamed_for_a_run_again_still_stops_the_second_index"
+    ],
+    "after": [
+      "test_a_registered_feature_runs_on_its_entrys_noise_seed",
+      "test_tier_b_s_bar_is_made_in_every_run_whatever_the_registered_tier",
+      "test_a_new_features_run_is_made_on_the_protocols_months_and_the_four_holds",
+      "test_every_report_prints_a_digest_of_the_membership_table_it_ran_on",
+      "test_a_new_features_report_and_its_markdown_carry_the_commit_and_the_stamp",
+      "test_a_whole_report_is_made_under_new_feature",
+      "test_the_report_says_which_table_its_controls_were_read_from",
+      "test_tier_a_s_verdict_is_the_headline_by_both_bars_at_5_percent",
+      "test_tier_b_s_verdict_is_the_headline_by_both_bars_at_half_a_percent",
+      "test_a_headline_beyond_both_bars_reads_clears_both_bars",
+      "test_the_sp500s_report_has_no_sp400s_clause",
+      "test_the_sentence_every_report_prints_names_the_7_25_percent_as_the_sp500s_measurement",
+      "test_the_sp400s_report_gives_no_verdict_at_the_registered_tier",
+      "test_a_tier_a_entrys_clause_is_whether_the_headline_mean_ic_is_on_the_predicted_side",
+      "test_a_tier_b_entrys_clause_also_says_whether_the_headline_clears_both_bars_at_5_percent",
+      "test_the_sp400s_markdown_gives_the_clause_under_its_label_and_no_verdict_at_the_tier",
+      "test_the_sp400s_markdown_of_a_tier_b_entry_adds_the_5_percent_bars",
+      "test_a_result_written_in_the_two_reports_own_words_passes_the_registrys_check",
+      "test_the_fdr_steps_input_is_the_larger_of_the_students_p_and_the_noises_share",
+      "test_a_harness_check_is_outside_the_fdr_family_and_the_report_says_so",
+      "test_the_sp400s_report_gives_no_fdr_input_because_the_test_is_the_sp500_headline",
+      "test_a_report_with_a_headline_t_says_nothing_of_one_missing",
+      "test_the_markdown_gives_the_entry_the_verdict_and_the_fdr_input_before_the_figures",
+      "test_a_sentence_of_the_written_report_keeps_its_capitals",
+      "test_the_sp500s_headline_table_shows_the_noise_bar_beside_the_students_bar_at_21_trading_days",
+      "test_the_sp400s_first_table_says_which_longer_holds_have_a_verdict_and_where_it_is",
+      "test_the_sp500s_first_table_is_as_it_was",
+      "test_the_markdown_of_a_tier_b_entry_names_half_a_percent",
+      "test_a_report_made_from_the_registry_is_written_by_evaluate_and_reads_back",
+      "test_evaluate_writes_the_record_and_the_report_into_the_entrys_results_folder",
+      "test_a_leads_entry_is_written_into_its_own_files_folder",
+      "test_write_refuses_a_new_features_report_wherever_it_is_sent",
+      "test_a_run_whose_report_was_deleted_before_any_commit_still_counts",
+      "test_a_run_whose_commit_was_taken_back_still_counts",
+      "test_the_old_loop_evaluate_evaluate_is_refused_at_the_second_index",
+      "test_the_second_index_is_not_run_after_a_stamp_until_the_lead_clears_it",
+      "test_a_clearance_of_another_report_does_not_let_the_second_index_run",
+      "test_a_stamped_report_renamed_for_a_run_again_still_stops_the_second_index"
+    ]
+  },
+  "each": {
+    "a run's files on disk are not looked at": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_second_run_in_a_new_process_is_refused_by_the_record_on_disk"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a second run is let through": {
+      "passes": true,
+      "fail_before": 2,
+      "fail_after": [
+        "test_lab_harness_registry::test_a_second_run_in_a_new_process_is_refused_by_the_record_on_disk",
+        "test_lab_harness_registry::test_a_second_run_of_an_entry_in_one_index_is_refused_in_the_same_process"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the S&P 500's verdict does not say where it is judged": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_harness_registry::test_in_the_sp500_the_verdict_says_the_headline_is_judged_there"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "a first run counts an earlier one": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_harness_registry::test_the_first_run_of_an_entry_says_so"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    },
+    "the S&P 400's first table says it gives a verdict": {
+      "passes": true,
+      "fail_before": 1,
+      "fail_after": [
+        "test_lab_harness_registry::test_the_sp400s_headline_table_gives_no_verdict_and_its_json_stays_as_it_is"
+      ],
+      "no_longer_fail": [],
+      "fail_after_alone": [],
+      "tests_gone": []
+    }
+  }
+}

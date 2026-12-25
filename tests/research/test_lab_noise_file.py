@@ -12,7 +12,7 @@ import pytest
 
 from research.lab import harness, hook_set, noise_file, placebo, registry, working_copy
 from tests.research.test_lab_harness import VALIDATION
-from tests.research.test_lab_harness_registry import _RESULTS, _commit_all, _config, _noise, _planted, _small_noise, folder  # noqa: F401  (two fixtures)
+from tests.research.test_lab_harness_registry import _RESULTS, _commit_all, _config, _noise, _small_noise, _the_run, folder  # noqa: F401  (two fixtures)
 from tests.research.test_lab_registered import _git
 
 NAME = "WS06-NOISE_sp500_noise1.json"
@@ -62,7 +62,7 @@ def test_a_bar_of_4000_from_the_file_is_the_bar_to_four_decimals():
 
 @pytest.mark.parametrize("universe", ["sp500", "sp400"])
 def test_every_noise_bar_of_a_report_is_made_again_from_the_file_beside_it(folder, universe):  # noqa: F811
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder, universe=universe))
+    report = _the_run(folder, universe=universe)
     saved = _saved(folder, f"WS06-NOISE_{universe}_noise1.json")
     again, bars = noise_file.bars_again(saved), _bars_of(report)
 
@@ -78,7 +78,7 @@ def test_every_noise_bar_of_a_report_is_made_again_from_the_file_beside_it(folde
 
 
 def test_the_share_the_fdr_step_reads_is_made_again_too(folder):  # noqa: F811
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder))
+    report = _the_run(folder)
     ts = noise_file.unpacked(_saved(folder)["t_in_ten_thousandths"]["21, every month"])
 
     assert len(ts) == report["fdr_input"]["noise_features_with_a_t"] == 20
@@ -86,7 +86,7 @@ def test_the_share_the_fdr_step_reads_is_made_again_too(folder):  # noqa: F811
 
 
 def test_the_report_names_the_file_with_a_digest_that_a_changed_value_breaks(folder):  # noqa: F811
-    report = harness.evaluate(_noise(), _config(VALIDATION, folder))
+    report = _the_run(folder)
     named, rows = report["noise_t_values"], _saved(folder)["t_in_ten_thousandths"]
 
     assert named["file"] == (_RESULTS / NAME).as_posix() and noise_file.digest(rows) == named["sha256_of_the_values"]
@@ -96,7 +96,7 @@ def test_the_report_names_the_file_with_a_digest_that_a_changed_value_breaks(fol
 
 
 def test_the_file_is_the_runs_own_and_no_run_of_its_own(folder):  # noqa: F811
-    harness.evaluate(_noise(), _config(VALIDATION, folder))
+    _the_run(folder)
     repo = folder.parents[1]
 
     assert (_RESULTS / NAME).as_posix() in working_copy.a_runs_new_files(repo)              # to be committed with the run's others
@@ -122,7 +122,7 @@ def test_a_file_already_at_its_place_is_refused_before_the_run(folder):  # noqa:
 
 def test_a_tier_b_entry_that_clears_saves_the_same_rows(folder):  # noqa: F811
     """The file is of the noise, whatever the feature shows."""
-    harness.evaluate(_planted("WS06-PLANTED"), _config(VALIDATION, folder))
+    _the_run(folder, "WS06-PLANTED")
 
     assert set(_saved(folder, "WS06-PLANTED_sp500_noise1.json")["t_in_ten_thousandths"]) == {
         "21, every month", "21, by split: validation", "21, incremental", "63, the fixed offset", "126, the fixed offset"}

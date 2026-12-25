@@ -409,12 +409,14 @@ def registered(feature_id: str, folder=None) -> dict:
             "noise_seed": seed, "harness_check": check, "commit": commit.strip()}
 
 
-def _as_first_added(feature_id: str, folder: Path) -> tuple[str, dict]:
+def _as_first_added(feature_id: str, folder: Path, history_of: str = "HEAD") -> tuple[str, dict]:
     """(the commit that first added the entry, the entry as that commit has it): the first commit in git's history of
     the registry folder whose registry files hold an entry with this id, in any of them (an entry moved to another file
     is still held to where it was first added). git's pickaxe finds the commits where the id's text was added or taken
-    away; each is read, oldest first, until one holds the entry. NotRegistered where none does."""
-    code, shown = _git(folder, "log", "--reverse", "--format=%H", "-S", str(feature_id), "--", ".")
+    away; each is read, oldest first, until one holds the entry. NotRegistered where none does.
+
+    history_of   the commit whose history is asked: the working copy's own, HEAD, or one being merged in"""
+    code, shown = _git(folder, "log", "--reverse", "--format=%H", "-S", str(feature_id), history_of, "--", ".")
     for commit in (line.strip() for line in shown.splitlines() if code == 0 and line.strip()):
         listed, names = _git(folder, "ls-tree", "--name-only", commit, "--", ".")
         for name in (one.strip() for one in names.splitlines() if listed == 0 and one.strip().endswith(".yaml")):
@@ -451,9 +453,12 @@ def _leads_word_problems(kind: str, block: str, found) -> list[str]:
     return problems
 
 
-def _leads_word(kind: str, feature_id: str, index: str, folder) -> list[dict]:
+def _leads_word(kind: str, feature_id: str, index: str, folder, *, the_check_asks: bool = False) -> list[dict]:
     """Every line of the lead's word of this kind for one entry and index, from the lead's phase files that git shows
-    committed; NotRegistered as `runs_again` says."""
+    committed; NotRegistered as `runs_again` says.
+
+    the_check_asks   the registry check, and no run: a lead's file an unfinished merge brings is read as the commit being merged
+                     in has it (`_brought_by_the_merge`). A run is never made in the middle of a merge"""
     folder = Path(folder) if folder is not None else FOLDER
     fields, what = THE_LEADS_WORD[kind]["fields"], THE_LEADS_WORD[kind]["what"]
     found = []
@@ -465,7 +470,7 @@ def _leads_word(kind: str, feature_id: str, index: str, folder) -> list[dict]:
         if not blocks:
             continue
         held = not_committed(path)
-        if held:
+        if held and not (the_check_asks and _brought_by_the_merge(path.name, path.parent)):
             raise NotRegistered(f"{feature_id}: {path.name} holds the lead's word for {what}, and {held}. The lead's word is read only from a "
                                 "lead's file that git shows committed. Nothing is run.")
         for block, lines in blocks:
@@ -480,17 +485,18 @@ def _leads_word(kind: str, feature_id: str, index: str, folder) -> list[dict]:
     return found
 
 
-def clears(feature_id: str, index: str, folder=None) -> list[dict]:
+def clears(feature_id: str, index: str, folder=None, *, the_check_asks: bool = False) -> list[dict]:
     """THE LEAD'S WORD THAT CLEARS A STAMPED REPORT of one entry in one index (the owner, 20 Dec 2026, his ruling 2h): every
     line of a clears_<date> block in the lead's files that names this entry and index:
     [{"file", "block", "his_words", "reason", "report"}]. A line clears the one report it names. [] where none does.
     Read, and refused with NotRegistered, exactly as `runs_again` is."""
-    return _leads_word(CLEARS, feature_id, index, folder)
+    return _leads_word(CLEARS, feature_id, index, folder, the_check_asks=the_check_asks)
 
 
-def is_cleared(feature_id: str, index: str, report: str, folder=None) -> bool:
+def is_cleared(feature_id: str, index: str, report: str, folder=None, *, the_check_asks: bool = False) -> bool:
     """Whether the lead's word clears this report (its path from the root of the working copy)."""
-    return any(Path(line["report"]).as_posix() == Path(report).as_posix() for line in clears(feature_id, index, folder))
+    return any(Path(line["report"]).as_posix() == Path(report).as_posix()
+               for line in clears(feature_id, index, folder, the_check_asks=the_check_asks))
 
 
 def runs_again(feature_id: str, index: str, folder=None) -> list[dict]:
@@ -618,23 +624,47 @@ def _report_paths(entry: dict) -> list[str]:
     return found
 
 
+def _being_merged_in(root: Path) -> list[str]:
+    """The commits a merge that is not finished is bringing in (git's MERGE_HEAD), or [] where no merge is under way.
+
+    AN UNFINISHED MERGE IS NOT READ AS A FINISHED ONE (the owner, 25 Dec 2026). Until the merge is a commit, HEAD is this
+    branch's own last commit and has nothing of what the merge brings. The pre-commit hook runs this check at that moment: after a
+    conflict is put right, and before the commit. So where HEAD does not hold a thing, the check asks these commits for it."""
+    code, where = _git(root, "rev-parse", "--git-path", "MERGE_HEAD")
+    path = Path(root) / where.strip()
+    return path.read_text(encoding="utf-8").split() if code == 0 and where.strip() and path.is_file() else []
+
+
+def _brought_by_the_merge(relative: str, root: Path) -> str | None:
+    """The commit being merged in that has this file exactly as it is staged and as it is on disk; None where none has, and
+    where no merge is under way. So a file changed on the way, staged or not, is not taken for the one that commit holds."""
+    for commit in _being_merged_in(root):
+        held, _ = _git(root, "cat-file", "-e", f"{commit}:./{relative}")
+        staged, _ = _git(root, "diff", "--cached", "--quiet", commit, "--", relative)
+        on_disk, _ = _git(root, "diff", "--quiet", "--", relative)
+        if held == staged == on_disk == 0:
+            return commit
+    return None
+
+
 def _tracked_and_unchanged(relative: str, root: Path) -> str | None:
     """What is wrong with a report as git holds it (the owner, 20 Dec 2026, 2b: "each report tracked and unchanged since its
     commit"), asked in the registry's git environment (`_git`): None where git tracks it, the working copy holds no
-    change to it, and its content is the content of the commit that added it."""
+    change to it, and its content is the content of the commit that added it. While a merge is unfinished, a report it brings
+    is held to the history of the commit that brings it (`_brought_by_the_merge`)."""
     code, _ = _git(root, "ls-files", "--error-unmatch", "--", relative)
     if code != 0:
         return "is not tracked by git"
     code, shown = _git(root, "status", "--porcelain", "--", relative)
-    if code != 0 or shown.strip():
+    committed_in = "HEAD" if code == 0 and not shown.strip() else _brought_by_the_merge(relative, root)
+    if committed_in is None:
         return "has a change git has not committed"
-    code, added = _git(root, "log", "-1", "--format=%H", "--diff-filter=AR", "--", relative)
+    code, added = _git(root, "log", "-1", "--format=%H", "--diff-filter=AR", committed_in, "--", relative)
     added = added.strip()
     if code != 0 or not added:
         return "has no commit that added it"
-    then_code, then = _git(root, "rev-parse", f"{added}:./{relative}")
-    now_code, now = _git(root, "rev-parse", f"HEAD:./{relative}")
-    if then_code != 0 or now_code != 0 or then.strip() != now.strip():
+    code, both = _git(root, "rev-parse", f"{added}:./{relative}", f"{committed_in}:./{relative}")      # its content then, and now
+    if code != 0 or len(both.split()) != 2 or len(set(both.split())) != 1:
         return f"has been changed since the commit that added it ({added[:7]})"
     return None
 
@@ -670,7 +700,7 @@ def _stamp_problems(where: str, entry_id: str, entry: dict, report: dict, relati
     if report.get("may_be_recorded_as_tested") is not False or str(entry.get("status") or "").strip().lower().startswith(SUSPECT_STATUS):
         return []
     try:
-        cleared, why = is_cleared(entry_id, str(report.get("universe")), relative, folder), ""
+        cleared, why = is_cleared(entry_id, str(report.get("universe")), relative, folder, the_check_asks=True), ""
     except NotRegistered as exc:
         cleared, why = False, f". The lead's word cannot be read: {exc}"
     if cleared:
@@ -867,11 +897,19 @@ def combination_problems(path) -> list[str]:
 
     if _git(folder, "rev-parse", "--show-toplevel")[0] != 0:
         return problems + [f"{who}: git cannot be asked about {folder.name}, so what the entry first registered cannot be read"]
+    before, first, at_first = "HEAD", entry, others          # not committed yet: the hook asks before the commit is made
     try:
         commit, first = _as_first_added(own, folder)
+    except NotRegistered:                                    # or committed on a branch whose merge is not finished
+        commit = None
+        for merged_in in _being_merged_in(folder):
+            try:
+                commit, first = _as_first_added(own, folder, merged_in)
+                break
+            except NotRegistered:
+                continue
+    if commit:
         before, at_first = f"{commit}^", [one for one in _entry_at(folder, commit, name, own)[2] if one != own]
-    except NotRegistered:                                    # not committed yet: the hook asks before the commit is made
-        before, first, at_first = "HEAD", entry, others
     first_listed = [str(one) for one in first.get("combines") or []] if isinstance(first.get("combines"), list) else []
     problems += [f"{who}: {one} was registered in an earlier commit; a combination is registered in one commit with every entry it combines"
                  for one in _entry_at(folder, before, name, own)[2] if one != own]

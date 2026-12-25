@@ -21,7 +21,7 @@ import yaml
 from research.lab import calendar, calibration, harness, placebo, registry, returns, stats
 from research.lab.features import interface
 from tests.research.test_lab_harness import DAYS as WORLD_DAYS, FACTOR_SOURCE, VALIDATION
-from tests.research.test_lab_harness_registry import _commit_all, _config, _noise, _small_noise, folder, written_by_evaluate  # noqa: F401  (the two fixtures)
+from tests.research.test_lab_harness_registry import _commit_all, _config, _noise, _small_noise, _the_run, folder, written_by_evaluate  # noqa: F401  (the two fixtures)
 
 REPO = Path(__file__).resolve().parents[2]
 SCRIPT = REPO / "research" / "workstreams" / "phase-1" / "known_null_2_run.py"
@@ -58,13 +58,20 @@ def _values(feature, month) -> pd.Series:
     return feature.values(interface.Panel(None, MONTHS, MEMBERS, universe="sp500").at(month.as_of))
 
 
-def _full(folder, universe: str = "sp500", **changes) -> dict:  # noqa: F811
+EVERYTHING = dict(factor_days=FACTOR_DAYS, factor_source=FACTOR_SOURCE)
+
+
+def _full(folder, universe: str = "sp500") -> dict:  # noqa: F811
     """A report with everything the skill's call now carries: the four controls from a (made-up) control table, which
     `_config` hands with nothing asked, SPY's closes and a factor table with its date. Since 14 Dec 2026 (6.2) each is
-    what the lab's own settings hold (`lab`), on the four holds: `changes` change what they hold."""
-    lab = dict(factor_days=FACTOR_DAYS, factor_source=FACTOR_SOURCE)
-    lab.update(changes)
-    return harness.evaluate(_noise("P1-NULL"), _config(VALIDATION, folder, universe=universe, lab=lab))
+    what the lab's own settings hold (`lab`), on the four holds. The run is made once in a process, and each test gets its
+    report and its files as evaluate leaves them (`_the_run`)."""
+    return _the_run(folder, "P1-NULL", universe, lab=EVERYTHING, kept_as="with factors")
+
+
+def _made_here(folder, **changes) -> dict:  # noqa: F811
+    """The same run, made for this test alone: `changes` change what the lab's settings hold."""
+    return harness.evaluate(_noise("P1-NULL"), _config(VALIDATION, folder, lab={**EVERYTHING, **changes}))
 
 
 # --- the entry and the feature -----------------------------------------------------------------------------------------
@@ -154,7 +161,7 @@ def test_a_report_made_without_one_of_the_three_says_which_metric_is_empty(scrip
         for part in report["by_horizon"].values():
             part["incremental"] = {"controls": [], "ic": None}
     else:
-        report = _full(folder, **without)
+        report = _made_here(folder, **without)
 
     got = script.ten_metrics(report)
 
@@ -171,7 +178,6 @@ def test_the_summary_gives_the_sp500_its_verdict_and_the_sp400_its_clause(script
     for universe in ("sp500", "sp400"):
         report = _full(folder, universe)
         files = written_by_evaluate(report, folder)               # since 20 Dec 2026 evaluate writes a new feature's report (2a)
-        _commit_all(folder)                                       # committed before the next index is run
 
         got = script.summary(report, _Settings(), 12.34, files, {"seconds_in_evaluate": 10.0})
 
@@ -197,7 +203,7 @@ def test_the_stopwatch_times_the_harness_larger_steps_and_changes_no_figure(scri
     _commit_all(folder)
 
     with script.Stopwatch() as watch:
-        timed = _full(folder)
+        timed = _made_here(folder)
     got = watch.read(total=5.0)
 
     assert (returns.for_members, placebo.sticky_row_ts, placebo.sticky_ts, placebo.ics_of, stats.residual) == before     # put back

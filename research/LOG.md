@@ -2389,3 +2389,47 @@ own choice of tests.
 
 **Blockers**
 - None.
+
+## 2026-12-25 · Lead · THE COMMIT HOOK IS FASTER: about 287 seconds before, 207 after, with no test taken out; the registry check reads an unfinished merge; a red team's result files get the short set (first commit 5:12pm, written from 7:32pm NZ, from the clock)
+
+**Done** (branch `lead/faster-hook`)
+- `1e7e6ae` the time measured before anything was changed, by file and by test, with what else ran (`phase_2/hook_times.py`).
+- `26ae3f1` the slowest files share what they set up; the two repairs, tests first (12 of the new tests seen to fail, the
+  controls beside them passing); the faults to plant and their rule, before they were run.
+- `7ca1e8d` the planted faults and the times after.
+- `8192cfd` GitHub's `main`, WS-02 in it. No file conflicted. It was held open before its commit, so the hook ran in an
+  unfinished merge: the old check found 16 problems there, one for each of WS-02's reports, and the new one none.
+- `ffde464` the baseline's rule, and the run timed with WS-02's tests in it.
+- The commit that holds this line: the baseline's result, the hand-over, this entry, the changelog.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- **The whole run**, turn about with no other test run on the PC: 277.5 and 295.7 s before (`hook_times_before_2.json`, `_3`),
+  217.9 and 195.6 s after (`hook_times_after_2.json`, `_3`): 28% less on the two pairs together. The first measure was 308.5 s
+  (`_before_1`). The tests go from 3,712 to 3,759: 47 more, and none fewer.
+- With WS-02's 552 tests in it: 227.2 s for 4,311 (`hook_times_after_ws_02.json`).
+- **By file**, seconds of work, the last pair: `test_lab_harness_registry.py` 315 to 189; WS-06's `test_the_twelve.py` 85 to 18;
+  `test_known_null_3_run.py` 41 to 3; `_2_run.py` 23 to 14; `test_lab_noise_file.py` 20 to 11; `test_lab_registered.py` 45 to 35.
+  `test_lab_registry.py` (103 to 102) and `test_lab_registry_combination.py` (40 to 43) did not fall: they hold 12 new tests, and
+  their time is git's.
+- **Planted faults** (`hook_faults_1.json`, `_2.json`): 79, all caught. 65 were planted in both copies, and of the tests both
+  have the same ones fail before and after; 14 are the repairs' and the sharing's own. With none planted no test fails. Each of the 43 changed
+  tests of the largest file fails by a fault of its own kind in both.
+- **The baseline** at `ffde464`: the rule passes, 2,904 of 2,905 values equal, the commit's name the other (`faster_hook_compare.json`).
+
+**Failed, or not as it should be**
+- In the first round five changed tests had failed by one fault alone, the one that stops every run. The second round was
+  added for them.
+- An unfinished merge also let a bad combination entry through: the check took it for one not committed yet. Found while the tests
+  were written, and put right with the rest.
+- Times taken with both copies running at once showed one file slower that is not. They were thrown away.
+
+**Not done**
+- **No run was timed with two sessions working**, which is when it took 6 to 14 minutes.
+- WS-02's own tests, 131 s of work, were not looked at, and WS-02 is not in `CLOSED`.
+- No package was added, no entry was run, no new feature's return was read, no data was pulled. The hook's own text is not changed.
+
+**Waiting on the owner**
+- The push of this branch, its pull request and its merge.
+
+**Blockers**
+- None.

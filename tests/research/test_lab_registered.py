@@ -15,12 +15,14 @@ from __future__ import annotations
 
 import re
 import subprocess
+import tempfile
 from pathlib import Path
 
 import pytest
 import yaml
 
 from research.lab import registry
+from tests.research.kept import Folder
 
 WS06 = """
 workstream: ws-06
@@ -61,22 +63,42 @@ harness_checks:
 
 
 def _git(repo: Path, *args: str) -> str:
-    done = subprocess.run(["git", "-c", "user.name=test", "-c", "user.email=test@example.test", "-c", "core.autocrlf=false", *args],
+    """git, asked in `repo`. The two settings of its upkeep stop a second program git starts after a commit to tidy up: it
+    changes nothing a test reads (25 Dec 2026)."""
+    done = subprocess.run(["git", "-c", "user.name=test", "-c", "user.email=test@example.test", "-c", "core.autocrlf=false",
+                           "-c", "maintenance.auto=false", "-c", "gc.auto=0", *args],
                           cwd=repo, capture_output=True, text=True, check=True, env=registry.git_env())
     return done.stdout.strip()
 
 
+_KEPT: dict[tuple, Folder] = {}                  # {the files committed: the repository git made of them}, one process (kept.py)
+
+
+def _init(repo: Path) -> None:
+    """What `git init` makes, in a folder that is there: made by git once in a process, without git's sample hooks, and
+    written out as new files each time (tests/research/kept.py)."""
+    if () not in _KEPT:
+        with tempfile.TemporaryDirectory() as made:
+            _git(Path(made), "init", "-q", "--template=")
+            _KEPT[()] = Folder.read(made)
+    _KEPT[()].write(repo)
+
+
 def _repo(tmp_path: Path, files: dict[str, str]) -> Path:
-    """A git repository with the given registry files committed. The answer is its registry folder."""
-    repo = tmp_path / "repo"
-    folder = repo / "research" / "registry"
-    folder.mkdir(parents=True)
-    _git(repo, "init", "-q")
-    for name, text in files.items():
-        (folder / name).write_text(text, encoding="utf-8")
-    _git(repo, "add", "-A")
-    _git(repo, "commit", "-q", "-m", "the registry")
-    return folder
+    """A git repository with the given registry files committed. The answer is its registry folder. The same files are
+    committed once in a process, and the repository is written out as new files each time."""
+    of = tuple(files.items())
+    if of not in _KEPT:
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as made:      # git leaves read-only files
+            _init(Path(made))
+            folder = Path(made) / "research" / "registry"
+            folder.mkdir(parents=True)
+            for name, text in files.items():
+                (folder / name).write_text(text, encoding="utf-8")
+            _git(Path(made), "add", "-A")
+            _git(Path(made), "commit", "-q", "-m", "the registry")
+            _KEPT[of] = Folder.read(made)
+    return _KEPT[of].write(tmp_path / "repo") / "research" / "registry"
 
 
 def _change(folder: Path, name: str, old: str, new: str, *, commit: bool = True) -> None:
