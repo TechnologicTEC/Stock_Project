@@ -2433,3 +2433,37 @@ own choice of tests.
 
 **Blockers**
 - None.
+
+## 2026-12-25 · Lead · THE MARKET CAPS, PART A: the rules for a count from before a deal are measured; the lab's returns miss large hand-outs and splits. STOPPED for the owner's rulings (first commit 8:39pm, written from 9:17pm NZ, from the clock)
+
+**Done** (branch `lead/market-caps-review`; the answers are in `research/reports/02c-market-caps.md`)
+- `12d5163` GitHub's `main` merged in. No conflict, so git ran no test on it here; the next commit ran them all.
+- `5b0d8b4` the methods of the three measurements, before any was run; 51 of the 56 tests seen to fail, the other 5 controls.
+- `d4c4a68` the two deal rules measured. `21c31bd` the returns. `a449a44` a second search, for what the first one turned up.
+- The commit that holds this line: the bound on the recorded mean ICs, report 02c with its test, and the records.
+
+**Numbers** (`research/workstreams/phase_2/results/market_caps_*.json`)
+- Rule (a) blanks 2,068 of 115,181 member months and catches 41 of the 44 wrong ones and 110 of the 170 jumps; 1,506 of the blanked were right.
+  Rule (b) blanks 443 and catches 33 and 83; 137 were right.
+- Under Armour: 32 member holds differ from the right return, by up to 20.5 points. Arconic and CalAtlantic: none.
+- DWDP lacks the reverse split and the hand-out of 3 June 2019 that DD has: 20 member holds, none at 21 days. Nine more keys look the same on
+  another day, and WYN on TNL's; none is ruled.
+- Under Armour alone can change no headline verdict. With every candidate day taken as wrong, a change is not excluded for five in the S&P 500 and for
+  `WS00-H2016` in the S&P 400.
+
+**Failed, or not as it should be**
+- The returns script was started once and stopped after ten minutes, with nothing written: it read a split list from disk for every member month.
+- Its workers would have been able to reach the network: the block was lifted as soon as it was made. Caught before a run, with a test seen to fail.
+- The bound was first written for Under Armour alone and was rewritten before it was run, once the searches had found more names.
+- Phase 1 never looked for an event the adjusted series does not carry. That is how these stayed unseen.
+- The list of "shown old" counts in the deal script cannot be relied on: one tag counts treasury shares for some companies.
+
+**Not done**
+- Part B: nothing of it is begun. WS-02 is not in `CLOSED`. No table, price or list is changed. No entry and no gate was run, and no call was made.
+- Hand-outs worth under 10%, and whether production's prices miss any, were not looked for.
+
+**Waiting on the owner**
+- The six rulings at the end of report 02c.
+
+**Blockers**
+- Part B's rule for issue 1 waits for its ruling.

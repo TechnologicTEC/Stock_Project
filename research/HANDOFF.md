@@ -1,14 +1,49 @@
-# Research hand-over: WS-02 is closed, and what a workstream starts from
+# Research hand-over: the market caps, stopped after part A; and what a workstream starts from
 
-Brought up to date 25 Dec 2026, from 7:32pm NZ (from the clock), by the lead, on branch
-`lead/faster-hook`. **WS-02, quality, is closed and on `main`: all eight entries not shown.** What it leaves for the
-lead is under "The lead's open list". **The commit hook is faster**, the registry check reads an unfinished merge, and
-a red team's result files get the short set: "For the lead", "The hook" and "An unfinished merge". That
-branch waits for its pull request. The next section, on the filed
-figures, is as it was on 24 Dec 2026. After it comes what holds for any workstream, and last the
+Brought up to date 25 Dec 2026, from 9:17pm NZ (from the clock), by the lead, on branch
+`lead/market-caps-review`. **The next section is where the work stands.** WS-02, quality, is closed and on `main`: all eight
+entries not shown. What it leaves for the lead is under "The lead's open list". The faster hook is on `main` too.
+The section after the next, on the filed figures, is as it was on 24 Dec 2026. After it comes what holds for any workstream, and last the
 section on WS-02. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
+
+## The market caps: part A is measured, part B waits for rulings
+
+**In one line**: nothing is changed yet; the answers are in `research/reports/02c-market-caps.md`; six rulings are asked for at its end.
+
+Worktree `.claude/worktrees/market-caps-review`. The review is `research/reviews/market_caps_review.md`; its files are not edited.
+
+- **The lab's returns miss some large hand-outs and splits.** DWDP lacks what DD has for 3 June 2019. ENOV, VYX, YUM, CTXS, PNR, ASH, SNX, XPO, ZD and WYN look the same on
+  one day each and are not ruled. UAA's closes from 8 Apr to 6 Dec 2016 look like the class C share's. **An entry on prices or returns that reads these names reads
+  them wrong, until they are ruled.**
+- **Part B, already ruled**, word for word:
+
+> - Issue 2: no market cap while a count waits. Nextracker stays blank.
+> - Issue 3: an amendment filed by the day replaces the first value.
+> - Issue 4: read 10-KT and 10-QT, for share counts only.
+> - Issue 5: do not read a count dated after the day it was filed.
+> - Issue 12: Johnson Controls is blank through 31 Oct 2016 too.
+> - Issue 8: add the four standing checks. They run when the table is made,
+>   not in the hook.
+> - Hand features share_count_source and share_count_age_days too.
+> - Issues 9, 10 and 11 are known limits: write them down.
+> - Issues 13 and 14: correct the README, the skill and the limit that a
+>   report prints, from the new table's own figures.
+> Tests first, each seen to fail. Make the table to a new file and show
+> that no column changes but those of the market cap, with every changed
+> row put down to one ruling. Keep the old table. No price is changed
+> without a ruling, and nothing recorded is run again. At the end, run the
+> baseline once and hold it to faster_hook_..., with its rule committed
+> first.
+> Also add WS-02 to CLOSED in research/lab/hook_set.py, tests first, in a
+> commit of its own.
+> Commit each step, and stop before any push.
+
+- **Where part B starts**: the ruling on issue 1. `market_caps_deals.py` has the reader of SEC's filing lists (`FilingLists`) and both rules (`blanks`). Part of the list is
+  not on disk for 11,687 member months.
+- **A new table changes the hash** in `phase_2/results/feature_tables.json`, which holds the sectors and SIC codes too: one file gives all three.
+- **WS-01 does not start on this table** until part B is done.
 
 ## The filed figures: what was decided and what came out
 
@@ -626,9 +661,9 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 
 ## What comes next
 
-1. **The faster hook's pull request**, from branch `lead/faster-hook`. The owner pushes, opens and merges it.
-   WS-02's is merged (25 Dec 2026). Then the four points of "The lead's open list", above; WS-02 in `CLOSED` is one of
-   them, left to a later session on the owner's word.
+1. **The market caps**: the owner's rulings on report 02c, then part B, on branch `lead/market-caps-review`. WS-02 in
+   `CLOSED` is part of it. Then the other three points of "The lead's open list", above. The faster hook's pull request and
+   WS-02's are merged (25 Dec 2026).
 2. **WS-06 is closed.** The lead's check of its branch and of its findings report is
    made, its pull request is merged, and the list it left for the lead is done (24 Dec
    2026). **The FDR step waits** until the program's entries are all in (project

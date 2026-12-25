@@ -10587,3 +10587,17 @@ the check read the merge the same wrong way for both.
 
 **What shows that no check was loosened**: 79 planted faults, by a rule committed before the first round was run
 (`phase_2/hook_faults.py`). The baseline gives the same figures (`faster_hook_compare.json`).
+
+## 2026-12-25 (THE MARKET CAPS, PART A: measured, nothing changed)
+
+**What was added**: three scripts and a second search in `research/workstreams/phase_2/` (`market_caps_deals.py`, `market_caps_returns.py`,
+`market_caps_returns_more.py`, `market_caps_ic_bound.py`), their five results, and report 02c. No code of the lab, table, price or list is changed.
+
+**Readings settled by the lead, for the owner to strike**
+- A completed deal is an 8-K, or an 8-K12B or 8-K12G3, with item 2.01; an amendment is not one. It counts from its filing day. Report 02c gives what each
+  choice moves.
+- An S-4 counts with its amendments. "12 months" is 365 days before the deal's filing day.
+- A blanked month's figure is "right" within 5% of the first count after the deal, and "wrong" beyond the review's 1.25 times.
+- The bound takes every candidate day of 15% or more as wrong, real moves among them, so that no name is judged by eye.
+
+**Found and not ruled**: DWDP on 3 June 2019 and ten candidates (report 02c, Section 2).
