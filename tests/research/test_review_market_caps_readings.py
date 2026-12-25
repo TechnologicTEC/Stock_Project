@@ -113,6 +113,16 @@ def test_what_became_of_a_pending_count():
     held = [first, waiting, entry("2021-05-10", "pending", 251), entry("2021-08-10", "accepted", 252)]                 # a repeat that was contradicted, then accepted
     assert M.became(held, d("2021-02-22")) == M.ACCEPTED_LATER
     assert M.became([first, waiting], d("2021-02-22")) == M.NOT_SETTLED
+    # the first run's flaw: two levels 2 times apart, and the next count back at the old one, within 2 times of both
+    wrong = [entry("2023-05-01", "accepted", 3752), entry("2023-08-01", "pending", 1823), entry("2023-10-30", "accepted", 3640)]
+    assert M.became(wrong, d("2023-08-01")) == M.DROPPED
+
+
+def test_a_count_a_thousand_times_the_average_is_counted_apart():
+    from research.reviews.market_caps import measures as M
+
+    assert [M.where_beside(ratio) for ratio in (1000.0, 960.0, 0.00102, 1_040_000.0, 1e-6)] == [M.ANOTHER_SCALE] * 5
+    assert [M.where_beside(ratio) for ratio in (0.745, 1.0, 1.5, 300.0, 0.01)] == ["0.5 to 0.8", "0.8 to 1.25", "1.25 to 2", "over 2", "under 0.5"]
 
 
 def test_the_count_pending_on_a_day():
@@ -137,3 +147,24 @@ def test_jumps_beyond_each_line_and_the_close_of_the_as_of_day():
     assert M.after_the_close("2016-01-27T00:01:05.000Z", day) == "accepted before the close"                               # an evening two days before
     assert M.after_the_close("2021-07-30T20:00:00.000Z", d("2021-07-30")) == "accepted at or after 4pm New York on the as-of day"   # summer: 4:00pm
     assert M.after_the_close(None, day) == "no acceptance time on disk"
+
+
+# --- the table made again --------------------------------------------------------------------------------------------
+
+def test_a_cell_made_again_is_held_to_the_cell_on_disk():
+    from research.reviews.market_caps import rebuild as B
+
+    assert B.same(None, float("nan")) and B.same(float("nan"), None) and not B.same(1.0, None) and not B.same(None, "x")
+    assert B.same(1e9, 1e9 * (1 + 1e-13)) and not B.same(1e9, 1e9 * (1 + 1e-9))
+    assert B.same(d("2020-01-31"), "2020-01-31") and not B.same("0000004281", "0000833444")
+    assert B.same(True, True) and not B.same(True, False)
+
+
+def test_the_rows_that_differ_are_listed_by_column():
+    import pandas as pd
+
+    from research.reviews.market_caps import rebuild as B
+
+    made = pd.DataFrame({"cik": ["1", "2", None], "market_cap": [1e9, 2e9, None]})
+    kept = pd.DataFrame({"cik": ["1", "9", None], "market_cap": [1e9, 2.5e9, 3e9]})
+    assert B.differing(made, kept, ["cik", "market_cap"]) == {"cik": [1], "market_cap": [1, 2]}

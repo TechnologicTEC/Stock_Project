@@ -9,9 +9,10 @@ split scaling, its quarter's averages); nothing of the lab's is changed.
   1 held        Member months whose row says "the last accepted count: the newest is pending", and those with no
                 market cap because the last accepted count grew too old while one was pending. For each: the pending
                 count over the count in use, on one share basis, and what became of the pending count in the walk:
-                ACCEPTED LATER at its own level (the change was real, so the count in use was at the wrong level),
-                DROPPED (the next count was back at the old level: the hold was right), or not settled by the last
-                filing on disk.
+                ACCEPTED LATER (the next count the walk accepted is nearer, as a ratio, to the pending one than to the
+                one in use: the new level lasted), DROPPED (it is nearer the one in use: the hold was right), or not
+                settled by the last filing on disk. A level that lasted is a real change, or an error the company
+                filed again: the ratio tells them apart, and each row gives it.
   2 dated ahead Member months whose count describes a day after the day it was filed (a cover page dated a year
                 ahead): how many, which names, and how far the count in use is from the newest count that describes a
                 day on or before its own filing day.
@@ -22,8 +23,15 @@ split scaling, its quarter's averages); nothing of the lab's is changed.
                 times, either way.
   5 beside the  For every member month on an ordinary count (cover page or engine tag): the scaled count over the
     average     newest quarter's average public that day (the lab's own reading of it, up to 280 days old, scaled the
-                lab's way). Under 0.8 or over 1.25 is where a count of one class, a class counted twice, another scale
-                or another company would show. Counted by band, with the names that are outside in six months or more.
+                lab's way). Under 0.8 or over 1.25 is where a count of one class, a class counted twice or another
+                company would show. A count about a thousand or a million times the average (within 5%) is counted
+                apart: one of the two was filed in thousands or millions. Counted by band, with the names that are
+                outside, and not at another scale, in six months or more.
+
+RUN AGAIN, once. The first run (kept as results/measures_run1.json) said a pending count was "accepted later at its own
+level" when the next accepted count was within 2 times of it, which is also true of a count back at the old level
+when the two levels are 2 times apart (one name, 2 member months); and it put a count a thousand times the average in
+the band "over 2" with the rest. Both lines have a test since. The review reads the second run alone.
 
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.market_caps.measures
 """
@@ -45,7 +53,7 @@ WINDOW_END = date(2024, 4, 30)
 PENDING = "the last accepted count: the newest is pending"
 PENDING_TOO_OLD = "the newest count is pending and the last accepted count is over 200 days old"
 ORDINARY = ("cover page", "engine tag")
-ACCEPTED_LATER, DROPPED, NOT_SETTLED = "accepted later at its own level", "dropped: the next count was back at the old level", "not settled by the last filing on disk"
+ACCEPTED_LATER, DROPPED, NOT_SETTLED = "accepted later: the new level lasted", "dropped: the next count was back at the old level", "not settled by the last filing on disk"
 JUMP_LINES = (1.25, 1.5, 2.0)
 BANDS = ((0.5, "under 0.5"), (0.8, "0.5 to 0.8"), (1.25, "0.8 to 1.25"), (2.0, "1.25 to 2"), (math.inf, "over 2"))
 OUTSIDE_MONTHS = 6
@@ -63,11 +71,25 @@ def off_by(ratio: float) -> float:
     return max(ratio, 1 / ratio)
 
 
+ANOTHER_SCALE = "about a thousand or a million times apart: one of the two is at another scale"
+
+
+def where_beside(ratio: float) -> str:
+    """Where a count stands beside the average: its band, unless the two are a thousand or a million times apart
+    (within 5%), which is one of them filed in thousands or millions and not a matter of classes."""
+    for scale in (1e3, 1e6, 1e-3, 1e-6):
+        if abs(ratio / scale - 1) <= 0.05:
+            return ANOTHER_SCALE
+    return band(ratio)
+
+
 def became(log: list, pending_day: date) -> str:
     """What the walk did with the count that was pending from `pending_day`: the log's next entry after it."""
     level = next(entry["count"]["value"] for entry in log if entry["day"] == pending_day and entry["what"] == "pending")
+    in_use = [entry["count"]["value"] for entry in log if entry["day"] < pending_day and entry["what"] == "accepted"][-1]
     for after in (entry for entry in log if entry["day"] > pending_day):
-        at_its_level = 0.5 <= after["count"]["value"] / level <= 2.0
+        value = after["count"]["value"]
+        at_its_level = 0.5 <= value / level <= 2.0 and abs(math.log(value / level)) < abs(math.log(value / in_use))
         if after["what"] == "accepted":
             return ACCEPTED_LATER if at_its_level else DROPPED
         if not at_its_level:
@@ -239,14 +261,14 @@ def main() -> None:
             else:
                 since = market_cap.split_scaling(average, market_cap.count_before(average, got["averages"]), splits(row["ticker"]), row["date"])["factor"]
                 ratio = row["shares"] / (average["value"] * since)
-                word = band(ratio)
+                word = where_beside(ratio)
                 of_name.setdefault(row["ticker"], []).append((row["date"], ratio))
             beside[("every month", word)] += 1
             if row["date"] <= WINDOW_END:
                 beside[("in the test window", word)] += 1
         outside = {}
         for key, pairs in of_name.items():
-            off = [(day, ratio) for day, ratio in pairs if ratio < 0.8 or ratio > 1.25]
+            off = [(day, ratio) for day, ratio in pairs if (ratio < 0.8 or ratio > 1.25) and where_beside(ratio) != ANOTHER_SCALE]
             if len(off) >= OUTSIDE_MONTHS:
                 outside[key] = {"member_months_outside": len(off), "of": len(pairs), "in_the_test_window": sum(1 for day, _ in off if day <= WINDOW_END),
                                 "median_ratio_outside": round(median(ratio for _, ratio in off), 3), "first": min(day for day, _ in off), "last": max(day for day, _ in off)}

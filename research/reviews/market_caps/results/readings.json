@@ -1,0 +1,565 @@
+{
+  "what_it_is": "\nEACH DIFFERENCE PUT DOWN TO ONE CHOICE: the red team's own market cap made again with ONE choice of its reading moved\nto the lab's, for each of eight choices, and with all eight moved. NO RETURN IS READ, NO ENTRY IS RUN, NO CALL IS MADE.\n\nWRITTEN AFTER THE LAB'S CODE WAS READ, and after the comparison as committed was made (compare.json, 359 member months\ndiffer). own_caps.py is not changed: it stays as it was written blind. The rule it serves is in own_caps.py's first\nlines: \"a kind of difference is put down to a choice only by moving that one choice to the lab's and counting again.\"\n\nTHE EIGHT CHOICES, this side's first and the lab's second:\n  forms          every form a count is filed in | annual and quarterly reports alone (10-K, 10-Q, 20-F, 40-F and their\n                 amendments; so no transition report, 10-KT or 10-QT)\n  one day        of two values filed for one day a count describes, the one filed later | the one filed FIRST\n  dated ahead    a count that describes a day after the day it was filed is not read | it is read like any other\n  in the count   every split after the day a count describes scales it | a split on or before the day the count was\n                 FILED does not, where the count is nearer (as a ratio) to the split's factor times the count before it\n                 than to the count before it (the lab's market_cap.split_scaling, in this side's own lines)\n  split factor   the simplest fraction near the step, found with this side's thresholds | the step as found: the median\n                 ratio of the five bars before over the five from the day, where one bar's ratio differs from the next by\n                 over 1%, and a fix matched on its own day (the lab's lab0.splits.split_events, in this side's own lines)\n  the average    a quarter of 80 to 100 days, the value filed later | 75 to 100 days, the value filed first, and of the\n                 periods that end on one day the shortest\n  sheet tag      us-gaap:CommonStockSharesOutstanding | what the lab's market_cap.counts_from hands over as \"engine tag\"\n                 (the engine's own function, with two tags of foreign filers)\n  bars           this side's reading of price_pieces.csv | the lab's own door, research.lab.prices.own_bars\n\nRule C is this side's own in every reading. What is left with all eight moved is read row by row.\n\nCOUNTED, for each reading, by index, in every month and in the test window (as-of days to 30 April 2024): each kind of\nown_caps.compare. And for the member months that differ as committed: which single choice, moved, makes the two sides\nagree (one, several, none but all eight together, or not even those).\n\nEvery row of every reading is kept in the working copy's own research/data/reviews/market_caps/readings_<index>.parquet\n(git-ignored).\n\nRUN AGAIN, once. The first run (kept as results/readings_run1.json) counted a member month where NEITHER side has a\nmarket cap as a difference: the lab's blank came back from a table as not-a-number and was taken for a figure. So its\ncounts by reading are too high by the member months with none on both sides (2,279 and 1,879), and its \"left with all\neight moved\" holds them. The line that reads a blank (`kinds_of`) has a test since. The review reads the second run\nalone.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.reviews.market_caps.readings\n",
+  "no_return_read": true,
+  "commit": "689cd6c87671fc59e3dd6806b460172bdba73b0b",
+  "working_copy_clean": false,
+  "readings": [
+    "as committed",
+    "forms",
+    "one day",
+    "dated ahead",
+    "in the count",
+    "split factor",
+    "the average",
+    "sheet tag",
+    "bars",
+    "all eight"
+  ],
+  "indexes": {
+    "sp500": {
+      "member_months": 66547,
+      "by_reading": {
+        "as committed": {
+          "every month": {
+            "agree": 64141,
+            "agree: both none": 2279,
+            "within 2%": 92,
+            "2% to 2 times": 27,
+            "over 2 times": 5,
+            "the lab has one, this side none": 3
+          },
+          "in the test window": {
+            "agree": 48934,
+            "agree: both none": 1908,
+            "within 2%": 76,
+            "2% to 2 times": 27,
+            "over 2 times": 5,
+            "the lab has one, this side none": 3
+          }
+        },
+        "forms": {
+          "every month": {
+            "agree": 64159,
+            "agree: both none": 2279,
+            "within 2%": 80,
+            "2% to 2 times": 21,
+            "over 2 times": 5,
+            "the lab has one, this side none": 3
+          },
+          "in the test window": {
+            "agree": 48952,
+            "agree: both none": 1908,
+            "within 2%": 64,
+            "2% to 2 times": 21,
+            "over 2 times": 5,
+            "the lab has one, this side none": 3
+          }
+        },
+        "one day": {
+          "every month": {
+            "agree": 64163,
+            "agree: both none": 2279,
+            "within 2%": 75,
+            "2% to 2 times": 22,
+            "over 2 times": 5,
+            "the lab has one, this side none": 3
+          },
+          "in the test window": {
+            "agree": 48953,
+            "agree: both none": 1908,
+            "within 2%": 62,
+            "2% to 2 times": 22,
+            "over 2 times": 5,
+            "the lab has one, this side none": 3
+          }
+        },
+        "dated ahead": {
+          "every month": {
+            "agree": 64144,
+            "agree: both none": 2279,
+            "within 2%": 89,
+            "2% to 2 times": 27,
+            "over 2 times": 5,
+            "the lab has one, this side none": 3
+          },
+          "in the test window": {
+            "agree": 48937,
+            "agree: both none": 1908,
+            "within 2%": 73,
+            "2% to 2 times": 27,
+            "over 2 times": 5,
+            "the lab has one, this side none": 3
+          }
+        },
+        "in the count": {
+          "every month": {
+            "agree": 64163,
+            "agree: both none": 2279,
+            "within 2%": 92,
+            "2% to 2 times": 11,
+            "over 2 times": 2
+          },
+          "in the test window": {
+            "agree": 48956,
+            "agree: both none": 1908,
+            "within 2%": 76,
+            "2% to 2 times": 11,
+            "over 2 times": 2
+          }
+        },
+        "split factor": {
+          "every month": {
+            "agree": 64201,
+            "agree: both none": 2279,
+            "within 2%": 32,
+            "2% to 2 times": 27,
+            "over 2 times": 5,
+            "the lab has one, this side none": 3
+          },
+          "in the test window": {
+            "agree": 48981,
+            "agree: both none": 1908,
+            "within 2%": 29,
+            "2% to 2 times": 27,
+            "over 2 times": 5,
+            "the lab has one, this side none": 3
+          }
+        },
+        "the average": {
+          "every month": {
+            "agree": 64141,
+            "agree: both none": 2279,
+            "within 2%": 92,
+            "2% to 2 times": 27,
+            "over 2 times": 5,
+            "the lab has one, this side none": 3
+          },
+          "in the test window": {
+            "agree": 48934,
+            "agree: both none": 1908,
+            "within 2%": 76,
+            "2% to 2 times": 27,
+            "over 2 times": 5,
+            "the lab has one, this side none": 3
+          }
+        },
+        "sheet tag": {
+          "every month": {
+            "agree": 64141,
+            "agree: both none": 2279,
+            "within 2%": 92,
+            "2% to 2 times": 27,
+            "over 2 times": 5,
+            "the lab has one, this side none": 3
+          },
+          "in the test window": {
+            "agree": 48934,
+            "agree: both none": 1908,
+            "within 2%": 76,
+            "2% to 2 times": 27,
+            "over 2 times": 5,
+            "the lab has one, this side none": 3
+          }
+        },
+        "bars": {
+          "every month": {
+            "agree": 64143,
+            "agree: both none": 2279,
+            "within 2%": 92,
+            "2% to 2 times": 27,
+            "over 2 times": 3,
+            "the lab has one, this side none": 3
+          },
+          "in the test window": {
+            "agree": 48936,
+            "agree: both none": 1908,
+            "within 2%": 76,
+            "2% to 2 times": 27,
+            "over 2 times": 3,
+            "the lab has one, this side none": 3
+          }
+        },
+        "all eight": {
+          "every month": {
+            "agree": 64268,
+            "agree: both none": 2279
+          },
+          "in the test window": {
+            "agree": 49045,
+            "agree: both none": 1908
+          }
+        }
+      },
+      "the_differences_as_committed_put_down_to": {
+        "every month": {
+          "split factor": 60,
+          "in the count": 22,
+          "one day": 22,
+          "forms": 18,
+          "dated ahead": 3,
+          "bars": 2
+        },
+        "in the test window": {
+          "split factor": 47,
+          "in the count": 22,
+          "one day": 19,
+          "forms": 18,
+          "dated ahead": 3,
+          "bars": 2
+        },
+        "names": {
+          "bars": [
+            "VAL"
+          ],
+          "dated ahead": [
+            "KEY"
+          ],
+          "forms": [
+            "GPN",
+            "JEF",
+            "LHX",
+            "MNK",
+            "PRGO",
+            "UAA",
+            "VFC"
+          ],
+          "in the count": [
+            "BF-B",
+            "GOOGL",
+            "HRL",
+            "SHW",
+            "TJX"
+          ],
+          "one day": [
+            "HAS",
+            "IPG",
+            "KR",
+            "ROP",
+            "SEE",
+            "WFC",
+            "YUM",
+            "ZTS"
+          ],
+          "split factor": [
+            "AAPL",
+            "AFL",
+            "AIV",
+            "ANET",
+            "APH",
+            "AVGO",
+            "CMG",
+            "COO",
+            "CRWD",
+            "CTAS",
+            "DXCM",
+            "EW",
+            "FAST",
+            "FTNT",
+            "HON",
+            "HSIC",
+            "MCHP",
+            "MNST",
+            "NEE",
+            "NVDA",
+            "ODFL",
+            "ORLY",
+            "ROL",
+            "SLG",
+            "SNDK",
+            "WRB"
+          ]
+        }
+      },
+      "left_with_all_eight_moved": {
+        "member_months": 0,
+        "in_the_test_window": 0,
+        "by_kind": {},
+        "by_name": {}
+      }
+    },
+    "sp400": {
+      "member_months": 52800,
+      "by_reading": {
+        "as committed": {
+          "every month": {
+            "agree": 50696,
+            "agree: both none": 1872,
+            "within 2%": 68,
+            "the lab has one, this side none": 65,
+            "over 2 times": 53,
+            "2% to 2 times": 39,
+            "this side has one, the lab none": 7
+          },
+          "in the test window": {
+            "agree": 38800,
+            "agree: both none": 1384,
+            "the lab has one, this side none": 65,
+            "within 2%": 54,
+            "over 2 times": 53,
+            "2% to 2 times": 37,
+            "this side has one, the lab none": 7
+          }
+        },
+        "forms": {
+          "every month": {
+            "agree": 50721,
+            "agree: both none": 1878,
+            "the lab has one, this side none": 65,
+            "over 2 times": 53,
+            "within 2%": 43,
+            "2% to 2 times": 39,
+            "this side has one, the lab none": 1
+          },
+          "in the test window": {
+            "agree": 38825,
+            "agree: both none": 1390,
+            "the lab has one, this side none": 65,
+            "over 2 times": 53,
+            "2% to 2 times": 37,
+            "within 2%": 29,
+            "this side has one, the lab none": 1
+          }
+        },
+        "one day": {
+          "every month": {
+            "agree": 50715,
+            "agree: both none": 1872,
+            "the lab has one, this side none": 65,
+            "within 2%": 61,
+            "over 2 times": 53,
+            "2% to 2 times": 27,
+            "this side has one, the lab none": 7
+          },
+          "in the test window": {
+            "agree": 38814,
+            "agree: both none": 1384,
+            "the lab has one, this side none": 65,
+            "over 2 times": 53,
+            "within 2%": 50,
+            "2% to 2 times": 27,
+            "this side has one, the lab none": 7
+          }
+        },
+        "dated ahead": {
+          "every month": {
+            "agree": 50727,
+            "agree: both none": 1872,
+            "the lab has one, this side none": 65,
+            "over 2 times": 53,
+            "within 2%": 52,
+            "2% to 2 times": 24,
+            "this side has one, the lab none": 7
+          },
+          "in the test window": {
+            "agree": 38824,
+            "agree: both none": 1384,
+            "the lab has one, this side none": 65,
+            "over 2 times": 53,
+            "within 2%": 45,
+            "2% to 2 times": 22,
+            "this side has one, the lab none": 7
+          }
+        },
+        "in the count": {
+          "every month": {
+            "agree": 50702,
+            "agree: both none": 1872,
+            "within 2%": 68,
+            "the lab has one, this side none": 65,
+            "over 2 times": 53,
+            "2% to 2 times": 33,
+            "this side has one, the lab none": 7
+          },
+          "in the test window": {
+            "agree": 38806,
+            "agree: both none": 1384,
+            "the lab has one, this side none": 65,
+            "within 2%": 54,
+            "over 2 times": 53,
+            "2% to 2 times": 31,
+            "this side has one, the lab none": 7
+          }
+        },
+        "split factor": {
+          "every month": {
+            "agree": 50711,
+            "agree: both none": 1872,
+            "the lab has one, this side none": 65,
+            "within 2%": 53,
+            "over 2 times": 53,
+            "2% to 2 times": 39,
+            "this side has one, the lab none": 7
+          },
+          "in the test window": {
+            "agree": 38811,
+            "agree: both none": 1384,
+            "the lab has one, this side none": 65,
+            "over 2 times": 53,
+            "within 2%": 43,
+            "2% to 2 times": 37,
+            "this side has one, the lab none": 7
+          }
+        },
+        "the average": {
+          "every month": {
+            "agree": 50701,
+            "agree: both none": 1873,
+            "the lab has one, this side none": 65,
+            "within 2%": 63,
+            "over 2 times": 53,
+            "2% to 2 times": 39,
+            "this side has one, the lab none": 6
+          },
+          "in the test window": {
+            "agree": 38805,
+            "agree: both none": 1385,
+            "the lab has one, this side none": 65,
+            "over 2 times": 53,
+            "within 2%": 49,
+            "2% to 2 times": 37,
+            "this side has one, the lab none": 6
+          }
+        },
+        "sheet tag": {
+          "every month": {
+            "agree": 50696,
+            "agree: both none": 1872,
+            "within 2%": 68,
+            "the lab has one, this side none": 65,
+            "over 2 times": 53,
+            "2% to 2 times": 39,
+            "this side has one, the lab none": 7
+          },
+          "in the test window": {
+            "agree": 38800,
+            "agree: both none": 1384,
+            "the lab has one, this side none": 65,
+            "within 2%": 54,
+            "over 2 times": 53,
+            "2% to 2 times": 37,
+            "this side has one, the lab none": 7
+          }
+        },
+        "bars": {
+          "every month": {
+            "agree": 50816,
+            "agree: both none": 1872,
+            "within 2%": 68,
+            "2% to 2 times": 33,
+            "this side has one, the lab none": 7,
+            "over 2 times": 4
+          },
+          "in the test window": {
+            "agree": 38920,
+            "agree: both none": 1384,
+            "within 2%": 54,
+            "2% to 2 times": 31,
+            "this side has one, the lab none": 7,
+            "over 2 times": 4
+          }
+        },
+        "all eight": {
+          "every month": {
+            "agree": 50917,
+            "agree: both none": 1879,
+            "over 2 times": 4
+          },
+          "in the test window": {
+            "agree": 39005,
+            "agree: both none": 1391,
+            "over 2 times": 4
+          }
+        }
+      },
+      "the_differences_as_committed_put_down_to": {
+        "every month": {
+          "bars": 120,
+          "forms": 31,
+          "dated ahead": 31,
+          "one day": 19,
+          "split factor": 15,
+          "in the count": 6,
+          "the average": 6,
+          "left with all eight moved": 4
+        },
+        "in the test window": {
+          "bars": 120,
+          "forms": 31,
+          "dated ahead": 24,
+          "one day": 14,
+          "split factor": 11,
+          "in the count": 6,
+          "the average": 6,
+          "left with all eight moved": 4
+        },
+        "names": {
+          "bars": [
+            "BMS",
+            "TCF",
+            "VAL"
+          ],
+          "dated ahead": [
+            "AAL",
+            "ACM",
+            "BERY",
+            "FL",
+            "NARI"
+          ],
+          "forms": [
+            "AZPN",
+            "CMP",
+            "DY",
+            "ESL",
+            "HRB",
+            "KD",
+            "LDOS",
+            "LIVN",
+            "OA",
+            "OSK",
+            "RGLD",
+            "UA/UAA"
+          ],
+          "in the count": [
+            "AOS"
+          ],
+          "left with all eight moved": [
+            "VAL"
+          ],
+          "one day": [
+            "AMED",
+            "BJ",
+            "HRB",
+            "MKTX",
+            "PLT",
+            "VC",
+            "VMI"
+          ],
+          "split factor": [
+            "AOS",
+            "CGNX",
+            "EXLS",
+            "GEO",
+            "IBKR",
+            "SGI",
+            "SLG",
+            "TTEK",
+            "WRB"
+          ],
+          "the average": [
+            "WSO"
+          ]
+        }
+      },
+      "left_with_all_eight_moved": {
+        "member_months": 4,
+        "in_the_test_window": 4,
+        "by_kind": {
+          "over 2 times": 4
+        },
+        "by_name": {
+          "VAL": 4
+        }
+      }
+    }
+  }
+}
