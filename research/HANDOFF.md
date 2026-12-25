@@ -1,8 +1,10 @@
 # Research hand-over: WS-02 is closed, and what a workstream starts from
 
-Brought up to date 25 Dec 2026, from 5:33pm NZ (from the clock), by the lead, on branch
-`research/ws-02-quality`. **WS-02, quality, is closed: all eight entries not shown. What is left of it is its
-pull request.** What it leaves for the lead is under "The lead's open list". The next section, on the filed
+Brought up to date 25 Dec 2026, from 7:32pm NZ (from the clock), by the lead, on branch
+`lead/faster-hook`. **WS-02, quality, is closed and on `main`: all eight entries not shown.** What it leaves for the
+lead is under "The lead's open list". **The commit hook is faster**, the registry check reads an unfinished merge, and
+a red team's result files get the short set: "For the lead", "The hook" and "An unfinished merge". That
+branch waits for its pull request. The next section, on the filed
 figures, is as it was on 24 Dec 2026. After it comes what holds for any workstream, and last the
 section on WS-02. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
@@ -300,14 +302,17 @@ and cleared".
 **The hook is the check.** It runs in your worktree at each commit and refuses
 the commit on a failure. Since 23 Dec 2026 a commit of nothing but run files,
 recorded results or notes runs a short set, in about 40 seconds, with your findings
-report's own tests once you have them (`tests/research/ws_XX/test_findings.py`). Any code
+report's own tests once you have them (`tests/research/ws_XX/test_findings.py`). **Since 25 Dec
+2026 a red team's result files are run files too**: a `.json` or `.md` added to
+`research/reviews/ws_XX/results/`. Any code there runs everything, and so does a result file that is
+changed, renamed or deleted, in either folder. Any code
 change runs every research test, and so does the commit that holds a hand-over,
 your session's last. "Every" leaves out the closed WS-06's tests where nothing they
-read has changed. The hook says which it ran, and why. Everything takes a little over
-four minutes: 247 to 276 seconds at the five commits of 24 Dec 2026. The line is five minutes
+read has changed. The hook says which it ran, and why. Everything takes under four minutes
+since 25 Dec 2026: 4,308 passed, 3 skipped, in 211 seconds at `8192cfd`, WS-02's tests in it, with one
+session working. The line is five minutes
 with one session and seven with two; a time over it goes in your log, and you tell the
-lead. Run nothing of your own beside a commit. At `6a90654` everything read 3,185 passed,
-3 skipped, in 254 seconds.
+lead. Run nothing of your own beside a commit.
 
 ## The scans that read your code
 
@@ -481,10 +486,30 @@ the main folder's `.git/hooks/pre-commit`; the one before it is beside it, as
 is copied again, on the owner's word. The change of 24 Dec 2026, in the comment alone, was
 copied that day at 12:34pm NZ. Which tests are run is `research/lab/hook_set.py`, which the hook
 reads from the branch it runs in. A workstream that closes is added to `CLOSED` there.
-**Where the time goes** (`6a90654`, 795 seconds of work over four workers): 38% is
-`test_lab_harness_registry.py`, 10% `test_lab_registry.py`, 12% WS-06's tests. So leaving
-those out saves about 24 seconds at best; the one run timed without them took 249 seconds,
-against 247 with them, inside the ordinary swing between runs.
+
+**Its time, before and after 25 Dec 2026** (`phase_2/results/hook_times_*.json`; no other test run was on the PC):
+
+| Run | Tests | Seconds | Seconds of work, over four workers |
+|---|---|---|---|
+| Before, three runs | 3,712 | 308.5, 277.5, 295.7 | 1,051, 1,009, 896 |
+| After, two runs, turn about with the last two | 3,759 | 217.9, 195.6 | 725, 648 |
+| After, with WS-02's tests in it, one run | 4,311 | 227.2 | 774 |
+
+- **Nothing was measured with two sessions working.** The work is 28% less, so those runs should fall in step, and nobody has seen it.
+- **The PC's own speed moves the times.** Under a long load its processor slowed from over twice its base speed to about 80% of it,
+  and files nobody had changed took up to 70% longer (read off the screen that day, in no result file). Compare two commits turn about, never one now and one an hour ago.
+- **Where the time goes now** (774 seconds of work): 25% `test_lab_harness_registry.py`, 17% WS-02's tests, 13%
+  `test_lab_registry.py`, 5% `test_lab_registry_combination.py`, 3% WS-06's.
+- **What is left is mostly git.** The registry check asks git four questions for each report. One test, the check of the program's
+  own registry, takes 16 seconds with 42 reports, is in the short set too, and grows with every workstream. If the time comes back,
+  asking git once for a file's reports is the place to start.
+- To time it again: `python -m research.workstreams.phase_2.hook_times <name>`, with nothing beside it.
+
+**How the tests share what they set up** (25 Dec 2026). A made-up run that many tests read is made once in a process
+(`_the_run`, `test_lab_harness_registry.py`), a small repository once (`tests/research/kept.py`), a made-up name of WS-06's once
+(`ws_06/made_up.py`). Each test gets a copy of its own. **A test that changes the lab, or the registry first, makes its own run
+with `harness.evaluate`**; `_the_run` refuses it. That the tests still catch what they are for was shown with 79 planted faults
+(`phase_2/hook_faults.py`, `results/hook_faults_1.json` and `_2.json`).
 
 **When the lab's code changes**, the baseline is run and compared the same way:
 `research/workstreams/phase_2/baseline_names_rerun.py` and
@@ -492,18 +517,22 @@ against 247 with them, inside the ordinary swing between runs.
 it passed on 23 Dec 2026. The baseline does not call the harness. For a change to
 `engine/`, the pattern is `baseline_engine_words_rerun.py` and its compare.
 
-**The latest baseline is `review_24_dec_...`**, on today's pin, at `763f2f4`
-(`baseline_review_rerun.py` and its compare; 30 seconds). Hold the next one to it.
+**The latest baseline is `faster_hook_...`**, on today's pin, at `ffde464`
+(`baseline_faster_hook_rerun.py` and its compare; 45 seconds). Hold the next one to it.
 
-**Merging `main` into a branch, where `main` brings a workstream's reports and the log
-conflicts.** The hook then runs before the merge is a commit, and the registry check
-refuses every report it brings ("has a change git has not committed"). Merge the
-workstream's own last commit first, which does not touch the log, then `main`. The files
-come out the same, and the hook passes on them all (done on 24 Dec 2026). Why: the check
-asks `HEAD` whether a report is committed, and until the merge commit exists `HEAD` does not
-have what the merge brings (`LOG.md`, 24 Dec 2026, "THE COMBINATION ENTRY"; what would settle
-it is there, and waits for the owner). **A merge with no conflict runs no test on this PC**: git does
-not call the pre-commit hook for it. GitHub's run on the pull request is its check.
+**An unfinished merge** (the owner, 25 Dec 2026: "the registry check must not read an unfinished merge as a finished one").
+Merge `main` in one step, whatever conflicts: the way round of 24 Dec 2026, in two steps, is not needed any more. When a merge stops at
+a conflict the hook runs before the merge is a commit, and `HEAD` has nothing of what the merge brings. So where `HEAD` does not
+hold a thing, the check now asks the commit being merged in:
+- a report counts as committed where it is staged, and on disk, exactly as that commit has it. One changed on the way, staged or
+  not, is refused, and so is one the other branch changed after it was added;
+- a combination entry is held to its first commit there. Until then a bad one a merge brought was let through without a word;
+- a lead's clearance a merge brings is read, by the check alone. A run still refuses it, and still needs a clean working copy.
+
+Met for real that day: with WS-02 being merged in, the old check found 16 problems, one for each of its reports, and the new one
+none. **A merge with no conflict runs no test on this PC**: git does
+not call the pre-commit hook for it. GitHub's run on the pull request is its check. `git merge --no-commit --no-ff`
+and then `git commit` runs the hook on it.
 
 **The pin moved on 23 Dec 2026**, on the owner's word, to `975364f`: only the
 engine's comments changed, and the baseline gave the same figures. A branch made
@@ -597,8 +626,9 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 
 ## What comes next
 
-1. **WS-02's pull request**, from branch `research/ws-02-quality`. The owner pushes, opens and merges it.
-   Then the four points of "The lead's open list", above.
+1. **The faster hook's pull request**, from branch `lead/faster-hook`. The owner pushes, opens and merges it.
+   WS-02's is merged (25 Dec 2026). Then the four points of "The lead's open list", above; WS-02 in `CLOSED` is one of
+   them, left to a later session on the owner's word.
 2. **WS-06 is closed.** The lead's check of its branch and of its findings report is
    made, its pull request is merged, and the list it left for the lead is done (24 Dec
    2026). **The FDR step waits** until the program's entries are all in (project
@@ -606,8 +636,7 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
    its reason, and before a run saved its noise t values. They stay as they are.
 3. **The combination entry is built** (24 Dec 2026), with the S&P 400 report's first table,
    the noise t values and the hook's choice of tests. All of it is on `main`.
-4. **Waiting for the owner's word**: how the registry check reads an unfinished merge; and which
-   workstream is next.
+4. **Waiting for the owner's word**: which workstream is next.
 
 ## WS-02, quality: closed
 

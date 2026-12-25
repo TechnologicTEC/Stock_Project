@@ -10562,3 +10562,28 @@ The tags added to the check's own lists stand.
 
 **The runs that did not pass are kept**: `filed_check_right_company_run2.json` and
 `filed_check_two_ways_run4.json`. No check's rule was loosened and neither reading was changed.
+
+## 2026-12-25 (THE COMMIT HOOK: what the registry check asks in an unfinished merge, which files run the short set, and how the tests share what they set up)
+
+**Project decisions** (the owner, 25 Dec 2026):
+
+> Two repairs, tests first: the registry check must not read an
+> unfinished merge as a finished one, and result files under
+> research/reviews/ws_XX/results/ must get the short set. Code there
+> still runs everything.
+
+> Leave WS-02 out of CLOSED: a later session adds it.
+
+| What changed | Where | Why |
+|---|---|---|
+| While a merge is unfinished, a report staged and on disk exactly as the commit being merged in has it counts as committed there, and is held to that commit's history | `research/lab/registry.py`, `_tracked_and_unchanged` | Only `HEAD` was asked, which has nothing of what the merge brings |
+| The same for the first commit of a combination entry | The same, `combination_problems` | A bad one a merge brought was taken for one not committed yet, and let through |
+| The same for a lead's clearance, in the check alone; a run reads it as before | The same, `_leads_word` | The lead's word reaches a workstream by a merge of `main` |
+| A `.json` or `.md` added to `research/reviews/ws_XX/results/` is a run file | `research/lab/hook_set.py` | The second repair |
+| Tests that read the same made-up run, repository or name share one, each with a copy of its own | `tests/research/kept.py`, `test_lab_harness_registry.py`, `ws_06/made_up.py` | The hook's time |
+
+**The lead's reading, for the owner to strike**: the combination entry and the clearance are part of the first repair, since
+the check read the merge the same wrong way for both.
+
+**What shows that no check was loosened**: 79 planted faults, by a rule committed before the first round was run
+(`phase_2/hook_faults.py`). The baseline gives the same figures (`faster_hook_compare.json`).
