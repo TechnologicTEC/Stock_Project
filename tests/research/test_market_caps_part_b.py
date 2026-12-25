@@ -9,6 +9,7 @@ from datetime import date
 
 import pytest
 
+from research.workstreams.phase_2 import market_caps_average_rows as average_rows
 from research.workstreams.phase_2 import market_caps_checks as checks
 from research.workstreams.phase_2 import market_caps_deals as deals
 from research.workstreams.phase_2 import market_caps_table_changes as changes
@@ -200,6 +201,35 @@ def test_the_words_after_the_scripts_name():
 def test_the_two_records_of_what_was_read_fill_in_every_field():
     assert isinstance(checks.read_rows(checks.AVERAGE_READ, checks.AVERAGE_FIELDS), list)
     assert isinstance(checks.read_rows(checks.FILINGS_READ, checks.FILINGS_FIELDS), list)
+
+
+def line(**more):
+    after = {"ends": "2020-06-30", "the_count_over_it": 1.02, "filing": {"form": "10-Q", "filed": "2020-08-01", "accn": "0001-20-2"}}
+    return {"index": "sp400", "key": "A", "cik": "1", "first_as_of": "2020-02-28", "last_as_of": "2020-04-30", "months": 3, "ratio_from": 1.4, "ratio_to": 1.4, "count_on": "2020-02-10",
+            "count_filing": {"form": "10-K", "filed": "2020-02-20", "accn": "0001-20-1"}, "first_whole_quarter_after_the_count": after,
+            "deals_reported_from_the_averages_quarter_to_the_count": ["2020-01-05"], **more}
+
+
+def test_a_line_the_next_average_settles_gets_a_row_with_that_averages_filing():
+    row = average_rows.row_of(line())
+    assert set(row) == set(checks.AVERAGE_FIELDS) and (row["accession"], row["cause"], row["months"]) == ("0001-20-2", average_rows.OLDER, 3)
+    assert "1.020 times" in row["evidence"] and "2020-01-05" in row["evidence"]
+
+
+@pytest.mark.parametrize("over", [0.89, 1.11, 1.43, 0.001])
+def test_a_line_nothing_settles_stops_the_script(over):
+    after = {**line()["first_whole_quarter_after_the_count"], "the_count_over_it": over}
+    with pytest.raises(SystemExit):
+        average_rows.row_of(line(first_whole_quarter_after_the_count=after))
+    with pytest.raises(SystemExit):
+        average_rows.row_of(line(first_whole_quarter_after_the_count=None))
+
+
+def test_a_line_left_for_the_owner_gets_no_row():
+    assert average_rows.row_of(line(key="GXO", first_as_of="2023-05-31")) is None
+    left = {key for key, _ in average_rows.LEFT}
+    assert left == {"CPAY", "GXO", "JBHT", "RGA", "PCG", "PR", "AA"}
+    assert not [row for row in checks.read_rows(checks.AVERAGE_READ, checks.AVERAGE_FIELDS) if (row["key"], row["first_as_of"]) in average_rows.LEFT]
 
 
 # --- ruling G: every case written out, each let through by name, number and months ----------------------------------
