@@ -1,4 +1,4 @@
-# Research hand-over: the market caps, STOPPED on eight names whose share count is wrong or in doubt (ruling H); and what a workstream starts from
+# Research hand-over: the market caps, the sixth build passes its checks and is NOT YET IN USE, a fresh session goes on; and what a workstream starts from
 
 **No workstream starts before the returns are put right** (the owner, 25 Dec 2026). WS-01 waits for that and for part B.
 
@@ -10,10 +10,30 @@ section on WS-02. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
 
-## The market caps: the checks are in line with the rulings, and ruling H stops the work
+## The market caps: the sixth build passes, and a fresh session puts it in use
 
-**In one line**: rulings F and G are carried out and three of the four checks pass; the fourth, beside the quarter's average, found **market caps that are wrong**, so the work
-stopped where ruling H says to. The sixth build is **still not in use**, and nothing after the checks is begun (ruling E's line in the code included). Nothing is pushed.
+**In one line**: rulings E, F, G, I, K and M are in the code; the four checks pass on the sixth build and every one of its 952 changed rows is allowed by a ruling. **It is still not in
+use**: the session stopped near its limit of tokens, before any file in the data folder was touched. Nothing is pushed.
+
+### What the next session does, in this order (written 26 Dec 2026, from 9:10am NZ, from the clock)
+
+Work on this branch in this worktree, with `RESEARCH_DATA_ROOT` set to the main folder's `research/data`, and no other session on the data folder. Read `RULES.md`, this section and the last entry of `LOG.md`.
+
+1. **The table in use.** In `panels/phase1/` of the data folder: `universe_<index>.parquet` renamed `_build5`, then `_build6` renamed to `universe_<index>.parquet`. Hold both to their hashes before and after (the fifth's are in
+   `results/feature_tables.json`, the sixth's in `market_caps_checks.SIXTH_BUILD`). Rename `results/feature_tables.json` to `feature_tables_run1.json`, run `feature_tables_record`, and commit all of it at once:
+   between the two the lab refuses the table, by its hash. **Ruling M's rule in that script is written and tested, and has not been run.** Until this branch is merged, `main` refuses the new table too.
+2. **Ruling L**, its method committed first. The balance sheet's count of a report is the one under `CommonStockSharesOutstanding` with the same accession and the latest day; SEC's file repeats older days in later reports.
+3. **Issues 9 to 11** as known limits; **13 and 14** (the README, the skill, `MARKET_CAP_LIMIT`) from the new table's own figures, with the 76 months; any known limit here that is no longer true.
+4. **Report 02c**: what was ruled, done, found, and is still a limit. `tests/research/test_report_02c.py` holds its tables.
+5. **The baseline**: say first what can reach it, commit its rule, run it once, hold it to `faster_hook_...` (`baseline_faster_hook_rerun.py` and `_compare.py` are the pattern).
+6. **This file made shorter**: the settled sections on the market caps and the filed figures word for word to `research/archive/`, a few lines and a link for each. Rulings I to L stay here in full, for the returns session, with
+   the table of the eight names. That session stays first on the lead's open list, and its list gains: the seventh build by ruling J, the dry run for PG&E's filing, and ruling L's list.
+7. The log and the changelog; the search of the branch's commits; the push command and the pull request's text, with no attribution. No push.
+
+**Results of the last run** (from commit `5cd34e5`): `market_caps_check_<name>_build6_run3.json` and `market_caps_table_changes_run2.json`, which differs from the first run only in Under Armour's cell of 30 Dec 2016, now allowed.
+Beside the average: 460 flagged, 437 let through as read, 23 of the 76 known months, none left. The check lists all 76 under "known to be wrong, for the seventh build" on the sixth build alone, told by its hashes
+(`market_caps_known_wrong.csv`). On any other table each must hold what ruling J names, or it fails; CZR's month stays as it is. If PG&E's filing says otherwise than ruling J expects, that file's rows change by a ruling.
+**One reading, for the owner to strike**: Permian's 8 other flagged months, on the cover, are let through as right. That is shown by the run of its counts and not by a filing's text; each row says so.
 
 ### Rulings I to M, word for word (the owner, 26 Dec 2026). They answer the eight names below by way A
 
@@ -53,14 +73,14 @@ row with its filing (`market_caps_average_read.csv`). **31 of eight names are le
 `market_caps_check_average_build6_run2.json`, `to_read`. None is the sixth build's doing: the fifth, in use today, has the same counts. No recorded verdict rests on `market_cap`
 (report 02c, Section 4). Six of the eight (all but PCG and AA) were in the deal measurement's list of 170 jumps; only the 20 largest jumps had been read.
 
-**The two ways on, for the owner:**
+**The two ways that were put to the owner, who chose A (rulings I to M, above):**
 - **A, the lead's suggestion.** Put the sixth build in use as it stands, with these 76 months named as a known limit and let through as such, and correct them in one seventh build in the returns session, after its last fix.
   These months are the same in the table in use today, and that one lacks the 952 rows the rulings of 25 Dec put right.
 - **B.** Rule each count now (the balance sheet's for CPAY, GXO, JBHT and PCG; 62,656,102 for RGA; a blank for PR, AA and CZR), and make the table a seventh time before any is used. The starter said not to make it again.
 
 **What the check still cannot see**: a count wrong by less than a quarter. PG&E's 45 other months came to light only because five crossed the line. How many more names have a cover that differs from its own balance sheet was not measured.
 
-### What came out of the four checks (26 Dec 2026, from commit `f977919`, each `market_caps_check_<name>_build6_run2.json`)
+### What came out of the four checks before rulings I to M (26 Dec 2026, from commit `f977919`, each `market_caps_check_<name>_build6_run2.json`)
 
 | Check | Result |
 |---|---|
@@ -73,7 +93,6 @@ row with its filing (`market_caps_average_read.csv`). **31 of eight names are le
   Planted that way, 103,088 of 106,234 are caught; the rest were not looked at one by one. 29 of the 568 had no earnings to ask.
 - **What neither check can do**: the filings check reads no count, so a wrong scale is not its to see. Beside the average, another company's count is told only where the two are not of a size (89,931 of 105,972).
 - The first lists, before anything was read, are kept as `market_caps_check_average_build6_to_read.json` and `market_caps_check_filings_build6_to_read.json`.
-- `feature_tables_record.py` will refuse the sixth build as it is written: it wants the market cap counts of 12 Dec 2026. Its rule has to say that they move by 720 blanks and 6 new figures.
 
 ### Rulings E to H, word for word (the owner, 25 Dec 2026)
 
@@ -98,7 +117,7 @@ row with its filing (`market_caps_average_read.csv`). **31 of eight names are le
    numbers are the same in both builds, in every row. These names changed company number, and the filed figures join both companies' filings where this table has the later number
    alone. That is the likely reason, not a checked one: no filing of theirs was read for it.
 
-**What is left**, in this order, once the eight names are ruled: ruling E in `not_allowed` of `market_caps_table_changes.py`, tests first, and that comparison run again under a new name; the fifth build's files renamed `_build5` and the sixth put under
+**What was left then** (the list that holds now is at the top of this section): ruling E in `not_allowed` of `market_caps_table_changes.py`, tests first, and that comparison run again under a new name; the fifth build's files renamed `_build5` and the sixth put under
 `universe_<index>.parquet` (the folder is shared: until this branch is merged, `main` will refuse the table by its hash); `feature_tables_record.py` run again, its earlier result renamed first; issues 9
 to 11 written down as known limits; issues 13 and 14 (the README, the skill, `MARKET_CAP_LIMIT`) from the new table's figures; report 02c; the baseline (say first what can reach it, commit its rule,
 run it once); then the search of the commits, the push command and the pull request's text.
@@ -238,7 +257,8 @@ Worktree `.claude/worktrees/market-caps-review`. The review is `research/reviews
 | Ruling 6, the Phase 4 list (`registry/ws-00.yaml`, `phase_4_list`) | Done |
 | Part B's rules and data, tests first; WS-02 in `CLOSED` | Done, `16bd64e` to `5436987` |
 | Rulings F and G, the two checks, and all four run again | Done, 26 Dec 2026. The average check found the eight names above |
-| Ruling E; the table in use; issues 9 to 11, 13 and 14; report 02c; the baseline; this hand-over made shorter | Not done: ruling H stopped the work before them |
+| Rulings E, I, K and M in the code; the comparison and the four checks run again, all passing | Done, 26 Dec 2026, `5cd34e5` |
+| The table in use; ruling L; issues 9 to 11, 13 and 14; report 02c; the baseline; this hand-over made shorter | Not done: the next session's list, at the top of this section |
 | The search of the branch's commits for what `RULES.md` keeps out | Done up to the commit that holds this line, over every line the branch's commits add and their messages: none. To be done again after the last commit |
 | The log and the changelog on these rulings | Written up to the stop |
 | Anything pushed | No |

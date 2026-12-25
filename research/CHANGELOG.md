@@ -10642,3 +10642,12 @@ the check read the merge the same wrong way for both.
 - A row holds its ratio too, so another count in the same month is flagged again.
 
 **Not changed**: any table, price, list or rule of the lab.
+
+**Later that morning, by rulings E, I, J, K and M** (`5cd34e5`):
+
+| What changed | Where | Why |
+|---|---|---|
+| 76 months of eight names are listed as known to be wrong on the sixth build alone; on any later table each must be what ruling J names, or the check fails | `phase_2/market_caps_known_wrong.csv`, `market_caps_checks.py` | Rulings I and J |
+| Under Armour's `adv_dollar` may move on 30 Dec 2016 | `phase_2/market_caps_table_changes.py` | Ruling E |
+| The record of the tables lets the market cap counts move by exactly 720 blanks and 6 new figures; not run yet | `phase_2/feature_tables_record.py` | Ruling M |
+| The earnings test stands | `market_caps_checks.py` | Ruling K |

@@ -2520,3 +2520,22 @@ own choice of tests.
 
 **Waiting on the owner**
 - What to do with the eight names: the top of `HANDOFF.md`, ways A and B.
+
+## 2026-12-26 · Lead · THE MARKET CAPS: rulings E, I, K and M carried out, the sixth build passes its four checks and every changed row is allowed. Stopped near 400,000 tokens, the table NOT YET IN USE (first commit 9:00am, written from 9:10am NZ, from the clock)
+
+**Done** (branch `lead/market-caps-review`)
+- `8c000ac` rulings I to M, word for word in the hand-over. `5cd34e5` their code and ruling E's, tests first, before any was run.
+- The commit that holds this line: the comparison and the four checks run again, and the records.
+
+**Numbers** (`research/workstreams/phase_2/results/`, `market_caps_check_*_build6_run3.json` and `market_caps_table_changes_run2.json`)
+- 952 changed rows, none that no ruling allows. But for Under Armour's cell of 30 Dec 2016 the comparison is the first run's.
+- Beside the average: 460 flagged, 437 read and right, 23 known to be wrong, none left. The 76 known months are listed by themselves, 36 of them in the test window.
+
+**Failed, or not as it should be**
+- Nothing failed. Permian's 8 months on the cover are let through on the run of its counts, not on a filing's text.
+
+**Not done**
+- The table in use, ruling L, the known limits and the words, report 02c, the baseline, the shorter hand-over, the pull request. No file in the data folder, price, entry or gate was touched, and no call was made.
+
+**Waiting on the owner**
+- Nothing. A fresh session goes on from the list at the top of `HANDOFF.md`.
