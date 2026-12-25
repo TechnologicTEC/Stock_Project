@@ -246,6 +246,14 @@ def test_a_verdict_could_change_only_where_the_range_reaches_a_bar(low, high, st
     assert bound.could_change(low, high, students_bar=students, noise_bar=noise, noise_moves=move, clears=clears) is could
 
 
+def test_a_day_is_taken_as_wrong_by_the_two_lines_and_for_both_keys():
+    moves = [("AAA", "2016-11-01", 0.71), ("BBB", "2020-12-01", 0.86), ("CCC", "2021-02-01", 1.18), ("DDD", "2021-02-01", 1.17)]
+    found = {"7_a_handout_the_series_does_not_carry": {"candidates": [{"key": key, "day": day, "against_the_middle": by} for key, day, by in moves]},
+             "6_two_keys_one_companys_bars": {"with_a_step_apart": [{"keys": ["EEE", "FFF"], "steps_apart": [{"day": "2019-06-03", "one": 1.1, "two": 2.5},
+                                                                                                             {"day": "2019-07-01", "one": 1.01, "two": 1.0}]}]}}
+    assert bound.days_taken_as_wrong(found) == [("AAA", d("2016-11-01")), ("CCC", d("2021-02-01")), ("EEE", d("2019-06-03")), ("FFF", d("2019-06-03"))]
+
+
 def test_the_months_that_look_back_over_a_day():
     as_of = [d("2016-11-30"), d("2016-12-30"), d("2017-01-31"), d("2017-02-28")]
     span = (d("2016-04-08"), d("2016-12-06"))
