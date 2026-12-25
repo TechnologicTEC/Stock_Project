@@ -699,18 +699,28 @@ If your result leans on one of these, say so in your findings report, under
   - a report can give a figure a thousand or a million times too large or too small, and
     nothing blanks it: 0.16% of member months at most in any item, where it can be shown.
     An entry that uses a change in the filed share count says in its registered definition
-    what size of change it treats as blank. The lab's market caps are not touched;
+    what size of change it treats as blank;
   - a new holding company's own small balance sheet is handed over until its first report
     after a merger (WestRock, Amcor, Linde);
   - a wrong sign stays in a line that can be below zero (debt due in a year, depreciation);
   - twelve months put together from pieces are held to a second version of their earlier
     part, and often there is none: for up to 3.5% of member months (debt_raised, S&P 500).
     Nor is the year held to its own parts;
-  - transition reports (10-KT, 10-QT) are not read: 0.1% of member months or less;
+  - transition reports (10-KT, 10-QT) are not read: 0.1% of member months or less (the market caps' share counts do read them);
   - gross profit is thinner in 2016 to 2018. An entry that uses it gives its coverage by
     year;
   - a bank's revenue is before its interest cost. An entry that uses revenue says what it
     does with banks.
+- **The market caps** (the owner, 25 and 26 Dec 2026; the longer list is in `research/lab/README.md`, "Limits of version 1"; report 02c):
+  - 76 member months of CPAY, GXO, JBHT, RGA, PCG, PR, AA and CZR are known to be wrong or out of date, 36 in the test window,
+    until the seventh build;
+  - a cover's count under 10% from its own report's balance sheet is not looked at, and 38,839 member months on a cover
+    have no balance sheet count to set beside it;
+  - Pinnacle's January and February 2026 stand on a count from before its deal, whose S-4 was not seen;
+  - issue 9 of the review: a split's factor is not exact (71 member months, by at most 0.017%);
+  - issue 10: a count filed on the as-of day is used even if it came after the close (1,210 member months);
+  - issue 11: a cover's count can be copied from a year before (Cardinal Health, one quarter, 1% to 2%), which one source
+    cannot show.
 
 **What the lab cannot see** (his ruling 1 of 20 Dec: "What takes a deliberate
 trick is a known limit; the red team and the lockbox hold against that")
