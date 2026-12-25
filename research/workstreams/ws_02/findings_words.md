@@ -2,7 +2,10 @@
 
 ## Bottom line
 
-None of the {{count:entries}} quality signals tested, seven entries and their average, is shown to rank the S&P 500's stocks over the next 21 trading days, so none is put forward for promotion or for the watchlist. "Not shown" is not proof of no effect. **It rules out** a large one for some: with a true rank IC of 0.05 over these months, {{count:ruled out at 0.05}} would each have cleared its bars 95% or more of the time. **It does not rule out** that size for {{count:neither at 0.05}}, nor a true rank IC of 0.03 for any of the {{count:entries}}, and still less the sizes expected before the runs: an entry clears its bars {{count:chance at 0.01}} of the time with a true rank IC of 0.01, and {{count:chance at 0.02}} with a true rank IC of 0.02. Nothing here supports a change to the screener or to the bots.
+None of the {{count:entries}} quality signals tested, seven entries and their average, is shown to rank the S&P 500's stocks over the next 21 trading days, so none is put forward for promotion. None is put on the watchlist now: that is settled once, at the end of the program, by one written rule put to every entry. Nothing here supports a change to the screener or to the bots. "Not shown" is not proof of no effect, and two questions are kept apart:
+
+- **What the tests could see.** With a true rank IC of 0.05 over these months, {{count:almost surely seen at 0.05}} would almost surely have been seen: each clears its bars 95% or more of the time. Smaller effects could easily be missed. With a true rank IC of 0.03 that is so of {{count:how many almost surely seen at 0.03}} of the {{count:entries}}, and with a true rank IC of 0.01 an entry clears its bars {{count:chance at 0.01}} of the time.
+- **What the results leave possible.** Each entry is read by itself at 95%, in the S&P 500. A true rank IC of 0.05 is outside what its months are consistent with for each of the {{count:how many outside at 0.05, sp500}}, and a true rank IC of 0.03 for {{count:outside at 0.03, sp500}}. The size expected before the runs ({{registry.GPA:rough_size}} for each of the seven, {{registry.ALL:rough_size}} for WS02-ALL) is inside for {{count:the size expected inside, sp500}}, and at the edge for {{count:the size expected at the edge, sp500}}. With all eight read at once, which is stricter, a true rank IC of 0.05 is outside for {{count:how many outside at 0.05, sp500, at once}} of the {{count:entries}} and inside for {{count:inside at 0.05, sp500, at once}}; a true rank IC of 0.03 is outside for {{count:outside at 0.03, sp500, at once}}; and the size expected is inside for all {{count:how many the size expected inside, sp500, at once}}.
 
 ## Hypotheses tested
 
@@ -19,7 +22,7 @@ None of the {{count:entries}} quality signals tested, seven entries and their av
 
 ## What worked (promote / watchlist)
 
-Nothing. {{count:headlines that clear}} of the {{count:entries}} headlines clear both bars, which Section 6.4 asks of every entry. None is put forward for the watchlist, WS02-NOA included: it is for a result that is promising, and "not shown" is not one.
+Nothing. {{count:headlines that clear}} of the {{count:entries}} headlines clear both bars, which Section 6.4 asks of every entry. None is put on the watchlist now, WS02-NOA included. That is settled once, at the end of the program, by one written rule put to every entry. What speaks for and against WS02-NOA is under its entry.
 
 ## What didn't work (rejected)
 
@@ -35,19 +38,48 @@ Nothing. {{count:headlines that clear}} of the {{count:entries}} headlines clear
 
 ### What each test could see
 
-Worked out from each entry's own recorded months and bars, by the method of WS-06's review and with its code (`research/workstreams/ws_02/results/power.json`). The method, and what may be called "ruled out", were committed before the figures were made. Each cell is the chance that a true rank IC of that size clears both of the entry's bars in the S&P 500. The first figure is by formula, taking each month as independent of the next, as WS-06's report has it. The second draws the entry's own months again in blocks, which keeps their order.
+Worked out from each entry's own recorded months and bars, by the method of WS-06's review and with its code (`research/workstreams/ws_02/results/power.json`). The method and the line at 95% below were committed after the runs and before the chances were worked out, so every report was known when the line was set. A chance here says what the test could see. It says nothing of where a result came out: that is the next part. Each cell is the chance that a true rank IC of that size clears both of the entry's bars in the S&P 500. The first figure is by formula, taking each month as independent of the next, as WS-06's report has it. The second draws the entry's own months again in blocks, which keeps their order.
 
 {{table:power}}
 
-- **Ruled out**: 95% or more by both ways. With a true rank IC of 0.05 that is {{count:ruled out at 0.05}}. With a true rank IC of 0.03 it is {{count:how many ruled out at 0.03}} of the {{count:entries}}: the highest chance there is WS02-NOA's, {{file.power:each/WS02-NOA/sp500/by_formula/0.03|.1%}} by formula, under the line set before.
+- **Would almost surely have been seen**: 95% or more by both ways. With a true rank IC of 0.05, {{count:almost surely seen at 0.05}} would almost surely have been seen. With a true rank IC of 0.03 that is so of {{count:how many almost surely seen at 0.03}} of the {{count:entries}}: the highest chance there is WS02-NOA's, {{file.power:each/WS02-NOA/sp500/by_formula/0.03|.1%}} by formula, under the line. The result file calls this "ruled out" and is left as it was made: the word was changed here because it reads as if it told what a result leaves possible.
 - **Mostly missed**: under 50% by both ways. With a true rank IC of 0.01 that is {{count:how many mostly missed at 0.01}} of the {{count:entries}}, and {{count:how many mostly missed at 0.02}} of them with a true rank IC of 0.02.
 - The sizes expected in the registry were {{registry.GPA:rough_size}} for each of the seven and {{registry.ALL:rough_size}} for WS02-ALL. A real effect of that size would mostly read "not shown".
-- "Ruled out" is of a rank IC that holds on average over these months, for these definitions, over the names they cover. It says nothing of other years, other definitions or the companies with no value.
 - The chance of passing all of Section 6.4 is lower than the chance here, which leaves out the signs, the S&P 400 and the FDR step.
 
 A tier B entry's clause in the S&P 400 asks for both bars at 5%. The chance of clearing those:
 
 {{table:power in the S&P 400}}
+
+### What each result leaves possible
+
+The part above asks what a test could see, before its result is known. This one asks, now that the results are known, which true rank ICs an entry's months are consistent with. The answer is an interval round the mean that was measured. The intervals are the review's (`research/reviews/ws_02_review.md`, issue one; `research/reviews/ws_02/results/left_possible.json`). It settled its method and its words after the results were known and before any interval was worked out. There are three ways: by Student's t; with the report's own noise bar at 5% in place of Student's; and by drawing the months again in blocks.
+
+A size is "outside" when it is outside all three intervals, "inside" when it is inside all three, and "at the edge" when the ways do not agree. **Each entry by itself at 95% is the main reading.** Where a sentence speaks of all eight, the stricter reading stands beside it: all eight read at once, with intervals wide enough that the eight of an index hold their true rank ICs together at 95%.
+
+{{table:left possible, S&P 500}}
+
+{{table:left possible at once, S&P 500}}
+
+In the S&P 500:
+
+- **A true rank IC of 0.05.** Each by itself: outside for each of the {{count:how many outside at 0.05, sp500}}. All eight at once: outside for {{count:how many outside at 0.05, sp500, at once}}, and inside for {{count:inside at 0.05, sp500, at once}}.
+- **A true rank IC of 0.03.** Each by itself: outside for {{count:outside at 0.03, sp500}}; at the edge for {{count:at the edge at 0.03, sp500}}; inside for {{count:inside at 0.03, sp500}}. WS02-GPA is outside by very little: the highest of its upper ends is {{review.left_possible:each/WS02-GPA/sp500/the_widest_of_the_three_at_95/1|+.5f}}. All eight at once: outside for {{count:outside at 0.03, sp500, at once}}; at the edge for {{count:at the edge at 0.03, sp500, at once}}; inside for the others.
+- **The size expected before the runs.** Each by itself: inside for {{count:the size expected inside, sp500}}; at the edge for {{count:the size expected at the edge, sp500}}. All eight at once: inside for all {{count:how many the size expected inside, sp500, at once}}.
+- **Zero.** Each by itself: at the edge for {{count:at the edge at 0.0, sp500}}, and inside for the others. All eight at once: inside for all {{count:how many inside at 0.0, sp500, at once}}.
+
+{{table:left possible, S&P 400}}
+
+{{table:left possible at once, S&P 400}}
+
+In the S&P 400:
+
+- **A true rank IC of 0.05** is outside for each of the {{count:how many outside at 0.05, sp400}}, by itself, and for {{count:how many outside at 0.05, sp400, at once}} with all eight read at once.
+- **A true rank IC of 0.03.** Each by itself: outside for {{count:outside at 0.03, sp400}}. All eight at once: outside for {{count:outside at 0.03, sp400, at once}}.
+- **The size expected before the runs.** Each by itself: inside for {{count:the size expected inside, sp400}}; outside for {{count:the size expected outside, sp400}}. All eight at once: outside for {{count:the size expected outside, sp400, at once}}, and inside for the others.
+- **WS02-DGPA's months are not consistent with a true rank IC of zero** by any of the three ways, on the side that was not predicted: {{count:interval of DGPA, sp400}} at the widest. With all eight read at once zero is inside: {{count:interval of DGPA, sp400, at once}}.
+
+An interval is no new test and changes no verdict: all {{count:entries}} stay "not shown". It is of a rank IC that holds on average over these months, for these definitions, over the names they cover. It says nothing of other years, other definitions or the companies with no value.
 
 ### Longer holds that clear both bars
 
@@ -71,7 +103,11 @@ A reason why an entry may have failed is given only where a paper supports one, 
 
 {{body:GPA}}
 
-**Why it may have failed.** The idea is from Novy-Marx (2013). Novy-Marx, Quality Investing, a working paper, finds no significant plain return for it among the Russell 1000: {{words:reopened|1.95% a year (t 1.49)}} for the {{words:reopened|top less bottom 30%}}, against {{words:reopened|4.99% a year (t 4.60)}} once the market, size and value are taken out. The harness ranks plain returns. Hou, Xue and Zhang (2020) find {{words:reopened|0.16% a month (t 1.04)}} over assets of a year earlier, and say that the measure over today's assets, as here, is mixed with the investment effect.
+**Why it may have failed.** The papers read give no reason that points one way. The idea is from Novy-Marx (2013).
+- *Hou, Xue and Zhang (2020)* find this entry's own measure, over today's assets, significant: {{words:reopened|0.37% a month (t 2.63)}} between the extreme tenths, and a slope of {{words:reopened|0.12 (t 2.05)}} in a regression over all companies weighted by size. Over assets of a year earlier they find {{words:reopened|0.16% a month (t 1.04)}}, which is not significant, and they say that the measure over today's assets is mixed with the investment effect.
+- *Novy-Marx, Quality Investing*, a working paper, finds no significant return for it among the Russell 1000: {{words:reopened|1.95% a year (t 1.49)}} for the {{words:reopened|top less bottom 30%}}, against {{words:reopened|4.99% a year (t 4.60)}} once the market, size and value are taken out. Those returns are after estimated trading costs, and the harness ranks returns before costs. The paper finds the same among large companies for every strategy it tries, value included, and calls this measure particularly powerful among the quality measures there.
+
+So a weak spread among large companies is no surprise, and it is not special to this measure. Neither paper finds that the measure does not work.
 
 {{head:NOA}}
 
@@ -80,12 +116,19 @@ A reason why an entry may have failed is given only where a paper supports one, 
 {{body:NOA}}
 
 **In plain words.** WS02-NOA is not shown. Its mean rank IC is {{NOA.sp500:by_horizon/21/ic/mean|+.4f}} and its t {{NOA.sp500:verdict_at_the_registered_tier/t|+.2f}}, and it had to be above {{NOA.sp500:verdict_at_the_registered_tier/students_bar|.2f}} and {{NOA.sp500:verdict_at_the_registered_tier/noise_bar|.2f}}. It clears neither. Its input to the FDR step is {{NOA.sp500:fdr_input/p|.4f}}.
+- **It meets every rule of Section 6.4 that is judged by a sign, and fails the bars.** No other entry of tier A meets all of those rules. WS02-CFOA has the same signs, but as tier B it must also clear both bars at 5% in the S&P 400, and it does not.
+- **Its mean is at or above the size expected**: the registry expected {{registry.NOA:rough_size}}. With a true rank IC of 0.01 the entry clears its bars {{file.power:each/WS02-NOA/sp500/by_formula/0.01|.1%}} of the time. So "not shown" was by far the likelier result even for a real effect of the size expected.
 - Its signs in the S&P 500: discovery {{NOA.sp500:by_horizon/21/by_split/discovery/mean|+.4f}}, as predicted; validation {{NOA.sp500:by_horizon/21/by_split/validation/mean|+.4f}}, as predicted.
-- Its signs in the S&P 400: the headline {{NOA.sp400:by_horizon/21/ic/mean|+.4f}}, as predicted; discovery {{NOA.sp400:by_horizon/21/by_split/discovery/mean|+.4f}}, as predicted; validation {{NOA.sp400:by_horizon/21/by_split/validation/mean|+.4f}}, not as predicted.
+- **In the S&P 400 its validation sign is not as predicted**: {{NOA.sp400:by_horizon/21/by_split/validation/mean|+.4f}}. The headline there, {{NOA.sp400:by_horizon/21/ic/mean|+.4f}}, and discovery, {{NOA.sp400:by_horizon/21/by_split/discovery/mean|+.4f}}, are as predicted. Section 6.4 judges the headline alone in that index.
 - Its incremental IC is {{NOA.sp500:by_horizon/21/incremental/ic/mean|+.4f}} in the S&P 500, on {{NOA.sp500:by_horizon/21/incremental/measured_on/name_months|,}} of the headline's {{NOA.sp500:by_horizon/21/incremental/the_headline_is_measured_on/name_months|,}} name-months, and {{NOA.sp400:by_horizon/21/incremental/ic/mean|+.4f}} in the S&P 400. Both are on the predicted side, and that is all that is judged of them.
-- What the test could see: with a true rank IC of 0.02 it would have cleared its bars {{file.power:each/WS02-NOA/sp500/by_formula/0.02|.1%}} of the time. So the result does not settle whether there is a small effect or none.
+- What the test could see: with a true rank IC of 0.02 it would have cleared its bars {{file.power:each/WS02-NOA/sp500/by_formula/0.02|.1%}} of the time.
+- What the result leaves possible, by itself at 95%: a true rank IC from {{count:interval of NOA, sp500}} in the S&P 500. Zero is at the edge there: inside by Student's t and by the noise bar's width, and outside by blocks. With all eight read at once it is {{count:interval of NOA, sp500, at once}}, and zero is inside by all three ways. So the result does not settle whether there is a small effect or none.
 
-**Why it may have failed.** No paper read supports a reason. The idea is from Hirshleifer, Hou, Teoh and Zhang (2004), and Hou, Xue and Zhang (2020) find that it holds with large companies carrying the weight: high less low {{words:reopened|-0.44 (t 3.25)}}, in % a month, and a slope of {{words:reopened|-0.18 (t 4.87)}} in a regression over all companies weighted by size.
+**It is not put on the watchlist now.** That is settled once, at the end of the program, by one written rule put to every entry. What there is to go by:
+- **What speaks for it.** It meets every rule judged by a sign, and its mean is at or above the size expected. Its incremental IC is on the predicted side in both indexes. Hou, Xue and Zhang (2020) find the idea in the wider market with large companies carrying the weight.
+- **What speaks against it.** It clears neither bar. Most of its mean comes from discovery: validation is {{NOA.sp500:by_horizon/21/by_split/validation/mean|+.4f}}, against {{NOA.sp500:by_horizon/21/by_split/discovery/mean|+.4f}}. In the S&P 400 the headline is small and validation is on the wrong side. A sign is a weak test. And it is singled out after the results: {{count:largest predicted t's entry}} has the largest t on the predicted side of the {{count:entries}}, and one of them had to.
+
+**Why it may have failed.** No paper read supports a reason. The idea is from Hirshleifer, Hou, Teoh and Zhang (2004), and Hou, Xue and Zhang (2020) find that it holds with large companies carrying the weight: high less low {{words:reopened|-0.44 (t -3.25)}}, in % a month, and a slope of {{words:reopened|-0.18 (t -4.87)}} in a regression over all companies weighted by size.
 
 {{head:INVCH}}
 
@@ -93,7 +136,7 @@ A reason why an entry may have failed is given only where a paper supports one, 
 
 {{body:INVCH}}
 
-**Why it may have failed.** No paper read supports a reason. The idea is from Thomas and Zhang (2002), and Hou, Xue and Zhang (2020) find that it holds with large companies carrying the weight: high less low {{words:reopened|-0.44 (t 3.33)}}, in % a month.
+**Why it may have failed.** No paper read supports a reason. The idea is from Thomas and Zhang (2002), and Hou, Xue and Zhang (2020) find that it holds with large companies carrying the weight: high less low {{words:reopened|-0.44 (t -3.33)}}, in % a month.
 
 {{head:PACC}}
 
@@ -101,7 +144,7 @@ A reason why an entry may have failed is given only where a paper supports one, 
 
 {{body:PACC}}
 
-**Why it may have failed.** The idea is from Hafzalla, Lundholm and Van Winkle (2011). Hou, Xue and Zhang (2020) find it between the extreme tenths, high less low {{words:reopened|-0.39 (t 2.89)}} in % a month, but not in a regression over all companies weighted by size: a slope of {{words:reopened|-0.07 (t 1.51)}}, which is not significant. A rank IC reads the whole ranking, as that regression does, and not its two ends alone.
+**Why it may have failed.** The idea is from Hafzalla, Lundholm and Van Winkle (2011). Hou, Xue and Zhang (2020) find it between the extreme tenths, high less low {{words:reopened|-0.39 (t -2.89)}} in % a month, but not in a regression over all companies weighted by size: a slope of {{words:reopened|-0.07 (t -1.51)}}, which is not significant. A rank IC reads the whole ranking, as a regression does, and not its two ends alone. But that regression counts each company by its market value, after its extreme values are cut, and a rank IC counts each name once. The paper's other regression counts every company alike and finds a significant slope, {{words:reopened|-0.11 (t -5.02)}}; the paper says that such a regression can be dominated by the very small companies, which neither index here holds. Neither is a clean match, so this is a possible reason and no more.
 
 {{head:ACCR}}
 
@@ -111,7 +154,7 @@ A reason why an entry may have failed is given only where a paper supports one, 
 
 This entry speaks of the fewest companies: it has a value for {{file.coverage_change_sp500:coverage/after/each/WS02-ACCR/of_those_not_financial|pct}} and {{file.coverage_change_sp400:coverage/after/each/WS02-ACCR/of_those_not_financial|pct}} of the member months that are not financial (see "Coverage").
 
-**Why it may have failed.** The idea is from Sloan (1996). Green, Hand and Soliman (2011), read in abstract, find that its returns in the US have decayed until they are "no longer reliably positive" on average, and put that down in part to hedge fund money trading on it. Novy-Marx, Quality Investing, finds {{words:reopened|1.27% a year (t 1.18)}} for accruals among the Russell 1000, which is not significant. Hou, Xue and Zhang (2020), mostly on the version from the cash flow statement, find a slope of {{words:reopened|-0.10 (t 1.66)}} in a regression over all companies weighted by size, which is not significant either.
+**Why it may have failed.** The idea is from Sloan (1996). Green, Hand and Soliman (2011), read in abstract, find that its returns in the US have decayed until they are "no longer reliably positive" on average, and put that down in part to hedge fund money trading on it. Novy-Marx, Quality Investing, finds {{words:reopened|1.27% a year (t 1.18)}} for accruals among the Russell 1000, after estimated trading costs, which is not significant; among the smaller companies of the Russell 2000 it is {{words:reopened|2.02% a year (t 2.45)}}, which is. Hou, Xue and Zhang (2020), mostly on the version from the cash flow statement, find it between the extreme tenths, high less low {{words:reopened|-0.27 (t -2.19)}} in % a month, but not in a regression over all companies weighted by size: a slope of {{words:reopened|-0.10 (t -1.66)}}, which is not significant. The three agree that the effect is weak, in recent years or where large companies count most.
 
 {{head:CFOA}}
 
@@ -125,7 +168,7 @@ This entry speaks of the fewest companies: it has a value for {{file.coverage_ch
 
 **In plain words.** Its clause in the S&P 400 clears both bars at 5% on the side that was not predicted: a mean rank IC of {{DGPA.sp400:the_sp400s_clause/mean|+.4f}} and a t of {{DGPA.sp400:by_horizon/21/ic/both_bars/t|+.2f}}, where the bars are {{DGPA.sp400:by_horizon/21/ic/both_bars/students_bar|.2f}} and {{DGPA.sp400:by_horizon/21/ic/both_bars/noise_bar|.2f}}. The companies whose gross profitability rose most did worse there, not better. That counts against the entry. It is not a finding for the opposite idea, which was not registered: nothing is proposed from it. The headline in the S&P 500 is on the same side and is not shown.
 
-**Why it may have failed.** Lim, Sotes-Paladino, Wang and Yao (2024) find that growth in profitability predicts returns, and that the effect falls steadily as companies get larger. Both indexes here leave out the small ones. Oyeniyi (2018), an industry report, tests a year's change in one quarter's gross profit over assets. Its information coefficient over a month is {{words:reopened|0.011 in the Russell 1000}} and {{words:reopened|0.019 in the Russell 2000}}: an effect this test would nearly always miss. That is a reason to expect little here. It is not a reason for the side that was not predicted, and no paper read gives one. The idea is drawn from Akbas, Jiang and Koch (2017), read in abstract, who fit a trend through several quarters where this entry takes one year's change.
+**Why it may have failed.** Lim, Sotes-Paladino, Wang and Yao (2024) find that growth in profitability predicts returns, and that the effect falls steadily as companies get larger: from {{words:reopened|2.10% a month (t 12.10)}} in the smallest fifth of companies to {{words:reopened|0.31% a month (t 2.14)}} in the largest, where it is still significant. Their measure is the change over a year in one quarter's operating profit over book equity, not gross profit over assets. Both indexes here leave out the small companies. Oyeniyi (2018), an industry report, ranks inside each sector and tests two measures nearer to this one. A year's change in twelve months' gross profit over assets, which is this entry's own definition, has an information coefficient over a month of {{words:reopened|0.011 in the Russell 3000}}. The same change in one quarter's has {{words:reopened|0.011 in the Russell 1000}} and {{words:reopened|0.019 in the Russell 2000}}. The report marks all three as significant. They are small: with a true rank IC of 0.01 this test clears its bars {{file.power:each/WS02-DGPA/sp500/by_formula/0.01|.1%}} of the time, and with a true rank IC of 0.02 {{file.power:each/WS02-DGPA/sp500/by_formula/0.02|.1%}}. That is a reason to expect little here. It is not a reason for the side that was not predicted, and no paper read gives one. The idea is drawn from Akbas, Jiang and Koch (2017), read in abstract, who fit a trend through several quarters where this entry takes one year's change.
 
 {{head:ALL}}
 
@@ -158,6 +201,18 @@ S&P 500 / S&P 400. "Before" is on the tables of filed figures that the entries w
 - **WS02-ACCR covers under half**: {{file.coverage_change_sp500:coverage/after/each/WS02-ACCR/of_those_not_financial|pct}} and {{file.coverage_change_sp400:coverage/after/each/WS02-ACCR/of_those_not_financial|pct}}. Half was the list of candidates' own limit for proposing an idea, and by it this one would not be proposed today. It was kept by a decision made before any result.
 - WS02-GPA and WS02-DGPA leave out every company with no gross profit that can be read, a third or more of those that are not financial. An entry says nothing of a company it has no value for.
 - WS02-ALL needs four of the seven. A month has {{file.names_with_four_sp500:window/with_four_a_month|.1f}} / {{file.names_with_four_sp400:window/with_four_a_month|.1f}} such names on average and {{file.names_with_four_sp500:window/fewest_in_a_month}} / {{file.names_with_four_sp400:window/fewest_in_a_month}} at the fewest. All seven are there for {{file.names_with_four_sp500:window/how_many_of_the_seven_pct_of_those_not_financial/7|pct}} / {{file.names_with_four_sp400:window/how_many_of_the_seven_pct_of_those_not_financial/7|pct}} of the names that are not financial.
+
+### Who has no value
+
+Counted by the review over the member months that are not financial companies (`research/reviews/ws_02/results/values_again_sp500.json` and `_sp400.json`). Size is the lab's market cap, in fifths within a month. Each cell is the share with a value, in %. A sector is listed where its share is far from the entry's own, by a line the review set before it counted.
+
+{{table:who has no value}}
+
+- **WS02-GPA and WS02-DGPA say next to nothing of energy, telecom and media, and utility companies**: about a third of them or fewer have a value, in both indexes. Those three sectors hold {{count:the sectors mostly left out hold, sp500}} of the member months in the S&P 500 and {{count:the sectors mostly left out hold, sp400}} in the S&P 400.
+- **WS02-INVCH leaves out most of the lab's sector "General"**: {{review.values_again_sp500:who_has_no_value/WS02-INVCH/by_sector/General/pct|pct}} / {{review.values_again_sp400:who_has_no_value/WS02-INVCH/by_sector/General/pct|pct}} have a value, and {{review.values_again_sp500:who_has_no_value/WS02-INVCH/by_sector/Utilities/pct|pct}} / {{review.values_again_sp400:who_has_no_value/WS02-INVCH/by_sector/Utilities/pct|pct}} of the utilities. In the S&P 400, WS02-NOA leaves out about half of the biotech and pharma companies.
+- **Size is not what separates the companies with a value from those without.** In the S&P 500 the largest and the smallest fifth are within {{count:widest size gap, sp500}} points of each other for every entry. In the S&P 400 the larger companies more often have a value for WS02-GPA, by {{review.values_again_sp400:who_has_no_value/WS02-GPA/by_size/largest_fifth_less_smallest_points|.1f}} points, and for WS02-DGPA, by {{review.values_again_sp400:who_has_no_value/WS02-DGPA/by_size/largest_fifth_less_smallest_points|.1f}}.
+- About a fifth of what WS02-GPA ranks is which sector a company is in: {{review.values_again_sp500:who_has_no_value/WS02-GPA/the_ranking/share_of_the_spread_between_sectors_median_month|.1%}} / {{review.values_again_sp400:who_has_no_value/WS02-GPA/the_ranking/share_of_the_spread_between_sectors_median_month|.1%}} of the spread of its ranks lies between sectors, in the median month.
+- This says who is left out. It does not say what a result would have been with them in.
 
 ### Coverage by year
 
@@ -219,21 +274,29 @@ Each was looked up in public indexes on 25 Dec 2026 by its DOI or its title. "Op
 
 | Paper | Record | Read for this report |
 |---|---|---|
-| Akbas, Jiang and Koch (2017), The Trend in Firm Profitability and the Cross-Section of Stock Returns, *The Accounting Review* | 10.2308/accr-51708, verified | The abstract: opened |
+| Akbas, Jiang and Koch (2017), The Trend in Firm Profitability and the Cross-Section of Stock Returns, *The Accounting Review* | 10.2308/accr-51708, verified | The abstract: opened. Its results: from two summaries of drafts only |
 | Asness, Frazzini and Pedersen (2019), Quality minus junk, *Review of Accounting Studies* | 10.1007/s11142-018-9470-2, verified; the index gives the year it went online, one before it was printed | Its definition of cash flow over assets: opened |
 | Ball, Gerakos, Linnainmaa and Nikolaev (2016), Accruals, cash flows, and operating profitability in the cross section of stock returns, *Journal of Financial Economics* | 10.1016/j.jfineco.2016.03.002, verified | A working-paper copy, opened on 24 Dec 2026 |
 | Chen and Zimmermann (2022), Open Source Cross-Sectional Asset Pricing, *Critical Finance Review* | 10.1561/104.00000112, verified; the index gives the year before | Cited for the tiers and for the list's code |
 | Green, Hand and Soliman (2011), Going, Going, Gone? The Apparent Demise of the Accruals Anomaly, *Management Science* | 10.1287/mnsc.1110.1320, verified | The abstract: opened |
 | Hafzalla, Lundholm and Van Winkle (2011), Percent Accruals, *The Accounting Review* | 10.2308/accr.00000011, verified; the index gives the year before | Cited as the source of an idea |
 | Hirshleifer, Hou, Teoh and Zhang (2004), Do Investors Overvalue Firms with Bloated Balance Sheets?, *Journal of Accounting and Economics* | 10.1016/j.jacceco.2004.10.002, verified | Cited as the source of an idea |
-| Hou, Xue and Zhang (2020), Replicating Anomalies, *Review of Financial Studies* | 10.1093/rfs/hhy131, verified; one index gives the year it went online, two before it was printed | The authors' own PDFs, of October 2018 and as published: the rows on these five ideas, the text on gross profit over assets and the definitions, opened |
-| Lim, Sotes-Paladino, Wang and Yao (2024), The value of growth: Changes in profitability and future stock returns, *Journal of Banking and Finance* | 10.1016/j.jbankfin.2023.107036, verified | The authors' draft of September 2023: its abstract and introduction, opened. Its tables were not |
+| Hou, Xue and Zhang (2020), Replicating Anomalies, *Review of Financial Studies* | 10.1093/rfs/hhy131, verified; one index gives the year it went online, two before it was printed | The authors' own PDFs, of October 2018 and as published: the rows on these five ideas, the text on gross profit over assets, the way the regressions weight and the definitions, opened |
+| Lim, Sotes-Paladino, Wang and Yao (2024), The value of growth: Changes in profitability and future stock returns, *Journal of Banking and Finance* | 10.1016/j.jbankfin.2023.107036, verified | The authors' draft of September 2023: its abstract, introduction, measure and table by size, opened. The printed paper was not |
 | McLean and Pontiff (2016), Does Academic Research Destroy Stock Return Predictability?, *Journal of Finance* | 10.1111/jofi.12365, verified | The abstract: opened |
 | Novy-Marx (2013), The Other Side of Value: The Gross Profitability Premium, *Journal of Financial Economics* | 10.1016/j.jfineco.2013.01.003, verified | Cited as the source of an idea |
-| Novy-Marx, Quality Investing, a working paper with no date on its first page | In none of the indexes asked; the author's own [PDF](https://mysimon.rochester.edu/novy-marx/research/QDoVI.pdf) agrees | Its tables of strategies in the whole market and in the Russell 1000: opened |
+| Novy-Marx, Quality Investing, a working paper with no date on its first page | In none of the indexes asked; the author's own [PDF](https://mysimon.rochester.edu/novy-marx/research/QDoVI.pdf) agrees | Its tables of strategies in the whole market, the Russell 1000 and the Russell 2000, and its text on trading costs: opened |
 | Oyeniyi (2018), The (Gross Profitability) Trend is Your Friend, S&P Global Market Intelligence | An industry report with no DOI, not looked for in the indexes; its own [PDF](https://www.spglobal.com/content/dam/spglobal/mi/en/documents/general/SP-Global-Market-Intelligence-Profitability-June-2018.pdf) agrees | Its tables for the US, as a search service gives them |
 | Sloan (1996), Do Stock Prices Fully Reflect Information in Accruals and Cash Flows about Future Earnings?, *The Accounting Review* | 10.2308/tar-9608042309, verified | Cited as the source of an idea |
 | Thomas and Zhang (2002), Inventory Changes and Future Returns, *Review of Accounting Studies* | 10.1023/a:1020221918065, verified | Cited as the source of an idea |
+
+### The registry's prior evidence, read again
+
+The registry's words were written before any result and are not changed. Three of its figures of prior evidence need more said:
+
+- **WS02-GPA.** The spread among the Russell 1000 was read in Novy-Marx's paper and is right. Its returns are after estimated trading costs, so they are not the plain returns that the entry calls them.
+- **WS02-ACCR.** Hou, Xue and Zhang's spread was read in their paper and is right. The entry says that it is on the version from the cash flow statement. That is so of most of their years: the accruals are {{words:reopened|the balance sheet's before 1988 and the cash flow statement's from then on}}.
+- **WS02-DGPA.** The paper was not opened. The spread that the entry gives for Akbas, Jiang and Koch was read in a summary of an early draft, which says that it is with equal weights. That the effect is stronger among small stocks was read in a summary of a later draft, and not in the abstract, which does not speak of size. Neither is confirmed.
 
 ## Ideas not tested and why
 
@@ -259,16 +322,16 @@ The full list, with each idea's coverage and likeness, is in `research/workstrea
 - **One stretch of time.** Every entry is measured on the same {{GPA.sp500:months/n}} months. They hold few market regimes, so the results share whatever was unusual about them.
 - **The entries are not {{count:entries}} separate answers.** WS02-ALL is made of the others. Of the seven, WS02-GPA and WS02-CFOA rank the S&P 500's stocks {{file.candidate_values_sp500:alike/GPA/CFOA|+.2f}} alike and WS02-PACC and WS02-ACCR {{file.candidate_values_sp500:alike/PACC/ACCR|+.2f}}, in the median month, on the tables before.
 - **Three are close to the site's own profitability factor**, which had been seen before: WS02-GPA ranks {{file.candidate_values_sp500:alike/GPA/profitability|+.2f}} like it in the S&P 500 and WS02-CFOA {{file.candidate_values_sp500:alike/CFOA/profitability|+.2f}}; WS02-PACC leans the other way, {{file.candidate_values_sp500:alike/PACC/profitability|+.2f}}. All three were allowed by a decision made before any result.
-- **Missing companies are not missing at random.** A company with no value files its figures differently, and that can go with its industry or its size. How much it moves a result was not measured.
+- **Missing companies are not missing at random.** They differ by industry: WS02-GPA and WS02-DGPA mostly leave out energy, telecom and media, and utility companies, and WS02-INVCH the lab's sector "General" and over half of the utilities. Size is not what separates them, but for a little in the S&P 400 (see "Who has no value"). How much it moves a result was not measured.
 - **The definitions are not always the papers'.** They read fresher figures than the list does, which waits at least six months after a year's end. Ranks count every name in an index equally. A failure here is a failure of these definitions.
 - **Members before the dated lists.** For the first five years there are no dated company lists to check a price series against, so identity rests on the index change log.
-- **What was checked.** A second session wrote the features again from the registry's words before any run (`research/reviews/ws_02/pre_run_check.md`), and every value both versions have is equal. It did not check the papers or the lab's tables. No red team has read this report yet.
+- **What was checked.** A second session wrote the features again from the registry's words before any run (`research/reviews/ws_02/pre_run_check.md`), and on the tables as run every value both versions have is equal. The two still differ in who has a value: {{count:in one version only, sp500}} name-months of the seven in the S&P 500 and {{count:in one version only, sp400}} in the S&P 400 have one in one version only. Each has a cause on record, written before the first run; most are the lab's newer rules for a zero and for a year before, which the second version does not follow. So it checks the arithmetic on these tables, and not today's rule for who has a value. It did not check the papers or the lab's tables. A red team then reviewed this report (`research/reviews/ws_02_review.md`): the {{count:entries}} verdicts stood, and the report was corrected as it asked.
 
 ## Recommendation for production
 
 | Part | Change supported by this evidence | Expected effect | Uncertainty |
 |---|---|---|---|
-| Screener | None: no quality signal to add, no weight to change | None | Effects of the size expected before the runs cannot be ruled out |
+| Screener | None: no quality signal to add, no weight to change | None | An effect of the size expected before the runs is left possible for most. In the S&P 500, each entry by itself at 95%, that size is inside for {{count:the size expected inside, sp500}}, and at the edge for {{count:the size expected at the edge, sp500}}. With all eight read at once it is inside for all {{count:how many the size expected inside, sp500, at once}} |
 | Bots | None | None | As above |
 
 The site's own profitability factor is not one of these entries. Nothing here speaks for or against it.

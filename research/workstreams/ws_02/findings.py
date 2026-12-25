@@ -8,15 +8,19 @@ THE WORDS hold no figure. Where one belongs they hold its place, {{...}}, which 
 
     {{NOA.sp500:by_horizon/21/ic/mean|+.4f}}      results/WS02-NOA_sp500.json, that path, printed so
     {{file.power:each/WS02-NOA/sp500/bar|.2f}}    another result file of this workstream, results/power.json
-    {{review.loose_ends_sp500:<path>|,.0f}}       a result file of the check before the first run, research/reviews/ws_02/results/
+    {{review.loose_ends_sp500:<path>|,.0f}}       a result file of the check before the first run, or of the red team's review, research/reviews/ws_02/results/
     {{registry.NOA:definition}}                   the entry's field in research/registry/ws_02.yaml
     {{words:<file>|<text>}}                       a text copied from one of TEXTS: an error if the file does not hold it
     {{count:<name>}}                              counted here (COUNTS)
     {{table:<name>}}                              a table made here (TABLES)
     {{head:<entry>}}, {{body:<entry>}}            an entry's heading, definition and links; its tables, with its own power
 
-How a figure is printed: Python's own formats, or "yes" and "pct" (already in %, one decimal). A chance is given to a tenth of a %: the words "ruled out" turn on 95%,
-and a whole % would hide on which side of it a chance is.
+How a figure is printed: Python's own formats, or "yes" and "pct" (already in %, one decimal). A chance is given to a tenth of a %: the words "almost surely seen"
+turn on 95%, and a whole % would hide on which side of it a chance is.
+
+TWO QUESTIONS ARE KEPT APART (the review's issue 1). What a test could see is power, from power.json: its word "ruled out" is printed as "almost surely seen", and
+the file is as it was. What a result leaves possible is the review's intervals, from left_possible.json, each entry by itself at 95% and all eight read at once. The
+review saved a word for each size at 95% alone; for all eight at once the word is made here by the review's own function, `word_for`, from its own intervals.
 
 `typed_by_hand` lists every figure of the words that is none of these. `rests_on_no_verdict` lists every place in them that points to a row of a report with no
 verdict: such rows are in the tables, marked, and no sentence rests on one (PROGRAM.md Section 6.4). tests/research/ws_02/test_findings.py holds the report to all
@@ -30,13 +34,14 @@ from pathlib import Path
 
 import yaml
 
+from research.reviews.ws_02.left_possible import EDGE, INSIDE, OUTSIDE, word_for
 from research.workstreams.ws_06.findings import PLACE, _line, _one_line, _printed, _table, at
 
 ROOT = Path(__file__).resolve().parents[3]
 REPORT = ROOT / "research" / "findings" / "ws_02.md"
 WORDS = Path(__file__).with_name("findings_words.md")
 RUNS = "research/workstreams/ws_02/results"                                  # read from, never written to
-REVIEW = "research/reviews/ws_02/results"                                    # the check before the first run: read from, never written to
+REVIEW = "research/reviews/ws_02/results"                                    # the check before the first run, and the review: read from, never written to
 TEXTS = {"reopened": "research/workstreams/ws_02/literature/ws-02-papers-reopened.md", "notes": "research/workstreams/ws_02/literature/ws-02-additions.md",
          "candidates": "research/workstreams/ws_02/CANDIDATES.md", "owes": "research/workstreams/ws_02/FINDINGS_OWES.md", "log": "research/workstreams/ws_02/LOG.md",
          "design": "research/plans/combination-entry-design.md", "check": "research/reviews/ws_02/pre_run_check.md", "filed": "research/reports/02b-filed-figures.md"}
@@ -46,13 +51,18 @@ FACTORS = ("Mkt-RF", "SMB", "HML", "RMW", "CMA", "Mom")
 YEARS = tuple(str(year) for year in range(2016, 2025))
 TRUE_ICS = ("0.01", "0.02", "0.03", "0.05")
 ALL = "ALL"
+SEEN = {"almost surely seen": "ruled out", "mostly missed": "mostly missed", "neither": "neither"}      # the report's words for power, and power.json's
+SIZES = ("0.0", *TRUE_ICS)
+ALONE, AT_ONCE = "95%", "all eight at once"                                  # the review's two readings: each entry by itself, and all eight together
+THREE_WAYS = ("by_students_t", "by_the_noise_bars_width", "by_blocks")
+LEFT_OUT = ("Energy", "Telecom / Media", "Utilities")                        # the sectors that WS02-GPA and WS02-DGPA mostly leave out
 QUARTER = "the controls skip the fourth quarter on about 84% of name-dates, and these figures do not"
 
 # The figures that are names, dates, the protocol's own settings or what a question supposes ("a true rank IC of 0.03"), not results: all that the words
 # may hold typed.
 NOT_A_FIGURE = re.compile("|".join((
     r"https?://\S+", r"\b10\.\d{4,}/[^\s|)]+", r"S&P (500|400)", r"\bRussell [12]000\b", r"WS-?\d\d(-[A-Z0-9]+)?", r"`[^`\s]+`",
-    r"\bSections? \d(\.\d)?", r"\b\d{1,2} Dec 2026\b", r"\((19|20)\d\d\)", r"\b(October 2018|September 2023)\b", r"\breport 02b\b", r"\btrue rank IC of 0\.0[1235]\b", r"\b95% or more\b", r"\bunder 50%",
+    r"\bSections? \d(\.\d)?", r"\b\d{1,2} Dec 2026\b", r"\((19|20)\d\d\)", r"\b(October 2018|September 2023)\b", r"\breport 02b\b", r"\btrue rank IC of 0\.0[1235]\b", r"\b95% or more\b", r"\bat 95%", r"\bunder 50%",
     r"\b21 trading days\b", r"\b63 and 126 trading days\b", r"\bat (5|0\.5)%", r"\b6000 to 6999\b", r"\babout 84% of name-dates\b", r"^#{1,6} ")), re.MULTILINE)
 
 # The rows a sentence may rest on: those with a verdict or judged by their sign (PROGRAM.md Section 6.4), and what is not a row of returns at all.
@@ -153,7 +163,58 @@ def _range(true_ic: str, tier: str | None = None) -> str:
 
 
 def _with_the_word(true_ic: str, word: str) -> list[str]:
-    return [f"WS02-{name}" for name in _entries() if _power(name)["word"][true_ic] == word]
+    return [f"WS02-{name}" for name in _entries() if _power(name)["word"][true_ic] == SEEN[word]]
+
+
+def _three(entry: str, index: str, level: str) -> list[list[float]]:
+    """The review's three intervals of true rank ICs that an entry's months are consistent with."""
+    one = _json(REVIEW, "left_possible")["each"][f"WS02-{entry}"][index][level]
+    return [one[way] for way in THREE_WAYS]
+
+
+def _left(entry: str, index: str, size: str, level: str) -> str:
+    """"outside" all three intervals, "inside" all three, or "at the edge": the review's saved word, or its own function on its own intervals."""
+    if level == ALONE:
+        return _json(REVIEW, "left_possible")["each"][f"WS02-{entry}"][index]["word"][size]
+    return word_for(float(size), _three(entry, index, level))
+
+
+def _that_are(word: str, size: str, index: str, level: str) -> list[str]:
+    return [f"WS02-{name}" for name in _entries() if _left(name, index, size, level) == word]
+
+
+def _expected(word: str, index: str, level: str) -> list[str]:
+    """The entries whose own registered rough size is so placed."""
+    return [f"WS02-{name}" for name, entry in _entries().items() if _left(name, index, str(entry["rough_size"]), level) == word]
+
+
+def _between(low: float, high: float) -> str:
+    return f"{low:+.4f} to {high:+.4f}"
+
+
+def _widest(entry: str, index: str, level: str) -> str:
+    three = _three(entry, index, level)
+    return _between(min(low for low, _ in three), max(high for _, high in three))
+
+
+def _no_value(index: str) -> dict:
+    return _json(REVIEW, f"values_again_{index}")["who_has_no_value"]
+
+
+def _left_out_hold(index: str) -> str:
+    """The share of the member months, not financial, that the sectors of LEFT_OUT hold."""
+    sectors = _no_value(index)["WS02-GPA"]["by_sector"]
+    return f"{100 * sum(sectors[name]['member_months'] for name in LEFT_OUT) / sum(one['member_months'] for one in sectors.values()):.1f}%"
+
+
+def _widest_size_gap(index: str) -> str:
+    return f"{max(abs(one['by_size']['largest_fifth_less_smallest_points']) for one in _no_value(index).values()):.1f}"
+
+
+def _in_one_version_only(index: str) -> str:
+    """The name-months of the seven with a value in the features or in the second version, and not in both."""
+    each = _json(REVIEW, f"compare_{index}")["each"]
+    return f"{sum(each[f'WS02-{name}']['name_months'][side] for name in _members() for side in ('only_mine', 'only_theirs')):,}"
 
 
 def _listed(names: list[str]) -> str:
@@ -207,8 +268,19 @@ COUNTS = {
     **{f"last year's figures read, {index}": lambda index=index: f"{sum(_json(REVIEW, f'what_is_read_{index}')['a_year_before']['days_apart'].values()):,}" for index in INDEXES},
     **{f"chance at {true_ic}": lambda true_ic=true_ic: _range(true_ic) for true_ic in TRUE_ICS},
     **{f"chance at {true_ic}, tier {tier}": lambda true_ic=true_ic, tier=tier: _range(true_ic, tier) for true_ic in TRUE_ICS for tier in "AB"},
-    **{f"{word} at {true_ic}": lambda true_ic=true_ic, word=word: _listed(_with_the_word(true_ic, word)) for true_ic in TRUE_ICS for word in ("ruled out", "mostly missed", "neither")},
-    **{f"how many {word} at {true_ic}": lambda true_ic=true_ic, word=word: len(_with_the_word(true_ic, word)) for true_ic in TRUE_ICS for word in ("ruled out", "mostly missed", "neither")},
+    **{f"{word} at {true_ic}": lambda true_ic=true_ic, word=word: _listed(_with_the_word(true_ic, word)) for true_ic in TRUE_ICS for word in SEEN},
+    **{f"how many {word} at {true_ic}": lambda true_ic=true_ic, word=word: len(_with_the_word(true_ic, word)) for true_ic in TRUE_ICS for word in SEEN},
+    # what the results leave possible: "outside at 0.03, sp500", or with ", at once" for all eight read together
+    **{f"{many}{word} at {size}, {index}{once}": lambda size=size, index=index, word=word, level=level, show=show: show(_that_are(word, size, index, level))
+       for size in SIZES for index in INDEXES for word in (OUTSIDE, INSIDE, EDGE) for once, level in (("", ALONE), (", at once", AT_ONCE))
+       for many, show in (("", _listed), ("how many ", len))},
+    **{f"{many}the size expected {word}, {index}{once}": lambda index=index, word=word, level=level, show=show: show(_expected(word, index, level))
+       for index in INDEXES for word in (OUTSIDE, INSIDE, EDGE) for once, level in (("", ALONE), (", at once", AT_ONCE)) for many, show in (("", _listed), ("how many ", len))},
+    **{f"interval of {name}, {index}{once}": lambda name=name, index=index, level=level: _widest(name, index, level)
+       for name in ("NOA", "DGPA") for index in INDEXES for once, level in (("", ALONE), (", at once", AT_ONCE))},
+    **{f"the sectors mostly left out hold, {index}": lambda index=index: _left_out_hold(index) for index in INDEXES},
+    **{f"widest size gap, {index}": lambda index=index: _widest_size_gap(index) for index in INDEXES},
+    **{f"in one version only, {index}": lambda index=index: _in_one_version_only(index) for index in INDEXES},
 }
 
 
@@ -276,6 +348,34 @@ def _power_in_the_sp400() -> str:
         one = _power(name, "sp400_at_5_percent")
         rows.append((f"WS02-{name}", f"{one['bar']:.2f}", *(_two_ways(one, true) for true in TRUE_ICS)))
     return _table(("Entry, tier B", "The higher of its bars at 5%", *(f"True IC {true}" for true in TRUE_ICS)), rows)
+
+
+SIZE_HEADS = tuple(f"True IC {float(size):g}" for size in SIZES)
+
+
+def _left_alone(index: str) -> str:
+    rows = []
+    for name in _entries():
+        mean = _report(name, index)["by_horizon"]["21"]["ic"]["mean"]
+        rows.append((f"WS02-{name}", f"{mean:+.4f}", *(_between(*one) for one in _three(name, index, ALONE)), *(_left(name, index, size, ALONE) for size in SIZES)))
+    return _table((f"Each entry by itself, {INDEXES[index]}", "Mean IC", "By Student's t", "By the noise bar's width", "By blocks", *SIZE_HEADS), rows)
+
+
+def _left_at_once(index: str) -> str:
+    rows = [(f"WS02-{name}", _widest(name, index, AT_ONCE), *(_left(name, index, size, AT_ONCE) for size in SIZES)) for name in _entries()]
+    return _table((f"All eight read at once, {INDEXES[index]}", "The widest of the three ways", *SIZE_HEADS), rows)
+
+
+def _who_has_no_value() -> str:
+    """The share with a value, in %, of the member months that are not financial; and the sectors the review counts as far from it: 20 points or more."""
+    rows = []
+    for name in _entries():
+        for index, words in INDEXES.items():
+            one = _no_value(index)[f"WS02-{name}"]
+            fifths, far = one["by_size"]["share_with_a_value_by_fifth_smallest_first"], one["words"]["sectors_far_from_the_entrys_share"]
+            fewer, more = (", ".join(f"{sector} {pct:.1f}" for sector, pct in far.items() if (pct < one["pct"]) == below) or "none" for below in (True, False))
+            rows.append((f"WS02-{name}", words, f"{one['pct']:.1f}", f"{fifths['1']:.1f}", f"{fifths['5']:.1f}", fewer, more))
+    return _table(("Entry", "Index", "Share with a value, %", "Smallest fifth", "Largest fifth", "Sectors far below", "Sectors far above"), rows)
 
 
 def _member_signs() -> str:
@@ -413,6 +513,12 @@ def _own_power(name: str) -> str:
     return f"**What this test could see.** The chance that a true rank IC of that size clears both bars, by formula: {chances}."
 
 
+def _own_interval(name: str) -> str:
+    alone, at_once = ("; ".join(f"{_widest(name, index, level)} in the {words}" for index, words in INDEXES.items()) for level in (ALONE, AT_ONCE))
+    return (f"**What this result leaves possible.** The true rank ICs that the months are consistent with at 95%, at the widest of three ways: {alone}. "
+            f"With all eight entries read at once: {at_once}.")
+
+
 def _head(name: str) -> str:
     entry = _entries()[name]
     files = ", ".join(f"[{INDEXES[index]}](../workstreams/ws_02/results/WS02-{name}_{index}.json)" for index in INDEXES)
@@ -421,11 +527,13 @@ def _head(name: str) -> str:
 
 
 def _body(name: str) -> str:
-    return f"{_judged(name)}\n\n{_own_power(name)}\n\n{_not_judged(name)}"
+    return f"{_judged(name)}\n\n{_own_power(name)}\n\n{_own_interval(name)}\n\n{_not_judged(name)}"
 
 
 TABLES = {"hypotheses": _hypotheses, "promotion": _promotion, "longer holds that clear": _longer_that_clear, "power": _power_table,
           "power in the S&P 400": _power_in_the_sp400, "member signs": _member_signs, "coverage": _coverage, "coverage by year, S&P 500": lambda: _by_year("sp500"),
+          **{f"left possible, {words}": lambda index=index: _left_alone(index) for index, words in INDEXES.items()},
+          **{f"left possible at once, {words}": lambda index=index: _left_at_once(index) for index, words in INDEXES.items()}, "who has no value": _who_has_no_value,
           "coverage by year, S&P 400": lambda: _by_year("sp400"), "what took the lost values": _what_took_them, "lowest ranks": _low_ranks_table, "tags": _tags}
 
 

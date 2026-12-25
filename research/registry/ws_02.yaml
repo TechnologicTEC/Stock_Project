@@ -392,6 +392,12 @@ questions:
     status: tested (25 Dec 2026)
     n_variants_tried: 1
     result: "not shown (t -1.23); the S&P 400, on the predicted side: no, clears both bars at 5%: yes"
+    # NOTE, 25 Dec 2026 (the review's issue 5). The result above stays as
+    # recorded. Its "clears both bars at 5%: yes" is on the side that was not predicted:
+    # in the S&P 400 the mean rank IC is -0.0230 and its t is -2.32. The harness asks the
+    # bars of the size of t and not of its side. So the "yes" counts against the entry,
+    # and it does not meet the S&P 400's clause. Whatever reads it reads "on the predicted
+    # side: no" (`on_the_predicted_side` in the report) with it.
     report_path:
       - research/workstreams/ws_02/results/WS02-DGPA_sp500.json
       - research/workstreams/ws_02/results/WS02-DGPA_sp400.json
