@@ -187,3 +187,39 @@ the coverage is the hand-over's to the name-month, for the window and for every 
 - The tables of three papers named in the reasons were not opened: only the abstracts of Green, Hand and Soliman (2011) and of Akbas, Jiang and Koch (2017), and the abstract and introduction of Lim and others (2024).
 
 **No entry was run again, none was registered and none is proposed. No return was read but the months' rank ICs that the reports hold, no data was pulled, nothing is pushed.**
+
+## 2026-12-25 · Part 6: the review's issues put right (to 5:16pm NZ; the clock was first read at 5:01pm)
+
+**Done**
+- `6b5dc20` issues 1 to 8, through the words file and the script, and the papers opened again. Every research test: 4,255 passed, 3 skipped, 408.80 s.
+- The tests came first: 51 of the report's 212 failed before the script and the words were changed.
+- The commit that holds this line: the hand-over and this entry.
+
+**Each issue of `research/reviews/ws_02_review.md`, and where it was resolved**
+
+| Issue | Where | What |
+|---|---|---|
+| 1. "Ruled out" | The findings report: "Bottom line", "What each test could see", the new "What each result leaves possible", a line under each entry, "Recommendation for production"; the hand-over | The power table is kept, under "would almost surely have been seen". The review's intervals are added for both indexes, copied from `left_possible.json`: each entry by itself at 95% is the main reading, and all eight read at once stands beside every sentence on all eight. `power.py` and `power.json` are as they were |
+| 2. The reasons from papers | "Why it may have failed" of WS02-GPA, WS02-PACC, WS02-ACCR and WS02-DGPA; the notes on the papers, lines marked "added" | Every change it lists. Each passage was opened again first. Every t has the sign of its figure, for WS02-NOA and WS02-INVCH too |
+| 3. WS02-NOA | "What worked"; "In plain words" of WS02-NOA | It meets every rule judged by a sign and fails the bars; its mean is at or above the size expected; its validation sign in the S&P 400 is not as predicted. The circular reason is out. It is not put on the watchlist now: that is settled once, at the end of the program, by one written rule put to every entry (project decision, 25 Dec 2026). What speaks for and against is given |
+| 4. Who has no value | The new "Who has no value"; "Risks" | The review's counts, by sector and by size, for both indexes |
+| 5. WS02-DGPA's "yes" | `research/registry/ws_02.yaml`, a dated comment beside the entry | No registered word is changed: read as data, the file is the same as before. The registry's check passes |
+| 6. When the line was set | "What each test could see" | After the runs, and before the chances were worked out |
+| 7. Prior evidence in the registry | The new "The registry's prior evidence, read again" | Which of the three figures were read, and which were not |
+| 8. The second version | "Risks", "What was checked" | It differs in who has a value: 3,010 and 2,977 name-months |
+| 9. Files that name no table | The hand-over, "For the lead" | Nothing in WS-02 |
+| 10. Papers read in part | "Papers cited" | Stands as a limit |
+
+**Found, beside the review**
+- **The size expected of WS02-ALL is 0.02 and not 0.01.** The review reads 0.01 for all eight. By its own table 0.02 is at the edge for WS02-ALL in the S&P 500, so the report has the size expected inside for five entries and at the edge for three.
+  In the S&P 400 it is outside for WS02-DGPA and WS02-ALL, each by itself, and for WS02-DGPA with all eight read at once.
+- Hou, Xue and Zhang's text and their Table 3 differ a little on gross profit: 0.38 (t 2.62) and 0.16 (t 1.04) in the text, 0.37 (t 2.63) and 0.17 (t 1.13) in the table. The report gives 0.37 and 0.16, as the review does. The notes give all four.
+- The review found "stronger among small stocks" for Akbas, Jiang and Koch in nothing that could be opened. One summary of their November 2015 draft says it. The paper was not opened, so it is not confirmed.
+
+**Not as it should be**
+- The hook took 6 min 48 s at `6b5dc20`, over its line of five minutes. This session ran nothing beside it. What else was busy on the PC was not looked at.
+
+**Not done**
+- The paper of Green, Hand and Soliman, that of Akbas, Jiang and Koch, and the printed one of Lim and others were not opened. Oyeniyi's report was read as a search service gives it.
+
+**No entry was run, none was registered, no return was read, no data was pulled, and the review's files are as they were. Nothing is pushed.**
