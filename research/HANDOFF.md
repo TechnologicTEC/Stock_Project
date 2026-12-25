@@ -1,6 +1,8 @@
-# Research hand-over: the market caps, stopped after part A; and what a workstream starts from
+# Research hand-over: the market caps, part A ruled on and part B not begun; and what a workstream starts from
 
-Brought up to date 25 Dec 2026, from 9:17pm NZ (from the clock), by the lead, on branch
+**No workstream starts before the returns are put right** (the owner, 25 Dec 2026). WS-01 waits for that and for part B.
+
+Brought up to date 25 Dec 2026, from 9:30pm NZ (from the clock), by the lead, on branch
 `lead/market-caps-review`. **The next section is where the work stands.** WS-02, quality, is closed and on `main`: all eight
 entries not shown. What it leaves for the lead is under "The lead's open list". The faster hook is on `main` too.
 The section after the next, on the filed figures, is as it was on 24 Dec 2026. After it comes what holds for any workstream, and last the
@@ -8,16 +10,69 @@ section on WS-02. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
 
-## The market caps: part A is measured, part B waits for rulings
+## The market caps: part A is ruled on, part B is not begun
 
-**In one line**: nothing is changed yet; the answers are in `research/reports/02c-market-caps.md`; six rulings are asked for at its end.
+**In one line**: part A's answers are in `research/reports/02c-market-caps.md`; the rulings on them are below, word for word; nothing of them is carried out yet,
+and no table, price or list is changed. **A fresh session does part B.**
 
 Worktree `.claude/worktrees/market-caps-review`. The review is `research/reviews/market_caps_review.md`; its files are not edited.
 
 - **The lab's returns miss some large hand-outs and splits.** DWDP lacks what DD has for 3 June 2019. ENOV, VYX, YUM, CTXS, PNR, ASH, SNX, XPO, ZD and WYN look the same on
   one day each and are not ruled. UAA's closes from 8 Apr to 6 Dec 2016 look like the class C share's. **An entry on prices or returns that reads these names reads
   them wrong, until they are ruled.**
-- **Part B, already ruled**, word for word:
+### The rulings on part A, word for word (the owner, 25 Dec 2026)
+
+> Rulings on part A. If this session is past 400,000 tokens, record these in
+> the hand-over, commit, and stop: a fresh session does part B.
+>
+> 1. Issue 1: rule (b) with 24 months. Months it still misses are a known
+>    limit: name them. Go for the missing pages of SEC's filing lists,
+>    after a dry run, if it counts no more than 900 calls. Over that, stop
+>    and bring the count. Then measure the rule again on the full lists.
+>    Bring it to me if it blanks over 1% of the member months in the test
+>    window, or catches fewer than 39 of the 44.
+> 2. Under Armour: go for the 2 SEC calls. If a filing confirms that class
+>    A traded as UA until the change and as UAA after it, give the key UAA
+>    the class A closes on both sides, citing the filing. The ruling on
+>    8 Apr 2016 stands. If the filing says anything else, stop. This is the
+>    only price changed in this session.
+> 3. Carnival: go for the 3 SEC calls. If they confirm that the cover count
+>    leaves out Carnival plc's shares, use the quarter's average until the
+>    day the two companies became one, and the cover count after it, by the
+>    lab's usual rules. If not, stop. The 43 calls are not made.
+> 4. DWDP, the ten candidates, KAR and TNL are left for a session of their
+>    own on the returns. Fix none here. Put them first on the lead's open
+>    list, with these points for that session:
+>    - DWDP gets DD's two rulings. Check every ruling on prices for other
+>      keys of the same company that lack it;
+>    - the 10 SEC calls are approved. First closes at Alpaca wait for a
+>      dry run and a go;
+>    - search wider for events the series lacks, down to 1% of the price:
+>      the spin-off tags in SEC's facts on disk, item 2.01 on the full
+>      filing lists, and SEC's quarterly form indexes for Form 10-12B, as a
+>      dry run first.
+> 5. Recorded entries stand, and nothing is run again now. Record this rule
+>    before any return is put right: after the last fix, the bound is made
+>    again with the confirmed events only. If a verdict could still change,
+>    it comes to me. If anything is then run again for this reason, all 21
+>    entries of WS-06 and WS-02 are, once each in both indexes, whatever
+>    they showed, with the old reports kept. It is a correction of data and
+>    not a new test.
+> 6. Add to the Phase 4 list: whether production's prices miss the same
+>    events, and what that does to the site's momentum score.
+> 7. The Under Armour bound was run before its script's last change was
+>    committed. Keep that file, run it again from the commit, and say
+>    whether any figure moved.
+>
+> Then do part B as already ruled. Make the table once, after rulings 1 to 3
+> are in. The baseline must still equal faster_hook_... in every value but
+> the commit's name: say first whether anything here can reach it. No
+> workstream starts before the returns are put right, and the hand-over
+> says so. Search the commits for what RULES.md keeps out. Commit, then give
+> me the push command and the pull request's title and description, with no
+> attribution. Stop. No push.
+
+### Part B's list, as first ruled, word for word
 
 > - Issue 2: no market cap while a count waits. Nextracker stays blank.
 > - Issue 3: an amendment filed by the day replaces the first value.
@@ -40,10 +95,62 @@ Worktree `.claude/worktrees/market-caps-review`. The review is `research/reviews
 > commit of its own.
 > Commit each step, and stop before any push.
 
-- **Where part B starts**: the ruling on issue 1. `market_caps_deals.py` has the reader of SEC's filing lists (`FilingLists`) and both rules (`blanks`). Part of the list is
-  not on disk for 11,687 member months.
-- **A new table changes the hash** in `phase_2/results/feature_tables.json`, which holds the sectors and SIC codes too: one file gives all three.
-- **WS-01 does not start on this table** until part B is done.
+### What is done, and what is not
+
+| | State |
+|---|---|
+| Part A: five measurements, report 02c and its test, the log, the changelog | Done, `5b0d8b4` to `16ee32e` |
+| The rulings above, in this file; their point 4 on the lead's open list | Done, in the commit that holds this line |
+| Rulings 1, 2, 3 and 7 | Not begun. No call has been made, and no dry run |
+| Ruling 5, the rule on running entries again, as a line in `RULES.md` | Not done. It is recorded here alone. It has to be in force before any return is put right, and ruling 2 puts one right |
+| Ruling 6, the Phase 4 list (`registry/ws-00.yaml`, `phase_4_list`) | Not done |
+| Part B's list, and WS-02 in `CLOSED` | Not begun |
+| The search of the branch's commits for what `RULES.md` keeps out | Not done for the whole branch. Part A's new files were searched for the name and for paths on this PC before `16ee32e`: none |
+| The log and the changelog on these rulings | Not written: they stop at part A |
+| Anything pushed | No |
+
+### What the files do not say
+
+**Ruling 1, the filing lists**
+- **The 532 and 630 pages in report 02c are in no result file.** They came from one command typed by hand: the pages (`filings.files` in SEC's list) not in
+  `raw/edgar_phase1/submissions_older` that reach into a member month's days, from the count's day to the as-of day for (a), and from 365 days before the count's day for (b). For 24
+  months it is 730 days. **That count was never made**, so nobody knows that it is under 900. The dry run should count with the function that fetches.
+- Phase 1's fetch of older pages is the pattern: `company_numbers_2016.py`, `earlier_numbers.py`, `predecessors.py` in `workstreams/phase-1/`.
+- **The rule catches exactly 39 of the 44 today, so there is no slack.** The five it misses: Leidos (LDOS), 31 Aug, 30 Sep and 31 Oct 2016, whose page is missing; and Pinnacle (PNFP), 30 Jan and
+  27 Feb 2026, which stand under the old company number (0001115055), where no S-4 was seen. A likely reason, not checked: the S-4 was filed by the new one (0002082866).
+- It blanks 466 of 88,046 member months in the test window today: 0.53%.
+- **Measure it again on the old table, before a new one takes its name.** `market_caps_deals.py` reads `universe_<index>.parquet`, and stops unless it finds the review's 85 and 85 jumps there.
+- **`market_caps_deals.json` cannot simply be renamed**: `tests/research/test_report_02c.py` reads it, so the hook refuses that commit. Write the second measurement under another name. The same holds for
+  `market_caps_ic_bound_uaa.json` and ruling 7.
+- As measured, the rule covers every market cap, the names on a quarter's average and Berkshire and Visa too; an average's day is the last day of its quarter. A deal is read under the month's own company number alone.
+- The part of the script called "shown old" is not to be used: for Everest, Citrix, Eastman and Boeing the engine's tag looks like shares issued, not outstanding. The same can make a "wrong" of a right month.
+
+**Ruling 2, Under Armour**
+- The filings: 8-K of 28 Nov 2016, 0001336917-16-000116, `november282016form8-k.htm`; 10-K of 23 Feb 2017, 0001336917-17-000017, `ua-20161231x10k.htm`.
+- **The cut of 8 Apr 2016 is today a join between two files.** With class A's closes on both sides that day falls inside one file (the one asked as UA), so the cut has to be written again or it is lost. Two ways, neither
+  tried: three rows for the key in `price_pieces.csv` (the earlier file to 7 Apr, "not one for one"; the earlier file from 8 Apr to 6 Dec, "shown by a filing"; the first file from 7 Dec), or a row "no return across" in
+  `split_list_fixes.csv`. The second has a trap: a row whose `count_scaling` is "none" is refused where the price file lists no event that day (`split_lists.for_share_counts`).
+- `market_caps_returns.json` holds the right return of each of the 32 holds, to check the change against (`class_a` in `market_caps_returns.py` builds them).
+- **It moves more columns than the market cap's.** For the 8 as-of days from 29 Apr to 30 Nov 2016 the table's `close`, and most likely `adv_dollar`, are read from those bars. Part B's words say that no column changes but those of the
+  market cap: this is an exception to bring, or to show apart.
+- **The control table is a stored file** (`panels/phase1/control_table.parquet`): UAA's momentum in it was made on the old closes, and it will no longer be what today's code would give.
+
+**Ruling 3, Carnival (CCL, 0000815097)**
+- The filings: 10-Q of 27 Mar 2026, 0000815097-26-000037, `ccl-20260228.htm`; 8-K of 7 May 2026, 0001104659-26-057200, `tm2613680d1_8k.htm`; 10-Q of 26 Jun 2026, 0000815097-26-000096, `ccl-20260531.htm`.
+- **`share_class_rulings.csv` gives a key one ruling for all its months.** "The average until a day, and the cover count after" needs a ruling with a day in it, which the reader (`share_classes.read_rulings`) does not have.
+
+**Ruling 7, the bound**
+- The file's own stamp is misleading: it names commit `a449a44` and "no uncommitted changes", because the stamp looks at the lab and the engine and not at the workstreams' scripts. The option `UAA` came in with `16ee32e`.
+- The script writes to one fixed name, so a second run needs another, or the first file renamed together with the test's line.
+
+**Part B**
+- **A new table changes the hash** in `phase_2/results/feature_tables.json` (made by `feature_tables_record.py`), which holds the sectors and SIC codes too: one file gives all three.
+- The ruling on issue 2 by itself covers the four months of the two missing reverse splits (Arconic 3, CalAtlantic 1).
+- **Whether anything reaches the baseline was not checked.** What to look at: the baseline reads the existing score, whose valuation does not read this table; but it shares `market_cap.split_scaling` and the price door, and UAA was a member in
+  its years. Ruling 2 leaves UAA's closes from 7 Dec 2016 as they are.
+- Times on this PC: the hook 191 to 221 seconds with nothing beside it; `market_caps_deals.py` 2 min 16 s; the other three scripts 16 to 63 seconds. No process of this session is left running.
+
+**For the starter of the next session**: read `RULES.md`, this section, report 02c and the last entry of `LOG.md`; fetch, and work on this branch in this worktree; do rulings 1, 2, 3, 5, 6 and 7, then part B, in the words above.
 
 ## The filed figures: what was decided and what came out
 
@@ -495,7 +602,17 @@ trick is a known limit; the red team and the lockbox hold against that")
 
 ### The lead's open list
 
-Left by WS-02's close (25 Dec 2026). None of them holds up its pull request.
+**First, before any workstream: the returns, in a session of their own** (the owner, 25 Dec 2026, ruling 4 on the market caps, word for word in "The rulings on part A", above): DWDP, the ten
+candidates (YUM, CTXS, PNR, ASH, SNX, XPO, ZD, VYX, ENOV, WYN), KAR and TNL. Its three points are there, and ruling 5 holds for it. What that session should know:
+- **DD's row cannot be copied to DWDP as it is.** DD's two events of 3 June 2019 are one row of `split_list_fixes.csv`, made on a listed factor of 0.4725. DWDP's price file lists nothing that day, so the door would refuse it: the
+  row needs an empty `list_factor`. The engine's factor for Corteva is filed under the key DD alone in the result of the first closes.
+- **Other keys of one company**: `market_caps_returns_more.json`, part 6, found three pairs whose adjusted series part on some day: DD and DWDP; EHC and HLS (1 Jul 2022); CHRD and OAS (18 Mar, 31 May and 1 Jul 2022). The last two were not looked at.
+  It compares only keys that share 20 days of bars.
+- **The 10 calls** are the 8-Ks of YUM, CTXS, PNR, ASH, SNX, XPO, ZD, VYX, KAR and TNL. The accession of each is in part 7 of that file. WYN's is TNL's, the same company; ENOV's is on disk (`filings_read`).
+- That file's 43 days hold real moves too, and nobody has read them one by one. IFF, 1 Feb 2021 (x 1.16), is one to read.
+- From general knowledge, in no filing read here: Citrix's was a business handed out and merged the same day into LogMeIn, which is the lab's key LOGM and already traded.
+
+Then what WS-02's close left (25 Dec 2026). None of them holds up its pull request.
 
 1. **The watchlist's one written rule**, put to every entry of every workstream. It is not
    written. It is due before the end of the program, and nothing is put on the watchlist before it.
@@ -661,8 +778,8 @@ A clear time to push: 14:00 to 18:30 NZ, any day but the 1st of a month.
 
 ## What comes next
 
-1. **The market caps**: the owner's rulings on report 02c, then part B, on branch `lead/market-caps-review`. WS-02 in
-   `CLOSED` is part of it. Then the other three points of "The lead's open list", above. The faster hook's pull request and
+1. **The market caps**: the rulings of 25 Dec 2026, then part B, on branch `lead/market-caps-review`. WS-02 in
+   `CLOSED` is part of it. **Then the returns, in a session of their own, before any workstream.** Then the other three points of "The lead's open list", above. The faster hook's pull request and
    WS-02's are merged (25 Dec 2026).
 2. **WS-06 is closed.** The lead's check of its branch and of its findings report is
    made, its pull request is merged, and the list it left for the lead is done (24 Dec
