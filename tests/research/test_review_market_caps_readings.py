@@ -118,6 +118,26 @@ def test_what_became_of_a_pending_count():
     assert M.became(wrong, d("2023-08-01")) == M.DROPPED
 
 
+def test_the_tables_facts_a_market_cap_far_from_the_names_own_median_and_the_ages():
+    from research.reviews.market_caps import table_facts as F
+
+    assert F.far_from_its_own_median([1.0, 1.1, 0.9, 8.5, 0.12, 1.0, 1.0]) == [3, 4]
+    assert F.far_from_its_own_median([1.0, 8.0, 0.125]) == []                       # the line itself is not far
+    assert F.shares_by_age([10.0, 150.0, 250.0, None, float("nan")]) == {
+        "member_months": 3, "median_days": 150.0, "over_100_days_pct": 66.7, "over_200_days_pct": 33.3, "oldest_days": 250.0}
+    assert F.shares_by_age([]) == {"member_months": 0}
+
+
+def test_the_names_whose_largest_market_cap_is_over_the_line():
+    from research.reviews.market_caps import largest_caps as G
+
+    rows = [("A", d("2020-01-31"), 150e9), ("A", d("2020-02-28"), 250e9), ("A", d("2020-03-31"), 180e9), ("B", d("2020-01-31"), 199e9), ("C", d("2020-01-31"), 900e9)]
+    got = G.over_the_line(rows)
+    assert [(one["key"], one["largest"], one["on"], one["median"], one["member_months"]) for one in got] == [
+        ("C", 900e9, "2020-01-31", 900e9, 1), ("A", 250e9, "2020-02-28", 180e9, 3)]
+    assert G.over_the_line([("B", d("2020-01-31"), 200e9)])[0]["key"] == "B"         # the line itself is listed
+
+
 def test_a_count_a_thousand_times_the_average_is_counted_apart():
     from research.reviews.market_caps import measures as M
 
