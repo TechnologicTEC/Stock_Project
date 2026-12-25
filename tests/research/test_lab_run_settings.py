@@ -25,7 +25,8 @@ def _tables(tmp_path, index: str = "sp500", *, members=("AAA", "BBB"), labels=LA
         for i, key in enumerate(members):
             rows.append({"month": label, "as_of": month.as_of, "entry": month.entry, "universe": index, "key": key})
             if (label, key) not in drop_universe:
-                facts.append({"month": label, "ticker": key, "universe": index, "sector": sector[i % len(sector)], "market_cap": cap[i % len(cap)]})
+                facts.append({"month": label, "ticker": key, "universe": index, "sector": sector[i % len(sector)], "market_cap": cap[i % len(cap)],
+                              "share_count_source": "cover page", "share_count_age_days": 30.0})
     membership, universe = tmp_path / f"membership_monthly_{index}.parquet", tmp_path / f"universe_{index}.parquet"
     pd.DataFrame(rows).to_parquet(membership)
     pd.DataFrame(facts).to_parquet(universe)
@@ -590,7 +591,7 @@ def test_the_settings_hand_the_filed_figures_by_name(tmp_path):
     tables = got.lab_tables("filed_figures", "filed_for", "market_caps")
 
     assert {name: tables[name].to_dict("records") for name in rows} == rows
-    assert list(tables["market_caps"].columns) == ["date", "key", "market_cap"]
+    assert list(tables["market_caps"].columns) == ["date", "key", "market_cap", "share_count_source", "share_count_age_days"]
 
 
 def test_a_run_may_still_pass_spy_closes_and_factors_of_its_own(tmp_path):

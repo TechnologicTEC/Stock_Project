@@ -64,14 +64,14 @@ from concurrent.futures import ProcessPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
 
+from research.lab.deals import after_an_s4, is_deal          # moved there once the rule was adopted, after the run on the full lists; not changed
+
 HERE = Path(__file__).resolve().parent
 RESULT = HERE / "results" / "market_caps_deals.json"
 JUMPS_BY_HAND = HERE.parents[1] / "reviews" / "market_caps" / "by_hand" / "jumps.json"
 TABLES = HERE.parent / "phase-1"
 INDEXES = ("sp500", "sp400")
 WINDOW_END = date(2024, 4, 30)
-DEAL_FORMS = frozenset({"8-K", "8-K12B", "8-K12G3"})
-DEAL_ITEM = "2.01"
 A_YEAR, TWO_YEARS, JUDGE_WITHIN = 365, 730, 400
 WITHIN_RIGHT, WITHIN_NEAR, ANOTHER_SCALE = 1.05, 1.25, 20.0
 RIGHT, NEAR, WRONG, CANNOT_SAY = "right", "near", "wrong", "cannot say"
@@ -91,21 +91,9 @@ def result_path(words: list[str], default: Path) -> Path:
     return default.with_name(f"{name}.json")
 
 
-def is_deal(form, items, *, amendments: bool = False) -> bool:
-    """Whether a filing is a report of a completed deal, by its form and the item codes SEC's list gives it."""
-    form = form or ""
-    known = form in DEAL_FORMS or (amendments and form.endswith("/A") and form[:-2] in DEAL_FORMS)
-    return known and DEAL_ITEM in {item.strip() for item in (items or "").split(",")}
-
-
 def between(filed: list[date], after: date, upto: date) -> list[date]:
     """The days after `after` and on or before `upto`."""
     return [day for day in filed if after < day <= upto]
-
-
-def after_an_s4(deal: date, s4_days: list[date], within: int) -> bool:
-    """Whether an S-4 was filed on the deal's day or in the `within` days before it."""
-    return any(0 <= (deal - day).days <= within for day in s4_days)
 
 
 def not_on_disk(pages: list[tuple[date, date]], after: date, upto: date) -> bool:

@@ -249,11 +249,17 @@ def reached_on(code, day, other=None):
 
 @pytest.mark.parametrize("code, first, last", [
     ("A1", "2020-01-31", "2020-04-29"), ("A3", "2020-01-31", "2020-07-30"), ("A4", "2020-01-31", "2020-07-30"),
-    ("D1", "2020-02-01", "2020-04-29"), ("C1", "2020-02-10", "2020-04-29"), ("C2", "2020-02-10", "2020-04-29"),
+    ("C1", "2020-02-10", "2020-04-29"), ("C2", "2020-02-10", "2020-04-29"),
     ("C3", "2020-01-31", "2020-04-29"), ("C5", "2020-04-30", "2020-07-30")])
 def test_a_month_is_reached_from_the_day_the_planted_row_is_public_until_a_later_count_is(code, first, last):
     before, after = d(first) - timedelta(days=1), d(last) + timedelta(days=1)
     assert [reached_on(code, day) for day in (before.isoformat(), first, last, after.isoformat())] == [False, True, True, False]
+
+
+def test_a_count_known_before_the_day_it_describes_no_longer_reaches_the_lab_early():
+    """The ruling on issue 5 (25 Dec 2026): a count dated after its filing day is not read. The review ran before it, when this plant reached the months
+    from 1 Feb to 29 Apr 2020; now it is out of the lab's reading, and is missed only from the day the honest count was filed."""
+    assert [reached_on("D1", day) for day in ("2020-01-31", "2020-02-01", "2020-04-29", "2020-04-30")] == [False, False, False, True]
 
 
 def test_a_count_filed_a_second_time_never_reaches_the_labs_reading():

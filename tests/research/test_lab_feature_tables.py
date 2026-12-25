@@ -171,13 +171,15 @@ def test_a_day_the_index_is_not_scored_on_is_an_error_not_a_row_left_out(tmp_pat
 
 def test_the_market_caps_are_the_universe_tables_held_to_the_same_record_as_the_sic_codes(tmp_path):
     path = tmp_path / "universe_sp500.parquet"
-    pd.DataFrame([("2022-01", "AAA", "3826", 7.0), ("2022-01", "BBB", None, None), ("2022-02", "AAA", "3826", 8.0)],
-                 columns=["month", "ticker", "sic", "market_cap"]).to_parquet(path)
+    pd.DataFrame([("2022-01", "AAA", "3826", 7.0, "cover page", 30.0), ("2022-01", "BBB", None, None, None, None), ("2022-02", "AAA", "3826", 8.0, "engine tag", 61.0)],
+                 columns=["month", "ticker", "sic", "market_cap", "share_count_source", "share_count_age_days"]).to_parquet(path)
     result = _record(tmp_path, path)
 
     got = feature_tables.market_caps(path, result, "sp500", AS_OF)
 
-    assert got.frame.to_dict("records") == [{"date": date(2021, 12, 31), "key": "AAA", "market_cap": 7.0}, {"date": date(2022, 1, 31), "key": "AAA", "market_cap": 8.0}]
+    assert got.frame.to_dict("records") == [
+        {"date": date(2021, 12, 31), "key": "AAA", "market_cap": 7.0, "share_count_source": "cover page", "share_count_age_days": 30.0},
+        {"date": date(2022, 1, 31), "key": "AAA", "market_cap": 8.0, "share_count_source": "engine tag", "share_count_age_days": 61.0}]
     assert got.about["member_months_with_no_market_cap"] == 1 and "first bar" in got.about["limit"]
     pd.DataFrame([("2022-01", "AAA", "3826", 9.0)], columns=["month", "ticker", "sic", "market_cap"]).to_parquet(path)
     with pytest.raises(feature_tables.NotTheLabsTable, match="is not the file its record names"):
