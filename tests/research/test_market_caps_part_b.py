@@ -9,6 +9,7 @@ from datetime import date
 
 import pytest
 
+from research.workstreams.phase_2 import feature_tables_record as record
 from research.workstreams.phase_2 import market_caps_average_rows as average_rows
 from research.workstreams.phase_2 import market_caps_checks as checks
 from research.workstreams.phase_2 import market_caps_deals as deals
@@ -56,7 +57,7 @@ def test_a_blank_is_the_same_as_a_blank_and_a_number_the_same_within_a_hair():
 def test_only_the_columns_of_the_market_cap_may_change_and_under_armours_close_on_its_eight_days():
     moved = ["market_cap", "close", "adv_dollar"]
     assert changes.not_allowed(row("UAA", "2016-04-29"), moved) == changes.not_allowed(row("UAA", "2016-11-30"), moved) == []
-    assert changes.not_allowed(row("UAA", "2016-12-30"), moved) == changes.not_allowed(row("A", "2016-04-29"), moved) == ["close", "adv_dollar"]
+    assert changes.not_allowed(row("UAA", "2017-01-31"), moved) == changes.not_allowed(row("A", "2016-04-29"), moved) == ["close", "adv_dollar"]
     assert changes.not_allowed(row("UAA", "2016-04-29"), ["sector"]) == ["sector"]
 
 
@@ -225,11 +226,87 @@ def test_a_line_nothing_settles_stops_the_script(over):
         average_rows.row_of(line(first_whole_quarter_after_the_count=None))
 
 
+# --- ruling I: the months known to be wrong, on the sixth build and on any other ------------------------------------
+
+def known(**more):
+    return {"index": "sp400", "key": "A", "cik": "1", "first_as_of": "2020-01-31", "last_as_of": "2020-02-28", "months": "2", "wrong_count": "150", "seventh_build": "100", **more}
+
+
+def held(shares, cap=1.0, day="2020-01-31"):
+    return {"index": "sp400", "key": "A", "cik": "1", "as_of": day, "shares": shares, "market_cap": cap}
+
+
+def both(shares, cap=1.0):
+    return [held(shares, cap), held(shares, cap, "2020-02-28")]
+
+
+def test_on_the_sixth_build_the_known_months_are_listed_where_they_hold_the_count_that_was_listed():
+    listed, bad = checks.known_wrong(both(150.0), [known()], sixth=True)
+    assert [one["as_of"] for one in listed] == ["2020-01-31", "2020-02-28"] and bad == []
+    assert checks.known_wrong(both(150.0)[:1], [known()], sixth=True)[1] != []              # a month is not there
+    listed, bad = checks.known_wrong([held(150.0), held(150_000.0, day="2020-02-28")], [known()], sixth=True)
+    assert len(listed) == 1 and [one["as_of"] for one in bad] == ["2020-02-28"]              # another wrong count is not the one that was listed
+
+
+def test_after_the_sixth_build_a_month_still_wrong_fails_and_none_is_listed():
+    assert checks.known_wrong(both(150.0), [known()], sixth=False)[0] == [] and len(checks.known_wrong(both(150.0), [known()], sixth=False)[1]) == 2
+    assert checks.known_wrong(both(100.0), [known()], sixth=False) == ([], [])
+    assert len(checks.known_wrong(both(130.0), [known()], sixth=False)[1]) == 2              # moved, and not to what was ruled
+    assert len(checks.known_wrong(both(100.0, None), [known()], sixth=False)[1]) == 2        # a blank was not ruled here
+
+
+def test_a_month_ruled_blank_must_be_blank_and_one_left_as_it_is_stays_listed():
+    blank, stays = known(seventh_build="blank"), known(seventh_build="as it is")
+    assert checks.known_wrong(both(150.0, None), [blank], sixth=False) == ([], [])
+    assert len(checks.known_wrong(both(150.0), [blank], sixth=False)[1]) == 2
+    listed, bad = checks.known_wrong(both(150.0), [stays], sixth=False)
+    assert len(listed) == 2 and bad == []
+
+
+def test_the_list_of_known_months_is_the_owners_76():
+    rows = checks.read_rows(checks.KNOWN_WRONG, checks.KNOWN_FIELDS)
+    by_name = {}
+    for row in rows:
+        by_name[row["key"]] = by_name.get(row["key"], 0) + int(row["months"])
+    assert by_name == {"CPAY": 4, "GXO": 3, "JBHT": 3, "RGA": 3, "PCG": 50, "PR": 9, "AA": 3, "CZR": 1}
+    assert {row["key"] for row in rows if row["seventh_build"] == "blank"} == {"RGA", "PR", "AA"}
+    assert {row["key"] for row in rows if row["seventh_build"] == "as it is"} == {"CZR"}
+    read = checks.read_rows(checks.AVERAGE_READ, checks.AVERAGE_FIELDS)
+    assert not [one for one in rows for row in read if (one["index"], one["key"]) == (row["index"], row["key"]) and one["first_as_of"] <= row["last_as_of"] and row["first_as_of"] <= one["last_as_of"]]
+
+
+# --- ruling E, and ruling M ------------------------------------------------------------------------------------------
+
+def test_ruling_e_lets_under_armours_dollar_volume_move_on_30_dec_2016_and_nothing_more():
+    day = row("UAA", "2016-12-30")
+    assert changes.not_allowed(day, ["market_cap", "adv_dollar"]) == [] and changes.not_allowed(day, ["close"]) == ["close"]
+    assert changes.not_allowed(row("UAA", "2017-01-31"), ["adv_dollar"]) == changes.not_allowed(row("UA", "2016-12-30"), ["adv_dollar"]) == ["adv_dollar"]
+
+
+def test_ruling_m_the_market_cap_counts_move_by_exactly_720_blanks_and_6_new_figures():
+    def of(blanked, new):
+        return {"rows_the_same": True, "sectors_the_same": True, "blanked": blanked, "new": new}
+
+    assert record.as_ruled([of(400, 6), of(320, 0)]) and not record.as_ruled([of(400, 6), of(321, 0)]) and not record.as_ruled([of(400, 5), of(320, 0)])
+    assert not record.as_ruled([{**of(400, 6), "sectors_the_same": False}, of(320, 0)]) and not record.as_ruled([{**of(400, 6), "rows_the_same": False}, of(320, 0)])
+
+
+def test_the_moves_are_counted_row_by_row():
+    import pandas as pd
+
+    before = pd.DataFrame({"date": ["d"] * 4, "ticker": list("ABCD"), "sic": ["1", "2", "3", None], "sector": ["x", "y", "z", None], "market_cap": [1.0, 2.0, None, None]})
+    after = before.assign(market_cap=[1.5, None, 3.0, None])
+    assert record.moves(before, after) == {"rows_the_same": True, "sectors_the_same": True, "blanked": 1, "new": 1}
+    assert record.moves(before, after.assign(sic=["1", "2", "9", None]))["sectors_the_same"] is False
+    assert record.moves(before, after.iloc[:3])["rows_the_same"] is False
+
+
 def test_a_line_left_for_the_owner_gets_no_row():
     assert average_rows.row_of(line(key="GXO", first_as_of="2023-05-31")) is None
     left = {key for key, _ in average_rows.LEFT}
     assert left == {"CPAY", "GXO", "JBHT", "RGA", "PCG", "PR", "AA"}
-    assert not [row for row in checks.read_rows(checks.AVERAGE_READ, checks.AVERAGE_FIELDS) if (row["key"], row["first_as_of"]) in average_rows.LEFT]
+    read = {(row["key"], row["first_as_of"]) for row in checks.read_rows(checks.AVERAGE_READ, checks.AVERAGE_FIELDS)}
+    assert read & set(average_rows.LEFT) == {("PR", "2023-09-29"), ("PR", "2024-05-31"), ("PR", "2024-08-30")}          # Permian's covers: since the ruling on the 76
 
 
 # --- ruling G: every case written out, each let through by name, number and months ----------------------------------

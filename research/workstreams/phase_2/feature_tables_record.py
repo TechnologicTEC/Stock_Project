@@ -10,6 +10,10 @@ counted, in both indexes. If a count differs nothing is written. (The lead had l
 hand before writing this, and the counts agreed: it is a record with a guard, not a blind test.) It also counts what a feature
 will be handed: the member months with a code and without one.
 
+RUN AGAIN FOR THE SIXTH BUILD (the owner's ruling M, 26 Dec 2026: "its rule may say that the market cap counts move by exactly 720 blanks and 6 new figures,
+and by nothing else"). The fifth build is beside it as universe_<index>_build5.parquet, whose counts must still be the ones of 12 Dec 2026. The two hold the same rows (day and
+name), with the same sector and SIC code in each; and over both indexes exactly 720 rows lose their market cap and 6 gain one. If anything else moved, nothing is written.
+
 It reads no price and no return, and makes no call.
 
     (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.feature_tables_record
@@ -25,6 +29,24 @@ import pandas as pd
 
 SETTINGS_CHECK = Path(__file__).resolve().parents[1] / "phase-1" / "results" / "run_settings_check.json"
 SEARCHED_TO = "2024-05"                          # the last month a new feature may be measured on
+
+
+BLANKED, NEW = 720, 6                            # ruling M, over both indexes
+
+
+def moves(before: pd.DataFrame, after: pd.DataFrame) -> dict:
+    """What the sixth build moved of what this record counts, row by row: {"rows_the_same", "sectors_the_same", "blanked", "new"}."""
+    one, two = (frame.set_index(["date", "ticker"]).sort_index() for frame in (before, after))
+    if not one.index.equals(two.index):
+        return {"rows_the_same": False, "sectors_the_same": False, "blanked": None, "new": None}
+    same = all((one[name].fillna("") == two[name].fillna("")).all() for name in ("sector", "sic"))
+    had, has = one["market_cap"].notna(), two["market_cap"].notna()
+    return {"rows_the_same": True, "sectors_the_same": bool(same), "blanked": int((had & ~has).sum()), "new": int((~had & has).sum())}
+
+
+def as_ruled(moved: list[dict]) -> bool:
+    return (all(one["rows_the_same"] and one["sectors_the_same"] for one in moved)
+            and (sum(one["blanked"] for one in moved), sum(one["new"] for one in moved)) == (BLANKED, NEW))
 
 
 def record(path: Path, counted: dict) -> dict:
@@ -47,11 +69,13 @@ def main() -> int:
 
     guard.use_scratch(paths.scratch_db())
     counted = json.loads(SETTINGS_CHECK.read_text(encoding="utf-8"))["the_tables_read_directly"]
-    found = {index: record(paths.must_exist(paths.panels("phase1", f"universe_{index}.parquet")), counted[index]) for index in run_settings.INDEXES}
+    now, fifth = ({index: paths.must_exist(paths.panels("phase1", f"universe_{index}{ending}.parquet")) for index in run_settings.INDEXES} for ending in ("", "_build5"))
+    found = {index: {**record(now[index], counted[index]), "the_fifth_build": record(fifth[index], counted[index]),
+                     "moved_from_the_fifth_build": moves(pd.read_parquet(fifth[index]), pd.read_parquet(now[index]))} for index in run_settings.INDEXES}
     for index, one in found.items():
-        print(index, one["file"], one["sha256"][:12], one["rows"], "rows,", one["rows_with_a_code"], "with a code; the counts of 12 Dec:",
-              "the same" if one["the_counts_are_the_same"] else "NOT THE SAME")
-    if not all(one["the_counts_are_the_same"] for one in found.values()):
+        print(index, one["file"], one["sha256"][:12], one["rows"], "rows,", one["rows_with_a_code"], "with a code; the fifth build's counts of 12 Dec:",
+              "the same" if one["the_fifth_build"]["the_counts_are_the_same"] else "NOT THE SAME", "; moved", one["moved_from_the_fifth_build"])
+    if not all(one["the_fifth_build"]["the_counts_are_the_same"] for one in found.values()) or not as_ruled([one["moved_from_the_fifth_build"] for one in found.values()]):
         print("Nothing is written: bring it to the owner.")
         return 1
     results.write_new(feature_tables.RESULT, {"what_it_is": __doc__, "sic_codes": found})

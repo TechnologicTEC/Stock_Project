@@ -4,7 +4,8 @@ of the market cap, with every changed row put down to one ruling"; and ruling B:
 apart). The rule is this text, committed before the table is made. NO RETURN IS READ BUT UNDER ARMOUR'S 32 HOLDS, and no call is made.
 
   1 the columns     the fifth build and the sixth have the same rows (day and key), and no column differs in any row but CAP_COLUMNS. ON UAA'S 8 AS-OF DAYS from 29
-                    Apr to 30 Nov 2016 ARMOUR_COLUMNS may differ too, and nowhere else. A number within 1e-12 of the other, as a share of it, is the same
+                    Apr to 30 Nov 2016 ARMOUR_COLUMNS may differ too, and on 30 Dec 2016 its adv_dollar (ruling E, 25 Dec 2026), and nowhere else. A number within
+                    1e-12 of the other, as a share of it, is the same
   2 the rulings     the changed names' rows are made again with the rulings added one at a time, in the order of STEPS. With none they must be the fifth
                     build's rows, and with all the sixth's. A row is put down to THE LAST ruling that changed it, the one that gives what now stands; every
                     ruling that touched it on the way is named beside it. A row nothing accounts for fails
@@ -13,8 +14,8 @@ apart). The rule is this text, committed before the table is made. NO RETURN IS 
                     within 0.0001 points, and the 12 that hold 8 Apr 2016 must still have none
 PASSES where 1, 2 and 4 all hold. Issue 12 (Johnson Controls) is a ruling on what a feature is handed and not on this table: it is counted apart.
 
-    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.market_caps_table_changes <fifth> <sixth>
-where the two are the endings of the files: "" for the table in use, and build6 while the new one is not in use yet
+    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.market_caps_table_changes <fifth> <sixth> [as=<name>]
+where the two are the endings of the files: "" for the table in use, and build6 while the new one is not in use yet. as= gives a second result a name of its own
 """
 from __future__ import annotations
 
@@ -36,6 +37,7 @@ BEFORE = "fa5c10f"                                                        # the 
 CAP_COLUMNS = ("market_cap", "market_cap_unchecked", "shares", "share_count_source", "share_count_how", "share_count_on", "share_count_age_days", "no_market_cap_why")
 ARMOUR_COLUMNS = ("close", "adv_dollar")
 ARMOUR, ARMOUR_DAYS = "UAA", (date(2016, 4, 29), date(2016, 11, 30))
+RULING_E = (date(2016, 12, 30), "adv_dollar")                             # an average over 21 days, which still reaches back over class A's bars to 6 Dec
 WINDOW_END = date(2024, 4, 30)
 ARMOURS, CARNIVALS = "ruling 2: Under Armour's class A closes", "ruling 3: Carnival by the average to 7 May 2026"
 BLANK, ANOTHER, NOW_THERE, SAME = "no market cap now", "another market cap", "a market cap where there was none", "the same market cap: another column moved"
@@ -65,7 +67,8 @@ def differs(one: dict, two: dict) -> list[str]:
 def not_allowed(row: dict, columns: list[str]) -> list[str]:
     """The changed columns no ruling lets change in this row."""
     armours = row["ticker"] == ARMOUR and ARMOUR_DAYS[0] <= row["date"] <= ARMOUR_DAYS[1]
-    return [name for name in columns if name not in CAP_COLUMNS and not (armours and name in ARMOUR_COLUMNS)]
+    ruling_e = (row["ticker"], row["date"]) == (ARMOUR, RULING_E[0])
+    return [name for name in columns if name not in CAP_COLUMNS and not (armours and name in ARMOUR_COLUMNS) and not (ruling_e and name == RULING_E[1])]
 
 
 def put_down(states: list[dict], names: list[str]) -> tuple[str | None, list[str]]:
@@ -158,6 +161,11 @@ def main() -> None:
     from research.lab0 import guard
 
     guard.use_scratch(paths.scratch_db())
+    from research.workstreams.phase_2.market_caps_deals import result_path
+
+    result = result_path(sys.argv[3:], RESULT)
+    if result.exists():
+        raise SystemExit(f"{result.name} is there already: a second run takes a name of its own (as=<name>)")
     old_end, new_end = ((f"_{word}" if word else "") for word in sys.argv[1:3])
     names, changed, columns_bad, by_index = steps(), {}, [], {}
     for index in INDEXES:
@@ -209,7 +217,7 @@ def main() -> None:
            "put_down_to": {name: dict(counted) for name, counted in by_ruling.items()}, "each_ruling_by_itself": by_itself,
            "rows_touched_by_more_than_one": sum(1 for one in listed if len(one["touched_by"]) > 1), "under_armour_shown_apart": armour, "under_armours_holds": holds, "every_changed_row": listed}
     guard.assert_scratch(paths.scratch_db())
-    print(results.write_new(RESULT, out, default=str).name, "PASSES" if good else "DOES NOT PASS")
+    print(results.write_new(result, out, default=str).name, "PASSES" if good else "DOES NOT PASS")
     print(json.dumps({word: out[word] for word in ("indexes", "columns_changed", "put_down_to", "each_ruling_by_itself", "rows_touched_by_more_than_one", "rows_changed_on_the_way_and_the_same_at_the_end")}))
     print("bad columns", columns_bad[:3], "| not accounted", not_accounted[:3], len(not_accounted), "| holds", holds["holds"], len(holds["not_right"]))
 

@@ -14,7 +14,11 @@ own with a result of its own, so the four can run beside each other.
                count than to the average. A company whose every count is a thousand times off agrees with itself, and this alone tells it. Where neither is filed
                the first two decide, and such months are counted
              Every other flagged month is read, and let through by market_caps_average_read.csv: its name, company number, months, the lowest and highest ratio, the cause and the
-             filing that shows the lab's figure is right. A row opens exactly the months it says. PASSES where no flagged month is left, every row fits, and the plants are seen
+             filing that shows the lab's figure is right. A row opens exactly the months it says. THE MONTHS KNOWN TO BE WRONG (the owner's rulings I and J, 26 Dec 2026;
+             market_caps_known_wrong.csv, 76 of eight names) are listed under a heading of their own, and never as read and right. They are listed on the sixth build alone, told
+             by its hashes, where each must hold the very count that was listed. On any other table each must be what ruling J makes it, the balance sheet's count or blank,
+             and one that is still wrong fails the check; CZR's one month is left as it is and stays listed.
+             PASSES where no flagged month is left beside those listed, every row fits, every known month is as it must be, and the plants are seen
   close      the close beside another pull of the same day (raw/alpaca/raw_and_split, Phase 0's, from 10 Nov 2020). PASSES where no close is more than 0.1%
              off. A name or a day with nothing beside it is counted, not passed
   filings    whose company number each row has, held to what the lab's lists were not made from, by the sixth check of the filed figures
@@ -41,6 +45,7 @@ where the ending names a table not in use yet (build6); with none, the table in 
 from __future__ import annotations
 
 import csv
+import hashlib
 import json
 import math
 import sys
@@ -61,7 +66,11 @@ AVERAGE_READ, FILINGS_READ = HERE / "market_caps_average_read.csv", HERE / "mark
 MONTHS_OF_A_ROW = ("index", "key", "cik", "first_as_of", "last_as_of", "months")
 SHOWN_BY = ("cause", "form", "filed", "accession", "evidence")
 AVERAGE_FIELDS, FILINGS_FIELDS = (*MONTHS_OF_A_ROW, "ratio_from", "ratio_to", *SHOWN_BY), (*MONTHS_OF_A_ROW, *SHOWN_BY)
-INCOMES, PER_SHARE = ("NetIncomeLossAvailableToCommonStockholdersBasic", "NetIncomeLoss"), ("EarningsPerShareBasic", "EarningsPerShareBasicAndDiluted")
+KNOWN_WRONG = HERE / "market_caps_known_wrong.csv"
+KNOWN_FIELDS = (*MONTHS_OF_A_ROW, "wrong_count", "seventh_build", "form", "filed", "accession", "what_is_wrong")
+BLANK, AS_IT_IS, SAME_COUNT = "blank", "as it is", 0.001
+SIXTH_BUILD = {"sp500": "dc8c674437e1bcf93e27d3d84045d232c9ce79a3b74249b35246346c5eea3980", "sp400": "7612f111958fa9437194f209790bb24de28f2e9fbb6b32ee55596a02f6d1a797"}
+INCOMES, PER_SHARE =("NetIncomeLossAvailableToCommonStockholdersBasic", "NetIncomeLoss"), ("EarningsPerShareBasic", "EarningsPerShareBasicAndDiluted")
 
 
 def says_who(case: tuple) -> bool:
@@ -138,6 +147,33 @@ def let_through(places: list[dict], rows: list[dict]) -> tuple[list[dict], list[
             opened[at].add(place["as_of"])
     return left, [{**{name: row[name] for name in ("index", "key", "first_as_of", "last_as_of")}, "months": int(row["months"]), "found": len(opened[n])}
                   for n, row in enumerate(rows) if len(opened[n]) != int(row["months"])]
+
+
+def is_the_sixth(hashes: dict) -> bool:
+    """Whether the table being checked is the sixth build, by its two files' hashes: the known months are listed on that one alone."""
+    return hashes == SIXTH_BUILD
+
+
+def known_wrong(rows: list[dict], known: list[dict], *, sixth: bool) -> tuple[list[dict], list[dict]]:
+    """(the member months to list as known to be wrong, those that are not as they must be). rows: the table's, {"index", "key", "cik", "as_of", "shares", "market_cap"}.
+
+    On the sixth build each month must hold the very count that was listed. On any other table ruling J has been carried out: a month holds the count it names, or no market
+    cap where it says blank, and only a month left "as it is" may still hold the old one."""
+    listed, bad = [], []
+    for one in known:
+        some = [row for row in rows if opens(one, row)]
+        for row in some:
+            def holds(count: str, row=row) -> bool:
+                return row["market_cap"] is not None and abs(row["shares"] / float(count) - 1) <= SAME_COUNT
+
+            told = {**{name: row[name] for name in ("index", "key", "cik", "as_of", "shares")}, "seventh_build": one["seventh_build"]}
+            if sixth or one["seventh_build"] == AS_IT_IS:
+                (listed if holds(one["wrong_count"]) else bad).append(told)
+            elif not (row["market_cap"] is None if one["seventh_build"] == BLANK else holds(one["seventh_build"])):
+                bad.append(told)
+        if len(some) != int(one["months"]):
+            bad.append({**{name: one[name] for name in MONTHS_OF_A_ROW}, "found": len(some)})
+    return listed, bad
 
 
 def place_of(case: tuple) -> dict:
@@ -322,12 +358,16 @@ def by_company(rows: list[dict], parts: int) -> list[list[dict]]:
 
 
 def average(ending: str) -> tuple[bool, dict]:
-    from research.lab import market_cap
+    from research.lab import market_cap, paths
     from research.workstreams.phase_2.market_caps_table_changes import WORKERS, _offline
 
-    rows, ordinary = read_rows(AVERAGE_READ, AVERAGE_FIELDS), []
+    rows, ordinary, places = read_rows(AVERAGE_READ, AVERAGE_FIELDS), [], []
+    hashes = {index: hashlib.sha256(paths.panels("phase1", f"universe_{index}{ending}.parquet").read_bytes()).hexdigest() for index in INDEXES}
     for index in INDEXES:
-        some = [row for row in table(index, ending).to_dict("records") if row["market_cap"] is not None and row["market_cap"] == row["market_cap"] and row["share_count_source"] in market_cap.SOURCES]
+        whole = table(index, ending).to_dict("records")
+        places += [{"index": index, "key": row["ticker"], "cik": row["cik"], "as_of": row["date"].isoformat(), "shares": row["shares"],
+                    "market_cap": None if row["market_cap"] != row["market_cap"] else row["market_cap"]} for row in whole]
+        some = [row for row in whole if row["market_cap"] is not None and row["market_cap"] == row["market_cap"] and row["share_count_source"] in market_cap.SOURCES]
         some.sort(key=lambda row: (row["date"], row["ticker"]))
         for row, other in zip(some, [*some[1:], None]):
             row["next_shares"] = other["shares"] if other is not None and other["date"] == row["date"] else None
@@ -338,6 +378,10 @@ def average(ending: str) -> tuple[bool, dict]:
         scale = [month for month in outside if another_scale(month)]
         flagged = [month for month in outside if not another_scale(month)]
         left, misfits = let_through(flagged, rows)
+        listed, not_as_ruled = known_wrong(places, read_rows(KNOWN_WRONG, KNOWN_FIELDS), sixth=is_the_sixth(hashes))
+        known, not_read = {(one["index"], one["key"], one["as_of"]) for one in listed}, {id(one) for one in left}
+        let = [one for one in flagged if id(one) not in not_read]
+        left = [one for one in left if (one["index"], one["key"], one["as_of"]) not in known]
         lines = sorted((line for some in pool.map(_to_read, by_company(left, WORKERS)) for line in some), key=lambda one: (one["index"], one["key"], one["first_as_of"]))
     hidden, out = [one for part in done for one in part["hidden"]], {}
     for index in INDEXES:
@@ -352,12 +396,16 @@ def average(ending: str) -> tuple[bool, dict]:
         counted = sum((part["counted"].get(index, Counter()) for part in done), Counter())
         out[index] = {"member_months_beside_an_average": counted["beside"], "with_none_to_set_beside": counted["none"], "passed_as_another_scale": len(of(scale)),
                       "passed_as_another_scale_by_name": dict(sorted(Counter(one["key"] for one in of(scale)).items())), "of_them_with_no_earnings_to_ask": sum(one["by_earnings"] is None for one in of(scale)),
-                      "flagged": len(of(flagged)), "flagged_by_name": dict(sorted(Counter(one["key"] for one in of(flagged)).items())), "let_through_as_read": len(of(flagged)) - len(of(left)), "left": len(of(left)),
+                      "flagged": len(of(flagged)), "flagged_by_name": dict(sorted(Counter(one["key"] for one in of(flagged)).items())), "let_through_as_read": len(of(let)), "left": len(of(left)),
                       "plants": {name: dict(counted) for name, counted in plants.items()},
                       "plants_not_caught": {"hidden_by_an_average_at_another_scale": dict(Counter(one["key"] for one in of(hidden) if one["the average hides it"])),
                                             "for_another_reason": [one for one in of(hidden) if not one["the average hides it"]]}}
+    out["known to be wrong, for the seventh build"] = {"the table is the sixth build": is_the_sixth(hashes), "member_months": len(listed), "in_the_test_window": sum(one["as_of"] <= "2024-04-30" for one in listed),
+                                                       "by_name": dict(Counter(one["key"] for one in listed)), "flagged_by_this_check": len(known & {(one["index"], one["key"], one["as_of"]) for one in flagged}),
+                                                       "every_month": listed}
+    out["known_months_not_as_they_must_be"] = not_as_ruled
     out["rows_that_do_not_fit"], out["to_read"] = misfits, lines
-    return not misfits and all(not out[index]["left"] and not out[index]["plants_not_caught"]["for_another_reason"] and out[index]["member_months_beside_an_average"] for index in INDEXES), out
+    return not misfits and not not_as_ruled and all(not out[index]["left"] and not out[index]["plants_not_caught"]["for_another_reason"] and out[index]["member_months_beside_an_average"] for index in INDEXES), out
 
 
 def close(ending: str) -> tuple[bool, dict]:
