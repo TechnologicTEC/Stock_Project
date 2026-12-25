@@ -77,9 +77,137 @@ def test_the_groups_hold_every_key_once():
     assert [len(group) for group in groups] == [30, 30, 5] and {key for group in groups for key in group} == keys
 
 
-def test_a_name_is_read_where_its_count_is_outside_the_band_in_six_months():
-    ratios = [("A", 0.79)] * 6 + [("B", 0.79)] * 5 + [("C", 0.8)] * 9 + [("D", 1.26)] * 3 + [("D", 1000.0)] * 3
-    assert checks.outside(ratios) == {"A": 6, "D": 6}
+# --- ruling F: a month at another scale, and the months let through one by one --------------------------------------
+
+@pytest.mark.parametrize("ratio, scale", [(1000.0, 1e3), (801.0, 1e3), (1249.0, 1e3), (799.0, None), (1251.0, None), (0.001, 1e-3), (1.1e6, 1e6), (0.9e-6, 1e-6), (1.0, None), (1.5, None), (30.0, None)])
+def test_another_scale_is_about_a_thousand_or_a_million_times_within_the_checks_own_band(ratio, scale):
+    assert checks.scale_of(ratio) == scale
+
+
+def test_a_count_is_in_line_with_the_companys_other_filed_counts_by_their_middle_one():
+    assert checks.in_line(100.0, [90.0, 101.0, 100_000.0]) is True
+    assert checks.in_line(100_000.0, [90.0, 101.0, 100_000.0]) is False
+    assert checks.in_line(100.0, [100.0, 100.0]) is False                        # two others are too few to say it
+
+
+def test_earnings_per_share_say_which_of_the_two_is_at_fault():
+    assert checks.sides_with_the_average(98.0, 100.0, 0.1) is False
+    assert checks.sides_with_the_average(0.098, 100.0, 0.1) is True
+    assert checks.sides_with_the_average(None, 100.0, 0.1) is False              # nothing filed to ask: the ruling's two conditions decide
+
+
+def month(**more):
+    return {"ratio": 1000.0, "shares": 100.0, "average": 0.1, "others": [99.0, 100.0, 101.0], "by_earnings": 100.0, **more}
+
+
+def test_a_month_passes_as_another_scale_only_where_the_average_is_the_one_at_fault():
+    assert checks.another_scale(month()) is True
+    assert checks.another_scale(month(ratio=1.5)) is False                       # not another scale: read
+    assert checks.another_scale(month(others=[0.1, 0.1, 0.1])) is False          # the lab's count is the one out of line
+    assert checks.another_scale(month(others=[])) is False
+    assert checks.another_scale(month(by_earnings=0.1)) is False                 # every count of the file is a thousand times off, and the earnings say so
+    assert checks.another_scale(month(by_earnings=None)) is True
+
+
+def test_the_count_that_earnings_per_share_give_is_for_the_averages_own_quarter():
+    def fact(value, start="2020-01-01", end="2020-03-31", filed="2020-05-01"):
+        return {"start": start, "end": end, "filed": filed, "form": "10-Q", "val": value}
+
+    facts = {"facts": {"us-gaap": {"NetIncomeLoss": {"units": {"USD": [fact(500.0), fact(900.0, start="2019-10-01")]}},
+                                   "EarningsPerShareBasic": {"units": {"USD/shares": [fact(5.0), fact(9.0, start="2019-10-01")]}}}}}
+    average = {"on": d("2020-03-31"), "days": 91, "value": 0.1, "filed": d("2020-05-01")}
+    assert checks.implied_by_earnings(facts, average) == 100.0
+    assert checks.implied_by_earnings(facts, {**average, "days": 60}) is None
+    facts["facts"]["us-gaap"]["EarningsPerShareBasic"]["units"]["USD/shares"][0]["val"] = 0.0
+    assert checks.implied_by_earnings(facts, average) is None
+
+
+def read_row(**more):
+    return {"index": "sp400", "key": "A", "cik": "1", "first_as_of": "2020-01-31", "last_as_of": "2020-03-31", "months": "3", "ratio_from": "1.30", "ratio_to": "1.40", **more}
+
+
+def place(day, key="A", cik="1", ratio=1.35, index="sp400"):
+    return {"index": index, "key": key, "cik": cik, "as_of": day, "ratio": ratio}
+
+
+def test_a_month_is_let_through_by_name_number_and_months_and_no_other():
+    good = [place(day) for day in ("2020-01-31", "2020-02-28", "2020-03-31")]
+    assert checks.let_through(good, [read_row()]) == ([], [])
+    for other in (place("2020-04-30"), place("2020-02-28", key="B"), place("2020-02-28", cik="2"), place("2020-02-28", index="sp500"),
+                  place("2020-02-28", ratio=1350.0), place("2020-02-28", ratio=1.29)):
+        left, _ = checks.let_through([*good, other], [read_row()])
+        assert left == [other]
+
+
+def test_a_row_opens_exactly_the_months_it_says():
+    two = [place("2020-01-31"), place("2020-02-28")]
+    left, misfits = checks.let_through(two, [read_row()])
+    assert left == [] and misfits == [{"index": "sp400", "key": "A", "first_as_of": "2020-01-31", "last_as_of": "2020-03-31", "months": 3, "found": 2}]
+
+
+def test_a_row_without_a_ratio_lets_a_month_through_by_name_number_and_months():
+    row = {name: value for name, value in read_row(months="1").items() if not name.startswith("ratio")}
+    one = {name: value for name, value in place("2020-02-28").items() if name != "ratio"}
+    assert checks.let_through([one], [row]) == ([], [])
+
+
+def test_a_row_that_leaves_something_out_is_refused(tmp_path):
+    path = tmp_path / "read.csv"
+    path.write_text("key,accession\nA,0001-20-1\n", encoding="utf-8")
+    assert checks.read_rows(path, ("key", "accession")) == [{"key": "A", "accession": "0001-20-1"}]
+    path.write_text("key,accession\nA,\n", encoding="utf-8")
+    with pytest.raises(ValueError):
+        checks.read_rows(path, ("key", "accession"))
+
+
+def test_a_wrong_count_at_another_scale_is_caught_in_a_plain_month_a_passed_one_and_one_let_through_by_name():
+    plain = {**place("2020-02-28", ratio=1.0), "shares": 100.0, "average": 100.0, "others": [99.0, 100.0, 101.0], "by_earnings": 100.0}
+    passed = {**plain, "ratio": 1000.0, "average": 0.1}
+    read = {**plain, "ratio": 1.35, "average": 100.0 / 1.35}
+    hides = ["a thousand times too small"]                    # the average is itself a thousand times too small: the two agree, and the run names the month
+    for month_now, rows, missed in ((plain, [], []), (passed, [], hides), (read, [read_row(months="1")], [])):
+        assert not checks.is_caught(month_now, rows)
+        planted = checks.planted_counts(month_now, 3.0)
+        assert [name for name, one in planted.items() if not checks.is_caught(one, rows)] == missed, month_now
+
+
+def test_a_file_whose_every_count_is_a_thousand_times_off_is_told_by_the_earnings_alone():
+    plain = {**place("2020-02-28", ratio=1.0), "shares": 100.0, "average": 100.0, "others": [99.0, 100.0, 101.0], "by_earnings": 100.0}
+    whole = "every count filed a thousand times too large"
+    assert checks.is_caught(checks.planted_counts(plain, None)[whole], [])
+    assert not checks.is_caught(checks.planted_counts({**plain, "by_earnings": None}, None)[whole], [])
+
+
+def test_the_parts_for_the_workers_hold_every_row_once_and_split_no_company():
+    rows = [{"cik": str(n % 7), "n": n} for n in range(50)]
+    parts = checks.by_company(rows, 3)
+    assert sorted(row["n"] for part in parts for row in part) == list(range(50)) and len(parts) == 3
+    assert all(not {row["cik"] for row in one} & {row["cik"] for row in two} for one in parts for two in parts if one is not two)
+    assert all([row["cik"] for row in part] == sorted((row["cik"] for row in part), key=[row["cik"] for row in part].index) for part in parts)
+    assert checks.by_company([], 3) == []
+
+
+def test_the_words_after_the_scripts_name():
+    here = checks.HERE / "results"
+    assert checks.asked(["average", "build6"]) == ("average", "_build6", here / "market_caps_check_average_build6.json")
+    assert checks.asked(["close"]) == ("close", "", here / "market_caps_check_close.json")
+    assert checks.asked(["close", "build6", "as=second_one"]) == ("close", "_build6", here / "second_one.json")
+    for words in ([], ["other"], ["close", "a", "b"], ["close", "as=../x"]):
+        with pytest.raises(SystemExit):
+            checks.asked(words)
+
+
+def test_the_two_records_of_what_was_read_fill_in_every_field():
+    assert isinstance(checks.read_rows(checks.AVERAGE_READ, checks.AVERAGE_FIELDS), list)
+    assert isinstance(checks.read_rows(checks.FILINGS_READ, checks.FILINGS_FIELDS), list)
+
+
+# --- ruling G: every case written out, each let through by name, number and months ----------------------------------
+
+def test_the_place_a_case_of_the_sixth_check_speaks_of():
+    assert checks.place_of(("name: differs", "sp400", "A", "2020-01-31", "1")) == {"index": "sp400", "key": "A", "as_of": "2020-01-31", "cik": "1"}
+    assert checks.place_of(("press release: another name", "2020-01-15", "AA", "A", "1")) == {"index": "a release", "key": "A", "as_of": "2020-01-15", "cik": "1"}
+    assert checks.place_of(("today's number: differs", "sp400", "A", "1")) == {"index": "sp400", "key": "A", "as_of": "today", "cik": "1"}
 
 
 def test_a_close_over_a_tenth_of_a_percent_off_is_told():
