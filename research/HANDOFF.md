@@ -72,6 +72,21 @@ Worktree `.claude/worktrees/market-caps-review`. The review is `research/reviews
 > me the push command and the pull request's title and description, with no
 > attribution. Stop. No push.
 
+### Four more rulings, word for word (the owner, 25 Dec 2026)
+
+> A. Ruling 5 goes into RULES.md before any price is changed.
+> B. Under Armour's correction may also change close and adv_dollar, for
+>    the key UAA on the 8 as-of days from 29 Apr to 30 Nov 2016 and nowhere
+>    else. Show these apart. Either way of writing it is fine if the ruling
+>    on 8 Apr 2016 still gives no return across that day, and all 32 holds
+>    match the right returns in market_caps_returns.json.
+> C. The control table is not made again here. Put on the lead's open list
+>    that the returns session makes it once, after its last fix, and that
+>    no entry runs before then.
+> D. A ruling in share_class_rulings.csv may carry a day from which it
+>    holds, tests first. Rows with no day must read exactly as before.
+> Pinnacle's two months are a known limit.
+
 ### Part B's list, as first ruled, word for word
 
 > - Issue 2: no market cap while a count waits. Nextracker stays blank.
@@ -102,7 +117,7 @@ Worktree `.claude/worktrees/market-caps-review`. The review is `research/reviews
 | Part A: five measurements, report 02c and its test, the log, the changelog | Done, `5b0d8b4` to `16ee32e` |
 | The rulings above, in this file; their point 4 on the lead's open list | Done, in the commit that holds this line |
 | Rulings 1, 2, 3 and 7 | Not begun. No call has been made, and no dry run |
-| Ruling 5, the rule on running entries again, as a line in `RULES.md` | Not done. It is recorded here alone. It has to be in force before any return is put right, and ruling 2 puts one right |
+| Ruling 5, the rule on running entries again, as a line in `RULES.md` | Done, in the commit that holds this line, before any price was changed |
 | Ruling 6, the Phase 4 list (`registry/ws-00.yaml`, `phase_4_list`) | Not done |
 | Part B's list, and WS-02 in `CLOSED` | Not begun |
 | The search of the branch's commits for what `RULES.md` keeps out | Not done for the whole branch. Part A's new files were searched for the name and for paths on this PC before `16ee32e`: none |
@@ -611,6 +626,9 @@ candidates (YUM, CTXS, PNR, ASH, SNX, XPO, ZD, VYX, ENOV, WYN), KAR and TNL. Its
 - **The 10 calls** are the 8-Ks of YUM, CTXS, PNR, ASH, SNX, XPO, ZD, VYX, KAR and TNL. The accession of each is in part 7 of that file. WYN's is TNL's, the same company; ENOV's is on disk (`filings_read`).
 - That file's 43 days hold real moves too, and nobody has read them one by one. IFF, 1 Feb 2021 (x 1.16), is one to read.
 - From general knowledge, in no filing read here: Citrix's was a business handed out and merged the same day into LogMeIn, which is the lab's key LOGM and already traded.
+
+- **The control table is made once by that session, after its last fix, and no entry runs before then** (the owner, 25 Dec 2026, ruling C).
+  `panels/phase1/control_table.parquet` still holds the momentum of UAA made on its old closes.
 
 Then what WS-02's close left (25 Dec 2026). None of them holds up its pull request.
 
