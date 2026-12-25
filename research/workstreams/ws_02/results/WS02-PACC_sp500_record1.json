@@ -1,0 +1,20 @@
+{
+  "what_it_is": "the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it (the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")",
+  "entry": "WS02-PACC",
+  "index": "sp500",
+  "run": 1,
+  "commit": "b7b6cc0f4f5b0f9e1e1efda9bd7eaa40fb19cd3c",
+  "registered": {
+    "id": "WS02-PACC",
+    "file": "ws_02.yaml",
+    "block": "questions",
+    "status": "pre-registered",
+    "tier": "A",
+    "predicted_sign": 1,
+    "noise_seed": 2000004,
+    "harness_check": false,
+    "commit": "b7b6cc0f4f5b0f9e1e1efda9bd7eaa40fb19cd3c"
+  },
+  "report": "research/workstreams/ws_02/results/WS02-PACC_sp500.json",
+  "started_utc": "2026-12-24T20:47:41+00:00"
+}

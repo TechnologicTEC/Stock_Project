@@ -1,0 +1,658 @@
+{
+  "index": "sp500",
+  "months": [
+    "2016-01",
+    "2024-05",
+    101
+  ],
+  "no_return_read": true,
+  "values": {
+    "WS02-NOA": 35519,
+    "WS02-ACCR": 22735
+  },
+  "companies_whose_facts_could_not_be_opened": [],
+  "lines": {
+    "WS02-NOA": {
+      "short_term_investments": {
+        "name_months_read_as_zero": 24179,
+        "of_a_company_whose_facts_were_opened": 24179,
+        "with_a_figure_other_than_zero_under_another_tag": 1596,
+        "companies": 72,
+        "by_tag": {
+          "AvailableForSaleSecuritiesCurrent": 1132,
+          "CashCashEquivalentsAndShortTermInvestments less cash": 203,
+          "OtherShortTermInvestments": 135,
+          "HeldToMaturitySecuritiesCurrent": 120,
+          "DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent": 72,
+          "TimeDepositsAtCarryingValue": 38,
+          "DebtSecuritiesHeldToMaturityAmortizedCostAfterAllowanceForCreditLossCurrent": 20,
+          "CertificatesOfDepositAtCarryingValue": 12,
+          "DebtSecuritiesCurrent": 6,
+          "AvailableForSaleSecuritiesEquitySecuritiesCurrent": 3
+        },
+        "the_largest_beside_assets": {
+          "middle": 0.02725228204788993,
+          "over_0.01": 976,
+          "over_0.05": 667,
+          "over_0.1": 445
+        },
+        "first": [
+          {
+            "month": "2016-01",
+            "key": "AAPL",
+            "assets": 290479000000.0,
+            "AvailableForSaleSecuritiesCurrent": 20481000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "ADM",
+            "assets": 40877000000.0,
+            "AvailableForSaleSecuritiesCurrent": 417000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "AKAM",
+            "assets": 4184809000.0,
+            "AvailableForSaleSecuritiesCurrent": 411382000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "AMGN",
+            "assets": 71869000000.0,
+            "AvailableForSaleSecuritiesCurrent": 27894000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "BDX",
+            "assets": 26820000000.0,
+            "OtherShortTermInvestments": 20000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "BIIB",
+            "assets": 20728368000.0,
+            "AvailableForSaleSecuritiesCurrent": 1753499000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "BRCM",
+            "assets": 13235000000.0,
+            "AvailableForSaleSecuritiesCurrent": 1252000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "BSX",
+            "assets": 18215000000.0,
+            "TimeDepositsAtCarryingValue": 115000000.0
+          }
+        ],
+        "other_tags_the_plain_words_find": {
+          "RestrictedCashAndInvestmentsCurrent": 511,
+          "DebtSecuritiesAvailableForSaleAccruedInterestAfterAllowanceForCreditLossCurrent": 27,
+          "MarketableSecuritiesRestrictedCurrent": 9,
+          "DebtSecuritiesHeldToMaturityFairValueCurrent": 9,
+          "MarketableSecuritiesFixedMaturitiesCurrent": 5,
+          "RestrictedInvestmentsCurrent": 3,
+          "DebtSecuritiesAvailableForSaleAmortizedCostExcludingAccruedInterestAfterAllowanceForCreditLossCurrent": 3
+        }
+      },
+      "long_term_debt": {
+        "name_months_read_as_zero": 3332,
+        "of_a_company_whose_facts_were_opened": 3332,
+        "with_a_figure_other_than_zero_under_another_tag": 965,
+        "companies": 28,
+        "by_tag": {
+          "ConvertibleLongTermNotesPayable": 294,
+          "SeniorLongTermNotes": 219,
+          "UnsecuredLongTermDebt": 141,
+          "LongTermNotesAndLoans": 140,
+          "ConvertibleDebtNoncurrent": 97,
+          "OtherLongTermDebtNoncurrent": 65,
+          "LongTermLineOfCredit": 53,
+          "LongTermNotesPayable": 51,
+          "SecuredLongTermDebt": 46
+        },
+        "the_largest_beside_assets": {
+          "middle": 0.21491082480999701,
+          "over_0.01": 963,
+          "over_0.05": 880,
+          "over_0.1": 792
+        },
+        "first": [
+          {
+            "month": "2016-01",
+            "key": "ADI",
+            "assets": 7062178000.0,
+            "UnsecuredLongTermDebt": 498497000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "AKAM",
+            "assets": 4184809000.0,
+            "ConvertibleLongTermNotesPayable": 619365000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "CRM",
+            "assets": 10911966000.0,
+            "ConvertibleLongTermNotesPayable": 1088910000.0,
+            "SecuredLongTermDebt": 198851000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "CTXS",
+            "assets": 5405483000.0,
+            "ConvertibleDebtNoncurrent": 1316892000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "FAST",
+            "assets": 2495277000.0,
+            "LongTermLineOfCredit": 273490000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "ORCL",
+            "assets": 106483000000.0,
+            "LongTermNotesPayable": 39940000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "REGN",
+            "assets": 5182915000.0,
+            "ConvertibleLongTermNotesPayable": 30723000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "RHT",
+            "assets": 3801471000.0,
+            "ConvertibleLongTermNotesPayable": 724621000.0
+          }
+        ],
+        "other_tags_the_plain_words_find": {
+          "AvailableForSaleSecuritiesDebtSecuritiesNoncurrent": 279,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo": 121,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths": 121,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFive": 118,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree": 116,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour": 112,
+          "NotesAndLoansReceivableNetNoncurrent": 109,
+          "LiabilitiesOtherThanLongtermDebtNoncurrent": 100,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalAfterYearFive": 93,
+          "LongTermDebtCurrent": 67,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalInRollingAfterYearFive": 62,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalInRollingYearFour": 62,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalInRollingYearThree": 62,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalInRollingYearTwo": 62,
+          "LongTermDebtFairValue": 60,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextRollingTwelveMonths": 59,
+          "LongTermAccountsNotesAndLoansReceivableNetNoncurrent": 52,
+          "NotesAndLoansReceivableGrossNoncurrent": 51,
+          "LongTermDebtMaturitiesRepaymentsOfPrincipalInRollingYearFive": 50,
+          "AllowanceForNotesAndLoansReceivableNoncurrent": 46,
+          "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities": 31,
+          "LongTermLoansFromBank": 18,
+          "DebtSecuritiesAvailableForSaleExcludingAccruedInterestNoncurrent": 16,
+          "LongTermDebtAndCapitalLeaseObligationsCurrent": 16,
+          "BusinessCombinationRecognizedIdentifiableAssetsAcquiredAndLiabilitiesAssumedNoncurrentLiabilitiesLongTermDebt": 15
+        },
+        "with_only_a_total_of_debt_that_may_hold_a_part_due_within_a_year": {
+          "with_a_figure_other_than_zero_under_another_tag": 443,
+          "companies": 14,
+          "by_tag": {
+            "DebtAndCapitalLeaseObligations": 186,
+            "NotesPayable": 185,
+            "SeniorNotes": 90,
+            "LineOfCredit": 79,
+            "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities": 31,
+            "DebtInstrumentCarryingAmount": 19,
+            "LoansPayable": 12,
+            "SecuredDebt": 9,
+            "DebtLongtermAndShorttermCombinedAmount": 6
+          },
+          "the_largest_beside_assets": {
+            "middle": 0.30666452432275354,
+            "over_0.01": 435,
+            "over_0.05": 432,
+            "over_0.1": 418
+          },
+          "first": [
+            {
+              "month": "2016-01",
+              "key": "DHI",
+              "NotesPayable": 3811500000.0
+            },
+            {
+              "month": "2016-01",
+              "key": "F",
+              "DebtAndCapitalLeaseObligations": 126425000000.0
+            },
+            {
+              "month": "2016-01",
+              "key": "LEN",
+              "NotesPayable": 5261862000.0
+            },
+            {
+              "month": "2016-01",
+              "key": "PHM",
+              "NotesPayable": 21700000.0,
+              "SeniorNotes": 1584104000.0,
+              "LoansPayable": 500000000.0,
+              "LineOfCredit": 107508000.0
+            },
+            {
+              "month": "2016-01",
+              "key": "TSCO",
+              "LineOfCredit": 190000000.0
+            },
+            {
+              "month": "2016-01",
+              "key": "WU",
+              "DebtAndCapitalLeaseObligations": 3483800000.0
+            },
+            {
+              "month": "2016-02",
+              "key": "DHI",
+              "NotesPayable": 3734300000.0
+            },
+            {
+              "month": "2016-02",
+              "key": "F",
+              "DebtAndCapitalLeaseObligations": 126425000000.0
+            }
+          ]
+        }
+      },
+      "minority_interest": {
+        "name_months_read_as_zero": 15228,
+        "of_a_company_whose_facts_were_opened": 15228,
+        "with_a_figure_other_than_zero_under_another_tag": 776,
+        "companies": 25,
+        "by_tag": {
+          "the whole group's equity less the parent's": 480,
+          "RedeemableNoncontrollingInterestEquityCarryingAmount": 274,
+          "NoncontrollingInterestInVariableInterestEntity": 185,
+          "NonredeemableNoncontrollingInterest": 90,
+          "OtherMinorityInterests": 63
+        },
+        "the_largest_beside_assets": {
+          "middle": 0.013375301475697992,
+          "over_0.01": 544,
+          "over_0.05": 221,
+          "over_0.1": 84
+        },
+        "first": [
+          {
+            "month": "2016-01",
+            "key": "EXPE",
+            "assets": 12403273000.0,
+            "RedeemableNoncontrollingInterestEquityCarryingAmount": 567480000.0,
+            "NonredeemableNoncontrollingInterest": 65150000.0,
+            "the whole group's equity less the parent's": 65150000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "SYY",
+            "assets": 13371551000.0,
+            "RedeemableNoncontrollingInterestEquityCarryingAmount": 44243000.0
+          },
+          {
+            "month": "2016-02",
+            "key": "EXPE",
+            "assets": 12403273000.0,
+            "RedeemableNoncontrollingInterestEquityCarryingAmount": 567480000.0,
+            "NonredeemableNoncontrollingInterest": 65150000.0,
+            "the whole group's equity less the parent's": 65150000.0
+          },
+          {
+            "month": "2016-02",
+            "key": "SYY",
+            "assets": 13371551000.0,
+            "RedeemableNoncontrollingInterestEquityCarryingAmount": 44243000.0
+          },
+          {
+            "month": "2016-03",
+            "key": "EXPE",
+            "assets": 15503812000.0,
+            "RedeemableNoncontrollingInterestEquityCarryingAmount": 658478000.0,
+            "NonredeemableNoncontrollingInterest": 65373000.0,
+            "the whole group's equity less the parent's": 65373000.0
+          },
+          {
+            "month": "2016-03",
+            "key": "SYY",
+            "assets": 13089468000.0,
+            "RedeemableNoncontrollingInterestEquityCarryingAmount": 45493000.0
+          },
+          {
+            "month": "2016-04",
+            "key": "EXPE",
+            "assets": 15503812000.0,
+            "RedeemableNoncontrollingInterestEquityCarryingAmount": 658478000.0,
+            "NonredeemableNoncontrollingInterest": 65373000.0,
+            "the whole group's equity less the parent's": 65373000.0
+          },
+          {
+            "month": "2016-04",
+            "key": "SYY",
+            "assets": 13089468000.0,
+            "RedeemableNoncontrollingInterestEquityCarryingAmount": 45493000.0
+          }
+        ],
+        "other_tags_the_plain_words_find": {
+          "MinorityInterestAmountRepresentedByPreferredStock": 151,
+          "RedeemableNoncontrollingInterestEquityCommonCarryingAmount": 80,
+          "RedeemableNoncontrollingInterestEquityPreferredCarryingAmount": 67,
+          "TemporaryEquityCarryingAmountIncludingPortionAttributableToNoncontrollingInterests": 38,
+          "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterestAdjustedBalance1": 22,
+          "RedeemableNoncontrollingInterestEquityFairValue": 14,
+          "MinorityInterestInPreferredUnitHolders": 6,
+          "EquityMethodInvestmentSummarizedFinancialInformationMinorityInterest": 6,
+          "MinorityInterestPreferredStockAmount": 1
+        }
+      }
+    },
+    "WS02-ACCR": {
+      "short_term_investments": {
+        "name_months_read_as_zero": 16031,
+        "of_a_company_whose_facts_were_opened": 16031,
+        "with_a_figure_other_than_zero_under_another_tag": 929,
+        "companies": 56,
+        "by_tag": {
+          "AvailableForSaleSecuritiesCurrent": 665,
+          "OtherShortTermInvestments": 118,
+          "CashCashEquivalentsAndShortTermInvestments less cash": 83,
+          "DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent": 28,
+          "TimeDepositsAtCarryingValue": 27,
+          "HeldToMaturitySecuritiesCurrent": 21,
+          "DebtSecuritiesHeldToMaturityAmortizedCostAfterAllowanceForCreditLossCurrent": 20,
+          "CertificatesOfDepositAtCarryingValue": 9,
+          "DebtSecuritiesCurrent": 6
+        },
+        "the_largest_beside_assets": {
+          "middle": 0.017377178300679336,
+          "over_0.01": 542,
+          "over_0.05": 363,
+          "over_0.1": 249
+        },
+        "first": [
+          {
+            "month": "2016-01",
+            "key": "AAPL",
+            "assets": 290479000000.0,
+            "AvailableForSaleSecuritiesCurrent": 20481000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "ADM",
+            "assets": 40877000000.0,
+            "AvailableForSaleSecuritiesCurrent": 417000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "AKAM",
+            "assets": 4184809000.0,
+            "AvailableForSaleSecuritiesCurrent": 411382000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "AMGN",
+            "assets": 71869000000.0,
+            "AvailableForSaleSecuritiesCurrent": 27894000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "BDX",
+            "assets": 26820000000.0,
+            "OtherShortTermInvestments": 20000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "BIIB",
+            "assets": 20728368000.0,
+            "AvailableForSaleSecuritiesCurrent": 1753499000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "BRCM",
+            "assets": 13235000000.0,
+            "AvailableForSaleSecuritiesCurrent": 1252000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "CAH",
+            "assets": 31222000000.0,
+            "AvailableForSaleSecuritiesCurrent": 107000000.0
+          }
+        ],
+        "other_tags_the_plain_words_find": {
+          "RestrictedCashAndInvestmentsCurrent": 424,
+          "DebtSecuritiesHeldToMaturityFairValueCurrent": 9,
+          "DebtSecuritiesAvailableForSaleAccruedInterestAfterAllowanceForCreditLossCurrent": 7,
+          "RestrictedInvestmentsCurrent": 6,
+          "MarketableSecuritiesRestrictedCurrent": 5,
+          "MarketableSecuritiesFixedMaturitiesCurrent": 3
+        },
+        "the_years_change_beside_average_assets": {
+          "name_months_with_a_change": 1042,
+          "middle": 0.008756682443289535,
+          "over_0.01": 514,
+          "over_0.05": 216,
+          "over_0.1": 91
+        }
+      },
+      "debt_due_in_a_year": {
+        "name_months_read_as_zero": 4209,
+        "of_a_company_whose_facts_were_opened": 4209,
+        "with_a_figure_other_than_zero_under_another_tag": 557,
+        "companies": 36,
+        "by_tag": {
+          "NotesPayableCurrent": 164,
+          "LinesOfCreditCurrent": 117,
+          "ConvertibleNotesPayableCurrent": 75,
+          "UnsecuredDebtCurrent": 63,
+          "ShortTermBankLoansAndNotesPayable": 45,
+          "CommercialPaper": 43,
+          "OtherLongTermDebtCurrent": 30,
+          "SeniorNotesCurrent": 20,
+          "NotesAndLoansPayableCurrent": 11,
+          "BankOverdrafts": 10,
+          "SecuredDebtCurrent": 6,
+          "OtherShortTermBorrowings": 6
+        },
+        "the_largest_beside_assets": {
+          "middle": 0.019129111603192164,
+          "over_0.01": 304,
+          "over_0.05": 174,
+          "over_0.1": 56
+        },
+        "first": [
+          {
+            "month": "2016-01",
+            "key": "CVC",
+            "assets": 6745748000.0,
+            "SecuredDebtCurrent": 547426000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "EA",
+            "assets": 6000000000.0,
+            "ConvertibleNotesPayableCurrent": 422000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "EMC",
+            "assets": 45345000000.0,
+            "CommercialPaper": 1970000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "GME",
+            "assets": 4835000000.0,
+            "NotesPayableCurrent": 900000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "NTAP",
+            "assets": 8635000000.0,
+            "OtherLongTermDebtCurrent": 7000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "REGN",
+            "assets": 5182915000.0,
+            "ConvertibleNotesPayableCurrent": 300000.0
+          },
+          {
+            "month": "2016-02",
+            "key": "CVC",
+            "assets": 6745748000.0,
+            "SecuredDebtCurrent": 547426000.0
+          },
+          {
+            "month": "2016-02",
+            "key": "EA",
+            "assets": 6000000000.0,
+            "ConvertibleNotesPayableCurrent": 422000000.0
+          }
+        ],
+        "other_tags_the_plain_words_find": {
+          "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 563,
+          "NotesAndLoansReceivableNetCurrent": 180,
+          "AllowanceForNotesAndLoansReceivableCurrent": 169,
+          "ConvertibleDebtCurrent": 104,
+          "AccountsNotesAndLoansReceivableNetCurrent": 88,
+          "DebtSecuritiesAvailableForSaleAmortizedCostCurrent": 42,
+          "NotesAndLoansReceivableGrossCurrent": 38,
+          "DeferredRevenueAndCreditsCurrent": 28,
+          "DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent": 24,
+          "ContractWithCustomerReceivableAfterAllowanceForCreditLossCurrent": 22,
+          "DeferredRentCreditCurrent": 16,
+          "LoansPayableToBankCurrent": 12,
+          "DebtSecuritiesHeldToMaturityAmortizedCostAfterAllowanceForCreditLossCurrent": 11,
+          "OtherDeferredCreditsCurrent": 8,
+          "ShortTermNonBankLoansAndNotesPayable": 6,
+          "DebtSecuritiesHeldToMaturityFairValueCurrent": 4
+        },
+        "the_years_change_beside_average_assets": {
+          "name_months_with_a_change": 758,
+          "middle": 0.03528410046375223,
+          "over_0.01": 487,
+          "over_0.05": 273,
+          "over_0.1": 75
+        }
+      },
+      "short_term_borrowings": {
+        "name_months_read_as_zero": 12262,
+        "of_a_company_whose_facts_were_opened": 12262,
+        "with_a_figure_other_than_zero_under_another_tag": 1984,
+        "companies": 94,
+        "by_tag": {
+          "CommercialPaper": 592,
+          "ShortTermBankLoansAndNotesPayable": 366,
+          "LinesOfCreditCurrent": 293,
+          "NotesPayableCurrent": 280,
+          "BankOverdrafts": 191,
+          "OtherShortTermBorrowings": 126,
+          "ConvertibleNotesPayableCurrent": 89,
+          "NotesAndLoansPayableCurrent": 85,
+          "UnsecuredDebtCurrent": 74,
+          "SecuredDebtCurrent": 72,
+          "OtherLongTermDebtCurrent": 70,
+          "SeniorNotesCurrent": 26,
+          "LoansPayableCurrent": 21
+        },
+        "the_largest_beside_assets": {
+          "middle": 0.016437153079101537,
+          "over_0.01": 1178,
+          "over_0.05": 414,
+          "over_0.1": 139
+        },
+        "first": [
+          {
+            "month": "2016-01",
+            "key": "AAPL",
+            "assets": 290479000000.0,
+            "CommercialPaper": 8499000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "BWA",
+            "assets": 7687100000.0,
+            "NotesPayableCurrent": 74600000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "CL",
+            "assets": 13563000000.0,
+            "ShortTermBankLoansAndNotesPayable": 10000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "CLX",
+            "assets": 4095000000.0,
+            "CommercialPaper": 131000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "CVC",
+            "assets": 6745748000.0,
+            "SecuredDebtCurrent": 547426000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "DISCA",
+            "assets": 15919000000.0,
+            "CommercialPaper": 89000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "DOW",
+            "assets": 69884000000.0,
+            "NotesPayableCurrent": 426000000.0
+          },
+          {
+            "month": "2016-01",
+            "key": "EA",
+            "assets": 6000000000.0,
+            "ConvertibleNotesPayableCurrent": 422000000.0
+          }
+        ],
+        "other_tags_the_plain_words_find": {
+          "LongTermDebtCurrent": 5317,
+          "LongTermDebtAndCapitalLeaseObligationsCurrent": 2407,
+          "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 951,
+          "AccountsNotesAndLoansReceivableNetCurrent": 296,
+          "NotesAndLoansReceivableNetCurrent": 264,
+          "AllowanceForNotesAndLoansReceivableCurrent": 201,
+          "ConvertibleDebtCurrent": 127,
+          "DeferredRevenueAndCreditsCurrent": 90,
+          "NotesAndLoansReceivableGrossCurrent": 81,
+          "DebtCurrent": 68,
+          "DebtSecuritiesAvailableForSaleAmortizedCostCurrent": 51,
+          "DebtSecuritiesAvailableForSaleExcludingAccruedInterestCurrent": 51,
+          "NotesReceivableRelatedPartiesCurrent": 44,
+          "ShortTermNonBankLoansAndNotesPayable": 41,
+          "NotesPayableToBankCurrent": 35,
+          "OtherDeferredCreditsCurrent": 29,
+          "ContractWithCustomerReceivableAfterAllowanceForCreditLossCurrent": 27,
+          "DebtSecuritiesHeldToMaturityAmortizedCostAfterAllowanceForCreditLossCurrent": 20,
+          "DeferredRentCreditCurrent": 19,
+          "NotesPayableRelatedPartiesClassifiedCurrent": 17,
+          "LoansPayableToBankCurrent": 16,
+          "DebtSecuritiesHeldToMaturityFairValueCurrent": 13,
+          "OtherNotesPayableCurrent": 12,
+          "DebtSecuritiesCurrent": 6,
+          "DebtInstrumentUnamortizedDiscountCurrent": 3
+        },
+        "the_years_change_beside_average_assets": {
+          "name_months_with_a_change": 2408,
+          "middle": 0.011878712097530478,
+          "over_0.01": 1292,
+          "over_0.05": 412,
+          "over_0.1": 122
+        }
+      }
+    }
+  }
+}

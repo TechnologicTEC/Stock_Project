@@ -1,0 +1,361 @@
+{
+  "index": "sp500",
+  "months": [
+    "2016-01",
+    "2024-05",
+    101
+  ],
+  "tolerance": 1e-09,
+  "no_return_read": true,
+  "the_same_inputs": {
+    "the_checkers_values_are_those_of_its_committed_hash": true,
+    "the_checkers_files": {
+      "filed_figures_sp500.parquet": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff",
+      "filed_for_sp500.parquet": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f",
+      "membership_monthly_sp500.parquet": "ce1b48fe9a4d7c7bc93e998e4996bdfa8938cb9227f1fa1b97a30e949a549e49",
+      "universe_sp500.parquet": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb"
+    },
+    "the_labs_tables": {
+      "filed_figures_sp500.parquet": "5c3629cb977b4cab6318ce9aeaeb88ebded3e3bb77c3c42cceb1a70c513961ff",
+      "filed_for_sp500.parquet": "e87b3578edbbca731f42a70ef87319b59bd28579b109f261973a96fce635d68f",
+      "universe_sp500.parquet": "a67ab613721e33b4379c8a2830ebf30a1b9720bfc96c8c11fe126bddce9867eb"
+    },
+    "every_file_of_the_labs_is_the_checkers": true,
+    "months_with_another_scoring_day": 0,
+    "months_with_other_names": 0,
+    "member_months": 50953
+  },
+  "every_entry_agrees": false,
+  "each": {
+    "WS02-GPA": {
+      "months": 101,
+      "months_that_agree": 46,
+      "name_months": {
+        "mine": 24966,
+        "theirs": 25062,
+        "both": 24966,
+        "only_mine": 0,
+        "only_theirs": 96,
+        "first_only_mine": [],
+        "first_only_theirs": [
+          "2016-04 A",
+          "2016-05 A",
+          "2016-05 DOW",
+          "2016-05 ETN",
+          "2016-06 DOW"
+        ]
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "ranks_apart": 0,
+      "equal_to_the_last_digit": 24966,
+      "largest_difference": 0.0,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": false
+    },
+    "WS02-NOA": {
+      "months": 101,
+      "months_that_agree": 0,
+      "name_months": {
+        "mine": 31313,
+        "theirs": 30472,
+        "both": 30472,
+        "only_mine": 841,
+        "only_theirs": 0,
+        "first_only_mine": [
+          "2016-01 AES",
+          "2016-01 APA",
+          "2016-01 MCD",
+          "2016-01 META",
+          "2016-01 TXT"
+        ],
+        "first_only_theirs": []
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "ranks_apart": 0,
+      "equal_to_the_last_digit": 30472,
+      "largest_difference": 0.0,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": false
+    },
+    "WS02-INVCH": {
+      "months": 101,
+      "months_that_agree": 27,
+      "name_months": {
+        "mine": 28957,
+        "theirs": 28681,
+        "both": 28679,
+        "only_mine": 278,
+        "only_theirs": 2,
+        "first_only_mine": [
+          "2016-01 A",
+          "2016-01 APA",
+          "2016-01 MNK",
+          "2016-01 TEL",
+          "2016-01 TGT"
+        ],
+        "first_only_theirs": [
+          "2019-09 LRCX",
+          "2019-10 LRCX"
+        ]
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "ranks_apart": 0,
+      "equal_to_the_last_digit": 28679,
+      "largest_difference": 0.0,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": false
+    },
+    "WS02-PACC": {
+      "months": 101,
+      "months_that_agree": 101,
+      "name_months": {
+        "mine": 37640,
+        "theirs": 37640,
+        "both": 37640,
+        "only_mine": 0,
+        "only_theirs": 0,
+        "first_only_mine": [],
+        "first_only_theirs": []
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "ranks_apart": 0,
+      "equal_to_the_last_digit": 37640,
+      "largest_difference": 0.0,
+      "lowest_rank_correlation": 0.9999999999999999,
+      "agrees": true
+    },
+    "WS02-ACCR": {
+      "months": 101,
+      "months_that_agree": 0,
+      "name_months": {
+        "mine": 18684,
+        "theirs": 17283,
+        "both": 17278,
+        "only_mine": 1406,
+        "only_theirs": 5,
+        "first_only_mine": [
+          "2016-01 A",
+          "2016-01 AES",
+          "2016-01 LLL",
+          "2016-01 MCD",
+          "2016-01 META"
+        ],
+        "first_only_theirs": [
+          "2019-09 LRCX",
+          "2019-10 LRCX",
+          "2020-03 LDOS",
+          "2020-04 LDOS",
+          "2020-05 LDOS"
+        ]
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "ranks_apart": 0,
+      "equal_to_the_last_digit": 17278,
+      "largest_difference": 0.0,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": false
+    },
+    "WS02-CFOA": {
+      "months": 101,
+      "months_that_agree": 101,
+      "name_months": {
+        "mine": 38361,
+        "theirs": 38361,
+        "both": 38361,
+        "only_mine": 0,
+        "only_theirs": 0,
+        "first_only_mine": [],
+        "first_only_theirs": []
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "ranks_apart": 0,
+      "equal_to_the_last_digit": 38361,
+      "largest_difference": 0.0,
+      "lowest_rank_correlation": 0.9999999999999999,
+      "agrees": true
+    },
+    "WS02-DGPA": {
+      "months": 101,
+      "months_that_agree": 8,
+      "name_months": {
+        "mine": 23785,
+        "theirs": 23597,
+        "both": 23500,
+        "only_mine": 285,
+        "only_theirs": 97,
+        "first_only_mine": [
+          "2016-01 A",
+          "2016-01 KMB",
+          "2016-01 MNK",
+          "2016-01 TEL",
+          "2016-02 A"
+        ],
+        "first_only_theirs": [
+          "2016-05 DOW",
+          "2016-05 ETN",
+          "2016-06 DOW",
+          "2016-06 ETN",
+          "2016-07 DOW"
+        ]
+      },
+      "values_apart": 0,
+      "first_values_apart": [],
+      "ranks_apart": 0,
+      "equal_to_the_last_digit": 23500,
+      "largest_difference": 0.0,
+      "lowest_rank_correlation": 0.9999999999999998,
+      "agrees": false
+    },
+    "WS02-ALL": {
+      "months": 101,
+      "months_that_agree": 0,
+      "name_months": {
+        "mine": 33692,
+        "theirs": 33328,
+        "both": 33307,
+        "only_mine": 385,
+        "only_theirs": 21,
+        "first_only_mine": [
+          "2016-01 APA",
+          "2016-01 MCD",
+          "2016-01 TEL",
+          "2016-01 YUM",
+          "2016-02 APA"
+        ],
+        "first_only_theirs": [
+          "2016-04 A",
+          "2016-05 A",
+          "2017-04 A",
+          "2017-05 A",
+          "2018-04 A"
+        ]
+      },
+      "values_apart": 33104,
+      "first_values_apart": [
+        {
+          "month": "2016-01",
+          "key": "A",
+          "mine": 0.089072993104,
+          "theirs": -0.050459994465
+        },
+        {
+          "month": "2016-01",
+          "key": "AA",
+          "mine": -0.047747281931,
+          "theirs": -0.046909388494
+        },
+        {
+          "month": "2016-01",
+          "key": "AAP",
+          "mine": 0.028575341378,
+          "theirs": 0.030369124999
+        },
+        {
+          "month": "2016-01",
+          "key": "AAPL",
+          "mine": 0.078920425395,
+          "theirs": 0.081509646293
+        },
+        {
+          "month": "2016-01",
+          "key": "ABBV",
+          "mine": -0.130446657839,
+          "theirs": -0.130520191082
+        }
+      ],
+      "ranks_apart": 24686,
+      "equal_to_the_last_digit": 203,
+      "largest_difference": 0.17756740256300002,
+      "lowest_rank_correlation": 0.9854502136859649,
+      "agrees": false
+    }
+  },
+  "the_combination_alone": {
+    "months": 101,
+    "months_that_agree": 101,
+    "name_months": {
+      "mine": 33328,
+      "theirs": 33328,
+      "both": 33328,
+      "only_mine": 0,
+      "only_theirs": 0,
+      "first_only_mine": [],
+      "first_only_theirs": []
+    },
+    "values_apart": 0,
+    "first_values_apart": [],
+    "ranks_apart": 0,
+    "equal_to_the_last_digit": 33328,
+    "largest_difference": 0.0,
+    "lowest_rank_correlation": 0.9999999999999998,
+    "agrees": true
+  },
+  "financial_companies": {
+    "name_months_with_a_value_in_the_workstreams": {
+      "WS02-GPA": 0,
+      "WS02-NOA": 0,
+      "WS02-INVCH": 0,
+      "WS02-PACC": 0,
+      "WS02-ACCR": 0,
+      "WS02-CFOA": 0,
+      "WS02-DGPA": 0,
+      "WS02-ALL": 0
+    }
+  },
+  "equal_values": {
+    "WS02-GPA": {
+      "companies_with_two_names": 159,
+      "classes_apart": 0,
+      "first_classes_apart": [],
+      "near_and_not_equal": 0
+    },
+    "WS02-NOA": {
+      "companies_with_two_names": 270,
+      "classes_apart": 0,
+      "first_classes_apart": [],
+      "near_and_not_equal": 0
+    },
+    "WS02-INVCH": {
+      "companies_with_two_names": 346,
+      "classes_apart": 0,
+      "first_classes_apart": [],
+      "near_and_not_equal": 0
+    },
+    "WS02-PACC": {
+      "companies_with_two_names": 350,
+      "classes_apart": 0,
+      "first_classes_apart": [],
+      "near_and_not_equal": 0
+    },
+    "WS02-ACCR": {
+      "companies_with_two_names": 180,
+      "classes_apart": 0,
+      "first_classes_apart": [],
+      "near_and_not_equal": 0
+    },
+    "WS02-CFOA": {
+      "companies_with_two_names": 353,
+      "classes_apart": 0,
+      "first_classes_apart": [],
+      "near_and_not_equal": 0
+    },
+    "WS02-DGPA": {
+      "companies_with_two_names": 150,
+      "classes_apart": 0,
+      "first_classes_apart": [],
+      "near_and_not_equal": 0
+    },
+    "WS02-ALL": {
+      "companies_with_two_names": 325,
+      "classes_apart": 0,
+      "first_classes_apart": [],
+      "near_and_not_equal": 0
+    }
+  }
+}

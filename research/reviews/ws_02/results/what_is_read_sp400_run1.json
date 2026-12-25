@@ -1,0 +1,628 @@
+{
+  "index": "sp400",
+  "months": [
+    "2016-01",
+    "2024-05",
+    101
+  ],
+  "no_return_read": true,
+  "names_that_could_have_a_value_by_year": {
+    "2016": 3639,
+    "2017": 3640,
+    "2018": 3616,
+    "2019": 3606,
+    "2020": 3581,
+    "2021": 3577,
+    "2022": 3663,
+    "2023": 3730,
+    "2024": 1539
+  },
+  "values": {
+    "WS02-CFOA": 28242,
+    "WS02-PACC": 27629,
+    "WS02-NOA": 25849,
+    "WS02-ACCR": 17721,
+    "WS02-GPA": 20400,
+    "WS02-DGPA": 19600,
+    "WS02-INVCH": 21240
+  },
+  "the_day": {
+    "oldest_figure_in_days": 184,
+    "newest_figure_in_days": 26,
+    "figures_public_after_the_scoring_day": 0,
+    "values_by_age_in_days": {
+      "0 to 60": 31607,
+      "61 to 120": 97270,
+      "121 to 200": 31804,
+      "over 200": 0
+    }
+  },
+  "a_year_before": {
+    "days_apart": {
+      "359": 27,
+      "360": 9,
+      "361": 36,
+      "362": 102,
+      "363": 82,
+      "364": 40818,
+      "365": 111246,
+      "366": 34694,
+      "367": 111,
+      "368": 110,
+      "369": 184,
+      "370": 66,
+      "371": 8508
+    },
+    "a_before_of_another_day_than_assets_before": 57
+  },
+  "read_as_zero": {
+    "WS02-NOA": {
+      "long_term_debt": 4084,
+      "minority_interest": 14598,
+      "short_term_investments": 20656
+    },
+    "WS02-ACCR": {
+      "short_term_investments": 14328,
+      "short_term_borrowings": 13307,
+      "debt_due_in_a_year": 5092
+    }
+  },
+  "the_year_before_was_not_zero": {
+    "short_term_investments": {
+      "read_as_zero": 14328,
+      "a_figure_other_than_zero_a_year_before": 53,
+      "over_0.001_of_average_assets": 41,
+      "over_0.01_of_average_assets": 18,
+      "over_0.05_of_average_assets": 8,
+      "first": [
+        {
+          "month": "2016-08",
+          "key": "EGN",
+          "a_year_before": 309000000.0,
+          "beside_average_assets": 0.05818244262886352
+        },
+        {
+          "month": "2017-03",
+          "key": "ATR",
+          "a_year_before": 29816000.0,
+          "beside_average_assets": 0.011818822711911639
+        },
+        {
+          "month": "2017-04",
+          "key": "ATR",
+          "a_year_before": 29816000.0,
+          "beside_average_assets": 0.011818822711911639
+        },
+        {
+          "month": "2017-05",
+          "key": "ATR",
+          "a_year_before": 29816000.0,
+          "beside_average_assets": 0.011818822711911639
+        },
+        {
+          "month": "2017-09",
+          "key": "ENDP",
+          "a_year_before": 33000.0,
+          "beside_average_assets": 2.1844449317154098e-06
+        },
+        {
+          "month": "2017-10",
+          "key": "ENDP",
+          "a_year_before": 33000.0,
+          "beside_average_assets": 2.1844449317154098e-06
+        },
+        {
+          "month": "2017-11",
+          "key": "ENDP",
+          "a_year_before": 33000.0,
+          "beside_average_assets": 2.1844449317154098e-06
+        },
+        {
+          "month": "2017-12",
+          "key": "ITT",
+          "a_year_before": 15000000.0,
+          "beside_average_assets": 0.003990582225946766
+        }
+      ],
+      "middle_size_beside_average_assets": 0.005865676019161208,
+      "largest_size_beside_average_assets": 0.15371033486468913
+    },
+    "debt_due_in_a_year": {
+      "read_as_zero": 5092,
+      "a_figure_other_than_zero_a_year_before": 95,
+      "over_0.001_of_average_assets": 74,
+      "over_0.01_of_average_assets": 39,
+      "over_0.05_of_average_assets": 8,
+      "first": [
+        {
+          "month": "2016-01",
+          "key": "MSCI",
+          "a_year_before": 19781000.0,
+          "beside_average_assets": 0.00633288885829677
+        },
+        {
+          "month": "2016-02",
+          "key": "MSCI",
+          "a_year_before": 19781000.0,
+          "beside_average_assets": 0.00633288885829677
+        },
+        {
+          "month": "2016-06",
+          "key": "SFM",
+          "a_year_before": 7753000.0,
+          "beside_average_assets": 0.005361522415112398
+        },
+        {
+          "month": "2016-07",
+          "key": "SFM",
+          "a_year_before": 7753000.0,
+          "beside_average_assets": 0.005361522415112398
+        },
+        {
+          "month": "2016-08",
+          "key": "AVNS",
+          "a_year_before": 3900000.0,
+          "beside_average_assets": 0.0017119905182063607
+        },
+        {
+          "month": "2016-08",
+          "key": "FCN",
+          "a_year_before": 11000000.0,
+          "beside_average_assets": 0.004656549818309892
+        },
+        {
+          "month": "2016-08",
+          "key": "SFM",
+          "a_year_before": 7753000.0,
+          "beside_average_assets": 0.005361522415112398
+        },
+        {
+          "month": "2016-09",
+          "key": "FCN",
+          "a_year_before": 11000000.0,
+          "beside_average_assets": 0.004656549818309892
+        }
+      ],
+      "middle_size_beside_average_assets": 0.004656549818309892,
+      "largest_size_beside_average_assets": 0.08192459441864124
+    },
+    "short_term_borrowings": {
+      "read_as_zero": 13307,
+      "a_figure_other_than_zero_a_year_before": 71,
+      "over_0.001_of_average_assets": 58,
+      "over_0.01_of_average_assets": 41,
+      "over_0.05_of_average_assets": 11,
+      "first": [
+        {
+          "month": "2016-03",
+          "key": "CRS",
+          "a_year_before": 37000000.0,
+          "beside_average_assets": 0.012551733496166633
+        },
+        {
+          "month": "2016-04",
+          "key": "CRS",
+          "a_year_before": 37000000.0,
+          "beside_average_assets": 0.012551733496166633
+        },
+        {
+          "month": "2016-05",
+          "key": "CRS",
+          "a_year_before": 37000000.0,
+          "beside_average_assets": 0.012551733496166633
+        },
+        {
+          "month": "2016-06",
+          "key": "THC",
+          "a_year_before": 400000000.0,
+          "beside_average_assets": 0.01896138986987746
+        },
+        {
+          "month": "2016-07",
+          "key": "THC",
+          "a_year_before": 400000000.0,
+          "beside_average_assets": 0.01896138986987746
+        },
+        {
+          "month": "2016-08",
+          "key": "CNX",
+          "a_year_before": 200000000.0,
+          "beside_average_assets": 0.01924292743039857
+        },
+        {
+          "month": "2016-08",
+          "key": "THC",
+          "a_year_before": 400000000.0,
+          "beside_average_assets": 0.01896138986987746
+        },
+        {
+          "month": "2016-09",
+          "key": "CNX",
+          "a_year_before": 200000000.0,
+          "beside_average_assets": 0.01924292743039857
+        }
+      ],
+      "middle_size_beside_average_assets": 0.0148298808752744,
+      "largest_size_beside_average_assets": 0.07655502392344497
+    }
+  },
+  "how_noa_is_made": {
+    "debt: figure": 20688,
+    "debt: the total": 1077,
+    "debt: zero": 4084,
+    "equity: the parent": 24430,
+    "equity: the whole group": 1419,
+    "minority: figure": 9832,
+    "minority: not added: the equity is the whole group's": 1419,
+    "minority: zero": 14598,
+    "short-term investments: figure": 5193,
+    "short-term investments: zero": 20656
+  },
+  "how_accr_is_made": {
+    "debt due in a year below zero": 13,
+    "debt: its two parts": 14865,
+    "debt: one line": 2856,
+    "debt_due_in_a_year: figure": 9773,
+    "debt_due_in_a_year: zero": 5092,
+    "depreciation below zero": 0,
+    "short_term_borrowings: figure": 1558,
+    "short_term_borrowings: zero": 13307
+  },
+  "pacc": {
+    "net income nil": 3,
+    "over 100 in size": 148
+  },
+  "gross_profits_that_stand_in_in_a_value": 0,
+  "why_no_value": {
+    "WS02-GPA": {
+      "gross_profit: no figure": 9439,
+      "gross_profit: another day": 455,
+      "assets: no figure in date": 297
+    },
+    "WS02-CFOA": {
+      "operating_cash_flow: no figure": 1629,
+      "operating_cash_flow: another day": 423,
+      "assets: no figure in date": 297
+    },
+    "WS02-DGPA": {
+      "gross_profit: no figure": 9217,
+      "gross_profit: no figure a year before": 745,
+      "gross_profit: another day": 440,
+      "assets: no figure in date": 297,
+      "assets: no figure a year before": 292
+    },
+    "WS02-INVCH": {
+      "inventory: no figure": 8583,
+      "assets: no figure in date": 297,
+      "assets: no figure a year before": 292,
+      "inventory: another day": 91,
+      "inventory: no figure a year before": 88
+    },
+    "WS02-PACC": {
+      "operating_cash_flow: no figure": 1276,
+      "net_income: no figure": 749,
+      "operating_cash_flow: another day": 393,
+      "assets: no figure in date": 297,
+      "net_income: another day": 247
+    },
+    "WS02-NOA": {
+      "short_term_investments: no figure": 1633,
+      "long-term debt: no figure, no zero and no total": 1392,
+      "assets: no figure in date": 297,
+      "short_term_investments: another day": 267,
+      "assets: no figure a year before": 253,
+      "cash: no figure": 245,
+      "cash: another day": 219,
+      "minority_interest: no figure": 218,
+      "equity: another day": 144,
+      "minority_interest: another day": 74
+    },
+    "WS02-ACCR": {
+      "depreciation: no figure": 4900,
+      "debt_due_in_a_year: no figure": 1719,
+      "short_term_investments: no figure": 1340,
+      "current_assets: no figure": 974,
+      "debt_due_in_a_year: no figure a year before": 788,
+      "depreciation: another day": 587,
+      "debt_due_in_a_year: another day": 462,
+      "short_term_investments: no figure a year before": 398,
+      "assets: no figure in date": 297,
+      "assets: no figure a year before": 292,
+      "short_term_investments: another day": 237,
+      "cash: another day": 235,
+      "cash: no figure": 228,
+      "short_term_borrowings: no figure": 160,
+      "cash: no figure a year before": 102,
+      "short_term_borrowings: no figure a year before": 66,
+      "short_term_borrowings: another day": 60,
+      "current_assets: no figure a year before": 23,
+      "current_assets: another day": 2
+    }
+  },
+  "the_differences": {
+    "WS02-GPA": {
+      "differences": {
+        "in the workstream's only": 37
+      },
+      "by_cause": {
+        "in the workstream's only: gross_profit: made": 37
+      },
+      "not_explained": 0,
+      "in_full": {
+        "in the workstream's only: gross_profit: made (the helper's newest made figure; the checker's first in order is of another day)": {
+          "name_months": 37,
+          "first": [
+            "2016-05 MANH",
+            "2016-06 MANH",
+            "2016-06 TDY",
+            "2016-07 MANH"
+          ]
+        }
+      }
+    },
+    "WS02-NOA": {
+      "differences": {
+        "in the checker's only": 154
+      },
+      "by_cause": {
+        "in the checker's only: short_term_investments: earlier": 70,
+        "in the checker's only: long_term_debt: mark": 30,
+        "in the checker's only: minority_interest: earlier": 27,
+        "in the checker's only: minority_interest: mark": 10,
+        "in the checker's only: short_term_investments: mark": 9,
+        "in the checker's only: long_term_debt: earlier": 8
+      },
+      "not_explained": 0,
+      "in_full": {
+        "in the checker's only: short_term_investments: earlier (no figure for the day; the earlier day's is zero)": {
+          "name_months": 70,
+          "first": [
+            "2016-05 AMD",
+            "2016-05 LXK",
+            "2016-06 AEO",
+            "2016-06 AMD"
+          ]
+        },
+        "in the checker's only: long_term_debt: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end)": {
+          "name_months": 30,
+          "first": [
+            "2016-09 CAKE",
+            "2016-10 CAKE",
+            "2016-11 CAKE",
+            "2016-11 LSTR"
+          ]
+        },
+        "in the checker's only: minority_interest: earlier (no figure for the day; the earlier day's is zero)": {
+          "name_months": 27,
+          "first": [
+            "2016-03 CTLT",
+            "2016-04 CTLT",
+            "2016-06 WPX",
+            "2016-07 WPX"
+          ]
+        },
+        "in the checker's only: minority_interest: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end)": {
+          "name_months": 10,
+          "first": [
+            "2020-03 LSTR",
+            "2020-04 LSTR",
+            "2020-05 LSTR",
+            "2022-02 WOLF"
+          ]
+        },
+        "in the checker's only: short_term_investments: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end)": {
+          "name_months": 8,
+          "first": [
+            "2017-10 BBBY",
+            "2017-11 CY",
+            "2017-12 CY",
+            "2018-01 CY"
+          ]
+        },
+        "in the checker's only: long_term_debt: earlier (no figure for the day; the earlier day's is zero)": {
+          "name_months": 8,
+          "first": [
+            "2022-03 SAFM",
+            "2022-04 SAFM",
+            "2022-04 WSM",
+            "2022-05 SAFM"
+          ]
+        },
+        "in the checker's only: short_term_investments: mark (a figure other than zero for a period that ended 363 to 363 days before the cash flow's end)": {
+          "name_months": 1,
+          "first": [
+            "2019-08 ENOV"
+          ]
+        }
+      }
+    },
+    "WS02-INVCH": {
+      "differences": {
+        "in the workstream's only": 8
+      },
+      "by_cause": {
+        "in the workstream's only: inventory: two days": 8
+      },
+      "not_explained": 0,
+      "in_full": {
+        "in the workstream's only: inventory: two days (its figure a year before is of another day than assets a year before)": {
+          "name_months": 8,
+          "first": [
+            "2020-06 VSAT",
+            "2020-07 VSAT",
+            "2020-08 VSAT",
+            "2021-01 CIEN"
+          ]
+        }
+      }
+    },
+    "WS02-PACC": {
+      "differences": {},
+      "by_cause": {},
+      "not_explained": 0,
+      "in_full": {}
+    },
+    "WS02-ACCR": {
+      "differences": {
+        "in the checker's only": 214,
+        "in the workstream's only": 17
+      },
+      "by_cause": {
+        "in the checker's only: debt_due_in_a_year: earlier": 68,
+        "in the checker's only: short_term_investments: earlier": 68,
+        "in the checker's only: debt_due_in_a_year: mark": 40,
+        "in the checker's only: short_term_borrowings: earlier": 19,
+        "in the workstream's only: cash: two days": 12,
+        "in the checker's only: short_term_investments: mark": 9,
+        "in the checker's only: short_term_investments: earlier + debt_due_in_a_year: earlier": 5,
+        "in the checker's only: debt_due_in_a_year: mark + short_term_borrowings: mark": 3,
+        "in the workstream's only: current_debt_all: two days + debt_due_in_a_year: two days": 3,
+        "in the workstream's only: current_assets: two days + current_liabilities: two days + cash: two days + debt_due_in_a_year: two days": 2,
+        "in the checker's only: debt_due_in_a_year: earlier + short_term_borrowings: earlier": 2
+      },
+      "not_explained": 0,
+      "in_full": {
+        "in the checker's only: debt_due_in_a_year: earlier (no figure for the day; the earlier day's is zero)": {
+          "name_months": 68,
+          "first": [
+            "2016-01 CBRL",
+            "2016-02 CBRL",
+            "2016-06 AVNS",
+            "2016-06 KEX"
+          ]
+        },
+        "in the checker's only: short_term_investments: earlier (no figure for the day; the earlier day's is zero)": {
+          "name_months": 68,
+          "first": [
+            "2016-05 AMD",
+            "2016-06 AEO",
+            "2016-06 AMD",
+            "2016-06 EGN"
+          ]
+        },
+        "in the checker's only: debt_due_in_a_year: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end)": {
+          "name_months": 40,
+          "first": [
+            "2016-07 WSM",
+            "2016-08 WSM",
+            "2016-09 WSM",
+            "2016-11 LSTR"
+          ]
+        },
+        "in the checker's only: short_term_borrowings: earlier (no figure for the day; the earlier day's is zero)": {
+          "name_months": 19,
+          "first": [
+            "2017-06 SWX",
+            "2017-07 SWX",
+            "2017-07 TDC",
+            "2017-07 WLY"
+          ]
+        },
+        "in the workstream's only: cash: two days (its figure a year before is of another day than assets a year before)": {
+          "name_months": 12,
+          "first": [
+            "2018-12 EXEL",
+            "2019-01 EXEL",
+            "2019-02 EXEL",
+            "2022-06 BJ"
+          ]
+        },
+        "in the checker's only: short_term_investments: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end)": {
+          "name_months": 8,
+          "first": [
+            "2017-10 BBBY",
+            "2017-11 CY",
+            "2017-12 CY",
+            "2018-01 CY"
+          ]
+        },
+        "in the checker's only: short_term_investments: earlier (no figure for the day; the earlier day's is zero) + debt_due_in_a_year: earlier (no figure for the day; the earlier day's is zero)": {
+          "name_months": 5,
+          "first": [
+            "2016-06 ZBRA",
+            "2016-07 ZBRA",
+            "2023-05 NEU",
+            "2023-06 NEU"
+          ]
+        },
+        "in the checker's only: debt_due_in_a_year: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end) + short_term_borrowings: mark (a figure other than zero for a period that ended 364 to 364 days before the cash flow's end)": {
+          "name_months": 3,
+          "first": [
+            "2020-12 NYT",
+            "2021-01 NYT",
+            "2021-02 NYT"
+          ]
+        },
+        "in the workstream's only: current_debt_all: two days (its figure a year before is of another day than assets a year before) + debt_due_in_a_year: two days (its figure a year before is of another day than assets a year before)": {
+          "name_months": 3,
+          "first": [
+            "2023-03 QDEL",
+            "2023-04 QDEL",
+            "2023-05 QDEL"
+          ]
+        },
+        "in the workstream's only: current_assets: two days (its figure a year before is of another day than assets a year before) + current_liabilities: two days (its figure a year before is of another day than assets a year before) + cash: two days (its figure a year before is of another day than assets a year before) + debt_due_in_a_year: two days (its figure a year before is of another day than assets a year before)": {
+          "name_months": 2,
+          "first": [
+            "2021-03 LAD",
+            "2021-04 LAD"
+          ]
+        },
+        "in the checker's only: debt_due_in_a_year: earlier (no figure for the day; the earlier day's is zero) + short_term_borrowings: earlier (no figure for the day; the earlier day's is zero)": {
+          "name_months": 2,
+          "first": [
+            "2023-03 ASH",
+            "2023-04 ASH"
+          ]
+        },
+        "in the checker's only: short_term_investments: mark (a figure other than zero for a period that ended 363 to 363 days before the cash flow's end)": {
+          "name_months": 1,
+          "first": [
+            "2019-08 ENOV"
+          ]
+        }
+      }
+    },
+    "WS02-CFOA": {
+      "differences": {},
+      "by_cause": {},
+      "not_explained": 0,
+      "in_full": {}
+    },
+    "WS02-DGPA": {
+      "differences": {
+        "in the workstream's only": 57
+      },
+      "by_cause": {
+        "in the workstream's only: gross_profit: made": 31,
+        "in the workstream's only: gross_profit: two days": 26
+      },
+      "not_explained": 0,
+      "in_full": {
+        "in the workstream's only: gross_profit: made (the helper's newest made figure; the checker's first in order is of another day)": {
+          "name_months": 31,
+          "first": [
+            "2016-05 MANH",
+            "2016-06 MANH",
+            "2016-06 TDY",
+            "2016-07 MANH"
+          ]
+        },
+        "in the workstream's only: gross_profit: two days (its figure a year before is of another day than assets a year before)": {
+          "name_months": 26,
+          "first": [
+            "2018-09 SYNA",
+            "2018-10 SYNA",
+            "2018-11 SYNA",
+            "2020-07 CIEN"
+          ]
+        }
+      }
+    }
+  },
+  "the_rules": {
+    "1_no_figure_too_old_too_new_or_public_later": true,
+    "2_no_stand_in_in_a_value": true,
+    "3_every_before_355_to_373_days_earlier": true
+  }
+}

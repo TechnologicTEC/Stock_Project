@@ -1,0 +1,143 @@
+{
+  "index": "sp400",
+  "months": [
+    "2016-01",
+    "2024-05",
+    101
+  ],
+  "no_return_read": true,
+  "names_with_no_code": {
+    "CADE": {
+      "member_months": 101,
+      "months_with_filings_named": 101,
+      "rows_of_figures_in_the_table": 0,
+      "name_months_with_a_value": 0
+    },
+    "OZK": {
+      "member_months": 101,
+      "months_with_filings_named": 101,
+      "rows_of_figures_in_the_table": 0,
+      "name_months_with_a_value": 0
+    }
+  },
+  "very_large_values": {
+    "WS02-NOA": {
+      "over": 5.0,
+      "name_months": 9,
+      "names": {
+        "AM": {
+          "months": [
+            "2019-10",
+            "2020-04",
+            3
+          ],
+          "lowest": -164.71026187576126,
+          "highest": -126.49466512944136,
+          "assets_it_was_divided_by": [
+            39408000.0,
+            47705000.0
+          ]
+        },
+        "ARRS": {
+          "months": [
+            "2016-12",
+            "2017-03",
+            4
+          ],
+          "lowest": -315.0027250018924,
+          "highest": -315.0027250018924,
+          "assets_it_was_divided_by": [
+            13211000.0
+          ]
+        },
+        "LOGM": {
+          "months": [
+            "2017-06",
+            "2017-07",
+            2
+          ],
+          "lowest": -5.90553758229585,
+          "highest": -5.90553758229585,
+          "assets_it_was_divided_by": [
+            476634000.0
+          ]
+        }
+      }
+    },
+    "WS02-GPA": {
+      "over": 3.0,
+      "name_months": 1,
+      "names": {
+        "HRC": {
+          "months": [
+            "2021-12",
+            "2021-12",
+            1
+          ],
+          "lowest": 317677.18189274066,
+          "highest": 317677.18189274066,
+          "assets_it_was_divided_by": [
+            4999.1
+          ]
+        }
+      }
+    },
+    "WS02-CFOA": {
+      "over": 2.0,
+      "name_months": 1,
+      "names": {
+        "HRC": {
+          "months": [
+            "2021-12",
+            "2021-12",
+            1
+          ],
+          "lowest": 95237.14268568342,
+          "highest": 95237.14268568342,
+          "assets_it_was_divided_by": [
+            4999.1
+          ]
+        }
+      }
+    },
+    "WS02-DGPA": {
+      "over": 2.0,
+      "name_months": 1,
+      "names": {
+        "HRC": {
+          "months": [
+            "2021-12",
+            "2021-12",
+            1
+          ],
+          "lowest": 317676.8660998867,
+          "highest": 317676.8660998867,
+          "assets_it_was_divided_by": [
+            4999.1
+          ]
+        }
+      }
+    }
+  },
+  "two_balance_sheets": {
+    "name_months_with_assets_a_year_before": 30000,
+    "with_two_balance_sheets_of_different_values": 79,
+    "apart_by_over_1_percent": 32,
+    "apart_by_over_5_percent": 15,
+    "the_middle_one_apart_by": 0.0019692090583616683
+  },
+  "exactly_nil": {
+    "values": {
+      "WS02-NOA": 0,
+      "WS02-PACC": 2,
+      "WS02-CFOA": 0,
+      "WS02-GPA": 0,
+      "WS02-ACCR": 4,
+      "WS02-DGPA": 0,
+      "WS02-INVCH": 22
+    },
+    "name_months_with_a_net_income_of_nil": {
+      "JWN": 3
+    }
+  }
+}

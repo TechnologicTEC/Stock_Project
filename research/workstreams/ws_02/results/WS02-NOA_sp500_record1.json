@@ -1,0 +1,20 @@
+{
+  "what_it_is": "the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it (the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")",
+  "entry": "WS02-NOA",
+  "index": "sp500",
+  "run": 1,
+  "commit": "fb4960267c76e141e69651946df0848027e3470d",
+  "registered": {
+    "id": "WS02-NOA",
+    "file": "ws_02.yaml",
+    "block": "questions",
+    "status": "pre-registered",
+    "tier": "A",
+    "predicted_sign": 1,
+    "noise_seed": 2000002,
+    "harness_check": false,
+    "commit": "fb4960267c76e141e69651946df0848027e3470d"
+  },
+  "report": "research/workstreams/ws_02/results/WS02-NOA_sp500.json",
+  "started_utc": "2026-12-24T20:01:08+00:00"
+}

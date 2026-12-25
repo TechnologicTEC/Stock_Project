@@ -1,0 +1,1713 @@
+{
+  "what_it_is": "WS-02's coverage on the tables of filed figures before and after the decisions of 24 Dec 2026, and what took the values lost",
+  "index": "sp400",
+  "commit": "e21ce1d7d1a13c09a2318e3129f88fb845ac3ec1",
+  "months": [
+    "2016-01",
+    "2024-05",
+    101
+  ],
+  "no_return_read": true,
+  "the_side_before_gives_part_2s_figures": {
+    "name_months_of_every_entry": true,
+    "coverage_by_year_of_the_seven": true,
+    "names_with_four": true
+  },
+  "coverage": {
+    "before": {
+      "member_months": 40400,
+      "not_financial": 30591,
+      "not_financial_by_year": {
+        "2016": 3639,
+        "2017": 3640,
+        "2018": 3616,
+        "2019": 3606,
+        "2020": 3581,
+        "2021": 3577,
+        "2022": 3663,
+        "2023": 3730,
+        "2024": 1539
+      },
+      "each": {
+        "WS02-GPA": {
+          "name_months": 20400,
+          "of_all_members": 50.5,
+          "of_those_not_financial": 66.7,
+          "names_in_the_middle_month": 202,
+          "by_year": {
+            "2016": {
+              "name_months": 2303,
+              "of_all_members": 48.0,
+              "of_those_not_financial": 63.3
+            },
+            "2017": {
+              "name_months": 2318,
+              "of_all_members": 48.3,
+              "of_those_not_financial": 63.7
+            },
+            "2018": {
+              "name_months": 2177,
+              "of_all_members": 45.4,
+              "of_those_not_financial": 60.2
+            },
+            "2019": {
+              "name_months": 2260,
+              "of_all_members": 47.1,
+              "of_those_not_financial": 62.7
+            },
+            "2020": {
+              "name_months": 2456,
+              "of_all_members": 51.2,
+              "of_those_not_financial": 68.6
+            },
+            "2021": {
+              "name_months": 2516,
+              "of_all_members": 52.4,
+              "of_those_not_financial": 70.3
+            },
+            "2022": {
+              "name_months": 2599,
+              "of_all_members": 54.1,
+              "of_those_not_financial": 71.0
+            },
+            "2023": {
+              "name_months": 2659,
+              "of_all_members": 55.4,
+              "of_those_not_financial": 71.3
+            },
+            "2024": {
+              "name_months": 1112,
+              "of_all_members": 55.6,
+              "of_those_not_financial": 72.3
+            }
+          }
+        },
+        "WS02-NOA": {
+          "name_months": 25849,
+          "of_all_members": 64.0,
+          "of_those_not_financial": 84.5,
+          "names_in_the_middle_month": 259,
+          "by_year": {
+            "2016": {
+              "name_months": 3004,
+              "of_all_members": 62.6,
+              "of_those_not_financial": 82.6
+            },
+            "2017": {
+              "name_months": 2896,
+              "of_all_members": 60.3,
+              "of_those_not_financial": 79.6
+            },
+            "2018": {
+              "name_months": 2804,
+              "of_all_members": 58.4,
+              "of_those_not_financial": 77.5
+            },
+            "2019": {
+              "name_months": 2997,
+              "of_all_members": 62.4,
+              "of_those_not_financial": 83.1
+            },
+            "2020": {
+              "name_months": 3151,
+              "of_all_members": 65.6,
+              "of_those_not_financial": 88.0
+            },
+            "2021": {
+              "name_months": 3102,
+              "of_all_members": 64.6,
+              "of_those_not_financial": 86.7
+            },
+            "2022": {
+              "name_months": 3207,
+              "of_all_members": 66.8,
+              "of_those_not_financial": 87.6
+            },
+            "2023": {
+              "name_months": 3291,
+              "of_all_members": 68.6,
+              "of_those_not_financial": 88.2
+            },
+            "2024": {
+              "name_months": 1397,
+              "of_all_members": 69.8,
+              "of_those_not_financial": 90.8
+            }
+          }
+        },
+        "WS02-INVCH": {
+          "name_months": 21240,
+          "of_all_members": 52.6,
+          "of_those_not_financial": 69.4,
+          "names_in_the_middle_month": 210,
+          "by_year": {
+            "2016": {
+              "name_months": 2540,
+              "of_all_members": 52.9,
+              "of_those_not_financial": 69.8
+            },
+            "2017": {
+              "name_months": 2524,
+              "of_all_members": 52.6,
+              "of_those_not_financial": 69.3
+            },
+            "2018": {
+              "name_months": 2514,
+              "of_all_members": 52.4,
+              "of_those_not_financial": 69.5
+            },
+            "2019": {
+              "name_months": 2500,
+              "of_all_members": 52.1,
+              "of_those_not_financial": 69.3
+            },
+            "2020": {
+              "name_months": 2474,
+              "of_all_members": 51.5,
+              "of_those_not_financial": 69.1
+            },
+            "2021": {
+              "name_months": 2467,
+              "of_all_members": 51.4,
+              "of_those_not_financial": 69.0
+            },
+            "2022": {
+              "name_months": 2569,
+              "of_all_members": 53.5,
+              "of_those_not_financial": 70.1
+            },
+            "2023": {
+              "name_months": 2591,
+              "of_all_members": 54.0,
+              "of_those_not_financial": 69.5
+            },
+            "2024": {
+              "name_months": 1061,
+              "of_all_members": 53.0,
+              "of_those_not_financial": 68.9
+            }
+          }
+        },
+        "WS02-PACC": {
+          "name_months": 27629,
+          "of_all_members": 68.4,
+          "of_those_not_financial": 90.3,
+          "names_in_the_middle_month": 277,
+          "by_year": {
+            "2016": {
+              "name_months": 3214,
+              "of_all_members": 67.0,
+              "of_those_not_financial": 88.3
+            },
+            "2017": {
+              "name_months": 3058,
+              "of_all_members": 63.7,
+              "of_those_not_financial": 84.0
+            },
+            "2018": {
+              "name_months": 2931,
+              "of_all_members": 61.1,
+              "of_those_not_financial": 81.1
+            },
+            "2019": {
+              "name_months": 3188,
+              "of_all_members": 66.4,
+              "of_those_not_financial": 88.4
+            },
+            "2020": {
+              "name_months": 3419,
+              "of_all_members": 71.2,
+              "of_those_not_financial": 95.5
+            },
+            "2021": {
+              "name_months": 3341,
+              "of_all_members": 69.6,
+              "of_those_not_financial": 93.4
+            },
+            "2022": {
+              "name_months": 3449,
+              "of_all_members": 71.9,
+              "of_those_not_financial": 94.2
+            },
+            "2023": {
+              "name_months": 3548,
+              "of_all_members": 73.9,
+              "of_those_not_financial": 95.1
+            },
+            "2024": {
+              "name_months": 1481,
+              "of_all_members": 74.0,
+              "of_those_not_financial": 96.2
+            }
+          }
+        },
+        "WS02-ACCR": {
+          "name_months": 17721,
+          "of_all_members": 43.9,
+          "of_those_not_financial": 57.9,
+          "names_in_the_middle_month": 174,
+          "by_year": {
+            "2016": {
+              "name_months": 2040,
+              "of_all_members": 42.5,
+              "of_those_not_financial": 56.1
+            },
+            "2017": {
+              "name_months": 2051,
+              "of_all_members": 42.7,
+              "of_those_not_financial": 56.3
+            },
+            "2018": {
+              "name_months": 1938,
+              "of_all_members": 40.4,
+              "of_those_not_financial": 53.6
+            },
+            "2019": {
+              "name_months": 2073,
+              "of_all_members": 43.2,
+              "of_those_not_financial": 57.5
+            },
+            "2020": {
+              "name_months": 2165,
+              "of_all_members": 45.1,
+              "of_those_not_financial": 60.5
+            },
+            "2021": {
+              "name_months": 2070,
+              "of_all_members": 43.1,
+              "of_those_not_financial": 57.9
+            },
+            "2022": {
+              "name_months": 2162,
+              "of_all_members": 45.0,
+              "of_those_not_financial": 59.0
+            },
+            "2023": {
+              "name_months": 2226,
+              "of_all_members": 46.4,
+              "of_those_not_financial": 59.7
+            },
+            "2024": {
+              "name_months": 996,
+              "of_all_members": 49.8,
+              "of_those_not_financial": 64.7
+            }
+          }
+        },
+        "WS02-CFOA": {
+          "name_months": 28242,
+          "of_all_members": 69.9,
+          "of_those_not_financial": 92.3,
+          "names_in_the_middle_month": 283,
+          "by_year": {
+            "2016": {
+              "name_months": 3292,
+              "of_all_members": 68.6,
+              "of_those_not_financial": 90.5
+            },
+            "2017": {
+              "name_months": 3129,
+              "of_all_members": 65.2,
+              "of_those_not_financial": 86.0
+            },
+            "2018": {
+              "name_months": 3040,
+              "of_all_members": 63.3,
+              "of_those_not_financial": 84.1
+            },
+            "2019": {
+              "name_months": 3261,
+              "of_all_members": 67.9,
+              "of_those_not_financial": 90.4
+            },
+            "2020": {
+              "name_months": 3477,
+              "of_all_members": 72.4,
+              "of_those_not_financial": 97.1
+            },
+            "2021": {
+              "name_months": 3443,
+              "of_all_members": 71.7,
+              "of_those_not_financial": 96.3
+            },
+            "2022": {
+              "name_months": 3502,
+              "of_all_members": 73.0,
+              "of_those_not_financial": 95.6
+            },
+            "2023": {
+              "name_months": 3604,
+              "of_all_members": 75.1,
+              "of_those_not_financial": 96.6
+            },
+            "2024": {
+              "name_months": 1494,
+              "of_all_members": 74.7,
+              "of_those_not_financial": 97.1
+            }
+          }
+        },
+        "WS02-DGPA": {
+          "name_months": 19600,
+          "of_all_members": 48.5,
+          "of_those_not_financial": 64.1,
+          "names_in_the_middle_month": 194,
+          "by_year": {
+            "2016": {
+              "name_months": 2233,
+              "of_all_members": 46.5,
+              "of_those_not_financial": 61.4
+            },
+            "2017": {
+              "name_months": 2226,
+              "of_all_members": 46.4,
+              "of_those_not_financial": 61.2
+            },
+            "2018": {
+              "name_months": 2142,
+              "of_all_members": 44.6,
+              "of_those_not_financial": 59.2
+            },
+            "2019": {
+              "name_months": 2102,
+              "of_all_members": 43.8,
+              "of_those_not_financial": 58.3
+            },
+            "2020": {
+              "name_months": 2351,
+              "of_all_members": 49.0,
+              "of_those_not_financial": 65.7
+            },
+            "2021": {
+              "name_months": 2404,
+              "of_all_members": 50.1,
+              "of_those_not_financial": 67.2
+            },
+            "2022": {
+              "name_months": 2505,
+              "of_all_members": 52.2,
+              "of_those_not_financial": 68.4
+            },
+            "2023": {
+              "name_months": 2554,
+              "of_all_members": 53.2,
+              "of_those_not_financial": 68.5
+            },
+            "2024": {
+              "name_months": 1083,
+              "of_all_members": 54.1,
+              "of_those_not_financial": 70.4
+            }
+          }
+        },
+        "WS02-ALL": {
+          "name_months": 25945,
+          "of_all_members": 64.2,
+          "of_those_not_financial": 84.8,
+          "names_in_the_middle_month": 261,
+          "by_year": {
+            "2016": {
+              "name_months": 3005,
+              "of_all_members": 62.6,
+              "of_those_not_financial": 82.6
+            },
+            "2017": {
+              "name_months": 2859,
+              "of_all_members": 59.6,
+              "of_those_not_financial": 78.5
+            },
+            "2018": {
+              "name_months": 2751,
+              "of_all_members": 57.3,
+              "of_those_not_financial": 76.1
+            },
+            "2019": {
+              "name_months": 2945,
+              "of_all_members": 61.4,
+              "of_those_not_financial": 81.7
+            },
+            "2020": {
+              "name_months": 3172,
+              "of_all_members": 66.1,
+              "of_those_not_financial": 88.6
+            },
+            "2021": {
+              "name_months": 3174,
+              "of_all_members": 66.1,
+              "of_those_not_financial": 88.7
+            },
+            "2022": {
+              "name_months": 3285,
+              "of_all_members": 68.4,
+              "of_those_not_financial": 89.7
+            },
+            "2023": {
+              "name_months": 3358,
+              "of_all_members": 70.0,
+              "of_those_not_financial": 90.0
+            },
+            "2024": {
+              "name_months": 1396,
+              "of_all_members": 69.8,
+              "of_those_not_financial": 90.7
+            }
+          }
+        }
+      }
+    },
+    "after": {
+      "member_months": 40400,
+      "not_financial": 30591,
+      "not_financial_by_year": {
+        "2016": 3639,
+        "2017": 3640,
+        "2018": 3616,
+        "2019": 3606,
+        "2020": 3581,
+        "2021": 3577,
+        "2022": 3663,
+        "2023": 3730,
+        "2024": 1539
+      },
+      "each": {
+        "WS02-GPA": {
+          "name_months": 20400,
+          "of_all_members": 50.5,
+          "of_those_not_financial": 66.7,
+          "names_in_the_middle_month": 202,
+          "by_year": {
+            "2016": {
+              "name_months": 2303,
+              "of_all_members": 48.0,
+              "of_those_not_financial": 63.3
+            },
+            "2017": {
+              "name_months": 2318,
+              "of_all_members": 48.3,
+              "of_those_not_financial": 63.7
+            },
+            "2018": {
+              "name_months": 2177,
+              "of_all_members": 45.4,
+              "of_those_not_financial": 60.2
+            },
+            "2019": {
+              "name_months": 2260,
+              "of_all_members": 47.1,
+              "of_those_not_financial": 62.7
+            },
+            "2020": {
+              "name_months": 2456,
+              "of_all_members": 51.2,
+              "of_those_not_financial": 68.6
+            },
+            "2021": {
+              "name_months": 2516,
+              "of_all_members": 52.4,
+              "of_those_not_financial": 70.3
+            },
+            "2022": {
+              "name_months": 2599,
+              "of_all_members": 54.1,
+              "of_those_not_financial": 71.0
+            },
+            "2023": {
+              "name_months": 2659,
+              "of_all_members": 55.4,
+              "of_those_not_financial": 71.3
+            },
+            "2024": {
+              "name_months": 1112,
+              "of_all_members": 55.6,
+              "of_those_not_financial": 72.3
+            }
+          }
+        },
+        "WS02-NOA": {
+          "name_months": 21731,
+          "of_all_members": 53.8,
+          "of_those_not_financial": 71.0,
+          "names_in_the_middle_month": 216,
+          "by_year": {
+            "2016": {
+              "name_months": 2411,
+              "of_all_members": 50.2,
+              "of_those_not_financial": 66.3
+            },
+            "2017": {
+              "name_months": 2367,
+              "of_all_members": 49.3,
+              "of_those_not_financial": 65.0
+            },
+            "2018": {
+              "name_months": 2272,
+              "of_all_members": 47.3,
+              "of_those_not_financial": 62.8
+            },
+            "2019": {
+              "name_months": 2473,
+              "of_all_members": 51.5,
+              "of_those_not_financial": 68.6
+            },
+            "2020": {
+              "name_months": 2670,
+              "of_all_members": 55.6,
+              "of_those_not_financial": 74.6
+            },
+            "2021": {
+              "name_months": 2665,
+              "of_all_members": 55.5,
+              "of_those_not_financial": 74.5
+            },
+            "2022": {
+              "name_months": 2791,
+              "of_all_members": 58.1,
+              "of_those_not_financial": 76.2
+            },
+            "2023": {
+              "name_months": 2888,
+              "of_all_members": 60.2,
+              "of_those_not_financial": 77.4
+            },
+            "2024": {
+              "name_months": 1194,
+              "of_all_members": 59.7,
+              "of_those_not_financial": 77.6
+            }
+          }
+        },
+        "WS02-INVCH": {
+          "name_months": 21052,
+          "of_all_members": 52.1,
+          "of_those_not_financial": 68.8,
+          "names_in_the_middle_month": 208,
+          "by_year": {
+            "2016": {
+              "name_months": 2525,
+              "of_all_members": 52.6,
+              "of_those_not_financial": 69.4
+            },
+            "2017": {
+              "name_months": 2504,
+              "of_all_members": 52.2,
+              "of_those_not_financial": 68.8
+            },
+            "2018": {
+              "name_months": 2485,
+              "of_all_members": 51.8,
+              "of_those_not_financial": 68.7
+            },
+            "2019": {
+              "name_months": 2473,
+              "of_all_members": 51.5,
+              "of_those_not_financial": 68.6
+            },
+            "2020": {
+              "name_months": 2446,
+              "of_all_members": 51.0,
+              "of_those_not_financial": 68.3
+            },
+            "2021": {
+              "name_months": 2456,
+              "of_all_members": 51.2,
+              "of_those_not_financial": 68.7
+            },
+            "2022": {
+              "name_months": 2546,
+              "of_all_members": 53.0,
+              "of_those_not_financial": 69.5
+            },
+            "2023": {
+              "name_months": 2569,
+              "of_all_members": 53.5,
+              "of_those_not_financial": 68.9
+            },
+            "2024": {
+              "name_months": 1048,
+              "of_all_members": 52.4,
+              "of_those_not_financial": 68.1
+            }
+          }
+        },
+        "WS02-PACC": {
+          "name_months": 27627,
+          "of_all_members": 68.4,
+          "of_those_not_financial": 90.3,
+          "names_in_the_middle_month": 277,
+          "by_year": {
+            "2016": {
+              "name_months": 3214,
+              "of_all_members": 67.0,
+              "of_those_not_financial": 88.3
+            },
+            "2017": {
+              "name_months": 3056,
+              "of_all_members": 63.7,
+              "of_those_not_financial": 84.0
+            },
+            "2018": {
+              "name_months": 2931,
+              "of_all_members": 61.1,
+              "of_those_not_financial": 81.1
+            },
+            "2019": {
+              "name_months": 3188,
+              "of_all_members": 66.4,
+              "of_those_not_financial": 88.4
+            },
+            "2020": {
+              "name_months": 3419,
+              "of_all_members": 71.2,
+              "of_those_not_financial": 95.5
+            },
+            "2021": {
+              "name_months": 3341,
+              "of_all_members": 69.6,
+              "of_those_not_financial": 93.4
+            },
+            "2022": {
+              "name_months": 3449,
+              "of_all_members": 71.9,
+              "of_those_not_financial": 94.2
+            },
+            "2023": {
+              "name_months": 3548,
+              "of_all_members": 73.9,
+              "of_those_not_financial": 95.1
+            },
+            "2024": {
+              "name_months": 1481,
+              "of_all_members": 74.0,
+              "of_those_not_financial": 96.2
+            }
+          }
+        },
+        "WS02-ACCR": {
+          "name_months": 13200,
+          "of_all_members": 32.7,
+          "of_those_not_financial": 43.1,
+          "names_in_the_middle_month": 129,
+          "by_year": {
+            "2016": {
+              "name_months": 1458,
+              "of_all_members": 30.4,
+              "of_those_not_financial": 40.1
+            },
+            "2017": {
+              "name_months": 1475,
+              "of_all_members": 30.7,
+              "of_those_not_financial": 40.5
+            },
+            "2018": {
+              "name_months": 1400,
+              "of_all_members": 29.2,
+              "of_those_not_financial": 38.7
+            },
+            "2019": {
+              "name_months": 1539,
+              "of_all_members": 32.1,
+              "of_those_not_financial": 42.7
+            },
+            "2020": {
+              "name_months": 1601,
+              "of_all_members": 33.4,
+              "of_those_not_financial": 44.7
+            },
+            "2021": {
+              "name_months": 1521,
+              "of_all_members": 31.7,
+              "of_those_not_financial": 42.5
+            },
+            "2022": {
+              "name_months": 1656,
+              "of_all_members": 34.5,
+              "of_those_not_financial": 45.2
+            },
+            "2023": {
+              "name_months": 1748,
+              "of_all_members": 36.4,
+              "of_those_not_financial": 46.9
+            },
+            "2024": {
+              "name_months": 802,
+              "of_all_members": 40.1,
+              "of_those_not_financial": 52.1
+            }
+          }
+        },
+        "WS02-CFOA": {
+          "name_months": 28240,
+          "of_all_members": 69.9,
+          "of_those_not_financial": 92.3,
+          "names_in_the_middle_month": 283,
+          "by_year": {
+            "2016": {
+              "name_months": 3292,
+              "of_all_members": 68.6,
+              "of_those_not_financial": 90.5
+            },
+            "2017": {
+              "name_months": 3127,
+              "of_all_members": 65.1,
+              "of_those_not_financial": 85.9
+            },
+            "2018": {
+              "name_months": 3040,
+              "of_all_members": 63.3,
+              "of_those_not_financial": 84.1
+            },
+            "2019": {
+              "name_months": 3261,
+              "of_all_members": 67.9,
+              "of_those_not_financial": 90.4
+            },
+            "2020": {
+              "name_months": 3477,
+              "of_all_members": 72.4,
+              "of_those_not_financial": 97.1
+            },
+            "2021": {
+              "name_months": 3443,
+              "of_all_members": 71.7,
+              "of_those_not_financial": 96.3
+            },
+            "2022": {
+              "name_months": 3502,
+              "of_all_members": 73.0,
+              "of_those_not_financial": 95.6
+            },
+            "2023": {
+              "name_months": 3604,
+              "of_all_members": 75.1,
+              "of_those_not_financial": 96.6
+            },
+            "2024": {
+              "name_months": 1494,
+              "of_all_members": 74.7,
+              "of_those_not_financial": 97.1
+            }
+          }
+        },
+        "WS02-DGPA": {
+          "name_months": 19360,
+          "of_all_members": 47.9,
+          "of_those_not_financial": 63.3,
+          "names_in_the_middle_month": 191,
+          "by_year": {
+            "2016": {
+              "name_months": 2214,
+              "of_all_members": 46.1,
+              "of_those_not_financial": 60.8
+            },
+            "2017": {
+              "name_months": 2204,
+              "of_all_members": 45.9,
+              "of_those_not_financial": 60.5
+            },
+            "2018": {
+              "name_months": 2110,
+              "of_all_members": 44.0,
+              "of_those_not_financial": 58.4
+            },
+            "2019": {
+              "name_months": 2060,
+              "of_all_members": 42.9,
+              "of_those_not_financial": 57.1
+            },
+            "2020": {
+              "name_months": 2313,
+              "of_all_members": 48.2,
+              "of_those_not_financial": 64.6
+            },
+            "2021": {
+              "name_months": 2370,
+              "of_all_members": 49.4,
+              "of_those_not_financial": 66.3
+            },
+            "2022": {
+              "name_months": 2474,
+              "of_all_members": 51.5,
+              "of_those_not_financial": 67.5
+            },
+            "2023": {
+              "name_months": 2541,
+              "of_all_members": 52.9,
+              "of_those_not_financial": 68.1
+            },
+            "2024": {
+              "name_months": 1074,
+              "of_all_members": 53.7,
+              "of_those_not_financial": 69.8
+            }
+          }
+        },
+        "WS02-ALL": {
+          "name_months": 24639,
+          "of_all_members": 61.0,
+          "of_those_not_financial": 80.5,
+          "names_in_the_middle_month": 246,
+          "by_year": {
+            "2016": {
+              "name_months": 2828,
+              "of_all_members": 58.9,
+              "of_those_not_financial": 77.7
+            },
+            "2017": {
+              "name_months": 2692,
+              "of_all_members": 56.1,
+              "of_those_not_financial": 74.0
+            },
+            "2018": {
+              "name_months": 2556,
+              "of_all_members": 53.2,
+              "of_those_not_financial": 70.7
+            },
+            "2019": {
+              "name_months": 2800,
+              "of_all_members": 58.3,
+              "of_those_not_financial": 77.6
+            },
+            "2020": {
+              "name_months": 3032,
+              "of_all_members": 63.2,
+              "of_those_not_financial": 84.7
+            },
+            "2021": {
+              "name_months": 3039,
+              "of_all_members": 63.3,
+              "of_those_not_financial": 85.0
+            },
+            "2022": {
+              "name_months": 3142,
+              "of_all_members": 65.5,
+              "of_those_not_financial": 85.8
+            },
+            "2023": {
+              "name_months": 3226,
+              "of_all_members": 67.2,
+              "of_those_not_financial": 86.5
+            },
+            "2024": {
+              "name_months": 1324,
+              "of_all_members": 66.2,
+              "of_those_not_financial": 86.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "names_with_four": {
+    "before": {
+      "window": {
+        "months": 101,
+        "members_a_month": 400.0,
+        "not_financial_a_month": 302.9,
+        "with_four_a_month": 256.9,
+        "fewest_in_a_month": 214,
+        "with_four_pct_of_all_members": 64.2,
+        "with_four_pct_of_those_not_financial": 84.8,
+        "how_many_of_the_seven_pct_of_those_not_financial": {
+          "0": 2.9,
+          "1": 1.5,
+          "2": 2.5,
+          "3": 8.3,
+          "4": 13.5,
+          "5": 17.2,
+          "6": 24.9,
+          "7": 29.2
+        }
+      },
+      "by_year": {
+        "2016": {
+          "months": 12,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 303.2,
+          "with_four_a_month": 250.4,
+          "fewest_in_a_month": 239,
+          "with_four_pct_of_all_members": 62.6,
+          "with_four_pct_of_those_not_financial": 82.6,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 4.3,
+            "1": 1.1,
+            "2": 3.2,
+            "3": 8.7,
+            "4": 14.1,
+            "5": 16.5,
+            "6": 24.8,
+            "7": 27.2
+          }
+        },
+        "2017": {
+          "months": 12,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 303.3,
+          "with_four_a_month": 238.2,
+          "fewest_in_a_month": 223,
+          "with_four_pct_of_all_members": 59.6,
+          "with_four_pct_of_those_not_financial": 78.5,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 4.2,
+            "1": 2.5,
+            "2": 3.5,
+            "3": 11.2,
+            "4": 14.2,
+            "5": 14.9,
+            "6": 20.5,
+            "7": 28.9
+          }
+        },
+        "2018": {
+          "months": 12,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 301.3,
+          "with_four_a_month": 229.2,
+          "fewest_in_a_month": 214,
+          "with_four_pct_of_all_members": 57.3,
+          "with_four_pct_of_those_not_financial": 76.1,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 4.3,
+            "1": 3.4,
+            "2": 3.5,
+            "3": 12.8,
+            "4": 14.9,
+            "5": 15.2,
+            "6": 20.8,
+            "7": 25.1
+          }
+        },
+        "2019": {
+          "months": 12,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 300.5,
+          "with_four_a_month": 245.4,
+          "fewest_in_a_month": 218,
+          "with_four_pct_of_all_members": 61.4,
+          "with_four_pct_of_those_not_financial": 81.7,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 2.9,
+            "1": 1.6,
+            "2": 3.2,
+            "3": 10.6,
+            "4": 15.0,
+            "5": 17.4,
+            "6": 21.8,
+            "7": 27.4
+          }
+        },
+        "2020": {
+          "months": 12,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 298.4,
+          "with_four_a_month": 264.3,
+          "fewest_in_a_month": 252,
+          "with_four_pct_of_all_members": 66.1,
+          "with_four_pct_of_those_not_financial": 88.6,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 1.1,
+            "1": 0.9,
+            "2": 2.6,
+            "3": 6.8,
+            "4": 13.6,
+            "5": 17.1,
+            "6": 27.2,
+            "7": 30.7
+          }
+        },
+        "2021": {
+          "months": 12,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 298.1,
+          "with_four_a_month": 264.5,
+          "fewest_in_a_month": 258,
+          "with_four_pct_of_all_members": 66.1,
+          "with_four_pct_of_those_not_financial": 88.7,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 2.0,
+            "1": 1.0,
+            "2": 2.3,
+            "3": 6.0,
+            "4": 12.5,
+            "5": 19.1,
+            "6": 28.4,
+            "7": 28.8
+          }
+        },
+        "2022": {
+          "months": 12,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 305.2,
+          "with_four_a_month": 273.8,
+          "fewest_in_a_month": 267,
+          "with_four_pct_of_all_members": 68.4,
+          "with_four_pct_of_those_not_financial": 89.7,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 2.4,
+            "1": 1.1,
+            "2": 1.4,
+            "3": 5.4,
+            "4": 12.3,
+            "5": 18.8,
+            "6": 27.7,
+            "7": 30.9
+          }
+        },
+        "2023": {
+          "months": 12,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 310.8,
+          "with_four_a_month": 279.8,
+          "fewest_in_a_month": 272,
+          "with_four_pct_of_all_members": 70.0,
+          "with_four_pct_of_those_not_financial": 90.0,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 2.3,
+            "1": 0.6,
+            "2": 1.4,
+            "3": 5.7,
+            "4": 12.4,
+            "5": 18.5,
+            "6": 27.7,
+            "7": 31.5
+          }
+        },
+        "2024": {
+          "months": 5,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 307.8,
+          "with_four_a_month": 279.2,
+          "fewest_in_a_month": 271,
+          "with_four_pct_of_all_members": 69.8,
+          "with_four_pct_of_those_not_financial": 90.7,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 1.4,
+            "1": 0.4,
+            "2": 0.9,
+            "3": 6.6,
+            "4": 12.1,
+            "5": 17.2,
+            "6": 25.8,
+            "7": 35.6
+          }
+        }
+      }
+    },
+    "after": {
+      "window": {
+        "months": 101,
+        "members_a_month": 400.0,
+        "not_financial_a_month": 302.9,
+        "with_four_a_month": 244.0,
+        "fewest_in_a_month": 198,
+        "with_four_pct_of_all_members": 61.0,
+        "with_four_pct_of_those_not_financial": 80.5,
+        "how_many_of_the_seven_pct_of_those_not_financial": {
+          "0": 2.9,
+          "1": 1.5,
+          "2": 4.5,
+          "3": 10.5,
+          "4": 15.6,
+          "5": 19.9,
+          "6": 24.0,
+          "7": 21.1
+        }
+      },
+      "by_year": {
+        "2016": {
+          "months": 12,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 303.2,
+          "with_four_a_month": 235.7,
+          "fewest_in_a_month": 225,
+          "with_four_pct_of_all_members": 58.9,
+          "with_four_pct_of_those_not_financial": 77.7,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 4.4,
+            "1": 1.1,
+            "2": 6.3,
+            "3": 10.5,
+            "4": 15.5,
+            "5": 20.6,
+            "6": 22.9,
+            "7": 18.7
+          }
+        },
+        "2017": {
+          "months": 12,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 303.3,
+          "with_four_a_month": 224.3,
+          "fewest_in_a_month": 210,
+          "with_four_pct_of_all_members": 56.1,
+          "with_four_pct_of_those_not_financial": 74.0,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 4.3,
+            "1": 2.6,
+            "2": 6.4,
+            "3": 12.8,
+            "4": 15.2,
+            "5": 19.0,
+            "6": 19.5,
+            "7": 20.3
+          }
+        },
+        "2018": {
+          "months": 12,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 301.3,
+          "with_four_a_month": 213.0,
+          "fewest_in_a_month": 198,
+          "with_four_pct_of_all_members": 53.2,
+          "with_four_pct_of_those_not_financial": 70.7,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 4.3,
+            "1": 3.6,
+            "2": 6.2,
+            "3": 15.3,
+            "4": 16.2,
+            "5": 17.4,
+            "6": 19.2,
+            "7": 17.8
+          }
+        },
+        "2019": {
+          "months": 12,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 300.5,
+          "with_four_a_month": 233.3,
+          "fewest_in_a_month": 204,
+          "with_four_pct_of_all_members": 58.3,
+          "with_four_pct_of_those_not_financial": 77.6,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 2.9,
+            "1": 1.6,
+            "2": 5.6,
+            "3": 12.1,
+            "4": 17.9,
+            "5": 19.9,
+            "6": 20.7,
+            "7": 19.1
+          }
+        },
+        "2020": {
+          "months": 12,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 298.4,
+          "with_four_a_month": 252.7,
+          "fewest_in_a_month": 242,
+          "with_four_pct_of_all_members": 63.2,
+          "with_four_pct_of_those_not_financial": 84.7,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 1.1,
+            "1": 0.9,
+            "2": 4.2,
+            "3": 9.1,
+            "4": 16.3,
+            "5": 20.3,
+            "6": 26.5,
+            "7": 21.6
+          }
+        },
+        "2021": {
+          "months": 12,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 298.1,
+          "with_four_a_month": 253.2,
+          "fewest_in_a_month": 246,
+          "with_four_pct_of_all_members": 63.3,
+          "with_four_pct_of_those_not_financial": 85.0,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 2.0,
+            "1": 1.0,
+            "2": 2.7,
+            "3": 9.3,
+            "4": 15.3,
+            "5": 22.1,
+            "6": 27.0,
+            "7": 20.6
+          }
+        },
+        "2022": {
+          "months": 12,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 305.2,
+          "with_four_a_month": 261.8,
+          "fewest_in_a_month": 254,
+          "with_four_pct_of_all_members": 65.5,
+          "with_four_pct_of_those_not_financial": 85.8,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 2.4,
+            "1": 1.1,
+            "2": 2.5,
+            "3": 8.2,
+            "4": 14.6,
+            "5": 20.0,
+            "6": 28.3,
+            "7": 22.9
+          }
+        },
+        "2023": {
+          "months": 12,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 310.8,
+          "with_four_a_month": 268.8,
+          "fewest_in_a_month": 259,
+          "with_four_pct_of_all_members": 67.2,
+          "with_four_pct_of_those_not_financial": 86.5,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 2.3,
+            "1": 0.6,
+            "2": 3.0,
+            "3": 7.7,
+            "4": 14.5,
+            "5": 19.9,
+            "6": 27.4,
+            "7": 24.7
+          }
+        },
+        "2024": {
+          "months": 5,
+          "members_a_month": 400.0,
+          "not_financial_a_month": 307.8,
+          "with_four_a_month": 264.8,
+          "fewest_in_a_month": 258,
+          "with_four_pct_of_all_members": 66.2,
+          "with_four_pct_of_those_not_financial": 86.0,
+          "how_many_of_the_seven_pct_of_those_not_financial": {
+            "0": 1.4,
+            "1": 0.4,
+            "2": 3.0,
+            "3": 9.2,
+            "4": 13.1,
+            "5": 19.6,
+            "6": 24.6,
+            "7": 28.8
+          }
+        }
+      }
+    }
+  },
+  "values": {
+    "WS02-GPA": {
+      "lost": 0,
+      "gained": 0,
+      "kept": 20400,
+      "kept_and_different": 0
+    },
+    "WS02-NOA": {
+      "lost": 4118,
+      "gained": 0,
+      "kept": 21731,
+      "kept_and_different": 0,
+      "kept_with_the_total_of_debt_in_place_of_a_zero": 3
+    },
+    "WS02-INVCH": {
+      "lost": 188,
+      "gained": 0,
+      "kept": 21052,
+      "kept_and_different": 0
+    },
+    "WS02-PACC": {
+      "lost": 2,
+      "gained": 0,
+      "kept": 27627,
+      "kept_and_different": 0
+    },
+    "WS02-ACCR": {
+      "lost": 4521,
+      "gained": 0,
+      "kept": 13200,
+      "kept_and_different": 0
+    },
+    "WS02-CFOA": {
+      "lost": 2,
+      "gained": 0,
+      "kept": 28240,
+      "kept_and_different": 0
+    },
+    "WS02-DGPA": {
+      "lost": 240,
+      "gained": 0,
+      "kept": 19360,
+      "kept_and_different": 0
+    },
+    "WS02-ALL": {
+      "lost": 1306,
+      "gained": 0,
+      "kept": 24639,
+      "kept_and_different": 24535
+    }
+  },
+  "what_took_the_lost_values": {
+    "WS02-NOA": {
+      "values_lost": 4118,
+      "companies": 205,
+      "by_lines_lost": {
+        "2": 274,
+        "1": 3829,
+        "3": 13,
+        "6": 2
+      },
+      "lost_by_year": {
+        "2016": 593,
+        "2017": 529,
+        "2018": 532,
+        "2019": 524,
+        "2020": 481,
+        "2021": 437,
+        "2022": 416,
+        "2023": 403,
+        "2024": 203
+      },
+      "lines": {
+        "assets": {
+          "values": 22,
+          "it_alone_took": 17,
+          "by_rule": {
+            "a year before filed again": 20,
+            "whose filings": 2
+          },
+          "held_back_each_once": {},
+          "held_back_by_each_rule_by_itself": {},
+          "the_second_kind_alone_by_tag": {}
+        },
+        "cash": {
+          "values": 2,
+          "it_alone_took": 0,
+          "by_rule": {
+            "whose filings": 2
+          },
+          "held_back_each_once": {},
+          "held_back_by_each_rule_by_itself": {},
+          "the_second_kind_alone_by_tag": {}
+        },
+        "equity": {
+          "values": 2,
+          "it_alone_took": 0,
+          "by_rule": {
+            "whose filings": 2
+          },
+          "held_back_each_once": {},
+          "held_back_by_each_rule_by_itself": {},
+          "the_second_kind_alone_by_tag": {}
+        },
+        "long_term_debt": {
+          "values": 2464,
+          "it_alone_took": 2208,
+          "by_rule": {
+            "held back": 2462,
+            "whose filings": 2
+          },
+          "held_back_each_once": {
+            "1 a tag that names the line": 1280,
+            "2 last year's balance": 68,
+            "3 an interest cost": 784,
+            "4 the second kind alone": 330
+          },
+          "held_back_by_each_rule_by_itself": {
+            "interest cost": 1853,
+            "another tag": 1782,
+            "another tag: one names the line": 1280,
+            "another tag: the second kind only": 502,
+            "last year's balance": 1243,
+            "last year's balance: the second kind only": 471
+          },
+          "the_second_kind_alone_by_tag": {
+            "LineOfCredit": 185,
+            "SeniorNotes": 99,
+            "LoansPayable": 91,
+            "SecuredDebt": 71,
+            "NotesAndLoansPayable": 67,
+            "NotesPayable": 55,
+            "NonRecourseDebt": 13,
+            "UnsecuredDebt": 8,
+            "LongTermDebt": 7,
+            "DebtInstrumentCarryingAmount": 5,
+            "DebtAndCapitalLeaseObligations": 2
+          }
+        },
+        "minority_interest": {
+          "values": 853,
+          "it_alone_took": 774,
+          "by_rule": {
+            "held back": 851,
+            "whose filings": 2
+          },
+          "held_back_each_once": {
+            "1 a tag that names the line": 335,
+            "2 last year's balance": 57,
+            "4 the second kind alone": 459
+          },
+          "held_back_by_each_rule_by_itself": {
+            "last year's balance": 644,
+            "another tag": 775,
+            "another tag: the second kind only": 440,
+            "last year's balance: the second kind only": 337,
+            "another tag: one names the line": 335
+          },
+          "the_second_kind_alone_by_tag": {
+            "RedeemableNoncontrollingInterestEquityCarryingAmount": 449,
+            "RedeemableNoncontrollingInterestEquityRedemptionValue": 57,
+            "RedeemableNoncontrollingInterestEquityPreferredCarryingAmount": 10
+          }
+        },
+        "short_term_investments": {
+          "values": 1085,
+          "it_alone_took": 830,
+          "by_rule": {
+            "held back": 1083,
+            "whose filings": 2
+          },
+          "held_back_each_once": {
+            "1 a tag that names the line": 903,
+            "2 last year's balance": 101,
+            "4 the second kind alone": 79
+          },
+          "held_back_by_each_rule_by_itself": {
+            "another tag": 978,
+            "another tag: the second kind only": 75,
+            "another tag: one names the line": 903,
+            "last year's balance": 743,
+            "last year's balance: the second kind only": 19
+          },
+          "the_second_kind_alone_by_tag": {
+            "TimeDepositsAtCarryingValue": 64,
+            "CertificatesOfDepositAtCarryingValue": 15
+          }
+        }
+      },
+      "rest_on_the_second_kind_alone": {
+        "values": 865,
+        "of_the_values_lost_pct": 21.0,
+        "companies": 46,
+        "by_year": {
+          "2016": 122,
+          "2017": 85,
+          "2018": 76,
+          "2019": 102,
+          "2020": 101,
+          "2021": 94,
+          "2022": 123,
+          "2023": 116,
+          "2024": 46
+        },
+        "by_lines": {
+          "minority_interest": 459,
+          "long_term_debt": 327,
+          "short_term_investments": 79
+        },
+        "with_a_debt_line_among_them": 327,
+        "debt_lines_only": 327
+      }
+    },
+    "WS02-ACCR": {
+      "values_lost": 4521,
+      "companies": 269,
+      "by_lines_lost": {
+        "1": 2344,
+        "2": 1949,
+        "3": 221,
+        "8": 2,
+        "5": 2,
+        "4": 3
+      },
+      "lost_by_year": {
+        "2016": 582,
+        "2017": 576,
+        "2018": 538,
+        "2019": 534,
+        "2020": 564,
+        "2021": 549,
+        "2022": 506,
+        "2023": 478,
+        "2024": 194
+      },
+      "lines": {
+        "assets": {
+          "values": 19,
+          "it_alone_took": 9,
+          "by_rule": {
+            "a year before filed again": 17,
+            "whose filings": 2
+          },
+          "held_back_each_once": {},
+          "held_back_by_each_rule_by_itself": {},
+          "the_second_kind_alone_by_tag": {}
+        },
+        "cash": {
+          "values": 100,
+          "it_alone_took": 51,
+          "by_rule": {
+            "a year before filed again": 98,
+            "whose filings": 2
+          },
+          "held_back_each_once": {},
+          "held_back_by_each_rule_by_itself": {},
+          "the_second_kind_alone_by_tag": {}
+        },
+        "current_assets": {
+          "values": 60,
+          "it_alone_took": 42,
+          "by_rule": {
+            "a year before filed again": 58,
+            "whose filings": 2
+          },
+          "held_back_each_once": {},
+          "held_back_by_each_rule_by_itself": {},
+          "the_second_kind_alone_by_tag": {}
+        },
+        "current_debt_all": {
+          "values": 23,
+          "it_alone_took": 17,
+          "by_rule": {
+            "a year before filed again": 23
+          },
+          "held_back_each_once": {},
+          "held_back_by_each_rule_by_itself": {},
+          "the_second_kind_alone_by_tag": {}
+        },
+        "current_liabilities": {
+          "values": 29,
+          "it_alone_took": 2,
+          "by_rule": {
+            "a year before filed again": 27,
+            "whose filings": 2
+          },
+          "held_back_each_once": {},
+          "held_back_by_each_rule_by_itself": {},
+          "the_second_kind_alone_by_tag": {}
+        },
+        "debt_due_in_a_year": {
+          "values": 2125,
+          "it_alone_took": 91,
+          "by_rule": {
+            "held back": 2058,
+            "a year before filed again": 65,
+            "whose filings": 2
+          },
+          "held_back_each_once": {
+            "1 a tag that names the line": 505,
+            "2 last year's balance": 114,
+            "3 an interest cost": 1043,
+            "4 the second kind alone": 396
+          },
+          "held_back_by_each_rule_by_itself": {
+            "interest cost": 1349,
+            "another tag": 991,
+            "another tag: one names the line": 505,
+            "last year's balance": 719,
+            "another tag: the second kind only": 486,
+            "last year's balance: the second kind only": 226
+          },
+          "the_second_kind_alone_by_tag": {
+            "LinesOfCreditCurrent": 168,
+            "BankOverdrafts": 119,
+            "ShortTermBankLoansAndNotesPayable": 46,
+            "ShortTermBorrowings": 24,
+            "NotesPayableRelatedPartiesClassifiedCurrent": 23,
+            "CommercialPaper": 19,
+            "DebtCurrent": 15,
+            "OtherShortTermBorrowings": 9
+          }
+        },
+        "depreciation": {
+          "values": 2,
+          "it_alone_took": 0,
+          "by_rule": {
+            "whose filings": 2
+          },
+          "held_back_each_once": {},
+          "held_back_by_each_rule_by_itself": {},
+          "the_second_kind_alone_by_tag": {}
+        },
+        "short_term_borrowings": {
+          "values": 3782,
+          "it_alone_took": 1654,
+          "by_rule": {
+            "held back": 3780,
+            "whose filings": 2
+          },
+          "held_back_each_once": {
+            "1 a tag that names the line": 1196,
+            "2 last year's balance": 89,
+            "3 an interest cost": 1290,
+            "4 the second kind alone": 1205
+          },
+          "held_back_by_each_rule_by_itself": {
+            "another tag": 2699,
+            "another tag: the second kind only": 1503,
+            "last year's balance": 1614,
+            "last year's balance: the second kind only": 934,
+            "interest cost": 1349,
+            "another tag: one names the line": 1196
+          },
+          "the_second_kind_alone_by_tag": {
+            "LinesOfCreditCurrent": 298,
+            "NotesPayableCurrent": 198,
+            "DebtCurrent": 165,
+            "NotesPayableToBankCurrent": 137,
+            "SecuredDebtCurrent": 122,
+            "NotesAndLoansPayableCurrent": 77,
+            "UnsecuredDebtCurrent": 75,
+            "OtherLongTermDebtCurrent": 68,
+            "OtherNotesPayableCurrent": 63,
+            "ConvertibleDebtCurrent": 60,
+            "LoansPayableCurrent": 54,
+            "ConvertibleNotesPayableCurrent": 48,
+            "NotesPayableRelatedPartiesClassifiedCurrent": 23,
+            "SeniorNotesCurrent": 19
+          }
+        },
+        "short_term_investments": {
+          "values": 803,
+          "it_alone_took": 478,
+          "by_rule": {
+            "held back": 798,
+            "whose filings": 2,
+            "a year before filed again": 3
+          },
+          "held_back_each_once": {
+            "1 a tag that names the line": 676,
+            "2 last year's balance": 70,
+            "4 the second kind alone": 52
+          },
+          "held_back_by_each_rule_by_itself": {
+            "another tag": 724,
+            "another tag: the second kind only": 48,
+            "another tag: one names the line": 676,
+            "last year's balance": 559,
+            "last year's balance: the second kind only": 15
+          },
+          "the_second_kind_alone_by_tag": {
+            "TimeDepositsAtCarryingValue": 37,
+            "CertificatesOfDepositAtCarryingValue": 15
+          }
+        }
+      },
+      "rest_on_the_second_kind_alone": {
+        "values": 962,
+        "of_the_values_lost_pct": 21.3,
+        "companies": 77,
+        "by_year": {
+          "2016": 93,
+          "2017": 88,
+          "2018": 79,
+          "2019": 103,
+          "2020": 136,
+          "2021": 143,
+          "2022": 134,
+          "2023": 140,
+          "2024": 46
+        },
+        "by_lines": {
+          "short_term_borrowings": 746,
+          "debt_due_in_a_year + short_term_borrowings": 167,
+          "short_term_investments": 44,
+          "debt_due_in_a_year": 5
+        },
+        "with_a_debt_line_among_them": 918,
+        "debt_lines_only": 918
+      }
+    }
+  }
+}

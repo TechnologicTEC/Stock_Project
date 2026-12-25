@@ -1,0 +1,20 @@
+{
+  "what_it_is": "the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it (the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")",
+  "entry": "WS02-CFOA",
+  "index": "sp400",
+  "run": 1,
+  "commit": "cf90a18c764189934e9dc6927e44a12666087949",
+  "registered": {
+    "id": "WS02-CFOA",
+    "file": "ws_02.yaml",
+    "block": "questions",
+    "status": "pre-registered",
+    "tier": "B",
+    "predicted_sign": 1,
+    "noise_seed": 2000006,
+    "harness_check": false,
+    "commit": "cf90a18c764189934e9dc6927e44a12666087949"
+  },
+  "report": "research/workstreams/ws_02/results/WS02-CFOA_sp400.json",
+  "started_utc": "2026-12-24T21:46:16+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "what_it_is": "the record of a new feature's run, written by the harness before any return is read; the feature's values are made before it (the owner, 20 Dec 2026, his ruling 2a on report 01c: \"A run that stops partway counts as a run.\")",
+  "entry": "WS02-DGPA",
+  "index": "sp400",
+  "run": 1,
+  "commit": "29e8629e1c4206f52260378c945c7f49360149fa",
+  "registered": {
+    "id": "WS02-DGPA",
+    "file": "ws_02.yaml",
+    "block": "questions",
+    "status": "pre-registered",
+    "tier": "B",
+    "predicted_sign": 1,
+    "noise_seed": 2000007,
+    "harness_check": false,
+    "commit": "29e8629e1c4206f52260378c945c7f49360149fa"
+  },
+  "report": "research/workstreams/ws_02/results/WS02-DGPA_sp400.json",
+  "started_utc": "2026-12-24T22:06:44+00:00"
+}
