@@ -10651,3 +10651,27 @@ the check read the merge the same wrong way for both.
 | Under Armour's `adv_dollar` may move on 30 Dec 2016 | `phase_2/market_caps_table_changes.py` | Ruling E |
 | The record of the tables lets the market cap counts move by exactly 720 blanks and 6 new figures; not run yet | `phase_2/feature_tables_record.py` | Ruling M |
 | The earnings test stands | `market_caps_checks.py` | Ruling K |
+
+## 2026-12-26 (THE MARKET CAPS: the sixth build in use, ruling L measured, the words put right)
+
+**The ruling** (N, the owner, 26 Dec 2026): "Permian's 8 months on the cover count stay let through for this branch, marked "not confirmed in a filing". They go on ruling L's list for the returns session, with the
+filing that would settle them." Rulings I to L are in `HANDOFF.md`.
+
+| What changed | Where | Why |
+|---|---|---|
+| The sixth build is `universe_<index>.parquet`; the fifth is beside it as `_build5` | the data folder; `phase_2/results/feature_tables.json` (the earlier one: `feature_tables_run1.json`) | Rulings I and M |
+| Permian's three rows are marked | `phase_2/market_caps_average_read.csv` | Ruling N |
+| Each cover count beside its report's own balance sheet: 1,251 of 69,812 months over 10% apart | `phase_2/market_caps_cover_beside.py`, `results/market_caps_cover_beside.json` | Ruling L |
+| The list for the returns session, 436 reports of 128 names, each reading held to its figures | `phase_2/market_caps_cover_list.py` and `.csv`, `market_caps_cover_read.csv` | Ruling L |
+| The README, the skill and its approved copy, and `MARKET_CAP_LIMIT` give the figures of the table in use, held to `results/market_caps_table_facts.json` | `lab/README.md`, the skill, `lab/feature_tables.py` | Issues 13 and 14 |
+| Known limits written down: a split's factor, a count filed on the day, a cover copied from a year before | `lab/README.md`, `HANDOFF.md` | Issues 9 to 11 |
+| Taken out, no longer true: that the count from before a deal is always used until the next one, and that a last accepted count is used while a new one waits | `lab/README.md` | Rulings of 25 Dec 2026 |
+| Report 02c has a part B | `reports/02c-market-caps.md` | The hand-over's list |
+| The hand-over is shorter: two sections moved word for word | `archive/market-caps-handoff.md`, `archive/filed-figures-handoff.md` | The same |
+
+**Readings settled by the lead, for the owner to strike**
+- A report whose latest count is of a day before its balance sheet's is not compared (314 months).
+- "Which looks right" is told by the report's issued and treasury shares, the next whole quarter's average and the next balance sheet; what those left open was read by hand, line by line.
+- Garmin is on the list though it is under 10% once the thousands are out: its cover is the shares issued in every report.
+
+**Not changed**: any price, count, list or rule the table is made with.

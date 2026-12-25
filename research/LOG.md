@@ -2539,3 +2539,32 @@ own choice of tests.
 
 **Waiting on the owner**
 - Nothing. A fresh session goes on from the list at the top of `HANDOFF.md`.
+
+## 2026-12-26 · Lead · THE MARKET CAPS: DONE. The sixth build is in use, ruling L is measured, and five more names wait for a ruling in the returns session (first commit 9:21am, written from 10:16am NZ, from the clock)
+
+**Done** (branch `lead/market-caps-review`)
+- `1710cc1` ruling N, and its mark on Permian's three rows. `ee00fd7` the table in use, its files held to their hashes before and after.
+- `069a383` ruling L's method, before its run; `02117a2` the run; `6369697` the list, with what was read by hand.
+- `ccdc946` and `bc370e0` issues 9 to 11, 13 and 14: the table counted, and the README, the skill and the limit a report prints held to the count.
+- `cf3932d` report 02c, part B. `197e9c9` the baseline's rule, `9ca0c30` its one run.
+- The commit that holds this line: the shorter hand-over, two of its sections moved word for word to `archive/`, and the records.
+
+**Numbers** (`research/workstreams/phase_2/results/`)
+- The table: 720 market caps blank and 6 new, the rows, sectors and SIC codes the same (`feature_tables.json`).
+- Ruling L: 108,651 member months on a cover count, 69,812 of them comparable. Over 5% apart 1,720, over 10% 1,251, over 25% 576; in the test window 1,372, 1,004 and 491 (`market_caps_cover_beside.json`).
+- Over 10%: the cover looks right in 1,153 months, the balance sheet in 93, and 5 cannot be said yet. Of the 93, 60 are ruling J's; Genworth's 3, Dollar Tree's 3 and Garmin's 27 are new (`market_caps_cover_list.csv`).
+- No market cap in 3,426 of 117,901 months with a price, 2.9% (`market_caps_table_facts.json`).
+- The baseline: 2,904 of 2,905 values equal, the other the commit's name.
+
+**Failed, or not as it should be**
+- The hook refused one commit: the list's script did not start on the scratch database (`test_lab_rule_scan.py`, `without_a_start`). The command that made the commit showed the last line alone, so the failed test's name was lost
+  and the scans were run again to find it. Every commit since has shown its FAILED lines.
+- The commit helper was once run by mistake with nothing staged. It committed nothing. Its tests were stopped and may have run on beside the next commit, which took 243 seconds.
+- The skill and its approved copy were first changed by a script and not the file tools. It checked that no word outside the market caps moved. The two sections for the archive were moved by a script too, as on 11 Dec.
+- The method of ruling L left 507 months unsettled or for the balance sheet that the report's own figures settle otherwise in most cases. It was not changed: the readings stand beside it.
+
+**Not done**
+- The seventh build, and every return. No call was made, no price changed, no entry and no gate run, and the table was not made again.
+
+**Waiting on the owner**
+- The push and the pull request. Then ruling L's list, in the returns session.
