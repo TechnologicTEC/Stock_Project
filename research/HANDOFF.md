@@ -15,7 +15,25 @@ protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 **In one line**: rulings F and G are carried out and three of the four checks pass; the fourth, beside the quarter's average, found **market caps that are wrong**, so the work
 stopped where ruling H says to. The sixth build is **still not in use**, and nothing after the checks is begun (ruling E's line in the code included). Nothing is pushed.
 
-### What needs a ruling (26 Dec 2026)
+### Rulings I to M, word for word (the owner, 26 Dec 2026). They answer the eight names below by way A
+
+> A, with these rulings. Record them word for word first. If this session is past 400,000 tokens, commit them and stop: a fresh session goes on.
+>
+> I. The sixth build goes in use as it stands. The 76 months are a known limit, by name and month. The average check lists them under their own heading, "known to be wrong, for the seventh build", and never as read and right. It passes only while nothing else is left, and it must fail if one of them is still wrong after the seventh build.
+> J. The seventh build is made once, in the returns session, after its last fix. For it:
+>    - CPAY, GXO and JBHT: the same report's balance sheet count, for the months listed;
+>    - PCG: the balance sheet's count, for every month whose cover counts the extra shares, once a filing says what they are. The dry run for that filing goes to the returns session;
+>    - RGA, PR and AA: blank in the months listed;
+>    - CZR: left as it is. The count was right for its day.
+> K. The earnings test added to ruling F stands.
+> L. After the table is in use, measure and change nothing: for every member month on a cover count, compare it with the same report's own balance sheet count, on the files on disk. Commit the method first. Give how many months differ by over 5%, 10% and 25%, in all and in the test window. List each name over 10% with its months and both counts, and say which looks right where the filings on disk show it. Under 10% is a known limit. This list goes to the returns session for rulings before the seventh build. It does not stop this branch.
+> M. feature_tables_record.py: its rule may say that the market cap counts move by exactly 720 blanks and 6 new figures, and by nothing else.
+>
+> Then go on with steps 2 to 8 of the starter, in order: ruling E's line and the comparison run again, the table in use, ruling L, the known limits and the words, report 02c, the baseline, the shorter hand-over, the log and the changelog. The hand-over keeps rulings I to L in full, for the returns session. WS-01 does not start on the sixth build.
+>
+> Search the commits for what RULES.md keeps out, then give me the push command and the pull request's title and description, with no attribution. Stop. No push.
+
+### What needed a ruling (26 Dec 2026)
 
 The check now flags every member month outside its band, with no line of six months and no name let through whole. It flagged 460 more than another scale explains. 429 are let through, each
 row with its filing (`market_caps_average_read.csv`). **31 of eight names are left**. Six of the eight have five flagged months or fewer, which the old line hid; PR and CZR were let through whole, as names the review had read:
