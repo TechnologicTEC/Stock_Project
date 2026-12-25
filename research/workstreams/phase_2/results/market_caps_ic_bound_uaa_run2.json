@@ -1,0 +1,4025 @@
+{
+  "what_it_is": "\nHOW FAR THE WRONG RETURNS COULD MOVE THE MEAN IC OF EACH RECORDED ENTRY (25 Dec 2026). A bound, worked out from the reports already written. NO ENTRY IS\nRUN, no feature is made and no IC is computed. Written and committed before it is run. The method committed that evening was for Under Armour alone and\nwas never run: the two searches found more names, so it now takes them all.\n\nWHAT IS TAKEN AS WRONG\n  UAA       the holds market_caps_returns.py gives, with the lab's return and the right one, and its closes of 8 Apr to 6 Dec 2016\n  a day     every day of market_caps_returns_more.py where a name moved by 15% or more against the middle move on a completed deal's report (its part 7), and\n            every day on which two keys with one company's bars move 5% or more apart (its part 6), for each of the two keys. SOME OF THESE ARE REAL MOVES (a bank's\n            failure, say). None is ruled here, and they are all taken as wrong: that can only make the bound larger. A MOVE UNDER 15%, or one that search\n            cannot see, IS NOT IN IT.\n\nTHE BOUND, MONTH BY MONTH. A month's IC is Spearman's: the correlation of two rankings of n names.\n  The return.    Putting one name's return right moves it past the names whose returns lie between the wrong figure and the right one, m places,\n                 and moves each of those by one place. Whatever the feature's ranking is, the IC then changes by no more than\n                     12 x (n x m - m x (m + 1) / 2) / (n x (n^2 - 1))\n                 which some ranking does reach (the tests go through every ranking of five names). For UAA m is counted from the month's own returns of every\n                 member, read through the returns door for the purpose \"existing_score\". For the others the right return is not on disk, or not looked at:\n                 the name may move from one end to the other (m = n - 1, so 6 / (n + 1)), in every month whose hold has the day in it.\n  The feature.   The same closes are what a feature on prices reads. How they moved the name's own rank is not worked out: it too may move from one end\n                 to the other, in every month whose look-back reaches the day. Where an entry sets names against their industry, every member of the name's\n                 two-digit SIC group is allowed the same: for those two entries the bound is very loose, and is said to be.\n  Equal values   make a ranking's spread smaller and the bound larger. Both are raised by 5%, which covers a feature whose largest group of equal\n                 values holds up to 30% of the names.\nn is the names with a value that month, from the report, less 5 for those with no return. Several names in one month are added up.\n\nTHE LOOK-BACKS, in months, from the registered definitions, each rounded up: LOOK_BACK below. WS-02's eight read filed figures and no price. The\nknown nulls are noise. The existing score (WS00-H2016) has twelve-month momentum, and its valuation reads the close: 13 covers both.\n\nTHE MEAN moves by no more than the sum of the months' bounds over the number of months. THE t: its mean by that, and its standard deviation by no\nmore than the root of the sum of the squared bounds over (months - 1). THE NOISE BAR is made from the same returns: a noise feature's t moves by its\nown mean's and standard deviation's bounds, at the smallest spread a noise IC has (1 over the root of n - 1); the bar is one of those t's, so it moves by no\nmore than the largest of them.\nA VERDICT COULD CHANGE where the range of t reaches a bar: for one that reads \"not shown\", where the largest size of t reaches both bars, the noise bar\nat its lowest; for one that clears, where the smallest does not pass both, the noise bar at its highest. \"Could\" is all it says: no more than that is\nshown without running the entry.\n\nGIVEN for each entry in each index: the headline at 21 trading days; the discovery months, judged by their sign; the fixed offsets at 63 and 126; the\nmean at the four holds. In the S&P 400 an entry of a workstream has no verdict at its tier, only the side its mean is on: whether that could change is given.\nThe baseline and gate entries on 2021 to 2026 are not in it: they are entered from 28 July 2021 on, so the days of 2021 to 2023 below do reach them, and what\nthey read is the existing score's. They are listed for the report, not bounded.\n\nRUN A SECOND TIME, FOR UNDER ARMOUR ALONE (added after the first run, which stands): the word UAA leaves the days out and changes nothing else. It is what\nthe owner's question named, and its result is a file of its own, market_caps_ic_bound_uaa.json.\n\nAND ONCE MORE FROM THE COMMIT (ruling 7, 25 Dec 2026): the run for Under Armour alone was made before this script's last change was committed. as=<name> gives\nthe new result a name of its own; nothing else is changed by it.\n\n    (from the working copy's top) RESEARCH_DATA_ROOT=<the data folder> python -m research.workstreams.phase_2.market_caps_ic_bound [UAA] [as=<name>]\n",
+  "run": {
+    "repo_commit": "ad607170c54dbd13b9a98002294d167a180436fe",
+    "engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "engine_last_commit": "953466bf01e51ddd3f0a4495f7ab970500645372",
+    "engine_uncommitted_changes": false,
+    "lab_uncommitted_changes": false,
+    "pinned_engine_tree": "975364f597707249bfc24e90b3e765cb16a8a561",
+    "on_pinned_engine": true,
+    "sector_classification": "unchanged"
+  },
+  "days_taken_as_wrong": [],
+  "indexes": {
+    "sp500": {
+      "holds_with_a_wrong_day_in_them": {},
+      "places_moved": [
+        {
+          "key": "UAA",
+          "entry": "2016-05-02",
+          "hold": 21,
+          "places": 0,
+          "names_with_a_return": 500
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-05-02",
+          "hold": 63,
+          "places": 6,
+          "names_with_a_return": 500
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-05-02",
+          "hold": 126,
+          "places": 3,
+          "names_with_a_return": 499
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-05-02",
+          "hold": 252,
+          "places": 0,
+          "names_with_a_return": 498
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-06-01",
+          "hold": 21,
+          "places": 36,
+          "names_with_a_return": 500
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-06-01",
+          "hold": 63,
+          "places": 42,
+          "names_with_a_return": 500
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-06-01",
+          "hold": 126,
+          "places": 24,
+          "names_with_a_return": 498
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-06-01",
+          "hold": 252,
+          "places": 0,
+          "names_with_a_return": 498
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-07-01",
+          "hold": 21,
+          "places": 2,
+          "names_with_a_return": 500
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-07-01",
+          "hold": 63,
+          "places": 66,
+          "names_with_a_return": 499
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-07-01",
+          "hold": 126,
+          "places": 6,
+          "names_with_a_return": 498
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-07-01",
+          "hold": 252,
+          "places": 2,
+          "names_with_a_return": 498
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-08-01",
+          "hold": 21,
+          "places": 2,
+          "names_with_a_return": 500
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-08-01",
+          "hold": 63,
+          "places": 4,
+          "names_with_a_return": 499
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-08-01",
+          "hold": 126,
+          "places": 0,
+          "names_with_a_return": 498
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-08-01",
+          "hold": 252,
+          "places": 0,
+          "names_with_a_return": 498
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-09-01",
+          "hold": 21,
+          "places": 63,
+          "names_with_a_return": 499
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-09-01",
+          "hold": 63,
+          "places": 3,
+          "names_with_a_return": 498
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-09-01",
+          "hold": 126,
+          "places": 0,
+          "names_with_a_return": 498
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-09-01",
+          "hold": 252,
+          "places": 3,
+          "names_with_a_return": 498
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-10-03",
+          "hold": 21,
+          "places": 3,
+          "names_with_a_return": 499
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-10-03",
+          "hold": 63,
+          "places": 25,
+          "names_with_a_return": 499
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-10-03",
+          "hold": 126,
+          "places": 2,
+          "names_with_a_return": 499
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-10-03",
+          "hold": 252,
+          "places": 1,
+          "names_with_a_return": 499
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-11-01",
+          "hold": 21,
+          "places": 17,
+          "names_with_a_return": 499
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-11-01",
+          "hold": 63,
+          "places": 4,
+          "names_with_a_return": 499
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-11-01",
+          "hold": 126,
+          "places": 11,
+          "names_with_a_return": 499
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-11-01",
+          "hold": 252,
+          "places": 2,
+          "names_with_a_return": 499
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-12-01",
+          "hold": 21,
+          "places": 422,
+          "names_with_a_return": 500
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-12-01",
+          "hold": 63,
+          "places": 11,
+          "names_with_a_return": 500
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-12-01",
+          "hold": 126,
+          "places": 32,
+          "names_with_a_return": 500
+        },
+        {
+          "key": "UAA",
+          "entry": "2016-12-01",
+          "hold": 252,
+          "places": 3,
+          "names_with_a_return": 500
+        }
+      ],
+      "entries": {
+        "WS06-BOLL": {
+          "id": "WS06-BOLL",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 99,
+            "months_touched": 10,
+            "mean_ic": 0.014410961595058454,
+            "the_mean_moves_by_at_most": 0.0014702229997048926,
+            "its_side_could_change": false,
+            "t": 0.9780222754652207,
+            "t_lowest": 0.8504376458631964,
+            "t_highest": 1.1142318440416406,
+            "students_bar": 2.871977472663182,
+            "noise_bar": 3.267725727240503,
+            "the_noise_bar_moves_by_at_most": 0.1402947258968208,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.014410961595058454,
+              "moves_by_at_most": 0.0014702229997048926
+            },
+            "63": {
+              "mean_ic": 0.010457581118778805,
+              "moves_by_at_most": 0.0014211617237646645
+            },
+            "126": {
+              "mean_ic": -0.0024718050086788893,
+              "moves_by_at_most": 0.0014887407942252178
+            },
+            "252": {
+              "mean_ic": 0.0015144682118825433,
+              "moves_by_at_most": 0.0016796973857614102
+            }
+          },
+          "discovery_21": {
+            "months": 68,
+            "mean_ic": 0.02480384136526351,
+            "moves_by_at_most": 0.002140471720158594,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 31,
+            "months_touched": 3,
+            "mean_ic": 0.03805723787639386,
+            "the_mean_moves_by_at_most": 0.0013726319375670158,
+            "its_side_could_change": false,
+            "t": 1.3791080605824932,
+            "t_lowest": 1.2915064823346645,
+            "t_highest": 1.4720008298981924,
+            "students_bar": 2.0422724563012378,
+            "noise_bar": 2.3051075155596483,
+            "the_noise_bar_moves_by_at_most": 0.05018968240957111,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 14,
+            "months_touched": 2,
+            "mean_ic": 0.041002655502690825,
+            "the_mean_moves_by_at_most": 0.0018363989575789236,
+            "its_side_could_change": false,
+            "t": 1.0136351814471438,
+            "t_lowest": 0.9370199938346243,
+            "t_highest": 1.095531232840456,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.2454935454457896,
+            "the_noise_bar_moves_by_at_most": 0.0060719737334764545,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-GOLDEN": {
+          "id": "WS06-GOLDEN",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 91,
+            "months_touched": 13,
+            "mean_ic": 0.00377989599838482,
+            "the_mean_moves_by_at_most": 0.0019764990126824407,
+            "its_side_could_change": false,
+            "t": 0.16454377230668604,
+            "t_lowest": 0.07661321792853877,
+            "t_highest": 0.256924832016956,
+            "students_bar": 2.8778841834889692,
+            "noise_bar": 3.156923875562292,
+            "the_noise_bar_moves_by_at_most": 0.12813673725696306,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.00377989599838482,
+              "moves_by_at_most": 0.0019764990126824407
+            },
+            "63": {
+              "mean_ic": 0.011122629707789941,
+              "moves_by_at_most": 0.0019219837564229086
+            },
+            "126": {
+              "mean_ic": 0.02468830927019933,
+              "moves_by_at_most": 0.0021077426646396273
+            },
+            "252": {
+              "mean_ic": 0.015007120865597974,
+              "moves_by_at_most": 0.002451433684350036
+            }
+          },
+          "discovery_21": {
+            "months": 60,
+            "mean_ic": 0.0050506435763211675,
+            "moves_by_at_most": 0.0029976901692350347,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 28,
+            "months_touched": 4,
+            "mean_ic": 0.015975200324191023,
+            "the_mean_moves_by_at_most": 0.001829272071179212,
+            "its_side_could_change": false,
+            "t": 0.49022812112215736,
+            "t_lowest": 0.4220309431899566,
+            "t_highest": 0.5624384750209116,
+            "students_bar": 2.0518305164802846,
+            "noise_bar": 2.29395314027735,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 13,
+            "months_touched": 2,
+            "mean_ic": -0.017104213165778266,
+            "the_mean_moves_by_at_most": 0.001969989376573613,
+            "its_side_could_change": false,
+            "t": -0.4628039656629503,
+            "t_lowest": -0.5371816796454835,
+            "t_highest": -0.3940417164761901,
+            "students_bar": 2.1788128296672284,
+            "noise_bar": 2.249171373901501,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-HIGH52": {
+          "id": "WS06-HIGH52",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 88,
+            "months_touched": 12,
+            "mean_ic": 0.008939381275486054,
+            "the_mean_moves_by_at_most": 0.0017505698873676125,
+            "its_side_could_change": false,
+            "t": 0.345541920357006,
+            "t_lowest": 0.2725217340421113,
+            "t_highest": 0.4214886431926733,
+            "students_bar": 1.9876082815890705,
+            "noise_bar": 2.188773780392517,
+            "the_noise_bar_moves_by_at_most": 4.440892098500626e-16,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.008939381275486054,
+              "moves_by_at_most": 0.0017505698873676125
+            },
+            "63": {
+              "mean_ic": 0.006945671626165089,
+              "moves_by_at_most": 0.0018339303581946418
+            },
+            "126": {
+              "mean_ic": 0.020491505179917338,
+              "moves_by_at_most": 0.0020006512998487
+            },
+            "252": {
+              "mean_ic": 0.014997552091460769,
+              "moves_by_at_most": 0.002370002309051537
+            }
+          },
+          "discovery_21": {
+            "months": 57,
+            "mean_ic": 0.001996935800678118,
+            "moves_by_at_most": 0.002702634212076314,
+            "its_sign_could_change": true
+          },
+          "fixed_offset_63": {
+            "months": 27,
+            "months_touched": 4,
+            "mean_ic": -0.00394118051790348,
+            "the_mean_moves_by_at_most": 0.001901856333081806,
+            "its_side_could_change": false,
+            "t": -0.09647866539499993,
+            "t_lowest": -0.1465109263510735,
+            "t_highest": -0.04876511559444398,
+            "students_bar": 2.0555294386428735,
+            "noise_bar": 2.1918567959273836,
+            "the_noise_bar_moves_by_at_most": 4.440892098500626e-16,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 12,
+            "months_touched": 2,
+            "mean_ic": -0.019989722566677064,
+            "the_mean_moves_by_at_most": 0.0021385017421602787,
+            "its_side_could_change": false,
+            "t": -0.47680428191146984,
+            "t_lowest": -0.5484752048905577,
+            "t_highest": -0.4103373423460571,
+            "students_bar": 2.200985160091639,
+            "noise_bar": 2.131109335862722,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-INDMOM": {
+          "id": "WS06-INDMOM",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 94,
+            "months_touched": 12,
+            "mean_ic": 0.016354698180593354,
+            "the_mean_moves_by_at_most": 0.011631698437242839,
+            "its_side_could_change": false,
+            "t": 0.946415680615549,
+            "t_lowest": 0.2286064306297571,
+            "t_highest": 2.0132096324007915,
+            "students_bar": 1.985801814345823,
+            "noise_bar": 2.2495193800728637,
+            "the_noise_bar_moves_by_at_most": 0.12508620986123464,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.016354698180593354,
+              "moves_by_at_most": 0.011631698437242839
+            },
+            "63": {
+              "mean_ic": 0.03354949168165721,
+              "moves_by_at_most": 0.011956528444430145
+            },
+            "126": {
+              "mean_ic": 0.0573871177860233,
+              "moves_by_at_most": 0.012962264532669228
+            },
+            "252": {
+              "mean_ic": 0.05290297727975791,
+              "moves_by_at_most": 0.01511877389071163
+            }
+          },
+          "discovery_21": {
+            "months": 63,
+            "mean_ic": 0.017557852234287904,
+            "moves_by_at_most": 0.017355232588902012,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 29,
+            "months_touched": 4,
+            "mean_ic": 0.04262790447757135,
+            "the_mean_moves_by_at_most": 0.01237913370764845,
+            "its_side_could_change": false,
+            "t": 1.8995309349782323,
+            "t_lowest": 1.0524589494885213,
+            "t_highest": 3.4077993636423507,
+            "students_bar": 2.048407141795245,
+            "noise_bar": 2.22831608904718,
+            "the_noise_bar_moves_by_at_most": 0.022491224090646966,
+            "clears_both": false,
+            "the_verdict_could_change": true
+          },
+          "fixed_offset_126": {
+            "months": 13,
+            "months_touched": 2,
+            "mean_ic": 0.016896792375212785,
+            "the_mean_moves_by_at_most": 0.01369939383590882,
+            "its_side_could_change": false,
+            "t": 0.7495830298885898,
+            "t_lowest": 0.09800732692341511,
+            "t_highest": 2.4557298747114915,
+            "students_bar": 2.1788128296672284,
+            "noise_bar": 2.175160785258024,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": true
+          }
+        },
+        "WS06-LOWIVOL": {
+          "id": "WS06-LOWIVOL",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 100,
+            "months_touched": 10,
+            "mean_ic": 0.012226023165523174,
+            "the_mean_moves_by_at_most": 0.00145474061168034,
+            "its_side_could_change": false,
+            "t": 0.7135596705289335,
+            "t_lowest": 0.6116377245288134,
+            "t_highest": 0.8213154320941682,
+            "students_bar": 2.8713076612147734,
+            "noise_bar": 3.2787333414288424,
+            "the_noise_bar_moves_by_at_most": 0.13989073122730167,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.012226023165523174,
+              "moves_by_at_most": 0.00145474061168034
+            },
+            "63": {
+              "mean_ic": 0.009381363934833168,
+              "moves_by_at_most": 0.0014054824499566646
+            },
+            "126": {
+              "mean_ic": 0.010419318096038441,
+              "moves_by_at_most": 0.0014711367875176271
+            },
+            "252": {
+              "mean_ic": 0.02166961511192521,
+              "moves_by_at_most": 0.0016568807022580752
+            }
+          },
+          "discovery_21": {
+            "months": 69,
+            "mean_ic": -0.0003952170701384083,
+            "moves_by_at_most": 0.0021083197270729565,
+            "its_sign_could_change": true
+          },
+          "fixed_offset_63": {
+            "months": 31,
+            "months_touched": 3,
+            "mean_ic": 0.01534319561321168,
+            "the_mean_moves_by_at_most": 0.0013716427610945383,
+            "its_side_could_change": false,
+            "t": 0.4872621259027785,
+            "t_lowest": 0.4325962595924178,
+            "t_highest": 0.5448087787455134,
+            "students_bar": 2.0422724563012378,
+            "noise_bar": 2.3294331082649706,
+            "the_noise_bar_moves_by_at_most": 0.05049215700536491,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 14,
+            "months_touched": 2,
+            "mean_ic": -0.013622252209343006,
+            "the_mean_moves_by_at_most": 0.0018363989575789236,
+            "its_side_could_change": false,
+            "t": -0.3071844245985483,
+            "t_lowest": -0.3595212977307081,
+            "t_highest": -0.25793473020212726,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.2588070724293705,
+            "the_noise_bar_moves_by_at_most": 0.006097164267069299,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-LOWVOL": {
+          "id": "WS06-LOWVOL",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 88,
+            "months_touched": 12,
+            "mean_ic": 0.01262979623263944,
+            "the_mean_moves_by_at_most": 0.0017505698873676125,
+            "its_side_could_change": false,
+            "t": 0.4512835363297976,
+            "t_lowest": 0.3817991717745113,
+            "t_highest": 0.5233382997534844,
+            "students_bar": 1.9876082815890705,
+            "noise_bar": 2.184311528451702,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.01262979623263944,
+              "moves_by_at_most": 0.0017505698873676125
+            },
+            "63": {
+              "mean_ic": -0.005091614341870742,
+              "moves_by_at_most": 0.0018339303581946418
+            },
+            "126": {
+              "mean_ic": -0.006156425301374064,
+              "moves_by_at_most": 0.0020006512998487
+            },
+            "252": {
+              "mean_ic": -0.009192030416193167,
+              "moves_by_at_most": 0.002370002309051537
+            }
+          },
+          "discovery_21": {
+            "months": 57,
+            "mean_ic": -0.00524320168181655,
+            "moves_by_at_most": 0.002702634212076314,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 27,
+            "months_touched": 4,
+            "mean_ic": -0.02870259026032795,
+            "the_mean_moves_by_at_most": 0.001901856333081806,
+            "its_side_could_change": false,
+            "t": -0.5714090874108614,
+            "t_lowest": -0.6212561680107151,
+            "t_highest": -0.5234488718732238,
+            "students_bar": 2.0555294386428735,
+            "noise_bar": 2.2029271234898773,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 12,
+            "months_touched": 2,
+            "mean_ic": -0.03782025487058834,
+            "the_mean_moves_by_at_most": 0.0021385017421602787,
+            "its_side_could_change": false,
+            "t": -0.5212530441610722,
+            "t_lowest": -0.5629815359947997,
+            "t_highest": -0.4813025223302808,
+            "students_bar": 2.200985160091639,
+            "noise_bar": 2.139963902164936,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-MACD": {
+          "id": "WS06-MACD",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 96,
+            "months_touched": 13,
+            "mean_ic": 0.0037086535830146736,
+            "the_mean_moves_by_at_most": 0.0019188558319287272,
+            "its_side_could_change": false,
+            "t": 0.22057205974344155,
+            "t_lowest": 0.10307972525595406,
+            "t_highest": 0.3460026352715573,
+            "students_bar": 2.8740733634422564,
+            "noise_bar": 3.2308964727862244,
+            "the_noise_bar_moves_by_at_most": 0.14215745305631655,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.0037086535830146736,
+              "moves_by_at_most": 0.0019188558319287272
+            },
+            "63": {
+              "mean_ic": -0.004504094839218187,
+              "moves_by_at_most": 0.0018837350039445607
+            },
+            "126": {
+              "mean_ic": -0.007954468551229579,
+              "moves_by_at_most": 0.0019934854380209495
+            },
+            "252": {
+              "mean_ic": 0.0037140809281261604,
+              "moves_by_at_most": 0.0022770955725344762
+            }
+          },
+          "discovery_21": {
+            "months": 65,
+            "mean_ic": 0.005385794982817776,
+            "moves_by_at_most": 0.0028340024594639664,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 30,
+            "months_touched": 4,
+            "mean_ic": -0.06676056714239491,
+            "the_mean_moves_by_at_most": 0.0018474989915855226,
+            "its_side_could_change": false,
+            "t": -2.055220455243148,
+            "t_lowest": -2.1752849051861896,
+            "t_highest": -1.9419345401960553,
+            "students_bar": 2.045229642132704,
+            "noise_bar": 2.286079010682128,
+            "the_noise_bar_moves_by_at_most": 0.050980708501107586,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 14,
+            "months_touched": 2,
+            "mean_ic": -0.10242959394873276,
+            "the_mean_moves_by_at_most": 0.0018438410100628526,
+            "its_side_could_change": false,
+            "t": -2.131342021616358,
+            "t_lowest": -2.2325654924693046,
+            "t_highest": -2.0356622880859256,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.2412195393019965,
+            "the_noise_bar_moves_by_at_most": 0.006088420736045208,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-RESMOM": {
+          "id": "WS06-RESMOM",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 64,
+            "months_touched": 12,
+            "mean_ic": -0.008325396327479887,
+            "the_mean_moves_by_at_most": 0.0024334960870853093,
+            "its_side_could_change": false,
+            "t": -0.32382158145334394,
+            "t_lowest": -0.43032506799012915,
+            "t_highest": -0.22302706141070147,
+            "students_bar": 2.9092622163834303,
+            "noise_bar": 2.886482331870628,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": -0.008325396327479887,
+              "moves_by_at_most": 0.0024334960870853093
+            },
+            "63": {
+              "mean_ic": -0.013709266949187168,
+              "moves_by_at_most": 0.0025957291595576633
+            },
+            "126": {
+              "mean_ic": -0.011148856368064347,
+              "moves_by_at_most": 0.0029385613127067885
+            },
+            "252": {
+              "mean_ic": -0.025599750076523264,
+              "moves_by_at_most": 0.003798628038377068
+            }
+          },
+          "discovery_21": {
+            "months": 33,
+            "mean_ic": -0.03461663180510122,
+            "moves_by_at_most": 0.004719507562832115,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 19,
+            "months_touched": 4,
+            "mean_ic": -0.025351870577699623,
+            "the_mean_moves_by_at_most": 0.0027333055902645335,
+            "its_side_could_change": false,
+            "t": -0.7145627506603996,
+            "t_lowest": -0.8242226352459922,
+            "t_highest": -0.613252241929666,
+            "students_bar": 2.1009220402410382,
+            "noise_bar": 2.048535278864799,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 8,
+            "months_touched": 2,
+            "mean_ic": -0.059633763295501824,
+            "the_mean_moves_by_at_most": 0.003244164290805417,
+            "its_side_could_change": false,
+            "t": -1.3555839058767798,
+            "t_lowest": -1.5137151799799193,
+            "t_highest": -1.214152442557731,
+            "students_bar": 2.364624251592784,
+            "noise_bar": 2.171029203361059,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-REV1M": {
+          "id": "WS06-REV1M",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 99,
+            "months_touched": 10,
+            "mean_ic": 0.015205473591613547,
+            "the_mean_moves_by_at_most": 0.0014710598021584489,
+            "its_side_could_change": false,
+            "t": 0.8519721281851927,
+            "t_lowest": 0.7493054524495616,
+            "t_highest": 0.9603398400735241,
+            "students_bar": 1.9844674545084815,
+            "noise_bar": 2.2647789082886676,
+            "the_noise_bar_moves_by_at_most": 0.11050808672125445,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.015205473591613547,
+              "moves_by_at_most": 0.0014710598021584489
+            },
+            "63": {
+              "mean_ic": 0.01017788017593501,
+              "moves_by_at_most": 0.001421725622389623
+            },
+            "126": {
+              "mean_ic": -0.011327984557054482,
+              "moves_by_at_most": 0.0014893959623293366
+            },
+            "252": {
+              "mean_ic": -0.006466993544072147,
+              "moves_by_at_most": 0.0016803808208556217
+            }
+          },
+          "discovery_21": {
+            "months": 68,
+            "mean_ic": 0.022160896209789102,
+            "moves_by_at_most": 0.0021416900060836244,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 31,
+            "months_touched": 3,
+            "mean_ic": 0.030003510653993447,
+            "the_mean_moves_by_at_most": 0.0013734596738265937,
+            "its_side_could_change": false,
+            "t": 1.0734096313022212,
+            "t_lowest": 0.9954472972779871,
+            "t_highest": 1.1560217335828478,
+            "students_bar": 2.0422724563012378,
+            "noise_bar": 2.347190821896002,
+            "the_noise_bar_moves_by_at_most": 0.050779254892469705,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 14,
+            "months_touched": 2,
+            "mean_ic": 0.014753450038826636,
+            "the_mean_moves_by_at_most": 0.0018382318021537038,
+            "its_side_could_change": false,
+            "t": 0.3225090635271374,
+            "t_lowest": 0.2742386163377527,
+            "t_highest": 0.3737128506166626,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.3509707363794794,
+            "the_noise_bar_moves_by_at_most": 0.006271547199227179,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-REVIND": {
+          "id": "WS06-REVIND",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 99,
+            "months_touched": 10,
+            "mean_ic": 0.012185987290716176,
+            "the_mean_moves_by_at_most": 0.009211360176467905,
+            "its_side_could_change": false,
+            "t": 0.9204514409269793,
+            "t_lowest": 0.18395837741350143,
+            "t_highest": 2.07576498994983,
+            "students_bar": 2.871977472663182,
+            "noise_bar": 3.284951103887815,
+            "the_noise_bar_moves_by_at_most": 0.16302841265511647,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.012185987290716176,
+              "moves_by_at_most": 0.009211360176467905
+            },
+            "63": {
+              "mean_ic": 0.005104597853246118,
+              "moves_by_at_most": 0.00947040708617691
+            },
+            "126": {
+              "mean_ic": -0.004653238680287206,
+              "moves_by_at_most": 0.01016247897640682
+            },
+            "252": {
+              "mean_ic": 0.000519193505033029,
+              "moves_by_at_most": 0.011707477452977028
+            }
+          },
+          "discovery_21": {
+            "months": 68,
+            "mean_ic": 0.019128087463715908,
+            "moves_by_at_most": 0.013410656727504744,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 31,
+            "months_touched": 3,
+            "mean_ic": 0.027248594489637283,
+            "the_mean_moves_by_at_most": 0.008792694081406805,
+            "its_side_could_change": false,
+            "t": 1.3245700813370034,
+            "t_lowest": 0.7172053176691012,
+            "t_highest": 2.338790464385253,
+            "students_bar": 2.0422724563012378,
+            "noise_bar": 2.275555037482179,
+            "the_noise_bar_moves_by_at_most": 0.06390071406437503,
+            "clears_both": false,
+            "the_verdict_could_change": true
+          },
+          "fixed_offset_126": {
+            "months": 14,
+            "months_touched": 2,
+            "mean_ic": 0.013506699025267205,
+            "the_mean_moves_by_at_most": 0.012720758940969596,
+            "its_side_could_change": false,
+            "t": 0.598428577237046,
+            "t_lowest": 0.024633897939554728,
+            "t_highest": 1.9815641909925625,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.244685908488011,
+            "the_noise_bar_moves_by_at_most": 0.007838781962940189,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-RSI": {
+          "id": "WS06-RSI",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 96,
+            "months_touched": 13,
+            "mean_ic": 0.012326351088229623,
+            "the_mean_moves_by_at_most": 0.0019188558319287272,
+            "its_side_could_change": false,
+            "t": 0.741870683236875,
+            "t_lowest": 0.6063323692187523,
+            "t_highest": 0.8866796784114399,
+            "students_bar": 2.8740733634422564,
+            "noise_bar": 3.1817171897918732,
+            "the_noise_bar_moves_by_at_most": 0.1406536763479438,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.012326351088229623,
+              "moves_by_at_most": 0.0019188558319287272
+            },
+            "63": {
+              "mean_ic": 0.002263295886354996,
+              "moves_by_at_most": 0.0018837350039445607
+            },
+            "126": {
+              "mean_ic": -0.01423926630896582,
+              "moves_by_at_most": 0.0019934854380209495
+            },
+            "252": {
+              "mean_ic": -0.010318892759798493,
+              "moves_by_at_most": 0.0022770955725344762
+            }
+          },
+          "discovery_21": {
+            "months": 65,
+            "mean_ic": 0.020440152539994306,
+            "moves_by_at_most": 0.0028340024594639664,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 30,
+            "months_touched": 4,
+            "mean_ic": 0.02694182390130811,
+            "the_mean_moves_by_at_most": 0.0018474989915855226,
+            "its_side_could_change": false,
+            "t": 0.9172862303245471,
+            "t_lowest": 0.8277903561639963,
+            "t_highest": 1.0127234028252188,
+            "students_bar": 2.045229642132704,
+            "noise_bar": 2.327493938459681,
+            "the_noise_bar_moves_by_at_most": 0.05157332371421752,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 14,
+            "months_touched": 2,
+            "mean_ic": 0.02727739150945219,
+            "the_mean_moves_by_at_most": 0.0018438410100628526,
+            "its_side_could_change": false,
+            "t": 0.6137867212819169,
+            "t_lowest": 0.5553876408644991,
+            "t_highest": 0.6758535626575821,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.2556761588122085,
+            "the_noise_bar_moves_by_at_most": 0.0061158847847120335,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-SEASON": {
+          "id": "WS06-SEASON",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 88,
+            "months_touched": 12,
+            "mean_ic": -0.01945553851208928,
+            "the_mean_moves_by_at_most": 0.0017505698873676125,
+            "its_side_could_change": false,
+            "t": -1.2118770204575653,
+            "t_lowest": -1.3641043378483915,
+            "t_highest": -1.068992413986485,
+            "students_bar": 1.9876082815890705,
+            "noise_bar": 2.227320688890665,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": -0.01945553851208928,
+              "moves_by_at_most": 0.0017505698873676125
+            },
+            "63": {
+              "mean_ic": 0.0014866270683936676,
+              "moves_by_at_most": 0.0018339303581946418
+            },
+            "126": {
+              "mean_ic": 0.019721812018222117,
+              "moves_by_at_most": 0.0020006512998487
+            },
+            "252": {
+              "mean_ic": 0.010963323504841662,
+              "moves_by_at_most": 0.002370002309051537
+            }
+          },
+          "discovery_21": {
+            "months": 57,
+            "mean_ic": -0.038971138060496055,
+            "moves_by_at_most": 0.002702634212076314,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 27,
+            "months_touched": 4,
+            "mean_ic": -0.044591549323073625,
+            "the_mean_moves_by_at_most": 0.001901856333081806,
+            "its_side_could_change": false,
+            "t": -1.8333167777799781,
+            "t_lowest": -1.9908249782537724,
+            "t_highest": -1.6878782302968136,
+            "students_bar": 2.0555294386428735,
+            "noise_bar": 2.2097352475208663,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 12,
+            "months_touched": 2,
+            "mean_ic": -0.0696817364260111,
+            "the_mean_moves_by_at_most": 0.0021385017421602787,
+            "its_side_could_change": false,
+            "t": -2.232024235871953,
+            "t_lowest": -2.423110670042893,
+            "t_highest": -2.0593411175179956,
+            "students_bar": 2.200985160091639,
+            "noise_bar": 2.1471739450371445,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": true,
+            "the_verdict_could_change": true
+          }
+        },
+        "WS06-STEADY": {
+          "id": "WS06-STEADY",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 88,
+            "months_touched": 12,
+            "mean_ic": 0.005411451228262674,
+            "the_mean_moves_by_at_most": 0.0017505698873676125,
+            "its_side_could_change": false,
+            "t": 0.26634509029126646,
+            "t_lowest": 0.17578683498006664,
+            "t_highest": 0.36155023085249094,
+            "students_bar": 2.8803859483458276,
+            "noise_bar": 3.1691388334309227,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.005411451228262674,
+              "moves_by_at_most": 0.0017505698873676125
+            },
+            "63": {
+              "mean_ic": 0.002618226618860252,
+              "moves_by_at_most": 0.0018339303581946418
+            },
+            "126": {
+              "mean_ic": 0.0017529665458043255,
+              "moves_by_at_most": 0.0020006512998487
+            },
+            "252": {
+              "mean_ic": 0.002265910855498537,
+              "moves_by_at_most": 0.002370002309051537
+            }
+          },
+          "discovery_21": {
+            "months": 57,
+            "mean_ic": 0.002543681375325202,
+            "moves_by_at_most": 0.002702634212076314,
+            "its_sign_could_change": true
+          },
+          "fixed_offset_63": {
+            "months": 27,
+            "months_touched": 4,
+            "mean_ic": -0.006195423931763128,
+            "the_mean_moves_by_at_most": 0.001901856333081806,
+            "its_side_could_change": false,
+            "t": -0.17901902214158968,
+            "t_lowest": -0.24071405641439717,
+            "t_highest": -0.12068490967657694,
+            "students_bar": 2.0555294386428735,
+            "noise_bar": 2.2109538374404445,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 12,
+            "months_touched": 2,
+            "mean_ic": -0.04712498740745977,
+            "the_mean_moves_by_at_most": 0.0021385017421602787,
+            "its_side_could_change": false,
+            "t": -1.1240705178742405,
+            "t_lowest": -1.2210821465042185,
+            "t_highest": -1.0341029859176405,
+            "students_bar": 2.200985160091639,
+            "noise_bar": 2.121757063192252,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS02-ACCR": {
+          "id": "WS02-ACCR",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 7,
+            "mean_ic": -0.015047299970563045,
+            "the_mean_moves_by_at_most": 0.001269376598835998,
+            "its_side_could_change": false,
+            "t": -1.4260456322673145,
+            "t_lowest": -1.6496501750249806,
+            "t_highest": -1.228795885834222,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.0406979146530824,
+            "the_noise_bar_moves_by_at_most": 0.44260131059709495,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": -0.015047299970563045,
+              "moves_by_at_most": 0.001269376598835998
+            },
+            "63": {
+              "mean_ic": -0.01614088228830426,
+              "moves_by_at_most": 0.0011794289878871227
+            },
+            "126": {
+              "mean_ic": -0.013605066631323473,
+              "moves_by_at_most": 0.0006340669184921347
+            },
+            "252": {
+              "mean_ic": -0.026385945366127588,
+              "moves_by_at_most": 0.0001083351066107496
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": -0.020649385318131076,
+            "moves_by_at_most": 0.0018315290926062256,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 2,
+            "mean_ic": -0.005628485729914203,
+            "the_mean_moves_by_at_most": 0.001961504200405421,
+            "its_side_could_change": false,
+            "t": -0.2836613494346193,
+            "t_lowest": -0.41523567288483937,
+            "t_highest": -0.17130790829110676,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.0656886657415323,
+            "the_noise_bar_moves_by_at_most": 0.5013393835550333,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 1,
+            "mean_ic": -0.006307338903479331,
+            "the_mean_moves_by_at_most": 0.00038926094235828754,
+            "its_side_could_change": false,
+            "t": -0.2248381314347778,
+            "t_lowest": -0.2421927656161504,
+            "t_highest": -0.20797496869422893,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.0354286359608023,
+            "the_noise_bar_moves_by_at_most": 0.06472933452096763,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS02-ALL": {
+          "id": "WS02-ALL",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 7,
+            "mean_ic": 0.004147445814160399,
+            "the_mean_moves_by_at_most": 0.0003716444077563593,
+            "its_side_could_change": false,
+            "t": 0.5109734199766601,
+            "t_lowest": 0.4524060064660599,
+            "t_highest": 0.5729459886970428,
+            "students_bar": 2.870651523836545,
+            "noise_bar": 3.25023232816091,
+            "the_noise_bar_moves_by_at_most": 0.22464379067879214,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.004147445814160399,
+              "moves_by_at_most": 0.0003716444077563593
+            },
+            "63": {
+              "mean_ic": 0.016183037627229623,
+              "moves_by_at_most": 0.0002339679128292536
+            },
+            "126": {
+              "mean_ic": 0.030651691924237397,
+              "moves_by_at_most": 0.00012248803568125878
+            },
+            "252": {
+              "mean_ic": 0.030670377894665545,
+              "moves_by_at_most": 2.0172826047457164e-05
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": 0.004731839949673722,
+            "moves_by_at_most": 0.0005362297883341755,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 2,
+            "mean_ic": 0.022568171626005117,
+            "the_mean_moves_by_at_most": 0.00039398477187266306,
+            "its_side_could_change": false,
+            "t": 1.730813437814977,
+            "t_lowest": 1.6608844663615512,
+            "t_highest": 1.8041684569948175,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.3434243700290787,
+            "the_noise_bar_moves_by_at_most": 0.12524296560083403,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 1,
+            "mean_ic": 0.035968701420702416,
+            "the_mean_moves_by_at_most": 6.259128564705353e-05,
+            "its_side_could_change": false,
+            "t": 1.6138393541595542,
+            "t_lowest": 1.6063614736889835,
+            "t_highest": 1.6213608363713727,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.2154454776810417,
+            "the_noise_bar_moves_by_at_most": 0.015027202495415004,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS02-CFOA": {
+          "id": "WS02-CFOA",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 7,
+            "mean_ic": 0.01779927060996852,
+            "the_mean_moves_by_at_most": 0.00027889049950422364,
+            "its_side_could_change": false,
+            "t": 1.4371014856844757,
+            "t_lowest": 1.3938895826563455,
+            "t_highest": 1.481615821639782,
+            "students_bar": 2.870651523836545,
+            "noise_bar": 3.258164095387624,
+            "the_noise_bar_moves_by_at_most": 0.18301280703463574,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.01779927060996852,
+              "moves_by_at_most": 0.00027889049950422364
+            },
+            "63": {
+              "mean_ic": 0.03549420180056028,
+              "moves_by_at_most": 0.00014883662198479864
+            },
+            "126": {
+              "mean_ic": 0.06563094592588548,
+              "moves_by_at_most": 8.011210320810232e-05
+            },
+            "252": {
+              "mean_ic": 0.09524277959534617,
+              "moves_by_at_most": 1.3251322487527746e-05
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": 0.02165676783034378,
+            "moves_by_at_most": 0.00040239914928466553,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 2,
+            "mean_ic": 0.042330822274532574,
+            "the_mean_moves_by_at_most": 0.0002506563671292563,
+            "its_side_could_change": false,
+            "t": 1.8174396930175267,
+            "t_lowest": 1.7915259194052997,
+            "t_highest": 1.8437955432258744,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.236838049781826,
+            "the_noise_bar_moves_by_at_most": 0.07989121210659755,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 1,
+            "mean_ic": 0.05969888790521872,
+            "the_mean_moves_by_at_most": 3.829907714911005e-05,
+            "its_side_could_change": false,
+            "t": 1.9070703223616117,
+            "t_lowest": 1.9034363562271266,
+            "t_highest": 1.9107135042654648,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.1756508444172185,
+            "the_noise_bar_moves_by_at_most": 0.009591937466364442,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS02-DGPA": {
+          "id": "WS02-DGPA",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 7,
+            "mean_ic": -0.013628534073637105,
+            "the_mean_moves_by_at_most": 0.0006822735050291684,
+            "its_side_could_change": false,
+            "t": -1.2339603072559782,
+            "t_lowest": -1.3423124437255036,
+            "t_highest": -1.1328755088343867,
+            "students_bar": 2.870651523836545,
+            "noise_bar": 3.2843826334853574,
+            "the_noise_bar_moves_by_at_most": 0.34487881177207846,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": -0.013628534073637105,
+              "moves_by_at_most": 0.0006822735050291684
+            },
+            "63": {
+              "mean_ic": -0.03135573281263,
+              "moves_by_at_most": 0.0005052336229766215
+            },
+            "126": {
+              "mean_ic": -0.033685590297149036,
+              "moves_by_at_most": 0.0002742707931667243
+            },
+            "252": {
+              "mean_ic": -0.026890225224620607,
+              "moves_by_at_most": 4.72346392381106e-05
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": -0.01791196126384326,
+            "moves_by_at_most": 0.0009844232001135144,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 2,
+            "mean_ic": -0.02786963269393372,
+            "the_mean_moves_by_at_most": 0.0008426105085257337,
+            "its_side_could_change": false,
+            "t": -1.2305085734967147,
+            "t_lowest": -1.305569709253242,
+            "t_highest": -1.159677899773363,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.418385071889059,
+            "the_noise_bar_moves_by_at_most": 0.24064640864549025,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 1,
+            "mean_ic": -0.03243567334449551,
+            "the_mean_moves_by_at_most": 0.00013848450914520345,
+            "its_side_could_change": false,
+            "t": -1.056096549657872,
+            "t_lowest": -1.0655789182103084,
+            "t_highest": -1.0467022835752529,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.2738353793948787,
+            "the_noise_bar_moves_by_at_most": 0.02909462838139243,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS02-GPA": {
+          "id": "WS02-GPA",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 7,
+            "mean_ic": -0.001968078729768628,
+            "the_mean_moves_by_at_most": 0.0006145610628810056,
+            "its_side_could_change": false,
+            "t": -0.1421262785066099,
+            "t_lowest": -0.1913682221061758,
+            "t_highest": -0.09532396132665837,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.3066709645081795,
+            "the_noise_bar_moves_by_at_most": 0.25631303409677164,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": -0.001968078729768628,
+              "moves_by_at_most": 0.0006145610628810056
+            },
+            "63": {
+              "mean_ic": 0.006056667133730358,
+              "moves_by_at_most": 0.0004394968152532601
+            },
+            "126": {
+              "mean_ic": 0.016634749756955194,
+              "moves_by_at_most": 0.0002383384305410755
+            },
+            "252": {
+              "mean_ic": 0.03992619351768364,
+              "moves_by_at_most": 4.096331573511491e-05
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": 0.006333455491389698,
+            "moves_by_at_most": 0.0008867238192997367,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 2,
+            "mean_ic": 0.0076393445992674145,
+            "the_mean_moves_by_at_most": 0.0007352378314658581,
+            "its_side_could_change": false,
+            "t": 0.316668408725224,
+            "t_lowest": 0.2795527955790082,
+            "t_highest": 0.3555896063575632,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.414565971474624,
+            "the_noise_bar_moves_by_at_most": 0.2132203911154078,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 1,
+            "mean_ic": 0.0156070681760543,
+            "the_mean_moves_by_at_most": 0.00011903230594172068,
+            "its_side_could_change": false,
+            "t": 0.4943380539926992,
+            "t_lowest": 0.48866080016411834,
+            "t_highest": 0.5000597930324762,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.339266629652366,
+            "the_noise_bar_moves_by_at_most": 0.026073490129748134,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS02-INVCH": {
+          "id": "WS02-INVCH",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 7,
+            "mean_ic": 0.0016867335975424545,
+            "the_mean_moves_by_at_most": 0.00040690674685863094,
+            "its_side_could_change": false,
+            "t": 0.14836870678852002,
+            "t_lowest": 0.11015721615914177,
+            "t_highest": 0.188296162392676,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.3388576907386622,
+            "the_noise_bar_moves_by_at_most": 0.1758607571367068,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.0016867335975424545,
+              "moves_by_at_most": 0.00040690674685863094
+            },
+            "63": {
+              "mean_ic": 0.01340620729774623,
+              "moves_by_at_most": 0.00025318207144127365
+            },
+            "126": {
+              "mean_ic": 0.024953911221035203,
+              "moves_by_at_most": 0.00013623513990885933
+            },
+            "252": {
+              "mean_ic": 0.011490936172885512,
+              "moves_by_at_most": 2.2838055219712033e-05
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": -0.004575670710350353,
+            "moves_by_at_most": 0.000587108306181739,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 2,
+            "mean_ic": 0.017574632310006666,
+            "the_mean_moves_by_at_most": 0.00042234806456694783,
+            "its_side_could_change": false,
+            "t": 0.9614392064656248,
+            "t_lowest": 0.9216862682570777,
+            "t_highest": 1.0026546334703554,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.362004627784739,
+            "the_noise_bar_moves_by_at_most": 0.11854822835982715,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 1,
+            "mean_ic": 0.030300389598263384,
+            "the_mean_moves_by_at_most": 6.579729378840773e-05,
+            "its_side_could_change": false,
+            "t": 1.1144135447449228,
+            "t_lowest": 1.1092151393185408,
+            "t_highest": 1.1196380583861696,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.2405253379064782,
+            "the_noise_bar_moves_by_at_most": 0.01429246127103978,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS02-NOA": {
+          "id": "WS02-NOA",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 7,
+            "mean_ic": 0.014198299017228522,
+            "the_mean_moves_by_at_most": 0.0004141408789188395,
+            "its_side_could_change": false,
+            "t": 1.8338989414767797,
+            "t_lowest": 1.7247055780463543,
+            "t_highest": 1.9503807732613692,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.24600569345678,
+            "the_noise_bar_moves_by_at_most": 0.18724804171080933,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.014198299017228522,
+              "moves_by_at_most": 0.0004141408789188395
+            },
+            "63": {
+              "mean_ic": 0.028936597820730665,
+              "moves_by_at_most": 0.00027689573661387323
+            },
+            "126": {
+              "mean_ic": 0.04198408239675865,
+              "moves_by_at_most": 0.00014372035246455666
+            },
+            "252": {
+              "mean_ic": 0.0643862972716713,
+              "moves_by_at_most": 2.3551430923416798e-05
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": 0.019458386767389077,
+            "moves_by_at_most": 0.0005975461252971827,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 2,
+            "mean_ic": 0.02165586700686455,
+            "the_mean_moves_by_at_most": 0.0004677911144473471,
+            "its_side_could_change": false,
+            "t": 2.1777820219135196,
+            "t_lowest": 2.0539346771722258,
+            "t_highest": 2.311251466582167,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.319886822692711,
+            "the_noise_bar_moves_by_at_most": 0.14102574159882542,
+            "clears_both": false,
+            "the_verdict_could_change": true
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 1,
+            "mean_ic": 0.04256378518315721,
+            "the_mean_moves_by_at_most": 7.585402838178073e-05,
+            "its_side_could_change": false,
+            "t": 2.3438323540688946,
+            "t_lowest": 2.329583139339998,
+            "t_highest": 2.358205319958705,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.174795092885919,
+            "the_noise_bar_moves_by_at_most": 0.017206134908808846,
+            "clears_both": true,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS02-PACC": {
+          "id": "WS02-PACC",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 7,
+            "mean_ic": -0.004486455337008548,
+            "the_mean_moves_by_at_most": 0.00028931634891378455,
+            "its_side_could_change": false,
+            "t": -0.4158998707649509,
+            "t_lowest": -0.4506262707419084,
+            "t_highest": -0.3823710367906226,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.24149797689857,
+            "the_noise_bar_moves_by_at_most": 0.14870804516705993,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": -0.004486455337008548,
+              "moves_by_at_most": 0.00028931634891378455
+            },
+            "63": {
+              "mean_ic": -0.0031308341038077878,
+              "moves_by_at_most": 0.00015747865421545596
+            },
+            "126": {
+              "mean_ic": -0.014002509868270334,
+              "moves_by_at_most": 8.458930669998084e-05
+            },
+            "252": {
+              "mean_ic": -0.04680900447487347,
+              "moves_by_at_most": 1.3963920690431837e-05
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": -0.007292186358908183,
+            "moves_by_at_most": 0.0004174421605756034,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 2,
+            "mean_ic": 0.002225185994819368,
+            "the_mean_moves_by_at_most": 0.0002650519327315407,
+            "its_side_could_change": false,
+            "t": 0.1021327673565423,
+            "t_lowest": 0.0891139736950619,
+            "t_highest": 0.11540329100554643,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.253990704681924,
+            "the_noise_bar_moves_by_at_most": 0.0848705991659906,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 1,
+            "mean_ic": -0.003113053685216762,
+            "the_mean_moves_by_at_most": 4.073176107560062e-05,
+            "its_side_could_change": false,
+            "t": -0.09882853138689751,
+            "t_lowest": -0.10025581186122669,
+            "t_highest": -0.09740506656622215,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.2192041800042057,
+            "the_noise_bar_moves_by_at_most": 0.01027839299623956,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "known_null": {
+          "id": "P1-KNOWN-NULL",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 7,
+            "mean_ic": 0.002096449329136787,
+            "the_mean_moves_by_at_most": 0.0001800434924511975,
+            "its_side_could_change": false,
+            "t": 0.4460340085647933,
+            "t_lowest": 0.39699061933008767,
+            "t_highest": 0.497804228706112,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.2440804108450996,
+            "the_noise_bar_moves_by_at_most": 0.10753632563884175,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.002096449329136787,
+              "moves_by_at_most": 0.0001800434924511975
+            },
+            "63": {
+              "mean_ic": 0.00813325936455998,
+              "moves_by_at_most": 7.99627775830691e-05
+            },
+            "126": {
+              "mean_ic": 0.01628066926464465,
+              "moves_by_at_most": 4.2645290581162325e-05
+            },
+            "252": {
+              "mean_ic": 0.02766007432040279,
+              "moves_by_at_most": 7.083166794205639e-06
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": 0.008244788095424532,
+            "moves_by_at_most": 0.00025977703910815643,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 2,
+            "mean_ic": 0.009200172706788202,
+            "the_mean_moves_by_at_most": 0.00013533714134856542,
+            "its_side_could_change": false,
+            "t": 1.184609621696262,
+            "t_lowest": 1.1514734266073785,
+            "t_highest": 1.2186625184521478,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.2360093013606948,
+            "the_noise_bar_moves_by_at_most": 0.047680041501345194,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 1,
+            "mean_ic": 0.014834597353565718,
+            "the_mean_moves_by_at_most": 2.0018960075840304e-05,
+            "its_side_could_change": false,
+            "t": 1.3911642028339117,
+            "t_lowest": 1.38659238007603,
+            "t_highest": 1.3957538284566482,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.107821724459216,
+            "the_noise_bar_moves_by_at_most": 0.005520646634683324,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "known_null_2": {
+          "id": "P1-KNOWN-NULL-2",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 7,
+            "mean_ic": 0.005312285027581615,
+            "the_mean_moves_by_at_most": 0.0001800434924511975,
+            "its_side_could_change": false,
+            "t": 1.0321813921201877,
+            "t_lowest": 0.9731599078097377,
+            "t_highest": 1.0941926123918801,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.2071509668791425,
+            "the_noise_bar_moves_by_at_most": 0.10645136343061967,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.005312285027581615,
+              "moves_by_at_most": 0.0001800434924511975
+            },
+            "63": {
+              "mean_ic": 0.014319810447306736,
+              "moves_by_at_most": 7.99627775830691e-05
+            },
+            "126": {
+              "mean_ic": 0.02201866849318342,
+              "moves_by_at_most": 4.2645290581162325e-05
+            },
+            "252": {
+              "mean_ic": 0.0400001102405219,
+              "moves_by_at_most": 7.083166794205639e-06
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": 0.005587095750477167,
+            "moves_by_at_most": 0.00025977703910815643,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 2,
+            "mean_ic": 0.01457736927074146,
+            "the_mean_moves_by_at_most": 0.00013533714134856542,
+            "its_side_could_change": false,
+            "t": 1.8724398678894267,
+            "t_lowest": 1.8301465530462828,
+            "t_highest": 1.9159003471598308,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.2619188642784827,
+            "the_noise_bar_moves_by_at_most": 0.048031674591706874,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 1,
+            "mean_ic": 0.02844605629430255,
+            "the_mean_moves_by_at_most": 2.0018960075840304e-05,
+            "its_side_could_change": false,
+            "t": 2.2770718703991872,
+            "t_lowest": 2.2717012200559705,
+            "t_highest": 2.2824603673490422,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.1509387166830236,
+            "the_noise_bar_moves_by_at_most": 0.00559808332164069,
+            "clears_both": true,
+            "the_verdict_could_change": false
+          }
+        },
+        "P1-KNOWN-NULL-3": {
+          "id": "P1-KNOWN-NULL-3",
+          "reads": "clears both bars",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 7,
+            "mean_ic": 0.011603491144124045,
+            "the_mean_moves_by_at_most": 0.0001800434924511975,
+            "its_side_could_change": false,
+            "t": 2.8044874295858246,
+            "t_lowest": 2.6786647513183524,
+            "t_highest": 2.9382875391412346,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.303408736621385,
+            "the_noise_bar_moves_by_at_most": 0.10927935191900184,
+            "clears_both": true,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.011603491144124045,
+              "moves_by_at_most": 0.0001800434924511975
+            },
+            "63": {
+              "mean_ic": 0.021936486645483488,
+              "moves_by_at_most": 7.99627775830691e-05
+            },
+            "126": {
+              "mean_ic": 0.02985331016019576,
+              "moves_by_at_most": 4.2645290581162325e-05
+            },
+            "252": {
+              "mean_ic": 0.0420201280929062,
+              "moves_by_at_most": 7.083166794205639e-06
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": 0.018546335201889946,
+            "moves_by_at_most": 0.00025977703910815643,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 2,
+            "mean_ic": 0.02522388404683975,
+            "the_mean_moves_by_at_most": 0.00013533714134856542,
+            "its_side_could_change": false,
+            "t": 3.6805478521430666,
+            "t_lowest": 3.6050606094587208,
+            "t_highest": 3.7584060389443215,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.298244087221759,
+            "the_noise_bar_moves_by_at_most": 0.04852466439790959,
+            "clears_both": true,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 1,
+            "mean_ic": 0.033613944704232866,
+            "the_mean_moves_by_at_most": 2.0018960075840304e-05,
+            "its_side_could_change": false,
+            "t": 2.8898962589658708,
+            "t_lowest": 2.883039031315661,
+            "t_highest": 2.8967779625259737,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.1502539939025898,
+            "the_noise_bar_moves_by_at_most": 0.00559685358225348,
+            "clears_both": true,
+            "the_verdict_could_change": false
+          }
+        },
+        "P1-KNOWN-NULL-4": {
+          "id": "P1-KNOWN-NULL-4",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": true,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 7,
+            "mean_ic": -0.0035358511002715047,
+            "the_mean_moves_by_at_most": 0.0001800434924511975,
+            "its_side_could_change": false,
+            "t": -0.7945491209402978,
+            "t_lowest": -0.8595632401161157,
+            "t_highest": -0.7331464951823798,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.2742342956084527,
+            "the_noise_bar_moves_by_at_most": 0.10842222647800659,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": -0.0035358511002715047,
+              "moves_by_at_most": 0.0001800434924511975
+            },
+            "63": {
+              "mean_ic": -0.0010275168493931485,
+              "moves_by_at_most": 7.99627775830691e-05
+            },
+            "126": {
+              "mean_ic": -0.0010891019294482643,
+              "moves_by_at_most": 4.2645290581162325e-05
+            },
+            "252": {
+              "mean_ic": -0.002692352848669505,
+              "moves_by_at_most": 7.083166794205639e-06
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": -0.0033203716083305434,
+            "moves_by_at_most": 0.00025977703910815643,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 2,
+            "mean_ic": 0.0036994515721194086,
+            "the_mean_moves_by_at_most": 0.00013533714134856542,
+            "its_side_could_change": false,
+            "t": 0.4394037259011987,
+            "t_lowest": 0.4180673490178272,
+            "t_highest": 0.46128401349064485,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.2605071890174937,
+            "the_noise_bar_moves_by_at_most": 0.04801251596150591,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 1,
+            "mean_ic": -0.0003701123516068457,
+            "the_mean_moves_by_at_most": 2.0018960075840304e-05,
+            "its_side_could_change": false,
+            "t": -0.026190496409906085,
+            "t_lowest": -0.027647651576899586,
+            "t_highest": -0.024737608341900686,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.2177713039641476,
+            "the_noise_bar_moves_by_at_most": 0.00571811243018816,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS00-H2016": {
+          "id": "WS00-H2016",
+          "reads": "not shown in 2016-2021",
+          "has_a_verdict_at_its_tier": true,
+          "months_from_to": [
+            "2016-01-04",
+            "2021-08-02"
+          ],
+          "headline_21": {
+            "months": 68,
+            "months_touched": 21,
+            "mean_ic": -0.006605092752870138,
+            "the_mean_moves_by_at_most": 0.004328876210400221,
+            "its_side_could_change": false,
+            "t": -0.4362574362807425,
+            "t_lowest": -0.7716280211611786,
+            "t_highest": -0.1412859106108839,
+            "students_bar": 1.996008354025296,
+            "noise_bar": 2.288660604677481,
+            "the_noise_bar_moves_by_at_most": 0.13868230574014762,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        }
+      },
+      "summary": {
+        "verdicts": 26,
+        "headline_verdicts_that_could_change": [],
+        "headline_means_whose_side_could_change": [],
+        "discovery_signs_that_could_change": [
+          "WS06-HIGH52",
+          "WS06-LOWIVOL",
+          "WS06-STEADY"
+        ],
+        "fixed_offsets_that_could_change": [
+          "WS06-INDMOM 63",
+          "WS06-INDMOM 126",
+          "WS06-REVIND 63",
+          "WS06-SEASON 126",
+          "WS02-NOA 63"
+        ]
+      }
+    },
+    "sp400": {
+      "holds_with_a_wrong_day_in_them": {},
+      "places_moved": [],
+      "entries": {
+        "WS06-BOLL": {
+          "id": "WS06-BOLL",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 99,
+            "months_touched": 0,
+            "mean_ic": 0.004551937587412018,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.3963481750258617,
+            "t_lowest": 0.3963481750258618,
+            "t_highest": 0.3963481750258618,
+            "students_bar": 1.9844674545084815,
+            "noise_bar": 2.084496987789068,
+            "the_noise_bar_moves_by_at_most": 4.440892098500626e-16,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.004551937587412018,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": 0.0013396722656442487,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": -0.009131582369717249,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": -0.006253216258193872,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 68,
+            "mean_ic": 0.011016725394128702,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 31,
+            "months_touched": 0,
+            "mean_ic": 0.03385663072123682,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 1.6197318389242537,
+            "t_lowest": 1.6197318389242537,
+            "t_highest": 1.6197318389242537,
+            "students_bar": 2.0422724563012378,
+            "noise_bar": 2.0327754855758973,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 14,
+            "months_touched": 0,
+            "mean_ic": 0.03299722228999382,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.8978012401614951,
+            "t_lowest": 0.897801240161495,
+            "t_highest": 0.897801240161495,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.217686892856002,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-GOLDEN": {
+          "id": "WS06-GOLDEN",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 91,
+            "months_touched": 0,
+            "mean_ic": -0.001978390657503179,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.1046440539755271,
+            "t_lowest": -0.1046440539755271,
+            "t_highest": -0.1046440539755271,
+            "students_bar": 1.9866745407037683,
+            "noise_bar": 2.1457335218750724,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": -0.001978390657503179,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": -0.0034018234086148806,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": 0.00039338038866766075,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": -0.006858282213848391,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 60,
+            "mean_ic": 0.004693115387321157,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 28,
+            "months_touched": 0,
+            "mean_ic": 0.0012430695392510421,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.04196283806489178,
+            "t_lowest": 0.04196283806489178,
+            "t_highest": 0.04196283806489178,
+            "students_bar": 2.0518305164802846,
+            "noise_bar": 2.091419653273183,
+            "the_noise_bar_moves_by_at_most": 4.440892098500626e-16,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 13,
+            "months_touched": 0,
+            "mean_ic": -0.0232412379644696,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.6710601493825574,
+            "t_lowest": -0.6710601493825574,
+            "t_highest": -0.6710601493825574,
+            "students_bar": 2.1788128296672284,
+            "noise_bar": 2.240872352348841,
+            "the_noise_bar_moves_by_at_most": 4.440892098500626e-16,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-HIGH52": {
+          "id": "WS06-HIGH52",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 88,
+            "months_touched": 0,
+            "mean_ic": 0.008622973162531853,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.3804356830142416,
+            "t_lowest": 0.3804356830142415,
+            "t_highest": 0.3804356830142415,
+            "students_bar": 1.9876082815890705,
+            "noise_bar": 2.2014844356337404,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.008622973162531853,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": 0.004822282079394629,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": 0.010644782051133292,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": 0.011159322751956554,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 57,
+            "mean_ic": 0.0032394316534883347,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 27,
+            "months_touched": 0,
+            "mean_ic": -0.012827872813466071,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.33655031231192123,
+            "t_lowest": -0.3365503123119212,
+            "t_highest": -0.3365503123119212,
+            "students_bar": 2.0555294386428735,
+            "noise_bar": 2.0783463922478536,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 12,
+            "months_touched": 0,
+            "mean_ic": -0.011633009910031944,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.31061086640989277,
+            "t_lowest": -0.31061086640989277,
+            "t_highest": -0.31061086640989277,
+            "students_bar": 2.200985160091639,
+            "noise_bar": 2.174425963040397,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-INDMOM": {
+          "id": "WS06-INDMOM",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 94,
+            "months_touched": 0,
+            "mean_ic": 0.003615767830672093,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.235802276812881,
+            "t_lowest": 0.235802276812881,
+            "t_highest": 0.235802276812881,
+            "students_bar": 1.985801814345823,
+            "noise_bar": 2.066658997515665,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.003615767830672093,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": 0.014658100562862559,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": 0.02301914010628474,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": 0.022038264158308223,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 63,
+            "mean_ic": 0.002177559422495134,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 29,
+            "months_touched": 0,
+            "mean_ic": 0.014172914654906868,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.622716645858986,
+            "t_lowest": 0.622716645858986,
+            "t_highest": 0.622716645858986,
+            "students_bar": 2.048407141795245,
+            "noise_bar": 1.9798763835614568,
+            "the_noise_bar_moves_by_at_most": 2.220446049250313e-16,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 13,
+            "months_touched": 0,
+            "mean_ic": 0.024403907525649454,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.754291627783565,
+            "t_lowest": 0.754291627783565,
+            "t_highest": 0.754291627783565,
+            "students_bar": 2.1788128296672284,
+            "noise_bar": 2.161304043695472,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-LOWIVOL": {
+          "id": "WS06-LOWIVOL",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 100,
+            "months_touched": 0,
+            "mean_ic": 0.016844734664600697,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 1.0283059491781166,
+            "t_lowest": 1.0283059491781166,
+            "t_highest": 1.0283059491781166,
+            "students_bar": 1.9842169515864172,
+            "noise_bar": 2.0980678267150985,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.016844734664600697,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": 0.009524222209601835,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": 0.014861137803575477,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": 0.02254829729487583,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 69,
+            "mean_ic": 0.00834406253146146,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 31,
+            "months_touched": 0,
+            "mean_ic": 0.016610960203296263,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.5090474646102275,
+            "t_lowest": 0.5090474646102275,
+            "t_highest": 0.5090474646102275,
+            "students_bar": 2.0422724563012378,
+            "noise_bar": 2.032089953064268,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 14,
+            "months_touched": 0,
+            "mean_ic": 0.022587948139123924,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.5159913829694552,
+            "t_lowest": 0.5159913829694553,
+            "t_highest": 0.5159913829694553,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.1928129300504553,
+            "the_noise_bar_moves_by_at_most": 4.440892098500626e-16,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-LOWVOL": {
+          "id": "WS06-LOWVOL",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 88,
+            "months_touched": 0,
+            "mean_ic": 0.013212036373987096,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.5588263444963588,
+            "t_lowest": 0.5588263444963588,
+            "t_highest": 0.5588263444963588,
+            "students_bar": 1.9876082815890705,
+            "noise_bar": 2.2248725666918974,
+            "the_noise_bar_moves_by_at_most": 4.440892098500626e-16,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.013212036373987096,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": 0.007251904797424459,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": 0.008167806686280567,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": 0.017205256148864808,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 57,
+            "mean_ic": -0.0003225854224487938,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 27,
+            "months_touched": 0,
+            "mean_ic": -0.011355738342120943,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.25585446886534025,
+            "t_lowest": -0.2558544688653402,
+            "t_highest": -0.2558544688653402,
+            "students_bar": 2.0555294386428735,
+            "noise_bar": 2.0655771991330676,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 12,
+            "months_touched": 0,
+            "mean_ic": -0.009927062691784581,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.147483312796181,
+            "t_lowest": -0.147483312796181,
+            "t_highest": -0.147483312796181,
+            "students_bar": 2.200985160091639,
+            "noise_bar": 2.106403062765623,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-MACD": {
+          "id": "WS06-MACD",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 96,
+            "months_touched": 0,
+            "mean_ic": 0.004270245974413733,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.3367805502710257,
+            "t_lowest": 0.33678055027102577,
+            "t_highest": 0.33678055027102577,
+            "students_bar": 1.9852510035054978,
+            "noise_bar": 2.145615955090218,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.004270245974413733,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": 0.0013924380204199248,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": 0.0019961075061363455,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": 0.0030058493581515827,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 65,
+            "mean_ic": 0.012300242783405897,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 30,
+            "months_touched": 0,
+            "mean_ic": -0.05399691891468046,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -2.1097018372279335,
+            "t_lowest": -2.1097018372279335,
+            "t_highest": -2.1097018372279335,
+            "students_bar": 2.045229642132704,
+            "noise_bar": 2.0708158334005646,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": true,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 14,
+            "months_touched": 0,
+            "mean_ic": -0.08369577245545158,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -1.928294326923014,
+            "t_lowest": -1.928294326923014,
+            "t_highest": -1.928294326923014,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.1772650710873034,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-RESMOM": {
+          "id": "WS06-RESMOM",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 64,
+            "months_touched": 0,
+            "mean_ic": 0.009565750450718434,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.5081501288994997,
+            "t_lowest": 0.5081501288994997,
+            "t_highest": 0.5081501288994997,
+            "students_bar": 1.998340542520741,
+            "noise_bar": 2.058047033954212,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.009565750450718434,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": 0.012385747043082098,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": 0.010122737816797806,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": -8.69888648939944e-05,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 33,
+            "mean_ic": 0.008547435493377558,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 19,
+            "months_touched": 0,
+            "mean_ic": 0.003984771968214523,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.1653218368092634,
+            "t_lowest": 0.16532183680926338,
+            "t_highest": 0.16532183680926338,
+            "students_bar": 2.1009220402410382,
+            "noise_bar": 1.960773640547731,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 8,
+            "months_touched": 0,
+            "mean_ic": -0.036225297736790285,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -1.7579088604099062,
+            "t_lowest": -1.7579088604099062,
+            "t_highest": -1.7579088604099062,
+            "students_bar": 2.364624251592784,
+            "noise_bar": 2.081026479594254,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-REV1M": {
+          "id": "WS06-REV1M",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 99,
+            "months_touched": 0,
+            "mean_ic": 0.005155080691520866,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.35091222197534105,
+            "t_lowest": 0.35091222197534105,
+            "t_highest": 0.35091222197534105,
+            "students_bar": 1.9844674545084815,
+            "noise_bar": 2.1325287336071286,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.005155080691520866,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": 0.008153342692481668,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": -0.002789077454401905,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": 0.0007954509766918668,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 68,
+            "mean_ic": 0.012879844517810128,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 31,
+            "months_touched": 0,
+            "mean_ic": 0.038121321712339826,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 1.539460288479931,
+            "t_lowest": 1.539460288479931,
+            "t_highest": 1.539460288479931,
+            "students_bar": 2.0422724563012378,
+            "noise_bar": 2.0578556737516047,
+            "the_noise_bar_moves_by_at_most": 4.440892098500626e-16,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 14,
+            "months_touched": 0,
+            "mean_ic": 0.010941532639343051,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.3489005334491332,
+            "t_lowest": 0.3489005334491332,
+            "t_highest": 0.3489005334491332,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.169397554468289,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-REVIND": {
+          "id": "WS06-REVIND",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 99,
+            "months_touched": 0,
+            "mean_ic": 4.951562582388063e-05,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.004445964568657514,
+            "t_lowest": 0.004445964568657514,
+            "t_highest": 0.004445964568657514,
+            "students_bar": 1.9844674545084815,
+            "noise_bar": 2.024129835794975,
+            "the_noise_bar_moves_by_at_most": 4.440892098500626e-16,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 4.951562582388063e-05,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": 0.004041222900929598,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": 0.0019453507067930039,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": 0.004615559430343934,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 68,
+            "mean_ic": 0.0022114306113225225,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 31,
+            "months_touched": 0,
+            "mean_ic": 0.03448084662955465,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 1.679943762422862,
+            "t_lowest": 1.679943762422862,
+            "t_highest": 1.679943762422862,
+            "students_bar": 2.0422724563012378,
+            "noise_bar": 1.9968685898015628,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 14,
+            "months_touched": 0,
+            "mean_ic": 0.03397614300228538,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 2.5865648915320163,
+            "t_lowest": 2.5865648915320163,
+            "t_highest": 2.5865648915320163,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.198263247357196,
+            "the_noise_bar_moves_by_at_most": 4.440892098500626e-16,
+            "clears_both": true,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-RSI": {
+          "id": "WS06-RSI",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 96,
+            "months_touched": 0,
+            "mean_ic": 0.0019648931187002117,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.15277881568173868,
+            "t_lowest": 0.1527788156817387,
+            "t_highest": 0.1527788156817387,
+            "students_bar": 1.9852510035054978,
+            "noise_bar": 2.0665839600332485,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.0019648931187002117,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": -0.0017411149928912844,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": -0.007567262758659727,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": -0.00992481276446066,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 65,
+            "mean_ic": 0.00860078422902498,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 30,
+            "months_touched": 0,
+            "mean_ic": 0.03541736919733944,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 1.528109110184651,
+            "t_lowest": 1.5281091101846507,
+            "t_highest": 1.5281091101846507,
+            "students_bar": 2.045229642132704,
+            "noise_bar": 2.0655979782534777,
+            "the_noise_bar_moves_by_at_most": 4.440892098500626e-16,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 14,
+            "months_touched": 0,
+            "mean_ic": 0.02416940128792724,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.6864814221717971,
+            "t_lowest": 0.6864814221717971,
+            "t_highest": 0.6864814221717971,
+            "students_bar": 2.1603686564627913,
+            "noise_bar": 2.1684415294770685,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-SEASON": {
+          "id": "WS06-SEASON",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 88,
+            "months_touched": 0,
+            "mean_ic": -0.027512945288722442,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -2.090515542969608,
+            "t_lowest": -2.090515542969608,
+            "t_highest": -2.090515542969608,
+            "students_bar": 1.9876082815890705,
+            "noise_bar": 2.177834607277335,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": -0.027512945288722442,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": -0.0074542056631109795,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": 0.00361461357342233,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": 0.0040730279655425625,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 57,
+            "mean_ic": -0.046675250856728724,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 27,
+            "months_touched": 0,
+            "mean_ic": -0.05157514643453206,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -2.7313319088993446,
+            "t_lowest": -2.7313319088993446,
+            "t_highest": -2.7313319088993446,
+            "students_bar": 2.0555294386428735,
+            "noise_bar": 2.0177865220900824,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": true,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 12,
+            "months_touched": 0,
+            "mean_ic": -0.050124165112421674,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -1.6139578579745122,
+            "t_lowest": -1.6139578579745124,
+            "t_highest": -1.6139578579745124,
+            "students_bar": 2.200985160091639,
+            "noise_bar": 2.1108756662910886,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS06-STEADY": {
+          "id": "WS06-STEADY",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 88,
+            "months_touched": 0,
+            "mean_ic": 0.006267546445005062,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.35991292294212657,
+            "t_lowest": 0.35991292294212657,
+            "t_highest": 0.35991292294212657,
+            "students_bar": 1.9876082815890705,
+            "noise_bar": 2.1580128821644595,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.006267546445005062,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": 0.004984357645831607,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": 0.008568463123904212,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": 0.03844921524899127,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 57,
+            "mean_ic": -0.0033236272592011193,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 27,
+            "months_touched": 0,
+            "mean_ic": 0.00044029327820285276,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.014310797641012115,
+            "t_lowest": 0.014310797641012117,
+            "t_highest": 0.014310797641012117,
+            "students_bar": 2.0555294386428735,
+            "noise_bar": 2.0518569664294946,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 12,
+            "months_touched": 0,
+            "mean_ic": -0.026825864126887988,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.9325536313759173,
+            "t_lowest": -0.9325536313759173,
+            "t_highest": -0.9325536313759173,
+            "students_bar": 2.200985160091639,
+            "noise_bar": 2.046475976259897,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS02-ACCR": {
+          "id": "WS02-ACCR",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 0,
+            "mean_ic": -0.005280487197872448,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.45679505927803327,
+            "t_lowest": -0.4567950592780333,
+            "t_highest": -0.4567950592780333,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.149983986073746,
+            "the_noise_bar_moves_by_at_most": 4.440892098500626e-16,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": -0.005280487197872448,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": -0.0213423451930732,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": -0.029471061166557226,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": -0.05538985070639015,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": -0.00793762715530167,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 0,
+            "mean_ic": -0.02537792202606068,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -1.0912607637660336,
+            "t_lowest": -1.0912607637660339,
+            "t_highest": -1.0912607637660339,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.018180926177309,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 0,
+            "mean_ic": -0.016046089625922834,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.4843968024593048,
+            "t_lowest": -0.4843968024593048,
+            "t_highest": -0.4843968024593048,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.223716374950286,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS02-ALL": {
+          "id": "WS02-ALL",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 0,
+            "mean_ic": -0.006423240043418391,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.6604045814466876,
+            "t_lowest": -0.6604045814466876,
+            "t_highest": -0.6604045814466876,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.0285729790848657,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": -0.006423240043418391,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": -0.017814210597841874,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": -0.014703535431132168,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": -0.0265421602746897,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": -0.008070380978110895,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 0,
+            "mean_ic": -0.01791087871750833,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.9684269232755293,
+            "t_lowest": -0.9684269232755293,
+            "t_highest": -0.9684269232755293,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.068084642137325,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 0,
+            "mean_ic": -0.01287134027030229,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.44994352542509597,
+            "t_lowest": -0.44994352542509597,
+            "t_highest": -0.44994352542509597,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.075386024120211,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS02-CFOA": {
+          "id": "WS02-CFOA",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 0,
+            "mean_ic": 0.008676506712456566,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.8398000536904862,
+            "t_lowest": 0.8398000536904862,
+            "t_highest": 0.8398000536904862,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.074486936847932,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.008676506712456566,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": 0.0139001257380474,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": 0.026860245635643296,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": 0.05427010515617917,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": 0.0033083472490348068,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 0,
+            "mean_ic": 0.012943597794927847,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.625330568898618,
+            "t_lowest": 0.625330568898618,
+            "t_highest": 0.625330568898618,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.0887566702540314,
+            "the_noise_bar_moves_by_at_most": 4.440892098500626e-16,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 0,
+            "mean_ic": 0.023686402482794345,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.9538410084468647,
+            "t_lowest": 0.9538410084468647,
+            "t_highest": 0.9538410084468647,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.225735552818935,
+            "the_noise_bar_moves_by_at_most": 4.440892098500626e-16,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS02-DGPA": {
+          "id": "WS02-DGPA",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 0,
+            "mean_ic": -0.023022993384740672,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -2.321958684318617,
+            "t_lowest": -2.321958684318617,
+            "t_highest": -2.321958684318617,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.046626124235047,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": true
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": -0.023022993384740672,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": -0.04669972038316908,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": -0.05472270523610257,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": -0.06730671894326326,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": -0.030893507184802355,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 0,
+            "mean_ic": -0.04577935368526634,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -2.462886629420683,
+            "t_lowest": -2.4628866294206833,
+            "t_highest": -2.4628866294206833,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.015014818328446,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": true,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 0,
+            "mean_ic": -0.06111229260735206,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -2.221977619592176,
+            "t_lowest": -2.2219776195921765,
+            "t_highest": -2.2219776195921765,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.1300373939982005,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": true,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS02-GPA": {
+          "id": "WS02-GPA",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 0,
+            "mean_ic": -0.008290138898299855,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.635229592257488,
+            "t_lowest": -0.635229592257488,
+            "t_highest": -0.635229592257488,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.03454058827394,
+            "the_noise_bar_moves_by_at_most": 4.440892098500626e-16,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": -0.008290138898299855,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": -0.0050485763506462585,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": 0.00010146134775109064,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": 0.01853441958370925,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": -0.01288764739856272,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 0,
+            "mean_ic": -0.003483745807549018,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.15244271704501527,
+            "t_lowest": -0.15244271704501527,
+            "t_highest": -0.15244271704501527,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.0077492315697243,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 0,
+            "mean_ic": 0.002612679401583127,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.07287368119886906,
+            "t_lowest": 0.07287368119886907,
+            "t_highest": 0.07287368119886907,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.1242904545393304,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS02-INVCH": {
+          "id": "WS02-INVCH",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 0,
+            "mean_ic": 0.004866884311120714,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.4190967615697431,
+            "t_lowest": 0.4190967615697431,
+            "t_highest": 0.4190967615697431,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.0502819086584467,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.004866884311120714,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": 0.010704492931705651,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": 0.010163975566940877,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": -0.022560057213525535,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": 0.0033541688433485206,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 0,
+            "mean_ic": 0.016431404449136804,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.8006015306235205,
+            "t_lowest": 0.8006015306235205,
+            "t_highest": 0.8006015306235205,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.072223938007888,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 0,
+            "mean_ic": 0.006820121451854641,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.19475388582815292,
+            "t_lowest": 0.1947538858281529,
+            "t_highest": 0.1947538858281529,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.1864880001677807,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS02-NOA": {
+          "id": "WS02-NOA",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 0,
+            "mean_ic": 0.003951237238850741,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.430309825778838,
+            "t_lowest": 0.43030982577883803,
+            "t_highest": 0.43030982577883803,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.070111741419932,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.003951237238850741,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": 0.00047500363955225045,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": 0.006286701732254722,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": 0.0015130047022498484,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": 0.012397641744033322,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 0,
+            "mean_ic": 0.002066026086735125,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.12199710945544576,
+            "t_lowest": 0.12199710945544574,
+            "t_highest": 0.12199710945544574,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.1199873548824097,
+            "the_noise_bar_moves_by_at_most": 4.440892098500626e-16,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 0,
+            "mean_ic": 0.0060680537878342,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.24498725879536,
+            "t_lowest": 0.24498725879536,
+            "t_highest": 0.24498725879536,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.1769630267218485,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS02-PACC": {
+          "id": "WS02-PACC",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 0,
+            "mean_ic": -0.0031310533150823395,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.3238024917637927,
+            "t_lowest": -0.32380249176379267,
+            "t_highest": -0.32380249176379267,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.0833976377801875,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": -0.0031310533150823395,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": -0.013251326957644968,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": -0.023746430427395195,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": -0.05435990391508081,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": 0.006608130989901189,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 0,
+            "mean_ic": -0.00974390047388312,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.573622354655729,
+            "t_lowest": -0.573622354655729,
+            "t_highest": -0.573622354655729,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.0991130736881862,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 0,
+            "mean_ic": -0.0078250783568834,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.28172957496223205,
+            "t_lowest": -0.2817295749622321,
+            "t_highest": -0.2817295749622321,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.174844940090393,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "known_null": {
+          "id": "P1-KNOWN-NULL",
+          "reads": "not shown",
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 0,
+            "mean_ic": -0.0012228679243804354,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.2710683823645946,
+            "t_lowest": -0.2710683823645945,
+            "t_highest": -0.2710683823645945,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.0431290393856774,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": -0.0012228679243804354,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": -0.006342988113632843,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": -0.008060609290109204,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": -0.006639442848819464,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": -0.0007838475931008903,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 0,
+            "mean_ic": -0.005965881699496974,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.7701927460391517,
+            "t_lowest": -0.7701927460391517,
+            "t_highest": -0.7701927460391517,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.007101359204911,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 0,
+            "mean_ic": -0.00757055717272254,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.6727343738486135,
+            "t_lowest": -0.6727343738486135,
+            "t_highest": -0.6727343738486135,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.1651085053788126,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "known_null_2": {
+          "id": "P1-KNOWN-NULL-2",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 0,
+            "mean_ic": -0.001170926844326043,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.2395481525030517,
+            "t_lowest": -0.23954815250305167,
+            "t_highest": -0.23954815250305167,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.081470979214347,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": -0.001170926844326043,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": -0.0017366090551096689,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": -0.0010863870440379587,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": -0.009603139327162622,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": 0.0018567044005442866,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 0,
+            "mean_ic": -0.0014655597753625484,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.20494625087581506,
+            "t_lowest": -0.20494625087581508,
+            "t_highest": -0.20494625087581508,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.0340334198649908,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 0,
+            "mean_ic": -0.000585566335650417,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -0.06942196322253631,
+            "t_lowest": -0.06942196322253631,
+            "t_highest": -0.06942196322253631,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.1262620142828554,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "P1-KNOWN-NULL-3": {
+          "id": "P1-KNOWN-NULL-3",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 0,
+            "mean_ic": 0.004275034538698337,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.8581784874015449,
+            "t_lowest": 0.8581784874015449,
+            "t_highest": 0.8581784874015449,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.0834705942305995,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.004275034538698337,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": 0.005223293988248544,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": 0.004501881113894588,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": 0.007148075769959676,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": 0.005222495079050247,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 0,
+            "mean_ic": 0.005288435556809526,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.5184035776450997,
+            "t_lowest": 0.5184035776450997,
+            "t_highest": 0.5184035776450997,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.0185971857980185,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 0,
+            "mean_ic": 0.009329466694357583,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.9071301102711284,
+            "t_lowest": 0.9071301102711284,
+            "t_highest": 0.9071301102711284,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.10776417337553,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "P1-KNOWN-NULL-4": {
+          "id": "P1-KNOWN-NULL-4",
+          "reads": null,
+          "has_a_verdict_at_its_tier": false,
+          "headline_21": {
+            "months": 101,
+            "months_touched": 0,
+            "mean_ic": 0.005586997338078553,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 1.152991075433213,
+            "t_lowest": 1.152991075433213,
+            "t_highest": 1.152991075433213,
+            "students_bar": 1.9839715185235518,
+            "noise_bar": 2.0530676751821852,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "the_mean_at_each_hold": {
+            "21": {
+              "mean_ic": 0.005586997338078553,
+              "moves_by_at_most": 0.0
+            },
+            "63": {
+              "mean_ic": 0.009460113987783951,
+              "moves_by_at_most": 0.0
+            },
+            "126": {
+              "mean_ic": 0.013796570612732404,
+              "moves_by_at_most": 0.0
+            },
+            "252": {
+              "mean_ic": 0.023230072211783265,
+              "moves_by_at_most": 0.0
+            }
+          },
+          "discovery_21": {
+            "months": 70,
+            "mean_ic": 0.008401152025618114,
+            "moves_by_at_most": 0.0,
+            "its_sign_could_change": false
+          },
+          "fixed_offset_63": {
+            "months": 32,
+            "months_touched": 0,
+            "mean_ic": 0.006099365055559914,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 0.8118240764572758,
+            "t_lowest": 0.8118240764572758,
+            "t_highest": 0.8118240764572758,
+            "students_bar": 2.0395134463964086,
+            "noise_bar": 2.0065823058533914,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          },
+          "fixed_offset_126": {
+            "months": 15,
+            "months_touched": 0,
+            "mean_ic": 0.010071557061565253,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": 1.265933454855714,
+            "t_lowest": 1.2659334548557142,
+            "t_highest": 1.2659334548557142,
+            "students_bar": 2.144786687917804,
+            "noise_bar": 2.1060858835771494,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        },
+        "WS00-H2016": {
+          "id": "WS00-H2016",
+          "reads": "not shown in 2016-2021",
+          "has_a_verdict_at_its_tier": true,
+          "months_from_to": [
+            "2016-01-04",
+            "2021-06-01"
+          ],
+          "headline_21": {
+            "months": 66,
+            "months_touched": 0,
+            "mean_ic": -0.01924321859190764,
+            "the_mean_moves_by_at_most": 0.0,
+            "its_side_could_change": false,
+            "t": -1.3392296782300441,
+            "t_lowest": -1.3392296782300444,
+            "t_highest": -1.3392296782300444,
+            "students_bar": 1.9971379083920036,
+            "noise_bar": 1.9965217709612264,
+            "the_noise_bar_moves_by_at_most": 0.0,
+            "clears_both": false,
+            "the_verdict_could_change": false
+          }
+        }
+      },
+      "summary": {
+        "verdicts": 1,
+        "headline_verdicts_that_could_change": [],
+        "headline_means_whose_side_could_change": [],
+        "discovery_signs_that_could_change": [],
+        "fixed_offsets_that_could_change": []
+      }
+    }
+  }
+}

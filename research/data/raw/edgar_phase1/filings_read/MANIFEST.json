@@ -1,6 +1,6 @@
 {
-  "source": "SEC EDGAR, single filings read for a fact (research/workstreams/phase-1)",
-  "pulled_at": "2026-12-12T08:37:51.351146+00:00",
+  "source": "SEC EDGAR, single filings read for a fact (research/workstreams)",
+  "pulled_at": "2026-12-25T08:52:35.807574+00:00",
   "files": [
     {
       "file": "CIK0000002969_0001193125-16-706126_d257177d8k.htm",
@@ -2409,6 +2409,27 @@
       "query": "GET sec.gov, see the script",
       "bytes": 94959,
       "sha256": "2a7d814069bac0e28e526171bd2e5cd2d7e36e9a8bda7cf0876aa2737f7dec94"
+    },
+    {
+      "file": "CIK0000815097_0000815097-26-000037_ccl-20260228.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 921629,
+      "sha256": "b8960987bf02cab453000754254421f11331208659f46f1dffb9629bd1b11b58"
+    },
+    {
+      "file": "CIK0000815097_0000815097-26-000096_ccl-20260531.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 1217145,
+      "sha256": "d945f740d4a3c4ffd8060f07fdf82f523bef0b47847cea132fe0e053701679b4"
+    },
+    {
+      "file": "CIK0000815097_0001104659-26-057200_tm2613680d1_8k.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 59969,
+      "sha256": "36554cc978381fc480ddded30475d4902afe030017ae76d9427c4817a1c10be1"
     },
     {
       "file": "CIK0000833444_0000833444-16-000202_form8-k_88.htm",
@@ -5503,6 +5524,20 @@
       "query": "GET sec.gov, see the script",
       "bytes": 38293,
       "sha256": "be04a00d354ecd21dabd0049d7f2ccf528fca3e9b26e8215e292c9732dceae36"
+    },
+    {
+      "file": "CIK0001336917_0001336917-16-000116_november282016form8-k.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 24198,
+      "sha256": "854b32c0b2103c1b21b40009aa16cc4e29299124773a438844583a8e5320b4ae"
+    },
+    {
+      "file": "CIK0001336917_0001336917-17-000017_ua-20161231x10k.htm",
+      "rows": 1,
+      "query": "GET sec.gov, see the script",
+      "bytes": 2400023,
+      "sha256": "f47417c67de8b9f168c200d0cdfaddf379da27f777a9d3b75d37875faa4f9fe2"
     },
     {
       "file": "CIK0001336917_0001336917-19-000011_index.json",
