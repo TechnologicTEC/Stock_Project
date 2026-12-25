@@ -1,8 +1,8 @@
-# Research hand-over: the market caps, the new table made and NOT IN USE, three rulings needed; and what a workstream starts from
+# Research hand-over: the market caps, the new table made and NOT IN USE, ruled on and to be finished; and what a workstream starts from
 
 **No workstream starts before the returns are put right** (the owner, 25 Dec 2026). WS-01 waits for that and for part B.
 
-Brought up to date 25 Dec 2026, from 11:00pm NZ (from the clock), by the lead, on branch
+Brought up to date 25 Dec 2026, from 11:32pm NZ (from the clock), by the lead, on branch
 `lead/market-caps-review`. **The next section is where the work stands.** WS-02, quality, is closed and on `main`: all eight
 entries not shown. What it leaves for the lead is under "The lead's open list". The faster hook is on `main` too.
 The section after the next, on the filed figures, is as it was on 24 Dec 2026. After it comes what holds for any workstream, and last the
@@ -10,26 +10,38 @@ section on WS-02. The standing rules are `research/RULES.md`; the
 protocol is `research/PROGRAM.md` Section 6. Where this note and the registry,
 `LOG.md` or `CHANGELOG.md` disagree, they win.
 
-## The market caps: the new table is made and waits for three rulings
+## The market caps: the new table is made, and a fresh session finishes
 
-**In one line**: every ruling but the words is carried out, the sixth build of the universe table stands in a new file beside the fifth, and **it is not in use: two of its
-four checks do not pass, and one cell moved that ruling B does not allow.** The rules say to stop there. Nothing is pushed.
+**In one line**: the sixth build of the universe table stands in a new file beside the fifth, and **it is not in use: two of its four checks do not pass, and one cell moved
+that ruling B did not allow.** Rulings E to H, below, answer all three. **None of them is carried out yet. A fresh session does it.** Nothing is pushed.
 
-### Three rulings needed
+### Rulings E to H, word for word (the owner, 25 Dec 2026)
+
+> None of the three as written. These are the rulings.
+>
+> E. Ruling B also allows adv_dollar for UAA on 30 Dec 2016, and nothing more.
+> F. The check beside the quarter's average: a month passes as "another scale" only if both hold: the two differ by about a thousand or a million times, within the check's own band once that is taken out; and the lab's count is the one in line with the same company's other filed counts, so that the average is the one at fault. Every other flagged month is read, and let through by name, months and cause.
+> G. The check of whose filings: write out all 329 months, not the first 200. Read each name once against its filings, and let it through by name, company number and months. A new month or another number is flagged again.
+> H. For F and G you need not stop for a case where the lab's figure is right and the filing that shows it is named. Stop for any market cap that is wrong, any company that is not the index member, or anything known too early.
+
+What the files do not say, for F: the check flags a name today only where six member months or more are outside its band, and passes every name the review had listed
+(`measures.json`, part 5) whole, whatever its months. So a flagged month of a listed name, or of a name with five or fewer, is in no result file yet.
+
+### What the three were about
 
 1. **Under Armour's `adv_dollar` on 30 Dec 2016** moved too, from 112.2 to 135.1 million dollars. Ruling B allows the 8 as-of days to 30 Nov "and nowhere else". It is an
-   average over 21 trading days, so on 30 Dec it still reaches back over class A's bars to 6 Dec. The new figure is class A's own. Nothing else moved that day. Suggested:
-   allow this one cell. To hold the old figure, the table would have to carry the class C share's volume on purpose.
+   average over 21 trading days, so on 30 Dec it still reaches back over class A's bars to 6 Dec. The new figure is class A's own. Nothing else moved that day.
+   Ruling E allows it; `not_allowed` in `market_caps_table_changes.py` does not know that yet.
 2. **The check beside the quarter's average: 23 names nobody has read.** CHD, COP, DLR, FLIR, KO, MCD, TER; AIRC, ASH, ATGE, BYD, CNX, KEX, NBR, NNN, NTNX, OHI, PB, QCP, RGEN, ROL, SYNA,
    VMI. None is this table's doing: no market cap of theirs in those months differs from the fifth build's. In 18 of the 23 every such month is off by about a thousand or a
    million times, so one of the two was filed in thousands or millions; so are 49 of COP's 52, 26 of ASH's 29, 12 of BYD's 15, 56 of RGEN's 57 and 3 of PB's 6. The review
-   counted such months in one figure, 539; the check's rule, written before the run, did not set them apart. Suggested: the months at another scale are
-   counted and pass, and the few that are left are read. (The five counts were made by hand, from the table and SEC's facts, and are in no result file.)
+   counted such months in one figure, 539; the check's rule, written before the run, did not set them apart. (The counts of months at
+   another scale were made by hand, within 6% of the thousand or the million, and are in no result file. Nobody checked which of the two figures is at fault: ruling F asks for that.)
 3. **The check of whose filings: 329 member months not read before.** The first 200, which is all the result file keeps, are of four names: ASH 123, SWX 38, NWE 38, PRG 1. The company
    numbers are the same in both builds, in every row. These names changed company number, and the filed figures join both companies' filings where this table has the later number
-   alone, so the check meets a set it has not met. Suggested: read the four names and any others once, and let them through by name and company.
+   alone. That is the likely reason, not a checked one: no filing of theirs was read for it.
 
-**On the word to go on**, in this order: the checks brought in line with the rulings, tests first, and run again under a new name; the fifth build's files renamed `_build5` and the sixth put under
+**What is left**, in this order: the checks brought in line with the rulings, tests first, and run again under a new name; the fifth build's files renamed `_build5` and the sixth put under
 `universe_<index>.parquet` (the folder is shared: until this branch is merged, `main` will refuse the table by its hash); `feature_tables_record.py` run again, its earlier result renamed first; issues 9
 to 11 written down as known limits; issues 13 and 14 (the README, the skill, `MARKET_CAP_LIMIT`) from the new table's figures; report 02c; the baseline (say first what can reach it, commit its rule,
 run it once); then the search of the commits, the push command and the pull request's text.
@@ -55,7 +67,7 @@ run it once); then the search of the commits, the push command and the pull requ
 | Issue 3, amendments | 22 | 0 | 0 | 20 |
 | Ruling 2, Under Armour | 8 | 0 | 0 | 8 |
 
-The 952nd row is the cell in ruling 1 above. By itself the deal rule blanks 653 months and the waiting rule 88. Issue 12 is on what a feature is handed (`market_cap_blank.csv`); the deal rule blanks
+The 952nd row is Under Armour's cell of 30 Dec 2016 (ruling E). By itself the deal rule blanks 653 months and the waiting rule 88. Issue 12 is on what a feature is handed (`market_cap_blank.csv`); the deal rule blanks
 the same two months in the table. The rebuild and the closes pass: no row differs when made again from the commit, and none of 65,406 closes is over 0.1% off beside the other pull.
 
 **Two slips, both kept on record.** The table was made before its script was committed: the hook had refused the commit, and the build was already queued. It was not made
@@ -168,7 +180,7 @@ Worktree `.claude/worktrees/market-caps-review`. The review is `research/reviews
 | Ruling 5, the rule on running entries again, as a line in `RULES.md` | Done, in the commit that holds this line, before any price was changed |
 | Ruling 6, the Phase 4 list (`registry/ws-00.yaml`, `phase_4_list`) | Done |
 | Part B's rules and data, tests first; WS-02 in `CLOSED` | Done, `16bd64e` to `5436987` |
-| The table in use; issues 9 to 11, 13 and 14; report 02c; the baseline | Not done: they wait for the three rulings |
+| The table in use; issues 9 to 11, 13 and 14; report 02c; the baseline | Not done: they come after rulings E to H are carried out |
 | The search of the branch's commits for what `RULES.md` keeps out | Done up to the commit that holds this line, over every line the branch's commits add and their messages: none. To be done again after the last commit |
 | The log and the changelog on these rulings | Written up to the stop |
 | Anything pushed | No |
