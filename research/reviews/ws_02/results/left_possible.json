@@ -1,0 +1,2638 @@
+{
+  "what_it_is": "the true rank ICs that each entry's recorded months are consistent with, three ways, in both indexes; the method and the words are this script's own text",
+  "commit": "14e3ea7eb40d6825158f3a16a6f8d288604b8f80",
+  "no_return_read": true,
+  "seed": 20261225,
+  "draws": 20000,
+  "blocks": "circular blocks of 6",
+  "sizes": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.05
+  ],
+  "the_report_says_more_than_the_months": [],
+  "the_report_says_less_than_the_months": [
+    {
+      "entry": "WS02-GPA",
+      "true_ic": 0.03,
+      "the_report": "mostly missed",
+      "the_months": "outside",
+      "the_reports_chances": [
+        0.44723839668623144,
+        0.46045
+      ],
+      "the_widest_interval": [
+        -0.033909034117708244,
+        0.029972876658170996
+      ]
+    },
+    {
+      "entry": "WS02-GPA",
+      "true_ic": 0.05,
+      "the_report": "neither",
+      "the_months": "outside",
+      "the_reports_chances": [
+        0.9019600885969284,
+        0.8832
+      ],
+      "the_widest_interval": [
+        -0.033909034117708244,
+        0.029972876658170996
+      ]
+    },
+    {
+      "entry": "WS02-INVCH",
+      "true_ic": 0.03,
+      "the_report": "neither",
+      "the_months": "outside",
+      "the_reports_chances": [
+        0.6185994189476144,
+        0.616
+      ],
+      "the_widest_interval": [
+        -0.024902317593442656,
+        0.02827578478852756
+      ]
+    },
+    {
+      "entry": "WS02-PACC",
+      "true_ic": 0.03,
+      "the_report": "neither",
+      "the_months": "outside",
+      "the_reports_chances": [
+        0.7048712771873773,
+        0.67105
+      ],
+      "the_widest_interval": [
+        -0.031861540504008405,
+        0.024771489745735144
+      ]
+    },
+    {
+      "entry": "WS02-ACCR",
+      "true_ic": 0.02,
+      "the_report": "mostly missed",
+      "the_months": "outside",
+      "the_reports_chances": [
+        0.4448364796837345,
+        0.4573
+      ],
+      "the_widest_interval": [
+        -0.040001346133086604,
+        0.011010774420084824
+      ]
+    },
+    {
+      "entry": "WS02-ACCR",
+      "true_ic": 0.03,
+      "the_report": "neither",
+      "the_months": "outside",
+      "the_reports_chances": [
+        0.7879354018982485,
+        0.75895
+      ],
+      "the_widest_interval": [
+        -0.040001346133086604,
+        0.011010774420084824
+      ]
+    },
+    {
+      "entry": "WS02-CFOA",
+      "true_ic": 0.05,
+      "the_report": "neither",
+      "the_months": "outside",
+      "the_reports_chances": [
+        0.7784454354210177,
+        0.76335
+      ],
+      "the_widest_interval": [
+        -0.010701040161906919,
+        0.04848301675112767
+      ]
+    },
+    {
+      "entry": "WS02-DGPA",
+      "true_ic": 0.02,
+      "the_report": "mostly missed",
+      "the_months": "outside",
+      "the_reports_chances": [
+        0.07670630901725063,
+        0.1122
+      ],
+      "the_widest_interval": [
+        -0.03966150752330874,
+        0.01205247026042588
+      ]
+    },
+    {
+      "entry": "WS02-DGPA",
+      "true_ic": 0.03,
+      "the_report": "mostly missed",
+      "the_months": "outside",
+      "the_reports_chances": [
+        0.29276201815855935,
+        0.31975
+      ],
+      "the_widest_interval": [
+        -0.03966150752330874,
+        0.01205247026042588
+      ]
+    },
+    {
+      "entry": "WS02-DGPA",
+      "true_ic": 0.05,
+      "the_report": "neither",
+      "the_months": "outside",
+      "the_reports_chances": [
+        0.8884870180526281,
+        0.86085
+      ],
+      "the_widest_interval": [
+        -0.03966150752330874,
+        0.01205247026042588
+      ]
+    },
+    {
+      "entry": "WS02-ALL",
+      "true_ic": 0.03,
+      "the_report": "neither",
+      "the_months": "outside",
+      "the_reports_chances": [
+        0.670951664120733,
+        0.6797
+      ],
+      "the_widest_interval": [
+        -0.014413501991569756,
+        0.022708393619890552
+      ]
+    }
+  ],
+  "each": {
+    "WS02-GPA": {
+      "tier": "A",
+      "registered_rough_size": 0.01,
+      "sp500": {
+        "months": 101,
+        "mean": -0.0019680787297686234,
+        "sd": 0.13916459823317223,
+        "se": 0.013847395080263772,
+        "t": -0.14212627850660953,
+        "month_to_month_corr": 0.16428684442856542,
+        "95%": {
+          "widths": {
+            "students": 1.9839715185235518,
+            "noise": 2.3066399999999994
+          },
+          "by_students_t": [
+            -0.029440916174755097,
+            0.025504758715217853
+          ],
+          "by_the_noise_bars_width": [
+            -0.033909034117708244,
+            0.029972876658170996
+          ],
+          "by_blocks": [
+            -0.03253220158143473,
+            0.02907095015996878
+          ],
+          "by_blocks_plain": [
+            -0.03167288975592049,
+            0.027893677933160558
+          ],
+          "by_blocks_studentised": [
+            -0.03253220158143473,
+            0.02907095015996878
+          ]
+        },
+        "all eight at once": {
+          "widths": {
+            "students": 2.793478237089722,
+            "noise": 3.261540000000014
+          },
+          "by_students_t": [
+            -0.040650475526868755,
+            0.036714318067331504
+          ],
+          "by_the_noise_bars_width": [
+            -0.04713191167985232,
+            0.04319575422031507
+          ],
+          "by_blocks": [
+            -0.04412479248966828,
+            0.042019488766283385
+          ],
+          "by_blocks_plain": [
+            -0.043634895072308964,
+            0.03994255671785179
+          ],
+          "by_blocks_studentised": [
+            -0.04412479248966828,
+            0.042019488766283385
+          ]
+        },
+        "tier B's level, 99.5%": {
+          "widths": {
+            "students": 2.870651523836545,
+            "noise": 3.346203500000001
+          },
+          "by_students_t": [
+            -0.041719124518094494,
+            0.03778296705855724
+          ],
+          "by_the_noise_bars_width": [
+            -0.048304280613230055,
+            0.044368123153692804
+          ],
+          "by_blocks": [
+            -0.04563026989500161,
+            0.04289825228769731
+          ],
+          "by_blocks_plain": [
+            -0.04470243705342182,
+            0.041495738606187126
+          ],
+          "by_blocks_studentised": [
+            -0.04563026989500161,
+            0.04289825228769731
+          ]
+        },
+        "the_widest_of_the_three_at_95": [
+          -0.033909034117708244,
+          0.029972876658170996
+        ],
+        "upper_limit_one_side_95": {
+          "by_students_t": 0.02102184190935054,
+          "by_the_noise_bars_width": 0.02496247369627916,
+          "by_blocks": 0.023544308999873528,
+          "the_highest": 0.02496247369627916
+        },
+        "word": {
+          "0.0": "inside",
+          "0.01": "inside",
+          "0.02": "inside",
+          "0.03": "outside",
+          "0.05": "outside"
+        },
+        "each_way": {
+          "0.0": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.01": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.02": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.03": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.05": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          }
+        },
+        "other_blocks_at_95": {
+          "one month at a time": [
+            -0.029151103084660297,
+            0.025677640607301225
+          ],
+          "circular blocks of 3": [
+            -0.03083547754359026,
+            0.028360130219035634
+          ],
+          "circular blocks of 12": [
+            -0.03208911890452302,
+            0.026800597288632825
+          ],
+          "blocks of a random length, 6 on average": [
+            -0.03175161214897236,
+            0.02705459605278546
+          ]
+        },
+        "the_reports_noise_bar_at_5": 2.3066709645081795,
+        "the_reports_tier_b_noise_bar": 3.3461762509960504,
+        "the_reports_students_bar_at_5": 1.9839715185235518,
+        "noise_features": 20000
+      },
+      "sp400": {
+        "months": 101,
+        "mean": -0.008290138898299859,
+        "sd": 0.13115709001157227,
+        "se": 0.013050618232123352,
+        "t": -0.6352295922574882,
+        "month_to_month_corr": 0.028357458613714755,
+        "95%": {
+          "widths": {
+            "students": 1.9839715185235518,
+            "noise": 2.03451
+          },
+          "by_students_t": [
+            -0.03418219376995678,
+            0.017601915973357057
+          ],
+          "by_the_noise_bars_width": [
+            -0.03484175219773714,
+            0.01826147440113742
+          ],
+          "by_blocks": [
+            -0.03518976910180288,
+            0.019089048702400073
+          ],
+          "by_blocks_plain": [
+            -0.03518976910180288,
+            0.017705682047056963
+          ],
+          "by_blocks_studentised": [
+            -0.03510114987198597,
+            0.019089048702400073
+          ]
+        },
+        "all eight at once": {
+          "widths": {
+            "students": 2.793478237089722,
+            "noise": 2.811806875000002
+          },
+          "by_students_t": [
+            -0.04474675691030278,
+            0.028166479113703062
+          ],
+          "by_the_noise_bars_width": [
+            -0.044985956966384674,
+            0.028405679169784953
+          ],
+          "by_blocks": [
+            -0.04563632590317713,
+            0.029932186608681535
+          ],
+          "by_blocks_plain": [
+            -0.04563632590317713,
+            0.027015865418837062
+          ],
+          "by_blocks_studentised": [
+            -0.04552306496047996,
+            0.029932186608681535
+          ]
+        },
+        "tier B's level, 99.5%": {
+          "widths": {
+            "students": 2.870651523836545,
+            "noise": 2.9071135000000026
+          },
+          "by_students_t": [
+            -0.045753916013353754,
+            0.029173638216754033
+          ],
+          "by_the_noise_bars_width": [
+            -0.046229767344251826,
+            0.029649489547652105
+          ],
+          "by_blocks": [
+            -0.04667385607696473,
+            0.0303766050336614
+          ],
+          "by_blocks_plain": [
+            -0.04667385607696473,
+            0.028196069274484266
+          ],
+          "by_blocks_studentised": [
+            -0.04659097208525316,
+            0.0303766050336614
+          ]
+        },
+        "the_widest_of_the_three_at_95": [
+          -0.03518976910180288,
+          0.019089048702400073
+        ],
+        "upper_limit_one_side_95": {
+          "by_students_t": 0.013376945467306492,
+          "by_the_noise_bars_width": 0.013823089646574574,
+          "by_blocks": 0.014484433059976145,
+          "the_highest": 0.014484433059976145
+        },
+        "word": {
+          "0.0": "inside",
+          "0.01": "inside",
+          "0.02": "outside",
+          "0.03": "outside",
+          "0.05": "outside"
+        },
+        "each_way": {
+          "0.0": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.01": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.02": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.03": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.05": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          }
+        },
+        "other_blocks_at_95": {
+          "one month at a time": [
+            -0.03460088711500052,
+            0.017723644448427084
+          ],
+          "circular blocks of 3": [
+            -0.03521083366197393,
+            0.01955653683205103
+          ],
+          "circular blocks of 12": [
+            -0.03614497682172122,
+            0.018973067623977317
+          ],
+          "blocks of a random length, 6 on average": [
+            -0.03443738380563966,
+            0.017844375832842617
+          ]
+        },
+        "the_reports_noise_bar_at_5": 2.03454058827394,
+        "the_reports_tier_b_noise_bar": 2.9071160849994246,
+        "the_reports_students_bar_at_5": 1.9839715185235518,
+        "noise_features": 20000
+      }
+    },
+    "WS02-NOA": {
+      "tier": "A",
+      "registered_rough_size": 0.01,
+      "sp500": {
+        "months": 101,
+        "mean": 0.014198299017228527,
+        "sd": 0.07780752577332589,
+        "se": 0.007742138182268151,
+        "t": 1.8338989414767803,
+        "month_to_month_corr": -0.13826075961056913,
+        "95%": {
+          "widths": {
+            "students": 1.9839715185235518,
+            "noise": 2.246005
+          },
+          "by_students_t": [
+            -0.0011618826288651886,
+            0.029558480663322242
+          ],
+          "by_the_noise_bars_width": [
+            -0.00319058205083665,
+            0.0315871800852937
+          ],
+          "by_blocks": [
+            0.0020842652710696095,
+            0.025973752081349402
+          ],
+          "by_blocks_plain": [
+            0.0027537845603015335,
+            0.025973752081349402
+          ],
+          "by_blocks_studentised": [
+            0.0020842652710696095,
+            0.025585348289252116
+          ]
+        },
+        "all eight at once": {
+          "widths": {
+            "students": 2.793478237089722,
+            "noise": 3.0303093750000034
+          },
+          "by_students_t": [
+            -0.0074291955034789334,
+            0.03582579353793599
+          ],
+          "by_the_noise_bars_width": [
+            -0.009262774899044137,
+            0.03765937293350119
+          ],
+          "by_blocks": [
+            -0.0028277143577947073,
+            0.03072905266175631
+          ],
+          "by_blocks_plain": [
+            -0.002077832402374882,
+            0.03028844133059686
+          ],
+          "by_blocks_studentised": [
+            -0.0028277143577947073,
+            0.03072905266175631
+          ]
+        },
+        "tier B's level, 99.5%": {
+          "widths": {
+            "students": 2.870651523836545,
+            "noise": 3.122504000000001
+          },
+          "by_students_t": [
+            -0.00802668175345264,
+            0.03642327978790969
+          ],
+          "by_the_noise_bars_width": [
+            -0.009976558425456512,
+            0.038373156459913564
+          ],
+          "by_blocks": [
+            -0.003271073683292826,
+            0.031449360135632
+          ],
+          "by_blocks_plain": [
+            -0.0024969315492878075,
+            0.030702819773407386
+          ],
+          "by_blocks_studentised": [
+            -0.003271073683292826,
+            0.031449360135632
+          ]
+        },
+        "the_widest_of_the_three_at_95": [
+          -0.00319058205083665,
+          0.0315871800852937
+        ],
+        "upper_limit_one_side_95": {
+          "by_students_t": 0.02705206258472606,
+          "by_the_noise_bars_width": 0.028736331253128012,
+          "by_blocks": 0.024170285765648593,
+          "the_highest": 0.028736331253128012
+        },
+        "word": {
+          "0.0": "at the edge",
+          "0.01": "inside",
+          "0.02": "inside",
+          "0.03": "at the edge",
+          "0.05": "outside"
+        },
+        "each_way": {
+          "0.0": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": false
+          },
+          "0.01": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.02": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.03": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": true,
+            "by_blocks": false
+          },
+          "0.05": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          }
+        },
+        "other_blocks_at_95": {
+          "one month at a time": [
+            -0.0012126163611031523,
+            0.029232954093837193
+          ],
+          "circular blocks of 3": [
+            0.0009675053596726515,
+            0.027084606048590466
+          ],
+          "circular blocks of 12": [
+            0.0028185466433417825,
+            0.025249985171778764
+          ],
+          "blocks of a random length, 6 on average": [
+            0.0017856850741368516,
+            0.026138214778374906
+          ]
+        },
+        "the_reports_noise_bar_at_5": 2.24600569345678,
+        "the_reports_tier_b_noise_bar": 3.12252889767469,
+        "the_reports_students_bar_at_5": 1.9839715185235518,
+        "noise_features": 20000
+      },
+      "sp400": {
+        "months": 101,
+        "mean": 0.003951237238850743,
+        "sd": 0.09228105058516638,
+        "se": 0.009182307728388983,
+        "t": 0.4303098257788382,
+        "month_to_month_corr": -0.03755209873007712,
+        "95%": {
+          "widths": {
+            "students": 1.9839715185235518,
+            "noise": 2.070159999999999
+          },
+          "by_students_t": [
+            -0.014266199768591696,
+            0.02216867424629318
+          ],
+          "by_the_noise_bars_width": [
+            -0.015057608928150988,
+            0.022960083405852476
+          ],
+          "by_blocks": [
+            -0.015916805705597767,
+            0.023780041310746302
+          ],
+          "by_blocks_plain": [
+            -0.015032406184813064,
+            0.023780041310746302
+          ],
+          "by_blocks_studentised": [
+            -0.015916805705597767,
+            0.023612041396320865
+          ]
+        },
+        "all eight at once": {
+          "widths": {
+            "students": 2.793478237089722,
+            "noise": 2.95042875000001
+          },
+          "by_students_t": [
+            -0.021699339566664644,
+            0.029601814044366133
+          ],
+          "by_the_noise_bars_width": [
+            -0.023140507474335395,
+            0.031042981952036884
+          ],
+          "by_blocks": [
+            -0.02478814402836712,
+            0.03170183088374088
+          ],
+          "by_blocks_plain": [
+            -0.021919618308180438,
+            0.03170183088374088
+          ],
+          "by_blocks_studentised": [
+            -0.02478814402836712,
+            0.03136427830197907
+          ]
+        },
+        "tier B's level, 99.5%": {
+          "widths": {
+            "students": 2.870651523836545,
+            "noise": 3.024734500000007
+          },
+          "by_students_t": [
+            -0.022407968433985175,
+            0.030310442911686664
+          ],
+          "by_the_noise_bars_width": [
+            -0.02382280573682411,
+            0.03172528021452559
+          ],
+          "by_blocks": [
+            -0.02577708990406212,
+            0.0324326309003361
+          ],
+          "by_blocks_plain": [
+            -0.02265201672961407,
+            0.0324326309003361
+          ],
+          "by_blocks_studentised": [
+            -0.02577708990406212,
+            0.03213069553793907
+          ]
+        },
+        "the_widest_of_the_three_at_95": [
+          -0.015916805705597767,
+          0.023780041310746302
+        ],
+        "upper_limit_one_side_95": {
+          "by_students_t": 0.01919601972220083,
+          "by_the_noise_bars_width": 0.020159204079461986,
+          "by_blocks": 0.02042250493471636,
+          "the_highest": 0.02042250493471636
+        },
+        "word": {
+          "0.0": "inside",
+          "0.01": "inside",
+          "0.02": "inside",
+          "0.03": "outside",
+          "0.05": "outside"
+        },
+        "each_way": {
+          "0.0": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.01": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.02": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.03": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.05": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          }
+        },
+        "other_blocks_at_95": {
+          "one month at a time": [
+            -0.014187682893565442,
+            0.022287867796148803
+          ],
+          "circular blocks of 3": [
+            -0.014926286197554482,
+            0.022798735203735557
+          ],
+          "circular blocks of 12": [
+            -0.01683056538534028,
+            0.024478811798167226
+          ],
+          "blocks of a random length, 6 on average": [
+            -0.015612474300486323,
+            0.023377488545536087
+          ]
+        },
+        "the_reports_noise_bar_at_5": 2.070111741419932,
+        "the_reports_tier_b_noise_bar": 3.0247353651808044,
+        "the_reports_students_bar_at_5": 1.9839715185235518,
+        "noise_features": 20000
+      }
+    },
+    "WS02-INVCH": {
+      "tier": "A",
+      "registered_rough_size": 0.01,
+      "sp500": {
+        "months": 101,
+        "mean": 0.0016867335975424523,
+        "sd": 0.11425227885439158,
+        "se": 0.011368526652636195,
+        "t": 0.14836870678851982,
+        "month_to_month_corr": 0.09702379240989227,
+        "95%": {
+          "widths": {
+            "students": 1.9839715185235518,
+            "noise": 2.3388299999999997
+          },
+          "by_students_t": [
+            -0.020868099488863652,
+            0.024241566683948557
+          ],
+          "by_the_noise_bars_width": [
+            -0.024902317593442656,
+            0.02827578478852756
+          ],
+          "by_blocks": [
+            -0.022557310328536796,
+            0.027420683409367187
+          ],
+          "by_blocks_plain": [
+            -0.022362824395170924,
+            0.02605009106166185
+          ],
+          "by_blocks_studentised": [
+            -0.022557310328536796,
+            0.027420683409367187
+          ]
+        },
+        "all eight at once": {
+          "widths": {
+            "students": 2.793478237089722,
+            "noise": 3.249946250000016
+          },
+          "by_students_t": [
+            -0.030070998194371226,
+            0.03344446538945613
+          ],
+          "by_the_noise_bars_width": [
+            -0.03526036696521778,
+            0.038633834160302694
+          ],
+          "by_blocks": [
+            -0.03169621129684118,
+            0.038066255441334004
+          ],
+          "by_blocks_plain": [
+            -0.03139697740554941,
+            0.035847616855093196
+          ],
+          "by_blocks_studentised": [
+            -0.03169621129684118,
+            0.038066255441334004
+          ]
+        },
+        "tier B's level, 99.5%": {
+          "widths": {
+            "students": 2.870651523836545,
+            "noise": 3.346731000000006
+          },
+          "by_students_t": [
+            -0.03094834476162402,
+            0.03432181195670893
+          ],
+          "by_the_noise_bars_width": [
+            -0.036360666975161396,
+            0.03973413417024631
+          ],
+          "by_blocks": [
+            -0.032598872727417946,
+            0.03954560396776324
+          ],
+          "by_blocks_plain": [
+            -0.03210657635772953,
+            0.03655544357608691
+          ],
+          "by_blocks_studentised": [
+            -0.032598872727417946,
+            0.03954560396776324
+          ]
+        },
+        "the_widest_of_the_three_at_95": [
+          -0.024902317593442656,
+          0.02827578478852756
+        ],
+        "upper_limit_one_side_95": {
+          "by_students_t": 0.02056115178326512,
+          "by_the_noise_bars_width": 0.023921525395301374,
+          "by_blocks": 0.02301500222175873,
+          "the_highest": 0.023921525395301374
+        },
+        "word": {
+          "0.0": "inside",
+          "0.01": "inside",
+          "0.02": "inside",
+          "0.03": "outside",
+          "0.05": "outside"
+        },
+        "each_way": {
+          "0.0": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.01": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.02": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.03": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.05": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          }
+        },
+        "other_blocks_at_95": {
+          "one month at a time": [
+            -0.0207056588120508,
+            0.024358244188997593
+          ],
+          "circular blocks of 3": [
+            -0.021867609554340393,
+            0.025735695806638457
+          ],
+          "circular blocks of 12": [
+            -0.020659585944249284,
+            0.026806163685253286
+          ],
+          "blocks of a random length, 6 on average": [
+            -0.020887484541873533,
+            0.02675242421169786
+          ]
+        },
+        "the_reports_noise_bar_at_5": 2.3388576907386622,
+        "the_reports_tier_b_noise_bar": 3.3467302429745676,
+        "the_reports_students_bar_at_5": 1.9839715185235518,
+        "noise_features": 20000
+      },
+      "sp400": {
+        "months": 101,
+        "mean": 0.004866884311120717,
+        "sd": 0.11670713418530741,
+        "se": 0.011612793887720846,
+        "t": 0.4190967615697434,
+        "month_to_month_corr": -0.0070817594674567625,
+        "95%": {
+          "widths": {
+            "students": 1.9839715185235518,
+            "noise": 2.0503199999999997
+          },
+          "by_students_t": [
+            -0.01817256801260183,
+            0.027906336634843265
+          ],
+          "by_the_noise_bars_width": [
+            -0.018943059252751086,
+            0.02867682787499252
+          ],
+          "by_blocks": [
+            -0.019036812910079363,
+            0.030786935977124015
+          ],
+          "by_blocks_plain": [
+            -0.01888283795282948,
+            0.029745229294352096
+          ],
+          "by_blocks_studentised": [
+            -0.019036812910079363,
+            0.030786935977124015
+          ]
+        },
+        "all eight at once": {
+          "widths": {
+            "students": 2.793478237089722,
+            "noise": 2.800951875000018
+          },
+          "by_students_t": [
+            -0.027573202686036007,
+            0.03730697130827744
+          ],
+          "by_the_noise_bars_width": [
+            -0.027659992502679736,
+            0.03739376112492117
+          ],
+          "by_blocks": [
+            -0.02817271492589578,
+            0.04189391072467052
+          ],
+          "by_blocks_plain": [
+            -0.027514906203846955,
+            0.03941349613767099
+          ],
+          "by_blocks_studentised": [
+            -0.02817271492589578,
+            0.04189391072467052
+          ]
+        },
+        "tier B's level, 99.5%": {
+          "widths": {
+            "students": 2.870651523836545,
+            "noise": 2.887415000000003
+          },
+          "by_students_t": [
+            -0.02846940015866484,
+            0.03820316878090627
+          ],
+          "by_the_noise_bars_width": [
+            -0.0286640709521928,
+            0.03839783957443423
+          ],
+          "by_blocks": [
+            -0.028970236829334996,
+            0.04276325841056175
+          ],
+          "by_blocks_plain": [
+            -0.02823792071014943,
+            0.04044877142174226
+          ],
+          "by_blocks_studentised": [
+            -0.028970236829334996,
+            0.04276325841056175
+          ]
+        },
+        "the_widest_of_the_three_at_95": [
+          -0.019036812910079363,
+          0.030786935977124015
+        ],
+        "upper_limit_one_side_95": {
+          "by_students_t": 0.02414684334526888,
+          "by_the_noise_bars_width": 0.02508278429468179,
+          "by_blocks": 0.026584413735549463,
+          "the_highest": 0.026584413735549463
+        },
+        "word": {
+          "0.0": "inside",
+          "0.01": "inside",
+          "0.02": "inside",
+          "0.03": "at the edge",
+          "0.05": "outside"
+        },
+        "each_way": {
+          "0.0": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.01": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.02": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.03": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": true
+          },
+          "0.05": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          }
+        },
+        "other_blocks_at_95": {
+          "one month at a time": [
+            -0.018093950924426595,
+            0.02865362471891059
+          ],
+          "circular blocks of 3": [
+            -0.0184988142823418,
+            0.029204739335652253
+          ],
+          "circular blocks of 12": [
+            -0.02061378070312677,
+            0.03222301090628904
+          ],
+          "blocks of a random length, 6 on average": [
+            -0.01896854259639296,
+            0.030215698116746896
+          ]
+        },
+        "the_reports_noise_bar_at_5": 2.0502819086584467,
+        "the_reports_tier_b_noise_bar": 2.8874560639632136,
+        "the_reports_students_bar_at_5": 1.9839715185235518,
+        "noise_features": 20000
+      }
+    },
+    "WS02-PACC": {
+      "tier": "A",
+      "registered_rough_size": 0.01,
+      "sp500": {
+        "months": 101,
+        "mean": -0.0044864553370085524,
+        "sd": 0.10841147421786997,
+        "se": 0.010787344869227201,
+        "t": -0.4158998707649512,
+        "month_to_month_corr": 0.29086732424578376,
+        "95%": {
+          "widths": {
+            "students": 1.9839715185235518,
+            "noise": 2.241454999999999
+          },
+          "by_students_t": [
+            -0.02588824031804649,
+            0.01691532964402938
+          ],
+          "by_the_noise_bars_width": [
+            -0.028665803430862197,
+            0.01969289275684509
+          ],
+          "by_blocks": [
+            -0.031861540504008405,
+            0.024771489745735144
+          ],
+          "by_blocks_plain": [
+            -0.031084852228255487,
+            0.02371844993022596
+          ],
+          "by_blocks_studentised": [
+            -0.031861540504008405,
+            0.024771489745735144
+          ]
+        },
+        "all eight at once": {
+          "widths": {
+            "students": 2.793478237089722,
+            "noise": 3.1337068750000023
+          },
+          "by_students_t": [
+            -0.03462066846517621,
+            0.025647757791159107
+          ],
+          "by_the_noise_bars_width": [
+            -0.03829083211670183,
+            0.029317921442684726
+          ],
+          "by_blocks": [
+            -0.043228261095222605,
+            0.037195329837556905
+          ],
+          "by_blocks_plain": [
+            -0.040847334421967266,
+            0.03557754199152232
+          ],
+          "by_blocks_studentised": [
+            -0.043228261095222605,
+            0.037195329837556905
+          ]
+        },
+        "tier B's level, 99.5%": {
+          "widths": {
+            "students": 2.870651523836545,
+            "noise": 3.2050085000000017
+          },
+          "by_students_t": [
+            -0.03545316332400595,
+            0.026480252649988847
+          ],
+          "by_the_noise_bars_width": [
+            -0.03905998733531314,
+            0.030087076661296036
+          ],
+          "by_blocks": [
+            -0.04421364001730133,
+            0.03826276221763497
+          ],
+          "by_blocks_plain": [
+            -0.041881866113175494,
+            0.03712919777322877
+          ],
+          "by_blocks_studentised": [
+            -0.04421364001730133,
+            0.03826276221763497
+          ]
+        },
+        "the_widest_of_the_three_at_95": [
+          -0.031861540504008405,
+          0.024771489745735144
+        ],
+        "upper_limit_one_side_95": {
+          "by_students_t": 0.013423064902203009,
+          "by_the_noise_bars_width": 0.016043695797758554,
+          "by_blocks": 0.020034364527007808,
+          "the_highest": 0.020034364527007808
+        },
+        "word": {
+          "0.0": "inside",
+          "0.01": "inside",
+          "0.02": "at the edge",
+          "0.03": "outside",
+          "0.05": "outside"
+        },
+        "each_way": {
+          "0.0": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.01": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.02": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": true
+          },
+          "0.03": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.05": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          }
+        },
+        "other_blocks_at_95": {
+          "one month at a time": [
+            -0.025412509827043777,
+            0.01766794490348585
+          ],
+          "circular blocks of 3": [
+            -0.029467983053280217,
+            0.021779871287153814
+          ],
+          "circular blocks of 12": [
+            -0.03079872482711137,
+            0.025152492974941203
+          ],
+          "blocks of a random length, 6 on average": [
+            -0.029676844005469775,
+            0.023420593342205087
+          ]
+        },
+        "the_reports_noise_bar_at_5": 2.24149797689857,
+        "the_reports_tier_b_noise_bar": 3.2049982923835287,
+        "the_reports_students_bar_at_5": 1.9839715185235518,
+        "noise_features": 20000
+      },
+      "sp400": {
+        "months": 101,
+        "mean": -0.00313105331508234,
+        "sd": 0.09717867274051137,
+        "se": 0.009669639347205449,
+        "t": -0.3238024917637929,
+        "month_to_month_corr": -0.0035216392769419425,
+        "95%": {
+          "widths": {
+            "students": 1.9839715185235518,
+            "noise": 2.0834
+          },
+          "by_students_t": [
+            -0.022315342374332622,
+            0.01605323574416794
+          ],
+          "by_the_noise_bars_width": [
+            -0.023276779931050175,
+            0.017014673300885495
+          ],
+          "by_blocks": [
+            -0.021633481335197765,
+            0.01611788944044726
+          ],
+          "by_blocks_plain": [
+            -0.021118109001873643,
+            0.01611788944044726
+          ],
+          "by_blocks_studentised": [
+            -0.021633481335197765,
+            0.01610220932105611
+          ]
+        },
+        "all eight at once": {
+          "widths": {
+            "students": 2.793478237089722,
+            "noise": 2.8703387500000135
+          },
+          "by_students_t": [
+            -0.03014298039200723,
+            0.023880873761842548
+          ],
+          "by_the_noise_bars_width": [
+            -0.030886193831890976,
+            0.024624087201726295
+          ],
+          "by_blocks": [
+            -0.029690542034039143,
+            0.025022893454634182
+          ],
+          "by_blocks_plain": [
+            -0.028060058109885294,
+            0.024739891621562943
+          ],
+          "by_blocks_studentised": [
+            -0.029690542034039143,
+            0.025022893454634182
+          ]
+        },
+        "tier B's level, 99.5%": {
+          "widths": {
+            "students": 2.870651523836545,
+            "noise": 2.9522100000000018
+          },
+          "by_students_t": [
+            -0.030889218242087475,
+            0.024627111611922794
+          ],
+          "by_the_noise_bars_width": [
+            -0.03167785929229575,
+            0.025415752662131075
+          ],
+          "by_blocks": [
+            -0.030176708240990936,
+            0.02546262313457323
+          ],
+          "by_blocks_plain": [
+            -0.028838797384969115,
+            0.025405428824890674
+          ],
+          "by_blocks_studentised": [
+            -0.030176708240990936,
+            0.02546262313457323
+          ]
+        },
+        "the_widest_of_the_three_at_95": [
+          -0.023276779931050175,
+          0.017014673300885495
+        ],
+        "upper_limit_one_side_95": {
+          "by_students_t": 0.012922813850013575,
+          "by_the_noise_bars_width": 0.013583208385742677,
+          "by_blocks": 0.012896904935401798,
+          "the_highest": 0.013583208385742677
+        },
+        "word": {
+          "0.0": "inside",
+          "0.01": "inside",
+          "0.02": "outside",
+          "0.03": "outside",
+          "0.05": "outside"
+        },
+        "each_way": {
+          "0.0": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.01": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.02": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.03": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.05": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          }
+        },
+        "other_blocks_at_95": {
+          "one month at a time": [
+            -0.02203891353909295,
+            0.016119161165897684
+          ],
+          "circular blocks of 3": [
+            -0.021894786660442693,
+            0.01574503674737564
+          ],
+          "circular blocks of 12": [
+            -0.021495827570798,
+            0.016680345790107933
+          ],
+          "blocks of a random length, 6 on average": [
+            -0.02080382610736901,
+            0.015624272063103132
+          ]
+        },
+        "the_reports_noise_bar_at_5": 2.0833976377801875,
+        "the_reports_tier_b_noise_bar": 2.9521641871479445,
+        "the_reports_students_bar_at_5": 1.9839715185235518,
+        "noise_features": 20000
+      }
+    },
+    "WS02-ACCR": {
+      "tier": "A",
+      "registered_rough_size": 0.01,
+      "sp500": {
+        "months": 101,
+        "mean": -0.015047299970563048,
+        "sd": 0.10604393696534081,
+        "se": 0.010551766107679793,
+        "t": -1.4260456322673143,
+        "month_to_month_corr": 0.14894591523721745,
+        "95%": {
+          "widths": {
+            "students": 1.9839715185235518,
+            "noise": 2.0406899999999997
+          },
+          "by_students_t": [
+            -0.03598170339832187,
+            0.005887103457195777
+          ],
+          "by_the_noise_bars_width": [
+            -0.03658018354884412,
+            0.006485583607718023
+          ],
+          "by_blocks": [
+            -0.040001346133086604,
+            0.011010774420084824
+          ],
+          "by_blocks_plain": [
+            -0.040001346133086604,
+            0.00971542160739143
+          ],
+          "by_blocks_studentised": [
+            -0.039747091244848876,
+            0.011010774420084824
+          ]
+        },
+        "all eight at once": {
+          "widths": {
+            "students": 2.793478237089722,
+            "noise": 2.937543750000015
+          },
+          "by_students_t": [
+            -0.04452342895522747,
+            0.014428829014101375
+          ],
+          "by_the_noise_bars_width": [
+            -0.046043574551639814,
+            0.015948974610513714
+          ],
+          "by_blocks": [
+            -0.050231876553051974,
+            0.022702983597895486
+          ],
+          "by_blocks_plain": [
+            -0.050231876553051974,
+            0.018429750349711563
+          ],
+          "by_blocks_studentised": [
+            -0.048633186580226785,
+            0.022702983597895486
+          ]
+        },
+        "tier B's level, 99.5%": {
+          "widths": {
+            "students": 2.870651523836545,
+            "noise": 3.0231255000000052
+          },
+          "by_students_t": [
+            -0.04533774342674085,
+            0.015243143485614756
+          ],
+          "by_the_noise_bars_width": [
+            -0.04694661316072563,
+            0.01685201321959954
+          ],
+          "by_blocks": [
+            -0.05098741812375567,
+            0.023927566893376433
+          ],
+          "by_blocks_plain": [
+            -0.05098741812375567,
+            0.019283289006321057
+          ],
+          "by_blocks_studentised": [
+            -0.04969964105957079,
+            0.023927566893376433
+          ]
+        },
+        "the_widest_of_the_three_at_95": [
+          -0.040001346133086604,
+          0.011010774420084824
+        ],
+        "upper_limit_one_side_95": {
+          "by_students_t": 0.0024711043222308323,
+          "by_the_noise_bars_width": 0.0029696296229780404,
+          "by_blocks": 0.006734621839302452,
+          "the_highest": 0.006734621839302452
+        },
+        "word": {
+          "0.0": "inside",
+          "0.01": "at the edge",
+          "0.02": "outside",
+          "0.03": "outside",
+          "0.05": "outside"
+        },
+        "each_way": {
+          "0.0": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.01": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": true
+          },
+          "0.02": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.03": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.05": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          }
+        },
+        "other_blocks_at_95": {
+          "one month at a time": [
+            -0.0356467504430302,
+            0.006735905422084068
+          ],
+          "circular blocks of 3": [
+            -0.03692636133618961,
+            0.007858463462427032
+          ],
+          "circular blocks of 12": [
+            -0.0424406157093129,
+            0.012813608527875555
+          ],
+          "blocks of a random length, 6 on average": [
+            -0.03958931557344652,
+            0.010308925324307489
+          ]
+        },
+        "the_reports_noise_bar_at_5": 2.0406979146530824,
+        "the_reports_tier_b_noise_bar": 3.0231197196515316,
+        "the_reports_students_bar_at_5": 1.9839715185235518,
+        "noise_features": 20000
+      },
+      "sp400": {
+        "months": 101,
+        "mean": -0.00528048719787245,
+        "sd": 0.11617516100417959,
+        "se": 0.011559860577779196,
+        "t": -0.45679505927803343,
+        "month_to_month_corr": 0.22721410418970833,
+        "95%": {
+          "widths": {
+            "students": 1.9839715185235518,
+            "noise": 2.1500199999999996
+          },
+          "by_students_t": [
+            -0.028214921342289583,
+            0.017653946946544687
+          ],
+          "by_the_noise_bars_width": [
+            -0.03013441863730927,
+            0.019573444241564375
+          ],
+          "by_blocks": [
+            -0.03795373105384036,
+            0.026475091963424673
+          ],
+          "by_blocks_plain": [
+            -0.03712071609526722,
+            0.026067432001942597
+          ],
+          "by_blocks_studentised": [
+            -0.03795373105384036,
+            0.026475091963424673
+          ]
+        },
+        "all eight at once": {
+          "widths": {
+            "students": 2.793478237089722,
+            "noise": 2.9933181250000063
+          },
+          "by_students_t": [
+            -0.037572706145690055,
+            0.02701173174994516
+          ],
+          "by_the_noise_bars_width": [
+            -0.03988282738781196,
+            0.029321852992067063
+          ],
+          "by_blocks": [
+            -0.05144634867771267,
+            0.03804698358863257
+          ],
+          "by_blocks_plain": [
+            -0.04731509989110178,
+            0.03804698358863257
+          ],
+          "by_blocks_studentised": [
+            -0.05144634867771267,
+            0.03735012417514231
+          ]
+        },
+        "tier B's level, 99.5%": {
+          "widths": {
+            "students": 2.870651523836545,
+            "noise": 3.089504000000001
+          },
+          "by_students_t": [
+            -0.0384648185808123,
+            0.027903844185067403
+          ],
+          "by_the_noise_bars_width": [
+            -0.0409947226923636,
+            0.030433748296618705
+          ],
+          "by_blocks": [
+            -0.0531436260139014,
+            0.039066344056039176
+          ],
+          "by_blocks_plain": [
+            -0.0480933217726306,
+            0.039066344056039176
+          ],
+          "by_blocks_studentised": [
+            -0.0531436260139014,
+            0.03820873153741286
+          ]
+        },
+        "the_widest_of_the_three_at_95": [
+          -0.03795373105384036,
+          0.026475091963424673
+        ],
+        "upper_limit_one_side_95": {
+          "by_students_t": 0.01391159013811727,
+          "by_the_noise_bars_width": 0.015276990860621181,
+          "by_blocks": 0.02132553067064042,
+          "the_highest": 0.02132553067064042
+        },
+        "word": {
+          "0.0": "inside",
+          "0.01": "inside",
+          "0.02": "at the edge",
+          "0.03": "outside",
+          "0.05": "outside"
+        },
+        "each_way": {
+          "0.0": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.01": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.02": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": true
+          },
+          "0.03": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.05": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          }
+        },
+        "other_blocks_at_95": {
+          "one month at a time": [
+            -0.028599856656870246,
+            0.017543016680224552
+          ],
+          "circular blocks of 3": [
+            -0.03454126467706774,
+            0.023000290621671658
+          ],
+          "circular blocks of 12": [
+            -0.04113002432987421,
+            0.029109499888247854
+          ],
+          "blocks of a random length, 6 on average": [
+            -0.038094175258360036,
+            0.025762320789305446
+          ]
+        },
+        "the_reports_noise_bar_at_5": 2.149983986073746,
+        "the_reports_tier_b_noise_bar": 3.089539025215127,
+        "the_reports_students_bar_at_5": 1.9839715185235518,
+        "noise_features": 20000
+      }
+    },
+    "WS02-CFOA": {
+      "tier": "B",
+      "registered_rough_size": 0.01,
+      "sp500": {
+        "months": 101,
+        "mean": 0.01779927060996852,
+        "sd": 0.12447308527529449,
+        "se": 0.01238553490290974,
+        "t": 1.437101485684476,
+        "month_to_month_corr": 0.2520659559245609,
+        "95%": {
+          "widths": {
+            "students": 1.9839715185235518,
+            "noise": 2.2339849999999997
+          },
+          "by_students_t": [
+            -0.006773277879083769,
+            0.04237181909902081
+          ],
+          "by_the_noise_bars_width": [
+            -0.009869828580108292,
+            0.04546836980004533
+          ],
+          "by_blocks": [
+            -0.010701040161906919,
+            0.04848301675112767
+          ],
+          "by_blocks_plain": [
+            -0.010701040161906919,
+            0.045826741244975634
+          ],
+          "by_blocks_studentised": [
+            -0.009963958497324617,
+            0.04848301675112767
+          ]
+        },
+        "all eight at once": {
+          "widths": {
+            "students": 2.793478237089722,
+            "noise": 3.155368750000024
+          },
+          "by_students_t": [
+            -0.016799451596025,
+            0.05239799281596204
+          ],
+          "by_the_noise_bars_width": [
+            -0.021281659174707458,
+            0.056880200394644496
+          ],
+          "by_blocks": [
+            -0.022034888538742074,
+            0.06157882374627492
+          ],
+          "by_blocks_plain": [
+            -0.022034888538742074,
+            0.056616390013523255
+          ],
+          "by_blocks_studentised": [
+            -0.02045094358763428,
+            0.06157882374627492
+          ]
+        },
+        "tier B's level, 99.5%": {
+          "widths": {
+            "students": 2.870651523836545,
+            "noise": 3.2582125000000026
+          },
+          "by_students_t": [
+            -0.017755284032600037,
+            0.053353825252537075
+          ],
+          "by_the_noise_bars_width": [
+            -0.022555434029878314,
+            0.05815397524981535
+          ],
+          "by_blocks": [
+            -0.023118906731012894,
+            0.0626247216992716
+          ],
+          "by_blocks_plain": [
+            -0.023118906731012894,
+            0.05758577889458146
+          ],
+          "by_blocks_studentised": [
+            -0.02201700834715846,
+            0.0626247216992716
+          ]
+        },
+        "the_widest_of_the_three_at_95": [
+          -0.010701040161906919,
+          0.04848301675112767
+        ],
+        "upper_limit_one_side_95": {
+          "by_students_t": 0.03836216080270732,
+          "by_the_noise_bars_width": 0.04151918006857805,
+          "by_blocks": 0.04311559892152067,
+          "the_highest": 0.04311559892152067
+        },
+        "word": {
+          "0.0": "inside",
+          "0.01": "inside",
+          "0.02": "inside",
+          "0.03": "inside",
+          "0.05": "outside"
+        },
+        "each_way": {
+          "0.0": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.01": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.02": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.03": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.05": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          }
+        },
+        "other_blocks_at_95": {
+          "one month at a time": [
+            -0.006673839224639211,
+            0.04256185868023413
+          ],
+          "circular blocks of 3": [
+            -0.009107100990901009,
+            0.046779220775563964
+          ],
+          "circular blocks of 12": [
+            -0.007456814540581797,
+            0.04339093023860173
+          ],
+          "blocks of a random length, 6 on average": [
+            -0.007696195646186406,
+            0.0436501436937091
+          ]
+        },
+        "the_reports_noise_bar_at_5": 2.2339817837992624,
+        "the_reports_tier_b_noise_bar": 3.258164095387624,
+        "the_reports_students_bar_at_5": 1.9839715185235518,
+        "noise_features": 20000
+      },
+      "sp400": {
+        "months": 101,
+        "mean": 0.008676506712456565,
+        "sd": 0.10383163575998812,
+        "se": 0.01033163391015256,
+        "t": 0.8398000536904858,
+        "month_to_month_corr": 0.14126384140386045,
+        "95%": {
+          "widths": {
+            "students": 1.9839715185235518,
+            "noise": 2.0744449999999994
+          },
+          "by_students_t": [
+            -0.011821160705098232,
+            0.02917417413001136
+          ],
+          "by_the_noise_bars_width": [
+            -0.01275589959428986,
+            0.030108913019202987
+          ],
+          "by_blocks": [
+            -0.015506329054611615,
+            0.03188730018986414
+          ],
+          "by_blocks_plain": [
+            -0.014341164375790394,
+            0.03188730018986414
+          ],
+          "by_blocks_studentised": [
+            -0.015506329054611615,
+            0.03161238712263903
+          ]
+        },
+        "all eight at once": {
+          "widths": {
+            "students": 2.793478237089722,
+            "noise": 2.887505625000002
+          },
+          "by_students_t": [
+            -0.0201846877691328,
+            0.03753770119404593
+          ],
+          "by_the_noise_bars_width": [
+            -0.021156144318549716,
+            0.03850915774346285
+          ],
+          "by_blocks": [
+            -0.02595667293822127,
+            0.04150546881336873
+          ],
+          "by_blocks_plain": [
+            -0.023064495926054526,
+            0.04150546881336873
+          ],
+          "by_blocks_studentised": [
+            -0.02595667293822127,
+            0.04017282506048209
+          ]
+        },
+        "tier B's level, 99.5%": {
+          "widths": {
+            "students": 2.870651523836545,
+            "noise": 2.9956075000000015
+          },
+          "by_students_t": [
+            -0.020982013915444207,
+            0.03833502734035733
+          ],
+          "by_the_noise_bars_width": [
+            -0.02227301331605079,
+            0.03962602674096392
+          ],
+          "by_blocks": [
+            -0.0266636148754269,
+            0.04252059814743247
+          ],
+          "by_blocks_plain": [
+            -0.023868374172649986,
+            0.04252059814743247
+          ],
+          "by_blocks_studentised": [
+            -0.0266636148754269,
+            0.04091293687308111
+          ]
+        },
+        "the_widest_of_the_three_at_95": [
+          -0.015506329054611615,
+          0.03188730018986414
+        ],
+        "upper_limit_one_side_95": {
+          "by_students_t": 0.025829439974639136,
+          "by_the_noise_bars_width": 0.026379554784824774,
+          "by_blocks": 0.028184893302210065,
+          "the_highest": 0.028184893302210065
+        },
+        "word": {
+          "0.0": "inside",
+          "0.01": "inside",
+          "0.02": "inside",
+          "0.03": "at the edge",
+          "0.05": "outside"
+        },
+        "each_way": {
+          "0.0": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.01": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.02": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.03": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.05": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          }
+        },
+        "other_blocks_at_95": {
+          "one month at a time": [
+            -0.012283337316381362,
+            0.028931755996066778
+          ],
+          "circular blocks of 3": [
+            -0.014066941405683651,
+            0.030428748274961975
+          ],
+          "circular blocks of 12": [
+            -0.014878449117003987,
+            0.03214164948101679
+          ],
+          "blocks of a random length, 6 on average": [
+            -0.014716283978962087,
+            0.031793720498666016
+          ]
+        },
+        "the_reports_noise_bar_at_5": 2.074486936847932,
+        "the_reports_tier_b_noise_bar": 2.9956173667890513,
+        "the_reports_students_bar_at_5": 1.9839715185235518,
+        "noise_features": 20000
+      }
+    },
+    "WS02-DGPA": {
+      "tier": "B",
+      "registered_rough_size": 0.01,
+      "sp500": {
+        "months": 101,
+        "mean": -0.0136285340736371,
+        "sd": 0.1109963355651506,
+        "se": 0.011044548186435254,
+        "t": -1.233960307255978,
+        "month_to_month_corr": 0.020387275273723752,
+        "95%": {
+          "widths": {
+            "students": 1.9839715185235518,
+            "noise": 2.32522
+          },
+          "by_students_t": [
+            -0.03554060311048559,
+            0.008283534963211393
+          ],
+          "by_the_noise_bars_width": [
+            -0.03930953840770008,
+            0.01205247026042588
+          ],
+          "by_blocks": [
+            -0.03966150752330874,
+            0.011730653265462805
+          ],
+          "by_blocks_plain": [
+            -0.03798914985425894,
+            0.011730653265462805
+          ],
+          "by_blocks_studentised": [
+            -0.03966150752330874,
+            0.010972834267481331
+          ]
+        },
+        "all eight at once": {
+          "widths": {
+            "students": 2.793478237089722,
+            "noise": 3.210503125000001
+          },
+          "by_students_t": [
+            -0.04448123907093274,
+            0.017224170923658542
+          ],
+          "by_the_noise_bars_width": [
+            -0.04908709054040058,
+            0.021830022393126376
+          ],
+          "by_blocks": [
+            -0.050058916588697655,
+            0.021941246303308983
+          ],
+          "by_blocks_plain": [
+            -0.04763931781783698,
+            0.021941246303308983
+          ],
+          "by_blocks_studentised": [
+            -0.050058916588697655,
+            0.021395188578358648
+          ]
+        },
+        "tier B's level, 99.5%": {
+          "widths": {
+            "students": 2.870651523836545,
+            "noise": 3.284428000000006
+          },
+          "by_students_t": [
+            -0.04533358315511361,
+            0.01807651500783941
+          ],
+          "by_the_noise_bars_width": [
+            -0.04990355738451433,
+            0.02264648923724013
+          ],
+          "by_blocks": [
+            -0.05227916341865613,
+            0.023150258774984087
+          ],
+          "by_blocks_plain": [
+            -0.04856410935805482,
+            0.023150258774984087
+          ],
+          "by_blocks_studentised": [
+            -0.05227916341865613,
+            0.02195467720591951
+          ]
+        },
+        "the_widest_of_the_three_at_95": [
+          -0.03966150752330874,
+          0.01205247026042588
+        ],
+        "upper_limit_one_side_95": {
+          "by_students_t": 0.004708003941586285,
+          "by_the_noise_bars_width": 0.007871666989932679,
+          "by_blocks": 0.007555686300519265,
+          "the_highest": 0.007871666989932679
+        },
+        "word": {
+          "0.0": "inside",
+          "0.01": "at the edge",
+          "0.02": "outside",
+          "0.03": "outside",
+          "0.05": "outside"
+        },
+        "each_way": {
+          "0.0": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.01": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.02": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.03": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.05": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          }
+        },
+        "other_blocks_at_95": {
+          "one month at a time": [
+            -0.03627055241076122,
+            0.00774345791875106
+          ],
+          "circular blocks of 3": [
+            -0.03642693899097428,
+            0.008560829443969869
+          ],
+          "circular blocks of 12": [
+            -0.04079645489759049,
+            0.013168132705139403
+          ],
+          "blocks of a random length, 6 on average": [
+            -0.03926096739483946,
+            0.01164043084357787
+          ]
+        },
+        "the_reports_noise_bar_at_5": 2.3252325652235046,
+        "the_reports_tier_b_noise_bar": 3.2843826334853574,
+        "the_reports_students_bar_at_5": 1.9839715185235518,
+        "noise_features": 20000
+      },
+      "sp400": {
+        "months": 101,
+        "mean": -0.023022993384740672,
+        "sd": 0.09964786260201318,
+        "se": 0.009915332921393825,
+        "t": -2.321958684318617,
+        "month_to_month_corr": 0.11884958356587566,
+        "95%": {
+          "widths": {
+            "students": 1.9839715185235518,
+            "noise": 2.0465949999999995
+          },
+          "by_students_t": [
+            -0.042694731497464944,
+            -0.0033512552720164
+          ],
+          "by_the_noise_bars_width": [
+            -0.04331566416500066,
+            -0.002730322604480681
+          ],
+          "by_blocks": [
+            -0.04390664088651715,
+            -0.0018036005784537157
+          ],
+          "by_blocks_plain": [
+            -0.04304504746130516,
+            -0.0018036005784537157
+          ],
+          "by_blocks_studentised": [
+            -0.04390664088651715,
+            -0.001972165232259463
+          ]
+        },
+        "all eight at once": {
+          "widths": {
+            "students": 2.793478237089722,
+            "noise": 2.8676275000000095
+          },
+          "by_students_t": [
+            -0.05072126011415358,
+            0.004675273344672232
+          ],
+          "by_the_noise_bars_width": [
+            -0.05145647474178504,
+            0.0054104879723036944
+          ],
+          "by_blocks": [
+            -0.052038624894703095,
+            0.006876675134492868
+          ],
+          "by_blocks_plain": [
+            -0.0501086679904912,
+            0.006876675134492868
+          ],
+          "by_blocks_studentised": [
+            -0.052038624894703095,
+            0.00640166944982197
+          ]
+        },
+        "tier B's level, 99.5%": {
+          "widths": {
+            "students": 2.870651523836545,
+            "noise": 2.9262060000000014
+          },
+          "by_students_t": [
+            -0.051486458944886515,
+            0.005440472175405171
+          ],
+          "by_the_noise_bars_width": [
+            -0.052037300071320826,
+            0.005991313301839482
+          ],
+          "by_blocks": [
+            -0.05296641949354609,
+            0.00751656346897759
+          ],
+          "by_blocks_plain": [
+            -0.05113586696396899,
+            0.007276239557559992
+          ],
+          "by_blocks_studentised": [
+            -0.05296641949354609,
+            0.00751656346897759
+          ]
+        },
+        "the_widest_of_the_three_at_95": [
+          -0.04390664088651715,
+          -0.0018036005784537157
+        ],
+        "upper_limit_one_side_95": {
+          "by_students_t": -0.006561217314078622,
+          "by_the_noise_bars_width": -0.005675226058799266,
+          "by_blocks": -0.005139148712676518,
+          "the_highest": -0.005139148712676518
+        },
+        "word": {
+          "0.0": "outside",
+          "0.01": "outside",
+          "0.02": "outside",
+          "0.03": "outside",
+          "0.05": "outside"
+        },
+        "each_way": {
+          "0.0": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.01": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.02": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.03": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.05": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          }
+        },
+        "other_blocks_at_95": {
+          "one month at a time": [
+            -0.042703139023254066,
+            -0.003178788350801591
+          ],
+          "circular blocks of 3": [
+            -0.0431967932538742,
+            -0.002394841955121452
+          ],
+          "circular blocks of 12": [
+            -0.045173523694704926,
+            -0.0004225789902758793
+          ],
+          "blocks of a random length, 6 on average": [
+            -0.04410307230753731,
+            -0.0014013444369822409
+          ]
+        },
+        "the_reports_noise_bar_at_5": 2.046626124235047,
+        "the_reports_tier_b_noise_bar": 2.9261701329612873,
+        "the_reports_students_bar_at_5": 1.9839715185235518,
+        "noise_features": 20000
+      }
+    },
+    "WS02-ALL": {
+      "tier": "B",
+      "registered_rough_size": 0.02,
+      "sp500": {
+        "months": 101,
+        "mean": 0.004147445814160398,
+        "sd": 0.08157237333314593,
+        "se": 0.008116754516017377,
+        "t": 0.51097341997666,
+        "month_to_month_corr": 0.09682209455922726,
+        "95%": {
+          "widths": {
+            "students": 1.9839715185235518,
+            "noise": 2.286745
+          },
+          "by_students_t": [
+            -0.011955963968465492,
+            0.02025085559678629
+          ],
+          "by_the_noise_bars_width": [
+            -0.014413501991569756,
+            0.022708393619890552
+          ],
+          "by_blocks": [
+            -0.011384867665402485,
+            0.019627709362037976
+          ],
+          "by_blocks_plain": [
+            -0.010705224653991152,
+            0.019562334396942962
+          ],
+          "by_blocks_studentised": [
+            -0.011384867665402485,
+            0.019627709362037976
+          ]
+        },
+        "all eight at once": {
+          "widths": {
+            "students": 2.793478237089722,
+            "noise": 3.163008125000003
+          },
+          "by_students_t": [
+            -0.018526531282133864,
+            0.02682142291045466
+          ],
+          "by_the_noise_bars_width": [
+            -0.02152591466863303,
+            0.029820806296953828
+          ],
+          "by_blocks": [
+            -0.01803754415631046,
+            0.02581089610061398
+          ],
+          "by_blocks_plain": [
+            -0.016079764852097243,
+            0.02581089610061398
+          ],
+          "by_blocks_studentised": [
+            -0.01803754415631046,
+            0.02526865432619429
+          ]
+        },
+        "tier B's level, 99.5%": {
+          "widths": {
+            "students": 2.870651523836545,
+            "noise": 3.2502080000000015
+          },
+          "by_students_t": [
+            -0.019152927905852043,
+            0.02744781953417284
+          ],
+          "by_the_noise_bars_width": [
+            -0.02223369464783542,
+            0.030528586276156216
+          ],
+          "by_blocks": [
+            -0.01871951288258757,
+            0.026325415483716696
+          ],
+          "by_blocks_plain": [
+            -0.016396564184225866,
+            0.026325415483716696
+          ],
+          "by_blocks_studentised": [
+            -0.01871951288258757,
+            0.0258755185160883
+          ]
+        },
+        "the_widest_of_the_three_at_95": [
+          -0.014413501991569756,
+          0.022708393619890552
+        ],
+        "upper_limit_one_side_95": {
+          "by_students_t": 0.01762316027806064,
+          "by_the_noise_bars_width": 0.020011642515716348,
+          "by_blocks": 0.017002111741071902,
+          "the_highest": 0.020011642515716348
+        },
+        "word": {
+          "0.0": "inside",
+          "0.01": "inside",
+          "0.02": "at the edge",
+          "0.03": "outside",
+          "0.05": "outside"
+        },
+        "each_way": {
+          "0.0": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.01": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.02": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": false
+          },
+          "0.03": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.05": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          }
+        },
+        "other_blocks_at_95": {
+          "one month at a time": [
+            -0.01223127279117317,
+            0.020053530755706997
+          ],
+          "circular blocks of 3": [
+            -0.012317860915211913,
+            0.02023449742600543
+          ],
+          "circular blocks of 12": [
+            -0.010475068581351112,
+            0.019203469609289155
+          ],
+          "blocks of a random length, 6 on average": [
+            -0.010851675556739002,
+            0.019389084718509145
+          ]
+        },
+        "the_reports_noise_bar_at_5": 2.28677301183753,
+        "the_reports_tier_b_noise_bar": 3.25023232816091,
+        "the_reports_students_bar_at_5": 1.9839715185235518,
+        "noise_features": 20000
+      },
+      "sp400": {
+        "months": 101,
+        "mean": -0.006423240043418391,
+        "sd": 0.09774729814797493,
+        "se": 0.009726219689977906,
+        "t": -0.6604045814466876,
+        "month_to_month_corr": 0.08433646976293109,
+        "95%": {
+          "widths": {
+            "students": 1.9839715185235518,
+            "noise": 2.0285599999999997
+          },
+          "by_students_t": [
+            -0.025719782891237525,
+            0.012873302804400744
+          ],
+          "by_the_noise_bars_width": [
+            -0.026153460257719967,
+            0.013306980170883186
+          ],
+          "by_blocks": [
+            -0.028452127672758377,
+            0.0162973992820119
+          ],
+          "by_blocks_plain": [
+            -0.027753274275921024,
+            0.015983600823488663
+          ],
+          "by_blocks_studentised": [
+            -0.028452127672758377,
+            0.0162973992820119
+          ]
+        },
+        "all eight at once": {
+          "widths": {
+            "students": 2.793478237089722,
+            "noise": 2.790207500000003
+          },
+          "by_students_t": [
+            -0.033593223076525215,
+            0.020746742989688434
+          ],
+          "by_the_noise_bars_width": [
+            -0.033561411169042446,
+            0.020714931082205665
+          ],
+          "by_blocks": [
+            -0.03681309899037228,
+            0.025986876851233943
+          ],
+          "by_blocks_plain": [
+            -0.03589931905539141,
+            0.024381263254221918
+          ],
+          "by_blocks_studentised": [
+            -0.03681309899037228,
+            0.025986876851233943
+          ]
+        },
+        "tier B's level, 99.5%": {
+          "widths": {
+            "students": 2.870651523836545,
+            "noise": 2.8537090000000016
+          },
+          "by_students_t": [
+            -0.03434382741762247,
+            0.02149734733078569
+          ],
+          "by_the_noise_bars_width": [
+            -0.03417904070868556,
+            0.021332560621848785
+          ],
+          "by_blocks": [
+            -0.03812491705252669,
+            0.02689888456644289
+          ],
+          "by_blocks_plain": [
+            -0.037176712304970175,
+            0.025373460097173367
+          ],
+          "by_blocks_studentised": [
+            -0.03812491705252669,
+            0.02689888456644289
+          ]
+        },
+        "the_widest_of_the_three_at_95": [
+          -0.028452127672758377,
+          0.0162973992820119
+        ],
+        "upper_limit_one_side_95": {
+          "by_students_t": 0.009724563748930031,
+          "by_the_noise_bars_width": 0.010068732587301944,
+          "by_blocks": 0.012329159744240956,
+          "the_highest": 0.012329159744240956
+        },
+        "word": {
+          "0.0": "inside",
+          "0.01": "inside",
+          "0.02": "outside",
+          "0.03": "outside",
+          "0.05": "outside"
+        },
+        "each_way": {
+          "0.0": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.01": {
+            "by_students_t": true,
+            "by_the_noise_bars_width": true,
+            "by_blocks": true
+          },
+          "0.02": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.03": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          },
+          "0.05": {
+            "by_students_t": false,
+            "by_the_noise_bars_width": false,
+            "by_blocks": false
+          }
+        },
+        "other_blocks_at_95": {
+          "one month at a time": [
+            -0.02541541470624951,
+            0.012913806277910559
+          ],
+          "circular blocks of 3": [
+            -0.02771842882624169,
+            0.015591240773444308
+          ],
+          "circular blocks of 12": [
+            -0.02991943100548587,
+            0.01844399229868839
+          ],
+          "blocks of a random length, 6 on average": [
+            -0.027944156354675818,
+            0.016361910854413058
+          ]
+        },
+        "the_reports_noise_bar_at_5": 2.0285729790848657,
+        "the_reports_tier_b_noise_bar": 2.8536985591027104,
+        "the_reports_students_bar_at_5": 1.9839715185235518,
+        "noise_features": 20000
+      }
+    }
+  }
+}
