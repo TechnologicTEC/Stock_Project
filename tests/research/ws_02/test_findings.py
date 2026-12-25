@@ -520,7 +520,7 @@ def test_noa_is_said_to_meet_every_rule_judged_by_a_sign_and_to_fail_the_bars():
     assert "**What speaks for it.**" in told and "**What speaks against it.**" in told
 
 
-NOTES = findings.ROOT / "research" / "workstreams" / "ws_02" / "literature" / "ws-02-papers-reopened.md"
+NOTES = findings.ROOT / "research" / "literature" / "ws-02-papers-reopened.md"
 
 
 @pytest.mark.parametrize("entry, words", [

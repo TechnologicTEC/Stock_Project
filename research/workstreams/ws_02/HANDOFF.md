@@ -42,7 +42,7 @@ Two questions are kept apart.
 | `results/power.json` | What each test could see. Its word "ruled out" is printed as "almost surely seen" |
 | `research/reviews/ws_02/results/left_possible.json` | What each result leaves possible: the review's |
 | `research/reviews/ws_02/results/values_again_*.json`, `compare_*.json` | Who has no value, and the second version's differences: the review's |
-| `literature/ws-02-papers-reopened.md` | What each paper opened for a reason says |
+| `research/literature/ws-02-papers-reopened.md` | What each paper opened for a reason says |
 
 To change the report, change the words or a note and run `findings.py` again: a change made by hand in the report fails its tests.
 
@@ -55,23 +55,18 @@ To change the report, change the words or a note and run `findings.py` again: a 
 3. **The watchlist's one written rule** is not written yet. It is due before the end of the program, for every entry.
 4. **The registry's words on WS02-CFOA are loose.** They call it "a part of quality minus junk". Asness, Frazzini and Pedersen's cash flow over assets has capital spending taken
    off, and this entry's has not. The report says so. The registry is not changed. The tier, B, does not rest on it.
-5. **When the two notes in `literature/` move to `research/literature/`**, these change with them, and the report is made again: two paths in `TEXTS` (`findings.py`), one in `findings_words.md`, and `NOTES` in
-   `tests/research/ws_02/test_findings.py`.
+5. **The two notes on papers are in `research/literature/`** (done by the lead, 25 Dec 2026): `ws-02-additions.md` and `ws-02-papers-reopened.md`. The report was made again, and one path in it changed.
+   A comment at the head of `research/registry/ws_02.yaml` still names the old folder: the registry's words are not changed.
 6. The hook took 408.80 s at `6b5dc20`, over its line of five minutes, with nothing of this session's beside it.
 7. Still open from part 4: a result file in `research/reviews/ws_XX/results/` makes the hook run everything.
 8. When the report is on `main`, WS-02 can join `CLOSED` in `research/lab/hook_set.py`.
 
 ## What comes next
 
-1. The lead's check that the branch touches only its own paths, its line in `research/LOG.md` and the notes' move, then the pull request.
+1. The pull request. The lead's check of the branch, its line in `research/LOG.md` and the notes' move are done (25 Dec 2026). Points 1, 2, 3 and 8 above are on the lead's open list in `research/HANDOFF.md`.
 2. The FDR step is the lead's, across the program.
 
 **Known limit.** The reasons for WS02-ACCR's decay and WS02-DGPA's source rest on abstracts and summaries: Green, Hand and Soliman (2011) and Akbas, Jiang and Koch (2017) were not opened. Of Lim and others (2024) the authors' draft was
 read, and Oyeniyi's report (2018) as a search service gives it.
 
-## Starter prompt for the next session
-
-> You are the lead session that closes WS-02: quality and profitability. Follow research/RULES.md. Work in .claude/worktrees/ws-02-quality, on its branch, with RESEARCH_DATA_ROOT set to the main folder's
-> research/data. Read RULES.md, research/HANDOFF.md with the last entry of research/LOG.md, and research/workstreams/ws_02/HANDOFF.md with the last entry of its LOG.md. Check that the branch touches only the paths
-> PROGRAM.md Section 9 allows, and that each of the review's issues is resolved where its log says. Then do what "For the lead" lists that belongs to this branch: the notes' move and the line in research/LOG.md. Run no
-> entry and register none. Write neutrally, with no names. Commit, give the push command with the pull request's title and description, and stop. No push.
+**No session of WS-02 is left to start.** The starter prompt that stood here was for the lead's close, which is done.

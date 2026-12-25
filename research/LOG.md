@@ -2352,3 +2352,40 @@ own choice of tests.
 
 **Next**
 - The pull request. Then WS-02's five steps, in `HANDOFF.md`.
+
+## 2026-12-25 · Lead · WS-02 IS CLOSED: seven quality signals and their combination, none shown; the branch, the review's ten issues and the registry checked (written from 5:34pm NZ, from the clock)
+
+- **The result.** All eight entries ran once in each index, and every one is "not shown". None is promoted, and
+  none is put on the watchlist now. The program's count of tests goes from 54 to 62
+  (`research/findings/ws_02.md`; the figures are in `HANDOFF.md`, "WS-02, quality: closed").
+- **The branch.** GitHub's `main` was already in it, so the merge brought nothing. Its 65 commits, `fb2b1c0` to
+  `8ffe1b5`, change 182 files. 138 are on Section 9's list, and 44 are the red team's (`research/reviews/ws_02_review.md` and
+  `research/reviews/ws_02/`), which Section 9 allows. There is no other.
+- **The review's ten issues.** Issues 1 to 8 are resolved where part 6 of WS-02's log says. The report's tables copied
+  from the review were held to it by a script: 16 of 16 rows of intervals and 8 of 8 rows of coverage are the same. Issue 9
+  is on the lead's open list, and issue 10 stands as a limit.
+- **Nothing recorded was changed.** Held to its first commit (`8d8262a`), the registry differs in the status, the result and
+  the report path of each entry, and in the dated note beside WS02-DGPA, which is a comment. No run file and no file of
+  the review was changed after its commit; 16 were renamed to `_run1`, each to the letter.
+- **The notes on papers.** `ws-02-additions.md` and `ws-02-papers-reopened.md` are moved to `research/literature/`, with their paths in
+  `findings.py`, `findings_words.md`, the report's test and `CANDIDATES.md`. The report was made again: one line of it
+  changed, by that path alone, and its 212 tests pass.
+- **What `RULES.md` keeps out.** Every commit's author, message and added lines were searched (294,890 lines): nothing found, with
+  a planted line of each of 13 kinds seen by the search. The check that git runs before a push passes too.
+- No entry was run and none registered, no return was read, no data was pulled, and `research/lab/hook_set.py` was not touched.
+
+**Left as it is**
+- A comment at the head of `registry/ws_02.yaml` names the notes' old folder. It is among the registry's words, which
+  are not changed.
+
+**On the lead's open list** (`HANDOFF.md`, "For the lead")
+- The watchlist's one written rule, for every entry, due before the end of the program.
+- WS02-DGPA's "yes" read together with its side.
+- The hashes of the lab's tables written into the results made from them.
+- WS-02 in `CLOSED`, in `hook_set.py`, once it is on `main`.
+
+**Waiting on the owner**
+- The push of this branch, its pull request and its merge.
+
+**Blockers**
+- None.

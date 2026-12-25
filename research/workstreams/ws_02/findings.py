@@ -42,7 +42,7 @@ REPORT = ROOT / "research" / "findings" / "ws_02.md"
 WORDS = Path(__file__).with_name("findings_words.md")
 RUNS = "research/workstreams/ws_02/results"                                  # read from, never written to
 REVIEW = "research/reviews/ws_02/results"                                    # the check before the first run, and the review: read from, never written to
-TEXTS = {"reopened": "research/workstreams/ws_02/literature/ws-02-papers-reopened.md", "notes": "research/workstreams/ws_02/literature/ws-02-additions.md",
+TEXTS = {"reopened": "research/literature/ws-02-papers-reopened.md", "notes": "research/literature/ws-02-additions.md",
          "candidates": "research/workstreams/ws_02/CANDIDATES.md", "owes": "research/workstreams/ws_02/FINDINGS_OWES.md", "log": "research/workstreams/ws_02/LOG.md",
          "design": "research/plans/combination-entry-design.md", "check": "research/reviews/ws_02/pre_run_check.md", "filed": "research/reports/02b-filed-figures.md"}
 INDEXES = {"sp500": "S&P 500", "sp400": "S&P 400"}

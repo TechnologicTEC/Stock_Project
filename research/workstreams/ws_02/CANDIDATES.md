@@ -60,7 +60,7 @@ WS-06's price signals replaced 8% to 84% of the top fifth a month in the S&P 500
 
 HXZ is Hou, Xue and Zhang (2020): top less bottom tenth, value-weighted, held a year. The names and
 ratings are Chen and Zimmermann's, checked against their code (release v2.1.0;
-`literature/ws-02-additions.md`).
+`research/literature/ws-02-additions.md`).
 
 1. **WS02-GPA.** `gross_profit / assets`.
    - *Paper*: Novy-Marx (2013). *List*: GP, clear. The code is this, with financial companies dropped.
@@ -343,5 +343,5 @@ The new coverage is in `results/coverage_change_sp500.json` and `coverage_change
 
 `results/candidate_values_sp500.json`, `candidate_values_sp400.json` and `candidate_picks.json` (`candidate_values.py`);
 `results/facts_on_disk.json` (`facts_on_disk.py`); the papers' in `research/literature/ws-02-quality.md` and
-`literature/ws-02-additions.md`. In `facts_on_disk.json` a figure is dated by its filing day, not by SEC's
+`research/literature/ws-02-additions.md`. In `facts_on_disk.json` a figure is dated by its filing day, not by SEC's
 acceptance time, so its shares are close to what the table would give and are not the table's.
