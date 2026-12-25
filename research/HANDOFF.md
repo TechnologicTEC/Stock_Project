@@ -308,9 +308,9 @@ report's own tests once you have them (`tests/research/ws_XX/test_findings.py`).
 changed, renamed or deleted, in either folder. Any code
 change runs every research test, and so does the commit that holds a hand-over,
 your session's last. "Every" leaves out the closed WS-06's tests where nothing they
-read has changed. The hook says which it ran, and why. Everything takes under four minutes
-since 25 Dec 2026: 4,308 passed, 3 skipped, in 211 seconds at `8192cfd`, WS-02's tests in it, with one
-session working. The line is five minutes
+read has changed. The hook says which it ran, and why. Everything takes three and a half to a little over
+four minutes since 25 Dec 2026, WS-02's tests in it and one session working: 211 seconds at `8192cfd`, 225 when it
+was timed, 250 at `81a9721`, each 4,308 passed, 3 skipped. The line is five minutes
 with one session and seven with two; a time over it goes in your log, and you tell the
 lead. Run nothing of your own beside a commit.
 
