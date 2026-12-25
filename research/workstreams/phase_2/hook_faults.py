@@ -14,7 +14,7 @@ copy alone, since the tests that catch them are new: there the rule is (a) for t
 Which tests are run for a fault: for the largest file, every test of it whose text was changed, and the ones named; for the others the
 whole file.
 
-    (from the working copy's top) python -m research.workstreams.phase_2.hook_faults <name of the run> <the copy at the earlier commit>
+    (from the working copy's top) python -m research.workstreams.phase_2.hook_faults <name of the run> <the copy at the earlier commit> [second]
 
 It writes results/hook_faults_<name>.json. Six runs at a time, each one process."""
 from __future__ import annotations
@@ -153,6 +153,21 @@ ADDED = [
 ]
 
 
+# THE SECOND ROUND, written after the first was read (25 Dec 2026). In the first every changed test failed by some fault, but five of the
+# 43 by one alone, "a row of the report is left out", which stops every run and so says little of any one test. Each has a fault of
+# its own here, by the same rule, on those five tests.
+SAME_KIND = _named("test_a_second_run_in_a_new_process_is_refused_by_the_record_on_disk", "test_a_second_run_of_an_entry_in_one_index_is_refused_in_the_same_process",
+                   "test_in_the_sp500_the_verdict_says_the_headline_is_judged_there", "test_the_first_run_of_an_entry_says_so",
+                   "test_the_sp400s_headline_table_gives_no_verdict_and_its_json_stays_as_it_is")
+SECOND = [
+    ("a run's files on disk are not looked at", [(HARNESS, 'on_disk = [path for path in folder.rglob("*.json")] if folder.is_dir() else []', "on_disk = []")], SAME_KIND),
+    ("a second run is let through", [(HARNESS, "    if count > len(lines):", "    if False:")], SAME_KIND),
+    ("the S&P 500's verdict does not say where it is judged", [(HARNESS, '"section_6_4": ASKED_OF_THE_SP500}', '"section_6_4": ""}')], SAME_KIND),
+    ("a first run counts an earlier one", [(HARNESS, '"earlier_reports": count, ', '"earlier_reports": count + 1, ')], SAME_KIND),
+    ("the S&P 400's first table says it gives a verdict", [(HARNESS, "In the S&P 400's report this table gives no verdict at", "In the S&P 400's report this table gives a verdict at")], SAME_KIND),
+]
+
+
 def tests_of(text: str) -> dict[str, str]:
     """{a test's name: its text} of a test file, its marks with it."""
     lines = text.splitlines()
@@ -203,8 +218,9 @@ def judged(before: dict | None, after: dict) -> dict:
             "fail_after_alone": [test for test in fails if test in before and not before[test]], "tests_gone": gone}
 
 
-def main(name: str, earlier: str) -> int:
+def main(name: str, earlier: str, round_: str = "first") -> int:
     out, before = OUT / f"hook_faults_{name}.json", Path(earlier).resolve()
+    in_both, here_alone = {"first": (FAULTS, ADDED), "second": (SECOND, [])}[round_]
     if out.exists():
         raise results.ResultExistsError(f"{out.name} is already there")
     changed = changed_tests(before)
@@ -212,11 +228,12 @@ def main(name: str, earlier: str) -> int:
     every = [RUNS, *KNOWN_NULLS, *CHECK, *TAKEN, *COMBINED, *TWELVE, *NOISE]
     with pull.no_network(), ThreadPoolExecutor(AT_ONCE) as pool:
         jobs = {}
-        for what, changes, tests in FAULTS:
+        for what, changes, tests in in_both:
             jobs[what] = (pool.submit(_run, before, changes, _tests(tests, changed), before=True), pool.submit(_run, REPO, changes, _tests(tests, changed), before=False))
-        for what, changes, tests in ADDED:
+        for what, changes, tests in here_alone:
             jobs[what] = (None, pool.submit(_run, REPO, changes, _tests(tests, changed, new_too=new), before=False))
-        clean = [pool.submit(_run, top, [], [file], before=top is before) for top in (before, REPO) for file in every]
+        clean = [pool.submit(_run, top, [], [file], before=top is before) for top in (before, REPO)
+                 for file in (every if round_ == "first" else SAME_KIND)]
         faults, caught = {}, {"before": set(), "after": set()}
         for what, (was, now) in jobs.items():
             was, now = was.result() if was else None, now.result()
@@ -239,4 +256,4 @@ def _git(*args: str) -> str:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main(sys.argv[1], sys.argv[2]))
+    raise SystemExit(main(*sys.argv[1:4]))

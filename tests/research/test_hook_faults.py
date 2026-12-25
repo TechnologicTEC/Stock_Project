@@ -67,6 +67,7 @@ def test_a_changed_test_is_one_whose_body_or_marks_differ_and_a_new_one_is_not(t
 
 
 def test_every_fault_is_a_change_and_names_its_tests():
-    for what, changes, tests in (*hook_faults.FAULTS, *hook_faults.ADDED):
+    every = [*hook_faults.FAULTS, *hook_faults.ADDED, *hook_faults.SECOND]
+    for what, changes, tests in every:
         assert changes and tests and all(hook_faults._in(old, form) != hook_faults._in(new, form) for _, old, new in changes for form in (True, False)), what
-    assert len({what for what, _, _ in (*hook_faults.FAULTS, *hook_faults.ADDED)}) == len(hook_faults.FAULTS) + len(hook_faults.ADDED)
+    assert len({what for what, _, _ in every}) == len(every)
